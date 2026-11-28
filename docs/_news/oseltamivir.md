@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="タミフルドライシロップ３％（選） に関するニュースは？">
-<strong>タミフルドライシロップ３％（選）</strong> には現在 <strong>44 件</strong>の関連ニュースがあり、予測適応症は 0 件です。
+<strong>タミフルドライシロップ３％（選）</strong> には現在 <strong>46 件</strong>の関連ニュースがあり、予測適応症は 0 件です。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-11-28
 <p><a href="{{ '/drugs/oseltamivir/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（44 件）
+## 関連ニュース（46 件）
 
 ### [インフルエンザや風邪の症状が4割減？1日30分、一度に2、3個食べるとよいものとは【専門家が解説】（OTONA SALONE）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JME52YWZfWjRIaHhWaUNmdGlTQlQ0T1pzeWJNMkw3NGotM05JdDNzWHFBNGZuT21Va2thVFB4eExKeE1SUFJ0RU9BZ2U4aGNPWUw4c2g3S2ZLazNWd0ZtYmd4S011U2k2MVd1YVZoMzd0Sk45dDFwOWRXOHk5WXc?oc=5)
 
@@ -53,6 +53,22 @@ last_modified_at: 2026-11-28
 2026-11-27 <span class="news-indication-tag">インフルエンザ</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNnpGenBwNkg1ZXVZdnhJMWtZdW1fWHJsSkltNElLQWZnaHh1Um03emNEZHdfd2g5dFdjdDZsbGpTTG5yeFJjWjdkU08taE5WSUUxRWJadUN0T1FscjBaR09SZlp5eHFWeEVNOGRYQmZGVTZYUWVfWGhwZUdvVzNnMTk3aXFIbmVR?oc=5)
+
+---
+
+### [【医師に聞くインフルエンザ対策】今すぐ始めて！喉のバリア機能の守り方](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkUDNhd0NORW5kNDZsRHl3eGRKOXZkMkVXNWNTWkhOZnFPb1dtdjAyQW9RQVlSX0ZjS1djUGROMzNrZW9fUjFtWlNpYWtLS1d4R1ZmY0JiZXVQZmxFemFWZEZWdHBOZzdw?oc=5)
+
+2026-11-27 <span class="news-indication-tag">インフルエンザ</span>
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkUDNhd0NORW5kNDZsRHl3eGRKOXZkMkVXNWNTWkhOZnFPb1dtdjAyQW9RQVlSX0ZjS1djUGROMzNrZW9fUjFtWlNpYWtLS1d4R1ZmY0JiZXVQZmxFemFWZEZWdHBOZzdw?oc=5)
+
+---
+
+### [オンライン相談：呼吸器疾患ワクチン接種](https://news.google.com/rss/articles/CBMif0FVX3lxTE50LU9BU3NBRGtuWUhpQWtIT3FyaDkydVhJOEdBWTBoWFJsSlZNZFVyWG13S0RlLXRfT09hNGk1eWRNZ3NzeWJvUTBKdWNWZk1wSEpiMFRiY3E5cDhHRTNVT1VUODZ6UmU3cmtRZTVFTy11Nm9zdXZ1Y3RYdWJFQWc?oc=5)
+
+2026-11-27 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">心血管疾患</span> <span class="news-indication-tag">インフルエンザ</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE50LU9BU3NBRGtuWUhpQWtIT3FyaDkydVhJOEdBWTBoWFJsSlZNZFVyWG13S0RlLXRfT09hNGk1eWRNZ3NzeWJvUTBKdWNWZk1wSEpiMFRiY3E5cDhHRTNVT1VUODZ6UmU3cmtRZTVFTy11Nm9zdXZ1Y3RYdWJFQWc?oc=5)
 
 ---
 

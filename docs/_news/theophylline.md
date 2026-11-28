@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="ユニコン錠１００　１００ｍｇ（選） に関するニュースは？">
-<strong>ユニコン錠１００　１００ｍｇ（選）</strong> には現在 <strong>86 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
+<strong>ユニコン錠１００　１００ｍｇ（選）</strong> には現在 <strong>88 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ last_modified_at: 2026-11-28
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（86 件）
+## 関連ニュース（88 件）
+
+### [がんのリスクを軽減するのに役立つ、科学的に証明された3つのこと。](https://news.google.com/rss/articles/CBMiigFBVV95cUxOaXRZVmN2WG9zZERHWkJObVJjRlVsU0VXN2VRYk5uVDgyYmdHcXVyX0xtZ1hQSHhMRjVaeUpRcDB0MENvQVF2bGdfWUhwbDFDeUFxbExJQTA2OHVxNDdjT2hpcE1hTkExZ2JxSzczQVZ2MHNvdEI3VkZ3TG1FSVlzdjdiMjFHZzg4bmc?oc=5)
+
+2026-11-28 <span class="news-indication-tag">がん</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxOaXRZVmN2WG9zZERHWkJObVJjRlVsU0VXN2VRYk5uVDgyYmdHcXVyX0xtZ1hQSHhMRjVaeUpRcDB0MENvQVF2bGdfWUhwbDFDeUFxbExJQTA2OHVxNDdjT2hpcE1hTkExZ2JxSzczQVZ2MHNvdEI3VkZ3TG1FSVlzdjdiMjFHZzg4bmc?oc=5)
+
+---
 
 ### [インフルエンザや風邪の症状が4割減？1日30分、一度に2、3個食べるとよいものとは【専門家が解説】（OTONA SALONE）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JME52YWZfWjRIaHhWaUNmdGlTQlQ0T1pzeWJNMkw3NGotM05JdDNzWHFBNGZuT21Va2thVFB4eExKeE1SUFJ0RU9BZ2U4aGNPWUw4c2g3S2ZLazNWd0ZtYmd4S011U2k2MVd1YVZoMzd0Sk45dDFwOWRXOHk5WXc?oc=5)
 
@@ -53,6 +61,14 @@ last_modified_at: 2026-11-28
 2026-11-27 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9CRnRqWHh2T3hTMnFpOV93N0QySlE0NkNNbDh4WlFwQ3dNcm5SR01JUUYzV2ZyOVRsNlEzSnNkZGx0a1dYNDBzeFh2aHFZVDZkMGozUUpYdkVKRU1QSVE?oc=5)
+
+---
+
+### [メディカル＝脂肪肝、放置で進行リスク　数年かけ肝硬変、肝がんに｜四国新聞WEB朝刊](https://news.google.com/rss/articles/CBMid0FVX3lxTE5LOGlfSlBLYUdrb0NwQkJoUGVsaTI0X0RTQlIwWkdBSGNId2NjTDZWUUdnV19iSmEzRE1pNEx0UnhueHNJT0kya1pWWm42TE5HNHFzVEdYRWFDTzI3UGRfYVlXV3h0em43YWNySGpxMzV0WGZOQkdV0gF8QVVfeXFMT1BYc3M1NW5aM3p0NHZOWmlZUjNuZDNOazRHbFlJSVEzYUo5N2pkZjFYLUZXSW1aVWl2TExFazJ2R200TjlPYlNpZ0N3b09NMWE2b0x5TkNSelRyVl9pZ0VhbHA5TTljSWY3aWNfQzBQSTNvY25GMi1kTThYbQ?oc=5)
+
+2026-11-27 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肝がん</span> <span class="news-indication-tag">肝細胞がん</span>
+
+出典: [四国新聞](https://news.google.com/rss/articles/CBMid0FVX3lxTE5LOGlfSlBLYUdrb0NwQkJoUGVsaTI0X0RTQlIwWkdBSGNId2NjTDZWUUdnV19iSmEzRE1pNEx0UnhueHNJT0kya1pWWm42TE5HNHFzVEdYRWFDTzI3UGRfYVlXV3h0em43YWNySGpxMzV0WGZOQkdV0gF8QVVfeXFMT1BYc3M1NW5aM3p0NHZOWmlZUjNuZDNOazRHbFlJSVEzYUo5N2pkZjFYLUZXSW1aVWl2TExFazJ2R200TjlPYlNpZ0N3b09NMWE2b0x5TkNSelRyVl9pZ0VhbHA5TTljSWY3aWNfQzBQSTNvY25GMi1kTThYbQ?oc=5)
 
 ---
 
