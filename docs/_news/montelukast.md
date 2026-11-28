@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "シングレアＯＤ錠１０ｍｇ（選） に関する健康ニュース。予測適応症 2 件。"
 permalink: /news/montelukast/
-last_modified_at: 2026-11-27
+last_modified_at: 2026-11-28
 ---
 
 # シングレアＯＤ錠１０ｍｇ（選） 関連ニュース
@@ -68,11 +68,11 @@ last_modified_at: 2026-11-27
 
 ---
 
-### [なぜ女性のぜんそくは重くなりやすく、薬が効きにくいのか 成人患者は男性の2倍（ナショナル ジオグラフィック日本版）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWHBMQkFyU05vd2NsV2VKV001bXVBVnZBMGJCb2ZJbnVsQnhqdGdzcU40aWR3TXZ2aUw3MDI2TkpUWFJzaWdnNHVrc2pqVVVJWERuWjZmWlB2dklZbmVIVU5GOXBxVFZiM0NydVlDalkwMllaZE1uTkJiYXRBelVabXlwWkdQR1Ix?oc=5)
+### [なぜ女性のぜんそくは重くなりやすく、薬が効きにくいのか　成人患者は男性の2倍(ナショナル ジオグラフィック日本版)](https://news.yahoo.co.jp/articles/380e9ea4fccc430f8b3efd5b74ade35a63a190a0?source=rss)
 
-2026-11-27 <span class="news-indication-tag">ぜんそく</span>
+2026-11-27 <span class="news-indication-tag">喘息</span> <span class="news-indication-tag">ぜんそく</span>
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWHBMQkFyU05vd2NsV2VKV001bXVBVnZBMGJCb2ZJbnVsQnhqdGdzcU40aWR3TXZ2aUw3MDI2TkpUWFJzaWdnNHVrc2pqVVVJWERuWjZmWlB2dklZbmVIVU5GOXBxVFZiM0NydVlDalkwMllaZE1uTkJiYXRBelVabXlwWkdQR1Ix?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/380e9ea4fccc430f8b3efd5b74ade35a63a190a0?source=rss)
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/380e9ea4fccc430f8b3efd5b74ade35a63a190a0?source=rss)
 
 ---
 

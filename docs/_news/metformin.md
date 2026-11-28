@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "メホビル配合錠ＨＤ「トーワ」 に関する健康ニュース。予測適応症 5 件。"
 permalink: /news/metformin/
-last_modified_at: 2026-11-27
+last_modified_at: 2026-11-28
 ---
 
 # メホビル配合錠ＨＤ「トーワ」 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-27
 ---
 
 <p class="key-answer" data-question="メホビル配合錠ＨＤ「トーワ」 に関するニュースは？">
-<strong>メホビル配合錠ＨＤ「トーワ」</strong> には現在 <strong>6 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
+<strong>メホビル配合錠ＨＤ「トーワ」</strong> には現在 <strong>7 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,15 @@ last_modified_at: 2026-11-27
 <p><a href="{{ '/drugs/metformin/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（6 件）
+## 関連ニュース（7 件）
+
+### [2型糖尿病患者は、アルツハイマー病を発症するリスクが高い。](https://news.google.com/rss/articles/CBMijgFBVV95cUxOVkhuMl96LWVubXhrQXNtUTRLY3lzekRnblBSVDc0ckZLUVhSN2xrdGQ4cGRxZUhTOW41WFo2cTVKUnVwYkhXNU5FWkRHM0hqMWVZM3hpSGk1VmttNldUOXpyWHA5QTktQTBxVVYwc2gwS2JnZTFiX1NHN1BKV0FvX0hEVlFqblI5MWxSUkpR?oc=5)
+
+2026-11-28 <span class="news-indication-tag">2型糖尿病</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxOVkhuMl96LWVubXhrQXNtUTRLY3lzekRnblBSVDc0ckZLUVhSN2xrdGQ4cGRxZUhTOW41WFo2cTVKUnVwYkhXNU5FWkRHM0hqMWVZM3hpSGk1VmttNldUOXpyWHA5QTktQTBxVVYwc2gwS2JnZTFiX1NHN1BKV0FvX0hEVlFqblI5MWxSUkpR?oc=5)
+
+---
 
 ### [研究で、2型糖尿病はアルツハイマー病リスクの53％上昇と関連](https://news.google.com/rss/articles/CBMijwFBVV95cUxNZWNMV3F3eFV5aHIweTRnLXVua3d3ejJGOEtsTjZfRG5IZnNwYzZLaWpCMXRGcU9tN3lJTzFlY2lQelB2UGwtUHJrMnlQVk1LTVF5eEdSSDZHUXFsNEU2dzN4Mm40SmFta2h6MjdpcTBXOGhpQkFuQng0bHZZS2dUdFplLWhtTEQtUHZscE8tbw?oc=5)
 
