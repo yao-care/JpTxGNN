@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "喘息 (asthma) 関連ニュース"
+title: "ぜんそく (asthma) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "喘息 (asthma) に関する健康ニュース。ニュース 4 件、関連医薬品 3 件。"
+description: "ぜんそく (asthma) に関する健康ニュース。ニュース 4 件、関連医薬品 3 件。"
 permalink: /news/asthma/
 last_modified_at: 2026-11-29
 ---
 
-# 喘息 (asthma) 関連ニュース
+# ぜんそく (asthma) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="喘息 (asthma) に関するニュースは？">
-<strong>喘息 (asthma)</strong> には現在 <strong>4 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<p class="key-answer" data-question="ぜんそく (asthma) に関するニュースは？">
+<strong>ぜんそく (asthma)</strong> には現在 <strong>4 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「喘息」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品を一覧表示します。
+このページは「ぜんそく」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品を一覧表示します。
 </div>
 
 <div class="related-drugs-card">

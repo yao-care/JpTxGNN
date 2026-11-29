@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "腫瘍 (generic_cancer) 関連ニュース"
+title: "がん (generic_cancer) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "腫瘍 (generic_cancer) に関する健康ニュース。ニュース 83 件、関連医薬品 67 件。"
+description: "がん (generic_cancer) に関する健康ニュース。ニュース 86 件、関連医薬品 67 件。"
 permalink: /news/generic-cancer/
 last_modified_at: 2026-11-29
 ---
 
-# 腫瘍 (generic_cancer) 関連ニュース
+# がん (generic_cancer) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="腫瘍 (generic_cancer) に関するニュースは？">
-<strong>腫瘍 (generic_cancer)</strong> には現在 <strong>83 件</strong>の関連ニュースと 67 件の関連医薬品があります。
+<p class="key-answer" data-question="がん (generic_cancer) に関するニュースは？">
+<strong>がん (generic_cancer)</strong> には現在 <strong>86 件</strong>の関連ニュースと 67 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「腫瘍」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品を一覧表示します。
+このページは「がん」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品を一覧表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -94,7 +94,15 @@ last_modified_at: 2026-11-29
 </ul>
 </div>
 
-## 関連ニュース（83 件）
+## 関連ニュース（86 件）
+
+### [米国若年世代の大腸がん増加に発泡スチロール製カップが関係？ 新たな研究結果に驚き｜ニューヨークからお届けします。](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oT3ZDZjNSR1huX3BZcmI5N213QW5GbzhnUjc1cEl0QVVUQ0tFMUxjYlRHMHlzbGlCNkRoakFQSHJvYkptbEtuci1GQ3d6dHZ3eTdHdWVaNzdFcVRsQUZUaTVOV3lJaTJz?oc=5)
+
+2026-11-29
+
+出典: [日刊ゲンダイDIGITAL](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oT3ZDZjNSR1huX3BZcmI5N213QW5GbzhnUjc1cEl0QVVUQ0tFMUxjYlRHMHlzbGlCNkRoakFQSHJvYkptbEtuci1GQ3d6dHZ3eTdHdWVaNzdFcVRsQUZUaTVOV3lJaTJz?oc=5)
+
+---
 
 ### [マイクロロボットは脳の「防御壁」を迂回できる可能性があり、脳腫瘍治療の新たな道を開くかもしれない。](https://news.google.com/rss/articles/CBMinAFBVV95cUxOblNLdEF2MFFTa0w1M2NRN1kxYUtZT3pWd0ZkdkczTDRvQnMwV1FPZUMxTExjdGgtbU4zRExmS1VZemlRUEVkSlIwU09PTERITGd0cTVTUGZBbUxDYVhwOGlzaHdTOHNTYUlBTTY5RGt1akdpU1dSY2dsbFpldVk4R3YwVjgzSWljT2pMalJXUGxpUkFuRUg2QnllWmY?oc=5)
 
@@ -165,6 +173,14 @@ last_modified_at: 2026-11-29
 2026-11-27
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/cce490a2abc43d6d2108ef2b79963e022cbbf789?source=rss)
+
+---
+
+### [成人の5人に1人が患う逆流性食道炎 放置すると“耐酸性”の「バレット食道」になりがん発症 胸やけ、胃もたれ…受診の目安を医師に聞いた](https://news.google.com/rss/articles/CBMiTkFVX3lxTE16UnhocURCT2tyWDZISGlabWlJX1cwVmFCeFdQTXJwekN3cW9ocnVpTzFuU25RM1hNalNHeFFITm95bXU5ZVphSlFsV1lCQQ?oc=5)
+
+2026-11-27
+
+出典: [FNNプライムオンライン](https://news.google.com/rss/articles/CBMiTkFVX3lxTE16UnhocURCT2tyWDZISGlabWlJX1cwVmFCeFdQTXJwekN3cW9ocnVpTzFuU25RM1hNalNHeFFITm95bXU5ZVphSlFsV1lCQQ?oc=5)
 
 ---
 
@@ -269,6 +285,14 @@ last_modified_at: 2026-11-29
 2026-11-24
 
 出典: [公明党](https://news.google.com/rss/articles/CBMi7AJBVV95cUxQcWZPbHV2amJfblkzYXMxOG9QQ25DZzY3a21WT0NLa0dmRzAxR1ZRQWo0bk1rWlNDZWp2NDg3ZGk1SXcwdmZjTU9rMmJaMldmY0Mya2t3VnlQT3k2OTNzOTVqdWxmUkp1QVExWnBhZDBLVlJaSUE5YkNCdUx6czBPWFFiclpyRzhXVlFud25Ba2Nob2ctZVpKREliR2dNWExaOUtBcThpRE9GcGdtVm9wNm1vSXVfbldraTllQ0tVZmZ0QmtUTXl4ajg0UTdBZmp3ZTdHbGl1THVnajkwSDZTSFFxS19XNmZ2WkQ0U2VoQ1ZMaWlnTTdrVFM5SkE4bmpoMXh6SjFRWml0a2FyUnJWRmMzNXl0NTdrTUZiVmgtUVdBMkc1akNrRGhmSE5MV1FveEZPTHpLRGJlUUpYcXZyNUR2N1NWa1lRS1pJSWR3MkV5T1FheWRFRUtvVzMyZEg3bUdLLW0tRWRMem94?oc=5)
+
+---
+
+### [「脂肪肝に特効薬なし」 京都ルネス病院の杉之下医師 肝臓の機能や病気解説 | ニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rOHZxa1N6NUVPYmliekZ4eVZfaXVnR0JGb04tUnFCdlZsMkNycGg4VGl6NC1WZmQxdExYT3hKT1hsSHBvaHl0Zk9yVzVjbzJiTUgxVmNVQ29JcS0xU1E?oc=5)
+
+2026-11-24
+
+出典: [両丹日日新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rOHZxa1N6NUVPYmliekZ4eVZfaXVnR0JGb04tUnFCdlZsMkNycGg4VGl6NC1WZmQxdExYT3hKT1hsSHBvaHl0Zk9yVzVjbzJiTUgxVmNVQ29JcS0xU1E?oc=5)
 
 ---
 

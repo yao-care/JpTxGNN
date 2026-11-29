@@ -3,7 +3,7 @@ layout: default
 title: "閉経 (menopause) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "閉経 (menopause) に関する健康ニュース。ニュース 9 件、関連医薬品 2 件。"
+description: "閉経 (menopause) に関する健康ニュース。ニュース 10 件、関連医薬品 2 件。"
 permalink: /news/menopause/
 last_modified_at: 2026-11-29
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="閉経 (menopause) に関するニュースは？">
-<strong>閉経 (menopause)</strong> には現在 <strong>9 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>閉経 (menopause)</strong> には現在 <strong>10 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-11-29
 </ul>
 </div>
 
-## 関連ニュース（9 件）
+## 関連ニュース（10 件）
+
+### [女性は閉経でリスク上昇》自覚症状ゼロで進む「慢性腎臓病」の恐怖 見逃してはいけない初期サインと、透析を回避する食事・運動・最新治療（介護ポストセブン](https://news.google.com/rss/articles/CBMif0FVX3lxTE9iOHlWdnR5cUtEWG5iZUwwM2lWeXZnUm1MaEg3cmQzbEMyRnFSNFpRcEhBVFR2NmsyTVd5emdLTEE2OXN2dFVNTEpJeGNrLUdJcUNJbGpUQmJZbnJscV9mX29WclVFMElxb2Vnc0NUNzFDMzBHRUVVa0hOSVkxWmc?oc=5)
+
+2026-11-28
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9iOHlWdnR5cUtEWG5iZUwwM2lWeXZnUm1MaEg3cmQzbEMyRnFSNFpRcEhBVFR2NmsyTVd5emdLTEE2OXN2dFVNTEpJeGNrLUdJcUNJbGpUQmJZbnJscV9mX29WclVFMElxb2Vnc0NUNzFDMzBHRUVVa0hOSVkxWmc?oc=5)
+
+---
 
 ### [女性は閉経でリスク上昇》自覚症状ゼロで進む「慢性腎臓病」の恐怖 見逃してはいけない初期サインと、透析を回避する食事・運動・最新治療（介護ポストセブン](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSlZzOXBQeEU5OW15N2RBYjZjN1hobUtiTllibWV2eEdrMnBBZGFyaVpCMFJhU01fcFlsMEF5NE5DQjhYcGthSGI1NHNaUnA3UGtNU0U4T0hmcXZMUEVTYUZaUUxodWhrN2t6ekxXT2ZlUUg2Wml2VUJMeUJzNF8tcE1EYkthbk9V?oc=5)
 
