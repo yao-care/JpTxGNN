@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ザルティア錠５ｍｇ（選） に関する健康ニュース。予測適応症 8 件。"
 permalink: /news/tadalafil/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-11-29
 ---
 
 # ザルティア錠５ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="ザルティア錠５ｍｇ（選） に関するニュースは？">
-<strong>ザルティア錠５ｍｇ（選）</strong> には現在 <strong>35 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
+<strong>ザルティア錠５ｍｇ（選）</strong> には現在 <strong>37 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ last_modified_at: 2026-11-28
 <p><a href="{{ '/drugs/tadalafil/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（35 件）
+## 関連ニュース（37 件）
+
+### [心筋梗塞や脳卒中の予兆、発症30年前から出現　英エディンバラ大など研究](https://news.google.com/rss/articles/CBMic0FVX3lxTE9TT0lVdXpaY1NVYk9TcF9KX2dPNDR6LU1pOXpGeHhITkpabGtjWlVpVFhVWlgxZXhreEc3cnBnaTRET0JFSWJwb3JkcVRzdlF1Y3lyWW51cnR3U3U4RnEwckU2ZWp4OWI2dGVsTWctWGd5dWvSAXhBVV95cUxOSUZwZFRHQXBCaV80dFl0aWhyY3ZPNjJhSEZ5amJhZTU5dDVqUkozSEp3aFZEWEh1aDhVX1NMSkJaWTRyY3lXcC1DcjlYeEYtQ3ljT3RqX1c5eGdaRTFCdXdXc21BZEdEd3Jnc1FNMy1UVmJiejVlNFM?oc=5)
+
+2026-11-29 <span class="news-indication-tag">心筋梗塞</span> <span class="news-indication-tag">脳卒中</span>
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMic0FVX3lxTE9TT0lVdXpaY1NVYk9TcF9KX2dPNDR6LU1pOXpGeHhITkpabGtjWlVpVFhVWlgxZXhreEc3cnBnaTRET0JFSWJwb3JkcVRzdlF1Y3lyWW51cnR3U3U4RnEwckU2ZWp4OWI2dGVsTWctWGd5dWvSAXhBVV95cUxOSUZwZFRHQXBCaV80dFl0aWhyY3ZPNjJhSEZ5amJhZTU5dDVqUkozSEp3aFZEWEh1aDhVX1NMSkJaWTRyY3lXcC1DcjlYeEYtQ3ljT3RqX1c5eGdaRTFCdXdXc21BZEdEd3Jnc1FNMy1UVmJiejVlNFM?oc=5)
+
+---
 
 ### [脳卒中になっても回復できる未来、「脳は治らない」という常識を覆す](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTWndLUXJaN2t2NWdmRkJoWUNER1ZQUk5kREUyWHNMMzJJTy1pVWljNUt2a1lSYldyLXA3djVMMDBnNDA5Z2doQXpUNUtSY3BqT3pmckx3?oc=5)
 
@@ -71,6 +79,14 @@ last_modified_at: 2026-11-28
 2026-11-26 <span class="news-indication-tag">脳卒中</span>
 
 出典: [디지털투데이](https://news.google.com/rss/articles/CBMiowFBVV95cUxNcmZoemQ5emt4YVVLb1R1UGlpWFN3dGYyZ3JHSWVobHNWLUZGQ2VUVE5KWTJ3ekh0MjIxV2g5eURTdWRsZVVyb0lKVlFsUElydW5nV0NsN0xqV1F1VHNBZ2ZHX0pLZlZPU2QxVkdRS0FIQXRicWptNlRyMEFNSV9WVnM5VXYycUIyaFlTTVBuRFgwdV9fcDhxekM2WFVpRmQ5Mllr?oc=5)
+
+---
+
+### [約50万人を対象とした研究で、コーヒーの心血管系への有益な効果が示された。](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWDVrcFVwcGFYUl84dGZwM2tVbi1EV1hxSG41N0d0UFFqN3pyNzNWcGRoeXZwcC1JbzRscUdoVmhzNWxfUDh1a0xLV1dpaTNCc09wVzNkYk8xbVNjdklHMXVwYmJIWmpfSEdWSi1USHJ5RkdTRlQxTzlraEpyVlBBY0c1QW14QTh6WGlJdHJvZDl3WWJYVXJhVUVVUm81MTA?oc=5)
+
+2026-11-26 <span class="news-indication-tag">心血管</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWDVrcFVwcGFYUl84dGZwM2tVbi1EV1hxSG41N0d0UFFqN3pyNzNWcGRoeXZwcC1JbzRscUdoVmhzNWxfUDh1a0xLV1dpaTNCc09wVzNkYk8xbVNjdklHMXVwYmJIWmpfSEdWSi1USHJ5RkdTRlQxTzlraEpyVlBBY0c1QW14QTh6WGlJdHJvZDl3WWJYVXJhVUVVUm81MTA?oc=5)
 
 ---
 

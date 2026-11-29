@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "エックスフォージ配合ＯＤ錠（選） に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/amlodipine/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-11-29
 ---
 
 # エックスフォージ配合ＯＤ錠（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="エックスフォージ配合ＯＤ錠（選） に関するニュースは？">
-<strong>エックスフォージ配合ＯＤ錠（選）</strong> には現在 <strong>110 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>エックスフォージ配合ＯＤ錠（選）</strong> には現在 <strong>117 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,31 @@ last_modified_at: 2026-11-28
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（110 件）
+## 関連ニュース（117 件）
+
+### [マイクロロボットは脳の「防御壁」を迂回できる可能性があり、脳腫瘍治療の新たな道を開くかもしれない。](https://news.google.com/rss/articles/CBMinAFBVV95cUxOblNLdEF2MFFTa0w1M2NRN1kxYUtZT3pWd0ZkdkczTDRvQnMwV1FPZUMxTExjdGgtbU4zRExmS1VZemlRUEVkSlIwU09PTERITGd0cTVTUGZBbUxDYVhwOGlzaHdTOHNTYUlBTTY5RGt1akdpU1dSY2dsbFpldVk4R3YwVjgzSWljT2pMalJXUGxpUkFuRUg2QnllWmY?oc=5)
+
+2026-11-29 <span class="news-indication-tag">腫瘍</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxOblNLdEF2MFFTa0w1M2NRN1kxYUtZT3pWd0ZkdkczTDRvQnMwV1FPZUMxTExjdGgtbU4zRExmS1VZemlRUEVkSlIwU09PTERITGd0cTVTUGZBbUxDYVhwOGlzaHdTOHNTYUlBTTY5RGt1akdpU1dSY2dsbFpldVk4R3YwVjgzSWljT2pMalJXUGxpUkFuRUg2QnllWmY?oc=5)
+
+---
+
+### [【闘病】結婚式まで2カ月、告げられた『卵巣がん』ステージ3 幸せの絶頂から一転(メディカルドック)](https://news.yahoo.co.jp/articles/38d320dce006048f7f2c62ae3df75a9383c497ce?source=rss)
+
+2026-11-29 <span class="news-indication-tag">がん</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/38d320dce006048f7f2c62ae3df75a9383c497ce?source=rss)
+
+---
+
+### [心筋梗塞や脳卒中の予兆、発症30年前から出現　英エディンバラ大など研究](https://news.google.com/rss/articles/CBMic0FVX3lxTE9TT0lVdXpaY1NVYk9TcF9KX2dPNDR6LU1pOXpGeHhITkpabGtjWlVpVFhVWlgxZXhreEc3cnBnaTRET0JFSWJwb3JkcVRzdlF1Y3lyWW51cnR3U3U4RnEwckU2ZWp4OWI2dGVsTWctWGd5dWvSAXhBVV95cUxOSUZwZFRHQXBCaV80dFl0aWhyY3ZPNjJhSEZ5amJhZTU5dDVqUkozSEp3aFZEWEh1aDhVX1NMSkJaWTRyY3lXcC1DcjlYeEYtQ3ljT3RqX1c5eGdaRTFCdXdXc21BZEdEd3Jnc1FNMy1UVmJiejVlNFM?oc=5)
+
+2026-11-29 <span class="news-indication-tag">心筋梗塞</span> <span class="news-indication-tag">脳卒中</span>
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMic0FVX3lxTE9TT0lVdXpaY1NVYk9TcF9KX2dPNDR6LU1pOXpGeHhITkpabGtjWlVpVFhVWlgxZXhreEc3cnBnaTRET0JFSWJwb3JkcVRzdlF1Y3lyWW51cnR3U3U4RnEwckU2ZWp4OWI2dGVsTWctWGd5dWvSAXhBVV95cUxOSUZwZFRHQXBCaV80dFl0aWhyY3ZPNjJhSEZ5amJhZTU5dDVqUkozSEp3aFZEWEh1aDhVX1NMSkJaWTRyY3lXcC1DcjlYeEYtQ3ljT3RqX1c5eGdaRTFCdXdXc21BZEdEd3Jnc1FNMy1UVmJiejVlNFM?oc=5)
+
+---
 
 ### [がんのリスクを軽減するのに役立つ、科学的に証明された3つのこと。](https://news.google.com/rss/articles/CBMiigFBVV95cUxOaXRZVmN2WG9zZERHWkJObVJjRlVsU0VXN2VRYk5uVDgyYmdHcXVyX0xtZ1hQSHhMRjVaeUpRcDB0MENvQVF2bGdfWUhwbDFDeUFxbExJQTA2OHVxNDdjT2hpcE1hTkExZ2JxSzczQVZ2MHNvdEI3VkZ3TG1FSVlzdjdiMjFHZzg4bmc?oc=5)
 
@@ -56,6 +80,14 @@ last_modified_at: 2026-11-28
 2026-11-28 <span class="news-indication-tag">認知症</span> <span class="news-indication-tag">高血圧</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JaTNHQ3FaTzV5Ql8tazlYTkVyMHlXb1gwWlpKQTN1blhGTEJsdUtxbDVZQUJ2bTV0MGxSLVVYUGtZNXlZWUZhMWw1eVU3TjNzbXpiamZqRmJUaWdsNmc?oc=5)
+
+---
+
+### [女性は閉経でリスク上昇》自覚症状ゼロで進む「慢性腎臓病」の恐怖 見逃してはいけない初期サインと、透析を回避する食事・運動・最新治療（介護ポストセブン](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSlZzOXBQeEU5OW15N2RBYjZjN1hobUtiTllibWV2eEdrMnBBZGFyaVpCMFJhU01fcFlsMEF5NE5DQjhYcGthSGI1NHNaUnA3UGtNU0U4T0hmcXZMUEVTYUZaUUxodWhrN2t6ekxXT2ZlUUg2Wml2VUJMeUJzNF8tcE1EYkthbk9V?oc=5)
+
+2026-11-28 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">慢性腎臓病</span> <span class="news-indication-tag">閉経</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSlZzOXBQeEU5OW15N2RBYjZjN1hobUtiTllibWV2eEdrMnBBZGFyaVpCMFJhU01fcFlsMEF5NE5DQjhYcGthSGI1NHNaUnA3UGtNU0U4T0hmcXZMUEVTYUZaUUxodWhrN2t6ekxXT2ZlUUg2Wml2VUJMeUJzNF8tcE1EYkthbk9V?oc=5)
 
 ---
 
@@ -96,6 +128,14 @@ last_modified_at: 2026-11-28
 2026-11-27 <span class="news-indication-tag">腫瘍</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxNNWttLXRCUTJWUzlRdFNWaUN3SEx0OXV4NUJSVjZJVHl2eTZESmZnaDFQVXZyWlNpZ0ltRGVxYlZrcUR0RDRPRHBPVnlTbDg2Q0h0U2RPUDhDbjFwRjRsVHhUR2ZHcWxOTGlaX3FicmpnRndFMXYyeEdXZS1UOEI3a3pXQzE1OHQ4MVNPZXlndkFwblRGNjltbXQ0ekM?oc=5)
+
+---
+
+### [プロジェクト1816：腎不全患者のための在宅治療機会の拡大](https://news.google.com/rss/articles/CBMilwFBVV95cUxPR040TFQxTlBVZU9xekJwa2EzODY5NnNPOU5BSjFGZkhNVDZFd1M0VEF2ekdMWndvVi1ZMkFsMnhrRXl0NHNvbGRLWFdiUGRCbVJ3N0dGYlF2dTl6VzZJa2hWczVkczF6YXJQRFliU0s5dGJjVlRJQ2FQc3lBYjJoYURob0lldGMtQVZacTlYbHlUeVNSOUNj?oc=5)
+
+2026-11-27 <span class="news-indication-tag">腎不全</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPR040TFQxTlBVZU9xekJwa2EzODY5NnNPOU5BSjFGZkhNVDZFd1M0VEF2ekdMWndvVi1ZMkFsMnhrRXl0NHNvbGRLWFdiUGRCbVJ3N0dGYlF2dTl6VzZJa2hWczVkczF6YXJQRFliU0s5dGJjVlRJQ2FQc3lBYjJoYURob0lldGMtQVZacTlYbHlUeVNSOUNj?oc=5)
 
 ---
 
@@ -219,6 +259,14 @@ last_modified_at: 2026-11-28
 
 ---
 
+### [ＨＰＶワクチン巡り 県議会に陳情書 子宮頸がん予防 鹿児島（KKB鹿児島放送）](https://news.google.com/rss/articles/CBMif0FVX3lxTE92QzBTb0tnWkNPalNBQXJJa0pWV2gtdmZ0ZGROM1dyUHZHczJGQkMxcUJZM1dxOE1nWi1yMjRBMmIyREptYmFRUFRGOXJXY1Q5N3o0NkhWZUFjVXdWaDFOZFB2WFpzYUptR2U2b1U5TUdYSHc3Wmg1VkVMMGdTSm8?oc=5)
+
+2026-11-24 <span class="news-indication-tag">がん</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE92QzBTb0tnWkNPalNBQXJJa0pWV2gtdmZ0ZGROM1dyUHZHczJGQkMxcUJZM1dxOE1nWi1yMjRBMmIyREptYmFRUFRGOXJXY1Q5N3o0NkhWZUFjVXdWaDFOZFB2WFpzYUptR2U2b1U5TUdYSHc3Wmg1VkVMMGdTSm8?oc=5)
+
+---
+
 ### [鹿沼 松井市長へ要望書て提出「HPVワクチン 男性への独自助成と子宮頸がん撲滅」に向けて](https://news.google.com/rss/articles/CBMi7AJBVV95cUxQcWZPbHV2amJfblkzYXMxOG9QQ25DZzY3a21WT0NLa0dmRzAxR1ZRQWo0bk1rWlNDZWp2NDg3ZGk1SXcwdmZjTU9rMmJaMldmY0Mya2t3VnlQT3k2OTNzOTVqdWxmUkp1QVExWnBhZDBLVlJaSUE5YkNCdUx6czBPWFFiclpyRzhXVlFud25Ba2Nob2ctZVpKREliR2dNWExaOUtBcThpRE9GcGdtVm9wNm1vSXVfbldraTllQ0tVZmZ0QmtUTXl4ajg0UTdBZmp3ZTdHbGl1THVnajkwSDZTSFFxS19XNmZ2WkQ0U2VoQ1ZMaWlnTTdrVFM5SkE4bmpoMXh6SjFRWml0a2FyUnJWRmMzNXl0NTdrTUZiVmgtUVdBMkc1akNrRGhmSE5MV1FveEZPTHpLRGJlUUpYcXZyNUR2N1NWa1lRS1pJSWR3MkV5T1FheWRFRUtvVzMyZEg3bUdLLW0tRWRMem94?oc=5)
 
 2026-11-24 <span class="news-indication-tag">がん</span>
@@ -248,6 +296,14 @@ last_modified_at: 2026-11-28
 2026-11-24 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">直腸がん</span>
 
 出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTFBFVkZCdkZYMElVMzVVdUxwb3E0YU9oSDlrck1rTDBWWGU2bzVpRzREM2NyRXZPb2xJVkpJYi1wQ3o4aTdBLWRfS0FrMFVILUFJYU1nc201VmlRWHNIV3RkTE9WRDJhWVN3RVAzbEN3?oc=5)
+
+---
+
+### [Ⅱ期前立腺がんの70代男性、抗凝固剤を服用中で放射線療法の合併症が心配 がん電話相談から（産経新聞）](https://news.google.com/rss/articles/CBMif0FVX3lxTE00cWRJcVg0Skh4Q0QyTW5WSl9zZUpEZGZGYTRUX2ZtQk5oM0s3aWZBcjlPc214ejVhZ1ZLZWpfcEs0QTJpc2ZrMGloNFl0T3ZRUnBKblNaVUM1bVFkS05QRlpoN1MwUjJ4dlJac2FwN2hLemFZaWFpZlRMVzdxN00?oc=5)
+
+2026-11-23 <span class="news-indication-tag">がん</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE00cWRJcVg0Skh4Q0QyTW5WSl9zZUpEZGZGYTRUX2ZtQk5oM0s3aWZBcjlPc214ejVhZ1ZLZWpfcEs0QTJpc2ZrMGloNFl0T3ZRUnBKblNaVUM1bVFkS05QRlpoN1MwUjJ4dlJac2FwN2hLemFZaWFpZlRMVzdxN00?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "高血圧 (hypertension) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "高血圧 (hypertension) に関する健康ニュース。ニュース 4 件、関連医薬品 9 件。"
+description: "高血圧 (hypertension) に関する健康ニュース。ニュース 5 件、関連医薬品 9 件。"
 permalink: /news/hypertension/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-11-29
 ---
 
 # 高血圧 (hypertension) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="高血圧 (hypertension) に関するニュースは？">
-<strong>高血圧 (hypertension)</strong> には現在 <strong>4 件</strong>の関連ニュースと 9 件の関連医薬品があります。
+<strong>高血圧 (hypertension)</strong> には現在 <strong>5 件</strong>の関連ニュースと 9 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -38,13 +38,21 @@ last_modified_at: 2026-11-28
 </ul>
 </div>
 
-## 関連ニュース（4 件）
+## 関連ニュース（5 件）
 
 ### [【最新研究】糖尿病の人が血圧を厳しく下げても「認知症」は減らず “脳の小さな傷み”と高血圧のリスクを医師が解説](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JaTNHQ3FaTzV5Ql8tazlYTkVyMHlXb1gwWlpKQTN1blhGTEJsdUtxbDVZQUJ2bTV0MGxSLVVYUGtZNXlZWUZhMWw1eVU3TjNzbXpiamZqRmJUaWdsNmc?oc=5)
 
 2026-11-28
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JaTNHQ3FaTzV5Ql8tazlYTkVyMHlXb1gwWlpKQTN1blhGTEJsdUtxbDVZQUJ2bTV0MGxSLVVYUGtZNXlZWUZhMWw1eVU3TjNzbXpiamZqRmJUaWdsNmc?oc=5)
+
+---
+
+### [女性は閉経でリスク上昇》自覚症状ゼロで進む「慢性腎臓病」の恐怖 見逃してはいけない初期サインと、透析を回避する食事・運動・最新治療（介護ポストセブン](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSlZzOXBQeEU5OW15N2RBYjZjN1hobUtiTllibWV2eEdrMnBBZGFyaVpCMFJhU01fcFlsMEF5NE5DQjhYcGthSGI1NHNaUnA3UGtNU0U4T0hmcXZMUEVTYUZaUUxodWhrN2t6ekxXT2ZlUUg2Wml2VUJMeUJzNF8tcE1EYkthbk9V?oc=5)
+
+2026-11-28
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSlZzOXBQeEU5OW15N2RBYjZjN1hobUtiTllibWV2eEdrMnBBZGFyaVpCMFJhU01fcFlsMEF5NE5DQjhYcGthSGI1NHNaUnA3UGtNU0U4T0hmcXZMUEVTYUZaUUxodWhrN2t6ekxXT2ZlUUg2Wml2VUJMeUJzNF8tcE1EYkthbk9V?oc=5)
 
 ---
 

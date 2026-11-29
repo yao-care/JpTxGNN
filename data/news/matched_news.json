@@ -1,33 +1,933 @@
 {
-  "last_updated": "2026-11-28T23:06:31.021971+00:00",
-  "total_count": 305,
-  "matched_count": 249,
+  "last_updated": "2026-11-29T04:37:30.399363+00:00",
+  "total_count": 313,
+  "matched_count": 257,
   "news": [
     {
-      "id": "c861195ed037",
-      "title": "点眼だけでまぶたがUP！日本初の〝切らない〟眼瞼下垂治療「アップニーク」とは？(＠ＤＩＭＥ)",
-      "published": "2026-11-28T22:40:37+00:00",
-      "summary": "「最近、目が小さくなった」「いつも眠そうと言われる」、そんな心当たりがあるなら、単なる加齢のせいではなく、「眼瞼下垂」の可能性がある。【写真】眼瞼下垂におけるアップニーク点眼薬と眼瞼下垂手術の持続効果",
+      "id": "557050226f0c",
+      "title": "マイクロロボットは脳の「防御壁」を迂回できる可能性があり、脳腫瘍治療の新たな道を開くかもしれない。",
+      "published": "2026-11-29T03:51:15+00:00",
+      "summary": "マイクロロボットは脳の「防御壁」を迂回できる可能性があり、脳腫瘍治療の新たな道を開くかもしれない。&nbsp;&nbsp;Vietnam.vn光で動く極小ロボットが脳の鉄壁バリアを越えて薬を届ける&nbsp;&nbsp;ｄメニューニュース",
       "sources": [
         {
-          "name": "Yahoo! Japan Life",
-          "link": "https://news.yahoo.co.jp/articles/3fd4d009457ca6fad556c3eb4e0a9cebf4e6b781?source=rss"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOblNLdEF2MFFTa0w1M2NRN1kxYUtZT3pWd0ZkdkczTDRvQnMwV1FPZUMxTExjdGgtbU4zRExmS1VZemlRUEVkSlIwU09PTERITGd0cTVTUGZBbUxDYVhwOGlzaHdTOHNTYUlBTTY5RGt1akdpU1dSY2dsbFpldVk4R3YwVjgzSWljT2pMalJXUGxpUkFuRUg2QnllWmY?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "腫瘍",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "ゾビラックス軟膏５％（選）",
+              "url": "/drugs/acyclovir/"
+            },
+            {
+              "slug": "theophylline",
+              "name": "ユニコン錠１００　１００ｍｇ（選）",
+              "url": "/drugs/theophylline/"
+            },
+            {
+              "slug": "risperidone",
+              "name": "リスパダール錠２ｍｇ（選）",
+              "url": "/drugs/risperidone/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "リウマトレックスカプセル２ｍｇ（選）",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "atorvastatin",
+              "name": "アトーゼット配合錠ＨＤ（選）",
+              "url": "/drugs/atorvastatin/"
+            },
+            {
+              "slug": "cyclosporine",
+              "name": "ネオーラル５０ｍｇカプセル（選）",
+              "url": "/drugs/cyclosporine/"
+            },
+            {
+              "slug": "azithromycin",
+              "name": "ジスロマック細粒小児用１０％　１００ｍｇ（選）",
+              "url": "/drugs/azithromycin/"
+            },
+            {
+              "slug": "valsartan",
+              "name": "ディオバンＯＤ錠１６０ｍｇ（選）",
+              "url": "/drugs/valsartan/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "テグレトール錠１００ｍｇ（選）",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "morphine",
+              "name": "モルヒネ硫酸塩水和物徐放細粒分包３０ｍｇ「フジモト」",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "pravastatin",
+              "name": "メバロチン錠５　５ｍｇ（選）",
+              "url": "/drugs/pravastatin/"
+            },
+            {
+              "slug": "atenolol",
+              "name": "テノーミン錠５０　５０ｍｇ（選）",
+              "url": "/drugs/atenolol/"
+            },
+            {
+              "slug": "loperamide",
+              "name": "ロペミンカプセル１ｍｇ（選）",
+              "url": "/drugs/loperamide/"
+            },
+            {
+              "slug": "simvastatin",
+              "name": "リポバス錠５　５ｍｇ（選）",
+              "url": "/drugs/simvastatin/"
+            },
+            {
+              "slug": "gefitinib",
+              "name": "イレッサ錠２５０　２５０ｍｇ（選）",
+              "url": "/drugs/gefitinib/"
+            },
+            {
+              "slug": "carvedilol",
+              "name": "アーチスト錠２０ｍｇ（選）",
+              "url": "/drugs/carvedilol/"
+            },
+            {
+              "slug": "capecitabine",
+              "name": "ゼローダ錠３００　３００ｍｇ（選）",
+              "url": "/drugs/capecitabine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "ホリゾン錠５ｍｇ（選）",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "lorazepam",
+              "name": "ワイパックス錠１．０　１ｍｇ（選）",
+              "url": "/drugs/lorazepam/"
+            },
+            {
+              "slug": "propranolol",
+              "name": "インデラル錠１０ｍｇ（選）",
+              "url": "/drugs/propranolol/"
+            },
+            {
+              "slug": "spironolactone",
+              "name": "アルダクトンＡ錠５０ｍｇ（選）",
+              "url": "/drugs/spironolactone/"
+            },
+            {
+              "slug": "metoprolol",
+              "name": "ロプレソール錠４０ｍｇ（選）",
+              "url": "/drugs/metoprolol/"
+            },
+            {
+              "slug": "enalapril",
+              "name": "レニベース錠１０　１０ｍｇ（選）",
+              "url": "/drugs/enalapril/"
+            },
+            {
+              "slug": "lisinopril",
+              "name": "ロンゲス錠２０ｍｇ（選）",
+              "url": "/drugs/lisinopril/"
+            },
+            {
+              "slug": "diltiazem",
+              "name": "ヘルベッサー錠６０　６０ｍｇ（選）",
+              "url": "/drugs/diltiazem/"
+            },
+            {
+              "slug": "amlodipine",
+              "name": "エックスフォージ配合ＯＤ錠（選）",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "clarithromycin",
+              "name": "クラリス錠５０小児用　５０ｍｇ（選）",
+              "url": "/drugs/clarithromycin/"
+            },
+            {
+              "slug": "dexamethasone",
+              "name": "サンテゾーン点眼液（０．１％）（選）",
+              "url": "/drugs/dexamethasone/"
+            },
+            {
+              "slug": "lidocaine",
+              "name": "リドカイン（１８ｍｇ）３０．５ｍｍ×５０．０ｍｍ貼付剤",
+              "url": "/drugs/lidocaine/"
+            },
+            {
+              "slug": "bisoprolol",
+              "name": "メインテート錠５ｍｇ（選）",
+              "url": "/drugs/bisoprolol/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "ミカムロ配合錠ＢＰ（選）",
+              "url": "/drugs/telmisartan/"
+            },
+            {
+              "slug": "rosuvastatin",
+              "name": "クレストールＯＤ錠５ｍｇ（選）",
+              "url": "/drugs/rosuvastatin/"
+            },
+            {
+              "slug": "imatinib",
+              "name": "グリベック錠１００ｍｇ（選）",
+              "url": "/drugs/imatinib/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "プラビックス錠７５ｍｇ（選）",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "sertraline",
+              "name": "ジェイゾロフトＯＤ錠１００ｍｇ（選）",
+              "url": "/drugs/sertraline/"
+            },
+            {
+              "slug": "betamethasone",
+              "name": "リンデロン−Ｖ軟膏０．１２％（選）",
+              "url": "/drugs/betamethasone/"
+            },
+            {
+              "slug": "timolol",
+              "name": "デュオトラバ配合点眼液（選）",
+              "url": "/drugs/timolol/"
+            },
+            {
+              "slug": "diclofenac",
+              "name": "ボルタレンサポ５０ｍｇ（選）",
+              "url": "/drugs/diclofenac/"
+            },
+            {
+              "slug": "budesonide",
+              "name": "シムビコートタービュヘイラー６０吸入（選）",
+              "url": "/drugs/budesonide/"
+            },
+            {
+              "slug": "moxifloxacin",
+              "name": "ベガモックス点眼液０．５％（選）",
+              "url": "/drugs/moxifloxacin/"
+            },
+            {
+              "slug": "verapamil",
+              "name": "ワソラン錠４０ｍｇ（選）",
+              "url": "/drugs/verapamil/"
+            },
+            {
+              "slug": "levofloxacin",
+              "name": "クラビット点眼液１．５％（選）",
+              "url": "/drugs/levofloxacin/"
+            },
+            {
+              "slug": "triamcinolone",
+              "name": "レダコート軟膏０．１％（選）",
+              "url": "/drugs/triamcinolone/"
+            },
+            {
+              "slug": "celecoxib",
+              "name": "セレコックス錠２００ｍｇ（選）",
+              "url": "/drugs/celecoxib/"
+            },
+            {
+              "slug": "ezetimibe",
+              "name": "ゼチーア錠１０ｍｇ（選）",
+              "url": "/drugs/ezetimibe/"
+            },
+            {
+              "slug": "topiramate",
+              "name": "トピナ錠２５ｍｇ（選）",
+              "url": "/drugs/topiramate/"
+            },
+            {
+              "slug": "erlotinib",
+              "name": "エルロチニブ錠１５０ｍｇ「ＮＫ」",
+              "url": "/drugs/erlotinib/"
+            },
+            {
+              "slug": "montelukast",
+              "name": "シングレアＯＤ錠１０ｍｇ（選）",
+              "url": "/drugs/montelukast/"
+            },
+            {
+              "slug": "prednisolone",
+              "name": "プレドネマ注腸２０ｍｇ",
+              "url": "/drugs/prednisolone/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "ラミクタール錠２５ｍｇ（選）",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "hydrochlorothiazide",
+              "name": "プレミネント配合錠ＨＤ（選）",
+              "url": "/drugs/hydrochlorothiazide/"
+            },
+            {
+              "slug": "losartan",
+              "name": "ニューロタン錠５０ｍｇ（選）",
+              "url": "/drugs/losartan/"
+            },
+            {
+              "slug": "latanoprost",
+              "name": "ザラカム配合点眼液（選）",
+              "url": "/drugs/latanoprost/"
+            },
+            {
+              "slug": "clotrimazole",
+              "name": "エンペシドクリーム１％（選）",
+              "url": "/drugs/clotrimazole/"
+            },
+            {
+              "slug": "amoxicillin",
+              "name": "ワイドシリン細粒２０％　２００ｍｇ",
+              "url": "/drugs/amoxicillin/"
+            },
+            {
+              "slug": "ampicillin",
+              "name": "ビクシリンＳ配合錠　（２５０ｍｇ）",
+              "url": "/drugs/ampicillin/"
+            },
+            {
+              "slug": "lamivudine",
+              "name": "エプジコム配合錠（選）",
+              "url": "/drugs/lamivudine/"
+            },
+            {
+              "slug": "warfarin",
+              "name": "ワルファリンＫ細粒０．２％「ＮＳ」",
+              "url": "/drugs/warfarin/"
+            },
+            {
+              "slug": "fenofibrate",
+              "name": "トライコア錠８０ｍｇ（選）",
+              "url": "/drugs/fenofibrate/"
+            },
+            {
+              "slug": "hydrocortisone",
+              "name": "ヘモレックス軟膏",
+              "url": "/drugs/hydrocortisone/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "プラスグレル錠５ｍｇ「ＤＳＥＰ」",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "tramadol",
+              "name": "トラマールＯＤ錠５０ｍｇ（選）",
+              "url": "/drugs/tramadol/"
+            },
+            {
+              "slug": "metronidazole",
+              "name": "メトロニダゾールゲル０．７５％「マルイシ」",
+              "url": "/drugs/metronidazole/"
+            },
+            {
+              "slug": "lactulose",
+              "name": "ラグノスＮＦ経口ゼリー分包１２ｇ　５４．１６７％",
+              "url": "/drugs/lactulose/"
+            },
+            {
+              "slug": "levetiracetam",
+              "name": "レベチラセタム粒状錠５００ｍｇ「サワイ」",
+              "url": "/drugs/levetiracetam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8a0858ddb25f",
+      "title": "ホテルのベッドで寝つきが悪かったり、遠く離れた場所へ旅行した際に眠れなかったりするのは、病気の兆候なのでしょうか？",
+      "published": "2026-11-29T03:41:43+00:00",
+      "summary": "ホテルのベッドで寝つきが悪かったり、遠く離れた場所へ旅行した際に眠れなかったりするのは、病気の兆候なのでしょうか？&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMkxhRHhLVlJFQVpYMi1MUXNKbDJnNjlxZ2lQMThPaFVSWTVlVzNMdzFEamhDYkI3emlYWldEN1RzcVZDTGRNcG5MenJ2TnZQOHRJYnZXWFVoMmZtOW42a0tCcDd0TzBHbDVIMmZmUTZUWUZpcjhPT0FwRVFHVURYTjNTXzBrai1NTTQw?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "f595e5e2ce21",
-      "title": "有効な治療法がない「ヘッドホン・イヤホン難聴」は何よりも予防が大切【気になる医学用語】(家庭画報.com)",
-      "published": "2026-11-28T22:40:01+00:00",
-      "summary": "ゆっくり進行して自覚症状が乏しく、有効な治療法はないのが現状。子どもや若者だけでなく、中高年も注意が必要。",
+      "id": "93b9f3c41bf9",
+      "title": "【高齢者の孤食を防ぐ】団地の敷地内にある《カフェ06》は、シニア世代で大盛況(婦人公論.jp)",
+      "published": "2026-11-29T03:30:38+00:00",
+      "summary": "2024年の国立社会保障・人口問題研究所の調査によると、今後約30年間、高齢者の一人暮らしは増え続けるそう。食卓を囲む相手のいない食事は、孤立を深めるだけでなく、栄養不足を招く懸念も。食を介してみんな",
       "sources": [
         {
           "name": "Yahoo! Japan Life",
-          "link": "https://news.yahoo.co.jp/articles/d5bb5ce7fe427093f4250ebe3891c7a93bf256cd?source=rss"
+          "link": "https://news.yahoo.co.jp/articles/9b38404b9ab2f865bb6a58bf710284eeb6b582d0?source=rss"
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "49bd73d683b0",
+      "title": "診断の正答率はAIが60％、医師は約16％　2030年にも自律型AIの医療が実用化との論文(Forbes JAPAN)",
+      "published": "2026-11-29T03:30:00+00:00",
+      "summary": "医療分野の研究者と起業家が、新たな論文で次のように主張している。最高水準の医療をこれから担うのは、AIと組んで働く医師ではなく、完全に自律して単独で医療を提供するAIモデルだ。早ければ2030年には、",
+      "sources": [
+        {
+          "name": "Yahoo! Japan Life",
+          "link": "https://news.yahoo.co.jp/articles/bda2b4e219fac7eedbaaab88bc6004e61e7ccebf?source=rss"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f9ae71268421",
+      "title": "「毎日が慌ただしく、幸福感がない…」40代ワーママの悩みに、“人生の先輩”からのアドバイス続々(TOKYO FM＋)",
+      "published": "2026-11-29T03:11:22+00:00",
+      "summary": "フリーアナウンサーの住吉美紀がパーソナリティをつとめるTOKYO FMの生ワイドラジオ番組「Blue Ocean」（毎週月曜～金曜 9:00～11:00）。毎週金曜日に放送しているコーナー「沢井製薬",
+      "sources": [
+        {
+          "name": "Yahoo! Japan Life",
+          "link": "https://news.yahoo.co.jp/articles/6df9927e02e63fa3650a71f4fb759479a306cf9d?source=rss"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "10bac09029e0",
+      "title": "無印良品「薬用リンクルスムース」シリーズ発売　シワ改善とシミ予防を同時に実現(FASHIONSNAP)",
+      "published": "2026-11-29T03:00:16+00:00",
+      "summary": "「無印良品」が、シワ改善とシミ予防を同時に叶える薬用スキンケアシリーズ「薬用リンクルスムース」を、全国の無印良品の店舗で発売した。化粧水、乳液、美容液など7アイテムとお試しセットを揃える。【画像】無印",
+      "sources": [
+        {
+          "name": "Yahoo! Japan Life",
+          "link": "https://news.yahoo.co.jp/articles/209935fe16f6633a9e0c15cfa99b5c2fa19c0e33?source=rss"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0d18c1028e1a",
+      "title": "「もしかしてダウン症？」妊婦健診では指摘なし。『なんで、なんで』出産直後の複雑な感情、名前に込めた親の願いと決意【体験談】(たまひよONLINE)",
+      "published": "2026-11-29T02:55:00+00:00",
+      "summary": "野口しおりさん（33歳）は、夫の航さん（37歳）とともに、8歳、6歳、2歳の3人の女の子を育てています。末っ子の菜咲（なさ）ちゃんは、出産後にダウン症候群（以下ダウン症）と診断されました。現在、しおり",
+      "sources": [
+        {
+          "name": "Yahoo! Japan Life",
+          "link": "https://news.yahoo.co.jp/articles/f32c65193ea2b20698d43111fbdbde86b117e2c6?source=rss"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8b624ced4de5",
+      "title": "【闘病】結婚式まで2カ月、告げられた『卵巣がん』ステージ3 幸せの絶頂から一転(メディカルドック)",
+      "published": "2026-11-29T02:01:11+00:00",
+      "summary": "Yさん（仮称）の卵巣にがんが見つかったのは、2024年2月でした。きっかけは、1カ月ほど続いた下腹部の違和感です。頻尿や体重の減少もありました。【本人提供】Yさん闘病中の写真ただ、おなかが出てきたのは",
+      "sources": [
+        {
+          "name": "Yahoo! Japan Science",
+          "link": "https://news.yahoo.co.jp/articles/38d320dce006048f7f2c62ae3df75a9383c497ce?source=rss"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "がん",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "ゾビラックス軟膏５％（選）",
+              "url": "/drugs/acyclovir/"
+            },
+            {
+              "slug": "theophylline",
+              "name": "ユニコン錠１００　１００ｍｇ（選）",
+              "url": "/drugs/theophylline/"
+            },
+            {
+              "slug": "risperidone",
+              "name": "リスパダール錠２ｍｇ（選）",
+              "url": "/drugs/risperidone/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "リウマトレックスカプセル２ｍｇ（選）",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "atorvastatin",
+              "name": "アトーゼット配合錠ＨＤ（選）",
+              "url": "/drugs/atorvastatin/"
+            },
+            {
+              "slug": "cyclosporine",
+              "name": "ネオーラル５０ｍｇカプセル（選）",
+              "url": "/drugs/cyclosporine/"
+            },
+            {
+              "slug": "azithromycin",
+              "name": "ジスロマック細粒小児用１０％　１００ｍｇ（選）",
+              "url": "/drugs/azithromycin/"
+            },
+            {
+              "slug": "valsartan",
+              "name": "ディオバンＯＤ錠１６０ｍｇ（選）",
+              "url": "/drugs/valsartan/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "テグレトール錠１００ｍｇ（選）",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "morphine",
+              "name": "モルヒネ硫酸塩水和物徐放細粒分包３０ｍｇ「フジモト」",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "pravastatin",
+              "name": "メバロチン錠５　５ｍｇ（選）",
+              "url": "/drugs/pravastatin/"
+            },
+            {
+              "slug": "atenolol",
+              "name": "テノーミン錠５０　５０ｍｇ（選）",
+              "url": "/drugs/atenolol/"
+            },
+            {
+              "slug": "loperamide",
+              "name": "ロペミンカプセル１ｍｇ（選）",
+              "url": "/drugs/loperamide/"
+            },
+            {
+              "slug": "simvastatin",
+              "name": "リポバス錠５　５ｍｇ（選）",
+              "url": "/drugs/simvastatin/"
+            },
+            {
+              "slug": "gefitinib",
+              "name": "イレッサ錠２５０　２５０ｍｇ（選）",
+              "url": "/drugs/gefitinib/"
+            },
+            {
+              "slug": "carvedilol",
+              "name": "アーチスト錠２０ｍｇ（選）",
+              "url": "/drugs/carvedilol/"
+            },
+            {
+              "slug": "capecitabine",
+              "name": "ゼローダ錠３００　３００ｍｇ（選）",
+              "url": "/drugs/capecitabine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "ホリゾン錠５ｍｇ（選）",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "lorazepam",
+              "name": "ワイパックス錠１．０　１ｍｇ（選）",
+              "url": "/drugs/lorazepam/"
+            },
+            {
+              "slug": "propranolol",
+              "name": "インデラル錠１０ｍｇ（選）",
+              "url": "/drugs/propranolol/"
+            },
+            {
+              "slug": "spironolactone",
+              "name": "アルダクトンＡ錠５０ｍｇ（選）",
+              "url": "/drugs/spironolactone/"
+            },
+            {
+              "slug": "metoprolol",
+              "name": "ロプレソール錠４０ｍｇ（選）",
+              "url": "/drugs/metoprolol/"
+            },
+            {
+              "slug": "enalapril",
+              "name": "レニベース錠１０　１０ｍｇ（選）",
+              "url": "/drugs/enalapril/"
+            },
+            {
+              "slug": "lisinopril",
+              "name": "ロンゲス錠２０ｍｇ（選）",
+              "url": "/drugs/lisinopril/"
+            },
+            {
+              "slug": "diltiazem",
+              "name": "ヘルベッサー錠６０　６０ｍｇ（選）",
+              "url": "/drugs/diltiazem/"
+            },
+            {
+              "slug": "amlodipine",
+              "name": "エックスフォージ配合ＯＤ錠（選）",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "clarithromycin",
+              "name": "クラリス錠５０小児用　５０ｍｇ（選）",
+              "url": "/drugs/clarithromycin/"
+            },
+            {
+              "slug": "dexamethasone",
+              "name": "サンテゾーン点眼液（０．１％）（選）",
+              "url": "/drugs/dexamethasone/"
+            },
+            {
+              "slug": "lidocaine",
+              "name": "リドカイン（１８ｍｇ）３０．５ｍｍ×５０．０ｍｍ貼付剤",
+              "url": "/drugs/lidocaine/"
+            },
+            {
+              "slug": "bisoprolol",
+              "name": "メインテート錠５ｍｇ（選）",
+              "url": "/drugs/bisoprolol/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "ミカムロ配合錠ＢＰ（選）",
+              "url": "/drugs/telmisartan/"
+            },
+            {
+              "slug": "rosuvastatin",
+              "name": "クレストールＯＤ錠５ｍｇ（選）",
+              "url": "/drugs/rosuvastatin/"
+            },
+            {
+              "slug": "imatinib",
+              "name": "グリベック錠１００ｍｇ（選）",
+              "url": "/drugs/imatinib/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "プラビックス錠７５ｍｇ（選）",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "sertraline",
+              "name": "ジェイゾロフトＯＤ錠１００ｍｇ（選）",
+              "url": "/drugs/sertraline/"
+            },
+            {
+              "slug": "betamethasone",
+              "name": "リンデロン−Ｖ軟膏０．１２％（選）",
+              "url": "/drugs/betamethasone/"
+            },
+            {
+              "slug": "timolol",
+              "name": "デュオトラバ配合点眼液（選）",
+              "url": "/drugs/timolol/"
+            },
+            {
+              "slug": "diclofenac",
+              "name": "ボルタレンサポ５０ｍｇ（選）",
+              "url": "/drugs/diclofenac/"
+            },
+            {
+              "slug": "budesonide",
+              "name": "シムビコートタービュヘイラー６０吸入（選）",
+              "url": "/drugs/budesonide/"
+            },
+            {
+              "slug": "moxifloxacin",
+              "name": "ベガモックス点眼液０．５％（選）",
+              "url": "/drugs/moxifloxacin/"
+            },
+            {
+              "slug": "verapamil",
+              "name": "ワソラン錠４０ｍｇ（選）",
+              "url": "/drugs/verapamil/"
+            },
+            {
+              "slug": "levofloxacin",
+              "name": "クラビット点眼液１．５％（選）",
+              "url": "/drugs/levofloxacin/"
+            },
+            {
+              "slug": "triamcinolone",
+              "name": "レダコート軟膏０．１％（選）",
+              "url": "/drugs/triamcinolone/"
+            },
+            {
+              "slug": "celecoxib",
+              "name": "セレコックス錠２００ｍｇ（選）",
+              "url": "/drugs/celecoxib/"
+            },
+            {
+              "slug": "ezetimibe",
+              "name": "ゼチーア錠１０ｍｇ（選）",
+              "url": "/drugs/ezetimibe/"
+            },
+            {
+              "slug": "topiramate",
+              "name": "トピナ錠２５ｍｇ（選）",
+              "url": "/drugs/topiramate/"
+            },
+            {
+              "slug": "erlotinib",
+              "name": "エルロチニブ錠１５０ｍｇ「ＮＫ」",
+              "url": "/drugs/erlotinib/"
+            },
+            {
+              "slug": "montelukast",
+              "name": "シングレアＯＤ錠１０ｍｇ（選）",
+              "url": "/drugs/montelukast/"
+            },
+            {
+              "slug": "prednisolone",
+              "name": "プレドネマ注腸２０ｍｇ",
+              "url": "/drugs/prednisolone/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "ラミクタール錠２５ｍｇ（選）",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "hydrochlorothiazide",
+              "name": "プレミネント配合錠ＨＤ（選）",
+              "url": "/drugs/hydrochlorothiazide/"
+            },
+            {
+              "slug": "losartan",
+              "name": "ニューロタン錠５０ｍｇ（選）",
+              "url": "/drugs/losartan/"
+            },
+            {
+              "slug": "latanoprost",
+              "name": "ザラカム配合点眼液（選）",
+              "url": "/drugs/latanoprost/"
+            },
+            {
+              "slug": "clotrimazole",
+              "name": "エンペシドクリーム１％（選）",
+              "url": "/drugs/clotrimazole/"
+            },
+            {
+              "slug": "amoxicillin",
+              "name": "ワイドシリン細粒２０％　２００ｍｇ",
+              "url": "/drugs/amoxicillin/"
+            },
+            {
+              "slug": "ampicillin",
+              "name": "ビクシリンＳ配合錠　（２５０ｍｇ）",
+              "url": "/drugs/ampicillin/"
+            },
+            {
+              "slug": "lamivudine",
+              "name": "エプジコム配合錠（選）",
+              "url": "/drugs/lamivudine/"
+            },
+            {
+              "slug": "warfarin",
+              "name": "ワルファリンＫ細粒０．２％「ＮＳ」",
+              "url": "/drugs/warfarin/"
+            },
+            {
+              "slug": "fenofibrate",
+              "name": "トライコア錠８０ｍｇ（選）",
+              "url": "/drugs/fenofibrate/"
+            },
+            {
+              "slug": "hydrocortisone",
+              "name": "ヘモレックス軟膏",
+              "url": "/drugs/hydrocortisone/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "プラスグレル錠５ｍｇ「ＤＳＥＰ」",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "tramadol",
+              "name": "トラマールＯＤ錠５０ｍｇ（選）",
+              "url": "/drugs/tramadol/"
+            },
+            {
+              "slug": "metronidazole",
+              "name": "メトロニダゾールゲル０．７５％「マルイシ」",
+              "url": "/drugs/metronidazole/"
+            },
+            {
+              "slug": "lactulose",
+              "name": "ラグノスＮＦ経口ゼリー分包１２ｇ　５４．１６７％",
+              "url": "/drugs/lactulose/"
+            },
+            {
+              "slug": "levetiracetam",
+              "name": "レベチラセタム粒状錠５００ｍｇ「サワイ」",
+              "url": "/drugs/levetiracetam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7666a97f07b1",
+      "title": "患者はマグネシウムを不眠症の「奇跡の治療法」と考えている。医師は緊急の警告を発した。",
+      "published": "2026-11-29T01:22:45+00:00",
+      "summary": "患者はマグネシウムを不眠症の「奇跡の治療法」と考えている。医師は緊急の警告を発した。&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM21WTzR0OF92c1ljbkluSW1faFd3TEhVdllTMnQ1bkVFNUxFeTUxWVh3WW1URmxTX3FxZVdsRG9pTS16UWlVdE5BNVlOSDc1VS1kRUttdGlKZTFrckNsV1RlcENsT21WelFkcjBSSnVGOENWS2Y2Q0dITVRocHp4SDh5UmhscWlJOGlsbVBTNmhwaUJHQndJ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "1066b1b9ed46",
+      "title": "心筋梗塞や脳卒中の予兆、発症30年前から出現　英エディンバラ大など研究",
+      "published": "2026-11-29T01:05:21+00:00",
+      "summary": "心筋梗塞や脳卒中の予兆、発症30年前から出現 英エディンバラ大など研究&nbsp;&nbsp;Infoseek",
+      "sources": [
+        {
+          "name": "Infoseek",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TT0lVdXpaY1NVYk9TcF9KX2dPNDR6LU1pOXpGeHhITkpabGtjWlVpVFhVWlgxZXhreEc3cnBnaTRET0JFSWJwb3JkcVRzdlF1Y3lyWW51cnR3U3U4RnEwckU2ZWp4OWI2dGVsTWctWGd5dWvSAXhBVV95cUxOSUZwZFRHQXBCaV80dFl0aWhyY3ZPNjJhSEZ5amJhZTU5dDVqUkozSEp3aFZEWEh1aDhVX1NMSkJaWTRyY3lXcC1DcjlYeEYtQ3ljT3RqX1c5eGdaRTFCdXdXc21BZEdEd3Jnc1FNMy1UVmJiejVlNFM?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "myocardial infarction",
+          "keyword": "心筋梗塞",
+          "related_drugs": [
+            {
+              "slug": "atenolol",
+              "name": "テノーミン錠５０　５０ｍｇ（選）",
+              "url": "/drugs/atenolol/"
+            },
+            {
+              "slug": "metoprolol",
+              "name": "ロプレソール錠４０ｍｇ（選）",
+              "url": "/drugs/metoprolol/"
+            },
+            {
+              "slug": "lisinopril",
+              "name": "ロンゲス錠２０ｍｇ（選）",
+              "url": "/drugs/lisinopril/"
+            },
+            {
+              "slug": "amlodipine",
+              "name": "エックスフォージ配合ＯＤ錠（選）",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "ミカムロ配合錠ＢＰ（選）",
+              "url": "/drugs/telmisartan/"
+            },
+            {
+              "slug": "warfarin",
+              "name": "ワルファリンＫ細粒０．２％「ＮＳ」",
+              "url": "/drugs/warfarin/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "プラスグレル錠５ｍｇ「ＤＳＥＰ」",
+              "url": "/drugs/prasugrel/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "脳卒中",
+          "related_drugs": [
+            {
+              "slug": "atorvastatin",
+              "name": "アトーゼット配合錠ＨＤ（選）",
+              "url": "/drugs/atorvastatin/"
+            },
+            {
+              "slug": "valsartan",
+              "name": "ディオバンＯＤ錠１６０ｍｇ（選）",
+              "url": "/drugs/valsartan/"
+            },
+            {
+              "slug": "pravastatin",
+              "name": "メバロチン錠５　５ｍｇ（選）",
+              "url": "/drugs/pravastatin/"
+            },
+            {
+              "slug": "simvastatin",
+              "name": "リポバス錠５　５ｍｇ（選）",
+              "url": "/drugs/simvastatin/"
+            },
+            {
+              "slug": "enalapril",
+              "name": "レニベース錠１０　１０ｍｇ（選）",
+              "url": "/drugs/enalapril/"
+            },
+            {
+              "slug": "lisinopril",
+              "name": "ロンゲス錠２０ｍｇ（選）",
+              "url": "/drugs/lisinopril/"
+            },
+            {
+              "slug": "diltiazem",
+              "name": "ヘルベッサー錠６０　６０ｍｇ（選）",
+              "url": "/drugs/diltiazem/"
+            },
+            {
+              "slug": "amlodipine",
+              "name": "エックスフォージ配合ＯＤ錠（選）",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "ミカムロ配合錠ＢＰ（選）",
+              "url": "/drugs/telmisartan/"
+            },
+            {
+              "slug": "rosuvastatin",
+              "name": "クレストールＯＤ錠５ｍｇ（選）",
+              "url": "/drugs/rosuvastatin/"
+            },
+            {
+              "slug": "verapamil",
+              "name": "ワソラン錠４０ｍｇ（選）",
+              "url": "/drugs/verapamil/"
+            },
+            {
+              "slug": "losartan",
+              "name": "ニューロタン錠５０ｍｇ（選）",
+              "url": "/drugs/losartan/"
+            },
+            {
+              "slug": "warfarin",
+              "name": "ワルファリンＫ細粒０．２％「ＮＳ」",
+              "url": "/drugs/warfarin/"
+            },
+            {
+              "slug": "tadalafil",
+              "name": "ザルティア錠５ｍｇ（選）",
+              "url": "/drugs/tadalafil/"
+            },
+            {
+              "slug": "fenofibrate",
+              "name": "トライコア錠８０ｍｇ（選）",
+              "url": "/drugs/fenofibrate/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "プラスグレル錠５ｍｇ「ＤＳＥＰ」",
+              "url": "/drugs/prasugrel/"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "74999292130e",
@@ -59,71 +959,6 @@
           ]
         }
       ]
-    },
-    {
-      "id": "d2a7d110ceb3",
-      "title": "肌がしぼんできたら美容医療に頼るべき？プロが教える、5万円超のディオールと美容施術の使い分け(VOCE)",
-      "published": "2026-11-28T22:30:12+00:00",
-      "summary": "今シーズン、大豊作の高額コスメ。課金額は美容医療クラスとなるため、どっちがいいのか気になるところ。そこで美肌ドクター陣が肌やニーズに合わせた最適解を指南！",
-      "sources": [
-        {
-          "name": "Yahoo! Japan Life",
-          "link": "https://news.yahoo.co.jp/articles/6c8c5b0648ff24754ca041b7a53cba89c6a846ef?source=rss"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "0e1cbdd762e0",
-      "title": "生後3カ月の子犬→病気を乗り越え17年後……　現在の姿に「可愛らしさは永遠」「この子の歴史を感じます」(ねとらぼ)",
-      "published": "2026-11-28T22:20:00+00:00",
-      "summary": "生後3カ月の子犬、17年後の姿と比べてみると……。年を重ねたワンコのビフォーアフター写真がThreadsに投稿されました。記事執筆時点でこの投稿の表示数は7万5000回を突破、“いいね”は6100件を",
-      "sources": [
-        {
-          "name": "Yahoo! Japan Life",
-          "link": "https://news.yahoo.co.jp/articles/5b5a642ab55df786c3e10afddb045903ee683fe6?source=rss"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "fc3312ec54a9",
-      "title": "長寿の秘密を探ったら､ヤバすぎる実態が判明…100歳以上が全国の約3倍｢京丹後｣の高齢者たちのビックリ生活(プレジデントオンライン)",
-      "published": "2026-11-28T22:15:44+00:00",
-      "summary": "人口当たりの100歳以上の人が全国平均の約3倍いる京都府京丹後市。その一帯で、京都府立医科大学の内藤裕二教授は高齢者の食事や腸内細菌を調べてきた。食事に加えて日々の活動を見てみると、高齢者が体を動かす",
-      "sources": [
-        {
-          "name": "Yahoo! Japan Life",
-          "link": "https://news.yahoo.co.jp/articles/9575775c7a67e84f6e0fb16ca77d467d40b0bea3?source=rss"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "f2039dabb573",
-      "title": "【ユニクロ】47都道府県ごとデザインに「これは欲しい（ハート）」…の声！　ご当地キティで自分グッズ(LASISA)",
-      "published": "2026-11-28T22:15:00+00:00",
-      "summary": "ユニクロが2026年11月29日（日）までに、X（旧ツイッター）公式アカウントで「47都道府県の魅力をご当地キティで再発見」と題した投稿を公開。北海道から沖縄まで、各地域のユニクロ店舗でしか購入できな",
-      "sources": [
-        {
-          "name": "Yahoo! Japan Life",
-          "link": "https://news.yahoo.co.jp/articles/fe9dd7092dde0467462146eb85f41f844bc6b029?source=rss"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "9ac84e8b1a82",
-      "title": "夫の月収100万円なのに生活費は2万円…ゴルフ三昧の夫に悩む妻へ、現役弁護士などからのアドバイス、体験談続々(TOKYO FM＋)",
-      "published": "2026-11-28T22:10:49+00:00",
-      "summary": "フリーアナウンサーの住吉美紀がパーソナリティをつとめるTOKYO FMの生ワイドラジオ番組「Blue Ocean」（毎週月曜～金曜 9:00～11:00）。毎週金曜日に放送しているコーナー「沢井製薬",
-      "sources": [
-        {
-          "name": "Yahoo! Japan Life",
-          "link": "https://news.yahoo.co.jp/articles/f94d6096afca5a6b28be8c5e08bef53466e90a58?source=rss"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "c2c4e947ebe2",
@@ -620,6 +1455,126 @@
       "matched_keywords": []
     },
     {
+      "id": "5ea8967d8e38",
+      "title": "女性は閉経でリスク上昇》自覚症状ゼロで進む「慢性腎臓病」の恐怖 見逃してはいけない初期サインと、透析を回避する食事・運動・最新治療（介護ポストセブン",
+      "published": "2026-11-28T07:15:00+00:00",
+      "summary": "女性は閉経でリスク上昇》自覚症状ゼロで進む「慢性腎臓病」の恐怖 見逃してはいけない初期サインと、透析を回避する食事・運動・最新治療（介護ポストセブン&nbsp;&nbsp;Yahoo!ニュース「腎臓に負担をかけない運動は？」「腎移植の短所とは？」名医が回答！&nbsp;&nbsp;日経Gooday「このままでは透析に」 国民病の慢性腎臓病、届かぬ健康診断の警告&nbsp;&nbsp;日本経済新聞「高血圧だと腎臓病になりやすい？」「食品添加物はなぜ腎臓に悪い」名医が回答！&nbsp;&nbsp;日経Gooday",
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSlZzOXBQeEU5OW15N2RBYjZjN1hobUtiTllibWV2eEdrMnBBZGFyaVpCMFJhU01fcFlsMEF5NE5DQjhYcGthSGI1NHNaUnA3UGtNU0U4T0hmcXZMUEVTYUZaUUxodWhrN2t6ekxXT2ZlUUg2Wml2VUJMeUJzNF8tcE1EYkthbk9V?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "高血圧",
+          "related_drugs": [
+            {
+              "slug": "nifedipine",
+              "name": "アダラートＣＲ錠４０ｍｇ（選）",
+              "url": "/drugs/nifedipine/"
+            },
+            {
+              "slug": "amlodipine",
+              "name": "エックスフォージ配合ＯＤ錠（選）",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "diltiazem",
+              "name": "ヘルベッサー錠６０　６０ｍｇ（選）",
+              "url": "/drugs/diltiazem/"
+            },
+            {
+              "slug": "timolol",
+              "name": "デュオトラバ配合点眼液（選）",
+              "url": "/drugs/timolol/"
+            },
+            {
+              "slug": "verapamil",
+              "name": "ワソラン錠４０ｍｇ（選）",
+              "url": "/drugs/verapamil/"
+            },
+            {
+              "slug": "hydrochlorothiazide",
+              "name": "プレミネント配合錠ＨＤ（選）",
+              "url": "/drugs/hydrochlorothiazide/"
+            },
+            {
+              "slug": "losartan",
+              "name": "ニューロタン錠５０ｍｇ（選）",
+              "url": "/drugs/losartan/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "ミカムロ配合錠ＢＰ（選）",
+              "url": "/drugs/telmisartan/"
+            },
+            {
+              "slug": "valsartan",
+              "name": "ディオバンＯＤ錠１６０ｍｇ（選）",
+              "url": "/drugs/valsartan/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "chronic kidney disease",
+          "keyword": "慢性腎臓病",
+          "related_drugs": [
+            {
+              "slug": "pravastatin",
+              "name": "メバロチン錠５　５ｍｇ（選）",
+              "url": "/drugs/pravastatin/"
+            },
+            {
+              "slug": "enalapril",
+              "name": "レニベース錠１０　１０ｍｇ（選）",
+              "url": "/drugs/enalapril/"
+            },
+            {
+              "slug": "lisinopril",
+              "name": "ロンゲス錠２０ｍｇ（選）",
+              "url": "/drugs/lisinopril/"
+            },
+            {
+              "slug": "amlodipine",
+              "name": "エックスフォージ配合ＯＤ錠（選）",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "ミカムロ配合錠ＢＰ（選）",
+              "url": "/drugs/telmisartan/"
+            },
+            {
+              "slug": "rosuvastatin",
+              "name": "クレストールＯＤ錠５ｍｇ（選）",
+              "url": "/drugs/rosuvastatin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "menopause",
+          "keyword": "閉経",
+          "related_drugs": [
+            {
+              "slug": "clotrimazole",
+              "name": "エンペシドクリーム１％（選）",
+              "url": "/drugs/clotrimazole/"
+            },
+            {
+              "slug": "metronidazole",
+              "name": "メトロニダゾールゲル０．７５％「マルイシ」",
+              "url": "/drugs/metronidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "eaac0fdda013",
       "title": "2型糖尿病患者は、アルツハイマー病を発症するリスクが高い。",
       "published": "2026-11-28T06:45:40+00:00",
@@ -682,27 +1637,27 @@
       "matched_keywords": []
     },
     {
-      "id": "a79bd0e9ad11",
-      "title": "まれな自己免疫疾患により、まぶたの腫れと唾液腺の肥大が見られる子供たち。",
-      "published": "2026-11-28T04:40:45+00:00",
-      "summary": "まれな自己免疫疾患により、まぶたの腫れと唾液腺の肥大が見られる子供たち。&nbsp;&nbsp;Vietnam.vn",
+      "id": "7002c19c6e49",
+      "title": "細菌感染の蚊でデング熱が68%減少 ブラジルでの取り組みが新たな感染症対策として注目それる",
+      "published": "2026-11-28T06:05:00+00:00",
+      "summary": "細菌感染の蚊でデング熱が68%減少 ブラジルでの取り組みが新たな感染症対策として注目それる&nbsp;&nbsp;UQライフ",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVVhsTzl4T2U3MlBhRFJiVUU0UHBLWWZzMUFhM0xFSGl3Y2Z6UVpYWEZuenRsVlU1X1JOSjJaTHFub0p5YzhUTXB0ZFRFMi1SeGlzM1p5X3dMcG01ZEduaW1uVWxkc284Z1BuYWFCZEx1TWt3Sll0VmZ0SWRNVFV5Q2xQeWdEaVdqYlN1bGVhTmwtZUpOaEE?oc=5"
+          "name": "UQライフ",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTE5mV012S2VndVJ0N1BOZGx0NHFCY2VNdlNhY1JhZ0pLSURzcVZ5enUwTmpyLWlhNHk1cU9wTGxfZEI5Wmk3NEpud3NfNDhnRElRR3lHbFZCdVBLNzRZT2I2VldVY1FBVldIZTNXeUd2b29KWDB6enZIeXBBUnlqaA?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "575943503974",
-      "title": "自然分娩で三つ子を出産したお母さんへの、病院からの特別な贈り物。",
-      "published": "2026-11-28T03:56:09+00:00",
-      "summary": "自然分娩で三つ子を出産したお母さんへの、病院からの特別な贈り物。&nbsp;&nbsp;Vietnam.vn",
+      "id": "6eac587bc4b2",
+      "title": "エボラウイルスのブンディブギョ株に対するワクチンの最初の臨床試験がアフリカで進行中である。",
+      "published": "2026-11-28T03:33:39+00:00",
+      "summary": "エボラウイルスのブンディブギョ株に対するワクチンの最初の臨床試験がアフリカで進行中である。&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUzU1UzdBMkdndEplSHEwRGNBUy1WcjRmd01SVFhFNDVYNUdoM21sbWYtOGFYWmdBcDROUzZTYjU3TlNuYkZNd3R5a09uTzJkUFJ3aHBYeTJOOEVyTmpfM1BMOGJ3RWlPcFRMNXc2Nzltc0FxRDlvMmtZZzdsd1k1TWU4UUtIWGxlMmppX25VU3d1QlBzM0gwYw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORUZTMllFTl93TzFKQV9pN1JBa1RSZWtnRml4Tzg4OHE0Wnh5ckpyclJNVTdhSDBfbWc1MUcwZUd1a3FPZ0s3THd6RDlob2pQdnhkNVdnQS1kWGVNWUFQNmZfWVNHckpnYzRqYUQ5T01oUFZoc09IRmRGejE3Z1h1ZlRzYk10bjh0ZGhQZEhJTzU3cFlKUmh1NENZRXFBZnlETmRxX3F3?oc=5"
         }
       ],
       "matched_keywords": []
@@ -747,50 +1702,6 @@
       "matched_keywords": []
     },
     {
-      "id": "1df1f5ba1166",
-      "title": "HIV・梅毒検査500円で 12月1日 世界エイズデー 来月25日まで、沖縄県内6カ所（琉球新報）",
-      "published": "2026-11-28T01:51:25+00:00",
-      "summary": "HIV・梅毒検査500円で 12月1日 世界エイズデー 来月25日まで、沖縄県内6カ所（琉球新報）&nbsp;&nbsp;Yahoo!ニュースエイズ・性感染症の無料検査 12月1日に群馬・高崎市 検査の滞在時間を大幅短縮へ あす27日まで申し込み&nbsp;&nbsp;上毛新聞電子版エイズ防止 大学祭で啓発 国際ソロプチミスト焼津&nbsp;&nbsp;静岡新聞DIGITALエイズ（AIDS） 症状なく進行し免疫が低下 予防に加え重要な早期発見【白鷗大・岡田教授が解説】 人と社会と感染症（39）&nbsp;&nbsp;47NEWS【医療機関の皆様へ】HIV検査の協力依頼について&nbsp;&nbsp;札幌市",
-      "sources": [
-        {
-          "name": "Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvT3JDc3ZjWW1kRnlXQkVMWXlWVURfT2UzUUttNDNhdWtlQXk1NVg3VlpqMVJxajZjQzhlOFVkb3ByQXJLNzEyOUM2U29BNE12YUN2Nk4yTUpVTHBQVUN3aE0wd0FUaTE4Zy04T0VWWHlicFlLcHhGel9qTnliVVk?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "AIDS",
-          "keyword": "AIDS",
-          "related_drugs": [
-            {
-              "slug": "pravastatin",
-              "name": "メバロチン錠５　５ｍｇ（選）",
-              "url": "/drugs/pravastatin/"
-            },
-            {
-              "slug": "lamivudine",
-              "name": "エプジコム配合錠（選）",
-              "url": "/drugs/lamivudine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "63790b49cea8",
-      "title": "「マンジャロ」で“視力低下の恐れ”って本当？ 使用中の人が注意すべきサインとは【糖尿病専門医が解説】 - au Webポータル",
-      "published": "2026-11-27T23:15:00+00:00",
-      "summary": "「マンジャロ」で“視力低下の恐れ”って本当？ 使用中の人が注意すべきサインとは【糖尿病専門医が解説】&nbsp;&nbsp;au Webポータル「マンジャロ」で“視力低下の恐れ”って本当？ 使用中の人が注意すべきサインとは【糖尿病専門医が解説】（オトナンサー）&nbsp;&nbsp;Yahoo!ニュース",
-      "sources": [
-        {
-          "name": "au Webポータル",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54Ui1aUXBHdWtkZjZoWm1TMjJrUkE2MldLeTFrcUpsNVNnVlEyZlZLQVlScG12bVBuV1h5c0RGd0hhSGJQbkcwTDVhdWsyM2JLSlMxRk1DTFUxNUVFdlVZVTJYRDBOVGlTSkRuVjNB?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "6935ddb388df",
       "title": "5万件のAGA治療医が明かす“薄毛の真犯人”「頭皮を柔らかくすれば生える」は正しくない？激辛食やストレスは関係する？",
       "published": "2026-11-27T23:00:40+00:00",
@@ -807,24 +1718,11 @@
       "id": "8d582cf97be3",
       "title": "米国で麻疹の排除認定が失効、エボラ出血熱は封じ込められず、パキロビッドの長期COVID効果はほぼ立証されず＝グリフィン氏 - BigGo ファイナンス",
       "published": "2026-11-27T21:08:00+00:00",
-      "summary": "米国で麻疹の排除認定が失効、エボラ出血熱は封じ込められず、パキロビッドの長期COVID効果はほぼ立証されず＝グリフィン氏&nbsp;&nbsp;BigGo ファイナンス世界のはしか死者数、過去最少に 2000年比91％減 WHO公表&nbsp;&nbsp;毎日新聞世界のはしか死者数、25年は約7.2万人と過去最少＝ＷＨＯ（ロイター）&nbsp;&nbsp;Yahoo!ニュース第338回 麻しん排除認定失う、米国のワクチン接種低下が深刻｜連載企画｜CareNet.com&nbsp;&nbsp;CareNet.com",
+      "summary": "米国で麻疹の排除認定が失効、エボラ出血熱は封じ込められず、パキロビッドの長期COVID効果はほぼ立証されず＝グリフィン氏&nbsp;&nbsp;BigGo ファイナンス第338回 麻しん排除認定失う、米国のワクチン接種低下が深刻｜連載企画｜CareNet.com&nbsp;&nbsp;CareNet.com米はしか関連死、今年9人に 感染者35年ぶり高水準（ロイター）&nbsp;&nbsp;Yahoo!ニュース",
       "sources": [
         {
           "name": "BigGo ファイナンス",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1udHYxSVJ0Tmx2N1I0RUtlRGVnVDgtdDNlcldWcTViNEc3ZnpUMkdhMWZVak1DODUtRUhWUk16eGYtQ1RYLUFXVzhsRTZ1NEZoc202SGsxOVp0QQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "7dc9c06b24ab",
-      "title": "細菌感染の蚊でデング熱が68%減少 ブラジルでの取り組みが新たな感染症対策として注目それる｜もぎたて海外仰天ニュース",
-      "published": "2026-11-27T21:00:00+00:00",
-      "summary": "細菌感染の蚊でデング熱が68%減少 ブラジルでの取り組みが新たな感染症対策として注目それる｜もぎたて海外仰天ニュース&nbsp;&nbsp;日刊ゲンダイDIGITAL",
-      "sources": [
-        {
-          "name": "日刊ゲンダイDIGITAL",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5GQ3g2Z0F3bC01VTQwNHRwZU5naUtmZ05fa0ZUMzFQWDBsXzZORVBqRDY2Vm04eVV2Y1FmRzdyYS1hNWRGaVcyNnEwVkpBbHB4RXpYN2Z6T2NYdVpZTGlhNTVqZG9KQQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -925,6 +1823,37 @@
               "slug": "prasugrel",
               "name": "プラスグレル錠５ｍｇ「ＤＳＥＰ」",
               "url": "/drugs/prasugrel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd08e8a3396e",
+      "title": "ＨＩＶ・梅毒検査５００円で １２月１日 世界エイズデー 来月２５日まで、県内６カ所",
+      "published": "2026-11-27T20:00:00+00:00",
+      "summary": "ＨＩＶ・梅毒検査５００円で １２月１日 世界エイズデー 来月２５日まで、県内６カ所&nbsp;&nbsp;琉球新報デジタルエイズ・性感染症の無料検査 12月1日に群馬・高崎市 検査の滞在時間を大幅短縮へ あす27日まで申し込み&nbsp;&nbsp;上毛新聞電子版エイズ防止 大学祭で啓発 国際ソロプチミスト焼津&nbsp;&nbsp;静岡新聞DIGITALエイズ（AIDS） 症状なく進行し免疫が低下 予防に加え重要な早期発見【白鷗大・岡田教授が解説】 人と社会と感染症（39）&nbsp;&nbsp;47NEWS【医療機関の皆様へ】HIV検査の協力依頼について&nbsp;&nbsp;札幌市",
+      "sources": [
+        {
+          "name": "琉球新報デジタル",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4taUZFTVhMRVh2SUwwcy1uYkc4d0llemVmSHJBZVR2aXpCY0JxOWNNTS1qNEw1MktaZWZhNTZxUTMwUlRPd2tUV0JDSkRWVEw4OG0wbi01X19Tczd0S3BOaw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "AIDS",
+          "keyword": "AIDS",
+          "related_drugs": [
+            {
+              "slug": "pravastatin",
+              "name": "メバロチン錠５　５ｍｇ（選）",
+              "url": "/drugs/pravastatin/"
+            },
+            {
+              "slug": "lamivudine",
+              "name": "エプジコム配合錠（選）",
+              "url": "/drugs/lamivudine/"
             }
           ]
         }
@@ -1680,50 +2609,66 @@
       ]
     },
     {
-      "id": "ad7a8e0058fd",
-      "title": "【医師に聞くインフルエンザ対策】今すぐ始めて！喉のバリア機能の守り方",
-      "published": "2026-11-27T12:00:00+00:00",
-      "summary": "【医師に聞くインフルエンザ対策】今すぐ始めて！喉のバリア機能の守り方&nbsp;&nbsp;Infoseek感染症対策 日常の“のど”ケアが重要!（ABA青森朝日放送）&nbsp;&nbsp;Yahoo!ニュース冬の健康管理、カギを握るのは「のど免疫」！？ 最新研究で見えた\"新しいのどケア\"とは&nbsp;&nbsp;読売新聞《冬の体調管理に新常識？》実は“のど”に集まっていた免疫細胞の司令塔、注目成分「ラクトフェリン」との意外な関係&nbsp;&nbsp;NEWSポストセブン【医師に聞くインフルエンザ対策】今すぐ始めて！喉のバリア機能の守り方（HALMEK up）&nbsp;&nbsp;Yahoo!ニュース",
+      "id": "2df9d65f2071",
+      "title": "プロジェクト1816：腎不全患者のための在宅治療機会の拡大",
+      "published": "2026-11-27T11:10:04+00:00",
+      "summary": "プロジェクト1816：腎不全患者のための在宅治療機会の拡大&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Infoseek",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkUDNhd0NORW5kNDZsRHl3eGRKOXZkMkVXNWNTWkhOZnFPb1dtdjAyQW9RQVlSX0ZjS1djUGROMzNrZW9fUjFtWlNpYWtLS1d4R1ZmY0JiZXVQZmxFemFWZEZWdHBOZzdw?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPR040TFQxTlBVZU9xekJwa2EzODY5NnNPOU5BSjFGZkhNVDZFd1M0VEF2ekdMWndvVi1ZMkFsMnhrRXl0NHNvbGRLWFdiUGRCbVJ3N0dGYlF2dTl6VzZJa2hWczVkczF6YXJQRFliU0s5dGJjVlRJQ2FQc3lBYjJoYURob0lldGMtQVZacTlYbHlUeVNSOUNj?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "influenza",
-          "keyword": "インフルエンザ",
+          "name": "chronic kidney disease",
+          "keyword": "腎不全",
           "related_drugs": [
             {
-              "slug": "oseltamivir",
-              "name": "タミフルドライシロップ３％（選）",
-              "url": "/drugs/oseltamivir/"
+              "slug": "pravastatin",
+              "name": "メバロチン錠５　５ｍｇ（選）",
+              "url": "/drugs/pravastatin/"
+            },
+            {
+              "slug": "enalapril",
+              "name": "レニベース錠１０　１０ｍｇ（選）",
+              "url": "/drugs/enalapril/"
+            },
+            {
+              "slug": "lisinopril",
+              "name": "ロンゲス錠２０ｍｇ（選）",
+              "url": "/drugs/lisinopril/"
+            },
+            {
+              "slug": "amlodipine",
+              "name": "エックスフォージ配合ＯＤ錠（選）",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "ミカムロ配合錠ＢＰ（選）",
+              "url": "/drugs/telmisartan/"
+            },
+            {
+              "slug": "rosuvastatin",
+              "name": "クレストールＯＤ錠５ｍｇ（選）",
+              "url": "/drugs/rosuvastatin/"
             }
           ]
         }
       ]
     },
     {
-      "id": "9f36b7d7eaad",
-      "title": "ウガンダ、ブンディブギョ・エボラに対するmRNAワクチンのアフリカ初の臨床試験を開始",
-      "published": "2026-11-27T10:02:00+00:00",
-      "summary": "ウガンダ、ブンディブギョ・エボラに対するmRNAワクチンのアフリカ初の臨床試験を開始&nbsp;&nbsp;Mezha.net",
+      "id": "f20741ac834b",
+      "title": "ネアンデルタール人のDNAが現代人の脳にもたらす意外なメリット、統合失調症リスクが低下（ナショナル ジオグラフィック日本版）",
+      "published": "2026-11-27T09:33:18+00:00",
+      "summary": "ネアンデルタール人のDNAが現代人の脳にもたらす意外なメリット、統合失調症リスクが低下（ナショナル ジオグラフィック日本版）&nbsp;&nbsp;Yahoo!ニュースGoogle ニュースで見出しと意見をもっと見る",
       "sources": [
         {
-          "name": "Mezha.net",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS1d1TnNYTzJZektxd3hIa2xaY09YWHF4UHNZVlA4cnRkUU5ybjdwNkljQVRSTHlKZ1JZeFZsVVlkZXBkZlduYjRkYjBVbXhNa2VHR2o1Vm9xT29Ra0Z1X0dpQWlwSGZuMHBPQXgtT3I3N255MGhUSVc1c09saEtGMlpKMHdNcEJJOTBIQXVkMVFpc2dwRlpj?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "711053456ece",
-      "title": "ネアンデルタール人のDNAが現代人の脳にもたらす意外なメリット、統合失調症リスクが低下(ナショナル ジオグラフィック日本版)",
-      "published": "2026-11-27T09:33:18+00:00",
-      "summary": "ネアンデルタール人由来の遺伝子の型（バリアント）をもっていると、視覚を司る脳の部位である後頭葉が小さくなる一方で、統合失調症のリスクが低くなる可能性が、新たな研究により明らかになった。論文は2026年",
-      "sources": [
+          "name": "Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ST0pNbm9GbWM4dUhWNVdudWNkeUlSY3kyZGNKM3o1SUNacVc5YXhtWTBEZHpoc2FCbEpiZ0tKUzBvSDB3V05DTXBsRjZlSVlxN0o1VS15YUo1aXpuMWJ6ZzZoRWZmWlA1eXdUMlRnanNzSGVyc0xXaXF3NTNCazg?oc=5"
+        },
         {
           "name": "Yahoo! Japan Science",
           "link": "https://news.yahoo.co.jp/articles/4c9ba7b329f7a4844240ae4a03d51d28bc9bf953?source=rss"
@@ -1775,19 +2720,6 @@
       ]
     },
     {
-      "id": "de49c64119c2",
-      "title": "ウイルス学：ポックスウイルスに最も近縁なウイルス群は、世界のヒトと動物の腸に広く存在する - Nature Asia",
-      "published": "2026-11-27T09:17:54+00:00",
-      "summary": "ウイルス学：ポックスウイルスに最も近縁なウイルス群は、世界のヒトと動物の腸に広く存在する&nbsp;&nbsp;Nature Asia",
-      "sources": [
-        {
-          "name": "Nature Asia",
-          "link": "https://news.google.com/rss/articles/CBMivwRBVV95cUxOY1I0OXZzQjdaUDk5NWVOZGY2eGhrNDc5cXVYTzNFeUFCUDhWZ2dLdEgyZGQtbG9kd2dWSzdlUE03QXg1SjBNdUxtYThnQWpsNXNCOURydkF3WXFpTVlLMGNDY0pkajh5cmU3ZVpEbFJYWlptX3VaYU5EV1dXRnd4ZDR6Y1U5SWZBMDJlTG96VE9SYndOTkswdWZaRVNoNWtvMzhMQkliNjZRaFNHdzRSNzlnTHk5emx4bmZGcGoycGRrQW9kT2Jtd1NBdTdNQXhhZnFma2JDcngwc0dlZlZqbUlfdTFvN0ViVVN6V25XSHN6bVNzZWZUczlPTGQ4aFZKMjFpeDJCYnlPUTdTUFJtc1BRaENyZ2lZOGJxUGVUQ0ZTNlRVeWR5QVJCVmRCWTU2RTEzcDZCelVKSVhuazBLdGpjX2tJRzRNQXBwS3F3RVhGWGRXUTJaVTNudERpejBRVlFVTXFpcmNmaVRvckpzUFQ5X1ZfUkc1N2JhNDFiRjZkTXJSdmYtdk84Q3lXblh5NC1zUE1ldi1jZ0dFT3ZPcEl0eHN3Q3BlaHNRazNpaDdOVWp3RWh6RzNrZFUxQ3dCS3J1VHZOOS05MVNTeTRvaDA0aW9XeTRKNGEzMFhQSkJsSHFMOW4wSHgyb1dwZUpGTnRReVlrQTI0R29WcTI5TUoxUHgydnVmdjVhZzdRVFNBWEZxM1h2MUtIS3hVTXV3cGlOdzhLbDN1S1hOT3lKQl96ajZ0MTZaTV9xWncxOA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "80d4e99aaf04",
       "title": "医学研究：人工知能を活用したヒト褐色脂肪の臨床表現型解析 - Nature Asia",
       "published": "2026-11-27T09:12:47+00:00",
@@ -1796,6 +2728,19 @@
         {
           "name": "Nature Asia",
           "link": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxNS21nLXdYQ3V3OVdoNnhCenlMUHdrMTdFbTkwUHdDUTRaRnZjU2FMM20tYlFXM2NMTWpEUWZNMEh0NkVLbGJpLVdvQmFKN1ZCNTA1TUlZaXlvRGFVZVRGc19WdjB6cV9aaFlRb1VmQk1oQmh1Szh3RW9uM3FRVUptOEdieTY0RFNjQlJPWXdlWm11ZzNleXVYYmp1NWJCbFBrTFUtWkdsVHFGSUJmZmZRY0pnMlNZeGF1MjBIa1NyRVVNQ3pLaTJ6ZHpaY21aRDU5bk1pQy1pdHRZWW9GXzhDTGJNdlpXeERla1dkNGZKNXAyOTVCcWlwYmxMNnRCSHFEUG42WW1KRWhzbXBIYWNZbTVhWTZJYlNiNVlNOFBQWGJIUlJ0UzNxVF85dXNSazlQSm1tbmVxMkVtZkxIZ1UtSEpFSVhIRUFJYUNYZHRqOU1obnBqOTdPeTZQUzZDdGRVaDQ1YlRxSGtiMW5KUW9yb1dPLXU4blB6MXUxMjR6NDVYUEZaMXdIeTJXaw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3e3502a1e411",
+      "title": "冬の感染症対策、「体によさそう」で選んでいませんか？ 感染症に詳しい久住英二医師が解説する、冬の感染症予防と体調管理",
+      "published": "2026-11-27T08:51:18+00:00",
+      "summary": "冬の感染症対策、「体によさそう」で選んでいませんか？ 感染症に詳しい久住英二医師が解説する、冬の感染症予防と体調管理&nbsp;&nbsp;ニコニコニュースGoogle ニュースで見出しと意見をもっと見る",
+      "sources": [
+        {
+          "name": "ニコニコニュース",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04dWVMbUNyRkRRNGFteUQ1MkJsbmFBNGNscERkdWphNTNhOXJjaDFTRE4zd2tISHdybmhTUzV2OE1oYi1xSVdvMklNbTcyTkJIYkkwdXdSdWp5TGVnTDdWRVVsM0lzV2J6WTIweXpsbkJ0ajJTVHc?oc=5"
         }
       ],
       "matched_keywords": []
@@ -2159,105 +3104,6 @@
       ]
     },
     {
-      "id": "d58e2fb06aa8",
-      "title": "冬の感染症対策、「体によさそう」で選んでいませんか？ 感染症に詳しい久住英二医師が解説する、冬の感染症予防と体調管理",
-      "published": "2026-11-27T06:41:54+00:00",
-      "summary": "冬の感染症対策、「体によさそう」で選んでいませんか？ 感染症に詳しい久住英二医師が解説する、冬の感染症予防と体調管理&nbsp;&nbsp;福島民報デジタルGoogle ニュースで見出しと意見をもっと見る",
-      "sources": [
-        {
-          "name": "福島民報デジタル",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0X0t1SGRINFpZb2pyX0hWSkk0OXpCalhmUkxEbmJkdVJHX2JKT01PTGJBdDJBeFBVWnk4VWFBWGkwTVB0UVJ0ZGtNWUJGa1puSFdiYnNnRmFTbGdBT3g1V05kaXVnV28?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "39f0e53c6bc7",
-      "title": "高尿酸血症治療薬の種類によって腎機能の経過に違いがある可能性 - Science Tokyo",
-      "published": "2026-11-27T05:10:39+00:00",
-      "summary": "高尿酸血症治療薬の種類によって腎機能の経過に違いがある可能性&nbsp;&nbsp;Science Tokyo",
-      "sources": [
-        {
-          "name": "Science Tokyo",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9naWdZdmlnSS1UX0VROGRfUmw2b01naUowRjBfeXBKQ1Y0RVNoY3pPUTFMTkVSUjB4cnNtSW5JRGZoYUU3OFh3WUJjNjB5UEVtb1BJWVpR?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "gout",
-          "keyword": "高尿酸血症",
-          "related_drugs": [
-            {
-              "slug": "cyclosporine",
-              "name": "ネオーラル５０ｍｇカプセル（選）",
-              "url": "/drugs/cyclosporine/"
-            },
-            {
-              "slug": "allopurinol",
-              "name": "ザイロリック錠１００　１００ｍｇ（選）",
-              "url": "/drugs/allopurinol/"
-            },
-            {
-              "slug": "dexamethasone",
-              "name": "サンテゾーン点眼液（０．１％）（選）",
-              "url": "/drugs/dexamethasone/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "プラビックス錠７５ｍｇ（選）",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "betamethasone",
-              "name": "リンデロン−Ｖ軟膏０．１２％（選）",
-              "url": "/drugs/betamethasone/"
-            },
-            {
-              "slug": "diclofenac",
-              "name": "ボルタレンサポ５０ｍｇ（選）",
-              "url": "/drugs/diclofenac/"
-            },
-            {
-              "slug": "budesonide",
-              "name": "シムビコートタービュヘイラー６０吸入（選）",
-              "url": "/drugs/budesonide/"
-            },
-            {
-              "slug": "triamcinolone",
-              "name": "レダコート軟膏０．１％（選）",
-              "url": "/drugs/triamcinolone/"
-            },
-            {
-              "slug": "celecoxib",
-              "name": "セレコックス錠２００ｍｇ（選）",
-              "url": "/drugs/celecoxib/"
-            },
-            {
-              "slug": "prednisolone",
-              "name": "プレドネマ注腸２０ｍｇ",
-              "url": "/drugs/prednisolone/"
-            },
-            {
-              "slug": "warfarin",
-              "name": "ワルファリンＫ細粒０．２％「ＮＳ」",
-              "url": "/drugs/warfarin/"
-            },
-            {
-              "slug": "hydrocortisone",
-              "name": "ヘモレックス軟膏",
-              "url": "/drugs/hydrocortisone/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "プラスグレル錠５ｍｇ「ＤＳＥＰ」",
-              "url": "/drugs/prasugrel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "bca04e1f6d9b",
       "title": "JAXA「宇宙飛行士」募集　来年4月ごろ　月面探査担う人材育成へ(テレビ朝日系（ANN）)",
       "published": "2026-11-27T05:03:08+00:00",
@@ -2266,6 +3112,19 @@
         {
           "name": "Yahoo! Japan Science",
           "link": "https://news.yahoo.co.jp/articles/5b6d0dc23d59ad360c218ebb70aa4a60e568039d?source=rss"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f2d7ebc7f4e2",
+      "title": "職場でインスリンを打てない ～働く人の糖尿病治療を考える～【新米医師こーたの駆け出しクリニック】（時事通信）",
+      "published": "2026-11-27T05:00:09+00:00",
+      "summary": "職場でインスリンを打てない ～働く人の糖尿病治療を考える～【新米医師こーたの駆け出しクリニック】（時事通信）&nbsp;&nbsp;Yahoo!ニュース",
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ3hKUlNFRkVZQ1Q3NlFhQ2h4QkFCaVU4T0RGbV9rcnZwWXc3SVVwRVJwWGx2d3dkMHZ0a3FIdm4tNUNDdEZHX1F3Q3RaWDZZTUlmXzdhM0M1ckhVSDFHM0stUk5oTmRCbW1GUlBRdlJhV0Vnb3c0SnVnckVUcmR1VVk3ZHl1UlBF?oc=5"
         }
       ],
       "matched_keywords": []
@@ -2310,11 +3169,15 @@
       "matched_keywords": []
     },
     {
-      "id": "196a34179e3a",
-      "title": "なぜ女性のぜんそくは重くなりやすく、薬が効きにくいのか　成人患者は男性の2倍(ナショナル ジオグラフィック日本版)",
+      "id": "627f9ff54917",
+      "title": "なぜ女性のぜんそくは重くなりやすく、薬が効きにくいのか 成人患者は男性の2倍（ナショナル ジオグラフィック日本版）",
       "published": "2026-11-27T02:01:49+00:00",
-      "summary": "ぜんそく（喘息）を発症する割合は、思春期を迎えるまでは男子の方が女子よりも高く、同年代の女子に比べて重症化しやすい傾向にある。ところが、思春期の間にさまざまな変化が起こり、その後、状況は逆転する。ギャ",
+      "summary": "なぜ女性のぜんそくは重くなりやすく、薬が効きにくいのか 成人患者は男性の2倍（ナショナル ジオグラフィック日本版）&nbsp;&nbsp;Yahoo!ニュース",
       "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWHBMQkFyU05vd2NsV2VKV001bXVBVnZBMGJCb2ZJbnVsQnhqdGdzcU40aWR3TXZ2aUw3MDI2TkpUWFJzaWdnNHVrc2pqVVVJWERuWjZmWlB2dklZbmVIVU5GOXBxVFZiM0NydVlDalkwMllaZE1uTkJiYXRBelVabXlwWkdQR1Ix?oc=5"
+        },
         {
           "name": "Yahoo! Japan Science",
           "link": "https://news.yahoo.co.jp/articles/380e9ea4fccc430f8b3efd5b74ade35a63a190a0?source=rss"
@@ -2324,28 +3187,6 @@
         {
           "type": "indication",
           "name": "asthma",
-          "keyword": "喘息",
-          "related_drugs": [
-            {
-              "slug": "theophylline",
-              "name": "ユニコン錠１００　１００ｍｇ（選）",
-              "url": "/drugs/theophylline/"
-            },
-            {
-              "slug": "budesonide",
-              "name": "シムビコートタービュヘイラー６０吸入（選）",
-              "url": "/drugs/budesonide/"
-            },
-            {
-              "slug": "montelukast",
-              "name": "シングレアＯＤ錠１０ｍｇ（選）",
-              "url": "/drugs/montelukast/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "ぜんそく",
           "keyword": "ぜんそく",
           "related_drugs": [
             {
@@ -2578,19 +3419,6 @@
       ]
     },
     {
-      "id": "9c6eda624ccc",
-      "title": "韓国ファイザー製薬が出生初期の乳児から高齢層まで呼吸器細胞融合ウイルス(RSV)下気道疾患を予防できるワクチン「アブリスボ」を来月国内発売する。 従来の乳児対象抗体注射剤より価格が低いものと予想され",
-      "published": "2026-11-27T01:38:35+00:00",
-      "summary": "韓国ファイザー製薬が出生初期の乳児から高齢層まで呼吸器細胞融合ウイルス(RSV)下気道疾患を予防できるワクチン「アブリスボ」を来月国内発売する。 従来の乳児対象抗体注射剤より価格が低いものと予想され&nbsp;&nbsp;매일경제Google ニュースで見出しと意見をもっと見る",
-      "sources": [
-        {
-          "name": "매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBkQ25RVjRBVGJoc1ctTm9SOC1uZDdiRzhUQ0NmRXJEZTJqU2NmZDNFRGp5M3Itbm84TTg5N3RESkxpOUlNX2xhMWMwdw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "3c6dbbaa0e04",
       "title": "胃もたれや痛みが続く「機能性ディスペプシア」――漢方薬も治療の選択肢に(Medical Note)",
       "published": "2026-11-27T01:30:08+00:00",
@@ -2656,6 +3484,19 @@
       "matched_keywords": []
     },
     {
+      "id": "0fcb5eb6fba1",
+      "title": "ISCHEMIA試験11年成績：血行再建追加vs保存治療「生存差なし」【時流◆AHA2026ピックアップ】",
+      "published": "2026-11-26T21:00:50+00:00",
+      "summary": "ISCHEMIA試験11年成績：血行再建追加vs保存治療「生存差なし」【時流◆AHA2026ピックアップ】&nbsp;&nbsp;m3.com",
+      "sources": [
+        {
+          "name": "m3.com",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE42aVlIQWFCVHlfNXZMOVVkdEF1RFpGaHBndWFzY2JkSnFHcm5EQ2E0T1F0Mm1UZUdIZXFmM3dlU0RwVWQzeEVvNzBIb2V0T2Framc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "65e7a9eba3a7",
       "title": "実は酒に強い人ほど依存症のリスク大　日本人に多い「下戸の遺伝子」は味方なのか？(ナショナル ジオグラフィック日本版)",
       "published": "2026-11-26T11:03:25+00:00",
@@ -2695,14 +3536,14 @@
       "matched_keywords": []
     },
     {
-      "id": "2d94b60559b7",
-      "title": "50代女性が《心配している病気》ランキング 5位「更年期障害」4位「白内障・緑内障」…TOP3は？",
-      "published": "2026-11-26T08:24:13+00:00",
-      "summary": "50代女性が《心配している病気》ランキング 5位「更年期障害」4位「白内障・緑内障」…TOP3は？&nbsp;&nbsp;ニコニコニュース",
+      "id": "28e3679f28d5",
+      "title": "50代女性が《心配している病気》ランキング 5位「更年期障害」4位「白内障・緑内障」…TOP3は？ - au Webポータル",
+      "published": "2026-11-26T08:15:00+00:00",
+      "summary": "50代女性が《心配している病気》ランキング 5位「更年期障害」4位「白内障・緑内障」…TOP3は？&nbsp;&nbsp;au Webポータル",
       "sources": [
         {
-          "name": "ニコニコニュース",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9fTnBUZk5JRi1raUI2TzY2LWJURy1ENzMxRC1pM2pzbklDZ3duNDlyeGV5MlZSYWFWZEdYdEZUSmdGSjBtakVGWi0xRmlGWXd4bnpISUg1X0xvcDk1NDhFdmVFdXYwQ01nMGo5MDRlSThRYWc?oc=5"
+          "name": "au Webポータル",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tVDhqQ212ZmJOanpJdkRIZ2l2c1RwMDZwUmEzWWxqQXdWZk4yb1l1T2xqYmI2TjJCSFR1bzh1OWlSVllaT2hrLTZaNk84Q0xyVzZxRlFoZ1ZGTXJ5bnlHMG5mUFBWR1J4bmhqdzFB?oc=5"
         }
       ],
       "matched_keywords": [
@@ -2783,34 +3624,21 @@
       "matched_keywords": []
     },
     {
-      "id": "7b5520eff7ae",
-      "title": "なぜコーヒーを飲むとウンチをしたくなる？ 小型カプセルを飲み込んで調べた最新研究(ギズモード・ジャパン)",
-      "published": "2026-11-25T22:30:02+00:00",
-      "summary": "コーヒーを飲むとウンチがしたくなる。これ、心当たりがある人は少なくないのでは。朝のコーヒーあるあると言ってもよし。これはデカフェのコーヒーでも同じ。コーヒーと便意の関係はあちこちで研究されており、結腸",
+      "id": "ba740710394c",
+      "title": "約50万人を対象とした研究で、コーヒーの心血管系への有益な効果が示された。",
+      "published": "2026-11-26T01:47:36+00:00",
+      "summary": "約50万人を対象とした研究で、コーヒーの心血管系への有益な効果が示された。&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Yahoo! Japan Science",
-          "link": "https://news.yahoo.co.jp/articles/5a58fc2fe73ee31668c67c23c857c17438f0a285?source=rss"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d63ea992ab7e",
-      "title": "HPVワクチンの男性定期接種、目下のハードルは費用対効果 「エビデンス」固執に懸念も",
-      "published": "2026-11-25T22:00:00+00:00",
-      "summary": "HPVワクチンの男性定期接種、目下のハードルは費用対効果 「エビデンス」固執に懸念も&nbsp;&nbsp;産経ニュースＨＰＶワクチン巡り 県議会に陳情書 子宮頸がん予防 鹿児島（KKB鹿児島放送）&nbsp;&nbsp;Yahoo!ニュース鹿沼 松井市長へ要望書て提出「HPVワクチン 男性への独自助成と子宮頸がん撲滅」に向けて&nbsp;&nbsp;公明党ＨＰＶワクチン巡り 県議会に陳情書 子宮頸がん予防 鹿児島&nbsp;&nbsp;ｄメニューニュース",
-      "sources": [
-        {
-          "name": "産経ニュース",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rdWpzOWwydlN1UmZJaWR3MlJXQ29VUzQ0aTFpZy1VNW5TdXlaUnRvUnF1b01JenhLcWFobXllM1VabUFjS2hTVThkS0t3anM3cmdRR0RIQlktbERnMmU0T2xDRllyTnBNQnNiZXJ3S3FZYVZqREE?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWDVrcFVwcGFYUl84dGZwM2tVbi1EV1hxSG41N0d0UFFqN3pyNzNWcGRoeXZwcC1JbzRscUdoVmhzNWxfUDh1a0xLV1dpaTNCc09wVzNkYk8xbVNjdklHMXVwYmJIWmpfSEdWSi1USHJ5RkdTRlQxTzlraEpyVlBBY0c1QW14QTh6WGlJdHJvZDl3WWJYVXJhVUVVUm81MTA?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "がん",
+          "name": "cardiovascular",
+          "keyword": "心血管",
           "related_drugs": [
             {
               "slug": "acyclovir",
@@ -2818,49 +3646,9 @@
               "url": "/drugs/acyclovir/"
             },
             {
-              "slug": "theophylline",
-              "name": "ユニコン錠１００　１００ｍｇ（選）",
-              "url": "/drugs/theophylline/"
-            },
-            {
-              "slug": "risperidone",
-              "name": "リスパダール錠２ｍｇ（選）",
-              "url": "/drugs/risperidone/"
-            },
-            {
-              "slug": "methotrexate",
-              "name": "リウマトレックスカプセル２ｍｇ（選）",
-              "url": "/drugs/methotrexate/"
-            },
-            {
               "slug": "atorvastatin",
               "name": "アトーゼット配合錠ＨＤ（選）",
               "url": "/drugs/atorvastatin/"
-            },
-            {
-              "slug": "cyclosporine",
-              "name": "ネオーラル５０ｍｇカプセル（選）",
-              "url": "/drugs/cyclosporine/"
-            },
-            {
-              "slug": "azithromycin",
-              "name": "ジスロマック細粒小児用１０％　１００ｍｇ（選）",
-              "url": "/drugs/azithromycin/"
-            },
-            {
-              "slug": "valsartan",
-              "name": "ディオバンＯＤ錠１６０ｍｇ（選）",
-              "url": "/drugs/valsartan/"
-            },
-            {
-              "slug": "carbamazepine",
-              "name": "テグレトール錠１００ｍｇ（選）",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "morphine",
-              "name": "モルヒネ硫酸塩水和物徐放細粒分包３０ｍｇ「フジモト」",
-              "url": "/drugs/morphine/"
             },
             {
               "slug": "pravastatin",
@@ -2873,49 +3661,9 @@
               "url": "/drugs/atenolol/"
             },
             {
-              "slug": "loperamide",
-              "name": "ロペミンカプセル１ｍｇ（選）",
-              "url": "/drugs/loperamide/"
-            },
-            {
               "slug": "simvastatin",
               "name": "リポバス錠５　５ｍｇ（選）",
               "url": "/drugs/simvastatin/"
-            },
-            {
-              "slug": "gefitinib",
-              "name": "イレッサ錠２５０　２５０ｍｇ（選）",
-              "url": "/drugs/gefitinib/"
-            },
-            {
-              "slug": "carvedilol",
-              "name": "アーチスト錠２０ｍｇ（選）",
-              "url": "/drugs/carvedilol/"
-            },
-            {
-              "slug": "capecitabine",
-              "name": "ゼローダ錠３００　３００ｍｇ（選）",
-              "url": "/drugs/capecitabine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "ホリゾン錠５ｍｇ（選）",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "lorazepam",
-              "name": "ワイパックス錠１．０　１ｍｇ（選）",
-              "url": "/drugs/lorazepam/"
-            },
-            {
-              "slug": "propranolol",
-              "name": "インデラル錠１０ｍｇ（選）",
-              "url": "/drugs/propranolol/"
-            },
-            {
-              "slug": "spironolactone",
-              "name": "アルダクトンＡ錠５０ｍｇ（選）",
-              "url": "/drugs/spironolactone/"
             },
             {
               "slug": "metoprolol",
@@ -2923,44 +3671,14 @@
               "url": "/drugs/metoprolol/"
             },
             {
-              "slug": "enalapril",
-              "name": "レニベース錠１０　１０ｍｇ（選）",
-              "url": "/drugs/enalapril/"
-            },
-            {
               "slug": "lisinopril",
               "name": "ロンゲス錠２０ｍｇ（選）",
               "url": "/drugs/lisinopril/"
             },
             {
-              "slug": "diltiazem",
-              "name": "ヘルベッサー錠６０　６０ｍｇ（選）",
-              "url": "/drugs/diltiazem/"
-            },
-            {
-              "slug": "amlodipine",
-              "name": "エックスフォージ配合ＯＤ錠（選）",
-              "url": "/drugs/amlodipine/"
-            },
-            {
-              "slug": "clarithromycin",
-              "name": "クラリス錠５０小児用　５０ｍｇ（選）",
-              "url": "/drugs/clarithromycin/"
-            },
-            {
-              "slug": "dexamethasone",
-              "name": "サンテゾーン点眼液（０．１％）（選）",
-              "url": "/drugs/dexamethasone/"
-            },
-            {
               "slug": "lidocaine",
               "name": "リドカイン（１８ｍｇ）３０．５ｍｍ×５０．０ｍｍ貼付剤",
               "url": "/drugs/lidocaine/"
-            },
-            {
-              "slug": "bisoprolol",
-              "name": "メインテート錠５ｍｇ（選）",
-              "url": "/drugs/bisoprolol/"
             },
             {
               "slug": "telmisartan",
@@ -2973,104 +3691,9 @@
               "url": "/drugs/rosuvastatin/"
             },
             {
-              "slug": "imatinib",
-              "name": "グリベック錠１００ｍｇ（選）",
-              "url": "/drugs/imatinib/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "プラビックス錠７５ｍｇ（選）",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "sertraline",
-              "name": "ジェイゾロフトＯＤ錠１００ｍｇ（選）",
-              "url": "/drugs/sertraline/"
-            },
-            {
-              "slug": "betamethasone",
-              "name": "リンデロン−Ｖ軟膏０．１２％（選）",
-              "url": "/drugs/betamethasone/"
-            },
-            {
-              "slug": "timolol",
-              "name": "デュオトラバ配合点眼液（選）",
-              "url": "/drugs/timolol/"
-            },
-            {
-              "slug": "diclofenac",
-              "name": "ボルタレンサポ５０ｍｇ（選）",
-              "url": "/drugs/diclofenac/"
-            },
-            {
-              "slug": "budesonide",
-              "name": "シムビコートタービュヘイラー６０吸入（選）",
-              "url": "/drugs/budesonide/"
-            },
-            {
-              "slug": "moxifloxacin",
-              "name": "ベガモックス点眼液０．５％（選）",
-              "url": "/drugs/moxifloxacin/"
-            },
-            {
               "slug": "verapamil",
               "name": "ワソラン錠４０ｍｇ（選）",
               "url": "/drugs/verapamil/"
-            },
-            {
-              "slug": "levofloxacin",
-              "name": "クラビット点眼液１．５％（選）",
-              "url": "/drugs/levofloxacin/"
-            },
-            {
-              "slug": "triamcinolone",
-              "name": "レダコート軟膏０．１％（選）",
-              "url": "/drugs/triamcinolone/"
-            },
-            {
-              "slug": "celecoxib",
-              "name": "セレコックス錠２００ｍｇ（選）",
-              "url": "/drugs/celecoxib/"
-            },
-            {
-              "slug": "ezetimibe",
-              "name": "ゼチーア錠１０ｍｇ（選）",
-              "url": "/drugs/ezetimibe/"
-            },
-            {
-              "slug": "topiramate",
-              "name": "トピナ錠２５ｍｇ（選）",
-              "url": "/drugs/topiramate/"
-            },
-            {
-              "slug": "erlotinib",
-              "name": "エルロチニブ錠１５０ｍｇ「ＮＫ」",
-              "url": "/drugs/erlotinib/"
-            },
-            {
-              "slug": "montelukast",
-              "name": "シングレアＯＤ錠１０ｍｇ（選）",
-              "url": "/drugs/montelukast/"
-            },
-            {
-              "slug": "prednisolone",
-              "name": "プレドネマ注腸２０ｍｇ",
-              "url": "/drugs/prednisolone/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "ラミクタール錠２５ｍｇ（選）",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "hydrochlorothiazide",
-              "name": "プレミネント配合錠ＨＤ（選）",
-              "url": "/drugs/hydrochlorothiazide/"
-            },
-            {
-              "slug": "losartan",
-              "name": "ニューロタン錠５０ｍｇ（選）",
-              "url": "/drugs/losartan/"
             },
             {
               "slug": "latanoprost",
@@ -3078,39 +3701,19 @@
               "url": "/drugs/latanoprost/"
             },
             {
-              "slug": "clotrimazole",
-              "name": "エンペシドクリーム１％（選）",
-              "url": "/drugs/clotrimazole/"
-            },
-            {
-              "slug": "amoxicillin",
-              "name": "ワイドシリン細粒２０％　２００ｍｇ",
-              "url": "/drugs/amoxicillin/"
-            },
-            {
-              "slug": "ampicillin",
-              "name": "ビクシリンＳ配合錠　（２５０ｍｇ）",
-              "url": "/drugs/ampicillin/"
-            },
-            {
-              "slug": "lamivudine",
-              "name": "エプジコム配合錠（選）",
-              "url": "/drugs/lamivudine/"
-            },
-            {
               "slug": "warfarin",
               "name": "ワルファリンＫ細粒０．２％「ＮＳ」",
               "url": "/drugs/warfarin/"
             },
             {
-              "slug": "fenofibrate",
-              "name": "トライコア錠８０ｍｇ（選）",
-              "url": "/drugs/fenofibrate/"
+              "slug": "tadalafil",
+              "name": "ザルティア錠５ｍｇ（選）",
+              "url": "/drugs/tadalafil/"
             },
             {
-              "slug": "hydrocortisone",
-              "name": "ヘモレックス軟膏",
-              "url": "/drugs/hydrocortisone/"
+              "slug": "duloxetine",
+              "name": "サインバルタカプセル３０ｍｇ（選）",
+              "url": "/drugs/duloxetine/"
             },
             {
               "slug": "prasugrel",
@@ -3121,25 +3724,36 @@
               "slug": "tramadol",
               "name": "トラマールＯＤ錠５０ｍｇ（選）",
               "url": "/drugs/tramadol/"
-            },
-            {
-              "slug": "metronidazole",
-              "name": "メトロニダゾールゲル０．７５％「マルイシ」",
-              "url": "/drugs/metronidazole/"
-            },
-            {
-              "slug": "lactulose",
-              "name": "ラグノスＮＦ経口ゼリー分包１２ｇ　５４．１６７％",
-              "url": "/drugs/lactulose/"
-            },
-            {
-              "slug": "levetiracetam",
-              "name": "レベチラセタム粒状錠５００ｍｇ「サワイ」",
-              "url": "/drugs/levetiracetam/"
             }
           ]
         }
       ]
+    },
+    {
+      "id": "e6b0bc5bc6b8",
+      "title": "Cover Story： 腸の中の手掛かり：腸内に常在する近縁ウイルス群の発見から、ポックスウイルスの起源が見えてきた - Nature Asia",
+      "published": "2026-11-26T00:50:03+00:00",
+      "summary": "Cover Story： 腸の中の手掛かり：腸内に常在する近縁ウイルス群の発見から、ポックスウイルスの起源が見えてきた&nbsp;&nbsp;Nature Asia",
+      "sources": [
+        {
+          "name": "Nature Asia",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9raXo1QzgzNXptMUdyWm9EbW9GSThWdVE1dnNtcDZibU44UFR0akh4RDVsT1NSNTcxblBxcy11UExpMGhUNUo0WTd3dWstOEdsTWtMY29CM1BmQW51QlNIVnhQbWMwZTI0?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7b5520eff7ae",
+      "title": "なぜコーヒーを飲むとウンチをしたくなる？ 小型カプセルを飲み込んで調べた最新研究(ギズモード・ジャパン)",
+      "published": "2026-11-25T22:30:02+00:00",
+      "summary": "コーヒーを飲むとウンチがしたくなる。これ、心当たりがある人は少なくないのでは。朝のコーヒーあるあると言ってもよし。これはデカフェのコーヒーでも同じ。コーヒーと便意の関係はあちこちで研究されており、結腸",
+      "sources": [
+        {
+          "name": "Yahoo! Japan Science",
+          "link": "https://news.yahoo.co.jp/articles/5a58fc2fe73ee31668c67c23c857c17438f0a285?source=rss"
+        }
+      ],
+      "matched_keywords": []
     },
     {
       "id": "73409096513e",
@@ -3639,17 +4253,58 @@
       "matched_keywords": []
     },
     {
-      "id": "5687f8c67ec9",
-      "title": "何が問題？米国産生鮮ジャガイモの輸入解禁　根絶困難な病害虫、農薬…懸念点を専門家に聞いた(西日本新聞me)",
-      "published": "2026-11-25T04:01:10+00:00",
-      "summary": "政府が検討中の米国産生鮮ジャガイモの輸入解禁に対し、国内生産者らから反対の声が強まっている。輸入食品の安全性に詳しい農民連食品分析センター（東京）の八田純人所長に、何が問題点なのか聞いた。（特別編集委",
+      "id": "0293618b3c0e",
+      "title": "めまいの診断は7割が“問診”で決まる―AIと研究でめまい診療はどう変わる？（メディカルドック）",
+      "published": "2026-11-25T03:02:05+00:00",
+      "summary": "めまいの診断は7割が“問診”で決まる―AIと研究でめまい診療はどう変わる？（メディカルドック）&nbsp;&nbsp;Yahoo!ニュース",
       "sources": [
         {
-          "name": "Yahoo! Japan Science",
-          "link": "https://news.yahoo.co.jp/articles/47c8b831a3db4ce0baaa37cce5429175008464ee?source=rss"
+          "name": "Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tdE80OUNFd1BxRUM5Wm5Iazc1eE0yYWFKeXhRdVJGRVV2ZnJMLWh3ZnZnWExGN082dEJ5NkxtbkhvbFF1Z0x4NWZ3blN2MlljNHdnVHpWbHMxOEViQV83bEQ3V1Nvd05PYjVUOVJKVnJ6dUNlVVNXeWdpdWNwVnc?oc=5"
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "a2d9ae94f9f3",
+      "title": "視神経細胞のシート化技術、iPS活用で新治療に期待 東北大チーム",
+      "published": "2026-11-25T02:00:00+00:00",
+      "summary": "視神経細胞のシート化技術、iPS活用で新治療に期待 東北大チーム&nbsp;&nbsp;日本経済新聞視神経細胞をシート化 東北大開発&nbsp;&nbsp;Yahoo!ニュース視神経細胞のシート化技術を開発 ｉＰＳ細胞を活用、新治療に期待&nbsp;&nbsp;岩手日報写真：視神経細胞のシート化技術を開発 ｉＰＳ細胞を活用、新治療に期待&nbsp;&nbsp;沖縄タイムス社iPS細胞を使った視力再生の課題とシート化技術 - 視神経細胞のシート化技術を開発 iPS細胞を活用、新治療に期待 - 写真・画像(1/1)&nbsp;&nbsp;西日本新聞me",
+      "sources": [
+        {
+          "name": "日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DTjd0SkU3R25MN3FPOFpCU0lhbTNKcnZSUlRMdlFMaXF6bTlqYUdGeFgwazFoOU9wVkpzaTNXRnpPTVg5NmpuUDd4cUY4dHJvUTNhamhDZmtqbHVtVmoybkJEbm5sX1NvQ2xuTQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "緑内障",
+          "related_drugs": [
+            {
+              "slug": "atorvastatin",
+              "name": "アトーゼット配合錠ＨＤ（選）",
+              "url": "/drugs/atorvastatin/"
+            },
+            {
+              "slug": "pravastatin",
+              "name": "メバロチン錠５　５ｍｇ（選）",
+              "url": "/drugs/pravastatin/"
+            },
+            {
+              "slug": "simvastatin",
+              "name": "リポバス錠５　５ｍｇ（選）",
+              "url": "/drugs/simvastatin/"
+            },
+            {
+              "slug": "rosuvastatin",
+              "name": "クレストールＯＤ錠５ｍｇ（選）",
+              "url": "/drugs/rosuvastatin/"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "7aadc088f4d0",
@@ -3665,14 +4320,27 @@
       "matched_keywords": []
     },
     {
-      "id": "82d8aed0c9cc",
-      "title": "めまいの診断は7割が“問診”で決まる―AIと研究でめまい診療はどう変わる？",
-      "published": "2026-11-24T16:00:15+00:00",
-      "summary": "めまいの診断は7割が“問診”で決まる―AIと研究でめまい診療はどう変わる？&nbsp;&nbsp;ライブドアニュースめまいの診断は7割が“問診”で決まる―AIと研究でめまい診療はどう変わる？（メディカルドック）&nbsp;&nbsp;Yahoo!ニュース",
+      "id": "795c79e5dee2",
+      "title": "左脚ペーシングRCT優越性で早期中止／病院前ECPRで生存退院2倍【時流◆AHA2026ピックアップ】",
+      "published": "2026-11-24T21:04:20+00:00",
+      "summary": "左脚ペーシングRCT優越性で早期中止／病院前ECPRで生存退院2倍【時流◆AHA2026ピックアップ】&nbsp;&nbsp;m3.com",
       "sources": [
         {
-          "name": "ライブドアニュース",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSMlhGRGFHNGI0Y1I5TE5pbzI4cHhVNGtBRUlpUks2ekw3Mm13Njh4Y1pEekdyWk1EMzRuckh6LU1GUVFLMTlKVzN1amw3QUdsZkt2b2hkYUdIckxBRnZN?oc=5"
+          "name": "m3.com",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE80ZFR2Xy05ZWRrREVJMzRFU3JZdmlGNnNRcDBRZ1hPRFRXUGNwQUlaaURTc25NMTk5U3RFd1RPSjRjb2p5QmR2aDI2NDlvdkdmR2c?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "46ab54c232ee",
+      "title": "RSウイルス感染症 乳児の初感染は重症化も 妊婦へのワクチン、定期接種対象に【白鷗大・岡田教授が解説】",
+      "published": "2026-11-24T20:00:00+00:00",
+      "summary": "RSウイルス感染症 乳児の初感染は重症化も 妊婦へのワクチン、定期接種対象に【白鷗大・岡田教授が解説】&nbsp;&nbsp;下野新聞社妊婦、国の定期接種対象に&nbsp;&nbsp;下野新聞社RSウイルス予防接種が定期接種化されます！&nbsp;&nbsp;公明党RSウイルス感染症 乳児の初感染は重症化も 妊婦へのワクチン、定期接種対象に【白鷗大・岡田教授が解説】 人と社会と感染症（40）&nbsp;&nbsp;47NEWS",
+      "sources": [
+        {
+          "name": "下野新聞社",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNNHZNOHJKdkRZQTJBMUh2TmhRZkIzVXc2U3owUk1TQ3VPdm01N0V1ZGthVWtobjRtTWNqX04xOFEwc09pYXJ3ZkpKaXNxSmMwTDlXNFpDLXU2alE?oc=5"
         }
       ],
       "matched_keywords": []
@@ -3691,6 +4359,352 @@
       "matched_keywords": []
     },
     {
+      "id": "e14e85fbaf01",
+      "title": "ＨＰＶワクチン巡り 県議会に陳情書 子宮頸がん予防 鹿児島（KKB鹿児島放送）",
+      "published": "2026-11-24T09:33:19+00:00",
+      "summary": "ＨＰＶワクチン巡り 県議会に陳情書 子宮頸がん予防 鹿児島（KKB鹿児島放送）&nbsp;&nbsp;Yahoo!ニュースHPVワクチンの男性定期接種、目下のハードルは費用対効果 「エビデンス」固執に懸念も&nbsp;&nbsp;産経ニュース鹿沼 松井市長へ要望書て提出「HPVワクチン 男性への独自助成と子宮頸がん撲滅」に向けて&nbsp;&nbsp;公明党ＨＰＶワクチン巡り 県議会に陳情書 子宮頸がん予防 鹿児島&nbsp;&nbsp;ｄメニューニュース",
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92QzBTb0tnWkNPalNBQXJJa0pWV2gtdmZ0ZGROM1dyUHZHczJGQkMxcUJZM1dxOE1nWi1yMjRBMmIyREptYmFRUFRGOXJXY1Q5N3o0NkhWZUFjVXdWaDFOZFB2WFpzYUptR2U2b1U5TUdYSHc3Wmg1VkVMMGdTSm8?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "がん",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "ゾビラックス軟膏５％（選）",
+              "url": "/drugs/acyclovir/"
+            },
+            {
+              "slug": "theophylline",
+              "name": "ユニコン錠１００　１００ｍｇ（選）",
+              "url": "/drugs/theophylline/"
+            },
+            {
+              "slug": "risperidone",
+              "name": "リスパダール錠２ｍｇ（選）",
+              "url": "/drugs/risperidone/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "リウマトレックスカプセル２ｍｇ（選）",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "atorvastatin",
+              "name": "アトーゼット配合錠ＨＤ（選）",
+              "url": "/drugs/atorvastatin/"
+            },
+            {
+              "slug": "cyclosporine",
+              "name": "ネオーラル５０ｍｇカプセル（選）",
+              "url": "/drugs/cyclosporine/"
+            },
+            {
+              "slug": "azithromycin",
+              "name": "ジスロマック細粒小児用１０％　１００ｍｇ（選）",
+              "url": "/drugs/azithromycin/"
+            },
+            {
+              "slug": "valsartan",
+              "name": "ディオバンＯＤ錠１６０ｍｇ（選）",
+              "url": "/drugs/valsartan/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "テグレトール錠１００ｍｇ（選）",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "morphine",
+              "name": "モルヒネ硫酸塩水和物徐放細粒分包３０ｍｇ「フジモト」",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "pravastatin",
+              "name": "メバロチン錠５　５ｍｇ（選）",
+              "url": "/drugs/pravastatin/"
+            },
+            {
+              "slug": "atenolol",
+              "name": "テノーミン錠５０　５０ｍｇ（選）",
+              "url": "/drugs/atenolol/"
+            },
+            {
+              "slug": "loperamide",
+              "name": "ロペミンカプセル１ｍｇ（選）",
+              "url": "/drugs/loperamide/"
+            },
+            {
+              "slug": "simvastatin",
+              "name": "リポバス錠５　５ｍｇ（選）",
+              "url": "/drugs/simvastatin/"
+            },
+            {
+              "slug": "gefitinib",
+              "name": "イレッサ錠２５０　２５０ｍｇ（選）",
+              "url": "/drugs/gefitinib/"
+            },
+            {
+              "slug": "carvedilol",
+              "name": "アーチスト錠２０ｍｇ（選）",
+              "url": "/drugs/carvedilol/"
+            },
+            {
+              "slug": "capecitabine",
+              "name": "ゼローダ錠３００　３００ｍｇ（選）",
+              "url": "/drugs/capecitabine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "ホリゾン錠５ｍｇ（選）",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "lorazepam",
+              "name": "ワイパックス錠１．０　１ｍｇ（選）",
+              "url": "/drugs/lorazepam/"
+            },
+            {
+              "slug": "propranolol",
+              "name": "インデラル錠１０ｍｇ（選）",
+              "url": "/drugs/propranolol/"
+            },
+            {
+              "slug": "spironolactone",
+              "name": "アルダクトンＡ錠５０ｍｇ（選）",
+              "url": "/drugs/spironolactone/"
+            },
+            {
+              "slug": "metoprolol",
+              "name": "ロプレソール錠４０ｍｇ（選）",
+              "url": "/drugs/metoprolol/"
+            },
+            {
+              "slug": "enalapril",
+              "name": "レニベース錠１０　１０ｍｇ（選）",
+              "url": "/drugs/enalapril/"
+            },
+            {
+              "slug": "lisinopril",
+              "name": "ロンゲス錠２０ｍｇ（選）",
+              "url": "/drugs/lisinopril/"
+            },
+            {
+              "slug": "diltiazem",
+              "name": "ヘルベッサー錠６０　６０ｍｇ（選）",
+              "url": "/drugs/diltiazem/"
+            },
+            {
+              "slug": "amlodipine",
+              "name": "エックスフォージ配合ＯＤ錠（選）",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "clarithromycin",
+              "name": "クラリス錠５０小児用　５０ｍｇ（選）",
+              "url": "/drugs/clarithromycin/"
+            },
+            {
+              "slug": "dexamethasone",
+              "name": "サンテゾーン点眼液（０．１％）（選）",
+              "url": "/drugs/dexamethasone/"
+            },
+            {
+              "slug": "lidocaine",
+              "name": "リドカイン（１８ｍｇ）３０．５ｍｍ×５０．０ｍｍ貼付剤",
+              "url": "/drugs/lidocaine/"
+            },
+            {
+              "slug": "bisoprolol",
+              "name": "メインテート錠５ｍｇ（選）",
+              "url": "/drugs/bisoprolol/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "ミカムロ配合錠ＢＰ（選）",
+              "url": "/drugs/telmisartan/"
+            },
+            {
+              "slug": "rosuvastatin",
+              "name": "クレストールＯＤ錠５ｍｇ（選）",
+              "url": "/drugs/rosuvastatin/"
+            },
+            {
+              "slug": "imatinib",
+              "name": "グリベック錠１００ｍｇ（選）",
+              "url": "/drugs/imatinib/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "プラビックス錠７５ｍｇ（選）",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "sertraline",
+              "name": "ジェイゾロフトＯＤ錠１００ｍｇ（選）",
+              "url": "/drugs/sertraline/"
+            },
+            {
+              "slug": "betamethasone",
+              "name": "リンデロン−Ｖ軟膏０．１２％（選）",
+              "url": "/drugs/betamethasone/"
+            },
+            {
+              "slug": "timolol",
+              "name": "デュオトラバ配合点眼液（選）",
+              "url": "/drugs/timolol/"
+            },
+            {
+              "slug": "diclofenac",
+              "name": "ボルタレンサポ５０ｍｇ（選）",
+              "url": "/drugs/diclofenac/"
+            },
+            {
+              "slug": "budesonide",
+              "name": "シムビコートタービュヘイラー６０吸入（選）",
+              "url": "/drugs/budesonide/"
+            },
+            {
+              "slug": "moxifloxacin",
+              "name": "ベガモックス点眼液０．５％（選）",
+              "url": "/drugs/moxifloxacin/"
+            },
+            {
+              "slug": "verapamil",
+              "name": "ワソラン錠４０ｍｇ（選）",
+              "url": "/drugs/verapamil/"
+            },
+            {
+              "slug": "levofloxacin",
+              "name": "クラビット点眼液１．５％（選）",
+              "url": "/drugs/levofloxacin/"
+            },
+            {
+              "slug": "triamcinolone",
+              "name": "レダコート軟膏０．１％（選）",
+              "url": "/drugs/triamcinolone/"
+            },
+            {
+              "slug": "celecoxib",
+              "name": "セレコックス錠２００ｍｇ（選）",
+              "url": "/drugs/celecoxib/"
+            },
+            {
+              "slug": "ezetimibe",
+              "name": "ゼチーア錠１０ｍｇ（選）",
+              "url": "/drugs/ezetimibe/"
+            },
+            {
+              "slug": "topiramate",
+              "name": "トピナ錠２５ｍｇ（選）",
+              "url": "/drugs/topiramate/"
+            },
+            {
+              "slug": "erlotinib",
+              "name": "エルロチニブ錠１５０ｍｇ「ＮＫ」",
+              "url": "/drugs/erlotinib/"
+            },
+            {
+              "slug": "montelukast",
+              "name": "シングレアＯＤ錠１０ｍｇ（選）",
+              "url": "/drugs/montelukast/"
+            },
+            {
+              "slug": "prednisolone",
+              "name": "プレドネマ注腸２０ｍｇ",
+              "url": "/drugs/prednisolone/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "ラミクタール錠２５ｍｇ（選）",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "hydrochlorothiazide",
+              "name": "プレミネント配合錠ＨＤ（選）",
+              "url": "/drugs/hydrochlorothiazide/"
+            },
+            {
+              "slug": "losartan",
+              "name": "ニューロタン錠５０ｍｇ（選）",
+              "url": "/drugs/losartan/"
+            },
+            {
+              "slug": "latanoprost",
+              "name": "ザラカム配合点眼液（選）",
+              "url": "/drugs/latanoprost/"
+            },
+            {
+              "slug": "clotrimazole",
+              "name": "エンペシドクリーム１％（選）",
+              "url": "/drugs/clotrimazole/"
+            },
+            {
+              "slug": "amoxicillin",
+              "name": "ワイドシリン細粒２０％　２００ｍｇ",
+              "url": "/drugs/amoxicillin/"
+            },
+            {
+              "slug": "ampicillin",
+              "name": "ビクシリンＳ配合錠　（２５０ｍｇ）",
+              "url": "/drugs/ampicillin/"
+            },
+            {
+              "slug": "lamivudine",
+              "name": "エプジコム配合錠（選）",
+              "url": "/drugs/lamivudine/"
+            },
+            {
+              "slug": "warfarin",
+              "name": "ワルファリンＫ細粒０．２％「ＮＳ」",
+              "url": "/drugs/warfarin/"
+            },
+            {
+              "slug": "fenofibrate",
+              "name": "トライコア錠８０ｍｇ（選）",
+              "url": "/drugs/fenofibrate/"
+            },
+            {
+              "slug": "hydrocortisone",
+              "name": "ヘモレックス軟膏",
+              "url": "/drugs/hydrocortisone/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "プラスグレル錠５ｍｇ「ＤＳＥＰ」",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "tramadol",
+              "name": "トラマールＯＤ錠５０ｍｇ（選）",
+              "url": "/drugs/tramadol/"
+            },
+            {
+              "slug": "metronidazole",
+              "name": "メトロニダゾールゲル０．７５％「マルイシ」",
+              "url": "/drugs/metronidazole/"
+            },
+            {
+              "slug": "lactulose",
+              "name": "ラグノスＮＦ経口ゼリー分包１２ｇ　５４．１６７％",
+              "url": "/drugs/lactulose/"
+            },
+            {
+              "slug": "levetiracetam",
+              "name": "レベチラセタム粒状錠５００ｍｇ「サワイ」",
+              "url": "/drugs/levetiracetam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "3e8d5b413e07",
       "title": "熱中症リスクは暑さだけで決まらない？持病や生活習慣との関連が明らかに｜ニュース",
       "published": "2026-11-24T07:29:57+00:00",
@@ -3704,36 +4718,369 @@
       "matched_keywords": []
     },
     {
-      "id": "135eb2f76697",
-      "title": "風疹ウイルスが人の細胞に侵入する「入り口」特定 母子感染経路解明や予防法開発に期待",
-      "published": "2026-11-24T07:08:32+00:00",
-      "summary": "風疹ウイルスが人の細胞に侵入する「入り口」特定 母子感染経路解明や予防法開発に期待&nbsp;&nbsp;産経ニュース風疹の「侵入口」特定 健康危機管理機構など 母子感染経路解明に期待｜朝刊・夕刊ニュース｜下野新聞デジタル&nbsp;&nbsp;下野新聞社風疹ウイルスの「入り口」特定&nbsp;&nbsp;埼玉新聞風疹ウイルスの電子顕微鏡写真（国立感染症研究所提供） - 風疹ウイルスの「入り口」特定 母子感染経路の解明に期待 - 写真・画像(1/1)&nbsp;&nbsp;西日本新聞me風疹ウイルスの「入り口」特定 母子感染経路の解明に期待 | | 全国のニュース&nbsp;&nbsp;佐賀新聞",
+      "id": "71f101b28efa",
+      "title": "たるみ・ハリ不足、9万9000円でどうケアする？肌を育むクリームvs凹みを補う美容医療。医師が解説（VOCE）",
+      "published": "2026-11-24T05:36:00+00:00",
+      "summary": "たるみ・ハリ不足、9万9000円でどうケアする？肌を育むクリームvs凹みを補う美容医療。医師が解説（VOCE）&nbsp;&nbsp;Yahoo!ニュース",
       "sources": [
         {
-          "name": "産経ニュース",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCRndyTFo3OWY4c1MtVk0wT3NYdTQtWG9uSEk5NnZZOExRN2Z4Qjc2cE5WVXM5RXBDZmstUGhrQXBEOFQ0UHc0dUEycDRxbDRCbkx4ZmVTMC1yVTRvUXJzeWtfUDJ5c3Z4T2FnemFibXhFZlJnU2c?oc=5"
+          "name": "Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZR3ktVUZpM0t4Mk04S201NHlwMU8yNWpWV0hsYkFsX1lOck0yb2swWTg4T0hrNDltTTNWRk9JcUVSbVVNS1JvY21hLW5DenZWaXZpeS1uYklSQ0o5X2RpTE5jbnVKdWdpcXdwZExUUGozNDRzeXZ4ZDFoUEcxZ0E?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "4961d92b6d66",
-      "title": "視神経細胞のシート化技術を開発 iPS細胞を活用、新治療に期待（共同通信）",
-      "published": "2026-11-23T06:44:42+00:00",
-      "summary": "視神経細胞のシート化技術を開発 iPS細胞を活用、新治療に期待（共同通信）&nbsp;&nbsp;Yahoo!ニュース視神経細胞をシート化 東北大開発&nbsp;&nbsp;Yahoo!ニュース視神経細胞のシート化技術、iPS活用で新治療に期待 東北大チーム&nbsp;&nbsp;日本経済新聞視神経細胞のシート化技術を開発 ｉＰＳ細胞を活用、新治療に期待&nbsp;&nbsp;岩手日報写真：視神経細胞のシート化技術を開発 ｉＰＳ細胞を活用、新治療に期待&nbsp;&nbsp;沖縄タイムス社",
+      "id": "7fc41a799b92",
+      "title": "Ⅱ期前立腺がんの70代男性、抗凝固剤を服用中で放射線療法の合併症が心配 がん電話相談から（産経新聞）",
+      "published": "2026-11-23T23:44:59+00:00",
+      "summary": "Ⅱ期前立腺がんの70代男性、抗凝固剤を服用中で放射線療法の合併症が心配 がん電話相談から（産経新聞）&nbsp;&nbsp;Yahoo!ニュース",
       "sources": [
         {
           "name": "Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sMlc4dzN3d0d0enJuSEM0VGc1emVCRjdUTldIWVY3X1d3alFuTnRfaGpPVjhiNGdMMkxkX1NDTkRyV1VOMnFIdzlBN2RPRnQ5ZUc4SnUtZXVtWEVXRmhFYWRxeEhPZFVLaXpYaE9SbVp3dm40eTJib0Etcktxam8?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00cWRJcVg0Skh4Q0QyTW5WSl9zZUpEZGZGYTRUX2ZtQk5oM0s3aWZBcjlPc214ejVhZ1ZLZWpfcEs0QTJpc2ZrMGloNFl0T3ZRUnBKblNaVUM1bVFkS05QRlpoN1MwUjJ4dlJac2FwN2hLemFZaWFpZlRMVzdxN00?oc=5"
         }
       ],
-      "matched_keywords": []
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "がん",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "ゾビラックス軟膏５％（選）",
+              "url": "/drugs/acyclovir/"
+            },
+            {
+              "slug": "theophylline",
+              "name": "ユニコン錠１００　１００ｍｇ（選）",
+              "url": "/drugs/theophylline/"
+            },
+            {
+              "slug": "risperidone",
+              "name": "リスパダール錠２ｍｇ（選）",
+              "url": "/drugs/risperidone/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "リウマトレックスカプセル２ｍｇ（選）",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "atorvastatin",
+              "name": "アトーゼット配合錠ＨＤ（選）",
+              "url": "/drugs/atorvastatin/"
+            },
+            {
+              "slug": "cyclosporine",
+              "name": "ネオーラル５０ｍｇカプセル（選）",
+              "url": "/drugs/cyclosporine/"
+            },
+            {
+              "slug": "azithromycin",
+              "name": "ジスロマック細粒小児用１０％　１００ｍｇ（選）",
+              "url": "/drugs/azithromycin/"
+            },
+            {
+              "slug": "valsartan",
+              "name": "ディオバンＯＤ錠１６０ｍｇ（選）",
+              "url": "/drugs/valsartan/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "テグレトール錠１００ｍｇ（選）",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "morphine",
+              "name": "モルヒネ硫酸塩水和物徐放細粒分包３０ｍｇ「フジモト」",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "pravastatin",
+              "name": "メバロチン錠５　５ｍｇ（選）",
+              "url": "/drugs/pravastatin/"
+            },
+            {
+              "slug": "atenolol",
+              "name": "テノーミン錠５０　５０ｍｇ（選）",
+              "url": "/drugs/atenolol/"
+            },
+            {
+              "slug": "loperamide",
+              "name": "ロペミンカプセル１ｍｇ（選）",
+              "url": "/drugs/loperamide/"
+            },
+            {
+              "slug": "simvastatin",
+              "name": "リポバス錠５　５ｍｇ（選）",
+              "url": "/drugs/simvastatin/"
+            },
+            {
+              "slug": "gefitinib",
+              "name": "イレッサ錠２５０　２５０ｍｇ（選）",
+              "url": "/drugs/gefitinib/"
+            },
+            {
+              "slug": "carvedilol",
+              "name": "アーチスト錠２０ｍｇ（選）",
+              "url": "/drugs/carvedilol/"
+            },
+            {
+              "slug": "capecitabine",
+              "name": "ゼローダ錠３００　３００ｍｇ（選）",
+              "url": "/drugs/capecitabine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "ホリゾン錠５ｍｇ（選）",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "lorazepam",
+              "name": "ワイパックス錠１．０　１ｍｇ（選）",
+              "url": "/drugs/lorazepam/"
+            },
+            {
+              "slug": "propranolol",
+              "name": "インデラル錠１０ｍｇ（選）",
+              "url": "/drugs/propranolol/"
+            },
+            {
+              "slug": "spironolactone",
+              "name": "アルダクトンＡ錠５０ｍｇ（選）",
+              "url": "/drugs/spironolactone/"
+            },
+            {
+              "slug": "metoprolol",
+              "name": "ロプレソール錠４０ｍｇ（選）",
+              "url": "/drugs/metoprolol/"
+            },
+            {
+              "slug": "enalapril",
+              "name": "レニベース錠１０　１０ｍｇ（選）",
+              "url": "/drugs/enalapril/"
+            },
+            {
+              "slug": "lisinopril",
+              "name": "ロンゲス錠２０ｍｇ（選）",
+              "url": "/drugs/lisinopril/"
+            },
+            {
+              "slug": "diltiazem",
+              "name": "ヘルベッサー錠６０　６０ｍｇ（選）",
+              "url": "/drugs/diltiazem/"
+            },
+            {
+              "slug": "amlodipine",
+              "name": "エックスフォージ配合ＯＤ錠（選）",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "clarithromycin",
+              "name": "クラリス錠５０小児用　５０ｍｇ（選）",
+              "url": "/drugs/clarithromycin/"
+            },
+            {
+              "slug": "dexamethasone",
+              "name": "サンテゾーン点眼液（０．１％）（選）",
+              "url": "/drugs/dexamethasone/"
+            },
+            {
+              "slug": "lidocaine",
+              "name": "リドカイン（１８ｍｇ）３０．５ｍｍ×５０．０ｍｍ貼付剤",
+              "url": "/drugs/lidocaine/"
+            },
+            {
+              "slug": "bisoprolol",
+              "name": "メインテート錠５ｍｇ（選）",
+              "url": "/drugs/bisoprolol/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "ミカムロ配合錠ＢＰ（選）",
+              "url": "/drugs/telmisartan/"
+            },
+            {
+              "slug": "rosuvastatin",
+              "name": "クレストールＯＤ錠５ｍｇ（選）",
+              "url": "/drugs/rosuvastatin/"
+            },
+            {
+              "slug": "imatinib",
+              "name": "グリベック錠１００ｍｇ（選）",
+              "url": "/drugs/imatinib/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "プラビックス錠７５ｍｇ（選）",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "sertraline",
+              "name": "ジェイゾロフトＯＤ錠１００ｍｇ（選）",
+              "url": "/drugs/sertraline/"
+            },
+            {
+              "slug": "betamethasone",
+              "name": "リンデロン−Ｖ軟膏０．１２％（選）",
+              "url": "/drugs/betamethasone/"
+            },
+            {
+              "slug": "timolol",
+              "name": "デュオトラバ配合点眼液（選）",
+              "url": "/drugs/timolol/"
+            },
+            {
+              "slug": "diclofenac",
+              "name": "ボルタレンサポ５０ｍｇ（選）",
+              "url": "/drugs/diclofenac/"
+            },
+            {
+              "slug": "budesonide",
+              "name": "シムビコートタービュヘイラー６０吸入（選）",
+              "url": "/drugs/budesonide/"
+            },
+            {
+              "slug": "moxifloxacin",
+              "name": "ベガモックス点眼液０．５％（選）",
+              "url": "/drugs/moxifloxacin/"
+            },
+            {
+              "slug": "verapamil",
+              "name": "ワソラン錠４０ｍｇ（選）",
+              "url": "/drugs/verapamil/"
+            },
+            {
+              "slug": "levofloxacin",
+              "name": "クラビット点眼液１．５％（選）",
+              "url": "/drugs/levofloxacin/"
+            },
+            {
+              "slug": "triamcinolone",
+              "name": "レダコート軟膏０．１％（選）",
+              "url": "/drugs/triamcinolone/"
+            },
+            {
+              "slug": "celecoxib",
+              "name": "セレコックス錠２００ｍｇ（選）",
+              "url": "/drugs/celecoxib/"
+            },
+            {
+              "slug": "ezetimibe",
+              "name": "ゼチーア錠１０ｍｇ（選）",
+              "url": "/drugs/ezetimibe/"
+            },
+            {
+              "slug": "topiramate",
+              "name": "トピナ錠２５ｍｇ（選）",
+              "url": "/drugs/topiramate/"
+            },
+            {
+              "slug": "erlotinib",
+              "name": "エルロチニブ錠１５０ｍｇ「ＮＫ」",
+              "url": "/drugs/erlotinib/"
+            },
+            {
+              "slug": "montelukast",
+              "name": "シングレアＯＤ錠１０ｍｇ（選）",
+              "url": "/drugs/montelukast/"
+            },
+            {
+              "slug": "prednisolone",
+              "name": "プレドネマ注腸２０ｍｇ",
+              "url": "/drugs/prednisolone/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "ラミクタール錠２５ｍｇ（選）",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "hydrochlorothiazide",
+              "name": "プレミネント配合錠ＨＤ（選）",
+              "url": "/drugs/hydrochlorothiazide/"
+            },
+            {
+              "slug": "losartan",
+              "name": "ニューロタン錠５０ｍｇ（選）",
+              "url": "/drugs/losartan/"
+            },
+            {
+              "slug": "latanoprost",
+              "name": "ザラカム配合点眼液（選）",
+              "url": "/drugs/latanoprost/"
+            },
+            {
+              "slug": "clotrimazole",
+              "name": "エンペシドクリーム１％（選）",
+              "url": "/drugs/clotrimazole/"
+            },
+            {
+              "slug": "amoxicillin",
+              "name": "ワイドシリン細粒２０％　２００ｍｇ",
+              "url": "/drugs/amoxicillin/"
+            },
+            {
+              "slug": "ampicillin",
+              "name": "ビクシリンＳ配合錠　（２５０ｍｇ）",
+              "url": "/drugs/ampicillin/"
+            },
+            {
+              "slug": "lamivudine",
+              "name": "エプジコム配合錠（選）",
+              "url": "/drugs/lamivudine/"
+            },
+            {
+              "slug": "warfarin",
+              "name": "ワルファリンＫ細粒０．２％「ＮＳ」",
+              "url": "/drugs/warfarin/"
+            },
+            {
+              "slug": "fenofibrate",
+              "name": "トライコア錠８０ｍｇ（選）",
+              "url": "/drugs/fenofibrate/"
+            },
+            {
+              "slug": "hydrocortisone",
+              "name": "ヘモレックス軟膏",
+              "url": "/drugs/hydrocortisone/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "プラスグレル錠５ｍｇ「ＤＳＥＰ」",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "tramadol",
+              "name": "トラマールＯＤ錠５０ｍｇ（選）",
+              "url": "/drugs/tramadol/"
+            },
+            {
+              "slug": "metronidazole",
+              "name": "メトロニダゾールゲル０．７５％「マルイシ」",
+              "url": "/drugs/metronidazole/"
+            },
+            {
+              "slug": "lactulose",
+              "name": "ラグノスＮＦ経口ゼリー分包１２ｇ　５４．１６７％",
+              "url": "/drugs/lactulose/"
+            },
+            {
+              "slug": "levetiracetam",
+              "name": "レベチラセタム粒状錠５００ｍｇ「サワイ」",
+              "url": "/drugs/levetiracetam/"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "ba7bdc26c95a",
       "title": "ＲＳウイルスにワクチン～あのね、こどもはね（３３）神尾智予氏",
       "published": "2026-11-23T02:55:55+00:00",
-      "summary": "ＲＳウイルスにワクチン～あのね、こどもはね（３３）神尾智予氏&nbsp;&nbsp;十勝毎日新聞RSウイルス感染症 乳児の初感染は重症化も 妊婦へのワクチン、定期接種対象に【白鷗大・岡田教授が解説】&nbsp;&nbsp;下野新聞社RSウイルス予防接種が定期接種化されます！&nbsp;&nbsp;公明党",
+      "summary": "ＲＳウイルスにワクチン～あのね、こどもはね（３３）神尾智予氏&nbsp;&nbsp;十勝毎日新聞Google ニュースで見出しと意見をもっと見る",
       "sources": [
         {
           "name": "十勝毎日新聞",
@@ -3741,6 +5088,596 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "69dfbe8cac58",
+      "title": "糖尿病リスク把握の指標、医師と生活者の考えにギャップあり（＠ＤＩＭＥ）",
+      "published": "2026-11-22T11:51:11+00:00",
+      "summary": "糖尿病リスク把握の指標、医師と生活者の考えにギャップあり（＠ＤＩＭＥ）&nbsp;&nbsp;Yahoo!ニュースGoogle ニュースで見出しと意見をもっと見る",
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUDZzVm9TeHRjNGFOZmlzSVNaU1B2LUtROVZ1aWduMm41ZWFFRmlZZTl6VXZWNjVsa1JEdXBlblprbzRQV0lqWklIV04tRC1Wd0xaRUhoYkJjWGNlUEUyMTZuSmNnRkJ2cmFCTVptN2QxYTJUSnh0Tm4wTE9jSzVrZnRGYWZoVkhs?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "48bded4cd43c",
+      "title": "深刻な先天性遺伝性疾患の治療に光、遺伝子治療実験で有望な成果",
+      "published": "2026-11-22T08:00:00+00:00",
+      "summary": "深刻な先天性遺伝性疾患の治療に光、遺伝子治療実験で有望な成果&nbsp;&nbsp;Yahoo!ニュース",
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LbVpjZHlpeC1kcEhGRTVlU3hmWWUyM2s5cFpieDdqZzhtRXY0amJ4b19hVkpTYkdMVjloVWFMOUluOWpHX2tCSjhkanVEY2FHMFFuRGNzYjNWOVZnUm00YzlEa2JscEJxMVJBaWdtS1Y3NTZ3ZFY0cGpGTzQ1U00?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "1df1f5ba1166",
+      "title": "HIV・梅毒検査500円で 12月1日 世界エイズデー 来月25日まで、沖縄県内6カ所（琉球新報）",
+      "published": "2026-11-28T01:51:25+00:00",
+      "summary": "HIV・梅毒検査500円で 12月1日 世界エイズデー 来月25日まで、沖縄県内6カ所（琉球新報）&nbsp;&nbsp;Yahoo!ニュースエイズ・性感染症の無料検査 12月1日に群馬・高崎市 検査の滞在時間を大幅短縮へ あす27日まで申し込み&nbsp;&nbsp;上毛新聞電子版エイズ防止 大学祭で啓発 国際ソロプチミスト焼津&nbsp;&nbsp;静岡新聞DIGITALエイズ（AIDS） 症状なく進行し免疫が低下 予防に加え重要な早期発見【白鷗大・岡田教授が解説】 人と社会と感染症（39）&nbsp;&nbsp;47NEWS【医療機関の皆様へ】HIV検査の協力依頼について&nbsp;&nbsp;札幌市",
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvT3JDc3ZjWW1kRnlXQkVMWXlWVURfT2UzUUttNDNhdWtlQXk1NVg3VlpqMVJxajZjQzhlOFVkb3ByQXJLNzEyOUM2U29BNE12YUN2Nk4yTUpVTHBQVUN3aE0wd0FUaTE4Zy04T0VWWHlicFlLcHhGel9qTnliVVk?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "AIDS",
+          "keyword": "AIDS",
+          "related_drugs": [
+            {
+              "slug": "pravastatin",
+              "name": "メバロチン錠５　５ｍｇ（選）",
+              "url": "/drugs/pravastatin/"
+            },
+            {
+              "slug": "lamivudine",
+              "name": "エプジコム配合錠（選）",
+              "url": "/drugs/lamivudine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ad7a8e0058fd",
+      "title": "【医師に聞くインフルエンザ対策】今すぐ始めて！喉のバリア機能の守り方",
+      "published": "2026-11-27T12:00:00+00:00",
+      "summary": "【医師に聞くインフルエンザ対策】今すぐ始めて！喉のバリア機能の守り方&nbsp;&nbsp;Infoseek感染症対策 日常の“のど”ケアが重要!（ABA青森朝日放送）&nbsp;&nbsp;Yahoo!ニュース冬の健康管理、カギを握るのは「のど免疫」！？ 最新研究で見えた\"新しいのどケア\"とは&nbsp;&nbsp;読売新聞《冬の体調管理に新常識？》実は“のど”に集まっていた免疫細胞の司令塔、注目成分「ラクトフェリン」との意外な関係&nbsp;&nbsp;NEWSポストセブン【医師に聞くインフルエンザ対策】今すぐ始めて！喉のバリア機能の守り方（HALMEK up）&nbsp;&nbsp;Yahoo!ニュース",
+      "sources": [
+        {
+          "name": "Infoseek",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkUDNhd0NORW5kNDZsRHl3eGRKOXZkMkVXNWNTWkhOZnFPb1dtdjAyQW9RQVlSX0ZjS1djUGROMzNrZW9fUjFtWlNpYWtLS1d4R1ZmY0JiZXVQZmxFemFWZEZWdHBOZzdw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "influenza",
+          "keyword": "インフルエンザ",
+          "related_drugs": [
+            {
+              "slug": "oseltamivir",
+              "name": "タミフルドライシロップ３％（選）",
+              "url": "/drugs/oseltamivir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "39f0e53c6bc7",
+      "title": "高尿酸血症治療薬の種類によって腎機能の経過に違いがある可能性 - Science Tokyo",
+      "published": "2026-11-27T05:10:39+00:00",
+      "summary": "高尿酸血症治療薬の種類によって腎機能の経過に違いがある可能性&nbsp;&nbsp;Science Tokyo",
+      "sources": [
+        {
+          "name": "Science Tokyo",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9naWdZdmlnSS1UX0VROGRfUmw2b01naUowRjBfeXBKQ1Y0RVNoY3pPUTFMTkVSUjB4cnNtSW5JRGZoYUU3OFh3WUJjNjB5UEVtb1BJWVpR?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "高尿酸血症",
+          "related_drugs": [
+            {
+              "slug": "cyclosporine",
+              "name": "ネオーラル５０ｍｇカプセル（選）",
+              "url": "/drugs/cyclosporine/"
+            },
+            {
+              "slug": "allopurinol",
+              "name": "ザイロリック錠１００　１００ｍｇ（選）",
+              "url": "/drugs/allopurinol/"
+            },
+            {
+              "slug": "dexamethasone",
+              "name": "サンテゾーン点眼液（０．１％）（選）",
+              "url": "/drugs/dexamethasone/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "プラビックス錠７５ｍｇ（選）",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "betamethasone",
+              "name": "リンデロン−Ｖ軟膏０．１２％（選）",
+              "url": "/drugs/betamethasone/"
+            },
+            {
+              "slug": "diclofenac",
+              "name": "ボルタレンサポ５０ｍｇ（選）",
+              "url": "/drugs/diclofenac/"
+            },
+            {
+              "slug": "budesonide",
+              "name": "シムビコートタービュヘイラー６０吸入（選）",
+              "url": "/drugs/budesonide/"
+            },
+            {
+              "slug": "triamcinolone",
+              "name": "レダコート軟膏０．１％（選）",
+              "url": "/drugs/triamcinolone/"
+            },
+            {
+              "slug": "celecoxib",
+              "name": "セレコックス錠２００ｍｇ（選）",
+              "url": "/drugs/celecoxib/"
+            },
+            {
+              "slug": "prednisolone",
+              "name": "プレドネマ注腸２０ｍｇ",
+              "url": "/drugs/prednisolone/"
+            },
+            {
+              "slug": "warfarin",
+              "name": "ワルファリンＫ細粒０．２％「ＮＳ」",
+              "url": "/drugs/warfarin/"
+            },
+            {
+              "slug": "hydrocortisone",
+              "name": "ヘモレックス軟膏",
+              "url": "/drugs/hydrocortisone/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "プラスグレル錠５ｍｇ「ＤＳＥＰ」",
+              "url": "/drugs/prasugrel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2d94b60559b7",
+      "title": "50代女性が《心配している病気》ランキング 5位「更年期障害」4位「白内障・緑内障」…TOP3は？",
+      "published": "2026-11-26T08:24:13+00:00",
+      "summary": "50代女性が《心配している病気》ランキング 5位「更年期障害」4位「白内障・緑内障」…TOP3は？&nbsp;&nbsp;ニコニコニュース",
+      "sources": [
+        {
+          "name": "ニコニコニュース",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9fTnBUZk5JRi1raUI2TzY2LWJURy1ENzMxRC1pM2pzbklDZ3duNDlyeGV5MlZSYWFWZEdYdEZUSmdGSjBtakVGWi0xRmlGWXd4bnpISUg1X0xvcDk1NDhFdmVFdXYwQ01nMGo5MDRlSThRYWc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "緑内障",
+          "related_drugs": [
+            {
+              "slug": "atorvastatin",
+              "name": "アトーゼット配合錠ＨＤ（選）",
+              "url": "/drugs/atorvastatin/"
+            },
+            {
+              "slug": "pravastatin",
+              "name": "メバロチン錠５　５ｍｇ（選）",
+              "url": "/drugs/pravastatin/"
+            },
+            {
+              "slug": "simvastatin",
+              "name": "リポバス錠５　５ｍｇ（選）",
+              "url": "/drugs/simvastatin/"
+            },
+            {
+              "slug": "rosuvastatin",
+              "name": "クレストールＯＤ錠５ｍｇ（選）",
+              "url": "/drugs/rosuvastatin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "menopause",
+          "keyword": "更年期",
+          "related_drugs": [
+            {
+              "slug": "clotrimazole",
+              "name": "エンペシドクリーム１％（選）",
+              "url": "/drugs/clotrimazole/"
+            },
+            {
+              "slug": "metronidazole",
+              "name": "メトロニダゾールゲル０．７５％「マルイシ」",
+              "url": "/drugs/metronidazole/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "更年期障害",
+          "keyword": "更年期障害",
+          "related_drugs": [
+            {
+              "slug": "clotrimazole",
+              "name": "エンペシドクリーム１％（選）",
+              "url": "/drugs/clotrimazole/"
+            },
+            {
+              "slug": "metronidazole",
+              "name": "メトロニダゾールゲル０．７５％「マルイシ」",
+              "url": "/drugs/metronidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d63ea992ab7e",
+      "title": "HPVワクチンの男性定期接種、目下のハードルは費用対効果 「エビデンス」固執に懸念も",
+      "published": "2026-11-25T22:00:00+00:00",
+      "summary": "HPVワクチンの男性定期接種、目下のハードルは費用対効果 「エビデンス」固執に懸念も&nbsp;&nbsp;産経ニュースＨＰＶワクチン巡り 県議会に陳情書 子宮頸がん予防 鹿児島（KKB鹿児島放送）&nbsp;&nbsp;Yahoo!ニュース鹿沼 松井市長へ要望書て提出「HPVワクチン 男性への独自助成と子宮頸がん撲滅」に向けて&nbsp;&nbsp;公明党ＨＰＶワクチン巡り 県議会に陳情書 子宮頸がん予防 鹿児島&nbsp;&nbsp;ｄメニューニュース",
+      "sources": [
+        {
+          "name": "産経ニュース",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rdWpzOWwydlN1UmZJaWR3MlJXQ29VUzQ0aTFpZy1VNW5TdXlaUnRvUnF1b01JenhLcWFobXllM1VabUFjS2hTVThkS0t3anM3cmdRR0RIQlktbERnMmU0T2xDRllyTnBNQnNiZXJ3S3FZYVZqREE?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "がん",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "ゾビラックス軟膏５％（選）",
+              "url": "/drugs/acyclovir/"
+            },
+            {
+              "slug": "theophylline",
+              "name": "ユニコン錠１００　１００ｍｇ（選）",
+              "url": "/drugs/theophylline/"
+            },
+            {
+              "slug": "risperidone",
+              "name": "リスパダール錠２ｍｇ（選）",
+              "url": "/drugs/risperidone/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "リウマトレックスカプセル２ｍｇ（選）",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "atorvastatin",
+              "name": "アトーゼット配合錠ＨＤ（選）",
+              "url": "/drugs/atorvastatin/"
+            },
+            {
+              "slug": "cyclosporine",
+              "name": "ネオーラル５０ｍｇカプセル（選）",
+              "url": "/drugs/cyclosporine/"
+            },
+            {
+              "slug": "azithromycin",
+              "name": "ジスロマック細粒小児用１０％　１００ｍｇ（選）",
+              "url": "/drugs/azithromycin/"
+            },
+            {
+              "slug": "valsartan",
+              "name": "ディオバンＯＤ錠１６０ｍｇ（選）",
+              "url": "/drugs/valsartan/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "テグレトール錠１００ｍｇ（選）",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "morphine",
+              "name": "モルヒネ硫酸塩水和物徐放細粒分包３０ｍｇ「フジモト」",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "pravastatin",
+              "name": "メバロチン錠５　５ｍｇ（選）",
+              "url": "/drugs/pravastatin/"
+            },
+            {
+              "slug": "atenolol",
+              "name": "テノーミン錠５０　５０ｍｇ（選）",
+              "url": "/drugs/atenolol/"
+            },
+            {
+              "slug": "loperamide",
+              "name": "ロペミンカプセル１ｍｇ（選）",
+              "url": "/drugs/loperamide/"
+            },
+            {
+              "slug": "simvastatin",
+              "name": "リポバス錠５　５ｍｇ（選）",
+              "url": "/drugs/simvastatin/"
+            },
+            {
+              "slug": "gefitinib",
+              "name": "イレッサ錠２５０　２５０ｍｇ（選）",
+              "url": "/drugs/gefitinib/"
+            },
+            {
+              "slug": "carvedilol",
+              "name": "アーチスト錠２０ｍｇ（選）",
+              "url": "/drugs/carvedilol/"
+            },
+            {
+              "slug": "capecitabine",
+              "name": "ゼローダ錠３００　３００ｍｇ（選）",
+              "url": "/drugs/capecitabine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "ホリゾン錠５ｍｇ（選）",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "lorazepam",
+              "name": "ワイパックス錠１．０　１ｍｇ（選）",
+              "url": "/drugs/lorazepam/"
+            },
+            {
+              "slug": "propranolol",
+              "name": "インデラル錠１０ｍｇ（選）",
+              "url": "/drugs/propranolol/"
+            },
+            {
+              "slug": "spironolactone",
+              "name": "アルダクトンＡ錠５０ｍｇ（選）",
+              "url": "/drugs/spironolactone/"
+            },
+            {
+              "slug": "metoprolol",
+              "name": "ロプレソール錠４０ｍｇ（選）",
+              "url": "/drugs/metoprolol/"
+            },
+            {
+              "slug": "enalapril",
+              "name": "レニベース錠１０　１０ｍｇ（選）",
+              "url": "/drugs/enalapril/"
+            },
+            {
+              "slug": "lisinopril",
+              "name": "ロンゲス錠２０ｍｇ（選）",
+              "url": "/drugs/lisinopril/"
+            },
+            {
+              "slug": "diltiazem",
+              "name": "ヘルベッサー錠６０　６０ｍｇ（選）",
+              "url": "/drugs/diltiazem/"
+            },
+            {
+              "slug": "amlodipine",
+              "name": "エックスフォージ配合ＯＤ錠（選）",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "clarithromycin",
+              "name": "クラリス錠５０小児用　５０ｍｇ（選）",
+              "url": "/drugs/clarithromycin/"
+            },
+            {
+              "slug": "dexamethasone",
+              "name": "サンテゾーン点眼液（０．１％）（選）",
+              "url": "/drugs/dexamethasone/"
+            },
+            {
+              "slug": "lidocaine",
+              "name": "リドカイン（１８ｍｇ）３０．５ｍｍ×５０．０ｍｍ貼付剤",
+              "url": "/drugs/lidocaine/"
+            },
+            {
+              "slug": "bisoprolol",
+              "name": "メインテート錠５ｍｇ（選）",
+              "url": "/drugs/bisoprolol/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "ミカムロ配合錠ＢＰ（選）",
+              "url": "/drugs/telmisartan/"
+            },
+            {
+              "slug": "rosuvastatin",
+              "name": "クレストールＯＤ錠５ｍｇ（選）",
+              "url": "/drugs/rosuvastatin/"
+            },
+            {
+              "slug": "imatinib",
+              "name": "グリベック錠１００ｍｇ（選）",
+              "url": "/drugs/imatinib/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "プラビックス錠７５ｍｇ（選）",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "sertraline",
+              "name": "ジェイゾロフトＯＤ錠１００ｍｇ（選）",
+              "url": "/drugs/sertraline/"
+            },
+            {
+              "slug": "betamethasone",
+              "name": "リンデロン−Ｖ軟膏０．１２％（選）",
+              "url": "/drugs/betamethasone/"
+            },
+            {
+              "slug": "timolol",
+              "name": "デュオトラバ配合点眼液（選）",
+              "url": "/drugs/timolol/"
+            },
+            {
+              "slug": "diclofenac",
+              "name": "ボルタレンサポ５０ｍｇ（選）",
+              "url": "/drugs/diclofenac/"
+            },
+            {
+              "slug": "budesonide",
+              "name": "シムビコートタービュヘイラー６０吸入（選）",
+              "url": "/drugs/budesonide/"
+            },
+            {
+              "slug": "moxifloxacin",
+              "name": "ベガモックス点眼液０．５％（選）",
+              "url": "/drugs/moxifloxacin/"
+            },
+            {
+              "slug": "verapamil",
+              "name": "ワソラン錠４０ｍｇ（選）",
+              "url": "/drugs/verapamil/"
+            },
+            {
+              "slug": "levofloxacin",
+              "name": "クラビット点眼液１．５％（選）",
+              "url": "/drugs/levofloxacin/"
+            },
+            {
+              "slug": "triamcinolone",
+              "name": "レダコート軟膏０．１％（選）",
+              "url": "/drugs/triamcinolone/"
+            },
+            {
+              "slug": "celecoxib",
+              "name": "セレコックス錠２００ｍｇ（選）",
+              "url": "/drugs/celecoxib/"
+            },
+            {
+              "slug": "ezetimibe",
+              "name": "ゼチーア錠１０ｍｇ（選）",
+              "url": "/drugs/ezetimibe/"
+            },
+            {
+              "slug": "topiramate",
+              "name": "トピナ錠２５ｍｇ（選）",
+              "url": "/drugs/topiramate/"
+            },
+            {
+              "slug": "erlotinib",
+              "name": "エルロチニブ錠１５０ｍｇ「ＮＫ」",
+              "url": "/drugs/erlotinib/"
+            },
+            {
+              "slug": "montelukast",
+              "name": "シングレアＯＤ錠１０ｍｇ（選）",
+              "url": "/drugs/montelukast/"
+            },
+            {
+              "slug": "prednisolone",
+              "name": "プレドネマ注腸２０ｍｇ",
+              "url": "/drugs/prednisolone/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "ラミクタール錠２５ｍｇ（選）",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "hydrochlorothiazide",
+              "name": "プレミネント配合錠ＨＤ（選）",
+              "url": "/drugs/hydrochlorothiazide/"
+            },
+            {
+              "slug": "losartan",
+              "name": "ニューロタン錠５０ｍｇ（選）",
+              "url": "/drugs/losartan/"
+            },
+            {
+              "slug": "latanoprost",
+              "name": "ザラカム配合点眼液（選）",
+              "url": "/drugs/latanoprost/"
+            },
+            {
+              "slug": "clotrimazole",
+              "name": "エンペシドクリーム１％（選）",
+              "url": "/drugs/clotrimazole/"
+            },
+            {
+              "slug": "amoxicillin",
+              "name": "ワイドシリン細粒２０％　２００ｍｇ",
+              "url": "/drugs/amoxicillin/"
+            },
+            {
+              "slug": "ampicillin",
+              "name": "ビクシリンＳ配合錠　（２５０ｍｇ）",
+              "url": "/drugs/ampicillin/"
+            },
+            {
+              "slug": "lamivudine",
+              "name": "エプジコム配合錠（選）",
+              "url": "/drugs/lamivudine/"
+            },
+            {
+              "slug": "warfarin",
+              "name": "ワルファリンＫ細粒０．２％「ＮＳ」",
+              "url": "/drugs/warfarin/"
+            },
+            {
+              "slug": "fenofibrate",
+              "name": "トライコア錠８０ｍｇ（選）",
+              "url": "/drugs/fenofibrate/"
+            },
+            {
+              "slug": "hydrocortisone",
+              "name": "ヘモレックス軟膏",
+              "url": "/drugs/hydrocortisone/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "プラスグレル錠５ｍｇ「ＤＳＥＰ」",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "tramadol",
+              "name": "トラマールＯＤ錠５０ｍｇ（選）",
+              "url": "/drugs/tramadol/"
+            },
+            {
+              "slug": "metronidazole",
+              "name": "メトロニダゾールゲル０．７５％「マルイシ」",
+              "url": "/drugs/metronidazole/"
+            },
+            {
+              "slug": "lactulose",
+              "name": "ラグノスＮＦ経口ゼリー分包１２ｇ　５４．１６７％",
+              "url": "/drugs/lactulose/"
+            },
+            {
+              "slug": "levetiracetam",
+              "name": "レベチラセタム粒状錠５００ｍｇ「サワイ」",
+              "url": "/drugs/levetiracetam/"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "2435e721d36a",
@@ -3904,81 +5841,6 @@
       ]
     },
     {
-      "id": "28e3679f28d5",
-      "title": "50代女性が《心配している病気》ランキング 5位「更年期障害」4位「白内障・緑内障」…TOP3は？ - au Webポータル",
-      "published": "2026-11-26T08:15:00+00:00",
-      "summary": "50代女性が《心配している病気》ランキング 5位「更年期障害」4位「白内障・緑内障」…TOP3は？&nbsp;&nbsp;au Webポータル",
-      "sources": [
-        {
-          "name": "au Webポータル",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tVDhqQ212ZmJOanpJdkRIZ2l2c1RwMDZwUmEzWWxqQXdWZk4yb1l1T2xqYmI2TjJCSFR1bzh1OWlSVllaT2hrLTZaNk84Q0xyVzZxRlFoZ1ZGTXJ5bnlHMG5mUFBWR1J4bmhqdzFB?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "glaucoma",
-          "keyword": "緑内障",
-          "related_drugs": [
-            {
-              "slug": "atorvastatin",
-              "name": "アトーゼット配合錠ＨＤ（選）",
-              "url": "/drugs/atorvastatin/"
-            },
-            {
-              "slug": "pravastatin",
-              "name": "メバロチン錠５　５ｍｇ（選）",
-              "url": "/drugs/pravastatin/"
-            },
-            {
-              "slug": "simvastatin",
-              "name": "リポバス錠５　５ｍｇ（選）",
-              "url": "/drugs/simvastatin/"
-            },
-            {
-              "slug": "rosuvastatin",
-              "name": "クレストールＯＤ錠５ｍｇ（選）",
-              "url": "/drugs/rosuvastatin/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "menopause",
-          "keyword": "更年期",
-          "related_drugs": [
-            {
-              "slug": "clotrimazole",
-              "name": "エンペシドクリーム１％（選）",
-              "url": "/drugs/clotrimazole/"
-            },
-            {
-              "slug": "metronidazole",
-              "name": "メトロニダゾールゲル０．７５％「マルイシ」",
-              "url": "/drugs/metronidazole/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "更年期障害",
-          "keyword": "更年期障害",
-          "related_drugs": [
-            {
-              "slug": "clotrimazole",
-              "name": "エンペシドクリーム１％（選）",
-              "url": "/drugs/clotrimazole/"
-            },
-            {
-              "slug": "metronidazole",
-              "name": "メトロニダゾールゲル０．７５％「マルイシ」",
-              "url": "/drugs/metronidazole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "4ed7cd0936fe",
       "title": "小児インフルエンザワクチンの効果（2025/26シーズン）～入院した発熱患者を対象に, 不活化・経鼻生ワクチンともA型に有効",
       "published": "2026-11-25T05:04:46+00:00",
@@ -4103,37 +5965,6 @@
               "slug": "codeine",
               "name": "ムコブロチン配合シロップ",
               "url": "/drugs/codeine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "cd08e8a3396e",
-      "title": "ＨＩＶ・梅毒検査５００円で １２月１日 世界エイズデー 来月２５日まで、県内６カ所",
-      "published": "2026-11-27T20:00:00+00:00",
-      "summary": "ＨＩＶ・梅毒検査５００円で １２月１日 世界エイズデー 来月２５日まで、県内６カ所&nbsp;&nbsp;琉球新報デジタルエイズ防止 大学祭で啓発 国際ソロプチミスト焼津&nbsp;&nbsp;静岡新聞DIGITALエイズ（AIDS） 症状なく進行し免疫が低下 予防に加え重要な早期発見【白鷗大・岡田教授が解説】 人と社会と感染症（39）&nbsp;&nbsp;47NEWS【医療機関の皆様へ】HIV検査の協力依頼について&nbsp;&nbsp;札幌市１２月１日は「世界エイズデー」です&nbsp;&nbsp;福岡県庁ホームページ",
-      "sources": [
-        {
-          "name": "琉球新報デジタル",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4taUZFTVhMRVh2SUwwcy1uYkc4d0llemVmSHJBZVR2aXpCY0JxOWNNTS1qNEw1MktaZWZhNTZxUTMwUlRPd2tUV0JDSkRWVEw4OG0wbi01X19Tczd0S3BOaw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "AIDS",
-          "keyword": "AIDS",
-          "related_drugs": [
-            {
-              "slug": "pravastatin",
-              "name": "メバロチン錠５　５ｍｇ（選）",
-              "url": "/drugs/pravastatin/"
-            },
-            {
-              "slug": "lamivudine",
-              "name": "エプジコム配合錠（選）",
-              "url": "/drugs/lamivudine/"
             }
           ]
         }
@@ -7765,47 +9596,6 @@
               "slug": "prasugrel",
               "name": "プラスグレル錠５ｍｇ「ＤＳＥＰ」",
               "url": "/drugs/prasugrel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a2d9ae94f9f3",
-      "title": "視神経細胞のシート化技術、iPS活用で新治療に期待 東北大チーム",
-      "published": "2026-11-25T02:00:00+00:00",
-      "summary": "視神経細胞のシート化技術、iPS活用で新治療に期待 東北大チーム&nbsp;&nbsp;日本経済新聞視神経細胞をシート化 東北大開発&nbsp;&nbsp;Yahoo!ニュース視神経細胞のシート化技術を開発 ｉＰＳ細胞を活用、新治療に期待&nbsp;&nbsp;岩手日報写真：視神経細胞のシート化技術を開発 ｉＰＳ細胞を活用、新治療に期待&nbsp;&nbsp;沖縄タイムス社iPS細胞を使った視力再生の課題とシート化技術 - 視神経細胞のシート化技術を開発 iPS細胞を活用、新治療に期待 - 写真・画像(1/1)&nbsp;&nbsp;西日本新聞me",
-      "sources": [
-        {
-          "name": "日本経済新聞",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DTjd0SkU3R25MN3FPOFpCU0lhbTNKcnZSUlRMdlFMaXF6bTlqYUdGeFgwazFoOU9wVkpzaTNXRnpPTVg5NmpuUDd4cUY4dHJvUTNhamhDZmtqbHVtVmoybkJEbm5sX1NvQ2xuTQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "glaucoma",
-          "keyword": "緑内障",
-          "related_drugs": [
-            {
-              "slug": "atorvastatin",
-              "name": "アトーゼット配合錠ＨＤ（選）",
-              "url": "/drugs/atorvastatin/"
-            },
-            {
-              "slug": "pravastatin",
-              "name": "メバロチン錠５　５ｍｇ（選）",
-              "url": "/drugs/pravastatin/"
-            },
-            {
-              "slug": "simvastatin",
-              "name": "リポバス錠５　５ｍｇ（選）",
-              "url": "/drugs/simvastatin/"
-            },
-            {
-              "slug": "rosuvastatin",
-              "name": "クレストールＯＤ錠５ｍｇ（選）",
-              "url": "/drugs/rosuvastatin/"
             }
           ]
         }
