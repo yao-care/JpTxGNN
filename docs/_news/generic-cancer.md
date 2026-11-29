@@ -3,7 +3,7 @@ layout: default
 title: "腫瘍 (generic_cancer) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "腫瘍 (generic_cancer) に関する健康ニュース。ニュース 81 件、関連医薬品 67 件。"
+description: "腫瘍 (generic_cancer) に関する健康ニュース。ニュース 83 件、関連医薬品 67 件。"
 permalink: /news/generic-cancer/
 last_modified_at: 2026-11-29
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="腫瘍 (generic_cancer) に関するニュースは？">
-<strong>腫瘍 (generic_cancer)</strong> には現在 <strong>81 件</strong>の関連ニュースと 67 件の関連医薬品があります。
+<strong>腫瘍 (generic_cancer)</strong> には現在 <strong>83 件</strong>の関連ニュースと 67 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -94,7 +94,7 @@ last_modified_at: 2026-11-29
 </ul>
 </div>
 
-## 関連ニュース（81 件）
+## 関連ニュース（83 件）
 
 ### [マイクロロボットは脳の「防御壁」を迂回できる可能性があり、脳腫瘍治療の新たな道を開くかもしれない。](https://news.google.com/rss/articles/CBMinAFBVV95cUxOblNLdEF2MFFTa0w1M2NRN1kxYUtZT3pWd0ZkdkczTDRvQnMwV1FPZUMxTExjdGgtbU4zRExmS1VZemlRUEVkSlIwU09PTERITGd0cTVTUGZBbUxDYVhwOGlzaHdTOHNTYUlBTTY5RGt1akdpU1dSY2dsbFpldVk4R3YwVjgzSWljT2pMalJXUGxpUkFuRUg2QnllWmY?oc=5)
 
@@ -117,6 +117,14 @@ last_modified_at: 2026-11-29
 2026-11-28
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxOaXRZVmN2WG9zZERHWkJObVJjRlVsU0VXN2VRYk5uVDgyYmdHcXVyX0xtZ1hQSHhMRjVaeUpRcDB0MENvQVF2bGdfWUhwbDFDeUFxbExJQTA2OHVxNDdjT2hpcE1hTkExZ2JxSzczQVZ2MHNvdEI3VkZ3TG1FSVlzdjdiMjFHZzg4bmc?oc=5)
+
+---
+
+### [「好酸球性食道炎」の人が注意すべき“6つの食品群”とは？再発リスクも医師が解説！ (2026年11月28日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9iRE1HaWFKa3VEcGF0NFFGQzRSQkxjOW5TNWtrMXFKVG9Nak42clB6cjFfYlFDT2pXWjF1SmNFdk5FeDlKQm5qRnAxWkluLTh6Q2VBcjRUaE1VMVJYcGc?oc=5)
+
+2026-11-28
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9iRE1HaWFKa3VEcGF0NFFGQzRSQkxjOW5TNWtrMXFKVG9Nak42clB6cjFfYlFDT2pXWjF1SmNFdk5FeDlKQm5qRnAxWkluLTh6Q2VBcjRUaE1VMVJYcGc?oc=5)
 
 ---
 
@@ -221,6 +229,14 @@ last_modified_at: 2026-11-29
 2026-11-25
 
 出典: [m3.com](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GUjZiT3ZmcmVhSDBVU0I4Mm8zc2syd2dMUTY4bjc0d2ZXVm9ZenpoTXFHVzRINjk2UkVDMmFYRXJ1UU9Oc0tzZEtmQjNOalY2R2c?oc=5)
+
+---
+
+### [「がんロコモ」を予防するエクササイズで寿命が延びる？ がんと診断された時から運動習慣を（読売新聞（ヨミドクター））](https://news.google.com/rss/articles/CBMif0FVX3lxTE85b25fU0YyS0xrM1dSbDlMRlhMX2NVS2k3cTBtT3c3ZXJ3Q2tJMllESTdwSm1KWVVLTHd3dDR5d09CMHpTbXN1SnRaMHRpSnNwbEdKZ1Awa3VkcnNXaE4xWm4tNDNJOXVUdWNrcEdjaEwzRmdzU1doRm5jRzFRUmc?oc=5)
+
+2026-11-25
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE85b25fU0YyS0xrM1dSbDlMRlhMX2NVS2k3cTBtT3c3ZXJ3Q2tJMllESTdwSm1KWVVLTHd3dDR5d09CMHpTbXN1SnRaMHRpSnNwbEdKZ1Awa3VkcnNXaE4xWm4tNDNJOXVUdWNrcEdjaEwzRmdzU1doRm5jRzFRUmc?oc=5)
 
 ---
 

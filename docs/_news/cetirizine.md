@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ザイザルシロップ０．０５％（選） に関する健康ニュース。予測適応症 3 件。"
 permalink: /news/cetirizine/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-11-29
 ---
 
 # ザイザルシロップ０．０５％（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="ザイザルシロップ０．０５％（選） に関するニュースは？">
-<strong>ザイザルシロップ０．０５％（選）</strong> には現在 <strong>8 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
+<strong>ザイザルシロップ０．０５％（選）</strong> には現在 <strong>9 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ last_modified_at: 2026-11-28
 <p><a href="{{ '/drugs/cetirizine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（8 件）
+## 関連ニュース（9 件）
 
 ### [インフルエンザや風邪の症状が4割減？1日30分、一度に2、3個食べるとよいものとは【専門家が解説】（OTONA SALONE）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JME52YWZfWjRIaHhWaUNmdGlTQlQ0T1pzeWJNMkw3NGotM05JdDNzWHFBNGZuT21Va2thVFB4eExKeE1SUFJ0RU9BZ2U4aGNPWUw4c2g3S2ZLazNWd0ZtYmd4S011U2k2MVd1YVZoMzd0Sk45dDFwOWRXOHk5WXc?oc=5)
 
@@ -58,6 +58,14 @@ last_modified_at: 2026-11-28
 2026-11-26 <span class="news-indication-tag">風邪</span>
 
 出典: [Yahoo!ファイナンス](https://news.google.com/rss/articles/CBMihwFBVV95cUxQSkJvbWY0SmVJUW4yVFk4T2IxQ3N3eDlhYWVCcmxGUzhQQjFYTW9TT2s5YlhWZTJCdC1RV0ladW9hQjltSlM4V3JuWDdLUnRfSkV4YmJ0cENTYWRET1Z4TXZLUVNWTFFBNldrSUVBbHY4b2EwT1pHVUhkRWVfUl9wa19VX0xwdVE?oc=5)
+
+---
+
+### [インフルでも風邪でもない…子どもの発熱が続くとき見逃してはいけない｢心臓に後遺症が残りうる｣病気の名前](https://news.google.com/rss/articles/CBMiY0FVX3lxTE13c3U5Z0lyX3NIRFJhMl83ZTVwd1VTOEZFWGpTa0o0TDBOb180NWNTeHEzYktKRVlBbmJHSnh6OXB5dEhHMmRvck96aDhiTFJOWnBTODF5UWxxWnFzNVFUbmwzUQ?oc=5)
+
+2026-11-26 <span class="news-indication-tag">風邪</span>
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMiY0FVX3lxTE13c3U5Z0lyX3NIRFJhMl83ZTVwd1VTOEZFWGpTa0o0TDBOb180NWNTeHEzYktKRVlBbmJHSnh6OXB5dEhHMmRvck96aDhiTFJOWnBTODF5UWxxWnFzNVFUbmwzUQ?oc=5)
 
 ---
 

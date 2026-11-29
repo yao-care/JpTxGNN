@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="モルヒネ硫酸塩水和物徐放細粒分包３０ｍｇ「フジモト」 に関するニュースは？">
-<strong>モルヒネ硫酸塩水和物徐放細粒分包３０ｍｇ「フジモト」</strong> には現在 <strong>94 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>モルヒネ硫酸塩水和物徐放細粒分包３０ｍｇ「フジモト」</strong> には現在 <strong>97 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-11-29
 <p><a href="{{ '/drugs/morphine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（94 件）
+## 関連ニュース（97 件）
 
 ### [マイクロロボットは脳の「防御壁」を迂回できる可能性があり、脳腫瘍治療の新たな道を開くかもしれない。](https://news.google.com/rss/articles/CBMinAFBVV95cUxOblNLdEF2MFFTa0w1M2NRN1kxYUtZT3pWd0ZkdkczTDRvQnMwV1FPZUMxTExjdGgtbU4zRExmS1VZemlRUEVkSlIwU09PTERITGd0cTVTUGZBbUxDYVhwOGlzaHdTOHNTYUlBTTY5RGt1akdpU1dSY2dsbFpldVk4R3YwVjgzSWljT2pMalJXUGxpUkFuRUg2QnllWmY?oc=5)
 
@@ -73,6 +73,14 @@ last_modified_at: 2026-11-29
 2026-11-28 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JME52YWZfWjRIaHhWaUNmdGlTQlQ0T1pzeWJNMkw3NGotM05JdDNzWHFBNGZuT21Va2thVFB4eExKeE1SUFJ0RU9BZ2U4aGNPWUw4c2g3S2ZLazNWd0ZtYmd4S011U2k2MVd1YVZoMzd0Sk45dDFwOWRXOHk5WXc?oc=5)
+
+---
+
+### [「好酸球性食道炎」の人が注意すべき“6つの食品群”とは？再発リスクも医師が解説！ (2026年11月28日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9iRE1HaWFKa3VEcGF0NFFGQzRSQkxjOW5TNWtrMXFKVG9Nak42clB6cjFfYlFDT2pXWjF1SmNFdk5FeDlKQm5qRnAxWkluLTh6Q2VBcjRUaE1VMVJYcGc?oc=5)
+
+2026-11-28 <span class="news-indication-tag">がん</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9iRE1HaWFKa3VEcGF0NFFGQzRSQkxjOW5TNWtrMXFKVG9Nak42clB6cjFfYlFDT2pXWjF1SmNFdk5FeDlKQm5qRnAxWkluLTh6Q2VBcjRUaE1VMVJYcGc?oc=5)
 
 ---
 
@@ -148,6 +156,14 @@ last_modified_at: 2026-11-29
 
 ---
 
+### [インフルでも風邪でもない…子どもの発熱が続くとき見逃してはいけない｢心臓に後遺症が残りうる｣病気の名前](https://news.google.com/rss/articles/CBMiY0FVX3lxTE13c3U5Z0lyX3NIRFJhMl83ZTVwd1VTOEZFWGpTa0o0TDBOb180NWNTeHEzYktKRVlBbmJHSnh6OXB5dEhHMmRvck96aDhiTFJOWnBTODF5UWxxWnFzNVFUbmwzUQ?oc=5)
+
+2026-11-26 <span class="news-indication-tag">風邪</span>
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMiY0FVX3lxTE13c3U5Z0lyX3NIRFJhMl83ZTVwd1VTOEZFWGpTa0o0TDBOb180NWNTeHEzYktKRVlBbmJHSnh6OXB5dEhHMmRvck96aDhiTFJOWnBTODF5UWxxWnFzNVFUbmwzUQ?oc=5)
+
+---
+
 ### [「楽しく生きることを諦めないで」3度のがん乗り越え　「1型糖尿病」と闘う磯田久美子さん　笑顔で仲間を支え続ける思い](https://news.google.com/rss/articles/CBMiggFBVV95cUxOVVhFdU1QYkhveHBsNy03YmFnLUE4bW5Wczc4eW5PdjJsUDZZdE9WREdQdTlxemdlVUpsYWEweWRiWndNRVhLRGUwTi1mbDg5dnNkVVZCcGFOa241LXp1d3RFY195N19PQjBUbmpmMVZIQzlkTTVobTcyeXQ0V2ZzNnZ30gF0QVVfeXFMTjZHQTdtZHo1SlZtVm5lUmRXZF9HaDA3bG5lZXJLNEJMR2NHaExCb2pNYnhIT3FrLXpHcnlfeVh6WFQ4N0N4ZjZaMFM1em04MG82VWh2aGVFcVEzUjlnLVRlWFBWRUVUcjBER19mS2dMdkVzTU0?oc=5)
 
 2026-11-26 <span class="news-indication-tag">がん</span>
@@ -217,6 +233,14 @@ last_modified_at: 2026-11-29
 2026-11-25 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">癌</span>
 
 出典: [m3.com](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GUjZiT3ZmcmVhSDBVU0I4Mm8zc2syd2dMUTY4bjc0d2ZXVm9ZenpoTXFHVzRINjk2UkVDMmFYRXJ1UU9Oc0tzZEtmQjNOalY2R2c?oc=5)
+
+---
+
+### [「がんロコモ」を予防するエクササイズで寿命が延びる？ がんと診断された時から運動習慣を（読売新聞（ヨミドクター））](https://news.google.com/rss/articles/CBMif0FVX3lxTE85b25fU0YyS0xrM1dSbDlMRlhMX2NVS2k3cTBtT3c3ZXJ3Q2tJMllESTdwSm1KWVVLTHd3dDR5d09CMHpTbXN1SnRaMHRpSnNwbEdKZ1Awa3VkcnNXaE4xWm4tNDNJOXVUdWNrcEdjaEwzRmdzU1doRm5jRzFRUmc?oc=5)
+
+2026-11-25 <span class="news-indication-tag">がん</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE85b25fU0YyS0xrM1dSbDlMRlhMX2NVS2k3cTBtT3c3ZXJ3Q2tJMllESTdwSm1KWVVLTHd3dDR5d09CMHpTbXN1SnRaMHRpSnNwbEdKZ1Awa3VkcnNXaE4xWm4tNDNJOXVUdWNrcEdjaEwzRmdzU1doRm5jRzFRUmc?oc=5)
 
 ---
 

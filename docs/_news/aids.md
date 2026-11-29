@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "AIDS に関する健康ニュース。ニュース 6 件、関連医薬品 2 件。"
 permalink: /news/aids/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-11-29
 ---
 
 # AIDS 関連ニュース
@@ -41,7 +41,7 @@ last_modified_at: 2026-11-28
 
 ---
 
-### [ＨＩＶ・梅毒検査５００円で １２月１日 世界エイズデー 来月２５日まで、県内６カ所](https://news.google.com/rss/articles/CBMiYEFVX3lxTE4taUZFTVhMRVh2SUwwcy1uYkc4d0llemVmSHJBZVR2aXpCY0JxOWNNTS1qNEw1MktaZWZhNTZxUTMwUlRPd2tUV0JDSkRWVEw4OG0wbi01X19Tczd0S3BOaw?oc=5)
+### [HIV・梅毒検査500円で 12月1日 世界エイズデー 来月25日まで、沖縄県内6カ所](https://news.google.com/rss/articles/CBMiYEFVX3lxTE4taUZFTVhMRVh2SUwwcy1uYkc4d0llemVmSHJBZVR2aXpCY0JxOWNNTS1qNEw1MktaZWZhNTZxUTMwUlRPd2tUV0JDSkRWVEw4OG0wbi01X19Tczd0S3BOaw?oc=5)
 
 2026-11-27
 

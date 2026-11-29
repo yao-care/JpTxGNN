@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "インフルエンザ (influenza) に関する健康ニュース。ニュース 39 件、関連医薬品 1 件。"
 permalink: /news/influenza/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-11-29
 ---
 
 # インフルエンザ (influenza) 関連ニュース
@@ -112,19 +112,19 @@ last_modified_at: 2026-11-28
 
 ---
 
-### [季節性インフルワクチン、牛由来鳥インフル抑制 経鼻で高い効果](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQcVM2a080alE4Wm42S0R0WHBsSDJRTGFqOThKdUhCd0toUVF2SHA3VlluVVNRdi1CbXI2YkkxYml3Tll2RTdCd2FSbzdqcExTWXVESEM2aFdEY2ZwVGRrMzRxSHItbFA0?oc=5)
-
-2026-11-25
-
-出典: [毎日新聞](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQcVM2a080alE4Wm42S0R0WHBsSDJRTGFqOThKdUhCd0toUVF2SHA3VlluVVNRdi1CbXI2YkkxYml3Tll2RTdCd2FSbzdqcExTWXVESEM2aFdEY2ZwVGRrMzRxSHItbFA0?oc=5)
-
----
-
 ### [鳥インフル、米国で3人感染1人死亡 経鼻ワクチンに一定の効果確認](https://news.google.com/rss/articles/CBMibkFVX3lxTFB4TGNPQ3JoSFZvWnM0S1RHZFR1VjlJRDNybHNJTTAyUUQ3QUMtWC1rNTAwNjRhZ1lLWUpGdjFCZmFlck5pdUtyNnNhYXVsdWhtU2s5NGlBZVI4ejFmYnRFY0hRbDAyWEh6Ymt6RlR3?oc=5)
 
 2026-11-25
 
 出典: [朝日新聞](https://news.google.com/rss/articles/CBMibkFVX3lxTFB4TGNPQ3JoSFZvWnM0S1RHZFR1VjlJRDNybHNJTTAyUUQ3QUMtWC1rNTAwNjRhZ1lLWUpGdjFCZmFlck5pdUtyNnNhYXVsdWhtU2s5NGlBZVI4ejFmYnRFY0hRbDAyWEh6Ymt6RlR3?oc=5)
+
+---
+
+### [季節性インフルワクチン、牛由来鳥インフル抑制 経鼻で高い効果](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQcVM2a080alE4Wm42S0R0WHBsSDJRTGFqOThKdUhCd0toUVF2SHA3VlluVVNRdi1CbXI2YkkxYml3Tll2RTdCd2FSbzdqcExTWXVESEM2aFdEY2ZwVGRrMzRxSHItbFA0?oc=5)
+
+2026-11-25
+
+出典: [毎日新聞](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQcVM2a080alE4Wm42S0R0WHBsSDJRTGFqOThKdUhCd0toUVF2SHA3VlluVVNRdi1CbXI2YkkxYml3Tll2RTdCd2FSbzdqcExTWXVESEM2aFdEY2ZwVGRrMzRxSHItbFA0?oc=5)
 
 ---
 
