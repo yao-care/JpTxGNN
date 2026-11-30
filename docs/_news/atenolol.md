@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "テノーミン錠５０　５０ｍｇ（選） に関する健康ニュース。予測適応症 5 件。"
 permalink: /news/atenolol/
-last_modified_at: 2026-11-29
+last_modified_at: 2026-11-30
 ---
 
 # テノーミン錠５０　５０ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="テノーミン錠５０　５０ｍｇ（選） に関するニュースは？">
-<strong>テノーミン錠５０　５０ｍｇ（選）</strong> には現在 <strong>105 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
+<strong>テノーミン錠５０　５０ｍｇ（選）</strong> には現在 <strong>110 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,39 @@ last_modified_at: 2026-11-29
 <p><a href="{{ '/drugs/atenolol/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（105 件）
+## 関連ニュース（110 件）
+
+### [肝臓がんの治療を続けていた玉村豊男。痛みもダメージも少ない＜優れた治療＞のはずが、1000件に1例あるかないかの医療事故に遭ってしまい…(婦人公論.jp)](https://news.yahoo.co.jp/articles/cf97921ea0a0a298959e3c019b69360abe54c581?source=rss)
+
+2026-11-30 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肝臓がん</span>
+
+出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/cf97921ea0a0a298959e3c019b69360abe54c581?source=rss)
+
+---
+
+### [「がんと運動」セミナーを開催がんの予防・治療中・治療後のからだと運動の関係 - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE9VTEUzcGU2M0phbDdMUE9iWGZhU1ppbXlGbE9FVnZqeXFUSWxQMHNmekFHNXZ6R3lxUUh0SExiejU4WFlWSlZkRHg1d3YzcHU0MzNlREEwY3BwT3NDbURkSlgxc29oWWEwTmc?oc=5)
+
+2026-11-30 <span class="news-indication-tag">がん</span>
+
+出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE9VTEUzcGU2M0phbDdMUE9iWGZhU1ppbXlGbE9FVnZqeXFUSWxQMHNmekFHNXZ6R3lxUUh0SExiejU4WFlWSlZkRHg1d3YzcHU0MzNlREEwY3BwT3NDbURkSlgxc29oWWEwTmc?oc=5)
+
+---
+
+### [子宮体がんで予後良好の可能性が高いPOLE遺伝子のまれな変異を特定 がん遺伝子パネル検査結果から評価する新たな指標も考案 - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE9RcXJ6ZDA2Vml6UFJDcTV4V0hMenM1MERmV3B4aHljVElsRG9IUVFQMmlPdXBFZmlrLWZHMHpKQmJkOG53SjZmUVlJMTBObnRZMldXWkJLSU5ReVNWdURsTEg3Z09NM2Y1d0E?oc=5)
+
+2026-11-30 <span class="news-indication-tag">がん</span>
+
+出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE9RcXJ6ZDA2Vml6UFJDcTV4V0hMenM1MERmV3B4aHljVElsRG9IUVFQMmlPdXBFZmlrLWZHMHpKQmJkOG53SjZmUVlJMTBObnRZMldXWkJLSU5ReVNWdURsTEg3Z09NM2Y1d0E?oc=5)
+
+---
+
+### [鼻咽頭がんを密かに「助長」する4つの要因](https://news.google.com/rss/articles/CBMigwFBVV95cUxPR3M2QmNTbkduNGVBZl9hZnpSX3FRXzdFbzdyNEU0OXhNbHdQemxHR3JNQ2ZYclVEN3BWeXdnQWhNVExldEFzdE9PQk5JNlBQS01ILUdsYlR6eXNaU0tOZVZqdW5OTFZqTUNwTERYV2gwVUtkNTRHYlA3anlJUVJodU12bw?oc=5)
+
+2026-11-30 <span class="news-indication-tag">がん</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxPR3M2QmNTbkduNGVBZl9hZnpSX3FRXzdFbzdyNEU0OXhNbHdQemxHR3JNQ2ZYclVEN3BWeXdnQWhNVExldEFzdE9PQk5JNlBQS01ILUdsYlR6eXNaU0tOZVZqdW5OTFZqTUNwTERYV2gwVUtkNTRHYlA3anlJUVJodU12bw?oc=5)
+
+---
 
 ### [米国若年世代の大腸がん増加に発泡スチロール製カップが関係？ 新たな研究結果に驚き｜ニューヨークからお届けします。](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oT3ZDZjNSR1huX3BZcmI5N213QW5GbzhnUjc1cEl0QVVUQ0tFMUxjYlRHMHlzbGlCNkRoakFQSHJvYkptbEtuci1GQ3d6dHZ3eTdHdWVaNzdFcVRsQUZUaTVOV3lJaTJz?oc=5)
 
@@ -316,6 +348,14 @@ last_modified_at: 2026-11-29
 2026-11-23 <span class="news-indication-tag">がん</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxNR1RGYWRMcmxWcGMtbTJGWThEclozZDhyMVB5bGhsZVFsSFNXdEFjd01mRExhUXJNcjlDTmlmbjhiMm1QcVpXODhwekNHazM4ejZVaXZnN0pHSklJbldKSXFHbnZwZ2RFNUswcVZKdzFuRHBSaE9fTXlOSTNUMFU2OG1KQ3k?oc=5)
+
+---
+
+### [がんにつながるリスクも 男性は女性の4倍以上「逆流性食道炎」 年末の食べすぎ・飲み過ぎに注意 胃の痛みや胸やけが継続する時は医療機関へ（福井テレビ）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9vcmpaOFBDOFJGb1FBdFN4NEJpeFNRTUhLNW8ySGhUSG5nOHVWNTdmSkMyODNsOXU2d3JCSXk4Y3VnS1BNNmhSUDl3dmR1TUFJM3Rrdk85ejNBdkZYLVVwbTdJTDZtcWtLTXFhUDg2LUdpdWxUdXhOdTNHb2M0ajg?oc=5)
+
+2026-11-23 <span class="news-indication-tag">がん</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9vcmpaOFBDOFJGb1FBdFN4NEJpeFNRTUhLNW8ySGhUSG5nOHVWNTdmSkMyODNsOXU2d3JCSXk4Y3VnS1BNNmhSUDl3dmR1TUFJM3Rrdk85ejNBdkZYLVVwbTdJTDZtcWtLTXFhUDg2LUdpdWxUdXhOdTNHb2M0ajg?oc=5)
 
 ---
 
