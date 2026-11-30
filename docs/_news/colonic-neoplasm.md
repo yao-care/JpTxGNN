@@ -3,9 +3,9 @@ layout: default
 title: "大腸がん (colonic neoplasm) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "大腸がん (colonic neoplasm) に関する健康ニュース。ニュース 13 件、関連医薬品 1 件。"
+description: "大腸がん (colonic neoplasm) に関する健康ニュース。ニュース 14 件、関連医薬品 1 件。"
 permalink: /news/colonic-neoplasm/
-last_modified_at: 2026-11-29
+last_modified_at: 2026-11-30
 ---
 
 # 大腸がん (colonic neoplasm) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="大腸がん (colonic neoplasm) に関するニュースは？">
-<strong>大腸がん (colonic neoplasm)</strong> には現在 <strong>13 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>大腸がん (colonic neoplasm)</strong> には現在 <strong>14 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-11-29
 </ul>
 </div>
 
-## 関連ニュース（13 件）
+## 関連ニュース（14 件）
+
+### [「食生活」では説明できない若年発症大腸がんの急増……がんゲノム研究の第一人者が明らかにした意外な原因に“腸内細菌”](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQlNVSk0zOHI0UlpNMmlBX1l0OFIteHFpY2pvV1QwaURqZlNfMGc4Wk9QMGJ1UTFxTm1mSHRBWTJDRHhmVzJuMGdhSUg4N2pzNTJ5cGxDS1NmVVV2b0NnbTgxT3o3b2VWQko2ZWdUN2V0LTZaZDdURTNwU0NmZjMxX0lSNVAzSUFD?oc=5)
+
+2026-11-29
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQlNVSk0zOHI0UlpNMmlBX1l0OFIteHFpY2pvV1QwaURqZlNfMGc4Wk9QMGJ1UTFxTm1mSHRBWTJDRHhmVzJuMGdhSUg4N2pzNTJ5cGxDS1NmVVV2b0NnbTgxT3o3b2VWQko2ZWdUN2V0LTZaZDdURTNwU0NmZjMxX0lSNVAzSUFD?oc=5)
+
+---
 
 ### [米国若年世代の大腸がん増加に発泡スチロール製カップが関係？ 新たな研究結果に驚き｜ニューヨークからお届けします。](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oT3ZDZjNSR1huX3BZcmI5N213QW5GbzhnUjc1cEl0QVVUQ0tFMUxjYlRHMHlzbGlCNkRoakFQSHJvYkptbEtuci1GQ3d6dHZ3eTdHdWVaNzdFcVRsQUZUaTVOV3lJaTJz?oc=5)
 

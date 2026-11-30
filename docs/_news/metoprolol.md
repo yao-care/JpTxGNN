@@ -15,7 +15,7 @@ last_modified_at: 2026-11-30
 ---
 
 <p class="key-answer" data-question="ロプレソール錠４０ｍｇ（選） に関するニュースは？">
-<strong>ロプレソール錠４０ｍｇ（選）</strong> には現在 <strong>110 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
+<strong>ロプレソール錠４０ｍｇ（選）</strong> には現在 <strong>115 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,23 @@ last_modified_at: 2026-11-30
 <p><a href="{{ '/drugs/metoprolol/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（110 件）
+## 関連ニュース（115 件）
+
+### [大学が免疫系を弱める遺伝子変異を発見。](https://news.google.com/rss/articles/CBMilwFBVV95cUxQOHBaWS1ObWtkNFdkUU1yWGZyX2I0bjExbnBWRXJianhjUDJxaWt5bVI1TVMybHQ5NjRHT3JsY1FBWW51Y3lkMThCSVFiME1xeV9qaWQ3QlN2WXpqOHh4bFBmTzUxWDM5MnpTc2VqYkFjZ1VZR19XVlNsYVRld016cmVaaWVId1E4YzdJNk1IZF9lTm1IdlNz?oc=5)
+
+2026-11-30 <span class="news-indication-tag">がん</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQOHBaWS1ObWtkNFdkUU1yWGZyX2I0bjExbnBWRXJianhjUDJxaWt5bVI1TVMybHQ5NjRHT3JsY1FBWW51Y3lkMThCSVFiME1xeV9qaWQ3QlN2WXpqOHh4bFBmTzUxWDM5MnpTc2VqYkFjZ1VZR19XVlNsYVRld016cmVaaWVId1E4YzdJNk1IZF9lTm1IdlNz?oc=5)
+
+---
+
+### [【訃報】女優・小説家の高橋洋子さん 「肺がん」とは？ 初期症状や原因を医師が解説(メディカルドック)](https://news.yahoo.co.jp/articles/6796b3d9f14e4f4921917085db2772d52960b4c3?source=rss)
+
+2026-11-30 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肺がん</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/6796b3d9f14e4f4921917085db2772d52960b4c3?source=rss)
+
+---
 
 ### [肝臓がんの治療を続けていた玉村豊男。痛みもダメージも少ない＜優れた治療＞のはずが、1000件に1例あるかないかの医療事故に遭ってしまい…(婦人公論.jp)](https://news.yahoo.co.jp/articles/cf97921ea0a0a298959e3c019b69360abe54c581?source=rss)
 
@@ -48,11 +64,11 @@ last_modified_at: 2026-11-30
 
 ---
 
-### [「がんと運動」セミナーを開催がんの予防・治療中・治療後のからだと運動の関係 - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE9VTEUzcGU2M0phbDdMUE9iWGZhU1ppbXlGbE9FVnZqeXFUSWxQMHNmekFHNXZ6R3lxUUh0SExiejU4WFlWSlZkRHg1d3YzcHU0MzNlREEwY3BwT3NDbURkSlgxc29oWWEwTmc?oc=5)
+### [「がんと運動」セミナーを開催がんの予防・治療中・治療後のからだと運動の関係（PR TIMES）](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UTU5iQnNCQ2lzX1NMRGhpU3lCcXVaSC1EdGRTNUIteTgwdkZMbFNGVThYZnp0MHc0N09rd2JJbU1ZODlFcTJ3VmwtOVRXekZfX2E5bWU3V3Jidmp6VzFEVjdDVmVYVWEy?oc=5)
 
 2026-11-30 <span class="news-indication-tag">がん</span>
 
-出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE9VTEUzcGU2M0phbDdMUE9iWGZhU1ppbXlGbE9FVnZqeXFUSWxQMHNmekFHNXZ6R3lxUUh0SExiejU4WFlWSlZkRHg1d3YzcHU0MzNlREEwY3BwT3NDbURkSlgxc29oWWEwTmc?oc=5)
+出典: [毎日新聞](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UTU5iQnNCQ2lzX1NMRGhpU3lCcXVaSC1EdGRTNUIteTgwdkZMbFNGVThYZnp0MHc0N09rd2JJbU1ZODlFcTJ3VmwtOVRXekZfX2E5bWU3V3Jidmp6VzFEVjdDVmVYVWEy?oc=5)
 
 ---
 
@@ -64,11 +80,35 @@ last_modified_at: 2026-11-30
 
 ---
 
+### [「がんと運動」セミナーを開催がんの予防・治療中・治療後のからだと運動の関係 - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE9VTEUzcGU2M0phbDdMUE9iWGZhU1ppbXlGbE9FVnZqeXFUSWxQMHNmekFHNXZ6R3lxUUh0SExiejU4WFlWSlZkRHg1d3YzcHU0MzNlREEwY3BwT3NDbURkSlgxc29oWWEwTmc?oc=5)
+
+2026-11-30 <span class="news-indication-tag">がん</span>
+
+出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE9VTEUzcGU2M0phbDdMUE9iWGZhU1ppbXlGbE9FVnZqeXFUSWxQMHNmekFHNXZ6R3lxUUh0SExiejU4WFlWSlZkRHg1d3YzcHU0MzNlREEwY3BwT3NDbURkSlgxc29oWWEwTmc?oc=5)
+
+---
+
+### [成人の5人に1人が患う逆流性食道炎 放置すると“耐酸性”の「バレット食道」になりがん発症 胸やけ、胃もたれ…受診の目安を医師に聞いた（FNNプライムオンライン）](https://news.google.com/rss/articles/CBMif0FVX3lxTFAtd2pGclRJdGIyb1dwdEhtdC1salVQLWFhUjJNcTkwZDYwWkU5MmRIZEFUZ3Nkb2U1NkFXOFFRZkVuSVhnc2V0eUJYMXZtUW1Ba3FDVmxSNzdZS3Zzay1GcXFOTGNJUEFuU1lfS2FQMVdZWk0yVWJ5bm02Q3dsZGM?oc=5)
+
+2026-11-30 <span class="news-indication-tag">がん</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFAtd2pGclRJdGIyb1dwdEhtdC1salVQLWFhUjJNcTkwZDYwWkU5MmRIZEFUZ3Nkb2U1NkFXOFFRZkVuSVhnc2V0eUJYMXZtUW1Ba3FDVmxSNzdZS3Zzay1GcXFOTGNJUEFuU1lfS2FQMVdZWk0yVWJ5bm02Q3dsZGM?oc=5)
+
+---
+
 ### [鼻咽頭がんを密かに「助長」する4つの要因](https://news.google.com/rss/articles/CBMigwFBVV95cUxPR3M2QmNTbkduNGVBZl9hZnpSX3FRXzdFbzdyNEU0OXhNbHdQemxHR3JNQ2ZYclVEN3BWeXdnQWhNVExldEFzdE9PQk5JNlBQS01ILUdsYlR6eXNaU0tOZVZqdW5OTFZqTUNwTERYV2gwVUtkNTRHYlA3anlJUVJodU12bw?oc=5)
 
 2026-11-30 <span class="news-indication-tag">がん</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxPR3M2QmNTbkduNGVBZl9hZnpSX3FRXzdFbzdyNEU0OXhNbHdQemxHR3JNQ2ZYclVEN3BWeXdnQWhNVExldEFzdE9PQk5JNlBQS01ILUdsYlR6eXNaU0tOZVZqdW5OTFZqTUNwTERYV2gwVUtkNTRHYlA3anlJUVJodU12bw?oc=5)
+
+---
+
+### [「食生活」では説明できない若年発症大腸がんの急増……がんゲノム研究の第一人者が明らかにした意外な原因に“腸内細菌”](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQlNVSk0zOHI0UlpNMmlBX1l0OFIteHFpY2pvV1QwaURqZlNfMGc4Wk9QMGJ1UTFxTm1mSHRBWTJDRHhmVzJuMGdhSUg4N2pzNTJ5cGxDS1NmVVV2b0NnbTgxT3o3b2VWQko2ZWdUN2V0LTZaZDdURTNwU0NmZjMxX0lSNVAzSUFD?oc=5)
+
+2026-11-29 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">大腸がん</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQlNVSk0zOHI0UlpNMmlBX1l0OFIteHFpY2pvV1QwaURqZlNfMGc4Wk9QMGJ1UTFxTm1mSHRBWTJDRHhmVzJuMGdhSUg4N2pzNTJ5cGxDS1NmVVV2b0NnbTgxT3o3b2VWQko2ZWdUN2V0LTZaZDdURTNwU0NmZjMxX0lSNVAzSUFD?oc=5)
 
 ---
 

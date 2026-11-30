@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "セレスタミン配合錠（選） に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/chlorpheniramine/
-last_modified_at: 2026-11-29
+last_modified_at: 2026-11-30
 ---
 
 # セレスタミン配合錠（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="セレスタミン配合錠（選） に関するニュースは？">
-<strong>セレスタミン配合錠（選）</strong> には現在 <strong>9 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>セレスタミン配合錠（選）</strong> には現在 <strong>11 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ last_modified_at: 2026-11-29
 <p><a href="{{ '/drugs/chlorpheniramine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（9 件）
+## 関連ニュース（11 件）
+
+### [県のたより12月号1面](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wT3lwQjNSX2FadU1DOXlPaGppdEFUOWp6QktVZWM0cE1xSnYwQkp6eHJ6V2ppVWVocUxKR2ZvaE5lUWZ3elZ0OGxHblIxbWlERVhHMm1rZV8tb3Y1R3lYNDF4bkc?oc=5)
+
+2026-11-30 <span class="news-indication-tag">風邪</span>
+
+出典: [神奈川県](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wT3lwQjNSX2FadU1DOXlPaGppdEFUOWp6QktVZWM0cE1xSnYwQkp6eHJ6V2ppVWVocUxKR2ZvaE5lUWZ3elZ0OGxHblIxbWlERVhHMm1rZV8tb3Y1R3lYNDF4bkc?oc=5)
+
+---
 
 ### [インフルエンザや風邪の症状が4割減？1日30分、一度に2、3個食べるとよいものとは【専門家が解説】（OTONA SALONE）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JME52YWZfWjRIaHhWaUNmdGlTQlQ0T1pzeWJNMkw3NGotM05JdDNzWHFBNGZuT21Va2thVFB4eExKeE1SUFJ0RU9BZ2U4aGNPWUw4c2g3S2ZLazNWd0ZtYmd4S011U2k2MVd1YVZoMzd0Sk45dDFwOWRXOHk5WXc?oc=5)
 
@@ -64,6 +72,14 @@ last_modified_at: 2026-11-29
 2026-11-26 <span class="news-indication-tag">風邪</span>
 
 出典: [Infoseek](https://news.google.com/rss/articles/CBMiY0FVX3lxTE13c3U5Z0lyX3NIRFJhMl83ZTVwd1VTOEZFWGpTa0o0TDBOb180NWNTeHEzYktKRVlBbmJHSnh6OXB5dEhHMmRvck96aDhiTFJOWnBTODF5UWxxWnFzNVFUbmwzUQ?oc=5)
+
+---
+
+### [インフルでも風邪でもない…子どもの発熱が続くとき見逃してはいけない｢心臓に後遺症が残りうる｣病気の名前 - PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPMDBScVdyZFphS1pjUExTMGRieHVqaVRDNFhxR3UxeTJFLTN6WWdWRHpIckNSemZXYXg1MmRFbkRfWFM2MzVvT2JlOUVKSXNMSVdFeGNnOHc?oc=5)
+
+2026-11-26 <span class="news-indication-tag">風邪</span>
+
+出典: [PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPMDBScVdyZFphS1pjUExTMGRieHVqaVRDNFhxR3UxeTJFLTN6WWdWRHpIckNSemZXYXg1MmRFbkRfWFM2MzVvT2JlOUVKSXNMSVdFeGNnOHc?oc=5)
 
 ---
 

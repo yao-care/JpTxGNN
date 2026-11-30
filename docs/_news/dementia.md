@@ -3,9 +3,9 @@ layout: default
 title: "認知症 (dementia) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "認知症 (dementia) に関する健康ニュース。ニュース 55 件、関連医薬品 2 件。"
+description: "認知症 (dementia) に関する健康ニュース。ニュース 56 件、関連医薬品 2 件。"
 permalink: /news/dementia/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-11-30
 ---
 
 # 認知症 (dementia) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="認知症 (dementia) に関するニュースは？">
-<strong>認知症 (dementia)</strong> には現在 <strong>55 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>認知症 (dementia)</strong> には現在 <strong>56 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,21 @@ last_modified_at: 2026-11-28
 </ul>
 </div>
 
-## 関連ニュース（55 件）
+## 関連ニュース（56 件）
 
 ### [認知症など認知障害を患っている65歳以上の高齢者10人のうち3人が記憶力と認知機能に否定的な影響を及ぼしかねない薬物を服用しているという研究結果が出た。 一部の睡眠薬と抗不安薬は、高齢者の脳機能を低下..](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QV1JuMUVOc1ZldVl0RFliR3o3S0FCMGFBTkRRVkxPRWVVdXZwaVVBUmh2Y3Q4UlhGWXIzV1BUVlFPMzNwcVFaaktFMA?oc=5)
 
 2026-11-28
 
 出典: [매일경제](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QV1JuMUVOc1ZldVl0RFliR3o3S0FCMGFBTkRRVkxPRWVVdXZwaVVBUmh2Y3Q4UlhGWXIzV1BUVlFPMzNwcVFaaktFMA?oc=5)
+
+---
+
+### [【最新研究】糖尿病の人が血圧を厳しく下げても「認知症」は減らず “脳の小さな傷み”と高血圧のリスクを医師が解説](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4weFRBX3NSUXpqTU5iX1owc0lmd2VEVVhLQlg0Sk9CaE5WMTNPOFZOSm9EWWNMWk94U3pETXZxY2hscUthY3ZRRTJLZ2dJT3Y5Mm9pS2tlVkFKczVWNDZj?oc=5)
+
+2026-11-28
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4weFRBX3NSUXpqTU5iX1owc0lmd2VEVVhLQlg0Sk9CaE5WMTNPOFZOSm9EWWNMWk94U3pETXZxY2hscUthY3ZRRTJLZ2dJT3Y5Mm9pS2tlVkFKczVWNDZj?oc=5)
 
 ---
 
