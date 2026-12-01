@@ -409,6 +409,18 @@ indication_count: {indication_count}
         print(f"查核紀錄重套：{len(_chg)} 頁、問題 {len(_probs)} 項")
         for _p in _probs[:20]:
             print("  ✗", _p)
+        # 2026-12-01（用戶：不能每次重產後都靠 AI 去驗證）：重寫頁面後自動補「作用機轉不可得」句的附出處紀錄、
+        # 把沒有本藥機轉內容的節錄改用 ChEMBL（scripts/build_mechanism_reviews.py 的 auto_after_regen），再重套紀錄。
+        # 查不到來源的頁列進待查、缺翻譯或連不上 API 時印 ✗，gate（check_seo_docs.py）會擋，不會靜默放行。
+        try:
+            import build_mechanism_reviews as _bmr
+            _mp = _bmr.auto_after_regen([n for n in synced_names])
+        except Exception as _e:
+            _mp = [f"作用機轉自動步驟失敗：{_e}"]
+        for _p in _mp[:20]:
+            print("  ✗", _p)
+        _probs, _chg = _adr.run(only={f"{n}.md" for n in synced_names})
+        print(f"作用機轉紀錄後重套：{len(_chg)} 頁、問題 {len(_probs)} 項")
     print(f"Errors: {len(errors)}")
     if missing_parent:
         print(f"WARNING: no parent page for levels: {sorted(missing_parent)}")

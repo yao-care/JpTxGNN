@@ -793,9 +793,14 @@ def gate_errors():
     covered |= {i.get("file") for i in unc if i.get("source") == UNCERTAIN_SOURCE and i.get("status") in ("open", "unresolvable")}
     listed = {i.get("file") for i in unc if i.get("source") == UNCERTAIN_SOURCE and i.get("status") in ("open", "unresolvable")}
     bad = [p.name for p, t, _ in public_pages() if p.name not in listed and find_claim(t, protected(rev, p.name))[0]]
+    errs = []
+    weak = weak_record_errors(rev)
+    if weak:  # 2026-12-01：節錄沒有本藥機轉內容（講複方、只寫機轉不明）又沒經程式查過 ChEMBL
+        errs.append(f"作用機轉紀錄的節錄沒有本藥機轉內容（講複方或只寫機轉不明）{len(weak)} 筆：{'、'.join(weak[:8])}"
+                    "（跑 python3 scripts/build_mechanism_reviews.py --fix-weak，再跑 scripts/apply_drug_reviews.py）")
     if not bad:
-        return []
-    return [f"公開藥物頁寫「作用機轉資料不可得」、沒有附出處的作用機轉紀錄也沒列待查 {len(bad)} 頁：{'、'.join(bad[:8])}"
+        return errs
+    return errs + [f"公開藥物頁寫「作用機轉資料不可得」、沒有附出處的作用機轉紀錄也沒列待查 {len(bad)} 頁：{'、'.join(bad[:8])}"
             "（跑 python3 scripts/build_mechanism_reviews.py --cache <目錄> 再跑 scripts/apply_drug_reviews.py）"]
 
 
@@ -803,11 +808,164 @@ def load_json(p, default):
     return json.loads(p.read_text(encoding="utf-8")) if p.exists() else default
 
 
+# ---- AUTO_GUARD_2026_12_01：不靠人工驗證（用戶 2026-12-01：「不能每次重產後都靠 AI 去驗證」）
+# 1. gate：已套用的 mechanism 紀錄，美國仿單節錄 weak（沒有本藥機轉內容）又沒有 weak_kept（程式查過 ChEMBL 也沒有具體機轉）→ 擋。
+# 2. fix_weak()：程式自動把 weak 節錄同 id 重發改用 ChEMBL，或在 ChEMBL 也沒有時標 weak_kept；不需要人判斷。
+# 3. 翻譯記憶：同語言同一段英文節錄，沿用本站與同層各站紀錄裡已有的翻譯（不重譯）；真的沒有才列 need、gate 擋。
+# 4. auto_after_regen()：sync_notes_to_docs.py 重寫頁面後自動跑（補「不可得」句、修 weak 節錄），之後重套紀錄。
+
+def _rec_key(r):
+    return (r.get("drug") or Path(r.get("file", "x")).stem).split("_")[0]
+
+
+def weak_record_errors(records):
+    out = []
+    for r in records:
+        if r.get("action") != "mechanism" or r.get("status") in ("withdrawn", "superseded", "resolved_by_regeneration"):
+            continue
+        s = (r.get("sources") or [{}])[0]
+        if s.get("chembl_id") or s.get("weak_kept"):
+            continue
+        if weak_excerpt(s.get("excerpt", ""), _rec_key(r)):
+            out.append(r["id"])
+    return out
+
+
+_TM = None
+
+
+def tm_lookup(excerpt):
+    """翻譯記憶：本站與同層 *TxGNN 各站紀錄（含 history）裡，同語言、同一段英文節錄已有的翻譯。"""
+    global _TM
+    if LANG == "en":
+        return None
+    if _TM is None:
+        _TM = {}
+        files = [REVIEWS] + sorted(p for p in ROOT.parent.glob("*TxGNN/docs/_data/drug_reviews.json") if p != REVIEWS)
+        for f in files:
+            try:
+                recs = load_json(f, {"records": []})
+            except Exception as e:  # 讀不到別站的檔不影響本站，但要印出來
+                print(f"  ✗ 翻譯記憶讀不到 {f}：{e}", file=sys.stderr)
+                continue
+            recs = recs["records"] if isinstance(recs, dict) else recs
+            for r in recs:
+                for s in list(r.get("sources") or []) + [x for h in r.get("history") or [] for x in h.get("sources") or []]:
+                    if s.get("translation") and (s.get("translation_lang") or "")[:2] == LANG[:2]:
+                        _TM.setdefault(s.get("excerpt"), s["translation"])
+    return _TM.get(excerpt)
+
+
+def fix_weak(date, cache=None, trans=None, need=None, dry=False):
+    """weak 節錄（沒有本藥機轉內容）：ChEMBL 有具體機轉 → 同 id 重發改用 ChEMBL（前版存 history）；
+    ChEMBL 沒有或只有 Unknown → 標 weak_kept（附查過的日期與原因）；ChEMBL 查詢失敗 → 不動、回報（gate 會擋）。"""
+    raw = REVIEWS.read_text(encoding="utf-8")
+    d = json.loads(raw)
+    recs = d["records"] if isinstance(d, dict) else d
+    ids = set(weak_record_errors(recs))
+    done, kept, problems = [], [], []
+    for idx, rec in enumerate(recs):
+        if rec.get("id") not in ids:
+            continue
+        page = ROOT / "docs" / "_drugs" / rec["file"]
+        if not page.exists():
+            problems.append(f"{rec['id']}：找不到頁面")
+            continue
+        fm = page.read_text(encoding="utf-8").split("---", 2)[1]
+        name = front(fm, "title") or page.stem.replace("_", " ")
+        inn = front(fm, "monitor_inn") or name
+        try:
+            c2, why = chembl_source(inn, cache)
+        except Exception as e:
+            problems.append(f"{rec['id']}：ChEMBL 查詢失敗（{e}），下次再跑")
+            continue
+        old = rec["sources"][0]
+        if not c2 or c2["excerpt"].strip().lower() == "unknown":
+            old = dict(old, weak_kept=f"US label excerpt has no drug-specific mechanism content; ChEMBL has no concrete mechanism either (checked {date}: {why or c2['excerpt']})")
+            rec = dict(rec, sources=[old] + rec["sources"][1:])
+            recs[idx] = rec
+            kept.append(rec["id"])
+            continue
+        mt = re.match(r"DailyMed: (?:.*?\((.*?)\)|(.*?)) prescribing information", old.get("title", ""))
+        gen = (mt.group(1) or mt.group(2)) if mt else ""
+        head = tail = None
+        for combo in ("", gen):
+            oc = replacement_text(name, dict(old, kind="us_label", combination=combo), old.get("accessed", date), old.get("translation"))
+            i = rec["replacement"].find(oc)
+            if i >= 0:
+                head, tail = rec["replacement"][:i], rec["replacement"][i + len(oc):]
+                break
+        if head is None:
+            problems.append(f"{rec['id']}：在紀錄的 replacement 裡找不到原節錄句，無法自動換")
+            continue
+        translation = None
+        if LANG != "en":
+            k = tr_key(c2["excerpt"])
+            t = (trans or {}).get(k)
+            translation = (t.get("translation") if isinstance(t, dict) else t) or tm_lookup(c2["excerpt"])
+            if not translation:
+                if need is not None:
+                    need[k] = {"lang": LANG, "excerpt": c2["excerpt"], "drug": page.stem}
+                problems.append(f"{rec['id']}：ChEMBL 節錄「{c2['excerpt']}」還沒有本站語言的翻譯")
+                continue
+        s = {k: v for k, v in {"title": c2["title"], "url": c2["url"], "accessed": date, "excerpt": c2["excerpt"],
+                               "via": c2["via"], "chembl_id": c2.get("chembl_id"), "note": c2.get("note")}.items() if v}
+        if translation:
+            s.update(translation=translation, translation_lang=LANG,
+                     translation_note=f"unofficial translation of the English excerpt (machine-assisted, {date}); "
+                                      "the English original quoted on the page is authoritative")
+        prev = {k: v for k, v in rec.items() if k != "history"}
+        prev.update(retired=date, reason="美國仿單節錄沒有本藥作用機轉內容（weak_excerpt：講複方或只寫機轉不明），程式自動改用 ChEMBL drug mechanism")
+        new = dict(rec, replacement=head + replacement_text(name, dict(c2), date, translation) + tail, sources=[s],
+                   summary=SUMMARY_CHEMBL, checked=date, history=(rec.get("history") or []) + [prev])
+        new["finding"] = ("頁面寫作用機轉資料不可得；原節錄取自美國仿單但沒有本藥作用機轉內容（講複方或只寫機轉不明），"
+                          f"程式改依 ChEMBL drug mechanism 表原文節錄{'（附非官方翻譯，英文原文為準）' if translation else ''}，模型預測與其他正文不動。")
+        recs[idx] = new
+        done.append(rec["id"])
+    if (done or kept) and not dry:
+        REVIEWS.write_text(json.dumps(d, ensure_ascii=False, indent=1) + ("\n" if raw.endswith("\n") else ""), encoding="utf-8")
+    return done, kept, problems
+
+
+def auto_after_regen(stems=None, cache=None):
+    """sync_notes_to_docs.py 重寫頁面後呼叫：補「不可得」句的紀錄、修 weak 節錄。回傳要印出的問題（空＝都處理好了）。"""
+    probs = []
+    import tempfile
+    needf = Path(tempfile.mkstemp(suffix=".json")[1])
+    if not cache:  # 預設快取放系統暫存目錄（API 回應；各站共用，不進 repo）
+        cache = Path(tempfile.gettempdir()) / "txgnn_moa_cache"
+        cache.mkdir(exist_ok=True)
+    argv = (["--date", dt.date.today().isoformat(), "--need", str(needf)] + (["--cache", str(cache)] if cache else [])
+            + list(stems or []))
+    try:
+        rc = main(argv)
+        if rc:
+            probs.append(f"build_mechanism_reviews 回傳 {rc}")
+    except SystemExit as e:
+        if e.code:
+            probs.append(f"build_mechanism_reviews 結束碼 {e.code}")
+    except Exception as e:
+        probs.append(f"build_mechanism_reviews 失敗：{e}")
+    try:
+        for v in (load_json(needf, {}) if needf.stat().st_size else {}).values():
+            probs.append(f"{v.get('drug')}：作用機轉節錄「{v.get('excerpt', '')[:80]}」還沒有本站語言的翻譯（翻好後用 --translations 再跑）")
+    finally:
+        needf.unlink(missing_ok=True)
+    try:
+        done, kept, p2 = fix_weak(dt.date.today().isoformat(), cache)
+        print(f"  作用機轉 weak 節錄：改用 ChEMBL {len(done)} 筆、標 weak_kept {len(kept)} 筆")
+        probs += p2
+    except Exception as e:
+        probs.append(f"fix_weak 失敗：{e}")
+    return probs
+# ---- AUTO_GUARD_2026_12_01 end
+
+
 # 2026-12-01：ChEMBL 來源的紀錄，查核紀錄表摘要不寫成美國仿單
 SUMMARY_CHEMBL = "「作用機序データはありません」の記述を ChEMBL データベースの抜粋に置き換え"
 
 
-def main():
+def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--cache", default=None, help="openFDA／ChEMBL 回應快取目錄（當不受信任資料；各站可共用）")
     ap.add_argument("--fda-bulk", default=None, help="openFDA drug label 全量下載檔整理後的目錄（labels_*.json.gz）；給了就不打 API")
@@ -823,7 +981,19 @@ def main():
     ap.add_argument("--retry-uncertain", action="store_true",
                     help="2026-12-01：已列待查（open）的頁也重抓；找到的標 resolved，仍找不到的標 unresolvable")
     ap.add_argument("drugs", nargs="*")
-    a = ap.parse_args()
+    ap.add_argument("--fix-weak", action="store_true",
+                    help="2026-12-01：weak 節錄（講複方、只寫機轉不明）改用 ChEMBL 或標 weak_kept，不跑其他步驟")
+    a = ap.parse_args(argv)
+    if a.fix_weak:
+        need = {}
+        trans = load_json(Path(a.translations), {}) if a.translations else {}
+        done, kept, probs = fix_weak(a.date, Path(a.cache) if a.cache else None, trans, need, a.dry_run)
+        print(f"weak 節錄：改用 ChEMBL {len(done)} 筆、標 weak_kept {len(kept)} 筆、問題 {len(probs)} 項")
+        for p in probs:
+            print("  ✗", p)
+        if need and a.need:
+            Path(a.need).write_text(json.dumps(need, ensure_ascii=False, indent=1), encoding="utf-8")
+        return 1 if probs else 0
     rev0 = load_json(REVIEWS, {"records": []})
     rev0 = rev0["records"] if isinstance(rev0, dict) else rev0
     targets = []
@@ -882,11 +1052,14 @@ def main():
         if src and src.get("kind") == "us_label" and not a.no_chembl and not a.chembl_down \
                 and weak_excerpt(src["excerpt"], norm_base(inn).split()[0] if norm_base(inn) else inn.split()[0]):
             try:  # 2026-12-01：仿單只寫機轉不明或講複方 → 改用 ChEMBL 的具體機轉；ChEMBL 也沒有就照用仿單
-                c2, _ = chembl_source(inn, cache)
+                c2, w2 = chembl_source(inn, cache)
                 if c2 and c2["excerpt"].strip().lower() != "unknown":
                     src = c2
-            except Exception:
-                pass
+                else:
+                    src["weak_kept"] = (f"US label excerpt has no drug-specific mechanism content; ChEMBL has no concrete "
+                                        f"mechanism either (checked {a.date}: {w2 or c2['excerpt']})")
+            except Exception as e:  # 查不到就不標 weak_kept：gate 會擋，下次再跑
+                print(f"  ✗ {p.name}：weak 節錄改查 ChEMBL 失敗（{e}）", file=sys.stderr)
         if not src and not a.no_chembl and not a.chembl_down:
             try:
                 src, why2 = chembl_source(inn, cache)
@@ -900,13 +1073,15 @@ def main():
         if LANG != "en":
             k = tr_key(src["excerpt"])
             translation = (trans.get(k) or {}).get("translation") if isinstance(trans.get(k), dict) else trans.get(k)
+            translation = translation or tm_lookup(src["excerpt"])  # 2026-12-01 翻譯記憶
             if not translation:
                 need[k] = {"lang": LANG, "excerpt": src["excerpt"], "drug": p.stem}
                 continue
         s = {k: v for k, v in {
             "title": src["title"], "url": src["url"], "accessed": a.date, "excerpt": src["excerpt"],
             "label_version": src.get("label_version"), "section": src.get("section"), "via": src["via"],
-            "set_id": src.get("set_id"), "chembl_id": src.get("chembl_id"), "note": src.get("note")}.items() if v}
+            "set_id": src.get("set_id"), "chembl_id": src.get("chembl_id"), "note": src.get("note"),
+            "weak_kept": src.get("weak_kept")}.items() if v}
         if translation:
             s["translation"] = translation
             s["translation_lang"] = LANG
