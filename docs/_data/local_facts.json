@@ -21,11 +21,12 @@
   "items_current": 2031
  },
  "reviews": {
-  "records": 709,
+  "records": 714,
   "pages": 292,
   "public_pages_with_records": 290,
   "by_action": {
-   "correct": 460,
+   "annotate": 1,
+   "correct": 464,
    "mechanism": 249
   }
  },
@@ -121,6 +122,15 @@
  "no_current_more": 0,
  "most_reviewed": [
   {
+   "t": "Tofisopam",
+   "u": "/drugs/tofisopam/",
+   "l": "L5",
+   "lt": 6,
+   "lv": 6,
+   "r": 6,
+   "i": "insomnia (disease)"
+  },
+  {
    "t": "Triamcinolone",
    "u": "/drugs/triamcinolone/",
    "l": "L4",
@@ -157,22 +167,13 @@
    "i": "rheumatoid arthritis"
   },
   {
-   "t": "Amantadine",
-   "u": "/drugs/amantadine/",
+   "t": "Primidone",
+   "u": "/drugs/primidone/",
    "l": "L5",
-   "lt": 19,
-   "lv": 18,
-   "r": 4,
-   "i": "Rasmussen 亜急性脳炎"
-  },
-  {
-   "t": "Ampicillin",
-   "u": "/drugs/ampicillin/",
-   "l": "L4",
-   "lt": 21,
-   "lv": 21,
-   "r": 4,
-   "i": "laryngitis"
+   "lt": 2,
+   "lv": 2,
+   "r": 5,
+   "i": "三叉神経腫瘍"
   }
  ],
  "example": {

@@ -751,4 +751,4 @@ python3 scripts/check_seo_docs.py              # 必須 exit 0
 - 過去形「承認されていました」：ampicillin、primidone、tofisopam、tofogliflozin 都有現行收載品目，改成現在形（`jp-lic-20261201j-*`）。
 - 以「再承認」為前提的待辦：azosemide、epinastine、tizanidine、spironolactone（新紀錄）、vilanterol（`jp-lic-20261106-vilanterol-1` 同 id 重發）都有現行收載品目，只拿掉「再承認」前提，確認事項保留。
 - 另寫獨立寬掃（単剤／配合字樣＋全稱字樣、承認／販売／収載＋過去形、再＋承認／収載／発売）複查，剩下的都是成立句或只講表上品目、試驗的句子。
-- 沒處理（不在範圍，回報）：tofisopam 的「抗不安薬・催眠鎮静薬として」與 primidone 的「点頭てんかんを適応として」適應症內容沒有逐字對仿單；pergolide「市場から撤退」（美國撤市，日本仍收載）未改。
+- 既存適応症對添付文書查證（同日，用戶決定「逐句查證，不成立才更正」）：KEGG MEDICUS 的 JAPIC 添付文書「効能または効果」（グランダキシン錠50、トフィソパム錠50mg「サワイ」「トーワ」、プリミドン錠250mg／細粒「日医工」）；證據包 indication 欄是 KEGG 薬効分類／疾患連結，不是效能原文。tofisopam：效能是更年期障害・卵巣欠落症状、自律神経失調症、頭部・頸部損傷的自律神經症狀，「抗不安薬・催眠鎮静薬」只是薬効分類 112 名稱，以 `jp-lic-20261201i-tofisopam-1`、`-2`（一言要約、クイック概要既存適応症）更正、`jp-lic-20261201j-tofisopam-1` 同 id 重發成整句更正（前版存 history），推論句「催眠鎮静作用が既に適応として認められていた」以 `-3` 加註（模型預測不動）；primidone：效能是てんかんのけいれん発作・精神運動発作・小型（運動）発作，点頭てんかん只是其一，以 `jp-lic-20261201i-primidone-1`、`-2` 更正。front matter description 的「既存適応症：抗不安薬、催眠鎮静薬」「点頭てんかん（抗てんかん薬）」本站 apply 不支援 field: description，未改。pergolide「市場から撤退」（美國撤市，日本仍收載）未改。

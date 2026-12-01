@@ -38,15 +38,21 @@ description: "Tofisopam：予測新適応症は不眠症 (Insomnia)（エビデ�
 
 ## 一言要約
 
-トフィソパムは、元々抗不安薬・催眠鎮静薬として使用されていた薬です。
+トフィソパムは、日本で自律神経症状の治療薬として承認されている薬です（薬効分類は催眠鎮静剤・抗不安剤）。
 TxGNN モデルは**不眠症 (Insomnia)** に有効である可能性を予測していますが、
 現時点で支持する**臨床試験は 0 件、文献も 0 編**で、モデル予測のみの段階です。
+
+<!-- review:begin jp-lic-20261201i-tofisopam-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「トフィソパムは、元々抗不安薬・催眠鎮静薬として使用されていた薬です。」でした。訂正：トフィソパム製剤（グランダキシン錠50 ほか現行収載品目）の添付文書の効能・効果は「下記疾患における心悸亢進、発汗、頭痛・頭重、倦怠感等の自律神経症状：更年期障害・卵巣欠落症状、自律神経失調症、頭部・頸部損傷」で、不安や不眠は効能・効果に含まれていません。「抗不安薬・催眠鎮静薬」は薬効分類（YJ コード 112：催眠鎮静剤、抗不安剤）の名称です（2026-12-01 確認）。出典：[添付文書（効能または効果）：グランダキシン錠50（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00070816）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00070816)；[添付文書（効能または効果）：トフィソパム錠50mg「サワイ」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00065681）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00065681)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201i-tofisopam-1 -->
 
 ## クイック概要
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 抗不安薬、催眠鎮静薬 |
+| 既存適応症 | 自律神経症状（更年期障害・卵巣欠落症状、自律神経失調症、頭部・頸部損傷）。薬効分類は催眠鎮静剤・抗不安剤 |
 | 予測新規適応症 | 不眠症 (Insomnia) |
 | TxGNN 予測スコア | 0.9916 |
 | エビデンスレベル | L5 |
@@ -54,17 +60,29 @@ TxGNN モデルは**不眠症 (Insomnia)** に有効である可能性を予測�
 | 承認番号数 | 6 件（有効 6 件） |
 | 推奨決定 | Hold |
 
+<!-- review:begin jp-lic-20261201i-tofisopam-2 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／抗不安薬、催眠鎮静薬」でした。訂正：トフィソパム製剤（グランダキシン錠50 ほか現行収載品目）の添付文書の効能・効果は「下記疾患における心悸亢進、発汗、頭痛・頭重、倦怠感等の自律神経症状：更年期障害・卵巣欠落症状、自律神経失調症、頭部・頸部損傷」で、不安や不眠は効能・効果に含まれていません。「抗不安薬・催眠鎮静薬」は薬効分類（YJ コード 112：催眠鎮静剤、抗不安剤）の名称です（2026-12-01 確認）。出典：[添付文書（効能または効果）：グランダキシン錠50（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00070816）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00070816)；[添付文書（効能または効果）：トフィソパム錠50mg「サワイ」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00065681）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00065681)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201i-tofisopam-2 -->
+
 ## この予測が妥当である理由
 
 現在、詳細な作用機序データはありません。既知の情報によると、トフィソパムは 2,3-ベンゾジアゼピン系の化合物で、一般的なベンゾジアゼピン系薬のように GABA-A 受容体のベンゾジアゼピン結合部位に作用する薬とは異なるとされています。
 
-日本では抗不安薬・催眠鎮静薬として承認されています。催眠鎮静作用が既に適応として認められていたことから、不眠症にも関連しうると考えられます。ただし、これは適応症の近さに基づく推測です。作用機序の裏付けや臨床的な裏付けは、今回のデータにはありません。
+日本では、更年期障害・卵巣欠落症状、自律神経失調症、頭部・頸部損傷における心悸亢進、発汗、頭痛・頭重、倦怠感等の自律神経症状を効能・効果として承認されています。催眠鎮静作用が既に適応として認められていたことから、不眠症にも関連しうると考えられます。ただし、これは適応症の近さに基づく推測です。作用機序の裏付けや臨床的な裏付けは、今回のデータにはありません。
 
 <!-- review:begin jp-lic-20261201j-tofisopam-1 -->
 
-> **確認による訂正（2026-12-01）**：元の記載は「として承認されていました。」でした。訂正：医薬品マスター（薬価基準収載品目）の 2026-11-12 全件ファイルでは現在も有効な収載品目があるため、過去形を現在形に改めました（2026-12-01 確認）。件数と状態はクイック概要と日本市販情報の表にあります。出典：[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+> **確認による訂正（2026-12-01）**：元の記載は「日本では抗不安薬・催眠鎮静薬として承認されていました。」でした。訂正：トフィソパム製剤（グランダキシン錠50 ほか現行収載品目）の添付文書の効能・効果は「下記疾患における心悸亢進、発汗、頭痛・頭重、倦怠感等の自律神経症状：更年期障害・卵巣欠落症状、自律神経失調症、頭部・頸部損傷」で、不安や不眠は効能・効果に含まれていません。「抗不安薬・催眠鎮静薬」は薬効分類（YJ コード 112：催眠鎮静剤、抗不安剤）の名称です（2026-12-01 確認）。また、医薬品マスター（薬価基準収載品目）の 2026-11-12 全件ファイルでは現在も有効な収載品目があるため、過去形を現在形に改めました。件数と状態はクイック概要と日本市販情報の表にあります。出典：[添付文書（効能または効果）：グランダキシン錠50（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00070816）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00070816)；[添付文書（効能または効果）：トフィソパム錠50mg「サワイ」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00065681）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00065681)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
 
 <!-- review:end jp-lic-20261201j-tofisopam-1 -->
+
+<!-- review:begin jp-lic-20261201i-tofisopam-3 -->
+
+> **確認による注記（2026-12-01）**：注記：この推論は「催眠鎮静作用が適応として認められている」ことを前提にしていますが、トフィソパム製剤の添付文書の効能・効果は自律神経症状（更年期障害・卵巣欠落症状、自律神経失調症、頭部・頸部損傷）で、催眠・鎮静や不眠は含まれていません（薬効分類が催眠鎮静剤・抗不安剤であるだけです）。予測そのもの（不眠症）とエビデンスレベルは変えていません（2026-12-01 確認）。出典：[添付文書（効能または効果）：グランダキシン錠50（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00070816）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00070816)；[添付文書（効能または効果）：トフィソパム錠50mg「サワイ」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00065681）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00065681)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201i-tofisopam-3 -->
 
 0.9916 という TxGNN スコアは計算モデルによる予測にすぎません。実際の臨床試験や文献による裏付けは得られておらず、評価は慎重に行う必要があります。
 
@@ -119,7 +137,10 @@ TxGNN モデルは**不眠症 (Insomnia)** に有効である可能性を予測�
 |------|------|------|------|
 | 2026-11-06 | 削除：「さらに、日本ではすべての承認が失効しており、現在は市販されていません」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-12-01 | 「※ 6 件の承認はすべて有効です。」→（削除） | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
-| 2026-12-01 | 「として承認されていました。」→として承認されています。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | 「抗不安薬・催眠鎮静薬として承認」→自律神経症状を効能・効果として承認（過去形も現在形に） | 訂正（2026-12-01 改訂、旧版は記録に保存） | [添付文書（効能または効果）：グランダキシン錠50（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00070816）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00070816)；[添付文書（効能または効果）：トフィソパム錠50mg「サワイ」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00065681）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00065681)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | 「元々抗不安薬・催眠鎮静薬として使用」→自律神経症状の治療薬（薬効分類は催眠鎮静剤・抗不安剤） | 訂正 | [添付文書（効能または効果）：グランダキシン錠50（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00070816）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00070816)；[添付文書（効能または効果）：トフィソパム錠50mg「サワイ」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00065681）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00065681)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：抗不安薬、催眠鎮静薬→自律神経症状（薬効分類は催眠鎮静剤・抗不安剤） | 訂正 | [添付文書（効能または効果）：グランダキシン錠50（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00070816）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00070816)；[添付文書（効能または効果）：トフィソパム錠50mg「サワイ」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00065681）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00065681)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | 「催眠鎮静作用が既に適応として認められていた」という前提に注記 | 注記を追加 | [添付文書（効能または効果）：グランダキシン錠50（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00070816）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00070816)；[添付文書（効能または効果）：トフィソパム錠50mg「サワイ」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00065681）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00065681)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 
