@@ -1774,6 +1774,8 @@ X_LOCAL["zh"] = dict(
     hist=re.compile(r"(19|20)\d\d\s*年|過去|曾經|先前|試驗[^。；]{0,10}(撤回|取消|終止)|(撤回|取消|終止)[^。；]{0,10}試驗|適應症[^。；]{0,10}(撤銷|取消)|獸用"),
     none_cancel=re.compile(r"(無|沒有|並無|未有|未見)(任何)?(已)?" + _CANC_ZH + r"|已" + _CANC_ZH + r"(者)?\s*(為)?\s*0|" + _CANC_ZH + r"\s*0\s*張"),
     all_valid=re.compile(r"(全部|均|皆|都|所有)[^。；，]{0,10}?(為)?有效(?!期)"),
+    # 2026-12-01 另成一組排除（原條件不動）：「皆有效」也用來講療效、文獻（「皆無…有效文獻支持」「並非對一般鼻腔疾病皆有效」）；句中要講到許可證／註冊才算
+    all_valid_req=re.compile(r"許可|註冊|藥證|牌照|登記|製品"),
     count=[re.compile(r"(?<![\d.])(\d+)\s*張(的)?(有效|現行)"), re.compile(r"有效[^。；，\d]{0,8}?(?<![\d.])(\d+)\s*張")],
     ccount=[re.compile(r"(?<![\d.])(\d+)\s*張(已)?" + _CANC_ZH)],
     total=[re.compile(r"共(有|計)?\s*(\d+)\s*張(?!有效)")],
@@ -1841,6 +1843,8 @@ X_LOCAL["ar"] = dict(
     hist=re.compile(r"(19|20)\d\d|في الماضي|بيطري|تجربة[^.]{0,15}(أوقفت|ألغيت|سحبت)|سُحبت التجربة"),
     none_cancel=re.compile(r"(لا|ولا) (يوجد|توجد)[^.؟!]{0,15}(ترخيص|تراخيص)\w* ملغ|(0|صفر) (ترخيص|تراخيص)\w* ملغ|لا شيء منها ملغ"),
     all_valid=re.compile(r"(جميع|كل|كلا)[^.؟!]{0,25}سار"),
+    # 2026-12-01 另成一組排除（原條件不動）：all_valid 沒有字界，「مسار」（途徑）、「ساركوما」（肉瘤）、「الساركويد」也會比中；句中要另有獨立的「سار／ساري／سارية…」才算
+    all_valid_req=re.compile(r"(?<!\w)[وف]?(?:ال)?سار(?:ي|ية|يًا|ياً|يا|يان|يتان|ٍ)?(?!\w)"),
     count=[re.compile(r"(?<![\d.])(\d+)\s*(?:ترخيص\w*|تراخيص)\s*(?:سار\w*|صالح\w*)"),
            re.compile(r"\(\s*(\d+)\s*من\s*(?:أصل\s*)?\d+\s*(?:تراخيص|ترخيص\w*)?\s*(?:سار\w*|صالح\w*)"),
            re.compile(r"سار\w*\s*\(\s*(\d+)\s*من"),
@@ -1946,7 +1950,8 @@ def m3x_local(lang, s, fc, site):
     if ext:
         return ext
     cw = R.get("cw", r"cancel|anul|revoc")
-    if ms == "Approved, not marketed" and c > 0 and R["all_valid"].search(s) and not re.search(cw, s, re.I):
+    allv = bool(R["all_valid"].search(s)) and (not R.get("all_valid_req") or bool(R["all_valid_req"].search(s)))
+    if ms == "Approved, not marketed" and c > 0 and allv and not re.search(cw, s, re.I):
         return "M3c"
     posv = any(not re.search(R.get("preneg", r"\b(no|ning[uú]n[oa]?|sin|ni|no hay)\b[^.;]{0,30}$"), s[:m.start()], re.I)
                and not (R.get("postneg") and re.search(R["postneg"], s[m.end():], re.I)) for m in R["valid"].finditer(s))
@@ -1956,7 +1961,7 @@ def m3x_local(lang, s, fc, site):
     if v > 0 and not vs_zero and (R["noreg"].search(s) or (site in NOREG_EXTRA and NOREG_EXTRA[site].search(s))) and not R["none_cancel"].search(s) and not posv:
         return "M3b"
     if c > 0 and (not fc.get("partial") or site in M3X_PARTIAL):
-        if R["none_cancel"].search(s) or (R["all_valid"].search(s) and not re.search(cw, s, re.I)):
+        if R["none_cancel"].search(s) or (allv and not re.search(cw, s, re.I)):
             return "M3c"
         vl = v + (nm if site in LEGAL_NM_VALID else 0)
         for rx in (R["count"] if not (fc.get("partial") and lang == "ko") else ()):  # 部分紀錄的 v 只是下限（Kr，2026-11-05）
