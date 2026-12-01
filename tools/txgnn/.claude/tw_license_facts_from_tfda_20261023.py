@@ -18,7 +18,7 @@ def main():
     snap = json.load(gzip.open(BASE / "TwTxGNN/snapshots/tfda_licenses.json.gz"))
     meta = snap["meta"]
     src = f"{meta['source']}；TwTxGNN/snapshots/tfda_licenses.json.gz（tfda_licenses.py 產生，與頁面許可證表同一份）"
-    old = json.loads(F.read_text(encoding="utf-8"))
+    old = json.loads(F.read_text(encoding="utf-8")) if F.exists() else {}  # 2026-12-01：快取不進 git，新容器沒有舊檔時從頭建
     new, diff = {}, 0
     for k in sorted(set(old) | set(snap["drugs"])):
         o = old.get(k)

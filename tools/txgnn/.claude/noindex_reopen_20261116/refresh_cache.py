@@ -32,12 +32,12 @@ def refresh(site, only_if_newer=False):
         return "fresh", 0
     snap = json.loads(gzip.open(sp).read())["drugs"]
     if not any(e.get("facts") for e in snap.values()):
-        if site == "TwTxGNN" and cp.exists():
+        if site == "TwTxGNN":  # 2026-12-01：快取檔不存在（新容器）也要建，不然 checker 每頁都報 M1「沒有 license_facts」
             # Tw 的快照是 tfda_licenses（不存 facts）；事實層由 tw_license_facts_from_tfda 從同一份快照算（同 dump_license_facts 的 Tw 分支）
             import importlib.util
             import contextlib
             import io
-            before = json.loads(cp.read_text(encoding="utf-8"))
+            before = json.loads(cp.read_text(encoding="utf-8")) if cp.exists() else {}
             sp_ = importlib.util.spec_from_file_location("twf", BASE / ".claude/tw_license_facts_from_tfda_20261023.py")
             m = importlib.util.module_from_spec(sp_); sp_.loader.exec_module(m)
             with contextlib.redirect_stdout(io.StringIO()):
