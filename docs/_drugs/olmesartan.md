@@ -132,8 +132,14 @@ TxGNN モデルの予測スコア最上位は**異型狭心症 (Prinzmetal angin
 - 片頭痛予防についてのオルメサルタン固有の臨床データ（非高血圧患者を含む RCT）
 - 作用機序データの補充（DrugBank からの取得）
 - 添付文書の警告・禁忌の取得と安全性評価（現状は未取得で、安全性審査を進める前に必須）
-- 販売中の製剤や、再承認・販売経路の確認
+- 販売中の製剤や販売経路の確認
 - 片頭痛予防として使われている他の ARB（カンデサルタンなど）や既存の予防薬との比較検討
+
+<!-- review:begin jp-lic-20261201p-olmesartan-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「販売中の製剤や、再承認・販売経路の確認」でした。訂正：承認の件数や状態を書き込んだ記載は、医薬品マスター（薬価基準収載品目）の毎週の更新で変わるため、件数・状態を書かない形に改めました（2026-12-01 確認）。最新の件数と状態はクイック概要と日本市販情報の表にあります。出典：[医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201p-olmesartan-1 -->
 
 <!-- review:begin log -->
 
@@ -145,6 +151,7 @@ TxGNN モデルの予測スコア最上位は**異型狭心症 (Prinzmetal angin
 |------|------|------|------|
 | 2026-11-06 | 削除：「日本では現在、販売中の承認はありません。20 件すべてが承認整理済みです」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-06 | 削除：「日本では販売中の承認もありません」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
+| 2026-12-01 | 「販売中の製剤や、再承認・販売経路の確認」→販売中の製剤や販売経路の確認 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

@@ -21,11 +21,11 @@
   "items_current": 2031
  },
  "reviews": {
-  "records": 694,
+  "records": 700,
   "pages": 292,
   "public_pages_with_records": 290,
   "by_action": {
-   "correct": 445,
+   "correct": 451,
    "mechanism": 249
   }
  },
@@ -130,6 +130,15 @@
    "i": "alopecia mucinosa"
   },
   {
+   "t": "Amlodipine",
+   "u": "/drugs/amlodipine/",
+   "l": "L5",
+   "lt": 0,
+   "lv": 16,
+   "r": 5,
+   "i": "brain stem infarction"
+  },
+  {
    "t": "Aprepitant",
    "u": "/drugs/aprepitant/",
    "l": "L5",
@@ -155,15 +164,6 @@
    "lv": 18,
    "r": 4,
    "i": "Rasmussen 亜急性脳炎"
-  },
-  {
-   "t": "Amlodipine",
-   "u": "/drugs/amlodipine/",
-   "l": "L5",
-   "lt": 0,
-   "lv": 16,
-   "r": 4,
-   "i": "brain stem infarction"
   },
   {
    "t": "Azithromycin",

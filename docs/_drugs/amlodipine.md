@@ -38,9 +38,15 @@ predicted_indications: ["brain stem infarction", "pulmonary hypertension owing t
 
 ## 一言要約
 
-アムロジピンはジヒドロピリジン系のカルシウムチャネル遮断薬で、日本では血圧降下薬・血管拡張薬として承認されていました。
+アムロジピンはジヒドロピリジン系のカルシウムチャネル遮断薬で、日本では血圧降下薬・血管拡張薬として承認されています（最新の件数と状態はクイック概要と日本市販情報の表にあります）。
 TxGNN モデルは**脳幹梗塞 (Brain Stem Infarction)** に有効である可能性を予測しています（スコア 0.9994）。
 ただし、この適応症を直接支持する臨床試験・文献は **0 件**で、現時点ではモデル予測のみです。
+
+<!-- review:begin jp-lic-20261201p-amlodipine-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「日本では血圧降下薬・血管拡張薬として承認されていました。」でした。訂正：承認の件数や状態を書き込んだ記載は、医薬品マスター（薬価基準収載品目）の毎週の更新で変わるため、件数・状態を書かない形に改めました（2026-12-01 確認）。最新の件数と状態はクイック概要と日本市販情報の表にあります。出典：[医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201p-amlodipine-1 -->
 
 ## クイック概要
 
@@ -156,6 +162,7 @@ TxGNN モデルは**脳幹梗塞 (Brain Stem Infarction)** に有効である可
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Sdamlo (amlodipine) prescribing information, Pangea Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=886a7f97-60a4-4206-a6c7-5206069ed487) |
 | 2026-12-01 | 「日本では現在販売されており、有効な承認は 20 件あります。主な承認は次のと…」→件数と状態はクイック概要と下表のとおりです。主な承認は次のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | 「日本では現在販売されており、有効な承認は 20 件あります。一方、」→日本での件数と状態はクイック概要と日本市販情報の表にあります。一方、 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | 「承認されていました」→承認されています（件数と状態はクイック概要と表） | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 
