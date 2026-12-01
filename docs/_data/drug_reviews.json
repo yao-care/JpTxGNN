@@ -27938,6 +27938,60 @@
    ],
    "checked": "2026-12-01",
    "method": "2026-12-01（用戶決定）：既存適応症の訂正に伴い、正文で「承認適応症の記載がない」ことを前提にした句だけを訂正（モデル予測・証拠等級・決定は変更しない）"
+  },
+  {
+   "id": "jp-moa-20261201-cromoglicic_acid-1",
+   "drug": "cromoglicic_acid",
+   "file": "cromoglicic_acid.md",
+   "action": "mechanism",
+   "claim": "現在、詳細な作用機序データはありません。",
+   "replacement": "米国 FDA が承認した Cromoglicic Acid の添付文書（Prescribing Information）の「Clinical Pharmacology」の項によると（非公式訳）、「in vitroおよびin vivoの動物試験において、クロモグリク酸ナトリウムは感作肥満細胞からのメディエーター遊離を抑制することが示されている。クロモグリク酸ナトリウムは、肥満細胞からのヒスタミンおよびロイコトリエン（SRS-A）の遊離を抑制することにより作用する。」英語原文：\"In vitro and in vivo animal studies have shown that cromolyn sodium inhibits the release of mediators from sensitized mast cells. Cromolyn sodium acts by inhibiting the release of histamine and leukotrienes (SRS-A) from the mast cell.\"（[DailyMed: Gastrocrom (cromolyn sodium) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=00623958-a8fe-47d1-a0d2-0aa4e2f7966e)、版 2024-06-26、参照日 2026-12-01）。",
+   "summary": "「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Gastrocrom (cromolyn sodium) prescribing information, Viatris Specialty LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=00623958-a8fe-47d1-a0d2-0aa4e2f7966e",
+     "accessed": "2026-12-01",
+     "excerpt": "In vitro and in vivo animal studies have shown that cromolyn sodium inhibits the release of mediators from sensitized mast cells. Cromolyn sodium acts by inhibiting the release of histamine and leukotrienes (SRS-A) from the mast cell.",
+     "label_version": "2024-06-26",
+     "section": "Clinical Pharmacology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "00623958-a8fe-47d1-a0d2-0aa4e2f7966e",
+     "translation": "in vitroおよびin vivoの動物試験において、クロモグリク酸ナトリウムは感作肥満細胞からのメディエーター遊離を抑制することが示されている。クロモグリク酸ナトリウムは、肥満細胞からのヒスタミンおよびロイコトリエン（SRS-A）の遊離を抑制することにより作用する。",
+     "translation_lang": "ja",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "jp-moa-20261201-olmesartan-1",
+   "drug": "olmesartan",
+   "file": "olmesartan.md",
+   "action": "mechanism",
+   "claim": "現在、詳細な作用機序データはありません。",
+   "replacement": "米国 FDA が承認した Olmesartan の添付文書（Prescribing Information）の「Mechanism of Action」の項によると（非公式訳）、「アンジオテンシンIIは、アンジオテンシン変換酵素（ACE、キニナーゼII）が触媒する反応によりアンジオテンシンIから生成される。アンジオテンシンIIはレニン-アンジオテンシン系の主要な昇圧物質であり、その作用には血管収縮、アルドステロンの合成および分泌の促進、心刺激ならびに腎におけるナトリウムの再吸収が含まれる。[…] オルメサルタンは、血管平滑筋のAT 1受容体へのアンジオテンシンIIの結合を選択的に阻害することにより、アンジオテンシンIIの血管収縮作用を阻害する。」英語原文：\"Angiotensin II is formed from angiotensin I in a reaction catalyzed by angiotensin converting enzyme (ACE, kininase II). Angiotensin II is the principal pressor agent of the renin-angiotensin system, with effects that include vasoconstriction, stimulation of synthesis and release of aldosterone, cardiac stimulation and renal reabsorption of sodium. […] Olmesartan blocks the vasoconstrictor effects of angiotensin II by selectively blocking the binding of angiotensin II to the AT 1 receptor in vascular smooth muscle.\"（[DailyMed: Benicar (olmesartan medoxomil) prescribing information, Cosette Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dc3f1fd4-5578-4c5d-be7b-12e3f8f3e7df)、版 2025-09-23、参照日 2026-12-01）。",
+   "summary": "「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Benicar (olmesartan medoxomil) prescribing information, Cosette Pharmaceuticals, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dc3f1fd4-5578-4c5d-be7b-12e3f8f3e7df",
+     "accessed": "2026-12-01",
+     "excerpt": "Angiotensin II is formed from angiotensin I in a reaction catalyzed by angiotensin converting enzyme (ACE, kininase II). Angiotensin II is the principal pressor agent of the renin-angiotensin system, with effects that include vasoconstriction, stimulation of synthesis and release of aldosterone, cardiac stimulation and renal reabsorption of sodium. […] Olmesartan blocks the vasoconstrictor effects of angiotensin II by selectively blocking the binding of angiotensin II to the AT 1 receptor in vascular smooth muscle.",
+     "label_version": "2025-09-23",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "dc3f1fd4-5578-4c5d-be7b-12e3f8f3e7df",
+     "translation": "アンジオテンシンIIは、アンジオテンシン変換酵素（ACE、キニナーゼII）が触媒する反応によりアンジオテンシンIから生成される。アンジオテンシンIIはレニン-アンジオテンシン系の主要な昇圧物質であり、その作用には血管収縮、アルドステロンの合成および分泌の促進、心刺激ならびに腎におけるナトリウムの再吸収が含まれる。[…] オルメサルタンは、血管平滑筋のAT 1受容体へのアンジオテンシンIIの結合を選択的に阻害することにより、アンジオテンシンIIの血管収縮作用を阻害する。",
+     "translation_lang": "ja",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
   }
  ]
 }

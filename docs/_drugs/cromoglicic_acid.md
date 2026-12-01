@@ -5,7 +5,7 @@ parent: モデル予測のみ
 nav_order: 81
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Cromoglicic Acid：予測新適応症は潰瘍性直腸S状結腸炎 (Ulcerative Proctosigmoiditis)（エビデンスレベル L5）。既存適応症：気管支喘息、アレルギー性鼻炎、アレルギー性結膜炎、肥満細胞症など（日本の承認適応症テキストはデータなし）"
 monitor_inn: "Cromoglicic acid"
 predicted_indications: ["ulcerative proctosigmoiditis", "nocardiosis", "rosacea conjunctivitis", "cap polyposis", "cutaneous photosensitivity-lethal colitis syndrome", "undetermined colitis", "pneumocystosis", "osteoarthritis", "allergic urticaria", "neonatal inflammatory skin and bowel disease"]
@@ -56,7 +56,7 @@ TxGNN モデルは**潰瘍性直腸S状結腸炎 (Ulcerative Proctosigmoiditis)*
 
 ## この予測が妥当である理由
 
-現在、詳細な作用機序データはありません。既知の情報によると、クロモグリク酸は肥満細胞安定化薬であり、肥満細胞からのヒスタミンなどの化学伝達物質の放出を抑えることで、アレルギー性疾患での有効性が知られています。
+米国 FDA が承認した Cromoglicic Acid の添付文書（Prescribing Information）の「Clinical Pharmacology」の項によると（非公式訳）、「in vitroおよびin vivoの動物試験において、クロモグリク酸ナトリウムは感作肥満細胞からのメディエーター遊離を抑制することが示されている。クロモグリク酸ナトリウムは、肥満細胞からのヒスタミンおよびロイコトリエン（SRS-A）の遊離を抑制することにより作用する。」英語原文："In vitro and in vivo animal studies have shown that cromolyn sodium inhibits the release of mediators from sensitized mast cells. Cromolyn sodium acts by inhibiting the release of histamine and leukotrienes (SRS-A) from the mast cell."（[DailyMed: Gastrocrom (cromolyn sodium) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=00623958-a8fe-47d1-a0d2-0aa4e2f7966e)、版 2024-06-26、参照日 2026-12-01）。既知の情報によると、クロモグリク酸は肥満細胞安定化薬であり、肥満細胞からのヒスタミンなどの化学伝達物質の放出を抑えることで、アレルギー性疾患での有効性が知られています。
 
 潰瘍性大腸炎では、腸粘膜の炎症に肥満細胞の活性化が関与している可能性が指摘されており、機序的に適用可能である可能性があります。ただし、これは間接的な推測にとどまり、この適応症を直接支持する臨床データは今回提供されていません。
 
@@ -137,7 +137,7 @@ TxGNN モデルは**潰瘍性直腸S状結腸炎 (Ulcerative Proctosigmoiditis)*
 
 ## 確認記録
 
-以下はこのページの確認記録です。内容は医薬品マスター（薬価基準収載品目）の収載情報と照合しました。訂正は基本的な事実の記載に限り、モデルの予測、エビデンスレベル、結論は書き換えていません。
+以下はこのページの確認記録です。内容は医薬品マスター（薬価基準収載品目）の収載情報と照合しました。訂正は基本的な事実の記載に限り、モデルの予測、エビデンスレベル、結論は書き換えていません。作用機序データがないとする記述は、引用した公式の添付文書の抜粋（非公式訳つき）に置き換えました。
 
 | 確認日 | 項目 | 対応 | 出典 |
 |------|------|------|------|
@@ -145,6 +145,7 @@ TxGNN モデルは**潰瘍性直腸S状結腸炎 (Ulcerative Proctosigmoiditis)*
 | 2026-11-06 | 削除：「※上記は主要5件で、ほかに7件の整理済み承認があります（合計12件」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-06 | 削除：「日本では現在市販中の製品もなく、添付文書の警告・禁忌データも未取得のため、現時点では先に進められません」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-24 | 訂正：日本の製剤は「点眼液のみ」ではない（吸入液もある） | 訂正 | [医薬品マスター（全件ファイル y_ALL20261112.zip）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Gastrocrom (cromolyn sodium) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=00623958-a8fe-47d1-a0d2-0aa4e2f7966e) |
 
 <!-- review:end log -->
 

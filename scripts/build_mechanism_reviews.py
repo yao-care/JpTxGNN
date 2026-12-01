@@ -428,7 +428,7 @@ US_NAME = {"clomifene": "clomiphene", "paracetamol": "acetaminophen", "salbutamo
            "acetylsalicylic acid": "aspirin", "nicotinic acid": "niacin", "nicotinamide": "niacinamide"}
 
 
-def label_source(inn, cache):
+def _label_source_strict(inn, cache):
     src, why = _label_source(inn, cache)
     us = US_NAME.get(norm_base(inn))
     if not src and us and us != norm_base(inn):
@@ -439,8 +439,9 @@ def label_source(inn, cache):
     return src, why
 
 
-def _label_source(inn, cache):
-    base = norm_base(inn)
+def _label_source(inn, cache, nb=None):
+    nb = nb or norm_base
+    base = nb(inn)
     if not base:
         return None, "no INN"
     d = fda_results(base, cache)
@@ -451,7 +452,7 @@ def _label_source(inn, cache):
         subs = o.get("substance_name") or []
         if len(gens) != 1 or len(subs) > 1 or re.search(r",| AND |\band\b", gens[0], re.I):
             continue
-        if norm_base(gens[0]) != base or not ester_ok(inn, gens[0]):
+        if nb(gens[0]) != base or not ester_ok(inn, gens[0]):
             continue
         if "HUMAN PRESCRIPTION DRUG" not in (o.get("product_type") or []):
             continue
@@ -480,7 +481,7 @@ def _label_source(inn, cache):
         if len(ex) < 40:
             continue
         brand = (o.get("brand_name") or [""])[0]
-        branded = 1 if brand and norm_base(brand) != base else 0  # 有品牌名的多半是原廠仿單
+        branded = 1 if brand and nb(brand) != base else 0  # 有品牌名的多半是原廠仿單
         routes = set(o.get("route") or [])
         systemic = 1 if routes & {"ORAL", "INTRAVENOUS", "INTRAMUSCULAR", "SUBCUTANEOUS", "SUBLINGUAL", "BUCCAL"} else 0
         # 排序：全身給藥優先（外用仿單常寫「X 治療痤瘡的機轉不明」，不是藥物本身的作用機轉）→ 有 12.1 → 原廠 → 版本新
@@ -495,7 +496,7 @@ def _label_source(inn, cache):
             gens = o.get("generic_name") or []
             if len(gens) != 1 or "HUMAN PRESCRIPTION DRUG" not in (o.get("product_type") or []):
                 continue
-            parts = [norm_base(x) for x in re.split(r",|\band\b|/", gens[0], flags=re.I)]
+            parts = [nb(x) for x in re.split(r",|\band\b|/", gens[0], flags=re.I)]
             if base not in parts or len(parts) < 2:
                 continue
             moa = (r.get("mechanism_of_action") or [""])[0]
@@ -530,6 +531,131 @@ def _label_source(inn, cache):
         "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
         "combination": gen if combo else "",
     }, ""
+
+
+# ---- RELAXED_2026_12_01 begin
+# 2026-12-01（用戶決定「放寬比對重跑，查不到的結案」）：原規則（上面的 norm_base、US_NAME、_label_source）原樣保留；
+# 原規則找不到仿單時才試下面這組放寬規則，原本抓到的一筆都不會變。
+# (a) 前驅藥載體與鹽類字樣：仿單主成分去掉這些字樣後跟本頁 INN 相同即可（作用機轉是同一個活性成分的）。
+#     不同的活性酯不在這裡（fluticasone furoate ≠ propionate、各 steroid 酯照 ESTERS 與 ester_ok 規則，不放寬）。
+PRODRUG_MOIETIES = {
+    "medoxomil": "olmesartan／azilsartan medoxomil：酯類前驅藥，體內水解成 olmesartan／azilsartan",
+    "erbumine": "perindopril erbumine：tert-butylamine 鹽",
+    "tert": "perindopril tert-butylamine（erbumine 的另一寫法）",
+    "butylamine": "perindopril tert-butylamine（erbumine 的另一寫法）",
+    "axetil": "cefuroxime axetil：酯類前驅藥，水解成 cefuroxime",
+    "cilexetil": "candesartan cilexetil：酯類前驅藥，水解成 candesartan",
+    "proxetil": "cefpodoxime proxetil：酯類前驅藥，水解成 cefpodoxime",
+    "pivoxil": "cefditoren pivoxil：酯類前驅藥，水解成 cefditoren",
+    "dipivoxil": "adefovir dipivoxil：酯類前驅藥，水解成 adefovir",
+    "etexilate": "dabigatran etexilate：前驅藥，轉成 dabigatran",
+    "marboxil": "baloxavir marboxil：前驅藥，水解成 baloxavir acid",
+    "disoproxil": "tenofovir disoproxil：前驅藥，轉成 tenofovir",
+    "alafenamide": "tenofovir alafenamide：前驅藥，轉成 tenofovir（作用機轉同 tenofovir）",
+    "lauroxil": "aripiprazole lauroxil：長效前驅藥，水解成 aripiprazole",
+    "palmitate": "paliperidone／chloramphenicol palmitate：長效前驅酯，水解成原藥（非 steroid 活性酯）",
+    "olamine": "ciclopirox olamine：乙醇胺鹽",
+    "bisulfate": "clopidogrel bisulfate：鹽",
+    "hemifumarate": "ruxolitinib／quetiapine hemifumarate：鹽",
+    "hemitartrate": "鹽（hemitartrate）",
+    "sesquihydrate": "水合物",
+    "monosodium": "鈉鹽", "dipotassium": "鉀鹽", "trisodium": "鈉鹽", "edisylate": "鹽", "esylate": "鹽", "isethionate": "鹽",
+    "mesilate": "鹽", "hydrochloride": "鹽", "dihydrochloride": "鹽", "monohydrochloride": "鹽", "trihydrochloride": "鹽",
+    "bromide": "季銨鹽（ipratropium bromide 等）", "iodide": "鹽", "teoclate": "鹽", "orotate": "鹽", "aspartate": "鹽",
+    "hydrate": "水合物", "pentahydrate": "水合物", "heptahydrate": "水合物", "hexahydrate": "水合物",
+}
+
+
+def norm_base_relaxed(name):
+    return " ".join(t for t in norm_base(name).split() if t not in PRODRUG_MOIETIES)
+
+
+def keep_own_tokens(page_name):
+    """藥名本身就是鹽類字樣的（arginine、magnesium sulfate、sodium bicarbonate…）：原 norm_base 會把整個名字拿掉（變空字串＝no INN）。
+    放寬組：本頁藥名裡的字不當成鹽類拿掉，其他鹽類／前驅藥字樣照拿掉。"""
+    own = {t for t in re.split(r"[^a-z0-9]+", page_name.lower()) if t}
+    drop = (SALTS | set(PRODRUG_MOIETIES)) - own
+
+    def nb(name):
+        s = re.sub(r"-[a-z]{4}\b", "", name.lower())
+        return " ".join(t for t in re.split(r"[^a-z0-9]+", s) if t and t not in drop)
+    return nb
+
+
+# (b) INN／英式寫法 → 美國 USAN（只收同一個藥的寫法；查仿單時用，頁面上的藥名不改）。US_NAME 原表不動，這裡是補表。
+US_NAME_EXTRA = {
+    "calcipotriol": "calcipotriene", "colestyramine": "cholestyramine", "phytomenadione": "phytonadione",
+    "thiamazole": "methimazole", "torasemide": "torsemide", "dicycloverine": "dicyclomine", "eformoterol": "formoterol",
+    "norethisterone": "norethindrone", "ethinylestradiol": "ethinyl estradiol", "glycopyrronium": "glycopyrrolate",
+    "cromoglicic acid": "cromolyn", "levosalbutamol": "levalbuterol", "hyoscine": "scopolamine",
+    "amethocaine": "tetracaine", "amfetamine": "amphetamine", "chlortalidone": "chlorthalidone",
+    "bendrofluazide": "bendroflumethiazide", "cyclosporin": "cyclosporine", "oestriol": "estriol",
+    "ergometrine": "ergonovine", "methylergometrine": "methylergonovine", "flupentixol": "flupenthixol",
+    "metamfetamine": "methamphetamine", "oxetacaine": "oxethazaine", "tioguanine": "thioguanine",
+    "methylthioninium chloride": "methylene blue", "tetracosactide": "cosyntropin", "benzhexol": "trihexyphenidyl",
+    "sodium cromoglycate": "cromolyn", "dexamfetamine": "dextroamphetamine", "levomepromazine": "methotrimeprazine",
+}
+
+
+def label_source(inn, cache):
+    """原規則（_label_source_strict：原比對＋US_NAME）找不到時，再依序試放寬組：(a) 前驅藥／鹽類字樣、(b) US_NAME_EXTRA。"""
+    src, why = _label_source_strict(inn, cache)
+    if src:
+        return src, why
+    tried = [norm_base(inn)]
+    names = [inn]
+    us = US_NAME.get(norm_base(inn))
+    if us and us != norm_base(inn):
+        names.append(us)
+    ex = US_NAME_EXTRA.get(norm_base(inn)) or US_NAME_EXTRA.get(norm_base_relaxed(inn))
+    if ex and ex not in names:
+        names.append(ex)
+    for nm in names:
+        variants = [(norm_base_relaxed, "prodrug/salt moiety"), (norm_base, "USAN name")]
+        if not norm_base(nm):
+            variants = [(keep_own_tokens(nm), "name made of salt words")]
+        for nb, how in variants:
+            if nb is norm_base and nm == inn:
+                continue  # 原規則已試過
+            if nb is norm_base and nm == us:
+                continue
+            s2, w2 = _label_source(nm, cache, nb=nb)
+            tried.append(nb(nm))
+            if s2:
+                s2["relaxed_match"] = how + (f" ({nm})" if nm != inn else "")
+                if nm != inn:
+                    s2["us_name"] = nm
+                return s2, ""
+    return None, (f"no single-ingredient US prescription label (nor combination label naming it in 12.1) for "
+                  f"{' / '.join(repr(x) for x in dict.fromkeys(t for t in tried if t))} in openFDA, "
+                  f"also after accepting prodrug/salt moieties and INN→USAN names")
+
+
+def close_uncertain(items, added, missing, date):
+    """--retry-uncertain：重抓過的待查項寫回。找到來源→resolved（附 record_ids）；仍找不到→unresolvable（附 searched、原因）。"""
+    by_file = {}
+    for r in added:
+        by_file.setdefault(r["file"], []).append(r["id"])
+    miss = {m["file"]: m for m in missing}
+    for i in items:
+        if i.get("source") != UNCERTAIN_SOURCE or i.get("status") != "open":
+            continue
+        f = i.get("file")
+        if f in by_file:
+            i["status"] = "resolved"
+            i["resolved"] = date
+            i["record_ids"] = by_file[f]
+            i["resolution"] = "2026-12-01 放寬比對（前驅藥／鹽類字樣、INN→USAN 補表、複方仿單節錄）重抓後找到來源"
+        elif f in miss:
+            m = miss[f]
+            i["status"] = "unresolvable"
+            i["checked"] = date
+            i["searched"] = list(dict.fromkeys((i.get("searched") or []) + [
+                "openFDA drug label bulk download (human prescription), names tried: " + ", ".join(m.get("tried") or []),
+                "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)",
+                "ChEMBL drug mechanism"]))
+            i["unresolvable_reason"] = m["reason"]
+# ---- RELAXED_2026_12_01 end
 
 
 def chembl_source(inn, cache):
@@ -646,6 +772,8 @@ def main():
     ap.add_argument("--need", default=None, help="非英文站：還沒有翻譯的節錄寫到這個檔（JSON），翻好後再跑一次")
     ap.add_argument("--date", default=dt.date.today().isoformat())
     ap.add_argument("--out", help="--dry-run 時把全部新紀錄寫到這個檔")
+    ap.add_argument("--retry-uncertain", action="store_true",
+                    help="2026-12-01：已列待查（open）的頁也重抓；找到的標 resolved，仍找不到的標 unresolvable")
     ap.add_argument("drugs", nargs="*")
     a = ap.parse_args()
     rev0 = load_json(REVIEWS, {"records": []})
@@ -678,10 +806,13 @@ def main():
             nmech[r["file"]] = nmech.get(r["file"], 0) + 1
     listed = {i.get("file") for i in (unc.get("items", []) if isinstance(unc, dict) else unc)
               if i.get("source") == UNCERTAIN_SOURCE and i.get("status") in ("open", "unresolvable")}
+    open_listed = {i.get("file") for i in (unc.get("items", []) if isinstance(unc, dict) else unc)
+                   if i.get("source") == UNCERTAIN_SOURCE and i.get("status") == "open"}
+    tried = {}
     added, missing, need = [], [], {}
     for p, fm, claim, tail, page_text in targets:
         # 已有紀錄的頁：只處理還留著的「不可得」句（同頁第二句起）；已列待查的頁不重抓
-        if p.name in listed and p.name not in have:
+        if p.name in listed and p.name not in have and not (a.retry_uncertain and p.name in open_listed):
             continue
         name = front(fm, "title") or p.stem.replace("_", " ")
         inn = front(fm, "monitor_inn") or name
@@ -689,6 +820,10 @@ def main():
             src, why = label_source(inn, cache)
             if not src and inn.lower() != name.lower():
                 src, why2 = label_source(name, cache)
+            stem = p.stem.replace("_", " ").replace("-", " ")
+            if not src and a.retry_uncertain and stem.isascii() and stem.lower() not in (inn.lower(), name.lower()):
+                src, why3 = label_source(stem, cache)  # 2026-12-01：頁面沒有 monitor_inn、標題不是拉丁字母時用檔名
+            tried[p.name] = [x for x in dict.fromkeys([inn, name, stem]) if norm_base(x) or x == inn]
         except Exception as e:  # 單一藥抓取失敗不擋其他藥；下次重跑會補（快取只存成功的回應）
             if "quota" in str(e):
                 print("openFDA 配額用完，停在", p.name, file=sys.stderr)
@@ -702,8 +837,8 @@ def main():
             except Exception as e:
                 src, why2 = None, f"ChEMBL fetch failed ({e})"
         if not src:
-            if p.name not in have:
-                missing.append({"file": p.name, "drug": p.stem, "reason": f"{why}; {why2}"})
+            if p.name not in have or (a.retry_uncertain and p.name in open_listed):
+                missing.append({"file": p.name, "drug": p.stem, "reason": f"{why}; {why2}", "tried": tried.get(p.name, [inn])})
             continue
         translation = None
         if LANG != "en":
@@ -719,7 +854,7 @@ def main():
         if translation:
             s["translation"] = translation
             s["translation_lang"] = LANG
-            s["translation_note"] = ("unofficial translation of the English excerpt (machine-assisted, 2026-11-19); "
+            s["translation_note"] = (f"unofficial translation of the English excerpt (machine-assisted, {a.date}); "
                                      "the English original quoted on the page is authoritative")
         # 同一頁可能有不只一句「不可得」：每句各一筆紀錄（-1、-2…），換掉一句再找下一句
         n, text_local, prot = nmech.get(p.name, 0), page_text, protected(rev0, p.name)
@@ -776,6 +911,8 @@ def main():
                           "searched": ["openFDA drug label (US prescribing information)"] +
                                       ([] if a.chembl_down else ["ChEMBL drug mechanism"]),
                           "reason": m["reason"]})
+        if a.retry_uncertain:
+            close_uncertain(items, added, missing, a.date)
         UNCERTAIN.write_text(json.dumps(unc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return 0
 

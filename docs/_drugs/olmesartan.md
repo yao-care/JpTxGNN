@@ -61,7 +61,7 @@ TxGNN モデルの予測スコア最上位は**異型狭心症 (Prinzmetal angin
 
 ## この予測が妥当である理由
 
-現在、詳細な作用機序データはありません。既知の情報によると、オルメサルタンは AT1 受容体を遮断し、アンジオテンシンII による血管収縮を抑える ARB です。高血圧での有効性が確立されています。
+米国 FDA が承認した Olmesartan の添付文書（Prescribing Information）の「Mechanism of Action」の項によると（非公式訳）、「アンジオテンシンIIは、アンジオテンシン変換酵素（ACE、キニナーゼII）が触媒する反応によりアンジオテンシンIから生成される。アンジオテンシンIIはレニン-アンジオテンシン系の主要な昇圧物質であり、その作用には血管収縮、アルドステロンの合成および分泌の促進、心刺激ならびに腎におけるナトリウムの再吸収が含まれる。[…] オルメサルタンは、血管平滑筋のAT 1受容体へのアンジオテンシンIIの結合を選択的に阻害することにより、アンジオテンシンIIの血管収縮作用を阻害する。」英語原文："Angiotensin II is formed from angiotensin I in a reaction catalyzed by angiotensin converting enzyme (ACE, kininase II). Angiotensin II is the principal pressor agent of the renin-angiotensin system, with effects that include vasoconstriction, stimulation of synthesis and release of aldosterone, cardiac stimulation and renal reabsorption of sodium. […] Olmesartan blocks the vasoconstrictor effects of angiotensin II by selectively blocking the binding of angiotensin II to the AT 1 receptor in vascular smooth muscle."（[DailyMed: Benicar (olmesartan medoxomil) prescribing information, Cosette Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dc3f1fd4-5578-4c5d-be7b-12e3f8f3e7df)、版 2025-09-23、参照日 2026-12-01）。既知の情報によると、オルメサルタンは AT1 受容体を遮断し、アンジオテンシンII による血管収縮を抑える ARB です。高血圧での有効性が確立されています。
 
 **片頭痛**：アンジオテンシンIIの遮断は、脳血管の緊張や神経性炎症を調節する可能性があります。ACE 阻害薬や ARB に片頭痛予防の兆候が報告されています。ただし、報告の多くは高血圧患者が対象です。効果の一部は血圧低下によるものかもしれません。
 
@@ -151,7 +151,7 @@ TxGNN モデルの予測スコア最上位は**異型狭心症 (Prinzmetal angin
 
 ## 確認記録
 
-以下はこのページの確認記録です。内容は医薬品マスター（薬価基準収載品目）の収載情報と照合しました。訂正は基本的な事実の記載に限り、モデルの予測、エビデンスレベル、結論は書き換えていません。
+以下はこのページの確認記録です。内容は医薬品マスター（薬価基準収載品目）の収載情報と照合しました。訂正は基本的な事実の記載に限り、モデルの予測、エビデンスレベル、結論は書き換えていません。作用機序データがないとする記述は、引用した公式の添付文書の抜粋（非公式訳つき）に置き換えました。
 
 | 確認日 | 項目 | 対応 | 出典 |
 |------|------|------|------|
@@ -160,6 +160,7 @@ TxGNN モデルの予測スコア最上位は**異型狭心症 (Prinzmetal angin
 | 2026-12-01 | 「販売中の製剤や、再承認・販売経路の確認」→販売中の製剤や販売経路の確認 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | クイック概要「既存適応症」：血圧降下薬、アンジオテンシンII受容体拮抗薬（高血圧）→高血圧症 | 訂正 | [添付文書（効能または効果）：オルメテックOD錠5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00066720）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00066720)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | ページ説明（description）の既存適応症：血圧降下薬、アンジオテンシンII受容体拮抗薬（高血圧）→高血圧症 | 訂正 | [添付文書（効能または効果）：オルメテックOD錠5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00066720）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00066720)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Benicar (olmesartan medoxomil) prescribing information, Cosette Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dc3f1fd4-5578-4c5d-be7b-12e3f8f3e7df) |
 
 <!-- review:end log -->
 
