@@ -759,6 +759,10 @@ def load_json(p, default):
     return json.loads(p.read_text(encoding="utf-8")) if p.exists() else default
 
 
+# 2026-12-01：ChEMBL 來源的紀錄，查核紀錄表摘要不寫成美國仿單
+SUMMARY_CHEMBL = "「作用機序データはありません」の記述を ChEMBL データベースの抜粋に置き換え"
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--cache", default=None, help="openFDA／ChEMBL 回應快取目錄（當不受信任資料；各站可共用）")
@@ -877,7 +881,7 @@ def main():
                 "action": "mechanism",
                 "claim": claim,
                 "replacement": rep,
-                "summary": L.get("summary") or f"\"{claim.rstrip('.,;: ').strip()}\" replaced with a sourced mechanism-of-action statement",
+                "summary": (SUMMARY_CHEMBL if src["kind"] != "us_label" else L.get("summary")) or f"\"{claim.rstrip('.,;: ').strip()}\" replaced with a sourced mechanism-of-action statement",
                 "finding": ("頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，"
                             f"依 {'美國 FDA 仿單 ' + src['section'] if src['kind'] == 'us_label' else 'ChEMBL drug mechanism 表'} 原文節錄補上"
                             f"{'（附非官方翻譯，英文原文為準）' if translation else ''}，模型預測與其他正文不動。"),

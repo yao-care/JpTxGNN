@@ -217,6 +217,13 @@ def apply_record(text, rec, problems):
         return text[:m.start()] + block + text[m.start():]
     if act == "mechanism":
         j = find_outside(text, rec["claim"])
+        if j < 0 and find_outside(text, rec["replacement"]) < 0:
+            # 同 id 重發（2026-12-01）：頁面停在前版節錄時換成新版（前版在 history）
+            for h in reversed(rec.get("history") or []):
+                old = h.get("replacement")
+                k = find_outside(text, old) if old and old != rec["replacement"] else -1
+                if k >= 0:
+                    return text[:k] + rec["replacement"] + text[k + len(old):]
         if j >= 0:
             text = text[:j] + rec["replacement"] + text[j + len(rec["claim"]):]
         elif find_outside(text, rec["replacement"]) < 0:

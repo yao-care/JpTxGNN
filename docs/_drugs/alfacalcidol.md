@@ -127,7 +127,7 @@ TxGNN モデルは**頭蓋顔面円錐異形成 (craniofacial conodysplasia)** �
 
 | 確認日 | 項目 | 対応 | 出典 |
 |------|------|------|------|
-| 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え（2026-11-20 改訂、旧版は記録に保存） | [ChEMBL CHEMBL1601669 (alfacalcidol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1601669) |
+| 2026-11-19 | 「作用機序データはありません」の記述を ChEMBL データベースの抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え（2026-11-20 改訂、旧版は記録に保存） | [ChEMBL CHEMBL1601669 (alfacalcidol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1601669) |
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載がなく、確認できません。ナレッジ→慢性腎不全、副甲状腺機能低下症、ビタミンD抵抗性クル病・骨軟化症（内用液は未熟児を含む）に… | 訂正 | [添付文書（効能又は効果）：ワンアルファ錠0.25μg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057673、2024年2月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057673)；[添付文書（効能又は効果）：アルファロール内用液0.5μg／mL（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051577、2024年2月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051577)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | ページ説明（description）の既存適応症：日本の承認情報に適応症の記載がなく、確認できません。→慢性腎不全等におけるビタミンD代謝異常に伴う諸症状の改善、骨粗鬆症 | 訂正 | [添付文書（効能又は効果）：ワンアルファ錠0.25μg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057673、2024年2月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057673)；[添付文書（効能又は効果）：アルファロール内用液0.5μg／mL（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051577、2024年2月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051577)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 

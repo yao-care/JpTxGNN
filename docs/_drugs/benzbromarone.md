@@ -134,7 +134,7 @@ TxGNN の高スコアは、薬物・標的・疾患の関連性を反映した�
 
 | 確認日 | 項目 | 対応 | 出典 |
 |------|------|------|------|
-| 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え（2026-11-20 改訂、旧版は記録に保存） | [ChEMBL CHEMBL388590 (benzbromarone): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL388590) |
+| 2026-11-19 | 「作用機序データはありません」の記述を ChEMBL データベースの抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え（2026-11-20 改訂、旧版は記録に保存） | [ChEMBL CHEMBL388590 (benzbromarone): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL388590) |
 | 2026-12-01 | 「販売承認 10 件のうち 10 件が有効です。」→（削除） | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | クイック概要「既存適応症」：痛風（尿酸排泄促進薬）→痛風、高尿酸血症を伴う高血圧症における高尿酸血症の改善 | 訂正 | [添付文書（効能または効果）：ユリノーム錠50mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00050635）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050635)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | ページ説明（description）の既存適応症：痛風（尿酸排泄促進薬）→痛風、高尿酸血症を伴う高血圧症における高尿酸血症の改善 | 訂正 | [添付文書（効能または効果）：ユリノーム錠50mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00050635）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050635)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |

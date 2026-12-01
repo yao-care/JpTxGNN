@@ -130,7 +130,7 @@ ChEMBL（EMBL-EBI）に登録されている Ebastine の作用機序（非公�
 |------|------|------|------|
 | 2026-11-06 | 削除：「また、日本の承認は全て取消済みで、現在市販されている製品がありません」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-06 | 削除：「日本で承認が取り消された経緯と、再導入が可能かどうかの確認」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
-| 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え（2026-11-20 改訂、旧版は記録に保存） | [ChEMBL CHEMBL305660 (ebastine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL305660) |
+| 2026-11-19 | 「作用機序データはありません」の記述を ChEMBL データベースの抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え（2026-11-20 改訂、旧版は記録に保存） | [ChEMBL CHEMBL305660 (ebastine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL305660) |
 | 2026-12-01 | クイック概要「既存適応症」：アレルギー性鼻炎（抗アレルギー薬・鎮痒薬・H1受容体拮抗薬）→蕁麻疹、湿疹・皮膚炎、痒疹、皮膚そう痒症、アレルギー性鼻炎 | 訂正 | [添付文書（効能または効果）：エバステル錠10mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00071611）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00071611)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | ページ説明（description）の既存適応症：アレルギー性鼻炎（抗アレルギー薬・鎮痒薬・H1受容体拮抗薬）→蕁麻疹、湿疹・皮膚炎、痒疹、皮膚そう痒症、アレルギー性鼻炎 | 訂正 | [添付文書（効能または効果）：エバステル錠10mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00071611）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00071611)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
