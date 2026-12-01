@@ -61,7 +61,7 @@ TxGNN モデルは **Rasmussen 亜急性脳炎 (Rasmussen subacute encephalitis)
 
 ## この予測が妥当である理由
 
-現在、詳細な作用機序データはありません。既知の情報では、ビペリデンは中枢性ムスカリン M1 受容体拮抗薬で、パーキンソニズムの症状（振戦、筋強剛など）の緩和に用いられてきました。
+ChEMBL（EMBL-EBI）に登録されている Biperiden の作用機序（非公式訳）：「ムスカリン性アセチルコリン受容体M1拮抗薬」。英語原文："Muscarinic acetylcholine receptor M1 antagonist"（[ChEMBL CHEMBL1201035 (biperiden hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201035)、CC BY-SA 3.0、参照日 2026-12-01）。既知の情報では、ビペリデンは中枢性ムスカリン M1 受容体拮抗薬で、パーキンソニズムの症状（振戦、筋強剛など）の緩和に用いられてきました。
 
 一方、Rasmussen 脳炎は免疫が関与するてんかん性脳症であり、抗コリン作用との明確な機序的つながりは見当たりません。今回の関連付けは TxGNN の予測だけに基づいており、ネットワーク上の関連が反映された可能性があります。機序面での裏付けは弱いと言わざるを得ません。
 
@@ -161,7 +161,7 @@ Lewy 小体型認知症ではコリン系の機能低下があるため、中枢
 
 ## 確認記録
 
-以下はこのページの確認記録です。内容は医薬品マスター（薬価基準収載品目）の収載情報と照合しました。訂正は基本的な事実の記載に限り、モデルの予測、エビデンスレベル、結論は書き換えていません。
+以下はこのページの確認記録です。内容は医薬品マスター（薬価基準収載品目）の収載情報と照合しました。訂正は基本的な事実の記載に限り、モデルの予測、エビデンスレベル、結論は書き換えていません。作用機序データがないとする記述は、引用した公式の添付文書またはデータベースの抜粋（非公式訳つき）に置き換えました。
 
 | 確認日 | 項目 | 対応 | 出典 |
 |------|------|------|------|
@@ -171,6 +171,7 @@ Lewy 小体型認知症ではコリン系の機能低下があるため、中枢
 | 2026-11-06 | 削除：「日本での承認状況（取消の経緯、再承認の可能性）の確認」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-12-01 | クイック概要「既存適応症」：パーキンソン病治療薬（特発性パーキンソニズム、その他のパーキンソニズム）→特発性パーキンソニズム、その他のパーキンソニズム（脳炎後、動脈硬化性、中毒性）、… | 訂正 | [添付文書（効能または効果）：アキネトン注射液5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00053006）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00053006)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | ページ説明（description）の既存適応症：パーキンソン病治療薬（特発性パーキンソニズム、その他のパーキンソニズム）→特発性パーキンソニズム、その他のパーキンソニズム、向精神薬投与によるパーキンソニ… | 訂正 | [添付文書（効能または効果）：アキネトン注射液5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00053006）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00053006)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | 「作用機序データはありません」の記述を ChEMBL データベースの抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [ChEMBL CHEMBL1201035 (biperiden hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201035) |
 
 <!-- review:end log -->
 

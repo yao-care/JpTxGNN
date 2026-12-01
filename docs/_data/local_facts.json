@@ -21,13 +21,13 @@
   "items_current": 2031
  },
  "reviews": {
-  "records": 1011,
+  "records": 1014,
   "pages": 315,
   "public_pages_with_records": 296,
   "by_action": {
    "annotate": 2,
    "correct": 758,
-   "mechanism": 251
+   "mechanism": 254
   }
  },
  "fhir": {
@@ -140,6 +140,15 @@
    "i": "腎性不適切抗利尿症候群"
   },
   {
+   "t": "Biperiden",
+   "u": "/drugs/biperiden/",
+   "l": "L5",
+   "lt": 11,
+   "lv": 11,
+   "r": 7,
+   "i": "Rasmussen 亜急性脳炎"
+  },
+  {
    "t": "Bosentan",
    "u": "/drugs/bosentan/",
    "l": "L4",
@@ -165,15 +174,6 @@
    "lv": 8,
    "r": 7,
    "i": "トゥレット症候群"
-  },
-  {
-   "t": "Tofisopam",
-   "u": "/drugs/tofisopam/",
-   "l": "L5",
-   "lt": 6,
-   "lv": 6,
-   "r": 7,
-   "i": "insomnia (disease)"
   }
  ],
  "example": {

@@ -788,3 +788,12 @@ python3 scripts/check_seo_docs.py              # 必須 exit 0
 - 做法：快照の現行収載品目（有効）を医薬品マスター全件ファイル 2026-11-12 で YJ コードに引き当て（1,285 個）、KEGG MEDICUS を YJ コードで検索して JAPIC 添付文書 724 件を取得、「効能又は効果」を抽出。本薬単剤の品目の添付文書だけを使い（配合剤しかない tegafur・vilanterol は「単剤の収載品目はなく、配合剤のみ」と明記して配合剤の効能を記載）、劑型別の差（内服／注射／外用／点眼／坐剤等）と製剤ごとの差（例 tadalafil の肺動脈性肺高血圧症と前立腺肥大症、sulfasalazine の関節リウマチと潰瘍性大腸炎、paroxetine 後発品のパニック障害等）を全添付文書の効能語と突き合わせて反映。長いもの（副腎皮質ホルモン、抗菌薬、抗 PD-1 抗体等）は忠実に要約。lamivudine・levodopa は収載単剤（エピビル、ゼフィックス、ドパストン）の添付文書を YJ コードで追加取得。
 - 記録：`jp-lic-20261201n-<藥>-1`（格）155 筆、description に「既存適応症：」がある 7 頁は `-2`（field: description；他の頁は description が許可證件数の在地化句尾なので変更なし）、正文で「承認適応症の記載がない」ことを前提にした 7 句は `-3`（atezolizumab、disopyramide、etanercept、granisetron（見出し）、tegafur、sulfasalazine、vincristine）。合計 169 筆。モデル予測・証拠等級・決定は変更なし。155 頁の last_modified_at を 2026-12-01 に。搜尋索引の原適応症は apply 結尾の sync_search_index_originals.py で頁面に同期。
 - 添付文書が見つからない 11 頁（本データの許可證 0 件、KEGG・PMDA とも本薬単剤の添付文書なし）は頁面を変えず、待査清單に unresolvable で登録：benazepril、carbenoxolone、carisoprodol、homatropine_methylbromide、levamisole、methionine、nitrofurantoin、scopolamine、tazarotene、threonine、tiaprofenic_acid。
+
+## 作用機轉節錄防重複（2026-12-01）
+
+用戶 2026-12-01 問「未來不會重複發生吧」：ethinylestradiol 那筆是複方仿單講複方療效的句子被當成本藥機轉，原因在程式，所以補程式防線並照同一規則全量更正。
+- `scripts/build_mechanism_reviews.py`（另成一組，原規則不動，標記 WEAK_EXCERPT_2026_12_01）：`weak_excerpt` 判定節錄沒有本藥作用機轉內容（講複方「the combination of／fixed-dose combination／consists of」、只寫機轉不明而沒有機轉內容、「X and Y is …」複方當主詞而後文不再提本藥）；複方仿單路徑的句子也過這個判定；選到的美國仿單節錄是 weak 時，ChEMBL 有具體機轉（不是 Unknown）就改用 ChEMBL，沒有就照用仿單。`chembl_source` 在本體編號查不到機轉時依 parent_molecule_chembl_id 查同一成分的鹽類（例 doxylamine succinate、minocycline hydrochloride、abacavir sulfate），來源附 note 寫明鹽類。
+- 既有紀錄照同一規則更正：weak 的美國仿單節錄 2 筆同 id 重發改用 ChEMBL（前版存 history；ChEMBL 也沒有具體機轉的 cantharidin、edaravone、pentosan polysulfate、pirfenidone 照留仿單原文）。
+- 之前標 unresolvable、ChEMBL 依鹽類查得到的頁：3 頁、新紀錄 3 筆（待查項目標 resolved，resolution 寫明依鹽類補查；仿單不重查，2026-12-01 已查過）。作用機轉待查剩 unresolvable 18 項（美國仿單與 ChEMBL 本體、鹽類都沒有）。
+- `scripts/apply_drug_reviews.py` 查核紀錄說明寫明「官方仿單或資料庫」的節錄（ChEMBL 來源不是仿單）。
+- 驗證：apply --check 0、gate 通過、逐語言抽頁讀過成品；full_check.sh 通過。

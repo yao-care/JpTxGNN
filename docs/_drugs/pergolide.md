@@ -54,7 +54,7 @@ description: "Pergolide：予測新適応症はフコシル化欠損を伴う先
 
 ## この予測が妥当である理由
 
-現在、詳細な作用機序データはありません。ペルゴリドは D1/D2 ドパミン受容体作動薬で、パーキンソン病での有効性が確認されていました。
+ChEMBL（EMBL-EBI）に登録されている Pergolide の作用機序（非公式訳）：「ドパミン受容体作動薬」。英語原文："Dopamine receptor agonist"（[ChEMBL CHEMBL1275 (pergolide mesylate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1275)、CC BY-SA 3.0、参照日 2026-12-01）。ペルゴリドは D1/D2 ドパミン受容体作動薬で、パーキンソン病での有効性が確認されていました。
 
 ただし、ドパミン作動作用と糖鎖修飾（フコシル化）異常との間に、確立した機序的な関連は見つかっていません。この予測はTxGNN のスコアのみに基づいており、機序面の裏付けは現時点でありません。
 
@@ -141,12 +141,13 @@ description: "Pergolide：予測新適応症はフコシル化欠損を伴う先
 
 ## 確認記録
 
-以下はこのページの確認記録です。内容は医薬品マスター（薬価基準収載品目）の収載情報と照合しました。訂正は基本的な事実の記載に限り、モデルの予測、エビデンスレベル、結論は書き換えていません。
+以下はこのページの確認記録です。内容は医薬品マスター（薬価基準収載品目）の収載情報と照合しました。訂正は基本的な事実の記載に限り、モデルの予測、エビデンスレベル、結論は書き換えていません。作用機序データがないとする記述は、引用した公式の添付文書またはデータベースの抜粋（非公式訳つき）に置き換えました。
 
 | 確認日 | 項目 | 対応 | 出典 |
 |------|------|------|------|
 | 2026-11-06 | 削除：「日本ではすべての承認が整理済みのため、再導入の可否と規制上の経路の確認」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-17 | 訂正：承認の件数・状態を医薬品マスターの最新収載状況に合わせました | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
+| 2026-12-01 | 「作用機序データはありません」の記述を ChEMBL データベースの抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [ChEMBL CHEMBL1275 (pergolide mesylate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1275) |
 
 <!-- review:end log -->
 

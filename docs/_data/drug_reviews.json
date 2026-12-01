@@ -28051,6 +28051,84 @@
    ],
    "checked": "2026-12-01",
    "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "jp-moa-20261201-biperiden-1",
+   "drug": "biperiden",
+   "file": "biperiden.md",
+   "action": "mechanism",
+   "claim": "現在、詳細な作用機序データはありません。",
+   "replacement": "ChEMBL（EMBL-EBI）に登録されている Biperiden の作用機序（非公式訳）：「ムスカリン性アセチルコリン受容体M1拮抗薬」。英語原文：\"Muscarinic acetylcholine receptor M1 antagonist\"（[ChEMBL CHEMBL1201035 (biperiden hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201035)、CC BY-SA 3.0、参照日 2026-12-01）。",
+   "summary": "「作用機序データはありません」の記述を ChEMBL データベースの抜粋に置き換え",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1201035 (biperiden hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201035",
+     "accessed": "2026-12-01",
+     "excerpt": "Muscarinic acetylcholine receptor M1 antagonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1201035",
+     "note": "ChEMBL records this mechanism under the salt form (biperiden hydrochloride) of the same active substance",
+     "translation": "ムスカリン性アセチルコリン受容体M1拮抗薬",
+     "translation_lang": "ja",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "jp-moa-20261201-fexofenadine-1",
+   "drug": "fexofenadine",
+   "file": "fexofenadine.md",
+   "action": "mechanism",
+   "claim": "現在、詳細な作用機序データはありません。",
+   "replacement": "ChEMBL（EMBL-EBI）に登録されている Fexofenadine の作用機序（非公式訳）：「ヒスタミンH1受容体拮抗薬」。英語原文：\"Histamine H1 receptor antagonist\"（[ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618)、CC BY-SA 3.0、参照日 2026-12-01）。",
+   "summary": "「作用機序データはありません」の記述を ChEMBL データベースの抜粋に置き換え",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618",
+     "accessed": "2026-12-01",
+     "excerpt": "Histamine H1 receptor antagonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200618",
+     "note": "ChEMBL records this mechanism under the salt form (fexofenadine hydrochloride) of the same active substance",
+     "translation": "ヒスタミンH1受容体拮抗薬",
+     "translation_lang": "ja",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "jp-moa-20261201-pergolide-1",
+   "drug": "pergolide",
+   "file": "pergolide.md",
+   "action": "mechanism",
+   "claim": "現在、詳細な作用機序データはありません。",
+   "replacement": "ChEMBL（EMBL-EBI）に登録されている Pergolide の作用機序（非公式訳）：「ドパミン受容体作動薬」。英語原文：\"Dopamine receptor agonist\"（[ChEMBL CHEMBL1275 (pergolide mesylate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1275)、CC BY-SA 3.0、参照日 2026-12-01）。",
+   "summary": "「作用機序データはありません」の記述を ChEMBL データベースの抜粋に置き換え",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1275 (pergolide mesylate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1275",
+     "accessed": "2026-12-01",
+     "excerpt": "Dopamine receptor agonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1275",
+     "note": "ChEMBL records this mechanism under the salt form (pergolide mesylate) of the same active substance",
+     "translation": "ドパミン受容体作動薬",
+     "translation_lang": "ja",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
   }
  ]
 }
