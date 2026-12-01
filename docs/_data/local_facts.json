@@ -21,12 +21,12 @@
   "items_current": 2031
  },
  "reviews": {
-  "records": 838,
+  "records": 840,
   "pages": 292,
   "public_pages_with_records": 290,
   "by_action": {
    "annotate": 2,
-   "correct": 587,
+   "correct": 589,
    "mechanism": 249
   }
  },
@@ -115,7 +115,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 2,
+   "r": 4,
    "i": "esophagitis (disease)"
   }
  ],

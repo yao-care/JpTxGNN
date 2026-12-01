@@ -304,13 +304,20 @@
    "file": "troxipide.md",
    "drug": "troxipide",
    "source": "original indication (KEGG drug class)",
-   "status": "open",
+   "status": "resolved",
    "added": "2026-12-01",
    "issue": "クイック概要・description の既存適応症「消化性潰瘍薬（胃潰瘍）」は薬効分類名を含む。添付文書の効能・効果で訂正したいが、仿單が見つからない",
    "searched": [
-    "KEGG MEDICUS 医療用医薬品情報（トロキシピド、トロキシ で検索、該当なし）"
+    "KEGG MEDICUS 医療用医薬品情報（トロキシピド、トロキシ で検索、該当なし）",
+    "PMDA 医療用医薬品 情報検索（トロキシピド、3 件）"
    ],
-   "reason": "現行収載品目トロキシピド錠100mg の JAPIC 添付文書が KEGG MEDICUS に無く、効能・効果の原文を確認できない"
+   "reason": "現行収載品目トロキシピド錠100mg の JAPIC 添付文書が KEGG MEDICUS に無く、効能・効果の原文を確認できない",
+   "resolved": "2026-12-01",
+   "record_ids": [
+    "jp-lic-20261201o-troxipide-1",
+    "jp-lic-20261201o-troxipide-2"
+   ],
+   "resolution": "PMDA 医療用医薬品 情報検索でトロキシピド錠100mg「オーハラ」（2025年11月 第2版）・アプレース錠100mg（2024年5月 第2版）の添付文書を確認し、効能又は効果で訂正"
   },
   {
    "file": "acarbose.md",

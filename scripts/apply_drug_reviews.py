@@ -467,6 +467,11 @@ def run(check=False, only=None, touch_date=False):
         _skr = _ilk.module_from_spec(_spk)
         _spk.loader.exec_module(_skr)
         changed += [f for f in _skr.run(only=only, touch_date=touch_date) if f not in changed]
+        # 2026-12-01（用戶決定）：搜尋索引的 original 照頁面既存適応症同步（scripts/sync_search_index_originals.py）
+        _sps = _ilk.spec_from_file_location("sync_search_index_originals", Path(__file__).resolve().parent / "sync_search_index_originals.py")
+        _sso = _ilk.module_from_spec(_sps)
+        _sps.loader.exec_module(_sso)
+        _sso.run()
     return problems, changed
 
 

@@ -848,6 +848,12 @@ _spk.loader.exec_module(_skr)
 _kr = _skr.problems()
 if _kr:
     errors.append(f"概覽表同義列跟程式狀態列／張數列不一致 {len(_kr)} 列：{'；'.join(_kr[:5])}")  # 23) 2026-12-01
+_sps = _ilk.spec_from_file_location("sync_search_index_originals", Path(__file__).resolve().parent / "sync_search_index_originals.py")
+_sso = _ilk.module_from_spec(_sps)
+_sps.loader.exec_module(_sso)
+_so = _sso.problems()
+if _so:
+    errors.append(f"搜尋索引的原適応症跟頁面既存適応症不一致 {len(_so)} 個，請跑 python3 scripts/sync_search_index_originals.py：{'；'.join(_so[:5])}")  # 24) 2026-12-01
 
 if errors:
     print(f"docs SEO 守門：✗ {len(errors)} 項")

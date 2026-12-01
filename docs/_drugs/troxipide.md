@@ -6,7 +6,7 @@ nav_order: 327
 evidence_level: L5
 indication_count: 7
 last_modified_at: 2026-11-24
-description: "Troxipide：予測新適応症は食道炎 (Esophagitis)（エビデンスレベル L5）。既存適応症：消化性潰瘍薬（胃潰瘍）"
+description: "Troxipide：予測新適応症は食道炎 (Esophagitis)（エビデンスレベル L5）。既存適応症：胃潰瘍、急性胃炎・慢性胃炎の急性増悪期の胃粘膜病変の改善"
 monitor_inn: "troxipide"
 predicted_indications: ["esophagitis (disease)", "hiatus hernia (disease)", "achlorhydria", "gastric dilatation", "Dieulafoy lesion", "pylorospasm", "cascade stomach"]
 ---
@@ -45,13 +45,19 @@ TxGNN モデルは**食道炎 (Esophagitis)** に有効である可能性を予�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 消化性潰瘍薬（胃潰瘍） |
+| 既存適応症 | 胃潰瘍／下記疾患の胃粘膜病変（びらん、出血、発赤、浮腫）の改善：急性胃炎、慢性胃炎の急性増悪期 |
 | 予測新規適応症 | 食道炎 (Esophagitis) |
 | TxGNN 予測スコア | 0.9994 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 薬価基準収載品目なし（本サイトのデータの 1 件はすべて薬価基準から削除済み、国内の承認状況は未確認） |
 | 承認番号数 | 1 件（有効 0 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-troxipide-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／消化性潰瘍薬（胃潰瘍）」でした。訂正：添付文書（トロキシピド錠100mg「オーハラ」、アプレース錠100mg）の効能又は効果は「胃潰瘍／下記疾患の胃粘膜病変（びらん、出血、発赤、浮腫）の改善：急性胃炎、慢性胃炎の急性増悪期」です。「消化性潰瘍薬」は薬効分類名で、急性胃炎・慢性胃炎の急性増悪期の胃粘膜病変が抜けていました（2026-12-01 確認）。本データ唯一の品目トロキシピド錠100mg「オーハラ」は 2026-03-31 に薬価基準から削除されています（承認の取消しを意味しない）。出典：[添付文書（効能又は効果）：トロキシピド錠100mg「オーハラ」（PMDA 医療用医薬品 情報検索、2025年11月 第2版）](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/180095_2329015F2146_4_01)；[添付文書（効能又は効果）：アプレース錠100mg／アプレース細粒20%（PMDA 医療用医薬品 情報検索、2024年5月 第2版）](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/231099_2329015C1100_2_02)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-troxipide-1 -->
 
 ## この予測が妥当である理由
 
@@ -128,6 +134,8 @@ TxGNN は食道炎のほかにも、次の疾患を上位候補として予測�
 |------|------|------|------|
 | 2026-11-06 | 削除：「また、日本の承認は取消済みで、現在市販されている製品はありません」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-17 | 表：621371211 は「取消」ではなく薬価基準から削除 | プログラム生成の承認情報表に置き換え（元の対応：訂正） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
+| 2026-12-01 | クイック概要「既存適応症」：消化性潰瘍薬（胃潰瘍）→胃潰瘍／下記疾患の胃粘膜病変（びらん、出血、発赤、浮腫）の改善… | 訂正 | [添付文書（効能又は効果）：トロキシピド錠100mg「オーハラ」（PMDA 医療用医薬品 情報検索、2025年11月 第2版）](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/180095_2329015F2146_4_01)；[添付文書（効能又は効果）：アプレース錠100mg／アプレース細粒20%（PMDA 医療用医薬品 情報検索、2024年5月 第2版）](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/231099_2329015C1100_2_02)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：消化性潰瘍薬（胃潰瘍）→胃潰瘍、急性胃炎・慢性胃炎の急性増悪期の胃粘膜病変の改善 | 訂正 | [添付文書（効能又は効果）：トロキシピド錠100mg「オーハラ」（PMDA 医療用医薬品 情報検索、2025年11月 第2版）](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/180095_2329015F2146_4_01)；[添付文書（効能又は効果）：アプレース錠100mg／アプレース細粒20%（PMDA 医療用医薬品 情報検索、2024年5月 第2版）](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/231099_2329015C1100_2_02)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

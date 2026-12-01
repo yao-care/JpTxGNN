@@ -772,3 +772,10 @@ python3 scripts/check_seo_docs.py              # 必須 exit 0
   troxipide（トロキシピド錠100mg）在 KEGG MEDICUS 查不到添付文書，列待查 open。indomethacin 的カプセル剤添付文書查不到，要約只含坐剤・パップ剤・静注用。
 - 衍生檔：search-index 的 original 先改成新值（62 個藥，含 tofisopam、primidone）再由母目錄 rebuild_search_index.py 重產、壓回單行；docs/data/drugs.json 的 original_indication 只讀 front matter original_indication（本站頁面沒有這欄），generate_drugs_json.py 重跑內容不變。
   注意：母目錄 rebuild_search_index.py 不給站名會重寫 30 站的 search-index（Tw 也會被改），只要本站時跑完把其他站還原。
+
+## troxipide・indomethacin の添付文書と搜尋索引の原適応症（2026-12-01）
+
+用戶 2026-12-01 指示（「不要留沒做完的事」）：前一輪 KEGG MEDICUS で添付文書が見つからず残した 2 頁を、PMDA 医療用医薬品 情報検索（Playwright でフォーム送信；curl の直接 POST は「アクセス集中」で拒否される）で確認した。
+- troxipide：トロキシピド錠100mg「オーハラ」（2025-11 第2版）・アプレース錠100mg（2024-05 第2版）の効能又は効果「胃潰瘍／下記疾患の胃粘膜病変（びらん、出血、発赤、浮腫）の改善：急性胃炎、慢性胃炎の急性増悪期」で、クイック概要と description を `jp-lic-20261201o-troxipide-1`、`-2` で訂正（唯一の品目は 2026-03-31 薬価削除、承認取消しではない旨を付記）。待査清單の項目を resolved。
+- indomethacin：インドメタシンカプセル25mg（統一名収載品、YJ 1145001M1013、2026-04-01 収載）の添付文書は PMDA にも無い（「インドメタシン」17 件は坐剤・外用剤・パップ剤・静注用・ファルネシルのみ）。`jp-lic-20261201o-indomethacin-1`、`-2` の説明に PMDA の確認結果を明記して同 id 重発（前版は history）。
+- 搜尋索引 docs/data/search-index.json の drugs[].original が 305 個、証拠パックの KEGG 原文（「消化性潰瘍薬\n疾患 胃潰瘍 [DS:…]」等）のままで頁面と食い違っていた。`scripts/sync_search_index_originals.py`（TwTxGNN 第七輪と同じ規則：クイック概要「既存適応症」格→無ければ description の「既存適応症：」→無ければ空、50 字）で同期。apply_drug_reviews.py（非 --check）の結尾で毎回走り、check_seo_docs.py 第 24 項が不一致を止める。
