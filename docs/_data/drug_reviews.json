@@ -13172,26 +13172,55 @@
    "file": "lithium_citrate.md",
    "action": "mechanism",
    "claim": "現在、詳細な作用機序データはありません。",
-   "replacement": "米国 FDA が承認した Lithium Citrate の添付文書（Prescribing Information）の「Mechanism of Action」の項によると（非公式訳）、「気分安定薬としてのリチウムの作用機序は不明である。」英語原文：\"The mechanism of action of lithium as a mood stabilizing agent is unknown.\"（[DailyMed: lithium prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=be1346df-4a39-45e8-874b-e2a496847fd5)、版 2026-10-23、参照日 2026-11-19）。",
-   "summary": "「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え",
-   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "replacement": "ChEMBL（EMBL-EBI）に登録されている Lithium Citrate の作用機序（非公式訳）：「イノシトール-1（または4）-モノホスファターゼ1阻害薬；グリコーゲン合成酵素キナーゼ3阻害薬」。英語原文：\"Inositol-1(or 4)-monophosphatase 1 inhibitor; Glycogen synthase kinase-3 inhibitor\"（[ChEMBL CHEMBL2103738 (lithium citrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2103738)、CC BY-SA 3.0、参照日 2026-12-01）。",
+   "summary": "「作用機序データはありません」の記述を ChEMBL データベースの抜粋に置き換え",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實。節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄，改依 ChEMBL drug mechanism 表原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
-     "title": "DailyMed: lithium prescribing information, REMEDYREPACK INC.",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=be1346df-4a39-45e8-874b-e2a496847fd5",
-     "accessed": "2026-11-19",
-     "excerpt": "The mechanism of action of lithium as a mood stabilizing agent is unknown.",
-     "label_version": "2026-10-23",
-     "section": "12.1 Mechanism of Action",
-     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "be1346df-4a39-45e8-874b-e2a496847fd5",
-     "translation": "気分安定薬としてのリチウムの作用機序は不明である。",
+     "title": "ChEMBL CHEMBL2103738 (lithium citrate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2103738",
+     "accessed": "2026-12-01",
+     "excerpt": "Inositol-1(or 4)-monophosphatase 1 inhibitor; Glycogen synthase kinase-3 inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL2103738",
+     "translation": "イノシトール-1（または4）-モノホスファターゼ1阻害薬；グリコーゲン合成酵素キナーゼ3阻害薬",
      "translation_lang": "ja",
-     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
     }
    ],
-   "checked": "2026-11-19",
-   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+   "history": [
+    {
+     "id": "jp-moa-20261119-lithium_citrate-1",
+     "drug": "lithium_citrate",
+     "file": "lithium_citrate.md",
+     "action": "mechanism",
+     "claim": "現在、詳細な作用機序データはありません。",
+     "replacement": "米国 FDA が承認した Lithium Citrate の添付文書（Prescribing Information）の「Mechanism of Action」の項によると（非公式訳）、「気分安定薬としてのリチウムの作用機序は不明である。」英語原文：\"The mechanism of action of lithium as a mood stabilizing agent is unknown.\"（[DailyMed: lithium prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=be1346df-4a39-45e8-874b-e2a496847fd5)、版 2026-10-23、参照日 2026-11-19）。",
+     "summary": "「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え",
+     "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+     "sources": [
+      {
+       "title": "DailyMed: lithium prescribing information, REMEDYREPACK INC.",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=be1346df-4a39-45e8-874b-e2a496847fd5",
+       "accessed": "2026-11-19",
+       "excerpt": "The mechanism of action of lithium as a mood stabilizing agent is unknown.",
+       "label_version": "2026-10-23",
+       "section": "12.1 Mechanism of Action",
+       "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+       "set_id": "be1346df-4a39-45e8-874b-e2a496847fd5",
+       "translation": "気分安定薬としてのリチウムの作用機序は不明である。",
+       "translation_lang": "ja",
+       "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+      }
+     ],
+     "checked": "2026-11-19",
+     "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+     "retired": "2026-12-01",
+     "reason": "節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄；改用 ChEMBL drug mechanism（2026-12-01 用戶要求不再重複發生：build_mechanism_reviews.py 加 weak_excerpt 判定）"
+    }
+   ]
   },
   {
    "id": "jp-moa-20261119-loperamide-1",
@@ -13555,26 +13584,56 @@
    "file": "minocycline.md",
    "action": "mechanism",
    "claim": "現在、詳細な作用機序データはありません。",
-   "replacement": "米国 FDA が承認した Minocycline の添付文書（Prescribing Information）の「Mechanism of Action」の項によると（非公式訳）、「成人歯周炎患者における歯周ポケット深さの減少を目的としたスケーリング・ルートプレーニング処置の補助療法としてのARESTINの作用機序は不明である。」英語原文：\"The mechanism of action of ARESTIN as an adjunct to scaling and root planing procedures for reduction of pocket depth in patients with adult periodontitis is unknown.\"（[DailyMed: Arestin (minocycline hydrochloride) prescribing information, OraPharma, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8515df41-1936-4f3b-86ba-d2bb2a8441fb)、版 2024-05-31、参照日 2026-11-19）。",
-   "summary": "「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え",
-   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "replacement": "ChEMBL（EMBL-EBI）に登録されている Minocycline の作用機序（非公式訳）：「細菌70Sリボソーム阻害薬」。英語原文：\"Bacterial 70S ribosome inhibitor\"（[ChEMBL CHEMBL1200881 (minocycline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200881)、CC BY-SA 3.0、参照日 2026-12-01）。",
+   "summary": "「作用機序データはありません」の記述を ChEMBL データベースの抜粋に置き換え",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實。節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄，改依 ChEMBL drug mechanism 表原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
-     "title": "DailyMed: Arestin (minocycline hydrochloride) prescribing information, OraPharma, Inc.",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8515df41-1936-4f3b-86ba-d2bb2a8441fb",
-     "accessed": "2026-11-19",
-     "excerpt": "The mechanism of action of ARESTIN as an adjunct to scaling and root planing procedures for reduction of pocket depth in patients with adult periodontitis is unknown.",
-     "label_version": "2024-05-31",
-     "section": "12.1 Mechanism of Action",
-     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "8515df41-1936-4f3b-86ba-d2bb2a8441fb",
-     "translation": "成人歯周炎患者における歯周ポケット深さの減少を目的としたスケーリング・ルートプレーニング処置の補助療法としてのARESTINの作用機序は不明である。",
+     "title": "ChEMBL CHEMBL1200881 (minocycline hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200881",
+     "accessed": "2026-12-01",
+     "excerpt": "Bacterial 70S ribosome inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200881",
+     "note": "ChEMBL records this mechanism under the salt form (minocycline hydrochloride) of the same active substance",
+     "translation": "細菌70Sリボソーム阻害薬",
      "translation_lang": "ja",
-     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
     }
    ],
-   "checked": "2026-11-19",
-   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+   "history": [
+    {
+     "id": "jp-moa-20261119-minocycline-1",
+     "drug": "minocycline",
+     "file": "minocycline.md",
+     "action": "mechanism",
+     "claim": "現在、詳細な作用機序データはありません。",
+     "replacement": "米国 FDA が承認した Minocycline の添付文書（Prescribing Information）の「Mechanism of Action」の項によると（非公式訳）、「成人歯周炎患者における歯周ポケット深さの減少を目的としたスケーリング・ルートプレーニング処置の補助療法としてのARESTINの作用機序は不明である。」英語原文：\"The mechanism of action of ARESTIN as an adjunct to scaling and root planing procedures for reduction of pocket depth in patients with adult periodontitis is unknown.\"（[DailyMed: Arestin (minocycline hydrochloride) prescribing information, OraPharma, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8515df41-1936-4f3b-86ba-d2bb2a8441fb)、版 2024-05-31、参照日 2026-11-19）。",
+     "summary": "「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え",
+     "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+     "sources": [
+      {
+       "title": "DailyMed: Arestin (minocycline hydrochloride) prescribing information, OraPharma, Inc.",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8515df41-1936-4f3b-86ba-d2bb2a8441fb",
+       "accessed": "2026-11-19",
+       "excerpt": "The mechanism of action of ARESTIN as an adjunct to scaling and root planing procedures for reduction of pocket depth in patients with adult periodontitis is unknown.",
+       "label_version": "2024-05-31",
+       "section": "12.1 Mechanism of Action",
+       "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+       "set_id": "8515df41-1936-4f3b-86ba-d2bb2a8441fb",
+       "translation": "成人歯周炎患者における歯周ポケット深さの減少を目的としたスケーリング・ルートプレーニング処置の補助療法としてのARESTINの作用機序は不明である。",
+       "translation_lang": "ja",
+       "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+      }
+     ],
+     "checked": "2026-11-19",
+     "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+     "retired": "2026-12-01",
+     "reason": "節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄；改用 ChEMBL drug mechanism（2026-12-01 用戶要求不再重複發生：build_mechanism_reviews.py 加 weak_excerpt 判定）"
+    }
+   ]
   },
   {
    "id": "jp-moa-20261119-mirtazapine-1",

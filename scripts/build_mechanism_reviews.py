@@ -348,6 +348,35 @@ MOA_WORDS = re.compile(r"inhibit|block|bind|agonist|antagonist|receptor|enzyme|m
                        r"neurotransmission|neuronal transmission|anticholinergic|antihistamin|vasodilat|fungicid|bactericid", re.I)
 MOA_STRICT = re.compile(r"inhibit|block|binds?\b|binding|agonist|antagonist|receptor|enzyme|mechanism|acts? |suppress|stimulat|"
                         r"interfer|chelat", re.I)
+
+
+# ---- WEAK_EXCERPT_2026_12_01：節錄沒有本藥作用機轉內容的判定（原規則不動，另成一組；用戶 2026-12-01 要求不再重複發生）
+# 例：複方仿單講複方與痤瘡的關係（norgestimate／ethinyl estradiol）、「X and Y is an antiretroviral agent」、
+# 「STRIBILD is a fixed-dose combination of …」、只寫「The mechanism of action of ZYCLARA in AK is unknown」。
+UNKNOWN_SENT = re.compile(r"\bunknown\b|\bnot (?:been )?(?:fully |completely |clearly |precisely )?(?:known|understood|established|elucidated|determined)\b|"
+                          r"\bnot well (?:understood|characterized|defined)\b|\b(?:is|remains) unclear\b", re.I)
+WEAK_CONTENT = re.compile(r"inhibit|block|binds?\b|binding|agonist|antagonist|receptor|enzyme|acts? (?:as|on|by)|suppress|stimulat|interfer|chelat|"
+                          r"oxidiz|bactericid|bacteriostat|depressant action|presumed|thought to|believed to|linked to|attributed|associated with|appears to|"
+                          r"play a role|has (?:a|an) [a-z-]+ (?:action|effect)|properties|uptake|reuptake|analog", re.I)
+COMBO_SENT = re.compile(r"\bthe combination of\b|\bfixed-dose combination\b|\bconsists of\b", re.I)
+
+
+def weak_sentence(x, key):
+    """這句不講本藥的作用機轉：講複方、只說機轉不明、或複方當主詞（「X and Y is …」）而後文不再提本藥。"""
+    if COMBO_SENT.search(x):
+        return True
+    if UNKNOWN_SENT.search(x) and not WEAK_CONTENT.search(
+            UNKNOWN_SENT.sub(" ", re.sub(r"mechanisms? of action|mode of action", " ", x, flags=re.I))):
+        return True
+    k = re.escape(key)
+    m = re.match(rf"\W*(?:the )?{k}\w*(?: \w+)? and (?!its\b|the metabolite\b|their\b)", x, re.I)
+    return bool(m) and not re.search(rf"\b{k}", x[m.end():], re.I)
+
+
+def weak_excerpt(ex, key):
+    ss = [x for x in sentences(ex) if x.strip()]
+    return bool(ss) and all(weak_sentence(x, key) for x in ss)
+# ---- WEAK_EXCERPT_2026_12_01 end
 START_BAD = re.compile(r"\bdo(?:es)? not\b|\bresistan|^In clinical (?:studies|trials)", re.I)
 PK_WORDS = re.compile(r"absorb|absorption|half-life|bioavailab|plasma concentration|peak|volume of distribution|excret|"
                       r"following (?:oral|intravenous) administration|after (?:oral|intravenous) administration|metaboli[sz]ed in|metabolism|serum levels|blood levels|radioactivity", re.I)
@@ -502,7 +531,8 @@ def _label_source(inn, cache, nb=None):
             moa = (r.get("mechanism_of_action") or [""])[0]
             sents = [x for x in sentences(clean_label(moa)) if re.search(rf"\b{re.escape(key)}\b", x, re.I) and len(x) > 30
                      and MOA_WORDS.search(x)
-                     and not re.search(r"described below|individual components|combination product containing|metabolism of|plasma levels", x, re.I)]
+                     and not re.search(r"described below|individual components|combination product containing|metabolism of|plasma levels", x, re.I)
+                     and not weak_sentence(x, key)]  # 2026-12-01
             if not sents:
                 continue
             ex = " ".join(sents[:2]) if len(" ".join(sents[:2])) <= 650 else sents[0]
@@ -678,6 +708,19 @@ def chembl_source(inn, cache):
         moa = (m.get("mechanism_of_action") or "").strip()
         if moa and moa not in rows:
             rows.append(moa)
+    salt = None
+    if not rows:
+        # 2026-12-01：機轉登在同一成分的鹽類（例 doxylamine succinate、minocycline hydrochloride、abacavir sulfate）時依 parent 查
+        mech2 = http_json("https://www.ebi.ac.uk/chembl/api/data/mechanism.json?" + urllib.parse.urlencode(
+            {"parent_molecule_chembl_id": cid, "limit": 20}), cache, "chembl_mech_parent_" + cid).get("mechanisms", [])
+        for m in mech2:
+            moa = (m.get("mechanism_of_action") or "").strip()
+            if moa and moa not in rows and (salt is None or m.get("molecule_chembl_id") == salt):
+                salt = m.get("molecule_chembl_id")
+                rows.append(moa)
+        if salt:
+            sm = http_json(f"https://www.ebi.ac.uk/chembl/api/data/molecule/{salt}.json", cache, "chembl_mol_" + salt)
+            mol, cid = dict(mol, pref_name=sm.get("pref_name") or mol.get("pref_name", "")), salt
     if not rows:
         return None, f"ChEMBL {cid} has no mechanism entry"
     return {
@@ -687,6 +730,7 @@ def chembl_source(inn, cache):
         "chembl_id": cid,
         "excerpt": "; ".join(rows[:4]),
         "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+        **({"note": f"ChEMBL records this mechanism under the salt form ({mol.get('pref_name', '').lower()}) of the same active substance"} if salt else {}),
     }, ""
 
 
@@ -835,6 +879,14 @@ def main():
             src, why = None, f"openFDA fetch failed ({e})"
         why2 = ("ChEMBL not queried in this run" if a.no_chembl else
                 f"ChEMBL not queried: {a.chembl_down}" if a.chembl_down else "")
+        if src and src.get("kind") == "us_label" and not a.no_chembl and not a.chembl_down \
+                and weak_excerpt(src["excerpt"], norm_base(inn).split()[0] if norm_base(inn) else inn.split()[0]):
+            try:  # 2026-12-01：仿單只寫機轉不明或講複方 → 改用 ChEMBL 的具體機轉；ChEMBL 也沒有就照用仿單
+                c2, _ = chembl_source(inn, cache)
+                if c2 and c2["excerpt"].strip().lower() != "unknown":
+                    src = c2
+            except Exception:
+                pass
         if not src and not a.no_chembl and not a.chembl_down:
             try:
                 src, why2 = chembl_source(inn, cache)
@@ -854,7 +906,7 @@ def main():
         s = {k: v for k, v in {
             "title": src["title"], "url": src["url"], "accessed": a.date, "excerpt": src["excerpt"],
             "label_version": src.get("label_version"), "section": src.get("section"), "via": src["via"],
-            "set_id": src.get("set_id"), "chembl_id": src.get("chembl_id")}.items() if v}
+            "set_id": src.get("set_id"), "chembl_id": src.get("chembl_id"), "note": src.get("note")}.items() if v}
         if translation:
             s["translation"] = translation
             s["translation_lang"] = LANG
