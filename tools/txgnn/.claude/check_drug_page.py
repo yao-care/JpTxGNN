@@ -1690,6 +1690,7 @@ _NPT = r"(\d+|" + "|".join(sorted(_NUMW_PT, key=len, reverse=True)) + r")"
 _LIC_PT = r"(?:registros?|autoriza[çc](?:ão|ões)|licen[çc]as?)"
 _CANC_PT = r"(?:cancelad[oa]s?|caducad[oa]s?|vencid[oa]s?|inativ[oa]s?|revogad[oa]s?|suspens[oa]s?|\bcancel+ed\b)"
 X_LOCAL["pt"] = dict(
+    valid_excl=re.compile(r"\b(forma|metab[oó]lito)\s+ativ[oa]|\b(é|são)\s+(\w+\s+)?ativ[oa]s?\s+(contra|em|in vitro|sobre)\b|\bobter\b[^.;]{0,40}registros? ativos", re.I),
     neg=re.compile(r"\b(não|nenhum\w*|sem|nem)\b[^.;]{0,50}(válid|vigente|ativ|comercializad)", re.I),
     valid=re.compile(r"\b(está|estão|é|são|consta|constam) (\w+ ){0,2}(válid[oa]s?|vigentes?|ativ[oa]s?)\b|\bregistros? (\w+ )?(válid[oa]s?|vigentes?|ativ[oa]s?)\b", re.I),
     mkt=re.compile(r"\b(é|está|são|estão) (\w+ ){0,2}comercializad[oa]s?\b|\bcomercializad[oa]s? no Brasil\b", re.I),
@@ -1942,7 +1943,8 @@ def m3x_local(lang, s, fc, site):
         return None
     ms, v, c, nm = fc.get("market_status"), fc.get("valid") or 0, fc.get("cancelled") or 0, fc.get("not_marketed") or 0
     negd = bool(R["neg"].search(s))
-    if ms in ("Cancelled only", "Not marketed") and (R["valid"].search(s) or R["mkt"].search(s)) and not negd and site not in X_SCOPE:
+    vhit = bool(R["valid"].search(s)) and not (R.get("valid_excl") and R["valid_excl"].search(s))  # valid_excl：藥理用語的「ativo」等（2026-12-01，另成一組，原條件不動）
+    if ms in ("Cancelled only", "Not marketed") and (vhit or R["mkt"].search(s)) and not negd and site not in X_SCOPE:
         return "M3a"
     if ms == "Approved, not marketed" and R["mkt"].search(s) and not negd and site not in X_SCOPE:
         return "M3d"
