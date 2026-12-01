@@ -841,6 +841,13 @@ if _left:
     errors.append(f"重審撤回的預測仍對外發布 {len(_left)} 處：{'；'.join(_left[:5])}")
 from rewrite_license_counts import check_errors as _count_errors  # noqa: E402
 errors += _count_errors()  # 22) 正文許可證張數＝程式改寫結果（2026-11-24）
+import importlib.util as _ilk  # noqa: E402
+_spk = _ilk.spec_from_file_location("sync_known_rows", Path(__file__).resolve().parent / "sync_known_rows.py")
+_skr = _ilk.module_from_spec(_spk)
+_spk.loader.exec_module(_skr)
+_kr = _skr.problems()
+if _kr:
+    errors.append(f"概覽表同義列跟程式狀態列／張數列不一致 {len(_kr)} 列：{'；'.join(_kr[:5])}")  # 23) 2026-12-01
 
 if errors:
     print(f"docs SEO 守門：✗ {len(errors)} 項")

@@ -752,3 +752,10 @@ python3 scripts/check_seo_docs.py              # 必須 exit 0
 - 以「再承認」為前提的待辦：azosemide、epinastine、tizanidine、spironolactone（新紀錄）、vilanterol（`jp-lic-20261106-vilanterol-1` 同 id 重發）都有現行收載品目，只拿掉「再承認」前提，確認事項保留。
 - 另寫獨立寬掃（単剤／配合字樣＋全稱字樣、承認／販売／収載＋過去形、再＋承認／収載／発売）複查，剩下的都是成立句或只講表上品目、試驗的句子。
 - 既存適応症對添付文書查證（同日，用戶決定「逐句查證，不成立才更正」）：KEGG MEDICUS 的 JAPIC 添付文書「効能または効果」（グランダキシン錠50、トフィソパム錠50mg「サワイ」「トーワ」、プリミドン錠250mg／細粒「日医工」）；證據包 indication 欄是 KEGG 薬効分類／疾患連結，不是效能原文。tofisopam：效能是更年期障害・卵巣欠落症状、自律神経失調症、頭部・頸部損傷的自律神經症狀，「抗不安薬・催眠鎮静薬」只是薬効分類 112 名稱，以 `jp-lic-20261201i-tofisopam-1`、`-2`（一言要約、クイック概要既存適応症）更正、`jp-lic-20261201j-tofisopam-1` 同 id 重發成整句更正（前版存 history），推論句「催眠鎮静作用が既に適応として認められていた」以 `-3` 加註（模型預測不動）；primidone：效能是てんかんのけいれん発作・精神運動発作・小型（運動）発作，点頭てんかん只是其一，以 `jp-lic-20261201i-primidone-1`、`-2` 更正。front matter description 的「既存適応症：抗不安薬、催眠鎮静薬」「点頭てんかん（抗てんかん薬）」本站 apply 不支援 field: description，未改。pergolide「市場から撤退」（美國撤市，日本仍收載）未改。
+
+## 概覽表同義列由程式同步（2026-12-01）
+
+用戶 2026-12-01 決定（30 站量測，有不一致的照 FRTxGNN／ThTxGNN 做法改程式同步）：報告（AI）在概覽表另寫了跟程式狀態列「日本市販状況」、張數列「承認番号数」同義的列，每週排程的 sync_market_rows 不認，一直停在舊值。
+- `scripts/sync_known_rows.py`：「日本での販売状況」（狀態）、「日本での市場状況」（狀態），照同頁程式列的值同步（狀態類照狀態列、張數類照張數列）；寫「見上列」的指向寫法、頁上沒有程式列的頁、轉址頁、查核紀錄 claim／replacement／anchor 用到的列不動。`apply_drug_reviews.py`（非 --check）結尾每次跑（sync_notes_to_docs.py、每週排程 4b 都經過）；`check_seo_docs.py` 第 23 項擋兩列不一致。
+- 2026-12-01 套用：0 頁（noindex 0 頁）同步，last_modified_at 改 2026-12-01；受查核紀錄保護而沒同步的 0 列；正文沒有因此矛盾的句子，沒有新查核紀錄。「日本での販売状況」母目錄 sync_market_rows 本來就會同步（EXTRA_STATUS_LABELS），「日本での市場状況」1 列不在其中；兩者目前都跟狀態列一致，沒有改頁。
+- 驗證：apply --check 0、gate exit 0、full_check.sh 通過。

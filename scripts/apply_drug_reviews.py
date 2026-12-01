@@ -422,6 +422,14 @@ def run(check=False, only=None, touch_date=False):
         _spec.loader.exec_module(_rlc)
         _cc, _ = _rlc.run(only=only, touch_date=touch_date)
         changed += [f for f in _cc if f not in changed]
+    if not check:
+        # 2026-12-01（用戶決定，照 FRTxGNN sync_known_row）：概覽表裡跟程式狀態列／張數列同義、每週排程不認的列，
+        # 照同頁程式列同步（scripts/sync_known_rows.py；寫「見上列」的不動）。
+        import importlib.util as _ilk
+        _spk = _ilk.spec_from_file_location("sync_known_rows", Path(__file__).resolve().parent / "sync_known_rows.py")
+        _skr = _ilk.module_from_spec(_spk)
+        _spk.loader.exec_module(_skr)
+        changed += [f for f in _skr.run(only=only, touch_date=touch_date) if f not in changed]
     return problems, changed
 
 
