@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "Fluticasone"
 predicted_indications: ["migraine disorder", "Prinzmetal angina", "migraine with brainstem aura"]
-last_modified_at: 2026-11-24
-description: "Fluticasone：予測新適応症は片頭痛 (Migraine Disorder)（エビデンスレベル L5）。既存適応症：承認適応症の文言は未取得（製品は点鼻液・吸入剤）"
+last_modified_at: 2026-12-01
+description: "Fluticasone：予測新適応症は片頭痛 (Migraine Disorder)（エビデンスレベル L5）。既存適応症：アレルギー性鼻炎（プロピオン酸エステル点鼻液は血管運動性鼻炎も）"
 ---
 
 # Fluticasone
@@ -45,13 +45,19 @@ TxGNN モデルは**片頭痛 (Migraine Disorder)** に有効である可能性�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 承認適応症の文言は未取得（製品は点鼻液・吸入剤） |
+| 既存適応症 | アレルギー性鼻炎（プロピオン酸エステル点鼻液は血管運動性鼻炎も） |
 | 予測新規適応症 | 片頭痛 (Migraine Disorder) |
 | TxGNN 予測スコア | 0.9920 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 32 件以上） |
 | 承認番号数 | 33 件以上 |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-fluticasone-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／承認適応症の文言は未取得（製品は点鼻液・吸入剤）」でした。訂正：添付文書（アラミスト点鼻液27.5μg56噴霧用、フルチカゾン点鼻液50μg「イセイ」）の効能・効果は「アレルギー性鼻炎（プロピオン酸エステル点鼻液は血管運動性鼻炎も）」です。「承認適応症の文言は未取得（製品は点鼻液・吸入剤）」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。出典：[添付文書（効能または効果）：アラミスト点鼻液27.5μg56噴霧用（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00067923）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00067923)；[添付文書（効能または効果）：フルチカゾン点鼻液50μg「イセイ」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068704）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068704)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-fluticasone-1 -->
 
 ## この予測が妥当である理由
 
@@ -130,6 +136,8 @@ TxGNN モデルは**片頭痛 (Migraine Disorder)** に有効である可能性�
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Xhance (fluticasone propionate) prescribing information, Paratek Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=44fcea33-8cfa-3a5c-e063-6394a90aafb2) |
 | 2026-12-01 | 「日本では販売されており、有効な承認が 20 件あります。」→件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | 「- 日本で販売されており有効な承認が 20 件ある点を踏まえた、製剤・投与経…」→- 日本で薬価基準に収載されている製剤（クイック概要と日本市販情報の表を参照）を踏まえた、製剤・… | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：承認適応症の文言は未取得（製品は点鼻液・吸入剤）→アレルギー性鼻炎（プロピオン酸エステル点鼻液は血管運動性鼻炎も） | 訂正 | [添付文書（効能または効果）：アラミスト点鼻液27.5μg56噴霧用（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00067923）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00067923)；[添付文書（効能または効果）：フルチカゾン点鼻液50μg「イセイ」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068704）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068704)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：承認適応症の文言は未取得（製品は点鼻液・吸入剤）→アレルギー性鼻炎（プロピオン酸エステル点鼻液は血管運動性鼻炎も） | 訂正 | [添付文書（効能または効果）：アラミスト点鼻液27.5μg56噴霧用（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00067923）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00067923)；[添付文書（効能または効果）：フルチカゾン点鼻液50μg「イセイ」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068704）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068704)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

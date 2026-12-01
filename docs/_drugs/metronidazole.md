@@ -5,8 +5,8 @@ parent: モデル予測のみ
 nav_order: 209
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
-description: "Metronidazole：予測新適応症はニューモシスチス症 (Pneumocystosis)（エビデンスレベル L5）。既存適応症：抗菌薬、抗原虫薬、DNA合成阻害薬"
+last_modified_at: 2026-12-01
+description: "Metronidazole：予測新適応症はニューモシスチス症 (Pneumocystosis)（エビデンスレベル L5）。既存適応症：トリコモナス症、嫌気性菌感染症、感染性腸炎、細菌性腟症、ヘリコバクター・ピロリ感染症、アメーバ赤痢など"
 monitor_inn: "Metronidazole"
 predicted_indications: ["pneumocystosis", "punctate epithelial keratoconjunctivitis", "ulcerative proctosigmoiditis", "nocardiosis", "postmenopausal atrophic vaginitis", "Cryptococcal meningitis", "papillary conjunctivitis", "myiasis", "cap polyposis", "ulceration of vulva"]
 ---
@@ -46,13 +46,19 @@ TxGNN モデルは **ニューモシスチス症 (Pneumocystosis)** に有効で
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 抗菌薬、抗原虫薬、DNA合成阻害薬 |
+| 既存適応症 | 内服錠：トリコモナス症、嫌気性菌感染症、感染性腸炎（偽膜性大腸炎を含む）、細菌性腟症、ヘリコバクター・ピロリ感染症、アメーバ赤痢、ランブル鞭毛虫感染症／腟錠：トリコモナス腟炎、細菌性腟症／ゲル：がん性皮膚潰瘍部位の殺菌・臭気の軽減、酒さ |
 | 予測新規適応症 | ニューモシスチス症 (Pneumocystosis) |
 | TxGNN 予測スコア | 0.9999 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 4 件／全 4 件） |
 | 承認番号数 | 4 件（有効 4 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-metronidazole-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／抗菌薬、抗原虫薬、DNA合成阻害薬」でした。訂正：添付文書（フラジール内服錠250mg、フラジール腟錠250mg、ロゼックスゲル0.75％）の効能・効果は「内服錠：トリコモナス症、嫌気性菌感染症、感染性腸炎（偽膜性大腸炎を含む）、細菌性腟症、ヘリコバクター・ピロリ感染症、アメーバ赤痢、ランブル鞭毛虫感染症／腟錠：トリコモナス腟炎、細菌性腟症／ゲル：がん性皮膚潰瘍部位の殺菌・臭気の軽減、酒さ」です。「抗菌薬、抗原虫薬、DNA合成阻害薬」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。出典：[添付文書（効能または効果）：フラジール内服錠250mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00054871）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054871)；[添付文書（効能または効果）：フラジール腟錠250mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00054870）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054870)；[添付文書（効能または効果）：ロゼックスゲル0.75％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00065137）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00065137)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-metronidazole-1 -->
 
 ## この予測が妥当である理由
 
@@ -132,6 +138,8 @@ TxGNN モデルは **ニューモシスチス症 (Pneumocystosis)** に有効で
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: metronidazole prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=49360d6f-c8b3-420e-af75-154cf7b05255) |
 | 2026-12-01 | 「日本では販売されており、4件の承認すべてが有効です。」→日本での件数と状態はクイック概要と日本市販情報の表にあります。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：抗菌薬、抗原虫薬、DNA合成阻害薬→内服錠：トリコモナス症、嫌気性菌感染症、感染性腸炎（偽膜性大腸炎を含む）、細菌性… | 訂正 | [添付文書（効能または効果）：フラジール内服錠250mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00054871）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054871)；[添付文書（効能または効果）：フラジール腟錠250mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00054870）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054870)；[添付文書（効能または効果）：ロゼックスゲル0.75％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00065137）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00065137)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：抗菌薬、抗原虫薬、DNA合成阻害薬→トリコモナス症、嫌気性菌感染症、感染性腸炎、細菌性腟症、ヘリコバクター・ピロリ感… | 訂正 | [添付文書（効能または効果）：フラジール内服錠250mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00054871）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054871)；[添付文書（効能または効果）：フラジール腟錠250mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00054870）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054870)；[添付文書（効能または効果）：ロゼックスゲル0.75％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00065137）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00065137)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

@@ -5,8 +5,8 @@ parent: モデル予測のみ
 nav_order: 104
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
-description: "Duloxetine：予測新適応症は乳児良性発作性斜頸 (Benign Paroxysmal Torticollis of Infancy)（エビデンスレベル L5）。既存適応症：抗うつ薬、セロトニン・ノルアドレナリン再取り込み阻害薬"
+last_modified_at: 2026-12-01
+description: "Duloxetine：予測新適応症は乳児良性発作性斜頸 (Benign Paroxysmal Torticollis of Infancy)（エビデンスレベル L5）。既存適応症：うつ病・うつ状態、糖尿病性神経障害・線維筋痛症・慢性腰痛症・変形性関節症に伴う疼痛"
 monitor_inn: "Duloxetine"
 predicted_indications: ["benign paroxysmal torticollis of infancy", "agoraphobia", "obsessive-compulsive disorder", "histrionic personality disorder (disease)", "schizoid personality disorder", "paranoid personality disorder", "schizotypal personality disorder", "Ohdo syndrome and variants", "ligneous conjunctivitis", "blepharophimosis - intellectual disability syndrome, Ohdo type"]
 ---
@@ -45,13 +45,19 @@ TxGNN モデルは**乳児良性発作性斜頸 (Benign Paroxysmal Torticollis o
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 抗うつ薬、セロトニン・ノルアドレナリン再取り込み阻害薬 |
+| 既存適応症 | うつ病・うつ状態、糖尿病性神経障害・線維筋痛症・慢性腰痛症・変形性関節症に伴う疼痛 |
 | 予測新規適応症 | 乳児良性発作性斜頸 (Benign Paroxysmal Torticollis of Infancy) |
 | TxGNN 予測スコア | 0.9985 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 20 件以上） |
 | 承認番号数 | 20 件以上 |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-duloxetine-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／抗うつ薬、セロトニン・ノルアドレナリン再取り込み阻害薬」でした。訂正：添付文書（サインバルタカプセル20mg）の効能・効果は「うつ病・うつ状態、糖尿病性神経障害・線維筋痛症・慢性腰痛症・変形性関節症に伴う疼痛」です。「抗うつ薬、セロトニン・ノルアドレナリン再取り込み阻害薬」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。出典：[添付文書（効能または効果）：サインバルタカプセル20mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00058451）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00058451)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-duloxetine-1 -->
 
 ## この予測が妥当である理由
 
@@ -146,6 +152,8 @@ TxGNN モデルは**乳児良性発作性斜頸 (Benign Paroxysmal Torticollis o
 | 2026-11-06 | 削除：「対象が乳児であることや、日本で現在有効な承認がないことも、進めにくい要因です」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Duloxetine Delayed-Release (duloxetine hydrochloride) prescribing information, Golden State Medical Supply, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=00628e5e-4c5b-2573-e063-6294a90a0e3b) |
 | 2026-12-01 | 「日本では販売されており、有効な承認が 20 件あります。」→件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：抗うつ薬、セロトニン・ノルアドレナリン再取り込み阻害薬→うつ病・うつ状態、糖尿病性神経障害・線維筋痛症・慢性腰痛症・変形性関節症に伴う疼… | 訂正 | [添付文書（効能または効果）：サインバルタカプセル20mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00058451）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00058451)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：抗うつ薬、セロトニン・ノルアドレナリン再取り込み阻害薬→うつ病・うつ状態、糖尿病性神経障害・線維筋痛症・慢性腰痛症・変形性関節症に伴う疼… | 訂正 | [添付文書（効能または効果）：サインバルタカプセル20mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00058451）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00058451)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

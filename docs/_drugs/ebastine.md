@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "Ebastine"
 predicted_indications: ["coronary artery disease", "myocardial ischemia"]
-last_modified_at: 2026-11-24
-description: "Ebastine：予測新適応症は冠動脈疾患 (Coronary Artery Disease)（エビデンスレベル L5）。既存適応症：アレルギー性鼻炎（抗アレルギー薬・鎮痒薬・H1受容体拮抗薬）"
+last_modified_at: 2026-12-01
+description: "Ebastine：予測新適応症は冠動脈疾患 (Coronary Artery Disease)（エビデンスレベル L5）。既存適応症：蕁麻疹、湿疹・皮膚炎、痒疹、皮膚そう痒症、アレルギー性鼻炎"
 ---
 
 # Ebastine
@@ -45,13 +45,19 @@ TxGNN モデルは**冠動脈疾患 (Coronary Artery Disease)** に有効であ�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | アレルギー性鼻炎（抗アレルギー薬・鎮痒薬・H1受容体拮抗薬） |
+| 既存適応症 | 蕁麻疹、湿疹・皮膚炎、痒疹、皮膚そう痒症、アレルギー性鼻炎 |
 | 予測新規適応症 | 冠動脈疾患 (Coronary Artery Disease) |
 | TxGNN 予測スコア | 0.9918 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 17 件以上） |
 | 承認番号数 | 22 件以上 |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-ebastine-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／アレルギー性鼻炎（抗アレルギー薬・鎮痒薬・H1受容体拮抗薬）」でした。訂正：添付文書（エバステル錠10mg）の効能・効果は「蕁麻疹、湿疹・皮膚炎、痒疹、皮膚そう痒症、アレルギー性鼻炎」です。「アレルギー性鼻炎（抗アレルギー薬・鎮痒薬・H1受容体拮抗薬）」は効能・効果の一部しか載せていないか、薬効分類名を含んでいます（2026-12-01 確認）。出典：[添付文書（効能または効果）：エバステル錠10mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00071611）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00071611)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-ebastine-1 -->
 
 ## この予測が妥当である理由
 
@@ -125,6 +131,8 @@ ChEMBL（EMBL-EBI）に登録されている Ebastine の作用機序（非公�
 | 2026-11-06 | 削除：「また、日本の承認は全て取消済みで、現在市販されている製品がありません」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-06 | 削除：「日本で承認が取り消された経緯と、再導入が可能かどうかの確認」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え（2026-11-20 改訂、旧版は記録に保存） | [ChEMBL CHEMBL305660 (ebastine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL305660) |
+| 2026-12-01 | クイック概要「既存適応症」：アレルギー性鼻炎（抗アレルギー薬・鎮痒薬・H1受容体拮抗薬）→蕁麻疹、湿疹・皮膚炎、痒疹、皮膚そう痒症、アレルギー性鼻炎 | 訂正 | [添付文書（効能または効果）：エバステル錠10mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00071611）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00071611)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：アレルギー性鼻炎（抗アレルギー薬・鎮痒薬・H1受容体拮抗薬）→蕁麻疹、湿疹・皮膚炎、痒疹、皮膚そう痒症、アレルギー性鼻炎 | 訂正 | [添付文書（効能または効果）：エバステル錠10mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00071611）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00071611)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

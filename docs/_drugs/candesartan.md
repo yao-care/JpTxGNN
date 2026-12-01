@@ -7,8 +7,8 @@ evidence_level: L2
 indication_count: 9
 monitor_inn: "Candesartan"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "pulmonary hypertension", "Prinzmetal angina", "kyphoscoliotic heart disease", "atrophoderma vermiculata", "ulerythema ophryogenesis", "benign prostatic hyperplasia (disease)", "alopecia"]
-last_modified_at: 2026-11-24
-description: "Candesartan：予測新適応症は片頭痛 (migraine disorder)（エビデンスレベル L2）。既存適応症：血圧降下薬、アンジオテンシンII受容体拮抗薬"
+last_modified_at: 2026-12-01
+description: "Candesartan：予測新適応症は片頭痛 (migraine disorder)（エビデンスレベル L2）。既存適応症：高血圧症、腎実質性高血圧症、慢性心不全（軽症〜中等症）"
 ---
 
 # Candesartan
@@ -45,13 +45,19 @@ TxGNN モデルは**片頭痛 (migraine disorder)** に有効である可能性�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 血圧降下薬、アンジオテンシンII受容体拮抗薬 |
+| 既存適応症 | 高血圧症、腎実質性高血圧症、慢性心不全（軽症〜中等症、アンジオテンシン変換酵素阻害剤の投与が適切でない場合） |
 | 予測新規適応症 | 片頭痛 (migraine disorder) |
 | TxGNN 予測スコア | 0.9997 |
 | エビデンスレベル | L2 |
 | 日本市販状況 | 販売中（有効な承認 20 件以上） |
 | 承認番号数 | 21 件以上 |
 | 推奨決定 | Proceed with Guardrails |
+
+<!-- review:begin jp-lic-20261201o-candesartan-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／血圧降下薬、アンジオテンシンII受容体拮抗薬」でした。訂正：添付文書（ブロプレス錠2）の効能・効果は「高血圧症、腎実質性高血圧症、慢性心不全（軽症〜中等症、アンジオテンシン変換酵素阻害剤の投与が適切でない場合）」です。「血圧降下薬、アンジオテンシンII受容体拮抗薬」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。出典：[添付文書（効能または効果）：ブロプレス錠2（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00045318）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00045318)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-candesartan-1 -->
 
 ※ 完了した Phase 3 RCT は確認できず、Phase 2/3 および Phase 2 の完了 RCT があるため L2 と判定しました。
 
@@ -149,6 +155,8 @@ TxGNN モデルは**片頭痛 (migraine disorder)** に有効である可能性�
 | 2026-11-06 | 削除：「現在有効な承認はなく、以下は整理済み（承認整理）の主な承認です」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-06 | 削除：「一方で、完了した Phase 3 試験はなく、日本では現在有効な承認がなく、添付文書の安全性情報も未確認です」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: candesartan prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7eb297cb-ef1b-44e0-a49d-03727100579e) |
+| 2026-12-01 | クイック概要「既存適応症」：血圧降下薬、アンジオテンシンII受容体拮抗薬→高血圧症、腎実質性高血圧症、慢性心不全（軽症〜中等症、アンジオテンシン変換酵素阻… | 訂正 | [添付文書（効能または効果）：ブロプレス錠2（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00045318）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00045318)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：血圧降下薬、アンジオテンシンII受容体拮抗薬→高血圧症、腎実質性高血圧症、慢性心不全（軽症〜中等症） | 訂正 | [添付文書（効能または効果）：ブロプレス錠2（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00045318）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00045318)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

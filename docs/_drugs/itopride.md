@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "Itopride"
 predicted_indications: ["small bowel Crohn disease", "venous insufficiency (disease)", "achlorhydria", "hiatus hernia (disease)"]
-last_modified_at: 2026-11-24
-description: "Itopride：予測新適応症は小腸クローン病 (small bowel Crohn disease)（エビデンスレベル L5）。既存適応症：消化管運動改善薬、ドパミン受容体拮抗薬"
+last_modified_at: 2026-12-01
+description: "Itopride：予測新適応症は小腸クローン病 (small bowel Crohn disease)（エビデンスレベル L5）。既存適応症：慢性胃炎における消化器症状（腹部膨満感、上腹部痛、食欲不振、胸やけ、悪心、嘔吐）"
 ---
 
 # Itopride
@@ -46,13 +46,19 @@ TxGNN モデルは**小腸クローン病 (small bowel Crohn disease)** に有�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 消化管運動改善薬、ドパミン受容体拮抗薬 |
+| 既存適応症 | 慢性胃炎における消化器症状（腹部膨満感、上腹部痛、食欲不振、胸やけ、悪心、嘔吐） |
 | 予測新規適応症 | 小腸クローン病 (small bowel Crohn disease) |
 | TxGNN 予測スコア | 0.9990 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 5 件／全 6 件） |
 | 承認番号数 | 6 件（有効 5 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-itopride-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／消化管運動改善薬、ドパミン受容体拮抗薬」でした。訂正：添付文書（ガナトン錠50mg）の効能・効果は「慢性胃炎における消化器症状（腹部膨満感、上腹部痛、食欲不振、胸やけ、悪心、嘔吐）」です。「消化管運動改善薬、ドパミン受容体拮抗薬」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。出典：[添付文書（効能または効果）：ガナトン錠50mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00047605）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00047605)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-itopride-1 -->
 
 ## この予測が妥当である理由
 
@@ -139,6 +145,8 @@ TxGNN モデルは**小腸クローン病 (small bowel Crohn disease)** に有�
 | 2026-11-06 | 削除：「上記 4 件はいずれも承認が取り消されています」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-06 | 削除：「日本の承認も全て取り消されており、現時点で再利用を進める根拠は乏しい状況です」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-06 | 削除：「承認取り消しの経緯の確認と、剤形・投与経路の適合性評価」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
+| 2026-12-01 | クイック概要「既存適応症」：消化管運動改善薬、ドパミン受容体拮抗薬→慢性胃炎における消化器症状（腹部膨満感、上腹部痛、食欲不振、胸やけ、悪心、嘔吐） | 訂正 | [添付文書（効能または効果）：ガナトン錠50mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00047605）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00047605)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：消化管運動改善薬、ドパミン受容体拮抗薬→慢性胃炎における消化器症状（腹部膨満感、上腹部痛、食欲不振、胸やけ、悪心、嘔吐） | 訂正 | [添付文書（効能または効果）：ガナトン錠50mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00047605）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00047605)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Allopurinol"
 predicted_indications: ["hepatic porphyria", "hepatoportal sclerosis", "hepatopulmonary syndrome", "early-onset familial noncirrhotic portal hypertension", "idiopathic copper-associated cirrhosis", "primitive portal vein thrombosis", "disorder of phenylalanine metabolism", "immune-mediated necrotizing myopathy", "antisynthetase syndrome", "inflammatory myopathy with abundant macrophages"]
-last_modified_at: 2026-11-24
-description: "Allopurinol：予測新適応症は肝性ポルフィリン症（エビデンスレベル L5）。既存適応症：痛風（尿酸生合成抑制薬、キサンチンオキシダーゼ阻害薬）"
+last_modified_at: 2026-12-01
+description: "Allopurinol：予測新適応症は肝性ポルフィリン症（エビデンスレベル L5）。既存適応症：痛風、高尿酸血症を伴う高血圧症における高尿酸血症の是正"
 ---
 
 # Allopurinol
@@ -46,13 +46,19 @@ TxGNN モデルは**肝性ポルフィリン症 (Hepatic Porphyria)** に有効�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 痛風（尿酸生合成抑制薬、キサンチンオキシダーゼ阻害薬） |
+| 既存適応症 | 痛風、高尿酸血症を伴う高血圧症における高尿酸血症の是正 |
 | 予測新規適応症 | 肝性ポルフィリン症 |
 | TxGNN 予測スコア | 0.9995 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 18 件以上） |
 | 承認番号数 | 20 件以上 |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-allopurinol-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／痛風（尿酸生合成抑制薬、キサンチンオキシダーゼ阻害薬）」でした。訂正：添付文書（アロプリノール錠50mg「アメル」）の効能・効果は「痛風、高尿酸血症を伴う高血圧症における高尿酸血症の是正」です。「痛風（尿酸生合成抑制薬、キサンチンオキシダーゼ阻害薬）」は効能・効果の一部しか載せていないか、薬効分類名を含んでいます（2026-12-01 確認）。出典：[添付文書（効能または効果）：アロプリノール錠50mg「アメル」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00072103）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00072103)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-allopurinol-1 -->
 
 ## この予測が妥当である理由
 
@@ -123,11 +129,13 @@ TxGNN モデルは**肝性ポルフィリン症 (Hepatic Porphyria)** に有効�
 
 ## 確認記録
 
-以下はこのページの確認記録です。作用機序データがないとする記述を、引用した公式の添付文書の抜粋（非公式訳つき）に置き換えました。モデルの予測、エビデンスレベル、結論は書き換えていません。
+以下はこのページの確認記録です。内容は医薬品マスター（薬価基準収載品目）の収載情報と照合しました。訂正は基本的な事実の記載に限り、モデルの予測、エビデンスレベル、結論は書き換えていません。作用機序データがないとする記述は、引用した公式の添付文書の抜粋（非公式訳つき）に置き換えました。
 
 | 確認日 | 項目 | 対応 | 出典 |
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Aloprim (allopurinol) prescribing information, Mylan Institutional LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10cc918f-aa44-415b-932d-2404695ac449) |
+| 2026-12-01 | クイック概要「既存適応症」：痛風（尿酸生合成抑制薬、キサンチンオキシダーゼ阻害薬）→痛風、高尿酸血症を伴う高血圧症における高尿酸血症の是正 | 訂正 | [添付文書（効能または効果）：アロプリノール錠50mg「アメル」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00072103）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00072103)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：痛風（尿酸生合成抑制薬、キサンチンオキシダーゼ阻害薬）→痛風、高尿酸血症を伴う高血圧症における高尿酸血症の是正 | 訂正 | [添付文書（効能または効果）：アロプリノール錠50mg「アメル」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00072103）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00072103)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

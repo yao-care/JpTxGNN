@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "Sennosides"
 predicted_indications: ["hypotrichosis simplex of the scalp", "congenital hypotrichosis milia", "diffuse alopecia areata", "open-angle glaucoma", "primary hereditary glaucoma", "alopecia"]
-last_modified_at: 2026-11-24
-description: "Sennosides：予測新適応症は頭皮の単純性乏毛症 (hypotrichosis simplex of the scalp)（エビデンスレベル L5）。既存適応症：下剤"
+last_modified_at: 2026-12-01
+description: "Sennosides：予測新適応症は頭皮の単純性乏毛症 (hypotrichosis simplex of the scalp)（エビデンスレベル L5）。既存適応症：便秘症"
 ---
 
 # Sennosides
@@ -46,13 +46,19 @@ TxGNN モデルは**頭皮の単純性乏毛症 (hypotrichosis simplex of the sc
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 下剤 |
+| 既存適応症 | 便秘症 |
 | 予測新規適応症 | 頭皮の単純性乏毛症 (hypotrichosis simplex of the scalp) |
 | TxGNN 予測スコア | 0.9929 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 14 件／全 15 件） |
 | 承認番号数 | 15 件（有効 14 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-sennosides-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／下剤」でした。訂正：添付文書（プルゼニド錠12mg）の効能・効果は「便秘症」です。「下剤」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。出典：[添付文書（効能または効果）：プルゼニド錠12mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057083）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057083)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-sennosides-1 -->
 
 ## この予測が妥当である理由
 
@@ -120,6 +126,8 @@ TxGNN モデルは**頭皮の単純性乏毛症 (hypotrichosis simplex of the sc
 |------|------|------|------|
 | 2026-11-17 | 訂正：承認の件数・状態を医薬品マスターの最新収載状況に合わせました | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-12-01 | 「エビデンスは L5（モデル予測のみ）です。日本では有効な承認も残っていません。」→エビデンスは L5（モデル予測のみ）です。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：下剤→便秘症 | 訂正 | [添付文書（効能または効果）：プルゼニド錠12mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057083）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057083)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：下剤→便秘症 | 訂正 | [添付文書（効能または効果）：プルゼニド錠12mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057083）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057083)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

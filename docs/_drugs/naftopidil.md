@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "Naftopidil"
 predicted_indications: ["Ambras type hypertrichosis universalis congenita", "hypertrichosis (disease)", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality"]
-last_modified_at: 2026-11-24
-description: "Naftopidil：予測新適応症はAmbras 型先天性汎発性多毛症 (Ambras type hypertrichosis universalis congenita)（エビデンスレベル L5）。既存適応症：排尿障害改善薬、α1アドレナリン受容体拮抗薬"
+last_modified_at: 2026-12-01
+description: "Naftopidil：予測新適応症はAmbras 型先天性汎発性多毛症 (Ambras type hypertrichosis universalis congenita)（エビデンスレベル L5）。既存適応症：前立腺肥大症に伴う排尿障害"
 ---
 
 # Naftopidil
@@ -45,13 +45,19 @@ TxGNN モデルは **Ambras 型先天性汎発性多毛症 (Ambras type hypertri
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 排尿障害改善薬、α1アドレナリン受容体拮抗薬 |
+| 既存適応症 | 前立腺肥大症に伴う排尿障害 |
 | 予測新規適応症 | Ambras 型先天性汎発性多毛症 (Ambras type hypertrichosis universalis congenita) |
 | TxGNN 予測スコア | 0.9996 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 18 件以上） |
 | 承認番号数 | 20 件以上 |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-naftopidil-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／排尿障害改善薬、α1アドレナリン受容体拮抗薬」でした。訂正：添付文書（フリバスOD錠25mg）の効能・効果は「前立腺肥大症に伴う排尿障害」です。「排尿障害改善薬、α1アドレナリン受容体拮抗薬」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。出典：[添付文書（効能または効果）：フリバスOD錠25mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055595）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055595)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-naftopidil-1 -->
 
 ## この予測が妥当である理由
 
@@ -128,6 +134,8 @@ ChEMBL（EMBL-EBI）に登録されている Naftopidil の作用機序（非公
 | 2026-11-06 | 削除：「現在有効な承認はなく、20 件すべてが整理済みです」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え（2026-11-20 改訂、旧版は記録に保存） | [ChEMBL CHEMBL142635 (naftopidil): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL142635) |
 | 2026-12-01 | 「- 日本では販売されており、有効な承認が 20 件ありますが、安全性情報（警…」→- 安全性情報（警告・禁忌）は未取得のため、現時点では先に進められません。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：排尿障害改善薬、α1アドレナリン受容体拮抗薬→前立腺肥大症に伴う排尿障害 | 訂正 | [添付文書（効能または効果）：フリバスOD錠25mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055595）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055595)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：排尿障害改善薬、α1アドレナリン受容体拮抗薬→前立腺肥大症に伴う排尿障害 | 訂正 | [添付文書（効能または効果）：フリバスOD錠25mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055595）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055595)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

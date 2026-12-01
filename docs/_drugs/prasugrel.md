@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "Prasugrel"
 predicted_indications: ["pulmonary hypertension", "migraine disorder", "migraine with brainstem aura", "kyphoscoliotic heart disease", "rheumatoid arthritis", "homozygous familial hypercholesterolemia", "hypoalphalipoproteinemia", "brachydactyly-syndactyly syndrome", "leprosy"]
-last_modified_at: 2026-11-24
-description: "Prasugrel：予測新適応症は肺高血圧症 (Pulmonary Hypertension)（エビデンスレベル L5）。既存適応症：狭心症、心筋梗塞（血小板凝集抑制薬、P2Y12 阻害薬）"
+last_modified_at: 2026-12-01
+description: "Prasugrel：予測新適応症は肺高血圧症 (Pulmonary Hypertension)（エビデンスレベル L5）。既存適応症：PCIが適用される虚血性心疾患（急性冠症候群、安定狭心症、陳旧性心筋梗塞）、虚血性脳血管障害後の再発抑制"
 ---
 
 # Prasugrel
@@ -46,13 +46,19 @@ TxGNN モデルは**肺高血圧症 (Pulmonary Hypertension)** に有効であ�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 狭心症、心筋梗塞（血小板凝集抑制薬、P2Y12 阻害薬） |
+| 既存適応症 | 経皮的冠動脈形成術（PCI）が適用される虚血性心疾患（急性冠症候群、安定狭心症、陳旧性心筋梗塞）、虚血性脳血管障害（大血管アテローム硬化又は小血管の閉塞に伴う）後の再発抑制（脳梗塞発症リスクが高い場合に限る） |
 | 予測新規適応症 | 肺高血圧症 (Pulmonary Hypertension) |
 | TxGNN 予測スコア | 0.9988 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 15 件／全 15 件） |
 | 承認番号数 | 15 件（有効 15 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-prasugrel-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／狭心症、心筋梗塞（血小板凝集抑制薬、P2Y12 阻害薬）」でした。訂正：添付文書（エフィエント錠2.5mg）の効能・効果は「経皮的冠動脈形成術（PCI）が適用される虚血性心疾患（急性冠症候群、安定狭心症、陳旧性心筋梗塞）、虚血性脳血管障害（大血管アテローム硬化又は小血管の閉塞に伴う）後の再発抑制（脳梗塞発症リスクが高い場合に限る）」です。「狭心症、心筋梗塞（血小板凝集抑制薬、P2Y12 阻害薬）」は効能・効果の一部しか載せていないか、薬効分類名を含んでいます（2026-12-01 確認）。出典：[添付文書（効能または効果）：エフィエント錠2.5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068335）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068335)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-prasugrel-1 -->
 
 ## この予測が妥当である理由
 
@@ -155,6 +161,8 @@ TxGNN モデルは**肺高血圧症 (Pulmonary Hypertension)** に有効であ�
 | 2026-11-06 | 削除：「日本で承認が取消されている経緯の確認と、供給体制の検討」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Effient (prasugrel hydrochloride) prescribing information, Cosette Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=69ea2d58-5353-4222-b61f-cab976fa7e5e) |
 | 2026-12-01 | 「販売承認は 15 件すべてが有効です。」→件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：狭心症、心筋梗塞（血小板凝集抑制薬、P2Y12 阻害薬）→経皮的冠動脈形成術（PCI）が適用される虚血性心疾患（急性冠症候群、安定狭心症、… | 訂正 | [添付文書（効能または効果）：エフィエント錠2.5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068335）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068335)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：狭心症、心筋梗塞（血小板凝集抑制薬、P2Y12 阻害薬）→PCIが適用される虚血性心疾患（急性冠症候群、安定狭心症、陳旧性心筋梗塞）、虚血… | 訂正 | [添付文書（効能または効果）：エフィエント錠2.5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068335）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068335)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

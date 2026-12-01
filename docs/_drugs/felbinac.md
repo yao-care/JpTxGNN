@@ -5,8 +5,8 @@ parent: モデル予測のみ
 nav_order: 130
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
-description: "Felbinac：予測新適応症はbrachyolmia-amelogenesis imperfecta syndrome（エビデンスレベル L5）。既存適応症：鎮痛薬、抗炎症薬、シクロオキシゲナーゼ阻害薬"
+last_modified_at: 2026-12-01
+description: "Felbinac：予測新適応症はbrachyolmia-amelogenesis imperfecta syndrome（エビデンスレベル L5）。既存適応症：変形性関節症、肩関節周囲炎、腱・腱鞘炎、筋肉痛、外傷後の腫脹・疼痛などの鎮痛・消炎"
 monitor_inn: "felbinac"
 predicted_indications: ["brachyolmia-amelogenesis imperfecta syndrome", "acromesomelic dysplasia, Hunter-Thompson type", "myosclerosis", "brachyolmia", "pseudoachondroplasia", "rheumatoid nodulosis", "combined immunodeficiency due to moesin deficiency", "rheumatoid factor-positive polyarticular juvenile idiopathic arthritis", "juvenile idiopathic arthritis"]
 ---
@@ -45,13 +45,19 @@ TxGNN モデルは **brachyolmia-amelogenesis imperfecta syndrome** に有効で
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 鎮痛薬、抗炎症薬、シクロオキシゲナーゼ阻害薬 |
+| 既存適応症 | 変形性関節症、肩関節周囲炎、腱・腱鞘炎、腱周囲炎、上腕骨上顆炎（テニス肘等）、筋肉痛、外傷後の腫脹・疼痛の鎮痛・消炎 |
 | 予測新規適応症 | brachyolmia-amelogenesis imperfecta syndrome |
 | TxGNN 予測スコア | 0.9999 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 41 件／全 42 件） |
 | 承認番号数 | 42 件（有効 41 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-felbinac-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／鎮痛薬、抗炎症薬、シクロオキシゲナーゼ阻害薬」でした。訂正：添付文書（セルタッチパップ70）の効能・効果は「変形性関節症、肩関節周囲炎、腱・腱鞘炎、腱周囲炎、上腕骨上顆炎（テニス肘等）、筋肉痛、外傷後の腫脹・疼痛の鎮痛・消炎」です。「鎮痛薬、抗炎症薬、シクロオキシゲナーゼ阻害薬」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。出典：[添付文書（効能または効果）：セルタッチパップ70（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00070672）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00070672)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-felbinac-1 -->
 
 ## この予測が妥当である理由
 
@@ -121,6 +127,8 @@ TxGNN モデルは **brachyolmia-amelogenesis imperfecta syndrome** に有効で
 |------|------|------|------|
 | 2026-11-17 | 訂正：承認の件数・状態を医薬品マスターの最新収載状況に合わせました | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-11-17 | 訂正：承認の件数・状態を医薬品マスターの最新収載状況に合わせました | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
+| 2026-12-01 | クイック概要「既存適応症」：鎮痛薬、抗炎症薬、シクロオキシゲナーゼ阻害薬→変形性関節症、肩関節周囲炎、腱・腱鞘炎、腱周囲炎、上腕骨上顆炎（テニス肘等）、筋… | 訂正 | [添付文書（効能または効果）：セルタッチパップ70（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00070672）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00070672)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：鎮痛薬、抗炎症薬、シクロオキシゲナーゼ阻害薬→変形性関節症、肩関節周囲炎、腱・腱鞘炎、筋肉痛、外傷後の腫脹・疼痛などの鎮痛・消… | 訂正 | [添付文書（効能または効果）：セルタッチパップ70（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00070672）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00070672)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

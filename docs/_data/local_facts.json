@@ -21,12 +21,12 @@
   "items_current": 2031
  },
  "reviews": {
-  "records": 714,
+  "records": 838,
   "pages": 292,
   "public_pages_with_records": 290,
   "by_action": {
-   "annotate": 1,
-   "correct": 464,
+   "annotate": 2,
+   "correct": 587,
    "mechanism": 249
   }
  },
@@ -50,7 +50,7 @@
    "l": "L5",
    "lt": 48,
    "lv": 46,
-   "r": 4,
+   "r": 6,
    "i": "brachydactyly-syndactyly syndrome"
   },
   {
@@ -59,7 +59,7 @@
    "l": "L5",
    "lt": 42,
    "lv": 41,
-   "r": 2,
+   "r": 4,
    "i": "brachyolmia-amelogenesis imperfecta syndrome"
   },
   {
@@ -122,30 +122,12 @@
  "no_current_more": 0,
  "most_reviewed": [
   {
-   "t": "Tofisopam",
-   "u": "/drugs/tofisopam/",
-   "l": "L5",
-   "lt": 6,
-   "lv": 6,
-   "r": 6,
-   "i": "insomnia (disease)"
-  },
-  {
-   "t": "Triamcinolone",
-   "u": "/drugs/triamcinolone/",
-   "l": "L4",
-   "lt": 18,
-   "lv": 15,
-   "r": 6,
-   "i": "alopecia mucinosa"
-  },
-  {
    "t": "Amlodipine",
    "u": "/drugs/amlodipine/",
    "l": "L5",
    "lt": 0,
    "lv": 16,
-   "r": 5,
+   "r": 7,
    "i": "brain stem infarction"
   },
   {
@@ -154,7 +136,7 @@
    "l": "L5",
    "lt": 12,
    "lv": 6,
-   "r": 5,
+   "r": 7,
    "i": "腎性不適切抗利尿症候群"
   },
   {
@@ -163,17 +145,35 @@
    "l": "L4",
    "lt": 10,
    "lv": 9,
-   "r": 5,
+   "r": 7,
    "i": "rheumatoid arthritis"
   },
   {
-   "t": "Primidone",
-   "u": "/drugs/primidone/",
+   "t": "Dextromethorphan",
+   "u": "/drugs/dextromethorphan/",
    "l": "L5",
-   "lt": 2,
-   "lv": 2,
-   "r": 5,
-   "i": "三叉神経腫瘍"
+   "lt": 7,
+   "lv": 7,
+   "r": 7,
+   "i": "鼻腔疾患"
+  },
+  {
+   "t": "Tofisopam",
+   "u": "/drugs/tofisopam/",
+   "l": "L5",
+   "lt": 6,
+   "lv": 6,
+   "r": 7,
+   "i": "insomnia (disease)"
+  },
+  {
+   "t": "Ampicillin",
+   "u": "/drugs/ampicillin/",
+   "l": "L4",
+   "lt": 21,
+   "lv": 21,
+   "r": 6,
+   "i": "laryngitis"
   }
  ],
  "example": {

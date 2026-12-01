@@ -19730,6 +19730,3492 @@
    ],
    "checked": "2026-12-01",
    "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：逐句查證、不成立才更正）：現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201i-tofisopam-4",
+   "drug": "tofisopam",
+   "file": "tofisopam.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：抗不安薬、催眠鎮静薬",
+   "replacement": "既存適応症：自律神経症状（更年期障害・卵巣欠落症状、自律神経失調症、頭部・頸部損傷）",
+   "summary": "ページ説明（description）の既存適応症：抗不安薬、催眠鎮静薬→自律神経症状",
+   "note": "ページ説明（description）を訂正：トフィソパム製剤の添付文書の効能・効果は自律神経症状（更年期障害・卵巣欠落症状、自律神経失調症、頭部・頸部損傷）で、「抗不安薬・催眠鎮静薬」は薬効分類の名称です（2026-12-01 確認）。",
+   "finding": "description の既存適応症が薬効分類名のまま（クイック概要は jp-lic-20261201i-tofisopam-2 で訂正済み）",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：グランダキシン錠50（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00070816）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00070816",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：トフィソパム錠50mg「サワイ」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00065681）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00065681",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description、比照 CHTxGNN 第四輪／HkTxGNN 第六輪：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201i-primidone-3",
+   "drug": "primidone",
+   "file": "primidone.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：点頭てんかん（抗てんかん薬）",
+   "replacement": "既存適応症：てんかんのけいれん発作、精神運動発作、小型（運動）発作（抗てんかん薬）",
+   "summary": "ページ説明（description）の既存適応症：点頭てんかん→添付文書の効能・効果",
+   "note": "ページ説明（description）を訂正：プリミドン製剤の添付文書の効能・効果はてんかんのけいれん発作（強直間代発作、焦点発作）、精神運動発作、小型（運動）発作（ミオクロニー発作、失立発作、点頭てんかん）で、点頭てんかんはその一部です（2026-12-01 確認）。",
+   "finding": "description の既存適応症が点頭てんかんだけ（クイック概要は jp-lic-20261201i-primidone-2 で訂正済み）",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：プリミドン錠250mg「日医工」、プリミドン細粒99.5％「日医工」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00059325）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059325",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description、比照 CHTxGNN 第四輪／HkTxGNN 第六輪：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-allopurinol-1",
+   "drug": "allopurinol",
+   "file": "allopurinol.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 痛風（尿酸生合成抑制薬、キサンチンオキシダーゼ阻害薬） |",
+   "replacement": "| 既存適応症 | 痛風、高尿酸血症を伴う高血圧症における高尿酸血症の是正 |",
+   "summary": "クイック概要「既存適応症」：痛風（尿酸生合成抑制薬、キサンチンオキシダーゼ阻害薬）→痛風、高尿酸血症を伴う高血圧症における高尿酸血症の是正",
+   "note": "訂正：添付文書（アロプリノール錠50mg「アメル」）の効能・効果は「痛風、高尿酸血症を伴う高血圧症における高尿酸血症の是正」です。「痛風（尿酸生合成抑制薬、キサンチンオキシダーゼ阻害薬）」は効能・効果の一部しか載せていないか、薬効分類名を含んでいます（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名を含み効能・効果の一部になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：アロプリノール錠50mg「アメル」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00072103）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00072103",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-allopurinol-2",
+   "drug": "allopurinol",
+   "file": "allopurinol.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：痛風（尿酸生合成抑制薬、キサンチンオキシダーゼ阻害薬）",
+   "replacement": "既存適応症：痛風、高尿酸血症を伴う高血圧症における高尿酸血症の是正",
+   "summary": "ページ説明（description）の既存適応症：痛風（尿酸生合成抑制薬、キサンチンオキシダーゼ阻害薬）→痛風、高尿酸血症を伴う高血圧症における高尿酸血症の是正",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「痛風、高尿酸血症を伴う高血圧症における高尿酸血症の是正」です（クイック概要は jp-lic-20261201o-allopurinol-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：アロプリノール錠50mg「アメル」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00072103）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00072103",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-amlodipine-1",
+   "drug": "amlodipine",
+   "file": "amlodipine.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 血圧降下薬、血管拡張薬、カルシウムチャネル遮断薬 |",
+   "replacement": "| 既存適応症 | 高血圧症、狭心症 |",
+   "summary": "クイック概要「既存適応症」：血圧降下薬、血管拡張薬、カルシウムチャネル遮断薬→高血圧症、狭心症",
+   "note": "訂正：添付文書（アムロジピン錠2.5mg「杏林」）の効能・効果は「高血圧症、狭心症」です。「血圧降下薬、血管拡張薬、カルシウムチャネル遮断薬」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：アムロジピン錠2.5mg「杏林」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00072131）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00072131",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-amlodipine-2",
+   "drug": "amlodipine",
+   "file": "amlodipine.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：血圧降下薬、血管拡張薬、カルシウムチャネル遮断薬",
+   "replacement": "既存適応症：高血圧症、狭心症",
+   "summary": "ページ説明（description）の既存適応症：血圧降下薬、血管拡張薬、カルシウムチャネル遮断薬→高血圧症、狭心症",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「高血圧症、狭心症」です（クイック概要は jp-lic-20261201o-amlodipine-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：アムロジピン錠2.5mg「杏林」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00072131）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00072131",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-ampicillin-1",
+   "drug": "ampicillin",
+   "file": "ampicillin.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 抗生物質 |",
+   "replacement": "| 既存適応症 | 本剤感性菌による敗血症、感染性心内膜炎、表在性・深在性皮膚感染症、咽頭・喉頭炎、扁桃炎、急性気管支炎、肺炎、膀胱炎、腎盂腎炎、淋菌感染症、腹膜炎、化膿性髄膜炎、中耳炎、副鼻腔炎など |",
+   "summary": "クイック概要「既存適応症」：抗生物質→本剤感性菌による敗血症、感染性心内膜炎、表在性・深在性皮膚感染症、咽頭・喉頭炎、…",
+   "note": "訂正：添付文書（ビクシリン注射用0.25g、ビクシリンドライシロップ10％）の効能・効果は「本剤感性菌による敗血症、感染性心内膜炎、表在性・深在性皮膚感染症、咽頭・喉頭炎、扁桃炎、急性気管支炎、肺炎、膀胱炎、腎盂腎炎、淋菌感染症、腹膜炎、化膿性髄膜炎、中耳炎、副鼻腔炎など」です。「抗生物質」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：ビクシリン注射用0.25g（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057343）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057343",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：ビクシリンドライシロップ10％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057341）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057341",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-ampicillin-2",
+   "drug": "ampicillin",
+   "file": "ampicillin.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：抗生物質",
+   "replacement": "既存適応症：本剤感性菌による敗血症、皮膚感染症、肺炎、尿路感染症、化膿性髄膜炎、中耳炎など",
+   "summary": "ページ説明（description）の既存適応症：抗生物質→本剤感性菌による敗血症、皮膚感染症、肺炎、尿路感染症、化膿性髄膜炎、中耳炎など",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「本剤感性菌による敗血症、皮膚感染症、肺炎、尿路感染症、化膿性髄膜炎、中耳炎など」です（クイック概要は jp-lic-20261201o-ampicillin-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：ビクシリン注射用0.25g（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057343）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057343",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：ビクシリンドライシロップ10％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057341）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057341",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-aprepitant-1",
+   "drug": "aprepitant",
+   "file": "aprepitant.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 制吐薬、抗うつ薬、統合失調症治療薬、NK1受容体拮抗薬 |",
+   "replacement": "| 既存適応症 | 抗悪性腫瘍剤（シスプラチン等）投与に伴う消化器症状（悪心、嘔吐）（遅発期を含む） |",
+   "summary": "クイック概要「既存適応症」：制吐薬、抗うつ薬、統合失調症治療薬、NK1受容体拮抗薬→抗悪性腫瘍剤（シスプラチン等）投与に伴う消化器症状（悪心、嘔吐）（遅発期を含む）",
+   "note": "訂正：添付文書（アプレピタントカプセル125mg「サワイ」）の効能・効果は「抗悪性腫瘍剤（シスプラチン等）投与に伴う消化器症状（悪心、嘔吐）（遅発期を含む）」です。「制吐薬、抗うつ薬、統合失調症治療薬、NK1受容体拮抗薬」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：アプレピタントカプセル125mg「サワイ」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068248）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068248",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-aprepitant-2",
+   "drug": "aprepitant",
+   "file": "aprepitant.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：制吐薬、抗うつ薬、統合失調症治療薬、NK1受容体拮抗薬",
+   "replacement": "既存適応症：抗悪性腫瘍剤（シスプラチン等）投与に伴う消化器症状（悪心、嘔吐）（遅発期を含む）",
+   "summary": "ページ説明（description）の既存適応症：制吐薬、抗うつ薬、統合失調症治療薬、NK1受容体拮抗薬→抗悪性腫瘍剤（シスプラチン等）投与に伴う消化器症状（悪心、嘔吐）（遅発期を含む）",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「抗悪性腫瘍剤（シスプラチン等）投与に伴う消化器症状（悪心、嘔吐）（遅発期を含む）」です（クイック概要は jp-lic-20261201o-aprepitant-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：アプレピタントカプセル125mg「サワイ」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068248）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068248",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-azosemide-1",
+   "drug": "azosemide",
+   "file": "azosemide.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 利尿薬、Na-K-Cl共輸送体阻害薬 |",
+   "replacement": "| 既存適応症 | 心性浮腫（うっ血性心不全）、腎性浮腫、肝性浮腫 |",
+   "summary": "クイック概要「既存適応症」：利尿薬、Na-K-Cl共輸送体阻害薬→心性浮腫（うっ血性心不全）、腎性浮腫、肝性浮腫",
+   "note": "訂正：添付文書（ダイアート錠60mg）の効能・効果は「心性浮腫（うっ血性心不全）、腎性浮腫、肝性浮腫」です。「利尿薬、Na-K-Cl共輸送体阻害薬」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：ダイアート錠60mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00048008）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00048008",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-azosemide-2",
+   "drug": "azosemide",
+   "file": "azosemide.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：利尿薬、Na-K-Cl共輸送体阻害薬",
+   "replacement": "既存適応症：心性浮腫（うっ血性心不全）、腎性浮腫、肝性浮腫",
+   "summary": "ページ説明（description）の既存適応症：利尿薬、Na-K-Cl共輸送体阻害薬→心性浮腫（うっ血性心不全）、腎性浮腫、肝性浮腫",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「心性浮腫（うっ血性心不全）、腎性浮腫、肝性浮腫」です（クイック概要は jp-lic-20261201o-azosemide-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：ダイアート錠60mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00048008）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00048008",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-benzbromarone-1",
+   "drug": "benzbromarone",
+   "file": "benzbromarone.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 痛風（尿酸排泄促進薬） |",
+   "replacement": "| 既存適応症 | 痛風、高尿酸血症を伴う高血圧症における高尿酸血症の改善 |",
+   "summary": "クイック概要「既存適応症」：痛風（尿酸排泄促進薬）→痛風、高尿酸血症を伴う高血圧症における高尿酸血症の改善",
+   "note": "訂正：添付文書（ユリノーム錠50mg）の効能・効果は「痛風、高尿酸血症を伴う高血圧症における高尿酸血症の改善」です。「痛風（尿酸排泄促進薬）」は効能・効果の一部しか載せていないか、薬効分類名を含んでいます（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名を含み効能・効果の一部になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：ユリノーム錠50mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00050635）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050635",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-benzbromarone-2",
+   "drug": "benzbromarone",
+   "file": "benzbromarone.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：痛風（尿酸排泄促進薬）",
+   "replacement": "既存適応症：痛風、高尿酸血症を伴う高血圧症における高尿酸血症の改善",
+   "summary": "ページ説明（description）の既存適応症：痛風（尿酸排泄促進薬）→痛風、高尿酸血症を伴う高血圧症における高尿酸血症の改善",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「痛風、高尿酸血症を伴う高血圧症における高尿酸血症の改善」です（クイック概要は jp-lic-20261201o-benzbromarone-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：ユリノーム錠50mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00050635）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050635",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-bimatoprost-1",
+   "drug": "bimatoprost",
+   "file": "bimatoprost.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 緑内障（抗緑内障薬、睫毛発毛薬） |",
+   "replacement": "| 既存適応症 | 緑内障、高眼圧症 |",
+   "summary": "クイック概要「既存適応症」：緑内障（抗緑内障薬、睫毛発毛薬）→緑内障、高眼圧症",
+   "note": "訂正：添付文書（ルミガン点眼液0.03％）の効能・効果は「緑内障、高眼圧症」です。「緑内障（抗緑内障薬、睫毛発毛薬）」は効能・効果の一部しか載せていないか、薬効分類名を含んでいます（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名を含み効能・効果の一部になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：ルミガン点眼液0.03％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057364）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057364",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-bimatoprost-2",
+   "drug": "bimatoprost",
+   "file": "bimatoprost.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：緑内障（抗緑内障薬、睫毛発毛薬）",
+   "replacement": "既存適応症：緑内障、高眼圧症",
+   "summary": "ページ説明（description）の既存適応症：緑内障（抗緑内障薬、睫毛発毛薬）→緑内障、高眼圧症",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「緑内障、高眼圧症」です（クイック概要は jp-lic-20261201o-bimatoprost-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：ルミガン点眼液0.03％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057364）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057364",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-biperiden-1",
+   "drug": "biperiden",
+   "file": "biperiden.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | パーキンソン病治療薬（特発性パーキンソニズム、その他のパーキンソニズム） |",
+   "replacement": "| 既存適応症 | 特発性パーキンソニズム、その他のパーキンソニズム（脳炎後、動脈硬化性、中毒性）、向精神薬投与によるパーキンソニズム・ジスキネジア（遅発性を除く）・アカシジア |",
+   "summary": "クイック概要「既存適応症」：パーキンソン病治療薬（特発性パーキンソニズム、その他のパーキンソニズム）→特発性パーキンソニズム、その他のパーキンソニズム（脳炎後、動脈硬化性、中毒性）、…",
+   "note": "訂正：添付文書（アキネトン注射液5mg）の効能・効果は「特発性パーキンソニズム、その他のパーキンソニズム（脳炎後、動脈硬化性、中毒性）、向精神薬投与によるパーキンソニズム・ジスキネジア（遅発性を除く）・アカシジア」です。「パーキンソン病治療薬（特発性パーキンソニズム、その他のパーキンソニズム）」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：アキネトン注射液5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00053006）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00053006",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-biperiden-2",
+   "drug": "biperiden",
+   "file": "biperiden.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：パーキンソン病治療薬（特発性パーキンソニズム、その他のパーキンソニズム）",
+   "replacement": "既存適応症：特発性パーキンソニズム、その他のパーキンソニズム、向精神薬投与によるパーキンソニズム・ジスキネジア・アカシジア",
+   "summary": "ページ説明（description）の既存適応症：パーキンソン病治療薬（特発性パーキンソニズム、その他のパーキンソニズム）→特発性パーキンソニズム、その他のパーキンソニズム、向精神薬投与によるパーキンソニ…",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「特発性パーキンソニズム、その他のパーキンソニズム、向精神薬投与によるパーキンソニズム・ジスキネジア・アカシジア」です（クイック概要は jp-lic-20261201o-biperiden-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：アキネトン注射液5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00053006）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00053006",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-bosentan-1",
+   "drug": "bosentan",
+   "file": "bosentan.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 肺動脈性肺高血圧症、全身性強皮症（血圧降下薬、エンドセリン受容体拮抗薬） |",
+   "replacement": "| 既存適応症 | 肺動脈性肺高血圧症、全身性強皮症における手指潰瘍の発症抑制（手指潰瘍を現在有している、または既往歴のある場合に限る） |",
+   "summary": "クイック概要「既存適応症」：肺動脈性肺高血圧症、全身性強皮症（血圧降下薬、エンドセリン受容体拮抗薬）→肺動脈性肺高血圧症、全身性強皮症における手指潰瘍の発症抑制（手指潰瘍を現在有して…",
+   "note": "訂正：添付文書（トラクリア錠62.5mg、トラクリア小児用分散錠32mg）の効能・効果は「肺動脈性肺高血圧症、全身性強皮症における手指潰瘍の発症抑制（手指潰瘍を現在有している、または既往歴のある場合に限る）」です。「肺動脈性肺高血圧症、全身性強皮症（血圧降下薬、エンドセリン受容体拮抗薬）」は効能・効果の一部しか載せていないか、薬効分類名を含んでいます（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名を含み効能・効果の一部になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：トラクリア錠62.5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00050615）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050615",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：トラクリア小児用分散錠32mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00066052）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00066052",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-bosentan-2",
+   "drug": "bosentan",
+   "file": "bosentan.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：肺動脈性肺高血圧症、全身性強皮症（血圧降下薬、エンドセリン受容体拮抗薬）",
+   "replacement": "既存適応症：肺動脈性肺高血圧症、全身性強皮症における手指潰瘍の発症抑制",
+   "summary": "ページ説明（description）の既存適応症：肺動脈性肺高血圧症、全身性強皮症（血圧降下薬、エンドセリン受容体拮抗薬）→肺動脈性肺高血圧症、全身性強皮症における手指潰瘍の発症抑制",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「肺動脈性肺高血圧症、全身性強皮症における手指潰瘍の発症抑制」です（クイック概要は jp-lic-20261201o-bosentan-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：トラクリア錠62.5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00050615）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050615",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：トラクリア小児用分散錠32mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00066052）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00066052",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-bromazepam-1",
+   "drug": "bromazepam",
+   "file": "bromazepam.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 神経症における不安、うつ病（抗不安薬・マイナートランキライザー・催眠鎮静薬） |",
+   "replacement": "| 既存適応症 | 神経症における不安・緊張・抑うつ及び強迫・恐怖、うつ病における不安・緊張、心身症（高血圧症、消化器疾患、自律神経失調症）における身体症候並びに不安・緊張・抑うつ及び睡眠障害、麻酔前投薬 |",
+   "summary": "クイック概要「既存適応症」：神経症における不安、うつ病（抗不安薬・マイナートランキライザー・催眠鎮静薬）→神経症における不安・緊張・抑うつ及び強迫・恐怖、うつ病における不安・緊張、心身症…",
+   "note": "訂正：添付文書（レキソタン錠1、ブロマゼパム坐剤3mg「サンド」）の効能・効果は「神経症における不安・緊張・抑うつ及び強迫・恐怖、うつ病における不安・緊張、心身症（高血圧症、消化器疾患、自律神経失調症）における身体症候並びに不安・緊張・抑うつ及び睡眠障害、麻酔前投薬」です。「神経症における不安、うつ病（抗不安薬・マイナートランキライザー・催眠鎮静薬）」は効能・効果の一部しか載せていないか、薬効分類名を含んでいます（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名を含み効能・効果の一部になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：レキソタン錠1（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00053019）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00053019",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：ブロマゼパム坐剤3mg「サンド」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068431）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068431",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-bromazepam-2",
+   "drug": "bromazepam",
+   "file": "bromazepam.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：神経症における不安、うつ病（抗不安薬・マイナートランキライザー・催眠鎮静薬）",
+   "replacement": "既存適応症：神経症・うつ病における不安・緊張、心身症における身体症候並びに不安・緊張・抑うつ及び睡眠障害、麻酔前投薬",
+   "summary": "ページ説明（description）の既存適応症：神経症における不安、うつ病（抗不安薬・マイナートランキライザー・催眠鎮静薬）→神経症・うつ病における不安・緊張、心身症における身体症候並びに不安・緊張・抑うつ…",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「神経症・うつ病における不安・緊張、心身症における身体症候並びに不安・緊張・抑うつ及び睡眠障害、麻酔前投薬」です（クイック概要は jp-lic-20261201o-bromazepam-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：レキソタン錠1（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00053019）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00053019",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：ブロマゼパム坐剤3mg「サンド」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068431）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068431",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-bromperidol-1",
+   "drug": "bromperidol",
+   "file": "bromperidol.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 統合失調症治療薬、ドパミン D2 受容体拮抗薬 |",
+   "replacement": "| 既存適応症 | 統合失調症 |",
+   "summary": "クイック概要「既存適応症」：統合失調症治療薬、ドパミン D2 受容体拮抗薬→統合失調症",
+   "note": "訂正：添付文書（ブロムペリドール錠1mg「サワイ」）の効能・効果は「統合失調症」です。「統合失調症治療薬、ドパミン D2 受容体拮抗薬」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：ブロムペリドール錠1mg「サワイ」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00061638）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00061638",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-bromperidol-2",
+   "drug": "bromperidol",
+   "file": "bromperidol.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：統合失調症治療薬、ドパミン D2 受容体拮抗薬",
+   "replacement": "既存適応症：統合失調症",
+   "summary": "ページ説明（description）の既存適応症：統合失調症治療薬、ドパミン D2 受容体拮抗薬→統合失調症",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「統合失調症」です（クイック概要は jp-lic-20261201o-bromperidol-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：ブロムペリドール錠1mg「サワイ」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00061638）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00061638",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-candesartan-1",
+   "drug": "candesartan",
+   "file": "candesartan.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 血圧降下薬、アンジオテンシンII受容体拮抗薬 |",
+   "replacement": "| 既存適応症 | 高血圧症、腎実質性高血圧症、慢性心不全（軽症〜中等症、アンジオテンシン変換酵素阻害剤の投与が適切でない場合） |",
+   "summary": "クイック概要「既存適応症」：血圧降下薬、アンジオテンシンII受容体拮抗薬→高血圧症、腎実質性高血圧症、慢性心不全（軽症〜中等症、アンジオテンシン変換酵素阻…",
+   "note": "訂正：添付文書（ブロプレス錠2）の効能・効果は「高血圧症、腎実質性高血圧症、慢性心不全（軽症〜中等症、アンジオテンシン変換酵素阻害剤の投与が適切でない場合）」です。「血圧降下薬、アンジオテンシンII受容体拮抗薬」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：ブロプレス錠2（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00045318）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00045318",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-candesartan-2",
+   "drug": "candesartan",
+   "file": "candesartan.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：血圧降下薬、アンジオテンシンII受容体拮抗薬",
+   "replacement": "既存適応症：高血圧症、腎実質性高血圧症、慢性心不全（軽症〜中等症）",
+   "summary": "ページ説明（description）の既存適応症：血圧降下薬、アンジオテンシンII受容体拮抗薬→高血圧症、腎実質性高血圧症、慢性心不全（軽症〜中等症）",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「高血圧症、腎実質性高血圧症、慢性心不全（軽症〜中等症）」です（クイック概要は jp-lic-20261201o-candesartan-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：ブロプレス錠2（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00045318）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00045318",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-carbamazepine-1",
+   "drug": "carbamazepine",
+   "file": "carbamazepine.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 躁病、躁うつ病の躁状態、統合失調症、三叉神経痛（鎮痛薬・抗てんかん薬） |",
+   "replacement": "| 既存適応症 | 精神運動発作、てんかん性格及びてんかんに伴う精神障害、てんかんの痙攣発作（強直間代発作）、躁病・躁うつ病の躁状態・統合失調症の興奮状態、三叉神経痛 |",
+   "summary": "クイック概要「既存適応症」：躁病、躁うつ病の躁状態、統合失調症、三叉神経痛（鎮痛薬・抗てんかん薬）→精神運動発作、てんかん性格及びてんかんに伴う精神障害、てんかんの痙攣発作（強直間…",
+   "note": "訂正：添付文書（テグレトール錠100mg）の効能・効果は「精神運動発作、てんかん性格及びてんかんに伴う精神障害、てんかんの痙攣発作（強直間代発作）、躁病・躁うつ病の躁状態・統合失調症の興奮状態、三叉神経痛」です。「躁病、躁うつ病の躁状態、統合失調症、三叉神経痛（鎮痛薬・抗てんかん薬）」は効能・効果の一部しか載せていないか、薬効分類名を含んでいます（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名を含み効能・効果の一部になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：テグレトール錠100mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00050240）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050240",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-carbamazepine-2",
+   "drug": "carbamazepine",
+   "file": "carbamazepine.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：躁病、躁うつ病の躁状態、統合失調症、三叉神経痛（鎮痛薬・抗てんかん薬）",
+   "replacement": "既存適応症：てんかん（精神運動発作、強直間代発作等）、躁病・躁うつ病の躁状態・統合失調症の興奮状態、三叉神経痛",
+   "summary": "ページ説明（description）の既存適応症：躁病、躁うつ病の躁状態、統合失調症、三叉神経痛（鎮痛薬・抗てんかん薬）→てんかん（精神運動発作、強直間代発作等）、躁病・躁うつ病の躁状態・統合失調症の興…",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「てんかん（精神運動発作、強直間代発作等）、躁病・躁うつ病の躁状態・統合失調症の興奮状態、三叉神経痛」です（クイック概要は jp-lic-20261201o-carbamazepine-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：テグレトール錠100mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00050240）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050240",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-carvedilol-1",
+   "drug": "carvedilol",
+   "file": "carvedilol.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 本態性高血圧症、狭心症、拡張型心筋症、頻脈性心房細動（血圧降下薬、α1β遮断薬） |",
+   "replacement": "| 既存適応症 | 本態性高血圧症（軽症〜中等症）、腎実質性高血圧症、狭心症、虚血性心疾患又は拡張型心筋症に基づく慢性心不全、頻脈性心房細動 |",
+   "summary": "クイック概要「既存適応症」：本態性高血圧症、狭心症、拡張型心筋症、頻脈性心房細動（血圧降下薬、α1β遮断薬）→本態性高血圧症（軽症〜中等症）、腎実質性高血圧症、狭心症、虚血性心疾患又は拡張型…",
+   "note": "訂正：添付文書（アーチスト錠1.25mg）の効能・効果は「本態性高血圧症（軽症〜中等症）、腎実質性高血圧症、狭心症、虚血性心疾患又は拡張型心筋症に基づく慢性心不全、頻脈性心房細動」です。「本態性高血圧症、狭心症、拡張型心筋症、頻脈性心房細動（血圧降下薬、α1β遮断薬）」は効能・効果の一部しか載せていないか、薬効分類名を含んでいます（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名を含み効能・効果の一部になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：アーチスト錠1.25mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00049146）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00049146",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-carvedilol-2",
+   "drug": "carvedilol",
+   "file": "carvedilol.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：本態性高血圧症、狭心症、拡張型心筋症、頻脈性心房細動（血圧降下薬、α1β遮断薬）",
+   "replacement": "既存適応症：本態性高血圧症（軽症〜中等症）、腎実質性高血圧症、狭心症、虚血性心疾患又は拡張型心筋症に基づく慢性心不全、頻脈性心房細動",
+   "summary": "ページ説明（description）の既存適応症：本態性高血圧症、狭心症、拡張型心筋症、頻脈性心房細動（血圧降下薬、α1β遮断薬）→本態性高血圧症（軽症〜中等症）、腎実質性高血圧症、狭心症、虚血性心疾患又は拡張型…",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「本態性高血圧症（軽症〜中等症）、腎実質性高血圧症、狭心症、虚血性心疾患又は拡張型心筋症に基づく慢性心不全、頻脈性心房細動」です（クイック概要は jp-lic-20261201o-carvedilol-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：アーチスト錠1.25mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00049146）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00049146",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-clopidogrel-1",
+   "drug": "clopidogrel",
+   "file": "clopidogrel.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 抗凝固薬、血小板凝集抑制薬、P2Y12阻害薬 |",
+   "replacement": "| 既存適応症 | 虚血性脳血管障害（心原性脳塞栓症を除く）後の再発抑制、経皮的冠動脈形成術（PCI）が適用される虚血性心疾患（急性冠症候群、安定狭心症、陳旧性心筋梗塞）、末梢動脈疾患における血栓・塞栓形成の抑制 |",
+   "summary": "クイック概要「既存適応症」：抗凝固薬、血小板凝集抑制薬、P2Y12阻害薬→虚血性脳血管障害（心原性脳塞栓症を除く）後の再発抑制、経皮的冠動脈形成術（PCI…",
+   "note": "訂正：添付文書（プラビックス錠25mg）の効能・効果は「虚血性脳血管障害（心原性脳塞栓症を除く）後の再発抑制、経皮的冠動脈形成術（PCI）が適用される虚血性心疾患（急性冠症候群、安定狭心症、陳旧性心筋梗塞）、末梢動脈疾患における血栓・塞栓形成の抑制」です。「抗凝固薬、血小板凝集抑制薬、P2Y12阻害薬」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：プラビックス錠25mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051398）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051398",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-clopidogrel-2",
+   "drug": "clopidogrel",
+   "file": "clopidogrel.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：抗凝固薬、血小板凝集抑制薬、P2Y12阻害薬",
+   "replacement": "既存適応症：虚血性脳血管障害後の再発抑制、PCIが適用される虚血性心疾患、末梢動脈疾患における血栓・塞栓形成の抑制",
+   "summary": "ページ説明（description）の既存適応症：抗凝固薬、血小板凝集抑制薬、P2Y12阻害薬→虚血性脳血管障害後の再発抑制、PCIが適用される虚血性心疾患、末梢動脈疾患におけ…",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「虚血性脳血管障害後の再発抑制、PCIが適用される虚血性心疾患、末梢動脈疾患における血栓・塞栓形成の抑制」です（クイック概要は jp-lic-20261201o-clopidogrel-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：プラビックス錠25mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051398）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051398",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-cyanocobalamin-1",
+   "drug": "cyanocobalamin",
+   "file": "cyanocobalamin.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 貧血治療薬、造血薬、ビタミンB12補充薬（甲状腺機能亢進症、広節裂頭条虫症に関連） |",
+   "replacement": "| 既存適応症 | 注射剤：ビタミンB12欠乏症の予防及び治療、巨赤芽球性貧血、広節裂頭条虫症、悪性貧血に伴う神経障害など／点眼液：調節性眼精疲労における微動調節の改善 |",
+   "summary": "クイック概要「既存適応症」：貧血治療薬、造血薬、ビタミンB12補充薬（甲状腺機能亢進症、広節裂頭条虫症に関連…→注射剤：ビタミンB12欠乏症の予防及び治療、巨赤芽球性貧血、広節裂頭条虫症、悪性…",
+   "note": "訂正：添付文書（シアノコバラミン注1000μg「NP」、サンコバ点眼液0.02％）の効能・効果は「注射剤：ビタミンB12欠乏症の予防及び治療、巨赤芽球性貧血、広節裂頭条虫症、悪性貧血に伴う神経障害など／点眼液：調節性眼精疲労における微動調節の改善」です。「貧血治療薬、造血薬、ビタミンB12補充薬（甲状腺機能亢進症、広節裂頭条虫症に関連）」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：シアノコバラミン注1000μg「NP」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00063128）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00063128",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：サンコバ点眼液0.02％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00053103）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00053103",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-cyanocobalamin-2",
+   "drug": "cyanocobalamin",
+   "file": "cyanocobalamin.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：貧血治療薬、造血薬、ビタミンB12補充薬（甲状腺機能亢進症、広節裂頭条虫症に関連）",
+   "replacement": "既存適応症：ビタミンB12欠乏症、巨赤芽球性貧血など（注射剤）、調節性眼精疲労における微動調節の改善（点眼液）",
+   "summary": "ページ説明（description）の既存適応症：貧血治療薬、造血薬、ビタミンB12補充薬（甲状腺機能亢進症、広節裂頭条虫症に関連…→ビタミンB12欠乏症、巨赤芽球性貧血など（注射剤）、調節性眼精疲労における微動調…",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「ビタミンB12欠乏症、巨赤芽球性貧血など（注射剤）、調節性眼精疲労における微動調節の改善（点眼液）」です（クイック概要は jp-lic-20261201o-cyanocobalamin-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：シアノコバラミン注1000μg「NP」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00063128）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00063128",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：サンコバ点眼液0.02％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00053103）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00053103",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-dextromethorphan-1",
+   "drug": "dextromethorphan",
+   "file": "dextromethorphan.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 鎮咳薬（気管支拡張症） |",
+   "replacement": "| 既存適応症 | 感冒、急性・慢性気管支炎、気管支拡張症、肺炎、肺結核、上気道炎に伴う咳嗽、気管支造影術および気管支鏡検査時の咳嗽 |",
+   "summary": "クイック概要「既存適応症」：鎮咳薬（気管支拡張症）→感冒、急性・慢性気管支炎、気管支拡張症、肺炎、肺結核、上気道炎に伴う咳嗽、気管支…",
+   "note": "訂正：添付文書（メジコン錠15mg）の効能・効果は「感冒、急性・慢性気管支炎、気管支拡張症、肺炎、肺結核、上気道炎に伴う咳嗽、気管支造影術および気管支鏡検査時の咳嗽」です。「鎮咳薬（気管支拡張症）」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：メジコン錠15mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00052400）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052400",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-dextromethorphan-2",
+   "drug": "dextromethorphan",
+   "file": "dextromethorphan.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：鎮咳薬（気管支拡張症）",
+   "replacement": "既存適応症：感冒、気管支炎、気管支拡張症、肺炎、上気道炎などに伴う咳嗽",
+   "summary": "ページ説明（description）の既存適応症：鎮咳薬（気管支拡張症）→感冒、気管支炎、気管支拡張症、肺炎、上気道炎などに伴う咳嗽",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「感冒、気管支炎、気管支拡張症、肺炎、上気道炎などに伴う咳嗽」です（クイック概要は jp-lic-20261201o-dextromethorphan-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：メジコン錠15mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00052400）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052400",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-diclofenac-1",
+   "drug": "diclofenac",
+   "file": "diclofenac.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 鎮痛薬、抗炎症薬、解熱薬、シクロオキシゲナーゼ阻害薬 |",
+   "replacement": "| 既存適応症 | 内服・坐剤：関節リウマチ、変形性関節症、腰痛症などの鎮痛・消炎、手術後の鎮痛・消炎、急性上気道炎の解熱・鎮痛／外用剤：変形性関節症、肩関節周囲炎、腱・腱鞘炎、筋肉痛、外傷後の腫脹・疼痛などの鎮痛・消炎／点眼液：白内障手術時の術後炎症症状、術中・術後合併症の防止 |",
+   "summary": "クイック概要「既存適応症」：鎮痛薬、抗炎症薬、解熱薬、シクロオキシゲナーゼ阻害薬→内服・坐剤：関節リウマチ、変形性関節症、腰痛症などの鎮痛・消炎、手術後の鎮痛・消…",
+   "note": "訂正：添付文書（ボルタレン錠25mg、ボルタレンサポ12.5mg、ボルタレンゲル1％ほか）の効能・効果は「内服・坐剤：関節リウマチ、変形性関節症、腰痛症などの鎮痛・消炎、手術後の鎮痛・消炎、急性上気道炎の解熱・鎮痛／外用剤：変形性関節症、肩関節周囲炎、腱・腱鞘炎、筋肉痛、外傷後の腫脹・疼痛などの鎮痛・消炎／点眼液：白内障手術時の術後炎症症状、術中・術後合併症の防止」です。「鎮痛薬、抗炎症薬、解熱薬、シクロオキシゲナーゼ阻害薬」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：ボルタレン錠25mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055113）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055113",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：ボルタレンサポ12.5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00003840）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00003840",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：ボルタレンゲル1％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055125）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055125",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：ジクロード点眼液0.1％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00052683）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052683",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-diclofenac-2",
+   "drug": "diclofenac",
+   "file": "diclofenac.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：鎮痛薬、抗炎症薬、解熱薬、シクロオキシゲナーゼ阻害薬",
+   "replacement": "既存適応症：関節リウマチ、変形性関節症、腰痛症、手術後などの鎮痛・消炎、急性上気道炎の解熱・鎮痛、白内障手術時の炎症防止（点眼）",
+   "summary": "ページ説明（description）の既存適応症：鎮痛薬、抗炎症薬、解熱薬、シクロオキシゲナーゼ阻害薬→関節リウマチ、変形性関節症、腰痛症、手術後などの鎮痛・消炎、急性上気道炎の解熱・…",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「関節リウマチ、変形性関節症、腰痛症、手術後などの鎮痛・消炎、急性上気道炎の解熱・鎮痛、白内障手術時の炎症防止（点眼）」です（クイック概要は jp-lic-20261201o-diclofenac-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：ボルタレン錠25mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055113）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055113",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：ボルタレンサポ12.5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00003840）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00003840",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：ボルタレンゲル1％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055125）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055125",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：ジクロード点眼液0.1％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00052683）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052683",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-diphenhydramine-1",
+   "drug": "diphenhydramine",
+   "file": "diphenhydramine.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | アレルギー性鼻炎（抗アレルギー薬、H1 受容体拮抗薬） |",
+   "replacement": "| 既存適応症 | じん麻疹、皮膚疾患に伴うそう痒（湿疹・皮膚炎）、枯草熱、アレルギー性鼻炎、血管運動性鼻炎、急性鼻炎、春季カタルに伴うそう痒（クリーム：じん麻疹、湿疹、小児ストロフルス、皮膚そう痒症、虫さされ） |",
+   "summary": "クイック概要「既存適応症」：アレルギー性鼻炎（抗アレルギー薬、H1 受容体拮抗薬）→じん麻疹、皮膚疾患に伴うそう痒（湿疹・皮膚炎）、枯草熱、アレルギー性鼻炎、血管運…",
+   "note": "訂正：添付文書（レスタミンコーワ錠10mg、ジフェンヒドラミン塩酸塩注10mg「日新」、レスタミンコーワクリーム1％）の効能・効果は「じん麻疹、皮膚疾患に伴うそう痒（湿疹・皮膚炎）、枯草熱、アレルギー性鼻炎、血管運動性鼻炎、急性鼻炎、春季カタルに伴うそう痒（クリーム：じん麻疹、湿疹、小児ストロフルス、皮膚そう痒症、虫さされ）」です。「アレルギー性鼻炎（抗アレルギー薬、H1 受容体拮抗薬）」は効能・効果の一部しか載せていないか、薬効分類名を含んでいます（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名を含み効能・効果の一部になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：レスタミンコーワ錠10mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00056340）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00056340",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：ジフェンヒドラミン塩酸塩注10mg「日新」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00065651）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00065651",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：レスタミンコーワクリーム1％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055011）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055011",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-diphenhydramine-2",
+   "drug": "diphenhydramine",
+   "file": "diphenhydramine.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：アレルギー性鼻炎（抗アレルギー薬、H1 受容体拮抗薬）",
+   "replacement": "既存適応症：じん麻疹、皮膚疾患に伴うそう痒、枯草熱、アレルギー性鼻炎、血管運動性鼻炎など",
+   "summary": "ページ説明（description）の既存適応症：アレルギー性鼻炎（抗アレルギー薬、H1 受容体拮抗薬）→じん麻疹、皮膚疾患に伴うそう痒、枯草熱、アレルギー性鼻炎、血管運動性鼻炎など",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「じん麻疹、皮膚疾患に伴うそう痒、枯草熱、アレルギー性鼻炎、血管運動性鼻炎など」です（クイック概要は jp-lic-20261201o-diphenhydramine-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：レスタミンコーワ錠10mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00056340）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00056340",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：ジフェンヒドラミン塩酸塩注10mg「日新」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00065651）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00065651",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：レスタミンコーワクリーム1％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055011）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055011",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-droxidopa-1",
+   "drug": "droxidopa",
+   "file": "droxidopa.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | パーキンソン病治療薬、ノルアドレナリン補充薬（パーキンソン病、シャイ・ドレーガー症候群、家族性アミロイドポリニューロパチー） |",
+   "replacement": "| 既存適応症 | パーキンソン病（Yahr重症度ステージIII）におけるすくみ足、たちくらみの改善、シャイドレーガー症候群・家族性アミロイドポリニューロパチーにおける起立性低血圧、失神、たちくらみの改善、起立性低血圧を伴う血液透析患者のめまい・ふらつき・たちくらみ、倦怠感、脱力感の改善 |",
+   "summary": "クイック概要「既存適応症」：パーキンソン病治療薬、ノルアドレナリン補充薬（パーキンソン病、シャイ・ドレーガー…→パーキンソン病（Yahr重症度ステージIII）におけるすくみ足、たちくらみの改善…",
+   "note": "訂正：添付文書（ドプスOD錠100mg）の効能・効果は「パーキンソン病（Yahr重症度ステージIII）におけるすくみ足、たちくらみの改善、シャイドレーガー症候群・家族性アミロイドポリニューロパチーにおける起立性低血圧、失神、たちくらみの改善、起立性低血圧を伴う血液透析患者のめまい・ふらつき・たちくらみ、倦怠感、脱力感の改善」です。「パーキンソン病治療薬、ノルアドレナリン補充薬（パーキンソン病、シャイ・ドレーガー症候群、家族性アミロイドポリニューロパチー）」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：ドプスOD錠100mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00072087）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00072087",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-droxidopa-2",
+   "drug": "droxidopa",
+   "file": "droxidopa.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：パーキンソン病治療薬、ノルアドレナリン補充薬（パーキンソン病、シャイ・ドレーガー症候群、家族性アミロイドポリニューロパチー）",
+   "replacement": "既存適応症：パーキンソン病におけるすくみ足・たちくらみ、シャイドレーガー症候群等における起立性低血圧、透析患者の起立性低血圧に伴う症状の改善",
+   "summary": "ページ説明（description）の既存適応症：パーキンソン病治療薬、ノルアドレナリン補充薬（パーキンソン病、シャイ・ドレーガー…→パーキンソン病におけるすくみ足・たちくらみ、シャイドレーガー症候群等における起立…",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「パーキンソン病におけるすくみ足・たちくらみ、シャイドレーガー症候群等における起立性低血圧、透析患者の起立性低血圧に伴う症状の改善」です（クイック概要は jp-lic-20261201o-droxidopa-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：ドプスOD錠100mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00072087）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00072087",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-duloxetine-1",
+   "drug": "duloxetine",
+   "file": "duloxetine.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 抗うつ薬、セロトニン・ノルアドレナリン再取り込み阻害薬 |",
+   "replacement": "| 既存適応症 | うつ病・うつ状態、糖尿病性神経障害・線維筋痛症・慢性腰痛症・変形性関節症に伴う疼痛 |",
+   "summary": "クイック概要「既存適応症」：抗うつ薬、セロトニン・ノルアドレナリン再取り込み阻害薬→うつ病・うつ状態、糖尿病性神経障害・線維筋痛症・慢性腰痛症・変形性関節症に伴う疼…",
+   "note": "訂正：添付文書（サインバルタカプセル20mg）の効能・効果は「うつ病・うつ状態、糖尿病性神経障害・線維筋痛症・慢性腰痛症・変形性関節症に伴う疼痛」です。「抗うつ薬、セロトニン・ノルアドレナリン再取り込み阻害薬」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：サインバルタカプセル20mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00058451）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00058451",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-duloxetine-2",
+   "drug": "duloxetine",
+   "file": "duloxetine.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：抗うつ薬、セロトニン・ノルアドレナリン再取り込み阻害薬",
+   "replacement": "既存適応症：うつ病・うつ状態、糖尿病性神経障害・線維筋痛症・慢性腰痛症・変形性関節症に伴う疼痛",
+   "summary": "ページ説明（description）の既存適応症：抗うつ薬、セロトニン・ノルアドレナリン再取り込み阻害薬→うつ病・うつ状態、糖尿病性神経障害・線維筋痛症・慢性腰痛症・変形性関節症に伴う疼…",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「うつ病・うつ状態、糖尿病性神経障害・線維筋痛症・慢性腰痛症・変形性関節症に伴う疼痛」です（クイック概要は jp-lic-20261201o-duloxetine-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：サインバルタカプセル20mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00058451）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00058451",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-dutasteride-1",
+   "drug": "dutasteride",
+   "file": "dutasteride.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 前立腺肥大症治療薬、抗アンドロゲン薬、5α還元酵素阻害薬 |",
+   "replacement": "| 既存適応症 | 前立腺肥大症 |",
+   "summary": "クイック概要「既存適応症」：前立腺肥大症治療薬、抗アンドロゲン薬、5α還元酵素阻害薬→前立腺肥大症",
+   "note": "訂正：添付文書（アボルブカプセル0.5mg）の効能・効果は「前立腺肥大症」です。「前立腺肥大症治療薬、抗アンドロゲン薬、5α還元酵素阻害薬」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：アボルブカプセル0.5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057014）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057014",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-dutasteride-2",
+   "drug": "dutasteride",
+   "file": "dutasteride.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：前立腺肥大症治療薬、抗アンドロゲン薬、5α還元酵素阻害薬",
+   "replacement": "既存適応症：前立腺肥大症",
+   "summary": "ページ説明（description）の既存適応症：前立腺肥大症治療薬、抗アンドロゲン薬、5α還元酵素阻害薬→前立腺肥大症",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「前立腺肥大症」です（クイック概要は jp-lic-20261201o-dutasteride-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：アボルブカプセル0.5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057014）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057014",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-ebastine-1",
+   "drug": "ebastine",
+   "file": "ebastine.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | アレルギー性鼻炎（抗アレルギー薬・鎮痒薬・H1受容体拮抗薬） |",
+   "replacement": "| 既存適応症 | 蕁麻疹、湿疹・皮膚炎、痒疹、皮膚そう痒症、アレルギー性鼻炎 |",
+   "summary": "クイック概要「既存適応症」：アレルギー性鼻炎（抗アレルギー薬・鎮痒薬・H1受容体拮抗薬）→蕁麻疹、湿疹・皮膚炎、痒疹、皮膚そう痒症、アレルギー性鼻炎",
+   "note": "訂正：添付文書（エバステル錠10mg）の効能・効果は「蕁麻疹、湿疹・皮膚炎、痒疹、皮膚そう痒症、アレルギー性鼻炎」です。「アレルギー性鼻炎（抗アレルギー薬・鎮痒薬・H1受容体拮抗薬）」は効能・効果の一部しか載せていないか、薬効分類名を含んでいます（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名を含み効能・効果の一部になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：エバステル錠10mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00071611）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00071611",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-ebastine-2",
+   "drug": "ebastine",
+   "file": "ebastine.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：アレルギー性鼻炎（抗アレルギー薬・鎮痒薬・H1受容体拮抗薬）",
+   "replacement": "既存適応症：蕁麻疹、湿疹・皮膚炎、痒疹、皮膚そう痒症、アレルギー性鼻炎",
+   "summary": "ページ説明（description）の既存適応症：アレルギー性鼻炎（抗アレルギー薬・鎮痒薬・H1受容体拮抗薬）→蕁麻疹、湿疹・皮膚炎、痒疹、皮膚そう痒症、アレルギー性鼻炎",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「蕁麻疹、湿疹・皮膚炎、痒疹、皮膚そう痒症、アレルギー性鼻炎」です（クイック概要は jp-lic-20261201o-ebastine-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：エバステル錠10mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00071611）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00071611",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-entacapone-1",
+   "drug": "entacapone",
+   "file": "entacapone.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | パーキンソン病（COMT 阻害薬、抗ジスキネジア） |",
+   "replacement": "| 既存適応症 | レボドパ・カルビドパ又はレボドパ・ベンセラジド塩酸塩との併用によるパーキンソン病における症状の日内変動（wearing-off現象）の改善 |",
+   "summary": "クイック概要「既存適応症」：パーキンソン病（COMT 阻害薬、抗ジスキネジア）→レボドパ・カルビドパ又はレボドパ・ベンセラジド塩酸塩との併用によるパーキンソン病…",
+   "note": "訂正：添付文書（コムタン錠100mg）の効能・効果は「レボドパ・カルビドパ又はレボドパ・ベンセラジド塩酸塩との併用によるパーキンソン病における症状の日内変動（wearing-off現象）の改善」です。「パーキンソン病（COMT 阻害薬、抗ジスキネジア）」は効能・効果の一部しか載せていないか、薬効分類名を含んでいます（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名を含み効能・効果の一部になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：コムタン錠100mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00052766）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052766",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-entacapone-2",
+   "drug": "entacapone",
+   "file": "entacapone.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：パーキンソン病（COMT 阻害薬、抗ジスキネジア）",
+   "replacement": "既存適応症：レボドパ製剤との併用によるパーキンソン病における症状の日内変動（wearing-off現象）の改善",
+   "summary": "ページ説明（description）の既存適応症：パーキンソン病（COMT 阻害薬、抗ジスキネジア）→レボドパ製剤との併用によるパーキンソン病における症状の日内変動（wearing-…",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「レボドパ製剤との併用によるパーキンソン病における症状の日内変動（wearing-off現象）の改善」です（クイック概要は jp-lic-20261201o-entacapone-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：コムタン錠100mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00052766）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052766",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-erythromycin-1",
+   "drug": "erythromycin",
+   "file": "erythromycin.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 抗生物質（タンパク質合成阻害薬）：淋菌感染症、軟性下疳、梅毒、性病性リンパ肉芽腫、猩紅熱、ジフテリア、百日咳、破傷風、ガス壊疽、アメーバ赤痢 |",
+   "replacement": "| 既存適応症 | 本剤感性菌による表在性・深在性皮膚感染症、扁桃炎、肺炎、腎盂腎炎、尿道炎、淋菌感染症、梅毒、子宮内感染、中耳炎、猩紅熱、ジフテリア、百日咳など（錠剤はほかに軟性下疳、破傷風など） |",
+   "summary": "クイック概要「既存適応症」：抗生物質（タンパク質合成阻害薬）：淋菌感染症、軟性下疳、梅毒、性病性リンパ肉芽腫…→本剤感性菌による表在性・深在性皮膚感染症、扁桃炎、肺炎、腎盂腎炎、尿道炎、淋菌感…",
+   "note": "訂正：添付文書（エリスロシン錠100mg、エリスロシンドライシロップ10％、エリスロシン点滴静注用500mg）の効能・効果は「本剤感性菌による表在性・深在性皮膚感染症、扁桃炎、肺炎、腎盂腎炎、尿道炎、淋菌感染症、梅毒、子宮内感染、中耳炎、猩紅熱、ジフテリア、百日咳など（錠剤はほかに軟性下疳、破傷風など）」です。「抗生物質（タンパク質合成阻害薬）：淋菌感染症、軟性下疳、梅毒、性病性リンパ肉芽腫、猩紅熱、ジフテリア、百日咳、破傷風、ガス壊疽、アメーバ赤痢」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：エリスロシン錠100mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00049486）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00049486",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：エリスロシンドライシロップ10％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068356）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068356",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：エリスロシン点滴静注用500mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057097）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057097",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-erythromycin-2",
+   "drug": "erythromycin",
+   "file": "erythromycin.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：抗生物質（タンパク質合成阻害薬）：淋菌感染症、軟性下疳、梅毒、性病性リンパ肉芽腫、猩紅熱、ジフテリア、百日咳、破傷風、ガス壊疽、アメーバ赤痢",
+   "replacement": "既存適応症：本剤感性菌による皮膚感染症、肺炎、尿道炎、淋菌感染症、梅毒、中耳炎、ジフテリア、百日咳など",
+   "summary": "ページ説明（description）の既存適応症：抗生物質（タンパク質合成阻害薬）：淋菌感染症、軟性下疳、梅毒、性病性リンパ肉芽腫…→本剤感性菌による皮膚感染症、肺炎、尿道炎、淋菌感染症、梅毒、中耳炎、ジフテリア、…",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「本剤感性菌による皮膚感染症、肺炎、尿道炎、淋菌感染症、梅毒、中耳炎、ジフテリア、百日咳など」です（クイック概要は jp-lic-20261201o-erythromycin-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：エリスロシン錠100mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00049486）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00049486",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：エリスロシンドライシロップ10％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068356）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068356",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：エリスロシン点滴静注用500mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057097）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057097",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-etodolac-1",
+   "drug": "etodolac",
+   "file": "etodolac.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 鎮痛薬、抗炎症薬、シクロオキシゲナーゼ2阻害薬（関節リウマチ） |",
+   "replacement": "| 既存適応症 | 関節リウマチ、変形性関節症、腰痛症、肩関節周囲炎、頸腕症候群、腱鞘炎の消炎・鎮痛、手術後並びに外傷後の消炎・鎮痛 |",
+   "summary": "クイック概要「既存適応症」：鎮痛薬、抗炎症薬、シクロオキシゲナーゼ2阻害薬（関節リウマチ）→関節リウマチ、変形性関節症、腰痛症、肩関節周囲炎、頸腕症候群、腱鞘炎の消炎・鎮痛…",
+   "note": "訂正：添付文書（ハイペン錠100mg）の効能・効果は「関節リウマチ、変形性関節症、腰痛症、肩関節周囲炎、頸腕症候群、腱鞘炎の消炎・鎮痛、手術後並びに外傷後の消炎・鎮痛」です。「鎮痛薬、抗炎症薬、シクロオキシゲナーゼ2阻害薬（関節リウマチ）」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：ハイペン錠100mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00006208）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00006208",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-etodolac-2",
+   "drug": "etodolac",
+   "file": "etodolac.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：鎮痛薬、抗炎症薬、シクロオキシゲナーゼ2阻害薬（関節リウマチ）",
+   "replacement": "既存適応症：関節リウマチ、変形性関節症、腰痛症、肩関節周囲炎、頸腕症候群、腱鞘炎の消炎・鎮痛、手術後並びに外傷後の消炎・鎮痛",
+   "summary": "ページ説明（description）の既存適応症：鎮痛薬、抗炎症薬、シクロオキシゲナーゼ2阻害薬（関節リウマチ）→関節リウマチ、変形性関節症、腰痛症、肩関節周囲炎、頸腕症候群、腱鞘炎の消炎・鎮痛…",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「関節リウマチ、変形性関節症、腰痛症、肩関節周囲炎、頸腕症候群、腱鞘炎の消炎・鎮痛、手術後並びに外傷後の消炎・鎮痛」です（クイック概要は jp-lic-20261201o-etodolac-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：ハイペン錠100mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00006208）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00006208",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-felbinac-1",
+   "drug": "felbinac",
+   "file": "felbinac.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 鎮痛薬、抗炎症薬、シクロオキシゲナーゼ阻害薬 |",
+   "replacement": "| 既存適応症 | 変形性関節症、肩関節周囲炎、腱・腱鞘炎、腱周囲炎、上腕骨上顆炎（テニス肘等）、筋肉痛、外傷後の腫脹・疼痛の鎮痛・消炎 |",
+   "summary": "クイック概要「既存適応症」：鎮痛薬、抗炎症薬、シクロオキシゲナーゼ阻害薬→変形性関節症、肩関節周囲炎、腱・腱鞘炎、腱周囲炎、上腕骨上顆炎（テニス肘等）、筋…",
+   "note": "訂正：添付文書（セルタッチパップ70）の効能・効果は「変形性関節症、肩関節周囲炎、腱・腱鞘炎、腱周囲炎、上腕骨上顆炎（テニス肘等）、筋肉痛、外傷後の腫脹・疼痛の鎮痛・消炎」です。「鎮痛薬、抗炎症薬、シクロオキシゲナーゼ阻害薬」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：セルタッチパップ70（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00070672）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00070672",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-felbinac-2",
+   "drug": "felbinac",
+   "file": "felbinac.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：鎮痛薬、抗炎症薬、シクロオキシゲナーゼ阻害薬",
+   "replacement": "既存適応症：変形性関節症、肩関節周囲炎、腱・腱鞘炎、筋肉痛、外傷後の腫脹・疼痛などの鎮痛・消炎",
+   "summary": "ページ説明（description）の既存適応症：鎮痛薬、抗炎症薬、シクロオキシゲナーゼ阻害薬→変形性関節症、肩関節周囲炎、腱・腱鞘炎、筋肉痛、外傷後の腫脹・疼痛などの鎮痛・消…",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「変形性関節症、肩関節周囲炎、腱・腱鞘炎、筋肉痛、外傷後の腫脹・疼痛などの鎮痛・消炎」です（クイック概要は jp-lic-20261201o-felbinac-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：セルタッチパップ70（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00070672）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00070672",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-fexofenadine-1",
+   "drug": "fexofenadine",
+   "file": "fexofenadine.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | アレルギー性鼻炎、アトピー性皮膚炎（抗アレルギー薬、H1 受容体拮抗薬） |",
+   "replacement": "| 既存適応症 | アレルギー性鼻炎、蕁麻疹、皮膚疾患（湿疹・皮膚炎、皮膚そう痒症、アトピー性皮膚炎）に伴うそう痒 |",
+   "summary": "クイック概要「既存適応症」：アレルギー性鼻炎、アトピー性皮膚炎（抗アレルギー薬、H1 受容体拮抗薬）→アレルギー性鼻炎、蕁麻疹、皮膚疾患（湿疹・皮膚炎、皮膚そう痒症、アトピー性皮膚炎…",
+   "note": "訂正：添付文書（アレグラ錠30mg）の効能・効果は「アレルギー性鼻炎、蕁麻疹、皮膚疾患（湿疹・皮膚炎、皮膚そう痒症、アトピー性皮膚炎）に伴うそう痒」です。「アレルギー性鼻炎、アトピー性皮膚炎（抗アレルギー薬、H1 受容体拮抗薬）」は効能・効果の一部しか載せていないか、薬効分類名を含んでいます（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名を含み効能・効果の一部になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：アレグラ錠30mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00070823）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00070823",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-fexofenadine-2",
+   "drug": "fexofenadine",
+   "file": "fexofenadine.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：アレルギー性鼻炎、アトピー性皮膚炎（抗アレルギー薬、H1 受容体拮抗薬）",
+   "replacement": "既存適応症：アレルギー性鼻炎、蕁麻疹、皮膚疾患（湿疹・皮膚炎、皮膚そう痒症、アトピー性皮膚炎）に伴うそう痒",
+   "summary": "ページ説明（description）の既存適応症：アレルギー性鼻炎、アトピー性皮膚炎（抗アレルギー薬、H1 受容体拮抗薬）→アレルギー性鼻炎、蕁麻疹、皮膚疾患（湿疹・皮膚炎、皮膚そう痒症、アトピー性皮膚炎…",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「アレルギー性鼻炎、蕁麻疹、皮膚疾患（湿疹・皮膚炎、皮膚そう痒症、アトピー性皮膚炎）に伴うそう痒」です（クイック概要は jp-lic-20261201o-fexofenadine-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：アレグラ錠30mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00070823）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00070823",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-fluticasone-1",
+   "drug": "fluticasone",
+   "file": "fluticasone.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 承認適応症の文言は未取得（製品は点鼻液・吸入剤） |",
+   "replacement": "| 既存適応症 | アレルギー性鼻炎（プロピオン酸エステル点鼻液は血管運動性鼻炎も） |",
+   "summary": "クイック概要「既存適応症」：承認適応症の文言は未取得（製品は点鼻液・吸入剤）→アレルギー性鼻炎（プロピオン酸エステル点鼻液は血管運動性鼻炎も）",
+   "note": "訂正：添付文書（アラミスト点鼻液27.5μg56噴霧用、フルチカゾン点鼻液50μg「イセイ」）の効能・効果は「アレルギー性鼻炎（プロピオン酸エステル点鼻液は血管運動性鼻炎も）」です。「承認適応症の文言は未取得（製品は点鼻液・吸入剤）」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：アラミスト点鼻液27.5μg56噴霧用（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00067923）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00067923",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：フルチカゾン点鼻液50μg「イセイ」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068704）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068704",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-fluticasone-2",
+   "drug": "fluticasone",
+   "file": "fluticasone.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：承認適応症の文言は未取得（製品は点鼻液・吸入剤）",
+   "replacement": "既存適応症：アレルギー性鼻炎（プロピオン酸エステル点鼻液は血管運動性鼻炎も）",
+   "summary": "ページ説明（description）の既存適応症：承認適応症の文言は未取得（製品は点鼻液・吸入剤）→アレルギー性鼻炎（プロピオン酸エステル点鼻液は血管運動性鼻炎も）",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「アレルギー性鼻炎（プロピオン酸エステル点鼻液は血管運動性鼻炎も）」です（クイック概要は jp-lic-20261201o-fluticasone-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：アラミスト点鼻液27.5μg56噴霧用（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00067923）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00067923",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：フルチカゾン点鼻液50μg「イセイ」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068704）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068704",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-galantamine-1",
+   "drug": "galantamine",
+   "file": "galantamine.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 認知症治療薬、アセチルコリンエステラーゼ阻害薬 |",
+   "replacement": "| 既存適応症 | 軽度及び中等度のアルツハイマー型認知症における認知症症状の進行抑制 |",
+   "summary": "クイック概要「既存適応症」：認知症治療薬、アセチルコリンエステラーゼ阻害薬→軽度及び中等度のアルツハイマー型認知症における認知症症状の進行抑制",
+   "note": "訂正：添付文書（レミニール錠4mg）の効能・効果は「軽度及び中等度のアルツハイマー型認知症における認知症症状の進行抑制」です。「認知症治療薬、アセチルコリンエステラーゼ阻害薬」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：レミニール錠4mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00059343）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059343",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-galantamine-2",
+   "drug": "galantamine",
+   "file": "galantamine.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：認知症治療薬、アセチルコリンエステラーゼ阻害薬",
+   "replacement": "既存適応症：軽度及び中等度のアルツハイマー型認知症における認知症症状の進行抑制",
+   "summary": "ページ説明（description）の既存適応症：認知症治療薬、アセチルコリンエステラーゼ阻害薬→軽度及び中等度のアルツハイマー型認知症における認知症症状の進行抑制",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「軽度及び中等度のアルツハイマー型認知症における認知症症状の進行抑制」です（クイック概要は jp-lic-20261201o-galantamine-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：レミニール錠4mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00059343）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059343",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-indomethacin-1",
+   "drug": "indomethacin",
+   "file": "indomethacin.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 関節リウマチ、痛風発作（鎮痛薬・抗炎症薬・解熱薬） |",
+   "replacement": "| 既存適応症 | 坐剤：関節リウマチ、変形性関節症の消炎・鎮痛、手術後の炎症及び腫脹の緩解／パップ剤：変形性関節症、肩関節周囲炎、腱・腱鞘炎、筋肉痛、外傷後の腫脹・疼痛などの鎮痛・消炎／静注用：未熟児の動脈管開存症（保存療法が無効の場合） |",
+   "summary": "クイック概要「既存適応症」：関節リウマチ、痛風発作（鎮痛薬・抗炎症薬・解熱薬）→坐剤：関節リウマチ、変形性関節症の消炎・鎮痛、手術後の炎症及び腫脹の緩解／パップ…",
+   "note": "訂正：添付文書（インテバン坐剤25、アコニップパップ70mg、インダシン静注用1mg）の効能・効果は「坐剤：関節リウマチ、変形性関節症の消炎・鎮痛、手術後の炎症及び腫脹の緩解／パップ剤：変形性関節症、肩関節周囲炎、腱・腱鞘炎、筋肉痛、外傷後の腫脹・疼痛などの鎮痛・消炎／静注用：未熟児の動脈管開存症（保存療法が無効の場合）」です。「関節リウマチ、痛風発作（鎮痛薬・抗炎症薬・解熱薬）」は効能・効果の一部しか載せていないか、薬効分類名を含んでいます（2026-12-01 確認）インドメタシンカプセルの添付文書は KEGG MEDICUS で見つからず、要約に含めていません。",
+   "finding": "クイック概要の既存適応症が薬効分類名を含み効能・効果の一部になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：インテバン坐剤25（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00006660）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00006660",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：アコニップパップ70mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055606）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055606",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：インダシン静注用1mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00050597）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050597",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-indomethacin-2",
+   "drug": "indomethacin",
+   "file": "indomethacin.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：関節リウマチ、痛風発作（鎮痛薬・抗炎症薬・解熱薬）",
+   "replacement": "既存適応症：関節リウマチ、変形性関節症などの消炎・鎮痛、手術後の炎症及び腫脹の緩解、未熟児の動脈管開存症（静注用）",
+   "summary": "ページ説明（description）の既存適応症：関節リウマチ、痛風発作（鎮痛薬・抗炎症薬・解熱薬）→関節リウマチ、変形性関節症などの消炎・鎮痛、手術後の炎症及び腫脹の緩解、未熟児の…",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「関節リウマチ、変形性関節症などの消炎・鎮痛、手術後の炎症及び腫脹の緩解、未熟児の動脈管開存症（静注用）」です（クイック概要は jp-lic-20261201o-indomethacin-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：インテバン坐剤25（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00006660）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00006660",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：アコニップパップ70mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055606）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055606",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：インダシン静注用1mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00050597）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050597",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-itopride-1",
+   "drug": "itopride",
+   "file": "itopride.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 消化管運動改善薬、ドパミン受容体拮抗薬 |",
+   "replacement": "| 既存適応症 | 慢性胃炎における消化器症状（腹部膨満感、上腹部痛、食欲不振、胸やけ、悪心、嘔吐） |",
+   "summary": "クイック概要「既存適応症」：消化管運動改善薬、ドパミン受容体拮抗薬→慢性胃炎における消化器症状（腹部膨満感、上腹部痛、食欲不振、胸やけ、悪心、嘔吐）",
+   "note": "訂正：添付文書（ガナトン錠50mg）の効能・効果は「慢性胃炎における消化器症状（腹部膨満感、上腹部痛、食欲不振、胸やけ、悪心、嘔吐）」です。「消化管運動改善薬、ドパミン受容体拮抗薬」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：ガナトン錠50mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00047605）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00047605",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-itopride-2",
+   "drug": "itopride",
+   "file": "itopride.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：消化管運動改善薬、ドパミン受容体拮抗薬",
+   "replacement": "既存適応症：慢性胃炎における消化器症状（腹部膨満感、上腹部痛、食欲不振、胸やけ、悪心、嘔吐）",
+   "summary": "ページ説明（description）の既存適応症：消化管運動改善薬、ドパミン受容体拮抗薬→慢性胃炎における消化器症状（腹部膨満感、上腹部痛、食欲不振、胸やけ、悪心、嘔吐）",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「慢性胃炎における消化器症状（腹部膨満感、上腹部痛、食欲不振、胸やけ、悪心、嘔吐）」です（クイック概要は jp-lic-20261201o-itopride-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：ガナトン錠50mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00047605）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00047605",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-itraconazole-1",
+   "drug": "itraconazole",
+   "file": "itraconazole.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 抗真菌薬（エルゴステロール合成阻害薬）：スポロトリコーシス、クロモミコーシス、白癬、カンジダ症、慢性皮膚粘膜カンジダ症、癜風、爪白癬、ブラストミセス症、ヒストプラスマ症 |",
+   "replacement": "| 既存適応症 | 内臓真菌症（真菌血症、呼吸器・消化器・尿路真菌症、真菌髄膜炎）、深在性皮膚真菌症（スポロトリコーシス、クロモミコーシス）、表在性皮膚真菌症（白癬、カンジダ症、癜風、マラセチア毛包炎）、爪白癬 |",
+   "summary": "クイック概要「既存適応症」：抗真菌薬（エルゴステロール合成阻害薬）：スポロトリコーシス、クロモミコーシス、白…→内臓真菌症（真菌血症、呼吸器・消化器・尿路真菌症、真菌髄膜炎）、深在性皮膚真菌症…",
+   "note": "訂正：添付文書（イトリゾールカプセル50、イトラコナゾール錠50mg「日医工」）の効能・効果は「内臓真菌症（真菌血症、呼吸器・消化器・尿路真菌症、真菌髄膜炎）、深在性皮膚真菌症（スポロトリコーシス、クロモミコーシス）、表在性皮膚真菌症（白癬、カンジダ症、癜風、マラセチア毛包炎）、爪白癬」です。「抗真菌薬（エルゴステロール合成阻害薬）：スポロトリコーシス、クロモミコーシス、白癬、カンジダ症、慢性皮膚粘膜カンジダ症、癜風、爪白癬、ブラストミセス症、ヒストプラスマ症」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：イトリゾールカプセル50（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00001445）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00001445",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：イトラコナゾール錠50mg「日医工」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00061237）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00061237",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-itraconazole-2",
+   "drug": "itraconazole",
+   "file": "itraconazole.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：抗真菌薬（エルゴステロール合成阻害薬）：スポロトリコーシス、クロモミコーシス、白癬、カンジダ症、慢性皮膚粘膜カンジダ症、癜風、爪白癬…",
+   "replacement": "既存適応症：内臓真菌症、深在性皮膚真菌症、表在性皮膚真菌症（白癬、カンジダ症、癜風など）、爪白癬",
+   "summary": "ページ説明（description）の既存適応症：抗真菌薬（エルゴステロール合成阻害薬）：スポロトリコーシス、クロモミコーシス、白…→内臓真菌症、深在性皮膚真菌症、表在性皮膚真菌症（白癬、カンジダ症、癜風など）、爪…",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「内臓真菌症、深在性皮膚真菌症、表在性皮膚真菌症（白癬、カンジダ症、癜風など）、爪白癬」です（クイック概要は jp-lic-20261201o-itraconazole-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：イトリゾールカプセル50（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00001445）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00001445",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：イトラコナゾール錠50mg「日医工」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00061237）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00061237",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-ketoprofen-1",
+   "drug": "ketoprofen",
+   "file": "ketoprofen.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 鎮痛薬・抗炎症薬・解熱薬（痛風発作、関節リウマチ） |",
+   "replacement": "| 既存適応症 | 外用剤：変形性関節症、肩関節周囲炎、腱・腱鞘炎、筋肉痛、外傷後の腫脹・疼痛、腰痛症などの鎮痛・消炎、関節リウマチにおける関節局所の鎮痛／坐剤：関節リウマチ、変形性関節症、腰痛症などの鎮痛・消炎・解熱、外傷・手術後の鎮痛・消炎／筋注：術後、外傷、各種癌、痛風発作、症候性神経痛における鎮痛・消炎、緊急の解熱 |",
+   "summary": "クイック概要「既存適応症」：鎮痛薬・抗炎症薬・解熱薬（痛風発作、関節リウマチ）→外用剤：変形性関節症、肩関節周囲炎、腱・腱鞘炎、筋肉痛、外傷後の腫脹・疼痛、腰痛…",
+   "note": "訂正：添付文書（モーラスパップXR240mg、セクターローション3％、ケトプロフェン坐剤50mg「日新」ほか）の効能・効果は「外用剤：変形性関節症、肩関節周囲炎、腱・腱鞘炎、筋肉痛、外傷後の腫脹・疼痛、腰痛症などの鎮痛・消炎、関節リウマチにおける関節局所の鎮痛／坐剤：関節リウマチ、変形性関節症、腰痛症などの鎮痛・消炎・解熱、外傷・手術後の鎮痛・消炎／筋注：術後、外傷、各種癌、痛風発作、症候性神経痛における鎮痛・消炎、緊急の解熱」です。「鎮痛薬・抗炎症薬・解熱薬（痛風発作、関節リウマチ）」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：モーラスパップXR240mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00066556）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00066556",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：セクターローション3％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00054304）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054304",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：ケトプロフェン坐剤50mg「日新」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00063382）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00063382",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：ケトプロフェン筋注50mg「日新」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00065618）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00065618",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-ketoprofen-2",
+   "drug": "ketoprofen",
+   "file": "ketoprofen.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：鎮痛薬・抗炎症薬・解熱薬（痛風発作、関節リウマチ）",
+   "replacement": "既存適応症：変形性関節症、腰痛症、関節リウマチ、外傷・手術後などの鎮痛・消炎、痛風発作の鎮痛（筋注）など",
+   "summary": "ページ説明（description）の既存適応症：鎮痛薬・抗炎症薬・解熱薬（痛風発作、関節リウマチ）→変形性関節症、腰痛症、関節リウマチ、外傷・手術後などの鎮痛・消炎、痛風発作の鎮痛…",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「変形性関節症、腰痛症、関節リウマチ、外傷・手術後などの鎮痛・消炎、痛風発作の鎮痛（筋注）など」です（クイック概要は jp-lic-20261201o-ketoprofen-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：モーラスパップXR240mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00066556）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00066556",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：セクターローション3％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00054304）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054304",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：ケトプロフェン坐剤50mg「日新」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00063382）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00063382",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：ケトプロフェン筋注50mg「日新」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00065618）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00065618",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-lamotrigine-1",
+   "drug": "lamotrigine",
+   "file": "lamotrigine.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 双極性障害における気分エピソードの再発・再燃抑制、Lennox-Gastaut 症候群（抗てんかん薬） |",
+   "replacement": "| 既存適応症 | てんかん（部分発作、強直間代発作、定型欠神発作の単剤療法、Lennox-Gastaut症候群における全般発作などの併用療法）、双極性障害における気分エピソードの再発・再燃抑制 |",
+   "summary": "クイック概要「既存適応症」：双極性障害における気分エピソードの再発・再燃抑制、Lennox-Gastaut …→てんかん（部分発作、強直間代発作、定型欠神発作の単剤療法、Lennox-Gast…",
+   "note": "訂正：添付文書（ラモトリギン錠25mg「JG」、ラミクタール錠小児用2mg）の効能・効果は「てんかん（部分発作、強直間代発作、定型欠神発作の単剤療法、Lennox-Gastaut症候群における全般発作などの併用療法）、双極性障害における気分エピソードの再発・再燃抑制」です。「双極性障害における気分エピソードの再発・再燃抑制、Lennox-Gastaut 症候群（抗てんかん薬）」は効能・効果の一部しか載せていないか、薬効分類名を含んでいます（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名を含み効能・効果の一部になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：ラモトリギン錠25mg「JG」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00069279）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00069279",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：ラミクタール錠小児用2mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00056026）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00056026",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-lamotrigine-2",
+   "drug": "lamotrigine",
+   "file": "lamotrigine.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：双極性障害における気分エピソードの再発・再燃抑制、Lennox-Gastaut 症候群（抗てんかん薬）",
+   "replacement": "既存適応症：てんかん（部分発作、強直間代発作、定型欠神発作、Lennox-Gastaut症候群における全般発作）、双極性障害における気分エピソードの再発・再燃抑制",
+   "summary": "ページ説明（description）の既存適応症：双極性障害における気分エピソードの再発・再燃抑制、Lennox-Gastaut …→てんかん（部分発作、強直間代発作、定型欠神発作、Lennox-Gastaut症候…",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「てんかん（部分発作、強直間代発作、定型欠神発作、Lennox-Gastaut症候群における全般発作）、双極性障害における気分エピソードの再発・再燃抑制」です（クイック概要は jp-lic-20261201o-lamotrigine-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：ラモトリギン錠25mg「JG」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00069279）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00069279",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：ラミクタール錠小児用2mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00056026）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00056026",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-levocetirizine-1",
+   "drug": "levocetirizine",
+   "file": "levocetirizine.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | アレルギー性鼻炎（抗アレルギー薬、H1 受容体拮抗薬） |",
+   "replacement": "| 既存適応症 | アレルギー性鼻炎、蕁麻疹、湿疹・皮膚炎、痒疹、皮膚そう痒症（小児は皮膚疾患に伴うそう痒） |",
+   "summary": "クイック概要「既存適応症」：アレルギー性鼻炎（抗アレルギー薬、H1 受容体拮抗薬）→アレルギー性鼻炎、蕁麻疹、湿疹・皮膚炎、痒疹、皮膚そう痒症（小児は皮膚疾患に伴う…",
+   "note": "訂正：添付文書（ザイザルシロップ0.05％）の効能・効果は「アレルギー性鼻炎、蕁麻疹、湿疹・皮膚炎、痒疹、皮膚そう痒症（小児は皮膚疾患に伴うそう痒）」です。「アレルギー性鼻炎（抗アレルギー薬、H1 受容体拮抗薬）」は効能・効果の一部しか載せていないか、薬効分類名を含んでいます（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名を含み効能・効果の一部になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：ザイザルシロップ0.05％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00062678）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00062678",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-levocetirizine-2",
+   "drug": "levocetirizine",
+   "file": "levocetirizine.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：アレルギー性鼻炎（抗アレルギー薬、H1 受容体拮抗薬）",
+   "replacement": "既存適応症：アレルギー性鼻炎、蕁麻疹、湿疹・皮膚炎、痒疹、皮膚そう痒症（小児は皮膚疾患に伴うそう痒）",
+   "summary": "ページ説明（description）の既存適応症：アレルギー性鼻炎（抗アレルギー薬、H1 受容体拮抗薬）→アレルギー性鼻炎、蕁麻疹、湿疹・皮膚炎、痒疹、皮膚そう痒症（小児は皮膚疾患に伴う…",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「アレルギー性鼻炎、蕁麻疹、湿疹・皮膚炎、痒疹、皮膚そう痒症（小児は皮膚疾患に伴うそう痒）」です（クイック概要は jp-lic-20261201o-levocetirizine-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：ザイザルシロップ0.05％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00062678）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00062678",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-levothyroxine-1",
+   "drug": "levothyroxine",
+   "file": "levothyroxine.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 甲状腺ホルモン補充薬（甲状腺機能低下症） |",
+   "replacement": "| 既存適応症 | 粘液水腫、クレチン病、甲状腺機能低下症（原発性及び下垂体性）、甲状腺腫（静注液は粘液水腫性昏睡、経口製剤による治療が適さない甲状腺機能低下症） |",
+   "summary": "クイック概要「既存適応症」：甲状腺ホルモン補充薬（甲状腺機能低下症）→粘液水腫、クレチン病、甲状腺機能低下症（原発性及び下垂体性）、甲状腺腫（静注液は…",
+   "note": "訂正：添付文書（チラーヂンS錠12.5μg、チラーヂンS静注液200μg）の効能・効果は「粘液水腫、クレチン病、甲状腺機能低下症（原発性及び下垂体性）、甲状腺腫（静注液は粘液水腫性昏睡、経口製剤による治療が適さない甲状腺機能低下症）」です。「甲状腺ホルモン補充薬（甲状腺機能低下症）」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：チラーヂンS錠12.5μg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00060631）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00060631",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：チラーヂンS静注液200μg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068744）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068744",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-levothyroxine-2",
+   "drug": "levothyroxine",
+   "file": "levothyroxine.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：甲状腺ホルモン補充薬（甲状腺機能低下症）",
+   "replacement": "既存適応症：粘液水腫、クレチン病、甲状腺機能低下症（原発性及び下垂体性）、甲状腺腫",
+   "summary": "ページ説明（description）の既存適応症：甲状腺ホルモン補充薬（甲状腺機能低下症）→粘液水腫、クレチン病、甲状腺機能低下症（原発性及び下垂体性）、甲状腺腫",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「粘液水腫、クレチン病、甲状腺機能低下症（原発性及び下垂体性）、甲状腺腫」です（クイック概要は jp-lic-20261201o-levothyroxine-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：チラーヂンS錠12.5μg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00060631）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00060631",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：チラーヂンS静注液200μg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068744）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068744",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-lidocaine-1",
+   "drug": "lidocaine",
+   "file": "lidocaine.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 表面麻酔薬、抗不整脈薬、ナトリウムチャネル遮断薬（局所麻酔薬としての記載もあり） |",
+   "replacement": "| 既存適応症 | 注射液：硬膜外麻酔、伝達麻酔、浸潤麻酔、表面麻酔など／静注用：心室性・上室性の期外収縮、発作性頻拍、急性心筋梗塞時及び手術に伴う心室性不整脈の予防／ゼリー・ビスカス・スプレー・点眼液：表面麻酔／テープ：静脈留置針穿刺時などの疼痛緩和 |",
+   "summary": "クイック概要「既存適応症」：表面麻酔薬、抗不整脈薬、ナトリウムチャネル遮断薬（局所麻酔薬としての記載もあり）→注射液：硬膜外麻酔、伝達麻酔、浸潤麻酔、表面麻酔など／静注用：心室性・上室性の期…",
+   "note": "訂正：添付文書（キシロカイン注ポリアンプ0.5％、静注用キシロカイン2％、キシロカインゼリー2％ほか）の効能・効果は「注射液：硬膜外麻酔、伝達麻酔、浸潤麻酔、表面麻酔など／静注用：心室性・上室性の期外収縮、発作性頻拍、急性心筋梗塞時及び手術に伴う心室性不整脈の予防／ゼリー・ビスカス・スプレー・点眼液：表面麻酔／テープ：静脈留置針穿刺時などの疼痛緩和」です。「表面麻酔薬、抗不整脈薬、ナトリウムチャネル遮断薬（局所麻酔薬としての記載もあり）」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：キシロカイン注ポリアンプ0.5％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055052）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055052",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：静注用キシロカイン2％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00052270）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052270",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：キシロカインゼリー2％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051594）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051594",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：キシロカインビスカス2％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051593）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051593",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：キシロカインポンプスプレー8％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051596）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051596",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：キシロカイン点眼液4％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051595）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051595",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：ペンレステープ18mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055660）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055660",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-lidocaine-2",
+   "drug": "lidocaine",
+   "file": "lidocaine.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：表面麻酔薬、抗不整脈薬、ナトリウムチャネル遮断薬（局所麻酔薬としての記載もあり）",
+   "replacement": "既存適応症：硬膜外・伝達・浸潤・表面麻酔、期外収縮・発作性頻拍など（静注用）、静脈留置針穿刺時などの疼痛緩和（テープ）",
+   "summary": "ページ説明（description）の既存適応症：表面麻酔薬、抗不整脈薬、ナトリウムチャネル遮断薬（局所麻酔薬としての記載もあり）→硬膜外・伝達・浸潤・表面麻酔、期外収縮・発作性頻拍など（静注用）、静脈留置針穿刺…",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「硬膜外・伝達・浸潤・表面麻酔、期外収縮・発作性頻拍など（静注用）、静脈留置針穿刺時などの疼痛緩和（テープ）」です（クイック概要は jp-lic-20261201o-lidocaine-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：キシロカイン注ポリアンプ0.5％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055052）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055052",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：静注用キシロカイン2％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00052270）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052270",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：キシロカインゼリー2％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051594）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051594",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：キシロカインビスカス2％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051593）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051593",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：キシロカインポンプスプレー8％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051596）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051596",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：キシロカイン点眼液4％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051595）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051595",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：ペンレステープ18mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055660）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055660",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-loperamide-1",
+   "drug": "loperamide",
+   "file": "loperamide.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 止瀉薬、蠕動抑制薬、オピオイド受容体作動薬 |",
+   "replacement": "| 既存適応症 | 下痢症（小児用細粒は急性下痢症） |",
+   "summary": "クイック概要「既存適応症」：止瀉薬、蠕動抑制薬、オピオイド受容体作動薬→下痢症（小児用細粒は急性下痢症）",
+   "note": "訂正：添付文書（ロペミンカプセル1mg、ロペミン小児用細粒0.05％）の効能・効果は「下痢症（小児用細粒は急性下痢症）」です。「止瀉薬、蠕動抑制薬、オピオイド受容体作動薬」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：ロペミンカプセル1mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051670）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051670",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：ロペミン小児用細粒0.05％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051669）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051669",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-loperamide-2",
+   "drug": "loperamide",
+   "file": "loperamide.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：止瀉薬、蠕動抑制薬、オピオイド受容体作動薬",
+   "replacement": "既存適応症：下痢症（小児用細粒は急性下痢症）",
+   "summary": "ページ説明（description）の既存適応症：止瀉薬、蠕動抑制薬、オピオイド受容体作動薬→下痢症（小児用細粒は急性下痢症）",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「下痢症（小児用細粒は急性下痢症）」です（クイック概要は jp-lic-20261201o-loperamide-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：ロペミンカプセル1mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051670）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051670",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：ロペミン小児用細粒0.05％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051669）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051669",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-lorazepam-1",
+   "drug": "lorazepam",
+   "file": "lorazepam.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 神経症における不安（抗不安薬、抗けいれん薬、マイナートランキライザー） |",
+   "replacement": "| 既存適応症 | 神経症における不安・緊張・抑うつ、心身症（自律神経失調症、心臓神経症）における身体症候並びに不安・緊張・抑うつ |",
+   "summary": "クイック概要「既存適応症」：神経症における不安（抗不安薬、抗けいれん薬、マイナートランキライザー）→神経症における不安・緊張・抑うつ、心身症（自律神経失調症、心臓神経症）における身…",
+   "note": "訂正：添付文書（ワイパックス錠0.5）の効能・効果は「神経症における不安・緊張・抑うつ、心身症（自律神経失調症、心臓神経症）における身体症候並びに不安・緊張・抑うつ」です。「神経症における不安（抗不安薬、抗けいれん薬、マイナートランキライザー）」は効能・効果の一部しか載せていないか、薬効分類名を含んでいます（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名を含み効能・効果の一部になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：ワイパックス錠0.5（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00004628）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00004628",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-lorazepam-2",
+   "drug": "lorazepam",
+   "file": "lorazepam.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：神経症における不安（抗不安薬、抗けいれん薬、マイナートランキライザー）",
+   "replacement": "既存適応症：神経症における不安・緊張・抑うつ、心身症（自律神経失調症、心臓神経症）における身体症候並びに不安・緊張・抑うつ",
+   "summary": "ページ説明（description）の既存適応症：神経症における不安（抗不安薬、抗けいれん薬、マイナートランキライザー）→神経症における不安・緊張・抑うつ、心身症（自律神経失調症、心臓神経症）における身…",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「神経症における不安・緊張・抑うつ、心身症（自律神経失調症、心臓神経症）における身体症候並びに不安・緊張・抑うつ」です（クイック概要は jp-lic-20261201o-lorazepam-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：ワイパックス錠0.5（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00004628）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00004628",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-meloxicam-1",
+   "drug": "meloxicam",
+   "file": "meloxicam.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 関節リウマチ（鎮痛薬、抗炎症薬、シクロオキシゲナーゼ2阻害薬） |",
+   "replacement": "| 既存適応症 | 関節リウマチ、変形性関節症、腰痛症、肩関節周囲炎、頸肩腕症候群の消炎・鎮痛 |",
+   "summary": "クイック概要「既存適応症」：関節リウマチ（鎮痛薬、抗炎症薬、シクロオキシゲナーゼ2阻害薬）→関節リウマチ、変形性関節症、腰痛症、肩関節周囲炎、頸肩腕症候群の消炎・鎮痛",
+   "note": "訂正：添付文書（モービック錠5mg）の効能・効果は「関節リウマチ、変形性関節症、腰痛症、肩関節周囲炎、頸肩腕症候群の消炎・鎮痛」です。「関節リウマチ（鎮痛薬、抗炎症薬、シクロオキシゲナーゼ2阻害薬）」は効能・効果の一部しか載せていないか、薬効分類名を含んでいます（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名を含み効能・効果の一部になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：モービック錠5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00050466）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050466",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-meloxicam-2",
+   "drug": "meloxicam",
+   "file": "meloxicam.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：関節リウマチ（鎮痛薬、抗炎症薬、シクロオキシゲナーゼ2阻害薬）",
+   "replacement": "既存適応症：関節リウマチ、変形性関節症、腰痛症、肩関節周囲炎、頸肩腕症候群の消炎・鎮痛",
+   "summary": "ページ説明（description）の既存適応症：関節リウマチ（鎮痛薬、抗炎症薬、シクロオキシゲナーゼ2阻害薬）→関節リウマチ、変形性関節症、腰痛症、肩関節周囲炎、頸肩腕症候群の消炎・鎮痛",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「関節リウマチ、変形性関節症、腰痛症、肩関節周囲炎、頸肩腕症候群の消炎・鎮痛」です（クイック概要は jp-lic-20261201o-meloxicam-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：モービック錠5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00050466）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050466",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-metronidazole-1",
+   "drug": "metronidazole",
+   "file": "metronidazole.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 抗菌薬、抗原虫薬、DNA合成阻害薬 |",
+   "replacement": "| 既存適応症 | 内服錠：トリコモナス症、嫌気性菌感染症、感染性腸炎（偽膜性大腸炎を含む）、細菌性腟症、ヘリコバクター・ピロリ感染症、アメーバ赤痢、ランブル鞭毛虫感染症／腟錠：トリコモナス腟炎、細菌性腟症／ゲル：がん性皮膚潰瘍部位の殺菌・臭気の軽減、酒さ |",
+   "summary": "クイック概要「既存適応症」：抗菌薬、抗原虫薬、DNA合成阻害薬→内服錠：トリコモナス症、嫌気性菌感染症、感染性腸炎（偽膜性大腸炎を含む）、細菌性…",
+   "note": "訂正：添付文書（フラジール内服錠250mg、フラジール腟錠250mg、ロゼックスゲル0.75％）の効能・効果は「内服錠：トリコモナス症、嫌気性菌感染症、感染性腸炎（偽膜性大腸炎を含む）、細菌性腟症、ヘリコバクター・ピロリ感染症、アメーバ赤痢、ランブル鞭毛虫感染症／腟錠：トリコモナス腟炎、細菌性腟症／ゲル：がん性皮膚潰瘍部位の殺菌・臭気の軽減、酒さ」です。「抗菌薬、抗原虫薬、DNA合成阻害薬」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：フラジール内服錠250mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00054871）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054871",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：フラジール腟錠250mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00054870）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054870",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：ロゼックスゲル0.75％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00065137）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00065137",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-metronidazole-2",
+   "drug": "metronidazole",
+   "file": "metronidazole.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：抗菌薬、抗原虫薬、DNA合成阻害薬",
+   "replacement": "既存適応症：トリコモナス症、嫌気性菌感染症、感染性腸炎、細菌性腟症、ヘリコバクター・ピロリ感染症、アメーバ赤痢など",
+   "summary": "ページ説明（description）の既存適応症：抗菌薬、抗原虫薬、DNA合成阻害薬→トリコモナス症、嫌気性菌感染症、感染性腸炎、細菌性腟症、ヘリコバクター・ピロリ感…",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「トリコモナス症、嫌気性菌感染症、感染性腸炎、細菌性腟症、ヘリコバクター・ピロリ感染症、アメーバ赤痢など」です（クイック概要は jp-lic-20261201o-metronidazole-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：フラジール内服錠250mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00054871）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054871",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：フラジール腟錠250mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00054870）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054870",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：ロゼックスゲル0.75％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00065137）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00065137",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-naftopidil-1",
+   "drug": "naftopidil",
+   "file": "naftopidil.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 排尿障害改善薬、α1アドレナリン受容体拮抗薬 |",
+   "replacement": "| 既存適応症 | 前立腺肥大症に伴う排尿障害 |",
+   "summary": "クイック概要「既存適応症」：排尿障害改善薬、α1アドレナリン受容体拮抗薬→前立腺肥大症に伴う排尿障害",
+   "note": "訂正：添付文書（フリバスOD錠25mg）の効能・効果は「前立腺肥大症に伴う排尿障害」です。「排尿障害改善薬、α1アドレナリン受容体拮抗薬」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：フリバスOD錠25mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055595）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055595",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-naftopidil-2",
+   "drug": "naftopidil",
+   "file": "naftopidil.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：排尿障害改善薬、α1アドレナリン受容体拮抗薬",
+   "replacement": "既存適応症：前立腺肥大症に伴う排尿障害",
+   "summary": "ページ説明（description）の既存適応症：排尿障害改善薬、α1アドレナリン受容体拮抗薬→前立腺肥大症に伴う排尿障害",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「前立腺肥大症に伴う排尿障害」です（クイック概要は jp-lic-20261201o-naftopidil-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：フリバスOD錠25mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055595）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055595",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-olmesartan-1",
+   "drug": "olmesartan",
+   "file": "olmesartan.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 血圧降下薬、アンジオテンシンII受容体拮抗薬（高血圧） |",
+   "replacement": "| 既存適応症 | 高血圧症 |",
+   "summary": "クイック概要「既存適応症」：血圧降下薬、アンジオテンシンII受容体拮抗薬（高血圧）→高血圧症",
+   "note": "訂正：添付文書（オルメテックOD錠5mg）の効能・効果は「高血圧症」です。「血圧降下薬、アンジオテンシンII受容体拮抗薬（高血圧）」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：オルメテックOD錠5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00066720）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00066720",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-olmesartan-2",
+   "drug": "olmesartan",
+   "file": "olmesartan.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：血圧降下薬、アンジオテンシンII受容体拮抗薬（高血圧）",
+   "replacement": "既存適応症：高血圧症",
+   "summary": "ページ説明（description）の既存適応症：血圧降下薬、アンジオテンシンII受容体拮抗薬（高血圧）→高血圧症",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「高血圧症」です（クイック概要は jp-lic-20261201o-olmesartan-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：オルメテックOD錠5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00066720）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00066720",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-olopatadine-1",
+   "drug": "olopatadine",
+   "file": "olopatadine.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | アレルギー性鼻炎、尋常性乾癬（抗アレルギー薬、H1 受容体拮抗薬） |",
+   "replacement": "| 既存適応症 | アレルギー性鼻炎、じん麻疹、皮膚疾患に伴うそう痒（湿疹・皮膚炎、痒疹、皮膚そう痒症、尋常性乾癬、多形滲出性紅斑）（小児はアレルギー性鼻炎、じん麻疹、皮膚疾患（湿疹・皮膚炎、皮膚そう痒症）に伴うそう痒） |",
+   "summary": "クイック概要「既存適応症」：アレルギー性鼻炎、尋常性乾癬（抗アレルギー薬、H1 受容体拮抗薬）→アレルギー性鼻炎、じん麻疹、皮膚疾患に伴うそう痒（湿疹・皮膚炎、痒疹、皮膚そう痒…",
+   "note": "訂正：添付文書（アレロック顆粒0.5％）の効能・効果は「アレルギー性鼻炎、じん麻疹、皮膚疾患に伴うそう痒（湿疹・皮膚炎、痒疹、皮膚そう痒症、尋常性乾癬、多形滲出性紅斑）（小児はアレルギー性鼻炎、じん麻疹、皮膚疾患（湿疹・皮膚炎、皮膚そう痒症）に伴うそう痒）」です。「アレルギー性鼻炎、尋常性乾癬（抗アレルギー薬、H1 受容体拮抗薬）」は効能・効果の一部しか載せていないか、薬効分類名を含んでいます（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名を含み効能・効果の一部になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：アレロック顆粒0.5％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00059790）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059790",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-olopatadine-2",
+   "drug": "olopatadine",
+   "file": "olopatadine.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：アレルギー性鼻炎、尋常性乾癬（抗アレルギー薬、H1 受容体拮抗薬）",
+   "replacement": "既存適応症：アレルギー性鼻炎、じん麻疹、皮膚疾患に伴うそう痒（湿疹・皮膚炎、痒疹、皮膚そう痒症、尋常性乾癬など）",
+   "summary": "ページ説明（description）の既存適応症：アレルギー性鼻炎、尋常性乾癬（抗アレルギー薬、H1 受容体拮抗薬）→アレルギー性鼻炎、じん麻疹、皮膚疾患に伴うそう痒（湿疹・皮膚炎、痒疹、皮膚そう痒…",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「アレルギー性鼻炎、じん麻疹、皮膚疾患に伴うそう痒（湿疹・皮膚炎、痒疹、皮膚そう痒症、尋常性乾癬など）」です（クイック概要は jp-lic-20261201o-olopatadine-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：アレロック顆粒0.5％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00059790）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059790",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-oxybutynin-1",
+   "drug": "oxybutynin",
+   "file": "oxybutynin.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 頻尿治療薬、過活動膀胱用薬、ムスカリン受容体拮抗薬 |",
+   "replacement": "| 既存適応症 | 神経因性膀胱、不安定膀胱（無抑制収縮を伴う過緊張性膀胱状態）における頻尿、尿意切迫感、尿失禁 |",
+   "summary": "クイック概要「既存適応症」：頻尿治療薬、過活動膀胱用薬、ムスカリン受容体拮抗薬→神経因性膀胱、不安定膀胱（無抑制収縮を伴う過緊張性膀胱状態）における頻尿、尿意切…",
+   "note": "訂正：添付文書（ポラキス錠2）の効能・効果は「神経因性膀胱、不安定膀胱（無抑制収縮を伴う過緊張性膀胱状態）における頻尿、尿意切迫感、尿失禁」です。「頻尿治療薬、過活動膀胱用薬、ムスカリン受容体拮抗薬」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：ポラキス錠2（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00004002）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00004002",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-oxybutynin-2",
+   "drug": "oxybutynin",
+   "file": "oxybutynin.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：頻尿治療薬、過活動膀胱用薬、ムスカリン受容体拮抗薬",
+   "replacement": "既存適応症：神経因性膀胱、不安定膀胱における頻尿、尿意切迫感、尿失禁",
+   "summary": "ページ説明（description）の既存適応症：頻尿治療薬、過活動膀胱用薬、ムスカリン受容体拮抗薬→神経因性膀胱、不安定膀胱における頻尿、尿意切迫感、尿失禁",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「神経因性膀胱、不安定膀胱における頻尿、尿意切迫感、尿失禁」です（クイック概要は jp-lic-20261201o-oxybutynin-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：ポラキス錠2（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00004002）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00004002",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-phenobarbital-1",
+   "drug": "phenobarbital",
+   "file": "phenobarbital.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 不眠症（抗不安薬、抗けいれん薬、催眠鎮静薬） |",
+   "replacement": "| 既存適応症 | 不眠症、不安緊張状態の鎮静、てんかんのけいれん発作（強直間代発作、焦点発作）、自律神経発作、精神運動発作 |",
+   "summary": "クイック概要「既存適応症」：不眠症（抗不安薬、抗けいれん薬、催眠鎮静薬）→不眠症、不安緊張状態の鎮静、てんかんのけいれん発作（強直間代発作、焦点発作）、自…",
+   "note": "訂正：添付文書（フェノバール原末、フェノバール注射液100mg）の効能・効果は「不眠症、不安緊張状態の鎮静、てんかんのけいれん発作（強直間代発作、焦点発作）、自律神経発作、精神運動発作」です。「不眠症（抗不安薬、抗けいれん薬、催眠鎮静薬）」は効能・効果の一部しか載せていないか、薬効分類名を含んでいます（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名を含み効能・効果の一部になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：フェノバール原末（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057293）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057293",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：フェノバール注射液100mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051566）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051566",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-phenobarbital-2",
+   "drug": "phenobarbital",
+   "file": "phenobarbital.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：不眠症（抗不安薬、抗けいれん薬、催眠鎮静薬）",
+   "replacement": "既存適応症：不眠症、不安緊張状態の鎮静、てんかんのけいれん発作（強直間代発作、焦点発作）、自律神経発作、精神運動発作",
+   "summary": "ページ説明（description）の既存適応症：不眠症（抗不安薬、抗けいれん薬、催眠鎮静薬）→不眠症、不安緊張状態の鎮静、てんかんのけいれん発作（強直間代発作、焦点発作）、自…",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「不眠症、不安緊張状態の鎮静、てんかんのけいれん発作（強直間代発作、焦点発作）、自律神経発作、精神運動発作」です（クイック概要は jp-lic-20261201o-phenobarbital-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：フェノバール原末（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057293）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057293",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：フェノバール注射液100mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051566）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051566",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-phenytoin-1",
+   "drug": "phenytoin",
+   "file": "phenytoin.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 抗てんかん薬 |",
+   "replacement": "| 既存適応症 | てんかんのけいれん発作（強直間代発作、焦点発作）、自律神経発作、精神運動発作（注射剤はてんかん発作重積症などで急速にけいれん発作の抑制が必要な場合） |",
+   "summary": "クイック概要「既存適応症」：抗てんかん薬→てんかんのけいれん発作（強直間代発作、焦点発作）、自律神経発作、精神運動発作（注…",
+   "note": "訂正：添付文書（アレビアチン散10％、アレビアチン注250mg）の効能・効果は「てんかんのけいれん発作（強直間代発作、焦点発作）、自律神経発作、精神運動発作（注射剤はてんかん発作重積症などで急速にけいれん発作の抑制が必要な場合）」です。「抗てんかん薬」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：アレビアチン散10％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00048977）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00048977",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：アレビアチン注250mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00049480）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00049480",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-phenytoin-2",
+   "drug": "phenytoin",
+   "file": "phenytoin.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：抗てんかん薬",
+   "replacement": "既存適応症：てんかんのけいれん発作（強直間代発作、焦点発作）、自律神経発作、精神運動発作",
+   "summary": "ページ説明（description）の既存適応症：抗てんかん薬→てんかんのけいれん発作（強直間代発作、焦点発作）、自律神経発作、精神運動発作",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「てんかんのけいれん発作（強直間代発作、焦点発作）、自律神経発作、精神運動発作」です（クイック概要は jp-lic-20261201o-phenytoin-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：アレビアチン散10％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00048977）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00048977",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：アレビアチン注250mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00049480）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00049480",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-pitavastatin-1",
+   "drug": "pitavastatin",
+   "file": "pitavastatin.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 脂質異常症（HMG-CoA 還元酵素阻害薬） |",
+   "replacement": "| 既存適応症 | 高コレステロール血症、家族性高コレステロール血症 |",
+   "summary": "クイック概要「既存適応症」：脂質異常症（HMG-CoA 還元酵素阻害薬）→高コレステロール血症、家族性高コレステロール血症",
+   "note": "訂正：添付文書（リバロOD錠1mg）の効能・効果は「高コレステロール血症、家族性高コレステロール血症」です。「脂質異常症（HMG-CoA 還元酵素阻害薬）」は効能・効果の一部しか載せていないか、薬効分類名を含んでいます（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名を含み効能・効果の一部になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：リバロOD錠1mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00062116）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00062116",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-pitavastatin-2",
+   "drug": "pitavastatin",
+   "file": "pitavastatin.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：脂質異常症（HMG-CoA 還元酵素阻害薬）",
+   "replacement": "既存適応症：高コレステロール血症、家族性高コレステロール血症",
+   "summary": "ページ説明（description）の既存適応症：脂質異常症（HMG-CoA 還元酵素阻害薬）→高コレステロール血症、家族性高コレステロール血症",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「高コレステロール血症、家族性高コレステロール血症」です（クイック概要は jp-lic-20261201o-pitavastatin-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：リバロOD錠1mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00062116）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00062116",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-prasugrel-1",
+   "drug": "prasugrel",
+   "file": "prasugrel.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 狭心症、心筋梗塞（血小板凝集抑制薬、P2Y12 阻害薬） |",
+   "replacement": "| 既存適応症 | 経皮的冠動脈形成術（PCI）が適用される虚血性心疾患（急性冠症候群、安定狭心症、陳旧性心筋梗塞）、虚血性脳血管障害（大血管アテローム硬化又は小血管の閉塞に伴う）後の再発抑制（脳梗塞発症リスクが高い場合に限る） |",
+   "summary": "クイック概要「既存適応症」：狭心症、心筋梗塞（血小板凝集抑制薬、P2Y12 阻害薬）→経皮的冠動脈形成術（PCI）が適用される虚血性心疾患（急性冠症候群、安定狭心症、…",
+   "note": "訂正：添付文書（エフィエント錠2.5mg）の効能・効果は「経皮的冠動脈形成術（PCI）が適用される虚血性心疾患（急性冠症候群、安定狭心症、陳旧性心筋梗塞）、虚血性脳血管障害（大血管アテローム硬化又は小血管の閉塞に伴う）後の再発抑制（脳梗塞発症リスクが高い場合に限る）」です。「狭心症、心筋梗塞（血小板凝集抑制薬、P2Y12 阻害薬）」は効能・効果の一部しか載せていないか、薬効分類名を含んでいます（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名を含み効能・効果の一部になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：エフィエント錠2.5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068335）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068335",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-prasugrel-2",
+   "drug": "prasugrel",
+   "file": "prasugrel.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：狭心症、心筋梗塞（血小板凝集抑制薬、P2Y12 阻害薬）",
+   "replacement": "既存適応症：PCIが適用される虚血性心疾患（急性冠症候群、安定狭心症、陳旧性心筋梗塞）、虚血性脳血管障害後の再発抑制",
+   "summary": "ページ説明（description）の既存適応症：狭心症、心筋梗塞（血小板凝集抑制薬、P2Y12 阻害薬）→PCIが適用される虚血性心疾患（急性冠症候群、安定狭心症、陳旧性心筋梗塞）、虚血…",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「PCIが適用される虚血性心疾患（急性冠症候群、安定狭心症、陳旧性心筋梗塞）、虚血性脳血管障害後の再発抑制」です（クイック概要は jp-lic-20261201o-prasugrel-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：エフィエント錠2.5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068335）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068335",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-propafenone-1",
+   "drug": "propafenone",
+   "file": "propafenone.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 抗不整脈薬、ナトリウムチャネル遮断薬 |",
+   "replacement": "| 既存適応症 | 頻脈性不整脈（他の抗不整脈薬が使用できないか又は無効の場合） |",
+   "summary": "クイック概要「既存適応症」：抗不整脈薬、ナトリウムチャネル遮断薬→頻脈性不整脈（他の抗不整脈薬が使用できないか又は無効の場合）",
+   "note": "訂正：添付文書（プロノン錠150mg）の効能・効果は「頻脈性不整脈（他の抗不整脈薬が使用できないか又は無効の場合）」です。「抗不整脈薬、ナトリウムチャネル遮断薬」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：プロノン錠150mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00004895）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00004895",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-propafenone-2",
+   "drug": "propafenone",
+   "file": "propafenone.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：抗不整脈薬、ナトリウムチャネル遮断薬",
+   "replacement": "既存適応症：頻脈性不整脈（他の抗不整脈薬が使用できないか又は無効の場合）",
+   "summary": "ページ説明（description）の既存適応症：抗不整脈薬、ナトリウムチャネル遮断薬→頻脈性不整脈（他の抗不整脈薬が使用できないか又は無効の場合）",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「頻脈性不整脈（他の抗不整脈薬が使用できないか又は無効の場合）」です（クイック概要は jp-lic-20261201o-propafenone-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：プロノン錠150mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00004895）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00004895",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-rivaroxaban-1",
+   "drug": "rivaroxaban",
+   "file": "rivaroxaban.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 抗血栓薬、第Xa因子阻害薬 |",
+   "replacement": "| 既存適応症 | 非弁膜症性心房細動患者における虚血性脳卒中及び全身性塞栓症の発症抑制、静脈血栓塞栓症（深部静脈血栓症及び肺血栓塞栓症）の治療及び再発抑制（小児はほかにFontan手術施行後における血栓・塞栓形成の抑制） |",
+   "summary": "クイック概要「既存適応症」：抗血栓薬、第Xa因子阻害薬→非弁膜症性心房細動患者における虚血性脳卒中及び全身性塞栓症の発症抑制、静脈血栓塞…",
+   "note": "訂正：添付文書（イグザレルト錠10mg）の効能・効果は「非弁膜症性心房細動患者における虚血性脳卒中及び全身性塞栓症の発症抑制、静脈血栓塞栓症（深部静脈血栓症及び肺血栓塞栓症）の治療及び再発抑制（小児はほかにFontan手術施行後における血栓・塞栓形成の抑制）」です。「抗血栓薬、第Xa因子阻害薬」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：イグザレルト錠10mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00060251）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00060251",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-rivaroxaban-2",
+   "drug": "rivaroxaban",
+   "file": "rivaroxaban.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：抗血栓薬、第Xa因子阻害薬",
+   "replacement": "既存適応症：非弁膜症性心房細動患者における虚血性脳卒中及び全身性塞栓症の発症抑制、静脈血栓塞栓症の治療及び再発抑制",
+   "summary": "ページ説明（description）の既存適応症：抗血栓薬、第Xa因子阻害薬→非弁膜症性心房細動患者における虚血性脳卒中及び全身性塞栓症の発症抑制、静脈血栓塞…",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「非弁膜症性心房細動患者における虚血性脳卒中及び全身性塞栓症の発症抑制、静脈血栓塞栓症の治療及び再発抑制」です（クイック概要は jp-lic-20261201o-rivaroxaban-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：イグザレルト錠10mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00060251）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00060251",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-sennosides-1",
+   "drug": "sennosides",
+   "file": "sennosides.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 下剤 |",
+   "replacement": "| 既存適応症 | 便秘症 |",
+   "summary": "クイック概要「既存適応症」：下剤→便秘症",
+   "note": "訂正：添付文書（プルゼニド錠12mg）の効能・効果は「便秘症」です。「下剤」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：プルゼニド錠12mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057083）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057083",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-sennosides-2",
+   "drug": "sennosides",
+   "file": "sennosides.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：下剤",
+   "replacement": "既存適応症：便秘症",
+   "summary": "ページ説明（description）の既存適応症：下剤→便秘症",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「便秘症」です（クイック概要は jp-lic-20261201o-sennosides-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：プルゼニド錠12mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057083）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057083",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-silodosin-1",
+   "drug": "silodosin",
+   "file": "silodosin.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 排尿障害改善薬、α1アドレナリン受容体拮抗薬 |",
+   "replacement": "| 既存適応症 | 前立腺肥大症に伴う排尿障害 |",
+   "summary": "クイック概要「既存適応症」：排尿障害改善薬、α1アドレナリン受容体拮抗薬→前立腺肥大症に伴う排尿障害",
+   "note": "訂正：添付文書（ユリーフ錠2mg）の効能・効果は「前立腺肥大症に伴う排尿障害」です。「排尿障害改善薬、α1アドレナリン受容体拮抗薬」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：ユリーフ錠2mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00065982）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00065982",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-silodosin-2",
+   "drug": "silodosin",
+   "file": "silodosin.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：排尿障害改善薬、α1アドレナリン受容体拮抗薬",
+   "replacement": "既存適応症：前立腺肥大症に伴う排尿障害",
+   "summary": "ページ説明（description）の既存適応症：排尿障害改善薬、α1アドレナリン受容体拮抗薬→前立腺肥大症に伴う排尿障害",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「前立腺肥大症に伴う排尿障害」です（クイック概要は jp-lic-20261201o-silodosin-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：ユリーフ錠2mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00065982）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00065982",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-sunitinib-1",
+   "drug": "sunitinib",
+   "file": "sunitinib.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 抗悪性腫瘍薬、血管新生阻害薬、受容体型チロシンキナーゼ阻害薬 |",
+   "replacement": "| 既存適応症 | イマチニブ抵抗性の消化管間質腫瘍、根治切除不能又は転移性の腎細胞癌、膵神経内分泌腫瘍 |",
+   "summary": "クイック概要「既存適応症」：抗悪性腫瘍薬、血管新生阻害薬、受容体型チロシンキナーゼ阻害薬→イマチニブ抵抗性の消化管間質腫瘍、根治切除不能又は転移性の腎細胞癌、膵神経内分泌…",
+   "note": "訂正：添付文書（スーテントカプセル12.5mg）の効能・効果は「イマチニブ抵抗性の消化管間質腫瘍、根治切除不能又は転移性の腎細胞癌、膵神経内分泌腫瘍」です。「抗悪性腫瘍薬、血管新生阻害薬、受容体型チロシンキナーゼ阻害薬」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：スーテントカプセル12.5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00054613）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054613",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-sunitinib-2",
+   "drug": "sunitinib",
+   "file": "sunitinib.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：抗悪性腫瘍薬、血管新生阻害薬、受容体型チロシンキナーゼ阻害薬",
+   "replacement": "既存適応症：イマチニブ抵抗性の消化管間質腫瘍、根治切除不能又は転移性の腎細胞癌、膵神経内分泌腫瘍",
+   "summary": "ページ説明（description）の既存適応症：抗悪性腫瘍薬、血管新生阻害薬、受容体型チロシンキナーゼ阻害薬→イマチニブ抵抗性の消化管間質腫瘍、根治切除不能又は転移性の腎細胞癌、膵神経内分泌…",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「イマチニブ抵抗性の消化管間質腫瘍、根治切除不能又は転移性の腎細胞癌、膵神経内分泌腫瘍」です（クイック概要は jp-lic-20261201o-sunitinib-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：スーテントカプセル12.5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00054613）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054613",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-tamsulosin-1",
+   "drug": "tamsulosin",
+   "file": "tamsulosin.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 排尿障害改善薬、α1 アドレナリン受容体拮抗薬 |",
+   "replacement": "| 既存適応症 | 前立腺肥大症に伴う排尿障害 |",
+   "summary": "クイック概要「既存適応症」：排尿障害改善薬、α1 アドレナリン受容体拮抗薬→前立腺肥大症に伴う排尿障害",
+   "note": "訂正：添付文書（ハルナールD錠0.1mg）の効能・効果は「前立腺肥大症に伴う排尿障害」です。「排尿障害改善薬、α1 アドレナリン受容体拮抗薬」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：ハルナールD錠0.1mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00050601）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050601",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-tamsulosin-2",
+   "drug": "tamsulosin",
+   "file": "tamsulosin.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：排尿障害改善薬、α1 アドレナリン受容体拮抗薬",
+   "replacement": "既存適応症：前立腺肥大症に伴う排尿障害",
+   "summary": "ページ説明（description）の既存適応症：排尿障害改善薬、α1 アドレナリン受容体拮抗薬→前立腺肥大症に伴う排尿障害",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「前立腺肥大症に伴う排尿障害」です（クイック概要は jp-lic-20261201o-tamsulosin-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：ハルナールD錠0.1mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00050601）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050601",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-tizanidine-1",
+   "drug": "tizanidine",
+   "file": "tizanidine.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 脊髄小脳変性症、多発性硬化症、筋萎縮性側索硬化症（鎮痙薬・筋弛緩薬） |",
+   "replacement": "| 既存適応症 | 頸肩腕症候群、腰痛症による筋緊張状態の改善、脳血管障害、痙性脊髄麻痺、頸部脊椎症、脳性（小児）麻痺、外傷後遺症（脊髄損傷、頭部外傷）、脊髄小脳変性症、多発性硬化症、筋萎縮性側索硬化症による痙性麻痺 |",
+   "summary": "クイック概要「既存適応症」：脊髄小脳変性症、多発性硬化症、筋萎縮性側索硬化症（鎮痙薬・筋弛緩薬）→頸肩腕症候群、腰痛症による筋緊張状態の改善、脳血管障害、痙性脊髄麻痺、頸部脊椎症…",
+   "note": "訂正：添付文書（テルネリン顆粒0.2％）の効能・効果は「頸肩腕症候群、腰痛症による筋緊張状態の改善、脳血管障害、痙性脊髄麻痺、頸部脊椎症、脳性（小児）麻痺、外傷後遺症（脊髄損傷、頭部外傷）、脊髄小脳変性症、多発性硬化症、筋萎縮性側索硬化症による痙性麻痺」です。「脊髄小脳変性症、多発性硬化症、筋萎縮性側索硬化症（鎮痙薬・筋弛緩薬）」は効能・効果の一部しか載せていないか、薬効分類名を含んでいます（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名を含み効能・効果の一部になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：テルネリン顆粒0.2％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00001028）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00001028",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-tizanidine-2",
+   "drug": "tizanidine",
+   "file": "tizanidine.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：脊髄小脳変性症、多発性硬化症、筋萎縮性側索硬化症（鎮痙薬・筋弛緩薬）",
+   "replacement": "既存適応症：頸肩腕症候群・腰痛症による筋緊張状態の改善、脳血管障害、脊髄小脳変性症、多発性硬化症などによる痙性麻痺",
+   "summary": "ページ説明（description）の既存適応症：脊髄小脳変性症、多発性硬化症、筋萎縮性側索硬化症（鎮痙薬・筋弛緩薬）→頸肩腕症候群・腰痛症による筋緊張状態の改善、脳血管障害、脊髄小脳変性症、多発性硬…",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「頸肩腕症候群・腰痛症による筋緊張状態の改善、脳血管障害、脊髄小脳変性症、多発性硬化症などによる痙性麻痺」です（クイック概要は jp-lic-20261201o-tizanidine-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：テルネリン顆粒0.2％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00001028）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00001028",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-tranilast-1",
+   "drug": "tranilast",
+   "file": "tranilast.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 気管支喘息、アレルギー性鼻炎、アトピー性皮膚炎（抗アレルギー薬・喘息治療薬・メディエーター遊離抑制薬） |",
+   "replacement": "| 既存適応症 | 内服：気管支喘息、アレルギー性鼻炎、アトピー性皮膚炎、ケロイド・肥厚性瘢痕／点眼液：アレルギー性結膜炎 |",
+   "summary": "クイック概要「既存適応症」：気管支喘息、アレルギー性鼻炎、アトピー性皮膚炎（抗アレルギー薬・喘息治療薬・メデ…→内服：気管支喘息、アレルギー性鼻炎、アトピー性皮膚炎、ケロイド・肥厚性瘢痕／点眼…",
+   "note": "訂正：添付文書（リザベンカプセル100mg、トラメラス点眼液0.5％）の効能・効果は「内服：気管支喘息、アレルギー性鼻炎、アトピー性皮膚炎、ケロイド・肥厚性瘢痕／点眼液：アレルギー性結膜炎」です。「気管支喘息、アレルギー性鼻炎、アトピー性皮膚炎（抗アレルギー薬・喘息治療薬・メディエーター遊離抑制薬）」は効能・効果の一部しか載せていないか、薬効分類名を含んでいます（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名を含み効能・効果の一部になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：リザベンカプセル100mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051623）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051623",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：トラメラス点眼液0.5％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00054263）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054263",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-tranilast-2",
+   "drug": "tranilast",
+   "file": "tranilast.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：気管支喘息、アレルギー性鼻炎、アトピー性皮膚炎（抗アレルギー薬・喘息治療薬・メディエーター遊離抑制薬）",
+   "replacement": "既存適応症：気管支喘息、アレルギー性鼻炎、アトピー性皮膚炎、ケロイド・肥厚性瘢痕、アレルギー性結膜炎（点眼液）",
+   "summary": "ページ説明（description）の既存適応症：気管支喘息、アレルギー性鼻炎、アトピー性皮膚炎（抗アレルギー薬・喘息治療薬・メデ…→気管支喘息、アレルギー性鼻炎、アトピー性皮膚炎、ケロイド・肥厚性瘢痕、アレルギー…",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「気管支喘息、アレルギー性鼻炎、アトピー性皮膚炎、ケロイド・肥厚性瘢痕、アレルギー性結膜炎（点眼液）」です（クイック概要は jp-lic-20261201o-tranilast-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：リザベンカプセル100mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051623）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051623",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "添付文書（効能または効果）：トラメラス点眼液0.5％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00054263）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054263",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-trihexyphenidyl-1",
+   "drug": "trihexyphenidyl",
+   "file": "trihexyphenidyl.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | パーキンソン病治療薬、ムスカリン受容体拮抗薬（特発性パーキンソニズム、その他のパーキンソニズム） |",
+   "replacement": "| 既存適応症 | 特発性パーキンソニズム、その他のパーキンソニズム（脳炎後、動脈硬化性）、向精神薬投与によるパーキンソニズム・ジスキネジア（遅発性を除く）・アカシジア |",
+   "summary": "クイック概要「既存適応症」：パーキンソン病治療薬、ムスカリン受容体拮抗薬（特発性パーキンソニズム、その他のパ…→特発性パーキンソニズム、その他のパーキンソニズム（脳炎後、動脈硬化性）、向精神薬…",
+   "note": "訂正：添付文書（アーテン錠（2mg））の効能・効果は「特発性パーキンソニズム、その他のパーキンソニズム（脳炎後、動脈硬化性）、向精神薬投与によるパーキンソニズム・ジスキネジア（遅発性を除く）・アカシジア」です。「パーキンソン病治療薬、ムスカリン受容体拮抗薬（特発性パーキンソニズム、その他のパーキンソニズム）」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：アーテン錠（2mg）（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00048189）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00048189",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-trihexyphenidyl-2",
+   "drug": "trihexyphenidyl",
+   "file": "trihexyphenidyl.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：パーキンソン病治療薬、ムスカリン受容体拮抗薬（特発性パーキンソニズム、その他のパーキンソニズム）",
+   "replacement": "既存適応症：特発性パーキンソニズム、その他のパーキンソニズム、向精神薬投与によるパーキンソニズム・ジスキネジア・アカシジア",
+   "summary": "ページ説明（description）の既存適応症：パーキンソン病治療薬、ムスカリン受容体拮抗薬（特発性パーキンソニズム、その他のパ…→特発性パーキンソニズム、その他のパーキンソニズム、向精神薬投与によるパーキンソニ…",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「特発性パーキンソニズム、その他のパーキンソニズム、向精神薬投与によるパーキンソニズム・ジスキネジア・アカシジア」です（クイック概要は jp-lic-20261201o-trihexyphenidyl-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：アーテン錠（2mg）（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00048189）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00048189",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-tropicamide-1",
+   "drug": "tropicamide",
+   "file": "tropicamide.md",
+   "action": "correct",
+   "claim": "| 既存適応症 | 散瞳薬、ムスカリン受容体拮抗薬 |",
+   "replacement": "| 既存適応症 | 診断または治療を目的とする散瞳と調節麻痺 |",
+   "summary": "クイック概要「既存適応症」：散瞳薬、ムスカリン受容体拮抗薬→診断または治療を目的とする散瞳と調節麻痺",
+   "note": "訂正：添付文書（ミドリンM点眼液0.4％）の効能・効果は「診断または治療を目的とする散瞳と調節麻痺」です。「散瞳薬、ムスカリン受容体拮抗薬」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。",
+   "finding": "クイック概要の既存適応症が薬効分類名になっていた",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：ミドリンM点眼液0.4％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051457）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051457",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-tropicamide-2",
+   "drug": "tropicamide",
+   "file": "tropicamide.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "既存適応症：散瞳薬、ムスカリン受容体拮抗薬",
+   "replacement": "既存適応症：診断または治療を目的とする散瞳と調節麻痺",
+   "summary": "ページ説明（description）の既存適応症：散瞳薬、ムスカリン受容体拮抗薬→診断または治療を目的とする散瞳と調節麻痺",
+   "note": "ページ説明（description）を訂正：添付文書の効能・効果は「診断または治療を目的とする散瞳と調節麻痺」です（クイック概要は jp-lic-20261201o-tropicamide-1 で訂正、2026-12-01 確認）。",
+   "finding": "description の既存適応症がクイック概要と同じ記載のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：ミドリンM点眼液0.4％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051457）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051457",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定）：front matter description の既存適応症を添付文書の効能・効果で訂正（correct＋field: description：description の行だけを書き換え、確認ボックスは入れず確認記録表にだけ載せる）"
+  },
+  {
+   "id": "jp-lic-20261201o-dextromethorphan-3",
+   "drug": "dextromethorphan",
+   "file": "dextromethorphan.md",
+   "action": "correct",
+   "claim": "承認適応症は気管支拡張症に伴う咳です。",
+   "replacement": "承認されている効能・効果は感冒、急性・慢性気管支炎、気管支拡張症、肺炎、肺結核、上気道炎に伴う咳嗽などです。",
+   "summary": "「承認適応症は気管支拡張症に伴う咳」→感冒、気管支炎、気管支拡張症などに伴う咳嗽",
+   "note": "訂正：メジコン錠15mg の添付文書の効能・効果は「感冒、急性気管支炎、慢性気管支炎、気管支拡張症、肺炎、肺結核、上気道炎（咽喉頭炎、鼻カタル）に伴う咳嗽」と「気管支造影術および気管支鏡検査時の咳嗽」で、気管支拡張症に限られません（2026-12-01 確認）。",
+   "finding": "承認適応を気管支拡張症に伴う咳だけと記載",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：メジコン錠15mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00052400）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052400",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
+  },
+  {
+   "id": "jp-lic-20261201o-dextromethorphan-4",
+   "drug": "dextromethorphan",
+   "file": "dextromethorphan.md",
+   "action": "annotate",
+   "claim": "既存適応症は気管支拡張症に伴う咳で、予測された鼻腔疾患は同じ上気道・呼吸器領域にあります。",
+   "summary": "「既存適応症は気管支拡張症に伴う咳」という前提に注記",
+   "note": "注記：この推論は既存適応症を気管支拡張症に伴う咳だけとしていますが、添付文書の効能・効果は感冒、急性・慢性気管支炎、気管支拡張症、肺炎、肺結核、上気道炎（咽喉頭炎、鼻カタル）に伴う咳嗽などです。予測そのものとエビデンスレベルは変えていません（2026-12-01 確認）。",
+   "finding": "推論の前提（既存適応症）が添付文書の一部だけ；モデル予測の文は原文のまま",
+   "sources": [
+    {
+     "title": "添付文書（効能または効果）：メジコン錠15mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00052400）",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052400",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）",
+     "url": "https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 既存適応症の記載を添付文書で査證（用戶 2026-12-01 決定：クイック概要「既存適応症」に薬効分類名が書かれている頁を全量走査し、現行収載品目の添付文書「効能または効果」（KEGG MEDICUS の JAPIC 添付文書）と照合して効能・効果の原文（長いものは忠実に要約）に訂正）。証拠パックの indication 欄は KEGG の薬効分類・疾患名で、効能・効果の原文ではない"
   }
  ]
 }

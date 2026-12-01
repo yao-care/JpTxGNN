@@ -5,8 +5,8 @@ parent: モデル予測のみ
 nav_order: 63
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
-description: "Carvedilol：予測新適応症は悪性高血圧性腎疾患 (malignant hypertensive renal disease)（エビデンスレベル L5）。既存適応症：本態性高血圧症、狭心症、拡張型心筋症、頻脈性心房細動（血圧降下薬、α1β遮断薬）"
+last_modified_at: 2026-12-01
+description: "Carvedilol：予測新適応症は悪性高血圧性腎疾患 (malignant hypertensive renal disease)（エビデンスレベル L5）。既存適応症：本態性高血圧症（軽症〜中等症）、腎実質性高血圧症、狭心症、虚血性心疾患又は拡張型心筋症に基づく慢性心不全、頻脈性心房細動"
 monitor_inn: "Carvedilol"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "Braddock syndrome"]
 ---
@@ -46,13 +46,19 @@ TxGNN モデルは**悪性高血圧性腎疾患 (malignant hypertensive renal di
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 本態性高血圧症、狭心症、拡張型心筋症、頻脈性心房細動（血圧降下薬、α1β遮断薬） |
+| 既存適応症 | 本態性高血圧症（軽症〜中等症）、腎実質性高血圧症、狭心症、虚血性心疾患又は拡張型心筋症に基づく慢性心不全、頻脈性心房細動 |
 | 予測新規適応症 | 悪性高血圧性腎疾患 (malignant hypertensive renal disease) |
 | TxGNN 予測スコア | 0.9955 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 20 件以上） |
 | 承認番号数 | 21 件以上 |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-carvedilol-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／本態性高血圧症、狭心症、拡張型心筋症、頻脈性心房細動（血圧降下薬、α1β遮断薬）」でした。訂正：添付文書（アーチスト錠1.25mg）の効能・効果は「本態性高血圧症（軽症〜中等症）、腎実質性高血圧症、狭心症、虚血性心疾患又は拡張型心筋症に基づく慢性心不全、頻脈性心房細動」です。「本態性高血圧症、狭心症、拡張型心筋症、頻脈性心房細動（血圧降下薬、α1β遮断薬）」は効能・効果の一部しか載せていないか、薬効分類名を含んでいます（2026-12-01 確認）。出典：[添付文書（効能または効果）：アーチスト錠1.25mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00049146）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00049146)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-carvedilol-1 -->
 
 ## この予測が妥当である理由
 
@@ -151,6 +157,8 @@ TxGNN モデルは**悪性高血圧性腎疾患 (malignant hypertensive renal di
 | 2026-11-06 | 削除：「日本でも現在有効な承認がなく、添付文書の安全性情報も未確認のため、先に進める根拠が不足しています」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Coreg (carvedilol) prescribing information, Waylis Therapeutics LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=07c619c6-4a0c-445e-94fa-664a54f68a39) |
 | 2026-12-01 | 「日本ではカルベジロールの有効な承認が 20 件あり、販売されています。」→件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：本態性高血圧症、狭心症、拡張型心筋症、頻脈性心房細動（血圧降下薬、α1β遮断薬）→本態性高血圧症（軽症〜中等症）、腎実質性高血圧症、狭心症、虚血性心疾患又は拡張型… | 訂正 | [添付文書（効能または効果）：アーチスト錠1.25mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00049146）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00049146)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：本態性高血圧症、狭心症、拡張型心筋症、頻脈性心房細動（血圧降下薬、α1β遮断薬）→本態性高血圧症（軽症〜中等症）、腎実質性高血圧症、狭心症、虚血性心疾患又は拡張型… | 訂正 | [添付文書（効能または効果）：アーチスト錠1.25mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00049146）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00049146)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

@@ -5,8 +5,8 @@ parent: モデル予測のみ
 nav_order: 134
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
-description: "Fexofenadine：予測新適応症は酒さ性結膜炎 (Rosacea Conjunctivitis)（エビデンスレベル L5）。既存適応症：アレルギー性鼻炎、アトピー性皮膚炎（抗アレルギー薬、H1 受容体拮抗薬）"
+last_modified_at: 2026-12-01
+description: "Fexofenadine：予測新適応症は酒さ性結膜炎 (Rosacea Conjunctivitis)（エビデンスレベル L5）。既存適応症：アレルギー性鼻炎、蕁麻疹、皮膚疾患（湿疹・皮膚炎、皮膚そう痒症、アトピー性皮膚炎）に伴うそう痒"
 monitor_inn: "Fexofenadine"
 predicted_indications: ["rosacea conjunctivitis"]
 ---
@@ -46,13 +46,19 @@ TxGNN モデルは**酒さ性結膜炎 (Rosacea Conjunctivitis)** に有効で�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | アレルギー性鼻炎、アトピー性皮膚炎（抗アレルギー薬、H1 受容体拮抗薬） |
+| 既存適応症 | アレルギー性鼻炎、蕁麻疹、皮膚疾患（湿疹・皮膚炎、皮膚そう痒症、アトピー性皮膚炎）に伴うそう痒 |
 | 予測新規適応症 | 酒さ性結膜炎 (Rosacea Conjunctivitis) |
 | TxGNN 予測スコア | 0.9985 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 61 件以上） |
 | 承認番号数 | 63 件以上 |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-fexofenadine-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／アレルギー性鼻炎、アトピー性皮膚炎（抗アレルギー薬、H1 受容体拮抗薬）」でした。訂正：添付文書（アレグラ錠30mg）の効能・効果は「アレルギー性鼻炎、蕁麻疹、皮膚疾患（湿疹・皮膚炎、皮膚そう痒症、アトピー性皮膚炎）に伴うそう痒」です。「アレルギー性鼻炎、アトピー性皮膚炎（抗アレルギー薬、H1 受容体拮抗薬）」は効能・効果の一部しか載せていないか、薬効分類名を含んでいます（2026-12-01 確認）。出典：[添付文書（効能または効果）：アレグラ錠30mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00070823）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00070823)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-fexofenadine-1 -->
 
 ## この予測が妥当である理由
 
@@ -129,6 +135,8 @@ TxGNN モデルは**酒さ性結膜炎 (Rosacea Conjunctivitis)** に有効で�
 |------|------|------|------|
 | 2026-12-01 | 「現在、国内で販売されており、有効な承認が 20 件あります。」→件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | 「- 日本では現在販売されており、有効な承認が 20 件ありますが、作用機序デ…」→- 作用機序データと添付文書の安全性情報は不足しています。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：アレルギー性鼻炎、アトピー性皮膚炎（抗アレルギー薬、H1 受容体拮抗薬）→アレルギー性鼻炎、蕁麻疹、皮膚疾患（湿疹・皮膚炎、皮膚そう痒症、アトピー性皮膚炎… | 訂正 | [添付文書（効能または効果）：アレグラ錠30mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00070823）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00070823)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：アレルギー性鼻炎、アトピー性皮膚炎（抗アレルギー薬、H1 受容体拮抗薬）→アレルギー性鼻炎、蕁麻疹、皮膚疾患（湿疹・皮膚炎、皮膚そう痒症、アトピー性皮膚炎… | 訂正 | [添付文書（効能または効果）：アレグラ錠30mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00070823）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00070823)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

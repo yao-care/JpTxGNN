@@ -5,8 +5,8 @@ parent: 中エビデンスレベル
 nav_order: 26
 evidence_level: L4
 indication_count: 9
-last_modified_at: 2026-11-24
-description: "Ampicillin：予測新適応症は喉頭炎 (Laryngitis)（エビデンスレベル L4）。既存適応症：抗生物質"
+last_modified_at: 2026-12-01
+description: "Ampicillin：予測新適応症は喉頭炎 (Laryngitis)（エビデンスレベル L4）。既存適応症：本剤感性菌による敗血症、皮膚感染症、肺炎、尿路感染症、化膿性髄膜炎、中耳炎など"
 monitor_inn: "Ampicillin"
 predicted_indications: ["laryngitis", "Ureaplasma urethritis", "chronic rhinosinusitis", "chronic ethmoidal sinusitis", "gingivitis", "paranasal sinus neoplasm (disease)", "bacterial arthritis", "conjunctivitis", "pericoronitis"]
 ---
@@ -52,13 +52,19 @@ TxGNN モデルは**喉頭炎 (Laryngitis)** に有効である可能性を予�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 抗生物質 |
+| 既存適応症 | 本剤感性菌による敗血症、感染性心内膜炎、表在性・深在性皮膚感染症、咽頭・喉頭炎、扁桃炎、急性気管支炎、肺炎、膀胱炎、腎盂腎炎、淋菌感染症、腹膜炎、化膿性髄膜炎、中耳炎、副鼻腔炎など |
 | 予測新規適応症 | 喉頭炎 (Laryngitis) |
 | TxGNN 予測スコア | 0.9997 |
 | エビデンスレベル | L4（機序・間接的な研究のみ） |
 | 日本市販状況 | 販売中（有効な承認 21 件／全 21 件） |
 | 承認番号数 | 21 件（有効 21 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-ampicillin-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／抗生物質」でした。訂正：添付文書（ビクシリン注射用0.25g、ビクシリンドライシロップ10％）の効能・効果は「本剤感性菌による敗血症、感染性心内膜炎、表在性・深在性皮膚感染症、咽頭・喉頭炎、扁桃炎、急性気管支炎、肺炎、膀胱炎、腎盂腎炎、淋菌感染症、腹膜炎、化膿性髄膜炎、中耳炎、副鼻腔炎など」です。「抗生物質」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。出典：[添付文書（効能または効果）：ビクシリン注射用0.25g（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057343）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057343)；[添付文書（効能または効果）：ビクシリンドライシロップ10％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057341）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057341)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-ampicillin-1 -->
 
 ## この予測が妥当である理由
 
@@ -162,6 +168,8 @@ TxGNN モデルは**喉頭炎 (Laryngitis)** に有効である可能性を予�
 | 2026-12-01 | 「## 日本市販情報  日本では21件の承認のうち21件が有効で、販売されてい…」→## 日本市販情報  件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | 「喉頭炎の多くはウイルス性であり、日本では21件の承認のうち21件が有効で、販…」→喉頭炎の多くはウイルス性です。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | 「承認されていました。」→承認されています。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：抗生物質→本剤感性菌による敗血症、感染性心内膜炎、表在性・深在性皮膚感染症、咽頭・喉頭炎、… | 訂正 | [添付文書（効能または効果）：ビクシリン注射用0.25g（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057343）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057343)；[添付文書（効能または効果）：ビクシリンドライシロップ10％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057341）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057341)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：抗生物質→本剤感性菌による敗血症、皮膚感染症、肺炎、尿路感染症、化膿性髄膜炎、中耳炎など | 訂正 | [添付文書（効能または効果）：ビクシリン注射用0.25g（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057343）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057343)；[添付文書（効能または効果）：ビクシリンドライシロップ10％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057341）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057341)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

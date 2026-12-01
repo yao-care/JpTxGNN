@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "azosemide"
 predicted_indications: ["idiopathic copper-associated cirrhosis", "hepatopulmonary syndrome", "hepatoportal sclerosis", "early-onset familial noncirrhotic portal hypertension", "primitive portal vein thrombosis", "hepatic porphyria"]
-last_modified_at: 2026-11-24
-description: "Azosemide：予測新適応症は特発性銅関連肝硬変 (idiopathic copper-associated cirrhosis)（エビデンスレベル L5）。既存適応症：利尿薬、Na-K-Cl共輸送体阻害薬"
+last_modified_at: 2026-12-01
+description: "Azosemide：予測新適応症は特発性銅関連肝硬変 (idiopathic copper-associated cirrhosis)（エビデンスレベル L5）。既存適応症：心性浮腫（うっ血性心不全）、腎性浮腫、肝性浮腫"
 ---
 
 # Azosemide
@@ -46,13 +46,19 @@ TxGNN モデルは**特発性銅関連肝硬変 (idiopathic copper-associated ci
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 利尿薬、Na-K-Cl共輸送体阻害薬 |
+| 既存適応症 | 心性浮腫（うっ血性心不全）、腎性浮腫、肝性浮腫 |
 | 予測新規適応症 | 特発性銅関連肝硬変 (idiopathic copper-associated cirrhosis) |
 | TxGNN 予測スコア | 0.9941 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 9 件／全 10 件） |
 | 承認番号数 | 10 件（有効 9 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-azosemide-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／利尿薬、Na-K-Cl共輸送体阻害薬」でした。訂正：添付文書（ダイアート錠60mg）の効能・効果は「心性浮腫（うっ血性心不全）、腎性浮腫、肝性浮腫」です。「利尿薬、Na-K-Cl共輸送体阻害薬」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。出典：[添付文書（効能または効果）：ダイアート錠60mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00048008）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00048008)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-azosemide-1 -->
 
 ## この予測が妥当である理由
 
@@ -141,6 +147,8 @@ TxGNN は以下の疾患も、ほぼ同等の高スコアで予測していま�
 | 2026-11-17 | 訂正：承認の件数・状態を医薬品マスターの最新収載状況に合わせました | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-11-17 | 訂正：承認の件数・状態を医薬品マスターの最新収載状況に合わせました | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-12-01 | 「- 日本での供給・再承認の可能性の確認」→- 日本での供給状況の確認 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：利尿薬、Na-K-Cl共輸送体阻害薬→心性浮腫（うっ血性心不全）、腎性浮腫、肝性浮腫 | 訂正 | [添付文書（効能または効果）：ダイアート錠60mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00048008）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00048008)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：利尿薬、Na-K-Cl共輸送体阻害薬→心性浮腫（うっ血性心不全）、腎性浮腫、肝性浮腫 | 訂正 | [添付文書（効能または効果）：ダイアート錠60mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00048008）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00048008)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

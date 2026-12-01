@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Tamsulosin"
 predicted_indications: ["Ambras type hypertrichosis universalis congenita", "hypertrichosis (disease)", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "hypotrichosis simplex of the scalp", "congenital hypotrichosis milia", "diffuse alopecia areata", "alopecia", "migraine with brainstem aura"]
-last_modified_at: 2026-11-24
-description: "Tamsulosin：予測新適応症はAmbras 型汎発性先天性多毛症 (Ambras type hypertrichosis universalis congenita)（エビデンスレベル L5）。既存適応症：排尿障害改善薬、α1 アドレナリン受容体拮抗薬"
+last_modified_at: 2026-12-01
+description: "Tamsulosin：予測新適応症はAmbras 型汎発性先天性多毛症 (Ambras type hypertrichosis universalis congenita)（エビデンスレベル L5）。既存適応症：前立腺肥大症に伴う排尿障害"
 ---
 
 # Tamsulosin
@@ -45,13 +45,19 @@ TxGNN モデルは **Ambras 型汎発性先天性多毛症 (Ambras type hypertri
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 排尿障害改善薬、α1 アドレナリン受容体拮抗薬 |
+| 既存適応症 | 前立腺肥大症に伴う排尿障害 |
 | 予測新規適応症 | Ambras 型汎発性先天性多毛症 (Ambras type hypertrichosis universalis congenita) |
 | TxGNN 予測スコア | 1.0000 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 18 件以上） |
 | 承認番号数 | 20 件以上 |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-tamsulosin-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／排尿障害改善薬、α1 アドレナリン受容体拮抗薬」でした。訂正：添付文書（ハルナールD錠0.1mg）の効能・効果は「前立腺肥大症に伴う排尿障害」です。「排尿障害改善薬、α1 アドレナリン受容体拮抗薬」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。出典：[添付文書（効能または効果）：ハルナールD錠0.1mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00050601）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050601)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-tamsulosin-1 -->
 
 ## この予測が妥当である理由
 
@@ -145,6 +151,8 @@ Ambras 型多毛症に関する文献はありません。参考として、予�
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: tamsulosin hydrochloride prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f6b6aeab-bedd-4254-8811-4f65cf8a351f) |
 | 2026-12-01 | 「日本の承認 20 件は有効で、現在販売されています。」→件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | 「- 日本では販売されており、有効な承認は 20 件ですが、安全性の基本情報（…」→- 安全性の基本情報（添付文書の警告・禁忌）は確認できていません。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：排尿障害改善薬、α1 アドレナリン受容体拮抗薬→前立腺肥大症に伴う排尿障害 | 訂正 | [添付文書（効能または効果）：ハルナールD錠0.1mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00050601）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050601)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：排尿障害改善薬、α1 アドレナリン受容体拮抗薬→前立腺肥大症に伴う排尿障害 | 訂正 | [添付文書（効能または効果）：ハルナールD錠0.1mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00050601）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050601)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

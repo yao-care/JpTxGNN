@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "Tropicamide"
 predicted_indications: ["cauda equina syndrome", "obsolete neurogenic bladder (disease)", "irritable bowel syndrome"]
-last_modified_at: 2026-11-24
-description: "Tropicamide：予測新適応症は馬尾症候群 (Cauda Equina Syndrome)（エビデンスレベル L5）。既存適応症：散瞳薬、ムスカリン受容体拮抗薬"
+last_modified_at: 2026-12-01
+description: "Tropicamide：予測新適応症は馬尾症候群 (Cauda Equina Syndrome)（エビデンスレベル L5）。既存適応症：診断または治療を目的とする散瞳と調節麻痺"
 ---
 
 # Tropicamide
@@ -46,13 +46,19 @@ TxGNN モデルは**馬尾症候群 (Cauda Equina Syndrome)** に有効である
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 散瞳薬、ムスカリン受容体拮抗薬 |
+| 既存適応症 | 診断または治療を目的とする散瞳と調節麻痺 |
 | 予測新規適応症 | 馬尾症候群 (Cauda Equina Syndrome) |
 | TxGNN 予測スコア | 0.9953 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 6 件／全 7 件） |
 | 承認番号数 | 7 件（有効 6 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-tropicamide-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／散瞳薬、ムスカリン受容体拮抗薬」でした。訂正：添付文書（ミドリンM点眼液0.4％）の効能・効果は「診断または治療を目的とする散瞳と調節麻痺」です。「散瞳薬、ムスカリン受容体拮抗薬」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。出典：[添付文書（効能または効果）：ミドリンM点眼液0.4％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051457）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051457)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-tropicamide-1 -->
 
 ## この予測が妥当である理由
 
@@ -129,6 +135,8 @@ TxGNN モデルは**馬尾症候群 (Cauda Equina Syndrome)** に有効である
 | 2026-11-06 | 削除：「点眼剤として販売終了となっており」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-17 | 訂正：承認の件数・状態を医薬品マスターの最新収載状況に合わせました | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Mydriacyl (tropicamide) prescribing information, Alcon Laboratories, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0d4f4a2e-eb00-4c65-b3fa-baf5738d468d) |
+| 2026-12-01 | クイック概要「既存適応症」：散瞳薬、ムスカリン受容体拮抗薬→診断または治療を目的とする散瞳と調節麻痺 | 訂正 | [添付文書（効能または効果）：ミドリンM点眼液0.4％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051457）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051457)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：散瞳薬、ムスカリン受容体拮抗薬→診断または治療を目的とする散瞳と調節麻痺 | 訂正 | [添付文書（効能または効果）：ミドリンM点眼液0.4％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051457）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051457)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

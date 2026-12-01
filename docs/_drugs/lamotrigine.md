@@ -5,8 +5,8 @@ parent: モデル予測のみ
 nav_order: 174
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
-description: "Lamotrigine：予測新適応症は三叉神経腫瘍 (Trigeminal Nerve Neoplasm)（エビデンスレベル L5）。既存適応症：双極性障害における気分エピソードの再発・再燃抑制、Lennox-Gastaut 症候群（抗てんかん薬）"
+last_modified_at: 2026-12-01
+description: "Lamotrigine：予測新適応症は三叉神経腫瘍 (Trigeminal Nerve Neoplasm)（エビデンスレベル L5）。既存適応症：てんかん（部分発作、強直間代発作、定型欠神発作、Lennox-Gastaut症候群における全般発作）、双極性障害における気分エピソードの再発・再燃抑制"
 monitor_inn: "Lamotrigine"
 predicted_indications: ["trigeminal nerve neoplasm", "trigeminal neuralgia"]
 ---
@@ -45,13 +45,19 @@ TxGNN モデルは**三叉神経腫瘍 (Trigeminal Nerve Neoplasm)** に有効�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 双極性障害における気分エピソードの再発・再燃抑制、Lennox-Gastaut 症候群（抗てんかん薬） |
+| 既存適応症 | てんかん（部分発作、強直間代発作、定型欠神発作の単剤療法、Lennox-Gastaut症候群における全般発作などの併用療法）、双極性障害における気分エピソードの再発・再燃抑制 |
 | 予測新規適応症 | 三叉神経腫瘍 (Trigeminal Nerve Neoplasm) |
 | TxGNN 予測スコア | 0.9997 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 20 件以上） |
 | 承認番号数 | 21 件以上 |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-lamotrigine-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／双極性障害における気分エピソードの再発・再燃抑制、Lennox-Gastaut 症候群（抗てんかん薬）」でした。訂正：添付文書（ラモトリギン錠25mg「JG」、ラミクタール錠小児用2mg）の効能・効果は「てんかん（部分発作、強直間代発作、定型欠神発作の単剤療法、Lennox-Gastaut症候群における全般発作などの併用療法）、双極性障害における気分エピソードの再発・再燃抑制」です。「双極性障害における気分エピソードの再発・再燃抑制、Lennox-Gastaut 症候群（抗てんかん薬）」は効能・効果の一部しか載せていないか、薬効分類名を含んでいます（2026-12-01 確認）。出典：[添付文書（効能または効果）：ラモトリギン錠25mg「JG」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00069279）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00069279)；[添付文書（効能または効果）：ラミクタール錠小児用2mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00056026）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00056026)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-lamotrigine-1 -->
 
 ## この予測が妥当である理由
 
@@ -157,6 +163,8 @@ TxGNN モデルは**三叉神経腫瘍 (Trigeminal Nerve Neoplasm)** に有効�
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Lamotrigine Kit (lamotrigine) prescribing information, OWP Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=474fb321-575c-4b97-9dbe-080061652ee4) |
 | 2026-12-01 | 「20 件の承認が有効で、現在販売中です。」→件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | 「- 現在日本で販売中の製剤の確認（有効な承認は 20 件）」→- 日本での製剤と収載状況の確認（件数と状態はクイック概要と日本市販情報の表を参照） | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：双極性障害における気分エピソードの再発・再燃抑制、Lennox-Gastaut …→てんかん（部分発作、強直間代発作、定型欠神発作の単剤療法、Lennox-Gast… | 訂正 | [添付文書（効能または効果）：ラモトリギン錠25mg「JG」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00069279）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00069279)；[添付文書（効能または効果）：ラミクタール錠小児用2mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00056026）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00056026)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：双極性障害における気分エピソードの再発・再燃抑制、Lennox-Gastaut …→てんかん（部分発作、強直間代発作、定型欠神発作、Lennox-Gastaut症候… | 訂正 | [添付文書（効能または効果）：ラモトリギン錠25mg「JG」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00069279）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00069279)；[添付文書（効能または効果）：ラミクタール錠小児用2mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00056026）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00056026)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

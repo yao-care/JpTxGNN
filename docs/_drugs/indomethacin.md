@@ -5,8 +5,8 @@ parent: モデル予測のみ
 nav_order: 162
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
-description: "Indomethacin：予測新適応症は短指症候群 (Brachydactyly-Syndactyly Syndrome)（エビデンスレベル L5）。既存適応症：関節リウマチ、痛風発作（鎮痛薬・抗炎症薬・解熱薬）"
+last_modified_at: 2026-12-01
+description: "Indomethacin：予測新適応症は短指症候群 (Brachydactyly-Syndactyly Syndrome)（エビデンスレベル L5）。既存適応症：関節リウマチ、変形性関節症などの消炎・鎮痛、手術後の炎症及び腫脹の緩解、未熟児の動脈管開存症（静注用）"
 monitor_inn: "Indomethacin"
 predicted_indications: ["brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "acromesomelic dysplasia, Hunter-Thompson type", "WHIM syndrome", "brachyolmia-amelogenesis imperfecta syndrome", "brachyolmia", "myosclerosis", "juvenile idiopathic arthritis", "rheumatoid factor-positive polyarticular juvenile idiopathic arthritis", "rheumatoid nodulosis"]
 ---
@@ -45,13 +45,19 @@ TxGNN モデルは、先天性の肢形成異常である**短指症候群 (Brac
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 関節リウマチ、痛風発作（鎮痛薬・抗炎症薬・解熱薬） |
+| 既存適応症 | 坐剤：関節リウマチ、変形性関節症の消炎・鎮痛、手術後の炎症及び腫脹の緩解／パップ剤：変形性関節症、肩関節周囲炎、腱・腱鞘炎、筋肉痛、外傷後の腫脹・疼痛などの鎮痛・消炎／静注用：未熟児の動脈管開存症（保存療法が無効の場合） |
 | 予測新規適応症 | 短指症候群 (Brachydactyly-Syndactyly Syndrome) |
 | TxGNN 予測スコア | 0.9997 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 46 件／全 48 件） |
 | 承認番号数 | 48 件（有効 46 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-indomethacin-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／関節リウマチ、痛風発作（鎮痛薬・抗炎症薬・解熱薬）」でした。訂正：添付文書（インテバン坐剤25、アコニップパップ70mg、インダシン静注用1mg）の効能・効果は「坐剤：関節リウマチ、変形性関節症の消炎・鎮痛、手術後の炎症及び腫脹の緩解／パップ剤：変形性関節症、肩関節周囲炎、腱・腱鞘炎、筋肉痛、外傷後の腫脹・疼痛などの鎮痛・消炎／静注用：未熟児の動脈管開存症（保存療法が無効の場合）」です。「関節リウマチ、痛風発作（鎮痛薬・抗炎症薬・解熱薬）」は効能・効果の一部しか載せていないか、薬効分類名を含んでいます（2026-12-01 確認）インドメタシンカプセルの添付文書は KEGG MEDICUS で見つからず、要約に含めていません。出典：[添付文書（効能または効果）：インテバン坐剤25（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00006660）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00006660)；[添付文書（効能または効果）：アコニップパップ70mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055606）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055606)；[添付文書（効能または効果）：インダシン静注用1mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00050597）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050597)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-indomethacin-1 -->
 
 ## この予測が妥当である理由
 
@@ -157,6 +163,8 @@ TxGNN モデルは、先天性の肢形成異常である**短指症候群 (Brac
 | 2026-11-17 | 訂正：承認の件数・状態を医薬品マスターの最新収載状況に合わせました | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-11-17 | 訂正：承認の件数・状態を医薬品マスターの最新収載状況に合わせました | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Indocin (indomethacin) prescribing information, Zyla Life Sciences US LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=73878376-1d24-423b-9f37-3666e83c95da) |
+| 2026-12-01 | クイック概要「既存適応症」：関節リウマチ、痛風発作（鎮痛薬・抗炎症薬・解熱薬）→坐剤：関節リウマチ、変形性関節症の消炎・鎮痛、手術後の炎症及び腫脹の緩解／パップ… | 訂正 | [添付文書（効能または効果）：インテバン坐剤25（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00006660）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00006660)；[添付文書（効能または効果）：アコニップパップ70mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055606）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055606)；[添付文書（効能または効果）：インダシン静注用1mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00050597）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050597)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：関節リウマチ、痛風発作（鎮痛薬・抗炎症薬・解熱薬）→関節リウマチ、変形性関節症などの消炎・鎮痛、手術後の炎症及び腫脹の緩解、未熟児の… | 訂正 | [添付文書（効能または効果）：インテバン坐剤25（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00006660）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00006660)；[添付文書（効能または効果）：アコニップパップ70mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055606）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055606)；[添付文書（効能または効果）：インダシン静注用1mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00050597）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050597)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

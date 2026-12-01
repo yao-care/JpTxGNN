@@ -5,8 +5,8 @@ parent: モデル予測のみ
 nav_order: 95
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
-description: "Diphenhydramine：予測新適応症は酒さ性結膜炎 (Rosacea Conjunctivitis)（エビデンスレベル L5）。既存適応症：アレルギー性鼻炎（抗アレルギー薬、H1 受容体拮抗薬）"
+last_modified_at: 2026-12-01
+description: "Diphenhydramine：予測新適応症は酒さ性結膜炎 (Rosacea Conjunctivitis)（エビデンスレベル L5）。既存適応症：じん麻疹、皮膚疾患に伴うそう痒、枯草熱、アレルギー性鼻炎、血管運動性鼻炎など"
 monitor_inn: "Diphenhydramine"
 predicted_indications: ["rosacea conjunctivitis"]
 ---
@@ -46,13 +46,19 @@ TxGNN モデルは**酒さ性結膜炎 (Rosacea Conjunctivitis)** に有効で�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | アレルギー性鼻炎（抗アレルギー薬、H1 受容体拮抗薬） |
+| 既存適応症 | じん麻疹、皮膚疾患に伴うそう痒（湿疹・皮膚炎）、枯草熱、アレルギー性鼻炎、血管運動性鼻炎、急性鼻炎、春季カタルに伴うそう痒（クリーム：じん麻疹、湿疹、小児ストロフルス、皮膚そう痒症、虫さされ） |
 | 予測新規適応症 | 酒さ性結膜炎 (Rosacea Conjunctivitis) |
 | TxGNN 予測スコア | 0.9920 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 7 件／全 8 件） |
 | 承認番号数 | 8 件（有効 7 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-diphenhydramine-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／アレルギー性鼻炎（抗アレルギー薬、H1 受容体拮抗薬）」でした。訂正：添付文書（レスタミンコーワ錠10mg、ジフェンヒドラミン塩酸塩注10mg「日新」、レスタミンコーワクリーム1％）の効能・効果は「じん麻疹、皮膚疾患に伴うそう痒（湿疹・皮膚炎）、枯草熱、アレルギー性鼻炎、血管運動性鼻炎、急性鼻炎、春季カタルに伴うそう痒（クリーム：じん麻疹、湿疹、小児ストロフルス、皮膚そう痒症、虫さされ）」です。「アレルギー性鼻炎（抗アレルギー薬、H1 受容体拮抗薬）」は効能・効果の一部しか載せていないか、薬効分類名を含んでいます（2026-12-01 確認）。出典：[添付文書（効能または効果）：レスタミンコーワ錠10mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00056340）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00056340)；[添付文書（効能または効果）：ジフェンヒドラミン塩酸塩注10mg「日新」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00065651）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00065651)；[添付文書（効能または効果）：レスタミンコーワクリーム1％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055011）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055011)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-diphenhydramine-1 -->
 
 ## この予測が妥当である理由
 
@@ -131,6 +137,8 @@ TxGNN モデルは**酒さ性結膜炎 (Rosacea Conjunctivitis)** に有効で�
 | 2026-11-06 | 削除：「現在有効な承認がないことを踏まえた、開発・導入方針の整理」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-17 | 訂正：承認の件数・状態を医薬品マスターの最新収載状況に合わせました | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: diphenhydramine hydrochloride prescribing information, Henry Schein, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=af972e71-62ab-40c6-925a-cbcb4d6720a4) |
+| 2026-12-01 | クイック概要「既存適応症」：アレルギー性鼻炎（抗アレルギー薬、H1 受容体拮抗薬）→じん麻疹、皮膚疾患に伴うそう痒（湿疹・皮膚炎）、枯草熱、アレルギー性鼻炎、血管運… | 訂正 | [添付文書（効能または効果）：レスタミンコーワ錠10mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00056340）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00056340)；[添付文書（効能または効果）：ジフェンヒドラミン塩酸塩注10mg「日新」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00065651）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00065651)；[添付文書（効能または効果）：レスタミンコーワクリーム1％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055011）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055011)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：アレルギー性鼻炎（抗アレルギー薬、H1 受容体拮抗薬）→じん麻疹、皮膚疾患に伴うそう痒、枯草熱、アレルギー性鼻炎、血管運動性鼻炎など | 訂正 | [添付文書（効能または効果）：レスタミンコーワ錠10mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00056340）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00056340)；[添付文書（効能または効果）：ジフェンヒドラミン塩酸塩注10mg「日新」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00065651）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00065651)；[添付文書（効能または効果）：レスタミンコーワクリーム1％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055011）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055011)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

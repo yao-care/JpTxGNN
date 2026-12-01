@@ -5,8 +5,8 @@ parent: モデル予測のみ
 nav_order: 110
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
-description: "Entacapone：予測新適応症はPLA2G6 関連神経変性症 (PLA2G6-associated neurodegeneration)（エビデンスレベル L5）。既存適応症：パーキンソン病（COMT 阻害薬、抗ジスキネジア）"
+last_modified_at: 2026-12-01
+description: "Entacapone：予測新適応症はPLA2G6 関連神経変性症 (PLA2G6-associated neurodegeneration)（エビデンスレベル L5）。既存適応症：レボドパ製剤との併用によるパーキンソン病における症状の日内変動（wearing-off現象）の改善"
 monitor_inn: "Entacapone"
 predicted_indications: ["PLA2G6-associated neurodegeneration", "Rasmussen subacute encephalitis", "myelitis", "paralysis agitans, juvenile, of Hunt", "transaldolase deficiency", "lethal infantile mitochondrial myopathy", "Lewy body dementia", "fructose-1,6-bisphosphatase deficiency", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "progressive supranuclear palsy-corticobasal syndrome"]
 ---
@@ -46,13 +46,19 @@ TxGNN モデルは **PLA2G6 関連神経変性症 (PLA2G6-associated neurodegene
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | パーキンソン病（COMT 阻害薬、抗ジスキネジア） |
+| 既存適応症 | レボドパ・カルビドパ又はレボドパ・ベンセラジド塩酸塩との併用によるパーキンソン病における症状の日内変動（wearing-off現象）の改善 |
 | 予測新規適応症 | PLA2G6 関連神経変性症 (PLA2G6-associated neurodegeneration) |
 | TxGNN 予測スコア | 0.9976 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 6 件／全 6 件） |
 | 承認番号数 | 6 件（有効 6 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-entacapone-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／パーキンソン病（COMT 阻害薬、抗ジスキネジア）」でした。訂正：添付文書（コムタン錠100mg）の効能・効果は「レボドパ・カルビドパ又はレボドパ・ベンセラジド塩酸塩との併用によるパーキンソン病における症状の日内変動（wearing-off現象）の改善」です。「パーキンソン病（COMT 阻害薬、抗ジスキネジア）」は効能・効果の一部しか載せていないか、薬効分類名を含んでいます（2026-12-01 確認）。出典：[添付文書（効能または効果）：コムタン錠100mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00052766）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052766)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-entacapone-1 -->
 
 ## この予測が妥当である理由
 
@@ -141,6 +147,8 @@ PLA2G6 関連神経変性症にはジストニア・パーキンソニズムの�
 | 2026-11-06 | 削除：「承認番号 622498501、取消」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: entacapone prescribing information, Rising Pharma Holdings, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ee02a04a-4b42-4cfa-8d9d-b1459c0ee9fd) |
 | 2026-12-01 | 「- 日本では販売されており、6件の販売承認のうち6件が有効です。」→- 日本での件数と状態はクイック概要と日本市販情報の表にあります。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：パーキンソン病（COMT 阻害薬、抗ジスキネジア）→レボドパ・カルビドパ又はレボドパ・ベンセラジド塩酸塩との併用によるパーキンソン病… | 訂正 | [添付文書（効能または効果）：コムタン錠100mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00052766）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052766)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：パーキンソン病（COMT 阻害薬、抗ジスキネジア）→レボドパ製剤との併用によるパーキンソン病における症状の日内変動（wearing-… | 訂正 | [添付文書（効能または効果）：コムタン錠100mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00052766）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052766)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

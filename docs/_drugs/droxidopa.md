@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Droxidopa"
 predicted_indications: ["variably protease-sensitive prionopathy"]
-last_modified_at: 2026-11-24
-description: "Droxidopa：予測新適応症は変異プロテアーゼ感受性プリオノパチー (Variably protease-sensitive prionopathy)（エビデンスレベル L5）。既存適応症：パーキンソン病治療薬、ノルアドレナリン補充薬（パーキンソン病、シャイ・ドレーガー症候群、家族性アミロイドポリニューロパチー）"
+last_modified_at: 2026-12-01
+description: "Droxidopa：予測新適応症は変異プロテアーゼ感受性プリオノパチー (Variably protease-sensitive prionopathy)（エビデンスレベル L5）。既存適応症：パーキンソン病におけるすくみ足・たちくらみ、シャイドレーガー症候群等における起立性低血圧、透析患者の起立性低血圧に伴う症状の改善"
 ---
 
 # Droxidopa
@@ -46,13 +46,19 @@ TxGNN モデルは**変異プロテアーゼ感受性プリオノパチー (Vari
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | パーキンソン病治療薬、ノルアドレナリン補充薬（パーキンソン病、シャイ・ドレーガー症候群、家族性アミロイドポリニューロパチー） |
+| 既存適応症 | パーキンソン病（Yahr重症度ステージIII）におけるすくみ足、たちくらみの改善、シャイドレーガー症候群・家族性アミロイドポリニューロパチーにおける起立性低血圧、失神、たちくらみの改善、起立性低血圧を伴う血液透析患者のめまい・ふらつき・たちくらみ、倦怠感、脱力感の改善 |
 | 予測新規適応症 | 変異プロテアーゼ感受性プリオノパチー (Variably protease-sensitive prionopathy) |
 | TxGNN 予測スコア | 0.9933 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 4 件／全 7 件） |
 | 承認番号数 | 7 件（有効 4 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-droxidopa-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／パーキンソン病治療薬、ノルアドレナリン補充薬（パーキンソン病、シャイ・ドレーガー症候群、家族性アミロイドポリニューロパチー）」でした。訂正：添付文書（ドプスOD錠100mg）の効能・効果は「パーキンソン病（Yahr重症度ステージIII）におけるすくみ足、たちくらみの改善、シャイドレーガー症候群・家族性アミロイドポリニューロパチーにおける起立性低血圧、失神、たちくらみの改善、起立性低血圧を伴う血液透析患者のめまい・ふらつき・たちくらみ、倦怠感、脱力感の改善」です。「パーキンソン病治療薬、ノルアドレナリン補充薬（パーキンソン病、シャイ・ドレーガー症候群、家族性アミロイドポリニューロパチー）」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。出典：[添付文書（効能または効果）：ドプスOD錠100mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00072087）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00072087)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-droxidopa-1 -->
 
 ## この予測が妥当である理由
 
@@ -131,6 +137,8 @@ TxGNN のスコアは高いものの、この予測を支持する臨床試験�
 | 2026-11-12 | 削除：「市販が整理済みである点を踏まえた、供給・剤形面の実現可能性の確認」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-17 | 訂正：承認の件数・状態を医薬品マスターの最新収載状況に合わせました | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Northera (droxidopa) prescribing information, Lundbeck Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2179f02c-48d7-48eb-8007-5ae43d8d16bc) |
+| 2026-12-01 | クイック概要「既存適応症」：パーキンソン病治療薬、ノルアドレナリン補充薬（パーキンソン病、シャイ・ドレーガー…→パーキンソン病（Yahr重症度ステージIII）におけるすくみ足、たちくらみの改善… | 訂正 | [添付文書（効能または効果）：ドプスOD錠100mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00072087）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00072087)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：パーキンソン病治療薬、ノルアドレナリン補充薬（パーキンソン病、シャイ・ドレーガー…→パーキンソン病におけるすくみ足・たちくらみ、シャイドレーガー症候群等における起立… | 訂正 | [添付文書（効能または効果）：ドプスOD錠100mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00072087）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00072087)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

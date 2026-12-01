@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "Levocetirizine"
 predicted_indications: ["rheumatoid arthritis", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "brachydactyly-syndactyly syndrome"]
-last_modified_at: 2026-11-24
-description: "Levocetirizine：予測新適応症は関節リウマチ (Rheumatoid Arthritis)（エビデンスレベル L5）。既存適応症：アレルギー性鼻炎（抗アレルギー薬、H1 受容体拮抗薬）"
+last_modified_at: 2026-12-01
+description: "Levocetirizine：予測新適応症は関節リウマチ (Rheumatoid Arthritis)（エビデンスレベル L5）。既存適応症：アレルギー性鼻炎、蕁麻疹、湿疹・皮膚炎、痒疹、皮膚そう痒症（小児は皮膚疾患に伴うそう痒）"
 ---
 
 # Levocetirizine
@@ -46,13 +46,19 @@ TxGNN モデルは**関節リウマチ (Rheumatoid Arthritis)** に有効であ�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | アレルギー性鼻炎（抗アレルギー薬、H1 受容体拮抗薬） |
+| 既存適応症 | アレルギー性鼻炎、蕁麻疹、湿疹・皮膚炎、痒疹、皮膚そう痒症（小児は皮膚疾患に伴うそう痒） |
 | 予測新規適応症 | 関節リウマチ (Rheumatoid Arthritis) |
 | TxGNN 予測スコア | 0.9973 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 18 件以上） |
 | 承認番号数 | 20 件以上 |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-levocetirizine-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／アレルギー性鼻炎（抗アレルギー薬、H1 受容体拮抗薬）」でした。訂正：添付文書（ザイザルシロップ0.05％）の効能・効果は「アレルギー性鼻炎、蕁麻疹、湿疹・皮膚炎、痒疹、皮膚そう痒症（小児は皮膚疾患に伴うそう痒）」です。「アレルギー性鼻炎（抗アレルギー薬、H1 受容体拮抗薬）」は効能・効果の一部しか載せていないか、薬効分類名を含んでいます（2026-12-01 確認）。出典：[添付文書（効能または効果）：ザイザルシロップ0.05％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00062678）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00062678)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-levocetirizine-1 -->
 
 ## この予測が妥当である理由
 
@@ -143,6 +149,8 @@ TxGNN の予測が唯一の根拠であり、臨床試験も文献も存在し�
 | 2026-11-06 | 削除：「失効の理由を含む」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Xyzal (levocetirizine dihydrochloride) prescribing information, Chattem, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1673f7ff-0c7c-4403-86cf-c05eb1475222) |
 | 2026-12-01 | 「また、日本では有効な承認が残っていません。現時点で」→現時点で | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：アレルギー性鼻炎（抗アレルギー薬、H1 受容体拮抗薬）→アレルギー性鼻炎、蕁麻疹、湿疹・皮膚炎、痒疹、皮膚そう痒症（小児は皮膚疾患に伴う… | 訂正 | [添付文書（効能または効果）：ザイザルシロップ0.05％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00062678）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00062678)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：アレルギー性鼻炎（抗アレルギー薬、H1 受容体拮抗薬）→アレルギー性鼻炎、蕁麻疹、湿疹・皮膚炎、痒疹、皮膚そう痒症（小児は皮膚疾患に伴う… | 訂正 | [添付文書（効能または効果）：ザイザルシロップ0.05％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00062678）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00062678)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

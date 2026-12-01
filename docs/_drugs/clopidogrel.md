@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 7
 monitor_inn: "Clopidogrel"
 predicted_indications: ["migraine with brainstem aura", "migraine disorder", "osteoarthritis", "tendinitis", "idiopathic granulomatous myositis", "myositis fibrosa", "rheumatoid arthritis"]
-last_modified_at: 2026-11-24
-description: "Clopidogrel：予測新適応症は片頭痛 (Migraine Disorder)。順位 1 位は脳幹性前兆を伴う片頭痛 (Migraine with Brainstem A…（エビデンスレベル L5）。既存適応症：抗凝固薬、血小板凝集抑制薬、P2Y12阻害薬"
+last_modified_at: 2026-12-01
+description: "Clopidogrel：予測新適応症は片頭痛 (Migraine Disorder)。順位 1 位は脳幹性前兆を伴う片頭痛 (Migraine with Brainstem A…（エビデンスレベル L5）。既存適応症：虚血性脳血管障害後の再発抑制、PCIが適用される虚血性心疾患、末梢動脈疾患における血栓・塞栓形成の抑制"
 ---
 
 # Clopidogrel
@@ -47,13 +47,19 @@ TxGNN モデルは、上位予測の一つである**片頭痛 (Migraine Disorde
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 抗凝固薬、血小板凝集抑制薬、P2Y12阻害薬 |
+| 既存適応症 | 虚血性脳血管障害（心原性脳塞栓症を除く）後の再発抑制、経皮的冠動脈形成術（PCI）が適用される虚血性心疾患（急性冠症候群、安定狭心症、陳旧性心筋梗塞）、末梢動脈疾患における血栓・塞栓形成の抑制 |
 | 予測新規適応症 | 脳幹性前兆を伴う片頭痛 |
 | TxGNN 予測スコア | 0.9944 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 19 件以上） |
 | 承認番号数 | 20 件以上 |
 | 推奨決定 | Proceed with Guardrails |
+
+<!-- review:begin jp-lic-20261201o-clopidogrel-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／抗凝固薬、血小板凝集抑制薬、P2Y12阻害薬」でした。訂正：添付文書（プラビックス錠25mg）の効能・効果は「虚血性脳血管障害（心原性脳塞栓症を除く）後の再発抑制、経皮的冠動脈形成術（PCI）が適用される虚血性心疾患（急性冠症候群、安定狭心症、陳旧性心筋梗塞）、末梢動脈疾患における血栓・塞栓形成の抑制」です。「抗凝固薬、血小板凝集抑制薬、P2Y12阻害薬」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。出典：[添付文書（効能または効果）：プラビックス錠25mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051398）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051398)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-clopidogrel-1 -->
 
 ## この予測が妥当である理由
 
@@ -156,6 +162,8 @@ TxGNN モデルは、上位予測の一つである**片頭痛 (Migraine Disorde
 | 2026-11-06 | 削除：「日本での承認が全件整理済みであるため、供給・承認状況の再確認」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Plavix (clopidogrel) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de8b0b67-eb25-4684-83b5-7ad785314227) |
 | 2026-12-01 | 「日本ではクロピドグレルは市販されており、有効な承認が20件あります。」→件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：抗凝固薬、血小板凝集抑制薬、P2Y12阻害薬→虚血性脳血管障害（心原性脳塞栓症を除く）後の再発抑制、経皮的冠動脈形成術（PCI… | 訂正 | [添付文書（効能または効果）：プラビックス錠25mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051398）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051398)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：抗凝固薬、血小板凝集抑制薬、P2Y12阻害薬→虚血性脳血管障害後の再発抑制、PCIが適用される虚血性心疾患、末梢動脈疾患におけ… | 訂正 | [添付文書（効能または効果）：プラビックス錠25mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051398）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051398)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

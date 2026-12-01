@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "bromperidol"
 predicted_indications: ["insomnia (disease)"]
-last_modified_at: 2026-11-24
-description: "Bromperidol：予測新適応症は不眠症 (Insomnia)（エビデンスレベル L5）。既存適応症：統合失調症治療薬、ドパミン D2 受容体拮抗薬"
+last_modified_at: 2026-12-01
+description: "Bromperidol：予測新適応症は不眠症 (Insomnia)（エビデンスレベル L5）。既存適応症：統合失調症"
 ---
 
 # Bromperidol
@@ -45,13 +45,19 @@ TxGNN モデルは**不眠症 (Insomnia)** に有効である可能性を予測�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 統合失調症治療薬、ドパミン D2 受容体拮抗薬 |
+| 既存適応症 | 統合失調症 |
 | 予測新規適応症 | 不眠症 (Insomnia) |
 | TxGNN 予測スコア | 0.9985 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 10 件／全 10 件） |
 | 承認番号数 | 10 件（有効 10 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-bromperidol-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／統合失調症治療薬、ドパミン D2 受容体拮抗薬」でした。訂正：添付文書（ブロムペリドール錠1mg「サワイ」）の効能・効果は「統合失調症」です。「統合失調症治療薬、ドパミン D2 受容体拮抗薬」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。出典：[添付文書（効能または効果）：ブロムペリドール錠1mg「サワイ」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00061638）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00061638)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-bromperidol-1 -->
 
 ## この予測が妥当である理由
 
@@ -124,6 +130,8 @@ TxGNN のスコアは高い（0.9985）ものの、計算上の予測にすぎ�
 | 2026-11-06 | 削除：「さらに、日本では現在販売中の製剤がなく、安全性情報（警告・禁忌）も確認できていないため、先に進める段階にはありません」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-06 | 削除：「販売中の製剤がない現状を踏まえ」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え（2026-11-20 改訂、旧版は記録に保存） | [ChEMBL CHEMBL28218 (bromperidol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL28218) |
+| 2026-12-01 | クイック概要「既存適応症」：統合失調症治療薬、ドパミン D2 受容体拮抗薬→統合失調症 | 訂正 | [添付文書（効能または効果）：ブロムペリドール錠1mg「サワイ」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00061638）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00061638)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：統合失調症治療薬、ドパミン D2 受容体拮抗薬→統合失調症 | 訂正 | [添付文書（効能または効果）：ブロムペリドール錠1mg「サワイ」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00061638）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00061638)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

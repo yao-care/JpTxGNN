@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "Galantamine"
 predicted_indications: ["psychogenic movement disorders", "chronic tic disorder", "primary orthostatic tremor", "extrapyramidal and movement disease", "benign shuddering attacks", "tremor-nystagmus-duodenal ulcer syndrome", "lingual-facial-buccal dyskinesia", "benign paroxysmal tonic upgaze of childhood with ataxia", "acute intermittent porphyria"]
-last_modified_at: 2026-11-24
-description: "Galantamine：予測新適応症は心因性運動障害 (Psychogenic Movement Disorders)（エビデンスレベル L5）。既存適応症：認知症治療薬、アセチルコリンエステラーゼ阻害薬"
+last_modified_at: 2026-12-01
+description: "Galantamine：予測新適応症は心因性運動障害 (Psychogenic Movement Disorders)（エビデンスレベル L5）。既存適応症：軽度及び中等度のアルツハイマー型認知症における認知症症状の進行抑制"
 ---
 
 # Galantamine
@@ -46,13 +46,19 @@ TxGNN モデルは**心因性運動障害 (Psychogenic Movement Disorders)** に
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 認知症治療薬、アセチルコリンエステラーゼ阻害薬 |
+| 既存適応症 | 軽度及び中等度のアルツハイマー型認知症における認知症症状の進行抑制 |
 | 予測新規適応症 | 心因性運動障害 (Psychogenic Movement Disorders) |
 | TxGNN 予測スコア | 0.9990 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 20 件以上） |
 | 承認番号数 | 20 件以上 |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-galantamine-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／認知症治療薬、アセチルコリンエステラーゼ阻害薬」でした。訂正：添付文書（レミニール錠4mg）の効能・効果は「軽度及び中等度のアルツハイマー型認知症における認知症症状の進行抑制」です。「認知症治療薬、アセチルコリンエステラーゼ阻害薬」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。出典：[添付文書（効能または効果）：レミニール錠4mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00059343）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059343)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-galantamine-1 -->
 
 ## この予測が妥当である理由
 
@@ -165,6 +171,8 @@ TxGNN モデルは**心因性運動障害 (Psychogenic Movement Disorders)** に
 | 2026-11-06 | 削除：「現在有効な承認はなく、20 件すべてが取消済みです」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: galantamine prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=261889d3-41c8-4655-98f7-41317778e7a1) |
 | 2026-12-01 | 「- 日本では販売されており、有効な承認が20件ありますが、AChE 阻害薬が…」→- AChE 阻害薬が運動障害を誘発するという報告もあるため、現時点で進めるのは適切ではありませ… | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：認知症治療薬、アセチルコリンエステラーゼ阻害薬→軽度及び中等度のアルツハイマー型認知症における認知症症状の進行抑制 | 訂正 | [添付文書（効能または効果）：レミニール錠4mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00059343）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059343)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：認知症治療薬、アセチルコリンエステラーゼ阻害薬→軽度及び中等度のアルツハイマー型認知症における認知症症状の進行抑制 | 訂正 | [添付文書（効能または効果）：レミニール錠4mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00059343）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059343)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

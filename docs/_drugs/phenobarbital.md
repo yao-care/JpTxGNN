@@ -5,8 +5,8 @@ parent: モデル予測のみ
 nav_order: 242
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
-description: "Phenobarbital：予測新適応症は三叉神経腫瘍 (Trigeminal Nerve Neoplasm)（エビデンスレベル L5）。既存適応症：不眠症（抗不安薬、抗けいれん薬、催眠鎮静薬）"
+last_modified_at: 2026-12-01
+description: "Phenobarbital：予測新適応症は三叉神経腫瘍 (Trigeminal Nerve Neoplasm)（エビデンスレベル L5）。既存適応症：不眠症、不安緊張状態の鎮静、てんかんのけいれん発作（強直間代発作、焦点発作）、自律神経発作、精神運動発作"
 monitor_inn: "Phenobarbital"
 predicted_indications: ["trigeminal nerve neoplasm", "trigeminal neuralgia", "beta-ketothiolase deficiency"]
 ---
@@ -46,13 +46,19 @@ TxGNN モデルは**三叉神経腫瘍 (Trigeminal Nerve Neoplasm)** に有効�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 不眠症（抗不安薬、抗けいれん薬、催眠鎮静薬） |
+| 既存適応症 | 不眠症、不安緊張状態の鎮静、てんかんのけいれん発作（強直間代発作、焦点発作）、自律神経発作、精神運動発作 |
 | 予測新規適応症 | 三叉神経腫瘍 (Trigeminal Nerve Neoplasm) |
 | TxGNN 予測スコア | 0.9996 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 9 件／全 9 件） |
 | 承認番号数 | 9 件（有効 9 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-phenobarbital-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／不眠症（抗不安薬、抗けいれん薬、催眠鎮静薬）」でした。訂正：添付文書（フェノバール原末、フェノバール注射液100mg）の効能・効果は「不眠症、不安緊張状態の鎮静、てんかんのけいれん発作（強直間代発作、焦点発作）、自律神経発作、精神運動発作」です。「不眠症（抗不安薬、抗けいれん薬、催眠鎮静薬）」は効能・効果の一部しか載せていないか、薬効分類名を含んでいます（2026-12-01 確認）。出典：[添付文書（効能または効果）：フェノバール原末（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057293）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057293)；[添付文書（効能または効果）：フェノバール注射液100mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051566）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051566)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-phenobarbital-1 -->
 
 ## この予測が妥当である理由
 
@@ -146,6 +152,8 @@ TxGNN モデルは**三叉神経腫瘍 (Trigeminal Nerve Neoplasm)** に有効�
 | 2026-11-06 | 削除：「日本では現在、有効な承認はなく、9 件すべてが取消済みです」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Sezaby (phenobarbital sodium) prescribing information, Sun Pharmaceutical Industries, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8c7d0402-4977-4c25-bc4b-11db91339e9a) |
 | 2026-12-01 | 「- 日本では9件の承認すべてが有効で、販売されています。」→- 日本での件数と状態はクイック概要と日本市販情報の表にあります。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：不眠症（抗不安薬、抗けいれん薬、催眠鎮静薬）→不眠症、不安緊張状態の鎮静、てんかんのけいれん発作（強直間代発作、焦点発作）、自… | 訂正 | [添付文書（効能または効果）：フェノバール原末（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057293）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057293)；[添付文書（効能または効果）：フェノバール注射液100mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051566）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051566)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：不眠症（抗不安薬、抗けいれん薬、催眠鎮静薬）→不眠症、不安緊張状態の鎮静、てんかんのけいれん発作（強直間代発作、焦点発作）、自… | 訂正 | [添付文書（効能または効果）：フェノバール原末（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057293）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057293)；[添付文書（効能または効果）：フェノバール注射液100mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051566）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051566)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

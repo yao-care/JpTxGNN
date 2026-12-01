@@ -5,8 +5,8 @@ parent: モデル予測のみ
 nav_order: 117
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
-description: "Erythromycin：予測新適応症は点状表層角結膜炎 (Punctate Epithelial Keratoconjunctivitis)（エビデンスレベル L5）。既存適応症：抗生物質（タンパク質合成阻害薬）：淋菌感染症、軟性下疳、梅毒、性病性リンパ肉芽腫、猩紅熱、ジフテリア、百日咳、破傷風、ガス壊疽、アメーバ赤痢"
+last_modified_at: 2026-12-01
+description: "Erythromycin：予測新適応症は点状表層角結膜炎 (Punctate Epithelial Keratoconjunctivitis)（エビデンスレベル L5）。既存適応症：本剤感性菌による皮膚感染症、肺炎、尿道炎、淋菌感染症、梅毒、中耳炎、ジフテリア、百日咳など"
 monitor_inn: "Erythromycin"
 predicted_indications: ["punctate epithelial keratoconjunctivitis", "exposure keratitis", "lymphogranuloma venereum", "necrotizing ulcerative gingivitis"]
 ---
@@ -45,13 +45,19 @@ TxGNN モデルは**点状表層角結膜炎 (Punctate Epithelial Keratoconjunct
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 抗生物質（タンパク質合成阻害薬）：淋菌感染症、軟性下疳、梅毒、性病性リンパ肉芽腫、猩紅熱、ジフテリア、百日咳、破傷風、ガス壊疽、アメーバ赤痢 |
+| 既存適応症 | 本剤感性菌による表在性・深在性皮膚感染症、扁桃炎、肺炎、腎盂腎炎、尿道炎、淋菌感染症、梅毒、子宮内感染、中耳炎、猩紅熱、ジフテリア、百日咳など（錠剤はほかに軟性下疳、破傷風など） |
 | 予測新規適応症 | 点状表層角結膜炎 (Punctate Epithelial Keratoconjunctivitis) |
 | TxGNN 予測スコア | 0.9989 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 7 件／全 7 件） |
 | 承認番号数 | 7 件（有効 7 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-erythromycin-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／抗生物質（タンパク質合成阻害薬）：淋菌感染症、軟性下疳、梅毒、性病性リンパ肉芽腫、猩紅熱、ジフテリア、百日咳、破傷風、ガス壊疽、アメーバ赤痢」でした。訂正：添付文書（エリスロシン錠100mg、エリスロシンドライシロップ10％、エリスロシン点滴静注用500mg）の効能・効果は「本剤感性菌による表在性・深在性皮膚感染症、扁桃炎、肺炎、腎盂腎炎、尿道炎、淋菌感染症、梅毒、子宮内感染、中耳炎、猩紅熱、ジフテリア、百日咳など（錠剤はほかに軟性下疳、破傷風など）」です。「抗生物質（タンパク質合成阻害薬）：淋菌感染症、軟性下疳、梅毒、性病性リンパ肉芽腫、猩紅熱、ジフテリア、百日咳、破傷風、ガス壊疽、アメーバ赤痢」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。出典：[添付文書（効能または効果）：エリスロシン錠100mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00049486）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00049486)；[添付文書（効能または効果）：エリスロシンドライシロップ10％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068356）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068356)；[添付文書（効能または効果）：エリスロシン点滴静注用500mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057097）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057097)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-erythromycin-1 -->
 
 ## この予測が妥当である理由
 
@@ -132,6 +138,8 @@ TxGNN モデルは**点状表層角結膜炎 (Punctate Epithelial Keratoconjunct
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Ery-Tab (erythromycin) prescribing information, Arbor Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fda44eb6-7901-4b80-ba0b-216f6cacf3fd) |
 | 2026-12-01 | 「日本では販売されており、7 件の承認のうち 7 件が有効です。」→件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：抗生物質（タンパク質合成阻害薬）：淋菌感染症、軟性下疳、梅毒、性病性リンパ肉芽腫…→本剤感性菌による表在性・深在性皮膚感染症、扁桃炎、肺炎、腎盂腎炎、尿道炎、淋菌感… | 訂正 | [添付文書（効能または効果）：エリスロシン錠100mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00049486）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00049486)；[添付文書（効能または効果）：エリスロシンドライシロップ10％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068356）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068356)；[添付文書（効能または効果）：エリスロシン点滴静注用500mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057097）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057097)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：抗生物質（タンパク質合成阻害薬）：淋菌感染症、軟性下疳、梅毒、性病性リンパ肉芽腫…→本剤感性菌による皮膚感染症、肺炎、尿道炎、淋菌感染症、梅毒、中耳炎、ジフテリア、… | 訂正 | [添付文書（効能または効果）：エリスロシン錠100mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00049486）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00049486)；[添付文書（効能または効果）：エリスロシンドライシロップ10％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068356）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068356)；[添付文書（効能または効果）：エリスロシン点滴静注用500mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057097）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057097)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

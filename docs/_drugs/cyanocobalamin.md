@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Cyanocobalamin"
 predicted_indications: ["biotin metabolic disease"]
-last_modified_at: 2026-11-24
-description: "Cyanocobalamin：予測新適応症はビオチン代謝疾患 (biotin metabolic disease)（エビデンスレベル L5）。既存適応症：貧血治療薬、造血薬、ビタミンB12補充薬（甲状腺機能亢進症、広節裂頭条虫症に関連）"
+last_modified_at: 2026-12-01
+description: "Cyanocobalamin：予測新適応症はビオチン代謝疾患 (biotin metabolic disease)（エビデンスレベル L5）。既存適応症：ビタミンB12欠乏症、巨赤芽球性貧血など（注射剤）、調節性眼精疲労における微動調節の改善（点眼液）"
 ---
 
 # Cyanocobalamin
@@ -45,13 +45,19 @@ TxGNN モデルは**ビオチン代謝疾患 (biotin metabolic disease)** に有
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 貧血治療薬、造血薬、ビタミンB12補充薬（甲状腺機能亢進症、広節裂頭条虫症に関連） |
+| 既存適応症 | 注射剤：ビタミンB12欠乏症の予防及び治療、巨赤芽球性貧血、広節裂頭条虫症、悪性貧血に伴う神経障害など／点眼液：調節性眼精疲労における微動調節の改善 |
 | 予測新規適応症 | ビオチン代謝疾患 (biotin metabolic disease) |
 | TxGNN 予測スコア | 0.9960 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 12 件／全 12 件） |
 | 承認番号数 | 12 件（有効 12 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-cyanocobalamin-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／貧血治療薬、造血薬、ビタミンB12補充薬（甲状腺機能亢進症、広節裂頭条虫症に関連）」でした。訂正：添付文書（シアノコバラミン注1000μg「NP」、サンコバ点眼液0.02％）の効能・効果は「注射剤：ビタミンB12欠乏症の予防及び治療、巨赤芽球性貧血、広節裂頭条虫症、悪性貧血に伴う神経障害など／点眼液：調節性眼精疲労における微動調節の改善」です。「貧血治療薬、造血薬、ビタミンB12補充薬（甲状腺機能亢進症、広節裂頭条虫症に関連）」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。出典：[添付文書（効能または効果）：シアノコバラミン注1000μg「NP」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00063128）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00063128)；[添付文書（効能または効果）：サンコバ点眼液0.02％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00053103）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00053103)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-cyanocobalamin-1 -->
 
 ## この予測が妥当である理由
 
@@ -133,6 +139,8 @@ TxGNN モデルは**ビオチン代謝疾患 (biotin metabolic disease)** に有
 | 2026-11-06 | 削除：「機序的な関連も弱く、日本では現在有効な承認がありません」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: cyanocobalamin prescribing information, SOLA Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e559c6c8-2973-77fb-e053-2995a90af43d) |
 | 2026-12-01 | 「国内で販売されており、承認 12 件のうち 12 件が有効です。」→件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：貧血治療薬、造血薬、ビタミンB12補充薬（甲状腺機能亢進症、広節裂頭条虫症に関連…→注射剤：ビタミンB12欠乏症の予防及び治療、巨赤芽球性貧血、広節裂頭条虫症、悪性… | 訂正 | [添付文書（効能または効果）：シアノコバラミン注1000μg「NP」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00063128）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00063128)；[添付文書（効能または効果）：サンコバ点眼液0.02％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00053103）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00053103)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：貧血治療薬、造血薬、ビタミンB12補充薬（甲状腺機能亢進症、広節裂頭条虫症に関連…→ビタミンB12欠乏症、巨赤芽球性貧血など（注射剤）、調節性眼精疲労における微動調… | 訂正 | [添付文書（効能または効果）：シアノコバラミン注1000μg「NP」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00063128）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00063128)；[添付文書（効能または効果）：サンコバ点眼液0.02％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00053103）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00053103)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

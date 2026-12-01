@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Dutasteride"
 predicted_indications: ["Ambras type hypertrichosis universalis congenita", "hypertrichosis (disease)", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "hypotrichosis simplex of the scalp", "congenital hypotrichosis milia", "diffuse alopecia areata", "migraine with brainstem aura", "familial isolated trichomegaly"]
-last_modified_at: 2026-11-24
-description: "Dutasteride：予測新適応症はアンブラス型先天性全身性多毛症 (Ambras type hypertrichosis universalis congenita)（エビデンスレベル L5）。既存適応症：前立腺肥大症治療薬、抗アンドロゲン薬、5α還元酵素阻害薬"
+last_modified_at: 2026-12-01
+description: "Dutasteride：予測新適応症はアンブラス型先天性全身性多毛症 (Ambras type hypertrichosis universalis congenita)（エビデンスレベル L5）。既存適応症：前立腺肥大症"
 ---
 
 # Dutasteride
@@ -46,13 +46,19 @@ TxGNN モデルは **アンブラス型先天性全身性多毛症 (Ambras type 
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 前立腺肥大症治療薬、抗アンドロゲン薬、5α還元酵素阻害薬 |
+| 既存適応症 | 前立腺肥大症 |
 | 予測新規適応症 | アンブラス型先天性全身性多毛症 (Ambras type hypertrichosis universalis congenita) |
 | TxGNN 予測スコア | 1.0000 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 19 件／全 19 件） |
 | 承認番号数 | 19 件（有効 19 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-dutasteride-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／前立腺肥大症治療薬、抗アンドロゲン薬、5α還元酵素阻害薬」でした。訂正：添付文書（アボルブカプセル0.5mg）の効能・効果は「前立腺肥大症」です。「前立腺肥大症治療薬、抗アンドロゲン薬、5α還元酵素阻害薬」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。出典：[添付文書（効能または効果）：アボルブカプセル0.5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057014）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057014)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-dutasteride-1 -->
 
 ## この予測が妥当である理由
 
@@ -136,6 +142,8 @@ DHT の抑制は理論上、アンドロゲン依存性の毛髪成長に影響�
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: dutasteride prescribing information, Strides Pharma Science Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c78d18cf-05df-4154-b2f9-39cc374ca9e3) |
 | 2026-12-01 | 「日本では承認 19 件のうち 19 件が有効です。」→件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | 「- 日本では販売されており、承認 19 件のうち 19 件が有効です。」→- 日本での件数と状態はクイック概要と日本市販情報の表にあります。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：前立腺肥大症治療薬、抗アンドロゲン薬、5α還元酵素阻害薬→前立腺肥大症 | 訂正 | [添付文書（効能または効果）：アボルブカプセル0.5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057014）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057014)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：前立腺肥大症治療薬、抗アンドロゲン薬、5α還元酵素阻害薬→前立腺肥大症 | 訂正 | [添付文書（効能または効果）：アボルブカプセル0.5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057014）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057014)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

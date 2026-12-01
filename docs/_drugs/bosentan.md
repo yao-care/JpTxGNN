@@ -5,8 +5,8 @@ parent: 中エビデンスレベル
 nav_order: 49
 evidence_level: L4
 indication_count: 8
-last_modified_at: 2026-11-24
-description: "Bosentan：予測新適応症は関節リウマチ (Rheumatoid Arthritis)（エビデンスレベル L4）。既存適応症：肺動脈性肺高血圧症、全身性強皮症（血圧降下薬、エンドセリン受容体拮抗薬）"
+last_modified_at: 2026-12-01
+description: "Bosentan：予測新適応症は関節リウマチ (Rheumatoid Arthritis)（エビデンスレベル L4）。既存適応症：肺動脈性肺高血圧症、全身性強皮症における手指潰瘍の発症抑制"
 monitor_inn: "bosentan"
 predicted_indications: ["rheumatoid arthritis", "brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "pseudoxanthoma elasticum, forme fruste", "kyphoscoliotic heart disease", "elastoma", "gout", "hypertrichosis (disease)"]
 ---
@@ -46,13 +46,19 @@ TxGNN モデルは**関節リウマチ (Rheumatoid Arthritis)** に有効であ�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 肺動脈性肺高血圧症、全身性強皮症（血圧降下薬、エンドセリン受容体拮抗薬） |
+| 既存適応症 | 肺動脈性肺高血圧症、全身性強皮症における手指潰瘍の発症抑制（手指潰瘍を現在有している、または既往歴のある場合に限る） |
 | 予測新規適応症 | 関節リウマチ (Rheumatoid Arthritis) |
 | TxGNN 予測スコア | 0.9980 |
 | エビデンスレベル | L4 |
 | 日本市販状況 | 販売中（有効な承認 9 件／全 10 件） |
 | 承認番号数 | 10 件（有効 9 件） |
 | 推奨決定 | Hold（研究課題として継続） |
+
+<!-- review:begin jp-lic-20261201o-bosentan-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／肺動脈性肺高血圧症、全身性強皮症（血圧降下薬、エンドセリン受容体拮抗薬）」でした。訂正：添付文書（トラクリア錠62.5mg、トラクリア小児用分散錠32mg）の効能・効果は「肺動脈性肺高血圧症、全身性強皮症における手指潰瘍の発症抑制（手指潰瘍を現在有している、または既往歴のある場合に限る）」です。「肺動脈性肺高血圧症、全身性強皮症（血圧降下薬、エンドセリン受容体拮抗薬）」は効能・効果の一部しか載せていないか、薬効分類名を含んでいます（2026-12-01 確認）。出典：[添付文書（効能または効果）：トラクリア錠62.5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00050615）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050615)；[添付文書（効能または効果）：トラクリア小児用分散錠32mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00066052）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00066052)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-bosentan-1 -->
 
 ## この予測が妥当である理由
 
@@ -150,6 +156,8 @@ TxGNN モデルは**関節リウマチ (Rheumatoid Arthritis)** に有効であ�
 | 2026-11-06 | 削除：「日本での承認状況（取消の経緯）と供給可否の確認」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-17 | 表：622512801 は有効ではなく薬価基準から削除済み | プログラム生成の承認情報表に置き換え（元の対応：訂正） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Tracleer (bosentan) prescribing information, Actelion Pharmaceuticals US, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=749e42fb-2fe0-45dd-9268-b43bb3f4081c) |
+| 2026-12-01 | クイック概要「既存適応症」：肺動脈性肺高血圧症、全身性強皮症（血圧降下薬、エンドセリン受容体拮抗薬）→肺動脈性肺高血圧症、全身性強皮症における手指潰瘍の発症抑制（手指潰瘍を現在有して… | 訂正 | [添付文書（効能または効果）：トラクリア錠62.5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00050615）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050615)；[添付文書（効能または効果）：トラクリア小児用分散錠32mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00066052）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00066052)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：肺動脈性肺高血圧症、全身性強皮症（血圧降下薬、エンドセリン受容体拮抗薬）→肺動脈性肺高血圧症、全身性強皮症における手指潰瘍の発症抑制 | 訂正 | [添付文書（効能または効果）：トラクリア錠62.5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00050615）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050615)；[添付文書（効能または効果）：トラクリア小児用分散錠32mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00066052）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00066052)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

@@ -5,8 +5,8 @@ parent: モデル予測のみ
 nav_order: 193
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
-description: "Lorazepam：予測新適応症は三叉神経腫瘍 (trigeminal nerve neoplasm)（エビデンスレベル L5）。既存適応症：神経症における不安（抗不安薬、抗けいれん薬、マイナートランキライザー）"
+last_modified_at: 2026-12-01
+description: "Lorazepam：予測新適応症は三叉神経腫瘍 (trigeminal nerve neoplasm)（エビデンスレベル L5）。既存適応症：神経症における不安・緊張・抑うつ、心身症（自律神経失調症、心臓神経症）における身体症候並びに不安・緊張・抑うつ"
 monitor_inn: "Lorazepam"
 predicted_indications: ["trigeminal nerve neoplasm"]
 ---
@@ -45,13 +45,19 @@ TxGNN モデルの第 1 位予測は**三叉神経腫瘍 (trigeminal nerve neopl
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 神経症における不安（抗不安薬、抗けいれん薬、マイナートランキライザー） |
+| 既存適応症 | 神経症における不安・緊張・抑うつ、心身症（自律神経失調症、心臓神経症）における身体症候並びに不安・緊張・抑うつ |
 | 予測新規適応症 | 三叉神経腫瘍 (trigeminal nerve neoplasm) |
 | TxGNN 予測スコア | 0.9987 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 5 件／全 8 件） |
 | 承認番号数 | 8 件（有効 5 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-lorazepam-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／神経症における不安（抗不安薬、抗けいれん薬、マイナートランキライザー）」でした。訂正：添付文書（ワイパックス錠0.5）の効能・効果は「神経症における不安・緊張・抑うつ、心身症（自律神経失調症、心臓神経症）における身体症候並びに不安・緊張・抑うつ」です。「神経症における不安（抗不安薬、抗けいれん薬、マイナートランキライザー）」は効能・効果の一部しか載せていないか、薬効分類名を含んでいます（2026-12-01 確認）。出典：[添付文書（効能または効果）：ワイパックス錠0.5（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00004628）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00004628)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-lorazepam-1 -->
 
 ## この予測が妥当である理由
 
@@ -151,6 +157,8 @@ TxGNN モデルの第 1 位予測は**三叉神経腫瘍 (trigeminal nerve neopl
 | 2026-11-17 | 訂正：承認の件数・状態を医薬品マスターの最新収載状況に合わせました | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-11-17 | 訂正：承認の件数・状態を医薬品マスターの最新収載状況に合わせました | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-11-17 | 表：671170471 は有効ではなく薬価基準から削除済み | プログラム生成の承認情報表に置き換え（元の対応：訂正） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
+| 2026-12-01 | クイック概要「既存適応症」：神経症における不安（抗不安薬、抗けいれん薬、マイナートランキライザー）→神経症における不安・緊張・抑うつ、心身症（自律神経失調症、心臓神経症）における身… | 訂正 | [添付文書（効能または効果）：ワイパックス錠0.5（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00004628）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00004628)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：神経症における不安（抗不安薬、抗けいれん薬、マイナートランキライザー）→神経症における不安・緊張・抑うつ、心身症（自律神経失調症、心臓神経症）における身… | 訂正 | [添付文書（効能または効果）：ワイパックス錠0.5（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00004628）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00004628)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

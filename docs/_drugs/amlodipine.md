@@ -5,8 +5,8 @@ parent: モデル予測のみ
 nav_order: 24
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
-description: "Amlodipine：予測新適応症は脳幹梗塞 (Brain Stem Infarction)（エビデンスレベル L5）。既存適応症：血圧降下薬、血管拡張薬、カルシウムチャネル遮断薬"
+last_modified_at: 2026-12-01
+description: "Amlodipine：予測新適応症は脳幹梗塞 (Brain Stem Infarction)（エビデンスレベル L5）。既存適応症：高血圧症、狭心症"
 monitor_inn: "Amlodipine"
 predicted_indications: ["brain stem infarction", "pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "malignant hypertensive renal disease", "cerebral artery occlusion", "Braddock syndrome", "MRI defined brain infarct", "ABri amyloidosis", "intracerebral hemorrhage"]
 ---
@@ -52,13 +52,19 @@ TxGNN モデルは**脳幹梗塞 (Brain Stem Infarction)** に有効である可
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 血圧降下薬、血管拡張薬、カルシウムチャネル遮断薬 |
+| 既存適応症 | 高血圧症、狭心症 |
 | 予測新規適応症 | 脳幹梗塞 (Brain Stem Infarction) |
 | TxGNN 予測スコア | 0.9994 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 16 件以上） |
 | 承認番号数 | 21 件以上 |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-amlodipine-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／血圧降下薬、血管拡張薬、カルシウムチャネル遮断薬」でした。訂正：添付文書（アムロジピン錠2.5mg「杏林」）の効能・効果は「高血圧症、狭心症」です。「血圧降下薬、血管拡張薬、カルシウムチャネル遮断薬」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。出典：[添付文書（効能または効果）：アムロジピン錠2.5mg「杏林」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00072131）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00072131)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-amlodipine-1 -->
 
 ## この予測が妥当である理由
 
@@ -163,6 +169,8 @@ TxGNN モデルは**脳幹梗塞 (Brain Stem Infarction)** に有効である可
 | 2026-12-01 | 「日本では現在販売されており、有効な承認は 20 件あります。主な承認は次のと…」→件数と状態はクイック概要と下表のとおりです。主な承認は次のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | 「日本では現在販売されており、有効な承認は 20 件あります。一方、」→日本での件数と状態はクイック概要と日本市販情報の表にあります。一方、 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | 「承認されていました」→承認されています（件数と状態はクイック概要と表） | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：血圧降下薬、血管拡張薬、カルシウムチャネル遮断薬→高血圧症、狭心症 | 訂正 | [添付文書（効能または効果）：アムロジピン錠2.5mg「杏林」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00072131）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00072131)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：血圧降下薬、血管拡張薬、カルシウムチャネル遮断薬→高血圧症、狭心症 | 訂正 | [添付文書（効能または効果）：アムロジピン錠2.5mg「杏林」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00072131）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00072131)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

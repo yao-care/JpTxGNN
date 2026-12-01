@@ -5,8 +5,8 @@ parent: 高エビデンスレベル
 nav_order: 291
 evidence_level: L2
 indication_count: 5
-last_modified_at: 2026-11-24
-description: "Sunitinib：予測新適応症は脂肪肉腫 (Liposarcoma)（エビデンスレベル L2）。既存適応症：抗悪性腫瘍薬、血管新生阻害薬、受容体型チロシンキナーゼ阻害薬"
+last_modified_at: 2026-12-01
+description: "Sunitinib：予測新適応症は脂肪肉腫 (Liposarcoma)（エビデンスレベル L2）。既存適応症：イマチニブ抵抗性の消化管間質腫瘍、根治切除不能又は転移性の腎細胞癌、膵神経内分泌腫瘍"
 monitor_inn: "Sunitinib"
 predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "dermatofibrosarcoma protuberans", "angiolipoma", "heart fibrosarcoma"]
 ---
@@ -45,13 +45,19 @@ TxGNN モデルは**脂肪肉腫 (Liposarcoma)** に有効である可能性を�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 抗悪性腫瘍薬、血管新生阻害薬、受容体型チロシンキナーゼ阻害薬 |
+| 既存適応症 | イマチニブ抵抗性の消化管間質腫瘍、根治切除不能又は転移性の腎細胞癌、膵神経内分泌腫瘍 |
 | 予測新規適応症 | 脂肪肉腫 (Liposarcoma) |
 | TxGNN 予測スコア | 0.9987 |
 | エビデンスレベル | L2 |
 | 日本市販状況 | 販売中（有効な承認 2 件／全 2 件） |
 | 承認番号数 | 2 件（有効 2 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-sunitinib-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／抗悪性腫瘍薬、血管新生阻害薬、受容体型チロシンキナーゼ阻害薬」でした。訂正：添付文書（スーテントカプセル12.5mg）の効能・効果は「イマチニブ抵抗性の消化管間質腫瘍、根治切除不能又は転移性の腎細胞癌、膵神経内分泌腫瘍」です。「抗悪性腫瘍薬、血管新生阻害薬、受容体型チロシンキナーゼ阻害薬」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。出典：[添付文書（効能または効果）：スーテントカプセル12.5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00054613）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054613)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-sunitinib-1 -->
 
 ## この予測が妥当である理由
 
@@ -138,6 +144,8 @@ TxGNN モデルは**脂肪肉腫 (Liposarcoma)** に有効である可能性を�
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Sutent (sunitinib malate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=43a4d7f8-48ae-4a63-9108-2fa8e3ea9d9c) |
 | 2026-12-01 | 「- 日本では販売されており、販売承認2件のうち2件が有効ですが、添付文書の警…」→- 添付文書の警告・禁忌のデータが得られていないため、安全性評価に進めません。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：抗悪性腫瘍薬、血管新生阻害薬、受容体型チロシンキナーゼ阻害薬→イマチニブ抵抗性の消化管間質腫瘍、根治切除不能又は転移性の腎細胞癌、膵神経内分泌… | 訂正 | [添付文書（効能または効果）：スーテントカプセル12.5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00054613）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054613)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：抗悪性腫瘍薬、血管新生阻害薬、受容体型チロシンキナーゼ阻害薬→イマチニブ抵抗性の消化管間質腫瘍、根治切除不能又は転移性の腎細胞癌、膵神経内分泌… | 訂正 | [添付文書（効能または効果）：スーテントカプセル12.5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00054613）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054613)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

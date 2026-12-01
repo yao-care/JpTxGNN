@@ -759,3 +759,16 @@ python3 scripts/check_seo_docs.py              # 必須 exit 0
 - `scripts/sync_known_rows.py`：「日本での販売状況」（狀態）、「日本での市場状況」（狀態），照同頁程式列的值同步（狀態類照狀態列、張數類照張數列）；寫「見上列」的指向寫法、頁上沒有程式列的頁、轉址頁、查核紀錄 claim／replacement／anchor 用到的列不動。`apply_drug_reviews.py`（非 --check）結尾每次跑（sync_notes_to_docs.py、每週排程 4b 都經過）；`check_seo_docs.py` 第 23 項擋兩列不一致。
 - 2026-12-01 套用：0 頁（noindex 0 頁）同步，last_modified_at 改 2026-12-01；受查核紀錄保護而沒同步的 0 列；正文沒有因此矛盾的句子，沒有新查核紀錄。「日本での販売状況」母目錄 sync_market_rows 本來就會同步（EXTRA_STATUS_LABELS），「日本での市場状況」1 列不在其中；兩者目前都跟狀態列一致，沒有改頁。
 - 驗證：apply --check 0、gate exit 0、full_check.sh 通過。
+
+## 既存適応症が薬効分類名になっていた頁の訂正、description の訂正機制（2026-12-01）
+
+用戶 2026-12-01 決定：
+- `scripts/apply_drug_reviews.py` 加 correct＋`field: "description"`（比照 CHTxGNN 第四輪／HkTxGNN 第六輪）：只在 front matter description 那一行把 claim 換成 replacement，不插查核框、只列在查核紀錄表、可重複執行；replacement 是 description 在地化句尾、而 `docs/_data/description_local_log.json` 登記的句尾已被 drug_meta_description.py 依快照重算過的，也算已套用。
+  tofisopam、primidone 的 description 以 `jp-lic-20261201i-tofisopam-4`、`-primidone-3` 更正（快速總覽格同日已改）。
+- 快速總覽「既存適応症」格寫的是藥效分類名（證據包 indication 欄是 KEGG 的薬効分類・疾患名，不是效能・効果原文）：兩支偵測全量掃（格內全是「…薬／剤／物質」類分類名 38 頁；獨立寬掃：格內任一處含分類名 71 頁），合計 74 頁（扣掉已改的 tofisopam、primidone，加 duloxetine）。
+  逐頁對 KEGG MEDICUS 的 JAPIC 添付文書「効能または効果」（現行収載品目，原研品優先）查證：60 頁改成效能・效果原文（長的忠實摘要、不增不減，多劑型分「内服／坐剤／外用／点眼…」列），每頁 `jp-lic-20261201o-<藥>-1`；description 照抄同一分類名的 60 頁以 `-2`（field: description，長的用較短的忠實摘要）更正；
+  dextromethorphan 正文「承認適応症は気管支拡張症に伴う咳」以 `-3` 更正、推論段以此為前提的一句以 `-4` 加註（模型預測與等級不動）。
+  疾病名部分與效能・効果一致、括號內只是補充分類名的 13 頁（acarbose、miglitol、entecavir、felodipine、telmisartan、vildagliptin、glimepiride、pioglitazone、mesalazine、limaprost、prednisolone、rivastigmine、vidarabine）不改，列進待查清單標 resolved；
+  troxipide（トロキシピド錠100mg）在 KEGG MEDICUS 查不到添付文書，列待查 open。indomethacin 的カプセル剤添付文書查不到，要約只含坐剤・パップ剤・静注用。
+- 衍生檔：search-index 的 original 先改成新值（62 個藥，含 tofisopam、primidone）再由母目錄 rebuild_search_index.py 重產、壓回單行；docs/data/drugs.json 的 original_indication 只讀 front matter original_indication（本站頁面沒有這欄），generate_drugs_json.py 重跑內容不變。
+  注意：母目錄 rebuild_search_index.py 不給站名會重寫 30 站的 search-index（Tw 也會被改），只要本站時跑完把其他站還原。

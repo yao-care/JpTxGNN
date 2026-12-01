@@ -6,7 +6,7 @@ nav_order: 255
 evidence_level: L5
 indication_count: 3
 last_modified_at: 2026-11-24
-description: "Primidone：予測新適応症は三叉神経腫瘍 (trigeminal nerve neoplasm)（エビデンスレベル L5）。既存適応症：点頭てんかん（抗てんかん薬）"
+description: "Primidone：予測新適応症は三叉神経腫瘍 (trigeminal nerve neoplasm)（エビデンスレベル L5）。既存適応症：てんかんのけいれん発作、精神運動発作、小型（運動）発作（抗てんかん薬）"
 monitor_inn: "Primidone"
 predicted_indications: ["trigeminal nerve neoplasm", "trigeminal neuralgia", "beta-ketothiolase deficiency"]
 ---
@@ -158,6 +158,7 @@ TxGNN モデルは **三叉神経腫瘍 (trigeminal nerve neoplasm)** に有効�
 | 2026-12-01 | 「承認されていました。」→承認されています。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | 「点頭てんかんを適応として承認」→てんかんのけいれん発作・精神運動発作・小型（運動）発作（点頭てんかんを含む） | 訂正 | [添付文書（効能または効果）：プリミドン錠250mg「日医工」、プリミドン細粒99.5％「日医工」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00059325）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059325)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | クイック概要「既存適応症」：点頭てんかん→添付文書の効能・効果 | 訂正 | [添付文書（効能または効果）：プリミドン錠250mg「日医工」、プリミドン細粒99.5％「日医工」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00059325）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059325)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：点頭てんかん→添付文書の効能・効果 | 訂正 | [添付文書（効能または効果）：プリミドン錠250mg「日医工」、プリミドン細粒99.5％「日医工」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00059325）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059325)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

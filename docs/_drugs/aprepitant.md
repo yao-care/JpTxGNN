@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "aprepitant"
 predicted_indications: ["nephrogenic syndrome of inappropriate antidiuresis", "hypertrichosis (disease)", "pulmonary hypertension", "leprosy", "Ambras type hypertrichosis universalis congenita", "malformation syndrome with odontal and/or periodontal component", "kyphoscoliotic heart disease", "syndrome with a Dandy-Walker malformation as major feature", "subarachnoid hemorrhage (disease)", "isolated genetic hair shaft abnormality"]
-last_modified_at: 2026-11-24
-description: "Aprepitant：予測新適応症は腎性不適切抗利尿症候群 (nephrogenic syndrome of inappropriate antidiuresis)（エビデンスレベル L5）。既存適応症：制吐薬、抗うつ薬、統合失調症治療薬、NK1受容体拮抗薬"
+last_modified_at: 2026-12-01
+description: "Aprepitant：予測新適応症は腎性不適切抗利尿症候群 (nephrogenic syndrome of inappropriate antidiuresis)（エビデンスレベル L5）。既存適応症：抗悪性腫瘍剤（シスプラチン等）投与に伴う消化器症状（悪心、嘔吐）（遅発期を含む）"
 ---
 
 # Aprepitant
@@ -45,13 +45,19 @@ TxGNN モデルは**腎性不適切抗利尿症候群 (nephrogenic syndrome of i
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 制吐薬、抗うつ薬、統合失調症治療薬、NK1受容体拮抗薬 |
+| 既存適応症 | 抗悪性腫瘍剤（シスプラチン等）投与に伴う消化器症状（悪心、嘔吐）（遅発期を含む） |
 | 予測新規適応症 | 腎性不適切抗利尿症候群 (nephrogenic syndrome of inappropriate antidiuresis) |
 | TxGNN 予測スコア | 0.9997 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 6 件／全 12 件） |
 | 承認番号数 | 12 件（有効 6 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-aprepitant-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／制吐薬、抗うつ薬、統合失調症治療薬、NK1受容体拮抗薬」でした。訂正：添付文書（アプレピタントカプセル125mg「サワイ」）の効能・効果は「抗悪性腫瘍剤（シスプラチン等）投与に伴う消化器症状（悪心、嘔吐）（遅発期を含む）」です。「制吐薬、抗うつ薬、統合失調症治療薬、NK1受容体拮抗薬」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。出典：[添付文書（効能または効果）：アプレピタントカプセル125mg「サワイ」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068248）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068248)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-aprepitant-1 -->
 
 ## この予測が妥当である理由
 
@@ -123,6 +129,8 @@ NSIAD は V2 受容体の活性化変異によって起こる疾患です。サ�
 | 2026-11-17 | 表：621971101 は有効ではなく薬価基準から削除済み | プログラム生成の承認情報表に置き換え（元の対応：訂正） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-11-17 | 表：621970901 は有効ではなく薬価基準から削除済み | プログラム生成の承認情報表に置き換え（元の対応：訂正） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Cinvanti (aprepitant) prescribing information, Heron Therapeutics, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4c218d3a-a508-4abc-9ed8-a6e8e191d1b4) |
+| 2026-12-01 | クイック概要「既存適応症」：制吐薬、抗うつ薬、統合失調症治療薬、NK1受容体拮抗薬→抗悪性腫瘍剤（シスプラチン等）投与に伴う消化器症状（悪心、嘔吐）（遅発期を含む） | 訂正 | [添付文書（効能または効果）：アプレピタントカプセル125mg「サワイ」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068248）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068248)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：制吐薬、抗うつ薬、統合失調症治療薬、NK1受容体拮抗薬→抗悪性腫瘍剤（シスプラチン等）投与に伴う消化器症状（悪心、嘔吐）（遅発期を含む） | 訂正 | [添付文書（効能または効果）：アプレピタントカプセル125mg「サワイ」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068248）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068248)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

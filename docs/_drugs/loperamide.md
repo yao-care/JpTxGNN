@@ -5,8 +5,8 @@ parent: モデル予測のみ
 nav_order: 191
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
-description: "Loperamide：予測新適応症は急性伝染性結膜炎 (Acute Contagious Conjunctivitis)（エビデンスレベル L5）。既存適応症：止瀉薬、蠕動抑制薬、オピオイド受容体作動薬"
+last_modified_at: 2026-12-01
+description: "Loperamide：予測新適応症は急性伝染性結膜炎 (Acute Contagious Conjunctivitis)（エビデンスレベル L5）。既存適応症：下痢症（小児用細粒は急性下痢症）"
 monitor_inn: "Loperamide"
 predicted_indications: ["acute contagious conjunctivitis", "amebic dysentery", "conjunctivitis", "gastroduodenitis", "pseudomembranous conjunctivitis", "parasitic conjunctivitis", "chronic follicular conjunctivitis", "conjunctival folliculosis", "serous conjunctivitis except viral", "Angelucci syndrome"]
 ---
@@ -45,13 +45,19 @@ TxGNN モデルは**急性伝染性結膜炎 (Acute Contagious Conjunctivitis)**
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 止瀉薬、蠕動抑制薬、オピオイド受容体作動薬 |
+| 既存適応症 | 下痢症（小児用細粒は急性下痢症） |
 | 予測新規適応症 | 急性伝染性結膜炎 (Acute Contagious Conjunctivitis) |
 | TxGNN 予測スコア | 0.9997 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 9 件／全 10 件） |
 | 承認番号数 | 10 件（有効 9 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-loperamide-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／止瀉薬、蠕動抑制薬、オピオイド受容体作動薬」でした。訂正：添付文書（ロペミンカプセル1mg、ロペミン小児用細粒0.05％）の効能・効果は「下痢症（小児用細粒は急性下痢症）」です。「止瀉薬、蠕動抑制薬、オピオイド受容体作動薬」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。出典：[添付文書（効能または効果）：ロペミンカプセル1mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051670）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051670)；[添付文書（効能または効果）：ロペミン小児用細粒0.05％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051669）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051669)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-loperamide-1 -->
 
 ## この予測が妥当である理由
 
@@ -136,6 +142,8 @@ TxGNN モデルは**急性伝染性結膜炎 (Acute Contagious Conjunctivitis)**
 | 2026-11-06 | 削除：「日本では現在、販売中の承認はなく、8 件すべてが取消済みです」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-06 | 削除：「日本では販売中の承認がなく、安全性情報も不足しています」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: loperamide hydrochloride prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74b9893a-18c3-4117-85c2-edab8e7b3b3b) |
+| 2026-12-01 | クイック概要「既存適応症」：止瀉薬、蠕動抑制薬、オピオイド受容体作動薬→下痢症（小児用細粒は急性下痢症） | 訂正 | [添付文書（効能または効果）：ロペミンカプセル1mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051670）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051670)；[添付文書（効能または効果）：ロペミン小児用細粒0.05％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051669）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051669)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：止瀉薬、蠕動抑制薬、オピオイド受容体作動薬→下痢症（小児用細粒は急性下痢症） | 訂正 | [添付文書（効能または効果）：ロペミンカプセル1mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051670）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051670)；[添付文書（効能または効果）：ロペミン小児用細粒0.05％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051669）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051669)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

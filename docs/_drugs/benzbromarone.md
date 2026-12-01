@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "benzbromarone"
 predicted_indications: ["hypouricemia, renal"]
-last_modified_at: 2026-11-24
-description: "Benzbromarone：予測新適応症は腎性低尿酸血症 (Hypouricemia, Renal)（エビデンスレベル L5）。既存適応症：痛風（尿酸排泄促進薬）"
+last_modified_at: 2026-12-01
+description: "Benzbromarone：予測新適応症は腎性低尿酸血症 (Hypouricemia, Renal)（エビデンスレベル L5）。既存適応症：痛風、高尿酸血症を伴う高血圧症における高尿酸血症の改善"
 ---
 
 # Benzbromarone
@@ -46,13 +46,19 @@ TxGNN モデルは**腎性低尿酸血症 (Hypouricemia, Renal)** に有効で�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 痛風（尿酸排泄促進薬） |
+| 既存適応症 | 痛風、高尿酸血症を伴う高血圧症における高尿酸血症の改善 |
 | 予測新規適応症 | 腎性低尿酸血症 (Hypouricemia, Renal) |
 | TxGNN 予測スコア | 0.9907 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 10 件／全 10 件） |
 | 承認番号数 | 10 件（有効 10 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-benzbromarone-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／痛風（尿酸排泄促進薬）」でした。訂正：添付文書（ユリノーム錠50mg）の効能・効果は「痛風、高尿酸血症を伴う高血圧症における高尿酸血症の改善」です。「痛風（尿酸排泄促進薬）」は効能・効果の一部しか載せていないか、薬効分類名を含んでいます（2026-12-01 確認）。出典：[添付文書（効能または効果）：ユリノーム錠50mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00050635）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050635)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-benzbromarone-1 -->
 
 ## この予測が妥当でない可能性が高い理由
 
@@ -130,6 +136,8 @@ TxGNN の高スコアは、薬物・標的・疾患の関連性を反映した�
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え（2026-11-20 改訂、旧版は記録に保存） | [ChEMBL CHEMBL388590 (benzbromarone): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL388590) |
 | 2026-12-01 | 「販売承認 10 件のうち 10 件が有効です。」→（削除） | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：痛風（尿酸排泄促進薬）→痛風、高尿酸血症を伴う高血圧症における高尿酸血症の改善 | 訂正 | [添付文書（効能または効果）：ユリノーム錠50mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00050635）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050635)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：痛風（尿酸排泄促進薬）→痛風、高尿酸血症を伴う高血圧症における高尿酸血症の改善 | 訂正 | [添付文書（効能または効果）：ユリノーム錠50mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00050635）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050635)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

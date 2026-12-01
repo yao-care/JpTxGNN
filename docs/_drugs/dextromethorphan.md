@@ -5,8 +5,8 @@ parent: モデル予測のみ
 nav_order: 91
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
-description: "Dextromethorphan：予測新適応症は鼻腔疾患 (nasal cavity disease)（エビデンスレベル L5）。既存適応症：鎮咳薬（気管支拡張症）"
+last_modified_at: 2026-12-01
+description: "Dextromethorphan：予測新適応症は鼻腔疾患 (nasal cavity disease)（エビデンスレベル L5）。既存適応症：感冒、気管支炎、気管支拡張症、肺炎、上気道炎などに伴う咳嗽"
 monitor_inn: "Dextromethorphan"
 predicted_indications: ["nasal cavity disease", "faucial diphtheria", "trigeminal autonomic cephalalgia", "cervical disc degenerative disorder", "allergic urticaria"]
 ---
@@ -38,14 +38,20 @@ predicted_indications: ["nasal cavity disease", "faucial diphtheria", "trigemina
 
 ## 一言要約
 
-デキストロメトルファンは、日本で鎮咳薬として使われてきた薬で、承認適応症は気管支拡張症に伴う咳です。
+デキストロメトルファンは、日本で鎮咳薬として使われてきた薬で、承認されている効能・効果は感冒、急性・慢性気管支炎、気管支拡張症、肺炎、肺結核、上気道炎に伴う咳嗽などです。
 TxGNN モデルは**鼻腔疾患 (nasal cavity disease)** に有効である可能性を予測していますが、関連する臨床試験と文献は **0 件**で、予測スコアのみが根拠です。
+
+<!-- review:begin jp-lic-20261201o-dextromethorphan-3 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「承認適応症は気管支拡張症に伴う咳です。」でした。訂正：メジコン錠15mg の添付文書の効能・効果は「感冒、急性気管支炎、慢性気管支炎、気管支拡張症、肺炎、肺結核、上気道炎（咽喉頭炎、鼻カタル）に伴う咳嗽」と「気管支造影術および気管支鏡検査時の咳嗽」で、気管支拡張症に限られません（2026-12-01 確認）。出典：[添付文書（効能または効果）：メジコン錠15mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00052400）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052400)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-dextromethorphan-3 -->
 
 ## クイック概要
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 鎮咳薬（気管支拡張症） |
+| 既存適応症 | 感冒、急性・慢性気管支炎、気管支拡張症、肺炎、肺結核、上気道炎に伴う咳嗽、気管支造影術および気管支鏡検査時の咳嗽 |
 | 予測新規適応症 | 鼻腔疾患 (nasal cavity disease) |
 | TxGNN 予測スコア | 0.9998 |
 | エビデンスレベル | L5 |
@@ -53,11 +59,23 @@ TxGNN モデルは**鼻腔疾患 (nasal cavity disease)** に有効である可�
 | 承認番号数 | 7 件（有効 7 件） |
 | 推奨決定 | Hold |
 
+<!-- review:begin jp-lic-20261201o-dextromethorphan-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／鎮咳薬（気管支拡張症）」でした。訂正：添付文書（メジコン錠15mg）の効能・効果は「感冒、急性・慢性気管支炎、気管支拡張症、肺炎、肺結核、上気道炎に伴う咳嗽、気管支造影術および気管支鏡検査時の咳嗽」です。「鎮咳薬（気管支拡張症）」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。出典：[添付文書（効能または効果）：メジコン錠15mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00052400）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052400)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-dextromethorphan-1 -->
+
 ## この予測が妥当である理由
 
 米国 FDA が承認した dextromethorphan hydrobromide, bupropion hydrochloride（Dextromethorphanを含む配合剤） の添付文書（Prescribing Information）の「Mechanism of Action」の項によると（非公式訳）、「デキストロメトルファンは、NMDA受容体（イオンチャネル型グルタミン酸受容体）の不競合的拮抗薬であり、シグマ-1受容体作動薬である。MDD及びアルツハイマー病による認知症に伴う激越の治療におけるデキストロメトルファンの作用機序は明らかではない。」英語原文："Dextromethorphan is an uncompetitive antagonist of the NMDA receptor (an ionotropic glutamate receptor) and a sigma-1 receptor agonist. The mechanism of dextromethorphan in the treatment of MDD and agitation associated with dementia due to Alzheimer’s disease is unclear."（[DailyMed: Auvelity (dextromethorphan hydrobromide, bupropion hydrochloride) prescribing information, Axsome Therapeutics, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dcefda7c-9a68-278e-e053-2995a90aec79)、版 2026-08-17、参照日 2026-11-19）。ただし、デキストロメトルファンは NMDA 受容体拮抗作用とシグマ-1 受容体作動作用を持ち、脳幹の咳中枢に働いて咳反射を抑える中枢性鎮咳薬として知られています。
 
 既存適応症は気管支拡張症に伴う咳で、予測された鼻腔疾患は同じ上気道・呼吸器領域にあります。ただし、鼻腔病変そのものに作用する機序を示すデータは、今回まとめたデータの中にありません。
+
+<!-- review:begin jp-lic-20261201o-dextromethorphan-4 -->
+
+> **確認による注記（2026-12-01）**：注記：この推論は既存適応症を気管支拡張症に伴う咳だけとしていますが、添付文書の効能・効果は感冒、急性・慢性気管支炎、気管支拡張症、肺炎、肺結核、上気道炎（咽喉頭炎、鼻カタル）に伴う咳嗽などです。予測そのものとエビデンスレベルは変えていません（2026-12-01 確認）。出典：[添付文書（効能または効果）：メジコン錠15mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00052400）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052400)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-dextromethorphan-4 -->
 
 そのため、この予測は TxGNN スコアのみに依存しており、機序面の裏付けは弱いと判断します。
 
@@ -122,6 +140,10 @@ TxGNN モデルは**鼻腔疾患 (nasal cavity disease)** に有効である可�
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Auvelity (dextromethorphan hydrobromide, bupropion hydrochloride) prescribing information, Axsome Therapeutics, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dcefda7c-9a68-278e-e053-2995a90aec79) |
 | 2026-12-01 | 「7 件の承認のうち 7 件が有効です。」→（削除） | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | 「日本では市販されており、7 件の承認すべてが有効です。」→日本での件数と状態はクイック概要と日本市販情報の表にあります。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：鎮咳薬（気管支拡張症）→感冒、急性・慢性気管支炎、気管支拡張症、肺炎、肺結核、上気道炎に伴う咳嗽、気管支… | 訂正 | [添付文書（効能または効果）：メジコン錠15mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00052400）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052400)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：鎮咳薬（気管支拡張症）→感冒、気管支炎、気管支拡張症、肺炎、上気道炎などに伴う咳嗽 | 訂正 | [添付文書（効能または効果）：メジコン錠15mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00052400）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052400)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | 「承認適応症は気管支拡張症に伴う咳」→感冒、気管支炎、気管支拡張症などに伴う咳嗽 | 訂正 | [添付文書（効能または効果）：メジコン錠15mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00052400）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052400)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | 「既存適応症は気管支拡張症に伴う咳」という前提に注記 | 注記を追加 | [添付文書（効能または効果）：メジコン錠15mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00052400）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052400)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "olmesartan"
 predicted_indications: ["Prinzmetal angina", "hypotrichosis simplex of the scalp", "migraine disorder", "alopecia", "pulmonary hypertension", "congenital hypotrichosis milia", "diffuse alopecia areata", "migraine with brainstem aura", "kyphoscoliotic heart disease", "open-angle glaucoma"]
-last_modified_at: 2026-11-24
-description: "Olmesartan：予測新適応症は異型狭心症 (Prinzmetal angina)（TxGNN 最上位）／エビデンス最多：片頭痛 (migraine disorder)（エビデンスレベル L5）。既存適応症：血圧降下薬、アンジオテンシンII受容体拮抗薬（高血圧）"
+last_modified_at: 2026-12-01
+description: "Olmesartan：予測新適応症は異型狭心症 (Prinzmetal angina)（TxGNN 最上位）／エビデンス最多：片頭痛 (migraine disorder)（エビデンスレベル L5）。既存適応症：高血圧症"
 ---
 
 # Olmesartan
@@ -45,13 +45,19 @@ TxGNN モデルの予測スコア最上位は**異型狭心症 (Prinzmetal angin
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 血圧降下薬、アンジオテンシンII受容体拮抗薬（高血圧） |
+| 既存適応症 | 高血圧症 |
 | 予測新規適応症 | 異型狭心症 (Prinzmetal angina)（TxGNN 最上位）／エビデンス最多：片頭痛 (migraine disorder) |
 | TxGNN 予測スコア | 異型狭心症 0.9984、片頭痛 0.9964 |
 | エビデンスレベル | 異型狭心症 L5、片頭痛 L3 |
 | 日本市販状況 | 販売中（有効な承認 19 件以上） |
 | 承認番号数 | 20 件以上 |
 | 推奨決定 | 異型狭心症：Hold／片頭痛：Hold（研究課題として継続） |
+
+<!-- review:begin jp-lic-20261201o-olmesartan-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／血圧降下薬、アンジオテンシンII受容体拮抗薬（高血圧）」でした。訂正：添付文書（オルメテックOD錠5mg）の効能・効果は「高血圧症」です。「血圧降下薬、アンジオテンシンII受容体拮抗薬（高血圧）」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。出典：[添付文書（効能または効果）：オルメテックOD錠5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00066720）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00066720)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-olmesartan-1 -->
 
 ## この予測が妥当である理由
 
@@ -152,6 +158,8 @@ TxGNN モデルの予測スコア最上位は**異型狭心症 (Prinzmetal angin
 | 2026-11-06 | 削除：「日本では現在、販売中の承認はありません。20 件すべてが承認整理済みです」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-06 | 削除：「日本では販売中の承認もありません」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-12-01 | 「販売中の製剤や、再承認・販売経路の確認」→販売中の製剤や販売経路の確認 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：血圧降下薬、アンジオテンシンII受容体拮抗薬（高血圧）→高血圧症 | 訂正 | [添付文書（効能または効果）：オルメテックOD錠5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00066720）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00066720)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：血圧降下薬、アンジオテンシンII受容体拮抗薬（高血圧）→高血圧症 | 訂正 | [添付文書（効能または効果）：オルメテックOD錠5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00066720）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00066720)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

@@ -7,8 +7,8 @@ evidence_level: L2
 indication_count: 5
 monitor_inn: "Tizanidine"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "atrophoderma vermiculata", "Tourette syndrome", "ulerythema ophryogenesis"]
-last_modified_at: 2026-11-24
-description: "Tizanidine：予測新適応症は片頭痛 (migraine disorder)（エビデンスレベル L2）。既存適応症：脊髄小脳変性症、多発性硬化症、筋萎縮性側索硬化症（鎮痙薬・筋弛緩薬）"
+last_modified_at: 2026-12-01
+description: "Tizanidine：予測新適応症は片頭痛 (migraine disorder)（エビデンスレベル L2）。既存適応症：頸肩腕症候群・腰痛症による筋緊張状態の改善、脳血管障害、脊髄小脳変性症、多発性硬化症などによる痙性麻痺"
 ---
 
 # Tizanidine
@@ -45,13 +45,19 @@ TxGNN モデルは**片頭痛 (migraine disorder)** に有効である可能性�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 脊髄小脳変性症、多発性硬化症、筋萎縮性側索硬化症（鎮痙薬・筋弛緩薬） |
+| 既存適応症 | 頸肩腕症候群、腰痛症による筋緊張状態の改善、脳血管障害、痙性脊髄麻痺、頸部脊椎症、脳性（小児）麻痺、外傷後遺症（脊髄損傷、頭部外傷）、脊髄小脳変性症、多発性硬化症、筋萎縮性側索硬化症による痙性麻痺 |
 | 予測新規適応症 | 片頭痛 (migraine disorder) |
 | TxGNN 予測スコア | 0.9979 |
 | エビデンスレベル | L2 |
 | 日本市販状況 | 販売中（有効な承認 9 件／全 10 件） |
 | 承認番号数 | 10 件（有効 9 件） |
 | 推奨決定 | Proceed with Guardrails |
+
+<!-- review:begin jp-lic-20261201o-tizanidine-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／脊髄小脳変性症、多発性硬化症、筋萎縮性側索硬化症（鎮痙薬・筋弛緩薬）」でした。訂正：添付文書（テルネリン顆粒0.2％）の効能・効果は「頸肩腕症候群、腰痛症による筋緊張状態の改善、脳血管障害、痙性脊髄麻痺、頸部脊椎症、脳性（小児）麻痺、外傷後遺症（脊髄損傷、頭部外傷）、脊髄小脳変性症、多発性硬化症、筋萎縮性側索硬化症による痙性麻痺」です。「脊髄小脳変性症、多発性硬化症、筋萎縮性側索硬化症（鎮痙薬・筋弛緩薬）」は効能・効果の一部しか載せていないか、薬効分類名を含んでいます（2026-12-01 確認）。出典：[添付文書（効能または効果）：テルネリン顆粒0.2％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00001028）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00001028)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-tizanidine-1 -->
 
 ## この予測が妥当である理由
 
@@ -159,6 +165,8 @@ TxGNN モデルは**片頭痛 (migraine disorder)** に有効である可能性�
 | 2026-11-17 | 訂正：承認の件数・状態を医薬品マスターの最新収載状況に合わせました | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Zanaflex (tizanidine hydrochloride) prescribing information, Legacy Pharma USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=60c27d35-7349-4fc6-86ad-70fffdbe3e08) |
 | 2026-12-01 | 「- 日本での供給状況・再承認の可能性の確認」→- 日本での供給状況の確認 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：脊髄小脳変性症、多発性硬化症、筋萎縮性側索硬化症（鎮痙薬・筋弛緩薬）→頸肩腕症候群、腰痛症による筋緊張状態の改善、脳血管障害、痙性脊髄麻痺、頸部脊椎症… | 訂正 | [添付文書（効能または効果）：テルネリン顆粒0.2％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00001028）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00001028)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：脊髄小脳変性症、多発性硬化症、筋萎縮性側索硬化症（鎮痙薬・筋弛緩薬）→頸肩腕症候群・腰痛症による筋緊張状態の改善、脳血管障害、脊髄小脳変性症、多発性硬… | 訂正 | [添付文書（効能または効果）：テルネリン顆粒0.2％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00001028）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00001028)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

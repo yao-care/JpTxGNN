@@ -5,8 +5,8 @@ parent: モデル予測のみ
 nav_order: 93
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
-description: "Diclofenac：予測新適応症は頭皮の単純性乏毛症 (hypotrichosis simplex of the scalp)（エビデンスレベル L5）。既存適応症：鎮痛薬、抗炎症薬、解熱薬、シクロオキシゲナーゼ阻害薬"
+last_modified_at: 2026-12-01
+description: "Diclofenac：予測新適応症は頭皮の単純性乏毛症 (hypotrichosis simplex of the scalp)（エビデンスレベル L5）。既存適応症：関節リウマチ、変形性関節症、腰痛症、手術後などの鎮痛・消炎、急性上気道炎の解熱・鎮痛、白内障手術時の炎症防止（点眼）"
 monitor_inn: "Diclofenac"
 predicted_indications: ["hypotrichosis simplex of the scalp", "acromesomelic dysplasia, Hunter-Thompson type", "pseudoachondroplasia", "brachyolmia", "brachyolmia-amelogenesis imperfecta syndrome", "congenital hypotrichosis milia", "myosclerosis", "diffuse alopecia areata", "juvenile idiopathic arthritis", "WHIM syndrome"]
 ---
@@ -45,13 +45,19 @@ TxGNN モデルは**頭皮の単純性乏毛症 (hypotrichosis simplex of the sc
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 鎮痛薬、抗炎症薬、解熱薬、シクロオキシゲナーゼ阻害薬 |
+| 既存適応症 | 内服・坐剤：関節リウマチ、変形性関節症、腰痛症などの鎮痛・消炎、手術後の鎮痛・消炎、急性上気道炎の解熱・鎮痛／外用剤：変形性関節症、肩関節周囲炎、腱・腱鞘炎、筋肉痛、外傷後の腫脹・疼痛などの鎮痛・消炎／点眼液：白内障手術時の術後炎症症状、術中・術後合併症の防止 |
 | 予測新規適応症 | 頭皮の単純性乏毛症 (hypotrichosis simplex of the scalp) |
 | TxGNN 予測スコア | 0.9969 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 51 件以上） |
 | 承認番号数 | 55 件以上 |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-diclofenac-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／鎮痛薬、抗炎症薬、解熱薬、シクロオキシゲナーゼ阻害薬」でした。訂正：添付文書（ボルタレン錠25mg、ボルタレンサポ12.5mg、ボルタレンゲル1％ほか）の効能・効果は「内服・坐剤：関節リウマチ、変形性関節症、腰痛症などの鎮痛・消炎、手術後の鎮痛・消炎、急性上気道炎の解熱・鎮痛／外用剤：変形性関節症、肩関節周囲炎、腱・腱鞘炎、筋肉痛、外傷後の腫脹・疼痛などの鎮痛・消炎／点眼液：白内障手術時の術後炎症症状、術中・術後合併症の防止」です。「鎮痛薬、抗炎症薬、解熱薬、シクロオキシゲナーゼ阻害薬」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。出典：[添付文書（効能または効果）：ボルタレン錠25mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055113）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055113)；[添付文書（効能または効果）：ボルタレンサポ12.5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00003840）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00003840)；[添付文書（効能または効果）：ボルタレンゲル1％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055125）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055125)；[添付文書（効能または効果）：ジクロード点眼液0.1％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00052683）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052683)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-diclofenac-1 -->
 
 ## この予測が妥当である理由
 
@@ -146,6 +152,8 @@ TxGNN モデルは**頭皮の単純性乏毛症 (hypotrichosis simplex of the sc
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Diclofenac Sodium Delayed Release (diclofenac sodium) prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bc99e6af-7050-4653-a681-5b252305a970) |
 | 2026-12-01 | 「## 日本市販情報  日本で販売されており、有効な承認が 20 件あります。」→## 日本市販情報  件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | 「- 日本で販売されており、有効な承認が 20 件あります。」→- 日本での件数と状態はクイック概要と日本市販情報の表にあります。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：鎮痛薬、抗炎症薬、解熱薬、シクロオキシゲナーゼ阻害薬→内服・坐剤：関節リウマチ、変形性関節症、腰痛症などの鎮痛・消炎、手術後の鎮痛・消… | 訂正 | [添付文書（効能または効果）：ボルタレン錠25mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055113）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055113)；[添付文書（効能または効果）：ボルタレンサポ12.5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00003840）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00003840)；[添付文書（効能または効果）：ボルタレンゲル1％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055125）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055125)；[添付文書（効能または効果）：ジクロード点眼液0.1％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00052683）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052683)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：鎮痛薬、抗炎症薬、解熱薬、シクロオキシゲナーゼ阻害薬→関節リウマチ、変形性関節症、腰痛症、手術後などの鎮痛・消炎、急性上気道炎の解熱・… | 訂正 | [添付文書（効能または効果）：ボルタレン錠25mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055113）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055113)；[添付文書（効能または効果）：ボルタレンサポ12.5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00003840）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00003840)；[添付文書（効能または効果）：ボルタレンゲル1％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055125）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055125)；[添付文書（効能または効果）：ジクロード点眼液0.1％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00052683）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052683)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

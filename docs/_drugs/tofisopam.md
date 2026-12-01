@@ -8,7 +8,7 @@ indication_count: 1
 monitor_inn: "tofisopam"
 predicted_indications: ["insomnia (disease)"]
 last_modified_at: 2026-11-24
-description: "Tofisopam：予測新適応症は不眠症 (Insomnia)（エビデンスレベル L5）。既存適応症：抗不安薬、催眠鎮静薬"
+description: "Tofisopam：予測新適応症は不眠症 (Insomnia)（エビデンスレベル L5）。既存適応症：自律神経症状（更年期障害・卵巣欠落症状、自律神経失調症、頭部・頸部損傷）"
 ---
 
 # Tofisopam
@@ -141,6 +141,7 @@ TxGNN モデルは**不眠症 (Insomnia)** に有効である可能性を予測�
 | 2026-12-01 | 「元々抗不安薬・催眠鎮静薬として使用」→自律神経症状の治療薬（薬効分類は催眠鎮静剤・抗不安剤） | 訂正 | [添付文書（効能または効果）：グランダキシン錠50（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00070816）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00070816)；[添付文書（効能または効果）：トフィソパム錠50mg「サワイ」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00065681）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00065681)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | クイック概要「既存適応症」：抗不安薬、催眠鎮静薬→自律神経症状（薬効分類は催眠鎮静剤・抗不安剤） | 訂正 | [添付文書（効能または効果）：グランダキシン錠50（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00070816）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00070816)；[添付文書（効能または効果）：トフィソパム錠50mg「サワイ」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00065681）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00065681)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | 「催眠鎮静作用が既に適応として認められていた」という前提に注記 | 注記を追加 | [添付文書（効能または効果）：グランダキシン錠50（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00070816）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00070816)；[添付文書（効能または効果）：トフィソパム錠50mg「サワイ」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00065681）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00065681)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：抗不安薬、催眠鎮静薬→自律神経症状 | 訂正 | [添付文書（効能または効果）：グランダキシン錠50（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00070816）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00070816)；[添付文書（効能または効果）：トフィソパム錠50mg「サワイ」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00065681）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00065681)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

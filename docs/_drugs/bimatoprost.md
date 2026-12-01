@@ -5,8 +5,8 @@ parent: モデル予測のみ
 nav_order: 45
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
-description: "Bimatoprost：予測新適応症は歯・歯周組織の異常を伴う奇形症候群 (malformation syndrome with odontal and/or periodon…（エビデンスレベル L5）。既存適応症：緑内障（抗緑内障薬、睫毛発毛薬）"
+last_modified_at: 2026-12-01
+description: "Bimatoprost：予測新適応症は歯・歯周組織の異常を伴う奇形症候群 (malformation syndrome with odontal and/or periodon…（エビデンスレベル L5）。既存適応症：緑内障、高眼圧症"
 monitor_inn: "bimatoprost"
 predicted_indications: ["malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "Ambras type hypertrichosis universalis congenita", "hypotrichosis simplex of the scalp", "congenital hypotrichosis milia", "diffuse alopecia areata", "alopecia", "genetic alopecia", "pulmonary arteriovenous malformation (disease)"]
 ---
@@ -45,13 +45,19 @@ TxGNN モデルは、最上位の予測として**歯・歯周組織の異常を
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 緑内障（抗緑内障薬、睫毛発毛薬） |
+| 既存適応症 | 緑内障、高眼圧症 |
 | 予測新規適応症 | 歯・歯周組織の異常を伴う奇形症候群 (malformation syndrome with odontal and/or periodontal component) |
 | TxGNN 予測スコア | 1.0000 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 7 件／全 8 件） |
 | 承認番号数 | 8 件（有効 7 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-bimatoprost-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／緑内障（抗緑内障薬、睫毛発毛薬）」でした。訂正：添付文書（ルミガン点眼液0.03％）の効能・効果は「緑内障、高眼圧症」です。「緑内障（抗緑内障薬、睫毛発毛薬）」は効能・効果の一部しか載せていないか、薬効分類名を含んでいます（2026-12-01 確認）。出典：[添付文書（効能または効果）：ルミガン点眼液0.03％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057364）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057364)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-bimatoprost-1 -->
 
 ## この予測が妥当である理由
 
@@ -162,6 +168,8 @@ TxGNN モデルは、最上位の予測として**歯・歯周組織の異常を
 | 2026-12-01 | 訂正：「TS」「わかもと」、ルミガン（選）は「取消済み」ではない（「わかもと」はのちに薬価基準から削除） | 訂正（2026-12-01 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-17 | 訂正：承認の件数・状態を医薬品マスターの最新収載状況に合わせました | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Durysta (bimatoprost) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3f59da84-0bcc-4c84-b3e2-e215681ef341) |
+| 2026-12-01 | クイック概要「既存適応症」：緑内障（抗緑内障薬、睫毛発毛薬）→緑内障、高眼圧症 | 訂正 | [添付文書（効能または効果）：ルミガン点眼液0.03％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057364）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057364)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：緑内障（抗緑内障薬、睫毛発毛薬）→緑内障、高眼圧症 | 訂正 | [添付文書（効能または効果）：ルミガン点眼液0.03％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057364）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057364)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

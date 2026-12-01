@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "Pitavastatin"
 predicted_indications: ["cholesterol-ester transfer protein deficiency", "HIV infectious disease", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "simian immunodeficiency virus infection"]
-last_modified_at: 2026-11-24
-description: "Pitavastatin：予測新適応症はコレステロールエステル転送蛋白欠損症 (cholesterol-ester transfer protein deficiency)（エビデンスレベル L5）。既存適応症：脂質異常症（HMG-CoA 還元酵素阻害薬）"
+last_modified_at: 2026-12-01
+description: "Pitavastatin：予測新適応症はコレステロールエステル転送蛋白欠損症 (cholesterol-ester transfer protein deficiency)（エビデンスレベル L5）。既存適応症：高コレステロール血症、家族性高コレステロール血症"
 ---
 
 # Pitavastatin
@@ -45,13 +45,19 @@ TxGNN モデルは**コレステロールエステル転送蛋白欠損症 (chol
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 脂質異常症（HMG-CoA 還元酵素阻害薬） |
+| 既存適応症 | 高コレステロール血症、家族性高コレステロール血症 |
 | 予測新規適応症 | コレステロールエステル転送蛋白欠損症 (cholesterol-ester transfer protein deficiency) |
 | TxGNN 予測スコア | 0.9998 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 19 件以上） |
 | 承認番号数 | 23 件以上 |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-pitavastatin-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／脂質異常症（HMG-CoA 還元酵素阻害薬）」でした。訂正：添付文書（リバロOD錠1mg）の効能・効果は「高コレステロール血症、家族性高コレステロール血症」です。「脂質異常症（HMG-CoA 還元酵素阻害薬）」は効能・効果の一部しか載せていないか、薬効分類名を含んでいます（2026-12-01 確認）。出典：[添付文書（効能または効果）：リバロOD錠1mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00062116）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00062116)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-pitavastatin-1 -->
 
 ## この予測が妥当である理由
 
@@ -125,6 +131,8 @@ CETP 欠損症は、コレステロールエステル転送蛋白の機能低下
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Livalo (pitavastatin calcium) prescribing information, Kowa Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=44dcbf97-99ec-427c-ba50-207e0069d6d2) |
 | 2026-12-01 | 「日本では多数の後発品とリバロ（先発品）が承認されており、いずれも単一成分製剤で、」→日本では多数の後発品とリバロ（先発品）が承認されています（単一成分製剤の件数と状態はクイック概要と下 | 訂正（2026-12-01 改訂、旧版は記録に保存） | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：脂質異常症（HMG-CoA 還元酵素阻害薬）→高コレステロール血症、家族性高コレステロール血症 | 訂正 | [添付文書（効能または効果）：リバロOD錠1mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00062116）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00062116)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：脂質異常症（HMG-CoA 還元酵素阻害薬）→高コレステロール血症、家族性高コレステロール血症 | 訂正 | [添付文書（効能または効果）：リバロOD錠1mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00062116）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00062116)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

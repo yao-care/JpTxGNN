@@ -5,8 +5,8 @@ parent: モデル予測のみ
 nav_order: 226
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
-description: "Olopatadine：予測新適応症は酒さ性結膜炎 (Rosacea Conjunctivitis)（エビデンスレベル L5）。既存適応症：アレルギー性鼻炎、尋常性乾癬（抗アレルギー薬、H1 受容体拮抗薬）"
+last_modified_at: 2026-12-01
+description: "Olopatadine：予測新適応症は酒さ性結膜炎 (Rosacea Conjunctivitis)（エビデンスレベル L5）。既存適応症：アレルギー性鼻炎、じん麻疹、皮膚疾患に伴うそう痒（湿疹・皮膚炎、痒疹、皮膚そう痒症、尋常性乾癬など）"
 monitor_inn: "Olopatadine"
 predicted_indications: ["rosacea conjunctivitis"]
 ---
@@ -46,13 +46,19 @@ TxGNN モデルは**酒さ性結膜炎 (Rosacea Conjunctivitis)** に有効で�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | アレルギー性鼻炎、尋常性乾癬（抗アレルギー薬、H1 受容体拮抗薬） |
+| 既存適応症 | アレルギー性鼻炎、じん麻疹、皮膚疾患に伴うそう痒（湿疹・皮膚炎、痒疹、皮膚そう痒症、尋常性乾癬、多形滲出性紅斑）（小児はアレルギー性鼻炎、じん麻疹、皮膚疾患（湿疹・皮膚炎、皮膚そう痒症）に伴うそう痒） |
 | 予測新規適応症 | 酒さ性結膜炎 (Rosacea Conjunctivitis) |
 | TxGNN 予測スコア | 0.9941 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 18 件以上） |
 | 承認番号数 | 21 件以上 |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-olopatadine-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／アレルギー性鼻炎、尋常性乾癬（抗アレルギー薬、H1 受容体拮抗薬）」でした。訂正：添付文書（アレロック顆粒0.5％）の効能・効果は「アレルギー性鼻炎、じん麻疹、皮膚疾患に伴うそう痒（湿疹・皮膚炎、痒疹、皮膚そう痒症、尋常性乾癬、多形滲出性紅斑）（小児はアレルギー性鼻炎、じん麻疹、皮膚疾患（湿疹・皮膚炎、皮膚そう痒症）に伴うそう痒）」です。「アレルギー性鼻炎、尋常性乾癬（抗アレルギー薬、H1 受容体拮抗薬）」は効能・効果の一部しか載せていないか、薬効分類名を含んでいます（2026-12-01 確認）。出典：[添付文書（効能または効果）：アレロック顆粒0.5％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00059790）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059790)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-olopatadine-1 -->
 
 ## この予測が妥当である理由
 
@@ -131,6 +137,8 @@ TxGNN の高いスコア（0.9941）は予測値にすぎません。これを�
 | 2026-11-06 | 削除：「取消済み承認の経緯の確認と」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: olopatadine hydrochloride prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3aa27224-7b72-38eb-0c21-b8d73525ee85) |
 | 2026-12-01 | 「- 日本では販売されており、有効な承認(許可)が20件ありますが、酒さ性結膜…」→- 酒さ性結膜炎の病態にはヒスタミン以外の要因が大きく関わるため、現時点で進める根拠は不足してい… | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：アレルギー性鼻炎、尋常性乾癬（抗アレルギー薬、H1 受容体拮抗薬）→アレルギー性鼻炎、じん麻疹、皮膚疾患に伴うそう痒（湿疹・皮膚炎、痒疹、皮膚そう痒… | 訂正 | [添付文書（効能または効果）：アレロック顆粒0.5％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00059790）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059790)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：アレルギー性鼻炎、尋常性乾癬（抗アレルギー薬、H1 受容体拮抗薬）→アレルギー性鼻炎、じん麻疹、皮膚疾患に伴うそう痒（湿疹・皮膚炎、痒疹、皮膚そう痒… | 訂正 | [添付文書（効能または効果）：アレロック顆粒0.5％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00059790）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059790)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Lidocaine"
 predicted_indications: ["punctate epithelial keratoconjunctivitis", "papillary conjunctivitis", "rosacea conjunctivitis", "exposure keratitis", "atopic conjunctivitis", "conjunctival disorder", "nephrotic syndrome", "non-human animal disease", "tinea corporis", "sporadic idiopathic steroid-resistant nephrotic syndrome"]
-last_modified_at: 2026-11-24
-description: "Lidocaine：予測新適応症は点状表層角結膜炎 (punctate epithelial keratoconjunctivitis)（エビデンスレベル L5）。既存適応症：表面麻酔薬、抗不整脈薬、ナトリウムチャネル遮断薬（局所麻酔薬としての記載もあり）"
+last_modified_at: 2026-12-01
+description: "Lidocaine：予測新適応症は点状表層角結膜炎 (punctate epithelial keratoconjunctivitis)（エビデンスレベル L5）。既存適応症：硬膜外・伝達・浸潤・表面麻酔、期外収縮・発作性頻拍など（静注用）、静脈留置針穿刺時などの疼痛緩和（テープ）"
 ---
 
 # Lidocaine
@@ -48,13 +48,19 @@ TxGNN モデルは**点状表層角結膜炎 (punctate epithelial keratoconjunct
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 表面麻酔薬、抗不整脈薬、ナトリウムチャネル遮断薬（局所麻酔薬としての記載もあり） |
+| 既存適応症 | 注射液：硬膜外麻酔、伝達麻酔、浸潤麻酔、表面麻酔など／静注用：心室性・上室性の期外収縮、発作性頻拍、急性心筋梗塞時及び手術に伴う心室性不整脈の予防／ゼリー・ビスカス・スプレー・点眼液：表面麻酔／テープ：静脈留置針穿刺時などの疼痛緩和 |
 | 予測新規適応症 | 点状表層角結膜炎 (punctate epithelial keratoconjunctivitis) |
 | TxGNN 予測スコア | 0.9999 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 23 件以上） |
 | 承認番号数 | 25 件以上 |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-lidocaine-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／表面麻酔薬、抗不整脈薬、ナトリウムチャネル遮断薬（局所麻酔薬としての記載もあり）」でした。訂正：添付文書（キシロカイン注ポリアンプ0.5％、静注用キシロカイン2％、キシロカインゼリー2％ほか）の効能・効果は「注射液：硬膜外麻酔、伝達麻酔、浸潤麻酔、表面麻酔など／静注用：心室性・上室性の期外収縮、発作性頻拍、急性心筋梗塞時及び手術に伴う心室性不整脈の予防／ゼリー・ビスカス・スプレー・点眼液：表面麻酔／テープ：静脈留置針穿刺時などの疼痛緩和」です。「表面麻酔薬、抗不整脈薬、ナトリウムチャネル遮断薬（局所麻酔薬としての記載もあり）」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。出典：[添付文書（効能または効果）：キシロカイン注ポリアンプ0.5％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055052）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055052)；[添付文書（効能または効果）：静注用キシロカイン2％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00052270）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052270)；[添付文書（効能または効果）：キシロカインゼリー2％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051594）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051594)；[添付文書（効能または効果）：キシロカインビスカス2％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051593）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051593)；[添付文書（効能または効果）：キシロカインポンプスプレー8％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051596）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051596)；[添付文書（効能または効果）：キシロカイン点眼液4％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051595）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051595)；[添付文書（効能または効果）：ペンレステープ18mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055660）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055660)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-lidocaine-1 -->
 
 ---
 
@@ -154,11 +160,13 @@ TxGNN モデルは**点状表層角結膜炎 (punctate epithelial keratoconjunct
 
 ## 確認記録
 
-以下はこのページの確認記録です。作用機序データがないとする記述を、引用した公式の添付文書の抜粋（非公式訳つき）に置き換えました。モデルの予測、エビデンスレベル、結論は書き換えていません。
+以下はこのページの確認記録です。内容は医薬品マスター（薬価基準収載品目）の収載情報と照合しました。訂正は基本的な事実の記載に限り、モデルの予測、エビデンスレベル、結論は書き換えていません。作用機序データがないとする記述は、引用した公式の添付文書の抜粋（非公式訳つき）に置き換えました。
 
 | 確認日 | 項目 | 対応 | 出典 |
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Lidocaine Hydrochloride And Dextrose (lidocaine hydrochloride) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f21512ea-c7c3-4766-b976-b2c0b5616bf0) |
+| 2026-12-01 | クイック概要「既存適応症」：表面麻酔薬、抗不整脈薬、ナトリウムチャネル遮断薬（局所麻酔薬としての記載もあり）→注射液：硬膜外麻酔、伝達麻酔、浸潤麻酔、表面麻酔など／静注用：心室性・上室性の期… | 訂正 | [添付文書（効能または効果）：キシロカイン注ポリアンプ0.5％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055052）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055052)；[添付文書（効能または効果）：静注用キシロカイン2％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00052270）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052270)；[添付文書（効能または効果）：キシロカインゼリー2％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051594）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051594)；[添付文書（効能または効果）：キシロカインビスカス2％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051593）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051593)；[添付文書（効能または効果）：キシロカインポンプスプレー8％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051596）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051596)；[添付文書（効能または効果）：キシロカイン点眼液4％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051595）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051595)；[添付文書（効能または効果）：ペンレステープ18mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055660）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055660)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：表面麻酔薬、抗不整脈薬、ナトリウムチャネル遮断薬（局所麻酔薬としての記載もあり）→硬膜外・伝達・浸潤・表面麻酔、期外収縮・発作性頻拍など（静注用）、静脈留置針穿刺… | 訂正 | [添付文書（効能または効果）：キシロカイン注ポリアンプ0.5％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055052）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055052)；[添付文書（効能または効果）：静注用キシロカイン2％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00052270）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052270)；[添付文書（効能または効果）：キシロカインゼリー2％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051594）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051594)；[添付文書（効能または効果）：キシロカインビスカス2％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051593）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051593)；[添付文書（効能または効果）：キシロカインポンプスプレー8％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051596）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051596)；[添付文書（効能または効果）：キシロカイン点眼液4％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051595）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051595)；[添付文書（効能または効果）：ペンレステープ18mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055660）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055660)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

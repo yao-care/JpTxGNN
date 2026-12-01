@@ -5,8 +5,8 @@ parent: モデル予測のみ
 nav_order: 200
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
-description: "Meloxicam：予測新適応症は肢中間部異形成症 Hunter-Thompson 型 (acromesomelic dysplasia…（エビデンスレベル L5）。既存適応症：関節リウマチ（鎮痛薬、抗炎症薬、シクロオキシゲナーゼ2阻害薬）"
+last_modified_at: 2026-12-01
+description: "Meloxicam：予測新適応症は肢中間部異形成症 Hunter-Thompson 型 (acromesomelic dysplasia…（エビデンスレベル L5）。既存適応症：関節リウマチ、変形性関節症、腰痛症、肩関節周囲炎、頸肩腕症候群の消炎・鎮痛"
 monitor_inn: "Meloxicam"
 predicted_indications: ["acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome", "myosclerosis", "brachyolmia", "pseudoachondroplasia", "rheumatoid nodulosis", "WHIM syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome"]
 ---
@@ -45,13 +45,19 @@ TxGNN モデルは**肢中間部異形成症 Hunter-Thompson 型 (acromesomelic 
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 関節リウマチ（鎮痛薬、抗炎症薬、シクロオキシゲナーゼ2阻害薬） |
+| 既存適応症 | 関節リウマチ、変形性関節症、腰痛症、肩関節周囲炎、頸肩腕症候群の消炎・鎮痛 |
 | 予測新規適応症 | 肢中間部異形成症 Hunter-Thompson 型 (acromesomelic dysplasia, Hunter-Thompson type) |
 | TxGNN 予測スコア | 0.9992 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 17 件以上） |
 | 承認番号数 | 20 件以上 |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-meloxicam-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／関節リウマチ（鎮痛薬、抗炎症薬、シクロオキシゲナーゼ2阻害薬）」でした。訂正：添付文書（モービック錠5mg）の効能・効果は「関節リウマチ、変形性関節症、腰痛症、肩関節周囲炎、頸肩腕症候群の消炎・鎮痛」です。「関節リウマチ（鎮痛薬、抗炎症薬、シクロオキシゲナーゼ2阻害薬）」は効能・効果の一部しか載せていないか、薬効分類名を含んでいます（2026-12-01 確認）。出典：[添付文書（効能または効果）：モービック錠5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00050466）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050466)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-meloxicam-1 -->
 
 ## この予測が妥当である理由
 
@@ -149,6 +155,8 @@ TxGNN モデルは**肢中間部異形成症 Hunter-Thompson 型 (acromesomelic 
 | 2026-11-06 | 削除：「日本で承認が取り消されている経緯の確認」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Zybic (meloxicam) prescribing information, Redmont Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a1c2d65f-ebb1-48bf-8fa1-c216f7d570ec) |
 | 2026-12-01 | 「日本では販売されており有効な販売承認が 20 件ありますが、添付文書の安全性…」→添付文書の安全性情報は未確認のため、現時点で先に進める根拠はありません。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：関節リウマチ（鎮痛薬、抗炎症薬、シクロオキシゲナーゼ2阻害薬）→関節リウマチ、変形性関節症、腰痛症、肩関節周囲炎、頸肩腕症候群の消炎・鎮痛 | 訂正 | [添付文書（効能または効果）：モービック錠5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00050466）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050466)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：関節リウマチ（鎮痛薬、抗炎症薬、シクロオキシゲナーゼ2阻害薬）→関節リウマチ、変形性関節症、腰痛症、肩関節周囲炎、頸肩腕症候群の消炎・鎮痛 | 訂正 | [添付文書（効能または効果）：モービック錠5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00050466）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050466)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

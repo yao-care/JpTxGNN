@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "Levothyroxine"
 predicted_indications: ["renal hypodysplasia/aplasia", "bilateral renal agenesis", "Potter sequence", "Carney complex"]
-last_modified_at: 2026-11-24
-description: "Levothyroxine：予測新適応症は腎低形成/無形成 (renal hypodysplasia/aplasia)（エビデンスレベル L5）。既存適応症：甲状腺ホルモン補充薬（甲状腺機能低下症）"
+last_modified_at: 2026-12-01
+description: "Levothyroxine：予測新適応症は腎低形成/無形成 (renal hypodysplasia/aplasia)（エビデンスレベル L5）。既存適応症：粘液水腫、クレチン病、甲状腺機能低下症（原発性及び下垂体性）、甲状腺腫"
 ---
 
 # Levothyroxine
@@ -46,13 +46,19 @@ TxGNN モデルは**腎低形成/無形成 (renal hypodysplasia/aplasia)** に�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 甲状腺ホルモン補充薬（甲状腺機能低下症） |
+| 既存適応症 | 粘液水腫、クレチン病、甲状腺機能低下症（原発性及び下垂体性）、甲状腺腫（静注液は粘液水腫性昏睡、経口製剤による治療が適さない甲状腺機能低下症） |
 | 予測新規適応症 | 腎低形成/無形成 (renal hypodysplasia/aplasia) |
 | TxGNN 予測スコア | 0.9967 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 14 件／全 14 件） |
 | 承認番号数 | 14 件（有効 14 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-levothyroxine-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／甲状腺ホルモン補充薬（甲状腺機能低下症）」でした。訂正：添付文書（チラーヂンS錠12.5μg、チラーヂンS静注液200μg）の効能・効果は「粘液水腫、クレチン病、甲状腺機能低下症（原発性及び下垂体性）、甲状腺腫（静注液は粘液水腫性昏睡、経口製剤による治療が適さない甲状腺機能低下症）」です。「甲状腺ホルモン補充薬（甲状腺機能低下症）」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。出典：[添付文書（効能または効果）：チラーヂンS錠12.5μg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00060631）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00060631)；[添付文書（効能または効果）：チラーヂンS静注液200μg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068744）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068744)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-levothyroxine-1 -->
 
 その他の予測候補（いずれも L5、臨床試験・文献なし、Hold）：
 
@@ -117,11 +123,13 @@ TxGNN モデルは**腎低形成/無形成 (renal hypodysplasia/aplasia)** に�
 
 ## 確認記録
 
-以下はこのページの確認記録です。作用機序データがないとする記述を、引用した公式の添付文書の抜粋（非公式訳つき）に置き換えました。モデルの予測、エビデンスレベル、結論は書き換えていません。
+以下はこのページの確認記録です。内容は医薬品マスター（薬価基準収載品目）の収載情報と照合しました。訂正は基本的な事実の記載に限り、モデルの予測、エビデンスレベル、結論は書き換えていません。作用機序データがないとする記述は、引用した公式の添付文書の抜粋（非公式訳つき）に置き換えました。
 
 | 確認日 | 項目 | 対応 | 出典 |
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Levoxyl (levothyroxine sodium) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=758588c3-c63e-491b-0aa2-4f50d80cb174) |
+| 2026-12-01 | クイック概要「既存適応症」：甲状腺ホルモン補充薬（甲状腺機能低下症）→粘液水腫、クレチン病、甲状腺機能低下症（原発性及び下垂体性）、甲状腺腫（静注液は… | 訂正 | [添付文書（効能または効果）：チラーヂンS錠12.5μg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00060631）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00060631)；[添付文書（効能または効果）：チラーヂンS静注液200μg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068744）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068744)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：甲状腺ホルモン補充薬（甲状腺機能低下症）→粘液水腫、クレチン病、甲状腺機能低下症（原発性及び下垂体性）、甲状腺腫 | 訂正 | [添付文書（効能または効果）：チラーヂンS錠12.5μg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00060631）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00060631)；[添付文書（効能または効果）：チラーヂンS静注液200μg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068744）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068744)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Trihexyphenidyl"
 predicted_indications: ["attention deficit-hyperactivity disorder", "faciodigitogenital syndrome", "attention deficit hyperactivity disorder, inattentive type", "Rasmussen subacute encephalitis", "PLA2G6-associated neurodegeneration", "congenital disorder of glycosylation with defective fucosylation", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "retinal dystrophy with or without extraocular anomalies", "myelitis", "Charcot-Marie-Tooth disease, demyelinating, type 1G"]
-last_modified_at: 2026-11-24
-description: "Trihexyphenidyl：予測新適応症は注意欠如・多動症 (attention deficit-hyperactivity disorder)（エビデンスレベル L5）。既存適応症：パーキンソン病治療薬、ムスカリン受容体拮抗薬（特発性パーキンソニズム、その他のパーキンソニズム）"
+last_modified_at: 2026-12-01
+description: "Trihexyphenidyl：予測新適応症は注意欠如・多動症 (attention deficit-hyperactivity disorder)（エビデンスレベル L5）。既存適応症：特発性パーキンソニズム、その他のパーキンソニズム、向精神薬投与によるパーキンソニズム・ジスキネジア・アカシジア"
 ---
 
 # Trihexyphenidyl
@@ -46,13 +46,19 @@ ADHD への直接的なエビデンスはなく、現時点ではモデル予測
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | パーキンソン病治療薬、ムスカリン受容体拮抗薬（特発性パーキンソニズム、その他のパーキンソニズム） |
+| 既存適応症 | 特発性パーキンソニズム、その他のパーキンソニズム（脳炎後、動脈硬化性）、向精神薬投与によるパーキンソニズム・ジスキネジア（遅発性を除く）・アカシジア |
 | 予測新規適応症 | 注意欠如・多動症 (attention deficit-hyperactivity disorder) |
 | TxGNN 予測スコア | 0.9992 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 11 件／全 12 件） |
 | 承認番号数 | 12 件（有効 11 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-trihexyphenidyl-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／パーキンソン病治療薬、ムスカリン受容体拮抗薬（特発性パーキンソニズム、その他のパーキンソニズム）」でした。訂正：添付文書（アーテン錠（2mg））の効能・効果は「特発性パーキンソニズム、その他のパーキンソニズム（脳炎後、動脈硬化性）、向精神薬投与によるパーキンソニズム・ジスキネジア（遅発性を除く）・アカシジア」です。「パーキンソン病治療薬、ムスカリン受容体拮抗薬（特発性パーキンソニズム、その他のパーキンソニズム）」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。出典：[添付文書（効能または効果）：アーテン錠（2mg）（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00048189）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00048189)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-trihexyphenidyl-1 -->
 
 ## この予測が妥当である理由
 
@@ -146,6 +152,8 @@ ADHD に対する臨床試験はなく、文献もチックとジストニアの
 | 2026-11-06 | 削除：「さらに、日本では現在有効な承認がありません」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-17 | 訂正：承認の件数・状態を医薬品マスターの最新収載状況に合わせました | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: trihexyphenidyl hydrochloride prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b60ef86c-b8b6-4530-baaf-d4671ce961af) |
+| 2026-12-01 | クイック概要「既存適応症」：パーキンソン病治療薬、ムスカリン受容体拮抗薬（特発性パーキンソニズム、その他のパ…→特発性パーキンソニズム、その他のパーキンソニズム（脳炎後、動脈硬化性）、向精神薬… | 訂正 | [添付文書（効能または効果）：アーテン錠（2mg）（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00048189）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00048189)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：パーキンソン病治療薬、ムスカリン受容体拮抗薬（特発性パーキンソニズム、その他のパ…→特発性パーキンソニズム、その他のパーキンソニズム、向精神薬投与によるパーキンソニ… | 訂正 | [添付文書（効能または効果）：アーテン錠（2mg）（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00048189）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00048189)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

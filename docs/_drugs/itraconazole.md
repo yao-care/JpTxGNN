@@ -5,8 +5,8 @@ parent: モデル予測のみ
 nav_order: 169
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
-description: "Itraconazole：予測新適応症はニューモシスチス症 (pneumocystosis)（エビデンスレベル L5）。既存適応症：抗真菌薬（エルゴステロール合成阻害薬）：スポロトリコーシス、クロモミコーシス、白癬、カンジダ症、慢性皮膚粘膜カンジダ症、癜風、爪白癬…"
+last_modified_at: 2026-12-01
+description: "Itraconazole：予測新適応症はニューモシスチス症 (pneumocystosis)（エビデンスレベル L5）。既存適応症：内臓真菌症、深在性皮膚真菌症、表在性皮膚真菌症（白癬、カンジダ症、癜風など）、爪白癬"
 monitor_inn: "Itraconazole"
 predicted_indications: ["pneumocystosis"]
 ---
@@ -46,13 +46,19 @@ TxGNN モデルは**ニューモシスチス症 (pneumocystosis)** に有効で�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 抗真菌薬（エルゴステロール合成阻害薬）：スポロトリコーシス、クロモミコーシス、白癬、カンジダ症、慢性皮膚粘膜カンジダ症、癜風、爪白癬、ブラストミセス症、ヒストプラスマ症 |
+| 既存適応症 | 内臓真菌症（真菌血症、呼吸器・消化器・尿路真菌症、真菌髄膜炎）、深在性皮膚真菌症（スポロトリコーシス、クロモミコーシス）、表在性皮膚真菌症（白癬、カンジダ症、癜風、マラセチア毛包炎）、爪白癬 |
 | 予測新規適応症 | ニューモシスチス症 (pneumocystosis) |
 | TxGNN 予測スコア | 0.9934 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 7 件／全 9 件） |
 | 承認番号数 | 9 件（有効 7 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-itraconazole-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／抗真菌薬（エルゴステロール合成阻害薬）：スポロトリコーシス、クロモミコーシス、白癬、カンジダ症、慢性皮膚粘膜カンジダ症、癜風、爪白癬、ブラストミセス症、ヒストプラスマ症」でした。訂正：添付文書（イトリゾールカプセル50、イトラコナゾール錠50mg「日医工」）の効能・効果は「内臓真菌症（真菌血症、呼吸器・消化器・尿路真菌症、真菌髄膜炎）、深在性皮膚真菌症（スポロトリコーシス、クロモミコーシス）、表在性皮膚真菌症（白癬、カンジダ症、癜風、マラセチア毛包炎）、爪白癬」です。「抗真菌薬（エルゴステロール合成阻害薬）：スポロトリコーシス、クロモミコーシス、白癬、カンジダ症、慢性皮膚粘膜カンジダ症、癜風、爪白癬、ブラストミセス症、ヒストプラスマ症」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。出典：[添付文書（効能または効果）：イトリゾールカプセル50（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00001445）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00001445)；[添付文書（効能または効果）：イトラコナゾール錠50mg「日医工」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00061237）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00061237)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-itraconazole-1 -->
 
 ## この予測が妥当である理由
 
@@ -148,6 +154,8 @@ TxGNN モデルは**ニューモシスチス症 (pneumocystosis)** に有効で�
 | 2026-11-06 | 削除：「また、日本では現在有効な承認がありません」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-17 | 訂正：承認の件数・状態を医薬品マスターの最新収載状況に合わせました | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Sporanox (itraconazole) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a4d555fa-787c-40fb-bb7d-b0d4f7318fd0) |
+| 2026-12-01 | クイック概要「既存適応症」：抗真菌薬（エルゴステロール合成阻害薬）：スポロトリコーシス、クロモミコーシス、白…→内臓真菌症（真菌血症、呼吸器・消化器・尿路真菌症、真菌髄膜炎）、深在性皮膚真菌症… | 訂正 | [添付文書（効能または効果）：イトリゾールカプセル50（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00001445）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00001445)；[添付文書（効能または効果）：イトラコナゾール錠50mg「日医工」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00061237）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00061237)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：抗真菌薬（エルゴステロール合成阻害薬）：スポロトリコーシス、クロモミコーシス、白…→内臓真菌症、深在性皮膚真菌症、表在性皮膚真菌症（白癬、カンジダ症、癜風など）、爪… | 訂正 | [添付文書（効能または効果）：イトリゾールカプセル50（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00001445）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00001445)；[添付文書（効能または効果）：イトラコナゾール錠50mg「日医工」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00061237）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00061237)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

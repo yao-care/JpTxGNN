@@ -5,8 +5,8 @@ parent: モデル予測のみ
 nav_order: 320
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
-description: "Tranilast：予測新適応症は脂漏性角化症 (Seborrheic Keratosis)（エビデンスレベル L5）。既存適応症：気管支喘息、アレルギー性鼻炎、アトピー性皮膚炎（抗アレルギー薬・喘息治療薬・メディエーター遊離抑制薬）"
+last_modified_at: 2026-12-01
+description: "Tranilast：予測新適応症は脂漏性角化症 (Seborrheic Keratosis)（エビデンスレベル L5）。既存適応症：気管支喘息、アレルギー性鼻炎、アトピー性皮膚炎、ケロイド・肥厚性瘢痕、アレルギー性結膜炎（点眼液）"
 monitor_inn: "Tranilast"
 predicted_indications: ["seborrheic keratosis", "seborrheic dermatitis", "polyp of vocal cord", "polyp of middle ear", "polyp of frontal sinus", "polyp of external auditory canal", "epulis", "fibroepithelial polyp", "polyp of ureter", "polyp of vulva"]
 ---
@@ -46,13 +46,19 @@ TxGNN モデルは**脂漏性角化症 (Seborrheic Keratosis)** に有効であ�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 気管支喘息、アレルギー性鼻炎、アトピー性皮膚炎（抗アレルギー薬・喘息治療薬・メディエーター遊離抑制薬） |
+| 既存適応症 | 内服：気管支喘息、アレルギー性鼻炎、アトピー性皮膚炎、ケロイド・肥厚性瘢痕／点眼液：アレルギー性結膜炎 |
 | 予測新規適応症 | 脂漏性角化症 (Seborrheic Keratosis) |
 | TxGNN 予測スコア | 0.9998 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 18 件／全 21 件） |
 | 承認番号数 | 21 件（有効 18 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-tranilast-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／気管支喘息、アレルギー性鼻炎、アトピー性皮膚炎（抗アレルギー薬・喘息治療薬・メディエーター遊離抑制薬）」でした。訂正：添付文書（リザベンカプセル100mg、トラメラス点眼液0.5％）の効能・効果は「内服：気管支喘息、アレルギー性鼻炎、アトピー性皮膚炎、ケロイド・肥厚性瘢痕／点眼液：アレルギー性結膜炎」です。「気管支喘息、アレルギー性鼻炎、アトピー性皮膚炎（抗アレルギー薬・喘息治療薬・メディエーター遊離抑制薬）」は効能・効果の一部しか載せていないか、薬効分類名を含んでいます（2026-12-01 確認）。出典：[添付文書（効能または効果）：リザベンカプセル100mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051623）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051623)；[添付文書（効能または効果）：トラメラス点眼液0.5％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00054263）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054263)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-tranilast-1 -->
 
 ## この予測が妥当である理由
 
@@ -143,6 +149,8 @@ TxGNN モデルは**脂漏性角化症 (Seborrheic Keratosis)** に有効であ�
 | 2026-11-06 | 削除：「日本での有効な承認もなく、安全性情報（警告・禁忌）も未確認のため、現時点では開発を進められません」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-06 | 削除：「現在有効な承認がないため、製造販売の再開や開発主体に関する規制面の確認」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-17 | 訂正：承認の件数・状態を医薬品マスターの最新収載状況に合わせました | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
+| 2026-12-01 | クイック概要「既存適応症」：気管支喘息、アレルギー性鼻炎、アトピー性皮膚炎（抗アレルギー薬・喘息治療薬・メデ…→内服：気管支喘息、アレルギー性鼻炎、アトピー性皮膚炎、ケロイド・肥厚性瘢痕／点眼… | 訂正 | [添付文書（効能または効果）：リザベンカプセル100mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051623）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051623)；[添付文書（効能または効果）：トラメラス点眼液0.5％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00054263）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054263)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：気管支喘息、アレルギー性鼻炎、アトピー性皮膚炎（抗アレルギー薬・喘息治療薬・メデ…→気管支喘息、アレルギー性鼻炎、アトピー性皮膚炎、ケロイド・肥厚性瘢痕、アレルギー… | 訂正 | [添付文書（効能または効果）：リザベンカプセル100mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051623）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051623)；[添付文書（効能または効果）：トラメラス点眼液0.5％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00054263）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054263)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

@@ -299,6 +299,135 @@
     "ChEMBL drug mechanism"
    ],
    "reason": "no single-ingredient US prescription label for 'zaltoprofen' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'zaltoprofen'"
+  },
+  {
+   "file": "troxipide.md",
+   "drug": "troxipide",
+   "source": "original indication (KEGG drug class)",
+   "status": "open",
+   "added": "2026-12-01",
+   "issue": "クイック概要・description の既存適応症「消化性潰瘍薬（胃潰瘍）」は薬効分類名を含む。添付文書の効能・効果で訂正したいが、仿單が見つからない",
+   "searched": [
+    "KEGG MEDICUS 医療用医薬品情報（トロキシピド、トロキシ で検索、該当なし）"
+   ],
+   "reason": "現行収載品目トロキシピド錠100mg の JAPIC 添付文書が KEGG MEDICUS に無く、効能・効果の原文を確認できない"
+  },
+  {
+   "file": "acarbose.md",
+   "drug": "acarbose",
+   "source": "original indication (KEGG drug class)",
+   "status": "resolved",
+   "added": "2026-12-01",
+   "issue": "既存適応症の欄に疾患名＋括弧内の薬効分類名",
+   "resolution": "疾患名部分が現行収載品目の添付文書の効能・効果と一致（括弧内は薬効分類の補足）のため訂正しない（2026-12-01 KEGG MEDICUS で確認）"
+  },
+  {
+   "file": "miglitol.md",
+   "drug": "miglitol",
+   "source": "original indication (KEGG drug class)",
+   "status": "resolved",
+   "added": "2026-12-01",
+   "issue": "既存適応症の欄に疾患名＋括弧内の薬効分類名",
+   "resolution": "疾患名部分が現行収載品目の添付文書の効能・効果と一致（括弧内は薬効分類の補足）のため訂正しない（2026-12-01 KEGG MEDICUS で確認）"
+  },
+  {
+   "file": "entecavir.md",
+   "drug": "entecavir",
+   "source": "original indication (KEGG drug class)",
+   "status": "resolved",
+   "added": "2026-12-01",
+   "issue": "既存適応症の欄に疾患名＋括弧内の薬効分類名",
+   "resolution": "疾患名部分が現行収載品目の添付文書の効能・効果と一致（括弧内は薬効分類の補足）のため訂正しない（2026-12-01 KEGG MEDICUS で確認）"
+  },
+  {
+   "file": "felodipine.md",
+   "drug": "felodipine",
+   "source": "original indication (KEGG drug class)",
+   "status": "resolved",
+   "added": "2026-12-01",
+   "issue": "既存適応症の欄に疾患名＋括弧内の薬効分類名",
+   "resolution": "疾患名部分が現行収載品目の添付文書の効能・効果と一致（括弧内は薬効分類の補足）のため訂正しない（2026-12-01 KEGG MEDICUS で確認）"
+  },
+  {
+   "file": "telmisartan.md",
+   "drug": "telmisartan",
+   "source": "original indication (KEGG drug class)",
+   "status": "resolved",
+   "added": "2026-12-01",
+   "issue": "既存適応症の欄に疾患名＋括弧内の薬効分類名",
+   "resolution": "疾患名部分が現行収載品目の添付文書の効能・効果と一致（括弧内は薬効分類の補足）のため訂正しない（2026-12-01 KEGG MEDICUS で確認）"
+  },
+  {
+   "file": "vildagliptin.md",
+   "drug": "vildagliptin",
+   "source": "original indication (KEGG drug class)",
+   "status": "resolved",
+   "added": "2026-12-01",
+   "issue": "既存適応症の欄に疾患名＋括弧内の薬効分類名",
+   "resolution": "疾患名部分が現行収載品目の添付文書の効能・効果と一致（括弧内は薬効分類の補足）のため訂正しない（2026-12-01 KEGG MEDICUS で確認）"
+  },
+  {
+   "file": "glimepiride.md",
+   "drug": "glimepiride",
+   "source": "original indication (KEGG drug class)",
+   "status": "resolved",
+   "added": "2026-12-01",
+   "issue": "既存適応症の欄に疾患名＋括弧内の薬効分類名",
+   "resolution": "疾患名部分が現行収載品目の添付文書の効能・効果と一致（括弧内は薬効分類の補足）のため訂正しない（2026-12-01 KEGG MEDICUS で確認）"
+  },
+  {
+   "file": "pioglitazone.md",
+   "drug": "pioglitazone",
+   "source": "original indication (KEGG drug class)",
+   "status": "resolved",
+   "added": "2026-12-01",
+   "issue": "既存適応症の欄に疾患名＋括弧内の薬効分類名",
+   "resolution": "疾患名部分が現行収載品目の添付文書の効能・効果と一致（括弧内は薬効分類の補足）のため訂正しない（2026-12-01 KEGG MEDICUS で確認）"
+  },
+  {
+   "file": "mesalazine.md",
+   "drug": "mesalazine",
+   "source": "original indication (KEGG drug class)",
+   "status": "resolved",
+   "added": "2026-12-01",
+   "issue": "既存適応症の欄に疾患名＋括弧内の薬効分類名",
+   "resolution": "疾患名部分が現行収載品目の添付文書の効能・効果と一致（括弧内は薬効分類の補足）のため訂正しない（2026-12-01 KEGG MEDICUS で確認）"
+  },
+  {
+   "file": "limaprost.md",
+   "drug": "limaprost",
+   "source": "original indication (KEGG drug class)",
+   "status": "resolved",
+   "added": "2026-12-01",
+   "issue": "既存適応症の欄に疾患名＋括弧内の薬効分類名",
+   "resolution": "疾患名部分が現行収載品目の添付文書の効能・効果と一致（括弧内は薬効分類の補足）のため訂正しない（2026-12-01 KEGG MEDICUS で確認）"
+  },
+  {
+   "file": "prednisolone.md",
+   "drug": "prednisolone",
+   "source": "original indication (KEGG drug class)",
+   "status": "resolved",
+   "added": "2026-12-01",
+   "issue": "既存適応症の欄に疾患名＋括弧内の薬効分類名",
+   "resolution": "疾患名部分が現行収載品目の添付文書の効能・効果と一致（括弧内は薬効分類の補足）のため訂正しない（2026-12-01 KEGG MEDICUS で確認）"
+  },
+  {
+   "file": "rivastigmine.md",
+   "drug": "rivastigmine",
+   "source": "original indication (KEGG drug class)",
+   "status": "resolved",
+   "added": "2026-12-01",
+   "issue": "既存適応症の欄に疾患名＋括弧内の薬効分類名",
+   "resolution": "疾患名部分が現行収載品目の添付文書の効能・効果と一致（括弧内は薬効分類の補足）のため訂正しない（2026-12-01 KEGG MEDICUS で確認）"
+  },
+  {
+   "file": "vidarabine.md",
+   "drug": "vidarabine",
+   "source": "original indication (KEGG drug class)",
+   "status": "resolved",
+   "added": "2026-12-01",
+   "issue": "既存適応症の欄に疾患名＋括弧内の薬効分類名",
+   "resolution": "疾患名部分が現行収載品目の添付文書の効能・効果と一致（括弧内は薬効分類の補足）のため訂正しない（2026-12-01 KEGG MEDICUS で確認）"
   }
  ]
 }

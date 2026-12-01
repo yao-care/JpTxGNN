@@ -5,8 +5,8 @@ parent: モデル予測のみ
 nav_order: 125
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
-description: "Etodolac：予測新適応症は肢端中間部異形成症 Hunter-Thompson 型 (acromesomelic dysplasia…（エビデンスレベル L5）。既存適応症：鎮痛薬、抗炎症薬、シクロオキシゲナーゼ2阻害薬（関節リウマチ）"
+last_modified_at: 2026-12-01
+description: "Etodolac：予測新適応症は肢端中間部異形成症 Hunter-Thompson 型 (acromesomelic dysplasia…（エビデンスレベル L5）。既存適応症：関節リウマチ、変形性関節症、腰痛症、肩関節周囲炎、頸腕症候群、腱鞘炎の消炎・鎮痛、手術後並びに外傷後の消炎・鎮痛"
 monitor_inn: "Etodolac"
 predicted_indications: ["acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome", "myosclerosis", "brachyolmia", "pseudoachondroplasia", "hypermobility of coccyx"]
 ---
@@ -45,13 +45,19 @@ TxGNN モデルは **肢端中間部異形成症 Hunter-Thompson 型 (acromesome
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 鎮痛薬、抗炎症薬、シクロオキシゲナーゼ2阻害薬（関節リウマチ） |
+| 既存適応症 | 関節リウマチ、変形性関節症、腰痛症、肩関節周囲炎、頸腕症候群、腱鞘炎の消炎・鎮痛、手術後並びに外傷後の消炎・鎮痛 |
 | 予測新規適応症 | 肢端中間部異形成症 Hunter-Thompson 型 (acromesomelic dysplasia, Hunter-Thompson type) |
 | TxGNN 予測スコア | 0.9997 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 5 件／全 12 件） |
 | 承認番号数 | 12 件（有効 5 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-etodolac-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／鎮痛薬、抗炎症薬、シクロオキシゲナーゼ2阻害薬（関節リウマチ）」でした。訂正：添付文書（ハイペン錠100mg）の効能・効果は「関節リウマチ、変形性関節症、腰痛症、肩関節周囲炎、頸腕症候群、腱鞘炎の消炎・鎮痛、手術後並びに外傷後の消炎・鎮痛」です。「鎮痛薬、抗炎症薬、シクロオキシゲナーゼ2阻害薬（関節リウマチ）」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。出典：[添付文書（効能または効果）：ハイペン錠100mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00006208）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00006208)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-etodolac-1 -->
 
 ## この予測が妥当である理由
 
@@ -149,6 +155,8 @@ TxGNN モデルは **肢端中間部異形成症 Hunter-Thompson 型 (acromesome
 | 2026-11-17 | 訂正：承認の件数・状態を医薬品マスターの最新収載状況に合わせました | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-11-17 | 訂正：承認の件数・状態を医薬品マスターの最新収載状況に合わせました | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Etodolac Er (etodolac) prescribing information, Advanced Rx Pharmacy of Tennessee, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=baebdfb2-17f6-9081-e053-2a95a90ab331) |
+| 2026-12-01 | クイック概要「既存適応症」：鎮痛薬、抗炎症薬、シクロオキシゲナーゼ2阻害薬（関節リウマチ）→関節リウマチ、変形性関節症、腰痛症、肩関節周囲炎、頸腕症候群、腱鞘炎の消炎・鎮痛… | 訂正 | [添付文書（効能または効果）：ハイペン錠100mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00006208）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00006208)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：鎮痛薬、抗炎症薬、シクロオキシゲナーゼ2阻害薬（関節リウマチ）→関節リウマチ、変形性関節症、腰痛症、肩関節周囲炎、頸腕症候群、腱鞘炎の消炎・鎮痛… | 訂正 | [添付文書（効能または効果）：ハイペン錠100mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00006208）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00006208)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

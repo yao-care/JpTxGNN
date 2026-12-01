@@ -5,8 +5,8 @@ parent: モデル予測のみ
 nav_order: 244
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
-description: "Phenytoin：予測新適応症は三叉神経腫瘍 (Trigeminal Nerve Neoplasm)（エビデンスレベル L5）。既存適応症：抗てんかん薬"
+last_modified_at: 2026-12-01
+description: "Phenytoin：予測新適応症は三叉神経腫瘍 (Trigeminal Nerve Neoplasm)（エビデンスレベル L5）。既存適応症：てんかんのけいれん発作（強直間代発作、焦点発作）、自律神経発作、精神運動発作"
 monitor_inn: "Phenytoin"
 predicted_indications: ["trigeminal nerve neoplasm", "trigeminal neuralgia", "beta-ketothiolase deficiency"]
 ---
@@ -45,13 +45,19 @@ TxGNN モデルは**三叉神経腫瘍 (Trigeminal Nerve Neoplasm)** に有効�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 抗てんかん薬 |
+| 既存適応症 | てんかんのけいれん発作（強直間代発作、焦点発作）、自律神経発作、精神運動発作（注射剤はてんかん発作重積症などで急速にけいれん発作の抑制が必要な場合） |
 | 予測新規適応症 | 三叉神経腫瘍 (Trigeminal Nerve Neoplasm) |
 | TxGNN 予測スコア | 0.9999 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 13 件／全 13 件） |
 | 承認番号数 | 13 件（有効 13 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-phenytoin-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／抗てんかん薬」でした。訂正：添付文書（アレビアチン散10％、アレビアチン注250mg）の効能・効果は「てんかんのけいれん発作（強直間代発作、焦点発作）、自律神経発作、精神運動発作（注射剤はてんかん発作重積症などで急速にけいれん発作の抑制が必要な場合）」です。「抗てんかん薬」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。出典：[添付文書（効能または効果）：アレビアチン散10％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00048977）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00048977)；[添付文書（効能または効果）：アレビアチン注250mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00049480）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00049480)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-phenytoin-1 -->
 
 ## この予測が妥当である理由
 
@@ -131,6 +137,8 @@ TxGNN モデルは**三叉神経腫瘍 (Trigeminal Nerve Neoplasm)** に有効�
 | 2026-11-06 | 削除：「エビデンスはモデル予測のみ（L5）で、日本ではすべての承認が整理済みです」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Extended Phenytoin Sodium (phenytoin sodium) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=363cd347-d25e-42b9-9ce7-30642f3cb353) |
 | 2026-12-01 | 「国内では販売されており、13件の承認のうち13件が有効です。」→件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：抗てんかん薬→てんかんのけいれん発作（強直間代発作、焦点発作）、自律神経発作、精神運動発作（注… | 訂正 | [添付文書（効能または効果）：アレビアチン散10％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00048977）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00048977)；[添付文書（効能または効果）：アレビアチン注250mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00049480）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00049480)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：抗てんかん薬→てんかんのけいれん発作（強直間代発作、焦点発作）、自律神経発作、精神運動発作 | 訂正 | [添付文書（効能または効果）：アレビアチン散10％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00048977）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00048977)；[添付文書（効能または効果）：アレビアチン注250mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00049480）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00049480)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

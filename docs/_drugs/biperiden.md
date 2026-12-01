@@ -5,8 +5,8 @@ parent: モデル予測のみ
 nav_order: 46
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
-description: "Biperiden：予測新適応症はRasmussen 亜急性脳炎 (Rasmussen subacute encephalitis)（エビデンスレベル L5）。既存適応症：パーキンソン病治療薬（特発性パーキンソニズム、その他のパーキンソニズム）"
+last_modified_at: 2026-12-01
+description: "Biperiden：予測新適応症はRasmussen 亜急性脳炎 (Rasmussen subacute encephalitis)（エビデンスレベル L5）。既存適応症：特発性パーキンソニズム、その他のパーキンソニズム、向精神薬投与によるパーキンソニズム・ジスキネジア・アカシジア"
 monitor_inn: "Biperiden"
 predicted_indications: ["Rasmussen subacute encephalitis", "myelitis", "PLA2G6-associated neurodegeneration", "transaldolase deficiency", "fructose-1,6-bisphosphatase deficiency", "progressive supranuclear palsy-corticobasal syndrome", "paralysis agitans, juvenile, of Hunt", "Lewy body dementia", "attention deficit-hyperactivity disorder", "X-linked intellectual disability-ataxia-apraxia syndrome"]
 ---
@@ -45,13 +45,19 @@ TxGNN モデルは **Rasmussen 亜急性脳炎 (Rasmussen subacute encephalitis)
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | パーキンソン病治療薬（特発性パーキンソニズム、その他のパーキンソニズム） |
+| 既存適応症 | 特発性パーキンソニズム、その他のパーキンソニズム（脳炎後、動脈硬化性、中毒性）、向精神薬投与によるパーキンソニズム・ジスキネジア（遅発性を除く）・アカシジア |
 | 予測新規適応症 | Rasmussen 亜急性脳炎 (Rasmussen subacute encephalitis) |
 | TxGNN 予測スコア | 0.9994 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 11 件／全 11 件） |
 | 承認番号数 | 11 件（有効 11 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-biperiden-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／パーキンソン病治療薬（特発性パーキンソニズム、その他のパーキンソニズム）」でした。訂正：添付文書（アキネトン注射液5mg）の効能・効果は「特発性パーキンソニズム、その他のパーキンソニズム（脳炎後、動脈硬化性、中毒性）、向精神薬投与によるパーキンソニズム・ジスキネジア（遅発性を除く）・アカシジア」です。「パーキンソン病治療薬（特発性パーキンソニズム、その他のパーキンソニズム）」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。出典：[添付文書（効能または効果）：アキネトン注射液5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00053006）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00053006)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-biperiden-1 -->
 
 ## この予測が妥当である理由
 
@@ -163,6 +169,8 @@ Lewy 小体型認知症ではコリン系の機能低下があるため、中枢
 | 2026-11-06 | 削除：「承認が取消済みの薬剤であるため、添付文書の入手可否も含めて確認が必要です」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-06 | 削除：「日本では全承認が取消済みであり、再利用には再承認または新規承認が必要になります」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-06 | 削除：「日本での承認状況（取消の経緯、再承認の可能性）の確認」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
+| 2026-12-01 | クイック概要「既存適応症」：パーキンソン病治療薬（特発性パーキンソニズム、その他のパーキンソニズム）→特発性パーキンソニズム、その他のパーキンソニズム（脳炎後、動脈硬化性、中毒性）、… | 訂正 | [添付文書（効能または効果）：アキネトン注射液5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00053006）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00053006)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：パーキンソン病治療薬（特発性パーキンソニズム、その他のパーキンソニズム）→特発性パーキンソニズム、その他のパーキンソニズム、向精神薬投与によるパーキンソニ… | 訂正 | [添付文書（効能または効果）：アキネトン注射液5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00053006）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00053006)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

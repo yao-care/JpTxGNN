@@ -5,8 +5,8 @@ parent: モデル予測のみ
 nav_order: 257
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
-description: "Propafenone：予測新適応症は躁病性双極性障害。TxGNN モデル（深層学習）のスコアは 0.9980（エビデンスレベル L5）。既存適応症：抗不整脈薬、ナトリウムチャネル遮断薬"
+last_modified_at: 2026-12-01
+description: "Propafenone：予測新適応症は躁病性双極性障害。TxGNN モデル（深層学習）のスコアは 0.9980（エビデンスレベル L5）。既存適応症：頻脈性不整脈（他の抗不整脈薬が使用できないか又は無効の場合）"
 monitor_inn: "Propafenone"
 predicted_indications: ["manic bipolar affective disorder", "periodic paralysis with transient compartment-like syndrome", "Prinzmetal angina", "arrhythmogenic right ventricular cardiomyopathy", "nephrogenic syndrome of inappropriate antidiuresis", "trichotillomania"]
 ---
@@ -48,13 +48,19 @@ CPVT には **10 編の文献**（コホート研究、症例報告、in vitro �
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 抗不整脈薬、ナトリウムチャネル遮断薬 |
+| 既存適応症 | 頻脈性不整脈（他の抗不整脈薬が使用できないか又は無効の場合） |
 | 予測新規適応症 | 躁病性双極性障害 |
 | TxGNN 予測スコア | 0.9980（躁病性双極性障害） |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 6 件／全 7 件） |
 | 承認番号数 | 7 件（有効 6 件） |
 | 推奨決定 | Hold（研究課題として継続検討） |
+
+<!-- review:begin jp-lic-20261201o-propafenone-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／抗不整脈薬、ナトリウムチャネル遮断薬」でした。訂正：添付文書（プロノン錠150mg）の効能・効果は「頻脈性不整脈（他の抗不整脈薬が使用できないか又は無効の場合）」です。「抗不整脈薬、ナトリウムチャネル遮断薬」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。出典：[添付文書（効能または効果）：プロノン錠150mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00004895）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00004895)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-propafenone-1 -->
 
 ---
 
@@ -168,6 +174,8 @@ PMDA の添付文書にある警告・禁忌は、今回のデータには含ま
 | 2026-11-06 | 削除：「日本のすべての承認が整理済みで、現在市販中の承認はありません」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-17 | 訂正：承認の件数・状態を医薬品マスターの最新収載状況に合わせました | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: propafenone hydrochloride prescribing information, Northstar Rx LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2ecd6452-ccc3-493f-9a4a-69f0fbf67a42) |
+| 2026-12-01 | クイック概要「既存適応症」：抗不整脈薬、ナトリウムチャネル遮断薬→頻脈性不整脈（他の抗不整脈薬が使用できないか又は無効の場合） | 訂正 | [添付文書（効能または効果）：プロノン錠150mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00004895）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00004895)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：抗不整脈薬、ナトリウムチャネル遮断薬→頻脈性不整脈（他の抗不整脈薬が使用できないか又は無効の場合） | 訂正 | [添付文書（効能または効果）：プロノン錠150mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00004895）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00004895)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

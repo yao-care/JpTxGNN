@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "Rivaroxaban"
 predicted_indications: ["rheumatoid arthritis", "gout", "HIV infectious disease", "brachydactyly-syndactyly syndrome"]
-last_modified_at: 2026-11-24
-description: "Rivaroxaban：予測新適応症は関節リウマチ (Rheumatoid Arthritis)（エビデンスレベル L5）。既存適応症：抗血栓薬、第Xa因子阻害薬"
+last_modified_at: 2026-12-01
+description: "Rivaroxaban：予測新適応症は関節リウマチ (Rheumatoid Arthritis)（エビデンスレベル L5）。既存適応症：非弁膜症性心房細動患者における虚血性脳卒中及び全身性塞栓症の発症抑制、静脈血栓塞栓症の治療及び再発抑制"
 ---
 
 # Rivaroxaban
@@ -45,13 +45,19 @@ TxGNN モデルは**関節リウマチ (Rheumatoid Arthritis)** に有効であ�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 抗血栓薬、第Xa因子阻害薬 |
+| 既存適応症 | 非弁膜症性心房細動患者における虚血性脳卒中及び全身性塞栓症の発症抑制、静脈血栓塞栓症（深部静脈血栓症及び肺血栓塞栓症）の治療及び再発抑制（小児はほかにFontan手術施行後における血栓・塞栓形成の抑制） |
 | 予測新規適応症 | 関節リウマチ (Rheumatoid Arthritis) |
 | TxGNN 予測スコア | 0.9957 |
 | エビデンスレベル | L5（モデル予測のみ。データ上の暫定評価は L4） |
 | 日本市販状況 | 販売中（有効な承認 29 件以上） |
 | 承認番号数 | 29 件以上 |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201o-rivaroxaban-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／抗血栓薬、第Xa因子阻害薬」でした。訂正：添付文書（イグザレルト錠10mg）の効能・効果は「非弁膜症性心房細動患者における虚血性脳卒中及び全身性塞栓症の発症抑制、静脈血栓塞栓症（深部静脈血栓症及び肺血栓塞栓症）の治療及び再発抑制（小児はほかにFontan手術施行後における血栓・塞栓形成の抑制）」です。「抗血栓薬、第Xa因子阻害薬」は効能・効果ではなく薬効分類の名称（KEGG の薬効分類）です（2026-12-01 確認）。出典：[添付文書（効能または効果）：イグザレルト錠10mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00060251）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00060251)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201o-rivaroxaban-1 -->
 
 ## この予測が妥当である理由
 
@@ -141,6 +147,8 @@ TxGNN モデルは**関節リウマチ (Rheumatoid Arthritis)** に有効であ�
 | 2026-11-06 | 削除：「現在有効な承認はなく、20 件すべてが取消済みです」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Xarelto (rivaroxaban) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10db92f9-2300-4a80-836b-673e1ae91610) |
 | 2026-12-01 | 「- 日本で販売されており、有効な承認が20件あることの確認」→- 日本での承認状況（件数と状態はクイック概要と日本市販情報の表を参照）の確認 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：抗血栓薬、第Xa因子阻害薬→非弁膜症性心房細動患者における虚血性脳卒中及び全身性塞栓症の発症抑制、静脈血栓塞… | 訂正 | [添付文書（効能または効果）：イグザレルト錠10mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00060251）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00060251)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：抗血栓薬、第Xa因子阻害薬→非弁膜症性心房細動患者における虚血性脳卒中及び全身性塞栓症の発症抑制、静脈血栓塞… | 訂正 | [添付文書（効能または効果）：イグザレルト錠10mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00060251）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00060251)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 
