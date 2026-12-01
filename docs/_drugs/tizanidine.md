@@ -129,7 +129,13 @@ TxGNN モデルは**片頭痛 (migraine disorder)** に有効である可能性�
 - 詳細な作用機序データ（MOA）の補充
 - 肝・腎機能障害、低血圧、精神疾患のある患者に対する安全性モニタリング計画
 - 強い相互作用薬（CYP1A2 阻害薬であるシメチジン、ファモチジンなど）の併用管理方針
-- 日本での供給状況・再承認の可能性の確認
+- 日本での供給状況の確認
+
+<!-- review:begin jp-lic-20261201j-tizanidine-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「日本での供給状況・再承認の可能性の確認」でした。訂正：医薬品マスター（薬価基準収載品目）の 2026-11-12 全件ファイルでは現在も有効な収載品目があるため、「再承認」を前提とした部分を除きました（2026-12-01 確認）。確認事項そのものは残しています。件数と状態はクイック概要と日本市販情報の表にあります。出典：[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201j-tizanidine-1 -->
 
 ### 補足：その他の予測候補
 
@@ -152,6 +158,7 @@ TxGNN モデルは**片頭痛 (migraine disorder)** に有効である可能性�
 |------|------|------|------|
 | 2026-11-17 | 訂正：承認の件数・状態を医薬品マスターの最新収載状況に合わせました | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Zanaflex (tizanidine hydrochloride) prescribing information, Legacy Pharma USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=60c27d35-7349-4fc6-86ad-70fffdbe3e08) |
+| 2026-12-01 | 「- 日本での供給状況・再承認の可能性の確認」→- 日本での供給状況の確認 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

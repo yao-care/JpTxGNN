@@ -38,9 +38,15 @@ predicted_indications: ["trigeminal nerve neoplasm", "trigeminal neuralgia", "be
 
 ## 一言要約
 
-プリミドンは抗てんかん薬で、日本では点頭てんかんを適応として承認されていました。
+プリミドンは抗てんかん薬で、日本では点頭てんかんを適応として承認されています。
 TxGNN モデルは **三叉神経腫瘍 (trigeminal nerve neoplasm)** に有効である可能性を予測していますが、臨床試験・文献ともに **0 件**で、モデル予測のみの段階です。
 なお、予測上位にはてんかん関連疾患（反射てんかんなど）や三叉神経痛も含まれ、これらには一定の文献があります。
+
+<!-- review:begin jp-lic-20261201j-primidone-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「承認されていました。」でした。訂正：医薬品マスター（薬価基準収載品目）の 2026-11-12 全件ファイルでは現在も有効な収載品目があるため、過去形を現在形に改めました（2026-12-01 確認）。件数と状態はクイック概要と日本市販情報の表にあります。出典：[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201j-primidone-1 -->
 
 ## クイック概要
 
@@ -137,6 +143,7 @@ TxGNN モデルは **三叉神経腫瘍 (trigeminal nerve neoplasm)** に有効�
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Mysoline (primidone) prescribing information, Bausch Health US, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=af593171-dabb-4ea3-b44c-89ed457b2c46) |
 | 2026-12-01 | 「- 日本では市販されており、2件の承認のうち2件が有効です。」→- 日本での件数と状態はクイック概要と日本市販情報の表にあります。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | 「承認されていました。」→承認されています。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

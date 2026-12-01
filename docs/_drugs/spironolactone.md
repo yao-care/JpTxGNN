@@ -122,8 +122,14 @@ description: "Spironolactone：予測新適応症はHypotrichosis simplex of the
 **進める場合に必要なもの：**
 - 添付文書の警告・禁忌の取得と確認（現在データなし。安全性スクリーニングの前提条件）
 - 詳細な薬物作用機序（MOA）データの補充
-- 日本での承認状況の確認（現在の有効な承認の有無、再承認や新規申請の要否）
+- 日本での承認状況の確認（新規適応の申請の要否）
 - 対象集団（主に女性）、投与量、腎機能・カリウム値のモニタリング計画の策定
+
+<!-- review:begin jp-lic-20261201j-spironolactone-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「（現在の有効な承認の有無、再承認や新規申請の要否）」でした。訂正：医薬品マスター（薬価基準収載品目）の 2026-11-12 全件ファイルでは現在も有効な収載品目があるため、「再承認」を前提とした部分を除きました（2026-12-01 確認）。確認事項そのものは残しています。件数と状態はクイック概要と日本市販情報の表にあります。出典：[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201j-spironolactone-1 -->
 
 <!-- review:begin log -->
 
@@ -136,6 +142,7 @@ description: "Spironolactone：予測新適応症はHypotrichosis simplex of the
 | 2026-11-06 | 削除：「なく、日本では有効な承認が現在」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-17 | 表：620266148 は有効ではなく薬価基準から削除済み | プログラム生成の承認情報表に置き換え（元の対応：訂正） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Aldactone (spironolactone) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0fed2822-3a03-4b64-9857-c682fcd462bc) |
+| 2026-12-01 | 「（現在の有効な承認の有無、再承認や新規申請の要否）」→（新規適応の申請の要否） | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

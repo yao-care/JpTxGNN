@@ -125,8 +125,14 @@ TxGNN モデルは**酒さ性結膜炎 (Rosacea Conjunctivitis)** に有効で�
 - 添付文書（PMDA）の警告・禁忌情報の取得と安全性スクリーニング（現状の最優先課題）
 - 詳細な作用機序データ（MOA）の補充（DrugBank など）
 - 酒さ性結膜炎に関する前臨床・臨床研究の網羅的な文献調査
-- 点眼剤形の再承認・入手可能性の確認
+- 点眼剤形の入手可能性の確認
 - 代替候補のアレルギー性蕁麻疹は、L3（推奨：Research Question）として別途検討可能。ただし根拠は主にヒスタミン誘発皮膚反応モデルとレビューで、蕁麻疹患者での試験はありません。
+
+<!-- review:begin jp-lic-20261201j-epinastine-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「点眼剤形の再承認・入手可能性の確認」でした。訂正：医薬品マスター（薬価基準収載品目）の 2026-11-12 全件ファイルでは現在も有効な収載品目があるため、「再承認」を前提とした部分を除きました（2026-12-01 確認）。確認事項そのものは残しています。件数と状態はクイック概要と日本市販情報の表にあります。出典：[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201j-epinastine-1 -->
 
 <!-- review:begin log -->
 
@@ -139,6 +145,7 @@ TxGNN モデルは**酒さ性結膜炎 (Rosacea Conjunctivitis)** に有効で�
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: epinastine hydrochloride prescribing information, Somerset Therapeutics, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0d4ee45c-e58f-4b7c-b389-898f5c27f54d) |
 | 2026-12-01 | 「日本では現在、有効な承認が 20 件あり、販売されています。」→件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | 「- 日本では有効な承認が 20 件あり販売されていますが、添付文書の警告・禁…」→- 添付文書の警告・禁忌情報は未取得のため、安全性の確認は完了していません。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | 「- 点眼剤形の再承認・入手可能性の確認」→- 点眼剤形の入手可能性の確認 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

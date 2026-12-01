@@ -85,11 +85,11 @@ TxGNN モデルは**ポリクローナル高粘稠度症候群 (polyclonal hyper
 
 <!-- licenses:end -->
 
-承認は単剤のみで、有効なものと薬価基準から削除済みのものがあります（件数はクイック概要を参照）。
+本ページのデータ上の承認は単剤で、有効なものと薬価基準から削除済みのものがあります（件数はクイック概要を参照）。このほか、クラブラン酸との配合剤（オーグメンチン配合錠、クラバモックス小児用配合ドライシロップ）や、ボノプラザン等との組合せ製剤（ボノサップパック、ボノピオンパック）も薬価基準に収載されています。
 
 <!-- review:begin jp-lic-20261117-amoxicillin-1 -->
 
-> **確認による訂正（2026-11-17）**：元の記載は「承認は合計 15 件で、すべて単剤、有効な承認です。」でした。訂正：医薬品マスター（薬価基準収載品目）の 2026-11-12 全件ファイルでは、次の承認が経過措置期間満了などにより薬価基準から削除されています（622899900（廃止年月日 2026-03-31）、622745300（廃止年月日 2026-03-31））。薬価基準からの削除は承認の取消しを意味するものではなく、承認状況はこのデータでは確認できません。出典：[医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx)。
+> **確認による訂正（2026-12-01）**：元の記載は「承認は合計 15 件で、すべて単剤、有効な承認です。」でした。訂正：医薬品マスター（薬価基準収載品目）の 2026-11-12 全件ファイルでは、次の承認が経過措置期間満了などにより薬価基準から削除されています（622899900（廃止年月日 2026-03-31）、622745300（廃止年月日 2026-03-31））。薬価基準からの削除は承認の取消しを意味するものではなく、承認状況はこのデータでは確認できません。また同ファイルにはアモキシシリンを含む配合剤（オーグメンチン配合錠 621116201・621116301、クラバモックス小児用配合ドライシロップ 621709001）と組合せ製剤（ボノサップパック 622485401・622485501、ボノピオンパック 622485601）が収載されており、「単剤のみ」は日本の承認全体には当てはまらないため改めました（2026-12-01 確認）。出典：[医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx)。
 
 <!-- review:end jp-lic-20261117-amoxicillin-1 -->
 
@@ -123,7 +123,7 @@ TxGNN モデルは**ポリクローナル高粘稠度症候群 (polyclonal hyper
 
 | 確認日 | 項目 | 対応 | 出典 |
 |------|------|------|------|
-| 2026-11-17 | 訂正：承認の件数・状態を医薬品マスターの最新収載状況に合わせました | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
+| 2026-12-01 | 「承認は合計 15 件で、すべて単剤、有効な承認です。」→本ページのデータ上の承認は単剤で、有効なものと薬価基準から削除済みのものがあります（件数はクイック概 | 訂正（2026-12-01 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: amoxicillin prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=98e9274c-c02e-44d9-8cc5-17536ef03a77) |
 
 <!-- review:end log -->

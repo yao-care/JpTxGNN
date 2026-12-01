@@ -38,9 +38,15 @@ predicted_indications: ["laryngitis", "Ureaplasma urethritis", "chronic rhinosin
 
 ## 一言要約
 
-アンピシリンは広域スペクトルのペニシリン系抗生物質で、日本では抗生物質として承認されていました。
+アンピシリンは広域スペクトルのペニシリン系抗生物質で、日本では抗生物質として承認されています。
 TxGNN モデルは**喉頭炎 (Laryngitis)** に有効である可能性を予測していますが、登録された臨床試験はなく、**20 編の文献**も多くは間接的な裏付けにとどまります。
 なお、予測上位 10 件のうち、エビデンスが最も厚いのは**淋菌性尿道炎**（RCT を含む文献 20 編）です。
+
+<!-- review:begin jp-lic-20261201j-ampicillin-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「承認されていました。」でした。訂正：医薬品マスター（薬価基準収載品目）の 2026-11-12 全件ファイルでは現在も有効な収載品目があるため、過去形を現在形に改めました（2026-12-01 確認）。件数と状態はクイック概要と日本市販情報の表にあります。出典：[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201j-ampicillin-1 -->
 
 ## クイック概要
 
@@ -155,6 +161,7 @@ TxGNN モデルは**喉頭炎 (Laryngitis)** に有効である可能性を予�
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: ampicillin prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4134cd79-c895-4e6e-b1d5-8e01c38bf2d1) |
 | 2026-12-01 | 「## 日本市販情報  日本では21件の承認のうち21件が有効で、販売されてい…」→## 日本市販情報  件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | 「喉頭炎の多くはウイルス性であり、日本では21件の承認のうち21件が有効で、販…」→喉頭炎の多くはウイルス性です。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | 「承認されていました。」→承認されています。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

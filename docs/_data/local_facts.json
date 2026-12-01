@@ -21,11 +21,11 @@
   "items_current": 2031
  },
  "reviews": {
-  "records": 700,
+  "records": 709,
   "pages": 292,
   "public_pages_with_records": 290,
   "by_action": {
-   "correct": 451,
+   "correct": 460,
    "mechanism": 249
   }
  },
@@ -166,13 +166,13 @@
    "i": "Rasmussen 亜急性脳炎"
   },
   {
-   "t": "Azithromycin",
-   "u": "/drugs/azithromycin/",
-   "l": "L5",
-   "lt": 16,
-   "lv": 16,
+   "t": "Ampicillin",
+   "u": "/drugs/ampicillin/",
+   "l": "L4",
+   "lt": 21,
+   "lv": 21,
    "r": 4,
-   "i": "hyperamylasemia"
+   "i": "laryngitis"
   }
  ],
  "example": {
