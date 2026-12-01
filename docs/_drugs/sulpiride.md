@@ -107,8 +107,14 @@ TxGNN モデルは**網膜ジストロフィー（retinal dystrophy with or with
 
 **理由：**
 - 網膜ジストロフィーについては動物実験 2 編のみで、ヒトでの臨床試験や臨床研究はありません。
-- 日本では有効な承認が残っていません。
+- 日本での件数と状態はクイック概要と日本市販情報の表にあります。
 - 添付文書の警告・禁忌が未確認で、安全性評価を進められません。
+
+<!-- review:begin jp-lic-20261201s-sulpiride-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「日本では有効な承認が残っていません。」でした。訂正：承認の件数や状態を書き込んだ記載は、医薬品マスター（薬価基準収載品目）の毎週の更新で変わるため、件数・状態を書かない形に改めました（2026-12-01 確認）。最新の件数と状態はクイック概要と日本市販情報の表にあります。出典：[医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201s-sulpiride-1 -->
 
 **進める場合に必要なもの：**
 - 添付文書（PMDA）の警告・禁忌の確認（安全性評価の前提となる必須事項）
@@ -134,6 +140,7 @@ TxGNN モデルは**網膜ジストロフィー（retinal dystrophy with or with
 | 2026-11-06 | 削除：「現在、有効な承認はなく、20 件すべてが承認整理済みです」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-06 | 削除：「承認整理済みの経緯を含む」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-20 | "今回まとめたデータには、詳細な作用機序の記載はありません。ここでの説明は薬理学的な標的情報に基づきます。" replaced with a sourced mechanism-of-action statement | 作用機序データがないとする記述を、出典付きの抜粋に置き換え（2026-11-20 改訂、旧版は記録に保存） | [ChEMBL CHEMBL26 (sulpiride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL26) |
+| 2026-12-01 | 「- 日本では有効な承認が残っていません。」→- 日本での件数と状態はクイック概要と日本市販情報の表にあります。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

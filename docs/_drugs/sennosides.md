@@ -95,7 +95,13 @@ TxGNN モデルは**頭皮の単純性乏毛症 (hypotrichosis simplex of the sc
 **決定：Hold**
 
 **理由：**
-予測された新規適応症に対する臨床試験・文献がなく、機序的な裏付けもないため、エビデンスは L5（モデル予測のみ）です。日本では有効な承認も残っていません。
+予測された新規適応症に対する臨床試験・文献がなく、機序的な裏付けもないため、エビデンスは L5（モデル予測のみ）です。
+
+<!-- review:begin jp-lic-20261201s-sennosides-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「エビデンスは L5（モデル予測のみ）です。日本では有効な承認も残っていません。」でした。訂正：承認の件数や状態を書き込んだ記載は、医薬品マスター（薬価基準収載品目）の毎週の更新で変わるため、件数・状態を書かない形に改めました（2026-12-01 確認）。最新の件数と状態はクイック概要と日本市販情報の表にあります。出典：[医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201s-sennosides-1 -->
 
 **進める場合に必要なもの：**
 - 添付文書（PMDA）から警告・禁忌情報を取得し、安全性スクリーニングを実施する
@@ -113,6 +119,7 @@ TxGNN モデルは**頭皮の単純性乏毛症 (hypotrichosis simplex of the sc
 | 確認日 | 項目 | 対応 | 出典 |
 |------|------|------|------|
 | 2026-11-17 | 訂正：承認の件数・状態を医薬品マスターの最新収載状況に合わせました | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
+| 2026-12-01 | 「エビデンスは L5（モデル予測のみ）です。日本では有効な承認も残っていません。」→エビデンスは L5（モデル予測のみ）です。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

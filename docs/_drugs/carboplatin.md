@@ -84,13 +84,19 @@ TxGNN モデルは**直腸粘液腺癌 (rectum mucinous adenocarcinoma)** に有
 
 <!-- licenses:end -->
 
-日本では、カルボプラチンの単剤注射剤が複数の製造販売業者から承認されており、市販中です。承認一覧は 20 件が有効として記録されていますが、記録が一部のみの可能性があります。個別の品目（医薬品コードと医薬品名・規格名）は上表のとおりです。
+日本では、カルボプラチンの単剤注射剤が複数の製造販売業者から承認されており、市販中です。承認一覧は一部の記録のみの可能性があります。件数と状態はクイック概要と上表のとおりです。個別の品目（医薬品コードと医薬品名・規格名）は上表のとおりです。
 
 <!-- review:begin jp-lic-20261124b-carboplatin-1 -->
 
 > **確認による訂正（2026-11-24）**：元の記載は「個別の承認番号・商品名・剤形の表はサイト側のプログラムが掲載します。」でした。訂正：品目の表は本ページに掲載しています（医薬品マスターのデータからプログラムで作成）。表の番号は医薬品マスターの医薬品コードで、承認番号ではありません。出典：[医薬品マスター（全件ファイル y_ALL20261112.zip）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
 
 <!-- review:end jp-lic-20261124b-carboplatin-1 -->
+
+<!-- review:begin jp-lic-20261201s-carboplatin-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「承認一覧は 20 件が有効として記録されていますが、記録が一部のみの可能性があります。」でした。訂正：承認の件数や状態を書き込んだ記載は、医薬品マスター（薬価基準収載品目）の毎週の更新で変わるため、件数・状態を書かない形に改めました（2026-12-01 確認）。最新の件数と状態はクイック概要と日本市販情報の表にあります。出典：[医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201s-carboplatin-1 -->
 
 ## 細胞毒性
 
@@ -140,6 +146,7 @@ TxGNN モデルは**直腸粘液腺癌 (rectum mucinous adenocarcinoma)** に有
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Kyxata (carboplatin) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f91c48da-68d1-4aa7-89b8-d84a3e8b629b) |
 | 2026-11-24 | 訂正：品目の表は本ページに掲載済み | 訂正 | [医薬品マスター（全件ファイル y_ALL20261112.zip）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | 「承認一覧は 20 件が有効として記録されていますが、記録が一部のみの可能性が…」→承認一覧は一部の記録のみの可能性があります。件数と状態はクイック概要と上表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

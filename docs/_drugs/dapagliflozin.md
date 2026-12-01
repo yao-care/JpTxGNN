@@ -62,11 +62,11 @@ evidence_level: N/A
 
 <!-- licenses:end -->
 
-他に、ダパグリフロジン錠5mg「TSP」（622994801）も有効です。
+他に、ダパグリフロジン錠5mg「TSP」（622994801）の品目もあります。
 
 <!-- review:begin jp-lic-20261112-dapagliflozin-1 -->
 
-> **確認による訂正（2026-11-12）**：元の記載は「他に、ダパグリフロジン錠5mg「TSP」（622994801）も取消済みです。」でした。訂正：医薬品マスター（薬価基準収載品目）では、ダパグリフロジン錠5mg「TSP」（622994801）は有効です（2026-11-05 のデータ）。出典：[医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/)。
+> **確認による訂正（2026-12-01）**：元の記載は「他に、ダパグリフロジン錠5mg「TSP」（622994801）も取消済みです。」でした。訂正：医薬品マスター（薬価基準収載品目）では、ダパグリフロジン錠5mg「TSP」（622994801）は有効です（2026-11-05 のデータ）。 2026-12-01 更新：件数・状態を書き込んだ記載を除き、最新の件数と状態はクイック概要と日本市販情報の表に記載しています。出典：[医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/)。
 
 <!-- review:end jp-lic-20261112-dapagliflozin-1 -->
 
@@ -89,7 +89,7 @@ evidence_level: N/A
 
 | 確認日 | 項目 | 対応 | 出典 |
 |------|------|------|------|
-| 2026-11-12 | 訂正：622994801 は「取消済み」ではなく有効 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
+| 2026-12-01 | 訂正：622994801 は「取消済み」ではなく有効 | 訂正（2026-12-01 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 
 <!-- review:end log -->
 

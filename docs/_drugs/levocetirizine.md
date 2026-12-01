@@ -110,7 +110,13 @@ TxGNN の予測が唯一の根拠であり、臨床試験も文献も存在し�
 **決定：Hold**
 
 **理由：**
-予測は TxGNN のスコアのみに基づいており、臨床試験も文献もありません。また、日本では有効な承認が残っていません。現時点で次の段階へ進める根拠は不足しています。
+予測は TxGNN のスコアのみに基づいており、臨床試験も文献もありません。現時点で次の段階へ進める根拠は不足しています。
+
+<!-- review:begin jp-lic-20261201s-levocetirizine-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「また、日本では有効な承認が残っていません。現時点で」でした。訂正：承認の件数や状態を書き込んだ記載は、医薬品マスター（薬価基準収載品目）の毎週の更新で変わるため、件数・状態を書かない形に改めました（2026-12-01 確認）。最新の件数と状態はクイック概要と日本市販情報の表にあります。出典：[医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201s-levocetirizine-1 -->
 
 **進める場合に必要なもの：**
 - 添付文書（PMDA）の警告・禁忌情報の取得と確認
@@ -136,6 +142,7 @@ TxGNN の予測が唯一の根拠であり、臨床試験も文献も存在し�
 | 2026-11-06 | 削除：「現在、有効な承認はなく、20 件すべてが失効・取消となっています」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-06 | 削除：「失効の理由を含む」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Xyzal (levocetirizine dihydrochloride) prescribing information, Chattem, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1673f7ff-0c7c-4403-86cf-c05eb1475222) |
+| 2026-12-01 | 「また、日本では有効な承認が残っていません。現時点で」→現時点で | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

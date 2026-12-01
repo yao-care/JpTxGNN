@@ -73,7 +73,13 @@ TxGNN モデルは**ビオチン代謝疾患 (biotin metabolic disease)** に有
 
 ## 日本市販情報
 
-国内で販売されており、承認 12 件のうち 12 件が有効です。主な承認は以下のとおりです。
+件数と状態はクイック概要と下表のとおりです。主な承認は以下のとおりです。
+
+<!-- review:begin jp-lic-20261201s-cyanocobalamin-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「国内で販売されており、承認 12 件のうち 12 件が有効です。」でした。訂正：承認の件数や状態を書き込んだ記載は、医薬品マスター（薬価基準収載品目）の毎週の更新で変わるため、件数・状態を書かない形に改めました（2026-12-01 確認）。最新の件数と状態はクイック概要と日本市販情報の表にあります。出典：[医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201s-cyanocobalamin-1 -->
 
 <!-- licenses:begin -->
 
@@ -126,6 +132,7 @@ TxGNN モデルは**ビオチン代謝疾患 (biotin metabolic disease)** に有
 |------|------|------|------|
 | 2026-11-06 | 削除：「機序的な関連も弱く、日本では現在有効な承認がありません」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: cyanocobalamin prescribing information, SOLA Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e559c6c8-2973-77fb-e053-2995a90af43d) |
+| 2026-12-01 | 「国内で販売されており、承認 12 件のうち 12 件が有効です。」→件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

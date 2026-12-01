@@ -139,7 +139,13 @@ TxGNN モデルは**心因性運動障害 (Psychogenic Movement Disorders)** に
 
 **理由：**
 - 心因性運動障害を含む上位候補の大半は TxGNN の予測のみで、臨床試験も文献もありません（L5）。
-- 日本では販売されており、有効な承認が20件ありますが、AChE 阻害薬が運動障害を誘発するという報告もあるため、現時点で進めるのは適切ではありません。
+- AChE 阻害薬が運動障害を誘発するという報告もあるため、現時点で進めるのは適切ではありません。
+
+<!-- review:begin jp-lic-20261201s-galantamine-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「日本では販売されており、有効な承認が20件ありますが、AChE 阻害薬が運動障害を誘発するという報告もあるため、現時点で進めるのは適切ではありません。」でした。訂正：承認の件数や状態を書き込んだ記載は、医薬品マスター（薬価基準収載品目）の毎週の更新で変わるため、件数・状態を書かない形に改めました（2026-12-01 確認）。最新の件数と状態はクイック概要と日本市販情報の表にあります。出典：[医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201s-galantamine-1 -->
 
 **進める場合に必要なもの：**
 - 作用機序データ（MOA）の補充
@@ -158,6 +164,7 @@ TxGNN モデルは**心因性運動障害 (Psychogenic Movement Disorders)** に
 |------|------|------|------|
 | 2026-11-06 | 削除：「現在有効な承認はなく、20 件すべてが取消済みです」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: galantamine prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=261889d3-41c8-4655-98f7-41317778e7a1) |
+| 2026-12-01 | 「- 日本では販売されており、有効な承認が20件ありますが、AChE 阻害薬が…」→- AChE 阻害薬が運動障害を誘発するという報告もあるため、現時点で進めるのは適切ではありませ… | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

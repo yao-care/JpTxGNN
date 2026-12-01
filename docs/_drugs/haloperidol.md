@@ -92,7 +92,13 @@ TxGNN モデルは**フコシル化欠損を伴う先天性グリコシル化異
 
 <!-- licenses:end -->
 
-上記を含む 20 件の承認が有効です。
+件数と状態はクイック概要と上表のとおりです。
+
+<!-- review:begin jp-lic-20261201s-haloperidol-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「上記を含む 20 件の承認が有効です。」でした。訂正：承認の件数や状態を書き込んだ記載は、医薬品マスター（薬価基準収載品目）の毎週の更新で変わるため、件数・状態を書かない形に改めました（2026-12-01 確認）。最新の件数と状態はクイック概要と日本市販情報の表にあります。出典：[医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201s-haloperidol-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -120,7 +126,13 @@ TxGNN モデルは**フコシル化欠損を伴う先天性グリコシル化異
 **決定：Hold**
 
 **理由：**
-最上位の予測（フコシル化欠損を伴う先天性グリコシル化異常症）には、臨床試験も文献もなく、機序的な関連も見当たりません。エビデンスレベルは L5 です。また、日本では有効な承認がすべて失われています。
+最上位の予測（フコシル化欠損を伴う先天性グリコシル化異常症）には、臨床試験も文献もなく、機序的な関連も見当たりません。エビデンスレベルは L5 です。
+
+<!-- review:begin jp-lic-20261201s-haloperidol-2 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「エビデンスレベルは L5 です。また、日本では有効な承認がすべて失われています。」でした。訂正：承認の件数や状態を書き込んだ記載は、医薬品マスター（薬価基準収載品目）の毎週の更新で変わるため、件数・状態を書かない形に改めました（2026-12-01 確認）。最新の件数と状態はクイック概要と日本市販情報の表にあります。出典：[医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201s-haloperidol-2 -->
 
 **進める場合に必要なもの：**
 - 添付文書の警告・禁忌情報の取得（現状では安全性評価に進めない）
@@ -145,6 +157,8 @@ TxGNN モデルは**フコシル化欠損を伴う先天性グリコシル化異
 |------|------|------|------|
 | 2026-11-06 | 削除：「承認整理済み」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: haloperidol decanoate prescribing information, BluePoint Laboratories](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3d011250-a517-4c27-8ce3-d59d441ea61c) |
+| 2026-12-01 | 「上記を含む 20 件の承認が有効です。」→件数と状態はクイック概要と上表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | 「エビデンスレベルは L5 です。また、日本では有効な承認がすべて失われていま…」→エビデンスレベルは L5 です。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

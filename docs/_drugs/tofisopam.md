@@ -78,7 +78,11 @@ TxGNN モデルは**不眠症 (Insomnia)** に有効である可能性を予測�
 
 <!-- licenses:end -->
 
-※ 6 件の承認はすべて有効です。
+<!-- review:begin jp-lic-20261201s-tofisopam-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「※ 6 件の承認はすべて有効です。」でした。訂正：承認の件数や状態を書き込んだ記載は、医薬品マスター（薬価基準収載品目）の毎週の更新で変わるため、件数・状態を書かない形に改めました（2026-12-01 確認）。最新の件数と状態はクイック概要と日本市販情報の表にあります。出典：[医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201s-tofisopam-1 -->
 
 ## 結論と次のステップ
 
@@ -108,6 +112,7 @@ TxGNN モデルは**不眠症 (Insomnia)** に有効である可能性を予測�
 | 確認日 | 項目 | 対応 | 出典 |
 |------|------|------|------|
 | 2026-11-06 | 削除：「さらに、日本ではすべての承認が失効しており、現在は市販されていません」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
+| 2026-12-01 | 「※ 6 件の承認はすべて有効です。」→（削除） | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

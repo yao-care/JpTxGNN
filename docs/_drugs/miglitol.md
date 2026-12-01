@@ -70,7 +70,13 @@ TxGNN モデルは**巣状スティフリム症候群 (focal stiff limb syndrome
 
 ## 日本市販情報
 
-承認は 20 件あり、現在有効です。主なものは次のとおりです。
+件数と状態はクイック概要と下表のとおりです。主なものは次のとおりです。
+
+<!-- review:begin jp-lic-20261201s-miglitol-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「承認は 20 件あり、現在有効です。」でした。訂正：承認の件数や状態を書き込んだ記載は、医薬品マスター（薬価基準収載品目）の毎週の更新で変わるため、件数・状態を書かない形に改めました（2026-12-01 確認）。最新の件数と状態はクイック概要と日本市販情報の表にあります。出典：[医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201s-miglitol-1 -->
 
 <!-- licenses:begin -->
 
@@ -150,6 +156,7 @@ TxGNN モデルは**巣状スティフリム症候群 (focal stiff limb syndrome
 | 確認日 | 項目 | 対応 | 出典 |
 |------|------|------|------|
 | 2026-11-06 | 削除：「日本では全承認が整理済みで、現在市販されている製剤もありません」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
+| 2026-12-01 | 「承認は 20 件あり、現在有効です。」→件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

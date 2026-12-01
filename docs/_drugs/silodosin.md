@@ -72,7 +72,13 @@ TxGNN モデルは **Ambras 型先天性汎発性多毛症 (Ambras type hypertri
 
 ## 日本市販情報
 
-有効な販売承認 20 件があります。代表的なものを示します。
+件数と状態はクイック概要と下表のとおりです。代表的なものを示します。
+
+<!-- review:begin jp-lic-20261201s-silodosin-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「有効な販売承認 20 件があります。」でした。訂正：承認の件数や状態を書き込んだ記載は、医薬品マスター（薬価基準収載品目）の毎週の更新で変わるため、件数・状態を書かない形に改めました（2026-12-01 確認）。最新の件数と状態はクイック概要と日本市販情報の表にあります。出典：[医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201s-silodosin-1 -->
 
 <!-- licenses:begin -->
 
@@ -103,7 +109,13 @@ TxGNN モデルは **Ambras 型先天性汎発性多毛症 (Ambras type hypertri
 
 **理由：**
 - 予測スコアは高いものの、臨床試験・文献がなく（L5）、機序的な裏付けも見当たりません。
-- 日本では販売されており、有効な販売承認が 20 件あります。添付文書の安全性情報は未確認です。
+- 日本での件数と状態はクイック概要と日本市販情報の表にあります。添付文書の安全性情報は未確認です。
+
+<!-- review:begin jp-lic-20261201s-silodosin-2 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「日本では販売されており、有効な販売承認が 20 件あります。」でした。訂正：承認の件数や状態を書き込んだ記載は、医薬品マスター（薬価基準収載品目）の毎週の更新で変わるため、件数・状態を書かない形に改めました（2026-12-01 確認）。最新の件数と状態はクイック概要と日本市販情報の表にあります。出典：[医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201s-silodosin-2 -->
 
 **進める場合に必要なもの：**
 - PMDA 添付文書の警告・禁忌の取得（安全性スクリーニングに必須）
@@ -127,6 +139,8 @@ TxGNN モデルは **Ambras 型先天性汎発性多毛症 (Ambras type hypertri
 |------|------|------|------|
 | 2026-11-06 | 削除：「販売承認が取消済みである点を踏まえた、供給・開発の見通しの確認」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: silodosin prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=94bca72c-c74a-4181-8b6a-a0a2f654a0a7) |
+| 2026-12-01 | 「有効な販売承認 20 件があります。」→件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | 「- 日本では販売されており、有効な販売承認が 20 件あります。」→- 日本での件数と状態はクイック概要と日本市販情報の表にあります。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

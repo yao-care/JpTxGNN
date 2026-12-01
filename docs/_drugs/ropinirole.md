@@ -81,7 +81,13 @@ TxGNN モデルは**注意欠如・多動症 (Attention Deficit-Hyperactivity Di
 
 ## 日本市販情報
 
-日本では有効な承認が 20 件あり、販売されています。以下は主な承認です。
+件数と状態はクイック概要と下表のとおりです。以下は主な承認です。
+
+<!-- review:begin jp-lic-20261201s-ropinirole-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「日本では有効な承認が 20 件あり、販売されています。」でした。訂正：承認の件数や状態を書き込んだ記載は、医薬品マスター（薬価基準収載品目）の毎週の更新で変わるため、件数・状態を書かない形に改めました（2026-12-01 確認）。最新の件数と状態はクイック概要と日本市販情報の表にあります。出典：[医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201s-ropinirole-1 -->
 
 <!-- licenses:begin -->
 
@@ -111,7 +117,13 @@ TxGNN モデルは**注意欠如・多動症 (Attention Deficit-Hyperactivity Di
 
 **理由：**
 - ADHD に対する臨床試験の登録はなく、エビデンスは 2026 年の RCT 1 件と症例報告、レビューにとどまります。
-- 日本では有効な承認が 20 件あり販売されていますが、添付文書の警告・禁忌データは未取得のため、安全性評価に進めません。
+- 添付文書の警告・禁忌データは未取得のため、安全性評価に進めません。
+
+<!-- review:begin jp-lic-20261201s-ropinirole-2 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「日本では有効な承認が 20 件あり販売されていますが、添付文書の警告・禁忌データは未取得のため、安全性評価に進めません。」でした。訂正：承認の件数や状態を書き込んだ記載は、医薬品マスター（薬価基準収載品目）の毎週の更新で変わるため、件数・状態を書かない形に改めました（2026-12-01 確認）。最新の件数と状態はクイック概要と日本市販情報の表にあります。出典：[医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201s-ropinirole-2 -->
 
 **進める場合に必要なもの：**
 - 2026 年 RCT（PMID 42640474）の全文を確認し、主要評価項目の結果と有害事象を精査する
@@ -143,6 +155,8 @@ TxGNN モデルは**注意欠如・多動症 (Attention Deficit-Hyperactivity Di
 |------|------|------|------|
 | 2026-11-06 | 削除：「および日本で販売承認が取り消された経緯の確認」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: ropinirole prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e9ba4108-7095-4771-840e-bf1e08b5f4da) |
+| 2026-12-01 | 「日本では有効な承認が 20 件あり、販売されています。」→件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | 「- 日本では有効な承認が 20 件あり販売されていますが、添付文書の警告・禁…」→- 添付文書の警告・禁忌データは未取得のため、安全性評価に進めません。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

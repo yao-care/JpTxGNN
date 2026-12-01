@@ -91,7 +91,13 @@ TxGNN モデルは**点状表層角結膜炎 (Punctate Epithelial Keratoconjunct
 **決定：Hold**
 
 **理由：**
-予測スコアは高いものの、臨床試験も文献もなく、エビデンスはモデル予測のみ(L5)です。日本では現在市販されており、有効な承認は9件中9件ですが、添付文書の安全性情報は未確認のため、現段階で開発を進める根拠は不十分です。
+予測スコアは高いものの、臨床試験も文献もなく、エビデンスはモデル予測のみ(L5)です。日本での件数と状態はクイック概要と日本市販情報の表にあります。添付文書の安全性情報は未確認のため、現段階で開発を進める根拠は不十分です。
+
+<!-- review:begin jp-lic-20261201s-minocycline-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「日本では現在市販されており、有効な承認は9件中9件ですが、添付文書の安全性情報は未確認のため、現段階で開発を進める根拠は不十分です。」でした。訂正：承認の件数や状態を書き込んだ記載は、医薬品マスター（薬価基準収載品目）の毎週の更新で変わるため、件数・状態を書かない形に改めました（2026-12-01 確認）。最新の件数と状態はクイック概要と日本市販情報の表にあります。出典：[医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201s-minocycline-1 -->
 
 **進める場合に必要なもの：**
 - PMDA の添付文書から警告・禁忌情報を取得し、安全性を確認する
@@ -115,6 +121,7 @@ TxGNN モデルは**点状表層角結膜炎 (Punctate Epithelial Keratoconjunct
 |------|------|------|------|
 | 2026-11-06 | 削除：「日本での承認整理の経緯と、再導入の可能性を確認する」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Arestin (minocycline hydrochloride) prescribing information, OraPharma, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8515df41-1936-4f3b-86ba-d2bb2a8441fb) |
+| 2026-12-01 | 「日本では現在市販されており、有効な承認は9件中9件ですが、添付文書の安全性情…」→日本での件数と状態はクイック概要と日本市販情報の表にあります。添付文書の安全性情報は未確認のため… | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

@@ -119,7 +119,13 @@ TxGNN モデルは**胚性横紋筋肉腫（膣のブドウ状型）(botryoid-ty
 **決定：Hold**
 
 **理由：**
-予測上位の疾患には直接の臨床試験や文献がなく、エビデンスはモデル予測のみ（L5）です。隣接する横紋筋肉腫でも、支持するのは古い総説と症例報告だけです。なお、日本では販売されており、4件の承認はいずれも有効です。ただし、添付文書の安全性情報は未取得です。
+予測上位の疾患には直接の臨床試験や文献がなく、エビデンスはモデル予測のみ（L5）です。隣接する横紋筋肉腫でも、支持するのは古い総説と症例報告だけです。なお、添付文書の安全性情報は未取得です。
+
+<!-- review:begin jp-lic-20261201s-fluorouracil-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「なお、日本では販売されており、4件の承認はいずれも有効です。ただし、」でした。訂正：承認の件数や状態を書き込んだ記載は、医薬品マスター（薬価基準収載品目）の毎週の更新で変わるため、件数・状態を書かない形に改めました（2026-12-01 確認）。最新の件数と状態はクイック概要と日本市販情報の表にあります。出典：[医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201s-fluorouracil-1 -->
 
 **進める場合に必要なもの：**
 - PMDA 添付文書の警告・禁忌の取得と解析（必須）
@@ -145,6 +151,7 @@ TxGNN モデルは**胚性横紋筋肉腫（膣のブドウ状型）(botryoid-ty
 |------|------|------|------|
 | 2026-11-06 | 削除：「取り消し後の供給状況」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Favlyxa (fluorouracil) prescribing information, Avyxa Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1daf714b-704c-4bcc-b6e0-6f0eb2bfe66b) |
+| 2026-12-01 | 「なお、日本では販売されており、4件の承認はいずれも有効です。ただし、」→なお、 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

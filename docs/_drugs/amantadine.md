@@ -106,7 +106,13 @@ Rasmussen 亜急性脳炎に関する文献は、現在ありません。
 **決定：Hold**
 
 **理由：**
-Rasmussen 亜急性脳炎については、臨床試験も文献もなく、根拠は TxGNN の予測のみ (L5) です。日本では現在販売されており（有効な販売承認 18 件）、既存の製品情報を踏まえた確認が必要です。
+Rasmussen 亜急性脳炎については、臨床試験も文献もなく、根拠は TxGNN の予測のみ (L5) です。日本での件数と状態はクイック概要と日本市販情報の表にあります。既存の製品情報を踏まえた確認が必要です。
+
+<!-- review:begin jp-lic-20261201s-amantadine-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「日本では現在販売されており（有効な販売承認 18 件）、既存の製品情報を踏まえた確認が必要です。」でした。訂正：承認の件数や状態を書き込んだ記載は、医薬品マスター（薬価基準収載品目）の毎週の更新で変わるため、件数・状態を書かない形に改めました（2026-12-01 確認）。最新の件数と状態はクイック概要と日本市販情報の表にあります。出典：[医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201s-amantadine-1 -->
 
 **進める場合に必要なもの：**
 - 添付文書（警告・禁忌）の取得と安全性評価
@@ -151,6 +157,7 @@ PLA2G6 関連神経変性症については、[31366412](https://pubmed.ncbi.nlm
 | 2026-11-17 | 訂正：承認の件数・状態を医薬品マスターの最新収載状況に合わせました | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-11-17 | 訂正：承認の件数・状態を医薬品マスターの最新収載状況に合わせました | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Gocovri (amantadine) prescribing information, Adamas Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=82ff865f-78f3-4c94-b6a9-727a54944b28) |
+| 2026-12-01 | 「日本では現在販売されており（有効な販売承認 18 件）、既存の製品情報を踏ま…」→日本での件数と状態はクイック概要と日本市販情報の表にあります。既存の製品情報を踏まえた確認が必要… | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

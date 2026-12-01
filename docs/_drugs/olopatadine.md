@@ -97,7 +97,13 @@ TxGNN の高いスコア（0.9941）は予測値にすぎません。これを�
 
 **理由：**
 - 予測スコアは高いものの、裏付ける臨床試験・文献がなく、エビデンスは L5（モデル予測のみ）です。
-- 日本では販売されており、有効な承認(許可)が20件ありますが、酒さ性結膜炎の病態にはヒスタミン以外の要因が大きく関わるため、現時点で進める根拠は不足しています。
+- 酒さ性結膜炎の病態にはヒスタミン以外の要因が大きく関わるため、現時点で進める根拠は不足しています。
+
+<!-- review:begin jp-lic-20261201s-olopatadine-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「日本では販売されており、有効な承認(許可)が20件ありますが、酒さ性結膜炎の病態にはヒスタミン以外の要因が大きく関わるため、現時点で進める根拠は不足しています。」でした。訂正：承認の件数や状態を書き込んだ記載は、医薬品マスター（薬価基準収載品目）の毎週の更新で変わるため、件数・状態を書かない形に改めました（2026-12-01 確認）。最新の件数と状態はクイック概要と日本市販情報の表にあります。出典：[医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201s-olopatadine-1 -->
 
 **進める場合に必要なもの：**
 - 添付文書（PMDA）の警告・禁忌情報の取得と安全性スクリーニング
@@ -124,6 +130,7 @@ TxGNN の高いスコア（0.9941）は予測値にすぎません。これを�
 | 2026-11-06 | 削除：「主要な承認（いずれも取消済み）：」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-06 | 削除：「取消済み承認の経緯の確認と」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: olopatadine hydrochloride prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3aa27224-7b72-38eb-0c21-b8d73525ee85) |
+| 2026-12-01 | 「- 日本では販売されており、有効な承認(許可)が20件ありますが、酒さ性結膜…」→- 酒さ性結膜炎の病態にはヒスタミン以外の要因が大きく関わるため、現時点で進める根拠は不足してい… | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

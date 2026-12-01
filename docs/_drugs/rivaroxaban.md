@@ -115,7 +115,13 @@ TxGNN モデルは**関節リウマチ (Rheumatoid Arthritis)** に有効であ�
 - 添付文書（警告・禁忌）の確認と安全性スクリーニング
 - 関節リウマチにおけるトロンビン/第Xa因子の役割を検証する前臨床・機序研究
 - 出血リスクと便益を評価する探索的臨床試験の設計
-- 日本で販売されており、有効な承認が20件あることの確認
+- 日本での承認状況（件数と状態はクイック概要と日本市販情報の表を参照）の確認
+
+<!-- review:begin jp-lic-20261201s-rivaroxaban-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「日本で販売されており、有効な承認が20件あることの確認」でした。訂正：承認の件数や状態を書き込んだ記載は、医薬品マスター（薬価基準収載品目）の毎週の更新で変わるため、件数・状態を書かない形に改めました（2026-12-01 確認）。最新の件数と状態はクイック概要と日本市販情報の表にあります。出典：[医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201s-rivaroxaban-1 -->
 
 ## 補足：他の予測候補について
 
@@ -134,6 +140,7 @@ TxGNN モデルは**関節リウマチ (Rheumatoid Arthritis)** に有効であ�
 |------|------|------|------|
 | 2026-11-06 | 削除：「現在有効な承認はなく、20 件すべてが取消済みです」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Xarelto (rivaroxaban) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10db92f9-2300-4a80-836b-673e1ae91610) |
+| 2026-12-01 | 「- 日本で販売されており、有効な承認が20件あることの確認」→- 日本での承認状況（件数と状態はクイック概要と日本市販情報の表を参照）の確認 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 
