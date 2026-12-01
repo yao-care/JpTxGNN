@@ -741,3 +741,14 @@ python3 scripts/check_seo_docs.py              # 必須 exit 0
 - 部分收錄頁（證據包只存部分許可證、checker 不檢查的頁）：沒有保留語的全稱或寫死張數的狀態句一律改寫（用戶 2026-12-01 決定），新紀錄 `jp-lic-20261201p-*` 6 筆；「至少 N」這類保留句不動。
 - 驗證：同一支模擬重掃 0 句；checker 全量 0、row-status 0；gate 通過；本機排程 exit 0（另註明者除外）；full_check.sh 通過。
 - 之後新寫或重產的報告若又出現這類句子，重跑模擬即可找出。
+
+## 単剤全稱、過去形與再承認前提的查證（2026-12-01）
+
+用戶 2026-12-01 決定（逐句對證據包查證，不成立才更正）：
+- 單方全稱（「いずれも単一成分／いずれも単剤／単剤のみ」等）：公開頁＋noindex 全量掃 12 句，逐句對證據包 pmda.records 全部品目與医薬品マスター 2026-11-12 全件ファイル（同 YJ 前 7 碼的品目、品名含「配合」或組合せパック）查證。不成立 3 句：
+  pitavastatin（リバゼブ配合錠ＬＤ・ＨＤ＝ピタバスタチン＋エゼチミブ收載，`jp-lic-20261201s-pitavastatin-1` 同 id 重發）、amoxicillin（オーグメンチン配合錠、クラバモックス、ボノサップパック、ボノピオンパック，`jp-lic-20261117-amoxicillin-1` 同 id 重發）、
+  clarithromycin（ボノサップパック，新紀錄 `jp-lic-20261201j-clarithromycin-1`，改成「下表の品目はいずれも単剤」＋組合せ製剤一句）。其餘（allopurinol、alprazolam、anastrozole、flurbiprofen、flutamide、sennosides、sertraline、zaltoprofen、levodopa、lamivudine、cromoglicic_acid、lidocaine）查證成立或只講表上品目，不改。
+- 過去形「承認されていました」：ampicillin、primidone、tofisopam、tofogliflozin 都有現行收載品目，改成現在形（`jp-lic-20261201j-*`）。
+- 以「再承認」為前提的待辦：azosemide、epinastine、tizanidine、spironolactone（新紀錄）、vilanterol（`jp-lic-20261106-vilanterol-1` 同 id 重發）都有現行收載品目，只拿掉「再承認」前提，確認事項保留。
+- 另寫獨立寬掃（単剤／配合字樣＋全稱字樣、承認／販売／収載＋過去形、再＋承認／収載／発売）複查，剩下的都是成立句或只講表上品目、試驗的句子。
+- 沒處理（不在範圍，回報）：tofisopam 的「抗不安薬・催眠鎮静薬として」與 primidone 的「点頭てんかんを適応として」適應症內容沒有逐字對仿單；pergolide「市場から撤退」（美國撤市，日本仍收載）未改。
