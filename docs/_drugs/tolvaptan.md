@@ -5,7 +5,7 @@ parent: モデル予測のみ
 nav_order: 314
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "tolvaptan"
 predicted_indications: ["renal-hepatic-pancreatic dysplasia", "karyomegalic interstitial nephritis", "thoracic malformation", "Joubert syndrome with renal defect", "adult familial nephronophthisis-spastic quadriparesia syndrome", "Ambras type hypertrichosis universalis congenita", "hypertrichosis (disease)", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature"]
 description: "Tolvaptan：予測新適応症はRenal-hepatic-pancreatic dysplasia（エビデンスレベル L5）。薬価基準の品目：22 件以上"
@@ -45,13 +45,19 @@ TxGNN モデルは**多発性嚢胞腎 3 型（多発性嚢胞肝を伴う場合
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | ループ利尿薬等の他の利尿薬で効果不十分な心不全及び肝硬変における体液貯留／抗利尿ホルモン不適合分泌症候群（SIADH）における低ナトリウム血症の改善／常染色体優性多発性のう胞腎の進行抑制（製剤により異なる） |
 | 予測新規適応症 | Renal-hepatic-pancreatic dysplasia |
 | TxGNN 予測スコア | 0.9998 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 22 件以上） |
 | 承認番号数 | 22 件以上 |
 | 推奨決定 | Proceed with Guardrails |
+
+<!-- review:begin jp-lic-20261201n-tolvaptan-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（サムスカOD錠7.5mg）の効能又は効果は「ループ利尿薬等の他の利尿薬で効果不十分な心不全及び肝硬変における体液貯留／抗利尿ホルモン不適合分泌症候群（SIADH）における低ナトリウム血症の改善／常染色体優性多発性のう胞腎の進行抑制（製剤により異なる）」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：サムスカOD錠7.5mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00069388、2025年12月 改訂（再審査結果）（第6版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00069388)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-tolvaptan-1 -->
 
 ## この予測が妥当である理由
 
@@ -146,6 +152,7 @@ ADPKD に対しては大規模な第 3 相 RCT があり、トルバプタンの
 |------|------|------|------|
 | 2026-11-06 | 削除：「なく、日本の有効な承認も現在」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Jynarque (tolvaptan) prescribing information, Otsuka America Pharmaceutical, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3febc0a1-9e5a-4ce0-843d-210f21d862c4) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→ループ利尿薬等の他の利尿薬で効果不十分な心不全及び肝硬変における体液貯留／抗利尿ホルモン不… | 訂正 | [添付文書（効能又は効果）：サムスカOD錠7.5mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00069388、2025年12月 改訂（再審査結果）（第6版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00069388)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

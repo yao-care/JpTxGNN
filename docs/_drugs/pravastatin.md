@@ -5,7 +5,7 @@ parent: 中エビデンスレベル
 nav_order: 252
 evidence_level: L4
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "Pravastatin"
 predicted_indications: ["HIV infectious disease", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "hypoalphalipoproteinemia", "cholesterol-ester transfer protein deficiency"]
 description: "Pravastatin：予測新適応症はHIV感染症 (HIV infectious disease)（エビデンスレベル L4）。薬価基準の品目：20 件以上"
@@ -46,13 +46,19 @@ TxGNN モデルは **HIV感染症 (HIV infectious disease)** に有効である�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 高脂血症／家族性高コレステロール血症 |
 | 予測新規適応症 | HIV感染症 (HIV infectious disease) |
 | TxGNN 予測スコア | 0.9974 |
 | エビデンスレベル | L4 |
 | 日本市販状況 | 販売中（有効な承認 18 件以上） |
 | 承認番号数 | 20 件以上 |
 | 推奨決定 | Proceed with Guardrails |
+
+<!-- review:begin jp-lic-20261201n-pravastatin-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（メバロチン細粒0.5％）の効能又は効果は「高脂血症／家族性高コレステロール血症」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：メバロチン細粒0.5％ 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00047960、2023年7月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00047960)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-pravastatin-1 -->
 
 ## この予測が妥当である理由
 
@@ -149,6 +155,7 @@ TxGNN モデルは **HIV感染症 (HIV infectious disease)** に有効である�
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: pravastatin sodium prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=be592e98-8a17-4c18-99b8-0f3a67000e2d) |
 | 2026-12-01 | 「日本では現在、有効な承認が 20 件あり、市販中です。」→件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→高脂血症／家族性高コレステロール血症… | 訂正 | [添付文書（効能又は効果）：メバロチン細粒0.5％ 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00047960、2023年7月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00047960)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

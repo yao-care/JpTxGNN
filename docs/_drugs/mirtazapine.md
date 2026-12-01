@@ -5,7 +5,7 @@ parent: モデル予測のみ
 nav_order: 212
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "Mirtazapine"
 predicted_indications: ["Ohdo syndrome and variants", "blepharophimosis - intellectual disability syndrome, Ohdo type", "benign paroxysmal torticollis of infancy"]
 description: "Mirtazapine：予測新適応症はOhdo 症候群および関連型 (Ohdo syndrome and variants)（エビデンスレベル L5）。薬価基準の品目：20 件以上"
@@ -47,13 +47,19 @@ TxGNN モデルの予測スコア第 1 位は **Ohdo 症候群および関連型
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | うつ病・うつ状態 |
 | 予測新規適応症 | Ohdo 症候群および関連型 (Ohdo syndrome and variants) |
 | TxGNN 予測スコア | 0.9942 |
 | エビデンスレベル | L5（第 1 位予測）。参考：恐怖症性障害 L2、気分変調性障害・メランコリー L3 |
 | 日本市販状況 | 販売中（有効な承認 20 件以上） |
 | 承認番号数 | 20 件以上 |
 | 推奨決定 | Hold（第 1 位予測について） |
+
+<!-- review:begin jp-lic-20261201n-mirtazapine-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（レメロン錠15mg）の効能又は効果は「うつ病・うつ状態」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：レメロン錠15mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00066190、2021年6月 改訂（第6版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00066190)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-mirtazapine-1 -->
 
 ## この予測が妥当である理由
 
@@ -151,6 +157,7 @@ TxGNN モデルの予測スコア第 1 位は **Ohdo 症候群および関連型
 | 2026-11-06 | 削除：「さらに日本では販売中の承認がありません」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-06 | 削除：「日本での販売承認が整理済みである点を踏まえた、再申請または他国の承認状況の確認」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Remeronsoltab (mirtazapine) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=98ad1917-a094-44f5-a28f-a64a8cfcd887) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→うつ病・うつ状態… | 訂正 | [添付文書（効能又は効果）：レメロン錠15mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00066190、2021年6月 改訂（第6版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00066190)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

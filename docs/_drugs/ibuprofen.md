@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 7
 monitor_inn: "Ibuprofen"
 predicted_indications: ["acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome", "myosclerosis", "brachyolmia", "brachydactyly-syndactyly syndrome", "pseudoachondroplasia", "colobomatous microphthalmia-rhizomelic dysplasia syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Ibuprofen：予測新適応症は先端中間異形成 Hunter-Thompson 型 (acromesomelic dysplasia, Hunter-Thompson type)（エビデンスレベル L5）。薬価基準の品目：20 件（現在収載 18 件）"
 ---
 
@@ -46,13 +46,19 @@ TxGNN モデルは**先端中間異形成 Hunter-Thompson 型 (acromesomelic dys
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 関節リウマチ、関節痛及び関節炎、神経痛及び神経炎、背腰痛、頸腕症候群、子宮付属器炎、月経困難症、紅斑の消炎・鎮痛／手術並びに外傷後の消炎・鎮痛／急性上気道炎の解熱・鎮痛 |
 | 予測新規適応症 | 先端中間異形成 Hunter-Thompson 型 (acromesomelic dysplasia, Hunter-Thompson type) |
 | TxGNN 予測スコア | 0.9974 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 18 件／全 20 件） |
 | 承認番号数 | 20 件（有効 18 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-ibuprofen-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（ブルフェン錠100）の効能又は効果は「関節リウマチ、関節痛及び関節炎、神経痛及び神経炎、背腰痛、頸腕症候群、子宮付属器炎、月経困難症、紅斑の消炎・鎮痛／手術並びに外傷後の消炎・鎮痛／急性上気道炎の解熱・鎮痛」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：ブルフェン錠100 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00054856、2024年10月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054856)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-ibuprofen-1 -->
 
 ## この予測が妥当である理由
 
@@ -135,6 +141,7 @@ TxGNN モデルは**先端中間異形成 Hunter-Thompson 型 (acromesomelic dys
 | 2026-11-17 | 訂正：承認の件数・状態を医薬品マスターの最新収載状況に合わせました | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Caldolor (ibuprofen) prescribing information, Cumberland Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1eaa7790-f1a1-4f51-b10a-cbbaf033f684) |
 | 2026-12-01 | 「※ 上記を含む 20 件のうち、18 件が有効な承認です。」→（削除） | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→関節リウマチ、関節痛及び関節炎、神経痛及び神経炎、背腰痛、頸腕症候群、子宮付属器炎、月経困… | 訂正 | [添付文書（効能又は効果）：ブルフェン錠100 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00054856、2024年10月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054856)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

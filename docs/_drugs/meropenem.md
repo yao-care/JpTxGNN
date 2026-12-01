@@ -7,7 +7,7 @@ evidence_level: L3
 indication_count: 7
 monitor_inn: "Meropenem"
 predicted_indications: ["bacterial arthritis", "epiglottitis", "laryngitis", "paratyphoid fever", "Lyme disease", "gonococcal urethritis", "Ureaplasma urethritis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Meropenem：予測新適応症は細菌性関節炎 (bacterial arthritis)（エビデンスレベル L3）。薬価基準の品目：19 件（現在収載 19 件）"
 ---
 
@@ -46,13 +46,19 @@ TxGNN モデルは**細菌性関節炎 (bacterial arthritis)** に有効であ�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 感性菌による敗血症、皮膚感染症、骨髄炎、関節炎、扁桃炎、肺炎、肺膿瘍、膿胸、慢性呼吸器病変の二次感染、複雑性膀胱炎、腎盂腎炎、腹膜炎、胆嚢炎、胆管炎、肝膿瘍、子宮内感染、化膿性髄膜炎、眼内炎、中耳炎、副鼻腔炎、顎炎など／発熱性好中球減少症 |
 | 予測新規適応症 | 細菌性関節炎 (bacterial arthritis) |
 | TxGNN 予測スコア | 0.9992 |
 | エビデンスレベル | L3 |
 | 日本市販状況 | 販売中（有効な承認 19 件／全 19 件） |
 | 承認番号数 | 19 件（有効 19 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-meropenem-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（メロペン点滴用バイアル0.25g）の効能又は効果は「感性菌による敗血症、皮膚感染症、骨髄炎、関節炎、扁桃炎、肺炎、肺膿瘍、膿胸、慢性呼吸器病変の二次感染、複雑性膀胱炎、腎盂腎炎、腹膜炎、胆嚢炎、胆管炎、肝膿瘍、子宮内感染、化膿性髄膜炎、眼内炎、中耳炎、副鼻腔炎、顎炎など／発熱性好中球減少症」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：メロペン点滴用バイアル0.25g 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00054716、2026年4月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054716)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-meropenem-1 -->
 
 ## この予測が妥当である理由
 
@@ -121,11 +127,12 @@ TxGNN モデルは**細菌性関節炎 (bacterial arthritis)** に有効であ�
 
 ## 確認記録
 
-以下はこのページの確認記録です。作用機序データがないとする記述を、引用した公式の添付文書の抜粋（非公式訳つき）に置き換えました。モデルの予測、エビデンスレベル、結論は書き換えていません。
+以下はこのページの確認記録です。内容は医薬品マスター（薬価基準収載品目）の収載情報と照合しました。訂正は基本的な事実の記載に限り、モデルの予測、エビデンスレベル、結論は書き換えていません。作用機序データがないとする記述は、引用した公式の添付文書の抜粋（非公式訳つき）に置き換えました。
 
 | 確認日 | 項目 | 対応 | 出典 |
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: meropenem prescribing information, Civica, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0075b72-c3cc-f844-e053-2a95a90a417f) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→感性菌による敗血症、皮膚感染症、骨髄炎、関節炎、扁桃炎、肺炎、肺膿瘍、膿胸、慢性呼吸器病変… | 訂正 | [添付文書（効能又は効果）：メロペン点滴用バイアル0.25g 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00054716、2026年4月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054716)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L3
 indication_count: 7
 monitor_inn: "Abatacept"
 predicted_indications: ["ankylosing spondylitis", "hypermobility of coccyx", "inflammatory spondylopathy", "Kummell disease", "vertebral disease", "brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Abatacept：予測新適応症は強直性脊椎炎 (ankylosing spondylitis)（エビデンスレベル L3）。薬価基準の品目：3 件（現在収載 3 件）"
 ---
 
@@ -54,13 +54,19 @@ TxGNN モデルは**強直性脊椎炎 (ankylosing spondylitis)** に有効で�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 既存治療で効果不十分な関節リウマチ（関節の構造的損傷の防止を含む）／多関節に活動性を有する若年性特発性関節炎（点滴静注用） |
 | 予測新規適応症 | 強直性脊椎炎 (ankylosing spondylitis) |
 | TxGNN 予測スコア | 0.9991 |
 | エビデンスレベル | L3 |
 | 日本市販状況 | 販売中（有効な承認 3 件／全 3 件） |
 | 承認番号数 | 3 件（有効 3 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-abatacept-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（オレンシア皮下注125mgシリンジ1mL、オレンシア点滴静注用250mg）の効能又は効果は「既存治療で効果不十分な関節リウマチ（関節の構造的損傷の防止を含む）／多関節に活動性を有する若年性特発性関節炎（点滴静注用）」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：オレンシア皮下注125mgシリンジ1mL 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00066199、2026年5月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00066199)；[添付文書（効能又は効果）：オレンシア点滴静注用250mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00058784、2026年5月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00058784)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-abatacept-1 -->
 
 ---
 
@@ -149,6 +155,7 @@ TxGNN モデルは**強直性脊椎炎 (ankylosing spondylitis)** に有効で�
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Orencia (abatacept) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0836c6ac-ee37-5640-2fed-a3185a0b16eb) |
 | 2026-12-01 | 「製剤で、日本では3件の承認が有効です。」→製剤です（日本での件数と状態はクイック概要と日本市販情報の表にあります）。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→既存治療で効果不十分な関節リウマチ（関節の構造的損傷の防止を含む）／多関節に活動性を有する… | 訂正 | [添付文書（効能又は効果）：オレンシア皮下注125mgシリンジ1mL 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00066199、2026年5月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00066199)；[添付文書（効能又は効果）：オレンシア点滴静注用250mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00058784、2026年5月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00058784)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L3
 indication_count: 3
 monitor_inn: "Clonazepam"
 predicted_indications: ["restless legs syndrome", "insomnia (disease)", "trigeminal nerve neoplasm"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Clonazepam：予測新適応症はむずむず脚症候群 (restless legs syndrome)（エビデンスレベル L3）。薬価基準の品目：10 件（現在収載 10 件）"
 ---
 
@@ -46,13 +46,19 @@ TxGNN モデルは **むずむず脚症候群 (restless legs syndrome)** に有�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 小型（運動）発作［ミオクロニー発作、失立（無動）発作、点頭てんかん（幼児けい縮発作、BNSけいれん等）］／精神運動発作／自律神経発作 |
 | 予測新規適応症 | むずむず脚症候群 (restless legs syndrome) |
 | TxGNN 予測スコア | 0.9965 |
 | エビデンスレベル | L3 |
 | 日本市販状況 | 販売中（有効な承認 10 件／全 10 件） |
 | 承認番号数 | 10 件（有効 10 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-clonazepam-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（リボトリール錠0.5mg）の効能又は効果は「小型（運動）発作［ミオクロニー発作、失立（無動）発作、点頭てんかん（幼児けい縮発作、BNSけいれん等）］／精神運動発作／自律神経発作」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：リボトリール錠0.5mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051573、2023年3月 改訂（第1版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051573)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-clonazepam-1 -->
 
 ## この予測が妥当である理由
 
@@ -124,11 +130,12 @@ TxGNN モデルは **むずむず脚症候群 (restless legs syndrome)** に有�
 
 ## 確認記録
 
-以下はこのページの確認記録です。作用機序データがないとする記述を、引用した公式の添付文書の抜粋（非公式訳つき）に置き換えました。モデルの予測、エビデンスレベル、結論は書き換えていません。
+以下はこのページの確認記録です。内容は医薬品マスター（薬価基準収載品目）の収載情報と照合しました。訂正は基本的な事実の記載に限り、モデルの予測、エビデンスレベル、結論は書き換えていません。作用機序データがないとする記述は、引用した公式の添付文書の抜粋（非公式訳つき）に置き換えました。
 
 | 確認日 | 項目 | 対応 | 出典 |
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Klonopin (clonazepam) prescribing information, H2-Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cfa0d79a-843c-4b88-95a1-e9511d649ca1) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→小型（運動）発作［ミオクロニー発作、失立（無動）発作、点頭てんかん（幼児けい縮発作、BNS… | 訂正 | [添付文書（効能又は効果）：リボトリール錠0.5mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051573、2023年3月 改訂（第1版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051573)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

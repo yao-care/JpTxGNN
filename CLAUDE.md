@@ -779,3 +779,10 @@ python3 scripts/check_seo_docs.py              # 必須 exit 0
 - troxipide：トロキシピド錠100mg「オーハラ」（2025-11 第2版）・アプレース錠100mg（2024-05 第2版）の効能又は効果「胃潰瘍／下記疾患の胃粘膜病変（びらん、出血、発赤、浮腫）の改善：急性胃炎、慢性胃炎の急性増悪期」で、クイック概要と description を `jp-lic-20261201o-troxipide-1`、`-2` で訂正（唯一の品目は 2026-03-31 薬価削除、承認取消しではない旨を付記）。待査清單の項目を resolved。
 - indomethacin：インドメタシンカプセル25mg（統一名収載品、YJ 1145001M1013、2026-04-01 収載）の添付文書は PMDA にも無い（「インドメタシン」17 件は坐剤・外用剤・パップ剤・静注用・ファルネシルのみ）。`jp-lic-20261201o-indomethacin-1`、`-2` の説明に PMDA の確認結果を明記して同 id 重発（前版は history）。
 - 搜尋索引 docs/data/search-index.json の drugs[].original が 305 個、証拠パックの KEGG 原文（「消化性潰瘍薬\n疾患 胃潰瘍 [DS:…]」等）のままで頁面と食い違っていた。`scripts/sync_search_index_originals.py`（TwTxGNN 第七輪と同じ規則：クイック概要「既存適応症」格→無ければ description の「既存適応症：」→無ければ空、50 字）で同期。apply_drug_reviews.py（非 --check）の結尾で毎回走り、check_seo_docs.py 第 24 項が不一致を止める。
+
+## 既存適応症「承認情報に記載なし」の頁に添付文書の効能・効果を補記（2026-12-01）
+
+用戶 2026-12-01 決定（「逐頁查仿單補上原文（建議）」）：クイック概要「既存適応症」が「日本の承認情報に適応症の記載なし」（同義の「記載がなく、確認できません」「承認書のデータに記載なし」「承認文書の適応症テキストは今回のデータにありません」等を含む）の 166 頁を全量走査。この記載は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、日本で承認された効能・効果がないという意味ではない。
+- 做法：快照の現行収載品目（有効）を医薬品マスター全件ファイル 2026-11-12 で YJ コードに引き当て（1,285 個）、KEGG MEDICUS を YJ コードで検索して JAPIC 添付文書 724 件を取得、「効能又は効果」を抽出。本薬単剤の品目の添付文書だけを使い（配合剤しかない tegafur・vilanterol は「単剤の収載品目はなく、配合剤のみ」と明記して配合剤の効能を記載）、劑型別の差（内服／注射／外用／点眼／坐剤等）と製剤ごとの差（例 tadalafil の肺動脈性肺高血圧症と前立腺肥大症、sulfasalazine の関節リウマチと潰瘍性大腸炎、paroxetine 後発品のパニック障害等）を全添付文書の効能語と突き合わせて反映。長いもの（副腎皮質ホルモン、抗菌薬、抗 PD-1 抗体等）は忠実に要約。lamivudine・levodopa は収載単剤（エピビル、ゼフィックス、ドパストン）の添付文書を YJ コードで追加取得。
+- 記録：`jp-lic-20261201n-<藥>-1`（格）155 筆、description に「既存適応症：」がある 7 頁は `-2`（field: description；他の頁は description が許可證件数の在地化句尾なので変更なし）、正文で「承認適応症の記載がない」ことを前提にした 7 句は `-3`（atezolizumab、disopyramide、etanercept、granisetron（見出し）、tegafur、sulfasalazine、vincristine）。合計 169 筆。モデル予測・証拠等級・決定は変更なし。155 頁の last_modified_at を 2026-12-01 に。搜尋索引の原適応症は apply 結尾の sync_search_index_originals.py で頁面に同期。
+- 添付文書が見つからない 11 頁（本データの許可證 0 件、KEGG・PMDA とも本薬単剤の添付文書なし）は頁面を変えず、待査清單に unresolvable で登録：benazepril、carbenoxolone、carisoprodol、homatropine_methylbromide、levamisole、methionine、nitrofurantoin、scopolamine、tazarotene、threonine、tiaprofenic_acid。

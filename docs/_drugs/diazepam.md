@@ -7,7 +7,7 @@ evidence_level: L2
 indication_count: 10
 monitor_inn: "Diazepam"
 predicted_indications: ["insomnia (disease)", "cauda equina syndrome", "sleep disorder, initiating and maintaining sleep", "attention deficit hyperactivity disorder, inattentive type", "barbiturate abuse", "hallucinogen abuse", "antidepressant type abuse", "specific developmental disorder", "attention deficit-hyperactivity disorder", "obsolete neurogenic bladder (disease)"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Diazepam：予測新適応症は不眠症 (insomnia (disease))（エビデンスレベル L2）。薬価基準の品目：28 件以上"
 ---
 
@@ -46,13 +46,19 @@ TxGNN モデルは**不眠症 (insomnia (disease))** に有効である可能性
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 内服：神経症・うつ病における不安・緊張・抑うつ、心身症における身体症候並びに不安・緊張・抑うつ、脳脊髄疾患に伴う筋痙攣・疼痛、麻酔前投薬／注射：神経症における不安・緊張・抑うつ、麻酔前後やアルコール依存症の禁断症状等における不安・興奮・抑うつの軽減、てんかん様重積状態等における痙攣の抑制／点鼻：てんかん重積状態／坐剤：小児の熱性けいれん及びてんかんのけいれん発作の改善 |
 | 予測新規適応症 | 不眠症 (insomnia (disease)) |
 | TxGNN 予測スコア | 1.0000 |
 | エビデンスレベル | L2 |
 | 日本市販状況 | 販売中（有効な承認 27 件以上） |
 | 承認番号数 | 28 件以上 |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-diazepam-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（セルシン散1％、ホリゾン注射液10mg、スピジア点鼻液5mg 等）の効能又は効果は「内服：神経症・うつ病における不安・緊張・抑うつ、心身症における身体症候並びに不安・緊張・抑うつ、脳脊髄疾患に伴う筋痙攣・疼痛、麻酔前投薬／注射：神経症における不安・緊張・抑うつ、麻酔前後やアルコール依存症の禁断症状等における不安・興奮・抑うつの軽減、てんかん様重積状態等における痙攣の抑制／点鼻：てんかん重積状態／坐剤：小児の熱性けいれん及びてんかんのけいれん発作の改善」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：セルシン散1％ 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00048090、2025年11月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00048090)；[添付文書（効能又は効果）：ホリゾン注射液10mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00001943、2023年8月 改訂（第1版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00001943)；[添付文書（効能又は効果）：スピジア点鼻液5mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00071731、2026年6月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00071731)；[添付文書（効能又は効果）：ダイアップ坐剤4 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00005151、2023年2月 改訂（第1版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00005151)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-diazepam-1 -->
 
 ## この予測が妥当である理由
 
@@ -137,6 +143,7 @@ TxGNN モデルは**不眠症 (insomnia (disease))** に有効である可能性
 | 確認日 | 項目 | 対応 | 出典 |
 |------|------|------|------|
 | 2026-12-01 | 「日本では有効な承認が 20 件(単剤)あり、市販中です。」→件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→内服：神経症・うつ病における不安・緊張・抑うつ、心身症における身体症候並びに不安・緊張・抑… | 訂正 | [添付文書（効能又は効果）：セルシン散1％ 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00048090、2025年11月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00048090)；[添付文書（効能又は効果）：ホリゾン注射液10mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00001943、2023年8月 改訂（第1版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00001943)；[添付文書（効能又は効果）：スピジア点鼻液5mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00071731、2026年6月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00071731)；[添付文書（効能又は効果）：ダイアップ坐剤4 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00005151、2023年2月 改訂（第1版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00005151)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

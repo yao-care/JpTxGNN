@@ -7,7 +7,7 @@ evidence_level: L3
 indication_count: 9
 monitor_inn: "Hydrocortisone"
 predicted_indications: ["alopecia areata", "alopecia mucinosa", "telogen effluvium", "Quinquaud's folliculitis decalvans", "alopecia antibody deficiency", "hereditary hypotrichosis with recurrent skin vesicles", "alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome", "atrichia with papular lesions", "alopecia universalis onychodystrophy vitiligo"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Hydrocortisone：予測新適応症は円形脱毛症 (alopecia areata)（エビデンスレベル L3）。薬価基準の品目：19 件（現在収載 19 件）"
 ---
 
@@ -45,13 +45,19 @@ TxGNN モデルは**円形脱毛症 (alopecia areata)** に有効である可能
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 内服：慢性・急性副腎皮質機能不全などの内分泌疾患、関節リウマチなどのリウマチ疾患、膠原病、ネフローゼ症候群、気管支喘息などのアレルギー性疾患、重症感染症、血液疾患などの副腎皮質ホルモン適応疾患／注射：外科的ショックおよびショック様状態における救急、術中・術後のショック |
 | 予測新規適応症 | 円形脱毛症 (alopecia areata) |
 | TxGNN 予測スコア | 0.9997 |
 | エビデンスレベル | L3 |
 | 日本市販状況 | 販売中（有効な承認 19 件／全 19 件） |
 | 承認番号数 | 19 件（有効 19 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-hydrocortisone-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（コートリル錠10mg、水溶性ハイドロコートン注射液100mg）の効能又は効果は「内服：慢性・急性副腎皮質機能不全などの内分泌疾患、関節リウマチなどのリウマチ疾患、膠原病、ネフローゼ症候群、気管支喘息などのアレルギー性疾患、重症感染症、血液疾患などの副腎皮質ホルモン適応疾患／注射：外科的ショックおよびショック様状態における救急、術中・術後のショック」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：コートリル錠10mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055601、2026年3月 改訂（第5版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055601)；[添付文書（効能又は効果）：水溶性ハイドロコートン注射液100mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00050089、2026年4月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050089)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-hydrocortisone-1 -->
 
 ## この予測が妥当である理由
 
@@ -118,11 +124,12 @@ TxGNN モデルは**円形脱毛症 (alopecia areata)** に有効である可能
 
 ## 確認記録
 
-以下はこのページの確認記録です。作用機序データがないとする記述を、引用した公式の添付文書の抜粋（非公式訳つき）に置き換えました。モデルの予測、エビデンスレベル、結論は書き換えていません。
+以下はこのページの確認記録です。内容は医薬品マスター（薬価基準収載品目）の収載情報と照合しました。訂正は基本的な事実の記載に限り、モデルの予測、エビデンスレベル、結論は書き換えていません。作用機序データがないとする記述は、引用した公式の添付文書の抜粋（非公式訳つき）に置き換えました。
 
 | 確認日 | 項目 | 対応 | 出典 |
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Alkindi Sprinkle (hydrocortisone) prescribing information, Eton Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=26c13a5f-7119-4c6a-bf10-fda4e07d7682) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→内服：慢性・急性副腎皮質機能不全などの内分泌疾患、関節リウマチなどのリウマチ疾患、膠原病、… | 訂正 | [添付文書（効能又は効果）：コートリル錠10mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055601、2026年3月 改訂（第5版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055601)；[添付文書（効能又は効果）：水溶性ハイドロコートン注射液100mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00050089、2026年4月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050089)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

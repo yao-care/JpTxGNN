@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Granisetron"
 predicted_indications: ["manic bipolar affective disorder", "Tourette syndrome", "acute contagious conjunctivitis", "angioedema", "allergic urticaria", "nephrogenic syndrome of inappropriate antidiuresis", "trichotillomania", "bronchitis", "cold urticaria", "conjunctivitis"]
-last_modified_at: 2026-11-24
-description: "Granisetron：予測新適応症は躁病性双極性感情障害 (manic bipolar affective disorder)（エビデンスレベル L5）。既存適応症：承認書のデータに記載なし"
+last_modified_at: 2026-12-01
+description: "Granisetron：予測新適応症は躁病性双極性感情障害 (manic bipolar affective disorder)（エビデンスレベル L5）。既存適応症：抗悪性腫瘍剤投与、放射線照射及び術後に伴う悪心・嘔吐"
 ---
 
 # Granisetron
@@ -33,8 +33,14 @@ description: "Granisetron：予測新適応症は躁病性双極性感情障害 
 
 </div>
 
-## グラニセトロン：既存適応症（記載なし）から躁病性双極性感情障害へ
+## グラニセトロン：制吐（悪心・嘔吐）から躁病性双極性感情障害へ
 {: .text-alpha }
+
+<!-- review:begin jp-lic-20261201n-granisetron-3 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症（記載なし）から躁病性双極性感情障害へ」でした。訂正：本薬の添付文書には効能又は効果があり、クイック概要の既存適応症に記載しました（jp-lic-20261201n-granisetron-1）。見出しの「既存適応症（記載なし）」は本サイトのデータに適応症の欄がないことを前提にした記述でした（2026-12-01 確認）。出典：[添付文書（効能又は効果）：カイトリル錠1mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051575、2023年4月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051575)；[添付文書（効能又は効果）：カイトリル注1mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00071687、2025年4月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00071687)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-granisetron-3 -->
 
 ## 一言要約
 
@@ -50,13 +56,19 @@ TxGNN モデルは**躁病性双極性感情障害 (manic bipolar affective diso
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 承認書のデータに記載なし |
+| 既存適応症 | 抗悪性腫瘍剤（シスプラチン等）投与及び放射線照射に伴う消化器症状（悪心、嘔吐）／術後の消化器症状（悪心、嘔吐）（注射） |
 | 予測新規適応症 | 躁病性双極性感情障害 (manic bipolar affective disorder) |
 | TxGNN 予測スコア | 0.9962 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 21 件以上） |
 | 承認番号数 | 24 件以上 |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-granisetron-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／承認書のデータに記載なし」でした。訂正：添付文書（カイトリル錠1mg、カイトリル注1mg）の効能又は効果は「抗悪性腫瘍剤（シスプラチン等）投与及び放射線照射に伴う消化器症状（悪心、嘔吐）／術後の消化器症状（悪心、嘔吐）（注射）」です。元の記載「承認書のデータに記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：カイトリル錠1mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051575、2023年4月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051575)；[添付文書（効能又は効果）：カイトリル注1mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00071687、2025年4月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00071687)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-granisetron-1 -->
 
 ## この予測が妥当である理由
 
@@ -136,6 +148,9 @@ QT 延長リスクに関わる薬剤（アミオダロン、アミスルプリ�
 | 2026-11-06 | 削除：「グラニセトロンは選択的 5-HT3 受容体拮抗薬で、日本では注射剤・錠剤・内服ゼリーとして承認されていましたが、現在は 20 件すべての承認が整理（取消）済みです」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-06 | 削除：「また、日本の承認は全件が取消済みで、添付文書の警告・禁忌も確認できていません」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Sustol (granisetron) prescribing information, Heron Therapeutics, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f7c7ffdd-8270-4030-bc1e-a1cb28a6de56) |
+| 2026-12-01 | クイック概要「既存適応症」：承認書のデータに記載なし→抗悪性腫瘍剤（シスプラチン等）投与及び放射線照射に伴う消化器症状（悪心、嘔吐）／術後の消化… | 訂正 | [添付文書（効能又は効果）：カイトリル錠1mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051575、2023年4月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051575)；[添付文書（効能又は効果）：カイトリル注1mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00071687、2025年4月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00071687)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：承認書のデータに記載なし→抗悪性腫瘍剤投与、放射線照射及び術後に伴う悪心・嘔吐 | 訂正 | [添付文書（効能又は効果）：カイトリル錠1mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051575、2023年4月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051575)；[添付文書（効能又は効果）：カイトリル注1mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00071687、2025年4月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00071687)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | 見出し：「既存適応症（記載なし）から」→「制吐（悪心・嘔吐）から」 | 訂正 | [添付文書（効能又は効果）：カイトリル錠1mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051575、2023年4月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051575)；[添付文書（効能又は効果）：カイトリル注1mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00071687、2025年4月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00071687)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

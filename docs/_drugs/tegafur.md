@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "Tegafur"
 predicted_indications: ["cecum villous adenoma", "cecum neuroendocrine tumor G1", "lipoma of colon", "cecal disease", "colon leiomyoma", "benign neoplasm of cecum", "colonic lymphangioma", "cavernous hemangioma of colon"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Tegafur：予測新適応症はCecum villous adenoma（エビデンスレベル L5）。薬価基準の品目：6 件（現在収載 6 件）"
 ---
 
@@ -44,13 +44,19 @@ description: "Tegafur：予測新適応症はCecum villous adenoma（エビデ�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | テガフール単剤の収載品目はなく、配合剤のみ。テガフール・ギメラシル・オテラシルカリウム配合剤：胃癌、結腸・直腸癌、頭頸部癌、非小細胞肺癌、手術不能又は再発乳癌、膵癌、胆道癌など／テガフール・ウラシル配合剤：頭頸部癌、胃癌、結腸・直腸癌、肝臓癌、胆のう・胆管癌、膵臓癌、肺癌、乳癌、膀胱癌、前立腺癌、子宮頸癌 |
 | 予測新規適応症 | Cecum villous adenoma |
 | TxGNN 予測スコア | 0.9986 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 6 件／全 6 件） |
 | 承認番号数 | 6 件（有効 6 件） |
 | 推奨決定 | Proceed with Guardrails |
+
+<!-- review:begin jp-lic-20261201n-tegafur-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（ティーエスワン配合カプセルT20、ユーエフティ配合カプセルT100）の効能又は効果は「テガフール単剤の収載品目はなく、配合剤のみ。テガフール・ギメラシル・オテラシルカリウム配合剤：胃癌、結腸・直腸癌、頭頸部癌、非小細胞肺癌、手術不能又は再発乳癌、膵癌、胆道癌など／テガフール・ウラシル配合剤：頭頸部癌、胃癌、結腸・直腸癌、肝臓癌、胆のう・胆管癌、膵臓癌、肺癌、乳癌、膀胱癌、前立腺癌、子宮頸癌」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：ティーエスワン配合カプセルT20 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057369、2025年1月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057369)；[添付文書（効能又は効果）：ユーエフティ配合カプセルT100 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057368、2025年1月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057368)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-tegafur-1 -->
 
 ## この予測が妥当である理由
 
@@ -92,13 +98,19 @@ ChEMBL（EMBL-EBI）に登録されている Tegafur の作用機序（非公式
 
 ## 日本市販情報
 
-件数と状態はクイック概要と下表のとおりです。承認適応症のテキストデータもありません。
+件数と状態はクイック概要と下表のとおりです。承認適応症（配合剤の添付文書の効能又は効果）はクイック概要に記載しています。
 
 <!-- review:begin jp-lic-20261201s-tegafur-1 -->
 
 > **確認による訂正（2026-12-01）**：元の記載は「日本国内で販売されており、6件の承認すべてが有効です。」でした。訂正：承認の件数や状態を書き込んだ記載は、医薬品マスター（薬価基準収載品目）の毎週の更新で変わるため、件数・状態を書かない形に改めました（2026-12-01 確認）。最新の件数と状態はクイック概要と日本市販情報の表にあります。出典：[医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
 
 <!-- review:end jp-lic-20261201s-tegafur-1 -->
+
+<!-- review:begin jp-lic-20261201n-tegafur-3 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「承認適応症のテキストデータもありません。」でした。訂正：本薬の添付文書には効能又は効果があり、クイック概要の既存適応症に記載しました（jp-lic-20261201n-tegafur-1）。「承認適応症のテキストデータもありません。」は本サイトのデータに適応症の欄がないことを前提にした記述でした（2026-12-01 確認）。出典：[添付文書（効能又は効果）：ティーエスワン配合カプセルT20 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057369、2025年1月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057369)；[添付文書（効能又は効果）：ユーエフティ配合カプセルT100 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057368、2025年1月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057368)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-tegafur-3 -->
 
 <!-- licenses:begin -->
 
@@ -168,6 +180,8 @@ ChEMBL（EMBL-EBI）に登録されている Tegafur の作用機序（非公式
 | 2026-11-06 | 削除：「単剤か配合剤か、既存の承認状況（取消済み）を踏まえた開発形態の整理」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え（2026-11-20 改訂、旧版は記録に保存） | [ChEMBL CHEMBL20883 (tegafur): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL20883) |
 | 2026-12-01 | 「日本国内で販売されており、6件の承認すべてが有効です。」→件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→テガフール単剤の収載品目はなく、配合剤のみ。テガフール・ギメラシル・オテラシルカリウム配合… | 訂正 | [添付文書（効能又は効果）：ティーエスワン配合カプセルT20 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057369、2025年1月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057369)；[添付文書（効能又は効果）：ユーエフティ配合カプセルT100 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057368、2025年1月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057368)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | 正文：「承認適応症のテキストデータもありません。」→「承認適応症（配合剤の添付文書の効能又は効果）はクイック概要に」 | 訂正 | [添付文書（効能又は効果）：ティーエスワン配合カプセルT20 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057369、2025年1月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057369)；[添付文書（効能又は効果）：ユーエフティ配合カプセルT100 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057368、2025年1月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057368)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

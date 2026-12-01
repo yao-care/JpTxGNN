@@ -5,7 +5,7 @@ parent: モデル予測のみ
 nav_order: 276
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "Salmeterol"
 predicted_indications: ["respiratory malformation", "Rienhoff syndrome", "atopic eczema"]
 description: "Salmeterol：予測新適応症は呼吸器奇形 (respiratory malformation)（エビデンスレベル L5）。薬価基準の品目：1 件（現在収載 1 件）"
@@ -51,13 +51,19 @@ TxGNN モデルは**呼吸器奇形 (respiratory malformation)** に有効であ
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 気管支喘息、慢性閉塞性肺疾患（慢性気管支炎、肺気腫）の気道閉塞性障害に基づく諸症状の緩解 |
 | 予測新規適応症 | 呼吸器奇形 (respiratory malformation) |
 | TxGNN 予測スコア | 0.9991 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 1 件／全 1 件） |
 | 承認番号数 | 1 件（有効 1 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-salmeterol-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（セレベント50ディスカス）の効能又は効果は「気管支喘息、慢性閉塞性肺疾患（慢性気管支炎、肺気腫）の気道閉塞性障害に基づく諸症状の緩解」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：セレベント50ディスカス（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00070811、2025年12月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00070811)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-salmeterol-1 -->
 
 ## この予測が妥当である理由
 
@@ -126,6 +132,7 @@ TxGNN モデルは**呼吸器奇形 (respiratory malformation)** に有効であ
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Serevent Diskus (salmeterol xinafoate) prescribing information, GlaxoSmithKline LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=12d9728e-6b5c-4aee-bfb0-745e542ed2e4) |
 | 2026-12-01 | 「サルメテロールは長時間作用型β2刺激薬 (LABA) で、日本で市販されてい…」→サルメテロールは長時間作用型β2刺激薬 (LABA) です（日本での件数と状態はクイック概要と日… | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→気管支喘息、慢性閉塞性肺疾患（慢性気管支炎、肺気腫）の気道閉塞性障害に基づく諸症状の緩解… | 訂正 | [添付文書（効能又は効果）：セレベント50ディスカス（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00070811、2025年12月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00070811)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

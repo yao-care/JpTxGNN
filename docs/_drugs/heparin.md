@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "Heparin"
 predicted_indications: ["thrombophilia due to protein C deficiency, autosomal recessive", "primary release disorder of platelets"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Heparin：予測新適応症は常染色体劣性プロテインC欠損による血栓性素因 (thrombophilia due to protein C deficiency, autosomal recessive)（エビデンスレベル L5）。薬価基準の品目：18 件以上"
 ---
 
@@ -46,13 +46,19 @@ TxGNN モデルは**常染色体劣性プロテインC欠損による血栓性�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 血液体外循環時における灌流血液の凝固防止、汎発性血管内血液凝固症候群の治療、血管カテーテル挿入時・輸血及び血液検査の際の血液凝固の防止、血栓塞栓症の治療及び予防／血液透析の体外循環装置使用時の血液凝固の防止（透析用製剤）／静脈内留置ルート内の血液凝固の防止（ロック用製剤） |
 | 予測新規適応症 | 常染色体劣性プロテインC欠損による血栓性素因 (thrombophilia due to protein C deficiency, autosomal recessive) |
 | TxGNN 予測スコア | 0.9929 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 18 件以上） |
 | 承認番号数 | 18 件以上 |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-heparin-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（ヘパリンCa注射液2万単位／20mL「サワイ」、ヘパフィルド透析用150単位／mLシリンジ20mL、ヘパフラッシュ10単位／mLシリンジ5mL）の効能又は効果は「血液体外循環時における灌流血液の凝固防止、汎発性血管内血液凝固症候群の治療、血管カテーテル挿入時・輸血及び血液検査の際の血液凝固の防止、血栓塞栓症の治療及び予防／血液透析の体外循環装置使用時の血液凝固の防止（透析用製剤）／静脈内留置ルート内の血液凝固の防止（ロック用製剤）」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：ヘパリンCa注射液2万単位／20mL「サワイ」 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00062392、2024年7月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00062392)；[添付文書（効能又は効果）：ヘパフィルド透析用150単位／mLシリンジ20mL 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00060135、2024年7月 改訂（第5版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00060135)；[添付文書（効能又は効果）：ヘパフラッシュ10単位／mLシリンジ5mL 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00050298、2024年7月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050298)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-heparin-1 -->
 
 ## この予測が妥当である理由
 
@@ -112,11 +118,12 @@ TxGNN モデルは**常染色体劣性プロテインC欠損による血栓性�
 
 ## 確認記録
 
-以下はこのページの確認記録です。作用機序データがないとする記述を、引用した公式の添付文書の抜粋（非公式訳つき）に置き換えました。モデルの予測、エビデンスレベル、結論は書き換えていません。
+以下はこのページの確認記録です。内容は医薬品マスター（薬価基準収載品目）の収載情報と照合しました。訂正は基本的な事実の記載に限り、モデルの予測、エビデンスレベル、結論は書き換えていません。作用機序データがないとする記述は、引用した公式の添付文書の抜粋（非公式訳つき）に置き換えました。
 
 | 確認日 | 項目 | 対応 | 出典 |
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Heparin Sodium And Dextrose (heparin sodium) prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eede8a0c-5ae6-4166-84b3-12081405f08e) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→血液体外循環時における灌流血液の凝固防止、汎発性血管内血液凝固症候群の治療、血管カテーテル… | 訂正 | [添付文書（効能又は効果）：ヘパリンCa注射液2万単位／20mL「サワイ」 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00062392、2024年7月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00062392)；[添付文書（効能又は効果）：ヘパフィルド透析用150単位／mLシリンジ20mL 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00060135、2024年7月 改訂（第5版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00060135)；[添付文書（効能又は効果）：ヘパフラッシュ10単位／mLシリンジ5mL 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00050298、2024年7月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050298)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

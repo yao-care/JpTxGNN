@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "Etanercept"
 predicted_indications: ["hypermobility of coccyx", "Kummell disease", "vertebral disease"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Etanercept：予測新適応症は尾骨過可動性 (hypermobility of coccyx)（エビデンスレベル L5）。薬価基準の品目：20 件以上"
 ---
 
@@ -46,13 +46,19 @@ TxGNN モデルは**尾骨過可動性 (hypermobility of coccyx)** に有効で�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 既存治療で効果不十分な関節リウマチ（関節の構造的損傷の防止を含む）／多関節に活動性を有する若年性特発性関節炎 |
 | 予測新規適応症 | 尾骨過可動性 (hypermobility of coccyx) |
 | TxGNN 予測スコア | 0.9963 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 20 件以上） |
 | 承認番号数 | 20 件以上 |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-etanercept-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（エンブレル皮下注用10mg）の効能又は効果は「既存治療で効果不十分な関節リウマチ（関節の構造的損傷の防止を含む）／多関節に活動性を有する若年性特発性関節炎」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：エンブレル皮下注用10mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00056972、2026年4月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00056972)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-etanercept-1 -->
 
 ## この予測が妥当である理由
 
@@ -84,13 +90,19 @@ TxGNN モデルは**尾骨過可動性 (hypermobility of coccyx)** に有効で�
 
 <!-- licenses:end -->
 
-日本では市販中です。このレポートの元データには、各製品の承認適応症の記載がありません。製品ごとの品目は上表のとおりです。
+日本では市販中です。各製品の承認適応症（添付文書の効能又は効果）はクイック概要に記載しています。製品ごとの品目は上表のとおりです。
 
 <!-- review:begin jp-lic-20261124b-etanercept-1 -->
 
 > **確認による訂正（2026-11-24）**：元の記載は「製品ごとの承認情報は、別途プログラムが提示する承認一覧を参照してください。」でした。訂正：製品ごとの品目は本ページの表（医薬品マスターのデータからプログラムで作成）に掲載しています。出典：[医薬品マスター（全件ファイル y_ALL20261112.zip）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
 
 <!-- review:end jp-lic-20261124b-etanercept-1 -->
+
+<!-- review:begin jp-lic-20261201n-etanercept-3 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「このレポートの元データには、各製品の承認適応症の記載がありません。」でした。訂正：本薬の添付文書には効能又は効果があり、クイック概要の既存適応症に記載しました（jp-lic-20261201n-etanercept-1）。「このレポートの元データには、各製品の承認適応症の記載がありません。」は本サイトのデータに適応症の欄がないことを前提にした記述でした（2026-12-01 確認）。出典：[添付文書（効能又は効果）：エンブレル皮下注用10mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00056972、2026年4月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00056972)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-etanercept-3 -->
 
 ## 安全性に関する考慮事項
 
@@ -124,6 +136,8 @@ TxGNN モデルは**尾骨過可動性 (hypermobility of coccyx)** に有効で�
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Enbrel (etanercept) prescribing information, Immunex Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a002b40c-097d-47a5-957f-7a7b1807af7f) |
 | 2026-11-24 | 訂正：品目一覧は「別途提示」ではなく本ページの表に掲載 | 訂正 | [医薬品マスター（全件ファイル y_ALL20261112.zip）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→既存治療で効果不十分な関節リウマチ（関節の構造的損傷の防止を含む）／多関節に活動性を有する… | 訂正 | [添付文書（効能又は効果）：エンブレル皮下注用10mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00056972、2026年4月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00056972)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | 正文：「このレポートの元データには、各製品の承認適応症の記載がありま」→「各製品の承認適応症（添付文書の効能又は効果）はクイック概要に」 | 訂正 | [添付文書（効能又は効果）：エンブレル皮下注用10mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00056972、2026年4月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00056972)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

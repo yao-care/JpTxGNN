@@ -5,7 +5,7 @@ parent: モデル予測のみ
 nav_order: 185
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "Levofloxacin"
 predicted_indications: ["punctate epithelial keratoconjunctivitis", "hyperamylasemia", "polyclonal hyperviscosity syndrome", "congenital analbuminemia", "blood group incompatibility", "premalignant hematological system disease", "monoclonal gammopathy", "hematological disease associated with an acquired peripheral neuropathy", "congenital hematological disorder"]
 description: "Levofloxacin：予測新適応症は点状表層角結膜炎 (punctate epithelial keratoconjunctivitis)（エビデンスレベル L5）。薬価基準の品目：21 件以上"
@@ -46,13 +46,19 @@ TxGNN モデルは**点状表層角結膜炎 (punctate epithelial keratoconjunct
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 内服・注射：感性菌による皮膚感染症、呼吸器感染症（肺炎、急性気管支炎等）、尿路感染症、前立腺炎、胆嚢炎・胆管炎、感染性腸炎、腸チフス、婦人科・耳鼻科・歯科領域の感染症、炭疽、ペスト、肺結核等の各種感染症／点眼：眼瞼炎、涙嚢炎、麦粒腫、結膜炎、瞼板腺炎、角膜炎、眼科周術期の無菌化療法／耳科用：外耳炎、中耳炎 |
 | 予測新規適応症 | 点状表層角結膜炎 (punctate epithelial keratoconjunctivitis) |
 | TxGNN 予測スコア | 0.9992 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 19 件以上） |
 | 承認番号数 | 21 件以上 |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-levofloxacin-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（クラビット錠250mg、クラビット点滴静注バッグ500mg／100mL、クラビット点眼液1.5％ 等）の効能又は効果は「内服・注射：感性菌による皮膚感染症、呼吸器感染症（肺炎、急性気管支炎等）、尿路感染症、前立腺炎、胆嚢炎・胆管炎、感染性腸炎、腸チフス、婦人科・耳鼻科・歯科領域の感染症、炭疽、ペスト、肺結核等の各種感染症／点眼：眼瞼炎、涙嚢炎、麦粒腫、結膜炎、瞼板腺炎、角膜炎、眼科周術期の無菌化療法／耳科用：外耳炎、中耳炎」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：クラビット錠250mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00056893、2023年3月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00056893)；[添付文書（効能又は効果）：クラビット点滴静注バッグ500mg／100mL 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00059158、2020年8月 改訂（第1版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059158)；[添付文書（効能又は効果）：クラビット点眼液1.5％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00059439、2020年12月 改訂（第1版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059439)；[添付文書（効能又は効果）：コムレクス耳科用液1.5％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00070814、2025年2月 改訂（第6版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00070814)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-levofloxacin-1 -->
 
 ## この予測が妥当である理由
 
@@ -113,11 +119,12 @@ TxGNN モデルは**点状表層角結膜炎 (punctate epithelial keratoconjunct
 
 ## 確認記録
 
-以下はこのページの確認記録です。作用機序データがないとする記述を、引用した公式の添付文書の抜粋（非公式訳つき）に置き換えました。モデルの予測、エビデンスレベル、結論は書き換えていません。
+以下はこのページの確認記録です。内容は医薬品マスター（薬価基準収載品目）の収載情報と照合しました。訂正は基本的な事実の記載に限り、モデルの予測、エビデンスレベル、結論は書き換えていません。作用機序データがないとする記述は、引用した公式の添付文書の抜粋（非公式訳つき）に置き換えました。
 
 | 確認日 | 項目 | 対応 | 出典 |
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: levofloxacin prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=814450ae-439e-4a5d-8c60-9b21b6f14be5) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→内服・注射：感性菌による皮膚感染症、呼吸器感染症（肺炎、急性気管支炎等）、尿路感染症、前立… | 訂正 | [添付文書（効能又は効果）：クラビット錠250mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00056893、2023年3月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00056893)；[添付文書（効能又は効果）：クラビット点滴静注バッグ500mg／100mL 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00059158、2020年8月 改訂（第1版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059158)；[添付文書（効能又は効果）：クラビット点眼液1.5％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00059439、2020年12月 改訂（第1版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059439)；[添付文書（効能又は効果）：コムレクス耳科用液1.5％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00070814、2025年2月 改訂（第6版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00070814)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

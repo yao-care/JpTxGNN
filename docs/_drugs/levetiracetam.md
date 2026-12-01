@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Levetiracetam"
 predicted_indications: ["beta-ketothiolase deficiency"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Levetiracetam：予測新適応症はβ-ケトチオラーゼ欠損症 (beta-ketothiolase deficiency)（エビデンスレベル L5）。薬価基準の品目：20 件以上"
 ---
 
@@ -45,13 +45,19 @@ TxGNN モデルは **β-ケトチオラーゼ欠損症 (beta-ketothiolase defici
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | てんかん患者の部分発作（二次性全般化発作を含む）／他の抗てんかん薬で十分な効果が認められないてんかん患者の強直間代発作に対する抗てんかん薬との併用療法／注射は経口投与ができない場合の代替療法及びてんかん重積状態 |
 | 予測新規適応症 | β-ケトチオラーゼ欠損症 (beta-ketothiolase deficiency) |
 | TxGNN 予測スコア | 0.9990 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 20 件以上） |
 | 承認番号数 | 20 件以上 |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-levetiracetam-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（イーケプラ錠250mg、イーケプラ点滴静注500mg）の効能又は効果は「てんかん患者の部分発作（二次性全般化発作を含む）／他の抗てんかん薬で十分な効果が認められないてんかん患者の強直間代発作に対する抗てんかん薬との併用療法／注射は経口投与ができない場合の代替療法及びてんかん重積状態」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：イーケプラ錠250mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00058813、2026年3月 改訂（第6版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00058813)；[添付文書（効能又は効果）：イーケプラ点滴静注500mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00063084、2024年4月 改訂（第6版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00063084)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-levetiracetam-1 -->
 
 ## この予測が妥当である理由
 
@@ -113,6 +119,7 @@ TxGNN モデルは **β-ケトチオラーゼ欠損症 (beta-ketothiolase defici
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Keppra (levetiracetam) prescribing information, UCB, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c6d5784d-abf9-45fe-ac5a-d5c53bd50f7e) |
 | 2026-12-01 | 「単剤の承認が計 20 件」→件数を書かず、クイック概要と表を参照 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→てんかん患者の部分発作（二次性全般化発作を含む）／他の抗てんかん薬で十分な効果が認められな… | 訂正 | [添付文書（効能又は効果）：イーケプラ錠250mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00058813、2026年3月 改訂（第6版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00058813)；[添付文書（効能又は効果）：イーケプラ点滴静注500mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00063084、2024年4月 改訂（第6版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00063084)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "Topotecan"
 predicted_indications: ["female breast carcinoma", "adult germ cell tumor"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Topotecan：予測新適応症は女性乳癌 (female breast carcinoma)（エビデンスレベル L5）。薬価基準の品目：2 件（現在収載 2 件）"
 ---
 
@@ -46,13 +46,19 @@ TxGNN モデルは**女性乳癌 (female breast carcinoma)** に有効である�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 小細胞肺癌／がん化学療法後に増悪した卵巣癌／小児悪性固形腫瘍／進行又は再発の子宮頸癌 |
 | 予測新規適応症 | 女性乳癌 (female breast carcinoma) |
 | TxGNN 予測スコア | 0.9992 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 2 件／全 2 件） |
 | 承認番号数 | 2 件（有効 2 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-topotecan-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（ハイカムチン注射用1.1mg）の効能又は効果は「小細胞肺癌／がん化学療法後に増悪した卵巣癌／小児悪性固形腫瘍／進行又は再発の子宮頸癌」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：ハイカムチン注射用1.1mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00053055、2023年5月 改訂（第1版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00053055)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-topotecan-1 -->
 
 ## この予測が妥当である理由
 
@@ -129,11 +135,12 @@ TxGNN モデルは**女性乳癌 (female breast carcinoma)** に有効である�
 
 ## 確認記録
 
-以下はこのページの確認記録です。作用機序データがないとする記述を、引用した公式の添付文書の抜粋（非公式訳つき）に置き換えました。モデルの予測、エビデンスレベル、結論は書き換えていません。
+以下はこのページの確認記録です。内容は医薬品マスター（薬価基準収載品目）の収載情報と照合しました。訂正は基本的な事実の記載に限り、モデルの予測、エビデンスレベル、結論は書き換えていません。作用機序データがないとする記述は、引用した公式の添付文書の抜粋（非公式訳つき）に置き換えました。
 
 | 確認日 | 項目 | 対応 | 出典 |
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Hycamtin (topotecan) prescribing information, Sandoz Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b23b46f5-c276-47f5-8bbd-940680b3f579) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→小細胞肺癌／がん化学療法後に増悪した卵巣癌／小児悪性固形腫瘍／進行又は再発の子宮頸癌… | 訂正 | [添付文書（効能又は効果）：ハイカムチン注射用1.1mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00053055、2023年5月 改訂（第1版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00053055)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

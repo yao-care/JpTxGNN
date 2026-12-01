@@ -5,7 +5,7 @@ parent: モデル予測のみ
 nav_order: 241
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "Pertuzumab"
 predicted_indications: ["ectomesenchymoma", "malignant cutaneous granular cell skin tumor", "human herpesvirus 8-related tumor", "middle ear neuroendocrine tumor", "prostatic urethra urothelial carcinoma", "kidney pelvis sarcomatoid transitional cell carcinoma"]
 description: "Pertuzumab：予測新適応症はEctomesenchymoma（エビデンスレベル L5）。薬価基準の品目：1 件（現在収載 1 件）"
@@ -45,13 +45,19 @@ description: "Pertuzumab：予測新適応症はEctomesenchymoma（エビデン�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | HER2陽性の乳癌／がん化学療法後に増悪したHER2陽性の治癒切除不能な進行・再発の結腸・直腸癌 |
 | 予測新規適応症 | Ectomesenchymoma |
 | TxGNN 予測スコア | 0.9971 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 1 件／全 1 件） |
 | 承認番号数 | 1 件（有効 1 件） |
 | 推奨決定 | Proceed with Guardrails |
+
+<!-- review:begin jp-lic-20261201n-pertuzumab-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（パージェタ点滴静注420mg／14mL）の効能又は効果は「HER2陽性の乳癌／がん化学療法後に増悪したHER2陽性の治癒切除不能な進行・再発の結腸・直腸癌」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：パージェタ点滴静注420mg／14mL（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00061975、2026年9月 改訂（第5版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00061975)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-pertuzumab-1 -->
 
 ## この予測が妥当である理由
 
@@ -138,6 +144,7 @@ HR 陽性/HER2 陽性の乳癌では、完了した第 3 相 RCT を含む複数
 |------|------|------|------|
 | 2026-11-06 | 削除：「日本での販売承認が整理済みであるため、現在の供給状況と再承認の要否の確認」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Perjeta (pertuzumab) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=17f85d17-ab71-4f5b-9fe3-0b8c822f69ff) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→HER2陽性の乳癌／がん化学療法後に増悪したHER2陽性の治癒切除不能な進行・再発の結腸・… | 訂正 | [添付文書（効能又は効果）：パージェタ点滴静注420mg／14mL（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00061975、2026年9月 改訂（第5版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00061975)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

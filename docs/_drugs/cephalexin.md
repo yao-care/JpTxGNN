@@ -5,7 +5,7 @@ layout: default
 title: Cephalexin
 parent: 既知の用途のみ（新規予測なし）
 nav_order: 43
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 predicted_indications: []
 indication_count: 0
 evidence_level: N/A
@@ -40,9 +40,15 @@ evidence_level: N/A
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 感性菌による皮膚感染症、外傷・熱傷及び手術創等の二次感染、咽頭・喉頭炎、扁桃炎、急性気管支炎、肺炎、膀胱炎、腎盂腎炎、前立腺炎、涙嚢炎、麦粒腫、外耳炎、中耳炎、副鼻腔炎、歯周組織炎、顎炎、抜歯創・口腔手術創の二次感染、猩紅熱など（製剤により適応症が異なる） |
 | 日本市販状況 | 販売中（有効な承認 15 件／全 16 件） |
 | 承認番号数 | 16 件（有効 15 件） |
+
+<!-- review:begin jp-lic-20261201n-cephalexin-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（ケフレックスシロップ用細粒100、ラリキシン錠250mg）の効能又は効果は「感性菌による皮膚感染症、外傷・熱傷及び手術創等の二次感染、咽頭・喉頭炎、扁桃炎、急性気管支炎、肺炎、膀胱炎、腎盂腎炎、前立腺炎、涙嚢炎、麦粒腫、外耳炎、中耳炎、副鼻腔炎、歯周組織炎、顎炎、抜歯創・口腔手術創の二次感染、猩紅熱など（製剤により適応症が異なる）」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：ケフレックスシロップ用細粒100（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00072251、2026年10月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00072251)；[添付文書（効能又は効果）：ラリキシン錠250mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00061331、2025年4月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00061331)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-cephalexin-1 -->
 
 ## 日本市販情報
 
@@ -97,6 +103,7 @@ evidence_level: N/A
 | 確認日 | 項目 | 対応 | 出典 |
 |------|------|------|------|
 | 2026-12-01 | 「PMDA の承認は 16 件（うち有効 15 件）です。」→件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→感性菌による皮膚感染症、外傷・熱傷及び手術創等の二次感染、咽頭・喉頭炎、扁桃炎、急性気管支… | 訂正 | [添付文書（効能又は効果）：ケフレックスシロップ用細粒100（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00072251、2026年10月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00072251)；[添付文書（効能又は効果）：ラリキシン錠250mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00061331、2025年4月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00061331)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

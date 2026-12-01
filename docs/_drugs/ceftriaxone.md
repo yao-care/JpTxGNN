@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "Ceftriaxone"
 predicted_indications: ["polyclonal hyperviscosity syndrome", "hyperamylasemia", "congenital analbuminemia", "blood group incompatibility", "chronic otitis media"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Ceftriaxone：予測新適応症は多クローン性過粘稠度症候群 (polyclonal hyperviscosity syndrome)（エビデンスレベル L5）。薬価基準の品目：17 件（現在収載 17 件）"
 ---
 
@@ -46,13 +46,19 @@ TxGNN モデルは**多クローン性過粘稠度症候群 (polyclonal hypervis
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 感性菌による敗血症、咽頭・喉頭炎、扁桃炎、急性気管支炎、肺炎、肺膿瘍、膿胸、慢性呼吸器病変の二次感染、膀胱炎、腎盂腎炎、精巣上体炎、尿道炎、子宮頸管炎、骨盤内炎症性疾患、直腸炎、腹膜炎、腹腔内膿瘍、胆嚢炎、胆管炎、子宮内感染、子宮付属器炎、化膿性髄膜炎、角膜炎、中耳炎、副鼻腔炎、顎骨周辺の蜂巣炎、顎炎など |
 | 予測新規適応症 | 多クローン性過粘稠度症候群 (polyclonal hyperviscosity syndrome) |
 | TxGNN 予測スコア | 0.9939 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 17 件／全 17 件） |
 | 承認番号数 | 17 件（有効 17 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-ceftriaxone-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（ロセフィン静注用0.5g）の効能又は効果は「感性菌による敗血症、咽頭・喉頭炎、扁桃炎、急性気管支炎、肺炎、肺膿瘍、膿胸、慢性呼吸器病変の二次感染、膀胱炎、腎盂腎炎、精巣上体炎、尿道炎、子宮頸管炎、骨盤内炎症性疾患、直腸炎、腹膜炎、腹腔内膿瘍、胆嚢炎、胆管炎、子宮内感染、子宮付属器炎、化膿性髄膜炎、角膜炎、中耳炎、副鼻腔炎、顎骨周辺の蜂巣炎、顎炎など」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：ロセフィン静注用0.5g 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00049429、2026年6月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00049429)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-ceftriaxone-1 -->
 
 ## この予測が妥当である理由
 
@@ -110,11 +116,12 @@ TxGNN モデルは**多クローン性過粘稠度症候群 (polyclonal hypervis
 
 ## 確認記録
 
-以下はこのページの確認記録です。作用機序データがないとする記述を、引用した公式の添付文書の抜粋（非公式訳つき）に置き換えました。モデルの予測、エビデンスレベル、結論は書き換えていません。
+以下はこのページの確認記録です。内容は医薬品マスター（薬価基準収載品目）の収載情報と照合しました。訂正は基本的な事実の記載に限り、モデルの予測、エビデンスレベル、結論は書き換えていません。作用機序データがないとする記述は、引用した公式の添付文書の抜粋（非公式訳つき）に置き換えました。
 
 | 確認日 | 項目 | 対応 | 出典 |
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Ceftriaxone And Dextrose (ceftriaxone) prescribing information, B. Braun Medical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=67153914-16bc-490d-82d7-638061618467) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→感性菌による敗血症、咽頭・喉頭炎、扁桃炎、急性気管支炎、肺炎、肺膿瘍、膿胸、慢性呼吸器病変… | 訂正 | [添付文書（効能又は効果）：ロセフィン静注用0.5g 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00049429、2026年6月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00049429)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

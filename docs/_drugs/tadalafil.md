@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "Tadalafil"
 predicted_indications: ["Ambras type hypertrichosis universalis congenita", "hypertrichosis (disease)", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "familial isolated trichomegaly", "kyphoscoliotic heart disease", "migraine with brainstem aura"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Tadalafil：予測新適応症はAmbras 型汎発性先天性多毛症 (Ambras type hypertrichosis universalis congenita)（エビデンスレベル L5）。薬価基準の品目：20 件以上"
 ---
 
@@ -45,13 +45,19 @@ TxGNN モデルは **Ambras 型汎発性先天性多毛症 (Ambras type hypertri
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 肺動脈性肺高血圧症（アドシルカ等）／前立腺肥大症に伴う排尿障害（ザルティア等） |
 | 予測新規適応症 | Ambras 型汎発性先天性多毛症 (Ambras type hypertrichosis universalis congenita) |
 | TxGNN 予測スコア | 0.9998 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 20 件以上） |
 | 承認番号数 | 20 件以上 |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-tadalafil-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（アドシルカ錠20mg、ザルティア錠2.5mg）の効能又は効果は「肺動脈性肺高血圧症（アドシルカ等）／前立腺肥大症に伴う排尿障害（ザルティア等）」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：アドシルカ錠20mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00058177、2026年10月 改訂（第7版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00058177)；[添付文書（効能又は効果）：ザルティア錠2.5mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00062691、2026年10月 改訂（第5版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00062691)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-tadalafil-1 -->
 
 ## この予測が妥当である理由
 
@@ -127,6 +133,7 @@ TxGNN モデルは **Ambras 型汎発性先天性多毛症 (Ambras type hypertri
 | 2026-11-06 | 削除：「日本ではすべての承認が整理済みで、市販中の製品がありません」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Cialis (tadalafil) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bcd8f8ab-81a2-4891-83db-24a0b0e25895) |
 | 2026-12-01 | 「上記を含む 20 件の承認が有効な状態で、国内で販売されています。」→（削除） | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→肺動脈性肺高血圧症（アドシルカ等）／前立腺肥大症に伴う排尿障害（ザルティア等）… | 訂正 | [添付文書（効能又は効果）：アドシルカ錠20mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00058177、2026年10月 改訂（第7版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00058177)；[添付文書（効能又は効果）：ザルティア錠2.5mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00062691、2026年10月 改訂（第5版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00062691)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

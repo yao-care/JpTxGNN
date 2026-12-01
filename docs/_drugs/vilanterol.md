@@ -5,7 +5,7 @@ parent: モデル予測のみ
 nav_order: 336
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "Vilanterol"
 predicted_indications: ["hyperlucent lung", "tracheal stenosis", "bronchial neoplasm (disease)", "respiratory malformation", "tracheal calcification", "laryngotracheitis"]
 description: "Vilanterol：予測新適応症はHyperlucent lung（エビデンスレベル L5）。薬価基準の品目：6 件（現在収載 6 件）"
@@ -45,13 +45,19 @@ description: "Vilanterol：予測新適応症はHyperlucent lung（エビデン�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | ビランテロール単剤の収載品目はなく、配合剤のみ。フルチカゾンフランカルボン酸エステル・ビランテロール配合剤（レルベア）：気管支喘息、慢性閉塞性肺疾患（慢性気管支炎・肺気腫）の諸症状の緩解（吸入ステロイド剤及び長時間作動型吸入β2刺激剤の併用が必要な場合） |
 | 予測新規適応症 | Hyperlucent lung |
 | TxGNN 予測スコア | 0.9972 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 6 件／全 6 件） |
 | 承認番号数 | 6 件（有効 6 件） |
 | 推奨決定 | Proceed with Guardrails |
+
+<!-- review:begin jp-lic-20261201n-vilanterol-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（レルベア100エリプタ14吸入用）の効能又は効果は「ビランテロール単剤の収載品目はなく、配合剤のみ。フルチカゾンフランカルボン酸エステル・ビランテロール配合剤（レルベア）：気管支喘息、慢性閉塞性肺疾患（慢性気管支炎・肺気腫）の諸症状の緩解（吸入ステロイド剤及び長時間作動型吸入β2刺激剤の併用が必要な場合）」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：レルベア100エリプタ14吸入用 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00071462、2024年6月 改訂（用法及び用量変更）（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00071462)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-vilanterol-1 -->
 
 ## この予測が妥当である理由
 
@@ -153,6 +159,7 @@ COPD や喘息はいずれも気流閉塞を特徴とする疾患で、「閉塞
 |------|------|------|------|
 | 2026-12-01 | 「- 日本での販売状況（承認取消の経緯）と、再承認や代替製剤の可能性の確認」→- 日本での販売状況と、代替製剤の可能性の確認 | 訂正（2026-12-01 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: fluticasone furoate and vilanterol prescribing information, Prasco Laboratories](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3a761487-c300-451a-8537-3196c00c11b5) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→ビランテロール単剤の収載品目はなく、配合剤のみ。フルチカゾンフランカルボン酸エステル・ビラ… | 訂正 | [添付文書（効能又は効果）：レルベア100エリプタ14吸入用 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00071462、2024年6月 改訂（用法及び用量変更）（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00071462)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

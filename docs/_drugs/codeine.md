@@ -5,7 +5,7 @@ parent: モデル予測のみ
 nav_order: 78
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "Codeine"
 predicted_indications: ["nasal cavity disease", "trigeminal autonomic cephalalgia", "allergic urticaria"]
 description: "Codeine：予測新適応症は鼻腔疾患 (nasal cavity disease)（エビデンスレベル L5）。薬価基準の品目：20 件以上"
@@ -45,13 +45,19 @@ TxGNN モデルは**鼻腔疾患 (nasal cavity disease)** に有効である可�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 各種呼吸器疾患における鎮咳・鎮静／疼痛時における鎮痛／激しい下痢症状の改善 |
 | 予測新規適応症 | 鼻腔疾患 (nasal cavity disease) |
 | TxGNN 予測スコア | 0.9993 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 19 件以上） |
 | 承認番号数 | 20 件以上 |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-codeine-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（コデインリン酸塩散1％「シオエ」）の効能又は効果は「各種呼吸器疾患における鎮咳・鎮静／疼痛時における鎮痛／激しい下痢症状の改善」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：コデインリン酸塩散1％「シオエ」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00052767、2023年1月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052767)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-codeine-1 -->
 
 ## この予測が妥当である理由
 
@@ -134,6 +140,7 @@ TxGNN モデルは**鼻腔疾患 (nasal cavity disease)** に有効である可�
 | 2026-11-06 | 削除：「日本で現在有効な承認はなく、20 件すべてが失効・取消です」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-06 | 削除：「日本では有効な承認がなく、添付文書の安全性情報も確認できていません」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: codeine sulfate prescribing information, Lannett Company, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5819bdf7-300e-45b8-8f3a-447b53656293) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→各種呼吸器疾患における鎮咳・鎮静／疼痛時における鎮痛／激しい下痢症状の改善… | 訂正 | [添付文書（効能又は効果）：コデインリン酸塩散1％「シオエ」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00052767、2023年1月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052767)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

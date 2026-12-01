@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "Clindamycin"
 predicted_indications: ["punctate epithelial keratoconjunctivitis", "exposure keratitis", "non-human animal disease", "neurotrophic keratopathy", "epidemic keratoconjunctivitis", "postmenopausal atrophic vaginitis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Clindamycin：予測新適応症は点状表層角結膜炎 (punctate epithelial keratoconjunctivitis)（エビデンスレベル L5）。薬価基準の品目：23 件（現在収載 23 件）"
 ---
 
@@ -45,13 +45,19 @@ TxGNN モデルは **点状表層角結膜炎 (punctate epithelial keratoconjunc
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 内服・注射：感性菌による皮膚感染症、咽頭・喉頭炎、扁桃炎、急性気管支炎、肺炎、慢性呼吸器病変の二次感染、中耳炎、副鼻腔炎、顎骨周辺の蜂巣炎、顎炎など（注射は敗血症を含む）／外用：ざ瘡（化膿性炎症を伴うもの） |
 | 予測新規適応症 | 点状表層角結膜炎 (punctate epithelial keratoconjunctivitis) |
 | TxGNN 予測スコア | 0.9997 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 23 件／全 23 件） |
 | 承認番号数 | 23 件（有効 23 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-clindamycin-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（ダラシンカプセル75mg、ダラシンS注射液300mg、ダラシンTゲル1％）の効能又は効果は「内服・注射：感性菌による皮膚感染症、咽頭・喉頭炎、扁桃炎、急性気管支炎、肺炎、慢性呼吸器病変の二次感染、中耳炎、副鼻腔炎、顎骨周辺の蜂巣炎、顎炎など（注射は敗血症を含む）／外用：ざ瘡（化膿性炎症を伴うもの）」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：ダラシンカプセル75mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00054323、2026年6月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054323)；[添付文書（効能又は効果）：ダラシンS注射液300mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00054326、2026年2月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054326)；[添付文書（効能又は効果）：ダラシンTゲル1％ 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00059132、2022年12月 改訂（第1版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059132)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-clindamycin-1 -->
 
 ## この予測が妥当である理由
 
@@ -91,6 +97,19 @@ TxGNN モデルは **点状表層角結膜炎 (punctate epithelial keratoconjunc
 - 細菌性の病因が関与する患者群があるかの検討
 - 詳細な作用機序データの補充
 - 添付文書に基づく警告・禁忌の確認、および眼科用剤形・投与経路の適合性評価
+
+<!-- review:begin log -->
+
+## 確認記録
+
+以下はこのページの確認記録です。内容は医薬品マスター（薬価基準収載品目）の収載情報と照合しました。訂正は基本的な事実の記載に限り、モデルの予測、エビデンスレベル、結論は書き換えていません。
+
+| 確認日 | 項目 | 対応 | 出典 |
+|------|------|------|------|
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→内服・注射：感性菌による皮膚感染症、咽頭・喉頭炎、扁桃炎、急性気管支炎、肺炎、慢性呼吸器病… | 訂正 | [添付文書（効能又は効果）：ダラシンカプセル75mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00054323、2026年6月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054323)；[添付文書（効能又は効果）：ダラシンS注射液300mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00054326、2026年2月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054326)；[添付文書（効能又は効果）：ダラシンTゲル1％ 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00059132、2022年12月 改訂（第1版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059132)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+
+<!-- review:end log -->
+
 ## 免責事項
 
 本コンテンツは研究目的のみであり、医療アドバイスを構成するものではありません。

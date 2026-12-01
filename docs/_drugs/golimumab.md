@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "Golimumab"
 predicted_indications: ["hypermobility of coccyx", "Kummell disease"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Golimumab：予測新適応症は尾骨過可動症 (hypermobility of coccyx)（エビデンスレベル L5）。薬価基準の品目：3 件（現在収載 3 件）"
 ---
 
@@ -45,13 +45,19 @@ TxGNN モデルは**尾骨過可動症 (hypermobility of coccyx)** に有効で�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 既存治療で効果不十分な関節リウマチ（関節の構造的損傷の防止を含む）／中等症から重症の潰瘍性大腸炎の改善及び維持療法（既存治療で効果不十分な場合に限る） |
 | 予測新規適応症 | 尾骨過可動症 (hypermobility of coccyx) |
 | TxGNN 予測スコア | 0.9967 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 3 件／全 3 件） |
 | 承認番号数 | 3 件（有効 3 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-golimumab-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（シンポニー皮下注50mgシリンジ）の効能又は効果は「既存治療で効果不十分な関節リウマチ（関節の構造的損傷の防止を含む）／中等症から重症の潰瘍性大腸炎の改善及び維持療法（既存治療で効果不十分な場合に限る）」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：シンポニー皮下注50mgシリンジ 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00067997、2025年12月 改訂（第8版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00067997)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-golimumab-1 -->
 
 ## この予測が妥当である理由
 
@@ -98,11 +104,12 @@ TxGNN モデルは**尾骨過可動症 (hypermobility of coccyx)** に有効で�
 
 ## 確認記録
 
-以下はこのページの確認記録です。作用機序データがないとする記述を、引用した公式の添付文書の抜粋（非公式訳つき）に置き換えました。モデルの予測、エビデンスレベル、結論は書き換えていません。
+以下はこのページの確認記録です。内容は医薬品マスター（薬価基準収載品目）の収載情報と照合しました。訂正は基本的な事実の記載に限り、モデルの予測、エビデンスレベル、結論は書き換えていません。作用機序データがないとする記述は、引用した公式の添付文書の抜粋（非公式訳つき）に置き換えました。
 
 | 確認日 | 項目 | 対応 | 出典 |
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Simponi (golimumab) prescribing information, Janssen Biotech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f86cb4a7-c358-4136-ae57-b32bda9bba00) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→既存治療で効果不十分な関節リウマチ（関節の構造的損傷の防止を含む）／中等症から重症の潰瘍性… | 訂正 | [添付文書（効能又は効果）：シンポニー皮下注50mgシリンジ 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00067997、2025年12月 改訂（第8版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00067997)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

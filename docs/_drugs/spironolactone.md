@@ -5,7 +5,7 @@ parent: モデル予測のみ
 nav_order: 286
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "Spironolactone"
 predicted_indications: ["hypotrichosis simplex of the scalp", "congenital hypotrichosis milia"]
 description: "Spironolactone：予測新適応症はHypotrichosis simplex of the scalp（エビデンスレベル L5）。薬価基準の品目：14 件（現在収載 11 件）"
@@ -46,13 +46,19 @@ description: "Spironolactone：予測新適応症はHypotrichosis simplex of the
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 高血圧症（本態性、腎性等）／心性浮腫（うっ血性心不全）、腎性浮腫、肝性浮腫、特発性浮腫、悪性腫瘍に伴う浮腫および腹水、栄養失調性浮腫／原発性アルドステロン症の診断および症状の改善 |
 | 予測新規適応症 | Hypotrichosis simplex of the scalp |
 | TxGNN 予測スコア | 0.9926 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 11 件／全 14 件） |
 | 承認番号数 | 14 件（有効 11 件） |
 | 推奨決定 | Proceed with Guardrails |
+
+<!-- review:begin jp-lic-20261201n-spironolactone-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（アルダクトンA細粒10％）の効能又は効果は「高血圧症（本態性、腎性等）／心性浮腫（うっ血性心不全）、腎性浮腫、肝性浮腫、特発性浮腫、悪性腫瘍に伴う浮腫および腹水、栄養失調性浮腫／原発性アルドステロン症の診断および症状の改善」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：アルダクトンA細粒10％ 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00053638、2025年3月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00053638)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-spironolactone-1 -->
 
 ## この予測が妥当である理由
 
@@ -143,6 +149,7 @@ description: "Spironolactone：予測新適応症はHypotrichosis simplex of the
 | 2026-11-17 | 表：620266148 は有効ではなく薬価基準から削除済み | プログラム生成の承認情報表に置き換え（元の対応：訂正） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Aldactone (spironolactone) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0fed2822-3a03-4b64-9857-c682fcd462bc) |
 | 2026-12-01 | 「（現在の有効な承認の有無、再承認や新規申請の要否）」→（新規適応の申請の要否） | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→高血圧症（本態性、腎性等）／心性浮腫（うっ血性心不全）、腎性浮腫、肝性浮腫、特発性浮腫、悪… | 訂正 | [添付文書（効能又は効果）：アルダクトンA細粒10％ 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00053638、2025年3月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00053638)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

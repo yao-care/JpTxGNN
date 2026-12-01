@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "Imipenem"
 predicted_indications: ["diffuse scleroderma", "paratyphoid fever", "salmonellosis", "sinusitis", "chronic rhinosinusitis", "typhoid fever", "chronic ethmoidal sinusitis", "paranasal sinus neoplasm (disease)", "eosinophilia-myalgia syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Imipenem：予測新適応症はびまん性強皮症 (diffuse scleroderma)（エビデンスレベル L5）。薬価基準の品目：2 件（現在収載 2 件）"
 ---
 
@@ -46,13 +46,19 @@ TxGNN モデルは**びまん性強皮症 (diffuse scleroderma)** に有効で�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 感性菌による敗血症、感染性心内膜炎、外傷・熱傷及び手術創等の二次感染、骨髄炎、関節炎、急性気管支炎、肺炎、肺膿瘍、膿胸、慢性呼吸器病変の二次感染、膀胱炎、腎盂腎炎、前立腺炎、腹膜炎、胆嚢炎、胆管炎、肝膿瘍、子宮内感染、子宮付属器炎、角膜炎、眼内炎など |
 | 予測新規適応症 | びまん性強皮症 (diffuse scleroderma) |
 | TxGNN 予測スコア | 0.9999 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 2 件／全 2 件） |
 | 承認番号数 | 2 件（有効 2 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-imipenem-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（チエクール点滴用0.5g）の効能又は効果は「感性菌による敗血症、感染性心内膜炎、外傷・熱傷及び手術創等の二次感染、骨髄炎、関節炎、急性気管支炎、肺炎、肺膿瘍、膿胸、慢性呼吸器病変の二次感染、膀胱炎、腎盂腎炎、前立腺炎、腹膜炎、胆嚢炎、胆管炎、肝膿瘍、子宮内感染、子宮付属器炎、角膜炎、眼内炎など」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：チエクール点滴用0.5g（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00070258、2023年12月 改訂（第1版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00070258)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-imipenem-1 -->
 
 ## この予測が妥当である理由
 
@@ -120,6 +126,7 @@ TxGNN のスコアは高い値を示していますが、裏付けとなる研�
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え（2026-11-20 改訂、旧版は記録に保存） | [ChEMBL CHEMBL43708 (imipenem): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL43708) |
 | 2026-12-01 | 「市販状況：有効な承認が 2 件あり、市販中です。」→（削除） | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→感性菌による敗血症、感染性心内膜炎、外傷・熱傷及び手術創等の二次感染、骨髄炎、関節炎、急性… | 訂正 | [添付文書（効能又は効果）：チエクール点滴用0.5g（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00070258、2023年12月 改訂（第1版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00070258)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

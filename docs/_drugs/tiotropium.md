@@ -5,7 +5,7 @@ parent: モデル予測のみ
 nav_order: 308
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "Tiotropium"
 predicted_indications: ["respiratory malformation", "Rienhoff syndrome", "hyperlucent lung", "tracheal stenosis"]
 description: "Tiotropium：予測新適応症はRespiratory malformation（エビデンスレベル L5）。薬価基準の品目：3 件（現在収載 3 件）"
@@ -45,13 +45,19 @@ description: "Tiotropium：予測新適応症はRespiratory malformation（エ�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 慢性閉塞性肺疾患（慢性気管支炎、肺気腫）、気管支喘息の気道閉塞性障害に基づく諸症状の緩解（1.25μgレスピマットは気管支喘息のみ） |
 | 予測新規適応症 | Respiratory malformation |
 | TxGNN 予測スコア | 0.9995 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 3 件／全 3 件） |
 | 承認番号数 | 3 件（有効 3 件） |
 | 推奨決定 | Proceed with Guardrails |
+
+<!-- review:begin jp-lic-20261201n-tiotropium-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（スピリーバ1.25μgレスピマット60吸入）の効能又は効果は「慢性閉塞性肺疾患（慢性気管支炎、肺気腫）、気管支喘息の気道閉塞性障害に基づく諸症状の緩解（1.25μgレスピマットは気管支喘息のみ）」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：スピリーバ1.25μgレスピマット60吸入 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00066476、2026年10月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00066476)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-tiotropium-1 -->
 
 ## この予測が妥当である理由
 
@@ -169,6 +175,7 @@ TxGNN のスコアはいずれも ≥ 0.99 ですが、以下は実質的な根�
 | 2026-11-06 | 削除：「販売承認の取消理由の確認と、現在の供給状況の確認」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Spiriva Handihaler (tiotropium bromide) prescribing information, Boehringer Ingelheim Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=820839ef-e53d-47e8-a3b9-d911ff92e6a9) |
 | 2026-12-01 | 「3 件の承認のうち 3 件が現在有効で、日本で販売されています。」→（削除） | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→慢性閉塞性肺疾患（慢性気管支炎、肺気腫）、気管支喘息の気道閉塞性障害に基づく諸症状の緩解（… | 訂正 | [添付文書（効能又は効果）：スピリーバ1.25μgレスピマット60吸入 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00066476、2026年10月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00066476)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

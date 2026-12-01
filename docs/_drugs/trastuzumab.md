@@ -5,7 +5,7 @@ parent: モデル予測のみ
 nav_order: 321
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "Trastuzumab"
 predicted_indications: ["malignant cutaneous granular cell skin tumor", "ectomesenchymoma", "human herpesvirus 8-related tumor", "middle ear neuroendocrine tumor", "kidney pelvis sarcomatoid transitional cell carcinoma", "prostatic urethra urothelial carcinoma"]
 description: "Trastuzumab：予測新適応症はMalignant cutaneous granular cell skin tumor（エビデンスレベル L5）。薬価基準の品目：2 件（現在収載 2 件）"
@@ -45,13 +45,19 @@ description: "Trastuzumab：予測新適応症はMalignant cutaneous granular ce
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | HER2過剰発現が確認された乳癌／HER2過剰発現が確認された治癒切除不能な進行・再発の胃癌／HER2陽性の根治切除不能な進行・再発の唾液腺癌／がん化学療法後に増悪したHER2陽性の治癒切除不能な進行・再発の結腸・直腸癌 |
 | 予測新規適応症 | Malignant cutaneous granular cell skin tumor |
 | TxGNN 予測スコア | 0.9948 |
 | エビデンスレベル | L5（完了した Phase 3 RCT が 2 件以上：NCT01275677、NCT04629846） |
 | 日本市販状況 | 販売中（有効な承認 2 件／全 2 件） |
 | 承認番号数 | 2 件（有効 2 件） |
 | 推奨決定 | Proceed with Guardrails |
+
+<!-- review:begin jp-lic-20261201n-trastuzumab-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（ハーセプチン注射用60）の効能又は効果は「HER2過剰発現が確認された乳癌／HER2過剰発現が確認された治癒切除不能な進行・再発の胃癌／HER2陽性の根治切除不能な進行・再発の唾液腺癌／がん化学療法後に増悪したHER2陽性の治癒切除不能な進行・再発の結腸・直腸癌」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：ハーセプチン注射用60 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00070705、2025年6月 改訂（第7版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00070705)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-trastuzumab-1 -->
 
 > 補足：データ上のエビデンスレベル判定は L2 ですが、完了した Phase 3 試験が 2 件あるため、本レポートの判定ルールでは L1 に該当します。ただし NCT04629846 は主にペルツズマブのバイオシミラー比較試験であり、NCT01275677 は HER2 低発現乳癌が対象です。トラスツズマブそのものの PR 陽性乳癌への効果を直接示す試験とは言い切れないため、解釈には注意が必要です。
 
@@ -163,6 +169,7 @@ description: "Trastuzumab：予測新適応症はMalignant cutaneous granular ce
 | 2026-11-06 | 削除：「日本の承認も現在は取り消されています」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-06 | 削除：「日本での承認取消の経緯と、現在入手可能な製剤の確認」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Ogivri (trastuzumab-dkst) prescribing information, Biocon Biologics Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b6465b44-a6dd-f99c-d009-6851cf05169c) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→HER2過剰発現が確認された乳癌／HER2過剰発現が確認された治癒切除不能な進行・再発の胃… | 訂正 | [添付文書（効能又は効果）：ハーセプチン注射用60 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00070705、2025年6月 改訂（第7版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00070705)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

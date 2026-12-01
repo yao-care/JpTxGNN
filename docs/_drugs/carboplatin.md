@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "carboplatin"
 predicted_indications: ["rectum mucinous adenocarcinoma", "colon mucinous adenocarcinoma", "adult germ cell tumor", "cervical mucinous adenocarcinoma", "gallbladder mucinous adenocarcinoma", "endometrial mucinous adenocarcinoma", "villoglandular endometrial endometrioid adenocarcinoma", "endometrial mixed adenocarcinoma", "extrahepatic bile duct mucinous adenocarcinoma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Carboplatin：予測新適応症は直腸粘液腺癌 (rectum mucinous adenocarcinoma)（エビデンスレベル L5）。薬価基準の品目：20 件以上"
 ---
 
@@ -46,13 +46,19 @@ TxGNN モデルは**直腸粘液腺癌 (rectum mucinous adenocarcinoma)** に有
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 頭頸部癌、肺小細胞癌、睾丸腫瘍、卵巣癌、子宮頸癌、悪性リンパ腫、非小細胞肺癌、乳癌、子宮体癌／小児悪性固形腫瘍（神経芽腫・網膜芽腫・肝芽腫・中枢神経系胚細胞腫瘍、再発又は難治性のユーイング肉腫ファミリー腫瘍・腎芽腫）に対する他の抗悪性腫瘍剤との併用療法 |
 | 予測新規適応症 | 直腸粘液腺癌 (rectum mucinous adenocarcinoma) |
 | TxGNN 予測スコア | 0.9928 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 18 件以上） |
 | 承認番号数 | 20 件以上 |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-carboplatin-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（パラプラチン注射液50mg）の効能又は効果は「頭頸部癌、肺小細胞癌、睾丸腫瘍、卵巣癌、子宮頸癌、悪性リンパ腫、非小細胞肺癌、乳癌、子宮体癌／小児悪性固形腫瘍（神経芽腫・網膜芽腫・肝芽腫・中枢神経系胚細胞腫瘍、再発又は難治性のユーイング肉腫ファミリー腫瘍・腎芽腫）に対する他の抗悪性腫瘍剤との併用療法」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：パラプラチン注射液50mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00052576、2026年7月 改訂（第9版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052576)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-carboplatin-1 -->
 
 ## この予測が妥当である理由
 
@@ -147,6 +153,7 @@ TxGNN モデルは**直腸粘液腺癌 (rectum mucinous adenocarcinoma)** に有
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Kyxata (carboplatin) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f91c48da-68d1-4aa7-89b8-d84a3e8b629b) |
 | 2026-11-24 | 訂正：品目の表は本ページに掲載済み | 訂正 | [医薬品マスター（全件ファイル y_ALL20261112.zip）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | 「承認一覧は 20 件が有効として記録されていますが、記録が一部のみの可能性が…」→承認一覧は一部の記録のみの可能性があります。件数と状態はクイック概要と上表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→頭頸部癌、肺小細胞癌、睾丸腫瘍、卵巣癌、子宮頸癌、悪性リンパ腫、非小細胞肺癌、乳癌、子宮体… | 訂正 | [添付文書（効能又は効果）：パラプラチン注射液50mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00052576、2026年7月 改訂（第9版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052576)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

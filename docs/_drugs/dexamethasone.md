@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "Dexamethasone"
 predicted_indications: ["alopecia mucinosa", "telogen effluvium", "Quinquaud's folliculitis decalvans", "alopecia antibody deficiency", "hereditary hypotrichosis with recurrent skin vesicles", "alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome", "atrichia with papular lesions", "alopecia universalis onychodystrophy vitiligo", "prolapse of lacrimal gland"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Dexamethasone：予測新適応症は毛包性ムチン沈着症 (alopecia mucinosa)（エビデンスレベル L5）。薬価基準の品目：35 件以上"
 ---
 
@@ -46,13 +46,19 @@ TxGNN モデルは**毛包性ムチン沈着症 (alopecia mucinosa)** に有効�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 内服・注射：内分泌疾患、リウマチ疾患、膠原病、腎疾患、心疾患、アレルギー性疾患、血液疾患などの副腎皮質ホルモン適応疾患（レナデックス錠は多発性骨髄腫）／外用：湿疹・皮膚炎群、皮膚そう痒症、虫さされ、乾癬など／点眼：外眼部および前眼部の炎症性疾患の対症療法 |
 | 予測新規適応症 | 毛包性ムチン沈着症 (alopecia mucinosa) |
 | TxGNN 予測スコア | 0.9999 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 34 件以上） |
 | 承認番号数 | 35 件以上 |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-dexamethasone-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（デカドロン錠0.5mg、レナデックス錠2mg、デキサート注射液1.65mg 等）の効能又は効果は「内服・注射：内分泌疾患、リウマチ疾患、膠原病、腎疾患、心疾患、アレルギー性疾患、血液疾患などの副腎皮質ホルモン適応疾患（レナデックス錠は多発性骨髄腫）／外用：湿疹・皮膚炎群、皮膚そう痒症、虫さされ、乾癬など／点眼：外眼部および前眼部の炎症性疾患の対症療法」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：デカドロン錠0.5mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00062800、2026年4月 改訂（第5版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00062800)；[添付文書（効能又は効果）：レナデックス錠2mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00069302、2026年3月 改訂（第7版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00069302)；[添付文書（効能又は効果）：デキサート注射液1.65mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057155、2026年4月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057155)；[添付文書（効能又は効果）：オイラゾンクリーム0.05％ 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00052687、2024年5月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052687)；[添付文書（効能又は効果）：サンテゾーン点眼液（0.02％） 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00070791、2023年2月 改訂（第1版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00070791)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-dexamethasone-1 -->
 
 ## この予測が妥当である理由
 
@@ -128,6 +134,7 @@ TxGNN モデルは**毛包性ムチン沈着症 (alopecia mucinosa)** に有効�
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Hemady (dexamethasone) prescribing information, Edenbridge Pharmaceuticals LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6b9cf32c-6d60-4853-bbfd-2304ffc2c129) |
 | 2026-12-01 | 「日本では有効な承認が 20 件あり、内服・注射・点眼・外用など複数の剤形があ…」→日本では内服・注射・点眼・外用など複数の剤形の品目があります。件数と状態はクイック概要と下表のと… | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→内服・注射：内分泌疾患、リウマチ疾患、膠原病、腎疾患、心疾患、アレルギー性疾患、血液疾患な… | 訂正 | [添付文書（効能又は効果）：デカドロン錠0.5mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00062800、2026年4月 改訂（第5版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00062800)；[添付文書（効能又は効果）：レナデックス錠2mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00069302、2026年3月 改訂（第7版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00069302)；[添付文書（効能又は効果）：デキサート注射液1.65mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057155、2026年4月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057155)；[添付文書（効能又は効果）：オイラゾンクリーム0.05％ 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00052687、2024年5月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052687)；[添付文書（効能又は効果）：サンテゾーン点眼液（0.02％） 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00070791、2023年2月 改訂（第1版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00070791)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

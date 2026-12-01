@@ -5,7 +5,7 @@ parent: 高エビデンスレベル
 nav_order: 293
 evidence_level: L1
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "Tacrolimus"
 predicted_indications: ["seborrheic dermatitis", "parapsoriasis"]
 description: "Tacrolimus：予測新適応症は脂漏性皮膚炎 (seborrheic dermatitis)（エビデンスレベル L1）。薬価基準の品目：33 件以上"
@@ -45,13 +45,19 @@ TxGNN モデルは**脂漏性皮膚炎 (Seborrheic Dermatitis)** に有効であ
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 内服・注射：臓器移植（腎、肝、心、肺、膵、小腸）における拒絶反応の抑制、骨髄移植における拒絶反応及び移植片対宿主病の抑制（内服はさらに重症筋無力症、関節リウマチ、ループス腎炎、難治性の活動期潰瘍性大腸炎、多発性筋炎・皮膚筋炎に合併する間質性肺炎、細胞移植に伴う免疫反応の抑制）／軟膏：アトピー性皮膚炎／点眼：春季カタル（抗アレルギー剤が効果不十分な場合） |
 | 予測新規適応症 | 脂漏性皮膚炎 (seborrheic dermatitis) |
 | TxGNN 予測スコア | 0.9926 |
 | エビデンスレベル | L1 |
 | 日本市販状況 | 販売中（有効な承認 33 件以上） |
 | 承認番号数 | 33 件以上 |
 | 推奨決定 | Proceed with Guardrails |
+
+<!-- review:begin jp-lic-20261201n-tacrolimus-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（プログラフカプセル1mg、プログラフ注射液2mg、プロトピック軟膏0.1％ 等）の効能又は効果は「内服・注射：臓器移植（腎、肝、心、肺、膵、小腸）における拒絶反応の抑制、骨髄移植における拒絶反応及び移植片対宿主病の抑制（内服はさらに重症筋無力症、関節リウマチ、ループス腎炎、難治性の活動期潰瘍性大腸炎、多発性筋炎・皮膚筋炎に合併する間質性肺炎、細胞移植に伴う免疫反応の抑制）／軟膏：アトピー性皮膚炎／点眼：春季カタル（抗アレルギー剤が効果不十分な場合）」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：プログラフカプセル1mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00044346、2026年6月 改訂（第6版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00044346)；[添付文書（効能又は効果）：プログラフ注射液2mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00059403、2026年3月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059403)；[添付文書（効能又は効果）：プロトピック軟膏0.1％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00045821、2026年10月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00045821)；[添付文書（効能又は効果）：タリムス点眼液0.1％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00054599、2023年2月 改訂（第1版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054599)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-tacrolimus-1 -->
 
 > エビデンスレベルについて：L1 の基準は「完了した Phase 3 RCT が 2 件以上」ですが、脂漏性皮膚炎の完了済み Phase 3 は 1 件のみです。そのため、厳密に適用すると L2 相当になります。上記の L1 は、今回編纂したデータ上の判定をそのまま記載したものです。
 
@@ -166,6 +172,7 @@ TxGNN モデルは**脂漏性皮膚炎 (Seborrheic Dermatitis)** に有効であ
 | 2026-11-06 | 削除：「承認取消の経緯と」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Envarsus Xr (tacrolimus) prescribing information, Veloxis Pharmaceuticals, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de2315b0-6344-43ac-9aea-3e3b68d828e7) |
 | 2026-12-01 | 「日本では、タクロリムスは販売中で、有効な承認が 20 件あります。」→件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→内服・注射：臓器移植（腎、肝、心、肺、膵、小腸）における拒絶反応の抑制、骨髄移植における拒… | 訂正 | [添付文書（効能又は効果）：プログラフカプセル1mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00044346、2026年6月 改訂（第6版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00044346)；[添付文書（効能又は効果）：プログラフ注射液2mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00059403、2026年3月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059403)；[添付文書（効能又は効果）：プロトピック軟膏0.1％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00045821、2026年10月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00045821)；[添付文書（効能又は効果）：タリムス点眼液0.1％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00054599、2023年2月 改訂（第1版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054599)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

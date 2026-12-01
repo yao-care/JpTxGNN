@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "Leflunomide"
 predicted_indications: ["brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Leflunomide：予測新適応症は短指症・合指症症候群 (brachydactyly-syndactyly syndrome)（エビデンスレベル L5）。薬価基準の品目：3 件（現在収載 3 件）"
 ---
 
@@ -45,13 +45,19 @@ TxGNN モデルは**短指症・合指症症候群 (brachydactyly-syndactyly syn
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 関節リウマチ |
 | 予測新規適応症 | 短指症・合指症症候群 (brachydactyly-syndactyly syndrome) |
 | TxGNN 予測スコア | 0.9993 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 3 件／全 3 件） |
 | 承認番号数 | 3 件（有効 3 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-leflunomide-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（アラバ錠10mg）の効能又は効果は「関節リウマチ」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：アラバ錠10mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00049738、2026年9月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00049738)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-leflunomide-1 -->
 
 ## この予測が妥当である理由
 
@@ -94,6 +100,19 @@ TxGNN モデルは**短指症・合指症症候群 (brachydactyly-syndactyly syn
 - 詳細な作用機序（MOA）データの補充
 - DHODH 阻害と短指症・合指症症候群の病態との機序的関連を示す前臨床研究
 - 本疾患を直接対象とした臨床試験または文献の調査
+
+<!-- review:begin log -->
+
+## 確認記録
+
+以下はこのページの確認記録です。内容は医薬品マスター（薬価基準収載品目）の収載情報と照合しました。訂正は基本的な事実の記載に限り、モデルの予測、エビデンスレベル、結論は書き換えていません。
+
+| 確認日 | 項目 | 対応 | 出典 |
+|------|------|------|------|
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→関節リウマチ… | 訂正 | [添付文書（効能又は効果）：アラバ錠10mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00049738、2026年9月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00049738)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+
+<!-- review:end log -->
+
 ## 免責事項
 
 本コンテンツは研究目的のみであり、医療アドバイスを構成するものではありません。

@@ -5,7 +5,7 @@ parent: モデル予測のみ
 nav_order: 219
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "naratriptan"
 predicted_indications: ["atrophoderma vermiculata", "ulerythema ophryogenesis"]
 description: "Naratriptan：予測新適応症はAtrophoderma vermiculata（エビデンスレベル L5）。薬価基準の品目：3 件（現在収載 3 件）"
@@ -45,13 +45,19 @@ description: "Naratriptan：予測新適応症はAtrophoderma vermiculata（エ�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 片頭痛 |
 | 予測新規適応症 | Atrophoderma vermiculata |
 | TxGNN 予測スコア | 0.9974 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 3 件／全 3 件） |
 | 承認番号数 | 3 件（有効 3 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-naratriptan-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（アマージ錠2.5mg）の効能又は効果は「片頭痛」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：アマージ錠2.5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00054544、2025年6月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054544)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-naratriptan-1 -->
 
 ## この予測が妥当である理由
 
@@ -141,6 +147,7 @@ description: "Naratriptan：予測新適応症はAtrophoderma vermiculata（エ�
 |------|------|------|------|
 | 2026-11-06 | 削除：「加えて、日本国内では現在販売中の承認がありません」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: naratriptan prescribing information, ASCLEMED USA INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=63ea356f-0895-4540-b242-8e611eacd938) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→片頭痛… | 訂正 | [添付文書（効能又は効果）：アマージ錠2.5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00054544、2025年6月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054544)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

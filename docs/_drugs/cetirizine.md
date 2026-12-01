@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "Cetirizine"
 predicted_indications: ["nasal cavity disease", "rosacea conjunctivitis", "recalcitrant atopic dermatitis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Cetirizine：予測新適応症は鼻腔疾患 (nasal cavity disease)（エビデンスレベル L5）。薬価基準の品目：21 件以上"
 ---
 
@@ -46,13 +46,19 @@ TxGNN モデルは**鼻腔疾患 (nasal cavity disease)** に有効である可�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | アレルギー性鼻炎／蕁麻疹、湿疹・皮膚炎、痒疹、皮膚そう痒症（小児では皮膚疾患に伴うそう痒） |
 | 予測新規適応症 | 鼻腔疾患 (nasal cavity disease) |
 | TxGNN 予測スコア | 0.9977 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 17 件以上） |
 | 承認番号数 | 21 件以上 |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-cetirizine-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（ジルテックドライシロップ1.25％）の効能又は効果は「アレルギー性鼻炎／蕁麻疹、湿疹・皮膚炎、痒疹、皮膚そう痒症（小児では皮膚疾患に伴うそう痒）」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：ジルテックドライシロップ1.25％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00056684、2025年1月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00056684)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-cetirizine-1 -->
 
 ## この予測が妥当である理由
 
@@ -117,11 +123,12 @@ TxGNN モデルは**鼻腔疾患 (nasal cavity disease)** に有効である可�
 
 ## 確認記録
 
-以下はこのページの確認記録です。作用機序データがないとする記述を、引用した公式の添付文書の抜粋（非公式訳つき）に置き換えました。モデルの予測、エビデンスレベル、結論は書き換えていません。
+以下はこのページの確認記録です。内容は医薬品マスター（薬価基準収載品目）の収載情報と照合しました。訂正は基本的な事実の記載に限り、モデルの予測、エビデンスレベル、結論は書き換えていません。作用機序データがないとする記述は、引用した公式の添付文書の抜粋（非公式訳つき）に置き換えました。
 
 | 確認日 | 項目 | 対応 | 出典 |
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Quzyttir (cetirizine hydrochloride) prescribing information, ESTEVE PHARMACEUTICALS, S.A.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=573770f6-b76e-f6ba-e063-6294a90aa54d) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→アレルギー性鼻炎／蕁麻疹、湿疹・皮膚炎、痒疹、皮膚そう痒症（小児では皮膚疾患に伴うそう痒）… | 訂正 | [添付文書（効能又は効果）：ジルテックドライシロップ1.25％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00056684、2025年1月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00056684)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: モデル予測のみ
 nav_order: 239
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "Perampanel"
 predicted_indications: ["beta-ketothiolase deficiency"]
 description: "Perampanel：予測新適応症はBeta-ketothiolase deficiency（エビデンスレベル L5）。薬価基準の品目：10 件（現在収載 10 件）"
@@ -44,13 +44,19 @@ description: "Perampanel：予測新適応症はBeta-ketothiolase deficiency（�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | てんかん患者の部分発作（二次性全般化発作を含む）／他の抗てんかん薬で十分な効果が認められないてんかん患者の強直間代発作に対する抗てんかん薬との併用療法（注射は経口投与ができない場合の代替療法） |
 | 予測新規適応症 | Beta-ketothiolase deficiency |
 | TxGNN 予測スコア | 0.9979 |
 | エビデンスレベル | L5（機序的な根拠と一般的なてんかん文献のみ） |
 | 日本市販状況 | 販売中（有効な承認 10 件／全 10 件） |
 | 承認番号数 | 10 件（有効 10 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-perampanel-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（フィコンパ錠2mg、フィコンパ点滴静注用2mg）の効能又は効果は「てんかん患者の部分発作（二次性全般化発作を含む）／他の抗てんかん薬で十分な効果が認められないてんかん患者の強直間代発作に対する抗てんかん薬との併用療法（注射は経口投与ができない場合の代替療法）」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：フィコンパ錠2mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068471、2025年10月 改訂（第6版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068471)；[添付文書（効能又は効果）：フィコンパ点滴静注用2mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00071219、2025年10月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00071219)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-perampanel-1 -->
 
 ## この予測が妥当である理由
 
@@ -137,6 +143,7 @@ description: "Perampanel：予測新適応症はBeta-ketothiolase deficiency（�
 | 確認日 | 項目 | 対応 | 出典 |
 |------|------|------|------|
 | 2026-11-06 | 削除：「日本での承認状況の再確認（取り消しの経緯を含む」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→てんかん患者の部分発作（二次性全般化発作を含む）／他の抗てんかん薬で十分な効果が認められな… | 訂正 | [添付文書（効能又は効果）：フィコンパ錠2mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068471、2025年10月 改訂（第6版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068471)；[添付文書（効能又は効果）：フィコンパ点滴静注用2mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00071219、2025年10月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00071219)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

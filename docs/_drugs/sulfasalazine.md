@@ -5,7 +5,7 @@ parent: モデル予測のみ
 nav_order: 288
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "Sulfasalazine"
 predicted_indications: ["brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "congenital hypotrichosis with juvenile macular dystrophy", "osteoarthritis", "WHIM syndrome", "acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome", "myosclerosis"]
 description: "Sulfasalazine：予測新適応症は合指（趾）症を伴う短指症候群 (brachydactyly-syndactyly syndrome)（エビデンスレベル L5）。薬価基準の品目：12 件（現在収載 7 件）"
@@ -46,13 +46,19 @@ TxGNN モデルは、先天性の発生異常である**合指（趾）症を伴
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 関節リウマチ（腸溶錠）／潰瘍性大腸炎、限局性腸炎、非特異性大腸炎（錠500mg） |
 | 予測新規適応症 | 合指（趾）症を伴う短指症候群 (brachydactyly-syndactyly syndrome) |
 | TxGNN 予測スコア | 0.9994 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 7 件／全 12 件） |
 | 承認番号数 | 12 件（有効 7 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-sulfasalazine-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（アザルフィジンEN錠250mg、サラゾピリン錠500mg）の効能又は効果は「関節リウマチ（腸溶錠）／潰瘍性大腸炎、限局性腸炎、非特異性大腸炎（錠500mg）」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：アザルフィジンEN錠250mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00053109、2025年9月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00053109)；[添付文書（効能又は効果）：サラゾピリン錠500mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00056356、2025年9月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00056356)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-sulfasalazine-1 -->
 
 ## この予測が妥当である理由
 
@@ -72,13 +78,19 @@ TxGNN モデルは、先天性の発生異常である**合指（趾）症を伴
 
 ## 日本市販情報
 
-日本では販売されており、承認には有効なものと薬価基準から削除済みのものがあります（件数はクイック概要を参照）。主な承認は以下のとおりです。承認適応症の記載はデータにありませんでした。
+日本では販売されており、承認には有効なものと薬価基準から削除済みのものがあります（件数はクイック概要を参照）。主な承認は以下のとおりです。承認適応症（添付文書の効能又は効果）はクイック概要に記載しています。
 
 <!-- review:begin jp-lic-20261117-sulfasalazine-1 -->
 
 > **確認による訂正（2026-11-17）**：元の記載は「日本では販売されており、11 件の承認のうち 11 件が有効です。」でした。訂正：医薬品マスター（薬価基準収載品目）の 2026-11-12 全件ファイルでは、次の承認が経過措置期間満了などにより薬価基準から削除されています（622746900（廃止年月日 2026-03-31）、621442802（廃止年月日 2026-03-31）、622039002（廃止年月日 2026-03-31）、670004897（廃止年月日 2026-03-31）、622982400（廃止年月日 2026-03-31））。薬価基準からの削除は承認の取消しを意味するものではなく、承認状況はこのデータでは確認できません。出典：[医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx)。
 
 <!-- review:end jp-lic-20261117-sulfasalazine-1 -->
+
+<!-- review:begin jp-lic-20261201n-sulfasalazine-3 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「承認適応症の記載はデータにありませんでした。」でした。訂正：本薬の添付文書には効能又は効果があり、クイック概要の既存適応症に記載しました（jp-lic-20261201n-sulfasalazine-1）。「承認適応症の記載はデータにありませんでした。」は本サイトのデータに適応症の欄がないことを前提にした記述でした（2026-12-01 確認）。出典：[添付文書（効能又は効果）：アザルフィジンEN錠250mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00053109、2025年9月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00053109)；[添付文書（効能又は効果）：サラゾピリン錠500mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00056356、2025年9月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00056356)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-sulfasalazine-3 -->
 
 <!-- licenses:begin -->
 
@@ -134,6 +146,8 @@ TxGNN モデルは、先天性の発生異常である**合指（趾）症を伴
 | 2026-11-06 | 削除：「日本では現在有効な承認がなく、国内での開発・使用の前提も整っていません」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-17 | 訂正：承認の件数・状態を医薬品マスターの最新収載状況に合わせました | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Azulfidine En-Tabs (sulfasalazine) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b9ef541a-93c8-4428-ba45-398aa0b327d1) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→関節リウマチ（腸溶錠）／潰瘍性大腸炎、限局性腸炎、非特異性大腸炎（錠500mg）… | 訂正 | [添付文書（効能又は効果）：アザルフィジンEN錠250mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00053109、2025年9月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00053109)；[添付文書（効能又は効果）：サラゾピリン錠500mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00056356、2025年9月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00056356)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | 正文：「承認適応症の記載はデータにありませんでした。」→「承認適応症（添付文書の効能又は効果）はクイック概要に記載して」 | 訂正 | [添付文書（効能又は効果）：アザルフィジンEN錠250mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00053109、2025年9月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00053109)；[添付文書（効能又は効果）：サラゾピリン錠500mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00056356、2025年9月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00056356)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

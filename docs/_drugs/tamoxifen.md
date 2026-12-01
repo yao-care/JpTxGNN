@@ -5,7 +5,7 @@ parent: モデル予測のみ
 nav_order: 295
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "Tamoxifen"
 predicted_indications: ["mammary Paget disease", "Ehrlich tumor carcinoma", "botryoid-type embryonal rhabdomyosarcoma of the vagina"]
 description: "Tamoxifen：予測新適応症はMammary Paget disease（エビデンスレベル L5）。薬価基準の品目：13 件（現在収載 13 件）"
@@ -47,13 +47,19 @@ TxGNN モデルの最上位予測は乳房パジェット病 (Mammary Paget Dise
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 乳癌 |
 | 予測新規適応症 | Mammary Paget disease |
 | TxGNN 予測スコア | 0.9969 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 13 件／全 13 件） |
 | 承認番号数 | 13 件（有効 13 件） |
 | 推奨決定 | Proceed with Guardrails |
+
+<!-- review:begin jp-lic-20261201n-tamoxifen-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（ノルバデックス錠10mg）の効能又は効果は「乳癌」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：ノルバデックス錠10mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051598、2026年3月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051598)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-tamoxifen-1 -->
 
 ## この予測が妥当である理由
 
@@ -174,6 +180,7 @@ TxGNN モデルの最上位予測は乳房パジェット病 (Mammary Paget Dise
 |------|------|------|------|
 | 2026-11-06 | 削除：「現在は承認が整理済み」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Soltamox (tamoxifen citrate) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e6ff055-590c-41e6-9530-1fdf04cdbd02) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→乳癌… | 訂正 | [添付文書（効能又は効果）：ノルバデックス錠10mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051598、2026年3月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051598)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

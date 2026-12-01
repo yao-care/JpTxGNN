@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Disopyramide"
 predicted_indications: ["Tourette syndrome", "attention deficit-hyperactivity disorder", "trichotillomania", "attention deficit hyperactivity disorder, inattentive type", "faciodigitogenital syndrome", "specific developmental disorder", "idiopathic neonatal atrial flutter", "chondromyxoid fibroma", "multifocal atrial tachycardia (disease)", "trigeminal nerve neoplasm"]
-last_modified_at: 2026-11-24
-description: "Disopyramide：予測新適応症はトゥレット症候群 (Tourette syndrome)（エビデンスレベル L5）。既存適応症：記載なし（日本の承認情報に適応症テキストが含まれていません）"
+last_modified_at: 2026-12-01
+description: "Disopyramide：予測新適応症はトゥレット症候群 (Tourette syndrome)（エビデンスレベル L5）。既存適応症：他の抗不整脈薬が使用できないか無効の場合の期外収縮、発作性上室性頻脈、心房細動等の不整脈"
 ---
 
 # Disopyramide
@@ -38,20 +38,32 @@ description: "Disopyramide：予測新適応症はトゥレット症候群 (Tour
 
 ## 一言要約
 
-ジソピラミドはクラスIA群の抗不整脈薬（ナトリウムチャネル遮断薬で、抗コリン作用も持つ）です。日本では、今回まとめたデータ上で承認適応症の記載を確認できませんでした。
+ジソピラミドはクラスIA群の抗不整脈薬（ナトリウムチャネル遮断薬で、抗コリン作用も持つ）です。日本での承認適応症（添付文書の効能又は効果）はクイック概要に記載しています。
 TxGNN モデルは**トゥレット症候群 (Tourette syndrome)** に有効である可能性を予測していますが、関連する臨床試験・文献は **0 件**で、モデル予測のみの段階です。
+
+<!-- review:begin jp-lic-20261201n-disopyramide-3 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「日本では、今回まとめたデータ上で承認適応症の記載を確認できませんでした。」でした。訂正：本薬の添付文書には効能又は効果があり、クイック概要の既存適応症に記載しました（jp-lic-20261201n-disopyramide-1）。「日本では、今回まとめたデータ上で承認適応症の記載を確認できませんでした。」は本サイトのデータに適応症の欄がないことを前提にした記述でした（2026-12-01 確認）。出典：[添付文書（効能又は効果）：リスモダンR錠150mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00048847、2024年10月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00048847)；[添付文書（効能又は効果）：リスモダンカプセル100mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00048846、2026年3月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00048846)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-disopyramide-3 -->
 
 ## クイック概要
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 記載なし（日本の承認情報に適応症テキストが含まれていません） |
+| 既存適応症 | 他の抗不整脈薬が使用できないか、又は無効の場合の期外収縮、発作性上室性頻脈、心房細動（カプセル）、頻脈性不整脈（R錠） |
 | 予測新規適応症 | トゥレット症候群 (Tourette syndrome) |
 | TxGNN 予測スコア | 0.9986 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 8 件／全 9 件） |
 | 承認番号数 | 9 件（有効 8 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-disopyramide-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／記載なし（日本の承認情報に適応症テキストが含まれていません）」でした。訂正：添付文書（リスモダンR錠150mg、リスモダンカプセル100mg）の効能又は効果は「他の抗不整脈薬が使用できないか、又は無効の場合の期外収縮、発作性上室性頻脈、心房細動（カプセル）、頻脈性不整脈（R錠）」です。元の記載「記載なし（日本の承認情報に適応症テキストが含まれていません）」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：リスモダンR錠150mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00048847、2024年10月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00048847)；[添付文書（効能又は効果）：リスモダンカプセル100mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00048846、2026年3月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00048846)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-disopyramide-1 -->
 
 ## この予測が妥当である理由
 
@@ -147,6 +159,9 @@ TxGNN モデルは**トゥレット症候群 (Tourette syndrome)** に有効で�
 | 2026-11-17 | 訂正：承認の件数・状態を医薬品マスターの最新収載状況に合わせました | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-11-17 | 表：620004782 は有効ではなく薬価基準から削除済み | プログラム生成の承認情報表に置き換え（元の対応：訂正） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Norpace (disopyramide phosphate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e2aa1642-d262-4520-bc6a-9fd3ad795677) |
+| 2026-12-01 | クイック概要「既存適応症」：記載なし（日本の承認情報に適応症テキストが含まれていません）→他の抗不整脈薬が使用できないか、又は無効の場合の期外収縮、発作性上室性頻脈、心房細動（カプ… | 訂正 | [添付文書（効能又は効果）：リスモダンR錠150mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00048847、2024年10月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00048847)；[添付文書（効能又は効果）：リスモダンカプセル100mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00048846、2026年3月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00048846)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：記載なし（日本の承認情報に適応症テキストが含まれていません）→他の抗不整脈薬が使用できないか無効の場合の期外収縮、発作性上室性頻脈、心房細動等 | 訂正 | [添付文書（効能又は効果）：リスモダンR錠150mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00048847、2024年10月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00048847)；[添付文書（効能又は効果）：リスモダンカプセル100mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00048846、2026年3月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00048846)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | 正文：「日本では、今回まとめたデータ上で承認適応症の記載を確認できま」→「日本での承認適応症（添付文書の効能又は効果）はクイック概要に」 | 訂正 | [添付文書（効能又は効果）：リスモダンR錠150mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00048847、2024年10月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00048847)；[添付文書（効能又は効果）：リスモダンカプセル100mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00048846、2026年3月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00048846)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

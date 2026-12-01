@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Domperidone"
 predicted_indications: ["nephrogenic syndrome of inappropriate antidiuresis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Domperidone：予測新適応症は腎性抗利尿ホルモン不適合分泌症候群 (nephrogenic syndrome of inappropriate antidiuresis)（エビデンスレベル L5）。薬価基準の品目：21 件以上"
 ---
 
@@ -45,13 +45,19 @@ TxGNN モデルは**腎性抗利尿ホルモン不適合分泌症候群 (nephrog
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 慢性胃炎、胃下垂症、胃切除後症候群、抗悪性腫瘍剤又はレボドパ製剤投与時（小児では周期性嘔吐症、上気道感染症、抗悪性腫瘍剤投与時など）の消化器症状（悪心、嘔吐、食欲不振、腹部膨満等） |
 | 予測新規適応症 | 腎性抗利尿ホルモン不適合分泌症候群 (nephrogenic syndrome of inappropriate antidiuresis) |
 | TxGNN 予測スコア | 0.9908 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 20 件以上） |
 | 承認番号数 | 21 件以上 |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-domperidone-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（ナウゼリン錠5、ナウゼリン坐剤10）の効能又は効果は「慢性胃炎、胃下垂症、胃切除後症候群、抗悪性腫瘍剤又はレボドパ製剤投与時（小児では周期性嘔吐症、上気道感染症、抗悪性腫瘍剤投与時など）の消化器症状（悪心、嘔吐、食欲不振、腹部膨満等）」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：ナウゼリン錠5 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00005940、2026年8月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00005940)；[添付文書（効能又は効果）：ナウゼリン坐剤10 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00010661、2026年8月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00010661)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-domperidone-1 -->
 
 ## この予測が妥当である理由
 
@@ -120,6 +126,7 @@ ChEMBL（EMBL-EBI）に登録されている Domperidone の作用機序（非�
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え（2026-11-20 改訂、旧版は記録に保存） | [ChEMBL CHEMBL219916 (domperidone): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL219916) |
 | 2026-12-01 | 「20 件の承認記録のうち、掲載は一部の可能性」→件数を書かず、クイック概要と表を参照 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→慢性胃炎、胃下垂症、胃切除後症候群、抗悪性腫瘍剤又はレボドパ製剤投与時（小児では周期性嘔吐… | 訂正 | [添付文書（効能又は効果）：ナウゼリン錠5 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00005940、2026年8月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00005940)；[添付文書（効能又は効果）：ナウゼリン坐剤10 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00010661、2026年8月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00010661)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

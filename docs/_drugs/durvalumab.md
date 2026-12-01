@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "durvalumab"
 predicted_indications: ["uterine ligament adenocarcinoma", "endocervical carcinoma", "adenoid cystic carcinoma of the cervix uteri", "uterine ligament serous adenocarcinoma", "signet ring cell variant cervical mucinous adenocarcinoma", "intestinal variant cervical mucinous adenocarcinoma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Durvalumab：予測新適応症は子宮靭帯腺癌 (uterine ligament adenocarcinoma)（エビデンスレベル L5）。薬価基準の品目：2 件（現在収載 2 件）"
 ---
 
@@ -45,13 +45,19 @@ TxGNN モデルは**子宮靭帯腺癌 (uterine ligament adenocarcinoma)** に�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 非小細胞肺癌（切除不能な局所進行例の根治的化学放射線療法後の維持療法、切除不能な進行・再発、術前・術後補助療法）、進展型小細胞肺癌、限局型小細胞肺癌の維持療法、切除不能な肝細胞癌、治癒切除不能な胆道癌、進行・再発の子宮体癌、膀胱癌の術前・術後補助療法、高リスク筋層非浸潤性膀胱癌、胃癌の術前・術後補助療法 |
 | 予測新規適応症 | 子宮靭帯腺癌 (uterine ligament adenocarcinoma) |
 | TxGNN 予測スコア | 0.9992 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 2 件／全 2 件） |
 | 承認番号数 | 2 件（有効 2 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-durvalumab-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（イミフィンジ点滴静注120mg）の効能又は効果は「非小細胞肺癌（切除不能な局所進行例の根治的化学放射線療法後の維持療法、切除不能な進行・再発、術前・術後補助療法）、進展型小細胞肺癌、限局型小細胞肺癌の維持療法、切除不能な肝細胞癌、治癒切除不能な胆道癌、進行・再発の子宮体癌、膀胱癌の術前・術後補助療法、高リスク筋層非浸潤性膀胱癌、胃癌の術前・術後補助療法」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：イミフィンジ点滴静注120mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00067624、2026年9月 改訂（第15版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00067624)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-durvalumab-1 -->
 
 ## この予測が妥当である理由
 
@@ -109,11 +115,12 @@ TxGNN モデルは**子宮靭帯腺癌 (uterine ligament adenocarcinoma)** に�
 
 ## 確認記録
 
-以下はこのページの確認記録です。作用機序データがないとする記述を、引用した公式の添付文書の抜粋（非公式訳つき）に置き換えました。モデルの予測、エビデンスレベル、結論は書き換えていません。
+以下はこのページの確認記録です。内容は医薬品マスター（薬価基準収載品目）の収載情報と照合しました。訂正は基本的な事実の記載に限り、モデルの予測、エビデンスレベル、結論は書き換えていません。作用機序データがないとする記述は、引用した公式の添付文書の抜粋（非公式訳つき）に置き換えました。
 
 | 確認日 | 項目 | 対応 | 出典 |
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Imfinzi (durvalumab) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8baba4ea-2855-42fa-9bd9-5a7548d4cec3) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→非小細胞肺癌（切除不能な局所進行例の根治的化学放射線療法後の維持療法、切除不能な進行・再発… | 訂正 | [添付文書（効能又は効果）：イミフィンジ点滴静注120mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00067624、2026年9月 改訂（第15版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00067624)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

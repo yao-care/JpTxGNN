@@ -6,7 +6,7 @@ title: Dapagliflozin
 parent: 既知の用途のみ（新規予測なし）
 nav_order: 86
 monitor_inn: "Dapagliflozin"
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Dapagliflozin: 日本における既知の用途と市場状況。現時点で新たな候補適応症はありません"
 predicted_indications: []
 indication_count: 0
@@ -42,9 +42,15 @@ evidence_level: N/A
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 2型糖尿病／1型糖尿病／慢性心不全（標準的な治療を受けている患者に限る）／慢性腎臓病（末期腎不全又は透析施行中の患者を除く） |
 | 日本市販状況 | 販売中（有効な承認 16 件／全 16 件） |
 | 承認番号数 | 16 件（有効 16 件） |
+
+<!-- review:begin jp-lic-20261201n-dapagliflozin-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（フォシーガ錠5mg）の効能又は効果は「2型糖尿病／1型糖尿病／慢性心不全（標準的な治療を受けている患者に限る）／慢性腎臓病（末期腎不全又は透析施行中の患者を除く）」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：フォシーガ錠5mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00062726、2025年4月 改訂（第7版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00062726)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-dapagliflozin-1 -->
 
 ## 日本市販情報
 
@@ -90,6 +96,7 @@ evidence_level: N/A
 | 確認日 | 項目 | 対応 | 出典 |
 |------|------|------|------|
 | 2026-12-01 | 訂正：622994801 は「取消済み」ではなく有効 | 訂正（2026-12-01 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→2型糖尿病／1型糖尿病／慢性心不全（標準的な治療を受けている患者に限る）／慢性腎臓病（末期… | 訂正 | [添付文書（効能又は効果）：フォシーガ錠5mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00062726、2025年4月 改訂（第7版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00062726)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "atezolizumab"
 predicted_indications: ["uterine ligament adenocarcinoma", "endocervical carcinoma", "adenoid cystic carcinoma of the cervix uteri", "uterine ligament serous adenocarcinoma", "signet ring cell variant cervical mucinous adenocarcinoma", "intestinal variant cervical mucinous adenocarcinoma"]
-last_modified_at: 2026-11-24
-description: "Atezolizumab：予測新適応症は子宮靭帯腺癌（エビデンスレベル L5）。既存適応症：ナレッジグラフ上で記録されている関係：移行上皮癌（承認適応症としては、ライセンス情報から確認できませんでした）"
+last_modified_at: 2026-12-01
+description: "Atezolizumab：予測新適応症は子宮靭帯腺癌（エビデンスレベル L5）。既存適応症：非小細胞肺癌、小細胞肺癌、肝細胞癌、乳癌などの悪性腫瘍"
 ---
 
 # Atezolizumab
@@ -46,13 +46,19 @@ TxGNN モデルは**子宮靭帯腺癌 (uterine ligament adenocarcinoma)** に�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | ナレッジグラフ上で記録されている関係：移行上皮癌（承認適応症としては、ライセンス情報から確認できませんでした） |
+| 既存適応症 | 切除不能な進行・再発の非小細胞肺癌、PD-L1陽性の非小細胞肺癌における術後補助療法、進展型小細胞肺癌、切除不能な胞巣状軟部肉腫、再発又は難治性の節外性NK／T細胞リンパ腫・鼻型、PD-L1陽性のホルモン受容体陰性かつHER2陰性の手術不能又は再発乳癌（840mg）、切除不能な肝細胞癌・切除不能な胸腺癌（1200mg） |
 | 予測新規適応症 | 子宮靭帯腺癌 |
 | TxGNN 予測スコア | 0.9993 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 2 件／全 2 件） |
 | 承認番号数 | 2 件（有効 2 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-atezolizumab-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／ナレッジグラフ上で記録されている関係：移行上皮癌（承認適応症としては、ライセンス情報から確認できませんでした）」でした。訂正：添付文書（テセントリク点滴静注840mg）の効能又は効果は「切除不能な進行・再発の非小細胞肺癌、PD-L1陽性の非小細胞肺癌における術後補助療法、進展型小細胞肺癌、切除不能な胞巣状軟部肉腫、再発又は難治性の節外性NK／T細胞リンパ腫・鼻型、PD-L1陽性のホルモン受容体陰性かつHER2陰性の手術不能又は再発乳癌（840mg）、切除不能な肝細胞癌・切除不能な胸腺癌（1200mg）」です。元の記載「ナレッジグラフ上で記録されている関係：移行上皮癌（承認適応症としては、ライセンス情報から確認できませんでした）」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：テセントリク点滴静注840mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068280、2026年9月 改訂（第15版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068280)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-atezolizumab-1 -->
 
 ## この予測が妥当である理由
 
@@ -85,13 +91,19 @@ TxGNN モデルは**子宮靭帯腺癌 (uterine ligament adenocarcinoma)** に�
 
 <!-- licenses:end -->
 
-上表の品目は単一成分製剤です。承認適応症の文言は、今回の情報では確認できていません。
+上表の品目は単一成分製剤です。承認適応症（添付文書の効能又は効果）はクイック概要に記載しています。
 
 <!-- review:begin jp-lic-20261201s-atezolizumab-1 -->
 
 > **確認による訂正（2026-12-01）**：元の記載は「いずれも単一成分製剤で、有効な承認です。」でした。訂正：承認の件数や状態を書き込んだ記載は、医薬品マスター（薬価基準収載品目）の毎週の更新で変わるため、件数・状態を書かない形に改めました（2026-12-01 確認）。最新の件数と状態はクイック概要と日本市販情報の表にあります。出典：[医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
 
 <!-- review:end jp-lic-20261201s-atezolizumab-1 -->
+
+<!-- review:begin jp-lic-20261201n-atezolizumab-3 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「承認適応症の文言は、今回の情報では確認できていません。」でした。訂正：本薬の添付文書には効能又は効果があり、クイック概要の既存適応症に記載しました（jp-lic-20261201n-atezolizumab-1）。「承認適応症の文言は、今回の情報では確認できていません。」は本サイトのデータに適応症の欄がないことを前提にした記述でした（2026-12-01 確認）。出典：[添付文書（効能又は効果）：テセントリク点滴静注840mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068280、2026年9月 改訂（第15版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068280)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-atezolizumab-3 -->
 
 ## 細胞毒性
 
@@ -133,6 +145,9 @@ TxGNN モデルは**子宮靭帯腺癌 (uterine ligament adenocarcinoma)** に�
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Tecentriq (atezolizumab) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6fa682c9-a312-4932-9831-f286908660ee) |
 | 2026-12-01 | 「いずれも単一成分製剤で、有効な承認です。」→上表の品目は単一成分製剤です。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：ナレッジグラフ上で記録されている関係：移行上皮癌（承認適応症→切除不能な進行・再発の非小細胞肺癌、PD-L1陽性の非小細胞肺癌における術後補助療法、進展… | 訂正 | [添付文書（効能又は効果）：テセントリク点滴静注840mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068280、2026年9月 改訂（第15版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068280)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：ナレッジグラフ上で記録されている関係：移行上皮癌（承認適応症→非小細胞肺癌、小細胞肺癌、肝細胞癌、乳癌などの悪性腫瘍 | 訂正 | [添付文書（効能又は効果）：テセントリク点滴静注840mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068280、2026年9月 改訂（第15版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068280)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | 正文：「承認適応症の文言は、今回の情報では確認できていません。」→「承認適応症（添付文書の効能又は効果）はクイック概要に記載して」 | 訂正 | [添付文書（効能又は効果）：テセントリク点滴静注840mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068280、2026年9月 改訂（第15版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068280)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

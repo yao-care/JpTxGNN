@@ -5,7 +5,7 @@ parent: モデル予測のみ
 nav_order: 334
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "Verapamil"
 predicted_indications: ["obsolete bundle branch block", "malignant hypertensive renal disease", "pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "Braddock syndrome", "periodic paralysis with transient compartment-like syndrome"]
 description: "Verapamil：予測新適応症は閉塞性脚ブロック (obsolete bundle branch block)（エビデンスレベル L5）。薬価基準の品目：10 件（現在収載 9 件）"
@@ -46,13 +46,19 @@ TxGNN モデルは **閉塞性脚ブロック (obsolete bundle branch block)** �
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 内服：頻脈性不整脈（心房細動・粗動、発作性上室性頻拍）、狭心症、心筋梗塞（急性期を除く）、その他の虚血性心疾患／注射：頻脈性不整脈（発作性上室性頻拍、発作性心房細動、発作性心房粗動） |
 | 予測新規適応症 | 閉塞性脚ブロック (obsolete bundle branch block) |
 | TxGNN 予測スコア | 0.9962 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 9 件／全 10 件） |
 | 承認番号数 | 10 件（有効 9 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-verapamil-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（ワソラン錠40mg、ワソラン静注5mg）の効能又は効果は「内服：頻脈性不整脈（心房細動・粗動、発作性上室性頻拍）、狭心症、心筋梗塞（急性期を除く）、その他の虚血性心疾患／注射：頻脈性不整脈（発作性上室性頻拍、発作性心房細動、発作性心房粗動）」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：ワソラン錠40mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00052429、2025年2月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052429)；[添付文書（効能又は効果）：ワソラン静注5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00053077、2025年2月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00053077)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-verapamil-1 -->
 
 ## この予測が妥当である理由
 
@@ -177,6 +183,7 @@ TxGNN モデルは **閉塞性脚ブロック (obsolete bundle branch block)** �
 | 2026-11-06 | 削除：「日本では現在有効な承認がなく、添付文書の安全性情報も未取得のため、先に進める根拠が不足しています」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-06 | 削除：「日本での承認取消の経緯の確認と、投与経路・剤形の適合性評価」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: verapamil hydrochloride prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c7a54ee0-80c0-4c7e-a6a3-cb60142f860c) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→内服：頻脈性不整脈（心房細動・粗動、発作性上室性頻拍）、狭心症、心筋梗塞（急性期を除く）、… | 訂正 | [添付文書（効能又は効果）：ワソラン錠40mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00052429、2025年2月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052429)；[添付文書（効能又は効果）：ワソラン静注5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00053077、2025年2月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00053077)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

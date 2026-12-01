@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "lornoxicam"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "headache disorder", "trigeminal autonomic cephalalgia", "tendinitis", "idiopathic granulomatous myositis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Lornoxicam：予測新適応症は片頭痛 (migraine disorder)（エビデンスレベル L5）。薬価基準の品目：6 件（現在収載 4 件）"
 ---
 
@@ -46,13 +46,19 @@ TxGNN モデルは**片頭痛 (migraine disorder)** に有効である可能性�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 関節リウマチ、変形性関節症、腰痛症、頸肩腕症候群、肩関節周囲炎の消炎・鎮痛／手術後、外傷後及び抜歯後の消炎・鎮痛 |
 | 予測新規適応症 | 片頭痛 (migraine disorder) |
 | TxGNN 予測スコア | 0.9987 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 4 件／全 6 件） |
 | 承認番号数 | 6 件（有効 4 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-lornoxicam-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（ロルカム錠2mg）の効能又は効果は「関節リウマチ、変形性関節症、腰痛症、頸肩腕症候群、肩関節周囲炎の消炎・鎮痛／手術後、外傷後及び抜歯後の消炎・鎮痛」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：ロルカム錠2mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00047421、2025年5月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00047421)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-lornoxicam-1 -->
 
 ## この予測が妥当である理由
 
@@ -108,6 +114,18 @@ TxGNN モデルは**片頭痛 (migraine disorder)** に有効である可能性�
 - 添付文書に基づく警告・禁忌の整理
 - 詳細な作用機序データ（MOA）の補充
 - 日本の経口剤形（静注製剤は国内の剤形一覧にありません）での適用可能性の検討
+
+<!-- review:begin log -->
+
+## 確認記録
+
+以下はこのページの確認記録です。内容は医薬品マスター（薬価基準収載品目）の収載情報と照合しました。訂正は基本的な事実の記載に限り、モデルの予測、エビデンスレベル、結論は書き換えていません。
+
+| 確認日 | 項目 | 対応 | 出典 |
+|------|------|------|------|
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→関節リウマチ、変形性関節症、腰痛症、頸肩腕症候群、肩関節周囲炎の消炎・鎮痛／手術後、外傷後… | 訂正 | [添付文書（効能又は効果）：ロルカム錠2mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00047421、2025年5月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00047421)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+
+<!-- review:end log -->
 
 ## 免責事項
 

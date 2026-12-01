@@ -5,7 +5,7 @@ parent: モデル予測のみ
 nav_order: 138
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "Flurbiprofen"
 predicted_indications: ["acromesomelic dysplasia, Hunter-Thompson type", "brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "brachyolmia-amelogenesis imperfecta syndrome", "myosclerosis", "brachyolmia", "pseudoachondroplasia", "hypermobility of coccyx"]
 description: "Flurbiprofen：予測新適応症は先端中間肢異形成症 ハンター・トンプソン型 (acromesomelic dysplasia, Hunter-Thompson type)（エビデンスレベル L5）。薬価基準の品目：14 件（現在収載 10 件）"
@@ -51,13 +51,19 @@ TxGNN モデルは **先端中間肢異形成症 ハンター・トンプソン�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 内服：関節リウマチ、変形性関節症、腰痛症、歯髄炎、歯根膜炎の鎮痛・消炎、抜歯ならびに歯科領域における小手術後の鎮痛・消炎／貼付：変形性関節症、肩関節周囲炎、腱・腱鞘炎、腱周囲炎、上腕骨上顆炎、筋肉痛、外傷後の腫脹・疼痛の鎮痛・消炎 |
 | 予測新規適応症 | 先端中間肢異形成症 ハンター・トンプソン型 (acromesomelic dysplasia, Hunter-Thompson type) |
 | TxGNN 予測スコア | 0.9999 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 10 件／全 14 件） |
 | 承認番号数 | 14 件（有効 10 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-flurbiprofen-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（フロベン錠40、ヤクバンテープ20mg）の効能又は効果は「内服：関節リウマチ、変形性関節症、腰痛症、歯髄炎、歯根膜炎の鎮痛・消炎、抜歯ならびに歯科領域における小手術後の鎮痛・消炎／貼付：変形性関節症、肩関節周囲炎、腱・腱鞘炎、腱周囲炎、上腕骨上顆炎、筋肉痛、外傷後の腫脹・疼痛の鎮痛・消炎」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：フロベン錠40 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00053969、2024年10月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00053969)；[添付文書（効能又は効果）：ヤクバンテープ20mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00058133、2024年10月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00058133)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-flurbiprofen-1 -->
 
 ## この予測が妥当である理由
 
@@ -137,6 +143,7 @@ TxGNN モデルは **先端中間肢異形成症 ハンター・トンプソン�
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Lurbiro (flurbiprofen) prescribing information, IPG Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7ebf7427-eaae-4035-a6b2-0ea6381e8763) |
 | 2026-11-24 | 訂正：フルルビプロフェンの承認はテープ剤だけではない | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-11-24 | 訂正：日本の剤形はテープ剤だけではない（パップ剤・経口錠もある） | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→内服：関節リウマチ、変形性関節症、腰痛症、歯髄炎、歯根膜炎の鎮痛・消炎、抜歯ならびに歯科領… | 訂正 | [添付文書（効能又は効果）：フロベン錠40 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00053969、2024年10月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00053969)；[添付文書（効能又は効果）：ヤクバンテープ20mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00058133、2024年10月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00058133)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

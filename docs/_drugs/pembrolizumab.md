@@ -5,7 +5,7 @@ parent: モデル予測のみ
 nav_order: 238
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "Pembrolizumab"
 predicted_indications: ["fibromatosis, gingival", "inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia", "hamartoma of lung", "fibroma of lung", "lung benign neoplasm", "ovarioleukodystrophy", "lung germ cell tumor", "pulmonary sulcus neoplasm", "Leukomelanoderma-infantilism-intellectual disability-hypodontia-hypotrichosis syndrome"]
 description: "Pembrolizumab：予測新適応症は歯肉線維腫症 (fibromatosis, gingival)（エビデンスレベル L5）。薬価基準の品目：1 件（現在収載 1 件）"
@@ -45,13 +45,19 @@ TxGNN モデルは**歯肉線維腫症 (Fibromatosis, Gingival)** に有効で�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 悪性黒色腫、非小細胞肺癌、古典的ホジキンリンパ腫、尿路上皮癌、MSI-High又はTMB-Highを有する固形癌、腎細胞癌、頭頸部癌、食道癌、MSI-Highを有する結腸・直腸癌、ホルモン受容体陰性かつHER2陰性の乳癌、子宮体癌、子宮頸癌、原発性縦隔大細胞型B細胞リンパ腫、胃癌、胆道癌、悪性胸膜中皮腫、白金系抗悪性腫瘍剤抵抗性の再発卵巣癌（病期・治療ラインの条件付き） |
 | 予測新規適応症 | 歯肉線維腫症 (fibromatosis, gingival) |
 | TxGNN 予測スコア | 0.9940 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 1 件／全 1 件） |
 | 承認番号数 | 1 件（有効 1 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-pembrolizumab-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（キイトルーダ点滴静注100mg）の効能又は効果は「悪性黒色腫、非小細胞肺癌、古典的ホジキンリンパ腫、尿路上皮癌、MSI-High又はTMB-Highを有する固形癌、腎細胞癌、頭頸部癌、食道癌、MSI-Highを有する結腸・直腸癌、ホルモン受容体陰性かつHER2陰性の乳癌、子宮体癌、子宮頸癌、原発性縦隔大細胞型B細胞リンパ腫、胃癌、胆道癌、悪性胸膜中皮腫、白金系抗悪性腫瘍剤抵抗性の再発卵巣癌（病期・治療ラインの条件付き）」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：キイトルーダ点滴静注100mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068708、2026年9月 改訂（第28版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068708)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-pembrolizumab-1 -->
 
 ## この予測が妥当である理由
 
@@ -119,6 +125,7 @@ TxGNN モデルは**歯肉線維腫症 (Fibromatosis, Gingival)** に有効で�
 | 確認日 | 項目 | 対応 | 出典 |
 |------|------|------|------|
 | 2026-11-06 | 削除：「また、日本の承認は取消済みで、添付文書ベースの安全性情報も未確認です」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→悪性黒色腫、非小細胞肺癌、古典的ホジキンリンパ腫、尿路上皮癌、MSI-High又はTMB-… | 訂正 | [添付文書（効能又は効果）：キイトルーダ点滴静注100mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068708、2026年9月 改訂（第28版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068708)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

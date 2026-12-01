@@ -7,7 +7,7 @@ evidence_level: L3
 indication_count: 4
 monitor_inn: "Oxaliplatin"
 predicted_indications: ["malignant pleural mesothelioma", "malignant epithelioid mesothelioma", "sarcomatoid mesothelioma", "malignant visceral pleura tumor"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Oxaliplatin：予測新適応症は悪性胸膜中皮腫 (malignant pleural mesothelioma)（エビデンスレベル L3）。薬価基準の品目：26 件（現在収載 24 件）"
 ---
 
@@ -46,13 +46,19 @@ TxGNN モデルは**悪性胸膜中皮腫 (Malignant Pleural Mesothelioma)** に
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 治癒切除不能な進行・再発の結腸・直腸癌／結腸癌における術後補助療法／治癒切除不能な膵癌／胃癌／小腸癌 |
 | 予測新規適応症 | 悪性胸膜中皮腫 (malignant pleural mesothelioma) |
 | TxGNN 予測スコア | 0.9968 |
 | エビデンスレベル | L3 |
 | 日本市販状況 | 販売中（有効な承認 24 件／全 26 件） |
 | 承認番号数 | 26 件（有効 24 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-oxaliplatin-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（エルプラット点滴静注液50mg）の効能又は効果は「治癒切除不能な進行・再発の結腸・直腸癌／結腸癌における術後補助療法／治癒切除不能な膵癌／胃癌／小腸癌」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：エルプラット点滴静注液50mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00061271、2025年9月 改訂（第6版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00061271)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-oxaliplatin-1 -->
 
 ※エビデンスレベルは、判定ルールに基づき L3 としました。完了した RCT はなく、第 II 相の単群試験と観察研究・レビューが中心です。データ上のスコアリングは L2 ですが、完了した Phase 2/3 の RCT は確認できないため、より保守的に判定しています。
 
@@ -157,6 +163,7 @@ TxGNN モデルは**悪性胸膜中皮腫 (Malignant Pleural Mesothelioma)** に
 | 2026-11-06 | 削除：「日本ではすべての承認が取消となっており、添付文書の警告・禁忌データも未確認のため、安全性評価に進める状態ではありません」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-17 | 表：671932301 は有効ではなく薬価基準から削除済み | プログラム生成の承認情報表に置き換え（元の対応：訂正） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: oxaliplatin prescribing information, Gland Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6f89dc3-a594-4b5b-8728-272e20c1ecb5) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→治癒切除不能な進行・再発の結腸・直腸癌／結腸癌における術後補助療法／治癒切除不能な膵癌／胃… | 訂正 | [添付文書（効能又は効果）：エルプラット点滴静注液50mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00061271、2025年9月 改訂（第6版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00061271)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

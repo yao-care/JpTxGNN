@@ -5,7 +5,7 @@ parent: 高エビデンスレベル
 nav_order: 287
 evidence_level: L2
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "Sucralfate"
 predicted_indications: ["duodenogastric reflux", "duodenal obstruction"]
 description: "Sucralfate：予測新適応症は十二指腸胃逆流 (duodenogastric reflux)（エビデンスレベル L2）。薬価基準の品目：7 件（現在収載 5 件）"
@@ -45,13 +45,19 @@ TxGNN モデルは**十二指腸胃逆流 (duodenogastric reflux)** に有効で
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 胃潰瘍、十二指腸潰瘍／急性胃炎、慢性胃炎の急性増悪期の胃粘膜病変（びらん、出血、発赤、浮腫）の改善 |
 | 予測新規適応症 | 十二指腸胃逆流 (duodenogastric reflux) |
 | TxGNN 予測スコア | 0.9937 |
 | エビデンスレベル | L2 |
 | 日本市販状況 | 販売中（有効な承認 5 件／全 7 件） |
 | 承認番号数 | 7 件（有効 5 件） |
 | 推奨決定 | Proceed with Guardrails |
+
+<!-- review:begin jp-lic-20261201n-sucralfate-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（アルサルミン内用液10％）の効能又は効果は「胃潰瘍、十二指腸潰瘍／急性胃炎、慢性胃炎の急性増悪期の胃粘膜病変（びらん、出血、発赤、浮腫）の改善」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：アルサルミン内用液10％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00054923、2024年3月 改訂（第1版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054923)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-sucralfate-1 -->
 
 ## この予測が妥当である理由
 
@@ -158,6 +164,7 @@ TxGNN モデルは**十二指腸胃逆流 (duodenogastric reflux)** に有効で
 | 2026-11-17 | 訂正：承認の件数・状態を医薬品マスターの最新収載状況に合わせました | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-11-17 | 訂正：承認の件数・状態を医薬品マスターの最新収載状況に合わせました | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Sucralfate Oral Suspension (sucralfate) prescribing information, Glenmark Pharmaceuticals Inc., USA](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e595c2a-edd0-43f7-a2db-69553b9557d9) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→胃潰瘍、十二指腸潰瘍／急性胃炎、慢性胃炎の急性増悪期の胃粘膜病変（びらん、出血、発赤、浮腫… | 訂正 | [添付文書（効能又は効果）：アルサルミン内用液10％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00054923、2024年3月 改訂（第1版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054923)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

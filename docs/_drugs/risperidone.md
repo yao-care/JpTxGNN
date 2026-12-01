@@ -5,7 +5,7 @@ parent: モデル予測のみ
 nav_order: 267
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "Risperidone"
 predicted_indications: ["gaze palsy, familial horizontal, with progressive scoliosis", "amelocerebrohypohidrotic syndrome", "Phelan-McDermid syndrome", "trichotillomania"]
 description: "Risperidone：予測新適応症は進行性側弯を伴う家族性水平注視麻痺 (gaze palsy, familial horizontal, with progressive scoliosis)（エビデンスレベル L5）。薬価基準の品目：20 件以上"
@@ -46,13 +46,19 @@ TxGNN モデルは **進行性側弯を伴う家族性水平注視麻痺 (gaze p
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 統合失調症／小児期の自閉スペクトラム症に伴う易刺激性（錠1mg・2mg、細粒等） |
 | 予測新規適応症 | 進行性側弯を伴う家族性水平注視麻痺 (gaze palsy, familial horizontal, with progressive scoliosis) |
 | TxGNN 予測スコア | 0.9976 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 20 件以上） |
 | 承認番号数 | 20 件以上 |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-risperidone-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（リスパダール錠1mg、リスパダールコンスタ筋注用25mg）の効能又は効果は「統合失調症／小児期の自閉スペクトラム症に伴う易刺激性（錠1mg・2mg、細粒等）」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：リスパダール錠1mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00049728、2025年1月 改訂（第5版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00049728)；[添付文書（効能又は効果）：リスパダールコンスタ筋注用25mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00056941、2024年10月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00056941)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-risperidone-1 -->
 
 ## この予測が妥当である理由
 
@@ -107,6 +113,18 @@ TxGNN モデルは **進行性側弯を伴う家族性水平注視麻痺 (gaze p
 - 詳細な作用機序データの補充
 - 添付文書に基づく警告・禁忌の整理
 - 上記が整うまでは、優先度を上げずに保留とします。
+
+<!-- review:begin log -->
+
+## 確認記録
+
+以下はこのページの確認記録です。内容は医薬品マスター（薬価基準収載品目）の収載情報と照合しました。訂正は基本的な事実の記載に限り、モデルの予測、エビデンスレベル、結論は書き換えていません。
+
+| 確認日 | 項目 | 対応 | 出典 |
+|------|------|------|------|
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→統合失調症／小児期の自閉スペクトラム症に伴う易刺激性（錠1mg・2mg、細粒等）… | 訂正 | [添付文書（効能又は効果）：リスパダール錠1mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00049728、2025年1月 改訂（第5版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00049728)；[添付文書（効能又は効果）：リスパダールコンスタ筋注用25mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00056941、2024年10月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00056941)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+
+<!-- review:end log -->
 
 ## 免責事項
 

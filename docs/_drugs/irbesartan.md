@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "irbesartan"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Irbesartan：予測新適応症は悪性高血圧性腎疾患 (malignant hypertensive renal disease)（エビデンスレベル L5）。薬価基準の品目：20 件以上"
 ---
 
@@ -45,13 +45,19 @@ TxGNN モデルは **悪性高血圧性腎疾患 (malignant hypertensive renal d
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 高血圧症 |
 | 予測新規適応症 | 悪性高血圧性腎疾患 (malignant hypertensive renal disease) |
 | TxGNN 予測スコア | 0.9931 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 20 件以上） |
 | 承認番号数 | 20 件以上 |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-irbesartan-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（アバプロ錠50mg）の効能又は効果は「高血圧症」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：アバプロ錠50mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00061386、2026年4月 改訂（第7版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00061386)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-irbesartan-1 -->
 
 ## この予測が妥当である理由
 
@@ -112,11 +118,12 @@ AT1 受容体の遮断は、血圧を下げるだけでなく、アンジオテ�
 
 ## 確認記録
 
-以下はこのページの確認記録です。作用機序データがないとする記述を、引用した公式の添付文書の抜粋（非公式訳つき）に置き換えました。モデルの予測、エビデンスレベル、結論は書き換えていません。
+以下はこのページの確認記録です。内容は医薬品マスター（薬価基準収載品目）の収載情報と照合しました。訂正は基本的な事実の記載に限り、モデルの予測、エビデンスレベル、結論は書き換えていません。作用機序データがないとする記述は、引用した公式の添付文書の抜粋（非公式訳つき）に置き換えました。
 
 | 確認日 | 項目 | 対応 | 出典 |
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Avapro (irbesartan) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7885b2a8-be4e-48ab-8113-4e6ab791eb98) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→高血圧症… | 訂正 | [添付文書（効能又は効果）：アバプロ錠50mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00061386、2026年4月 改訂（第7版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00061386)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

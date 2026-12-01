@@ -5,7 +5,7 @@ parent: 中エビデンスレベル
 nav_order: 21
 evidence_level: L3
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "Alprazolam"
 predicted_indications: ["insomnia (disease)", "benign paroxysmal torticollis of infancy"]
 description: "Alprazolam：予測新適応症は不眠症 (insomnia (disease))（エビデンスレベル L3）。薬価基準の品目：14 件（現在収載 12 件）"
@@ -46,13 +46,19 @@ TxGNN モデルは**不眠症 (insomnia (disease))** に有効である可能性
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 心身症（胃・十二指腸潰瘍、過敏性腸症候群、自律神経失調症）における身体症候並びに不安・緊張・抑うつ・睡眠障害 |
 | 予測新規適応症 | 不眠症 (insomnia (disease)) |
 | TxGNN 予測スコア | 0.9981 |
 | エビデンスレベル | L3 |
 | 日本市販状況 | 販売中（有効な承認 12 件／全 14 件） |
 | 承認番号数 | 14 件（有効 12 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-alprazolam-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（コンスタン0.4mg錠）の効能又は効果は「心身症（胃・十二指腸潰瘍、過敏性腸症候群、自律神経失調症）における身体症候並びに不安・緊張・抑うつ・睡眠障害」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：コンスタン0.4mg錠 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00003152、2025年9月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00003152)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-alprazolam-1 -->
 
 ## この予測が妥当である理由
 
@@ -132,6 +138,7 @@ TxGNN モデルは**不眠症 (insomnia (disease))** に有効である可能性
 |------|------|------|------|
 | 2026-11-17 | 訂正：承認の件数・状態を医薬品マスターの最新収載状況に合わせました | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Alprazolam Xr (alprazolam) prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1338d1c9-7c75-42ed-95f3-9eb1b6fc51d3) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→心身症（胃・十二指腸潰瘍、過敏性腸症候群、自律神経失調症）における身体症候並びに不安・緊張… | 訂正 | [添付文書（効能又は効果）：コンスタン0.4mg錠 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00003152、2025年9月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00003152)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

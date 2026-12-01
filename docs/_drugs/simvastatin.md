@@ -5,7 +5,7 @@ parent: モデル予測のみ
 nav_order: 282
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "Simvastatin"
 predicted_indications: ["brain stem infarction", "cholesterol-ester transfer protein deficiency", "HIV infectious disease", "ABri amyloidosis", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
 description: "Simvastatin：予測新適応症はBrain stem infarction（エビデンスレベル L5）。薬価基準の品目：22 件以上"
@@ -46,13 +46,19 @@ description: "Simvastatin：予測新適応症はBrain stem infarction（エビ�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 高脂血症、家族性高コレステロール血症 |
 | 予測新規適応症 | Brain stem infarction |
 | TxGNN 予測スコア | 0.9941 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 16 件以上） |
 | 承認番号数 | 22 件以上 |
 | 推奨決定 | Proceed with Guardrails |
+
+<!-- review:begin jp-lic-20261201n-simvastatin-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（リポバス錠5）の効能又は効果は「高脂血症、家族性高コレステロール血症」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：リポバス錠5 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00048540、2026年9月 改訂（第7版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00048540)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-simvastatin-1 -->
 
 ## この予測が妥当である理由
 
@@ -147,6 +153,7 @@ description: "Simvastatin：予測新適応症はBrain stem infarction（エビ�
 |------|------|------|------|
 | 2026-11-06 | 削除：「取消済みのため」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Zocor (simvastatin) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8f55d5de-5a4f-4a39-8c84-c53976dd6af9) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→高脂血症、家族性高コレステロール血症… | 訂正 | [添付文書（効能又は効果）：リポバス錠5 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00048540、2026年9月 改訂（第7版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00048540)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

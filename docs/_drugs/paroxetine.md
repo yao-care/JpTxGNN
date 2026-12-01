@@ -5,7 +5,7 @@ parent: モデル予測のみ
 nav_order: 236
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "Paroxetine"
 predicted_indications: ["Ohdo syndrome and variants"]
 description: "Paroxetine：予測新適応症はOhdo 症候群および類縁疾患 (Ohdo syndrome and variants)（エビデンスレベル L5）。薬価基準の品目：22 件以上"
@@ -45,13 +45,19 @@ TxGNN モデルは最上位の予測として **Ohdo 症候群および類縁疾
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | うつ病・うつ状態／パニック障害／強迫性障害／社会不安障害／外傷後ストレス障害（製剤により異なる） |
 | 予測新規適応症 | Ohdo 症候群および類縁疾患 (Ohdo syndrome and variants) |
 | TxGNN 予測スコア | 0.9911 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 20 件以上） |
 | 承認番号数 | 22 件以上 |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-paroxetine-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（パキシルCR錠6.25mg、パロキセチン錠5mg「明治」）の効能又は効果は「うつ病・うつ状態／パニック障害／強迫性障害／社会不安障害／外傷後ストレス障害（製剤により異なる）」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：パキシルCR錠6.25mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00067871、2025年12月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00067871)；[添付文書（効能又は効果）：パロキセチン錠5mg「明治」 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00060582、2025年7月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00060582)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-paroxetine-1 -->
 
 ※最上位候補（Ohdo 症候群）のみの評価です。他の候補の評価は「結論と次のステップ」に示します。
 
@@ -152,6 +158,7 @@ TxGNN モデルは最上位の予測として **Ohdo 症候群および類縁疾
 | 2026-11-06 | 削除：「取り消された」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-06 | 削除：「取り消し理由と」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Paxil Cr (paroxetine hydrochloride) prescribing information, Apotex Corp](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=483bd97f-c4d0-4e23-aaa8-6334f4471e0c) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→うつ病・うつ状態／パニック障害／強迫性障害／社会不安障害／外傷後ストレス障害（製剤により異… | 訂正 | [添付文書（効能又は効果）：パキシルCR錠6.25mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00067871、2025年12月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00067871)；[添付文書（効能又は効果）：パロキセチン錠5mg「明治」 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00060582、2025年7月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00060582)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

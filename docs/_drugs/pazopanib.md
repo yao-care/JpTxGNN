@@ -5,7 +5,7 @@ parent: 高エビデンスレベル
 nav_order: 237
 evidence_level: L2
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "Pazopanib"
 predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "heart fibrosarcoma", "fibroblastic neoplasm", "kidney fibrosarcoma", "dermatofibrosarcoma protuberans"]
 description: "Pazopanib：予測新適応症は脂肪肉腫 (liposarcoma)（エビデンスレベル L2）。薬価基準の品目：1 件（現在収載 1 件）"
@@ -52,13 +52,19 @@ TxGNN モデルは**脂肪肉腫 (liposarcoma)** に有効である可能性を�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 悪性軟部腫瘍／根治切除不能又は転移性の腎細胞癌 |
 | 予測新規適応症 | 脂肪肉腫 (liposarcoma) |
 | TxGNN 予測スコア | 0.9959 |
 | エビデンスレベル | L2 |
 | 日本市販状況 | 販売中（有効な承認 1 件／全 1 件） |
 | 承認番号数 | 1 件（有効 1 件） |
 | 推奨決定 | Proceed with Guardrails |
+
+<!-- review:begin jp-lic-20261201n-pazopanib-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（ヴォトリエント錠200mg）の効能又は効果は「悪性軟部腫瘍／根治切除不能又は転移性の腎細胞癌」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：ヴォトリエント錠200mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00060782、2024年2月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00060782)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-pazopanib-1 -->
 
 ## この予測が妥当である理由
 
@@ -147,6 +153,7 @@ TxGNN モデルは**脂肪肉腫 (liposarcoma)** に有効である可能性を�
 | 確認日 | 項目 | 対応 | 出典 |
 |------|------|------|------|
 | 2026-12-01 | 「で、日本では「ヴォトリエント錠200mg」として市販されています。」→で、日本の品目は「ヴォトリエント錠200mg」です（状態はクイック概要と日本市販情報の表にありま… | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→悪性軟部腫瘍／根治切除不能又は転移性の腎細胞癌… | 訂正 | [添付文書（効能又は効果）：ヴォトリエント錠200mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00060782、2024年2月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00060782)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

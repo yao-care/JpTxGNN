@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "Famotidine"
 predicted_indications: ["duodenal obstruction", "abnormality of glucagon secretion", "multiple endocrine neoplasia", "acne (disease)"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Famotidine：予測新適応症は十二指腸閉塞 (duodenal obstruction)（エビデンスレベル L5）。薬価基準の品目：20 件以上"
 ---
 
@@ -45,13 +45,19 @@ TxGNN モデルは**十二指腸閉塞 (duodenal obstruction)** に有効であ�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 内服：胃潰瘍、十二指腸潰瘍、吻合部潰瘍、上部消化管出血、逆流性食道炎、Zollinger-Ellison症候群、急性胃炎・慢性胃炎の急性増悪期の胃粘膜病変の改善／注射：上部消化管出血、Zollinger-Ellison症候群、侵襲ストレスによる上部消化管出血の抑制、麻酔前投薬 |
 | 予測新規適応症 | 十二指腸閉塞 (duodenal obstruction) |
 | TxGNN 予測スコア | 0.9999 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 16 件以上） |
 | 承認番号数 | 20 件以上 |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-famotidine-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（ガスターD錠10mg、ファモチジン注射用10mg「タカタ」）の効能又は効果は「内服：胃潰瘍、十二指腸潰瘍、吻合部潰瘍、上部消化管出血、逆流性食道炎、Zollinger-Ellison症候群、急性胃炎・慢性胃炎の急性増悪期の胃粘膜病変の改善／注射：上部消化管出血、Zollinger-Ellison症候群、侵襲ストレスによる上部消化管出血の抑制、麻酔前投薬」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：ガスターD錠10mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00046278、2026年9月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00046278)；[添付文書（効能又は効果）：ファモチジン注射用10mg「タカタ」 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00060034、2023年11月 改訂（第1版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00060034)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-famotidine-1 -->
 
 ## この予測が妥当である理由
 
@@ -113,11 +119,12 @@ TxGNN モデルは**十二指腸閉塞 (duodenal obstruction)** に有効であ�
 
 ## 確認記録
 
-以下はこのページの確認記録です。作用機序データがないとする記述を、引用した公式の添付文書の抜粋（非公式訳つき）に置き換えました。モデルの予測、エビデンスレベル、結論は書き換えていません。
+以下はこのページの確認記録です。内容は医薬品マスター（薬価基準収載品目）の収載情報と照合しました。訂正は基本的な事実の記載に限り、モデルの予測、エビデンスレベル、結論は書き換えていません。作用機序データがないとする記述は、引用した公式の添付文書の抜粋（非公式訳つき）に置き換えました。
 
 | 確認日 | 項目 | 対応 | 出典 |
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Pepcid (famotidine) prescribing information, Bausch Health US LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a06502d9-7903-4f37-833e-e5763d502def) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→内服：胃潰瘍、十二指腸潰瘍、吻合部潰瘍、上部消化管出血、逆流性食道炎、Zollinger-… | 訂正 | [添付文書（効能又は効果）：ガスターD錠10mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00046278、2026年9月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00046278)；[添付文書（効能又は効果）：ファモチジン注射用10mg「タカタ」 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00060034、2023年11月 改訂（第1版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00060034)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

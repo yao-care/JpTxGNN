@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Morphine"
 predicted_indications: ["myofascial pain syndrome", "manic bipolar affective disorder", "Tourette syndrome", "restless legs syndrome", "attention deficit hyperactivity disorder, inattentive type", "migraine disorder", "trichotillomania", "methemoglobinemia", "migraine with brainstem aura", "specific developmental disorder"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Morphine：予測新適応症は筋筋膜性疼痛症候群 (myofascial pain syndrome)（エビデンスレベル L5）。薬価基準の品目：34 件以上"
 ---
 
@@ -45,13 +45,19 @@ TxGNN モデルは**筋筋膜性疼痛症候群 (myofascial pain syndrome)** に
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 内服・坐剤：激しい疼痛を伴う各種癌における鎮痛／注射：激しい疼痛時における鎮痛・鎮静、激しい咳嗽発作における鎮咳、激しい下痢症状の改善及び手術後等の腸管蠕動運動の抑制、麻酔前投薬・麻酔の補助、中等度から高度の疼痛を伴う各種癌における鎮痛 |
 | 予測新規適応症 | 筋筋膜性疼痛症候群 (myofascial pain syndrome) |
 | TxGNN 予測スコア | 0.9975 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 32 件以上） |
 | 承認番号数 | 34 件以上 |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-morphine-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（MSコンチン錠10mg、モルヒネ塩酸塩注射液10mg「シオノギ」、アンペック坐剤10mg）の効能又は効果は「内服・坐剤：激しい疼痛を伴う各種癌における鎮痛／注射：激しい疼痛時における鎮痛・鎮静、激しい咳嗽発作における鎮咳、激しい下痢症状の改善及び手術後等の腸管蠕動運動の抑制、麻酔前投薬・麻酔の補助、中等度から高度の疼痛を伴う各種癌における鎮痛」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：MSコンチン錠10mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00002419、2024年11月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00002419)；[添付文書（効能又は効果）：モルヒネ塩酸塩注射液10mg「シオノギ」 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00056427、2024年11月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00056427)；[添付文書（効能又は効果）：アンペック坐剤10mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00045314、2024年11月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00045314)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-morphine-1 -->
 
 ## この予測が妥当である理由
 
@@ -117,11 +123,12 @@ TxGNN モデルは**筋筋膜性疼痛症候群 (myofascial pain syndrome)** に
 
 ## 確認記録
 
-以下はこのページの確認記録です。作用機序データがないとする記述を、引用した公式の添付文書の抜粋（非公式訳つき）に置き換えました。モデルの予測、エビデンスレベル、結論は書き換えていません。
+以下はこのページの確認記録です。内容は医薬品マスター（薬価基準収載品目）の収載情報と照合しました。訂正は基本的な事実の記載に限り、モデルの予測、エビデンスレベル、結論は書き換えていません。作用機序データがないとする記述は、引用した公式の添付文書の抜粋（非公式訳つき）に置き換えました。
 
 | 確認日 | 項目 | 対応 | 出典 |
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Ms Contin (morphine sulfate) prescribing information, Rhodes Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c354b3bf-86c0-4bb8-8b1f-be2164942698) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→内服・坐剤：激しい疼痛を伴う各種癌における鎮痛／注射：激しい疼痛時における鎮痛・鎮静、激し… | 訂正 | [添付文書（効能又は効果）：MSコンチン錠10mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00002419、2024年11月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00002419)；[添付文書（効能又は効果）：モルヒネ塩酸塩注射液10mg「シオノギ」 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00056427、2024年11月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00056427)；[添付文書（効能又は効果）：アンペック坐剤10mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00045314、2024年11月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00045314)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

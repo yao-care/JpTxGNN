@@ -5,7 +5,7 @@ parent: モデル予測のみ
 nav_order: 29
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "Aripiprazole"
 predicted_indications: ["gaze palsy, familial horizontal, with progressive scoliosis", "Phelan-McDermid syndrome", "amelocerebrohypohidrotic syndrome", "distal 17p13.3 microdeletion syndrome", "trichotillomania", "Malan overgrowth syndrome", "retinal dystrophy with or without extraocular anomalies", "hydranencephaly (disease)"]
 description: "Aripiprazole：予測新適応症はGaze palsy, familial horizontal, with progressive scoliosis（エビデンスレベル L5）。薬価基準の品目：22 件以上"
@@ -45,13 +45,19 @@ description: "Aripiprazole：予測新適応症はGaze palsy, familial horizonta
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 統合失調症／双極性障害における躁症状の改善／うつ病・うつ状態（既存治療で十分な効果が認められない場合に限る）／小児期の自閉スペクトラム症に伴う易刺激性 |
 | 予測新規適応症 | Gaze palsy, familial horizontal, with progressive scoliosis |
 | TxGNN 予測スコア | 0.9960 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 21 件以上） |
 | 承認番号数 | 22 件以上 |
 | 推奨決定 | Proceed with Guardrails |
+
+<!-- review:begin jp-lic-20261201n-aripiprazole-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（エビリファイ錠1mg）の効能又は効果は「統合失調症／双極性障害における躁症状の改善／うつ病・うつ状態（既存治療で十分な効果が認められない場合に限る）／小児期の自閉スペクトラム症に伴う易刺激性」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：エビリファイ錠1mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00066520、2025年12月 改訂（第6版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00066520)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-aripiprazole-1 -->
 
 ## この予測が妥当である理由
 
@@ -159,6 +165,7 @@ description: "Aripiprazole：予測新適応症はGaze palsy, familial horizonta
 |------|------|------|------|
 | 2026-11-06 | 削除：「現在有効な日本の承認がないため、販売状況と承認の現状を確認すること」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-12-01 | 「日本では販売されており、有効な承認が 20 件あります。」→件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→統合失調症／双極性障害における躁症状の改善／うつ病・うつ状態（既存治療で十分な効果が認めら… | 訂正 | [添付文書（効能又は効果）：エビリファイ錠1mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00066520、2025年12月 改訂（第6版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00066520)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

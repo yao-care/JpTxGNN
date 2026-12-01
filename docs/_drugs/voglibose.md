@@ -5,7 +5,7 @@ parent: モデル予測のみ
 nav_order: 339
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "Voglibose"
 predicted_indications: ["hypotrichosis simplex of the scalp", "congenital hypotrichosis milia", "autoimmune oophoritis", "diffuse alopecia areata", "IDDM 1", "Wolman disease with hypolipoproteinemia and acanthocytosis", "familial apolipoprotein C-II deficiency", "cholesteryl ester storage disease", "opsismodysplasia"]
 description: "Voglibose：予測新適応症は頭皮の単純性乏毛症 (hypotrichosis simplex of the scalp)（スコア第1位）。エビデンスのある代表候補は1型糖尿病 (hypotrichosis simplex of the scalp)（エビデンスレベル L5）。薬価基準の品目：21 件以上"
@@ -46,13 +46,19 @@ TxGNN モデルの予測スコア第1位は**頭皮の単純性乏毛症 (hypotr
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 糖尿病の食後過血糖の改善（食事療法・運動療法等で十分な効果が得られない場合に限る）／耐糖能異常における2型糖尿病の発症抑制（0.2mg製剤のみ） |
 | 予測新規適応症 | 頭皮の単純性乏毛症 (hypotrichosis simplex of the scalp)（スコア第1位）。エビデンスのある代表候補は1型糖尿病 (hypotrichosis simplex of the scalp) |
 | TxGNN 予測スコア | 0.9986 |
 | エビデンスレベル | L5（乏毛症）／L3（1型糖尿病） |
 | 日本市販状況 | 販売中（有効な承認 17 件以上） |
 | 承認番号数 | 21 件以上 |
 | 推奨決定 | Hold（乏毛症）／Hold（1型糖尿病は研究課題として位置づけ） |
+
+<!-- review:begin jp-lic-20261201n-voglibose-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（ベイスンOD錠0.2）の効能又は効果は「糖尿病の食後過血糖の改善（食事療法・運動療法等で十分な効果が得られない場合に限る）／耐糖能異常における2型糖尿病の発症抑制（0.2mg製剤のみ）」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：ベイスンOD錠0.2 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00050134、2026年3月 改訂（第5版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050134)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-voglibose-1 -->
 
 ## この予測が妥当である理由
 
@@ -145,6 +151,7 @@ ChEMBL（EMBL-EBI）に登録されている Voglibose の作用機序（非公�
 | 2026-11-06 | 削除：「日本では現行の有効な承認がなく、添付文書の警告・禁忌も未確認です」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-06 | 削除：「承認が整理済みのため」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え（2026-11-20 改訂、旧版は記録に保存） | [ChEMBL CHEMBL476960 (voglibose): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL476960) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→糖尿病の食後過血糖の改善（食事療法・運動療法等で十分な効果が得られない場合に限る）／耐糖能… | 訂正 | [添付文書（効能又は効果）：ベイスンOD錠0.2 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00050134、2026年3月 改訂（第5版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050134)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

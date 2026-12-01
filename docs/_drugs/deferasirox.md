@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "deferasirox"
 predicted_indications: ["HIV infectious disease", "chronic hepatitis C virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "obsolete familial combined hyperlipidemia", "dermatofibrosarcoma protuberans"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Deferasirox：予測新適応症はHIV感染症 (HIV infectious disease)（エビデンスレベル L5）。薬価基準の品目：8 件（現在収載 7 件）"
 ---
 
@@ -46,13 +46,19 @@ TxGNN モデルは **HIV感染症 (HIV infectious disease)** に有効である�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 輸血による慢性鉄過剰症（注射用鉄キレート剤治療が不適当な場合） |
 | 予測新規適応症 | HIV感染症 (HIV infectious disease) |
 | TxGNN 予測スコア | 0.9940 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 7 件／全 8 件） |
 | 承認番号数 | 8 件（有効 7 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-deferasirox-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（ジャドニュ顆粒分包90mg）の効能又は効果は「輸血による慢性鉄過剰症（注射用鉄キレート剤治療が不適当な場合）」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：ジャドニュ顆粒分包90mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00066986、2021年9月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00066986)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-deferasirox-1 -->
 
 ## この予測が妥当である理由
 
@@ -112,11 +118,12 @@ HIV を直接検討した臨床試験や文献がなく、根拠は間接的な 
 
 ## 確認記録
 
-以下はこのページの確認記録です。作用機序データがないとする記述を、引用した公式の添付文書の抜粋（非公式訳つき）に置き換えました。モデルの予測、エビデンスレベル、結論は書き換えていません。
+以下はこのページの確認記録です。内容は医薬品マスター（薬価基準収載品目）の収載情報と照合しました。訂正は基本的な事実の記載に限り、モデルの予測、エビデンスレベル、結論は書き換えていません。作用機序データがないとする記述は、引用した公式の添付文書の抜粋（非公式訳つき）に置き換えました。
 
 | 確認日 | 項目 | 対応 | 出典 |
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Exjade (deferasirox) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3495a70c-870c-4968-940e-8baea152cf85) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→輸血による慢性鉄過剰症（注射用鉄キレート剤治療が不適当な場合）… | 訂正 | [添付文書（効能又は効果）：ジャドニュ顆粒分包90mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00066986、2021年9月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00066986)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

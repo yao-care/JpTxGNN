@@ -5,7 +5,7 @@ parent: 高エビデンスレベル
 nav_order: 329
 evidence_level: L2
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "Ustekinumab"
 predicted_indications: ["dermatitis", "neonatal dermatomyositis", "acne keloid", "acrodermatitis chronica atrophicans", "amyopathic dermatomyositis", "secondary interstitial lung disease specific to childhood associated with a connective tissue disease", "hydroa vacciniforme, familial", "severe nonproliferative diabetic retinopathy", "pityriasis lichenoides", "acute lichenoid pityriasis"]
 description: "Ustekinumab：予測新適応症は皮膚炎 (dermatitis)（エビデンスレベル L2）。薬価基準の品目：3 件（現在収載 3 件）"
@@ -45,13 +45,19 @@ TxGNN モデルは**皮膚炎 (Dermatitis)** に有効である可能性を予�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 既存治療で効果不十分な尋常性乾癬、乾癬性関節炎／中等症から重症の活動期クローン病及び潰瘍性大腸炎の維持療法（既存治療で効果不十分な場合に限る） |
 | 予測新規適応症 | 皮膚炎 (dermatitis) |
 | TxGNN 予測スコア | 0.9999 |
 | エビデンスレベル | L2 |
 | 日本市販状況 | 販売中（有効な承認 3 件／全 3 件） |
 | 承認番号数 | 3 件（有効 3 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-ustekinumab-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（ステラーラ皮下注45mgシリンジ）の効能又は効果は「既存治療で効果不十分な尋常性乾癬、乾癬性関節炎／中等症から重症の活動期クローン病及び潰瘍性大腸炎の維持療法（既存治療で効果不十分な場合に限る）」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：ステラーラ皮下注45mgシリンジ 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00072186、2026年10月 改訂（用量変更、用法変更）（第8版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00072186)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-ustekinumab-1 -->
 
 ## この予測が妥当である理由
 
@@ -149,6 +155,7 @@ TxGNN モデルは**皮膚炎 (Dermatitis)** に有効である可能性を予�
 | 2026-11-06 | 削除：「日本での承認は 2 件とも取り消し済みで、警告・禁忌情報も不足しているため、安全性評価に進める状態ではありません」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-06 | 削除：「承認の取り消し理由と、代替販売名の有無」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Selarsdi (ustekinumab-aekn) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87f75b59-e48b-47c7-a4c0-5fe5965660e7) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→既存治療で効果不十分な尋常性乾癬、乾癬性関節炎／中等症から重症の活動期クローン病及び潰瘍性… | 訂正 | [添付文書（効能又は効果）：ステラーラ皮下注45mgシリンジ 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00072186、2026年10月 改訂（用量変更、用法変更）（第8版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00072186)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

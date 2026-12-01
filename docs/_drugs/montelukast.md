@@ -5,7 +5,7 @@ parent: 中エビデンスレベル
 nav_order: 214
 evidence_level: L3
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "Montelukast"
 predicted_indications: ["bronchitis", "atopic eczema"]
 description: "Montelukast：予測新適応症は気管支炎 (bronchitis)（エビデンスレベル L3）。薬価基準の品目：21 件以上"
@@ -45,13 +45,19 @@ TxGNN モデルは**気管支炎 (Bronchitis)** に有効である可能性を�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 気管支喘息／アレルギー性鼻炎（錠剤） |
 | 予測新規適応症 | 気管支炎 (bronchitis) |
 | TxGNN 予測スコア | 0.9995 |
 | エビデンスレベル | L3 |
 | 日本市販状況 | 販売中（有効な承認 16 件以上） |
 | 承認番号数 | 21 件以上 |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-montelukast-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（シングレア細粒4mg、モンテルカスト錠5mg「KM」）の効能又は効果は「気管支喘息／アレルギー性鼻炎（錠剤）」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：シングレア細粒4mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00053562、2023年4月 改訂（第1版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00053562)；[添付文書（効能又は効果）：モンテルカスト錠5mg「KM」 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00066329、2024年5月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00066329)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-montelukast-1 -->
 
 ## この予測が妥当である理由
 
@@ -154,6 +160,7 @@ TxGNN モデルは**気管支炎 (Bronchitis)** に有効である可能性を�
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Singulair (montelukast sodium) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=482dcc92-b47f-4ea6-854a-f5ac2aea7842) |
 | 2026-12-01 | 「日本のモンテルカストの承認 20 件は、いずれも有効です。」→件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | 「- 日本では有効な承認が 20 件あり、添付文書の警告・禁忌も確認できていま…」→- 添付文書の警告・禁忌が確認できていません。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→気管支喘息／アレルギー性鼻炎（錠剤）… | 訂正 | [添付文書（効能又は効果）：シングレア細粒4mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00053562、2023年4月 改訂（第1版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00053562)；[添付文書（効能又は効果）：モンテルカスト錠5mg「KM」 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00066329、2024年5月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00066329)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "Bisoprolol"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "Braddock syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Bisoprolol：予測新適応症は悪性高血圧性腎疾患 (malignant hypertensive renal disease)（エビデンスレベル L5）。薬価基準の品目：25 件以上"
 ---
 
@@ -46,13 +46,19 @@ TxGNN モデルは**悪性高血圧性腎疾患 (malignant hypertensive renal di
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 内服：本態性高血圧症（軽症〜中等症）、狭心症、心室性期外収縮、虚血性心疾患又は拡張型心筋症に基づく慢性心不全、頻脈性心房細動（錠0.625mgは慢性心不全のみ）／貼付：本態性高血圧症（軽症〜中等症）、頻脈性心房細動（2mgは頻脈性心房細動のみ） |
 | 予測新規適応症 | 悪性高血圧性腎疾患 (malignant hypertensive renal disease) |
 | TxGNN 予測スコア | 0.9994 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 23 件以上） |
 | 承認番号数 | 25 件以上 |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-bisoprolol-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（メインテート錠0.625mg、ビソノテープ2mg）の効能又は効果は「内服：本態性高血圧症（軽症〜中等症）、狭心症、心室性期外収縮、虚血性心疾患又は拡張型心筋症に基づく慢性心不全、頻脈性心房細動（錠0.625mgは慢性心不全のみ）／貼付：本態性高血圧症（軽症〜中等症）、頻脈性心房細動（2mgは頻脈性心房細動のみ）」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：メインテート錠0.625mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00060634、2026年9月 改訂（第4版 D14））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00060634)；[添付文書（効能又は効果）：ビソノテープ2mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00067882、2025年8月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00067882)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-bisoprolol-1 -->
 
 ## この予測が妥当である理由
 
@@ -127,6 +133,7 @@ TxGNN モデルは**悪性高血圧性腎疾患 (malignant hypertensive renal di
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: bisoprolol fumarate prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6517d564-ea55-4084-a8ab-34fea548c24e) |
 | 2026-11-24 | 訂正：ビソプロロールの剤形は経口錠だけではない（貼付剤もある） | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→内服：本態性高血圧症（軽症〜中等症）、狭心症、心室性期外収縮、虚血性心疾患又は拡張型心筋症… | 訂正 | [添付文書（効能又は効果）：メインテート錠0.625mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00060634、2026年9月 改訂（第4版 D14））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00060634)；[添付文書（効能又は効果）：ビソノテープ2mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00067882、2025年8月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00067882)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

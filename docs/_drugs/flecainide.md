@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "Flecainide"
 predicted_indications: ["stroke disorder", "sick sinus syndrome 2, autosomal dominant", "ABri amyloidosis", "sarcoglycanopathy", "Wildervanck syndrome", "macrocephaly, dysmorphic facies, and psychomotor retardation", "duodenal obstruction", "cerebrovascular disorder", "nephrogenic syndrome of inappropriate antidiuresis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Flecainide：予測新適応症は脳卒中 (stroke disorder)（エビデンスレベル L5）。薬価基準の品目：12 件（現在収載 10 件）"
 ---
 
@@ -46,13 +46,19 @@ TxGNN モデルは**脳卒中 (stroke disorder)** に有効である可能性を
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 内服：他の抗不整脈薬が使用できないか無効の場合の頻脈性不整脈（発作性心房細動・粗動、心室性；小児は発作性上室性を含む）／注射：緊急治療を要する頻脈性不整脈 |
 | 予測新規適応症 | 脳卒中 (stroke disorder) |
 | TxGNN 予測スコア | 0.9991 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 10 件／全 12 件） |
 | 承認番号数 | 12 件（有効 10 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-flecainide-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（タンボコール錠50mg、タンボコール静注50mg）の効能又は効果は「内服：他の抗不整脈薬が使用できないか無効の場合の頻脈性不整脈（発作性心房細動・粗動、心室性；小児は発作性上室性を含む）／注射：緊急治療を要する頻脈性不整脈」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：タンボコール錠50mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00070174、2021年12月 改訂（第1版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00070174)；[添付文書（効能又は効果）：タンボコール静注50mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055029、2023年5月 改訂（第1版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055029)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-flecainide-1 -->
 
 ## この予測が妥当である理由
 
@@ -137,6 +143,7 @@ TxGNN モデルは**脳卒中 (stroke disorder)** に有効である可能性を
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: flecainide acetate prescribing information, Amneal Pharmaceuticals of New York LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ee9595d5-08a1-4529-9215-ddc3c7f929c4) |
 | 2026-12-01 | 「承認は全 12 件で、細粒、錠剤、静注剤があります。」→データには細粒、錠剤、静注剤の品目があります。件数と状態はクイック概要と上表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→内服：他の抗不整脈薬が使用できないか無効の場合の頻脈性不整脈（発作性心房細動・粗動、心室性… | 訂正 | [添付文書（効能又は効果）：タンボコール錠50mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00070174、2021年12月 改訂（第1版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00070174)；[添付文書（効能又は効果）：タンボコール静注50mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055029、2023年5月 改訂（第1版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055029)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

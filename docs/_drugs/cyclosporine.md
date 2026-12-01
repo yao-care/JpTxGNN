@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 7
 monitor_inn: "Cyclosporine"
 predicted_indications: ["granulomatous disease, chronic, autosomal recessive", "brain aneurysm", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "congenital ichthyosiform erythroderma", "fetal erythroblastosis", "brachydactyly-syndactyly syndrome", "prolapse of lacrimal gland"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Cyclosporine：予測新適応症は慢性肉芽腫症、常染色体劣性 (granulomatous disease, chronic, autosomal recessive)（エビデンスレベル L5）。薬価基準の品目：20 件以上"
 ---
 
@@ -46,13 +46,19 @@ TxGNN モデルは**慢性肉芽腫症、常染色体劣性 (granulomatous disea
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 臓器移植（腎、肝、心、肺、膵、小腸）における拒絶反応の抑制、骨髄移植における拒絶反応及び移植片対宿主病の抑制、ベーチェット病（眼症状のある場合）及びその他の非感染性ぶどう膜炎、尋常性乾癬・膿疱性乾癬・乾癬性紅皮症・乾癬性関節炎、再生不良性貧血・赤芽球癆、ネフローゼ症候群、全身型重症筋無力症、アトピー性皮膚炎、川崎病の急性期（内用液）、細胞移植に伴う免疫反応の抑制（いずれも条件付き） |
 | 予測新規適応症 | 慢性肉芽腫症、常染色体劣性 (granulomatous disease, chronic, autosomal recessive) |
 | TxGNN 予測スコア | 0.9968 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 20 件以上） |
 | 承認番号数 | 20 件以上 |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-cyclosporine-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（ネオーラル内用液10％）の効能又は効果は「臓器移植（腎、肝、心、肺、膵、小腸）における拒絶反応の抑制、骨髄移植における拒絶反応及び移植片対宿主病の抑制、ベーチェット病（眼症状のある場合）及びその他の非感染性ぶどう膜炎、尋常性乾癬・膿疱性乾癬・乾癬性紅皮症・乾癬性関節炎、再生不良性貧血・赤芽球癆、ネフローゼ症候群、全身型重症筋無力症、アトピー性皮膚炎、川崎病の急性期（内用液）、細胞移植に伴う免疫反応の抑制（いずれも条件付き）」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：ネオーラル内用液10％ 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057440、2026年5月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057440)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-cyclosporine-1 -->
 
 ## この予測が妥当である理由
 
@@ -113,11 +119,12 @@ TxGNN モデルは**慢性肉芽腫症、常染色体劣性 (granulomatous disea
 
 ## 確認記録
 
-以下はこのページの確認記録です。作用機序データがないとする記述を、引用した公式の添付文書の抜粋（非公式訳つき）に置き換えました。モデルの予測、エビデンスレベル、結論は書き換えていません。
+以下はこのページの確認記録です。内容は医薬品マスター（薬価基準収載品目）の収載情報と照合しました。訂正は基本的な事実の記載に限り、モデルの予測、エビデンスレベル、結論は書き換えていません。作用機序データがないとする記述は、引用した公式の添付文書の抜粋（非公式訳つき）に置き換えました。
 
 | 確認日 | 項目 | 対応 | 出典 |
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Cyclosporine, Modfied (cyclosporine) prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5baaf78c-90f6-abcf-52c8-814490f3cf9f) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→臓器移植（腎、肝、心、肺、膵、小腸）における拒絶反応の抑制、骨髄移植における拒絶反応及び移… | 訂正 | [添付文書（効能又は効果）：ネオーラル内用液10％ 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057440、2026年5月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057440)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

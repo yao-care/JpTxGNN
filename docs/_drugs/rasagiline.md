@@ -5,8 +5,8 @@ parent: モデル予測のみ
 nav_order: 264
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
-description: "Rasagiline：予測新適応症はPLA2G6 関連神経変性症 (PLA2G6-associated neurodegeneration)（エビデンスレベル L5）。既存適応症：パーキンソン病（日本の承認適応症のテキストは、今回のデータにはありません）"
+last_modified_at: 2026-12-01
+description: "Rasagiline：予測新適応症はPLA2G6 関連神経変性症 (PLA2G6-associated neurodegeneration)（エビデンスレベル L5）。既存適応症：パーキンソン病"
 monitor_inn: "Rasagiline"
 predicted_indications: ["PLA2G6-associated neurodegeneration", "Rasmussen subacute encephalitis", "myelitis", "paralysis agitans, juvenile, of Hunt", "transaldolase deficiency", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis"]
 ---
@@ -46,13 +46,19 @@ TxGNN モデルは **PLA2G6 関連神経変性症 (PLA2G6-associated neurodegene
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | パーキンソン病（日本の承認適応症のテキストは、今回のデータにはありません） |
+| 既存適応症 | パーキンソン病 |
 | 予測新規適応症 | PLA2G6 関連神経変性症 (PLA2G6-associated neurodegeneration) |
 | TxGNN 予測スコア | 0.9971 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 2 件／全 2 件） |
 | 承認番号数 | 2 件（有効 2 件） |
 | 推奨決定 | Hold |
+
+<!-- review:begin jp-lic-20261201n-rasagiline-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／パーキンソン病（日本の承認適応症のテキストは、今回のデータにはありません）」でした。訂正：添付文書（アジレクト錠1mg）の効能又は効果は「パーキンソン病」です。元の記載「パーキンソン病（日本の承認適応症のテキストは、今回のデータにはありません）」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：アジレクト錠1mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00067434、2025年1月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00067434)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-rasagiline-1 -->
 
 ## この予測が妥当である理由
 
@@ -130,6 +136,8 @@ PLA2G6 関連神経変性症にはパーキンソニズム（PARK14）を呈す�
 | 2026-11-06 | 削除：「日本の承認も取消済みで、作用機序データと添付文書の安全性情報も不足しています」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-06 | 削除：「日本での承認取消の経緯の確認と、投与経路の適合性評価」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Azilect (rasagiline mesylate) prescribing information, Teva Neuroscience, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a40d0e73-3f9f-4b01-979d-402c9cdaeb60) |
+| 2026-12-01 | クイック概要「既存適応症」：パーキンソン病（日本の承認適応症のテキストは、今回のデータに→パーキンソン病… | 訂正 | [添付文書（効能又は効果）：アジレクト錠1mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00067434、2025年1月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00067434)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-01 | ページ説明（description）の既存適応症：パーキンソン病（日本の承認適応症のテキストは、今回のデータに→パーキンソン病 | 訂正 | [添付文書（効能又は効果）：アジレクト錠1mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00067434、2025年1月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00067434)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 

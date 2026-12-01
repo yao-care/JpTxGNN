@@ -6,7 +6,7 @@ title: Gliclazide
 parent: 既知の用途のみ（新規予測なし）
 nav_order: 148
 monitor_inn: "Gliclazide"
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Gliclazide: 日本における既知の用途と市場状況。現時点で新たな候補適応症はありません"
 predicted_indications: []
 indication_count: 0
@@ -42,9 +42,15 @@ evidence_level: N/A
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | インスリン非依存型糖尿病（成人型糖尿病）（食事療法・運動療法のみで十分な効果が得られない場合に限る） |
 | 日本市販状況 | 販売中（有効な承認 10 件／全 12 件） |
 | 承認番号数 | 12 件（有効 10 件） |
+
+<!-- review:begin jp-lic-20261201n-gliclazide-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（グリミクロンHA錠20mg）の効能又は効果は「インスリン非依存型糖尿病（成人型糖尿病）（食事療法・運動療法のみで十分な効果が得られない場合に限る）」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：グリミクロンHA錠20mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00050123、2025年4月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050123)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-gliclazide-1 -->
 
 ## 日本市販情報
 
@@ -61,6 +67,18 @@ evidence_level: N/A
 上表はデータ上の 12 件のうち 5 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin log -->
+
+## 確認記録
+
+以下はこのページの確認記録です。内容は医薬品マスター（薬価基準収載品目）の収載情報と照合しました。訂正は基本的な事実の記載に限り、モデルの予測、エビデンスレベル、結論は書き換えていません。
+
+| 確認日 | 項目 | 対応 | 出典 |
+|------|------|------|------|
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→インスリン非依存型糖尿病（成人型糖尿病）（食事療法・運動療法のみで十分な効果が得られない場… | 訂正 | [添付文書（効能又は効果）：グリミクロンHA錠20mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00050123、2025年4月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050123)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+
+<!-- review:end log -->
 
 ## 免責事項
 

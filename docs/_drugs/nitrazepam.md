@@ -5,7 +5,7 @@ parent: モデル予測のみ
 nav_order: 223
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "nitrazepam"
 predicted_indications: ["Wernicke-Korsakoff syndrome"]
 description: "Nitrazepam：予測新適応症はWernicke-Korsakoff syndrome（エビデンスレベル L5）。薬価基準の品目：22 件（現在収載 18 件）"
@@ -45,13 +45,19 @@ description: "Nitrazepam：予測新適応症はWernicke-Korsakoff syndrome（�
 
 | 項目 | 内容 |
 |------|------|
-| 既存適応症 | 日本の承認情報に適応症の記載なし |
+| 既存適応症 | 不眠症／麻酔前投薬／異型小発作群（点頭てんかん、ミオクロヌス発作、失立発作等）、焦点性発作（焦点性痙攣発作、精神運動発作、自律神経発作等） |
 | 予測新規適応症 | Wernicke-Korsakoff syndrome |
 | TxGNN 予測スコア | 0.9931 |
 | エビデンスレベル | L5 |
 | 日本市販状況 | 販売中（有効な承認 18 件／全 22 件） |
 | 承認番号数 | 22 件（有効 18 件） |
 | 推奨決定 | Proceed with Guardrails |
+
+<!-- review:begin jp-lic-20261201n-nitrazepam-1 -->
+
+> **確認による訂正（2026-12-01）**：元の記載は「既存適応症／日本の承認情報に適応症の記載なし」でした。訂正：添付文書（ベンザリン錠2）の効能又は効果は「不眠症／麻酔前投薬／異型小発作群（点頭てんかん、ミオクロヌス発作、失立発作等）、焦点性発作（焦点性痙攣発作、精神運動発作、自律神経発作等）」です。元の記載「日本の承認情報に適応症の記載なし」は本サイトのデータ（医薬品マスター）に適応症の欄がないために書かれたもので、添付文書の効能・効果ではありません（2026-12-01 確認）。出典：[添付文書（効能又は効果）：ベンザリン錠2 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00052390、2025年4月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052390)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
+
+<!-- review:end jp-lic-20261201n-nitrazepam-1 -->
 
 ## この予測が妥当である理由
 
@@ -149,6 +155,7 @@ description: "Nitrazepam：予測新適応症はWernicke-Korsakoff syndrome（�
 |------|------|------|------|
 | 2026-11-06 | 削除：「すべての承認が取消済みです」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-06 | 削除：「と取消の経緯」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
+| 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→不眠症／麻酔前投薬／異型小発作群（点頭てんかん、ミオクロヌス発作、失立発作等）、焦点性発作… | 訂正 | [添付文書（効能又は効果）：ベンザリン錠2 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00052390、2025年4月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052390)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 
 <!-- review:end log -->
 
