@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "シングレアＯＤ錠１０ｍｇ（選） に関する健康ニュース。予測適応症 2 件。"
 permalink: /news/montelukast/
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-01
 ---
 
 # シングレアＯＤ錠１０ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-30
 ---
 
 <p class="key-answer" data-question="シングレアＯＤ錠１０ｍｇ（選） に関するニュースは？">
-<strong>シングレアＯＤ錠１０ｍｇ（選）</strong> には現在 <strong>104 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
+<strong>シングレアＯＤ錠１０ｍｇ（選）</strong> には現在 <strong>109 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,31 @@ last_modified_at: 2026-11-30
 <p><a href="{{ '/drugs/montelukast/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（104 件）
+## 関連ニュース（109 件）
+
+### [大きな腫瘍を取り除いた高齢の保護犬マディ、後ろ脚の変形は残ったまま「迎えてくれる人」を待つ(LIMO)](https://news.yahoo.co.jp/articles/6ac3dc9bb3baaa234b084d8de49703a75b5f080e?source=rss)
+
+2026-12-01 <span class="news-indication-tag">腫瘍</span>
+
+出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/6ac3dc9bb3baaa234b084d8de49703a75b5f080e?source=rss)
+
+---
+
+### [男性は、視界がぼやけたり頭痛がしたりする症状が現れた後、下垂体腫瘍を発見した。](https://news.google.com/rss/articles/CBMilwFBVV95cUxQT1R2c1MxTlJBUDZScDFDa1hzWDVLUEZJS3oxWW03cTFJS3J0czBKNl82WjlaRmlESVpxTTR0WDE4cWlhRUlDZzV1VmNFWDEyRk5ORDRCck83Nkw5SnU4VGZneDNManZqRzBkT0lDaHVUbklIWFBnYzBjZW84dHJtRjVqRXJlbjFTTU5SUzdiVEItX1hFN29j?oc=5)
+
+2026-12-01 <span class="news-indication-tag">腫瘍</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQT1R2c1MxTlJBUDZScDFDa1hzWDVLUEZJS3oxWW03cTFJS3J0czBKNl82WjlaRmlESVpxTTR0WDE4cWlhRUlDZzV1VmNFWDEyRk5ORDRCck83Nkw5SnU4VGZneDNManZqRzBkT0lDaHVUbklIWFBnYzBjZW84dHJtRjVqRXJlbjFTTU5SUzdiVEItX1hFN29j?oc=5)
+
+---
+
+### [医師が教える「肝機能の数値」を下げる生活習慣》脂肪肝対策の基本は「薬に頼らない」「バランスのいい食事や運動」 それでも陥りやすい落とし穴とは（女性セブンプラス](https://news.google.com/rss/articles/CBMif0FVX3lxTFBONHNBQ1Q4a0ctSjdnZEY0d0laWmpWcVozTnZsbGpRWi1wY1Z0WlQzbURTNl9PSUNzS0tuZjd4OXZzeG9zREpoVENWXzZEaWhSWEZfenZmOVNXWkpmQU1OUXdRMUVOX0pmNnlEbW1QMXhRR28xd3QzeXFEcEhCRUU?oc=5)
+
+2026-12-01 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肝細胞がん</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBONHNBQ1Q4a0ctSjdnZEY0d0laWmpWcVozTnZsbGpRWi1wY1Z0WlQzbURTNl9PSUNzS0tuZjd4OXZzeG9zREpoVENWXzZEaWhSWEZfenZmOVNXWkpmQU1OUXdRMUVOX0pmNnlEbW1QMXhRR28xd3QzeXFEcEhCRUU?oc=5)
+
+---
 
 ### [大学が免疫系を弱める遺伝子変異を発見。](https://news.google.com/rss/articles/CBMilwFBVV95cUxQOHBaWS1ObWtkNFdkUU1yWGZyX2I0bjExbnBWRXJianhjUDJxaWt5bVI1TVMybHQ5NjRHT3JsY1FBWW51Y3lkMThCSVFiME1xeV9qaWQ3QlN2WXpqOHh4bFBmTzUxWDM5MnpTc2VqYkFjZ1VZR19XVlNsYVRld016cmVaaWVId1E4YzdJNk1IZF9lTm1IdlNz?oc=5)
 
@@ -49,6 +73,14 @@ last_modified_at: 2026-11-30
 2026-11-30 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肺がん</span>
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/6796b3d9f14e4f4921917085db2772d52960b4c3?source=rss)
+
+---
+
+### [米国若年世代の大腸がん増加に発泡スチロール製カップが関係？ 新たな研究結果に驚き](https://news.google.com/rss/articles/CBMiZEFVX3lxTE02aUFCOWY0NkM2NGh4MzBjNnJrbkt3ai1WWHdWVE5BYTA1Qnc0QTg3SDBCWTYxb3pkLWszY2s0N1VVcFFGekl1UGpJMW1MTE5GeEFYelBlR0xWOGw0ZFI4LTBLVkM?oc=5)
+
+2026-11-30 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">大腸がん</span>
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMiZEFVX3lxTE02aUFCOWY0NkM2NGh4MzBjNnJrbkt3ai1WWHdWVE5BYTA1Qnc0QTg3SDBCWTYxb3pkLWszY2s0N1VVcFFGekl1UGpJMW1MTE5GeEFYelBlR0xWOGw0ZFI4LTBLVkM?oc=5)
 
 ---
 
@@ -68,19 +100,19 @@ last_modified_at: 2026-11-30
 
 ---
 
-### [子宮体がんで予後良好の可能性が高いPOLE遺伝子のまれな変異を特定 がん遺伝子パネル検査結果から評価する新たな指標も考案 - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE9RcXJ6ZDA2Vml6UFJDcTV4V0hMenM1MERmV3B4aHljVElsRG9IUVFQMmlPdXBFZmlrLWZHMHpKQmJkOG53SjZmUVlJMTBObnRZMldXWkJLSU5ReVNWdURsTEg3Z09NM2Y1d0E?oc=5)
-
-2026-11-30 <span class="news-indication-tag">がん</span>
-
-出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE9RcXJ6ZDA2Vml6UFJDcTV4V0hMenM1MERmV3B4aHljVElsRG9IUVFQMmlPdXBFZmlrLWZHMHpKQmJkOG53SjZmUVlJMTBObnRZMldXWkJLSU5ReVNWdURsTEg3Z09NM2Y1d0E?oc=5)
-
----
-
 ### [「がんと運動」セミナーを開催がんの予防・治療中・治療後のからだと運動の関係 - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE9VTEUzcGU2M0phbDdMUE9iWGZhU1ppbXlGbE9FVnZqeXFUSWxQMHNmekFHNXZ6R3lxUUh0SExiejU4WFlWSlZkRHg1d3YzcHU0MzNlREEwY3BwT3NDbURkSlgxc29oWWEwTmc?oc=5)
 
 2026-11-30 <span class="news-indication-tag">がん</span>
 
 出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE9VTEUzcGU2M0phbDdMUE9iWGZhU1ppbXlGbE9FVnZqeXFUSWxQMHNmekFHNXZ6R3lxUUh0SExiejU4WFlWSlZkRHg1d3YzcHU0MzNlREEwY3BwT3NDbURkSlgxc29oWWEwTmc?oc=5)
+
+---
+
+### [子宮体がんで予後良好の可能性が高いPOLE遺伝子のまれな変異を特定 がん遺伝子パネル検査結果から評価する新たな指標も考案 - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE9RcXJ6ZDA2Vml6UFJDcTV4V0hMenM1MERmV3B4aHljVElsRG9IUVFQMmlPdXBFZmlrLWZHMHpKQmJkOG53SjZmUVlJMTBObnRZMldXWkJLSU5ReVNWdURsTEg3Z09NM2Y1d0E?oc=5)
+
+2026-11-30 <span class="news-indication-tag">がん</span>
+
+出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE9RcXJ6ZDA2Vml6UFJDcTV4V0hMenM1MERmV3B4aHljVElsRG9IUVFQMmlPdXBFZmlrLWZHMHpKQmJkOG53SjZmUVlJMTBObnRZMldXWkJLSU5ReVNWdURsTEg3Z09NM2Y1d0E?oc=5)
 
 ---
 
@@ -156,6 +188,14 @@ last_modified_at: 2026-11-30
 
 ---
 
+### [ハローキティと子宮頸がんについて学ぶ（ＯＡＢ大分朝日放送）](https://news.google.com/rss/articles/CBMif0FVX3lxTFAteEpCYXpUTFdVeUJhN3N5a244RDBESm1yeG54cndBVXl6MkxtRHYwUVdwTmpQMW1tYm5ER1R4WEpmQW16WkFRa1d0SGNwVXBzamRidENMVFhWc1prX3JjM25fMGtidXJyYkxPd1k4OEVaQjBndjN4X3ZaNXRDS3M?oc=5)
+
+2026-11-28 <span class="news-indication-tag">がん</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFAteEpCYXpUTFdVeUJhN3N5a244RDBESm1yeG54cndBVXl6MkxtRHYwUVdwTmpQMW1tYm5ER1R4WEpmQW16WkFRa1d0SGNwVXBzamRidENMVFhWc1prX3JjM25fMGtidXJyYkxPd1k4OEVaQjBndjN4X3ZaNXRDS3M?oc=5)
+
+---
+
 ### [メディカル＝脂肪肝、放置で進行リスク　数年かけ肝硬変、肝がんに｜四国新聞WEB朝刊](https://news.google.com/rss/articles/CBMid0FVX3lxTE5LOGlfSlBLYUdrb0NwQkJoUGVsaTI0X0RTQlIwWkdBSGNId2NjTDZWUUdnV19iSmEzRE1pNEx0UnhueHNJT0kya1pWWm42TE5HNHFzVEdYRWFDTzI3UGRfYVlXV3h0em43YWNySGpxMzV0WGZOQkdV0gF8QVVfeXFMT1BYc3M1NW5aM3p0NHZOWmlZUjNuZDNOazRHbFlJSVEzYUo5N2pkZjFYLUZXSW1aVWl2TExFazJ2R200TjlPYlNpZ0N3b09NMWE2b0x5TkNSelRyVl9pZ0VhbHA5TTljSWY3aWNfQzBQSTNvY25GMi1kTThYbQ?oc=5)
 
 2026-11-27 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肝がん</span> <span class="news-indication-tag">肝細胞がん</span>
@@ -204,11 +244,11 @@ last_modified_at: 2026-11-30
 
 ---
 
-### [なぜ女性のぜんそくは重くなりやすく、薬が効きにくいのか 成人患者は男性の2倍（ナショナル ジオグラフィック日本版）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1YSkQwc2FjamJxSU55emJJNUVJSHpwVHhKT0VNZU5NeXRhM1hMWW1PREtULXN3UEpmQnY3eGRtSjQtekFzMUczTlJMeTlmVF9xaGNtZXZnaFpYQVY0NXBFWlp0amg3cWh1S1BJR2lQRDRtSmZEMUhVMDFHVnM4NzA?oc=5)
+### [なぜ女性のぜんそくは重くなりやすく、薬が効きにくいのか　成人患者は男性の2倍(ナショナル ジオグラフィック日本版)](https://news.yahoo.co.jp/articles/380e9ea4fccc430f8b3efd5b74ade35a63a190a0?source=rss)
 
-2026-11-27 <span class="news-indication-tag">ぜんそく</span>
+2026-11-27 <span class="news-indication-tag">喘息</span> <span class="news-indication-tag">ぜんそく</span>
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1YSkQwc2FjamJxSU55emJJNUVJSHpwVHhKT0VNZU5NeXRhM1hMWW1PREtULXN3UEpmQnY3eGRtSjQtekFzMUczTlJMeTlmVF9xaGNtZXZnaFpYQVY0NXBFWlp0amg3cWh1S1BJR2lQRDRtSmZEMUhVMDFHVnM4NzA?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/380e9ea4fccc430f8b3efd5b74ade35a63a190a0?source=rss)
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/380e9ea4fccc430f8b3efd5b74ade35a63a190a0?source=rss)
 
 ---
 

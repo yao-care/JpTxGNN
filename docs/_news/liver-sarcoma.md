@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "肝がん (liver sarcoma) 関連ニュース"
+title: "肝細胞がん (liver sarcoma) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "肝がん (liver sarcoma) に関する健康ニュース。ニュース 5 件、関連医薬品 3 件。"
+description: "肝細胞がん (liver sarcoma) に関する健康ニュース。ニュース 6 件、関連医薬品 3 件。"
 permalink: /news/liver-sarcoma/
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-01
 ---
 
-# 肝がん (liver sarcoma) 関連ニュース
+# 肝細胞がん (liver sarcoma) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="肝がん (liver sarcoma) に関するニュースは？">
-<strong>肝がん (liver sarcoma)</strong> には現在 <strong>5 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<p class="key-answer" data-question="肝細胞がん (liver sarcoma) に関するニュースは？">
+<strong>肝細胞がん (liver sarcoma)</strong> には現在 <strong>6 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「肝がん」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品を一覧表示します。
+このページは「肝細胞がん」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品を一覧表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,15 @@ last_modified_at: 2026-11-30
 </ul>
 </div>
 
-## 関連ニュース（5 件）
+## 関連ニュース（6 件）
+
+### [医師が教える「肝機能の数値」を下げる生活習慣》脂肪肝対策の基本は「薬に頼らない」「バランスのいい食事や運動」 それでも陥りやすい落とし穴とは（女性セブンプラス](https://news.google.com/rss/articles/CBMif0FVX3lxTFBONHNBQ1Q4a0ctSjdnZEY0d0laWmpWcVozTnZsbGpRWi1wY1Z0WlQzbURTNl9PSUNzS0tuZjd4OXZzeG9zREpoVENWXzZEaWhSWEZfenZmOVNXWkpmQU1OUXdRMUVOX0pmNnlEbW1QMXhRR28xd3QzeXFEcEhCRUU?oc=5)
+
+2026-12-01
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBONHNBQ1Q4a0ctSjdnZEY0d0laWmpWcVozTnZsbGpRWi1wY1Z0WlQzbURTNl9PSUNzS0tuZjd4OXZzeG9zREpoVENWXzZEaWhSWEZfenZmOVNXWkpmQU1OUXdRMUVOX0pmNnlEbW1QMXhRR28xd3QzeXFEcEhCRUU?oc=5)
+
+---
 
 ### [肝臓がんの治療を続けていた玉村豊男。痛みもダメージも少ない＜優れた治療＞のはずが、1000件に1例あるかないかの医療事故に遭ってしまい…(婦人公論.jp)](https://news.yahoo.co.jp/articles/cf97921ea0a0a298959e3c019b69360abe54c581?source=rss)
 

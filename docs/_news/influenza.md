@@ -3,9 +3,9 @@ layout: default
 title: "インフルエンザ (influenza) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "インフルエンザ (influenza) に関する健康ニュース。ニュース 39 件、関連医薬品 1 件。"
+description: "インフルエンザ (influenza) に関する健康ニュース。ニュース 40 件、関連医薬品 1 件。"
 permalink: /news/influenza/
-last_modified_at: 2026-11-29
+last_modified_at: 2026-12-01
 ---
 
 # インフルエンザ (influenza) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="インフルエンザ (influenza) に関するニュースは？">
-<strong>インフルエンザ (influenza)</strong> には現在 <strong>39 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>インフルエンザ (influenza)</strong> には現在 <strong>40 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-11-29
 </ul>
 </div>
 
-## 関連ニュース（39 件）
+## 関連ニュース（40 件）
 
 ### [インフルエンザや風邪の症状が4割減？1日30分、一度に2、3個食べるとよいものとは【専門家が解説】（OTONA SALONE）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JME52YWZfWjRIaHhWaUNmdGlTQlQ0T1pzeWJNMkw3NGotM05JdDNzWHFBNGZuT21Va2thVFB4eExKeE1SUFJ0RU9BZ2U4aGNPWUw4c2g3S2ZLazNWd0ZtYmd4S011U2k2MVd1YVZoMzd0Sk45dDFwOWRXOHk5WXc?oc=5)
 
@@ -141,6 +141,14 @@ last_modified_at: 2026-11-29
 2026-11-25
 
 出典: [国立健康危機管理研究機構](https://news.google.com/rss/articles/CBMiggFBVV95cUxQZGRnazBPLWV5ckgtMFc4ZDc5Y2FYaFJjSmpWdnJhcUhkeTdhTl9QTGF3Z2Vjc3Y0OWo5eGtGVDlPQmpUUFBSTE9VQmhleDB5ZnptdGxBcm5FWndEVkJBNHl6aUNtVXliSHdqN0RkS3c0RnlFbTllSkJmNjdmQ1E3cjh3?oc=5)
+
+---
+
+### [令和8（2026）年度インフルエンザワクチン用製造株とその推奨理由](https://news.google.com/rss/articles/CBMiggFBVV95cUxOTXJ6OHBmcFBUMXBrQURrd2Z1R1cwbkJ2U3phNmFyaXFVdDFId3ZaUk1ZU3N2SUMyQ1VIdzVLSFF1RzlKZUpacWt3NEktRXFGRnFxR21XanpDbGI3Yl9nam1JYlpNZ2xXYzVNdDlNcWRUenRONW5ZcjNGSV9wa2NhR2dR?oc=5)
+
+2026-11-25
+
+出典: [国立健康危機管理研究機構](https://news.google.com/rss/articles/CBMiggFBVV95cUxOTXJ6OHBmcFBUMXBrQURrd2Z1R1cwbkJ2U3phNmFyaXFVdDFId3ZaUk1ZU3N2SUMyQ1VIdzVLSFF1RzlKZUpacWt3NEktRXFGRnFxR21XanpDbGI3Yl9nam1JYlpNZ2xXYzVNdDlNcWRUenRONW5ZcjNGSV9wa2NhR2dR?oc=5)
 
 ---
 

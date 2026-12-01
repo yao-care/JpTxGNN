@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ぜんそく (asthma) 関連ニュース"
+title: "喘息 (asthma) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "ぜんそく (asthma) に関する健康ニュース。ニュース 4 件、関連医薬品 3 件。"
+description: "喘息 (asthma) に関する健康ニュース。ニュース 4 件、関連医薬品 3 件。"
 permalink: /news/asthma/
-last_modified_at: 2026-11-29
+last_modified_at: 2026-12-01
 ---
 
-# ぜんそく (asthma) 関連ニュース
+# 喘息 (asthma) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="ぜんそく (asthma) に関するニュースは？">
-<strong>ぜんそく (asthma)</strong> には現在 <strong>4 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<p class="key-answer" data-question="喘息 (asthma) に関するニュースは？">
+<strong>喘息 (asthma)</strong> には現在 <strong>4 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「ぜんそく」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品を一覧表示します。
+このページは「喘息」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品を一覧表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -42,11 +42,11 @@ last_modified_at: 2026-11-29
 
 ---
 
-### [なぜ女性のぜんそくは重くなりやすく、薬が効きにくいのか 成人患者は男性の2倍（ナショナル ジオグラフィック日本版）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1YSkQwc2FjamJxSU55emJJNUVJSHpwVHhKT0VNZU5NeXRhM1hMWW1PREtULXN3UEpmQnY3eGRtSjQtekFzMUczTlJMeTlmVF9xaGNtZXZnaFpYQVY0NXBFWlp0amg3cWh1S1BJR2lQRDRtSmZEMUhVMDFHVnM4NzA?oc=5)
+### [なぜ女性のぜんそくは重くなりやすく、薬が効きにくいのか　成人患者は男性の2倍(ナショナル ジオグラフィック日本版)](https://news.yahoo.co.jp/articles/380e9ea4fccc430f8b3efd5b74ade35a63a190a0?source=rss)
 
 2026-11-27
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1YSkQwc2FjamJxSU55emJJNUVJSHpwVHhKT0VNZU5NeXRhM1hMWW1PREtULXN3UEpmQnY3eGRtSjQtekFzMUczTlJMeTlmVF9xaGNtZXZnaFpYQVY0NXBFWlp0amg3cWh1S1BJR2lQRDRtSmZEMUhVMDFHVnM4NzA?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/380e9ea4fccc430f8b3efd5b74ade35a63a190a0?source=rss)
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/380e9ea4fccc430f8b3efd5b74ade35a63a190a0?source=rss)
 
 ---
 

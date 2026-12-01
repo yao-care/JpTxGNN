@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "心血管 (cardiovascular) 関連ニュース"
+title: "動脈硬化 (cardiovascular) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "心血管 (cardiovascular) に関する健康ニュース。ニュース 9 件、関連医薬品 17 件。"
+description: "動脈硬化 (cardiovascular) に関する健康ニュース。ニュース 10 件、関連医薬品 17 件。"
 permalink: /news/cardiovascular/
-last_modified_at: 2026-11-29
+last_modified_at: 2026-12-01
 ---
 
-# 心血管 (cardiovascular) 関連ニュース
+# 動脈硬化 (cardiovascular) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="心血管 (cardiovascular) に関するニュースは？">
-<strong>心血管 (cardiovascular)</strong> には現在 <strong>9 件</strong>の関連ニュースと 17 件の関連医薬品があります。
+<p class="key-answer" data-question="動脈硬化 (cardiovascular) に関するニュースは？">
+<strong>動脈硬化 (cardiovascular)</strong> には現在 <strong>10 件</strong>の関連ニュースと 17 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「心血管」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品を一覧表示します。
+このページは「動脈硬化」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品を一覧表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -46,7 +46,15 @@ last_modified_at: 2026-11-29
 </ul>
 </div>
 
-## 関連ニュース（9 件）
+## 関連ニュース（10 件）
+
+### [脳ドック受診者における無症候性頸動脈硬化と腸内細菌叢の関連および性差を解明 - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE9PQ3FHMy1pSHg2bnNPSUhHcGFtWjl4MHBhVDdBNmFrWVpFb2hrRDRYMW1waDhscVNRT0ROS1Vpd09JWkNKUm5xZ0pWcFhYcmM0UWhCcVo1eXV6Wng3aXVfOVFLVlBVOUEzU3c?oc=5)
+
+2026-12-01
+
+出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE9PQ3FHMy1pSHg2bnNPSUhHcGFtWjl4MHBhVDdBNmFrWVpFb2hrRDRYMW1waDhscVNRT0ROS1Vpd09JWkNKUm5xZ0pWcFhYcmM0UWhCcVo1eXV6Wng3aXVfOVFLVlBVOUEzU3c?oc=5)
+
+---
 
 ### [オンライン相談：呼吸器疾患ワクチン接種](https://news.google.com/rss/articles/CBMif0FVX3lxTE50LU9BU3NBRGtuWUhpQWtIT3FyaDkydVhJOEdBWTBoWFJsSlZNZFVyWG13S0RlLXRfT09hNGk1eWRNZ3NzeWJvUTBKdWNWZk1wSEpiMFRiY3E5cDhHRTNVT1VUODZ6UmU3cmtRZTVFTy11Nm9zdXZ1Y3RYdWJFQWc?oc=5)
 
