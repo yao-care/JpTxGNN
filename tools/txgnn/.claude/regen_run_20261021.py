@@ -57,6 +57,8 @@ SYNONYMS = {
     "manic bipolar affective disorder": [r"\bmania\b", r"\bmanic\b"],  # 躁症（不含泛雙相情感障礙）
     r"cutaneous t-cell lymphoma": [r"mycosis fungoides", r"s[ée]zary"],  # 蕈狀肉芽腫、Sézary 症候群是原發皮膚 T 細胞淋巴瘤的子型
     "plasma cell myeloma": [r"multiple myeloma"],  # 同一個病
+    # 2026-12-01：KG 病名「Hodgkins lymphoma」是所有格寫法，文獻寫「Hodgkin lymphoma」「Hodgkin's lymphoma」，核心詞 hodgkins 比不到（Eu venetoclax 重審 L4 被 P4 誤擋）；排除 non-Hodgkin
+    r"(?<!non-)(?<!non )hodgkins lymphoma": [r"(?<!non-)(?<!non )\bhodgkin'?s? (lymphoma|disease)"],
 }
 
 
