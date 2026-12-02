@@ -798,6 +798,9 @@ def gate_errors():
     if weak:  # 2026-12-01：節錄沒有本藥機轉內容（講複方、只寫機轉不明）又沒經程式查過 ChEMBL
         errs.append(f"作用機轉紀錄的節錄沒有本藥機轉內容（講複方或只寫機轉不明）{len(weak)} 筆：{'、'.join(weak[:8])}"
                     "（跑 python3 scripts/build_mechanism_reviews.py --fix-weak，再跑 scripts/apply_drug_reviews.py）")
+    trerr = translation_record_errors(rev)
+    if trerr:  # 2026-12-02：譯文沒過程式檢查（少數字、少符號、沒翻…）
+        errs.append(f"作用機轉節錄的譯文沒過程式檢查 {len(trerr)} 筆：{'；'.join(trerr[:5])}")
     if not bad:
         return errs
     return errs + [f"公開藥物頁寫「作用機轉資料不可得」、沒有附出處的作用機轉紀錄也沒列待查 {len(bad)} 頁：{'、'.join(bad[:8])}"
@@ -856,7 +859,7 @@ def tm_lookup(excerpt):
     return _TM.get(excerpt)
 
 
-def fix_weak(date, cache=None, trans=None, need=None, dry=False):
+def fix_weak(date, cache=None, trans=None, need=None, dry=False, auto_tr=True):
     """weak 節錄（沒有本藥機轉內容）：ChEMBL 有具體機轉 → 同 id 重發改用 ChEMBL（前版存 history）；
     ChEMBL 沒有或只有 Unknown → 標 weak_kept（附查過的日期與原因）；ChEMBL 查詢失敗 → 不動、回報（gate 會擋）。"""
     raw = REVIEWS.read_text(encoding="utf-8")
@@ -903,6 +906,12 @@ def fix_weak(date, cache=None, trans=None, need=None, dry=False):
             k = tr_key(c2["excerpt"])
             t = (trans or {}).get(k)
             translation = (t.get("translation") if isinstance(t, dict) else t) or tm_lookup(c2["excerpt"])
+            if not translation and auto_tr:
+                ok_, bad_ = auto_translate({k: c2["excerpt"]})
+                translation = ok_.get(k)
+                if not translation:
+                    problems.append(f"{rec['id']}：{bad_.get(k, '自動翻譯失敗')}")
+                    continue
             if not translation:
                 if need is not None:
                     need[k] = {"lang": LANG, "excerpt": c2["excerpt"], "drug": page.stem}
@@ -946,11 +955,30 @@ def auto_after_regen(stems=None, cache=None):
             probs.append(f"build_mechanism_reviews 結束碼 {e.code}")
     except Exception as e:
         probs.append(f"build_mechanism_reviews 失敗：{e}")
+    trf = None
     try:
-        for v in (load_json(needf, {}) if needf.stat().st_size else {}).values():
-            probs.append(f"{v.get('drug')}：作用機轉節錄「{v.get('excerpt', '')[:80]}」還沒有本站語言的翻譯（翻好後用 --translations 再跑）")
+        need = load_json(needf, {}) if needf.stat().st_size else {}
+        if need:  # 2026-12-02：自動翻譯（過程式檢查才用），帶譯文重跑一次
+            ok_, bad_ = auto_translate({k: v["excerpt"] for k, v in need.items()})
+            if ok_:
+                trf = Path(tempfile.mkstemp(suffix=".json")[1])
+                trf.write_text(json.dumps({k: {"translation": t, "auto": True} for k, t in ok_.items()}, ensure_ascii=False), encoding="utf-8")
+                needf.write_text("{}", encoding="utf-8")
+                try:
+                    rc = main(argv[:2] + ["--need", str(needf), "--translations", str(trf)] + argv[4:])
+                    if rc:
+                        probs.append(f"build_mechanism_reviews（帶自動譯文）回傳 {rc}")
+                except SystemExit as e:
+                    if e.code:
+                        probs.append(f"build_mechanism_reviews（帶自動譯文）結束碼 {e.code}")
+                need = load_json(needf, {}) if needf.stat().st_size else {}
+            print(f"  作用機轉節錄自動翻譯：通過檢查 {len(ok_)} 段、沒過 {len(bad_)} 段")
+            for k, v in need.items():
+                probs.append(f"{v.get('drug')}：作用機轉節錄「{v.get('excerpt', '')[:80]}」沒有可用的譯文（{bad_.get(k, '未翻譯')}），頁面維持原句、gate 擋")
     finally:
         needf.unlink(missing_ok=True)
+        if trf:
+            trf.unlink(missing_ok=True)
     try:
         done, kept, p2 = fix_weak(dt.date.today().isoformat(), cache)
         print(f"  作用機轉 weak 節錄：改用 ChEMBL {len(done)} 筆、標 weak_kept {len(kept)} 筆")
@@ -959,6 +987,155 @@ def auto_after_regen(stems=None, cache=None):
         probs.append(f"fix_weak 失敗：{e}")
     return probs
 # ---- AUTO_GUARD_2026_12_01 end
+
+
+# ---- AUTO_TRANSLATE_2026_12_02：新節錄沒有現成翻譯時，程式自動翻譯、自動檢查，不留給人翻（用戶 2026-12-02）
+# 翻譯記憶（同語言同段英文已有翻譯）優先；沒有才用 claude CLI 依固定規則翻，譯文先過 translation_problems
+# （數字、字母數字符號、「[…]」、本站文字、長度比例），沒過就重翻一次，再沒過就不寫紀錄、列出問題（頁面維持原句、gate 擋）。
+# gate 另對所有已存的譯文跑同一支檢查（2026-12-02 量測：30 站既有 8,037 筆全部通過）。
+_TR_SCRIPT = {"th": r"[฀-๿]", "ar": r"[؀-ۿ]", "ja": r"[぀-ヿ一-鿿]",
+              "ko": r"[가-힯]", "zh": r"[一-鿿]"}
+_TR_GREEK = {"alpha": "α", "beta": "β", "gamma": "γ", "delta": "δ", "kappa": "κ", "mu": "μ"}
+
+
+def _tr_norm(t):
+    t = t.lower()
+    for k, v in _TR_GREEK.items():
+        t = t.replace(k, v)
+    return t
+
+
+def translation_problems(excerpt, tr, lang=None):
+    """譯文的程式檢查（不判斷語意，只擋可機械判定的錯）：空白、沒翻、少數字、少字母數字符號（CYP3A4、5-HT3 的 HT3…；
+    希臘字母名與單一字母可在地化，數字另驗）、「[…]」數目不同、沒有本站文字、長度比例異常。回傳問題清單（空＝通過）。"""
+    lang = (lang or LANG)[:2]
+    if not tr or not tr.strip():
+        return ["空白"]
+    p = []
+    if tr.strip() == (excerpt or "").strip():
+        p.append("跟英文原文相同（沒有翻譯）")
+    flat = re.sub(r"\s+", "", tr)
+    for n in re.findall(r"\d+(?:[.,]\d+)?", excerpt):
+        if n not in tr and n.replace(",", ".") not in tr and n.replace(".", ",") not in tr:
+            p.append(f"少了數字 {n}")
+    nflat = _tr_norm(flat)
+    for s in re.findall(r"[A-Za-z0-9]+", excerpt):
+        if not (re.search(r"\d", s) and re.search(r"[A-Za-z]", s)) or re.fullmatch(r"\d+s", s):
+            continue
+        letters = re.sub(r"\d", "", s).lower()
+        if len(letters) == 1 or letters in _TR_GREEK:
+            continue
+        if s not in tr and _tr_norm(s) not in nflat:
+            p.append(f"少了符號 {s}")
+    if excerpt.count("[…]") != tr.count("[…]"):
+        p.append("「[…]」數目不同")
+    if lang != "th" and (excerpt.rstrip()[-1:] in ".!?") != (tr.rstrip()[-1:] in ".!?。！？؟"):
+        p.append("句尾標點跟英文原文不一致")
+    sc = _TR_SCRIPT.get(lang)
+    if sc and not re.search(sc, tr):
+        p.append("沒有本站語言的文字")
+    r = len(tr) / max(1, len(excerpt))
+    if r < (0.12 if lang in ("zh", "ja", "ko") else 0.25) or r > 4:
+        p.append(f"長度比例異常（{r:.2f}）")
+    return p
+
+
+def translation_record_errors(records):
+    """gate 用：有效 mechanism 紀錄裡譯文沒過 translation_problems 的，回傳「id：問題」。"""
+    out = []
+    for r in records:
+        if r.get("action") != "mechanism" or r.get("status") not in (None, "active"):
+            continue
+        for s in r.get("sources") or []:
+            if s.get("translation"):
+                pr = translation_problems(s.get("excerpt", ""), s["translation"], s.get("translation_lang"))
+                if pr:
+                    out.append(f"{r['id']}：{'、'.join(pr[:3])}")
+    return out
+
+
+_LANG_NAME = {"ar": "Arabic", "da": "Danish", "de": "German", "es": "Spanish", "fi": "Finnish", "fr": "French",
+              "it": "Italian", "ja": "Japanese", "ko": "Korean", "ms": "Malay (Bahasa Melayu)", "nl": "Dutch",
+              "no": "Norwegian (Bokmål)", "pt": "Brazilian Portuguese", "sv": "Swedish", "th": "Thai"}
+
+
+def _lang_name():
+    if LANG[:2] == "zh":
+        return "Traditional Chinese (Hong Kong usage)" if ROOT.name.lower().startswith("hk") else "Traditional Chinese (Taiwan usage)"
+    return _LANG_NAME.get(LANG[:2], LANG)
+
+
+def _claude_json(prompt):
+    import shutil
+    import subprocess
+    exe = shutil.which("claude")
+    if not exe:
+        raise RuntimeError("找不到 claude CLI")
+    cmd = [exe, "-p", "--output-format", "text", "--tools", "", "--strict-mcp-config", "--mcp-config",
+           '{"mcpServers":{}}', "--disable-slash-commands", "--setting-sources", ""]
+    res = subprocess.run(cmd, input=prompt, capture_output=True, text=True, timeout=900)
+    if res.returncode:
+        raise RuntimeError(f"claude CLI 結束碼 {res.returncode}：{(res.stderr or res.stdout)[-300:]}")
+    out = res.stdout
+    i, j = out.find("{"), out.rfind("}")
+    if i < 0 or j < i:
+        raise RuntimeError(f"claude CLI 沒有回傳 JSON：{out[:200]}")
+    return json.loads(out[i:j + 1])
+
+
+def auto_translate(items):
+    """items：{key: 英文節錄}。回傳 (ok {key: 譯文}, bad {key: 原因})。先查翻譯記憶，再用 claude CLI 翻，譯文都過程式檢查。"""
+    ok, bad, todo = {}, {}, {}
+    for k, ex in items.items():
+        t = tm_lookup(ex)
+        if t and not translation_problems(ex, t):
+            ok[k] = t
+        else:
+            todo[k] = ex
+    if not todo or LANG == "en":
+        return ok, bad
+    examples = [(e, t) for e, t in (_TM or {}).items() if e and t and not translation_problems(e, t)][:4]
+    feedback = {}
+    for attempt in range(2):
+        keys = list(todo)
+        for b in range(0, len(keys), 15):
+            batch = {k: todo[k] for k in keys[b:b + 15]}
+            prompt = (
+                f"Translate each English excerpt below into {_lang_name()}. The excerpts are quoted verbatim from US FDA "
+                "drug labels or the ChEMBL drug mechanism table and will be shown on a medical reference page as an "
+                "unofficial translation next to the English original.\nRules: translate faithfully, adding and omitting "
+                "nothing; keep drug names, gene, enzyme and receptor symbols (e.g. CYP3A4, 5-HT3, GABA-A), numbers, units "
+                "and every \"[…]\" exactly as in the original; keep the sentence structure; end sentences with the normal "
+                "punctuation of the target language; do not add notes or explanations.\n"
+                + ("Examples of accepted translations on this site:\n"
+                   + "\n".join(json.dumps({"en": e, "translation": t}, ensure_ascii=False) for e, t in examples) + "\n"
+                   if examples else "")
+                + ("Your previous translations of some items failed an automatic check; fix these problems: "
+                   + json.dumps({k: feedback[k] for k in batch if k in feedback}, ensure_ascii=False) + "\n"
+                   if any(k in feedback for k in batch) else "")
+                + "Return only a JSON object mapping each id to its translation, nothing else.\nItems:\n"
+                + json.dumps(batch, ensure_ascii=False, indent=0))
+            try:
+                got = _claude_json(prompt)
+            except Exception as e:
+                for k in batch:
+                    bad[k] = f"自動翻譯失敗（{e}）"
+                continue
+            for k, ex in batch.items():
+                t = got.get(k) if isinstance(got, dict) else None
+                t = t.strip() if isinstance(t, str) else ""
+                pr = translation_problems(ex, t)
+                if pr:
+                    feedback[k] = pr
+                    bad[k] = f"譯文沒過程式檢查（{'、'.join(pr[:3])}）"
+                else:
+                    ok[k] = t
+                    bad.pop(k, None)
+                    todo.pop(k, None)
+        if not todo:
+            break
+    return ok, bad
+# ---- AUTO_TRANSLATE_2026_12_02 end
 
 
 # 2026-12-01：ChEMBL 來源的紀錄，查核紀錄表摘要不寫成美國仿單
