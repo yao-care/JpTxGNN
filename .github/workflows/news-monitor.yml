@@ -39,6 +39,14 @@ jobs:
             python scripts/fetchers/japan_news.py
           fi
 
+      # 2026-12-02：依現行藥物資料重算新聞關鍵字的藥物連結（預測與原適應症分開、通用關鍵字不誤連；scripts/news_links.py），
+      # 再依有預測的在地病名查 Google News 搜尋（scripts/fetchers/google_search.py）
+      - name: Recompute news keyword drug links
+        run: python scripts/news_links.py
+
+      - name: Fetch Google News search for predicted indications
+        run: python scripts/fetchers/google_search.py || true
+
       # Step 3: 処理とページ生成
       - name: Process and generate pages
         run: python scripts/process_news.py
@@ -53,6 +61,7 @@ jobs:
 
           # 変更があるファイルのみ追加（存在しないパスを無視）
           [ -d data/news ] && git add data/news/*.json 2>/dev/null || true
+          [ -f docs/data/keywords.json ] && git add docs/data/keywords.json || true
           [ -d docs/_news ] && git add docs/_news/
           [ -f docs/data/news-index.json ] && git add docs/data/news-index.json
           [ -f docs/_data/drug_news.json ] && git add docs/_data/drug_news.json || true

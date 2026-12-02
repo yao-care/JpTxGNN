@@ -855,6 +855,14 @@ _so = _sso.problems()
 if _so:
     errors.append(f"搜尋索引的原適応症跟頁面既存適応症不一致 {len(_so)} 個，請跑 python3 scripts/sync_search_index_originals.py：{'；'.join(_so[:5])}")  # 24) 2026-12-01
 
+# 新聞關鍵字的藥物連結（2026-12-02；說明見 scripts/news_links.py）：預測與原適應症分開、通用關鍵字不誤連，
+# keywords.json 要等於依現行 search-index.json／drugs.json 重算的結果
+from news_links import check as _news_links_errors  # noqa: E402
+errors += _news_links_errors()
+# 新聞比對用的預測適應症在地同義詞（2026-12-02；說明見 scripts/build_news_synonyms.py）：每個詞過程式檢查、每個預測病名都處理過
+from build_news_synonyms import check as _news_syn_errors  # noqa: E402
+errors += _news_syn_errors()
+
 if errors:
     print(f"docs SEO 守門：✗ {len(errors)} 項")
     for e in errors:
