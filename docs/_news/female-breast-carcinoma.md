@@ -3,9 +3,9 @@ layout: default
 title: "乳がん (female breast carcinoma) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "乳がん (female breast carcinoma) に関する健康ニュース。ニュース 11 件、関連医薬品 7 件。"
+description: "乳がん (female breast carcinoma) に関する健康ニュース。ニュース 14 件、関連医薬品 7 件。"
 permalink: /news/female-breast-carcinoma/
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-02
 ---
 
 # 乳がん (female breast carcinoma) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-25
 ---
 
 <p class="key-answer" data-question="乳がん (female breast carcinoma) に関するニュースは？">
-<strong>乳がん (female breast carcinoma)</strong> には現在 <strong>11 件</strong>の関連ニュースと 7 件の関連医薬品があります。
+<strong>乳がん (female breast carcinoma)</strong> には現在 <strong>14 件</strong>の関連ニュースと 7 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,31 @@ last_modified_at: 2026-11-25
 </ul>
 </div>
 
-## 関連ニュース（11 件）
+## 関連ニュース（14 件）
+
+### [交感神経は「細胞外小胞」を介して乳がん細胞の転移関連形質を高める― 神経とがんをつなぐ新たな情報伝達機構を解明](https://news.google.com/rss/articles/CBMiXkFVX3lxTE56dGRTVmJQU0tiVzRVaUJtTk0yT19WVzNtY2daVEEtaWtNUkNwQlRTV0lSWXRQMk1LeTViV1M5c2xxZjVzOHB4Wkw5UDZfaW1hTldnR0M2VmdiMDlfWHc?oc=5)
+
+2026-12-02
+
+出典: [新潟日報](https://news.google.com/rss/articles/CBMiXkFVX3lxTE56dGRTVmJQU0tiVzRVaUJtTk0yT19WVzNtY2daVEEtaWtNUkNwQlRTV0lSWXRQMk1LeTViV1M5c2xxZjVzOHB4Wkw5UDZfaW1hTldnR0M2VmdiMDlfWHc?oc=5)
+
+---
+
+### [がん患者、特に乳がん患者にとって良いとされる食品トップ10。これらの食品は、患者の食事に取り入れるべきです。](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbjJtX1NfaGxaWG9BRVdJdXE5eU1JSC1kemhRbnd4cWVWT0hhZlZ3ZnUzcUN2Q002Tl9QRUJ4NFhnWFRYN2FRZGF3Rlo5UzhqamhaQy1qcFBybVQzc3BXbUU3SHU0am8wQ0lVa2FKM1VuUnBGWE00TVFTSHVrUkEtNGlsSXBpeS1wZTZxTnpTM2Z6d2MxMmpvTHE4dktRLUxHX0pTdTYzVmdtRm4tVmxraWpRcmM2T1NwRzdLaUthYS1rdw?oc=5)
+
+2026-12-01
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbjJtX1NfaGxaWG9BRVdJdXE5eU1JSC1kemhRbnd4cWVWT0hhZlZ3ZnUzcUN2Q002Tl9QRUJ4NFhnWFRYN2FRZGF3Rlo5UzhqamhaQy1qcFBybVQzc3BXbUU3SHU0am8wQ0lVa2FKM1VuUnBGWE00TVFTSHVrUkEtNGlsSXBpeS1wZTZxTnpTM2Z6d2MxMmpvTHE4dktRLUxHX0pTdTYzVmdtRm4tVmxraWpRcmM2T1NwRzdLaUthYS1rdw?oc=5)
+
+---
+
+### [乳がんは遺伝する？遺伝性乳がんの特徴と検査方法を解説](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iN0dyOWpnbkxKNWxVRlphS0c3eE56emVScFVid1Zab2t2NjdmOW5LX0ZDblc5d2YtRmdYclVUUGFiV21ndW84M0NrZkZsZDFyNUsxN2lyQlNFV1hzYlVv?oc=5)
+
+2026-11-28
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iN0dyOWpnbkxKNWxVRlphS0c3eE56emVScFVid1Zab2t2NjdmOW5LX0ZDblc5d2YtRmdYclVUUGFiV21ndW84M0NrZkZsZDFyNUsxN2lyQlNFV1hzYlVv?oc=5)
+
+---
 
 ### [働くママに乳がん、幼い子たちにどう伝えれば 髪も眉毛も抜けて…「普通に接してもらえて救われた」（ENCOUNT）](https://news.google.com/rss/articles/CBMif0FVX3lxTE91c2pzTmpBd2RsSFgxcl93dlowY2VuREw3X0JBRmszbHMyREJLcXZkUTlkV0RjTERtb1ozQ2pDOUNBU0VLN1NneGRvckZ1M0U2T2FiZjVMNUNjaHBidy1NWjdjYTQ3SlA4X3VuUDBraWdYMWRxQ181M3pqVk0zbFE?oc=5)
 

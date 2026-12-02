@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "閉経 (menopause) 関連ニュース"
+title: "更年期 (menopause) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "閉経 (menopause) に関する健康ニュース。ニュース 12 件、関連医薬品 2 件。"
+description: "更年期 (menopause) に関する健康ニュース。ニュース 12 件、関連医薬品 2 件。"
 permalink: /news/menopause/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-02
 ---
 
-# 閉経 (menopause) 関連ニュース
+# 更年期 (menopause) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="閉経 (menopause) に関するニュースは？">
-<strong>閉経 (menopause)</strong> には現在 <strong>12 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<p class="key-answer" data-question="更年期 (menopause) に関するニュースは？">
+<strong>更年期 (menopause)</strong> には現在 <strong>12 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「閉経」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品を一覧表示します。
+このページは「更年期」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品を一覧表示します。
 </div>
 
 <div class="related-drugs-card">

@@ -3,9 +3,9 @@ layout: default
 title: "大腸がん (colonic neoplasm) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "大腸がん (colonic neoplasm) に関する健康ニュース。ニュース 15 件、関連医薬品 1 件。"
+description: "大腸がん (colonic neoplasm) に関する健康ニュース。ニュース 16 件、関連医薬品 1 件。"
 permalink: /news/colonic-neoplasm/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-02
 ---
 
 # 大腸がん (colonic neoplasm) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-01
 ---
 
 <p class="key-answer" data-question="大腸がん (colonic neoplasm) に関するニュースは？">
-<strong>大腸がん (colonic neoplasm)</strong> には現在 <strong>15 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>大腸がん (colonic neoplasm)</strong> には現在 <strong>16 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-01
 </ul>
 </div>
 
-## 関連ニュース（15 件）
+## 関連ニュース（16 件）
+
+### [「大腸がん」はポリープから5〜10年かけてがん化？ 前の段階で見つけて切除する意味 (2026年12月1日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mOENDS1ZnWjJDbWZuR2xDdWh3OVpqeHh1ek4wcUNyeDhJdDRoYTJlVi0tMllPUVpZWWg3a184S2d5ME10SkU0Rlk1UHVtdlVQS1Z6dUVwcHg3N0JPWXc?oc=5)
+
+2026-12-01
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mOENDS1ZnWjJDbWZuR2xDdWh3OVpqeHh1ek4wcUNyeDhJdDRoYTJlVi0tMllPUVpZWWg3a184S2d5ME10SkU0Rlk1UHVtdlVQS1Z6dUVwcHg3N0JPWXc?oc=5)
+
+---
 
 ### [米国若年世代の大腸がん増加に発泡スチロール製カップが関係？ 新たな研究結果に驚き](https://news.google.com/rss/articles/CBMiZEFVX3lxTE02aUFCOWY0NkM2NGh4MzBjNnJrbkt3ai1WWHdWVE5BYTA1Qnc0QTg3SDBCWTYxb3pkLWszY2s0N1VVcFFGekl1UGpJMW1MTE5GeEFYelBlR0xWOGw0ZFI4LTBLVkM?oc=5)
 

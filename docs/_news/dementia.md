@@ -3,9 +3,9 @@ layout: default
 title: "認知症 (dementia) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "認知症 (dementia) に関する健康ニュース。ニュース 56 件、関連医薬品 2 件。"
+description: "認知症 (dementia) に関する健康ニュース。ニュース 57 件、関連医薬品 2 件。"
 permalink: /news/dementia/
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-02
 ---
 
 # 認知症 (dementia) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-30
 ---
 
 <p class="key-answer" data-question="認知症 (dementia) に関するニュースは？">
-<strong>認知症 (dementia)</strong> には現在 <strong>56 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>認知症 (dementia)</strong> には現在 <strong>57 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-11-30
 </ul>
 </div>
 
-## 関連ニュース（56 件）
+## 関連ニュース（57 件）
+
+### [住民集う新“健康拠点” 洞爺湖・認知症カフェ「さかえの杜まるっと」](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1qQW1GcksyVmxvNzJkTzFWdmhmS2VFM0VacDNBRzhXZmNJUXdpUzhKbHNkNlhBRFZWWTY5NElWNXppbW5rLUNCRzJKZw?oc=5)
+
+2026-12-01
+
+出典: [47NEWS](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1qQW1GcksyVmxvNzJkTzFWdmhmS2VFM0VacDNBRzhXZmNJUXdpUzhKbHNkNlhBRFZWWTY5NElWNXppbW5rLUNCRzJKZw?oc=5)
+
+---
 
 ### [認知症など認知障害を患っている65歳以上の高齢者10人のうち3人が記憶力と認知機能に否定的な影響を及ぼしかねない薬物を服用しているという研究結果が出た。 一部の睡眠薬と抗不安薬は、高齢者の脳機能を低下..](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QV1JuMUVOc1ZldVl0RFliR3o3S0FCMGFBTkRRVkxPRWVVdXZwaVVBUmh2Y3Q4UlhGWXIzV1BUVlFPMzNwcVFaaktFMA?oc=5)
 

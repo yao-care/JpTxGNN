@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "タミフルドライシロップ３％（選） に関する健康ニュース。予測適応症 0 件。"
 permalink: /news/oseltamivir/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-02
 ---
 
 # タミフルドライシロップ３％（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-01
 ---
 
 <p class="key-answer" data-question="タミフルドライシロップ３％（選） に関するニュースは？">
-<strong>タミフルドライシロップ３％（選）</strong> には現在 <strong>47 件</strong>の関連ニュースがあり、予測適応症は 0 件です。
+<strong>タミフルドライシロップ３％（選）</strong> には現在 <strong>48 件</strong>の関連ニュースがあり、予測適応症は 0 件です。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-01
 <p><a href="{{ '/drugs/oseltamivir/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（47 件）
+## 関連ニュース（48 件）
 
 ### [インフルエンザや風邪の症状が4割減？1日30分、一度に2、3個食べるとよいものとは【専門家が解説】（OTONA SALONE）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JME52YWZfWjRIaHhWaUNmdGlTQlQ0T1pzeWJNMkw3NGotM05JdDNzWHFBNGZuT21Va2thVFB4eExKeE1SUFJ0RU9BZ2U4aGNPWUw4c2g3S2ZLazNWd0ZtYmd4S011U2k2MVd1YVZoMzd0Sk45dDFwOWRXOHk5WXc?oc=5)
 
@@ -109,6 +109,14 @@ last_modified_at: 2026-12-01
 2026-11-25 <span class="news-indication-tag">インフルエンザ</span>
 
 出典: [NHKニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE03UFR1UXVOSGpVYkQyTGZvTk14RTctYnRzNHFXWVowTjh6cm9lSWtYbk9mU1NGVzRiX3ljdHFGXzRWc09nUklFcjktNTZqWEltLXlHWDlSR3RZZm1PcExZ?oc=5)
+
+---
+
+### [季節性インフルワクチン、牛由来鳥インフル抑制 経鼻で高い効果（毎日新聞）](https://news.google.com/rss/articles/CBMif0FVX3lxTFBNZVpJWmNheGZFWThwbUtBTHBiUlR4STlTX1hqbUJmenBMX0NYbllOYjhUWl9MR2VldGYtVlNzMk41TFhNbkZfaEZMWVhaSnVoakJOVkM0SHlibGMtR05Qd1hyWTE4SENPQ0tIVkNjZm1scG5vS3JBQV9fLXNleU0?oc=5)
+
+2026-11-25 <span class="news-indication-tag">インフルエンザ</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBNZVpJWmNheGZFWThwbUtBTHBiUlR4STlTX1hqbUJmenBMX0NYbllOYjhUWl9MR2VldGYtVlNzMk41TFhNbkZfaEZMWVhaSnVoakJOVkM0SHlibGMtR05Qd1hyWTE4SENPQ0tIVkNjZm1scG5vS3JBQV9fLXNleU0?oc=5)
 
 ---
 

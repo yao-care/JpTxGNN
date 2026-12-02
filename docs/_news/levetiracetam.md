@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "レベチラセタム粒状錠５００ｍｇ「サワイ」 に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/levetiracetam/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-02
 ---
 
 # レベチラセタム粒状錠５００ｍｇ「サワイ」 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-01
 ---
 
 <p class="key-answer" data-question="レベチラセタム粒状錠５００ｍｇ「サワイ」 に関するニュースは？">
-<strong>レベチラセタム粒状錠５００ｍｇ「サワイ」</strong> には現在 <strong>101 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>レベチラセタム粒状錠５００ｍｇ「サワイ」</strong> には現在 <strong>115 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,111 @@ last_modified_at: 2026-12-01
 <p><a href="{{ '/drugs/levetiracetam/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（101 件）
+## 関連ニュース（115 件）
+
+### [「しゃがむのがおっくう…」70代からの庭仕事はレイズドベッドやスタンド鉢で　冬に迎えたい春の草花3選(LIMO)](https://news.yahoo.co.jp/articles/edc6e33e4411ab46dc074fe407b5fe71f29edd21?source=rss)
+
+2026-12-02 <span class="news-indication-tag">がん</span>
+
+出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/edc6e33e4411ab46dc074fe407b5fe71f29edd21?source=rss)
+
+---
+
+### [複数の癌の治療に用いられる希少医薬品のリストを拡大する提案。](https://news.google.com/rss/articles/CBMikwFBVV95cUxOX1kyLWpJOXh5SHRSWU1SSXNIc21pYTVSNXRCck45V18tbEVVUHJsdmE2TGVhWFlvZ3AxRGIxbG83OWlNVjlNc3dGdzBpWGV6cE1xMVlNN0dDUHcxWFZOcnl0UVA0emxhbjFKeTZFbXFRUnBTYnhxNzQ5RmFFTVhiaEhtX3IyVmFrb1BkRndxbnBiRjA?oc=5)
+
+2026-12-02 <span class="news-indication-tag">癌</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOX1kyLWpJOXh5SHRSWU1SSXNIc21pYTVSNXRCck45V18tbEVVUHJsdmE2TGVhWFlvZ3AxRGIxbG83OWlNVjlNc3dGdzBpWGV6cE1xMVlNN0dDUHcxWFZOcnl0UVA0emxhbjFKeTZFbXFRUnBTYnhxNzQ5RmFFTVhiaEhtX3IyVmFrb1BkRndxbnBiRjA?oc=5)
+
+---
+
+### [交感神経は「細胞外小胞」を介して乳がん細胞の転移関連形質を高める― 神経とがんをつなぐ新たな情報伝達機構を解明](https://news.google.com/rss/articles/CBMiXkFVX3lxTE56dGRTVmJQU0tiVzRVaUJtTk0yT19WVzNtY2daVEEtaWtNUkNwQlRTV0lSWXRQMk1LeTViV1M5c2xxZjVzOHB4Wkw5UDZfaW1hTldnR0M2VmdiMDlfWHc?oc=5)
+
+2026-12-02 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
+
+出典: [新潟日報](https://news.google.com/rss/articles/CBMiXkFVX3lxTE56dGRTVmJQU0tiVzRVaUJtTk0yT19WVzNtY2daVEEtaWtNUkNwQlRTV0lSWXRQMk1LeTViV1M5c2xxZjVzOHB4Wkw5UDZfaW1hTldnR0M2VmdiMDlfWHc?oc=5)
+
+---
+
+### [皮膚がん判定アプリに落とし穴、10種類すべてが精度基準を満たさず](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9UaGpZenFDZG9PMDN0cXB6bWdzZDNNYkVJYVBPNWhHOTA0ekxvLUh3Ni11b1ROTnlTY0FtclY3VlppdzZPcURN?oc=5)
+
+2026-12-02 <span class="news-indication-tag">がん</span>
+
+出典: [フロントロウ](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9UaGpZenFDZG9PMDN0cXB6bWdzZDNNYkVJYVBPNWhHOTA0ekxvLUh3Ni11b1ROTnlTY0FtclY3VlppdzZPcURN?oc=5)
+
+---
+
+### [診断8年前の血液から前立腺がんリスクを予測する機械学習モデル - The Medical AI Times](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xMWJXbDZrNlEwYXZqMkVvUExQX1d5TTFpNGRuQkh0X01sN0NzSE5HZ0hpUlBSLVNMYTJRMGVRXzhIajlLdUFjR1NDUThGWnRz?oc=5)
+
+2026-12-02 <span class="news-indication-tag">がん</span>
+
+出典: [The Medical AI Times](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xMWJXbDZrNlEwYXZqMkVvUExQX1d5TTFpNGRuQkh0X01sN0NzSE5HZ0hpUlBSLVNMYTJRMGVRXzhIajlLdUFjR1NDUThGWnRz?oc=5)
+
+---
+
+### [がんは避けられない病気ではない。10例中4例は予防可能である。](https://news.google.com/rss/articles/CBMimgFBVV95cUxNbFA5eUl4NGF3LTNrYlZmd3pFakhRNUFvcFh0ZlJFWThrUGlXQmpyR21tZi1ELVRCSGlITWQxYnBkOVhLeEI1VUR2NncydmF1czhyYzMyZUNJcnRVWC14RTJFeFlwSy1tYnR6X2s5UURQdkVMeTJBNzZ6OEVCZTVOc0tlcU5CX1Rick5Ib1EtaVNKYWYycEQ2ZElB?oc=5)
+
+2026-12-02 <span class="news-indication-tag">がん</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNbFA5eUl4NGF3LTNrYlZmd3pFakhRNUFvcFh0ZlJFWThrUGlXQmpyR21tZi1ELVRCSGlITWQxYnBkOVhLeEI1VUR2NncydmF1czhyYzMyZUNJcnRVWC14RTJFeFlwSy1tYnR6X2s5UURQdkVMeTJBNzZ6OEVCZTVOc0tlcU5CX1Rick5Ib1EtaVNKYWYycEQ2ZElB?oc=5)
+
+---
+
+### [MSD、京大病院、NTTプレシジョンメディシンがオンコロジー領域におけるリアルワールドデータ活用に向けたパートナーシップ協定を締結（NTTプレシジョンメディシン株式会社）(Yahoo!ニュース PR［PR］)](https://news.yahoo.co.jp/articles/809f8c685614246c9b72a84503754ce1b36860e0?source=rss)
+
+2026-12-02 <span class="news-indication-tag">がん</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/809f8c685614246c9b72a84503754ce1b36860e0?source=rss)
+
+---
+
+### [リハビリテックのRehab、外来がん患者向けオンライン運動支援サービス「キャンリハ」を正式リリース（株式会社Rehab for JAPAN）(Yahoo!ニュース PR［PR］)](https://news.yahoo.co.jp/articles/8aa79cba1489ede67854ee40d389e356f308b87b?source=rss)
+
+2026-12-02 <span class="news-indication-tag">がん</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/8aa79cba1489ede67854ee40d389e356f308b87b?source=rss)
+
+---
+
+### [肺大細胞神経内分泌がんの新分類を提案、全ゲノム・空間オミクス解析を実施－東大ほか](https://news.google.com/rss/articles/CBMihgFBVV95cUxQUy1wSGl5d25rX3NPeFcwa1MwVkVhcFh3ZHAtVXl1SWxKWGxqUTBhMHR3LTVwbE5mTDBrQ09UR0ZOSG1sYTZQX09ocXA1d1hIODhXN0VyYnU1SmJ3bF9PMU42R0l0NnA5ajdNRlNldmQ0ZHJ0YlYxd2RDc3BoVUlhUlRZSW82QQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">がん</span>
+
+出典: [QLifePro](https://news.google.com/rss/articles/CBMihgFBVV95cUxQUy1wSGl5d25rX3NPeFcwa1MwVkVhcFh3ZHAtVXl1SWxKWGxqUTBhMHR3LTVwbE5mTDBrQ09UR0ZOSG1sYTZQX09ocXA1d1hIODhXN0VyYnU1SmJ3bF9PMU42R0l0NnA5ajdNRlNldmQ0ZHJ0YlYxd2RDc3BoVUlhUlRZSW82QQ?oc=5)
+
+---
+
+### [膵臓がんに新たな飲み薬、治験で生存期間2倍に 課題は高価格](https://news.google.com/rss/articles/CBMibEFVX3lxTE5tandXeDZ1M2RtNEVfV0pUQVN4X0pQeEJZTmZKZkYxMzRLU2pRSDcyQ3c5aEQ4LV9qYVpWcWEtTTgyOUVqYlBXYW5UWG1feDZEWTgzbDRFNEJDYWR6Z3h1WERNeV8wbWxWUjM4cQ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">膵臓がん</span>
+
+出典: [日本経済新聞](https://news.google.com/rss/articles/CBMibEFVX3lxTE5tandXeDZ1M2RtNEVfV0pUQVN4X0pQeEJZTmZKZkYxMzRLU2pRSDcyQ3c5aEQ4LV9qYVpWcWEtTTgyOUVqYlBXYW5UWG1feDZEWTgzbDRFNEJDYWR6Z3h1WERNeV8wbWxWUjM4cQ?oc=5)
+
+---
+
+### [若年の脳腫瘍患者のきょうだいは、がんリスクが倍以上に高いことが研究で判明](https://news.google.com/rss/articles/CBMinAFBVV95cUxQVElnNDBUR09nd1VsRWpYMTcyWVFIX0lwVDk5V1VHcEhOZkZFYnB2RHhNLTFtOGF2RXlWaUZmenZxN0N0TWVCN2w0VkRocTROc25BbFlKSkJNSnpTWWpmbGhpemR3R2JSbjNTM2plZHZuSVNSVE1HM25HY1d4dm1famVZemlUd0pSTUZ0Z0VVcUp5OGVJR2dPWnJ5Q1Q?oc=5)
+
+2026-12-01 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">腫瘍</span>
+
+出典: [Mezha.net](https://news.google.com/rss/articles/CBMinAFBVV95cUxQVElnNDBUR09nd1VsRWpYMTcyWVFIX0lwVDk5V1VHcEhOZkZFYnB2RHhNLTFtOGF2RXlWaUZmenZxN0N0TWVCN2w0VkRocTROc25BbFlKSkJNSnpTWWpmbGhpemR3R2JSbjNTM2plZHZuSVNSVE1HM25HY1d4dm1famVZemlUd0pSTUZ0Z0VVcUp5OGVJR2dPWnJ5Q1Q?oc=5)
+
+---
+
+### [がん患者、特に乳がん患者にとって良いとされる食品トップ10。これらの食品は、患者の食事に取り入れるべきです。](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbjJtX1NfaGxaWG9BRVdJdXE5eU1JSC1kemhRbnd4cWVWT0hhZlZ3ZnUzcUN2Q002Tl9QRUJ4NFhnWFRYN2FRZGF3Rlo5UzhqamhaQy1qcFBybVQzc3BXbUU3SHU0am8wQ0lVa2FKM1VuUnBGWE00TVFTSHVrUkEtNGlsSXBpeS1wZTZxTnpTM2Z6d2MxMmpvTHE4dktRLUxHX0pTdTYzVmdtRm4tVmxraWpRcmM2T1NwRzdLaUthYS1rdw?oc=5)
+
+2026-12-01 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbjJtX1NfaGxaWG9BRVdJdXE5eU1JSC1kemhRbnd4cWVWT0hhZlZ3ZnUzcUN2Q002Tl9QRUJ4NFhnWFRYN2FRZGF3Rlo5UzhqamhaQy1qcFBybVQzc3BXbUU3SHU0am8wQ0lVa2FKM1VuUnBGWE00TVFTSHVrUkEtNGlsSXBpeS1wZTZxTnpTM2Z6d2MxMmpvTHE4dktRLUxHX0pTdTYzVmdtRm4tVmxraWpRcmM2T1NwRzdLaUthYS1rdw?oc=5)
+
+---
+
+### [「大腸がん」はポリープから5〜10年かけてがん化？ 前の段階で見つけて切除する意味 (2026年12月1日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mOENDS1ZnWjJDbWZuR2xDdWh3OVpqeHh1ek4wcUNyeDhJdDRoYTJlVi0tMllPUVpZWWg3a184S2d5ME10SkU0Rlk1UHVtdlVQS1Z6dUVwcHg3N0JPWXc?oc=5)
+
+2026-12-01 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">大腸がん</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mOENDS1ZnWjJDbWZuR2xDdWh3OVpqeHh1ek4wcUNyeDhJdDRoYTJlVi0tMllPUVpZWWg3a184S2d5ME10SkU0Rlk1UHVtdlVQS1Z6dUVwcHg3N0JPWXc?oc=5)
+
+---
 
 ### [大きな腫瘍を取り除いた高齢の保護犬マディ、後ろ脚の変形は残ったまま「迎えてくれる人」を待つ(LIMO)](https://news.yahoo.co.jp/articles/6ac3dc9bb3baaa234b084d8de49703a75b5f080e?source=rss)
 
@@ -99,19 +203,19 @@ last_modified_at: 2026-12-01
 
 ---
 
-### [「がんと運動」セミナーを開催がんの予防・治療中・治療後のからだと運動の関係 - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE9VTEUzcGU2M0phbDdMUE9iWGZhU1ppbXlGbE9FVnZqeXFUSWxQMHNmekFHNXZ6R3lxUUh0SExiejU4WFlWSlZkRHg1d3YzcHU0MzNlREEwY3BwT3NDbURkSlgxc29oWWEwTmc?oc=5)
-
-2026-11-30 <span class="news-indication-tag">がん</span>
-
-出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE9VTEUzcGU2M0phbDdMUE9iWGZhU1ppbXlGbE9FVnZqeXFUSWxQMHNmekFHNXZ6R3lxUUh0SExiejU4WFlWSlZkRHg1d3YzcHU0MzNlREEwY3BwT3NDbURkSlgxc29oWWEwTmc?oc=5)
-
----
-
 ### [子宮体がんで予後良好の可能性が高いPOLE遺伝子のまれな変異を特定 がん遺伝子パネル検査結果から評価する新たな指標も考案 - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE9RcXJ6ZDA2Vml6UFJDcTV4V0hMenM1MERmV3B4aHljVElsRG9IUVFQMmlPdXBFZmlrLWZHMHpKQmJkOG53SjZmUVlJMTBObnRZMldXWkJLSU5ReVNWdURsTEg3Z09NM2Y1d0E?oc=5)
 
 2026-11-30 <span class="news-indication-tag">がん</span>
 
 出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE9RcXJ6ZDA2Vml6UFJDcTV4V0hMenM1MERmV3B4aHljVElsRG9IUVFQMmlPdXBFZmlrLWZHMHpKQmJkOG53SjZmUVlJMTBObnRZMldXWkJLSU5ReVNWdURsTEg3Z09NM2Y1d0E?oc=5)
+
+---
+
+### [「がんと運動」セミナーを開催がんの予防・治療中・治療後のからだと運動の関係 - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE9VTEUzcGU2M0phbDdMUE9iWGZhU1ppbXlGbE9FVnZqeXFUSWxQMHNmekFHNXZ6R3lxUUh0SExiejU4WFlWSlZkRHg1d3YzcHU0MzNlREEwY3BwT3NDbURkSlgxc29oWWEwTmc?oc=5)
+
+2026-11-30 <span class="news-indication-tag">がん</span>
+
+出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE9VTEUzcGU2M0phbDdMUE9iWGZhU1ppbXlGbE9FVnZqeXFUSWxQMHNmekFHNXZ6R3lxUUh0SExiejU4WFlWSlZkRHg1d3YzcHU0MzNlREEwY3BwT3NDbURkSlgxc29oWWEwTmc?oc=5)
 
 ---
 
@@ -160,6 +264,14 @@ last_modified_at: 2026-12-01
 2026-11-29 <span class="news-indication-tag">がん</span>
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/38d320dce006048f7f2c62ae3df75a9383c497ce?source=rss)
+
+---
+
+### [乳がんは遺伝する？遺伝性乳がんの特徴と検査方法を解説](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iN0dyOWpnbkxKNWxVRlphS0c3eE56emVScFVid1Zab2t2NjdmOW5LX0ZDblc5d2YtRmdYclVUUGFiV21ndW84M0NrZkZsZDFyNUsxN2lyQlNFV1hzYlVv?oc=5)
+
+2026-11-28 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iN0dyOWpnbkxKNWxVRlphS0c3eE56emVScFVid1Zab2t2NjdmOW5LX0ZDblc5d2YtRmdYclVUUGFiV21ndW84M0NrZkZsZDFyNUsxN2lyQlNFV1hzYlVv?oc=5)
 
 ---
 

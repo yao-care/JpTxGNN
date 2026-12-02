@@ -3,9 +3,9 @@ layout: default
 title: "インフルエンザ (influenza) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "インフルエンザ (influenza) に関する健康ニュース。ニュース 40 件、関連医薬品 1 件。"
+description: "インフルエンザ (influenza) に関する健康ニュース。ニュース 41 件、関連医薬品 1 件。"
 permalink: /news/influenza/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-02
 ---
 
 # インフルエンザ (influenza) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-01
 ---
 
 <p class="key-answer" data-question="インフルエンザ (influenza) に関するニュースは？">
-<strong>インフルエンザ (influenza)</strong> には現在 <strong>40 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>インフルエンザ (influenza)</strong> には現在 <strong>41 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-01
 </ul>
 </div>
 
-## 関連ニュース（40 件）
+## 関連ニュース（41 件）
 
 ### [インフルエンザや風邪の症状が4割減？1日30分、一度に2、3個食べるとよいものとは【専門家が解説】（OTONA SALONE）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JME52YWZfWjRIaHhWaUNmdGlTQlQ0T1pzeWJNMkw3NGotM05JdDNzWHFBNGZuT21Va2thVFB4eExKeE1SUFJ0RU9BZ2U4aGNPWUw4c2g3S2ZLazNWd0ZtYmd4S011U2k2MVd1YVZoMzd0Sk45dDFwOWRXOHk5WXc?oc=5)
 
@@ -109,6 +109,14 @@ last_modified_at: 2026-12-01
 2026-11-25
 
 出典: [NHKニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE03UFR1UXVOSGpVYkQyTGZvTk14RTctYnRzNHFXWVowTjh6cm9lSWtYbk9mU1NGVzRiX3ljdHFGXzRWc09nUklFcjktNTZqWEltLXlHWDlSR3RZZm1PcExZ?oc=5)
+
+---
+
+### [季節性インフルワクチン、牛由来鳥インフル抑制 経鼻で高い効果（毎日新聞）](https://news.google.com/rss/articles/CBMif0FVX3lxTFBNZVpJWmNheGZFWThwbUtBTHBiUlR4STlTX1hqbUJmenBMX0NYbllOYjhUWl9MR2VldGYtVlNzMk41TFhNbkZfaEZMWVhaSnVoakJOVkM0SHlibGMtR05Qd1hyWTE4SENPQ0tIVkNjZm1scG5vS3JBQV9fLXNleU0?oc=5)
+
+2026-11-25
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBNZVpJWmNheGZFWThwbUtBTHBiUlR4STlTX1hqbUJmenBMX0NYbllOYjhUWl9MR2VldGYtVlNzMk41TFhNbkZfaEZMWVhaSnVoakJOVkM0SHlibGMtR05Qd1hyWTE4SENPQ0tIVkNjZm1scG5vS3JBQV9fLXNleU0?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "サインバルタカプセル３０ｍｇ（選） に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/duloxetine/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-02
 ---
 
 # サインバルタカプセル３０ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-01
 ---
 
 <p class="key-answer" data-question="サインバルタカプセル３０ｍｇ（選） に関するニュースは？">
-<strong>サインバルタカプセル３０ｍｇ（選）</strong> には現在 <strong>15 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>サインバルタカプセル３０ｍｇ（選）</strong> には現在 <strong>16 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,13 +42,21 @@ last_modified_at: 2026-12-01
 <p><a href="{{ '/drugs/duloxetine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（15 件）
+## 関連ニュース（16 件）
 
 ### [脳ドック受診者における無症候性頸動脈硬化と腸内細菌叢の関連および性差を解明 - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE9PQ3FHMy1pSHg2bnNPSUhHcGFtWjl4MHBhVDdBNmFrWVpFb2hrRDRYMW1waDhscVNRT0ROS1Vpd09JWkNKUm5xZ0pWcFhYcmM0UWhCcVo1eXV6Wng3aXVfOVFLVlBVOUEzU3c?oc=5)
 
 2026-12-01 <span class="news-indication-tag">動脈硬化</span>
 
 出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE9PQ3FHMy1pSHg2bnNPSUhHcGFtWjl4MHBhVDdBNmFrWVpFb2hrRDRYMW1waDhscVNRT0ROS1Vpd09JWkNKUm5xZ0pWcFhYcmM0UWhCcVo1eXV6Wng3aXVfOVFLVlBVOUEzU3c?oc=5)
+
+---
+
+### [ネアンデルタール人のDNAが現代人の脳にもたらす意外なメリット、統合失調症リスクが低下（ナショナル ジオグラフィック日本版）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1ST0pNbm9GbWM4dUhWNVdudWNkeUlSY3kyZGNKM3o1SUNacVc5YXhtWTBEZHpoc2FCbEpiZ0tKUzBvSDB3V05DTXBsRjZlSVlxN0o1VS15YUo1aXpuMWJ6ZzZoRWZmWlA1eXdUMlRnanNzSGVyc0xXaXF3NTNCazg?oc=5)
+
+2026-11-27 <span class="news-indication-tag">統合失調症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1ST0pNbm9GbWM4dUhWNVdudWNkeUlSY3kyZGNKM3o1SUNacVc5YXhtWTBEZHpoc2FCbEpiZ0tKUzBvSDB3V05DTXBsRjZlSVlxN0o1VS15YUo1aXpuMWJ6ZzZoRWZmWlA1eXdUMlRnanNzSGVyc0xXaXF3NTNCazg?oc=5)
 
 ---
 
