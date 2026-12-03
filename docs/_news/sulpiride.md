@@ -1,0 +1,220 @@
+---
+layout: default
+title: "Sulpiride 関連ニュース"
+parent: 健康ニュース
+nav_exclude: true
+description: "Sulpiride に関する健康ニュース。予測適応症 9 件。"
+permalink: /news/sulpiride/
+last_modified_at: 2026-12-03
+---
+
+# Sulpiride 関連ニュース
+
+[← ニュース一覧に戻る]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Sulpiride に関するニュースは？">
+<strong>Sulpiride</strong> には現在 <strong>13 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+</p>
+
+<div class="key-takeaway">
+このページは Sulpiride のAI予測適応症と最新の健康ニュースをまとめたものです。オレンジ色で示された適応症は、最近ニュースで取り上げられたことを示します。
+</div>
+
+<div class="drug-info-card">
+<strong>医薬品情報</strong>
+<ul>
+<li><strong>エビデンスレベル</strong>: L5</li>
+<li><strong>予測適応症（9 件）</strong>:<ul>
+<li>網膜ジストロフィー (retinal dystrophy with or without extraocular anomalies)</li>
+<li>hydranencephaly (disease)</li>
+<li>polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis</li>
+<li>Charcot-Marie-Tooth disease, demyelinating, type 1G</li>
+<li>myopia X-linked</li>
+<li>フコシル化欠損を伴う先天性糖鎖修飾異常症 (congenital disorder of glycosylation with defective fucosylation)</li>
+<li>myopia 26, X-linked, female-limited</li>
+<li>syndromic myopia</li>
+<li>atypical glycine encephalopathy</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/sulpiride/' | relative_url }}">医薬品レポート全文を見る →</a></p>
+</div>
+
+## 関連ニュース（13 件）
+
+### [「十二指腸潰瘍」が食後“2〜3時間”で痛む理由！『胃潰瘍』とは逆になる原因とは？ (2026年12月3日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBSFNEWFJFeW1vMmhHUUVQanZXa2pPTmZ3TE9BM3lBTzNyRlVrZHpOTFRUOTZYSEQtejB3SGtwLTNLaEllOGJickU4SU5VX0RmN0dWQmltXzdobFZiV3c?oc=5)
+
+2026-12-03 <span class="news-indication-tag">十二指腸潰瘍</span>
+
+<span class="news-basis">対応：「十二指腸潰瘍」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBSFNEWFJFeW1vMmhHUUVQanZXa2pPTmZ3TE9BM3lBTzNyRlVrZHpOTFRUOTZYSEQtejB3SGtwLTNLaEllOGJickU4SU5VX0RmN0dWQmltXzdobFZiV3c?oc=5)
+
+---
+
+### [「十二指腸潰瘍」の放置で起こる“3つの合併症”！『初期症状』悪化のサインを解説 (2026年12月2日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxT0M5azY2ZTU4eXFPbFE2SkhLZW5mazl3Q05sZW8ydk8wcnlRa3VPLUNNbnJMQVRsanFMYlp5RHE5Zzhmcm4xSGlzTVIzRmFOR0tjb3FEQklTS1NpSUE?oc=5)
+
+2026-12-02 <span class="news-indication-tag">十二指腸潰瘍</span>
+
+<span class="news-basis">対応：「十二指腸潰瘍」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxT0M5azY2ZTU4eXFPbFE2SkhLZW5mazl3Q05sZW8ydk8wcnlRa3VPLUNNbnJMQVRsanFMYlp5RHE5Zzhmcm4xSGlzTVIzRmFOR0tjb3FEQklTS1NpSUE?oc=5)
+
+---
+
+### [十二指腸潰瘍の初期症状とその特徴](https://news.google.com/rss/articles/CBMiX0FVX3lxTE90dXY2eWk0elUyYlRBZXpOZVZHYm41NWtTVVFrWDRsdVpyVnJfY1VtVWFVemZGU2hZa1VmXzhKTFFtSmJjRVd0ekx2bjQtUmxNSEQ4RGhsZzJNMUdSekRn?oc=5)
+
+2026-12-01 <span class="news-indication-tag">十二指腸潰瘍</span>
+
+<span class="news-basis">対応：「十二指腸潰瘍」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE90dXY2eWk0elUyYlRBZXpOZVZHYm41NWtTVVFrWDRsdVpyVnJfY1VtVWFVemZGU2hZa1VmXzhKTFFtSmJjRVd0ekx2bjQtUmxNSEQ4RGhsZzJNMUdSekRn?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTFBWcW52a2M5aDI3TTRSZVdwem96Y3lpRDlzYVlZNmJNcFZsc2ZpdmszTFNXSmE0dldtQ0hsTUJUdWkwanZ5S1pWeW5VRTNHSURiS2NWbGdaeGV2RkhJTGhzUEktYWRabVIzTUkyQ1liMUtfM2dxbmw0RS1OSk0?oc=5)
+
+---
+
+### [18歳の男性は、黒い便が出た後、十二指腸潰瘍からの出血を発見し、驚いた。](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZkk1c0l3a2F1RXZzaVpDWGVmQ2J5UlF6WGt3eFdUQTZiSkJKbU9ET0VJZzFOQlRXVTJkZTFIU0t5VVhTNDRENlN2cFdocnZ1LXZPbTRiajI0N0VPcFJrQ25KZ1FHdm84T0p6LV8yNTlhUnJMZmFGbFdhOEotcnMxZERFTjZBdzU2ZHZXQWUzUTJleG0xYVdXczl2TzhjVmpxVG1odm9NQjdJYk15dlJZ?oc=5)
+
+2026-11-29 <span class="news-indication-tag">十二指腸潰瘍</span>
+
+<span class="news-basis">対応：「十二指腸潰瘍」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZkk1c0l3a2F1RXZzaVpDWGVmQ2J5UlF6WGt3eFdUQTZiSkJKbU9ET0VJZzFOQlRXVTJkZTFIU0t5VVhTNDRENlN2cFdocnZ1LXZPbTRiajI0N0VPcFJrQ25KZ1FHdm84T0p6LV8yNTlhUnJMZmFGbFdhOEotcnMxZERFTjZBdzU2ZHZXQWUzUTJleG0xYVdXczl2TzhjVmpxVG1odm9NQjdJYk15dlJZ?oc=5)
+
+---
+
+### [重度のうつ病を公表 はらぺこツインズ 姉のかこ（35）「頭が死ぬほど痛い」病気が悪化](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LdDFFVmFOQWdGU1FvQzJmWTItcjFxQTJDckJYQUdWNnhmWkVLeWcxdWpPWk1qNVdsTHZrb2h6dHZ2Ql9qNkRUc2VmRXNfeEZnVmd4Vk1rWWlZOXA1TUwzRUhlVk02RWPSAWxBVV95cUxQdUNuYmJGc3VHT1pQZTlqZ0JteEZ6ZUJvZjhRTVlEbHh6NWs2dF84TnpmcWNmb2ZGdVF1RFFLZGJHX29kdHNRMExuU3Awc2hDQ1hPYVR6QUl1YVBqYUZzUkJ5RFlkanZDRTlxN0s?oc=5)
+
+2026-11-28 <span class="news-indication-tag">うつ病</span>
+
+<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LdDFFVmFOQWdGU1FvQzJmWTItcjFxQTJDckJYQUdWNnhmWkVLeWcxdWpPWk1qNVdsTHZrb2h6dHZ2Ql9qNkRUc2VmRXNfeEZnVmd4Vk1rWWlZOXA1TUwzRUhlVk02RWPSAWxBVV95cUxQdUNuYmJGc3VHT1pQZTlqZ0JteEZ6ZUJvZjhRTVlEbHh6NWs2dF84TnpmcWNmb2ZGdVF1RFFLZGJHX29kdHNRMExuU3Awc2hDQ1hPYVR6QUl1YVBqYUZzUkJ5RFlkanZDRTlxN0s?oc=5)
+
+---
+
+### [重度のうつ病を公表 はらぺこツインズ 姉のかこ(35)「頭が死ぬほど痛い」病気が悪化](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RRHowY3Y1ZXRzanJldjIzU2RpRGxMcW1ELXUxazY2d05IMk5YOFdodVVKUTR5RmVYRjhBc3c5ODlTa3lPX1JNcXZTQnJ2U0piR1ZBcjRnZ2xqZUlz?oc=5)
+
+2026-11-27 <span class="news-indication-tag">うつ病</span>
+
+<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
+
+出典: [ABEMA](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RRHowY3Y1ZXRzanJldjIzU2RpRGxMcW1ELXUxazY2d05IMk5YOFdodVVKUTR5RmVYRjhBc3c5ODlTa3lPX1JNcXZTQnJ2U0piR1ZBcjRnZ2xqZUlz?oc=5)
+
+---
+
+### [ネアンデルタール人のDNAが現代人の脳にもたらす意外なメリット、統合失調症リスクが低下（ナショナル ジオグラフィック日本版）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1ST0pNbm9GbWM4dUhWNVdudWNkeUlSY3kyZGNKM3o1SUNacVc5YXhtWTBEZHpoc2FCbEpiZ0tKUzBvSDB3V05DTXBsRjZlSVlxN0o1VS15YUo1aXpuMWJ6ZzZoRWZmWlA1eXdUMlRnanNzSGVyc0xXaXF3NTNCazg?oc=5)
+
+2026-11-27 <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1ST0pNbm9GbWM4dUhWNVdudWNkeUlSY3kyZGNKM3o1SUNacVc5YXhtWTBEZHpoc2FCbEpiZ0tKUzBvSDB3V05DTXBsRjZlSVlxN0o1VS15YUo1aXpuMWJ6ZzZoRWZmWlA1eXdUMlRnanNzSGVyc0xXaXF3NTNCazg?oc=5)
+
+---
+
+### [ネアンデルタール人のDNAが現代人の脳にもたらす意外なメリット、統合失調症リスクが低下(ナショナル ジオグラフィック日本版)](https://news.yahoo.co.jp/articles/4c9ba7b329f7a4844240ae4a03d51d28bc9bf953?source=rss)
+
+2026-11-27 <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/4c9ba7b329f7a4844240ae4a03d51d28bc9bf953?source=rss)
+
+---
+
+### [うつ病公表の姉妹ユーチューバー、２カ月以上続く病気明かす「毎日頭が死ぬほど痛い」（日刊スポーツ）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1fdG5iUUU0WmhVQTl0eHFYTS1ucU83emxpeXNkbzN2ZDEydHVIbVZ2Q08za1JJbGFIZlZwdGlUbmFRRzRqUXUtY2JZNVdiUVFKMG0zblljem9sXzBOWlNOd3ZuWkRiSkM1N01ST2lJT0t2M2NvWlhQRDQxeGtDcDg?oc=5)
+
+2026-11-27 <span class="news-indication-tag">うつ病</span>
+
+<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1fdG5iUUU0WmhVQTl0eHFYTS1ucU83emxpeXNkbzN2ZDEydHVIbVZ2Q08za1JJbGFIZlZwdGlUbmFRRzRqUXUtY2JZNVdiUVFKMG0zblljem9sXzBOWlNOd3ZuWkRiSkM1N01ST2lJT0t2M2NvWlhQRDQxeGtDcDg?oc=5)
+
+---
+
+### [ネアンデルタール人から受け継いだ遺伝子が現代人の脳や統合失調症リスクに影響している可能性](https://news.google.com/rss/articles/CBMihwFBVV95cUxPaVQ0dWJCUDVFUVh1bmhXZ1VqVlg4T1psbExTYjFnbnpmeGtNVEZ1YUxPblExSmV5U0pqWVd1NkJnXzF5TDJyNTZ6dkllU09MRjc4UVROUmxLMzJkUDNvUlRXZHBCaEN2V3BuSUdQakZMQzJVNWJtOU5QT0Q0b252dXI4TFZHUms?oc=5)
+
+2026-11-17 <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
+
+出典: [GIGAZINE](https://news.google.com/rss/articles/CBMihwFBVV95cUxPaVQ0dWJCUDVFUVh1bmhXZ1VqVlg4T1psbExTYjFnbnpmeGtNVEZ1YUxPblExSmV5U0pqWVd1NkJnXzF5TDJyNTZ6dkllU09MRjc4UVROUmxLMzJkUDNvUlRXZHBCaEN2V3BuSUdQakZMQzJVNWJtOU5QT0Q0b252dXI4TFZHUms?oc=5)
+
+---
+
+### [ネアンデルタール人から受け継いだ遺伝子が現代人の脳や統合失調症リスクに影響している可能性 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5HYkg3LXVWLUR0VVQ0UTlmdjVtb0pHakpwLTJVWE1XcEdyN3hwYzZDc19PR2dJZGFtZGs5dFNZbHJmQTdOSG5veHFPZXZBa29QUVRkWlVSWTIxT01kMlZPamNQd2xyWVYwX0pxS0ln?oc=5)
+
+2026-11-17 <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
+
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5HYkg3LXVWLUR0VVQ0UTlmdjVtb0pHakpwLTJVWE1XcEdyN3hwYzZDc19PR2dJZGFtZGs5dFNZbHJmQTdOSG5veHFPZXZBa29QUVRkWlVSWTIxT01kMlZPamNQd2xyWVYwX0pxS0ln?oc=5)
+
+---
+
+### [ネアンデルタール由来変異が後頭葉縮小と統合失調症リスク低下示す](https://news.google.com/rss/articles/CBMigAFBVV95cUxOLWdUcUhUS29ZcE1TSnFFS2MtTUgtVFFWN1VUSEJvS3BKcjVneXpXc2FKMVBrY2lNY2IzNkJqaG0yb0hHcWtKZGxnWUszLWxRZi1NcWVIUkJyNmpuT21YcGthUXppcnNZODNuamlmbFhuNGVlZ3lRWnF1QlN2czNJetIBlAFBVV95cUxPQUU3TDlMUXB3OXZiZXlpZTN1QVFyR3Z4NE9qQWNPa3BYQ0V1Z0E3SWo2OXo2RkRxdWhuVkxOWDR6Rk01OW9FYjl6TjRMQmlpX0lmYzlzSFNVc29CM2g0TTlPQlpvSnpLa0Y3bXJrMmZUTEVqdkVjQmNSX0htOHBha0FtWkZmaURxX0dPalBJRDRPaVNr?oc=5)
+
+2026-11-16 <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
+
+出典: [Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxOLWdUcUhUS29ZcE1TSnFFS2MtTUgtVFFWN1VUSEJvS3BKcjVneXpXc2FKMVBrY2lNY2IzNkJqaG0yb0hHcWtKZGxnWUszLWxRZi1NcWVIUkJyNmpuT21YcGthUXppcnNZODNuamlmbFhuNGVlZ3lRWnF1QlN2czNJetIBlAFBVV95cUxPQUU3TDlMUXB3OXZiZXlpZTN1QVFyR3Z4NE9qQWNPa3BYQ0V1Z0E3SWo2OXo2RkRxdWhuVkxOWDR6Rk01OW9FYjl6TjRMQmlpX0lmYzlzSFNVc29CM2g0TTlPQlpvSnpLa0Y3bXJrMmZUTEVqdkVjQmNSX0htOHBha0FtWkZmaURxX0dPalBJRDRPaVNr?oc=5)
+
+---
+
+### [ネアンデルタール人の遺伝子、現生人類の脳後頭葉を縮小・統合失調症リスクを10%低下させる - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE5lTV90ejd1N1Vkb3V2RUsxTGFLT21hQk1BT29GVk1Va1RMLVYtOGRGRnNObVprVlpqLU82NEhEdVpHZUJkYUJxNHpLTDdkUHJHd0F6dWdWZEhpcDFmYWFPRmxxNGs4N3FQeFlVUVpQamtSQjJp?oc=5)
+
+2026-11-16 <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
+
+出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE5lTV90ejd1N1Vkb3V2RUsxTGFLT21hQk1BT29GVk1Va1RMLVYtOGRGRnNObVprVlpqLU82NEhEdVpHZUJkYUJxNHpLTDdkUHJHd0F6dWdWZEhpcDFmYWFPRmxxNGs4N3FQeFlVUVpQamtSQjJp?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責事項</strong>: 本ページのニュースはシステムが自動収集したものであり、研究上の参考情報にすぎず、医療アドバイスを構成するものではありません。
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

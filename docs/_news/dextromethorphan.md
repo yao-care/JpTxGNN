@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "デキストロメトルファン臭化水素酸塩細粒１０％「ツルハラ」 に関する健康ニュース。予測適応症 5 件。"
 permalink: /news/dextromethorphan/
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-03
 ---
 
 # デキストロメトルファン臭化水素酸塩細粒１０％「ツルハラ」 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-30
 ---
 
 <p class="key-answer" data-question="デキストロメトルファン臭化水素酸塩細粒１０％「ツルハラ」 に関するニュースは？">
-<strong>デキストロメトルファン臭化水素酸塩細粒１０％「ツルハラ」</strong> には現在 <strong>11 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
+<strong>デキストロメトルファン臭化水素酸塩細粒１０％「ツルハラ」</strong> には現在 <strong>18 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
 </p>
 
 <div class="key-takeaway">
@@ -37,11 +37,23 @@ last_modified_at: 2026-11-30
 <p><a href="{{ '/drugs/dextromethorphan/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（11 件）
+## 関連ニュース（18 件）
+
+### [水痘は成人において肺炎や血液凝固障害を引き起こす可能性がある。](https://news.google.com/rss/articles/CBMikAFBVV95cUxQaTByckhBN2ZDYVAtSnRGYWZsbnZCNGJvWlg5OUhvN1ZWRV9UbzJIcEJVdEViblNVamhGZ1c3SW1YWUhHekVkaVdZRi1PN0IxRWhkeWJ3UDZBbnc4cDVsQ3pJLU5kWXRYU2Qxc3prS3RTWmVpLVZEaV9mVE0wWmI0VjNWMzR0bTdfcTdkVXZVMEI?oc=5)
+
+2026-11-30 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQaTByckhBN2ZDYVAtSnRGYWZsbnZCNGJvWlg5OUhvN1ZWRV9UbzJIcEJVdEViblNVamhGZ1c3SW1YWUhHekVkaVdZRi1PN0IxRWhkeWJ3UDZBbnc4cDVsQ3pJLU5kWXRYU2Qxc3prS3RTWmVpLVZEaV9mVE0wWmI0VjNWMzR0bTdfcTdkVXZVMEI?oc=5)
+
+---
 
 ### [県のたより12月号1面](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wT3lwQjNSX2FadU1DOXlPaGppdEFUOWp6QktVZWM0cE1xSnYwQkp6eHJ6V2ppVWVocUxKR2ZvaE5lUWZ3elZ0OGxHblIxbWlERVhHMm1rZV8tb3Y1R3lYNDF4bkc?oc=5)
 
 2026-11-30 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
 
 出典: [神奈川県](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wT3lwQjNSX2FadU1DOXlPaGppdEFUOWp6QktVZWM0cE1xSnYwQkp6eHJ6V2ppVWVocUxKR2ZvaE5lUWZ3elZ0OGxHblIxbWlERVhHMm1rZV8tb3Y1R3lYNDF4bkc?oc=5)
 
@@ -51,6 +63,8 @@ last_modified_at: 2026-11-30
 
 2026-11-28 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
 
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JME52YWZfWjRIaHhWaUNmdGlTQlQ0T1pzeWJNMkw3NGotM05JdDNzWHFBNGZuT21Va2thVFB4eExKeE1SUFJ0RU9BZ2U4aGNPWUw4c2g3S2ZLazNWd0ZtYmd4S011U2k2MVd1YVZoMzd0Sk45dDFwOWRXOHk5WXc?oc=5)
 
 ---
@@ -58,6 +72,8 @@ last_modified_at: 2026-11-30
 ### [家族同士でうつさない！【風邪・インフルエンザ対策】「一緒に使わない！」医師が教える2つのコツ (2026年11月28日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9CRnRqWHh2T3hTMnFpOV93N0QySlE0NkNNbDh4WlFwQ3dNcm5SR01JUUYzV2ZyOVRsNlEzSnNkZGx0a1dYNDBzeFh2aHFZVDZkMGozUUpYdkVKRU1QSVE?oc=5)
 
 2026-11-27 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9CRnRqWHh2T3hTMnFpOV93N0QySlE0NkNNbDh4WlFwQ3dNcm5SR01JUUYzV2ZyOVRsNlEzSnNkZGx0a1dYNDBzeFh2aHFZVDZkMGozUUpYdkVKRU1QSVE?oc=5)
 
@@ -67,6 +83,8 @@ last_modified_at: 2026-11-30
 
 2026-11-26 <span class="news-indication-tag">風邪</span>
 
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
 出典: [Yahoo!ファイナンス](https://news.google.com/rss/articles/CBMihwFBVV95cUxQSkJvbWY0SmVJUW4yVFk4T2IxQ3N3eDlhYWVCcmxGUzhQQjFYTW9TT2s5YlhWZTJCdC1RV0ladW9hQjltSlM4V3JuWDdLUnRfSkV4YmJ0cENTYWRET1Z4TXZLUVNWTFFBNldrSUVBbHY4b2EwT1pHVUhkRWVfUl9wa19VX0xwdVE?oc=5)
 
 ---
@@ -74,6 +92,8 @@ last_modified_at: 2026-11-30
 ### [インフルでも風邪でもない…子どもの発熱が続くとき見逃してはいけない｢心臓に後遺症が残りうる｣病気の名前](https://news.google.com/rss/articles/CBMiY0FVX3lxTE13c3U5Z0lyX3NIRFJhMl83ZTVwd1VTOEZFWGpTa0o0TDBOb180NWNTeHEzYktKRVlBbmJHSnh6OXB5dEhHMmRvck96aDhiTFJOWnBTODF5UWxxWnFzNVFUbmwzUQ?oc=5)
 
 2026-11-26 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
 
 出典: [Infoseek](https://news.google.com/rss/articles/CBMiY0FVX3lxTE13c3U5Z0lyX3NIRFJhMl83ZTVwd1VTOEZFWGpTa0o0TDBOb180NWNTeHEzYktKRVlBbmJHSnh6OXB5dEhHMmRvck96aDhiTFJOWnBTODF5UWxxWnFzNVFUbmwzUQ?oc=5)
 
@@ -83,6 +103,8 @@ last_modified_at: 2026-11-30
 
 2026-11-26 <span class="news-indication-tag">風邪</span>
 
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
 出典: [PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPMDBScVdyZFphS1pjUExTMGRieHVqaVRDNFhxR3UxeTJFLTN6WWdWRHpIckNSemZXYXg1MmRFbkRfWFM2MzVvT2JlOUVKSXNMSVdFeGNnOHc?oc=5)
 
 ---
@@ -91,15 +113,29 @@ last_modified_at: 2026-11-30
 
 2026-11-26 <span class="news-indication-tag">風邪</span>
 
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YOHU2cWlXby01VVB4OU9nSVJBYko5bHFiSWZHMW8tN3YyY2MtZ1VEclM1WExRVXBGTTZaa29zaUU4TENlNFVSWk9mWXl1UHd1YVMxNWpnMF85LVdiQmc?oc=5)
 
 ---
 
 ### [子どものかぜはすぐケアするのに⋯子育て層の85.1%が「自分の健康管理」を後回しに - 第一三共ヘルスケア調査 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTFAyRWR2Q2d2R0R1Wk10QTg0TG0zVktleFo1VC1DSE9GX1hPNDRfYzM1cWcyQ1FmaVhPaEI1ZHd1d2xtWGgzaTF2SkZiZDRlX2RJUkhhVFBGT3cxLWpPY0Z4clczOHpqZnRDUndGUjBB?oc=5)
 
-2026-11-26 <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">かぜ</span>
+2026-11-26 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
 
 出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTFAyRWR2Q2d2R0R1Wk10QTg0TG0zVktleFo1VC1DSE9GX1hPNDRfYzM1cWcyQ1FmaVhPaEI1ZHd1d2xtWGgzaTF2SkZiZDRlX2RJUkhhVFBGT3cxLWpPY0Z4clczOHpqZnRDUndGUjBB?oc=5)
+
+---
+
+### [季節性呼吸器合胞体ウイルス：胎児期からお子様を守る。](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTUZJaWkxVlluRC1FS0RIa2JmdEdEaXRycjhmUnY2ZHNKOFRWZTBDZ2VXUlg5N01sUktlT2tpcTFQMlJWZG5oTTR1YWlEYklxM09ILVllQms1RmROUlkzRXhhMGpQVnRZMHljWjBraTh0UGp1U3U5eUhWNDkwdExndE5mbTY5VkRaanUw?oc=5)
+
+2026-11-22 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTUZJaWkxVlluRC1FS0RIa2JmdEdEaXRycjhmUnY2ZHNKOFRWZTBDZ2VXUlg5N01sUktlT2tpcTFQMlJWZG5oTTR1YWlEYklxM09ILVllQms1RmROUlkzRXhhMGpQVnRZMHljWjBraTh0UGp1U3U5eUhWNDkwdExndE5mbTY5VkRaanUw?oc=5)
 
 ---
 
@@ -107,21 +143,77 @@ last_modified_at: 2026-11-30
 
 2026-11-21 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
 
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
 出典: [Infoseek](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sbmwzd2dueU1qSGNDZU45UzFqbjRRMFFBNVMxdkxDdkpyajZOT1JEQlBDZndpemVaUk4zRU0wRUk3UndnQ2FYV0QzZ01TSjZBVGJZNUkwN2tNWWZueldEMGpKVVlDeVU?oc=5)
+
+---
+
+### [気温が下がるにつれて、非典型的な症状を伴う肺炎に注意してください。](https://news.google.com/rss/articles/CBMimgFBVV95cUxONUFGZkZMUXBHMFRqX0tRRlFxU1A5UE9CX1dsYWt3V2lNV1JqRmF0T2dIeWktdTJVb3dXbkxYOGJQUkVCVEZpUmtuZjdtNEV3RTU1OUJ6NTdvN3E1blF4a21rTFhFWjlhY1U0ZXg1N1ZGNFdzUFpfUVdsNGRBQi1zRFl4RnY0N2k0NElTdm1oeGhrNXdwNFZYM3VR?oc=5)
+
+2026-11-21 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxONUFGZkZMUXBHMFRqX0tRRlFxU1A5UE9CX1dsYWt3V2lNV1JqRmF0T2dIeWktdTJVb3dXbkxYOGJQUkVCVEZpUmtuZjdtNEV3RTU1OUJ6NTdvN3E1blF4a21rTFhFWjlhY1U0ZXg1N1ZGNFdzUFpfUVdsNGRBQi1zRFl4RnY0N2k0NElTdm1oeGhrNXdwNFZYM3VR?oc=5)
+
+---
+
+### [小児および成人におけるRSウイルス感染症、インフルエンザ、肺炎、その他の呼吸器疾患を予防します。](https://news.google.com/rss/articles/CBMilAFBVV95cUxQVG5rckJMcWU5Q3RiMVQ1YWlnQkxJemVKVGtOZC1ucWljSUo3VjNnalJITmdwNngyczJQV2k5WXdmSEExM0N5RzlYV1liU0dKaTRTeUJ6R2ttekpaTU9fWUVTVmc4NWtBWHQzUEozWmFqdW9GV1NlZVZwU0tBS01HNnhSaVZhNUkxcVpPcTdiZzlwSmRk?oc=5)
+
+2026-11-20 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxQVG5rckJMcWU5Q3RiMVQ1YWlnQkxJemVKVGtOZC1ucWljSUo3VjNnalJITmdwNngyczJQV2k5WXdmSEExM0N5RzlYV1liU0dKaTRTeUJ6R2ttekpaTU9fWUVTVmc4NWtBWHQzUEozWmFqdW9GV1NlZVZwU0tBS01HNnhSaVZhNUkxcVpPcTdiZzlwSmRk?oc=5)
+
+---
+
+### [高齢者の肺炎は無症状（発熱がない）の場合があり、見過ごされやすい。](https://news.google.com/rss/articles/CBMiigFBVV95cUxQYVpROVdVVFpCVW54WnBwbUJYZkh3a054cnI5dXNycDdHOU5pMlZlcWN3QzN3NjA1aG9LTFl6d2FRQ3FaQUdwak1ZT3JCeUVfaVRrRGZ3d1I5V0RZTkRURXlhQzVvRkh2UzR4MmFfc20wSHIzZ2NIWHh1eFV6SEk1RFd3UHp4ZTNCVXc?oc=5)
+
+2026-11-20 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxQYVpROVdVVFpCVW54WnBwbUJYZkh3a054cnI5dXNycDdHOU5pMlZlcWN3QzN3NjA1aG9LTFl6d2FRQ3FaQUdwak1ZT3JCeUVfaVRrRGZ3d1I5V0RZTkRURXlhQzVvRkh2UzR4MmFfc20wSHIzZ2NIWHh1eFV6SEk1RFd3UHp4ZTNCVXc?oc=5)
 
 ---
 
 ### [「インフルエンザの熱」が下がらない理由はご存知ですか？再診の目安となる症状も解説！](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNQl9JTUdYMHhBb2pIMzFaUkVNZUVEekNWZEs5NkhIQmhwYWlXUjdjbEx2X3dncnFrRUIyeVd3b3A3M3prckVWSTZoTDNza3BRd2NrNms4ZEJkTlZHX1Fr?oc=5)
 
-2026-11-18 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">かぜ</span>
+2026-11-18 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNQl9JTUdYMHhBb2pIMzFaUkVNZUVEekNWZEs5NkhIQmhwYWlXUjdjbEx2X3dncnFrRUIyeVd3b3A3M3prckVWSTZoTDNza3BRd2NrNms4ZEJkTlZHX1Fr?oc=5)
+
+---
+
+### [高齢者に対する肺炎球菌ワクチン及び小児におけるRSウイルス感染症の予防についての議論のまとめ](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfMHhDRXhOSU1ZTmxjdGl6ai1rT0ZGdWhJejBLbHRtWTd5UWlzdkJmVFF6MXFFWXZoU1pCNXR1eW52YmpINk11OVRyRi1oR25XREQ4ejEtT3Y?oc=5)
+
+2026-11-18 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [厚生労働省](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfMHhDRXhOSU1ZTmxjdGl6ai1rT0ZGdWhJejBLbHRtWTd5UWlzdkJmVFF6MXFFWXZoU1pCNXR1eW52YmpINk11OVRyRi1oR25XREQ4ejEtT3Y?oc=5)
+
+---
+
+### [コロナで入院きっかけに「寝たきり」も 冬に流行、高齢者は高リスク](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yTndUMHBTWDFuVm5IRjltenhJaENrNVdHSDU1ZF9qMFloWU5SS1ZHMVNybDFVcHVyQ0FCUWtvTENocTIwRlptMktzaXVmZ0dUaFFqeXA3aTFKZw?oc=5)
+
+2026-11-16 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [北海道新聞デジタル](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yTndUMHBTWDFuVm5IRjltenhJaENrNVdHSDU1ZF9qMFloWU5SS1ZHMVNybDFVcHVyQ0FCUWtvTENocTIwRlptMktzaXVmZ0dUaFFqeXA3aTFKZw?oc=5)
 
 ---
 
 ### [感染性腸炎・かぜに、経口補水液の備えを - 日本教育新聞電子版 NIKKYOWEB](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBEN25fNno5WDh6Ym42UFQ0VUlKdmdjUVBSaE8tTkltT2x1al9YODZ5eTdWb1NhM3N0WUhZNXp4SXUxdHNuMzNoNUxaTjZLcnJ4dlgw?oc=5)
 
 2026-11-10 <span class="news-indication-tag">かぜ</span>
+
+<span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
 
 出典: [日本教育新聞電子版 NIKKYOWEB](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBEN25fNno5WDh6Ym42UFQ0VUlKdmdjUVBSaE8tTkltT2x1al9YODZ5eTdWb1NhM3N0WUhZNXp4SXUxdHNuMzNoNUxaTjZLcnJ4dlgw?oc=5)
 
@@ -156,6 +248,11 @@ last_modified_at: 2026-11-30
   border-radius: 12px;
   font-size: 0.85em;
   margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
 }
 .news-drug-tag {
   display: inline-block;

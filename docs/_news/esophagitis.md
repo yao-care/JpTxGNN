@@ -1,0 +1,82 @@
+---
+layout: default
+title: "食道炎 (esophagitis) 関連ニュース"
+parent: 健康ニュース
+nav_exclude: true
+description: "食道炎 (esophagitis) に関する健康ニュース。ニュース 4 件、関連医薬品 6 件。"
+permalink: /news/esophagitis/
+last_modified_at: 2026-12-03
+---
+
+# 食道炎 (esophagitis) 関連ニュース
+
+[← ニュース一覧に戻る]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="食道炎 (esophagitis) に関するニュースは？">
+<strong>食道炎 (esophagitis)</strong> には現在 <strong>4 件</strong>の関連ニュースと 6 件の関連医薬品があります。
+</p>
+
+<div class="key-takeaway">
+このページは「食道炎」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+</div>
+
+<div class="related-drugs-card">
+<strong>予測適応症がこの疾患に関連する医薬品</strong>
+<p>以下の医薬品の AI 予測適応症にこの疾患が含まれます。予測は臨床的に検証されていません：</p>
+<ul>
+<li><a href="{{ '/drugs/troxipide/' | relative_url }}">Troxipide</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>既存の適応症にこの疾患が記載されている医薬品</strong>
+<p>以下の医薬品の既存の適応症の記載にこの疾患が含まれます。これは既存の用途で、予測ではありません：</p>
+<ul>
+<li><a href="{{ '/drugs/esomeprazole/' | relative_url }}">ネキシウムカプセル２０ｍｇ（選）</a></li>
+<li><a href="{{ '/drugs/famotidine/' | relative_url }}">ガスター錠１０ｍｇ（選）</a></li>
+<li><a href="{{ '/drugs/lansoprazole/' | relative_url }}">ランソプラゾール３０ｍｇ腸溶カプセル</a></li>
+<li><a href="{{ '/drugs/omeprazole/' | relative_url }}">オメプラゾール１０ｍｇ腸溶錠</a></li>
+<li><a href="{{ '/drugs/vonoprazan/' | relative_url }}">Vonoprazan</a></li>
+</ul>
+</div>
+
+## 関連ニュース（4 件）
+
+### [成人の5人に1人が患う逆流性食道炎 放置すると“耐酸性”の「バレット食道」になりがん発症 胸やけ、胃もたれ…受診の目安を医師に聞いた（FNNプライムオンライン）](https://news.google.com/rss/articles/CBMif0FVX3lxTFAtd2pGclRJdGIyb1dwdEhtdC1salVQLWFhUjJNcTkwZDYwWkU5MmRIZEFUZ3Nkb2U1NkFXOFFRZkVuSVhnc2V0eUJYMXZtUW1Ba3FDVmxSNzdZS3Zzay1GcXFOTGNJUEFuU1lfS2FQMVdZWk0yVWJ5bm02Q3dsZGM?oc=5)
+
+2026-11-30
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFAtd2pGclRJdGIyb1dwdEhtdC1salVQLWFhUjJNcTkwZDYwWkU5MmRIZEFUZ3Nkb2U1NkFXOFFRZkVuSVhnc2V0eUJYMXZtUW1Ba3FDVmxSNzdZS3Zzay1GcXFOTGNJUEFuU1lfS2FQMVdZWk0yVWJ5bm02Q3dsZGM?oc=5)
+
+---
+
+### [「好酸球性食道炎」の人が注意すべき“6つの食品群”とは？再発リスクも医師が解説！ (2026年11月28日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9iRE1HaWFKa3VEcGF0NFFGQzRSQkxjOW5TNWtrMXFKVG9Nak42clB6cjFfYlFDT2pXWjF1SmNFdk5FeDlKQm5qRnAxWkluLTh6Q2VBcjRUaE1VMVJYcGc?oc=5)
+
+2026-11-28
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9iRE1HaWFKa3VEcGF0NFFGQzRSQkxjOW5TNWtrMXFKVG9Nak42clB6cjFfYlFDT2pXWjF1SmNFdk5FeDlKQm5qRnAxWkluLTh6Q2VBcjRUaE1VMVJYcGc?oc=5)
+
+---
+
+### [成人の5人に1人が患う逆流性食道炎 放置すると“耐酸性”の「バレット食道」になりがん発症 胸やけ、胃もたれ…受診の目安を医師に聞いた](https://news.google.com/rss/articles/CBMiTkFVX3lxTE16UnhocURCT2tyWDZISGlabWlJX1cwVmFCeFdQTXJwekN3cW9ocnVpTzFuU25RM1hNalNHeFFITm95bXU5ZVphSlFsV1lCQQ?oc=5)
+
+2026-11-27
+
+出典: [FNNプライムオンライン](https://news.google.com/rss/articles/CBMiTkFVX3lxTE16UnhocURCT2tyWDZISGlabWlJX1cwVmFCeFdQTXJwekN3cW9ocnVpTzFuU25RM1hNalNHeFFITm95bXU5ZVphSlFsV1lCQQ?oc=5)
+
+---
+
+### [がんにつながるリスクも 男性は女性の4倍以上「逆流性食道炎」 年末の食べすぎ・飲み過ぎに注意 胃の痛みや胸やけが継続する時は医療機関へ（福井テレビ）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9vcmpaOFBDOFJGb1FBdFN4NEJpeFNRTUhLNW8ySGhUSG5nOHVWNTdmSkMyODNsOXU2d3JCSXk4Y3VnS1BNNmhSUDl3dmR1TUFJM3Rrdk85ejNBdkZYLVVwbTdJTDZtcWtLTXFhUDg2LUdpdWxUdXhOdTNHb2M0ajg?oc=5)
+
+2026-11-23
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9vcmpaOFBDOFJGb1FBdFN4NEJpeFNRTUhLNW8ySGhUSG5nOHVWNTdmSkMyODNsOXU2d3JCSXk4Y3VnS1BNNmhSUDl3dmR1TUFJM3Rrdk85ejNBdkZYLVVwbTdJTDZtcWtLTXFhUDg2LUdpdWxUdXhOdTNHb2M0ajg?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責事項</strong>: 本ページのニュースはシステムが自動収集したものであり、研究上の参考情報にすぎず、医療アドバイスを構成するものではありません。
+</div>

@@ -3,9 +3,9 @@ layout: default
 title: "統合失調症 (schizophrenia) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "統合失調症 (schizophrenia) に関する健康ニュース。ニュース 6 件、関連医薬品 7 件。"
+description: "統合失調症 (schizophrenia) に関する健康ニュース。ニュース 6 件、関連医薬品 14 件。"
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-03
 ---
 
 # 統合失調症 (schizophrenia) 関連ニュース
@@ -15,24 +15,38 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="統合失調症 (schizophrenia) に関するニュースは？">
-<strong>統合失調症 (schizophrenia)</strong> には現在 <strong>6 件</strong>の関連ニュースと 7 件の関連医薬品があります。
+<strong>統合失調症 (schizophrenia)</strong> には現在 <strong>6 件</strong>の関連ニュースと 14 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「統合失調症」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品を一覧表示します。
+このページは「統合失調症」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
-<strong>関連医薬品レポート</strong>
-<p>以下の医薬品の予測適応症は、この疾患と関連している可能性があります：</p>
+<strong>予測適応症がこの疾患に関連する医薬品</strong>
+<p>以下の医薬品の AI 予測適応症にこの疾患が含まれます。予測は臨床的に検証されていません：</p>
+<ul>
+<li><a href="{{ '/drugs/pergolide/' | relative_url }}">Pergolide</a></li>
+<li><a href="{{ '/drugs/pramipexole/' | relative_url }}">Pramipexole</a></li>
+<li><a href="{{ '/drugs/ropinirole/' | relative_url }}">Ropinirole</a></li>
+<li><a href="{{ '/drugs/rotigotine/' | relative_url }}">Rotigotine</a></li>
+<li><a href="{{ '/drugs/selegiline/' | relative_url }}">Selegiline</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>既存の適応症にこの疾患が記載されている医薬品</strong>
+<p>以下の医薬品の既存の適応症の記載にこの疾患が含まれます。これは既存の用途で、予測ではありません：</p>
 <ul>
 <li><a href="{{ '/drugs/aripiprazole/' | relative_url }}">エビリファイ錠１ｍｇ（選）</a></li>
-<li><a href="{{ '/drugs/duloxetine/' | relative_url }}">サインバルタカプセル３０ｍｇ（選）</a></li>
+<li><a href="{{ '/drugs/blonanserin/' | relative_url }}">Blonanserin</a></li>
+<li><a href="{{ '/drugs/bromperidol/' | relative_url }}">Bromperidol</a></li>
 <li><a href="{{ '/drugs/haloperidol/' | relative_url }}">セレネース錠３ｍｇ（選）</a></li>
-<li><a href="{{ '/drugs/morphine/' | relative_url }}">モルヒネ硫酸塩水和物徐放細粒分包３０ｍｇ「フジモト」</a></li>
 <li><a href="{{ '/drugs/olanzapine/' | relative_url }}">ジプレキサザイディス錠２．５ｍｇ（選）</a></li>
 <li><a href="{{ '/drugs/quetiapine/' | relative_url }}">セロクエル２００ｍｇ錠（選）</a></li>
 <li><a href="{{ '/drugs/risperidone/' | relative_url }}">リスパダール錠２ｍｇ（選）</a></li>
+<li><a href="{{ '/drugs/sulpiride/' | relative_url }}">Sulpiride</a></li>
+<li><a href="{{ '/drugs/zolpidem/' | relative_url }}">マイスリー錠１０ｍｇ（選）</a></li>
 </ul>
 </div>
 

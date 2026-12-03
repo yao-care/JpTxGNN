@@ -1,0 +1,76 @@
+---
+layout: default
+title: "卵巣がん (ovarian carcinoma) 関連ニュース"
+parent: 健康ニュース
+nav_exclude: true
+description: "卵巣がん (ovarian carcinoma) に関する健康ニュース。ニュース 4 件、関連医薬品 7 件。"
+permalink: /news/ovarian-carcinoma/
+last_modified_at: 2026-12-03
+---
+
+# 卵巣がん (ovarian carcinoma) 関連ニュース
+
+[← ニュース一覧に戻る]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="卵巣がん (ovarian carcinoma) に関するニュースは？">
+<strong>卵巣がん (ovarian carcinoma)</strong> には現在 <strong>4 件</strong>の関連ニュースと 7 件の関連医薬品があります。
+</p>
+
+<div class="key-takeaway">
+このページは「卵巣がん」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+</div>
+
+<div class="related-drugs-card">
+<strong>既存の適応症にこの疾患が記載されている医薬品</strong>
+<p>以下の医薬品の既存の適応症の記載にこの疾患が含まれます。これは既存の用途で、予測ではありません：</p>
+<ul>
+<li><a href="{{ '/drugs/carboplatin/' | relative_url }}">Carboplatin</a></li>
+<li><a href="{{ '/drugs/docetaxel/' | relative_url }}">Docetaxel</a></li>
+<li><a href="{{ '/drugs/epirubicin/' | relative_url }}">Epirubicin</a></li>
+<li><a href="{{ '/drugs/fluorouracil/' | relative_url }}">Fluorouracil</a></li>
+<li><a href="{{ '/drugs/gemcitabine/' | relative_url }}">Gemcitabine</a></li>
+<li><a href="{{ '/drugs/paclitaxel/' | relative_url }}">Paclitaxel</a></li>
+<li><a href="{{ '/drugs/topotecan/' | relative_url }}">Topotecan</a></li>
+</ul>
+</div>
+
+## 関連ニュース（4 件）
+
+### [女性のがん「最高の治療が受けられる病院」トップ246を大公開…！ 乳がん・子宮がん・卵巣がんの「最後の砦」はここだ](https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5VnRmR1ZXSkVQa1ZCQ3I3Q2Q1RDM4aFJlWU0zUFI2d0l3T2JzbDRtcXpJNW85ckJBNFFYbWFPeEYzWHp5RFY3cUozY3hBbXNKSUNQRTdB?oc=5)
+
+2026-12-03
+
+出典: [現代ビジネス](https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5VnRmR1ZXSkVQa1ZCQ3I3Q2Q1RDM4aFJlWU0zUFI2d0l3T2JzbDRtcXpJNW85ckJBNFFYbWFPeEYzWHp5RFY3cUozY3hBbXNKSUNQRTdB?oc=5)
+
+---
+
+### [乳がん・子宮がん・卵巣がん…日本全国「女性のがん」の名医がいる病院を実名公開！ 治療を左右する「専門家」はここにいる](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iUXF0LUk1ZDFUaXVTcUM2NkRraXNYamZxTG9SRFBYZlUwdjRKa0lpUkZCZndUcXZvU2R5N1pqaGJuVlZVamcxcDBrM3lEeE0?oc=5)
+
+2026-12-02
+
+出典: [現代ビジネス](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iUXF0LUk1ZDFUaXVTcUM2NkRraXNYamZxTG9SRFBYZlUwdjRKa0lpUkZCZndUcXZvU2R5N1pqaGJuVlZVamcxcDBrM3lEeE0?oc=5)
+
+---
+
+### [【闘病】結婚式まで2カ月、告げられた『卵巣がん』ステージ3 幸せの絶頂から一転(メディカルドック)](https://news.yahoo.co.jp/articles/38d320dce006048f7f2c62ae3df75a9383c497ce?source=rss)
+
+2026-11-29
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/38d320dce006048f7f2c62ae3df75a9383c497ce?source=rss)
+
+---
+
+### [【闘病】婦人科の病気だとは考えもしなかった…胃腸の不調だと思っていた症状は『卵巣がん』(メディカルドック)](https://news.yahoo.co.jp/articles/825c5e5202247f645d2a8fd554907e26f6a0f0df?source=rss)
+
+2026-11-21
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/825c5e5202247f645d2a8fd554907e26f6a0f0df?source=rss)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責事項</strong>: 本ページのニュースはシステムが自動収集したものであり、研究上の参考情報にすぎず、医療アドバイスを構成するものではありません。
+</div>

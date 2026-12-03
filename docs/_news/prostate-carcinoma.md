@@ -1,0 +1,72 @@
+---
+layout: default
+title: "前立腺がん (prostate carcinoma) 関連ニュース"
+parent: 健康ニュース
+nav_exclude: true
+description: "前立腺がん (prostate carcinoma) に関する健康ニュース。ニュース 4 件、関連医薬品 3 件。"
+permalink: /news/prostate-carcinoma/
+last_modified_at: 2026-12-03
+---
+
+# 前立腺がん (prostate carcinoma) 関連ニュース
+
+[← ニュース一覧に戻る]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="前立腺がん (prostate carcinoma) に関するニュースは？">
+<strong>前立腺がん (prostate carcinoma)</strong> には現在 <strong>4 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+</p>
+
+<div class="key-takeaway">
+このページは「前立腺がん」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+</div>
+
+<div class="related-drugs-card">
+<strong>既存の適応症にこの疾患が記載されている医薬品</strong>
+<p>以下の医薬品の既存の適応症の記載にこの疾患が含まれます。これは既存の用途で、予測ではありません：</p>
+<ul>
+<li><a href="{{ '/drugs/docetaxel/' | relative_url }}">Docetaxel</a></li>
+<li><a href="{{ '/drugs/enzalutamide/' | relative_url }}">Enzalutamide</a></li>
+<li><a href="{{ '/drugs/flutamide/' | relative_url }}">Flutamide</a></li>
+</ul>
+</div>
+
+## 関連ニュース（4 件）
+
+### [診断8年前の血液から前立腺がんリスクを予測する機械学習モデル - The Medical AI Times](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xMWJXbDZrNlEwYXZqMkVvUExQX1d5TTFpNGRuQkh0X01sN0NzSE5HZ0hpUlBSLVNMYTJRMGVRXzhIajlLdUFjR1NDUThGWnRz?oc=5)
+
+2026-12-02
+
+出典: [The Medical AI Times](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xMWJXbDZrNlEwYXZqMkVvUExQX1d5TTFpNGRuQkh0X01sN0NzSE5HZ0hpUlBSLVNMYTJRMGVRXzhIajlLdUFjR1NDUThGWnRz?oc=5)
+
+---
+
+### [【訃報】元横浜FCのシュナイダー潤之介さん 公表していた「前立腺がん」とは？ 症状などを医師が解説(メディカルドック)](https://news.yahoo.co.jp/articles/4ba9d978b603173c6ad86243f1d7e65339d4a067?source=rss)
+
+2026-11-24
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/4ba9d978b603173c6ad86243f1d7e65339d4a067?source=rss)
+
+---
+
+### [Ⅱ期前立腺がんの70代男性、抗凝固剤を服用中で放射線療法の合併症が心配 がん電話相談から（産経新聞）](https://news.google.com/rss/articles/CBMif0FVX3lxTE00cWRJcVg0Skh4Q0QyTW5WSl9zZUpEZGZGYTRUX2ZtQk5oM0s3aWZBcjlPc214ejVhZ1ZLZWpfcEs0QTJpc2ZrMGloNFl0T3ZRUnBKblNaVUM1bVFkS05QRlpoN1MwUjJ4dlJac2FwN2hLemFZaWFpZlRMVzdxN00?oc=5)
+
+2026-11-23
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE00cWRJcVg0Skh4Q0QyTW5WSl9zZUpEZGZGYTRUX2ZtQk5oM0s3aWZBcjlPc214ejVhZ1ZLZWpfcEs0QTJpc2ZrMGloNFl0T3ZRUnBKblNaVUM1bVFkS05QRlpoN1MwUjJ4dlJac2FwN2hLemFZaWFpZlRMVzdxN00?oc=5)
+
+---
+
+### [Ⅱ期前立腺がんの70代男性、抗凝固剤を服用中で放射線療法の合併症が心配 がん電話相談から](https://news.google.com/rss/articles/CBMijAFBVV95cUxQeEhEMXJfUFdFUXFOd3dPamp6bTVwSTNIc2JZYlBNektYZFZ0OTdEay1Ud1ZMN2NkOHNYWTVpY0prczktVFdWX2dwRE96NHpQdUxLUHdDTHdRNzhTY21ySmptSWJkQXUwcmI2U2hSc09lTUNGNkJZRlNoajZYUU4xVkhTRnlMcUZ6VXU0Ug?oc=5)
+
+2026-11-23
+
+出典: [産経ニュース](https://news.google.com/rss/articles/CBMijAFBVV95cUxQeEhEMXJfUFdFUXFOd3dPamp6bTVwSTNIc2JZYlBNektYZFZ0OTdEay1Ud1ZMN2NkOHNYWTVpY0prczktVFdWX2dwRE96NHpQdUxLUHdDTHdRNzhTY21ySmptSWJkQXUwcmI2U2hSc09lTUNGNkJZRlNoajZYUU4xVkhTRnlMcUZ6VXU0Ug?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責事項</strong>: 本ページのニュースはシステムが自動収集したものであり、研究上の参考情報にすぎず、医療アドバイスを構成するものではありません。
+</div>

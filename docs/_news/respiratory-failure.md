@@ -1,0 +1,70 @@
+---
+layout: default
+title: "呼吸不全 (respiratory failure) 関連ニュース"
+parent: 健康ニュース
+nav_exclude: true
+description: "呼吸不全 (respiratory failure) に関する健康ニュース。ニュース 4 件、関連医薬品 1 件。"
+permalink: /news/respiratory-failure/
+last_modified_at: 2026-12-03
+---
+
+# 呼吸不全 (respiratory failure) 関連ニュース
+
+[← ニュース一覧に戻る]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="呼吸不全 (respiratory failure) に関するニュースは？">
+<strong>呼吸不全 (respiratory failure)</strong> には現在 <strong>4 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+</p>
+
+<div class="key-takeaway">
+このページは「呼吸不全」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+</div>
+
+<div class="related-drugs-card">
+<strong>予測適応症がこの疾患に関連する医薬品</strong>
+<p>以下の医薬品の AI 予測適応症にこの疾患が含まれます。予測は臨床的に検証されていません：</p>
+<ul>
+<li><a href="{{ '/drugs/dorzolamide/' | relative_url }}">Dorzolamide</a></li>
+</ul>
+</div>
+
+## 関連ニュース（4 件）
+
+### [敗血症性ショックによる重篤な呼吸不全に陥った小児の救命。](https://news.google.com/rss/articles/CBMifkFVX3lxTFBiMUs1Y05NZ2twUHYxNFVzQXNFOFRGUlJsbHdlY3VwLU8zdlJKUmNYME1icWpNMVJMSTQzb3RWelVjeGxUcUF0TmdNUTZ1cDItRzBCT3huTkVyMDJqX1dLRTZSbjE0NFdSb3M1bzlubTFKNTJlYjVjVTRMTUNWQQ?oc=5)
+
+2026-12-02
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTFBiMUs1Y05NZ2twUHYxNFVzQXNFOFRGUlJsbHdlY3VwLU8zdlJKUmNYME1icWpNMVJMSTQzb3RWelVjeGxUcUF0TmdNUTZ1cDItRzBCT3huTkVyMDJqX1dLRTZSbjE0NFdSb3M1bzlubTFKNTJlYjVjVTRMTUNWQQ?oc=5)
+
+---
+
+### [敗血症性ショックと重篤な呼吸不全に苦しむ男児を救うため、約2ヶ月にわたる時間との戦いが繰り広げられた。](https://news.google.com/rss/articles/CBMimwFBVV95cUxOdUZ2VTNRRDRJeDlpV0ZsaHFuSlMwUFNTZmtMZmJSQ0hucXlBZUp6bDBMbEE5UVJ5dUNBeW9UQWtoQmVaakYzRWthMEtYT01JZ2dZem1NbDNkTG1uckFfY09MVFZnYnBGMEdndjhNX2xzTlJiVzhjUFRxVlhYVmJwQXVaMkhvbF8xMnhLUUNCZnFJSVRES3dNV002VQ?oc=5)
+
+2026-11-30
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxOdUZ2VTNRRDRJeDlpV0ZsaHFuSlMwUFNTZmtMZmJSQ0hucXlBZUp6bDBMbEE5UVJ5dUNBeW9UQWtoQmVaakYzRWthMEtYT01JZ2dZem1NbDNkTG1uckFfY09MVFZnYnBGMEdndjhNX2xzTlJiVzhjUFRxVlhYVmJwQXVaMkhvbF8xMnhLUUNCZnFJSVRES3dNV002VQ?oc=5)
+
+---
+
+### [水痘を放置した44歳の男性が、急性呼吸不全の合併症を発症した。](https://news.google.com/rss/articles/CBMimwFBVV95cUxOb19zSHlEaW5tVmRwVDJrZDdkMDdCc2huUmg0ZmlZMTlIcVAwMFNJVXJTSmdLV3l0bnFyZVJValBjU1huSmxFMU5fWGYyY1M2dFhqUnZJRWFHN0dJb0laNDB5dFR3MkhUN0pjSU84TEUta2FlOVg3VFZmQUFZUUgtZGgwT1ZOR0hESXZoX1dUZXJIaUREeGtlVEJSZw?oc=5)
+
+2026-11-30
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxOb19zSHlEaW5tVmRwVDJrZDdkMDdCc2huUmg0ZmlZMTlIcVAwMFNJVXJTSmdLV3l0bnFyZVJValBjU1huSmxFMU5fWGYyY1M2dFhqUnZJRWFHN0dJb0laNDB5dFR3MkhUN0pjSU84TEUta2FlOVg3VFZmQUFZUUgtZGgwT1ZOR0hESXZoX1dUZXJIaUREeGtlVEJSZw?oc=5)
+
+---
+
+### [重度の喘息発作により、患者は呼吸不全と敗血症を発症した。](https://news.google.com/rss/articles/CBMingFBVV95cUxPcXA1dHh5OTRZeklleE5WMnFBeHFIYTk3WTJoclc4cm1VYmdIWDJsYzVpOEV6dDVqNVhSQTQ4em9MRFgxZnpaNzZEZnhHaXVHaFFORFpkSTlYMElDb0w5eHhTVHd4NXNhLVZMZFBqMzNkY054aDBjQWxEdkVWYlpTUjdxdnJLMmt4aUVpUFRIYmFPcTZWSnRNdngweXoyQQ?oc=5)
+
+2026-11-21
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPcXA1dHh5OTRZeklleE5WMnFBeHFIYTk3WTJoclc4cm1VYmdIWDJsYzVpOEV6dDVqNVhSQTQ4em9MRFgxZnpaNzZEZnhHaXVHaFFORFpkSTlYMElDb0w5eHhTVHd4NXNhLVZMZFBqMzNkY054aDBjQWxEdkVWYlpTUjdxdnJLMmt4aUVpUFRIYmFPcTZWSnRNdngweXoyQQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責事項</strong>: 本ページのニュースはシステムが自動収集したものであり、研究上の参考情報にすぎず、医療アドバイスを構成するものではありません。
+</div>

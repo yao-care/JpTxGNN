@@ -3,9 +3,9 @@ layout: default
 title: "肝細胞がん (liver sarcoma) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "肝細胞がん (liver sarcoma) に関する健康ニュース。ニュース 6 件、関連医薬品 3 件。"
+description: "肝細胞がん (liver sarcoma) に関する健康ニュース。ニュース 6 件、関連医薬品 1 件。"
 permalink: /news/liver-sarcoma/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-03
 ---
 
 # 肝細胞がん (liver sarcoma) 関連ニュース
@@ -15,20 +15,18 @@ last_modified_at: 2026-12-01
 ---
 
 <p class="key-answer" data-question="肝細胞がん (liver sarcoma) に関するニュースは？">
-<strong>肝細胞がん (liver sarcoma)</strong> には現在 <strong>6 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>肝細胞がん (liver sarcoma)</strong> には現在 <strong>6 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「肝細胞がん」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品を一覧表示します。
+このページは「肝細胞がん」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
-<strong>関連医薬品レポート</strong>
-<p>以下の医薬品の予測適応症は、この疾患と関連している可能性があります：</p>
+<strong>予測適応症がこの疾患に関連する医薬品</strong>
+<p>以下の医薬品の AI 予測適応症にこの疾患が含まれます。予測は臨床的に検証されていません：</p>
 <ul>
-<li><a href="{{ '/drugs/capecitabine/' | relative_url }}">ゼローダ錠３００　３００ｍｇ（選）</a></li>
-<li><a href="{{ '/drugs/imatinib/' | relative_url }}">グリベック錠１００ｍｇ（選）</a></li>
-<li><a href="{{ '/drugs/methotrexate/' | relative_url }}">リウマトレックスカプセル２ｍｇ（選）</a></li>
+<li><a href="{{ '/drugs/fluorouracil/' | relative_url }}">Fluorouracil</a></li>
 </ul>
 </div>
 

@@ -1,0 +1,149 @@
+---
+layout: default
+title: "Clomipramine 関連ニュース"
+parent: 健康ニュース
+nav_exclude: true
+description: "Clomipramine に関する健康ニュース。予測適応症 8 件。"
+permalink: /news/clomipramine/
+last_modified_at: 2026-12-03
+---
+
+# Clomipramine 関連ニュース
+
+[← ニュース一覧に戻る]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Clomipramine に関するニュースは？">
+<strong>Clomipramine</strong> には現在 <strong>6 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
+</p>
+
+<div class="key-takeaway">
+このページは Clomipramine のAI予測適応症と最新の健康ニュースをまとめたものです。オレンジ色で示された適応症は、最近ニュースで取り上げられたことを示します。
+</div>
+
+<div class="drug-info-card">
+<strong>医薬品情報</strong>
+<ul>
+<li><strong>エビデンスレベル</strong>: L2</li>
+<li><strong>予測適応症（8 件）</strong>:<ul>
+<li>不安障害 (anxiety disorder)</li>
+<li>良性乳児発作性斜頸 (benign paroxysmal torticollis of infancy)</li>
+<li>シゾイドパーソナリティ障害 (schizoid personality disorder)</li>
+<li>histrionic personality disorder (disease)</li>
+<li>schizotypal personality disorder</li>
+<li>paranoid personality disorder</li>
+<li>広場恐怖症 (agoraphobia)</li>
+<li>注意欠如・多動症 (attention deficit-hyperactivity disorder)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/clomipramine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
+</div>
+
+## 関連ニュース（6 件）
+
+### [青少年がん患者、不安障害リスク1.74倍](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBfNWdMaUFHMXRxX1ZMWkV5RjRkM0hyN3JIT0phS01vZnJlZlFJSEtHdHJnbGFQcXI1UUFJUHR4UDhoWjZObXVJbnhNVQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">不安障害</span>
+
+<span class="news-basis">対応：「不安障害」→ 予測適応症「不安障害 (anxiety disorder)」（L2）</span>
+
+出典: [時事メディカル](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBfNWdMaUFHMXRxX1ZMWkV5RjRkM0hyN3JIT0phS01vZnJlZlFJSEtHdHJnbGFQcXI1UUFJUHR4UDhoWjZObXVJbnhNVQ?oc=5)
+
+---
+
+### [イ・ユンジン、離婚後の睡眠障害と不安症を告白](https://news.google.com/rss/articles/CBMickFVX3lxTFBja05rUXlhSXcyQWtGXzZFS1VxYVdtYXA0UTh6Y1FidkY3YmFtQW5WNmgxaFJnTm9WbDEwVzFoSnJCOUNLWnVDcnk3SXZWSXJxeVpIX014cWdKTzRvalI1WXRXQ3U0TFV5R29KTk5mWXhDUQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">睡眠障害</span> <span class="news-indication-tag">不安症</span>
+
+<span class="news-basis">対応：「不安症」→ 予測適応症「不安障害 (anxiety disorder)」（L2）</span>
+
+出典: [www.famtimes.co.kr](https://news.google.com/rss/articles/CBMickFVX3lxTFBja05rUXlhSXcyQWtGXzZFS1VxYVdtYXA0UTh6Y1FidkY3YmFtQW5WNmgxaFJnTm9WbDEwVzFoSnJCOUNLWnVDcnk3SXZWSXJxeVpIX014cWdKTzRvalI1WXRXQ3U0TFV5R29KTk5mWXhDUQ?oc=5)
+
+---
+
+### [「満員電車で突然、呼吸ができなくなった」28歳人気トレーナー田辺莉咲子さんが明かした、パニック障害と向き合った7年【前編】](https://news.google.com/rss/articles/CBMif0FVX3lxTFA3ZUZLZTVSSC1UcmRfUmRIV29zMTlHZDNGSzMxVmN0OEt6YVY3NGRjczdwbHdqREJ1VkFIT0ZRajlJTTlNaV9xVDk5WVp3Tml5QmpQMW03SGdqQTl2VXZsYlhRUHo4ZVM0X2lGMjhuQjRvNmNWOGl4ckk2RlJEczQ?oc=5)
+
+2026-11-29 <span class="news-indication-tag">パニック障害</span>
+
+<span class="news-basis">対応：「パニック障害」→ 予測適応症「不安障害 (anxiety disorder)」（L2）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFA3ZUZLZTVSSC1UcmRfUmRIV29zMTlHZDNGSzMxVmN0OEt6YVY3NGRjczdwbHdqREJ1VkFIT0ZRajlJTTlNaV9xVDk5WVp3Tml5QmpQMW03SGdqQTl2VXZsYlhRUHo4ZVM0X2lGMjhuQjRvNmNWOGl4ckk2RlJEczQ?oc=5)
+
+---
+
+### [現場監督の約半数「うつ・不安障害」疑い 長時間労働にAI革命？ [AIの時代]](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBydTl1am5BZHMzc3Jld2RhWFNMdGpwNG1BeERocTdkOTR0S1h1TEY5akFMNFVlc1NEbHcwZWZiRElqdlFDbDN3YmpoNVhmbVRfdEN1SDE4RDFkNFIzSFBjOVRNRi1WZDg?oc=5)
+
+2026-11-29 <span class="news-indication-tag">不安障害</span>
+
+<span class="news-basis">対応：「不安障害」→ 予測適応症「不安障害 (anxiety disorder)」（L2）</span>
+
+出典: [朝日新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBydTl1am5BZHMzc3Jld2RhWFNMdGpwNG1BeERocTdkOTR0S1h1TEY5akFMNFVlc1NEbHcwZWZiRElqdlFDbDN3YmpoNVhmbVRfdEN1SDE4RDFkNFIzSFBjOVRNRi1WZDg?oc=5)
+
+---
+
+### [脳の検査では異常なし。でも「不安が止まらない」…“通知社会”がつくる『SNS不安障害』とは｜医師が解説](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JN3JIdG9TRkhkenBUSjJiYW5tVUJySFBVMGdramVHT2RvQlNEdXVHQkljYnZZaFNyd0xKcjZnQlo4OTFoWmZpNWZRZnQ1ZFZiTGFhWGVTZG1ZeXl4aGtn?oc=5)
+
+2026-11-28 <span class="news-indication-tag">不安障害</span>
+
+<span class="news-basis">対応：「不安障害」→ 予測適応症「不安障害 (anxiety disorder)」（L2）</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JN3JIdG9TRkhkenBUSjJiYW5tVUJySFBVMGdramVHT2RvQlNEdXVHQkljYnZZaFNyd0xKcjZnQlo4OTFoWmZpNWZRZnQ1ZFZiTGFhWGVTZG1ZeXl4aGtn?oc=5)
+
+---
+
+### [十代の若者が不安障害を克服できるよう支援する。](https://news.google.com/rss/articles/CBMif0FVX3lxTFA0VkxYZ2FuTlpvelFVLXhmQkZjUnNWNXJwOEpfN1hxcWRsNXlUalJaeU83YXhMS2lRbjRSdmFWYlRxenp1WXA0QmxYd21JUVdqRVBCcGpCMWtMQTFyaFQzREhhMV9NMjJUWDZqTlQ5QkljRHdFSUVfSVBvZnJidTA?oc=5)
+
+2026-11-28 <span class="news-indication-tag">不安障害</span>
+
+<span class="news-basis">対応：「不安障害」→ 予測適応症「不安障害 (anxiety disorder)」（L2）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTFA0VkxYZ2FuTlpvelFVLXhmQkZjUnNWNXJwOEpfN1hxcWRsNXlUalJaeU83YXhMS2lRbjRSdmFWYlRxenp1WXA0QmxYd21JUVdqRVBCcGpCMWtMQTFyaFQzREhhMV9NMjJUWDZqTlQ5QkljRHdFSUVfSVBvZnJidTA?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責事項</strong>: 本ページのニュースはシステムが自動収集したものであり、研究上の参考情報にすぎず、医療アドバイスを構成するものではありません。
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

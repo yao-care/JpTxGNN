@@ -1,0 +1,63 @@
+---
+layout: default
+title: "円形脱毛症 (alopecia areata) 関連ニュース"
+parent: 健康ニュース
+nav_exclude: true
+description: "円形脱毛症 (alopecia areata) に関する健康ニュース。ニュース 3 件、関連医薬品 2 件。"
+permalink: /news/alopecia-areata/
+last_modified_at: 2026-12-03
+---
+
+# 円形脱毛症 (alopecia areata) 関連ニュース
+
+[← ニュース一覧に戻る]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="円形脱毛症 (alopecia areata) に関するニュースは？">
+<strong>円形脱毛症 (alopecia areata)</strong> には現在 <strong>3 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+</p>
+
+<div class="key-takeaway">
+このページは「円形脱毛症」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+</div>
+
+<div class="related-drugs-card">
+<strong>予測適応症がこの疾患に関連する医薬品</strong>
+<p>以下の医薬品の AI 予測適応症にこの疾患が含まれます。予測は臨床的に検証されていません：</p>
+<ul>
+<li><a href="{{ '/drugs/hydrocortisone/' | relative_url }}">ヘモレックス軟膏</a></li>
+<li><a href="{{ '/drugs/prednisolone/' | relative_url }}">プレドネマ注腸２０ｍｇ</a></li>
+</ul>
+</div>
+
+## 関連ニュース（3 件）
+
+### [ヤクルト・中村悠 今季は打球顔面直撃、円形脱毛症と苦悩 目指す「スーパーウルトラカムバック」 現状維持１・５億円でサイン](https://news.google.com/rss/articles/CBMijgFBVV95cUxNRzBINDI0U3dLTWQxS3ZRb2NsWDVWUGJJbDFSYk02bmE2cFVya3A1VExhN0N4cjFqaUk5QzlocWF1bkZPT012dkVoN29NV3FXZ3pTQ0dBSkxJYVF4MV9nUmpRVGtteEtlOHBXYkhsTWY0WDhqTFJRTWVDS3lIb3p0Q1JhTEw2TXQtSFhaMkxB?oc=5)
+
+2026-12-02
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNRzBINDI0U3dLTWQxS3ZRb2NsWDVWUGJJbDFSYk02bmE2cFVya3A1VExhN0N4cjFqaUk5QzlocWF1bkZPT012dkVoN29NV3FXZ3pTQ0dBSkxJYVF4MV9nUmpRVGtteEtlOHBXYkhsTWY0WDhqTFJRTWVDS3lIb3p0Q1JhTEw2TXQtSFhaMkxB?oc=5) · [UQライフ](https://news.google.com/rss/articles/CBMigwFBVV95cUxQc3o2UGdZalc0QUtmc2tqeUEwenNIMnhVcldiMWFIYnk2LS1tOGp5Q1VJMjkwRmZGR1A2ZkhFVjFYR0xqcGtRNFoySG1WUWdvX0VMMGQtTDdaQ1pUVHc3UmlEMFlFZkVVbE5MOTZSd3pyd0lqaGYwZTJNMWxFV3RRdWY3SQ?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFA1WjdNeVRIVVU4dW1rYnRiUmlDU1h3MnhnMmptaWh3VmVJQzh6dURfQ3VYMXRGWlJieXQ5R1ZxdDN3SG1FN0FHSGpIVUxybkZ2Tmc5Z2Noa1ZZUHRLdTJ5UlVZaEFiVU1IaG5hcTRxRXFuUTdSeUpJRkp1OE5uTEU?oc=5)
+
+---
+
+### [中国の邁威生物、9MW5211の円形脱毛症適応症が臨床試験承認 同分子を標的とする世界初の候補薬 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE1jaUZZV1ByOU9IMk1PelYxeUZXMGk4MGdkM21HZ2cyRU9yc1N6aW9MdElidExPVmlkaTBPUTBLUU1JZGNrbHZsSDd6Q2tyTmdoWDZ0UHRQU2w0Nk04UjJWVU9YWl9YalVFVGV2dHJ2S3NDUEZv?oc=5)
+
+2026-12-02
+
+出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE1jaUZZV1ByOU9IMk1PelYxeUZXMGk4MGdkM21HZ2cyRU9yc1N6aW9MdElidExPVmlkaTBPUTBLUU1JZGNrbHZsSDd6Q2tyTmdoWDZ0UHRQU2w0Nk04UjJWVU9YWl9YalVFVGV2dHJ2S3NDUEZv?oc=5)
+
+---
+
+### [「髪があってもなくても」円形脱毛症を公表したWWE女子選手、リングで頭を剃る……外見の完璧さを求める風潮に訴え - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTFBnTS05YlhXRllkX0hLNXg4XzdzYktidjBERXRpb0NPcGEwSWlETGU5aU9jN3J6Q2FXaGhLMlQ0Nm9sSzh1QTJHZDNicUFLOXBnalY0NXBnZWFTank2eEVIMjQ3TkdXLUVPU0NvSkFR?oc=5)
+
+2026-12-01
+
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTFBnTS05YlhXRllkX0hLNXg4XzdzYktidjBERXRpb0NPcGEwSWlETGU5aU9jN3J6Q2FXaGhLMlQ0Nm9sSzh1QTJHZDNicUFLOXBnalY0NXBnZWFTank2eEVIMjQ3TkdXLUVPU0NvSkFR?oc=5) · [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WZXF6N3M0OGtpbXY1NlpBVTBMSzBiZW1DZF81dFNJaXd3WnVZZUV1SV9laXNaX0ZtTzRoNzBnQmZJWFhRcmJPeDBpUHV2Q016TDRHUEplQzNzNG1IRVczYTlEb3I?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責事項</strong>: 本ページのニュースはシステムが自動収集したものであり、研究上の参考情報にすぎず、医療アドバイスを構成するものではありません。
+</div>

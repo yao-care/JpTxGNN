@@ -1,0 +1,70 @@
+---
+layout: default
+title: "うつ病 (depression) 関連ニュース"
+parent: 健康ニュース
+nav_exclude: true
+description: "うつ病 (depression) に関する健康ニュース。ニュース 3 件、関連医薬品 11 件。"
+permalink: /news/depression/
+last_modified_at: 2026-12-03
+---
+
+# うつ病 (depression) 関連ニュース
+
+[← ニュース一覧に戻る]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="うつ病 (depression) に関するニュースは？">
+<strong>うつ病 (depression)</strong> には現在 <strong>3 件</strong>の関連ニュースと 11 件の関連医薬品があります。
+</p>
+
+<div class="key-takeaway">
+このページは「うつ病」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+</div>
+
+<div class="related-drugs-card">
+<strong>既存の適応症にこの疾患が記載されている医薬品</strong>
+<p>以下の医薬品の既存の適応症の記載にこの疾患が含まれます。これは既存の用途で、予測ではありません：</p>
+<ul>
+<li><a href="{{ '/drugs/aripiprazole/' | relative_url }}">エビリファイ錠１ｍｇ（選）</a></li>
+<li><a href="{{ '/drugs/bromazepam/' | relative_url }}">Bromazepam</a></li>
+<li><a href="{{ '/drugs/diazepam/' | relative_url }}">ホリゾン錠５ｍｇ（選）</a></li>
+<li><a href="{{ '/drugs/duloxetine/' | relative_url }}">サインバルタカプセル３０ｍｇ（選）</a></li>
+<li><a href="{{ '/drugs/mirtazapine/' | relative_url }}">リフレックス錠３０ｍｇ（選）</a></li>
+<li><a href="{{ '/drugs/paroxetine/' | relative_url }}">パロキセチン錠２０ｍｇ「ＳＰＫＫ」</a></li>
+<li><a href="{{ '/drugs/sertraline/' | relative_url }}">ジェイゾロフトＯＤ錠１００ｍｇ（選）</a></li>
+<li><a href="{{ '/drugs/sulpiride/' | relative_url }}">Sulpiride</a></li>
+<li><a href="{{ '/drugs/zolpidem/' | relative_url }}">マイスリー錠１０ｍｇ（選）</a></li>
+</ul>
+</div>
+
+## 関連ニュース（3 件）
+
+### [重度のうつ病を公表 はらぺこツインズ 姉のかこ（35）「頭が死ぬほど痛い」病気が悪化](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LdDFFVmFOQWdGU1FvQzJmWTItcjFxQTJDckJYQUdWNnhmWkVLeWcxdWpPWk1qNVdsTHZrb2h6dHZ2Ql9qNkRUc2VmRXNfeEZnVmd4Vk1rWWlZOXA1TUwzRUhlVk02RWPSAWxBVV95cUxQdUNuYmJGc3VHT1pQZTlqZ0JteEZ6ZUJvZjhRTVlEbHh6NWs2dF84TnpmcWNmb2ZGdVF1RFFLZGJHX29kdHNRMExuU3Awc2hDQ1hPYVR6QUl1YVBqYUZzUkJ5RFlkanZDRTlxN0s?oc=5)
+
+2026-11-28
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LdDFFVmFOQWdGU1FvQzJmWTItcjFxQTJDckJYQUdWNnhmWkVLeWcxdWpPWk1qNVdsTHZrb2h6dHZ2Ql9qNkRUc2VmRXNfeEZnVmd4Vk1rWWlZOXA1TUwzRUhlVk02RWPSAWxBVV95cUxQdUNuYmJGc3VHT1pQZTlqZ0JteEZ6ZUJvZjhRTVlEbHh6NWs2dF84TnpmcWNmb2ZGdVF1RFFLZGJHX29kdHNRMExuU3Awc2hDQ1hPYVR6QUl1YVBqYUZzUkJ5RFlkanZDRTlxN0s?oc=5)
+
+---
+
+### [重度のうつ病を公表 はらぺこツインズ 姉のかこ(35)「頭が死ぬほど痛い」病気が悪化](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RRHowY3Y1ZXRzanJldjIzU2RpRGxMcW1ELXUxazY2d05IMk5YOFdodVVKUTR5RmVYRjhBc3c5ODlTa3lPX1JNcXZTQnJ2U0piR1ZBcjRnZ2xqZUlz?oc=5)
+
+2026-11-27
+
+出典: [ABEMA](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RRHowY3Y1ZXRzanJldjIzU2RpRGxMcW1ELXUxazY2d05IMk5YOFdodVVKUTR5RmVYRjhBc3c5ODlTa3lPX1JNcXZTQnJ2U0piR1ZBcjRnZ2xqZUlz?oc=5)
+
+---
+
+### [うつ病公表の姉妹ユーチューバー、２カ月以上続く病気明かす「毎日頭が死ぬほど痛い」（日刊スポーツ）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1fdG5iUUU0WmhVQTl0eHFYTS1ucU83emxpeXNkbzN2ZDEydHVIbVZ2Q08za1JJbGFIZlZwdGlUbmFRRzRqUXUtY2JZNVdiUVFKMG0zblljem9sXzBOWlNOd3ZuWkRiSkM1N01ST2lJT0t2M2NvWlhQRDQxeGtDcDg?oc=5)
+
+2026-11-27
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1fdG5iUUU0WmhVQTl0eHFYTS1ucU83emxpeXNkbzN2ZDEydHVIbVZ2Q08za1JJbGFIZlZwdGlUbmFRRzRqUXUtY2JZNVdiUVFKMG0zblljem9sXzBOWlNOd3ZuWkRiSkM1N01ST2lJT0t2M2NvWlhQRDQxeGtDcDg?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責事項</strong>: 本ページのニュースはシステムが自動収集したものであり、研究上の参考情報にすぎず、医療アドバイスを構成するものではありません。
+</div>

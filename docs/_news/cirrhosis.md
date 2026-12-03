@@ -1,0 +1,62 @@
+---
+layout: default
+title: "肝硬変 (cirrhosis) 関連ニュース"
+parent: 健康ニュース
+nav_exclude: true
+description: "肝硬変 (cirrhosis) に関する健康ニュース。ニュース 3 件、関連医薬品 1 件。"
+permalink: /news/cirrhosis/
+last_modified_at: 2026-12-03
+---
+
+# 肝硬変 (cirrhosis) 関連ニュース
+
+[← ニュース一覧に戻る]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="肝硬変 (cirrhosis) に関するニュースは？">
+<strong>肝硬変 (cirrhosis)</strong> には現在 <strong>3 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+</p>
+
+<div class="key-takeaway">
+このページは「肝硬変」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+</div>
+
+<div class="related-drugs-card">
+<strong>既存の適応症にこの疾患が記載されている医薬品</strong>
+<p>以下の医薬品の既存の適応症の記載にこの疾患が含まれます。これは既存の用途で、予測ではありません：</p>
+<ul>
+<li><a href="{{ '/drugs/tolvaptan/' | relative_url }}">Tolvaptan</a></li>
+</ul>
+</div>
+
+## 関連ニュース（3 件）
+
+### [メディカル＝脂肪肝、放置で進行リスク　数年かけ肝硬変、肝がんに｜四国新聞WEB朝刊](https://news.google.com/rss/articles/CBMid0FVX3lxTE5LOGlfSlBLYUdrb0NwQkJoUGVsaTI0X0RTQlIwWkdBSGNId2NjTDZWUUdnV19iSmEzRE1pNEx0UnhueHNJT0kya1pWWm42TE5HNHFzVEdYRWFDTzI3UGRfYVlXV3h0em43YWNySGpxMzV0WGZOQkdV0gF8QVVfeXFMT1BYc3M1NW5aM3p0NHZOWmlZUjNuZDNOazRHbFlJSVEzYUo5N2pkZjFYLUZXSW1aVWl2TExFazJ2R200TjlPYlNpZ0N3b09NMWE2b0x5TkNSelRyVl9pZ0VhbHA5TTljSWY3aWNfQzBQSTNvY25GMi1kTThYbQ?oc=5)
+
+2026-11-27
+
+出典: [四国新聞](https://news.google.com/rss/articles/CBMid0FVX3lxTE5LOGlfSlBLYUdrb0NwQkJoUGVsaTI0X0RTQlIwWkdBSGNId2NjTDZWUUdnV19iSmEzRE1pNEx0UnhueHNJT0kya1pWWm42TE5HNHFzVEdYRWFDTzI3UGRfYVlXV3h0em43YWNySGpxMzV0WGZOQkdV0gF8QVVfeXFMT1BYc3M1NW5aM3p0NHZOWmlZUjNuZDNOazRHbFlJSVEzYUo5N2pkZjFYLUZXSW1aVWl2TExFazJ2R200TjlPYlNpZ0N3b09NMWE2b0x5TkNSelRyVl9pZ0VhbHA5TTljSWY3aWNfQzBQSTNvY25GMi1kTThYbQ?oc=5)
+
+---
+
+### [「脂肪肝に特効薬なし」 京都ルネス病院の杉之下医師 肝臓の機能や病気解説 | ニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rOHZxa1N6NUVPYmliekZ4eVZfaXVnR0JGb04tUnFCdlZsMkNycGg4VGl6NC1WZmQxdExYT3hKT1hsSHBvaHl0Zk9yVzVjbzJiTUgxVmNVQ29JcS0xU1E?oc=5)
+
+2026-11-24
+
+出典: [両丹日日新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rOHZxa1N6NUVPYmliekZ4eVZfaXVnR0JGb04tUnFCdlZsMkNycGg4VGl6NC1WZmQxdExYT3hKT1hsSHBvaHl0Zk9yVzVjbzJiTUgxVmNVQ29JcS0xU1E?oc=5)
+
+---
+
+### [成人慢性B型肝炎治療の世界市場（2026年～2032年）、市場規模（インターフェロン、抗ウイルス薬）・分析レポートを発表](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oelpoblFnWjlzWklxYlpVTmlnaEZHcFVFMEp4dC03cDg4VExaZXpOMnU5a1RfMWZ0NkVSTkU2VThzNmIxQnBYTDNTYXZmeU0?oc=5)
+
+2026-11-10
+
+出典: [アットプレス](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oelpoblFnWjlzWklxYlpVTmlnaEZHcFVFMEp4dC03cDg4VExaZXpOMnU5a1RfMWZ0NkVSTkU2VThzNmIxQnBYTDNTYXZmeU0?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責事項</strong>: 本ページのニュースはシステムが自動収集したものであり、研究上の参考情報にすぎず、医療アドバイスを構成するものではありません。
+</div>

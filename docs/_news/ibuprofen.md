@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ブルフェン顆粒２０％（選） に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/ibuprofen/
-last_modified_at: 2026-11-17
+last_modified_at: 2026-12-03
 ---
 
 # ブルフェン顆粒２０％（選） 関連ニュース
@@ -43,7 +43,9 @@ last_modified_at: 2026-11-17
 
 ### [【闘病】コロナ感染から約9カ月の寝たきり生活へ…20代女性を襲った『慢性疲労症候群』(メディカルドック)](https://news.yahoo.co.jp/articles/8aa3c3bf7bf8dcb48de1751161a3a05be59b6f21?source=rss)
 
-2026-11-17 <span class="news-indication-tag">関節リウマチ</span> <span class="news-indication-tag">リウマチ</span>
+2026-11-17 <span class="news-indication-tag">関節リウマチ</span>
+
+<span class="news-basis">対応：「関節リウマチ」→ 既存の適応症</span>
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/8aa3c3bf7bf8dcb48de1751161a3a05be59b6f21?source=rss)
 
@@ -78,6 +80,11 @@ last_modified_at: 2026-11-17
   border-radius: 12px;
   font-size: 0.85em;
   margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
 }
 .news-drug-tag {
   display: inline-block;

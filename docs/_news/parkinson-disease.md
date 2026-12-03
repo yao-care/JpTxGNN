@@ -1,0 +1,58 @@
+---
+layout: default
+title: "パーキンソン病 (Parkinson disease) 関連ニュース"
+parent: 健康ニュース
+nav_exclude: true
+description: "パーキンソン病 (Parkinson disease) に関する健康ニュース。ニュース 1 件、関連医薬品 13 件。"
+permalink: /news/parkinson-disease/
+last_modified_at: 2026-12-03
+---
+
+# パーキンソン病 (Parkinson disease) 関連ニュース
+
+[← ニュース一覧に戻る]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="パーキンソン病 (Parkinson disease) に関するニュースは？">
+<strong>パーキンソン病 (Parkinson disease)</strong> には現在 <strong>1 件</strong>の関連ニュースと 13 件の関連医薬品があります。
+</p>
+
+<div class="key-takeaway">
+このページは「パーキンソン病」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+</div>
+
+<div class="related-drugs-card">
+<strong>既存の適応症にこの疾患が記載されている医薬品</strong>
+<p>以下の医薬品の既存の適応症の記載にこの疾患が含まれます。これは既存の用途で、予測ではありません：</p>
+<ul>
+<li><a href="{{ '/drugs/amantadine/' | relative_url }}">Amantadine</a></li>
+<li><a href="{{ '/drugs/cabergoline/' | relative_url }}">Cabergoline</a></li>
+<li><a href="{{ '/drugs/droxidopa/' | relative_url }}">Droxidopa</a></li>
+<li><a href="{{ '/drugs/entacapone/' | relative_url }}">Entacapone</a></li>
+<li><a href="{{ '/drugs/istradefylline/' | relative_url }}">Istradefylline</a></li>
+<li><a href="{{ '/drugs/levodopa/' | relative_url }}">Levodopa</a></li>
+<li><a href="{{ '/drugs/pergolide/' | relative_url }}">Pergolide</a></li>
+<li><a href="{{ '/drugs/pramipexole/' | relative_url }}">Pramipexole</a></li>
+<li><a href="{{ '/drugs/rasagiline/' | relative_url }}">Rasagiline</a></li>
+<li><a href="{{ '/drugs/ropinirole/' | relative_url }}">Ropinirole</a></li>
+<li><a href="{{ '/drugs/rotigotine/' | relative_url }}">Rotigotine</a></li>
+<li><a href="{{ '/drugs/safinamide/' | relative_url }}">Safinamide</a></li>
+<li><a href="{{ '/drugs/selegiline/' | relative_url }}">Selegiline</a></li>
+</ul>
+</div>
+
+## 関連ニュース（1 件）
+
+### [生活習慣と健康・慢性疾患をつなぐ腸内細菌の「対照的な2つの媒介軸」を発見 ― 日本人約6,800人の大規模解析から「腸活」のエビデンスを提示 ｜関連資料・リリース](https://news.google.com/rss/articles/CBMic0FVX3lxTFBtQnZTTWRFc3pWVWJxb3FJdWE0WDhTSVJjM01CaW1TR3FkYjdIWDlmdTlIejBpdmRLWG1fcDVuaU92QVE1VWx2dXBwSXUyc29RMFZhcXhOVEQtWWlPY3JCQ1VBS3JCRGhDT1NLYTUxN1M5RHc?oc=5)
+
+2026-11-19
+
+出典: [保健指導リソースガイド](https://news.google.com/rss/articles/CBMic0FVX3lxTFBtQnZTTWRFc3pWVWJxb3FJdWE0WDhTSVJjM01CaW1TR3FkYjdIWDlmdTlIejBpdmRLWG1fcDVuaU92QVE1VWx2dXBwSXUyc29RMFZhcXhOVEQtWWlPY3JCQ1VBS3JCRGhDT1NLYTUxN1M5RHc?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責事項</strong>: 本ページのニュースはシステムが自動収集したものであり、研究上の参考情報にすぎず、医療アドバイスを構成するものではありません。
+</div>

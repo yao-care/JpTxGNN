@@ -3,9 +3,9 @@ layout: default
 title: "慢性腎臓病 (chronic kidney disease) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "慢性腎臓病 (chronic kidney disease) に関する健康ニュース。ニュース 6 件、関連医薬品 6 件。"
+description: "慢性腎臓病 (chronic kidney disease) に関する健康ニュース。ニュース 6 件、関連医薬品 1 件。"
 permalink: /news/chronic-kidney-disease/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-03
 ---
 
 # 慢性腎臓病 (chronic kidney disease) 関連ニュース
@@ -15,23 +15,18 @@ last_modified_at: 2026-12-01
 ---
 
 <p class="key-answer" data-question="慢性腎臓病 (chronic kidney disease) に関するニュースは？">
-<strong>慢性腎臓病 (chronic kidney disease)</strong> には現在 <strong>6 件</strong>の関連ニュースと 6 件の関連医薬品があります。
+<strong>慢性腎臓病 (chronic kidney disease)</strong> には現在 <strong>6 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「慢性腎臓病」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品を一覧表示します。
+このページは「慢性腎臓病」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
-<strong>関連医薬品レポート</strong>
-<p>以下の医薬品の予測適応症は、この疾患と関連している可能性があります：</p>
+<strong>既存の適応症にこの疾患が記載されている医薬品</strong>
+<p>以下の医薬品の既存の適応症の記載にこの疾患が含まれます。これは既存の用途で、予測ではありません：</p>
 <ul>
-<li><a href="{{ '/drugs/amlodipine/' | relative_url }}">エックスフォージ配合ＯＤ錠（選）</a></li>
-<li><a href="{{ '/drugs/enalapril/' | relative_url }}">レニベース錠１０　１０ｍｇ（選）</a></li>
-<li><a href="{{ '/drugs/lisinopril/' | relative_url }}">ロンゲス錠２０ｍｇ（選）</a></li>
-<li><a href="{{ '/drugs/pravastatin/' | relative_url }}">メバロチン錠５　５ｍｇ（選）</a></li>
-<li><a href="{{ '/drugs/rosuvastatin/' | relative_url }}">クレストールＯＤ錠５ｍｇ（選）</a></li>
-<li><a href="{{ '/drugs/telmisartan/' | relative_url }}">ミカムロ配合錠ＢＰ（選）</a></li>
+<li><a href="{{ '/drugs/alfacalcidol/' | relative_url }}">Alfacalcidol</a></li>
 </ul>
 </div>
 

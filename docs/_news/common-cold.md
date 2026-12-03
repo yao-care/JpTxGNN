@@ -3,9 +3,9 @@ layout: default
 title: "風邪 (common cold) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "風邪 (common cold) に関する健康ニュース。ニュース 11 件、関連医薬品 8 件。"
+description: "風邪 (common cold) に関する健康ニュース。ニュース 11 件、関連医薬品 3 件。"
 permalink: /news/common-cold/
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-03
 ---
 
 # 風邪 (common cold) 関連ニュース
@@ -15,25 +15,27 @@ last_modified_at: 2026-11-30
 ---
 
 <p class="key-answer" data-question="風邪 (common cold) に関するニュースは？">
-<strong>風邪 (common cold)</strong> には現在 <strong>11 件</strong>の関連ニュースと 8 件の関連医薬品があります。
+<strong>風邪 (common cold)</strong> には現在 <strong>11 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「風邪」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品を一覧表示します。
+このページは「風邪」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
-<strong>関連医薬品レポート</strong>
-<p>以下の医薬品の予測適応症は、この疾患と関連している可能性があります：</p>
+<strong>予測適応症がこの疾患に関連する医薬品</strong>
+<p>以下の医薬品の AI 予測適応症にこの疾患が含まれます。予測は臨床的に検証されていません：</p>
 <ul>
-<li><a href="{{ '/drugs/acetaminophen/' | relative_url }}">トラムセット配合錠（選）</a></li>
-<li><a href="{{ '/drugs/cetirizine/' | relative_url }}">ザイザルシロップ０．０５％（選）</a></li>
-<li><a href="{{ '/drugs/chlorpheniramine/' | relative_url }}">セレスタミン配合錠（選）</a></li>
-<li><a href="{{ '/drugs/codeine/' | relative_url }}">ムコブロチン配合シロップ</a></li>
+<li><a href="{{ '/drugs/salbutamol/' | relative_url }}">Salbutamol</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>既存の適応症にこの疾患が記載されている医薬品</strong>
+<p>以下の医薬品の既存の適応症の記載にこの疾患が含まれます。これは既存の用途で、予測ではありません：</p>
+<ul>
+<li><a href="{{ '/drugs/alimemazine/' | relative_url }}">Alimemazine</a></li>
 <li><a href="{{ '/drugs/dextromethorphan/' | relative_url }}">デキストロメトルファン臭化水素酸塩細粒１０％「ツルハラ」</a></li>
-<li><a href="{{ '/drugs/loratadine/' | relative_url }}">クラリチン錠１０ｍｇ（選）</a></li>
-<li><a href="{{ '/drugs/morphine/' | relative_url }}">モルヒネ硫酸塩水和物徐放細粒分包３０ｍｇ「フジモト」</a></li>
-<li><a href="{{ '/drugs/theophylline/' | relative_url }}">ユニコン錠１００　１００ｍｇ（選）</a></li>
 </ul>
 </div>
 

@@ -3,9 +3,9 @@ layout: default
 title: "肺炎 (pneumonia) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "肺炎 (pneumonia) に関する健康ニュース。ニュース 8 件、関連医薬品 3 件。"
+description: "肺炎 (pneumonia) に関する健康ニュース。ニュース 7 件、関連医薬品 9 件。"
 permalink: /news/pneumonia/
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-03
 ---
 
 # 肺炎 (pneumonia) 関連ニュース
@@ -15,46 +15,44 @@ last_modified_at: 2026-11-24
 ---
 
 <p class="key-answer" data-question="肺炎 (pneumonia) に関するニュースは？">
-<strong>肺炎 (pneumonia)</strong> には現在 <strong>8 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>肺炎 (pneumonia)</strong> には現在 <strong>7 件</strong>の関連ニュースと 9 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「肺炎」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品を一覧表示します。
+このページは「肺炎」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
-<strong>関連医薬品レポート</strong>
-<p>以下の医薬品の予測適応症は、この疾患と関連している可能性があります：</p>
+<strong>既存の適応症にこの疾患が記載されている医薬品</strong>
+<p>以下の医薬品の既存の適応症の記載にこの疾患が含まれます。これは既存の用途で、予測ではありません：</p>
 <ul>
-<li><a href="{{ '/drugs/ampicillin/' | relative_url }}">ビクシリンＳ配合錠　（２５０ｍｇ）</a></li>
+<li><a href="{{ '/drugs/ceftriaxone/' | relative_url }}">Ceftriaxone</a></li>
+<li><a href="{{ '/drugs/ciprofloxacin/' | relative_url }}">Ciprofloxacin</a></li>
+<li><a href="{{ '/drugs/clindamycin/' | relative_url }}">Clindamycin</a></li>
+<li><a href="{{ '/drugs/dextromethorphan/' | relative_url }}">デキストロメトルファン臭化水素酸塩細粒１０％「ツルハラ」</a></li>
+<li><a href="{{ '/drugs/doxycycline/' | relative_url }}">Doxycycline</a></li>
+<li><a href="{{ '/drugs/erythromycin/' | relative_url }}">Erythromycin</a></li>
 <li><a href="{{ '/drugs/levofloxacin/' | relative_url }}">クラビット点眼液１．５％（選）</a></li>
-<li><a href="{{ '/drugs/oseltamivir/' | relative_url }}">タミフルドライシロップ３％（選）</a></li>
+<li><a href="{{ '/drugs/meropenem/' | relative_url }}">Meropenem</a></li>
+<li><a href="{{ '/drugs/vancomycin/' | relative_url }}">Vancomycin</a></li>
 </ul>
 </div>
 
-## 関連ニュース（8 件）
+## 関連ニュース（7 件）
+
+### [水痘は成人において肺炎や血液凝固障害を引き起こす可能性がある。](https://news.google.com/rss/articles/CBMikAFBVV95cUxQaTByckhBN2ZDYVAtSnRGYWZsbnZCNGJvWlg5OUhvN1ZWRV9UbzJIcEJVdEViblNVamhGZ1c3SW1YWUhHekVkaVdZRi1PN0IxRWhkeWJ3UDZBbnc4cDVsQ3pJLU5kWXRYU2Qxc3prS3RTWmVpLVZEaV9mVE0wWmI0VjNWMzR0bTdfcTdkVXZVMEI?oc=5)
+
+2026-11-30
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQaTByckhBN2ZDYVAtSnRGYWZsbnZCNGJvWlg5OUhvN1ZWRV9UbzJIcEJVdEViblNVamhGZ1c3SW1YWUhHekVkaVdZRi1PN0IxRWhkeWJ3UDZBbnc4cDVsQ3pJLU5kWXRYU2Qxc3prS3RTWmVpLVZEaV9mVE0wWmI0VjNWMzR0bTdfcTdkVXZVMEI?oc=5)
+
+---
 
 ### [季節性呼吸器合胞体ウイルス：胎児期からお子様を守る。](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTUZJaWkxVlluRC1FS0RIa2JmdEdEaXRycjhmUnY2ZHNKOFRWZTBDZ2VXUlg5N01sUktlT2tpcTFQMlJWZG5oTTR1YWlEYklxM09ILVllQms1RmROUlkzRXhhMGpQVnRZMHljWjBraTh0UGp1U3U5eUhWNDkwdExndE5mbTY5VkRaanUw?oc=5)
 
 2026-11-22
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTUZJaWkxVlluRC1FS0RIa2JmdEdEaXRycjhmUnY2ZHNKOFRWZTBDZ2VXUlg5N01sUktlT2tpcTFQMlJWZG5oTTR1YWlEYklxM09ILVllQms1RmROUlkzRXhhMGpQVnRZMHljWjBraTh0UGp1U3U5eUhWNDkwdExndE5mbTY5VkRaanUw?oc=5)
-
----
-
-### [生後3ヶ月未満の乳児は重症RSウイルス感染症にかかりやすく、専門家は早期予防を推奨している。](https://news.google.com/rss/articles/CBMiowFBVV95cUxNdWxlMlJZcTFyM1hrRlBNMDFkbmlSTXNBZHktLUxjdThHekU0Zi1QQzZ3elAzOTFHV0dCYjlhcGJYc3gtUHg4QUxwUTlxRFFSczQwM2ZMZmctc0lWSW5vX2FyYUlFaXFwd0ZWMk9wODh1X1dEYmZXVV8yOGJORFJSdGttOHZZZWFaT3JDU1dUaG9ObmRxcURBYkRXbFVNRDJPa3Fr?oc=5)
-
-2026-11-22
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxNdWxlMlJZcTFyM1hrRlBNMDFkbmlSTXNBZHktLUxjdThHekU0Zi1QQzZ3elAzOTFHV0dCYjlhcGJYc3gtUHg4QUxwUTlxRFFSczQwM2ZMZmctc0lWSW5vX2FyYUlFaXFwd0ZWMk9wODh1X1dEYmZXVV8yOGJORFJSdGttOHZZZWFaT3JDU1dUaG9ObmRxcURBYkRXbFVNRDJPa3Fr?oc=5)
-
----
-
-### [RSウイルス感染症から子どもを守るための対策は、妊娠中から始めるべきです。](https://news.google.com/rss/articles/CBMieEFVX3lxTE4yWFJ1NWUxVWpRSy1qUkJEcGlGWHVTMUw3RXBIckNRbkZHUFhuSVRUSmVxY3pJR1pEanRxSE0tV1VqTVprUFdNbTJaQ181Zl95czUwX2hyQlItOG91VkVtaEdycXF3aHZraFpFZkkybURQS1RHU1ZWTQ?oc=5)
-
-2026-11-22
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTE4yWFJ1NWUxVWpRSy1qUkJEcGlGWHVTMUw3RXBIckNRbkZHUFhuSVRUSmVxY3pJR1pEanRxSE0tV1VqTVprUFdNbTJaQ181Zl95czUwX2hyQlItOG91VkVtaEdycXF3aHZraFpFZkkybURQS1RHU1ZWTQ?oc=5)
 
 ---
 

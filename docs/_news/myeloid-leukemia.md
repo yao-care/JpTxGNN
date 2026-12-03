@@ -1,32 +1,49 @@
 ---
 layout: default
-title: "白血病 (myeloid leukemia) 関連ニュース"
+title: "骨髄性白血病 (myeloid leukemia) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "白血病 (myeloid leukemia) に関する健康ニュース。ニュース 1 件、関連医薬品 1 件。"
+description: "骨髄性白血病 (myeloid leukemia) に関する健康ニュース。ニュース 1 件、関連医薬品 11 件。"
 permalink: /news/myeloid-leukemia/
-last_modified_at: 2026-11-18
+last_modified_at: 2026-12-03
 ---
 
-# 白血病 (myeloid leukemia) 関連ニュース
+# 骨髄性白血病 (myeloid leukemia) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="白血病 (myeloid leukemia) に関するニュースは？">
-<strong>白血病 (myeloid leukemia)</strong> には現在 <strong>1 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<p class="key-answer" data-question="骨髄性白血病 (myeloid leukemia) に関するニュースは？">
+<strong>骨髄性白血病 (myeloid leukemia)</strong> には現在 <strong>1 件</strong>の関連ニュースと 11 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「白血病」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品を一覧表示します。
+このページは「骨髄性白血病」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
-<strong>関連医薬品レポート</strong>
-<p>以下の医薬品の予測適応症は、この疾患と関連している可能性があります：</p>
+<strong>予測適応症がこの疾患に関連する医薬品</strong>
+<p>以下の医薬品の AI 予測適応症にこの疾患が含まれます。予測は臨床的に検証されていません：</p>
 <ul>
+<li><a href="{{ '/drugs/anastrozole/' | relative_url }}">Anastrozole</a></li>
+<li><a href="{{ '/drugs/doxorubicin/' | relative_url }}">Doxorubicin</a></li>
+<li><a href="{{ '/drugs/epirubicin/' | relative_url }}">Epirubicin</a></li>
+<li><a href="{{ '/drugs/lenalidomide/' | relative_url }}">Lenalidomide</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>既存の適応症にこの疾患が記載されている医薬品</strong>
+<p>以下の医薬品の既存の適応症の記載にこの疾患が含まれます。これは既存の用途で、予測ではありません：</p>
+<ul>
+<li><a href="{{ '/drugs/etoposide/' | relative_url }}">Etoposide</a></li>
+<li><a href="{{ '/drugs/imatinib/' | relative_url }}">グリベック錠１００ｍｇ（選）</a></li>
 <li><a href="{{ '/drugs/methotrexate/' | relative_url }}">リウマトレックスカプセル２ｍｇ（選）</a></li>
+<li><a href="{{ '/drugs/nilotinib/' | relative_url }}">Nilotinib</a></li>
+<li><a href="{{ '/drugs/ponatinib/' | relative_url }}">Ponatinib</a></li>
+<li><a href="{{ '/drugs/venetoclax/' | relative_url }}">Venetoclax</a></li>
+<li><a href="{{ '/drugs/vincristine/' | relative_url }}">Vincristine</a></li>
 </ul>
 </div>
 

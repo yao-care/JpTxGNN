@@ -3,9 +3,9 @@ layout: default
 title: "高尿酸血症 (gout) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "高尿酸血症 (gout) に関する健康ニュース。ニュース 1 件、関連医薬品 13 件。"
+description: "高尿酸血症 (gout) に関する健康ニュース。ニュース 1 件、関連医薬品 8 件。"
 permalink: /news/gout/
-last_modified_at: 2026-11-27
+last_modified_at: 2026-12-03
 ---
 
 # 高尿酸血症 (gout) 関連ニュース
@@ -15,30 +15,32 @@ last_modified_at: 2026-11-27
 ---
 
 <p class="key-answer" data-question="高尿酸血症 (gout) に関するニュースは？">
-<strong>高尿酸血症 (gout)</strong> には現在 <strong>1 件</strong>の関連ニュースと 13 件の関連医薬品があります。
+<strong>高尿酸血症 (gout)</strong> には現在 <strong>1 件</strong>の関連ニュースと 8 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「高尿酸血症」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品を一覧表示します。
+このページは「高尿酸血症」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
-<strong>関連医薬品レポート</strong>
-<p>以下の医薬品の予測適応症は、この疾患と関連している可能性があります：</p>
+<strong>予測適応症がこの疾患に関連する医薬品</strong>
+<p>以下の医薬品の AI 予測適応症にこの疾患が含まれます。予測は臨床的に検証されていません：</p>
+<ul>
+<li><a href="{{ '/drugs/amiodarone/' | relative_url }}">Amiodarone</a></li>
+<li><a href="{{ '/drugs/bosentan/' | relative_url }}">Bosentan</a></li>
+<li><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">Rivaroxaban</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>既存の適応症にこの疾患が記載されている医薬品</strong>
+<p>以下の医薬品の既存の適応症の記載にこの疾患が含まれます。これは既存の用途で、予測ではありません：</p>
 <ul>
 <li><a href="{{ '/drugs/allopurinol/' | relative_url }}">ザイロリック錠１００　１００ｍｇ（選）</a></li>
-<li><a href="{{ '/drugs/betamethasone/' | relative_url }}">リンデロン−Ｖ軟膏０．１２％（選）</a></li>
-<li><a href="{{ '/drugs/budesonide/' | relative_url }}">シムビコートタービュヘイラー６０吸入（選）</a></li>
-<li><a href="{{ '/drugs/celecoxib/' | relative_url }}">セレコックス錠２００ｍｇ（選）</a></li>
-<li><a href="{{ '/drugs/clopidogrel/' | relative_url }}">プラビックス錠７５ｍｇ（選）</a></li>
-<li><a href="{{ '/drugs/cyclosporine/' | relative_url }}">ネオーラル５０ｍｇカプセル（選）</a></li>
-<li><a href="{{ '/drugs/dexamethasone/' | relative_url }}">サンテゾーン点眼液（０．１％）（選）</a></li>
-<li><a href="{{ '/drugs/diclofenac/' | relative_url }}">ボルタレンサポ５０ｍｇ（選）</a></li>
-<li><a href="{{ '/drugs/hydrocortisone/' | relative_url }}">ヘモレックス軟膏</a></li>
-<li><a href="{{ '/drugs/prasugrel/' | relative_url }}">プラスグレル錠５ｍｇ「ＤＳＥＰ」</a></li>
-<li><a href="{{ '/drugs/prednisolone/' | relative_url }}">プレドネマ注腸２０ｍｇ</a></li>
-<li><a href="{{ '/drugs/triamcinolone/' | relative_url }}">レダコート軟膏０．１％（選）</a></li>
-<li><a href="{{ '/drugs/warfarin/' | relative_url }}">ワルファリンＫ細粒０．２％「ＮＳ」</a></li>
+<li><a href="{{ '/drugs/benzbromarone/' | relative_url }}">Benzbromarone</a></li>
+<li><a href="{{ '/drugs/colchicine/' | relative_url }}">Colchicine</a></li>
+<li><a href="{{ '/drugs/febuxostat/' | relative_url }}">フェブリク錠４０ｍｇ（選）</a></li>
+<li><a href="{{ '/drugs/topiroxostat/' | relative_url }}">Topiroxostat</a></li>
 </ul>
 </div>
 

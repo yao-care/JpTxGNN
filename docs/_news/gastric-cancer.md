@@ -3,9 +3,9 @@ layout: default
 title: "胃がん (gastric cancer) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "胃がん (gastric cancer) に関する健康ニュース。ニュース 2 件、関連医薬品 1 件。"
+description: "胃がん (gastric cancer) に関する健康ニュース。ニュース 2 件、関連医薬品 10 件。"
 permalink: /news/gastric-cancer/
-last_modified_at: 2026-11-26
+last_modified_at: 2026-12-03
 ---
 
 # 胃がん (gastric cancer) 関連ニュース
@@ -15,18 +15,27 @@ last_modified_at: 2026-11-26
 ---
 
 <p class="key-answer" data-question="胃がん (gastric cancer) に関するニュースは？">
-<strong>胃がん (gastric cancer)</strong> には現在 <strong>2 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>胃がん (gastric cancer)</strong> には現在 <strong>2 件</strong>の関連ニュースと 10 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「胃がん」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品を一覧表示します。
+このページは「胃がん」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
-<strong>関連医薬品レポート</strong>
-<p>以下の医薬品の予測適応症は、この疾患と関連している可能性があります：</p>
+<strong>既存の適応症にこの疾患が記載されている医薬品</strong>
+<p>以下の医薬品の既存の適応症の記載にこの疾患が含まれます。これは既存の用途で、予測ではありません：</p>
 <ul>
 <li><a href="{{ '/drugs/capecitabine/' | relative_url }}">ゼローダ錠３００　３００ｍｇ（選）</a></li>
+<li><a href="{{ '/drugs/docetaxel/' | relative_url }}">Docetaxel</a></li>
+<li><a href="{{ '/drugs/doxorubicin/' | relative_url }}">Doxorubicin</a></li>
+<li><a href="{{ '/drugs/epirubicin/' | relative_url }}">Epirubicin</a></li>
+<li><a href="{{ '/drugs/fluorouracil/' | relative_url }}">Fluorouracil</a></li>
+<li><a href="{{ '/drugs/methotrexate/' | relative_url }}">リウマトレックスカプセル２ｍｇ（選）</a></li>
+<li><a href="{{ '/drugs/oxaliplatin/' | relative_url }}">Oxaliplatin</a></li>
+<li><a href="{{ '/drugs/paclitaxel/' | relative_url }}">Paclitaxel</a></li>
+<li><a href="{{ '/drugs/tegafur/' | relative_url }}">Tegafur</a></li>
+<li><a href="{{ '/drugs/trastuzumab/' | relative_url }}">Trastuzumab</a></li>
 </ul>
 </div>
 
