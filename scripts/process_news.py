@@ -10,10 +10,12 @@
 5. 產生 docs/_news/*.md 頁面
 """
 
+import hashlib
 import json
 import re
 from datetime import datetime, timezone, timedelta
 from difflib import SequenceMatcher
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 # 專案根目錄
@@ -671,6 +673,64 @@ def save_json(data: dict | list, path: Path):
         json.dump(data, f, ensure_ascii=False, indent=2)
 
 
+def _iso(value, fallback: str) -> str:
+    """發布時間轉成有時區的 ISO 8601（RFC 822 也接受）；解析不了用來源檔的 fetched_at。"""
+    for v in (value, fallback):
+        if not isinstance(v, str) or not v.strip() or v.strip() == "None":
+            continue
+        try:
+            dt = datetime.fromisoformat(v.strip().replace("Z", "+00:00"))
+        except ValueError:
+            try:
+                dt = parsedate_to_datetime(v.strip())
+            except (TypeError, ValueError):
+                continue
+        return (dt if dt.tzinfo else dt.replace(tzinfo=timezone.utc)).isoformat()
+    return datetime.now(timezone.utc).isoformat()
+
+
+def source_items(data, source_name: str) -> list[dict]:
+    """來源檔的新聞清單轉成統一格式（id、title、published、summary、sources）。
+    2026-12-03：以前只讀 "news"，google_rss.json 等存在 "articles"／"items"（Ca／Hk／Sg 是 {"articles": {"all": [...]}}）
+    的來源一直沒被讀到；已是統一格式的欄位不動。"""
+    if not isinstance(data, dict):
+        return []
+    raw = data.get("news")
+    if not isinstance(raw, list):
+        raw = None
+        for k in ("articles", "items"):
+            v = data.get(k)
+            if isinstance(v, dict):
+                v = v.get("all")
+            if isinstance(v, list):
+                raw = v
+                break
+    fetched = data.get("fetched_at") or ""
+    out = []
+    for it in raw or []:
+        if not isinstance(it, dict):
+            continue
+        title = str(it.get("title") or "").strip()
+        link = it.get("link") or it.get("url") or ""
+        sources = it.get("sources")
+        if not sources:
+            src = it.get("source")
+            name = src.get("name") if isinstance(src, dict) else src
+            sources = [{"name": str(name or source_name), "link": link}] if link else []
+        if not title or not sources:
+            continue
+        item = dict(it)
+        item["title"] = title
+        item["sources"] = sources
+        item["id"] = str(it.get("id") or it.get("article_id")
+                         or hashlib.sha256(f"{title}:{sources[0].get('link', '')}".encode()).hexdigest()[:12])
+        item["published"] = _iso(it.get("published") or it.get("published_date") or it.get("pub_date"), fetched)
+        summary = it.get("summary") or it.get("description") or ""
+        item["summary"] = "" if summary in (None, "None") else str(summary)
+        out.append(item)
+    return out
+
+
 def load_all_sources() -> list[dict]:
     """載入所有來源的新聞"""
     all_news = []
@@ -683,7 +743,7 @@ def load_all_sources() -> list[dict]:
         try:
             data = load_json(json_file)
             source_name = data.get("source", json_file.stem)
-            news_items = data.get("news", [])
+            news_items = source_items(data, source_name)
             print(f"  - {json_file.name}: {len(news_items)} 則")
 
             for item in news_items:

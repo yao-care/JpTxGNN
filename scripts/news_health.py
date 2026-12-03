@@ -109,7 +109,8 @@ def find_issue(gh: GitHub):
 
 def evaluate(prev: dict, counts: dict[str, int | None], steps: list[str], job_status: str) -> tuple[dict, list[str]]:
     """回傳（新狀態, 異常清單）。prev["zero"]：來源 → 連續 0 則／沒更新的次數。"""
-    zero = dict(prev.get("zero", {}))
+    # 來源檔已從 repo 移除（換掉的來源，例 2026-12-03 Tw 的 tzuchi_chiayi）就不再追蹤
+    zero = {k: v for k, v in prev.get("zero", {}).items() if (NEWS / f"{k}.json").exists()}
     for src in set(zero) | set(counts):
         n = counts.get(src)
         if n is None and src not in zero:
