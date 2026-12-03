@@ -75,6 +75,10 @@ def this_run(terms: list[str], now: datetime) -> list[str]:
 def fetch(term: str) -> list[dict]:
     url = SEARCH_URL.format(q=urllib.parse.quote(f'"{term}" when:{WINDOW}'))
     feed = feedparser.parse(url)
+    status = feed.get("status")
+    if (status and status >= 400) or (feed.get("bozo") and not feed.entries):
+        # feedparser 連線失敗或回錯誤頁不會丟例外，這裡要當成查詢失敗（news_health.py 依 failed 判定全部失敗）
+        raise RuntimeError(f"HTTP {status}" if status else str(feed.get("bozo_exception", "無法解析")))
     items = []
     for e in feed.entries:
         title, link = e.get("title", ""), e.get("link", "")

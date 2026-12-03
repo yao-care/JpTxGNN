@@ -8,11 +8,15 @@ on:
 permissions:
   contents: write
   actions: write  # 推送後觸發 pages.yml（GITHUB_TOKEN 的 push 不會觸發其他 workflow）
+  issues: write  # 新聞排程異常追蹤 issue（scripts/news_health.py）
 
 jobs:
   fetch-news:
     runs-on: ubuntu-latest
     steps:
+      - name: Record start time
+        run: echo "NEWS_RUN_STARTED=$(date -u +%Y-%m-%dT%H:%M:%SZ)" >> "$GITHUB_ENV"
+
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
@@ -79,3 +83,11 @@ jobs:
             done
             gh workflow run pages.yml --ref main || echo "Pages dispatch failed"
           fi
+
+      # 2026-12-03：新聞排程健康檢查（不論前面成敗都跑）。異常時重開本 repo 固定的 news-health issue 並留言，恢復時留言並關閉（scripts/news_health.py）
+      - name: News health check
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          JOB_STATUS: ${{ job.status }}
+        run: python3 scripts/news_health.py
