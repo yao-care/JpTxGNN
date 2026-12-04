@@ -1,16 +1,101 @@
 ---
-layout: id_redirect
-permalink: /news/biperiden/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Biperiden 関連ニュース"
+parent: 健康ニュース
 nav_exclude: true
+description: "Biperiden に関する健康ニュース。予測適応症 10 件。"
+permalink: /news/biperiden/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/biperiden/">
-<meta http-equiv="refresh" content="0; url=/drugs/biperiden/">
-<script>location="/drugs/biperiden/"</script>
-<a href="/drugs/biperiden/">/drugs/biperiden/</a>
-</html>
+
+# Biperiden 関連ニュース
+
+[← ニュース一覧に戻る]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Biperiden に関するニュースは？">
+<strong>Biperiden</strong> には現在 <strong>1 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+</p>
+
+<div class="key-takeaway">
+このページは Biperiden のAI予測適応症と最新の健康ニュースをまとめたものです。オレンジ色で示された適応症は、最近ニュースで取り上げられたことを示します。
+</div>
+
+<div class="drug-info-card">
+<strong>医薬品情報</strong>
+<ul>
+<li><strong>エビデンスレベル</strong>: L5</li>
+<li><strong>予測適応症（10 件）</strong>:<ul>
+<li>ラスムッセン亜急性脳炎 (Rasmussen subacute encephalitis)</li>
+<li>脊髄炎 (myelitis)</li>
+<li>PLA2G6 関連神経変性症 (PLA2G6-associated neurodegeneration)</li>
+<li>転写アルドラーゼ欠損症 (transaldolase deficiency)</li>
+<li>fructose-1,6-bisphosphatase deficiency</li>
+<li>progressive supranuclear palsy-corticobasal syndrome</li>
+<li>paralysis agitans, juvenile, of Hunt</li>
+<li>Lewy body dementia</li>
+<li>注意欠如・多動症 (attention deficit-hyperactivity disorder)</li>
+<li>X-linked intellectual disability-ataxia-apraxia syndrome</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/biperiden/' | relative_url }}">医薬品レポート全文を見る →</a></p>
+</div>
+
+## 関連ニュース（1 件）
+
+### [（写真）86歳で亡くなったパトリック・スチュワートさん、アルツハイマー病とレビー小体型認知症を患っていた](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4ZWczRjEwc0QzVHJKU21NUlZENEVvWW9LQ0NDeWI1TkZiUTNwUzhvSDhpblJtMDBjZkdnU2t3NXV6Y2RRU0xqbFlxcnZhU0M2MkV5RDlDVQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">アルツハイマー病</span> <span class="news-indication-tag">レビー小体型認知症</span>
+
+<span class="news-basis">対応：「レビー小体型認知症」→ 予測適応症「Lewy body dementia」（L5）</span>
+
+出典: [クランクイン！](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4ZWczRjEwc0QzVHJKU21NUlZENEVvWW9LQ0NDeWI1TkZiUTNwUzhvSDhpblJtMDBjZkdnU2t3NXV6Y2RRU0xqbFlxcnZhU0M2MkV5RDlDVQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責事項</strong>: 本ページのニュースはシステムが自動収集したものであり、研究上の参考情報にすぎず、医療アドバイスを構成するものではありません。
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

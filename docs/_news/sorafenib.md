@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Sorafenib に関する健康ニュース。予測適応症 6 件。"
 permalink: /news/sorafenib/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Sorafenib 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Sorafenib に関するニュースは？">
-<strong>Sorafenib</strong> には現在 <strong>28 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
+<strong>Sorafenib</strong> には現在 <strong>39 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,87 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/sorafenib/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（28 件）
+## 関連ニュース（39 件）
+
+### [「思えば、自分のことはいつも後回しだった」乳がんが見つかった私が、50歳の誕生日を機に下した決断（OTONA SALONE）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1xNDI0UjdpSGlFQ055d0o0Z0gyZXhqQlJWUmJSTW93VTNnSEdGWFVHT0RHcE9UYy1FaVp1VWhmbDVQWnhPMEJYTmF5ekVTc0xYWEhFdUtyR3Nlak1SRE9zcDhRaDQzZjZyd05zMktMbnk5Qm44QWY1OTdUbG5YQ0U?oc=5)
+
+2026-12-04 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 予測適応症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1xNDI0UjdpSGlFQ055d0o0Z0gyZXhqQlJWUmJSTW93VTNnSEdGWFVHT0RHcE9UYy1FaVp1VWhmbDVQWnhPMEJYTmF5ekVTc0xYWEhFdUtyR3Nlak1SRE9zcDhRaDQzZjZyd05zMktMbnk5Qm44QWY1OTdUbG5YQ0U?oc=5)
+
+---
+
+### [「健康診断を受けていたのに」毎年乳がん検診もステージ3で発覚 がん当事者2人の思い（ABEMA TIMES）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9JQTJjMll3UnlycHJtekJmQ2dJMVN4aDF1ZF9PbXFDMzdIQ051elBXNkM3Rko5eTlBMjI1UURNNW9Jdy1kLWZkSmJjWHA3dkdMZ3BpVTJOajFIWHI3cTV1M2dsMXVVYU1yYktjdk1URnJaVXllT2VIc0JiaWlnTUk?oc=5)
+
+2026-12-04 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 予測適応症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9JQTJjMll3UnlycHJtekJmQ2dJMVN4aDF1ZF9PbXFDMzdIQ051elBXNkM3Rko5eTlBMjI1UURNNW9Jdy1kLWZkSmJjWHA3dkdMZ3BpVTJOajFIWHI3cTV1M2dsMXVVYU1yYktjdk1URnJaVXllT2VIc0JiaWlnTUk?oc=5)
+
+---
+
+### [早期乳がんの凍結療法：成功率100％、患者は当日退院。](https://news.google.com/rss/articles/CBMitgFBVV95cUxOUW95YUFyZF9XZHdCcTl2RWhtczFzcG5YUVJfc1pSTU5ldlJldTVhSXBwYWZBc3MzVFp1ZV9PWngwR1VXVENQNGc2NnpOVng4VGNTVFBWM0x6S3Qxay1XR1RjWmp4LUZHRFZXZG9naHpqb2h5OTFjZWlSQjVIM0pWX29rR3RrOEYtTjdrRzBWQU5XbFJPZ2R5eEp3N1gwZk1JNWM0MnhDeHVZQWR0LTdsaU1nR2lkZw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 予測適応症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMitgFBVV95cUxOUW95YUFyZF9XZHdCcTl2RWhtczFzcG5YUVJfc1pSTU5ldlJldTVhSXBwYWZBc3MzVFp1ZV9PWngwR1VXVENQNGc2NnpOVng4VGNTVFBWM0x6S3Qxay1XR1RjWmp4LUZHRFZXZG9naHpqb2h5OTFjZWlSQjVIM0pWX29rR3RrOEYtTjdrRzBWQU5XbFJPZ2R5eEp3N1gwZk1JNWM0MnhDeHVZQWR0LTdsaU1nR2lkZw?oc=5)
+
+---
+
+### [華岡青洲が世界初の乳がん全身麻酔手術を成功させたときに使った成分を含む植物とは（BE-PAL.NET）](https://news.google.com/rss/articles/CBMif0FVX3lxTE95TEpILUs1SmRjMUZ4MllBOWlUb21zTFg4Rlk4VnpHSktQczB5c3JSclUyYnh2dW5fQTFRSUpNeWgwLUpSOXFvbHNRcHExTmo5LWZaLWE5dnQ4ZGRpSUpTTlN0d2h1WUZHa1BxZUViblN5TlRyeUZMcDJrbTF2d00?oc=5)
+
+2026-12-04 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 予測適応症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE95TEpILUs1SmRjMUZ4MllBOWlUb21zTFg4Rlk4VnpHSktQczB5c3JSclUyYnh2dW5fQTFRSUpNeWgwLUpSOXFvbHNRcHExTmo5LWZaLWE5dnQ4ZGRpSUpTTlN0d2h1WUZHa1BxZUViblN5TlRyeUZMcDJrbTF2d00?oc=5)
+
+---
+
+### [遺伝性乳がんで着床前診断を申請 大阪府の女性、学会が審査へ - Excite エキサイト](https://news.google.com/rss/articles/CBMicEFVX3lxTFBmdlk3alVsN0J3eVZaMzMtSXl6WEVTSFB4dnVGY0QxYWV4WjNBMi13OWtKSFNMTXVVWGZGTnNHY3BrM0E0YmJiUEw0TUhSV3Foc3B6OE9COW9kV2twZkIwcXdYaHpLRDQtM2dRNWRaQ18?oc=5)
+
+2026-12-04 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 予測適応症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+出典: [Excite エキサイト](https://news.google.com/rss/articles/CBMicEFVX3lxTFBmdlk3alVsN0J3eVZaMzMtSXl6WEVTSFB4dnVGY0QxYWV4WjNBMi13OWtKSFNMTXVVWGZGTnNHY3BrM0E0YmJiUEw0TUhSV3Foc3B6OE9COW9kV2twZkIwcXdYaHpLRDQtM2dRNWRaQ18?oc=5)
+
+---
+
+### [遺伝性乳がんで着床前診断を申請](https://news.google.com/rss/articles/CBMiW0FVX3lxTE15V3VrM3p5MmV0VDJwLU9JYk5haGZLS2RPZmtPM1Y0dUZadGdvd2NKZGkzUWJRZ2J0R3FHb1B3UXBHNVJsYVE5amptbGZLdFQxYVUtaENGNmo5S0k?oc=5)
+
+2026-12-04 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 予測適応症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+出典: [山陰中央新報デジタル](https://news.google.com/rss/articles/CBMiW0FVX3lxTE15V3VrM3p5MmV0VDJwLU9JYk5haGZLS2RPZmtPM1Y0dUZadGdvd2NKZGkzUWJRZ2J0R3FHb1B3UXBHNVJsYVE5amptbGZLdFQxYVUtaENGNmo5S0k?oc=5)
+
+---
+
+### [遺伝性乳がんで着床前診断を申請 大阪府の女性、学会が審査へ](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XYWVoVUlVVkJrQi1YQmxVZW5iTzhkSmk5V051dU84WmQ3RlZSUFJzN3JYTFc4bzBpNDdjUkUxUVJjQW5aMmdJX3oycGdCR3RkU256Vkp3RUdrUQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 予測適応症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+出典: [北海道新聞デジタル](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XYWVoVUlVVkJrQi1YQmxVZW5iTzhkSmk5V051dU84WmQ3RlZSUFJzN3JYTFc4bzBpNDdjUkUxUVJjQW5aMmdJX3oycGdCR3RkU256Vkp3RUdrUQ?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1IbGNQRmhuTzJvdGtnZnhMenRSbUFZTmFoYklMdDFSU3hnaDY1MTR1Qjg2d1pBbWRSREtsbmdoay03dm5JQjY5YVRVdHVUTHJsQkdYZkFiUUFnc1NjeFRha0RCN00tTnNOemN0SVo1ejR6ay1idmNaWWZMam9wZVk?oc=5) · [佐賀新聞](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CMFlfUkNCdjE4MGFzQmlOYzRyUkVheVlfU2tEVHJTejNUdFZ2UDN5bHRJelo3Tm9GYkdGZXpYY2toZ1pRcWdHQ2dIQm83Z2JtUnRpNnFB?oc=5)
+
+---
+
+### [【闘病】“乳腺炎かも”と思ったしこりは『乳がん』 ステージ3Aでリンパにも転移](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tRDhkNWJaY2ViSmMzbHIzUGhFcXlTYnYxaGNCMEdhZng3aVV5SjdkZjdMckhDSHBDY3BXaWs1WUFEeHN3NkVmVjBHd3FRVUlEUkhUMm1HZHZ1X01MNjNv?oc=5)
+
+2026-12-04 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 予測適応症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tRDhkNWJaY2ViSmMzbHIzUGhFcXlTYnYxaGNCMEdhZng3aVV5SjdkZjdMckhDSHBDY3BXaWs1WUFEeHN3NkVmVjBHd3FRVUlEUkhUMm1HZHZ1X01MNjNv?oc=5)
+
+---
 
 ### [昨年乳がん発覚…闘病中の石原詢子に「つらい1年だったと思います」「焦らずしっかり治して」「無理されませんように」の声](https://news.google.com/rss/articles/CBMif0FVX3lxTE5VLWdqYlZVTU5LZG1VWG5IVm40UlQ2SnZsOVJSVkVSMHpCN3JJRUxHcWtwYnZ3MXVSaG1IRUJzY3MwT3NjNzE0X1c3RFJ6djU4SWZrTHlOUDRnVDJiaTNCN3JQWUlXNGZ0VmZxNXpXZnZjdXVkSkViN01OZ3Jla3c?oc=5)
 
@@ -140,6 +220,16 @@ last_modified_at: 2026-12-03
 
 ---
 
+### [交感神経は「細胞外小胞」を介して乳がん細胞の転移関連形質を高める― 神経とがんをつなぐ新たな情報伝達機構を解明](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9uU1VHbHAxV0hYVDZkNGt3OTk4SklVUGt2ZnU2ZDhFNGpnazRsZ3VsTnM3VjIzaWs4UTFuLVZmcDZYM0ZIeWpiYjJaT0xsZXJhazNIUA?oc=5)
+
+2026-12-02 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 予測適応症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+出典: [河北新報オンライン](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9uU1VHbHAxV0hYVDZkNGt3OTk4SklVUGt2ZnU2ZDhFNGpnazRsZ3VsTnM3VjIzaWs4UTFuLVZmcDZYM0ZIeWpiYjJaT0xsZXJhazNIUA?oc=5)
+
+---
+
 ### [がん患者、特に乳がん患者にとって良いとされる食品トップ10。これらの食品は、患者の食事に取り入れるべきです。](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbjJtX1NfaGxaWG9BRVdJdXE5eU1JSC1kemhRbnd4cWVWT0hhZlZ3ZnUzcUN2Q002Tl9QRUJ4NFhnWFRYN2FRZGF3Rlo5UzhqamhaQy1qcFBybVQzc3BXbUU3SHU0am8wQ0lVa2FKM1VuUnBGWE00TVFTSHVrUkEtNGlsSXBpeS1wZTZxTnpTM2Z6d2MxMmpvTHE4dktRLUxHX0pTdTYzVmdtRm4tVmxraWpRcmM2T1NwRzdLaUthYS1rdw?oc=5)
 
 2026-12-01 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
@@ -170,6 +260,16 @@ last_modified_at: 2026-12-03
 
 ---
 
+### [「自分では変えられないのに……」 背が高い女性ほどリスクが高い？ 身長と乳がんの意外な関係 [乳がん] All About - All About（オールアバウト）](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QOU4tZnR4OTY4aFQ0Q2s0cF9MakNGdTJ5b3duZmtaT0NWb3ZIcFU0QWR0b2hYVTN4VEtjTTFDempQdlBRZWdvOXc3NHY?oc=5)
+
+2026-11-30 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 予測適応症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+出典: [All About（オールアバウト）](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QOU4tZnR4OTY4aFQ0Q2s0cF9MakNGdTJ5b3duZmtaT0NWb3ZIcFU0QWR0b2hYVTN4VEtjTTFDempQdlBRZWdvOXc3NHY?oc=5)
+
+---
+
 ### [乳がん経験者が始めた活動が、乳癌学会の優秀演題に！ - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE92NnI4SUgzdVpTLUNUWWJZdnlmX0Z3QUZHcnhmMmxxN1hXdFY1bGdVcERFX2xDYjdhbWlWTHZ2QnBUQldOaExNYmhITjZTM2VTWmVNNmlzQ2x0T1NMRWJzeWFxVzk4S1k0cGc?oc=5)
 
 2026-11-30 <span class="news-indication-tag">乳がん</span>
@@ -197,6 +297,16 @@ last_modified_at: 2026-12-03
 <span class="news-basis">対応：「乳がん」→ 予測適応症「女性乳癌 (female breast carcinoma)」（L5）</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iN0dyOWpnbkxKNWxVRlphS0c3eE56emVScFVid1Zab2t2NjdmOW5LX0ZDblc5d2YtRmdYclVUUGFiV21ndW84M0NrZkZsZDFyNUsxN2lyQlNFV1hzYlVv?oc=5)
+
+---
+
+### [家族3人全員が大腸がんを発症する理由。](https://news.google.com/rss/articles/CBMilAFBVV95cUxOc3FfTGRBYzIwYUtHZk5ONlJZV28yQm1FOFJJb0w3RnhnNEFYdjQ0Q21OS3pZSnRqMnY5Mjh2U3dDMUZyT0lxbVpQcGg3OHgzOEdBYm9yZzZaTkVOVVlqaXU5cWtEV0xxWFdVMk1aa0dZS0NMOTg2SWtqRFRtTzN2VE9FVzBxeTVnb3A5Q3AtV2lLNm5z?oc=5)
+
+2026-11-28 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span> <span class="news-indication-tag">大腸がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 予測適応症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOc3FfTGRBYzIwYUtHZk5ONlJZV28yQm1FOFJJb0w3RnhnNEFYdjQ0Q21OS3pZSnRqMnY5Mjh2U3dDMUZyT0lxbVpQcGg3OHgzOEdBYm9yZzZaTkVOVVlqaXU5cWtEV0xxWFdVMk1aa0dZS0NMOTg2SWtqRFRtTzN2VE9FVzBxeTVnb3A5Q3AtV2lLNm5z?oc=5)
 
 ---
 

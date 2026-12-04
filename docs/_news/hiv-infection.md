@@ -3,9 +3,9 @@ layout: default
 title: "エイズ (HIV infection) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "エイズ (HIV infection) に関する健康ニュース。ニュース 5 件、関連医薬品 1 件。"
+description: "エイズ (HIV infection) に関する健康ニュース。ニュース 6 件、関連医薬品 1 件。"
 permalink: /news/hiv-infection/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # エイズ (HIV infection) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="エイズ (HIV infection) に関するニュースは？">
-<strong>エイズ (HIV infection)</strong> には現在 <strong>5 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>エイズ (HIV infection)</strong> には現在 <strong>6 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-03
 </ul>
 </div>
 
-## 関連ニュース（5 件）
+## 関連ニュース（6 件）
+
+### [岐路に立つ世界のエイズ対策](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1ZzlDOHplX3BGdzZ3a2ZUbDltOG9FMUtWbm9aVVlrUG9mQV9LWVIzeXBzbjV0RlQzM0JnWktkWkJ3QUN3SzU4eEo2XzJOaExMWHhneUp3X2tadlBFcnh3?oc=5)
+
+2026-12-04
+
+出典: [NHKニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1ZzlDOHplX3BGdzZ3a2ZUbDltOG9FMUtWbm9aVVlrUG9mQV9LWVIzeXBzbjV0RlQzM0JnWktkWkJ3QUN3SzU4eEo2XzJOaExMWHhneUp3X2tadlBFcnh3?oc=5)
+
+---
 
 ### [HIV・梅毒検査500円で 12月1日 世界エイズデー 来月25日まで、沖縄県内6カ所（琉球新報）](https://news.google.com/rss/articles/CBMif0FVX3lxTFBvT3JDc3ZjWW1kRnlXQkVMWXlWVURfT2UzUUttNDNhdWtlQXk1NVg3VlpqMVJxajZjQzhlOFVkb3ByQXJLNzEyOUM2U29BNE12YUN2Nk4yTUpVTHBQVUN3aE0wd0FUaTE4Zy04T0VWWHlicFlLcHhGel9qTnliVVk?oc=5)
 

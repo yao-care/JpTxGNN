@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Methylprednisolone に関する健康ニュース。予測適応症 8 件。"
 permalink: /news/methylprednisolone/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Methylprednisolone 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Methylprednisolone に関するニュースは？">
-<strong>Methylprednisolone</strong> には現在 <strong>2 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
+<strong>Methylprednisolone</strong> には現在 <strong>1 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
 </p>
 
 <div class="key-takeaway">
@@ -40,25 +40,15 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/methylprednisolone/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（2 件）
+## 関連ニュース（1 件）
 
-### [過度なダイエットで髪が抜ける…“休止期脱毛症”の怖さはタイムラグにあり？ 元に戻るまで「半年～1年」](https://news.google.com/rss/articles/CBMibEFVX3lxTFA2Vzdhbkg3Qjlwc0N0czZCN1lXU3hlX05vWWJzNk1xaHJtdzh4WU4zbEpzSjFFMF9hR3c3V0ZUeGhVTkxaWWU5bVpJdzZCS3pJRkNEd3lXN3luQm9tZ2MzNm9iWXVaaTdWUmI0NA?oc=5)
+### [過度なダイエットで髪が抜ける…“休止期脱毛症”の怖さはタイムラグにあり？ 元に戻るまで「半年～1年」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kYnZyT0hWWFNya2FpcTYxcUZ6NHRKOWpMM29oNVZxY3I0WXM5OGtQTEJJSTNPcFRTRHVhd05FeDRFaTB5Tm5LTmRHYlhVSzUxSGpIOXFyVy1KcjJGUlRKMkthUXNvVzg?oc=5)
 
 2026-12-03 <span class="news-indication-tag">休止期脱毛症</span>
 
 <span class="news-basis">対応：「休止期脱毛症」→ 予測適応症「telogen effluvium」（L5）</span>
 
-出典: [福井新聞社](https://news.google.com/rss/articles/CBMibEFVX3lxTFA2Vzdhbkg3Qjlwc0N0czZCN1lXU3hlX05vWWJzNk1xaHJtdzh4WU4zbEpzSjFFMF9hR3c3V0ZUeGhVTkxaWWU5bVpJdzZCS3pJRkNEd3lXN3luQm9tZ2MzNm9iWXVaaTdWUmI0NA?oc=5)
-
----
-
-### [過度なダイエットで髪が抜ける…“休止期脱毛症”の怖さはタイムラグにあり？ 元に戻るまで「半年～1年」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kYnZyT0hWWFNya2FpcTYxcUZ6NHRKOWpMM29oNVZxY3I0WXM5OGtQTEJJSTNPcFRTRHVhd05FeDRFaTB5Tm5LTmRHYlhVSzUxSGpIOXFyVy1KcjJGUlRKMkthUXNvVzg?oc=5)
-
-2026-12-01 <span class="news-indication-tag">休止期脱毛症</span>
-
-<span class="news-basis">対応：「休止期脱毛症」→ 予測適応症「telogen effluvium」（L5）</span>
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kYnZyT0hWWFNya2FpcTYxcUZ6NHRKOWpMM29oNVZxY3I0WXM5OGtQTEJJSTNPcFRTRHVhd05FeDRFaTB5Tm5LTmRHYlhVSzUxSGpIOXFyVy1KcjJGUlRKMkthUXNvVzg?oc=5)
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kYnZyT0hWWFNya2FpcTYxcUZ6NHRKOWpMM29oNVZxY3I0WXM5OGtQTEJJSTNPcFRTRHVhd05FeDRFaTB5Tm5LTmRHYlhVSzUxSGpIOXFyVy1KcjJGUlRKMkthUXNvVzg?oc=5) · [山陽新聞](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIVG9QR1NORUhOczJzX3NjMVRobTdjNWxUZnJpTWp0eFZ4NEhBOGoycm1UeWpYdmZma1NSNXhicThrbUMyN0dvLVppZDFRTk5iUzJYMEdIYk9BcFN5?oc=5) · [福井新聞社](https://news.google.com/rss/articles/CBMibEFVX3lxTFA2Vzdhbkg3Qjlwc0N0czZCN1lXU3hlX05vWWJzNk1xaHJtdzh4WU4zbEpzSjFFMF9hR3c3V0ZUeGhVTkxaWWU5bVpJdzZCS3pJRkNEd3lXN3luQm9tZ2MzNm9iWXVaaTdWUmI0NA?oc=5)
 
 ---
 

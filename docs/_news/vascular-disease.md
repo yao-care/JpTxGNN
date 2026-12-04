@@ -3,9 +3,9 @@ layout: default
 title: "血管疾患 (vascular disease) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "血管疾患 (vascular disease) に関する健康ニュース。ニュース 2 件、関連医薬品 1 件。"
+description: "血管疾患 (vascular disease) に関する健康ニュース。ニュース 3 件、関連医薬品 1 件。"
 permalink: /news/vascular-disease/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # 血管疾患 (vascular disease) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="血管疾患 (vascular disease) に関するニュースは？">
-<strong>血管疾患 (vascular disease)</strong> には現在 <strong>2 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>血管疾患 (vascular disease)</strong> には現在 <strong>3 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-03
 </ul>
 </div>
 
-## 関連ニュース（2 件）
+## 関連ニュース（3 件）
+
+### [歩行困難、排尿障害：危険な脊髄血管疾患が発見されました。](https://news.google.com/rss/articles/CBMipgFBVV95cUxNV2JuOTBPeEM3V2J4VFViQ1k2cDkzNmJraFVTOU9iY1NaNkQzRHRJVTZUbkY2WFRROXpXaTV2ZHdxeXVtTjFGcUluVEplQ0ZocExSVkpmV09Oc0JicEIzOUVzVDY4RUZnU0FjQUozcGduTmtSMWhsMUMwcFpSUGJfeTg2TjNvTUNDM1pjZTZWZTdVQ3loQXA3T1BZMDBOQzdoT3ZsVWVR?oc=5)
+
+2026-12-03
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxNV2JuOTBPeEM3V2J4VFViQ1k2cDkzNmJraFVTOU9iY1NaNkQzRHRJVTZUbkY2WFRROXpXaTV2ZHdxeXVtTjFGcUluVEplQ0ZocExSVkpmV09Oc0JicEIzOUVzVDY4RUZnU0FjQUozcGduTmtSMWhsMUMwcFpSUGJfeTg2TjNvTUNDM1pjZTZWZTdVQ3loQXA3T1BZMDBOQzdoT3ZsVWVR?oc=5)
+
+---
 
 ### [オンライン相談：呼吸器疾患ワクチン接種](https://news.google.com/rss/articles/CBMif0FVX3lxTE50LU9BU3NBRGtuWUhpQWtIT3FyaDkydVhJOEdBWTBoWFJsSlZNZFVyWG13S0RlLXRfT09hNGk1eWRNZ3NzeWJvUTBKdWNWZk1wSEpiMFRiY3E5cDhHRTNVT1VUODZ6UmU3cmtRZTVFTy11Nm9zdXZ1Y3RYdWJFQWc?oc=5)
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Rizatriptan に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/rizatriptan/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Rizatriptan 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Rizatriptan に関するニュースは？">
-<strong>Rizatriptan</strong> には現在 <strong>3 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>Rizatriptan</strong> には現在 <strong>4 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/rizatriptan/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（3 件）
+## 関連ニュース（4 件）
 
 ### [急性副鼻腔炎による鼻づまり、頭痛を軽減する方法](https://news.google.com/rss/articles/CBMinAFBVV95cUxQVmJhVzZ1VUhIaWFneTFwWEg5UEdGRkhPeXF6S2hpSWczeEgyaXU1SWxPbk9wZGZjS1QyYmZKX21EVDFvSkI5dEZ3dmVqV3FFOUFXLVBPRmlUTjRzX2VsNnJTc1Z2WllrOThzbFJFclZiZEk2UWtCT19sOXZwZ2dRYWgyS2ZQakNVcjU3R04tZnNwY1VVZl9GQTlfdG0?oc=5)
 
@@ -52,6 +52,16 @@ last_modified_at: 2026-12-03
 <span class="news-basis">対応：「片頭痛」→ 既存の適応症</span>
 
 出典: [日経メディカル](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ0VSTFRfUVM0UlBNcFc5MEJGaURzTkx2R0VWNFNBeTgyczlERWExcjdJMFVjZXI1cjhVa2xfV0dVTVRtbEFra09FZXJmeXRTeFExY3B0a0JnT0NvbzFXa0ZoYXVLNUZ3eFlVNUlDSDItNjU3eWMwZE1DQjlQRnQ5YnRIdXNETDg1bFE?oc=5)
+
+---
+
+### [「頭痛さえなければ…」と嘆く日々から抜け出せるか、新薬が相次ぎ登場、頭痛専門医が語る片頭痛治療の最新事情(1/5)](https://news.google.com/rss/articles/CBMiVkFVX3lxTE43QWdaWlBWaXl6NUQzcVVqREhHdUViQUJYeG1XU0ZzLWx1UDNXRFdxNXJqVjlzQzRXd1hKVEY0bks4OFpYZmdldkdTWGlHejNoZGt4aTJ3?oc=5)
+
+2026-12-02 <span class="news-indication-tag">片頭痛</span>
+
+<span class="news-basis">対応：「片頭痛」→ 既存の適応症</span>
+
+出典: [JBpress](https://news.google.com/rss/articles/CBMiVkFVX3lxTE43QWdaWlBWaXl6NUQzcVVqREhHdUViQUJYeG1XU0ZzLWx1UDNXRFdxNXJqVjlzQzRXd1hKVEY0bks4OFpYZmdldkdTWGlHejNoZGt4aTJ3?oc=5)
 
 ---
 

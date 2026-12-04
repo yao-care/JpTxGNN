@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "デキストロメトルファン臭化水素酸塩細粒１０％「ツルハラ」 に関する健康ニュース。予測適応症 5 件。"
 permalink: /news/dextromethorphan/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # デキストロメトルファン臭化水素酸塩細粒１０％「ツルハラ」 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="デキストロメトルファン臭化水素酸塩細粒１０％「ツルハラ」 に関するニュースは？">
-<strong>デキストロメトルファン臭化水素酸塩細粒１０％「ツルハラ」</strong> には現在 <strong>18 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
+<strong>デキストロメトルファン臭化水素酸塩細粒１０％「ツルハラ」</strong> には現在 <strong>21 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,37 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/dextromethorphan/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（18 件）
+## 関連ニュース（21 件）
+
+### [オンライン相談：高齢者は年末にどのようなワクチンを接種すれば健康を守れるのでしょうか？](https://news.google.com/rss/articles/CBMingFBVV95cUxQemdNb1M2d3ZYcUp5bXlJWmt4ZDJKRFV3N2ZrYnZ0cG9WV255dklRdzBYRlVnb1p1Z3NYaUdxbU41UXVTWWJnajh3cEI4aFlvYjA2NGd0QmRYcVQtX1dsRi13akdlNGw0VTlGRDJzTE9GaEtsdG5NUWVXVWFydW5yVmtVTGFhYzY0dXJhZnBvRm5LMHAwc1lyb19QUWhvUQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQemdNb1M2d3ZYcUp5bXlJWmt4ZDJKRFV3N2ZrYnZ0cG9WV255dklRdzBYRlVnb1p1Z3NYaUdxbU41UXVTWWJnajh3cEI4aFlvYjA2NGd0QmRYcVQtX1dsRi13akdlNGw0VTlGRDJzTE9GaEtsdG5NUWVXVWFydW5yVmtVTGFhYzY0dXJhZnBvRm5LMHAwc1lyb19QUWhvUQ?oc=5)
+
+---
+
+### [呼吸器疾患シーズン前にインフルエンザと肺炎球菌ワクチンを積極的に接種する](https://news.google.com/rss/articles/CBMipAFBVV95cUxNNFVfaFgwOG5FRm1jTTNkdWlpc2kxSU1UX1FqUWlRZEo3cGlkMDA3LWltTnZqVGRxVXJaek1ER2xFRW5uTGVENHFMRHg0clhuaW1MaUo4ME1GT0xkWTFlWG1lZ3hGblI1SW42Qm8xZWRwSjEyLWpXWXFvbEZWdVZHb29ZWGlsdE42WnBLNXNHbGxrR0FEZFVaa3BWWnRlaTdTLUxqUQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [Laodong.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNNFVfaFgwOG5FRm1jTTNkdWlpc2kxSU1UX1FqUWlRZEo3cGlkMDA3LWltTnZqVGRxVXJaek1ER2xFRW5uTGVENHFMRHg0clhuaW1MaUo4ME1GT0xkWTFlWG1lZ3hGblI1SW42Qm8xZWRwSjEyLWpXWXFvbEZWdVZHb29ZWGlsdE42WnBLNXNHbGxrR0FEZFVaa3BWWnRlaTdTLUxqUQ?oc=5)
+
+---
+
+### [画像8 / 279＞父が倒れた原因は、薬？リウマチの薬と風邪薬しか飲んでいなかったけれど、詳しく調べることに／父が全裸で倒れてた。](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
+
+2026-11-30 <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">リウマチ</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
+
+---
 
 ### [水痘は成人において肺炎や血液凝固障害を引き起こす可能性がある。](https://news.google.com/rss/articles/CBMikAFBVV95cUxQaTByckhBN2ZDYVAtSnRGYWZsbnZCNGJvWlg5OUhvN1ZWRV9UbzJIcEJVdEViblNVamhGZ1c3SW1YWUhHekVkaVdZRi1PN0IxRWhkeWJ3UDZBbnc4cDVsQ3pJLU5kWXRYU2Qxc3prS3RTWmVpLVZEaV9mVE0wWmI0VjNWMzR0bTdfcTdkVXZVMEI?oc=5)
 

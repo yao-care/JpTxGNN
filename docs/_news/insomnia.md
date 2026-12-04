@@ -3,9 +3,9 @@ layout: default
 title: "不眠症 (insomnia) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "不眠症 (insomnia) に関する健康ニュース。ニュース 5 件、関連医薬品 10 件。"
+description: "不眠症 (insomnia) に関する健康ニュース。ニュース 10 件、関連医薬品 10 件。"
 permalink: /news/insomnia/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # 不眠症 (insomnia) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="不眠症 (insomnia) に関するニュースは？">
-<strong>不眠症 (insomnia)</strong> には現在 <strong>5 件</strong>の関連ニュースと 10 件の関連医薬品があります。
+<strong>不眠症 (insomnia)</strong> には現在 <strong>10 件</strong>の関連ニュースと 10 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -46,7 +46,47 @@ last_modified_at: 2026-12-03
 </ul>
 </div>
 
-## 関連ニュース（5 件）
+## 関連ニュース（10 件）
+
+### [変わる不眠症治療 薬以外の選択肢も](https://news.google.com/rss/articles/CBMiX0FVX3lxTE42cC1Tbi00UWtvTmtOSU9qekF2NzNyMW1RSjQyWGdvOGVoZmxWMTYwYWZLcll6SGlsVzJNX0hZNE50TE1OVlIxcHhxeGxtY042U2o4SGZKbk9fM2l2Vm84?oc=5)
+
+2026-12-04
+
+出典: [NHKニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE42cC1Tbi00UWtvTmtOSU9qekF2NzNyMW1RSjQyWGdvOGVoZmxWMTYwYWZLcll6SGlsVzJNX0hZNE50TE1OVlIxcHhxeGxtY042U2o4SGZKbk9fM2l2Vm84?oc=5)
+
+---
+
+### [【ＪＴカップ】不眠症にも負けず…大岩龍一は「６９」で２６位→１８位浮上「スコアが良くなった」 (スポーツ報知)](https://news.google.com/rss/articles/CBMijgFBVV95cUxOTjJ3LUtUUldKWWhnZEZBVE56RUJXeEpnM3FqLUtsUEZLSFF3YXR6TldLdWNwUE5SQ2E5YXVvT2FlcEdvd1ZsMWpzdGtNQkcyNEFra1BCVEVkcDFwY1IyWHFpYmxDdktvOE1vTG12SHBhZFpZWFhOUWlQMHk0VTM4UmJxYkFJa0dzdDVYdzNR?oc=5)
+
+2026-12-04
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOTjJ3LUtUUldKWWhnZEZBVE56RUJXeEpnM3FqLUtsUEZLSFF3YXR6TldLdWNwUE5SQ2E5YXVvT2FlcEdvd1ZsMWpzdGtNQkcyNEFra1BCVEVkcDFwY1IyWHFpYmxDdktvOE1vTG12SHBhZFpZWFhOUWlQMHk0VTM4UmJxYkFJa0dzdDVYdzNR?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMiigFBVV95cUxNTTR5R1VhLXNfc2E5TzFqRHFyT2lVUkd6Z1lBOUNGM2ZGVzJSaDBPcFdkZUxpYWItS2dBSzJDVjdwam56eWZXdG1fV29PSFRnc0pMbGQ0V1FsSGhPUjg4ZXdoNktIZHlaVkd4U2FnSlRpc1FPR2k4RTU5Y2RpYWZDMUVfX0JNOXRVcFHSAYoBQVVfeXFMTU00eUdVYS1zX3NhOU8xakRxck9pVVJHemdZQTlDRjNmRlcyUmgwT3BXZGVMaWFiLUtnQUsyQ1Y3cGpuenlmV3RtX1dvT0hUZ3NKTGxkNFdRbEhoT1I4OGV3aDZLSGR5WlZHeFNhZ0pUaXNRT0dpOEU1OWNkaWFmQzFFX19CTTl0VXBR?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYU3dZUFFnYXdyTUt5Qm9rNkl0bTB3cUNmZ2FJNHU2bGRNMDdCWEZUc09xUkxkTHp2WFlmMG80Q05lOXI0X3JOZ3QxVVNWWUF2MXduYWdmdUVOQ3N3WUE?oc=5)
+
+---
+
+### [不眠症にも負けず…大岩龍一は「６９」で２６位→１８位浮上「スコアが良くなった」…ゴルフ日本シリーズＪＴカップ](https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xbnVGYTNDX3RtdXlMSlpnQmh6Snh2eHQwUTJKT1IxY2tzR0xsbFlOemtHM21NVEtwcWQ3QVdlSlM0dTUwa29OVVlubU5VRW43QnkwY3V1NFpXMGJBVFVmd1ZR?oc=5)
+
+2026-12-04
+
+出典: [スポーツ報知](https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xbnVGYTNDX3RtdXlMSlpnQmh6Snh2eHQwUTJKT1IxY2tzR0xsbFlOemtHM21NVEtwcWQ3QVdlSlM0dTUwa29OVVlubU5VRW43QnkwY3V1NFpXMGJBVFVmd1ZR?oc=5)
+
+---
+
+### [秒単位の睡眠判定で睡眠時無呼吸・不眠症の識別性能が向上 - The Medical AI Times](https://news.google.com/rss/articles/CBMiUEFVX3lxTE84OEVydU5zdTdoZWtoVm1XdjV0bHdhdDdQS0diTnNURDBTdDNRTXFjN2xZNm14UDFUZ05ycmNvSzk0b3Iwd01SMEg5NkFjZEdv?oc=5)
+
+2026-12-04
+
+出典: [The Medical AI Times](https://news.google.com/rss/articles/CBMiUEFVX3lxTE84OEVydU5zdTdoZWtoVm1XdjV0bHdhdDdQS0diTnNURDBTdDNRTXFjN2xZNm14UDFUZ05ycmNvSzk0b3Iwd01SMEg5NkFjZEdv?oc=5)
+
+---
+
+### [「薬を使わずに「睡眠薬並み」の効果を確認…千葉大チームが開発した不眠症の「認知行動療法」の驚きのやり方」](https://news.google.com/rss/articles/CBMiVkFVX3lxTE52WW02d2JZOEtaNEZySDNQTUhNZHplem1HM1Z3TWNTdU1aRVRyaUN1SlIxWGpoZ3QwTVZvWThzUHJxaW1zSHhuU3M1NG5pdWVfQkRicVlR?oc=5)
+
+2026-12-03
+
+出典: [現代ビジネス](https://news.google.com/rss/articles/CBMiVkFVX3lxTE52WW02d2JZOEtaNEZySDNQTUhNZHplem1HM1Z3TWNTdU1aRVRyaUN1SlIxWGpoZ3QwTVZvWThzUHJxaW1zSHhuU3M1NG5pdWVfQkRicVlR?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aSXFTTXJXLTE4czZwOENJci1nN2sxRFBvalpLWEhWVWZyZ1k5N3JkQk1xN1k0X0x6UVB5bVN0N2xQaE5pbmV2Y2xFSHFyanl2YkZaS3ZPVG81akJ5UTRB?oc=5)
+
+---
 
 ### [高齢者がぐっすり眠り、不眠症を軽減するのに役立つ習慣](https://news.google.com/rss/articles/CBMipAFBVV95cUxNalFzYUxYM242bmtTTENoNGR5VmRmTi14V1JWdHVIcWVyYkE5cXY5Ym1vLWlCeUNfVXM4Z1o3YnNaaXJzbTlYVU92OE9lWnMzRi1GVGstSzczaUZEcnBqb0xDN3BTamtLQmdxQnBrVFBlS19uQVF1VjA3a2VSNzF3VjVJQXpWVllmSm9xYWJoUWVyT2JqSDlGZFNKajYtRUJaS0M5Wg?oc=5)
 

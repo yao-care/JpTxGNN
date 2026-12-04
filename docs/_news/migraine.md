@@ -3,9 +3,9 @@ layout: default
 title: "頭痛 (migraine) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "頭痛 (migraine) に関する健康ニュース。ニュース 3 件、関連医薬品 3 件。"
+description: "頭痛 (migraine) に関する健康ニュース。ニュース 4 件、関連医薬品 3 件。"
 permalink: /news/migraine/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # 頭痛 (migraine) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="頭痛 (migraine) に関するニュースは？">
-<strong>頭痛 (migraine)</strong> には現在 <strong>3 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>頭痛 (migraine)</strong> には現在 <strong>4 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ last_modified_at: 2026-12-03
 </ul>
 </div>
 
-## 関連ニュース（3 件）
+## 関連ニュース（4 件）
 
 ### [急性副鼻腔炎による鼻づまり、頭痛を軽減する方法](https://news.google.com/rss/articles/CBMinAFBVV95cUxQVmJhVzZ1VUhIaWFneTFwWEg5UEdGRkhPeXF6S2hpSWczeEgyaXU1SWxPbk9wZGZjS1QyYmZKX21EVDFvSkI5dEZ3dmVqV3FFOUFXLVBPRmlUTjRzX2VsNnJTc1Z2WllrOThzbFJFclZiZEk2UWtCT19sOXZwZ2dRYWgyS2ZQakNVcjU3R04tZnNwY1VVZl9GQTlfdG0?oc=5)
 
@@ -47,6 +47,14 @@ last_modified_at: 2026-12-03
 2026-12-02
 
 出典: [日経メディカル](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ0VSTFRfUVM0UlBNcFc5MEJGaURzTkx2R0VWNFNBeTgyczlERWExcjdJMFVjZXI1cjhVa2xfV0dVTVRtbEFra09FZXJmeXRTeFExY3B0a0JnT0NvbzFXa0ZoYXVLNUZ3eFlVNUlDSDItNjU3eWMwZE1DQjlQRnQ5YnRIdXNETDg1bFE?oc=5)
+
+---
+
+### [「頭痛さえなければ…」と嘆く日々から抜け出せるか、新薬が相次ぎ登場、頭痛専門医が語る片頭痛治療の最新事情(1/5)](https://news.google.com/rss/articles/CBMiVkFVX3lxTE43QWdaWlBWaXl6NUQzcVVqREhHdUViQUJYeG1XU0ZzLWx1UDNXRFdxNXJqVjlzQzRXd1hKVEY0bks4OFpYZmdldkdTWGlHejNoZGt4aTJ3?oc=5)
+
+2026-12-02
+
+出典: [JBpress](https://news.google.com/rss/articles/CBMiVkFVX3lxTE43QWdaWlBWaXl6NUQzcVVqREhHdUViQUJYeG1XU0ZzLWx1UDNXRFdxNXJqVjlzQzRXd1hKVEY0bks4OFpYZmdldkdTWGlHejNoZGt4aTJ3?oc=5)
 
 ---
 
