@@ -3,9 +3,9 @@ layout: default
 title: "副鼻腔炎 (sinusitis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "副鼻腔炎 (sinusitis) に関する健康ニュース。ニュース 2 件、関連医薬品 1 件。"
+description: "副鼻腔炎 (sinusitis) に関する健康ニュース。ニュース 3 件、関連医薬品 1 件。"
 permalink: /news/sinusitis/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # 副鼻腔炎 (sinusitis) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="副鼻腔炎 (sinusitis) に関するニュースは？">
-<strong>副鼻腔炎 (sinusitis)</strong> には現在 <strong>2 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>副鼻腔炎 (sinusitis)</strong> には現在 <strong>3 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-03
 </ul>
 </div>
 
-## 関連ニュース（2 件）
+## 関連ニュース（3 件）
+
+### [粘り気強い鼻水が…治療難しい好酸球性副鼻腔炎 鼻茸切除とステロイドで症状コントロール](https://news.google.com/rss/articles/CBMijwFBVV95cUxOeXdLOERlR0lQcm9TdkNMQXBLZHlpN1F5eFFhLVA0aWZHbDUybkNpbDhpMXlIcENpQ2x3dHRtOVM1VGlVOHp0VnVNYS1DeVc3bUtzVzM5OV9idkdwX1JMVl9WUXlKUVJXX3I0c0QzYkU5TV9SVW9NRWhkQzRMXzl3ZDBoODhXZ2E1aFRuUjgxMA?oc=5)
+
+2026-12-03
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxOeXdLOERlR0lQcm9TdkNMQXBLZHlpN1F5eFFhLVA0aWZHbDUybkNpbDhpMXlIcENpQ2x3dHRtOVM1VGlVOHp0VnVNYS1DeVc3bUtzVzM5OV9idkdwX1JMVl9WUXlKUVJXX3I0c0QzYkU5TV9SVW9NRWhkQzRMXzl3ZDBoODhXZ2E1aFRuUjgxMA?oc=5)
+
+---
 
 ### [急性副鼻腔炎による鼻づまり、頭痛を軽減する方法](https://news.google.com/rss/articles/CBMinAFBVV95cUxQVmJhVzZ1VUhIaWFneTFwWEg5UEdGRkhPeXF6S2hpSWczeEgyaXU1SWxPbk9wZGZjS1QyYmZKX21EVDFvSkI5dEZ3dmVqV3FFOUFXLVBPRmlUTjRzX2VsNnJTc1Z2WllrOThzbFJFclZiZEk2UWtCT19sOXZwZ2dRYWgyS2ZQakNVcjU3R04tZnNwY1VVZl9GQTlfdG0?oc=5)
 

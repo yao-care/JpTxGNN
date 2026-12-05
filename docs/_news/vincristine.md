@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Vincristine に関するニュースは？">
-<strong>Vincristine</strong> には現在 <strong>2 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
+<strong>Vincristine</strong> には現在 <strong>3 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/vincristine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（2 件）
+## 関連ニュース（3 件）
+
+### [【闘病】「明日は目が覚めませんように」…青アザと鼻血から始まった『急性リンパ性白血病』(メディカルドック)](https://news.yahoo.co.jp/articles/3a0ba4f163a7989e6784c8cef5fb605fbceef104?source=rss)
+
+2026-12-05 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/3a0ba4f163a7989e6784c8cef5fb605fbceef104?source=rss)
+
+---
 
 ### [悪性リンパ腫（濾胞性リンパ腫：FL）患者さん・ご家族対象のインタビュー](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9QZXYwbTBNTzdfSkxINjNpQWJ2dll6VW9wLTFwalVYQ2kwbHpoa0p1T2NETlVlcE80WVdKVlloMVRGczZUSEpfWm53aWtoVDg?oc=5)
 

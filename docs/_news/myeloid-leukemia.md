@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "骨髄性白血病 (myeloid leukemia) 関連ニュース"
+title: "白血病 (myeloid leukemia) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "骨髄性白血病 (myeloid leukemia) に関する健康ニュース。ニュース 1 件、関連医薬品 11 件。"
+description: "白血病 (myeloid leukemia) に関する健康ニュース。ニュース 2 件、関連医薬品 11 件。"
 permalink: /news/myeloid-leukemia/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
-# 骨髄性白血病 (myeloid leukemia) 関連ニュース
+# 白血病 (myeloid leukemia) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="骨髄性白血病 (myeloid leukemia) に関するニュースは？">
-<strong>骨髄性白血病 (myeloid leukemia)</strong> には現在 <strong>1 件</strong>の関連ニュースと 11 件の関連医薬品があります。
+<p class="key-answer" data-question="白血病 (myeloid leukemia) に関するニュースは？">
+<strong>白血病 (myeloid leukemia)</strong> には現在 <strong>2 件</strong>の関連ニュースと 11 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「骨髄性白血病」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「白血病」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -47,7 +47,15 @@ last_modified_at: 2026-12-03
 </ul>
 </div>
 
-## 関連ニュース（1 件）
+## 関連ニュース（2 件）
+
+### [【闘病】「明日は目が覚めませんように」…青アザと鼻血から始まった『急性リンパ性白血病』(メディカルドック)](https://news.yahoo.co.jp/articles/3a0ba4f163a7989e6784c8cef5fb605fbceef104?source=rss)
+
+2026-12-05
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/3a0ba4f163a7989e6784c8cef5fb605fbceef104?source=rss)
+
+---
 
 ### [医師の森田豊さんも「母の認知症を認めたくない息子」に。後悔が受容に変わるまで【私の介護体験】(家庭画報.com)](https://news.yahoo.co.jp/articles/3963013d84a9926c681f71a96d5cbec62050a231?source=rss)
 

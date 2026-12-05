@@ -15,12 +15,12 @@
     {
       "url": "/news/acarbose/",
       "title": "Acarbose 関連ニュース",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "糖尿病 (diabetes mellitus) 関連ニュース",
-      "count": 18
+      "count": 19
     }
   ],
   "/drugs/acyclovir/": [
@@ -94,19 +94,19 @@
       "count": 50
     },
     {
-      "url": "/news/dementia/",
-      "title": "認知症 (dementia) 関連ニュース",
-      "count": 50
-    },
-    {
       "url": "/news/generic-cancer/",
       "title": "がん 関連ニュース",
       "count": 50
     },
     {
+      "url": "/news/dementia/",
+      "title": "認知症 (dementia) 関連ニュース",
+      "count": 50
+    },
+    {
       "url": "/news/alzheimer-disease/",
       "title": "アルツハイマー病 (Alzheimer disease) 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -135,12 +135,12 @@
     {
       "url": "/news/alimemazine/",
       "title": "Alimemazine 関連ニュース",
-      "count": 15
+      "count": 17
     },
     {
       "url": "/news/common-cold/",
       "title": "風邪 (common cold) 関連ニュース",
-      "count": 15
+      "count": 17
     }
   ],
   "/drugs/allopurinol/": [
@@ -199,64 +199,64 @@
     {
       "url": "/news/alprazolam/",
       "title": "ソラナックス０．４ｍｇ錠（選） 関連ニュース",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/alprazolam/",
       "title": "ソラナックス０．４ｍｇ錠（選） 関連ニュース",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/alprazolam/",
       "title": "ソラナックス０．４ｍｇ錠（選） 関連ニュース",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/alprazolam/",
       "title": "ソラナックス０．４ｍｇ錠（選） 関連ニュース",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/alprazolam/",
       "title": "ソラナックス０．４ｍｇ錠（選） 関連ニュース",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/alprazolam/",
       "title": "ソラナックス０．４ｍｇ錠（選） 関連ニュース",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/alprazolam/",
       "title": "ソラナックス０．４ｍｇ錠（選） 関連ニュース",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/alprazolam/",
       "title": "ソラナックス０．４ｍｇ錠（選） 関連ニュース",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/alprazolam/",
       "title": "ソラナックス０．４ｍｇ錠（選） 関連ニュース",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/alprazolam/",
       "title": "ソラナックス０．４ｍｇ錠（選） 関連ニュース",
-      "count": 14
+      "count": 15
     }
   ],
   "/drugs/amantadine/": [
     {
       "url": "/news/amantadine/",
       "title": "Amantadine 関連ニュース",
-      "count": 44
+      "count": 49
     },
     {
       "url": "/news/influenza/",
       "title": "インフルエンザ (influenza) 関連ニュース",
-      "count": 43
+      "count": 48
     },
     {
       "url": "/news/parkinson-disease/",
@@ -337,24 +337,29 @@
     {
       "url": "/news/ampicillin/",
       "title": "ビクシリンＳ配合錠　（２５０ｍｇ） 関連ニュース",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/sepsis/",
       "title": "敗血症 (sepsis) 関連ニュース",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/bronchitis/",
       "title": "気管支炎 (bronchitis) 関連ニュース",
       "count": 2
+    },
+    {
+      "url": "/news/chronic-rhinosinusitis/",
+      "title": "慢性副鼻腔炎 (chronic rhinosinusitis) 関連ニュース",
+      "count": 1
     }
   ],
   "/drugs/anastrozole/": [
     {
       "url": "/news/anastrozole/",
       "title": "Anastrozole 関連ニュース",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/female-breast-carcinoma/",
@@ -363,8 +368,8 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "骨髄性白血病 (myeloid leukemia) 関連ニュース",
-      "count": 1
+      "title": "白血病 (myeloid leukemia) 関連ニュース",
+      "count": 2
     }
   ],
   "/drugs/aripiprazole/": [
@@ -486,6 +491,18 @@
       "url": "/news/non-small-cell-lung-carcinoma/",
       "title": "非小細胞肺がん (non-small cell lung carcinoma) 関連ニュース",
       "count": 1
+    }
+  ],
+  "/drugs/azathioprine/": [
+    {
+      "url": "/news/azathioprine/",
+      "title": "Azathioprine 関連ニュース",
+      "count": 3
+    },
+    {
+      "url": "/news/osteoarthritis/",
+      "title": "変形性膝関節症 (osteoarthritis) 関連ニュース",
+      "count": 3
     }
   ],
   "/drugs/baricitinib/": [
@@ -729,52 +746,52 @@
     {
       "url": "/news/budesonide/",
       "title": "シムビコートタービュヘイラー６０吸入（選） 関連ニュース",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/budesonide/",
       "title": "シムビコートタービュヘイラー６０吸入（選） 関連ニュース",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/budesonide/",
       "title": "シムビコートタービュヘイラー６０吸入（選） 関連ニュース",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/budesonide/",
       "title": "シムビコートタービュヘイラー６０吸入（選） 関連ニュース",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/budesonide/",
       "title": "シムビコートタービュヘイラー６０吸入（選） 関連ニュース",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/budesonide/",
       "title": "シムビコートタービュヘイラー６０吸入（選） 関連ニュース",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/budesonide/",
       "title": "シムビコートタービュヘイラー６０吸入（選） 関連ニュース",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/budesonide/",
       "title": "シムビコートタービュヘイラー６０吸入（選） 関連ニュース",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/budesonide/",
       "title": "シムビコートタービュヘイラー６０吸入（選） 関連ニュース",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/budesonide/",
       "title": "シムビコートタービュヘイラー６０吸入（選） 関連ニュース",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/cabergoline/": [
@@ -1020,17 +1037,17 @@
     {
       "url": "/news/ceftriaxone/",
       "title": "Ceftriaxone 関連ニュース",
-      "count": 14
+      "count": 16
     },
     {
       "url": "/news/pneumonia/",
       "title": "肺炎 (pneumonia) 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/sepsis/",
       "title": "敗血症 (sepsis) 関連ニュース",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/bronchitis/",
@@ -1042,52 +1059,52 @@
     {
       "url": "/news/celecoxib/",
       "title": "セレコックス錠２００ｍｇ（選） 関連ニュース",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/celecoxib/",
       "title": "セレコックス錠２００ｍｇ（選） 関連ニュース",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/celecoxib/",
       "title": "セレコックス錠２００ｍｇ（選） 関連ニュース",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/celecoxib/",
       "title": "セレコックス錠２００ｍｇ（選） 関連ニュース",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/celecoxib/",
       "title": "セレコックス錠２００ｍｇ（選） 関連ニュース",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/celecoxib/",
       "title": "セレコックス錠２００ｍｇ（選） 関連ニュース",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/celecoxib/",
       "title": "セレコックス錠２００ｍｇ（選） 関連ニュース",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/celecoxib/",
       "title": "セレコックス錠２００ｍｇ（選） 関連ニュース",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/celecoxib/",
       "title": "セレコックス錠２００ｍｇ（選） 関連ニュース",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/celecoxib/",
       "title": "セレコックス錠２００ｍｇ（選） 関連ニュース",
-      "count": 8
+      "count": 11
     }
   ],
   "/drugs/ceritinib/": [
@@ -1111,29 +1128,29 @@
     {
       "url": "/news/ciprofloxacin/",
       "title": "Ciprofloxacin 関連ニュース",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/pneumonia/",
       "title": "肺炎 (pneumonia) 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/sepsis/",
       "title": "敗血症 (sepsis) 関連ニュース",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/clindamycin/": [
     {
       "url": "/news/clindamycin/",
       "title": "Clindamycin 関連ニュース",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/pneumonia/",
       "title": "肺炎 (pneumonia) 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/bronchitis/",
@@ -1169,52 +1186,52 @@
     {
       "url": "/news/clopidogrel/",
       "title": "プラビックス錠７５ｍｇ（選） 関連ニュース",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/clopidogrel/",
       "title": "プラビックス錠７５ｍｇ（選） 関連ニュース",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/clopidogrel/",
       "title": "プラビックス錠７５ｍｇ（選） 関連ニュース",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/clopidogrel/",
       "title": "プラビックス錠７５ｍｇ（選） 関連ニュース",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/clopidogrel/",
       "title": "プラビックス錠７５ｍｇ（選） 関連ニュース",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/clopidogrel/",
       "title": "プラビックス錠７５ｍｇ（選） 関連ニュース",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/clopidogrel/",
       "title": "プラビックス錠７５ｍｇ（選） 関連ニュース",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/clopidogrel/",
       "title": "プラビックス錠７５ｍｇ（選） 関連ニュース",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/clopidogrel/",
       "title": "プラビックス錠７５ｍｇ（選） 関連ニュース",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/clopidogrel/",
       "title": "プラビックス錠７５ｍｇ（選） 関連ニュース",
-      "count": 8
+      "count": 11
     }
   ],
   "/drugs/colchicine/": [
@@ -1250,89 +1267,89 @@
     {
       "url": "/news/dexamethasone/",
       "title": "サンテゾーン点眼液（０．１％）（選） 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/dexamethasone/",
       "title": "サンテゾーン点眼液（０．１％）（選） 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/dexamethasone/",
       "title": "サンテゾーン点眼液（０．１％）（選） 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/dexamethasone/",
       "title": "サンテゾーン点眼液（０．１％）（選） 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/dexamethasone/",
       "title": "サンテゾーン点眼液（０．１％）（選） 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/dexamethasone/",
       "title": "サンテゾーン点眼液（０．１％）（選） 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/dexamethasone/",
       "title": "サンテゾーン点眼液（０．１％）（選） 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/dexamethasone/",
       "title": "サンテゾーン点眼液（０．１％）（選） 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/dexamethasone/",
       "title": "サンテゾーン点眼液（０．１％）（選） 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/dexamethasone/",
       "title": "サンテゾーン点眼液（０．１％）（選） 関連ニュース",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/dextromethorphan/": [
     {
       "url": "/news/dextromethorphan/",
       "title": "デキストロメトルファン臭化水素酸塩細粒１０％「ツルハラ」 関連ニュース",
-      "count": 26
+      "count": 29
     },
     {
       "url": "/news/dextromethorphan/",
       "title": "デキストロメトルファン臭化水素酸塩細粒１０％「ツルハラ」 関連ニュース",
-      "count": 26
+      "count": 29
     },
     {
       "url": "/news/dextromethorphan/",
       "title": "デキストロメトルファン臭化水素酸塩細粒１０％「ツルハラ」 関連ニュース",
-      "count": 26
+      "count": 29
     },
     {
       "url": "/news/dextromethorphan/",
       "title": "デキストロメトルファン臭化水素酸塩細粒１０％「ツルハラ」 関連ニュース",
-      "count": 26
+      "count": 29
     },
     {
       "url": "/news/dextromethorphan/",
       "title": "デキストロメトルファン臭化水素酸塩細粒１０％「ツルハラ」 関連ニュース",
-      "count": 26
+      "count": 29
     },
     {
       "url": "/news/common-cold/",
       "title": "風邪 (common cold) 関連ニュース",
-      "count": 15
+      "count": 17
     },
     {
       "url": "/news/pneumonia/",
       "title": "肺炎 (pneumonia) 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/bronchitis/",
@@ -1396,52 +1413,52 @@
     {
       "url": "/news/diclofenac/",
       "title": "ボルタレンサポ５０ｍｇ（選） 関連ニュース",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/diclofenac/",
       "title": "ボルタレンサポ５０ｍｇ（選） 関連ニュース",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/diclofenac/",
       "title": "ボルタレンサポ５０ｍｇ（選） 関連ニュース",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/diclofenac/",
       "title": "ボルタレンサポ５０ｍｇ（選） 関連ニュース",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/diclofenac/",
       "title": "ボルタレンサポ５０ｍｇ（選） 関連ニュース",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/diclofenac/",
       "title": "ボルタレンサポ５０ｍｇ（選） 関連ニュース",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/diclofenac/",
       "title": "ボルタレンサポ５０ｍｇ（選） 関連ニュース",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/diclofenac/",
       "title": "ボルタレンサポ５０ｍｇ（選） 関連ニュース",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/diclofenac/",
       "title": "ボルタレンサポ５０ｍｇ（選） 関連ニュース",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/diclofenac/",
       "title": "ボルタレンサポ５０ｍｇ（選） 関連ニュース",
-      "count": 8
+      "count": 11
     }
   ],
   "/drugs/docetaxel/": [
@@ -1502,17 +1519,17 @@
     {
       "url": "/news/dorzolamide/",
       "title": "Dorzolamide 関連ニュース",
-      "count": 9
+      "count": 10
+    },
+    {
+      "url": "/news/respiratory-failure/",
+      "title": "呼吸不全 (respiratory failure) 関連ニュース",
+      "count": 5
     },
     {
       "url": "/news/glaucoma/",
       "title": "緑内障 (glaucoma) 関連ニュース",
       "count": 5
-    },
-    {
-      "url": "/news/respiratory-failure/",
-      "title": "呼吸不全 (respiratory failure) 関連ニュース",
-      "count": 4
     }
   ],
   "/drugs/doxorubicin/": [
@@ -1542,6 +1559,11 @@
       "count": 3
     },
     {
+      "url": "/news/myeloid-leukemia/",
+      "title": "白血病 (myeloid leukemia) 関連ニュース",
+      "count": 2
+    },
+    {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
       "title": "悪性リンパ腫 (primary cutaneous B-cell lymphoma) 関連ニュース",
       "count": 1
@@ -1550,23 +1572,18 @@
       "url": "/news/non-small-cell-lung-carcinoma/",
       "title": "非小細胞肺がん (non-small cell lung carcinoma) 関連ニュース",
       "count": 1
-    },
-    {
-      "url": "/news/myeloid-leukemia/",
-      "title": "骨髄性白血病 (myeloid leukemia) 関連ニュース",
-      "count": 1
     }
   ],
   "/drugs/doxycycline/": [
     {
       "url": "/news/doxycycline/",
       "title": "Doxycycline 関連ニュース",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/pneumonia/",
       "title": "肺炎 (pneumonia) 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/bronchitis/",
@@ -1590,52 +1607,52 @@
     {
       "url": "/news/duloxetine/",
       "title": "サインバルタカプセル３０ｍｇ（選） 関連ニュース",
-      "count": 21
+      "count": 25
     },
     {
       "url": "/news/duloxetine/",
       "title": "サインバルタカプセル３０ｍｇ（選） 関連ニュース",
-      "count": 21
+      "count": 25
     },
     {
       "url": "/news/duloxetine/",
       "title": "サインバルタカプセル３０ｍｇ（選） 関連ニュース",
-      "count": 21
+      "count": 25
     },
     {
       "url": "/news/duloxetine/",
       "title": "サインバルタカプセル３０ｍｇ（選） 関連ニュース",
-      "count": 21
+      "count": 25
     },
     {
       "url": "/news/duloxetine/",
       "title": "サインバルタカプセル３０ｍｇ（選） 関連ニュース",
-      "count": 21
+      "count": 25
     },
     {
       "url": "/news/duloxetine/",
       "title": "サインバルタカプセル３０ｍｇ（選） 関連ニュース",
-      "count": 21
+      "count": 25
     },
     {
       "url": "/news/duloxetine/",
       "title": "サインバルタカプセル３０ｍｇ（選） 関連ニュース",
-      "count": 21
+      "count": 25
     },
     {
       "url": "/news/duloxetine/",
       "title": "サインバルタカプセル３０ｍｇ（選） 関連ニュース",
-      "count": 21
+      "count": 25
     },
     {
       "url": "/news/duloxetine/",
       "title": "サインバルタカプセル３０ｍｇ（選） 関連ニュース",
-      "count": 21
+      "count": 25
     },
     {
       "url": "/news/duloxetine/",
       "title": "サインバルタカプセル３０ｍｇ（選） 関連ニュース",
-      "count": 21
+      "count": 25
     }
   ],
   "/drugs/durvalumab/": [
@@ -1659,12 +1676,12 @@
     {
       "url": "/news/empagliflozin/",
       "title": "Empagliflozin 関連ニュース",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "糖尿病 (diabetes mellitus) 関連ニュース",
-      "count": 18
+      "count": 19
     }
   ],
   "/drugs/entacapone/": [
@@ -1752,6 +1769,11 @@
       "count": 3
     },
     {
+      "url": "/news/myeloid-leukemia/",
+      "title": "白血病 (myeloid leukemia) 関連ニュース",
+      "count": 2
+    },
+    {
       "url": "/news/urinary-bladder-cancer/",
       "title": "膀胱癌 (urinary bladder cancer) 関連ニュース",
       "count": 2
@@ -1765,75 +1787,70 @@
       "url": "/news/non-small-cell-lung-carcinoma/",
       "title": "非小細胞肺がん (non-small cell lung carcinoma) 関連ニュース",
       "count": 1
-    },
-    {
-      "url": "/news/myeloid-leukemia/",
-      "title": "骨髄性白血病 (myeloid leukemia) 関連ニュース",
-      "count": 1
     }
   ],
   "/drugs/erythromycin/": [
     {
       "url": "/news/erythromycin/",
       "title": "Erythromycin 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/pneumonia/",
       "title": "肺炎 (pneumonia) 関連ニュース",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/esomeprazole/": [
     {
       "url": "/news/esomeprazole/",
       "title": "ネキシウムカプセル２０ｍｇ（選） 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/esomeprazole/",
       "title": "ネキシウムカプセル２０ｍｇ（選） 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/esomeprazole/",
       "title": "ネキシウムカプセル２０ｍｇ（選） 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/esomeprazole/",
       "title": "ネキシウムカプセル２０ｍｇ（選） 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/esomeprazole/",
       "title": "ネキシウムカプセル２０ｍｇ（選） 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/esomeprazole/",
       "title": "ネキシウムカプセル２０ｍｇ（選） 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/esomeprazole/",
       "title": "ネキシウムカプセル２０ｍｇ（選） 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/esomeprazole/",
       "title": "ネキシウムカプセル２０ｍｇ（選） 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/esomeprazole/",
       "title": "ネキシウムカプセル２０ｍｇ（選） 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/esomeprazole/",
       "title": "ネキシウムカプセル２０ｍｇ（選） 関連ニュース",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/estazolam/": [
@@ -1876,19 +1893,29 @@
     {
       "url": "/news/etodolac/",
       "title": "Etodolac 関連ニュース",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "関節リウマチ (rheumatoid arthritis) 関連ニュース",
       "count": 8
+    },
+    {
+      "url": "/news/osteoarthritis/",
+      "title": "変形性膝関節症 (osteoarthritis) 関連ニュース",
+      "count": 3
     }
   ],
   "/drugs/etoposide/": [
     {
       "url": "/news/etoposide/",
       "title": "Etoposide 関連ニュース",
-      "count": 4
+      "count": 5
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "白血病 (myeloid leukemia) 関連ニュース",
+      "count": 2
     },
     {
       "url": "/news/urinary-bladder-cancer/",
@@ -1899,63 +1926,58 @@
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
       "title": "悪性リンパ腫 (primary cutaneous B-cell lymphoma) 関連ニュース",
       "count": 1
-    },
-    {
-      "url": "/news/myeloid-leukemia/",
-      "title": "骨髄性白血病 (myeloid leukemia) 関連ニュース",
-      "count": 1
     }
   ],
   "/drugs/famotidine/": [
     {
       "url": "/news/famotidine/",
       "title": "ガスター錠１０ｍｇ（選） 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/famotidine/",
       "title": "ガスター錠１０ｍｇ（選） 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/famotidine/",
       "title": "ガスター錠１０ｍｇ（選） 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/famotidine/",
       "title": "ガスター錠１０ｍｇ（選） 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/famotidine/",
       "title": "ガスター錠１０ｍｇ（選） 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/famotidine/",
       "title": "ガスター錠１０ｍｇ（選） 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/famotidine/",
       "title": "ガスター錠１０ｍｇ（選） 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/famotidine/",
       "title": "ガスター錠１０ｍｇ（選） 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/famotidine/",
       "title": "ガスター錠１０ｍｇ（選） 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/famotidine/",
       "title": "ガスター錠１０ｍｇ（選） 関連ニュース",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/febuxostat/": [
@@ -2008,6 +2030,18 @@
       "url": "/news/febuxostat/",
       "title": "フェブリク錠４０ｍｇ（選） 関連ニュース",
       "count": 1
+    }
+  ],
+  "/drugs/felbinac/": [
+    {
+      "url": "/news/felbinac/",
+      "title": "Felbinac 関連ニュース",
+      "count": 3
+    },
+    {
+      "url": "/news/osteoarthritis/",
+      "title": "変形性膝関節症 (osteoarthritis) 関連ニュース",
+      "count": 3
     }
   ],
   "/drugs/felodipine/": [
@@ -2068,12 +2102,17 @@
     {
       "url": "/news/flurbiprofen/",
       "title": "Flurbiprofen 関連ニュース",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "関節リウマチ (rheumatoid arthritis) 関連ニュース",
       "count": 8
+    },
+    {
+      "url": "/news/osteoarthritis/",
+      "title": "変形性膝関節症 (osteoarthritis) 関連ニュース",
+      "count": 3
     }
   ],
   "/drugs/flutamide/": [
@@ -2205,52 +2244,52 @@
     {
       "url": "/news/glimepiride/",
       "title": "アマリール０．５ｍｇ錠（選） 関連ニュース",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/glimepiride/",
       "title": "アマリール０．５ｍｇ錠（選） 関連ニュース",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/glimepiride/",
       "title": "アマリール０．５ｍｇ錠（選） 関連ニュース",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/glimepiride/",
       "title": "アマリール０．５ｍｇ錠（選） 関連ニュース",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/glimepiride/",
       "title": "アマリール０．５ｍｇ錠（選） 関連ニュース",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/glimepiride/",
       "title": "アマリール０．５ｍｇ錠（選） 関連ニュース",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/glimepiride/",
       "title": "アマリール０．５ｍｇ錠（選） 関連ニュース",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/glimepiride/",
       "title": "アマリール０．５ｍｇ錠（選） 関連ニュース",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/glimepiride/",
       "title": "アマリール０．５ｍｇ錠（選） 関連ニュース",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/glimepiride/",
       "title": "アマリール０．５ｍｇ錠（選） 関連ニュース",
-      "count": 18
+      "count": 19
     }
   ],
   "/drugs/golimumab/": [
@@ -2333,22 +2372,22 @@
     {
       "url": "/news/hydrocortisone/",
       "title": "ヘモレックス軟膏 関連ニュース",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/hydrocortisone/",
       "title": "ヘモレックス軟膏 関連ニュース",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/hydrocortisone/",
       "title": "ヘモレックス軟膏 関連ニュース",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/hydrocortisone/",
       "title": "ヘモレックス軟膏 関連ニュース",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -2358,7 +2397,7 @@
     {
       "url": "/news/alopecia-areata/",
       "title": "円形脱毛症 (alopecia areata) 関連ニュース",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/telogen-effluvium/",
@@ -2397,59 +2436,59 @@
     {
       "url": "/news/imatinib/",
       "title": "グリベック錠１００ｍｇ（選） 関連ニュース",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/imatinib/",
       "title": "グリベック錠１００ｍｇ（選） 関連ニュース",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/imatinib/",
       "title": "グリベック錠１００ｍｇ（選） 関連ニュース",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/imatinib/",
       "title": "グリベック錠１００ｍｇ（選） 関連ニュース",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/imatinib/",
       "title": "グリベック錠１００ｍｇ（選） 関連ニュース",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/imatinib/",
       "title": "グリベック錠１００ｍｇ（選） 関連ニュース",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/imatinib/",
       "title": "グリベック錠１００ｍｇ（選） 関連ニュース",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/imatinib/",
       "title": "グリベック錠１００ｍｇ（選） 関連ニュース",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/imatinib/",
       "title": "グリベック錠１００ｍｇ（選） 関連ニュース",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/imatinib/",
       "title": "グリベック錠１００ｍｇ（選） 関連ニュース",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/imipenem/": [
     {
       "url": "/news/imipenem/",
       "title": "Imipenem 関連ニュース",
-      "count": 15
+      "count": 18
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -2459,6 +2498,11 @@
     {
       "url": "/news/sepsis/",
       "title": "敗血症 (sepsis) 関連ニュース",
+      "count": 4
+    },
+    {
+      "url": "/news/sinusitis/",
+      "title": "副鼻腔炎 (sinusitis) 関連ニュース",
       "count": 3
     },
     {
@@ -2467,21 +2511,26 @@
       "count": 2
     },
     {
-      "url": "/news/sinusitis/",
-      "title": "副鼻腔炎 (sinusitis) 関連ニュース",
-      "count": 2
+      "url": "/news/chronic-rhinosinusitis/",
+      "title": "慢性副鼻腔炎 (chronic rhinosinusitis) 関連ニュース",
+      "count": 1
     }
   ],
   "/drugs/indomethacin/": [
     {
       "url": "/news/indomethacin/",
       "title": "Indomethacin 関連ニュース",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "関節リウマチ (rheumatoid arthritis) 関連ニュース",
       "count": 8
+    },
+    {
+      "url": "/news/osteoarthritis/",
+      "title": "変形性膝関節症 (osteoarthritis) 関連ニュース",
+      "count": 3
     }
   ],
   "/drugs/ipilimumab/": [
@@ -2500,12 +2549,12 @@
     {
       "url": "/news/ipragliflozin/",
       "title": "Ipragliflozin 関連ニュース",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "糖尿病 (diabetes mellitus) 関連ニュース",
-      "count": 18
+      "count": 19
     }
   ],
   "/drugs/irbesartan/": [
@@ -2530,6 +2579,18 @@
       "url": "/news/parkinson-disease/",
       "title": "パーキンソン病 (Parkinson disease) 関連ニュース",
       "count": 1
+    }
+  ],
+  "/drugs/ketoprofen/": [
+    {
+      "url": "/news/ketoprofen/",
+      "title": "Ketoprofen 関連ニュース",
+      "count": 3
+    },
+    {
+      "url": "/news/osteoarthritis/",
+      "title": "変形性膝関節症 (osteoarthritis) 関連ニュース",
+      "count": 3
     }
   ],
   "/drugs/lamivudine/": [
@@ -2568,52 +2629,52 @@
     {
       "url": "/news/lansoprazole/",
       "title": "ランソプラゾール３０ｍｇ腸溶カプセル 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/lansoprazole/",
       "title": "ランソプラゾール３０ｍｇ腸溶カプセル 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/lansoprazole/",
       "title": "ランソプラゾール３０ｍｇ腸溶カプセル 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/lansoprazole/",
       "title": "ランソプラゾール３０ｍｇ腸溶カプセル 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/lansoprazole/",
       "title": "ランソプラゾール３０ｍｇ腸溶カプセル 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/lansoprazole/",
       "title": "ランソプラゾール３０ｍｇ腸溶カプセル 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/lansoprazole/",
       "title": "ランソプラゾール３０ｍｇ腸溶カプセル 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/lansoprazole/",
       "title": "ランソプラゾール３０ｍｇ腸溶カプセル 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/lansoprazole/",
       "title": "ランソプラゾール３０ｍｇ腸溶カプセル 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/lansoprazole/",
       "title": "ランソプラゾール３０ｍｇ腸溶カプセル 関連ニュース",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/latanoprost/": [
@@ -2693,8 +2754,8 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "骨髄性白血病 (myeloid leukemia) 関連ニュース",
-      "count": 1
+      "title": "白血病 (myeloid leukemia) 関連ニュース",
+      "count": 2
     }
   ],
   "/drugs/lenvatinib/": [
@@ -2737,52 +2798,52 @@
     {
       "url": "/news/levofloxacin/",
       "title": "クラビット点眼液１．５％（選） 関連ニュース",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/levofloxacin/",
       "title": "クラビット点眼液１．５％（選） 関連ニュース",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/levofloxacin/",
       "title": "クラビット点眼液１．５％（選） 関連ニュース",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/levofloxacin/",
       "title": "クラビット点眼液１．５％（選） 関連ニュース",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/levofloxacin/",
       "title": "クラビット点眼液１．５％（選） 関連ニュース",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/levofloxacin/",
       "title": "クラビット点眼液１．５％（選） 関連ニュース",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/levofloxacin/",
       "title": "クラビット点眼液１．５％（選） 関連ニュース",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/levofloxacin/",
       "title": "クラビット点眼液１．５％（選） 関連ニュース",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/levofloxacin/",
       "title": "クラビット点眼液１．５％（選） 関連ニュース",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/levofloxacin/",
       "title": "クラビット点眼液１．５％（選） 関連ニュース",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/limaprost/": [
@@ -2870,64 +2931,69 @@
     {
       "url": "/news/lornoxicam/",
       "title": "Lornoxicam 関連ニュース",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "関節リウマチ (rheumatoid arthritis) 関連ニュース",
       "count": 8
+    },
+    {
+      "url": "/news/osteoarthritis/",
+      "title": "変形性膝関節症 (osteoarthritis) 関連ニュース",
+      "count": 3
     }
   ],
   "/drugs/losartan/": [
     {
       "url": "/news/losartan/",
       "title": "ニューロタン錠５０ｍｇ（選） 関連ニュース",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/losartan/",
       "title": "ニューロタン錠５０ｍｇ（選） 関連ニュース",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/losartan/",
       "title": "ニューロタン錠５０ｍｇ（選） 関連ニュース",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/losartan/",
       "title": "ニューロタン錠５０ｍｇ（選） 関連ニュース",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/losartan/",
       "title": "ニューロタン錠５０ｍｇ（選） 関連ニュース",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/losartan/",
       "title": "ニューロタン錠５０ｍｇ（選） 関連ニュース",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/losartan/",
       "title": "ニューロタン錠５０ｍｇ（選） 関連ニュース",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/losartan/",
       "title": "ニューロタン錠５０ｍｇ（選） 関連ニュース",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/losartan/",
       "title": "ニューロタン錠５０ｍｇ（選） 関連ニュース",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/losartan/",
       "title": "ニューロタン錠５０ｍｇ（選） 関連ニュース",
-      "count": 23
+      "count": 24
     }
   ],
   "/drugs/loxoprofen/": [
@@ -2986,64 +3052,64 @@
     {
       "url": "/news/meloxicam/",
       "title": "モービック錠１０ｍｇ（選） 関連ニュース",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/meloxicam/",
       "title": "モービック錠１０ｍｇ（選） 関連ニュース",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/meloxicam/",
       "title": "モービック錠１０ｍｇ（選） 関連ニュース",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/meloxicam/",
       "title": "モービック錠１０ｍｇ（選） 関連ニュース",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/meloxicam/",
       "title": "モービック錠１０ｍｇ（選） 関連ニュース",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/meloxicam/",
       "title": "モービック錠１０ｍｇ（選） 関連ニュース",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/meloxicam/",
       "title": "モービック錠１０ｍｇ（選） 関連ニュース",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/meloxicam/",
       "title": "モービック錠１０ｍｇ（選） 関連ニュース",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/meloxicam/",
       "title": "モービック錠１０ｍｇ（選） 関連ニュース",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/meloxicam/",
       "title": "モービック錠１０ｍｇ（選） 関連ニュース",
-      "count": 8
+      "count": 11
     }
   ],
   "/drugs/meropenem/": [
     {
       "url": "/news/meropenem/",
       "title": "Meropenem 関連ニュース",
-      "count": 20
+      "count": 22
     },
     {
       "url": "/news/pneumonia/",
       "title": "肺炎 (pneumonia) 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -3053,66 +3119,71 @@
     {
       "url": "/news/sepsis/",
       "title": "敗血症 (sepsis) 関連ニュース",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/mesalazine/": [
     {
       "url": "/news/mesalazine/",
       "title": "Mesalazine 関連ニュース",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "関節リウマチ (rheumatoid arthritis) 関連ニュース",
       "count": 8
+    },
+    {
+      "url": "/news/osteoarthritis/",
+      "title": "変形性膝関節症 (osteoarthritis) 関連ニュース",
+      "count": 3
     }
   ],
   "/drugs/metformin/": [
     {
       "url": "/news/metformin/",
       "title": "メホビル配合錠ＨＤ「トーワ」 関連ニュース",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/metformin/",
       "title": "メホビル配合錠ＨＤ「トーワ」 関連ニュース",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/metformin/",
       "title": "メホビル配合錠ＨＤ「トーワ」 関連ニュース",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/metformin/",
       "title": "メホビル配合錠ＨＤ「トーワ」 関連ニュース",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/metformin/",
       "title": "メホビル配合錠ＨＤ「トーワ」 関連ニュース",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/metformin/",
       "title": "メホビル配合錠ＨＤ「トーワ」 関連ニュース",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/metformin/",
       "title": "メホビル配合錠ＨＤ「トーワ」 関連ニュース",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/metformin/",
       "title": "メホビル配合錠ＨＤ「トーワ」 関連ニュース",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "糖尿病 (diabetes mellitus) 関連ニュース",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/type-2-diabetes-mellitus/",
@@ -3188,52 +3259,52 @@
     {
       "url": "/news/metoclopramide/",
       "title": "プリンペラン錠５　５ｍｇ（選） 関連ニュース",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/metoclopramide/",
       "title": "プリンペラン錠５　５ｍｇ（選） 関連ニュース",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/metoclopramide/",
       "title": "プリンペラン錠５　５ｍｇ（選） 関連ニュース",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/metoclopramide/",
       "title": "プリンペラン錠５　５ｍｇ（選） 関連ニュース",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/metoclopramide/",
       "title": "プリンペラン錠５　５ｍｇ（選） 関連ニュース",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/metoclopramide/",
       "title": "プリンペラン錠５　５ｍｇ（選） 関連ニュース",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/metoclopramide/",
       "title": "プリンペラン錠５　５ｍｇ（選） 関連ニュース",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/metoclopramide/",
       "title": "プリンペラン錠５　５ｍｇ（選） 関連ニュース",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/metoclopramide/",
       "title": "プリンペラン錠５　５ｍｇ（選） 関連ニュース",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/metoclopramide/",
       "title": "プリンペラン錠５　５ｍｇ（選） 関連ニュース",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/metoprolol/": [
@@ -3292,12 +3363,12 @@
     {
       "url": "/news/miglitol/",
       "title": "Miglitol 関連ニュース",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "糖尿病 (diabetes mellitus) 関連ニュース",
-      "count": 18
+      "count": 19
     }
   ],
   "/drugs/minocycline/": [
@@ -3368,12 +3439,12 @@
     {
       "url": "/news/mitiglinide/",
       "title": "Mitiglinide 関連ニュース",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "糖尿病 (diabetes mellitus) 関連ニュース",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/type-2-diabetes-mellitus/",
@@ -3473,12 +3544,12 @@
     {
       "url": "/news/nilotinib/",
       "title": "Nilotinib 関連ニュース",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "骨髄性白血病 (myeloid leukemia) 関連ニュース",
-      "count": 1
+      "title": "白血病 (myeloid leukemia) 関連ニュース",
+      "count": 2
     }
   ],
   "/drugs/nitrazepam/": [
@@ -3566,52 +3637,52 @@
     {
       "url": "/news/omeprazole/",
       "title": "オメプラゾール１０ｍｇ腸溶錠 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/omeprazole/",
       "title": "オメプラゾール１０ｍｇ腸溶錠 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/omeprazole/",
       "title": "オメプラゾール１０ｍｇ腸溶錠 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/omeprazole/",
       "title": "オメプラゾール１０ｍｇ腸溶錠 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/omeprazole/",
       "title": "オメプラゾール１０ｍｇ腸溶錠 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/omeprazole/",
       "title": "オメプラゾール１０ｍｇ腸溶錠 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/omeprazole/",
       "title": "オメプラゾール１０ｍｇ腸溶錠 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/omeprazole/",
       "title": "オメプラゾール１０ｍｇ腸溶錠 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/omeprazole/",
       "title": "オメプラゾール１０ｍｇ腸溶錠 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/omeprazole/",
       "title": "オメプラゾール１０ｍｇ腸溶錠 関連ニュース",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/oxaliplatin/": [
@@ -3811,64 +3882,64 @@
     {
       "url": "/news/pioglitazone/",
       "title": "アクトスＯＤ錠３０　３０ｍｇ（選） 関連ニュース",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/pioglitazone/",
       "title": "アクトスＯＤ錠３０　３０ｍｇ（選） 関連ニュース",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/pioglitazone/",
       "title": "アクトスＯＤ錠３０　３０ｍｇ（選） 関連ニュース",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/pioglitazone/",
       "title": "アクトスＯＤ錠３０　３０ｍｇ（選） 関連ニュース",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/pioglitazone/",
       "title": "アクトスＯＤ錠３０　３０ｍｇ（選） 関連ニュース",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/pioglitazone/",
       "title": "アクトスＯＤ錠３０　３０ｍｇ（選） 関連ニュース",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/pioglitazone/",
       "title": "アクトスＯＤ錠３０　３０ｍｇ（選） 関連ニュース",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/pioglitazone/",
       "title": "アクトスＯＤ錠３０　３０ｍｇ（選） 関連ニュース",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/pioglitazone/",
       "title": "アクトスＯＤ錠３０　３０ｍｇ（選） 関連ニュース",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/pioglitazone/",
       "title": "アクトスＯＤ錠３０　３０ｍｇ（選） 関連ニュース",
-      "count": 23
+      "count": 24
     }
   ],
   "/drugs/ponatinib/": [
     {
       "url": "/news/ponatinib/",
       "title": "Ponatinib 関連ニュース",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "骨髄性白血病 (myeloid leukemia) 関連ニュース",
-      "count": 1
+      "title": "白血病 (myeloid leukemia) 関連ニュース",
+      "count": 2
     }
   ],
   "/drugs/pramipexole/": [
@@ -3996,52 +4067,52 @@
     {
       "url": "/news/prednisolone/",
       "title": "プレドネマ注腸２０ｍｇ 関連ニュース",
-      "count": 17
+      "count": 19
     },
     {
       "url": "/news/prednisolone/",
       "title": "プレドネマ注腸２０ｍｇ 関連ニュース",
-      "count": 17
+      "count": 19
     },
     {
       "url": "/news/prednisolone/",
       "title": "プレドネマ注腸２０ｍｇ 関連ニュース",
-      "count": 17
+      "count": 19
     },
     {
       "url": "/news/prednisolone/",
       "title": "プレドネマ注腸２０ｍｇ 関連ニュース",
-      "count": 17
+      "count": 19
     },
     {
       "url": "/news/prednisolone/",
       "title": "プレドネマ注腸２０ｍｇ 関連ニュース",
-      "count": 17
+      "count": 19
     },
     {
       "url": "/news/prednisolone/",
       "title": "プレドネマ注腸２０ｍｇ 関連ニュース",
-      "count": 17
+      "count": 19
     },
     {
       "url": "/news/prednisolone/",
       "title": "プレドネマ注腸２０ｍｇ 関連ニュース",
-      "count": 17
+      "count": 19
     },
     {
       "url": "/news/prednisolone/",
       "title": "プレドネマ注腸２０ｍｇ 関連ニュース",
-      "count": 17
+      "count": 19
     },
     {
       "url": "/news/prednisolone/",
       "title": "プレドネマ注腸２０ｍｇ 関連ニュース",
-      "count": 17
+      "count": 19
     },
     {
       "url": "/news/prednisolone/",
       "title": "プレドネマ注腸２０ｍｇ 関連ニュース",
-      "count": 17
+      "count": 19
     }
   ],
   "/drugs/propafenone/": [
@@ -4322,12 +4393,12 @@
     {
       "url": "/news/salbutamol/",
       "title": "Salbutamol 関連ニュース",
-      "count": 20
+      "count": 22
     },
     {
       "url": "/news/common-cold/",
       "title": "風邪 (common cold) 関連ニュース",
-      "count": 15
+      "count": 17
     },
     {
       "url": "/news/asthma/",
@@ -4489,61 +4560,66 @@
     {
       "url": "/news/sucralfate/",
       "title": "アルサルミン内用液１０％（選） 関連ニュース",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/sucralfate/",
       "title": "アルサルミン内用液１０％（選） 関連ニュース",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/sucralfate/",
       "title": "アルサルミン内用液１０％（選） 関連ニュース",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/sucralfate/",
       "title": "アルサルミン内用液１０％（選） 関連ニュース",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/sucralfate/",
       "title": "アルサルミン内用液１０％（選） 関連ニュース",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/sucralfate/",
       "title": "アルサルミン内用液１０％（選） 関連ニュース",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/sucralfate/",
       "title": "アルサルミン内用液１０％（選） 関連ニュース",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/duodenal-ulcer/",
       "title": "十二指腸潰瘍 (duodenal ulcer) 関連ニュース",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/sulfasalazine/": [
     {
       "url": "/news/sulfasalazine/",
       "title": "Sulfasalazine 関連ニュース",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "関節リウマチ (rheumatoid arthritis) 関連ニュース",
       "count": 8
+    },
+    {
+      "url": "/news/osteoarthritis/",
+      "title": "変形性膝関節症 (osteoarthritis) 関連ニュース",
+      "count": 3
     }
   ],
   "/drugs/sulpiride/": [
     {
       "url": "/news/sulpiride/",
       "title": "Sulpiride 関連ニュース",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/schizophrenia/",
@@ -4553,7 +4629,7 @@
     {
       "url": "/news/duodenal-ulcer/",
       "title": "十二指腸潰瘍 (duodenal ulcer) 関連ニュース",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/depression/",
@@ -4705,24 +4781,36 @@
     {
       "url": "/news/teneligliptin/",
       "title": "Teneligliptin 関連ニュース",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "糖尿病 (diabetes mellitus) 関連ニュース",
-      "count": 18
+      "count": 19
     }
   ],
   "/drugs/teriparatide/": [
     {
       "url": "/news/teriparatide/",
       "title": "Teriparatide 関連ニュース",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/duodenal-ulcer/",
       "title": "十二指腸潰瘍 (duodenal ulcer) 関連ニュース",
-      "count": 4
+      "count": 5
+    }
+  ],
+  "/drugs/tetracycline/": [
+    {
+      "url": "/news/tetracycline/",
+      "title": "Tetracycline 関連ニュース",
+      "count": 1
+    },
+    {
+      "url": "/news/chronic-rhinosinusitis/",
+      "title": "慢性副鼻腔炎 (chronic rhinosinusitis) 関連ニュース",
+      "count": 1
     }
   ],
   "/drugs/theophylline/": [
@@ -4822,12 +4910,12 @@
     {
       "url": "/news/tofogliflozin/",
       "title": "Tofogliflozin 関連ニュース",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "糖尿病 (diabetes mellitus) 関連ニュース",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/type-2-diabetes-mellitus/",
@@ -4907,12 +4995,17 @@
     {
       "url": "/news/tranilast/",
       "title": "Tranilast 関連ニュース",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/asthma/",
       "title": "喘息 (asthma) 関連ニュース",
       "count": 5
+    },
+    {
+      "url": "/news/polyp-of-vocal-cord/",
+      "title": "声帯ポリープ (polyp of vocal cord) 関連ニュース",
+      "count": 1
     }
   ],
   "/drugs/trastuzumab/": [
@@ -5093,18 +5186,23 @@
     {
       "url": "/news/vancomycin/",
       "title": "Vancomycin 関連ニュース",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/pneumonia/",
       "title": "肺炎 (pneumonia) 関連ニュース",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/venetoclax/": [
     {
       "url": "/news/venetoclax/",
       "title": "Venetoclax 関連ニュース",
+      "count": 3
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "白血病 (myeloid leukemia) 関連ニュース",
       "count": 2
     },
     {
@@ -5115,11 +5213,6 @@
     {
       "url": "/news/follicular-lymphoma/",
       "title": "濾胞性リンパ腫 (follicular lymphoma) 関連ニュース",
-      "count": 1
-    },
-    {
-      "url": "/news/myeloid-leukemia/",
-      "title": "骨髄性白血病 (myeloid leukemia) 関連ニュース",
       "count": 1
     }
   ],
@@ -5164,12 +5257,12 @@
     {
       "url": "/news/vildagliptin/",
       "title": "Vildagliptin 関連ニュース",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "糖尿病 (diabetes mellitus) 関連ニュース",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/type-2-diabetes-mellitus/",
@@ -5181,16 +5274,16 @@
     {
       "url": "/news/vincristine/",
       "title": "Vincristine 関連ニュース",
+      "count": 3
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "白血病 (myeloid leukemia) 関連ニュース",
       "count": 2
     },
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
       "title": "悪性リンパ腫 (primary cutaneous B-cell lymphoma) 関連ニュース",
-      "count": 1
-    },
-    {
-      "url": "/news/myeloid-leukemia/",
-      "title": "骨髄性白血病 (myeloid leukemia) 関連ニュース",
       "count": 1
     }
   ],
@@ -5198,29 +5291,29 @@
     {
       "url": "/news/voglibose/",
       "title": "Voglibose 関連ニュース",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "糖尿病 (diabetes mellitus) 関連ニュース",
-      "count": 18
+      "count": 19
     }
   ],
   "/drugs/vonoprazan/": [
     {
       "url": "/news/vonoprazan/",
       "title": "Vonoprazan 関連ニュース",
-      "count": 9
+      "count": 10
+    },
+    {
+      "url": "/news/duodenal-ulcer/",
+      "title": "十二指腸潰瘍 (duodenal ulcer) 関連ニュース",
+      "count": 5
     },
     {
       "url": "/news/esophagitis/",
       "title": "食道炎 (esophagitis) 関連ニュース",
       "count": 5
-    },
-    {
-      "url": "/news/duodenal-ulcer/",
-      "title": "十二指腸潰瘍 (duodenal ulcer) 関連ニュース",
-      "count": 4
     }
   ],
   "/drugs/warfarin/": [
@@ -5249,12 +5342,17 @@
     {
       "url": "/news/zaltoprofen/",
       "title": "Zaltoprofen 関連ニュース",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "関節リウマチ (rheumatoid arthritis) 関連ニュース",
       "count": 8
+    },
+    {
+      "url": "/news/osteoarthritis/",
+      "title": "変形性膝関節症 (osteoarthritis) 関連ニュース",
+      "count": 3
     }
   ],
   "/drugs/zinc/": [

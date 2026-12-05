@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Alimemazine に関するニュースは？">
-<strong>Alimemazine</strong> には現在 <strong>15 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
+<strong>Alimemazine</strong> には現在 <strong>17 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/alimemazine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（15 件）
+## 関連ニュース（17 件）
+
+### [《“ツボ押し”で感染症予防》全身に「気」を巡らせて免疫力アップ、風邪・インフル・コロナを寄せ付けない習慣](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMQjV1U0Y0c0NrTXhyWjA4QlhBWFp0NDZTZGhIQzdMTndNb3R3UEo0LWNld25PVVV2ajd0QnlYSkN2M2tZX0RiUzFVd0J0eHlwcUhWR2h5VE1PWllY?oc=5)
+
+2026-12-04 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
+出典: [週刊女性PRIME](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMQjV1U0Y0c0NrTXhyWjA4QlhBWFp0NDZTZGhIQzdMTndNb3R3UEo0LWNld25PVVV2ajd0QnlYSkN2M2tZX0RiUzFVd0J0eHlwcUhWR2h5VE1PWllY?oc=5)
+
+---
 
 ### [【２週間、ガムを噛む研究で判明】「よく噛まない」人は不調や免疫低下を起こしやすい！？専門医が教える咀嚼のすごい効果とは](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vcC0tYWF2UVc0cUQ2c0ZsRzl6M2l3WGZhRVNhdkJjT1h4ZjVWMHlSUWFaZ1JLX1lOVVFFYnkxcS1vMXEwUGNManlwZmdwUVhucERHOXR6LVFLX1U3RzFzQ3JtTGI0S00?oc=5)
 
@@ -44,6 +54,16 @@ last_modified_at: 2026-12-05
 <span class="news-basis">対応：「風邪」→ 既存の適応症</span>
 
 出典: [Infoseek](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vcC0tYWF2UVc0cUQ2c0ZsRzl6M2l3WGZhRVNhdkJjT1h4ZjVWMHlSUWFaZ1JLX1lOVVFFYnkxcS1vMXEwUGNManlwZmdwUVhucERHOXR6LVFLX1U3RzFzQ3JtTGI0S00?oc=5)
+
+---
+
+### [インフルエンザが熊本県で注意報レベルに “謎かぜ”とは？咳や高熱が長引く場合は注意 - KAB 熊本朝日放送](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FRElmSFd3NDY1cEItd1BmelhmMk5HdEl4QjBHcXJyYVNSSFdnNXRMcHNsRFFUMVBNNG5BNWFKWVBLUUdoNnByMGFMS0gzcjJvYmhQc3Vn?oc=5)
+
+2026-12-04 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">かぜ</span>
+
+<span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
+
+出典: [KAB 熊本朝日放送](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FRElmSFd3NDY1cEItd1BmelhmMk5HdEl4QjBHcXJyYVNSSFdnNXRMcHNsRFFUMVBNNG5BNWFKWVBLUUdoNnByMGFMS0gzcjJvYmhQc3Vn?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMidkFVX3lxTFBrRE5kSjNBNDZqNy1kTjNNTEhkRk1rZTFRQlJZbm55c1F0bllXcXB2Q3gzRFZuak1FcFNQMnRPNFNhTzlpTU9vd3J5T3RJUF80d1lyODJhMHZVcl9EX0c0U1M0ek1vNFg2UVhNT24wM3UtdDNCVkE?oc=5)
 
 ---
 

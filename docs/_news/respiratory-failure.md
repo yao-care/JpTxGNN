@@ -3,9 +3,9 @@ layout: default
 title: "呼吸不全 (respiratory failure) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "呼吸不全 (respiratory failure) に関する健康ニュース。ニュース 4 件、関連医薬品 1 件。"
+description: "呼吸不全 (respiratory failure) に関する健康ニュース。ニュース 5 件、関連医薬品 1 件。"
 permalink: /news/respiratory-failure/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # 呼吸不全 (respiratory failure) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="呼吸不全 (respiratory failure) に関するニュースは？">
-<strong>呼吸不全 (respiratory failure)</strong> には現在 <strong>4 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>呼吸不全 (respiratory failure)</strong> には現在 <strong>5 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-03
 </ul>
 </div>
 
-## 関連ニュース（4 件）
+## 関連ニュース（5 件）
+
+### [その少女は数日間高熱が続き、劇症型心筋炎のため重篤な状態に陥っていた。](https://news.google.com/rss/articles/CBMihwFBVV95cUxOSlBqMnBiX0dFSHZDNk1QX2VJSlh6Vmdzc3ZJanVqRm9mbDVjUHJHZUIxaVRGdmJQWnZSbmd3N25VZm4tdUo0ekFUVmJRS1k2WGR5blE1Z0ZDMkYwUS1adDJZTWNubHZFdWVSRWRSOV9wZGh6bHdwYjFOTkRHY1VGY0I1X0trM1E?oc=5)
+
+2026-12-05
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxOSlBqMnBiX0dFSHZDNk1QX2VJSlh6Vmdzc3ZJanVqRm9mbDVjUHJHZUIxaVRGdmJQWnZSbmd3N25VZm4tdUo0ekFUVmJRS1k2WGR5blE1Z0ZDMkYwUS1adDJZTWNubHZFdWVSRWRSOV9wZGh6bHdwYjFOTkRHY1VGY0I1X0trM1E?oc=5)
+
+---
 
 ### [敗血症性ショックによる重篤な呼吸不全に陥った小児の救命。](https://news.google.com/rss/articles/CBMifkFVX3lxTFBiMUs1Y05NZ2twUHYxNFVzQXNFOFRGUlJsbHdlY3VwLU8zdlJKUmNYME1icWpNMVJMSTQzb3RWelVjeGxUcUF0TmdNUTZ1cDItRzBCT3huTkVyMDJqX1dLRTZSbjE0NFdSb3M1bzlubTFKNTJlYjVjVTRMTUNWQQ?oc=5)
 

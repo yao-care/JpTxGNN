@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "サンテゾーン点眼液（０．１％）（選） に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/dexamethasone/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # サンテゾーン点眼液（０．１％）（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="サンテゾーン点眼液（０．１％）（選） に関するニュースは？">
-<strong>サンテゾーン点眼液（０．１％）（選）</strong> には現在 <strong>9 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>サンテゾーン点眼液（０．１％）（選）</strong> には現在 <strong>10 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/dexamethasone/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（9 件）
+## 関連ニュース（10 件）
 
 ### [過度なダイエットで髪が抜ける…“休止期脱毛症”の怖さはタイムラグにあり？ 元に戻るまで「半年～1年」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kYnZyT0hWWFNya2FpcTYxcUZ6NHRKOWpMM29oNVZxY3I0WXM5OGtQTEJJSTNPcFRTRHVhd05FeDRFaTB5Tm5LTmRHYlhVSzUxSGpIOXFyVy1KcjJGUlRKMkthUXNvVzg?oc=5)
 
@@ -90,6 +90,16 @@ last_modified_at: 2026-12-04
 <span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UNlB4V1VCSXctWGMwcXBRQXczSGtOWll2X2NNSnB1elZhcTV1bGozcnQ2WXQtaEI1UmNzUGxJeGpoejZ1N0M5ak45dmx5QTlRRmFCeXFOSzNMYXgxdnVJ?oc=5)
+
+---
+
+### [デキサメタゾンクリーム0.1%「イワキ」の基本情報（薬効分類・副作用・添付文書など）｜日経メディカル処方薬事典](https://news.google.com/rss/articles/CBMie0FVX3lxTFAtR252N1FZN3g4MFlfSUdoMVI2aGVjXzgzbTM0aWRGNzlldVd5Q3FtUEprSnotd1l6cU9kYXZ4b0hTTjlETlJBRUI4UkZSSEtGVm9walJPNVlCZTVIU0lFM3RkRHkxSk5oTlM0SWlIemhIaXlqb0xCVTl1dw?oc=5)
+
+2026-11-30 <span class="news-drug-tag">デキサメタゾン０．１％クリーム</span>
+
+<span class="news-basis">対応：「デキサメタゾン」→ ニュースが本剤に言及</span>
+
+出典: [日経メディカル](https://news.google.com/rss/articles/CBMie0FVX3lxTFAtR252N1FZN3g4MFlfSUdoMVI2aGVjXzgzbTM0aWRGNzlldVd5Q3FtUEprSnotd1l6cU9kYXZ4b0hTTjlETlJBRUI4UkZSSEtGVm9walJPNVlCZTVIU0lFM3RkRHkxSk5oTlM0SWlIemhIaXlqb0xCVTl1dw?oc=5)
 
 ---
 

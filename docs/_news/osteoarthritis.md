@@ -1,0 +1,83 @@
+---
+layout: default
+title: "変形性膝関節症 (osteoarthritis) 関連ニュース"
+parent: 健康ニュース
+nav_exclude: true
+description: "変形性膝関節症 (osteoarthritis) に関する健康ニュース。ニュース 3 件、関連医薬品 16 件。"
+permalink: /news/osteoarthritis/
+last_modified_at: 2026-12-05
+---
+
+# 変形性膝関節症 (osteoarthritis) 関連ニュース
+
+[← ニュース一覧に戻る]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="変形性膝関節症 (osteoarthritis) に関するニュースは？">
+<strong>変形性膝関節症 (osteoarthritis)</strong> には現在 <strong>3 件</strong>の関連ニュースと 16 件の関連医薬品があります。
+</p>
+
+<div class="key-takeaway">
+このページは「変形性膝関節症」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+</div>
+
+<div class="related-drugs-card">
+<strong>予測適応症がこの疾患に関連する医薬品</strong>
+<p>以下の医薬品の AI 予測適応症にこの疾患が含まれます。予測は臨床的に検証されていません：</p>
+<ul>
+<li><a href="{{ '/drugs/azathioprine/' | relative_url }}">Azathioprine</a></li>
+<li><a href="{{ '/drugs/clopidogrel/' | relative_url }}">プラビックス錠７５ｍｇ（選）</a></li>
+<li><a href="{{ '/drugs/mesalazine/' | relative_url }}">Mesalazine</a></li>
+<li><a href="{{ '/drugs/sulfasalazine/' | relative_url }}">Sulfasalazine</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>既存の適応症にこの疾患が記載されている医薬品</strong>
+<p>以下の医薬品の既存の適応症の記載にこの疾患が含まれます。これは既存の用途で、予測ではありません：</p>
+<ul>
+<li><a href="{{ '/drugs/celecoxib/' | relative_url }}">セレコックス錠２００ｍｇ（選）</a></li>
+<li><a href="{{ '/drugs/diclofenac/' | relative_url }}">ボルタレンサポ５０ｍｇ（選）</a></li>
+<li><a href="{{ '/drugs/duloxetine/' | relative_url }}">サインバルタカプセル３０ｍｇ（選）</a></li>
+<li><a href="{{ '/drugs/etodolac/' | relative_url }}">Etodolac</a></li>
+<li><a href="{{ '/drugs/felbinac/' | relative_url }}">Felbinac</a></li>
+<li><a href="{{ '/drugs/flurbiprofen/' | relative_url }}">Flurbiprofen</a></li>
+<li><a href="{{ '/drugs/indomethacin/' | relative_url }}">Indomethacin</a></li>
+<li><a href="{{ '/drugs/ketoprofen/' | relative_url }}">Ketoprofen</a></li>
+<li><a href="{{ '/drugs/lornoxicam/' | relative_url }}">Lornoxicam</a></li>
+<li><a href="{{ '/drugs/meloxicam/' | relative_url }}">モービック錠１０ｍｇ（選）</a></li>
+<li><a href="{{ '/drugs/zaltoprofen/' | relative_url }}">Zaltoprofen</a></li>
+</ul>
+</div>
+
+## 関連ニュース（3 件）
+
+### [《なぜ女性の変形性膝関節症は男性の4倍も多いのか？》年齢とともに増えるひざ・肩・腰の痛みを防ぐ「発酵乳製品」習慣のすすめ](https://news.google.com/rss/articles/CBMidkFVX3lxTE5oMUNBUzBaQ3Z5R1ltUWlwYk9jSXU2V2poTC0taTVSUkxZaDZhbnAyMHhpcjQ0T2JEYUlPOUxQSlhmV285RGY0bW5zUkw5UkNTcWN0dXBXVjhGbGcydjZtUzZnT0RrNmVfQ2tTb3B2Zy1WN3hIVVHSAXJBVV95cUxNbWVyclZoeW1OOTVVc2FBVC1rVVFmWGZKZ1FUT3lkNV9mUjBaeWZGbVZfck8zSWJ4QXdTcDR0Y2pLR0NwQTl0cmgwd1BiNHREMVg5Y0pyTmpDMkZWeTJNM21COTFna0dNdjBlVVZFbUV6Qmc?oc=5)
+
+2026-12-05
+
+出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMidkFVX3lxTE5oMUNBUzBaQ3Z5R1ltUWlwYk9jSXU2V2poTC0taTVSUkxZaDZhbnAyMHhpcjQ0T2JEYUlPOUxQSlhmV285RGY0bW5zUkw5UkNTcWN0dXBXVjhGbGcydjZtUzZnT0RrNmVfQ2tTb3B2Zy1WN3hIVVHSAXJBVV95cUxNbWVyclZoeW1OOTVVc2FBVC1rVVFmWGZKZ1FUT3lkNV9mUjBaeWZGbVZfck8zSWJ4QXdTcDR0Y2pLR0NwQTl0cmgwd1BiNHREMVg5Y0pyTmpDMkZWeTJNM21COTFna0dNdjBlVVZFbUV6Qmc?oc=5) · [女性セブンプラス](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBieHVZQmVvYWE5ZmM1ODdYS0JCa04yMXZYdjluM09ycWh6NDF6RjVaSzZjd0RkMzBxMTNRQ2dodmhzYTVLWktQMkdGaVpOOUE?oc=5)
+
+---
+
+### [トルクメニスタン人の男性が10年間変形性関節症に苦しんだ後、手術を受けるためにベトナムへ渡航した。](https://news.google.com/rss/articles/CBMirAFBVV95cUxNVHhkLW1yVmtodTBFbjkwVmtESGlqaHdxdTdHYVBIYmhrd1B6UnphVHg0RTZ4X0VfUnpDN2FxZmtVcERrb0pfT01tc0ZpUFNSMkFzeld3UUd4cnY3ak1IMEhSUkkyVkNUakJsbWhLV0VIcnpHRW5YM2tmbXdfY3pVUWN2MHZLYUNMRENZZmd5bmZvaE5sV1M1bjFVcU9SMDN3eTdCY3ZJM05VVlky?oc=5)
+
+2026-12-03
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxNVHhkLW1yVmtodTBFbjkwVmtESGlqaHdxdTdHYVBIYmhrd1B6UnphVHg0RTZ4X0VfUnpDN2FxZmtVcERrb0pfT01tc0ZpUFNSMkFzeld3UUd4cnY3ak1IMEhSUkkyVkNUakJsbWhLV0VIcnpHRW5YM2tmbXdfY3pVUWN2MHZLYUNMRENZZmd5bmZvaE5sV1M1bjFVcU9SMDN3eTdCY3ZJM05VVlky?oc=5)
+
+---
+
+### [ごく初期にコラーゲン減少 変形性関節症の軟骨で](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbkVhRzRHQ3BJSmt2cDRZQkJMbm9YNTNfc1FLam94RE5kemtzYmowaFM3dE85NTU2Yi1vbENtV2p4SVhXVmJpaWtzTTJfQ2hXZ1ViNi1VMmh3Z0RLWTVQb2ZuMGxkQk1GLTdyR2JkY1FEbWxadVpCcUJSM2JKTlY1bkhyVUlsdnFU?oc=5)
+
+2026-12-01
+
+出典: [北海道新聞デジタル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbkVhRzRHQ3BJSmt2cDRZQkJMbm9YNTNfc1FLam94RE5kemtzYmowaFM3dE85NTU2Yi1vbENtV2p4SVhXVmJpaWtzTTJfQ2hXZ1ViNi1VMmh3Z0RLWTVQb2ZuMGxkQk1GLTdyR2JkY1FEbWxadVpCcUJSM2JKTlY1bkhyVUlsdnFU?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責事項</strong>: 本ページのニュースはシステムが自動収集したものであり、研究上の参考情報にすぎず、医療アドバイスを構成するものではありません。
+</div>
