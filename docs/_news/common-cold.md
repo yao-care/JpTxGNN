@@ -3,9 +3,9 @@ layout: default
 title: "風邪 (common cold) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "風邪 (common cold) に関する健康ニュース。ニュース 12 件、関連医薬品 3 件。"
+description: "風邪 (common cold) に関する健康ニュース。ニュース 15 件、関連医薬品 3 件。"
 permalink: /news/common-cold/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # 風邪 (common cold) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="風邪 (common cold) に関するニュースは？">
-<strong>風邪 (common cold)</strong> には現在 <strong>12 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>風邪 (common cold)</strong> には現在 <strong>15 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,31 @@ last_modified_at: 2026-12-04
 </ul>
 </div>
 
-## 関連ニュース（12 件）
+## 関連ニュース（15 件）
+
+### [【２週間、ガムを噛む研究で判明】「よく噛まない」人は不調や免疫低下を起こしやすい！？専門医が教える咀嚼のすごい効果とは](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vcC0tYWF2UVc0cUQ2c0ZsRzl6M2l3WGZhRVNhdkJjT1h4ZjVWMHlSUWFaZ1JLX1lOVVFFYnkxcS1vMXEwUGNManlwZmdwUVhucERHOXR6LVFLX1U3RzFzQ3JtTGI0S00?oc=5)
+
+2026-12-04
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vcC0tYWF2UVc0cUQ2c0ZsRzl6M2l3WGZhRVNhdkJjT1h4ZjVWMHlSUWFaZ1JLX1lOVVFFYnkxcS1vMXEwUGNManlwZmdwUVhucERHOXR6LVFLX1U3RzFzQ3JtTGI0S00?oc=5)
+
+---
+
+### [最初はただの風邪だったものが、5日目には心臓発作に発展し、心臓が血液を送り出すのがほぼ停止した。](https://news.google.com/rss/articles/CBMihwFBVV95cUxQTG04LXhwRHpqX0VuT2NnVHBpTDlDTXVLVnJuUjBOeXVpODJnb0pubGliQ2wzdV9ObEloMGVXQlBvek8zdEtmQTNYZTJkTnBOTzZhcEd1LVZiWk1xTU9nSXNPMVhVaGluLXJfbWZVdUZvb214SVhfb0VNanRzVEZxMGVubHdPaE0?oc=5)
+
+2026-12-04
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxQTG04LXhwRHpqX0VuT2NnVHBpTDlDTXVLVnJuUjBOeXVpODJnb0pubGliQ2wzdV9ObEloMGVXQlBvek8zdEtmQTNYZTJkTnBOTzZhcEd1LVZiWk1xTU9nSXNPMVhVaGluLXJfbWZVdUZvb214SVhfb0VNanRzVEZxMGVubHdPaE0?oc=5)
+
+---
+
+### [今年のインフルエンザは「偽陰性」 時間差で陽性反応・感染発覚 回復後も合併症や風邪の症状に注意（福島テレビ）](https://news.google.com/rss/articles/CBMif0FVX3lxTFBiTktreGdRM0JENmRiTjNBRnNTQ0UzOHVpczlSMUwxYVkwWk9GR0RER05LQ0NMX29haTZZSDRrYlRkQUdMbnE0N2FsUWY2b0p2R2xpQTRtRW9UemZGbmdxT3hOclNCQXp4SklwYUZSZTdMZnQyYktBVEdHS0RjVDA?oc=5)
+
+2026-12-02
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBiTktreGdRM0JENmRiTjNBRnNTQ0UzOHVpczlSMUwxYVkwWk9GR0RER05LQ0NMX29haTZZSDRrYlRkQUdMbnE0N2FsUWY2b0p2R2xpQTRtRW9UemZGbmdxT3hOclNCQXp4SklwYUZSZTdMZnQyYktBVEdHS0RjVDA?oc=5)
+
+---
 
 ### [画像8 / 279＞父が倒れた原因は、薬？リウマチの薬と風邪薬しか飲んでいなかったけれど、詳しく調べることに／父が全裸で倒れてた。](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
 

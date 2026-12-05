@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Anastrozole に関する健康ニュース。予測適応症 5 件。"
 permalink: /news/anastrozole/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Anastrozole 関連ニュース
@@ -189,6 +189,16 @@ last_modified_at: 2026-12-04
 
 ---
 
+### [交感神経は「細胞外小胞」を介して乳がん細胞の転移関連形質を高める― 神経とがんをつなぐ新たな情報伝達機構を解明](https://news.google.com/rss/articles/CBMiXkFVX3lxTE56dGRTVmJQU0tiVzRVaUJtTk0yT19WVzNtY2daVEEtaWtNUkNwQlRTV0lSWXRQMk1LeTViV1M5c2xxZjVzOHB4Wkw5UDZfaW1hTldnR0M2VmdiMDlfWHc?oc=5)
+
+2026-12-03 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [新潟日報](https://news.google.com/rss/articles/CBMiXkFVX3lxTE56dGRTVmJQU0tiVzRVaUJtTk0yT19WVzNtY2daVEEtaWtNUkNwQlRTV0lSWXRQMk1LeTViV1M5c2xxZjVzOHB4Wkw5UDZfaW1hTldnR0M2VmdiMDlfWHc?oc=5)
+
+---
+
 ### [トリプルネガティブ乳癌の1次治療におけるサシツズマブ ゴビテカン、術後ctDNA陽性膀胱癌に対するアテゾリズマブなどが厚労省部会を通過](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWmNmTXllamM2UWtuTFl1MVNmdWVrNFFjaUoxWmt0VElPc1NPbHU3Y0FsOEstczZqUEVxOFpVVjVJTUxfTm9CWmotX3NleHlpUU9nRm9pOFBKaTVsZFZJUGI3V3R0Zi1BUnh1VExMTnZ6WGZzVWttblkxaURGbkdVN1NlaWRjdzRW?oc=5)
 
 2026-12-02 <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">膀胱癌</span>
@@ -206,16 +216,6 @@ last_modified_at: 2026-12-04
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [現代ビジネス](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iUXF0LUk1ZDFUaXVTcUM2NkRraXNYamZxTG9SRFBYZlUwdjRKa0lpUkZCZndUcXZvU2R5N1pqaGJuVlZVamcxcDBrM3lEeE0?oc=5)
-
----
-
-### [交感神経は「細胞外小胞」を介して乳がん細胞の転移関連形質を高める― 神経とがんをつなぐ新たな情報伝達機構を解明](https://news.google.com/rss/articles/CBMiXkFVX3lxTE56dGRTVmJQU0tiVzRVaUJtTk0yT19WVzNtY2daVEEtaWtNUkNwQlRTV0lSWXRQMk1LeTViV1M5c2xxZjVzOHB4Wkw5UDZfaW1hTldnR0M2VmdiMDlfWHc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [新潟日報](https://news.google.com/rss/articles/CBMiXkFVX3lxTE56dGRTVmJQU0tiVzRVaUJtTk0yT19WVzNtY2daVEEtaWtNUkNwQlRTV0lSWXRQMk1LeTViV1M5c2xxZjVzOHB4Wkw5UDZfaW1hTldnR0M2VmdiMDlfWHc?oc=5)
 
 ---
 

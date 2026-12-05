@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Etoposide に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/etoposide/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Etoposide 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Etoposide に関するニュースは？">
-<strong>Etoposide</strong> には現在 <strong>3 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Etoposide</strong> には現在 <strong>4 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/etoposide/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（3 件）
+## 関連ニュース（4 件）
 
 ### [トリプルネガティブ乳癌の1次治療におけるサシツズマブ ゴビテカン、術後ctDNA陽性膀胱癌に対するアテゾリズマブなどが厚労省部会を通過](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWmNmTXllamM2UWtuTFl1MVNmdWVrNFFjaUoxWmt0VElPc1NPbHU3Y0FsOEstczZqUEVxOFpVVjVJTUxfTm9CWmotX3NleHlpUU9nRm9pOFBKaTVsZFZJUGI3V3R0Zi1BUnh1VExMTnZ6WGZzVWttblkxaURGbkdVN1NlaWRjdzRW?oc=5)
 
@@ -51,6 +51,16 @@ last_modified_at: 2026-12-03
 <span class="news-basis">対応：「膀胱癌」→ 既存の適応症</span>
 
 出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWmNmTXllamM2UWtuTFl1MVNmdWVrNFFjaUoxWmt0VElPc1NPbHU3Y0FsOEstczZqUEVxOFpVVjVJTUxfTm9CWmotX3NleHlpUU9nRm9pOFBKaTVsZFZJUGI3V3R0Zi1BUnh1VExMTnZ6WGZzVWttblkxaURGbkdVN1NlaWRjdzRW?oc=5)
+
+---
+
+### [悪性リンパ腫（濾胞性リンパ腫：FL）患者さん・ご家族対象のインタビュー](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9QZXYwbTBNTzdfSkxINjNpQWJ2dll6VW9wLTFwalVYQ2kwbHpoa0p1T2NETlVlcE80WVdKVlloMVRGczZUSEpfWm53aWtoVDg?oc=5)
+
+2026-12-01 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">悪性リンパ腫</span> <span class="news-indication-tag">濾胞性リンパ腫</span>
+
+<span class="news-basis">対応：「悪性リンパ腫」→ 既存の適応症</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9QZXYwbTBNTzdfSkxINjNpQWJ2dll6VW9wLTFwalVYQ2kwbHpoa0p1T2NETlVlcE80WVdKVlloMVRGczZUSEpfWm53aWtoVDg?oc=5)
 
 ---
 

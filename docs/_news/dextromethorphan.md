@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "デキストロメトルファン臭化水素酸塩細粒１０％「ツルハラ」 に関する健康ニュース。予測適応症 5 件。"
 permalink: /news/dextromethorphan/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # デキストロメトルファン臭化水素酸塩細粒１０％「ツルハラ」 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="デキストロメトルファン臭化水素酸塩細粒１０％「ツルハラ」 に関するニュースは？">
-<strong>デキストロメトルファン臭化水素酸塩細粒１０％「ツルハラ」</strong> には現在 <strong>21 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
+<strong>デキストロメトルファン臭化水素酸塩細粒１０％「ツルハラ」</strong> には現在 <strong>26 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/dextromethorphan/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（21 件）
+## 関連ニュース（26 件）
+
+### [【２週間、ガムを噛む研究で判明】「よく噛まない」人は不調や免疫低下を起こしやすい！？専門医が教える咀嚼のすごい効果とは](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vcC0tYWF2UVc0cUQ2c0ZsRzl6M2l3WGZhRVNhdkJjT1h4ZjVWMHlSUWFaZ1JLX1lOVVFFYnkxcS1vMXEwUGNManlwZmdwUVhucERHOXR6LVFLX1U3RzFzQ3JtTGI0S00?oc=5)
+
+2026-12-04 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vcC0tYWF2UVc0cUQ2c0ZsRzl6M2l3WGZhRVNhdkJjT1h4ZjVWMHlSUWFaZ1JLX1lOVVFFYnkxcS1vMXEwUGNManlwZmdwUVhucERHOXR6LVFLX1U3RzFzQ3JtTGI0S00?oc=5)
+
+---
+
+### [最初はただの風邪だったものが、5日目には心臓発作に発展し、心臓が血液を送り出すのがほぼ停止した。](https://news.google.com/rss/articles/CBMihwFBVV95cUxQTG04LXhwRHpqX0VuT2NnVHBpTDlDTXVLVnJuUjBOeXVpODJnb0pubGliQ2wzdV9ObEloMGVXQlBvek8zdEtmQTNYZTJkTnBOTzZhcEd1LVZiWk1xTU9nSXNPMVhVaGluLXJfbWZVdUZvb214SVhfb0VNanRzVEZxMGVubHdPaE0?oc=5)
+
+2026-12-04 <span class="news-indication-tag">心臓発作</span> <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxQTG04LXhwRHpqX0VuT2NnVHBpTDlDTXVLVnJuUjBOeXVpODJnb0pubGliQ2wzdV9ObEloMGVXQlBvek8zdEtmQTNYZTJkTnBOTzZhcEd1LVZiWk1xTU9nSXNPMVhVaGluLXJfbWZVdUZvb214SVhfb0VNanRzVEZxMGVubHdPaE0?oc=5)
+
+---
 
 ### [オンライン相談：高齢者は年末にどのようなワクチンを接種すれば健康を守れるのでしょうか？](https://news.google.com/rss/articles/CBMingFBVV95cUxQemdNb1M2d3ZYcUp5bXlJWmt4ZDJKRFV3N2ZrYnZ0cG9WV255dklRdzBYRlVnb1p1Z3NYaUdxbU41UXVTWWJnajh3cEI4aFlvYjA2NGd0QmRYcVQtX1dsRi13akdlNGw0VTlGRDJzTE9GaEtsdG5NUWVXVWFydW5yVmtVTGFhYzY0dXJhZnBvRm5LMHAwc1lyb19QUWhvUQ?oc=5)
 
@@ -56,6 +76,36 @@ last_modified_at: 2026-12-04
 <span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
 
 出典: [Laodong.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNNFVfaFgwOG5FRm1jTTNkdWlpc2kxSU1UX1FqUWlRZEo3cGlkMDA3LWltTnZqVGRxVXJaek1ER2xFRW5uTGVENHFMRHg0clhuaW1MaUo4ME1GT0xkWTFlWG1lZ3hGblI1SW42Qm8xZWRwSjEyLWpXWXFvbEZWdVZHb29ZWGlsdE42WnBLNXNHbGxrR0FEZFVaa3BWWnRlaTdTLUxqUQ?oc=5)
+
+---
+
+### [今年のインフルエンザは「偽陰性」 時間差で陽性反応・感染発覚 回復後も合併症や風邪の症状に注意（福島テレビ）](https://news.google.com/rss/articles/CBMif0FVX3lxTFBiTktreGdRM0JENmRiTjNBRnNTQ0UzOHVpczlSMUwxYVkwWk9GR0RER05LQ0NMX29haTZZSDRrYlRkQUdMbnE0N2FsUWY2b0p2R2xpQTRtRW9UemZGbmdxT3hOclNCQXp4SklwYUZSZTdMZnQyYktBVEdHS0RjVDA?oc=5)
+
+2026-12-02 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBiTktreGdRM0JENmRiTjNBRnNTQ0UzOHVpczlSMUwxYVkwWk9GR0RER05LQ0NMX29haTZZSDRrYlRkQUdMbnE0N2FsUWY2b0p2R2xpQTRtRW9UemZGbmdxT3hOclNCQXp4SklwYUZSZTdMZnQyYktBVEdHS0RjVDA?oc=5)
+
+---
+
+### [画像2 / 130＞【実話】1歳の娘が喘息性気管支炎で入院!?母は仕事を休めず親子のリアルな入院生活を描く【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kSGFPOUJKSXotZXF5c0RfZ1NMSmxhSFVubXZRZkxnajdDXzUyS3BJUEFFaWVmSC1OejJITDhlc0VqRkZ2d3JKc1NDbWZ0bENmUUZkT2lSajFmRVo0Q3BRMmtjNUY2X2FuX3VyWFV3?oc=5)
+
+2026-12-01 <span class="news-indication-tag">喘息</span> <span class="news-indication-tag">気管支炎</span>
+
+<span class="news-basis">対応：「気管支炎」→ 既存の適応症</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kSGFPOUJKSXotZXF5c0RfZ1NMSmxhSFVubXZRZkxnajdDXzUyS3BJUEFFaWVmSC1OejJITDhlc0VqRkZ2d3JKc1NDbWZ0bENmUUZkT2lSajFmRVo0Q3BRMmtjNUY2X2FuX3VyWFV3?oc=5)
+
+---
+
+### [蒼井そらが海外で夜間救急に駆け込んだと告白「急性気管支炎になって」 (2026年12月1日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mR3E1eVhmRGplc2lyejlRWXF4REYyblpzLUpsUG11Qm4wR3pmUjA0dWZtRWdPVUE0WWN4dmIwM3YxcnAtVWczUDhVRnA0SlBtTExYZjRPX295VnZuOGc?oc=5)
+
+2026-12-01 <span class="news-indication-tag">気管支炎</span>
+
+<span class="news-basis">対応：「気管支炎」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mR3E1eVhmRGplc2lyejlRWXF4REYyblpzLUpsUG11Qm4wR3pmUjA0dWZtRWdPVUE0WWN4dmIwM3YxcnAtVWczUDhVRnA0SlBtTExYZjRPX295VnZuOGc?oc=5)
 
 ---
 

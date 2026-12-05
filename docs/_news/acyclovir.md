@@ -1,16 +1,111 @@
 ---
-layout: id_redirect
-permalink: /news/acyclovir/
-sitemap: false
-search_exclude: true
+layout: default
+title: "ゾビラックス軟膏５％（選） 関連ニュース"
+parent: 健康ニュース
 nav_exclude: true
+description: "ゾビラックス軟膏５％（選） に関する健康ニュース。予測適応症 10 件。"
+permalink: /news/acyclovir/
+last_modified_at: 2026-12-05
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/acyclovir/">
-<meta http-equiv="refresh" content="0; url=/drugs/acyclovir/">
-<script>location="/drugs/acyclovir/"</script>
-<a href="/drugs/acyclovir/">/drugs/acyclovir/</a>
-</html>
+
+# ゾビラックス軟膏５％（選） 関連ニュース
+
+[← ニュース一覧に戻る]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="ゾビラックス軟膏５％（選） に関するニュースは？">
+<strong>ゾビラックス軟膏５％（選）</strong> には現在 <strong>2 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+</p>
+
+<div class="key-takeaway">
+このページは ゾビラックス軟膏５％（選） のAI予測適応症と最新の健康ニュースをまとめたものです。オレンジ色で示された適応症は、最近ニュースで取り上げられたことを示します。
+</div>
+
+<div class="drug-info-card">
+<strong>医薬品情報</strong>
+<ul>
+<li><strong>エビデンスレベル</strong>: L5</li>
+<li><strong>予測適応症（10 件）</strong>:<ul>
+<li>点状表層角膜炎 (punctate epithelial keratoconjunctivitis)</li>
+<li>尋常性疣贅 (common wart)</li>
+<li>post-infectious neuralgia</li>
+<li>hepatitis C induced liver cirrhosis</li>
+<li>eosinophilic pustular folliculitis</li>
+<li>sequela of COVID-19</li>
+<li>外陰膣カンジダ症 (vulvovaginal candidiasis)</li>
+<li>papular urticaria</li>
+<li>disease of orbital region</li>
+<li>epidemic keratoconjunctivitis</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/acyclovir/' | relative_url }}">医薬品レポート全文を見る →</a></p>
+</div>
+
+## 関連ニュース（2 件）
+
+### [東京慈恵会医科大学開発の新型コロナ後遺症モデルマウスが実用化](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSkdtMldmLUlSbVpHM0o5SFRyd3pPNjY3b29mTktRR2JtUHI4MVRxX0phampiV01idGFTNUdrOUdNMHB0UTQ4LTVOU3VNYjktU2JQWHVEMVo5V3FyUG1uUjhrb2lNdGROOV95bFY3NUFXbDVJWlE3QWp2YzlnWUJyWlg4b2Z3S0kx?oc=5)
+
+2026-12-01 <span class="news-indication-tag">新型コロナ後遺症</span>
+
+<span class="news-basis">対応：「新型コロナ後遺症」→ 予測適応症「sequela of COVID-19」（L5）</span>
+
+出典: [北海道新聞デジタル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSkdtMldmLUlSbVpHM0o5SFRyd3pPNjY3b29mTktRR2JtUHI4MVRxX0phampiV01idGFTNUdrOUdNMHB0UTQ4LTVOU3VNYjktU2JQWHVEMVo5V3FyUG1uUjhrb2lNdGROOV95bFY3NUFXbDVJWlE3QWp2YzlnWUJyWlg4b2Z3S0kx?oc=5)
+
+---
+
+### [新型コロナ後遺症の原因解明期待、広島大学などが新発見 - ニュースイッチ by 日刊工業新聞社](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBjb2FKSjZfcXVJZU1xR0oweVhtM3BpeUZJWU5wdDltS3F2SUM4MGtlOXFPUUhWazhEcFl6eDI3VjNFUQ?oc=5)
+
+2026-11-29 <span class="news-indication-tag">新型コロナ後遺症</span>
+
+<span class="news-basis">対応：「新型コロナ後遺症」→ 予測適応症「sequela of COVID-19」（L5）</span>
+
+出典: [ニュースイッチ by 日刊工業新聞社](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBjb2FKSjZfcXVJZU1xR0oweVhtM3BpeUZJWU5wdDltS3F2SUM4MGtlOXFPUUhWazhEcFl6eDI3VjNFUQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責事項</strong>: 本ページのニュースはシステムが自動収集したものであり、研究上の参考情報にすぎず、医療アドバイスを構成するものではありません。
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

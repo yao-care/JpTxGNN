@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "乳がん (female breast carcinoma) に関する健康ニュース。ニュース 39 件、関連医薬品 16 件。"
 permalink: /news/female-breast-carcinoma/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # 乳がん (female breast carcinoma) 関連ニュース
@@ -174,6 +174,14 @@ last_modified_at: 2026-12-04
 
 ---
 
+### [交感神経は「細胞外小胞」を介して乳がん細胞の転移関連形質を高める― 神経とがんをつなぐ新たな情報伝達機構を解明](https://news.google.com/rss/articles/CBMiXkFVX3lxTE56dGRTVmJQU0tiVzRVaUJtTk0yT19WVzNtY2daVEEtaWtNUkNwQlRTV0lSWXRQMk1LeTViV1M5c2xxZjVzOHB4Wkw5UDZfaW1hTldnR0M2VmdiMDlfWHc?oc=5)
+
+2026-12-03
+
+出典: [新潟日報](https://news.google.com/rss/articles/CBMiXkFVX3lxTE56dGRTVmJQU0tiVzRVaUJtTk0yT19WVzNtY2daVEEtaWtNUkNwQlRTV0lSWXRQMk1LeTViV1M5c2xxZjVzOHB4Wkw5UDZfaW1hTldnR0M2VmdiMDlfWHc?oc=5)
+
+---
+
 ### [トリプルネガティブ乳癌の1次治療におけるサシツズマブ ゴビテカン、術後ctDNA陽性膀胱癌に対するアテゾリズマブなどが厚労省部会を通過](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWmNmTXllamM2UWtuTFl1MVNmdWVrNFFjaUoxWmt0VElPc1NPbHU3Y0FsOEstczZqUEVxOFpVVjVJTUxfTm9CWmotX3NleHlpUU9nRm9pOFBKaTVsZFZJUGI3V3R0Zi1BUnh1VExMTnZ6WGZzVWttblkxaURGbkdVN1NlaWRjdzRW?oc=5)
 
 2026-12-02
@@ -187,14 +195,6 @@ last_modified_at: 2026-12-04
 2026-12-02
 
 出典: [現代ビジネス](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iUXF0LUk1ZDFUaXVTcUM2NkRraXNYamZxTG9SRFBYZlUwdjRKa0lpUkZCZndUcXZvU2R5N1pqaGJuVlZVamcxcDBrM3lEeE0?oc=5)
-
----
-
-### [交感神経は「細胞外小胞」を介して乳がん細胞の転移関連形質を高める― 神経とがんをつなぐ新たな情報伝達機構を解明](https://news.google.com/rss/articles/CBMiXkFVX3lxTE56dGRTVmJQU0tiVzRVaUJtTk0yT19WVzNtY2daVEEtaWtNUkNwQlRTV0lSWXRQMk1LeTViV1M5c2xxZjVzOHB4Wkw5UDZfaW1hTldnR0M2VmdiMDlfWHc?oc=5)
-
-2026-12-02
-
-出典: [新潟日報](https://news.google.com/rss/articles/CBMiXkFVX3lxTE56dGRTVmJQU0tiVzRVaUJtTk0yT19WVzNtY2daVEEtaWtNUkNwQlRTV0lSWXRQMk1LeTViV1M5c2xxZjVzOHB4Wkw5UDZfaW1hTldnR0M2VmdiMDlfWHc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Ceftriaxone に関する健康ニュース。予測適応症 5 件。"
 permalink: /news/ceftriaxone/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Ceftriaxone 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Ceftriaxone に関するニュースは？">
-<strong>Ceftriaxone</strong> には現在 <strong>12 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
+<strong>Ceftriaxone</strong> には現在 <strong>14 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/ceftriaxone/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（12 件）
+## 関連ニュース（14 件）
 
 ### [オンライン相談：高齢者は年末にどのようなワクチンを接種すれば健康を守れるのでしょうか？](https://news.google.com/rss/articles/CBMingFBVV95cUxQemdNb1M2d3ZYcUp5bXlJWmt4ZDJKRFV3N2ZrYnZ0cG9WV255dklRdzBYRlVnb1p1Z3NYaUdxbU41UXVTWWJnajh3cEI4aFlvYjA2NGd0QmRYcVQtX1dsRi13akdlNGw0VTlGRDJzTE9GaEtsdG5NUWVXVWFydW5yVmtVTGFhYzY0dXJhZnBvRm5LMHAwc1lyb19QUWhvUQ?oc=5)
 
@@ -66,6 +66,26 @@ last_modified_at: 2026-12-04
 <span class="news-basis">対応：「敗血症」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTFBiMUs1Y05NZ2twUHYxNFVzQXNFOFRGUlJsbHdlY3VwLU8zdlJKUmNYME1icWpNMVJMSTQzb3RWelVjeGxUcUF0TmdNUTZ1cDItRzBCT3huTkVyMDJqX1dLRTZSbjE0NFdSb3M1bzlubTFKNTJlYjVjVTRMTUNWQQ?oc=5)
+
+---
+
+### [画像2 / 130＞【実話】1歳の娘が喘息性気管支炎で入院!?母は仕事を休めず親子のリアルな入院生活を描く【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kSGFPOUJKSXotZXF5c0RfZ1NMSmxhSFVubXZRZkxnajdDXzUyS3BJUEFFaWVmSC1OejJITDhlc0VqRkZ2d3JKc1NDbWZ0bENmUUZkT2lSajFmRVo0Q3BRMmtjNUY2X2FuX3VyWFV3?oc=5)
+
+2026-12-01 <span class="news-indication-tag">喘息</span> <span class="news-indication-tag">気管支炎</span>
+
+<span class="news-basis">対応：「気管支炎」→ 既存の適応症</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kSGFPOUJKSXotZXF5c0RfZ1NMSmxhSFVubXZRZkxnajdDXzUyS3BJUEFFaWVmSC1OejJITDhlc0VqRkZ2d3JKc1NDbWZ0bENmUUZkT2lSajFmRVo0Q3BRMmtjNUY2X2FuX3VyWFV3?oc=5)
+
+---
+
+### [蒼井そらが海外で夜間救急に駆け込んだと告白「急性気管支炎になって」 (2026年12月1日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mR3E1eVhmRGplc2lyejlRWXF4REYyblpzLUpsUG11Qm4wR3pmUjA0dWZtRWdPVUE0WWN4dmIwM3YxcnAtVWczUDhVRnA0SlBtTExYZjRPX295VnZuOGc?oc=5)
+
+2026-12-01 <span class="news-indication-tag">気管支炎</span>
+
+<span class="news-basis">対応：「気管支炎」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mR3E1eVhmRGplc2lyejlRWXF4REYyblpzLUpsUG11Qm4wR3pmUjA0dWZtRWdPVUE0WWN4dmIwM3YxcnAtVWczUDhVRnA0SlBtTExYZjRPX295VnZuOGc?oc=5)
 
 ---
 

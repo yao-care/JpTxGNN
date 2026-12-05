@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "リウマトレックスカプセル２ｍｇ（選） に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/methotrexate/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # リウマトレックスカプセル２ｍｇ（選） 関連ニュース
@@ -211,6 +211,16 @@ last_modified_at: 2026-12-04
 
 ---
 
+### [交感神経は「細胞外小胞」を介して乳がん細胞の転移関連形質を高める― 神経とがんをつなぐ新たな情報伝達機構を解明](https://news.google.com/rss/articles/CBMiXkFVX3lxTE56dGRTVmJQU0tiVzRVaUJtTk0yT19WVzNtY2daVEEtaWtNUkNwQlRTV0lSWXRQMk1LeTViV1M5c2xxZjVzOHB4Wkw5UDZfaW1hTldnR0M2VmdiMDlfWHc?oc=5)
+
+2026-12-03 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [新潟日報](https://news.google.com/rss/articles/CBMiXkFVX3lxTE56dGRTVmJQU0tiVzRVaUJtTk0yT19WVzNtY2daVEEtaWtNUkNwQlRTV0lSWXRQMk1LeTViV1M5c2xxZjVzOHB4Wkw5UDZfaW1hTldnR0M2VmdiMDlfWHc?oc=5)
+
+---
+
 ### [トリプルネガティブ乳癌の1次治療におけるサシツズマブ ゴビテカン、術後ctDNA陽性膀胱癌に対するアテゾリズマブなどが厚労省部会を通過](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWmNmTXllamM2UWtuTFl1MVNmdWVrNFFjaUoxWmt0VElPc1NPbHU3Y0FsOEstczZqUEVxOFpVVjVJTUxfTm9CWmotX3NleHlpUU9nRm9pOFBKaTVsZFZJUGI3V3R0Zi1BUnh1VExMTnZ6WGZzVWttblkxaURGbkdVN1NlaWRjdzRW?oc=5)
 
 2026-12-02 <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">膀胱癌</span>
@@ -238,16 +248,6 @@ last_modified_at: 2026-12-04
 <span class="news-basis">対応：「関節リウマチ」→ 既存の適応症</span>
 
 出典: [日本経済新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE5FX0ZqSlRlc3RGM1RDNDZ2UGU3Z1Z5YzIwd1B0eVFhcDByd2YtMVpVRmZmNFlfTm8zb2dsOU5uLWRlTWFCVnlaeC05WlhETlNldFZvMEo5a253T1NHRXppUG9uYVlma0RSSFpTVUw2RWk?oc=5)
-
----
-
-### [交感神経は「細胞外小胞」を介して乳がん細胞の転移関連形質を高める― 神経とがんをつなぐ新たな情報伝達機構を解明](https://news.google.com/rss/articles/CBMiXkFVX3lxTE56dGRTVmJQU0tiVzRVaUJtTk0yT19WVzNtY2daVEEtaWtNUkNwQlRTV0lSWXRQMk1LeTViV1M5c2xxZjVzOHB4Wkw5UDZfaW1hTldnR0M2VmdiMDlfWHc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [新潟日報](https://news.google.com/rss/articles/CBMiXkFVX3lxTE56dGRTVmJQU0tiVzRVaUJtTk0yT19WVzNtY2daVEEtaWtNUkNwQlRTV0lSWXRQMk1LeTViV1M5c2xxZjVzOHB4Wkw5UDZfaW1hTldnR0M2VmdiMDlfWHc?oc=5)
 
 ---
 
@@ -338,6 +338,16 @@ last_modified_at: 2026-12-04
 <span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1BSWtiZHlaUW1UaDRJbE5LSkRCcTdlZEd3blkya2ZxblVqTDRfYnZPQVdUSlgtZGcyZWNKQVRqZ2VmaDBncl9uUDF0b0dHR1dRU1RwRzc3YnZaSHdpT3FicXp0S296RXlPanRLWWNzZHp0djZNR0d2ZjJndmVlVUU?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTWVkSnBZc0w4N1ZJQ3B0RjI1b2FoNFc2YkFLTS1la0hXNnd5NVNtQjNxWERBS0Y2c1dOelVnTWNIWHNwZlFBMnJFVmc4QlJkMXVKaUxQcHZWNk5MVTE4VDJDRzQySmpsZFNweTJLS2tJdmhNRlY0TkRsd2F6YTQ3N2t6RXlxbElVLTVWU0x3?oc=5)
+
+---
+
+### [未治療のHER2陰性胃がん・食道胃接合部がんに対する初回治療としてのキイトルーダ＋化学療法、長期追跡後も全生存期間の改善を維持](https://news.google.com/rss/articles/CBMiSEFVX3lxTE02RWt4QV80OEs2ZFFUaHNSU24tMk8xUkEtQmNmQUhUa2llNlIyVEpBRXhEOWFOd21Oci1kcG42Y3h2d1BDTVFtag?oc=5)
+
+2026-11-30 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">胃がん</span>
+
+<span class="news-basis">対応：「胃がん」→ 既存の適応症</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiSEFVX3lxTE02RWt4QV80OEs2ZFFUaHNSU24tMk8xUkEtQmNmQUhUa2llNlIyVEpBRXhEOWFOd21Oci1kcG42Y3h2d1BDTVFtag?oc=5)
 
 ---
 
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-04
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/ccb2a890a0f98834c8b29a4450b0cd6f8a1c25b7?source=rss)
-
----
-
-### [余命半年と言われたスキルス胃がんの妻、がん保険の給付金で家族旅行…厳しい闘病中でも満面の笑みが](https://news.google.com/rss/articles/CBMif0FVX3lxTE1LV2gtVTNIMmQ3TnZnWlk4SGdJRUZsSGtGNERDckRZWk9XQ1R2dGd6eWpubGJvcXhPNjdTaGlXYndBemV3eWNwS0hNMVhqdlcxeXJLOC1OR1JNV284U05Qb05Nc2ZWT0w2Z3ExWm5hZXA1Z3g0eDQtTW44TjVzWDA?oc=5)
-
-2026-11-11 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">胃がん</span>
-
-<span class="news-basis">対応：「胃がん」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1LV2gtVTNIMmQ3TnZnWlk4SGdJRUZsSGtGNERDckRZWk9XQ1R2dGd6eWpubGJvcXhPNjdTaGlXYndBemV3eWNwS0hNMVhqdlcxeXJLOC1OR1JNV284U05Qb05Nc2ZWT0w2Z3ExWm5hZXA1Z3g0eDQtTW44TjVzWDA?oc=5)
 
 ---
 

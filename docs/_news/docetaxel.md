@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Docetaxel に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/docetaxel/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Docetaxel 関連ニュース
@@ -131,6 +131,16 @@ last_modified_at: 2026-12-04
 
 ---
 
+### [日本発のモデルのおかげで、がんの早期発見が可能になった。](https://news.google.com/rss/articles/CBMie0FVX3lxTFBybVlkUmVfXzhzU3hvSFRLS0YyTENRMHlSZFdQNno2dzM2TG1SQmJIRGF3M082OXdCMmQxMzU3QlJ2bXhiWWdYcDhReXhJVWNQQ2d4MVZkbFJWYkRxZ204anVwckpkWXdSeTlLZnBYY09ia2JhWnBhNm1Zaw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTFBybVlkUmVfXzhzU3hvSFRLS0YyTENRMHlSZFdQNno2dzM2TG1SQmJIRGF3M082OXdCMmQxMzU3QlJ2bXhiWWdYcDhReXhJVWNQQ2d4MVZkbFJWYkRxZ204anVwckpkWXdSeTlLZnBYY09ia2JhWnBhNm1Zaw?oc=5)
+
+---
+
 ### [【闘病】“乳腺炎かも”と思ったしこりは『乳がん』 ステージ3Aでリンパにも転移](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tRDhkNWJaY2ViSmMzbHIzUGhFcXlTYnYxaGNCMEdhZng3aVV5SjdkZjdMckhDSHBDY3BXaWs1WUFEeHN3NkVmVjBHd3FRVUlEUkhUMm1HZHZ1X01MNjNv?oc=5)
 
 2026-12-04 <span class="news-indication-tag">乳がん</span>
@@ -138,6 +148,16 @@ last_modified_at: 2026-12-04
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tRDhkNWJaY2ViSmMzbHIzUGhFcXlTYnYxaGNCMEdhZng3aVV5SjdkZjdMckhDSHBDY3BXaWs1WUFEeHN3NkVmVjBHd3FRVUlEUkhUMm1HZHZ1X01MNjNv?oc=5)
+
+---
+
+### [＜WEBアンケート＞肺がん患者さんの検査と治療についてお伺い](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1seHB1LTJvUjlVUVFqZ0Z6NDBEdGJnbmdLaFM3TG1ocWNYRlctM2hCMWtLemxhZGxka25PODdXUjl5U0FxLXFQR3ZualFWNzBBaldB?oc=5)
+
+2026-12-04 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）；「肺がん」→ 既存の適応症</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1seHB1LTJvUjlVUVFqZ0Z6NDBEdGJnbmdLaFM3TG1ocWNYRlctM2hCMWtLemxhZGxka25PODdXUjl5U0FxLXFQR3ZualFWNzBBaldB?oc=5)
 
 ---
 
@@ -161,13 +181,33 @@ last_modified_at: 2026-12-04
 
 ---
 
-### [日本人の大腸がんの半数は腸内細菌の感染症！？という驚きの報告、親のリスクが子に伝わるのはこのせいかも…ではどんな対策がある？](https://news.google.com/rss/articles/CBMibkFVX3lxTE9iTVRBNHdPZGdST2ZqYXcyaW1iUU03N3kxNVN6V29NczVFX0l6bXhoLUhPcmNZWVpTcXpSUm4ya09MS0lJdG1LeUxvUEhKYnRqYU8xV0h2SGpWWndnQmZoa3h0bUZwTlhSelhWNndn?oc=5)
+### [歩りえこ、直腸がん手術を乗り越えてグラビア がんサバイバーとして3児の育児もまい進中「多くの人に知ってもらいたい」](https://news.google.com/rss/articles/CBMibEFVX3lxTFBibEh2ZWdVODdyaEZQOXc3RUJCZGtFYnhyWEpkeEp0UHNhenhUUWFpZGtzeFJJUWkzX2pHOHVhVlpnWHpESEhocU1yN1RXMmJ1ZmV6SGJ4LXZHVEc1Mlpzd3pDNUJGdU5aRmJtYg?oc=5)
 
-2026-12-03 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">大腸がん</span>
+2026-12-03 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">直腸がん</span>
 
 <span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
 
-出典: [読売新聞](https://news.google.com/rss/articles/CBMibkFVX3lxTE9iTVRBNHdPZGdST2ZqYXcyaW1iUU03N3kxNVN6V29NczVFX0l6bXhoLUhPcmNZWVpTcXpSUm4ya09MS0lJdG1LeUxvUEhKYnRqYU8xV0h2SGpWWndnQmZoa3h0bUZwTlhSelhWNndn?oc=5)
+出典: [福井新聞社](https://news.google.com/rss/articles/CBMibEFVX3lxTFBibEh2ZWdVODdyaEZQOXc3RUJCZGtFYnhyWEpkeEp0UHNhenhUUWFpZGtzeFJJUWkzX2pHOHVhVlpnWHpESEhocU1yN1RXMmJ1ZmV6SGJ4LXZHVEc1Mlpzd3pDNUJGdU5aRmJtYg?oc=5)
+
+---
+
+### [【長聖国際生技 FY2026 Q3 決算説明会】CAR001固形腫瘍臨床で朗報、大腸直腸がんで腫瘍72.89%縮小 ライセンス料目標は10億ドル - BigGo ファイナンス](https://news.google.com/rss/articles/CBMiYEFVX3lxTE15RFFvaEJiRzE2OTRacm1Fc3F5SFVadElxYkw4NGtjNlQwVXQ5SnNqOGZfb2dpQ3BGLXRwZDJBYkw3bzQ5UUpRM001RWlKZEFyWUJTT05sU091VTJSZW1FLQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">腫瘍</span> <span class="news-indication-tag">直腸がん</span>
+
+<span class="news-basis">対応：「腫瘍」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
+
+出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMiYEFVX3lxTE15RFFvaEJiRzE2OTRacm1Fc3F5SFVadElxYkw4NGtjNlQwVXQ5SnNqOGZfb2dpQ3BGLXRwZDJBYkw3bzQ5UUpRM001RWlKZEFyWUJTT05sU091VTJSZW1FLQ?oc=5)
+
+---
+
+### [44歳の男性は、弟を化学療法に連れて行った際に、思いがけず自分が癌であることが判明した。](https://news.google.com/rss/articles/CBMiowFBVV95cUxNd2Q0QWF5OHZzYVVWWnRIZ3hrdDBrWkk5ODhVU1RkSGRBX1NxVFRfLXdEa1pkWENWLUIxN0lULUZqNzg2S1R3ZUVVMVpWMl9EYlcxRml2VDAxRjJNM0hsTFpfVkdXWFpoOGtBZmlCMUFWODhpN3hpSGhoVjAwQVpqRW5UWndtZXBSck50cWU0NklXUEFZT1huMEJNdm9QRktkblg4?oc=5)
+
+2026-12-03 <span class="news-indication-tag">癌</span>
+
+<span class="news-basis">対応：「癌」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxNd2Q0QWF5OHZzYVVWWnRIZ3hrdDBrWkk5ODhVU1RkSGRBX1NxVFRfLXdEa1pkWENWLUIxN0lULUZqNzg2S1R3ZUVVMVpWMl9EYlcxRml2VDAxRjJNM0hsTFpfVkdXWFpoOGtBZmlCMUFWODhpN3hpSGhoVjAwQVpqRW5UWndtZXBSck50cWU0NklXUEFZT1huMEJNdm9QRktkblg4?oc=5)
 
 ---
 
@@ -251,6 +291,16 @@ last_modified_at: 2026-12-04
 
 ---
 
+### [交感神経は「細胞外小胞」を介して乳がん細胞の転移関連形質を高める― 神経とがんをつなぐ新たな情報伝達機構を解明](https://news.google.com/rss/articles/CBMiXkFVX3lxTE56dGRTVmJQU0tiVzRVaUJtTk0yT19WVzNtY2daVEEtaWtNUkNwQlRTV0lSWXRQMk1LeTViV1M5c2xxZjVzOHB4Wkw5UDZfaW1hTldnR0M2VmdiMDlfWHc?oc=5)
+
+2026-12-03 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）；「乳がん」→ 既存の適応症</span>
+
+出典: [新潟日報](https://news.google.com/rss/articles/CBMiXkFVX3lxTE56dGRTVmJQU0tiVzRVaUJtTk0yT19WVzNtY2daVEEtaWtNUkNwQlRTV0lSWXRQMk1LeTViV1M5c2xxZjVzOHB4Wkw5UDZfaW1hTldnR0M2VmdiMDlfWHc?oc=5)
+
+---
+
 ### [【訃報】『ミラクル☆ガールズ』の漫画家・秋元奈美さん死去 「外耳道がん」の原因や前兆を医師が解説(メディカルドック)](https://news.yahoo.co.jp/articles/5589ec323a0916ec54b907f5549a21ccbfcc4756?source=rss)
 
 2026-12-03 <span class="news-indication-tag">がん</span>
@@ -318,16 +368,6 @@ last_modified_at: 2026-12-04
 <span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
 
 出典: [時事メディカル](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBfNWdMaUFHMXRxX1ZMWkV5RjRkM0hyN3JIT0phS01vZnJlZlFJSEtHdHJnbGFQcXI1UUFJUHR4UDhoWjZObXVJbnhNVQ?oc=5)
-
----
-
-### [交感神経は「細胞外小胞」を介して乳がん細胞の転移関連形質を高める― 神経とがんをつなぐ新たな情報伝達機構を解明](https://news.google.com/rss/articles/CBMiXkFVX3lxTE56dGRTVmJQU0tiVzRVaUJtTk0yT19WVzNtY2daVEEtaWtNUkNwQlRTV0lSWXRQMk1LeTViV1M5c2xxZjVzOHB4Wkw5UDZfaW1hTldnR0M2VmdiMDlfWHc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）；「乳がん」→ 既存の適応症</span>
-
-出典: [新潟日報](https://news.google.com/rss/articles/CBMiXkFVX3lxTE56dGRTVmJQU0tiVzRVaUJtTk0yT19WVzNtY2daVEEtaWtNUkNwQlRTV0lSWXRQMk1LeTViV1M5c2xxZjVzOHB4Wkw5UDZfaW1hTldnR0M2VmdiMDlfWHc?oc=5)
 
 ---
 
@@ -461,6 +501,16 @@ last_modified_at: 2026-12-04
 
 ---
 
+### [悪性リンパ腫（濾胞性リンパ腫：FL）患者さん・ご家族対象のインタビュー](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9QZXYwbTBNTzdfSkxINjNpQWJ2dll6VW9wLTFwalVYQ2kwbHpoa0p1T2NETlVlcE80WVdKVlloMVRGczZUSEpfWm53aWtoVDg?oc=5)
+
+2026-12-01 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">悪性リンパ腫</span> <span class="news-indication-tag">濾胞性リンパ腫</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9QZXYwbTBNTzdfSkxINjNpQWJ2dll6VW9wLTFwalVYQ2kwbHpoa0p1T2NETlVlcE80WVdKVlloMVRGczZUSEpfWm53aWtoVDg?oc=5)
+
+---
+
 ### [男性は、視界がぼやけたり頭痛がしたりする症状が現れた後、下垂体腫瘍を発見した。](https://news.google.com/rss/articles/CBMilwFBVV95cUxQT1R2c1MxTlJBUDZScDFDa1hzWDVLUEZJS3oxWW03cTFJS3J0czBKNl82WjlaRmlESVpxTTR0WDE4cWlhRUlDZzV1VmNFWDEyRk5ORDRCck83Nkw5SnU4VGZneDNManZqRzBkT0lDaHVUbklIWFBnYzBjZW84dHJtRjVqRXJlbjFTTU5SUzdiVEItX1hFN29j?oc=5)
 
 2026-12-01 <span class="news-indication-tag">腫瘍</span> <span class="news-indication-tag">頭痛</span>
@@ -488,56 +538,6 @@ last_modified_at: 2026-12-04
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [All About（オールアバウト）](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QOU4tZnR4OTY4aFQ0Q2s0cF9MakNGdTJ5b3duZmtaT0NWb3ZIcFU0QWR0b2hYVTN4VEtjTTFDempQdlBRZWdvOXc3NHY?oc=5)
-
----
-
-### [大学が免疫系を弱める遺伝子変異を発見。](https://news.google.com/rss/articles/CBMilwFBVV95cUxQOHBaWS1ObWtkNFdkUU1yWGZyX2I0bjExbnBWRXJianhjUDJxaWt5bVI1TVMybHQ5NjRHT3JsY1FBWW51Y3lkMThCSVFiME1xeV9qaWQ3QlN2WXpqOHh4bFBmTzUxWDM5MnpTc2VqYkFjZ1VZR19XVlNsYVRld016cmVaaWVId1E4YzdJNk1IZF9lTm1IdlNz?oc=5)
-
-2026-11-30 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQOHBaWS1ObWtkNFdkUU1yWGZyX2I0bjExbnBWRXJianhjUDJxaWt5bVI1TVMybHQ5NjRHT3JsY1FBWW51Y3lkMThCSVFiME1xeV9qaWQ3QlN2WXpqOHh4bFBmTzUxWDM5MnpTc2VqYkFjZ1VZR19XVlNsYVRld016cmVaaWVId1E4YzdJNk1IZF9lTm1IdlNz?oc=5)
-
----
-
-### [【訃報】女優・小説家の高橋洋子さん 「肺がん」とは？ 初期症状や原因を医師が解説(メディカルドック)](https://news.yahoo.co.jp/articles/6796b3d9f14e4f4921917085db2772d52960b4c3?source=rss)
-
-2026-11-30 <span class="news-indication-tag">肺がん</span>
-
-<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/6796b3d9f14e4f4921917085db2772d52960b4c3?source=rss)
-
----
-
-### [「がんと運動」セミナーを開催がんの予防・治療中・治療後のからだと運動の関係（PR TIMES）](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UTU5iQnNCQ2lzX1NMRGhpU3lCcXVaSC1EdGRTNUIteTgwdkZMbFNGVThYZnp0MHc0N09rd2JJbU1ZODlFcTJ3VmwtOVRXekZfX2E5bWU3V3Jidmp6VzFEVjdDVmVYVWEy?oc=5)
-
-2026-11-30 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [毎日新聞](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UTU5iQnNCQ2lzX1NMRGhpU3lCcXVaSC1EdGRTNUIteTgwdkZMbFNGVThYZnp0MHc0N09rd2JJbU1ZODlFcTJ3VmwtOVRXekZfX2E5bWU3V3Jidmp6VzFEVjdDVmVYVWEy?oc=5)
-
----
-
-### [子宮体がんで予後良好の可能性が高いPOLE遺伝子のまれな変異を特定 がん遺伝子パネル検査結果から評価する新たな指標も考案 - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE9RcXJ6ZDA2Vml6UFJDcTV4V0hMenM1MERmV3B4aHljVElsRG9IUVFQMmlPdXBFZmlrLWZHMHpKQmJkOG53SjZmUVlJMTBObnRZMldXWkJLSU5ReVNWdURsTEg3Z09NM2Y1d0E?oc=5)
-
-2026-11-30 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE9RcXJ6ZDA2Vml6UFJDcTV4V0hMenM1MERmV3B4aHljVElsRG9IUVFQMmlPdXBFZmlrLWZHMHpKQmJkOG53SjZmUVlJMTBObnRZMldXWkJLSU5ReVNWdURsTEg3Z09NM2Y1d0E?oc=5)
-
----
-
-### [「がんと運動」セミナーを開催がんの予防・治療中・治療後のからだと運動の関係 - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE9VTEUzcGU2M0phbDdMUE9iWGZhU1ppbXlGbE9FVnZqeXFUSWxQMHNmekFHNXZ6R3lxUUh0SExiejU4WFlWSlZkRHg1d3YzcHU0MzNlREEwY3BwT3NDbURkSlgxc29oWWEwTmc?oc=5)
-
-2026-11-30 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE9VTEUzcGU2M0phbDdMUE9iWGZhU1ppbXlGbE9FVnZqeXFUSWxQMHNmekFHNXZ6R3lxUUh0SExiejU4WFlWSlZkRHg1d3YzcHU0MzNlREEwY3BwT3NDbURkSlgxc29oWWEwTmc?oc=5)
 
 ---
 

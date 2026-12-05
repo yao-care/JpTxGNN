@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Troxipide に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/troxipide/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Troxipide 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Troxipide に関するニュースは？">
-<strong>Troxipide</strong> には現在 <strong>4 件</strong>の関連ニュースがあり、予測適応症は 7 件です。
+<strong>Troxipide</strong> には現在 <strong>5 件</strong>の関連ニュースがあり、予測適応症は 7 件です。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/troxipide/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（4 件）
+## 関連ニュース（5 件）
+
+### [オンコニックの逆流性食道炎薬、中国で販売承認](https://news.google.com/rss/articles/CBMigAFBVV95cUxOZE5weE1iamhhd3hfWUh6emsxaUo3c0NWenhTT1pPYVp0aEZiUHhFZVd6a2FZNUtlcTZEbExEVEppT3BqZENaOF9xNXpmQk9xRDdTY2F0UlJtRnNPdGFoTTd3RmlyREdLc0lEMHRCVnBkQW14YUlBNlBDRWUwWDc1dNIBlAFBVV95cUxPclljUU1HTVhVWTFGTnpwQlNTb1JZcGkxcmdDMGJ5aUpfeEtQWDAwR3dFbFhLeG5BR0szQzN0SXRtWFQ5LXNKdkF1clZyYXFPdXJXZG51TG5va1RZbFFZNmQtVUNXLUlCVElBd0xmTVRDR1hUUlRROUZaUUhvTnU1WW5zVVVYdXk1YXdSaVhCWXNWUE5P?oc=5)
+
+2026-11-30 <span class="news-indication-tag">食道炎</span>
+
+<span class="news-basis">対応：「食道炎」→ 予測適応症「食道炎 (Esophagitis) (esophagitis (disease))」（L5）</span>
+
+出典: [Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxOZE5weE1iamhhd3hfWUh6emsxaUo3c0NWenhTT1pPYVp0aEZiUHhFZVd6a2FZNUtlcTZEbExEVEppT3BqZENaOF9xNXpmQk9xRDdTY2F0UlJtRnNPdGFoTTd3RmlyREdLc0lEMHRCVnBkQW14YUlBNlBDRWUwWDc1dNIBlAFBVV95cUxPclljUU1HTVhVWTFGTnpwQlNTb1JZcGkxcmdDMGJ5aUpfeEtQWDAwR3dFbFhLeG5BR0szQzN0SXRtWFQ5LXNKdkF1clZyYXFPdXJXZG51TG5va1RZbFFZNmQtVUNXLUlCVElBd0xmTVRDR1hUUlRROUZaUUhvTnU1WW5zVVVYdXk1YXdSaVhCWXNWUE5P?oc=5)
+
+---
 
 ### [成人の5人に1人が患う逆流性食道炎 放置すると“耐酸性”の「バレット食道」になりがん発症 胸やけ、胃もたれ…受診の目安を医師に聞いた（FNNプライムオンライン）](https://news.google.com/rss/articles/CBMif0FVX3lxTFAtd2pGclRJdGIyb1dwdEhtdC1salVQLWFhUjJNcTkwZDYwWkU5MmRIZEFUZ3Nkb2U1NkFXOFFRZkVuSVhnc2V0eUJYMXZtUW1Ba3FDVmxSNzdZS3Zzay1GcXFOTGNJUEFuU1lfS2FQMVdZWk0yVWJ5bm02Q3dsZGM?oc=5)
 

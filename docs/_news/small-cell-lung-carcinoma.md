@@ -3,9 +3,9 @@ layout: default
 title: "肺がん (small cell lung carcinoma) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "肺がん (small cell lung carcinoma) に関する健康ニュース。ニュース 2 件、関連医薬品 16 件。"
+description: "肺がん (small cell lung carcinoma) に関する健康ニュース。ニュース 3 件、関連医薬品 16 件。"
 permalink: /news/small-cell-lung-carcinoma/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # 肺がん (small cell lung carcinoma) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="肺がん (small cell lung carcinoma) に関するニュースは？">
-<strong>肺がん (small cell lung carcinoma)</strong> には現在 <strong>2 件</strong>の関連ニュースと 16 件の関連医薬品があります。
+<strong>肺がん (small cell lung carcinoma)</strong> には現在 <strong>3 件</strong>の関連ニュースと 16 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -52,7 +52,15 @@ last_modified_at: 2026-12-03
 </ul>
 </div>
 
-## 関連ニュース（2 件）
+## 関連ニュース（3 件）
+
+### [＜WEBアンケート＞肺がん患者さんの検査と治療についてお伺い](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1seHB1LTJvUjlVUVFqZ0Z6NDBEdGJnbmdLaFM3TG1ocWNYRlctM2hCMWtLemxhZGxka25PODdXUjl5U0FxLXFQR3ZualFWNzBBaldB?oc=5)
+
+2026-12-04
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1seHB1LTJvUjlVUVFqZ0Z6NDBEdGJnbmdLaFM3TG1ocWNYRlctM2hCMWtLemxhZGxka25PODdXUjl5U0FxLXFQR3ZualFWNzBBaldB?oc=5)
+
+---
 
 ### [【訃報】女優・小説家の高橋洋子さん 「肺がん」とは？ 初期症状や原因を医師が解説(メディカルドック)](https://news.yahoo.co.jp/articles/6796b3d9f14e4f4921917085db2772d52960b4c3?source=rss)
 

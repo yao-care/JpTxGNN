@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Amantadine に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/amantadine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Amantadine 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Amantadine に関するニュースは？">
-<strong>Amantadine</strong> には現在 <strong>40 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
+<strong>Amantadine</strong> には現在 <strong>44 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/amantadine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（40 件）
+## 関連ニュース（44 件）
+
+### [【２週間、ガムを噛む研究で判明】「よく噛まない」人は不調や免疫低下を起こしやすい！？専門医が教える咀嚼のすごい効果とは](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vcC0tYWF2UVc0cUQ2c0ZsRzl6M2l3WGZhRVNhdkJjT1h4ZjVWMHlSUWFaZ1JLX1lOVVFFYnkxcS1vMXEwUGNManlwZmdwUVhucERHOXR6LVFLX1U3RzFzQ3JtTGI0S00?oc=5)
+
+2026-12-04 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vcC0tYWF2UVc0cUQ2c0ZsRzl6M2l3WGZhRVNhdkJjT1h4ZjVWMHlSUWFaZ1JLX1lOVVFFYnkxcS1vMXEwUGNManlwZmdwUVhucERHOXR6LVFLX1U3RzFzQ3JtTGI0S00?oc=5)
+
+---
+
+### [インフルエンザワクチンで「感染は防げない」。フルミストのメリットは？今こそ知りたい基本知識（ESSE-online）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYUhfaXNfdHBwNGpjSm10ZjctVWR4Mk5tcnNOV1J6ZElNN25NdEpKTk9vQ1YzT3hnd1YyYXdyWEM5cUNRLWxXUkVuazJySlVnY2wxczFHaWtybklmS1UyZU40UlM2ZlJ3UU45S0twTUNXNko3bHoxWjJhY2RoR2tDUHRfSl9xcGJN?oc=5)
+
+2026-12-04 <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYUhfaXNfdHBwNGpjSm10ZjctVWR4Mk5tcnNOV1J6ZElNN25NdEpKTk9vQ1YzT3hnd1YyYXdyWEM5cUNRLWxXUkVuazJySlVnY2wxczFHaWtybklmS1UyZU40UlM2ZlJ3UU45S0twTUNXNko3bHoxWjJhY2RoR2tDUHRfSl9xcGJN?oc=5)
+
+---
 
 ### [インフルエンザワクチンで「感染は防げない」。フルミストのメリットは？今こそ知りたい基本知識（ESSE-online）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1yTHgxUDczbHJnOEU1WnlWdmZSWERLOGdmTWNtdEZMYjNLd2dlMDVSbDFOZWtMVUtnUUpZWWJnS0xsR3dKYVRnNmVyXzlTcmh5cVZvMzltLUhIbWFIdmt3MU5zWXFYa2tPRktsNmotdllrZm4ya3pvaVpIRGlmajQ?oc=5)
 
@@ -48,6 +68,16 @@ last_modified_at: 2026-12-04
 
 ---
 
+### [約1万5000回分のインフルエンザワクチンが高齢者に無料で接種された。](https://news.google.com/rss/articles/CBMijwFBVV95cUxQLUJGVy1uaDN5TFpyanVmM3lxdzg5Mm52Q250S0JwbWU2ckZYaHljVlA3V0xDeS1Qcnc3b3pIdzN6OFNKWnFSanVQYzh2VmViQUs4YUZEekNCWkxHOFByc1VnbUVTZ3c1Yl9IN2pEQlFLTjhIeGpodzhEeTRaVGxTYzJHdXhjbHFidUNYelhGZw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxQLUJGVy1uaDN5TFpyanVmM3lxdzg5Mm52Q250S0JwbWU2ckZYaHljVlA3V0xDeS1Qcnc3b3pIdzN6OFNKWnFSanVQYzh2VmViQUs4YUZEekNCWkxHOFByc1VnbUVTZ3c1Yl9IN2pEQlFLTjhIeGpodzhEeTRaVGxTYzJHdXhjbHFidUNYelhGZw?oc=5)
+
+---
+
 ### [呼吸器疾患シーズン前にインフルエンザと肺炎球菌ワクチンを積極的に接種する](https://news.google.com/rss/articles/CBMipAFBVV95cUxNNFVfaFgwOG5FRm1jTTNkdWlpc2kxSU1UX1FqUWlRZEo3cGlkMDA3LWltTnZqVGRxVXJaek1ER2xFRW5uTGVENHFMRHg0clhuaW1MaUo4ME1GT0xkWTFlWG1lZ3hGblI1SW42Qm8xZWRwSjEyLWpXWXFvbEZWdVZHb29ZWGlsdE42WnBLNXNHbGxrR0FEZFVaa3BWWnRlaTdTLUxqUQ?oc=5)
 
 2026-12-03 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">インフルエンザ</span>
@@ -55,6 +85,16 @@ last_modified_at: 2026-12-04
 <span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
 
 出典: [Laodong.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNNFVfaFgwOG5FRm1jTTNkdWlpc2kxSU1UX1FqUWlRZEo3cGlkMDA3LWltTnZqVGRxVXJaek1ER2xFRW5uTGVENHFMRHg0clhuaW1MaUo4ME1GT0xkWTFlWG1lZ3hGblI1SW42Qm8xZWRwSjEyLWpXWXFvbEZWdVZHb29ZWGlsdE42WnBLNXNHbGxrR0FEZFVaa3BWWnRlaTdTLUxqUQ?oc=5)
+
+---
+
+### [今年のインフルエンザは「偽陰性」 時間差で陽性反応・感染発覚 回復後も合併症や風邪の症状に注意（福島テレビ）](https://news.google.com/rss/articles/CBMif0FVX3lxTFBiTktreGdRM0JENmRiTjNBRnNTQ0UzOHVpczlSMUwxYVkwWk9GR0RER05LQ0NMX29haTZZSDRrYlRkQUdMbnE0N2FsUWY2b0p2R2xpQTRtRW9UemZGbmdxT3hOclNCQXp4SklwYUZSZTdMZnQyYktBVEdHS0RjVDA?oc=5)
+
+2026-12-02 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBiTktreGdRM0JENmRiTjNBRnNTQ0UzOHVpczlSMUwxYVkwWk9GR0RER05LQ0NMX29haTZZSDRrYlRkQUdMbnE0N2FsUWY2b0p2R2xpQTRtRW9UemZGbmdxT3hOclNCQXp4SklwYUZSZTdMZnQyYktBVEdHS0RjVDA?oc=5)
 
 ---
 

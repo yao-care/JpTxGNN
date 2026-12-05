@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ガスター錠１０ｍｇ（選） に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/famotidine/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # ガスター錠１０ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="ガスター錠１０ｍｇ（選） に関するニュースは？">
-<strong>ガスター錠１０ｍｇ（選）</strong> には現在 <strong>8 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
+<strong>ガスター錠１０ｍｇ（選）</strong> には現在 <strong>9 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/famotidine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（8 件）
+## 関連ニュース（9 件）
 
 ### [「十二指腸潰瘍」が食後“2〜3時間”で痛む理由！『胃潰瘍』とは逆になる原因とは？ (2026年12月3日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBSFNEWFJFeW1vMmhHUUVQanZXa2pPTmZ3TE9BM3lBTzNyRlVrZHpOTFRUOTZYSEQtejB3SGtwLTNLaEllOGJickU4SU5VX0RmN0dWQmltXzdobFZiV3c?oc=5)
 
@@ -65,6 +65,16 @@ last_modified_at: 2026-12-03
 <span class="news-basis">対応：「十二指腸潰瘍」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE90dXY2eWk0elUyYlRBZXpOZVZHYm41NWtTVVFrWDRsdVpyVnJfY1VtVWFVemZGU2hZa1VmXzhKTFFtSmJjRVd0ekx2bjQtUmxNSEQ4RGhsZzJNMUdSekRn?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTFBWcW52a2M5aDI3TTRSZVdwem96Y3lpRDlzYVlZNmJNcFZsc2ZpdmszTFNXSmE0dldtQ0hsTUJUdWkwanZ5S1pWeW5VRTNHSURiS2NWbGdaeGV2RkhJTGhzUEktYWRabVIzTUkyQ1liMUtfM2dxbmw0RS1OSk0?oc=5)
+
+---
+
+### [オンコニックの逆流性食道炎薬、中国で販売承認](https://news.google.com/rss/articles/CBMigAFBVV95cUxOZE5weE1iamhhd3hfWUh6emsxaUo3c0NWenhTT1pPYVp0aEZiUHhFZVd6a2FZNUtlcTZEbExEVEppT3BqZENaOF9xNXpmQk9xRDdTY2F0UlJtRnNPdGFoTTd3RmlyREdLc0lEMHRCVnBkQW14YUlBNlBDRWUwWDc1dNIBlAFBVV95cUxPclljUU1HTVhVWTFGTnpwQlNTb1JZcGkxcmdDMGJ5aUpfeEtQWDAwR3dFbFhLeG5BR0szQzN0SXRtWFQ5LXNKdkF1clZyYXFPdXJXZG51TG5va1RZbFFZNmQtVUNXLUlCVElBd0xmTVRDR1hUUlRROUZaUUhvTnU1WW5zVVVYdXk1YXdSaVhCWXNWUE5P?oc=5)
+
+2026-11-30 <span class="news-indication-tag">食道炎</span>
+
+<span class="news-basis">対応：「食道炎」→ 既存の適応症</span>
+
+出典: [Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxOZE5weE1iamhhd3hfWUh6emsxaUo3c0NWenhTT1pPYVp0aEZiUHhFZVd6a2FZNUtlcTZEbExEVEppT3BqZENaOF9xNXpmQk9xRDdTY2F0UlJtRnNPdGFoTTd3RmlyREdLc0lEMHRCVnBkQW14YUlBNlBDRWUwWDc1dNIBlAFBVV95cUxPclljUU1HTVhVWTFGTnpwQlNTb1JZcGkxcmdDMGJ5aUpfeEtQWDAwR3dFbFhLeG5BR0szQzN0SXRtWFQ5LXNKdkF1clZyYXFPdXJXZG51TG5va1RZbFFZNmQtVUNXLUlCVElBd0xmTVRDR1hUUlRROUZaUUhvTnU1WW5zVVVYdXk1YXdSaVhCWXNWUE5P?oc=5)
 
 ---
 
