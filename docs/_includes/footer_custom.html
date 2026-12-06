@@ -1,3 +1,7 @@
+{%- comment -%} 2026-12-06（官網 session 要求）：藥物頁報告結尾連回官網 TxGNN 介紹頁；一般 <a href>、不加 nofollow、不加 utm、網址結尾要有斜線。 {%- endcomment -%}
+{%- if page.collection == "drugs" and page.layout != "id_redirect" %}
+<p class="yao-care-link yao-care-link-report">このレポートは TxGNN モデルにより生成されました。モデルとデータ手法の説明は<a href="https://www.yao.care/medical/txgnn/">yao.care 公式サイト</a>をご覧ください。</p>
+{%- endif %}
 {%- comment -%} 2026-10-27：藥物頁「相關新聞」回連。資料由 scripts/process_news.py 產生 _data/drug_news.json（只收有新聞的頁）。 {%- endcomment -%}
 {%- if page.collection == "drugs" and site.data.drug_news -%}
 {%- assign rel_news = site.data.drug_news[page.url] -%}
@@ -13,3 +17,6 @@
 </nav>
 {%- endif -%}
 {%- endif -%}
+
+{%- comment -%} 2026-12-06（官網 session 要求）：全站頁尾連回官網。 {%- endcomment -%}
+<p class="yao-care-link yao-care-link-footer"><a href="https://www.yao.care/medical/txgnn/">開発：藥提醒科技（yao.care）｜TxGNN と技術提携について</a></p>
