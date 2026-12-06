@@ -44,13 +44,13 @@ last_modified_at: 2026-12-06
 
 ## 関連ニュース（45 件）
 
-### [【闘病】乳腺炎だと思ったら乳首からどす黒い血…『乳がん』ステージ2Bで左胸を全摘（メディカルドック）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5ST08xSEtsTnhuR3V5T2FRcnBWSVpIeTNnM1h5S3plZ0lSeWhBY2o0YUpJS1VNWlcwNG9BVnhtVHppaFhwa0JaRFlJa1VaZ0doLTM5cDRETE50ZmtTMTFjOXBzRXZpNlllMjJTREhqbk9HWnowYnhFeURVdWNLQWs?oc=5)
+### [【闘病】乳腺炎だと思ったら乳首からどす黒い血…『乳がん』ステージ2Bで左胸を全摘(メディカルドック)](https://news.yahoo.co.jp/articles/5e1bd562a956f4e1db1b88095357cf6b04b0e49c?source=rss)
 
 2026-12-06 <span class="news-indication-tag">乳がん</span>
 
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5ST08xSEtsTnhuR3V5T2FRcnBWSVpIeTNnM1h5S3plZ0lSeWhBY2o0YUpJS1VNWlcwNG9BVnhtVHppaFhwa0JaRFlJa1VaZ0doLTM5cDRETE50ZmtTMTFjOXBzRXZpNlllMjJTREhqbk9HWnowYnhFeURVdWNLQWs?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNd2wycGVheElrd1JEaHlXbHlyQ3hab2lHc3JaQThkUWlLVE9zYVAxYWdmQVR1WFlLcUZ4SXNFbVh4MFhheENjUlpPbjhRNThLaUE4RDMzeFhlN2NGVERMYkhsUEpDNGYwQ0xzRnpBN2NsX3Q0dUU0SXcwZ3BSVUhob1g4dW50V0k5YVhEeVl3?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/5e1bd562a956f4e1db1b88095357cf6b04b0e49c?source=rss)
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/5e1bd562a956f4e1db1b88095357cf6b04b0e49c?source=rss)
 
 ---
 

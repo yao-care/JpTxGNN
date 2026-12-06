@@ -3,9 +3,9 @@ layout: default
 title: "アルツハイマー病 (Alzheimer disease) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "アルツハイマー病 (Alzheimer disease) に関する健康ニュース。ニュース 10 件、関連医薬品 1 件。"
+description: "アルツハイマー病 (Alzheimer disease) に関する健康ニュース。ニュース 11 件、関連医薬品 1 件。"
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # アルツハイマー病 (Alzheimer disease) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="アルツハイマー病 (Alzheimer disease) に関するニュースは？">
-<strong>アルツハイマー病 (Alzheimer disease)</strong> には現在 <strong>10 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>アルツハイマー病 (Alzheimer disease)</strong> には現在 <strong>11 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## 関連ニュース（10 件）
+## 関連ニュース（11 件）
 
 ### [「レム睡眠時間の増加」が心不全やアルツハイマー病など数十もの疾患リスクの低下に関連している](https://news.google.com/rss/articles/CBMifEFVX3lxTFBjTXlOY3pwNDZPWGt6VkxOVmpac2EzWWtnOGVhMm1WZ0UzUzhiSjdmN0NQOUtzU2RCTjZBaGRzaE55UHNHelFSQzJXOGZsX0p4ZjA1U3ltd29YMDdNV21qamVJa1Rwd3pOUks2SlBFZVZYR2RpN0p6cklUQk0?oc=5)
 
 2026-12-04
 
 出典: [GIGAZINE](https://news.google.com/rss/articles/CBMifEFVX3lxTFBjTXlOY3pwNDZPWGt6VkxOVmpac2EzWWtnOGVhMm1WZ0UzUzhiSjdmN0NQOUtzU2RCTjZBaGRzaE55UHNHelFSQzJXOGZsX0p4ZjA1U3ltd29YMDdNV21qamVJa1Rwd3pOUks2SlBFZVZYR2RpN0p6cklUQk0?oc=5)
+
+---
+
+### [アルツハイマー病と多発性硬化症、共通の仕組みから治療模索](https://news.google.com/rss/articles/CBMigAFBVV95cUxNNkFiZEdpUFMyemNOTnlUc3d2MVNQdVBoQnB0WUhDUm9jT1docF9zZVA2UHVkdUxsRzdmaDktU3BETHRRZ1c0U1RIYWJPR2FjemQ3MWpWclFBajZ4enRtM2hsb0xiOHd4Xzdzcjl2ZkM4c0d2Q1E4V0FCSnJQTW00ctIBlAFBVV95cUxQOVFmZlVXME1rSUpSS2s5dHBoTHpTcHNJYnpEeVk5aEg0a0FGNkhVdTRRNXJHLWpiNnVqczNGOXJ5emZ4YnVCUHlVQV96NjZzLTF0Z1FuTG1lV2FDOEdSZUlDVmhuMHNWXzVCV3VJT2JGLXZ3UjFlOUhQX2VCLXhpV1UyWnhSTzlCNmpYdzlhcVprTG1i?oc=5)
+
+2026-12-04
+
+出典: [Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxNNkFiZEdpUFMyemNOTnlUc3d2MVNQdVBoQnB0WUhDUm9jT1docF9zZVA2UHVkdUxsRzdmaDktU3BETHRRZ1c0U1RIYWJPR2FjemQ3MWpWclFBajZ4enRtM2hsb0xiOHd4Xzdzcjl2ZkM4c0d2Q1E4V0FCSnJQTW00ctIBlAFBVV95cUxQOVFmZlVXME1rSUpSS2s5dHBoTHpTcHNJYnpEeVk5aEg0a0FGNkhVdTRRNXJHLWpiNnVqczNGOXJ5emZ4YnVCUHlVQV96NjZzLTF0Z1FuTG1lV2FDOEdSZUlDVmhuMHNWXzVCV3VJT2JGLXZ3UjFlOUhQX2VCLXhpV1UyWnhSTzlCNmpYdzlhcVprTG1i?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Pembrolizumab に関するニュースは？">
-<strong>Pembrolizumab</strong> には現在 <strong>17 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>Pembrolizumab</strong> には現在 <strong>19 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/pembrolizumab/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（17 件）
+## 関連ニュース（19 件）
 
 ### [肺がん疑いで経過観察中に病変が増大、体への負担が少ない治療は手術？放射線療法？　がん電話相談から(産経新聞)](https://news.yahoo.co.jp/articles/56d12217c73b48dffc7543d363d932cac4c1ed34?source=rss)
 
@@ -70,6 +70,16 @@ last_modified_at: 2026-12-06
 <span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
 
 出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1seHB1LTJvUjlVUVFqZ0Z6NDBEdGJnbmdLaFM3TG1ocWNYRlctM2hCMWtLemxhZGxka25PODdXUjl5U0FxLXFQR3ZualFWNzBBaldB?oc=5)
+
+---
+
+### [肺がんステージ4、「治療をしなければ余命半年」から始まった治療と日本語教師の夢を叶えるまで](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMby05MDVONjVnMzlMY1UzczJQYlVZaFZHd3ZVemkzUHVnenpiSXVPTGp2bnBoeWswV0Y4Q0N5WjdTU3NlejQxMlBvZmotTEo0bVhj?oc=5)
+
+2026-12-04 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMby05MDVONjVnMzlMY1UzczJQYlVZaFZHd3ZVemkzUHVnenpiSXVPTGp2bnBoeWswV0Y4Q0N5WjdTU3NlejQxMlBvZmotTEo0bVhj?oc=5)
 
 ---
 
@@ -110,6 +120,16 @@ last_modified_at: 2026-12-06
 <span class="news-basis">対応：「皮膚がん」→ 既存の適応症</span>
 
 出典: [Infoseek](https://news.google.com/rss/articles/CBMid0FVX3lxTFBlaXhDbWNJejVTVDU3Uml6VnlTemZlTTlXZzFodHZfUGt3RmVDR2Zod2RiNTk4OWZpWmd1WUY4MHRKLWNDdjdxcnVSVDdBV2pMN2xtZGpjTWpOc2hYdk1Vak8teW5jNldmWm9hdjloLUczbktINkhj0gF8QVVfeXFMT04yRzBFVGliYzBjbEdRdkVUV2xGbHJrRURvME9jVjVaN3c0QzAxemdqbGE0bllpU3h1SFp3UWVLMzg3a3o0VDBzRFd3dng2UG8xNmJKbE1SMVRCYUVDZ0JhdGd2Q0JLb28yWWV0MEpwbjIzLWNoLVZaaVlzSg?oc=5)
+
+---
+
+### [特定の遺伝子変異をもつ肺がんの逐次治療法で初の第3相臨床試験 初回のオシメルチニブ単剤治療と比較して優越性は確認されず - Excite エキサイト](https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xUWtKWlA3dWczTENZRjExZnp0dmZuMkg3cU1rQlRCSkpiMzBLaVY2TWNpem12RWNlekNEQk1SXzRGdm1qSUJVNzJobm1YSURMQ1poSzU0ZjJFaWt4UTdWd1Nn?oc=5)
+
+2026-12-03 <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
+
+出典: [Excite エキサイト](https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xUWtKWlA3dWczTENZRjExZnp0dmZuMkg3cU1rQlRCSkpiMzBLaVY2TWNpem12RWNlekNEQk1SXzRGdm1qSUJVNzJobm1YSURMQ1poSzU0ZjJFaWt4UTdWd1Nn?oc=5)
 
 ---
 

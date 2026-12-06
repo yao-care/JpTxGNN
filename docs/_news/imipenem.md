@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Imipenem に関するニュースは？">
-<strong>Imipenem</strong> には現在 <strong>20 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>Imipenem</strong> には現在 <strong>29 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ last_modified_at: 2026-12-06
 <li>salmonellosis</li>
 <li>副鼻腔炎 (sinusitis)</li>
 <li>慢性副鼻腔炎 (chronic rhinosinusitis)</li>
-<li>typhoid fever</li>
+<li class="indication-matched">typhoid fever<span class="indication-tag">📰 腸チフス</span></li>
 <li>慢性篩骨洞炎 (chronic ethmoidal sinusitis)</li>
 <li>paranasal sinus neoplasm (disease)</li>
 <li>eosinophilia-myalgia syndrome</li>
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/imipenem/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（20 件）
+## 関連ニュース（29 件）
+
+### [腸チフス抗体検査の世界市場（2026年～2032年）、市場規模（迅速血清学的検査、タイフィドット検査、ウィダル検査）・分析レポートを発表](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBRQi1sZ3B1OU1wV3p0dzlUeVBuS3V5dDhyVkNRSldrZ3Q4aW1pbTN1c0VpTXpCZ0F4M2VuckRPQkZsbmVUbWo4cFdsdUNRUTQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">腸チフス</span>
+
+<span class="news-basis">対応：「腸チフス」→ 予測適応症「typhoid fever」（L5）</span>
+
+出典: [アットプレス](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBRQi1sZ3B1OU1wV3p0dzlUeVBuS3V5dDhyVkNRSldrZ3Q4aW1pbTN1c0VpTXpCZ0F4M2VuckRPQkZsbmVUbWo4cFdsdUNRUTQ?oc=5)
+
+---
 
 ### [日本副鼻腔拡張デバイス市場、2035年に3億4,480万米ドルへ拡大、CAGR 7.40％、低侵襲治療の普及と慢性副鼻腔炎患者の増加が市場成長を後押し](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5sRk9OZUVmejI4WnhlN01wRW5Hb1FSMkZPR2hwckRtX2dYVlgxMmdYc3NpYVEwX01vWWFOdVdkWldrWGptbDNv?oc=5)
 
@@ -73,6 +83,16 @@ last_modified_at: 2026-12-06
 
 ---
 
+### [抗リウマチ薬の副作用…咳、息切れ、発熱といった風邪症状に注意する｜高齢者の正しいクスリとの付き合い方](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zT0RfR0NaS0tDbFlOcUE3enY1aVpWZGlpYVZ2bko5MzRTS3drVHBsbWpOR2pCOEo4WmtZRzVTcEcxcXViSGsxcWpEMmRQZWxPVUh4SjgxdThyRWRuY3c1d2dUS3Rickhi?oc=5)
+
+2026-12-04 <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">リウマチ</span>
+
+<span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
+
+出典: [日刊ゲンダイDIGITAL](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zT0RfR0NaS0tDbFlOcUE3enY1aVpWZGlpYVZ2bko5MzRTS3drVHBsbWpOR2pCOEo4WmtZRzVTcEcxcXViSGsxcWpEMmRQZWxPVUh4SjgxdThyRWRuY3c1d2dUS3Rickhi?oc=5)
+
+---
+
 ### [3カ月以上も咳や痰、鼻炎症状が続いても、副鼻腔炎でも喘息でもなかった私](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JRjNYdC1lRUFxUGFoYllkR0JxcURNSEx4cV9OczdXTEhMM1BTX2Y3d0JubGhZeUJsSzNhMTgxTlhTZ2pDQ0lET1RmeUhaQW8?oc=5)
 
 2026-12-03 <span class="news-indication-tag">喘息</span> <span class="news-indication-tag">副鼻腔炎</span>
@@ -93,6 +113,36 @@ last_modified_at: 2026-12-06
 
 ---
 
+### [［女優 叶和貴子さん］関節リウマチ（３）舞台の合間 痛み止めの点滴](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdThjclpYSVJFZTVpN2RaUFoycm44YU9jdldNcElpclNSQVNQRTBVT2lmT0JuQTZQVmpiV2NMNmlBNEtaMUlKSGdKWVhOZ3B0RExCZWN5TzN1TWRqNEpLNVMxWUpWY1M2dXd5R09fU04wb0dDODNfQ1htbGZLTDBQZlVuSnJIRXBG?oc=5)
+
+2026-12-03 <span class="news-indication-tag">関節リウマチ</span>
+
+<span class="news-basis">対応：「関節リウマチ」→ 既存の適応症</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdThjclpYSVJFZTVpN2RaUFoycm44YU9jdldNcElpclNSQVNQRTBVT2lmT0JuQTZQVmpiV2NMNmlBNEtaMUlKSGdKWVhOZ3B0RExCZWN5TzN1TWRqNEpLNVMxWUpWY1M2dXd5R09fU04wb0dDODNfQ1htbGZLTDBQZlVuSnJIRXBG?oc=5)
+
+---
+
+### [［女優 叶和貴子さん］関節リウマチ（４）「声の仕事なら…」将来に光](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVEdkeF9ua0hZN3dSbU42cjdqSlNoMUlfS3NWcEpLcnREV3k4X0J1RWVRRUMtX1dvbng2ODFKaHNMZlZCSm5KcDFYTFZ3MWw1dThBN183TzZSVmtxYWkwNnZkSWx3Y0xoSjlKd3Y4anpsRzYzOElFWlgtX1BWYW1GM1ZqTnI3UEw2?oc=5)
+
+2026-12-03 <span class="news-indication-tag">関節リウマチ</span>
+
+<span class="news-basis">対応：「関節リウマチ」→ 既存の適応症</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVEdkeF9ua0hZN3dSbU42cjdqSlNoMUlfS3NWcEpLcnREV3k4X0J1RWVRRUMtX1dvbng2ODFKaHNMZlZCSm5KcDFYTFZ3MWw1dThBN183TzZSVmtxYWkwNnZkSWx3Y0xoSjlKd3Y4anpsRzYzOElFWlgtX1BWYW1GM1ZqTnI3UEw2?oc=5)
+
+---
+
+### [関節炎と皮膚炎に悩む５０代女性 「炎」との「縁」どう断ち切った？](https://news.google.com/rss/articles/CBMilgFBVV95cUxNXzA1MFNwdzF6MkZsekh6U2c2NkwxSVloNHEteEFuYnlxSG83VkdGbzhuS3ZFanNObEdrZUdIN2pMN09KZTAzUEFjMV9xM2V0aUZrN2JtVFZ6cWo0REFza0cyV2wwVmxBLVpMd2cwQlZQTDlOS0Qxa3RLeDBwcGMtall3Z3RkRFZNWHM5VTlESzFpWUNqVkE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">関節炎</span> <span class="news-indication-tag">皮膚炎</span>
+
+<span class="news-basis">対応：「関節炎」→ 既存の適応症</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxNXzA1MFNwdzF6MkZsekh6U2c2NkwxSVloNHEteEFuYnlxSG83VkdGbzhuS3ZFanNObEdrZUdIN2pMN09KZTAzUEFjMV9xM2V0aUZrN2JtVFZ6cWo0REFza0cyV2wwVmxBLVpMd2cwQlZQTDlOS0Qxa3RLeDBwcGMtall3Z3RkRFZNWHM5VTlESzFpWUNqVkE?oc=5)
+
+---
+
 ### [粘り気強い鼻水が…治療難しい好酸球性副鼻腔炎 鼻茸切除とステロイドで症状コントロール](https://news.google.com/rss/articles/CBMijwFBVV95cUxOeXdLOERlR0lQcm9TdkNMQXBLZHlpN1F5eFFhLVA0aWZHbDUybkNpbDhpMXlIcENpQ2x3dHRtOVM1VGlVOHp0VnVNYS1DeVc3bUtzVzM5OV9idkdwX1JMVl9WUXlKUVJXX3I0c0QzYkU5TV9SVW9NRWhkQzRMXzl3ZDBoODhXZ2E1aFRuUjgxMA?oc=5)
 
 2026-12-03 <span class="news-indication-tag">副鼻腔炎</span>
@@ -103,13 +153,13 @@ last_modified_at: 2026-12-06
 
 ---
 
-### [経口JAK阻害剤「ジセレカ(R)錠100 mg、同錠200 mg」の関節リウマチに係る適応の 承認条件（全例調査）解除について](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsejVEZW1BSi1OSEs5Wlg1bVo4eVBud1dSVGh3d1VDVWhfeGd2bDNJNGxnWWN0SEliSkJFRXZfYXk1SzFGTEQxR25jV0YzMlRKV1RuZTE5Rzl2TzRvS28wMmdLUVg?oc=5)
+### [経口JAK阻害剤「ジセレカ(R)錠100 mg、同錠200 mg」の関節リウマチに係る適応の 承認条件（全例調査）解除について](https://news.google.com/rss/articles/CBMiX0FVX3lxTE93REFjNlI2MVNqUExtNzc0S1dKdUlyZ3lseS1SYWJpZXRxaGVrM3hBQmxraF9BVjJYUjdMZ1pva25MQV92UG1OYlVjNDZFYWNObWFGYXE0U0tmaTNEME9v?oc=5)
 
 2026-12-03 <span class="news-indication-tag">関節リウマチ</span>
 
 <span class="news-basis">対応：「関節リウマチ」→ 既存の適応症</span>
 
-出典: [千葉テレビ放送](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsejVEZW1BSi1OSEs5Wlg1bVo4eVBud1dSVGh3d1VDVWhfeGd2bDNJNGxnWWN0SEliSkJFRXZfYXk1SzFGTEQxR25jV0YzMlRKV1RuZTE5Rzl2TzRvS28wMmdLUVg?oc=5) · [共同通信PRワイヤー](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CaFB3aFdkMjR2dHhtaEtaR25abWN5SW5hNnVEYlpxSzdIOGI5SU0tRS1oN1U1MTFHbExJTG4wcGlrQ0RTTUI1Z1NXUDBzSjlhUHJtYjFfNGJLcjg?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXU3pReTZfUlczMGFScXFiNVJscl9HdUJUQ25nWHFDX0tIWjN4QVExRHZuQ01ITDhoQ21UMHFOUE9xR0RKM1dobXVKZkJGcWEyZVRwVnVvSFYxRHFpdW9FeEdR?oc=5)
+出典: [千葉テレビ放送](https://news.google.com/rss/articles/CBMiX0FVX3lxTE93REFjNlI2MVNqUExtNzc0S1dKdUlyZ3lseS1SYWJpZXRxaGVrM3hBQmxraF9BVjJYUjdMZ1pva25MQV92UG1OYlVjNDZFYWNObWFGYXE0U0tmaTNEME9v?oc=5) · [共同通信PRワイヤー](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CaFB3aFdkMjR2dHhtaEtaR25abWN5SW5hNnVEYlpxSzdIOGI5SU0tRS1oN1U1MTFHbExJTG4wcGlrQ0RTTUI1Z1NXUDBzSjlhUHJtYjFfNGJLcjg?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXU3pReTZfUlczMGFScXFiNVJscl9HdUJUQ25nWHFDX0tIWjN4QVExRHZuQ01ITDhoQ21UMHFOUE9xR0RKM1dobXVKZkJGcWEyZVRwVnVvSFYxRHFpdW9FeEdR?oc=5)
 
 ---
 
@@ -120,6 +170,36 @@ last_modified_at: 2026-12-06
 <span class="news-basis">対応：「副鼻腔炎」→ 予測適応症「副鼻腔炎 (sinusitis)」（L5）</span>
 
 出典: [Laodong.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQVmJhVzZ1VUhIaWFneTFwWEg5UEdGRkhPeXF6S2hpSWczeEgyaXU1SWxPbk9wZGZjS1QyYmZKX21EVDFvSkI5dEZ3dmVqV3FFOUFXLVBPRmlUTjRzX2VsNnJTc1Z2WllrOThzbFJFclZiZEk2UWtCT19sOXZwZ2dRYWgyS2ZQakNVcjU3R04tZnNwY1VVZl9GQTlfdG0?oc=5)
+
+---
+
+### [乾癬性関節炎がテーマ｜患者・家族向け無料オンライン講演会「第2回インスパイアセミナー」を2027年2月27日（土）に開催 - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE5SQ2lkVlFOdld3amxrNnZDd1B5VnJBMkYyYjRYMS13bThONTRsRU42VlJxenFtSGtZdVNMbjNRcEhzWFFkbEl4V1RvdlZUVEtUeWJvOTZ3SVRmeW5tSVcxdzRVUXpqS2dUbUE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">関節炎</span> <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">対応：「関節炎」→ 既存の適応症</span>
+
+出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE5SQ2lkVlFOdld3amxrNnZDd1B5VnJBMkYyYjRYMS13bThONTRsRU42VlJxenFtSGtZdVNMbjNRcEhzWFFkbEl4V1RvdlZUVEtUeWJvOTZ3SVRmeW5tSVcxdzRVUXpqS2dUbUE?oc=5)
+
+---
+
+### [乾癬性関節炎がテーマの第2回インスパイアセミナー、2027年2月開催 - Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9rT3pmcnRMUEhOOHM4ZXZkZzZIQmlIeEZVUUhhVnN6MnBTdHMwLWhyZkxhSkgyWS1FNlZwOHhhcERZT3lNNUVj?oc=5)
+
+2026-12-03 <span class="news-indication-tag">関節炎</span> <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">対応：「関節炎」→ 既存の適応症</span>
+
+出典: [Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9rT3pmcnRMUEhOOHM4ZXZkZzZIQmlIeEZVUUhhVnN6MnBTdHMwLWhyZkxhSkgyWS1FNlZwOHhhcERZT3lNNUVj?oc=5)
+
+---
+
+### [Highmark、ペンシルベニア州の対象患者にSetPointの関節リウマチ治療システムを適用](https://news.google.com/rss/articles/CBMioAFBVV95cUxQMzJFaWw4VXVVZnpzNDN4enQydHRnUkdSUjlkaUdaUkJsc0tGUHRSTGpRZnhuSkxwR3lnMlY2aEEzalA0UFktVUdtYXIzc2NFaXdwMF9UZmJYYkYyNHRDLV9RdnBGMGxHZ1pJV1dHbU5rWnZFMHRlWDlCSkhwUVNiWGFWbUlrcHNhaE5oamtMTkpPOXpqdlJDTzVtRnZGbXpw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">関節リウマチ</span>
+
+<span class="news-basis">対応：「関節リウマチ」→ 既存の適応症</span>
+
+出典: [Securities.io](https://news.google.com/rss/articles/CBMioAFBVV95cUxQMzJFaWw4VXVVZnpzNDN4enQydHRnUkdSUjlkaUdaUkJsc0tGUHRSTGpRZnhuSkxwR3lnMlY2aEEzalA0UFktVUdtYXIzc2NFaXdwMF9UZmJYYkYyNHRDLV9RdnBGMGxHZ1pJV1dHbU5rWnZFMHRlWDlCSkhwUVNiWGFWbUlrcHNhaE5oamtMTkpPOXpqdlJDTzVtRnZGbXpw?oc=5)
 
 ---
 
@@ -150,6 +230,16 @@ last_modified_at: 2026-12-06
 <span class="news-basis">対応：「敗血症」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTFBiMUs1Y05NZ2twUHYxNFVzQXNFOFRGUlJsbHdlY3VwLU8zdlJKUmNYME1icWpNMVJMSTQzb3RWelVjeGxUcUF0TmdNUTZ1cDItRzBCT3huTkVyMDJqX1dLRTZSbjE0NFdSb3M1bzlubTFKNTJlYjVjVTRMTUNWQQ?oc=5)
+
+---
+
+### [関節炎を抑える新たな化合物を発見](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZUtoUTBjS2drUFhyVzNjLTh1bGQ4dWd3c2pjV2RUU3FGYUE4ZEhLcTJ0d3F2bEVHZFRpaUxxWVhhNWwzTW1OYUJGU3J1QlFoMjFsM1VRVjBEOUo0UWllZnNmMmJ4RFhwN01JOFhEYUk0SW92OWhjRlJ0LTlaNkQ5VS1sQnM1Unkw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">関節炎</span>
+
+<span class="news-basis">対応：「関節炎」→ 既存の適応症</span>
+
+出典: [北海道新聞デジタル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZUtoUTBjS2drUFhyVzNjLTh1bGQ4dWd3c2pjV2RUU3FGYUE4ZEhLcTJ0d3F2bEVHZFRpaUxxWVhhNWwzTW1OYUJGU3J1QlFoMjFsM1VRVjBEOUo0UWllZnNmMmJ4RFhwN01JOFhEYUk0SW92OWhjRlJ0LTlaNkQ5VS1sQnM1Unkw?oc=5)
 
 ---
 
@@ -219,7 +309,7 @@ last_modified_at: 2026-12-06
 
 <span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1BSWtiZHlaUW1UaDRJbE5LSkRCcTdlZEd3blkya2ZxblVqTDRfYnZPQVdUSlgtZGcyZWNKQVRqZ2VmaDBncl9uUDF0b0dHR1dRU1RwRzc3YnZaSHdpT3FicXp0S296RXlPanRLWWNzZHp0djZNR0d2ZjJndmVlVUU?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTWVkSnBZc0w4N1ZJQ3B0RjI1b2FoNFc2YkFLTS1la0hXNnd5NVNtQjNxWERBS0Y2c1dOelVnTWNIWHNwZlFBMnJFVmc4QlJkMXVKaUxQcHZWNk5MVTE4VDJDRzQySmpsZFNweTJLS2tJdmhNRlY0TkRsd2F6YTQ3N2t6RXlxbElVLTVWU0x3?oc=5)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1BSWtiZHlaUW1UaDRJbE5LSkRCcTdlZEd3blkya2ZxblVqTDRfYnZPQVdUSlgtZGcyZWNKQVRqZ2VmaDBncl9uUDF0b0dHR1dRU1RwRzc3YnZaSHdpT3FicXp0S296RXlPanRLWWNzZHp0djZNR0d2ZjJndmVlVUU?oc=5)
 
 ---
 

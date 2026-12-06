@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Salbutamol に関するニュースは？">
-<strong>Salbutamol</strong> には現在 <strong>26 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
+<strong>Salbutamol</strong> には現在 <strong>28 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（26 件）
+## 関連ニュース（28 件）
 
 ### [劇症型心筋炎を合併したデング熱。](https://news.google.com/rss/articles/CBMie0FVX3lxTE92am5iMVRjVDA1RGJXWDdhS1ZwUERRek9LajJEYUVscWQ1WkVkbU9MekFKcktiOTZsTTN4OTVaaWZiZVVtMGRNLUF3Z0I4cm04QkN3VFdwTzE2Z2RKQnhuTEtKSURSZl9mZXMzM2NVZXoyaXVUTkVvcnppMA?oc=5)
 
@@ -49,6 +49,16 @@ last_modified_at: 2026-12-06
 <span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE92am5iMVRjVDA1RGJXWDdhS1ZwUERRek9LajJEYUVscWQ1WkVkbU9MekFKcktiOTZsTTN4OTVaaWZiZVVtMGRNLUF3Z0I4cm04QkN3VFdwTzE2Z2RKQnhuTEtKSURSZl9mZXMzM2NVZXoyaXVUTkVvcnppMA?oc=5)
+
+---
+
+### [だから精神科を受診する人が増えた…2000年代に製薬企業が仕掛けた｢鬱は心の風邪｣キャンペーンの功罪 - PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5oc0FCenpZT0psR29zY2VFdFgxeGhPdEQ3dUw1LTZQSUpiUlVwMkVaeHN0cm1fOTdqRDI4WWJYR2pBcEowOTl4cWVMVVRZcTdwQnlEYXBMSGE?oc=5)
+
+2026-12-06 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
+
+出典: [PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5oc0FCenpZT0psR29zY2VFdFgxeGhPdEQ3dUw1LTZQSUpiUlVwMkVaeHN0cm1fOTdqRDI4WWJYR2pBcEowOTl4cWVMVVRZcTdwQnlEYXBMSGE?oc=5)
 
 ---
 
@@ -69,6 +79,16 @@ last_modified_at: 2026-12-06
 <span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
 
 出典: [週刊女性PRIME](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMQjV1U0Y0c0NrTXhyWjA4QlhBWFp0NDZTZGhIQzdMTndNb3R3UEo0LWNld25PVVV2ajd0QnlYSkN2M2tZX0RiUzFVd0J0eHlwcUhWR2h5VE1PWllY?oc=5)
+
+---
+
+### [抗リウマチ薬の副作用…咳、息切れ、発熱といった風邪症状に注意する｜高齢者の正しいクスリとの付き合い方](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zT0RfR0NaS0tDbFlOcUE3enY1aVpWZGlpYVZ2bko5MzRTS3drVHBsbWpOR2pCOEo4WmtZRzVTcEcxcXViSGsxcWpEMmRQZWxPVUh4SjgxdThyRWRuY3c1d2dUS3Rickhi?oc=5)
+
+2026-12-04 <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">リウマチ</span>
+
+<span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
+
+出典: [日刊ゲンダイDIGITAL](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zT0RfR0NaS0tDbFlOcUE3enY1aVpWZGlpYVZ2bko5MzRTS3drVHBsbWpOR2pCOEo4WmtZRzVTcEcxcXViSGsxcWpEMmRQZWxPVUh4SjgxdThyRWRuY3c1d2dUS3Rickhi?oc=5)
 
 ---
 

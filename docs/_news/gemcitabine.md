@@ -42,13 +42,13 @@ last_modified_at: 2026-12-06
 
 ## 関連ニュース（50 件）
 
-### [【闘病】乳腺炎だと思ったら乳首からどす黒い血…『乳がん』ステージ2Bで左胸を全摘（メディカルドック）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5ST08xSEtsTnhuR3V5T2FRcnBWSVpIeTNnM1h5S3plZ0lSeWhBY2o0YUpJS1VNWlcwNG9BVnhtVHppaFhwa0JaRFlJa1VaZ0doLTM5cDRETE50ZmtTMTFjOXBzRXZpNlllMjJTREhqbk9HWnowYnhFeURVdWNLQWs?oc=5)
+### [【闘病】乳腺炎だと思ったら乳首からどす黒い血…『乳がん』ステージ2Bで左胸を全摘(メディカルドック)](https://news.yahoo.co.jp/articles/5e1bd562a956f4e1db1b88095357cf6b04b0e49c?source=rss)
 
 2026-12-06 <span class="news-indication-tag">乳がん</span>
 
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5ST08xSEtsTnhuR3V5T2FRcnBWSVpIeTNnM1h5S3plZ0lSeWhBY2o0YUpJS1VNWlcwNG9BVnhtVHppaFhwa0JaRFlJa1VaZ0doLTM5cDRETE50ZmtTMTFjOXBzRXZpNlllMjJTREhqbk9HWnowYnhFeURVdWNLQWs?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNd2wycGVheElrd1JEaHlXbHlyQ3hab2lHc3JaQThkUWlLVE9zYVAxYWdmQVR1WFlLcUZ4SXNFbVh4MFhheENjUlpPbjhRNThLaUE4RDMzeFhlN2NGVERMYkhsUEpDNGYwQ0xzRnpBN2NsX3Q0dUU0SXcwZ3BSVUhob1g4dW50V0k5YVhEeVl3?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/5e1bd562a956f4e1db1b88095357cf6b04b0e49c?source=rss)
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/5e1bd562a956f4e1db1b88095357cf6b04b0e49c?source=rss)
 
 ---
 
@@ -262,6 +262,16 @@ last_modified_at: 2026-12-06
 
 ---
 
+### [肺がんステージ4、「治療をしなければ余命半年」から始まった治療と日本語教師の夢を叶えるまで](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMby05MDVONjVnMzlMY1UzczJQYlVZaFZHd3ZVemkzUHVnenpiSXVPTGp2bnBoeWswV0Y4Q0N5WjdTU3NlejQxMlBvZmotTEo0bVhj?oc=5)
+
+2026-12-04 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMby05MDVONjVnMzlMY1UzczJQYlVZaFZHd3ZVemkzUHVnenpiSXVPTGp2bnBoeWswV0Y4Q0N5WjdTU3NlejQxMlBvZmotTEo0bVhj?oc=5)
+
+---
+
 ### [遺伝性乳がんで着床前診断を申請 大阪府の女性、学会が審査へ - Excite エキサイト](https://news.google.com/rss/articles/CBMicEFVX3lxTFBmdlk3alVsN0J3eVZaMzMtSXl6WEVTSFB4dnVGY0QxYWV4WjNBMi13OWtKSFNMTXVVWGZGTnNHY3BrM0E0YmJiUEw0TUhSV3Foc3B6OE9COW9kV2twZkIwcXdYaHpLRDQtM2dRNWRaQ18?oc=5)
 
 2026-12-04 <span class="news-indication-tag">乳がん</span>
@@ -452,6 +462,16 @@ last_modified_at: 2026-12-06
 
 ---
 
+### [特定の遺伝子変異をもつ肺がんの逐次治療法で初の第3相臨床試験 初回のオシメルチニブ単剤治療と比較して優越性は確認されず - Excite エキサイト](https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xUWtKWlA3dWczTENZRjExZnp0dmZuMkg3cU1rQlRCSkpiMzBLaVY2TWNpem12RWNlekNEQk1SXzRGdm1qSUJVNzJobm1YSURMQ1poSzU0ZjJFaWt4UTdWd1Nn?oc=5)
+
+2026-12-03 <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
+
+出典: [Excite エキサイト](https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xUWtKWlA3dWczTENZRjExZnp0dmZuMkg3cU1rQlRCSkpiMzBLaVY2TWNpem12RWNlekNEQk1SXzRGdm1qSUJVNzJobm1YSURMQ1poSzU0ZjJFaWt4UTdWd1Nn?oc=5)
+
+---
+
 ### [特定の遺伝子変異をもつ肺がんの逐次治療法で初の第3相臨床試験 初回のオシメルチニブ単剤治療と比較して優越性は確認されず](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1wLWN2VC05ajBzX2JkTTctbXlVM3E4VnpIWURoczk1RF9SVWlvaG5naG0tRFkwaVBualQ3SGtncEFUaEh1c21QWUQwNWticW8?oc=5)
 
 2026-12-03 <span class="news-indication-tag">肺がん</span>
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-06
 <span class="news-basis">対応：「乳がん」→ 既存の適応症；「卵巣がん」→ 既存の適応症</span>
 
 出典: [現代ビジネス](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iUXF0LUk1ZDFUaXVTcUM2NkRraXNYamZxTG9SRFBYZlUwdjRKa0lpUkZCZndUcXZvU2R5N1pqaGJuVlZVamcxcDBrM3lEeE0?oc=5)
-
----
-
-### [交感神経は「細胞外小胞」を介して乳がん細胞の転移関連形質を高める― 神経とがんをつなぐ新たな情報伝達機構を解明](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9uU1VHbHAxV0hYVDZkNGt3OTk4SklVUGt2ZnU2ZDhFNGpnazRsZ3VsTnM3VjIzaWs4UTFuLVZmcDZYM0ZIeWpiYjJaT0xsZXJhazNIUA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [河北新報オンライン](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9uU1VHbHAxV0hYVDZkNGt3OTk4SklVUGt2ZnU2ZDhFNGpnazRsZ3VsTnM3VjIzaWs4UTFuLVZmcDZYM0ZIeWpiYjJaT0xsZXJhazNIUA?oc=5)
-
----
-
-### [がん患者、特に乳がん患者にとって良いとされる食品トップ10。これらの食品は、患者の食事に取り入れるべきです。](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbjJtX1NfaGxaWG9BRVdJdXE5eU1JSC1kemhRbnd4cWVWT0hhZlZ3ZnUzcUN2Q002Tl9QRUJ4NFhnWFRYN2FRZGF3Rlo5UzhqamhaQy1qcFBybVQzc3BXbUU3SHU0am8wQ0lVa2FKM1VuUnBGWE00TVFTSHVrUkEtNGlsSXBpeS1wZTZxTnpTM2Z6d2MxMmpvTHE4dktRLUxHX0pTdTYzVmdtRm4tVmxraWpRcmM2T1NwRzdLaUthYS1rdw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbjJtX1NfaGxaWG9BRVdJdXE5eU1JSC1kemhRbnd4cWVWT0hhZlZ3ZnUzcUN2Q002Tl9QRUJ4NFhnWFRYN2FRZGF3Rlo5UzhqamhaQy1qcFBybVQzc3BXbUU3SHU0am8wQ0lVa2FKM1VuUnBGWE00TVFTSHVrUkEtNGlsSXBpeS1wZTZxTnpTM2Z6d2MxMmpvTHE4dktRLUxHX0pTdTYzVmdtRm4tVmxraWpRcmM2T1NwRzdLaUthYS1rdw?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="ラグノスＮＦ経口ゼリー分包１２ｇ　５４．１６７％ に関するニュースは？">
-<strong>ラグノスＮＦ経口ゼリー分包１２ｇ　５４．１６７％</strong> には現在 <strong>1 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
+<strong>ラグノスＮＦ経口ゼリー分包１２ｇ　５４．１６７％</strong> には現在 <strong>2 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ last_modified_at: 2026-12-06
 <li class="indication-matched">nephrolithiasis<span class="indication-tag">📰 腎結石</span></li>
 <li>obstructive jaundice</li>
 <li>bile duct disease</li>
-<li>biliary tract disease</li>
+<li class="indication-matched">biliary tract disease<span class="indication-tag">📰 胆道疾患</span></li>
 <li>hyperphosphatemia (disease)</li>
 <li>exercise-induced malignant hyperthermia</li>
 <li>bile duct neoplasm</li>
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（1 件）
+## 関連ニュース（2 件）
+
+### [消化器疾患および肝胆道疾患に対する革新的な治療法の開発。](https://news.google.com/rss/articles/CBMiggFBVV95cUxOVVJEOThrMS00SktXNEg0ZUo0UDdwLVZJb1hlMlRZOUo4N0NNQUZlNk1KamM1a2NEbVZDMFpRQ3kxR05wV3gwN1ZlSTBVeFpoREVRTmVTNDRzQWtFSUNwQjlwZGljRk9BSFkwVkhtMTdVeGNnWkppVmZJTjI1OG5kQVBB?oc=5)
+
+2026-12-06 <span class="news-indication-tag">胆道疾患</span>
+
+<span class="news-basis">対応：「胆道疾患」→ 予測適応症「biliary tract disease」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiggFBVV95cUxOVVJEOThrMS00SktXNEg0ZUo0UDdwLVZJb1hlMlRZOUo4N0NNQUZlNk1KamM1a2NEbVZDMFpRQ3kxR05wV3gwN1ZlSTBVeFpoREVRTmVTNDRzQWtFSUNwQjlwZGljRk9BSFkwVkhtMTdVeGNnWkppVmZJTjI1OG5kQVBB?oc=5)
+
+---
 
 ### [新たな研究により、腎結石の再発を防ぐことができる簡単な習慣が明らかになった。](https://news.google.com/rss/articles/CBMimwFBVV95cUxNUW5vVFU0VXQ5VU9VZkhiR0N0aHZOQ29YTmhYY2JkZ3cyZU5HbnoyUnFDQUxhcUx0cnRadFlDYmhkS05jZWczSGoxMnBKeGFxMVRvVDlrMEhDMldaOTRvNURjZ3ZLVE44aGJReVNsbmREUzh0MVdsTlRZbnRqdHRJMFdvaUxwU0RjRjV2U0p4Qjg4aWpVbFRpb0tPSQ?oc=5)
 

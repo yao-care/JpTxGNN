@@ -32,6 +32,14 @@ last_modified_at: 2026-12-06
 
 ## 関連ニュース（50 件）
 
+### [全国の高齢者に対し、約1万5000回分のインフルエンザワクチンが無料で接種された。](https://news.google.com/rss/articles/CBMiowFBVV95cUxPc0tyd3Qxam5PLXp3TWkwNFdpMHJuZzhJTjZaUmpnaG9Qb3B2Z3hnVWllMVRTOXl2OFVlZ1dOSHpIVWVZUkxWTnFDemZxenpKbmdDWGVkVkF1allDRDBZYTVtM3NLSzhwUzEzWXhTY2RpMTBneW12VEhkMVB5Y05KS0pEVzhMVmRIZFEwSVJ6TTJWTk9rNk94S2hfblBSa0lwcERz?oc=5)
+
+2026-12-06
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxPc0tyd3Qxam5PLXp3TWkwNFdpMHJuZzhJTjZaUmpnaG9Qb3B2Z3hnVWllMVRTOXl2OFVlZ1dOSHpIVWVZUkxWTnFDemZxenpKbmdDWGVkVkF1allDRDBZYTVtM3NLSzhwUzEzWXhTY2RpMTBneW12VEhkMVB5Y05KS0pEVzhMVmRIZFEwSVJ6TTJWTk9rNk94S2hfblBSa0lwcERz?oc=5)
+
+---
+
 ### [近所の病院は「インフルエンザの予防接種」が“4500円”なのに、ママ友に「ウチの近所は3000円だよ」と聞き驚き！ なぜ“同じワクチン”なのに「1500円も違う」のでしょうか？ 医療機関によって異なる理由(ファイナンシャルフィールド)](https://news.yahoo.co.jp/articles/8cddf98b62c0e47c6b50f3000c6476305378a601?source=rss)
 
 2026-12-06
@@ -45,6 +53,14 @@ last_modified_at: 2026-12-06
 2026-12-06
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTE5UMFpYODg5aUhSUDl1d05MNjVnZGVWR3hOVEdiR3FFNjU0NTFOYWoxeHdpNlpyZ1J0ZnB6b0tQQkRJdVZ0akdlMWNtTnRxYVdPN2d6TzJXSkloQnZjczI4d1QwUzZYYXREZ2s1ZFFHVTZBSkt6dkFQMQ?oc=5)
+
+---
+
+### [インフルエンザに負けない「免疫力」で見逃せない3つのこと、こじらせないための基礎知識｜人生100年時代の歩き方](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1La2dVQUFnUGJtem1hbmpGaFEwYzJGS2JuNzRfemtOVDM0M1VWcVRlXzBLWnlNZ04wcDR3dzl4WUl4cWpla3o1VmdSRTlua2VNRnpFay1tbk11QU0tZVhVVi1zV1ZUeUZX?oc=5)
+
+2026-12-05
+
+出典: [日刊ゲンダイDIGITAL](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1La2dVQUFnUGJtem1hbmpGaFEwYzJGS2JuNzRfemtOVDM0M1VWcVRlXzBLWnlNZ04wcDR3dzl4WUl4cWpla3o1VmdSRTlua2VNRnpFay1tbk11QU0tZVhVVi1zV1ZUeUZX?oc=5)
 
 ---
 
@@ -413,22 +429,6 @@ last_modified_at: 2026-12-06
 2026-11-16
 
 出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiekFVX3lxTE1nZUxwYUxtTVlKcGJ4aTlYeGRTbmprRjJ4NzA0V1dvVm9wcmZtMlNjUmo5QXVCMzZnaEtJUUJqbGhOSXU4dm1ldC1TYnFqTm9sZnBhR1h6VGVoS3dicGh1YXhuQ0luOTRudWQwQ1hidzZnbEpwQ0V1Skh30gF_QVVfeXFMTncwdFJrWEZJMTROSzhJTFotNVB4SW9yMU0wLUwyWFJtcjJWdUNmOE16emxkZEllaGVJYkRjMEl3YXBMcTgwMmtnWWVhdUdQNzROcWR4cGlJeXBLZ3NkbWNnZUU4ZVJxVXNoWWFxQWpLLWtoOWFMRTRsVERuQ2M2WQ?oc=5)
-
----
-
-### [抗インフルエンザ薬の使い分け、耐性リスクは？](https://news.google.com/rss/articles/CBMif0FVX3lxTE5QNHBEelpRVy1admhWNGtJZ1Zhc3JyU2RubXNnNFJwUjNsbkxOUjJ1Zy1jMXlJeW1KVVh2M0MtVHJLT05MSFFUam9Kd1RZS083cTYxVnFJcFhON2VrZ01nVHlnc0t3eVNxUlB3aXl2elp0bVJGdUcyckRzV2Nsa1k?oc=5)
-
-2026-11-16
-
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMif0FVX3lxTE5QNHBEelpRVy1admhWNGtJZ1Zhc3JyU2RubXNnNFJwUjNsbkxOUjJ1Zy1jMXlJeW1KVVh2M0MtVHJLT05MSFFUam9Kd1RZS083cTYxVnFJcFhON2VrZ01nVHlnc0t3eVNxUlB3aXl2elp0bVJGdUcyckRzV2Nsa1k?oc=5)
-
----
-
-### [インフルエンザ感染者が2週ぶりに増加に転じる あわら市と坂井市も注意報レベル上回る 丹南が最多 福井](https://news.google.com/rss/articles/CBMiTkFVX3lxTE0xeXhXNVh1c1FicFhWN2NPWlVzd3Z0RDNXMkdBUmhCMC1JV2pEVWdGWFZsc2JFSjduREtYYU5PejZLSHdOQURTS0gzZjhrUQ?oc=5)
-
-2026-11-11
-
-出典: [FNNプライムオンライン](https://news.google.com/rss/articles/CBMiTkFVX3lxTE0xeXhXNVh1c1FicFhWN2NPWlVzd3Z0RDNXMkdBUmhCMC1JV2pEVWdGWFZsc2JFSjduREtYYU5PejZLSHdOQURTS0gzZjhrUQ?oc=5)
 
 ---
 

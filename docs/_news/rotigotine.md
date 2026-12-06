@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Rotigotine に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-06
 ---
 
 # Rotigotine 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Rotigotine に関するニュースは？">
-<strong>Rotigotine</strong> には現在 <strong>7 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Rotigotine</strong> には現在 <strong>8 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/rotigotine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（7 件）
+## 関連ニュース（8 件）
+
+### [「ふつうって何？」パーキンソン病と診断され絶望する妻を救った、70歳の夫の言葉 - @DIME アットダイム](https://news.google.com/rss/articles/CBMiREFVX3lxTE4yUl9Pa1NHbmI2YzNwcXNnRXFJWlRZVllIbl9ueHdXa1Qxc0M5WDJwZGpVNHExUTFoVm1BWno5MWJqazYw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">パーキンソン病</span>
+
+<span class="news-basis">対応：「パーキンソン病」→ 既存の適応症</span>
+
+出典: [@DIME アットダイム](https://news.google.com/rss/articles/CBMiREFVX3lxTE4yUl9Pa1NHbmI2YzNwcXNnRXFJWlRZVllIbl9ueHdXa1Qxc0M5WDJwZGpVNHExUTFoVm1BWno5MWJqazYw?oc=5)
+
+---
 
 ### [ネアンデルタール人のDNAが現代人の脳にもたらす意外なメリット、統合失調症リスクが低下（ナショナル ジオグラフィック日本版）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1ST0pNbm9GbWM4dUhWNVdudWNkeUlSY3kyZGNKM3o1SUNacVc5YXhtWTBEZHpoc2FCbEpiZ0tKUzBvSDB3V05DTXBsRjZlSVlxN0o1VS15YUo1aXpuMWJ6ZzZoRWZmWlA1eXdUMlRnanNzSGVyc0xXaXF3NTNCazg?oc=5)
 

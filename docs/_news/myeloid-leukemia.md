@@ -3,9 +3,9 @@ layout: default
 title: "白血病 (myeloid leukemia) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "白血病 (myeloid leukemia) に関する健康ニュース。ニュース 2 件、関連医薬品 11 件。"
+description: "白血病 (myeloid leukemia) に関する健康ニュース。ニュース 4 件、関連医薬品 11 件。"
 permalink: /news/myeloid-leukemia/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # 白血病 (myeloid leukemia) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="白血病 (myeloid leukemia) に関するニュースは？">
-<strong>白血病 (myeloid leukemia)</strong> には現在 <strong>2 件</strong>の関連ニュースと 11 件の関連医薬品があります。
+<strong>白血病 (myeloid leukemia)</strong> には現在 <strong>4 件</strong>の関連ニュースと 11 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -47,13 +47,29 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## 関連ニュース（2 件）
+## 関連ニュース（4 件）
 
-### [【闘病】「明日は目が覚めませんように」…青アザと鼻血から始まった『急性リンパ性白血病』(メディカルドック)](https://news.yahoo.co.jp/articles/3a0ba4f163a7989e6784c8cef5fb605fbceef104?source=rss)
+### [【闘病】「明日は目が覚めませんように」…青アザと鼻血から始まった『急性リンパ性白血病』（メディカルドック）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRmpHY3l2Y0lGcGthRms3WXlhaFZneXljM1VNb041X0hZN0h4UVZNWjIwYmhabnJpcHZPQmkyZnZfZXVFZUlBN1hYczdkNjlSLV8zVVhGMTlqNlUyVUE3T0FXM1F0YXJpZ3YwRFRRc0YxVVJlak9MRjJ2WFFhV1Q5bHJGdExYS2RC?oc=5)
 
 2026-12-05
 
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/3a0ba4f163a7989e6784c8cef5fb605fbceef104?source=rss)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRmpHY3l2Y0lGcGthRms3WXlhaFZneXljM1VNb041X0hZN0h4UVZNWjIwYmhabnJpcHZPQmkyZnZfZXVFZUlBN1hYczdkNjlSLV8zVVhGMTlqNlUyVUE3T0FXM1F0YXJpZ3YwRFRRc0YxVVJlak9MRjJ2WFFhV1Q5bHJGdExYS2RC?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxQdUN1b1Utb09Ia2JkR3pnR1RQbEFXVVpNejVIMlJPcno5U013MXJEdi1idDRkU3dUZU9iX0xIc2Vqc0Z0RVI3dW4tc1BLV3BRdzA3MEpybUJ3bjBUTVEyaGxlLXp0WVNSOHd2NjFBMzBuTVNiU3ZGWlEwODV5WFpwaGEyX21ZZnMwZDNfaWpR?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/3a0ba4f163a7989e6784c8cef5fb605fbceef104?source=rss)
+
+---
+
+### [「血液がんと闘病中」のジンソン、妻の転落事故を遅れて知った 「髪を6針縫う」 [チョン・ヒョンム計画4★夜TV]](https://news.google.com/rss/articles/CBMihAFBVV95cUxQVjBBZGpFeHE2OGFKbVJGNmc2SFQwUUlJQV9oLTR1Qm4tbU9OcEtLblJ0SmQyeGxmS2k2Uk53Y2RlY1p5V3ZYNzNUaUxUOFVSSDVGTU5WNEpwZlNjaDdhZ3VreWVFZ3ZoVzhQdG54OV96MDFlN2JHaFR0YURjc1gtTFNMVEI?oc=5)
+
+2026-12-04
+
+出典: [스타뉴스](https://news.google.com/rss/articles/CBMihAFBVV95cUxQVjBBZGpFeHE2OGFKbVJGNmc2SFQwUUlJQV9oLTR1Qm4tbU9OcEtLblJ0SmQyeGxmS2k2Uk53Y2RlY1p5V3ZYNzNUaUxUOFVSSDVGTU5WNEpwZlNjaDdhZ3VreWVFZ3ZoVzhQdG54OV96MDFlN2JHaFR0YURjc1gtTFNMVEI?oc=5)
+
+---
+
+### [ジンソン、血液がんと闘病中に妻まで転落事故に遭い「頭だけ六針縫った」 [チョン・ヒョンム計画4 星々TV]](https://news.google.com/rss/articles/CBMihAFBVV95cUxQTHlqQ2hacERBTktsMGdUVFA1ckc4S1JGU0VtakJjMU9rOVFJSF95R09ERFNLZDdDNDRkcTN0N1FpUV9IbnN0UERFT3dwanhWT3ZIdXdoR1gyUS1MWS1VdXZTSm82Z2t4bllNOVAwYTc1dnB6TkhSNzB6QUs0WUg3Z2RWLXg?oc=5)
+
+2026-12-04
+
+出典: [스타뉴스](https://news.google.com/rss/articles/CBMihAFBVV95cUxQTHlqQ2hacERBTktsMGdUVFA1ckc4S1JGU0VtakJjMU9rOVFJSF95R09ERFNLZDdDNDRkcTN0N1FpUV9IbnN0UERFT3dwanhWT3ZIdXdoR1gyUS1MWS1VdXZTSm82Z2t4bllNOVAwYTc1dnB6TkhSNzB6QUs0WUg3Z2RWLXg?oc=5)
 
 ---
 

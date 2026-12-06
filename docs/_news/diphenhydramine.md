@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Diphenhydramine に関するニュースは？">
-<strong>Diphenhydramine</strong> には現在 <strong>1 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>Diphenhydramine</strong> には現在 <strong>2 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/diphenhydramine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（1 件）
+## 関連ニュース（2 件）
 
 ### [鳥居薬品、小児アトピー性皮膚炎治療薬「ブイタマークリーム0.5%」発売](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yZ1pkdGxNTGNyeUZmUFBvYTJKWkxSSjZjQkcxVVFweGFhWUVUSjFjRXZuWmxHcWtBLXBzRktYY1N5eTNQanJra18wb0prU2ZkMlVySmp2dWZCZVBKSlM40gFkQVVfeXFMTldMbUFaQ3QzenlkNlBDdF9xOEFzYnVGWnNSZkx2YWlPdFY5NzZBejBJUnAwbFlSQUc3MmJqQTA1dU04WDd0SzBnVlhOSnl5a1hIRFlQTnp0cGhxQnNoYzlpdzNVeA?oc=5)
 
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-06
 <span class="news-basis">対応：「アトピー性皮膚炎」→ 既存の適応症</span>
 
 出典: [Infoseek](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yZ1pkdGxNTGNyeUZmUFBvYTJKWkxSSjZjQkcxVVFweGFhWUVUSjFjRXZuWmxHcWtBLXBzRktYY1N5eTNQanJra18wb0prU2ZkMlVySmp2dWZCZVBKSlM40gFkQVVfeXFMTldMbUFaQ3QzenlkNlBDdF9xOEFzYnVGWnNSZkx2YWlPdFY5NzZBejBJUnAwbFlSQUc3MmJqQTA1dU04WDd0SzBnVlhOSnl5a1hIRFlQTnp0cGhxQnNoYzlpdzNVeA?oc=5)
+
+---
+
+### [関節炎と皮膚炎に悩む５０代女性 「炎」との「縁」どう断ち切った？](https://news.google.com/rss/articles/CBMilgFBVV95cUxNXzA1MFNwdzF6MkZsekh6U2c2NkwxSVloNHEteEFuYnlxSG83VkdGbzhuS3ZFanNObEdrZUdIN2pMN09KZTAzUEFjMV9xM2V0aUZrN2JtVFZ6cWo0REFza0cyV2wwVmxBLVpMd2cwQlZQTDlOS0Qxa3RLeDBwcGMtall3Z3RkRFZNWHM5VTlESzFpWUNqVkE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">関節炎</span> <span class="news-indication-tag">皮膚炎</span>
+
+<span class="news-basis">対応：「皮膚炎」→ 既存の適応症</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxNXzA1MFNwdzF6MkZsekh6U2c2NkwxSVloNHEteEFuYnlxSG83VkdGbzhuS3ZFanNObEdrZUdIN2pMN09KZTAzUEFjMV9xM2V0aUZrN2JtVFZ6cWo0REFza0cyV2wwVmxBLVpMd2cwQlZQTDlOS0Qxa3RLeDBwcGMtall3Z3RkRFZNWHM5VTlESzFpWUNqVkE?oc=5)
 
 ---
 

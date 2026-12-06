@@ -63,13 +63,13 @@ last_modified_at: 2026-12-06
 
 ---
 
-### [アッヴィ、多関節に活動性を有する若年性特発性関節炎を適応とする「リンヴォック(R)内用液」を日本で販売開始 - AGARA 紀伊民報](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xRm1hTEdESUN2NTQ1Rm5EeWxoOGNPYms5Vno0R09GZHZUYUFVTnFVbTZzTDREQzNrWjZKZ01sczJ5cnR5S0ZzYmFqX1V6M2lG?oc=5)
+### [アッヴィ、多関節に活動性を有する若年性特発性関節炎を適応とする「リンヴォック(R)内用液」を日本で販売開始 - AGARA 紀伊民報](https://news.google.com/rss/articles/CBMiT0FVX3lxTE00YkFNalVyOU5SdmdRNzk5a19tX0N0ZW9tVDhIZEV2R2Z6UFpTWEdBTjN3X2ZUSDdQVFFUMDdpTDNCNmNZTER2bWdwNnB1THM?oc=5)
 
 2026-12-04 <span class="news-indication-tag">若年性特発性関節炎</span>
 
 <span class="news-basis">対応：「若年性特発性関節炎」→ 予測適応症「juvenile idiopathic arthritis」（L5）</span>
 
-出典: [AGARA 紀伊民報](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xRm1hTEdESUN2NTQ1Rm5EeWxoOGNPYms5Vno0R09GZHZUYUFVTnFVbTZzTDREQzNrWjZKZ01sczJ5cnR5S0ZzYmFqX1V6M2lG?oc=5)
+出典: [AGARA 紀伊民報](https://news.google.com/rss/articles/CBMiT0FVX3lxTE00YkFNalVyOU5SdmdRNzk5a19tX0N0ZW9tVDhIZEV2R2Z6UFpTWEdBTjN3X2ZUSDdQVFFUMDdpTDNCNmNZTER2bWdwNnB1THM?oc=5) · [AGARA 紀伊民報](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xRm1hTEdESUN2NTQ1Rm5EeWxoOGNPYms5Vno0R09GZHZUYUFVTnFVbTZzTDREQzNrWjZKZ01sczJ5cnR5S0ZzYmFqX1V6M2lG?oc=5)
 
 ---
 

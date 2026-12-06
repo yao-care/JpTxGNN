@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Granisetron に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/granisetron/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Granisetron 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Granisetron に関するニュースは？">
-<strong>Granisetron</strong> には現在 <strong>2 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Granisetron</strong> には現在 <strong>3 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-05
 <li>躁病性双極性障害 (manic bipolar affective disorder)</li>
 <li>トゥレット症候群 (Tourette syndrome)</li>
 <li>急性伝染性結膜炎 (acute contagious conjunctivitis)</li>
-<li>angioedema</li>
+<li class="indication-matched">angioedema<span class="indication-tag">📰 クインケ浮腫</span></li>
 <li>アレルギー性蕁麻疹 (allergic urticaria)</li>
 <li>腎性不適切抗利尿症候群 (nephrogenic syndrome of inappropriate antidiuresis)</li>
 <li>抜毛症 (trichotillomania)</li>
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/granisetron/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（2 件）
+## 関連ニュース（3 件）
 
 ### [画像2 / 130＞【実話】1歳の娘が喘息性気管支炎で入院!?母は仕事を休めず親子のリアルな入院生活を描く【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kSGFPOUJKSXotZXF5c0RfZ1NMSmxhSFVubXZRZkxnajdDXzUyS3BJUEFFaWVmSC1OejJITDhlc0VqRkZ2d3JKc1NDbWZ0bENmUUZkT2lSajFmRVo0Q3BRMmtjNUY2X2FuX3VyWFV3?oc=5)
 
@@ -61,6 +61,16 @@ last_modified_at: 2026-12-05
 <span class="news-basis">対応：「気管支炎」→ 予測適応症「気管支炎 (bronchitis)」（L5）</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mR3E1eVhmRGplc2lyejlRWXF4REYyblpzLUpsUG11Qm4wR3pmUjA0dWZtRWdPVUE0WWN4dmIwM3YxcnAtVWczUDhVRnA0SlBtTExYZjRPX295VnZuOGc?oc=5)
+
+---
+
+### [「腫れ過ぎて心配」24歳誕生日にクインケ浮腫発症…〝瞼パンパン〟アイドル唐仁原伶に「さすがに可哀想すぎる」「少し休んでのサインかも」いたわる声 - 西スポWEB OTTO!](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1PR05Ka1FpR2gyaUtRUG5RUV9VdUd0NnU3UW1ZQWJRaExmTU92NExNWW9la3M4T1pUcnhjaEJ2alNLaktSWS1jQk4weFo1cXoxQlNMSzhuOUphbUtManBz?oc=5)
+
+2026-11-30 <span class="news-indication-tag">クインケ浮腫</span>
+
+<span class="news-basis">対応：「クインケ浮腫」→ 予測適応症「angioedema」（L5）</span>
+
+出典: [西スポWEB OTTO!](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1PR05Ka1FpR2gyaUtRUG5RUV9VdUd0NnU3UW1ZQWJRaExmTU92NExNWW9la3M4T1pUcnhjaEJ2alNLaktSWS1jQk4weFo1cXoxQlNMSzhuOUphbUtManBz?oc=5)
 
 ---
 

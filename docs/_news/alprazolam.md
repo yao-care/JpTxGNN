@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="ソラナックス０．４ｍｇ錠（選） に関するニュースは？">
-<strong>ソラナックス０．４ｍｇ錠（選）</strong> には現在 <strong>18 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
+<strong>ソラナックス０．４ｍｇ錠（選）</strong> には現在 <strong>19 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/alprazolam/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（18 件）
+## 関連ニュース（19 件）
 
 ### [不眠症 (@p8fe25p7u16j0g9) on X](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1XdHpQeTBXRnd1VVVuTk0xNVdxX2NKbmtCZnc2MkxUMWtCekppSm5GU1E2QU9HdDdtMEFN?oc=5)
 
@@ -123,6 +123,16 @@ last_modified_at: 2026-12-06
 <span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L3）</span>
 
 出典: [The Medical AI Times](https://news.google.com/rss/articles/CBMiUEFVX3lxTE84OEVydU5zdTdoZWtoVm1XdjV0bHdhdDdQS0diTnNURDBTdDNRTXFjN2xZNm14UDFUZ05ycmNvSzk0b3Iwd01SMEg5NkFjZEdv?oc=5)
+
+---
+
+### [繰り返す腹痛に悩む３０代の女性教師 授業中はトイレに行けず…過敏性腸症候群](https://news.google.com/rss/articles/CBMikAFBVV95cUxPd3VSRFhUOWVUdnA5aXdzUWgzbjRsWGFCZW9EWmVvSFNnUlN2b0xqX0Z5ZDVBOVU0RF94WnFidXI4b0ZXa3Z5b3FRU3cxNGNwTEtLdlRlWGdBZmhDRFp5Y3E1dThBS1RyOE1aejYyNnlXejZWMTc5VUtjdmI2YWxJM3BhMk5QYm5IOEE0c05SbG0?oc=5)
+
+2026-12-03 <span class="news-indication-tag">過敏性腸症候群</span>
+
+<span class="news-basis">対応：「過敏性腸症候群」→ 既存の適応症</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMikAFBVV95cUxPd3VSRFhUOWVUdnA5aXdzUWgzbjRsWGFCZW9EWmVvSFNnUlN2b0xqX0Z5ZDVBOVU0RF94WnFidXI4b0ZXa3Z5b3FRU3cxNGNwTEtLdlRlWGdBZmhDRFp5Y3E1dThBS1RyOE1aejYyNnlXejZWMTc5VUtjdmI2YWxJM3BhMk5QYm5IOEE0c05SbG0?oc=5)
 
 ---
 

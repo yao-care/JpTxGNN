@@ -3,7 +3,7 @@ layout: default
 title: "頭痛 (migraine) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "頭痛 (migraine) に関する健康ニュース。ニュース 5 件、関連医薬品 3 件。"
+description: "頭痛 (migraine) に関する健康ニュース。ニュース 6 件、関連医薬品 3 件。"
 permalink: /news/migraine/
 last_modified_at: 2026-12-06
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="頭痛 (migraine) に関するニュースは？">
-<strong>頭痛 (migraine)</strong> には現在 <strong>5 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>頭痛 (migraine)</strong> には現在 <strong>6 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 関連ニュース（5 件）
+## 関連ニュース（6 件）
+
+### [「髄膜炎」による頭痛が疑われるときは何の検査をする？治療法も医師が解説！](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQbEVraXA3QmJQbGNLeXdzYWU5UkluS2g1a1ROaDd0QmltaUE0c29VWVZzQzdkTzBDdndOREJEd0RFYk5OVWFaM1dFNkhRU3NOOFNQa1FEdmVXZG83OS1J?oc=5)
+
+2026-12-06
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQbEVraXA3QmJQbGNLeXdzYWU5UkluS2g1a1ROaDd0QmltaUE0c29VWVZzQzdkTzBDdndOREJEd0RFYk5OVWFaM1dFNkhRU3NOOFNQa1FEdmVXZG83OS1J?oc=5)
+
+---
 
 ### [若年層に慢性的な頭痛が見られる場合：脳腫瘍や危険な真菌感染症に注意が必要です。](https://news.google.com/rss/articles/CBMikwFBVV95cUxNRDdxYmxpdnBick1sRDU4VWhrbTZWUzY2MFloVmJXb2E2VEZJb1dFX09zSVZkanBNZFlaVXBYdWZYdC1fQTUxN3hob0swLTlLMTkzeTdmNVVnWGJ0T0ZSNHA3VmlacXhCUzdJODZDNmdXeDkzT3BTN2RNa2NXMm1ESWR5aHJyVkZ1QWlyLWNzMWhhdzA?oc=5)
 
