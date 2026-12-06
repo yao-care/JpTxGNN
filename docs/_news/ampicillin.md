@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ビクシリンＳ配合錠　（２５０ｍｇ） に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/ampicillin/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # ビクシリンＳ配合錠　（２５０ｍｇ） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="ビクシリンＳ配合錠　（２５０ｍｇ） に関するニュースは？">
-<strong>ビクシリンＳ配合錠　（２５０ｍｇ）</strong> には現在 <strong>7 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>ビクシリンＳ配合錠　（２５０ｍｇ）</strong> には現在 <strong>8 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/ampicillin/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（7 件）
+## 関連ニュース（8 件）
+
+### [日本副鼻腔拡張デバイス市場、2035年に3億4,480万米ドルへ拡大、CAGR 7.40％、低侵襲治療の普及と慢性副鼻腔炎患者の増加が市場成長を後押し](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5sRk9OZUVmejI4WnhlN01wRW5Hb1FSMkZPR2hwckRtX2dYVlgxMmdYc3NpYVEwX01vWWFOdVdkWldrWGptbDNv?oc=5)
+
+2026-12-05 <span class="news-indication-tag">慢性副鼻腔炎</span>
+
+<span class="news-basis">対応：「慢性副鼻腔炎」→ 予測適応症「慢性副鼻腔炎 (chronic rhinosinusitis)」（L4）</span>
+
+出典: [Newscast.jp](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5sRk9OZUVmejI4WnhlN01wRW5Hb1FSMkZPR2hwckRtX2dYVlgxMmdYc3NpYVEwX01vWWFOdVdkWldrWGptbDNv?oc=5)
+
+---
 
 ### [日本副鼻腔拡張デバイス市場、2035年に3億4,480万米ドルへ拡大、CAGR 7.40％、低侵襲治療の普及と慢性副鼻腔炎患者の増加が市場成長を後押し](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9TNjF0TmdWclVuVW9ITlpORG11ZjRmVWdadWVlYktqSkluaXlqdk9mY2E1Y1kybUR5U2xqRktscHJiRWNINFJtSG5yNG1GQ3c?oc=5)
 

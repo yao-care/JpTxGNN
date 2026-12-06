@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "シムビコートタービュヘイラー６０吸入（選） に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/budesonide/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # シムビコートタービュヘイラー６０吸入（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="シムビコートタービュヘイラー６０吸入（選） に関するニュースは？">
-<strong>シムビコートタービュヘイラー６０吸入（選）</strong> には現在 <strong>7 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>シムビコートタービュヘイラー６０吸入（選）</strong> には現在 <strong>8 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/budesonide/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（7 件）
+## 関連ニュース（8 件）
 
 ### [lynch.葉月 声帯ポリープ除去手術後の経過報告「お医者さまより歌唱の許可がおりました」（スポニチアネックス）](https://news.google.com/rss/articles/CBMif0FVX3lxTFBIcXJKRGpEcVlfY0lMRU1NbW55cXM2UnpIMW5LeUh6ZFF3Z25Ea2x4dXJhVTQxTDBNQWV1bWZYRVhXX0wyczByc2JudUtvNkNuNk9BWjE4M2o5RlVHMzhTWHFFbWEwd3Q1VWFia2dLenIzR2hhamRDckNHREZhaEk?oc=5)
 
@@ -51,6 +51,16 @@ last_modified_at: 2026-12-05
 <span class="news-basis">対応：「声帯ポリープ」→ 予測適応症「polyp of vocal cord」（L5）</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBIcXJKRGpEcVlfY0lMRU1NbW55cXM2UnpIMW5LeUh6ZFF3Z25Ea2x4dXJhVTQxTDBNQWV1bWZYRVhXX0wyczByc2JudUtvNkNuNk9BWjE4M2o5RlVHMzhTWHFFbWEwd3Q1VWFia2dLenIzR2hhamRDckNHREZhaEk?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxQT0ROWFRHd1VHUnZWSm1fRVpYLXEwTUc0THI0c3I1SGZ2WTlqTFlITXNUUldxLUs5LTZOTFBaTTE4NnBTZHlNNDhrd2pqT1RPNUxEbmVVYmg1SEZ6eUs4OHgxU2E3eDlUMjJCcVNuRlpfZzhuaFNKU3FqdjJOYUw3R2dsZkpyWnZfZ1RoS2lR?oc=5)
+
+---
+
+### [3カ月以上も咳や痰、鼻炎症状が続いても、副鼻腔炎でも喘息でもなかった私](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JRjNYdC1lRUFxUGFoYllkR0JxcURNSEx4cV9OczdXTEhMM1BTX2Y3d0JubGhZeUJsSzNhMTgxTlhTZ2pDQ0lET1RmeUhaQW8?oc=5)
+
+2026-12-03 <span class="news-indication-tag">喘息</span> <span class="news-indication-tag">副鼻腔炎</span>
+
+<span class="news-basis">対応：「喘息」→ 既存の適応症</span>
+
+出典: [mi-mollet（ミモレ）](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JRjNYdC1lRUFxUGFoYllkR0JxcURNSEx4cV9OczdXTEhMM1BTX2Y3d0JubGhZeUJsSzNhMTgxTlhTZ2pDQ0lET1RmeUhaQW8?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "心筋梗塞 (myocardial infarction) 関連ニュース"
+title: "心臓発作 (myocardial infarction) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "心筋梗塞 (myocardial infarction) に関する健康ニュース。ニュース 10 件、関連医薬品 3 件。"
+description: "心臓発作 (myocardial infarction) に関する健康ニュース。ニュース 12 件、関連医薬品 3 件。"
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
-# 心筋梗塞 (myocardial infarction) 関連ニュース
+# 心臓発作 (myocardial infarction) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="心筋梗塞 (myocardial infarction) に関するニュースは？">
-<strong>心筋梗塞 (myocardial infarction)</strong> には現在 <strong>10 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<p class="key-answer" data-question="心臓発作 (myocardial infarction) に関するニュースは？">
+<strong>心臓発作 (myocardial infarction)</strong> には現在 <strong>12 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「心筋梗塞」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「心臓発作」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,23 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## 関連ニュース（10 件）
+## 関連ニュース（12 件）
+
+### [劇症型心筋炎を合併したデング熱。](https://news.google.com/rss/articles/CBMie0FVX3lxTE92am5iMVRjVDA1RGJXWDdhS1ZwUERRek9LajJEYUVscWQ1WkVkbU9MekFKcktiOTZsTTN4OTVaaWZiZVVtMGRNLUF3Z0I4cm04QkN3VFdwTzE2Z2RKQnhuTEtKSURSZl9mZXMzM2NVZXoyaXVUTkVvcnppMA?oc=5)
+
+2026-12-06
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE92am5iMVRjVDA1RGJXWDdhS1ZwUERRek9LajJEYUVscWQ1WkVkbU9MekFKcktiOTZsTTN4OTVaaWZiZVVtMGRNLUF3Z0I4cm04QkN3VFdwTzE2Z2RKQnhuTEtKSURSZl9mZXMzM2NVZXoyaXVUTkVvcnppMA?oc=5)
+
+---
+
+### [心臓発作を最長10年前に予測、AIツールを英国で導入へ](https://news.google.com/rss/articles/CBMid0FVX3lxTE1QV1NmVTZSdGpyTUhfR0hfbF9nU3ZGTDZTb28wdGthTHZRUlpjSXhlNnJ5WTUyWll6SHZkSGEyMjJQTWVvOWFhRWVlX3BZVmpCNVdfOG5NcFRzem5JcXNhRzVfemNYenBOd0pPUmlkcVVvTFVfcG9r0gF8QVVfeXFMTy00Wm8wV2o1Wk5iVjEtdEZjOGlsOFVSenZSRGNuY1dUMDVwM2tfcFN2RHo5bkd2emhxdXVhbHlQTnU1d0hxbmFIanEzakJLWFRLbTBtTzVMMWgyOFVDZUJTekJ6Ykt1WU5tUjVvRUxwRHliaFdySko4enZ6eg?oc=5)
+
+2026-12-06
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMid0FVX3lxTE1QV1NmVTZSdGpyTUhfR0hfbF9nU3ZGTDZTb28wdGthTHZRUlpjSXhlNnJ5WTUyWll6SHZkSGEyMjJQTWVvOWFhRWVlX3BZVmpCNVdfOG5NcFRzem5JcXNhRzVfemNYenBOd0pPUmlkcVVvTFVfcG9r0gF8QVVfeXFMTy00Wm8wV2o1Wk5iVjEtdEZjOGlsOFVSenZSRGNuY1dUMDVwM2tfcFN2RHo5bkd2emhxdXVhbHlQTnU1d0hxbmFIanEzakJLWFRLbTBtTzVMMWgyOFVDZUJTekJ6Ykt1WU5tUjVvRUxwRHliaFdySko4enZ6eg?oc=5)
+
+---
 
 ### [心臓の血管は「広げれば安心」？心筋梗塞や死のリスクに大差なし](https://news.google.com/rss/articles/CBMiekFVX3lxTE9qbVcxby1jMUhpRzNaTUwwajgxdHpLV2UyZk1JcUdtcUEtd1FvbDR3RXdVSDFGRkx6VkhsX09TZ1Rqc05hUUFTSEZKVHdMOUdrOTJ2REp0QWtBSnhSSVBrLWVTS3lTZzdRV1NZSDFISEt6V2dtVjVmSzFR0gF_QVVfeXFMT3V6a29meFY5VlJIVnpvYkxzREVoTldGQktreHcyUzg5TWJlSkdHMF82ZkVsMkJrcWV1amxXUjk2bmdyYjBwWjRaSEJhdEU4a3p4ZFZRcmgwbERtbEJ6VGdIMnNha3EyZ2tPLW9hTTJRUFdiY3duQWNvbHNnaVQwZw?oc=5)
 

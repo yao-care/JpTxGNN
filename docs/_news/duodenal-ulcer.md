@@ -3,9 +3,9 @@ layout: default
 title: "十二指腸潰瘍 (duodenal ulcer) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "十二指腸潰瘍 (duodenal ulcer) に関する健康ニュース。ニュース 5 件、関連医薬品 10 件。"
+description: "十二指腸潰瘍 (duodenal ulcer) に関する健康ニュース。ニュース 6 件、関連医薬品 10 件。"
 permalink: /news/duodenal-ulcer/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # 十二指腸潰瘍 (duodenal ulcer) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="十二指腸潰瘍 (duodenal ulcer) に関するニュースは？">
-<strong>十二指腸潰瘍 (duodenal ulcer)</strong> には現在 <strong>5 件</strong>の関連ニュースと 10 件の関連医薬品があります。
+<strong>十二指腸潰瘍 (duodenal ulcer)</strong> には現在 <strong>6 件</strong>の関連ニュースと 10 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -46,7 +46,7 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## 関連ニュース（5 件）
+## 関連ニュース（6 件）
 
 ### [「十二指腸潰瘍」で受診すべき“5つのサイン”！ 『空腹時の痛み』を和らげる習慣を解説 (2026年12月5日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RWmVYeDhpT0g5RXk1dmZCN212dlhxbFMyamhSTHBlUkpZaEVUaEtfalA3YTlZbjNIYV9RbDFYY0Ywc2hMNks5UVVHaGdPQWJrWGJESzJoZEdlVWt1RHc?oc=5)
 
@@ -56,11 +56,19 @@ last_modified_at: 2026-12-05
 
 ---
 
-### [【画像】「十二指腸潰瘍」が食後“2〜3時間”で痛む理由！『胃潰瘍』とは逆になる原因とは？](https://news.google.com/rss/articles/CBMifEFVX3lxTE9uWUQxWXZtUDhGVnNvZjFDSkdZY0Q1ODZ3ZTN3ZWZXNkM1bnNFNHdTZkptS09vMkpxRU0wZmpWWEFhVVlrdjExTzJPMWFyZU9pM1ZCWGpzWjNWU2hMbnRCYmpmYm9zQVB6TTJfRmtBNW1nSjR5bU5walJWaW8?oc=5)
+### [十二指腸潰瘍の症状は？…主な原因はピロリ菌 薬の副作用で発症することも](https://news.google.com/rss/articles/CBMijAFBVV95cUxPRElGQlRXMkF2OVV2YlFLMGRha2tCTXpVclRNSjMwR0F2QkI2cGttdTNJSjJoVHZaOG5ieG5sYjZmZUM4WllBZzRWU3hWV2pheEhxNG5HYUpoWlItMTR6LV85SUxyazJHQVhldWUtcFRPbkM5M2VKYUpndnV1Y2ZXbUdOdlNGOGRBOWx3cw?oc=5)
 
 2026-12-03
 
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE9uWUQxWXZtUDhGVnNvZjFDSkdZY0Q1ODZ3ZTN3ZWZXNkM1bnNFNHdTZkptS09vMkpxRU0wZmpWWEFhVVlrdjExTzJPMWFyZU9pM1ZCWGpzWjNWU2hMbnRCYmpmYm9zQVB6TTJfRmtBNW1nSjR5bU5walJWaW8?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBSFNEWFJFeW1vMmhHUUVQanZXa2pPTmZ3TE9BM3lBTzNyRlVrZHpOTFRUOTZYSEQtejB3SGtwLTNLaEllOGJickU4SU5VX0RmN0dWQmltXzdobFZiV3c?oc=5)
+出典: [読売新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxPRElGQlRXMkF2OVV2YlFLMGRha2tCTXpVclRNSjMwR0F2QkI2cGttdTNJSjJoVHZaOG5ieG5sYjZmZUM4WllBZzRWU3hWV2pheEhxNG5HYUpoWlItMTR6LV85SUxyazJHQVhldWUtcFRPbkM5M2VKYUpndnV1Y2ZXbUdOdlNGOGRBOWx3cw?oc=5)
+
+---
+
+### [「十二指腸潰瘍」が食後“2〜3時間”で痛む理由！『胃潰瘍』とは逆になる原因とは？ (2026年12月3日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBSFNEWFJFeW1vMmhHUUVQanZXa2pPTmZ3TE9BM3lBTzNyRlVrZHpOTFRUOTZYSEQtejB3SGtwLTNLaEllOGJickU4SU5VX0RmN0dWQmltXzdobFZiV3c?oc=5)
+
+2026-12-03
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBSFNEWFJFeW1vMmhHUUVQanZXa2pPTmZ3TE9BM3lBTzNyRlVrZHpOTFRUOTZYSEQtejB3SGtwLTNLaEllOGJickU4SU5VX0RmN0dWQmltXzdobFZiV3c?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE9uWUQxWXZtUDhGVnNvZjFDSkdZY0Q1ODZ3ZTN3ZWZXNkM1bnNFNHdTZkptS09vMkpxRU0wZmpWWEFhVVlrdjExTzJPMWFyZU9pM1ZCWGpzWjNWU2hMbnRCYmpmYm9zQVB6TTJfRmtBNW1nSjR5bU5walJWaW8?oc=5)
 
 ---
 

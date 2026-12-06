@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Ipilimumab に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/ipilimumab/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-06
 ---
 
 # Ipilimumab 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Ipilimumab に関するニュースは？">
-<strong>Ipilimumab</strong> には現在 <strong>1 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>Ipilimumab</strong> には現在 <strong>2 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/ipilimumab/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（1 件）
+## 関連ニュース（2 件）
+
+### [「皮膚がん検出」アプリ、見逃しで診断遅れる恐れ](https://news.google.com/rss/articles/CBMid0FVX3lxTFBlaXhDbWNJejVTVDU3Uml6VnlTemZlTTlXZzFodHZfUGt3RmVDR2Zod2RiNTk4OWZpWmd1WUY4MHRKLWNDdjdxcnVSVDdBV2pMN2xtZGpjTWpOc2hYdk1Vak8teW5jNldmWm9hdjloLUczbktINkhj0gF8QVVfeXFMT04yRzBFVGliYzBjbEdRdkVUV2xGbHJrRURvME9jVjVaN3c0QzAxemdqbGE0bllpU3h1SFp3UWVLMzg3a3o0VDBzRFd3dng2UG8xNmJKbE1SMVRCYUVDZ0JhdGd2Q0JLb28yWWV0MEpwbjIzLWNoLVZaaVlzSg?oc=5)
+
+2026-12-03 <span class="news-indication-tag">皮膚がん</span>
+
+<span class="news-basis">対応：「皮膚がん」→ 既存の適応症</span>
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMid0FVX3lxTFBlaXhDbWNJejVTVDU3Uml6VnlTemZlTTlXZzFodHZfUGt3RmVDR2Zod2RiNTk4OWZpWmd1WUY4MHRKLWNDdjdxcnVSVDdBV2pMN2xtZGpjTWpOc2hYdk1Vak8teW5jNldmWm9hdjloLUczbktINkhj0gF8QVVfeXFMT04yRzBFVGliYzBjbEdRdkVUV2xGbHJrRURvME9jVjVaN3c0QzAxemdqbGE0bllpU3h1SFp3UWVLMzg3a3o0VDBzRFd3dng2UG8xNmJKbE1SMVRCYUVDZ0JhdGd2Q0JLb28yWWV0MEpwbjIzLWNoLVZaaVlzSg?oc=5)
+
+---
 
 ### [皮膚がん判定アプリに落とし穴、10種類すべてが精度基準を満たさず](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9UaGpZenFDZG9PMDN0cXB6bWdzZDNNYkVJYVBPNWhHOTA0ekxvLUh3Ni11b1ROTnlTY0FtclY3VlppdzZPcURN?oc=5)
 

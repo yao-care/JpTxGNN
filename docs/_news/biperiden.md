@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Biperiden に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/biperiden/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Biperiden 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Biperiden に関するニュースは？">
-<strong>Biperiden</strong> には現在 <strong>1 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Biperiden</strong> には現在 <strong>2 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/biperiden/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（1 件）
+## 関連ニュース（2 件）
+
+### [コロナ後遺症と筋痛性脳脊髄炎、慢性上咽頭炎の関係は？](https://news.google.com/rss/articles/CBMilgFBVV95cUxQQzEtd2FXS1BlSGtzRlZ0VzlmWUlkNGVwZDItckxnMXBhNXdTREhZZ0hBczJMN2tmUl9XSE9uN2h0V3Q4d1hOTG1YMXYxNU9seldVZ2lqMUtNTHcydGp0S1A5Y3pVa3k5aUVGWTBlRll0TmsyLXUtU3JqWXI2MEtJb3h3ZzE5ZWdBTENWakpCdEFUbWhxT0E?oc=5)
+
+2026-12-03 <span class="news-indication-tag">脊髄炎</span> <span class="news-indication-tag">咽頭炎</span>
+
+<span class="news-basis">対応：「脊髄炎」→ 予測適応症「脊髄炎 (myelitis)」（L5）</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxQQzEtd2FXS1BlSGtzRlZ0VzlmWUlkNGVwZDItckxnMXBhNXdTREhZZ0hBczJMN2tmUl9XSE9uN2h0V3Q4d1hOTG1YMXYxNU9seldVZ2lqMUtNTHcydGp0S1A5Y3pVa3k5aUVGWTBlRll0TmsyLXUtU3JqWXI2MEtJb3h3ZzE5ZWdBTENWakpCdEFUbWhxT0E?oc=5)
+
+---
 
 ### [（写真）86歳で亡くなったパトリック・スチュワートさん、アルツハイマー病とレビー小体型認知症を患っていた](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4ZWczRjEwc0QzVHJKU21NUlZENEVvWW9LQ0NDeWI1TkZiUTNwUzhvSDhpblJtMDBjZkdnU2t3NXV6Y2RRU0xqbFlxcnZhU0M2MkV5RDlDVQ?oc=5)
 

@@ -36,6 +36,16 @@ last_modified_at: 2026-12-06
 
 ## 関連ニュース（50 件）
 
+### [【闘病】乳腺炎だと思ったら乳首からどす黒い血…『乳がん』ステージ2Bで左胸を全摘（メディカルドック）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5ST08xSEtsTnhuR3V5T2FRcnBWSVpIeTNnM1h5S3plZ0lSeWhBY2o0YUpJS1VNWlcwNG9BVnhtVHppaFhwa0JaRFlJa1VaZ0doLTM5cDRETE50ZmtTMTFjOXBzRXZpNlllMjJTREhqbk9HWnowYnhFeURVdWNLQWs?oc=5)
+
+2026-12-06 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5ST08xSEtsTnhuR3V5T2FRcnBWSVpIeTNnM1h5S3plZ0lSeWhBY2o0YUpJS1VNWlcwNG9BVnhtVHppaFhwa0JaRFlJa1VaZ0doLTM5cDRETE50ZmtTMTFjOXBzRXZpNlllMjJTREhqbk9HWnowYnhFeURVdWNLQWs?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNd2wycGVheElrd1JEaHlXbHlyQ3hab2lHc3JaQThkUWlLVE9zYVAxYWdmQVR1WFlLcUZ4SXNFbVh4MFhheENjUlpPbjhRNThLaUE4RDMzeFhlN2NGVERMYkhsUEpDNGYwQ0xzRnpBN2NsX3Q0dUU0SXcwZ3BSVUhob1g4dW50V0k5YVhEeVl3?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/5e1bd562a956f4e1db1b88095357cf6b04b0e49c?source=rss)
+
+---
+
 ### [肺がん疑いで経過観察中に病変が増大、体への負担が少ない治療は手術？放射線療法？　がん電話相談から(産経新聞)](https://news.yahoo.co.jp/articles/56d12217c73b48dffc7543d363d932cac4c1ed34?source=rss)
 
 2026-12-05 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肺がん</span>
@@ -53,6 +63,56 @@ last_modified_at: 2026-12-06
 <span class="news-basis">対応：「胃がん」→ 既存の適応症；「食道がん」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VdHZLczBwbW1nVW5MaV9La0FGc2VHTTYwZmVsS0FJR3ZXOTVzajJaaEhYaG40SU9QeEU4UHowRXcyYUhsYkwxY3BKUDBrUW1CVE0tclUtcnQtMTlhTEE?oc=5)
+
+---
+
+### [乳がん全摘を機に、人工乳房「エピテーゼ」職人へ。綿谷麻衣さん（43）「少しでも喜びを感じられるお手伝いを」｜STORY](https://news.google.com/rss/articles/CBMijgFBVV95cUxNQTRYdDVQclAtMC1qa2RQSm92YWhZZXlseXNYcTI2ZEpZOGw2ZTF3NU53cVpDd2p2UUtnTV9UT19FZWRzT21TSm9fME1JSFR6azRjeEN0STE3OU5LY3NtbHdYZ2R6anhuLW5lLTN1YTBOTXBkNDRlMzFXeE1GWlZ5eVA2OWRkdnh3b2lsakN3?oc=5)
+
+2026-12-05 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNQTRYdDVQclAtMC1qa2RQSm92YWhZZXlseXNYcTI2ZEpZOGw2ZTF3NU53cVpDd2p2UUtnTV9UT19FZWRzT21TSm9fME1JSFR6azRjeEN0STE3OU5LY3NtbHdYZ2R6anhuLW5lLTN1YTBOTXBkNDRlMzFXeE1GWlZ5eVA2OWRkdnh3b2lsakN3?oc=5)
+
+---
+
+### [コメント | 上島竜兵さん妻・広川ひかる、乳がん手術から4年…定期健診の結果を報告「昨日は、乳腺外来へ行って来ました」](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUcDVjOFdpalcwOTViVzJzNWF6RTRfM2VLcnJJWEI2TEpDUENZUmNtbm5xRGIxLXA2SzN0WFpneHc0V1Y2MnVfbDM4MnZwa3V4NEI2SkdRWXl5dw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [オリコンニュース](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUcDVjOFdpalcwOTViVzJzNWF6RTRfM2VLcnJJWEI2TEpDUENZUmNtbm5xRGIxLXA2SzN0WFpneHc0V1Y2MnVfbDM4MnZwa3V4NEI2SkdRWXl5dw?oc=5)
+
+---
+
+### [乳がん乗り越え女子ハーフは松木千佳V、大阪国際女子マラソンへも意欲 大阪ロードレース（産経新聞）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9ocF9BREpRUjRfNlhLenB4dXlqVGstTlQwODZrZW9vVXpxbmtnYlVLZE9OZXRMc3VVcFpSbGtBRXlJLUU4RV9XVXI4eUhwUU5LZ0dBaDJ6a01HS3VOblhEa2g2M255SUM2Zlk3enZybWc3ckstRWVIOXhoLXZzUms?oc=5)
+
+2026-12-05 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9ocF9BREpRUjRfNlhLenB4dXlqVGstTlQwODZrZW9vVXpxbmtnYlVLZE9OZXRMc3VVcFpSbGtBRXlJLUU4RV9XVXI4eUhwUU5LZ0dBaDJ6a01HS3VOblhEa2g2M255SUM2Zlk3enZybWc3ckstRWVIOXhoLXZzUms?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOQUEyT0lHSlBSd1FwbGhYbXY0RGhsM1EyeGJDNzFvS3I5c1hxWVJLX01iRmhYNWVDZVAyR2FFS3lRb3pEbWJHcTFhbjkxQWx2aFZoc3FFTEFPVDJaeWZXTGFJQXlDWVBNb0pISU1ENlJaNWhKY0tIWUQ4VkpGYnBjSG5MYXhnQlJUd2hsZzJR?oc=5)
+
+---
+
+### [2月に乳がん公表の石原詢子、救急受診→入院を報告 「退院まではもう少しかかりそう」も「快方に向かってます」](https://news.google.com/rss/articles/CBMizgJBVV95cUxOcE5zekQtTXNMaUplMHEtSmxrZ2xzdWwxX0hhbWY1TXNBWkFUN3VUY2dzakhpVXE0TTBXRnVRdUR1RU1lQ3BZcE95bEVKV1NOX09qdkxJX1VrU0dVZHVpYnhCR2ZsY0ZuTVlYYUtleURVZDJxbVhNX0lzTm1JM1ZWVmllOUpZTDhKTnZoNlhpaV9HVVhwdUd4cjdCT1Vyb1hEZy1pSHlNWTFEdi1xRmd6UzQ1d0FsSktzeEt2ekk2cVVPSU5nQ3A1YmlMRWl4YWhIa0w4cWlOdGtiLVpvNlEzY0RHMzFUNmZQNFV3YzI4dE9FUW1ST0pmN0FMRi1tODBYMHRnYzdOb1RLNlExdVFJWmx5TmpZVkIxNWd1UHFDekw5eTV6WDlGMklTdUxHcExoaUFxZ2Fsa0NFRjZlTTlhQ1hTdS1VNzBjOXZPMFlR?oc=5)
+
+2026-12-05 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMizgJBVV95cUxOcE5zekQtTXNMaUplMHEtSmxrZ2xzdWwxX0hhbWY1TXNBWkFUN3VUY2dzakhpVXE0TTBXRnVRdUR1RU1lQ3BZcE95bEVKV1NOX09qdkxJX1VrU0dVZHVpYnhCR2ZsY0ZuTVlYYUtleURVZDJxbVhNX0lzTm1JM1ZWVmllOUpZTDhKTnZoNlhpaV9HVVhwdUd4cjdCT1Vyb1hEZy1pSHlNWTFEdi1xRmd6UzQ1d0FsSktzeEt2ekk2cVVPSU5nQ3A1YmlMRWl4YWhIa0w4cWlOdGtiLVpvNlEzY0RHMzFUNmZQNFV3YzI4dE9FUW1ST0pmN0FMRi1tODBYMHRnYzdOb1RLNlExdVFJWmx5TmpZVkIxNWd1UHFDekw5eTV6WDlGMklTdUxHcExoaUFxZ2Fsa0NFRjZlTTlhQ1hTdS1VNzBjOXZPMFlR?oc=5)
+
+---
+
+### [【透視技術】乳がんも、ビルの中の鉄骨も見える！最新の研究で超能力が現実に！？](https://news.google.com/rss/articles/CBMickFVX3lxTE8tdUJCRnZfQVk3Rk95NlAzNjVYOXRPaU9LbU1NN2JOeW9NMkNJRXBSQzlGY2R6NWdackZaWU5pbVF2NjNtWEdHUWxOM291S1NWWmJHTTU4Q1k1b0d6WVFSMHNnMEFZZUtDdFdkeURHckQ2dw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [テレビ東京](https://news.google.com/rss/articles/CBMickFVX3lxTE8tdUJCRnZfQVk3Rk95NlAzNjVYOXRPaU9LbU1NN2JOeW9NMkNJRXBSQzlGY2R6NWdackZaWU5pbVF2NjNtWEdHUWxOM291S1NWWmJHTTU4Q1k1b0d6WVFSMHNnMEFZZUtDdFdkeURHckQ2dw?oc=5)
 
 ---
 
@@ -432,7 +492,7 @@ last_modified_at: 2026-12-06
 
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
-出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE1Obmg2OUNsWTE3RGViaVU2Z09MaGZHT1ZwRkdWMHJtQnd4LS1mbW1VREFTWmcwM1dfTjdFTkw0aHJvVU9DODVnVFhMVDNvRmJDQk9FMzVCRTFhbEZuaHYyTEF2NUZmWUNvbThKNFd3?oc=5)
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE1Obmg2OUNsWTE3RGViaVU2Z09MaGZHT1ZwRkdWMHJtQnd4LS1mbW1VREFTWmcwM1dfTjdFTkw0aHJvVU9DODVnVFhMVDNvRmJDQk9FMzVCRTFhbEZuaHYyTEF2NUZmWUNvbThKNFd3?oc=5) · [文春オンライン](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBhM3dUUV80dkVzazFfYkdLUVdVNGZXN3FGVHR5b05zM3dNRENUX1M0Yk50VDRKbTg0dkRySzJMOW1sYVlPd25lenVCQQ?oc=5)
 
 ---
 
@@ -473,66 +533,6 @@ last_modified_at: 2026-12-06
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFAwbWNJQXlxUWpmdlRxb2lWdHZlem9lc3lVQmJzeGZuTkthUGluZlRrT1BXcDdILU45VEg3WHBZWjJmSkRtM2JDdTV6cm9aYzNIM19QUlNIa2dyWmwtX0w1ZGJ4clJTX3V1OUpPSVZR?oc=5)
-
----
-
-### [ピロリ除菌 お早めに 医師呼びかけ 胃がん発症リスクが減](https://news.google.com/rss/articles/CBMiXkFVX3lxTE52dUc3NzRONmZRVk9UNTNreXVxdVRrRG1MNjJHUTl5dHppQ3BGbHRaby1jYm9kOGxLbWRYeFZrc09JcUl3bnlya25abm9KOUhBNkZwZVlReUowWVVBWlE?oc=5)
-
-2026-11-25 <span class="news-indication-tag">胃がん</span>
-
-<span class="news-basis">対応：「胃がん」→ 既存の適応症</span>
-
-出典: [福井新聞社](https://news.google.com/rss/articles/CBMiXkFVX3lxTE52dUc3NzRONmZRVk9UNTNreXVxdVRrRG1MNjJHUTl5dHppQ3BGbHRaby1jYm9kOGxLbWRYeFZrc09JcUl3bnlya25abm9KOUhBNkZwZVlReUowWVVBWlE?oc=5)
-
----
-
-### [治療歴のない手術不能のI/II期非小細胞肺がんに対する体幹部定位放射線治療＋キイトルーダ、無イベント生存期間を改善せず](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBFQm1JTmotQUVxSS1RSUFUVUtxa3lQaTFuTXBUQmZlLXRzMkI4UzAyNTlwV2QwQXF3dGdCSlZLenZtME52Z2hjZQ?oc=5)
-
-2026-11-25 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">非小細胞肺がん</span>
-
-<span class="news-basis">対応：「非小細胞肺がん」→ 既存の適応症</span>
-
-出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBFQm1JTmotQUVxSS1RSUFUVUtxa3lQaTFuTXBUQmZlLXRzMkI4UzAyNTlwV2QwQXF3dGdCSlZLenZtME52Z2hjZQ?oc=5)
-
----
-
-### [働くママに乳がん、幼い子たちにどう伝えれば 髪も眉毛も抜けて…「普通に接してもらえて救われた」（ENCOUNT）](https://news.google.com/rss/articles/CBMif0FVX3lxTE91c2pzTmpBd2RsSFgxcl93dlowY2VuREw3X0JBRmszbHMyREJLcXZkUTlkV0RjTERtb1ozQ2pDOUNBU0VLN1NneGRvckZ1M0U2T2FiZjVMNUNjaHBidy1NWjdjYTQ3SlA4X3VuUDBraWdYMWRxQ181M3pqVk0zbFE?oc=5)
-
-2026-11-24 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE91c2pzTmpBd2RsSFgxcl93dlowY2VuREw3X0JBRmszbHMyREJLcXZkUTlkV0RjTERtb1ozQ2pDOUNBU0VLN1NneGRvckZ1M0U2T2FiZjVMNUNjaHBidy1NWjdjYTQ3SlA4X3VuUDBraWdYMWRxQ181M3pqVk0zbFE?oc=5)
-
----
-
-### [働くママに乳がん、幼い子たちにどう伝えれば 髪も眉毛も抜けて…「普通に接してもらえて救われた」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9EQXVvOHlfN0o2RjNWRVdYY2dlYm93b0hEWV9wTllXNVZPTGZIVlVvczN5bl9IejVnWG92M3NGN3BpZmRxOFItRWs2dHNocHoxWHRN?oc=5)
-
-2026-11-23 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [ENCOUNT](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9EQXVvOHlfN0o2RjNWRVdYY2dlYm93b0hEWV9wTllXNVZPTGZIVlVvczN5bl9IejVnWG92M3NGN3BpZmRxOFItRWs2dHNocHoxWHRN?oc=5)
-
----
-
-### [働くママに乳がん、幼い子たちにどう伝えれば 髪も眉毛も抜けて…「普通に接してもらえて救われた」 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE1FX3lJNDY0bnc1VkZ3ZVFpMzRvbHpoQmV0QTFwbHhjcFNMLWN3SHJkVXBGSU9kQ0kyNzk2WTFMQkx0aVhnRURuemZodFZHVWM3Vkw1MXQ0cVcwS0E0dkg3SHVuX0tKaEp5eGpzcVFn?oc=5)
-
-2026-11-22 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE1FX3lJNDY0bnc1VkZ3ZVFpMzRvbHpoQmV0QTFwbHhjcFNMLWN3SHJkVXBGSU9kQ0kyNzk2WTFMQkx0aVhnRURuemZodFZHVWM3Vkw1MXQ0cVcwS0E0dkg3SHVuX0tKaEp5eGpzcVFn?oc=5)
-
----
-
-### [彼女は18歳の時、インフルエンザA型に感染した後、思いがけず肺がんと診断された。](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQejFYbXFKWXAxdmdkSDdobE1UNHI5QXFoa2s5Uk5LZklUbFVxZVpHa2ZkdmFDbG5kUzBxQUNIcjl1dS1BZXN1cWF4RFRxZ0x6STNHWUhqNjFTV1lNdnhvOTVfNUVacVRweDVhTjREeXZZZFhueVJSNkNmc3dRNENtZU1vUFA5WGUy?oc=5)
-
-2026-11-22 <span class="news-indication-tag">肺がん</span> <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQejFYbXFKWXAxdmdkSDdobE1UNHI5QXFoa2s5Uk5LZklUbFVxZVpHa2ZkdmFDbG5kUzBxQUNIcjl1dS1BZXN1cWF4RFRxZ0x6STNHWUhqNjFTV1lNdnhvOTVfNUVacVRweDVhTjREeXZZZFhueVJSNkNmc3dRNENtZU1vUFA5WGUy?oc=5)
 
 ---
 

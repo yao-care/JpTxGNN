@@ -3,7 +3,7 @@ layout: default
 title: "大腸がん (colonic neoplasm) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "大腸がん (colonic neoplasm) に関する健康ニュース。ニュース 31 件、関連医薬品 2 件。"
+description: "大腸がん (colonic neoplasm) に関する健康ニュース。ニュース 32 件、関連医薬品 2 件。"
 permalink: /news/colonic-neoplasm/
 last_modified_at: 2026-12-06
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="大腸がん (colonic neoplasm) に関するニュースは？">
-<strong>大腸がん (colonic neoplasm)</strong> には現在 <strong>31 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>大腸がん (colonic neoplasm)</strong> には現在 <strong>32 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,21 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 関連ニュース（31 件）
+## 関連ニュース（32 件）
 
 ### [34歳の男性が、警告サインを無視したために大腸がんと診断された。](https://news.google.com/rss/articles/CBMikgFBVV95cUxQTHZiZXRza010eGN5YzFadFJEM3ltX1hOOGdiaVh6aDdMYkZuTzBCZzhrLTFiMUZ2OThEQVg0Rk40MWJULWNRTTU0ajU5UUV0ekNOY3hISDZoTFNldzMwYzJKbDlUam8xNllhZTdxVllNQVlfNEJ0Z1dGUzBxVGVRc3JJbkJ5NjVYRV9lYVp0alkyUQ?oc=5)
 
 2026-12-05
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQTHZiZXRza010eGN5YzFadFJEM3ltX1hOOGdiaVh6aDdMYkZuTzBCZzhrLTFiMUZ2OThEQVg0Rk40MWJULWNRTTU0ajU5UUV0ekNOY3hISDZoTFNldzMwYzJKbDlUam8xNllhZTdxVllNQVlfNEJ0Z1dGUzBxVGVRc3JJbkJ5NjVYRV9lYVp0alkyUQ?oc=5)
+
+---
+
+### [大腸がん予防のため意識したい“5つの食習慣” (2026年12月6日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aUm5NTHpPUHFFejlaNC1nU3EtejlkM09tMkV4TlhraHROWHFXSHlmX2h3LThJSjhjOXNOM1BNUk1nVGdWX3lMYnYzUnBqMU56NVFseWhHMUVaWV9aVVE?oc=5)
+
+2026-12-05
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aUm5NTHpPUHFFejlaNC1nU3EtejlkM09tMkV4TlhraHROWHFXSHlmX2h3LThJSjhjOXNOM1BNUk1nVGdWX3lMYnYzUnBqMU56NVFseWhHMUVaWV9aVVE?oc=5)
 
 ---
 

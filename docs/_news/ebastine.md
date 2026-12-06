@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Ebastine に関するニュースは？">
-<strong>Ebastine</strong> には現在 <strong>1 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
+<strong>Ebastine</strong> には現在 <strong>2 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/ebastine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（1 件）
+## 関連ニュース（2 件）
+
+### [鳥居薬品、小児アトピー性皮膚炎治療薬「ブイタマークリーム0.5%」発売](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yZ1pkdGxNTGNyeUZmUFBvYTJKWkxSSjZjQkcxVVFweGFhWUVUSjFjRXZuWmxHcWtBLXBzRktYY1N5eTNQanJra18wb0prU2ZkMlVySmp2dWZCZVBKSlM40gFkQVVfeXFMTldMbUFaQ3QzenlkNlBDdF9xOEFzYnVGWnNSZkx2YWlPdFY5NzZBejBJUnAwbFlSQUc3MmJqQTA1dU04WDd0SzBnVlhOSnl5a1hIRFlQTnp0cGhxQnNoYzlpdzNVeA?oc=5)
+
+2026-12-05 <span class="news-indication-tag">アトピー性皮膚炎</span>
+
+<span class="news-basis">対応：「アトピー性皮膚炎」→ 既存の適応症</span>
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yZ1pkdGxNTGNyeUZmUFBvYTJKWkxSSjZjQkcxVVFweGFhWUVUSjFjRXZuWmxHcWtBLXBzRktYY1N5eTNQanJra18wb0prU2ZkMlVySmp2dWZCZVBKSlM40gFkQVVfeXFMTldMbUFaQ3QzenlkNlBDdF9xOEFzYnVGWnNSZkx2YWlPdFY5NzZBejBJUnAwbFlSQUc3MmJqQTA1dU04WDd0SzBnVlhOSnl5a1hIRFlQTnp0cGhxQnNoYzlpdzNVeA?oc=5)
+
+---
 
 ### [心室細動による心停止が2件発生し、広範囲の心筋虚血のリスクが遅れて生じた。](https://news.google.com/rss/articles/CBMiogFBVV95cUxQaENFWmppMFNDVEFYY1RmbEJTRjFuVDJrdzhJd240Nm9IVWZpX0ZhN1ctRGNUcW9QNEtzQ2RRM3ZGcUdrUl9oTzFEYWliRjRqNEZZeWVINVBxUzJqaFZfN2xabVctZkpieEZCV1R3bEc4R0d4dG00dFlTejB3QUc0aDlGRm04Rk54U3NEeFBmN3Fpb2ZGNXAtRmU4aURJS29nQVE?oc=5)
 

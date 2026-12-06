@@ -3,9 +3,9 @@ layout: default
 title: "慢性副鼻腔炎 (chronic rhinosinusitis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "慢性副鼻腔炎 (chronic rhinosinusitis) に関する健康ニュース。ニュース 1 件、関連医薬品 3 件。"
+description: "慢性副鼻腔炎 (chronic rhinosinusitis) に関する健康ニュース。ニュース 2 件、関連医薬品 3 件。"
 permalink: /news/chronic-rhinosinusitis/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # 慢性副鼻腔炎 (chronic rhinosinusitis) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="慢性副鼻腔炎 (chronic rhinosinusitis) に関するニュースは？">
-<strong>慢性副鼻腔炎 (chronic rhinosinusitis)</strong> には現在 <strong>1 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>慢性副鼻腔炎 (chronic rhinosinusitis)</strong> には現在 <strong>2 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## 関連ニュース（1 件）
+## 関連ニュース（2 件）
+
+### [日本副鼻腔拡張デバイス市場、2035年に3億4,480万米ドルへ拡大、CAGR 7.40％、低侵襲治療の普及と慢性副鼻腔炎患者の増加が市場成長を後押し](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5sRk9OZUVmejI4WnhlN01wRW5Hb1FSMkZPR2hwckRtX2dYVlgxMmdYc3NpYVEwX01vWWFOdVdkWldrWGptbDNv?oc=5)
+
+2026-12-05
+
+出典: [Newscast.jp](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5sRk9OZUVmejI4WnhlN01wRW5Hb1FSMkZPR2hwckRtX2dYVlgxMmdYc3NpYVEwX01vWWFOdVdkWldrWGptbDNv?oc=5)
+
+---
 
 ### [日本副鼻腔拡張デバイス市場、2035年に3億4,480万米ドルへ拡大、CAGR 7.40％、低侵襲治療の普及と慢性副鼻腔炎患者の増加が市場成長を後押し](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9TNjF0TmdWclVuVW9ITlpORG11ZjRmVWdadWVlYktqSkluaXlqdk9mY2E1Y1kybUR5U2xqRktscHJiRWNINFJtSG5yNG1GQ3c?oc=5)
 

@@ -1,16 +1,99 @@
 ---
-layout: id_redirect
-permalink: /news/lactulose/
-sitemap: false
-search_exclude: true
+layout: default
+title: "ラグノスＮＦ経口ゼリー分包１２ｇ　５４．１６７％ 関連ニュース"
+parent: 健康ニュース
 nav_exclude: true
+description: "ラグノスＮＦ経口ゼリー分包１２ｇ　５４．１６７％ に関する健康ニュース。予測適応症 8 件。"
+permalink: /news/lactulose/
+last_modified_at: 2026-12-06
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/lactulose/">
-<meta http-equiv="refresh" content="0; url=/drugs/lactulose/">
-<script>location="/drugs/lactulose/"</script>
-<a href="/drugs/lactulose/">/drugs/lactulose/</a>
-</html>
+
+# ラグノスＮＦ経口ゼリー分包１２ｇ　５４．１６７％ 関連ニュース
+
+[← ニュース一覧に戻る]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="ラグノスＮＦ経口ゼリー分包１２ｇ　５４．１６７％ に関するニュースは？">
+<strong>ラグノスＮＦ経口ゼリー分包１２ｇ　５４．１６７％</strong> には現在 <strong>1 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
+</p>
+
+<div class="key-takeaway">
+このページは ラグノスＮＦ経口ゼリー分包１２ｇ　５４．１６７％ のAI予測適応症と最新の健康ニュースをまとめたものです。オレンジ色で示された適応症は、最近ニュースで取り上げられたことを示します。
+</div>
+
+<div class="drug-info-card">
+<strong>医薬品情報</strong>
+<ul>
+<li><strong>エビデンスレベル</strong>: L5</li>
+<li><strong>予測適応症（8 件）</strong>:<ul>
+<li>急性尿酸性腎症 (acute urate nephropathy)</li>
+<li class="indication-matched">nephrolithiasis<span class="indication-tag">📰 腎結石</span></li>
+<li>obstructive jaundice</li>
+<li>bile duct disease</li>
+<li>biliary tract disease</li>
+<li>hyperphosphatemia (disease)</li>
+<li>exercise-induced malignant hyperthermia</li>
+<li>bile duct neoplasm</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/lactulose/' | relative_url }}">医薬品レポート全文を見る →</a></p>
+</div>
+
+## 関連ニュース（1 件）
+
+### [新たな研究により、腎結石の再発を防ぐことができる簡単な習慣が明らかになった。](https://news.google.com/rss/articles/CBMimwFBVV95cUxNUW5vVFU0VXQ5VU9VZkhiR0N0aHZOQ29YTmhYY2JkZ3cyZU5HbnoyUnFDQUxhcUx0cnRadFlDYmhkS05jZWczSGoxMnBKeGFxMVRvVDlrMEhDMldaOTRvNURjZ3ZLVE44aGJReVNsbmREUzh0MVdsTlRZbnRqdHRJMFdvaUxwU0RjRjV2U0p4Qjg4aWpVbFRpb0tPSQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">腎結石</span>
+
+<span class="news-basis">対応：「腎結石」→ 予測適応症「nephrolithiasis」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxNUW5vVFU0VXQ5VU9VZkhiR0N0aHZOQ29YTmhYY2JkZ3cyZU5HbnoyUnFDQUxhcUx0cnRadFlDYmhkS05jZWczSGoxMnBKeGFxMVRvVDlrMEhDMldaOTRvNURjZ3ZLVE44aGJReVNsbmREUzh0MVdsTlRZbnRqdHRJMFdvaUxwU0RjRjV2U0p4Qjg4aWpVbFRpb0tPSQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責事項</strong>: 本ページのニュースはシステムが自動収集したものであり、研究上の参考情報にすぎず、医療アドバイスを構成するものではありません。
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>
