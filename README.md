@@ -155,7 +155,7 @@ flowchart TD
 | node.csv | [Harvard Dataverse](https://dataverse.harvard.edu/api/access/datafile/7144482) |
 | kg.csv | [Harvard Dataverse](https://dataverse.harvard.edu/api/access/datafile/7144484) |
 | edges.csv | [Harvard Dataverse](https://dataverse.harvard.edu/api/access/datafile/7144483) |
-| model_ckpt.zip | [Google Drive](https://drive.google.com/uc?id=1fxTFkjo2jvmz9k6vesDbCeucQjGRojLj) |
+| TwTxGNN-model_ckpt.tar.gz.part-* | [GitHub Release (TwTxGNN data-20261016)](https://github.com/yao-care/TwTxGNN/releases/tag/data-20261016) |
 
 ### ステップ 2: 依存関係のインストール
 
@@ -231,7 +231,7 @@ PYTHONPATH=src python -m jptxgnn.predict.txgnn_model
 
 | ファイル | ダウンロード | 備考 |
 |------|------|------|
-| 事前学習済みモデル | [Google Drive](https://drive.google.com/uc?id=1fxTFkjo2jvmz9k6vesDbCeucQjGRojLj) | model_ckpt.zip |
+| 事前学習済みモデル | [GitHub Release (TwTxGNN data-20261016)](https://github.com/yao-care/TwTxGNN/releases/tag/data-20261016) | TwTxGNN-model_ckpt.tar.gz.part-* |
 | node.csv | [Harvard Dataverse](https://dataverse.harvard.edu/api/access/datafile/7144482) | ノードデータ |
 | kg.csv | [Harvard Dataverse](https://dataverse.harvard.edu/api/access/datafile/7144484) | 知識グラフデータ |
 | edges.csv | [Harvard Dataverse](https://dataverse.harvard.edu/api/access/datafile/7144483) | エッジデータ（DL用） |
