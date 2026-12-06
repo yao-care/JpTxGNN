@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "リウマトレックスカプセル２ｍｇ（選） に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/methotrexate/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # リウマトレックスカプセル２ｍｇ（選） 関連ニュース
@@ -40,6 +40,16 @@ last_modified_at: 2026-12-05
 </div>
 
 ## 関連ニュース（50 件）
+
+### [胃がん・食道がん・大腸がん…手術だけど痛くない「内視鏡のプロ」がいる「本当に実力ある病院」を一挙大公開](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VdHZLczBwbW1nVW5MaV9La0FGc2VHTTYwZmVsS0FJR3ZXOTVzajJaaEhYaG40SU9QeEU4UHowRXcyYUhsYkwxY3BKUDBrUW1CVE0tclUtcnQtMTlhTEE?oc=5)
+
+2026-12-05 <span class="news-indication-tag">胃がん</span> <span class="news-indication-tag">食道がん</span> <span class="news-indication-tag">大腸がん</span>
+
+<span class="news-basis">対応：「胃がん」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VdHZLczBwbW1nVW5MaV9La0FGc2VHTTYwZmVsS0FJR3ZXOTVzajJaaEhYaG40SU9QeEU4UHowRXcyYUhsYkwxY3BKUDBrUW1CVE0tclUtcnQtMTlhTEE?oc=5)
+
+---
 
 ### [【闘病】「明日は目が覚めませんように」…青アザと鼻血から始まった『急性リンパ性白血病』(メディカルドック)](https://news.yahoo.co.jp/articles/3a0ba4f163a7989e6784c8cef5fb605fbceef104?source=rss)
 
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-05
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/eab1eb0607a37c40d8c602fbb1a8764b1dc13a05?source=rss)
-
----
-
-### [【闘病】25歳で『乳がん』ステージ2A 後悔は「医療保険に入っていなかったこと」（メディカルドック）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5WckJjUDl5UThGeXk2MmFzY3FHcjcwaHNpZTZITElGN2dZdnQ1ZUVpQkxiUGdjdUI2Q0x1ZDZzd0FlOHh3bzJnNk9ubHdrUHdKUlJsLWliMWRWaFY1QXRJZm11bmxjOUdpN1BVVl9rS3JNa2xfa3VwaEV4QVZmTVU?oc=5)
-
-2026-11-14 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5WckJjUDl5UThGeXk2MmFzY3FHcjcwaHNpZTZITElGN2dZdnQ1ZUVpQkxiUGdjdUI2Q0x1ZDZzd0FlOHh3bzJnNk9ubHdrUHdKUlJsLWliMWRWaFY1QXRJZm11bmxjOUdpN1BVVl9rS3JNa2xfa3VwaEV4QVZmTVU?oc=5)
 
 ---
 

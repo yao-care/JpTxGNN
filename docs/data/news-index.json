@@ -1,40 +1,556 @@
 {
-  "generated": "2026-12-05T15:43:58.513931+00:00",
-  "count": 417,
+  "generated": "2026-12-06T00:11:44.696970+00:00",
+  "count": 449,
   "news": [
     {
-      "id": "13bed8b986cb",
-      "title": "「十二指腸潰瘍」で受診すべき“5つのサイン”！ 『空腹時の痛み』を和らげる習慣を解説 (2026年12月5日掲載)",
-      "published": "2026-12-05T10:07:52+00:00",
+      "id": "afa90064f44a",
+      "title": "アフリカから帰国した3人がマラリアに感染した。",
+      "published": "2026-12-05T23:56:02+00:00",
       "sources": [
         {
-          "name": "ライブドアニュース",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RWmVYeDhpT0g5RXk1dmZCN212dlhxbFMyamhSTHBlUkpZaEVUaEtfalA3YTlZbjNIYV9RbDFYY0Ywc2hMNks5UVVHaGdPQWJrWGJESzJoZEdlVWt1RHc?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5YNGpUSHJaeVBPQlNSMTQ3RFVkUFNqMm9pcGFPVktBTVRWQXJianFtWW5nZ1k4bGhQSUhzTnBoNTRqWV9GNVRONkQ2QldKbTh5cWhLU2gwNy1sZlVjMUhIOVNYaDV0M2hRQ3pGVmM4bEx0TmxYaHNQbEs2Wk5oZw?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "duodenal ulcer",
-          "keyword": "十二指腸潰瘍",
+          "name": "malaria",
+          "keyword": "マラリア",
           "related_drugs": [
             {
-              "slug": "teriparatide",
-              "name": "Teriparatide",
-              "url": "/drugs/teriparatide/"
+              "slug": "nadifloxacin",
+              "name": "Nadifloxacin",
+              "url": "/drugs/nadifloxacin/"
+            },
+            {
+              "slug": "ozenoxacin",
+              "name": "Ozenoxacin",
+              "url": "/drugs/ozenoxacin/"
             }
           ]
         }
       ]
     },
     {
-      "id": "f180bc7b013e",
-      "title": "高齢者向けインフルエンザ予防の機会を拡大する。",
-      "published": "2026-12-05T09:16:06+00:00",
+      "id": "ce7971641df3",
+      "title": "34歳の男性が、警告サインを無視したために大腸がんと診断された。",
+      "published": "2026-12-05T23:52:01+00:00",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3eHFfeUcwZ3dxVUd5TzZMR1pCUGZYdFhBd2kxblQ5UlhnbUpqTnlJcFpyaEdjbmJob3dISGM0VXBVTjN2OEQyZ2p4SzJ5UmxNdWNMUmlqajFKMXV3WE1VamZ0TWVpTDVSYjB5MnlqNl9SWEQyVTF5RGJnRERQZXc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTHZiZXRza010eGN5YzFadFJEM3ltX1hOOGdiaVh6aDdMYkZuTzBCZzhrLTFiMUZ2OThEQVg0Rk40MWJULWNRTTU0ajU5UUV0ekNOY3hISDZoTFNldzMwYzJKbDlUam8xNllhZTdxVllNQVlfNEJ0Z1dGUzBxVGVRc3JJbkJ5NjVYRV9lYVp0alkyUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "colonic neoplasm",
+          "keyword": "大腸がん",
+          "related_drugs": [
+            {
+              "slug": "carboplatin",
+              "name": "Carboplatin",
+              "url": "/drugs/carboplatin/"
+            },
+            {
+              "slug": "gemcitabine",
+              "name": "Gemcitabine",
+              "url": "/drugs/gemcitabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e72a128aef71",
+      "title": "肺がん疑いで経過観察中に病変が増大、体への負担が少ない治療は手術？放射線療法？　がん電話相談から(産経新聞)",
+      "published": "2026-12-05T23:30:00+00:00",
+      "sources": [
+        {
+          "name": "Yahoo! Japan Life",
+          "link": "https://news.yahoo.co.jp/articles/56d12217c73b48dffc7543d363d932cac4c1ed34?source=rss"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "がん",
+          "related_drugs": [
+            {
+              "slug": "alectinib",
+              "name": "Alectinib",
+              "url": "/drugs/alectinib/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "テグレトール錠１００ｍｇ（選）",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "肺がん",
+          "related_drugs": [
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "98b3b0db153f",
+      "title": "「発達障害」なのにうつ病と診断…大人になって二次障害を招く“重ね着症候群”の恐ろしさとは(オトナンサー)",
+      "published": "2026-12-05T23:00:53+00:00",
+      "sources": [
+        {
+          "name": "Yahoo! Japan Life",
+          "link": "https://news.yahoo.co.jp/articles/7701c5b6ab93dd476eead34e664832b741a34b67?source=rss"
+        },
+        {
+          "name": "オトナンサー",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE81YTdFbjlpRTE3Q2ozUnZCbGJaTUowemNVN1hPaFBkdU9OUFNNSDNSMWJGTG9mU2cwNFV4TThQTFl3QkxRWTZleFdB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "うつ病",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "9df9567ff846",
+      "title": "なぜか仕事ができない人に共通する、たった一つの習慣(ダイヤモンド・オンライン)",
+      "published": "2026-12-05T23:12:17+00:00",
+      "sources": [
+        {
+          "name": "Yahoo! Japan Life",
+          "link": "https://news.yahoo.co.jp/articles/27c8602cc34ff59260a25ae094ae33e46716b4f8?source=rss"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "がん",
+          "related_drugs": [
+            {
+              "slug": "alectinib",
+              "name": "Alectinib",
+              "url": "/drugs/alectinib/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "テグレトール錠１００ｍｇ（選）",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "18dcf476275b",
+      "title": "大腸がん予防のため意識したい“5つの食習慣”",
+      "published": "2026-12-05T22:00:00+00:00",
+      "sources": [
+        {
+          "name": "ｄメニューニュース",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE00djdLdnd1N21NS2xHR3luNl9NRVQwYjZqaGV3M0E0WjIyLWphWjJnTEFlTlpRYjczT2I1bFZRRGxTM1YtYlJJdW9SUHFMcDZCck1nYndpRlNxTVJySVVGV3ZzSk9ZWGs2RXEyaGUwOUhwZlNmeF9kS2xB0gF_QVVfeXFMT1pRcFZMTUgwRlY5amVZenJxNE9VZkN1ZEVFU0xSb19JQzFsQkJKa0VDSER4U3VSdzlqamdXYW41QXhwS3BhQW9DdDd2UHd4V0x4UTRkWG4yclVjMk5CenhLY2ZJYS1GR3B4UzRza3BybFRzMVAzelAyUi14OEpqZw?oc=5"
+        },
+        {
+          "name": "ライブドアニュース",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vNFRBb2ZOVHlqeEVGdld2a2JxTlNvWHpOeDA0U29xYU9sMmRua1RhbEo3VnpLckt0UzNOb3lKNW4taVVwSWJhTE1nbFE3T1dUOEtSZTRKVW43WlFTelFR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "colonic neoplasm",
+          "keyword": "大腸がん",
+          "related_drugs": [
+            {
+              "slug": "carboplatin",
+              "name": "Carboplatin",
+              "url": "/drugs/carboplatin/"
+            },
+            {
+              "slug": "gemcitabine",
+              "name": "Gemcitabine",
+              "url": "/drugs/gemcitabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "32d84cbf5a86",
+      "title": "胃がん・食道がん・大腸がん…手術だけど痛くない「内視鏡のプロ」がいる「本当に実力ある病院」を一挙大公開",
+      "published": "2026-12-05T22:00:00+00:00",
+      "sources": [
+        {
+          "name": "ライブドアニュース",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VdHZLczBwbW1nVW5MaV9La0FGc2VHTTYwZmVsS0FJR3ZXOTVzajJaaEhYaG40SU9QeEU4UHowRXcyYUhsYkwxY3BKUDBrUW1CVE0tclUtcnQtMTlhTEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gastric cancer",
+          "keyword": "胃がん",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "esophageal cancer",
+          "keyword": "食道がん",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "colonic neoplasm",
+          "keyword": "大腸がん",
+          "related_drugs": [
+            {
+              "slug": "carboplatin",
+              "name": "Carboplatin",
+              "url": "/drugs/carboplatin/"
+            },
+            {
+              "slug": "gemcitabine",
+              "name": "Gemcitabine",
+              "url": "/drugs/gemcitabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "521702517815",
+      "title": "松本人志 大腸がん療養から復帰「毎日が地獄」入院生活を赤裸々告白 マッチョ姿見せ快復アピール「もう今は大丈夫だと思う」",
+      "published": "2026-12-05T20:00:00+00:00",
+      "sources": [
+        {
+          "name": "デイリースポーツ",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MRDB6cVBsZmhQWFJUeDFpdHBKcHUweGhDQVBDaDJtaHNYVFZFOU56TVNkY1JaUS1BdnJPVlB6bkNhWjVNWEwzbGJoNGJGclJZWnltSFlsV0lkMGFrV1JRQ18tTWNEVFRXT2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "colonic neoplasm",
+          "keyword": "大腸がん",
+          "related_drugs": [
+            {
+              "slug": "carboplatin",
+              "name": "Carboplatin",
+              "url": "/drugs/carboplatin/"
+            },
+            {
+              "slug": "gemcitabine",
+              "name": "Gemcitabine",
+              "url": "/drugs/gemcitabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f5e69a141718",
+      "title": "川口春奈が「ステージⅣの大腸がん」患者役…「大号泣」の声 興行収入10億円突破 映画『ママがもうこの世界にいなくても』",
+      "published": "2026-12-05T18:21:37+00:00",
+      "sources": [
+        {
+          "name": "山陽新聞",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZWFjaFp1Qmp6ay1uLS1pUHpNdHV1U3gtRTJwS0NIVkhvM1ZEVjBoamRlS1pSZFhseV9GdzY1Ml81bjlrdVNITFU2MTd4OHNiaXg3cUppX01HVXlDQ2t0T0w2UzZvazRPZUd4X01NR0hYdzVNbFZXdEdDZ21VSEZMeENzYUNXR0NadWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "colonic neoplasm",
+          "keyword": "大腸がん",
+          "related_drugs": [
+            {
+              "slug": "carboplatin",
+              "name": "Carboplatin",
+              "url": "/drugs/carboplatin/"
+            },
+            {
+              "slug": "gemcitabine",
+              "name": "Gemcitabine",
+              "url": "/drugs/gemcitabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f4b25e5f19a4",
+      "title": "高繊維食は大腸がんのリスクを下げる可能性があり、1日あたりの必要量は?",
+      "published": "2026-12-05T17:26:38+00:00",
+      "sources": [
+        {
+          "name": "VOI.ID",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0OUFFbmpjLVd2US1CemQzN0wtWFNrb0x5Wm5WenJxTlE1aU1nTHFKbGZLalpqcU96eDRSaWM0U21UVnFjMDd2Nk5DSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "colonic neoplasm",
+          "keyword": "大腸がん",
+          "related_drugs": [
+            {
+              "slug": "carboplatin",
+              "name": "Carboplatin",
+              "url": "/drugs/carboplatin/"
+            },
+            {
+              "slug": "gemcitabine",
+              "name": "Gemcitabine",
+              "url": "/drugs/gemcitabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "68094d215728",
+      "title": "がん闘病中の桐谷さん、飲んでいる薬を説明 写真付きで「緑色のパッケージの薬は抗がん剤」",
+      "published": "2026-12-05T15:39:05+00:00",
+      "sources": [
+        {
+          "name": "山陽新聞",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2RGVZVVVhVGRzYzRZYTIwQXNCTlJaall5WmdlY1pIZFF2a2FBTDg2X0ZEOXdXeFc3UG5fd0tRLTI5QzBubmlNQ0FxMlY0QmtsNUo3WTh5TXVDR0E5SUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "がん",
+          "related_drugs": [
+            {
+              "slug": "alectinib",
+              "name": "Alectinib",
+              "url": "/drugs/alectinib/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "テグレトール錠１００ｍｇ（選）",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "414fc3e774c7",
+      "title": "大腸がんで休養していた松本人志が仕事復帰 入院生活は「毎日が地獄」（中日スポーツ）",
+      "published": "2026-12-05T14:51:33+00:00",
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zYW1uck1LRkQ2cHEweXl0UmdXUnFUeUM3OFdYSFFwZk9ZaTJ5VGdSTGZyY00yYklLeUZtQXNETjJ4MlNNTW1VNXZEeEkxWS1MY1ZBVkNYSGN1dU1Sa0YxQm5UbXdMUGczakNWVVBZbF9Hc05aOVZOUmNrS0pwMmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "colonic neoplasm",
+          "keyword": "大腸がん",
+          "related_drugs": [
+            {
+              "slug": "carboplatin",
+              "name": "Carboplatin",
+              "url": "/drugs/carboplatin/"
+            },
+            {
+              "slug": "gemcitabine",
+              "name": "Gemcitabine",
+              "url": "/drugs/gemcitabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "59b8aeed9010",
+      "title": "＜画像91 / 209＞【SDGs漫画】「強迫性障害を発症した話」著：ゆめの",
+      "published": "2026-12-05T13:48:46+00:00",
+      "sources": [
+        {
+          "name": "ウォーカープラス",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtU3ZOaGpwWEtSRlhiQllyOHlkdmpCR3JYb09UTm5oaWdJQWMwdjFTWnFVaTZSX19Bc1NrcmJUaW12b0JzeFpNaVRLVWcwU3hDWDBHYWIydjk2czBqV3FGMUVzN0VUVHQtci1Jb3B3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obsessive-compulsive disorder",
+          "keyword": "強迫性障害",
+          "related_drugs": [
+            {
+              "slug": "duloxetine",
+              "name": "サインバルタカプセル３０ｍｇ（選）",
+              "url": "/drugs/duloxetine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5cd39b1a0bcf",
+      "title": "インフルエンザに感染したくない人は食べるべし！医師が薦める免疫ケア食材5選（＠ＤＩＭＥ）",
+      "published": "2026-12-05T12:10:46+00:00",
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHM0FoNDRqblVPbVkxd3ZXUDNlQ1VWb0k0WWpSX214Q3YtdkRzck55bXdLdk8wQjUxRGRXQnl1Tk4xcTI5SkxUOXJCTzdMcWQ3eVZMclh3LXRrWF9pTGNuNnhlR2NxNksyS1NWM08tbmlCY1NtOGdSd0ZzbUxWSG8?oc=5"
         }
       ],
       "keywords": [
@@ -43,6 +559,18 @@
           "name": "influenza",
           "keyword": "インフルエンザ",
           "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "風邪",
+          "related_drugs": [
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
         }
       ]
     },
@@ -85,91 +613,6 @@
               "slug": "sulfasalazine",
               "name": "Sulfasalazine",
               "url": "/drugs/sulfasalazine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b03fd65ce7e5",
-      "title": "10年間インスリン注射を続けてきた36歳の女性は、その後、新たなタイプの糖尿病と再診断された。",
-      "published": "2026-12-05T04:25:10+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcE5IS2FkbEtTOVVubGppWTBWd0N6UHRvZG9PMTVydGRoZE5XNjlETWMtd3FsRnZ6VjhVQ0xyMHNrT1F3aEtGLWtrSlFDV1Ruazlrb2ZyNHRIdnpMd0NhTzQ1emZXZU1mQXBmUW10ejJTZUNWSTJPXzBrcHZlOG1IcUdvbk1aZXR3eS1OUXlodVZ4Vzd5dVo1SmJDbUhLYjdDVlZSN3l2OTVBXzNwdnc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "糖尿病",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "c49eaf1cc491",
-      "title": "日本副鼻腔拡張デバイス市場、2035年に3億4,480万米ドルへ拡大、CAGR 7.40％、低侵襲治療の普及と慢性副鼻腔炎患者の増加が市場成長を後押し",
-      "published": "2026-12-05T03:40:00+00:00",
-      "sources": [
-        {
-          "name": "Newscast.jp",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9TNjF0TmdWclVuVW9ITlpORG11ZjRmVWdadWVlYktqSkluaXlqdk9mY2E1Y1kybUR5U2xqRktscHJiRWNINFJtSG5yNG1GQ3c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chronic rhinosinusitis",
-          "keyword": "慢性副鼻腔炎",
-          "related_drugs": [
-            {
-              "slug": "ampicillin",
-              "name": "ビクシリンＳ配合錠　（２５０ｍｇ）",
-              "url": "/drugs/ampicillin/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
-            },
-            {
-              "slug": "tetracycline",
-              "name": "Tetracycline",
-              "url": "/drugs/tetracycline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5702b2352bba",
-      "title": "その少女は数日間高熱が続き、劇症型心筋炎のため重篤な状態に陥っていた。",
-      "published": "2026-12-05T03:25:10+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSlBqMnBiX0dFSHZDNk1QX2VJSlh6Vmdzc3ZJanVqRm9mbDVjUHJHZUIxaVRGdmJQWnZSbmd3N25VZm4tdUo0ekFUVmJRS1k2WGR5blE1Z0ZDMkYwUS1adDJZTWNubHZFdWVSRWRSOV9wZGh6bHdwYjFOTkRHY1VGY0I1X0trM1E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sepsis",
-          "keyword": "敗血症",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "respiratory failure",
-          "keyword": "呼吸不全",
-          "related_drugs": [
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
             }
           ]
         }
@@ -297,25 +740,25 @@
       ]
     },
     {
-      "id": "1d1babc3b954",
-      "title": "《“ツボ押し”で感染症予防》全身に「気」を巡らせて免疫力アップ、風邪・インフル・コロナを寄せ付けない習慣",
-      "published": "2026-12-04T22:15:00+00:00",
+      "id": "8cfbefa9dfd7",
+      "title": "画像1 / 71＞「鍵閉めたよね？」何度確認しても不安が消えない!?強迫性障害の原因は家庭環境に？どんな障害があっても「自身を大事に」作者の思い【インタビュー】",
+      "published": "2026-12-04T21:14:49+00:00",
       "sources": [
         {
-          "name": "週刊女性PRIME",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMQjV1U0Y0c0NrTXhyWjA4QlhBWFp0NDZTZGhIQzdMTndNb3R3UEo0LWNld25PVVV2ajd0QnlYSkN2M2tZX0RiUzFVd0J0eHlwcUhWR2h5VE1PWllY?oc=5"
+          "name": "ウォーカープラス",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5a2dhQzRrc25vOVVnR0NJRTY5cEtiWDBvREJiQ180VW5sTGpsSTE4b3VNd0xYMU91QTJQTWVfT3lVV1JtM0swcHpRWEs3ckpWak1UMEhuTjZSc1pveUgwSjhBLUR1UU01SUdoQm1B?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "common cold",
-          "keyword": "風邪",
+          "name": "obsessive-compulsive disorder",
+          "keyword": "強迫性障害",
           "related_drugs": [
             {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
+              "slug": "duloxetine",
+              "name": "サインバルタカプセル３０ｍｇ（選）",
+              "url": "/drugs/duloxetine/"
             }
           ]
         }
@@ -397,21 +840,42 @@
       ]
     },
     {
-      "id": "fa4ac8b89599",
-      "title": "インフルエンザワクチンで「感染は防げない」。フルミストのメリットは？今こそ知りたい基本知識（ESSE-online）",
-      "published": "2026-12-04T11:00:36+00:00",
+      "id": "6df21c3956c8",
+      "title": "脛骨膝関節置換コンポーネント市場の2035年予測：高齢化と変形性膝関節症の有病率上昇が年率5%前後の成長を促進",
+      "published": "2026-12-04T11:21:11+00:00",
       "sources": [
         {
-          "name": "Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYUhfaXNfdHBwNGpjSm10ZjctVWR4Mk5tcnNOV1J6ZElNN25NdEpKTk9vQ1YzT3hnd1YyYXdyWEM5cUNRLWxXUkVuazJySlVnY2wxczFHaWtybklmS1UyZU40UlM2ZlJ3UU45S0twTUNXNko3bHoxWjJhY2RoR2tDUHRfSl9xcGJN?oc=5"
+          "name": "IndexBox",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNSURjSzk1VlpmZ1hZRUVVMWM2azZSUWVOT2tsSnQ2UGtacmgzcFB6WFllM0s0TEFLbzdsUUREcVZJSVRjamZscE93dk1HWTQ1SnNkWGpLbmk2ZVpWMUcwc3ZjYmgxTkd3WU9sRV9JdDVfYW1XeE1xR3ctcEpNX3daaUo5MC12T2ZSSlVOSDdBQ3ZFMVZRUnYtLTFLclc2cW9qTWNzcllnN3dQTkpVNFZOVm8tam82X294Qmc0Z0lhUmhLYThKUC1Lei14YW9NZDFoc0IzY185VE1mRXBkaERPOUNvMFBUQjdhVUUxQkVvZkNaVlJmNFJBYTFueWlMdjFX?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "influenza",
-          "keyword": "インフルエンザ",
-          "related_drugs": []
+          "name": "osteoarthritis",
+          "keyword": "変形性膝関節症",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "プラビックス錠７５ｍｇ（選）",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            }
+          ]
         }
       ]
     },
@@ -503,69 +967,227 @@
       ]
     },
     {
-      "id": "3632cd4e020f",
-      "title": "インフルエンザが熊本県で注意報レベルに “謎かぜ”とは？咳や高熱が長引く場合は注意 - KAB 熊本朝日放送",
-      "published": "2026-12-04T09:45:00+00:00",
+      "id": "63e9f133f4a1",
+      "title": "ALK転座陽性の進行NSCLCに対するロルラチニブの有効性は約7年の長期観察でも維持されることが日本人で確認【日本肺癌学会2026】",
+      "published": "2026-12-04T09:45:01+00:00",
       "sources": [
         {
-          "name": "KAB 熊本朝日放送",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FRElmSFd3NDY1cEItd1BmelhmMk5HdEl4QjBHcXJyYVNSSFdnNXRMcHNsRFFUMVBNNG5BNWFKWVBLUUdoNnByMGFMS0gzcjJvYmhQc3Vn?oc=5"
-        },
-        {
-          "name": "ｄメニューニュース",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrRE5kSjNBNDZqNy1kTjNNTEhkRk1rZTFRQlJZbm55c1F0bllXcXB2Q3gzRFZuak1FcFNQMnRPNFNhTzlpTU9vd3J5T3RJUF80d1lyODJhMHZVcl9EX0c0U1M0ek1vNFg2UVhNT24wM3UtdDNCVkE?oc=5"
+          "name": "日経メディカル",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMlkyUHo0Q0hybmJmb3FxM3dSVzJDSTAtQW8zTzVFZjhDelpWZTdqX3A3NnFRY3IxaHVRVjJtcWVDdlVCdWxMTzlBTDdvRUx4a2YxU29Vb2RMa3dkSmVqNjdIT3V3NmZBdzgxNlA0bW1VNWl2R1NFd1FGa3o0cEdGbjl4MF9hWmNk?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "influenza",
-          "keyword": "インフルエンザ",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "かぜ",
+          "name": "small cell lung carcinoma",
+          "keyword": "肺癌",
           "related_drugs": [
             {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
             }
           ]
         }
       ]
     },
     {
-      "id": "8fb5402482ae",
-      "title": "lynch.葉月 声帯ポリープ除去手術後の経過報告「お医者さまより歌唱の許可がおりました」（スポニチアネックス）",
-      "published": "2026-12-04T04:20:40+00:00",
+      "id": "2507b1766fac",
+      "title": "アッヴィ、多関節に活動性を有する若年性特発性関節炎を適応とする「リンヴォック(R)内用液」を日本で販売開始 - AGARA 紀伊民報",
+      "published": "2026-12-04T09:13:00+00:00",
       "sources": [
         {
-          "name": "Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIcXJKRGpEcVlfY0lMRU1NbW55cXM2UnpIMW5LeUh6ZFF3Z25Ea2x4dXJhVTQxTDBNQWV1bWZYRVhXX0wyczByc2JudUtvNkNuNk9BWjE4M2o5RlVHMzhTWHFFbWEwd3Q1VWFia2dLenIzR2hhamRDckNHREZhaEk?oc=5"
-        },
-        {
-          "name": "Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQT0ROWFRHd1VHUnZWSm1fRVpYLXEwTUc0THI0c3I1SGZ2WTlqTFlITXNUUldxLUs5LTZOTFBaTTE4NnBTZHlNNDhrd2pqT1RPNUxEbmVVYmg1SEZ6eUs4OHgxU2E3eDlUMjJCcVNuRlpfZzhuaFNKU3FqdjJOYUw3R2dsZkpyWnZfZ1RoS2lR?oc=5"
+          "name": "AGARA 紀伊民報",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xRm1hTEdESUN2NTQ1Rm5EeWxoOGNPYms5Vno0R09GZHZUYUFVTnFVbTZzTDREQzNrWjZKZ01sczJ5cnR5S0ZzYmFqX1V6M2lG?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "polyp of vocal cord",
-          "keyword": "声帯ポリープ",
+          "name": "juvenile idiopathic arthritis",
+          "keyword": "若年性特発性関節炎",
           "related_drugs": [
             {
-              "slug": "budesonide",
-              "name": "シムビコートタービュヘイラー６０吸入（選）",
-              "url": "/drugs/budesonide/"
+              "slug": "diclofenac",
+              "name": "ボルタレンサポ５０ｍｇ（選）",
+              "url": "/drugs/diclofenac/"
             },
             {
-              "slug": "tranilast",
-              "name": "Tranilast",
-              "url": "/drugs/tranilast/"
+              "slug": "felbinac",
+              "name": "Felbinac",
+              "url": "/drugs/felbinac/"
+            },
+            {
+              "slug": "indomethacin",
+              "name": "Indomethacin",
+              "url": "/drugs/indomethacin/"
+            },
+            {
+              "slug": "tramadol",
+              "name": "トラマールＯＤ錠５０ｍｇ（選）",
+              "url": "/drugs/tramadol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "487567ac1feb",
+      "title": "＜WEBアンケート＞肺がん患者さんの検査と治療についてお伺い",
+      "published": "2026-12-04T08:03:45+00:00",
+      "sources": [
+        {
+          "name": "がん情報サイト「オンコロ」",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1seHB1LTJvUjlVUVFqZ0Z6NDBEdGJnbmdLaFM3TG1ocWNYRlctM2hCMWtLemxhZGxka25PODdXUjl5U0FxLXFQR3ZualFWNzBBaldB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "がん",
+          "related_drugs": [
+            {
+              "slug": "alectinib",
+              "name": "Alectinib",
+              "url": "/drugs/alectinib/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "テグレトール錠１００ｍｇ（選）",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "肺がん",
+          "related_drugs": [
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c00321a131a3",
+      "title": "韓国Voronoi、EGFR肺がん新薬「VRN11」の韓国国内第1b/2相試験を承認…脳転移で完全奏効20% - BigGo ファイナンス",
+      "published": "2026-12-04T05:55:00+00:00",
+      "sources": [
+        {
+          "name": "BigGo ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rWG1SWEtRTEpUbnRCS3lsV3NMLThKbWtyU1REQ0xQTGdWekh3SU1HS1V3TmhCOGZtcGVISW9Cc2U4Ym9VdG9JR244NVhQdkRpeUEtTlphUXhPdXdHR1pMa2xka29ieXlwQUJ4aGNjT0VDazFl?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "肺がん",
+          "related_drugs": [
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9b4c0edf90ca",
+      "title": "中国生物製薬、肺がん一次治療の新療法が好成績 第3相試験で無増悪生存期間11.2カ月、リスク3割減 - BigGo ファイナンス",
+      "published": "2026-12-04T05:05:00+00:00",
+      "sources": [
+        {
+          "name": "BigGo ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBza20yQ25fdU90LTBBQUdPVU9ZaUV1cC1UeDFUTFRkcWNQRUNpQUhFSmliOWY1NHBCUGN2a0NGTUExdEdnSXpaRjk2NjlXbXh1Tjc2bmxMME02OHUyMXBJQWVVY01aaTM5a0lkN2N3N1R1Qmhh?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "肺がん",
+          "related_drugs": [
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5bc8fd631144",
+      "title": "非小細胞肺がん向けモノクローナル抗体の世界市場（2026年～2032年）、市場規模（5 mg/mL、10 mg/mL、25 mg/mL、50 mg/mL）・分析レポートを...",
+      "published": "2026-12-04T04:00:00+00:00",
+      "sources": [
+        {
+          "name": "アットプレス",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1PeUVHX0E0MzBXblRSNHNtZFFpNTZLTERCdHR3WDFsUFJMQXJOR1JFeTFwNkxPaWtCYjRBc2lPQ19hR1NJX2RYSlZEMDNEYkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "non-small cell lung carcinoma",
+          "keyword": "非小細胞肺がん",
+          "related_drugs": [
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
             }
           ]
         }
@@ -591,142 +1213,6 @@
               "slug": "alectinib",
               "name": "Alectinib",
               "url": "/drugs/alectinib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d0138ed74339",
-      "title": "過度なダイエットで髪が抜ける…“休止期脱毛症”の怖さはタイムラグにあり？ 元に戻るまで「半年～1年」",
-      "published": "2026-12-03T10:42:43+00:00",
-      "sources": [
-        {
-          "name": "山陽新聞",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kYnZyT0hWWFNya2FpcTYxcUZ6NHRKOWpMM29oNVZxY3I0WXM5OGtQTEJJSTNPcFRTRHVhd05FeDRFaTB5Tm5LTmRHYlhVSzUxSGpIOXFyVy1KcjJGUlRKMkthUXNvVzg?oc=5"
-        },
-        {
-          "name": "山陽新聞",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIVG9QR1NORUhOczJzX3NjMVRobTdjNWxUZnJpTWp0eFZ4NEhBOGoycm1UeWpYdmZma1NSNXhicThrbUMyN0dvLVppZDFRTk5iUzJYMEdIYk9BcFN5?oc=5"
-        },
-        {
-          "name": "福井新聞社",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2Vzdhbkg3Qjlwc0N0czZCN1lXU3hlX05vWWJzNk1xaHJtdzh4WU4zbEpzSjFFMF9hR3c3V0ZUeGhVTkxaWWU5bVpJdzZCS3pJRkNEd3lXN3luQm9tZ2MzNm9iWXVaaTdWUmI0NA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "telogen effluvium",
-          "keyword": "休止期脱毛症",
-          "related_drugs": [
-            {
-              "slug": "betamethasone",
-              "name": "リンデロン−Ｖ軟膏０．１２％（選）",
-              "url": "/drugs/betamethasone/"
-            },
-            {
-              "slug": "dexamethasone",
-              "name": "サンテゾーン点眼液（０．１％）（選）",
-              "url": "/drugs/dexamethasone/"
-            },
-            {
-              "slug": "hydrocortisone",
-              "name": "ヘモレックス軟膏",
-              "url": "/drugs/hydrocortisone/"
-            },
-            {
-              "slug": "methylprednisolone",
-              "name": "Methylprednisolone",
-              "url": "/drugs/methylprednisolone/"
-            },
-            {
-              "slug": "prednisolone",
-              "name": "プレドネマ注腸２０ｍｇ",
-              "url": "/drugs/prednisolone/"
-            },
-            {
-              "slug": "triamcinolone",
-              "name": "レダコート軟膏０．１％（選）",
-              "url": "/drugs/triamcinolone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "94f789e02043",
-      "title": "UNSW、卵巣がんの組織画像と治療後の転帰を結び付けるAIを研究",
-      "published": "2026-12-03T23:05:34+00:00",
-      "sources": [
-        {
-          "name": "remio",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWm03dk45RllsUHV5X19YYm1HUzB1SnJTLUdWOEdiN3hLUVJpOFJkVl8wNW9mNl9nOGw2Y2lzUl8ySGFVWTlXMEVvTzdSRUEtRUpUWFRBS3pqY1BSZ2dOeC1NOW9rSEUwUzktNV94SlpEaWZaMUdLZGcwUm01Tm11ZzBwaUhRdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "ovarian carcinoma",
-          "keyword": "卵巣がん",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "156e9102e2dd",
-      "title": "【画像】「十二指腸潰瘍」が食後“2〜3時間”で痛む理由！『胃潰瘍』とは逆になる原因とは？",
-      "published": "2026-12-03T11:07:33+00:00",
-      "sources": [
-        {
-          "name": "ライブドアニュース",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9uWUQxWXZtUDhGVnNvZjFDSkdZY0Q1ODZ3ZTN3ZWZXNkM1bnNFNHdTZkptS09vMkpxRU0wZmpWWEFhVVlrdjExTzJPMWFyZU9pM1ZCWGpzWjNWU2hMbnRCYmpmYm9zQVB6TTJfRmtBNW1nSjR5bU5walJWaW8?oc=5"
-        },
-        {
-          "name": "ライブドアニュース",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBSFNEWFJFeW1vMmhHUUVQanZXa2pPTmZ3TE9BM3lBTzNyRlVrZHpOTFRUOTZYSEQtejB3SGtwLTNLaEllOGJickU4SU5VX0RmN0dWQmltXzdobFZiV3c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "duodenal ulcer",
-          "keyword": "十二指腸潰瘍",
-          "related_drugs": [
-            {
-              "slug": "teriparatide",
-              "name": "Teriparatide",
-              "url": "/drugs/teriparatide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c17b104d9659",
-      "title": "日本人の大腸がんの半数は腸内細菌の感染症！？という驚きの報告、親のリスクが子に伝わるのはこのせいかも…ではどんな対策がある？",
-      "published": "2026-12-03T20:00:00+00:00",
-      "sources": [
-        {
-          "name": "読売新聞",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9iTVRBNHdPZGdST2ZqYXcyaW1iUU03N3kxNVN6V29NczVFX0l6bXhoLUhPcmNZWVpTcXpSUm4ya09MS0lJdG1LeUxvUEhKYnRqYU8xV0h2SGpWWndnQmZoa3h0bUZwTlhSelhWNndn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "colonic neoplasm",
-          "keyword": "大腸がん",
-          "related_drugs": [
-            {
-              "slug": "carboplatin",
-              "name": "Carboplatin",
-              "url": "/drugs/carboplatin/"
-            },
-            {
-              "slug": "gemcitabine",
-              "name": "Gemcitabine",
-              "url": "/drugs/gemcitabine/"
             }
           ]
         }
@@ -798,149 +1284,65 @@
       ]
     },
     {
-      "id": "db6a97976537",
-      "title": "円形脱毛症 症状は様々…気づいたら すぐ皮膚科",
+      "id": "fdaf035a44a5",
+      "title": "変形性膝関節症、自家培養軟骨ジャックへの期待 根治が目指せる新たな選択肢に",
       "published": "2026-12-03T08:00:00+00:00",
       "sources": [
         {
           "name": "読売新聞",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3ZGLUcwOU96STFwZURYd09QY19fYmdLOUpHR0VZczRpVktyekZVcTZxOVZhNTM0cHdWR0s0dndjeEF3QTVXcEtHNGs1a1FNMFROX0t1YjVVLUxyZXFxUGk1OUFBX1pwUEFRVXFEbHV1VDF1NUdaU3lrdlkxQzNTN2dHRVgtbGZ1NVZONGNfWnpZWkNXTWc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOXA4TFU0VEgyUmpweGlXWG56UkVIOE9UZmotYzZDc1ZuaEtld3IwYjlkZFdkMWRJanhoZ3ljX0wzREJDak0zVU5CMDNfTDZQbnpsVXR1aS12Ni1Oc3NqeXhweDFaNkpjYzVmS09xQ2JTajAtU3lBVEEwTVVUOWtWRUF0Tkk4VjJmbGZjWkcxRQ?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "alopecia areata",
-          "keyword": "円形脱毛症",
+          "name": "osteoarthritis",
+          "keyword": "変形性膝関節症",
           "related_drugs": [
             {
-              "slug": "hydrocortisone",
-              "name": "ヘモレックス軟膏",
-              "url": "/drugs/hydrocortisone/"
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
             },
             {
-              "slug": "prednisolone",
-              "name": "プレドネマ注腸２０ｍｇ",
-              "url": "/drugs/prednisolone/"
+              "slug": "clopidogrel",
+              "name": "プラビックス錠７５ｍｇ（選）",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
             }
           ]
         }
       ]
     },
     {
-      "id": "6dda6635f6dc",
-      "title": "粘り気強い鼻水が…治療難しい好酸球性副鼻腔炎 鼻茸切除とステロイドで症状コントロール",
-      "published": "2026-12-03T08:00:00+00:00",
+      "id": "16d425e0b4f4",
+      "title": "特定の遺伝子変異をもつ肺がんの逐次治療法で初の第3相臨床試験 初回のオシメルチニブ単剤治療と比較して優越性は確認されず",
+      "published": "2026-12-03T05:00:00+00:00",
       "sources": [
         {
-          "name": "読売新聞",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeXdLOERlR0lQcm9TdkNMQXBLZHlpN1F5eFFhLVA0aWZHbDUybkNpbDhpMXlIcENpQ2x3dHRtOVM1VGlVOHp0VnVNYS1DeVc3bUtzVzM5OV9idkdwX1JMVl9WUXlKUVJXX3I0c0QzYkU5TV9SVW9NRWhkQzRMXzl3ZDBoODhXZ2E1aFRuUjgxMA?oc=5"
+          "name": "アットプレス",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1wLWN2VC05ajBzX2JkTTctbXlVM3E4VnpIWURoczk1RF9SVWlvaG5naG0tRFkwaVBualQ3SGtncEFUaEh1c21QWUQwNWticW8?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "sinusitis",
-          "keyword": "副鼻腔炎",
+          "name": "small cell lung carcinoma",
+          "keyword": "肺がん",
           "related_drugs": [
             {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8e0e90c57c7c",
-      "title": "【感染者数発表】インフルエンザ883人 再び「注意報レベル」に　ほか感染性胃腸炎など（11月23日〜11月29日）",
-      "published": "2026-12-03T07:05:00+00:00",
-      "sources": [
-        {
-          "name": "ｄメニューニュース",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LTHF2ODFkcHJ5UnpRTjF4YWZKOGYxd0liazlLRE91MjgwQWtueTA4c2hOem84b0c1RHJPblk5TFQwN3V3V2FTTHJadnh1LWpVWUFfd2VlZUpYMFlWZW1jcnI5MC1IdklDVUZkZy1uVl9FR3FX0gF0QVVfeXFMT0tMcXY4MWRwcnlSelFOMXhhZko4ZjF3SWJrOUtET3UyODBBa255MDhzaE56bzhvRzVEck9uWTlMVDA3dXdXYVNMclp2eHUtalVZQV93ZWVlSlgwWVZlbWNycjkwLUh2SUNVRmRnLW5WX0VHcVc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "influenza",
-          "keyword": "インフルエンザ",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "9b968ac1ce3f",
-      "title": "【医師解説】イエモン･吉井和哉が発症した｢喉頭がん｣の主な症状や原因とは?",
-      "published": "2026-12-03T06:04:32+00:00",
-      "sources": [
-        {
-          "name": "メディカルドック",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1kUDNxbGhBUl96NWNJT2pvZVM2RGIya1h1bzVKLU5jd0wwaE5QSzFjdENkNTlpZ3d1VWZ4YzJBaENmX2hQTDdLRnF3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "がん",
-          "related_drugs": [
-            {
-              "slug": "alectinib",
-              "name": "Alectinib",
-              "url": "/drugs/alectinib/"
-            },
-            {
-              "slug": "carbamazepine",
-              "name": "テグレトール錠１００ｍｇ（選）",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "carfilzomib",
-              "name": "Carfilzomib",
-              "url": "/drugs/carfilzomib/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
             }
           ]
         }
@@ -1220,6 +1622,31 @@
       ]
     },
     {
+      "id": "aa366a80c83b",
+      "title": "二重抗体薬が肺がん治験で効果、韓国勢は三重抗体開発",
+      "published": "2026-12-03T01:40:00+00:00",
+      "sources": [
+        {
+          "name": "Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbC1aWnZoVHZ1Wm9uYlExMjNnbW1RS0xfQU1CaG9rNjFOTWxqY09ydWxXVW5FSU5XalBZT2Q0QkZ1ajZDbmJVam9FOEVHQndKU3JoU19OYmhTR3g3WGVrRDZONUY2ekR5ZzJBTXdnaDJST0x0REhZQUR0MG4zUDVuUtIBlAFBVV95cUxPV0MzUDVHSHhqbDV1VVdnNnczVGFoeUoxVjY0Y193c2NTQU1pUnVhZXVoVUtiSy12SnRrTm1jd2I3eHU3NjF3cmxDTTllUWlfeFM4YktpMFNReE9CUGxVZ3UtRTRodjkwOTZDQ2liLUhRUmc3NUMyWFRsUVZSSDJiaGNHMzJVTkZYLXhPajh0bXhveVFr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "肺がん",
+          "related_drugs": [
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "9f11f5299a65",
       "title": "熱中症歴がアルツハイマー病と関連　重症ほど顕著　京大らが発表(ABCニュース)",
       "published": "2026-12-03T00:00:00+00:00",
@@ -1282,89 +1709,57 @@
       ]
     },
     {
-      "id": "5fc03ca7dc81",
-      "title": "ヤクルト・中村悠 今季は打球顔面直撃、円形脱毛症と苦悩 目指す「スーパーウルトラカムバック」 現状維持１・５億円でサイン",
-      "published": "2026-12-02T20:01:06+00:00",
+      "id": "123a27a1e0b9",
+      "title": "ウインナーを1日2本増やすと…「大腸がん」リスク18％上昇？ 加工肉＆赤肉が招く危険なメカニズム【医師が解説】",
+      "published": "2026-12-02T22:24:22+00:00",
       "sources": [
         {
-          "name": "Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRzBINDI0U3dLTWQxS3ZRb2NsWDVWUGJJbDFSYk02bmE2cFVya3A1VExhN0N4cjFqaUk5QzlocWF1bkZPT012dkVoN29NV3FXZ3pTQ0dBSkxJYVF4MV9nUmpRVGtteEtlOHBXYkhsTWY0WDhqTFJRTWVDS3lIb3p0Q1JhTEw2TXQtSFhaMkxB?oc=5"
-        },
-        {
-          "name": "UQライフ",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQc3o2UGdZalc0QUtmc2tqeUEwenNIMnhVcldiMWFIYnk2LS1tOGp5Q1VJMjkwRmZGR1A2ZkhFVjFYR0xqcGtRNFoySG1WUWdvX0VMMGQtTDdaQ1pUVHc3UmlEMFlFZkVVbE5MOTZSd3pyd0lqaGYwZTJNMWxFV3RRdWY3SQ?oc=5"
-        },
-        {
-          "name": "Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1WjdNeVRIVVU4dW1rYnRiUmlDU1h3MnhnMmptaWh3VmVJQzh6dURfQ3VYMXRGWlJieXQ5R1ZxdDN3SG1FN0FHSGpIVUxybkZ2Tmc5Z2Noa1ZZUHRLdTJ5UlVZaEFiVU1IaG5hcTRxRXFuUTdSeUpJRkp1OE5uTEU?oc=5"
+          "name": "ニコニコニュース",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90SDBXb0JSaHdSYzRJZTIxYVdGZEl1ckJpMGY2WTRwT25aUzhSNVFDdUtnS2ZMS1FETkNKcUZ5cmdRS0JOc0RxeDFmYUMwdkdrRXpIQjEtWXNpTVlvY3R2MWh1a29ZYXl1RkdET0U2Y0ZwQU1qTGc?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "alopecia areata",
-          "keyword": "円形脱毛症",
+          "name": "colonic neoplasm",
+          "keyword": "大腸がん",
           "related_drugs": [
             {
-              "slug": "hydrocortisone",
-              "name": "ヘモレックス軟膏",
-              "url": "/drugs/hydrocortisone/"
+              "slug": "carboplatin",
+              "name": "Carboplatin",
+              "url": "/drugs/carboplatin/"
             },
             {
-              "slug": "prednisolone",
-              "name": "プレドネマ注腸２０ｍｇ",
-              "url": "/drugs/prednisolone/"
+              "slug": "gemcitabine",
+              "name": "Gemcitabine",
+              "url": "/drugs/gemcitabine/"
             }
           ]
         }
       ]
     },
     {
-      "id": "82462721f9c0",
-      "title": "円形脱毛症治療に革命！治りにくい人にも効く薬、そのしくみとは",
-      "published": "2026-12-02T19:15:26+00:00",
+      "id": "2bc345646daa",
+      "title": "画像7 / 71＞「鍵閉めたよね？」何度確認しても不安が消えない!?強迫性障害の原因は家庭環境に？どんな障害があっても「自身を大事に」作者の思い【インタビュー】",
+      "published": "2026-12-02T21:19:45+00:00",
       "sources": [
         {
-          "name": "日本経済新聞",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84NDlmTHpXeDJMY0hnMkFKdTBRUjhsdGdRZGJsYUdyQ1pKRVliZ2Y0bUxHTzJaRmNZVmlEYWpBeHBaUjlOQnZKX3VBREd4WlNmOHF3SWFWMTZQSWpoWHVCeU5iRGlETDJPZDI4?oc=5"
+          "name": "ウォーカープラス",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqS25wNzI1aWtOMWF5a1RiYTNlczc5NEVLVHdiOGxveDBhWGxrOXRZVHYyb25GREVVb2x3X2FMRzU2ZEtHUUw1djFfR2psWWptRHJycnNodzc5SU8wN3JBZ1JUaXBGVGNPQVg5R2tn?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "alopecia areata",
-          "keyword": "円形脱毛症",
+          "name": "obsessive-compulsive disorder",
+          "keyword": "強迫性障害",
           "related_drugs": [
             {
-              "slug": "hydrocortisone",
-              "name": "ヘモレックス軟膏",
-              "url": "/drugs/hydrocortisone/"
-            },
-            {
-              "slug": "prednisolone",
-              "name": "プレドネマ注腸２０ｍｇ",
-              "url": "/drugs/prednisolone/"
+              "slug": "duloxetine",
+              "name": "サインバルタカプセル３０ｍｇ（選）",
+              "url": "/drugs/duloxetine/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "0a6f9a3dd93c",
-      "title": "片頭痛治療、新規薬剤の処方割合に専門医と非専門医で3〜7倍の差",
-      "published": "2026-12-02T14:45:19+00:00",
-      "sources": [
-        {
-          "name": "日経メディカル",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ0VSTFRfUVM0UlBNcFc5MEJGaURzTkx2R0VWNFNBeTgyczlERWExcjdJMFVjZXI1cjhVa2xfV0dVTVRtbEFra09FZXJmeXRTeFExY3B0a0JnT0NvbzFXa0ZoYXVLNUZ3eFlVNUlDSDItNjU3eWMwZE1DQjlQRnQ5YnRIdXNETDg1bFE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "migraine",
-          "keyword": "片頭痛",
-          "related_drugs": []
         }
       ]
     },
@@ -1438,56 +1833,6 @@
               "slug": "sunitinib",
               "name": "Sunitinib",
               "url": "/drugs/sunitinib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ce2ecff55864",
-      "title": "「十二指腸潰瘍」の放置で起こる“3つの合併症”！『初期症状』悪化のサインを解説 (2026年12月2日掲載)",
-      "published": "2026-12-02T10:38:01+00:00",
-      "sources": [
-        {
-          "name": "ライブドアニュース",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxT0M5azY2ZTU4eXFPbFE2SkhLZW5mazl3Q05sZW8ydk8wcnlRa3VPLUNNbnJMQVRsanFMYlp5RHE5Zzhmcm4xSGlzTVIzRmFOR0tjb3FEQklTS1NpSUE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "duodenal ulcer",
-          "keyword": "十二指腸潰瘍",
-          "related_drugs": [
-            {
-              "slug": "teriparatide",
-              "name": "Teriparatide",
-              "url": "/drugs/teriparatide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "83d236b59c70",
-      "title": "副鼻腔炎を患う際の一般的な習慣による、抗生物質耐性のリスク。",
-      "published": "2026-12-02T08:59:42+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeUVUSUhDSVZQcE1uYk1GMEgzS2d0czdtTTlLX0ptMTd4T3ltaE5MUzJTNzVKYkVsS25KQmNqZzQ4dzdpeVpfQ29XclUxcGV0TjZRbFV4bXhPQ1JLSFlISXYwblhkZmhMWE4zMXhaM05VT0ZQaFFUMDh0SzlOSmVrMlkyLUVqbkJ0VHVIOG42cHdMX2tm?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sinusitis",
-          "keyword": "副鼻腔炎",
-          "related_drugs": [
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
             }
           ]
         }
@@ -1569,41 +1914,14 @@
       ]
     },
     {
-      "id": "504cd7fe2b35",
-      "title": "敗血症性ショックによる重篤な呼吸不全に陥った小児の救命。",
-      "published": "2026-12-02T04:48:46+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBiMUs1Y05NZ2twUHYxNFVzQXNFOFRGUlJsbHdlY3VwLU8zdlJKUmNYME1icWpNMVJMSTQzb3RWelVjeGxUcUF0TmdNUTZ1cDItRzBCT3huTkVyMDJqX1dLRTZSbjE0NFdSb3M1bzlubTFKNTJlYjVjVTRMTUNWQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sepsis",
-          "keyword": "敗血症",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "respiratory failure",
-          "keyword": "呼吸不全",
-          "related_drugs": [
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6aaa88e800d1",
+      "id": "fe734eb068ef",
       "title": "「外耳道がん」の衝撃…『ミラクル☆ガールズ』秋元奈美さん58歳で急逝",
       "published": "2026-12-02T03:34:00+00:00",
       "sources": [
+        {
+          "name": "zakⅡ",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5GLW1uWDRnSld5bHpkN01zSXRlbzMtamNSUlZYWWlxTUxoeWd6S0UzOC1ISFJheXIyX0JqOE9XWTEwX0RHNi1lZ0xsS05hZkxZdi1uNHE1OURSb24xbUtZcUVWSjA1RFl6NGJrN09vUVRLaVRtM1BlVUpSWdIBjAFBVV95cUxQRU94RlkwSEcwLUNRdFktSWQ0TU5iWFZwdEtNem5lWXNCX3RZQm84QkNvQ2V4SkRXbGwwd1ZGTUdvRExHRExVTUJPS3FMVEtubURtcHFFVjRtaVpGTUI4TDVxckdIWUJqZXVUdG52NHB3bnNhRjhUaHNDVm56dXJaNXFGWHYyeVhfTDM2WQ?oc=5"
+        },
         {
           "name": "ｄメニューニュース",
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOXzdyTmFrMVp5V2FBZ0phdVRMVjlBUFJQdDdLUXRmX3U5clRpQlhOdnRzR29DMFMxRXZzVDVNLUJoekgyZFBfaVNnWGtiYjg5endkNjFmMlRlQUlwRDVTdEJ6VGoxM2U4YWVhcWdXYkpMajZqTjRJcWc0SmkwSmJrbnNNdjdZMUpHRXptTnMwM2V3OHU5Q0ZFRjhzNklkUdIBmgFBVV95cUxPMHVhMGtJNnhTeGp1NmJ5SnZuTGh3bk5UdXFwaDJlQkg1Qk5rdTZFOU1iV1J6MWljY0xmMjlXUVVNUll3WG81b2VRTFNIaXMzblRnTmVlX1Yzdk53c1BJZUxicVU2SXJqM2ZhajBBMHoyZUVpWlNpV1FWRXFfSW9UTW9oUnhLQzZIR1RSU2ZqV2FZLW5ETXMtWFBR?oc=5"
@@ -1734,44 +2052,131 @@
       ]
     },
     {
-      "id": "8f6922b5861a",
-      "title": "小児における季節性インフルエンザ：病状悪化の兆候。",
-      "published": "2026-12-01T16:04:47+00:00",
+      "id": "96033dd9f67a",
+      "title": "HPVワクチン積極的勧奨再開、子宮頸がん検索関心の増加と関連",
+      "published": "2026-12-01T08:00:00+00:00",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZaUdPTHc0S3BITE8tTU9BOFpKSUtEa3Q4T2hoYmdvdENmM2l4ellOLWFkZzlib0VINE1OejRhQzNlZTlwR3dsSEd2QUNtQ21kMTAwdVJ3XzY0cVBfQm9NdFdlUWYyVGhuaUNpNGFnYWJBdFdidjZoM2gtSW80RzA?oc=5"
+          "name": "CareNet.com",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxON2RwdWJ6dFdyXy1ZajRuUThDUWZOdTRQVTZsMnE2SnY4ZGhpLTk3eDNZWnRaa21HUEd6V3ZUYTdkQThKdWFTV2VBXzA3Y05QdEluc1JKbjdXUW43WUIxS2VjVURZcXd3dHhrVGwxcXBpV2ZxaF85VUltTlFlREZWZHpn?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "influenza",
-          "keyword": "インフルエンザ",
+          "name": "cervical cancer",
+          "keyword": "子宮頸がん",
           "related_drugs": []
         }
       ]
     },
     {
-      "id": "624d2e1ae3eb",
-      "title": "十二指腸潰瘍の初期症状とその特徴",
-      "published": "2026-12-01T11:07:53+00:00",
+      "id": "2c6919a1c9e1",
+      "title": "進行扁平上皮非小細胞肺癌の1次治療でivonescimabと化学療法の併用はペムブロリズマブと化学療法併用より無増悪生存期間を有意に延長",
+      "published": "2026-12-01T01:15:01+00:00",
       "sources": [
         {
-          "name": "ライブドアニュース",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90dXY2eWk0elUyYlRBZXpOZVZHYm41NWtTVVFrWDRsdVpyVnJfY1VtVWFVemZGU2hZa1VmXzhKTFFtSmJjRVd0ekx2bjQtUmxNSEQ4RGhsZzJNMUdSekRn?oc=5"
+          "name": "日経メディカル",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVzRVcXNyWGZ6b3ZCOURpWDRPaEl4LXV0b0lNWGxuQlIxQ2M4bDk4UUIyRVlpcmktcGQzTHRrWi1GT2ppN0tpdDdsaHdhdGZIdnVWTFlncDM1MGxIM05QcEZRWVJtT2dmV1B4RlpUTGdPYzMzTERlbkRvaWlFNlVRSmxqNWlESWwy?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "duodenal ulcer",
-          "keyword": "十二指腸潰瘍",
+          "name": "small cell lung carcinoma",
+          "keyword": "小細胞肺癌",
           "related_drugs": [
             {
-              "slug": "teriparatide",
-              "name": "Teriparatide",
-              "url": "/drugs/teriparatide/"
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0000b2d82335",
+      "title": "転移性非小細胞肺がんの初回治療としてのオプジーボ＋ヤーボイ、最終解析でも全生存期間の改善が持続",
+      "published": "2026-12-01T01:10:22+00:00",
+      "sources": [
+        {
+          "name": "がん情報サイト「オンコロ」",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1KSHVVNG02S1czcm5HQ3g3bnhFbjRTMGR2ZGpYNGZRTmdpWE5RTWNaREdCY0tTemREZE9La2ZaS2NFWU9qdFllUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "がん",
+          "related_drugs": [
+            {
+              "slug": "alectinib",
+              "name": "Alectinib",
+              "url": "/drugs/alectinib/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "テグレトール錠１００ｍｇ（選）",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "non-small cell lung carcinoma",
+          "keyword": "非小細胞肺がん",
+          "related_drugs": [
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
             }
           ]
         }
@@ -1798,69 +2203,38 @@
       ]
     },
     {
-      "id": "f234686df575",
-      "title": "敗血症性ショックと重篤な呼吸不全に苦しむ男児を救うため、約2ヶ月にわたる時間との戦いが繰り広げられた。",
-      "published": "2026-11-30T16:17:45+00:00",
+      "id": "1dc003f30a27",
+      "title": "心室細動による心停止が2件発生し、広範囲の心筋虚血のリスクが遅れて生じた。",
+      "published": "2026-11-30T12:22:47+00:00",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdUZ2VTNRRDRJeDlpV0ZsaHFuSlMwUFNTZmtMZmJSQ0hucXlBZUp6bDBMbEE5UVJ5dUNBeW9UQWtoQmVaakYzRWthMEtYT01JZ2dZem1NbDNkTG1uckFfY09MVFZnYnBGMEdndjhNX2xzTlJiVzhjUFRxVlhYVmJwQXVaMkhvbF8xMnhLUUNCZnFJSVRES3dNV002VQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaENFWmppMFNDVEFYY1RmbEJTRjFuVDJrdzhJd240Nm9IVWZpX0ZhN1ctRGNUcW9QNEtzQ2RRM3ZGcUdrUl9oTzFEYWliRjRqNEZZeWVINVBxUzJqaFZfN2xabVctZkpieEZCV1R3bEc4R0d4dG00dFlTejB3QUc0aDlGRm04Rk54U3NEeFBmN3Fpb2ZGNXAtRmU4aURJS29nQVE?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "sepsis",
-          "keyword": "敗血症",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "respiratory failure",
-          "keyword": "呼吸不全",
+          "name": "myocardial ischemia",
+          "keyword": "心筋虚血",
           "related_drugs": [
             {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
+              "slug": "ebastine",
+              "name": "Ebastine",
+              "url": "/drugs/ebastine/"
             }
           ]
         }
       ]
     },
     {
-      "id": "46db819d93a5",
-      "title": "水痘を放置した44歳の男性が、急性呼吸不全の合併症を発症した。",
-      "published": "2026-11-30T08:29:47+00:00",
+      "id": "a5f3bd0d7da4",
+      "title": "子宮体がんで予後良好の可能性が高いPOLE遺伝子のまれな変異を特定 がん遺伝子パネル検査結果から評価する新たな指標も考案 - PR TIMES",
+      "published": "2026-11-30T02:00:02+00:00",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb19zSHlEaW5tVmRwVDJrZDdkMDdCc2huUmg0ZmlZMTlIcVAwMFNJVXJTSmdLV3l0bnFyZVJValBjU1huSmxFMU5fWGYyY1M2dFhqUnZJRWFHN0dJb0laNDB5dFR3MkhUN0pjSU84TEUta2FlOVg3VFZmQUFZUUgtZGgwT1ZOR0hESXZoX1dUZXJIaUREeGtlVEJSZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "respiratory failure",
-          "keyword": "呼吸不全",
-          "related_drugs": [
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7bf2199c9a81",
-      "title": "「がんと運動」セミナーを開催がんの予防・治療中・治療後のからだと運動の関係（PR TIMES）",
-      "published": "2026-11-30T03:23:22+00:00",
-      "sources": [
-        {
-          "name": "毎日新聞",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UTU5iQnNCQ2lzX1NMRGhpU3lCcXVaSC1EdGRTNUIteTgwdkZMbFNGVThYZnp0MHc0N09rd2JJbU1ZODlFcTJ3VmwtOVRXekZfX2E5bWU3V3Jidmp6VzFEVjdDVmVYVWEy?oc=5"
+          "name": "PR TIMES",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RcXJ6ZDA2Vml6UFJDcTV4V0hMenM1MERmV3B4aHljVElsRG9IUVFQMmlPdXBFZmlrLWZHMHpKQmJkOG53SjZmUVlJMTBObnRZMldXWkJLSU5ReVNWdURsTEg3Z09NM2Y1d0E?oc=5"
         }
       ],
       "keywords": [
@@ -1929,13 +2303,908 @@
       ]
     },
     {
-      "id": "a5f3bd0d7da4",
-      "title": "子宮体がんで予後良好の可能性が高いPOLE遺伝子のまれな変異を特定 がん遺伝子パネル検査結果から評価する新たな指標も考案 - PR TIMES",
-      "published": "2026-11-30T02:00:02+00:00",
+      "id": "cdfbed178a47",
+      "title": "小細胞肺癌・非小細胞肺癌に二重特異性抗体や分子標的薬による生存延長の新たな知見",
+      "published": "2026-11-30T00:54:01+00:00",
       "sources": [
         {
-          "name": "PR TIMES",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RcXJ6ZDA2Vml6UFJDcTV4V0hMenM1MERmV3B4aHljVElsRG9IUVFQMmlPdXBFZmlrLWZHMHpKQmJkOG53SjZmUVlJMTBObnRZMldXWkJLSU5ReVNWdURsTEg3Z09NM2Y1d0E?oc=5"
+          "name": "日経メディカル",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSWhlMEZyRzBiYVNFWHZ2NEZkSmdVR1h6NjhGaWlRdXBhV0lWRmRnS2U4aHNlUC1OczV1bFVYTEdkOUp4MkxKNERsanc0cXpha0o0aUg4cmxaWldsZlFWYWVTZWp4WXhFVTVidGZHQk80aDZ3dno3M01wSF9BbFVPSElMR2hrYnRuME1n?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "小細胞肺癌",
+          "related_drugs": [
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "588a8d548d4e",
+      "title": "「家族には言いません」「子どもの結婚や就職に…」 遺伝性のがんと分かった患者に説明していること",
+      "published": "2026-11-29T22:00:00+00:00",
+      "sources": [
+        {
+          "name": "読売新聞",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CV2tRMmtDaGl4ODljVXhjRFhvVUtpNERIc0J6Zi0tcndLUy1wQ1pkNGxtdWZtamdKNkRJenRNdVp2ejlOa2tob0pQWVhUOEtWcFduQlFpX3lGbDRieEJmX213UUJlNnF6QUxGems4MGg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "がん",
+          "related_drugs": [
+            {
+              "slug": "alectinib",
+              "name": "Alectinib",
+              "url": "/drugs/alectinib/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "テグレトール錠１００ｍｇ（選）",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "13bed8b986cb",
+      "title": "「十二指腸潰瘍」で受診すべき“5つのサイン”！ 『空腹時の痛み』を和らげる習慣を解説 (2026年12月5日掲載)",
+      "published": "2026-12-05T10:07:52+00:00",
+      "sources": [
+        {
+          "name": "ライブドアニュース",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RWmVYeDhpT0g5RXk1dmZCN212dlhxbFMyamhSTHBlUkpZaEVUaEtfalA3YTlZbjNIYV9RbDFYY0Ywc2hMNks5UVVHaGdPQWJrWGJESzJoZEdlVWt1RHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "duodenal ulcer",
+          "keyword": "十二指腸潰瘍",
+          "related_drugs": [
+            {
+              "slug": "teriparatide",
+              "name": "Teriparatide",
+              "url": "/drugs/teriparatide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f180bc7b013e",
+      "title": "高齢者向けインフルエンザ予防の機会を拡大する。",
+      "published": "2026-12-05T09:16:06+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3eHFfeUcwZ3dxVUd5TzZMR1pCUGZYdFhBd2kxblQ5UlhnbUpqTnlJcFpyaEdjbmJob3dISGM0VXBVTjN2OEQyZ2p4SzJ5UmxNdWNMUmlqajFKMXV3WE1VamZ0TWVpTDVSYjB5MnlqNl9SWEQyVTF5RGJnRERQZXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "influenza",
+          "keyword": "インフルエンザ",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b03fd65ce7e5",
+      "title": "10年間インスリン注射を続けてきた36歳の女性は、その後、新たなタイプの糖尿病と再診断された。",
+      "published": "2026-12-05T04:25:10+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcE5IS2FkbEtTOVVubGppWTBWd0N6UHRvZG9PMTVydGRoZE5XNjlETWMtd3FsRnZ6VjhVQ0xyMHNrT1F3aEtGLWtrSlFDV1Ruazlrb2ZyNHRIdnpMd0NhTzQ1emZXZU1mQXBmUW10ejJTZUNWSTJPXzBrcHZlOG1IcUdvbk1aZXR3eS1OUXlodVZ4Vzd5dVo1SmJDbUhLYjdDVlZSN3l2OTVBXzNwdnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "糖尿病",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "c49eaf1cc491",
+      "title": "日本副鼻腔拡張デバイス市場、2035年に3億4,480万米ドルへ拡大、CAGR 7.40％、低侵襲治療の普及と慢性副鼻腔炎患者の増加が市場成長を後押し",
+      "published": "2026-12-05T03:40:00+00:00",
+      "sources": [
+        {
+          "name": "Newscast.jp",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9TNjF0TmdWclVuVW9ITlpORG11ZjRmVWdadWVlYktqSkluaXlqdk9mY2E1Y1kybUR5U2xqRktscHJiRWNINFJtSG5yNG1GQ3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chronic rhinosinusitis",
+          "keyword": "慢性副鼻腔炎",
+          "related_drugs": [
+            {
+              "slug": "ampicillin",
+              "name": "ビクシリンＳ配合錠　（２５０ｍｇ）",
+              "url": "/drugs/ampicillin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            },
+            {
+              "slug": "tetracycline",
+              "name": "Tetracycline",
+              "url": "/drugs/tetracycline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5702b2352bba",
+      "title": "その少女は数日間高熱が続き、劇症型心筋炎のため重篤な状態に陥っていた。",
+      "published": "2026-12-05T03:25:10+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSlBqMnBiX0dFSHZDNk1QX2VJSlh6Vmdzc3ZJanVqRm9mbDVjUHJHZUIxaVRGdmJQWnZSbmd3N25VZm4tdUo0ekFUVmJRS1k2WGR5blE1Z0ZDMkYwUS1adDJZTWNubHZFdWVSRWRSOV9wZGh6bHdwYjFOTkRHY1VGY0I1X0trM1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sepsis",
+          "keyword": "敗血症",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "呼吸不全",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1d1babc3b954",
+      "title": "《“ツボ押し”で感染症予防》全身に「気」を巡らせて免疫力アップ、風邪・インフル・コロナを寄せ付けない習慣",
+      "published": "2026-12-04T22:15:00+00:00",
+      "sources": [
+        {
+          "name": "週刊女性PRIME",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMQjV1U0Y0c0NrTXhyWjA4QlhBWFp0NDZTZGhIQzdMTndNb3R3UEo0LWNld25PVVV2ajd0QnlYSkN2M2tZX0RiUzFVd0J0eHlwcUhWR2h5VE1PWllY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "風邪",
+          "related_drugs": [
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fa4ac8b89599",
+      "title": "インフルエンザワクチンで「感染は防げない」。フルミストのメリットは？今こそ知りたい基本知識（ESSE-online）",
+      "published": "2026-12-04T11:00:36+00:00",
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYUhfaXNfdHBwNGpjSm10ZjctVWR4Mk5tcnNOV1J6ZElNN25NdEpKTk9vQ1YzT3hnd1YyYXdyWEM5cUNRLWxXUkVuazJySlVnY2wxczFHaWtybklmS1UyZU40UlM2ZlJ3UU45S0twTUNXNko3bHoxWjJhY2RoR2tDUHRfSl9xcGJN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "influenza",
+          "keyword": "インフルエンザ",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "3632cd4e020f",
+      "title": "インフルエンザが熊本県で注意報レベルに “謎かぜ”とは？咳や高熱が長引く場合は注意 - KAB 熊本朝日放送",
+      "published": "2026-12-04T09:45:00+00:00",
+      "sources": [
+        {
+          "name": "KAB 熊本朝日放送",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FRElmSFd3NDY1cEItd1BmelhmMk5HdEl4QjBHcXJyYVNSSFdnNXRMcHNsRFFUMVBNNG5BNWFKWVBLUUdoNnByMGFMS0gzcjJvYmhQc3Vn?oc=5"
+        },
+        {
+          "name": "ｄメニューニュース",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrRE5kSjNBNDZqNy1kTjNNTEhkRk1rZTFRQlJZbm55c1F0bllXcXB2Q3gzRFZuak1FcFNQMnRPNFNhTzlpTU9vd3J5T3RJUF80d1lyODJhMHZVcl9EX0c0U1M0ek1vNFg2UVhNT24wM3UtdDNCVkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "influenza",
+          "keyword": "インフルエンザ",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "かぜ",
+          "related_drugs": [
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8fb5402482ae",
+      "title": "lynch.葉月 声帯ポリープ除去手術後の経過報告「お医者さまより歌唱の許可がおりました」（スポニチアネックス）",
+      "published": "2026-12-04T04:20:40+00:00",
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIcXJKRGpEcVlfY0lMRU1NbW55cXM2UnpIMW5LeUh6ZFF3Z25Ea2x4dXJhVTQxTDBNQWV1bWZYRVhXX0wyczByc2JudUtvNkNuNk9BWjE4M2o5RlVHMzhTWHFFbWEwd3Q1VWFia2dLenIzR2hhamRDckNHREZhaEk?oc=5"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQT0ROWFRHd1VHUnZWSm1fRVpYLXEwTUc0THI0c3I1SGZ2WTlqTFlITXNUUldxLUs5LTZOTFBaTTE4NnBTZHlNNDhrd2pqT1RPNUxEbmVVYmg1SEZ6eUs4OHgxU2E3eDlUMjJCcVNuRlpfZzhuaFNKU3FqdjJOYUw3R2dsZkpyWnZfZ1RoS2lR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "polyp of vocal cord",
+          "keyword": "声帯ポリープ",
+          "related_drugs": [
+            {
+              "slug": "budesonide",
+              "name": "シムビコートタービュヘイラー６０吸入（選）",
+              "url": "/drugs/budesonide/"
+            },
+            {
+              "slug": "tranilast",
+              "name": "Tranilast",
+              "url": "/drugs/tranilast/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d0138ed74339",
+      "title": "過度なダイエットで髪が抜ける…“休止期脱毛症”の怖さはタイムラグにあり？ 元に戻るまで「半年～1年」",
+      "published": "2026-12-03T10:42:43+00:00",
+      "sources": [
+        {
+          "name": "山陽新聞",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kYnZyT0hWWFNya2FpcTYxcUZ6NHRKOWpMM29oNVZxY3I0WXM5OGtQTEJJSTNPcFRTRHVhd05FeDRFaTB5Tm5LTmRHYlhVSzUxSGpIOXFyVy1KcjJGUlRKMkthUXNvVzg?oc=5"
+        },
+        {
+          "name": "山陽新聞",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIVG9QR1NORUhOczJzX3NjMVRobTdjNWxUZnJpTWp0eFZ4NEhBOGoycm1UeWpYdmZma1NSNXhicThrbUMyN0dvLVppZDFRTk5iUzJYMEdIYk9BcFN5?oc=5"
+        },
+        {
+          "name": "福井新聞社",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2Vzdhbkg3Qjlwc0N0czZCN1lXU3hlX05vWWJzNk1xaHJtdzh4WU4zbEpzSjFFMF9hR3c3V0ZUeGhVTkxaWWU5bVpJdzZCS3pJRkNEd3lXN3luQm9tZ2MzNm9iWXVaaTdWUmI0NA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "telogen effluvium",
+          "keyword": "休止期脱毛症",
+          "related_drugs": [
+            {
+              "slug": "betamethasone",
+              "name": "リンデロン−Ｖ軟膏０．１２％（選）",
+              "url": "/drugs/betamethasone/"
+            },
+            {
+              "slug": "dexamethasone",
+              "name": "サンテゾーン点眼液（０．１％）（選）",
+              "url": "/drugs/dexamethasone/"
+            },
+            {
+              "slug": "hydrocortisone",
+              "name": "ヘモレックス軟膏",
+              "url": "/drugs/hydrocortisone/"
+            },
+            {
+              "slug": "methylprednisolone",
+              "name": "Methylprednisolone",
+              "url": "/drugs/methylprednisolone/"
+            },
+            {
+              "slug": "prednisolone",
+              "name": "プレドネマ注腸２０ｍｇ",
+              "url": "/drugs/prednisolone/"
+            },
+            {
+              "slug": "triamcinolone",
+              "name": "レダコート軟膏０．１％（選）",
+              "url": "/drugs/triamcinolone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "94f789e02043",
+      "title": "UNSW、卵巣がんの組織画像と治療後の転帰を結び付けるAIを研究",
+      "published": "2026-12-03T23:05:34+00:00",
+      "sources": [
+        {
+          "name": "remio",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWm03dk45RllsUHV5X19YYm1HUzB1SnJTLUdWOEdiN3hLUVJpOFJkVl8wNW9mNl9nOGw2Y2lzUl8ySGFVWTlXMEVvTzdSRUEtRUpUWFRBS3pqY1BSZ2dOeC1NOW9rSEUwUzktNV94SlpEaWZaMUdLZGcwUm01Tm11ZzBwaUhRdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "ovarian carcinoma",
+          "keyword": "卵巣がん",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "156e9102e2dd",
+      "title": "【画像】「十二指腸潰瘍」が食後“2〜3時間”で痛む理由！『胃潰瘍』とは逆になる原因とは？",
+      "published": "2026-12-03T11:07:33+00:00",
+      "sources": [
+        {
+          "name": "ライブドアニュース",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9uWUQxWXZtUDhGVnNvZjFDSkdZY0Q1ODZ3ZTN3ZWZXNkM1bnNFNHdTZkptS09vMkpxRU0wZmpWWEFhVVlrdjExTzJPMWFyZU9pM1ZCWGpzWjNWU2hMbnRCYmpmYm9zQVB6TTJfRmtBNW1nSjR5bU5walJWaW8?oc=5"
+        },
+        {
+          "name": "ライブドアニュース",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBSFNEWFJFeW1vMmhHUUVQanZXa2pPTmZ3TE9BM3lBTzNyRlVrZHpOTFRUOTZYSEQtejB3SGtwLTNLaEllOGJickU4SU5VX0RmN0dWQmltXzdobFZiV3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "duodenal ulcer",
+          "keyword": "十二指腸潰瘍",
+          "related_drugs": [
+            {
+              "slug": "teriparatide",
+              "name": "Teriparatide",
+              "url": "/drugs/teriparatide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c17b104d9659",
+      "title": "日本人の大腸がんの半数は腸内細菌の感染症！？という驚きの報告、親のリスクが子に伝わるのはこのせいかも…ではどんな対策がある？",
+      "published": "2026-12-03T20:00:00+00:00",
+      "sources": [
+        {
+          "name": "読売新聞",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9iTVRBNHdPZGdST2ZqYXcyaW1iUU03N3kxNVN6V29NczVFX0l6bXhoLUhPcmNZWVpTcXpSUm4ya09MS0lJdG1LeUxvUEhKYnRqYU8xV0h2SGpWWndnQmZoa3h0bUZwTlhSelhWNndn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "colonic neoplasm",
+          "keyword": "大腸がん",
+          "related_drugs": [
+            {
+              "slug": "carboplatin",
+              "name": "Carboplatin",
+              "url": "/drugs/carboplatin/"
+            },
+            {
+              "slug": "gemcitabine",
+              "name": "Gemcitabine",
+              "url": "/drugs/gemcitabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "db6a97976537",
+      "title": "円形脱毛症 症状は様々…気づいたら すぐ皮膚科",
+      "published": "2026-12-03T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "読売新聞",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3ZGLUcwOU96STFwZURYd09QY19fYmdLOUpHR0VZczRpVktyekZVcTZxOVZhNTM0cHdWR0s0dndjeEF3QTVXcEtHNGs1a1FNMFROX0t1YjVVLUxyZXFxUGk1OUFBX1pwUEFRVXFEbHV1VDF1NUdaU3lrdlkxQzNTN2dHRVgtbGZ1NVZONGNfWnpZWkNXTWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia areata",
+          "keyword": "円形脱毛症",
+          "related_drugs": [
+            {
+              "slug": "hydrocortisone",
+              "name": "ヘモレックス軟膏",
+              "url": "/drugs/hydrocortisone/"
+            },
+            {
+              "slug": "prednisolone",
+              "name": "プレドネマ注腸２０ｍｇ",
+              "url": "/drugs/prednisolone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6dda6635f6dc",
+      "title": "粘り気強い鼻水が…治療難しい好酸球性副鼻腔炎 鼻茸切除とステロイドで症状コントロール",
+      "published": "2026-12-03T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "読売新聞",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeXdLOERlR0lQcm9TdkNMQXBLZHlpN1F5eFFhLVA0aWZHbDUybkNpbDhpMXlIcENpQ2x3dHRtOVM1VGlVOHp0VnVNYS1DeVc3bUtzVzM5OV9idkdwX1JMVl9WUXlKUVJXX3I0c0QzYkU5TV9SVW9NRWhkQzRMXzl3ZDBoODhXZ2E1aFRuUjgxMA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sinusitis",
+          "keyword": "副鼻腔炎",
+          "related_drugs": [
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8e0e90c57c7c",
+      "title": "【感染者数発表】インフルエンザ883人 再び「注意報レベル」に　ほか感染性胃腸炎など（11月23日〜11月29日）",
+      "published": "2026-12-03T07:05:00+00:00",
+      "sources": [
+        {
+          "name": "ｄメニューニュース",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LTHF2ODFkcHJ5UnpRTjF4YWZKOGYxd0liazlLRE91MjgwQWtueTA4c2hOem84b0c1RHJPblk5TFQwN3V3V2FTTHJadnh1LWpVWUFfd2VlZUpYMFlWZW1jcnI5MC1IdklDVUZkZy1uVl9FR3FX0gF0QVVfeXFMT0tMcXY4MWRwcnlSelFOMXhhZko4ZjF3SWJrOUtET3UyODBBa255MDhzaE56bzhvRzVEck9uWTlMVDA3dXdXYVNMclp2eHUtalVZQV93ZWVlSlgwWVZlbWNycjkwLUh2SUNVRmRnLW5WX0VHcVc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "influenza",
+          "keyword": "インフルエンザ",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "9b968ac1ce3f",
+      "title": "【医師解説】イエモン･吉井和哉が発症した｢喉頭がん｣の主な症状や原因とは?",
+      "published": "2026-12-03T06:04:32+00:00",
+      "sources": [
+        {
+          "name": "メディカルドック",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1kUDNxbGhBUl96NWNJT2pvZVM2RGIya1h1bzVKLU5jd0wwaE5QSzFjdENkNTlpZ3d1VWZ4YzJBaENmX2hQTDdLRnF3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "がん",
+          "related_drugs": [
+            {
+              "slug": "alectinib",
+              "name": "Alectinib",
+              "url": "/drugs/alectinib/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "テグレトール錠１００ｍｇ（選）",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5fc03ca7dc81",
+      "title": "ヤクルト・中村悠 今季は打球顔面直撃、円形脱毛症と苦悩 目指す「スーパーウルトラカムバック」 現状維持１・５億円でサイン",
+      "published": "2026-12-02T20:01:06+00:00",
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRzBINDI0U3dLTWQxS3ZRb2NsWDVWUGJJbDFSYk02bmE2cFVya3A1VExhN0N4cjFqaUk5QzlocWF1bkZPT012dkVoN29NV3FXZ3pTQ0dBSkxJYVF4MV9nUmpRVGtteEtlOHBXYkhsTWY0WDhqTFJRTWVDS3lIb3p0Q1JhTEw2TXQtSFhaMkxB?oc=5"
+        },
+        {
+          "name": "UQライフ",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQc3o2UGdZalc0QUtmc2tqeUEwenNIMnhVcldiMWFIYnk2LS1tOGp5Q1VJMjkwRmZGR1A2ZkhFVjFYR0xqcGtRNFoySG1WUWdvX0VMMGQtTDdaQ1pUVHc3UmlEMFlFZkVVbE5MOTZSd3pyd0lqaGYwZTJNMWxFV3RRdWY3SQ?oc=5"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1WjdNeVRIVVU4dW1rYnRiUmlDU1h3MnhnMmptaWh3VmVJQzh6dURfQ3VYMXRGWlJieXQ5R1ZxdDN3SG1FN0FHSGpIVUxybkZ2Tmc5Z2Noa1ZZUHRLdTJ5UlVZaEFiVU1IaG5hcTRxRXFuUTdSeUpJRkp1OE5uTEU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia areata",
+          "keyword": "円形脱毛症",
+          "related_drugs": [
+            {
+              "slug": "hydrocortisone",
+              "name": "ヘモレックス軟膏",
+              "url": "/drugs/hydrocortisone/"
+            },
+            {
+              "slug": "prednisolone",
+              "name": "プレドネマ注腸２０ｍｇ",
+              "url": "/drugs/prednisolone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "82462721f9c0",
+      "title": "円形脱毛症治療に革命！治りにくい人にも効く薬、そのしくみとは",
+      "published": "2026-12-02T19:15:26+00:00",
+      "sources": [
+        {
+          "name": "日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84NDlmTHpXeDJMY0hnMkFKdTBRUjhsdGdRZGJsYUdyQ1pKRVliZ2Y0bUxHTzJaRmNZVmlEYWpBeHBaUjlOQnZKX3VBREd4WlNmOHF3SWFWMTZQSWpoWHVCeU5iRGlETDJPZDI4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia areata",
+          "keyword": "円形脱毛症",
+          "related_drugs": [
+            {
+              "slug": "hydrocortisone",
+              "name": "ヘモレックス軟膏",
+              "url": "/drugs/hydrocortisone/"
+            },
+            {
+              "slug": "prednisolone",
+              "name": "プレドネマ注腸２０ｍｇ",
+              "url": "/drugs/prednisolone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0a6f9a3dd93c",
+      "title": "片頭痛治療、新規薬剤の処方割合に専門医と非専門医で3〜7倍の差",
+      "published": "2026-12-02T14:45:19+00:00",
+      "sources": [
+        {
+          "name": "日経メディカル",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ0VSTFRfUVM0UlBNcFc5MEJGaURzTkx2R0VWNFNBeTgyczlERWExcjdJMFVjZXI1cjhVa2xfV0dVTVRtbEFra09FZXJmeXRTeFExY3B0a0JnT0NvbzFXa0ZoYXVLNUZ3eFlVNUlDSDItNjU3eWMwZE1DQjlQRnQ5YnRIdXNETDg1bFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine",
+          "keyword": "片頭痛",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "ce2ecff55864",
+      "title": "「十二指腸潰瘍」の放置で起こる“3つの合併症”！『初期症状』悪化のサインを解説 (2026年12月2日掲載)",
+      "published": "2026-12-02T10:38:01+00:00",
+      "sources": [
+        {
+          "name": "ライブドアニュース",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxT0M5azY2ZTU4eXFPbFE2SkhLZW5mazl3Q05sZW8ydk8wcnlRa3VPLUNNbnJMQVRsanFMYlp5RHE5Zzhmcm4xSGlzTVIzRmFOR0tjb3FEQklTS1NpSUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "duodenal ulcer",
+          "keyword": "十二指腸潰瘍",
+          "related_drugs": [
+            {
+              "slug": "teriparatide",
+              "name": "Teriparatide",
+              "url": "/drugs/teriparatide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "83d236b59c70",
+      "title": "副鼻腔炎を患う際の一般的な習慣による、抗生物質耐性のリスク。",
+      "published": "2026-12-02T08:59:42+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeUVUSUhDSVZQcE1uYk1GMEgzS2d0czdtTTlLX0ptMTd4T3ltaE5MUzJTNzVKYkVsS25KQmNqZzQ4dzdpeVpfQ29XclUxcGV0TjZRbFV4bXhPQ1JLSFlISXYwblhkZmhMWE4zMXhaM05VT0ZQaFFUMDh0SzlOSmVrMlkyLUVqbkJ0VHVIOG42cHdMX2tm?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sinusitis",
+          "keyword": "副鼻腔炎",
+          "related_drugs": [
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "504cd7fe2b35",
+      "title": "敗血症性ショックによる重篤な呼吸不全に陥った小児の救命。",
+      "published": "2026-12-02T04:48:46+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBiMUs1Y05NZ2twUHYxNFVzQXNFOFRGUlJsbHdlY3VwLU8zdlJKUmNYME1icWpNMVJMSTQzb3RWelVjeGxUcUF0TmdNUTZ1cDItRzBCT3huTkVyMDJqX1dLRTZSbjE0NFdSb3M1bzlubTFKNTJlYjVjVTRMTUNWQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sepsis",
+          "keyword": "敗血症",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "呼吸不全",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8f6922b5861a",
+      "title": "小児における季節性インフルエンザ：病状悪化の兆候。",
+      "published": "2026-12-01T16:04:47+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZaUdPTHc0S3BITE8tTU9BOFpKSUtEa3Q4T2hoYmdvdENmM2l4ellOLWFkZzlib0VINE1OejRhQzNlZTlwR3dsSEd2QUNtQ21kMTAwdVJ3XzY0cVBfQm9NdFdlUWYyVGhuaUNpNGFnYWJBdFdidjZoM2gtSW80RzA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "influenza",
+          "keyword": "インフルエンザ",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "624d2e1ae3eb",
+      "title": "十二指腸潰瘍の初期症状とその特徴",
+      "published": "2026-12-01T11:07:53+00:00",
+      "sources": [
+        {
+          "name": "ライブドアニュース",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90dXY2eWk0elUyYlRBZXpOZVZHYm41NWtTVVFrWDRsdVpyVnJfY1VtVWFVemZGU2hZa1VmXzhKTFFtSmJjRVd0ekx2bjQtUmxNSEQ4RGhsZzJNMUdSekRn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "duodenal ulcer",
+          "keyword": "十二指腸潰瘍",
+          "related_drugs": [
+            {
+              "slug": "teriparatide",
+              "name": "Teriparatide",
+              "url": "/drugs/teriparatide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f234686df575",
+      "title": "敗血症性ショックと重篤な呼吸不全に苦しむ男児を救うため、約2ヶ月にわたる時間との戦いが繰り広げられた。",
+      "published": "2026-11-30T16:17:45+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdUZ2VTNRRDRJeDlpV0ZsaHFuSlMwUFNTZmtMZmJSQ0hucXlBZUp6bDBMbEE5UVJ5dUNBeW9UQWtoQmVaakYzRWthMEtYT01JZ2dZem1NbDNkTG1uckFfY09MVFZnYnBGMEdndjhNX2xzTlJiVzhjUFRxVlhYVmJwQXVaMkhvbF8xMnhLUUNCZnFJSVRES3dNV002VQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sepsis",
+          "keyword": "敗血症",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "呼吸不全",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "46db819d93a5",
+      "title": "水痘を放置した44歳の男性が、急性呼吸不全の合併症を発症した。",
+      "published": "2026-11-30T08:29:47+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb19zSHlEaW5tVmRwVDJrZDdkMDdCc2huUmg0ZmlZMTlIcVAwMFNJVXJTSmdLV3l0bnFyZVJValBjU1huSmxFMU5fWGYyY1M2dFhqUnZJRWFHN0dJb0laNDB5dFR3MkhUN0pjSU84TEUta2FlOVg3VFZmQUFZUUgtZGgwT1ZOR0hESXZoX1dUZXJIaUREeGtlVEJSZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "呼吸不全",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7bf2199c9a81",
+      "title": "「がんと運動」セミナーを開催がんの予防・治療中・治療後のからだと運動の関係（PR TIMES）",
+      "published": "2026-11-30T03:23:22+00:00",
+      "sources": [
+        {
+          "name": "毎日新聞",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UTU5iQnNCQ2lzX1NMRGhpU3lCcXVaSC1EdGRTNUIteTgwdkZMbFNGVThYZnp0MHc0N09rd2JJbU1ZODlFcTJ3VmwtOVRXekZfX2E5bWU3V3Jidmp6VzFEVjdDVmVYVWEy?oc=5"
         }
       ],
       "keywords": [
@@ -2343,93 +3612,6 @@
           "name": "diabetes mellitus",
           "keyword": "糖尿病",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "487567ac1feb",
-      "title": "＜WEBアンケート＞肺がん患者さんの検査と治療についてお伺い",
-      "published": "2026-12-04T04:01:31+00:00",
-      "sources": [
-        {
-          "name": "がん情報サイト「オンコロ」",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1seHB1LTJvUjlVUVFqZ0Z6NDBEdGJnbmdLaFM3TG1ocWNYRlctM2hCMWtLemxhZGxka25PODdXUjl5U0FxLXFQR3ZualFWNzBBaldB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "がん",
-          "related_drugs": [
-            {
-              "slug": "alectinib",
-              "name": "Alectinib",
-              "url": "/drugs/alectinib/"
-            },
-            {
-              "slug": "carbamazepine",
-              "name": "テグレトール錠１００ｍｇ（選）",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "carfilzomib",
-              "name": "Carfilzomib",
-              "url": "/drugs/carfilzomib/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "small cell lung carcinoma",
-          "keyword": "肺がん",
-          "related_drugs": [
-            {
-              "slug": "epirubicin",
-              "name": "Epirubicin",
-              "url": "/drugs/epirubicin/"
-            }
-          ]
         }
       ]
     },

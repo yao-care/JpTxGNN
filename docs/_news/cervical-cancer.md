@@ -3,9 +3,9 @@ layout: default
 title: "子宮頸がん (cervical cancer) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "子宮頸がん (cervical cancer) に関する健康ニュース。ニュース 11 件、関連医薬品 3 件。"
+description: "子宮頸がん (cervical cancer) に関する健康ニュース。ニュース 12 件、関連医薬品 3 件。"
 permalink: /news/cervical-cancer/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-06
 ---
 
 # 子宮頸がん (cervical cancer) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="子宮頸がん (cervical cancer) に関するニュースは？">
-<strong>子宮頸がん (cervical cancer)</strong> には現在 <strong>11 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>子宮頸がん (cervical cancer)</strong> には現在 <strong>12 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-03
 </ul>
 </div>
 
-## 関連ニュース（11 件）
+## 関連ニュース（12 件）
+
+### [HPVワクチン積極的勧奨再開、子宮頸がん検索関心の増加と関連](https://news.google.com/rss/articles/CBMiggFBVV95cUxON2RwdWJ6dFdyXy1ZajRuUThDUWZOdTRQVTZsMnE2SnY4ZGhpLTk3eDNZWnRaa21HUEd6V3ZUYTdkQThKdWFTV2VBXzA3Y05QdEluc1JKbjdXUW43WUIxS2VjVURZcXd3dHhrVGwxcXBpV2ZxaF85VUltTlFlREZWZHpn?oc=5)
+
+2026-12-01
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiggFBVV95cUxON2RwdWJ6dFdyXy1ZajRuUThDUWZOdTRQVTZsMnE2SnY4ZGhpLTk3eDNZWnRaa21HUEd6V3ZUYTdkQThKdWFTV2VBXzA3Y05QdEluc1JKbjdXUW43WUIxS2VjVURZcXd3dHhrVGwxcXBpV2ZxaF85VUltTlFlREZWZHpn?oc=5)
+
+---
 
 ### [ハローキティと子宮頸がんについて学ぶ（ＯＡＢ大分朝日放送）](https://news.google.com/rss/articles/CBMif0FVX3lxTFAteEpCYXpUTFdVeUJhN3N5a244RDBESm1yeG54cndBVXl6MkxtRHYwUVdwTmpQMW1tYm5ER1R4WEpmQW16WkFRa1d0SGNwVXBzamRidENMVFhWc1prX3JjM25fMGtidXJyYkxPd1k4OEVaQjBndjN4X3ZaNXRDS3M?oc=5)
 

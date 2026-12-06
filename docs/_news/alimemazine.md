@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Alimemazine に関する健康ニュース。予測適応症 3 件。"
 permalink: /news/alimemazine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Alimemazine 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Alimemazine に関するニュースは？">
-<strong>Alimemazine</strong> には現在 <strong>17 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
+<strong>Alimemazine</strong> には現在 <strong>18 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/alimemazine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（17 件）
+## 関連ニュース（18 件）
+
+### [インフルエンザに感染したくない人は食べるべし！医師が薦める免疫ケア食材5選（＠ＤＩＭＥ）](https://news.google.com/rss/articles/CBMif0FVX3lxTFBHM0FoNDRqblVPbVkxd3ZXUDNlQ1VWb0k0WWpSX214Q3YtdkRzck55bXdLdk8wQjUxRGRXQnl1Tk4xcTI5SkxUOXJCTzdMcWQ3eVZMclh3LXRrWF9pTGNuNnhlR2NxNksyS1NWM08tbmlCY1NtOGdSd0ZzbUxWSG8?oc=5)
+
+2026-12-05 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBHM0FoNDRqblVPbVkxd3ZXUDNlQ1VWb0k0WWpSX214Q3YtdkRzck55bXdLdk8wQjUxRGRXQnl1Tk4xcTI5SkxUOXJCTzdMcWQ3eVZMclh3LXRrWF9pTGNuNnhlR2NxNksyS1NWM08tbmlCY1NtOGdSd0ZzbUxWSG8?oc=5)
+
+---
 
 ### [《“ツボ押し”で感染症予防》全身に「気」を巡らせて免疫力アップ、風邪・インフル・コロナを寄せ付けない習慣](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMQjV1U0Y0c0NrTXhyWjA4QlhBWFp0NDZTZGhIQzdMTndNb3R3UEo0LWNld25PVVV2ajd0QnlYSkN2M2tZX0RiUzFVd0J0eHlwcUhWR2h5VE1PWllY?oc=5)
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Bromazepam に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/bromazepam/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-06
 ---
 
 # Bromazepam 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Bromazepam に関するニュースは？">
-<strong>Bromazepam</strong> には現在 <strong>11 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>Bromazepam</strong> には現在 <strong>12 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/bromazepam/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（11 件）
+## 関連ニュース（12 件）
+
+### [「発達障害」なのにうつ病と診断…大人になって二次障害を招く“重ね着症候群”の恐ろしさとは(オトナンサー)](https://news.yahoo.co.jp/articles/7701c5b6ab93dd476eead34e664832b741a34b67?source=rss)
+
+2026-12-05 <span class="news-indication-tag">うつ病</span>
+
+<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
+
+出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/7701c5b6ab93dd476eead34e664832b741a34b67?source=rss) · [オトナンサー](https://news.google.com/rss/articles/CBMiSkFVX3lxTE81YTdFbjlpRTE3Q2ozUnZCbGJaTUowemNVN1hPaFBkdU9OUFNNSDNSMWJGTG9mU2cwNFV4TThQTFl3QkxRWTZleFdB?oc=5)
+
+---
 
 ### [腰痛と高血圧症が最多 症状と通院で基礎調査](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rWm1BU1RMbzhDTW9pc294SU9ub1prOWNlOU1sai03S25KY1pnQk9xd0N5emh4c29NeGR0Yy04UnliaFp2UGowVEY1bw?oc=5)
 

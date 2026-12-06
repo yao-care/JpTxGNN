@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Ceritinib に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/ceritinib/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Ceritinib 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Ceritinib に関するニュースは？">
-<strong>Ceritinib</strong> には現在 <strong>4 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>Ceritinib</strong> には現在 <strong>14 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/ceritinib/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（4 件）
+## 関連ニュース（14 件）
+
+### [肺がん疑いで経過観察中に病変が増大、体への負担が少ない治療は手術？放射線療法？　がん電話相談から(産経新聞)](https://news.yahoo.co.jp/articles/56d12217c73b48dffc7543d363d932cac4c1ed34?source=rss)
+
+2026-12-05 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
+
+出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/56d12217c73b48dffc7543d363d932cac4c1ed34?source=rss)
+
+---
+
+### [ALK転座陽性の進行NSCLCに対するロルラチニブの有効性は約7年の長期観察でも維持されることが日本人で確認【日本肺癌学会2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMlkyUHo0Q0hybmJmb3FxM3dSVzJDSTAtQW8zTzVFZjhDelpWZTdqX3A3NnFRY3IxaHVRVjJtcWVDdlVCdWxMTzlBTDdvRUx4a2YxU29Vb2RMa3dkSmVqNjdIT3V3NmZBdzgxNlA0bW1VNWl2R1NFd1FGa3o0cEdGbjl4MF9hWmNk?oc=5)
+
+2026-12-04 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">対応：「肺癌」→ 既存の適応症</span>
+
+出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMlkyUHo0Q0hybmJmb3FxM3dSVzJDSTAtQW8zTzVFZjhDelpWZTdqX3A3NnFRY3IxaHVRVjJtcWVDdlVCdWxMTzlBTDdvRUx4a2YxU29Vb2RMa3dkSmVqNjdIT3V3NmZBdzgxNlA0bW1VNWl2R1NFd1FGa3o0cEdGbjl4MF9hWmNk?oc=5)
+
+---
 
 ### [＜WEBアンケート＞肺がん患者さんの検査と治療についてお伺い](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1seHB1LTJvUjlVUVFqZ0Z6NDBEdGJnbmdLaFM3TG1ocWNYRlctM2hCMWtLemxhZGxka25PODdXUjl5U0FxLXFQR3ZualFWNzBBaldB?oc=5)
 
@@ -53,6 +73,76 @@ last_modified_at: 2026-12-05
 
 ---
 
+### [韓国Voronoi、EGFR肺がん新薬「VRN11」の韓国国内第1b/2相試験を承認…脳転移で完全奏効20% - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE1rWG1SWEtRTEpUbnRCS3lsV3NMLThKbWtyU1REQ0xQTGdWekh3SU1HS1V3TmhCOGZtcGVISW9Cc2U4Ym9VdG9JR244NVhQdkRpeUEtTlphUXhPdXdHR1pMa2xka29ieXlwQUJ4aGNjT0VDazFl?oc=5)
+
+2026-12-04 <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
+
+出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE1rWG1SWEtRTEpUbnRCS3lsV3NMLThKbWtyU1REQ0xQTGdWekh3SU1HS1V3TmhCOGZtcGVISW9Cc2U4Ym9VdG9JR244NVhQdkRpeUEtTlphUXhPdXdHR1pMa2xka29ieXlwQUJ4aGNjT0VDazFl?oc=5)
+
+---
+
+### [中国生物製薬、肺がん一次治療の新療法が好成績 第3相試験で無増悪生存期間11.2カ月、リスク3割減 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTFBza20yQ25fdU90LTBBQUdPVU9ZaUV1cC1UeDFUTFRkcWNQRUNpQUhFSmliOWY1NHBCUGN2a0NGTUExdEdnSXpaRjk2NjlXbXh1Tjc2bmxMME02OHUyMXBJQWVVY01aaTM5a0lkN2N3N1R1Qmhh?oc=5)
+
+2026-12-04 <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
+
+出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTFBza20yQ25fdU90LTBBQUdPVU9ZaUV1cC1UeDFUTFRkcWNQRUNpQUhFSmliOWY1NHBCUGN2a0NGTUExdEdnSXpaRjk2NjlXbXh1Tjc2bmxMME02OHUyMXBJQWVVY01aaTM5a0lkN2N3N1R1Qmhh?oc=5)
+
+---
+
+### [非小細胞肺がん向けモノクローナル抗体の世界市場（2026年～2032年）、市場規模（5 mg/mL、10 mg/mL、25 mg/mL、50 mg/mL）・分析レポートを...](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1PeUVHX0E0MzBXblRSNHNtZFFpNTZLTERCdHR3WDFsUFJMQXJOR1JFeTFwNkxPaWtCYjRBc2lPQ19hR1NJX2RYSlZEMDNEYkE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">非小細胞肺がん</span>
+
+<span class="news-basis">対応：「非小細胞肺がん」→ 既存の適応症</span>
+
+出典: [アットプレス](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1PeUVHX0E0MzBXblRSNHNtZFFpNTZLTERCdHR3WDFsUFJMQXJOR1JFeTFwNkxPaWtCYjRBc2lPQ19hR1NJX2RYSlZEMDNEYkE?oc=5)
+
+---
+
+### [特定の遺伝子変異をもつ肺がんの逐次治療法で初の第3相臨床試験 初回のオシメルチニブ単剤治療と比較して優越性は確認されず](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1wLWN2VC05ajBzX2JkTTctbXlVM3E4VnpIWURoczk1RF9SVWlvaG5naG0tRFkwaVBualQ3SGtncEFUaEh1c21QWUQwNWticW8?oc=5)
+
+2026-12-03 <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
+
+出典: [アットプレス](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1wLWN2VC05ajBzX2JkTTctbXlVM3E4VnpIWURoczk1RF9SVWlvaG5naG0tRFkwaVBualQ3SGtncEFUaEh1c21QWUQwNWticW8?oc=5)
+
+---
+
+### [二重抗体薬が肺がん治験で効果、韓国勢は三重抗体開発](https://news.google.com/rss/articles/CBMigAFBVV95cUxQbC1aWnZoVHZ1Wm9uYlExMjNnbW1RS0xfQU1CaG9rNjFOTWxqY09ydWxXVW5FSU5XalBZT2Q0QkZ1ajZDbmJVam9FOEVHQndKU3JoU19OYmhTR3g3WGVrRDZONUY2ekR5ZzJBTXdnaDJST0x0REhZQUR0MG4zUDVuUtIBlAFBVV95cUxPV0MzUDVHSHhqbDV1VVdnNnczVGFoeUoxVjY0Y193c2NTQU1pUnVhZXVoVUtiSy12SnRrTm1jd2I3eHU3NjF3cmxDTTllUWlfeFM4YktpMFNReE9CUGxVZ3UtRTRodjkwOTZDQ2liLUhRUmc3NUMyWFRsUVZSSDJiaGNHMzJVTkZYLXhPajh0bXhveVFr?oc=5)
+
+2026-12-03 <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
+
+出典: [Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxQbC1aWnZoVHZ1Wm9uYlExMjNnbW1RS0xfQU1CaG9rNjFOTWxqY09ydWxXVW5FSU5XalBZT2Q0QkZ1ajZDbmJVam9FOEVHQndKU3JoU19OYmhTR3g3WGVrRDZONUY2ekR5ZzJBTXdnaDJST0x0REhZQUR0MG4zUDVuUtIBlAFBVV95cUxPV0MzUDVHSHhqbDV1VVdnNnczVGFoeUoxVjY0Y193c2NTQU1pUnVhZXVoVUtiSy12SnRrTm1jd2I3eHU3NjF3cmxDTTllUWlfeFM4YktpMFNReE9CUGxVZ3UtRTRodjkwOTZDQ2liLUhRUmc3NUMyWFRsUVZSSDJiaGNHMzJVTkZYLXhPajh0bXhveVFr?oc=5)
+
+---
+
+### [進行扁平上皮非小細胞肺癌の1次治療でivonescimabと化学療法の併用はペムブロリズマブと化学療法併用より無増悪生存期間を有意に延長](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVzRVcXNyWGZ6b3ZCOURpWDRPaEl4LXV0b0lNWGxuQlIxQ2M4bDk4UUIyRVlpcmktcGQzTHRrWi1GT2ppN0tpdDdsaHdhdGZIdnVWTFlncDM1MGxIM05QcEZRWVJtT2dmV1B4RlpUTGdPYzMzTERlbkRvaWlFNlVRSmxqNWlESWwy?oc=5)
+
+2026-12-01 <span class="news-indication-tag">小細胞肺癌</span>
+
+<span class="news-basis">対応：「小細胞肺癌」→ 既存の適応症</span>
+
+出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVzRVcXNyWGZ6b3ZCOURpWDRPaEl4LXV0b0lNWGxuQlIxQ2M4bDk4UUIyRVlpcmktcGQzTHRrWi1GT2ppN0tpdDdsaHdhdGZIdnVWTFlncDM1MGxIM05QcEZRWVJtT2dmV1B4RlpUTGdPYzMzTERlbkRvaWlFNlVRSmxqNWlESWwy?oc=5)
+
+---
+
+### [転移性非小細胞肺がんの初回治療としてのオプジーボ＋ヤーボイ、最終解析でも全生存期間の改善が持続](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1KSHVVNG02S1czcm5HQ3g3bnhFbjRTMGR2ZGpYNGZRTmdpWE5RTWNaREdCY0tTemREZE9La2ZaS2NFWU9qdFllUQ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">非小細胞肺がん</span>
+
+<span class="news-basis">対応：「非小細胞肺がん」→ 既存の適応症</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1KSHVVNG02S1czcm5HQ3g3bnhFbjRTMGR2ZGpYNGZRTmdpWE5RTWNaREdCY0tTemREZE9La2ZaS2NFWU9qdFllUQ?oc=5)
+
+---
+
 ### [【訃報】女優・小説家の高橋洋子さん 「肺がん」とは？ 初期症状や原因を医師が解説(メディカルドック)](https://news.yahoo.co.jp/articles/6796b3d9f14e4f4921917085db2772d52960b4c3?source=rss)
 
 2026-11-30 <span class="news-indication-tag">肺がん</span>
@@ -60,6 +150,16 @@ last_modified_at: 2026-12-05
 <span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/6796b3d9f14e4f4921917085db2772d52960b4c3?source=rss)
+
+---
+
+### [小細胞肺癌・非小細胞肺癌に二重特異性抗体や分子標的薬による生存延長の新たな知見](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSWhlMEZyRzBiYVNFWHZ2NEZkSmdVR1h6NjhGaWlRdXBhV0lWRmRnS2U4aHNlUC1OczV1bFVYTEdkOUp4MkxKNERsanc0cXpha0o0aUg4cmxaWldsZlFWYWVTZWp4WXhFVTVidGZHQk80aDZ3dno3M01wSF9BbFVPSElMR2hrYnRuME1n?oc=5)
+
+2026-11-30 <span class="news-indication-tag">小細胞肺癌</span>
+
+<span class="news-basis">対応：「小細胞肺癌」→ 既存の適応症</span>
+
+出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSWhlMEZyRzBiYVNFWHZ2NEZkSmdVR1h6NjhGaWlRdXBhV0lWRmRnS2U4aHNlUC1OczV1bFVYTEdkOUp4MkxKNERsanc0cXpha0o0aUg4cmxaWldsZlFWYWVTZWp4WXhFVTVidGZHQk80aDZ3dno3M01wSF9BbFVPSElMR2hrYnRuME1n?oc=5)
 
 ---
 

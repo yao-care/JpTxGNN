@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Tocilizumab に関する健康ニュース。予測適応症 5 件。"
 permalink: /news/tocilizumab/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Tocilizumab 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Tocilizumab に関するニュースは？">
-<strong>Tocilizumab</strong> には現在 <strong>8 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
+<strong>Tocilizumab</strong> には現在 <strong>9 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/tocilizumab/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（8 件）
+## 関連ニュース（9 件）
+
+### [アッヴィ、多関節に活動性を有する若年性特発性関節炎を適応とする「リンヴォック(R)内用液」を日本で販売開始 - AGARA 紀伊民報](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xRm1hTEdESUN2NTQ1Rm5EeWxoOGNPYms5Vno0R09GZHZUYUFVTnFVbTZzTDREQzNrWjZKZ01sczJ5cnR5S0ZzYmFqX1V6M2lG?oc=5)
+
+2026-12-04 <span class="news-indication-tag">若年性特発性関節炎</span>
+
+<span class="news-basis">対応：「若年性特発性関節炎」→ 既存の適応症</span>
+
+出典: [AGARA 紀伊民報](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xRm1hTEdESUN2NTQ1Rm5EeWxoOGNPYms5Vno0R09GZHZUYUFVTnFVbTZzTDREQzNrWjZKZ01sczJ5cnR5S0ZzYmFqX1V6M2lG?oc=5)
+
+---
 
 ### [「悪性関節リウマチ」を発症すると初期にどんな変化が現れる？【医師監修】](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EaXZ1Y2Y1X2dzeUpPREpXRWkzTGlCckpySXYxeHRfUl9QOVdaQ0RMaGVnUFNBQjYxRzctRHRHRUpoSXJKQlBTc3pQX3o0ZTNhS3RTN25VQkJVYlFTQ1Jz?oc=5)
 

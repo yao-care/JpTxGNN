@@ -3,9 +3,9 @@ layout: default
 title: "インフルエンザ (influenza) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "インフルエンザ (influenza) に関する健康ニュース。ニュース 48 件、関連医薬品 1 件。"
+description: "インフルエンザ (influenza) に関する健康ニュース。ニュース 49 件、関連医薬品 1 件。"
 permalink: /news/influenza/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # インフルエンザ (influenza) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="インフルエンザ (influenza) に関するニュースは？">
-<strong>インフルエンザ (influenza)</strong> には現在 <strong>48 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>インフルエンザ (influenza)</strong> には現在 <strong>49 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## 関連ニュース（48 件）
+## 関連ニュース（49 件）
+
+### [インフルエンザに感染したくない人は食べるべし！医師が薦める免疫ケア食材5選（＠ＤＩＭＥ）](https://news.google.com/rss/articles/CBMif0FVX3lxTFBHM0FoNDRqblVPbVkxd3ZXUDNlQ1VWb0k0WWpSX214Q3YtdkRzck55bXdLdk8wQjUxRGRXQnl1Tk4xcTI5SkxUOXJCTzdMcWQ3eVZMclh3LXRrWF9pTGNuNnhlR2NxNksyS1NWM08tbmlCY1NtOGdSd0ZzbUxWSG8?oc=5)
+
+2026-12-05
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBHM0FoNDRqblVPbVkxd3ZXUDNlQ1VWb0k0WWpSX214Q3YtdkRzck55bXdLdk8wQjUxRGRXQnl1Tk4xcTI5SkxUOXJCTzdMcWQ3eVZMclh3LXRrWF9pTGNuNnhlR2NxNksyS1NWM08tbmlCY1NtOGdSd0ZzbUxWSG8?oc=5)
+
+---
 
 ### [高齢者向けインフルエンザ予防の機会を拡大する。](https://news.google.com/rss/articles/CBMif0FVX3lxTFB3eHFfeUcwZ3dxVUd5TzZMR1pCUGZYdFhBd2kxblQ5UlhnbUpqTnlJcFpyaEdjbmJob3dISGM0VXBVTjN2OEQyZ2p4SzJ5UmxNdWNMUmlqajFKMXV3WE1VamZ0TWVpTDVSYjB5MnlqNl9SWEQyVTF5RGJnRERQZXc?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "変形性膝関節症 (osteoarthritis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "変形性膝関節症 (osteoarthritis) に関する健康ニュース。ニュース 3 件、関連医薬品 16 件。"
+description: "変形性膝関節症 (osteoarthritis) に関する健康ニュース。ニュース 5 件、関連医薬品 16 件。"
 permalink: /news/osteoarthritis/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # 変形性膝関節症 (osteoarthritis) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="変形性膝関節症 (osteoarthritis) に関するニュースは？">
-<strong>変形性膝関節症 (osteoarthritis)</strong> には現在 <strong>3 件</strong>の関連ニュースと 16 件の関連医薬品があります。
+<strong>変形性膝関節症 (osteoarthritis)</strong> には現在 <strong>5 件</strong>の関連ニュースと 16 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -51,7 +51,7 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## 関連ニュース（3 件）
+## 関連ニュース（5 件）
 
 ### [《なぜ女性の変形性膝関節症は男性の4倍も多いのか？》年齢とともに増えるひざ・肩・腰の痛みを防ぐ「発酵乳製品」習慣のすすめ](https://news.google.com/rss/articles/CBMidkFVX3lxTE5oMUNBUzBaQ3Z5R1ltUWlwYk9jSXU2V2poTC0taTVSUkxZaDZhbnAyMHhpcjQ0T2JEYUlPOUxQSlhmV285RGY0bW5zUkw5UkNTcWN0dXBXVjhGbGcydjZtUzZnT0RrNmVfQ2tTb3B2Zy1WN3hIVVHSAXJBVV95cUxNbWVyclZoeW1OOTVVc2FBVC1rVVFmWGZKZ1FUT3lkNV9mUjBaeWZGbVZfck8zSWJ4QXdTcDR0Y2pLR0NwQTl0cmgwd1BiNHREMVg5Y0pyTmpDMkZWeTJNM21COTFna0dNdjBlVVZFbUV6Qmc?oc=5)
 
@@ -61,11 +61,27 @@ last_modified_at: 2026-12-05
 
 ---
 
+### [脛骨膝関節置換コンポーネント市場の2035年予測：高齢化と変形性膝関節症の有病率上昇が年率5%前後の成長を促進](https://news.google.com/rss/articles/CBMigAJBVV95cUxNSURjSzk1VlpmZ1hZRUVVMWM2azZSUWVOT2tsSnQ2UGtacmgzcFB6WFllM0s0TEFLbzdsUUREcVZJSVRjamZscE93dk1HWTQ1SnNkWGpLbmk2ZVpWMUcwc3ZjYmgxTkd3WU9sRV9JdDVfYW1XeE1xR3ctcEpNX3daaUo5MC12T2ZSSlVOSDdBQ3ZFMVZRUnYtLTFLclc2cW9qTWNzcllnN3dQTkpVNFZOVm8tam82X294Qmc0Z0lhUmhLYThKUC1Lei14YW9NZDFoc0IzY185VE1mRXBkaERPOUNvMFBUQjdhVUUxQkVvZkNaVlJmNFJBYTFueWlMdjFX?oc=5)
+
+2026-12-04
+
+出典: [IndexBox](https://news.google.com/rss/articles/CBMigAJBVV95cUxNSURjSzk1VlpmZ1hZRUVVMWM2azZSUWVOT2tsSnQ2UGtacmgzcFB6WFllM0s0TEFLbzdsUUREcVZJSVRjamZscE93dk1HWTQ1SnNkWGpLbmk2ZVpWMUcwc3ZjYmgxTkd3WU9sRV9JdDVfYW1XeE1xR3ctcEpNX3daaUo5MC12T2ZSSlVOSDdBQ3ZFMVZRUnYtLTFLclc2cW9qTWNzcllnN3dQTkpVNFZOVm8tam82X294Qmc0Z0lhUmhLYThKUC1Lei14YW9NZDFoc0IzY185VE1mRXBkaERPOUNvMFBUQjdhVUUxQkVvZkNaVlJmNFJBYTFueWlMdjFX?oc=5)
+
+---
+
 ### [トルクメニスタン人の男性が10年間変形性関節症に苦しんだ後、手術を受けるためにベトナムへ渡航した。](https://news.google.com/rss/articles/CBMirAFBVV95cUxNVHhkLW1yVmtodTBFbjkwVmtESGlqaHdxdTdHYVBIYmhrd1B6UnphVHg0RTZ4X0VfUnpDN2FxZmtVcERrb0pfT01tc0ZpUFNSMkFzeld3UUd4cnY3ak1IMEhSUkkyVkNUakJsbWhLV0VIcnpHRW5YM2tmbXdfY3pVUWN2MHZLYUNMRENZZmd5bmZvaE5sV1M1bjFVcU9SMDN3eTdCY3ZJM05VVlky?oc=5)
 
 2026-12-03
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxNVHhkLW1yVmtodTBFbjkwVmtESGlqaHdxdTdHYVBIYmhrd1B6UnphVHg0RTZ4X0VfUnpDN2FxZmtVcERrb0pfT01tc0ZpUFNSMkFzeld3UUd4cnY3ak1IMEhSUkkyVkNUakJsbWhLV0VIcnpHRW5YM2tmbXdfY3pVUWN2MHZLYUNMRENZZmd5bmZvaE5sV1M1bjFVcU9SMDN3eTdCY3ZJM05VVlky?oc=5)
+
+---
+
+### [変形性膝関節症、自家培養軟骨ジャックへの期待 根治が目指せる新たな選択肢に](https://news.google.com/rss/articles/CBMijwFBVV95cUxNOXA4TFU0VEgyUmpweGlXWG56UkVIOE9UZmotYzZDc1ZuaEtld3IwYjlkZFdkMWRJanhoZ3ljX0wzREJDak0zVU5CMDNfTDZQbnpsVXR1aS12Ni1Oc3NqeXhweDFaNkpjYzVmS09xQ2JTajAtU3lBVEEwTVVUOWtWRUF0Tkk4VjJmbGZjWkcxRQ?oc=5)
+
+2026-12-03
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxNOXA4TFU0VEgyUmpweGlXWG56UkVIOE9UZmotYzZDc1ZuaEtld3IwYjlkZFdkMWRJanhoZ3ljX0wzREJDak0zVU5CMDNfTDZQbnpsVXR1aS12Ni1Oc3NqeXhweDFaNkpjYzVmS09xQ2JTajAtU3lBVEEwTVVUOWtWRUF0Tkk4VjJmbGZjWkcxRQ?oc=5)
 
 ---
 

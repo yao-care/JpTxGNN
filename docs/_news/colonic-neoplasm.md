@@ -3,9 +3,9 @@ layout: default
 title: "大腸がん (colonic neoplasm) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "大腸がん (colonic neoplasm) に関する健康ニュース。ニュース 23 件、関連医薬品 2 件。"
+description: "大腸がん (colonic neoplasm) に関する健康ニュース。ニュース 31 件、関連医薬品 2 件。"
 permalink: /news/colonic-neoplasm/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # 大腸がん (colonic neoplasm) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="大腸がん (colonic neoplasm) に関するニュースは？">
-<strong>大腸がん (colonic neoplasm)</strong> には現在 <strong>23 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>大腸がん (colonic neoplasm)</strong> には現在 <strong>31 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,63 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## 関連ニュース（23 件）
+## 関連ニュース（31 件）
+
+### [34歳の男性が、警告サインを無視したために大腸がんと診断された。](https://news.google.com/rss/articles/CBMikgFBVV95cUxQTHZiZXRza010eGN5YzFadFJEM3ltX1hOOGdiaVh6aDdMYkZuTzBCZzhrLTFiMUZ2OThEQVg0Rk40MWJULWNRTTU0ajU5UUV0ekNOY3hISDZoTFNldzMwYzJKbDlUam8xNllhZTdxVllNQVlfNEJ0Z1dGUzBxVGVRc3JJbkJ5NjVYRV9lYVp0alkyUQ?oc=5)
+
+2026-12-05
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQTHZiZXRza010eGN5YzFadFJEM3ltX1hOOGdiaVh6aDdMYkZuTzBCZzhrLTFiMUZ2OThEQVg0Rk40MWJULWNRTTU0ajU5UUV0ekNOY3hISDZoTFNldzMwYzJKbDlUam8xNllhZTdxVllNQVlfNEJ0Z1dGUzBxVGVRc3JJbkJ5NjVYRV9lYVp0alkyUQ?oc=5)
+
+---
+
+### [大腸がん予防のため意識したい“5つの食習慣”](https://news.google.com/rss/articles/CBMiekFVX3lxTE00djdLdnd1N21NS2xHR3luNl9NRVQwYjZqaGV3M0E0WjIyLWphWjJnTEFlTlpRYjczT2I1bFZRRGxTM1YtYlJJdW9SUHFMcDZCck1nYndpRlNxTVJySVVGV3ZzSk9ZWGs2RXEyaGUwOUhwZlNmeF9kS2xB0gF_QVVfeXFMT1pRcFZMTUgwRlY5amVZenJxNE9VZkN1ZEVFU0xSb19JQzFsQkJKa0VDSER4U3VSdzlqamdXYW41QXhwS3BhQW9DdDd2UHd4V0x4UTRkWG4yclVjMk5CenhLY2ZJYS1GR3B4UzRza3BybFRzMVAzelAyUi14OEpqZw?oc=5)
+
+2026-12-05
+
+出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiekFVX3lxTE00djdLdnd1N21NS2xHR3luNl9NRVQwYjZqaGV3M0E0WjIyLWphWjJnTEFlTlpRYjczT2I1bFZRRGxTM1YtYlJJdW9SUHFMcDZCck1nYndpRlNxTVJySVVGV3ZzSk9ZWGs2RXEyaGUwOUhwZlNmeF9kS2xB0gF_QVVfeXFMT1pRcFZMTUgwRlY5amVZenJxNE9VZkN1ZEVFU0xSb19JQzFsQkJKa0VDSER4U3VSdzlqamdXYW41QXhwS3BhQW9DdDd2UHd4V0x4UTRkWG4yclVjMk5CenhLY2ZJYS1GR3B4UzRza3BybFRzMVAzelAyUi14OEpqZw?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vNFRBb2ZOVHlqeEVGdld2a2JxTlNvWHpOeDA0U29xYU9sMmRua1RhbEo3VnpLckt0UzNOb3lKNW4taVVwSWJhTE1nbFE3T1dUOEtSZTRKVW43WlFTelFR?oc=5)
+
+---
+
+### [胃がん・食道がん・大腸がん…手術だけど痛くない「内視鏡のプロ」がいる「本当に実力ある病院」を一挙大公開](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VdHZLczBwbW1nVW5MaV9La0FGc2VHTTYwZmVsS0FJR3ZXOTVzajJaaEhYaG40SU9QeEU4UHowRXcyYUhsYkwxY3BKUDBrUW1CVE0tclUtcnQtMTlhTEE?oc=5)
+
+2026-12-05
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VdHZLczBwbW1nVW5MaV9La0FGc2VHTTYwZmVsS0FJR3ZXOTVzajJaaEhYaG40SU9QeEU4UHowRXcyYUhsYkwxY3BKUDBrUW1CVE0tclUtcnQtMTlhTEE?oc=5)
+
+---
+
+### [松本人志 大腸がん療養から復帰「毎日が地獄」入院生活を赤裸々告白 マッチョ姿見せ快復アピール「もう今は大丈夫だと思う」](https://news.google.com/rss/articles/CBMiakFVX3lxTE5MRDB6cVBsZmhQWFJUeDFpdHBKcHUweGhDQVBDaDJtaHNYVFZFOU56TVNkY1JaUS1BdnJPVlB6bkNhWjVNWEwzbGJoNGJGclJZWnltSFlsV0lkMGFrV1JRQ18tTWNEVFRXT2c?oc=5)
+
+2026-12-05
+
+出典: [デイリースポーツ](https://news.google.com/rss/articles/CBMiakFVX3lxTE5MRDB6cVBsZmhQWFJUeDFpdHBKcHUweGhDQVBDaDJtaHNYVFZFOU56TVNkY1JaUS1BdnJPVlB6bkNhWjVNWEwzbGJoNGJGclJZWnltSFlsV0lkMGFrV1JRQ18tTWNEVFRXT2c?oc=5)
+
+---
+
+### [川口春奈が「ステージⅣの大腸がん」患者役…「大号泣」の声 興行収入10億円突破 映画『ママがもうこの世界にいなくても』](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZWFjaFp1Qmp6ay1uLS1pUHpNdHV1U3gtRTJwS0NIVkhvM1ZEVjBoamRlS1pSZFhseV9GdzY1Ml81bjlrdVNITFU2MTd4OHNiaXg3cUppX01HVXlDQ2t0T0w2UzZvazRPZUd4X01NR0hYdzVNbFZXdEdDZ21VSEZMeENzYUNXR0NadWc?oc=5)
+
+2026-12-05
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZWFjaFp1Qmp6ay1uLS1pUHpNdHV1U3gtRTJwS0NIVkhvM1ZEVjBoamRlS1pSZFhseV9GdzY1Ml81bjlrdVNITFU2MTd4OHNiaXg3cUppX01HVXlDQ2t0T0w2UzZvazRPZUd4X01NR0hYdzVNbFZXdEdDZ21VSEZMeENzYUNXR0NadWc?oc=5)
+
+---
+
+### [高繊維食は大腸がんのリスクを下げる可能性があり、1日あたりの必要量は?](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0OUFFbmpjLVd2US1CemQzN0wtWFNrb0x5Wm5WenJxTlE1aU1nTHFKbGZLalpqcU96eDRSaWM0U21UVnFjMDd2Nk5DSQ?oc=5)
+
+2026-12-05
+
+出典: [VOI.ID](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0OUFFbmpjLVd2US1CemQzN0wtWFNrb0x5Wm5WenJxTlE1aU1nTHFKbGZLalpqcU96eDRSaWM0U21UVnFjMDd2Nk5DSQ?oc=5)
+
+---
+
+### [大腸がんで休養していた松本人志が仕事復帰 入院生活は「毎日が地獄」（中日スポーツ）](https://news.google.com/rss/articles/CBMif0FVX3lxTE0zYW1uck1LRkQ2cHEweXl0UmdXUnFUeUM3OFdYSFFwZk9ZaTJ5VGdSTGZyY00yYklLeUZtQXNETjJ4MlNNTW1VNXZEeEkxWS1MY1ZBVkNYSGN1dU1Sa0YxQm5UbXdMUGczakNWVVBZbF9Hc05aOVZOUmNrS0pwMmc?oc=5)
+
+2026-12-05
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE0zYW1uck1LRkQ2cHEweXl0UmdXUnFUeUM3OFdYSFFwZk9ZaTJ5VGdSTGZyY00yYklLeUZtQXNETjJ4MlNNTW1VNXZEeEkxWS1MY1ZBVkNYSGN1dU1Sa0YxQm5UbXdMUGczakNWVVBZbF9Hc05aOVZOUmNrS0pwMmc?oc=5)
+
+---
 
 ### [32歳で、身近な症状から大腸がんが発見された。](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMG44a2VrZlE4bUgzR3docDNqU2VRNXFidVljaVlCb0xEaEgyZUJsUVRvZmxrT3dsUHlEM0ZMLXYzZExjMzh6RHpKT09lU3psNk9zaHk3OTBHaDhoeGFUdk5GZUF5WmNyNlRqUmJPcHhIVUl0V1FoYnJJOVU5dUhoQlBaRUJ2QjZqSEhVMnlnT0NHRW0xcVZZYXZB?oc=5)
 
@@ -78,6 +134,14 @@ last_modified_at: 2026-12-05
 2026-12-03
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9NOG9tOVZKbFB4WFlFWm8xVUdNXzdGZGc5MFFHU3V3UXNhSXZEd19YMGhLcTdxTDk5aUVXRllkdkdxcEhHOUROZE1MVVhaYlQ5UlVndnV3X3VhQTZyUFBBaUtBZWZtQlhxZGo1TGNFS2lSMDVXZXJXbUFfU3MtWUk?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNYUhqYUN3MmgyanhsUUt4Y09VRjF3cDVzM0U2WFRDcElOMktXUl9HSF9vQXFKb2FCYWdhZVF0WUVPVHVITHRxQ0JpS0xkTERGc0lsM1JkTUFaVDFDbmRoSzlUdUlRVm1MVjhuTnA2OU9oNHowbUZrQVpxWENxcTRGWDhBb3FEVjFCRHEzZ1Zn?oc=5)
+
+---
+
+### [ウインナーを1日2本増やすと…「大腸がん」リスク18％上昇？ 加工肉＆赤肉が招く危険なメカニズム【医師が解説】](https://news.google.com/rss/articles/CBMidkFVX3lxTE90SDBXb0JSaHdSYzRJZTIxYVdGZEl1ckJpMGY2WTRwT25aUzhSNVFDdUtnS2ZMS1FETkNKcUZ5cmdRS0JOc0RxeDFmYUMwdkdrRXpIQjEtWXNpTVlvY3R2MWh1a29ZYXl1RkdET0U2Y0ZwQU1qTGc?oc=5)
+
+2026-12-02
+
+出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMidkFVX3lxTE90SDBXb0JSaHdSYzRJZTIxYVdGZEl1ckJpMGY2WTRwT25aUzhSNVFDdUtnS2ZMS1FETkNKcUZ5cmdRS0JOc0RxeDFmYUMwdkdrRXpIQjEtWXNpTVlvY3R2MWh1a29ZYXl1RkdET0U2Y0ZwQU1qTGc?oc=5)
 
 ---
 

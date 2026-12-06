@@ -3,9 +3,9 @@ layout: default
 title: "マラリア (malaria) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "マラリア (malaria) に関する健康ニュース。ニュース 8 件、関連医薬品 2 件。"
+description: "マラリア (malaria) に関する健康ニュース。ニュース 9 件、関連医薬品 2 件。"
 permalink: /news/malaria/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # マラリア (malaria) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="マラリア (malaria) に関するニュースは？">
-<strong>マラリア (malaria)</strong> には現在 <strong>8 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>マラリア (malaria)</strong> には現在 <strong>9 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## 関連ニュース（8 件）
+## 関連ニュース（9 件）
+
+### [アフリカから帰国した3人がマラリアに感染した。](https://news.google.com/rss/articles/CBMifkFVX3lxTE5YNGpUSHJaeVBPQlNSMTQ3RFVkUFNqMm9pcGFPVktBTVRWQXJianFtWW5nZ1k4bGhQSUhzTnBoNTRqWV9GNVRONkQ2QldKbTh5cWhLU2gwNy1sZlVjMUhIOVNYaDV0M2hRQ3pGVmM4bEx0TmxYaHNQbEs2Wk5oZw?oc=5)
+
+2026-12-05
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE5YNGpUSHJaeVBPQlNSMTQ3RFVkUFNqMm9pcGFPVktBTVRWQXJianFtWW5nZ1k4bGhQSUhzTnBoNTRqWV9GNVRONkQ2QldKbTh5cWhLU2gwNy1sZlVjMUhIOVNYaDV0M2hRQ3pGVmM4bEx0TmxYaHNQbEs2Wk5oZw?oc=5)
+
+---
 
 ### [タンザニアから帰国した3人が高熱を発し、危険なマラリアに感染した。](https://news.google.com/rss/articles/CBMikAFBVV95cUxPdVpRX25GN3I1NEhEUS0xcHVtX2dwUkZWQ2RENzVWSzk4b0ZsM1A3WkRPSXlRWkhvcjd4U1Z1YjR0VTRxZVdxS0ZNR0RVQzdqTUJGQ2NLQTdybFVKNkU4M1VRUHFlNG9WQXVnU0ZBbE9jeDdhMVJvemdyVUJxbncybF9fRlNBVV90NlJEeDN3MUM?oc=5)
 

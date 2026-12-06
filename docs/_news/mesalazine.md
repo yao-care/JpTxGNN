@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Mesalazine に関する健康ニュース。予測適応症 6 件。"
 permalink: /news/mesalazine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Mesalazine 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Mesalazine に関するニュースは？">
-<strong>Mesalazine</strong> には現在 <strong>11 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
+<strong>Mesalazine</strong> には現在 <strong>13 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/mesalazine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（11 件）
+## 関連ニュース（13 件）
 
 ### [《なぜ女性の変形性膝関節症は男性の4倍も多いのか？》年齢とともに増えるひざ・肩・腰の痛みを防ぐ「発酵乳製品」習慣のすすめ](https://news.google.com/rss/articles/CBMidkFVX3lxTE5oMUNBUzBaQ3Z5R1ltUWlwYk9jSXU2V2poTC0taTVSUkxZaDZhbnAyMHhpcjQ0T2JEYUlPOUxQSlhmV285RGY0bW5zUkw5UkNTcWN0dXBXVjhGbGcydjZtUzZnT0RrNmVfQ2tTb3B2Zy1WN3hIVVHSAXJBVV95cUxNbWVyclZoeW1OOTVVc2FBVC1rVVFmWGZKZ1FUT3lkNV9mUjBaeWZGbVZfck8zSWJ4QXdTcDR0Y2pLR0NwQTl0cmgwd1BiNHREMVg5Y0pyTmpDMkZWeTJNM21COTFna0dNdjBlVVZFbUV6Qmc?oc=5)
 
@@ -47,6 +47,16 @@ last_modified_at: 2026-12-05
 <span class="news-basis">対応：「変形性膝関節症」→ 予測適応症「変形性関節症 (osteoarthritis)」（L5）</span>
 
 出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMidkFVX3lxTE5oMUNBUzBaQ3Z5R1ltUWlwYk9jSXU2V2poTC0taTVSUkxZaDZhbnAyMHhpcjQ0T2JEYUlPOUxQSlhmV285RGY0bW5zUkw5UkNTcWN0dXBXVjhGbGcydjZtUzZnT0RrNmVfQ2tTb3B2Zy1WN3hIVVHSAXJBVV95cUxNbWVyclZoeW1OOTVVc2FBVC1rVVFmWGZKZ1FUT3lkNV9mUjBaeWZGbVZfck8zSWJ4QXdTcDR0Y2pLR0NwQTl0cmgwd1BiNHREMVg5Y0pyTmpDMkZWeTJNM21COTFna0dNdjBlVVZFbUV6Qmc?oc=5) · [女性セブンプラス](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBieHVZQmVvYWE5ZmM1ODdYS0JCa04yMXZYdjluM09ycWh6NDF6RjVaSzZjd0RkMzBxMTNRQ2dodmhzYTVLWktQMkdGaVpOOUE?oc=5)
+
+---
+
+### [脛骨膝関節置換コンポーネント市場の2035年予測：高齢化と変形性膝関節症の有病率上昇が年率5%前後の成長を促進](https://news.google.com/rss/articles/CBMigAJBVV95cUxNSURjSzk1VlpmZ1hZRUVVMWM2azZSUWVOT2tsSnQ2UGtacmgzcFB6WFllM0s0TEFLbzdsUUREcVZJSVRjamZscE93dk1HWTQ1SnNkWGpLbmk2ZVpWMUcwc3ZjYmgxTkd3WU9sRV9JdDVfYW1XeE1xR3ctcEpNX3daaUo5MC12T2ZSSlVOSDdBQ3ZFMVZRUnYtLTFLclc2cW9qTWNzcllnN3dQTkpVNFZOVm8tam82X294Qmc0Z0lhUmhLYThKUC1Lei14YW9NZDFoc0IzY185VE1mRXBkaERPOUNvMFBUQjdhVUUxQkVvZkNaVlJmNFJBYTFueWlMdjFX?oc=5)
+
+2026-12-04 <span class="news-indication-tag">変形性膝関節症</span>
+
+<span class="news-basis">対応：「変形性膝関節症」→ 予測適応症「変形性関節症 (osteoarthritis)」（L5）</span>
+
+出典: [IndexBox](https://news.google.com/rss/articles/CBMigAJBVV95cUxNSURjSzk1VlpmZ1hZRUVVMWM2azZSUWVOT2tsSnQ2UGtacmgzcFB6WFllM0s0TEFLbzdsUUREcVZJSVRjamZscE93dk1HWTQ1SnNkWGpLbmk2ZVpWMUcwc3ZjYmgxTkd3WU9sRV9JdDVfYW1XeE1xR3ctcEpNX3daaUo5MC12T2ZSSlVOSDdBQ3ZFMVZRUnYtLTFLclc2cW9qTWNzcllnN3dQTkpVNFZOVm8tam82X294Qmc0Z0lhUmhLYThKUC1Lei14YW9NZDFoc0IzY185VE1mRXBkaERPOUNvMFBUQjdhVUUxQkVvZkNaVlJmNFJBYTFueWlMdjFX?oc=5)
 
 ---
 
@@ -67,6 +77,16 @@ last_modified_at: 2026-12-05
 <span class="news-basis">対応：「変形性関節症」→ 予測適応症「変形性関節症 (osteoarthritis)」（L5）</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxNVHhkLW1yVmtodTBFbjkwVmtESGlqaHdxdTdHYVBIYmhrd1B6UnphVHg0RTZ4X0VfUnpDN2FxZmtVcERrb0pfT01tc0ZpUFNSMkFzeld3UUd4cnY3ak1IMEhSUkkyVkNUakJsbWhLV0VIcnpHRW5YM2tmbXdfY3pVUWN2MHZLYUNMRENZZmd5bmZvaE5sV1M1bjFVcU9SMDN3eTdCY3ZJM05VVlky?oc=5)
+
+---
+
+### [変形性膝関節症、自家培養軟骨ジャックへの期待 根治が目指せる新たな選択肢に](https://news.google.com/rss/articles/CBMijwFBVV95cUxNOXA4TFU0VEgyUmpweGlXWG56UkVIOE9UZmotYzZDc1ZuaEtld3IwYjlkZFdkMWRJanhoZ3ljX0wzREJDak0zVU5CMDNfTDZQbnpsVXR1aS12Ni1Oc3NqeXhweDFaNkpjYzVmS09xQ2JTajAtU3lBVEEwTVVUOWtWRUF0Tkk4VjJmbGZjWkcxRQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">変形性膝関節症</span>
+
+<span class="news-basis">対応：「変形性膝関節症」→ 予測適応症「変形性関節症 (osteoarthritis)」（L5）</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxNOXA4TFU0VEgyUmpweGlXWG56UkVIOE9UZmotYzZDc1ZuaEtld3IwYjlkZFdkMWRJanhoZ3ljX0wzREJDak0zVU5CMDNfTDZQbnpsVXR1aS12Ni1Oc3NqeXhweDFaNkpjYzVmS09xQ2JTajAtU3lBVEEwTVVUOWtWRUF0Tkk4VjJmbGZjWkcxRQ?oc=5)
 
 ---
 
