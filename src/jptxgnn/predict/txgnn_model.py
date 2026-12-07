@@ -97,6 +97,66 @@ def print_install_instructions(missing_packages: List[str], device: str = "cpu")
     print("\n" + "=" * 60)
 
 
+# 2026-12-07：原本用 gdown 從 Google Drive 下載，該連結現在要登入，改從 GitHub Release 下載（TwTxGNN data-20261016）
+MODEL_RELEASE = "https://github.com/yao-care/TwTxGNN/releases/download/data-20261016"
+MODEL_PARTS = {
+    "TwTxGNN-model_ckpt.tar.gz.part-aa": "ced2e3e3b1db7611aeb72745dc2e1435db34c78bf5dc77f4b1c786fd3bba4e8b",
+    "TwTxGNN-model_ckpt.tar.gz.part-ab": "7acfb96952c87f026c54b77a92c518d4220d59989d04ae216bf83b30db7b27b1",
+}
+MODEL_PREFIX = "TwTxGNN/model_ckpt/"
+
+
+def _download_model_from_release(model_dir):
+    """下載 GitHub Release 的模型分片、驗 sha256，解到 model_dir（拿掉 TwTxGNN/model_ckpt/ 前綴與 macOS ._ 檔）。"""
+    import hashlib
+    import shutil
+    import tarfile
+    import tempfile
+    import urllib.request
+
+    model_dir = Path(model_dir)
+    model_dir.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=model_dir.parent) as tmp:
+        parts = []
+        for name, sha in MODEL_PARTS.items():
+            dest = Path(tmp) / name
+            print(f"  下載 {name} ...")
+            h = hashlib.sha256()
+            with urllib.request.urlopen(f"{MODEL_RELEASE}/{name}") as r, open(dest, "wb") as f:
+                while True:
+                    chunk = r.read(1 << 20)
+                    if not chunk:
+                        break
+                    h.update(chunk)
+                    f.write(chunk)
+            if h.hexdigest() != sha:
+                raise RuntimeError(f"{name} sha256 不符（{h.hexdigest()}）")
+            parts.append(dest)
+        joined = Path(tmp) / "model_ckpt.tar.gz"
+        with open(joined, "wb") as out:
+            for p in parts:
+                with open(p, "rb") as f:
+                    shutil.copyfileobj(f, out)
+                p.unlink()
+        print("解壓縮模型...")
+        root = model_dir.resolve()
+        with tarfile.open(joined, "r:gz") as tf:
+            for m in tf:
+                if not m.name.startswith(MODEL_PREFIX) or not m.isfile():
+                    continue
+                rel = m.name[len(MODEL_PREFIX):]
+                if not rel or Path(rel).name.startswith("._"):
+                    continue
+                target = (model_dir / rel).resolve()
+                if root not in target.parents:
+                    raise RuntimeError(f"壓縮檔路徑不安全：{m.name}")
+                target.parent.mkdir(parents=True, exist_ok=True)
+                with tf.extractfile(m) as src, open(target, "wb") as dst:
+                    shutil.copyfileobj(src, dst)
+    if not (model_dir / "model.pt").exists():
+        raise RuntimeError(f"解壓後找不到 {model_dir / 'model.pt'}")
+
+
 def download_pretrained_model(
     model_dir: Optional[Path] = None,
     force: bool = False,
@@ -124,29 +184,7 @@ def download_pretrained_model(
 
     print("下載 TxGNN 預訓練模型...")
 
-    try:
-        import gdown
-    except ImportError:
-        raise ImportError("請先安裝 gdown: pip install gdown")
-
-    # 建立目錄
-    model_dir.parent.mkdir(parents=True, exist_ok=True)
-
-    # 下載模型 (TxGNN official release)
-    zip_path = model_dir.parent / "model_ckpt.zip"
-    gdown.download(
-        "https://drive.google.com/uc?id=1fxTFkjo2jvmz9k6vesDbCeucQjGRojLj",
-        str(zip_path),
-        quiet=False,
-    )
-
-    # 解壓縮
-    print("解壓縮模型...")
-    with zipfile.ZipFile(zip_path, "r") as zip_ref:
-        zip_ref.extractall(model_dir.parent)
-
-    # 清理 zip 檔
-    zip_path.unlink()
+    _download_model_from_release(model_dir)
 
     print(f"✓ 模型下載完成: {model_dir}")
     return model_dir
