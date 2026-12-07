@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "Loxoprofen"
 predicted_indications: ["colobomatous microphthalmia-rhizomelic dysplasia syndrome", "brachydactyly-syndactyly syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 description: "Loxoprofen：予測新適応症はコロボーマ性小眼球症－根肢近位型異形成症候群 (colobomatous microphthalmia-rhizomelic dyspla…（エビデンスレベル L5）。既存適応症：関節リウマチ"
 ---
 
@@ -49,8 +49,8 @@ TxGNN モデルは**コロボーマ性小眼球症－根肢近位型異形成症
 | 予測新規適応症 | コロボーマ性小眼球症－根肢近位型異形成症候群 (colobomatous microphthalmia-rhizomelic dysplasia syndrome) |
 | TxGNN 予測スコア | 0.9980 |
 | エビデンスレベル | L5 |
-| 日本市販状況 | 販売中（有効な承認 99 件以上） |
-| 承認番号数 | 102 件以上 |
+| 日本市販状況 | 販売中（有効な承認 101 件以上） |
+| 承認番号数 | 104 件以上 |
 | 推奨決定 | Hold |
 
 ## この予測が妥当である理由

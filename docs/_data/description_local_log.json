@@ -32,9 +32,9 @@
       "date": "2026-11-19"
     },
     "aripiprazole": {
-      "tail": "薬価基準の品目：22 件以上",
+      "tail": "薬価基準の品目：23 件以上",
       "original": "既存適応症：日本の承認情報に適応症の記載なし",
-      "date": "2026-11-24"
+      "date": "2026-12-07"
     },
     "atorvastatin": {
       "tail": "薬価基準の品目：20 件以上",
@@ -62,9 +62,9 @@
       "date": "2026-11-24"
     },
     "bisoprolol": {
-      "tail": "薬価基準の品目：25 件以上",
+      "tail": "薬価基準の品目：28 件以上",
       "original": "既存適応症：日本の承認情報に適応症の記載なし",
-      "date": "2026-11-24"
+      "date": "2026-12-07"
     },
     "cabergoline": {
       "tail": "薬価基準の品目：4 件（現在収載 4 件）",
@@ -212,9 +212,9 @@
       "date": "2026-11-19"
     },
     "esomeprazole": {
-      "tail": "薬価基準の品目：20 件以上",
+      "tail": "薬価基準の品目：22 件以上",
       "original": "既存適応症：日本の承認情報に適応症の記載なし",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "estazolam": {
       "tail": "薬価基準の品目：7 件（現在収載 6 件）",
@@ -332,9 +332,9 @@
       "date": "2026-11-19"
     },
     "lansoprazole": {
-      "tail": "薬価基準の品目：20 件以上",
+      "tail": "薬価基準の品目：22 件以上",
       "original": "既存適応症：日本の承認情報に適応症の記載なし",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "latanoprost": {
       "tail": "薬価基準の品目：20 件以上",
@@ -427,9 +427,9 @@
       "date": "2026-11-24"
     },
     "omeprazole": {
-      "tail": "薬価基準の品目：20 件以上",
+      "tail": "薬価基準の品目：22 件以上",
       "original": "既存適応症：日本の承認情報に適応症の記載なし",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "oxaliplatin": {
       "tail": "薬価基準の品目：26 件（現在収載 24 件）",
@@ -457,9 +457,9 @@
       "date": "2026-11-19"
     },
     "perampanel": {
-      "tail": "薬価基準の品目：10 件（現在収載 10 件）",
+      "tail": "薬価基準の品目：16 件（現在収載 16 件）",
       "original": "既存適応症：日本の承認情報に適応症の記載なし",
-      "date": "2026-11-24"
+      "date": "2026-12-07"
     },
     "pertuzumab": {
       "tail": "薬価基準の品目：1 件（現在収載 1 件）",
@@ -477,9 +477,9 @@
       "date": "2026-11-19"
     },
     "pregabalin": {
-      "tail": "薬価基準の品目：20 件以上",
+      "tail": "薬価基準の品目：23 件以上",
       "original": "既存適応症：日本の承認情報に適応症の記載なし",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "risperidone": {
       "tail": "薬価基準の品目：20 件以上",
@@ -512,9 +512,9 @@
       "date": "2026-11-19"
     },
     "simvastatin": {
-      "tail": "薬価基準の品目：22 件以上",
+      "tail": "薬価基準の品目：24 件以上",
       "original": "既存適応症：日本の承認情報に適応症の記載なし",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "sorafenib": {
       "tail": "薬価基準の品目：1 件（現在収載 1 件）",
@@ -567,9 +567,9 @@
       "date": "2026-11-19"
     },
     "tolvaptan": {
-      "tail": "薬価基準の品目：22 件以上",
+      "tail": "薬価基準の品目：28 件以上",
       "original": "既存適応症：日本の承認情報に適応症の記載なし",
-      "date": "2026-11-24"
+      "date": "2026-12-07"
     },
     "topiramate": {
       "tail": "薬価基準の品目：10 件（現在収載 10 件）",
@@ -617,9 +617,9 @@
       "date": "2026-11-19"
     },
     "voglibose": {
-      "tail": "薬価基準の品目：21 件以上",
+      "tail": "薬価基準の品目：25 件以上",
       "original": "既存適応症：日本の承認情報に適応症の記載なし",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "vonoprazan": {
       "tail": "薬価基準の品目：4 件（現在収載 4 件）",
@@ -1815,6 +1815,76 @@
       "date": "2026-11-24",
       "from": "\"Ustekinumab：予測新適応症は皮膚炎 (dermatitis)（エビデンスレベル L2）。薬価基準の品目：2 件（現在収載 2 件）\"",
       "to": "\"Ustekinumab：予測新適応症は皮膚炎 (dermatitis)（エビデンスレベル L2）。薬価基準の品目：3 件（現在収載 3 件）\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/aripiprazole.md",
+      "date": "2026-12-07",
+      "from": "\"Aripiprazole：予測新適応症はGaze palsy, familial horizontal, with progressive scoliosis（エビデンスレベル L5）。薬価基準の品目：22 件以上\"",
+      "to": "\"Aripiprazole：予測新適応症はGaze palsy, familial horizontal, with progressive scoliosis（エビデンスレベル L5）。薬価基準の品目：23 件以上\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/bisoprolol.md",
+      "date": "2026-12-07",
+      "from": "\"Bisoprolol：予測新適応症は悪性高血圧性腎疾患 (malignant hypertensive renal disease)（エビデンスレベル L5）。薬価基準の品目：25 件以上\"",
+      "to": "\"Bisoprolol：予測新適応症は悪性高血圧性腎疾患 (malignant hypertensive renal disease)（エビデンスレベル L5）。薬価基準の品目：28 件以上\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/esomeprazole.md",
+      "date": "2026-12-07",
+      "from": "\"Esomeprazole：予測新適応症は十二指腸閉塞 (duodenal obstruction)（エビデンスレベル L5）。薬価基準の品目：20 件以上\"",
+      "to": "\"Esomeprazole：予測新適応症は十二指腸閉塞 (duodenal obstruction)（エビデンスレベル L5）。薬価基準の品目：22 件以上\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/lansoprazole.md",
+      "date": "2026-12-07",
+      "from": "\"Lansoprazole：予測新適応症は十二指腸閉塞 (duodenal obstruction)（エビデンスレベル L5）。薬価基準の品目：20 件以上\"",
+      "to": "\"Lansoprazole：予測新適応症は十二指腸閉塞 (duodenal obstruction)（エビデンスレベル L5）。薬価基準の品目：22 件以上\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/omeprazole.md",
+      "date": "2026-12-07",
+      "from": "\"Omeprazole：予測新適応症はDuodenal obstruction（エビデンスレベル L5）。薬価基準の品目：20 件以上\"",
+      "to": "\"Omeprazole：予測新適応症はDuodenal obstruction（エビデンスレベル L5）。薬価基準の品目：22 件以上\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/perampanel.md",
+      "date": "2026-12-07",
+      "from": "\"Perampanel：予測新適応症はBeta-ketothiolase deficiency（エビデンスレベル L5）。薬価基準の品目：10 件（現在収載 10 件）\"",
+      "to": "\"Perampanel：予測新適応症はBeta-ketothiolase deficiency（エビデンスレベル L5）。薬価基準の品目：16 件（現在収載 16 件）\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/pregabalin.md",
+      "date": "2026-12-07",
+      "from": "\"Pregabalin：予測新適応症は腱炎 (Tendinitis)（最上位予測）。エビデンスが最も豊富な候補は変形性関節症 (tendinitis)（エビデンスレベル L5）。薬価基準の品目：20 件以上\"",
+      "to": "\"Pregabalin：予測新適応症は腱炎 (Tendinitis)（最上位予測）。エビデンスが最も豊富な候補は変形性関節症 (tendinitis)（エビデンスレベル L5）。薬価基準の品目：23 件以上\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/simvastatin.md",
+      "date": "2026-12-07",
+      "from": "\"Simvastatin：予測新適応症はBrain stem infarction（エビデンスレベル L5）。薬価基準の品目：22 件以上\"",
+      "to": "\"Simvastatin：予測新適応症はBrain stem infarction（エビデンスレベル L5）。薬価基準の品目：24 件以上\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/tolvaptan.md",
+      "date": "2026-12-07",
+      "from": "\"Tolvaptan：予測新適応症はRenal-hepatic-pancreatic dysplasia（エビデンスレベル L5）。薬価基準の品目：22 件以上\"",
+      "to": "\"Tolvaptan：予測新適応症はRenal-hepatic-pancreatic dysplasia（エビデンスレベル L5）。薬価基準の品目：28 件以上\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/voglibose.md",
+      "date": "2026-12-07",
+      "from": "\"Voglibose：予測新適応症は頭皮の単純性乏毛症 (hypotrichosis simplex of the scalp)（スコア第1位）。エビデンスのある代表候補は1型糖尿病 (hypotrichosis simplex of the scalp)（エビデンスレベル L5）。薬価基準の品目：21 件以上\"",
+      "to": "\"Voglibose：予測新適応症は頭皮の単純性乏毛症 (hypotrichosis simplex of the scalp)（スコア第1位）。エビデンスのある代表候補は1型糖尿病 (hypotrichosis simplex of the scalp)（エビデンスレベル L5）。薬価基準の品目：25 件以上\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]

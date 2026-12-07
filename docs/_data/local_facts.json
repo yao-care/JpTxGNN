@@ -17,8 +17,8 @@
   "drugs_none_current": 1,
   "drugs_without_data": 134,
   "drugs_partial": 0,
-  "items_total": 2193,
-  "items_current": 2031
+  "items_total": 2209,
+  "items_current": 2047
  },
  "reviews": {
   "records": 1014,
@@ -126,7 +126,7 @@
    "u": "/drugs/amlodipine/",
    "l": "L5",
    "lt": 0,
-   "lv": 16,
+   "lv": 18,
    "r": 7,
    "i": "brain stem infarction"
   },

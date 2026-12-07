@@ -5,10 +5,10 @@ parent: モデル予測のみ
 nav_order: 29
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-08
 monitor_inn: "Aripiprazole"
 predicted_indications: ["gaze palsy, familial horizontal, with progressive scoliosis", "Phelan-McDermid syndrome", "amelocerebrohypohidrotic syndrome", "distal 17p13.3 microdeletion syndrome", "trichotillomania", "Malan overgrowth syndrome", "retinal dystrophy with or without extraocular anomalies", "hydranencephaly (disease)"]
-description: "Aripiprazole：予測新適応症はGaze palsy, familial horizontal, with progressive scoliosis（エビデンスレベル L5）。薬価基準の品目：22 件以上"
+description: "Aripiprazole：予測新適応症はGaze palsy, familial horizontal, with progressive scoliosis（エビデンスレベル L5）。薬価基準の品目：23 件以上"
 ---
 
 # Aripiprazole
@@ -49,8 +49,8 @@ description: "Aripiprazole：予測新適応症はGaze palsy, familial horizonta
 | 予測新規適応症 | Gaze palsy, familial horizontal, with progressive scoliosis |
 | TxGNN 予測スコア | 0.9960 |
 | エビデンスレベル | L5 |
-| 日本市販状況 | 販売中（有効な承認 21 件以上） |
-| 承認番号数 | 22 件以上 |
+| 日本市販状況 | 販売中（有効な承認 22 件以上） |
+| 承認番号数 | 23 件以上 |
 | 推奨決定 | Proceed with Guardrails |
 
 <!-- review:begin jp-lic-20261201n-aripiprazole-1 -->

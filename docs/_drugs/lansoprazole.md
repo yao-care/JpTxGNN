@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Lansoprazole"
 predicted_indications: ["duodenal obstruction"]
-last_modified_at: 2026-12-01
-description: "Lansoprazole：予測新適応症は十二指腸閉塞 (duodenal obstruction)（エビデンスレベル L5）。薬価基準の品目：20 件以上"
+last_modified_at: 2026-12-08
+description: "Lansoprazole：予測新適応症は十二指腸閉塞 (duodenal obstruction)（エビデンスレベル L5）。薬価基準の品目：22 件以上"
 ---
 
 # Lansoprazole
@@ -49,8 +49,8 @@ TxGNN モデルは**十二指腸閉塞 (duodenal obstruction)** に有効であ�
 | 予測新規適応症 | 十二指腸閉塞 (duodenal obstruction) |
 | TxGNN 予測スコア | 0.9968 |
 | エビデンスレベル | L5 |
-| 日本市販状況 | 販売中（有効な承認 17 件以上） |
-| 承認番号数 | 20 件以上 |
+| 日本市販状況 | 販売中（有効な承認 19 件以上） |
+| 承認番号数 | 22 件以上 |
 | 推奨決定 | Hold |
 
 <!-- review:begin jp-lic-20261201n-lansoprazole-1 -->

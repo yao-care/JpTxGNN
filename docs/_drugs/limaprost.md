@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "Limaprost"
 predicted_indications: ["hereditary von Willebrand disease", "small bowel Crohn disease", "gastritis", "Von Willebrand disease, X-linked form", "venous insufficiency (disease)"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 description: "Limaprost：予測新適応症は遺伝性フォンヴィレブランド病 (hereditary von Willebrand disease)（エビデンスレベル L5）。既存適応症：閉塞性血栓血管炎、腰部脊柱管狭窄症（血小板凝集抑制薬・血管拡張薬・プロスタグランジンE1受容体作動薬）"
 ---
 
@@ -51,8 +51,8 @@ TxGNN モデルは**遺伝性フォンヴィレブランド病 (hereditary von W
 | 予測新規適応症 | 遺伝性フォンヴィレブランド病 (hereditary von Willebrand disease) |
 | TxGNN 予測スコア | 0.9988 |
 | エビデンスレベル | L5 |
-| 日本市販状況 | 販売中（有効な承認 7 件／全 8 件） |
-| 承認番号数 | 8 件（有効 7 件） |
+| 日本市販状況 | 販売中（有効な承認 8 件／全 9 件） |
+| 承認番号数 | 9 件（有効 8 件） |
 | 推奨決定 | Hold |
 
 ## この予測が妥当である理由
@@ -82,7 +82,7 @@ TxGNN モデルは**遺伝性フォンヴィレブランド病 (hereditary von W
 | 620002509 | オパルモン錠５μｇ | 有効 |
 | 621418905 | リマプロストアルファデクス錠５μｇ「ＳＮ」 | 有効 |
 
-上表はデータ上の 8 件のうち 5 件です。
+上表はデータ上の 9 件のうち 5 件です。
 
 <!-- licenses:end -->
 

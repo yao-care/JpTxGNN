@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "Pregabalin"
 predicted_indications: ["tendinitis", "myositis fibrosa", "idiopathic granulomatous myositis", "inclusion body myositis", "migraine disorder", "migraine with brainstem aura"]
-last_modified_at: 2026-12-01
-description: "Pregabalin：予測新適応症は腱炎 (Tendinitis)（最上位予測）。エビデンスが最も豊富な候補は変形性関節症 (tendinitis)（エビデンスレベル L5）。薬価基準の品目：20 件以上"
+last_modified_at: 2026-12-08
+description: "Pregabalin：予測新適応症は腱炎 (Tendinitis)（最上位予測）。エビデンスが最も豊富な候補は変形性関節症 (tendinitis)（エビデンスレベル L5）。薬価基準の品目：23 件以上"
 ---
 
 # Pregabalin
@@ -49,8 +49,8 @@ TxGNN モデルの予測順位 1 位は**腱炎 (Tendinitis)** ですが、実�
 | 予測新規適応症 | 腱炎 (Tendinitis)（最上位予測）。エビデンスが最も豊富な候補は変形性関節症 (tendinitis) |
 | TxGNN 予測スコア | 0.9971 |
 | エビデンスレベル | L5（腱炎）／L1（変形性関節症） |
-| 日本市販状況 | 販売中（有効な承認 20 件以上） |
-| 承認番号数 | 20 件以上 |
+| 日本市販状況 | 販売中（有効な承認 23 件以上） |
+| 承認番号数 | 23 件以上 |
 | 推奨決定 | Hold（腱炎）／Proceed with Guardrails（変形性関節症、片頭痛、頭痛性疾患） |
 
 <!-- review:begin jp-lic-20261201n-pregabalin-1 -->

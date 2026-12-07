@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "Teneligliptin"
 predicted_indications: ["opsismodysplasia", "thiamine-responsive dysfunction syndrome", "classic stiff person syndrome", "focal stiff limb syndrome", "drug-induced localized lipodystrophy", "centrifugal lipodystrophy", "pressure-induced localized lipoatrophy", "idiopathic localized lipodystrophy"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 description: "Teneligliptin：予測新適応症はOpsismodysplasia（オプシスモ異形成症）（エビデンスレベル L5）。既存適応症：2 型糖尿病"
 ---
 
@@ -50,8 +50,8 @@ TxGNN モデルは **Opsismodysplasia（オプシスモ異形成症）** に有�
 | 予測新規適応症 | Opsismodysplasia（オプシスモ異形成症） |
 | TxGNN 予測スコア | 0.9945 |
 | エビデンスレベル | L5 |
-| 日本市販状況 | 販売中（有効な承認 4 件／全 4 件） |
-| 承認番号数 | 4 件（有効 4 件） |
+| 日本市販状況 | 販売中（有効な承認 6 件／全 6 件） |
+| 承認番号数 | 6 件（有効 6 件） |
 | 推奨決定 | Hold |
 
 ## この予測が妥当である理由
@@ -72,6 +72,8 @@ ChEMBL（EMBL-EBI）に登録されている Teneligliptin の作用機序（非
 | 622861201 | テネリアＯＤ錠２０ｍｇ | 有効 |
 | 622660601 | テネリア錠４０ｍｇ | 有効 |
 | 622861301 | テネリアＯＤ錠４０ｍｇ | 有効 |
+
+上表はデータ上の 6 件のうち 4 件です。
 
 <!-- licenses:end -->
 

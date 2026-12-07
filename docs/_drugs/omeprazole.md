@@ -5,10 +5,10 @@ parent: モデル予測のみ
 nav_order: 227
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-08
 monitor_inn: "Omeprazole"
 predicted_indications: ["duodenal obstruction"]
-description: "Omeprazole：予測新適応症はDuodenal obstruction（エビデンスレベル L5）。薬価基準の品目：20 件以上"
+description: "Omeprazole：予測新適応症はDuodenal obstruction（エビデンスレベル L5）。薬価基準の品目：22 件以上"
 ---
 
 # Omeprazole
@@ -49,8 +49,8 @@ description: "Omeprazole：予測新適応症はDuodenal obstruction（エビデ
 | 予測新規適応症 | Duodenal obstruction |
 | TxGNN 予測スコア | 0.9964 |
 | エビデンスレベル | L5 |
-| 日本市販状況 | 販売中（有効な承認 18 件以上） |
-| 承認番号数 | 20 件以上 |
+| 日本市販状況 | 販売中（有効な承認 20 件以上） |
+| 承認番号数 | 22 件以上 |
 | 推奨決定 | Hold |
 
 <!-- review:begin jp-lic-20261201n-omeprazole-1 -->

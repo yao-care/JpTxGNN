@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "Fluticasone"
 predicted_indications: ["migraine disorder", "Prinzmetal angina", "migraine with brainstem aura"]
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-08
 description: "Fluticasone：予測新適応症は片頭痛 (Migraine Disorder)（エビデンスレベル L5）。既存適応症：アレルギー性鼻炎（プロピオン酸エステル点鼻液は血管運動性鼻炎も）"
 ---
 
@@ -49,8 +49,8 @@ TxGNN モデルは**片頭痛 (Migraine Disorder)** に有効である可能性�
 | 予測新規適応症 | 片頭痛 (Migraine Disorder) |
 | TxGNN 予測スコア | 0.9920 |
 | エビデンスレベル | L5 |
-| 日本市販状況 | 販売中（有効な承認 32 件以上） |
-| 承認番号数 | 33 件以上 |
+| 日本市販状況 | 販売中（有効な承認 34 件以上） |
+| 承認番号数 | 35 件以上 |
 | 推奨決定 | Hold |
 
 <!-- review:begin jp-lic-20261201o-fluticasone-1 -->

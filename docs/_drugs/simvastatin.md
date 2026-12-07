@@ -5,10 +5,10 @@ parent: モデル予測のみ
 nav_order: 282
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-08
 monitor_inn: "Simvastatin"
 predicted_indications: ["brain stem infarction", "cholesterol-ester transfer protein deficiency", "HIV infectious disease", "ABri amyloidosis", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
-description: "Simvastatin：予測新適応症はBrain stem infarction（エビデンスレベル L5）。薬価基準の品目：22 件以上"
+description: "Simvastatin：予測新適応症はBrain stem infarction（エビデンスレベル L5）。薬価基準の品目：24 件以上"
 ---
 
 # Simvastatin
@@ -50,8 +50,8 @@ description: "Simvastatin：予測新適応症はBrain stem infarction（エビ�
 | 予測新規適応症 | Brain stem infarction |
 | TxGNN 予測スコア | 0.9941 |
 | エビデンスレベル | L5 |
-| 日本市販状況 | 販売中（有効な承認 16 件以上） |
-| 承認番号数 | 22 件以上 |
+| 日本市販状況 | 販売中（有効な承認 18 件以上） |
+| 承認番号数 | 24 件以上 |
 | 推奨決定 | Proceed with Guardrails |
 
 <!-- review:begin jp-lic-20261201n-simvastatin-1 -->

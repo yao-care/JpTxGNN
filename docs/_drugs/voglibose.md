@@ -5,10 +5,10 @@ parent: モデル予測のみ
 nav_order: 339
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-08
 monitor_inn: "Voglibose"
 predicted_indications: ["hypotrichosis simplex of the scalp", "congenital hypotrichosis milia", "autoimmune oophoritis", "diffuse alopecia areata", "IDDM 1", "Wolman disease with hypolipoproteinemia and acanthocytosis", "familial apolipoprotein C-II deficiency", "cholesteryl ester storage disease", "opsismodysplasia"]
-description: "Voglibose：予測新適応症は頭皮の単純性乏毛症 (hypotrichosis simplex of the scalp)（スコア第1位）。エビデンスのある代表候補は1型糖尿病 (hypotrichosis simplex of the scalp)（エビデンスレベル L5）。薬価基準の品目：21 件以上"
+description: "Voglibose：予測新適応症は頭皮の単純性乏毛症 (hypotrichosis simplex of the scalp)（スコア第1位）。エビデンスのある代表候補は1型糖尿病 (hypotrichosis simplex of the scalp)（エビデンスレベル L5）。薬価基準の品目：25 件以上"
 ---
 
 # Voglibose
@@ -50,8 +50,8 @@ TxGNN モデルの予測スコア第1位は**頭皮の単純性乏毛症 (hypotr
 | 予測新規適応症 | 頭皮の単純性乏毛症 (hypotrichosis simplex of the scalp)（スコア第1位）。エビデンスのある代表候補は1型糖尿病 (hypotrichosis simplex of the scalp) |
 | TxGNN 予測スコア | 0.9986 |
 | エビデンスレベル | L5（乏毛症）／L3（1型糖尿病） |
-| 日本市販状況 | 販売中（有効な承認 17 件以上） |
-| 承認番号数 | 21 件以上 |
+| 日本市販状況 | 販売中（有効な承認 21 件以上） |
+| 承認番号数 | 25 件以上 |
 | 推奨決定 | Hold（乏毛症）／Hold（1型糖尿病は研究課題として位置づけ） |
 
 <!-- review:begin jp-lic-20261201n-voglibose-1 -->

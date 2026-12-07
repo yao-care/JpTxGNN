@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Istradefylline"
 predicted_indications: ["Rasmussen subacute encephalitis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 description: "Istradefylline：予測新適応症はラスムッセン亜急性脳炎 (Rasmussen subacute encephalitis)（エビデンスレベル L5）。既存適応症：パーキンソン病（および関連するパーキンソニズム症候群）"
 ---
 
@@ -49,8 +49,8 @@ TxGNN モデルは **ラスムッセン亜急性脳炎 (Rasmussen subacute encep
 | 予測新規適応症 | ラスムッセン亜急性脳炎 (Rasmussen subacute encephalitis) |
 | TxGNN 予測スコア | 0.9902 |
 | エビデンスレベル | L5 |
-| 日本市販状況 | 販売中（有効な承認 1 件／全 1 件） |
-| 承認番号数 | 1 件（有効 1 件） |
+| 日本市販状況 | 販売中（有効な承認 6 件／全 6 件） |
+| 承認番号数 | 6 件（有効 6 件） |
 | 推奨決定 | Hold |
 
 ## この予測が妥当である理由
@@ -66,6 +66,8 @@ TxGNN モデルは **ラスムッセン亜急性脳炎 (Rasmussen subacute encep
 | 医薬品コード | 医薬品名・規格名 | 状態 |
 |------|------|------|
 | 622245801 | ノウリアスト錠２０ｍｇ | 有効 |
+
+上表はデータ上の 6 件のうち 1 件です。
 
 <!-- licenses:end -->
 
