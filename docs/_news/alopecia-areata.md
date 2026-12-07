@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "円形脱毛症 (alopecia areata) に関する健康ニュース。ニュース 6 件、関連医薬品 2 件。"
 permalink: /news/alopecia-areata/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # 円形脱毛症 (alopecia areata) 関連ニュース
@@ -33,11 +33,11 @@ last_modified_at: 2026-12-06
 
 ## 関連ニュース（6 件）
 
-### [円形脱毛症の原因はストレスじゃない!? 髪が突然抜ける本当の理由【眠れなくなるほど面白い 図解 髪の話】](https://news.google.com/rss/articles/CBMiX0FVX3lxTE92RDRkck1CTHVuUFRCaW5HeWkyTTcwLUxjblA3Vy05eVMxYXRWOThQeExjMTE0bUtXd2Z6c2ZHV002VzZyQzM4c0RSRFN2X0g1YWhYRm5xSlVfcHpVa2Nv?oc=5)
+### [円形脱毛症の原因はストレスじゃない!? 髪が突然抜ける本当の理由【眠れなくなるほど面白い 図解 髪の話】](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2ZTVwVE13YWFxLU9KVXYyb09LQkhndV9rc3B2eXJhbUxoZXR5LXZUVWV1RlNYVF82TTU0Z000cTV0ZS1DcU5Kekhvaml1WnQtS2VaTUYxU0FMN1hxRk5J?oc=5)
 
 2026-12-05
 
-出典: [千葉テレビ放送](https://news.google.com/rss/articles/CBMiX0FVX3lxTE92RDRkck1CTHVuUFRCaW5HeWkyTTcwLUxjblA3Vy05eVMxYXRWOThQeExjMTE0bUtXd2Z6c2ZHV002VzZyQzM4c0RSRFN2X0g1YWhYRm5xSlVfcHpVa2Nv?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2ZTVwVE13YWFxLU9KVXYyb09LQkhndV9rc3B2eXJhbUxoZXR5LXZUVWV1RlNYVF82TTU0Z000cTV0ZS1DcU5Kekhvaml1WnQtS2VaTUYxU0FMN1hxRk5J?oc=5)
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2ZTVwVE13YWFxLU9KVXYyb09LQkhndV9rc3B2eXJhbUxoZXR5LXZUVWV1RlNYVF82TTU0Z000cTV0ZS1DcU5Kekhvaml1WnQtS2VaTUYxU0FMN1hxRk5J?oc=5)
 
 ---
 

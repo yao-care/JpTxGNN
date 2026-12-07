@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Gemcitabine に関する健康ニュース。予測適応症 8 件。"
 permalink: /news/gemcitabine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Gemcitabine 関連ニュース
@@ -41,6 +41,66 @@ last_modified_at: 2026-12-06
 </div>
 
 ## 関連ニュース（50 件）
+
+### [大腸がんと闘い 全国巡業](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKX3VEYnFEdnZIWjA5cm5od1lnRmd1bUtkVEYtQ3hpNkgyY0hJRVpkbkxub1A4b290N1JWYm9LQXl5MlhpaTBPNUl5ZFlGcFMwdFRwM3NNMnUzdjg?oc=5)
+
+2026-12-07 <span class="news-indication-tag">大腸がん</span>
+
+<span class="news-basis">対応：「大腸がん」→ 予測適応症「直腸粘液腺癌 (rectum mucinous adenocarcinoma)」（L5）、予測適応症「colon mucinous adenocarcinoma」（L5）</span>
+
+出典: [下野新聞社](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKX3VEYnFEdnZIWjA5cm5od1lnRmd1bUtkVEYtQ3hpNkgyY0hJRVpkbkxub1A4b290N1JWYm9LQXl5MlhpaTBPNUl5ZFlGcFMwdFRwM3NNMnUzdjg?oc=5)
+
+---
+
+### [栄研化学[4549]：その一歩が、いのちと毎日を守る。大腸がん検診の大切さを発信「日経ウーマン」2027 年1月号のイベントレポートとタイアップ記事掲載のお知らせ 2026年12月7日(適時開示) ：日経会社情報DIGITAL](https://news.google.com/rss/articles/CBMiakFVX3lxTE0zNUFHakoyakR0bHczTTdFZFV1ZDQtR2dQXzlYUXBDRm9nQ0hEakFJOXZXQkZZMFppdC1hUVJ6bTJ0ZUE1eW9aWnBlZXBKTmhGTkM5Z0NLRWtyZmI1aWZwbUZHOF9aUVBKRWc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">大腸がん</span>
+
+<span class="news-basis">対応：「大腸がん」→ 予測適応症「直腸粘液腺癌 (rectum mucinous adenocarcinoma)」（L5）、予測適応症「colon mucinous adenocarcinoma」（L5）</span>
+
+出典: [日本経済新聞](https://news.google.com/rss/articles/CBMiakFVX3lxTE0zNUFHakoyakR0bHczTTdFZFV1ZDQtR2dQXzlYUXBDRm9nQ0hEakFJOXZXQkZZMFppdC1hUVJ6bTJ0ZUE1eW9aWnBlZXBKTmhGTkM5Z0NLRWtyZmI1aWZwbUZHOF9aUVBKRWc?oc=5)
+
+---
+
+### [大腸がんと闘いながら全国巡業 プロレス界の名物リングアナ「前向きに生きる姿」を発信](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pZjl1cUNiYW5pRWtIQy1KTlI1clBSY0F1Wld4MEoyamUwRzdWc1g2b2NtUVZpMFFYRU1aOW1rQW15YVNtdlVYYlpSZ2VhbnBYVXc2WWxBV2RWMTQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">大腸がん</span>
+
+<span class="news-basis">対応：「大腸がん」→ 予測適応症「直腸粘液腺癌 (rectum mucinous adenocarcinoma)」（L5）、予測適応症「colon mucinous adenocarcinoma」（L5）</span>
+
+出典: [下野新聞社](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pZjl1cUNiYW5pRWtIQy1KTlI1clBSY0F1Wld4MEoyamUwRzdWc1g2b2NtUVZpMFFYRU1aOW1rQW15YVNtdlVYYlpSZ2VhbnBYVXc2WWxBV2RWMTQ?oc=5) · [47NEWS](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9nUktVaUw2SEg2UGNGU2ZBbTc4TVFiV3htWGo3TW5tdENHVDBfNV9INU5qUDNjZ2RsWWFiWnIyTTB1WVBOWnUxLXZwSQ?oc=5)
+
+---
+
+### [大腸がん遠隔転移の術前後血液検査、再発リスク約13倍の患者群を特定－国がん](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSTY5T2o0UjNZRUx2ajRvTHphTTRsY0hUekN5ZVVVUnJxNjZzV05FUXlVUEVlT0xSYWV3UlVna1lKYllzdVExOUFyUm1ZdUZxYmZwdFVTVXhSWFVWeThTaFZXS0lyYVlFX28wSnFKTWk5WmxBYnFZLW9ya1BjTWU2SEdFVW96TmtpcGV3?oc=5)
+
+2026-12-07 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">大腸がん</span>
+
+<span class="news-basis">対応：「大腸がん」→ 予測適応症「直腸粘液腺癌 (rectum mucinous adenocarcinoma)」（L5）、予測適応症「colon mucinous adenocarcinoma」（L5）</span>
+
+出典: [QLifePro](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSTY5T2o0UjNZRUx2ajRvTHphTTRsY0hUekN5ZVVVUnJxNjZzV05FUXlVUEVlT0xSYWV3UlVna1lKYllzdVExOUFyUm1ZdUZxYmZwdFVTVXhSWFVWeThTaFZXS0lyYVlFX28wSnFKTWk5WmxBYnFZLW9ya1BjTWU2SEdFVW96TmtpcGV3?oc=5)
+
+---
+
+### [【健康診断】「便潜血が陰性」でも大腸がんに？ 予防に役立つ食生活＆大腸カメラを受けるべき目安 医師に聞く](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lNWlrcDBjNXdEMWdqQUpvNC1lcjFZT1k1TWV2YXJtYUhaX0V6amZMd29pcjJiTVNXVFE0Z2dXbHYyNEZiY1QtWmtheU5SVnB6MnJGVWNlTDE4YktWVEhB?oc=5)
+
+2026-12-06 <span class="news-indication-tag">大腸がん</span>
+
+<span class="news-basis">対応：「大腸がん」→ 予測適応症「直腸粘液腺癌 (rectum mucinous adenocarcinoma)」（L5）、予測適応症「colon mucinous adenocarcinoma」（L5）</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lNWlrcDBjNXdEMWdqQUpvNC1lcjFZT1k1TWV2YXJtYUhaX0V6amZMd29pcjJiTVNXVFE0Z2dXbHYyNEZiY1QtWmtheU5SVnB6MnJGVWNlTDE4YktWVEhB?oc=5) · [オトナンサー](https://news.google.com/rss/articles/CBMiSkFVX3lxTE11bEhIZXoxVk81N093My1SUkFJVnFmY25oQ1lPVFFpbmhRaFJqcFlLS0J0RC1QdGJKMU5VTWx3QWg3NUJ1dHl3NFh3?oc=5)
+
+---
+
+### [ダウンタウン松本人志、大腸がん手術から復帰 「笑いの審判」はなぜ有料配信を選んだのか - Martin Cid Magazine](https://news.google.com/rss/articles/CBMiuAJBVV95cUxQbURDYWdUYm52TFZ2b3QwQ2NHbXRtVWZBNTlDZ0JZRUV5UlpsSm0zQWpyLThWUG1CbXZuSDJ3ZTlPUGNYX05KLTFiYzZSZkU4eC1NRHBKUS1hd1ZLTkQzaC1hdWtPUktkN0N4eDh6RUh0Rnh4YTBKODd1dW5wQkNZeEVQMVQxX2JFaFdRLXdkeDVXTGVVdjdGcjZ2NWZlc1pZZzZkVmdka2VfX2tYUkhjb0QweUdaQVhWSWIyRk9kaFp0M1l3UHA5dnVVMVE0SjJKUVJfTWU3MjNYYUdRUzJvX2JCRmNWQkQxMUVLcGZXZl9rZHNtclNNb0FtVlcyRU44azZVX2p3dVNJX3ZSZFlyYl9nZjc5WUVndmNrLU91MlFzQWs3U3pOdDJ6SlRMZ0VNa29mNzJDbC0?oc=5)
+
+2026-12-06 <span class="news-indication-tag">大腸がん</span>
+
+<span class="news-basis">対応：「大腸がん」→ 予測適応症「直腸粘液腺癌 (rectum mucinous adenocarcinoma)」（L5）、予測適応症「colon mucinous adenocarcinoma」（L5）</span>
+
+出典: [Martin Cid Magazine](https://news.google.com/rss/articles/CBMiuAJBVV95cUxQbURDYWdUYm52TFZ2b3QwQ2NHbXRtVWZBNTlDZ0JZRUV5UlpsSm0zQWpyLThWUG1CbXZuSDJ3ZTlPUGNYX05KLTFiYzZSZkU4eC1NRHBKUS1hd1ZLTkQzaC1hdWtPUktkN0N4eDh6RUh0Rnh4YTBKODd1dW5wQkNZeEVQMVQxX2JFaFdRLXdkeDVXTGVVdjdGcjZ2NWZlc1pZZzZkVmdka2VfX2tYUkhjb0QweUdaQVhWSWIyRk9kaFp0M1l3UHA5dnVVMVE0SjJKUVJfTWU3MjNYYUdRUzJvX2JCRmNWQkQxMUVLcGZXZl9rZHNtclNNb0FtVlcyRU44azZVX2p3dVNJX3ZSZFlyYl9nZjc5WUVndmNrLU91MlFzQWs3U3pOdDJ6SlRMZ0VNa29mNzJDbC0?oc=5)
+
+---
 
 ### [【闘病】乳腺炎だと思ったら乳首からどす黒い血…『乳がん』ステージ2Bで左胸を全摘(メディカルドック)](https://news.yahoo.co.jp/articles/5e1bd562a956f4e1db1b88095357cf6b04b0e49c?source=rss)
 
@@ -479,66 +539,6 @@ last_modified_at: 2026-12-06
 <span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
 
 出典: [アットプレス](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1wLWN2VC05ajBzX2JkTTctbXlVM3E4VnpIWURoczk1RF9SVWlvaG5naG0tRFkwaVBualQ3SGtncEFUaEh1c21QWUQwNWticW8?oc=5)
-
----
-
-### [交感神経は「細胞外小胞」を介して乳がん細胞の転移関連形質を高める― 神経とがんをつなぐ新たな情報伝達機構を解明](https://news.google.com/rss/articles/CBMiXkFVX3lxTE56dGRTVmJQU0tiVzRVaUJtTk0yT19WVzNtY2daVEEtaWtNUkNwQlRTV0lSWXRQMk1LeTViV1M5c2xxZjVzOHB4Wkw5UDZfaW1hTldnR0M2VmdiMDlfWHc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [新潟日報](https://news.google.com/rss/articles/CBMiXkFVX3lxTE56dGRTVmJQU0tiVzRVaUJtTk0yT19WVzNtY2daVEEtaWtNUkNwQlRTV0lSWXRQMk1LeTViV1M5c2xxZjVzOHB4Wkw5UDZfaW1hTldnR0M2VmdiMDlfWHc?oc=5)
-
----
-
-### [突然の強い便意、我慢できずお漏らし…直腸がん術後の排便障害 リハビリと食事で改善へ（西日本新聞me）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9NOG9tOVZKbFB4WFlFWm8xVUdNXzdGZGc5MFFHU3V3UXNhSXZEd19YMGhLcTdxTDk5aUVXRllkdkdxcEhHOUROZE1MVVhaYlQ5UlVndnV3X3VhQTZyUFBBaUtBZWZtQlhxZGo1TGNFS2lSMDVXZXJXbUFfU3MtWUk?oc=5)
-
-2026-12-03 <span class="news-indication-tag">直腸がん</span>
-
-<span class="news-basis">対応：「直腸がん」→ 予測適応症「直腸粘液腺癌 (rectum mucinous adenocarcinoma)」（L5）、予測適応症「colon mucinous adenocarcinoma」（L5）</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9NOG9tOVZKbFB4WFlFWm8xVUdNXzdGZGc5MFFHU3V3UXNhSXZEd19YMGhLcTdxTDk5aUVXRllkdkdxcEhHOUROZE1MVVhaYlQ5UlVndnV3X3VhQTZyUFBBaUtBZWZtQlhxZGo1TGNFS2lSMDVXZXJXbUFfU3MtWUk?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNYUhqYUN3MmgyanhsUUt4Y09VRjF3cDVzM0U2WFRDcElOMktXUl9HSF9vQXFKb2FCYWdhZVF0WUVPVHVITHRxQ0JpS0xkTERGc0lsM1JkTUFaVDFDbmRoSzlUdUlRVm1MVjhuTnA2OU9oNHowbUZrQVpxWENxcTRGWDhBb3FEVjFCRHEzZ1Zn?oc=5)
-
----
-
-### [二重抗体薬が肺がん治験で効果、韓国勢は三重抗体開発](https://news.google.com/rss/articles/CBMigAFBVV95cUxQbC1aWnZoVHZ1Wm9uYlExMjNnbW1RS0xfQU1CaG9rNjFOTWxqY09ydWxXVW5FSU5XalBZT2Q0QkZ1ajZDbmJVam9FOEVHQndKU3JoU19OYmhTR3g3WGVrRDZONUY2ekR5ZzJBTXdnaDJST0x0REhZQUR0MG4zUDVuUtIBlAFBVV95cUxPV0MzUDVHSHhqbDV1VVdnNnczVGFoeUoxVjY0Y193c2NTQU1pUnVhZXVoVUtiSy12SnRrTm1jd2I3eHU3NjF3cmxDTTllUWlfeFM4YktpMFNReE9CUGxVZ3UtRTRodjkwOTZDQ2liLUhRUmc3NUMyWFRsUVZSSDJiaGNHMzJVTkZYLXhPajh0bXhveVFr?oc=5)
-
-2026-12-03 <span class="news-indication-tag">肺がん</span>
-
-<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
-
-出典: [Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxQbC1aWnZoVHZ1Wm9uYlExMjNnbW1RS0xfQU1CaG9rNjFOTWxqY09ydWxXVW5FSU5XalBZT2Q0QkZ1ajZDbmJVam9FOEVHQndKU3JoU19OYmhTR3g3WGVrRDZONUY2ekR5ZzJBTXdnaDJST0x0REhZQUR0MG4zUDVuUtIBlAFBVV95cUxPV0MzUDVHSHhqbDV1VVdnNnczVGFoeUoxVjY0Y193c2NTQU1pUnVhZXVoVUtiSy12SnRrTm1jd2I3eHU3NjF3cmxDTTllUWlfeFM4YktpMFNReE9CUGxVZ3UtRTRodjkwOTZDQ2liLUhRUmc3NUMyWFRsUVZSSDJiaGNHMzJVTkZYLXhPajh0bXhveVFr?oc=5)
-
----
-
-### [トリプルネガティブ乳癌の1次治療におけるサシツズマブ ゴビテカン、術後ctDNA陽性膀胱癌に対するアテゾリズマブなどが厚労省部会を通過](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWmNmTXllamM2UWtuTFl1MVNmdWVrNFFjaUoxWmt0VElPc1NPbHU3Y0FsOEstczZqUEVxOFpVVjVJTUxfTm9CWmotX3NleHlpUU9nRm9pOFBKaTVsZFZJUGI3V3R0Zi1BUnh1VExMTnZ6WGZzVWttblkxaURGbkdVN1NlaWRjdzRW?oc=5)
-
-2026-12-02 <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">膀胱癌</span>
-
-<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
-
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWmNmTXllamM2UWtuTFl1MVNmdWVrNFFjaUoxWmt0VElPc1NPbHU3Y0FsOEstczZqUEVxOFpVVjVJTUxfTm9CWmotX3NleHlpUU9nRm9pOFBKaTVsZFZJUGI3V3R0Zi1BUnh1VExMTnZ6WGZzVWttblkxaURGbkdVN1NlaWRjdzRW?oc=5)
-
----
-
-### [ウインナーを1日2本増やすと…「大腸がん」リスク18％上昇？ 加工肉＆赤肉が招く危険なメカニズム【医師が解説】](https://news.google.com/rss/articles/CBMidkFVX3lxTE90SDBXb0JSaHdSYzRJZTIxYVdGZEl1ckJpMGY2WTRwT25aUzhSNVFDdUtnS2ZMS1FETkNKcUZ5cmdRS0JOc0RxeDFmYUMwdkdrRXpIQjEtWXNpTVlvY3R2MWh1a29ZYXl1RkdET0U2Y0ZwQU1qTGc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">大腸がん</span>
-
-<span class="news-basis">対応：「大腸がん」→ 予測適応症「直腸粘液腺癌 (rectum mucinous adenocarcinoma)」（L5）、予測適応症「colon mucinous adenocarcinoma」（L5）</span>
-
-出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMidkFVX3lxTE90SDBXb0JSaHdSYzRJZTIxYVdGZEl1ckJpMGY2WTRwT25aUzhSNVFDdUtnS2ZMS1FETkNKcUZ5cmdRS0JOc0RxeDFmYUMwdkdrRXpIQjEtWXNpTVlvY3R2MWh1a29ZYXl1RkdET0U2Y0ZwQU1qTGc?oc=5)
-
----
-
-### [乳がん・子宮がん・卵巣がん…日本全国「女性のがん」の名医がいる病院を実名公開！ 治療を左右する「専門家」はここにいる](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iUXF0LUk1ZDFUaXVTcUM2NkRraXNYamZxTG9SRFBYZlUwdjRKa0lpUkZCZndUcXZvU2R5N1pqaGJuVlZVamcxcDBrM3lEeE0?oc=5)
-
-2026-12-02 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span> <span class="news-indication-tag">卵巣がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症；「卵巣がん」→ 既存の適応症</span>
-
-出典: [現代ビジネス](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iUXF0LUk1ZDFUaXVTcUM2NkRraXNYamZxTG9SRFBYZlUwdjRKa0lpUkZCZndUcXZvU2R5N1pqaGJuVlZVamcxcDBrM3lEeE0?oc=5)
 
 ---
 

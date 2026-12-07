@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Imipenem に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/imipenem/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Imipenem 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Imipenem に関するニュースは？">
-<strong>Imipenem</strong> には現在 <strong>29 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>Imipenem</strong> には現在 <strong>30 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/imipenem/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（29 件）
+## 関連ニュース（30 件）
+
+### [「隠れた」真菌感染症の危険性と、副鼻腔炎が再発した際の警告。](https://news.google.com/rss/articles/CBMimwFBVV95cUxNX0tWYm1GbEpRVGxsZUNnYm0tblVoRzlwa0RvZGhCVG9XM1ZfczQyZFdZYXhUR3c2UVA4VHB6c1JPM08tZUFYZTlhRERFQzZ6N09FRmVPRXh5bkJBNFJzVWtEWlQ4dm41LTN4bFhhSmlyaW1lUmpkMXF2bXl2ZTY5aWk4RDRjdWh3YzBJeFZMRlpoVHk1bG9laTRWaw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">副鼻腔炎</span>
+
+<span class="news-basis">対応：「副鼻腔炎」→ 予測適応症「副鼻腔炎 (sinusitis)」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxNX0tWYm1GbEpRVGxsZUNnYm0tblVoRzlwa0RvZGhCVG9XM1ZfczQyZFdZYXhUR3c2UVA4VHB6c1JPM08tZUFYZTlhRERFQzZ6N09FRmVPRXh5bkJBNFJzVWtEWlQ4dm41LTN4bFhhSmlyaW1lUmpkMXF2bXl2ZTY5aWk4RDRjdWh3YzBJeFZMRlpoVHk1bG9laTRWaw?oc=5)
+
+---
 
 ### [腸チフス抗体検査の世界市場（2026年～2032年）、市場規模（迅速血清学的検査、タイフィドット検査、ウィダル検査）・分析レポートを発表](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBRQi1sZ3B1OU1wV3p0dzlUeVBuS3V5dDhyVkNRSldrZ3Q4aW1pbTN1c0VpTXpCZ0F4M2VuckRPQkZsbmVUbWo4cFdsdUNRUTQ?oc=5)
 

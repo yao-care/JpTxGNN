@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "インフルエンザ (influenza) に関する健康ニュース。ニュース 50 件、関連医薬品 1 件。"
 permalink: /news/influenza/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # インフルエンザ (influenza) 関連ニュース
@@ -32,6 +32,14 @@ last_modified_at: 2026-12-06
 
 ## 関連ニュース（50 件）
 
+### [感染症に負けないカラダとココロ＝日常ケア編　マスク着用など感染対策徹底を｜四国新聞WEB朝刊](https://news.google.com/rss/articles/CBMidkFVX3lxTE50dTUtblpFYi1tVHVsOXlNeW1YZjNmTVhRc3VBMVNZSkktT3ZUZEhkNXZydUJHNWNOQUNUOFJZRnNKd0tDblVOUFhzeERUaGFnSEc0YTVPdHNGOGJzbXpVSjE4TmZSekJ3UVd3bFJWSXNfOVYwWkHSAXxBVV95cUxOa1FKeS1Yb1FuMjFBNzFicjN0cGcwbUI1allSWXJfcHhubGlBVHN6dGQ5NlpjMG9qT1k5OFBsakUycVZ5QnJfWDVmRDVTZWVaN3pWV3pWNWcxLVVreE1vZEhIRUhRRTYwLXFVamh0dDBzczJpME1xZHB1ajBB?oc=5)
+
+2026-12-06
+
+出典: [四国新聞](https://news.google.com/rss/articles/CBMidkFVX3lxTE50dTUtblpFYi1tVHVsOXlNeW1YZjNmTVhRc3VBMVNZSkktT3ZUZEhkNXZydUJHNWNOQUNUOFJZRnNKd0tDblVOUFhzeERUaGFnSEc0YTVPdHNGOGJzbXpVSjE4TmZSekJ3UVd3bFJWSXNfOVYwWkHSAXxBVV95cUxOa1FKeS1Yb1FuMjFBNzFicjN0cGcwbUI1allSWXJfcHhubGlBVHN6dGQ5NlpjMG9qT1k5OFBsakUycVZ5QnJfWDVmRDVTZWVaN3pWV3pWNWcxLVVreE1vZEhIRUhRRTYwLXFVamh0dDBzczJpME1xZHB1ajBB?oc=5)
+
+---
+
 ### [全国の高齢者に対し、約1万5000回分のインフルエンザワクチンが無料で接種された。](https://news.google.com/rss/articles/CBMiowFBVV95cUxPc0tyd3Qxam5PLXp3TWkwNFdpMHJuZzhJTjZaUmpnaG9Qb3B2Z3hnVWllMVRTOXl2OFVlZ1dOSHpIVWVZUkxWTnFDemZxenpKbmdDWGVkVkF1allDRDBZYTVtM3NLSzhwUzEzWXhTY2RpMTBneW12VEhkMVB5Y05KS0pEVzhMVmRIZFEwSVJ6TTJWTk9rNk94S2hfblBSa0lwcERz?oc=5)
 
 2026-12-06
@@ -53,6 +61,14 @@ last_modified_at: 2026-12-06
 2026-12-06
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTE5UMFpYODg5aUhSUDl1d05MNjVnZGVWR3hOVEdiR3FFNjU0NTFOYWoxeHdpNlpyZ1J0ZnB6b0tQQkRJdVZ0akdlMWNtTnRxYVdPN2d6TzJXSkloQnZjczI4d1QwUzZYYXREZ2s1ZFFHVTZBSkt6dkFQMQ?oc=5)
+
+---
+
+### [自分と大切な誰かを守るインフルエンザ予防接種の3つの理由と江戸川区の子どもへの費用助成](https://news.google.com/rss/articles/CBMiX0FVX3lxTE94Tl9SUHVEdXNnMXdwX3R1TEFlSl9BWjk5YzlZMHp4alNJaU8tU09zWXlfRjFYc3ZLUV8xSW9NZlhtdThvMW9OOVdpNVdrOGYyVENhckk5YW0zNWhRbk53?oc=5)
+
+2026-12-05
+
+出典: [選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTE94Tl9SUHVEdXNnMXdwX3R1TEFlSl9BWjk5YzlZMHp4alNJaU8tU09zWXlfRjFYc3ZLUV8xSW9NZlhtdThvMW9OOVdpNVdrOGYyVENhckk5YW0zNWhRbk53?oc=5)
 
 ---
 
@@ -104,11 +120,11 @@ last_modified_at: 2026-12-06
 
 ---
 
-### [インフルエンザが熊本県で注意報レベルに “謎かぜ”とは？咳や高熱が長引く場合は注意 - KAB 熊本朝日放送](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FRElmSFd3NDY1cEItd1BmelhmMk5HdEl4QjBHcXJyYVNSSFdnNXRMcHNsRFFUMVBNNG5BNWFKWVBLUUdoNnByMGFMS0gzcjJvYmhQc3Vn?oc=5)
+### [インフルエンザが熊本県で注意報レベルに “謎かぜ”とは？咳や高熱が長引く場合は注意（熊本ニュース KAB ONLINE）](https://news.google.com/rss/articles/CBMidkFVX3lxTFBrRE5kSjNBNDZqNy1kTjNNTEhkRk1rZTFRQlJZbm55c1F0bllXcXB2Q3gzRFZuak1FcFNQMnRPNFNhTzlpTU9vd3J5T3RJUF80d1lyODJhMHZVcl9EX0c0U1M0ek1vNFg2UVhNT24wM3UtdDNCVkE?oc=5)
 
 2026-12-04
 
-出典: [KAB 熊本朝日放送](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FRElmSFd3NDY1cEItd1BmelhmMk5HdEl4QjBHcXJyYVNSSFdnNXRMcHNsRFFUMVBNNG5BNWFKWVBLUUdoNnByMGFMS0gzcjJvYmhQc3Vn?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMidkFVX3lxTFBrRE5kSjNBNDZqNy1kTjNNTEhkRk1rZTFRQlJZbm55c1F0bllXcXB2Q3gzRFZuak1FcFNQMnRPNFNhTzlpTU9vd3J5T3RJUF80d1lyODJhMHZVcl9EX0c0U1M0ek1vNFg2UVhNT24wM3UtdDNCVkE?oc=5)
+出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMidkFVX3lxTFBrRE5kSjNBNDZqNy1kTjNNTEhkRk1rZTFRQlJZbm55c1F0bllXcXB2Q3gzRFZuak1FcFNQMnRPNFNhTzlpTU9vd3J5T3RJUF80d1lyODJhMHZVcl9EX0c0U1M0ek1vNFg2UVhNT24wM3UtdDNCVkE?oc=5)
 
 ---
 
@@ -128,11 +144,27 @@ last_modified_at: 2026-12-06
 
 ---
 
+### [【感染者数発表】インフルエンザ883人 再び「注意報レベル」に　ほか感染性胃腸炎など（11月23日〜11月29日）](https://news.google.com/rss/articles/CBMib0FVX3lxTFA5dkM2UzY3NWhyS3o3U0FKUzBBR1JYVGhGMW1KeUpBTk9JNnVpN0lOUzVpWmgteC1HNEIzQ2ctRFM3dHZ3cXYxY1J4anlSaDJhNHVwMjlPelVDWjJocEFfbEdGYXZGMU1VY2ZLWnFYVdIBdEFVX3lxTE9LTHF2ODFkcHJ5UnpRTjF4YWZKOGYxd0liazlLRE91MjgwQWtueTA4c2hOem84b0c1RHJPblk5TFQwN3V3V2FTTHJadnh1LWpVWUFfd2VlZUpYMFlWZW1jcnI5MC1IdklDVUZkZy1uVl9FR3FX?oc=5)
+
+2026-12-03
+
+出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMib0FVX3lxTFA5dkM2UzY3NWhyS3o3U0FKUzBBR1JYVGhGMW1KeUpBTk9JNnVpN0lOUzVpWmgteC1HNEIzQ2ctRFM3dHZ3cXYxY1J4anlSaDJhNHVwMjlPelVDWjJocEFfbEdGYXZGMU1VY2ZLWnFYVdIBdEFVX3lxTE9LTHF2ODFkcHJ5UnpRTjF4YWZKOGYxd0liazlLRE91MjgwQWtueTA4c2hOem84b0c1RHJPblk5TFQwN3V3V2FTTHJadnh1LWpVWUFfd2VlZUpYMFlWZW1jcnI5MC1IdklDVUZkZy1uVl9FR3FX?oc=5)
+
+---
+
 ### [【感染者数発表】インフルエンザ883人 再び「注意報レベル」に ほか感染性胃腸炎など（11月23日〜11月29日）（RKK熊本放送）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9FeXlZaWpTRWNybG5INHlNbUVGQ1R4WVIxYnc5N19hMEJBMUpTMHRvbnpyOEVrWm9EeEI1ZkJBU0pLYlF4UTVlYXlQcExQWXJrZTRNWUVON0NvWm5oNFRjODMxbnJZalFrZ2J3cFgyLUxrN3pSNEt5WWdMNjA3ZlU?oc=5)
 
 2026-12-03
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9FeXlZaWpTRWNybG5INHlNbUVGQ1R4WVIxYnc5N19hMEJBMUpTMHRvbnpyOEVrWm9EeEI1ZkJBU0pLYlF4UTVlYXlQcExQWXJrZTRNWUVON0NvWm5oNFRjODMxbnJZalFrZ2J3cFgyLUxrN3pSNEt5WWdMNjA3ZlU?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMidEFVX3lxTE9LTHF2ODFkcHJ5UnpRTjF4YWZKOGYxd0liazlLRE91MjgwQWtueTA4c2hOem84b0c1RHJPblk5TFQwN3V3V2FTTHJadnh1LWpVWUFfd2VlZUpYMFlWZW1jcnI5MC1IdklDVUZkZy1uVl9FR3FX0gF0QVVfeXFMT0tMcXY4MWRwcnlSelFOMXhhZko4ZjF3SWJrOUtET3UyODBBa255MDhzaE56bzhvRzVEck9uWTlMVDA3dXdXYVNMclp2eHUtalVZQV93ZWVlSlgwWVZlbWNycjkwLUh2SUNVRmRnLW5WX0VHcVc?oc=5)
+
+---
+
+### [インフルエンザ患者数増加 上越の児童福祉施設3件で集団発生](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fWGtsMktMdmxlNm5wWXdWbnA3UUhaQVJ3VmNKT2NoN1E0dW5KWlVaN2FuekxIa3gzdXVjbDNZM2haRGc1OXRfQzVkWHYzbV9ySS1JVEhB?oc=5)
+
+2026-12-03
+
+出典: [上越妙高タウン情報](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fWGtsMktMdmxlNm5wWXdWbnA3UUhaQVJ3VmNKT2NoN1E0dW5KWlVaN2FuekxIa3gzdXVjbDNZM2haRGc1OXRfQzVkWHYzbV9ySS1JVEhB?oc=5)
 
 ---
 
@@ -397,38 +429,6 @@ last_modified_at: 2026-12-06
 2026-11-18
 
 出典: [日刊ゲンダイDIGITAL](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oU1VqRnJHdzhIUE1DeDQ0d3laS3MxQnBSdjBsckRDQXFoTC1tSHJJcmdacU1CNzUyYThTdzVxVXZncFpiTW96UXlOdEJXWkNoMXZEaXU3LThCMko1dHZlODFSYnd2MTdG?oc=5)
-
----
-
-### [「インフルエンザの熱」が下がらない理由はご存知ですか？再診の目安となる症状も解説！](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNQl9JTUdYMHhBb2pIMzFaUkVNZUVEekNWZEs5NkhIQmhwYWlXUjdjbEx2X3dncnFrRUIyeVd3b3A3M3prckVWSTZoTDNza3BRd2NrNms4ZEJkTlZHX1Fr?oc=5)
-
-2026-11-18
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNQl9JTUdYMHhBb2pIMzFaUkVNZUVEekNWZEs5NkhIQmhwYWlXUjdjbEx2X3dncnFrRUIyeVd3b3A3M3prckVWSTZoTDNza3BRd2NrNms4ZEJkTlZHX1Fr?oc=5)
-
----
-
-### [「在宅勤務」で備えても現実は「有休」… 子どものインフルエンザ対策〔保護者195人に聞いた〕 - コクリコ｜講談社](https://news.google.com/rss/articles/CBMib0FVX3lxTE9KcDd4NG93Rks0YmhmV1d1RGN4ZFlWTjJrU3NBRmFhcGdWZlhDWjVyR21ZYzNZblVLeUVYUTZ2T19tMHd3SmNkVDdDby00WS1HUjVQQmlTTEZHN1FaXzVNR2Vvb0s4M3c1LWgyV2N4QQ?oc=5)
-
-2026-11-17
-
-出典: [講談社コクリコ](https://news.google.com/rss/articles/CBMib0FVX3lxTE9KcDd4NG93Rks0YmhmV1d1RGN4ZFlWTjJrU3NBRmFhcGdWZlhDWjVyR21ZYzNZblVLeUVYUTZ2T19tMHd3SmNkVDdDby00WS1HUjVQQmlTTEZHN1FaXzVNR2Vvb0s4M3c1LWgyV2N4QQ?oc=5)
-
----
-
-### [もうインフルエンザに罹ってしまった、それでもワクチン接種は必要](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GSHBMRElYZUlHN2F0TkxmTzVaOGZmVVduaG0zMFpkTzdhWUtUb0V0WnowYTZtZHc1WTE0U1B0SE5wcm5lN0s0OU9HU3N4Z0tsRWNxeVBoME1LQUVUNml4bEpSVlA?oc=5)
-
-2026-11-16
-
-出典: [hicbc.com](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GSHBMRElYZUlHN2F0TkxmTzVaOGZmVVduaG0zMFpkTzdhWUtUb0V0WnowYTZtZHc1WTE0U1B0SE5wcm5lN0s0OU9HU3N4Z0tsRWNxeVBoME1LQUVUNml4bEpSVlA?oc=5)
-
----
-
-### [もうインフルエンザに罹ってしまった、それでもワクチン接種は必要](https://news.google.com/rss/articles/CBMiekFVX3lxTE1nZUxwYUxtTVlKcGJ4aTlYeGRTbmprRjJ4NzA0V1dvVm9wcmZtMlNjUmo5QXVCMzZnaEtJUUJqbGhOSXU4dm1ldC1TYnFqTm9sZnBhR1h6VGVoS3dicGh1YXhuQ0luOTRudWQwQ1hidzZnbEpwQ0V1Skh30gF_QVVfeXFMTncwdFJrWEZJMTROSzhJTFotNVB4SW9yMU0wLUwyWFJtcjJWdUNmOE16emxkZEllaGVJYkRjMEl3YXBMcTgwMmtnWWVhdUdQNzROcWR4cGlJeXBLZ3NkbWNnZUU4ZVJxVXNoWWFxQWpLLWtoOWFMRTRsVERuQ2M2WQ?oc=5)
-
-2026-11-16
-
-出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiekFVX3lxTE1nZUxwYUxtTVlKcGJ4aTlYeGRTbmprRjJ4NzA0V1dvVm9wcmZtMlNjUmo5QXVCMzZnaEtJUUJqbGhOSXU4dm1ldC1TYnFqTm9sZnBhR1h6VGVoS3dicGh1YXhuQ0luOTRudWQwQ1hidzZnbEpwQ0V1Skh30gF_QVVfeXFMTncwdFJrWEZJMTROSzhJTFotNVB4SW9yMU0wLUwyWFJtcjJWdUNmOE16emxkZEllaGVJYkRjMEl3YXBMcTgwMmtnWWVhdUdQNzROcWR4cGlJeXBLZ3NkbWNnZUU4ZVJxVXNoWWFxQWpLLWtoOWFMRTRsVERuQ2M2WQ?oc=5)
 
 ---
 

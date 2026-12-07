@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Pembrolizumab に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/pembrolizumab/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Pembrolizumab 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Pembrolizumab に関するニュースは？">
-<strong>Pembrolizumab</strong> には現在 <strong>19 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>Pembrolizumab</strong> には現在 <strong>21 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/pembrolizumab/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（19 件）
+## 関連ニュース（21 件）
+
+### [この30歳の患者は、2年前から癌の兆候があったにもかかわらず、それに気づいていなかった。](https://news.google.com/rss/articles/CBMilgFBVV95cUxOSVE4bnFTV2FSMlhpZFpZaWxUMmRiUWx1V1pXc1VJMXAxZTh5REM5dF9Rc0xpU1pUTFotRlVVa0pjSXMxeVRYNmN6b2FpbjFYQXlUSDdHb1FVdWRlYUN4bGlWYVRudTJmVWFkRlZWYi16NlhhY2ZWeFI3RV9aQTRvSTN5SWl2UXBDLUhKOG1xaGN2NlhSbEE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">癌</span> <span class="news-indication-tag">皮膚がん</span>
+
+<span class="news-basis">対応：「皮膚がん」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxOSVE4bnFTV2FSMlhpZFpZaWxUMmRiUWx1V1pXc1VJMXAxZTh5REM5dF9Rc0xpU1pUTFotRlVVa0pjSXMxeVRYNmN6b2FpbjFYQXlUSDdHb1FVdWRlYUN4bGlWYVRudTJmVWFkRlZWYi16NlhhY2ZWeFI3RV9aQTRvSTN5SWl2UXBDLUhKOG1xaGN2NlhSbEE?oc=5)
+
+---
+
+### [完全切除後の高リスク皮膚悪性黒色腫に対する術後補助療法としてのインティスメラン オートジーン＋キイトルーダ、無再発生存期間を有意に改善](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1QbzZkOEp1Z19RQzRPQWtac2g3OEROQmFzTXUzU0tWYWMyVWVZZmJOQXprdlN1ZldRd1RkQXZLM2VsWDVUUGRtTw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">悪性黒色腫</span>
+
+<span class="news-basis">対応：「悪性黒色腫」→ 既存の適応症</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1QbzZkOEp1Z19RQzRPQWtac2g3OEROQmFzTXUzU0tWYWMyVWVZZmJOQXprdlN1ZldRd1RkQXZLM2VsWDVUUGRtTw?oc=5)
+
+---
 
 ### [肺がん疑いで経過観察中に病変が増大、体への負担が少ない治療は手術？放射線療法？　がん電話相談から(産経新聞)](https://news.yahoo.co.jp/articles/56d12217c73b48dffc7543d363d932cac4c1ed34?source=rss)
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Ceftriaxone に関する健康ニュース。予測適応症 5 件。"
 permalink: /news/ceftriaxone/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Ceftriaxone 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Ceftriaxone に関するニュースは？">
-<strong>Ceftriaxone</strong> には現在 <strong>16 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
+<strong>Ceftriaxone</strong> には現在 <strong>17 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/ceftriaxone/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（16 件）
+## 関連ニュース（17 件）
 
 ### [その少女は数日間高熱が続き、劇症型心筋炎のため重篤な状態に陥っていた。](https://news.google.com/rss/articles/CBMihwFBVV95cUxOSlBqMnBiX0dFSHZDNk1QX2VJSlh6Vmdzc3ZJanVqRm9mbDVjUHJHZUIxaVRGdmJQWnZSbmd3N25VZm4tdUo0ekFUVmJRS1k2WGR5blE1Z0ZDMkYwUS1adDJZTWNubHZFdWVSRWRSOV9wZGh6bHdwYjFOTkRHY1VGY0I1X0trM1E?oc=5)
 
@@ -76,6 +76,16 @@ last_modified_at: 2026-12-06
 <span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
 
 出典: [Laodong.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNNFVfaFgwOG5FRm1jTTNkdWlpc2kxSU1UX1FqUWlRZEo3cGlkMDA3LWltTnZqVGRxVXJaek1ER2xFRW5uTGVENHFMRHg0clhuaW1MaUo4ME1GT0xkWTFlWG1lZ3hGblI1SW42Qm8xZWRwSjEyLWpXWXFvbEZWdVZHb29ZWGlsdE42WnBLNXNHbGxrR0FEZFVaa3BWWnRlaTdTLUxqUQ?oc=5)
+
+---
+
+### [高齢者の肺炎球菌ワクチンはどうすべきか 定期接種の分類は医学的に間違い 日本では２０価より２１価が合理的](https://news.google.com/rss/articles/CBMibkFVX3lxTFBjSVFNMUx3TFhNY2JJMlFFZXQ0eUoyNU1XZTV6bFgzY2dRMm1qMG43ZFN0X25UOU93SlRWWHdNenIxeWN3ZnB0WFk3N0J3SFNCWGpSOWd0RXdpMnJtVFoxdV9MdXpmQWlTNS1OQ1hn?oc=5)
+
+2026-12-02 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMibkFVX3lxTFBjSVFNMUx3TFhNY2JJMlFFZXQ0eUoyNU1XZTV6bFgzY2dRMm1qMG43ZFN0X25UOU93SlRWWHdNenIxeWN3ZnB0WFk3N0J3SFNCWGpSOWd0RXdpMnJtVFoxdV9MdXpmQWlTNS1OQ1hn?oc=5)
 
 ---
 

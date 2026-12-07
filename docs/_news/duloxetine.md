@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "サインバルタカプセル３０ｍｇ（選） に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/duloxetine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # サインバルタカプセル３０ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="サインバルタカプセル３０ｍｇ（選） に関するニュースは？">
-<strong>サインバルタカプセル３０ｍｇ（選）</strong> には現在 <strong>32 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>サインバルタカプセル３０ｍｇ（選）</strong> には現在 <strong>34 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/duloxetine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（32 件）
+## 関連ニュース（34 件）
+
+### [膝変形性関節症の治療における診察から患者の体験談まで。](https://news.google.com/rss/articles/CBMiogFBVV95cUxOd1JOM3JnR1JjNDdjUHh1OENhT3dzYTdTb1phZmVtRW82MFZTbTk5OGhCaUVhdm9xM1V6TFdxOXBiUE12a1V5Q0dERXdFcURra05teGVKWlNVMmFDcWdlVmlzLVA4X0ZnU3FGZFdTWUQwNzJTaFZwUWpFMzhNcXZPTDFOUU9FRjRiQ01KY3o2c0x2bFp4b2NnaUZnNEtSTHpvZ2c?oc=5)
+
+2026-12-07 <span class="news-indication-tag">変形性関節症</span>
+
+<span class="news-basis">対応：「変形性関節症」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxOd1JOM3JnR1JjNDdjUHh1OENhT3dzYTdTb1phZmVtRW82MFZTbTk5OGhCaUVhdm9xM1V6TFdxOXBiUE12a1V5Q0dERXdFcURra05teGVKWlNVMmFDcWdlVmlzLVA4X0ZnU3FGZFdTWUQwNzJTaFZwUWpFMzhNcXZPTDFOUU9FRjRiQ01KY3o2c0x2bFp4b2NnaUZnNEtSTHpvZ2c?oc=5)
+
+---
+
+### [乳製品の摂取量が多い人は変形性膝関節症の発症リスクが低い可能性：話題の論文 拾い読み！：日経Gooday（グッデイ）](https://news.google.com/rss/articles/CBMijAFBVV95cUxPZlVQcjBEb2l3UnJkWU1zNmUtbW40MEpYbzV5Y2I2YnNwZmlCUkQ2azRXTk1uVjdHVlRlUTV6S191N0ZGWE5yV2UzY0VYY2RQb1c1SlhBckY5T3dnalNiRmx5NThndnN3c2VoUHkxVk51YUFfVVZwM0tiOWVTSmplYkJHNmZVREhCdHdoSA?oc=5)
+
+2026-12-06 <span class="news-indication-tag">変形性膝関節症</span>
+
+<span class="news-basis">対応：「変形性膝関節症」→ 既存の適応症</span>
+
+出典: [日経Gooday](https://news.google.com/rss/articles/CBMijAFBVV95cUxPZlVQcjBEb2l3UnJkWU1zNmUtbW40MEpYbzV5Y2I2YnNwZmlCUkQ2azRXTk1uVjdHVlRlUTV6S191N0ZGWE5yV2UzY0VYY2RQb1c1SlhBckY5T3dnalNiRmx5NThndnN3c2VoUHkxVk51YUFfVVZwM0tiOWVTSmplYkJHNmZVREhCdHdoSA?oc=5)
+
+---
 
 ### [35歳の男性が、多くの人が見過ごしがちな症状から、糖尿病の合併症を発症していることに気づいた。](https://news.google.com/rss/articles/CBMirwFBVV95cUxQdGk5NUw3UDYzcGNoUzJDRElqQnAwcFlXSFNEcXF1LVh3VEZIeXJSM2pVNHNxZndDMkVNT3RMekwzMUN4RGsxcGRzZU9LWHBsTmx5RjhSNnU2ZEVBRU1EaUM1a19hVWJLcmJtZzRKZHlZM0x2dGpsWF9iazdUb1hONWkxQXh2cEpCaU13SGZiMk5iT2lRSlZUUy1UTnJnRnd3N1NUSzlMT2hwa1F0YVJN?oc=5)
 

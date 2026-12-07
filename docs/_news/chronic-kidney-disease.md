@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "慢性腎臓病 (chronic kidney disease) 関連ニュース"
+title: "腎不全 (chronic kidney disease) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "慢性腎臓病 (chronic kidney disease) に関する健康ニュース。ニュース 6 件、関連医薬品 1 件。"
+description: "腎不全 (chronic kidney disease) に関する健康ニュース。ニュース 7 件、関連医薬品 1 件。"
 permalink: /news/chronic-kidney-disease/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-07
 ---
 
-# 慢性腎臓病 (chronic kidney disease) 関連ニュース
+# 腎不全 (chronic kidney disease) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="慢性腎臓病 (chronic kidney disease) に関するニュースは？">
-<strong>慢性腎臓病 (chronic kidney disease)</strong> には現在 <strong>6 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<p class="key-answer" data-question="腎不全 (chronic kidney disease) に関するニュースは？">
+<strong>腎不全 (chronic kidney disease)</strong> には現在 <strong>7 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「慢性腎臓病」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「腎不全」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-03
 </ul>
 </div>
 
-## 関連ニュース（6 件）
+## 関連ニュース（7 件）
+
+### [致死率高い「劇症型」溶連菌、患者数が昨年最多…数十時間で腎不全や呼吸不全](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OQll5SHkyZVpwa1plSG8tWHl1YUt6MDMtd3ZlOGNuejk1UDJ0UGZ1UlVJdk8yNWFTUXg1NVpZcWcxZHlzWHBiMmZXWTNsbzZpOHdxUUNKM3kwS0J2Rk5SYndycnF2Zw?oc=5)
+
+2026-12-03
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OQll5SHkyZVpwa1plSG8tWHl1YUt6MDMtd3ZlOGNuejk1UDJ0UGZ1UlVJdk8yNWFTUXg1NVpZcWcxZHlzWHBiMmZXWTNsbzZpOHdxUUNKM3kwS0J2Rk5SYndycnF2Zw?oc=5)
+
+---
 
 ### [成人の5人に1人が腎臓病。健診結果を「まだ大丈夫」と放置していませんか？ 『透析予防専門クリニック院長が教える 腎臓を自力で守る最強の１分』2026年12月16日（水）発売 | 株式会社KADOKAWAのプレスリリース - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE5oNTR1X2VnZ2t0aGdoT09zZXdtMVVHQ3M2WlllTHNhS1ctN1hVSjFCN2tWOVh3N1BqWU5xdmJlaElzTVo3bHh4bUQ1V3BLeW1qM2Y3MmY0TkhSSm44X2VHdGc4RnJ1cXpnVUE?oc=5)
 

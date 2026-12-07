@@ -3,9 +3,9 @@ layout: default
 title: "大腸がん (colonic neoplasm) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "大腸がん (colonic neoplasm) に関する健康ニュース。ニュース 32 件、関連医薬品 2 件。"
+description: "大腸がん (colonic neoplasm) に関する健康ニュース。ニュース 39 件、関連医薬品 2 件。"
 permalink: /news/colonic-neoplasm/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # 大腸がん (colonic neoplasm) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="大腸がん (colonic neoplasm) に関するニュースは？">
-<strong>大腸がん (colonic neoplasm)</strong> には現在 <strong>32 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>大腸がん (colonic neoplasm)</strong> には現在 <strong>39 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,55 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 関連ニュース（32 件）
+## 関連ニュース（39 件）
+
+### [大腸がんと闘い 全国巡業](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKX3VEYnFEdnZIWjA5cm5od1lnRmd1bUtkVEYtQ3hpNkgyY0hJRVpkbkxub1A4b290N1JWYm9LQXl5MlhpaTBPNUl5ZFlGcFMwdFRwM3NNMnUzdjg?oc=5)
+
+2026-12-07
+
+出典: [下野新聞社](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKX3VEYnFEdnZIWjA5cm5od1lnRmd1bUtkVEYtQ3hpNkgyY0hJRVpkbkxub1A4b290N1JWYm9LQXl5MlhpaTBPNUl5ZFlGcFMwdFRwM3NNMnUzdjg?oc=5)
+
+---
+
+### [栄研化学[4549]：その一歩が、いのちと毎日を守る。大腸がん検診の大切さを発信「日経ウーマン」2027 年1月号のイベントレポートとタイアップ記事掲載のお知らせ 2026年12月7日(適時開示) ：日経会社情報DIGITAL](https://news.google.com/rss/articles/CBMiakFVX3lxTE0zNUFHakoyakR0bHczTTdFZFV1ZDQtR2dQXzlYUXBDRm9nQ0hEakFJOXZXQkZZMFppdC1hUVJ6bTJ0ZUE1eW9aWnBlZXBKTmhGTkM5Z0NLRWtyZmI1aWZwbUZHOF9aUVBKRWc?oc=5)
+
+2026-12-07
+
+出典: [日本経済新聞](https://news.google.com/rss/articles/CBMiakFVX3lxTE0zNUFHakoyakR0bHczTTdFZFV1ZDQtR2dQXzlYUXBDRm9nQ0hEakFJOXZXQkZZMFppdC1hUVJ6bTJ0ZUE1eW9aWnBlZXBKTmhGTkM5Z0NLRWtyZmI1aWZwbUZHOF9aUVBKRWc?oc=5)
+
+---
+
+### [大腸がんと闘いながら全国巡業 プロレス界の名物リングアナ「前向きに生きる姿」を発信](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pZjl1cUNiYW5pRWtIQy1KTlI1clBSY0F1Wld4MEoyamUwRzdWc1g2b2NtUVZpMFFYRU1aOW1rQW15YVNtdlVYYlpSZ2VhbnBYVXc2WWxBV2RWMTQ?oc=5)
+
+2026-12-07
+
+出典: [下野新聞社](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pZjl1cUNiYW5pRWtIQy1KTlI1clBSY0F1Wld4MEoyamUwRzdWc1g2b2NtUVZpMFFYRU1aOW1rQW15YVNtdlVYYlpSZ2VhbnBYVXc2WWxBV2RWMTQ?oc=5) · [47NEWS](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9nUktVaUw2SEg2UGNGU2ZBbTc4TVFiV3htWGo3TW5tdENHVDBfNV9INU5qUDNjZ2RsWWFiWnIyTTB1WVBOWnUxLXZwSQ?oc=5)
+
+---
+
+### [大腸がん遠隔転移の術前後血液検査、再発リスク約13倍の患者群を特定－国がん](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSTY5T2o0UjNZRUx2ajRvTHphTTRsY0hUekN5ZVVVUnJxNjZzV05FUXlVUEVlT0xSYWV3UlVna1lKYllzdVExOUFyUm1ZdUZxYmZwdFVTVXhSWFVWeThTaFZXS0lyYVlFX28wSnFKTWk5WmxBYnFZLW9ya1BjTWU2SEdFVW96TmtpcGV3?oc=5)
+
+2026-12-07
+
+出典: [QLifePro](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSTY5T2o0UjNZRUx2ajRvTHphTTRsY0hUekN5ZVVVUnJxNjZzV05FUXlVUEVlT0xSYWV3UlVna1lKYllzdVExOUFyUm1ZdUZxYmZwdFVTVXhSWFVWeThTaFZXS0lyYVlFX28wSnFKTWk5WmxBYnFZLW9ya1BjTWU2SEdFVW96TmtpcGV3?oc=5)
+
+---
+
+### [【健康診断】「便潜血が陰性」でも大腸がんに？ 予防に役立つ食生活＆大腸カメラを受けるべき目安 医師に聞く](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lNWlrcDBjNXdEMWdqQUpvNC1lcjFZT1k1TWV2YXJtYUhaX0V6amZMd29pcjJiTVNXVFE0Z2dXbHYyNEZiY1QtWmtheU5SVnB6MnJGVWNlTDE4YktWVEhB?oc=5)
+
+2026-12-06
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lNWlrcDBjNXdEMWdqQUpvNC1lcjFZT1k1TWV2YXJtYUhaX0V6amZMd29pcjJiTVNXVFE0Z2dXbHYyNEZiY1QtWmtheU5SVnB6MnJGVWNlTDE4YktWVEhB?oc=5) · [オトナンサー](https://news.google.com/rss/articles/CBMiSkFVX3lxTE11bEhIZXoxVk81N093My1SUkFJVnFmY25oQ1lPVFFpbmhRaFJqcFlLS0J0RC1QdGJKMU5VTWx3QWg3NUJ1dHl3NFh3?oc=5)
+
+---
+
+### [ダウンタウン松本人志、大腸がん手術から復帰 「笑いの審判」はなぜ有料配信を選んだのか - Martin Cid Magazine](https://news.google.com/rss/articles/CBMiuAJBVV95cUxQbURDYWdUYm52TFZ2b3QwQ2NHbXRtVWZBNTlDZ0JZRUV5UlpsSm0zQWpyLThWUG1CbXZuSDJ3ZTlPUGNYX05KLTFiYzZSZkU4eC1NRHBKUS1hd1ZLTkQzaC1hdWtPUktkN0N4eDh6RUh0Rnh4YTBKODd1dW5wQkNZeEVQMVQxX2JFaFdRLXdkeDVXTGVVdjdGcjZ2NWZlc1pZZzZkVmdka2VfX2tYUkhjb0QweUdaQVhWSWIyRk9kaFp0M1l3UHA5dnVVMVE0SjJKUVJfTWU3MjNYYUdRUzJvX2JCRmNWQkQxMUVLcGZXZl9rZHNtclNNb0FtVlcyRU44azZVX2p3dVNJX3ZSZFlyYl9nZjc5WUVndmNrLU91MlFzQWs3U3pOdDJ6SlRMZ0VNa29mNzJDbC0?oc=5)
+
+2026-12-06
+
+出典: [Martin Cid Magazine](https://news.google.com/rss/articles/CBMiuAJBVV95cUxQbURDYWdUYm52TFZ2b3QwQ2NHbXRtVWZBNTlDZ0JZRUV5UlpsSm0zQWpyLThWUG1CbXZuSDJ3ZTlPUGNYX05KLTFiYzZSZkU4eC1NRHBKUS1hd1ZLTkQzaC1hdWtPUktkN0N4eDh6RUh0Rnh4YTBKODd1dW5wQkNZeEVQMVQxX2JFaFdRLXdkeDVXTGVVdjdGcjZ2NWZlc1pZZzZkVmdka2VfX2tYUkhjb0QweUdaQVhWSWIyRk9kaFp0M1l3UHA5dnVVMVE0SjJKUVJfTWU3MjNYYUdRUzJvX2JCRmNWQkQxMUVLcGZXZl9rZHNtclNNb0FtVlcyRU44azZVX2p3dVNJX3ZSZFlyYl9nZjc5WUVndmNrLU91MlFzQWs3U3pOdDJ6SlRMZ0VNa29mNzJDbC0?oc=5)
+
+---
 
 ### [34歳の男性が、警告サインを無視したために大腸がんと診断された。](https://news.google.com/rss/articles/CBMikgFBVV95cUxQTHZiZXRza010eGN5YzFadFJEM3ltX1hOOGdiaVh6aDdMYkZuTzBCZzhrLTFiMUZ2OThEQVg0Rk40MWJULWNRTTU0ajU5UUV0ekNOY3hISDZoTFNldzMwYzJKbDlUam8xNllhZTdxVllNQVlfNEJ0Z1dGUzBxVGVRc3JJbkJ5NjVYRV9lYVp0alkyUQ?oc=5)
 
@@ -150,6 +198,14 @@ last_modified_at: 2026-12-06
 2026-12-02
 
 出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMidkFVX3lxTE90SDBXb0JSaHdSYzRJZTIxYVdGZEl1ckJpMGY2WTRwT25aUzhSNVFDdUtnS2ZMS1FETkNKcUZ5cmdRS0JOc0RxeDFmYUMwdkdrRXpIQjEtWXNpTVlvY3R2MWh1a29ZYXl1RkdET0U2Y0ZwQU1qTGc?oc=5)
+
+---
+
+### [ウインナーを1日2本増やすと…「大腸がん」リスク18％上昇？ 加工肉＆赤肉が招く危険なメカニズム【医師が解説】](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5hVVFwNzVPQ0IxTTVQc1lNZ3pNYnQyaDlzYkQ2NFlwSUxMZWphYklqTzZOMEZaRXlCVXgtdHJyZWxyaUVLQXl6N0U3RXdRVWpVNzFBVm5fbE9VaVE0Vzh1d09RYw?oc=5)
+
+2026-12-02
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5hVVFwNzVPQ0IxTTVQc1lNZ3pNYnQyaDlzYkQ2NFlwSUxMZWphYklqTzZOMEZaRXlCVXgtdHJyZWxyaUVLQXl6N0U3RXdRVWpVNzFBVm5fbE9VaVE0Vzh1d09RYw?oc=5)
 
 ---
 

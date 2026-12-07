@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Tiotropium に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/tiotropium/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Tiotropium 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Tiotropium に関するニュースは？">
-<strong>Tiotropium</strong> には現在 <strong>7 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
+<strong>Tiotropium</strong> には現在 <strong>8 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/tiotropium/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（7 件）
+## 関連ニュース（8 件）
+
+### [風邪薬でも咳止めでも治らない長引く咳、実は風邪の後遺症じゃなかった？ 研究で判明「咳喘息」「後鼻漏」とは【医師解説】](https://news.google.com/rss/articles/CBMif0FVX3lxTFBUZGpTSkFRV0JJWnJsejJjbTJ3ZnpjMlpfbnZGeml5Y01yLTBxNkd1eWxSTVBfSmd3TGRPMUNzSGRnUFZjSnZTMkJoLXQtLTVzQlV5dElZcHMzNDVrNDYxLUExVzlEaFM0YzZ4c3pBNXBJcWNtZVRud2xra25TSlE?oc=5)
+
+2026-12-06 <span class="news-indication-tag">喘息</span> <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「喘息」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBUZGpTSkFRV0JJWnJsejJjbTJ3ZnpjMlpfbnZGeml5Y01yLTBxNkd1eWxSTVBfSmd3TGRPMUNzSGRnUFZjSnZTMkJoLXQtLTVzQlV5dElZcHMzNDVrNDYxLUExVzlEaFM0YzZ4c3pBNXBJcWNtZVRud2xra25TSlE?oc=5)
+
+---
 
 ### [3カ月以上も咳や痰、鼻炎症状が続いても、副鼻腔炎でも喘息でもなかった私](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JRjNYdC1lRUFxUGFoYllkR0JxcURNSEx4cV9OczdXTEhMM1BTX2Y3d0JubGhZeUJsSzNhMTgxTlhTZ2pDQ0lET1RmeUhaQW8?oc=5)
 

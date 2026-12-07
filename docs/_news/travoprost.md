@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Travoprost に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/travoprost/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-07
 ---
 
 # Travoprost 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Travoprost に関するニュースは？">
-<strong>Travoprost</strong> には現在 <strong>8 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Travoprost</strong> には現在 <strong>9 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（8 件）
+## 関連ニュース（9 件）
+
+### [和食習慣で心血管死亡リスク14％低く 4.8万人を19年追跡(Science Portal)](https://news.yahoo.co.jp/articles/c8db42afa3a9da8cbcb2635c99f70d237f6ebc9c?source=rss)
+
+2026-12-07 <span class="news-indication-tag">血管疾患</span>
+
+<span class="news-basis">対応：「血管疾患」→ 予測適応症「血管疾患 (vascular disease)」（L5）</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/c8db42afa3a9da8cbcb2635c99f70d237f6ebc9c?source=rss)
+
+---
 
 ### [歩行困難、排尿障害：危険な脊髄血管疾患が発見されました。](https://news.google.com/rss/articles/CBMipgFBVV95cUxNV2JuOTBPeEM3V2J4VFViQ1k2cDkzNmJraFVTOU9iY1NaNkQzRHRJVTZUbkY2WFRROXpXaTV2ZHdxeXVtTjFGcUluVEplQ0ZocExSVkpmV09Oc0JicEIzOUVzVDY4RUZnU0FjQUozcGduTmtSMWhsMUMwcFpSUGJfeTg2TjNvTUNDM1pjZTZWZTdVQ3loQXA3T1BZMDBOQzdoT3ZsVWVR?oc=5)
 

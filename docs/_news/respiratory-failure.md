@@ -3,9 +3,9 @@ layout: default
 title: "呼吸不全 (respiratory failure) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "呼吸不全 (respiratory failure) に関する健康ニュース。ニュース 5 件、関連医薬品 1 件。"
+description: "呼吸不全 (respiratory failure) に関する健康ニュース。ニュース 6 件、関連医薬品 1 件。"
 permalink: /news/respiratory-failure/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
 # 呼吸不全 (respiratory failure) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="呼吸不全 (respiratory failure) に関するニュースは？">
-<strong>呼吸不全 (respiratory failure)</strong> には現在 <strong>5 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>呼吸不全 (respiratory failure)</strong> には現在 <strong>6 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## 関連ニュース（5 件）
+## 関連ニュース（6 件）
 
 ### [その少女は数日間高熱が続き、劇症型心筋炎のため重篤な状態に陥っていた。](https://news.google.com/rss/articles/CBMihwFBVV95cUxOSlBqMnBiX0dFSHZDNk1QX2VJSlh6Vmdzc3ZJanVqRm9mbDVjUHJHZUIxaVRGdmJQWnZSbmd3N25VZm4tdUo0ekFUVmJRS1k2WGR5blE1Z0ZDMkYwUS1adDJZTWNubHZFdWVSRWRSOV9wZGh6bHdwYjFOTkRHY1VGY0I1X0trM1E?oc=5)
 
 2026-12-05
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxOSlBqMnBiX0dFSHZDNk1QX2VJSlh6Vmdzc3ZJanVqRm9mbDVjUHJHZUIxaVRGdmJQWnZSbmd3N25VZm4tdUo0ekFUVmJRS1k2WGR5blE1Z0ZDMkYwUS1adDJZTWNubHZFdWVSRWRSOV9wZGh6bHdwYjFOTkRHY1VGY0I1X0trM1E?oc=5)
+
+---
+
+### [致死率高い「劇症型」溶連菌、患者数が昨年最多…数十時間で腎不全や呼吸不全](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OQll5SHkyZVpwa1plSG8tWHl1YUt6MDMtd3ZlOGNuejk1UDJ0UGZ1UlVJdk8yNWFTUXg1NVpZcWcxZHlzWHBiMmZXWTNsbzZpOHdxUUNKM3kwS0J2Rk5SYndycnF2Zw?oc=5)
+
+2026-12-03
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OQll5SHkyZVpwa1plSG8tWHl1YUt6MDMtd3ZlOGNuejk1UDJ0UGZ1UlVJdk8yNWFTUXg1NVpZcWcxZHlzWHBiMmZXWTNsbzZpOHdxUUNKM3kwS0J2Rk5SYndycnF2Zw?oc=5)
 
 ---
 

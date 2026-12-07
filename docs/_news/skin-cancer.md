@@ -3,9 +3,9 @@ layout: default
 title: "皮膚がん (skin cancer) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "皮膚がん (skin cancer) に関する健康ニュース。ニュース 2 件、関連医薬品 3 件。"
+description: "皮膚がん (skin cancer) に関する健康ニュース。ニュース 4 件、関連医薬品 3 件。"
 permalink: /news/skin-cancer/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # 皮膚がん (skin cancer) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="皮膚がん (skin cancer) に関するニュースは？">
-<strong>皮膚がん (skin cancer)</strong> には現在 <strong>2 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>皮膚がん (skin cancer)</strong> には現在 <strong>4 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,23 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 関連ニュース（2 件）
+## 関連ニュース（4 件）
+
+### [この30歳の患者は、2年前から癌の兆候があったにもかかわらず、それに気づいていなかった。](https://news.google.com/rss/articles/CBMilgFBVV95cUxOSVE4bnFTV2FSMlhpZFpZaWxUMmRiUWx1V1pXc1VJMXAxZTh5REM5dF9Rc0xpU1pUTFotRlVVa0pjSXMxeVRYNmN6b2FpbjFYQXlUSDdHb1FVdWRlYUN4bGlWYVRudTJmVWFkRlZWYi16NlhhY2ZWeFI3RV9aQTRvSTN5SWl2UXBDLUhKOG1xaGN2NlhSbEE?oc=5)
+
+2026-12-07
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxOSVE4bnFTV2FSMlhpZFpZaWxUMmRiUWx1V1pXc1VJMXAxZTh5REM5dF9Rc0xpU1pUTFotRlVVa0pjSXMxeVRYNmN6b2FpbjFYQXlUSDdHb1FVdWRlYUN4bGlWYVRudTJmVWFkRlZWYi16NlhhY2ZWeFI3RV9aQTRvSTN5SWl2UXBDLUhKOG1xaGN2NlhSbEE?oc=5)
+
+---
+
+### [完全切除後の高リスク皮膚悪性黒色腫に対する術後補助療法としてのインティスメラン オートジーン＋キイトルーダ、無再発生存期間を有意に改善](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1QbzZkOEp1Z19RQzRPQWtac2g3OEROQmFzTXUzU0tWYWMyVWVZZmJOQXprdlN1ZldRd1RkQXZLM2VsWDVUUGRtTw?oc=5)
+
+2026-12-07
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1QbzZkOEp1Z19RQzRPQWtac2g3OEROQmFzTXUzU0tWYWMyVWVZZmJOQXprdlN1ZldRd1RkQXZLM2VsWDVUUGRtTw?oc=5)
+
+---
 
 ### [「皮膚がん検出」アプリ、見逃しで診断遅れる恐れ](https://news.google.com/rss/articles/CBMid0FVX3lxTFBlaXhDbWNJejVTVDU3Uml6VnlTemZlTTlXZzFodHZfUGt3RmVDR2Zod2RiNTk4OWZpWmd1WUY4MHRKLWNDdjdxcnVSVDdBV2pMN2xtZGpjTWpOc2hYdk1Vak8teW5jNldmWm9hdjloLUczbktINkhj0gF8QVVfeXFMT04yRzBFVGliYzBjbEdRdkVUV2xGbHJrRURvME9jVjVaN3c0QzAxemdqbGE0bllpU3h1SFp3UWVLMzg3a3o0VDBzRFd3dng2UG8xNmJKbE1SMVRCYUVDZ0JhdGd2Q0JLb28yWWV0MEpwbjIzLWNoLVZaaVlzSg?oc=5)
 
