@@ -1,0 +1,53 @@
+name: News watchdog
+
+# 2026-12-07 用戶決定（Actions 備援）：news-monitor 的排程常被 GitHub 限流或丟掉。
+# 這支在兩種時機檢查本站 news-monitor 最近一次執行：自己的排程，以及每次 Pages 部署完成（事件觸發，不受排程限流影響）。
+# 超過 max(6, 排程間隔 × 2) 小時沒跑、且沒有排隊或執行中的，就用 workflow_dispatch 觸發一次（規則同母 repo .claude/news_watchdog.py）。
+
+on:
+  schedule:
+    - cron: '41 */2 * * *'
+  workflow_run:
+    workflows: ["Deploy Jekyll site to Pages"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: news-watchdog
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github/workflows
+      - name: Trigger news-monitor if stale
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          WF=news-monitor.yml
+          hour=$(grep -m1 "cron:" .github/workflows/$WF | sed -E "s/.*'([^']+)'.*/\1/" | awk '{print $2}')
+          case "$hour" in
+            '*') iv=1 ;;
+            '*/'*) iv=${hour#*/} ;;
+            *) iv=24 ;;
+          esac
+          limit=$(( iv * 2 > 6 ? iv * 2 : 6 ))
+          read -r status created < <(gh api "repos/$REPO/actions/workflows/$WF/runs?per_page=1" --jq '.workflow_runs[0] | "\(.status // "none") \(.created_at // "1970-01-01T00:00:00Z")"')
+          case "$status" in queued|in_progress|waiting|pending|requested)
+            echo "news-monitor 執行中（$status），不觸發"; exit 0 ;;
+          esac
+          age=$(( ( $(date -u +%s) - $(date -u -d "$created" +%s) ) / 3600 ))
+          if [ "$age" -lt "$limit" ]; then
+            echo "news-monitor ${age} 小時前跑過（門檻 ${limit}），不用觸發"; exit 0
+          fi
+          echo "news-monitor ${age} 小時沒跑（門檻 ${limit}）→ 觸發"
+          gh api -X POST "repos/$REPO/actions/workflows/$WF/dispatches" -f ref=main
