@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "大腸がん (colonic neoplasm) 関連ニュース"
+title: "直腸がん (colonic neoplasm) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "大腸がん (colonic neoplasm) に関する健康ニュース。ニュース 40 件、関連医薬品 2 件。"
+description: "直腸がん (colonic neoplasm) に関する健康ニュース。ニュース 41 件、関連医薬品 2 件。"
 permalink: /news/colonic-neoplasm/
 last_modified_at: 2026-12-08
 ---
 
-# 大腸がん (colonic neoplasm) 関連ニュース
+# 直腸がん (colonic neoplasm) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="大腸がん (colonic neoplasm) に関するニュースは？">
-<strong>大腸がん (colonic neoplasm)</strong> には現在 <strong>40 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<p class="key-answer" data-question="直腸がん (colonic neoplasm) に関するニュースは？">
+<strong>直腸がん (colonic neoplasm)</strong> には現在 <strong>41 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「大腸がん」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「直腸がん」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## 関連ニュース（40 件）
+## 関連ニュース（41 件）
+
+### [直腸がんの治療から5年後、患者に新たな癌が発見され、特別な手術を受けた。](https://news.google.com/rss/articles/CBMiuwFBVV95cUxObXBxY3Yteld6ZE1FVVo5c3VHYk1leUdrb3VZT3Z2WjhQZ1JpYmVIVm5sUmNFN1FpTmx3XzUxS01rMTJsd2M0a1c1NHhXbno2cmR1UllIUlc4T2VJaXJneFIzVm1XZkxTbFFWSkZpZmRJR3dyb25UUkZrYXNOS21UMHRNd0UxcDFaTUVMSmZacVo4TzVIZUUyamVDMTV2Z3RJMk9CX0JCSlE4aXB2TVRKdWFDTXpXOURNakNJ?oc=5)
+
+2026-12-08
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuwFBVV95cUxObXBxY3Yteld6ZE1FVVo5c3VHYk1leUdrb3VZT3Z2WjhQZ1JpYmVIVm5sUmNFN1FpTmx3XzUxS01rMTJsd2M0a1c1NHhXbno2cmR1UllIUlc4T2VJaXJneFIzVm1XZkxTbFFWSkZpZmRJR3dyb25UUkZrYXNOS21UMHRNd0UxcDFaTUVMSmZacVo4TzVIZUUyamVDMTV2Z3RJMk9CX0JCSlE4aXB2TVRKdWFDTXpXOURNakNJ?oc=5)
+
+---
 
 ### [大腸がんと闘い 全国巡業](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKX3VEYnFEdnZIWjA5cm5od1lnRmd1bUtkVEYtQ3hpNkgyY0hJRVpkbkxub1A4b290N1JWYm9LQXl5MlhpaTBPNUl5ZFlGcFMwdFRwM3NNMnUzdjg?oc=5)
 

@@ -3,7 +3,7 @@ layout: default
 title: "慢性腎臓病 (chronic kidney disease) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "慢性腎臓病 (chronic kidney disease) に関する健康ニュース。ニュース 8 件、関連医薬品 1 件。"
+description: "慢性腎臓病 (chronic kidney disease) に関する健康ニュース。ニュース 9 件、関連医薬品 1 件。"
 permalink: /news/chronic-kidney-disease/
 last_modified_at: 2026-12-08
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="慢性腎臓病 (chronic kidney disease) に関するニュースは？">
-<strong>慢性腎臓病 (chronic kidney disease)</strong> には現在 <strong>8 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>慢性腎臓病 (chronic kidney disease)</strong> には現在 <strong>9 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## 関連ニュース（8 件）
+## 関連ニュース（9 件）
+
+### [第11回腎臓病・透析学会2026では、慢性腎臓病の治療における多くの進歩について、参加者に最新情報を提供します。](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMHItcjZBa3FVU0J2bTRMLVFJZGNMMDVybEFhcnhLcGRqMHRIdjhkMzk4YnJJaXBTTTNlLVg0SEhJRW1ibXFSRVpFcm9QblRLcjdpZXdWT0lDSWxkVWk0MUI5ZWFGYnJNekF3ZDlfbmsyWGhjanRYRW1zUVZsUWNMTTE2dUdZdU1TVHVxOTdqRDFWbWY2eTNWMXlndlRzQ05YS0hEeFBGZmlYMUtLQks2QjhzRXJ1ZFZBVUlZ?oc=5)
+
+2026-12-08
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMHItcjZBa3FVU0J2bTRMLVFJZGNMMDVybEFhcnhLcGRqMHRIdjhkMzk4YnJJaXBTTTNlLVg0SEhJRW1ibXFSRVpFcm9QblRLcjdpZXdWT0lDSWxkVWk0MUI5ZWFGYnJNekF3ZDlfbmsyWGhjanRYRW1zUVZsUWNMTTE2dUdZdU1TVHVxOTdqRDFWbWY2eTNWMXlndlRzQ05YS0hEeFBGZmlYMUtLQks2QjhzRXJ1ZFZBVUlZ?oc=5)
+
+---
 
 ### [動物医療のイノベーションリーダーZpeer（ズピア）、東北大学との学術指導契約に基づくアミノ酸混合製剤「AB070597」の慢性腎臓病に関する研究成果が国際学術誌に公開 - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE9aRUhlbFNjbmk0dUFycnVYYU9sWmpaNUdCRnNoV1VjdWMwQXpESFhIUGZpLVpsR01TMFBrbV9tRTFOdXRNaDZ6aFJHUVFGTC00ZEk0c19zMUpwamJlbmlOV0hwa0NHT2M1SXc?oc=5)
 

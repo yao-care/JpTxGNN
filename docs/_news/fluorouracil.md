@@ -33,7 +33,7 @@ last_modified_at: 2026-12-08
 <li>embryonal extrahepatic bile duct rhabdomyosarcoma</li>
 <li>prostate embryonal rhabdomyosarcoma</li>
 <li>extrahepatic bile duct rhabdomyosarcoma</li>
-<li class="indication-matched">liver sarcoma<span class="indication-tag">📰 肝臓がん</span></li>
+<li class="indication-matched">liver sarcoma<span class="indication-tag">📰 肝細胞がん</span></li>
 <li>sickle cell-hemoglobin d disease syndrome</li>
 <li>sickle cell-beta-thalassemia disease syndrome</li>
 <li>hereditary persistence of fetal hemoglobin-sickle cell disease syndrome</li>
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-08
 </div>
 
 ## 関連ニュース（50 件）
+
+### [48歳の男性が、多くのベトナム人が犯しがちなよくある間違いが原因で肝臓がんであることが判明した。](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYWJhTnlFM3Q2TmYzSTdQZFRabjF1SkkzSl9LdWd5bDc0THhhZFhnRmVRRExNaGZQOGxxWXU4cklnMWdYNEdFWERfVVpWc04tM2M2bnVhejBzUUJjZzhCaXNxNXlsdkFPNHN2UDZCTWcxbk1RWDQzSm1xaWlPb1lZckVubmVxOTB6Qzhac3ROZ1NKQ3BUZnVtaHdfa01fSTF2QkdVQW5tOXdDZw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">肝臓がん</span>
+
+<span class="news-basis">対応：「肝臓がん」→ 予測適応症「liver sarcoma」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYWJhTnlFM3Q2TmYzSTdQZFRabjF1SkkzSl9LdWd5bDc0THhhZFhnRmVRRExNaGZQOGxxWXU4cklnMWdYNEdFWERfVVpWc04tM2M2bnVhejBzUUJjZzhCaXNxNXlsdkFPNHN2UDZCTWcxbk1RWDQzSm1xaWlPb1lZckVubmVxOTB6Qzhac3ROZ1NKQ3BUZnVtaHdfa01fSTF2QkdVQW5tOXdDZw?oc=5)
+
+---
 
 ### [【闘病】乳腺炎だと思ったら乳首からどす黒い血…『乳がん』ステージ2Bで左胸を全摘(メディカルドック)](https://news.yahoo.co.jp/articles/5e1bd562a956f4e1db1b88095357cf6b04b0e49c?source=rss)
 
@@ -434,6 +444,16 @@ last_modified_at: 2026-12-08
 
 ---
 
+### [交感神経は「細胞外小胞」を介して乳がん細胞の転移関連形質を高める― 神経とがんをつなぐ新たな情報伝達機構を解明 ― - AGARA 紀伊民報](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiTGxHZk5VelNWem1lVzc0VnZRV19kZWhWTUpQa2UxYkZxQmxoQTZMZkJHdDdhYkhMdnlvOVJRM0w2U3k4dmlNdC02dXJxdzM3OU5SRHNUdF9mRUREajI4d3dKM0Q?oc=5)
+
+2026-12-02 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [AGARA 紀伊民報](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiTGxHZk5VelNWem1lVzc0VnZRV19kZWhWTUpQa2UxYkZxQmxoQTZMZkJHdDdhYkhMdnlvOVJRM0w2U3k4dmlNdC02dXJxdzM3OU5SRHNUdF9mRUREajI4d3dKM0Q?oc=5)
+
+---
+
 ### [がん患者、特に乳がん患者にとって良いとされる食品トップ10。これらの食品は、患者の食事に取り入れるべきです。](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbjJtX1NfaGxaWG9BRVdJdXE5eU1JSC1kemhRbnd4cWVWT0hhZlZ3ZnUzcUN2Q002Tl9QRUJ4NFhnWFRYN2FRZGF3Rlo5UzhqamhaQy1qcFBybVQzc3BXbUU3SHU0am8wQ0lVa2FKM1VuUnBGWE00TVFTSHVrUkEtNGlsSXBpeS1wZTZxTnpTM2Z6d2MxMmpvTHE4dktRLUxHX0pTdTYzVmdtRm4tVmxraWpRcmM2T1NwRzdLaUthYS1rdw?oc=5)
 
 2026-12-01 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
@@ -521,26 +541,6 @@ last_modified_at: 2026-12-08
 <span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/6796b3d9f14e4f4921917085db2772d52960b4c3?source=rss)
-
----
-
-### [肝臓がんの治療を続けていた玉村豊男。痛みもダメージも少ない＜優れた治療＞のはずが、1000件に1例あるかないかの医療事故に遭ってしまい…(婦人公論.jp)](https://news.yahoo.co.jp/articles/cf97921ea0a0a298959e3c019b69360abe54c581?source=rss)
-
-2026-11-30 <span class="news-indication-tag">肝臓がん</span>
-
-<span class="news-basis">対応：「肝臓がん」→ 予測適応症「liver sarcoma」（L5）</span>
-
-出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/cf97921ea0a0a298959e3c019b69360abe54c581?source=rss)
-
----
-
-### [未治療のHER2陰性胃がん・食道胃接合部がんに対する初回治療としてのキイトルーダ＋化学療法、長期追跡後も全生存期間の改善を維持](https://news.google.com/rss/articles/CBMiSEFVX3lxTE02RWt4QV80OEs2ZFFUaHNSU24tMk8xUkEtQmNmQUhUa2llNlIyVEpBRXhEOWFOd21Oci1kcG42Y3h2d1BDTVFtag?oc=5)
-
-2026-11-30 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">胃がん</span>
-
-<span class="news-basis">対応：「胃がん」→ 既存の適応症</span>
-
-出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiSEFVX3lxTE02RWt4QV80OEs2ZFFUaHNSU24tMk8xUkEtQmNmQUhUa2llNlIyVEpBRXhEOWFOd21Oci1kcG42Y3h2d1BDTVFtag?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ロプレソール錠４０ｍｇ（選） に関する健康ニュース。予測適応症 6 件。"
 permalink: /news/metoprolol/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-08
 ---
 
 # ロプレソール錠４０ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="ロプレソール錠４０ｍｇ（選） に関するニュースは？">
-<strong>ロプレソール錠４０ｍｇ（選）</strong> には現在 <strong>8 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
+<strong>ロプレソール錠４０ｍｇ（選）</strong> には現在 <strong>9 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/metoprolol/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（8 件）
+## 関連ニュース（9 件）
+
+### [画像56 / 104＞【実話】13年間も「抜毛症」に悩み続けた女性!?受験勉強のストレスが原因＆当時の心境を語る【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTE1yY01POUxfdmJOQ3hUZThGTjUwZ3Nuc2dtMGxmQUdmdllCWmdzYkNJWFBsaFFWYnJNRUtERW1uS0tjZVlnT2lKdDc4VWxpNHpaZlNURkRIUV80UnVzUU16alNORGVGcnBPazFwaUhn?oc=5)
+
+2026-12-05 <span class="news-indication-tag">抜毛症</span>
+
+<span class="news-basis">対応：「抜毛症」→ 予測適応症「抜毛症 (trichotillomania)」（L5）</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1yY01POUxfdmJOQ3hUZThGTjUwZ3Nuc2dtMGxmQUdmdllCWmdzYkNJWFBsaFFWYnJNRUtERW1uS0tjZVlnT2lKdDc4VWxpNHpaZlNURkRIUV80UnVzUU16alNORGVGcnBPazFwaUhn?oc=5)
+
+---
 
 ### [腰痛と高血圧症が最多 症状と通院で基礎調査](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rWm1BU1RMbzhDTW9pc294SU9ub1prOWNlOU1sai03S25KY1pnQk9xd0N5emh4c29NeGR0Yy04UnliaFp2UGowVEY1bw?oc=5)
 

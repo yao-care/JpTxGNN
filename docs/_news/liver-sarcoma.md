@@ -3,9 +3,9 @@ layout: default
 title: "肝臓がん (liver sarcoma) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "肝臓がん (liver sarcoma) に関する健康ニュース。ニュース 7 件、関連医薬品 1 件。"
+description: "肝臓がん (liver sarcoma) に関する健康ニュース。ニュース 8 件、関連医薬品 1 件。"
 permalink: /news/liver-sarcoma/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-08
 ---
 
 # 肝臓がん (liver sarcoma) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="肝臓がん (liver sarcoma) に関するニュースは？">
-<strong>肝臓がん (liver sarcoma)</strong> には現在 <strong>7 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>肝臓がん (liver sarcoma)</strong> には現在 <strong>8 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-04
 </ul>
 </div>
 
-## 関連ニュース（7 件）
+## 関連ニュース（8 件）
+
+### [48歳の男性が、多くのベトナム人が犯しがちなよくある間違いが原因で肝臓がんであることが判明した。](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYWJhTnlFM3Q2TmYzSTdQZFRabjF1SkkzSl9LdWd5bDc0THhhZFhnRmVRRExNaGZQOGxxWXU4cklnMWdYNEdFWERfVVpWc04tM2M2bnVhejBzUUJjZzhCaXNxNXlsdkFPNHN2UDZCTWcxbk1RWDQzSm1xaWlPb1lZckVubmVxOTB6Qzhac3ROZ1NKQ3BUZnVtaHdfa01fSTF2QkdVQW5tOXdDZw?oc=5)
+
+2026-12-08
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYWJhTnlFM3Q2TmYzSTdQZFRabjF1SkkzSl9LdWd5bDc0THhhZFhnRmVRRExNaGZQOGxxWXU4cklnMWdYNEdFWERfVVpWc04tM2M2bnVhejBzUUJjZzhCaXNxNXlsdkFPNHN2UDZCTWcxbk1RWDQzSm1xaWlPb1lZckVubmVxOTB6Qzhac3ROZ1NKQ3BUZnVtaHdfa01fSTF2QkdVQW5tOXdDZw?oc=5)
+
+---
 
 ### [【闘病】24歳で『肝臓がん』ステージ4B…壮絶な副作用を乗り越えリング復帰したプロ格闘家(メディカルドック)](https://news.yahoo.co.jp/articles/96c416258cd0af9a9cb61d64e072b349dd1b61ac?source=rss)
 

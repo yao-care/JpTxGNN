@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Imipenem に関するニュースは？">
-<strong>Imipenem</strong> には現在 <strong>31 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>Imipenem</strong> には現在 <strong>32 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/imipenem/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（31 件）
+## 関連ニュース（32 件）
 
 ### [「隠れた」真菌感染症の危険性と、副鼻腔炎が再発した際の警告。](https://news.google.com/rss/articles/CBMimwFBVV95cUxNX0tWYm1GbEpRVGxsZUNnYm0tblVoRzlwa0RvZGhCVG9XM1ZfczQyZFdZYXhUR3c2UVA4VHB6c1JPM08tZUFYZTlhRERFQzZ6N09FRmVPRXh5bkJBNFJzVWtEWlQ4dm41LTN4bFhhSmlyaW1lUmpkMXF2bXl2ZTY5aWk4RDRjdWh3YzBJeFZMRlpoVHk1bG9laTRWaw?oc=5)
 
@@ -130,6 +130,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">対応：「関節リウマチ」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EaXZ1Y2Y1X2dzeUpPREpXRWkzTGlCckpySXYxeHRfUl9QOVdaQ0RMaGVnUFNBQjYxRzctRHRHRUpoSXJKQlBTc3pQX3o0ZTNhS3RTN25VQkJVYlFTQ1Jz?oc=5)
+
+---
+
+### [慢性副鼻腔炎の再発予防…鼻にステロイド含む器具](https://news.google.com/rss/articles/CBMijwFBVV95cUxOMFZ2YXNkcFhlODlOT0hDWTdrcEdfbFE1T25DT3ZWcDItSzlvczlvVnNxZUtTUEtIVXB0M3NMdEVMQ1lMYWl3WEFvTGwyNU9HdWJrcmhNS0JkOV9FSDdDSEJod2I1Ynd3bEUzdnBNOTlacWFpc3FJV3VqYlN2Unh1OWtpNTBCTFhqZldIS2RHRQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">慢性副鼻腔炎</span>
+
+<span class="news-basis">対応：「慢性副鼻腔炎」→ 予測適応症「慢性副鼻腔炎 (chronic rhinosinusitis)」（L5）</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxOMFZ2YXNkcFhlODlOT0hDWTdrcEdfbFE1T25DT3ZWcDItSzlvczlvVnNxZUtTUEtIVXB0M3NMdEVMQ1lMYWl3WEFvTGwyNU9HdWJrcmhNS0JkOV9FSDdDSEJod2I1Ynd3bEUzdnBNOTlacWFpc3FJV3VqYlN2Unh1OWtpNTBCTFhqZldIS2RHRQ?oc=5)
 
 ---
 

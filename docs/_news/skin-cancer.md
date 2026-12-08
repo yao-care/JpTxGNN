@@ -3,9 +3,9 @@ layout: default
 title: "皮膚がん (skin cancer) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "皮膚がん (skin cancer) に関する健康ニュース。ニュース 4 件、関連医薬品 3 件。"
+description: "皮膚がん (skin cancer) に関する健康ニュース。ニュース 6 件、関連医薬品 3 件。"
 permalink: /news/skin-cancer/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # 皮膚がん (skin cancer) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="皮膚がん (skin cancer) に関するニュースは？">
-<strong>皮膚がん (skin cancer)</strong> には現在 <strong>4 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>皮膚がん (skin cancer)</strong> には現在 <strong>6 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -32,13 +32,29 @@ last_modified_at: 2026-12-07
 </ul>
 </div>
 
-## 関連ニュース（4 件）
+## 関連ニュース（6 件）
+
+### [指にできた、痛みも痒みもない病変から皮膚がんが発見された。](https://news.google.com/rss/articles/CBMilwFBVV95cUxPaFU5aDJnZFFFYzlNcFhQUjFRakhkN2dWSGsxdnQyVUQ2ZkN5TlBCUmdXeUNCalFsUkpHSkozMVVFLTdOM0hJVUZpOTdaSXlONkxSd09WdmtiZldnbmV2dkNfQzdwS3pHSHJkQ1hfeldXR1JvTE40NEJjYjRpbG51bktGcjFQUGJScE5pOHJLUkdndFpYRjFj?oc=5)
+
+2026-12-08
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPaFU5aDJnZFFFYzlNcFhQUjFRakhkN2dWSGsxdnQyVUQ2ZkN5TlBCUmdXeUNCalFsUkpHSkozMVVFLTdOM0hJVUZpOTdaSXlONkxSd09WdmtiZldnbmV2dkNfQzdwS3pHSHJkQ1hfeldXR1JvTE40NEJjYjRpbG51bktGcjFQUGJScE5pOHJLUkdndFpYRjFj?oc=5)
+
+---
 
 ### [この30歳の患者は、2年前から癌の兆候があったにもかかわらず、それに気づいていなかった。](https://news.google.com/rss/articles/CBMilgFBVV95cUxOSVE4bnFTV2FSMlhpZFpZaWxUMmRiUWx1V1pXc1VJMXAxZTh5REM5dF9Rc0xpU1pUTFotRlVVa0pjSXMxeVRYNmN6b2FpbjFYQXlUSDdHb1FVdWRlYUN4bGlWYVRudTJmVWFkRlZWYi16NlhhY2ZWeFI3RV9aQTRvSTN5SWl2UXBDLUhKOG1xaGN2NlhSbEE?oc=5)
 
 2026-12-07
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxOSVE4bnFTV2FSMlhpZFpZaWxUMmRiUWx1V1pXc1VJMXAxZTh5REM5dF9Rc0xpU1pUTFotRlVVa0pjSXMxeVRYNmN6b2FpbjFYQXlUSDdHb1FVdWRlYUN4bGlWYVRudTJmVWFkRlZWYi16NlhhY2ZWeFI3RV9aQTRvSTN5SWl2UXBDLUhKOG1xaGN2NlhSbEE?oc=5)
+
+---
+
+### [医療ニュース速報（12月7日）：爪の周りの小さなあざから皮膚がんが発見された。](https://news.google.com/rss/articles/CBMioAFBVV95cUxPM2d4Y3Z2aG5vajFxUWRQdFhQWVNMR2FXM3c5YmRsWVJkZE96SkVaVDFXUVp2N0lMNkV0Q1BIbkpVdHFkejhZc1c2bUNFTG5UeEdPYzVGaUJDLW84SmRTek00YnVtRTJSWnprTWItbkFaem1wRmtiVVhNc2YwSGw0Zk8xTEh1WjNPUEt3OVdWc0p1UmJCX3RhNFlCcUVPTDRZ?oc=5)
+
+2026-12-07
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxPM2d4Y3Z2aG5vajFxUWRQdFhQWVNMR2FXM3c5YmRsWVJkZE96SkVaVDFXUVp2N0lMNkV0Q1BIbkpVdHFkejhZc1c2bUNFTG5UeEdPYzVGaUJDLW84SmRTek00YnVtRTJSWnprTWItbkFaem1wRmtiVVhNc2YwSGw0Zk8xTEh1WjNPUEt3OVdWc0p1UmJCX3RhNFlCcUVPTDRZ?oc=5)
 
 ---
 

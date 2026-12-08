@@ -416,6 +416,16 @@ last_modified_at: 2026-12-08
 
 ---
 
+### [交感神経は「細胞外小胞」を介して乳がん細胞の転移関連形質を高める― 神経とがんをつなぐ新たな情報伝達機構を解明 ― - AGARA 紀伊民報](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiTGxHZk5VelNWem1lVzc0VnZRV19kZWhWTUpQa2UxYkZxQmxoQTZMZkJHdDdhYkhMdnlvOVJRM0w2U3k4dmlNdC02dXJxdzM3OU5SRHNUdF9mRUREajI4d3dKM0Q?oc=5)
+
+2026-12-02 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [AGARA 紀伊民報](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiTGxHZk5VelNWem1lVzc0VnZRV19kZWhWTUpQa2UxYkZxQmxoQTZMZkJHdDdhYkhMdnlvOVJRM0w2U3k4dmlNdC02dXJxdzM3OU5SRHNUdF9mRUREajI4d3dKM0Q?oc=5)
+
+---
+
 ### [がん患者、特に乳がん患者にとって良いとされる食品トップ10。これらの食品は、患者の食事に取り入れるべきです。](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbjJtX1NfaGxaWG9BRVdJdXE5eU1JSC1kemhRbnd4cWVWT0hhZlZ3ZnUzcUN2Q002Tl9QRUJ4NFhnWFRYN2FRZGF3Rlo5UzhqamhaQy1qcFBybVQzc3BXbUU3SHU0am8wQ0lVa2FKM1VuUnBGWE00TVFTSHVrUkEtNGlsSXBpeS1wZTZxTnpTM2Z6d2MxMmpvTHE4dktRLUxHX0pTdTYzVmdtRm4tVmxraWpRcmM2T1NwRzdLaUthYS1rdw?oc=5)
 
 2026-12-01 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
@@ -523,16 +533,6 @@ last_modified_at: 2026-12-08
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE1Obmg2OUNsWTE3RGViaVU2Z09MaGZHT1ZwRkdWMHJtQnd4LS1mbW1VREFTWmcwM1dfTjdFTkw0aHJvVU9DODVnVFhMVDNvRmJDQk9FMzVCRTFhbEZuaHYyTEF2NUZmWUNvbThKNFd3?oc=5) · [文春オンライン](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBhM3dUUV80dkVzazFfYkdLUVdVNGZXN3FGVHR5b05zM3dNRENUX1M0Yk50VDRKbTg0dkRySzJMOW1sYVlPd25lenVCQQ?oc=5)
-
----
-
-### [【闘病】結婚式まで2カ月、告げられた『卵巣がん』ステージ3 幸せの絶頂から一転(メディカルドック)](https://news.yahoo.co.jp/articles/38d320dce006048f7f2c62ae3df75a9383c497ce?source=rss)
-
-2026-11-29 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">卵巣がん</span>
-
-<span class="news-basis">対応：「卵巣がん」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/38d320dce006048f7f2c62ae3df75a9383c497ce?source=rss)
 
 ---
 
