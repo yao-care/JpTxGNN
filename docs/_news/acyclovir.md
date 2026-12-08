@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ゾビラックス軟膏５％（選） に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # ゾビラックス軟膏５％（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="ゾビラックス軟膏５％（選） に関するニュースは？">
-<strong>ゾビラックス軟膏５％（選）</strong> には現在 <strong>2 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>ゾビラックス軟膏５％（選）</strong> には現在 <strong>3 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（2 件）
+## 関連ニュース（3 件）
+
+### [新型コロナ後遺症 せきで肋骨骨折も…吸入薬と飲み薬併用 嗅覚障害は「いい匂い」でトレーニング](https://news.google.com/rss/articles/CBMijwFBVV95cUxNUHNhVTQ2TzVTejlmZUh6VXhCQ2plT2l2SnlFejd0aXN3UmJIaENoYmNGLWtrajVOeUpxVk9neWRlMGtDYy1rMXlSbU5EUmxlTjZNMHRzTTRsWWU3aW1MeWp1amVqYTF1TGVOREZSUUVuSHdRMFBUcllwYlNYaUdteVhvWXMxOWs5blpuTUUxOA?oc=5)
+
+2026-12-03 <span class="news-indication-tag">新型コロナ後遺症</span>
+
+<span class="news-basis">対応：「新型コロナ後遺症」→ 予測適応症「sequela of COVID-19」（L5）</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxNUHNhVTQ2TzVTejlmZUh6VXhCQ2plT2l2SnlFejd0aXN3UmJIaENoYmNGLWtrajVOeUpxVk9neWRlMGtDYy1rMXlSbU5EUmxlTjZNMHRzTTRsWWU3aW1MeWp1amVqYTF1TGVOREZSUUVuSHdRMFBUcllwYlNYaUdteVhvWXMxOWs5blpuTUUxOA?oc=5)
+
+---
 
 ### [東京慈恵会医科大学開発の新型コロナ後遺症モデルマウスが実用化](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSkdtMldmLUlSbVpHM0o5SFRyd3pPNjY3b29mTktRR2JtUHI4MVRxX0phampiV01idGFTNUdrOUdNMHB0UTQ4LTVOU3VNYjktU2JQWHVEMVo5V3FyUG1uUjhrb2lNdGROOV95bFY3NUFXbDVJWlE3QWp2YzlnWUJyWlg4b2Z3S0kx?oc=5)
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Ciprofloxacin に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/ciprofloxacin/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Ciprofloxacin 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Ciprofloxacin に関するニュースは？">
-<strong>Ciprofloxacin</strong> には現在 <strong>15 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>Ciprofloxacin</strong> には現在 <strong>16 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-07
 <p><a href="{{ '/drugs/ciprofloxacin/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（15 件）
+## 関連ニュース（16 件）
+
+### [季節性インフルエンザにかかった際は、肺炎などの合併症のリスクがあることに注意してください。](https://news.google.com/rss/articles/CBMifEFVX3lxTE50ZU5Gci10cnJ3cVQxMUptRnE4TG00YnRUaUtOc2RJVHYyNVhtWTFSU2x0U3hhVVZkQTVtWnJyeTRuUk5vaVVlLXh5T0pBR3pKZl9KVERpNmRORC01aEo2X18yUW1weVBrdDV6dVZUV1FkZDdERXRRWDJUV08?oc=5)
+
+2026-12-07 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTE50ZU5Gci10cnJ3cVQxMUptRnE4TG00YnRUaUtOc2RJVHYyNVhtWTFSU2x0U3hhVVZkQTVtWnJyeTRuUk5vaVVlLXh5T0pBR3pKZl9KVERpNmRORC01aEo2X18yUW1weVBrdDV6dVZUV1FkZDdERXRRWDJUV08?oc=5)
+
+---
 
 ### [その少女は数日間高熱が続き、劇症型心筋炎のため重篤な状態に陥っていた。](https://news.google.com/rss/articles/CBMihwFBVV95cUxOSlBqMnBiX0dFSHZDNk1QX2VJSlh6Vmdzc3ZJanVqRm9mbDVjUHJHZUIxaVRGdmJQWnZSbmd3N25VZm4tdUo0ekFUVmJRS1k2WGR5blE1Z0ZDMkYwUS1adDJZTWNubHZFdWVSRWRSOV9wZGh6bHdwYjFOTkRHY1VGY0I1X0trM1E?oc=5)
 

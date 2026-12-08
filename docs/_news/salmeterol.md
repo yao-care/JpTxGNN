@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Salmeterol に関する健康ニュース。予測適応症 3 件。"
 permalink: /news/salmeterol/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Salmeterol 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Salmeterol に関するニュースは？">
-<strong>Salmeterol</strong> には現在 <strong>8 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
+<strong>Salmeterol</strong> には現在 <strong>9 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ last_modified_at: 2026-12-07
 <p><a href="{{ '/drugs/salmeterol/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（8 件）
+## 関連ニュース（9 件）
 
 ### [風邪薬でも咳止めでも治らない長引く咳、実は風邪の後遺症じゃなかった？ 研究で判明「咳喘息」「後鼻漏」とは【医師解説】](https://news.google.com/rss/articles/CBMif0FVX3lxTFBUZGpTSkFRV0JJWnJsejJjbTJ3ZnpjMlpfbnZGeml5Y01yLTBxNkd1eWxSTVBfSmd3TGRPMUNzSGRnUFZjSnZTMkJoLXQtLTVzQlV5dElZcHMzNDVrNDYxLUExVzlEaFM0YzZ4c3pBNXBJcWNtZVRud2xra25TSlE?oc=5)
 
@@ -44,6 +44,16 @@ last_modified_at: 2026-12-07
 <span class="news-basis">対応：「喘息」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBUZGpTSkFRV0JJWnJsejJjbTJ3ZnpjMlpfbnZGeml5Y01yLTBxNkd1eWxSTVBfSmd3TGRPMUNzSGRnUFZjSnZTMkJoLXQtLTVzQlV5dElZcHMzNDVrNDYxLUExVzlEaFM0YzZ4c3pBNXBJcWNtZVRud2xra25TSlE?oc=5)
+
+---
+
+### [画像7 / 130＞【実話】1歳の娘が喘息性気管支炎で入院!?母は仕事を休めず親子のリアルな入院生活を描く【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTFBZQXFmVTRJQmJJUnBVWWZwYmxRc2hxUDFwS0dYcXZnTHJkc2gxOVd4ckFidVZsd2F4MThvd3NaMWViYnZKMnJoQmVvc29ZWUlKd184LXZ4UHBTU2FwVk9qd1pmVXYxOVBsbnFNeVV3?oc=5)
+
+2026-12-06 <span class="news-indication-tag">喘息</span> <span class="news-indication-tag">気管支炎</span>
+
+<span class="news-basis">対応：「喘息」→ 既存の適応症；「気管支炎」→ 既存の適応症</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBZQXFmVTRJQmJJUnBVWWZwYmxRc2hxUDFwS0dYcXZnTHJkc2gxOVd4ckFidVZsd2F4MThvd3NaMWViYnZKMnJoQmVvc29ZWUlKd184LXZ4UHBTU2FwVk9qd1pmVXYxOVBsbnFNeVV3?oc=5)
 
 ---
 

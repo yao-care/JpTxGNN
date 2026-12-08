@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "サインバルタカプセル３０ｍｇ（選） に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/duloxetine/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # サインバルタカプセル３０ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="サインバルタカプセル３０ｍｇ（選） に関するニュースは？">
-<strong>サインバルタカプセル３０ｍｇ（選）</strong> には現在 <strong>34 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>サインバルタカプセル３０ｍｇ（選）</strong> には現在 <strong>36 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-07
 <p><a href="{{ '/drugs/duloxetine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（34 件）
+## 関連ニュース（36 件）
+
+### [2型糖尿病がアルツハイマー病のリスク増大と関連](https://news.google.com/rss/articles/CBMia0FVX3lxTE9KUGRSbDRkWW9acUdCd25Kd3NyLXZRRGVGOXliUW5UdVM1bF9lVzh5bUZOZEJCdEtuM0EzM0RsSjRnY0FmVVVCUWVHa3czdkNDam1qUlZLVjVJR2ZvX0JweTFNQXozQ0xsY09n?oc=5)
+
+2026-12-07 <span class="news-indication-tag">アルツハイマー病</span> <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">2型糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [糖尿病リソースガイド](https://news.google.com/rss/articles/CBMia0FVX3lxTE9KUGRSbDRkWW9acUdCd25Kd3NyLXZRRGVGOXliUW5UdVM1bF9lVzh5bUZOZEJCdEtuM0EzM0RsSjRnY0FmVVVCUWVHa3czdkNDam1qUlZLVjVJR2ZvX0JweTFNQXozQ0xsY09n?oc=5)
+
+---
+
+### [血糖値の日内変動や日差変動にも注意！ 糖尿病になる前のチェックが大切](https://news.google.com/rss/articles/CBMilAFBVV95cUxOU2w3My11Q2gxR2VCVFh2bC1FY0hjZlhDcUhhZ09RWGVPbWxXRXhKWnYxME5YZmZ6ampDRjN0X0s2RFRhQU4xS09VSFJaNDRpaG8yZDZwaE9DRFdRZFNCcE0yX0UzU2pKZ0ZJbTcwdGJNNGpmQnE0VHBnQ3RrOGw4dGQ1U0hONGtSUWpSdFJXT2ZkZk1z?oc=5)
+
+2026-12-07 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [日経Gooday](https://news.google.com/rss/articles/CBMilAFBVV95cUxOU2w3My11Q2gxR2VCVFh2bC1FY0hjZlhDcUhhZ09RWGVPbWxXRXhKWnYxME5YZmZ6ampDRjN0X0s2RFRhQU4xS09VSFJaNDRpaG8yZDZwaE9DRFdRZFNCcE0yX0UzU2pKZ0ZJbTcwdGJNNGpmQnE0VHBnQ3RrOGw4dGQ1U0hONGtSUWpSdFJXT2ZkZk1z?oc=5)
+
+---
 
 ### [膝変形性関節症の治療における診察から患者の体験談まで。](https://news.google.com/rss/articles/CBMiogFBVV95cUxOd1JOM3JnR1JjNDdjUHh1OENhT3dzYTdTb1phZmVtRW82MFZTbTk5OGhCaUVhdm9xM1V6TFdxOXBiUE12a1V5Q0dERXdFcURra05teGVKWlNVMmFDcWdlVmlzLVA4X0ZnU3FGZFdTWUQwNzJTaFZwUWpFMzhNcXZPTDFOUU9FRjRiQ01KY3o2c0x2bFp4b2NnaUZnNEtSTHpvZ2c?oc=5)
 

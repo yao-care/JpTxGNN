@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Topotecan に関する健康ニュース。予測適応症 2 件。"
 permalink: /news/topotecan/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Topotecan 関連ニュース
@@ -386,6 +386,16 @@ last_modified_at: 2026-12-06
 
 ---
 
+### [プレスリリース：交感神経は「細胞外小胞」を介して乳がん細胞の転移関連形質を高める― 神経とがんをつなぐ新たな情報伝達機構を解明 ―（Digital PR Platform）](https://news.google.com/rss/articles/CBMiaEFVX3lxTE11Qk9XRGtCekNENnJwRnBOR0RXZlU0S1g1X1ZRbXBHZkNGUXF0S3N6VWdMdXhMSjA0TU9jNkhFWGtDQ2dXLVpjUVNyZnRoZkNWNWppSFZFeXZuT1JFbGJza2N5aFhBa2s5?oc=5)
+
+2026-12-02 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 予測適応症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+出典: [毎日新聞](https://news.google.com/rss/articles/CBMiaEFVX3lxTE11Qk9XRGtCekNENnJwRnBOR0RXZlU0S1g1X1ZRbXBHZkNGUXF0S3N6VWdMdXhMSjA0TU9jNkhFWGtDQ2dXLVpjUVNyZnRoZkNWNWppSFZFeXZuT1JFbGJza2N5aFhBa2s5?oc=5)
+
+---
+
 ### [交感神経は「細胞外小胞」を介して乳がん細胞の転移関連形質を高める― 神経とがんをつなぐ新たな情報伝達機構を解明](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9uU1VHbHAxV0hYVDZkNGt3OTk4SklVUGt2ZnU2ZDhFNGpnazRsZ3VsTnM3VjIzaWs4UTFuLVZmcDZYM0ZIeWpiYjJaT0xsZXJhazNIUA?oc=5)
 
 2026-12-02 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
@@ -523,16 +533,6 @@ last_modified_at: 2026-12-06
 <span class="news-basis">対応：「乳がん」→ 予測適応症「女性乳癌 (female breast carcinoma)」（L5）</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iN0dyOWpnbkxKNWxVRlphS0c3eE56emVScFVid1Zab2t2NjdmOW5LX0ZDblc5d2YtRmdYclVUUGFiV21ndW84M0NrZkZsZDFyNUsxN2lyQlNFV1hzYlVv?oc=5)
-
----
-
-### [ハローキティと子宮頸がんについて学ぶ（ＯＡＢ大分朝日放送）](https://news.google.com/rss/articles/CBMif0FVX3lxTFAteEpCYXpUTFdVeUJhN3N5a244RDBESm1yeG54cndBVXl6MkxtRHYwUVdwTmpQMW1tYm5ER1R4WEpmQW16WkFRa1d0SGNwVXBzamRidENMVFhWc1prX3JjM25fMGtidXJyYkxPd1k4OEVaQjBndjN4X3ZaNXRDS3M?oc=5)
-
-2026-11-28 <span class="news-indication-tag">子宮頸がん</span>
-
-<span class="news-basis">対応：「子宮頸がん」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFAteEpCYXpUTFdVeUJhN3N5a244RDBESm1yeG54cndBVXl6MkxtRHYwUVdwTmpQMW1tYm5ER1R4WEpmQW16WkFRa1d0SGNwVXBzamRidENMVFhWc1prX3JjM25fMGtidXJyYkxPd1k4OEVaQjBndjN4X3ZaNXRDS3M?oc=5)
 
 ---
 

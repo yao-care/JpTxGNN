@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Amantadine に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/amantadine/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Amantadine 関連ニュース
@@ -38,6 +38,26 @@ last_modified_at: 2026-12-07
 
 ## 関連ニュース（50 件）
 
+### [感染症に負けないカラダとココロ＝日常ケア編　感染症流行続く対策徹底しよう｜四国新聞WEB朝刊](https://news.google.com/rss/articles/CBMid0FVX3lxTE1jYXZuN3ZKal9vbFpVUGJhalZtN0ZqMHZ1VVo2WXlIQUFRbmZPbVZYRksxYTFfZlk4aE1aQTBmVXZnRHNUSXdoeHRPVGJDMzluWDRnVm5CR1l5R3FiNmxvVWdzbldYVTJkcmJMWmdja1cybE5lUGVn0gF8QVVfeXFMTTZLS210cjA1ZGVUaS1tNVY4MUpmcnJ0U1o0WjFxMUtKRV9JcnJvQ2pvVXdIeUl5Umpna19mT04tSFRzRTR1Z0g1VXd2X3dlaTB5Qm0xMjY2NVRBWmtqU0xFNHRDd3pkV0J2Ukt2dXcwQ2NSUF9SYjBiRlZJYw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [四国新聞](https://news.google.com/rss/articles/CBMid0FVX3lxTE1jYXZuN3ZKal9vbFpVUGJhalZtN0ZqMHZ1VVo2WXlIQUFRbmZPbVZYRksxYTFfZlk4aE1aQTBmVXZnRHNUSXdoeHRPVGJDMzluWDRnVm5CR1l5R3FiNmxvVWdzbldYVTJkcmJMWmdja1cybE5lUGVn0gF8QVVfeXFMTTZLS210cjA1ZGVUaS1tNVY4MUpmcnJ0U1o0WjFxMUtKRV9JcnJvQ2pvVXdIeUl5Umpna19mT04tSFRzRTR1Z0g1VXd2X3dlaTB5Qm0xMjY2NVRBWmtqU0xFNHRDd3pkV0J2Ukt2dXcwQ2NSUF9SYjBiRlZJYw?oc=5)
+
+---
+
+### [季節性インフルエンザにかかった際は、肺炎などの合併症のリスクがあることに注意してください。](https://news.google.com/rss/articles/CBMifEFVX3lxTE50ZU5Gci10cnJ3cVQxMUptRnE4TG00YnRUaUtOc2RJVHYyNVhtWTFSU2x0U3hhVVZkQTVtWnJyeTRuUk5vaVVlLXh5T0pBR3pKZl9KVERpNmRORC01aEo2X18yUW1weVBrdDV6dVZUV1FkZDdERXRRWDJUV08?oc=5)
+
+2026-12-07 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTE50ZU5Gci10cnJ3cVQxMUptRnE4TG00YnRUaUtOc2RJVHYyNVhtWTFSU2x0U3hhVVZkQTVtWnJyeTRuUk5vaVVlLXh5T0pBR3pKZl9KVERpNmRORC01aEo2X18yUW1weVBrdDV6dVZUV1FkZDdERXRRWDJUV08?oc=5)
+
+---
+
 ### [感染症に負けないカラダとココロ＝日常ケア編　マスク着用など感染対策徹底を｜四国新聞WEB朝刊](https://news.google.com/rss/articles/CBMidkFVX3lxTE50dTUtblpFYi1tVHVsOXlNeW1YZjNmTVhRc3VBMVNZSkktT3ZUZEhkNXZydUJHNWNOQUNUOFJZRnNKd0tDblVOUFhzeERUaGFnSEc0YTVPdHNGOGJzbXpVSjE4TmZSekJ3UVd3bFJWSXNfOVYwWkHSAXxBVV95cUxOa1FKeS1Yb1FuMjFBNzFicjN0cGcwbUI1allSWXJfcHhubGlBVHN6dGQ5NlpjMG9qT1k5OFBsakUycVZ5QnJfWDVmRDVTZWVaN3pWV3pWNWcxLVVreE1vZEhIRUhRRTYwLXFVamh0dDBzczJpME1xZHB1ajBB?oc=5)
 
 2026-12-06 <span class="news-indication-tag">インフルエンザ</span>
@@ -45,6 +65,16 @@ last_modified_at: 2026-12-07
 <span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
 
 出典: [四国新聞](https://news.google.com/rss/articles/CBMidkFVX3lxTE50dTUtblpFYi1tVHVsOXlNeW1YZjNmTVhRc3VBMVNZSkktT3ZUZEhkNXZydUJHNWNOQUNUOFJZRnNKd0tDblVOUFhzeERUaGFnSEc0YTVPdHNGOGJzbXpVSjE4TmZSekJ3UVd3bFJWSXNfOVYwWkHSAXxBVV95cUxOa1FKeS1Yb1FuMjFBNzFicjN0cGcwbUI1allSWXJfcHhubGlBVHN6dGQ5NlpjMG9qT1k5OFBsakUycVZ5QnJfWDVmRDVTZWVaN3pWV3pWNWcxLVVreE1vZEhIRUhRRTYwLXFVamh0dDBzczJpME1xZHB1ajBB?oc=5)
+
+---
+
+### [近所の病院は「インフルエンザの予防接種」が“4500円”なのに、ママ友に「ウチの近所は3000円だよ」と聞き驚き！ なぜ“同じワクチン”なのに「1500円も違う」のでしょうか？ 医療機関によって異なる理由](https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwZDBWZFY0WE9ZMTdyREpSQlF1d2kzQ19oTFRpWmlqd19NUVFCYjVZSVpRNklCenFOOVY5b3NRZnd3YUNxRjZGVjBpWDJCZFZERFdBc1pHNW43TzRua2l3?oc=5)
+
+2026-12-06 <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwZDBWZFY0WE9ZMTdyREpSQlF1d2kzQ19oTFRpWmlqd19NUVFCYjVZSVpRNklCenFOOVY5b3NRZnd3YUNxRjZGVjBpWDJCZFZERFdBc1pHNW43TzRua2l3?oc=5)
 
 ---
 
@@ -505,36 +535,6 @@ last_modified_at: 2026-12-07
 <span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
 
 出典: [北海道新聞デジタル](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1EVV9LMGJCaE0xUmoteXEzYlo1ZGFCNGRJNlVJNmdWdG1nQXF2UHNYZXEwa1p4MERwVi1EZHVwMGZuTjhEb19aRnJLc1RCa1VKLTh2MDBsX3dhZw?oc=5)
-
----
-
-### [2026年シーズン2例目の鳥インフルエンザ 由利本荘市でマガモが感染 秋田県](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ZZnlPeGUybE44ZFhCVXdhTW9hT1VTRi1LWmpaY3RsN05OUnUwaG9LOE5iYUx2UndUZG5Eb2pYemdGeDhWVXd0MzdpRkJfUQ?oc=5)
-
-2026-11-19 <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [FNNプライムオンライン](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ZZnlPeGUybE44ZFhCVXdhTW9hT1VTRi1LWmpaY3RsN05OUnUwaG9LOE5iYUx2UndUZG5Eb2pYemdGeDhWVXd0MzdpRkJfUQ?oc=5)
-
----
-
-### [マガモの死がいから高病原性鳥インフルエンザウイルス検出 県内の野鳥では今季2例目 秋田・由利本荘市 - 日テレNEWS NNN](https://news.google.com/rss/articles/CBMihwFBVV95cUxQVVFEajhYZWhIRFlfUnFHV0NSaUxnaVRUNUdVSlYtTURGUkNtaE5nWVkwbWNNaXA2M3BLYXU4X2RrcmtYSTRRbzlyVHc4all3ZjFBOGVNSW1iU3ZoUmJBQkpRdEpBVjBwOEg1WjA2clp3WXZpRnUxSTM1VzN0aXBfdHJrQ1NVajA?oc=5)
-
-2026-11-19 <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [日テレNEWS NNN](https://news.google.com/rss/articles/CBMihwFBVV95cUxQVVFEajhYZWhIRFlfUnFHV0NSaUxnaVRUNUdVSlYtTURGUkNtaE5nWVkwbWNNaXA2M3BLYXU4X2RrcmtYSTRRbzlyVHc4all3ZjFBOGVNSW1iU3ZoUmJBQkpRdEpBVjBwOEg1WjA2clp3WXZpRnUxSTM1VzN0aXBfdHJrQ1NVajA?oc=5)
-
----
-
-### [全国的に早期流行中のインフルエンザ…目に現れる意外な症状【一生見える目をつくる】](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9abGJ1NjJVWHhqSFR5M2RsZ1l4WGJmU0RLY0FlU2ZNMHM0YlNXQmRqTjViZ2pIUTFKd0pLUmk5TzNFcXBydmNrRms1TmdCZllmbk1GcHA5ZUh4WEtxNXZMREtBdw?oc=5)
-
-2026-11-19 <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [Infoseek](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9abGJ1NjJVWHhqSFR5M2RsZ1l4WGJmU0RLY0FlU2ZNMHM0YlNXQmRqTjViZ2pIUTFKd0pLUmk5TzNFcXBydmNrRms1TmdCZllmbk1GcHA5ZUh4WEtxNXZMREtBdw?oc=5)
 
 ---
 

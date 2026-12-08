@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Rizatriptan に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/rizatriptan/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Rizatriptan 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Rizatriptan に関するニュースは？">
-<strong>Rizatriptan</strong> には現在 <strong>6 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>Rizatriptan</strong> には現在 <strong>7 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/rizatriptan/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（6 件）
+## 関連ニュース（7 件）
+
+### [バクマイ病院の医師らは、危険な頭痛の症状について警告を発している。](https://news.google.com/rss/articles/CBMikAFBVV95cUxOalgwLTVEYnJzWTNVQkx4U3lrWTNPV2F1ZVdRazQ3SFBnYUhUaC1LcXdzNklpNUxMaF8yTzVNLWRCeFk0dEEwaTRqUXpHZUJOZ1hMX2pGZHA5WTRGbS1MY2U3X2ZqWXE4ZUlINzNnYXhfNGgxeDJjdXktV3lyWDlXS2VvNUNrZVNEVi03NTBUNXg?oc=5)
+
+2026-12-07 <span class="news-indication-tag">頭痛</span>
+
+<span class="news-basis">対応：「頭痛」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxOalgwLTVEYnJzWTNVQkx4U3lrWTNPV2F1ZVdRazQ3SFBnYUhUaC1LcXdzNklpNUxMaF8yTzVNLWRCeFk0dEEwaTRqUXpHZUJOZ1hMX2pGZHA5WTRGbS1MY2U3X2ZqWXE4ZUlINzNnYXhfNGgxeDJjdXktV3lyWDlXS2VvNUNrZVNEVi03NTBUNXg?oc=5)
+
+---
 
 ### [「髄膜炎」による頭痛が疑われるときは何の検査をする？治療法も医師が解説！](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQbEVraXA3QmJQbGNLeXdzYWU5UkluS2g1a1ROaDd0QmltaUE0c29VWVZzQzdkTzBDdndOREJEd0RFYk5OVWFaM1dFNkhRU3NOOFNQa1FEdmVXZG83OS1J?oc=5)
 

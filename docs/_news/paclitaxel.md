@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Paclitaxel に関する健康ニュース。予測適応症 2 件。"
 permalink: /news/paclitaxel/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Paclitaxel 関連ニュース
@@ -396,6 +396,16 @@ last_modified_at: 2026-12-06
 
 ---
 
+### [プレスリリース：交感神経は「細胞外小胞」を介して乳がん細胞の転移関連形質を高める― 神経とがんをつなぐ新たな情報伝達機構を解明 ―（Digital PR Platform）](https://news.google.com/rss/articles/CBMiaEFVX3lxTE11Qk9XRGtCekNENnJwRnBOR0RXZlU0S1g1X1ZRbXBHZkNGUXF0S3N6VWdMdXhMSjA0TU9jNkhFWGtDQ2dXLVpjUVNyZnRoZkNWNWppSFZFeXZuT1JFbGJza2N5aFhBa2s5?oc=5)
+
+2026-12-02 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [毎日新聞](https://news.google.com/rss/articles/CBMiaEFVX3lxTE11Qk9XRGtCekNENnJwRnBOR0RXZlU0S1g1X1ZRbXBHZkNGUXF0S3N6VWdMdXhMSjA0TU9jNkhFWGtDQ2dXLVpjUVNyZnRoZkNWNWppSFZFeXZuT1JFbGJza2N5aFhBa2s5?oc=5)
+
+---
+
 ### [交感神経は「細胞外小胞」を介して乳がん細胞の転移関連形質を高める― 神経とがんをつなぐ新たな情報伝達機構を解明](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9uU1VHbHAxV0hYVDZkNGt3OTk4SklVUGt2ZnU2ZDhFNGpnazRsZ3VsTnM3VjIzaWs4UTFuLVZmcDZYM0ZIeWpiYjJaT0xsZXJhazNIUA?oc=5)
 
 2026-12-02 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
@@ -523,16 +533,6 @@ last_modified_at: 2026-12-06
 <span class="news-basis">対応：「卵巣がん」→ 既存の適応症</span>
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/38d320dce006048f7f2c62ae3df75a9383c497ce?source=rss)
-
----
-
-### [乳がんは遺伝する？遺伝性乳がんの特徴と検査方法を解説](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iN0dyOWpnbkxKNWxVRlphS0c3eE56emVScFVid1Zab2t2NjdmOW5LX0ZDblc5d2YtRmdYclVUUGFiV21ndW84M0NrZkZsZDFyNUsxN2lyQlNFV1hzYlVv?oc=5)
-
-2026-11-28 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iN0dyOWpnbkxKNWxVRlphS0c3eE56emVScFVid1Zab2t2NjdmOW5LX0ZDblc5d2YtRmdYclVUUGFiV21ndW84M0NrZkZsZDFyNUsxN2lyQlNFV1hzYlVv?oc=5)
 
 ---
 

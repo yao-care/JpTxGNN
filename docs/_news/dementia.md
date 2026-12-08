@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "認知症 (dementia) に関する健康ニュース。ニュース 50 件、関連医薬品 1 件。"
 permalink: /news/dementia/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # 認知症 (dementia) 関連ニュース
@@ -31,6 +31,14 @@ last_modified_at: 2026-12-06
 </div>
 
 ## 関連ニュース（50 件）
+
+### [認知症の4割はリスクを下げられる？ 1万人を診た医師が語る、脳の未来を変える「4つの新習慣」(メディカルドック)](https://news.yahoo.co.jp/articles/ea7bd64d1140f43fe5bbf819d669b26cdcdaa7b1?source=rss)
+
+2026-12-07
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/ea7bd64d1140f43fe5bbf819d669b26cdcdaa7b1?source=rss)
+
+---
 
 ### [【医療新世紀】年寄り扱いで認知症・介護リスク増加](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KdVhRUVo4cFNRc0JRU1VXN0k4YTBaQU5PUTA4MnlrMFRabDdVTGRkcDZRT0xTTTNzcnBybzNYUVBDMkQ5NFJDZnJPem9PVUZ5QzZKUS04cDRMWFE?oc=5)
 
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-06
 2026-11-17
 
 出典: [Yahoo!ファイナンス](https://news.google.com/rss/articles/CBMihwFBVV95cUxOQlJvMExtQ0trektYc3A4S051UXBkakZZX2pWRW42TjVwb2F0c1Q3WlhzdF9paVpURWFldW5aaTM0bERPY3Zhd2JUS0FLVDJOZXZENFgyaDlKaHdvX1BRR19IMXRvSTlaVzZRQkhVejBEX2RoZ2pUMFVZVGFCN044VE1oTVNPNU0?oc=5)
-
----
-
-### [現役を引退すると増える…もの忘れ外来の医師が診察室で真っ先に見抜く"服装"に表われた｢認知症の兆し｣ - PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5wbEJ2dklCeEhLSVJNenNQU1pKNHlGVUNKZXR3LVAzZ1JzSUZ4cDMxbFdBbGRuYmM2VDNGZlZra3drUDFWUVVDSlJFVC1LNkc5VXEtSWtwajg?oc=5)
-
-2026-11-17
-
-出典: [PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5wbEJ2dklCeEhLSVJNenNQU1pKNHlGVUNKZXR3LVAzZ1JzSUZ4cDMxbFdBbGRuYmM2VDNGZlZra3drUDFWUVVDSlJFVC1LNkc5VXEtSWtwajg?oc=5)
 
 ---
 

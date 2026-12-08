@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Teriparatide に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/teriparatide/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Teriparatide 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Teriparatide に関するニュースは？">
-<strong>Teriparatide</strong> には現在 <strong>8 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>Teriparatide</strong> には現在 <strong>12 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-07
 <p><a href="{{ '/drugs/teriparatide/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（8 件）
+## 関連ニュース（12 件）
 
 ### [【画像】「十二指腸潰瘍」の『原因』は5つの習慣！粘膜を弱める“あの身近な薬”とは？ 1/2](https://news.google.com/rss/articles/CBMifEFVX3lxTE1FOUU2TVZkd1pFMzZQVVRxVUJTMnphWW9oVTNUdEd6VUYyY044TjZuaDNqUlR4ODJZM3dhLWJRcm1UTG13TE9LWk5RNmpsemkxcDVwVUdEblk2bTY1X05HTGpSSnNjZWhEbldkRDVjek5PTXhkNndoWkFZdmo?oc=5)
 
@@ -73,6 +73,26 @@ last_modified_at: 2026-12-07
 
 ---
 
+### [女性アスリートの三主徴…エネルギー不足から無月経](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNnBfQjdYYV9YZHRyWm5JdnBSYmk1NUxIOURLRXZ2RzI5VTRaUEdZTlZmbFA0YVVwQmcxUXdxeFZBTnZ6VDJyS3RUWVRxbVB5ckJNWElBWExmaFMzM0paTjFvUmlueUFGOHhEN290X3RLeXJhTFVJYUdJTGcwZjZDdGZuVkI1YmRq?oc=5)
+
+2026-12-03 <span class="news-indication-tag">無月経</span>
+
+<span class="news-basis">対応：「無月経」→ 予測適応症「無月経 (Amenorrhea) (amenorrhea (disease))」（L5）</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNnBfQjdYYV9YZHRyWm5JdnBSYmk1NUxIOURLRXZ2RzI5VTRaUEdZTlZmbFA0YVVwQmcxUXdxeFZBTnZ6VDJyS3RUWVRxbVB5ckJNWElBWExmaFMzM0paTjFvUmlueUFGOHhEN290X3RLeXJhTFVJYUdJTGcwZjZDdGZuVkI1YmRq?oc=5)
+
+---
+
+### [［レスリング金メダリスト 小原日登美さん］運動性無月経（４）女性としての将来も大切に](https://news.google.com/rss/articles/CBMilgFBVV95cUxOeFBLSWNTZWdLSjd6Nk1rSFBuRXdKWlJUWFdDX2RNVDlVWG5uY1FuTWJmbnc3WmphX09kLWVQdnhjSEdvYl8zYVN0TTFhdHREZS1nOHBkTlQxOEU2ODJCcXFTczUwcTNUVXlpNzNFOHFWYU04SUx2bi1IOV9jRHZ6VDU4MFYxeU45Q1lfNjRWN1hBd0hMN3c?oc=5)
+
+2026-12-03 <span class="news-indication-tag">無月経</span>
+
+<span class="news-basis">対応：「無月経」→ 予測適応症「無月経 (Amenorrhea) (amenorrhea (disease))」（L5）</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxOeFBLSWNTZWdLSjd6Nk1rSFBuRXdKWlJUWFdDX2RNVDlVWG5uY1FuTWJmbnc3WmphX09kLWVQdnhjSEdvYl8zYVN0TTFhdHREZS1nOHBkTlQxOEU2ODJCcXFTczUwcTNUVXlpNzNFOHFWYU04SUx2bi1IOV9jRHZ6VDU4MFYxeU45Q1lfNjRWN1hBd0hMN3c?oc=5)
+
+---
+
 ### [十二指腸潰瘍の症状は？…主な原因はピロリ菌 薬の副作用で発症することも](https://news.google.com/rss/articles/CBMijAFBVV95cUxPRElGQlRXMkF2OVV2YlFLMGRha2tCTXpVclRNSjMwR0F2QkI2cGttdTNJSjJoVHZaOG5ieG5sYjZmZUM4WllBZzRWU3hWV2pheEhxNG5HYUpoWlItMTR6LV85SUxyazJHQVhldWUtcFRPbkM5M2VKYUpndnV1Y2ZXbUdOdlNGOGRBOWx3cw?oc=5)
 
 2026-12-03 <span class="news-indication-tag">十二指腸潰瘍</span>
@@ -83,6 +103,16 @@ last_modified_at: 2026-12-07
 
 ---
 
+### [無月経で悩んでいる人が無意識に続けている食生活は？](https://news.google.com/rss/articles/CBMiekFVX3lxTE0wdnpUbV9FNFZjZGRyalZIUjJSOUU5YlJOYzRGeGJLNHNIblkxQkNqcGJtblNoaTUtWmdZTTFQLVZQeDJzV0tYOVdualVhY2lCOUZ6S2hHZElJYnZndXJvV0E3VHBpc1F5WEtBTVh6Y1dPQ2lpOUYwY2ln?oc=5)
+
+2026-12-03 <span class="news-indication-tag">無月経</span>
+
+<span class="news-basis">対応：「無月経」→ 予測適応症「無月経 (Amenorrhea) (amenorrhea (disease))」（L5）</span>
+
+出典: [日本経済新聞](https://news.google.com/rss/articles/CBMiekFVX3lxTE0wdnpUbV9FNFZjZGRyalZIUjJSOUU5YlJOYzRGeGJLNHNIblkxQkNqcGJtblNoaTUtWmdZTTFQLVZQeDJzV0tYOVdualVhY2lCOUZ6S2hHZElJYnZndXJvV0E3VHBpc1F5WEtBTVh6Y1dPQ2lpOUYwY2ln?oc=5)
+
+---
+
 ### [「十二指腸潰瘍」が食後“2〜3時間”で痛む理由！『胃潰瘍』とは逆になる原因とは？ (2026年12月3日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBSFNEWFJFeW1vMmhHUUVQanZXa2pPTmZ3TE9BM3lBTzNyRlVrZHpOTFRUOTZYSEQtejB3SGtwLTNLaEllOGJickU4SU5VX0RmN0dWQmltXzdobFZiV3c?oc=5)
 
 2026-12-03 <span class="news-indication-tag">十二指腸潰瘍</span>
@@ -90,6 +120,16 @@ last_modified_at: 2026-12-07
 <span class="news-basis">対応：「十二指腸潰瘍」→ 予測適応症「十二指腸潰瘍 (duodenal ulcer) (duodenal ulcer (disease))」（L5）</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBSFNEWFJFeW1vMmhHUUVQanZXa2pPTmZ3TE9BM3lBTzNyRlVrZHpOTFRUOTZYSEQtejB3SGtwLTNLaEllOGJickU4SU5VX0RmN0dWQmltXzdobFZiV3c?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE9uWUQxWXZtUDhGVnNvZjFDSkdZY0Q1ODZ3ZTN3ZWZXNkM1bnNFNHdTZkptS09vMkpxRU0wZmpWWEFhVVlrdjExTzJPMWFyZU9pM1ZCWGpzWjNWU2hMbnRCYmpmYm9zQVB6TTJfRmtBNW1nSjR5bU5walJWaW8?oc=5)
+
+---
+
+### [不妊症の治療に用いる「石門」。月経不順や無月経、頻尿や尿漏れ、便秘や下痢も改善 (家庭画報.com)](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSGJXX09XU3hXRGJLOHluU0JSRld2ME9LcVV3aFJ0cUlSb3lwQzhsWGh0azk2RTRGZkxYNVlVd3NvOXlnUjRrd1Y4X1pha2llaUhfR2p1Vzg3cXBXLUk5bmxENVRpOTN3SXR5NmEybkMzODkxZlpGdDVXaWQydG5wREl2eWt3Y2hMM1d4RE9R?oc=5)
+
+2026-12-02 <span class="news-indication-tag">無月経</span>
+
+<span class="news-basis">対応：「無月経」→ 予測適応症「無月経 (Amenorrhea) (amenorrhea (disease))」（L5）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSGJXX09XU3hXRGJLOHluU0JSRld2ME9LcVV3aFJ0cUlSb3lwQzhsWGh0azk2RTRGZkxYNVlVd3NvOXlnUjRrd1Y4X1pha2llaUhfR2p1Vzg3cXBXLUk5bmxENVRpOTN3SXR5NmEybkMzODkxZlpGdDVXaWQydG5wREl2eWt3Y2hMM1d4RE9R?oc=5)
 
 ---
 

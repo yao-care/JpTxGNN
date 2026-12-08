@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "腎不全 (chronic kidney disease) 関連ニュース"
+title: "慢性腎臓病 (chronic kidney disease) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "腎不全 (chronic kidney disease) に関する健康ニュース。ニュース 7 件、関連医薬品 1 件。"
+description: "慢性腎臓病 (chronic kidney disease) に関する健康ニュース。ニュース 8 件、関連医薬品 1 件。"
 permalink: /news/chronic-kidney-disease/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
-# 腎不全 (chronic kidney disease) 関連ニュース
+# 慢性腎臓病 (chronic kidney disease) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="腎不全 (chronic kidney disease) に関するニュースは？">
-<strong>腎不全 (chronic kidney disease)</strong> には現在 <strong>7 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<p class="key-answer" data-question="慢性腎臓病 (chronic kidney disease) に関するニュースは？">
+<strong>慢性腎臓病 (chronic kidney disease)</strong> には現在 <strong>8 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「腎不全」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「慢性腎臓病」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-07
 </ul>
 </div>
 
-## 関連ニュース（7 件）
+## 関連ニュース（8 件）
+
+### [動物医療のイノベーションリーダーZpeer（ズピア）、東北大学との学術指導契約に基づくアミノ酸混合製剤「AB070597」の慢性腎臓病に関する研究成果が国際学術誌に公開 - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE9aRUhlbFNjbmk0dUFycnVYYU9sWmpaNUdCRnNoV1VjdWMwQXpESFhIUGZpLVpsR01TMFBrbV9tRTFOdXRNaDZ6aFJHUVFGTC00ZEk0c19zMUpwamJlbmlOV0hwa0NHT2M1SXc?oc=5)
+
+2026-12-08
+
+出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE9aRUhlbFNjbmk0dUFycnVYYU9sWmpaNUdCRnNoV1VjdWMwQXpESFhIUGZpLVpsR01TMFBrbV9tRTFOdXRNaDZ6aFJHUVFGTC00ZEk0c19zMUpwamJlbmlOV0hwa0NHT2M1SXc?oc=5)
+
+---
 
 ### [致死率高い「劇症型」溶連菌、患者数が昨年最多…数十時間で腎不全や呼吸不全](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OQll5SHkyZVpwa1plSG8tWHl1YUt6MDMtd3ZlOGNuejk1UDJ0UGZ1UlVJdk8yNWFTUXg1NVpZcWcxZHlzWHBiMmZXWTNsbzZpOHdxUUNKM3kwS0J2Rk5SYndycnF2Zw?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "気管支炎 (bronchitis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "気管支炎 (bronchitis) に関する健康ニュース。ニュース 2 件、関連医薬品 13 件。"
+description: "気管支炎 (bronchitis) に関する健康ニュース。ニュース 3 件、関連医薬品 13 件。"
 permalink: /news/bronchitis/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # 気管支炎 (bronchitis) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="気管支炎 (bronchitis) に関するニュースは？">
-<strong>気管支炎 (bronchitis)</strong> には現在 <strong>2 件</strong>の関連ニュースと 13 件の関連医薬品があります。
+<strong>気管支炎 (bronchitis)</strong> には現在 <strong>3 件</strong>の関連ニュースと 13 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -49,7 +49,15 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## 関連ニュース（2 件）
+## 関連ニュース（3 件）
+
+### [画像7 / 130＞【実話】1歳の娘が喘息性気管支炎で入院!?母は仕事を休めず親子のリアルな入院生活を描く【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTFBZQXFmVTRJQmJJUnBVWWZwYmxRc2hxUDFwS0dYcXZnTHJkc2gxOVd4ckFidVZsd2F4MThvd3NaMWViYnZKMnJoQmVvc29ZWUlKd184LXZ4UHBTU2FwVk9qd1pmVXYxOVBsbnFNeVV3?oc=5)
+
+2026-12-06
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBZQXFmVTRJQmJJUnBVWWZwYmxRc2hxUDFwS0dYcXZnTHJkc2gxOVd4ckFidVZsd2F4MThvd3NaMWViYnZKMnJoQmVvc29ZWUlKd184LXZ4UHBTU2FwVk9qd1pmVXYxOVBsbnFNeVV3?oc=5)
+
+---
 
 ### [画像2 / 130＞【実話】1歳の娘が喘息性気管支炎で入院!?母は仕事を休めず親子のリアルな入院生活を描く【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kSGFPOUJKSXotZXF5c0RfZ1NMSmxhSFVubXZRZkxnajdDXzUyS3BJUEFFaWVmSC1OejJITDhlc0VqRkZ2d3JKc1NDbWZ0bENmUUZkT2lSajFmRVo0Q3BRMmtjNUY2X2FuX3VyWFV3?oc=5)
 

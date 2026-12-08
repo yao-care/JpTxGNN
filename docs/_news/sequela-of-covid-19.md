@@ -3,9 +3,9 @@ layout: default
 title: "新型コロナ後遺症 (sequela of covid-19) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "新型コロナ後遺症 (sequela of covid-19) に関する健康ニュース。ニュース 2 件、関連医薬品 1 件。"
+description: "新型コロナ後遺症 (sequela of covid-19) に関する健康ニュース。ニュース 3 件、関連医薬品 1 件。"
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # 新型コロナ後遺症 (sequela of covid-19) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="新型コロナ後遺症 (sequela of covid-19) に関するニュースは？">
-<strong>新型コロナ後遺症 (sequela of covid-19)</strong> には現在 <strong>2 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>新型コロナ後遺症 (sequela of covid-19)</strong> には現在 <strong>3 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## 関連ニュース（2 件）
+## 関連ニュース（3 件）
+
+### [新型コロナ後遺症 せきで肋骨骨折も…吸入薬と飲み薬併用 嗅覚障害は「いい匂い」でトレーニング](https://news.google.com/rss/articles/CBMijwFBVV95cUxNUHNhVTQ2TzVTejlmZUh6VXhCQ2plT2l2SnlFejd0aXN3UmJIaENoYmNGLWtrajVOeUpxVk9neWRlMGtDYy1rMXlSbU5EUmxlTjZNMHRzTTRsWWU3aW1MeWp1amVqYTF1TGVOREZSUUVuSHdRMFBUcllwYlNYaUdteVhvWXMxOWs5blpuTUUxOA?oc=5)
+
+2026-12-03
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxNUHNhVTQ2TzVTejlmZUh6VXhCQ2plT2l2SnlFejd0aXN3UmJIaENoYmNGLWtrajVOeUpxVk9neWRlMGtDYy1rMXlSbU5EUmxlTjZNMHRzTTRsWWU3aW1MeWp1amVqYTF1TGVOREZSUUVuSHdRMFBUcllwYlNYaUdteVhvWXMxOWs5blpuTUUxOA?oc=5)
+
+---
 
 ### [東京慈恵会医科大学開発の新型コロナ後遺症モデルマウスが実用化](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSkdtMldmLUlSbVpHM0o5SFRyd3pPNjY3b29mTktRR2JtUHI4MVRxX0phampiV01idGFTNUdrOUdNMHB0UTQ4LTVOU3VNYjktU2JQWHVEMVo5V3FyUG1uUjhrb2lNdGROOV95bFY3NUFXbDVJWlE3QWp2YzlnWUJyWlg4b2Z3S0kx?oc=5)
 
