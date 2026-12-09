@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "プラスグレル錠５ｍｇ「ＤＳＥＰ」 に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/prasugrel/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-09
 ---
 
 # プラスグレル錠５ｍｇ「ＤＳＥＰ」 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="プラスグレル錠５ｍｇ「ＤＳＥＰ」 に関するニュースは？">
-<strong>プラスグレル錠５ｍｇ「ＤＳＥＰ」</strong> には現在 <strong>28 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>プラスグレル錠５ｍｇ「ＤＳＥＰ」</strong> には現在 <strong>30 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-07
 <p><a href="{{ '/drugs/prasugrel/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（28 件）
+## 関連ニュース（30 件）
+
+### [COVID-19感染後、積極的な治療を要する自己免疫性炎症性リウマチ性疾患の発症が約2倍に](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HTlRPN3FGVDBJd2lDYjBYdmoxMWlWcFg1bUJ0UzhGRG8wMUFtWks1WW50UFNGN2tnM0FrWkFhc3RoZHJ6SlkzLVdQMGhtTGlmRVJZYmFvX3paV0d2UlBHOUMwTE0wQQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">リウマチ</span>
+
+<span class="news-basis">対応：「リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
+
+出典: [大阪大学](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HTlRPN3FGVDBJd2lDYjBYdmoxMWlWcFg1bUJ0UzhGRG8wMUFtWks1WW50UFNGN2tnM0FrWkFhc3RoZHJ6SlkzLVdQMGhtTGlmRVJZYmFvX3paV0d2UlBHOUMwTE0wQQ?oc=5)
+
+---
+
+### [心血管疾患を予防するために、起床後に避けるべき5つのこと。](https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ1RqUy1GbVVhQmNlUE1kd01jSUlubjRWWlRwdU9lb3NwT2dWbkxEb0JEc2R1ckphQi00Ml9QUmFJZGdaQk1SSzFSS2xFWk5CVkJCYkFCcFdiUGYzLXdpNnYxb0hQZHd0bmVYUXJEc0MxZWEtc1dDNTREcTFfc2FHUEpDbDk?oc=5)
+
+2026-12-08 <span class="news-indication-tag">心筋梗塞</span> <span class="news-indication-tag">血管疾患</span>
+
+<span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ1RqUy1GbVVhQmNlUE1kd01jSUlubjRWWlRwdU9lb3NwT2dWbkxEb0JEc2R1ckphQi00Ml9QUmFJZGdaQk1SSzFSS2xFWk5CVkJCYkFCcFdiUGYzLXdpNnYxb0hQZHd0bmVYUXJEc0MxZWEtc1dDNTREcTFfc2FHUEpDbDk?oc=5)
+
+---
 
 ### [劇症型心筋炎を合併したデング熱。](https://news.google.com/rss/articles/CBMie0FVX3lxTE92am5iMVRjVDA1RGJXWDdhS1ZwUERRek9LajJEYUVscWQ1WkVkbU9MekFKcktiOTZsTTN4OTVaaWZiZVVtMGRNLUF3Z0I4cm04QkN3VFdwTzE2Z2RKQnhuTEtKSURSZl9mZXMzM2NVZXoyaXVUTkVvcnppMA?oc=5)
 

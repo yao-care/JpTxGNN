@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Anastrozole に関する健康ニュース。予測適応症 5 件。"
 permalink: /news/anastrozole/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Anastrozole 関連ニュース
@@ -38,6 +38,66 @@ last_modified_at: 2026-12-08
 </div>
 
 ## 関連ニュース（50 件）
+
+### [白血病患う松尾さん（浅口）へエール 俳優阿部寛さんから「ファイト」の色紙](https://news.google.com/rss/articles/CBMiY0FVX3lxTE43RVJvUkdwRVg4amMxenhKZUMyX2NiSmRDNnozRjNtc0x1MkcySnRBVmxqTENxV1hLSGYtRlBDV2dIMGNxLTBSbUJrUmRDdzZ1OHRaY1FtREtWWXZyUVh2Z2FHQQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 予測適応症「monocytic leukemia」（L5）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiY0FVX3lxTE43RVJvUkdwRVg4amMxenhKZUMyX2NiSmRDNnozRjNtc0x1MkcySnRBVmxqTENxV1hLSGYtRlBDV2dIMGNxLTBSbUJrUmRDdzZ1OHRaY1FtREtWWXZyUVh2Z2FHQQ?oc=5)
+
+---
+
+### [医師たちが、染髪や夜更かしが白血病の原因になるかどうかについての質問に答えます。](https://news.google.com/rss/articles/CBMikAFBVV95cUxPT2MyRXlkU2pxQ0RWWXljemxkVGdRYmwxYUp1RkVuQjNSZEZIblhLUW04YjNoNFIwbFA1ZWpCOEt3cFg3ZEFGeEhwb0pXVUNSSENxTmNoWnE2aEkxalRKN0JEeEU5cE1FdFhKaDRHa2FldWdGTzNWN2ExTDZCWHFYWUxOeDBHMGRyZW9fT1hWQWg?oc=5)
+
+2026-12-09 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 予測適応症「monocytic leukemia」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPT2MyRXlkU2pxQ0RWWXljemxkVGdRYmwxYUp1RkVuQjNSZEZIblhLUW04YjNoNFIwbFA1ZWpCOEt3cFg3ZEFGeEhwb0pXVUNSSENxTmNoWnE2aEkxalRKN0JEeEU5cE1FdFhKaDRHa2FldWdGTzNWN2ExTDZCWHFYWUxOeDBHMGRyZW9fT1hWQWg?oc=5)
+
+---
+
+### [IN8bioがASH 2026でINB-100白血病試験データを発表予定 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTFBPRzh0RE9JUmo3a2plQjlOSXlCVGZqQTBsNFkzYXo1QUQxZjBWYU9hZEJQSmJYSWM0WHFzSnpKYllLUlpZczZwUFUxZ3k3TWM3RkdEb1RQTmVQLXJCTzVabjVERzNKTjZnNGFlR3dFZWc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 予測適応症「monocytic leukemia」（L5）</span>
+
+出典: [Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTFBPRzh0RE9JUmo3a2plQjlOSXlCVGZqQTBsNFkzYXo1QUQxZjBWYU9hZEJQSmJYSWM0WHFzSnpKYllLUlpZczZwUFUxZ3k3TWM3RkdEb1RQTmVQLXJCTzVabjVERzNKTjZnNGFlR3dFZWc?oc=5)
+
+---
+
+### [ダン・ティとハウ・ホアンが白血病と診断される：血液検査で病気がわかるのか？](https://news.google.com/rss/articles/CBMijgFBVV95cUxQczQwb1ZMQlhVOWtnOG9iX3ZFS2dxVDMwXzAxQ3NsM1dlSUxqd3NIcFMwT2pUZmpfWkFmcVBEN040QkpzSEtlcjBMOUh5SlBWRFFMS3RZMUg5dUU5ZnhNM2xNWW5FTGo0WmFyb0VRT3cwNTdlUGl2MHpSdHprc0pJRmZtSC0xSk0xVUZzRkx3?oc=5)
+
+2026-12-08 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 予測適応症「monocytic leukemia」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxQczQwb1ZMQlhVOWtnOG9iX3ZFS2dxVDMwXzAxQ3NsM1dlSUxqd3NIcFMwT2pUZmpfWkFmcVBEN040QkpzSEtlcjBMOUh5SlBWRFFMS3RZMUg5dUU5ZnhNM2xNWW5FTGo0WmFyb0VRT3cwNTdlUGl2MHpSdHprc0pJRmZtSC0xSk0xVUZzRkx3?oc=5)
+
+---
+
+### [若年層における血液がん：一般的な病気と間違えやすい症状。](https://news.google.com/rss/articles/CBMingFBVV95cUxQU3c1WEpiWEU4TTA4MjRYSUpKa3ZJTDZIaGxRNy1hUzEyX1UyX09HYkh3RVQ5UFdaMElPY3gyRktWV2VqVVZRSkhDcXJWTHdnNWpaY21WZGtrNnJsWGs1OGh6amZ4RXJHMURJdzZ4WnV4X0lYU2lNYmJNWlUzcFRBMFQyQUdjQ1l2VS1yeXdHUWdqcE00YnNLMkVrU0F6dw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">血液がん</span>
+
+<span class="news-basis">対応：「血液がん」→ 予測適応症「monocytic leukemia」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQU3c1WEpiWEU4TTA4MjRYSUpKa3ZJTDZIaGxRNy1hUzEyX1UyX09HYkh3RVQ5UFdaMElPY3gyRktWV2VqVVZRSkhDcXJWTHdnNWpaY21WZGtrNnJsWGs1OGh6amZ4RXJHMURJdzZ4WnV4X0lYU2lNYmJNWlUzcFRBMFQyQUdjQ1l2VS1yeXdHUWdqcE00YnNLMkVrU0F6dw?oc=5)
+
+---
+
+### [白血病を乗り越えた16歳、父とNAHAマラソンを走る 「病気と闘う子どもたちに勇気を」](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qMldPeWNrVzRiYTIxQjJKa2ljbTFmTVR0ZTc0VTF2NGh0aTdBaHprWDRvQllob3FYUDZ4bmFzdERtd0luZndwSmNqbXZHbHUyc3I1MGlyaHR6TFd6dHc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 予測適応症「monocytic leukemia」（L5）</span>
+
+出典: [沖縄タイムス社](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qMldPeWNrVzRiYTIxQjJKa2ljbTFmTVR0ZTc0VTF2NGh0aTdBaHprWDRvQllob3FYUDZ4bmFzdERtd0luZndwSmNqbXZHbHUyc3I1MGlyaHR6TFd6dHc?oc=5)
+
+---
 
 ### [ココリコ遠藤の妻、夫と20年来のゴルフ仲間を追悼 50代で急性骨髄性白血病が判明…3ヶ月で死去「笑ってた顔が今でも残ってます」](https://news.google.com/rss/articles/CBMiXkFVX3lxTE81MzNLbjV4VUFtMXYtQVlZMF8zTXNOOU52SGxpYTE2SVJLUHNJb0NMaldpNFUyUFl0OXMxY2pzc2tWTVpGMkdtX2pCLWZmQldpeXRLSEIwaUt5MnB5cmc?oc=5)
 
@@ -476,66 +536,6 @@ last_modified_at: 2026-12-08
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOc3FfTGRBYzIwYUtHZk5ONlJZV28yQm1FOFJJb0w3RnhnNEFYdjQ0Q21OS3pZSnRqMnY5Mjh2U3dDMUZyT0lxbVpQcGg3OHgzOEdBYm9yZzZaTkVOVVlqaXU5cWtEV0xxWFdVMk1aa0dZS0NMOTg2SWtqRFRtTzN2VE9FVzBxeTVnb3A5Q3AtV2lLNm5z?oc=5)
-
----
-
-### [画像64 / 227＞「限りなく黒です」医師に乳がんを告知された誕生日！抗がん剤から手術にいたるまでを赤裸々に描く【インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTFAwbWNJQXlxUWpmdlRxb2lWdHZlem9lc3lVQmJzeGZuTkthUGluZlRrT1BXcDdILU45VEg3WHBZWjJmSkRtM2JDdTV6cm9aYzNIM19QUlNIa2dyWmwtX0w1ZGJ4clJTX3V1OUpPSVZR?oc=5)
-
-2026-11-28 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFAwbWNJQXlxUWpmdlRxb2lWdHZlem9lc3lVQmJzeGZuTkthUGluZlRrT1BXcDdILU45VEg3WHBZWjJmSkRtM2JDdTV6cm9aYzNIM19QUlNIa2dyWmwtX0w1ZGJ4clJTX3V1OUpPSVZR?oc=5)
-
----
-
-### [働くママに乳がん、幼い子たちにどう伝えれば 髪も眉毛も抜けて…「普通に接してもらえて救われた」（ENCOUNT）](https://news.google.com/rss/articles/CBMif0FVX3lxTE91c2pzTmpBd2RsSFgxcl93dlowY2VuREw3X0JBRmszbHMyREJLcXZkUTlkV0RjTERtb1ozQ2pDOUNBU0VLN1NneGRvckZ1M0U2T2FiZjVMNUNjaHBidy1NWjdjYTQ3SlA4X3VuUDBraWdYMWRxQ181M3pqVk0zbFE?oc=5)
-
-2026-11-24 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE91c2pzTmpBd2RsSFgxcl93dlowY2VuREw3X0JBRmszbHMyREJLcXZkUTlkV0RjTERtb1ozQ2pDOUNBU0VLN1NneGRvckZ1M0U2T2FiZjVMNUNjaHBidy1NWjdjYTQ3SlA4X3VuUDBraWdYMWRxQ181M3pqVk0zbFE?oc=5)
-
----
-
-### [働くママに乳がん、幼い子たちにどう伝えれば 髪も眉毛も抜けて…「普通に接してもらえて救われた」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9EQXVvOHlfN0o2RjNWRVdYY2dlYm93b0hEWV9wTllXNVZPTGZIVlVvczN5bl9IejVnWG92M3NGN3BpZmRxOFItRWs2dHNocHoxWHRN?oc=5)
-
-2026-11-23 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [ENCOUNT](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9EQXVvOHlfN0o2RjNWRVdYY2dlYm93b0hEWV9wTllXNVZPTGZIVlVvczN5bl9IejVnWG92M3NGN3BpZmRxOFItRWs2dHNocHoxWHRN?oc=5)
-
----
-
-### [働くママに乳がん、幼い子たちにどう伝えれば 髪も眉毛も抜けて…「普通に接してもらえて救われた」 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE1FX3lJNDY0bnc1VkZ3ZVFpMzRvbHpoQmV0QTFwbHhjcFNMLWN3SHJkVXBGSU9kQ0kyNzk2WTFMQkx0aVhnRURuemZodFZHVWM3Vkw1MXQ0cVcwS0E0dkg3SHVuX0tKaEp5eGpzcVFn?oc=5)
-
-2026-11-22 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE1FX3lJNDY0bnc1VkZ3ZVFpMzRvbHpoQmV0QTFwbHhjcFNMLWN3SHJkVXBGSU9kQ0kyNzk2WTFMQkx0aVhnRURuemZodFZHVWM3Vkw1MXQ0cVcwS0E0dkg3SHVuX0tKaEp5eGpzcVFn?oc=5)
-
----
-
-### [【闘病】朝4時、胸が焼けるような痛みで目が覚めた…小4と小2の母に告げられた『乳がん』(メディカルドック)](https://news.yahoo.co.jp/articles/32e402eb9ac912b2796ab72e88bc6ce7cd7ec6f3?source=rss)
-
-2026-11-22 <span class="news-indication-tag">悪性腫瘍</span> <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/32e402eb9ac912b2796ab72e88bc6ce7cd7ec6f3?source=rss)
-
----
-
-### [【闘病】「絶対に死なない」 健康診断で見つかった『乳がん』 抗がん剤8回と全摘手術へ](https://news.google.com/rss/articles/CBMiekFVX3lxTFBhVENPa09KbHBiTWpWaWlJMHN3MV81aTRXNS1YOUdKS2JwaHJpNmQzUnpfMkZXQWhBQzVMVWJnRkFQbkVZNGowdFdNRVZ3TEZtY3ZuTlpCckI2M2dhQ3JxQ3NOcVN1SS1IaVlKODl1VkU3ZzRMZlVROGx3?oc=5)
-
-2026-11-20 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [メディカルドック](https://news.google.com/rss/articles/CBMiekFVX3lxTFBhVENPa09KbHBiTWpWaWlJMHN3MV81aTRXNS1YOUdKS2JwaHJpNmQzUnpfMkZXQWhBQzVMVWJnRkFQbkVZNGowdFdNRVZ3TEZtY3ZuTlpCckI2M2dhQ3JxQ3NOcVN1SS1IaVlKODl1VkU3ZzRMZlVROGx3?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Topotecan に関する健康ニュース。予測適応症 2 件。"
 permalink: /news/topotecan/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Topotecan 関連ニュース
@@ -35,6 +35,16 @@ last_modified_at: 2026-12-08
 </div>
 
 ## 関連ニュース（50 件）
+
+### [【岡山大学】大規模データを用いて統合失調症患者さんの肺がん治療の受療率を明らかに～特に、抗がん剤治療を受ける人が少ないことを確認～ - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE55V2p3Um9SaWRsdE1vbW9zb0Y2LTRLUGJhT0VxbXZjNDlnaDBtal9yNWM3TjU3MTBnX0lWQnpmdUxXbnVFbkEtLTNGaDBDRXRCWUxtX1lVS0RDNlB1SEFZT2dCZnk4d084bmc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肺がん</span> <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
+
+出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE55V2p3Um9SaWRsdE1vbW9zb0Y2LTRLUGJhT0VxbXZjNDlnaDBtal9yNWM3TjU3MTBnX0lWQnpmdUxXbnVFbkEtLTNGaDBDRXRCWUxtX1lVS0RDNlB1SEFZT2dCZnk4d084bmc?oc=5)
+
+---
 
 ### [【闘病】乳腺炎だと思ったら乳首からどす黒い血…『乳がん』ステージ2Bで左胸を全摘(メディカルドック)](https://news.yahoo.co.jp/articles/5e1bd562a956f4e1db1b88095357cf6b04b0e49c?source=rss)
 
@@ -523,16 +533,6 @@ last_modified_at: 2026-12-08
 <span class="news-basis">対応：「乳がん」→ 予測適応症「女性乳癌 (female breast carcinoma)」（L5）</span>
 
 出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE1Obmg2OUNsWTE3RGViaVU2Z09MaGZHT1ZwRkdWMHJtQnd4LS1mbW1VREFTWmcwM1dfTjdFTkw0aHJvVU9DODVnVFhMVDNvRmJDQk9FMzVCRTFhbEZuaHYyTEF2NUZmWUNvbThKNFd3?oc=5) · [文春オンライン](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBhM3dUUV80dkVzazFfYkdLUVdVNGZXN3FGVHR5b05zM3dNRENUX1M0Yk50VDRKbTg0dkRySzJMOW1sYVlPd25lenVCQQ?oc=5)
-
----
-
-### [【闘病】結婚式まで2カ月、告げられた『卵巣がん』ステージ3 幸せの絶頂から一転(メディカルドック)](https://news.yahoo.co.jp/articles/38d320dce006048f7f2c62ae3df75a9383c497ce?source=rss)
-
-2026-11-29 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">卵巣がん</span>
-
-<span class="news-basis">対応：「卵巣がん」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/38d320dce006048f7f2c62ae3df75a9383c497ce?source=rss)
 
 ---
 

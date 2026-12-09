@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Nitrazepam に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/nitrazepam/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
 # Nitrazepam 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Nitrazepam に関するニュースは？">
-<strong>Nitrazepam</strong> には現在 <strong>12 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>Nitrazepam</strong> には現在 <strong>14 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/nitrazepam/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（12 件）
+## 関連ニュース（14 件）
+
+### [睡眠障害に挑む武田薬品、「抑えられない眠気」との闘いに光明－待望の新薬で巨大市場開くか](https://news.google.com/rss/articles/CBMid0FVX3lxTFBwb2pSOGV6aURhRExxNHVmNlNJT244UnFpcE9vMVRMNUszMl9iNjFsVUxLZWxsdFJlMXFYaGlYYjloaTRLcVZqOUVabUR6bXVfeko0UXlCd0UzcDVxaWtFWWNTUV81blc3a21BbjRlQkdybkFYMllv?oc=5)
+
+2026-12-07 <span class="news-indication-tag">睡眠障害</span>
+
+<span class="news-basis">対応：「睡眠障害」→ 既存の適応症</span>
+
+出典: [Bloomberg.com](https://news.google.com/rss/articles/CBMid0FVX3lxTFBwb2pSOGV6aURhRExxNHVmNlNJT244UnFpcE9vMVRMNUszMl9iNjFsVUxLZWxsdFJlMXFYaGlYYjloaTRLcVZqOUVabUR6bXVfeko0UXlCd0UzcDVxaWtFWWNTUV81blc3a21BbjRlQkdybkFYMllv?oc=5)
+
+---
+
+### [認知行動療法が保険適用、「睡眠障害」標榜でアクセス向上へ](https://news.google.com/rss/articles/CBMif0FVX3lxTFBISUQxR2JZY0dpdURDdEhZNzQ5cWxUZ01FQ3kzUHpHMnk1SGpza3JKUVI3b2tSbTBKYnJDX3Bjb2dxWkNqekZYQjg1SG9qREVZdVlQeVRuSUFWUTNnbklMTlZQd2EtSG9Kdm9yZXhhOGdtTXNMamNBUGFrc3liVGc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">睡眠障害</span>
+
+<span class="news-basis">対応：「睡眠障害」→ 既存の適応症</span>
+
+出典: [日経メディカル](https://news.google.com/rss/articles/CBMif0FVX3lxTFBISUQxR2JZY0dpdURDdEhZNzQ5cWxUZ01FQ3kzUHpHMnk1SGpza3JKUVI3b2tSbTBKYnJDX3Bjb2dxWkNqekZYQjg1SG9qREVZdVlQeVRuSUFWUTNnbklMTlZQd2EtSG9Kdm9yZXhhOGdtTXNMamNBUGFrc3liVGc?oc=5)
+
+---
 
 ### [不眠症 (@p8fe25p7u16j0g9) on X](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1XdHpQeTBXRnd1VVVuTk0xNVdxX2NKbmtCZnc2MkxUMWtCekppSm5GU1E2QU9HdDdtMEFN?oc=5)
 

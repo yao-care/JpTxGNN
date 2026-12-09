@@ -3,9 +3,9 @@ layout: default
 title: "痛風 (gout) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "痛風 (gout) に関する健康ニュース。ニュース 6 件、関連医薬品 8 件。"
+description: "痛風 (gout) に関する健康ニュース。ニュース 10 件、関連医薬品 8 件。"
 permalink: /news/gout/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # 痛風 (gout) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="痛風 (gout) に関するニュースは？">
-<strong>痛風 (gout)</strong> には現在 <strong>6 件</strong>の関連ニュースと 8 件の関連医薬品があります。
+<strong>痛風 (gout)</strong> には現在 <strong>10 件</strong>の関連ニュースと 8 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -44,13 +44,45 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## 関連ニュース（6 件）
+## 関連ニュース（10 件）
 
-### [画像・写真 ホンットマジで痛い…朝に発症した“痛風発作”で苦労した作者の体験談に「気をつけよう」と反響続出【漫画】(23/26)](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWY0ZCc2hlbl8xNGI3YmlUZEZKWlU1b2RVRHN3b2VvWWVTRTJ1ejlBSnNyQldZNkZlU2JFQlJGd0hDTHZveXM4djNEYVFkVlNERXNRWVFqV3lEUQ?oc=5)
+### [【生牡蠣99円・海鮮痛風鍋・土日祝昼飲み可】牡蠣の上にも3年 新潟駅前店(居酒屋)の写真](https://news.google.com/rss/articles/CBMiZkFVX3lxTE50RWZlMzZUSXlOa095ZWoyQjBQVEFVWXdzNm5uWG1LNFpHeHpFSzlSYjhWNnUtWVdPNUYtcWVQWXpNWnhSWEZQbnc1dDFhR0dqQWxDS19DMDlfMjlnc09fdlFGY2lIdw?oc=5)
+
+2026-12-08
+
+出典: [ホットペッパーグルメ](https://news.google.com/rss/articles/CBMiZkFVX3lxTE50RWZlMzZUSXlOa095ZWoyQjBQVEFVWXdzNm5uWG1LNFpHeHpFSzlSYjhWNnUtWVdPNUYtcWVQWXpNWnhSWEZQbnc1dDFhR0dqQWxDS19DMDlfMjlnc09fdlFGY2lIdw?oc=5)
+
+---
+
+### [モンテ・ローザ・セラピューティクス、痛風試験の進展でH.C. ウェインライトが支持 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMidEFVX3lxTE05MURmcFUwSUNYZk1uR2RJOXpZM2FRX1YzbUZLQ2tqVUpXMWJCR19TWGlmNkxGRFZmZjY5ZHFnNFU3T3ZZSm9pbnJYdzBJRnBkaUJoTzhNR1J6SUo3Ul9wWmk2NEk0QnRjTmU0emlYbDJwaGJp?oc=5)
+
+2026-12-08
+
+出典: [Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMidEFVX3lxTE05MURmcFUwSUNYZk1uR2RJOXpZM2FRX1YzbUZLQ2tqVUpXMWJCR19TWGlmNkxGRFZmZjY5ZHFnNFU3T3ZZSm9pbnJYdzBJRnBkaUJoTzhNR1J6SUo3Ul9wWmk2NEk0QnRjTmU0emlYbDJwaGJp?oc=5)
+
+---
+
+### [「去年より安くなった商品は一つもない」年末年始に食べたい"海の幸"高騰収まらず...背徳の人気グルメ"痛風鍋"も影響大＝静岡 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTFBQdEpxV3BUUDRmWlRzQ3RzaFRMLUp0Z25hNFJoRFdmR0k4ME5fNEpZVWJFOElsSDZHa1pCX2N1Zy1WM3plTmJ3MmNHQ0E1Wkw2Q2ctTjE1eExzZWhFSVZCY25KNFVmZnBxYkFVRkJn?oc=5)
+
+2026-12-08
+
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTFBQdEpxV3BUUDRmWlRzQ3RzaFRMLUp0Z25hNFJoRFdmR0k4ME5fNEpZVWJFOElsSDZHa1pCX2N1Zy1WM3plTmJ3MmNHQ0E1Wkw2Q2ctTjE1eExzZWhFSVZCY25KNFVmZnBxYkFVRkJn?oc=5) · [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiWkFVX3lxTE53bEQ5MnpjaDYzbUpTalM4S3BtMW9XeU1SWEhSSllNejlReUxaYmd2Z3ozREZ3QlhURHl5Y3NvWlVyc2pMUWxJVV9XNnF5SU1FTHJENHdibGl3QQ?oc=5)
+
+---
+
+### [痛風患者が尿酸をコントロールするのに役立つ鶏卵の食べ方](https://news.google.com/rss/articles/CBMioAFBVV95cUxOV3dnbHdXaUxlT21zZGZJQk9DQk14emxpWTdGUUhZaXN3SGs2RnphRWVTcm54eEhHWGdhTWRxQmUwU1B1czFpOWxqb213aHpYYk1qS1Zzb01TWkVWaW1PR2E2LTQwMG1qTndrb3B6eDZaRk54TXBZRWgzQldwNm9FbmF5Zkx3LXd1X3FaUjBTdGpQd1d4VUdoeWRuRUdNSnh2?oc=5)
+
+2026-12-08
+
+出典: [Laodong.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxOV3dnbHdXaUxlT21zZGZJQk9DQk14emxpWTdGUUhZaXN3SGs2RnphRWVTcm54eEhHWGdhTWRxQmUwU1B1czFpOWxqb213aHpYYk1qS1Zzb01TWkVWaW1PR2E2LTQwMG1qTndrb3B6eDZaRk54TXBZRWgzQldwNm9FbmF5Zkx3LXd1X3FaUjBTdGpQd1d4VUdoeWRuRUdNSnh2?oc=5)
+
+---
+
+### [ホンットマジで痛い…朝に発症した“痛風発作”で苦労した作者の体験談に「気をつけよう」と反響続出【漫画】 (WEBザテレビジョン)](https://news.google.com/rss/articles/CBMijgFBVV95cUxORW1BcFp3X0d1VXpOVFptOFhHcHBEM1N3YjR2eUxFMDUtLXVZczRIVVpMaUY1VGdxUExuaXBwRkNva19EMDdCWHVOVjRvVnljal9fWllZS05fRFoxM0pEeHpjcEVMWWFab0dCNFF6Y0I1aHAyWnZXUDA2LU9WclFTbkVxQWMwakliRVhzM0ZR?oc=5)
 
 2026-12-07
 
-出典: [WEBザテレビジョン](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWY0ZCc2hlbl8xNGI3YmlUZEZKWlU1b2RVRHN3b2VvWWVTRTJ1ejlBSnNyQldZNkZlU2JFQlJGd0hDTHZveXM4djNEYVFkVlNERXNRWVFqV3lEUQ?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1qUHc2N2tuWVlNRi1rRUc1U0hYemx1Y0RWLTZZNHJ3c1ZBbnZ1X3BqQm5yaTVMMFZEd2JMenZfa3ZRMGJpYUV2cTNfQnhadmIta05qdlFZQmpNVWItWktFRE9FRU55S0lTREM3aDUxZFJxR3ZWRXVnVnRSNnYxc00?oc=5)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxORW1BcFp3X0d1VXpOVFptOFhHcHBEM1N3YjR2eUxFMDUtLXVZczRIVVpMaUY1VGdxUExuaXBwRkNva19EMDdCWHVOVjRvVnljal9fWllZS05fRFoxM0pEeHpjcEVMWWFab0dCNFF6Y0I1aHAyWnZXUDA2LU9WclFTbkVxQWMwakliRVhzM0ZR?oc=5) · [WEBザテレビジョン](https://news.google.com/rss/articles/CBMiWkFVX3lxTE44OWtkeFJMc1UycFZYcDRMNEREcnk1X2VWZDRRZ21fSVhRWEVzcFBFLTFqdWY0S0IzOVpoSTBGeDFBNWF5eDZGZG5MUXM3LWpkX19KWWFaVG9NQQ?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1qUHc2N2tuWVlNRi1rRUc1U0hYemx1Y0RWLTZZNHJ3c1ZBbnZ1X3BqQm5yaTVMMFZEd2JMenZfa3ZRMGJpYUV2cTNfQnhadmIta05qdlFZQmpNVWItWktFRE9FRU55S0lTREM3aDUxZFJxR3ZWRXVnVnRSNnYxc00?oc=5)
 
 ---
 

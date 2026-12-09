@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Golimumab に関する健康ニュース。予測適応症 2 件。"
 permalink: /news/golimumab/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
 # Golimumab 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Golimumab に関するニュースは？">
-<strong>Golimumab</strong> には現在 <strong>16 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
+<strong>Golimumab</strong> には現在 <strong>17 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/golimumab/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（16 件）
+## 関連ニュース（17 件）
+
+### [COVID-19感染後、積極的な治療を要する自己免疫性炎症性リウマチ性疾患の発症が約2倍に](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HTlRPN3FGVDBJd2lDYjBYdmoxMWlWcFg1bUJ0UzhGRG8wMUFtWks1WW50UFNGN2tnM0FrWkFhc3RoZHJ6SlkzLVdQMGhtTGlmRVJZYmFvX3paV0d2UlBHOUMwTE0wQQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">リウマチ</span>
+
+<span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
+
+出典: [大阪大学](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HTlRPN3FGVDBJd2lDYjBYdmoxMWlWcFg1bUJ0UzhGRG8wMUFtWks1WW50UFNGN2tnM0FrWkFhc3RoZHJ6SlkzLVdQMGhtTGlmRVJZYmFvX3paV0d2UlBHOUMwTE0wQQ?oc=5)
+
+---
 
 ### [抗リウマチ薬の副作用…咳、息切れ、発熱といった風邪症状に注意する｜高齢者の正しいクスリとの付き合い方](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zT0RfR0NaS0tDbFlOcUE3enY1aVpWZGlpYVZ2bko5MzRTS3drVHBsbWpOR2pCOEo4WmtZRzVTcEcxcXViSGsxcWpEMmRQZWxPVUh4SjgxdThyRWRuY3c1d2dUS3Rickhi?oc=5)
 

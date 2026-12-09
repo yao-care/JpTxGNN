@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "サインバルタカプセル３０ｍｇ（選） に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/duloxetine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # サインバルタカプセル３０ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="サインバルタカプセル３０ｍｇ（選） に関するニュースは？">
-<strong>サインバルタカプセル３０ｍｇ（選）</strong> には現在 <strong>36 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>サインバルタカプセル３０ｍｇ（選）</strong> には現在 <strong>44 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/duloxetine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（36 件）
+## 関連ニュース（44 件）
+
+### [ストレスで血糖値が上がるのはなぜ？ 『糖尿病』治療で心の負担にも目を向けたい理由を医師が解説(メディカルドック)](https://news.yahoo.co.jp/articles/139db2f3c7d6dd1cebe20da4920971b552ca28ee?source=rss)
+
+2026-12-09 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/139db2f3c7d6dd1cebe20da4920971b552ca28ee?source=rss)
+
+---
+
+### [内分泌疾患および糖尿病の治療能力を向上させる。](https://news.google.com/rss/articles/CBMijAFBVV95cUxOT0Y3U1VRc1NkUElENXBHYU5SeWhBV2hpRnU0aWJRRGpVWW9VaWlUMmhIa2JBei1kSnkwdWRBb2Z4ejI4Z1pDSjVRajltQXFHdW5JNlZYeW85anNabklVUEtlakhITjdxcWVhRkNpUjBXM0VPbjF1TWZidDVmbi1LVHRWY29ETFBJanJVLQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxOT0Y3U1VRc1NkUElENXBHYU5SeWhBV2hpRnU0aWJRRGpVWW9VaWlUMmhIa2JBei1kSnkwdWRBb2Z4ejI4Z1pDSjVRajltQXFHdW5JNlZYeW85anNabklVUEtlakhITjdxcWVhRkNpUjBXM0VPbjF1TWZidDVmbi1LVHRWY29ETFBJanJVLQ?oc=5)
+
+---
+
+### [マヨネーズはうつ病のリスク因子か？｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OdVhnOHM4Z2pRTnMzMVhZMzRjYm9scl9RQ3RYbHVDZ1doLWgwQlVrc09QdGhFc3c2WjYzTU5ycHZUOGh6QkhqOXFhS1RpZlk4SzlmOXlVdEI2TXJoMm9r?oc=5)
+
+2026-12-09 <span class="news-indication-tag">うつ病</span>
+
+<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OdVhnOHM4Z2pRTnMzMVhZMzRjYm9scl9RQ3RYbHVDZ1doLWgwQlVrc09QdGhFc3c2WjYzTU5ycHZUOGh6QkhqOXFhS1RpZlk4SzlmOXlVdEI2TXJoMm9r?oc=5)
+
+---
+
+### [急性発症1型糖尿病で部分寛解が長期持続する患者の特徴とは？ 日本人1型糖尿病データベース研究で予測因子が示唆](https://news.google.com/rss/articles/CBMia0FVX3lxTFBUZWRjOW4tVnJ0aWE5OUFIOU16MnlOMndidXp0YkJLY1VDdDYzV1p2eDhXS3VsY01TQmpXeTJFRzlXYS1VZUNaQUsyMnpMcU5LQlRWbFpTaldFaFp6elJiMlZ5bkVCdno0WlhR?oc=5)
+
+2026-12-08 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [糖尿病リソースガイド](https://news.google.com/rss/articles/CBMia0FVX3lxTFBUZWRjOW4tVnJ0aWE5OUFIOU16MnlOMndidXp0YkJLY1VDdDYzV1p2eDhXS3VsY01TQmpXeTJFRzlXYS1VZUNaQUsyMnpMcU5LQlRWbFpTaldFaFp6elJiMlZ5bkVCdno0WlhR?oc=5)
+
+---
+
+### [ヘルシーに見えて実は危険？ 冬に食べ過ぎると“糖尿病リスクを高める”意外な食べ物ワースト3【専門医が解説】（オトナンサー）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZUs1RHdCQjlyMEM4Um9sR0hGU040R3lvR2thZC1OZ0JpTFdmblhpOUI3elptMndEdDRVMmdRYXQ3ZjB0NThpdzQ0bzMtWUhxNkRJNGtRaXJnb3p6RW03ekRpV0FKb0w4TFR0QWwyOXp6RXJjZFFzdjI5ZkJybmdIVUdOc25hR3p3?oc=5)
+
+2026-12-08 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZUs1RHdCQjlyMEM4Um9sR0hGU040R3lvR2thZC1OZ0JpTFdmblhpOUI3elptMndEdDRVMmdRYXQ3ZjB0NThpdzQ0bzMtWUhxNkRJNGtRaXJnb3p6RW03ekRpV0FKb0w4TFR0QWwyOXp6RXJjZFFzdjI5ZkJybmdIVUdOc25hR3p3?oc=5)
+
+---
 
 ### [2型糖尿病がアルツハイマー病のリスク増大と関連](https://news.google.com/rss/articles/CBMia0FVX3lxTE9KUGRSbDRkWW9acUdCd25Kd3NyLXZRRGVGOXliUW5UdVM1bF9lVzh5bUZOZEJCdEtuM0EzM0RsSjRnY0FmVVVCUWVHa3czdkNDam1qUlZLVjVJR2ZvX0JweTFNQXozQ0xsY09n?oc=5)
 
@@ -51,6 +101,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [糖尿病リソースガイド](https://news.google.com/rss/articles/CBMia0FVX3lxTE9KUGRSbDRkWW9acUdCd25Kd3NyLXZRRGVGOXliUW5UdVM1bF9lVzh5bUZOZEJCdEtuM0EzM0RsSjRnY0FmVVVCUWVHa3czdkNDam1qUlZLVjVJR2ZvX0JweTFNQXozQ0xsY09n?oc=5)
+
+---
+
+### [「緩徐進行1型糖尿病」で注意すべき“3大合併症”！『症状』と予防のポイント【医師監修】](https://news.google.com/rss/articles/CBMiX0FVX3lxTE02b1dySXpSaXRBZzZ3dUx0MWFLQ3lnVmM5LTdLTUhZRHFOaVRlaWdtYjZNUnJJMjhGSDhCdmhkMU9CcmNaMjV3V1FFbWV6a2pPZ3ltQ3hEeWNEbkxpaV9N?oc=5)
+
+2026-12-07 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE02b1dySXpSaXRBZzZ3dUx0MWFLQ3lnVmM5LTdLTUhZRHFOaVRlaWdtYjZNUnJJMjhGSDhCdmhkMU9CcmNaMjV3V1FFbWV6a2pPZ3ltQ3hEeWNEbkxpaV9N?oc=5)
 
 ---
 
@@ -71,6 +131,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">対応：「変形性関節症」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxOd1JOM3JnR1JjNDdjUHh1OENhT3dzYTdTb1phZmVtRW82MFZTbTk5OGhCaUVhdm9xM1V6TFdxOXBiUE12a1V5Q0dERXdFcURra05teGVKWlNVMmFDcWdlVmlzLVA4X0ZnU3FGZFdTWUQwNzJTaFZwUWpFMzhNcXZPTDFOUU9FRjRiQ01KY3o2c0x2bFp4b2NnaUZnNEtSTHpvZ2c?oc=5)
+
+---
+
+### [音声によるうつ病スクリーニング、質問票次第で性能が変わる？ - The Medical AI Times](https://news.google.com/rss/articles/CBMiUEFVX3lxTE51dldaNWswSmlmUkJlSmZRWDYydXQ5U1k0VnRnYUhYRmQ5VG93Nm9yektLNjFMYjZqUzM4dHEyYnFUcEllN0lvTU5JaE94SVhP?oc=5)
+
+2026-12-07 <span class="news-indication-tag">うつ病</span>
+
+<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
+
+出典: [The Medical AI Times](https://news.google.com/rss/articles/CBMiUEFVX3lxTE51dldaNWswSmlmUkJlSmZRWDYydXQ5U1k0VnRnYUhYRmQ5VG93Nm9yektLNjFMYjZqUzM4dHEyYnFUcEllN0lvTU5JaE94SVhP?oc=5)
 
 ---
 
@@ -201,6 +271,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">対応：「強迫性障害」→ 予測適応症「obsessive-compulsive disorder」（L5）</span>
 
 出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBqS25wNzI1aWtOMWF5a1RiYTNlczc5NEVLVHdiOGxveDBhWGxrOXRZVHYyb25GREVVb2x3X2FMRzU2ZEtHUUw1djFfR2psWWptRHJycnNodzc5SU8wN3JBZ1JUaXBGVGNPQVg5R2tn?oc=5)
+
+---
+
+### [プレスリリース：糖尿病眼手帳をスマートフォンアプリ化（PR TIMES）](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Gd2x0TmdUeTVyUktOMWd1aXF1RWE1enVOLUVBVU9obE0tc3k2TmwyQTFFV0dqTnI2aGRIdHhqWEU0N3cyaUIzWG43UHFMVjA5SjVxRlRqamZCVUF2U0ZWVmFoSFljZEo5?oc=5)
+
+2026-12-02 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [毎日新聞](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Gd2x0TmdUeTVyUktOMWd1aXF1RWE1enVOLUVBVU9obE0tc3k2TmwyQTFFV0dqTnI2aGRIdHhqWEU0N3cyaUIzWG43UHFMVjA5SjVxRlRqamZCVUF2U0ZWVmFoSFljZEo5?oc=5)
 
 ---
 

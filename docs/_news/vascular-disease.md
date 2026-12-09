@@ -3,9 +3,9 @@ layout: default
 title: "血管疾患 (vascular disease) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "血管疾患 (vascular disease) に関する健康ニュース。ニュース 4 件、関連医薬品 1 件。"
+description: "血管疾患 (vascular disease) に関する健康ニュース。ニュース 6 件、関連医薬品 1 件。"
 permalink: /news/vascular-disease/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-09
 ---
 
 # 血管疾患 (vascular disease) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="血管疾患 (vascular disease) に関するニュースは？">
-<strong>血管疾患 (vascular disease)</strong> には現在 <strong>4 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>血管疾患 (vascular disease)</strong> には現在 <strong>6 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ last_modified_at: 2026-12-07
 </ul>
 </div>
 
-## 関連ニュース（4 件）
+## 関連ニュース（6 件）
+
+### [ザライ省：100人以上の医師が、心血管疾患の治療スキル向上を目的とした高度な研修を受けている。](https://news.google.com/rss/articles/CBMinwFBVV95cUxOcEJUc0EyVmk3SkNCZnduTHpvdVVOS25uS21TY1ZqWHFvWURUTmpWLUdRZ3pLVlVfVUdyRE1fZmRnazhsSS1faGdobnVJWjJ6d2hXOUZYQVZENzFJY05Oa1R6M25lQ2dOR0VLMkVOYjRiWFpaZHNkb2hlR2xnMHZoMm1xWW5oTEp6LU4zbTJoQW5VR3VrTUlWemFNaFJKYWs?oc=5)
+
+2026-12-09
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOcEJUc0EyVmk3SkNCZnduTHpvdVVOS25uS21TY1ZqWHFvWURUTmpWLUdRZ3pLVlVfVUdyRE1fZmRnazhsSS1faGdobnVJWjJ6d2hXOUZYQVZENzFJY05Oa1R6M25lQ2dOR0VLMkVOYjRiWFpaZHNkb2hlR2xnMHZoMm1xWW5oTEp6LU4zbTJoQW5VR3VrTUlWemFNaFJKYWs?oc=5)
+
+---
+
+### [心血管疾患を予防するために、起床後に避けるべき5つのこと。](https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ1RqUy1GbVVhQmNlUE1kd01jSUlubjRWWlRwdU9lb3NwT2dWbkxEb0JEc2R1ckphQi00Ml9QUmFJZGdaQk1SSzFSS2xFWk5CVkJCYkFCcFdiUGYzLXdpNnYxb0hQZHd0bmVYUXJEc0MxZWEtc1dDNTREcTFfc2FHUEpDbDk?oc=5)
+
+2026-12-08
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ1RqUy1GbVVhQmNlUE1kd01jSUlubjRWWlRwdU9lb3NwT2dWbkxEb0JEc2R1ckphQi00Ml9QUmFJZGdaQk1SSzFSS2xFWk5CVkJCYkFCcFdiUGYzLXdpNnYxb0hQZHd0bmVYUXJEc0MxZWEtc1dDNTREcTFfc2FHUEpDbDk?oc=5)
+
+---
 
 ### [和食習慣で心血管死亡リスク14％低く 4.8万人を19年追跡(Science Portal)](https://news.yahoo.co.jp/articles/c8db42afa3a9da8cbcb2635c99f70d237f6ebc9c?source=rss)
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "不眠症 (insomnia) 関連ニュース"
+title: "睡眠障害 (insomnia) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "不眠症 (insomnia) に関する健康ニュース。ニュース 12 件、関連医薬品 10 件。"
+description: "睡眠障害 (insomnia) に関する健康ニュース。ニュース 14 件、関連医薬品 10 件。"
 permalink: /news/insomnia/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
-# 不眠症 (insomnia) 関連ニュース
+# 睡眠障害 (insomnia) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="不眠症 (insomnia) に関するニュースは？">
-<strong>不眠症 (insomnia)</strong> には現在 <strong>12 件</strong>の関連ニュースと 10 件の関連医薬品があります。
+<p class="key-answer" data-question="睡眠障害 (insomnia) に関するニュースは？">
+<strong>睡眠障害 (insomnia)</strong> には現在 <strong>14 件</strong>の関連ニュースと 10 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「不眠症」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「睡眠障害」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -46,7 +46,23 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 関連ニュース（12 件）
+## 関連ニュース（14 件）
+
+### [睡眠障害に挑む武田薬品、「抑えられない眠気」との闘いに光明－待望の新薬で巨大市場開くか](https://news.google.com/rss/articles/CBMid0FVX3lxTFBwb2pSOGV6aURhRExxNHVmNlNJT244UnFpcE9vMVRMNUszMl9iNjFsVUxLZWxsdFJlMXFYaGlYYjloaTRLcVZqOUVabUR6bXVfeko0UXlCd0UzcDVxaWtFWWNTUV81blc3a21BbjRlQkdybkFYMllv?oc=5)
+
+2026-12-07
+
+出典: [Bloomberg.com](https://news.google.com/rss/articles/CBMid0FVX3lxTFBwb2pSOGV6aURhRExxNHVmNlNJT244UnFpcE9vMVRMNUszMl9iNjFsVUxLZWxsdFJlMXFYaGlYYjloaTRLcVZqOUVabUR6bXVfeko0UXlCd0UzcDVxaWtFWWNTUV81blc3a21BbjRlQkdybkFYMllv?oc=5)
+
+---
+
+### [認知行動療法が保険適用、「睡眠障害」標榜でアクセス向上へ](https://news.google.com/rss/articles/CBMif0FVX3lxTFBISUQxR2JZY0dpdURDdEhZNzQ5cWxUZ01FQ3kzUHpHMnk1SGpza3JKUVI3b2tSbTBKYnJDX3Bjb2dxWkNqekZYQjg1SG9qREVZdVlQeVRuSUFWUTNnbklMTlZQd2EtSG9Kdm9yZXhhOGdtTXNMamNBUGFrc3liVGc?oc=5)
+
+2026-12-07
+
+出典: [日経メディカル](https://news.google.com/rss/articles/CBMif0FVX3lxTFBISUQxR2JZY0dpdURDdEhZNzQ5cWxUZ01FQ3kzUHpHMnk1SGpza3JKUVI3b2tSbTBKYnJDX3Bjb2dxWkNqekZYQjg1SG9qREVZdVlQeVRuSUFWUTNnbklMTlZQd2EtSG9Kdm9yZXhhOGdtTXNMamNBUGFrc3liVGc?oc=5)
+
+---
 
 ### [不眠症 (@p8fe25p7u16j0g9) on X](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1XdHpQeTBXRnd1VVVuTk0xNVdxX2NKbmtCZnc2MkxUMWtCekppSm5GU1E2QU9HdDdtMEFN?oc=5)
 

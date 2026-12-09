@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "マイスリー錠１０ｍｇ（選） に関する健康ニュース。予測適応症 2 件。"
 permalink: /news/zolpidem/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
 # マイスリー錠１０ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="マイスリー錠１０ｍｇ（選） に関するニュースは？">
-<strong>マイスリー錠１０ｍｇ（選）</strong> には現在 <strong>22 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
+<strong>マイスリー錠１０ｍｇ（選）</strong> には現在 <strong>32 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,107 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/zolpidem/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（22 件）
+## 関連ニュース（32 件）
+
+### [陸自射撃場で3人が死傷した発砲事件の裁判 犯行時の被告に“統合失調症の前兆” 起訴後に精神鑑定した医師が証言 - Excite エキサイト](https://news.google.com/rss/articles/CBMic0FVX3lxTE1qLXNTeHdTZzhJLTQ0UDcwbURYcTVHMVd3azhrM0hfYnRybmpzUWZGM1FDd2ZVY3l6NTRZdU9GeDI3eUFhTzI5QndFVVpWYnJTMEhFa1ZBYzhta2RweWp3cFM5ODFGYXUzM2tzOWt2ZTBlNGM?oc=5)
+
+2026-12-09 <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
+
+出典: [Excite エキサイト](https://news.google.com/rss/articles/CBMic0FVX3lxTE1qLXNTeHdTZzhJLTQ0UDcwbURYcTVHMVd3azhrM0hfYnRybmpzUWZGM1FDd2ZVY3l6NTRZdU9GeDI3eUFhTzI5QndFVVpWYnJTMEhFa1ZBYzhta2RweWp3cFM5ODFGYXUzM2tzOWt2ZTBlNGM?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNWGtFSG56a3JtbVhaQjhVakR1c1Jud0JxYmR6anZrTlVKNXVSOFFuUHM4empQc2FicGN3dnZZYm8yUkU3OW5UdTNkSl9RUTMxSUJJREJkeEQ2RW4wMEMyUDI2eTlJb1F1T01XNWVTNTBFeEItaG9EeXBHVjQxREpsNFVqdGlGLWpVOE9xbVlR?oc=5)
+
+---
+
+### [画像52 / 55＞統合失調症の〝患者の部屋〟をイベントで再現！無気力、無関心ですさんだ生活を没入体験](https://news.google.com/rss/articles/CBMibkFVX3lxTE9kWVFuWkw5UjFkSDNqREZUU0V4R3BTbWdoWW9WNGhLTWhBaGZXYzRVMDVUc1RFeXZ3Y2VZYWZhZDBhUWtWYjFwdlphVlhyWElQTUNHaU42dERVdmpEMkkzMUZOSEJuQ2did0tWeWF3?oc=5)
+
+2026-12-09 <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9kWVFuWkw5UjFkSDNqREZUU0V4R3BTbWdoWW9WNGhLTWhBaGZXYzRVMDVUc1RFeXZ3Y2VZYWZhZDBhUWtWYjFwdlphVlhyWElQTUNHaU42dERVdmpEMkkzMUZOSEJuQ2did0tWeWF3?oc=5)
+
+---
+
+### [【岡山大学】大規模データを用いて統合失調症患者さんの肺がん治療の受療率を明らかに～特に、抗がん剤治療を受ける人が少ないことを確認～ - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE55V2p3Um9SaWRsdE1vbW9zb0Y2LTRLUGJhT0VxbXZjNDlnaDBtal9yNWM3TjU3MTBnX0lWQnpmdUxXbnVFbkEtLTNGaDBDRXRCWUxtX1lVS0RDNlB1SEFZT2dCZnk4d084bmc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肺がん</span> <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
+
+出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE55V2p3Um9SaWRsdE1vbW9zb0Y2LTRLUGJhT0VxbXZjNDlnaDBtal9yNWM3TjU3MTBnX0lWQnpmdUxXbnVFbkEtLTNGaDBDRXRCWUxtX1lVS0RDNlB1SEFZT2dCZnk4d084bmc?oc=5)
+
+---
+
+### [マヨネーズはうつ病のリスク因子か？｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OdVhnOHM4Z2pRTnMzMVhZMzRjYm9scl9RQ3RYbHVDZ1doLWgwQlVrc09QdGhFc3c2WjYzTU5ycHZUOGh6QkhqOXFhS1RpZlk4SzlmOXlVdEI2TXJoMm9r?oc=5)
+
+2026-12-09 <span class="news-indication-tag">うつ病</span>
+
+<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OdVhnOHM4Z2pRTnMzMVhZMzRjYm9scl9RQ3RYbHVDZ1doLWgwQlVrc09QdGhFc3c2WjYzTU5ycHZUOGh6QkhqOXFhS1RpZlk4SzlmOXlVdEI2TXJoMm9r?oc=5)
+
+---
+
+### [画像39 / 53＞「統合失調症患者に起きているかもしれない世界」とは？幻覚と妄想に苦しむ〝患者の部屋〟をイベントで再現](https://news.google.com/rss/articles/CBMibkFVX3lxTE1zSDI0dWVZM1dINkFqU0hRMngyczdTdC1ROXptRXprMXM3TEYxVGZrSDFmYUdxN2VEcXQySVcwbksxQWx0OURNNWx0LXNNTGEwcXhnbjFxbFF0N1ZzMHVkaWpHb1NRNUdvWGpQdkF3?oc=5)
+
+2026-12-08 <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1zSDI0dWVZM1dINkFqU0hRMngyczdTdC1ROXptRXprMXM3TEYxVGZrSDFmYUdxN2VEcXQySVcwbksxQWx0OURNNWx0LXNNTGEwcXhnbjFxbFF0N1ZzMHVkaWpHb1NRNUdvWGpQdkF3?oc=5)
+
+---
+
+### [画像24 / 32＞「統合失調症患者に起きているかもしれない世界」を追体験できる完全没入型イベントが、2024年10/12～14に東京タワーで開催](https://news.google.com/rss/articles/CBMibkFVX3lxTFBpdlVTQWJnZkdWb0FIUDBFSENGazlWSWtzbXc2d20tRDNENlFOSEpLMUIySlpHMzladnkweU4yTU9RN1dXMmY2cjNYZjBjNjJTVkU2VVJuNWZNUGc3ajFCQTF3Ti1fTXByTjhMdzhn?oc=5)
+
+2026-12-08 <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBpdlVTQWJnZkdWb0FIUDBFSENGazlWSWtzbXc2d20tRDNENlFOSEpLMUIySlpHMzladnkweU4yTU9RN1dXMmY2cjNYZjBjNjJTVkU2VVJuNWZNUGc3ajFCQTF3Ti1fTXByTjhMdzhn?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE14YTJZSEMtbFlWaTFUd1BPNkpRZzY5S1Jqb1pHWXc0cmpHSldWaW11ZmxjNzl5X042aTVUTjg3LUtJYUdfZXkyRVZ6b0g1RTlrRU9NTml4V3hjdzJXeXZVTTNTMmIyTDBlMFhzQ3hn?oc=5)
+
+---
+
+### [Thought Leaders総説：髄液中のエネルギー代謝酵素と投与2週時点の治療反応を組み合わせ、治療抵抗性統合失調症の早期把握をめざす](https://news.google.com/rss/articles/CBMidEFVX3lxTE9XNjlfeUkzMDA2eElnbnZqN3hldnc3UlpmV09BbWxKZGROTlVnT3JqTWlYQjFZaFRpRWNuZndpVl9na0o1NWxTZFNQamdtYXNBaWR2QkxzZEtmVnFlMkM5NFpqVHpnRzNDVlZOOFp6Y0ZBNGVV?oc=5)
+
+2026-12-08 <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
+
+出典: [EurekAlert!](https://news.google.com/rss/articles/CBMidEFVX3lxTE9XNjlfeUkzMDA2eElnbnZqN3hldnc3UlpmV09BbWxKZGROTlVnT3JqTWlYQjFZaFRpRWNuZndpVl9na0o1NWxTZFNQamdtYXNBaWR2QkxzZEtmVnFlMkM5NFpqVHpnRzNDVlZOOFp6Y0ZBNGVV?oc=5)
+
+---
+
+### [睡眠障害に挑む武田薬品、「抑えられない眠気」との闘いに光明－待望の新薬で巨大市場開くか](https://news.google.com/rss/articles/CBMid0FVX3lxTFBwb2pSOGV6aURhRExxNHVmNlNJT244UnFpcE9vMVRMNUszMl9iNjFsVUxLZWxsdFJlMXFYaGlYYjloaTRLcVZqOUVabUR6bXVfeko0UXlCd0UzcDVxaWtFWWNTUV81blc3a21BbjRlQkdybkFYMllv?oc=5)
+
+2026-12-07 <span class="news-indication-tag">睡眠障害</span>
+
+<span class="news-basis">対応：「睡眠障害」→ 既存の適応症</span>
+
+出典: [Bloomberg.com](https://news.google.com/rss/articles/CBMid0FVX3lxTFBwb2pSOGV6aURhRExxNHVmNlNJT244UnFpcE9vMVRMNUszMl9iNjFsVUxLZWxsdFJlMXFYaGlYYjloaTRLcVZqOUVabUR6bXVfeko0UXlCd0UzcDVxaWtFWWNTUV81blc3a21BbjRlQkdybkFYMllv?oc=5)
+
+---
+
+### [認知行動療法が保険適用、「睡眠障害」標榜でアクセス向上へ](https://news.google.com/rss/articles/CBMif0FVX3lxTFBISUQxR2JZY0dpdURDdEhZNzQ5cWxUZ01FQ3kzUHpHMnk1SGpza3JKUVI3b2tSbTBKYnJDX3Bjb2dxWkNqekZYQjg1SG9qREVZdVlQeVRuSUFWUTNnbklMTlZQd2EtSG9Kdm9yZXhhOGdtTXNMamNBUGFrc3liVGc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">睡眠障害</span>
+
+<span class="news-basis">対応：「睡眠障害」→ 既存の適応症</span>
+
+出典: [日経メディカル](https://news.google.com/rss/articles/CBMif0FVX3lxTFBISUQxR2JZY0dpdURDdEhZNzQ5cWxUZ01FQ3kzUHpHMnk1SGpza3JKUVI3b2tSbTBKYnJDX3Bjb2dxWkNqekZYQjg1SG9qREVZdVlQeVRuSUFWUTNnbklMTlZQd2EtSG9Kdm9yZXhhOGdtTXNMamNBUGFrc3liVGc?oc=5)
+
+---
+
+### [音声によるうつ病スクリーニング、質問票次第で性能が変わる？ - The Medical AI Times](https://news.google.com/rss/articles/CBMiUEFVX3lxTE51dldaNWswSmlmUkJlSmZRWDYydXQ5U1k0VnRnYUhYRmQ5VG93Nm9yektLNjFMYjZqUzM4dHEyYnFUcEllN0lvTU5JaE94SVhP?oc=5)
+
+2026-12-07 <span class="news-indication-tag">うつ病</span>
+
+<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
+
+出典: [The Medical AI Times](https://news.google.com/rss/articles/CBMiUEFVX3lxTE51dldaNWswSmlmUkJlSmZRWDYydXQ5U1k0VnRnYUhYRmQ5VG93Nm9yektLNjFMYjZqUzM4dHEyYnFUcEllN0lvTU5JaE94SVhP?oc=5)
+
+---
 
 ### [不眠症 (@p8fe25p7u16j0g9) on X](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1XdHpQeTBXRnd1VVVuTk0xNVdxX2NKbmtCZnc2MkxUMWtCekppSm5GU1E2QU9HdDdtMEFN?oc=5)
 

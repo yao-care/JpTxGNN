@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "インフルエンザ (influenza) に関する健康ニュース。ニュース 50 件、関連医薬品 1 件。"
 permalink: /news/influenza/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # インフルエンザ (influenza) 関連ニュース
@@ -31,6 +31,30 @@ last_modified_at: 2026-12-08
 </div>
 
 ## 関連ニュース（50 件）
+
+### [インフルエンザA型の症例が増加しています。合併症のリスクに注意してください。](https://news.google.com/rss/articles/CBMieEFVX3lxTFBGNTdGWGVvUVRNWERhUlBpS3YwOER0OWwwUTg0TVV0S2I4akcxTldDYUc0dURDelJzUERrdFlBaGMxMS0tWkRlb3JMakxyWHB3QVhTZFM2bnJmTTRWSVNtUC0wd3FiU1l6VjRHcWJZQ0lLQ2xic2ZLbw?oc=5)
+
+2026-12-09
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTFBGNTdGWGVvUVRNWERhUlBpS3YwOER0OWwwUTg0TVV0S2I4akcxTldDYUc0dURDelJzUERrdFlBaGMxMS0tWkRlb3JMakxyWHB3QVhTZFM2bnJmTTRWSVNtUC0wd3FiU1l6VjRHcWJZQ0lLQ2xic2ZLbw?oc=5)
+
+---
+
+### [インフルエンザ流行「マスク着用を」若年者でも肺炎リスク　医師に聞く今シーズン《A型》の特徴と予防策(FNNプライムオンライン)](https://news.yahoo.co.jp/articles/973d9a1cb9d051459f552db46fd3e7da9d1f2e32?source=rss)
+
+2026-12-09
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/973d9a1cb9d051459f552db46fd3e7da9d1f2e32?source=rss)
+
+---
+
+### [感染症に負けないカラダとココロ＝日常ケア編　インフル予防接種、早めに済ませよう｜四国新聞WEB朝刊](https://news.google.com/rss/articles/CBMid0FVX3lxTE43VzJ5bG1tamtUMklvME9IblczdlctSlllbFhLUXdEdnFyWHVFLTltU09NblNvbDNTYXFzRTJSaW5hM01vWU5GRkVFbWl5TWJZV3FfdkY5LWlEQXRUdV84TmozQ0t0Uk0zU0xkWUFub0diVzVWRG5V0gF8QVVfeXFMUEJvRXVkOExROUV2LTRyOUtwUm9Mb3lXSWZsS0ZSWGJLd0g1TkJWNFB3RXJHSHFpU1NfY1lmbGNSMEhUZEQ1WDVrX2NDN1RzUTQ0eENIMFFJNW5aOHNuY1QweWNJaFpFVnVneDhoTFZaaVVIX09Kb1hWbWFzOA?oc=5)
+
+2026-12-08
+
+出典: [四国新聞](https://news.google.com/rss/articles/CBMid0FVX3lxTE43VzJ5bG1tamtUMklvME9IblczdlctSlllbFhLUXdEdnFyWHVFLTltU09NblNvbDNTYXFzRTJSaW5hM01vWU5GRkVFbWl5TWJZV3FfdkY5LWlEQXRUdV84TmozQ0t0Uk0zU0xkWUFub0diVzVWRG5V0gF8QVVfeXFMUEJvRXVkOExROUV2LTRyOUtwUm9Mb3lXSWZsS0ZSWGJLd0g1TkJWNFB3RXJHSHFpU1NfY1lmbGNSMEhUZEQ1WDVrX2NDN1RzUTQ0eENIMFFJNW5aOHNuY1QweWNJaFpFVnVneDhoTFZaaVVIX09Kb1hWbWFzOA?oc=5)
+
+---
 
 ### [感染症に負けないカラダとココロ＝日常ケア編　感染症流行続く対策徹底しよう｜四国新聞WEB朝刊](https://news.google.com/rss/articles/CBMid0FVX3lxTE1jYXZuN3ZKal9vbFpVUGJhalZtN0ZqMHZ1VVo2WXlIQUFRbmZPbVZYRksxYTFfZlk4aE1aQTBmVXZnRHNUSXdoeHRPVGJDMzluWDRnVm5CR1l5R3FiNmxvVWdzbldYVTJkcmJMWmdja1cybE5lUGVn0gF8QVVfeXFMTTZLS210cjA1ZGVUaS1tNVY4MUpmcnJ0U1o0WjFxMUtKRV9JcnJvQ2pvVXdIeUl5Umpna19mT04tSFRzRTR1Z0g1VXd2X3dlaTB5Qm0xMjY2NVRBWmtqU0xFNHRDd3pkV0J2Ukt2dXcwQ2NSUF9SYjBiRlZJYw?oc=5)
 
@@ -405,30 +429,6 @@ last_modified_at: 2026-12-08
 2026-11-20
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1ISS1GZ1FsTmZfdkJ6cFdSV2RrbC1KdFI3Y1dGcXBFdFJ1cUNUdXZzeEUtUFE2eE96dVNKaWhkR0VXV2J4RnNxay14UmJlMVZzbXh1cWF4dUloem14WHhLS2I2M2NpMUItUmE5UXJFa3JyUUJ5Q0dLSzctYVFpTWc?oc=5)
-
----
-
-### [小児および成人におけるRSウイルス感染症、インフルエンザ、肺炎、その他の呼吸器疾患を予防します。](https://news.google.com/rss/articles/CBMilAFBVV95cUxQVG5rckJMcWU5Q3RiMVQ1YWlnQkxJemVKVGtOZC1ucWljSUo3VjNnalJITmdwNngyczJQV2k5WXdmSEExM0N5RzlYV1liU0dKaTRTeUJ6R2ttekpaTU9fWUVTVmc4NWtBWHQzUEozWmFqdW9GV1NlZVZwU0tBS01HNnhSaVZhNUkxcVpPcTdiZzlwSmRk?oc=5)
-
-2026-11-20
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxQVG5rckJMcWU5Q3RiMVQ1YWlnQkxJemVKVGtOZC1ucWljSUo3VjNnalJITmdwNngyczJQV2k5WXdmSEExM0N5RzlYV1liU0dKaTRTeUJ6R2ttekpaTU9fWUVTVmc4NWtBWHQzUEozWmFqdW9GV1NlZVZwU0tBS01HNnhSaVZhNUkxcVpPcTdiZzlwSmRk?oc=5)
-
----
-
-### [なぜ学級閉鎖にするの？ インフルエンザ広げないため 症状なくうつすことも せきエチケット大事](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1EVV9LMGJCaE0xUmoteXEzYlo1ZGFCNGRJNlVJNmdWdG1nQXF2UHNYZXEwa1p4MERwVi1EZHVwMGZuTjhEb19aRnJLc1RCa1VKLTh2MDBsX3dhZw?oc=5)
-
-2026-11-19
-
-出典: [北海道新聞デジタル](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1EVV9LMGJCaE0xUmoteXEzYlo1ZGFCNGRJNlVJNmdWdG1nQXF2UHNYZXEwa1p4MERwVi1EZHVwMGZuTjhEb19aRnJLc1RCa1VKLTh2MDBsX3dhZw?oc=5)
-
----
-
-### [2026年シーズン2例目の鳥インフルエンザ 由利本荘市でマガモが感染 秋田県](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ZZnlPeGUybE44ZFhCVXdhTW9hT1VTRi1LWmpaY3RsN05OUnUwaG9LOE5iYUx2UndUZG5Eb2pYemdGeDhWVXd0MzdpRkJfUQ?oc=5)
-
-2026-11-19
-
-出典: [FNNプライムオンライン](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ZZnlPeGUybE44ZFhCVXdhTW9hT1VTRi1LWmpaY3RsN05OUnUwaG9LOE5iYUx2UndUZG5Eb2pYemdGeDhWVXd0MzdpRkJfUQ?oc=5)
 
 ---
 

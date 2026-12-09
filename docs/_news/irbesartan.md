@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Irbesartan に関する健康ニュース。予測適応症 3 件。"
 permalink: /news/irbesartan/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-09
 ---
 
 # Irbesartan 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Irbesartan に関するニュースは？">
-<strong>Irbesartan</strong> には現在 <strong>8 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
+<strong>Irbesartan</strong> には現在 <strong>9 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/irbesartan/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（8 件）
+## 関連ニュース（9 件）
+
+### [遠隔医療のMaven Clinic、不妊支援AIを拡充し妊娠中の高血圧管理を強化 - AT PARTNERS](https://news.google.com/rss/articles/CBMicEFVX3lxTE4tTE9KRUt1X1FqYlpFQWpFU2R0bFBrdGN0TkZ2Nk53X1o0VmdLRkMyeWVoYlBCSXo5UERXZnNOMXVKNWhES3RwVXJ3cC1DQVdOWTZGeE9UaUlIMl9ZVVltMHlVeG5DZVRVMktDVDdLanI?oc=5)
+
+2026-12-09 <span class="news-indication-tag">高血圧</span>
+
+<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
+
+出典: [AT PARTNERS](https://news.google.com/rss/articles/CBMicEFVX3lxTE4tTE9KRUt1X1FqYlpFQWpFU2R0bFBrdGN0TkZ2Nk53X1o0VmdLRkMyeWVoYlBCSXo5UERXZnNOMXVKNWhES3RwVXJ3cC1DQVdOWTZGeE9UaUlIMl9ZVVltMHlVeG5DZVRVMktDVDdLanI?oc=5)
+
+---
 
 ### [腰痛と高血圧症が最多 症状と通院で基礎調査](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rWm1BU1RMbzhDTW9pc294SU9ub1prOWNlOU1sai03S25KY1pnQk9xd0N5emh4c29NeGR0Yy04UnliaFp2UGowVEY1bw?oc=5)
 

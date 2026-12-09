@@ -3,9 +3,9 @@ layout: default
 title: "うつ病 (depression) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "うつ病 (depression) に関する健康ニュース。ニュース 4 件、関連医薬品 11 件。"
+description: "うつ病 (depression) に関する健康ニュース。ニュース 6 件、関連医薬品 11 件。"
 permalink: /news/depression/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
 # うつ病 (depression) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="うつ病 (depression) に関するニュースは？">
-<strong>うつ病 (depression)</strong> には現在 <strong>4 件</strong>の関連ニュースと 11 件の関連医薬品があります。
+<strong>うつ病 (depression)</strong> には現在 <strong>6 件</strong>の関連ニュースと 11 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,23 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 関連ニュース（4 件）
+## 関連ニュース（6 件）
+
+### [マヨネーズはうつ病のリスク因子か？｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OdVhnOHM4Z2pRTnMzMVhZMzRjYm9scl9RQ3RYbHVDZ1doLWgwQlVrc09QdGhFc3c2WjYzTU5ycHZUOGh6QkhqOXFhS1RpZlk4SzlmOXlVdEI2TXJoMm9r?oc=5)
+
+2026-12-09
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OdVhnOHM4Z2pRTnMzMVhZMzRjYm9scl9RQ3RYbHVDZ1doLWgwQlVrc09QdGhFc3c2WjYzTU5ycHZUOGh6QkhqOXFhS1RpZlk4SzlmOXlVdEI2TXJoMm9r?oc=5)
+
+---
+
+### [音声によるうつ病スクリーニング、質問票次第で性能が変わる？ - The Medical AI Times](https://news.google.com/rss/articles/CBMiUEFVX3lxTE51dldaNWswSmlmUkJlSmZRWDYydXQ5U1k0VnRnYUhYRmQ5VG93Nm9yektLNjFMYjZqUzM4dHEyYnFUcEllN0lvTU5JaE94SVhP?oc=5)
+
+2026-12-07
+
+出典: [The Medical AI Times](https://news.google.com/rss/articles/CBMiUEFVX3lxTE51dldaNWswSmlmUkJlSmZRWDYydXQ5U1k0VnRnYUhYRmQ5VG93Nm9yektLNjFMYjZqUzM4dHEyYnFUcEllN0lvTU5JaE94SVhP?oc=5)
+
+---
 
 ### [「発達障害」なのにうつ病と診断…大人になって二次障害を招く“重ね着症候群”の恐ろしさとは(オトナンサー)](https://news.yahoo.co.jp/articles/7701c5b6ab93dd476eead34e664832b741a34b67?source=rss)
 

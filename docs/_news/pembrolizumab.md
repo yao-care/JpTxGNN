@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Pembrolizumab に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/pembrolizumab/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Pembrolizumab 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Pembrolizumab に関するニュースは？">
-<strong>Pembrolizumab</strong> には現在 <strong>23 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>Pembrolizumab</strong> には現在 <strong>24 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/pembrolizumab/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（23 件）
+## 関連ニュース（24 件）
+
+### [【岡山大学】大規模データを用いて統合失調症患者さんの肺がん治療の受療率を明らかに～特に、抗がん剤治療を受ける人が少ないことを確認～ - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE55V2p3Um9SaWRsdE1vbW9zb0Y2LTRLUGJhT0VxbXZjNDlnaDBtal9yNWM3TjU3MTBnX0lWQnpmdUxXbnVFbkEtLTNGaDBDRXRCWUxtX1lVS0RDNlB1SEFZT2dCZnk4d084bmc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肺がん</span> <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
+
+出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE55V2p3Um9SaWRsdE1vbW9zb0Y2LTRLUGJhT0VxbXZjNDlnaDBtal9yNWM3TjU3MTBnX0lWQnpmdUxXbnVFbkEtLTNGaDBDRXRCWUxtX1lVS0RDNlB1SEFZT2dCZnk4d084bmc?oc=5)
+
+---
 
 ### [指にできた、痛みも痒みもない病変から皮膚がんが発見された。](https://news.google.com/rss/articles/CBMilwFBVV95cUxPaFU5aDJnZFFFYzlNcFhQUjFRakhkN2dWSGsxdnQyVUQ2ZkN5TlBCUmdXeUNCalFsUkpHSkozMVVFLTdOM0hJVUZpOTdaSXlONkxSd09WdmtiZldnbmV2dkNfQzdwS3pHSHJkQ1hfeldXR1JvTE40NEJjYjRpbG51bktGcjFQUGJScE5pOHJLUkdndFpYRjFj?oc=5)
 

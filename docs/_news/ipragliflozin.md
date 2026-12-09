@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Ipragliflozin に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/ipragliflozin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Ipragliflozin 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Ipragliflozin に関するニュースは？">
-<strong>Ipragliflozin</strong> には現在 <strong>22 件</strong>の関連ニュースがあり、予測適応症は 7 件です。
+<strong>Ipragliflozin</strong> には現在 <strong>28 件</strong>の関連ニュースがあり、予測適応症は 7 件です。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,47 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/ipragliflozin/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（22 件）
+## 関連ニュース（28 件）
+
+### [ストレスで血糖値が上がるのはなぜ？ 『糖尿病』治療で心の負担にも目を向けたい理由を医師が解説(メディカルドック)](https://news.yahoo.co.jp/articles/139db2f3c7d6dd1cebe20da4920971b552ca28ee?source=rss)
+
+2026-12-09 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/139db2f3c7d6dd1cebe20da4920971b552ca28ee?source=rss)
+
+---
+
+### [内分泌疾患および糖尿病の治療能力を向上させる。](https://news.google.com/rss/articles/CBMijAFBVV95cUxOT0Y3U1VRc1NkUElENXBHYU5SeWhBV2hpRnU0aWJRRGpVWW9VaWlUMmhIa2JBei1kSnkwdWRBb2Z4ejI4Z1pDSjVRajltQXFHdW5JNlZYeW85anNabklVUEtlakhITjdxcWVhRkNpUjBXM0VPbjF1TWZidDVmbi1LVHRWY29ETFBJanJVLQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxOT0Y3U1VRc1NkUElENXBHYU5SeWhBV2hpRnU0aWJRRGpVWW9VaWlUMmhIa2JBei1kSnkwdWRBb2Z4ejI4Z1pDSjVRajltQXFHdW5JNlZYeW85anNabklVUEtlakhITjdxcWVhRkNpUjBXM0VPbjF1TWZidDVmbi1LVHRWY29ETFBJanJVLQ?oc=5)
+
+---
+
+### [急性発症1型糖尿病で部分寛解が長期持続する患者の特徴とは？ 日本人1型糖尿病データベース研究で予測因子が示唆](https://news.google.com/rss/articles/CBMia0FVX3lxTFBUZWRjOW4tVnJ0aWE5OUFIOU16MnlOMndidXp0YkJLY1VDdDYzV1p2eDhXS3VsY01TQmpXeTJFRzlXYS1VZUNaQUsyMnpMcU5LQlRWbFpTaldFaFp6elJiMlZ5bkVCdno0WlhR?oc=5)
+
+2026-12-08 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [糖尿病リソースガイド](https://news.google.com/rss/articles/CBMia0FVX3lxTFBUZWRjOW4tVnJ0aWE5OUFIOU16MnlOMndidXp0YkJLY1VDdDYzV1p2eDhXS3VsY01TQmpXeTJFRzlXYS1VZUNaQUsyMnpMcU5LQlRWbFpTaldFaFp6elJiMlZ5bkVCdno0WlhR?oc=5)
+
+---
+
+### [ヘルシーに見えて実は危険？ 冬に食べ過ぎると“糖尿病リスクを高める”意外な食べ物ワースト3【専門医が解説】（オトナンサー）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZUs1RHdCQjlyMEM4Um9sR0hGU040R3lvR2thZC1OZ0JpTFdmblhpOUI3elptMndEdDRVMmdRYXQ3ZjB0NThpdzQ0bzMtWUhxNkRJNGtRaXJnb3p6RW03ekRpV0FKb0w4TFR0QWwyOXp6RXJjZFFzdjI5ZkJybmdIVUdOc25hR3p3?oc=5)
+
+2026-12-08 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZUs1RHdCQjlyMEM4Um9sR0hGU040R3lvR2thZC1OZ0JpTFdmblhpOUI3elptMndEdDRVMmdRYXQ3ZjB0NThpdzQ0bzMtWUhxNkRJNGtRaXJnb3p6RW03ekRpV0FKb0w4TFR0QWwyOXp6RXJjZFFzdjI5ZkJybmdIVUdOc25hR3p3?oc=5)
+
+---
 
 ### [2型糖尿病がアルツハイマー病のリスク増大と関連](https://news.google.com/rss/articles/CBMia0FVX3lxTE9KUGRSbDRkWW9acUdCd25Kd3NyLXZRRGVGOXliUW5UdVM1bF9lVzh5bUZOZEJCdEtuM0EzM0RsSjRnY0FmVVVCUWVHa3czdkNDam1qUlZLVjVJR2ZvX0JweTFNQXozQ0xsY09n?oc=5)
 
@@ -48,6 +88,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [糖尿病リソースガイド](https://news.google.com/rss/articles/CBMia0FVX3lxTE9KUGRSbDRkWW9acUdCd25Kd3NyLXZRRGVGOXliUW5UdVM1bF9lVzh5bUZOZEJCdEtuM0EzM0RsSjRnY0FmVVVCUWVHa3czdkNDam1qUlZLVjVJR2ZvX0JweTFNQXozQ0xsY09n?oc=5)
+
+---
+
+### [「緩徐進行1型糖尿病」で注意すべき“3大合併症”！『症状』と予防のポイント【医師監修】](https://news.google.com/rss/articles/CBMiX0FVX3lxTE02b1dySXpSaXRBZzZ3dUx0MWFLQ3lnVmM5LTdLTUhZRHFOaVRlaWdtYjZNUnJJMjhGSDhCdmhkMU9CcmNaMjV3V1FFbWV6a2pPZ3ltQ3hEeWNEbkxpaV9N?oc=5)
+
+2026-12-07 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE02b1dySXpSaXRBZzZ3dUx0MWFLQ3lnVmM5LTdLTUhZRHFOaVRlaWdtYjZNUnJJMjhGSDhCdmhkMU9CcmNaMjV3V1FFbWV6a2pPZ3ltQ3hEeWNEbkxpaV9N?oc=5)
 
 ---
 
@@ -98,6 +148,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [糖尿病リソースガイド](https://news.google.com/rss/articles/CBMia0FVX3lxTE84cE9GYTRzX1hwcFpEQnlxVkZqaWxwQ2Uzb19GMUFvWTN2RFpsS1A0bVJMbkFUa3ZDMUVETnJrMEc4WTItV0FqUUFmZ0NCMmVqX0xrSWhpeTgyOThDMUJocWtjaTl4bFB4WjNZ?oc=5)
+
+---
+
+### [プレスリリース：糖尿病眼手帳をスマートフォンアプリ化（PR TIMES）](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Gd2x0TmdUeTVyUktOMWd1aXF1RWE1enVOLUVBVU9obE0tc3k2TmwyQTFFV0dqTnI2aGRIdHhqWEU0N3cyaUIzWG43UHFMVjA5SjVxRlRqamZCVUF2U0ZWVmFoSFljZEo5?oc=5)
+
+2026-12-02 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [毎日新聞](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Gd2x0TmdUeTVyUktOMWd1aXF1RWE1enVOLUVBVU9obE0tc3k2TmwyQTFFV0dqTnI2aGRIdHhqWEU0N3cyaUIzWG43UHFMVjA5SjVxRlRqamZCVUF2U0ZWVmFoSFljZEo5?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ヘモレックス軟膏 に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/hydrocortisone/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-09
 ---
 
 # ヘモレックス軟膏 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="ヘモレックス軟膏 に関するニュースは？">
-<strong>ヘモレックス軟膏</strong> には現在 <strong>23 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>ヘモレックス軟膏</strong> には現在 <strong>24 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-07
 <p><a href="{{ '/drugs/hydrocortisone/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（23 件）
+## 関連ニュース（24 件）
+
+### [COVID-19感染後、積極的な治療を要する自己免疫性炎症性リウマチ性疾患の発症が約2倍に](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HTlRPN3FGVDBJd2lDYjBYdmoxMWlWcFg1bUJ0UzhGRG8wMUFtWks1WW50UFNGN2tnM0FrWkFhc3RoZHJ6SlkzLVdQMGhtTGlmRVJZYmFvX3paV0d2UlBHOUMwTE0wQQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">リウマチ</span>
+
+<span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
+
+出典: [大阪大学](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HTlRPN3FGVDBJd2lDYjBYdmoxMWlWcFg1bUJ0UzhGRG8wMUFtWks1WW50UFNGN2tnM0FrWkFhc3RoZHJ6SlkzLVdQMGhtTGlmRVJZYmFvX3paV0d2UlBHOUMwTE0wQQ?oc=5)
+
+---
 
 ### [円形脱毛症の原因はストレスじゃない!? 髪が突然抜ける本当の理由【眠れなくなるほど面白い 図解 髪の話】](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2ZTVwVE13YWFxLU9KVXYyb09LQkhndV9rc3B2eXJhbUxoZXR5LXZUVWV1RlNYVF82TTU0Z000cTV0ZS1DcU5Kekhvaml1WnQtS2VaTUYxU0FMN1hxRk5J?oc=5)
 

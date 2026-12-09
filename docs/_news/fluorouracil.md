@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Fluorouracil に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/fluorouracil/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Fluorouracil 関連ニュース
@@ -43,6 +43,26 @@ last_modified_at: 2026-12-08
 </div>
 
 ## 関連ニュース（50 件）
+
+### [12月9日の健康ニュース更新：慢性B型肝炎患者における肝臓がんのリスクに関する警告。](https://news.google.com/rss/articles/CBMirgFBVV95cUxQN2gxZjlld1pwLWZyTE9pZ0FwOVo4Z3I3b2xDdHRfU3EwbjRxSXJmdUNzRE10OVlOMWZBMlFzS0paU3h6NGNodGV1azAwMjRGOFI0MzVULUdmRnpHa1pVNTMySERNc202dmdFS3JmQ0ZwTUlWWXBfY0wwWGdydVd0ZnBodVA4RnRZaGd6SDdJcXU4UjA1ZE5qWUVOZFZ4eFdoazl3Q2hHQkVrWlVZN0E?oc=5)
+
+2026-12-09 <span class="news-indication-tag">肝臓がん</span> <span class="news-indication-tag">B型肝炎</span>
+
+<span class="news-basis">対応：「肝臓がん」→ 予測適応症「liver sarcoma」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxQN2gxZjlld1pwLWZyTE9pZ0FwOVo4Z3I3b2xDdHRfU3EwbjRxSXJmdUNzRE10OVlOMWZBMlFzS0paU3h6NGNodGV1azAwMjRGOFI0MzVULUdmRnpHa1pVNTMySERNc202dmdFS3JmQ0ZwTUlWWXBfY0wwWGdydVd0ZnBodVA4RnRZaGd6SDdJcXU4UjA1ZE5qWUVOZFZ4eFdoazl3Q2hHQkVrWlVZN0E?oc=5)
+
+---
+
+### [【岡山大学】大規模データを用いて統合失調症患者さんの肺がん治療の受療率を明らかに～特に、抗がん剤治療を受ける人が少ないことを確認～ - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE55V2p3Um9SaWRsdE1vbW9zb0Y2LTRLUGJhT0VxbXZjNDlnaDBtal9yNWM3TjU3MTBnX0lWQnpmdUxXbnVFbkEtLTNGaDBDRXRCWUxtX1lVS0RDNlB1SEFZT2dCZnk4d084bmc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肺がん</span> <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
+
+出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE55V2p3Um9SaWRsdE1vbW9zb0Y2LTRLUGJhT0VxbXZjNDlnaDBtal9yNWM3TjU3MTBnX0lWQnpmdUxXbnVFbkEtLTNGaDBDRXRCWUxtX1lVS0RDNlB1SEFZT2dCZnk4d084bmc?oc=5)
+
+---
 
 ### [48歳の男性が、多くのベトナム人が犯しがちなよくある間違いが原因で肝臓がんであることが判明した。](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYWJhTnlFM3Q2TmYzSTdQZFRabjF1SkkzSl9LdWd5bDc0THhhZFhnRmVRRExNaGZQOGxxWXU4cklnMWdYNEdFWERfVVpWc04tM2M2bnVhejBzUUJjZzhCaXNxNXlsdkFPNHN2UDZCTWcxbk1RWDQzSm1xaWlPb1lZckVubmVxOTB6Qzhac3ROZ1NKQ3BUZnVtaHdfa01fSTF2QkdVQW5tOXdDZw?oc=5)
 
@@ -521,26 +541,6 @@ last_modified_at: 2026-12-08
 <span class="news-basis">対応：「非小細胞肺がん」→ 既存の適応症</span>
 
 出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1KSHVVNG02S1czcm5HQ3g3bnhFbjRTMGR2ZGpYNGZRTmdpWE5RTWNaREdCY0tTemREZE9La2ZaS2NFWU9qdFllUQ?oc=5)
-
----
-
-### [「自分では変えられないのに……」 背が高い女性ほどリスクが高い？ 身長と乳がんの意外な関係 [乳がん] All About - All About（オールアバウト）](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QOU4tZnR4OTY4aFQ0Q2s0cF9MakNGdTJ5b3duZmtaT0NWb3ZIcFU0QWR0b2hYVTN4VEtjTTFDempQdlBRZWdvOXc3NHY?oc=5)
-
-2026-11-30 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [All About（オールアバウト）](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QOU4tZnR4OTY4aFQ0Q2s0cF9MakNGdTJ5b3duZmtaT0NWb3ZIcFU0QWR0b2hYVTN4VEtjTTFDempQdlBRZWdvOXc3NHY?oc=5)
-
----
-
-### [【訃報】女優・小説家の高橋洋子さん 「肺がん」とは？ 初期症状や原因を医師が解説(メディカルドック)](https://news.yahoo.co.jp/articles/6796b3d9f14e4f4921917085db2772d52960b4c3?source=rss)
-
-2026-11-30 <span class="news-indication-tag">肺がん</span>
-
-<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/6796b3d9f14e4f4921917085db2772d52960b4c3?source=rss)
 
 ---
 

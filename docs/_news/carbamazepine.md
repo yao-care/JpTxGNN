@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "テグレトール錠１００ｍｇ（選） に関する健康ニュース。予測適応症 3 件。"
 permalink: /news/carbamazepine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # テグレトール錠１００ｍｇ（選） 関連ニュース
@@ -37,6 +37,106 @@ last_modified_at: 2026-12-08
 
 ## 関連ニュース（50 件）
 
+### [LD26275:癌の孫を苦労して育てる祖父母](https://news.google.com/rss/articles/CBMipgFBVV95cUxPaTI3cEh4ejd1ZVFJN2hxUzg3M2ttMGRNcTNuVkNiejJGeWdRdTBZVnhDTlQ1cjV6MllvQkhPTlBCQ2oybURIeWxiZV8wNkVwQm1vbzlDY0ljamotUW1udlBheG9Cdl9uZVJ2WGs0cjZ5VUk5RmtfRjIyWXJMWlZyaXRWcV9TMVM5NzkyNUtHcWFtc09Ka3RtUUNqQ21vWkJSRjdfNDln?oc=5)
+
+2026-12-09 <span class="news-indication-tag">癌</span>
+
+<span class="news-basis">対応：「癌」→ 予測適応症「三叉神経腫瘍 (trigeminal nerve neoplasm)」（L4）</span>
+
+出典: [Laodong.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxPaTI3cEh4ejd1ZVFJN2hxUzg3M2ttMGRNcTNuVkNiejJGeWdRdTBZVnhDTlQ1cjV6MllvQkhPTlBCQ2oybURIeWxiZV8wNkVwQm1vbzlDY0ljamotUW1udlBheG9Cdl9uZVJ2WGs0cjZ5VUk5RmtfRjIyWXJMWlZyaXRWcV9TMVM5NzkyNUtHcWFtc09Ka3RtUUNqQ21vWkJSRjdfNDln?oc=5)
+
+---
+
+### [ロシアは、国内で製造された3種類の抗がん剤を販売承認した。](https://news.google.com/rss/articles/CBMinAFBVV95cUxPTHlaY2ZVTncwbktCVXBjYy1MdU8wSVFtd1hMTFJuc2Fwa2c2UVZGdVhQeHFLWVdhRFotUWpoOG5jYVZxcHdvQ0pLNzVsSXYySFFjZFRWeW1ab3k5YVJTd1ZlZmcwWFVkNUlyNldUSjhGUEVUekdaUWpNT0ZQMGFYck54VjdkdXFIdTZhUVZyM1hYVGJWbHA0YzV2blg?oc=5)
+
+2026-12-09 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「三叉神経腫瘍 (trigeminal nerve neoplasm)」（L4）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPTHlaY2ZVTncwbktCVXBjYy1MdU8wSVFtd1hMTFJuc2Fwa2c2UVZGdVhQeHFLWVdhRFotUWpoOG5jYVZxcHdvQ0pLNzVsSXYySFFjZFRWeW1ab3k5YVJTd1ZlZmcwWFVkNUlyNldUSjhGUEVUekdaUWpNT0ZQMGFYck54VjdkdXFIdTZhUVZyM1hYVGJWbHA0YzV2blg?oc=5)
+
+---
+
+### [ロシアは3種類の新たな抗がん剤の流通を承認した。](https://news.google.com/rss/articles/CBMiiAFBVV95cUxObmQzdmNtV1lCSFREQzVsRlhqNGtzZVhUS201TnZmRC1rcWVfblZTTnFadmlQclhoV2p1OFpnNlJwUVI4TDBuYVhUNi16c0p0Z1dUMXI4Umpsc1FoWnRZRlBzRGcyNjZ2YWpXZ3lNZGdlWmZVS0oyU25CdE4xN1hnWEV3RFpvMWF1?oc=5)
+
+2026-12-09 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「三叉神経腫瘍 (trigeminal nerve neoplasm)」（L4）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxObmQzdmNtV1lCSFREQzVsRlhqNGtzZVhUS201TnZmRC1rcWVfblZTTnFadmlQclhoV2p1OFpnNlJwUVI4TDBuYVhUNi16c0p0Z1dUMXI4Umpsc1FoWnRZRlBzRGcyNjZ2YWpXZ3lNZGdlWmZVS0oyU25CdE4xN1hnWEV3RFpvMWF1?oc=5)
+
+---
+
+### [がん治療のための断食に関する誤解](https://news.google.com/rss/articles/CBMihAFBVV95cUxNMGJYSVplMGZaaXhEblZ5RnZwcEJHMkt0eHhPeGdVSmZfWGZnMlRqbnhqdkRJVGVqd1BlaWhxWmhDSEI1M3d0VTNkcXlOLUV5bmctMUM4dWF0WkZ4MmRlMWVJWnEtSlZNV0lRS0J5QkpYbjZxcFJPQk81eHhmQnFCLXNjYTE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「三叉神経腫瘍 (trigeminal nerve neoplasm)」（L4）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxNMGJYSVplMGZaaXhEblZ5RnZwcEJHMkt0eHhPeGdVSmZfWGZnMlRqbnhqdkRJVGVqd1BlaWhxWmhDSEI1M3d0VTNkcXlOLUV5bmctMUM4dWF0WkZ4MmRlMWVJWnEtSlZNV0lRS0J5QkpYbjZxcFJPQk81eHhmQnFCLXNjYTE?oc=5)
+
+---
+
+### [見逃すべきではない尿路がんの警告サイン](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOXdPT2ZEU25aOUFVLUFJRzlVM0NJYjlYTWpCbEEtdzhucXE5THZLekZvZW9CYjJsTkoxX2VQc3EteHpocXdCbFhtNkZLX1NubTRyRnFhaE9rQ2I4M3ZVYmRvYjlfeXBsdXJISUNsN0Zva1Z3dUctNHRTSEt3N2FyckZFa05uRklRR016M2o3S1MydklJSUpWeXRmUXZQdDlNSGpyS3JoS08?oc=5)
+
+2026-12-09 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「三叉神経腫瘍 (trigeminal nerve neoplasm)」（L4）</span>
+
+出典: [Laodong.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOXdPT2ZEU25aOUFVLUFJRzlVM0NJYjlYTWpCbEEtdzhucXE5THZLekZvZW9CYjJsTkoxX2VQc3EteHpocXdCbFhtNkZLX1NubTRyRnFhaE9rQ2I4M3ZVYmRvYjlfeXBsdXJISUNsN0Zva1Z3dUctNHRTSEt3N2FyckZFa05uRklRR016M2o3S1MydklJSUpWeXRmUXZQdDlNSGpyS3JoS08?oc=5)
+
+---
+
+### [【岡山大学】大規模データを用いて統合失調症患者さんの肺がん治療の受療率を明らかに～特に、抗がん剤治療を受ける人が少ないことを確認～ - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE55V2p3Um9SaWRsdE1vbW9zb0Y2LTRLUGJhT0VxbXZjNDlnaDBtal9yNWM3TjU3MTBnX0lWQnpmdUxXbnVFbkEtLTNGaDBDRXRCWUxtX1lVS0RDNlB1SEFZT2dCZnk4d084bmc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肺がん</span> <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「三叉神経腫瘍 (trigeminal nerve neoplasm)」（L4）</span>
+
+出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE55V2p3Um9SaWRsdE1vbW9zb0Y2LTRLUGJhT0VxbXZjNDlnaDBtal9yNWM3TjU3MTBnX0lWQnpmdUxXbnVFbkEtLTNGaDBDRXRCWUxtX1lVS0RDNlB1SEFZT2dCZnk4d084bmc?oc=5)
+
+---
+
+### [「HPVワクチンの男性接種の意義を考える 急増する中咽頭がんとワクチンの役割」 折舘伸彦教授の講演を詳報（前編）](https://news.google.com/rss/articles/CBMiggFBVV95cUxOZnNObFBSNkZlVjljQ2tEZUs3QXFKZ09MTWZITzFOd0poSnFGRHZSMnFkd3BIN2FDT0FTNmRyR25uVS1iOTNnX1dVODNjeUpjcklTMG5xb0toSXg1dFl3UjdRVzVGSnNnbDBFek9HSi1IWEdtMUZXZExPeGphaUQxUUVB?oc=5)
+
+2026-12-09 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「三叉神経腫瘍 (trigeminal nerve neoplasm)」（L4）</span>
+
+出典: [岩永直子のニュースレター](https://news.google.com/rss/articles/CBMiggFBVV95cUxOZnNObFBSNkZlVjljQ2tEZUs3QXFKZ09MTWZITzFOd0poSnFGRHZSMnFkd3BIN2FDT0FTNmRyR25uVS1iOTNnX1dVODNjeUpjcklTMG5xb0toSXg1dFl3UjdRVzVGSnNnbDBFek9HSi1IWEdtMUZXZExPeGphaUQxUUVB?oc=5)
+
+---
+
+### [直腸がん、2度の再発でも娘の将来を見据えて治療と仕事を続ける日々](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1JRDlkNnJnY3F0cWJyQU04SFpCbFlmQTQ0UkhFaW1LN3hmUnZyZTk5eGJNbzh5NG1NMXZaZkY0a3J0TGIwSkFYaHhmdmxEbGRfLVJn?oc=5)
+
+2026-12-09 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">直腸がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「三叉神経腫瘍 (trigeminal nerve neoplasm)」（L4）</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1JRDlkNnJnY3F0cWJyQU04SFpCbFlmQTQ0UkhFaW1LN3hmUnZyZTk5eGJNbzh5NG1NMXZaZkY0a3J0TGIwSkFYaHhmdmxEbGRfLVJn?oc=5)
+
+---
+
+### [ロシアががん治療薬の選択肢を拡大。](https://news.google.com/rss/articles/CBMieEFVX3lxTFBBZFc1bVJpYXlaYjlxZGdXc0NqcGVTMXRKOHNvdXRFMEFxaGxHVHJHY3JhTXlIY1FyZGFEVTM4RXpzQlc5MnM1WmtiUUVGMGVaQkJqVEZYWlUyUHlVRjk3VVFwTld3LVlHZ3lvdGlyOXRaU3lBaTNfVw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「三叉神経腫瘍 (trigeminal nerve neoplasm)」（L4）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTFBBZFc1bVJpYXlaYjlxZGdXc0NqcGVTMXRKOHNvdXRFMEFxaGxHVHJHY3JhTXlIY1FyZGFEVTM4RXpzQlc5MnM1WmtiUUVGMGVaQkJqVEZYWlUyUHlVRjk3VVFwTld3LVlHZ3lvdGlyOXRaU3lBaTNfVw?oc=5)
+
+---
+
+### [57歳の男性が腕に3回目の再発性軟部組織がんを患う](https://news.google.com/rss/articles/CBMiswFBVV95cUxPZUhaYVl2MmtncXZsMnVYVUtqRUpuYkRKRGZJVjh2VUV6YUFCaVZ5SmhQdGpnVXVEMHZCWExoQm5KTFg3WkdvTWhyYnJLQUZNbU9lS2kzX0o2TWE0S1NCcjE0M1Q0SzlyNkwxY2JlNV85WjFTVWl3NDlFcHhLWFhKSExzb0FGUWU1bHFCMEFJaEpVSFJSRnJLci1SVzBQOFpUMjdkYlFsNHU0RGRGTERrZ2hQMA?oc=5)
+
+2026-12-08 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「三叉神経腫瘍 (trigeminal nerve neoplasm)」（L4）</span>
+
+出典: [Laodong.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxPZUhaYVl2MmtncXZsMnVYVUtqRUpuYkRKRGZJVjh2VUV6YUFCaVZ5SmhQdGpnVXVEMHZCWExoQm5KTFg3WkdvTWhyYnJLQUZNbU9lS2kzX0o2TWE0S1NCcjE0M1Q0SzlyNkwxY2JlNV85WjFTVWl3NDlFcHhLWFhKSExzb0FGUWU1bHFCMEFJaEpVSFJSRnJLci1SVzBQOFpUMjdkYlFsNHU0RGRGTERrZ2hQMA?oc=5)
+
+---
+
 ### [ホーチミン市腫瘍病院におけるがん治療の質向上に向けた連携](https://news.google.com/rss/articles/CBMitgFBVV95cUxNM1o5ZVQ0MV9PcklkM2N4Z2JHSW5xNThrYXdKVmRRWkZ6WHRaUkFqT0NGRFJfaFlEYmFoMXdYMnlGOHFuc01tQ2dkcHRBalZ0a1pDY01XbkVyWERwYnNHcXFUT2hQTGsxOVZhZl9zc09kOXRtNGlLemRuenhpZ0haYl9wN2lDUzZreXdPZ3FESDIxWkpvTV9qR3lzX2NlcERrYTFoVkJvMmNpYzVQQklSaEhCZFBZUQ?oc=5)
 
 2026-12-08 <span class="news-indication-tag">がん</span>
@@ -57,6 +157,26 @@ last_modified_at: 2026-12-08
 
 ---
 
+### [直腸癌の治療、女性は子宮癌を患い続ける](https://news.google.com/rss/articles/CBMisgFBVV95cUxPS0pETTJOMFpoaGs1SHJiTkY1Z1ZZM2hwakdUeElNYmNOd1FTR1RjZVVGd3lwTHVObE84WUlyQU4zOXVQVGJMUlcwT2liZmZ1QUZ1MVFNb0JyVHhxMnJUaVlXYlRHeVMzSFM4SG5lbE1yQklBLTNQUm0za1RrcUFFU3BNTVhHM2h3RDRZakE4WUtWMlNjc1lTYWhFNGMzWExPcDB5UjNSUjBhbm1zV3FKbThB?oc=5)
+
+2026-12-08 <span class="news-indication-tag">癌</span>
+
+<span class="news-basis">対応：「癌」→ 予測適応症「三叉神経腫瘍 (trigeminal nerve neoplasm)」（L4）</span>
+
+出典: [Laodong.vn](https://news.google.com/rss/articles/CBMisgFBVV95cUxPS0pETTJOMFpoaGs1SHJiTkY1Z1ZZM2hwakdUeElNYmNOd1FTR1RjZVVGd3lwTHVObE84WUlyQU4zOXVQVGJMUlcwT2liZmZ1QUZ1MVFNb0JyVHhxMnJUaVlXYlRHeVMzSFM4SG5lbE1yQklBLTNQUm0za1RrcUFFU3BNTVhHM2h3RDRZakE4WUtWMlNjc1lTYWhFNGMzWExPcDB5UjNSUjBhbm1zV3FKbThB?oc=5)
+
+---
+
+### [23歳のTikTokerの死を受けて、医師たちが夜更かしとタピオカティーを飲むことが癌の原因となる理由を説明した。](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQU0NfMnVwX2htRjZQMkZKLTRwTE5KcmktX2RQcnV4VFRVQmE4SG9IQWhmY2FpSVJBV1EyMmFxWkFvVUtZQWRSLVVwYU8yMDJGblRyUGFzd3lESEdvMDVjQnRmQzVkVkZoRkM0dHVyUTZLeXRMdGFFWXlOX3NxWGctODVMSUpmTW90WHJXczhnb0tENjN3TEQxSWtDRnd4MHpPZkNhQ0lpV1ZXdldHNm5NMmtCQnRwcV9obG80?oc=5)
+
+2026-12-08 <span class="news-indication-tag">癌</span>
+
+<span class="news-basis">対応：「癌」→ 予測適応症「三叉神経腫瘍 (trigeminal nerve neoplasm)」（L4）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQU0NfMnVwX2htRjZQMkZKLTRwTE5KcmktX2RQcnV4VFRVQmE4SG9IQWhmY2FpSVJBV1EyMmFxWkFvVUtZQWRSLVVwYU8yMDJGblRyUGFzd3lESEdvMDVjQnRmQzVkVkZoRkM0dHVyUTZLeXRMdGFFWXlOX3NxWGctODVMSUpmTW90WHJXczhnb0tENjN3TEQxSWtDRnd4MHpPZkNhQ0lpV1ZXdldHNm5NMmtCQnRwcV9obG80?oc=5)
+
+---
+
 ### [同じがんでも治療法が異なる時代へ、AIと遺伝子解析が拓く「個別化医療」の最前線(Forbes JAPAN)](https://news.yahoo.co.jp/articles/819325248b2f6132335e5b5579436c6689491023?source=rss)
 
 2026-12-08 <span class="news-indication-tag">がん</span>
@@ -64,6 +184,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">対応：「がん」→ 予測適応症「三叉神経腫瘍 (trigeminal nerve neoplasm)」（L4）</span>
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/819325248b2f6132335e5b5579436c6689491023?source=rss)
+
+---
+
+### [「いつもの口内炎」と決めつけないで…歯科医師が語る「口腔がん」の初期サインとは？ (2026年12月7日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zSk5Qejg2WVE2UVZIYnJ2anMtcUNVQ2pmQ0lNS2NTUWxLc2pJVGRWQ1hHYzlxSzRjLUx5Y1RPSXpXejE5Vjd3d2JSSmNpNTNjT1lUUFpBbHdpaTFIUnc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「三叉神経腫瘍 (trigeminal nerve neoplasm)」（L4）</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zSk5Qejg2WVE2UVZIYnJ2anMtcUNVQ2pmQ0lNS2NTUWxLc2pJVGRWQ1hHYzlxSzRjLUx5Y1RPSXpXejE5Vjd3d2JSSmNpNTNjT1lUUFpBbHdpaTFIUnc?oc=5)
 
 ---
 
@@ -147,6 +277,16 @@ last_modified_at: 2026-12-08
 
 ---
 
+### [すでに3人の子供を持つその男性は、思いがけず自分の睾丸の一つが腹部に隠れており、そこで悪性腫瘍に発達していたことを発見した。](https://news.google.com/rss/articles/CBMiwwFBVV95cUxORTFQVzQtdTlCQ0VwekdVV01LdDE5VjBfYXdrUUd4cjB6MFNJb0lSZ3FfMGwtakFNdDUyQm12cHh2bzlzbHFYTmFvU1hKMmZHdzZWYlBoenJGLWNxbEwyaFZ3TXROdkROT2lKa1VlQWt1VkJFc1dhemowVmpEcW1DX0t1MzFuWXNnV0dUeFk1UzBQSVY5bHhFV0g1ZkExN2M4SHRwOEplYldYZTkyck5YS2Rlb3pPcUpueV92VDF5Vjc2M3M?oc=5)
+
+2026-12-07 <span class="news-indication-tag">悪性腫瘍</span>
+
+<span class="news-basis">対応：「悪性腫瘍」→ 予測適応症「三叉神経腫瘍 (trigeminal nerve neoplasm)」（L4）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiwwFBVV95cUxORTFQVzQtdTlCQ0VwekdVV01LdDE5VjBfYXdrUUd4cjB6MFNJb0lSZ3FfMGwtakFNdDUyQm12cHh2bzlzbHFYTmFvU1hKMmZHdzZWYlBoenJGLWNxbEwyaFZ3TXROdkROT2lKa1VlQWt1VkJFc1dhemowVmpEcW1DX0t1MzFuWXNnV0dUeFk1UzBQSVY5bHhFV0g1ZkExN2M4SHRwOEplYldYZTkyck5YS2Rlb3pPcUpueV92VDF5Vjc2M3M?oc=5)
+
+---
+
 ### [完全切除後の高リスク皮膚悪性黒色腫に対する術後補助療法としてのインティスメラン オートジーン＋キイトルーダ、無再発生存期間を有意に改善](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1QbzZkOEp1Z19RQzRPQWtac2g3OEROQmFzTXUzU0tWYWMyVWVZZmJOQXprdlN1ZldRd1RkQXZLM2VsWDVUUGRtTw?oc=5)
 
 2026-12-07 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">悪性黒色腫</span>
@@ -184,6 +324,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">対応：「がん」→ 予測適応症「三叉神経腫瘍 (trigeminal nerve neoplasm)」（L4）</span>
 
 出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/f3246f837a4c2785d8e73832d7fb690b2ac4f160?source=rss)
+
+---
+
+### [元NHK・岩田明子さん、皮膚・大腸・甲状腺と「3度のがん」に加え難病2つを告白…壮絶な闘病と現在「一時は死ばかり考えた」](https://news.google.com/rss/articles/CBMiWEFVX3lxTE13RkJDRFdVeWN0dUUwanZxM09jdDZQUTVSY2Z2eUFsWTBEY2dxcklBZFI2X1lLYlczbmpZS3Q3NEhaejRJMEF5TGR1dVVZRGJveDF0SXlndGM?oc=5)
+
+2026-12-06 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「三叉神経腫瘍 (trigeminal nerve neoplasm)」（L4）</span>
+
+出典: [週刊女性PRIME](https://news.google.com/rss/articles/CBMiWEFVX3lxTE13RkJDRFdVeWN0dUUwanZxM09jdDZQUTVSY2Z2eUFsWTBEY2dxcklBZFI2X1lLYlczbmpZS3Q3NEhaejRJMEF5TGR1dVVZRGJveDF0SXlndGM?oc=5)
 
 ---
 
@@ -274,6 +424,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">対応：「がん」→ 予測適応症「三叉神経腫瘍 (trigeminal nerve neoplasm)」（L4）</span>
 
 出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2RGVZVVVhVGRzYzRZYTIwQXNCTlJaall5WmdlY1pIZFF2a2FBTDg2X0ZEOXdXeFc3UG5fd0tRLTI5QzBubmlNQ0FxMlY0QmtsNUo3WTh5TXVDR0E5SUE?oc=5)
+
+---
+
+### [歩りえこ、直腸がん手術を乗り越えてグラビア がんサバイバーとして3児の育児もまい進中「多くの人に知ってもらいたい」](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FcHROeTM1TVo1MjlRYUpLZHJLcFhlUmkzMUFheksyZm1IM1lBNndLcE1lY2tRc2xkdUVrd0dGdjJnU0ZFczdJZm16TThMdjRIdGZNbEt1MG9aekRCazFfaFh3THlXUQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">直腸がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「三叉神経腫瘍 (trigeminal nerve neoplasm)」（L4）</span>
+
+出典: [福井新聞社](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FcHROeTM1TVo1MjlRYUpLZHJLcFhlUmkzMUFheksyZm1IM1lBNndLcE1lY2tRc2xkdUVrd0dGdjJnU0ZFczdJZm16TThMdjRIdGZNbEt1MG9aekRCazFfaFh3THlXUQ?oc=5)
 
 ---
 
@@ -374,166 +534,6 @@ last_modified_at: 2026-12-08
 <span class="news-basis">対応：「がん」→ 予測適応症「三叉神経腫瘍 (trigeminal nerve neoplasm)」（L4）</span>
 
 出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMby05MDVONjVnMzlMY1UzczJQYlVZaFZHd3ZVemkzUHVnenpiSXVPTGp2bnBoeWswV0Y4Q0N5WjdTU3NlejQxMlBvZmotTEo0bVhj?oc=5)
-
----
-
-### [日本発のモデルのおかげで、がんの早期発見が可能になった。](https://news.google.com/rss/articles/CBMie0FVX3lxTFBybVlkUmVfXzhzU3hvSFRLS0YyTENRMHlSZFdQNno2dzM2TG1SQmJIRGF3M082OXdCMmQxMzU3QlJ2bXhiWWdYcDhReXhJVWNQQ2d4MVZkbFJWYkRxZ204anVwckpkWXdSeTlLZnBYY09ia2JhWnBhNm1Zaw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「三叉神経腫瘍 (trigeminal nerve neoplasm)」（L4）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTFBybVlkUmVfXzhzU3hvSFRLS0YyTENRMHlSZFdQNno2dzM2TG1SQmJIRGF3M082OXdCMmQxMzU3QlJ2bXhiWWdYcDhReXhJVWNQQ2d4MVZkbFJWYkRxZ204anVwckpkWXdSeTlLZnBYY09ia2JhWnBhNm1Zaw?oc=5)
-
----
-
-### [子宮体がんで予後良好の可能性が高いPOLE遺伝子のまれな変異を特定 がん遺伝子パネル検査結果から評価する新たな指標も考案](https://news.google.com/rss/articles/CBMickFVX3lxTE54TWhHVGtpc1laLUFqelJJQ3FLeHJpaXdkSGo5TWZrU3JSa2c2dGtSal93UWc1TmJNWW1KOW5Xenh3Y1lXcVpRdktjdWItNFM2eUNPenE0YXRURkxjajAxZmlvaDFNTG5meFRZVzRJR0VMQQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「三叉神経腫瘍 (trigeminal nerve neoplasm)」（L4）</span>
-
-出典: [Infoseek](https://news.google.com/rss/articles/CBMickFVX3lxTE54TWhHVGtpc1laLUFqelJJQ3FLeHJpaXdkSGo5TWZrU3JSa2c2dGtSal93UWc1TmJNWW1KOW5Xenh3Y1lXcVpRdktjdWItNFM2eUNPenE0YXRURkxjajAxZmlvaDFNTG5meFRZVzRJR0VMQQ?oc=5)
-
----
-
-### [歩りえこ、直腸がん手術を乗り越えてグラビア がんサバイバーとして3児の育児もまい進中「多くの人に知ってもらいたい」](https://news.google.com/rss/articles/CBMibEFVX3lxTFBibEh2ZWdVODdyaEZQOXc3RUJCZGtFYnhyWEpkeEp0UHNhenhUUWFpZGtzeFJJUWkzX2pHOHVhVlpnWHpESEhocU1yN1RXMmJ1ZmV6SGJ4LXZHVEc1Mlpzd3pDNUJGdU5aRmJtYg?oc=5)
-
-2026-12-03 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">直腸がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「三叉神経腫瘍 (trigeminal nerve neoplasm)」（L4）</span>
-
-出典: [福井新聞社](https://news.google.com/rss/articles/CBMibEFVX3lxTFBibEh2ZWdVODdyaEZQOXc3RUJCZGtFYnhyWEpkeEp0UHNhenhUUWFpZGtzeFJJUWkzX2pHOHVhVlpnWHpESEhocU1yN1RXMmJ1ZmV6SGJ4LXZHVEc1Mlpzd3pDNUJGdU5aRmJtYg?oc=5)
-
----
-
-### [【長聖国際生技 FY2026 Q3 決算説明会】CAR001固形腫瘍臨床で朗報、大腸直腸がんで腫瘍72.89%縮小 ライセンス料目標は10億ドル - BigGo ファイナンス](https://news.google.com/rss/articles/CBMiYEFVX3lxTE15RFFvaEJiRzE2OTRacm1Fc3F5SFVadElxYkw4NGtjNlQwVXQ5SnNqOGZfb2dpQ3BGLXRwZDJBYkw3bzQ5UUpRM001RWlKZEFyWUJTT05sU091VTJSZW1FLQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">腫瘍</span> <span class="news-indication-tag">直腸がん</span>
-
-<span class="news-basis">対応：「腫瘍」→ 予測適応症「三叉神経腫瘍 (trigeminal nerve neoplasm)」（L4）</span>
-
-出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMiYEFVX3lxTE15RFFvaEJiRzE2OTRacm1Fc3F5SFVadElxYkw4NGtjNlQwVXQ5SnNqOGZfb2dpQ3BGLXRwZDJBYkw3bzQ5UUpRM001RWlKZEFyWUJTT05sU091VTJSZW1FLQ?oc=5)
-
----
-
-### [44歳の男性は、弟を化学療法に連れて行った際に、思いがけず自分が癌であることが判明した。](https://news.google.com/rss/articles/CBMiowFBVV95cUxNd2Q0QWF5OHZzYVVWWnRIZ3hrdDBrWkk5ODhVU1RkSGRBX1NxVFRfLXdEa1pkWENWLUIxN0lULUZqNzg2S1R3ZUVVMVpWMl9EYlcxRml2VDAxRjJNM0hsTFpfVkdXWFpoOGtBZmlCMUFWODhpN3hpSGhoVjAwQVpqRW5UWndtZXBSck50cWU0NklXUEFZT1huMEJNdm9QRktkblg4?oc=5)
-
-2026-12-03 <span class="news-indication-tag">癌</span>
-
-<span class="news-basis">対応：「癌」→ 予測適応症「三叉神経腫瘍 (trigeminal nerve neoplasm)」（L4）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxNd2Q0QWF5OHZzYVVWWnRIZ3hrdDBrWkk5ODhVU1RkSGRBX1NxVFRfLXdEa1pkWENWLUIxN0lULUZqNzg2S1R3ZUVVMVpWMl9EYlcxRml2VDAxRjJNM0hsTFpfVkdXWFpoOGtBZmlCMUFWODhpN3hpSGhoVjAwQVpqRW5UWndtZXBSck50cWU0NklXUEFZT1huMEJNdm9QRktkblg4?oc=5)
-
----
-
-### [TDコーウェン、Revolution Medicines株の買い推奨を維持——Rasonque発売を評価 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMidEFVX3lxTE5wSDR3ZWU0SVQtMEp4c2ZDcERYdjJBQ0UxTG9fUTA4ejJsTDNQMFl0ZWJpanlXVEVVRTE0T1ZYZjJjVW5pRlkwVGFpY3VnWlowSG0tdnZ1MHlzQXg0TVk2RmhXbnU1a2F5Q2tjelpyUTBmdUtE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「三叉神経腫瘍 (trigeminal nerve neoplasm)」（L4）</span>
-
-出典: [Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMidEFVX3lxTE5wSDR3ZWU0SVQtMEp4c2ZDcERYdjJBQ0UxTG9fUTA4ejJsTDNQMFl0ZWJpanlXVEVVRTE0T1ZYZjJjVW5pRlkwVGFpY3VnWlowSG0tdnZ1MHlzQXg0TVk2RmhXbnU1a2F5Q2tjelpyUTBmdUtE?oc=5)
-
----
-
-### [ホルモン受容体陽性/HER2陰性の早期乳がんに対する術後補助療法としてのギレデストラント、無浸潤疾患生存期間を有意に改善](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5MREVVZTk2a29lZ1VvOW1pc3JLSURzTkEwUmdNQ28tVGlhUDd2OUVwRlM5UTRwMzZYLVZldlA0alp0Y0dkeWdScA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「三叉神経腫瘍 (trigeminal nerve neoplasm)」（L4）</span>
-
-出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5MREVVZTk2a29lZ1VvOW1pc3JLSURzTkEwUmdNQ28tVGlhUDd2OUVwRlM5UTRwMzZYLVZldlA0alp0Y0dkeWdScA?oc=5)
-
----
-
-### [女性のがん「最高の治療が受けられる病院」トップ246を大公開…！ 乳がん・子宮がん・卵巣がんの「最後の砦」はここだ](https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5VnRmR1ZXSkVQa1ZCQ3I3Q2Q1RDM4aFJlWU0zUFI2d0l3T2JzbDRtcXpJNW85ckJBNFFYbWFPeEYzWHp5RFY3cUozY3hBbXNKSUNQRTdB?oc=5)
-
-2026-12-03 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span> <span class="news-indication-tag">卵巣がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「三叉神経腫瘍 (trigeminal nerve neoplasm)」（L4）</span>
-
-出典: [現代ビジネス](https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5VnRmR1ZXSkVQa1ZCQ3I3Q2Q1RDM4aFJlWU0zUFI2d0l3T2JzbDRtcXpJNW85ckJBNFFYbWFPeEYzWHp5RFY3cUozY3hBbXNKSUNQRTdB?oc=5)
-
----
-
-### [「がんは匂いでわかる」乳がん患者に押し寄せた“怪しい情報の海” ハーバード大准教授・内田舞氏が警鐘「“個人で見極めて”という残酷な社会でいいのか」 - ABEMA TIMES](https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4WnNzcTg1bGpKR2RfbHlWdHozOGFaNVFPU2NYd1htdTBkQzE4QmlyaWtHaE1iSkp2OEZqclZjcTZTWk1oWklnSUtFamdmcGVlaWV0dg?oc=5)
-
-2026-12-03 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「三叉神経腫瘍 (trigeminal nerve neoplasm)」（L4）</span>
-
-出典: [ABEMA TIMES](https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4WnNzcTg1bGpKR2RfbHlWdHozOGFaNVFPU2NYd1htdTBkQzE4QmlyaWtHaE1iSkp2OEZqclZjcTZTWk1oWklnSUtFamdmcGVlaWV0dg?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE05SGNxY0FDSHF3UXI3ZVFJQm1ZN2lFaUhDT3N6d0U0bXNNSXdRRkVxaHpZVUN5TndWNjBmRmMyVmtPbHVFNDZ6dEp4ZVdudThjb25jSU1kYjM5SHAxZDQ4?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFAybzg1d2hHRzhZdmJKREJaOTlNVW1Fd0pOUUcySjlNZTdkbzM2dFFaOWhDQTVlbWlpSXU4bFRDR1lJXy1NZ2NyakFTTk5URUlqQnViaXZDbWhwdmJQQ0dKTkpaX2YzMkg2V2IxM2pQMHRBWDNkbGlWYkYwVjRLY3M?oc=5)
-
----
-
-### [モデルナ株価の今後を予想｜がんワクチンの成功で上昇は続くか - EBC Financial Group](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNbEV5YlRjTkVoalBRbTNrWEJGdmlIV3ZfZHhwbjh0b2RvYjVNZXNHcXBTU0lNd3RSOGtaVElQTE9TWGhTME81UDVSbzZDZkRFUkE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「三叉神経腫瘍 (trigeminal nerve neoplasm)」（L4）</span>
-
-出典: [EBC Financial Group](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNbEV5YlRjTkVoalBRbTNrWEJGdmlIV3ZfZHhwbjh0b2RvYjVNZXNHcXBTU0lNd3RSOGtaVElQTE9TWGhTME81UDVSbzZDZkRFUkE?oc=5)
-
----
-
-### [【医師解説】イエモン･吉井和哉が発症した｢喉頭がん｣の主な症状や原因とは?](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1kUDNxbGhBUl96NWNJT2pvZVM2RGIya1h1bzVKLU5jd0wwaE5QSzFjdENkNTlpZ3d1VWZ4YzJBaENmX2hQTDdLRnF3?oc=5)
-
-2026-12-03 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「三叉神経腫瘍 (trigeminal nerve neoplasm)」（L4）</span>
-
-出典: [メディカルドック](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1kUDNxbGhBUl96NWNJT2pvZVM2RGIya1h1bzVKLU5jd0wwaE5QSzFjdENkNTlpZ3d1VWZ4YzJBaENmX2hQTDdLRnF3?oc=5)
-
----
-
-### [交感神経は「細胞外小胞」を介して乳がん細胞の転移関連形質を高める― 神経とがんをつなぐ新たな情報伝達機構を解明](https://news.google.com/rss/articles/CBMiXkFVX3lxTE56dGRTVmJQU0tiVzRVaUJtTk0yT19WVzNtY2daVEEtaWtNUkNwQlRTV0lSWXRQMk1LeTViV1M5c2xxZjVzOHB4Wkw5UDZfaW1hTldnR0M2VmdiMDlfWHc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「三叉神経腫瘍 (trigeminal nerve neoplasm)」（L4）</span>
-
-出典: [新潟日報](https://news.google.com/rss/articles/CBMiXkFVX3lxTE56dGRTVmJQU0tiVzRVaUJtTk0yT19WVzNtY2daVEEtaWtNUkNwQlRTV0lSWXRQMk1LeTViV1M5c2xxZjVzOHB4Wkw5UDZfaW1hTldnR0M2VmdiMDlfWHc?oc=5)
-
----
-
-### [【訃報】『ミラクル☆ガールズ』の漫画家・秋元奈美さん死去 「外耳道がん」の原因や前兆を医師が解説(メディカルドック)](https://news.yahoo.co.jp/articles/5589ec323a0916ec54b907f5549a21ccbfcc4756?source=rss)
-
-2026-12-03 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「三叉神経腫瘍 (trigeminal nerve neoplasm)」（L4）</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/5589ec323a0916ec54b907f5549a21ccbfcc4756?source=rss)
-
----
-
-### [【訃報】『うしろの百太郎』の漫画家・つのだじろうさん死去 「喉頭がん」の初期症状や治療法を医師が解説(メディカルドック)](https://news.yahoo.co.jp/articles/571941dba7ac273a40d3caf30719aa94b1b438f4?source=rss)
-
-2026-12-03 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「三叉神経腫瘍 (trigeminal nerve neoplasm)」（L4）</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/571941dba7ac273a40d3caf30719aa94b1b438f4?source=rss)
-
----
-
-### [乳がん・子宮がん・卵巣がん…日本全国「女性のがん」の名医がいる病院を実名公開！ 治療を左右する「専門家」はここにいる](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iUXF0LUk1ZDFUaXVTcUM2NkRraXNYamZxTG9SRFBYZlUwdjRKa0lpUkZCZndUcXZvU2R5N1pqaGJuVlZVamcxcDBrM3lEeE0?oc=5)
-
-2026-12-02 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span> <span class="news-indication-tag">卵巣がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「三叉神経腫瘍 (trigeminal nerve neoplasm)」（L4）</span>
-
-出典: [現代ビジネス](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iUXF0LUk1ZDFUaXVTcUM2NkRraXNYamZxTG9SRFBYZlUwdjRKa0lpUkZCZndUcXZvU2R5N1pqaGJuVlZVamcxcDBrM3lEeE0?oc=5)
-
----
-
-### [「100万人に1人といわれている」 外耳道がんとは 漫画家の秋元奈美さんが58歳で死去（日テレNEWS NNN）](https://news.google.com/rss/articles/CBMif0FVX3lxTFBQcmplZTRMSW1QQ1plWTVjcUJ0U2tZeDVhc1R2b2tZZVFCd2VOUnlkWkg1bXFSUHAtc25EQjIzT1o3eWszUlpFelZ4elNidFBUYXNRNWpjUzE3cHhOSUVfaWZUeFlvejVSWU5oNllHYVVycHlLYTFXeWJaekoyR1E?oc=5)
-
-2026-12-02 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「三叉神経腫瘍 (trigeminal nerve neoplasm)」（L4）</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBQcmplZTRMSW1QQ1plWTVjcUJ0U2tZeDVhc1R2b2tZZVFCd2VOUnlkWkg1bXFSUHAtc25EQjIzT1o3eWszUlpFelZ4elNidFBUYXNRNWpjUzE3cHhOSUVfaWZUeFlvejVSWU5oNllHYVVycHlLYTFXeWJaekoyR1E?oc=5)
 
 ---
 

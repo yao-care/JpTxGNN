@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Amantadine に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/amantadine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Amantadine 関連ニュース
@@ -37,6 +37,36 @@ last_modified_at: 2026-12-08
 </div>
 
 ## 関連ニュース（50 件）
+
+### [インフルエンザA型の症例が増加しています。合併症のリスクに注意してください。](https://news.google.com/rss/articles/CBMieEFVX3lxTFBGNTdGWGVvUVRNWERhUlBpS3YwOER0OWwwUTg0TVV0S2I4akcxTldDYUc0dURDelJzUERrdFlBaGMxMS0tWkRlb3JMakxyWHB3QVhTZFM2bnJmTTRWSVNtUC0wd3FiU1l6VjRHcWJZQ0lLQ2xic2ZLbw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTFBGNTdGWGVvUVRNWERhUlBpS3YwOER0OWwwUTg0TVV0S2I4akcxTldDYUc0dURDelJzUERrdFlBaGMxMS0tWkRlb3JMakxyWHB3QVhTZFM2bnJmTTRWSVNtUC0wd3FiU1l6VjRHcWJZQ0lLQ2xic2ZLbw?oc=5)
+
+---
+
+### [インフルエンザ流行「マスク着用を」若年者でも肺炎リスク　医師に聞く今シーズン《A型》の特徴と予防策(FNNプライムオンライン)](https://news.yahoo.co.jp/articles/973d9a1cb9d051459f552db46fd3e7da9d1f2e32?source=rss)
+
+2026-12-09 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/973d9a1cb9d051459f552db46fd3e7da9d1f2e32?source=rss)
+
+---
+
+### [感染症に負けないカラダとココロ＝日常ケア編　インフル予防接種、早めに済ませよう｜四国新聞WEB朝刊](https://news.google.com/rss/articles/CBMid0FVX3lxTE43VzJ5bG1tamtUMklvME9IblczdlctSlllbFhLUXdEdnFyWHVFLTltU09NblNvbDNTYXFzRTJSaW5hM01vWU5GRkVFbWl5TWJZV3FfdkY5LWlEQXRUdV84TmozQ0t0Uk0zU0xkWUFub0diVzVWRG5V0gF8QVVfeXFMUEJvRXVkOExROUV2LTRyOUtwUm9Mb3lXSWZsS0ZSWGJLd0g1TkJWNFB3RXJHSHFpU1NfY1lmbGNSMEhUZEQ1WDVrX2NDN1RzUTQ0eENIMFFJNW5aOHNuY1QweWNJaFpFVnVneDhoTFZaaVVIX09Kb1hWbWFzOA?oc=5)
+
+2026-12-08 <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [四国新聞](https://news.google.com/rss/articles/CBMid0FVX3lxTE43VzJ5bG1tamtUMklvME9IblczdlctSlllbFhLUXdEdnFyWHVFLTltU09NblNvbDNTYXFzRTJSaW5hM01vWU5GRkVFbWl5TWJZV3FfdkY5LWlEQXRUdV84TmozQ0t0Uk0zU0xkWUFub0diVzVWRG5V0gF8QVVfeXFMUEJvRXVkOExROUV2LTRyOUtwUm9Mb3lXSWZsS0ZSWGJLd0g1TkJWNFB3RXJHSHFpU1NfY1lmbGNSMEhUZEQ1WDVrX2NDN1RzUTQ0eENIMFFJNW5aOHNuY1QweWNJaFpFVnVneDhoTFZaaVVIX09Kb1hWbWFzOA?oc=5)
+
+---
 
 ### [感染症に負けないカラダとココロ＝日常ケア編　感染症流行続く対策徹底しよう｜四国新聞WEB朝刊](https://news.google.com/rss/articles/CBMid0FVX3lxTE1jYXZuN3ZKal9vbFpVUGJhalZtN0ZqMHZ1VVo2WXlIQUFRbmZPbVZYRksxYTFfZlk4aE1aQTBmVXZnRHNUSXdoeHRPVGJDMzluWDRnVm5CR1l5R3FiNmxvVWdzbldYVTJkcmJMWmdja1cybE5lUGVn0gF8QVVfeXFMTTZLS210cjA1ZGVUaS1tNVY4MUpmcnJ0U1o0WjFxMUtKRV9JcnJvQ2pvVXdIeUl5Umpna19mT04tSFRzRTR1Z0g1VXd2X3dlaTB5Qm0xMjY2NVRBWmtqU0xFNHRDd3pkV0J2Ukt2dXcwQ2NSUF9SYjBiRlZJYw?oc=5)
 
@@ -505,36 +535,6 @@ last_modified_at: 2026-12-08
 <span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxOYWJ6UmZiZlJjM1NybWpHTE5hWEp4ZWg2V1NxMFBkTmJyV0VmUkdGbk5SQkw5cVVudlg4Y2Roc0FoTzhkZ2twNWdXcDVyY3NpLU9TREZMWU0xOXliV3V4RllyMkFqd3hnZGhCSmdyczJySXdOMkY1UVJGWmFYR0xNUWdrOWdmYW1BR3hrQ09MUEJiOW5FZWg0OHkzODNCbUVQ?oc=5)
-
----
-
-### [季節性インフルエンザの患者数が急速に増加しており、さらなる感染拡大のリスクが懸念されている。](https://news.google.com/rss/articles/CBMihgFBVV95cUxPUFNfcnRFS2lBTzdmcjhFMHFJZktwZDJJZWE0U1A0eUI1MzlSSTVWbkRQOW9xMjVMWTdDWHZTM3NYYjJhbTdsd1Fhb29KeXI0b2RxSVJFWEptS2hHTjNxcGZZSHFMVnR4NWVmT00zRF9LV1lYYzcySUJ3VjExcENwTHplOUJnZw?oc=5)
-
-2026-11-21 <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxPUFNfcnRFS2lBTzdmcjhFMHFJZktwZDJJZWE0U1A0eUI1MzlSSTVWbkRQOW9xMjVMWTdDWHZTM3NYYjJhbTdsd1Fhb29KeXI0b2RxSVJFWEptS2hHTjNxcGZZSHFMVnR4NWVmT00zRF9LV1lYYzcySUJ3VjExcENwTHplOUJnZw?oc=5)
-
----
-
-### [県内で今シーズン2例目の鳥インフルエンザ 由利本荘市で発見のマガモ死骸から高病原性ウイルス検出 秋田（秋田テレビ）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1ISS1GZ1FsTmZfdkJ6cFdSV2RrbC1KdFI3Y1dGcXBFdFJ1cUNUdXZzeEUtUFE2eE96dVNKaWhkR0VXV2J4RnNxay14UmJlMVZzbXh1cWF4dUloem14WHhLS2I2M2NpMUItUmE5UXJFa3JyUUJ5Q0dLSzctYVFpTWc?oc=5)
-
-2026-11-20 <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1ISS1GZ1FsTmZfdkJ6cFdSV2RrbC1KdFI3Y1dGcXBFdFJ1cUNUdXZzeEUtUFE2eE96dVNKaWhkR0VXV2J4RnNxay14UmJlMVZzbXh1cWF4dUloem14WHhLS2I2M2NpMUItUmE5UXJFa3JyUUJ5Q0dLSzctYVFpTWc?oc=5)
-
----
-
-### [小児および成人におけるRSウイルス感染症、インフルエンザ、肺炎、その他の呼吸器疾患を予防します。](https://news.google.com/rss/articles/CBMilAFBVV95cUxQVG5rckJMcWU5Q3RiMVQ1YWlnQkxJemVKVGtOZC1ucWljSUo3VjNnalJITmdwNngyczJQV2k5WXdmSEExM0N5RzlYV1liU0dKaTRTeUJ6R2ttekpaTU9fWUVTVmc4NWtBWHQzUEozWmFqdW9GV1NlZVZwU0tBS01HNnhSaVZhNUkxcVpPcTdiZzlwSmRk?oc=5)
-
-2026-11-20 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxQVG5rckJMcWU5Q3RiMVQ1YWlnQkxJemVKVGtOZC1ucWljSUo3VjNnalJITmdwNngyczJQV2k5WXdmSEExM0N5RzlYV1liU0dKaTRTeUJ6R2ttekpaTU9fWUVTVmc4NWtBWHQzUEozWmFqdW9GV1NlZVZwU0tBS01HNnhSaVZhNUkxcVpPcTdiZzlwSmRk?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Granisetron に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/granisetron/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Granisetron 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Granisetron に関するニュースは？">
-<strong>Granisetron</strong> には現在 <strong>5 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Granisetron</strong> には現在 <strong>6 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/granisetron/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（5 件）
+## 関連ニュース（6 件）
 
 ### [画像7 / 130＞【実話】1歳の娘が喘息性気管支炎で入院!?母は仕事を休めず親子のリアルな入院生活を描く【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTFBZQXFmVTRJQmJJUnBVWWZwYmxRc2hxUDFwS0dYcXZnTHJkc2gxOVd4ckFidVZsd2F4MThvd3NaMWViYnZKMnJoQmVvc29ZWUlKd184LXZ4UHBTU2FwVk9qd1pmVXYxOVBsbnFNeVV3?oc=5)
 
@@ -61,6 +61,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">対応：「抜毛症」→ 予測適応症「抜毛症 (trichotillomania)」（L5）</span>
 
 出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1yY01POUxfdmJOQ3hUZThGTjUwZ3Nuc2dtMGxmQUdmdllCWmdzYkNJWFBsaFFWYnJNRUtERW1uS0tjZVlnT2lKdDc4VWxpNHpaZlNURkRIUV80UnVzUU16alNORGVGcnBPazFwaUhn?oc=5)
+
+---
+
+### [目がかゆくなる結膜炎、ウイルス性は感染の危険性…原因に合わせ対処を](https://news.google.com/rss/articles/CBMilgFBVV95cUxOU1JIUzU4dUhhOE1LaEJYRjRsZnBiWEc1U1lzRDM5UXFLLTdWWHpiRWl0OVlxS3NQQUNzMEN2elRiX1RKVXhoOVREVzZpQ0puY0xNRnhwbFJ5ajV4Tm5ReXpEWldrTHBSOURjWmEzM05YeUwyVzZLc1RIN3poU0xtSWEwcnEta0RxckdJNlhmZDdVRENaTmc?oc=5)
+
+2026-12-03 <span class="news-indication-tag">結膜炎</span>
+
+<span class="news-basis">対応：「結膜炎」→ 予測適応症「結膜炎 (conjunctivitis)」（L5）</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxOU1JIUzU4dUhhOE1LaEJYRjRsZnBiWEc1U1lzRDM5UXFLLTdWWHpiRWl0OVlxS3NQQUNzMEN2elRiX1RKVXhoOVREVzZpQ0puY0xNRnhwbFJ5ajV4Tm5ReXpEWldrTHBSOURjWmEzM05YeUwyVzZLc1RIN3poU0xtSWEwcnEta0RxckdJNlhmZDdVRENaTmc?oc=5)
 
 ---
 

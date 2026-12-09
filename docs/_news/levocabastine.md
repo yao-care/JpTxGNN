@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Levocabastine に関する健康ニュース。予測適応症 2 件。"
 permalink: /news/levocabastine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
 # Levocabastine 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Levocabastine に関するニュースは？">
-<strong>Levocabastine</strong> には現在 <strong>1 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
+<strong>Levocabastine</strong> には現在 <strong>6 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,47 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/levocabastine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（1 件）
+## 関連ニュース（6 件）
+
+### [国際高麗人参シンポジウムで紅参の抗老化作用やアトピー性皮膚炎緩和効果に関する科学的知見を発表](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mdXFNSFlBWl9VMHFJTlR0RTJpT0ROMV9OQW9vUzkzLXdfajVIeTdDeG85WnhJUlhYZ1BnX0t6OFJOalVKOHZSbjYxYV9FYTFWV3VsSDJLa1J6Vmc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">アトピー性皮膚炎</span>
+
+<span class="news-basis">対応：「アトピー性皮膚炎」→ 既存の適応症</span>
+
+出典: [朝日新聞](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mdXFNSFlBWl9VMHFJTlR0RTJpT0ROMV9OQW9vUzkzLXdfajVIeTdDeG85WnhJUlhYZ1BnX0t6OFJOalVKOHZSbjYxYV9FYTFWV3VsSDJLa1J6Vmc?oc=5)
+
+---
+
+### [アトピー性皮膚炎に新たな治療の選択肢、1日1回の飲み薬候補で皮膚症状とかゆみが改善 - DAILYSUN NEW YORK](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLbEFsQWpWVmc0YzdsclRFM3lEZFNpVHFoOVM0OG1hbWswLXBiRHFQSGNXM2dfYmlmYkxoM2VkSE14MnYyb3hKMm0yampwZV9BdmNKcEs5OTJIVWdSS1h5YQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">アトピー性皮膚炎</span>
+
+<span class="news-basis">対応：「アトピー性皮膚炎」→ 既存の適応症</span>
+
+出典: [DAILYSUN NEW YORK](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLbEFsQWpWVmc0YzdsclRFM3lEZFNpVHFoOVM0OG1hbWswLXBiRHFQSGNXM2dfYmlmYkxoM2VkSE14MnYyb3hKMm0yampwZV9BdmNKcEs5OTJIVWdSS1h5YQ?oc=5)
+
+---
+
+### [アトピー性皮膚炎 ステロイドを正しく使って完治 （2ページ目）](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IV1BMNUJTZ29iNlNCSFhPQk9sWE40Z3ozbHFLSm01X2Fqc3ZRVmRJc3pWUUFHUjF1R1RLVGgzYk9CU2FtTUxqNW01cjhZeTVBaG1zYjVKLVBqcVp4Q3Zr?oc=5)
+
+2026-12-06 <span class="news-indication-tag">アトピー性皮膚炎</span>
+
+<span class="news-basis">対応：「アトピー性皮膚炎」→ 既存の適応症</span>
+
+出典: [日本経済新聞](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IV1BMNUJTZ29iNlNCSFhPQk9sWE40Z3ozbHFLSm01X2Fqc3ZRVmRJc3pWUUFHUjF1R1RLVGgzYk9CU2FtTUxqNW01cjhZeTVBaG1zYjVKLVBqcVp4Q3Zr?oc=5)
+
+---
+
+### [鳥居薬品、小児アトピー性皮膚炎治療薬「ブイタマークリーム0.5%」発売](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xUHpnaEJqMGR2NlZpRlkwWlotS0sxcmMxdzFNdjZ3ZnJ5SVZObG1MeGt4WFRmV2NER2JmV1c2Um1qak5tSkVYQVhwcUNlV2ozUnM0U3B5ZUdkZ0QwN3M0?oc=5)
+
+2026-12-06 <span class="news-indication-tag">アトピー性皮膚炎</span>
+
+<span class="news-basis">対応：「アトピー性皮膚炎」→ 既存の適応症</span>
+
+出典: [千葉テレビ放送](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xUHpnaEJqMGR2NlZpRlkwWlotS0sxcmMxdzFNdjZ3ZnJ5SVZObG1MeGt4WFRmV2NER2JmV1c2Um1qak5tSkVYQVhwcUNlV2ozUnM0U3B5ZUdkZ0QwN3M0?oc=5)
+
+---
 
 ### [鳥居薬品、小児アトピー性皮膚炎治療薬「ブイタマークリーム0.5%」発売](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yZ1pkdGxNTGNyeUZmUFBvYTJKWkxSSjZjQkcxVVFweGFhWUVUSjFjRXZuWmxHcWtBLXBzRktYY1N5eTNQanJra18wb0prU2ZkMlVySmp2dWZCZVBKSlM40gFkQVVfeXFMTldMbUFaQ3QzenlkNlBDdF9xOEFzYnVGWnNSZkx2YWlPdFY5NzZBejBJUnAwbFlSQUc3MmJqQTA1dU04WDd0SzBnVlhOSnl5a1hIRFlQTnp0cGhxQnNoYzlpdzNVeA?oc=5)
 
@@ -43,6 +83,16 @@ last_modified_at: 2026-12-06
 <span class="news-basis">対応：「アトピー性皮膚炎」→ 既存の適応症</span>
 
 出典: [Infoseek](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yZ1pkdGxNTGNyeUZmUFBvYTJKWkxSSjZjQkcxVVFweGFhWUVUSjFjRXZuWmxHcWtBLXBzRktYY1N5eTNQanJra18wb0prU2ZkMlVySmp2dWZCZVBKSlM40gFkQVVfeXFMTldMbUFaQ3QzenlkNlBDdF9xOEFzYnVGWnNSZkx2YWlPdFY5NzZBejBJUnAwbFlSQUc3MmJqQTA1dU04WDd0SzBnVlhOSnl5a1hIRFlQTnp0cGhxQnNoYzlpdzNVeA?oc=5)
+
+---
+
+### [目がかゆくなる結膜炎、ウイルス性は感染の危険性…原因に合わせ対処を](https://news.google.com/rss/articles/CBMilgFBVV95cUxOU1JIUzU4dUhhOE1LaEJYRjRsZnBiWEc1U1lzRDM5UXFLLTdWWHpiRWl0OVlxS3NQQUNzMEN2elRiX1RKVXhoOVREVzZpQ0puY0xNRnhwbFJ5ajV4Tm5ReXpEWldrTHBSOURjWmEzM05YeUwyVzZLc1RIN3poU0xtSWEwcnEta0RxckdJNlhmZDdVRENaTmc?oc=5)
+
+2026-12-03 <span class="news-indication-tag">結膜炎</span>
+
+<span class="news-basis">対応：「結膜炎」→ 既存の適応症</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxOU1JIUzU4dUhhOE1LaEJYRjRsZnBiWEc1U1lzRDM5UXFLLTdWWHpiRWl0OVlxS3NQQUNzMEN2elRiX1RKVXhoOVREVzZpQ0puY0xNRnhwbFJ5ajV4Tm5ReXpEWldrTHBSOURjWmEzM05YeUwyVzZLc1RIN3poU0xtSWEwcnEta0RxckdJNlhmZDdVRENaTmc?oc=5)
 
 ---
 

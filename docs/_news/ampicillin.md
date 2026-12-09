@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ビクシリンＳ配合錠　（２５０ｍｇ） に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/ampicillin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # ビクシリンＳ配合錠　（２５０ｍｇ） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="ビクシリンＳ配合錠　（２５０ｍｇ） に関するニュースは？">
-<strong>ビクシリンＳ配合錠　（２５０ｍｇ）</strong> には現在 <strong>10 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>ビクシリンＳ配合錠　（２５０ｍｇ）</strong> には現在 <strong>11 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/ampicillin/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（10 件）
+## 関連ニュース（11 件）
 
 ### [画像7 / 130＞【実話】1歳の娘が喘息性気管支炎で入院!?母は仕事を休めず親子のリアルな入院生活を描く【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTFBZQXFmVTRJQmJJUnBVWWZwYmxRc2hxUDFwS0dYcXZnTHJkc2gxOVd4ckFidVZsd2F4MThvd3NaMWViYnZKMnJoQmVvc29ZWUlKd184LXZ4UHBTU2FwVk9qd1pmVXYxOVBsbnFNeVV3?oc=5)
 
@@ -80,6 +80,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">対応：「敗血症」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxOSlBqMnBiX0dFSHZDNk1QX2VJSlh6Vmdzc3ZJanVqRm9mbDVjUHJHZUIxaVRGdmJQWnZSbmd3N25VZm4tdUo0ekFUVmJRS1k2WGR5blE1Z0ZDMkYwUS1adDJZTWNubHZFdWVSRWRSOV9wZGh6bHdwYjFOTkRHY1VGY0I1X0trM1E?oc=5)
+
+---
+
+### [目がかゆくなる結膜炎、ウイルス性は感染の危険性…原因に合わせ対処を](https://news.google.com/rss/articles/CBMilgFBVV95cUxOU1JIUzU4dUhhOE1LaEJYRjRsZnBiWEc1U1lzRDM5UXFLLTdWWHpiRWl0OVlxS3NQQUNzMEN2elRiX1RKVXhoOVREVzZpQ0puY0xNRnhwbFJ5ajV4Tm5ReXpEWldrTHBSOURjWmEzM05YeUwyVzZLc1RIN3poU0xtSWEwcnEta0RxckdJNlhmZDdVRENaTmc?oc=5)
+
+2026-12-03 <span class="news-indication-tag">結膜炎</span>
+
+<span class="news-basis">対応：「結膜炎」→ 予測適応症「結膜炎 (conjunctivitis)」（L4）</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxOU1JIUzU4dUhhOE1LaEJYRjRsZnBiWEc1U1lzRDM5UXFLLTdWWHpiRWl0OVlxS3NQQUNzMEN2elRiX1RKVXhoOVREVzZpQ0puY0xNRnhwbFJ5ajV4Tm5ReXpEWldrTHBSOURjWmEzM05YeUwyVzZLc1RIN3poU0xtSWEwcnEta0RxckdJNlhmZDdVRENaTmc?oc=5)
 
 ---
 

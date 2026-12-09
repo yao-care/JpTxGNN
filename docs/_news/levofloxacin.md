@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "クラビット点眼液１．５％（選） に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/levofloxacin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # クラビット点眼液１．５％（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="クラビット点眼液１．５％（選） に関するニュースは？">
-<strong>クラビット点眼液１．５％（選）</strong> には現在 <strong>15 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>クラビット点眼液１．５％（選）</strong> には現在 <strong>18 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/levofloxacin/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（15 件）
+## 関連ニュース（18 件）
+
+### [インフルエンザA型の症例が増加しています。合併症のリスクに注意してください。](https://news.google.com/rss/articles/CBMieEFVX3lxTFBGNTdGWGVvUVRNWERhUlBpS3YwOER0OWwwUTg0TVV0S2I4akcxTldDYUc0dURDelJzUERrdFlBaGMxMS0tWkRlb3JMakxyWHB3QVhTZFM2bnJmTTRWSVNtUC0wd3FiU1l6VjRHcWJZQ0lLQ2xic2ZLbw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTFBGNTdGWGVvUVRNWERhUlBpS3YwOER0OWwwUTg0TVV0S2I4akcxTldDYUc0dURDelJzUERrdFlBaGMxMS0tWkRlb3JMakxyWHB3QVhTZFM2bnJmTTRWSVNtUC0wd3FiU1l6VjRHcWJZQ0lLQ2xic2ZLbw?oc=5)
+
+---
+
+### [インフルエンザ流行「マスク着用を」若年者でも肺炎リスク　医師に聞く今シーズン《A型》の特徴と予防策(FNNプライムオンライン)](https://news.yahoo.co.jp/articles/973d9a1cb9d051459f552db46fd3e7da9d1f2e32?source=rss)
+
+2026-12-09 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/973d9a1cb9d051459f552db46fd3e7da9d1f2e32?source=rss)
+
+---
 
 ### [季節性インフルエンザにかかった際は、肺炎などの合併症のリスクがあることに注意してください。](https://news.google.com/rss/articles/CBMifEFVX3lxTE50ZU5Gci10cnJ3cVQxMUptRnE4TG00YnRUaUtOc2RJVHYyNVhtWTFSU2x0U3hhVVZkQTVtWnJyeTRuUk5vaVVlLXh5T0pBR3pKZl9KVERpNmRORC01aEo2X18yUW1weVBrdDV6dVZUV1FkZDdERXRRWDJUV08?oc=5)
 
@@ -50,6 +70,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTE50ZU5Gci10cnJ3cVQxMUptRnE4TG00YnRUaUtOc2RJVHYyNVhtWTFSU2x0U3hhVVZkQTVtWnJyeTRuUk5vaVVlLXh5T0pBR3pKZl9KVERpNmRORC01aEo2X18yUW1weVBrdDV6dVZUV1FkZDdERXRRWDJUV08?oc=5)
+
+---
+
+### [クラビット点眼液0.5%の基本情報（薬効分類・副作用・添付文書など）｜日経メディカル処方薬事典](https://news.google.com/rss/articles/CBMie0FVX3lxTE1ITjU2VlNWX0NreUtFcndLTDVKTVVBYUVRMUpwaFFTNVdhUWNYNDlyM1lfVk1IYVlvYlUxMUdWaVBtMDBnS21TRjBRYUxtelYtMUlOd042TEpIWFNNS0d3S0g1QjhnVEdVWkNWclRuTkZYMTRfc3pNS1V6Zw?oc=5)
+
+2026-12-06 <span class="news-drug-tag">クラビット点眼液０．５％</span>
+
+<span class="news-basis">対応：「クラビット点眼液」→ ニュースが本剤に言及</span>
+
+出典: [日経メディカル](https://news.google.com/rss/articles/CBMie0FVX3lxTE1ITjU2VlNWX0NreUtFcndLTDVKTVVBYUVRMUpwaFFTNVdhUWNYNDlyM1lfVk1IYVlvYlUxMUdWaVBtMDBnS21TRjBRYUxtelYtMUlOd042TEpIWFNNS0d3S0g1QjhnVEdVWkNWclRuTkZYMTRfc3pNS1V6Zw?oc=5) · [日経メディカル](https://news.google.com/rss/articles/CBMie0FVX3lxTE55NjBNTVJNYUFibmdMdGxzMEpZXzRfNHg1aGxoZVNlVWlFdTZveWFNRzM2aDRyQlJVRzVHdGdwZ1ZSMU9uYlhud01aMERXdGFqYVpYMHhKRUZrbFUycnJOckdpZkRjMVk3VDRVbU1FREo4NUJTbVBTZ2R6TQ?oc=5) · [日経メディカル](https://news.google.com/rss/articles/CBMie0FVX3lxTE5jWkNJWlJGbXd5MkV3QmtHQ3ZoWkptVEF2RjZ2M2RfbGdSS0pMV3FOeEU4dUhRcC1fWTV3LTl5ZE9HWTU0cUs5Z2haemNnU0hCcmNzYkVNWGxkaUpOWmg1UGZBNWVkZ1M0TXhodHJoM3pTZnB0b1lUeEVFWQ?oc=5) · [日経メディカル](https://news.google.com/rss/articles/CBMie0FVX3lxTE5kOWc3dGoxaVF0VDMwRUE2XzlvbnVpelpBejlfaTVmQkFSaHlybHhzUXdPdzllQ3IwNVNaUThIMDFsMzAwOUxJWUx3S25Mb3RuenNiWHV1eHlvTXd3d0FFbE0xSThBSUp5dllhVEt1UFgxYXBVckVtVXNjZw?oc=5) · [日経メディカル](https://news.google.com/rss/articles/CBMie0FVX3lxTE5IYXZpY0hKbDRiNGdrN3hJWi1kLXlmQ3pxZlI2RmF3enR5Tmt3R3R6ZnI1WGZuLXdCZ3pFdlNoWV94alE0ay1FMHFGQlJ4S3VkYkRDVW9WVm03RnVsWmJtSExQb2dyaW5jUWo5blFfaHBETGptUGdoTnRudw?oc=5) · [日経メディカル](https://news.google.com/rss/articles/CBMie0FVX3lxTFBBeG1RRVN1T0pKd2dhZzJBWm0tOFZsNEkxY05ucDA0N2R3emYzMmNpbkdrUHVKelgwVDRRUkRFN3BCQmxXd2ZsblVLZE40QXU3LU1vaTVWZzFHTDBnbzlVNDNmTlJHTVRsYUdzZkNoY3dhVVFmNUJ1YTBHOA?oc=5) · [日経メディカル](https://news.google.com/rss/articles/CBMie0FVX3lxTE5fTDMwMmt3T0VvNS14SzgtSEJFVEVRaERmSHFGREFVamVaY1dzLV9JYXowRVgzTjU4d1hUZjJqQkJJSzZVWWw0dmsyQnJVS1REOHJad2MwUXNZZ0FxeTBBbXlRdk9xQTBTeGs1OFc3YzdsREsxUE1kN2J6Zw?oc=5)
 
 ---
 

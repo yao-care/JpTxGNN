@@ -3,9 +3,9 @@ layout: default
 title: "直腸がん (colonic neoplasm) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "直腸がん (colonic neoplasm) に関する健康ニュース。ニュース 41 件、関連医薬品 2 件。"
+description: "直腸がん (colonic neoplasm) に関する健康ニュース。ニュース 46 件、関連医薬品 2 件。"
 permalink: /news/colonic-neoplasm/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # 直腸がん (colonic neoplasm) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="直腸がん (colonic neoplasm) に関するニュースは？">
-<strong>直腸がん (colonic neoplasm)</strong> には現在 <strong>41 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>直腸がん (colonic neoplasm)</strong> には現在 <strong>46 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## 関連ニュース（41 件）
+## 関連ニュース（46 件）
+
+### [直腸がん、2度の再発でも娘の将来を見据えて治療と仕事を続ける日々](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1JRDlkNnJnY3F0cWJyQU04SFpCbFlmQTQ0UkhFaW1LN3hmUnZyZTk5eGJNbzh5NG1NMXZaZkY0a3J0TGIwSkFYaHhmdmxEbGRfLVJn?oc=5)
+
+2026-12-09
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1JRDlkNnJnY3F0cWJyQU04SFpCbFlmQTQ0UkhFaW1LN3hmUnZyZTk5eGJNbzh5NG1NMXZaZkY0a3J0TGIwSkFYaHhmdmxEbGRfLVJn?oc=5)
+
+---
 
 ### [直腸がんの治療から5年後、患者に新たな癌が発見され、特別な手術を受けた。](https://news.google.com/rss/articles/CBMiuwFBVV95cUxObXBxY3Yteld6ZE1FVVo5c3VHYk1leUdrb3VZT3Z2WjhQZ1JpYmVIVm5sUmNFN1FpTmx3XzUxS01rMTJsd2M0a1c1NHhXbno2cmR1UllIUlc4T2VJaXJneFIzVm1XZkxTbFFWSkZpZmRJR3dyb25UUkZrYXNOS21UMHRNd0UxcDFaTUVMSmZacVo4TzVIZUUyamVDMTV2Z3RJMk9CX0JCSlE4aXB2TVRKdWFDTXpXOURNakNJ?oc=5)
 
@@ -86,6 +94,22 @@ last_modified_at: 2026-12-08
 2026-12-06
 
 出典: [Martin Cid Magazine](https://news.google.com/rss/articles/CBMiuAJBVV95cUxQbURDYWdUYm52TFZ2b3QwQ2NHbXRtVWZBNTlDZ0JZRUV5UlpsSm0zQWpyLThWUG1CbXZuSDJ3ZTlPUGNYX05KLTFiYzZSZkU4eC1NRHBKUS1hd1ZLTkQzaC1hdWtPUktkN0N4eDh6RUh0Rnh4YTBKODd1dW5wQkNZeEVQMVQxX2JFaFdRLXdkeDVXTGVVdjdGcjZ2NWZlc1pZZzZkVmdka2VfX2tYUkhjb0QweUdaQVhWSWIyRk9kaFp0M1l3UHA5dnVVMVE0SjJKUVJfTWU3MjNYYUdRUzJvX2JCRmNWQkQxMUVLcGZXZl9rZHNtclNNb0FtVlcyRU44azZVX2p3dVNJX3ZSZFlyYl9nZjc5WUVndmNrLU91MlFzQWs3U3pOdDJ6SlRMZ0VNa29mNzJDbC0?oc=5)
+
+---
+
+### [中村ゆりさん死因の直腸がん、芸能界にも罹患者 年間1万6000人が死去](https://news.google.com/rss/articles/CBMizgFBVV95cUxNRWF5NXNtd3c2ajRIa3dQU0FxZmxLQkYxbGhVS3F2UWpRUXFWV1hiT2pTV1llc0xla1BEa21UU0NSd25yRzExajJockZLdng4X1RfUmVZTWZPd25RVHVVLXhNT2MwbkE2S29KV2o4QmtveHlTbUc3RHJsa1V6a0w0Tmt3NW5DNnJIZEJ0XzlGQ3dyUGN3UU1mVmw4ei1SWThwXzdzVkF2SV9DZmRXMXh6Nzg5eTN5LW9EdDk4YkJrWDViYVNaOUpZMkkzQjR5QQ?oc=5)
+
+2026-12-06
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMizgFBVV95cUxNRWF5NXNtd3c2ajRIa3dQU0FxZmxLQkYxbGhVS3F2UWpRUXFWV1hiT2pTV1llc0xla1BEa21UU0NSd25yRzExajJockZLdng4X1RfUmVZTWZPd25RVHVVLXhNT2MwbkE2S29KV2o4QmtveHlTbUc3RHJsa1V6a0w0Tmt3NW5DNnJIZEJ0XzlGQ3dyUGN3UU1mVmw4ei1SWThwXzdzVkF2SV9DZmRXMXh6Nzg5eTN5LW9EdDk4YkJrWDViYVNaOUpZMkkzQjR5QQ?oc=5)
+
+---
+
+### [BRAHMAN・TOSHI-LOW、S状結腸がんを公表 近日中に切除手術 一定期間療養](https://news.google.com/rss/articles/CBMihgFBVV95cUxQeEt4SW9HR2hkd2hTTE0ySW5TUHRWdXdtUGsyck14clB3ZjlQMGVBcmhTV3JmQzRoMEw0NFlPN09rcHlZTkoxcFJmN2s3azB3WXRWZWV3N0pURlhjSC1xRnZIY1hpMTBuamsxcVBwRTdCNFJoMm1LVnJBdlBBNzhBRGVMTGZoUQ?oc=5)
+
+2026-12-06
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMihgFBVV95cUxQeEt4SW9HR2hkd2hTTE0ySW5TUHRWdXdtUGsyck14clB3ZjlQMGVBcmhTV3JmQzRoMEw0NFlPN09rcHlZTkoxcFJmN2s3azB3WXRWZWV3N0pURlhjSC1xRnZIY1hpMTBuamsxcVBwRTdCNFJoMm1LVnJBdlBBNzhBRGVMTGZoUQ?oc=5)
 
 ---
 
@@ -145,11 +169,27 @@ last_modified_at: 2026-12-08
 
 ---
 
+### [S状結腸がん公表のBRAHMAN・TOSHI-LOW、切除手術が延期に 新たに3公演の出演見合わせを発表](https://news.google.com/rss/articles/CBMiywFBVV95cUxPc0ZfSzZBRGhWRUJ6eG93TFpXRjFoMkdKcUNITjBMdTV6dHFONTQ1eTY3bFk1b0ZZeHJGbkRhcnREb0pOdnhzRHlrdTExd0p0WDUyOElncExUNl9RQmhWTmRuUkI0QTcyd0l5aGc2eVVDWXBIX3ZRWVA2THIzUUJ6M3JGTU9zWG1tc1NiUllPMi1zclRIa2paekdiYURmajVSR1d0QjdBUk9IWTZXem14bHNHdFJfdjFxNmZGa2dpS25XaDhWMEdsT3lqVQ?oc=5)
+
+2026-12-05
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiywFBVV95cUxPc0ZfSzZBRGhWRUJ6eG93TFpXRjFoMkdKcUNITjBMdTV6dHFONTQ1eTY3bFk1b0ZZeHJGbkRhcnREb0pOdnhzRHlrdTExd0p0WDUyOElncExUNl9RQmhWTmRuUkI0QTcyd0l5aGc2eVVDWXBIX3ZRWVA2THIzUUJ6M3JGTU9zWG1tc1NiUllPMi1zclRIa2paekdiYURmajVSR1d0QjdBUk9IWTZXem14bHNHdFJfdjFxNmZGa2dpS25XaDhWMEdsT3lqVQ?oc=5)
+
+---
+
 ### [大腸がんで休養していた松本人志が仕事復帰 入院生活は「毎日が地獄」（中日スポーツ）](https://news.google.com/rss/articles/CBMif0FVX3lxTE0zYW1uck1LRkQ2cHEweXl0UmdXUnFUeUM3OFdYSFFwZk9ZaTJ5VGdSTGZyY00yYklLeUZtQXNETjJ4MlNNTW1VNXZEeEkxWS1MY1ZBVkNYSGN1dU1Sa0YxQm5UbXdMUGczakNWVVBZbF9Hc05aOVZOUmNrS0pwMmc?oc=5)
 
 2026-12-05
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE0zYW1uck1LRkQ2cHEweXl0UmdXUnFUeUM3OFdYSFFwZk9ZaTJ5VGdSTGZyY00yYklLeUZtQXNETjJ4MlNNTW1VNXZEeEkxWS1MY1ZBVkNYSGN1dU1Sa0YxQm5UbXdMUGczakNWVVBZbF9Hc05aOVZOUmNrS0pwMmc?oc=5)
+
+---
+
+### [歩りえこ、直腸がん手術を乗り越えてグラビア がんサバイバーとして3児の育児もまい進中「多くの人に知ってもらいたい」](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FcHROeTM1TVo1MjlRYUpLZHJLcFhlUmkzMUFheksyZm1IM1lBNndLcE1lY2tRc2xkdUVrd0dGdjJnU0ZFczdJZm16TThMdjRIdGZNbEt1MG9aekRCazFfaFh3THlXUQ?oc=5)
+
+2026-12-05
+
+出典: [福井新聞社](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FcHROeTM1TVo1MjlRYUpLZHJLcFhlUmkzMUFheksyZm1IM1lBNndLcE1lY2tRc2xkdUVrd0dGdjJnU0ZFczdJZm16TThMdjRIdGZNbEt1MG9aekRCazFfaFh3THlXUQ?oc=5)
 
 ---
 

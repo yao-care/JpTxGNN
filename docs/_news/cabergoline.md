@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Cabergoline に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/cabergoline/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
 # Cabergoline 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Cabergoline に関するニュースは？">
-<strong>Cabergoline</strong> には現在 <strong>7 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
+<strong>Cabergoline</strong> には現在 <strong>12 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/cabergoline/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（7 件）
+## 関連ニュース（12 件）
 
 ### [「ふつうって何？」パーキンソン病と診断され絶望する妻を救った、70歳の夫の言葉 - @DIME アットダイム](https://news.google.com/rss/articles/CBMiREFVX3lxTE4yUl9Pa1NHbmI2YzNwcXNnRXFJWlRZVllIbl9ueHdXa1Qxc0M5WDJwZGpVNHExUTFoVm1BWno5MWJqazYw?oc=5)
 
@@ -45,6 +45,56 @@ last_modified_at: 2026-12-06
 <span class="news-basis">対応：「パーキンソン病」→ 既存の適応症</span>
 
 出典: [@DIME アットダイム](https://news.google.com/rss/articles/CBMiREFVX3lxTE4yUl9Pa1NHbmI2YzNwcXNnRXFJWlRZVllIbl9ueHdXa1Qxc0M5WDJwZGpVNHExUTFoVm1BWno5MWJqazYw?oc=5)
+
+---
+
+### [「見えにくい」と感じたときには進行している？ 緑内障を早期に見つけるための検査 (2026年12月4日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BcXdEa2pVQTJPSkdCQ0Z6QjhRNlY2eklESk9OcklyTVNoNzNZYnd6aFZESmROM1ZhRzlxNkxhNm9VcGZENFkzRUJZSTBOM3VzOG1xN3ZkNlZvcmNiY2c?oc=5)
+
+2026-12-04 <span class="news-indication-tag">緑内障</span>
+
+<span class="news-basis">対応：「緑内障」→ 予測適応症「緑内障 (glaucoma)」（L5）</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BcXdEa2pVQTJPSkdCQ0Z6QjhRNlY2eklESk9OcklyTVNoNzNZYnd6aFZESmROM1ZhRzlxNkxhNm9VcGZENFkzRUJZSTBOM3VzOG1xN3ZkNlZvcmNiY2c?oc=5)
+
+---
+
+### [中村江里子、57歳で「閉塞隅角緑内障」が判明し手術へ 医師から「すぐに手術の日程を決めてください！」](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uTU9nS05EQi1jU3hsUXdCSXE2QlQtUngwTVl0ZUhPZU1SS3p5NlZPOVFJUlF3eUxlYWV6enRZTFFTaGlSOVBnQ1VCMmRLS3d1Q0R5ZTUzX0V1clpUOERVaXFQd3FCZw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">緑内障</span>
+
+<span class="news-basis">対応：「緑内障」→ 予測適応症「緑内障 (glaucoma)」（L5）</span>
+
+出典: [福井新聞社](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uTU9nS05EQi1jU3hsUXdCSXE2QlQtUngwTVl0ZUhPZU1SS3p5NlZPOVFJUlF3eUxlYWV6enRZTFFTaGlSOVBnQ1VCMmRLS3d1Q0R5ZTUzX0V1clpUOERVaXFQd3FCZw?oc=5)
+
+---
+
+### [［タレント 大桃美代子さん］白内障・緑内障（４）星がきれいに見える幸せ](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTk03OThyamVxNTZBbzJDTXhLVy1SeVZWMVpRTGx2aE1yQVJtc0lNQS1YNlZneGc3S0tqa2JFMjhzUHZaZ2JYOWxEaUFmYnV4MXN2b0ZKUjBEalN3dDdYSTM4d25qaXFJUjJuanZ1ZVA4emZRYTBVWEw2aE84bW4yQS0xbTBCZVU1Y0FR?oc=5)
+
+2026-12-03 <span class="news-indication-tag">緑内障</span>
+
+<span class="news-basis">対応：「緑内障」→ 予測適応症「緑内障 (glaucoma)」（L5）</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTk03OThyamVxNTZBbzJDTXhLVy1SeVZWMVpRTGx2aE1yQVJtc0lNQS1YNlZneGc3S0tqa2JFMjhzUHZaZ2JYOWxEaUFmYnV4MXN2b0ZKUjBEalN3dDdYSTM4d25qaXFJUjJuanZ1ZVA4emZRYTBVWEw2aE84bW4yQS0xbTBCZVU1Y0FR?oc=5)
+
+---
+
+### [人間ドックで「視神経乳頭陥凹拡大」と言われたら…、緑内障？](https://news.google.com/rss/articles/CBMilgFBVV95cUxPREJFSXpiSzJ1Um5iRkdrd0I1cWNjbUVrWjc4NkpLNWEwMXdMUV9Wc0E1MWY0VmdSS0h1VDc5OVdUSG4wYmZMQjlqSU0zSEY1VWVuRHFXVlpBQWNoTnFNc01WQXJpUWkzMlpkN1djNFE5d01TS1JVUW1ZQzJBWHpVTnZLVHlQZ0lTbzJhNGdpc3ZLbWZHQnc?oc=5)
+
+2026-12-03 <span class="news-indication-tag">緑内障</span>
+
+<span class="news-basis">対応：「緑内障」→ 予測適応症「緑内障 (glaucoma)」（L5）</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxPREJFSXpiSzJ1Um5iRkdrd0I1cWNjbUVrWjc4NkpLNWEwMXdMUV9Wc0E1MWY0VmdSS0h1VDc5OVdUSG4wYmZMQjlqSU0zSEY1VWVuRHFXVlpBQWNoTnFNc01WQXJpUWkzMlpkN1djNFE5d01TS1JVUW1ZQzJBWHpVTnZLVHlQZ0lTbzJhNGdpc3ZLbWZHQnc?oc=5)
+
+---
+
+### [わずかな“光の糸”をつないでおくだけで…バイオリニストの白井崇陽さん緑内障の手術を振り返る](https://news.google.com/rss/articles/CBMijgFBVV95cUxOaVVXckl4NWQ2OFpBdzFnTVhqdjB1OUpyQmtoRkRnNGYwS2M2bWZaSllqRjRUQmJJMEFCTjBXVXA1dHZLdUtMd3BfNDRQZ2hHMmU4MjlHNy12emdtRGR0dnZZMDhudW1wV3FDYzZVSldQRHJ4Y0plUGRDejlKRWFOUENFYTJPdFdlR00zMjl30gGKAUFVX3lxTE01VFpCZ2t2eWZEbGlmVzlrZ1p5bEsyODM3SEw2eGRYZXVZeWs5dWlYbmt0eEVpMG0yRy1BMEdDaVRGblZsbElTNFpoU3lYcEJ2SERGeWU5cE1WNWZlcl91akd5am9sbDM3NUJGMVhpamg1SkxLREx2b0lobTM4QURQREdaWnNxRERvUQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">緑内障</span>
+
+<span class="news-basis">対応：「緑内障」→ 予測適応症「緑内障 (glaucoma)」（L5）</span>
+
+出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOaVVXckl4NWQ2OFpBdzFnTVhqdjB1OUpyQmtoRkRnNGYwS2M2bWZaSllqRjRUQmJJMEFCTjBXVXA1dHZLdUtMd3BfNDRQZ2hHMmU4MjlHNy12emdtRGR0dnZZMDhudW1wV3FDYzZVSldQRHJ4Y0plUGRDejlKRWFOUENFYTJPdFdlR00zMjl30gGKAUFVX3lxTE01VFpCZ2t2eWZEbGlmVzlrZ1p5bEsyODM3SEw2eGRYZXVZeWs5dWlYbmt0eEVpMG0yRy1BMEdDaVRGblZsbElTNFpoU3lYcEJ2SERGeWU5cE1WNWZlcl91akd5am9sbDM3NUJGMVhpamg1SkxLREx2b0lobTM4QURQREdaWnNxRERvUQ?oc=5)
 
 ---
 

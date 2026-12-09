@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Tranilast に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/tranilast/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Tranilast 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Tranilast に関するニュースは？">
-<strong>Tranilast</strong> には現在 <strong>11 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Tranilast</strong> には現在 <strong>15 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/tranilast/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（11 件）
+## 関連ニュース（15 件）
+
+### [国際高麗人参シンポジウムで紅参の抗老化作用やアトピー性皮膚炎緩和効果に関する科学的知見を発表](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mdXFNSFlBWl9VMHFJTlR0RTJpT0ROMV9OQW9vUzkzLXdfajVIeTdDeG85WnhJUlhYZ1BnX0t6OFJOalVKOHZSbjYxYV9FYTFWV3VsSDJLa1J6Vmc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">アトピー性皮膚炎</span>
+
+<span class="news-basis">対応：「アトピー性皮膚炎」→ 既存の適応症</span>
+
+出典: [朝日新聞](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mdXFNSFlBWl9VMHFJTlR0RTJpT0ROMV9OQW9vUzkzLXdfajVIeTdDeG85WnhJUlhYZ1BnX0t6OFJOalVKOHZSbjYxYV9FYTFWV3VsSDJLa1J6Vmc?oc=5)
+
+---
+
+### [アトピー性皮膚炎に新たな治療の選択肢、1日1回の飲み薬候補で皮膚症状とかゆみが改善 - DAILYSUN NEW YORK](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLbEFsQWpWVmc0YzdsclRFM3lEZFNpVHFoOVM0OG1hbWswLXBiRHFQSGNXM2dfYmlmYkxoM2VkSE14MnYyb3hKMm0yampwZV9BdmNKcEs5OTJIVWdSS1h5YQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">アトピー性皮膚炎</span>
+
+<span class="news-basis">対応：「アトピー性皮膚炎」→ 既存の適応症</span>
+
+出典: [DAILYSUN NEW YORK](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLbEFsQWpWVmc0YzdsclRFM3lEZFNpVHFoOVM0OG1hbWswLXBiRHFQSGNXM2dfYmlmYkxoM2VkSE14MnYyb3hKMm0yampwZV9BdmNKcEs5OTJIVWdSS1h5YQ?oc=5)
+
+---
 
 ### [風邪薬でも咳止めでも治らない長引く咳、実は風邪の後遺症じゃなかった？ 研究で判明「咳喘息」「後鼻漏」とは【医師解説】](https://news.google.com/rss/articles/CBMif0FVX3lxTFBUZGpTSkFRV0JJWnJsejJjbTJ3ZnpjMlpfbnZGeml5Y01yLTBxNkd1eWxSTVBfSmd3TGRPMUNzSGRnUFZjSnZTMkJoLXQtLTVzQlV5dElZcHMzNDVrNDYxLUExVzlEaFM0YzZ4c3pBNXBJcWNtZVRud2xra25TSlE?oc=5)
 
@@ -54,6 +74,16 @@ last_modified_at: 2026-12-08
 
 ---
 
+### [アトピー性皮膚炎 ステロイドを正しく使って完治 （2ページ目）](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IV1BMNUJTZ29iNlNCSFhPQk9sWE40Z3ozbHFLSm01X2Fqc3ZRVmRJc3pWUUFHUjF1R1RLVGgzYk9CU2FtTUxqNW01cjhZeTVBaG1zYjVKLVBqcVp4Q3Zr?oc=5)
+
+2026-12-06 <span class="news-indication-tag">アトピー性皮膚炎</span>
+
+<span class="news-basis">対応：「アトピー性皮膚炎」→ 既存の適応症</span>
+
+出典: [日本経済新聞](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IV1BMNUJTZ29iNlNCSFhPQk9sWE40Z3ozbHFLSm01X2Fqc3ZRVmRJc3pWUUFHUjF1R1RLVGgzYk9CU2FtTUxqNW01cjhZeTVBaG1zYjVKLVBqcVp4Q3Zr?oc=5)
+
+---
+
 ### [画像7 / 130＞【実話】1歳の娘が喘息性気管支炎で入院!?母は仕事を休めず親子のリアルな入院生活を描く【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTFBZQXFmVTRJQmJJUnBVWWZwYmxRc2hxUDFwS0dYcXZnTHJkc2gxOVd4ckFidVZsd2F4MThvd3NaMWViYnZKMnJoQmVvc29ZWUlKd184LXZ4UHBTU2FwVk9qd1pmVXYxOVBsbnFNeVV3?oc=5)
 
 2026-12-06 <span class="news-indication-tag">喘息</span> <span class="news-indication-tag">気管支炎</span>
@@ -61,6 +91,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">対応：「喘息」→ 既存の適応症</span>
 
 出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBZQXFmVTRJQmJJUnBVWWZwYmxRc2hxUDFwS0dYcXZnTHJkc2gxOVd4ckFidVZsd2F4MThvd3NaMWViYnZKMnJoQmVvc29ZWUlKd184LXZ4UHBTU2FwVk9qd1pmVXYxOVBsbnFNeVV3?oc=5)
+
+---
+
+### [鳥居薬品、小児アトピー性皮膚炎治療薬「ブイタマークリーム0.5%」発売](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xUHpnaEJqMGR2NlZpRlkwWlotS0sxcmMxdzFNdjZ3ZnJ5SVZObG1MeGt4WFRmV2NER2JmV1c2Um1qak5tSkVYQVhwcUNlV2ozUnM0U3B5ZUdkZ0QwN3M0?oc=5)
+
+2026-12-06 <span class="news-indication-tag">アトピー性皮膚炎</span>
+
+<span class="news-basis">対応：「アトピー性皮膚炎」→ 既存の適応症</span>
+
+出典: [千葉テレビ放送](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xUHpnaEJqMGR2NlZpRlkwWlotS0sxcmMxdzFNdjZ3ZnJ5SVZObG1MeGt4WFRmV2NER2JmV1c2Um1qak5tSkVYQVhwcUNlV2ozUnM0U3B5ZUdkZ0QwN3M0?oc=5)
 
 ---
 
