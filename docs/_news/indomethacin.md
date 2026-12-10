@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Indomethacin に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/indomethacin/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Indomethacin 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Indomethacin に関するニュースは？">
-<strong>Indomethacin</strong> には現在 <strong>25 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Indomethacin</strong> には現在 <strong>28 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/indomethacin/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（25 件）
+## 関連ニュース（28 件）
+
+### [「関節リウマチ」で食べてはいけないものはあるの？薬の効き方に影響する食べ物も解説！ (2026年12月10日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuTDFIX0dFamRGb0I4dTZaZ2JmQ095LURoZkhhb3lJS3NpSHpBTEp5U3dPWEl2UUtHYml1WmZaR2RzNFo0SzZVTWJ0bDVJTXRhZFcwdlAyV0VvQjlqS0E?oc=5)
+
+2026-12-10 <span class="news-indication-tag">関節リウマチ</span>
+
+<span class="news-basis">対応：「関節リウマチ」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuTDFIX0dFamRGb0I4dTZaZ2JmQ095LURoZkhhb3lJS3NpSHpBTEp5U3dPWEl2UUtHYml1WmZaR2RzNFo0SzZVTWJ0bDVJTXRhZFcwdlAyV0VvQjlqS0E?oc=5)
+
+---
 
 ### [COVID-19感染後、積極的な治療を要する自己免疫性炎症性リウマチ性疾患の発症が約2倍に](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HTlRPN3FGVDBJd2lDYjBYdmoxMWlWcFg1bUJ0UzhGRG8wMUFtWks1WW50UFNGN2tnM0FrWkFhc3RoZHJ6SlkzLVdQMGhtTGlmRVJZYmFvX3paV0d2UlBHOUMwTE0wQQ?oc=5)
 
@@ -51,6 +61,16 @@ last_modified_at: 2026-12-09
 <span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
 
 出典: [大阪大学](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HTlRPN3FGVDBJd2lDYjBYdmoxMWlWcFg1bUJ0UzhGRG8wMUFtWks1WW50UFNGN2tnM0FrWkFhc3RoZHJ6SlkzLVdQMGhtTGlmRVJZYmFvX3paV0d2UlBHOUMwTE0wQQ?oc=5)
+
+---
+
+### [慢性関節炎：多くの人が毎日食べている食品に注意しましょう。](https://news.google.com/rss/articles/CBMimgFBVV95cUxOLUYxVkQwbXhQTnl1Nm9mUWxRaE1oeDBpNUFzbnRTODRjUHVYWnU0QVhsOTZjMEd5LWN2dHM5U3c1a3FSYUpuZ080WXl6SW13cENsWDc5OEhxU3pBNlhndUtCWG9yRkh2eVV4em40UWIyNjZqNjAzY1hRbHEzZTJlVG5WZUJENUNhVFNJZVM2SkRLRTRVMGRiQ3hB?oc=5)
+
+2026-12-08 <span class="news-indication-tag">関節炎</span>
+
+<span class="news-basis">対応：「関節炎」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOLUYxVkQwbXhQTnl1Nm9mUWxRaE1oeDBpNUFzbnRTODRjUHVYWnU0QVhsOTZjMEd5LWN2dHM5U3c1a3FSYUpuZ080WXl6SW13cENsWDc5OEhxU3pBNlhndUtCWG9yRkh2eVV4em40UWIyNjZqNjAzY1hRbHEzZTJlVG5WZUJENUNhVFNJZVM2SkRLRTRVMGRiQ3hB?oc=5)
 
 ---
 
@@ -84,6 +104,16 @@ last_modified_at: 2026-12-09
 
 ---
 
+### [抗リウマチ薬の副作用…咳、息切れ、発熱といった風邪症状に注意する｜高齢者の正しいクスリとの付き合い方](https://news.google.com/rss/articles/CBMia0FVX3lxTE1YaFlqNHZUTFBNZUFVa29JZ0FwcTFjR1hRY3pIeGRTOEJqUHNNM1I5RThySjEtcER2d2I3SUVNeGhMb3lIUlNaY0dPUjV0UVkxMjVLZ1NtZzhpbG1uaWlNNENQckNJaUswVEln?oc=5)
+
+2026-12-04 <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">リウマチ</span>
+
+<span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
+
+出典: [日刊ゲンダイDIGITAL](https://news.google.com/rss/articles/CBMia0FVX3lxTE1YaFlqNHZUTFBNZUFVa29JZ0FwcTFjR1hRY3pIeGRTOEJqUHNNM1I5RThySjEtcER2d2I3SUVNeGhMb3lIUlNaY0dPUjV0UVkxMjVLZ1NtZzhpbG1uaWlNNENQckNJaUswVEln?oc=5)
+
+---
+
 ### [抗リウマチ薬の副作用…咳、息切れ、発熱といった風邪症状に注意する｜高齢者の正しいクスリとの付き合い方](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zT0RfR0NaS0tDbFlOcUE3enY1aVpWZGlpYVZ2bko5MzRTS3drVHBsbWpOR2pCOEo4WmtZRzVTcEcxcXViSGsxcWpEMmRQZWxPVUh4SjgxdThyRWRuY3c1d2dUS3Rickhi?oc=5)
 
 2026-12-04 <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">リウマチ</span>
@@ -104,13 +134,13 @@ last_modified_at: 2026-12-09
 
 ---
 
-### [アッヴィ、多関節に活動性を有する若年性特発性関節炎を適応とする「リンヴォック(R)内用液」を日本で販売開始 - AGARA 紀伊民報](https://news.google.com/rss/articles/CBMiT0FVX3lxTE00YkFNalVyOU5SdmdRNzk5a19tX0N0ZW9tVDhIZEV2R2Z6UFpTWEdBTjN3X2ZUSDdQVFFUMDdpTDNCNmNZTER2bWdwNnB1THM?oc=5)
+### [アッヴィ、多関節に活動性を有する若年性特発性関節炎を適応とする「リンヴォック(R)内用液」を日本で販売開始 - AGARA 紀伊民報](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xRm1hTEdESUN2NTQ1Rm5EeWxoOGNPYms5Vno0R09GZHZUYUFVTnFVbTZzTDREQzNrWjZKZ01sczJ5cnR5S0ZzYmFqX1V6M2lG?oc=5)
 
 2026-12-04 <span class="news-indication-tag">若年性特発性関節炎</span>
 
 <span class="news-basis">対応：「若年性特発性関節炎」→ 予測適応症「juvenile idiopathic arthritis」（L5）</span>
 
-出典: [AGARA 紀伊民報](https://news.google.com/rss/articles/CBMiT0FVX3lxTE00YkFNalVyOU5SdmdRNzk5a19tX0N0ZW9tVDhIZEV2R2Z6UFpTWEdBTjN3X2ZUSDdQVFFUMDdpTDNCNmNZTER2bWdwNnB1THM?oc=5) · [AGARA 紀伊民報](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xRm1hTEdESUN2NTQ1Rm5EeWxoOGNPYms5Vno0R09GZHZUYUFVTnFVbTZzTDREQzNrWjZKZ01sczJ5cnR5S0ZzYmFqX1V6M2lG?oc=5)
+出典: [AGARA 紀伊民報](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xRm1hTEdESUN2NTQ1Rm5EeWxoOGNPYms5Vno0R09GZHZUYUFVTnFVbTZzTDREQzNrWjZKZ01sczJ5cnR5S0ZzYmFqX1V6M2lG?oc=5)
 
 ---
 

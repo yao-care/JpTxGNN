@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="エプジコム配合錠（選） に関するニュースは？">
-<strong>エプジコム配合錠（選）</strong> には現在 <strong>10 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
+<strong>エプジコム配合錠（選）</strong> には現在 <strong>11 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/lamivudine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（10 件）
+## 関連ニュース（11 件）
 
 ### [『猫エイズキャリア』について知っておきたい3つの知識 発症後に現れる症状や注意すべきこと](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rS1dSSmRSYTBQbGhQU280TTZpbmpNR3BxSGpZeElmUkZ2bzVXenVLY09wUTBNYXJIU09wRUJVTi1zeDNHNm9NMGhiU3EwZTBLeVNUM1RtWTBWMHJGRE5r?oc=5)
 
@@ -56,6 +56,16 @@ last_modified_at: 2026-12-10
 <span class="news-basis">対応：「B型肝炎」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxQN2gxZjlld1pwLWZyTE9pZ0FwOVo4Z3I3b2xDdHRfU3EwbjRxSXJmdUNzRE10OVlOMWZBMlFzS0paU3h6NGNodGV1azAwMjRGOFI0MzVULUdmRnpHa1pVNTMySERNc202dmdFS3JmQ0ZwTUlWWXBfY0wwWGdydVd0ZnBodVA4RnRZaGd6SDdJcXU4UjA1ZE5qWUVOZFZ4eFdoazl3Q2hHQkVrWlVZN0E?oc=5)
+
+---
+
+### [Video: A型肝炎がたかんえんとB型肝炎がたかんえん-MSDマニュアル家庭版 - MSD Manuals](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNGQ0eVd4anBOT0ZZUUlTUUR2alZIZzlYaUNzMHZScVJ2S2daLTRZbE9QaWR5THhlUzhpanR6ZWVKRFhwRWF3OTdSdEVMWHZjcDRNYTBBbG4zeEViRGY4RFR1c09rb0FRRzloWWs4dFJQTm5ZcW1LMzFnV0o0akV4cVg3Z2NsN0VUc193cjh1MjRCV3JhRlo5RC1fS2hEMzFRY1BHSkEtZF9NYUt0YWhKX0tMQzBEVGdhUlgtZlRXWVU?oc=5)
+
+2026-12-05 <span class="news-indication-tag">B型肝炎</span> <span class="news-indication-tag">A型肝炎</span>
+
+<span class="news-basis">対応：「B型肝炎」→ 既存の適応症</span>
+
+出典: [MSD Manuals](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNGQ0eVd4anBOT0ZZUUlTUUR2alZIZzlYaUNzMHZScVJ2S2daLTRZbE9QaWR5THhlUzhpanR6ZWVKRFhwRWF3OTdSdEVMWHZjcDRNYTBBbG4zeEViRGY4RFR1c09rb0FRRzloWWs4dFJQTm5ZcW1LMzFnV0o0akV4cVg3Z2NsN0VUc193cjh1MjRCV3JhRlo5RC1fS2hEMzFRY1BHSkEtZF9NYUt0YWhKX0tMQzBEVGdhUlgtZlRXWVU?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Golimumab に関する健康ニュース。予測適応症 2 件。"
 permalink: /news/golimumab/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Golimumab 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Golimumab に関するニュースは？">
-<strong>Golimumab</strong> には現在 <strong>17 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
+<strong>Golimumab</strong> には現在 <strong>20 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/golimumab/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（17 件）
+## 関連ニュース（20 件）
+
+### [「関節リウマチ」で食べてはいけないものはあるの？薬の効き方に影響する食べ物も解説！ (2026年12月10日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuTDFIX0dFamRGb0I4dTZaZ2JmQ095LURoZkhhb3lJS3NpSHpBTEp5U3dPWEl2UUtHYml1WmZaR2RzNFo0SzZVTWJ0bDVJTXRhZFcwdlAyV0VvQjlqS0E?oc=5)
+
+2026-12-10 <span class="news-indication-tag">関節リウマチ</span>
+
+<span class="news-basis">対応：「関節リウマチ」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuTDFIX0dFamRGb0I4dTZaZ2JmQ095LURoZkhhb3lJS3NpSHpBTEp5U3dPWEl2UUtHYml1WmZaR2RzNFo0SzZVTWJ0bDVJTXRhZFcwdlAyV0VvQjlqS0E?oc=5)
+
+---
 
 ### [COVID-19感染後、積極的な治療を要する自己免疫性炎症性リウマチ性疾患の発症が約2倍に](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HTlRPN3FGVDBJd2lDYjBYdmoxMWlWcFg1bUJ0UzhGRG8wMUFtWks1WW50UFNGN2tnM0FrWkFhc3RoZHJ6SlkzLVdQMGhtTGlmRVJZYmFvX3paV0d2UlBHOUMwTE0wQQ?oc=5)
 
@@ -43,6 +53,26 @@ last_modified_at: 2026-12-09
 <span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
 
 出典: [大阪大学](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HTlRPN3FGVDBJd2lDYjBYdmoxMWlWcFg1bUJ0UzhGRG8wMUFtWks1WW50UFNGN2tnM0FrWkFhc3RoZHJ6SlkzLVdQMGhtTGlmRVJZYmFvX3paV0d2UlBHOUMwTE0wQQ?oc=5)
+
+---
+
+### [慢性関節炎：多くの人が毎日食べている食品に注意しましょう。](https://news.google.com/rss/articles/CBMimgFBVV95cUxOLUYxVkQwbXhQTnl1Nm9mUWxRaE1oeDBpNUFzbnRTODRjUHVYWnU0QVhsOTZjMEd5LWN2dHM5U3c1a3FSYUpuZ080WXl6SW13cENsWDc5OEhxU3pBNlhndUtCWG9yRkh2eVV4em40UWIyNjZqNjAzY1hRbHEzZTJlVG5WZUJENUNhVFNJZVM2SkRLRTRVMGRiQ3hB?oc=5)
+
+2026-12-08 <span class="news-indication-tag">関節炎</span>
+
+<span class="news-basis">対応：「関節炎」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOLUYxVkQwbXhQTnl1Nm9mUWxRaE1oeDBpNUFzbnRTODRjUHVYWnU0QVhsOTZjMEd5LWN2dHM5U3c1a3FSYUpuZ080WXl6SW13cENsWDc5OEhxU3pBNlhndUtCWG9yRkh2eVV4em40UWIyNjZqNjAzY1hRbHEzZTJlVG5WZUJENUNhVFNJZVM2SkRLRTRVMGRiQ3hB?oc=5)
+
+---
+
+### [抗リウマチ薬の副作用…咳、息切れ、発熱といった風邪症状に注意する｜高齢者の正しいクスリとの付き合い方](https://news.google.com/rss/articles/CBMia0FVX3lxTE1YaFlqNHZUTFBNZUFVa29JZ0FwcTFjR1hRY3pIeGRTOEJqUHNNM1I5RThySjEtcER2d2I3SUVNeGhMb3lIUlNaY0dPUjV0UVkxMjVLZ1NtZzhpbG1uaWlNNENQckNJaUswVEln?oc=5)
+
+2026-12-04 <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">リウマチ</span>
+
+<span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
+
+出典: [日刊ゲンダイDIGITAL](https://news.google.com/rss/articles/CBMia0FVX3lxTE1YaFlqNHZUTFBNZUFVa29JZ0FwcTFjR1hRY3pIeGRTOEJqUHNNM1I5RThySjEtcER2d2I3SUVNeGhMb3lIUlNaY0dPUjV0UVkxMjVLZ1NtZzhpbG1uaWlNNENQckNJaUswVEln?oc=5)
 
 ---
 

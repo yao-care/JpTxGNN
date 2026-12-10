@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="メバロチン錠５　５ｍｇ（選） に関するニュースは？">
-<strong>メバロチン錠５　５ｍｇ（選）</strong> には現在 <strong>3 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
+<strong>メバロチン錠５　５ｍｇ（選）</strong> には現在 <strong>2 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/pravastatin/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（3 件）
+## 関連ニュース（2 件）
 
 ### [『猫エイズキャリア』について知っておきたい3つの知識 発症後に現れる症状や注意すべきこと](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rS1dSSmRSYTBQbGhQU280TTZpbmpNR3BxSGpZeElmUkZ2bzVXenVLY09wUTBNYXJIU09wRUJVTi1zeDNHNm9NMGhiU3EwZTBLeVNUM1RtWTBWMHJGRE5r?oc=5)
 
@@ -47,16 +47,6 @@ last_modified_at: 2026-12-10
 <span class="news-basis">対応：「猫エイズ」→ 予測適応症「feline acquired immunodeficiency syndrome」（L5）</span>
 
 出典: [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rS1dSSmRSYTBQbGhQU280TTZpbmpNR3BxSGpZeElmUkZ2bzVXenVLY09wUTBNYXJIU09wRUJVTi1zeDNHNm9NMGhiU3EwZTBLeVNUM1RtWTBWMHJGRE5r?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qZ2ZHMlBLYjdBSGUtZ2J3V1RkVFN6SnFqeHh3RkNLcktaRkg2aXZZY1lJWmhLQ2R0YVBrUk5pMklZdmVfb2pBaTBiNEJMeG1NYW84b3QyTF9UdHhteTJz?oc=5)
-
----
-
-### [コレステロールの薬で筋肉が溶ける!? 命に関わる副作用「横紋筋融解症」の初期症状と薬に頼らない“7つの食事法”(メディカルドック)](https://news.yahoo.co.jp/articles/3e1cbc7b68c133679d221410fa4c0b8d223a1628?source=rss)
-
-2026-12-09 <span class="news-indication-tag">コレステロールが高い</span>
-
-<span class="news-basis">対応：「コレステロールが高い」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/3e1cbc7b68c133679d221410fa4c0b8d223a1628?source=rss)
 
 ---
 

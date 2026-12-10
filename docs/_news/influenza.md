@@ -32,11 +32,43 @@ last_modified_at: 2026-12-10
 
 ## 関連ニュース（50 件）
 
+### [【岐阜県インフルエンザ週報】今シーズン初の報告数20人超え 飛騨・西濃・可茂で「警報レベル」 恵那は報告数3倍以上に急増＜11月30日～12月6日の感染症情報](https://news.google.com/rss/articles/CBMib0FVX3lxTE96LUhPc1gtYkpQc0w1cXl0UGFyVXhSNkhMQ0hOLXJzcjJIUVhMN3p2MXpOYll6YmlTNDdnRkZWcUNXSDliQmFpZVY1LUZKYXdudUxTY1E2NGNGSk5MZFZiNnZfYWlPWDRrSkVQemI1UQ?oc=5)
+
+2026-12-10
+
+出典: [locipo.jp](https://news.google.com/rss/articles/CBMib0FVX3lxTE96LUhPc1gtYkpQc0w1cXl0UGFyVXhSNkhMQ0hOLXJzcjJIUVhMN3p2MXpOYll6YmlTNDdnRkZWcUNXSDliQmFpZVY1LUZKYXdudUxTY1E2NGNGSk5MZFZiNnZfYWlPWDRrSkVQemI1UQ?oc=5)
+
+---
+
+### [インフルエンザ「年齢問わず患者増加」今からワクチンを打っても効果はある？医師に聞くこれからの予防方法 - TBS NEWS DIG](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTcHVjRGstakczUjY0Q3RVNmk1YWFQSU84QWExQkZyYW5kWWdER2ZVeEVVOXdIZHRuWG8xeVRhWmU2LVRpOWFyT1dvNG4yVEZOaE5aRkctOHJOQQ?oc=5)
+
+2026-12-10
+
+出典: [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTcHVjRGstakczUjY0Q3RVNmk1YWFQSU84QWExQkZyYW5kWWdER2ZVeEVVOXdIZHRuWG8xeVRhWmU2LVRpOWFyT1dvNG4yVEZOaE5aRkctOHJOQQ?oc=5)
+
+---
+
+### [大人旅を楽しむには、日頃の健康管理が大事｜風邪、インフルエンザ、50代以降は帯状疱疹にも気をつけて](https://news.google.com/rss/articles/CBMiQEFVX3lxTE80OTdxUDlnODdzbEdBSnRaS21JQnE4bFhuMmc2V1RsZ3d3bWJCVnJqaE5WRjE3N0RUOHRIdm1WSmk?oc=5)
+
+2026-12-10
+
+出典: [サライ.jp](https://news.google.com/rss/articles/CBMiQEFVX3lxTE80OTdxUDlnODdzbEdBSnRaS21JQnE4bFhuMmc2V1RsZ3d3bWJCVnJqaE5WRjE3N0RUOHRIdm1WSmk?oc=5)
+
+---
+
 ### [【 白血病 】ネイボールさん 今年2回目のインフルエンザ感染「熱と全身の倦怠感が本当に凄まじくて、正直『もう死ぬかと思った…』というくらいしんどかったです」 - Excite エキサイト](https://news.google.com/rss/articles/CBMic0FVX3lxTE42RUFrSURrUWt1dFR1eC1RR3hjTGQ1eEZRTDNUN0NYT0FrNzRTVHM3eGNVLWo3LXJTR3pPb09na2hENFdQLVU0eVlwaWljSmxQRTE5b2ttNzR0Wm9Qd190cmlqLTNpMHk1eWxjenVINFB1Qjg?oc=5)
 
 2026-12-10
 
 出典: [Excite エキサイト](https://news.google.com/rss/articles/CBMic0FVX3lxTE42RUFrSURrUWt1dFR1eC1RR3hjTGQ1eEZRTDNUN0NYT0FrNzRTVHM3eGNVLWo3LXJTR3pPb09na2hENFdQLVU0eVlwaWljSmxQRTE5b2ttNzR0Wm9Qd190cmlqLTNpMHk1eWxjenVINFB1Qjg?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMieEFVX3lxTE1GMjhlMVRITVBESmRELVN3OGs4cVJUbkFOZ21CeUFFa1MxRXczbnVxTEZpMU5PVzNIRzA1RW1hLWdfWnk5bll5ZFN2QmUzQ3lqZFVjS0FqQXRuWk9mUGVyNGVvWGRlZGRBMkZBdTJ5RDBIZEJjc25oR9IBfkFVX3lxTE5XRVVtRWlHRnczcHVxZFdZajloVWY4MzJMY3BsQXEzRzZfcTBHT0dLWkhFaTVoRVNCNTZtQWxHTi0tYXRfd3gwcklpVGMyemxkM2k1TGdTeFJ3VTVlRHBYenVlS3kxWjVJdzh1cmozdkY3M20tbmxOYUk4NUZvQQ?oc=5)
+
+---
+
+### [インフルエンザとRSウイルス感染症は冬に流行しやすい：免疫力を守るために、どのような食事を摂るべきか？](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSUpkT05lcUtpOG9Ib2ttdHh4MlFGQk14Uk1aTjFGbEM1QzlBQVJhcnVzSDlkdEFsbGxaYXVaYWNZeHdfdm9EaGhlRl82V2lGck5HdHBzT2o2R3dTR2hLa0pjOGczWm5uOUxCNS0xZDNKWWV4RGhUUUMtN3lfci1mbm12Wkp5VjdtRXo3eWhWMDdyVHNi?oc=5)
+
+2026-12-10
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSUpkT05lcUtpOG9Ib2ttdHh4MlFGQk14Uk1aTjFGbEM1QzlBQVJhcnVzSDlkdEFsbGxaYXVaYWNZeHdfdm9EaGhlRl82V2lGck5HdHBzT2o2R3dTR2hLa0pjOGczWm5uOUxCNS0xZDNKWWV4RGhUUUMtN3lfci1mbm12Wkp5VjdtRXo3eWhWMDdyVHNi?oc=5)
 
 ---
 
@@ -397,38 +429,6 @@ last_modified_at: 2026-12-10
 2026-11-22
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQejFYbXFKWXAxdmdkSDdobE1UNHI5QXFoa2s5Uk5LZklUbFVxZVpHa2ZkdmFDbG5kUzBxQUNIcjl1dS1BZXN1cWF4RFRxZ0x6STNHWUhqNjFTV1lNdnhvOTVfNUVacVRweDVhTjREeXZZZFhueVJSNkNmc3dRNENtZU1vUFA5WGUy?oc=5)
-
----
-
-### [マカオ、2026年10月のインフルエンザ感染症例数が前月比23.9%減 - The Macau Shimbun](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PMHV6SkdiS05ONFBfRXZiR0FCN1JBemtnZGpZNlZJQkVvMmNjZFluTzcyMWdzcFgzV19SSUhnRk1LZVBxU01iVTdqTzFLSmhlVVQ4YzJB?oc=5)
-
-2026-11-22
-
-出典: [The Macau Shimbun](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PMHV6SkdiS05ONFBfRXZiR0FCN1JBemtnZGpZNlZJQkVvMmNjZFluTzcyMWdzcFgzV19SSUhnRk1LZVBxU01iVTdqTzFLSmhlVVQ4YzJB?oc=5)
-
----
-
-### [インフルエンザ感染中、突然「意味の通らないこと」を言いだした……インフルエンザ脳症の初期症状と正しい対応](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5hdHhudkl6dVYxak9aQ25PWGRFYlRjbGJjQWhsUXdhdDkxZEV2eU41emZMakU0N3pXdlBEbXg3eV9saWFWcXh0LWdHb1dmM1BjSUVmMTNZb2UwaF9CMHc?oc=5)
-
-2026-11-21
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5hdHhudkl6dVYxak9aQ25PWGRFYlRjbGJjQWhsUXdhdDkxZEV2eU41emZMakU0N3pXdlBEbXg3eV9saWFWcXh0LWdHb1dmM1BjSUVmMTNZb2UwaF9CMHc?oc=5)
-
----
-
-### [インフルエンザや風邪の症状が４割減？1日30分、一度に2、3個食べるとよいものとは【専門家が解説】](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sbmwzd2dueU1qSGNDZU45UzFqbjRRMFFBNVMxdkxDdkpyajZOT1JEQlBDZndpemVaUk4zRU0wRUk3UndnQ2FYV0QzZ01TSjZBVGJZNUkwN2tNWWZueldEMGpKVVlDeVU?oc=5)
-
-2026-11-21
-
-出典: [Infoseek](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sbmwzd2dueU1qSGNDZU45UzFqbjRRMFFBNVMxdkxDdkpyajZOT1JEQlBDZndpemVaUk4zRU0wRUk3UndnQ2FYV0QzZ01TSjZBVGJZNUkwN2tNWWZueldEMGpKVVlDeVU?oc=5)
-
----
-
-### [感染症の増加は、学校における感染拡大のリスクに対する懸念を高めている。](https://news.google.com/rss/articles/CBMioAFBVV95cUxOYWJ6UmZiZlJjM1NybWpHTE5hWEp4ZWg2V1NxMFBkTmJyV0VmUkdGbk5SQkw5cVVudlg4Y2Roc0FoTzhkZ2twNWdXcDVyY3NpLU9TREZMWU0xOXliV3V4RllyMkFqd3hnZGhCSmdyczJySXdOMkY1UVJGWmFYR0xNUWdrOWdmYW1BR3hrQ09MUEJiOW5FZWg0OHkzODNCbUVQ?oc=5)
-
-2026-11-21
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxOYWJ6UmZiZlJjM1NybWpHTE5hWEp4ZWg2V1NxMFBkTmJyV0VmUkdGbk5SQkw5cVVudlg4Y2Roc0FoTzhkZ2twNWdXcDVyY3NpLU9TREZMWU0xOXliV3V4RllyMkFqd3hnZGhCSmdyczJySXdOMkY1UVJGWmFYR0xNUWdrOWdmYW1BR3hrQ09MUEJiOW5FZWg0OHkzODNCbUVQ?oc=5)
 
 ---
 

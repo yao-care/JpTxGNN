@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "皮膚がん (skin cancer) 関連ニュース"
+title: "メラノーマ (skin cancer) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "皮膚がん (skin cancer) に関する健康ニュース。ニュース 6 件、関連医薬品 3 件。"
+description: "メラノーマ (skin cancer) に関する健康ニュース。ニュース 7 件、関連医薬品 3 件。"
 permalink: /news/skin-cancer/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
-# 皮膚がん (skin cancer) 関連ニュース
+# メラノーマ (skin cancer) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="皮膚がん (skin cancer) に関するニュースは？">
-<strong>皮膚がん (skin cancer)</strong> には現在 <strong>6 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<p class="key-answer" data-question="メラノーマ (skin cancer) に関するニュースは？">
+<strong>メラノーマ (skin cancer)</strong> には現在 <strong>7 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「皮膚がん」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「メラノーマ」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## 関連ニュース（6 件）
+## 関連ニュース（7 件）
+
+### [メラノーマの浸潤・転移に伴うがん防御機構の不活性化を解明 - Science Tokyo](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhTXdGVHVEakY4TWlRdXBUVTNkMmhjVU56WVdEQzcyUWxuaDJISG9jMHI2Y3NyMlA0dEtyYjFLOENJSERrcWRXNjBnX09wRXpzMkRwRVdB?oc=5)
+
+2026-12-09
+
+出典: [Science Tokyo](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhTXdGVHVEakY4TWlRdXBUVTNkMmhjVU56WVdEQzcyUWxuaDJISG9jMHI2Y3NyMlA0dEtyYjFLOENJSERrcWRXNjBnX09wRXpzMkRwRVdB?oc=5)
+
+---
 
 ### [指にできた、痛みも痒みもない病変から皮膚がんが発見された。](https://news.google.com/rss/articles/CBMilwFBVV95cUxPaFU5aDJnZFFFYzlNcFhQUjFRakhkN2dWSGsxdnQyVUQ2ZkN5TlBCUmdXeUNCalFsUkpHSkozMVVFLTdOM0hJVUZpOTdaSXlONkxSd09WdmtiZldnbmV2dkNfQzdwS3pHSHJkQ1hfeldXR1JvTE40NEJjYjRpbG51bktGcjFQUGJScE5pOHJLUkdndFpYRjFj?oc=5)
 

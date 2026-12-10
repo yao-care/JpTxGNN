@@ -3,9 +3,9 @@ layout: default
 title: "慢性骨髄性白血病 (chronic myelogenous leukemia, bcr-abl1 positive) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "慢性骨髄性白血病 (chronic myelogenous leukemia, bcr-abl1 positive) に関する健康ニュース。ニュース 2 件、関連医薬品 5 件。"
+description: "慢性骨髄性白血病 (chronic myelogenous leukemia, bcr-abl1 positive) に関する健康ニュース。ニュース 3 件、関連医薬品 5 件。"
 permalink: /news/chronic-myelogenous-leukemia-bcr-abl1-positive/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # 慢性骨髄性白血病 (chronic myelogenous leukemia, bcr-abl1 positive) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="慢性骨髄性白血病 (chronic myelogenous leukemia, bcr-abl1 positive) に関するニュースは？">
-<strong>慢性骨髄性白血病 (chronic myelogenous leukemia, bcr-abl1 positive)</strong> には現在 <strong>2 件</strong>の関連ニュースと 5 件の関連医薬品があります。
+<strong>慢性骨髄性白血病 (chronic myelogenous leukemia, bcr-abl1 positive)</strong> には現在 <strong>3 件</strong>の関連ニュースと 5 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -41,13 +41,21 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## 関連ニュース（2 件）
+## 関連ニュース（3 件）
+
+### [【がん治験体験】慢性骨髄性白血病、「いつかは薬を止めたい」という願いを胸に臨床試験に参加](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sZmlETHQ4aWtXbHl1c1BiNjFXOWdRMmFicXc3cUZJOWZ3WWtKQzF0cDRFR1hOOE1tY094YUpydlBKUHZWSmhBZTlPWDR5RDNRTE1vbWt3?oc=5)
+
+2026-12-08
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sZmlETHQ4aWtXbHl1c1BiNjFXOWdRMmFicXc3cUZJOWZ3WWtKQzF0cDRFR1hOOE1tY094YUpydlBKUHZWSmhBZTlPWDR5RDNRTE1vbWt3?oc=5)
+
+---
 
 ### [慢性骨髄性白血病で闘病のネイボール「39.2℃」の高熱に苦しみ「やばい死にそうです」訴え](https://news.google.com/rss/articles/CBMilgFBVV95cUxNczIzV1draHhIM1BKTFdvX19wMXBwVDJaV3kwc3FkcmRIbTA1TUx2bml0VWRCM1NLZHNXTEVxSHMwRURUZC0yRDRPb2otckI2akliRnRzME9SNGJtd0Y5U2hRRUpqRjhVZ1VYWG15elpucG5tVTlvamlINXBaaEJ2b3VzUHV3aVJkLVdrV1JRMUpnS3JZT1E?oc=5)
 
 2026-12-05
 
-出典: [日刊スポーツ](https://news.google.com/rss/articles/CBMilgFBVV95cUxNczIzV1draHhIM1BKTFdvX19wMXBwVDJaV3kwc3FkcmRIbTA1TUx2bml0VWRCM1NLZHNXTEVxSHMwRURUZC0yRDRPb2otckI2akliRnRzME9SNGJtd0Y5U2hRRUpqRjhVZ1VYWG15elpucG5tVTlvamlINXBaaEJ2b3VzUHV3aVJkLVdrV1JRMUpnS3JZT1E?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPaDJvSTlPWkJ3eHAyc0pPQkFULWZFcEhWZVhvR2d2cVN6U3NkaXZhOUpvWDZaVEF4R1hKU2o4SVhNMzRCZ0prN0lsb1Z1ZXBUU29IYjZ3VlZtOEgwRHVLWXN4Z2s2MUdLY3BVMjhoUUg5X3V5YVVTbFhfbEFQZENxYVdEYUM0dWRkREowMUhB?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMinwFBVV95cUxNd09mRUFGMHdoZ0RFeDgwcndaVlFmUzQ2MV84M1lfeHY1Nko3V2hZbXVfTWdIc2tKbHNlZWczMEE1WWltX3h1aVV4cUVIT1RrQzBKQllPWDg3SlkwWXF4U2djYXdLNTIxLWRuM3czYVJDZTFuN2txekRzaExmbXFSMG40eHJlQ2MzQkVBZnVxdFI5cXF2ZktwaDVoZnBGOUnSAaQBQVVfeXFMT3pWdWo3bGVVeXE2TDNxMkRRVXg3VHZmaWRudVZ4amtQaTZQMWJ3OUVyQjRGUFFxMWZMRkhZeVRPWEktYU5VVzFiUXJ2bXlicmh2UTFjbUhodVZfSW1hUklZMmE3Zl9LTHhHdjJJbHA3c3ZleDNycnQ1VEFaMnByaDYyWDRLZ1pNVXZ2NUVKbzdqMmgwZkRmLWU3LVVuNVF5YkxQMng?oc=5)
+出典: [日刊スポーツ](https://news.google.com/rss/articles/CBMilgFBVV95cUxNczIzV1draHhIM1BKTFdvX19wMXBwVDJaV3kwc3FkcmRIbTA1TUx2bml0VWRCM1NLZHNXTEVxSHMwRURUZC0yRDRPb2otckI2akliRnRzME9SNGJtd0Y5U2hRRUpqRjhVZ1VYWG15elpucG5tVTlvamlINXBaaEJ2b3VzUHV3aVJkLVdrV1JRMUpnS3JZT1E?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9vU253U054RnRycTFjUkwtdklSRmVBNHpVZ2o4anQ4eXdmbExsbG0xRzlnOXRYQ2lYbEpxWmY5LUcwYUhuVm5JRjJHemNXUGV1VHNNXzZJdkNISTNNU2ZSdnc0elFobU1mbWp4MkpFT2x5eFZUZldDSDVjbnBUcEk?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPaDJvSTlPWkJ3eHAyc0pPQkFULWZFcEhWZVhvR2d2cVN6U3NkaXZhOUpvWDZaVEF4R1hKU2o4SVhNMzRCZ0prN0lsb1Z1ZXBUU29IYjZ3VlZtOEgwRHVLWXN4Z2s2MUdLY3BVMjhoUUg5X3V5YVVTbFhfbEFQZENxYVdEYUM0dWRkREowMUhB?oc=5)
 
 ---
 

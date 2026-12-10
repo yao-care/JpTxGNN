@@ -3,7 +3,7 @@ layout: default
 title: "B型肝炎 (hepatitis B) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "B型肝炎 (hepatitis B) に関する健康ニュース。ニュース 1 件、関連医薬品 2 件。"
+description: "B型肝炎 (hepatitis B) に関する健康ニュース。ニュース 2 件、関連医薬品 2 件。"
 permalink: /news/hepatitis-b/
 last_modified_at: 2026-12-10
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="B型肝炎 (hepatitis B) に関するニュースは？">
-<strong>B型肝炎 (hepatitis B)</strong> には現在 <strong>1 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>B型肝炎 (hepatitis B)</strong> には現在 <strong>2 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,21 @@ last_modified_at: 2026-12-10
 </ul>
 </div>
 
-## 関連ニュース（1 件）
+## 関連ニュース（2 件）
 
 ### [12月9日の健康ニュース更新：慢性B型肝炎患者における肝臓がんのリスクに関する警告。](https://news.google.com/rss/articles/CBMirgFBVV95cUxQN2gxZjlld1pwLWZyTE9pZ0FwOVo4Z3I3b2xDdHRfU3EwbjRxSXJmdUNzRE10OVlOMWZBMlFzS0paU3h6NGNodGV1azAwMjRGOFI0MzVULUdmRnpHa1pVNTMySERNc202dmdFS3JmQ0ZwTUlWWXBfY0wwWGdydVd0ZnBodVA4RnRZaGd6SDdJcXU4UjA1ZE5qWUVOZFZ4eFdoazl3Q2hHQkVrWlVZN0E?oc=5)
 
 2026-12-09
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxQN2gxZjlld1pwLWZyTE9pZ0FwOVo4Z3I3b2xDdHRfU3EwbjRxSXJmdUNzRE10OVlOMWZBMlFzS0paU3h6NGNodGV1azAwMjRGOFI0MzVULUdmRnpHa1pVNTMySERNc202dmdFS3JmQ0ZwTUlWWXBfY0wwWGdydVd0ZnBodVA4RnRZaGd6SDdJcXU4UjA1ZE5qWUVOZFZ4eFdoazl3Q2hHQkVrWlVZN0E?oc=5)
+
+---
+
+### [Video: A型肝炎がたかんえんとB型肝炎がたかんえん-MSDマニュアル家庭版 - MSD Manuals](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNGQ0eVd4anBOT0ZZUUlTUUR2alZIZzlYaUNzMHZScVJ2S2daLTRZbE9QaWR5THhlUzhpanR6ZWVKRFhwRWF3OTdSdEVMWHZjcDRNYTBBbG4zeEViRGY4RFR1c09rb0FRRzloWWs4dFJQTm5ZcW1LMzFnV0o0akV4cVg3Z2NsN0VUc193cjh1MjRCV3JhRlo5RC1fS2hEMzFRY1BHSkEtZF9NYUt0YWhKX0tMQzBEVGdhUlgtZlRXWVU?oc=5)
+
+2026-12-05
+
+出典: [MSD Manuals](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNGQ0eVd4anBOT0ZZUUlTUUR2alZIZzlYaUNzMHZScVJ2S2daLTRZbE9QaWR5THhlUzhpanR6ZWVKRFhwRWF3OTdSdEVMWHZjcDRNYTBBbG4zeEViRGY4RFR1c09rb0FRRzloWWs4dFJQTm5ZcW1LMzFnV0o0akV4cVg3Z2NsN0VUc193cjh1MjRCV3JhRlo5RC1fS2hEMzFRY1BHSkEtZF9NYUt0YWhKX0tMQzBEVGdhUlgtZlRXWVU?oc=5)
 
 ---
 

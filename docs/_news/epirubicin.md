@@ -101,6 +101,16 @@ last_modified_at: 2026-12-10
 
 ---
 
+### [大和、Akesoの目標株価を130香港ドルに引き上げ 肺がん治療薬の世界第3相試験が成功 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTFBCdEpuZWNRQThMUjljR20wNmh2bUNBM2NTazdMS3FzWFVoSDM1aUZQODNMdnNET21XRzA1M19aUDZYdTNPdEhXeDNoc3NRM3dIT1RNRW1ESEdYcGliZkJpTnhjUGE1ZDJpOGx0YmlLVWVRQlR3?oc=5)
+
+2026-12-08 <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「肺がん」→ 予測適応症「small cell lung carcinoma」（L5）</span>
+
+出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTFBCdEpuZWNRQThMUjljR20wNmh2bUNBM2NTazdMS3FzWFVoSDM1aUZQODNMdnNET21XRzA1M19aUDZYdTNPdEhXeDNoc3NRM3dIT1RNRW1ESEdYcGliZkJpTnhjUGE1ZDJpOGx0YmlLVWVRQlR3?oc=5)
+
+---
+
 ### [IN8bioがASH 2026でINB-100白血病試験データを発表予定 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTFBPRzh0RE9JUmo3a2plQjlOSXlCVGZqQTBsNFkzYXo1QUQxZjBWYU9hZEJQSmJYSWM0WHFzSnpKYllLUlpZczZwUFUxZ3k3TWM3RkdEb1RQTmVQLXJCTzVabjVERzNKTjZnNGFlR3dFZWc?oc=5)
 
 2026-12-08 <span class="news-indication-tag">白血病</span>
@@ -131,6 +141,36 @@ last_modified_at: 2026-12-10
 
 ---
 
+### [非小細胞肺がんステージ3B、たった2cmの腫瘍で変わった人生と深まった家族の絆](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RSVl1T0dSTW4xTUswS2pzd0J1bFMxbDBSYVUwQlhJQW9rN1hzcUhMa0VmLTNjZFNuRDBQdWcyOVhtTmhoUXkzOUs4dnRCMTg0bDhZ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">非小細胞肺がん</span>
+
+<span class="news-basis">対応：「非小細胞肺がん」→ 予測適応症「small cell lung carcinoma」（L5）</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RSVl1T0dSTW4xTUswS2pzd0J1bFMxbDBSYVUwQlhJQW9rN1hzcUhMa0VmLTNjZFNuRDBQdWcyOVhtTmhoUXkzOUs4dnRCMTg0bDhZ?oc=5)
+
+---
+
+### [【がん治験体験】HER2遺伝子変異陽性非小細胞肺がん、治療選択のひとつである治験は自分と未来の患者のための希望](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2emV5czg3SEJDbVZnWGE1c3N6TV9SMzlta2FBN3N3cDEwZ3AyLXZ4NWNQZXlzQ3Z6cWJRSmIxNkFxZTVXVFZGd3l5RnpwUnJwdmo3WHp3?oc=5)
+
+2026-12-08 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">非小細胞肺がん</span>
+
+<span class="news-basis">対応：「非小細胞肺がん」→ 予測適応症「small cell lung carcinoma」（L5）</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2emV5czg3SEJDbVZnWGE1c3N6TV9SMzlta2FBN3N3cDEwZ3AyLXZ4NWNQZXlzQ3Z6cWJRSmIxNkFxZTVXVFZGd3l5RnpwUnJwdmo3WHp3?oc=5)
+
+---
+
+### [急性骨髄性白血病、余命2週間の宣告から骨髄移植を経て見つけた新たな生き方](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtald1aVI4MDRXTTBlUHFUREtkb3pZTUJiVXpTQmFzSEhFRlJFdXA0VjRtekxwN04yc2RpUDlsV3dRSk4tVW5KUWFLc2Rpa1k3Q2w4?oc=5)
+
+2026-12-08 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">骨髄性白血病</span>
+
+<span class="news-basis">対応：「骨髄性白血病」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L5）</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtald1aVI4MDRXTTBlUHFUREtkb3pZTUJiVXpTQmFzSEhFRlJFdXA0VjRtekxwN04yc2RpUDlsV3dRSk4tVW5KUWFLc2Rpa1k3Q2w4?oc=5)
+
+---
+
 ### [白血病を乗り越えた16歳、父とNAHAマラソンを走る 「病気と闘う子どもたちに勇気を」](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qMldPeWNrVzRiYTIxQjJKa2ljbTFmTVR0ZTc0VTF2NGh0aTdBaHprWDRvQllob3FYUDZ4bmFzdERtd0luZndwSmNqbXZHbHUyc3I1MGlyaHR6TFd6dHc?oc=5)
 
 2026-12-08 <span class="news-indication-tag">白血病</span>
@@ -138,6 +178,16 @@ last_modified_at: 2026-12-10
 <span class="news-basis">対応：「白血病」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L5）</span>
 
 出典: [沖縄タイムス社](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qMldPeWNrVzRiYTIxQjJKa2ljbTFmTVR0ZTc0VTF2NGh0aTdBaHprWDRvQllob3FYUDZ4bmFzdERtd0luZndwSmNqbXZHbHUyc3I1MGlyaHR6TFd6dHc?oc=5)
+
+---
+
+### [非小細胞肺がんステージ4A、医師との共同意思決定で切り開いた納得の治療](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xVXdyaDhPWFdfcVZfd2VlbC1Vc2I1M0R3SWE5ZGpUbGx1dDA2V0hyS0JTWC1aV195MVMtdEFlSUUwTHU3THotUDhSRDhtZ0IxSXQ4?oc=5)
+
+2026-12-08 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">非小細胞肺がん</span>
+
+<span class="news-basis">対応：「非小細胞肺がん」→ 予測適応症「small cell lung carcinoma」（L5）</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xVXdyaDhPWFdfcVZfd2VlbC1Vc2I1M0R3SWE5ZGpUbGx1dDA2V0hyS0JTWC1aV195MVMtdEFlSUUwTHU3THotUDhSRDhtZ0IxSXQ4?oc=5)
 
 ---
 
@@ -218,6 +268,16 @@ last_modified_at: 2026-12-10
 <span class="news-basis">対応：「肺がん」→ 予測適応症「small cell lung carcinoma」（L5）</span>
 
 出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/56d12217c73b48dffc7543d363d932cac4c1ed34?source=rss)
+
+---
+
+### [胃がん・食道がん・大腸がん…手術だけど痛くない「内視鏡のプロ」がいる「本当に実力ある病院」を一挙大公開](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Yb29FS2JfQ0pZUW5NQjZMVFlJRmUtbUlxVEk5WlFoNzhkWURseC1USFRSMVZSNG1naFNzT1FfU29oOUtjM2JNZS1kU0VIVnM2MjY0dDRVSTQ4ZDRRd1RR?oc=5)
+
+2026-12-05 <span class="news-indication-tag">胃がん</span> <span class="news-indication-tag">食道がん</span> <span class="news-indication-tag">大腸がん</span>
+
+<span class="news-basis">対応：「胃がん」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Yb29FS2JfQ0pZUW5NQjZMVFlJRmUtbUlxVEk5WlFoNzhkWURseC1USFRSMVZSNG1naFNzT1FfU29oOUtjM2JNZS1kU0VIVnM2MjY0dDRVSTQ4ZDRRd1RR?oc=5)
 
 ---
 
@@ -478,66 +538,6 @@ last_modified_at: 2026-12-10
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5MREVVZTk2a29lZ1VvOW1pc3JLSURzTkEwUmdNQ28tVGlhUDd2OUVwRlM5UTRwMzZYLVZldlA0alp0Y0dkeWdScA?oc=5)
-
----
-
-### [女性のがん「最高の治療が受けられる病院」トップ246を大公開…！ 乳がん・子宮がん・卵巣がんの「最後の砦」はここだ](https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5VnRmR1ZXSkVQa1ZCQ3I3Q2Q1RDM4aFJlWU0zUFI2d0l3T2JzbDRtcXpJNW85ckJBNFFYbWFPeEYzWHp5RFY3cUozY3hBbXNKSUNQRTdB?oc=5)
-
-2026-12-03 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span> <span class="news-indication-tag">卵巣がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症；「卵巣がん」→ 既存の適応症</span>
-
-出典: [現代ビジネス](https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5VnRmR1ZXSkVQa1ZCQ3I3Q2Q1RDM4aFJlWU0zUFI2d0l3T2JzbDRtcXpJNW85ckJBNFFYbWFPeEYzWHp5RFY3cUozY3hBbXNKSUNQRTdB?oc=5)
-
----
-
-### [「がんは匂いでわかる」乳がん患者に押し寄せた“怪しい情報の海” ハーバード大准教授・内田舞氏が警鐘「“個人で見極めて”という残酷な社会でいいのか」 - ABEMA TIMES](https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4WnNzcTg1bGpKR2RfbHlWdHozOGFaNVFPU2NYd1htdTBkQzE4QmlyaWtHaE1iSkp2OEZqclZjcTZTWk1oWklnSUtFamdmcGVlaWV0dg?oc=5)
-
-2026-12-03 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [ABEMA TIMES](https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4WnNzcTg1bGpKR2RfbHlWdHozOGFaNVFPU2NYd1htdTBkQzE4QmlyaWtHaE1iSkp2OEZqclZjcTZTWk1oWklnSUtFamdmcGVlaWV0dg?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE05SGNxY0FDSHF3UXI3ZVFJQm1ZN2lFaUhDT3N6d0U0bXNNSXdRRkVxaHpZVUN5TndWNjBmRmMyVmtPbHVFNDZ6dEp4ZVdudThjb25jSU1kYjM5SHAxZDQ4?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFAybzg1d2hHRzhZdmJKREJaOTlNVW1Fd0pOUUcySjlNZTdkbzM2dFFaOWhDQTVlbWlpSXU4bFRDR1lJXy1NZ2NyakFTTk5URUlqQnViaXZDbWhwdmJQQ0dKTkpaX2YzMkg2V2IxM2pQMHRBWDNkbGlWYkYwVjRLY3M?oc=5)
-
----
-
-### [乳がん全摘を機に、人工乳房「エピテーゼ」職人へ。綿谷麻衣さん（43）「少しでも喜びを感じられるお手伝いを」｜STORY](https://news.google.com/rss/articles/CBMijgFBVV95cUxOWXhpd0NvTlE3SW02ZFN3NkpmRzU0MHVtVzJoa1RJZUN0emk5RkxXcnpIV2Q1UmdVdlp5dzFTRDJtNm1JSGwwMEtWV3dtZDZfRzdlUHkyU0ZQQzJESUtrWHV2NFh2MHoxV0NPODdabGo5ZkR2SkdIWE1oNUNFNUQxWGJkTExZTDdvYy1FU1RR?oc=5)
-
-2026-12-03 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOWXhpd0NvTlE3SW02ZFN3NkpmRzU0MHVtVzJoa1RJZUN0emk5RkxXcnpIV2Q1UmdVdlp5dzFTRDJtNm1JSGwwMEtWV3dtZDZfRzdlUHkyU0ZQQzJESUtrWHV2NFh2MHoxV0NPODdabGo5ZkR2SkdIWE1oNUNFNUQxWGJkTExZTDdvYy1FU1RR?oc=5)
-
----
-
-### [甘いシリアルやアイスを週2回以上食べる女性は乳がんリスク28％増、果物由来の糖分は関連なし（ヨガジャーナルオンライン）](https://news.google.com/rss/articles/CBMif0FVX3lxTFAwSkQ2UnFob1k0Vm5jQXNaa19LdmZyalZkVkJtc0ljMGRGQ29Bbzltd19IeEtCdFFaQi1FY3d5TGhYb3Z6c0NNcVpDUjl5ajlYUTZIOWNEdlVjbFRldUVlTW8xbEZUSlc4RjlQbFFpVnlrOUhzWmQybHN2R2haaWc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFAwSkQ2UnFob1k0Vm5jQXNaa19LdmZyalZkVkJtc0ljMGRGQ29Bbzltd19IeEtCdFFaQi1FY3d5TGhYb3Z6c0NNcVpDUjl5ajlYUTZIOWNEdlVjbFRldUVlTW8xbEZUSlc4RjlQbFFpVnlrOUhzWmQybHN2R2haaWc?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QUmxiRlNjUFc3OHJRQk9UeVRoRm4yeU1TUllEb1h6b09jbl9naU9sTVRNTGxjSmo3dTJTRlQyV0dzRktCaWVGN1FsR0pEaThQblY2QXNLd0ZFdG1ZMWVZ?oc=5)
-
----
-
-### [29歳で乳がんと診断されたこの若い女性は、すぐにこの重要な決断を下した。](https://news.google.com/rss/articles/CBMitAFBVV95cUxORUNoNGhQQTFVajdtWV9YWHVmamg4ZFNqSF9nX0JlTWdQOXhBWGlaOXd0S3hCMUs4N3NHMlN0RmFCNnJhOThPaGtBLTJ1dzJrQnBfYUpzaklYM09HOW1YUWZGeGlEZmxvZnZ4eFc0YmFpaGtiT3FEVldyLWZ2NnRKTXRlZXVaM242dHZ3ZHFQWE9lbXhwUDVWVzlWMEVyVjlic2VwRjRNZXpaTmtXZVQ5dUZWS00?oc=5)
-
-2026-12-03 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxORUNoNGhQQTFVajdtWV9YWHVmamg4ZFNqSF9nX0JlTWdQOXhBWGlaOXd0S3hCMUs4N3NHMlN0RmFCNnJhOThPaGtBLTJ1dzJrQnBfYUpzaklYM09HOW1YUWZGeGlEZmxvZnZ4eFc0YmFpaGtiT3FEVldyLWZ2NnRKTXRlZXVaM242dHZ3ZHFQWE9lbXhwUDVWVzlWMEVyVjlic2VwRjRNZXpaTmtXZVQ5dUZWS00?oc=5)
-
----
-
-### [特定の遺伝子変異をもつ肺がんの逐次治療法で初の第3相臨床試験 初回のオシメルチニブ単剤治療と比較して優越性は確認されず - Excite エキサイト](https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xUWtKWlA3dWczTENZRjExZnp0dmZuMkg3cU1rQlRCSkpiMzBLaVY2TWNpem12RWNlekNEQk1SXzRGdm1qSUJVNzJobm1YSURMQ1poSzU0ZjJFaWt4UTdWd1Nn?oc=5)
-
-2026-12-03 <span class="news-indication-tag">肺がん</span>
-
-<span class="news-basis">対応：「肺がん」→ 予測適応症「small cell lung carcinoma」（L5）</span>
-
-出典: [Excite エキサイト](https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xUWtKWlA3dWczTENZRjExZnp0dmZuMkg3cU1rQlRCSkpiMzBLaVY2TWNpem12RWNlekNEQk1SXzRGdm1qSUJVNzJobm1YSURMQ1poSzU0ZjJFaWt4UTdWd1Nn?oc=5)
 
 ---
 

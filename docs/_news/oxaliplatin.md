@@ -38,6 +38,106 @@ last_modified_at: 2026-12-10
 
 ## 関連ニュース（50 件）
 
+### [「量子・創薬・AIで研究成果実用化加速」がん研究会と産総研が包括協定を締結 - 科学新聞 The Science News](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1DbEhGZnNwTjZ2MDdyd3AyNDJzTV93TWVPSWVQTVJLUVotQ3lhMjlneEtuRzctT0d2YkRKcGRVcVA5ajY5WHpKTGdrY2g?oc=5)
+
+2026-12-10 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
+
+出典: [科学新聞 The Science News](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1DbEhGZnNwTjZ2MDdyd3AyNDJzTV93TWVPSWVQTVJLUVotQ3lhMjlneEtuRzctT0d2YkRKcGRVcVA5ajY5WHpKTGdrY2g?oc=5)
+
+---
+
+### [〈世界の体験〉 台湾 強き祈りで、娘のがんを共に乗り越える](https://news.google.com/rss/articles/CBMieEFVX3lxTE8xZVI3SnBwYU9IRzBSRVBuVGx1Q25JMTBoQlg5NjhkVlBnaGR4emV1MzdiMERyRFI1ZlFPd3p0UldWWnBXOEdkWmtpVE1FandQV3p3Rmx1M2haeU82WlFteEdFdm8xMVR3UTBSdU45ZEt6R1ZPc05FQg?oc=5)
+
+2026-12-10 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
+
+出典: [聖教新聞](https://news.google.com/rss/articles/CBMieEFVX3lxTE8xZVI3SnBwYU9IRzBSRVBuVGx1Q25JMTBoQlg5NjhkVlBnaGR4emV1MzdiMERyRFI1ZlFPd3p0UldWWnBXOEdkWmtpVE1FandQV3p3Rmx1M2haeU82WlFteEdFdm8xMVR3UTBSdU45ZEt6R1ZPc05FQg?oc=5)
+
+---
+
+### [東京都 がん検診、受けたくなる動画は？ １月４日まで投票受付](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIMnR5VjNyNDJPcXZGQnF1U01nc1JqdExjRkdMd1JscTc4bVRXcDBQdGhKXzJ5QVUwWDYwMjA3dFVtRVlaa180V29SWXY1dS1ZTmNKWW1yOTg3R2QyZEtZS1NpOUs?oc=5)
+
+2026-12-10 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
+
+出典: [タウンニュース](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIMnR5VjNyNDJPcXZGQnF1U01nc1JqdExjRkdMd1JscTc4bVRXcDBQdGhKXzJ5QVUwWDYwMjA3dFVtRVlaa180V29SWXY1dS1ZTmNKWW1yOTg3R2QyZEtZS1NpOUs?oc=5)
+
+---
+
+### [すい臓がんユーチューバー、「元気だね。本当にがんなの？」と聞かれることに本音「どういう意味？」（スポニチアネックス）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1Fd1RHaUFXMFRZMTR6cjBkRlU0R1JPXzQ2eV9RMUI2QnZ4QUM5c25NT0I1M1dmc1dNSllhbW5JcUYybm1MOXA4TzlOZ190S2VYQjlsNTYwT0dGQkFXSnNiQWNKYnlOX0pXZmstQkYyNlJ4Qm9uTUtINkwwRHpCTmM?oc=5)
+
+2026-12-10 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1Fd1RHaUFXMFRZMTR6cjBkRlU0R1JPXzQ2eV9RMUI2QnZ4QUM5c25NT0I1M1dmc1dNSllhbW5JcUYybm1MOXA4TzlOZ190S2VYQjlsNTYwT0dGQkFXSnNiQWNKYnlOX0pXZmstQkYyNlJ4Qm9uTUtINkwwRHpCTmM?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNTkY1VU54dmdhQmRlQzZuUzRtS2FwZjJCQWRIZmstZ25RV3VrTmdBazc5dV81M0ZTeWx6QllVTUR0cWxsUjhuUTh5eHJ2WEVpWlJEUFAyZ3dDcGUyS3hDRzl5MGhqdURNd1VPUV9nd05FV2dBV2ptNktaS2EzT2lxR0lMNHpnbUI5c09kWUZn?oc=5)
+
+---
+
+### [がんおよび自己免疫疾患の治療に向けた治療薬の創薬・開発を手掛けるBioTechの"Georgiamune"がSeries Bで$95Mを調達 - AT PARTNERS](https://news.google.com/rss/articles/CBMicEFVX3lxTE51UmI3UENnNXVJUkFHeVY2N2d0LUowWFRra0lJZ2M3R3NtSDBkaTJWQ1E3N29jN0tVNFU4Q3R4MVQwS2FRamFSdVN6ZzZoa3pIODdjX2JQSGI2OTAyVjNIdVdFYUQ5N2lfbFdrZDBoZHg?oc=5)
+
+2026-12-10 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
+
+出典: [AT PARTNERS](https://news.google.com/rss/articles/CBMicEFVX3lxTE51UmI3UENnNXVJUkFHeVY2N2d0LUowWFRra0lJZ2M3R3NtSDBkaTJWQ1E3N29jN0tVNFU4Q3R4MVQwS2FRamFSdVN6ZzZoa3pIODdjX2JQSGI2OTAyVjNIdVdFYUQ5N2lfbFdrZDBoZHg?oc=5)
+
+---
+
+### [北村総一朗さん死去 膵臓がんとは](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBuZFhLUDNRUGtaNTBrUEhBT1pfS2ZRNzczNldiV3VoeDN6b1R4NmhUTU5EbTNfemc0UFNMdnB0dVVzMXpkb0NmNU5XMEp4YXJB?oc=5)
+
+2026-12-10 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBuZFhLUDNRUGtaNTBrUEhBT1pfS2ZRNzczNldiV3VoeDN6b1R4NmhUTU5EbTNfemc0UFNMdnB0dVVzMXpkb0NmNU5XMEp4YXJB?oc=5)
+
+---
+
+### [がん闘病中のシャンプーハット恋さん、現体重を公表 「食べたら味がない」と味覚について明かす (ENCOUNT)](https://news.google.com/rss/articles/CBMijgFBVV95cUxQU2dVbThsZWpQSDluWWdFay1sTnEwYWNIa1hTT2Z4VkRPXzBzT1pJSFJJc1l5akZiTnIyVlp4b2t0cTB1VWtmVk9wcVpYLXZNZGY2TFBSUVhQbWUyYmlzaEs4NTNvMUF6NllRdE15V2hBc2tEMzhKM0ZzOTZRMkVhc25Db1R1bl9SVDlPUWxR?oc=5)
+
+2026-12-10 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxQU2dVbThsZWpQSDluWWdFay1sTnEwYWNIa1hTT2Z4VkRPXzBzT1pJSFJJc1l5akZiTnIyVlp4b2t0cTB1VWtmVk9wcVpYLXZNZGY2TFBSUVhQbWUyYmlzaEs4NTNvMUF6NllRdE15V2hBc2tEMzhKM0ZzOTZRMkVhc25Db1R1bl9SVDlPUWxR?oc=5)
+
+---
+
+### [村本 高史の「がんを越え、”働く”を見つめる」 第30回 旅立ちを迎えて](https://news.google.com/rss/articles/CBMiUkFVX3lxTE41N29Id1BnRU9nSnVqVUxwaUNFREZNYVVxd3REdk52eHVoWGxlUm1zaHhCYmdmNEJ4NmdPXzR3a1pORElmZi15eUo0b2lqeENlTkE?oc=5)
+
+2026-12-10 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
+
+出典: [日本対がん協会](https://news.google.com/rss/articles/CBMiUkFVX3lxTE41N29Id1BnRU9nSnVqVUxwaUNFREZNYVVxd3REdk52eHVoWGxlUm1zaHhCYmdmNEJ4NmdPXzR3a1pORElmZi15eUo0b2lqeENlTkE?oc=5)
+
+---
+
+### [消化器がんの発生部位の一つが増加傾向にあり、20代の若者にも発症例が見られる。](https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ1B1X3BEWkxoRzNqZU5EM29ZMkZmbjY0bTZnRFJsbk45MERJLUlDdzRLZ3o2bC1rQ24ydnZwSnZ2YzlyY2Z4WGZaWU1jdzczQlYyY3dpcmp4ZS01bnNsdXNsN3VWYXhzNHl6WE5MYzRsbmh2dnhuaXRBM1NmNE9Uc1JpcExiSFpJcVpubnk3d2JFUDZnWWZXMTV3?oc=5)
+
+2026-12-10 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">大腸がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ1B1X3BEWkxoRzNqZU5EM29ZMkZmbjY0bTZnRFJsbk45MERJLUlDdzRLZ3o2bC1rQ24ydnZwSnZ2YzlyY2Z4WGZaWU1jdzczQlYyY3dpcmp4ZS01bnNsdXNsN3VWYXhzNHl6WE5MYzRsbmh2dnhuaXRBM1NmNE9Uc1JpcExiSFpJcVpubnk3d2JFUDZnWWZXMTV3?oc=5)
+
+---
+
+### [がん医療の今を共有する会、患者の治療選択を支える「協働意思決定（SDM）」をテーマにセミナーを開催（一般社団法人がん医療の今を共有する会）(Yahoo!ニュース PR［PR］)](https://news.yahoo.co.jp/articles/f7227c9633468977bb46791444d6b17305652414?source=rss)
+
+2026-12-10 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/f7227c9633468977bb46791444d6b17305652414?source=rss)
+
+---
+
 ### [【訃報】『踊る大捜査線』俳優・北村総一朗さん死去 「膵臓がん」の特徴や治療法を医師が解説(メディカルドック)](https://news.yahoo.co.jp/articles/7e2a825b5ad637c584dabeec3a92c66954fe25df?source=rss)
 
 2026-12-10 <span class="news-indication-tag">がん</span>
@@ -55,6 +155,16 @@ last_modified_at: 2026-12-10
 <span class="news-basis">対応：「癌」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
 
 出典: [Laodong.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxPaTI3cEh4ejd1ZVFJN2hxUzg3M2ttMGRNcTNuVkNiejJGeWdRdTBZVnhDTlQ1cjV6MllvQkhPTlBCQ2oybURIeWxiZV8wNkVwQm1vbzlDY0ljamotUW1udlBheG9Cdl9uZVJ2WGs0cjZ5VUk5RmtfRjIyWXJMWlZyaXRWcV9TMVM5NzkyNUtHcWFtc09Ka3RtUUNqQ21vWkJSRjdfNDln?oc=5)
+
+---
+
+### [メラノーマの浸潤・転移に伴うがん防御機構の不活性化を解明 - Science Tokyo](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhTXdGVHVEakY4TWlRdXBUVTNkMmhjVU56WVdEQzcyUWxuaDJISG9jMHI2Y3NyMlA0dEtyYjFLOENJSERrcWRXNjBnX09wRXpzMkRwRVdB?oc=5)
+
+2026-12-09 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">メラノーマ</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
+
+出典: [Science Tokyo](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhTXdGVHVEakY4TWlRdXBUVTNkMmhjVU56WVdEQzcyUWxuaDJISG9jMHI2Y3NyMlA0dEtyYjFLOENJSERrcWRXNjBnX09wRXpzMkRwRVdB?oc=5)
 
 ---
 
@@ -178,6 +288,46 @@ last_modified_at: 2026-12-10
 
 ---
 
+### [非小細胞肺がんステージ3B、たった2cmの腫瘍で変わった人生と深まった家族の絆](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RSVl1T0dSTW4xTUswS2pzd0J1bFMxbDBSYVUwQlhJQW9rN1hzcUhMa0VmLTNjZFNuRDBQdWcyOVhtTmhoUXkzOUs4dnRCMTg0bDhZ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">非小細胞肺がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RSVl1T0dSTW4xTUswS2pzd0J1bFMxbDBSYVUwQlhJQW9rN1hzcUhMa0VmLTNjZFNuRDBQdWcyOVhtTmhoUXkzOUs4dnRCMTg0bDhZ?oc=5)
+
+---
+
+### [【がん治験体験】HER2遺伝子変異陽性非小細胞肺がん、治療選択のひとつである治験は自分と未来の患者のための希望](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2emV5czg3SEJDbVZnWGE1c3N6TV9SMzlta2FBN3N3cDEwZ3AyLXZ4NWNQZXlzQ3Z6cWJRSmIxNkFxZTVXVFZGd3l5RnpwUnJwdmo3WHp3?oc=5)
+
+2026-12-08 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">非小細胞肺がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2emV5czg3SEJDbVZnWGE1c3N6TV9SMzlta2FBN3N3cDEwZ3AyLXZ4NWNQZXlzQ3Z6cWJRSmIxNkFxZTVXVFZGd3l5RnpwUnJwdmo3WHp3?oc=5)
+
+---
+
+### [急性骨髄性白血病、余命2週間の宣告から骨髄移植を経て見つけた新たな生き方](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtald1aVI4MDRXTTBlUHFUREtkb3pZTUJiVXpTQmFzSEhFRlJFdXA0VjRtekxwN04yc2RpUDlsV3dRSk4tVW5KUWFLc2Rpa1k3Q2w4?oc=5)
+
+2026-12-08 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">骨髄性白血病</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtald1aVI4MDRXTTBlUHFUREtkb3pZTUJiVXpTQmFzSEhFRlJFdXA0VjRtekxwN04yc2RpUDlsV3dRSk4tVW5KUWFLc2Rpa1k3Q2w4?oc=5)
+
+---
+
+### [【がん治験体験】慢性骨髄性白血病、「いつかは薬を止めたい」という願いを胸に臨床試験に参加](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sZmlETHQ4aWtXbHl1c1BiNjFXOWdRMmFicXc3cUZJOWZ3WWtKQzF0cDRFR1hOOE1tY094YUpydlBKUHZWSmhBZTlPWDR5RDNRTE1vbWt3?oc=5)
+
+2026-12-08 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">慢性骨髄性白血病</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sZmlETHQ4aWtXbHl1c1BiNjFXOWdRMmFicXc3cUZJOWZ3WWtKQzF0cDRFR1hOOE1tY094YUpydlBKUHZWSmhBZTlPWDR5RDNRTE1vbWt3?oc=5)
+
+---
+
 ### [直腸がんステージ2B、重い心臓病による手術拒否から自らの行動で道を切り開く](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xWmZQckwxYWRCX3Y5bUNCc0wxR2NqYWcwb3Z3TURDOXpJV3YxY25FbkU2ZjMxbEN3ek4tSG1pZVUxOGs5a25oYU4tUjJYdjI3WXhr?oc=5)
 
 2026-12-08 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">直腸がん</span>
@@ -215,6 +365,16 @@ last_modified_at: 2026-12-10
 <span class="news-basis">対応：「がん」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zSk5Qejg2WVE2UVZIYnJ2anMtcUNVQ2pmQ0lNS2NTUWxLc2pJVGRWQ1hHYzlxSzRjLUx5Y1RPSXpXejE5Vjd3d2JSSmNpNTNjT1lUUFpBbHdpaTFIUnc?oc=5)
+
+---
+
+### [非小細胞肺がんステージ4A、医師との共同意思決定で切り開いた納得の治療](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xVXdyaDhPWFdfcVZfd2VlbC1Vc2I1M0R3SWE5ZGpUbGx1dDA2V0hyS0JTWC1aV195MVMtdEFlSUUwTHU3THotUDhSRDhtZ0IxSXQ4?oc=5)
+
+2026-12-08 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">非小細胞肺がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xVXdyaDhPWFdfcVZfd2VlbC1Vc2I1M0R3SWE5ZGpUbGx1dDA2V0hyS0JTWC1aV195MVMtdEFlSUUwTHU3THotUDhSRDhtZ0IxSXQ4?oc=5)
 
 ---
 
@@ -375,166 +535,6 @@ last_modified_at: 2026-12-10
 <span class="news-basis">対応：「悪性腫瘍」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
 
 出典: [千葉テレビ放送](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmekxtbVJIRDFvZjdSNjlsdUFjdGNrMmVfQi00WEJTVGxHa2VUOC1UTHNyWXg1c2ttYjA0VE5DUk9EODJqYzYyQWUtNVRIbGdOeUtJX09oTy1yNGlBT2Vv?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBGYmhkOThWTHFhT2pvcjBQdmc0cGN1UXppTjlxWFc0dU5zRmVsNHRHOHdfYlgtTE5mS3Q3XzNSWExQdnlCTXBoaEk5cnZSVXRVR29VN0JQUFYxWmtuSTBPOGxmSXUzdjVFLWdCbVE4T3NtVlFuYkFMUlVEbjl2ckU?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOanlXTFE1cFdjUm5IcHVpVjkta1dIN2EySVd5bVl2eVA1VmNydTE5NVZkbnlvdFFjTEs0aWN2Y25ISXBPRWtxMTJGNmhLRmU5WklhWlNsNnR2LUFZYjA2THI1ekNZN1Buc2o2c3FvZVZQOHVyVTNaM2ZNbmxrY1NRd3oybFZQbXV3WVdCTXhB?oc=5) · [ABEMA TIMES](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BNzhLNUk0b3IyRzEtbDRCRC1leV9rd1NnLVdaVVpOOEdPU0hMMDRNYUwwUXVXWHkybVpBMVdaa2VxSGtpQnhSbTI3R0FGRk1ya1A5UA?oc=5) · [ABEMA TIMES](https://news.google.com/rss/articles/CBMiWkFVX3lxTE94NzZ1ZUhuZEFuLWJEQ0VDNU8xalVWc3dKR0NEYWJuWEZ2VDZKNzFpWHZNWU1VYkJiYk50dEFsTmJYMFhkcWVwOWxhblcxSVlwZU8tX2xHakFCUQ?oc=5)
-
----
-
-### [若年層に慢性的な頭痛が見られる場合：脳腫瘍や危険な真菌感染症に注意が必要です。](https://news.google.com/rss/articles/CBMikwFBVV95cUxNRDdxYmxpdnBick1sRDU4VWhrbTZWUzY2MFloVmJXb2E2VEZJb1dFX09zSVZkanBNZFlaVXBYdWZYdC1fQTUxN3hob0swLTlLMTkzeTdmNVVnWGJ0T0ZSNHA3VmlacXhCUzdJODZDNmdXeDkzT3BTN2RNa2NXMm1ESWR5aHJyVkZ1QWlyLWNzMWhhdzA?oc=5)
-
-2026-12-06 <span class="news-indication-tag">腫瘍</span> <span class="news-indication-tag">頭痛</span>
-
-<span class="news-basis">対応：「腫瘍」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNRDdxYmxpdnBick1sRDU4VWhrbTZWUzY2MFloVmJXb2E2VEZJb1dFX09zSVZkanBNZFlaVXBYdWZYdC1fQTUxN3hob0swLTlLMTkzeTdmNVVnWGJ0T0ZSNHA3VmlacXhCUzdJODZDNmdXeDkzT3BTN2RNa2NXMm1ESWR5aHJyVkZ1QWlyLWNzMWhhdzA?oc=5)
-
----
-
-### [予防可能な癌のほぼ半数は、これら二つの習慣に関連している。](https://news.google.com/rss/articles/CBMioAFBVV95cUxOMDhSMklPcmhPclh0M05BaWJ5OHhhWkV1SERVdGdLQmNZRlE0cWRlci1wMnRCdmhYT2toQmRQSUVjM0J1NUlLVEhOX08tOHIwMm1vcDRqbWRTODloamk1TTRIQjNFdWZtTGdyZG80T2xmX0JCbXRqRXRzZnh2TXNiY3FqeVRIeFRLUmJ5VkR5UTBzX2pLRTFOR0dFdmRyZlRt?oc=5)
-
-2026-12-06 <span class="news-indication-tag">癌</span>
-
-<span class="news-basis">対応：「癌」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxOMDhSMklPcmhPclh0M05BaWJ5OHhhWkV1SERVdGdLQmNZRlE0cWRlci1wMnRCdmhYT2toQmRQSUVjM0J1NUlLVEhOX08tOHIwMm1vcDRqbWRTODloamk1TTRIQjNFdWZtTGdyZG80T2xmX0JCbXRqRXRzZnh2TXNiY3FqeVRIeFRLUmJ5VkR5UTBzX2pLRTFOR0dFdmRyZlRt?oc=5)
-
----
-
-### [がんのリスクが高い血液型](https://news.google.com/rss/articles/CBMic0FVX3lxTE1SUmdUQzN6WFFHbkpiMjlmMnBRRVRPTVJfMUthcEdLTzBxR0p2T1I5d1VhcHZyQVJVR3JXeHdPeGRFdW1SRUlTSDNzQWsxU2llZ2E0Tl9KeGdVa3dYMWRvM3hBX0NnbjVqd3NsY0dTTjZSLWM?oc=5)
-
-2026-12-06 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMic0FVX3lxTE1SUmdUQzN6WFFHbkpiMjlmMnBRRVRPTVJfMUthcEdLTzBxR0p2T1I5d1VhcHZyQVJVR3JXeHdPeGRFdW1SRUlTSDNzQWsxU2llZ2E0Tl9KeGdVa3dYMWRvM3hBX0NnbjVqd3NsY0dTTjZSLWM?oc=5)
-
----
-
-### [肺がん疑いで経過観察中に病変が増大、体への負担が少ない治療は手術？放射線療法？　がん電話相談から(産経新聞)](https://news.yahoo.co.jp/articles/56d12217c73b48dffc7543d363d932cac4c1ed34?source=rss)
-
-2026-12-05 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肺がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
-
-出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/56d12217c73b48dffc7543d363d932cac4c1ed34?source=rss)
-
----
-
-### [なぜか仕事ができない人に共通する、たった一つの習慣(ダイヤモンド・オンライン)](https://news.yahoo.co.jp/articles/27c8602cc34ff59260a25ae094ae33e46716b4f8?source=rss)
-
-2026-12-05 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
-
-出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/27c8602cc34ff59260a25ae094ae33e46716b4f8?source=rss)
-
----
-
-### [ジャガー横田、「大腸腫瘍切除」手術後、初のリング決定…１２・１６ＳＳＰＷ後楽園 (スポーツ報知)](https://news.google.com/rss/articles/CBMijgFBVV95cUxQN2V0ZEJmWHJVWGRjWVFRa195MTE5bm5EeGRtSFFlU1FnQzIzeXN2WnI1SThLMWc0U1lGdmlmY1N2bkU0c3VPeUtfVUZiSjlrbEhtWDBtXzAxOEVwcG5rQk5hX2dwdFRidjZMSjF5Tm1BdkNfUGtyakIxS0xvNzJudXQyYk04YzZoYkZBdTh3?oc=5)
-
-2026-12-05 <span class="news-indication-tag">腫瘍</span>
-
-<span class="news-basis">対応：「腫瘍」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxQN2V0ZEJmWHJVWGRjWVFRa195MTE5bm5EeGRtSFFlU1FnQzIzeXN2WnI1SThLMWc0U1lGdmlmY1N2bkU0c3VPeUtfVUZiSjlrbEhtWDBtXzAxOEVwcG5rQk5hX2dwdFRidjZMSjF5Tm1BdkNfUGtyakIxS0xvNzJudXQyYk04YzZoYkZBdTh3?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1xa3RtYXRmcWZ2MTR4ZHA0X21IenJfTi0yOWFfU2ZlbGx1b2xmUnFjZFNGR0x6RXdDYkNTVDZjNXptUGFnS2lmZEU4TjM4YUIyTGJNaHh6bVdjUDQ2OHdXeEtjMF9rb0pFb0pKa3hRVFBrWHpISXpoUGhubEpzQms?oc=5) · [スポーツブル](https://news.google.com/rss/articles/CBMiR0FVX3lxTE52TlpXQU9qRDhmWEtoUUhhaFlualYwaXdHTFJyRGZldDBOZFpLUko5SFBOcnpWbzdTNEJxTDJvWDNlNUdyNExv?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMiigFBVV95cUxPTkd3dVZ0M3ZfRDRnemlac0pqWG94OEwzbzRrRjhWQ2FINzdhaFBSTVZMaWxkRlFzOXNHdnpmZ2t3MUZfTlViNjBHZGhEYkhLRXVacWV4Z3RORVhnVkFOOWc5QXpyNy1VeEZiOEZXdE9QMnUtRERENlFmd1g4SU5qMGlfY0tDdWVuYlHSAYoBQVVfeXFMT05Hd3VWdDN2X0Q0Z3ppWnNKalhveDhMM280a0Y4VkNhSDc3YWhQUk1WTGlsZEZRczlzR3Z6ZmdrdzFGX05VYjYwR2RoRGJIS0V1WnFleGd0TkVYZ1ZBTjlnOUF6cjctVXhGYjhGV3RPUDJ1LURERDZRZndYOElOajBpX2NLQ3VlbmJR?oc=5)
-
----
-
-### [胃がん・食道がん・大腸がん…手術だけど痛くない「内視鏡のプロ」がいる「本当に実力ある病院」を一挙大公開](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VdHZLczBwbW1nVW5MaV9La0FGc2VHTTYwZmVsS0FJR3ZXOTVzajJaaEhYaG40SU9QeEU4UHowRXcyYUhsYkwxY3BKUDBrUW1CVE0tclUtcnQtMTlhTEE?oc=5)
-
-2026-12-05 <span class="news-indication-tag">胃がん</span> <span class="news-indication-tag">食道がん</span> <span class="news-indication-tag">大腸がん</span>
-
-<span class="news-basis">対応：「胃がん」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VdHZLczBwbW1nVW5MaV9La0FGc2VHTTYwZmVsS0FJR3ZXOTVzajJaaEhYaG40SU9QeEU4UHowRXcyYUhsYkwxY3BKUDBrUW1CVE0tclUtcnQtMTlhTEE?oc=5)
-
----
-
-### [がん闘病中の桐谷さん、飲んでいる薬を説明 写真付きで「緑色のパッケージの薬は抗がん剤」](https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2RGVZVVVhVGRzYzRZYTIwQXNCTlJaall5WmdlY1pIZFF2a2FBTDg2X0ZEOXdXeFc3UG5fd0tRLTI5QzBubmlNQ0FxMlY0QmtsNUo3WTh5TXVDR0E5SUE?oc=5)
-
-2026-12-05 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2RGVZVVVhVGRzYzRZYTIwQXNCTlJaall5WmdlY1pIZFF2a2FBTDg2X0ZEOXdXeFc3UG5fd0tRLTI5QzBubmlNQ0FxMlY0QmtsNUo3WTh5TXVDR0E5SUE?oc=5)
-
----
-
-### [歩りえこ、直腸がん手術を乗り越えてグラビア がんサバイバーとして3児の育児もまい進中「多くの人に知ってもらいたい」](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FcHROeTM1TVo1MjlRYUpLZHJLcFhlUmkzMUFheksyZm1IM1lBNndLcE1lY2tRc2xkdUVrd0dGdjJnU0ZFczdJZm16TThMdjRIdGZNbEt1MG9aekRCazFfaFh3THlXUQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">直腸がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
-
-出典: [福井新聞社](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FcHROeTM1TVo1MjlRYUpLZHJLcFhlUmkzMUFheksyZm1IM1lBNndLcE1lY2tRc2xkdUVrd0dGdjJnU0ZFczdJZm16TThMdjRIdGZNbEt1MG9aekRCazFfaFh3THlXUQ?oc=5)
-
----
-
-### [がんの発症リスクが高いＨＢＯＣの女性、着床前診断の実施を申請…国内初か](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lOVlmRExwbDF1RTV1T0hiYnMweFFQSUZTMFU0eTc3RGdLWVU3OFhIZnVEbkFDZ0VmNnN2bFUwNERveFV5WGplbDNVcTdSQnZzSjAxeXpYZllRT1h6bXlIYXFlUUo?oc=5)
-
-2026-12-05 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lOVlmRExwbDF1RTV1T0hiYnMweFFQSUZTMFU0eTc3RGdLWVU3OFhIZnVEbkFDZ0VmNnN2bFUwNERveFV5WGplbDNVcTdSQnZzSjAxeXpYZllRT1h6bXlIYXFlUUo?oc=5)
-
----
-
-### [【闘病】「明日は目が覚めませんように」…青アザと鼻血から始まった『急性リンパ性白血病』(メディカルドック)](https://news.yahoo.co.jp/articles/3a0ba4f163a7989e6784c8cef5fb605fbceef104?source=rss)
-
-2026-12-05 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/3a0ba4f163a7989e6784c8cef5fb605fbceef104?source=rss)
-
----
-
-### [【ラオス】小児がん患者Story ― 治療を終えた2歳の女の子、ソーダちゃん | ラオス | 活動レポート - ジャパンハート JAPAN HEART](https://news.google.com/rss/articles/CBMia0FVX3lxTFBEaFdXVWwzVXVHY3B6UHd5N1B0Mnc2akFBTXMtTXMwWGs0ZGxmdnN1WHUyR0FZdmhwS0V0T1pVTEp6NXY4UGJPS1k5Vml4amVETGlVcHB1cExLNmxyLUJ6SWdicmh0R19Yc1Mw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
-
-出典: [ジャパンハート JAPAN HEART](https://news.google.com/rss/articles/CBMia0FVX3lxTFBEaFdXVWwzVXVHY3B6UHd5N1B0Mnc2akFBTXMtTXMwWGs0ZGxmdnN1WHUyR0FZdmhwS0V0T1pVTEp6NXY4UGJPS1k5Vml4amVETGlVcHB1cExLNmxyLUJ6SWdicmh0R19Yc1Mw?oc=5)
-
----
-
-### [元夫への“口利き”で50万ポンド要求、エプスタインとの繋がり…“お騒がせロイヤル”の離婚後から姿を消した現在までを振り返り(25ans（ヴァンサンカン）)](https://news.yahoo.co.jp/articles/e723be7a00a4b6158b3a16b42c20c5901530bb35?source=rss)
-
-2026-12-04 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
-
-出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/e723be7a00a4b6158b3a16b42c20c5901530bb35?source=rss)
-
----
-
-### [レボリューション・メディシンズ、ドイツとオーストリアでRASONQUEの販売を開始 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTE54NFN6RE5xcEJtVTJFbEJuUWlaMnFEc2Z3TDBUYy00QnJXTWItUko4REh1eDVJSm1yYUdnTUFxeXp6QUxUMFFxNjVHRm5ZVkc1Y2U4QTV4SVRZdlpta21nb2hHX1BONGFnZ2FiV2l6Mnc?oc=5)
-
-2026-12-04 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
-
-出典: [Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTE54NFN6RE5xcEJtVTJFbEJuUWlaMnFEc2Z3TDBUYy00QnJXTWItUko4REh1eDVJSm1yYUdnTUFxeXp6QUxUMFFxNjVHRm5ZVkc1Y2U4QTV4SVRZdlpta21nb2hHX1BONGFnZ2FiV2l6Mnc?oc=5)
-
----
-
-### [AbbVieとGenmab、がん治療薬の適応拡大をめぐる米国申請の遅れを見込む](https://news.google.com/rss/articles/CBMilAFBVV95cUxPRFdjeWtsRU5LcTZqSUpnM3EyWEVhWkM3MWk5WGY3LW0zMTdsT1AzbFM2Q2tFU1JJNjFjaUlFV2JtLUxXNjB5ZUQtenRCampxMW1FSkt4TFVVNzhBZG5lRzh2ME9NTjZ6SFMtWjJ5RE9CTkhaVlFzZ2RIUHBQS0gyM0dKbWdLNkd0djRvLXBKX0RvcnlY?oc=5)
-
-2026-12-04 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
-
-出典: [Mezha.net](https://news.google.com/rss/articles/CBMilAFBVV95cUxPRFdjeWtsRU5LcTZqSUpnM3EyWEVhWkM3MWk5WGY3LW0zMTdsT1AzbFM2Q2tFU1JJNjFjaUlFV2JtLUxXNjB5ZUQtenRCampxMW1FSkt4TFVVNzhBZG5lRzh2ME9NTjZ6SFMtWjJ5RE9CTkhaVlFzZ2RIUHBQS0gyM0dKbWdLNkd0djRvLXBKX0RvcnlY?oc=5)
-
----
-
-### [「健康診断を受けていたのに」毎年乳がん検診もステージ3で発覚 がん当事者2人の思い（ABEMA TIMES）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9JQTJjMll3UnlycHJtekJmQ2dJMVN4aDF1ZF9PbXFDMzdIQ051elBXNkM3Rko5eTlBMjI1UURNNW9Jdy1kLWZkSmJjWHA3dkdMZ3BpVTJOajFIWHI3cTV1M2dsMXVVYU1yYktjdk1URnJaVXllT2VIc0JiaWlnTUk?oc=5)
-
-2026-12-04 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9JQTJjMll3UnlycHJtekJmQ2dJMVN4aDF1ZF9PbXFDMzdIQ051elBXNkM3Rko5eTlBMjI1UURNNW9Jdy1kLWZkSmJjWHA3dkdMZ3BpVTJOajFIWHI3cTV1M2dsMXVVYU1yYktjdk1URnJaVXllT2VIc0JiaWlnTUk?oc=5)
 
 ---
 

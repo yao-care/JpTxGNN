@@ -41,6 +41,16 @@ last_modified_at: 2026-12-10
 
 ## 関連ニュース（50 件）
 
+### [「関節リウマチ」で食べてはいけないものはあるの？薬の効き方に影響する食べ物も解説！ (2026年12月10日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuTDFIX0dFamRGb0I4dTZaZ2JmQ095LURoZkhhb3lJS3NpSHpBTEp5U3dPWEl2UUtHYml1WmZaR2RzNFo0SzZVTWJ0bDVJTXRhZFcwdlAyV0VvQjlqS0E?oc=5)
+
+2026-12-10 <span class="news-indication-tag">関節リウマチ</span>
+
+<span class="news-basis">対応：「関節リウマチ」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuTDFIX0dFamRGb0I4dTZaZ2JmQ095LURoZkhhb3lJS3NpSHpBTEp5U3dPWEl2UUtHYml1WmZaR2RzNFo0SzZVTWJ0bDVJTXRhZFcwdlAyV0VvQjlqS0E?oc=5)
+
+---
+
 ### [【 白血病 】ネイボールさん 今年2回目のインフルエンザ感染「熱と全身の倦怠感が本当に凄まじくて、正直『もう死ぬかと思った…』というくらいしんどかったです」 - Excite エキサイト](https://news.google.com/rss/articles/CBMic0FVX3lxTE42RUFrSURrUWt1dFR1eC1RR3hjTGQ1eEZRTDNUN0NYT0FrNzRTVHM3eGNVLWo3LXJTR3pPb09na2hENFdQLVU0eVlwaWljSmxQRTE5b2ttNzR0Wm9Qd190cmlqLTNpMHk1eWxjenVINFB1Qjg?oc=5)
 
 2026-12-10 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">インフルエンザ</span>
@@ -131,6 +141,26 @@ last_modified_at: 2026-12-10
 
 ---
 
+### [急性骨髄性白血病、余命2週間の宣告から骨髄移植を経て見つけた新たな生き方](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtald1aVI4MDRXTTBlUHFUREtkb3pZTUJiVXpTQmFzSEhFRlJFdXA0VjRtekxwN04yc2RpUDlsV3dRSk4tVW5KUWFLc2Rpa1k3Q2w4?oc=5)
+
+2026-12-08 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">骨髄性白血病</span>
+
+<span class="news-basis">対応：「骨髄性白血病」→ 既存の適応症</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtald1aVI4MDRXTTBlUHFUREtkb3pZTUJiVXpTQmFzSEhFRlJFdXA0VjRtekxwN04yc2RpUDlsV3dRSk4tVW5KUWFLc2Rpa1k3Q2w4?oc=5)
+
+---
+
+### [【がん治験体験】慢性骨髄性白血病、「いつかは薬を止めたい」という願いを胸に臨床試験に参加](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sZmlETHQ4aWtXbHl1c1BiNjFXOWdRMmFicXc3cUZJOWZ3WWtKQzF0cDRFR1hOOE1tY094YUpydlBKUHZWSmhBZTlPWDR5RDNRTE1vbWt3?oc=5)
+
+2026-12-08 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">慢性骨髄性白血病</span>
+
+<span class="news-basis">対応：「慢性骨髄性白血病」→ 既存の適応症</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sZmlETHQ4aWtXbHl1c1BiNjFXOWdRMmFicXc3cUZJOWZ3WWtKQzF0cDRFR1hOOE1tY094YUpydlBKUHZWSmhBZTlPWDR5RDNRTE1vbWt3?oc=5)
+
+---
+
 ### [白血病を乗り越えた16歳、父とNAHAマラソンを走る 「病気と闘う子どもたちに勇気を」](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qMldPeWNrVzRiYTIxQjJKa2ljbTFmTVR0ZTc0VTF2NGh0aTdBaHprWDRvQllob3FYUDZ4bmFzdERtd0luZndwSmNqbXZHbHUyc3I1MGlyaHR6TFd6dHc?oc=5)
 
 2026-12-08 <span class="news-indication-tag">白血病</span>
@@ -138,6 +168,16 @@ last_modified_at: 2026-12-10
 <span class="news-basis">対応：「白血病」→ 既存の適応症</span>
 
 出典: [沖縄タイムス社](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qMldPeWNrVzRiYTIxQjJKa2ljbTFmTVR0ZTc0VTF2NGh0aTdBaHprWDRvQllob3FYUDZ4bmFzdERtd0luZndwSmNqbXZHbHUyc3I1MGlyaHR6TFd6dHc?oc=5)
+
+---
+
+### [慢性関節炎：多くの人が毎日食べている食品に注意しましょう。](https://news.google.com/rss/articles/CBMimgFBVV95cUxOLUYxVkQwbXhQTnl1Nm9mUWxRaE1oeDBpNUFzbnRTODRjUHVYWnU0QVhsOTZjMEd5LWN2dHM5U3c1a3FSYUpuZ080WXl6SW13cENsWDc5OEhxU3pBNlhndUtCWG9yRkh2eVV4em40UWIyNjZqNjAzY1hRbHEzZTJlVG5WZUJENUNhVFNJZVM2SkRLRTRVMGRiQ3hB?oc=5)
+
+2026-12-08 <span class="news-indication-tag">関節炎</span>
+
+<span class="news-basis">対応：「関節炎」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOLUYxVkQwbXhQTnl1Nm9mUWxRaE1oeDBpNUFzbnRTODRjUHVYWnU0QVhsOTZjMEd5LWN2dHM5U3c1a3FSYUpuZ080WXl6SW13cENsWDc5OEhxU3pBNlhndUtCWG9yRkh2eVV4em40UWIyNjZqNjAzY1hRbHEzZTJlVG5WZUJENUNhVFNJZVM2SkRLRTRVMGRiQ3hB?oc=5)
 
 ---
 
@@ -211,6 +251,16 @@ last_modified_at: 2026-12-10
 
 ---
 
+### [胃がん・食道がん・大腸がん…手術だけど痛くない「内視鏡のプロ」がいる「本当に実力ある病院」を一挙大公開](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Yb29FS2JfQ0pZUW5NQjZMVFlJRmUtbUlxVEk5WlFoNzhkWURseC1USFRSMVZSNG1naFNzT1FfU29oOUtjM2JNZS1kU0VIVnM2MjY0dDRVSTQ4ZDRRd1RR?oc=5)
+
+2026-12-05 <span class="news-indication-tag">胃がん</span> <span class="news-indication-tag">食道がん</span> <span class="news-indication-tag">大腸がん</span>
+
+<span class="news-basis">対応：「胃がん」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Yb29FS2JfQ0pZUW5NQjZMVFlJRmUtbUlxVEk5WlFoNzhkWURseC1USFRSMVZSNG1naFNzT1FfU29oOUtjM2JNZS1kU0VIVnM2MjY0dDRVSTQ4ZDRRd1RR?oc=5)
+
+---
+
 ### [胃がん・食道がん・大腸がん…手術だけど痛くない「内視鏡のプロ」がいる「本当に実力ある病院」を一挙大公開](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VdHZLczBwbW1nVW5MaV9La0FGc2VHTTYwZmVsS0FJR3ZXOTVzajJaaEhYaG40SU9QeEU4UHowRXcyYUhsYkwxY3BKUDBrUW1CVE0tclUtcnQtMTlhTEE?oc=5)
 
 2026-12-05 <span class="news-indication-tag">胃がん</span> <span class="news-indication-tag">食道がん</span> <span class="news-indication-tag">大腸がん</span>
@@ -267,7 +317,7 @@ last_modified_at: 2026-12-10
 
 <span class="news-basis">対応：「慢性骨髄性白血病」→ 既存の適応症</span>
 
-出典: [日刊スポーツ](https://news.google.com/rss/articles/CBMilgFBVV95cUxNczIzV1draHhIM1BKTFdvX19wMXBwVDJaV3kwc3FkcmRIbTA1TUx2bml0VWRCM1NLZHNXTEVxSHMwRURUZC0yRDRPb2otckI2akliRnRzME9SNGJtd0Y5U2hRRUpqRjhVZ1VYWG15elpucG5tVTlvamlINXBaaEJ2b3VzUHV3aVJkLVdrV1JRMUpnS3JZT1E?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPaDJvSTlPWkJ3eHAyc0pPQkFULWZFcEhWZVhvR2d2cVN6U3NkaXZhOUpvWDZaVEF4R1hKU2o4SVhNMzRCZ0prN0lsb1Z1ZXBUU29IYjZ3VlZtOEgwRHVLWXN4Z2s2MUdLY3BVMjhoUUg5X3V5YVVTbFhfbEFQZENxYVdEYUM0dWRkREowMUhB?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMinwFBVV95cUxNd09mRUFGMHdoZ0RFeDgwcndaVlFmUzQ2MV84M1lfeHY1Nko3V2hZbXVfTWdIc2tKbHNlZWczMEE1WWltX3h1aVV4cUVIT1RrQzBKQllPWDg3SlkwWXF4U2djYXdLNTIxLWRuM3czYVJDZTFuN2txekRzaExmbXFSMG40eHJlQ2MzQkVBZnVxdFI5cXF2ZktwaDVoZnBGOUnSAaQBQVVfeXFMT3pWdWo3bGVVeXE2TDNxMkRRVXg3VHZmaWRudVZ4amtQaTZQMWJ3OUVyQjRGUFFxMWZMRkhZeVRPWEktYU5VVzFiUXJ2bXlicmh2UTFjbUhodVZfSW1hUklZMmE3Zl9LTHhHdjJJbHA3c3ZleDNycnQ1VEFaMnByaDYyWDRLZ1pNVXZ2NUVKbzdqMmgwZkRmLWU3LVVuNVF5YkxQMng?oc=5)
+出典: [日刊スポーツ](https://news.google.com/rss/articles/CBMilgFBVV95cUxNczIzV1draHhIM1BKTFdvX19wMXBwVDJaV3kwc3FkcmRIbTA1TUx2bml0VWRCM1NLZHNXTEVxSHMwRURUZC0yRDRPb2otckI2akliRnRzME9SNGJtd0Y5U2hRRUpqRjhVZ1VYWG15elpucG5tVTlvamlINXBaaEJ2b3VzUHV3aVJkLVdrV1JRMUpnS3JZT1E?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9vU253U054RnRycTFjUkwtdklSRmVBNHpVZ2o4anQ4eXdmbExsbG0xRzlnOXRYQ2lYbEpxWmY5LUcwYUhuVm5JRjJHemNXUGV1VHNNXzZJdkNISTNNU2ZSdnc0elFobU1mbWp4MkpFT2x5eFZUZldDSDVjbnBUcEk?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPaDJvSTlPWkJ3eHAyc0pPQkFULWZFcEhWZVhvR2d2cVN6U3NkaXZhOUpvWDZaVEF4R1hKU2o4SVhNMzRCZ0prN0lsb1Z1ZXBUU29IYjZ3VlZtOEgwRHVLWXN4Z2s2MUdLY3BVMjhoUUg5X3V5YVVTbFhfbEFQZENxYVdEYUM0dWRkREowMUhB?oc=5)
 
 ---
 
@@ -298,6 +348,16 @@ last_modified_at: 2026-12-10
 <span class="news-basis">対応：「血液がん」→ 既存の適応症</span>
 
 出典: [스타뉴스](https://news.google.com/rss/articles/CBMihAFBVV95cUxQVjBBZGpFeHE2OGFKbVJGNmc2SFQwUUlJQV9oLTR1Qm4tbU9OcEtLblJ0SmQyeGxmS2k2Uk53Y2RlY1p5V3ZYNzNUaUxUOFVSSDVGTU5WNEpwZlNjaDdhZ3VreWVFZ3ZoVzhQdG54OV96MDFlN2JHaFR0YURjc1gtTFNMVEI?oc=5)
+
+---
+
+### [抗リウマチ薬の副作用…咳、息切れ、発熱といった風邪症状に注意する｜高齢者の正しいクスリとの付き合い方](https://news.google.com/rss/articles/CBMia0FVX3lxTE1YaFlqNHZUTFBNZUFVa29JZ0FwcTFjR1hRY3pIeGRTOEJqUHNNM1I5RThySjEtcER2d2I3SUVNeGhMb3lIUlNaY0dPUjV0UVkxMjVLZ1NtZzhpbG1uaWlNNENQckNJaUswVEln?oc=5)
+
+2026-12-04 <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">リウマチ</span>
+
+<span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
+
+出典: [日刊ゲンダイDIGITAL](https://news.google.com/rss/articles/CBMia0FVX3lxTE1YaFlqNHZUTFBNZUFVa29JZ0FwcTFjR1hRY3pIeGRTOEJqUHNNM1I5RThySjEtcER2d2I3SUVNeGhMb3lIUlNaY0dPUjV0UVkxMjVLZ1NtZzhpbG1uaWlNNENQckNJaUswVEln?oc=5)
 
 ---
 
@@ -478,66 +538,6 @@ last_modified_at: 2026-12-10
 <span class="news-basis">対応：「関節リウマチ」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EaXZ1Y2Y1X2dzeUpPREpXRWkzTGlCckpySXYxeHRfUl9QOVdaQ0RMaGVnUFNBQjYxRzctRHRHRUpoSXJKQlBTc3pQX3o0ZTNhS3RTN25VQkJVYlFTQ1Jz?oc=5)
-
----
-
-### [元ソフトバンクの摂津正さん、慢性骨髄性白血病を公表…「運動や仕事も今まで通り」](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TT1VmZWtwMzFQOFdMeFRRS19WRjZrNTFYTmtHektmcTJhWWxyNEZLVkhTMERENzJrMk1uaHplbGU0UHFLbzlpNGZ1N3d2eE5uWUFUMndtNm5kS1k3bXZuWVR2emM?oc=5)
-
-2026-12-03 <span class="news-indication-tag">慢性骨髄性白血病</span>
-
-<span class="news-basis">対応：「慢性骨髄性白血病」→ 既存の適応症</span>
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TT1VmZWtwMzFQOFdMeFRRS19WRjZrNTFYTmtHektmcTJhWWxyNEZLVkhTMERENzJrMk1uaHplbGU0UHFLbzlpNGZ1N3d2eE5uWUFUMndtNm5kS1k3bXZuWVR2emM?oc=5)
-
----
-
-### [［女優 叶和貴子さん］関節リウマチ（３）舞台の合間 痛み止めの点滴](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdThjclpYSVJFZTVpN2RaUFoycm44YU9jdldNcElpclNSQVNQRTBVT2lmT0JuQTZQVmpiV2NMNmlBNEtaMUlKSGdKWVhOZ3B0RExCZWN5TzN1TWRqNEpLNVMxWUpWY1M2dXd5R09fU04wb0dDODNfQ1htbGZLTDBQZlVuSnJIRXBG?oc=5)
-
-2026-12-03 <span class="news-indication-tag">関節リウマチ</span>
-
-<span class="news-basis">対応：「関節リウマチ」→ 既存の適応症</span>
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdThjclpYSVJFZTVpN2RaUFoycm44YU9jdldNcElpclNSQVNQRTBVT2lmT0JuQTZQVmpiV2NMNmlBNEtaMUlKSGdKWVhOZ3B0RExCZWN5TzN1TWRqNEpLNVMxWUpWY1M2dXd5R09fU04wb0dDODNfQ1htbGZLTDBQZlVuSnJIRXBG?oc=5)
-
----
-
-### [［女優 叶和貴子さん］関節リウマチ（４）「声の仕事なら…」将来に光](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVEdkeF9ua0hZN3dSbU42cjdqSlNoMUlfS3NWcEpLcnREV3k4X0J1RWVRRUMtX1dvbng2ODFKaHNMZlZCSm5KcDFYTFZ3MWw1dThBN183TzZSVmtxYWkwNnZkSWx3Y0xoSjlKd3Y4anpsRzYzOElFWlgtX1BWYW1GM1ZqTnI3UEw2?oc=5)
-
-2026-12-03 <span class="news-indication-tag">関節リウマチ</span>
-
-<span class="news-basis">対応：「関節リウマチ」→ 既存の適応症</span>
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVEdkeF9ua0hZN3dSbU42cjdqSlNoMUlfS3NWcEpLcnREV3k4X0J1RWVRRUMtX1dvbng2ODFKaHNMZlZCSm5KcDFYTFZ3MWw1dThBN183TzZSVmtxYWkwNnZkSWx3Y0xoSjlKd3Y4anpsRzYzOElFWlgtX1BWYW1GM1ZqTnI3UEw2?oc=5)
-
----
-
-### [関節炎と皮膚炎に悩む５０代女性 「炎」との「縁」どう断ち切った？](https://news.google.com/rss/articles/CBMilgFBVV95cUxNXzA1MFNwdzF6MkZsekh6U2c2NkwxSVloNHEteEFuYnlxSG83VkdGbzhuS3ZFanNObEdrZUdIN2pMN09KZTAzUEFjMV9xM2V0aUZrN2JtVFZ6cWo0REFza0cyV2wwVmxBLVpMd2cwQlZQTDlOS0Qxa3RLeDBwcGMtall3Z3RkRFZNWHM5VTlESzFpWUNqVkE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">関節炎</span> <span class="news-indication-tag">皮膚炎</span>
-
-<span class="news-basis">対応：「関節炎」→ 既存の適応症</span>
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxNXzA1MFNwdzF6MkZsekh6U2c2NkwxSVloNHEteEFuYnlxSG83VkdGbzhuS3ZFanNObEdrZUdIN2pMN09KZTAzUEFjMV9xM2V0aUZrN2JtVFZ6cWo0REFza0cyV2wwVmxBLVpMd2cwQlZQTDlOS0Qxa3RLeDBwcGMtall3Z3RkRFZNWHM5VTlESzFpWUNqVkE?oc=5)
-
----
-
-### [経口JAK阻害剤「ジセレカ(R)錠100 mg、同錠200 mg」の関節リウマチに係る適応の 承認条件（全例調査）解除について](https://news.google.com/rss/articles/CBMiX0FVX3lxTE93REFjNlI2MVNqUExtNzc0S1dKdUlyZ3lseS1SYWJpZXRxaGVrM3hBQmxraF9BVjJYUjdMZ1pva25MQV92UG1OYlVjNDZFYWNObWFGYXE0U0tmaTNEME9v?oc=5)
-
-2026-12-03 <span class="news-indication-tag">関節リウマチ</span>
-
-<span class="news-basis">対応：「関節リウマチ」→ 既存の適応症</span>
-
-出典: [千葉テレビ放送](https://news.google.com/rss/articles/CBMiX0FVX3lxTE93REFjNlI2MVNqUExtNzc0S1dKdUlyZ3lseS1SYWJpZXRxaGVrM3hBQmxraF9BVjJYUjdMZ1pva25MQV92UG1OYlVjNDZFYWNObWFGYXE0U0tmaTNEME9v?oc=5) · [共同通信PRワイヤー](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CaFB3aFdkMjR2dHhtaEtaR25abWN5SW5hNnVEYlpxSzdIOGI5SU0tRS1oN1U1MTFHbExJTG4wcGlrQ0RTTUI1Z1NXUDBzSjlhUHJtYjFfNGJLcjg?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXU3pReTZfUlczMGFScXFiNVJscl9HdUJUQ25nWHFDX0tIWjN4QVExRHZuQ01ITDhoQ21UMHFOUE9xR0RKM1dobXVKZkJGcWEyZVRwVnVvSFYxRHFpdW9FeEdR?oc=5)
-
----
-
-### [交感神経は「細胞外小胞」を介して乳がん細胞の転移関連形質を高める― 神経とがんをつなぐ新たな情報伝達機構を解明](https://news.google.com/rss/articles/CBMiXkFVX3lxTE56dGRTVmJQU0tiVzRVaUJtTk0yT19WVzNtY2daVEEtaWtNUkNwQlRTV0lSWXRQMk1LeTViV1M5c2xxZjVzOHB4Wkw5UDZfaW1hTldnR0M2VmdiMDlfWHc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [新潟日報](https://news.google.com/rss/articles/CBMiXkFVX3lxTE56dGRTVmJQU0tiVzRVaUJtTk0yT19WVzNtY2daVEEtaWtNUkNwQlRTV0lSWXRQMk1LeTViV1M5c2xxZjVzOHB4Wkw5UDZfaW1hTldnR0M2VmdiMDlfWHc?oc=5)
 
 ---
 

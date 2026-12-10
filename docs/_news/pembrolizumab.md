@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Pembrolizumab に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/pembrolizumab/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Pembrolizumab 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Pembrolizumab に関するニュースは？">
-<strong>Pembrolizumab</strong> には現在 <strong>24 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>Pembrolizumab</strong> には現在 <strong>29 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/pembrolizumab/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（24 件）
+## 関連ニュース（29 件）
+
+### [メラノーマの浸潤・転移に伴うがん防御機構の不活性化を解明 - Science Tokyo](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhTXdGVHVEakY4TWlRdXBUVTNkMmhjVU56WVdEQzcyUWxuaDJISG9jMHI2Y3NyMlA0dEtyYjFLOENJSERrcWRXNjBnX09wRXpzMkRwRVdB?oc=5)
+
+2026-12-09 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">メラノーマ</span>
+
+<span class="news-basis">対応：「メラノーマ」→ 既存の適応症</span>
+
+出典: [Science Tokyo](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhTXdGVHVEakY4TWlRdXBUVTNkMmhjVU56WVdEQzcyUWxuaDJISG9jMHI2Y3NyMlA0dEtyYjFLOENJSERrcWRXNjBnX09wRXpzMkRwRVdB?oc=5)
+
+---
 
 ### [【岡山大学】大規模データを用いて統合失調症患者さんの肺がん治療の受療率を明らかに～特に、抗がん剤治療を受ける人が少ないことを確認～ - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE55V2p3Um9SaWRsdE1vbW9zb0Y2LTRLUGJhT0VxbXZjNDlnaDBtal9yNWM3TjU3MTBnX0lWQnpmdUxXbnVFbkEtLTNGaDBDRXRCWUxtX1lVS0RDNlB1SEFZT2dCZnk4d084bmc?oc=5)
 
@@ -53,6 +63,36 @@ last_modified_at: 2026-12-09
 
 ---
 
+### [大和、Akesoの目標株価を130香港ドルに引き上げ 肺がん治療薬の世界第3相試験が成功 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTFBCdEpuZWNRQThMUjljR20wNmh2bUNBM2NTazdMS3FzWFVoSDM1aUZQODNMdnNET21XRzA1M19aUDZYdTNPdEhXeDNoc3NRM3dIT1RNRW1ESEdYcGliZkJpTnhjUGE1ZDJpOGx0YmlLVWVRQlR3?oc=5)
+
+2026-12-08 <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
+
+出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTFBCdEpuZWNRQThMUjljR20wNmh2bUNBM2NTazdMS3FzWFVoSDM1aUZQODNMdnNET21XRzA1M19aUDZYdTNPdEhXeDNoc3NRM3dIT1RNRW1ESEdYcGliZkJpTnhjUGE1ZDJpOGx0YmlLVWVRQlR3?oc=5)
+
+---
+
+### [非小細胞肺がんステージ3B、たった2cmの腫瘍で変わった人生と深まった家族の絆](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RSVl1T0dSTW4xTUswS2pzd0J1bFMxbDBSYVUwQlhJQW9rN1hzcUhMa0VmLTNjZFNuRDBQdWcyOVhtTmhoUXkzOUs4dnRCMTg0bDhZ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">非小細胞肺がん</span>
+
+<span class="news-basis">対応：「非小細胞肺がん」→ 既存の適応症</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RSVl1T0dSTW4xTUswS2pzd0J1bFMxbDBSYVUwQlhJQW9rN1hzcUhMa0VmLTNjZFNuRDBQdWcyOVhtTmhoUXkzOUs4dnRCMTg0bDhZ?oc=5)
+
+---
+
+### [【がん治験体験】HER2遺伝子変異陽性非小細胞肺がん、治療選択のひとつである治験は自分と未来の患者のための希望](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2emV5czg3SEJDbVZnWGE1c3N6TV9SMzlta2FBN3N3cDEwZ3AyLXZ4NWNQZXlzQ3Z6cWJRSmIxNkFxZTVXVFZGd3l5RnpwUnJwdmo3WHp3?oc=5)
+
+2026-12-08 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">非小細胞肺がん</span>
+
+<span class="news-basis">対応：「非小細胞肺がん」→ 既存の適応症</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2emV5czg3SEJDbVZnWGE1c3N6TV9SMzlta2FBN3N3cDEwZ3AyLXZ4NWNQZXlzQ3Z6cWJRSmIxNkFxZTVXVFZGd3l5RnpwUnJwdmo3WHp3?oc=5)
+
+---
+
 ### [指にできた、痛みも痒みもない病変から皮膚がんが発見された。](https://news.google.com/rss/articles/CBMilwFBVV95cUxPaFU5aDJnZFFFYzlNcFhQUjFRakhkN2dWSGsxdnQyVUQ2ZkN5TlBCUmdXeUNCalFsUkpHSkozMVVFLTdOM0hJVUZpOTdaSXlONkxSd09WdmtiZldnbmV2dkNfQzdwS3pHSHJkQ1hfeldXR1JvTE40NEJjYjRpbG51bktGcjFQUGJScE5pOHJLUkdndFpYRjFj?oc=5)
 
 2026-12-08 <span class="news-indication-tag">皮膚がん</span>
@@ -60,6 +100,16 @@ last_modified_at: 2026-12-09
 <span class="news-basis">対応：「皮膚がん」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPaFU5aDJnZFFFYzlNcFhQUjFRakhkN2dWSGsxdnQyVUQ2ZkN5TlBCUmdXeUNCalFsUkpHSkozMVVFLTdOM0hJVUZpOTdaSXlONkxSd09WdmtiZldnbmV2dkNfQzdwS3pHSHJkQ1hfeldXR1JvTE40NEJjYjRpbG51bktGcjFQUGJScE5pOHJLUkdndFpYRjFj?oc=5)
+
+---
+
+### [非小細胞肺がんステージ4A、医師との共同意思決定で切り開いた納得の治療](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xVXdyaDhPWFdfcVZfd2VlbC1Vc2I1M0R3SWE5ZGpUbGx1dDA2V0hyS0JTWC1aV195MVMtdEFlSUUwTHU3THotUDhSRDhtZ0IxSXQ4?oc=5)
+
+2026-12-08 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">非小細胞肺がん</span>
+
+<span class="news-basis">対応：「非小細胞肺がん」→ 既存の適応症</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xVXdyaDhPWFdfcVZfd2VlbC1Vc2I1M0R3SWE5ZGpUbGx1dDA2V0hyS0JTWC1aV195MVMtdEFlSUUwTHU3THotUDhSRDhtZ0IxSXQ4?oc=5)
 
 ---
 

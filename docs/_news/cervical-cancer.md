@@ -3,9 +3,9 @@ layout: default
 title: "子宮頸がん (cervical cancer) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "子宮頸がん (cervical cancer) に関する健康ニュース。ニュース 12 件、関連医薬品 3 件。"
+description: "子宮頸がん (cervical cancer) に関する健康ニュース。ニュース 11 件、関連医薬品 3 件。"
 permalink: /news/cervical-cancer/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 ---
 
 # 子宮頸がん (cervical cancer) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="子宮頸がん (cervical cancer) に関するニュースは？">
-<strong>子宮頸がん (cervical cancer)</strong> には現在 <strong>12 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>子宮頸がん (cervical cancer)</strong> には現在 <strong>11 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 関連ニュース（12 件）
+## 関連ニュース（11 件）
 
 ### [HPVワクチン積極的勧奨再開、子宮頸がん検索関心の増加と関連](https://news.google.com/rss/articles/CBMiggFBVV95cUxON2RwdWJ6dFdyXy1ZajRuUThDUWZOdTRQVTZsMnE2SnY4ZGhpLTk3eDNZWnRaa21HUEd6V3ZUYTdkQThKdWFTV2VBXzA3Y05QdEluc1JKbjdXUW43WUIxS2VjVURZcXd3dHhrVGwxcXBpV2ZxaF85VUltTlFlREZWZHpn?oc=5)
 
@@ -119,14 +119,6 @@ last_modified_at: 2026-12-06
 2026-11-13
 
 出典: [日本経済新聞](https://news.google.com/rss/articles/CBMibEFVX3lxTE8xemhISjI5THlfQWVjSjZxSUMtOElNMWs3ejktNTd6M2R5WXUzUDl4eUtCTHVqWWNpWkpSX0NBUnNKOGp1YUdJWjVHY19aNUhTUmlYSUthQ1Z2Rk1STlFKT0JycUlBNFNGUG9ybQ?oc=5)
-
----
-
-### [ワクチンでがん予防～子宮頸がん、ＨＰＶ関連がん（自治医科大付属さいたま医療センター　今野良名誉教授）～](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1xLU1EMmR2MDZ2NlQwYlpvU1VsUHl4b3RiellyTTNGVktwZlJFWHNTTGxxM21ScEU3WUM2TnZqckN2a0xlR3h2VDc1NTTSAVJBVV95cUxOaDFfX19NMDZzSWNlcnZiOXRqQXlaTlFhZDQ1RmFERXEyX3R0LWpuelNQbjBJbUQ5QlB3VS01eG9FdkZ3ZDBJTmRoNmJxai1WUXN3?oc=5)
-
-2026-11-10
-
-出典: [時事メディカル](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1xLU1EMmR2MDZ2NlQwYlpvU1VsUHl4b3RiellyTTNGVktwZlJFWHNTTGxxM21ScEU3WUM2TnZqckN2a0xlR3h2VDc1NTTSAVJBVV95cUxOaDFfX19NMDZzSWNlcnZiOXRqQXlaTlFhZDQ1RmFERXEyX3R0LWpuelNQbjBJbUQ5QlB3VS01eG9FdkZ3ZDBJTmRoNmJxai1WUXN3?oc=5)
 
 ---
 

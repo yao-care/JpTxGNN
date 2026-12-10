@@ -3,9 +3,9 @@ layout: default
 title: "肺がん (small cell lung carcinoma) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "肺がん (small cell lung carcinoma) に関する健康ニュース。ニュース 14 件、関連医薬品 16 件。"
+description: "肺がん (small cell lung carcinoma) に関する健康ニュース。ニュース 15 件、関連医薬品 16 件。"
 permalink: /news/small-cell-lung-carcinoma/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # 肺がん (small cell lung carcinoma) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="肺がん (small cell lung carcinoma) に関するニュースは？">
-<strong>肺がん (small cell lung carcinoma)</strong> には現在 <strong>14 件</strong>の関連ニュースと 16 件の関連医薬品があります。
+<strong>肺がん (small cell lung carcinoma)</strong> には現在 <strong>15 件</strong>の関連ニュースと 16 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -52,13 +52,21 @@ last_modified_at: 2026-12-09
 </ul>
 </div>
 
-## 関連ニュース（14 件）
+## 関連ニュース（15 件）
 
 ### [【岡山大学】大規模データを用いて統合失調症患者さんの肺がん治療の受療率を明らかに～特に、抗がん剤治療を受ける人が少ないことを確認～ - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE55V2p3Um9SaWRsdE1vbW9zb0Y2LTRLUGJhT0VxbXZjNDlnaDBtal9yNWM3TjU3MTBnX0lWQnpmdUxXbnVFbkEtLTNGaDBDRXRCWUxtX1lVS0RDNlB1SEFZT2dCZnk4d084bmc?oc=5)
 
 2026-12-09
 
 出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE55V2p3Um9SaWRsdE1vbW9zb0Y2LTRLUGJhT0VxbXZjNDlnaDBtal9yNWM3TjU3MTBnX0lWQnpmdUxXbnVFbkEtLTNGaDBDRXRCWUxtX1lVS0RDNlB1SEFZT2dCZnk4d084bmc?oc=5)
+
+---
+
+### [大和、Akesoの目標株価を130香港ドルに引き上げ 肺がん治療薬の世界第3相試験が成功 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTFBCdEpuZWNRQThMUjljR20wNmh2bUNBM2NTazdMS3FzWFVoSDM1aUZQODNMdnNET21XRzA1M19aUDZYdTNPdEhXeDNoc3NRM3dIT1RNRW1ESEdYcGliZkJpTnhjUGE1ZDJpOGx0YmlLVWVRQlR3?oc=5)
+
+2026-12-08
+
+出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTFBCdEpuZWNRQThMUjljR20wNmh2bUNBM2NTazdMS3FzWFVoSDM1aUZQODNMdnNET21XRzA1M19aUDZYdTNPdEhXeDNoc3NRM3dIT1RNRW1ESEdYcGliZkJpTnhjUGE1ZDJpOGx0YmlLVWVRQlR3?oc=5)
 
 ---
 

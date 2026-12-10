@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Ketoconazole に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/ketoconazole/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 ---
 
 # Ketoconazole 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Ketoconazole に関するニュースは？">
-<strong>Ketoconazole</strong> には現在 <strong>1 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>Ketoconazole</strong> には現在 <strong>3 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/ketoconazole/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（1 件）
+## 関連ニュース（3 件）
+
+### [【徹底比較】メンズニキビケアのおすすめ人気ランキング【2026年12月】](https://news.google.com/rss/articles/CBMiPkFVX3lxTE4tZldLYUpMbDRMcVk0Q2dUdXliTnNLZ2tDT2I0dTNyLTNCMlQ0cW91UmRfZTFzUTB0cUxxVGRB?oc=5)
+
+2026-12-07 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 予測適応症「ニキビ (acne) (acne (disease))」（L4）</span>
+
+出典: [マイベスト](https://news.google.com/rss/articles/CBMiPkFVX3lxTE4tZldLYUpMbDRMcVk0Q2dUdXliTnNLZ2tDT2I0dTNyLTNCMlQ0cW91UmRfZTFzUTB0cUxxVGRB?oc=5)
+
+---
+
+### [【徹底比較】男子の思春期ニキビにおすすめのスキンケア・市販薬のおすすめ人気ランキング【2026年12月】](https://news.google.com/rss/articles/CBMiPkFVX3lxTE9BTzRLOUR1cWoxb0N1X3AtaVBnd3RfRm40REFqOHZILXRFRml3Mm1hMjBfTkVkQW5OYTZ6b09R?oc=5)
+
+2026-12-07 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 予測適応症「ニキビ (acne) (acne (disease))」（L4）</span>
+
+出典: [マイベスト](https://news.google.com/rss/articles/CBMiPkFVX3lxTE9BTzRLOUR1cWoxb0N1X3AtaVBnd3RfRm40REFqOHZILXRFRml3Mm1hMjBfTkVkQW5OYTZ6b09R?oc=5)
+
+---
 
 ### [関節炎と皮膚炎に悩む５０代女性 「炎」との「縁」どう断ち切った？](https://news.google.com/rss/articles/CBMilgFBVV95cUxNXzA1MFNwdzF6MkZsekh6U2c2NkwxSVloNHEteEFuYnlxSG83VkdGbzhuS3ZFanNObEdrZUdIN2pMN09KZTAzUEFjMV9xM2V0aUZrN2JtVFZ6cWo0REFza0cyV2wwVmxBLVpMd2cwQlZQTDlOS0Qxa3RLeDBwcGMtall3Z3RkRFZNWHM5VTlESzFpWUNqVkE?oc=5)
 

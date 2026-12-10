@@ -3,9 +3,9 @@ layout: default
 title: "統合失調症 (schizophrenia) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "統合失調症 (schizophrenia) に関する健康ニュース。ニュース 12 件、関連医薬品 14 件。"
+description: "統合失調症 (schizophrenia) に関する健康ニュース。ニュース 13 件、関連医薬品 14 件。"
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # 統合失調症 (schizophrenia) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="統合失調症 (schizophrenia) に関するニュースは？">
-<strong>統合失調症 (schizophrenia)</strong> には現在 <strong>12 件</strong>の関連ニュースと 14 件の関連医薬品があります。
+<strong>統合失調症 (schizophrenia)</strong> には現在 <strong>13 件</strong>の関連ニュースと 14 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -50,7 +50,15 @@ last_modified_at: 2026-12-09
 </ul>
 </div>
 
-## 関連ニュース（12 件）
+## 関連ニュース（13 件）
+
+### [現代人を守るネアンデルタール人の遺伝子変異、統合失調症に関する「驚くべき兆候」発見(CNN.co.jp)](https://news.yahoo.co.jp/articles/59792cf569b6f45feeb15d75023f724c97129b73?source=rss)
+
+2026-12-10
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/59792cf569b6f45feeb15d75023f724c97129b73?source=rss)
+
+---
 
 ### [陸自射撃場で3人が死傷した発砲事件の裁判 犯行時の被告に“統合失調症の前兆” 起訴後に精神鑑定した医師が証言 - Excite エキサイト](https://news.google.com/rss/articles/CBMic0FVX3lxTE1qLXNTeHdTZzhJLTQ0UDcwbURYcTVHMVd3azhrM0hfYnRybmpzUWZGM1FDd2ZVY3l6NTRZdU9GeDI3eUFhTzI5QndFVVpWYnJTMEhFa1ZBYzhta2RweWp3cFM5ODFGYXUzM2tzOWt2ZTBlNGM?oc=5)
 

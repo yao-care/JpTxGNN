@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Pergolide に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/pergolide/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Pergolide 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Pergolide に関するニュースは？">
-<strong>Pergolide</strong> には現在 <strong>14 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Pergolide</strong> には現在 <strong>15 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/pergolide/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（14 件）
+## 関連ニュース（15 件）
+
+### [現代人を守るネアンデルタール人の遺伝子変異、統合失調症に関する「驚くべき兆候」発見(CNN.co.jp)](https://news.yahoo.co.jp/articles/59792cf569b6f45feeb15d75023f724c97129b73?source=rss)
+
+2026-12-10 <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 予測適応症「統合失調症 (schizophrenia)」（L5）</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/59792cf569b6f45feeb15d75023f724c97129b73?source=rss)
+
+---
 
 ### [陸自射撃場で3人が死傷した発砲事件の裁判 犯行時の被告に“統合失調症の前兆” 起訴後に精神鑑定した医師が証言 - Excite エキサイト](https://news.google.com/rss/articles/CBMic0FVX3lxTE1qLXNTeHdTZzhJLTQ0UDcwbURYcTVHMVd3azhrM0hfYnRybmpzUWZGM1FDd2ZVY3l6NTRZdU9GeDI3eUFhTzI5QndFVVpWYnJTMEhFa1ZBYzhta2RweWp3cFM5ODFGYXUzM2tzOWt2ZTBlNGM?oc=5)
 

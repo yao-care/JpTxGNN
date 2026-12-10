@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Ozenoxacin に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/ozenoxacin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Ozenoxacin 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Ozenoxacin に関するニュースは？">
-<strong>Ozenoxacin</strong> には現在 <strong>10 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>Ozenoxacin</strong> には現在 <strong>12 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/ozenoxacin/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（10 件）
+## 関連ニュース（12 件）
 
 ### [マラリアの症例数は、2025年と比較して96％減少するだろう。](https://news.google.com/rss/articles/CBMidkFVX3lxTE5KSjdaWjlJVG9KVlMxckJlaFFrNmMtZG1MdklxWFZBTElDRmJKcHE1eXdKUDFXeGJNQ29kM2NMUzBZczRUWE9RRkZ2Qml5bTZVcVR3ajFxWmpuVGVWSl9iV2tIWk82OTNvTFZGY2RMRzNtQWtSZHc?oc=5)
 
@@ -42,6 +42,26 @@ last_modified_at: 2026-12-08
 <span class="news-basis">対応：「マラリア」→ 予測適応症「マラリア (malaria)」（L5）</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMidkFVX3lxTE5KSjdaWjlJVG9KVlMxckJlaFFrNmMtZG1MdklxWFZBTElDRmJKcHE1eXdKUDFXeGJNQ29kM2NMUzBZczRUWE9RRkZ2Qml5bTZVcVR3ajFxWmpuVGVWSl9iV2tIWk82OTNvTFZGY2RMRzNtQWtSZHc?oc=5)
+
+---
+
+### [【徹底比較】メンズニキビケアのおすすめ人気ランキング【2026年12月】](https://news.google.com/rss/articles/CBMiPkFVX3lxTE4tZldLYUpMbDRMcVk0Q2dUdXliTnNLZ2tDT2I0dTNyLTNCMlQ0cW91UmRfZTFzUTB0cUxxVGRB?oc=5)
+
+2026-12-07 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
+
+出典: [マイベスト](https://news.google.com/rss/articles/CBMiPkFVX3lxTE4tZldLYUpMbDRMcVk0Q2dUdXliTnNLZ2tDT2I0dTNyLTNCMlQ0cW91UmRfZTFzUTB0cUxxVGRB?oc=5)
+
+---
+
+### [【徹底比較】男子の思春期ニキビにおすすめのスキンケア・市販薬のおすすめ人気ランキング【2026年12月】](https://news.google.com/rss/articles/CBMiPkFVX3lxTE9BTzRLOUR1cWoxb0N1X3AtaVBnd3RfRm40REFqOHZILXRFRml3Mm1hMjBfTkVkQW5OYTZ6b09R?oc=5)
+
+2026-12-07 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
+
+出典: [マイベスト](https://news.google.com/rss/articles/CBMiPkFVX3lxTE9BTzRLOUR1cWoxb0N1X3AtaVBnd3RfRm40REFqOHZILXRFRml3Mm1hMjBfTkVkQW5OYTZ6b09R?oc=5)
 
 ---
 

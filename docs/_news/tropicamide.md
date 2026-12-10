@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Tropicamide に関する健康ニュース。予測適応症 3 件。"
 permalink: /news/tropicamide/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 ---
 
 # Tropicamide 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Tropicamide に関するニュースは？">
-<strong>Tropicamide</strong> には現在 <strong>1 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
+<strong>Tropicamide</strong> には現在 <strong>2 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/tropicamide/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（1 件）
+## 関連ニュース（2 件）
+
+### [クローン病・潰瘍性大腸炎・過敏性腸症候群（IBS）の体験談や専門家の声を届ける「お腹とくらすラジオ」をGコミュニティを](https://news.google.com/rss/articles/CBMie0FVX3lxTE5PLVZrdUFEQnlzSWl0aVlRWjZXeFZibklUWEplNk5ybUdJRnJqc3dISWhaZlY2bHpXT08tTkxnUENJZ2gtZy1FY0lzdEFQUG15ZWpYQmtsZS10alVhLXhqU0ktNHM1OFJ2MlppeFJBdWtuUnN2cEM4aHpUQQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">過敏性腸症候群</span>
+
+<span class="news-basis">対応：「過敏性腸症候群」→ 予測適応症「irritable bowel syndrome」（L5）</span>
+
+出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMie0FVX3lxTE5PLVZrdUFEQnlzSWl0aVlRWjZXeFZibklUWEplNk5ybUdJRnJqc3dISWhaZlY2bHpXT08tTkxnUENJZ2gtZy1FY0lzdEFQUG15ZWpYQmtsZS10alVhLXhqU0ktNHM1OFJ2MlppeFJBdWtuUnN2cEM4aHpUQQ?oc=5)
+
+---
 
 ### [繰り返す腹痛に悩む３０代の女性教師 授業中はトイレに行けず…過敏性腸症候群](https://news.google.com/rss/articles/CBMikAFBVV95cUxPd3VSRFhUOWVUdnA5aXdzUWgzbjRsWGFCZW9EWmVvSFNnUlN2b0xqX0Z5ZDVBOVU0RF94WnFidXI4b0ZXa3Z5b3FRU3cxNGNwTEtLdlRlWGdBZmhDRFp5Y3E1dThBS1RyOE1aejYyNnlXejZWMTc5VUtjdmI2YWxJM3BhMk5QYm5IOEE0c05SbG0?oc=5)
 

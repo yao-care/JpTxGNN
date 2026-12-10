@@ -3,9 +3,9 @@ layout: default
 title: "糖尿病 (diabetes mellitus) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "糖尿病 (diabetes mellitus) に関する健康ニュース。ニュース 28 件、関連医薬品 14 件。"
+description: "糖尿病 (diabetes mellitus) に関する健康ニュース。ニュース 29 件、関連医薬品 14 件。"
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # 糖尿病 (diabetes mellitus) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="糖尿病 (diabetes mellitus) に関するニュースは？">
-<strong>糖尿病 (diabetes mellitus)</strong> には現在 <strong>28 件</strong>の関連ニュースと 14 件の関連医薬品があります。
+<strong>糖尿病 (diabetes mellitus)</strong> には現在 <strong>29 件</strong>の関連ニュースと 14 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -43,13 +43,21 @@ last_modified_at: 2026-12-09
 </ul>
 </div>
 
-## 関連ニュース（28 件）
+## 関連ニュース（29 件）
 
 ### [ストレスで血糖値が上がるのはなぜ？ 『糖尿病』治療で心の負担にも目を向けたい理由を医師が解説(メディカルドック)](https://news.yahoo.co.jp/articles/139db2f3c7d6dd1cebe20da4920971b552ca28ee?source=rss)
 
 2026-12-09
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/139db2f3c7d6dd1cebe20da4920971b552ca28ee?source=rss)
+
+---
+
+### [忙しいライフスタイルの中でも、積極的に血糖値を管理しましょう。](https://news.google.com/rss/articles/CBMihAFBVV95cUxPVnkzWHhMNHRHS215QzZxRUQ5U2V4SUY0RS15Nl9LWEltenppbjlndnpWY0lEQ25TYzIyZmF0NDJZMXJRbkd6SGNnVTJLTE9JbzI2VG9lTThUU2lBWGFKQVJEN2lSSlhjenRYaXVIcEwxV24zbHlMLVZCRWFTMVdJYjBnalI?oc=5)
+
+2026-12-09
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxPVnkzWHhMNHRHS215QzZxRUQ5U2V4SUY0RS15Nl9LWEltenppbjlndnpWY0lEQ25TYzIyZmF0NDJZMXJRbkd6SGNnVTJLTE9JbzI2VG9lTThUU2lBWGFKQVJEN2lSSlhjenRYaXVIcEwxV24zbHlMLVZCRWFTMVdJYjBnalI?oc=5)
 
 ---
 

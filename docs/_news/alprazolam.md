@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="ソラナックス０．４ｍｇ錠（選） に関するニュースは？">
-<strong>ソラナックス０．４ｍｇ錠（選）</strong> には現在 <strong>25 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
+<strong>ソラナックス０．４ｍｇ錠（選）</strong> には現在 <strong>26 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/alprazolam/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（25 件）
+## 関連ニュース（26 件）
+
+### [クローン病・潰瘍性大腸炎・過敏性腸症候群（IBS）の体験談や専門家の声を届ける「お腹とくらすラジオ」をGコミュニティを](https://news.google.com/rss/articles/CBMie0FVX3lxTE5PLVZrdUFEQnlzSWl0aVlRWjZXeFZibklUWEplNk5ybUdJRnJqc3dISWhaZlY2bHpXT08tTkxnUENJZ2gtZy1FY0lzdEFQUG15ZWpYQmtsZS10alVhLXhqU0ktNHM1OFJ2MlppeFJBdWtuUnN2cEM4aHpUQQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">過敏性腸症候群</span>
+
+<span class="news-basis">対応：「過敏性腸症候群」→ 既存の適応症</span>
+
+出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMie0FVX3lxTE5PLVZrdUFEQnlzSWl0aVlRWjZXeFZibklUWEplNk5ybUdJRnJqc3dISWhaZlY2bHpXT08tTkxnUENJZ2gtZy1FY0lzdEFQUG15ZWpYQmtsZS10alVhLXhqU0ktNHM1OFJ2MlppeFJBdWtuUnN2cEM4aHpUQQ?oc=5)
+
+---
 
 ### [認知症患者の睡眠障害が自殺リスクと関連か｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iM0YtZzM2blpGVndBU3RWT1RZZmtPZV9PSFpDMHl2R3FNbTEtbVJ6eUNPc0xPaWN6YldlcVRZV3FoUmZibUxRWkdLOWhucDVQeVJmcTZZYTVadlRzZGVn?oc=5)
 

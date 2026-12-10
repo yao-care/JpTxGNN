@@ -32,6 +32,30 @@ last_modified_at: 2026-12-10
 
 ## 関連ニュース（50 件）
 
+### [「あそこは私の家じゃない。家に帰りたい…」と繰り返す〈老人ホーム入居中・要介護3〉の82歳妻。家に帰してあげられないかと話し合う夫と長女に、長男が投げかけた〈素朴な疑問〉【FPが解説】(THE GOLD ONLINE（ゴールドオンライン）)](https://news.yahoo.co.jp/articles/7a6a0491811d6ebba56e099a89c007e11822bc07?source=rss)
+
+2026-12-10
+
+出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/7a6a0491811d6ebba56e099a89c007e11822bc07?source=rss)
+
+---
+
+### [認知症の母と13年綴ったエンディングノート、14年目にした決断と達成感の正体(介護ポストセブン)](https://news.yahoo.co.jp/articles/dbd28dc050be7ed44bace96cff203c2e1a342122?source=rss)
+
+2026-12-10
+
+出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/dbd28dc050be7ed44bace96cff203c2e1a342122?source=rss)
+
+---
+
+### [【最新研究】1日5分の「息の上がる動き」が認知症リスクを半減させる](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRcDB1WlliajI1Nnd6aVNkeHNZQ1dEMTZ3aVNVMTRldGZwVV9mOGxpUWF1X3J1R2JLYWU4Z0U3M2doVC1oclJDUTBWT201VUdRa1ZV?oc=5)
+
+2026-12-10
+
+出典: [クーリエ・ジャポン](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRcDB1WlliajI1Nnd6aVNkeHNZQ1dEMTZ3aVNVMTRldGZwVV9mOGxpUWF1X3J1R2JLYWU4Z0U3M2doVC1oclJDUTBWT201VUdRa1ZV?oc=5)
+
+---
+
 ### [認知症患者の睡眠障害が自殺リスクと関連か｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iM0YtZzM2blpGVndBU3RWT1RZZmtPZV9PSFpDMHl2R3FNbTEtbVJ6eUNPc0xPaWN6YldlcVRZV3FoUmZibUxRWkdLOWhucDVQeVJmcTZZYTVadlRzZGVn?oc=5)
 
 2026-12-09
@@ -405,30 +429,6 @@ last_modified_at: 2026-12-10
 2026-11-18
 
 出典: [クーリエ・ジャポン](https://news.google.com/rss/articles/CBMiugFBVV95cUxNeGpzWm15ekVMVmNfa2FnQ3c5TVd0bmtPQkttcG9ZY3pVTTlvT1JSV0Q4NFR6cWJEVUVFLW0zRUpVbFE2MUxqcnRPT2NmdWs3MDI0Y2dkT0VOOWNPYUlQMEJVSjA1clI3Zjc5a0haQWdUWGQwNnhsTFgxdW9YX2xrdi1MMmloNmZJT01NLVhSUXBSaDRjSGsydk1kRFh5NWZUeDFyQ1Q1T3puZmI5MFk0d1ROOEE0cC1qRHc?oc=5)
-
----
-
-### [「うっかり昼寝」は認知症の前ぶれ？ 記憶の衰えより先に現れる「サイン」 | 10年間の追跡研究が示唆すること](https://news.google.com/rss/articles/CBMiU0FVX3lxTE03clVxWlBwQWc5ZElyMEo4RHl2NjBtVEFQRllSUmJKWjRGUlBzLVFxcFZ2NUdPSGRZNDdoZlcyRlIxLWZvY3RqUC00Uzc4cG1iZkJv?oc=5)
-
-2026-11-18
-
-出典: [クーリエ・ジャポン](https://news.google.com/rss/articles/CBMiU0FVX3lxTE03clVxWlBwQWc5ZElyMEo4RHl2NjBtVEFQRllSUmJKWjRGUlBzLVFxcFZ2NUdPSGRZNDdoZlcyRlIxLWZvY3RqUC00Uzc4cG1iZkJv?oc=5)
-
----
-
-### [メイヨー・クリニックの研究、血液マーカーが認知機能低下リスクの推定に役立つ可能性を示す](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdW5nSWZ4YlEwN25KS0NKblY0djJDQXhleE9keXNGUm9leWVZSXE4YkU5X2h5c1dhdGFlVEFDcmZEejJqZ3ZGU2hjX2ppRXBMdjRDSElobXV2U0NZWjhBa2s1NXlVTjFfaVhMQWZmZWtvNDRJMDhIdmlqdVpUbHZzZF93TnBjaktqV2haZl9qalgycGpZOVRWRw?oc=5)
-
-2026-11-18
-
-出典: [Mezha.net](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdW5nSWZ4YlEwN25KS0NKblY0djJDQXhleE9keXNGUm9leWVZSXE4YkU5X2h5c1dhdGFlVEFDcmZEejJqZ3ZGU2hjX2ppRXBMdjRDSElobXV2U0NZWjhBa2s1NXlVTjFfaVhMQWZmZWtvNDRJMDhIdmlqdVpUbHZzZF93TnBjaktqV2haZl9qalgycGpZOVRWRw?oc=5)
-
----
-
-### [認知症リスクを高める慢性的な孤独…高齢期の認知機能を守るには？ : 社会 : 財経日報](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1OVGd6RVRpa3QtNTFtRmN3MFpLZ1JuWVUzVTlMNlA5dFBkLTVDWXdQUmhoWmF5R0F5RWRyUHFTN3cxel9KLUdNeFJ1bjczSTc0eE9YR3V0dk5kV3Q3czRPWV90VQ?oc=5)
-
-2026-11-18
-
-出典: [재경일보](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1OVGd6RVRpa3QtNTFtRmN3MFpLZ1JuWVUzVTlMNlA5dFBkLTVDWXdQUmhoWmF5R0F5RWRyUHFTN3cxel9KLUdNeFJ1bjczSTc0eE9YR3V0dk5kV3Q3czRPWV90VQ?oc=5)
 
 ---
 
