@@ -80,6 +80,7 @@
 
   <!-- SMART on FHIR Client Library -->
   <script src="https://cdn.jsdelivr.net/npm/fhirclient@2.5.4/build/fhir-client.min.js" integrity="sha384-oPoE+RWX2AZE9PQcDKKsuPU0dLmhGHCmCScrIneODytrl3mhPoRcGbDXVJyt0Q1t" crossorigin="anonymous"></script>
+  <script src="/assets/js/smart-analytics.js"></script>
 
   <script>
     (function() {
@@ -122,6 +123,7 @@
         // Use PKCE for security (required for public clients)
         pkce: true
       }).catch(function(error) {
+        if (window.txgnnSmartTrack) window.txgnnSmartTrack('smart_launch_error', '', { error_stage: 'authorize' });
         console.error('SMART authorization error:', error);
         showError('SMART 認証フローを開始できませんでした。EHR システムからこのアプリを起動していることを確認してください。\n\nエラーメッセージ: ' + (error.message || error));
       });
