@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "認知症 (dementia) に関する健康ニュース。ニュース 50 件、関連医薬品 1 件。"
 permalink: /news/dementia/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # 認知症 (dementia) 関連ニュース
@@ -31,6 +31,14 @@ last_modified_at: 2026-12-09
 </div>
 
 ## 関連ニュース（50 件）
+
+### [認知症患者の睡眠障害が自殺リスクと関連か｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iM0YtZzM2blpGVndBU3RWT1RZZmtPZV9PSFpDMHl2R3FNbTEtbVJ6eUNPc0xPaWN6YldlcVRZV3FoUmZibUxRWkdLOWhucDVQeVJmcTZZYTVadlRzZGVn?oc=5)
+
+2026-12-09
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iM0YtZzM2blpGVndBU3RWT1RZZmtPZV9PSFpDMHl2R3FNbTEtbVJ6eUNPc0xPaWN6YldlcVRZV3FoUmZibUxRWkdLOWhucDVQeVJmcTZZYTVadlRzZGVn?oc=5)
+
+---
 
 ### [［医療ルネサンス］認知症への対応＜４＞頭と体 一緒に動かし予防](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmZGFsUW9zQk5SNEF2cUxFcFRZOTNDYzktVXhzZmVON3JDSlFsR2UxN2Q4QnRhVjE0WEs4ekZITUNRTnNQeWxaTDBibl8wN1JiSVN4bTk1SmhGdVZJbEczM1Y0ck1NRWVIQzZHdk1n?oc=5)
 
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-09
 2026-11-18
 
 出典: [재경일보](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1OVGd6RVRpa3QtNTFtRmN3MFpLZ1JuWVUzVTlMNlA5dFBkLTVDWXdQUmhoWmF5R0F5RWRyUHFTN3cxel9KLUdNeFJ1bjczSTc0eE9YR3V0dk5kV3Q3czRPWV90VQ?oc=5)
-
----
-
-### [100歳以上の長寿者の腸内に共通点、健康長寿のカギは腸内細菌？](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5Ga1dTdWd5VHZfcDI4OUNyTm5qWjB5bzQ4UXcwM0FQVkZvSnZ6ZjQyM2M1WnZBQWx2VkNBLUNUNDBEWWNTdjA0?oc=5)
-
-2026-11-18
-
-出典: [フロントロウ](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5Ga1dTdWd5VHZfcDI4OUNyTm5qWjB5bzQ4UXcwM0FQVkZvSnZ6ZjQyM2M1WnZBQWx2VkNBLUNUNDBEWWNTdjA0?oc=5)
 
 ---
 

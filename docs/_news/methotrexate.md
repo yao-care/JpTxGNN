@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "リウマトレックスカプセル２ｍｇ（選） に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/methotrexate/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # リウマトレックスカプセル２ｍｇ（選） 関連ニュース
@@ -41,6 +41,46 @@ last_modified_at: 2026-12-09
 
 ## 関連ニュース（50 件）
 
+### [【 白血病 】ネイボールさん 今年2回目のインフルエンザ感染「熱と全身の倦怠感が本当に凄まじくて、正直『もう死ぬかと思った…』というくらいしんどかったです」 - Excite エキサイト](https://news.google.com/rss/articles/CBMic0FVX3lxTE42RUFrSURrUWt1dFR1eC1RR3hjTGQ1eEZRTDNUN0NYT0FrNzRTVHM3eGNVLWo3LXJTR3pPb09na2hENFdQLVU0eVlwaWljSmxQRTE5b2ttNzR0Wm9Qd190cmlqLTNpMHk1eWxjenVINFB1Qjg?oc=5)
+
+2026-12-10 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [Excite エキサイト](https://news.google.com/rss/articles/CBMic0FVX3lxTE42RUFrSURrUWt1dFR1eC1RR3hjTGQ1eEZRTDNUN0NYT0FrNzRTVHM3eGNVLWo3LXJTR3pPb09na2hENFdQLVU0eVlwaWljSmxQRTE5b2ttNzR0Wm9Qd190cmlqLTNpMHk1eWxjenVINFB1Qjg?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMieEFVX3lxTE1GMjhlMVRITVBESmRELVN3OGs4cVJUbkFOZ21CeUFFa1MxRXczbnVxTEZpMU5PVzNIRzA1RW1hLWdfWnk5bll5ZFN2QmUzQ3lqZFVjS0FqQXRuWk9mUGVyNGVvWGRlZGRBMkZBdTJ5RDBIZEJjc25oR9IBfkFVX3lxTE5XRVVtRWlHRnczcHVxZFdZajloVWY4MzJMY3BsQXEzRzZfcTBHT0dLWkhFaTVoRVNCNTZtQWxHTi0tYXRfd3gwcklpVGMyemxkM2k1TGdTeFJ3VTVlRHBYenVlS3kxWjVJdzh1cmozdkY3M20tbmxOYUk4NUZvQQ?oc=5)
+
+---
+
+### [カルナバイオが底堅い、慢性リンパ性白血病治療関連で特許査定](https://news.google.com/rss/articles/CBMiYEFVX3lxTE4ybHk2SEM0THoyeFIwVk9sd0FqQXFvTHJkcEhYSi1hS1QwTzZ5QUVmNlE1cUhRSGFqRGt2elVDeTllVDJPc2xhZ3RvUXFreEtEcGFCWjhkN3pZMmdkUzZCag?oc=5)
+
+2026-12-10 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [株探](https://news.google.com/rss/articles/CBMiYEFVX3lxTE4ybHk2SEM0THoyeFIwVk9sd0FqQXFvTHJkcEhYSi1hS1QwTzZ5QUVmNlE1cUhRSGFqRGt2elVDeTllVDJPc2xhZ3RvUXFreEtEcGFCWjhkN3pZMmdkUzZCag?oc=5)
+
+---
+
+### [白血病患う松尾さん（浅口）へエール 俳優阿部寛さんから「ファイト」の色紙](https://news.google.com/rss/articles/CBMiY0FVX3lxTE43RVJvUkdwRVg4amMxenhKZUMyX2NiSmRDNnozRjNtc0x1MkcySnRBVmxqTENxV1hLSGYtRlBDV2dIMGNxLTBSbUJrUmRDdzZ1OHRaY1FtREtWWXZyUVh2Z2FHQQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiY0FVX3lxTE43RVJvUkdwRVg4amMxenhKZUMyX2NiSmRDNnozRjNtc0x1MkcySnRBVmxqTENxV1hLSGYtRlBDV2dIMGNxLTBSbUJrUmRDdzZ1OHRaY1FtREtWWXZyUVh2Z2FHQQ?oc=5)
+
+---
+
+### [31歳で白血病の治療を受けているハウ・ホアンさんの状況：母親のことを感情的に思い出す。](https://news.google.com/rss/articles/CBMinwFBVV95cUxNeXV0Uno4azdiMVNGMDVJVzN3N0h2T1A1V2NtcExfVjlMbEtwOGFBc0ZsM3FQMmJ2Z0dMZ3RJWDZ4S1I0cGdtUjdON0JzZHBfYl93X1ZtMDR6a1lpQnpCVDV5MVZxbEt2ZHI5VnpLTmM1ekdFMzFoeEtmRTZkUVl6WXJmVTFHSmp4ZVB3dExid2ZPX0R1Nko2bVYtaVRLNTQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNeXV0Uno4azdiMVNGMDVJVzN3N0h2T1A1V2NtcExfVjlMbEtwOGFBc0ZsM3FQMmJ2Z0dMZ3RJWDZ4S1I0cGdtUjdON0JzZHBfYl93X1ZtMDR6a1lpQnpCVDV5MVZxbEt2ZHI5VnpLTmM1ekdFMzFoeEtmRTZkUVl6WXJmVTFHSmp4ZVB3dExid2ZPX0R1Nko2bVYtaVRLNTQ?oc=5)
+
+---
+
 ### [COVID-19感染後、積極的な治療を要する自己免疫性炎症性リウマチ性疾患の発症が約2倍に](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HTlRPN3FGVDBJd2lDYjBYdmoxMWlWcFg1bUJ0UzhGRG8wMUFtWks1WW50UFNGN2tnM0FrWkFhc3RoZHJ6SlkzLVdQMGhtTGlmRVJZYmFvX3paV0d2UlBHOUMwTE0wQQ?oc=5)
 
 2026-12-09 <span class="news-indication-tag">リウマチ</span>
@@ -48,16 +88,6 @@ last_modified_at: 2026-12-09
 <span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
 
 出典: [大阪大学](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HTlRPN3FGVDBJd2lDYjBYdmoxMWlWcFg1bUJ0UzhGRG8wMUFtWks1WW50UFNGN2tnM0FrWkFhc3RoZHJ6SlkzLVdQMGhtTGlmRVJZYmFvX3paV0d2UlBHOUMwTE0wQQ?oc=5)
-
----
-
-### [白血病患う松尾さん（浅口）へエール 俳優阿部寛さんから「ファイト」の色紙](https://news.google.com/rss/articles/CBMiY0FVX3lxTE43RVJvUkdwRVg4amMxenhKZUMyX2NiSmRDNnozRjNtc0x1MkcySnRBVmxqTENxV1hLSGYtRlBDV2dIMGNxLTBSbUJrUmRDdzZ1OHRaY1FtREtWWXZyUVh2Z2FHQQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMiY0FVX3lxTE43RVJvUkdwRVg4amMxenhKZUMyX2NiSmRDNnozRjNtc0x1MkcySnRBVmxqTENxV1hLSGYtRlBDV2dIMGNxLTBSbUJrUmRDdzZ1OHRaY1FtREtWWXZyUVh2Z2FHQQ?oc=5)
 
 ---
 
@@ -508,36 +538,6 @@ last_modified_at: 2026-12-09
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [新潟日報](https://news.google.com/rss/articles/CBMiXkFVX3lxTE56dGRTVmJQU0tiVzRVaUJtTk0yT19WVzNtY2daVEEtaWtNUkNwQlRTV0lSWXRQMk1LeTViV1M5c2xxZjVzOHB4Wkw5UDZfaW1hTldnR0M2VmdiMDlfWHc?oc=5)
-
----
-
-### [乾癬性関節炎がテーマ｜患者・家族向け無料オンライン講演会「第2回インスパイアセミナー」を2027年2月27日（土）に開催 - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE5SQ2lkVlFOdld3amxrNnZDd1B5VnJBMkYyYjRYMS13bThONTRsRU42VlJxenFtSGtZdVNMbjNRcEhzWFFkbEl4V1RvdlZUVEtUeWJvOTZ3SVRmeW5tSVcxdzRVUXpqS2dUbUE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">関節炎</span> <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">対応：「関節炎」→ 既存の適応症</span>
-
-出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE5SQ2lkVlFOdld3amxrNnZDd1B5VnJBMkYyYjRYMS13bThONTRsRU42VlJxenFtSGtZdVNMbjNRcEhzWFFkbEl4V1RvdlZUVEtUeWJvOTZ3SVRmeW5tSVcxdzRVUXpqS2dUbUE?oc=5)
-
----
-
-### [乾癬性関節炎がテーマの第2回インスパイアセミナー、2027年2月開催 - Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9rT3pmcnRMUEhOOHM4ZXZkZzZIQmlIeEZVUUhhVnN6MnBTdHMwLWhyZkxhSkgyWS1FNlZwOHhhcERZT3lNNUVj?oc=5)
-
-2026-12-03 <span class="news-indication-tag">関節炎</span> <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">対応：「関節炎」→ 既存の適応症</span>
-
-出典: [Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9rT3pmcnRMUEhOOHM4ZXZkZzZIQmlIeEZVUUhhVnN6MnBTdHMwLWhyZkxhSkgyWS1FNlZwOHhhcERZT3lNNUVj?oc=5)
-
----
-
-### [トリプルネガティブ乳癌の1次治療におけるサシツズマブ ゴビテカン、術後ctDNA陽性膀胱癌に対するアテゾリズマブなどが厚労省部会を通過](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWmNmTXllamM2UWtuTFl1MVNmdWVrNFFjaUoxWmt0VElPc1NPbHU3Y0FsOEstczZqUEVxOFpVVjVJTUxfTm9CWmotX3NleHlpUU9nRm9pOFBKaTVsZFZJUGI3V3R0Zi1BUnh1VExMTnZ6WGZzVWttblkxaURGbkdVN1NlaWRjdzRW?oc=5)
-
-2026-12-02 <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">膀胱癌</span>
-
-<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
-
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWmNmTXllamM2UWtuTFl1MVNmdWVrNFFjaUoxWmt0VElPc1NPbHU3Y0FsOEstczZqUEVxOFpVVjVJTUxfTm9CWmotX3NleHlpUU9nRm9pOFBKaTVsZFZJUGI3V3R0Zi1BUnh1VExMTnZ6WGZzVWttblkxaURGbkdVN1NlaWRjdzRW?oc=5)
 
 ---
 

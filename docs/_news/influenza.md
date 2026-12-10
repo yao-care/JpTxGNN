@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "インフルエンザ (influenza) に関する健康ニュース。ニュース 50 件、関連医薬品 1 件。"
 permalink: /news/influenza/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # インフルエンザ (influenza) 関連ニュース
@@ -31,6 +31,22 @@ last_modified_at: 2026-12-09
 </div>
 
 ## 関連ニュース（50 件）
+
+### [【 白血病 】ネイボールさん 今年2回目のインフルエンザ感染「熱と全身の倦怠感が本当に凄まじくて、正直『もう死ぬかと思った…』というくらいしんどかったです」 - Excite エキサイト](https://news.google.com/rss/articles/CBMic0FVX3lxTE42RUFrSURrUWt1dFR1eC1RR3hjTGQ1eEZRTDNUN0NYT0FrNzRTVHM3eGNVLWo3LXJTR3pPb09na2hENFdQLVU0eVlwaWljSmxQRTE5b2ttNzR0Wm9Qd190cmlqLTNpMHk1eWxjenVINFB1Qjg?oc=5)
+
+2026-12-10
+
+出典: [Excite エキサイト](https://news.google.com/rss/articles/CBMic0FVX3lxTE42RUFrSURrUWt1dFR1eC1RR3hjTGQ1eEZRTDNUN0NYT0FrNzRTVHM3eGNVLWo3LXJTR3pPb09na2hENFdQLVU0eVlwaWljSmxQRTE5b2ttNzR0Wm9Qd190cmlqLTNpMHk1eWxjenVINFB1Qjg?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMieEFVX3lxTE1GMjhlMVRITVBESmRELVN3OGs4cVJUbkFOZ21CeUFFa1MxRXczbnVxTEZpMU5PVzNIRzA1RW1hLWdfWnk5bll5ZFN2QmUzQ3lqZFVjS0FqQXRuWk9mUGVyNGVvWGRlZGRBMkZBdTJ5RDBIZEJjc25oR9IBfkFVX3lxTE5XRVVtRWlHRnczcHVxZFdZajloVWY4MzJMY3BsQXEzRzZfcTBHT0dLWkhFaTVoRVNCNTZtQWxHTi0tYXRfd3gwcklpVGMyemxkM2k1TGdTeFJ3VTVlRHBYenVlS3kxWjVJdzh1cmozdkY3M20tbmxOYUk4NUZvQQ?oc=5)
+
+---
+
+### [“余命”公表ネイボール「39.2℃」インフルエンザに罹患し「もう死ぬかと思った…」（日刊スポーツ）](https://news.google.com/rss/articles/CBMif0FVX3lxTFBaeGN6TlNFdFR4eEhuZWUxTS1ydzZIUEVyZEJ3SjFNOWZ1VWhvMVBxU0tiSXNETVhfOHY3V3VISXFmbFV2d3d4Uk4xYUJ5QzBkOEphcy1yd0tSWk1tMEhrVUhhSC1ZaVVoYmd0V29tbzBEd2FGT3lqUmRoTFhQM2M?oc=5)
+
+2026-12-09
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBaeGN6TlNFdFR4eEhuZWUxTS1ydzZIUEVyZEJ3SjFNOWZ1VWhvMVBxU0tiSXNETVhfOHY3V3VISXFmbFV2d3d4Uk4xYUJ5QzBkOEphcy1yd0tSWk1tMEhrVUhhSC1ZaVVoYmd0V29tbzBEd2FGT3lqUmRoTFhQM2M?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMipAFBVV95cUxPRFlPU3JYdnFVdmRwT3cwZDY1ZjZBdTl5bGdaeHZLakhiTm42cGkwdldmWFpSYmFNc1pMY0lFRTI5YkZEQ2MzY2dQSzZKcjZyQzJEUEdaWndiRWk5cUxHc3VvdjdLTk1NbmVSQ19XSzR6TEtzZWVSUjVQNWdoaEl4djhscmhoN2tBSGpQblZ0NDMtM3hSaEg0bmFNeHlobzgtdTBBVtIBpAFBVV95cUxPRFlPU3JYdnFVdmRwT3cwZDY1ZjZBdTl5bGdaeHZLakhiTm42cGkwdldmWFpSYmFNc1pMY0lFRTI5YkZEQ2MzY2dQSzZKcjZyQzJEUEdaWndiRWk5cUxHc3VvdjdLTk1NbmVSQ19XSzR6TEtzZWVSUjVQNWdoaEl4djhscmhoN2tBSGpQblZ0NDMtM3hSaEg0bmFNeHlobzgtdTBBVg?oc=5)
+
+---
 
 ### [インフルエンザA型の症例が増加しています。合併症のリスクに注意してください。](https://news.google.com/rss/articles/CBMieEFVX3lxTFBGNTdGWGVvUVRNWERhUlBpS3YwOER0OWwwUTg0TVV0S2I4akcxTldDYUc0dURDelJzUERrdFlBaGMxMS0tWkRlb3JMakxyWHB3QVhTZFM2bnJmTTRWSVNtUC0wd3FiU1l6VjRHcWJZQ0lLQ2xic2ZLbw?oc=5)
 
@@ -413,22 +429,6 @@ last_modified_at: 2026-12-09
 2026-11-21
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxOYWJ6UmZiZlJjM1NybWpHTE5hWEp4ZWg2V1NxMFBkTmJyV0VmUkdGbk5SQkw5cVVudlg4Y2Roc0FoTzhkZ2twNWdXcDVyY3NpLU9TREZMWU0xOXliV3V4RllyMkFqd3hnZGhCSmdyczJySXdOMkY1UVJGWmFYR0xNUWdrOWdmYW1BR3hrQ09MUEJiOW5FZWg0OHkzODNCbUVQ?oc=5)
-
----
-
-### [季節性インフルエンザの患者数が急速に増加しており、さらなる感染拡大のリスクが懸念されている。](https://news.google.com/rss/articles/CBMihgFBVV95cUxPUFNfcnRFS2lBTzdmcjhFMHFJZktwZDJJZWE0U1A0eUI1MzlSSTVWbkRQOW9xMjVMWTdDWHZTM3NYYjJhbTdsd1Fhb29KeXI0b2RxSVJFWEptS2hHTjNxcGZZSHFMVnR4NWVmT00zRF9LV1lYYzcySUJ3VjExcENwTHplOUJnZw?oc=5)
-
-2026-11-21
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxPUFNfcnRFS2lBTzdmcjhFMHFJZktwZDJJZWE0U1A0eUI1MzlSSTVWbkRQOW9xMjVMWTdDWHZTM3NYYjJhbTdsd1Fhb29KeXI0b2RxSVJFWEptS2hHTjNxcGZZSHFMVnR4NWVmT00zRF9LV1lYYzcySUJ3VjExcENwTHplOUJnZw?oc=5)
-
----
-
-### [県内で今シーズン2例目の鳥インフルエンザ 由利本荘市で発見のマガモ死骸から高病原性ウイルス検出 秋田（秋田テレビ）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1ISS1GZ1FsTmZfdkJ6cFdSV2RrbC1KdFI3Y1dGcXBFdFJ1cUNUdXZzeEUtUFE2eE96dVNKaWhkR0VXV2J4RnNxay14UmJlMVZzbXh1cWF4dUloem14WHhLS2I2M2NpMUItUmE5UXJFa3JyUUJ5Q0dLSzctYVFpTWc?oc=5)
-
-2026-11-20
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1ISS1GZ1FsTmZfdkJ6cFdSV2RrbC1KdFI3Y1dGcXBFdFJ1cUNUdXZzeEUtUFE2eE96dVNKaWhkR0VXV2J4RnNxay14UmJlMVZzbXh1cWF4dUloem14WHhLS2I2M2NpMUItUmE5UXJFa3JyUUJ5Q0dLSzctYVFpTWc?oc=5)
 
 ---
 

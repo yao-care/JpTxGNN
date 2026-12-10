@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Teriparatide に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/teriparatide/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Teriparatide 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Teriparatide に関するニュースは？">
-<strong>Teriparatide</strong> には現在 <strong>12 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>Teriparatide</strong> には現在 <strong>13 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/teriparatide/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（12 件）
+## 関連ニュース（13 件）
 
 ### [【画像】「十二指腸潰瘍」の『原因』は5つの習慣！粘膜を弱める“あの身近な薬”とは？ 1/2](https://news.google.com/rss/articles/CBMifEFVX3lxTE1FOUU2TVZkd1pFMzZQVVRxVUJTMnphWW9oVTNUdEd6VUYyY044TjZuaDNqUlR4ODJZM3dhLWJRcm1UTG13TE9LWk5RNmpsemkxcDVwVUdEblk2bTY1X05HTGpSSnNjZWhEbldkRDVjek5PTXhkNndoWkFZdmo?oc=5)
 
@@ -90,6 +90,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">対応：「無月経」→ 予測適応症「無月経 (Amenorrhea) (amenorrhea (disease))」（L5）</span>
 
 出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxOeFBLSWNTZWdLSjd6Nk1rSFBuRXdKWlJUWFdDX2RNVDlVWG5uY1FuTWJmbnc3WmphX09kLWVQdnhjSEdvYl8zYVN0TTFhdHREZS1nOHBkTlQxOEU2ODJCcXFTczUwcTNUVXlpNzNFOHFWYU04SUx2bi1IOV9jRHZ6VDU4MFYxeU45Q1lfNjRWN1hBd0hMN3c?oc=5)
+
+---
+
+### [［レスリング金メダリスト 小原日登美さん］運動性無月経（１）過酷な減量との闘い](https://news.google.com/rss/articles/CBMilgFBVV95cUxNMzRKaWxVT0NWdkRPbEl6dlB3Q0hlLVBoWkcweTA5Rjk4VVRhNklkTDRLZXlkUWpGajdDbUdudlRTbm5ZTjlGbjBZNGhqQ3hqOERWaXIzVlpsdkFJc1Q3Z0swUWpXTnh5UVJibGlBQS1HMm1HN1Z1cjRFaHlXY21VemJjMXpYSlRiZ2pDdjVOZmt3THlBTmc?oc=5)
+
+2026-12-03 <span class="news-indication-tag">無月経</span>
+
+<span class="news-basis">対応：「無月経」→ 予測適応症「無月経 (Amenorrhea) (amenorrhea (disease))」（L5）</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxNMzRKaWxVT0NWdkRPbEl6dlB3Q0hlLVBoWkcweTA5Rjk4VVRhNklkTDRLZXlkUWpGajdDbUdudlRTbm5ZTjlGbjBZNGhqQ3hqOERWaXIzVlpsdkFJc1Q3Z0swUWpXTnh5UVJibGlBQS1HMm1HN1Z1cjRFaHlXY21VemJjMXpYSlRiZ2pDdjVOZmt3THlBTmc?oc=5)
 
 ---
 

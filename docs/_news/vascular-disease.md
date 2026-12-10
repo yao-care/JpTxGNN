@@ -3,9 +3,9 @@ layout: default
 title: "血管疾患 (vascular disease) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "血管疾患 (vascular disease) に関する健康ニュース。ニュース 6 件、関連医薬品 1 件。"
+description: "血管疾患 (vascular disease) に関する健康ニュース。ニュース 7 件、関連医薬品 1 件。"
 permalink: /news/vascular-disease/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # 血管疾患 (vascular disease) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="血管疾患 (vascular disease) に関するニュースは？">
-<strong>血管疾患 (vascular disease)</strong> には現在 <strong>6 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>血管疾患 (vascular disease)</strong> には現在 <strong>7 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-09
 </ul>
 </div>
 
-## 関連ニュース（6 件）
+## 関連ニュース（7 件）
+
+### [「天然」の食品着色料であっても高血圧リスクが大幅上昇、心疾患の要因にも　新研究(CNN.co.jp)](https://news.yahoo.co.jp/articles/15b12e926a16d9e11364dd2a6c74e9a1bf36e270?source=rss)
+
+2026-12-10
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/15b12e926a16d9e11364dd2a6c74e9a1bf36e270?source=rss)
+
+---
 
 ### [ザライ省：100人以上の医師が、心血管疾患の治療スキル向上を目的とした高度な研修を受けている。](https://news.google.com/rss/articles/CBMinwFBVV95cUxOcEJUc0EyVmk3SkNCZnduTHpvdVVOS25uS21TY1ZqWHFvWURUTmpWLUdRZ3pLVlVfVUdyRE1fZmRnazhsSS1faGdobnVJWjJ6d2hXOUZYQVZENzFJY05Oa1R6M25lQ2dOR0VLMkVOYjRiWFpaZHNkb2hlR2xnMHZoMm1xWW5oTEp6LU4zbTJoQW5VR3VrTUlWemFNaFJKYWs?oc=5)
 

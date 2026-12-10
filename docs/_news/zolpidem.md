@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "マイスリー錠１０ｍｇ（選） に関する健康ニュース。予測適応症 2 件。"
 permalink: /news/zolpidem/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # マイスリー錠１０ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="マイスリー錠１０ｍｇ（選） に関するニュースは？">
-<strong>マイスリー錠１０ｍｇ（選）</strong> には現在 <strong>32 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
+<strong>マイスリー錠１０ｍｇ（選）</strong> には現在 <strong>34 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/zolpidem/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（32 件）
+## 関連ニュース（34 件）
+
+### [認知症患者の睡眠障害が自殺リスクと関連か｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iM0YtZzM2blpGVndBU3RWT1RZZmtPZV9PSFpDMHl2R3FNbTEtbVJ6eUNPc0xPaWN6YldlcVRZV3FoUmZibUxRWkdLOWhucDVQeVJmcTZZYTVadlRzZGVn?oc=5)
+
+2026-12-09 <span class="news-indication-tag">認知症</span> <span class="news-indication-tag">睡眠障害</span>
+
+<span class="news-basis">対応：「睡眠障害」→ 既存の適応症</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iM0YtZzM2blpGVndBU3RWT1RZZmtPZV9PSFpDMHl2R3FNbTEtbVJ6eUNPc0xPaWN6YldlcVRZV3FoUmZibUxRWkdLOWhucDVQeVJmcTZZYTVadlRzZGVn?oc=5)
+
+---
+
+### [ビタミンD欠乏症は、高齢者の睡眠障害と関連している。](https://news.google.com/rss/articles/CBMikgFBVV95cUxPdE9HclZKSFQ1dlVmeVRyeV9VRi1aa3p4ZXVVZVFFNUVKTkUxUFgyWFdJQjlqeUZ4ellpWDNSTmJzWDFaaHpsUWZlaXZEZHhVblhTWnFWWHZFdGNSRUJia0lOckFqSThqZ21VRkdXcDhSTVNiZjdHdDhFNkRfWlVyUkY0eXR0eEttTTFpRmxtRkNsdw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">睡眠障害</span>
+
+<span class="news-basis">対応：「睡眠障害」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxPdE9HclZKSFQ1dlVmeVRyeV9VRi1aa3p4ZXVVZVFFNUVKTkUxUFgyWFdJQjlqeUZ4ellpWDNSTmJzWDFaaHpsUWZlaXZEZHhVblhTWnFWWHZFdGNSRUJia0lOckFqSThqZ21VRkdXcDhSTVNiZjdHdDhFNkRfWlVyUkY0eXR0eEttTTFpRmxtRkNsdw?oc=5)
+
+---
 
 ### [陸自射撃場で3人が死傷した発砲事件の裁判 犯行時の被告に“統合失調症の前兆” 起訴後に精神鑑定した医師が証言 - Excite エキサイト](https://news.google.com/rss/articles/CBMic0FVX3lxTE1qLXNTeHdTZzhJLTQ0UDcwbURYcTVHMVd3azhrM0hfYnRybmpzUWZGM1FDd2ZVY3l6NTRZdU9GeDI3eUFhTzI5QndFVVpWYnJTMEhFa1ZBYzhta2RweWp3cFM5ODFGYXUzM2tzOWt2ZTBlNGM?oc=5)
 

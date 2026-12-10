@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "アクトスＯＤ錠３０　３０ｍｇ（選） に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/pioglitazone/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # アクトスＯＤ錠３０　３０ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="アクトスＯＤ錠３０　３０ｍｇ（選） に関するニュースは？">
-<strong>アクトスＯＤ錠３０　３０ｍｇ（選）</strong> には現在 <strong>33 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>アクトスＯＤ錠３０　３０ｍｇ（選）</strong> には現在 <strong>34 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/pioglitazone/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（33 件）
+## 関連ニュース（34 件）
 
 ### [ストレスで血糖値が上がるのはなぜ？ 『糖尿病』治療で心の負担にも目を向けたい理由を医師が解説(メディカルドック)](https://news.yahoo.co.jp/articles/139db2f3c7d6dd1cebe20da4920971b552ca28ee?source=rss)
 
@@ -140,6 +140,16 @@ last_modified_at: 2026-12-09
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxQMDd3VXd2SkNYV1MxaFN4SVhQcmVqUE5Hd2tMY0lMU1M5UEZDcmF1Q21XVUpNTm9XSXpTaGhpZTVHenprczktU0pCeGZDRm5NT3NwRjVVbnJqUEtTQ1JTU3BmUDZvZ3JqTi0yOHFmWTlBd0VYZkZLYkdtSmxUQzd4bzlfamhTR0lxcDhXbXJJT2xxNHlSUlVQNTR6a3dJSHBKTnlaSmdMWm1reXZH?oc=5)
+
+---
+
+### [【後発品薬価収載情報】2型糖尿病治療薬「トラゼンタ」の後発品、7社8品目収載（12月4日収載）](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pUDhvbnNYOVdZdjZJYkFZSmlOT1UydElDX0Q1MGdJT2g5RHFYamp4ZjBFalVYS0ZUaXVSbkVqSFZHRW5VeERYS2Fid3hTb3Z4aHpUZm5GellfS0VPQlVzTg?oc=5)
+
+2026-12-03 <span class="news-indication-tag">2型糖尿病</span>
+
+<span class="news-basis">対応：「2型糖尿病」→ 既存の適応症</span>
+
+出典: [日本医事新報社](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pUDhvbnNYOVdZdjZJYkFZSmlOT1UydElDX0Q1MGdJT2g5RHFYamp4ZjBFalVYS0ZUaXVSbkVqSFZHRW5VeERYS2Fid3hTb3Z4aHpUZm5GellfS0VPQlVzTg?oc=5)
 
 ---
 

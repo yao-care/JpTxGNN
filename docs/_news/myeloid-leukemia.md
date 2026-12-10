@@ -3,9 +3,9 @@ layout: default
 title: "白血病 (myeloid leukemia) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "白血病 (myeloid leukemia) に関する健康ニュース。ニュース 16 件、関連医薬品 11 件。"
+description: "白血病 (myeloid leukemia) に関する健康ニュース。ニュース 19 件、関連医薬品 11 件。"
 permalink: /news/myeloid-leukemia/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # 白血病 (myeloid leukemia) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="白血病 (myeloid leukemia) に関するニュースは？">
-<strong>白血病 (myeloid leukemia)</strong> には現在 <strong>16 件</strong>の関連ニュースと 11 件の関連医薬品があります。
+<strong>白血病 (myeloid leukemia)</strong> には現在 <strong>19 件</strong>の関連ニュースと 11 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -47,13 +47,37 @@ last_modified_at: 2026-12-09
 </ul>
 </div>
 
-## 関連ニュース（16 件）
+## 関連ニュース（19 件）
+
+### [【 白血病 】ネイボールさん 今年2回目のインフルエンザ感染「熱と全身の倦怠感が本当に凄まじくて、正直『もう死ぬかと思った…』というくらいしんどかったです」 - Excite エキサイト](https://news.google.com/rss/articles/CBMic0FVX3lxTE42RUFrSURrUWt1dFR1eC1RR3hjTGQ1eEZRTDNUN0NYT0FrNzRTVHM3eGNVLWo3LXJTR3pPb09na2hENFdQLVU0eVlwaWljSmxQRTE5b2ttNzR0Wm9Qd190cmlqLTNpMHk1eWxjenVINFB1Qjg?oc=5)
+
+2026-12-10
+
+出典: [Excite エキサイト](https://news.google.com/rss/articles/CBMic0FVX3lxTE42RUFrSURrUWt1dFR1eC1RR3hjTGQ1eEZRTDNUN0NYT0FrNzRTVHM3eGNVLWo3LXJTR3pPb09na2hENFdQLVU0eVlwaWljSmxQRTE5b2ttNzR0Wm9Qd190cmlqLTNpMHk1eWxjenVINFB1Qjg?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMieEFVX3lxTE1GMjhlMVRITVBESmRELVN3OGs4cVJUbkFOZ21CeUFFa1MxRXczbnVxTEZpMU5PVzNIRzA1RW1hLWdfWnk5bll5ZFN2QmUzQ3lqZFVjS0FqQXRuWk9mUGVyNGVvWGRlZGRBMkZBdTJ5RDBIZEJjc25oR9IBfkFVX3lxTE5XRVVtRWlHRnczcHVxZFdZajloVWY4MzJMY3BsQXEzRzZfcTBHT0dLWkhFaTVoRVNCNTZtQWxHTi0tYXRfd3gwcklpVGMyemxkM2k1TGdTeFJ3VTVlRHBYenVlS3kxWjVJdzh1cmozdkY3M20tbmxOYUk4NUZvQQ?oc=5)
+
+---
+
+### [カルナバイオが底堅い、慢性リンパ性白血病治療関連で特許査定](https://news.google.com/rss/articles/CBMiYEFVX3lxTE4ybHk2SEM0THoyeFIwVk9sd0FqQXFvTHJkcEhYSi1hS1QwTzZ5QUVmNlE1cUhRSGFqRGt2elVDeTllVDJPc2xhZ3RvUXFreEtEcGFCWjhkN3pZMmdkUzZCag?oc=5)
+
+2026-12-10
+
+出典: [株探](https://news.google.com/rss/articles/CBMiYEFVX3lxTE4ybHk2SEM0THoyeFIwVk9sd0FqQXFvTHJkcEhYSi1hS1QwTzZ5QUVmNlE1cUhRSGFqRGt2elVDeTllVDJPc2xhZ3RvUXFreEtEcGFCWjhkN3pZMmdkUzZCag?oc=5)
+
+---
 
 ### [白血病患う松尾さん（浅口）へエール 俳優阿部寛さんから「ファイト」の色紙](https://news.google.com/rss/articles/CBMiY0FVX3lxTE43RVJvUkdwRVg4amMxenhKZUMyX2NiSmRDNnozRjNtc0x1MkcySnRBVmxqTENxV1hLSGYtRlBDV2dIMGNxLTBSbUJrUmRDdzZ1OHRaY1FtREtWWXZyUVh2Z2FHQQ?oc=5)
 
-2026-12-09
+2026-12-10
 
 出典: [山陽新聞](https://news.google.com/rss/articles/CBMiY0FVX3lxTE43RVJvUkdwRVg4amMxenhKZUMyX2NiSmRDNnozRjNtc0x1MkcySnRBVmxqTENxV1hLSGYtRlBDV2dIMGNxLTBSbUJrUmRDdzZ1OHRaY1FtREtWWXZyUVh2Z2FHQQ?oc=5)
+
+---
+
+### [31歳で白血病の治療を受けているハウ・ホアンさんの状況：母親のことを感情的に思い出す。](https://news.google.com/rss/articles/CBMinwFBVV95cUxNeXV0Uno4azdiMVNGMDVJVzN3N0h2T1A1V2NtcExfVjlMbEtwOGFBc0ZsM3FQMmJ2Z0dMZ3RJWDZ4S1I0cGdtUjdON0JzZHBfYl93X1ZtMDR6a1lpQnpCVDV5MVZxbEt2ZHI5VnpLTmM1ekdFMzFoeEtmRTZkUVl6WXJmVTFHSmp4ZVB3dExid2ZPX0R1Nko2bVYtaVRLNTQ?oc=5)
+
+2026-12-10
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNeXV0Uno4azdiMVNGMDVJVzN3N0h2T1A1V2NtcExfVjlMbEtwOGFBc0ZsM3FQMmJ2Z0dMZ3RJWDZ4S1I0cGdtUjdON0JzZHBfYl93X1ZtMDR6a1lpQnpCVDV5MVZxbEt2ZHI5VnpLTmM1ekdFMzFoeEtmRTZkUVl6WXJmVTFHSmp4ZVB3dExid2ZPX0R1Nko2bVYtaVRLNTQ?oc=5)
 
 ---
 

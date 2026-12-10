@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Nitrazepam に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/nitrazepam/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Nitrazepam 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Nitrazepam に関するニュースは？">
-<strong>Nitrazepam</strong> には現在 <strong>14 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>Nitrazepam</strong> には現在 <strong>16 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/nitrazepam/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（14 件）
+## 関連ニュース（16 件）
+
+### [認知症患者の睡眠障害が自殺リスクと関連か｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iM0YtZzM2blpGVndBU3RWT1RZZmtPZV9PSFpDMHl2R3FNbTEtbVJ6eUNPc0xPaWN6YldlcVRZV3FoUmZibUxRWkdLOWhucDVQeVJmcTZZYTVadlRzZGVn?oc=5)
+
+2026-12-09 <span class="news-indication-tag">認知症</span> <span class="news-indication-tag">睡眠障害</span>
+
+<span class="news-basis">対応：「睡眠障害」→ 既存の適応症</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iM0YtZzM2blpGVndBU3RWT1RZZmtPZV9PSFpDMHl2R3FNbTEtbVJ6eUNPc0xPaWN6YldlcVRZV3FoUmZibUxRWkdLOWhucDVQeVJmcTZZYTVadlRzZGVn?oc=5)
+
+---
+
+### [ビタミンD欠乏症は、高齢者の睡眠障害と関連している。](https://news.google.com/rss/articles/CBMikgFBVV95cUxPdE9HclZKSFQ1dlVmeVRyeV9VRi1aa3p4ZXVVZVFFNUVKTkUxUFgyWFdJQjlqeUZ4ellpWDNSTmJzWDFaaHpsUWZlaXZEZHhVblhTWnFWWHZFdGNSRUJia0lOckFqSThqZ21VRkdXcDhSTVNiZjdHdDhFNkRfWlVyUkY0eXR0eEttTTFpRmxtRkNsdw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">睡眠障害</span>
+
+<span class="news-basis">対応：「睡眠障害」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxPdE9HclZKSFQ1dlVmeVRyeV9VRi1aa3p4ZXVVZVFFNUVKTkUxUFgyWFdJQjlqeUZ4ellpWDNSTmJzWDFaaHpsUWZlaXZEZHhVblhTWnFWWHZFdGNSRUJia0lOckFqSThqZ21VRkdXcDhSTVNiZjdHdDhFNkRfWlVyUkY0eXR0eEttTTFpRmxtRkNsdw?oc=5)
+
+---
 
 ### [睡眠障害に挑む武田薬品、「抑えられない眠気」との闘いに光明－待望の新薬で巨大市場開くか](https://news.google.com/rss/articles/CBMid0FVX3lxTFBwb2pSOGV6aURhRExxNHVmNlNJT244UnFpcE9vMVRMNUszMl9iNjFsVUxLZWxsdFJlMXFYaGlYYjloaTRLcVZqOUVabUR6bXVfeko0UXlCd0UzcDVxaWtFWWNTUV81blc3a21BbjRlQkdybkFYMllv?oc=5)
 

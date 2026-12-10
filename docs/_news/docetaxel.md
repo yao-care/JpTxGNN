@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Docetaxel に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/docetaxel/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Docetaxel 関連ニュース
@@ -40,6 +40,16 @@ last_modified_at: 2026-12-09
 </div>
 
 ## 関連ニュース（50 件）
+
+### [【訃報】『踊る大捜査線』俳優・北村総一朗さん死去 「膵臓がん」の特徴や治療法を医師が解説(メディカルドック)](https://news.yahoo.co.jp/articles/7e2a825b5ad637c584dabeec3a92c66954fe25df?source=rss)
+
+2026-12-10 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/7e2a825b5ad637c584dabeec3a92c66954fe25df?source=rss)
+
+---
 
 ### [LD26275:癌の孫を苦労して育てる祖父母](https://news.google.com/rss/articles/CBMipgFBVV95cUxPaTI3cEh4ejd1ZVFJN2hxUzg3M2ttMGRNcTNuVkNiejJGeWdRdTBZVnhDTlQ1cjV6MllvQkhPTlBCQ2oybURIeWxiZV8wNkVwQm1vbzlDY0ljamotUW1udlBheG9Cdl9uZVJ2WGs0cjZ5VUk5RmtfRjIyWXJMWlZyaXRWcV9TMVM5NzkyNUtHcWFtc09Ka3RtUUNqQ21vWkJSRjdfNDln?oc=5)
 
@@ -168,6 +178,16 @@ last_modified_at: 2026-12-09
 <span class="news-basis">対応：「癌」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
 
 出典: [Laodong.vn](https://news.google.com/rss/articles/CBMisgFBVV95cUxPS0pETTJOMFpoaGs1SHJiTkY1Z1ZZM2hwakdUeElNYmNOd1FTR1RjZVVGd3lwTHVObE84WUlyQU4zOXVQVGJMUlcwT2liZmZ1QUZ1MVFNb0JyVHhxMnJUaVlXYlRHeVMzSFM4SG5lbE1yQklBLTNQUm0za1RrcUFFU3BNTVhHM2h3RDRZakE4WUtWMlNjc1lTYWhFNGMzWExPcDB5UjNSUjBhbm1zV3FKbThB?oc=5)
+
+---
+
+### [直腸がんステージ2B、重い心臓病による手術拒否から自らの行動で道を切り開く](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xWmZQckwxYWRCX3Y5bUNCc0wxR2NqYWcwb3Z3TURDOXpJV3YxY25FbkU2ZjMxbEN3ek4tSG1pZVUxOGs5a25oYU4tUjJYdjI3WXhr?oc=5)
+
+2026-12-08 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">直腸がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xWmZQckwxYWRCX3Y5bUNCc0wxR2NqYWcwb3Z3TURDOXpJV3YxY25FbkU2ZjMxbEN3ek4tSG1pZVUxOGs5a25oYU4tUjJYdjI3WXhr?oc=5)
 
 ---
 
@@ -518,26 +538,6 @@ last_modified_at: 2026-12-09
 <span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/3a0ba4f163a7989e6784c8cef5fb605fbceef104?source=rss)
-
----
-
-### [【透視技術】乳がんも、ビルの中の鉄骨も見える！最新の研究で超能力が現実に！？](https://news.google.com/rss/articles/CBMickFVX3lxTE8tdUJCRnZfQVk3Rk95NlAzNjVYOXRPaU9LbU1NN2JOeW9NMkNJRXBSQzlGY2R6NWdackZaWU5pbVF2NjNtWEdHUWxOM291S1NWWmJHTTU4Q1k1b0d6WVFSMHNnMEFZZUtDdFdkeURHckQ2dw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [テレビ東京](https://news.google.com/rss/articles/CBMickFVX3lxTE8tdUJCRnZfQVk3Rk95NlAzNjVYOXRPaU9LbU1NN2JOeW9NMkNJRXBSQzlGY2R6NWdackZaWU5pbVF2NjNtWEdHUWxOM291S1NWWmJHTTU4Q1k1b0d6WVFSMHNnMEFZZUtDdFdkeURHckQ2dw?oc=5)
-
----
-
-### [【ラオス】小児がん患者Story ― 治療を終えた2歳の女の子、ソーダちゃん | ラオス | 活動レポート - ジャパンハート JAPAN HEART](https://news.google.com/rss/articles/CBMia0FVX3lxTFBEaFdXVWwzVXVHY3B6UHd5N1B0Mnc2akFBTXMtTXMwWGs0ZGxmdnN1WHUyR0FZdmhwS0V0T1pVTEp6NXY4UGJPS1k5Vml4amVETGlVcHB1cExLNmxyLUJ6SWdicmh0R19Yc1Mw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [ジャパンハート JAPAN HEART](https://news.google.com/rss/articles/CBMia0FVX3lxTFBEaFdXVWwzVXVHY3B6UHd5N1B0Mnc2akFBTXMtTXMwWGs0ZGxmdnN1WHUyR0FZdmhwS0V0T1pVTEp6NXY4UGJPS1k5Vml4amVETGlVcHB1cExLNmxyLUJ6SWdicmh0R19Yc1Mw?oc=5)
 
 ---
 

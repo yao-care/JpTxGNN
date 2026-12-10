@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "エプジコム配合錠（選） に関する健康ニュース。予測適応症 5 件。"
 permalink: /news/lamivudine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # エプジコム配合錠（選） 関連ニュース
@@ -38,6 +38,16 @@ last_modified_at: 2026-12-09
 </div>
 
 ## 関連ニュース（10 件）
+
+### [『猫エイズキャリア』について知っておきたい3つの知識 発症後に現れる症状や注意すべきこと](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rS1dSSmRSYTBQbGhQU280TTZpbmpNR3BxSGpZeElmUkZ2bzVXenVLY09wUTBNYXJIU09wRUJVTi1zeDNHNm9NMGhiU3EwZTBLeVNUM1RtWTBWMHJGRE5r?oc=5)
+
+2026-12-09 <span class="news-indication-tag">猫エイズ</span>
+
+<span class="news-basis">対応：「猫エイズ」→ 予測適応症「feline acquired immunodeficiency syndrome」（L5）</span>
+
+出典: [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rS1dSSmRSYTBQbGhQU280TTZpbmpNR3BxSGpZeElmUkZ2bzVXenVLY09wUTBNYXJIU09wRUJVTi1zeDNHNm9NMGhiU3EwZTBLeVNUM1RtWTBWMHJGRE5r?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qZ2ZHMlBLYjdBSGUtZ2J3V1RkVFN6SnFqeHh3RkNLcktaRkg2aXZZY1lJWmhLQ2R0YVBrUk5pMklZdmVfb2pBaTBiNEJMeG1NYW84b3QyTF9UdHhteTJz?oc=5)
+
+---
 
 ### [12月9日の健康ニュース更新：慢性B型肝炎患者における肝臓がんのリスクに関する警告。](https://news.google.com/rss/articles/CBMirgFBVV95cUxQN2gxZjlld1pwLWZyTE9pZ0FwOVo4Z3I3b2xDdHRfU3EwbjRxSXJmdUNzRE10OVlOMWZBMlFzS0paU3h6NGNodGV1azAwMjRGOFI0MzVULUdmRnpHa1pVNTMySERNc202dmdFS3JmQ0ZwTUlWWXBfY0wwWGdydVd0ZnBodVA4RnRZaGd6SDdJcXU4UjA1ZE5qWUVOZFZ4eFdoazl3Q2hHQkVrWlVZN0E?oc=5)
 
@@ -126,16 +136,6 @@ last_modified_at: 2026-12-09
 <span class="news-basis">対応：「エイズ」→ 既存の適応症</span>
 
 出典: [南日本新聞](https://news.google.com/rss/articles/CBMiV0FVX3lxTE0zdURQNWlPZWJmamgySUVsNzdEaVhHTHBqaTBQUndPa0w5SGFzUlY5UkV2b09paHhkZGhReFZmQzF1X0JnR1VQRUZOV2RxczBPZU1VZV9Qbw?oc=5)
-
----
-
-### [成人慢性B型肝炎治療の世界市場（2026年～2032年）、市場規模（インターフェロン、抗ウイルス薬）・分析レポートを発表](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oelpoblFnWjlzWklxYlpVTmlnaEZHcFVFMEp4dC03cDg4VExaZXpOMnU5a1RfMWZ0NkVSTkU2VThzNmIxQnBYTDNTYXZmeU0?oc=5)
-
-2026-11-10 <span class="news-indication-tag">肝がん</span> <span class="news-indication-tag">B型肝炎</span> <span class="news-indication-tag">肝硬変</span>
-
-<span class="news-basis">対応：「B型肝炎」→ 既存の適応症</span>
-
-出典: [アットプレス](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oelpoblFnWjlzWklxYlpVTmlnaEZHcFVFMEp4dC03cDg4VExaZXpOMnU5a1RfMWZ0NkVSTkU2VThzNmIxQnBYTDNTYXZmeU0?oc=5)
 
 ---
 

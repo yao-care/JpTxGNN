@@ -3,9 +3,9 @@ layout: default
 title: "痛風 (gout) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "痛風 (gout) に関する健康ニュース。ニュース 10 件、関連医薬品 8 件。"
+description: "痛風 (gout) に関する健康ニュース。ニュース 12 件、関連医薬品 8 件。"
 permalink: /news/gout/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # 痛風 (gout) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="痛風 (gout) に関するニュースは？">
-<strong>痛風 (gout)</strong> には現在 <strong>10 件</strong>の関連ニュースと 8 件の関連医薬品があります。
+<strong>痛風 (gout)</strong> には現在 <strong>12 件</strong>の関連ニュースと 8 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,23 @@ last_modified_at: 2026-12-09
 </ul>
 </div>
 
-## 関連ニュース（10 件）
+## 関連ニュース（12 件）
+
+### [画像・写真 ホンットマジで痛い…朝に発症した“痛風発作”で苦労した作者の体験談に「気をつけよう」と反響続出【漫画】(23/26)](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWY0ZCc2hlbl8xNGI3YmlUZEZKWlU1b2RVRHN3b2VvWWVTRTJ1ejlBSnNyQldZNkZlU2JFQlJGd0hDTHZveXM4djNEYVFkVlNERXNRWVFqV3lEUQ?oc=5)
+
+2026-12-09
+
+出典: [WEBザテレビジョン](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWY0ZCc2hlbl8xNGI3YmlUZEZKWlU1b2RVRHN3b2VvWWVTRTJ1ejlBSnNyQldZNkZlU2JFQlJGd0hDTHZveXM4djNEYVFkVlNERXNRWVFqV3lEUQ?oc=5)
+
+---
+
+### [「痛風」はお酒や食事に気をつけるだけでは不十分？尿酸値を上げる“意外な原因”とは (2026年12月9日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MR1BRNm5yb1dJdnd4RDhKdm5FNVkwQ0o4Q0xxSGJWbV9xQUhLUkJtWGp0UkZ5emctVTM2VWFGQldZZjhnb19nY2ZDdnFQQmNudm1Cb1JTR0hPTHA4M1E?oc=5)
+
+2026-12-09
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MR1BRNm5yb1dJdnd4RDhKdm5FNVkwQ0o4Q0xxSGJWbV9xQUhLUkJtWGp0UkZ5emctVTM2VWFGQldZZjhnb19nY2ZDdnFQQmNudm1Cb1JTR0hPTHA4M1E?oc=5)
+
+---
 
 ### [【生牡蠣99円・海鮮痛風鍋・土日祝昼飲み可】牡蠣の上にも3年 新潟駅前店(居酒屋)の写真](https://news.google.com/rss/articles/CBMiZkFVX3lxTE50RWZlMzZUSXlOa095ZWoyQjBQVEFVWXdzNm5uWG1LNFpHeHpFSzlSYjhWNnUtWVdPNUYtcWVQWXpNWnhSWEZQbnc1dDFhR0dqQWxDS19DMDlfMjlnc09fdlFGY2lIdw?oc=5)
 
@@ -66,7 +82,7 @@ last_modified_at: 2026-12-09
 
 2026-12-08
 
-出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTFBQdEpxV3BUUDRmWlRzQ3RzaFRMLUp0Z25hNFJoRFdmR0k4ME5fNEpZVWJFOElsSDZHa1pCX2N1Zy1WM3plTmJ3MmNHQ0E1Wkw2Q2ctTjE1eExzZWhFSVZCY25KNFVmZnBxYkFVRkJn?oc=5) · [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiWkFVX3lxTE53bEQ5MnpjaDYzbUpTalM4S3BtMW9XeU1SWEhSSllNejlReUxaYmd2Z3ozREZ3QlhURHl5Y3NvWlVyc2pMUWxJVV9XNnF5SU1FTHJENHdibGl3QQ?oc=5)
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTFBQdEpxV3BUUDRmWlRzQ3RzaFRMLUp0Z25hNFJoRFdmR0k4ME5fNEpZVWJFOElsSDZHa1pCX2N1Zy1WM3plTmJ3MmNHQ0E1Wkw2Q2ctTjE1eExzZWhFSVZCY25KNFVmZnBxYkFVRkJn?oc=5) · [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiWkFVX3lxTE53bEQ5MnpjaDYzbUpTalM4S3BtMW9XeU1SWEhSSllNejlReUxaYmd2Z3ozREZ3QlhURHl5Y3NvWlVyc2pMUWxJVV9XNnF5SU1FTHJENHdibGl3QQ?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMib0FVX3lxTE0zdTljaDNIOGh2RUZNRnJGN1lpdGR0N1dnaVZKdmpvQU8wc091Zk1lelp3U3RCaWxSTEpFT2dCNGwxZkJPM3ZLaTMwR0gwWGx1dGNwRmFWYWdKamQ2V2c2QzExX2psckdoMG9LMG9ZUdIBdEFVX3lxTE5CU0doblBfMTNISDN4STdyeUQ4V1VlOXJIWm5WVTQzZVd5WWRwbm5LaVZvQnhPeEVTX1c1YXA2Tm0wTFNTSGROUk9veTgxdXQxa0VpeFp5dkR6T1RqUGY3djAtMXVtWE1vYzR3Y05ZOHQzUi1p?oc=5)
 
 ---
 
@@ -80,9 +96,9 @@ last_modified_at: 2026-12-09
 
 ### [ホンットマジで痛い…朝に発症した“痛風発作”で苦労した作者の体験談に「気をつけよう」と反響続出【漫画】 (WEBザテレビジョン)](https://news.google.com/rss/articles/CBMijgFBVV95cUxORW1BcFp3X0d1VXpOVFptOFhHcHBEM1N3YjR2eUxFMDUtLXVZczRIVVpMaUY1VGdxUExuaXBwRkNva19EMDdCWHVOVjRvVnljal9fWllZS05fRFoxM0pEeHpjcEVMWWFab0dCNFF6Y0I1aHAyWnZXUDA2LU9WclFTbkVxQWMwakliRVhzM0ZR?oc=5)
 
-2026-12-07
+2026-12-08
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxORW1BcFp3X0d1VXpOVFptOFhHcHBEM1N3YjR2eUxFMDUtLXVZczRIVVpMaUY1VGdxUExuaXBwRkNva19EMDdCWHVOVjRvVnljal9fWllZS05fRFoxM0pEeHpjcEVMWWFab0dCNFF6Y0I1aHAyWnZXUDA2LU9WclFTbkVxQWMwakliRVhzM0ZR?oc=5) · [WEBザテレビジョン](https://news.google.com/rss/articles/CBMiWkFVX3lxTE44OWtkeFJMc1UycFZYcDRMNEREcnk1X2VWZDRRZ21fSVhRWEVzcFBFLTFqdWY0S0IzOVpoSTBGeDFBNWF5eDZGZG5MUXM3LWpkX19KWWFaVG9NQQ?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1qUHc2N2tuWVlNRi1rRUc1U0hYemx1Y0RWLTZZNHJ3c1ZBbnZ1X3BqQm5yaTVMMFZEd2JMenZfa3ZRMGJpYUV2cTNfQnhadmIta05qdlFZQmpNVWItWktFRE9FRU55S0lTREM3aDUxZFJxR3ZWRXVnVnRSNnYxc00?oc=5)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxORW1BcFp3X0d1VXpOVFptOFhHcHBEM1N3YjR2eUxFMDUtLXVZczRIVVpMaUY1VGdxUExuaXBwRkNva19EMDdCWHVOVjRvVnljal9fWllZS05fRFoxM0pEeHpjcEVMWWFab0dCNFF6Y0I1aHAyWnZXUDA2LU9WclFTbkVxQWMwakliRVhzM0ZR?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Flutamide に関する健康ニュース。予測適応症 8 件。"
 permalink: /news/flutamide/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-10
 ---
 
 # Flutamide 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Flutamide に関するニュースは？">
-<strong>Flutamide</strong> には現在 <strong>5 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
+<strong>Flutamide</strong> には現在 <strong>6 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/flutamide/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（5 件）
+## 関連ニュース（6 件）
+
+### [『猫エイズキャリア』について知っておきたい3つの知識 発症後に現れる症状や注意すべきこと](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rS1dSSmRSYTBQbGhQU280TTZpbmpNR3BxSGpZeElmUkZ2bzVXenVLY09wUTBNYXJIU09wRUJVTi1zeDNHNm9NMGhiU3EwZTBLeVNUM1RtWTBWMHJGRE5r?oc=5)
+
+2026-12-09 <span class="news-indication-tag">猫エイズ</span>
+
+<span class="news-basis">対応：「猫エイズ」→ 予測適応症「feline acquired immunodeficiency syndrome」（L5）</span>
+
+出典: [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rS1dSSmRSYTBQbGhQU280TTZpbmpNR3BxSGpZeElmUkZ2bzVXenVLY09wUTBNYXJIU09wRUJVTi1zeDNHNm9NMGhiU3EwZTBLeVNUM1RtWTBWMHJGRE5r?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qZ2ZHMlBLYjdBSGUtZ2J3V1RkVFN6SnFqeHh3RkNLcktaRkg2aXZZY1lJWmhLQ2R0YVBrUk5pMklZdmVfb2pBaTBiNEJMeG1NYW84b3QyTF9UdHhteTJz?oc=5)
+
+---
 
 ### [診断8年前の血液から前立腺がんリスクを予測する機械学習モデル - The Medical AI Times](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xMWJXbDZrNlEwYXZqMkVvUExQX1d5TTFpNGRuQkh0X01sN0NzSE5HZ0hpUlBSLVNMYTJRMGVRXzhIajlLdUFjR1NDUThGWnRz?oc=5)
 

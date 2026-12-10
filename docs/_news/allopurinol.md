@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ザイロリック錠１００　１００ｍｇ（選） に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/allopurinol/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # ザイロリック錠１００　１００ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="ザイロリック錠１００　１００ｍｇ（選） に関するニュースは？">
-<strong>ザイロリック錠１００　１００ｍｇ（選）</strong> には現在 <strong>19 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>ザイロリック錠１００　１００ｍｇ（選）</strong> には現在 <strong>22 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/allopurinol/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（19 件）
+## 関連ニュース（22 件）
+
+### [「天然」の食品着色料であっても高血圧リスクが大幅上昇、心疾患の要因にも　新研究(CNN.co.jp)](https://news.yahoo.co.jp/articles/15b12e926a16d9e11364dd2a6c74e9a1bf36e270?source=rss)
+
+2026-12-10 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">血管疾患</span>
+
+<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/15b12e926a16d9e11364dd2a6c74e9a1bf36e270?source=rss)
+
+---
+
+### [画像・写真 ホンットマジで痛い…朝に発症した“痛風発作”で苦労した作者の体験談に「気をつけよう」と反響続出【漫画】(23/26)](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWY0ZCc2hlbl8xNGI3YmlUZEZKWlU1b2RVRHN3b2VvWWVTRTJ1ejlBSnNyQldZNkZlU2JFQlJGd0hDTHZveXM4djNEYVFkVlNERXNRWVFqV3lEUQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">対応：「痛風」→ 既存の適応症</span>
+
+出典: [WEBザテレビジョン](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWY0ZCc2hlbl8xNGI3YmlUZEZKWlU1b2RVRHN3b2VvWWVTRTJ1ejlBSnNyQldZNkZlU2JFQlJGd0hDTHZveXM4djNEYVFkVlNERXNRWVFqV3lEUQ?oc=5)
+
+---
+
+### [「痛風」はお酒や食事に気をつけるだけでは不十分？尿酸値を上げる“意外な原因”とは (2026年12月9日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MR1BRNm5yb1dJdnd4RDhKdm5FNVkwQ0o4Q0xxSGJWbV9xQUhLUkJtWGp0UkZ5emctVTM2VWFGQldZZjhnb19nY2ZDdnFQQmNudm1Cb1JTR0hPTHA4M1E?oc=5)
+
+2026-12-09 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">対応：「痛風」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MR1BRNm5yb1dJdnd4RDhKdm5FNVkwQ0o4Q0xxSGJWbV9xQUhLUkJtWGp0UkZ5emctVTM2VWFGQldZZjhnb19nY2ZDdnFQQmNudm1Cb1JTR0hPTHA4M1E?oc=5)
+
+---
 
 ### [遠隔医療のMaven Clinic、不妊支援AIを拡充し妊娠中の高血圧管理を強化 - AT PARTNERS](https://news.google.com/rss/articles/CBMicEFVX3lxTE4tTE9KRUt1X1FqYlpFQWpFU2R0bFBrdGN0TkZ2Nk53X1o0VmdLRkMyeWVoYlBCSXo5UERXZnNOMXVKNWhES3RwVXJ3cC1DQVdOWTZGeE9UaUlIMl9ZVVltMHlVeG5DZVRVMktDVDdLanI?oc=5)
 
@@ -80,7 +110,7 @@ last_modified_at: 2026-12-09
 
 <span class="news-basis">対応：「痛風」→ 既存の適応症</span>
 
-出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTFBQdEpxV3BUUDRmWlRzQ3RzaFRMLUp0Z25hNFJoRFdmR0k4ME5fNEpZVWJFOElsSDZHa1pCX2N1Zy1WM3plTmJ3MmNHQ0E1Wkw2Q2ctTjE1eExzZWhFSVZCY25KNFVmZnBxYkFVRkJn?oc=5) · [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiWkFVX3lxTE53bEQ5MnpjaDYzbUpTalM4S3BtMW9XeU1SWEhSSllNejlReUxaYmd2Z3ozREZ3QlhURHl5Y3NvWlVyc2pMUWxJVV9XNnF5SU1FTHJENHdibGl3QQ?oc=5)
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTFBQdEpxV3BUUDRmWlRzQ3RzaFRMLUp0Z25hNFJoRFdmR0k4ME5fNEpZVWJFOElsSDZHa1pCX2N1Zy1WM3plTmJ3MmNHQ0E1Wkw2Q2ctTjE1eExzZWhFSVZCY25KNFVmZnBxYkFVRkJn?oc=5) · [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiWkFVX3lxTE53bEQ5MnpjaDYzbUpTalM4S3BtMW9XeU1SWEhSSllNejlReUxaYmd2Z3ozREZ3QlhURHl5Y3NvWlVyc2pMUWxJVV9XNnF5SU1FTHJENHdibGl3QQ?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMib0FVX3lxTE0zdTljaDNIOGh2RUZNRnJGN1lpdGR0N1dnaVZKdmpvQU8wc091Zk1lelp3U3RCaWxSTEpFT2dCNGwxZkJPM3ZLaTMwR0gwWGx1dGNwRmFWYWdKamQ2V2c2QzExX2psckdoMG9LMG9ZUdIBdEFVX3lxTE5CU0doblBfMTNISDN4STdyeUQ4V1VlOXJIWm5WVTQzZVd5WWRwbm5LaVZvQnhPeEVTX1c1YXA2Tm0wTFNTSGROUk9veTgxdXQxa0VpeFp5dkR6T1RqUGY3djAtMXVtWE1vYzR3Y05ZOHQzUi1p?oc=5)
 
 ---
 
@@ -96,11 +126,11 @@ last_modified_at: 2026-12-09
 
 ### [ホンットマジで痛い…朝に発症した“痛風発作”で苦労した作者の体験談に「気をつけよう」と反響続出【漫画】 (WEBザテレビジョン)](https://news.google.com/rss/articles/CBMijgFBVV95cUxORW1BcFp3X0d1VXpOVFptOFhHcHBEM1N3YjR2eUxFMDUtLXVZczRIVVpMaUY1VGdxUExuaXBwRkNva19EMDdCWHVOVjRvVnljal9fWllZS05fRFoxM0pEeHpjcEVMWWFab0dCNFF6Y0I1aHAyWnZXUDA2LU9WclFTbkVxQWMwakliRVhzM0ZR?oc=5)
 
-2026-12-07 <span class="news-indication-tag">痛風</span>
+2026-12-08 <span class="news-indication-tag">痛風</span>
 
 <span class="news-basis">対応：「痛風」→ 既存の適応症</span>
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxORW1BcFp3X0d1VXpOVFptOFhHcHBEM1N3YjR2eUxFMDUtLXVZczRIVVpMaUY1VGdxUExuaXBwRkNva19EMDdCWHVOVjRvVnljal9fWllZS05fRFoxM0pEeHpjcEVMWWFab0dCNFF6Y0I1aHAyWnZXUDA2LU9WclFTbkVxQWMwakliRVhzM0ZR?oc=5) · [WEBザテレビジョン](https://news.google.com/rss/articles/CBMiWkFVX3lxTE44OWtkeFJMc1UycFZYcDRMNEREcnk1X2VWZDRRZ21fSVhRWEVzcFBFLTFqdWY0S0IzOVpoSTBGeDFBNWF5eDZGZG5MUXM3LWpkX19KWWFaVG9NQQ?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1qUHc2N2tuWVlNRi1rRUc1U0hYemx1Y0RWLTZZNHJ3c1ZBbnZ1X3BqQm5yaTVMMFZEd2JMenZfa3ZRMGJpYUV2cTNfQnhadmIta05qdlFZQmpNVWItWktFRE9FRU55S0lTREM3aDUxZFJxR3ZWRXVnVnRSNnYxc00?oc=5)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxORW1BcFp3X0d1VXpOVFptOFhHcHBEM1N3YjR2eUxFMDUtLXVZczRIVVpMaUY1VGdxUExuaXBwRkNva19EMDdCWHVOVjRvVnljal9fWllZS05fRFoxM0pEeHpjcEVMWWFab0dCNFF6Y0I1aHAyWnZXUDA2LU9WclFTbkVxQWMwakliRVhzM0ZR?oc=5)
 
 ---
 

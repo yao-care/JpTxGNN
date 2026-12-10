@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ホリゾン錠５ｍｇ（選） に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/diazepam/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # ホリゾン錠５ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="ホリゾン錠５ｍｇ（選） に関するニュースは？">
-<strong>ホリゾン錠５ｍｇ（選）</strong> には現在 <strong>20 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>ホリゾン錠５ｍｇ（選）</strong> には現在 <strong>24 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/diazepam/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（20 件）
+## 関連ニュース（24 件）
+
+### [認知症患者の睡眠障害が自殺リスクと関連か｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iM0YtZzM2blpGVndBU3RWT1RZZmtPZV9PSFpDMHl2R3FNbTEtbVJ6eUNPc0xPaWN6YldlcVRZV3FoUmZibUxRWkdLOWhucDVQeVJmcTZZYTVadlRzZGVn?oc=5)
+
+2026-12-09 <span class="news-indication-tag">認知症</span> <span class="news-indication-tag">睡眠障害</span>
+
+<span class="news-basis">対応：「睡眠障害」→ 予測適応症「不眠症 (insomnia (disease))」（L2）</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iM0YtZzM2blpGVndBU3RWT1RZZmtPZV9PSFpDMHl2R3FNbTEtbVJ6eUNPc0xPaWN6YldlcVRZV3FoUmZibUxRWkdLOWhucDVQeVJmcTZZYTVadlRzZGVn?oc=5)
+
+---
+
+### [ビタミンD欠乏症は、高齢者の睡眠障害と関連している。](https://news.google.com/rss/articles/CBMikgFBVV95cUxPdE9HclZKSFQ1dlVmeVRyeV9VRi1aa3p4ZXVVZVFFNUVKTkUxUFgyWFdJQjlqeUZ4ellpWDNSTmJzWDFaaHpsUWZlaXZEZHhVblhTWnFWWHZFdGNSRUJia0lOckFqSThqZ21VRkdXcDhSTVNiZjdHdDhFNkRfWlVyUkY0eXR0eEttTTFpRmxtRkNsdw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">睡眠障害</span>
+
+<span class="news-basis">対応：「睡眠障害」→ 予測適応症「不眠症 (insomnia (disease))」（L2）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxPdE9HclZKSFQ1dlVmeVRyeV9VRi1aa3p4ZXVVZVFFNUVKTkUxUFgyWFdJQjlqeUZ4ellpWDNSTmJzWDFaaHpsUWZlaXZEZHhVblhTWnFWWHZFdGNSRUJia0lOckFqSThqZ21VRkdXcDhSTVNiZjdHdDhFNkRfWlVyUkY0eXR0eEttTTFpRmxtRkNsdw?oc=5)
+
+---
+
+### [注意欠如・多動症治療薬「SIMTRIYO」 米国で処方開始 大塚製薬](https://news.google.com/rss/articles/CBMi2AJBVV95cUxNVjlvRXVtSHlrR0duV0JobWlpSUxlX3dUY3BzY3hCa1JoMHpEaGc5NG8yYXlQbGFmdDJESG9BZFRWd0I1Z2h5TlVvdzVheEF6akN2TTNLclVCOUY3WkNQZGs2dnY5SDZzTndIQlY2b0pYVzFwV3Q3cGU2akUzVEdyYS1GTWQ1RWtlc3RlZVB4a3llYjVmaUNTMmxLTUhnWGhLZXIzOUdDMVpLZzBKTWhJM1Y4NGtTNnpPbmpYYWNmSWRndF9qNWNiSWc0dlBDemdtZTVjT1VNSEl0TlRabVN6NVh2ZjEwOGoyX0c0MlFtNm9abXR4OGR3M285OEFVTy1KZDh2VUlibGZTOEhDdDdiMGlLZDRFWC1zUW5HczdmSVpkeUYxWmlaYkVzSjhqU1pXWGV1VjlTZEQyejRvR0h0akNFLVN1dlJFbWtYMHVLUFAwb1dZdmQ0dA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">注意欠如・多動症</span>
+
+<span class="news-basis">対応：「注意欠如・多動症」→ 予測適応症「注意欠如・多動症 (attention deficit-hyperactivity disorder)」（L5）</span>
+
+出典: [医薬通信社](https://news.google.com/rss/articles/CBMi2AJBVV95cUxNVjlvRXVtSHlrR0duV0JobWlpSUxlX3dUY3BzY3hCa1JoMHpEaGc5NG8yYXlQbGFmdDJESG9BZFRWd0I1Z2h5TlVvdzVheEF6akN2TTNLclVCOUY3WkNQZGs2dnY5SDZzTndIQlY2b0pYVzFwV3Q3cGU2akUzVEdyYS1GTWQ1RWtlc3RlZVB4a3llYjVmaUNTMmxLTUhnWGhLZXIzOUdDMVpLZzBKTWhJM1Y4NGtTNnpPbmpYYWNmSWRndF9qNWNiSWc0dlBDemdtZTVjT1VNSEl0TlRabVN6NVh2ZjEwOGoyX0c0MlFtNm9abXR4OGR3M285OEFVTy1KZDh2VUlibGZTOEhDdDdiMGlLZDRFWC1zUW5HczdmSVpkeUYxWmlaYkVzSjhqU1pXWGV1VjlTZEQyejRvR0h0akNFLVN1dlJFbWtYMHVLUFAwb1dZdmQ0dA?oc=5)
+
+---
 
 ### [マヨネーズはうつ病のリスク因子か？｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OdVhnOHM4Z2pRTnMzMVhZMzRjYm9scl9RQ3RYbHVDZ1doLWgwQlVrc09QdGhFc3c2WjYzTU5ycHZUOGh6QkhqOXFhS1RpZlk4SzlmOXlVdEI2TXJoMm9r?oc=5)
 
@@ -51,6 +81,16 @@ last_modified_at: 2026-12-09
 <span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
 
 出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OdVhnOHM4Z2pRTnMzMVhZMzRjYm9scl9RQ3RYbHVDZ1doLWgwQlVrc09QdGhFc3c2WjYzTU5ycHZUOGh6QkhqOXFhS1RpZlk4SzlmOXlVdEI2TXJoMm9r?oc=5)
+
+---
+
+### [注意欠如多動症（ADHD）と自閉スペクトラム症（ASD）の子どもは学校生活はどんな行動を取りがちなのか？「個性」として捉えるべき考え方 (Wedge（ウェッジ）)](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNFdVMG1sX2hkalRST0dNQU1UVVpwQWZIdC1LVmpEMmpWWE9iWkMxUHk0ZmtJczNPZm5MSkJObUpxYW1qelJ1cU1GcV9xNnd1M3E5c2RiUFJrSk03TEs0NDRPRGZWX21lR1BsMVJEUnhNMG1hX2hoaU5aajJKNi1IWHdfM3JpaU5aWXdOVWJn?oc=5)
+
+2026-12-08 <span class="news-indication-tag">注意欠如多動症</span>
+
+<span class="news-basis">対応：「注意欠如多動症」→ 予測適応症「注意欠如・多動症 (attention deficit-hyperactivity disorder)」（L5）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNFdVMG1sX2hkalRST0dNQU1UVVpwQWZIdC1LVmpEMmpWWE9iWkMxUHk0ZmtJczNPZm5MSkJObUpxYW1qelJ1cU1GcV9xNnd1M3E5c2RiUFJrSk03TEs0NDRPRGZWX21lR1BsMVJEUnhNMG1hX2hoaU5aajJKNi1IWHdfM3JpaU5aWXdOVWJn?oc=5) · [Wedge ONLINE(ウェッジ・オンライン)](https://news.google.com/rss/articles/CBMizgFBVV95cUxQcXgwYkx3c01Pc0xLajFVMzhxRV9YRmRNdGN1THFUeDZqY3JQbFZTNlRDdlVHcVp4SDA0RkJmYlduQ05jYmVEdE8xOHdUalVIYVNCT3VCSjZ2R3VXZjF1amJzUXEzLVNHZmc0cGEyNWkycXdDYWNmQURkbmVraUduMEZfdFlUVzE5MFBDRXNXMXliOTNLUlI1OXZHQ3ZMc0g0ZlU1YVd2Ui1ROF8tWlJoR3h2Ukc0aDBfTGFlSTFJMnUtTnRKRGpKUWFqZVRiUQ?oc=5)
 
 ---
 

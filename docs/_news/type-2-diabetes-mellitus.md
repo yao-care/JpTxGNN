@@ -3,9 +3,9 @@ layout: default
 title: "2型糖尿病 (type 2 diabetes mellitus) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "2型糖尿病 (type 2 diabetes mellitus) に関する健康ニュース。ニュース 9 件、関連医薬品 5 件。"
+description: "2型糖尿病 (type 2 diabetes mellitus) に関する健康ニュース。ニュース 10 件、関連医薬品 5 件。"
 permalink: /news/type-2-diabetes-mellitus/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # 2型糖尿病 (type 2 diabetes mellitus) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="2型糖尿病 (type 2 diabetes mellitus) に関するニュースは？">
-<strong>2型糖尿病 (type 2 diabetes mellitus)</strong> には現在 <strong>9 件</strong>の関連ニュースと 5 件の関連医薬品があります。
+<strong>2型糖尿病 (type 2 diabetes mellitus)</strong> には現在 <strong>10 件</strong>の関連ニュースと 5 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -34,13 +34,21 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## 関連ニュース（9 件）
+## 関連ニュース（10 件）
 
 ### [2型糖尿病がアルツハイマー病のリスク増大と関連](https://news.google.com/rss/articles/CBMia0FVX3lxTE9KUGRSbDRkWW9acUdCd25Kd3NyLXZRRGVGOXliUW5UdVM1bF9lVzh5bUZOZEJCdEtuM0EzM0RsSjRnY0FmVVVCUWVHa3czdkNDam1qUlZLVjVJR2ZvX0JweTFNQXozQ0xsY09n?oc=5)
 
 2026-12-07
 
 出典: [糖尿病リソースガイド](https://news.google.com/rss/articles/CBMia0FVX3lxTE9KUGRSbDRkWW9acUdCd25Kd3NyLXZRRGVGOXliUW5UdVM1bF9lVzh5bUZOZEJCdEtuM0EzM0RsSjRnY0FmVVVCUWVHa3czdkNDam1qUlZLVjVJR2ZvX0JweTFNQXozQ0xsY09n?oc=5)
+
+---
+
+### [【後発品薬価収載情報】2型糖尿病治療薬「トラゼンタ」の後発品、7社8品目収載（12月4日収載）](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pUDhvbnNYOVdZdjZJYkFZSmlOT1UydElDX0Q1MGdJT2g5RHFYamp4ZjBFalVYS0ZUaXVSbkVqSFZHRW5VeERYS2Fid3hTb3Z4aHpUZm5GellfS0VPQlVzTg?oc=5)
+
+2026-12-03
+
+出典: [日本医事新報社](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pUDhvbnNYOVdZdjZJYkFZSmlOT1UydElDX0Q1MGdJT2g5RHFYamp4ZjBFalVYS0ZUaXVSbkVqSFZHRW5VeERYS2Fid3hTb3Z4aHpUZm5GellfS0VPQlVzTg?oc=5)
 
 ---
 

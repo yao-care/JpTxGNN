@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Entecavir に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/entecavir/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Entecavir 関連ニュース
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-09
 
 ## 関連ニュース（3 件）
 
+### [『猫エイズキャリア』について知っておきたい3つの知識 発症後に現れる症状や注意すべきこと](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rS1dSSmRSYTBQbGhQU280TTZpbmpNR3BxSGpZeElmUkZ2bzVXenVLY09wUTBNYXJIU09wRUJVTi1zeDNHNm9NMGhiU3EwZTBLeVNUM1RtWTBWMHJGRE5r?oc=5)
+
+2026-12-09 <span class="news-indication-tag">猫エイズ</span>
+
+<span class="news-basis">対応：「猫エイズ」→ 予測適応症「feline acquired immunodeficiency syndrome」（L5）</span>
+
+出典: [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rS1dSSmRSYTBQbGhQU280TTZpbmpNR3BxSGpZeElmUkZ2bzVXenVLY09wUTBNYXJIU09wRUJVTi1zeDNHNm9NMGhiU3EwZTBLeVNUM1RtWTBWMHJGRE5r?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qZ2ZHMlBLYjdBSGUtZ2J3V1RkVFN6SnFqeHh3RkNLcktaRkg2aXZZY1lJWmhLQ2R0YVBrUk5pMklZdmVfb2pBaTBiNEJMeG1NYW84b3QyTF9UdHhteTJz?oc=5)
+
+---
+
 ### [12月9日の健康ニュース更新：慢性B型肝炎患者における肝臓がんのリスクに関する警告。](https://news.google.com/rss/articles/CBMirgFBVV95cUxQN2gxZjlld1pwLWZyTE9pZ0FwOVo4Z3I3b2xDdHRfU3EwbjRxSXJmdUNzRE10OVlOMWZBMlFzS0paU3h6NGNodGV1azAwMjRGOFI0MzVULUdmRnpHa1pVNTMySERNc202dmdFS3JmQ0ZwTUlWWXBfY0wwWGdydVd0ZnBodVA4RnRZaGd6SDdJcXU4UjA1ZE5qWUVOZFZ4eFdoazl3Q2hHQkVrWlVZN0E?oc=5)
 
 2026-12-09 <span class="news-indication-tag">肝臓がん</span> <span class="news-indication-tag">B型肝炎</span>
@@ -60,16 +70,6 @@ last_modified_at: 2026-12-09
 <span class="news-basis">対応：「猫エイズ」→ 予測適応症「feline acquired immunodeficiency syndrome」（L5）</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE54dmJ5WE94c0RxWnE2UmZGUFQ4Wl9jdEpZN3hNdnNfZFN5YXVxNF9qUGFhLXJoVmlWdWxWSkZIZmRWTDlEeWlLT3ViUmNWdDdKZFRBa2pZVWVkZXZVZ3F1NWlSQWxDVmJvWk8wN3VZdHpyZUQybGF6eHFlTHAzM3c?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNVDRlV19tUV9CeGJKUkdSQlpiZVd2Q3VNdmRWWGNYdUd1OUdXUW14eTF3TFlpQVNXREg4eXRXcVg3ZTZkZjJLakJrMnEyVnFBdFEwRWRMUzUzSnI2ei11dk52SXk1RXB1WWpLdVRmSllvdFZmNHQ2Mmk1a0QtOXlsczdYSjhBN3Rlb2Jac2tR?oc=5)
-
----
-
-### [成人慢性B型肝炎治療の世界市場（2026年～2032年）、市場規模（インターフェロン、抗ウイルス薬）・分析レポートを発表](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oelpoblFnWjlzWklxYlpVTmlnaEZHcFVFMEp4dC03cDg4VExaZXpOMnU5a1RfMWZ0NkVSTkU2VThzNmIxQnBYTDNTYXZmeU0?oc=5)
-
-2026-11-10 <span class="news-indication-tag">肝がん</span> <span class="news-indication-tag">B型肝炎</span> <span class="news-indication-tag">肝硬変</span>
-
-<span class="news-basis">対応：「B型肝炎」→ 既存の適応症</span>
-
-出典: [アットプレス](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oelpoblFnWjlzWklxYlpVTmlnaEZHcFVFMEp4dC03cDg4VExaZXpOMnU5a1RfMWZ0NkVSTkU2VThzNmIxQnBYTDNTYXZmeU0?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "猫エイズ (feline acquired immunodeficiency syndrome) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "猫エイズ (feline acquired immunodeficiency syndrome) に関する健康ニュース。ニュース 1 件、関連医薬品 5 件。"
+description: "猫エイズ (feline acquired immunodeficiency syndrome) に関する健康ニュース。ニュース 2 件、関連医薬品 5 件。"
 permalink: /news/feline-acquired-immunodeficiency-syndrome/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-10
 ---
 
 # 猫エイズ (feline acquired immunodeficiency syndrome) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="猫エイズ (feline acquired immunodeficiency syndrome) に関するニュースは？">
-<strong>猫エイズ (feline acquired immunodeficiency syndrome)</strong> には現在 <strong>1 件</strong>の関連ニュースと 5 件の関連医薬品があります。
+<strong>猫エイズ (feline acquired immunodeficiency syndrome)</strong> には現在 <strong>2 件</strong>の関連ニュースと 5 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## 関連ニュース（1 件）
+## 関連ニュース（2 件）
+
+### [『猫エイズキャリア』について知っておきたい3つの知識 発症後に現れる症状や注意すべきこと](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rS1dSSmRSYTBQbGhQU280TTZpbmpNR3BxSGpZeElmUkZ2bzVXenVLY09wUTBNYXJIU09wRUJVTi1zeDNHNm9NMGhiU3EwZTBLeVNUM1RtWTBWMHJGRE5r?oc=5)
+
+2026-12-09
+
+出典: [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rS1dSSmRSYTBQbGhQU280TTZpbmpNR3BxSGpZeElmUkZ2bzVXenVLY09wUTBNYXJIU09wRUJVTi1zeDNHNm9NMGhiU3EwZTBLeVNUM1RtWTBWMHJGRE5r?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qZ2ZHMlBLYjdBSGUtZ2J3V1RkVFN6SnFqeHh3RkNLcktaRkg2aXZZY1lJWmhLQ2R0YVBrUk5pMklZdmVfb2pBaTBiNEJMeG1NYW84b3QyTF9UdHhteTJz?oc=5)
+
+---
 
 ### [「猫エイズ」と呼ばないで 釜石保健所の獣医師、保護猫譲渡会で提唱（朝日新聞）](https://news.google.com/rss/articles/CBMif0FVX3lxTE54dmJ5WE94c0RxWnE2UmZGUFQ4Wl9jdEpZN3hNdnNfZFN5YXVxNF9qUGFhLXJoVmlWdWxWSkZIZmRWTDlEeWlLT3ViUmNWdDdKZFRBa2pZVWVkZXZVZ3F1NWlSQWxDVmJvWk8wN3VZdHpyZUQybGF6eHFlTHAzM3c?oc=5)
 
