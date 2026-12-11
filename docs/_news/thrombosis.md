@@ -3,9 +3,9 @@ layout: default
 title: "血栓 (thrombosis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "血栓 (thrombosis) に関する健康ニュース。ニュース 2 件、関連医薬品 3 件。"
+description: "血栓 (thrombosis) に関する健康ニュース。ニュース 3 件、関連医薬品 3 件。"
 permalink: /news/thrombosis/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-11
 ---
 
 # 血栓 (thrombosis) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="血栓 (thrombosis) に関するニュースは？">
-<strong>血栓 (thrombosis)</strong> には現在 <strong>2 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>血栓 (thrombosis)</strong> には現在 <strong>3 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-03
 </ul>
 </div>
 
-## 関連ニュース（2 件）
+## 関連ニュース（3 件）
+
+### [整形外科の股関節・膝関節手術のときの予防的抗血栓薬はどうする？（解説：後藤 信哉 氏）－2198｜CareNet.com](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LeFFPSnBleWZ3SXlLTHBhcjFNSmFhMnpfMHRWb0hhNDBJUDJ6eVhrTUJOajUyd0Q3b085cndyWVpXMC1mYUhMWEc5Z0Fwd2Q2by1mR3F0MDdJRWxB?oc=5)
+
+2026-12-11
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LeFFPSnBleWZ3SXlLTHBhcjFNSmFhMnpfMHRWb0hhNDBJUDJ6eVhrTUJOajUyd0Q3b085cndyWVpXMC1mYUhMWEc5Z0Fwd2Q2by1mR3F0MDdJRWxB?oc=5)
+
+---
 
 ### [ゼロカロリー甘味料で血栓リスク2倍超、心臓発作のリスク増大 24年研究](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1PVUxraTRwWjR6bkQzbzdvcjhETGNQWVJMMkJLQTB6c25wQTZzSW9sSldwVlFWVHV0LUtNa0ZyYWxYVlpoYjhnRDZyVy16aURvRkRPQg?oc=5)
 

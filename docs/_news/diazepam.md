@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ホリゾン錠５ｍｇ（選） に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/diazepam/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # ホリゾン錠５ｍｇ（選） 関連ニュース
@@ -64,16 +64,6 @@ last_modified_at: 2026-12-10
 
 ---
 
-### [注意欠如・多動症治療薬「SIMTRIYO」 米国で処方開始 大塚製薬](https://news.google.com/rss/articles/CBMi2AJBVV95cUxNVjlvRXVtSHlrR0duV0JobWlpSUxlX3dUY3BzY3hCa1JoMHpEaGc5NG8yYXlQbGFmdDJESG9BZFRWd0I1Z2h5TlVvdzVheEF6akN2TTNLclVCOUY3WkNQZGs2dnY5SDZzTndIQlY2b0pYVzFwV3Q3cGU2akUzVEdyYS1GTWQ1RWtlc3RlZVB4a3llYjVmaUNTMmxLTUhnWGhLZXIzOUdDMVpLZzBKTWhJM1Y4NGtTNnpPbmpYYWNmSWRndF9qNWNiSWc0dlBDemdtZTVjT1VNSEl0TlRabVN6NVh2ZjEwOGoyX0c0MlFtNm9abXR4OGR3M285OEFVTy1KZDh2VUlibGZTOEhDdDdiMGlLZDRFWC1zUW5HczdmSVpkeUYxWmlaYkVzSjhqU1pXWGV1VjlTZEQyejRvR0h0akNFLVN1dlJFbWtYMHVLUFAwb1dZdmQ0dA?oc=5)
-
-2026-12-09 <span class="news-indication-tag">注意欠如・多動症</span>
-
-<span class="news-basis">対応：「注意欠如・多動症」→ 予測適応症「注意欠如・多動症 (attention deficit-hyperactivity disorder)」（L5）</span>
-
-出典: [医薬通信社](https://news.google.com/rss/articles/CBMi2AJBVV95cUxNVjlvRXVtSHlrR0duV0JobWlpSUxlX3dUY3BzY3hCa1JoMHpEaGc5NG8yYXlQbGFmdDJESG9BZFRWd0I1Z2h5TlVvdzVheEF6akN2TTNLclVCOUY3WkNQZGs2dnY5SDZzTndIQlY2b0pYVzFwV3Q3cGU2akUzVEdyYS1GTWQ1RWtlc3RlZVB4a3llYjVmaUNTMmxLTUhnWGhLZXIzOUdDMVpLZzBKTWhJM1Y4NGtTNnpPbmpYYWNmSWRndF9qNWNiSWc0dlBDemdtZTVjT1VNSEl0TlRabVN6NVh2ZjEwOGoyX0c0MlFtNm9abXR4OGR3M285OEFVTy1KZDh2VUlibGZTOEhDdDdiMGlLZDRFWC1zUW5HczdmSVpkeUYxWmlaYkVzSjhqU1pXWGV1VjlTZEQyejRvR0h0akNFLVN1dlJFbWtYMHVLUFAwb1dZdmQ0dA?oc=5)
-
----
-
 ### [マヨネーズはうつ病のリスク因子か？｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OdVhnOHM4Z2pRTnMzMVhZMzRjYm9scl9RQ3RYbHVDZ1doLWgwQlVrc09QdGhFc3c2WjYzTU5ycHZUOGh6QkhqOXFhS1RpZlk4SzlmOXlVdEI2TXJoMm9r?oc=5)
 
 2026-12-09 <span class="news-indication-tag">うつ病</span>
@@ -81,6 +71,16 @@ last_modified_at: 2026-12-10
 <span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
 
 出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OdVhnOHM4Z2pRTnMzMVhZMzRjYm9scl9RQ3RYbHVDZ1doLWgwQlVrc09QdGhFc3c2WjYzTU5ycHZUOGh6QkhqOXFhS1RpZlk4SzlmOXlVdEI2TXJoMm9r?oc=5)
+
+---
+
+### [注意欠如・多動症治療薬「SIMTRIYO」 米国で処方開始 大塚製薬](https://news.google.com/rss/articles/CBMi2AJBVV95cUxNVjlvRXVtSHlrR0duV0JobWlpSUxlX3dUY3BzY3hCa1JoMHpEaGc5NG8yYXlQbGFmdDJESG9BZFRWd0I1Z2h5TlVvdzVheEF6akN2TTNLclVCOUY3WkNQZGs2dnY5SDZzTndIQlY2b0pYVzFwV3Q3cGU2akUzVEdyYS1GTWQ1RWtlc3RlZVB4a3llYjVmaUNTMmxLTUhnWGhLZXIzOUdDMVpLZzBKTWhJM1Y4NGtTNnpPbmpYYWNmSWRndF9qNWNiSWc0dlBDemdtZTVjT1VNSEl0TlRabVN6NVh2ZjEwOGoyX0c0MlFtNm9abXR4OGR3M285OEFVTy1KZDh2VUlibGZTOEhDdDdiMGlLZDRFWC1zUW5HczdmSVpkeUYxWmlaYkVzSjhqU1pXWGV1VjlTZEQyejRvR0h0akNFLVN1dlJFbWtYMHVLUFAwb1dZdmQ0dA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">注意欠如・多動症</span>
+
+<span class="news-basis">対応：「注意欠如・多動症」→ 予測適応症「注意欠如・多動症 (attention deficit-hyperactivity disorder)」（L5）</span>
+
+出典: [医薬通信社](https://news.google.com/rss/articles/CBMi2AJBVV95cUxNVjlvRXVtSHlrR0duV0JobWlpSUxlX3dUY3BzY3hCa1JoMHpEaGc5NG8yYXlQbGFmdDJESG9BZFRWd0I1Z2h5TlVvdzVheEF6akN2TTNLclVCOUY3WkNQZGs2dnY5SDZzTndIQlY2b0pYVzFwV3Q3cGU2akUzVEdyYS1GTWQ1RWtlc3RlZVB4a3llYjVmaUNTMmxLTUhnWGhLZXIzOUdDMVpLZzBKTWhJM1Y4NGtTNnpPbmpYYWNmSWRndF9qNWNiSWc0dlBDemdtZTVjT1VNSEl0TlRabVN6NVh2ZjEwOGoyX0c0MlFtNm9abXR4OGR3M285OEFVTy1KZDh2VUlibGZTOEhDdDdiMGlLZDRFWC1zUW5HczdmSVpkeUYxWmlaYkVzSjhqU1pXWGV1VjlTZEQyejRvR0h0akNFLVN1dlJFbWtYMHVLUFAwb1dZdmQ0dA?oc=5)
 
 ---
 

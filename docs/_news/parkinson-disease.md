@@ -3,9 +3,9 @@ layout: default
 title: "パーキンソン病 (Parkinson disease) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "パーキンソン病 (Parkinson disease) に関する健康ニュース。ニュース 2 件、関連医薬品 13 件。"
+description: "パーキンソン病 (Parkinson disease) に関する健康ニュース。ニュース 3 件、関連医薬品 13 件。"
 permalink: /news/parkinson-disease/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-11
 ---
 
 # パーキンソン病 (Parkinson disease) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="パーキンソン病 (Parkinson disease) に関するニュースは？">
-<strong>パーキンソン病 (Parkinson disease)</strong> には現在 <strong>2 件</strong>の関連ニュースと 13 件の関連医薬品があります。
+<strong>パーキンソン病 (Parkinson disease)</strong> には現在 <strong>3 件</strong>の関連ニュースと 13 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 関連ニュース（2 件）
+## 関連ニュース（3 件）
+
+### [脳膜における毒性タンパク質の発見は、パーキンソン病治療への新たな道を開く。](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMFB2NHViU1UzUHp5ZGF0ekkwY0o3VkZZY21xMUlUSWgxcnlYNU5OUmNGUXNwVUZhOHJBLV9IR2V3Mkk2ekh3bkszTmRNaFZRZlRPOElSbFpwODNxT3gtcHNucVNFYjRuUnFVY01YU3d4NEhDb0NtekFRNHlXTHZ5ZnRfOENHeVpqSFQzZHNwcFNrclVsVlRjS0Nn?oc=5)
+
+2026-12-11
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMFB2NHViU1UzUHp5ZGF0ekkwY0o3VkZZY21xMUlUSWgxcnlYNU5OUmNGUXNwVUZhOHJBLV9IR2V3Mkk2ekh3bkszTmRNaFZRZlRPOElSbFpwODNxT3gtcHNucVNFYjRuUnFVY01YU3d4NEhDb0NtekFRNHlXTHZ5ZnRfOENHeVpqSFQzZHNwcFNrclVsVlRjS0Nn?oc=5)
+
+---
 
 ### [「ふつうって何？」パーキンソン病と診断され絶望する妻を救った、70歳の夫の言葉 - @DIME アットダイム](https://news.google.com/rss/articles/CBMiREFVX3lxTE4yUl9Pa1NHbmI2YzNwcXNnRXFJWlRZVllIbl9ueHdXa1Qxc0M5WDJwZGpVNHExUTFoVm1BWno5MWJqazYw?oc=5)
 

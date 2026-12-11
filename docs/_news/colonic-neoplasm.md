@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "大腸がん (colonic neoplasm) に関する健康ニュース。ニュース 50 件、関連医薬品 2 件。"
 permalink: /news/colonic-neoplasm/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # 大腸がん (colonic neoplasm) 関連ニュース
@@ -33,6 +33,22 @@ last_modified_at: 2026-12-10
 
 ## 関連ニュース（50 件）
 
+### [大腸がん：症状が出るまで待たずに検査を受けましょう。](https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ01QenQ4bmRjdlJtR2V4SllkQm4tYjZub0xCVVJ4blBVcnd2eldfQzM0RHpoODl5ZEEtU1VoVS0ydTF4M05rdlZRbW83VndFTDRQZTZEOGRaNTZFOUNBbEx5M3l1ZDFBRV9NZTNwQ2tnZjNoM04yYjROczJ5X3BtTzV5NTRZcUJUSWdMbg?oc=5)
+
+2026-12-11
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ01QenQ4bmRjdlJtR2V4SllkQm4tYjZub0xCVVJ4blBVcnd2eldfQzM0RHpoODl5ZEEtU1VoVS0ydTF4M05rdlZRbW83VndFTDRQZTZEOGRaNTZFOUNBbEx5M3l1ZDFBRV9NZTNwQ2tnZjNoM04yYjROczJ5X3BtTzV5NTRZcUJUSWdMbg?oc=5)
+
+---
+
+### [その一歩が、いのちと毎日を守る。大腸がん検診の大切さを発信 - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTFBCLTJKRjB4SDZWb2tkMm40c1k1eXo1bHhYdEtZVVNkd1NFdXBMSTVqYml5YzhHNlcwQmJ4M055cFRxR1V3anhqLUNhSnpESFpkOXZuZnM1aTBkT0FjUVBnbEJTMFBvSXZ3ZHc?oc=5)
+
+2026-12-11
+
+出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTFBCLTJKRjB4SDZWb2tkMm40c1k1eXo1bHhYdEtZVVNkd1NFdXBMSTVqYml5YzhHNlcwQmJ4M055cFRxR1V3anhqLUNhSnpESFpkOXZuZnM1aTBkT0FjUVBnbEJTMFBvSXZ3ZHc?oc=5)
+
+---
+
 ### [消化器がんの発生部位の一つが増加傾向にあり、20代の若者にも発症例が見られる。](https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ1B1X3BEWkxoRzNqZU5EM29ZMkZmbjY0bTZnRFJsbk45MERJLUlDdzRLZ3o2bC1rQ24ydnZwSnZ2YzlyY2Z4WGZaWU1jdzczQlYyY3dpcmp4ZS01bnNsdXNsN3VWYXhzNHl6WE5MYzRsbmh2dnhuaXRBM1NmNE9Uc1JpcExiSFpJcVpubnk3d2JFUDZnWWZXMTV3?oc=5)
 
 2026-12-10
@@ -54,6 +70,14 @@ last_modified_at: 2026-12-10
 2026-12-09
 
 出典: [조선일보](https://news.google.com/rss/articles/CBMigAFBVV95cUxQekdvSUQ1Snc0OXY1dXlZbE45bjFIQWJ4WHNuSTY5cjhNQTRRNGM5eWZqMl9oMGU5N1ltVnVSTEN5NFJ6dnJydTRfR2dTcU5VNUo4bXBWNnZsM0tsVXhhaUpKX05yNGlkd3VwZkd0enVPcmlzUkMydUNDUWkzV2pFVw?oc=5)
+
+---
+
+### [RAS/BRAF野生型HER2陰性pMMR/MSSの転移性大腸がんにおける初回治療の薬剤選択基準、原発巣部位よりも分子学的選択が有用な可能性](https://news.google.com/rss/articles/CBMiSEFVX3lxTE50Q1R1R1did3RMLWgzLS1zVlQzYkxpdEJUbVRBbmM4NjRKVUFUdTZ3ZVFXMDVzQVZCUU5RWlBtVTRsekNyUy1ldA?oc=5)
+
+2026-12-09
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiSEFVX3lxTE50Q1R1R1did3RMLWgzLS1zVlQzYkxpdEJUbVRBbmM4NjRKVUFUdTZ3ZVFXMDVzQVZCUU5RWlBtVTRsekNyUy1ldA?oc=5)
 
 ---
 
@@ -406,30 +430,6 @@ last_modified_at: 2026-12-10
 2026-11-19
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxNWmFsTUtmMDJnWWtXSHZKeTYxN185WVZWRTgwa0lzWXh6RUFtMDBhSi1fMm93T1hhcUVQa0p5OFQ3aXRTRDZHUEJPcDl4M3lRY3hIV2Q3VlpRT0kyZHFiMnduUllOWXNCTjdPWnNBNzVCQ3hWZEVCdU1ZcVNYOHRneWl3SXRMb0dHc2lPRG5mTDg?oc=5)
-
----
-
-### [酒･タバコと同じくらい危険…10年続けると｢大腸がん｣発症率が2倍に跳ね上がる､職場で毎日やっている習慣【健康リスク3選】](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzTExtQ05ha2M0aTZPOV8zUEhnUkJGM0lCZHBRa29SWENnb2Zia2dNMXo5dkxMUnhRaWpldXJaSE1UdFhSR1RkNF9NWk1uM1djQVIyMlQ0aGREcTNlVEpQUVMtTQ?oc=5)
-
-2026-11-18
-
-出典: [Infoseek](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzTExtQ05ha2M0aTZPOV8zUEhnUkJGM0lCZHBRa29SWENnb2Zia2dNMXo5dkxMUnhRaWpldXJaSE1UdFhSR1RkNF9NWk1uM1djQVIyMlQ0aGREcTNlVEpQUVMtTQ?oc=5)
-
----
-
-### [【闘病】「手術不可」から一転…『大腸がん』永久人工肛門を受け入れた16時間の大手術(メディカルドック)](https://news.yahoo.co.jp/articles/88a4c1fa77a78697670eb7dcf3e00ed0fd317ef6?source=rss)
-
-2026-11-16
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/88a4c1fa77a78697670eb7dcf3e00ed0fd317ef6?source=rss)
-
----
-
-### [日本の大腸がん対策、何が足りない？―アメリカは「45歳から大腸内視鏡」が主流(メディカルドック)](https://news.yahoo.co.jp/articles/1da8b606671ebdf6470b05c85082e7fc6f0ad6ce?source=rss)
-
-2026-11-13
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/1da8b606671ebdf6470b05c85082e7fc6f0ad6ce?source=rss)
 
 ---
 

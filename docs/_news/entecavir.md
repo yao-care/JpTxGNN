@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Entecavir に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/entecavir/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Entecavir 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Entecavir に関するニュースは？">
-<strong>Entecavir</strong> には現在 <strong>4 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>Entecavir</strong> には現在 <strong>5 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/entecavir/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（4 件）
+## 関連ニュース（5 件）
+
+### [B型肝炎：治療効果が見られたからといって自己判断で服薬を中止すると、病状が悪化する恐れがあります。](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRHRMRVZwWGtzR0tjZmlMdUVKM2x5SE5mTU1QdUtrVi0wdnpDaDVrVWdzWjVDQ1BVd3lnVXdLbUtjM1RXZ21xOHl1cnNnbTRHamtYREhfaktLQ0lZaVo1VWpadDdYWjBGS0dYZnlNTm5uZ1lTc2o5RmMtOTFUWFJzWUdjZGR1ZlVpTURXU2JpSkNiaVNzNXdNZ0Jn?oc=5)
+
+2026-12-11 <span class="news-indication-tag">肝がん</span> <span class="news-indication-tag">B型肝炎</span>
+
+<span class="news-basis">対応：「B型肝炎」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRHRMRVZwWGtzR0tjZmlMdUVKM2x5SE5mTU1QdUtrVi0wdnpDaDVrVWdzWjVDQ1BVd3lnVXdLbUtjM1RXZ21xOHl1cnNnbTRHamtYREhfaktLQ0lZaVo1VWpadDdYWjBGS0dYZnlNTm5uZ1lTc2o5RmMtOTFUWFJzWUdjZGR1ZlVpTURXU2JpSkNiaVNzNXdNZ0Jn?oc=5)
+
+---
 
 ### [『猫エイズキャリア』について知っておきたい3つの知識 発症後に現れる症状や注意すべきこと](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rS1dSSmRSYTBQbGhQU280TTZpbmpNR3BxSGpZeElmUkZ2bzVXenVLY09wUTBNYXJIU09wRUJVTi1zeDNHNm9NMGhiU3EwZTBLeVNUM1RtWTBWMHJGRE5r?oc=5)
 

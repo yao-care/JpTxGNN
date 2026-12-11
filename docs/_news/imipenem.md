@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Imipenem に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/imipenem/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Imipenem 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Imipenem に関するニュースは？">
-<strong>Imipenem</strong> には現在 <strong>36 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>Imipenem</strong> には現在 <strong>37 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ last_modified_at: 2026-12-10
 <li><strong>予測適応症（9 件）</strong>:<ul>
 <li>びまん型強皮症 (diffuse scleroderma)</li>
 <li>paratyphoid fever</li>
-<li>salmonellosis</li>
+<li class="indication-matched">salmonellosis<span class="indication-tag">📰 サルモネラ食中毒</span></li>
 <li>副鼻腔炎 (sinusitis)</li>
 <li>慢性副鼻腔炎 (chronic rhinosinusitis)</li>
 <li class="indication-matched">typhoid fever<span class="indication-tag">📰 腸チフス</span></li>
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/imipenem/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（36 件）
+## 関連ニュース（37 件）
 
 ### [「関節リウマチ」で食べてはいけないものはあるの？薬の効き方に影響する食べ物も解説！ (2026年12月10日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuTDFIX0dFamRGb0I4dTZaZ2JmQ095LURoZkhhb3lJS3NpSHpBTEp5U3dPWEl2UUtHYml1WmZaR2RzNFo0SzZVTWJ0bDVJTXRhZFcwdlAyV0VvQjlqS0E?oc=5)
 
@@ -60,6 +60,16 @@ last_modified_at: 2026-12-10
 <span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
 
 出典: [大阪大学](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HTlRPN3FGVDBJd2lDYjBYdmoxMWlWcFg1bUJ0UzhGRG8wMUFtWks1WW50UFNGN2tnM0FrWkFhc3RoZHJ6SlkzLVdQMGhtTGlmRVJZYmFvX3paV0d2UlBHOUMwTE0wQQ?oc=5)
+
+---
+
+### [サルモネラ食中毒が9年で5倍以上に急増、鶏卵農場から管理を強化](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5MNkxURFVrbXBEQXk5amo5TUFjaGdFZnFxM0lmYzJya21PdjR6SnNSZGxsM2o1dVRLZDdOSUZIMi05SGxLSzdiRHhlOWJoSU51Tlpmb3BDUHFTUzBSd290ODNkdw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">サルモネラ食中毒</span>
+
+<span class="news-basis">対応：「サルモネラ食中毒」→ 予測適応症「salmonellosis」（L5）</span>
+
+出典: [재경일보](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5MNkxURFVrbXBEQXk5amo5TUFjaGdFZnFxM0lmYzJya21PdjR6SnNSZGxsM2o1dVRLZDdOSUZIMi05SGxLSzdiRHhlOWJoSU51Tlpmb3BDUHFTUzBSd290ODNkdw?oc=5)
 
 ---
 

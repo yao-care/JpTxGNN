@@ -3,9 +3,9 @@ layout: default
 title: "アルツハイマー病 (Alzheimer disease) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "アルツハイマー病 (Alzheimer disease) に関する健康ニュース。ニュース 13 件、関連医薬品 1 件。"
+description: "アルツハイマー病 (Alzheimer disease) に関する健康ニュース。ニュース 16 件、関連医薬品 1 件。"
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # アルツハイマー病 (Alzheimer disease) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="アルツハイマー病 (Alzheimer disease) に関するニュースは？">
-<strong>アルツハイマー病 (Alzheimer disease)</strong> には現在 <strong>13 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>アルツハイマー病 (Alzheimer disease)</strong> には現在 <strong>16 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ last_modified_at: 2026-12-09
 </ul>
 </div>
 
-## 関連ニュース（13 件）
+## 関連ニュース（16 件）
+
+### [サノフィがオンコロジーとアルツハイマー病から撤退 ー免疫・希少疾患・ワクチンに集中｜Taro Watanabe](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Va0RubE4tMFNrbzlFbXlNdnFHTTVoTnMtMjBjaFdNVXNEXy1xWU5DVmlQNkI0N2QtRDBlcDB4Z0M0X0szYTN6MnJreE51N091?oc=5)
+
+2026-12-10
+
+出典: [note](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Va0RubE4tMFNrbzlFbXlNdnFHTTVoTnMtMjBjaFdNVXNEXy1xWU5DVmlQNkI0N2QtRDBlcDB4Z0M0X0szYTN6MnJreE51N091?oc=5)
+
+---
+
+### [ボイジャー、アルツハイマー病抗体VY7523の開発中止](https://news.google.com/rss/articles/CBMitAFBVV95cUxNYUN5aXgwYV9HLWdob1VqdXFCYkxidnVHZU5UNklzbVdXcjlGQVViUEFWVlZSWjhwdG8yanZWZE9ady0ya25EMm5PdV8tM2w2YTd2dVpOVldUYjZpcXZuUGlRSHBfNXhCQkNTME5qUjVyUl9ZQ0JMRUIzcDlqcGVOaHkyajVoMXQ4VlZ6a29tZGxKVDJ4VnowU2hrWko0X2Z5aGRSYl9jN1l5U2pEeElmTk5fNHk?oc=5)
+
+2026-12-10
+
+出典: [더파마뉴스](https://news.google.com/rss/articles/CBMitAFBVV95cUxNYUN5aXgwYV9HLWdob1VqdXFCYkxidnVHZU5UNklzbVdXcjlGQVViUEFWVlZSWjhwdG8yanZWZE9ady0ya25EMm5PdV8tM2w2YTd2dVpOVldUYjZpcXZuUGlRSHBfNXhCQkNTME5qUjVyUl9ZQ0JMRUIzcDlqcGVOaHkyajVoMXQ4VlZ6a29tZGxKVDJ4VnowU2hrWko0X2Z5aGRSYl9jN1l5U2pEeElmTk5fNHk?oc=5)
+
+---
+
+### [何年禁煙すればアルツハイマー病リスクが元に戻るのか？｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JR3ROeEd0MUFjQlNYZENHZERYQWFlOHh3bUVHTlB4WU0xMWlfbEFIYTJwbWJMTlpSQkNzOU5fVGZjVHVZaV9hUUFNcTJHZDFfREZUMF9SMWVKVWhPc2c0?oc=5)
+
+2026-12-10
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JR3ROeEd0MUFjQlNYZENHZERYQWFlOHh3bUVHTlB4WU0xMWlfbEFIYTJwbWJMTlpSQkNzOU5fVGZjVHVZaV9hUUFNcTJHZDFfREZUMF9SMWVKVWhPc2c0?oc=5)
+
+---
 
 ### [左利きはアルツハイマー病リスクが高い!?｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MWHlqQkk2UkowLUFBT0V2YjBJZUhESDlNV1pHb2pSYzRGVWhWZEpKNWtGdVpWelVLYnB4VUhDUUQzX01VNk83YjN3RUM0RUkyYTlyVnBOd1ZySGxWcWE0?oc=5)
 

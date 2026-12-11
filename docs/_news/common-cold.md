@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "風邪 (common cold) 関連ニュース"
+title: "かぜ (common cold) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "風邪 (common cold) に関する健康ニュース。ニュース 36 件、関連医薬品 3 件。"
+description: "かぜ (common cold) に関する健康ニュース。ニュース 41 件、関連医薬品 3 件。"
 permalink: /news/common-cold/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
-# 風邪 (common cold) 関連ニュース
+# かぜ (common cold) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="風邪 (common cold) に関するニュースは？">
-<strong>風邪 (common cold)</strong> には現在 <strong>36 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<p class="key-answer" data-question="かぜ (common cold) に関するニュースは？">
+<strong>かぜ (common cold)</strong> には現在 <strong>41 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「風邪」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「かぜ」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -39,7 +39,47 @@ last_modified_at: 2026-12-10
 </ul>
 </div>
 
-## 関連ニュース（36 件）
+## 関連ニュース（41 件）
+
+### [【ドラクエモンスターズ4】かぜきりのはねの入手方法と必要数・効果【DQM4】](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBzQlM3UnVqSDNDcll5UGw0ZkZ3WUlPdmcyMVJGZUUwU3BqNmw5LVRKcHUzLUJ3aUZsY0d0ZmZ6ZjZQS3FyRVlGVA?oc=5)
+
+2026-12-11
+
+出典: [AppMedia](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBzQlM3UnVqSDNDcll5UGw0ZkZ3WUlPdmcyMVJGZUUwU3BqNmw5LVRKcHUzLUJ3aUZsY0d0ZmZ6ZjZQS3FyRVlGVA?oc=5)
+
+---
+
+### [（1）かぜや新型コロナで死ぬのは年寄りだけではない…男性は要注意｜160万人多死社会の意外な死因](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUYm1oWHg0WmpVRTdyVWtnTml3dFBtb2NUZVZONndiejRISWxwbUVwSS11MnNLMlhqbHlXUTdNYzNkbzJ5Qi1zRVprUm5nanNsTFY3QUZlX2ZsV3BKNmI1QWxfcnpqMU9L?oc=5)
+
+2026-12-11
+
+出典: [日刊ゲンダイDIGITAL](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUYm1oWHg0WmpVRTdyVWtnTml3dFBtb2NUZVZONndiejRISWxwbUVwSS11MnNLMlhqbHlXUTdNYzNkbzJ5Qi1zRVprUm5nanNsTFY3QUZlX2ZsV3BKNmI1QWxfcnpqMU9L?oc=5)
+
+---
+
+### [新幹線レベルでくつろげる「豪華特急車両」に施された工夫とは？「しまかぜ」「青の交響曲(シンフォニー)」を運行する近畿日本鉄道に聞いてみた(1/2)](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lSEh4bWhncjZnSnpXUGUxeFE4MjFZeFlOQ1hhY3hiY0V1MjNPbXlOLVRqVVA5N1A4TXNYSlBwTmFnaFdSal9tR21yMWsyOHIxcVAyMW530gFbQVVfeXFMT0RIaUgtOEVJeEZRd1otUi01am9nb2x4VTR4aklqckJlV0hlSm5Qby1ZR09zdkxMdmtFUGgzRVhnTGFaOUpEWk04SjZpMVMwYk1TbkJMUXI4SThVYw?oc=5)
+
+2026-12-11
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lSEh4bWhncjZnSnpXUGUxeFE4MjFZeFlOQ1hhY3hiY0V1MjNPbXlOLVRqVVA5N1A4TXNYSlBwTmFnaFdSal9tR21yMWsyOHIxcVAyMW530gFbQVVfeXFMT0RIaUgtOEVJeEZRd1otUi01am9nb2x4VTR4aklqckJlV0hlSm5Qby1ZR09zdkxMdmtFUGgzRVhnTGFaOUpEWk04SjZpMVMwYk1TbkJMUXI4SThVYw?oc=5)
+
+---
+
+### [うみかぜホースファーム (@umikazehf) on X](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9EZldXZFBYQzJ2WUpSNFBibnFDS2Y2cklXZ1JhQVN1a2RlMGY5aGFlZFVCMVo1cTh0VnlJ?oc=5)
+
+2026-12-11
+
+出典: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9EZldXZFBYQzJ2WUpSNFBibnFDS2Y2cklXZ1JhQVN1a2RlMGY5aGFlZFVCMVo1cTh0VnlJ?oc=5)
+
+---
+
+### [石川・能美市の寺井小で集団かぜ 3年2組は31人中9人が欠席し学級閉鎖に](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rem5kTl8tLThtaUkzcFh3a0FDcTZJUjFTOVFheW9Wa1dRdURQVHpRX3hHNTFmQVA0X1dtMm9Ya3dSUUI3XzZ0b0tKQXhvdHI0bmo3STBrbGd4QQ?oc=5)
+
+2026-12-11
+
+出典: [石川テレビ](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rem5kTl8tLThtaUkzcFh3a0FDcTZJUjFTOVFheW9Wa1dRdURQVHpRX3hHNTFmQVA0X1dtMm9Ya3dSUUI3XzZ0b0tKQXhvdHI0bmo3STBrbGd4QQ?oc=5) · [FNNプライムオンライン](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9yc1FDckNCY1B5T1huUF9XdHdkOVFpdDZXTWlCbnB1MTd6Y2M3OWV6VnRWNk1Da3dXRFZDdzBsS09zNEVrOUNacXpPM2tlQQ?oc=5)
+
+---
 
 ### [『前立腺肥大症』の人が風邪のとき避けたい市販薬は？ “尿が出なくなる”成分に注意【Gallery】](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qSThSY3VmTjNybEt4SEdkeTdDYVZRRzZmYVRKd3FFY2dJeWNpamJMWi1GbF8tS0xJTE5LNlBrYXRVbmZBaC1zVmxOVF9uaVQzN3NVNnFDaHNkN1JtVVlfN2J4MGU2OVE?oc=5)
 
@@ -62,6 +102,14 @@ last_modified_at: 2026-12-10
 2026-12-10
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSXRTdUVHbS1PV2Q5d2RWV1h2a1lmMDNxSFlnZHFoR2VNbGMtUlFWTEZleFBSa2k2UzIybHdMX0RYNTlmWXpMMHBSRVVLb2JjMlVQZW9RZWJOUDh3Z2M5b0hORWxJeEhVYzRDTjFHRTI3STBtNHNWU0FZUDRvWlVPYVFpaUNCRjZIQTJhSDh3?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE14UXlvOXhwVlZ6U0NUaTVobG8wTnpSWUtRakMtUlVlQm5CTFNhUThoRmoyUUhXbVF4VFpmQlh1a1gyYUx3UHNTWGdiMHgtbG51ODAwM2trZDNHYXNPNEQ0MzJ0Ull1V080aFB5VDFLd2dNVEYxYVREdkcxMzBRZG8?oc=5)
+
+---
+
+### [画像20 / 21＞広々豪華シート！カフェ車両！快適空間で電車旅ができる近鉄観光特急「しまかぜ」が3/21（木）運行開始！](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GZGNHX3Nnc2tLcElVV2hDblhvOXpsUXNvRFlaRG5ydTVNZkxIbDRjZ3ZLejNBQk1ENzlvNjU0NExuT2xLSlhRdE5KUTdFNDBMSS1zZEM2aHBHUE4tWGtRTTZXVGtIdE9a?oc=5)
+
+2026-12-10
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GZGNHX3Nnc2tLcElVV2hDblhvOXpsUXNvRFlaRG5ydTVNZkxIbDRjZ3ZLejNBQk1ENzlvNjU0NExuT2xLSlhRdE5KUTdFNDBMSS1zZEM2aHBHUE4tWGtRTTZXVGtIdE9a?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ucVNLOFVCTmFnbTZ4MnNMNHlRNHJ3cG4waXFtNVB3U3pqVEtBbU56T3BuLVZhNVRFV3dDVWwxaHFrd3c2RGhTQmI1aWRXRlE5NDBxTGhrNGg2NG9KdG1rajIxOW44bEsw?oc=5)
 
 ---
 
@@ -126,14 +174,6 @@ last_modified_at: 2026-12-10
 2026-12-10
 
 出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMiakFVX3lxTE5uSHg0T296UGV1U1lIYzJOYzNCcXhJTklyeEhmRi1QRVU3Z0ZWeFhIYlQxdTBiUl9pcHVDNmhLbURRZkxDUUNsbFFUTUtGOG92QlozeXFub09ZZF9JTTFFajloWHYzRmRiSkE?oc=5)
-
----
-
-### [画像5 / 21＞広々豪華シート！カフェ車両！快適空間で電車旅ができる近鉄観光特急「しまかぜ」が3/21（木）運行開始！](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ucVNLOFVCTmFnbTZ4MnNMNHlRNHJ3cG4waXFtNVB3U3pqVEtBbU56T3BuLVZhNVRFV3dDVWwxaHFrd3c2RGhTQmI1aWRXRlE5NDBxTGhrNGg2NG9KdG1rajIxOW44bEsw?oc=5)
-
-2026-12-09
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ucVNLOFVCTmFnbTZ4MnNMNHlRNHJ3cG4waXFtNVB3U3pqVEtBbU56T3BuLVZhNVRFV3dDVWwxaHFrd3c2RGhTQmI1aWRXRlE5NDBxTGhrNGg2NG9KdG1rajIxOW44bEsw?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMiaEFVX3lxTFByTC1jZ3MyRjNvZFVYc2FQWXdEQTFaRzN4NkhEcXZvZFE2ZUUyNUc4SEotd3gyQ2hCNk5oQm85ZW9tbFo1ZUl5aXFYWUFxSVp0X1pUSUZONjhBWFhLRS0xSU5Wa1BCc1RO?oc=5)
 
 ---
 

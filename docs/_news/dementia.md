@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "認知症 (dementia) に関する健康ニュース。ニュース 50 件、関連医薬品 1 件。"
 permalink: /news/dementia/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # 認知症 (dementia) 関連ニュース
@@ -32,6 +32,14 @@ last_modified_at: 2026-12-10
 
 ## 関連ニュース（50 件）
 
+### [『難聴』は“認知症”の危険信号？ 見逃したくない聞こえの変化3つを医師が解説(メディカルドック)](https://news.yahoo.co.jp/articles/e2da41f95453f598a47b1210d2e9d6f47dec9490?source=rss)
+
+2026-12-11
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/e2da41f95453f598a47b1210d2e9d6f47dec9490?source=rss)
+
+---
+
 ### [「あそこは私の家じゃない。家に帰りたい…」と繰り返す〈老人ホーム入居中・要介護3〉の82歳妻。家に帰してあげられないかと話し合う夫と長女に、長男が投げかけた〈素朴な疑問〉【FPが解説】(THE GOLD ONLINE（ゴールドオンライン）)](https://news.yahoo.co.jp/articles/7a6a0491811d6ebba56e099a89c007e11822bc07?source=rss)
 
 2026-12-10
@@ -48,7 +56,7 @@ last_modified_at: 2026-12-10
 
 ---
 
-### [【最新研究】1日5分の「息の上がる動き」が認知症リスクを半減させる](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRcDB1WlliajI1Nnd6aVNkeHNZQ1dEMTZ3aVNVMTRldGZwVV9mOGxpUWF1X3J1R2JLYWU4Z0U3M2doVC1oclJDUTBWT201VUdRa1ZV?oc=5)
+### [【最新研究】1日5分の「息の上がる動き」が認知症リスクを半減させる | 長時間のまとまった運動はできなくても](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRcDB1WlliajI1Nnd6aVNkeHNZQ1dEMTZ3aVNVMTRldGZwVV9mOGxpUWF1X3J1R2JLYWU4Z0U3M2doVC1oclJDUTBWT201VUdRa1ZV?oc=5)
 
 2026-12-10
 
@@ -64,11 +72,43 @@ last_modified_at: 2026-12-10
 
 ---
 
+### [「アルツハイマー型認知症」の初期症状は？変化に気づく“3つの場面”を解説！](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWb0t4ZkN4dFJSa290Z3FLMzlvdkZKcEktTGFOMF9lZkVuWHVWS3RxdlExZnBWRFgzYmdGRTNnaTBLUndMTVRLdjZERmxJSXVfQl9NaWRLUmM2d01ROWRJ?oc=5)
+
+2026-12-09
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWb0t4ZkN4dFJSa290Z3FLMzlvdkZKcEktTGFOMF9lZkVuWHVWS3RxdlExZnBWRFgzYmdGRTNnaTBLUndMTVRLdjZERmxJSXVfQl9NaWRLUmM2d01ROWRJ?oc=5)
+
+---
+
+### [認知症ご本人・丹野智文さんの日常に密着したドキュメンタリー映画『オレンジ・デイズ』が完成、全国1,000回の上映会を目指す - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTFA3Tmtacy1UNXBPS3VIdFJiZ0tOdGFpRExxNXpEaFA2cWZPWG1vNjFBRmIzNzR2MjJXVW5VWkRINXFEQTBmelMtZWxlWHNOTURfSkJQU1llcWR6blRnWUhaeW0zY2lUamZrVkE?oc=5)
+
+2026-12-09
+
+出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTFA3Tmtacy1UNXBPS3VIdFJiZ0tOdGFpRExxNXpEaFA2cWZPWG1vNjFBRmIzNzR2MjJXVW5VWkRINXFEQTBmelMtZWxlWHNOTURfSkJQU1llcWR6blRnWUhaeW0zY2lUamZrVkE?oc=5)
+
+---
+
 ### [［医療ルネサンス］認知症への対応＜４＞頭と体 一緒に動かし予防](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmZGFsUW9zQk5SNEF2cUxFcFRZOTNDYzktVXhzZmVON3JDSlFsR2UxN2Q4QnRhVjE0WEs4ekZITUNRTnNQeWxaTDBibl8wN1JiSVN4bTk1SmhGdVZJbEczM1Y0ck1NRWVIQzZHdk1n?oc=5)
 
 2026-12-08
 
 出典: [読売新聞](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmZGFsUW9zQk5SNEF2cUxFcFRZOTNDYzktVXhzZmVON3JDSlFsR2UxN2Q4QnRhVjE0WEs4ekZITUNRTnNQeWxaTDBibl8wN1JiSVN4bTk1SmhGdVZJbEczM1Y0ck1NRWVIQzZHdk1n?oc=5)
+
+---
+
+### [アルツハイマーが“音”で改善する？「ガンマ波サウンド」の認知症患者への効果検証を日本初実施](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xZWUtZ0VpMWxzT3JjMWkyZnhPOFljbmdhMlRMdW1qbkdCUHB6RzFJUnkyZlFEVlA4QVV1VVdmSHpJc3Btekg5VW1jbTJoRHNOQ09oalhB0gFbQVVfeXFMTXdkXy0yQTlFS1RhcFVlVFlaNzI0UmotN0IyT0VXemtkTk1NbEpUTU9BWkFVY052Y09NU19ZazBkdkp2bGpNSmUwQXo1eDZzOTlVVjlmZFVmaTRSNA?oc=5)
+
+2026-12-08
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xZWUtZ0VpMWxzT3JjMWkyZnhPOFljbmdhMlRMdW1qbkdCUHB6RzFJUnkyZlFEVlA4QVV1VVdmSHpJc3Btekg5VW1jbTJoRHNOQ09oalhB0gFbQVVfeXFMTXdkXy0yQTlFS1RhcFVlVFlaNzI0UmotN0IyT0VXemtkTk1NbEpUTU9BWkFVY052Y09NU19ZazBkdkp2bGpNSmUwQXo1eDZzOTlVVjlmZFVmaTRSNA?oc=5)
+
+---
+
+### [早期発見・治療で技術革新続々、有望株宝庫の「認知症」関連6銘柄 ＜株探トップ特集＞(株探ニュース)](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQjlLdEZfdmFydkpQNnpXNkdhcXdWTzNobUJrMmY4N2hTYXZQZklvckNkcUtEZkJ2NlN1UTJULVpERzdOLTBmbE9XMTNRaDE4ZnZySkFpdDh6dVR5ZTNQQklTMm9jejlHUlptWVZWT0RCTjRWSHJKQ3dpVVBwcWhoM1QzdE4zTW8?oc=5)
+
+2026-12-07
+
+出典: [Yahoo!ファイナンス](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQjlLdEZfdmFydkpQNnpXNkdhcXdWTzNobUJrMmY4N2hTYXZQZklvckNkcUtEZkJ2NlN1UTJULVpERzdOLTBmbE9XMTNRaDE4ZnZySkFpdDh6dVR5ZTNQQklTMm9jejlHUlptWVZWT0RCTjRWSHJKQ3dpVVBwcWhoM1QzdE4zTW8?oc=5)
 
 ---
 
@@ -85,6 +125,14 @@ last_modified_at: 2026-12-10
 2026-12-06
 
 出典: [山陰中央新報デジタル](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KdVhRUVo4cFNRc0JRU1VXN0k4YTBaQU5PUTA4MnlrMFRabDdVTGRkcDZRT0xTTTNzcnBybzNYUVBDMkQ5NFJDZnJPem9PVUZ5QzZKUS04cDRMWFE?oc=5)
+
+---
+
+### [［医療ルネサンス］認知症への対応＜２＞母の妄想 服薬で改善](https://news.google.com/rss/articles/CBMijwFBVV95cUxOT2w2d1gySzFMRGZkczFTNXVlS0s2Ny1iWTVEM015emplV1dtNnMyNnd6eEl5LXpDMGJubW9BZGdUSDF6N1BxWF9jUjB2ejNrV0x3Y202U0xkUEYwcmlFS055enlIbGdjTXpWVnVzZWlEREJjd0VRaHNtdkkydjBHb2c0TDUyWlVEUDRoRjVYcw?oc=5)
+
+2026-12-06
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxOT2w2d1gySzFMRGZkczFTNXVlS0s2Ny1iWTVEM015emplV1dtNnMyNnd6eEl5LXpDMGJubW9BZGdUSDF6N1BxWF9jUjB2ejNrV0x3Y202U0xkUEYwcmlFS055enlIbGdjTXpWVnVzZWlEREJjd0VRaHNtdkkydjBHb2c0TDUyWlVEUDRoRjVYcw?oc=5)
 
 ---
 
@@ -381,54 +429,6 @@ last_modified_at: 2026-12-10
 2026-11-18
 
 出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/a66442e81cb0fd1c4df1d9a65e9a6a6843412d91?source=rss)
-
----
-
-### [医師の森田豊さんも「母の認知症を認めたくない息子」に。後悔が受容に変わるまで【私の介護体験】(家庭画報.com)](https://news.yahoo.co.jp/articles/3963013d84a9926c681f71a96d5cbec62050a231?source=rss)
-
-2026-11-18
-
-出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/3963013d84a9926c681f71a96d5cbec62050a231?source=rss)
-
----
-
-### [野菜ジュースでもサプリでもない…医師が｢認知症リスクが約3割下がる｣と勧めるスーパーで買える身近な食材 - PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiWEFVX3lxTFAwdm15MlJPNE54amZXcWVkTzRKSFBQQ0U0MWh2MFU1UUN3X1pvVXZTWFFkN0YtdGJOQU5NejVXTG1WRGpNcHpEbzB3bHBCV0FUS3Mta1h4N3k?oc=5)
-
-2026-11-18
-
-出典: [PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiWEFVX3lxTFAwdm15MlJPNE54amZXcWVkTzRKSFBQQ0U0MWh2MFU1UUN3X1pvVXZTWFFkN0YtdGJOQU5NejVXTG1WRGpNcHpEbzB3bHBCV0FUS3Mta1h4N3k?oc=5)
-
----
-
-### [「あえて坂道を選ぶ」認知症になりにくい“スーパーエイジャー”の実態→「質の高い人間関係」と「程よいストレス」がポイント](https://news.google.com/rss/articles/CBMif0FVX3lxTE4xWWl5N3Z6UmZWQlhhcE43U2pITGo0eHZRNWpMaWFST2ZfXzlIakI4QWVSS0pwb3h2dTluWEpTTE1raC1saGRGYXFmN0xmclRuLUFVb21LMmpkazZYT3dUNWlZRE91VktxVVpkd1ZMc1I1aWVuZURGQjNZS0htekk?oc=5)
-
-2026-11-18
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE4xWWl5N3Z6UmZWQlhhcE43U2pITGo0eHZRNWpMaWFST2ZfXzlIakI4QWVSS0pwb3h2dTluWEpTTE1raC1saGRGYXFmN0xmclRuLUFVb21LMmpkazZYT3dUNWlZRE91VktxVVpkd1ZMc1I1aWVuZURGQjNZS0htekk?oc=5)
-
----
-
-### [「あえて坂道を選ぶ」認知症になりにくい“スーパーエイジャー”の実態→「質の高い人間関係」と「程よいストレス」がポイント](https://news.google.com/rss/articles/CBMihwFBVV95cUxQc2o2Vkk3NHBpajBWSHVkdmhRZXBtT2ZEUXJGZTZMQWhwSjBqZThKbGNwYnR5NVlmQ2tjNjU4VFExdEZYRjhQSG4xWEU4ek96NC1Kd29kMEtRTnF6ZzR6WUJfQWFvMDQyRHIyWXJYbTFiNXRXM1d3eXRVOWtJRXpIcmZfVUpLSDQ?oc=5)
-
-2026-11-18
-
-出典: [Yahoo!ファイナンス](https://news.google.com/rss/articles/CBMihwFBVV95cUxQc2o2Vkk3NHBpajBWSHVkdmhRZXBtT2ZEUXJGZTZMQWhwSjBqZThKbGNwYnR5NVlmQ2tjNjU4VFExdEZYRjhQSG4xWEU4ek96NC1Kd29kMEtRTnF6ZzR6WUJfQWFvMDQyRHIyWXJYbTFiNXRXM1d3eXRVOWtJRXpIcmZfVUpLSDQ?oc=5)
-
----
-
-### [｢あえて坂道を選ぶ｣認知症になりにくい"スーパーエイジャー"の実態→｢質の高い人間関係｣と｢程よいストレス｣がポイント](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GWmt3QmJkMjg0ZXdqQW8yMkVGa3o5cERjclAtYWxGWUtvM01uUGc5YTU0MUxIMVd0bHVBTW42Xy1ENE1tbWZBYlViVW5lenRRSnhaSVRiSXhXR28?oc=5)
-
-2026-11-18
-
-出典: [東洋経済オンライン](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GWmt3QmJkMjg0ZXdqQW8yMkVGa3o5cERjclAtYWxGWUtvM01uUGc5YTU0MUxIMVd0bHVBTW42Xy1ENE1tbWZBYlViVW5lenRRSnhaSVRiSXhXR28?oc=5)
-
----
-
-### [「うっかり昼寝」は認知症の前ぶれ？ 記憶の衰えより先に現れる「サイン」](https://news.google.com/rss/articles/CBMiugFBVV95cUxNeGpzWm15ekVMVmNfa2FnQ3c5TVd0bmtPQkttcG9ZY3pVTTlvT1JSV0Q4NFR6cWJEVUVFLW0zRUpVbFE2MUxqcnRPT2NmdWs3MDI0Y2dkT0VOOWNPYUlQMEJVSjA1clI3Zjc5a0haQWdUWGQwNnhsTFgxdW9YX2xrdi1MMmloNmZJT01NLVhSUXBSaDRjSGsydk1kRFh5NWZUeDFyQ1Q1T3puZmI5MFk0d1ROOEE0cC1qRHc?oc=5)
-
-2026-11-18
-
-出典: [クーリエ・ジャポン](https://news.google.com/rss/articles/CBMiugFBVV95cUxNeGpzWm15ekVMVmNfa2FnQ3c5TVd0bmtPQkttcG9ZY3pVTTlvT1JSV0Q4NFR6cWJEVUVFLW0zRUpVbFE2MUxqcnRPT2NmdWs3MDI0Y2dkT0VOOWNPYUlQMEJVSjA1clI3Zjc5a0haQWdUWGQwNnhsTFgxdW9YX2xrdi1MMmloNmZJT01NLVhSUXBSaDRjSGsydk1kRFh5NWZUeDFyQ1Q1T3puZmI5MFk0d1ROOEE0cC1qRHc?oc=5)
 
 ---
 

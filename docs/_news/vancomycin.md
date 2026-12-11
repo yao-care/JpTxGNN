@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Vancomycin に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/vancomycin/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Vancomycin 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Vancomycin に関するニュースは？">
-<strong>Vancomycin</strong> には現在 <strong>16 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Vancomycin</strong> には現在 <strong>17 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ last_modified_at: 2026-12-10
 <li><strong>予測適応症（10 件）</strong>:<ul>
 <li>びまん型強皮症 (diffuse scleroderma)</li>
 <li>paratyphoid fever</li>
-<li>salmonellosis</li>
+<li class="indication-matched">salmonellosis<span class="indication-tag">📰 サルモネラ食中毒</span></li>
 <li>congenital analbuminemia</li>
 <li>多クローン性高粘稠度症候群 (polyclonal hyperviscosity syndrome)</li>
 <li>高アミラーゼ血症 (hyperamylasemia)</li>
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/vancomycin/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（16 件）
+## 関連ニュース（17 件）
 
 ### [高齢者の肺炎球菌ワクチンはどうすべきか 「日本では20価より21価が合理的」だけど…（読売新聞（ヨミドクター））](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUnQ5cHJ3cWZCSm1MWk9IMUwyNS1faU9SS3MwLXZ0RnBuOE5lS2JtWnk3M0s1cHJIVmh4WWdreERKbWlLS1hVM2JENGJuNVVmYVQ5RjItVllnc0pBTE93bFZaaHpUM2ppeFFEZzlMUGVTUnZIVkRjN2Y1MVIwUEV0RmNhdnJyRWE1?oc=5)
 
@@ -71,6 +71,16 @@ last_modified_at: 2026-12-10
 <span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/973d9a1cb9d051459f552db46fd3e7da9d1f2e32?source=rss)
+
+---
+
+### [サルモネラ食中毒が9年で5倍以上に急増、鶏卵農場から管理を強化](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5MNkxURFVrbXBEQXk5amo5TUFjaGdFZnFxM0lmYzJya21PdjR6SnNSZGxsM2o1dVRLZDdOSUZIMi05SGxLSzdiRHhlOWJoSU51Tlpmb3BDUHFTUzBSd290ODNkdw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">サルモネラ食中毒</span>
+
+<span class="news-basis">対応：「サルモネラ食中毒」→ 予測適応症「salmonellosis」（L5）</span>
+
+出典: [재경일보](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5MNkxURFVrbXBEQXk5amo5TUFjaGdFZnFxM0lmYzJya21PdjR6SnNSZGxsM2o1dVRLZDdOSUZIMi05SGxLSzdiRHhlOWJoSU51Tlpmb3BDUHFTUzBSd290ODNkdw?oc=5)
 
 ---
 
