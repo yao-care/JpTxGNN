@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Vancomycin に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/vancomycin/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Vancomycin 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Vancomycin に関するニュースは？">
-<strong>Vancomycin</strong> には現在 <strong>17 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Vancomycin</strong> には現在 <strong>19 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ last_modified_at: 2026-12-11
 <li><strong>エビデンスレベル</strong>: L5</li>
 <li><strong>予測適応症（10 件）</strong>:<ul>
 <li>びまん型強皮症 (diffuse scleroderma)</li>
-<li>paratyphoid fever</li>
+<li class="indication-matched">paratyphoid fever<span class="indication-tag">📰 パラチフス</span></li>
 <li class="indication-matched">salmonellosis<span class="indication-tag">📰 サルモネラ食中毒</span></li>
 <li>congenital analbuminemia</li>
 <li>多クローン性高粘稠度症候群 (polyclonal hyperviscosity syndrome)</li>
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/vancomycin/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（17 件）
+## 関連ニュース（19 件）
+
+### [インフルエンザA型感染後2日目に急性呼吸不全を発症。](https://news.google.com/rss/articles/CBMibkFVX3lxTE13eTFPRW1VMjZJb01ib1pYVmN0NllBazdncU42WFNRLVFZMUcxeHNUenBxM2VCQk10S2szWVNMZFMtWWNMN1E5czZMcVRQOEtLRHBpdDhhcmZ5SllaTDBXOWJONWhRUV9QaU9tZTlB?oc=5)
+
+2026-12-11 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">呼吸不全</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMibkFVX3lxTE13eTFPRW1VMjZJb01ib1pYVmN0NllBazdncU42WFNRLVFZMUcxeHNUenBxM2VCQk10S2szWVNMZFMtWWNMN1E5czZMcVRQOEtLRHBpdDhhcmZ5SllaTDBXOWJONWhRUV9QaU9tZTlB?oc=5)
+
+---
 
 ### [高齢者の肺炎球菌ワクチンはどうすべきか 「日本では20価より21価が合理的」だけど…（読売新聞（ヨミドクター））](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUnQ5cHJ3cWZCSm1MWk9IMUwyNS1faU9SS3MwLXZ0RnBuOE5lS2JtWnk3M0s1cHJIVmh4WWdreERKbWlLS1hVM2JENGJuNVVmYVQ5RjItVllnc0pBTE93bFZaaHpUM2ppeFFEZzlMUGVTUnZIVkRjN2Y1MVIwUEV0RmNhdnJyRWE1?oc=5)
 
@@ -91,6 +101,16 @@ last_modified_at: 2026-12-11
 <span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTE50ZU5Gci10cnJ3cVQxMUptRnE4TG00YnRUaUtOc2RJVHYyNVhtWTFSU2x0U3hhVVZkQTVtWnJyeTRuUk5vaVVlLXh5T0pBR3pKZl9KVERpNmRORC01aEo2X18yUW1weVBrdDV6dVZUV1FkZDdERXRRWDJUV08?oc=5)
+
+---
+
+### [熊本市で17年ぶり「パラチフス」感染を確認 インド滞在の50代男性 | TBS NEWS DIG - TBS NEWS DIG](https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tY1VHYm9MdVNfUXlrSDl3RWl1Mk05My1TemJxWFJCUEpBNUVsV095cnE2NnlmTWQybHdZVHUyY3JVZTZvVGZOQWJubU5hcDdUQUdDUHpIUmtXZDJL?oc=5)
+
+2026-12-05 <span class="news-indication-tag">パラチフス</span>
+
+<span class="news-basis">対応：「パラチフス」→ 予測適応症「paratyphoid fever」（L5）</span>
+
+出典: [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tY1VHYm9MdVNfUXlrSDl3RWl1Mk05My1TemJxWFJCUEpBNUVsV095cnE2NnlmTWQybHdZVHUyY3JVZTZvVGZOQWJubU5hcDdUQUdDUHpIUmtXZDJL?oc=5)
 
 ---
 

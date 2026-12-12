@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Clomipramine に関する健康ニュース。予測適応症 8 件。"
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Clomipramine 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Clomipramine に関するニュースは？">
-<strong>Clomipramine</strong> には現在 <strong>11 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
+<strong>Clomipramine</strong> には現在 <strong>13 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/clomipramine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（11 件）
+## 関連ニュース（13 件）
+
+### [「体の中に時限爆弾が」河本準一が明かす3度め「膵炎」からの復帰…パニック障害、うつ病でも「光は見えている」未来日記を書かなくなった理由とは](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MVG1kYlJjMW9SM3A3TWVTVW4tQ1lCN19JX0RTamU2dWJsQmZCMHdKendvT1o1N28tX29yR1JnZ3czYjdOZzBFSVBVZHpoSE5sX0lZbVQtcDBjQnZhUHlOQ2lPaFQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">うつ病</span> <span class="news-indication-tag">パニック障害</span>
+
+<span class="news-basis">対応：「パニック障害」→ 予測適応症「不安障害 (anxiety disorder)」（L2）</span>
+
+出典: [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MVG1kYlJjMW9SM3A3TWVTVW4tQ1lCN19JX0RTamU2dWJsQmZCMHdKendvT1o1N28tX29yR1JnZ3czYjdOZzBFSVBVZHpoSE5sX0lZbVQtcDBjQnZhUHlOQ2lPaFQ?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBSdDAzSHBzQkhvaDZRZnJscThuY1BDdVlWRWd1dVAzNjJESHV3UWdneHVYdlBMNTNCRWJMT0ZfVGVKcy1UQ2lBektvZVZqSEFzNmExUGxoQVUtSjN6TVpPZXdqYkJOSm1EelJlWHhTS3FXS2pSb19LZnhtSlVXX3M?oc=5)
+
+---
+
+### [＜画像81 / 95＞【漫画】『パニック障害ですが、何か？』](https://news.google.com/rss/articles/CBMibkFVX3lxTFBfTkdiNzJUTHRuY2pLOXJpbFJpekdDajN0M2gzcHItcndpQmt5eTMzdDhibFY5UmdvQ3RITFNTWnllTkVqa3RCR2Y4NGFLaDBjN1JoTGRqWExhTGppSm9zSzRack9TOVZXUEZJTm5R?oc=5)
+
+2026-12-11 <span class="news-indication-tag">パニック障害</span>
+
+<span class="news-basis">対応：「パニック障害」→ 予測適応症「不安障害 (anxiety disorder)」（L2）</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBfTkdiNzJUTHRuY2pLOXJpbFJpekdDajN0M2gzcHItcndpQmt5eTMzdDhibFY5UmdvQ3RITFNTWnllTkVqa3RCR2Y4NGFLaDBjN1JoTGRqWExhTGppSm9zSzRack9TOVZXUEZJTm5R?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1DQ0FMd0I3b0VDSTk3cS0ydTU1M3NvNmNjUmxxTjNETWpQaDg5bklaZ0ZHMWlZZlJkaFVSYVp1b3BFelBqWElnY09sbG5BSUd0Z1V6MnRycXRQS0pkZ0FXczF3dEY2TElpSlNzVXpR?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5id1U2bUVOZHdVZ2k0QUtFYlFWOFNBQjdnT0FzZXRKQTY4YUFoY2FUd0JZUEZoZ0t5UEFNNnVzYTk3c1JqZlpZZkFGd3FudUVrNDY0eGd5Z0NjbEJNcHotTTZtcW9ZeVhsVEVUUHln?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5saDZSOUp6SGRfR2RscnpnZ0cyUndpVC1oZEFVa0ZLX0lpQ3lXczBfcWYzZTZPUC11T1hDc1ktaHhMUElRaTlLNmF2ckFJVUlyZUJpOWNYLWJndGVvQUtocHNISkl4YWZ6OTc1THp3?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9PRlNZWHV1SWhDcERfTXVORmcyTWN3WHRBcVVTcVJnU21EVWE1d1ZDNUZUTzRtNnpUWWJlMldwY0VWOS1Xb1NNY01NQjB0b2FWSUNGZkQ5amZqbmZyMDRVSHl3alB4b3NrTm1GcVFB?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE12aW8yNXFwWUJwRHR3VlVJNC1MS2pMZDFSanRneFpYQTBKRmhEUURSaUF0NV9QSUJ5LU9neFFTdkQ4RmszZmlPOFlRTG94ejJwT2trYkREWmZmWlVTWlNUYW9LSDBKQ0ZSN0o3UXJB?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE12V0ZPSE95NkhnbWY5RktWbFlFdHFxYWtFby1rYXgzeGxVREJEN2M2THBrLXAxTjJhV05oYll0b0pLa2hhdXJVYUFKV3lXSHhTMmhqUjlJVTVQTmFmRTc4UWhUakMxdHFHQ01fZGJn?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1oaDE3NDg4MENmOE1aRzZPR1dHZ1NiUEVxMDR0Y19CWnZmcGJWX2NnS0FiVU1mSlUtd1RCSlEteERpamxaV20tR3BIX1FMdjNuY1Z3cV81Q0VQU1d2ZURKRTdIUElfS2pSVmp6UlVR?oc=5)
+
+---
 
 ### [注意欠如・多動症治療薬「SIMTRIYO」 米国で処方開始 大塚製薬](https://news.google.com/rss/articles/CBMi2AJBVV95cUxNVjlvRXVtSHlrR0duV0JobWlpSUxlX3dUY3BzY3hCa1JoMHpEaGc5NG8yYXlQbGFmdDJESG9BZFRWd0I1Z2h5TlVvdzVheEF6akN2TTNLclVCOUY3WkNQZGs2dnY5SDZzTndIQlY2b0pYVzFwV3Q3cGU2akUzVEdyYS1GTWQ1RWtlc3RlZVB4a3llYjVmaUNTMmxLTUhnWGhLZXIzOUdDMVpLZzBKTWhJM1Y4NGtTNnpPbmpYYWNmSWRndF9qNWNiSWc0dlBDemdtZTVjT1VNSEl0TlRabVN6NVh2ZjEwOGoyX0c0MlFtNm9abXR4OGR3M285OEFVTy1KZDh2VUlibGZTOEhDdDdiMGlLZDRFWC1zUW5HczdmSVpkeUYxWmlaYkVzSjhqU1pXWGV1VjlTZEQyejRvR0h0akNFLVN1dlJFbWtYMHVLUFAwb1dZdmQ0dA?oc=5)
 

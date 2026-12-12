@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Paclitaxel に関する健康ニュース。予測適応症 2 件。"
 permalink: /news/paclitaxel/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Paclitaxel 関連ニュース
@@ -36,6 +36,16 @@ last_modified_at: 2026-12-11
 
 ## 関連ニュース（50 件）
 
+### [【闘病】「片胸モデルもいいじゃない！ これが私！」 右胸を全摘した『乳がん』を経て](https://news.google.com/rss/articles/CBMiX0FVX3lxTE56ektuSERkSEJmXzlKb3Z1cFBlaEd0TTRqSVY2dmxrNnF0V25FcWtCRmFHWmxQMVhQRFpaS25IUVhUS0lSOEhyQ1pwai16R1l3cU40Uy1McXJZckRtNnRR?oc=5)
+
+2026-12-11 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE56ektuSERkSEJmXzlKb3Z1cFBlaEd0TTRqSVY2dmxrNnF0V25FcWtCRmFHWmxQMVhQRFpaS25IUVhUS0lSOEhyQ1pwai16R1l3cU40Uy1McXJZckRtNnRR?oc=5)
+
+---
+
 ### [抗がん剤「タレトレクチニブ」 英国で非小細胞肺がんに対する単剤療法での販売承認取得 エーザイ](https://news.google.com/rss/articles/CBMi2gJBVV95cUxNa1ZSUEM3aThYWEFXTFdYOWNzZEVWcnNVVGxnNk83cm5zanBwbzluNW1PdXlST3A2RVlqOWQtVjBvdjJ1dUdydlEtU1VfRklfT0FYV0JxaGxaWV9LYUplbWk5NnZRdXlEbEN4b1hvNkRjT1Jra0VtUUc1a3ltQVVDUnJCSzdVeUVjTEVleWduamJ6bmFydFNlTVBKN25mdXcxMkt0OU5vNjJGM0V4bnRMck1URlZySjB0LVZGdlZfLXczZl9kTC1salc4RTQ2NmlBcFAwaXVvV2lnSkhydVIySG1zN3JDQ2R0V25IRDJrUHF3S181Yy1FcHBhbkJhYVMyc2VkeTh1V1N5QzRWaFdPVW9JU09uSlJNdi16Vlc2SFBVMUR6MldzWktrWHc5TjgtVjFHcVpCdm9pQkd1WHEzQlhFVGZMeE5ReTRvUGQ0RHJITXdwSk00UGJR?oc=5)
 
 2026-12-11 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">非小細胞肺がん</span>
@@ -43,6 +53,16 @@ last_modified_at: 2026-12-11
 <span class="news-basis">対応：「非小細胞肺がん」→ 既存の適応症</span>
 
 出典: [医薬通信社](https://news.google.com/rss/articles/CBMi2gJBVV95cUxNa1ZSUEM3aThYWEFXTFdYOWNzZEVWcnNVVGxnNk83cm5zanBwbzluNW1PdXlST3A2RVlqOWQtVjBvdjJ1dUdydlEtU1VfRklfT0FYV0JxaGxaWV9LYUplbWk5NnZRdXlEbEN4b1hvNkRjT1Jra0VtUUc1a3ltQVVDUnJCSzdVeUVjTEVleWduamJ6bmFydFNlTVBKN25mdXcxMkt0OU5vNjJGM0V4bnRMck1URlZySjB0LVZGdlZfLXczZl9kTC1salc4RTQ2NmlBcFAwaXVvV2lnSkhydVIySG1zN3JDQ2R0V25IRDJrUHF3S181Yy1FcHBhbkJhYVMyc2VkeTh1V1N5QzRWaFdPVW9JU09uSlJNdi16Vlc2SFBVMUR6MldzWktrWHc5TjgtVjFHcVpCdm9pQkd1WHEzQlhFVGZMeE5ReTRvUGQ0RHJITXdwSk00UGJR?oc=5)
+
+---
+
+### [胃がん腹膜転移患者で腹腔内免疫環境と無増悪生存期間が関連 免疫チェックポイント分子「TIGIT」の発現と生存期間短縮が](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yak1Ua2Y0dWdBNDlzZXZEUUo0dUpJTk1venlnb2RqTEFubzBmY25TdnVmZmxNZXZIZklWSkhHWndmdXNjZ1lRdXFKYlFoQUxGX05BRkZpeTVkTXNMVkk1Umc1QldOVi1a?oc=5)
+
+2026-12-11 <span class="news-indication-tag">胃がん</span>
+
+<span class="news-basis">対応：「胃がん」→ 既存の適応症</span>
+
+出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yak1Ua2Y0dWdBNDlzZXZEUUo0dUpJTk1venlnb2RqTEFubzBmY25TdnVmZmxNZXZIZklWSkhHWndmdXNjZ1lRdXFKYlFoQUxGX05BRkZpeTVkTXNMVkk1Umc1QldOVi1a?oc=5)
 
 ---
 
@@ -63,6 +83,16 @@ last_modified_at: 2026-12-11
 <span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
 
 出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTFBCdEpuZWNRQThMUjljR20wNmh2bUNBM2NTazdMS3FzWFVoSDM1aUZQODNMdnNET21XRzA1M19aUDZYdTNPdEhXeDNoc3NRM3dIT1RNRW1ESEdYcGliZkJpTnhjUGE1ZDJpOGx0YmlLVWVRQlR3?oc=5)
+
+---
+
+### [初期乳がん患者向け新薬、米国で承認…巨大市場を狙う](https://news.google.com/rss/articles/CBMigAFBVV95cUxOOENsVS1fclhZYWRQdjZ4YmFQWG5QNl8wRmJzQlJXLVFrLVlELWo5a1dEcWdIY0hHSVNKcGl0T2QzNExQdWd4V0pXSWZHUzRfUTlsU2J1QVBPWkkzMUlvSndQazB4NTZfbUtZbHBzMl9kbV8xalpoWXQwN3F5aC1haA?oc=5)
+
+2026-12-08 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [조선일보](https://news.google.com/rss/articles/CBMigAFBVV95cUxOOENsVS1fclhZYWRQdjZ4YmFQWG5QNl8wRmJzQlJXLVFrLVlELWo5a1dEcWdIY0hHSVNKcGl0T2QzNExQdWd4V0pXSWZHUzRfUTlsU2J1QVBPWkkzMUlvSndQazB4NTZfbUtZbHBzMl9kbV8xalpoWXQwN3F5aC1haA?oc=5)
 
 ---
 
@@ -93,6 +123,16 @@ last_modified_at: 2026-12-11
 <span class="news-basis">対応：「非小細胞肺がん」→ 既存の適応症</span>
 
 出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xVXdyaDhPWFdfcVZfd2VlbC1Vc2I1M0R3SWE5ZGpUbGx1dDA2V0hyS0JTWC1aV195MVMtdEFlSUUwTHU3THotUDhSRDhtZ0IxSXQ4?oc=5)
+
+---
+
+### [「糖の目印」でmRNAがんワクチンを免疫細胞に届け、乳がんの増殖を抑制](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9pSkFobEtCZVVNUS1NbmFlbFJQYUkyZVpqc3kyTlBFZ1lBZzBPd1VVOTMzWXpSNjNkTmtIZDZsM0ZTaEtrUlNHQ0Vxajh1cWZ6SkVjb0Qxcnp1aDFtQjNv?oc=5)
+
+2026-12-07 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [九州大学](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9pSkFobEtCZVVNUS1NbmFlbFJQYUkyZVpqc3kyTlBFZ1lBZzBPd1VVOTMzWXpSNjNkTmtIZDZsM0ZTaEtrUlNHQ0Vxajh1cWZ6SkVjb0Qxcnp1aDFtQjNv?oc=5)
 
 ---
 
@@ -493,46 +533,6 @@ last_modified_at: 2026-12-11
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [AGARA 紀伊民報](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiTGxHZk5VelNWem1lVzc0VnZRV19kZWhWTUpQa2UxYkZxQmxoQTZMZkJHdDdhYkhMdnlvOVJRM0w2U3k4dmlNdC02dXJxdzM3OU5SRHNUdF9mRUREajI4d3dKM0Q?oc=5)
-
----
-
-### [がん患者、特に乳がん患者にとって良いとされる食品トップ10。これらの食品は、患者の食事に取り入れるべきです。](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbjJtX1NfaGxaWG9BRVdJdXE5eU1JSC1kemhRbnd4cWVWT0hhZlZ3ZnUzcUN2Q002Tl9QRUJ4NFhnWFRYN2FRZGF3Rlo5UzhqamhaQy1qcFBybVQzc3BXbUU3SHU0am8wQ0lVa2FKM1VuUnBGWE00TVFTSHVrUkEtNGlsSXBpeS1wZTZxTnpTM2Z6d2MxMmpvTHE4dktRLUxHX0pTdTYzVmdtRm4tVmxraWpRcmM2T1NwRzdLaUthYS1rdw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbjJtX1NfaGxaWG9BRVdJdXE5eU1JSC1kemhRbnd4cWVWT0hhZlZ3ZnUzcUN2Q002Tl9QRUJ4NFhnWFRYN2FRZGF3Rlo5UzhqamhaQy1qcFBybVQzc3BXbUU3SHU0am8wQ0lVa2FKM1VuUnBGWE00TVFTSHVrUkEtNGlsSXBpeS1wZTZxTnpTM2Z6d2MxMmpvTHE4dktRLUxHX0pTdTYzVmdtRm4tVmxraWpRcmM2T1NwRzdLaUthYS1rdw?oc=5)
-
----
-
-### [CDK4/6阻害薬はHR陽性HER2陰性の早期乳癌を「治癒」に近づけるか](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOGdiTktJRk5pOGgxREdGcy1zQlRlaFhqVHl1bldiQk9HdWdQdWtPaE9DVlFzOUJYc3htX2I1WkVLSlFNLTRjSWVxQk5TZ3dOWkYwSG9nUElvT1BHRXNQZHJyc2NRRmoydnZwdFlWLXBZZVRQbTRzalJ0NkN0VXpkaEtueXdWZnBIYXBN?oc=5)
-
-2026-12-01 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
-
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOGdiTktJRk5pOGgxREdGcy1zQlRlaFhqVHl1bldiQk9HdWdQdWtPaE9DVlFzOUJYc3htX2I1WkVLSlFNLTRjSWVxQk5TZ3dOWkYwSG9nUElvT1BHRXNQZHJyc2NRRmoydnZwdFlWLXBZZVRQbTRzalJ0NkN0VXpkaEtueXdWZnBIYXBN?oc=5)
-
----
-
-### [「自分では変えられないのに……」 背が高い女性ほどリスクが高い？ 身長と乳がんの意外な関係](https://news.google.com/rss/articles/CBMifkFVX3lxTE93bDdTeFBCQWJOOV9xdDhyWUdROFluMkhBVS1HQUhVbXB6Q1ZoaV9IazhvREd6Ymt4LWhHSkNsa1AyU3BrejdhRG4yRVZWSFJPLU5EMEl0Q2ZKUF84dHZVZmJLdDJGeEhDUXhXcFBLcFBGeklnR25ad1loeU91Z9IBfkFVX3lxTE93bDdTeFBCQWJOOV9xdDhyWUdROFluMkhBVS1HQUhVbXB6Q1ZoaV9IazhvREd6Ymt4LWhHSkNsa1AyU3BrejdhRG4yRVZWSFJPLU5EMEl0Q2ZKUF84dHZVZmJLdDJGeEhDUXhXcFBLcFBGeklnR25ad1loeU91Zw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMifkFVX3lxTE93bDdTeFBCQWJOOV9xdDhyWUdROFluMkhBVS1HQUhVbXB6Q1ZoaV9IazhvREd6Ymt4LWhHSkNsa1AyU3BrejdhRG4yRVZWSFJPLU5EMEl0Q2ZKUF84dHZVZmJLdDJGeEhDUXhXcFBLcFBGeklnR25ad1loeU91Z9IBfkFVX3lxTE93bDdTeFBCQWJOOV9xdDhyWUdROFluMkhBVS1HQUhVbXB6Q1ZoaV9IazhvREd6Ymt4LWhHSkNsa1AyU3BrejdhRG4yRVZWSFJPLU5EMEl0Q2ZKUF84dHZVZmJLdDJGeEhDUXhXcFBLcFBGeklnR25ad1loeU91Zw?oc=5)
-
----
-
-### [進行扁平上皮非小細胞肺癌の1次治療でivonescimabと化学療法の併用はペムブロリズマブと化学療法併用より無増悪生存期間を有意に延長](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVzRVcXNyWGZ6b3ZCOURpWDRPaEl4LXV0b0lNWGxuQlIxQ2M4bDk4UUIyRVlpcmktcGQzTHRrWi1GT2ppN0tpdDdsaHdhdGZIdnVWTFlncDM1MGxIM05QcEZRWVJtT2dmV1B4RlpUTGdPYzMzTERlbkRvaWlFNlVRSmxqNWlESWwy?oc=5)
-
-2026-12-01 <span class="news-indication-tag">小細胞肺癌</span>
-
-<span class="news-basis">対応：「小細胞肺癌」→ 既存の適応症</span>
-
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVzRVcXNyWGZ6b3ZCOURpWDRPaEl4LXV0b0lNWGxuQlIxQ2M4bDk4UUIyRVlpcmktcGQzTHRrWi1GT2ppN0tpdDdsaHdhdGZIdnVWTFlncDM1MGxIM05QcEZRWVJtT2dmV1B4RlpUTGdPYzMzTERlbkRvaWlFNlVRSmxqNWlESWwy?oc=5)
 
 ---
 

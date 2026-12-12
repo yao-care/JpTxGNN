@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "インフルエンザ (influenza) に関する健康ニュース。ニュース 50 件、関連医薬品 1 件。"
 permalink: /news/influenza/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # インフルエンザ (influenza) 関連ニュース
@@ -32,11 +32,27 @@ last_modified_at: 2026-12-11
 
 ## 関連ニュース（50 件）
 
+### [インフルエンザA型感染後2日目に急性呼吸不全を発症。](https://news.google.com/rss/articles/CBMibkFVX3lxTE13eTFPRW1VMjZJb01ib1pYVmN0NllBazdncU42WFNRLVFZMUcxeHNUenBxM2VCQk10S2szWVNMZFMtWWNMN1E5czZMcVRQOEtLRHBpdDhhcmZ5SllaTDBXOWJONWhRUV9QaU9tZTlB?oc=5)
+
+2026-12-11
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMibkFVX3lxTE13eTFPRW1VMjZJb01ib1pYVmN0NllBazdncU42WFNRLVFZMUcxeHNUenBxM2VCQk10S2szWVNMZFMtWWNMN1E5czZMcVRQOEtLRHBpdDhhcmZ5SllaTDBXOWJONWhRUV9QaU9tZTlB?oc=5)
+
+---
+
 ### [歯みがきで感染症予防も!? お口のケアで「インフルエンザ」を防ぐ秘訣を専門医が解説！](https://news.google.com/rss/articles/CBMiY0FVX3lxTE85UHpUQWRuOUNfWnBsU2FRXzVEUGdBUTFFSEJhaVZiWVhzdEpKbU9EeXh6Q2p5T2hxSXVlVmVjZlNCSk12Z2NrV01UZHhwa2NXQnNfdmp3ZTVYWWNjR0s2bTd4aw?oc=5)
 
 2026-12-11
 
 出典: [SODANE](https://news.google.com/rss/articles/CBMiY0FVX3lxTE85UHpUQWRuOUNfWnBsU2FRXzVEUGdBUTFFSEJhaVZiWVhzdEpKbU9EeXh6Q2p5T2hxSXVlVmVjZlNCSk12Z2NrV01UZHhwa2NXQnNfdmp3ZTVYWWNjR0s2bTd4aw?oc=5)
+
+---
+
+### [冬場に免疫力を高めるには、どのような食事が効果的ですか？](https://news.google.com/rss/articles/CBMigwFBVV95cUxOWHpDeEgxNEdPVS05eUNUUUdYMTV4M1hmdnd3ZXJybl9ZYTVBeEFLMVVZdmhmc0k1dXlwdEVWWXNZbmNjVFRPLXBrZkpJVldiSEM1azF6MVdvRHh1QmJ2MEdVU1lDLXVLdjlUcll5X3h3WFhMWGRzdkxyU1pBMjRybTVmaw?oc=5)
+
+2026-12-10
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxOWHpDeEgxNEdPVS05eUNUUUdYMTV4M1hmdnd3ZXJybl9ZYTVBeEFLMVVZdmhmc0k1dXlwdEVWWXNZbmNjVFRPLXBrZkpJVldiSEM1azF6MVdvRHh1QmJ2MEdVU1lDLXVLdjlUcll5X3h3WFhMWGRzdkxyU1pBMjRybTVmaw?oc=5)
 
 ---
 
@@ -413,22 +429,6 @@ last_modified_at: 2026-12-11
 2026-11-25
 
 出典: [国立健康危機管理研究機構](https://news.google.com/rss/articles/CBMiggFBVV95cUxOTXJ6OHBmcFBUMXBrQURrd2Z1R1cwbkJ2U3phNmFyaXFVdDFId3ZaUk1ZU3N2SUMyQ1VIdzVLSFF1RzlKZUpacWt3NEktRXFGRnFxR21XanpDbGI3Yl9nam1JYlpNZ2xXYzVNdDlNcWRUenRONW5ZcjNGSV9wa2NhR2dR?oc=5)
-
----
-
-### [79歳の患者がインフルエンザに感染後、昏睡状態に陥り、意識障害を起こしている。](https://news.google.com/rss/articles/CBMihAFBVV95cUxQWVk2NmdqVVlhYm0xYzNfMVFadE5ibENCSHBsV2xRR1JnS3g3Z280cXZ0LXZMY2RnT3RwQ1VJdFc3OFg1YVZLWGtaNlhNeG5rLUR1WXFvbmZUZVlwRDVnRWlkUTM5dEJ1YUlmT2U4cFU4ME1JNFo5c2FtbF9BaWwyZnlGcFY?oc=5)
-
-2026-11-23
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxQWVk2NmdqVVlhYm0xYzNfMVFadE5ibENCSHBsV2xRR1JnS3g3Z280cXZ0LXZMY2RnT3RwQ1VJdFc3OFg1YVZLWGtaNlhNeG5rLUR1WXFvbmZUZVlwRDVnRWlkUTM5dEJ1YUlmT2U4cFU4ME1JNFo5c2FtbF9BaWwyZnlGcFY?oc=5)
-
----
-
-### [彼女は18歳の時、インフルエンザA型に感染した後、思いがけず肺がんと診断された。](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQejFYbXFKWXAxdmdkSDdobE1UNHI5QXFoa2s5Uk5LZklUbFVxZVpHa2ZkdmFDbG5kUzBxQUNIcjl1dS1BZXN1cWF4RFRxZ0x6STNHWUhqNjFTV1lNdnhvOTVfNUVacVRweDVhTjREeXZZZFhueVJSNkNmc3dRNENtZU1vUFA5WGUy?oc=5)
-
-2026-11-22
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQejFYbXFKWXAxdmdkSDdobE1UNHI5QXFoa2s5Uk5LZklUbFVxZVpHa2ZkdmFDbG5kUzBxQUNIcjl1dS1BZXN1cWF4RFRxZ0x6STNHWUhqNjFTV1lNdnhvOTVfNUVacVRweDVhTjREeXZZZFhueVJSNkNmc3dRNENtZU1vUFA5WGUy?oc=5)
 
 ---
 

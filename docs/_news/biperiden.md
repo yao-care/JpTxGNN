@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Biperiden に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/biperiden/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Biperiden 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Biperiden に関するニュースは？">
-<strong>Biperiden</strong> には現在 <strong>5 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Biperiden</strong> には現在 <strong>6 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/biperiden/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（5 件）
+## 関連ニュース（6 件）
+
+### [【闘病】突然歩けなくなった原因は『若年性パーキンソン病』 目と鼻の先のコンビニに5分以上…(メディカルドック)](https://news.yahoo.co.jp/articles/53f9f9324d3909f09854c57a69a5d668dee443a1?source=rss)
+
+2026-12-12 <span class="news-indication-tag">パーキンソン病</span> <span class="news-indication-tag">若年性パーキンソン病</span>
+
+<span class="news-basis">対応：「若年性パーキンソン病」→ 予測適応症「paralysis agitans, juvenile, of Hunt」（L5）</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/53f9f9324d3909f09854c57a69a5d668dee443a1?source=rss)
+
+---
 
 ### [注意欠如・多動症治療薬「SIMTRIYO」 米国で処方開始 大塚製薬](https://news.google.com/rss/articles/CBMi2AJBVV95cUxNVjlvRXVtSHlrR0duV0JobWlpSUxlX3dUY3BzY3hCa1JoMHpEaGc5NG8yYXlQbGFmdDJESG9BZFRWd0I1Z2h5TlVvdzVheEF6akN2TTNLclVCOUY3WkNQZGs2dnY5SDZzTndIQlY2b0pYVzFwV3Q3cGU2akUzVEdyYS1GTWQ1RWtlc3RlZVB4a3llYjVmaUNTMmxLTUhnWGhLZXIzOUdDMVpLZzBKTWhJM1Y4NGtTNnpPbmpYYWNmSWRndF9qNWNiSWc0dlBDemdtZTVjT1VNSEl0TlRabVN6NVh2ZjEwOGoyX0c0MlFtNm9abXR4OGR3M285OEFVTy1KZDh2VUlibGZTOEhDdDdiMGlLZDRFWC1zUW5HczdmSVpkeUYxWmlaYkVzSjhqU1pXWGV1VjlTZEQyejRvR0h0akNFLVN1dlJFbWtYMHVLUFAwb1dZdmQ0dA?oc=5)
 
@@ -64,6 +74,16 @@ last_modified_at: 2026-12-10
 
 ---
 
+### [（写真）86歳で亡くなったパトリック・スチュワートさん、アルツハイマー病とレビー小体型認知症を患っていた](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4ZWczRjEwc0QzVHJKU21NUlZENEVvWW9LQ0NDeWI1TkZiUTNwUzhvSDhpblJtMDBjZkdnU2t3NXV6Y2RRU0xqbFlxcnZhU0M2MkV5RDlDVQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">アルツハイマー病</span> <span class="news-indication-tag">レビー小体型認知症</span>
+
+<span class="news-basis">対応：「レビー小体型認知症」→ 予測適応症「Lewy body dementia」（L5）</span>
+
+出典: [クランクイン！](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4ZWczRjEwc0QzVHJKU21NUlZENEVvWW9LQ0NDeWI1TkZiUTNwUzhvSDhpblJtMDBjZkdnU2t3NXV6Y2RRU0xqbFlxcnZhU0M2MkV5RDlDVQ?oc=5)
+
+---
+
 ### [コロナ後遺症と筋痛性脳脊髄炎、慢性上咽頭炎の関係は？](https://news.google.com/rss/articles/CBMilgFBVV95cUxQQzEtd2FXS1BlSGtzRlZ0VzlmWUlkNGVwZDItckxnMXBhNXdTREhZZ0hBczJMN2tmUl9XSE9uN2h0V3Q4d1hOTG1YMXYxNU9seldVZ2lqMUtNTHcydGp0S1A5Y3pVa3k5aUVGWTBlRll0TmsyLXUtU3JqWXI2MEtJb3h3ZzE5ZWdBTENWakpCdEFUbWhxT0E?oc=5)
 
 2026-12-03 <span class="news-indication-tag">脊髄炎</span> <span class="news-indication-tag">咽頭炎</span>
@@ -71,16 +91,6 @@ last_modified_at: 2026-12-10
 <span class="news-basis">対応：「脊髄炎」→ 予測適応症「脊髄炎 (myelitis)」（L5）</span>
 
 出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxQQzEtd2FXS1BlSGtzRlZ0VzlmWUlkNGVwZDItckxnMXBhNXdTREhZZ0hBczJMN2tmUl9XSE9uN2h0V3Q4d1hOTG1YMXYxNU9seldVZ2lqMUtNTHcydGp0S1A5Y3pVa3k5aUVGWTBlRll0TmsyLXUtU3JqWXI2MEtJb3h3ZzE5ZWdBTENWakpCdEFUbWhxT0E?oc=5)
-
----
-
-### [（写真）86歳で亡くなったパトリック・スチュワートさん、アルツハイマー病とレビー小体型認知症を患っていた](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4ZWczRjEwc0QzVHJKU21NUlZENEVvWW9LQ0NDeWI1TkZiUTNwUzhvSDhpblJtMDBjZkdnU2t3NXV6Y2RRU0xqbFlxcnZhU0M2MkV5RDlDVQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">アルツハイマー病</span> <span class="news-indication-tag">レビー小体型認知症</span>
-
-<span class="news-basis">対応：「レビー小体型認知症」→ 予測適応症「Lewy body dementia」（L5）</span>
-
-出典: [クランクイン！](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4ZWczRjEwc0QzVHJKU21NUlZENEVvWW9LQ0NDeWI1TkZiUTNwUzhvSDhpblJtMDBjZkdnU2t3NXV6Y2RRU0xqbFlxcnZhU0M2MkV5RDlDVQ?oc=5)
 
 ---
 

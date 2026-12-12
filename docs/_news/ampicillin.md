@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ビクシリンＳ配合錠　（２５０ｍｇ） に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/ampicillin/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # ビクシリンＳ配合錠　（２５０ｍｇ） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="ビクシリンＳ配合錠　（２５０ｍｇ） に関するニュースは？">
-<strong>ビクシリンＳ配合錠　（２５０ｍｇ）</strong> には現在 <strong>11 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>ビクシリンＳ配合錠　（２５０ｍｇ）</strong> には現在 <strong>12 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/ampicillin/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（11 件）
+## 関連ニュース（12 件）
+
+### [コロンビア大学のダニエル・グリフィン氏、PIT STOP試験を解説：病院前の敗血症抗菌薬は培養検出を減らすが死亡は減らさず - BigGo ファイナンス](https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5MkdCN1I3eWxOelBtUzhpZDdkMm9ZN3JPYVdkUlU5QWYzU0wxSHdQZDBmT0NTa2dFWl9rdW9fQWJHaVlEUlR2T2pzN2k4MkhpYXkybkwwR2RuQQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">敗血症</span>
+
+<span class="news-basis">対応：「敗血症」→ 既存の適応症</span>
+
+出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5MkdCN1I3eWxOelBtUzhpZDdkMm9ZN3JPYVdkUlU5QWYzU0wxSHdQZDBmT0NTa2dFWl9rdW9fQWJHaVlEUlR2T2pzN2k4MkhpYXkybkwwR2RuQQ?oc=5)
+
+---
 
 ### [画像2 / 130＞【実話】1歳の娘が喘息性気管支炎で入院!?母は仕事を休めず親子のリアルな入院生活を描く【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kSGFPOUJKSXotZXF5c0RfZ1NMSmxhSFVubXZRZkxnajdDXzUyS3BJUEFFaWVmSC1OejJITDhlc0VqRkZ2d3JKc1NDbWZ0bENmUUZkT2lSajFmRVo0Q3BRMmtjNUY2X2FuX3VyWFV3?oc=5)
 

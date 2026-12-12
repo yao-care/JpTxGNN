@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Erythromycin に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/erythromycin/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Erythromycin 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Erythromycin に関するニュースは？">
-<strong>Erythromycin</strong> には現在 <strong>15 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
+<strong>Erythromycin</strong> には現在 <strong>16 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/erythromycin/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（15 件）
+## 関連ニュース（16 件）
+
+### [インフルエンザA型感染後2日目に急性呼吸不全を発症。](https://news.google.com/rss/articles/CBMibkFVX3lxTE13eTFPRW1VMjZJb01ib1pYVmN0NllBazdncU42WFNRLVFZMUcxeHNUenBxM2VCQk10S2szWVNMZFMtWWNMN1E5czZMcVRQOEtLRHBpdDhhcmZ5SllaTDBXOWJONWhRUV9QaU9tZTlB?oc=5)
+
+2026-12-11 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">呼吸不全</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMibkFVX3lxTE13eTFPRW1VMjZJb01ib1pYVmN0NllBazdncU42WFNRLVFZMUcxeHNUenBxM2VCQk10S2szWVNMZFMtWWNMN1E5czZMcVRQOEtLRHBpdDhhcmZ5SllaTDBXOWJONWhRUV9QaU9tZTlB?oc=5)
+
+---
 
 ### [高齢者の肺炎球菌ワクチンはどうすべきか 「日本では20価より21価が合理的」だけど…（読売新聞（ヨミドクター））](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUnQ5cHJ3cWZCSm1MWk9IMUwyNS1faU9SS3MwLXZ0RnBuOE5lS2JtWnk3M0s1cHJIVmh4WWdreERKbWlLS1hVM2JENGJuNVVmYVQ5RjItVllnc0pBTE93bFZaaHpUM2ppeFFEZzlMUGVTUnZIVkRjN2Y1MVIwUEV0RmNhdnJyRWE1?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "かぜ (common cold) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "かぜ (common cold) に関する健康ニュース。ニュース 41 件、関連医薬品 3 件。"
+description: "かぜ (common cold) に関する健康ニュース。ニュース 42 件、関連医薬品 3 件。"
 permalink: /news/common-cold/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # かぜ (common cold) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="かぜ (common cold) に関するニュースは？">
-<strong>かぜ (common cold)</strong> には現在 <strong>41 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>かぜ (common cold)</strong> には現在 <strong>42 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-11
 </ul>
 </div>
 
-## 関連ニュース（41 件）
+## 関連ニュース（42 件）
 
 ### [【ドラクエモンスターズ4】かぜきりのはねの入手方法と必要数・効果【DQM4】](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBzQlM3UnVqSDNDcll5UGw0ZkZ3WUlPdmcyMVJGZUUwU3BqNmw5LVRKcHUzLUJ3aUZsY0d0ZmZ6ZjZQS3FyRVlGVA?oc=5)
 
@@ -70,6 +70,14 @@ last_modified_at: 2026-12-11
 2026-12-11
 
 出典: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9EZldXZFBYQzJ2WUpSNFBibnFDS2Y2cklXZ1JhQVN1a2RlMGY5aGFlZFVCMVo1cTh0VnlJ?oc=5)
+
+---
+
+### [画像8 / 279＞父が倒れた原因は、薬？リウマチの薬と風邪薬しか飲んでいなかったけれど、詳しく調べることに／父が全裸で倒れてた。](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
+
+2026-12-11
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
 
 ---
 
@@ -193,6 +201,14 @@ last_modified_at: 2026-12-11
 
 ---
 
+### [風邪薬でも咳止めでも治らない長引く咳､実は風邪の後遺症じゃなかった? 研究で判明｢咳喘息｣｢後鼻漏｣とは【医師解説】](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmZkt2SU9uU1JrSzFMdFpjSDV2b19FQlE5Z2NZblB1bF9CdEhuY3pCOUNMY3VmbDJBZmRYMkRuNGV2S1VqUFRkaGJuR1FaOGMyVTZMd0FmWkIzb2c?oc=5)
+
+2026-12-06
+
+出典: [東洋経済オンライン](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmZkt2SU9uU1JrSzFMdFpjSDV2b19FQlE5Z2NZblB1bF9CdEhuY3pCOUNMY3VmbDJBZmRYMkRuNGV2S1VqUFRkaGJuR1FaOGMyVTZMd0FmWkIzb2c?oc=5)
+
+---
+
 ### [劇症型心筋炎を合併したデング熱。](https://news.google.com/rss/articles/CBMie0FVX3lxTE92am5iMVRjVDA1RGJXWDdhS1ZwUERRek9LajJEYUVscWQ1WkVkbU9MekFKcktiOTZsTTN4OTVaaWZiZVVtMGRNLUF3Z0I4cm04QkN3VFdwTzE2Z2RKQnhuTEtKSURSZl9mZXMzM2NVZXoyaXVUTkVvcnppMA?oc=5)
 
 2026-12-06
@@ -278,14 +294,6 @@ last_modified_at: 2026-12-11
 2026-12-02
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBiTktreGdRM0JENmRiTjNBRnNTQ0UzOHVpczlSMUwxYVkwWk9GR0RER05LQ0NMX29haTZZSDRrYlRkQUdMbnE0N2FsUWY2b0p2R2xpQTRtRW9UemZGbmdxT3hOclNCQXp4SklwYUZSZTdMZnQyYktBVEdHS0RjVDA?oc=5)
-
----
-
-### [画像8 / 279＞父が倒れた原因は、薬？リウマチの薬と風邪薬しか飲んでいなかったけれど、詳しく調べることに／父が全裸で倒れてた。](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
-
-2026-11-30
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
 
 ---
 

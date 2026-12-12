@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "サインバルタカプセル３０ｍｇ（選） に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/duloxetine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # サインバルタカプセル３０ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="サインバルタカプセル３０ｍｇ（選） に関するニュースは？">
-<strong>サインバルタカプセル３０ｍｇ（選）</strong> には現在 <strong>49 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>サインバルタカプセル３０ｍｇ（選）</strong> には現在 <strong>50 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/duloxetine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（49 件）
+## 関連ニュース（50 件）
+
+### [なぜ血糖値は冬に悪化しがちなのか？ 知っておきたい糖尿病治療の現在地](https://news.google.com/rss/articles/CBMiggFBVV95cUxNcF9DbVg2WFBzbjVuRnctNFFvT0NWMDRWVk1iOUhxbTZZZVJTNnFQc3phRDh1b2ZNOW5MZ2Z4OU85X3c3NkxiOGRWZVpiQ3poWGMyanRiZFFGWnlrenBoX3phQ1RnLVhZU2VsOWpEdnhDd2VhejRlcTY1dTg3SHZjNGFB0gGHAUFVX3lxTE1RWlF3dHV3X2tpQmU3UXBsOE1aRUxLQjh0bEstOFJka0JYbkRLWjFkVFRZdW1ZbnNyY3BJdXRFcS11MmY2dTRoNjNxLTMtV2FsVkdWalVtZmdZZjZOSnk5ZG5hSHRuUU5tZVR3MFNsbnBjZGVaSjdaNi1WOFlYcWFnejZoR08xOA?oc=5)
+
+2026-12-12 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiggFBVV95cUxNcF9DbVg2WFBzbjVuRnctNFFvT0NWMDRWVk1iOUhxbTZZZVJTNnFQc3phRDh1b2ZNOW5MZ2Z4OU85X3c3NkxiOGRWZVpiQ3poWGMyanRiZFFGWnlrenBoX3phQ1RnLVhZU2VsOWpEdnhDd2VhejRlcTY1dTg3SHZjNGFB0gGHAUFVX3lxTE1RWlF3dHV3X2tpQmU3UXBsOE1aRUxLQjh0bEstOFJka0JYbkRLWjFkVFRZdW1ZbnNyY3BJdXRFcS11MmY2dTRoNjNxLTMtV2FsVkdWalVtZmdZZjZOSnk5ZG5hSHRuUU5tZVR3MFNsbnBjZGVaSjdaNi1WOFlYcWFnejZoR08xOA?oc=5)
+
+---
+
+### [「体の中に時限爆弾が」河本準一が明かす3度め「膵炎」からの復帰…パニック障害、うつ病でも「光は見えている」未来日記を書かなくなった理由とは](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MVG1kYlJjMW9SM3A3TWVTVW4tQ1lCN19JX0RTamU2dWJsQmZCMHdKendvT1o1N28tX29yR1JnZ3czYjdOZzBFSVBVZHpoSE5sX0lZbVQtcDBjQnZhUHlOQ2lPaFQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">うつ病</span> <span class="news-indication-tag">パニック障害</span>
+
+<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
+
+出典: [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MVG1kYlJjMW9SM3A3TWVTVW4tQ1lCN19JX0RTamU2dWJsQmZCMHdKendvT1o1N28tX29yR1JnZ3czYjdOZzBFSVBVZHpoSE5sX0lZbVQtcDBjQnZhUHlOQ2lPaFQ?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBSdDAzSHBzQkhvaDZRZnJscThuY1BDdVlWRWd1dVAzNjJESHV3UWdneHVYdlBMNTNCRWJMT0ZfVGVKcy1UQ2lBektvZVZqSEFzNmExUGxoQVUtSjN6TVpPZXdqYkJOSm1EelJlWHhTS3FXS2pSb19LZnhtSlVXX3M?oc=5)
+
+---
 
 ### [「チョコレート」は糖尿病でも食べていい？血糖値を上げにくい“選び方”とは (2026年12月11日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oYW5wUWNrTkFUcEU2eTdtcnNjSTNDVVpmYnFfMXVWZkNDNk1VQWJTbzBfZ3NjT0F4dXhYUFJSQnNOTXlQV3BncXRnRzhVaGlyYXIybWh5NFRWZ2M5cWc?oc=5)
 
@@ -51,6 +71,16 @@ last_modified_at: 2026-12-11
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oYW5wUWNrTkFUcEU2eTdtcnNjSTNDVVpmYnFfMXVWZkNDNk1VQWJTbzBfZ3NjT0F4dXhYUFJSQnNOTXlQV3BncXRnRzhVaGlyYXIybWh5NFRWZ2M5cWc?oc=5)
+
+---
+
+### [魚や白身肉を食べることは、赤身肉を食べることに比べて、うつ病のリスクが低いことと関連している。](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYTk1Y1J0QTJYcm4tbjlrNHJ2eDJVaEhEZXotYUZBWXRSb09ISVQtUmVrOHhReVVUZ0hXRFQxaG9QdkJfbWtKcURHOHJnc1kxZTlIVFhiRjg2aktockh1cDZNUzJQU2g2RUE1UEhWS2lsVGZFYTBHX19RanV6NF9idGJiT1RGN2pNRVpF?oc=5)
+
+2026-12-11 <span class="news-indication-tag">うつ病</span>
+
+<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYTk1Y1J0QTJYcm4tbjlrNHJ2eDJVaEhEZXotYUZBWXRSb09ISVQtUmVrOHhReVVUZ0hXRFQxaG9QdkJfbWtKcURHOHJnc1kxZTlIVFhiRjg2aktockh1cDZNUzJQU2g2RUE1UEhWS2lsVGZFYTBHX19RanV6NF9idGJiT1RGN2pNRVpF?oc=5)
 
 ---
 
@@ -511,26 +541,6 @@ last_modified_at: 2026-12-11
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [매일경제](https://news.google.com/rss/articles/CBMiS0FVX3lxTE93Y3o2UEFOSFprcmJhN2NsWFhBUWozRVlIM3I2em9hbHl6N0RjSjFaUWZrNVJJRGItN01lZ0JDQkJjdUEtRHo1LVNSOA?oc=5)
-
----
-
-### [「太るのは自己管理が甘いだけ」は誤解―職場で取り組む肥満症対策が目指すものとは(メディカルドック)](https://news.yahoo.co.jp/articles/455f821abb778835d7d18b787e87a7ebd160a5c0?source=rss)
-
-2026-11-17 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/455f821abb778835d7d18b787e87a7ebd160a5c0?source=rss)
-
----
-
-### [成人の９人に１人がかかる糖尿病 病気への理解深める講演会 即実践できる食事や運動のポイントを説明](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXa0M3WmNsSzlpdjY2Y21BRkxuZW5iN3ZZT19qOGxDVk14ZHhhYWQ1NnJRQjNTLTJFSm5SbFA5aUphSGFZMFVCT0pOQVQ3UQ?oc=5)
-
-2026-11-15 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [FNNプライムオンライン](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXa0M3WmNsSzlpdjY2Y21BRkxuZW5iN3ZZT19qOGxDVk14ZHhhYWQ1NnJRQjNTLTJFSm5SbFA5aUphSGFZMFVCT0pOQVQ3UQ?oc=5)
 
 ---
 

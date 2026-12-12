@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "レビー小体型認知症 (lewy body dementia) に関する健康ニュース。ニュース 1 件、関連医薬品 3 件。"
 permalink: /news/lewy-body-dementia/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-12
 ---
 
 # レビー小体型認知症 (lewy body dementia) 関連ニュース
@@ -43,7 +43,7 @@ last_modified_at: 2026-12-04
 
 ### [（写真）86歳で亡くなったパトリック・スチュワートさん、アルツハイマー病とレビー小体型認知症を患っていた](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4ZWczRjEwc0QzVHJKU21NUlZENEVvWW9LQ0NDeWI1TkZiUTNwUzhvSDhpblJtMDBjZkdnU2t3NXV6Y2RRU0xqbFlxcnZhU0M2MkV5RDlDVQ?oc=5)
 
-2026-12-02
+2026-12-05
 
 出典: [クランクイン！](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4ZWczRjEwc0QzVHJKU21NUlZENEVvWW9LQ0NDeWI1TkZiUTNwUzhvSDhpblJtMDBjZkdnU2t3NXV6Y2RRU0xqbFlxcnZhU0M2MkV5RDlDVQ?oc=5)
 

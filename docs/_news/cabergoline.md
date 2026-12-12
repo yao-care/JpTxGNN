@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Cabergoline に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/cabergoline/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Cabergoline 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Cabergoline に関するニュースは？">
-<strong>Cabergoline</strong> には現在 <strong>13 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
+<strong>Cabergoline</strong> には現在 <strong>14 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/cabergoline/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（13 件）
+## 関連ニュース（14 件）
+
+### [【闘病】突然歩けなくなった原因は『若年性パーキンソン病』 目と鼻の先のコンビニに5分以上…(メディカルドック)](https://news.yahoo.co.jp/articles/53f9f9324d3909f09854c57a69a5d668dee443a1?source=rss)
+
+2026-12-12 <span class="news-indication-tag">パーキンソン病</span> <span class="news-indication-tag">若年性パーキンソン病</span>
+
+<span class="news-basis">対応：「パーキンソン病」→ 既存の適応症</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/53f9f9324d3909f09854c57a69a5d668dee443a1?source=rss)
+
+---
 
 ### [脳膜における毒性タンパク質の発見は、パーキンソン病治療への新たな道を開く。](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMFB2NHViU1UzUHp5ZGF0ekkwY0o3VkZZY21xMUlUSWgxcnlYNU5OUmNGUXNwVUZhOHJBLV9IR2V3Mkk2ekh3bkszTmRNaFZRZlRPOElSbFpwODNxT3gtcHNucVNFYjRuUnFVY01YU3d4NEhDb0NtekFRNHlXTHZ5ZnRfOENHeVpqSFQzZHNwcFNrclVsVlRjS0Nn?oc=5)
 

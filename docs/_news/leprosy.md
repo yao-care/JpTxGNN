@@ -1,0 +1,95 @@
+---
+layout: default
+title: "ハンセン病 (leprosy) 関連ニュース"
+parent: 健康ニュース
+nav_exclude: true
+description: "ハンセン病 (leprosy) に関する健康ニュース。ニュース 7 件、関連医薬品 2 件。"
+permalink: /news/leprosy/
+last_modified_at: 2026-12-12
+---
+
+# ハンセン病 (leprosy) 関連ニュース
+
+[← ニュース一覧に戻る]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="ハンセン病 (leprosy) に関するニュースは？">
+<strong>ハンセン病 (leprosy)</strong> には現在 <strong>7 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+</p>
+
+<div class="key-takeaway">
+このページは「ハンセン病」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+</div>
+
+<div class="related-drugs-card">
+<strong>予測適応症がこの疾患に関連する医薬品</strong>
+<p>以下の医薬品の AI 予測適応症にこの疾患が含まれます。予測は臨床的に検証されていません：</p>
+<ul>
+<li><a href="{{ '/drugs/aprepitant/' | relative_url }}">Aprepitant</a></li>
+<li><a href="{{ '/drugs/prasugrel/' | relative_url }}">プラスグレル錠５ｍｇ「ＤＳＥＰ」</a></li>
+</ul>
+</div>
+
+## 関連ニュース（7 件）
+
+### [台湾のハンセン病療養所で、強制退去に抗う人々を記録「大風之島」](https://news.google.com/rss/articles/CBMiV0FVX3lxTE40WTRoZE9vYlFqMUlMaEdIS25CUXpwX0NmVWZzak5NVUNXTTFrUWJieTZRejBRNE1TTWpsRzRDTnE3cDh3OFNGUzRHWUdtRWhza1h0anNRaw?oc=5)
+
+2026-12-11
+
+出典: [キネマ旬報WEB](https://news.google.com/rss/articles/CBMiV0FVX3lxTE40WTRoZE9vYlFqMUlMaEdIS25CUXpwX0NmVWZzak5NVUNXTTFrUWJieTZRejBRNE1TTWpsRzRDTnE3cDh3OFNGUzRHWUdtRWhza1h0anNRaw?oc=5)
+
+---
+
+### [らい予防法廃止30年 ハンセン病療養所看護師の証言](https://news.google.com/rss/articles/CBMid0FVX3lxTFA2SXZRMVFiSHVGejFYcEMzV21qMERkRDdBLUVpZFptTm4tQVZqRHNtNlYyaHZXcUhlclFUVzVGUFAyMmpGZTZjelhCNlFVaDMwZFRpUm5seFBjbk1FN0d0Z0V1XzBqcEwtcDltMTRFT2tGY0RCNDFv?oc=5)
+
+2026-12-11
+
+出典: [NHK](https://news.google.com/rss/articles/CBMid0FVX3lxTFA2SXZRMVFiSHVGejFYcEMzV21qMERkRDdBLUVpZFptTm4tQVZqRHNtNlYyaHZXcUhlclFUVzVGUFAyMmpGZTZjelhCNlFVaDMwZFRpUm5seFBjbk1FN0d0Z0V1XzBqcEwtcDltMTRFT2tGY0RCNDFv?oc=5)
+
+---
+
+### [ハンセン病の記憶 絵本に 沼津市の「アートチーム」が作画 らい予防法廃止３０年 生まれなかった子描く](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9IZWZQcUZWOUlwS2FkU2hpci13OE9rWUpaM0ZhN2FjdUxlVGFCWkNPaWppWkVpQ3pFbl9uR2hvQTIzQWZWeFF4TDl4NlpyUQ?oc=5)
+
+2026-12-10
+
+出典: [静岡新聞DIGITAL](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9IZWZQcUZWOUlwS2FkU2hpci13OE9rWUpaM0ZhN2FjdUxlVGFCWkNPaWppWkVpQ3pFbl9uR2hvQTIzQWZWeFF4TDl4NlpyUQ?oc=5)
+
+---
+
+### [苦難と希望 102歳の響き ハンセン病回復者 北野貞晴さん 奈良で講演 中学生らとハーモニカ共演 ／大阪](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FV2hKYUtibWo2UWJFQmdGWlNWQ0FfdUhyQWgtNHp2YkJCRFdzcWozWjlCVEcwQndXN2lFWkhkMThNZ2NEVFcwYUJFakk4YVdWdlpZeUQxTE5KbXBCMElLbEg3emViWjhV?oc=5)
+
+2026-12-10
+
+出典: [毎日新聞](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FV2hKYUtibWo2UWJFQmdGWlNWQ0FfdUhyQWgtNHp2YkJCRFdzcWozWjlCVEcwQndXN2lFWkhkMThNZ2NEVFcwYUJFakk4YVdWdlpZeUQxTE5KbXBCMElLbEg3emViWjhV?oc=5)
+
+---
+
+### [ハンセン病家族補償認めず 養子縁組で熊本・沖縄２組](https://news.google.com/rss/articles/CBMib0FVX3lxTFA5QUczQ3hRMnI5VmRkeXdTZEw3MlFPLW9kTUh3VzRKVkh0aTZ5OS14T19KZkg0YlF6eWt5T2xxaEVla2FUVm1GT2t3N1BBTWk3OGw2TGFKcGF0eDdWU0VpV2FaWHBROGdMcGRSX2lvdw?oc=5)
+
+2026-12-10
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTFA5QUczQ3hRMnI5VmRkeXdTZEw3MlFPLW9kTUh3VzRKVkh0aTZ5OS14T19KZkg0YlF6eWt5T2xxaEVla2FUVm1GT2t3N1BBTWk3OGw2TGFKcGF0eDdWU0VpV2FaWHBROGdMcGRSX2lvdw?oc=5)
+
+---
+
+### [ハンセン病体験者の生き抜いた姿を書籍にして多くの人に伝えたい - クラウドファンディング](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XVVItTm9sSEJNdzE2VVI3WFVRN1ZKSFBxZzBUelBFVVBFOUczRHIwSUlNejFteFJ4bFpVN3FCb3lhS2lEODZjUTFFVQ?oc=5)
+
+2026-12-09
+
+出典: [クラウドファンディング - READYFOR](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XVVItTm9sSEJNdzE2VVI3WFVRN1ZKSFBxZzBUelBFVVBFOUczRHIwSUlNejFteFJ4bFpVN3FCb3lhS2lEODZjUTFFVQ?oc=5)
+
+---
+
+### [ハンセン病療養所の記録を四半世紀 写真に浮かぶ闘いの歴史や記憶 [岡山県]](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kUkk0OVlMcXRsS3pOc25pU0dsT1RtOE52RWNySkdZR09pVVpvRzhTS1YxRFVmSUdHcWxVWVA3WDhzMHVKdTJIMVdXVFNzWHhheU5LS1ZEM3VYemt5NVgtZ0FVRE84MUk?oc=5)
+
+2026-12-08
+
+出典: [朝日新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kUkk0OVlMcXRsS3pOc25pU0dsT1RtOE52RWNySkdZR09pVVpvRzhTS1YxRFVmSUdHcWxVWVA3WDhzMHVKdTJIMVdXVFNzWHhheU5LS1ZEM3VYemt5NVgtZ0FVRE84MUk?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責事項</strong>: 本ページのニュースはシステムが自動収集したものであり、研究上の参考情報にすぎず、医療アドバイスを構成するものではありません。
+</div>

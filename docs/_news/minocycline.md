@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Minocycline に関する健康ニュース。予測適応症 2 件。"
 permalink: /news/minocycline/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Minocycline 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Minocycline に関するニュースは？">
-<strong>Minocycline</strong> には現在 <strong>6 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
+<strong>Minocycline</strong> には現在 <strong>10 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,47 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/minocycline/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（6 件）
+## 関連ニュース（10 件）
+
+### [【30代前半の肌悩み】毛穴・ニキビケアの正解を皮膚科医が解説！](https://news.google.com/rss/articles/CBMiekFVX3lxTE1fb2NpNG9FTmt1d1ZpbVRIUDU2LS1LNWZ0d3RfZU5YdUFKUl9kdU9RbGEyeGRXejRXUXJtaFdfWE1DTEpPYnd4TFFlMnBIMmh1SEN6aEJEX3R6YjdNcmpxS19ncjgxSTN1amZuUnk0YnV0azJZTng3dHNn0gF_QVVfeXFMTUwwNFBuNVZ3WUc0Z2c4cjZTQThmc1d1R2RoakRGd1dDbi1fVmhYQXRyX1IwM29GbjRvUTNicWhkUWlsV2pjVmFESzhlbTZBeWQ3cEF0RElVWUZCaC1lekRobm5OLTdMclptRW9RWkY1Yk1iRk1ETm0wbk9OUzRWdw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
+
+出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiekFVX3lxTE1fb2NpNG9FTmt1d1ZpbVRIUDU2LS1LNWZ0d3RfZU5YdUFKUl9kdU9RbGEyeGRXejRXUXJtaFdfWE1DTEpPYnd4TFFlMnBIMmh1SEN6aEJEX3R6YjdNcmpxS19ncjgxSTN1amZuUnk0YnV0azJZTng3dHNn0gF_QVVfeXFMTUwwNFBuNVZ3WUc0Z2c4cjZTQThmc1d1R2RoakRGd1dDbi1fVmhYQXRyX1IwM29GbjRvUTNicWhkUWlsV2pjVmFESzhlbTZBeWQ3cEF0RElVWUZCaC1lekRobm5OLTdMclptRW9RWkY1Yk1iRk1ETm0wbk9OUzRWdw?oc=5)
+
+---
+
+### [めちゃくちゃでかいニキビできて激萎え / ‐ςera➹ Cas-](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9jUnZfSi1XZHZhMGpnSGNqX3dPZUpCVy1wSXpYYjFDTGZGWFVtR3RxcTJ5NF93TVBrOENR?oc=5)
+
+2026-12-11 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
+
+出典: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9jUnZfSi1XZHZhMGpnSGNqX3dPZUpCVy1wSXpYYjFDTGZGWFVtR3RxcTJ5NF93TVBrOENR?oc=5)
+
+---
+
+### [警告：肌の状態を悪化させたくない場合は、冬にニキビを夏と同じように治療しないでください。](https://news.google.com/rss/articles/CBMinAFBVV95cUxPODNUVC1WWEZLeUZqbm4tdkVnRVhCeU5aMEVhVXlMZGVsaE9HWGFISUV2cTg5WTYzYm9fRHpST1k3NkVUN29iRkNmeklQX2JTcV80MFF3WVAwbnpoODczZTNPdWpfZ00yR3hTMFp4Q3NPY1FLUDdDVXhmY19RZnZsY2FmOFZIdHlPZjJzU2ZPb2lNUU5lZVRjWmtiblQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPODNUVC1WWEZLeUZqbm4tdkVnRVhCeU5aMEVhVXlMZGVsaE9HWGFISUV2cTg5WTYzYm9fRHpST1k3NkVUN29iRkNmeklQX2JTcV80MFF3WVAwbnpoODczZTNPdWpfZ00yR3hTMFp4Q3NPY1FLUDdDVXhmY19RZnZsY2FmOFZIdHlPZjJzU2ZPb2lNUU5lZVRjWmtiblQ?oc=5)
+
+---
+
+### [「イタイイタイ？」ニキビパッチを“なでなで”してくれた我が子が尊すぎて、母の胸が苦しくなった日](https://news.google.com/rss/articles/CBMiS0FVX3lxTE83RmJpWVRXeWZFSEhaZ1U1c0NYT0tmUVpXX3dQOS1QQnVjQWdhNDlLV0R3RTgzT0NrTEJBd255TnBscXI0Q3Z2aF91Yw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
+
+出典: [文春オンライン](https://news.google.com/rss/articles/CBMiS0FVX3lxTE83RmJpWVRXeWZFSEhaZ1U1c0NYT0tmUVpXX3dQOS1QQnVjQWdhNDlLV0R3RTgzT0NrTEJBd255TnBscXI0Q3Z2aF91Yw?oc=5) · [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9kelRPTUx5bnJfR1I2ZU5FUmVCdE12LUFWMF9Ed0djU1F1cm51WUFqVmVlYTZFeUdYa1FJ?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QNTRTLS12M0ViX0dqMVUyOXhDX0RmQTh5emptbHNnZ0ZDUUo0MkdqUk5haEpMSkxGZTBRYUQxeUJrYWJaSXVuVlUyTDdFUEtsNXNHZ2EzazhEQ2RlT19V?oc=5)
+
+---
 
 ### [画像2 / 130＞【実話】1歳の娘が喘息性気管支炎で入院!?母は仕事を休めず親子のリアルな入院生活を描く【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kSGFPOUJKSXotZXF5c0RfZ1NMSmxhSFVubXZRZkxnajdDXzUyS3BJUEFFaWVmSC1OejJITDhlc0VqRkZ2d3JKc1NDbWZ0bENmUUZkT2lSajFmRVo0Q3BRMmtjNUY2X2FuX3VyWFV3?oc=5)
 

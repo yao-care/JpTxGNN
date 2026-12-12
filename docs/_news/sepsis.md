@@ -3,9 +3,9 @@ layout: default
 title: "敗血症 (sepsis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "敗血症 (sepsis) に関する健康ニュース。ニュース 4 件、関連医薬品 5 件。"
+description: "敗血症 (sepsis) に関する健康ニュース。ニュース 5 件、関連医薬品 5 件。"
 permalink: /news/sepsis/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-12
 ---
 
 # 敗血症 (sepsis) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="敗血症 (sepsis) に関するニュースは？">
-<strong>敗血症 (sepsis)</strong> には現在 <strong>4 件</strong>の関連ニュースと 5 件の関連医薬品があります。
+<strong>敗血症 (sepsis)</strong> には現在 <strong>5 件</strong>の関連ニュースと 5 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## 関連ニュース（4 件）
+## 関連ニュース（5 件）
+
+### [コロンビア大学のダニエル・グリフィン氏、PIT STOP試験を解説：病院前の敗血症抗菌薬は培養検出を減らすが死亡は減らさず - BigGo ファイナンス](https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5MkdCN1I3eWxOelBtUzhpZDdkMm9ZN3JPYVdkUlU5QWYzU0wxSHdQZDBmT0NTa2dFWl9rdW9fQWJHaVlEUlR2T2pzN2k4MkhpYXkybkwwR2RuQQ?oc=5)
+
+2026-12-11
+
+出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5MkdCN1I3eWxOelBtUzhpZDdkMm9ZN3JPYVdkUlU5QWYzU0wxSHdQZDBmT0NTa2dFWl9rdW9fQWJHaVlEUlR2T2pzN2k4MkhpYXkybkwwR2RuQQ?oc=5)
+
+---
 
 ### [その少女は数日間高熱が続き、劇症型心筋炎のため重篤な状態に陥っていた。](https://news.google.com/rss/articles/CBMihwFBVV95cUxOSlBqMnBiX0dFSHZDNk1QX2VJSlh6Vmdzc3ZJanVqRm9mbDVjUHJHZUIxaVRGdmJQWnZSbmd3N25VZm4tdUo0ekFUVmJRS1k2WGR5blE1Z0ZDMkYwUS1adDJZTWNubHZFdWVSRWRSOV9wZGh6bHdwYjFOTkRHY1VGY0I1X0trM1E?oc=5)
 

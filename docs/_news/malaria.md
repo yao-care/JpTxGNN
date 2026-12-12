@@ -3,9 +3,9 @@ layout: default
 title: "マラリア (malaria) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "マラリア (malaria) に関する健康ニュース。ニュース 10 件、関連医薬品 2 件。"
+description: "マラリア (malaria) に関する健康ニュース。ニュース 15 件、関連医薬品 2 件。"
 permalink: /news/malaria/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-12
 ---
 
 # マラリア (malaria) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="マラリア (malaria) に関するニュースは？">
-<strong>マラリア (malaria)</strong> には現在 <strong>10 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>マラリア (malaria)</strong> には現在 <strong>15 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,53 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## 関連ニュース（10 件）
+## 関連ニュース（15 件）
+
+### [ラムドン省はマラリアの予防と抑制に積極的に取り組んでいる。](https://news.google.com/rss/articles/CBMid0FVX3lxTE1sZHhLR3BQZndRYTVrc0VkaWlQN18zWDJvQW02R0EzZkFnNVpOTUdjNEU5VmNLUmlMYzVJeE1aS0JrNm9FRDU5cFhoc1JQN0dZNnJxaWdtcnRtb3JCNmJuQ01YY29rcUp3dzVZanJjVE00dEZFODJN?oc=5)
+
+2026-12-11
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE1sZHhLR3BQZndRYTVrc0VkaWlQN18zWDJvQW02R0EzZkFnNVpOTUdjNEU5VmNLUmlMYzVJeE1aS0JrNm9FRDU5cFhoc1JQN0dZNnJxaWdtcnRtb3JCNmJuQ01YY29rcUp3dzVZanJjVE00dEZFODJN?oc=5)
+
+---
+
+### [世界保健機関（WHO）は、マラリア対策における成果が覆されるリスクについて警告している。](https://news.google.com/rss/articles/CBMijwFBVV95cUxQRm0wRDBSSjNyOHJGZkcyQWx2WDRSdklydkxEUHNIdWRuUDR4T2JEVTZUUmZXQ2NEcmZMTjBjS0VDamoyMzVfREtqQmtfbEtPWGlaWDVIOW1wajhHcFhPTTRGSzk5WXduT0VBdlowQXlGRkNWUlRITzBzWW1YVlljdV9tbDNrSVhGSVlWek8ySQ?oc=5)
+
+2026-12-10
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxQRm0wRDBSSjNyOHJGZkcyQWx2WDRSdklydkxEUHNIdWRuUDR4T2JEVTZUUmZXQ2NEcmZMTjBjS0VDamoyMzVfREtqQmtfbEtPWGlaWDVIOW1wajhHcFhPTTRGSzk5WXduT0VBdlowQXlGRkNWUlRITzBzWW1YVlljdV9tbDNrSVhGSVlWek8ySQ?oc=5)
+
+---
+
+### [マラリア死者、25年は63.4万人に増加 資金難続く＝ＷＨＯ（ロイター）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1PVnRoUW5jd3g5NXd1aUt1bkVOT2FXb1JLVlVMaVJ2S0dNSkswSjRUNnNZUnRYNE9EdUMyNEEtdWl0cEJDNk04OFFiM193OHpVMmE0cU5PVXNKbVpJb1p5VlJldURCTmtNZWcxT3FhZUFYMGJqSkxCeWVITDk2MFU?oc=5)
+
+2026-12-10
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1PVnRoUW5jd3g5NXd1aUt1bkVOT2FXb1JLVlVMaVJ2S0dNSkswSjRUNnNZUnRYNE9EdUMyNEEtdWl0cEJDNk04OFFiM193OHpVMmE0cU5PVXNKbVpJb1p5VlJldURCTmtNZWcxT3FhZUFYMGJqSkxCeWVITDk2MFU?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPM3UwX3FIUXhmS2p0cnFfbld5VF9DbE1uYkxNYUllWlE2ZjlxOVl2WEppWEJlTTFGSmtEMTN2cXlLQXByblFuYnV6cGNWaHVET09BZG1ieHpIbS1WeXQ5YVc1YXNqai12eHQ5RVB2bXdTOG1Sc1VtTWx5dTFPUDFxN08xd1dlcnhfcU9ocHdB?oc=5) · [Reuters](https://news.google.com/rss/articles/CBMifkFVX3lxTE5WUzFQUWJYZjgwcmtlYkFTTkdjSjRzcldoc25mQmpKLXpFQV9aWDhyUjJqanZFVUFrVURCZFhBZFREUno3blo3eG1ZMmxlWUJGemZ1cGNjR3FaRlhQQzFBbUdBWTRqVzgwQUdBZ3JnRi1Ic2hxVGtIT1RSYm5sUQ?oc=5) · [ニューズウィーク日本版](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VSmZJYTd5MnU4dHVlN3dUdTJHdHRZTmp5QzhfNnZ0TkNtcFUzWGtrM3h3ZHdweWdyRjEtZ2d6U3NsOHFnWWZZNVQ4TGJLU1llam5kYkhDV1hvdw?oc=5)
+
+---
+
+### [【独自】精神疾患の日本兵に感染人体実験 蚊用意、マラリア発症](https://news.google.com/rss/articles/CBMifkFVX3lxTE15RWp2MWxHYjA2M0ZYZWNkZ3hQaE5nMzFzSjlXNmlFT0llWEJldncxRWVXNTYtNVUzTHJ3ZGd5bmNOVlktS0lwcGJ0cl9Fd0ZJb0NVUUlWc0lwaXJJLTVNTEhDTTFlZHNKbFowZUpfMXI3XzFRUUJobEJoY3JiQQ?oc=5)
+
+2026-12-08
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMifkFVX3lxTE15RWp2MWxHYjA2M0ZYZWNkZ3hQaE5nMzFzSjlXNmlFT0llWEJldncxRWVXNTYtNVUzTHJ3ZGd5bmNOVlktS0lwcGJ0cl9Fd0ZJb0NVUUlWc0lwaXJJLTVNTEhDTTFlZHNKbFowZUpfMXI3XzFRUUJobEJoY3JiQQ?oc=5)
+
+---
 
 ### [マラリアの症例数は、2025年と比較して96％減少するだろう。](https://news.google.com/rss/articles/CBMidkFVX3lxTE5KSjdaWjlJVG9KVlMxckJlaFFrNmMtZG1MdklxWFZBTElDRmJKcHE1eXdKUDFXeGJNQ29kM2NMUzBZczRUWE9RRkZ2Qml5bTZVcVR3ajFxWmpuVGVWSl9iV2tIWk82OTNvTFZGY2RMRzNtQWtSZHc?oc=5)
 
 2026-12-08
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMidkFVX3lxTE5KSjdaWjlJVG9KVlMxckJlaFFrNmMtZG1MdklxWFZBTElDRmJKcHE1eXdKUDFXeGJNQ29kM2NMUzBZczRUWE9RRkZ2Qml5bTZVcVR3ajFxWmpuVGVWSl9iV2tIWk82OTNvTFZGY2RMRzNtQWtSZHc?oc=5)
+
+---
+
+### [長崎大マラリア研究が最優秀プロジェクトに 国際機関評価 長時間の予防が期待できる新薬候補を研究（長崎新聞）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5HUVhCNWpMMHNEdEhKSm9TYU1ZY2Qya0xPVjdQOUU4c3A1MmNmRW5ZbmJiTjdoVlA0aWZaNmNzOTZfeWtXMkpzVmwxMkROR1FXZVdiM0d1bzh5Q0VCekJUVEpGenJLeGJOX0NhcDR0WWNIdmhSS2daQlBJOUc1S0U?oc=5)
+
+2026-12-06
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5HUVhCNWpMMHNEdEhKSm9TYU1ZY2Qya0xPVjdQOUU4c3A1MmNmRW5ZbmJiTjdoVlA0aWZaNmNzOTZfeWtXMkpzVmwxMkROR1FXZVdiM0d1bzh5Q0VCekJUVEpGenJLeGJOX0NhcDR0WWNIdmhSS2daQlBJOUc1S0U?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "大腸がん (colonic neoplasm) に関する健康ニュース。ニュース 50 件、関連医薬品 2 件。"
 permalink: /news/colonic-neoplasm/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # 大腸がん (colonic neoplasm) 関連ニュース
@@ -33,6 +33,14 @@ last_modified_at: 2026-12-11
 
 ## 関連ニュース（50 件）
 
+### [Cartography CEOケビン・パーカー氏、腫瘍学は標的あたり10薬剤で新規標的が不足——Keytrudaが届かない大腸がんの95%を対象にLY6G6Dから着手 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zMnRmWWlBZGxXVmFaT0J0My1DTVlMSUM5OS1GR0tCV0NfQm4zVVZXb1VBRk1HbHVma0ItWklXQU5vNjNVRG8zekp2M2thOHQ5aTFpWG83Rm9Mdw?oc=5)
+
+2026-12-12
+
+出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zMnRmWWlBZGxXVmFaT0J0My1DTVlMSUM5OS1GR0tCV0NfQm4zVVZXb1VBRk1HbHVma0ItWklXQU5vNjNVRG8zekp2M2thOHQ5aTFpWG83Rm9Mdw?oc=5)
+
+---
+
 ### [大腸がん：症状が出るまで待たずに検査を受けましょう。](https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ01QenQ4bmRjdlJtR2V4SllkQm4tYjZub0xCVVJ4blBVcnd2eldfQzM0RHpoODl5ZEEtU1VoVS0ydTF4M05rdlZRbW83VndFTDRQZTZEOGRaNTZFOUNBbEx5M3l1ZDFBRV9NZTNwQ2tnZjNoM04yYjROczJ5X3BtTzV5NTRZcUJUSWdMbg?oc=5)
 
 2026-12-11
@@ -46,6 +54,14 @@ last_modified_at: 2026-12-11
 2026-12-11
 
 出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTFBCLTJKRjB4SDZWb2tkMm40c1k1eXo1bHhYdEtZVVNkd1NFdXBMSTVqYml5YzhHNlcwQmJ4M055cFRxR1V3anhqLUNhSnpESFpkOXZuZnM1aTBkT0FjUVBnbEJTMFBvSXZ3ZHc?oc=5)
+
+---
+
+### [日本人の大腸がんの半数は腸内細菌の感染症！？という驚きの報告、親のリスクが子に伝わるのはこのせいかも…ではどんな対策がある？（読売新聞（ヨミドクター））](https://news.google.com/rss/articles/CBMif0FVX3lxTE5TbDI4aU4tdjl2ajJTajVTelQtTW9mdTFGcjlRdWdvS1lpTDZVSUpydy1tbDdLcUJfMkhTLWc3M2NDdV93MG44ci1zbTYzX0NHTC1IN0JjS1JRbjdtZzlMYzdOM25VNTE2aFM3YjBiTlVkcUUzVmJ3OWRLS1RoY1E?oc=5)
+
+2026-12-11
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5TbDI4aU4tdjl2ajJTajVTelQtTW9mdTFGcjlRdWdvS1lpTDZVSUpydy1tbDdLcUJfMkhTLWc3M2NDdV93MG44ci1zbTYzX0NHTC1IN0JjS1JRbjdtZzlMYzdOM25VNTE2aFM3YjBiTlVkcUUzVmJ3OWRLS1RoY1E?oc=5)
 
 ---
 
@@ -102,6 +118,14 @@ last_modified_at: 2026-12-11
 2026-12-08
 
 出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xWmZQckwxYWRCX3Y5bUNCc0wxR2NqYWcwb3Z3TURDOXpJV3YxY25FbkU2ZjMxbEN3ek4tSG1pZVUxOGs5a25oYU4tUjJYdjI3WXhr?oc=5)
+
+---
+
+### [【健康診断】「便潜血が陰性」でも大腸がんに？ 予防に役立つ食生活＆大腸カメラを受けるべき目安 医師に聞く（オトナンサー）](https://news.google.com/rss/articles/CBMif0FVX3lxTE91ck1oM3JJRzJHR05NZWtGWUdQSWNDRkk1eVpuMWgyc190cHRodU1nYVJTMHNtZlJUUzZmX3AzUVpEMTFwN3BxeUNDa0p3TXdmWnhFNzBGR1NLd09OdnN2VmwxT0NuVW9OZkxyMENQc0dUWTlZaGxCemdTYTNFS0U?oc=5)
+
+2026-12-08
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE91ck1oM3JJRzJHR05NZWtGWUdQSWNDRkk1eVpuMWgyc190cHRodU1nYVJTMHNtZlJUUzZmX3AzUVpEMTFwN3BxeUNDa0p3TXdmWnhFNzBGR1NLd09OdnN2VmwxT0NuVW9OZkxyMENQc0dUWTlZaGxCemdTYTNFS0U?oc=5)
 
 ---
 
@@ -406,30 +430,6 @@ last_modified_at: 2026-12-11
 2026-11-22
 
 出典: [福祉新聞Web](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lTkM2MmFhT0tiMURfSTJDbGRzV01HRzRxVXpZMmNOOXBSODUtWUVXY2dvbnRZRUlVa2EyZ0drdW1CM0xjTzhQZ0p4elRkMmJ6QXpN?oc=5)
-
----
-
-### [ロシアが結腸直腸がん治療用ワクチンの臨床試験を開始した。](https://news.google.com/rss/articles/CBMimwFBVV95cUxPUWhySndjMjZtRzZGT1UwNmgxcUtPTHgzRElscm9mbGViSFdpWHR6dEZycTFXY1J5eU9ObFJjYVpaemkyUGRmM19yaE55V01BZVQyUUQwcEFkLVdOakI5a1JHUUpSX3lnM3ktVE1zU19RQlFzZ2dMRXd0ZC1QSHN6TWl6U3VDM3BxbXFLTVJFcnNLNGNzNGV1bTVoMA?oc=5)
-
-2026-11-21
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxPUWhySndjMjZtRzZGT1UwNmgxcUtPTHgzRElscm9mbGViSFdpWHR6dEZycTFXY1J5eU9ObFJjYVpaemkyUGRmM19yaE55V01BZVQyUUQwcEFkLVdOakI5a1JHUUpSX3lnM3ktVE1zU19RQlFzZ2dMRXd0ZC1QSHN6TWl6U3VDM3BxbXFLTVJFcnNLNGNzNGV1bTVoMA?oc=5)
-
----
-
-### [欧米化した食生活では説明できない「若年発症大腸がん」増加の事実 最新研究から判明「がんを引き起こす腸内細菌」と「抗生物質過剰使用」の危険性](https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5RWtkLTQ4Nm1lS05mWGpkaS0tYlBlQ01YbHVCUm1HMmRJYzZCNVFrcE85ck5IazVMXzZ3Vk41S0tCRGR1VHJnZ1FBV1hDT1Zj?oc=5)
-
-2026-11-20
-
-出典: [新潮QUE](https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5RWtkLTQ4Nm1lS05mWGpkaS0tYlBlQ01YbHVCUm1HMmRJYzZCNVFrcE85ck5IazVMXzZ3Vk41S0tCRGR1VHJnZ1FBV1hDT1Zj?oc=5)
-
----
-
-### [大腸がん：医師たちがこの予期せぬ要因に注目。](https://news.google.com/rss/articles/CBMikAFBVV95cUxNWmFsTUtmMDJnWWtXSHZKeTYxN185WVZWRTgwa0lzWXh6RUFtMDBhSi1fMm93T1hhcUVQa0p5OFQ3aXRTRDZHUEJPcDl4M3lRY3hIV2Q3VlpRT0kyZHFiMnduUllOWXNCTjdPWnNBNzVCQ3hWZEVCdU1ZcVNYOHRneWl3SXRMb0dHc2lPRG5mTDg?oc=5)
-
-2026-11-19
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxNWmFsTUtmMDJnWWtXSHZKeTYxN185WVZWRTgwa0lzWXh6RUFtMDBhSi1fMm93T1hhcUVQa0p5OFQ3aXRTRDZHUEJPcDl4M3lRY3hIV2Q3VlpRT0kyZHFiMnduUllOWXNCTjdPWnNBNzVCQ3hWZEVCdU1ZcVNYOHRneWl3SXRMb0dHc2lPRG5mTDg?oc=5)
 
 ---
 

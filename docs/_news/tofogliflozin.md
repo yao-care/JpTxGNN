@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Tofogliflozin に関する健康ニュース。予測適応症 8 件。"
 permalink: /news/tofogliflozin/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Tofogliflozin 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Tofogliflozin に関するニュースは？">
-<strong>Tofogliflozin</strong> には現在 <strong>39 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
+<strong>Tofogliflozin</strong> には現在 <strong>40 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/tofogliflozin/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（39 件）
+## 関連ニュース（40 件）
+
+### [なぜ血糖値は冬に悪化しがちなのか？ 知っておきたい糖尿病治療の現在地](https://news.google.com/rss/articles/CBMiggFBVV95cUxNcF9DbVg2WFBzbjVuRnctNFFvT0NWMDRWVk1iOUhxbTZZZVJTNnFQc3phRDh1b2ZNOW5MZ2Z4OU85X3c3NkxiOGRWZVpiQ3poWGMyanRiZFFGWnlrenBoX3phQ1RnLVhZU2VsOWpEdnhDd2VhejRlcTY1dTg3SHZjNGFB0gGHAUFVX3lxTE1RWlF3dHV3X2tpQmU3UXBsOE1aRUxLQjh0bEstOFJka0JYbkRLWjFkVFRZdW1ZbnNyY3BJdXRFcS11MmY2dTRoNjNxLTMtV2FsVkdWalVtZmdZZjZOSnk5ZG5hSHRuUU5tZVR3MFNsbnBjZGVaSjdaNi1WOFlYcWFnejZoR08xOA?oc=5)
+
+2026-12-12 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiggFBVV95cUxNcF9DbVg2WFBzbjVuRnctNFFvT0NWMDRWVk1iOUhxbTZZZVJTNnFQc3phRDh1b2ZNOW5MZ2Z4OU85X3c3NkxiOGRWZVpiQ3poWGMyanRiZFFGWnlrenBoX3phQ1RnLVhZU2VsOWpEdnhDd2VhejRlcTY1dTg3SHZjNGFB0gGHAUFVX3lxTE1RWlF3dHV3X2tpQmU3UXBsOE1aRUxLQjh0bEstOFJka0JYbkRLWjFkVFRZdW1ZbnNyY3BJdXRFcS11MmY2dTRoNjNxLTMtV2FsVkdWalVtZmdZZjZOSnk5ZG5hSHRuUU5tZVR3MFNsbnBjZGVaSjdaNi1WOFlYcWFnejZoR08xOA?oc=5)
+
+---
 
 ### [「チョコレート」は糖尿病でも食べていい？血糖値を上げにくい“選び方”とは (2026年12月11日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oYW5wUWNrTkFUcEU2eTdtcnNjSTNDVVpmYnFfMXVWZkNDNk1VQWJTbzBfZ3NjT0F4dXhYUFJSQnNOTXlQV3BncXRnRzhVaGlyYXIybWh5NFRWZ2M5cWc?oc=5)
 

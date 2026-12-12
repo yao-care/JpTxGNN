@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Pembrolizumab に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/pembrolizumab/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Pembrolizumab 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Pembrolizumab に関するニュースは？">
-<strong>Pembrolizumab</strong> には現在 <strong>30 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>Pembrolizumab</strong> には現在 <strong>31 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/pembrolizumab/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（30 件）
+## 関連ニュース（31 件）
 
 ### [抗がん剤「タレトレクチニブ」 英国で非小細胞肺がんに対する単剤療法での販売承認取得 エーザイ](https://news.google.com/rss/articles/CBMi2gJBVV95cUxNa1ZSUEM3aThYWEFXTFdYOWNzZEVWcnNVVGxnNk83cm5zanBwbzluNW1PdXlST3A2RVlqOWQtVjBvdjJ1dUdydlEtU1VfRklfT0FYV0JxaGxaWV9LYUplbWk5NnZRdXlEbEN4b1hvNkRjT1Jra0VtUUc1a3ltQVVDUnJCSzdVeUVjTEVleWduamJ6bmFydFNlTVBKN25mdXcxMkt0OU5vNjJGM0V4bnRMck1URlZySjB0LVZGdlZfLXczZl9kTC1salc4RTQ2NmlBcFAwaXVvV2lnSkhydVIySG1zN3JDQ2R0V25IRDJrUHF3S181Yy1FcHBhbkJhYVMyc2VkeTh1V1N5QzRWaFdPVW9JU09uSlJNdi16Vlc2SFBVMUR6MldzWktrWHc5TjgtVjFHcVpCdm9pQkd1WHEzQlhFVGZMeE5ReTRvUGQ0RHJITXdwSk00UGJR?oc=5)
 
@@ -110,6 +110,16 @@ last_modified_at: 2026-12-11
 <span class="news-basis">対応：「皮膚がん」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPaFU5aDJnZFFFYzlNcFhQUjFRakhkN2dWSGsxdnQyVUQ2ZkN5TlBCUmdXeUNCalFsUkpHSkozMVVFLTdOM0hJVUZpOTdaSXlONkxSd09WdmtiZldnbmV2dkNfQzdwS3pHSHJkQ1hfeldXR1JvTE40NEJjYjRpbG51bktGcjFQUGJScE5pOHJLUkdndFpYRjFj?oc=5)
+
+---
+
+### [NVIDIAフアンCEOの黒ずんだ爪、体調不良説広がる…皮膚がんの懸念まで](https://news.google.com/rss/articles/CBMigwFBVV95cUxOVGtkN1FTRnI1OTdybUZlQmo1UXYyNng1cnF2NHNocUJGMzJxbGtCNXE3Ykl1c0d0ZGNjLVNPanRSa0tZUjJKa190dm15N2VrblZncmRGZENORmhfeHNwRkV3QzJZdnFLODItZjdSOEFweDU4T2ktbzJMRGgxYTk5eEZOY9IBfEFVX3lxTE9fR0pLUjNmTS14MHh1X0pfLWVkbEVPc3NmWlBpTWtIUklUTGVNLUloVkxnQjlMQ0x2X2wxZmdZZzhBTThYYWFnNVBuc1kya2ZwN014YzJubHlDNENUUUpFTDJ6Tk9EYW9FcDlqYjNEbUI3alFvcldXRFlsT2U?oc=5)
+
+2026-12-08 <span class="news-indication-tag">皮膚がん</span>
+
+<span class="news-basis">対応：「皮膚がん」→ 既存の適応症</span>
+
+出典: [朝鮮日報](https://news.google.com/rss/articles/CBMigwFBVV95cUxOVGtkN1FTRnI1OTdybUZlQmo1UXYyNng1cnF2NHNocUJGMzJxbGtCNXE3Ykl1c0d0ZGNjLVNPanRSa0tZUjJKa190dm15N2VrblZncmRGZENORmhfeHNwRkV3QzJZdnFLODItZjdSOEFweDU4T2ktbzJMRGgxYTk5eEZOY9IBfEFVX3lxTE9fR0pLUjNmTS14MHh1X0pfLWVkbEVPc3NmWlBpTWtIUklUTGVNLUloVkxnQjlMQ0x2X2wxZmdZZzhBTThYYWFnNVBuc1kya2ZwN014YzJubHlDNENUUUpFTDJ6Tk9EYW9FcDlqYjNEbUI3alFvcldXRFlsT2U?oc=5)
 
 ---
 

@@ -1,0 +1,47 @@
+---
+layout: default
+title: "結核 (tuberculosis) 関連ニュース"
+parent: 健康ニュース
+nav_exclude: true
+description: "結核 (tuberculosis) に関する健康ニュース。ニュース 1 件、関連医薬品 2 件。"
+permalink: /news/tuberculosis/
+last_modified_at: 2026-12-12
+---
+
+# 結核 (tuberculosis) 関連ニュース
+
+[← ニュース一覧に戻る]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="結核 (tuberculosis) に関するニュースは？">
+<strong>結核 (tuberculosis)</strong> には現在 <strong>1 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+</p>
+
+<div class="key-takeaway">
+このページは「結核」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+</div>
+
+<div class="related-drugs-card">
+<strong>既存の適応症にこの疾患が記載されている医薬品</strong>
+<p>以下の医薬品の既存の適応症の記載にこの疾患が含まれます。これは既存の用途で、予測ではありません：</p>
+<ul>
+<li><a href="{{ '/drugs/clarithromycin/' | relative_url }}">クラリス錠５０小児用　５０ｍｇ（選）</a></li>
+<li><a href="{{ '/drugs/dextromethorphan/' | relative_url }}">デキストロメトルファン臭化水素酸塩細粒１０％「ツルハラ」</a></li>
+</ul>
+</div>
+
+## 関連ニュース（1 件）
+
+### [長引くせきに要注意「過去の病気ではない結核」 20年以上たってから再発するケースも 健康カフェ（305）（産経新聞）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9naDdtQVFydHdlOW50TVRwc2dKVHZBUzUwbHRjeENIT09NdXBKV01aS3JfX01scUdfQlZLVkxTNi10b0psWjNveFl3RHRJTGpkYTNXNG9ndC1YVnNuQk5OaGljZUtleEE2YUhvVEFPZDFqN1BLbi10cXk4Z0V6LWs?oc=5)
+
+2026-12-11
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9naDdtQVFydHdlOW50TVRwc2dKVHZBUzUwbHRjeENIT09NdXBKV01aS3JfX01scUdfQlZLVkxTNi10b0psWjNveFl3RHRJTGpkYTNXNG9ndC1YVnNuQk5OaGljZUtleEE2YUhvVEFPZDFqN1BLbi10cXk4Z0V6LWs?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責事項</strong>: 本ページのニュースはシステムが自動収集したものであり、研究上の参考情報にすぎず、医療アドバイスを構成するものではありません。
+</div>

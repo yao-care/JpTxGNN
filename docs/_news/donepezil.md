@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Donepezil に関する健康ニュース。予測適応症 8 件。"
 permalink: /news/donepezil/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-12
 ---
 
 # Donepezil 関連ニュース
@@ -44,7 +44,7 @@ last_modified_at: 2026-12-04
 
 ### [（写真）86歳で亡くなったパトリック・スチュワートさん、アルツハイマー病とレビー小体型認知症を患っていた](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4ZWczRjEwc0QzVHJKU21NUlZENEVvWW9LQ0NDeWI1TkZiUTNwUzhvSDhpblJtMDBjZkdnU2t3NXV6Y2RRU0xqbFlxcnZhU0M2MkV5RDlDVQ?oc=5)
 
-2026-12-02 <span class="news-indication-tag">アルツハイマー病</span> <span class="news-indication-tag">レビー小体型認知症</span>
+2026-12-05 <span class="news-indication-tag">アルツハイマー病</span> <span class="news-indication-tag">レビー小体型認知症</span>
 
 <span class="news-basis">対応：「レビー小体型認知症」→ 既存の適応症</span>
 
