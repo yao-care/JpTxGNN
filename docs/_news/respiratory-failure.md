@@ -3,7 +3,7 @@ layout: default
 title: "呼吸不全 (respiratory failure) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "呼吸不全 (respiratory failure) に関する健康ニュース。ニュース 7 件、関連医薬品 1 件。"
+description: "呼吸不全 (respiratory failure) に関する健康ニュース。ニュース 8 件、関連医薬品 1 件。"
 permalink: /news/respiratory-failure/
 last_modified_at: 2026-12-12
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="呼吸不全 (respiratory failure) に関するニュースは？">
-<strong>呼吸不全 (respiratory failure)</strong> には現在 <strong>7 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>呼吸不全 (respiratory failure)</strong> には現在 <strong>8 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## 関連ニュース（7 件）
+## 関連ニュース（8 件）
 
 ### [インフルエンザA型感染後2日目に急性呼吸不全を発症。](https://news.google.com/rss/articles/CBMibkFVX3lxTE13eTFPRW1VMjZJb01ib1pYVmN0NllBazdncU42WFNRLVFZMUcxeHNUenBxM2VCQk10S2szWVNMZFMtWWNMN1E5czZMcVRQOEtLRHBpdDhhcmZ5SllaTDBXOWJONWhRUV9QaU9tZTlB?oc=5)
 
 2026-12-11
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMibkFVX3lxTE13eTFPRW1VMjZJb01ib1pYVmN0NllBazdncU42WFNRLVFZMUcxeHNUenBxM2VCQk10S2szWVNMZFMtWWNMN1E5czZMcVRQOEtLRHBpdDhhcmZ5SllaTDBXOWJONWhRUV9QaU9tZTlB?oc=5)
+
+---
+
+### [わずか2日間でA型インフルエンザに感染、女性は重度の呼吸不全、心不全](https://news.google.com/rss/articles/CBMiogFBVV95cUxPSU9lMlhVdGZPdGg5c3dHY3ZjZkgwYTc4SGlZSExOSDhBTXFwY0FnZVctTG45ZHJXSi1LLVRkRnRrZ0cwdU5jN25mSVp0QzBDd1JWUWlkTVMwRmtXc2E3ZDBCNkFCVEl4LTJvNjI4anAxNFB5WlhESmZNQTJrTzBGZW9GOENPVGxrMlphUjJ4eWNNRnphTEUtZW15S052TTExblE?oc=5)
+
+2026-12-10
+
+出典: [Laodong.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxPSU9lMlhVdGZPdGg5c3dHY3ZjZkgwYTc4SGlZSExOSDhBTXFwY0FnZVctTG45ZHJXSi1LLVRkRnRrZ0cwdU5jN25mSVp0QzBDd1JWUWlkTVMwRmtXc2E3ZDBCNkFCVEl4LTJvNjI4anAxNFB5WlhESmZNQTJrTzBGZW9GOENPVGxrMlphUjJ4eWNNRnphTEUtZW15S052TTExblE?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Sulpiride に関するニュースは？">
-<strong>Sulpiride</strong> には現在 <strong>29 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>Sulpiride</strong> には現在 <strong>32 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/sulpiride/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（29 件）
+## 関連ニュース（32 件）
 
 ### [「体の中に時限爆弾が」河本準一が明かす3度め「膵炎」からの復帰…パニック障害、うつ病でも「光は見えている」未来日記を書かなくなった理由とは](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MVG1kYlJjMW9SM3A3TWVTVW4tQ1lCN19JX0RTamU2dWJsQmZCMHdKendvT1o1N28tX29yR1JnZ3czYjdOZzBFSVBVZHpoSE5sX0lZbVQtcDBjQnZhUHlOQ2lPaFQ?oc=5)
 
@@ -60,6 +60,26 @@ last_modified_at: 2026-12-12
 <span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYTk1Y1J0QTJYcm4tbjlrNHJ2eDJVaEhEZXotYUZBWXRSb09ISVQtUmVrOHhReVVUZ0hXRFQxaG9QdkJfbWtKcURHOHJnc1kxZTlIVFhiRjg2aktockh1cDZNUzJQU2g2RUE1UEhWS2lsVGZFYTBHX19RanV6NF9idGJiT1RGN2pNRVpF?oc=5)
+
+---
+
+### [開発中の統合失調症治療薬「ウロタロント」 P3試験で主要評価項目・副次評価項目未達 大塚製薬](https://news.google.com/rss/articles/CBMi3AJBVV95cUxObVhjdW5LQ1YyTGtVTGN5dEQ4cTdybzRPVjhxdkg1Mzd6eUpqaVZ4bGJpQVB6aUdkZFZuZ2swMDA3cVFBSTF3ZU1nM0VxY19ZcUc4OWVLV2xfdWs3NlJXQzJYTWdhY1N2TldsRDlwbXJZT0RCRFpfLUI1NjhMeGwyRC05U0QyYzNSLVFEZnJ6WUROaE94aTFhRm83QU9TcTBvZlplRWw4ZUtYd0g3Z1Y1d2dfb2dqVV9UTXJyd2xaLU85Qm15TDZDTndpZHhPWFpodFhYSko2NkpHSVZsdDRFOEF0TWNycDYxR3ZJQi1uNVAwNlQ4WXJMUXRBczlwdVN5TUE3NEdsMnBGOUxDbWNGNERrc0JMWmlGbmwtTUdRbnUxS3FTTW1CQ0RDcHZKS0xwLThKR2w2cWpQbi1BcDNRV2RhbTlFX09OdWhEZGJ5elZLQlVtM2VESnhhcHg?oc=5)
+
+2026-12-11 <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
+
+出典: [医薬通信社](https://news.google.com/rss/articles/CBMi3AJBVV95cUxObVhjdW5LQ1YyTGtVTGN5dEQ4cTdybzRPVjhxdkg1Mzd6eUpqaVZ4bGJpQVB6aUdkZFZuZ2swMDA3cVFBSTF3ZU1nM0VxY19ZcUc4OWVLV2xfdWs3NlJXQzJYTWdhY1N2TldsRDlwbXJZT0RCRFpfLUI1NjhMeGwyRC05U0QyYzNSLVFEZnJ6WUROaE94aTFhRm83QU9TcTBvZlplRWw4ZUtYd0g3Z1Y1d2dfb2dqVV9UTXJyd2xaLU85Qm15TDZDTndpZHhPWFpodFhYSko2NkpHSVZsdDRFOEF0TWNycDYxR3ZJQi1uNVAwNlQ4WXJMUXRBczlwdVN5TUE3NEdsMnBGOUxDbWNGNERrc0JMWmlGbmwtTUdRbnUxS3FTTW1CQ0RDcHZKS0xwLThKR2w2cWpQbi1BcDNRV2RhbTlFX09OdWhEZGJ5elZLQlVtM2VESnhhcHg?oc=5)
+
+---
+
+### [大塚製薬のウロタロント、統合失調症のフェーズ3試験で主要・副次評価項目未達](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qLUVwZUVhLTFUSXhGcWgtelRGb0NlR01ZZDBHUHJuUWZQMDFEejBNY0x5VXFOOFFOdnVfQXN3eE1LQW5Ud0ZwSTNDTFpOZkROaW1Wd0I4TFNrR19rTHZV?oc=5)
+
+2026-12-11 <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qLUVwZUVhLTFUSXhGcWgtelRGb0NlR01ZZDBHUHJuUWZQMDFEejBNY0x5VXFOOFFOdnVfQXN3eE1LQW5Ud0ZwSTNDTFpOZkROaW1Wd0I4TFNrR19rTHZV?oc=5) · [Infoseek](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tclVUdEZxQmVFbFZYTHlBVXA1Unh6eF9EVWRfZ2tMbGtTX3RfUHM4NWpKOUl6NXVtRFIwbjB0XzdQS0tpWVZGblZzemZRWUlOSEtOcnhVMnF3MGotSU1z0gFkQVVfeXFMTmpoZTY3VE1sdUdiN0tEQ2VqbG5lUVBhRnFlSDh1VFIwLUQ0MFRhYVloSTk0SGF4cTJjUktsaG5WQkwxRm80ZTdCcUxobVNnSWhCRWFoTVJ4eUZnSmcxRUljdm15TQ?oc=5)
 
 ---
 
@@ -133,6 +153,16 @@ last_modified_at: 2026-12-12
 
 ---
 
+### [カン・ミヨン♥ファン・バウル、パニック障害・うつ病を並んで告白…「不安で目も閉じられない」](https://news.google.com/rss/articles/CBMid0FVX3lxTE1GSW5NVU80ZlhnTmdRZlI0MjZtMzJEY2RvbFFHT2hIclNvTy1GUXJURVVkUTcwcjdKYmpLZ1lzcGRHcUd5c0JqWkhfNjRlX1FNRTNmMHRJOGNKU0xINnpGZkhuSWUwUVUwUEkwdWJkRkpYMjRyZl9Z?oc=5)
+
+2026-12-08 <span class="news-indication-tag">うつ病</span> <span class="news-indication-tag">パニック障害</span>
+
+<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
+
+出典: [스타뉴스](https://news.google.com/rss/articles/CBMid0FVX3lxTE1GSW5NVU80ZlhnTmdRZlI0MjZtMzJEY2RvbFFHT2hIclNvTy1GUXJURVVkUTcwcjdKYmpLZ1lzcGRHcUd5c0JqWkhfNjRlX1FNRTNmMHRJOGNKU0xINnpGZkhuSWUwUVUwUEkwdWJkRkpYMjRyZl9Z?oc=5)
+
+---
+
 ### [Thought Leaders総説：髄液中のエネルギー代謝酵素と投与2週時点の治療反応を組み合わせ、治療抵抗性統合失調症の早期把握をめざす](https://news.google.com/rss/articles/CBMidEFVX3lxTE9XNjlfeUkzMDA2eElnbnZqN3hldnc3UlpmV09BbWxKZGROTlVnT3JqTWlYQjFZaFRpRWNuZndpVl9na0o1NWxTZFNQamdtYXNBaWR2QkxzZEtmVnFlMkM5NFpqVHpnRzNDVlZOOFp6Y0ZBNGVV?oc=5)
 
 2026-12-08 <span class="news-indication-tag">統合失調症</span>
@@ -153,13 +183,13 @@ last_modified_at: 2026-12-12
 
 ---
 
-### [【画像】「十二指腸潰瘍」の『原因』は5つの習慣！粘膜を弱める“あの身近な薬”とは？ 1/2](https://news.google.com/rss/articles/CBMifEFVX3lxTE1FOUU2TVZkd1pFMzZQVVRxVUJTMnphWW9oVTNUdEd6VUYyY044TjZuaDNqUlR4ODJZM3dhLWJRcm1UTG13TE9LWk5RNmpsemkxcDVwVUdEblk2bTY1X05HTGpSSnNjZWhEbldkRDVjek5PTXhkNndoWkFZdmo?oc=5)
+### [「十二指腸潰瘍」の『原因』は5つの習慣！粘膜を弱める“あの身近な薬”とは？ (2026年12月7日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBbkExRTk1QUZKY1VnLVQtTGVsMXJndkR3THdJa2cwTzZHM056OF9DRGFOUUk1M0ZoMi12MW9pQUVVdXRTbF9NNUxwdUE3ZEVNNzBOMzdIdmc2RGxjVHc?oc=5)
 
-2026-12-07 <span class="news-indication-tag">十二指腸潰瘍</span>
+2026-12-06 <span class="news-indication-tag">十二指腸潰瘍</span>
 
 <span class="news-basis">対応：「十二指腸潰瘍」→ 既存の適応症</span>
 
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE1FOUU2TVZkd1pFMzZQVVRxVUJTMnphWW9oVTNUdEd6VUYyY044TjZuaDNqUlR4ODJZM3dhLWJRcm1UTG13TE9LWk5RNmpsemkxcDVwVUdEblk2bTY1X05HTGpSSnNjZWhEbldkRDVjek5PTXhkNndoWkFZdmo?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBbkExRTk1QUZKY1VnLVQtTGVsMXJndkR3THdJa2cwTzZHM056OF9DRGFOUUk1M0ZoMi12MW9pQUVVdXRTbF9NNUxwdUE3ZEVNNzBOMzdIdmc2RGxjVHc?oc=5)
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBbkExRTk1QUZKY1VnLVQtTGVsMXJndkR3THdJa2cwTzZHM056OF9DRGFOUUk1M0ZoMi12MW9pQUVVdXRTbF9NNUxwdUE3ZEVNNzBOMzdIdmc2RGxjVHc?oc=5)
 
 ---
 

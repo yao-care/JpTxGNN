@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "プリンペラン錠５　５ｍｇ（選） に関する健康ニュース。予測適応症 2 件。"
 permalink: /news/metoclopramide/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-12
 ---
 
 # プリンペラン錠５　５ｍｇ（選） 関連ニュース
@@ -36,23 +36,13 @@ last_modified_at: 2026-12-07
 
 ## 関連ニュース（9 件）
 
-### [【画像】「十二指腸潰瘍」の『原因』は5つの習慣！粘膜を弱める“あの身近な薬”とは？ 1/2](https://news.google.com/rss/articles/CBMifEFVX3lxTE1FOUU2TVZkd1pFMzZQVVRxVUJTMnphWW9oVTNUdEd6VUYyY044TjZuaDNqUlR4ODJZM3dhLWJRcm1UTG13TE9LWk5RNmpsemkxcDVwVUdEblk2bTY1X05HTGpSSnNjZWhEbldkRDVjek5PTXhkNndoWkFZdmo?oc=5)
-
-2026-12-07 <span class="news-indication-tag">十二指腸潰瘍</span>
-
-<span class="news-basis">対応：「十二指腸潰瘍」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE1FOUU2TVZkd1pFMzZQVVRxVUJTMnphWW9oVTNUdEd6VUYyY044TjZuaDNqUlR4ODJZM3dhLWJRcm1UTG13TE9LWk5RNmpsemkxcDVwVUdEblk2bTY1X05HTGpSSnNjZWhEbldkRDVjek5PTXhkNndoWkFZdmo?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBbkExRTk1QUZKY1VnLVQtTGVsMXJndkR3THdJa2cwTzZHM056OF9DRGFOUUk1M0ZoMi12MW9pQUVVdXRTbF9NNUxwdUE3ZEVNNzBOMzdIdmc2RGxjVHc?oc=5)
-
----
-
-### [「十二指腸潰瘍」の主な『原因』2つ！胃酸過多を招く“5つの要因”としくみを解説 (2026年12月6日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTSUg4R3VlTGYxVnB3aXFLT3RNakp5c1JQOUJuemhJejliRGNnZUVXSGpxTENFLWNZa2pld0xOdVhTZGc0MmJwcE9LZ1drRl9uY0FJUWphckpZWmhuVWc?oc=5)
+### [「十二指腸潰瘍」の『原因』は5つの習慣！粘膜を弱める“あの身近な薬”とは？ (2026年12月7日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBbkExRTk1QUZKY1VnLVQtTGVsMXJndkR3THdJa2cwTzZHM056OF9DRGFOUUk1M0ZoMi12MW9pQUVVdXRTbF9NNUxwdUE3ZEVNNzBOMzdIdmc2RGxjVHc?oc=5)
 
 2026-12-06 <span class="news-indication-tag">十二指腸潰瘍</span>
 
 <span class="news-basis">対応：「十二指腸潰瘍」→ 既存の適応症</span>
 
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTSUg4R3VlTGYxVnB3aXFLT3RNakp5c1JQOUJuemhJejliRGNnZUVXSGpxTENFLWNZa2pld0xOdVhTZGc0MmJwcE9LZ1drRl9uY0FJUWphckpZWmhuVWc?oc=5)
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBbkExRTk1QUZKY1VnLVQtTGVsMXJndkR3THdJa2cwTzZHM056OF9DRGFOUUk1M0ZoMi12MW9pQUVVdXRTbF9NNUxwdUE3ZEVNNzBOMzdIdmc2RGxjVHc?oc=5)
 
 ---
 
@@ -63,6 +53,16 @@ last_modified_at: 2026-12-07
 <span class="news-basis">対応：「胆道疾患」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiggFBVV95cUxOVVJEOThrMS00SktXNEg0ZUo0UDdwLVZJb1hlMlRZOUo4N0NNQUZlNk1KamM1a2NEbVZDMFpRQ3kxR05wV3gwN1ZlSTBVeFpoREVRTmVTNDRzQWtFSUNwQjlwZGljRk9BSFkwVkhtMTdVeGNnWkppVmZJTjI1OG5kQVBB?oc=5)
+
+---
+
+### [「十二指腸潰瘍」の主な『原因』2つ！胃酸過多を招く“5つの要因”としくみを解説 (2026年12月6日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTSUg4R3VlTGYxVnB3aXFLT3RNakp5c1JQOUJuemhJejliRGNnZUVXSGpxTENFLWNZa2pld0xOdVhTZGc0MmJwcE9LZ1drRl9uY0FJUWphckpZWmhuVWc?oc=5)
+
+2026-12-06 <span class="news-indication-tag">十二指腸潰瘍</span>
+
+<span class="news-basis">対応：「十二指腸潰瘍」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTSUg4R3VlTGYxVnB3aXFLT3RNakp5c1JQOUJuemhJejliRGNnZUVXSGpxTENFLWNZa2pld0xOdVhTZGc0MmJwcE9LZ1drRl9uY0FJUWphckpZWmhuVWc?oc=5)
 
 ---
 

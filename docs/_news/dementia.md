@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "認知症 (dementia) に関する健康ニュース。ニュース 50 件、関連医薬品 1 件。"
 permalink: /news/dementia/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # 認知症 (dementia) 関連ニュース
@@ -31,6 +31,14 @@ last_modified_at: 2026-12-11
 </div>
 
 ## 関連ニュース（50 件）
+
+### [いつもの食事に一品足すだけ…内科医が｢30代からの認知症予防｣に常備を勧める｢コンビニで買える3つの食材｣(プレジデントオンライン)](https://news.yahoo.co.jp/articles/0ddebeedc472aa2d0e9ff8d88a742403132f45ed?source=rss)
+
+2026-12-12
+
+出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/0ddebeedc472aa2d0e9ff8d88a742403132f45ed?source=rss)
+
+---
 
 ### [『難聴』は“認知症”の危険信号？ 見逃したくない聞こえの変化3つを医師が解説(メディカルドック)](https://news.yahoo.co.jp/articles/e2da41f95453f598a47b1210d2e9d6f47dec9490?source=rss)
 
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-11
 2026-11-18
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE94aTV3RUxFS1hxcnZVa3FkTHV2cERGN1Z4R25SOWFxeThLTXVfcWhxSW11cXpHMDhGNmk0QUhodE81endZazRadHlsXzhkcVJ5YU1rYkFFVmdWY1M3ajV6VC14bG1YY0VSSGVKaFJYT2ViMXBiUjNwNWxBbTJPNjQ?oc=5)
-
----
-
-### [野菜ジュースでもサプリでもない…医師が｢認知症リスクが約3割下がる｣と勧めるスーパーで買える身近な食材(プレジデントオンライン)](https://news.yahoo.co.jp/articles/a66442e81cb0fd1c4df1d9a65e9a6a6843412d91?source=rss)
-
-2026-11-18
-
-出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/a66442e81cb0fd1c4df1d9a65e9a6a6843412d91?source=rss)
 
 ---
 

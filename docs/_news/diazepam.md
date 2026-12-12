@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="ホリゾン錠５ｍｇ（選） に関するニュースは？">
-<strong>ホリゾン錠５ｍｇ（選）</strong> には現在 <strong>26 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>ホリゾン錠５ｍｇ（選）</strong> には現在 <strong>29 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/diazepam/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（26 件）
+## 関連ニュース（29 件）
 
 ### [「体の中に時限爆弾が」河本準一が明かす3度め「膵炎」からの復帰…パニック障害、うつ病でも「光は見えている」未来日記を書かなくなった理由とは](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MVG1kYlJjMW9SM3A3TWVTVW4tQ1lCN19JX0RTamU2dWJsQmZCMHdKendvT1o1N28tX29yR1JnZ3czYjdOZzBFSVBVZHpoSE5sX0lZbVQtcDBjQnZhUHlOQ2lPaFQ?oc=5)
 
@@ -61,6 +61,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYTk1Y1J0QTJYcm4tbjlrNHJ2eDJVaEhEZXotYUZBWXRSb09ISVQtUmVrOHhReVVUZ0hXRFQxaG9QdkJfbWtKcURHOHJnc1kxZTlIVFhiRjg2aktockh1cDZNUzJQU2g2RUE1UEhWS2lsVGZFYTBHX19RanV6NF9idGJiT1RGN2pNRVpF?oc=5)
+
+---
+
+### [画像55 / 55＞帰宅すると壁から女子大生が…!!不眠症のサラリーマンと空腹女が足りないものを補いあう奇妙でやさしい物語【作者に聞いた】](https://news.google.com/rss/articles/CBMibkFVX3lxTE01R1hSTWlnWkl3ek1Lb0dLNkNpd2NjT2FqNEJtNkJyMWhFVzAzby1KVS1MNnJxb3ZkdGpIckVCRGgxbEhuLUx2NlNmQ0h5N05TYW13NDROUXJRZWFpcm5yVmJyRVhGZERyUFUzZ3RB?oc=5)
+
+2026-12-10 <span class="news-indication-tag">不眠症</span>
+
+<span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L2）</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE01R1hSTWlnWkl3ek1Lb0dLNkNpd2NjT2FqNEJtNkJyMWhFVzAzby1KVS1MNnJxb3ZkdGpIckVCRGgxbEhuLUx2NlNmQ0h5N05TYW13NDROUXJRZWFpcm5yVmJyRVhGZERyUFUzZ3RB?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1EM0IxOVg3dWdVY1RLYllvLXM3QzA0d0h1RGVlaTNMOWN3V19GclFRVE9SZnExTmpwZml4RzNVeVpNaUtKS3Vfa2U0ZGs4a3pPeGwzTnNYQ09zOS1pTmhXOGNZcmtJYTRBR3hXTUNR?oc=5)
 
 ---
 
@@ -94,6 +104,16 @@ last_modified_at: 2026-12-12
 
 ---
 
+### [不眠症の人は嫌な記憶を抑えきれず、脳波に「消し残り」が出ていた](https://news.google.com/rss/articles/CBMidkFVX3lxTFBZZXN3aDhMby1fUlF4TGUzYkc3dUF4aTFrdmR5WGdhSmxwOFhxOV9FR3hRc3lVYXc4V3NBa2U5cVNieEVwSjBPVVhTM3JPcFVzWXZCb1I3aXlld243MXpxcE9BV3F3dHFnbDQzN3VxNVQwa2tBWlE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">不眠症</span>
+
+<span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L2）</span>
+
+出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMidkFVX3lxTFBZZXN3aDhMby1fUlF4TGUzYkc3dUF4aTFrdmR5WGdhSmxwOFhxOV9FR3hRc3lVYXc4V3NBa2U5cVNieEVwSjBPVVhTM3JPcFVzWXZCb1I3aXlld243MXpxcE9BV3F3dHFnbDQzN3VxNVQwa2tBWlE?oc=5)
+
+---
+
 ### [注意欠如・多動症治療薬「SIMTRIYO」 米国で処方開始 大塚製薬](https://news.google.com/rss/articles/CBMi2AJBVV95cUxNVjlvRXVtSHlrR0duV0JobWlpSUxlX3dUY3BzY3hCa1JoMHpEaGc5NG8yYXlQbGFmdDJESG9BZFRWd0I1Z2h5TlVvdzVheEF6akN2TTNLclVCOUY3WkNQZGs2dnY5SDZzTndIQlY2b0pYVzFwV3Q3cGU2akUzVEdyYS1GTWQ1RWtlc3RlZVB4a3llYjVmaUNTMmxLTUhnWGhLZXIzOUdDMVpLZzBKTWhJM1Y4NGtTNnpPbmpYYWNmSWRndF9qNWNiSWc0dlBDemdtZTVjT1VNSEl0TlRabVN6NVh2ZjEwOGoyX0c0MlFtNm9abXR4OGR3M285OEFVTy1KZDh2VUlibGZTOEhDdDdiMGlLZDRFWC1zUW5HczdmSVpkeUYxWmlaYkVzSjhqU1pXWGV1VjlTZEQyejRvR0h0akNFLVN1dlJFbWtYMHVLUFAwb1dZdmQ0dA?oc=5)
 
 2026-12-09 <span class="news-indication-tag">注意欠如・多動症</span>
@@ -111,6 +131,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">対応：「注意欠如多動症」→ 予測適応症「注意欠如・多動症 (attention deficit-hyperactivity disorder)」（L5）</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNFdVMG1sX2hkalRST0dNQU1UVVpwQWZIdC1LVmpEMmpWWE9iWkMxUHk0ZmtJczNPZm5MSkJObUpxYW1qelJ1cU1GcV9xNnd1M3E5c2RiUFJrSk03TEs0NDRPRGZWX21lR1BsMVJEUnhNMG1hX2hoaU5aajJKNi1IWHdfM3JpaU5aWXdOVWJn?oc=5) · [Wedge ONLINE(ウェッジ・オンライン)](https://news.google.com/rss/articles/CBMizgFBVV95cUxQcXgwYkx3c01Pc0xLajFVMzhxRV9YRmRNdGN1THFUeDZqY3JQbFZTNlRDdlVHcVp4SDA0RkJmYlduQ05jYmVEdE8xOHdUalVIYVNCT3VCSjZ2R3VXZjF1amJzUXEzLVNHZmc0cGEyNWkycXdDYWNmQURkbmVraUduMEZfdFlUVzE5MFBDRXNXMXliOTNLUlI1OXZHQ3ZMc0g0ZlU1YVd2Ui1ROF8tWlJoR3h2Ukc0aDBfTGFlSTFJMnUtTnRKRGpKUWFqZVRiUQ?oc=5)
+
+---
+
+### [カン・ミヨン♥ファン・バウル、パニック障害・うつ病を並んで告白…「不安で目も閉じられない」](https://news.google.com/rss/articles/CBMid0FVX3lxTE1GSW5NVU80ZlhnTmdRZlI0MjZtMzJEY2RvbFFHT2hIclNvTy1GUXJURVVkUTcwcjdKYmpLZ1lzcGRHcUd5c0JqWkhfNjRlX1FNRTNmMHRJOGNKU0xINnpGZkhuSWUwUVUwUEkwdWJkRkpYMjRyZl9Z?oc=5)
+
+2026-12-08 <span class="news-indication-tag">うつ病</span> <span class="news-indication-tag">パニック障害</span>
+
+<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
+
+出典: [스타뉴스](https://news.google.com/rss/articles/CBMid0FVX3lxTE1GSW5NVU80ZlhnTmdRZlI0MjZtMzJEY2RvbFFHT2hIclNvTy1GUXJURVVkUTcwcjdKYmpLZ1lzcGRHcUd5c0JqWkhfNjRlX1FNRTNmMHRJOGNKU0xINnpGZkhuSWUwUVUwUEkwdWJkRkpYMjRyZl9Z?oc=5)
 
 ---
 

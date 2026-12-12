@@ -48,6 +48,16 @@ last_modified_at: 2026-12-12
 
 ---
 
+### [リエン・チウ・ワードは、困難な状況にある女性を対象にがん検診を実施している。](https://news.google.com/rss/articles/CBMinwFBVV95cUxNbERoQU5RUlUwWjhiRGtLdFFpamNvVnBxbzY3TWx1VHJQeXNaVDBhUy1RTDVUQ2pyWDVncDdmbzFhMnBVT2ZXQTcweFA0M3l5Sktndzk5Nzluek9uSktPMm1VR1NJZC1SUzlYeWFPbUlTVjF5R0VzdGJlQ1FpSXZQUGw2ckJFZHJFTVVmRTY1SkJ6MWdpVWJYZnVJRFRkNUE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNbERoQU5RUlUwWjhiRGtLdFFpamNvVnBxbzY3TWx1VHJQeXNaVDBhUy1RTDVUQ2pyWDVncDdmbzFhMnBVT2ZXQTcweFA0M3l5Sktndzk5Nzluek9uSktPMm1VR1NJZC1SUzlYeWFPbUlTVjF5R0VzdGJlQ1FpSXZQUGw2ckJFZHJFTVVmRTY1SkJ6MWdpVWJYZnVJRFRkNUE?oc=5)
+
+---
+
 ### [「治ってごめんなさい」という気持ちにも…33歳で血液のがんを患ったママYouTuber…寛解後に「がん商法かよ」と批判されるようになったワケ - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTFAtem5rWkNlOHk1LWYzNEpzeWhlS2FxYW00NjRneUlhSEc4djBoNTRrVTNWLWFUNi1mX2ktR2xGdWNXYVVGV1d0Vm1hdlEtdTA2N0xIZTF6QUVfOVJ5Q0dSQ0ZIR25fUV8yMEtkeWNR?oc=5)
 
 2026-12-12 <span class="news-indication-tag">がん</span>
@@ -65,6 +75,26 @@ last_modified_at: 2026-12-12
 <span class="news-basis">対応：「腫瘍」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
 
 出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zMnRmWWlBZGxXVmFaT0J0My1DTVlMSUM5OS1GR0tCV0NfQm4zVVZXb1VBRk1HbHVma0ItWklXQU5vNjNVRG8zekp2M2thOHQ5aTFpWG83Rm9Mdw?oc=5)
+
+---
+
+### [厚労省が指針改正…乳がん検診後の「高濃度乳房通知」をめぐる問題と不安【中川恵一 がんサバイバーの知恵】](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUMGR0OE8tUTdwQjRKblhqampLeWt0Z1lqcUY4ckRlTmt1WUxmRUNXZ1I1d3NPM3BEal9PSVNnbVhaekROa18xREhFYkh6ZE40cXJ3Q2ZTU1VyZ3VqSmlVWTNqc2Y?oc=5)
+
+2026-12-11 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUMGR0OE8tUTdwQjRKblhqampLeWt0Z1lqcUY4ckRlTmt1WUxmRUNXZ1I1d3NPM3BEal9PSVNnbVhaekROa18xREhFYkh6ZE40cXJ3Q2ZTU1VyZ3VqSmlVWTNqc2Y?oc=5) · [日刊ゲンダイDIGITAL](https://news.google.com/rss/articles/CBMia0FVX3lxTE8yajhRTEE4MkNIdGx3Y0RVcllmN21PcHllTE15dXFJVHZnTnB3Z0czdWlkRDlKN200RlYwVVhkNlB6LW04NERERzRqeTN6X0hSVDdabVFmeWZiYmVMUzlnQXg3VkUtMWd3VVM4?oc=5)
+
+---
+
+### [「がんを身近に感じた」患者団体代表、栗原の小学校で授業](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZR2NneDAyenJWeVN3Z0dtb05pNUJ4c2JxRjI0R0MtMXZSY0hEUWNPVHJnVXhNaTA5cWd5ZG52SEI0N3VSWWttdE14WXN2RURvYVJtVjdoeDJLVU0?oc=5)
+
+2026-12-11 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [河北新報オンライン](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZR2NneDAyenJWeVN3Z0dtb05pNUJ4c2JxRjI0R0MtMXZSY0hEUWNPVHJnVXhNaTA5cWd5ZG52SEI0N3VSWWttdE14WXN2RURvYVJtVjdoeDJLVU0?oc=5)
 
 ---
 
@@ -505,36 +535,6 @@ last_modified_at: 2026-12-12
 <span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMitgFBVV95cUxNM1o5ZVQ0MV9PcklkM2N4Z2JHSW5xNThrYXdKVmRRWkZ6WHRaUkFqT0NGRFJfaFlEYmFoMXdYMnlGOHFuc01tQ2dkcHRBalZ0a1pDY01XbkVyWERwYnNHcXFUT2hQTGsxOVZhZl9zc09kOXRtNGlLemRuenhpZ0haYl9wN2lDUzZreXdPZ3FESDIxWkpvTV9qR3lzX2NlcERrYTFoVkJvMmNpYzVQQklSaEhCZFBZUQ?oc=5)
-
----
-
-### [ダン・ティとハウ・ホアンが白血病と診断される：血液検査で病気がわかるのか？](https://news.google.com/rss/articles/CBMijgFBVV95cUxQczQwb1ZMQlhVOWtnOG9iX3ZFS2dxVDMwXzAxQ3NsM1dlSUxqd3NIcFMwT2pUZmpfWkFmcVBEN040QkpzSEtlcjBMOUh5SlBWRFFMS3RZMUg5dUU5ZnhNM2xNWW5FTGo0WmFyb0VRT3cwNTdlUGl2MHpSdHprc0pJRmZtSC0xSk0xVUZzRkx3?oc=5)
-
-2026-12-08 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxQczQwb1ZMQlhVOWtnOG9iX3ZFS2dxVDMwXzAxQ3NsM1dlSUxqd3NIcFMwT2pUZmpfWkFmcVBEN040QkpzSEtlcjBMOUh5SlBWRFFMS3RZMUg5dUU5ZnhNM2xNWW5FTGo0WmFyb0VRT3cwNTdlUGl2MHpSdHprc0pJRmZtSC0xSk0xVUZzRkx3?oc=5)
-
----
-
-### [直腸がんの治療から5年後、患者に新たな癌が発見され、特別な手術を受けた。](https://news.google.com/rss/articles/CBMiuwFBVV95cUxObXBxY3Yteld6ZE1FVVo5c3VHYk1leUdrb3VZT3Z2WjhQZ1JpYmVIVm5sUmNFN1FpTmx3XzUxS01rMTJsd2M0a1c1NHhXbno2cmR1UllIUlc4T2VJaXJneFIzVm1XZkxTbFFWSkZpZmRJR3dyb25UUkZrYXNOS21UMHRNd0UxcDFaTUVMSmZacVo4TzVIZUUyamVDMTV2Z3RJMk9CX0JCSlE4aXB2TVRKdWFDTXpXOURNakNJ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">癌</span> <span class="news-indication-tag">直腸がん</span>
-
-<span class="news-basis">対応：「癌」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuwFBVV95cUxObXBxY3Yteld6ZE1FVVo5c3VHYk1leUdrb3VZT3Z2WjhQZ1JpYmVIVm5sUmNFN1FpTmx3XzUxS01rMTJsd2M0a1c1NHhXbno2cmR1UllIUlc4T2VJaXJneFIzVm1XZkxTbFFWSkZpZmRJR3dyb25UUkZrYXNOS21UMHRNd0UxcDFaTUVMSmZacVo4TzVIZUUyamVDMTV2Z3RJMk9CX0JCSlE4aXB2TVRKdWFDTXpXOURNakNJ?oc=5)
-
----
-
-### [若年層における血液がん：一般的な病気と間違えやすい症状。](https://news.google.com/rss/articles/CBMingFBVV95cUxQU3c1WEpiWEU4TTA4MjRYSUpKa3ZJTDZIaGxRNy1hUzEyX1UyX09HYkh3RVQ5UFdaMElPY3gyRktWV2VqVVZRSkhDcXJWTHdnNWpaY21WZGtrNnJsWGs1OGh6amZ4RXJHMURJdzZ4WnV4X0lYU2lNYmJNWlUzcFRBMFQyQUdjQ1l2VS1yeXdHUWdqcE00YnNLMkVrU0F6dw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">血液がん</span>
-
-<span class="news-basis">対応：「血液がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQU3c1WEpiWEU4TTA4MjRYSUpKa3ZJTDZIaGxRNy1hUzEyX1UyX09HYkh3RVQ5UFdaMElPY3gyRktWV2VqVVZRSkhDcXJWTHdnNWpaY21WZGtrNnJsWGs1OGh6amZ4RXJHMURJdzZ4WnV4X0lYU2lNYmJNWlUzcFRBMFQyQUdjQ1l2VS1yeXdHUWdqcE00YnNLMkVrU0F6dw?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "統合失調症 (schizophrenia) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "統合失調症 (schizophrenia) に関する健康ニュース。ニュース 13 件、関連医薬品 14 件。"
+description: "統合失調症 (schizophrenia) に関する健康ニュース。ニュース 15 件、関連医薬品 14 件。"
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # 統合失調症 (schizophrenia) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="統合失調症 (schizophrenia) に関するニュースは？">
-<strong>統合失調症 (schizophrenia)</strong> には現在 <strong>13 件</strong>の関連ニュースと 14 件の関連医薬品があります。
+<strong>統合失調症 (schizophrenia)</strong> には現在 <strong>15 件</strong>の関連ニュースと 14 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -50,7 +50,23 @@ last_modified_at: 2026-12-10
 </ul>
 </div>
 
-## 関連ニュース（13 件）
+## 関連ニュース（15 件）
+
+### [開発中の統合失調症治療薬「ウロタロント」 P3試験で主要評価項目・副次評価項目未達 大塚製薬](https://news.google.com/rss/articles/CBMi3AJBVV95cUxObVhjdW5LQ1YyTGtVTGN5dEQ4cTdybzRPVjhxdkg1Mzd6eUpqaVZ4bGJpQVB6aUdkZFZuZ2swMDA3cVFBSTF3ZU1nM0VxY19ZcUc4OWVLV2xfdWs3NlJXQzJYTWdhY1N2TldsRDlwbXJZT0RCRFpfLUI1NjhMeGwyRC05U0QyYzNSLVFEZnJ6WUROaE94aTFhRm83QU9TcTBvZlplRWw4ZUtYd0g3Z1Y1d2dfb2dqVV9UTXJyd2xaLU85Qm15TDZDTndpZHhPWFpodFhYSko2NkpHSVZsdDRFOEF0TWNycDYxR3ZJQi1uNVAwNlQ4WXJMUXRBczlwdVN5TUE3NEdsMnBGOUxDbWNGNERrc0JMWmlGbmwtTUdRbnUxS3FTTW1CQ0RDcHZKS0xwLThKR2w2cWpQbi1BcDNRV2RhbTlFX09OdWhEZGJ5elZLQlVtM2VESnhhcHg?oc=5)
+
+2026-12-11
+
+出典: [医薬通信社](https://news.google.com/rss/articles/CBMi3AJBVV95cUxObVhjdW5LQ1YyTGtVTGN5dEQ4cTdybzRPVjhxdkg1Mzd6eUpqaVZ4bGJpQVB6aUdkZFZuZ2swMDA3cVFBSTF3ZU1nM0VxY19ZcUc4OWVLV2xfdWs3NlJXQzJYTWdhY1N2TldsRDlwbXJZT0RCRFpfLUI1NjhMeGwyRC05U0QyYzNSLVFEZnJ6WUROaE94aTFhRm83QU9TcTBvZlplRWw4ZUtYd0g3Z1Y1d2dfb2dqVV9UTXJyd2xaLU85Qm15TDZDTndpZHhPWFpodFhYSko2NkpHSVZsdDRFOEF0TWNycDYxR3ZJQi1uNVAwNlQ4WXJMUXRBczlwdVN5TUE3NEdsMnBGOUxDbWNGNERrc0JMWmlGbmwtTUdRbnUxS3FTTW1CQ0RDcHZKS0xwLThKR2w2cWpQbi1BcDNRV2RhbTlFX09OdWhEZGJ5elZLQlVtM2VESnhhcHg?oc=5)
+
+---
+
+### [大塚製薬のウロタロント、統合失調症のフェーズ3試験で主要・副次評価項目未達](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qLUVwZUVhLTFUSXhGcWgtelRGb0NlR01ZZDBHUHJuUWZQMDFEejBNY0x5VXFOOFFOdnVfQXN3eE1LQW5Ud0ZwSTNDTFpOZkROaW1Wd0I4TFNrR19rTHZV?oc=5)
+
+2026-12-11
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qLUVwZUVhLTFUSXhGcWgtelRGb0NlR01ZZDBHUHJuUWZQMDFEejBNY0x5VXFOOFFOdnVfQXN3eE1LQW5Ud0ZwSTNDTFpOZkROaW1Wd0I4TFNrR19rTHZV?oc=5) · [Infoseek](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tclVUdEZxQmVFbFZYTHlBVXA1Unh6eF9EVWRfZ2tMbGtTX3RfUHM4NWpKOUl6NXVtRFIwbjB0XzdQS0tpWVZGblZzemZRWUlOSEtOcnhVMnF3MGotSU1z0gFkQVVfeXFMTmpoZTY3VE1sdUdiN0tEQ2VqbG5lUVBhRnFlSDh1VFIwLUQ0MFRhYVloSTk0SGF4cTJjUktsaG5WQkwxRm80ZTdCcUxobVNnSWhCRWFoTVJ4eUZnSmcxRUljdm15TQ?oc=5)
+
+---
 
 ### [現代人を守るネアンデルタール人の遺伝子変異、統合失調症に関する「驚くべき兆候」発見(CNN.co.jp)](https://news.yahoo.co.jp/articles/59792cf569b6f45feeb15d75023f724c97129b73?source=rss)
 

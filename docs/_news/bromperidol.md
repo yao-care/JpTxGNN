@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Bromperidol に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/bromperidol/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Bromperidol 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Bromperidol に関するニュースは？">
-<strong>Bromperidol</strong> には現在 <strong>29 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>Bromperidol</strong> には現在 <strong>33 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,37 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/bromperidol/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（29 件）
+## 関連ニュース（33 件）
+
+### [開発中の統合失調症治療薬「ウロタロント」 P3試験で主要評価項目・副次評価項目未達 大塚製薬](https://news.google.com/rss/articles/CBMi3AJBVV95cUxObVhjdW5LQ1YyTGtVTGN5dEQ4cTdybzRPVjhxdkg1Mzd6eUpqaVZ4bGJpQVB6aUdkZFZuZ2swMDA3cVFBSTF3ZU1nM0VxY19ZcUc4OWVLV2xfdWs3NlJXQzJYTWdhY1N2TldsRDlwbXJZT0RCRFpfLUI1NjhMeGwyRC05U0QyYzNSLVFEZnJ6WUROaE94aTFhRm83QU9TcTBvZlplRWw4ZUtYd0g3Z1Y1d2dfb2dqVV9UTXJyd2xaLU85Qm15TDZDTndpZHhPWFpodFhYSko2NkpHSVZsdDRFOEF0TWNycDYxR3ZJQi1uNVAwNlQ4WXJMUXRBczlwdVN5TUE3NEdsMnBGOUxDbWNGNERrc0JMWmlGbmwtTUdRbnUxS3FTTW1CQ0RDcHZKS0xwLThKR2w2cWpQbi1BcDNRV2RhbTlFX09OdWhEZGJ5elZLQlVtM2VESnhhcHg?oc=5)
+
+2026-12-11 <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
+
+出典: [医薬通信社](https://news.google.com/rss/articles/CBMi3AJBVV95cUxObVhjdW5LQ1YyTGtVTGN5dEQ4cTdybzRPVjhxdkg1Mzd6eUpqaVZ4bGJpQVB6aUdkZFZuZ2swMDA3cVFBSTF3ZU1nM0VxY19ZcUc4OWVLV2xfdWs3NlJXQzJYTWdhY1N2TldsRDlwbXJZT0RCRFpfLUI1NjhMeGwyRC05U0QyYzNSLVFEZnJ6WUROaE94aTFhRm83QU9TcTBvZlplRWw4ZUtYd0g3Z1Y1d2dfb2dqVV9UTXJyd2xaLU85Qm15TDZDTndpZHhPWFpodFhYSko2NkpHSVZsdDRFOEF0TWNycDYxR3ZJQi1uNVAwNlQ4WXJMUXRBczlwdVN5TUE3NEdsMnBGOUxDbWNGNERrc0JMWmlGbmwtTUdRbnUxS3FTTW1CQ0RDcHZKS0xwLThKR2w2cWpQbi1BcDNRV2RhbTlFX09OdWhEZGJ5elZLQlVtM2VESnhhcHg?oc=5)
+
+---
+
+### [大塚製薬のウロタロント、統合失調症のフェーズ3試験で主要・副次評価項目未達](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qLUVwZUVhLTFUSXhGcWgtelRGb0NlR01ZZDBHUHJuUWZQMDFEejBNY0x5VXFOOFFOdnVfQXN3eE1LQW5Ud0ZwSTNDTFpOZkROaW1Wd0I4TFNrR19rTHZV?oc=5)
+
+2026-12-11 <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qLUVwZUVhLTFUSXhGcWgtelRGb0NlR01ZZDBHUHJuUWZQMDFEejBNY0x5VXFOOFFOdnVfQXN3eE1LQW5Ud0ZwSTNDTFpOZkROaW1Wd0I4TFNrR19rTHZV?oc=5) · [Infoseek](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tclVUdEZxQmVFbFZYTHlBVXA1Unh6eF9EVWRfZ2tMbGtTX3RfUHM4NWpKOUl6NXVtRFIwbjB0XzdQS0tpWVZGblZzemZRWUlOSEtOcnhVMnF3MGotSU1z0gFkQVVfeXFMTmpoZTY3VE1sdUdiN0tEQ2VqbG5lUVBhRnFlSDh1VFIwLUQ0MFRhYVloSTk0SGF4cTJjUktsaG5WQkwxRm80ZTdCcUxobVNnSWhCRWFoTVJ4eUZnSmcxRUljdm15TQ?oc=5)
+
+---
+
+### [画像55 / 55＞帰宅すると壁から女子大生が…!!不眠症のサラリーマンと空腹女が足りないものを補いあう奇妙でやさしい物語【作者に聞いた】](https://news.google.com/rss/articles/CBMibkFVX3lxTE01R1hSTWlnWkl3ek1Lb0dLNkNpd2NjT2FqNEJtNkJyMWhFVzAzby1KVS1MNnJxb3ZkdGpIckVCRGgxbEhuLUx2NlNmQ0h5N05TYW13NDROUXJRZWFpcm5yVmJyRVhGZERyUFUzZ3RB?oc=5)
+
+2026-12-10 <span class="news-indication-tag">不眠症</span>
+
+<span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L5）</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE01R1hSTWlnWkl3ek1Lb0dLNkNpd2NjT2FqNEJtNkJyMWhFVzAzby1KVS1MNnJxb3ZkdGpIckVCRGgxbEhuLUx2NlNmQ0h5N05TYW13NDROUXJRZWFpcm5yVmJyRVhGZERyUFUzZ3RB?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1EM0IxOVg3dWdVY1RLYllvLXM3QzA0d0h1RGVlaTNMOWN3V19GclFRVE9SZnExTmpwZml4RzNVeVpNaUtKS3Vfa2U0ZGs4a3pPeGwzTnNYQ09zOS1pTmhXOGNZcmtJYTRBR3hXTUNR?oc=5)
+
+---
 
 ### [現代人を守るネアンデルタール人の遺伝子変異、統合失調症に関する「驚くべき兆候」発見(CNN.co.jp)](https://news.yahoo.co.jp/articles/59792cf569b6f45feeb15d75023f724c97129b73?source=rss)
 
@@ -72,6 +102,16 @@ last_modified_at: 2026-12-10
 <span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
 
 出典: [Excite エキサイト](https://news.google.com/rss/articles/CBMic0FVX3lxTE1qLXNTeHdTZzhJLTQ0UDcwbURYcTVHMVd3azhrM0hfYnRybmpzUWZGM1FDd2ZVY3l6NTRZdU9GeDI3eUFhTzI5QndFVVpWYnJTMEhFa1ZBYzhta2RweWp3cFM5ODFGYXUzM2tzOWt2ZTBlNGM?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNWGtFSG56a3JtbVhaQjhVakR1c1Jud0JxYmR6anZrTlVKNXVSOFFuUHM4empQc2FicGN3dnZZYm8yUkU3OW5UdTNkSl9RUTMxSUJJREJkeEQ2RW4wMEMyUDI2eTlJb1F1T01XNWVTNTBFeEItaG9EeXBHVjQxREpsNFVqdGlGLWpVOE9xbVlR?oc=5)
+
+---
+
+### [不眠症の人は嫌な記憶を抑えきれず、脳波に「消し残り」が出ていた](https://news.google.com/rss/articles/CBMidkFVX3lxTFBZZXN3aDhMby1fUlF4TGUzYkc3dUF4aTFrdmR5WGdhSmxwOFhxOV9FR3hRc3lVYXc4V3NBa2U5cVNieEVwSjBPVVhTM3JPcFVzWXZCb1I3aXlld243MXpxcE9BV3F3dHFnbDQzN3VxNVQwa2tBWlE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">不眠症</span>
+
+<span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L5）</span>
+
+出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMidkFVX3lxTFBZZXN3aDhMby1fUlF4TGUzYkc3dUF4aTFrdmR5WGdhSmxwOFhxOV9FR3hRc3lVYXc4V3NBa2U5cVNieEVwSjBPVVhTM3JPcFVzWXZCb1I3aXlld243MXpxcE9BV3F3dHFnbDQzN3VxNVQwa2tBWlE?oc=5)
 
 ---
 

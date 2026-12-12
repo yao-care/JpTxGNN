@@ -161,6 +161,14 @@ last_modified_at: 2026-12-12
 
 ---
 
+### [【健康診断】「便潜血が陰性」でも大腸がんに？ 予防に役立つ食生活＆大腸カメラを受けるべき目安 医師に聞く](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CTlFWVS1Gdm5jMzYzOGN1VXRLakF0dUFub3Q3UTBfWDc2Q3l4Qm5KQUVBWi05R1JUWG9MajhENjB6bU5KYnJQY0tVU1VQX3BocFcxVnhOcU9yaV9hdXZXZDlHbw?oc=5)
+
+2026-12-06
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CTlFWVS1Gdm5jMzYzOGN1VXRLakF0dUFub3Q3UTBfWDc2Q3l4Qm5KQUVBWi05R1JUWG9MajhENjB6bU5KYnJQY0tVU1VQX3BocFcxVnhOcU9yaV9hdXZXZDlHbw?oc=5)
+
+---
+
 ### [【健康診断】「便潜血が陰性」でも大腸がんに？ 予防に役立つ食生活＆大腸カメラを受けるべき目安 医師に聞く](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lNWlrcDBjNXdEMWdqQUpvNC1lcjFZT1k1TWV2YXJtYUhaX0V6amZMd29pcjJiTVNXVFE0Z2dXbHYyNEZiY1QtWmtheU5SVnB6MnJGVWNlTDE4YktWVEhB?oc=5)
 
 2026-12-06
@@ -422,14 +430,6 @@ last_modified_at: 2026-12-12
 2026-11-23
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/07fc80c13d2875de483921f8eabfa4f63517654a?source=rss)
-
----
-
-### [〈論説〉大腸がん体験記 検便からダビンチへ](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lTkM2MmFhT0tiMURfSTJDbGRzV01HRzRxVXpZMmNOOXBSODUtWUVXY2dvbnRZRUlVa2EyZ0drdW1CM0xjTzhQZ0p4elRkMmJ6QXpN?oc=5)
-
-2026-11-22
-
-出典: [福祉新聞Web](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lTkM2MmFhT0tiMURfSTJDbGRzV01HRzRxVXpZMmNOOXBSODUtWUVXY2dvbnRZRUlVa2EyZ0drdW1CM0xjTzhQZ0p4elRkMmJ6QXpN?oc=5)
 
 ---
 

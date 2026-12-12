@@ -38,6 +38,16 @@ last_modified_at: 2026-12-12
 
 ## 関連ニュース（50 件）
 
+### [冬に免疫力を高め、感染症を予防する方法。](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdW9PdmU0bWRFV19iamF3WU5kWk9ldnZLTFlGRVdwMWg3ejFGUFNNYVRRYkZyX01KYzZ0RUhTcmZwRzRGZWU4VHlQbFkwaElndDRTdS1iVEl0TVVFUnlYeE0zd2NRS2VhbjJkNUo5YjAyZlVLYW9JV2pVWG5UYnlFYmdYYmhXSTJO?oc=5)
+
+2026-12-12 <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdW9PdmU0bWRFV19iamF3WU5kWk9ldnZLTFlGRVdwMWg3ejFGUFNNYVRRYkZyX01KYzZ0RUhTcmZwRzRGZWU4VHlQbFkwaElndDRTdS1iVEl0TVVFUnlYeE0zd2NRS2VhbjJkNUo5YjAyZlVLYW9JV2pVWG5UYnlFYmdYYmhXSTJO?oc=5)
+
+---
+
 ### [【闘病】突然歩けなくなった原因は『若年性パーキンソン病』 目と鼻の先のコンビニに5分以上…(メディカルドック)](https://news.yahoo.co.jp/articles/53f9f9324d3909f09854c57a69a5d668dee443a1?source=rss)
 
 2026-12-12 <span class="news-indication-tag">パーキンソン病</span> <span class="news-indication-tag">若年性パーキンソン病</span>
@@ -115,6 +125,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
 
 出典: [サライ.jp](https://news.google.com/rss/articles/CBMiQEFVX3lxTE80OTdxUDlnODdzbEdBSnRaS21JQnE4bFhuMmc2V1RsZ3d3bWJCVnJqaE5WRjE3N0RUOHRIdm1WSmk?oc=5)
+
+---
+
+### [わずか2日間でA型インフルエンザに感染、女性は重度の呼吸不全、心不全](https://news.google.com/rss/articles/CBMiogFBVV95cUxPSU9lMlhVdGZPdGg5c3dHY3ZjZkgwYTc4SGlZSExOSDhBTXFwY0FnZVctTG45ZHJXSi1LLVRkRnRrZ0cwdU5jN25mSVp0QzBDd1JWUWlkTVMwRmtXc2E3ZDBCNkFCVEl4LTJvNjI4anAxNFB5WlhESmZNQTJrTzBGZW9GOENPVGxrMlphUjJ4eWNNRnphTEUtZW15S052TTExblE?oc=5)
+
+2026-12-10 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">呼吸不全</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [Laodong.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxPSU9lMlhVdGZPdGg5c3dHY3ZjZkgwYTc4SGlZSExOSDhBTXFwY0FnZVctTG45ZHJXSi1LLVRkRnRrZ0cwdU5jN25mSVp0QzBDd1JWUWlkTVMwRmtXc2E3ZDBCNkFCVEl4LTJvNjI4anAxNFB5WlhESmZNQTJrTzBGZW9GOENPVGxrMlphUjJ4eWNNRnphTEUtZW15S052TTExblE?oc=5)
 
 ---
 
@@ -515,26 +535,6 @@ last_modified_at: 2026-12-12
 <span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
 
 出典: [毎日新聞](https://news.google.com/rss/articles/CBMiaEFVX3lxTE02WlYtanFCUDhnSzVUUC1CbDhqX2lYWnpheTZVeEdrR3FiUzhJWFR3UGwzV19NTDJQWmo1S0tpXzZuZWJSbzlhS3VBZGtjOFc3UVYySklxbVZNQ3pLWFZmelFtRDI3MmxI?oc=5)
-
----
-
-### [米 牧場で働く3人が鳥インフルエンザウイルス感染 1人死亡 WHO](https://news.google.com/rss/articles/CBMiX0FVX3lxTE03UFR1UXVOSGpVYkQyTGZvTk14RTctYnRzNHFXWVowTjh6cm9lSWtYbk9mU1NGVzRiX3ljdHFGXzRWc09nUklFcjktNTZqWEltLXlHWDlSR3RZZm1PcExZ?oc=5)
-
-2026-11-25 <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [NHKニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE03UFR1UXVOSGpVYkQyTGZvTk14RTctYnRzNHFXWVowTjh6cm9lSWtYbk9mU1NGVzRiX3ljdHFGXzRWc09nUklFcjktNTZqWEltLXlHWDlSR3RZZm1PcExZ?oc=5)
-
----
-
-### [季節性インフルワクチン、牛由来鳥インフル抑制 経鼻で高い効果（毎日新聞）](https://news.google.com/rss/articles/CBMif0FVX3lxTFBNZVpJWmNheGZFWThwbUtBTHBiUlR4STlTX1hqbUJmenBMX0NYbllOYjhUWl9MR2VldGYtVlNzMk41TFhNbkZfaEZMWVhaSnVoakJOVkM0SHlibGMtR05Qd1hyWTE4SENPQ0tIVkNjZm1scG5vS3JBQV9fLXNleU0?oc=5)
-
-2026-11-25 <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBNZVpJWmNheGZFWThwbUtBTHBiUlR4STlTX1hqbUJmenBMX0NYbllOYjhUWl9MR2VldGYtVlNzMk41TFhNbkZfaEZMWVhaSnVoakJOVkM0SHlibGMtR05Qd1hyWTE4SENPQ0tIVkNjZm1scG5vS3JBQV9fLXNleU0?oc=5)
 
 ---
 

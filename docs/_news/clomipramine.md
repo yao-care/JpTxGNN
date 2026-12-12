@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Clomipramine に関するニュースは？">
-<strong>Clomipramine</strong> には現在 <strong>13 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
+<strong>Clomipramine</strong> には現在 <strong>14 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/clomipramine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（13 件）
+## 関連ニュース（14 件）
 
 ### [「体の中に時限爆弾が」河本準一が明かす3度め「膵炎」からの復帰…パニック障害、うつ病でも「光は見えている」未来日記を書かなくなった理由とは](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MVG1kYlJjMW9SM3A3TWVTVW4tQ1lCN19JX0RTamU2dWJsQmZCMHdKendvT1o1N28tX29yR1JnZ3czYjdOZzBFSVBVZHpoSE5sX0lZbVQtcDBjQnZhUHlOQ2lPaFQ?oc=5)
 
@@ -79,6 +79,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">対応：「注意欠如多動症」→ 予測適応症「注意欠如・多動症 (attention deficit-hyperactivity disorder)」（L5）</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNFdVMG1sX2hkalRST0dNQU1UVVpwQWZIdC1LVmpEMmpWWE9iWkMxUHk0ZmtJczNPZm5MSkJObUpxYW1qelJ1cU1GcV9xNnd1M3E5c2RiUFJrSk03TEs0NDRPRGZWX21lR1BsMVJEUnhNMG1hX2hoaU5aajJKNi1IWHdfM3JpaU5aWXdOVWJn?oc=5) · [Wedge ONLINE(ウェッジ・オンライン)](https://news.google.com/rss/articles/CBMizgFBVV95cUxQcXgwYkx3c01Pc0xLajFVMzhxRV9YRmRNdGN1THFUeDZqY3JQbFZTNlRDdlVHcVp4SDA0RkJmYlduQ05jYmVEdE8xOHdUalVIYVNCT3VCSjZ2R3VXZjF1amJzUXEzLVNHZmc0cGEyNWkycXdDYWNmQURkbmVraUduMEZfdFlUVzE5MFBDRXNXMXliOTNLUlI1OXZHQ3ZMc0g0ZlU1YVd2Ui1ROF8tWlJoR3h2Ukc0aDBfTGFlSTFJMnUtTnRKRGpKUWFqZVRiUQ?oc=5)
+
+---
+
+### [カン・ミヨン♥ファン・バウル、パニック障害・うつ病を並んで告白…「不安で目も閉じられない」](https://news.google.com/rss/articles/CBMid0FVX3lxTE1GSW5NVU80ZlhnTmdRZlI0MjZtMzJEY2RvbFFHT2hIclNvTy1GUXJURVVkUTcwcjdKYmpLZ1lzcGRHcUd5c0JqWkhfNjRlX1FNRTNmMHRJOGNKU0xINnpGZkhuSWUwUVUwUEkwdWJkRkpYMjRyZl9Z?oc=5)
+
+2026-12-08 <span class="news-indication-tag">うつ病</span> <span class="news-indication-tag">パニック障害</span>
+
+<span class="news-basis">対応：「パニック障害」→ 予測適応症「不安障害 (anxiety disorder)」（L2）</span>
+
+出典: [스타뉴스](https://news.google.com/rss/articles/CBMid0FVX3lxTE1GSW5NVU80ZlhnTmdRZlI0MjZtMzJEY2RvbFFHT2hIclNvTy1GUXJURVVkUTcwcjdKYmpLZ1lzcGRHcUd5c0JqWkhfNjRlX1FNRTNmMHRJOGNKU0xINnpGZkhuSWUwUVUwUEkwdWJkRkpYMjRyZl9Z?oc=5)
 
 ---
 

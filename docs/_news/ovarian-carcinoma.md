@@ -3,9 +3,9 @@ layout: default
 title: "卵巣がん (ovarian carcinoma) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "卵巣がん (ovarian carcinoma) に関する健康ニュース。ニュース 5 件、関連医薬品 7 件。"
+description: "卵巣がん (ovarian carcinoma) に関する健康ニュース。ニュース 6 件、関連医薬品 7 件。"
 permalink: /news/ovarian-carcinoma/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-12
 ---
 
 # 卵巣がん (ovarian carcinoma) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="卵巣がん (ovarian carcinoma) に関するニュースは？">
-<strong>卵巣がん (ovarian carcinoma)</strong> には現在 <strong>5 件</strong>の関連ニュースと 7 件の関連医薬品があります。
+<strong>卵巣がん (ovarian carcinoma)</strong> には現在 <strong>6 件</strong>の関連ニュースと 7 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,15 @@ last_modified_at: 2026-12-04
 </ul>
 </div>
 
-## 関連ニュース（5 件）
+## 関連ニュース（6 件）
+
+### [あす乳がんと卵巣がんを学ぶ公開講座](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JaC13NzlJTjRGTFdmRXN1UUIyOVBLQVBCWXdILW9KcW5ncjdQck5VM2ZURWZib19OczJnckZIX0FTUS1Wc2YxNFBjQjByTDBjcDF0T3BiVUNjUQ?oc=5)
+
+2026-12-11
+
+出典: [北海道新聞デジタル](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JaC13NzlJTjRGTFdmRXN1UUIyOVBLQVBCWXdILW9KcW5ncjdQck5VM2ZURWZib19OczJnckZIX0FTUS1Wc2YxNFBjQjByTDBjcDF0T3BiVUNjUQ?oc=5)
+
+---
 
 ### [UNSW、卵巣がんの組織画像と治療後の転帰を結び付けるAIを研究](https://news.google.com/rss/articles/CBMihgFBVV95cUxQWm03dk45RllsUHV5X19YYm1HUzB1SnJTLUdWOEdiN3hLUVJpOFJkVl8wNW9mNl9nOGw2Y2lzUl8ySGFVWTlXMEVvTzdSRUEtRUpUWFRBS3pqY1BSZ2dOeC1NOW9rSEUwUzktNV94SlpEaWZaMUdLZGcwUm01Tm11ZzBwaUhRdw?oc=5)
 

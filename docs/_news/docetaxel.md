@@ -51,6 +51,36 @@ last_modified_at: 2026-12-12
 
 ---
 
+### [【闘病】37歳『乳がん』全摘出の悲痛。5年続くホルモン治療への不安と職場の無理解](https://news.google.com/rss/articles/CBMidkFVX3lxTE01aUhaU05kRUJCMXJKU3BKaFRDaFVjVmRlQmRydUlIdzhTLU5yM2VFSmJUQ3oyaFFqUDRaS0JCSUVOOU5DT2hjYjFOWHBIUkhraEFydklwTXIyNXpaNWE3WGU3dlJGbWhvSTIzbVEyc1pXSjJiVUE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [メディカルドック](https://news.google.com/rss/articles/CBMidkFVX3lxTE01aUhaU05kRUJCMXJKU3BKaFRDaFVjVmRlQmRydUlIdzhTLU5yM2VFSmJUQ3oyaFFqUDRaS0JCSUVOOU5DT2hjYjFOWHBIUkhraEFydklwTXIyNXpaNWE3WGU3dlJGbWhvSTIzbVEyc1pXSjJiVUE?oc=5)
+
+---
+
+### [【闘病】胃の不調を「ストレスのせい」と思った『胃がん』 続く『乳がん』と緩和ケアの支え](https://news.google.com/rss/articles/CBMiekFVX3lxTE5hQm5sVkxPMVNlOERleHJ6VDFwenk4WlpycTM4b0FEQm9GaC1PT2pjbURhb0VQRVA1eWl4eHhWd081dVJGQW8td28wTk1UNmM3bF8zcFhpZEw0dENRWGZyaE1RUmpNdUV0eG51anNlSVFPRVNDWEdZODhB?oc=5)
+
+2026-12-12 <span class="news-indication-tag">胃がん</span> <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「胃がん」→ 既存の適応症；「乳がん」→ 既存の適応症</span>
+
+出典: [メディカルドック](https://news.google.com/rss/articles/CBMiekFVX3lxTE5hQm5sVkxPMVNlOERleHJ6VDFwenk4WlpycTM4b0FEQm9GaC1PT2pjbURhb0VQRVA1eWl4eHhWd081dVJGQW8td28wTk1UNmM3bF8zcFhpZEw0dENRWGZyaE1RUmpNdUV0eG51anNlSVFPRVNDWEdZODhB?oc=5)
+
+---
+
+### [リエン・チウ・ワードは、困難な状況にある女性を対象にがん検診を実施している。](https://news.google.com/rss/articles/CBMinwFBVV95cUxNbERoQU5RUlUwWjhiRGtLdFFpamNvVnBxbzY3TWx1VHJQeXNaVDBhUy1RTDVUQ2pyWDVncDdmbzFhMnBVT2ZXQTcweFA0M3l5Sktndzk5Nzluek9uSktPMm1VR1NJZC1SUzlYeWFPbUlTVjF5R0VzdGJlQ1FpSXZQUGw2ckJFZHJFTVVmRTY1SkJ6MWdpVWJYZnVJRFRkNUE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNbERoQU5RUlUwWjhiRGtLdFFpamNvVnBxbzY3TWx1VHJQeXNaVDBhUy1RTDVUQ2pyWDVncDdmbzFhMnBVT2ZXQTcweFA0M3l5Sktndzk5Nzluek9uSktPMm1VR1NJZC1SUzlYeWFPbUlTVjF5R0VzdGJlQ1FpSXZQUGw2ckJFZHJFTVVmRTY1SkJ6MWdpVWJYZnVJRFRkNUE?oc=5)
+
+---
+
 ### [「治ってごめんなさい」という気持ちにも…33歳で血液のがんを患ったママYouTuber…寛解後に「がん商法かよ」と批判されるようになったワケ - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTFAtem5rWkNlOHk1LWYzNEpzeWhlS2FxYW00NjRneUlhSEc4djBoNTRrVTNWLWFUNi1mX2ktR2xGdWNXYVVGV1d0Vm1hdlEtdTA2N0xIZTF6QUVfOVJ5Q0dSQ0ZIR25fUV8yMEtkeWNR?oc=5)
 
 2026-12-12 <span class="news-indication-tag">がん</span>
@@ -61,6 +91,56 @@ last_modified_at: 2026-12-12
 
 ---
 
+### [HER2陽性転移乳癌で抗HER2治療を3年以上継続し病勢進行のない患者では治療を中止できる可能性【SABCS 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMGs2X0c2TVpCVVV5cnpobkNsLUVQdkU4NzFsNFZUUnM5Vm5RNVZmMEY1MGViTUJ5Y0loOHdIYUpRVUJsNXMyeTNmcmdyd0RLRkZxZDZUenhRU3BwOXhiRzd0Rms0Q0Z1UDNNU0VQVm1fLVk4aVVLaEd5T0Zvd2pvZ0s1ZjAwZnV4?oc=5)
+
+2026-12-12 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
+
+出典: [日経BP](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMGs2X0c2TVpCVVV5cnpobkNsLUVQdkU4NzFsNFZUUnM5Vm5RNVZmMEY1MGViTUJ5Y0loOHdIYUpRVUJsNXMyeTNmcmdyd0RLRkZxZDZUenhRU3BwOXhiRzd0Rms0Q0Z1UDNNU0VQVm1fLVk4aVVLaEd5T0Zvd2pvZ0s1ZjAwZnV4?oc=5)
+
+---
+
+### [再発高リスクの局所進行乳癌でも術前化学療法で効果が得られた患者は乳房温存術も選択肢に【SABCS 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdmpxU2UyRjh3eldSN1BNYWNlM2RQS3VvREF0VTA0ajVXNExTSWRsSHQ0dUk3S096dUhpdEVhcDM5QkprVzJ1dENVU3oyanhRRjI4eXJodjctdE5jV0lhNkdESjdwZEZVTXh4cGs1OFpGUkdlOGM0bWFmZFVHa2ZsUU5mVDk4NmF4?oc=5)
+
+2026-12-12 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
+
+出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdmpxU2UyRjh3eldSN1BNYWNlM2RQS3VvREF0VTA0ajVXNExTSWRsSHQ0dUk3S096dUhpdEVhcDM5QkprVzJ1dENVU3oyanhRRjI4eXJodjctdE5jV0lhNkdESjdwZEZVTXh4cGs1OFpGUkdlOGM0bWFmZFVHa2ZsUU5mVDk4NmF4?oc=5)
+
+---
+
+### [未治療HER2陽性進行乳癌にHER2標的ADCのtrastuzumab rezetecan単剤および併用療法は標準治療と比較してPFSを有意に延長【SABCS 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPR2UxRjcwckxkc3pPYUhpRTliZnl5YVZvLUhWUzNZOW1CU1FiWVBiV0pZaUl5UW1qeWp3U3AtM005UkpFYkg1MWgyRU0ySEJLeFlPNXhIb2VTckNjaWpyWncybFRXZlhIcmx0SDU3NklPaWJuUjJoTHBZSkZQWnhmODBqX3VNRVpO?oc=5)
+
+2026-12-12 <span class="news-drug-tag">Trastuzumab</span> <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
+
+出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPR2UxRjcwckxkc3pPYUhpRTliZnl5YVZvLUhWUzNZOW1CU1FiWVBiV0pZaUl5UW1qeWp3U3AtM005UkpFYkg1MWgyRU0ySEJLeFlPNXhIb2VTckNjaWpyWncybFRXZlhIcmx0SDU3NklPaWJuUjJoTHBZSkZQWnhmODBqX3VNRVpO?oc=5)
+
+---
+
+### [ER陽性HER2陰性進行乳癌の1次治療で経口SERDカミゼストラントとパルボシクリブ併用はアナストロゾールとパルボシクリブ併用と比べPFSは数値上改善したが有意差は認めず【SABCS 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSktIcFJsR0tXalBjd0ZVSWFaRUNuTms4QTc4VEkwUjM1QzRFdzdDY0ItLXJNSTk5RERZamVuTUJzU1ltSmpoMXhfMlRzNFBobDJRNjV3U0FmQ0d5d1pkVWIwanR1cFBabUtMRlljY2JtNUswV1ZTTTdrX1VOWnZ5MGVQWG1lYm8z?oc=5)
+
+2026-12-12 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
+
+出典: [日経BP](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSktIcFJsR0tXalBjd0ZVSWFaRUNuTms4QTc4VEkwUjM1QzRFdzdDY0ItLXJNSTk5RERZamVuTUJzU1ltSmpoMXhfMlRzNFBobDJRNjV3U0FmQ0d5d1pkVWIwanR1cFBabUtMRlljY2JtNUswV1ZTTTdrX1VOWnZ5MGVQWG1lYm8z?oc=5)
+
+---
+
+### [内分泌療法既治療のER陽性ESR1変異陽性進行乳癌でSERDのイムルネストラントは医師選択内分泌療法よりOS中央値が11カ月長いも有意差は示せず【SABCS 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVEEtZDRIcmZrU0JBeDhMd1FueURObHVTSHR0UnZJRXdndkw1M1JkS1VVN1lpc0tvTS1TOTNIR0NSdF96R0IwWElLV1o3Z0dqLW1jZVlCeFkxS1dBcmlRZzRxN2xvNTVQWUFlZE9sODVfbU0wOVZhV3hvVDlfM1ZocldnSlNzaWZx?oc=5)
+
+2026-12-12 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
+
+出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVEEtZDRIcmZrU0JBeDhMd1FueURObHVTSHR0UnZJRXdndkw1M1JkS1VVN1lpc0tvTS1TOTNIR0NSdF96R0IwWElLV1o3Z0dqLW1jZVlCeFkxS1dBcmlRZzRxN2xvNTVQWUFlZE9sODVfbU0wOVZhV3hvVDlfM1ZocldnSlNzaWZx?oc=5)
+
+---
+
 ### [Cartography CEOケビン・パーカー氏、腫瘍学は標的あたり10薬剤で新規標的が不足——Keytrudaが届かない大腸がんの95%を対象にLY6G6Dから着手 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zMnRmWWlBZGxXVmFaT0J0My1DTVlMSUM5OS1GR0tCV0NfQm4zVVZXb1VBRk1HbHVma0ItWklXQU5vNjNVRG8zekp2M2thOHQ5aTFpWG83Rm9Mdw?oc=5)
 
 2026-12-12 <span class="news-indication-tag">腫瘍</span> <span class="news-indication-tag">大腸がん</span>
@@ -68,6 +148,56 @@ last_modified_at: 2026-12-12
 <span class="news-basis">対応：「腫瘍」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
 
 出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zMnRmWWlBZGxXVmFaT0J0My1DTVlMSUM5OS1GR0tCV0NfQm4zVVZXb1VBRk1HbHVma0ItWklXQU5vNjNVRG8zekp2M2thOHQ5aTFpWG83Rm9Mdw?oc=5)
+
+---
+
+### [厚労省が指針改正…乳がん検診後の「高濃度乳房通知」をめぐる問題と不安【中川恵一 がんサバイバーの知恵】](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUMGR0OE8tUTdwQjRKblhqampLeWt0Z1lqcUY4ckRlTmt1WUxmRUNXZ1I1d3NPM3BEal9PSVNnbVhaekROa18xREhFYkh6ZE40cXJ3Q2ZTU1VyZ3VqSmlVWTNqc2Y?oc=5)
+
+2026-12-11 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）；「乳がん」→ 既存の適応症</span>
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUMGR0OE8tUTdwQjRKblhqampLeWt0Z1lqcUY4ckRlTmt1WUxmRUNXZ1I1d3NPM3BEal9PSVNnbVhaekROa18xREhFYkh6ZE40cXJ3Q2ZTU1VyZ3VqSmlVWTNqc2Y?oc=5) · [日刊ゲンダイDIGITAL](https://news.google.com/rss/articles/CBMia0FVX3lxTE8yajhRTEE4MkNIdGx3Y0RVcllmN21PcHllTE15dXFJVHZnTnB3Z0czdWlkRDlKN200RlYwVVhkNlB6LW04NERERzRqeTN6X0hSVDdabVFmeWZiYmVMUzlnQXg3VkUtMWd3VVM4?oc=5)
+
+---
+
+### [乳がん「切らない」選択肢に期待、針を刺し焼滅 手術痕目立たず、浜松医療センター](https://news.google.com/rss/articles/CBMiVEFVX3lxTE4ySUxVd0pzdGNqeGlSaE5PWWpXUmVGMW83VFdRaGJNekQ2RzdMdHZ2aTU0ZDV0R3hDdmV0b1FfZ2g1bFA5Rnl4Q3lxUzZ4a240WnU2aw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [中日新聞Web](https://news.google.com/rss/articles/CBMiVEFVX3lxTE4ySUxVd0pzdGNqeGlSaE5PWWpXUmVGMW83VFdRaGJNekQ2RzdMdHZ2aTU0ZDV0R3hDdmV0b1FfZ2g1bFA5Rnl4Q3lxUzZ4a240WnU2aw?oc=5) · [47NEWS](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB2ek40TlJPcDl0RXBKUjNGS2J3UV96WDl0ZVFVMkxEQ2F4OWFnWnRyODVoWWliRm1pbkl0TDFXNFYyUHdfZmZ4RWZNMA?oc=5)
+
+---
+
+### [あす乳がんと卵巣がんを学ぶ公開講座](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JaC13NzlJTjRGTFdmRXN1UUIyOVBLQVBCWXdILW9KcW5ncjdQck5VM2ZURWZib19OczJnckZIX0FTUS1Wc2YxNFBjQjByTDBjcDF0T3BiVUNjUQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">乳がん</span> <span class="news-indication-tag">卵巣がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症；「卵巣がん」→ 既存の適応症</span>
+
+出典: [北海道新聞デジタル](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JaC13NzlJTjRGTFdmRXN1UUIyOVBLQVBCWXdILW9KcW5ncjdQck5VM2ZURWZib19OczJnckZIX0FTUS1Wc2YxNFBjQjByTDBjcDF0T3BiVUNjUQ?oc=5)
+
+---
+
+### [「がんを身近に感じた」患者団体代表、栗原の小学校で授業](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZR2NneDAyenJWeVN3Z0dtb05pNUJ4c2JxRjI0R0MtMXZSY0hEUWNPVHJnVXhNaTA5cWd5ZG52SEI0N3VSWWttdE14WXN2RURvYVJtVjdoeDJLVU0?oc=5)
+
+2026-12-11 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
+
+出典: [河北新報オンライン](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZR2NneDAyenJWeVN3Z0dtb05pNUJ4c2JxRjI0R0MtMXZSY0hEUWNPVHJnVXhNaTA5cWd5ZG52SEI0N3VSWWttdE14WXN2RURvYVJtVjdoeDJLVU0?oc=5)
+
+---
+
+### [太田裕美さん死去、同い年で同じ乳がん経験者のアグネス・チャンが追悼 生前のやり取り明かす「『頑張ろうね！』と話し合って…」](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QazNGbGp3bGdkWEo2MmhiUGZEaFBuZjBxZWdBME8zeVJkcDRPOVdYcXJNbXRoeERxLUVuQnZvWVphMnZlWGQyYXU0ZGZOX3ZkUzlrR1lGby15WmRXT1E?oc=5)
+
+2026-12-11 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QazNGbGp3bGdkWEo2MmhiUGZEaFBuZjBxZWdBME8zeVJkcDRPOVdYcXJNbXRoeERxLUVuQnZvWVphMnZlWGQyYXU0ZGZOX3ZkUzlrR1lGby15WmRXT1E?oc=5)
 
 ---
 
@@ -208,6 +338,56 @@ last_modified_at: 2026-12-12
 <span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
 
 出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE11SnY2eWZoZmc3NDNEbHRaZ0RXLU1URTQ3LUVKdFk1eWxobnNXaHFmOGhpTjFYc2lPR05SNndwRklRc29uUkV1cUh2YXg2d2g5UjM3Z0RaR2RiaWxGb0pSeU14RzAtRGFWbUt4WkFqZ3ZjYk1y?oc=5)
+
+---
+
+### [術前療法後センチネルリンパ節に微小転移のある乳癌は腋窩リンパ節郭清を省略しても腋窩再発率は低い可能性【SABCS 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMXlBOVlkVVlmczB3Y3B5WmU5VVRDODhNemtRbVo4NVdpeC0wTmZzT194RkpSeVlYWE92QUVYc0I3VGFSdy1kWmtlWmNfVlU4dlVaMTA2OUdRTm1ma2JERE5BTkhOZVhNZXJYNERfQlhFTmdIa21LdTZLcmhHSXdockgwOFBjY1h5?oc=5)
+
+2026-12-11 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
+
+出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMXlBOVlkVVlmczB3Y3B5WmU5VVRDODhNemtRbVo4NVdpeC0wTmZzT194RkpSeVlYWE92QUVYc0I3VGFSdy1kWmtlWmNfVlU4dlVaMTA2OUdRTm1ma2JERE5BTkhOZVhNZXJYNERfQlhFTmdIa21LdTZLcmhHSXdockgwOFBjY1h5?oc=5)
+
+---
+
+### [HR陽性HER2陰性の転移乳癌へのT-DXd投与で病勢進行後にDato-DXdへ切り替えても有用な臨床効果は認められない可能性【SABCS 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxONnV1WmFnMzhJTUR6UlFsbFlJSElLanU1TlhJZk54V2FvMF9uN2lKZVJYWjkxVmZOU1diQ2lkcTBjWG5KbF9aVDRuNEladDBmd3NxcjFndi1QSlhUUEVFcDJJeE9jTEJ6VElkd3FTRzNxVDktUVlia2RwdHI3Wkh6RE9WeVp1cGRX?oc=5)
+
+2026-12-11 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
+
+出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxONnV1WmFnMzhJTUR6UlFsbFlJSElLanU1TlhJZk54V2FvMF9uN2lKZVJYWjkxVmZOU1diQ2lkcTBjWG5KbF9aVDRuNEladDBmd3NxcjFndi1QSlhUUEVFcDJJeE9jTEJ6VElkd3FTRzNxVDktUVlia2RwdHI3Wkh6RE9WeVp1cGRX?oc=5)
+
+---
+
+### [術前MRIと病理学的因子で早期乳癌の乳房温存術後の放射線治療省略が可能な患者を同定できる可能性【SABCS 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdlQxbG1FUG94QTVydEE0cXRZTUdtMWtqcjczVEtqV3ptSzdnTXFtb040QjQxaHN2NDR4T0VQYi0zMk9famNPN0g1MGMwSk5ZOTFZMXZxNlZWaldBWXZTa2l4UklnNVRaaWV2bW5IS1E2T1J5MlpsRzZ4RGRNSzBVVU1Fb0JzUXZV?oc=5)
+
+2026-12-11 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
+
+出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdlQxbG1FUG94QTVydEE0cXRZTUdtMWtqcjczVEtqV3ptSzdnTXFtb040QjQxaHN2NDR4T0VQYi0zMk9famNPN0g1MGMwSk5ZOTFZMXZxNlZWaldBWXZTa2l4UklnNVRaaWV2bW5IS1E2T1J5MlpsRzZ4RGRNSzBVVU1Fb0JzUXZV?oc=5)
+
+---
+
+### [術前化学療法でリンパ節転移陰性となった乳癌への術後放射線治療に領域リンパ節照射の追加は浸潤性乳癌無再発期間を改善しないことが8年観察でも確認【SABCS 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxON2dZaWRnb0ZiVHN5NjJkcl9Fd01lQmtEYlZsYXpsNlp6eXdOQ3pySHVQR1lLaVJLZUlVYy1IOVZYeGg0VWxjN3RBSnJnYzdxQlQ3UXRtR3hzc2U3eWh1LVA1LVFXTHVXQnRUTGVXeDQ5YUd3bWdNclpvcW5aVmpOUmVXZzRueHlO?oc=5)
+
+2026-12-11 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
+
+出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxON2dZaWRnb0ZiVHN5NjJkcl9Fd01lQmtEYlZsYXpsNlp6eXdOQ3pySHVQR1lLaVJLZUlVYy1IOVZYeGg0VWxjN3RBSnJnYzdxQlQ3UXRtR3hzc2U3eWh1LVA1LVFXTHVXQnRUTGVXeDQ5YUd3bWdNclpvcW5aVmpOUmVXZzRueHlO?oc=5)
+
+---
+
+### [cT1-2N0M0の浸潤性HER2陽性早期乳癌への術前全身療法で臨床的完全奏効を達成した患者では乳房手術の省略が治療選択肢の1つになり得る【SABCS 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYUVOdHZna0VIN1RpVnhsT08xdC1kYmVGa0E1TWhLd00yNkFseEstVXJZd0dqQVZTWXpwb29uRUxKRnRKWVJValg0T0VpeGVZMFhjdEdieXhpekd4Z215dnlETE5sX3hYTW92dEd3a1NkMVhXdThPQ2xnWnlIVW5HUTh6NWdOS3Bk?oc=5)
+
+2026-12-11 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
+
+出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYUVOdHZna0VIN1RpVnhsT08xdC1kYmVGa0E1TWhLd00yNkFseEstVXJZd0dqQVZTWXpwb29uRUxKRnRKWVJValg0T0VpeGVZMFhjdEdieXhpekd4Z215dnlETE5sX3hYTW92dEd3a1NkMVhXdThPQ2xnWnlIVW5HUTh6NWdOS3Bk?oc=5)
 
 ---
 
@@ -358,186 +538,6 @@ last_modified_at: 2026-12-12
 <span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
 
 出典: [Science Tokyo](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhTXdGVHVEakY4TWlRdXBUVTNkMmhjVU56WVdEQzcyUWxuaDJISG9jMHI2Y3NyMlA0dEtyYjFLOENJSERrcWRXNjBnX09wRXpzMkRwRVdB?oc=5)
-
----
-
-### [高齢者のがん薬物療法GLの改訂ポイント【乳腺】／日本臨床腫瘍学会｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iYU1VQU9YZ1FFaGJzMjgyaFVUVFdwTjlRQ25FZ0FDajRjcS1pZ1c3V0hSN01XY2J6TTdDNDhFbnNLS0dJVEpKMXZkRzhBVWhaa2ZqSmhBbnlVRE1kYkFN?oc=5)
-
-2026-12-09 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iYU1VQU9YZ1FFaGJzMjgyaFVUVFdwTjlRQ25FZ0FDajRjcS1pZ1c3V0hSN01XY2J6TTdDNDhFbnNLS0dJVEpKMXZkRzhBVWhaa2ZqSmhBbnlVRE1kYkFN?oc=5)
-
----
-
-### [ロシアは、国内で製造された3種類の抗がん剤を販売承認した。](https://news.google.com/rss/articles/CBMinAFBVV95cUxPTHlaY2ZVTncwbktCVXBjYy1MdU8wSVFtd1hMTFJuc2Fwa2c2UVZGdVhQeHFLWVdhRFotUWpoOG5jYVZxcHdvQ0pLNzVsSXYySFFjZFRWeW1ab3k5YVJTd1ZlZmcwWFVkNUlyNldUSjhGUEVUekdaUWpNT0ZQMGFYck54VjdkdXFIdTZhUVZyM1hYVGJWbHA0YzV2blg?oc=5)
-
-2026-12-09 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPTHlaY2ZVTncwbktCVXBjYy1MdU8wSVFtd1hMTFJuc2Fwa2c2UVZGdVhQeHFLWVdhRFotUWpoOG5jYVZxcHdvQ0pLNzVsSXYySFFjZFRWeW1ab3k5YVJTd1ZlZmcwWFVkNUlyNldUSjhGUEVUekdaUWpNT0ZQMGFYck54VjdkdXFIdTZhUVZyM1hYVGJWbHA0YzV2blg?oc=5)
-
----
-
-### [ロシアは3種類の新たな抗がん剤の流通を承認した。](https://news.google.com/rss/articles/CBMiiAFBVV95cUxObmQzdmNtV1lCSFREQzVsRlhqNGtzZVhUS201TnZmRC1rcWVfblZTTnFadmlQclhoV2p1OFpnNlJwUVI4TDBuYVhUNi16c0p0Z1dUMXI4Umpsc1FoWnRZRlBzRGcyNjZ2YWpXZ3lNZGdlWmZVS0oyU25CdE4xN1hnWEV3RFpvMWF1?oc=5)
-
-2026-12-09 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxObmQzdmNtV1lCSFREQzVsRlhqNGtzZVhUS201TnZmRC1rcWVfblZTTnFadmlQclhoV2p1OFpnNlJwUVI4TDBuYVhUNi16c0p0Z1dUMXI4Umpsc1FoWnRZRlBzRGcyNjZ2YWpXZ3lNZGdlWmZVS0oyU25CdE4xN1hnWEV3RFpvMWF1?oc=5)
-
----
-
-### [がん治療のための断食に関する誤解](https://news.google.com/rss/articles/CBMihAFBVV95cUxNMGJYSVplMGZaaXhEblZ5RnZwcEJHMkt0eHhPeGdVSmZfWGZnMlRqbnhqdkRJVGVqd1BlaWhxWmhDSEI1M3d0VTNkcXlOLUV5bmctMUM4dWF0WkZ4MmRlMWVJWnEtSlZNV0lRS0J5QkpYbjZxcFJPQk81eHhmQnFCLXNjYTE?oc=5)
-
-2026-12-09 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxNMGJYSVplMGZaaXhEblZ5RnZwcEJHMkt0eHhPeGdVSmZfWGZnMlRqbnhqdkRJVGVqd1BlaWhxWmhDSEI1M3d0VTNkcXlOLUV5bmctMUM4dWF0WkZ4MmRlMWVJWnEtSlZNV0lRS0J5QkpYbjZxcFJPQk81eHhmQnFCLXNjYTE?oc=5)
-
----
-
-### [見逃すべきではない尿路がんの警告サイン](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOXdPT2ZEU25aOUFVLUFJRzlVM0NJYjlYTWpCbEEtdzhucXE5THZLekZvZW9CYjJsTkoxX2VQc3EteHpocXdCbFhtNkZLX1NubTRyRnFhaE9rQ2I4M3ZVYmRvYjlfeXBsdXJISUNsN0Zva1Z3dUctNHRTSEt3N2FyckZFa05uRklRR016M2o3S1MydklJSUpWeXRmUXZQdDlNSGpyS3JoS08?oc=5)
-
-2026-12-09 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [Laodong.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOXdPT2ZEU25aOUFVLUFJRzlVM0NJYjlYTWpCbEEtdzhucXE5THZLekZvZW9CYjJsTkoxX2VQc3EteHpocXdCbFhtNkZLX1NubTRyRnFhaE9rQ2I4M3ZVYmRvYjlfeXBsdXJISUNsN0Zva1Z3dUctNHRTSEt3N2FyckZFa05uRklRR016M2o3S1MydklJSUpWeXRmUXZQdDlNSGpyS3JoS08?oc=5)
-
----
-
-### [【岡山大学】大規模データを用いて統合失調症患者さんの肺がん治療の受療率を明らかに～特に、抗がん剤治療を受ける人が少ないことを確認～ - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE55V2p3Um9SaWRsdE1vbW9zb0Y2LTRLUGJhT0VxbXZjNDlnaDBtal9yNWM3TjU3MTBnX0lWQnpmdUxXbnVFbkEtLTNGaDBDRXRCWUxtX1lVS0RDNlB1SEFZT2dCZnk4d084bmc?oc=5)
-
-2026-12-09 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肺がん</span> <span class="news-indication-tag">統合失調症</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）；「肺がん」→ 既存の適応症</span>
-
-出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE55V2p3Um9SaWRsdE1vbW9zb0Y2LTRLUGJhT0VxbXZjNDlnaDBtal9yNWM3TjU3MTBnX0lWQnpmdUxXbnVFbkEtLTNGaDBDRXRCWUxtX1lVS0RDNlB1SEFZT2dCZnk4d084bmc?oc=5)
-
----
-
-### [「HPVワクチンの男性接種の意義を考える 急増する中咽頭がんとワクチンの役割」 折舘伸彦教授の講演を詳報（前編）](https://news.google.com/rss/articles/CBMiggFBVV95cUxOZnNObFBSNkZlVjljQ2tEZUs3QXFKZ09MTWZITzFOd0poSnFGRHZSMnFkd3BIN2FDT0FTNmRyR25uVS1iOTNnX1dVODNjeUpjcklTMG5xb0toSXg1dFl3UjdRVzVGSnNnbDBFek9HSi1IWEdtMUZXZExPeGphaUQxUUVB?oc=5)
-
-2026-12-09 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [岩永直子のニュースレター](https://news.google.com/rss/articles/CBMiggFBVV95cUxOZnNObFBSNkZlVjljQ2tEZUs3QXFKZ09MTWZITzFOd0poSnFGRHZSMnFkd3BIN2FDT0FTNmRyR25uVS1iOTNnX1dVODNjeUpjcklTMG5xb0toSXg1dFl3UjdRVzVGSnNnbDBFek9HSi1IWEdtMUZXZExPeGphaUQxUUVB?oc=5)
-
----
-
-### [RAS/BRAF野生型HER2陰性pMMR/MSSの転移性大腸がんにおける初回治療の薬剤選択基準、原発巣部位よりも分子学的選択が有用な可能性](https://news.google.com/rss/articles/CBMiSEFVX3lxTE50Q1R1R1did3RMLWgzLS1zVlQzYkxpdEJUbVRBbmM4NjRKVUFUdTZ3ZVFXMDVzQVZCUU5RWlBtVTRsekNyUy1ldA?oc=5)
-
-2026-12-09 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">大腸がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiSEFVX3lxTE50Q1R1R1did3RMLWgzLS1zVlQzYkxpdEJUbVRBbmM4NjRKVUFUdTZ3ZVFXMDVzQVZCUU5RWlBtVTRsekNyUy1ldA?oc=5)
-
----
-
-### [直腸がん、2度の再発でも娘の将来を見据えて治療と仕事を続ける日々](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1JRDlkNnJnY3F0cWJyQU04SFpCbFlmQTQ0UkhFaW1LN3hmUnZyZTk5eGJNbzh5NG1NMXZaZkY0a3J0TGIwSkFYaHhmdmxEbGRfLVJn?oc=5)
-
-2026-12-09 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">直腸がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1JRDlkNnJnY3F0cWJyQU04SFpCbFlmQTQ0UkhFaW1LN3hmUnZyZTk5eGJNbzh5NG1NMXZaZkY0a3J0TGIwSkFYaHhmdmxEbGRfLVJn?oc=5)
-
----
-
-### [ロシアががん治療薬の選択肢を拡大。](https://news.google.com/rss/articles/CBMieEFVX3lxTFBBZFc1bVJpYXlaYjlxZGdXc0NqcGVTMXRKOHNvdXRFMEFxaGxHVHJHY3JhTXlIY1FyZGFEVTM4RXpzQlc5MnM1WmtiUUVGMGVaQkJqVEZYWlUyUHlVRjk3VVFwTld3LVlHZ3lvdGlyOXRaU3lBaTNfVw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTFBBZFc1bVJpYXlaYjlxZGdXc0NqcGVTMXRKOHNvdXRFMEFxaGxHVHJHY3JhTXlIY1FyZGFEVTM4RXpzQlc5MnM1WmtiUUVGMGVaQkJqVEZYWlUyUHlVRjk3VVFwTld3LVlHZ3lvdGlyOXRaU3lBaTNfVw?oc=5)
-
----
-
-### [大和、Akesoの目標株価を130香港ドルに引き上げ 肺がん治療薬の世界第3相試験が成功 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTFBCdEpuZWNRQThMUjljR20wNmh2bUNBM2NTazdMS3FzWFVoSDM1aUZQODNMdnNET21XRzA1M19aUDZYdTNPdEhXeDNoc3NRM3dIT1RNRW1ESEdYcGliZkJpTnhjUGE1ZDJpOGx0YmlLVWVRQlR3?oc=5)
-
-2026-12-08 <span class="news-indication-tag">肺がん</span>
-
-<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
-
-出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTFBCdEpuZWNRQThMUjljR20wNmh2bUNBM2NTazdMS3FzWFVoSDM1aUZQODNMdnNET21XRzA1M19aUDZYdTNPdEhXeDNoc3NRM3dIT1RNRW1ESEdYcGliZkJpTnhjUGE1ZDJpOGx0YmlLVWVRQlR3?oc=5)
-
----
-
-### [初期乳がん患者向け新薬、米国で承認…巨大市場を狙う](https://news.google.com/rss/articles/CBMigAFBVV95cUxOOENsVS1fclhZYWRQdjZ4YmFQWG5QNl8wRmJzQlJXLVFrLVlELWo5a1dEcWdIY0hHSVNKcGl0T2QzNExQdWd4V0pXSWZHUzRfUTlsU2J1QVBPWkkzMUlvSndQazB4NTZfbUtZbHBzMl9kbV8xalpoWXQwN3F5aC1haA?oc=5)
-
-2026-12-08 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [조선일보](https://news.google.com/rss/articles/CBMigAFBVV95cUxOOENsVS1fclhZYWRQdjZ4YmFQWG5QNl8wRmJzQlJXLVFrLVlELWo5a1dEcWdIY0hHSVNKcGl0T2QzNExQdWd4V0pXSWZHUzRfUTlsU2J1QVBPWkkzMUlvSndQazB4NTZfbUtZbHBzMl9kbV8xalpoWXQwN3F5aC1haA?oc=5)
-
----
-
-### [57歳の男性が腕に3回目の再発性軟部組織がんを患う](https://news.google.com/rss/articles/CBMiswFBVV95cUxPZUhaYVl2MmtncXZsMnVYVUtqRUpuYkRKRGZJVjh2VUV6YUFCaVZ5SmhQdGpnVXVEMHZCWExoQm5KTFg3WkdvTWhyYnJLQUZNbU9lS2kzX0o2TWE0S1NCcjE0M1Q0SzlyNkwxY2JlNV85WjFTVWl3NDlFcHhLWFhKSExzb0FGUWU1bHFCMEFJaEpVSFJSRnJLci1SVzBQOFpUMjdkYlFsNHU0RGRGTERrZ2hQMA?oc=5)
-
-2026-12-08 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [Laodong.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxPZUhaYVl2MmtncXZsMnVYVUtqRUpuYkRKRGZJVjh2VUV6YUFCaVZ5SmhQdGpnVXVEMHZCWExoQm5KTFg3WkdvTWhyYnJLQUZNbU9lS2kzX0o2TWE0S1NCcjE0M1Q0SzlyNkwxY2JlNV85WjFTVWl3NDlFcHhLWFhKSExzb0FGUWU1bHFCMEFJaEpVSFJSRnJLci1SVzBQOFpUMjdkYlFsNHU0RGRGTERrZ2hQMA?oc=5)
-
----
-
-### [ホーチミン市腫瘍病院におけるがん治療の質向上に向けた連携](https://news.google.com/rss/articles/CBMitgFBVV95cUxNM1o5ZVQ0MV9PcklkM2N4Z2JHSW5xNThrYXdKVmRRWkZ6WHRaUkFqT0NGRFJfaFlEYmFoMXdYMnlGOHFuc01tQ2dkcHRBalZ0a1pDY01XbkVyWERwYnNHcXFUT2hQTGsxOVZhZl9zc09kOXRtNGlLemRuenhpZ0haYl9wN2lDUzZreXdPZ3FESDIxWkpvTV9qR3lzX2NlcERrYTFoVkJvMmNpYzVQQklSaEhCZFBZUQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMitgFBVV95cUxNM1o5ZVQ0MV9PcklkM2N4Z2JHSW5xNThrYXdKVmRRWkZ6WHRaUkFqT0NGRFJfaFlEYmFoMXdYMnlGOHFuc01tQ2dkcHRBalZ0a1pDY01XbkVyWERwYnNHcXFUT2hQTGsxOVZhZl9zc09kOXRtNGlLemRuenhpZ0haYl9wN2lDUzZreXdPZ3FESDIxWkpvTV9qR3lzX2NlcERrYTFoVkJvMmNpYzVQQklSaEhCZFBZUQ?oc=5)
-
----
-
-### [直腸がんの治療から5年後、患者に新たな癌が発見され、特別な手術を受けた。](https://news.google.com/rss/articles/CBMiuwFBVV95cUxObXBxY3Yteld6ZE1FVVo5c3VHYk1leUdrb3VZT3Z2WjhQZ1JpYmVIVm5sUmNFN1FpTmx3XzUxS01rMTJsd2M0a1c1NHhXbno2cmR1UllIUlc4T2VJaXJneFIzVm1XZkxTbFFWSkZpZmRJR3dyb25UUkZrYXNOS21UMHRNd0UxcDFaTUVMSmZacVo4TzVIZUUyamVDMTV2Z3RJMk9CX0JCSlE4aXB2TVRKdWFDTXpXOURNakNJ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">癌</span> <span class="news-indication-tag">直腸がん</span>
-
-<span class="news-basis">対応：「癌」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuwFBVV95cUxObXBxY3Yteld6ZE1FVVo5c3VHYk1leUdrb3VZT3Z2WjhQZ1JpYmVIVm5sUmNFN1FpTmx3XzUxS01rMTJsd2M0a1c1NHhXbno2cmR1UllIUlc4T2VJaXJneFIzVm1XZkxTbFFWSkZpZmRJR3dyb25UUkZrYXNOS21UMHRNd0UxcDFaTUVMSmZacVo4TzVIZUUyamVDMTV2Z3RJMk9CX0JCSlE4aXB2TVRKdWFDTXpXOURNakNJ?oc=5)
-
----
-
-### [直腸癌の治療、女性は子宮癌を患い続ける](https://news.google.com/rss/articles/CBMisgFBVV95cUxPS0pETTJOMFpoaGs1SHJiTkY1Z1ZZM2hwakdUeElNYmNOd1FTR1RjZVVGd3lwTHVObE84WUlyQU4zOXVQVGJMUlcwT2liZmZ1QUZ1MVFNb0JyVHhxMnJUaVlXYlRHeVMzSFM4SG5lbE1yQklBLTNQUm0za1RrcUFFU3BNTVhHM2h3RDRZakE4WUtWMlNjc1lTYWhFNGMzWExPcDB5UjNSUjBhbm1zV3FKbThB?oc=5)
-
-2026-12-08 <span class="news-indication-tag">癌</span>
-
-<span class="news-basis">対応：「癌」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [Laodong.vn](https://news.google.com/rss/articles/CBMisgFBVV95cUxPS0pETTJOMFpoaGs1SHJiTkY1Z1ZZM2hwakdUeElNYmNOd1FTR1RjZVVGd3lwTHVObE84WUlyQU4zOXVQVGJMUlcwT2liZmZ1QUZ1MVFNb0JyVHhxMnJUaVlXYlRHeVMzSFM4SG5lbE1yQklBLTNQUm0za1RrcUFFU3BNTVhHM2h3RDRZakE4WUtWMlNjc1lTYWhFNGMzWExPcDB5UjNSUjBhbm1zV3FKbThB?oc=5)
-
----
-
-### [子宮がん肉腫ステージ4B、手術不可の現実を受け入れがんと共に生きる](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9MUlZfM1d2MTVZbXpkLVl6TUZxVFlveXVUeUFSUUpFWmwxMzVfMWlONmlvZ1FaMW1YRDNfN090YktWY3E2R2JlZ0lqWG14a01OREJJ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9MUlZfM1d2MTVZbXpkLVl6TUZxVFlveXVUeUFSUUpFWmwxMzVfMWlONmlvZ1FaMW1YRDNfN090YktWY3E2R2JlZ0lqWG14a01OREJJ?oc=5)
-
----
-
-### [非小細胞肺がんステージ3B、たった2cmの腫瘍で変わった人生と深まった家族の絆](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RSVl1T0dSTW4xTUswS2pzd0J1bFMxbDBSYVUwQlhJQW9rN1hzcUhMa0VmLTNjZFNuRDBQdWcyOVhtTmhoUXkzOUs4dnRCMTg0bDhZ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">非小細胞肺がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）；「非小細胞肺がん」→ 既存の適応症</span>
-
-出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RSVl1T0dSTW4xTUswS2pzd0J1bFMxbDBSYVUwQlhJQW9rN1hzcUhMa0VmLTNjZFNuRDBQdWcyOVhtTmhoUXkzOUs4dnRCMTg0bDhZ?oc=5)
 
 ---
 

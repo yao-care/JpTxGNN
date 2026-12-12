@@ -32,6 +32,14 @@ last_modified_at: 2026-12-12
 
 ## 関連ニュース（50 件）
 
+### [冬に免疫力を高め、感染症を予防する方法。](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdW9PdmU0bWRFV19iamF3WU5kWk9ldnZLTFlGRVdwMWg3ejFGUFNNYVRRYkZyX01KYzZ0RUhTcmZwRzRGZWU4VHlQbFkwaElndDRTdS1iVEl0TVVFUnlYeE0zd2NRS2VhbjJkNUo5YjAyZlVLYW9JV2pVWG5UYnlFYmdYYmhXSTJO?oc=5)
+
+2026-12-12
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdW9PdmU0bWRFV19iamF3WU5kWk9ldnZLTFlGRVdwMWg3ejFGUFNNYVRRYkZyX01KYzZ0RUhTcmZwRzRGZWU4VHlQbFkwaElndDRTdS1iVEl0TVVFUnlYeE0zd2NRS2VhbjJkNUo5YjAyZlVLYW9JV2pVWG5UYnlFYmdYYmhXSTJO?oc=5)
+
+---
+
 ### [インフルエンザA型感染後2日目に急性呼吸不全を発症。](https://news.google.com/rss/articles/CBMibkFVX3lxTE13eTFPRW1VMjZJb01ib1pYVmN0NllBazdncU42WFNRLVFZMUcxeHNUenBxM2VCQk10S2szWVNMZFMtWWNMN1E5czZMcVRQOEtLRHBpdDhhcmZ5SllaTDBXOWJONWhRUV9QaU9tZTlB?oc=5)
 
 2026-12-11
@@ -77,6 +85,14 @@ last_modified_at: 2026-12-12
 2026-12-10
 
 出典: [サライ.jp](https://news.google.com/rss/articles/CBMiQEFVX3lxTE80OTdxUDlnODdzbEdBSnRaS21JQnE4bFhuMmc2V1RsZ3d3bWJCVnJqaE5WRjE3N0RUOHRIdm1WSmk?oc=5)
+
+---
+
+### [わずか2日間でA型インフルエンザに感染、女性は重度の呼吸不全、心不全](https://news.google.com/rss/articles/CBMiogFBVV95cUxPSU9lMlhVdGZPdGg5c3dHY3ZjZkgwYTc4SGlZSExOSDhBTXFwY0FnZVctTG45ZHJXSi1LLVRkRnRrZ0cwdU5jN25mSVp0QzBDd1JWUWlkTVMwRmtXc2E3ZDBCNkFCVEl4LTJvNjI4anAxNFB5WlhESmZNQTJrTzBGZW9GOENPVGxrMlphUjJ4eWNNRnphTEUtZW15S052TTExblE?oc=5)
+
+2026-12-10
+
+出典: [Laodong.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxPSU9lMlhVdGZPdGg5c3dHY3ZjZkgwYTc4SGlZSExOSDhBTXFwY0FnZVctTG45ZHJXSi1LLVRkRnRrZ0cwdU5jN25mSVp0QzBDd1JWUWlkTVMwRmtXc2E3ZDBCNkFCVEl4LTJvNjI4anAxNFB5WlhESmZNQTJrTzBGZW9GOENPVGxrMlphUjJ4eWNNRnphTEUtZW15S052TTExblE?oc=5)
 
 ---
 
@@ -413,22 +429,6 @@ last_modified_at: 2026-12-12
 2026-11-25
 
 出典: [国立健康危機管理研究機構](https://news.google.com/rss/articles/CBMiggFBVV95cUxQUmtlRGtHV3ZYdFpjU2FuRVVLbEdVSTItbXJfamdFdUdyOUVTNzBMeTF5eEUySU9pNndtY1Q3eFVwLVkwRzRMVm9IcUhValdHaE5LZm9vMlJOc0EzQS1Fc2NtSDNBSGhldFRuVkJzTU9UVkNFVzJYRkV6SDJaaG41WkVn?oc=5)
-
----
-
-### [小児インフルエンザワクチンの効果（2025/26シーズン）～入院した発熱患者を対象に, 不活化・経鼻生ワクチンともA型に有効](https://news.google.com/rss/articles/CBMiggFBVV95cUxQZGRnazBPLWV5ckgtMFc4ZDc5Y2FYaFJjSmpWdnJhcUhkeTdhTl9QTGF3Z2Vjc3Y0OWo5eGtGVDlPQmpUUFBSTE9VQmhleDB5ZnptdGxBcm5FWndEVkJBNHl6aUNtVXliSHdqN0RkS3c0RnlFbTllSkJmNjdmQ1E3cjh3?oc=5)
-
-2026-11-25
-
-出典: [国立健康危機管理研究機構](https://news.google.com/rss/articles/CBMiggFBVV95cUxQZGRnazBPLWV5ckgtMFc4ZDc5Y2FYaFJjSmpWdnJhcUhkeTdhTl9QTGF3Z2Vjc3Y0OWo5eGtGVDlPQmpUUFBSTE9VQmhleDB5ZnptdGxBcm5FWndEVkJBNHl6aUNtVXliSHdqN0RkS3c0RnlFbTllSkJmNjdmQ1E3cjh3?oc=5)
-
----
-
-### [令和8（2026）年度インフルエンザワクチン用製造株とその推奨理由](https://news.google.com/rss/articles/CBMiggFBVV95cUxOTXJ6OHBmcFBUMXBrQURrd2Z1R1cwbkJ2U3phNmFyaXFVdDFId3ZaUk1ZU3N2SUMyQ1VIdzVLSFF1RzlKZUpacWt3NEktRXFGRnFxR21XanpDbGI3Yl9nam1JYlpNZ2xXYzVNdDlNcWRUenRONW5ZcjNGSV9wa2NhR2dR?oc=5)
-
-2026-11-25
-
-出典: [国立健康危機管理研究機構](https://news.google.com/rss/articles/CBMiggFBVV95cUxOTXJ6OHBmcFBUMXBrQURrd2Z1R1cwbkJ2U3phNmFyaXFVdDFId3ZaUk1ZU3N2SUMyQ1VIdzVLSFF1RzlKZUpacWt3NEktRXFGRnFxR21XanpDbGI3Yl9nam1JYlpNZ2xXYzVNdDlNcWRUenRONW5ZcjNGSV9wa2NhR2dR?oc=5)
 
 ---
 

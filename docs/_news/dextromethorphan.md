@@ -279,6 +279,16 @@ last_modified_at: 2026-12-12
 
 ---
 
+### [EuBiologics、デンマーク研究所の結核ワクチン製造に参画](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNW92TF94RmEwM2p2SllSU3dVRkVCSi02VG56b2ljbjhnQTc2aVJGelNrdHRQQ3RST3BEYkRaR0tFYlZNb2VHQmJDOHFaQmt2T2xSYmJMSFZUVDRGTWw1dmVvazByelpKbzVmRzQwZDE3WXNydFJQWHB2eHVSb2xyTNIBlAFBVV95cUxQcVVaRktycHU0TjRfNGd0Z0t2NnQ2VTN4cjlwVFRYTGY4LXl0Ty1EMHh4MEZUcXhnT2ExQW1DVi1meF9NSWFDTW1KR1lKR2pQT1c4bGxxRS0zUjJyYVpJZDctWWc2TW5tcEotdWRFOHFqWFd0ZUpQeFQwaUc2Ry05dzdwQmNkel9UcEo2SmRpM3ViaXpz?oc=5)
+
+2026-12-08 <span class="news-indication-tag">結核</span>
+
+<span class="news-basis">対応：「結核」→ 既存の適応症</span>
+
+出典: [Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNW92TF94RmEwM2p2SllSU3dVRkVCSi02VG56b2ljbjhnQTc2aVJGelNrdHRQQ3RST3BEYkRaR0tFYlZNb2VHQmJDOHFaQmt2T2xSYmJMSFZUVDRGTWw1dmVvazByelpKbzVmRzQwZDE3WXNydFJQWHB2eHVSb2xyTNIBlAFBVV95cUxQcVVaRktycHU0TjRfNGd0Z0t2NnQ2VTN4cjlwVFRYTGY4LXl0Ty1EMHh4MEZUcXhnT2ExQW1DVi1meF9NSWFDTW1KR1lKR2pQT1c4bGxxRS0zUjJyYVpJZDctWWc2TW5tcEotdWRFOHFqWFd0ZUpQeFQwaUc2Ry05dzdwQmNkel9UcEo2SmRpM3ViaXpz?oc=5)
+
+---
+
 ### [画像2 / 130＞【実話】1歳の娘が喘息性気管支炎で入院!?母は仕事を休めず親子のリアルな入院生活を描く【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kSGFPOUJKSXotZXF5c0RfZ1NMSmxhSFVubXZRZkxnajdDXzUyS3BJUEFFaWVmSC1OejJITDhlc0VqRkZ2d3JKc1NDbWZ0bENmUUZkT2lSajFmRVo0Q3BRMmtjNUY2X2FuX3VyWFV3?oc=5)
 
 2026-12-08 <span class="news-indication-tag">喘息</span> <span class="news-indication-tag">気管支炎</span>
@@ -526,16 +536,6 @@ last_modified_at: 2026-12-12
 <span class="news-basis">対応：「風邪」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9CRnRqWHh2T3hTMnFpOV93N0QySlE0NkNNbDh4WlFwQ3dNcm5SR01JUUYzV2ZyOVRsNlEzSnNkZGx0a1dYNDBzeFh2aHFZVDZkMGozUUpYdkVKRU1QSVE?oc=5)
-
----
-
-### [インフルでも風邪でもない…子どもの発熱が続くとき見逃してはいけない｢心臓に後遺症が残りうる｣病気の名前](https://news.google.com/rss/articles/CBMihwFBVV95cUxQSkJvbWY0SmVJUW4yVFk4T2IxQ3N3eDlhYWVCcmxGUzhQQjFYTW9TT2s5YlhWZTJCdC1RV0ladW9hQjltSlM4V3JuWDdLUnRfSkV4YmJ0cENTYWRET1Z4TXZLUVNWTFFBNldrSUVBbHY4b2EwT1pHVUhkRWVfUl9wa19VX0xwdVE?oc=5)
-
-2026-11-26 <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
-
-出典: [Yahoo!ファイナンス](https://news.google.com/rss/articles/CBMihwFBVV95cUxQSkJvbWY0SmVJUW4yVFk4T2IxQ3N3eDlhYWVCcmxGUzhQQjFYTW9TT2s5YlhWZTJCdC1RV0ladW9hQjltSlM4V3JuWDdLUnRfSkV4YmJ0cENTYWRET1Z4TXZLUVNWTFFBNldrSUVBbHY4b2EwT1pHVUhkRWVfUl9wa19VX0xwdVE?oc=5)
 
 ---
 

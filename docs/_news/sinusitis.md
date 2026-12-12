@@ -3,9 +3,9 @@ layout: default
 title: "副鼻腔炎 (sinusitis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "副鼻腔炎 (sinusitis) に関する健康ニュース。ニュース 5 件、関連医薬品 1 件。"
+description: "副鼻腔炎 (sinusitis) に関する健康ニュース。ニュース 6 件、関連医薬品 1 件。"
 permalink: /news/sinusitis/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-12
 ---
 
 # 副鼻腔炎 (sinusitis) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="副鼻腔炎 (sinusitis) に関するニュースは？">
-<strong>副鼻腔炎 (sinusitis)</strong> には現在 <strong>5 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>副鼻腔炎 (sinusitis)</strong> には現在 <strong>6 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-07
 </ul>
 </div>
 
-## 関連ニュース（5 件）
+## 関連ニュース（6 件）
+
+### [宇徳敬子、副鼻腔炎を報告「色んなこと乗り越えながら今を生きてます」（テレビ朝日系（ANN））](https://news.google.com/rss/articles/CBMif0FVX3lxTE4xWk44b3MyLWx5OFJLdDV4WXFUdFZlY0xYTkFtQVUzaFIxUkdSY2oxZVdGM0F4RlQ3cm4yX0ZLbUpoeF9Wekt2MmJ2ZERrWGtVcnoxOWpmY2xxNU94VW4xYXdBNVpQRnh0NkRQVkVOeDhrcGpEemFGOHQ4Rm44eW8?oc=5)
+
+2026-12-10
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE4xWk44b3MyLWx5OFJLdDV4WXFUdFZlY0xYTkFtQVUzaFIxUkdSY2oxZVdGM0F4RlQ3cm4yX0ZLbUpoeF9Wekt2MmJ2ZERrWGtVcnoxOWpmY2xxNU94VW4xYXdBNVpQRnh0NkRQVkVOeDhrcGpEemFGOHQ4Rm44eW8?oc=5) · [テレ朝NEWS](https://news.google.com/rss/articles/CBMicEFVX3lxTE9xNGFIQTFrSjFxLXE0X29ES1dBeGhoUWszaVJXb1Jka3JxT3kweGZ2WUk0S01PUW9MSFBZQVlpMmNFQzdRWlNQQU1qMDdtQUc0UFoyRGZpUzFPLUd0ajNJN1RpazlEcUdWTlpvRjBsNGc?oc=5)
+
+---
 
 ### [「隠れた」真菌感染症の危険性と、副鼻腔炎が再発した際の警告。](https://news.google.com/rss/articles/CBMimwFBVV95cUxNX0tWYm1GbEpRVGxsZUNnYm0tblVoRzlwa0RvZGhCVG9XM1ZfczQyZFdZYXhUR3c2UVA4VHB6c1JPM08tZUFYZTlhRERFQzZ6N09FRmVPRXh5bkJBNFJzVWtEWlQ4dm41LTN4bFhhSmlyaW1lUmpkMXF2bXl2ZTY5aWk4RDRjdWh3YzBJeFZMRlpoVHk1bG9laTRWaw?oc=5)
 

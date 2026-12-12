@@ -3,7 +3,7 @@ layout: default
 title: "結核 (tuberculosis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "結核 (tuberculosis) に関する健康ニュース。ニュース 1 件、関連医薬品 2 件。"
+description: "結核 (tuberculosis) に関する健康ニュース。ニュース 2 件、関連医薬品 2 件。"
 permalink: /news/tuberculosis/
 last_modified_at: 2026-12-12
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="結核 (tuberculosis) に関するニュースは？">
-<strong>結核 (tuberculosis)</strong> には現在 <strong>1 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>結核 (tuberculosis)</strong> には現在 <strong>2 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,21 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## 関連ニュース（1 件）
+## 関連ニュース（2 件）
 
 ### [長引くせきに要注意「過去の病気ではない結核」 20年以上たってから再発するケースも 健康カフェ（305）（産経新聞）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9naDdtQVFydHdlOW50TVRwc2dKVHZBUzUwbHRjeENIT09NdXBKV01aS3JfX01scUdfQlZLVkxTNi10b0psWjNveFl3RHRJTGpkYTNXNG9ndC1YVnNuQk5OaGljZUtleEE2YUhvVEFPZDFqN1BLbi10cXk4Z0V6LWs?oc=5)
 
 2026-12-11
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9naDdtQVFydHdlOW50TVRwc2dKVHZBUzUwbHRjeENIT09NdXBKV01aS3JfX01scUdfQlZLVkxTNi10b0psWjNveFl3RHRJTGpkYTNXNG9ndC1YVnNuQk5OaGljZUtleEE2YUhvVEFPZDFqN1BLbi10cXk4Z0V6LWs?oc=5)
+
+---
+
+### [EuBiologics、デンマーク研究所の結核ワクチン製造に参画](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNW92TF94RmEwM2p2SllSU3dVRkVCSi02VG56b2ljbjhnQTc2aVJGelNrdHRQQ3RST3BEYkRaR0tFYlZNb2VHQmJDOHFaQmt2T2xSYmJMSFZUVDRGTWw1dmVvazByelpKbzVmRzQwZDE3WXNydFJQWHB2eHVSb2xyTNIBlAFBVV95cUxQcVVaRktycHU0TjRfNGd0Z0t2NnQ2VTN4cjlwVFRYTGY4LXl0Ty1EMHh4MEZUcXhnT2ExQW1DVi1meF9NSWFDTW1KR1lKR2pQT1c4bGxxRS0zUjJyYVpJZDctWWc2TW5tcEotdWRFOHFqWFd0ZUpQeFQwaUc2Ry05dzdwQmNkel9UcEo2SmRpM3ViaXpz?oc=5)
+
+2026-12-08
+
+出典: [Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNW92TF94RmEwM2p2SllSU3dVRkVCSi02VG56b2ljbjhnQTc2aVJGelNrdHRQQ3RST3BEYkRaR0tFYlZNb2VHQmJDOHFaQmt2T2xSYmJMSFZUVDRGTWw1dmVvazByelpKbzVmRzQwZDE3WXNydFJQWHB2eHVSb2xyTNIBlAFBVV95cUxQcVVaRktycHU0TjRfNGd0Z0t2NnQ2VTN4cjlwVFRYTGY4LXl0Ty1EMHh4MEZUcXhnT2ExQW1DVi1meF9NSWFDTW1KR1lKR2pQT1c4bGxxRS0zUjJyYVpJZDctWWc2TW5tcEotdWRFOHFqWFd0ZUpQeFQwaUc2Ry05dzdwQmNkel9UcEo2SmRpM3ViaXpz?oc=5)
 
 ---
 
