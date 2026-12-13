@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "かぜ (common cold) 関連ニュース"
+title: "風邪 (common cold) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "かぜ (common cold) に関する健康ニュース。ニュース 43 件、関連医薬品 3 件。"
+description: "風邪 (common cold) に関する健康ニュース。ニュース 45 件、関連医薬品 3 件。"
 permalink: /news/common-cold/
 last_modified_at: 2026-12-13
 ---
 
-# かぜ (common cold) 関連ニュース
+# 風邪 (common cold) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="かぜ (common cold) に関するニュースは？">
-<strong>かぜ (common cold)</strong> には現在 <strong>43 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<p class="key-answer" data-question="風邪 (common cold) に関するニュースは？">
+<strong>風邪 (common cold)</strong> には現在 <strong>45 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「かぜ」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「風邪」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -39,7 +39,23 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 関連ニュース（43 件）
+## 関連ニュース（45 件）
+
+### [インフルエンザから早く復活したい。医師の教える「風邪の日に気をつけたい食事と行動」 - Business Insider Japan](https://news.google.com/rss/articles/CBMigwFBVV95cUxORnA3LWJvNXFJQUVrZ2NmQUYzTF9faDRmaFhldEQyc0NCNURCb0pQY3Njcy1KRmxLOEdDMXVDMlNqQWdqcENSQjVyUDBNaDZQNjVxc1pESnAwYkVDeF9zMVVQRV93UjAxbVB2TjRXQXpnbjNUcmF5X05xRDBqbUlEVTQ0RQ?oc=5)
+
+2026-12-13
+
+出典: [Business Insider Japan](https://news.google.com/rss/articles/CBMigwFBVV95cUxORnA3LWJvNXFJQUVrZ2NmQUYzTF9faDRmaFhldEQyc0NCNURCb0pQY3Njcy1KRmxLOEdDMXVDMlNqQWdqcENSQjVyUDBNaDZQNjVxc1pESnAwYkVDeF9zMVVQRV93UjAxbVB2TjRXQXpnbjNUcmF5X05xRDBqbUlEVTQ0RQ?oc=5)
+
+---
+
+### [風邪のとき抗生物質は効かないってホント？ 医師が教える、風邪薬の役割 - Ameba News [アメーバニュース]](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uaERJRjRQdHdMR2RjOW9iU2lwcEpOX2w4bGg1LTBCaEYybk1fel9OcGpWdVlrTFZ0ZGFNeTFoNFVNck9EandmZWEwWElUTDlDUWtseXVOdVk?oc=5)
+
+2026-12-13
+
+出典: [Ameba News [アメーバニュース]](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uaERJRjRQdHdMR2RjOW9iU2lwcEpOX2w4bGg1LTBCaEYybk1fel9OcGpWdVlrTFZ0ZGFNeTFoNFVNck9EandmZWEwWElUTDlDUWtseXVOdVk?oc=5)
+
+---
 
 ### [【ドラクエモンスターズ4】かぜきりのはねの入手方法と必要数・効果【DQM4】](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBzQlM3UnVqSDNDcll5UGw0ZkZ3WUlPdmcyMVJGZUUwU3BqNmw5LVRKcHUzLUJ3aUZsY0d0ZmZ6ZjZQS3FyRVlGVA?oc=5)
 

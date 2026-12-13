@@ -3,7 +3,7 @@ layout: default
 title: "肺炎 (pneumonia) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "肺炎 (pneumonia) に関する健康ニュース。ニュース 17 件、関連医薬品 9 件。"
+description: "肺炎 (pneumonia) に関する健康ニュース。ニュース 18 件、関連医薬品 9 件。"
 permalink: /news/pneumonia/
 last_modified_at: 2026-12-13
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="肺炎 (pneumonia) に関するニュースは？">
-<strong>肺炎 (pneumonia)</strong> には現在 <strong>17 件</strong>の関連ニュースと 9 件の関連医薬品があります。
+<strong>肺炎 (pneumonia)</strong> には現在 <strong>18 件</strong>の関連ニュースと 9 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 関連ニュース（17 件）
+## 関連ニュース（18 件）
 
 ### [慣れっこになっていないか「インフルエンザ」の流行──対策は今のままでいいの？ #エキスパートトピ（石田雅彦） - エキスパート](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaVVvTm5mTXhabTk2LUVFSFNJaWRNUUVPdjJvWXZUT201VmpyYkNKUzlZNWdKN2hhR09WQjhPQy1lbExNTHg1a3pNNnkwaGRYLU5MeEVGUDFEUV9iSElsT3ZlVE5ZRW5obXQ3X1JoX3NPbGEzTjY1WU1TTU1VbVZYbTIzV0tkenNK?oc=5)
 
@@ -77,6 +77,14 @@ last_modified_at: 2026-12-13
 2026-12-09
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/973d9a1cb9d051459f552db46fd3e7da9d1f2e32?source=rss)
+
+---
+
+### [間質性肺炎に伴う肺高血圧症、「超エキスパートに任せる時代は終わった」](https://news.google.com/rss/articles/CBMif0FVX3lxTE95bjZsZndxS0RIemhvLWF0QVBmRm9FLXRiUHluSHRTWnJhUWd6elZKYjZFdnNWczRWUUU3UDctRlhzeC1CSWVpazZKMzBQUEp5X0NJZEhYc2xxYm9zUDh1QWcwcWxZZmUwNWVRczBZdWtaVGRKZmhzV2JXVkpkRUk?oc=5)
+
+2026-12-08
+
+出典: [日経メディカル](https://news.google.com/rss/articles/CBMif0FVX3lxTE95bjZsZndxS0RIemhvLWF0QVBmRm9FLXRiUHluSHRTWnJhUWd6elZKYjZFdnNWczRWUUU3UDctRlhzeC1CSWVpazZKMzBQUEp5X0NJZEhYc2xxYm9zUDh1QWcwcWxZZmUwNWVRczBZdWtaVGRKZmhzV2JXVkpkRUk?oc=5)
 
 ---
 

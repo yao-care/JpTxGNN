@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Enzalutamide に関する健康ニュース。予測適応症 5 件。"
 permalink: /news/enzalutamide/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # Enzalutamide 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Enzalutamide に関するニュースは？">
-<strong>Enzalutamide</strong> には現在 <strong>5 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
+<strong>Enzalutamide</strong> には現在 <strong>6 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/enzalutamide/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（5 件）
+## 関連ニュース（6 件）
 
 ### [前立腺がんの病巣だけを狙い撃ち 京都府立医科大が新たな治療法を開発、保険適用へ](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JRXpzZERSLU9aSUpEaExMWmxWd3o1enlNeGREakhpMjVKNHFKYnlIU1dQWGc1VThLMjJZSUlqbmpqQWt0cUJJeVFPRTB5NHAwc0h0T3NKZTE?oc=5)
 
@@ -46,6 +46,16 @@ last_modified_at: 2026-12-10
 <span class="news-basis">対応：「前立腺がん」→ 既存の適応症</span>
 
 出典: [京都新聞デジタル](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JRXpzZERSLU9aSUpEaExMWmxWd3o1enlNeGREakhpMjVKNHFKYnlIU1dQWGc1VThLMjJZSUlqbmpqQWt0cUJJeVFPRTB5NHAwc0h0T3NKZTE?oc=5)
+
+---
+
+### [『踊る大捜査線』北村総一朗さん死去、91歳…肝臓がんを隠して撮影→前立腺がん・喉頭がん・膵臓がんで闘病 | スマートニュース](https://news.google.com/rss/articles/CBMiugVBVV95cUxNeFMyRzJoamdIdEE4TUlBZUd2SENPNVJjMU9zbXlrVDdYTUlYTkF4RFpBazdjZGFrS2VEa2VXbERuUDJzU2EtUUFuVWZTS0puTzRkckpGVThzeDZheTc0QVppUy1QTHNUSWh2WFM0SXUxcF9ZczdmbUFPa2dQeWR1Ry1YZ2RxTVVFZm5FMXl2Q2ZVVE51YmRwQS1zVkw5djdnemZtT0R1dzE0TC1SUTNFY19UVG5OOHZPZXNic3VuN1dFNGtJeUc0QjNBZ2xTYk12VjNtODJpRXFIWHFnUlZoN3JKVThvQnh3bEM5WlhhOXc0OWdUdlBkQ2M2cjUxVU9JM0dMc01sT0NQcVg2MDM3VlRaVXRtemlTRVJnMm5WVmwwdFJ5YmRkM3NVUUZsX21JUTU5ZUM1VjNwMHBnZmlwRUhSOGZ0b3g4MVF6Vkg2QTVlcXlKWnp2WUw2aWJxTE1feTI5OVIxbmJLZHA0aTFWX2NUcGp5TjJBSllyb2pJV0J4X3I5ejJQRXpBV0hFWm5LclprYVVEVGltZTNsN05jRVFQdjF4cWM3OGE2eFJZMzUwZTZ0YVZQVlZEMUpScmN4cVhobEpTdEg4M1ZwNHMtVWNKX0hYTklwY3o4WDBGZExvTy1kV282eWU5TWxQaFpvSk5YT0h0ekFwTGN6RjUzalBJMzR4djl6VlNqX3VCVVFUSjk0eGN1YTlIeG5aYjZLay16eTBnZW5BUklSbWNLTTNwREZEQ1hWYjd4Z1M5SDJIXzctOVlwRmp6N1ZxNkVqRjlDYzNyNjhJQ0FFWTFnWW1mMHlZUE9XU1dodUY5VFVFSFRMV1VPcWJxbzQ3U0cxZkVqOWFHblJlOTRfYkxieWpicVNVMzhGMk5CcjVzeTBETVJlemRmZkpybW1Gdkc3YldSR1VFRFhRUQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肝臓がん</span> <span class="news-indication-tag">前立腺がん</span>
+
+<span class="news-basis">対応：「前立腺がん」→ 既存の適応症</span>
+
+出典: [SmartNews](https://news.google.com/rss/articles/CBMiugVBVV95cUxNeFMyRzJoamdIdEE4TUlBZUd2SENPNVJjMU9zbXlrVDdYTUlYTkF4RFpBazdjZGFrS2VEa2VXbERuUDJzU2EtUUFuVWZTS0puTzRkckpGVThzeDZheTc0QVppUy1QTHNUSWh2WFM0SXUxcF9ZczdmbUFPa2dQeWR1Ry1YZ2RxTVVFZm5FMXl2Q2ZVVE51YmRwQS1zVkw5djdnemZtT0R1dzE0TC1SUTNFY19UVG5OOHZPZXNic3VuN1dFNGtJeUc0QjNBZ2xTYk12VjNtODJpRXFIWHFnUlZoN3JKVThvQnh3bEM5WlhhOXc0OWdUdlBkQ2M2cjUxVU9JM0dMc01sT0NQcVg2MDM3VlRaVXRtemlTRVJnMm5WVmwwdFJ5YmRkM3NVUUZsX21JUTU5ZUM1VjNwMHBnZmlwRUhSOGZ0b3g4MVF6Vkg2QTVlcXlKWnp2WUw2aWJxTE1feTI5OVIxbmJLZHA0aTFWX2NUcGp5TjJBSllyb2pJV0J4X3I5ejJQRXpBV0hFWm5LclprYVVEVGltZTNsN05jRVFQdjF4cWM3OGE2eFJZMzUwZTZ0YVZQVlZEMUpScmN4cVhobEpTdEg4M1ZwNHMtVWNKX0hYTklwY3o4WDBGZExvTy1kV282eWU5TWxQaFpvSk5YT0h0ekFwTGN6RjUzalBJMzR4djl6VlNqX3VCVVFUSjk0eGN1YTlIeG5aYjZLay16eTBnZW5BUklSbWNLTTNwREZEQ1hWYjd4Z1M5SDJIXzctOVlwRmp6N1ZxNkVqRjlDYzNyNjhJQ0FFWTFnWW1mMHlZUE9XU1dodUY5VFVFSFRMV1VPcWJxbzQ3U0cxZkVqOWFHblJlOTRfYkxieWpicVNVMzhGMk5CcjVzeTBETVJlemRmZkpybW1Gdkc3YldSR1VFRFhRUQ?oc=5)
 
 ---
 

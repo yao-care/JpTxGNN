@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Propafenone に関するニュースは？">
-<strong>Propafenone</strong> には現在 <strong>3 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
+<strong>Propafenone</strong> には現在 <strong>4 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/propafenone/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（3 件）
+## 関連ニュース（4 件）
+
+### [【医師や薬剤師が警鐘】薬の副作用でさらに薬が増える「処方カスケード」 降圧剤、糖尿病薬、鎮痛薬など注意すべき薬と悪循環を断つ防衛策（介護ポストセブン）](https://news.google.com/rss/articles/CBMif0FVX3lxTE52X0pLUDhTbEgtSFhRYWI5OFI1b1pXYXZpaDhQOUI1MW9PU2xCdzcwZkhfMUFtcHNESjAxYjNWb2NyUC1qWDVoSGltVHFhaVlIYl91eGNrZEw0UHBuUE5tSk5scFZVaE9GLUdaQ0I1V2ZreE43bEhESGZIcnV0STA?oc=5)
+
+2026-12-13 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">不整脈</span>
+
+<span class="news-basis">対応：「不整脈」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE52X0pLUDhTbEgtSFhRYWI5OFI1b1pXYXZpaDhQOUI1MW9PU2xCdzcwZkhfMUFtcHNESjAxYjNWb2NyUC1qWDVoSGltVHFhaVlIYl91eGNrZEw0UHBuUE5tSk5scFZVaE9GLUdaQ0I1V2ZreE43bEhESGZIcnV0STA?oc=5)
+
+---
 
 ### [「動悸がする」→慌てて買った“薬”を開けたら…… まさかの中身に「動悸が止まらない」「ガチャガチャから出てきた？」（ねとらぼ）](https://news.google.com/rss/articles/CBMif0FVX3lxTE51WmRpVjZBbGdpd0hla1pCLTFjckxuRHdRSENnVGg2ZnFlUGw4OWUyR3VYaGFWMXNhQUZ5NDNMUUt6dDBYS1gwbFVQblJqN3llaDBqNWRFSU5rQzgyVDFYYzI5dUIyalhyNWRIQzYzOTNCTTloRjEyX3JXdXhKN3M?oc=5)
 

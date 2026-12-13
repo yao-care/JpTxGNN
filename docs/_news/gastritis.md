@@ -3,7 +3,7 @@ layout: default
 title: "胃炎 (gastritis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "胃炎 (gastritis) に関する健康ニュース。ニュース 1 件、関連医薬品 6 件。"
+description: "胃炎 (gastritis) に関する健康ニュース。ニュース 2 件、関連医薬品 6 件。"
 permalink: /news/gastritis/
 last_modified_at: 2026-12-13
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="胃炎 (gastritis) に関するニュースは？">
-<strong>胃炎 (gastritis)</strong> には現在 <strong>1 件</strong>の関連ニュースと 6 件の関連医薬品があります。
+<strong>胃炎 (gastritis)</strong> には現在 <strong>2 件</strong>の関連ニュースと 6 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 関連ニュース（1 件）
+## 関連ニュース（2 件）
+
+### [画像29 / 31＞「余命半年」を宣告された夫→誰もが認める「黄色さ」で病院へ行き余命宣告…初診の「胃炎」から末期のすい臓がん判明まで【作者に聞く】](https://news.google.com/rss/articles/CBMibkFVX3lxTE9HZ2VPeDRPcHh5Ni1pa01aTHh1OGNuY1VlaDI0SHBiZlJzOHh3U0h5MFN5UDBaTHJKSXVqM29GSFhhWlh0U05IdTA5UHJ3M1I4a2tHZmd6blEtMlk2VEpPTGYzSkFTU0p1U0UwQnR3?oc=5)
+
+2026-12-11
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9HZ2VPeDRPcHh5Ni1pa01aTHh1OGNuY1VlaDI0SHBiZlJzOHh3U0h5MFN5UDBaTHJKSXVqM29GSFhhWlh0U05IdTA5UHJ3M1I4a2tHZmd6blEtMlk2VEpPTGYzSkFTU0p1U0UwQnR3?oc=5)
+
+---
 
 ### [自己免疫性胃炎へのPPI使用、胃神経内分泌腫瘍の発生増加と関連か｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FOG9QdU9lVUwxaTlJVlRzYm1UcGNIM3NOMmpHcG5HMm1LLTFvQzZYVGN4OGJJdnlUNVZ2REppcFhKTzQtZTBQLXpGZUwwcEhxVW1NTEl6RE1XbkJJTXFn?oc=5)
 

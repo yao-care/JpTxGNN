@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Imipenem に関するニュースは？">
-<strong>Imipenem</strong> には現在 <strong>46 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>Imipenem</strong> には現在 <strong>47 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/imipenem/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（46 件）
+## 関連ニュース（47 件）
+
+### [敗血症疑い、救急搬送中の抗菌薬投与は予後を改善するか／JAMA｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE50Tll6UGRjYW9tNmdwUjFMN2RhUlJVY1VQc243eUxab2RUZ1ZTaWJEcnkycV96d2doOGpldHhPRGltdi1ZWlpuRGVDZHFlREVFZ1lNbWRxU213YV9rTkk0?oc=5)
+
+2026-12-13 <span class="news-indication-tag">敗血症</span>
+
+<span class="news-basis">対応：「敗血症」→ 既存の適応症</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE50Tll6UGRjYW9tNmdwUjFMN2RhUlJVY1VQc243eUxab2RUZ1ZTaWJEcnkycV96d2doOGpldHhPRGltdi1ZWlpuRGVDZHFlREVFZ1lNbWRxU213YV9rTkk0?oc=5)
+
+---
 
 ### [【闘病】運動会で走れず「ズル休み」と言われた… 幼少期からの不調は『悪性関節リウマチ』](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRbGZ1WXVaeXB0UWYtSFc4ZWVMUEFaSy1meHAxZ2Y4aFc0clJhTHRKYk1ZMklIV2U1ejcyNkZXb0w0WTlxeEhHMjA2U1BOSmdoR3o2dmNzR0c1MndpaU1F?oc=5)
 

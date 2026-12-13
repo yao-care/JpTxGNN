@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "メラノーマ (skin cancer) 関連ニュース"
+title: "皮膚がん (skin cancer) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "メラノーマ (skin cancer) に関する健康ニュース。ニュース 8 件、関連医薬品 3 件。"
+description: "皮膚がん (skin cancer) に関する健康ニュース。ニュース 9 件、関連医薬品 3 件。"
 permalink: /news/skin-cancer/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
-# メラノーマ (skin cancer) 関連ニュース
+# 皮膚がん (skin cancer) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="メラノーマ (skin cancer) に関するニュースは？">
-<strong>メラノーマ (skin cancer)</strong> には現在 <strong>8 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<p class="key-answer" data-question="皮膚がん (skin cancer) に関するニュースは？">
+<strong>皮膚がん (skin cancer)</strong> には現在 <strong>9 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「メラノーマ」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「皮膚がん」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## 関連ニュース（8 件）
+## 関連ニュース（9 件）
+
+### [「爪」にどんな変化が現れたら要注意？皮膚がんの手がかりとなる“線の色や幅”とは (2026年12月13日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Qa0NGMkNucTlqaXV5UlljZVBwV2t6WTRySml5TkJfMGdpNUhndkFmMjk0Vl9LbmYyNTdwNnlhLVlzemI5THg0cFhjVUw5UXQ5N1ZGU3k0anJ0N0V3V2c?oc=5)
+
+2026-12-13
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Qa0NGMkNucTlqaXV5UlljZVBwV2t6WTRySml5TkJfMGdpNUhndkFmMjk0Vl9LbmYyNTdwNnlhLVlzemI5THg0cFhjVUw5UXQ5N1ZGU3k0anJ0N0V3V2c?oc=5)
+
+---
 
 ### [メラノーマの浸潤・転移に伴うがん防御機構の不活性化を解明 - Science Tokyo](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhTXdGVHVEakY4TWlRdXBUVTNkMmhjVU56WVdEQzcyUWxuaDJISG9jMHI2Y3NyMlA0dEtyYjFLOENJSERrcWRXNjBnX09wRXpzMkRwRVdB?oc=5)
 

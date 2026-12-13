@@ -43,13 +43,23 @@ last_modified_at: 2026-12-13
 
 ## 関連ニュース（50 件）
 
-### [放置すると「心筋梗塞」「脳卒中」のリスクも 睡眠時無呼吸症候群と体重管理の関係を解説](https://news.google.com/rss/articles/CBMiXEFVX3lxTE81OHQ4VW5keEdBMWpEVzdtbVpnZmh5Y1N2dVk0Ml9jWVk4d09jQnlIOU41VThITE5OMXRwbjlPeWRndVkyU1VMdGV2YjFoYlozbjF2Q3hYdFpFX2Vm?oc=5)
+### [「バカの壁」がベストセラー、愛猫との別れ、心筋梗塞、肺がんで闘病...89歳・養老孟司さんの近影に「先生お元気そうで安心しました」「笑顔がチャーミング」 (西スポWEB OTTO!)](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVzhPWk05V3Z4OEJ5dDdFNmlUY0ZfaWp0YThpbE93UGNLUmRGWjZrRFROYVhJeHJhbGd5YXN3SHVFNWdPU2JCNDZNb3VuVDFIaGQ2T3BFRW1nZmZ5TUpSVjFIRVo2bTFzOVdid0ZjYllRbThVM0NoZUk3V3ItUjZVRGIzbVlWeEVBU25KNkhR?oc=5)
 
-2026-12-12 <span class="news-indication-tag">心筋梗塞</span>
+2026-12-13 <span class="news-indication-tag">肺がん</span> <span class="news-indication-tag">心筋梗塞</span>
 
 <span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
 
-出典: [メディカルドック](https://news.google.com/rss/articles/CBMiXEFVX3lxTE81OHQ4VW5keEdBMWpEVzdtbVpnZmh5Y1N2dVk0Ml9jWVk4d09jQnlIOU41VThITE5OMXRwbjlPeWRndVkyU1VMdGV2YjFoYlozbjF2Q3hYdFpFX2Vm?oc=5)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVzhPWk05V3Z4OEJ5dDdFNmlUY0ZfaWp0YThpbE93UGNLUmRGWjZrRFROYVhJeHJhbGd5YXN3SHVFNWdPU2JCNDZNb3VuVDFIaGQ2T3BFRW1nZmZ5TUpSVjFIRVo2bTFzOVdid0ZjYllRbThVM0NoZUk3V3ItUjZVRGIzbVlWeEVBU25KNkhR?oc=5)
+
+---
+
+### [「バカの壁」がベストセラー、愛猫との別れ、心筋梗塞、肺がんで闘病...89歳・養老孟司さんの近影に「先生お元気そうで安心しました」「笑顔がチャーミング」 - 西スポWEB OTTO!](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wTHBWN3gzMnZiVkFERGlmenpVcDRGOUp2RkRIcjZWZWlaeVZkT2l2U2VmNXp4czhwU1p2ZUJWV0V0ZFZ5bUNXZWlrcGgxSHNhOUk4WUZCQm5CaDdsbGx3?oc=5)
+
+2026-12-12 <span class="news-indication-tag">肺がん</span> <span class="news-indication-tag">心筋梗塞</span>
+
+<span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
+
+出典: [西スポWEB OTTO!](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wTHBWN3gzMnZiVkFERGlmenpVcDRGOUp2RkRIcjZWZWlaeVZkT2l2U2VmNXp4czhwU1p2ZUJWV0V0ZFZ5bUNXZWlrcGgxSHNhOUk4WUZCQm5CaDdsbGx3?oc=5)
 
 ---
 
@@ -120,6 +130,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOeFA0SmF4RkNKb19LM0RJMVp4aDVCd01lb3puSGkzamVLVE5MX3Y0QVd1akxYZmR6V2w5SVRsUTAwWFY1VFRkSnUtZGhiSVVFQUhKS3RtYjBwUzBrQkdLWVoxd0tCSEZIRkUxUzRRcGg5OE9KWTd0cVM1YVk5TmlwekxJUGdYM2dlOXJaMC1n?oc=5) · [西スポWEB OTTO!](https://news.google.com/rss/articles/CBMihwFBVV95cUxPZTJoNXgyWXhrdkxaVWk0bzVqZko5OGFRTTYyNVRUSUhELVUtSmU4YkVrci1MUVFDdzdYUjhjLUQwVnQzZ25ZWG9NaHRfU05RaE4wSzkxQUxqZk5BOFJQdEowQnpCdkhkWU96M0lDMTVLUU1nNWhlUHFZWEExd2NUSFJBYjVvTTg?oc=5) · [Excite エキサイト](https://news.google.com/rss/articles/CBMibkFVX3lxTE1LNVJFN2xWVzVqb1R1c0pRUk4zT2RYSHV1LTg0NEl2UkJxM3hxRTdzTTdKWjZ2cG9sUDFCUmVKX2JUYzlKaURiMGo2dUk1UVNrSG13WGpBSlNhLXUwNEw3cUNoZFJzRndJVGFRc0tB?oc=5) · [西スポWEB OTTO!](https://news.google.com/rss/articles/CBMiX0FVX3lxTE54ZHBGMF9mclJGdFZ5VjYyaF9qM1pwZ1pSZTdQQjJlOElvWnFlRzZ6OFowQnhBelpjMXpoWWlpMEkxQTVhNTBYVy1TSUhEQlBIRUVrMTdBYXU2YWJvWTBR?oc=5)
+
+---
+
+### [放置すると「心筋梗塞」「脳卒中」のリスクも 睡眠時無呼吸症候群と体重管理の関係を解説](https://news.google.com/rss/articles/CBMiXEFVX3lxTE81OHQ4VW5keEdBMWpEVzdtbVpnZmh5Y1N2dVk0Ml9jWVk4d09jQnlIOU41VThITE5OMXRwbjlPeWRndVkyU1VMdGV2YjFoYlozbjF2Q3hYdFpFX2Vm?oc=5)
+
+2026-12-11 <span class="news-indication-tag">心筋梗塞</span>
+
+<span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
+
+出典: [メディカルドック](https://news.google.com/rss/articles/CBMiXEFVX3lxTE81OHQ4VW5keEdBMWpEVzdtbVpnZmh5Y1N2dVk0Ml9jWVk4d09jQnlIOU41VThITE5OMXRwbjlPeWRndVkyU1VMdGV2YjFoYlozbjF2Q3hYdFpFX2Vm?oc=5)
 
 ---
 
@@ -220,6 +240,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
 
 出典: [大阪大学](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HTlRPN3FGVDBJd2lDYjBYdmoxMWlWcFg1bUJ0UzhGRG8wMUFtWks1WW50UFNGN2tnM0FrWkFhc3RoZHJ6SlkzLVdQMGhtTGlmRVJZYmFvX3paV0d2UlBHOUMwTE0wQQ?oc=5)
+
+---
+
+### [肺動脈性肺高血圧症、ralinepagが臨床的悪化リスクを半減／Lancet｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBodTZ0U253aHh1X2FORGs4V3VVOXQ3Q0ZOUC1CZHRWa0dkNS1TV1ZRX3B0WFNkcmM0X09ZeS1LdEJYcWlkYjZ6RTRYZVQwbW1DY0VyaFFiR0JuSElzZVdF?oc=5)
+
+2026-12-09 <span class="news-indication-tag">肺動脈性肺高血圧症</span>
+
+<span class="news-basis">対応：「肺動脈性肺高血圧症」→ 予測適応症「肺高血圧症 (pulmonary hypertension)」（L5）</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBodTZ0U253aHh1X2FORGs4V3VVOXQ3Q0ZOUC1CZHRWa0dkNS1TV1ZRX3B0WFNkcmM0X09ZeS1LdEJYcWlkYjZ6RTRYZVQwbW1DY0VyaFFiR0JuSElzZVdF?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
 
 出典: [フロントロウ](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5Ga1dTdWd5VHZfcDI4OUNyTm5qWjB5bzQ4UXcwM0FQVkZvSnZ6ZjQyM2M1WnZBQWx2VkNBLUNUNDBEWWNTdjA0?oc=5)
-
----
-
-### [ゼロカロリー甘味料で血栓リスク2倍超、心臓発作のリスク増大 24年研究](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1PVUxraTRwWjR6bkQzbzdvcjhETGNQWVJMMkJLQTB6c25wQTZzSW9sSldwVlFWVHV0LUtNa0ZyYWxYVlpoYjhnRDZyVy16aURvRkRPQg?oc=5)
-
-2026-11-17 <span class="news-indication-tag">心臓発作</span> <span class="news-indication-tag">血栓</span>
-
-<span class="news-basis">対応：「心臓発作」→ 既存の適応症</span>
-
-出典: [CNN](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1PVUxraTRwWjR6bkQzbzdvcjhETGNQWVJMMkJLQTB6c25wQTZzSW9sSldwVlFWVHV0LUtNa0ZyYWxYVlpoYjhnRDZyVy16aURvRkRPQg?oc=5)
-
----
-
-### [食後の血糖値スパイクを抑える「オイルファースト」 心筋梗塞や脳梗塞など血管の疾患の予防に期待 「オリーブオイル」「菜種油」「えごま油」…最強の油はどれか (1/2)](https://news.google.com/rss/articles/CBMiOEFVX3lxTE9EX3RGUVY0OFdYNjcyelVhUThkczRZeURDMDM1aG81S1pFWlR6V0JnN05PcXJaY1d5?oc=5)
-
-2026-11-17 <span class="news-indication-tag">心筋梗塞</span>
-
-<span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
-
-出典: [女性セブンプラス](https://news.google.com/rss/articles/CBMiOEFVX3lxTE9EX3RGUVY0OFdYNjcyelVhUThkczRZeURDMDM1aG81S1pFWlR6V0JnN05PcXJaY1d5?oc=5)
-
----
-
-### [食後の血糖値スパイクを抑える「オイルファースト」　心筋梗塞や脳梗塞など血管の疾患の予防に期待　「オリーブオイル」「菜種油」「えごま油」…最強の油はどれか](https://news.google.com/rss/articles/CBMia0FVX3lxTFBsb2RDOXBPNE83aFNlUGN6YmRlN2E0WWlDNWdocmk2cDNGazJuZmVpdUp3UXJZa1pab0h3ZVNmdDZ2dWl6WW43RWFTcmVJSE41aTdVQlVKVDNJVWRMblBvMjkzWVhTWGViNEp30gFwQVVfeXFMUDlwdlVkYzBlbGc0dC1UTllDVkNsWkMtelAwSklHdVl4ODVpUWFublJSTDVPRkhxZy1CMVdWWm9ZR3Atb0xaU09sVjB6aEUzQmsxaWpVOGo3Ung2SUQxV0J1QV9ZSkJxN2VsRHZjTGpPWA?oc=5)
-
-2026-11-17 <span class="news-indication-tag">心筋梗塞</span>
-
-<span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
-
-出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMia0FVX3lxTFBsb2RDOXBPNE83aFNlUGN6YmRlN2E0WWlDNWdocmk2cDNGazJuZmVpdUp3UXJZa1pab0h3ZVNmdDZ2dWl6WW43RWFTcmVJSE41aTdVQlVKVDNJVWRMblBvMjkzWVhTWGViNEp30gFwQVVfeXFMUDlwdlVkYzBlbGc0dC1UTllDVkNsWkMtelAwSklHdVl4ODVpUWFublJSTDVPRkhxZy1CMVdWWm9ZR3Atb0xaU09sVjB6aEUzQmsxaWpVOGo3Ung2SUQxV0J1QV9ZSkJxN2VsRHZjTGpPWA?oc=5)
 
 ---
 

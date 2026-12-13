@@ -38,6 +38,16 @@ last_modified_at: 2026-12-13
 
 ## 関連ニュース（48 件）
 
+### [【医師や薬剤師が警鐘】薬の副作用でさらに薬が増える「処方カスケード」 降圧剤、糖尿病薬、鎮痛薬など注意すべき薬と悪循環を断つ防衛策（介護ポストセブン）](https://news.google.com/rss/articles/CBMif0FVX3lxTE52X0pLUDhTbEgtSFhRYWI5OFI1b1pXYXZpaDhQOUI1MW9PU2xCdzcwZkhfMUFtcHNESjAxYjNWb2NyUC1qWDVoSGltVHFhaVlIYl91eGNrZEw0UHBuUE5tSk5scFZVaE9GLUdaQ0I1V2ZreE43bEhESGZIcnV0STA?oc=5)
+
+2026-12-13 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">不整脈</span>
+
+<span class="news-basis">対応：「不整脈」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE52X0pLUDhTbEgtSFhRYWI5OFI1b1pXYXZpaDhQOUI1MW9PU2xCdzcwZkhfMUFtcHNESjAxYjNWb2NyUC1qWDVoSGltVHFhaVlIYl91eGNrZEw0UHBuUE5tSk5scFZVaE9GLUdaQ0I1V2ZreE43bEhESGZIcnV0STA?oc=5)
+
+---
+
 ### [この時期は、多くの人が痛風を発症するリスクが高まる時期です。](https://news.google.com/rss/articles/CBMiekFVX3lxTFBkX18tZU5qNjZxV2ktWjdqSXRwLVpHWnhEd1BmNjBlOXktQXp1SlVhMDk2SWJ1OEYzNlNnS1VUNUVPSGJpS0duX09oSmpIeG9Xd2VrZVdWcGdIVHlVS0M0dzY0OS1nNk81T3lhZDRDOGhpbmFEN0oyR1VR?oc=5)
 
 2026-12-13 <span class="news-indication-tag">痛風</span>
@@ -45,16 +55,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「痛風」→ 予測適応症「痛風 (gout)」（L5）</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiekFVX3lxTFBkX18tZU5qNjZxV2ktWjdqSXRwLVpHWnhEd1BmNjBlOXktQXp1SlVhMDk2SWJ1OEYzNlNnS1VUNUVPSGJpS0duX09oSmpIeG9Xd2VrZVdWcGdIVHlVS0M0dzY0OS1nNk81T3lhZDRDOGhpbmFEN0oyR1VR?oc=5)
-
----
-
-### [【闘病】夏バテだと思っていた吐き気と体重8kg減…18歳で難病『バッド・キアリ症候群』(メディカルドック)](https://news.yahoo.co.jp/articles/3bca0a0f70d7a30f47990329e6091669f2c4b7fe?source=rss)
-
-2026-12-13 <span class="news-indication-tag">血栓</span>
-
-<span class="news-basis">対応：「血栓」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/3bca0a0f70d7a30f47990329e6091669f2c4b7fe?source=rss)
 
 ---
 
@@ -115,6 +115,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「関節リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
 
 出典: [医薬通信社](https://news.google.com/rss/articles/CBMi2gJBVV95cUxNREVPQmN0ZGQ1Um5QNGx3TGhXN2VPbWl1YjUtcmE3Q0xOTmdhTXcycHlnY21mYWEtc1FpcDlPUkU5aDQyYUltYlROTjBQVkFKdS1pUVJlMkVMdjRxMTRueDZIbU1sMFJGUHg1QV8yOUtaZzh4M0JiNjVNTkR2eW5ZN3NkcXpsX0FPcjBYc1l5SXZnU0Q1QXFEUnhkaDZLaFhELWRVNkpZbGFSenBoRHZ2SXRaVFlObGF0dEloT19JNUwtV1BVZENhbHpOVWUxYURtVE1uOFlYU1pDaDRqb0ZCOWFSb3lBOTlEY1FhQnZMQ2F3WDBiaEhWQlJUVUxGVEZKdzVkUndpNU4zUEZORDZjZnd0VE9ySk5EU2wzbjFON21EeUN0TGVYcnBJSXdkc0UyUzREX0Y2QkYyVmFac2JQVWl4aHQ1VzNDS1UyQU5qUHNTRmRIMDN1NlB3?oc=5)
+
+---
+
+### [シングルセル解析により、慢性血栓塞栓性肺高血圧症の血栓が器質化し残存する仕組みを明らかに | 神戸大学ニュースサイト - Kobe University](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nWGlrdTNxeEJCaWFqU2pWU0wzZGg5RXJ2NnNJamhJYVAxTFozSUwwSERaS3dhRWRpVUw2TlFIQURlN0pUV2ItdDZIR19Ra0RkZ2lHYkRTWm5nTWs4czJtdzQ3MGNCWnc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">血栓</span> <span class="news-indication-tag">肺高血圧症</span>
+
+<span class="news-basis">対応：「血栓」→ 既存の適応症</span>
+
+出典: [Kobe University](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nWGlrdTNxeEJCaWFqU2pWU0wzZGg5RXJ2NnNJamhJYVAxTFozSUwwSERaS3dhRWRpVUw2TlFIQURlN0pUV2ItdDZIR19Ra0RkZ2lHYkRTWm5nTWs4czJtdzQ3MGNCWnc?oc=5)
 
 ---
 
@@ -505,16 +515,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「関節リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/8aa3c3bf7bf8dcb48de1751161a3a05be59b6f21?source=rss)
-
----
-
-### [急性虚血性脳卒中の治療、血栓溶解療法と血栓回収療法を整理](https://news.google.com/rss/articles/CBMiggFBVV95cUxQVENCMVpXZHB4Rm1IbWJxZFB2d0ZQei1hbmZsWE1Ca0h5WUhxVEFGSVAwSVhDcmxUUnFYNEdWUmszRVZCVzBuMi01bW9XMHUxcGRMcVF1ekJwSGFpcTNBeUNidVRKZ0pWSUNWSnZySXRDRW9jaFdPa1UxVm1qclNiWlpn?oc=5)
-
-2026-11-13 <span class="news-indication-tag">血栓</span>
-
-<span class="news-basis">対応：「血栓」→ 既存の適応症</span>
-
-出典: [CareNet.com](https://news.google.com/rss/articles/CBMiggFBVV95cUxQVENCMVpXZHB4Rm1IbWJxZFB2d0ZQei1hbmZsWE1Ca0h5WUhxVEFGSVAwSVhDcmxUUnFYNEdWUmszRVZCVzBuMi01bW9XMHUxcGRMcVF1ekJwSGFpcTNBeUNidVRKZ0pWSUNWSnZySXRDRW9jaFdPa1UxVm1qclNiWlpn?oc=5)
 
 ---
 

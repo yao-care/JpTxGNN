@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="ユニコン錠１００　１００ｍｇ（選） に関するニュースは？">
-<strong>ユニコン錠１００　１００ｍｇ（選）</strong> には現在 <strong>9 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
+<strong>ユニコン錠１００　１００ｍｇ（選）</strong> には現在 <strong>10 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（9 件）
+## 関連ニュース（10 件）
 
 ### [画像2 / 130＞【実話】1歳の娘が喘息性気管支炎で入院!?母は仕事を休めず親子のリアルな入院生活を描く【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kSGFPOUJKSXotZXF5c0RfZ1NMSmxhSFVubXZRZkxnajdDXzUyS3BJUEFFaWVmSC1OejJITDhlc0VqRkZ2d3JKc1NDbWZ0bENmUUZkT2lSajFmRVo0Q3BRMmtjNUY2X2FuX3VyWFV3?oc=5)
 
@@ -47,6 +47,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「喘息」→ 既存の適応症</span>
 
 出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kSGFPOUJKSXotZXF5c0RfZ1NMSmxhSFVubXZRZkxnajdDXzUyS3BJUEFFaWVmSC1OejJITDhlc0VqRkZ2d3JKc1NDbWZ0bENmUUZkT2lSajFmRVo0Q3BRMmtjNUY2X2FuX3VyWFV3?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBZQXFmVTRJQmJJUnBVWWZwYmxRc2hxUDFwS0dYcXZnTHJkc2gxOVd4ckFidVZsd2F4MThvd3NaMWViYnZKMnJoQmVvc29ZWUlKd184LXZ4UHBTU2FwVk9qd1pmVXYxOVBsbnFNeVV3?oc=5)
+
+---
+
+### [テオフィリン鼻洗浄でコロナの嗅覚障害は改善するか｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE15V1V3UzMtWWRXbmJCeUVMN29icGdGVHltMk1xclBrajFjRk0zNExoNFBqaHJmYlRTUzZfakhlU254c2NYcDZSYm1UTk5sU3V3cWd6Mnp4V3VXSXBHQUdn?oc=5)
+
+2026-12-09 <span class="news-drug-tag">テオフィリン１００ｍｇ徐放錠</span>
+
+<span class="news-basis">対応：「テオフィリン」→ ニュースが本剤に言及</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE15V1V3UzMtWWRXbmJCeUVMN29icGdGVHltMk1xclBrajFjRk0zNExoNFBqaHJmYlRTUzZfakhlU254c2NYcDZSYm1UTk5sU3V3cWd6Mnp4V3VXSXBHQUdn?oc=5)
 
 ---
 

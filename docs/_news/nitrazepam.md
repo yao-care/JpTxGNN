@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Nitrazepam に関するニュースは？">
-<strong>Nitrazepam</strong> には現在 <strong>19 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>Nitrazepam</strong> には現在 <strong>20 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/nitrazepam/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（19 件）
+## 関連ニュース（20 件）
+
+### [【薬価収載情報】抗てんかん薬「エキスコプリ」など16製品（11月13日収載）](https://news.google.com/rss/articles/CBMiYEFVX3lxTE40Q0ZrbjBaeGxBcndfdlF1a2RvV1RQRDhVeWc2S0tZSzJreGJZcVY5NHBJUG5KSXQxZDVsVV9rVnR0MnAwUmk4akVQcDhRYTh1S1Etd240QlRuclRJazFyTQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">てんかん</span>
+
+<span class="news-basis">対応：「てんかん」→ 既存の適応症</span>
+
+出典: [日本医事新報社](https://news.google.com/rss/articles/CBMiYEFVX3lxTE40Q0ZrbjBaeGxBcndfdlF1a2RvV1RQRDhVeWc2S0tZSzJreGJZcVY5NHBJUG5KSXQxZDVsVV9rVnR0MnAwUmk4akVQcDhRYTh1S1Etd240QlRuclRJazFyTQ?oc=5)
+
+---
 
 ### [画像55 / 55＞帰宅すると壁から女子大生が…!!不眠症のサラリーマンと空腹女が足りないものを補いあう奇妙でやさしい物語【作者に聞いた】](https://news.google.com/rss/articles/CBMibkFVX3lxTE01R1hSTWlnWkl3ek1Lb0dLNkNpd2NjT2FqNEJtNkJyMWhFVzAzby1KVS1MNnJxb3ZkdGpIckVCRGgxbEhuLUx2NlNmQ0h5N05TYW13NDROUXJRZWFpcm5yVmJyRVhGZERyUFUzZ3RB?oc=5)
 

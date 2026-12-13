@@ -39,6 +39,26 @@ last_modified_at: 2026-12-13
 
 ## 関連ニュース（50 件）
 
+### [インフルエンザから早く復活したい。医師の教える「風邪の日に気をつけたい食事と行動」 - Business Insider Japan](https://news.google.com/rss/articles/CBMigwFBVV95cUxORnA3LWJvNXFJQUVrZ2NmQUYzTF9faDRmaFhldEQyc0NCNURCb0pQY3Njcy1KRmxLOEdDMXVDMlNqQWdqcENSQjVyUDBNaDZQNjVxc1pESnAwYkVDeF9zMVVQRV93UjAxbVB2TjRXQXpnbjNUcmF5X05xRDBqbUlEVTQ0RQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
+出典: [Business Insider Japan](https://news.google.com/rss/articles/CBMigwFBVV95cUxORnA3LWJvNXFJQUVrZ2NmQUYzTF9faDRmaFhldEQyc0NCNURCb0pQY3Njcy1KRmxLOEdDMXVDMlNqQWdqcENSQjVyUDBNaDZQNjVxc1pESnAwYkVDeF9zMVVQRV93UjAxbVB2TjRXQXpnbjNUcmF5X05xRDBqbUlEVTQ0RQ?oc=5)
+
+---
+
+### [風邪のとき抗生物質は効かないってホント？ 医師が教える、風邪薬の役割 - Ameba News [アメーバニュース]](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uaERJRjRQdHdMR2RjOW9iU2lwcEpOX2w4bGg1LTBCaEYybk1fel9OcGpWdVlrTFZ0ZGFNeTFoNFVNck9EandmZWEwWElUTDlDUWtseXVOdVk?oc=5)
+
+2026-12-13 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
+出典: [Ameba News [アメーバニュース]](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uaERJRjRQdHdMR2RjOW9iU2lwcEpOX2w4bGg1LTBCaEYybk1fel9OcGpWdVlrTFZ0ZGFNeTFoNFVNck9EandmZWEwWElUTDlDUWtseXVOdVk?oc=5)
+
+---
+
 ### [慣れっこになっていないか「インフルエンザ」の流行──対策は今のままでいいの？ #エキスパートトピ（石田雅彦） - エキスパート](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaVVvTm5mTXhabTk2LUVFSFNJaWRNUUVPdjJvWXZUT201VmpyYkNKUzlZNWdKN2hhR09WQjhPQy1lbExNTHg1a3pNNnkwaGRYLU5MeEVGUDFEUV9iSElsT3ZlVE5ZRW5obXQ3X1JoX3NPbGEzTjY1WU1TTU1VbVZYbTIzV0tkenNK?oc=5)
 
 2026-12-11 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">インフルエンザ</span>
@@ -319,6 +339,16 @@ last_modified_at: 2026-12-13
 
 ---
 
+### [間質性肺炎に伴う肺高血圧症、「超エキスパートに任せる時代は終わった」](https://news.google.com/rss/articles/CBMif0FVX3lxTE95bjZsZndxS0RIemhvLWF0QVBmRm9FLXRiUHluSHRTWnJhUWd6elZKYjZFdnNWczRWUUU3UDctRlhzeC1CSWVpazZKMzBQUEp5X0NJZEhYc2xxYm9zUDh1QWcwcWxZZmUwNWVRczBZdWtaVGRKZmhzV2JXVkpkRUk?oc=5)
+
+2026-12-08 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">肺高血圧症</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [日経メディカル](https://news.google.com/rss/articles/CBMif0FVX3lxTE95bjZsZndxS0RIemhvLWF0QVBmRm9FLXRiUHluSHRTWnJhUWd6elZKYjZFdnNWczRWUUU3UDctRlhzeC1CSWVpazZKMzBQUEp5X0NJZEhYc2xxYm9zUDh1QWcwcWxZZmUwNWVRczBZdWtaVGRKZmhzV2JXVkpkRUk?oc=5)
+
+---
+
 ### [季節性インフルエンザにかかった際は、肺炎などの合併症のリスクがあることに注意してください。](https://news.google.com/rss/articles/CBMifEFVX3lxTE50ZU5Gci10cnJ3cVQxMUptRnE4TG00YnRUaUtOc2RJVHYyNVhtWTFSU2x0U3hhVVZkQTVtWnJyeTRuUk5vaVVlLXh5T0pBR3pKZl9KVERpNmRORC01aEo2X18yUW1weVBrdDV6dVZUV1FkZDdERXRRWDJUV08?oc=5)
 
 2026-12-07 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">インフルエンザ</span>
@@ -506,36 +536,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「気管支炎」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mR3E1eVhmRGplc2lyejlRWXF4REYyblpzLUpsUG11Qm4wR3pmUjA0dWZtRWdPVUE0WWN4dmIwM3YxcnAtVWczUDhVRnA0SlBtTExYZjRPX295VnZuOGc?oc=5)
-
----
-
-### [水痘は成人において肺炎や血液凝固障害を引き起こす可能性がある。](https://news.google.com/rss/articles/CBMikAFBVV95cUxQaTByckhBN2ZDYVAtSnRGYWZsbnZCNGJvWlg5OUhvN1ZWRV9UbzJIcEJVdEViblNVamhGZ1c3SW1YWUhHekVkaVdZRi1PN0IxRWhkeWJ3UDZBbnc4cDVsQ3pJLU5kWXRYU2Qxc3prS3RTWmVpLVZEaV9mVE0wWmI0VjNWMzR0bTdfcTdkVXZVMEI?oc=5)
-
-2026-11-30 <span class="news-indication-tag">肺炎</span>
-
-<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQaTByckhBN2ZDYVAtSnRGYWZsbnZCNGJvWlg5OUhvN1ZWRV9UbzJIcEJVdEViblNVamhGZ1c3SW1YWUhHekVkaVdZRi1PN0IxRWhkeWJ3UDZBbnc4cDVsQ3pJLU5kWXRYU2Qxc3prS3RTWmVpLVZEaV9mVE0wWmI0VjNWMzR0bTdfcTdkVXZVMEI?oc=5)
-
----
-
-### [県のたより12月号1面](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wT3lwQjNSX2FadU1DOXlPaGppdEFUOWp6QktVZWM0cE1xSnYwQkp6eHJ6V2ppVWVocUxKR2ZvaE5lUWZ3elZ0OGxHblIxbWlERVhHMm1rZV8tb3Y1R3lYNDF4bkc?oc=5)
-
-2026-11-30 <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
-
-出典: [神奈川県](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wT3lwQjNSX2FadU1DOXlPaGppdEFUOWp6QktVZWM0cE1xSnYwQkp6eHJ6V2ppVWVocUxKR2ZvaE5lUWZ3elZ0OGxHblIxbWlERVhHMm1rZV8tb3Y1R3lYNDF4bkc?oc=5)
-
----
-
-### [インフルエンザや風邪の症状が4割減？1日30分、一度に2、3個食べるとよいものとは【専門家が解説】（OTONA SALONE）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JME52YWZfWjRIaHhWaUNmdGlTQlQ0T1pzeWJNMkw3NGotM05JdDNzWHFBNGZuT21Va2thVFB4eExKeE1SUFJ0RU9BZ2U4aGNPWUw4c2g3S2ZLazNWd0ZtYmd4S011U2k2MVd1YVZoMzd0Sk45dDFwOWRXOHk5WXc?oc=5)
-
-2026-11-28 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JME52YWZfWjRIaHhWaUNmdGlTQlQ0T1pzeWJNMkw3NGotM05JdDNzWHFBNGZuT21Va2thVFB4eExKeE1SUFJ0RU9BZ2U4aGNPWUw4c2g3S2ZLazNWd0ZtYmd4S011U2k2MVd1YVZoMzd0Sk45dDFwOWRXOHk5WXc?oc=5)
 
 ---
 

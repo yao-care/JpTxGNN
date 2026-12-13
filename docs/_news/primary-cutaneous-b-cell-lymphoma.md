@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "B細胞リンパ腫 (primary cutaneous B-cell lymphoma) 関連ニュース"
+title: "リンパ腫 (primary cutaneous B-cell lymphoma) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "B細胞リンパ腫 (primary cutaneous B-cell lymphoma) に関する健康ニュース。ニュース 3 件、関連医薬品 7 件。"
+description: "リンパ腫 (primary cutaneous B-cell lymphoma) に関する健康ニュース。ニュース 4 件、関連医薬品 7 件。"
 permalink: /news/primary-cutaneous-b-cell-lymphoma/
 last_modified_at: 2026-12-13
 ---
 
-# B細胞リンパ腫 (primary cutaneous B-cell lymphoma) 関連ニュース
+# リンパ腫 (primary cutaneous B-cell lymphoma) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="B細胞リンパ腫 (primary cutaneous B-cell lymphoma) に関するニュースは？">
-<strong>B細胞リンパ腫 (primary cutaneous B-cell lymphoma)</strong> には現在 <strong>3 件</strong>の関連ニュースと 7 件の関連医薬品があります。
+<p class="key-answer" data-question="リンパ腫 (primary cutaneous B-cell lymphoma) に関するニュースは？">
+<strong>リンパ腫 (primary cutaneous B-cell lymphoma)</strong> には現在 <strong>4 件</strong>の関連ニュースと 7 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「B細胞リンパ腫」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「リンパ腫」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -36,7 +36,15 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 関連ニュース（3 件）
+## 関連ニュース（4 件）
+
+### [BeOneのオイラーCEO、化学療法不要のマントル細胞リンパ腫レジメンは初の試みと主張、ただしBTK分解薬をBrukinsaの上位に位置づけず - BigGo ファイナンス](https://news.google.com/rss/articles/CBMiWkFVX3lxTE96cXBucV9XOXppMXhvQ1VzTTEyVzN1ZUE1TEItRWZRLWExYjJIT1BoLUR1cTNsNXRabzcwUmJaYmQ3YkJqQkNpcUJpTkxHRGFBQVFsTTJXMnotdw?oc=5)
+
+2026-12-12
+
+出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMiWkFVX3lxTE96cXBucV9XOXppMXhvQ1VzTTEyVzN1ZUE1TEItRWZRLWExYjJIT1BoLUR1cTNsNXRabzcwUmJaYmQ3YkJqQkNpcUJpTkxHRGFBQVFsTTJXMnotdw?oc=5)
+
+---
 
 ### [モスネツズマブとポラツズマブ ベドチン併用療法、再発・難治性の大細胞型B細胞リンパ腫の適応追加／中外｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjUGlwQlBwc1FwdzNjc1Q0RmxZZ0NaYzBWZXRLcm9wdTBoRHpfOWwxVnQ3ZmJMdHN1MDdrWG5sUUJzYWFzVnNyZm5YdjJubEVfZkxvenU2MXpjWE5rZjFn?oc=5)
 

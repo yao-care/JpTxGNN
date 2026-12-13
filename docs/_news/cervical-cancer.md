@@ -3,7 +3,7 @@ layout: default
 title: "子宮頸癌 (cervical cancer) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "子宮頸癌 (cervical cancer) に関する健康ニュース。ニュース 11 件、関連医薬品 3 件。"
+description: "子宮頸癌 (cervical cancer) に関する健康ニュース。ニュース 12 件、関連医薬品 3 件。"
 permalink: /news/cervical-cancer/
 last_modified_at: 2026-12-13
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="子宮頸癌 (cervical cancer) に関するニュースは？">
-<strong>子宮頸癌 (cervical cancer)</strong> には現在 <strong>11 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>子宮頸癌 (cervical cancer)</strong> には現在 <strong>12 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -32,13 +32,21 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 関連ニュース（11 件）
+## 関連ニュース（12 件）
 
 ### [『 12月』の医療連携ニュース（産婦人科） ～子宮頸癌は早期発見・早期治療が良好な予後に ～ - 社会医療法人 製鉄記念室蘭病院](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBhSDk5TnBDZDhUbmJLd3B0T2xvT1NYLWVwclp6QnlIdmthM3RXZ3F3VGp2cXhEcm1UZWpNcEZGMnNsUDNXVHpwbkR1Yjg0UQ?oc=5)
 
 2026-12-11
 
 出典: [社会医療法人 製鉄記念室蘭病院](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBhSDk5TnBDZDhUbmJLd3B0T2xvT1NYLWVwclp6QnlIdmthM3RXZ3F3VGp2cXhEcm1UZWpNcEZGMnNsUDNXVHpwbkR1Yjg0UQ?oc=5)
+
+---
+
+### [日本のがん死亡率低下も、大腸がん・膵がん・子宮頸がんは依然高水準｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NMzZDY1Jwa3RjQmZoalpMTEVSdnhUbTlXVEhqLXFWeUxFTGtQVjBaOUFYak4wNVRCTXY5MllpeWVhMERZVWtueTBSNnJ2MzRGRmVXUmJjLUdVSHFLby13?oc=5)
+
+2026-12-09
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NMzZDY1Jwa3RjQmZoalpMTEVSdnhUbTlXVEhqLXFWeUxFTGtQVjBaOUFYak4wNVRCTXY5MllpeWVhMERZVWtueTBSNnJ2MzRGRmVXUmJjLUdVSHFLby13?oc=5)
 
 ---
 

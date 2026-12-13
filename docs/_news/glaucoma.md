@@ -3,9 +3,9 @@ layout: default
 title: "緑内障 (glaucoma) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "緑内障 (glaucoma) に関する健康ニュース。ニュース 10 件、関連医薬品 6 件。"
+description: "緑内障 (glaucoma) に関する健康ニュース。ニュース 16 件、関連医薬品 6 件。"
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # 緑内障 (glaucoma) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="緑内障 (glaucoma) に関するニュースは？">
-<strong>緑内障 (glaucoma)</strong> には現在 <strong>10 件</strong>の関連ニュースと 6 件の関連医薬品があります。
+<strong>緑内障 (glaucoma)</strong> には現在 <strong>16 件</strong>の関連ニュースと 6 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,55 @@ last_modified_at: 2026-12-09
 </ul>
 </div>
 
-## 関連ニュース（10 件）
+## 関連ニュース（16 件）
+
+### [コメント | 中村江里子、57歳で「閉塞隅角緑内障」が判明し手術へ 医師から「すぐに手術の日程を決めてください！」](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KOWpqUXYzLVpEY2cwX2JtaWJ4aGRsWnlqOElLaVdrazhqYVpndzZ6VndyV1MwWWRLVVk5cUVmenlFVDNfLUY5MWd6QjE3a0FvVTJvcHNXU19WZw?oc=5)
+
+2026-12-12
+
+出典: [オリコンニュース](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KOWpqUXYzLVpEY2cwX2JtaWJ4aGRsWnlqOElLaVdrazhqYVpndzZ6VndyV1MwWWRLVVk5cUVmenlFVDNfLUY5MWd6QjE3a0FvVTJvcHNXU19WZw?oc=5)
+
+---
+
+### [緑内障患者の安全運転には視野だけでなく視線の広がりも重要](https://news.google.com/rss/articles/CBMie0FVX3lxTE1hU0xQeVVmWEpVdlZITlg2VzlockpTOEhZeDhGUmJ4amtXU29fSmFxNnZUdVdMZ05tc3BGQXQyVWY5alJKOFRWYnV3ZWJiUXhvQW9lbXdUeXh2RUlhY0ZnV3N0ZmdxOGVVRDJ4TDVobm4ydDk2c1djMEROZw?oc=5)
+
+2026-12-11
+
+出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMie0FVX3lxTE1hU0xQeVVmWEpVdlZITlg2VzlockpTOEhZeDhGUmJ4amtXU29fSmFxNnZUdVdMZ05tc3BGQXQyVWY5alJKOFRWYnV3ZWJiUXhvQW9lbXdUeXh2RUlhY0ZnV3N0ZmdxOGVVRDJ4TDVobm4ydDk2c1djMEROZw?oc=5) · [MOTA](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rdnNNeVI1aDE2eUJzNS1mb1haV3l0Yi1HSFQ5SDBVRmdzSlJEdUJQRnJuam5aNXlJZUZDNjVYbXRTQ1NkQnItckF3bWZwc1hpYWhZVWFNUENWN19DQlE?oc=5)
+
+---
+
+### [緑内障患者の運転事故に視線の広がりが関連 - Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9YVG5YdThEQ1QxVU9QSkR3U3BZOHlpazh1bXdZMGZNMUd4LTRJTGhKVmI4YjhGOUFkQ2RqLUlUcWdmMUJOMC04?oc=5)
+
+2026-12-11
+
+出典: [Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9YVG5YdThEQ1QxVU9QSkR3U3BZOHlpazh1bXdZMGZNMUd4LTRJTGhKVmI4YjhGOUFkQ2RqLUlUcWdmMUJOMC04?oc=5)
+
+---
+
+### [「緑内障」の初期症状は気づきにくい？失明を防ぐために知りたい“見え方のサイン” (2026年12月11日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SRU1nYzFBZWV4WlNPb0QxaENBVWY0MDhJeEY3WFVvQlg0djhtXzNmNURHZ0tfeHB5UTBORHZLbmhWMi1jdTJsRzUwU2pTUHBrM2FUT2JJOTRCZHNQUHc?oc=5)
+
+2026-12-10
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SRU1nYzFBZWV4WlNPb0QxaENBVWY0MDhJeEY3WFVvQlg0djhtXzNmNURHZ0tfeHB5UTBORHZLbmhWMi1jdTJsRzUwU2pTUHBrM2FUT2JJOTRCZHNQUHc?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE95aTRJWDZQX1h3cEJIdFcxTGN1aVFMbE1UTEx0SDByS2Q4ZUhnVDNrb1JZMG1MUkctN1Z3TGhmaUJtM2hHYnlaTkdGQXVVajNpQ0tjdWtUTEVWaFRETFdyLTF4ZXNPVVoxbXZGT3Z0QnFoS3VhajJUMDJ2TkE?oc=5)
+
+---
+
+### [緑内障で通院が続く70歳以上、外来の年間上限は21万6000円。高額療養費はどこで効く？70〜74歳は医療費が年108万円を超えたとき（LIMO）](https://news.google.com/rss/articles/CBMif0FVX3lxTE0yeDhnQk1HX3d3ZU9wS1hVLWdXTVBiRkJhRks4QVEtdEVUUDNIMkMtMGRKcUZtWkZZU2k5dGRTYXpVc2Ruck92cW1KMUZkZG56YVVwcVotT0Jnd3lPaVpuczlJamRmRGxDQTEzR1ZHWjJVRXY0eThzbG1EWjZGUmM?oc=5)
+
+2026-12-10
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE0yeDhnQk1HX3d3ZU9wS1hVLWdXTVBiRkJhRks4QVEtdEVUUDNIMkMtMGRKcUZtWkZZU2k5dGRTYXpVc2Ruck92cW1KMUZkZG56YVVwcVotT0Jnd3lPaVpuczlJamRmRGxDQTEzR1ZHWjJVRXY0eThzbG1EWjZGUmM?oc=5)
+
+---
+
+### [【緑内障の治療費】2026年8月からの外来の年間上限「21万6000円」、70〜74歳は医療費が年108万円を超えたとき - LIMO | くらしとお金の経済メディア](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9GN1dxcEY2NGdsMkI3UWZOajBHdmsxREFaY3ZiT2FVeHE0bUlfYXd5WGFkUEg4RUZtR0kySmhfLUFEaEF5UHAwa2pnWGU?oc=5)
+
+2026-12-10
+
+出典: [LIMO | くらしとお金の経済メディア](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9GN1dxcEY2NGdsMkI3UWZOajBHdmsxREFaY3ZiT2FVeHE0bUlfYXd5WGFkUEg4RUZtR0kySmhfLUFEaEF5UHAwa2pnWGU?oc=5)
+
+---
 
 ### [「見えにくい」と感じたときには進行している？ 緑内障を早期に見つけるための検査 (2026年12月4日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BcXdEa2pVQTJPSkdCQ0Z6QjhRNlY2eklESk9OcklyTVNoNzNZYnd6aFZESmROM1ZhRzlxNkxhNm9VcGZENFkzRUJZSTBOM3VzOG1xN3ZkNlZvcmNiY2c?oc=5)
 

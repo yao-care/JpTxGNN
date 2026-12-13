@@ -3,9 +3,9 @@ layout: default
 title: "肝硬変 (cirrhosis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "肝硬変 (cirrhosis) に関する健康ニュース。ニュース 2 件、関連医薬品 1 件。"
+description: "肝硬変 (cirrhosis) に関する健康ニュース。ニュース 3 件、関連医薬品 1 件。"
 permalink: /news/cirrhosis/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # 肝硬変 (cirrhosis) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="肝硬変 (cirrhosis) に関するニュースは？">
-<strong>肝硬変 (cirrhosis)</strong> には現在 <strong>2 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>肝硬変 (cirrhosis)</strong> には現在 <strong>3 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-10
 </ul>
 </div>
 
-## 関連ニュース（2 件）
+## 関連ニュース（3 件）
+
+### [コーヒー摂取量が多いほど肝硬変・肝細胞がんリスク低下｜CareNet.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXQ2JmdEJXbFZGQW5fVkVQckxBa0hYakRaSk1QREgxMWFjZzZCaWg4SDJkLVNyb0RmUjlvdU04ZThpb21mQWNJZVJ2SV9QWlNDemhKbzlhTzU2Zw?oc=5)
+
+2026-12-09
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXQ2JmdEJXbFZGQW5fVkVQckxBa0hYakRaSk1QREgxMWFjZzZCaWg4SDJkLVNyb0RmUjlvdU04ZThpb21mQWNJZVJ2SV9QWlNDemhKbzlhTzU2Zw?oc=5)
+
+---
 
 ### [メディカル＝脂肪肝、放置で進行リスク　数年かけ肝硬変、肝がんに｜四国新聞WEB朝刊](https://news.google.com/rss/articles/CBMid0FVX3lxTE5LOGlfSlBLYUdrb0NwQkJoUGVsaTI0X0RTQlIwWkdBSGNId2NjTDZWUUdnV19iSmEzRE1pNEx0UnhueHNJT0kya1pWWm42TE5HNHFzVEdYRWFDTzI3UGRfYVlXV3h0em43YWNySGpxMzV0WGZOQkdV0gF8QVVfeXFMT1BYc3M1NW5aM3p0NHZOWmlZUjNuZDNOazRHbFlJSVEzYUo5N2pkZjFYLUZXSW1aVWl2TExFazJ2R200TjlPYlNpZ0N3b09NMWE2b0x5TkNSelRyVl9pZ0VhbHA5TTljSWY3aWNfQzBQSTNvY25GMi1kTThYbQ?oc=5)
 

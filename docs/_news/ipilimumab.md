@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Ipilimumab に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/ipilimumab/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Ipilimumab 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Ipilimumab に関するニュースは？">
-<strong>Ipilimumab</strong> には現在 <strong>8 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>Ipilimumab</strong> には現在 <strong>9 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/ipilimumab/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（8 件）
+## 関連ニュース（9 件）
+
+### [「爪」にどんな変化が現れたら要注意？皮膚がんの手がかりとなる“線の色や幅”とは (2026年12月13日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Qa0NGMkNucTlqaXV5UlljZVBwV2t6WTRySml5TkJfMGdpNUhndkFmMjk0Vl9LbmYyNTdwNnlhLVlzemI5THg0cFhjVUw5UXQ5N1ZGU3k0anJ0N0V3V2c?oc=5)
+
+2026-12-13 <span class="news-indication-tag">皮膚がん</span>
+
+<span class="news-basis">対応：「皮膚がん」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Qa0NGMkNucTlqaXV5UlljZVBwV2t6WTRySml5TkJfMGdpNUhndkFmMjk0Vl9LbmYyNTdwNnlhLVlzemI5THg0cFhjVUw5UXQ5N1ZGU3k0anJ0N0V3V2c?oc=5)
+
+---
 
 ### [メラノーマの浸潤・転移に伴うがん防御機構の不活性化を解明 - Science Tokyo](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhTXdGVHVEakY4TWlRdXBUVTNkMmhjVU56WVdEQzcyUWxuaDJISG9jMHI2Y3NyMlA0dEtyYjFLOENJSERrcWRXNjBnX09wRXpzMkRwRVdB?oc=5)
 

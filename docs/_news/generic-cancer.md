@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "腫瘍 関連ニュース"
+title: "がん 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "腫瘍 に関する健康ニュース。ニュース 50 件、関連医薬品 11 件。"
+description: "がん に関する健康ニュース。ニュース 50 件、関連医薬品 11 件。"
 permalink: /news/generic-cancer/
 last_modified_at: 2026-12-13
 ---
 
-# 腫瘍 関連ニュース
+# がん 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="腫瘍 に関するニュースは？">
-<strong>腫瘍</strong> には現在 <strong>50 件</strong>の関連ニュースと 11 件の関連医薬品があります。
+<p class="key-answer" data-question="がん に関するニュースは？">
+<strong>がん</strong> には現在 <strong>50 件</strong>の関連ニュースと 11 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「腫瘍」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「がん」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -42,6 +42,14 @@ last_modified_at: 2026-12-13
 
 ## 関連ニュース（50 件）
 
+### [若年層におけるがんの増加：生物学的年齢から読み取れる手がかり。](https://news.google.com/rss/articles/CBMihwFBVV95cUxPb2dNY01YNEtjX0k3SkZSYmpXTmZrcHFfTjV1TVhUME8tWExQQUNFMXFGaVZRX0tNRXllckpnZ2JCNXpicklibVNILWlDc0NoS0pmOVMzNmN0S1lVbktyTV8wWUZBcklEbTZtakNuZlJPU2RWZUlxMlJrcWJyUWRmejNjdmxpLWc?oc=5)
+
+2026-12-13
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxPb2dNY01YNEtjX0k3SkZSYmpXTmZrcHFfTjV1TVhUME8tWExQQUNFMXFGaVZRX0tNRXllckpnZ2JCNXpicklibVNILWlDc0NoS0pmOVMzNmN0S1lVbktyTV8wWUZBcklEbTZtakNuZlJPU2RWZUlxMlJrcWJyUWRmejNjdmxpLWc?oc=5)
+
+---
+
 ### [【 ALS闘病 】声優・津久井教生さん 腫瘍摘出手術から7年を報告「説明を聞けば聞くほど手術するしかないじゃないですか〜（笑）」「転んでもただでは起きませんね」【ニャンちゅう】（TBS NEWS DIG Powered by JNN）](https://news.google.com/rss/articles/CBMif0FVX3lxTFA4Mk9lQjdJM2E1UG9RQnhwM203bk9yeW9wZmJQX1p0cndOT3NVMXlNNGd1VHIxOFhvM1RWU21UV05Xa01ZT1BRSzlUUmNJY0lYVWxMcm9LNkJhT2pLTldwZHRZUHhlY280bEQyUEFjWXBwNDNJbVBsVHhSM1daUmc?oc=5)
 
 2026-12-13
@@ -50,11 +58,27 @@ last_modified_at: 2026-12-13
 
 ---
 
+### [【 ALS闘病 】声優・津久井教生さん 腫瘍摘出手術から7年を報告「説明を聞けば聞くほど手術するしかないじゃないですか〜（笑）」「転んでもただでは起きませんね」【ニャンちゅう】 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5VNG5HLTFnelNiWUFXd3hKUVVOM09DSjU0N0Jwa3B1TFp4S2hmNU9kbzVlQ0piMkdPSEliZm1yc1U2WFA2ekl4RF9ZTlV2cG42QXBLemxGZkxDQVllLXBMSFFySlFjY0tHU3l1bElR?oc=5)
+
+2026-12-13
+
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5VNG5HLTFnelNiWUFXd3hKUVVOM09DSjU0N0Jwa3B1TFp4S2hmNU9kbzVlQ0piMkdPSEliZm1yc1U2WFA2ekl4RF9ZTlV2cG42QXBLemxGZkxDQVllLXBMSFFySlFjY0tHU3l1bElR?oc=5)
+
+---
+
 ### [痛みを伴わない血尿を経験した男性が、膀胱腫瘍を発見した。](https://news.google.com/rss/articles/CBMilwFBVV95cUxQTFlFa2FFUFY5WkFGRmMxeER2ZVpsdTVsb1NjUFRwWFA0aHE0MUFPQ3UtblJUT29sR1U5UXhMOE1wTVoxNDZrWnVEVlB6OEQtTW5zLXBQaW9WMjlmOWgxMzZ5ZW9ObmozZVFhVlB3ZXhNemdpZEstY0lKMzl0OFRwQzFnek52S1MtLXlJUVN1Q1VscmRob3Vv?oc=5)
 
 2026-12-12
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQTFlFa2FFUFY5WkFGRmMxeER2ZVpsdTVsb1NjUFRwWFA0aHE0MUFPQ3UtblJUT29sR1U5UXhMOE1wTVoxNDZrWnVEVlB6OEQtTW5zLXBQaW9WMjlmOWgxMzZ5ZW9ObmozZVFhVlB3ZXhNemdpZEstY0lKMzl0OFRwQzFnek52S1MtLXlJUVN1Q1VscmRob3Vv?oc=5)
+
+---
+
+### [エーザイの経口抗がん剤「タレトレクチニブ」、英国でROS1陽性肺がんに販売承認](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VTVZWSFJuRTZrcnZsWXBHX1V5TEZuMndlZW1jSVB1RFFvOHdHQXhCckR1d1Iyb1VESkdfaXlSdENBbFJUeVowdFctMXZlVzdKak1wbExaWFBRY1BSZVdF?oc=5)
+
+2026-12-12
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VTVZWSFJuRTZrcnZsWXBHX1V5TEZuMndlZW1jSVB1RFFvOHdHQXhCckR1d1Iyb1VESkdfaXlSdENBbFJUeVowdFctMXZlVzdKak1wbExaWFBRY1BSZVdF?oc=5) · [Infoseek](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZVlNVbFNGQ2lZd2lETVlxc3ZLa05vQXg5ajI1YTFEWkhHLU1DTlNCb0poVmZJSWx3SHp5VzVQbExpQkZvc3BnZ0Fhd0NRT01DMWhxbm96Rk1vSzh2X19v0gFkQVVfeXFMTWxOMjZxQzRDNE90NER6M2dBczJtbE5oVW8tSm9meWxkSkd3bEwtR2NHWHRxLWZ6UHc1M3o1ekxFanpCbjdLdnpCTlhHUkg1bHFtdTY5T0dzY1pUVU50LTVVeGVYeQ?oc=5) · [UQライフ](https://news.google.com/rss/articles/CBMigAFBVV95cUxORHlLbmZxMDdFV1FwbnJBbVhvVURHTkFXYWUxRzFvTW9HQTJVUzNTTnRuQlVLNURLbXdDcmxPQWpWS0xKMGFCUE9SZHpSS3hIdDF2NU1VMXNGWk1leFlwN0pER1VONm4wOUZ4YjJtMmNpRDFzd1d3emZUanBaSU5nOA?oc=5)
 
 ---
 
@@ -114,6 +138,14 @@ last_modified_at: 2026-12-13
 
 ---
 
+### [【 がん闘病 】木元ゆうこ 台湾への一人旅を報告「自分のための時間を過ごしてみようと、小さな旅に出ました」](https://news.google.com/rss/articles/CBMif0FVX3lxTE1HV2RjSXpwa0lGeDRnQ3VQMDg0MFB2aWh2eFc3ZDAwWVhnSlhLdnJKblFvcklQNTJvWHZyWXRaSXBDNW5sNjFOc2pMUzBfSHJuRklWRDJQMnhXNUR0RXhpNlJqVEJzZmpWdEFxZWplZjhmenY2eFRweW42ZkdBWGc?oc=5)
+
+2026-12-11
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1HV2RjSXpwa0lGeDRnQ3VQMDg0MFB2aWh2eFc3ZDAwWVhnSlhLdnJKblFvcklQNTJvWHZyWXRaSXBDNW5sNjFOc2pMUzBfSHJuRklWRDJQMnhXNUR0RXhpNlJqVEJzZmpWdEFxZWplZjhmenY2eFRweW42ZkdBWGc?oc=5)
+
+---
+
 ### [厚労省が指針改正…乳がん検診後の「高濃度乳房通知」をめぐる問題と不安【中川恵一 がんサバイバーの知恵】](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUMGR0OE8tUTdwQjRKblhqampLeWt0Z1lqcUY4ckRlTmt1WUxmRUNXZ1I1d3NPM3BEal9PSVNnbVhaekROa18xREhFYkh6ZE40cXJ3Q2ZTU1VyZ3VqSmlVWTNqc2Y?oc=5)
 
 2026-12-11
@@ -127,6 +159,14 @@ last_modified_at: 2026-12-13
 2026-12-11
 
 出典: [河北新報オンライン](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZR2NneDAyenJWeVN3Z0dtb05pNUJ4c2JxRjI0R0MtMXZSY0hEUWNPVHJnVXhNaTA5cWd5ZG52SEI0N3VSWWttdE14WXN2RURvYVJtVjdoeDJLVU0?oc=5)
+
+---
+
+### [オーストラリア：「ピンクマン」は20年以上にわたり、がん患者を支援するための資金集め活動を続けている。](https://news.google.com/rss/articles/CBMipAFBVV95cUxQYkFOSi05MExSUTFqTllCQVFFcS1wMW9YNUwzZUcyY1IzT3MtWFNoenkwVzVTWElJakV5Z0gtcEZHNGI4R3dKQm81WnBRcURoSV9TaWhlQ2VqMnB2WElKSVVib095X0NBOUt6QmZCOHhNUGcwdlNoVklJR0RQM2Q2VUNqN1R3MXZpc2g4T3JTUk1UUWZRNFlVcnFRSmRnUm9URzVxVg?oc=5)
+
+2026-12-11
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxQYkFOSi05MExSUTFqTllCQVFFcS1wMW9YNUwzZUcyY1IzT3MtWFNoenkwVzVTWElJakV5Z0gtcEZHNGI4R3dKQm81WnBRcURoSV9TaWhlQ2VqMnB2WElKSVVib095X0NBOUt6QmZCOHhNUGcwdlNoVklJR0RQM2Q2VUNqN1R3MXZpc2g4T3JTUk1UUWZRNFlVcnFRSmRnUm9URzVxVg?oc=5)
 
 ---
 
@@ -186,6 +226,14 @@ last_modified_at: 2026-12-13
 
 ---
 
+### [木元ゆうこの抗がん剤中止はなぜ？副作用と現在の治療状況を詳しく解説](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBEVkNrMmZrLS1HRkpWOVRyeUZ3aHg1dUJZMFVMN0U1d014eDdxNTVMcDEzc01tTS13T21Z?oc=5)
+
+2026-12-11
+
+出典: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBEVkNrMmZrLS1HRkpWOVRyeUZ3aHg1dUJZMFVMN0U1d014eDdxNTVMcDEzc01tTS13T21Z?oc=5)
+
+---
+
 ### [古村比呂、４０回目の抗がん剤治療…「少し光が差し込んできた感じがして…」（テレビ朝日系（ANN））](https://news.google.com/rss/articles/CBMif0FVX3lxTE1NekFoR2M2eGg1andpSzBrU3JlNHJVWURxcjJtUHBnTTFSQkJxcW1nQkdUNk5mWXNXOVZmS2N5alhSWG5GZHZwRm1GQmV2RzRwcDN6SmZjN1JySlJkN1o0eERPbmVsQ1JybDhXRFR5ZWx6OUoxZjUyRG9QYXNjRHc?oc=5)
 
 2026-12-11
@@ -202,11 +250,11 @@ last_modified_at: 2026-12-13
 
 ---
 
-### [【 がん闘病 】木元ゆうこ 点滴の抗がん剤中止を報告「急性の神経症状が強く現れ、体重は38キロまで減少し、白血球数も1,000台まで低下しました」（TBS NEWS DIG Powered by JNN）](https://news.google.com/rss/articles/CBMif0FVX3lxTE10bEVZQ21mY09XdWM2Szc3RkNxb2w0ekVlZVlSNElNTW5KSk1KMUswS2xYUnJ1dXFHUnRLZVZoVzh5T2VDMGR4S3NmWWFwcnNCS21DVDNEYzRGTENmcVpkY1oxOVFEc1RMamZ1ZEt6UlI3dVhKZmFoeG1fbWJUZnc?oc=5)
+### [【 がん闘病 】木元ゆうこ 点滴の抗がん剤中止を報告「急性の神経症状が強く現れ、体重は38キロまで減少し、白血球数も1,000台まで低下しました」 - Excite エキサイト](https://news.google.com/rss/articles/CBMic0FVX3lxTE0xeVBGWWY1aHpzaTVZMENxUE9fYVJnbF8wQ2RDdDFiM3RJWmJXQzNGNlpnV2xyZXZHRmVSbHBjRTBlWTR6b0dJcXJJaE9IakhLQVpGLVNlbnR6ZkxvaVF1emN2LVRUVWdWR3o3LVo5cXdDRmc?oc=5)
 
 2026-12-11
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE10bEVZQ21mY09XdWM2Szc3RkNxb2w0ekVlZVlSNElNTW5KSk1KMUswS2xYUnJ1dXFHUnRLZVZoVzh5T2VDMGR4S3NmWWFwcnNCS21DVDNEYzRGTENmcVpkY1oxOVFEc1RMamZ1ZEt6UlI3dVhKZmFoeG1fbWJUZnc?oc=5)
+出典: [Excite エキサイト](https://news.google.com/rss/articles/CBMic0FVX3lxTE0xeVBGWWY1aHpzaTVZMENxUE9fYVJnbF8wQ2RDdDFiM3RJWmJXQzNGNlpnV2xyZXZHRmVSbHBjRTBlWTR6b0dJcXJJaE9IakhLQVpGLVNlbnR6ZkxvaVF1emN2LVRUVWdWR3o3LVo5cXdDRmc?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE10bEVZQ21mY09XdWM2Szc3RkNxb2w0ekVlZVlSNElNTW5KSk1KMUswS2xYUnJ1dXFHUnRLZVZoVzh5T2VDMGR4S3NmWWFwcnNCS21DVDNEYzRGTENmcVpkY1oxOVFEc1RMamZ1ZEt6UlI3dVhKZmFoeG1fbWJUZnc?oc=5)
 
 ---
 
@@ -215,6 +263,14 @@ last_modified_at: 2026-12-13
 2026-12-11
 
 出典: [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9BNFZDNmRyM1RZcDF5dWVaSzJvZndFU1EtcGRhR21YcDk2b0N0Y0RVS1dzNVdWZm9FdWU5ZGhhNEI1dUxmXzliMHJ2bFdrTEhQT0pFQzI3UQ?oc=5)
+
+---
+
+### [画像29 / 31＞「余命半年」を宣告された夫→誰もが認める「黄色さ」で病院へ行き余命宣告…初診の「胃炎」から末期のすい臓がん判明まで【作者に聞く】](https://news.google.com/rss/articles/CBMibkFVX3lxTE9HZ2VPeDRPcHh5Ni1pa01aTHh1OGNuY1VlaDI0SHBiZlJzOHh3U0h5MFN5UDBaTHJKSXVqM29GSFhhWlh0U05IdTA5UHJ3M1I4a2tHZmd6blEtMlk2VEpPTGYzSkFTU0p1U0UwQnR3?oc=5)
+
+2026-12-11
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9HZ2VPeDRPcHh5Ni1pa01aTHh1OGNuY1VlaDI0SHBiZlJzOHh3U0h5MFN5UDBaTHJKSXVqM29GSFhhWlh0U05IdTA5UHJ3M1I4a2tHZmd6blEtMlk2VEpPTGYzSkFTU0p1U0UwQnR3?oc=5)
 
 ---
 
@@ -250,6 +306,14 @@ last_modified_at: 2026-12-13
 
 ---
 
+### [【兵庫県神戸市】わずか6mLの採血でがん・認知リスクを評価する「メタロ・バランス検査」、しもかどクリニックにて2027](https://news.google.com/rss/articles/CBMie0FVX3lxTE9NNXR5bVA3RmZrLW1SRVVWYWtneER2Z2hCWlFmZk05UWNKSms3akJvMlFwZTBaOG15cFVmUEl3WUZKZDlITmhWZjk3VzZpeHA5dFFBVlU0NlNWMUVIb3c4V3dYckcwSlplV2x4SW0wY2FmbTNyVzg2c25hOA?oc=5)
+
+2026-12-11
+
+出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMie0FVX3lxTE9NNXR5bVA3RmZrLW1SRVVWYWtneER2Z2hCWlFmZk05UWNKSms3akJvMlFwZTBaOG15cFVmUEl3WUZKZDlITmhWZjk3VzZpeHA5dFFBVlU0NlNWMUVIb3c4V3dYckcwSlplV2x4SW0wY2FmbTNyVzg2c25hOA?oc=5)
+
+---
+
 ### [ＤＥＬＴＡ−Ｐ---急騰、TP53変異・欠損のAML細胞にもDFP-10917が抗腫瘍効果](https://news.google.com/rss/articles/CBMijAFBVV95cUxNU0FNX0JiZnpGOHRyVjBVdXNOaEV6M2UwdllpVG11bkt5WVFxb3hWSnFrQnFUa0JiNXJpSkVveW5jdkQzN19zbVlnMFVUUXpjT0lUc0h5cm1OSlRpU3ZBNF9CdTlzeGRyQzBaZWw3MzhqX05CWURIUV8tQ2w2M0d6SnVNcWl0M25xRmd2edIBjAFBVV95cUxNU0FNX0JiZnpGOHRyVjBVdXNOaEV6M2UwdllpVG11bkt5WVFxb3hWSnFrQnFUa0JiNXJpSkVveW5jdkQzN19zbVlnMFVUUXpjT0lUc0h5cm1OSlRpU3ZBNF9CdTlzeGRyQzBaZWw3MzhqX05CWURIUV8tQ2w2M0d6SnVNcWl0M25xRmd2eQ?oc=5)
 
 2026-12-11
@@ -263,6 +327,14 @@ last_modified_at: 2026-12-13
 2026-12-11
 
 出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE5RdWJUTkdsLVZvaUdoXzZEZTVSTnczaEk5SC1pSzI1ZmRTUXVvdV9QNkxzYTZyck1uVkNjcUkxTnZXZHNnVTl6LUZMQW50MWduZXZFd29jREdPRTRYVDdUUHNOU1hLOUhnQ1E?oc=5)
+
+---
+
+### [がんと闘う3児のシンママ 45歳でアイドルデビュー「人生、何が起こるかわからない」集合写真は保護者枠？](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qU3FjRGl5SF82VFI3dFE4b1pfc0xyZkZiejVwMUlqS09Qd3ZfQ1pDTm9MamVOcjF4NTZpMTR0ME43SE1UbUxOVm45UXRtaUJ4?oc=5)
+
+2026-12-10
+
+出典: [よろず〜ニュース](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qU3FjRGl5SF82VFI3dFE4b1pfc0xyZkZiejVwMUlqS09Qd3ZfQ1pDTm9MamVOcjF4NTZpMTR0ME43SE1UbUxOVm45UXRtaUJ4?oc=5)
 
 ---
 
@@ -287,6 +359,14 @@ last_modified_at: 2026-12-13
 2026-12-10
 
 出典: [聖教新聞](https://news.google.com/rss/articles/CBMieEFVX3lxTE8xZVI3SnBwYU9IRzBSRVBuVGx1Q25JMTBoQlg5NjhkVlBnaGR4emV1MzdiMERyRFI1ZlFPd3p0UldWWnBXOEdkWmtpVE1FandQV3p3Rmx1M2haeU82WlFteEdFdm8xMVR3UTBSdU45ZEt6R1ZPc05FQg?oc=5)
+
+---
+
+### [がん公表の木元ゆうこ、手術から5日…SNSで心境つづる「何事もなく過ごせていた時には気づかなかったけれど」](https://news.google.com/rss/articles/CBMic0FVX3lxTE0wei1uT2tDU2FtNVdDa09EOFdoMmdKaHkwYkNIMGd4OVRsYnAtRmYtVjlQejNsOUZJSGlHb19KQXRlZU1CUkdFWEtBaTR4QkxScWc3RHhWaDJPOEU0bHoyWWhuSGxadVk3OG9TYkJqOG9HbTg?oc=5)
+
+2026-12-10
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMic0FVX3lxTE0wei1uT2tDU2FtNVdDa09EOFdoMmdKaHkwYkNIMGd4OVRsYnAtRmYtVjlQejNsOUZJSGlHb19KQXRlZU1CUkdFWEtBaTR4QkxScWc3RHhWaDJPOEU0bHoyWWhuSGxadVk3OG9TYkJqOG9HbTg?oc=5)
 
 ---
 
@@ -346,99 +426,19 @@ last_modified_at: 2026-12-13
 
 ---
 
-### [CAR T細胞療法市場、2035年に269億8230万米ドルへ拡大予測、CAGR17.88％で進む次世代がん免疫療法の革新と細胞治療技術の高度化](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBSMU5oX1VocWQwVTFCVFB2cUs0ZFNXSWVfQVVVcndUbWIzNnJWS09icGYyYnR6cnBVQjBxTzNIX1VLTmxFWTFRY2IzYU43T0E?oc=5)
+### [恋さん　中咽頭がん全治療終了を報告　副作用語る「痛み止めを飲んで何とか」体重も激減](https://news.google.com/rss/articles/CBMibEFVX3lxTE1qLVNRRi1SZWN1RUJKQ0todC1mWXU2WXE3SWpGX2liTkJwcGg4ejZjMWNScHZHbGEzRmZHemRzRVRsQ2ZsTlZiSHpPbXZMY2pCV3Z5SU1DdDFSQ3I3Qll2N3MtQ1BpUnI0a0EyX9IBckFVX3lxTE9tTDZDdG15aGh3MGR3aEZ5aFFLWVZRS1gzeG14Y3hmLW1QOHhreXNJd3B5VVI5Y2UybkJ2Y1A2UDltRmM4b2p5M2V6dm5lLVpKdHNwTTZfVVBEdFhTSzU0Q21LeW1nc0FnRXZTUUtnMHlhdw?oc=5)
 
 2026-12-10
 
-出典: [アットプレス](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBSMU5oX1VocWQwVTFCVFB2cUs0ZFNXSWVfQVVVcndUbWIzNnJWS09icGYyYnR6cnBVQjBxTzNIX1VLTmxFWTFRY2IzYU43T0E?oc=5)
+出典: [Infoseek](https://news.google.com/rss/articles/CBMibEFVX3lxTE1qLVNRRi1SZWN1RUJKQ0todC1mWXU2WXE3SWpGX2liTkJwcGg4ejZjMWNScHZHbGEzRmZHemRzRVRsQ2ZsTlZiSHpPbXZMY2pCV3Z5SU1DdDFSQ3I3Qll2N3MtQ1BpUnI0a0EyX9IBckFVX3lxTE9tTDZDdG15aGh3MGR3aEZ5aFFLWVZRS1gzeG14Y3hmLW1QOHhreXNJd3B5VVI5Y2UybkJ2Y1A2UDltRmM4b2p5M2V6dm5lLVpKdHNwTTZfVVBEdFhTSzU0Q21LeW1nc0FnRXZTUUtnMHlhdw?oc=5)
 
 ---
 
-### [がん医療の今を共有する会、患者の治療選択を支える「協働意思決定（SDM）」をテーマにセミナーを開催（一般社団法人がん医療の今を共有する会）(Yahoo!ニュース PR［PR］)](https://news.yahoo.co.jp/articles/f7227c9633468977bb46791444d6b17305652414?source=rss)
+### [S状結腸がん公表の木元ゆうこ 点滴抗がん剤中止を報告「今を大切に生きたい」1人旅で回復アピール (スポニチアネックス)](https://news.google.com/rss/articles/CBMijgFBVV95cUxQTWwzRHFvNTBhZzJ1UHAwSGRSSG1McFRoSWNzYjVRLThCTjIzYUZCd193NVFxakFtdW1WOTdlYzByS0VHVFFUTkwzVkJjWWRyek9pTlV4clFwaUJVeEdxdWp3YUVPblAwWEdqSHNFX0FfaUplV2g4RV9iWUVxUHZfSmJNMzBXdGVuWHRWTFpR?oc=5)
 
 2026-12-10
 
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/f7227c9633468977bb46791444d6b17305652414?source=rss)
-
----
-
-### [【訃報】『踊る大捜査線』俳優・北村総一朗さん死去 「膵臓がん」の特徴や治療法を医師が解説(メディカルドック)](https://news.yahoo.co.jp/articles/7e2a825b5ad637c584dabeec3a92c66954fe25df?source=rss)
-
-2026-12-10
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/7e2a825b5ad637c584dabeec3a92c66954fe25df?source=rss)
-
----
-
-### [新たな免疫療法の登場か、NK細胞でたたく小児がん 九州大学など](https://news.google.com/rss/articles/CBMibEFVX3lxTE5ybTh0N1hNWUpfM205XzMzNjBjZ3lWRUY4WnhwVzdUdkhyWU5ZYXpjcl96QXU5T2l4Zl9xTGQyNGNjNkNWR2JlenRLRVZtUHFITVZ0N0ZEUTRCU1R0TnRKSkdYcG9PSmNkQ3hvRA?oc=5)
-
-2026-12-09
-
-出典: [日本経済新聞](https://news.google.com/rss/articles/CBMibEFVX3lxTE5ybTh0N1hNWUpfM205XzMzNjBjZ3lWRUY4WnhwVzdUdkhyWU5ZYXpjcl96QXU5T2l4Zl9xTGQyNGNjNkNWR2JlenRLRVZtUHFITVZ0N0ZEUTRCU1R0TnRKSkdYcG9PSmNkQ3hvRA?oc=5)
-
----
-
-### [LD26275:癌の孫を苦労して育てる祖父母](https://news.google.com/rss/articles/CBMipgFBVV95cUxPaTI3cEh4ejd1ZVFJN2hxUzg3M2ttMGRNcTNuVkNiejJGeWdRdTBZVnhDTlQ1cjV6MllvQkhPTlBCQ2oybURIeWxiZV8wNkVwQm1vbzlDY0ljamotUW1udlBheG9Cdl9uZVJ2WGs0cjZ5VUk5RmtfRjIyWXJMWlZyaXRWcV9TMVM5NzkyNUtHcWFtc09Ka3RtUUNqQ21vWkJSRjdfNDln?oc=5)
-
-2026-12-09
-
-出典: [Laodong.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxPaTI3cEh4ejd1ZVFJN2hxUzg3M2ttMGRNcTNuVkNiejJGeWdRdTBZVnhDTlQ1cjV6MllvQkhPTlBCQ2oybURIeWxiZV8wNkVwQm1vbzlDY0ljamotUW1udlBheG9Cdl9uZVJ2WGs0cjZ5VUk5RmtfRjIyWXJMWlZyaXRWcV9TMVM5NzkyNUtHcWFtc09Ka3RtUUNqQ21vWkJSRjdfNDln?oc=5)
-
----
-
-### [メラノーマの浸潤・転移に伴うがん防御機構の不活性化を解明 - Science Tokyo](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhTXdGVHVEakY4TWlRdXBUVTNkMmhjVU56WVdEQzcyUWxuaDJISG9jMHI2Y3NyMlA0dEtyYjFLOENJSERrcWRXNjBnX09wRXpzMkRwRVdB?oc=5)
-
-2026-12-09
-
-出典: [Science Tokyo](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhTXdGVHVEakY4TWlRdXBUVTNkMmhjVU56WVdEQzcyUWxuaDJISG9jMHI2Y3NyMlA0dEtyYjFLOENJSERrcWRXNjBnX09wRXpzMkRwRVdB?oc=5)
-
----
-
-### [口腔がんが日本人で増加傾向、その最大要因とはー診療ガイドライン改訂｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xRFFaaFVLaURLc196UHJJSWh2ZWd6MHAyY0Z1UXY4Yk94TDFoeWdHTy1aa3NGamdQTGR2SU1HTVktbWlaamVUX0haSThfZ1lkZXZvdWNOdFQ3WHNfVXZJ?oc=5)
-
-2026-12-09
-
-出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xRFFaaFVLaURLc196UHJJSWh2ZWd6MHAyY0Z1UXY4Yk94TDFoeWdHTy1aa3NGamdQTGR2SU1HTVktbWlaamVUX0haSThfZ1lkZXZvdWNOdFQ3WHNfVXZJ?oc=5)
-
----
-
-### [自己免疫性胃炎へのPPI使用、胃神経内分泌腫瘍の発生増加と関連か｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FOG9QdU9lVUwxaTlJVlRzYm1UcGNIM3NOMmpHcG5HMm1LLTFvQzZYVGN4OGJJdnlUNVZ2REppcFhKTzQtZTBQLXpGZUwwcEhxVW1NTEl6RE1XbkJJTXFn?oc=5)
-
-2026-12-09
-
-出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FOG9QdU9lVUwxaTlJVlRzYm1UcGNIM3NOMmpHcG5HMm1LLTFvQzZYVGN4OGJJdnlUNVZ2REppcFhKTzQtZTBQLXpGZUwwcEhxVW1NTEl6RE1XbkJJTXFn?oc=5)
-
----
-
-### [高腫瘍量濾胞性リンパ腫1次治療に対するモスネツズマブ皮下注の評価（MITHIC-FL1）／ASH2024｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhZnFwVngxSTUybWVHdlV3OW9UN05KQ250WlJuN0NEMENIQmpqOWVzLUhrM1lBTTNVWGVmZnpPeThxNkxmN0FqU2hJR2hDVmlpaFAxb2prQm81SHo1SXQw?oc=5)
-
-2026-12-09
-
-出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhZnFwVngxSTUybWVHdlV3OW9UN05KQ250WlJuN0NEMENIQmpqOWVzLUhrM1lBTTNVWGVmZnpPeThxNkxmN0FqU2hJR2hDVmlpaFAxb2prQm81SHo1SXQw?oc=5)
-
----
-
-### [乳がん周術期ICI治療の最新情報／日本臨床腫瘍学会｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aV2hva01xbVo0ZUxETzhUNy11VnQtN1U5Uk5zVnB1ekw4MDg2Y0VpdldLcDNsdHM3RmJIN05EZzBtRHU1SFVpRFJiV1J5TkFadVcxUHVCcGszbHVhbUFz?oc=5)
-
-2026-12-09
-
-出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aV2hva01xbVo0ZUxETzhUNy11VnQtN1U5Uk5zVnB1ekw4MDg2Y0VpdldLcDNsdHM3RmJIN05EZzBtRHU1SFVpRFJiV1J5TkFadVcxUHVCcGszbHVhbUFz?oc=5)
-
----
-
-### [高齢者のがん薬物療法GLの改訂ポイント【乳腺】／日本臨床腫瘍学会｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iYU1VQU9YZ1FFaGJzMjgyaFVUVFdwTjlRQ25FZ0FDajRjcS1pZ1c3V0hSN01XY2J6TTdDNDhFbnNLS0dJVEpKMXZkRzhBVWhaa2ZqSmhBbnlVRE1kYkFN?oc=5)
-
-2026-12-09
-
-出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iYU1VQU9YZ1FFaGJzMjgyaFVUVFdwTjlRQ25FZ0FDajRjcS1pZ1c3V0hSN01XY2J6TTdDNDhFbnNLS0dJVEpKMXZkRzhBVWhaa2ZqSmhBbnlVRE1kYkFN?oc=5)
-
----
-
-### [難治性乳がん・膵がんに有効なsiRNAの開発に成功／東大医科研｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tRW0ydngwODJUbndpdTVlNGZOaXBpOGlMSWJqRXVuS3dYbHpXZHREZHZxX2VsM3QzbU5yRkdURjBrWGlBVUZKclRHT2lNRnFlanI3SFFvajE5eHFYNElV?oc=5)
-
-2026-12-09
-
-出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tRW0ydngwODJUbndpdTVlNGZOaXBpOGlMSWJqRXVuS3dYbHpXZHREZHZxX2VsM3QzbU5yRkdURjBrWGlBVUZKclRHT2lNRnFlanI3SFFvajE5eHFYNElV?oc=5)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxQTWwzRHFvNTBhZzJ1UHAwSGRSSG1McFRoSWNzYjVRLThCTjIzYUZCd193NVFxakFtdW1WOTdlYzByS0VHVFFUTkwzVkJjWWRyek9pTlV4clFwaUJVeEdxdWp3YUVPblAwWEdqSHNFX0FfaUplV2g4RV9iWUVxUHZfSmJNMzBXdGVuWHRWTFpR?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jeV92Qi04NkdlcmtGYlk5U2taLXg1Ujc4R1ExRkVBaEhDUDQyaXlFVXNFM0VEdmVpM2NtRllST3E0WnZLQWlweHN6WG5wMWJHWENmSVN2andBUzFQUzhJ?oc=5)
 
 ---
 

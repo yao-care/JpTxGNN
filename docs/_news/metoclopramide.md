@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="プリンペラン錠５　５ｍｇ（選） に関するニュースは？">
-<strong>プリンペラン錠５　５ｍｇ（選）</strong> には現在 <strong>11 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
+<strong>プリンペラン錠５　５ｍｇ（選）</strong> には現在 <strong>12 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/metoclopramide/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（11 件）
+## 関連ニュース（12 件）
 
 ### [国際科学会議「2026年における消化器・肝胆道疾患の最新情報」](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdlJXbWk1dmhDODBtcm5uVkRjSmNyOHNKRVJ3dl9udG1CWlhaYzFIUERJX3lZM1YtN1FoalprZHZUUUx3a2ktQU5NZjN1dW9MMkxFMUNvNVp3R29RZGZxcnZXbF9maU1KcUNHM3JLbk5yX0M2QWoxWFYybUY1QWU3eVVILXhrcnlTWk9KVE5ISDExeXM?oc=5)
 
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「胆道疾患」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdlJXbWk1dmhDODBtcm5uVkRjSmNyOHNKRVJ3dl9udG1CWlhaYzFIUERJX3lZM1YtN1FoalprZHZUUUx3a2ktQU5NZjN1dW9MMkxFMUNvNVp3R29RZGZxcnZXbF9maU1KcUNHM3JLbk5yX0M2QWoxWFYybUY1QWU3eVVILXhrcnlTWk9KVE5ISDExeXM?oc=5)
+
+---
+
+### [画像29 / 31＞「余命半年」を宣告された夫→誰もが認める「黄色さ」で病院へ行き余命宣告…初診の「胃炎」から末期のすい臓がん判明まで【作者に聞く】](https://news.google.com/rss/articles/CBMibkFVX3lxTE9HZ2VPeDRPcHh5Ni1pa01aTHh1OGNuY1VlaDI0SHBiZlJzOHh3U0h5MFN5UDBaTHJKSXVqM29GSFhhWlh0U05IdTA5UHJ3M1I4a2tHZmd6blEtMlk2VEpPTGYzSkFTU0p1U0UwQnR3?oc=5)
+
+2026-12-11 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">胃炎</span>
+
+<span class="news-basis">対応：「胃炎」→ 既存の適応症</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9HZ2VPeDRPcHh5Ni1pa01aTHh1OGNuY1VlaDI0SHBiZlJzOHh3U0h5MFN5UDBaTHJKSXVqM29GSFhhWlh0U05IdTA5UHJ3M1I4a2tHZmd6blEtMlk2VEpPTGYzSkFTU0p1U0UwQnR3?oc=5)
 
 ---
 

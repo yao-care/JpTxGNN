@@ -41,6 +41,30 @@ last_modified_at: 2026-12-13
 
 ---
 
+### [S状結腸がん公表のBRAHMAN・TOSHI-LOW、切除手術が延期に 新たに3公演の出演見合わせを発表](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNdC1HalFNMFpkbDlTS1JnSnZTajRvNVB6VmxxSGpiNF9ZVzh2a2tMSFg1WW40THQ5b19rX1JzTFJYRU95WHhNQ3J5dWJERDJpR1dVWDNFelV2QjV4?oc=5)
+
+2026-12-12
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNdC1HalFNMFpkbDlTS1JnSnZTajRvNVB6VmxxSGpiNF9ZVzh2a2tMSFg1WW40THQ5b19rX1JzTFJYRU95WHhNQ3J5dWJERDJpR1dVWDNFelV2QjV4?oc=5)
+
+---
+
+### [犯罪ジャーナリスト・小川泰平氏、ステージ3の直腸がん公表「ジタバタしてもしょうがない」 来月手術へ](https://news.google.com/rss/articles/CBMib0FVX3lxTE96MkRqeEVBMzdsLURfWTVhZzR0bFN3Qlk2aFVrTU5RTTBuX0k3RW5VUTJxbVg2ZUJQMjdHNTgyNi1vdHpXb3pzVEF2R3MzZG5nbVdqLXVBdG4tOW1YN09kTFJXS2w4cWNtbFY0ano2dw?oc=5)
+
+2026-12-12
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTE96MkRqeEVBMzdsLURfWTVhZzR0bFN3Qlk2aFVrTU5RTTBuX0k3RW5VUTJxbVg2ZUJQMjdHNTgyNi1vdHpXb3pzVEF2R3MzZG5nbVdqLXVBdG4tOW1YN09kTFJXS2w4cWNtbFY0ano2dw?oc=5)
+
+---
+
+### [その一歩が、いのちと毎日を守る。大腸がん検診の大切さを発信](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ucl8wSFdoRUNWcWRsX0R0LWdYSE5xRmRlbU9ZUlZVeDN6amtzYUFnY1N2ckpBTHJRRlRpN1hiYnJjUHNuaGlyZFRfVmoxZmFRWUxaNE9hSXo?oc=5)
+
+2026-12-12
+
+出典: [CLASSY.[クラッシィ]](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ucl8wSFdoRUNWcWRsX0R0LWdYSE5xRmRlbU9ZUlZVeDN6amtzYUFnY1N2ckpBTHJRRlRpN1hiYnJjUHNuaGlyZFRfVmoxZmFRWUxaNE9hSXo?oc=5)
+
+---
+
 ### [プレスリリース：その一歩が、いのちと毎日を守る。大腸がん検診の大切さを発信（PR TIMES）](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfQ3RQaDlEV2JCYnJNZndkUkxLRWNYa0xPV0RSVE1SOVJwWkJfTWZIU1ZHTnoyX3NXek4wcC1qVC00dExtQThCTVQ3aE5jZW9zX2VyMkpJSnZjM0lsRl9hRlUyYUN4akdr?oc=5)
 
 2026-12-12
@@ -57,27 +81,11 @@ last_modified_at: 2026-12-13
 
 ---
 
-### [犯罪ジャーナリスト・小川泰平氏、ステージ3の直腸がん公表「ジタバタしてもしょうがない」 来月手術へ](https://news.google.com/rss/articles/CBMib0FVX3lxTE96MkRqeEVBMzdsLURfWTVhZzR0bFN3Qlk2aFVrTU5RTTBuX0k3RW5VUTJxbVg2ZUJQMjdHNTgyNi1vdHpXb3pzVEF2R3MzZG5nbVdqLXVBdG4tOW1YN09kTFJXS2w4cWNtbFY0ano2dw?oc=5)
-
-2026-12-11
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTE96MkRqeEVBMzdsLURfWTVhZzR0bFN3Qlk2aFVrTU5RTTBuX0k3RW5VUTJxbVg2ZUJQMjdHNTgyNi1vdHpXb3pzVEF2R3MzZG5nbVdqLXVBdG4tOW1YN09kTFJXS2w4cWNtbFY0ano2dw?oc=5)
-
----
-
 ### [大腸がん：症状が出るまで待たずに検査を受けましょう。](https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ01QenQ4bmRjdlJtR2V4SllkQm4tYjZub0xCVVJ4blBVcnd2eldfQzM0RHpoODl5ZEEtU1VoVS0ydTF4M05rdlZRbW83VndFTDRQZTZEOGRaNTZFOUNBbEx5M3l1ZDFBRV9NZTNwQ2tnZjNoM04yYjROczJ5X3BtTzV5NTRZcUJUSWdMbg?oc=5)
 
 2026-12-11
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ01QenQ4bmRjdlJtR2V4SllkQm4tYjZub0xCVVJ4blBVcnd2eldfQzM0RHpoODl5ZEEtU1VoVS0ydTF4M05rdlZRbW83VndFTDRQZTZEOGRaNTZFOUNBbEx5M3l1ZDFBRV9NZTNwQ2tnZjNoM04yYjROczJ5X3BtTzV5NTRZcUJUSWdMbg?oc=5)
-
----
-
-### [直腸がん経験の歩りえこ 45歳でアイドルユニットに参加 (2026年12月11日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2SXhJQ25SM0lkUTFORkNEUHZtc2k5dzFaamZ1ZXUxYWxjUnhBYnV4cFVFbkNnUnBuYXZ4WHpaNDVWMk1KcnVhLWJPa3JTd2hERVdJM3VzQzc0WlJFbnc?oc=5)
-
-2026-12-11
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2SXhJQ25SM0lkUTFORkNEUHZtc2k5dzFaamZ1ZXUxYWxjUnhBYnV4cFVFbkNnUnBuYXZ4WHpaNDVWMk1KcnVhLWJPa3JTd2hERVdJM3VzQzc0WlJFbnc?oc=5)
 
 ---
 
@@ -105,11 +113,27 @@ last_modified_at: 2026-12-13
 
 ---
 
+### [直腸がん経験の歩りえこ 45歳でアイドルユニットに参加 (2026年12月11日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2SXhJQ25SM0lkUTFORkNEUHZtc2k5dzFaamZ1ZXUxYWxjUnhBYnV4cFVFbkNnUnBuYXZ4WHpaNDVWMk1KcnVhLWJPa3JTd2hERVdJM3VzQzc0WlJFbnc?oc=5)
+
+2026-12-10
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2SXhJQ25SM0lkUTFORkNEUHZtc2k5dzFaamZ1ZXUxYWxjUnhBYnV4cFVFbkNnUnBuYXZ4WHpaNDVWMk1KcnVhLWJPa3JTd2hERVdJM3VzQzc0WlJFbnc?oc=5)
+
+---
+
 ### [消化器がんの発生部位の一つが増加傾向にあり、20代の若者にも発症例が見られる。](https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ1B1X3BEWkxoRzNqZU5EM29ZMkZmbjY0bTZnRFJsbk45MERJLUlDdzRLZ3o2bC1rQ24ydnZwSnZ2YzlyY2Z4WGZaWU1jdzczQlYyY3dpcmp4ZS01bnNsdXNsN3VWYXhzNHl6WE5MYzRsbmh2dnhuaXRBM1NmNE9Uc1JpcExiSFpJcVpubnk3d2JFUDZnWWZXMTV3?oc=5)
 
 2026-12-10
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ1B1X3BEWkxoRzNqZU5EM29ZMkZmbjY0bTZnRFJsbk45MERJLUlDdzRLZ3o2bC1rQ24ydnZwSnZ2YzlyY2Z4WGZaWU1jdzczQlYyY3dpcmp4ZS01bnNsdXNsN3VWYXhzNHl6WE5MYzRsbmh2dnhuaXRBM1NmNE9Uc1JpcExiSFpJcVpubnk3d2JFUDZnWWZXMTV3?oc=5)
+
+---
+
+### [S状結腸がん公表の木元ゆうこ 点滴抗がん剤中止を報告「今を大切に生きたい」1人旅で回復アピール (スポニチアネックス)](https://news.google.com/rss/articles/CBMijgFBVV95cUxQTWwzRHFvNTBhZzJ1UHAwSGRSSG1McFRoSWNzYjVRLThCTjIzYUZCd193NVFxakFtdW1WOTdlYzByS0VHVFFUTkwzVkJjWWRyek9pTlV4clFwaUJVeEdxdWp3YUVPblAwWEdqSHNFX0FfaUplV2g4RV9iWUVxUHZfSmJNMzBXdGVuWHRWTFpR?oc=5)
+
+2026-12-10
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxQTWwzRHFvNTBhZzJ1UHAwSGRSSG1McFRoSWNzYjVRLThCTjIzYUZCd193NVFxakFtdW1WOTdlYzByS0VHVFFUTkwzVkJjWWRyek9pTlV4clFwaUJVeEdxdWp3YUVPblAwWEdqSHNFX0FfaUplV2g4RV9iWUVxUHZfSmJNMzBXdGVuWHRWTFpR?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jeV92Qi04NkdlcmtGYlk5U2taLXg1Ujc4R1ExRkVBaEhDUDQyaXlFVXNFM0VEdmVpM2NtRllST3E0WnZLQWlweHN6WG5wMWJHWENmSVN2andBUzFQUzhJ?oc=5)
 
 ---
 
@@ -126,6 +150,14 @@ last_modified_at: 2026-12-13
 2026-12-09
 
 出典: [조선일보](https://news.google.com/rss/articles/CBMigAFBVV95cUxQekdvSUQ1Snc0OXY1dXlZbE45bjFIQWJ4WHNuSTY5cjhNQTRRNGM5eWZqMl9oMGU5N1ltVnVSTEN5NFJ6dnJydTRfR2dTcU5VNUo4bXBWNnZsM0tsVXhhaUpKX05yNGlkd3VwZkd0enVPcmlzUkMydUNDUWkzV2pFVw?oc=5)
+
+---
+
+### [日本のがん死亡率低下も、大腸がん・膵がん・子宮頸がんは依然高水準｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NMzZDY1Jwa3RjQmZoalpMTEVSdnhUbTlXVEhqLXFWeUxFTGtQVjBaOUFYak4wNVRCTXY5MllpeWVhMERZVWtueTBSNnJ2MzRGRmVXUmJjLUdVSHFLby13?oc=5)
+
+2026-12-09
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NMzZDY1Jwa3RjQmZoalpMTEVSdnhUbTlXVEhqLXFWeUxFTGtQVjBaOUFYak4wNVRCTXY5MllpeWVhMERZVWtueTBSNnJ2MzRGRmVXUmJjLUdVSHFLby13?oc=5)
 
 ---
 
@@ -398,38 +430,6 @@ last_modified_at: 2026-12-13
 2026-12-02
 
 出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTFBHMXlETzIzSjA3STF4VnVxWE1IMnA4NDA0dGdYMWswTXZSalF4ZUQ2N3FWZ0ktSTJZajZwX1JoV2JUZVlOcGZzd1ZkZkZJYXltMVNSN1VEdmFMajZGM3djR1JRcEloZHJ2VGNtdTFGOXYzQXlDZkZwUlNYYnDSAX9BVV95cUxNXzB6WkVPMWZxQlgydDM3TnRrLXR4SGhYTEc0SEd5M0tZQXBLb0FuUWdQNm1MWVB2Zzl1ZEEzaUkyQi1zYkFBcC1hb0diRHJwRHJuS1dBcExaSER3ZVFSYjVGeDVhTXZHdk9DU0piZTROaEUtRFJvZXNIWUlTSHE0?oc=5)
-
----
-
-### [「大腸がん」はポリープから5〜10年かけてがん化？ 前の段階で見つけて切除する意味 (2026年12月1日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mOENDS1ZnWjJDbWZuR2xDdWh3OVpqeHh1ek4wcUNyeDhJdDRoYTJlVi0tMllPUVpZWWg3a184S2d5ME10SkU0Rlk1UHVtdlVQS1Z6dUVwcHg3N0JPWXc?oc=5)
-
-2026-12-01
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mOENDS1ZnWjJDbWZuR2xDdWh3OVpqeHh1ek4wcUNyeDhJdDRoYTJlVi0tMllPUVpZWWg3a184S2d5ME10SkU0Rlk1UHVtdlVQS1Z6dUVwcHg3N0JPWXc?oc=5)
-
----
-
-### [米国若年世代の大腸がん増加に発泡スチロール製カップが関係？ 新たな研究結果に驚き](https://news.google.com/rss/articles/CBMiZEFVX3lxTE02aUFCOWY0NkM2NGh4MzBjNnJrbkt3ai1WWHdWVE5BYTA1Qnc0QTg3SDBCWTYxb3pkLWszY2s0N1VVcFFGekl1UGpJMW1MTE5GeEFYelBlR0xWOGw0ZFI4LTBLVkM?oc=5)
-
-2026-11-30
-
-出典: [Infoseek](https://news.google.com/rss/articles/CBMiZEFVX3lxTE02aUFCOWY0NkM2NGh4MzBjNnJrbkt3ai1WWHdWVE5BYTA1Qnc0QTg3SDBCWTYxb3pkLWszY2s0N1VVcFFGekl1UGpJMW1MTE5GeEFYelBlR0xWOGw0ZFI4LTBLVkM?oc=5)
-
----
-
-### [「食生活」では説明できない若年発症大腸がんの急増……がんゲノム研究の第一人者が明らかにした意外な原因に“腸内細菌”](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQlNVSk0zOHI0UlpNMmlBX1l0OFIteHFpY2pvV1QwaURqZlNfMGc4Wk9QMGJ1UTFxTm1mSHRBWTJDRHhmVzJuMGdhSUg4N2pzNTJ5cGxDS1NmVVV2b0NnbTgxT3o3b2VWQko2ZWdUN2V0LTZaZDdURTNwU0NmZjMxX0lSNVAzSUFD?oc=5)
-
-2026-11-29
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQlNVSk0zOHI0UlpNMmlBX1l0OFIteHFpY2pvV1QwaURqZlNfMGc4Wk9QMGJ1UTFxTm1mSHRBWTJDRHhmVzJuMGdhSUg4N2pzNTJ5cGxDS1NmVVV2b0NnbTgxT3o3b2VWQko2ZWdUN2V0LTZaZDdURTNwU0NmZjMxX0lSNVAzSUFD?oc=5)
-
----
-
-### [米国若年世代の大腸がん増加に発泡スチロール製カップが関係？ 新たな研究結果に驚き｜ニューヨークからお届けします。](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oT3ZDZjNSR1huX3BZcmI5N213QW5GbzhnUjc1cEl0QVVUQ0tFMUxjYlRHMHlzbGlCNkRoakFQSHJvYkptbEtuci1GQ3d6dHZ3eTdHdWVaNzdFcVRsQUZUaTVOV3lJaTJz?oc=5)
-
-2026-11-29
-
-出典: [日刊ゲンダイDIGITAL](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oT3ZDZjNSR1huX3BZcmI5N213QW5GbzhnUjc1cEl0QVVUQ0tFMUxjYlRHMHlzbGlCNkRoakFQSHJvYkptbEtuci1GQ3d6dHZ3eTdHdWVaNzdFcVRsQUZUaTVOV3lJaTJz?oc=5)
 
 ---
 

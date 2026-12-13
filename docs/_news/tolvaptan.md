@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Tolvaptan に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/tolvaptan/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # Tolvaptan 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Tolvaptan に関するニュースは？">
-<strong>Tolvaptan</strong> には現在 <strong>2 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>Tolvaptan</strong> には現在 <strong>3 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/tolvaptan/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（2 件）
+## 関連ニュース（3 件）
+
+### [コーヒー摂取量が多いほど肝硬変・肝細胞がんリスク低下｜CareNet.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXQ2JmdEJXbFZGQW5fVkVQckxBa0hYakRaSk1QREgxMWFjZzZCaWg4SDJkLVNyb0RmUjlvdU04ZThpb21mQWNJZVJ2SV9QWlNDemhKbzlhTzU2Zw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">肝細胞がん</span> <span class="news-indication-tag">肝硬変</span>
+
+<span class="news-basis">対応：「肝硬変」→ 既存の適応症</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXQ2JmdEJXbFZGQW5fVkVQckxBa0hYakRaSk1QREgxMWFjZzZCaWg4SDJkLVNyb0RmUjlvdU04ZThpb21mQWNJZVJ2SV9QWlNDemhKbzlhTzU2Zw?oc=5)
+
+---
 
 ### [メディカル＝脂肪肝、放置で進行リスク　数年かけ肝硬変、肝がんに｜四国新聞WEB朝刊](https://news.google.com/rss/articles/CBMid0FVX3lxTE5LOGlfSlBLYUdrb0NwQkJoUGVsaTI0X0RTQlIwWkdBSGNId2NjTDZWUUdnV19iSmEzRE1pNEx0UnhueHNJT0kya1pWWm42TE5HNHFzVEdYRWFDTzI3UGRfYVlXV3h0em43YWNySGpxMzV0WGZOQkdV0gF8QVVfeXFMT1BYc3M1NW5aM3p0NHZOWmlZUjNuZDNOazRHbFlJSVEzYUo5N2pkZjFYLUZXSW1aVWl2TExFazJ2R200TjlPYlNpZ0N3b09NMWE2b0x5TkNSelRyVl9pZ0VhbHA5TTljSWY3aWNfQzBQSTNvY25GMi1kTThYbQ?oc=5)
 

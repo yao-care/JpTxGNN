@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="トライコア錠８０ｍｇ（選） に関するニュースは？">
-<strong>トライコア錠８０ｍｇ（選）</strong> には現在 <strong>1 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>トライコア錠８０ｍｇ（選）</strong> には現在 <strong>2 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/fenofibrate/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（1 件）
+## 関連ニュース（2 件）
 
 ### [【危ない薬の飲み合わせ】降圧剤、糖尿病治療薬、脂質異常症、解熱鎮痛薬、痛風…主な併用注意の薬51　組み合わせ次第で副作用が増幅、自覚症状が出にくくなるリスクも](https://news.google.com/rss/articles/CBMiggFBVV95cUxQVFhaRVdqV0k5MTRBTUV1X0RWTi1iUm1Db0UyXzVhc3NxSHFLSzRNWlFkaGNpYm44bmRUVTQxRmdiUGFtQ2VjQ3U1aUFMSDFfV0RicThKRXBCbk03VUxzaVJsS1hJZnFQaEVYQndZalRIbDc5RUx4bzEwZHZINWdpNW9R0gGCAUFVX3lxTFBUWFpFV2pXSTkxNEFNRXVfRFZOLWJSbUNvRTJfNWFzc3FIcUtLNE1aUWRoY2libjhuZFRVNDFGZ2JQYW1DZWNDdTVpQUxIMV9XRGJxOEpFcEJuTTdVTHNpUmxLWElmcVBoRVhCd1lqVEhsNzlFTHhvMTBkdkg1Z2k1b1E?oc=5)
 
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「脂質異常症」→ 既存の適応症</span>
 
 出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiggFBVV95cUxQVFhaRVdqV0k5MTRBTUV1X0RWTi1iUm1Db0UyXzVhc3NxSHFLSzRNWlFkaGNpYm44bmRUVTQxRmdiUGFtQ2VjQ3U1aUFMSDFfV0RicThKRXBCbk03VUxzaVJsS1hJZnFQaEVYQndZalRIbDc5RUx4bzEwZHZINWdpNW9R0gGCAUFVX3lxTFBUWFpFV2pXSTkxNEFNRXVfRFZOLWJSbUNvRTJfNWFzc3FIcUtLNE1aUWRoY2libjhuZFRVNDFGZ2JQYW1DZWNDdTVpQUxIMV9XRGJxOEpFcEJuTTdVTHNpUmxLWElmcVBoRVhCd1lqVEhsNzlFTHhvMTBkdkg1Z2k1b1E?oc=5) · [マネーポストWEB](https://news.google.com/rss/articles/CBMiR0FVX3lxTE54eTdJS0pIOVhBNmN1T2lPUHNUUkh1QVZrMnE5YnItZ1p0RUQzRERyTW5JMnJ3SHVWMDY5dWdhcEJ4Y1RNRGVZ?oc=5)
+
+---
+
+### [2型糖尿病の網膜症リスク低下、フェノフィブラートvs.スタチン｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aTTRYTk1TVEQwbDRKdzdvSjI5c0hXM0kzZjdHbFlvTWFEcUR2RlhxT3BVcHduTldKTmNySWU2X3JSMU1BWEVleTJ3MmZkdmdMd3g1dm1tRlMzLUo4a284?oc=5)
+
+2026-12-09 <span class="news-drug-tag">フェノフィブラート５３．３ｍｇ錠</span> <span class="news-indication-tag">2型糖尿病</span>
+
+<span class="news-basis">対応：「フェノフィブラート」→ ニュースが本剤に言及</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aTTRYTk1TVEQwbDRKdzdvSjI5c0hXM0kzZjdHbFlvTWFEcUR2RlhxT3BVcHduTldKTmNySWU2X3JSMU1BWEVleTJ3MmZkdmdMd3g1dm1tRlMzLUo4a284?oc=5)
 
 ---
 

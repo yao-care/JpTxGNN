@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Aprepitant に関するニュースは？">
-<strong>Aprepitant</strong> には現在 <strong>8 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Aprepitant</strong> には現在 <strong>9 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/aprepitant/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（8 件）
+## 関連ニュース（9 件）
 
 ### [台湾のハンセン病療養所で、強制退去に抗う人々を記録「大風之島」](https://news.google.com/rss/articles/CBMiV0FVX3lxTE40WTRoZE9vYlFqMUlMaEdIS25CUXpwX0NmVWZzak5NVUNXTTFrUWJieTZRejBRNE1TTWpsRzRDTnE3cDh3OFNGUzRHWUdtRWhza1h0anNRaw?oc=5)
 
@@ -111,6 +111,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「ハンセン病」→ 予測適応症「leprosy」（L5）</span>
 
 出典: [クラウドファンディング - READYFOR](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XVVItTm9sSEJNdzE2VVI3WFVRN1ZKSFBxZzBUelBFVVBFOUczRHIwSUlNejFteFJ4bFpVN3FCb3lhS2lEODZjUTFFVQ?oc=5)
+
+---
+
+### [肺動脈性肺高血圧症、ralinepagが臨床的悪化リスクを半減／Lancet｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBodTZ0U253aHh1X2FORGs4V3VVOXQ3Q0ZOUC1CZHRWa0dkNS1TV1ZRX3B0WFNkcmM0X09ZeS1LdEJYcWlkYjZ6RTRYZVQwbW1DY0VyaFFiR0JuSElzZVdF?oc=5)
+
+2026-12-09 <span class="news-indication-tag">肺動脈性肺高血圧症</span>
+
+<span class="news-basis">対応：「肺動脈性肺高血圧症」→ 予測適応症「肺高血圧症 (pulmonary hypertension)」（L5）</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBodTZ0U253aHh1X2FORGs4V3VVOXQ3Q0ZOUC1CZHRWa0dkNS1TV1ZRX3B0WFNkcmM0X09ZeS1LdEJYcWlkYjZ6RTRYZVQwbW1DY0VyaFFiR0JuSElzZVdF?oc=5)
 
 ---
 

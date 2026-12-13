@@ -3,9 +3,9 @@ layout: default
 title: "肝がん (liver sarcoma) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "肝がん (liver sarcoma) に関する健康ニュース。ニュース 9 件、関連医薬品 1 件。"
+description: "肝がん (liver sarcoma) に関する健康ニュース。ニュース 16 件、関連医薬品 1 件。"
 permalink: /news/liver-sarcoma/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # 肝がん (liver sarcoma) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="肝がん (liver sarcoma) に関するニュースは？">
-<strong>肝がん (liver sarcoma)</strong> には現在 <strong>9 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>肝がん (liver sarcoma)</strong> には現在 <strong>16 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,53 @@ last_modified_at: 2026-12-11
 </ul>
 </div>
 
-## 関連ニュース（9 件）
+## 関連ニュース（16 件）
 
 ### [B型肝炎：治療効果が見られたからといって自己判断で服薬を中止すると、病状が悪化する恐れがあります。](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRHRMRVZwWGtzR0tjZmlMdUVKM2x5SE5mTU1QdUtrVi0wdnpDaDVrVWdzWjVDQ1BVd3lnVXdLbUtjM1RXZ21xOHl1cnNnbTRHamtYREhfaktLQ0lZaVo1VWpadDdYWjBGS0dYZnlNTm5uZ1lTc2o5RmMtOTFUWFJzWUdjZGR1ZlVpTURXU2JpSkNiaVNzNXdNZ0Jn?oc=5)
 
 2026-12-11
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRHRMRVZwWGtzR0tjZmlMdUVKM2x5SE5mTU1QdUtrVi0wdnpDaDVrVWdzWjVDQ1BVd3lnVXdLbUtjM1RXZ21xOHl1cnNnbTRHamtYREhfaktLQ0lZaVo1VWpadDdYWjBGS0dYZnlNTm5uZ1lTc2o5RmMtOTFUWFJzWUdjZGR1ZlVpTURXU2JpSkNiaVNzNXdNZ0Jn?oc=5)
+
+---
+
+### [「免疫療法」に「化学療法」をプラス 肝臓がん抑制効果高まる 新たな治療の選択肢期待 岡山大の研究グループ臨床試験で確認](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16ZXFFbHB6Wk1lZlRlYnFaMl9Qb1I3bDVUUWs1cVJIdndFTTVRWXVsd1JPQjhNdlA1Q1VPeF9aQWZhQTcyUk52dnRRMDA2dEVJRmt6a3ZGVzZGSjQzUDNmeGFDWDAyakU?oc=5)
+
+2026-12-10
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16ZXFFbHB6Wk1lZlRlYnFaMl9Qb1I3bDVUUWs1cVJIdndFTTVRWXVsd1JPQjhNdlA1Q1VPeF9aQWZhQTcyUk52dnRRMDA2dEVJRmt6a3ZGVzZGSjQzUDNmeGFDWDAyakU?oc=5)
+
+---
+
+### [『踊る大捜査線』北村総一朗さん死去、91歳…肝臓がんを隠して撮影→前立腺がん・喉頭がん・膵臓がんで闘病 | スマートニュース](https://news.google.com/rss/articles/CBMiugVBVV95cUxNeFMyRzJoamdIdEE4TUlBZUd2SENPNVJjMU9zbXlrVDdYTUlYTkF4RFpBazdjZGFrS2VEa2VXbERuUDJzU2EtUUFuVWZTS0puTzRkckpGVThzeDZheTc0QVppUy1QTHNUSWh2WFM0SXUxcF9ZczdmbUFPa2dQeWR1Ry1YZ2RxTVVFZm5FMXl2Q2ZVVE51YmRwQS1zVkw5djdnemZtT0R1dzE0TC1SUTNFY19UVG5OOHZPZXNic3VuN1dFNGtJeUc0QjNBZ2xTYk12VjNtODJpRXFIWHFnUlZoN3JKVThvQnh3bEM5WlhhOXc0OWdUdlBkQ2M2cjUxVU9JM0dMc01sT0NQcVg2MDM3VlRaVXRtemlTRVJnMm5WVmwwdFJ5YmRkM3NVUUZsX21JUTU5ZUM1VjNwMHBnZmlwRUhSOGZ0b3g4MVF6Vkg2QTVlcXlKWnp2WUw2aWJxTE1feTI5OVIxbmJLZHA0aTFWX2NUcGp5TjJBSllyb2pJV0J4X3I5ejJQRXpBV0hFWm5LclprYVVEVGltZTNsN05jRVFQdjF4cWM3OGE2eFJZMzUwZTZ0YVZQVlZEMUpScmN4cVhobEpTdEg4M1ZwNHMtVWNKX0hYTklwY3o4WDBGZExvTy1kV282eWU5TWxQaFpvSk5YT0h0ekFwTGN6RjUzalBJMzR4djl6VlNqX3VCVVFUSjk0eGN1YTlIeG5aYjZLay16eTBnZW5BUklSbWNLTTNwREZEQ1hWYjd4Z1M5SDJIXzctOVlwRmp6N1ZxNkVqRjlDYzNyNjhJQ0FFWTFnWW1mMHlZUE9XU1dodUY5VFVFSFRMV1VPcWJxbzQ3U0cxZkVqOWFHblJlOTRfYkxieWpicVNVMzhGMk5CcjVzeTBETVJlemRmZkpybW1Gdkc3YldSR1VFRFhRUQ?oc=5)
+
+2026-12-10
+
+出典: [SmartNews](https://news.google.com/rss/articles/CBMiugVBVV95cUxNeFMyRzJoamdIdEE4TUlBZUd2SENPNVJjMU9zbXlrVDdYTUlYTkF4RFpBazdjZGFrS2VEa2VXbERuUDJzU2EtUUFuVWZTS0puTzRkckpGVThzeDZheTc0QVppUy1QTHNUSWh2WFM0SXUxcF9ZczdmbUFPa2dQeWR1Ry1YZ2RxTVVFZm5FMXl2Q2ZVVE51YmRwQS1zVkw5djdnemZtT0R1dzE0TC1SUTNFY19UVG5OOHZPZXNic3VuN1dFNGtJeUc0QjNBZ2xTYk12VjNtODJpRXFIWHFnUlZoN3JKVThvQnh3bEM5WlhhOXc0OWdUdlBkQ2M2cjUxVU9JM0dMc01sT0NQcVg2MDM3VlRaVXRtemlTRVJnMm5WVmwwdFJ5YmRkM3NVUUZsX21JUTU5ZUM1VjNwMHBnZmlwRUhSOGZ0b3g4MVF6Vkg2QTVlcXlKWnp2WUw2aWJxTE1feTI5OVIxbmJLZHA0aTFWX2NUcGp5TjJBSllyb2pJV0J4X3I5ejJQRXpBV0hFWm5LclprYVVEVGltZTNsN05jRVFQdjF4cWM3OGE2eFJZMzUwZTZ0YVZQVlZEMUpScmN4cVhobEpTdEg4M1ZwNHMtVWNKX0hYTklwY3o4WDBGZExvTy1kV282eWU5TWxQaFpvSk5YT0h0ekFwTGN6RjUzalBJMzR4djl6VlNqX3VCVVFUSjk0eGN1YTlIeG5aYjZLay16eTBnZW5BUklSbWNLTTNwREZEQ1hWYjd4Z1M5SDJIXzctOVlwRmp6N1ZxNkVqRjlDYzNyNjhJQ0FFWTFnWW1mMHlZUE9XU1dodUY5VFVFSFRMV1VPcWJxbzQ3U0cxZkVqOWFHblJlOTRfYkxieWpicVNVMzhGMk5CcjVzeTBETVJlemRmZkpybW1Gdkc3YldSR1VFRFhRUQ?oc=5)
+
+---
+
+### [無症状で進み、再発しやすい「肝がん」 気づかぬうちに巨大化も](https://news.google.com/rss/articles/CBMibEFVX3lxTFAtTGN5TGN1VEhHUWluLVU2YXp1SDJHMU11dS1mNFJCeHFmRGhyaUtlNjJOVjNMSkl3aWZjLVlwMXNzWmZ3VjRMMjVpWFZHc0R3d3RiZktvUTcycVpYUUdPSHUwRThQcWxaTXRiWA?oc=5)
+
+2026-12-09
+
+出典: [日本経済新聞](https://news.google.com/rss/articles/CBMibEFVX3lxTFAtTGN5TGN1VEhHUWluLVU2YXp1SDJHMU11dS1mNFJCeHFmRGhyaUtlNjJOVjNMSkl3aWZjLVlwMXNzWmZ3VjRMMjVpWFZHc0R3d3RiZktvUTcycVpYUUdPSHUwRThQcWxaTXRiWA?oc=5)
+
+---
+
+### [肝がん、TACE後のアテゾリズマブ＋ベバシズマブが有用（TALENTACE）／日本臨床腫瘍学会｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRNmxPOGFlWWZ3bjNGTGZqWjU4bTdGN2x4ZEJtZ3MtSlUwRVNJc0ZDYU93LXpuRjlQVmZYZjZLTy1BYW0tNzBnNE4teXljdU1HNGVvbzJsX01TTzJLS2ZZ?oc=5)
+
+2026-12-09
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRNmxPOGFlWWZ3bjNGTGZqWjU4bTdGN2x4ZEJtZ3MtSlUwRVNJc0ZDYU93LXpuRjlQVmZYZjZLTy1BYW0tNzBnNE4teXljdU1HNGVvbzJsX01TTzJLS2ZZ?oc=5)
+
+---
+
+### [コーヒー摂取量が多いほど肝硬変・肝細胞がんリスク低下｜CareNet.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXQ2JmdEJXbFZGQW5fVkVQckxBa0hYakRaSk1QREgxMWFjZzZCaWg4SDJkLVNyb0RmUjlvdU04ZThpb21mQWNJZVJ2SV9QWlNDemhKbzlhTzU2Zw?oc=5)
+
+2026-12-09
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXQ2JmdEJXbFZGQW5fVkVQckxBa0hYakRaSk1QREgxMWFjZzZCaWg4SDJkLVNyb0RmUjlvdU04ZThpb21mQWNJZVJ2SV9QWlNDemhKbzlhTzU2Zw?oc=5)
 
 ---
 
@@ -48,11 +88,27 @@ last_modified_at: 2026-12-11
 
 ---
 
+### [ベトナムでは、肺がんと肝臓がんが主な死因となっている。](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVFFQdHpPOERXMEtGbXNjY2h4a3JQQmpVMlhIb1VBaTQxb1l6TUlwVm93R0lYTGNWSzk2SW5mWUpSRG1uaFlFbTJTTWtGY0VaZVppYlpuREF6UFZza28tZVdQakVib3BxZnNyUVk1SzlRNDFLLWV3MW82dENJb1hocWMtVVAzNlhpWUo0ZlRB?oc=5)
+
+2026-12-09
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVFFQdHpPOERXMEtGbXNjY2h4a3JQQmpVMlhIb1VBaTQxb1l6TUlwVm93R0lYTGNWSzk2SW5mWUpSRG1uaFlFbTJTTWtGY0VaZVppYlpuREF6UFZza28tZVdQakVib3BxZnNyUVk1SzlRNDFLLWV3MW82dENJb1hocWMtVVAzNlhpWUo0ZlRB?oc=5)
+
+---
+
 ### [48歳の男性が、多くのベトナム人が犯しがちなよくある間違いが原因で肝臓がんであることが判明した。](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYWJhTnlFM3Q2TmYzSTdQZFRabjF1SkkzSl9LdWd5bDc0THhhZFhnRmVRRExNaGZQOGxxWXU4cklnMWdYNEdFWERfVVpWc04tM2M2bnVhejBzUUJjZzhCaXNxNXlsdkFPNHN2UDZCTWcxbk1RWDQzSm1xaWlPb1lZckVubmVxOTB6Qzhac3ROZ1NKQ3BUZnVtaHdfa01fSTF2QkdVQW5tOXdDZw?oc=5)
 
 2026-12-08
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYWJhTnlFM3Q2TmYzSTdQZFRabjF1SkkzSl9LdWd5bDc0THhhZFhnRmVRRExNaGZQOGxxWXU4cklnMWdYNEdFWERfVVpWc04tM2M2bnVhejBzUUJjZzhCaXNxNXlsdkFPNHN2UDZCTWcxbk1RWDQzSm1xaWlPb1lZckVubmVxOTB6Qzhac3ROZ1NKQ3BUZnVtaHdfa01fSTF2QkdVQW5tOXdDZw?oc=5)
+
+---
+
+### [低用量ピルで肝がんリスクは上がらない、東大が確認 日本人女性への処方解析](https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wSFg1bW9zRjBFVHpNZUYxMWVMbTJaM2FQaU1uNmU4NE1TaWJXWFJyMlphYTdGTjFabDR4X0ttdmdqUEpLMU5tMHNpOU11T1Rjb0NzWVk2U3BwdHV4c3RnWHg1TmlCRnU5?oc=5)
+
+2026-12-08
+
+出典: [マイナビニュース](https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wSFg1bW9zRjBFVHpNZUYxMWVMbTJaM2FQaU1uNmU4NE1TaWJXWFJyMlphYTdGTjFabDR4X0ttdmdqUEpLMU5tMHNpOU11T1Rjb0NzWVk2U3BwdHV4c3RnWHg1TmlCRnU5?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Cabergoline に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/cabergoline/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Cabergoline 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Cabergoline に関するニュースは？">
-<strong>Cabergoline</strong> には現在 <strong>14 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
+<strong>Cabergoline</strong> には現在 <strong>20 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/cabergoline/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（14 件）
+## 関連ニュース（20 件）
+
+### [コメント | 中村江里子、57歳で「閉塞隅角緑内障」が判明し手術へ 医師から「すぐに手術の日程を決めてください！」](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KOWpqUXYzLVpEY2cwX2JtaWJ4aGRsWnlqOElLaVdrazhqYVpndzZ6VndyV1MwWWRLVVk5cUVmenlFVDNfLUY5MWd6QjE3a0FvVTJvcHNXU19WZw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">緑内障</span>
+
+<span class="news-basis">対応：「緑内障」→ 予測適応症「緑内障 (glaucoma)」（L5）</span>
+
+出典: [オリコンニュース](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KOWpqUXYzLVpEY2cwX2JtaWJ4aGRsWnlqOElLaVdrazhqYVpndzZ6VndyV1MwWWRLVVk5cUVmenlFVDNfLUY5MWd6QjE3a0FvVTJvcHNXU19WZw?oc=5)
+
+---
 
 ### [【闘病】突然歩けなくなった原因は『若年性パーキンソン病』 目と鼻の先のコンビニに5分以上…(メディカルドック)](https://news.yahoo.co.jp/articles/53f9f9324d3909f09854c57a69a5d668dee443a1?source=rss)
 
@@ -48,6 +58,26 @@ last_modified_at: 2026-12-12
 
 ---
 
+### [緑内障患者の安全運転には視野だけでなく視線の広がりも重要](https://news.google.com/rss/articles/CBMie0FVX3lxTE1hU0xQeVVmWEpVdlZITlg2VzlockpTOEhZeDhGUmJ4amtXU29fSmFxNnZUdVdMZ05tc3BGQXQyVWY5alJKOFRWYnV3ZWJiUXhvQW9lbXdUeXh2RUlhY0ZnV3N0ZmdxOGVVRDJ4TDVobm4ydDk2c1djMEROZw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">緑内障</span>
+
+<span class="news-basis">対応：「緑内障」→ 予測適応症「緑内障 (glaucoma)」（L5）</span>
+
+出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMie0FVX3lxTE1hU0xQeVVmWEpVdlZITlg2VzlockpTOEhZeDhGUmJ4amtXU29fSmFxNnZUdVdMZ05tc3BGQXQyVWY5alJKOFRWYnV3ZWJiUXhvQW9lbXdUeXh2RUlhY0ZnV3N0ZmdxOGVVRDJ4TDVobm4ydDk2c1djMEROZw?oc=5) · [MOTA](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rdnNNeVI1aDE2eUJzNS1mb1haV3l0Yi1HSFQ5SDBVRmdzSlJEdUJQRnJuam5aNXlJZUZDNjVYbXRTQ1NkQnItckF3bWZwc1hpYWhZVWFNUENWN19DQlE?oc=5)
+
+---
+
+### [緑内障患者の運転事故に視線の広がりが関連 - Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9YVG5YdThEQ1QxVU9QSkR3U3BZOHlpazh1bXdZMGZNMUd4LTRJTGhKVmI4YjhGOUFkQ2RqLUlUcWdmMUJOMC04?oc=5)
+
+2026-12-11 <span class="news-indication-tag">緑内障</span>
+
+<span class="news-basis">対応：「緑内障」→ 予測適応症「緑内障 (glaucoma)」（L5）</span>
+
+出典: [Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9YVG5YdThEQ1QxVU9QSkR3U3BZOHlpazh1bXdZMGZNMUd4LTRJTGhKVmI4YjhGOUFkQ2RqLUlUcWdmMUJOMC04?oc=5)
+
+---
+
 ### [脳膜における毒性タンパク質の発見は、パーキンソン病治療への新たな道を開く。](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMFB2NHViU1UzUHp5ZGF0ekkwY0o3VkZZY21xMUlUSWgxcnlYNU5OUmNGUXNwVUZhOHJBLV9IR2V3Mkk2ekh3bkszTmRNaFZRZlRPOElSbFpwODNxT3gtcHNucVNFYjRuUnFVY01YU3d4NEhDb0NtekFRNHlXTHZ5ZnRfOENHeVpqSFQzZHNwcFNrclVsVlRjS0Nn?oc=5)
 
 2026-12-11 <span class="news-indication-tag">パーキンソン病</span>
@@ -55,6 +85,36 @@ last_modified_at: 2026-12-12
 <span class="news-basis">対応：「パーキンソン病」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMFB2NHViU1UzUHp5ZGF0ekkwY0o3VkZZY21xMUlUSWgxcnlYNU5OUmNGUXNwVUZhOHJBLV9IR2V3Mkk2ekh3bkszTmRNaFZRZlRPOElSbFpwODNxT3gtcHNucVNFYjRuUnFVY01YU3d4NEhDb0NtekFRNHlXTHZ5ZnRfOENHeVpqSFQzZHNwcFNrclVsVlRjS0Nn?oc=5)
+
+---
+
+### [「緑内障」の初期症状は気づきにくい？失明を防ぐために知りたい“見え方のサイン” (2026年12月11日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SRU1nYzFBZWV4WlNPb0QxaENBVWY0MDhJeEY3WFVvQlg0djhtXzNmNURHZ0tfeHB5UTBORHZLbmhWMi1jdTJsRzUwU2pTUHBrM2FUT2JJOTRCZHNQUHc?oc=5)
+
+2026-12-10 <span class="news-indication-tag">緑内障</span>
+
+<span class="news-basis">対応：「緑内障」→ 予測適応症「緑内障 (glaucoma)」（L5）</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SRU1nYzFBZWV4WlNPb0QxaENBVWY0MDhJeEY3WFVvQlg0djhtXzNmNURHZ0tfeHB5UTBORHZLbmhWMi1jdTJsRzUwU2pTUHBrM2FUT2JJOTRCZHNQUHc?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE95aTRJWDZQX1h3cEJIdFcxTGN1aVFMbE1UTEx0SDByS2Q4ZUhnVDNrb1JZMG1MUkctN1Z3TGhmaUJtM2hHYnlaTkdGQXVVajNpQ0tjdWtUTEVWaFRETFdyLTF4ZXNPVVoxbXZGT3Z0QnFoS3VhajJUMDJ2TkE?oc=5)
+
+---
+
+### [緑内障で通院が続く70歳以上、外来の年間上限は21万6000円。高額療養費はどこで効く？70〜74歳は医療費が年108万円を超えたとき（LIMO）](https://news.google.com/rss/articles/CBMif0FVX3lxTE0yeDhnQk1HX3d3ZU9wS1hVLWdXTVBiRkJhRks4QVEtdEVUUDNIMkMtMGRKcUZtWkZZU2k5dGRTYXpVc2Ruck92cW1KMUZkZG56YVVwcVotT0Jnd3lPaVpuczlJamRmRGxDQTEzR1ZHWjJVRXY0eThzbG1EWjZGUmM?oc=5)
+
+2026-12-10 <span class="news-indication-tag">緑内障</span>
+
+<span class="news-basis">対応：「緑内障」→ 予測適応症「緑内障 (glaucoma)」（L5）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE0yeDhnQk1HX3d3ZU9wS1hVLWdXTVBiRkJhRks4QVEtdEVUUDNIMkMtMGRKcUZtWkZZU2k5dGRTYXpVc2Ruck92cW1KMUZkZG56YVVwcVotT0Jnd3lPaVpuczlJamRmRGxDQTEzR1ZHWjJVRXY0eThzbG1EWjZGUmM?oc=5)
+
+---
+
+### [【緑内障の治療費】2026年8月からの外来の年間上限「21万6000円」、70〜74歳は医療費が年108万円を超えたとき - LIMO | くらしとお金の経済メディア](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9GN1dxcEY2NGdsMkI3UWZOajBHdmsxREFaY3ZiT2FVeHE0bUlfYXd5WGFkUEg4RUZtR0kySmhfLUFEaEF5UHAwa2pnWGU?oc=5)
+
+2026-12-10 <span class="news-indication-tag">緑内障</span>
+
+<span class="news-basis">対応：「緑内障」→ 予測適応症「緑内障 (glaucoma)」（L5）</span>
+
+出典: [LIMO | くらしとお金の経済メディア](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9GN1dxcEY2NGdsMkI3UWZOajBHdmsxREFaY3ZiT2FVeHE0bUlfYXd5WGFkUEg4RUZtR0kySmhfLUFEaEF5UHAwa2pnWGU?oc=5)
 
 ---
 

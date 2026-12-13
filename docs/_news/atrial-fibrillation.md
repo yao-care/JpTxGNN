@@ -1,0 +1,55 @@
+---
+layout: default
+title: "不整脈 (atrial fibrillation) 関連ニュース"
+parent: 健康ニュース
+nav_exclude: true
+description: "不整脈 (atrial fibrillation) に関する健康ニュース。ニュース 1 件、関連医薬品 10 件。"
+permalink: /news/atrial-fibrillation/
+last_modified_at: 2026-12-13
+---
+
+# 不整脈 (atrial fibrillation) 関連ニュース
+
+[← ニュース一覧に戻る]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="不整脈 (atrial fibrillation) に関するニュースは？">
+<strong>不整脈 (atrial fibrillation)</strong> には現在 <strong>1 件</strong>の関連ニュースと 10 件の関連医薬品があります。
+</p>
+
+<div class="key-takeaway">
+このページは「不整脈」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+</div>
+
+<div class="related-drugs-card">
+<strong>既存の適応症にこの疾患が記載されている医薬品</strong>
+<p>以下の医薬品の既存の適応症の記載にこの疾患が含まれます。これは既存の用途で、予測ではありません：</p>
+<ul>
+<li><a href="{{ '/drugs/amiodarone/' | relative_url }}">Amiodarone</a></li>
+<li><a href="{{ '/drugs/disopyramide/' | relative_url }}">Disopyramide</a></li>
+<li><a href="{{ '/drugs/flecainide/' | relative_url }}">Flecainide</a></li>
+<li><a href="{{ '/drugs/metoprolol/' | relative_url }}">ロプレソール錠４０ｍｇ（選）</a></li>
+<li><a href="{{ '/drugs/propafenone/' | relative_url }}">Propafenone</a></li>
+<li><a href="{{ '/drugs/propranolol/' | relative_url }}">インデラル錠１０ｍｇ（選）</a></li>
+<li><a href="{{ '/drugs/quinidine/' | relative_url }}">Quinidine</a></li>
+<li><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">Rivaroxaban</a></li>
+<li><a href="{{ '/drugs/sotalol/' | relative_url }}">Sotalol</a></li>
+<li><a href="{{ '/drugs/verapamil/' | relative_url }}">ワソラン錠４０ｍｇ（選）</a></li>
+</ul>
+</div>
+
+## 関連ニュース（1 件）
+
+### [【医師や薬剤師が警鐘】薬の副作用でさらに薬が増える「処方カスケード」 降圧剤、糖尿病薬、鎮痛薬など注意すべき薬と悪循環を断つ防衛策（介護ポストセブン）](https://news.google.com/rss/articles/CBMif0FVX3lxTE52X0pLUDhTbEgtSFhRYWI5OFI1b1pXYXZpaDhQOUI1MW9PU2xCdzcwZkhfMUFtcHNESjAxYjNWb2NyUC1qWDVoSGltVHFhaVlIYl91eGNrZEw0UHBuUE5tSk5scFZVaE9GLUdaQ0I1V2ZreE43bEhESGZIcnV0STA?oc=5)
+
+2026-12-13
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE52X0pLUDhTbEgtSFhRYWI5OFI1b1pXYXZpaDhQOUI1MW9PU2xCdzcwZkhfMUFtcHNESjAxYjNWb2NyUC1qWDVoSGltVHFhaVlIYl91eGNrZEw0UHBuUE5tSk5scFZVaE9GLUdaQ0I1V2ZreE43bEhESGZIcnV0STA?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責事項</strong>: 本ページのニュースはシステムが自動収集したものであり、研究上の参考情報にすぎず、医療アドバイスを構成するものではありません。
+</div>
