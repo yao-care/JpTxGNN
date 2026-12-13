@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "エプジコム配合錠（選） に関する健康ニュース。予測適応症 5 件。"
 permalink: /news/lamivudine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # エプジコム配合錠（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="エプジコム配合錠（選） に関するニュースは？">
-<strong>エプジコム配合錠（選）</strong> には現在 <strong>12 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
+<strong>エプジコム配合錠（選）</strong> には現在 <strong>13 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/lamivudine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（12 件）
+## 関連ニュース（13 件）
+
+### [『猫エイズキャリア』について知っておきたい3つの知識 発症後に現れる症状や注意すべきこと - Excite エキサイト](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sTTBsRU9lXzQ0OXM3dFNmX2Q5ejRULV9PQVMyYWhIWTRJbHFrakJtZEZFNzk5dUpva043WndSUzQzOFlrRzBkV3h0WmROZEtlekdRQVJJbWtvaXp6WUlGWW5uSC1fUQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">猫エイズ</span>
+
+<span class="news-basis">対応：「猫エイズ」→ 予測適応症「feline acquired immunodeficiency syndrome」（L5）</span>
+
+出典: [Excite エキサイト](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sTTBsRU9lXzQ0OXM3dFNmX2Q5ejRULV9PQVMyYWhIWTRJbHFrakJtZEZFNzk5dUpva043WndSUzQzOFlrRzBkV3h0WmROZEtlekdRQVJJbWtvaXp6WUlGWW5uSC1fUQ?oc=5)
+
+---
 
 ### [B型肝炎：治療効果が見られたからといって自己判断で服薬を中止すると、病状が悪化する恐れがあります。](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRHRMRVZwWGtzR0tjZmlMdUVKM2x5SE5mTU1QdUtrVi0wdnpDaDVrVWdzWjVDQ1BVd3lnVXdLbUtjM1RXZ21xOHl1cnNnbTRHamtYREhfaktLQ0lZaVo1VWpadDdYWjBGS0dYZnlNTm5uZ1lTc2o5RmMtOTFUWFJzWUdjZGR1ZlVpTURXU2JpSkNiaVNzNXdNZ0Jn?oc=5)
 
@@ -55,7 +65,7 @@ last_modified_at: 2026-12-11
 
 <span class="news-basis">対応：「猫エイズ」→ 予測適応症「feline acquired immunodeficiency syndrome」（L5）</span>
 
-出典: [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rS1dSSmRSYTBQbGhQU280TTZpbmpNR3BxSGpZeElmUkZ2bzVXenVLY09wUTBNYXJIU09wRUJVTi1zeDNHNm9NMGhiU3EwZTBLeVNUM1RtWTBWMHJGRE5r?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qZ2ZHMlBLYjdBSGUtZ2J3V1RkVFN6SnFqeHh3RkNLcktaRkg2aXZZY1lJWmhLQ2R0YVBrUk5pMklZdmVfb2pBaTBiNEJMeG1NYW84b3QyTF9UdHhteTJz?oc=5)
+出典: [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rS1dSSmRSYTBQbGhQU280TTZpbmpNR3BxSGpZeElmUkZ2bzVXenVLY09wUTBNYXJIU09wRUJVTi1zeDNHNm9NMGhiU3EwZTBLeVNUM1RtWTBWMHJGRE5r?oc=5)
 
 ---
 

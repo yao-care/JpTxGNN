@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Fluvastatin に関する健康ニュース。予測適応症 6 件。"
 permalink: /news/fluvastatin/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # Fluvastatin 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Fluvastatin に関するニュースは？">
-<strong>Fluvastatin</strong> には現在 <strong>2 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
+<strong>Fluvastatin</strong> には現在 <strong>3 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/fluvastatin/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（2 件）
+## 関連ニュース（3 件）
+
+### [『猫エイズキャリア』について知っておきたい3つの知識 発症後に現れる症状や注意すべきこと - Excite エキサイト](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sTTBsRU9lXzQ0OXM3dFNmX2Q5ejRULV9PQVMyYWhIWTRJbHFrakJtZEZFNzk5dUpva043WndSUzQzOFlrRzBkV3h0WmROZEtlekdRQVJJbWtvaXp6WUlGWW5uSC1fUQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">猫エイズ</span>
+
+<span class="news-basis">対応：「猫エイズ」→ 予測適応症「feline acquired immunodeficiency syndrome」（L5）</span>
+
+出典: [Excite エキサイト](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sTTBsRU9lXzQ0OXM3dFNmX2Q5ejRULV9PQVMyYWhIWTRJbHFrakJtZEZFNzk5dUpva043WndSUzQzOFlrRzBkV3h0WmROZEtlekdRQVJJbWtvaXp6WUlGWW5uSC1fUQ?oc=5)
+
+---
 
 ### [『猫エイズキャリア』について知っておきたい3つの知識 発症後に現れる症状や注意すべきこと](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rS1dSSmRSYTBQbGhQU280TTZpbmpNR3BxSGpZeElmUkZ2bzVXenVLY09wUTBNYXJIU09wRUJVTi1zeDNHNm9NMGhiU3EwZTBLeVNUM1RtWTBWMHJGRE5r?oc=5)
 
@@ -46,7 +56,7 @@ last_modified_at: 2026-12-10
 
 <span class="news-basis">対応：「猫エイズ」→ 予測適応症「feline acquired immunodeficiency syndrome」（L5）</span>
 
-出典: [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rS1dSSmRSYTBQbGhQU280TTZpbmpNR3BxSGpZeElmUkZ2bzVXenVLY09wUTBNYXJIU09wRUJVTi1zeDNHNm9NMGhiU3EwZTBLeVNUM1RtWTBWMHJGRE5r?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qZ2ZHMlBLYjdBSGUtZ2J3V1RkVFN6SnFqeHh3RkNLcktaRkg2aXZZY1lJWmhLQ2R0YVBrUk5pMklZdmVfb2pBaTBiNEJMeG1NYW84b3QyTF9UdHhteTJz?oc=5)
+出典: [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rS1dSSmRSYTBQbGhQU280TTZpbmpNR3BxSGpZeElmUkZ2bzVXenVLY09wUTBNYXJIU09wRUJVTi1zeDNHNm9NMGhiU3EwZTBLeVNUM1RtWTBWMHJGRE5r?oc=5)
 
 ---
 

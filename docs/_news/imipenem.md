@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Imipenem に関するニュースは？">
-<strong>Imipenem</strong> には現在 <strong>47 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>Imipenem</strong> には現在 <strong>46 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/imipenem/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（47 件）
+## 関連ニュース（46 件）
 
 ### [【闘病】運動会で走れず「ズル休み」と言われた… 幼少期からの不調は『悪性関節リウマチ』](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRbGZ1WXVaeXB0UWYtSFc4ZWVMUEFaSy1meHAxZ2Y4aFc0clJhTHRKYk1ZMklIV2U1ejcyNkZXb0w0WTlxeEhHMjA2U1BOSmdoR3o2dmNzR0c1MndpaU1F?oc=5)
 
@@ -123,6 +123,16 @@ last_modified_at: 2026-12-13
 
 ---
 
+### [画像2 / 130＞【実話】1歳の娘が喘息性気管支炎で入院!?母は仕事を休めず親子のリアルな入院生活を描く【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kSGFPOUJKSXotZXF5c0RfZ1NMSmxhSFVubXZRZkxnajdDXzUyS3BJUEFFaWVmSC1OejJITDhlc0VqRkZ2d3JKc1NDbWZ0bENmUUZkT2lSajFmRVo0Q3BRMmtjNUY2X2FuX3VyWFV3?oc=5)
+
+2026-12-10 <span class="news-indication-tag">喘息</span> <span class="news-indication-tag">気管支炎</span>
+
+<span class="news-basis">対応：「気管支炎」→ 既存の適応症</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kSGFPOUJKSXotZXF5c0RfZ1NMSmxhSFVubXZRZkxnajdDXzUyS3BJUEFFaWVmSC1OejJITDhlc0VqRkZ2d3JKc1NDbWZ0bENmUUZkT2lSajFmRVo0Q3BRMmtjNUY2X2FuX3VyWFV3?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBZQXFmVTRJQmJJUnBVWWZwYmxRc2hxUDFwS0dYcXZnTHJkc2gxOVd4ckFidVZsd2F4MThvd3NaMWViYnZKMnJoQmVvc29ZWUlKd184LXZ4UHBTU2FwVk9qd1pmVXYxOVBsbnFNeVV3?oc=5)
+
+---
+
 ### [「関節リウマチ」で食べてはいけないものはあるの？薬の効き方に影響する食べ物も解説！ (2026年12月10日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuTDFIX0dFamRGb0I4dTZaZ2JmQ095LURoZkhhb3lJS3NpSHpBTEp5U3dPWEl2UUtHYml1WmZaR2RzNFo0SzZVTWJ0bDVJTXRhZFcwdlAyV0VvQjlqS0E?oc=5)
 
 2026-12-10 <span class="news-indication-tag">関節リウマチ</span>
@@ -163,16 +173,6 @@ last_modified_at: 2026-12-13
 
 ---
 
-### [画像2 / 130＞【実話】1歳の娘が喘息性気管支炎で入院!?母は仕事を休めず親子のリアルな入院生活を描く【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kSGFPOUJKSXotZXF5c0RfZ1NMSmxhSFVubXZRZkxnajdDXzUyS3BJUEFFaWVmSC1OejJITDhlc0VqRkZ2d3JKc1NDbWZ0bENmUUZkT2lSajFmRVo0Q3BRMmtjNUY2X2FuX3VyWFV3?oc=5)
-
-2026-12-08 <span class="news-indication-tag">喘息</span> <span class="news-indication-tag">気管支炎</span>
-
-<span class="news-basis">対応：「気管支炎」→ 既存の適応症</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kSGFPOUJKSXotZXF5c0RfZ1NMSmxhSFVubXZRZkxnajdDXzUyS3BJUEFFaWVmSC1OejJITDhlc0VqRkZ2d3JKc1NDbWZ0bENmUUZkT2lSajFmRVo0Q3BRMmtjNUY2X2FuX3VyWFV3?oc=5)
-
----
-
 ### [古典的ホジキンリンパ腫、リウマチ治療とのジレンマを抱えながら自らの経験をSNSで発信](https://news.google.com/rss/articles/CBMiU0FVX3lxTE56U2xud1ZwbF9YVTRocTVtMlNYYndCSHRLeTFNS1JnVWJwblFaMGZ0SzdPcGo4clp5RzEwbE5HMC1kVExhbVhmLUZhSGt0Qm5Xd0lB?oc=5)
 
 2026-12-08 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">リウマチ</span> <span class="news-indication-tag">ホジキンリンパ腫</span>
@@ -200,16 +200,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「副鼻腔炎」→ 予測適応症「副鼻腔炎 (sinusitis)」（L5）</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxNX0tWYm1GbEpRVGxsZUNnYm0tblVoRzlwa0RvZGhCVG9XM1ZfczQyZFdZYXhUR3c2UVA4VHB6c1JPM08tZUFYZTlhRERFQzZ6N09FRmVPRXh5bkJBNFJzVWtEWlQ4dm41LTN4bFhhSmlyaW1lUmpkMXF2bXl2ZTY5aWk4RDRjdWh3YzBJeFZMRlpoVHk1bG9laTRWaw?oc=5)
-
----
-
-### [画像7 / 130＞【実話】1歳の娘が喘息性気管支炎で入院!?母は仕事を休めず親子のリアルな入院生活を描く【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTFBZQXFmVTRJQmJJUnBVWWZwYmxRc2hxUDFwS0dYcXZnTHJkc2gxOVd4ckFidVZsd2F4MThvd3NaMWViYnZKMnJoQmVvc29ZWUlKd184LXZ4UHBTU2FwVk9qd1pmVXYxOVBsbnFNeVV3?oc=5)
-
-2026-12-06 <span class="news-indication-tag">喘息</span> <span class="news-indication-tag">気管支炎</span>
-
-<span class="news-basis">対応：「気管支炎」→ 既存の適応症</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBZQXFmVTRJQmJJUnBVWWZwYmxRc2hxUDFwS0dYcXZnTHJkc2gxOVd4ckFidVZsd2F4MThvd3NaMWViYnZKMnJoQmVvc29ZWUlKd184LXZ4UHBTU2FwVk9qd1pmVXYxOVBsbnFNeVV3?oc=5)
 
 ---
 

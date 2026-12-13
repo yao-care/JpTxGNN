@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ビクシリンＳ配合錠　（２５０ｍｇ） に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/ampicillin/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # ビクシリンＳ配合錠　（２５０ｍｇ） 関連ニュース
@@ -31,7 +31,7 @@ last_modified_at: 2026-12-12
 <li>Ureaplasma 尿道炎 (Ureaplasma urethritis)</li>
 <li>慢性副鼻腔炎 (chronic rhinosinusitis)</li>
 <li>慢性篩骨洞炎 (chronic ethmoidal sinusitis)</li>
-<li>gingivitis</li>
+<li class="indication-matched">gingivitis<span class="indication-tag">📰 歯肉炎</span></li>
 <li>paranasal sinus neoplasm (disease)</li>
 <li>細菌性関節炎 (bacterial arthritis)</li>
 <li>結膜炎 (conjunctivitis)</li>
@@ -53,23 +53,23 @@ last_modified_at: 2026-12-12
 
 ---
 
-### [画像2 / 130＞【実話】1歳の娘が喘息性気管支炎で入院!?母は仕事を休めず親子のリアルな入院生活を描く【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kSGFPOUJKSXotZXF5c0RfZ1NMSmxhSFVubXZRZkxnajdDXzUyS3BJUEFFaWVmSC1OejJITDhlc0VqRkZ2d3JKc1NDbWZ0bENmUUZkT2lSajFmRVo0Q3BRMmtjNUY2X2FuX3VyWFV3?oc=5)
+### [中学3年生にも歯科保健指導を 三条市歯科医師会が市長に要望 中学3年間でむし歯や歯肉炎が増加](https://news.google.com/rss/articles/CBMiSkFVX3lxTFBrMkR6ZFQ1R0hvbHkydzRwRTlYdUJUTzFBdkxxUGZMaWFNZ1JGdkVNMzFocnJncmZZLWNqb21ZckQ3MTNub2d3TnNn?oc=5)
 
-2026-12-08 <span class="news-indication-tag">喘息</span> <span class="news-indication-tag">気管支炎</span>
+2026-12-11 <span class="news-indication-tag">歯肉炎</span>
 
-<span class="news-basis">対応：「気管支炎」→ 既存の適応症</span>
+<span class="news-basis">対応：「歯肉炎」→ 予測適応症「gingivitis」（L4）</span>
 
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kSGFPOUJKSXotZXF5c0RfZ1NMSmxhSFVubXZRZkxnajdDXzUyS3BJUEFFaWVmSC1OejJITDhlc0VqRkZ2d3JKc1NDbWZ0bENmUUZkT2lSajFmRVo0Q3BRMmtjNUY2X2FuX3VyWFV3?oc=5)
+出典: [ケンオー・ドットコム](https://news.google.com/rss/articles/CBMiSkFVX3lxTFBrMkR6ZFQ1R0hvbHkydzRwRTlYdUJUTzFBdkxxUGZMaWFNZ1JGdkVNMzFocnJncmZZLWNqb21ZckQ3MTNub2d3TnNn?oc=5)
 
 ---
 
-### [画像7 / 130＞【実話】1歳の娘が喘息性気管支炎で入院!?母は仕事を休めず親子のリアルな入院生活を描く【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTFBZQXFmVTRJQmJJUnBVWWZwYmxRc2hxUDFwS0dYcXZnTHJkc2gxOVd4ckFidVZsd2F4MThvd3NaMWViYnZKMnJoQmVvc29ZWUlKd184LXZ4UHBTU2FwVk9qd1pmVXYxOVBsbnFNeVV3?oc=5)
+### [画像2 / 130＞【実話】1歳の娘が喘息性気管支炎で入院!?母は仕事を休めず親子のリアルな入院生活を描く【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kSGFPOUJKSXotZXF5c0RfZ1NMSmxhSFVubXZRZkxnajdDXzUyS3BJUEFFaWVmSC1OejJITDhlc0VqRkZ2d3JKc1NDbWZ0bENmUUZkT2lSajFmRVo0Q3BRMmtjNUY2X2FuX3VyWFV3?oc=5)
 
-2026-12-06 <span class="news-indication-tag">喘息</span> <span class="news-indication-tag">気管支炎</span>
+2026-12-10 <span class="news-indication-tag">喘息</span> <span class="news-indication-tag">気管支炎</span>
 
 <span class="news-basis">対応：「気管支炎」→ 既存の適応症</span>
 
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBZQXFmVTRJQmJJUnBVWWZwYmxRc2hxUDFwS0dYcXZnTHJkc2gxOVd4ckFidVZsd2F4MThvd3NaMWViYnZKMnJoQmVvc29ZWUlKd184LXZ4UHBTU2FwVk9qd1pmVXYxOVBsbnFNeVV3?oc=5)
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kSGFPOUJKSXotZXF5c0RfZ1NMSmxhSFVubXZRZkxnajdDXzUyS3BJUEFFaWVmSC1OejJITDhlc0VqRkZ2d3JKc1NDbWZ0bENmUUZkT2lSajFmRVo0Q3BRMmtjNUY2X2FuX3VyWFV3?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBZQXFmVTRJQmJJUnBVWWZwYmxRc2hxUDFwS0dYcXZnTHJkc2gxOVd4ckFidVZsd2F4MThvd3NaMWViYnZKMnJoQmVvc29ZWUlKd184LXZ4UHBTU2FwVk9qd1pmVXYxOVBsbnFNeVV3?oc=5)
 
 ---
 

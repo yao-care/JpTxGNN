@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "アルサルミン内用液１０％（選） に関する健康ニュース。予測適応症 2 件。"
 permalink: /news/sucralfate/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # アルサルミン内用液１０％（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="アルサルミン内用液１０％（選） に関するニュースは？">
-<strong>アルサルミン内用液１０％（選）</strong> には現在 <strong>8 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
+<strong>アルサルミン内用液１０％（選）</strong> には現在 <strong>9 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/sucralfate/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（8 件）
+## 関連ニュース（9 件）
+
+### [自己免疫性胃炎へのPPI使用、胃神経内分泌腫瘍の発生増加と関連か｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FOG9QdU9lVUwxaTlJVlRzYm1UcGNIM3NOMmpHcG5HMm1LLTFvQzZYVGN4OGJJdnlUNVZ2REppcFhKTzQtZTBQLXpGZUwwcEhxVW1NTEl6RE1XbkJJTXFn?oc=5)
+
+2026-12-09 <span class="news-indication-tag">腫瘍</span> <span class="news-indication-tag">胃炎</span>
+
+<span class="news-basis">対応：「胃炎」→ 既存の適応症</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FOG9QdU9lVUwxaTlJVlRzYm1UcGNIM3NOMmpHcG5HMm1LLTFvQzZYVGN4OGJJdnlUNVZ2REppcFhKTzQtZTBQLXpGZUwwcEhxVW1NTEl6RE1XbkJJTXFn?oc=5)
+
+---
 
 ### [「十二指腸潰瘍」の『原因』は5つの習慣！粘膜を弱める“あの身近な薬”とは？ (2026年12月7日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBbkExRTk1QUZKY1VnLVQtTGVsMXJndkR3THdJa2cwTzZHM056OF9DRGFOUUk1M0ZoMi12MW9pQUVVdXRTbF9NNUxwdUE3ZEVNNzBOMzdIdmc2RGxjVHc?oc=5)
 

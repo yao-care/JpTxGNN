@@ -64,6 +64,16 @@ last_modified_at: 2026-12-13
 
 ---
 
+### [慣れっこになっていないか「インフルエンザ」の流行──対策は今のままでいいの？ #エキスパートトピ（石田雅彦） - エキスパート](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaVVvTm5mTXhabTk2LUVFSFNJaWRNUUVPdjJvWXZUT201VmpyYkNKUzlZNWdKN2hhR09WQjhPQy1lbExNTHg1a3pNNnkwaGRYLU5MeEVGUDFEUV9iSElsT3ZlVE5ZRW5obXQ3X1JoX3NPbGEzTjY1WU1TTU1VbVZYbTIzV0tkenNK?oc=5)
+
+2026-12-11 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaVVvTm5mTXhabTk2LUVFSFNJaWRNUUVPdjJvWXZUT201VmpyYkNKUzlZNWdKN2hhR09WQjhPQy1lbExNTHg1a3pNNnkwaGRYLU5MeEVGUDFEUV9iSElsT3ZlVE5ZRW5obXQ3X1JoX3NPbGEzTjY1WU1TTU1VbVZYbTIzV0tkenNK?oc=5)
+
+---
+
 ### [インフルエンザA型感染後2日目に急性呼吸不全を発症。](https://news.google.com/rss/articles/CBMibkFVX3lxTE13eTFPRW1VMjZJb01ib1pYVmN0NllBazdncU42WFNRLVFZMUcxeHNUenBxM2VCQk10S2szWVNMZFMtWWNMN1E5czZMcVRQOEtLRHBpdDhhcmZ5SllaTDBXOWJONWhRUV9QaU9tZTlB?oc=5)
 
 2026-12-11 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">呼吸不全</span>
@@ -114,6 +124,16 @@ last_modified_at: 2026-12-13
 
 ---
 
+### [画像2 / 130＞【実話】1歳の娘が喘息性気管支炎で入院!?母は仕事を休めず親子のリアルな入院生活を描く【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kSGFPOUJKSXotZXF5c0RfZ1NMSmxhSFVubXZRZkxnajdDXzUyS3BJUEFFaWVmSC1OejJITDhlc0VqRkZ2d3JKc1NDbWZ0bENmUUZkT2lSajFmRVo0Q3BRMmtjNUY2X2FuX3VyWFV3?oc=5)
+
+2026-12-10 <span class="news-indication-tag">喘息</span> <span class="news-indication-tag">気管支炎</span>
+
+<span class="news-basis">対応：「気管支炎」→ 既存の適応症</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kSGFPOUJKSXotZXF5c0RfZ1NMSmxhSFVubXZRZkxnajdDXzUyS3BJUEFFaWVmSC1OejJITDhlc0VqRkZ2d3JKc1NDbWZ0bENmUUZkT2lSajFmRVo0Q3BRMmtjNUY2X2FuX3VyWFV3?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBZQXFmVTRJQmJJUnBVWWZwYmxRc2hxUDFwS0dYcXZnTHJkc2gxOVd4ckFidVZsd2F4MThvd3NaMWViYnZKMnJoQmVvc29ZWUlKd184LXZ4UHBTU2FwVk9qd1pmVXYxOVBsbnFNeVV3?oc=5)
+
+---
+
 ### [高齢者の肺炎球菌ワクチンはどうすべきか 「日本では20価より21価が合理的」だけど…（読売新聞（ヨミドクター））](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUnQ5cHJ3cWZCSm1MWk9IMUwyNS1faU9SS3MwLXZ0RnBuOE5lS2JtWnk3M0s1cHJIVmh4WWdreERKbWlLS1hVM2JENGJuNVVmYVQ5RjItVllnc0pBTE93bFZaaHpUM2ppeFFEZzlMUGVTUnZIVkRjN2Y1MVIwUEV0RmNhdnJyRWE1?oc=5)
 
 2026-12-10 <span class="news-indication-tag">肺炎</span>
@@ -144,16 +164,6 @@ last_modified_at: 2026-12-13
 
 ---
 
-### [画像2 / 130＞【実話】1歳の娘が喘息性気管支炎で入院!?母は仕事を休めず親子のリアルな入院生活を描く【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kSGFPOUJKSXotZXF5c0RfZ1NMSmxhSFVubXZRZkxnajdDXzUyS3BJUEFFaWVmSC1OejJITDhlc0VqRkZ2d3JKc1NDbWZ0bENmUUZkT2lSajFmRVo0Q3BRMmtjNUY2X2FuX3VyWFV3?oc=5)
-
-2026-12-08 <span class="news-indication-tag">喘息</span> <span class="news-indication-tag">気管支炎</span>
-
-<span class="news-basis">対応：「気管支炎」→ 既存の適応症</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kSGFPOUJKSXotZXF5c0RfZ1NMSmxhSFVubXZRZkxnajdDXzUyS3BJUEFFaWVmSC1OejJITDhlc0VqRkZ2d3JKc1NDbWZ0bENmUUZkT2lSajFmRVo0Q3BRMmtjNUY2X2FuX3VyWFV3?oc=5)
-
----
-
 ### [【徹底比較】メンズニキビケアのおすすめ人気ランキング【2026年12月】](https://news.google.com/rss/articles/CBMiPkFVX3lxTE4tZldLYUpMbDRMcVk0Q2dUdXliTnNLZ2tDT2I0dTNyLTNCMlQ0cW91UmRfZTFzUTB0cUxxVGRB?oc=5)
 
 2026-12-07 <span class="news-indication-tag">ニキビ</span>
@@ -181,16 +191,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTE50ZU5Gci10cnJ3cVQxMUptRnE4TG00YnRUaUtOc2RJVHYyNVhtWTFSU2x0U3hhVVZkQTVtWnJyeTRuUk5vaVVlLXh5T0pBR3pKZl9KVERpNmRORC01aEo2X18yUW1weVBrdDV6dVZUV1FkZDdERXRRWDJUV08?oc=5)
-
----
-
-### [画像7 / 130＞【実話】1歳の娘が喘息性気管支炎で入院!?母は仕事を休めず親子のリアルな入院生活を描く【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTFBZQXFmVTRJQmJJUnBVWWZwYmxRc2hxUDFwS0dYcXZnTHJkc2gxOVd4ckFidVZsd2F4MThvd3NaMWViYnZKMnJoQmVvc29ZWUlKd184LXZ4UHBTU2FwVk9qd1pmVXYxOVBsbnFNeVV3?oc=5)
-
-2026-12-06 <span class="news-indication-tag">喘息</span> <span class="news-indication-tag">気管支炎</span>
-
-<span class="news-basis">対応：「気管支炎」→ 既存の適応症</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBZQXFmVTRJQmJJUnBVWWZwYmxRc2hxUDFwS0dYcXZnTHJkc2gxOVd4ckFidVZsd2F4MThvd3NaMWViYnZKMnJoQmVvc29ZWUlKd184LXZ4UHBTU2FwVk9qd1pmVXYxOVBsbnFNeVV3?oc=5)
 
 ---
 

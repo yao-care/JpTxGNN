@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Amantadine に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/amantadine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Amantadine 関連ニュース
@@ -58,6 +58,16 @@ last_modified_at: 2026-12-12
 
 ---
 
+### [慣れっこになっていないか「インフルエンザ」の流行──対策は今のままでいいの？ #エキスパートトピ（石田雅彦） - エキスパート](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaVVvTm5mTXhabTk2LUVFSFNJaWRNUUVPdjJvWXZUT201VmpyYkNKUzlZNWdKN2hhR09WQjhPQy1lbExNTHg1a3pNNnkwaGRYLU5MeEVGUDFEUV9iSElsT3ZlVE5ZRW5obXQ3X1JoX3NPbGEzTjY1WU1TTU1VbVZYbTIzV0tkenNK?oc=5)
+
+2026-12-11 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaVVvTm5mTXhabTk2LUVFSFNJaWRNUUVPdjJvWXZUT201VmpyYkNKUzlZNWdKN2hhR09WQjhPQy1lbExNTHg1a3pNNnkwaGRYLU5MeEVGUDFEUV9iSElsT3ZlVE5ZRW5obXQ3X1JoX3NPbGEzTjY1WU1TTU1VbVZYbTIzV0tkenNK?oc=5)
+
+---
+
 ### [インフルエンザA型感染後2日目に急性呼吸不全を発症。](https://news.google.com/rss/articles/CBMibkFVX3lxTE13eTFPRW1VMjZJb01ib1pYVmN0NllBazdncU42WFNRLVFZMUcxeHNUenBxM2VCQk10S2szWVNMZFMtWWNMN1E5czZMcVRQOEtLRHBpdDhhcmZ5SllaTDBXOWJONWhRUV9QaU9tZTlB?oc=5)
 
 2026-12-11 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">呼吸不全</span>
@@ -78,6 +88,16 @@ last_modified_at: 2026-12-12
 
 ---
 
+### [「白血病」闘病中のネイボール、今年２度インフルエンザ罹患し「落ちた免疫力を実感」告白 (日刊スポーツ)](https://news.google.com/rss/articles/CBMijgFBVV95cUxORExCaHVXeno2YlZzWDR4TF9RXzVSSlVXajdqd2FLaUt6bDhCNnpsMV9aYmVNam11YzUtYk9wNDB4aDl1SmQ4UWVNOUN5U2JMQW00b2hXWUF5ZkRNeG1mVnJrNko4MTJNNGVRSjl3a19YakthalVTTWQtM3k1T1pjWVJCZm9NNEk5cmZoQ19R?oc=5)
+
+2026-12-11 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxORExCaHVXeno2YlZzWDR4TF9RXzVSSlVXajdqd2FLaUt6bDhCNnpsMV9aYmVNam11YzUtYk9wNDB4aDl1SmQ4UWVNOUN5U2JMQW00b2hXWUF5ZkRNeG1mVnJrNko4MTJNNGVRSjl3a19YakthalVTTWQtM3k1T1pjWVJCZm9NNEk5cmZoQ19R?oc=5) · [日刊スポーツ](https://news.google.com/rss/articles/CBMid0FVX3lxTE53VjRCSDRZeTdKRVJsQUNxY2Vsd2pVQUlrdUV5Z0E2ZEtSelplVDFpbVZsaW5rXzd6NUZCMUJkU0c0WEdwRHZZYmpCU1ExSTZlTUxPakhpdDhHRjYzc0RUbzd4R1UyRGxrenlnVExNclhqeDY4V3Vn0gF_QVVfeXFMTURVQ292QlNxS0NCUkRlV3lkeTIwRzRRQ25OOUh6MXlXVmNMWFN5eE9TOGUzN2VrOUYwX2ViSTVtdzVXUGY0bVZLaDQwVzFLeVl6V1plYkRyQnhwUVlvLURYMzJFckRURlpWc245bE5SbXZIZ2dhOUhtbEtmTjZNcw?oc=5)
+
+---
+
 ### [脳膜における毒性タンパク質の発見は、パーキンソン病治療への新たな道を開く。](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMFB2NHViU1UzUHp5ZGF0ekkwY0o3VkZZY21xMUlUSWgxcnlYNU5OUmNGUXNwVUZhOHJBLV9IR2V3Mkk2ekh3bkszTmRNaFZRZlRPOElSbFpwODNxT3gtcHNucVNFYjRuUnFVY01YU3d4NEhDb0NtekFRNHlXTHZ5ZnRfOENHeVpqSFQzZHNwcFNrclVsVlRjS0Nn?oc=5)
 
 2026-12-11 <span class="news-indication-tag">パーキンソン病</span>
@@ -95,6 +115,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxOWHpDeEgxNEdPVS05eUNUUUdYMTV4M1hmdnd3ZXJybl9ZYTVBeEFLMVVZdmhmc0k1dXlwdEVWWXNZbmNjVFRPLXBrZkpJVldiSEM1azF6MVdvRHh1QmJ2MEdVU1lDLXVLdjlUcll5X3h3WFhMWGRzdkxyU1pBMjRybTVmaw?oc=5)
+
+---
+
+### [MGRXの歯磨き粉、実験室試験でインフルエンザウイルスを90%減少 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTFBHVlRGX201Vk1SSGFxaWxTT19CVEF2eXRGRWdaYW1XSzVHVVNEUGxCQ0M2MzhQcmpKOFVtbTc5UWZkZHpxNmctcXo5N3hTUW10RmtTZEdPQ1E2ZHM1UE1nZ2N1Vlk1amlzQ01OOXpVeXk?oc=5)
+
+2026-12-10 <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTFBHVlRGX201Vk1SSGFxaWxTT19CVEF2eXRGRWdaYW1XSzVHVVNEUGxCQ0M2MzhQcmpKOFVtbTc5UWZkZHpxNmctcXo5N3hTUW10RmtTZEdPQ1E2ZHM1UE1nZ2N1Vlk1amlzQ01OOXpVeXk?oc=5)
 
 ---
 
@@ -505,36 +535,6 @@ last_modified_at: 2026-12-12
 <span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
 
 出典: [朝日新聞](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VdUd2NUtZRXh6SFRQN1hjQ0R1ZEN6SFptQlhCRnFTa3FnZld6RzMtd2VjV0RXOFdRaWF0RkQzYUU2Y0hFMXE1QWo2OWllSGlSRXN2VGxwLUJ2LUh4UDRxV2lVN1BxaTBf?oc=5)
-
----
-
-### [インフルエンザA型の症例が増加しており、寒冷期における合併症のリスクに対する懸念が高まっている。](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYzRkVWVsS1Y5bjhNTU9IbmdhdC1MRFR3THVGU2xHVFFjX0dUZVZlZlMwbHRxakFxYzVUT3JwNEN0QlBHdXJoeUlOSjdpbHd1R09LaXFaemxyOFh5bzI1SDdkSGVrUzNmM3NYcERJY05xdmdNaHNDdFUycmg5bGFWSmtac0U4OWluRkI0?oc=5)
-
-2026-11-26 <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYzRkVWVsS1Y5bjhNTU9IbmdhdC1MRFR3THVGU2xHVFFjX0dUZVZlZlMwbHRxakFxYzVUT3JwNEN0QlBHdXJoeUlOSjdpbHd1R09LaXFaemxyOFh5bzI1SDdkSGVrUzNmM3NYcERJY05xdmdNaHNDdFUycmg5bGFWSmtac0U4OWluRkI0?oc=5)
-
----
-
-### [米で鳥インフル３人感染 ワシントン州の酪農場](https://news.google.com/rss/articles/CBMiV0FVX3lxTE0wOWtZdV9Zc0dIUFgzYjEtejlnY0xxdEwtNHdrck14MjBaN0Q2SHQ1endQV0Z3b2JZMGhDUDdnWlQ2QmZhV2pDNVlFOHptaXFwZDRtYkswaw?oc=5)
-
-2026-11-25 <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [日本農業新聞](https://news.google.com/rss/articles/CBMiV0FVX3lxTE0wOWtZdV9Zc0dIUFgzYjEtejlnY0xxdEwtNHdrck14MjBaN0Q2SHQ1endQV0Z3b2JZMGhDUDdnWlQ2QmZhV2pDNVlFOHptaXFwZDRtYkswaw?oc=5)
-
----
-
-### [季節性インフルエンザワクチン：既存ワクチンが鳥インフル抑制 牛由来](https://news.google.com/rss/articles/CBMiaEFVX3lxTE02WlYtanFCUDhnSzVUUC1CbDhqX2lYWnpheTZVeEdrR3FiUzhJWFR3UGwzV19NTDJQWmo1S0tpXzZuZWJSbzlhS3VBZGtjOFc3UVYySklxbVZNQ3pLWFZmelFtRDI3MmxI?oc=5)
-
-2026-11-25 <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [毎日新聞](https://news.google.com/rss/articles/CBMiaEFVX3lxTE02WlYtanFCUDhnSzVUUC1CbDhqX2lYWnpheTZVeEdrR3FiUzhJWFR3UGwzV19NTDJQWmo1S0tpXzZuZWJSbzlhS3VBZGtjOFc3UVYySklxbVZNQ3pLWFZmelFtRDI3MmxI?oc=5)
 
 ---
 

@@ -42,6 +42,16 @@ last_modified_at: 2026-12-13
 
 ## 関連ニュース（50 件）
 
+### [【 ALS闘病 】声優・津久井教生さん 腫瘍摘出手術から7年を報告「説明を聞けば聞くほど手術するしかないじゃないですか〜（笑）」「転んでもただでは起きませんね」【ニャンちゅう】（TBS NEWS DIG Powered by JNN）](https://news.google.com/rss/articles/CBMif0FVX3lxTFA4Mk9lQjdJM2E1UG9RQnhwM203bk9yeW9wZmJQX1p0cndOT3NVMXlNNGd1VHIxOFhvM1RWU21UV05Xa01ZT1BRSzlUUmNJY0lYVWxMcm9LNkJhT2pLTldwZHRZUHhlY280bEQyUEFjWXBwNDNJbVBsVHhSM1daUmc?oc=5)
+
+2026-12-13 <span class="news-indication-tag">腫瘍</span>
+
+<span class="news-basis">対応：「腫瘍」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L2）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFA4Mk9lQjdJM2E1UG9RQnhwM203bk9yeW9wZmJQX1p0cndOT3NVMXlNNGd1VHIxOFhvM1RWU21UV05Xa01ZT1BRSzlUUmNJY0lYVWxMcm9LNkJhT2pLTldwZHRZUHhlY280bEQyUEFjWXBwNDNJbVBsVHhSM1daUmc?oc=5)
+
+---
+
 ### [痛みを伴わない血尿を経験した男性が、膀胱腫瘍を発見した。](https://news.google.com/rss/articles/CBMilwFBVV95cUxQTFlFa2FFUFY5WkFGRmMxeER2ZVpsdTVsb1NjUFRwWFA0aHE0MUFPQ3UtblJUT29sR1U5UXhMOE1wTVoxNDZrWnVEVlB6OEQtTW5zLXBQaW9WMjlmOWgxMzZ5ZW9ObmozZVFhVlB3ZXhNemdpZEstY0lKMzl0OFRwQzFnek52S1MtLXlJUVN1Q1VscmRob3Vv?oc=5)
 
 2026-12-12 <span class="news-indication-tag">腫瘍</span>
@@ -62,6 +72,16 @@ last_modified_at: 2026-12-13
 
 ---
 
+### [医師「無意識にやってしまっている」→実は『がん』を発症させる原因に…注意すべき「4つのNG生活習慣」とは？](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9KeFR5Rm9iblZpclVvMDdteEZFRUFFR0Y1ajZYOS1tWld4ODQ2eW5CMDBsdnJpWVNtZDBUVzFJSDhyT09KekppdU10RTNaZmc?oc=5)
+
+2026-12-12 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L2）</span>
+
+出典: [TRILL](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9KeFR5Rm9iblZpclVvMDdteEZFRUFFR0Y1ajZYOS1tWld4ODQ2eW5CMDBsdnJpWVNtZDBUVzFJSDhyT09KekppdU10RTNaZmc?oc=5)
+
+---
+
 ### [リエン・チウ・ワードは、困難な状況にある女性を対象にがん検診を実施している。](https://news.google.com/rss/articles/CBMinwFBVV95cUxNbERoQU5RUlUwWjhiRGtLdFFpamNvVnBxbzY3TWx1VHJQeXNaVDBhUy1RTDVUQ2pyWDVncDdmbzFhMnBVT2ZXQTcweFA0M3l5Sktndzk5Nzluek9uSktPMm1VR1NJZC1SUzlYeWFPbUlTVjF5R0VzdGJlQ1FpSXZQUGw2ckJFZHJFTVVmRTY1SkJ6MWdpVWJYZnVJRFRkNUE?oc=5)
 
 2026-12-12 <span class="news-indication-tag">がん</span>
@@ -69,6 +89,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L2）</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNbERoQU5RUlUwWjhiRGtLdFFpamNvVnBxbzY3TWx1VHJQeXNaVDBhUy1RTDVUQ2pyWDVncDdmbzFhMnBVT2ZXQTcweFA0M3l5Sktndzk5Nzluek9uSktPMm1VR1NJZC1SUzlYeWFPbUlTVjF5R0VzdGJlQ1FpSXZQUGw2ckJFZHJFTVVmRTY1SkJ6MWdpVWJYZnVJRFRkNUE?oc=5)
+
+---
+
+### [がん治療における新たなアプローチの発見。](https://news.google.com/rss/articles/CBMigwFBVV95cUxPaWVIbHdmRlg0VV9zNEkwelE0Vk1kRTZrRjJXR1ZJbDNvel94aE5UXzlaN1B5eEJsWk1ObjhyLXhYS1lHRzZERFNoVHVodDlta1V1aU1aUnJRSkJPZUFQNDZpWjN6LWdGRFllR3N6LXFwVENsdXp5TXpNWkhsNjEybnI1aw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L2）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxPaWVIbHdmRlg0VV9zNEkwelE0Vk1kRTZrRjJXR1ZJbDNvel94aE5UXzlaN1B5eEJsWk1ObjhyLXhYS1lHRzZERFNoVHVodDlta1V1aU1aUnJRSkJPZUFQNDZpWjN6LWdGRFllR3N6LXFwVENsdXp5TXpNWkhsNjEybnI1aw?oc=5)
 
 ---
 
@@ -152,6 +182,16 @@ last_modified_at: 2026-12-13
 
 ---
 
+### [＜事前調査＞胃がん患者さんへ アンケート内容の事前確認にご協力ください](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDSGNvRng1Y2FBai1jZFNOUEJBT1JYTW1LbnRoSHJQMDJWZXZOTjczTUNWSmc3dWRtVHdoNjA3U3Y5cWptMThndjZNSTVCRlpaZFE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">胃がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L2）</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDSGNvRng1Y2FBai1jZFNOUEJBT1JYTW1LbnRoSHJQMDJWZXZOTjczTUNWSmc3dWRtVHdoNjA3U3Y5cWptMThndjZNSTVCRlpaZFE?oc=5)
+
+---
+
 ### [【競輪】榎本光男が咽頭がん克服し復帰「スイッチ入ったら頑張るしかない」／静岡ミッド（日刊スポーツ）](https://news.google.com/rss/articles/CBMif0FVX3lxTE0xS2NqSGZ5RER0Z0tLN01MSnJaSjVNTUh4dHFidTJ3VnhIUElpMXJ3X3JjR0UwZnZjUlFhaXVqMUd0LWg4TTJJS3hXNTdoWGs3TF9WakxmX2hSZ1hZanMwQUE0NEVNQ1N3WTFCQlZHbHNDSXVha2JHcXNuejFWWHc?oc=5)
 
 2026-12-11 <span class="news-indication-tag">がん</span>
@@ -159,6 +199,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L2）</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE0xS2NqSGZ5RER0Z0tLN01MSnJaSjVNTUh4dHFidTJ3VnhIUElpMXJ3X3JjR0UwZnZjUlFhaXVqMUd0LWg4TTJJS3hXNTdoWGs3TF9WakxmX2hSZ1hZanMwQUE0NEVNQ1N3WTFCQlZHbHNDSXVha2JHcXNuejFWWHc?oc=5)
+
+---
+
+### [ホーチミン市腫瘍病院の院長は、がん検診が必要な6つのグループについて概説した。](https://news.google.com/rss/articles/CBMiogFBVV95cUxNSkVRQUxkeGVSMUlQSUx2QUJYb2poNExVRjRqN0FwQVdqanlaemgtMVVncGNoamFKdklCMWFISG5DYWt1ZmgyM2ZGYUtrTHZ0OVpkaFFqVTh1RF9yUndhRjZPbFRvWXZYV3lwTEJPTERfUDB1UTY4VjJpckRudUxCUnV4MUxLYjRsWGprOUU3cnZiRmc4NlNwVTZvV0ZBYThRbXc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L2）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxNSkVRQUxkeGVSMUlQSUx2QUJYb2poNExVRjRqN0FwQVdqanlaemgtMVVncGNoamFKdklCMWFISG5DYWt1ZmgyM2ZGYUtrTHZ0OVpkaFFqVTh1RF9yUndhRjZPbFRvWXZYV3lwTEJPTERfUDB1UTY4VjJpckRudUxCUnV4MUxLYjRsWGprOUU3cnZiRmc4NlNwVTZvV0ZBYThRbXc?oc=5)
 
 ---
 
@@ -252,6 +302,16 @@ last_modified_at: 2026-12-13
 
 ---
 
+### [ＤＥＬＴＡ−Ｐ---急騰、TP53変異・欠損のAML細胞にもDFP-10917が抗腫瘍効果](https://news.google.com/rss/articles/CBMijAFBVV95cUxNU0FNX0JiZnpGOHRyVjBVdXNOaEV6M2UwdllpVG11bkt5WVFxb3hWSnFrQnFUa0JiNXJpSkVveW5jdkQzN19zbVlnMFVUUXpjT0lUc0h5cm1OSlRpU3ZBNF9CdTlzeGRyQzBaZWw3MzhqX05CWURIUV8tQ2w2M0d6SnVNcWl0M25xRmd2edIBjAFBVV95cUxNU0FNX0JiZnpGOHRyVjBVdXNOaEV6M2UwdllpVG11bkt5WVFxb3hWSnFrQnFUa0JiNXJpSkVveW5jdkQzN19zbVlnMFVUUXpjT0lUc0h5cm1OSlRpU3ZBNF9CdTlzeGRyQzBaZWw3MzhqX05CWURIUV8tQ2w2M0d6SnVNcWl0M25xRmd2eQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">腫瘍</span>
+
+<span class="news-basis">対応：「腫瘍」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L2）</span>
+
+出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMijAFBVV95cUxNU0FNX0JiZnpGOHRyVjBVdXNOaEV6M2UwdllpVG11bkt5WVFxb3hWSnFrQnFUa0JiNXJpSkVveW5jdkQzN19zbVlnMFVUUXpjT0lUc0h5cm1OSlRpU3ZBNF9CdTlzeGRyQzBaZWw3MzhqX05CWURIUV8tQ2w2M0d6SnVNcWl0M25xRmd2edIBjAFBVV95cUxNU0FNX0JiZnpGOHRyVjBVdXNOaEV6M2UwdllpVG11bkt5WVFxb3hWSnFrQnFUa0JiNXJpSkVveW5jdkQzN19zbVlnMFVUUXpjT0lUc0h5cm1OSlRpU3ZBNF9CdTlzeGRyQzBaZWw3MzhqX05CWURIUV8tQ2w2M0d6SnVNcWl0M25xRmd2eQ?oc=5)
+
+---
+
 ### [【静岡県静岡市】わずか6mLの採血でがん・認知（MCI：軽度認知障害）リスクを評価する「メタロ・バランス検査」、草薙整形外科リウマチクリニックにて2027年1月からの予約受付を開始 - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE5RdWJUTkdsLVZvaUdoXzZEZTVSTnczaEk5SC1pSzI1ZmRTUXVvdV9QNkxzYTZyck1uVkNjcUkxTnZXZHNnVTl6LUZMQW50MWduZXZFd29jREdPRTRYVDdUUHNOU1hLOUhnQ1E?oc=5)
 
 2026-12-11 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">リウマチ</span>
@@ -259,6 +319,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L2）</span>
 
 出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE5RdWJUTkdsLVZvaUdoXzZEZTVSTnczaEk5SC1pSzI1ZmRTUXVvdV9QNkxzYTZyck1uVkNjcUkxTnZXZHNnVTl6LUZMQW50MWduZXZFd29jREdPRTRYVDdUUHNOU1hLOUhnQ1E?oc=5)
+
+---
+
+### [がんと闘う3児のシンママ　45歳でアイドルデビュー「人生、何が起こるかわからない」集合写真は保護者枠？](https://news.google.com/rss/articles/CBMibkFVX3lxTE5xcGRDYzcySnpkTVlOTmJmbFNkRGwwWVFWbkxKa0hHWVRURWlIaDBSZ0hJRFZZOG9PdEd1RTBNTGo4SXhvR2tTSTlwYmhtRnBxNnFJOFNqS0hrSnh5ek9zUjJabWg3YnV3c1Z2UW9R0gFuQVVfeXFMTnFwZENjNzJKemRNWU5OYmZsU2REbDBZUVZuTEprSEdZVFRFaUhoMFJnSElEVlk4b090R3VFME1MajhJeG9Ha1NJOXBiaG1GcHE2cUk4U2pLSGtKeHl6T3NSMlptaDdidXdzVnZRb1E?oc=5)
+
+2026-12-10 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L2）</span>
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMibkFVX3lxTE5xcGRDYzcySnpkTVlOTmJmbFNkRGwwWVFWbkxKa0hHWVRURWlIaDBSZ0hJRFZZOG9PdEd1RTBNTGo4SXhvR2tTSTlwYmhtRnBxNnFJOFNqS0hrSnh5ek9zUjJabWg3YnV3c1Z2UW9R0gFuQVVfeXFMTnFwZENjNzJKemRNWU5OYmZsU2REbDBZUVZuTEprSEdZVFRFaUhoMFJnSElEVlk4b090R3VFME1MajhJeG9Ha1NJOXBiaG1GcHE2cUk4U2pLSGtKeHl6T3NSMlptaDdidXdzVnZRb1E?oc=5)
 
 ---
 
@@ -352,6 +422,16 @@ last_modified_at: 2026-12-13
 
 ---
 
+### [CAR T細胞療法市場、2035年に269億8230万米ドルへ拡大予測、CAGR17.88％で進む次世代がん免疫療法の革新と細胞治療技術の高度化](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBSMU5oX1VocWQwVTFCVFB2cUs0ZFNXSWVfQVVVcndUbWIzNnJWS09icGYyYnR6cnBVQjBxTzNIX1VLTmxFWTFRY2IzYU43T0E?oc=5)
+
+2026-12-10 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L2）</span>
+
+出典: [アットプレス](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBSMU5oX1VocWQwVTFCVFB2cUs0ZFNXSWVfQVVVcndUbWIzNnJWS09icGYyYnR6cnBVQjBxTzNIX1VLTmxFWTFRY2IzYU43T0E?oc=5)
+
+---
+
 ### [がん医療の今を共有する会、患者の治療選択を支える「協働意思決定（SDM）」をテーマにセミナーを開催（一般社団法人がん医療の今を共有する会）(Yahoo!ニュース PR［PR］)](https://news.yahoo.co.jp/articles/f7227c9633468977bb46791444d6b17305652414?source=rss)
 
 2026-12-10 <span class="news-indication-tag">がん</span>
@@ -372,6 +452,16 @@ last_modified_at: 2026-12-13
 
 ---
 
+### [新たな免疫療法の登場か、NK細胞でたたく小児がん 九州大学など](https://news.google.com/rss/articles/CBMibEFVX3lxTE5ybTh0N1hNWUpfM205XzMzNjBjZ3lWRUY4WnhwVzdUdkhyWU5ZYXpjcl96QXU5T2l4Zl9xTGQyNGNjNkNWR2JlenRLRVZtUHFITVZ0N0ZEUTRCU1R0TnRKSkdYcG9PSmNkQ3hvRA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L2）</span>
+
+出典: [日本経済新聞](https://news.google.com/rss/articles/CBMibEFVX3lxTE5ybTh0N1hNWUpfM205XzMzNjBjZ3lWRUY4WnhwVzdUdkhyWU5ZYXpjcl96QXU5T2l4Zl9xTGQyNGNjNkNWR2JlenRLRVZtUHFITVZ0N0ZEUTRCU1R0TnRKSkdYcG9PSmNkQ3hvRA?oc=5)
+
+---
+
 ### [LD26275:癌の孫を苦労して育てる祖父母](https://news.google.com/rss/articles/CBMipgFBVV95cUxPaTI3cEh4ejd1ZVFJN2hxUzg3M2ttMGRNcTNuVkNiejJGeWdRdTBZVnhDTlQ1cjV6MllvQkhPTlBCQ2oybURIeWxiZV8wNkVwQm1vbzlDY0ljamotUW1udlBheG9Cdl9uZVJ2WGs0cjZ5VUk5RmtfRjIyWXJMWlZyaXRWcV9TMVM5NzkyNUtHcWFtc09Ka3RtUUNqQ21vWkJSRjdfNDln?oc=5)
 
 2026-12-09 <span class="news-indication-tag">癌</span>
@@ -389,6 +479,36 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L2）</span>
 
 出典: [Science Tokyo](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhTXdGVHVEakY4TWlRdXBUVTNkMmhjVU56WVdEQzcyUWxuaDJISG9jMHI2Y3NyMlA0dEtyYjFLOENJSERrcWRXNjBnX09wRXpzMkRwRVdB?oc=5)
+
+---
+
+### [口腔がんが日本人で増加傾向、その最大要因とはー診療ガイドライン改訂｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xRFFaaFVLaURLc196UHJJSWh2ZWd6MHAyY0Z1UXY4Yk94TDFoeWdHTy1aa3NGamdQTGR2SU1HTVktbWlaamVUX0haSThfZ1lkZXZvdWNOdFQ3WHNfVXZJ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L2）</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xRFFaaFVLaURLc196UHJJSWh2ZWd6MHAyY0Z1UXY4Yk94TDFoeWdHTy1aa3NGamdQTGR2SU1HTVktbWlaamVUX0haSThfZ1lkZXZvdWNOdFQ3WHNfVXZJ?oc=5)
+
+---
+
+### [自己免疫性胃炎へのPPI使用、胃神経内分泌腫瘍の発生増加と関連か｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FOG9QdU9lVUwxaTlJVlRzYm1UcGNIM3NOMmpHcG5HMm1LLTFvQzZYVGN4OGJJdnlUNVZ2REppcFhKTzQtZTBQLXpGZUwwcEhxVW1NTEl6RE1XbkJJTXFn?oc=5)
+
+2026-12-09 <span class="news-indication-tag">腫瘍</span> <span class="news-indication-tag">胃炎</span>
+
+<span class="news-basis">対応：「腫瘍」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L2）</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FOG9QdU9lVUwxaTlJVlRzYm1UcGNIM3NOMmpHcG5HMm1LLTFvQzZYVGN4OGJJdnlUNVZ2REppcFhKTzQtZTBQLXpGZUwwcEhxVW1NTEl6RE1XbkJJTXFn?oc=5)
+
+---
+
+### [高腫瘍量濾胞性リンパ腫1次治療に対するモスネツズマブ皮下注の評価（MITHIC-FL1）／ASH2024｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhZnFwVngxSTUybWVHdlV3OW9UN05KQ250WlJuN0NEMENIQmpqOWVzLUhrM1lBTTNVWGVmZnpPeThxNkxmN0FqU2hJR2hDVmlpaFAxb2prQm81SHo1SXQw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">腫瘍</span> <span class="news-indication-tag">濾胞性リンパ腫</span>
+
+<span class="news-basis">対応：「腫瘍」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L2）</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhZnFwVngxSTUybWVHdlV3OW9UN05KQ250WlJuN0NEMENIQmpqOWVzLUhrM1lBTTNVWGVmZnpPeThxNkxmN0FqU2hJR2hDVmlpaFAxb2prQm81SHo1SXQw?oc=5)
 
 ---
 
@@ -419,126 +539,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L2）</span>
 
 出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tRW0ydngwODJUbndpdTVlNGZOaXBpOGlMSWJqRXVuS3dYbHpXZHREZHZxX2VsM3QzbU5yRkdURjBrWGlBVUZKclRHT2lNRnFlanI3SFFvajE5eHFYNElV?oc=5)
-
----
-
-### [「がんゲノム医療の現状と未来」国際WEBカンファレンス開催／日本乳がん情報ネットワーク｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE94eUEzQ2lfenFQdEpWRlozR0F2WnFwWHZLLXhWbkpXd3VyNm1MdUdWbDJvbTRjR01Edkl1UG5EUmpNN3pwcmxRRTFTTFRic3U1MjNvUm5UbnNNdjZsdDY4?oc=5)
-
-2026-12-09 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L2）</span>
-
-出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE94eUEzQ2lfenFQdEpWRlozR0F2WnFwWHZLLXhWbkpXd3VyNm1MdUdWbDJvbTRjR01Edkl1UG5EUmpNN3pwcmxRRTFTTFRic3U1MjNvUm5UbnNNdjZsdDY4?oc=5)
-
----
-
-### [ロシアは、国内で製造された3種類の抗がん剤を販売承認した。](https://news.google.com/rss/articles/CBMinAFBVV95cUxPTHlaY2ZVTncwbktCVXBjYy1MdU8wSVFtd1hMTFJuc2Fwa2c2UVZGdVhQeHFLWVdhRFotUWpoOG5jYVZxcHdvQ0pLNzVsSXYySFFjZFRWeW1ab3k5YVJTd1ZlZmcwWFVkNUlyNldUSjhGUEVUekdaUWpNT0ZQMGFYck54VjdkdXFIdTZhUVZyM1hYVGJWbHA0YzV2blg?oc=5)
-
-2026-12-09 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L2）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPTHlaY2ZVTncwbktCVXBjYy1MdU8wSVFtd1hMTFJuc2Fwa2c2UVZGdVhQeHFLWVdhRFotUWpoOG5jYVZxcHdvQ0pLNzVsSXYySFFjZFRWeW1ab3k5YVJTd1ZlZmcwWFVkNUlyNldUSjhGUEVUekdaUWpNT0ZQMGFYck54VjdkdXFIdTZhUVZyM1hYVGJWbHA0YzV2blg?oc=5)
-
----
-
-### [ロシアは3種類の新たな抗がん剤の流通を承認した。](https://news.google.com/rss/articles/CBMiiAFBVV95cUxObmQzdmNtV1lCSFREQzVsRlhqNGtzZVhUS201TnZmRC1rcWVfblZTTnFadmlQclhoV2p1OFpnNlJwUVI4TDBuYVhUNi16c0p0Z1dUMXI4Umpsc1FoWnRZRlBzRGcyNjZ2YWpXZ3lNZGdlWmZVS0oyU25CdE4xN1hnWEV3RFpvMWF1?oc=5)
-
-2026-12-09 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L2）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxObmQzdmNtV1lCSFREQzVsRlhqNGtzZVhUS201TnZmRC1rcWVfblZTTnFadmlQclhoV2p1OFpnNlJwUVI4TDBuYVhUNi16c0p0Z1dUMXI4Umpsc1FoWnRZRlBzRGcyNjZ2YWpXZ3lNZGdlWmZVS0oyU25CdE4xN1hnWEV3RFpvMWF1?oc=5)
-
----
-
-### [がん治療のための断食に関する誤解](https://news.google.com/rss/articles/CBMihAFBVV95cUxNMGJYSVplMGZaaXhEblZ5RnZwcEJHMkt0eHhPeGdVSmZfWGZnMlRqbnhqdkRJVGVqd1BlaWhxWmhDSEI1M3d0VTNkcXlOLUV5bmctMUM4dWF0WkZ4MmRlMWVJWnEtSlZNV0lRS0J5QkpYbjZxcFJPQk81eHhmQnFCLXNjYTE?oc=5)
-
-2026-12-09 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L2）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxNMGJYSVplMGZaaXhEblZ5RnZwcEJHMkt0eHhPeGdVSmZfWGZnMlRqbnhqdkRJVGVqd1BlaWhxWmhDSEI1M3d0VTNkcXlOLUV5bmctMUM4dWF0WkZ4MmRlMWVJWnEtSlZNV0lRS0J5QkpYbjZxcFJPQk81eHhmQnFCLXNjYTE?oc=5)
-
----
-
-### [見逃すべきではない尿路がんの警告サイン](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOXdPT2ZEU25aOUFVLUFJRzlVM0NJYjlYTWpCbEEtdzhucXE5THZLekZvZW9CYjJsTkoxX2VQc3EteHpocXdCbFhtNkZLX1NubTRyRnFhaE9rQ2I4M3ZVYmRvYjlfeXBsdXJISUNsN0Zva1Z3dUctNHRTSEt3N2FyckZFa05uRklRR016M2o3S1MydklJSUpWeXRmUXZQdDlNSGpyS3JoS08?oc=5)
-
-2026-12-09 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L2）</span>
-
-出典: [Laodong.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOXdPT2ZEU25aOUFVLUFJRzlVM0NJYjlYTWpCbEEtdzhucXE5THZLekZvZW9CYjJsTkoxX2VQc3EteHpocXdCbFhtNkZLX1NubTRyRnFhaE9rQ2I4M3ZVYmRvYjlfeXBsdXJISUNsN0Zva1Z3dUctNHRTSEt3N2FyckZFa05uRklRR016M2o3S1MydklJSUpWeXRmUXZQdDlNSGpyS3JoS08?oc=5)
-
----
-
-### [【岡山大学】大規模データを用いて統合失調症患者さんの肺がん治療の受療率を明らかに～特に、抗がん剤治療を受ける人が少ないことを確認～ - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE55V2p3Um9SaWRsdE1vbW9zb0Y2LTRLUGJhT0VxbXZjNDlnaDBtal9yNWM3TjU3MTBnX0lWQnpmdUxXbnVFbkEtLTNGaDBDRXRCWUxtX1lVS0RDNlB1SEFZT2dCZnk4d084bmc?oc=5)
-
-2026-12-09 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肺がん</span> <span class="news-indication-tag">統合失調症</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L2）</span>
-
-出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE55V2p3Um9SaWRsdE1vbW9zb0Y2LTRLUGJhT0VxbXZjNDlnaDBtal9yNWM3TjU3MTBnX0lWQnpmdUxXbnVFbkEtLTNGaDBDRXRCWUxtX1lVS0RDNlB1SEFZT2dCZnk4d084bmc?oc=5)
-
----
-
-### [「HPVワクチンの男性接種の意義を考える 急増する中咽頭がんとワクチンの役割」 折舘伸彦教授の講演を詳報（前編）](https://news.google.com/rss/articles/CBMiggFBVV95cUxOZnNObFBSNkZlVjljQ2tEZUs3QXFKZ09MTWZITzFOd0poSnFGRHZSMnFkd3BIN2FDT0FTNmRyR25uVS1iOTNnX1dVODNjeUpjcklTMG5xb0toSXg1dFl3UjdRVzVGSnNnbDBFek9HSi1IWEdtMUZXZExPeGphaUQxUUVB?oc=5)
-
-2026-12-09 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L2）</span>
-
-出典: [岩永直子のニュースレター](https://news.google.com/rss/articles/CBMiggFBVV95cUxOZnNObFBSNkZlVjljQ2tEZUs3QXFKZ09MTWZITzFOd0poSnFGRHZSMnFkd3BIN2FDT0FTNmRyR25uVS1iOTNnX1dVODNjeUpjcklTMG5xb0toSXg1dFl3UjdRVzVGSnNnbDBFek9HSi1IWEdtMUZXZExPeGphaUQxUUVB?oc=5)
-
----
-
-### [RAS/BRAF野生型HER2陰性pMMR/MSSの転移性大腸がんにおける初回治療の薬剤選択基準、原発巣部位よりも分子学的選択が有用な可能性](https://news.google.com/rss/articles/CBMiSEFVX3lxTE50Q1R1R1did3RMLWgzLS1zVlQzYkxpdEJUbVRBbmM4NjRKVUFUdTZ3ZVFXMDVzQVZCUU5RWlBtVTRsekNyUy1ldA?oc=5)
-
-2026-12-09 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">大腸がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L2）</span>
-
-出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiSEFVX3lxTE50Q1R1R1did3RMLWgzLS1zVlQzYkxpdEJUbVRBbmM4NjRKVUFUdTZ3ZVFXMDVzQVZCUU5RWlBtVTRsekNyUy1ldA?oc=5)
-
----
-
-### [直腸がん、2度の再発でも娘の将来を見据えて治療と仕事を続ける日々](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1JRDlkNnJnY3F0cWJyQU04SFpCbFlmQTQ0UkhFaW1LN3hmUnZyZTk5eGJNbzh5NG1NMXZaZkY0a3J0TGIwSkFYaHhmdmxEbGRfLVJn?oc=5)
-
-2026-12-09 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">直腸がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L2）</span>
-
-出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1JRDlkNnJnY3F0cWJyQU04SFpCbFlmQTQ0UkhFaW1LN3hmUnZyZTk5eGJNbzh5NG1NMXZaZkY0a3J0TGIwSkFYaHhmdmxEbGRfLVJn?oc=5)
-
----
-
-### [ロシアががん治療薬の選択肢を拡大。](https://news.google.com/rss/articles/CBMieEFVX3lxTFBBZFc1bVJpYXlaYjlxZGdXc0NqcGVTMXRKOHNvdXRFMEFxaGxHVHJHY3JhTXlIY1FyZGFEVTM4RXpzQlc5MnM1WmtiUUVGMGVaQkJqVEZYWlUyUHlVRjk3VVFwTld3LVlHZ3lvdGlyOXRaU3lBaTNfVw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L2）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTFBBZFc1bVJpYXlaYjlxZGdXc0NqcGVTMXRKOHNvdXRFMEFxaGxHVHJHY3JhTXlIY1FyZGFEVTM4RXpzQlc5MnM1WmtiUUVGMGVaQkJqVEZYWlUyUHlVRjk3VVFwTld3LVlHZ3lvdGlyOXRaU3lBaTNfVw?oc=5)
-
----
-
-### [57歳の男性が腕に3回目の再発性軟部組織がんを患う](https://news.google.com/rss/articles/CBMiswFBVV95cUxPZUhaYVl2MmtncXZsMnVYVUtqRUpuYkRKRGZJVjh2VUV6YUFCaVZ5SmhQdGpnVXVEMHZCWExoQm5KTFg3WkdvTWhyYnJLQUZNbU9lS2kzX0o2TWE0S1NCcjE0M1Q0SzlyNkwxY2JlNV85WjFTVWl3NDlFcHhLWFhKSExzb0FGUWU1bHFCMEFJaEpVSFJSRnJLci1SVzBQOFpUMjdkYlFsNHU0RGRGTERrZ2hQMA?oc=5)
-
-2026-12-08 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L2）</span>
-
-出典: [Laodong.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxPZUhaYVl2MmtncXZsMnVYVUtqRUpuYkRKRGZJVjh2VUV6YUFCaVZ5SmhQdGpnVXVEMHZCWExoQm5KTFg3WkdvTWhyYnJLQUZNbU9lS2kzX0o2TWE0S1NCcjE0M1Q0SzlyNkwxY2JlNV85WjFTVWl3NDlFcHhLWFhKSExzb0FGUWU1bHFCMEFJaEpVSFJSRnJLci1SVzBQOFpUMjdkYlFsNHU0RGRGTERrZ2hQMA?oc=5)
-
----
-
-### [ホーチミン市腫瘍病院におけるがん治療の質向上に向けた連携](https://news.google.com/rss/articles/CBMitgFBVV95cUxNM1o5ZVQ0MV9PcklkM2N4Z2JHSW5xNThrYXdKVmRRWkZ6WHRaUkFqT0NGRFJfaFlEYmFoMXdYMnlGOHFuc01tQ2dkcHRBalZ0a1pDY01XbkVyWERwYnNHcXFUT2hQTGsxOVZhZl9zc09kOXRtNGlLemRuenhpZ0haYl9wN2lDUzZreXdPZ3FESDIxWkpvTV9qR3lzX2NlcERrYTFoVkJvMmNpYzVQQklSaEhCZFBZUQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L2）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMitgFBVV95cUxNM1o5ZVQ0MV9PcklkM2N4Z2JHSW5xNThrYXdKVmRRWkZ6WHRaUkFqT0NGRFJfaFlEYmFoMXdYMnlGOHFuc01tQ2dkcHRBalZ0a1pDY01XbkVyWERwYnNHcXFUT2hQTGsxOVZhZl9zc09kOXRtNGlLemRuenhpZ0haYl9wN2lDUzZreXdPZ3FESDIxWkpvTV9qR3lzX2NlcERrYTFoVkJvMmNpYzVQQklSaEhCZFBZUQ?oc=5)
 
 ---
 

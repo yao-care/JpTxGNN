@@ -3,9 +3,9 @@ layout: default
 title: "痛風 (gout) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "痛風 (gout) に関する健康ニュース。ニュース 12 件、関連医薬品 8 件。"
+description: "痛風 (gout) に関する健康ニュース。ニュース 17 件、関連医薬品 8 件。"
 permalink: /news/gout/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # 痛風 (gout) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="痛風 (gout) に関するニュースは？">
-<strong>痛風 (gout)</strong> には現在 <strong>12 件</strong>の関連ニュースと 8 件の関連医薬品があります。
+<strong>痛風 (gout)</strong> には現在 <strong>17 件</strong>の関連ニュースと 8 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,47 @@ last_modified_at: 2026-12-10
 </ul>
 </div>
 
-## 関連ニュース（12 件）
+## 関連ニュース（17 件）
+
+### [この時期は、多くの人が痛風を発症するリスクが高まる時期です。](https://news.google.com/rss/articles/CBMiekFVX3lxTFBkX18tZU5qNjZxV2ktWjdqSXRwLVpHWnhEd1BmNjBlOXktQXp1SlVhMDk2SWJ1OEYzNlNnS1VUNUVPSGJpS0duX09oSmpIeG9Xd2VrZVdWcGdIVHlVS0M0dzY0OS1nNk81T3lhZDRDOGhpbmFEN0oyR1VR?oc=5)
+
+2026-12-13
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiekFVX3lxTFBkX18tZU5qNjZxV2ktWjdqSXRwLVpHWnhEd1BmNjBlOXktQXp1SlVhMDk2SWJ1OEYzNlNnS1VUNUVPSGJpS0duX09oSmpIeG9Xd2VrZVdWcGdIVHlVS0M0dzY0OS1nNk81T3lhZDRDOGhpbmFEN0oyR1VR?oc=5)
+
+---
+
+### [尿酸測定キット市場2035年予測：痛風負担とバイオプロセス品質管理が成長を牽引 - ニュースと統計](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZjd5NHV0MkhpNmg4Nk5ERkRDVTVBeHc5Wm5PblZRWThHU1hTYTV1dXg1dFhMTUc4WFVOTGZwUkdMeVc2dGpITzVFWU9KTHN4T0p2eGlfY0J4b2Mxak1pNGtBeFFBbG5KSmtBckZOaERwc25zdUFtTDVxSnRESVBFOFN6TWw4d2xaVjVXNEx6Q0F5VXRVQkNNRUY2bFFXZ3VZZjJCMUMtWGVVdEpuRVc4U2R0Ym51ZzJEWHZvelVRY2JMM1lvdXRhVWZvTER2UmZsendRVQ?oc=5)
+
+2026-12-12
+
+出典: [IndexBox](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZjd5NHV0MkhpNmg4Nk5ERkRDVTVBeHc5Wm5PblZRWThHU1hTYTV1dXg1dFhMTUc4WFVOTGZwUkdMeVc2dGpITzVFWU9KTHN4T0p2eGlfY0J4b2Mxak1pNGtBeFFBbG5KSmtBckZOaERwc25zdUFtTDVxSnRESVBFOFN6TWw4d2xaVjVXNEx6Q0F5VXRVQkNNRUY2bFFXZ3VZZjJCMUMtWGVVdEpuRVc4U2R0Ym51ZzJEWHZvelVRY2JMM1lvdXRhVWZvTER2UmZsendRVQ?oc=5)
+
+---
+
+### [ホンットマジで痛い…朝に発症した“痛風発作”で苦労した作者の体験談に「気をつけよう」と反響続出【漫画】](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ONW9KemdheENnOVliQVk4TzNLMmxkMy0zdGphZGZpSFJITHkycDlUT1IyZERTSTZHcDlsRDQ4aWFyemZZOU50Z3oxbXVWMGN1ZWJGR2N3bjc?oc=5)
+
+2026-12-11
+
+出典: [WEBザテレビジョン](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ONW9KemdheENnOVliQVk4TzNLMmxkMy0zdGphZGZpSFJITHkycDlUT1IyZERTSTZHcDlsRDQ4aWFyemZZOU50Z3oxbXVWMGN1ZWJGR2N3bjc?oc=5) · [WEBザテレビジョン](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FUUNXS0JlQ2huVXI1NUEwWF83cFhkZXp1WmtvTDZMeUhVbXdPZUczWUZvY0I3RFZMQmxiTUhSbmRVVmk4a0J4Zjl0U3pRMzhIZzJOUllaT01MUQ?oc=5)
+
+---
+
+### [医師らが警告：痛風の自己治療薬を服用した男性が関節変形を患う。](https://news.google.com/rss/articles/CBMinAFBVV95cUxNY2RtTWZqRFdIa05oaVVYeFl1TU5KMnBsbUx4eExCWlFRZGlzenpQNkdwVlc4VDFkbVJJUVhLUzFud1hGLXZSaE1sVHlnSElWRk1CTHNfUkEyVzlMaDhSM043VGltTUJ3UWhzaVRMd2JzUmFmQjVRd2hrMWpJWlhtRTR2bnc3WW9sSlA0RFhDMDFLWHQ4QzFxd2ZBV3Q?oc=5)
+
+2026-12-11
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxNY2RtTWZqRFdIa05oaVVYeFl1TU5KMnBsbUx4eExCWlFRZGlzenpQNkdwVlc4VDFkbVJJUVhLUzFud1hGLXZSaE1sVHlnSElWRk1CTHNfUkEyVzlMaDhSM043VGltTUJ3UWhzaVRMd2JzUmFmQjVRd2hrMWpJWlhtRTR2bnc3WW9sSlA0RFhDMDFLWHQ4QzFxd2ZBV3Q?oc=5)
+
+---
+
+### [【危ない薬の飲み合わせ】降圧剤、糖尿病治療薬、脂質異常症、解熱鎮痛薬、痛風…主な併用注意の薬51　組み合わせ次第で副作用が増幅、自覚症状が出にくくなるリスクも](https://news.google.com/rss/articles/CBMiggFBVV95cUxQVFhaRVdqV0k5MTRBTUV1X0RWTi1iUm1Db0UyXzVhc3NxSHFLSzRNWlFkaGNpYm44bmRUVTQxRmdiUGFtQ2VjQ3U1aUFMSDFfV0RicThKRXBCbk03VUxzaVJsS1hJZnFQaEVYQndZalRIbDc5RUx4bzEwZHZINWdpNW9R0gGCAUFVX3lxTFBUWFpFV2pXSTkxNEFNRXVfRFZOLWJSbUNvRTJfNWFzc3FIcUtLNE1aUWRoY2libjhuZFRVNDFGZ2JQYW1DZWNDdTVpQUxIMV9XRGJxOEpFcEJuTTdVTHNpUmxLWElmcVBoRVhCd1lqVEhsNzlFTHhvMTBkdkg1Z2k1b1E?oc=5)
+
+2026-12-11
+
+出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiggFBVV95cUxQVFhaRVdqV0k5MTRBTUV1X0RWTi1iUm1Db0UyXzVhc3NxSHFLSzRNWlFkaGNpYm44bmRUVTQxRmdiUGFtQ2VjQ3U1aUFMSDFfV0RicThKRXBCbk03VUxzaVJsS1hJZnFQaEVYQndZalRIbDc5RUx4bzEwZHZINWdpNW9R0gGCAUFVX3lxTFBUWFpFV2pXSTkxNEFNRXVfRFZOLWJSbUNvRTJfNWFzc3FIcUtLNE1aUWRoY2libjhuZFRVNDFGZ2JQYW1DZWNDdTVpQUxIMV9XRGJxOEpFcEJuTTdVTHNpUmxLWElmcVBoRVhCd1lqVEhsNzlFTHhvMTBkdkg1Z2k1b1E?oc=5) · [マネーポストWEB](https://news.google.com/rss/articles/CBMiR0FVX3lxTE54eTdJS0pIOVhBNmN1T2lPUHNUUkh1QVZrMnE5YnItZ1p0RUQzRERyTW5JMnJ3SHVWMDY5dWdhcEJ4Y1RNRGVZ?oc=5)
+
+---
 
 ### [画像・写真 ホンットマジで痛い…朝に発症した“痛風発作”で苦労した作者の体験談に「気をつけよう」と反響続出【漫画】(23/26)](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWY0ZCc2hlbl8xNGI3YmlUZEZKWlU1b2RVRHN3b2VvWWVTRTJ1ejlBSnNyQldZNkZlU2JFQlJGd0hDTHZveXM4djNEYVFkVlNERXNRWVFqV3lEUQ?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "血管疾患 (vascular disease) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "血管疾患 (vascular disease) に関する健康ニュース。ニュース 8 件、関連医薬品 1 件。"
+description: "血管疾患 (vascular disease) に関する健康ニュース。ニュース 9 件、関連医薬品 1 件。"
 permalink: /news/vascular-disease/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # 血管疾患 (vascular disease) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="血管疾患 (vascular disease) に関するニュースは？">
-<strong>血管疾患 (vascular disease)</strong> には現在 <strong>8 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>血管疾患 (vascular disease)</strong> には現在 <strong>9 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-11
 </ul>
 </div>
 
-## 関連ニュース（8 件）
+## 関連ニュース（9 件）
 
 ### [ニントゥアン総合病院は、心血管疾患、腎疾患、代謝性疾患に関する科学セミナーを開催した。](https://news.google.com/rss/articles/CBMitwFBVV95cUxNS3lxbEFoR0ZCVnc2NkI5N0p0bW5tZU5sdnlrMEdqWlE5dzJkOVBVdnUwNmRUb2NRRENJaDc4dGYwSUlqeTBzdHQ2VmU0M0I2Z3FnOWItc1ZoWUphSmNsMm9sN1o2S0xIdV90VFF4bmZSZDUxR2k3c1FLVnVEdTY4VXdLNFM4eFJYV1B2TGs4NGozTVViU1g2eWFtY0Y0UHRoc1k3eDZjYUlLVnNQUXk2T1FEYTY1M1k?oc=5)
 
@@ -53,6 +53,14 @@ last_modified_at: 2026-12-11
 2026-12-09
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOcEJUc0EyVmk3SkNCZnduTHpvdVVOS25uS21TY1ZqWHFvWURUTmpWLUdRZ3pLVlVfVUdyRE1fZmRnazhsSS1faGdobnVJWjJ6d2hXOUZYQVZENzFJY05Oa1R6M25lQ2dOR0VLMkVOYjRiWFpaZHNkb2hlR2xnMHZoMm1xWW5oTEp6LU4zbTJoQW5VR3VrTUlWemFNaFJKYWs?oc=5)
+
+---
+
+### [相次ぐ帯状疱疹 予防接種が大切 こだまワイド | 催し・文化,催し・文化 | 福井のニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Xb1UxNDhYT3AwWHNBeUVRN2R1V3hManY0NnROSEptUzJIYmN0Ykh5Zi05dWF4ZFc4Q2gwcktHaTF4MGJ3WlBTRV9HRl9zWGd3bVpUZExnbVR5Q0tadGc?oc=5)
+
+2026-12-08
+
+出典: [福井新聞社](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Xb1UxNDhYT3AwWHNBeUVRN2R1V3hManY0NnROSEptUzJIYmN0Ykh5Zi05dWF4ZFc4Q2gwcktHaTF4MGJ3WlBTRV9HRl9zWGd3bVpUZExnbVR5Q0tadGc?oc=5)
 
 ---
 

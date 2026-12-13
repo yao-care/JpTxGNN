@@ -3,9 +3,9 @@ layout: default
 title: "胃がん (gastric cancer) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "胃がん (gastric cancer) に関する健康ニュース。ニュース 6 件、関連医薬品 10 件。"
+description: "胃がん (gastric cancer) に関する健康ニュース。ニュース 7 件、関連医薬品 10 件。"
 permalink: /news/gastric-cancer/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # 胃がん (gastric cancer) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="胃がん (gastric cancer) に関するニュースは？">
-<strong>胃がん (gastric cancer)</strong> には現在 <strong>6 件</strong>の関連ニュースと 10 件の関連医薬品があります。
+<strong>胃がん (gastric cancer)</strong> には現在 <strong>7 件</strong>の関連ニュースと 10 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -39,13 +39,21 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## 関連ニュース（6 件）
+## 関連ニュース（7 件）
 
 ### [【闘病】胃の不調を「ストレスのせい」と思った『胃がん』 続く『乳がん』と緩和ケアの支え](https://news.google.com/rss/articles/CBMiekFVX3lxTE5hQm5sVkxPMVNlOERleHJ6VDFwenk4WlpycTM4b0FEQm9GaC1PT2pjbURhb0VQRVA1eWl4eHhWd081dVJGQW8td28wTk1UNmM3bF8zcFhpZEw0dENRWGZyaE1RUmpNdUV0eG51anNlSVFPRVNDWEdZODhB?oc=5)
 
 2026-12-12
 
 出典: [メディカルドック](https://news.google.com/rss/articles/CBMiekFVX3lxTE5hQm5sVkxPMVNlOERleHJ6VDFwenk4WlpycTM4b0FEQm9GaC1PT2pjbURhb0VQRVA1eWl4eHhWd081dVJGQW8td28wTk1UNmM3bF8zcFhpZEw0dENRWGZyaE1RUmpNdUV0eG51anNlSVFPRVNDWEdZODhB?oc=5)
+
+---
+
+### [＜事前調査＞胃がん患者さんへ アンケート内容の事前確認にご協力ください](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDSGNvRng1Y2FBai1jZFNOUEJBT1JYTW1LbnRoSHJQMDJWZXZOTjczTUNWSmc3dWRtVHdoNjA3U3Y5cWptMThndjZNSTVCRlpaZFE?oc=5)
+
+2026-12-11
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDSGNvRng1Y2FBai1jZFNOUEJBT1JYTW1LbnRoSHJQMDJWZXZOTjczTUNWSmc3dWRtVHdoNjA3U3Y5cWptMThndjZNSTVCRlpaZFE?oc=5)
 
 ---
 

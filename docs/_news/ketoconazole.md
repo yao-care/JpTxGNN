@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Ketoconazole に関するニュースは？">
-<strong>Ketoconazole</strong> には現在 <strong>9 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>Ketoconazole</strong> には現在 <strong>10 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/ketoconazole/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（9 件）
+## 関連ニュース（10 件）
 
 ### [韓国ニキビ治療薬市場、輸入品の独占崩れ競争激化](https://news.google.com/rss/articles/CBMigAFBVV95cUxQWXFqcW5oWTFJNldyR01XTmRHVjQ3R1R4TldnZXF2VnJWUzI4dXl6RTNJaHBQWXlHemVRekpjbEpqelFVaFdBT055T2kxVjRua2hObEpSYlNkOUJkeEw3bU9ENEw3SFVObXRHUXFLQjRPSHpIenlZQTdGVmRJOGNZQdIBlAFBVV95cUxPMVQ1RzZxbEJmRkNISnF2NzhGc3dDM2l1YTFrQklBN2h6UWNZVmZNckhaNnl2aEN5cHVBM2xURS14M3p1bk9qdks2OXNzeE92em9xci1kWThydU5DWlpMa19tODhtUXV1bGlmWXlGODZUTE1vOFVndGNFb1NXWWQ2ZGV0X3NfTjVxRjNEQjFoUlNWb0Nn?oc=5)
 
@@ -52,6 +52,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「ニキビ」→ 予測適応症「ニキビ (acne) (acne (disease))」（L4）</span>
 
 出典: [TRILL](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1UTlBHYl91cm5ZYkFmcFY4cVlxSzI2dmFXSDF4WkdvU3N4V1J6cWF5YkVlM0ZzZ3RMMUpBa1BpYk13T29UTGgtTGxlVDFURzQ?oc=5)
+
+---
+
+### [【診断名はまさかの！？】口元が黒い子猫。皮膚炎を心配して急いで動物病院へ連れて行ったら……（PECO）](https://news.google.com/rss/articles/CBMijgFBVV95cUxPOEZKTnR6c2lnd1kzRWtaa0JBV3VDU2dHdXA1VXBMN2ltbEJXczlpY2pOem1zbnNtVk1HcWJUeUJDb3VDVEV0R3M5WDBNSGNFMGdLa2x2ZVV4c2dReWpjZVdNVjlQbERXV0Z6TUlBMHQ3c2VsY2pLbjFvYWNEb3MyQlBUY0ZWT2x3b2tiMjZB?oc=5)
+
+2026-12-11 <span class="news-indication-tag">皮膚炎</span>
+
+<span class="news-basis">対応：「皮膚炎」→ 既存の適応症</span>
+
+出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPOEZKTnR6c2lnd1kzRWtaa0JBV3VDU2dHdXA1VXBMN2ltbEJXczlpY2pOem1zbnNtVk1HcWJUeUJDb3VDVEV0R3M5WDBNSGNFMGdLa2x2ZVV4c2dReWpjZVdNVjlQbERXV0Z6TUlBMHQ3c2VsY2pLbjFvYWNEb3MyQlBUY0ZWT2x3b2tiMjZB?oc=5)
 
 ---
 

@@ -166,6 +166,16 @@ last_modified_at: 2026-12-13
 
 ---
 
+### [＜事前調査＞胃がん患者さんへ アンケート内容の事前確認にご協力ください](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDSGNvRng1Y2FBai1jZFNOUEJBT1JYTW1LbnRoSHJQMDJWZXZOTjczTUNWSmc3dWRtVHdoNjA3U3Y5cWptMThndjZNSTVCRlpaZFE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">胃がん</span>
+
+<span class="news-basis">対応：「胃がん」→ 既存の適応症</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDSGNvRng1Y2FBai1jZFNOUEJBT1JYTW1LbnRoSHJQMDJWZXZOTjczTUNWSmc3dWRtVHdoNjA3U3Y5cWptMThndjZNSTVCRlpaZFE?oc=5)
+
+---
+
 ### [胃がん腹膜転移患者で腹腔内免疫環境と無増悪生存期間が関連 免疫チェックポイント分子「TIGIT」の発現と生存期間短縮が](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yak1Ua2Y0dWdBNDlzZXZEUUo0dUpJTk1venlnb2RqTEFubzBmY25TdnVmZmxNZXZIZklWSkhHWndmdXNjZ1lRdXFKYlFoQUxGX05BRkZpeTVkTXNMVkk1Umc1QldOVi1a?oc=5)
 
 2026-12-11 <span class="news-indication-tag">胃がん</span>
@@ -523,16 +533,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [北海道新聞デジタル](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XYWVoVUlVVkJrQi1YQmxVZW5iTzhkSmk5V051dU84WmQ3RlZSUFJzN3JYTFc4bzBpNDdjUkUxUVJjQW5aMmdJX3oycGdCR3RkU256Vkp3RUdrUQ?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1IbGNQRmhuTzJvdGtnZnhMenRSbUFZTmFoYklMdDFSU3hnaDY1MTR1Qjg2d1pBbWRSREtsbmdoay03dm5JQjY5YVRVdHVUTHJsQkdYZkFiUUFnc1NjeFRha0RCN00tTnNOemN0SVo1ejR6ay1idmNaWWZMam9wZVk?oc=5) · [佐賀新聞](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CMFlfUkNCdjE4MGFzQmlOYzRyUkVheVlfU2tEVHJTejNUdFZ2UDN5bHRJelo3Tm9GYkdGZXpYY2toZ1pRcWdHQ2dIQm83Z2JtUnRpNnFB?oc=5)
-
----
-
-### [【闘病】“乳腺炎かも”と思ったしこりは『乳がん』 ステージ3Aでリンパにも転移](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tRDhkNWJaY2ViSmMzbHIzUGhFcXlTYnYxaGNCMEdhZng3aVV5SjdkZjdMckhDSHBDY3BXaWs1WUFEeHN3NkVmVjBHd3FRVUlEUkhUMm1HZHZ1X01MNjNv?oc=5)
-
-2026-12-04 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tRDhkNWJaY2ViSmMzbHIzUGhFcXlTYnYxaGNCMEdhZng3aVV5SjdkZjdMckhDSHBDY3BXaWs1WUFEeHN3NkVmVjBHd3FRVUlEUkhUMm1HZHZ1X01MNjNv?oc=5)
 
 ---
 

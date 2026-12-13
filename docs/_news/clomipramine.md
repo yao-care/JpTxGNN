@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Clomipramine に関するニュースは？">
-<strong>Clomipramine</strong> には現在 <strong>14 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
+<strong>Clomipramine</strong> には現在 <strong>15 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/clomipramine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（14 件）
+## 関連ニュース（15 件）
 
 ### [「体の中に時限爆弾が」河本準一が明かす3度め「膵炎」からの復帰…パニック障害、うつ病でも「光は見えている」未来日記を書かなくなった理由とは](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MVG1kYlJjMW9SM3A3TWVTVW4tQ1lCN19JX0RTamU2dWJsQmZCMHdKendvT1o1N28tX29yR1JnZ3czYjdOZzBFSVBVZHpoSE5sX0lZbVQtcDBjQnZhUHlOQ2lPaFQ?oc=5)
 
@@ -59,6 +59,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「パニック障害」→ 予測適応症「不安障害 (anxiety disorder)」（L2）</span>
 
 出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1JSmlIeGNqZHJpVGZZZEo5MGdfM01XMGpVMDY1bkoyaFFoWVo5ODh2TDBmVHFuc1FVcmJ2NmxyX19lNGxnV253cXdiMkxHcXRIeDdSU256ZlhPXzFIcjBxaDgxN05tR2U4WWdYalZR?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFB1dkRmRXpIb1pTTVNaOGlDZjFmUXFjRFIxcmlFbV9wRU9qNFRmd0hHQnFxWnIyOHZJLUVDejZDMm9wZ29yYmdxT25wTGlHbHBmc0ktV0RFU2RVUUtxSVdGb3RYQVYwYktCM250dWZn?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBfTkdiNzJUTHRuY2pLOXJpbFJpekdDajN0M2gzcHItcndpQmt5eTMzdDhibFY5UmdvQ3RITFNTWnllTkVqa3RCR2Y4NGFLaDBjN1JoTGRqWExhTGppSm9zSzRack9TOVZXUEZJTm5R?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1DQ0FMd0I3b0VDSTk3cS0ydTU1M3NvNmNjUmxxTjNETWpQaDg5bklaZ0ZHMWlZZlJkaFVSYVp1b3BFelBqWElnY09sbG5BSUd0Z1V6MnRycXRQS0pkZ0FXczF3dEY2TElpSlNzVXpR?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5id1U2bUVOZHdVZ2k0QUtFYlFWOFNBQjdnT0FzZXRKQTY4YUFoY2FUd0JZUEZoZ0t5UEFNNnVzYTk3c1JqZlpZZkFGd3FudUVrNDY0eGd5Z0NjbEJNcHotTTZtcW9ZeVhsVEVUUHln?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5UY25JQXFCVllGNE1BSWdNdWhkMGZGcjlCTWYyY2cyTjNfOU5Mc3pnUFhHeFFNTkhQOEc2NDloOW1mOGhkZ0p4MkNER2JhSHltM1hlVlRkSnZYakxNc3QwV29RUUZSOXRHYm9mNzZ3?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9YQi1CWTZJNThEbm1zU1haRnVvVlI0XzcyRklRc0ptbUFMLW56NGhHSHgzOVhDM1MzYWpRb3lpdzQzM29Yckx0VGpIMzBPSThlVXRSaUUtM19oTzJrM3NCakNxajdwVDBkQnRGNlhB?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5saDZSOUp6SGRfR2RscnpnZ0cyUndpVC1oZEFVa0ZLX0lpQ3lXczBfcWYzZTZPUC11T1hDc1ktaHhMUElRaTlLNmF2ckFJVUlyZUJpOWNYLWJndGVvQUtocHNISkl4YWZ6OTc1THp3?oc=5)
+
+---
+
+### [注意欠如多動症（ADHD）「多動には多動を！」、自閉スペクトラム症（ASD）には「失敗の経験と振り返り」を！発達障害とどう付き合っていくか (Wedge（ウェッジ）)](https://news.google.com/rss/articles/CBMijgFBVV95cUxPcGpXa3dNSVdZYjhRd2tFZDd4N3hUcHowUE9lV0hUVWZNZWpFbUJGMXV5bWhiTElicFpjbjA0RlJwWUd0blZ5cjNBV1MtSWh6ZVVZZjFXa3FTanQxa0NuOUZuVGxWQnZBTEowbGRKRDkxZm5ldnhQYWFsTmNsWS1Rb2NqUjlRWEJyZ2s3T2Vn?oc=5)
+
+2026-12-10 <span class="news-indication-tag">注意欠如多動症</span>
+
+<span class="news-basis">対応：「注意欠如多動症」→ 予測適応症「注意欠如・多動症 (attention deficit-hyperactivity disorder)」（L5）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPcGpXa3dNSVdZYjhRd2tFZDd4N3hUcHowUE9lV0hUVWZNZWpFbUJGMXV5bWhiTElicFpjbjA0RlJwWUd0blZ5cjNBV1MtSWh6ZVVZZjFXa3FTanQxa0NuOUZuVGxWQnZBTEowbGRKRDkxZm5ldnhQYWFsTmNsWS1Rb2NqUjlRWEJyZ2s3T2Vn?oc=5) · [Wedge ONLINE(ウェッジ・オンライン)](https://news.google.com/rss/articles/CBMizgFBVV95cUxQT1hkSzcwWTJ1MFE2cmNuRkRSSXRxVTVRdXRfWmVuV2ZuV1RSX0MwQkc2OGExNTBncW5EM0JERUxqbmlvbWdLSkRyUWNLTGZSLVpTR3lZZlBFZ1U5UVBPMktpdlQ4SFE3NGJBX0h5Q09QWkVzMlJtRm9XT2s0SEJsSDF0bnVSdTloYW90MlJZT0R0OXRNaDZHVkExeWd3QW94eTMwWG5XcGRVSFJCLTVQSmpfSzhUcW52ZDdPQ3FiZmtLUThjSXdkcVp6Y29yZw?oc=5)
 
 ---
 

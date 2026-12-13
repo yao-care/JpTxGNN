@@ -3,9 +3,9 @@ layout: default
 title: "皮膚炎 (dermatitis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "皮膚炎 (dermatitis) に関する健康ニュース。ニュース 1 件、関連医薬品 12 件。"
+description: "皮膚炎 (dermatitis) に関する健康ニュース。ニュース 2 件、関連医薬品 12 件。"
 permalink: /news/dermatitis/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-13
 ---
 
 # 皮膚炎 (dermatitis) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="皮膚炎 (dermatitis) に関するニュースは？">
-<strong>皮膚炎 (dermatitis)</strong> には現在 <strong>1 件</strong>の関連ニュースと 12 件の関連医薬品があります。
+<strong>皮膚炎 (dermatitis)</strong> には現在 <strong>2 件</strong>の関連ニュースと 12 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -48,7 +48,15 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 関連ニュース（1 件）
+## 関連ニュース（2 件）
+
+### [【診断名はまさかの！？】口元が黒い子猫。皮膚炎を心配して急いで動物病院へ連れて行ったら……（PECO）](https://news.google.com/rss/articles/CBMijgFBVV95cUxPOEZKTnR6c2lnd1kzRWtaa0JBV3VDU2dHdXA1VXBMN2ltbEJXczlpY2pOem1zbnNtVk1HcWJUeUJDb3VDVEV0R3M5WDBNSGNFMGdLa2x2ZVV4c2dReWpjZVdNVjlQbERXV0Z6TUlBMHQ3c2VsY2pLbjFvYWNEb3MyQlBUY0ZWT2x3b2tiMjZB?oc=5)
+
+2026-12-11
+
+出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPOEZKTnR6c2lnd1kzRWtaa0JBV3VDU2dHdXA1VXBMN2ltbEJXczlpY2pOem1zbnNtVk1HcWJUeUJDb3VDVEV0R3M5WDBNSGNFMGdLa2x2ZVV4c2dReWpjZVdNVjlQbERXV0Z6TUlBMHQ3c2VsY2pLbjFvYWNEb3MyQlBUY0ZWT2x3b2tiMjZB?oc=5)
+
+---
 
 ### [関節炎と皮膚炎に悩む５０代女性 「炎」との「縁」どう断ち切った？](https://news.google.com/rss/articles/CBMilgFBVV95cUxNXzA1MFNwdzF6MkZsekh6U2c2NkwxSVloNHEteEFuYnlxSG83VkdGbzhuS3ZFanNObEdrZUdIN2pMN09KZTAzUEFjMV9xM2V0aUZrN2JtVFZ6cWo0REFza0cyV2wwVmxBLVpMd2cwQlZQTDlOS0Qxa3RLeDBwcGMtall3Z3RkRFZNWHM5VTlESzFpWUNqVkE?oc=5)
 

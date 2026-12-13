@@ -3,9 +3,9 @@ layout: default
 title: "アルツハイマー病 (Alzheimer disease) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "アルツハイマー病 (Alzheimer disease) に関する健康ニュース。ニュース 16 件、関連医薬品 1 件。"
+description: "アルツハイマー病 (Alzheimer disease) に関する健康ニュース。ニュース 17 件、関連医薬品 1 件。"
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # アルツハイマー病 (Alzheimer disease) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="アルツハイマー病 (Alzheimer disease) に関するニュースは？">
-<strong>アルツハイマー病 (Alzheimer disease)</strong> には現在 <strong>16 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>アルツハイマー病 (Alzheimer disease)</strong> には現在 <strong>17 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## 関連ニュース（16 件）
+## 関連ニュース（17 件）
+
+### [AI監査により、アルツハイマー病研究グループ上位200のうち17グループで、100ドル未満の画像再利用が判明](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeHV1aXl3ZW8tdnpQRjVfQUZZNmpDajdmY3h4SmhGbnprNXpoYUlnbW1yS3NhS0dfS1V5RktjcEk5dnNfeWFUX2dmalZoYlBzcDZBZzFZNDVXYjdMYnhWSHNXRmdoNGFwQjZvZUY0bUFyM2I1YjVsaHVQMkp1dDQ5Q2d5RnJTczl4a3JsSUk1NlBBM2hpeVczblZtakJibldyZzVyUXZjVkhSUWVpTVNmZVlYTEx0VGZ2SDhOTlBPdVQ0MFdpQUtrQVFPSkhGZ2FYN1hyWFdTdkZ6ZlRSeXFqcmlR?oc=5)
+
+2026-12-13
+
+出典: [news.lavx.hu](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeHV1aXl3ZW8tdnpQRjVfQUZZNmpDajdmY3h4SmhGbnprNXpoYUlnbW1yS3NhS0dfS1V5RktjcEk5dnNfeWFUX2dmalZoYlBzcDZBZzFZNDVXYjdMYnhWSHNXRmdoNGFwQjZvZUY0bUFyM2I1YjVsaHVQMkp1dDQ5Q2d5RnJTczl4a3JsSUk1NlBBM2hpeVczblZtakJibldyZzVyUXZjVkhSUWVpTVNmZVlYTEx0VGZ2SDhOTlBPdVQ0MFdpQUtrQVFPSkhGZ2FYN1hyWFdTdkZ6ZlRSeXFqcmlR?oc=5)
+
+---
 
 ### [サノフィがオンコロジーとアルツハイマー病から撤退 ー免疫・希少疾患・ワクチンに集中｜Taro Watanabe](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Va0RubE4tMFNrbzlFbXlNdnFHTTVoTnMtMjBjaFdNVXNEXy1xWU5DVmlQNkI0N2QtRDBlcDB4Z0M0X0szYTN6MnJreE51N091?oc=5)
 

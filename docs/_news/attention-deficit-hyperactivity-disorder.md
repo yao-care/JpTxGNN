@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "注意欠如・多動症 (attention deficit-hyperactivity disorder) 関連ニュース"
+title: "注意欠如多動症 (attention deficit-hyperactivity disorder) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "注意欠如・多動症 (attention deficit-hyperactivity disorder) に関する健康ニュース。ニュース 2 件、関連医薬品 8 件。"
+description: "注意欠如多動症 (attention deficit-hyperactivity disorder) に関する健康ニュース。ニュース 3 件、関連医薬品 8 件。"
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
-# 注意欠如・多動症 (attention deficit-hyperactivity disorder) 関連ニュース
+# 注意欠如多動症 (attention deficit-hyperactivity disorder) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="注意欠如・多動症 (attention deficit-hyperactivity disorder) に関するニュースは？">
-<strong>注意欠如・多動症 (attention deficit-hyperactivity disorder)</strong> には現在 <strong>2 件</strong>の関連ニュースと 8 件の関連医薬品があります。
+<p class="key-answer" data-question="注意欠如多動症 (attention deficit-hyperactivity disorder) に関するニュースは？">
+<strong>注意欠如多動症 (attention deficit-hyperactivity disorder)</strong> には現在 <strong>3 件</strong>の関連ニュースと 8 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「注意欠如・多動症」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「注意欠如多動症」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -37,7 +37,15 @@ last_modified_at: 2026-12-10
 </ul>
 </div>
 
-## 関連ニュース（2 件）
+## 関連ニュース（3 件）
+
+### [注意欠如多動症（ADHD）「多動には多動を！」、自閉スペクトラム症（ASD）には「失敗の経験と振り返り」を！発達障害とどう付き合っていくか (Wedge（ウェッジ）)](https://news.google.com/rss/articles/CBMijgFBVV95cUxPcGpXa3dNSVdZYjhRd2tFZDd4N3hUcHowUE9lV0hUVWZNZWpFbUJGMXV5bWhiTElicFpjbjA0RlJwWUd0blZ5cjNBV1MtSWh6ZVVZZjFXa3FTanQxa0NuOUZuVGxWQnZBTEowbGRKRDkxZm5ldnhQYWFsTmNsWS1Rb2NqUjlRWEJyZ2s3T2Vn?oc=5)
+
+2026-12-10
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPcGpXa3dNSVdZYjhRd2tFZDd4N3hUcHowUE9lV0hUVWZNZWpFbUJGMXV5bWhiTElicFpjbjA0RlJwWUd0blZ5cjNBV1MtSWh6ZVVZZjFXa3FTanQxa0NuOUZuVGxWQnZBTEowbGRKRDkxZm5ldnhQYWFsTmNsWS1Rb2NqUjlRWEJyZ2s3T2Vn?oc=5) · [Wedge ONLINE(ウェッジ・オンライン)](https://news.google.com/rss/articles/CBMizgFBVV95cUxQT1hkSzcwWTJ1MFE2cmNuRkRSSXRxVTVRdXRfWmVuV2ZuV1RSX0MwQkc2OGExNTBncW5EM0JERUxqbmlvbWdLSkRyUWNLTGZSLVpTR3lZZlBFZ1U5UVBPMktpdlQ4SFE3NGJBX0h5Q09QWkVzMlJtRm9XT2s0SEJsSDF0bnVSdTloYW90MlJZT0R0OXRNaDZHVkExeWd3QW94eTMwWG5XcGRVSFJCLTVQSmpfSzhUcW52ZDdPQ3FiZmtLUThjSXdkcVp6Y29yZw?oc=5)
+
+---
 
 ### [注意欠如・多動症治療薬「SIMTRIYO」 米国で処方開始 大塚製薬](https://news.google.com/rss/articles/CBMi2AJBVV95cUxNVjlvRXVtSHlrR0duV0JobWlpSUxlX3dUY3BzY3hCa1JoMHpEaGc5NG8yYXlQbGFmdDJESG9BZFRWd0I1Z2h5TlVvdzVheEF6akN2TTNLclVCOUY3WkNQZGs2dnY5SDZzTndIQlY2b0pYVzFwV3Q3cGU2akUzVEdyYS1GTWQ1RWtlc3RlZVB4a3llYjVmaUNTMmxLTUhnWGhLZXIzOUdDMVpLZzBKTWhJM1Y4NGtTNnpPbmpYYWNmSWRndF9qNWNiSWc0dlBDemdtZTVjT1VNSEl0TlRabVN6NVh2ZjEwOGoyX0c0MlFtNm9abXR4OGR3M285OEFVTy1KZDh2VUlibGZTOEhDdDdiMGlLZDRFWC1zUW5HczdmSVpkeUYxWmlaYkVzSjhqU1pXWGV1VjlTZEQyejRvR0h0akNFLVN1dlJFbWtYMHVLUFAwb1dZdmQ0dA?oc=5)
 

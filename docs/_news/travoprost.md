@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Travoprost に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/travoprost/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Travoprost 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Travoprost に関するニュースは？">
-<strong>Travoprost</strong> には現在 <strong>18 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Travoprost</strong> には現在 <strong>19 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（18 件）
+## 関連ニュース（19 件）
 
 ### [ニントゥアン総合病院は、心血管疾患、腎疾患、代謝性疾患に関する科学セミナーを開催した。](https://news.google.com/rss/articles/CBMitwFBVV95cUxNS3lxbEFoR0ZCVnc2NkI5N0p0bW5tZU5sdnlrMEdqWlE5dzJkOVBVdnUwNmRUb2NRRENJaDc4dGYwSUlqeTBzdHQ2VmU0M0I2Z3FnOWItc1ZoWUphSmNsMm9sN1o2S0xIdV90VFF4bmZSZDUxR2k3c1FLVnVEdTY4VXdLNFM4eFJYV1B2TGs4NGozTVViU1g2eWFtY0Y0UHRoc1k3eDZjYUlLVnNQUXk2T1FEYTY1M1k?oc=5)
 
@@ -71,6 +71,16 @@ last_modified_at: 2026-12-11
 <span class="news-basis">対応：「血管疾患」→ 予測適応症「血管疾患 (vascular disease)」（L5）</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOcEJUc0EyVmk3SkNCZnduTHpvdVVOS25uS21TY1ZqWHFvWURUTmpWLUdRZ3pLVlVfVUdyRE1fZmRnazhsSS1faGdobnVJWjJ6d2hXOUZYQVZENzFJY05Oa1R6M25lQ2dOR0VLMkVOYjRiWFpaZHNkb2hlR2xnMHZoMm1xWW5oTEp6LU4zbTJoQW5VR3VrTUlWemFNaFJKYWs?oc=5)
+
+---
+
+### [相次ぐ帯状疱疹 予防接種が大切 こだまワイド | 催し・文化,催し・文化 | 福井のニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Xb1UxNDhYT3AwWHNBeUVRN2R1V3hManY0NnROSEptUzJIYmN0Ykh5Zi05dWF4ZFc4Q2gwcktHaTF4MGJ3WlBTRV9HRl9zWGd3bVpUZExnbVR5Q0tadGc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">血管疾患</span>
+
+<span class="news-basis">対応：「血管疾患」→ 予測適応症「血管疾患 (vascular disease)」（L5）</span>
+
+出典: [福井新聞社](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Xb1UxNDhYT3AwWHNBeUVRN2R1V3hManY0NnROSEptUzJIYmN0Ykh5Zi05dWF4ZFc4Q2gwcktHaTF4MGJ3WlBTRV9HRl9zWGd3bVpUZExnbVR5Q0tadGc?oc=5)
 
 ---
 

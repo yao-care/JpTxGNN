@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Trihexyphenidyl に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/trihexyphenidyl/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # Trihexyphenidyl 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Trihexyphenidyl に関するニュースは？">
-<strong>Trihexyphenidyl</strong> には現在 <strong>3 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Trihexyphenidyl</strong> には現在 <strong>4 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/trihexyphenidyl/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（3 件）
+## 関連ニュース（4 件）
+
+### [注意欠如多動症（ADHD）「多動には多動を！」、自閉スペクトラム症（ASD）には「失敗の経験と振り返り」を！発達障害とどう付き合っていくか (Wedge（ウェッジ）)](https://news.google.com/rss/articles/CBMijgFBVV95cUxPcGpXa3dNSVdZYjhRd2tFZDd4N3hUcHowUE9lV0hUVWZNZWpFbUJGMXV5bWhiTElicFpjbjA0RlJwWUd0blZ5cjNBV1MtSWh6ZVVZZjFXa3FTanQxa0NuOUZuVGxWQnZBTEowbGRKRDkxZm5ldnhQYWFsTmNsWS1Rb2NqUjlRWEJyZ2s3T2Vn?oc=5)
+
+2026-12-10 <span class="news-indication-tag">注意欠如多動症</span>
+
+<span class="news-basis">対応：「注意欠如多動症」→ 予測適応症「注意欠如・多動症 (attention deficit-hyperactivity disorder)」（L5）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPcGpXa3dNSVdZYjhRd2tFZDd4N3hUcHowUE9lV0hUVWZNZWpFbUJGMXV5bWhiTElicFpjbjA0RlJwWUd0blZ5cjNBV1MtSWh6ZVVZZjFXa3FTanQxa0NuOUZuVGxWQnZBTEowbGRKRDkxZm5ldnhQYWFsTmNsWS1Rb2NqUjlRWEJyZ2s3T2Vn?oc=5) · [Wedge ONLINE(ウェッジ・オンライン)](https://news.google.com/rss/articles/CBMizgFBVV95cUxQT1hkSzcwWTJ1MFE2cmNuRkRSSXRxVTVRdXRfWmVuV2ZuV1RSX0MwQkc2OGExNTBncW5EM0JERUxqbmlvbWdLSkRyUWNLTGZSLVpTR3lZZlBFZ1U5UVBPMktpdlQ4SFE3NGJBX0h5Q09QWkVzMlJtRm9XT2s0SEJsSDF0bnVSdTloYW90MlJZT0R0OXRNaDZHVkExeWd3QW94eTMwWG5XcGRVSFJCLTVQSmpfSzhUcW52ZDdPQ3FiZmtLUThjSXdkcVp6Y29yZw?oc=5)
+
+---
 
 ### [注意欠如・多動症治療薬「SIMTRIYO」 米国で処方開始 大塚製薬](https://news.google.com/rss/articles/CBMi2AJBVV95cUxNVjlvRXVtSHlrR0duV0JobWlpSUxlX3dUY3BzY3hCa1JoMHpEaGc5NG8yYXlQbGFmdDJESG9BZFRWd0I1Z2h5TlVvdzVheEF6akN2TTNLclVCOUY3WkNQZGs2dnY5SDZzTndIQlY2b0pYVzFwV3Q3cGU2akUzVEdyYS1GTWQ1RWtlc3RlZVB4a3llYjVmaUNTMmxLTUhnWGhLZXIzOUdDMVpLZzBKTWhJM1Y4NGtTNnpPbmpYYWNmSWRndF9qNWNiSWc0dlBDemdtZTVjT1VNSEl0TlRabVN6NVh2ZjEwOGoyX0c0MlFtNm9abXR4OGR3M285OEFVTy1KZDh2VUlibGZTOEhDdDdiMGlLZDRFWC1zUW5HczdmSVpkeUYxWmlaYkVzSjhqU1pXWGV1VjlTZEQyejRvR0h0akNFLVN1dlJFbWtYMHVLUFAwb1dZdmQ0dA?oc=5)
 

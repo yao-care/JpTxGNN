@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Troxipide に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/troxipide/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # Troxipide 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Troxipide に関するニュースは？">
-<strong>Troxipide</strong> には現在 <strong>8 件</strong>の関連ニュースがあり、予測適応症は 7 件です。
+<strong>Troxipide</strong> には現在 <strong>9 件</strong>の関連ニュースがあり、予測適応症は 7 件です。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/troxipide/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（8 件）
+## 関連ニュース（9 件）
+
+### [自己免疫性胃炎へのPPI使用、胃神経内分泌腫瘍の発生増加と関連か｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FOG9QdU9lVUwxaTlJVlRzYm1UcGNIM3NOMmpHcG5HMm1LLTFvQzZYVGN4OGJJdnlUNVZ2REppcFhKTzQtZTBQLXpGZUwwcEhxVW1NTEl6RE1XbkJJTXFn?oc=5)
+
+2026-12-09 <span class="news-indication-tag">腫瘍</span> <span class="news-indication-tag">胃炎</span>
+
+<span class="news-basis">対応：「胃炎」→ 既存の適応症</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FOG9QdU9lVUwxaTlJVlRzYm1UcGNIM3NOMmpHcG5HMm1LLTFvQzZYVGN4OGJJdnlUNVZ2REppcFhKTzQtZTBQLXpGZUwwcEhxVW1NTEl6RE1XbkJJTXFn?oc=5)
+
+---
 
 ### [米国イオプラキシア、好酸球性食道炎治療薬のデータが投資家期待に届かず株価58%急落 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE4xNi1Va0gwUGo0QTEtbDVFbkV5Z0RpWUVWWjNqb2QxX2x5Vnp2bDhsNFZ4RmJDV0VUUlJrMmdaaGVLZzBSRmtsSzBrTWRZdkFLSFZDUlNrd2VybGNzSE5ERnhDai01d1haV2M0WEJ6R3A0VlI0?oc=5)
 

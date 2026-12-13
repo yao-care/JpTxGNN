@@ -3,9 +3,9 @@ layout: default
 title: "濾胞性リンパ腫 (follicular lymphoma) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "濾胞性リンパ腫 (follicular lymphoma) に関する健康ニュース。ニュース 1 件、関連医薬品 1 件。"
+description: "濾胞性リンパ腫 (follicular lymphoma) に関する健康ニュース。ニュース 2 件、関連医薬品 1 件。"
 permalink: /news/follicular-lymphoma/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-13
 ---
 
 # 濾胞性リンパ腫 (follicular lymphoma) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="濾胞性リンパ腫 (follicular lymphoma) に関するニュースは？">
-<strong>濾胞性リンパ腫 (follicular lymphoma)</strong> には現在 <strong>1 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>濾胞性リンパ腫 (follicular lymphoma)</strong> には現在 <strong>2 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## 関連ニュース（1 件）
+## 関連ニュース（2 件）
+
+### [高腫瘍量濾胞性リンパ腫1次治療に対するモスネツズマブ皮下注の評価（MITHIC-FL1）／ASH2024｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhZnFwVngxSTUybWVHdlV3OW9UN05KQ250WlJuN0NEMENIQmpqOWVzLUhrM1lBTTNVWGVmZnpPeThxNkxmN0FqU2hJR2hDVmlpaFAxb2prQm81SHo1SXQw?oc=5)
+
+2026-12-09
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhZnFwVngxSTUybWVHdlV3OW9UN05KQ250WlJuN0NEMENIQmpqOWVzLUhrM1lBTTNVWGVmZnpPeThxNkxmN0FqU2hJR2hDVmlpaFAxb2prQm81SHo1SXQw?oc=5)
+
+---
 
 ### [悪性リンパ腫（濾胞性リンパ腫：FL）患者さん・ご家族対象のインタビュー](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9QZXYwbTBNTzdfSkxINjNpQWJ2dll6VW9wLTFwalVYQ2kwbHpoa0p1T2NETlVlcE80WVdKVlloMVRGczZUSEpfWm53aWtoVDg?oc=5)
 

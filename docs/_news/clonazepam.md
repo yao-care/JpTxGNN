@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Clonazepam に関する健康ニュース。予測適応症 3 件。"
 permalink: /news/clonazepam/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Clonazepam 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Clonazepam に関するニュースは？">
-<strong>Clonazepam</strong> には現在 <strong>18 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
+<strong>Clonazepam</strong> には現在 <strong>19 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/clonazepam/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（18 件）
+## 関連ニュース（19 件）
 
 ### [画像55 / 55＞帰宅すると壁から女子大生が…!!不眠症のサラリーマンと空腹女が足りないものを補いあう奇妙でやさしい物語【作者に聞いた】](https://news.google.com/rss/articles/CBMibkFVX3lxTE01R1hSTWlnWkl3ek1Lb0dLNkNpd2NjT2FqNEJtNkJyMWhFVzAzby1KVS1MNnJxb3ZkdGpIckVCRGgxbEhuLUx2NlNmQ0h5N05TYW13NDROUXJRZWFpcm5yVmJyRVhGZERyUFUzZ3RB?oc=5)
 
@@ -64,6 +64,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">対応：「睡眠障害」→ 予測適応症「不眠症 (insomnia (disease))」（L5）</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxPdE9HclZKSFQ1dlVmeVRyeV9VRi1aa3p4ZXVVZVFFNUVKTkUxUFgyWFdJQjlqeUZ4ellpWDNSTmJzWDFaaHpsUWZlaXZEZHhVblhTWnFWWHZFdGNSRUJia0lOckFqSThqZ21VRkdXcDhSTVNiZjdHdDhFNkRfWlVyUkY0eXR0eEttTTFpRmxtRkNsdw?oc=5)
+
+---
+
+### [睡眠不足で記憶力が低下する仕組み 脳の老廃物排出と睡眠障害の影響 - Dosya Haber](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CUWxOS29ROTM5MmdoclJGTGpQMnlJSS1KQjFVOFE1SEowbktmVjVacnhTMm9tUUZJbG9CcXhXTFlza2t3eWR2TjdrMTJURHpuMGluZmw0UVRRWV9SMWd5S0I5dzA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">睡眠障害</span>
+
+<span class="news-basis">対応：「睡眠障害」→ 予測適応症「不眠症 (insomnia (disease))」（L5）</span>
+
+出典: [Dosya Haber](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CUWxOS29ROTM5MmdoclJGTGpQMnlJSS1KQjFVOFE1SEowbktmVjVacnhTMm9tUUZJbG9CcXhXTFlza2t3eWR2TjdrMTJURHpuMGluZmw0UVRRWV9SMWd5S0I5dzA?oc=5)
 
 ---
 

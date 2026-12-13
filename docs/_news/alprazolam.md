@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ソラナックス０．４ｍｇ錠（選） に関する健康ニュース。予測適応症 2 件。"
 permalink: /news/alprazolam/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # ソラナックス０．４ｍｇ錠（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="ソラナックス０．４ｍｇ錠（選） に関するニュースは？">
-<strong>ソラナックス０．４ｍｇ錠（選）</strong> には現在 <strong>28 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
+<strong>ソラナックス０．４ｍｇ錠（選）</strong> には現在 <strong>29 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/alprazolam/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（28 件）
+## 関連ニュース（29 件）
 
 ### [クローン病・潰瘍性大腸炎・過敏性腸症候群（IBS）の体験談や専門家の声を届ける「お腹とくらすラジオ」をGコミュニティを](https://news.google.com/rss/articles/CBMie0FVX3lxTE5PLVZrdUFEQnlzSWl0aVlRWjZXeFZibklUWEplNk5ybUdJRnJqc3dISWhaZlY2bHpXT08tTkxnUENJZ2gtZy1FY0lzdEFQUG15ZWpYQmtsZS10alVhLXhqU0ktNHM1OFJ2MlppeFJBdWtuUnN2cEM4aHpUQQ?oc=5)
 
@@ -73,6 +73,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">対応：「睡眠障害」→ 予測適応症「不眠症 (insomnia (disease))」（L3）</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxPdE9HclZKSFQ1dlVmeVRyeV9VRi1aa3p4ZXVVZVFFNUVKTkUxUFgyWFdJQjlqeUZ4ellpWDNSTmJzWDFaaHpsUWZlaXZEZHhVblhTWnFWWHZFdGNSRUJia0lOckFqSThqZ21VRkdXcDhSTVNiZjdHdDhFNkRfWlVyUkY0eXR0eEttTTFpRmxtRkNsdw?oc=5)
+
+---
+
+### [睡眠不足で記憶力が低下する仕組み 脳の老廃物排出と睡眠障害の影響 - Dosya Haber](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CUWxOS29ROTM5MmdoclJGTGpQMnlJSS1KQjFVOFE1SEowbktmVjVacnhTMm9tUUZJbG9CcXhXTFlza2t3eWR2TjdrMTJURHpuMGluZmw0UVRRWV9SMWd5S0I5dzA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">睡眠障害</span>
+
+<span class="news-basis">対応：「睡眠障害」→ 予測適応症「不眠症 (insomnia (disease))」（L3）</span>
+
+出典: [Dosya Haber](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CUWxOS29ROTM5MmdoclJGTGpQMnlJSS1KQjFVOFE1SEowbktmVjVacnhTMm9tUUZJbG9CcXhXTFlza2t3eWR2TjdrMTJURHpuMGluZmw0UVRRWV9SMWd5S0I5dzA?oc=5)
 
 ---
 

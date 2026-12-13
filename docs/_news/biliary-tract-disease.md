@@ -3,9 +3,9 @@ layout: default
 title: "胆道疾患 (biliary tract disease) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "胆道疾患 (biliary tract disease) に関する健康ニュース。ニュース 1 件、関連医薬品 2 件。"
+description: "胆道疾患 (biliary tract disease) に関する健康ニュース。ニュース 2 件、関連医薬品 2 件。"
 permalink: /news/biliary-tract-disease/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-13
 ---
 
 # 胆道疾患 (biliary tract disease) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="胆道疾患 (biliary tract disease) に関するニュースは？">
-<strong>胆道疾患 (biliary tract disease)</strong> には現在 <strong>1 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>胆道疾患 (biliary tract disease)</strong> には現在 <strong>2 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 関連ニュース（1 件）
+## 関連ニュース（2 件）
+
+### [国際科学会議「2026年における消化器・肝胆道疾患の最新情報」](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdlJXbWk1dmhDODBtcm5uVkRjSmNyOHNKRVJ3dl9udG1CWlhaYzFIUERJX3lZM1YtN1FoalprZHZUUUx3a2ktQU5NZjN1dW9MMkxFMUNvNVp3R29RZGZxcnZXbF9maU1KcUNHM3JLbk5yX0M2QWoxWFYybUY1QWU3eVVILXhrcnlTWk9KVE5ISDExeXM?oc=5)
+
+2026-12-13
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdlJXbWk1dmhDODBtcm5uVkRjSmNyOHNKRVJ3dl9udG1CWlhaYzFIUERJX3lZM1YtN1FoalprZHZUUUx3a2ktQU5NZjN1dW9MMkxFMUNvNVp3R29RZGZxcnZXbF9maU1KcUNHM3JLbk5yX0M2QWoxWFYybUY1QWU3eVVILXhrcnlTWk9KVE5ISDExeXM?oc=5)
+
+---
 
 ### [消化器疾患および肝胆道疾患に対する革新的な治療法の開発。](https://news.google.com/rss/articles/CBMiggFBVV95cUxOVVJEOThrMS00SktXNEg0ZUo0UDdwLVZJb1hlMlRZOUo4N0NNQUZlNk1KamM1a2NEbVZDMFpRQ3kxR05wV3gwN1ZlSTBVeFpoREVRTmVTNDRzQWtFSUNwQjlwZGljRk9BSFkwVkhtMTdVeGNnWkppVmZJTjI1OG5kQVBB?oc=5)
 

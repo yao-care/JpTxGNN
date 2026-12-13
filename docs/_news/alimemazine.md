@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Alimemazine に関するニュースは？">
-<strong>Alimemazine</strong> には現在 <strong>48 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
+<strong>Alimemazine</strong> には現在 <strong>50 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/alimemazine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（48 件）
+## 関連ニュース（50 件）
 
 ### [【ドラクエモンスターズ4】かぜきりのはねの入手方法と必要数・効果【DQM4】](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBzQlM3UnVqSDNDcll5UGw0ZkZ3WUlPdmcyMVJGZUUwU3BqNmw5LVRKcHUzLUJ3aUZsY0d0ZmZ6ZjZQS3FyRVlGVA?oc=5)
 
@@ -87,6 +87,16 @@ last_modified_at: 2026-12-13
 
 ---
 
+### [薬を塗ってもかゆがる子ども…アトピーではなく「この疾患」を疑うべき](https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xVHZfWkJwcjE3ZlNoZjNpUHhHM2h0blY3aDRJemU4RkZhbmxDQWlIVW5FeS1hNHNyVnB1VC1ZRmlGbEJHZHE3V1loNA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">アトピー</span>
+
+<span class="news-basis">対応：「アトピー」→ 既存の適応症</span>
+
+出典: [매일경제](https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xVHZfWkJwcjE3ZlNoZjNpUHhHM2h0blY3aDRJemU4RkZhbmxDQWlIVW5FeS1hNHNyVnB1VC1ZRmlGbEJHZHE3V1loNA?oc=5)
+
+---
+
 ### [石川・能美市の寺井小で集団かぜ 3年2組は31人中9人が欠席し学級閉鎖に](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rem5kTl8tLThtaUkzcFh3a0FDcTZJUjFTOVFheW9Wa1dRdURQVHpRX3hHNTFmQVA0X1dtMm9Ya3dSUUI3XzZ0b0tKQXhvdHI0bmo3STBrbGd4QQ?oc=5)
 
 2026-12-11 <span class="news-indication-tag">かぜ</span>
@@ -94,6 +104,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
 
 出典: [石川テレビ](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rem5kTl8tLThtaUkzcFh3a0FDcTZJUjFTOVFheW9Wa1dRdURQVHpRX3hHNTFmQVA0X1dtMm9Ya3dSUUI3XzZ0b0tKQXhvdHI0bmo3STBrbGd4QQ?oc=5) · [FNNプライムオンライン](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9yc1FDckNCY1B5T1huUF9XdHdkOVFpdDZXTWlCbnB1MTd6Y2M3OWV6VnRWNk1Da3dXRFZDdzBsS09zNEVrOUNacXpPM2tlQQ?oc=5)
+
+---
+
+### [小児のアトピー性皮膚炎の管理を支援するソリューションへのアクセス。](https://news.google.com/rss/articles/CBMikwFBVV95cUxQU2RVWk1ZMWtFMk40ajVLUl92a1luS1pTUlhlNzRMLTVBRGhGVFg3ZnNVRWRubGxKc2dKTVhEN19aN21UcFppUWlsejRwc29MMEkwV0hJRHJqcmNheGlEcWVvRHdzSGVuSkMzY1BXQnJ0eDFIV2c4R2lDOEdCblJramdtZW1IOUtmTlY1NFJzRW8wNmc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">アトピー性皮膚炎</span>
+
+<span class="news-basis">対応：「アトピー性皮膚炎」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQU2RVWk1ZMWtFMk40ajVLUl92a1luS1pTUlhlNzRMLTVBRGhGVFg3ZnNVRWRubGxKc2dKTVhEN19aN21UcFppUWlsejRwc29MMEkwV0hJRHJqcmNheGlEcWVvRHdzSGVuSkMzY1BXQnJ0eDFIV2c4R2lDOEdCblJramdtZW1IOUtmTlY1NFJzRW8wNmc?oc=5)
 
 ---
 

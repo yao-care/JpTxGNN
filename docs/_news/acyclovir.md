@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ゾビラックス軟膏５％（選） に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # ゾビラックス軟膏５％（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="ゾビラックス軟膏５％（選） に関するニュースは？">
-<strong>ゾビラックス軟膏５％（選）</strong> には現在 <strong>4 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>ゾビラックス軟膏５％（選）</strong> には現在 <strong>5 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -36,13 +36,23 @@ last_modified_at: 2026-12-12
 <li>外陰膣カンジダ症 (vulvovaginal candidiasis)</li>
 <li>papular urticaria</li>
 <li>disease of orbital region</li>
-<li>epidemic keratoconjunctivitis</li>
+<li class="indication-matched">epidemic keratoconjunctivitis<span class="indication-tag">📰 流行性角結膜炎</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（4 件）
+## 関連ニュース（5 件）
+
+### [流行性角結膜炎治療の世界市場（2026年～2032年）、市場規模（外用、内服）・分析レポートを発表](https://news.google.com/rss/articles/CBMiT0FVX3lxTE94NHhTaVdlM1hMR0xMcmxFMlgtZnllM3BvamtYT08wMW5aVGJtQTBwRXo5Qm5QSVBTdDMyd2FWWlVsYmhjcTRzWlVZVm9kYkk?oc=5)
+
+2026-12-12 <span class="news-indication-tag">流行性角結膜炎</span>
+
+<span class="news-basis">対応：「流行性角結膜炎」→ 予測適応症「epidemic keratoconjunctivitis」（L5）</span>
+
+出典: [アットプレス](https://news.google.com/rss/articles/CBMiT0FVX3lxTE94NHhTaVdlM1hMR0xMcmxFMlgtZnllM3BvamtYT08wMW5aVGJtQTBwRXo5Qm5QSVBTdDMyd2FWWlVsYmhjcTRzWlVZVm9kYkk?oc=5)
+
+---
 
 ### [米国の成人約1,800万人が後遺症（ロングCOVID）を抱えている。ノボノルディスクの治療アプローチの出発点：患者の体験談。](https://news.google.com/rss/articles/CBMiggNBVV95cUxQc2J5NzY3TGtUMFV1bmF3Q2w2OGFDZjlTcER2eWpLZFpUaXpiTXFqVGxuS3BCenZKQkdYd1gwYVhMdm44U1B1V0YwYzF6V0xZVVBCMmNCWEtmekpILUxRdDdIUXBLODAwdHd2aHFDYUYxcG9ucHJMWnZieXlLMXJLaF9GQkM2WktNTmxwc1M5QVhNMEM1RFdzYlJPMjFXeks0cDRaWV9Xazl3S2czckVrTkFQc2JpejZVY2tTX0RHcm9ETGxBYWJ6MXRkNVprcFk2TGs0NTB0bFI0SXRWOEtwMUlULXF4dkVjTDBiWFhnQXotQ0s1ZTk2SjdNVFk4cnN3aTVkNWVTRVdBazJQZ3ZpYkFpbEdSaW9IcnRDT1pleUlaSkZ2TnlBVWFWc0FLekJ0M1FWdHBVZEtxZV9Md3UtaHZKYng2NHd0aEdManFCY2VvY0s4blNkNFZNaEpjalRnQzZMd3BKZW5jaGctSWM3bnFCNjNRbmF3TWZZTERoRDE1Zw?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "筋萎縮性側索硬化症 (amyotrophic lateral sclerosis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "筋萎縮性側索硬化症 (amyotrophic lateral sclerosis) に関する健康ニュース。ニュース 1 件、関連医薬品 1 件。"
+description: "筋萎縮性側索硬化症 (amyotrophic lateral sclerosis) に関する健康ニュース。ニュース 2 件、関連医薬品 1 件。"
 permalink: /news/amyotrophic-lateral-sclerosis/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # 筋萎縮性側索硬化症 (amyotrophic lateral sclerosis) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="筋萎縮性側索硬化症 (amyotrophic lateral sclerosis) に関するニュースは？">
-<strong>筋萎縮性側索硬化症 (amyotrophic lateral sclerosis)</strong> には現在 <strong>1 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>筋萎縮性側索硬化症 (amyotrophic lateral sclerosis)</strong> には現在 <strong>2 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-09
 </ul>
 </div>
 
-## 関連ニュース（1 件）
+## 関連ニュース（2 件）
+
+### [筋萎縮性側索硬化症治療薬「KA-2301」 国内P3試験治験計画届提出 アルフレッサ ファーマ](https://news.google.com/rss/articles/CBMi2gJBVV95cUxPcmdBVVY0SE9ENFBiRXJvcmVLQU9oOXpGQXJKX2NmRjB3dDZSTGEwX2VsLVRVeUJuLWhzaThmSC16YU42S25DbFlYOWhNRWt3dmE4NXZObW8tWEZFOG9udUIxcE5QcnFGekJfWGJmQTlseHFrUUpUSWRwdVNwRmtKOWlHWDZKVlhOZVIwSlB2RTVBelFtcFNmUGdrTGFEekxyazVUVVNKczAyamdZUkdNanpDVE9vc1JpcTVpdWYwS20yeHp4Sno0eXFiSkVUM0pGNHg5VWQwTHExQ3dtQWhRS1FTV2VzOElCVllHbWttdS01U3R5U3A1RmFET2VkT3VFX203Rk1GVFBGWjZDakViVllVdmJmZ3owMDl6MVR4UlE2Z0FrN2ZEQmVaTnoyeS02MVhrcjUwNUk0OU9oNFpWOTUyUVVranNtYV83Rm9QbDh5andDZWVyeWtR?oc=5)
+
+2026-12-11
+
+出典: [医薬通信社](https://news.google.com/rss/articles/CBMi2gJBVV95cUxPcmdBVVY0SE9ENFBiRXJvcmVLQU9oOXpGQXJKX2NmRjB3dDZSTGEwX2VsLVRVeUJuLWhzaThmSC16YU42S25DbFlYOWhNRWt3dmE4NXZObW8tWEZFOG9udUIxcE5QcnFGekJfWGJmQTlseHFrUUpUSWRwdVNwRmtKOWlHWDZKVlhOZVIwSlB2RTVBelFtcFNmUGdrTGFEekxyazVUVVNKczAyamdZUkdNanpDVE9vc1JpcTVpdWYwS20yeHp4Sno0eXFiSkVUM0pGNHg5VWQwTHExQ3dtQWhRS1FTV2VzOElCVllHbWttdS01U3R5U3A1RmFET2VkT3VFX203Rk1GVFBGWjZDakViVllVdmJmZ3owMDl6MVR4UlE2Z0FrN2ZEQmVaTnoyeS02MVhrcjUwNUk0OU9oNFpWOTUyUVVranNtYV83Rm9QbDh5andDZWVyeWtR?oc=5)
+
+---
 
 ### [ＶＩＳ—急騰、筋萎縮性側索硬化症(ALS)向け核酸医薬品の事業化方針を決定](https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yNHMtcjluUlRUZWZNWnY3Y1JsUThHSm14TElhVk9GX050dmJKaDhPZlJtZkxjSWtHejBzM1BwNXhHU3ZZNTcyNWlWRURJVXlZd3fSAVJBVV95cUxPMjRzLXI5blJUVGVmTVp2N2NSbFE4R0pteExJYVZPRl9OdHZiSmg4T2ZSbWZMY0lrR3owczNQcDV4R1N2WTU3MjVpVkVESVV5WXd3?oc=5)
 

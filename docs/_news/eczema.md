@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "アトピー性皮膚炎 (eczema) 関連ニュース"
+title: "アトピー (eczema) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "アトピー性皮膚炎 (eczema) に関する健康ニュース。ニュース 5 件、関連医薬品 12 件。"
+description: "アトピー (eczema) に関する健康ニュース。ニュース 7 件、関連医薬品 12 件。"
 permalink: /news/eczema/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
-# アトピー性皮膚炎 (eczema) 関連ニュース
+# アトピー (eczema) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="アトピー性皮膚炎 (eczema) に関するニュースは？">
-<strong>アトピー性皮膚炎 (eczema)</strong> には現在 <strong>5 件</strong>の関連ニュースと 12 件の関連医薬品があります。
+<p class="key-answer" data-question="アトピー (eczema) に関するニュースは？">
+<strong>アトピー (eczema)</strong> には現在 <strong>7 件</strong>の関連ニュースと 12 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「アトピー性皮膚炎」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「アトピー」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -41,7 +41,23 @@ last_modified_at: 2026-12-09
 </ul>
 </div>
 
-## 関連ニュース（5 件）
+## 関連ニュース（7 件）
+
+### [薬を塗ってもかゆがる子ども…アトピーではなく「この疾患」を疑うべき](https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xVHZfWkJwcjE3ZlNoZjNpUHhHM2h0blY3aDRJemU4RkZhbmxDQWlIVW5FeS1hNHNyVnB1VC1ZRmlGbEJHZHE3V1loNA?oc=5)
+
+2026-12-11
+
+出典: [매일경제](https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xVHZfWkJwcjE3ZlNoZjNpUHhHM2h0blY3aDRJemU4RkZhbmxDQWlIVW5FeS1hNHNyVnB1VC1ZRmlGbEJHZHE3V1loNA?oc=5)
+
+---
+
+### [小児のアトピー性皮膚炎の管理を支援するソリューションへのアクセス。](https://news.google.com/rss/articles/CBMikwFBVV95cUxQU2RVWk1ZMWtFMk40ajVLUl92a1luS1pTUlhlNzRMLTVBRGhGVFg3ZnNVRWRubGxKc2dKTVhEN19aN21UcFppUWlsejRwc29MMEkwV0hJRHJqcmNheGlEcWVvRHdzSGVuSkMzY1BXQnJ0eDFIV2c4R2lDOEdCblJramdtZW1IOUtmTlY1NFJzRW8wNmc?oc=5)
+
+2026-12-11
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQU2RVWk1ZMWtFMk40ajVLUl92a1luS1pTUlhlNzRMLTVBRGhGVFg3ZnNVRWRubGxKc2dKTVhEN19aN21UcFppUWlsejRwc29MMEkwV0hJRHJqcmNheGlEcWVvRHdzSGVuSkMzY1BXQnJ0eDFIV2c4R2lDOEdCblJramdtZW1IOUtmTlY1NFJzRW8wNmc?oc=5)
+
+---
 
 ### [国際高麗人参シンポジウムで紅参の抗老化作用やアトピー性皮膚炎緩和効果に関する科学的知見を発表](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mdXFNSFlBWl9VMHFJTlR0RTJpT0ROMV9OQW9vUzkzLXdfajVIeTdDeG85WnhJUlhYZ1BnX0t6OFJOalVKOHZSbjYxYV9FYTFWV3VsSDJLa1J6Vmc?oc=5)
 
