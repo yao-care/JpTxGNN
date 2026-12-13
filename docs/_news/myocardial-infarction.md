@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "心筋梗塞 (myocardial infarction) に関する健康ニュース。ニュース 15 件、関連医薬品 3 件。"
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # 心筋梗塞 (myocardial infarction) 関連ニュース
@@ -42,19 +42,19 @@ last_modified_at: 2026-12-11
 
 ---
 
-### [健康ニュース速報（12月11日）：寒い季節には高血圧による脳卒中のリスクが高まるので注意しましょう。](https://news.google.com/rss/articles/CBMisAFBVV95cUxPbFhLUFBaUzNMTjNJM21sbkNaVjhRYW96WWJQb3oxNlpISjhaSVhzNGpSMDhPX1dwcWdyTUlULUNuUmlaaml4dGNIUF8tUXdlcXF6ZG5nNlk1VndBUm9pNlE0Q05xb3Y3SkdrQ2t2UUZYVXlEYmFwZ29TLVozeV9LVE9KUVQ4WnhLYTNnSEJIdThNM2N3Yk90R192emxpajFrVDlXM2ViOHRGYzU3SGRfcA?oc=5)
-
-2026-12-11
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxPbFhLUFBaUzNMTjNJM21sbkNaVjhRYW96WWJQb3oxNlpISjhaSVhzNGpSMDhPX1dwcWdyTUlULUNuUmlaaml4dGNIUF8tUXdlcXF6ZG5nNlk1VndBUm9pNlE0Q05xb3Y3SkdrQ2t2UUZYVXlEYmFwZ29TLVozeV9LVE9KUVQ4WnhLYTNnSEJIdThNM2N3Yk90R192emxpajFrVDlXM2ViOHRGYzU3SGRfcA?oc=5)
-
----
-
 ### [心血管疾患を予防するために、起床後に避けるべき5つのこと。](https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ1RqUy1GbVVhQmNlUE1kd01jSUlubjRWWlRwdU9lb3NwT2dWbkxEb0JEc2R1ckphQi00Ml9QUmFJZGdaQk1SSzFSS2xFWk5CVkJCYkFCcFdiUGYzLXdpNnYxb0hQZHd0bmVYUXJEc0MxZWEtc1dDNTREcTFfc2FHUEpDbDk?oc=5)
 
 2026-12-08
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ1RqUy1GbVVhQmNlUE1kd01jSUlubjRWWlRwdU9lb3NwT2dWbkxEb0JEc2R1ckphQi00Ml9QUmFJZGdaQk1SSzFSS2xFWk5CVkJCYkFCcFdiUGYzLXdpNnYxb0hQZHd0bmVYUXJEc0MxZWEtc1dDNTREcTFfc2FHUEpDbDk?oc=5)
+
+---
+
+### [その女性は高血圧発作の後、心臓発作を起こした。](https://news.google.com/rss/articles/CBMiggFBVV95cUxOX191X1NUdHFjVWZWSmxhQUFmeVlkclF3U2FUdVA1RjIzZXJJSWRBTEVOQW8zZjJJaW1KSmJhR3dkWGs2MnJnZkxnNC1wWjh0U2ZnSGZycHZKd2owUWlTYkZXeE83UlEzQVpYSy1JT21iYUMtbzBSdTh3dmRUR1hYTFZn?oc=5)
+
+2026-12-07
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiggFBVV95cUxOX191X1NUdHFjVWZWSmxhQUFmeVlkclF3U2FUdVA1RjIzZXJJSWRBTEVOQW8zZjJJaW1KSmJhR3dkWGs2MnJnZkxnNC1wWjh0U2ZnSGZycHZKd2owUWlTYkZXeE83UlEzQVpYSy1JT21iYUMtbzBSdTh3dmRUR1hYTFZn?oc=5)
 
 ---
 

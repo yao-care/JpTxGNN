@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Bevacizumab に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/bevacizumab/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Bevacizumab 関連ニュース
@@ -211,6 +211,36 @@ last_modified_at: 2026-12-12
 <span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
 
 出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYUVOdHZna0VIN1RpVnhsT08xdC1kYmVGa0E1TWhLd00yNkFseEstVXJZd0dqQVZTWXpwb29uRUxKRnRKWVJValg0T0VpeGVZMFhjdEdieXhpekd4Z215dnlETE5sX3hYTW92dEd3a1NkMVhXdThPQ2xnWnlIVW5HUTh6NWdOS3Bk?oc=5)
+
+---
+
+### [乳がん周術期ICI治療の最新情報／日本臨床腫瘍学会｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aV2hva01xbVo0ZUxETzhUNy11VnQtN1U5Uk5zVnB1ekw4MDg2Y0VpdldLcDNsdHM3RmJIN05EZzBtRHU1SFVpRFJiV1J5TkFadVcxUHVCcGszbHVhbUFz?oc=5)
+
+2026-12-09 <span class="news-indication-tag">腫瘍</span> <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aV2hva01xbVo0ZUxETzhUNy11VnQtN1U5Uk5zVnB1ekw4MDg2Y0VpdldLcDNsdHM3RmJIN05EZzBtRHU1SFVpRFJiV1J5TkFadVcxUHVCcGszbHVhbUFz?oc=5)
+
+---
+
+### [難治性乳がん・膵がんに有効なsiRNAの開発に成功／東大医科研｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tRW0ydngwODJUbndpdTVlNGZOaXBpOGlMSWJqRXVuS3dYbHpXZHREZHZxX2VsM3QzbU5yRkdURjBrWGlBVUZKclRHT2lNRnFlanI3SFFvajE5eHFYNElV?oc=5)
+
+2026-12-09 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tRW0ydngwODJUbndpdTVlNGZOaXBpOGlMSWJqRXVuS3dYbHpXZHREZHZxX2VsM3QzbU5yRkdURjBrWGlBVUZKclRHT2lNRnFlanI3SFFvajE5eHFYNElV?oc=5)
+
+---
+
+### [「がんゲノム医療の現状と未来」国際WEBカンファレンス開催／日本乳がん情報ネットワーク｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE94eUEzQ2lfenFQdEpWRlozR0F2WnFwWHZLLXhWbkpXd3VyNm1MdUdWbDJvbTRjR01Edkl1UG5EUmpNN3pwcmxRRTFTTFRic3U1MjNvUm5UbnNNdjZsdDY4?oc=5)
+
+2026-12-09 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE94eUEzQ2lfenFQdEpWRlozR0F2WnFwWHZLLXhWbkpXd3VyNm1MdUdWbDJvbTRjR01Edkl1UG5EUmpNN3pwcmxRRTFTTFRic3U1MjNvUm5UbnNNdjZsdDY4?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ last_modified_at: 2026-12-12
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [AGARA 紀伊民報](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiTGxHZk5VelNWem1lVzc0VnZRV19kZWhWTUpQa2UxYkZxQmxoQTZMZkJHdDdhYkhMdnlvOVJRM0w2U3k4dmlNdC02dXJxdzM3OU5SRHNUdF9mRUREajI4d3dKM0Q?oc=5)
-
----
-
-### [がん患者、特に乳がん患者にとって良いとされる食品トップ10。これらの食品は、患者の食事に取り入れるべきです。](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbjJtX1NfaGxaWG9BRVdJdXE5eU1JSC1kemhRbnd4cWVWT0hhZlZ3ZnUzcUN2Q002Tl9QRUJ4NFhnWFRYN2FRZGF3Rlo5UzhqamhaQy1qcFBybVQzc3BXbUU3SHU0am8wQ0lVa2FKM1VuUnBGWE00TVFTSHVrUkEtNGlsSXBpeS1wZTZxTnpTM2Z6d2MxMmpvTHE4dktRLUxHX0pTdTYzVmdtRm4tVmxraWpRcmM2T1NwRzdLaUthYS1rdw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbjJtX1NfaGxaWG9BRVdJdXE5eU1JSC1kemhRbnd4cWVWT0hhZlZ3ZnUzcUN2Q002Tl9QRUJ4NFhnWFRYN2FRZGF3Rlo5UzhqamhaQy1qcFBybVQzc3BXbUU3SHU0am8wQ0lVa2FKM1VuUnBGWE00TVFTSHVrUkEtNGlsSXBpeS1wZTZxTnpTM2Z6d2MxMmpvTHE4dktRLUxHX0pTdTYzVmdtRm4tVmxraWpRcmM2T1NwRzdLaUthYS1rdw?oc=5)
-
----
-
-### [CDK4/6阻害薬はHR陽性HER2陰性の早期乳癌を「治癒」に近づけるか](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOGdiTktJRk5pOGgxREdGcy1zQlRlaFhqVHl1bldiQk9HdWdQdWtPaE9DVlFzOUJYc3htX2I1WkVLSlFNLTRjSWVxQk5TZ3dOWkYwSG9nUElvT1BHRXNQZHJyc2NRRmoydnZwdFlWLXBZZVRQbTRzalJ0NkN0VXpkaEtueXdWZnBIYXBN?oc=5)
-
-2026-12-01 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
-
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOGdiTktJRk5pOGgxREdGcy1zQlRlaFhqVHl1bldiQk9HdWdQdWtPaE9DVlFzOUJYc3htX2I1WkVLSlFNLTRjSWVxQk5TZ3dOWkYwSG9nUElvT1BHRXNQZHJyc2NRRmoydnZwdFlWLXBZZVRQbTRzalJ0NkN0VXpkaEtueXdWZnBIYXBN?oc=5)
-
----
-
-### [「自分では変えられないのに……」 背が高い女性ほどリスクが高い？ 身長と乳がんの意外な関係](https://news.google.com/rss/articles/CBMifkFVX3lxTE93bDdTeFBCQWJOOV9xdDhyWUdROFluMkhBVS1HQUhVbXB6Q1ZoaV9IazhvREd6Ymt4LWhHSkNsa1AyU3BrejdhRG4yRVZWSFJPLU5EMEl0Q2ZKUF84dHZVZmJLdDJGeEhDUXhXcFBLcFBGeklnR25ad1loeU91Z9IBfkFVX3lxTE93bDdTeFBCQWJOOV9xdDhyWUdROFluMkhBVS1HQUhVbXB6Q1ZoaV9IazhvREd6Ymt4LWhHSkNsa1AyU3BrejdhRG4yRVZWSFJPLU5EMEl0Q2ZKUF84dHZVZmJLdDJGeEhDUXhXcFBLcFBGeklnR25ad1loeU91Zw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMifkFVX3lxTE93bDdTeFBCQWJOOV9xdDhyWUdROFluMkhBVS1HQUhVbXB6Q1ZoaV9IazhvREd6Ymt4LWhHSkNsa1AyU3BrejdhRG4yRVZWSFJPLU5EMEl0Q2ZKUF84dHZVZmJLdDJGeEhDUXhXcFBLcFBGeklnR25ad1loeU91Z9IBfkFVX3lxTE93bDdTeFBCQWJOOV9xdDhyWUdROFluMkhBVS1HQUhVbXB6Q1ZoaV9IazhvREd6Ymt4LWhHSkNsa1AyU3BrejdhRG4yRVZWSFJPLU5EMEl0Q2ZKUF84dHZVZmJLdDJGeEhDUXhXcFBLcFBGeklnR25ad1loeU91Zw?oc=5)
 
 ---
 

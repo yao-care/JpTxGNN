@@ -1,0 +1,52 @@
+---
+layout: default
+title: "動悸 (arrhythmia) 関連ニュース"
+parent: 健康ニュース
+nav_exclude: true
+description: "動悸 (arrhythmia) に関する健康ニュース。ニュース 1 件、関連医薬品 7 件。"
+permalink: /news/arrhythmia/
+last_modified_at: 2026-12-13
+---
+
+# 動悸 (arrhythmia) 関連ニュース
+
+[← ニュース一覧に戻る]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="動悸 (arrhythmia) に関するニュースは？">
+<strong>動悸 (arrhythmia)</strong> には現在 <strong>1 件</strong>の関連ニュースと 7 件の関連医薬品があります。
+</p>
+
+<div class="key-takeaway">
+このページは「動悸」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+</div>
+
+<div class="related-drugs-card">
+<strong>既存の適応症にこの疾患が記載されている医薬品</strong>
+<p>以下の医薬品の既存の適応症の記載にこの疾患が含まれます。これは既存の用途で、予測ではありません：</p>
+<ul>
+<li><a href="{{ '/drugs/amiodarone/' | relative_url }}">Amiodarone</a></li>
+<li><a href="{{ '/drugs/disopyramide/' | relative_url }}">Disopyramide</a></li>
+<li><a href="{{ '/drugs/flecainide/' | relative_url }}">Flecainide</a></li>
+<li><a href="{{ '/drugs/metoprolol/' | relative_url }}">ロプレソール錠４０ｍｇ（選）</a></li>
+<li><a href="{{ '/drugs/propafenone/' | relative_url }}">Propafenone</a></li>
+<li><a href="{{ '/drugs/sotalol/' | relative_url }}">Sotalol</a></li>
+<li><a href="{{ '/drugs/verapamil/' | relative_url }}">ワソラン錠４０ｍｇ（選）</a></li>
+</ul>
+</div>
+
+## 関連ニュース（1 件）
+
+### [「動悸がする」→慌てて買った“薬”を開けたら…… まさかの中身に「動悸が止まらない」「ガチャガチャから出てきた？」（ねとらぼ）](https://news.google.com/rss/articles/CBMif0FVX3lxTE51WmRpVjZBbGdpd0hla1pCLTFjckxuRHdRSENnVGg2ZnFlUGw4OWUyR3VYaGFWMXNhQUZ5NDNMUUt6dDBYS1gwbFVQblJqN3llaDBqNWRFSU5rQzgyVDFYYzI5dUIyalhyNWRIQzYzOTNCTTloRjEyX3JXdXhKN3M?oc=5)
+
+2026-12-12
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE51WmRpVjZBbGdpd0hla1pCLTFjckxuRHdRSENnVGg2ZnFlUGw4OWUyR3VYaGFWMXNhQUZ5NDNMUUt6dDBYS1gwbFVQblJqN3llaDBqNWRFSU5rQzgyVDFYYzI5dUIyalhyNWRIQzYzOTNCTTloRjEyX3JXdXhKN3M?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責事項</strong>: 本ページのニュースはシステムが自動収集したものであり、研究上の参考情報にすぎず、医療アドバイスを構成するものではありません。
+</div>

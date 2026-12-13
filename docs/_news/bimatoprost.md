@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Bimatoprost に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/bimatoprost/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # Bimatoprost 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Bimatoprost に関するニュースは？">
-<strong>Bimatoprost</strong> には現在 <strong>10 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Bimatoprost</strong> には現在 <strong>11 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/bimatoprost/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（10 件）
+## 関連ニュース（11 件）
+
+### [COVID-19患者の脱毛症、特徴が明らかに｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFByNmlSOUZ6cEprdnVHMnAwcnFnRE9xNXF1UzJqTnNYUmVBRGRKZWoyRlBrQTNOaXRuc09wWDNEc0lsTk9xWGxGSkFVNUtyR1dwREZVYVdHczRVQ0Z6ZmJR?oc=5)
+
+2026-12-09 <span class="news-indication-tag">脱毛症</span>
+
+<span class="news-basis">対応：「脱毛症」→ 予測適応症「脱毛症 (alopecia)」（L5）</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFByNmlSOUZ6cEprdnVHMnAwcnFnRE9xNXF1UzJqTnNYUmVBRGRKZWoyRlBrQTNOaXRuc09wWDNEc0lsTk9xWGxGSkFVNUtyR1dwREZVYVdHczRVQ0Z6ZmJR?oc=5)
+
+---
 
 ### [「見えにくい」と感じたときには進行している？ 緑内障を早期に見つけるための検査 (2026年12月4日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BcXdEa2pVQTJPSkdCQ0Z6QjhRNlY2eklESk9OcklyTVNoNzNZYnd6aFZESmROM1ZhRzlxNkxhNm9VcGZENFkzRUJZSTBOM3VzOG1xN3ZkNlZvcmNiY2c?oc=5)
 

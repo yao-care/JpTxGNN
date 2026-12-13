@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ヘモレックス軟膏 に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/hydrocortisone/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # ヘモレックス軟膏 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="ヘモレックス軟膏 に関するニュースは？">
-<strong>ヘモレックス軟膏</strong> には現在 <strong>34 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>ヘモレックス軟膏</strong> には現在 <strong>35 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/hydrocortisone/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（34 件）
+## 関連ニュース（35 件）
 
 ### [「猿岩石が大っ嫌いだった」ドロンズ石本（53）、嫉妬と葛藤で円形脱毛症に…有吉弘行との現在の交流も明かす](https://news.google.com/rss/articles/CBMif0FVX3lxTE9SR2Z2aF9GZDYwWjRaWGN0QXJLMVRJWGQtRXlJSS0yWDR1RmhZMjk3cXNTcm9GRmozTnRPbE85WFhPeF92R3owR3c5bFNhM0xCUGpiRHhEdk5qQU9nOHJSd0dCZzVzQnZ0T3lYTEx5VGpWMHh2cmpzVG1tRXFOLVE?oc=5)
 
@@ -140,6 +140,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
 
 出典: [大阪大学](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HTlRPN3FGVDBJd2lDYjBYdmoxMWlWcFg1bUJ0UzhGRG8wMUFtWks1WW50UFNGN2tnM0FrWkFhc3RoZHJ6SlkzLVdQMGhtTGlmRVJZYmFvX3paV0d2UlBHOUMwTE0wQQ?oc=5)
+
+---
+
+### [古典的ホジキンリンパ腫、リウマチ治療とのジレンマを抱えながら自らの経験をSNSで発信](https://news.google.com/rss/articles/CBMiU0FVX3lxTE56U2xud1ZwbF9YVTRocTVtMlNYYndCSHRLeTFNS1JnVWJwblFaMGZ0SzdPcGo4clp5RzEwbE5HMC1kVExhbVhmLUZhSGt0Qm5Xd0lB?oc=5)
+
+2026-12-08 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">リウマチ</span> <span class="news-indication-tag">ホジキンリンパ腫</span>
+
+<span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE56U2xud1ZwbF9YVTRocTVtMlNYYndCSHRLeTFNS1JnVWJwblFaMGZ0SzdPcGo4clp5RzEwbE5HMC1kVExhbVhmLUZhSGt0Qm5Xd0lB?oc=5)
 
 ---
 

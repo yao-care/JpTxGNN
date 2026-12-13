@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "大腸がん (colonic neoplasm) に関する健康ニュース。ニュース 50 件、関連医薬品 2 件。"
 permalink: /news/colonic-neoplasm/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # 大腸がん (colonic neoplasm) 関連ニュース
@@ -32,6 +32,14 @@ last_modified_at: 2026-12-12
 </div>
 
 ## 関連ニュース（50 件）
+
+### [プレスリリース：その一歩が、いのちと毎日を守る。大腸がん検診の大切さを発信（PR TIMES）](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfQ3RQaDlEV2JCYnJNZndkUkxLRWNYa0xPV0RSVE1SOVJwWkJfTWZIU1ZHTnoyX3NXek4wcC1qVC00dExtQThCTVQ3aE5jZW9zX2VyMkpJSnZjM0lsRl9hRlUyYUN4akdr?oc=5)
+
+2026-12-12
+
+出典: [毎日新聞](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfQ3RQaDlEV2JCYnJNZndkUkxLRWNYa0xPV0RSVE1SOVJwWkJfTWZIU1ZHTnoyX3NXek4wcC1qVC00dExtQThCTVQ3aE5jZW9zX2VyMkpJSnZjM0lsRl9hRlUyYUN4akdr?oc=5)
+
+---
 
 ### [Cartography CEOケビン・パーカー氏、腫瘍学は標的あたり10薬剤で新規標的が不足——Keytrudaが届かない大腸がんの95%を対象にLY6G6Dから着手 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zMnRmWWlBZGxXVmFaT0J0My1DTVlMSUM5OS1GR0tCV0NfQm4zVVZXb1VBRk1HbHVma0ItWklXQU5vNjNVRG8zekp2M2thOHQ5aTFpWG83Rm9Mdw?oc=5)
 
@@ -422,14 +430,6 @@ last_modified_at: 2026-12-12
 2026-11-23
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9PVll4Sjlvd1ZkeHMyNkw5aWhBWGZnTkJJYUNFNXEzRTNsSVR6WHJxSEVLYzdEaWc4S3Q5blVuTFBNb0ZyLWpCVnM3YkI5dUd1anFsN0tiOTg1MVNLQ21FMDg3eE1BN0dhY1VmODJJVWRCeWhnaXBTUllPVzdpeW8?oc=5)
-
----
-
-### [【闘病】子どもの成人まで生きられないのか…痔の受診で『大腸がん』ステージ3b(メディカルドック)](https://news.yahoo.co.jp/articles/07fc80c13d2875de483921f8eabfa4f63517654a?source=rss)
-
-2026-11-23
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/07fc80c13d2875de483921f8eabfa4f63517654a?source=rss)
 
 ---
 

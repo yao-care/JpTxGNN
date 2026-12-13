@@ -1,16 +1,100 @@
 ---
-layout: id_redirect
-permalink: /news/flecainide/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Flecainide 関連ニュース"
+parent: 健康ニュース
 nav_exclude: true
+description: "Flecainide に関する健康ニュース。予測適応症 9 件。"
+permalink: /news/flecainide/
+last_modified_at: 2026-12-13
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/flecainide/">
-<meta http-equiv="refresh" content="0; url=/drugs/flecainide/">
-<script>location="/drugs/flecainide/"</script>
-<a href="/drugs/flecainide/">/drugs/flecainide/</a>
-</html>
+
+# Flecainide 関連ニュース
+
+[← ニュース一覧に戻る]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Flecainide に関するニュースは？">
+<strong>Flecainide</strong> には現在 <strong>1 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+</p>
+
+<div class="key-takeaway">
+このページは Flecainide のAI予測適応症と最新の健康ニュースをまとめたものです。オレンジ色で示された適応症は、最近ニュースで取り上げられたことを示します。
+</div>
+
+<div class="drug-info-card">
+<strong>医薬品情報</strong>
+<ul>
+<li><strong>エビデンスレベル</strong>: L5</li>
+<li><strong>予測適応症（9 件）</strong>:<ul>
+<li>脳卒中 (stroke disorder)</li>
+<li>洞不全症候群 2 型、常染色体優性 (sick sinus syndrome 2, autosomal dominant) (sick sinus syndrome 2, autosomal dominant)</li>
+<li>ABri amyloidosis</li>
+<li>sarcoglycanopathy</li>
+<li>Wildervanck syndrome</li>
+<li>macrocephaly, dysmorphic facies, and psychomotor retardation</li>
+<li>十二指腸閉塞 (duodenal obstruction)</li>
+<li>cerebrovascular disorder</li>
+<li>腎性不適切抗利尿症候群 (nephrogenic syndrome of inappropriate antidiuresis)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/flecainide/' | relative_url }}">医薬品レポート全文を見る →</a></p>
+</div>
+
+## 関連ニュース（1 件）
+
+### [「動悸がする」→慌てて買った“薬”を開けたら…… まさかの中身に「動悸が止まらない」「ガチャガチャから出てきた？」（ねとらぼ）](https://news.google.com/rss/articles/CBMif0FVX3lxTE51WmRpVjZBbGdpd0hla1pCLTFjckxuRHdRSENnVGg2ZnFlUGw4OWUyR3VYaGFWMXNhQUZ5NDNMUUt6dDBYS1gwbFVQblJqN3llaDBqNWRFSU5rQzgyVDFYYzI5dUIyalhyNWRIQzYzOTNCTTloRjEyX3JXdXhKN3M?oc=5)
+
+2026-12-12 <span class="news-indication-tag">動悸</span>
+
+<span class="news-basis">対応：「動悸」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE51WmRpVjZBbGdpd0hla1pCLTFjckxuRHdRSENnVGg2ZnFlUGw4OWUyR3VYaGFWMXNhQUZ5NDNMUUt6dDBYS1gwbFVQblJqN3llaDBqNWRFSU5rQzgyVDFYYzI5dUIyalhyNWRIQzYzOTNCTTloRjEyX3JXdXhKN3M?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責事項</strong>: 本ページのニュースはシステムが自動収集したものであり、研究上の参考情報にすぎず、医療アドバイスを構成するものではありません。
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

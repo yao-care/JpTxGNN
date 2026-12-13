@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Nadifloxacin に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/nadifloxacin/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Nadifloxacin 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Nadifloxacin に関するニュースは？">
-<strong>Nadifloxacin</strong> には現在 <strong>21 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>Nadifloxacin</strong> には現在 <strong>24 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,37 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/nadifloxacin/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（21 件）
+## 関連ニュース（24 件）
+
+### [韓国ニキビ治療薬市場、輸入品の独占崩れ競争激化](https://news.google.com/rss/articles/CBMigAFBVV95cUxQWXFqcW5oWTFJNldyR01XTmRHVjQ3R1R4TldnZXF2VnJWUzI4dXl6RTNJaHBQWXlHemVRekpjbEpqelFVaFdBT055T2kxVjRua2hObEpSYlNkOUJkeEw3bU9ENEw3SFVObXRHUXFLQjRPSHpIenlZQTdGVmRJOGNZQdIBlAFBVV95cUxPMVQ1RzZxbEJmRkNISnF2NzhGc3dDM2l1YTFrQklBN2h6UWNZVmZNckhaNnl2aEN5cHVBM2xURS14M3p1bk9qdks2OXNzeE92em9xci1kWThydU5DWlpMa19tODhtUXV1bGlmWXlGODZUTE1vOFVndGNFb1NXWWQ2ZGV0X3NfTjVxRjNEQjFoUlNWb0Nn?oc=5)
+
+2026-12-12 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
+
+出典: [Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxQWXFqcW5oWTFJNldyR01XTmRHVjQ3R1R4TldnZXF2VnJWUzI4dXl6RTNJaHBQWXlHemVRekpjbEpqelFVaFdBT055T2kxVjRua2hObEpSYlNkOUJkeEw3bU9ENEw3SFVObXRHUXFLQjRPSHpIenlZQTdGVmRJOGNZQdIBlAFBVV95cUxPMVQ1RzZxbEJmRkNISnF2NzhGc3dDM2l1YTFrQklBN2h6UWNZVmZNckhaNnl2aEN5cHVBM2xURS14M3p1bk9qdks2OXNzeE92em9xci1kWThydU5DWlpMa19tODhtUXV1bGlmWXlGODZUTE1vOFVndGNFb1NXWWQ2ZGV0X3NfTjVxRjNEQjFoUlNWb0Nn?oc=5)
+
+---
+
+### [【30代前半の肌悩み】毛穴・ニキビケアの正解を皮膚科医が解説！](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1UTlBHYl91cm5ZYkFmcFY4cVlxSzI2dmFXSDF4WkdvU3N4V1J6cWF5YkVlM0ZzZ3RMMUpBa1BpYk13T29UTGgtTGxlVDFURzQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
+
+出典: [TRILL](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1UTlBHYl91cm5ZYkFmcFY4cVlxSzI2dmFXSDF4WkdvU3N4V1J6cWF5YkVlM0ZzZ3RMMUpBa1BpYk13T29UTGgtTGxlVDFURzQ?oc=5)
+
+---
+
+### [26の州がマラリア撲滅を達成したと認定されている。](https://news.google.com/rss/articles/CBMid0FVX3lxTFBrRU8wXzZRNlotU1djMjFkaDFvNEk1VHl5cFlBVDZJczRDeXM1UGhnbHh5anVieEZtV2xFMWNQYTJQRXVRY21pd2lvMzcxZGVoX25vVTdLVm43WVF0ZDNtdHQ5QW5aMTFIZHRhUHR5QlVtZzhtLXJJ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">マラリア</span>
+
+<span class="news-basis">対応：「マラリア」→ 予測適応症「マラリア (malaria)」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTFBrRU8wXzZRNlotU1djMjFkaDFvNEk1VHl5cFlBVDZJczRDeXM1UGhnbHh5anVieEZtV2xFMWNQYTJQRXVRY21pd2lvMzcxZGVoX25vVTdLVm43WVF0ZDNtdHQ5QW5aMTFIZHRhUHR5QlVtZzhtLXJJ?oc=5)
+
+---
 
 ### [ラムドン省はマラリアの予防と抑制に積極的に取り組んでいる。](https://news.google.com/rss/articles/CBMid0FVX3lxTE1sZHhLR3BQZndRYTVrc0VkaWlQN18zWDJvQW02R0EzZkFnNVpOTUdjNEU5VmNLUmlMYzVJeE1aS0JrNm9FRDU5cFhoc1JQN0dZNnJxaWdtcnRtb3JCNmJuQ01YY29rcUp3dzVZanJjVE00dEZFODJN?oc=5)
 
@@ -81,7 +111,7 @@ last_modified_at: 2026-12-12
 
 <span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
 
-出典: [文春オンライン](https://news.google.com/rss/articles/CBMiS0FVX3lxTE83RmJpWVRXeWZFSEhaZ1U1c0NYT0tmUVpXX3dQOS1QQnVjQWdhNDlLV0R3RTgzT0NrTEJBd255TnBscXI0Q3Z2aF91Yw?oc=5) · [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9kelRPTUx5bnJfR1I2ZU5FUmVCdE12LUFWMF9Ed0djU1F1cm51WUFqVmVlYTZFeUdYa1FJ?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QNTRTLS12M0ViX0dqMVUyOXhDX0RmQTh5emptbHNnZ0ZDUUo0MkdqUk5haEpMSkxGZTBRYUQxeUJrYWJaSXVuVlUyTDdFUEtsNXNHZ2EzazhEQ2RlT19V?oc=5)
+出典: [文春オンライン](https://news.google.com/rss/articles/CBMiS0FVX3lxTE83RmJpWVRXeWZFSEhaZ1U1c0NYT0tmUVpXX3dQOS1QQnVjQWdhNDlLV0R3RTgzT0NrTEJBd255TnBscXI0Q3Z2aF91Yw?oc=5) · [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9kelRPTUx5bnJfR1I2ZU5FUmVCdE12LUFWMF9Ed0djU1F1cm51WUFqVmVlYTZFeUdYa1FJ?oc=5)
 
 ---
 

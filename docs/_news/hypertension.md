@@ -3,9 +3,9 @@ layout: default
 title: "高血圧 (hypertension) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "高血圧 (hypertension) に関する健康ニュース。ニュース 12 件、関連医薬品 21 件。"
+description: "高血圧 (hypertension) に関する健康ニュース。ニュース 13 件、関連医薬品 21 件。"
 permalink: /news/hypertension/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # 高血圧 (hypertension) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="高血圧 (hypertension) に関するニュースは？">
-<strong>高血圧 (hypertension)</strong> には現在 <strong>12 件</strong>の関連ニュースと 21 件の関連医薬品があります。
+<strong>高血圧 (hypertension)</strong> には現在 <strong>13 件</strong>の関連ニュースと 21 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -50,7 +50,7 @@ last_modified_at: 2026-12-11
 </ul>
 </div>
 
-## 関連ニュース（12 件）
+## 関連ニュース（13 件）
 
 ### [健康ニュース速報（12月11日）：寒い季節には高血圧による脳卒中のリスクが高まるので注意しましょう。](https://news.google.com/rss/articles/CBMisAFBVV95cUxPbFhLUFBaUzNMTjNJM21sbkNaVjhRYW96WWJQb3oxNlpISjhaSVhzNGpSMDhPX1dwcWdyTUlULUNuUmlaaml4dGNIUF8tUXdlcXF6ZG5nNlk1VndBUm9pNlE0Q05xb3Y3SkdrQ2t2UUZYVXlEYmFwZ29TLVozeV9LVE9KUVQ4WnhLYTNnSEJIdThNM2N3Yk90R192emxpajFrVDlXM2ViOHRGYzU3SGRfcA?oc=5)
 
@@ -81,6 +81,14 @@ last_modified_at: 2026-12-11
 2026-12-09
 
 出典: [AT PARTNERS](https://news.google.com/rss/articles/CBMicEFVX3lxTE4tTE9KRUt1X1FqYlpFQWpFU2R0bFBrdGN0TkZ2Nk53X1o0VmdLRkMyeWVoYlBCSXo5UERXZnNOMXVKNWhES3RwVXJ3cC1DQVdOWTZGeE9UaUlIMl9ZVVltMHlVeG5DZVRVMktDVDdLanI?oc=5)
+
+---
+
+### [その女性は高血圧発作の後、心臓発作を起こした。](https://news.google.com/rss/articles/CBMiggFBVV95cUxOX191X1NUdHFjVWZWSmxhQUFmeVlkclF3U2FUdVA1RjIzZXJJSWRBTEVOQW8zZjJJaW1KSmJhR3dkWGs2MnJnZkxnNC1wWjh0U2ZnSGZycHZKd2owUWlTYkZXeE83UlEzQVpYSy1JT21iYUMtbzBSdTh3dmRUR1hYTFZn?oc=5)
+
+2026-12-07
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiggFBVV95cUxOX191X1NUdHFjVWZWSmxhQUFmeVlkclF3U2FUdVA1RjIzZXJJSWRBTEVOQW8zZjJJaW1KSmJhR3dkWGs2MnJnZkxnNC1wWjh0U2ZnSGZycHZKd2owUWlTYkZXeE83UlEzQVpYSy1JT21iYUMtbzBSdTh3dmRUR1hYTFZn?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "ハンセン病 (leprosy) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "ハンセン病 (leprosy) に関する健康ニュース。ニュース 7 件、関連医薬品 2 件。"
+description: "ハンセン病 (leprosy) に関する健康ニュース。ニュース 8 件、関連医薬品 2 件。"
 permalink: /news/leprosy/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # ハンセン病 (leprosy) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="ハンセン病 (leprosy) に関するニュースは？">
-<strong>ハンセン病 (leprosy)</strong> には現在 <strong>7 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>ハンセン病 (leprosy)</strong> には現在 <strong>8 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## 関連ニュース（7 件）
+## 関連ニュース（8 件）
 
 ### [台湾のハンセン病療養所で、強制退去に抗う人々を記録「大風之島」](https://news.google.com/rss/articles/CBMiV0FVX3lxTE40WTRoZE9vYlFqMUlMaEdIS25CUXpwX0NmVWZzak5NVUNXTTFrUWJieTZRejBRNE1TTWpsRzRDTnE3cDh3OFNGUzRHWUdtRWhza1h0anNRaw?oc=5)
 
@@ -62,6 +62,14 @@ last_modified_at: 2026-12-12
 2026-12-10
 
 出典: [毎日新聞](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FV2hKYUtibWo2UWJFQmdGWlNWQ0FfdUhyQWgtNHp2YkJCRFdzcWozWjlCVEcwQndXN2lFWkhkMThNZ2NEVFcwYUJFakk4YVdWdlpZeUQxTE5KbXBCMElLbEg3emViWjhV?oc=5)
+
+---
+
+### [森元美代治さん死去、８８歳 ハンセン病訴訟原告で邑久高新良田教室１期生](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWVXFHR1dDVGV2dFFzRmRzQzBpYXEyeVhvNDE4Nlh5ZlFCaEhrUUM4cVpoaldWRU9KdTAtdE83TFRYazZYanV6Q1pCSkdMeGlaY0J6WGlsOXZzU0NvWE1zUVZwQWdBVjQ?oc=5)
+
+2026-12-10
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWVXFHR1dDVGV2dFFzRmRzQzBpYXEyeVhvNDE4Nlh5ZlFCaEhrUUM4cVpoaldWRU9KdTAtdE83TFRYazZYanV6Q1pCSkdMeGlaY0J6WGlsOXZzU0NvWE1zUVZwQWdBVjQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Salbutamol に関する健康ニュース。予測適応症 8 件。"
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Salbutamol 関連ニュース
@@ -219,6 +219,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">対応：「かぜ」→ 予測適応症「風邪 (common cold)」（L5）</span>
 
 出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMiakFVX3lxTE5uSHg0T296UGV1U1lIYzJOYzNCcXhJTklyeEhmRi1QRVU3Z0ZWeFhIYlQxdTBiUl9pcHVDNmhLbURRZkxDUUNsbFFUTUtGOG92QlozeXFub09ZZF9JTTFFajloWHYzRmRiSkE?oc=5)
+
+---
+
+### [『前立腺肥大症』の人が風邪のとき避けたい市販薬は？ “尿が出なくなる”成分に注意 (2026年12月10日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XNktQRF9rbEx4b0RqcnU5ZS1xMFVtRWI1d0hjMTd4Sm1UeTYxVjlOanZoMHpSTXpRUlA2dW92TDJsbFk0WWxubnpKdkNJWWx0N3RwT1YyS0JEOWFoMWc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XNktQRF9rbEx4b0RqcnU5ZS1xMFVtRWI1d0hjMTd4Sm1UeTYxVjlOanZoMHpSTXpRUlA2dW92TDJsbFk0WWxubnpKdkNJWWx0N3RwT1YyS0JEOWFoMWc?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-12
 <span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
 
 出典: [Infoseek](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sbmwzd2dueU1qSGNDZU45UzFqbjRRMFFBNVMxdkxDdkpyajZOT1JEQlBDZndpemVaUk4zRU0wRUk3UndnQ2FYV0QzZ01TSjZBVGJZNUkwN2tNWWZueldEMGpKVVlDeVU?oc=5)
-
----
-
-### [重度の喘息発作により、患者は呼吸不全と敗血症を発症した。](https://news.google.com/rss/articles/CBMingFBVV95cUxPcXA1dHh5OTRZeklleE5WMnFBeHFIYTk3WTJoclc4cm1VYmdIWDJsYzVpOEV6dDVqNVhSQTQ4em9MRFgxZnpaNzZEZnhHaXVHaFFORFpkSTlYMElDb0w5eHhTVHd4NXNhLVZMZFBqMzNkY054aDBjQWxEdkVWYlpTUjdxdnJLMmt4aUVpUFRIYmFPcTZWSnRNdngweXoyQQ?oc=5)
-
-2026-11-21 <span class="news-indication-tag">喘息</span> <span class="news-indication-tag">敗血症</span> <span class="news-indication-tag">呼吸不全</span>
-
-<span class="news-basis">対応：「喘息」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPcXA1dHh5OTRZeklleE5WMnFBeHFIYTk3WTJoclc4cm1VYmdIWDJsYzVpOEV6dDVqNVhSQTQ4em9MRFgxZnpaNzZEZnhHaXVHaFFORFpkSTlYMElDb0w5eHhTVHd4NXNhLVZMZFBqMzNkY054aDBjQWxEdkVWYlpTUjdxdnJLMmt4aUVpUFRIYmFPcTZWSnRNdngweXoyQQ?oc=5)
 
 ---
 

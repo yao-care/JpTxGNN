@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Alimemazine に関する健康ニュース。予測適応症 3 件。"
 permalink: /news/alimemazine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Alimemazine 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Alimemazine に関するニュースは？">
-<strong>Alimemazine</strong> には現在 <strong>47 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
+<strong>Alimemazine</strong> には現在 <strong>48 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/alimemazine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（47 件）
+## 関連ニュース（48 件）
 
 ### [【ドラクエモンスターズ4】かぜきりのはねの入手方法と必要数・効果【DQM4】](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBzQlM3UnVqSDNDcll5UGw0ZkZ3WUlPdmcyMVJGZUUwU3BqNmw5LVRKcHUzLUJ3aUZsY0d0ZmZ6ZjZQS3FyRVlGVA?oc=5)
 
@@ -214,6 +214,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
 
 出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMiakFVX3lxTE5uSHg0T296UGV1U1lIYzJOYzNCcXhJTklyeEhmRi1QRVU3Z0ZWeFhIYlQxdTBiUl9pcHVDNmhLbURRZkxDUUNsbFFUTUtGOG92QlozeXFub09ZZF9JTTFFajloWHYzRmRiSkE?oc=5)
+
+---
+
+### [『前立腺肥大症』の人が風邪のとき避けたい市販薬は？ “尿が出なくなる”成分に注意 (2026年12月10日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XNktQRF9rbEx4b0RqcnU5ZS1xMFVtRWI1d0hjMTd4Sm1UeTYxVjlOanZoMHpSTXpRUlA2dW92TDJsbFk0WWxubnpKdkNJWWx0N3RwT1YyS0JEOWFoMWc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XNktQRF9rbEx4b0RqcnU5ZS1xMFVtRWI1d0hjMTd4Sm1UeTYxVjlOanZoMHpSTXpRUlA2dW92TDJsbFk0WWxubnpKdkNJWWx0N3RwT1YyS0JEOWFoMWc?oc=5)
 
 ---
 

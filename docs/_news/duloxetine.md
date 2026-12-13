@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "サインバルタカプセル３０ｍｇ（選） に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/duloxetine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # サインバルタカプセル３０ｍｇ（選） 関連ニュース
@@ -43,6 +43,26 @@ last_modified_at: 2026-12-12
 </div>
 
 ## 関連ニュース（50 件）
+
+### [週末の「寝だめ」で血糖値が急上昇？ 休日にやりがちな“朝のNG習慣”と正しい過ごし方【糖尿病専門医が解説】 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5YTXBHYjFQdHVpaHVJbjV2Q1VldUpkdVpyWVJjU2pMS0xzcHMxT1ZOWVRwNkdGYVEtUUI2V1FuRnE2T0Ftc2FkQjBOVkkzX2pDMDdpazRnSUxqQl9tanlDbU9FNzlDZFluX0JYbHNR?oc=5)
+
+2026-12-12 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5YTXBHYjFQdHVpaHVJbjV2Q1VldUpkdVpyWVJjU2pMS0xzcHMxT1ZOWVRwNkdGYVEtUUI2V1FuRnE2T0Ftc2FkQjBOVkkzX2pDMDdpazRnSUxqQl9tanlDbU9FNzlDZFluX0JYbHNR?oc=5)
+
+---
+
+### [この順番で食事をすると、血糖値のコントロールに役立つ可能性があります。](https://news.google.com/rss/articles/CBMijwFBVV95cUxNMnpUTWVfQUxIUkxqZjg4TERXOHhZcnpqeUFUeW5NU0NPNDdVbjFfSjY3VUI4MmJaUDFRbG9icnNZVHhSblk2Vkpud3JyQ1pVdUhBVjhMbXd4cWlfblpIT05seVZ4Y1ZvQjNZZ1gwc0h1YkZIV19QTjR4UnpZU2lpb0JuLW9xN1c2M1BHcFI2SQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxNMnpUTWVfQUxIUkxqZjg4TERXOHhZcnpqeUFUeW5NU0NPNDdVbjFfSjY3VUI4MmJaUDFRbG9icnNZVHhSblk2Vkpud3JyQ1pVdUhBVjhMbXd4cWlfblpIT05seVZ4Y1ZvQjNZZ1gwc0h1YkZIV19QTjR4UnpZU2lpb0JuLW9xN1c2M1BHcFI2SQ?oc=5)
+
+---
 
 ### [なぜ血糖値は冬に悪化しがちなのか？ 知っておきたい糖尿病治療の現在地](https://news.google.com/rss/articles/CBMiggFBVV95cUxNcF9DbVg2WFBzbjVuRnctNFFvT0NWMDRWVk1iOUhxbTZZZVJTNnFQc3phRDh1b2ZNOW5MZ2Z4OU85X3c3NkxiOGRWZVpiQ3poWGMyanRiZFFGWnlrenBoX3phQ1RnLVhZU2VsOWpEdnhDd2VhejRlcTY1dTg3SHZjNGFB0gGHAUFVX3lxTE1RWlF3dHV3X2tpQmU3UXBsOE1aRUxLQjh0bEstOFJka0JYbkRLWjFkVFRZdW1ZbnNyY3BJdXRFcS11MmY2dTRoNjNxLTMtV2FsVkdWalVtZmdZZjZOSnk5ZG5hSHRuUU5tZVR3MFNsbnBjZGVaSjdaNi1WOFlYcWFnejZoR08xOA?oc=5)
 
@@ -521,26 +541,6 @@ last_modified_at: 2026-12-12
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [m3.com](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FSlJDNVpYaEFWY2RDQXBpR0F0cTQtTmliSm9LNkkwdkxqUm9yY2pSVW9xS0RTZDNpeWFia2h4eEhWU180TVhlc3psX0lIQlFLSlE?oc=5)
-
----
-
-### [レモン果汁や酢で～血糖値の急上昇を抑制（同志社大生命医科学部　八木雅之博士）～](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBtelNJc1cyTmFKS1cxdHZ1Y3k2OGJETmwxRzdKR1NNbnF5R21BdHZGN3NhaF8xMElzVTJIbzZtNGJ1RHRKdm41a004UULSAVJBVV95cUxQcVJyR1Y1VC01UnlvT1UyakwzcXp6TUlnX2h0ZE5tZ0l4RXNrZlA2b0ZxaFNCcTAtYVIxTUI2OGJvcUFUN3R6ZFZxZDJCWGJWZnNR?oc=5)
-
-2026-11-19 <span class="news-indication-tag">認知症</span> <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">心筋梗塞</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [時事メディカル](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBtelNJc1cyTmFKS1cxdHZ1Y3k2OGJETmwxRzdKR1NNbnF5R21BdHZGN3NhaF8xMElzVTJIbzZtNGJ1RHRKdm41a004UULSAVJBVV95cUxQcVJyR1Y1VC01UnlvT1UyakwzcXp6TUlnX2h0ZE5tZ0l4RXNrZlA2b0ZxaFNCcTAtYVIxTUI2OGJvcUFUN3R6ZFZxZDJCWGJWZnNR?oc=5)
-
----
-
-### [2型糖尿病患者の厳格な降圧が主要心血管イベントを抑制せず ブラジル・OPTIMAL-DIABETES試験](https://news.google.com/rss/articles/CBMia0FVX3lxTE5XeFJYUF92Y0t1aDFDRUhTVXpLamlFTUY0dW5VZm5WUGtncG9BeVltZEFqVG12YV9odFdCM2hiSTV4WlBtOXF2OURTN2RuX3k3UjhKR1o4NTA5VG8wcHpjRERvVGRwaXBTQlhR?oc=5)
-
-2026-11-19 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">2型糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [糖尿病リソースガイド](https://news.google.com/rss/articles/CBMia0FVX3lxTE5XeFJYUF92Y0t1aDFDRUhTVXpLamlFTUY0dW5VZm5WUGtncG9BeVltZEFqVG12YV9odFdCM2hiSTV4WlBtOXF2OURTN2RuX3k3UjhKR1o4NTA5VG8wcHpjRERvVGRwaXBTQlhR?oc=5)
 
 ---
 

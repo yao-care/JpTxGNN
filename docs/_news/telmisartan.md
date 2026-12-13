@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ミカムロ配合錠ＢＰ（選） に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # ミカムロ配合錠ＢＰ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="ミカムロ配合錠ＢＰ（選） に関するニュースは？">
-<strong>ミカムロ配合錠ＢＰ（選）</strong> には現在 <strong>13 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>ミカムロ配合錠ＢＰ（選）</strong> には現在 <strong>14 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,11 +41,11 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/telmisartan/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（13 件）
+## 関連ニュース（14 件）
 
 ### [健康ニュース速報（12月11日）：寒い季節には高血圧による脳卒中のリスクが高まるので注意しましょう。](https://news.google.com/rss/articles/CBMisAFBVV95cUxPbFhLUFBaUzNMTjNJM21sbkNaVjhRYW96WWJQb3oxNlpISjhaSVhzNGpSMDhPX1dwcWdyTUlULUNuUmlaaml4dGNIUF8tUXdlcXF6ZG5nNlk1VndBUm9pNlE0Q05xb3Y3SkdrQ2t2UUZYVXlEYmFwZ29TLVozeV9LVE9KUVQ4WnhLYTNnSEJIdThNM2N3Yk90R192emxpajFrVDlXM2ViOHRGYzU3SGRfcA?oc=5)
 
-2026-12-11 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">心筋梗塞</span>
+2026-12-11 <span class="news-indication-tag">高血圧</span>
 
 <span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
 
@@ -80,6 +80,16 @@ last_modified_at: 2026-12-11
 <span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
 
 出典: [AT PARTNERS](https://news.google.com/rss/articles/CBMicEFVX3lxTE4tTE9KRUt1X1FqYlpFQWpFU2R0bFBrdGN0TkZ2Nk53X1o0VmdLRkMyeWVoYlBCSXo5UERXZnNOMXVKNWhES3RwVXJ3cC1DQVdOWTZGeE9UaUlIMl9ZVVltMHlVeG5DZVRVMktDVDdLanI?oc=5)
+
+---
+
+### [その女性は高血圧発作の後、心臓発作を起こした。](https://news.google.com/rss/articles/CBMiggFBVV95cUxOX191X1NUdHFjVWZWSmxhQUFmeVlkclF3U2FUdVA1RjIzZXJJSWRBTEVOQW8zZjJJaW1KSmJhR3dkWGs2MnJnZkxnNC1wWjh0U2ZnSGZycHZKd2owUWlTYkZXeE83UlEzQVpYSy1JT21iYUMtbzBSdTh3dmRUR1hYTFZn?oc=5)
+
+2026-12-07 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">心臓発作</span>
+
+<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiggFBVV95cUxOX191X1NUdHFjVWZWSmxhQUFmeVlkclF3U2FUdVA1RjIzZXJJSWRBTEVOQW8zZjJJaW1KSmJhR3dkWGs2MnJnZkxnNC1wWjh0U2ZnSGZycHZKd2owUWlTYkZXeE83UlEzQVpYSy1JT21iYUMtbzBSdTh3dmRUR1hYTFZn?oc=5)
 
 ---
 

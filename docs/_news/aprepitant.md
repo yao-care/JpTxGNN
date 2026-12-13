@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Aprepitant に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/aprepitant/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Aprepitant 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Aprepitant に関するニュースは？">
-<strong>Aprepitant</strong> には現在 <strong>7 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Aprepitant</strong> には現在 <strong>8 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/aprepitant/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（7 件）
+## 関連ニュース（8 件）
 
 ### [台湾のハンセン病療養所で、強制退去に抗う人々を記録「大風之島」](https://news.google.com/rss/articles/CBMiV0FVX3lxTE40WTRoZE9vYlFqMUlMaEdIS25CUXpwX0NmVWZzak5NVUNXTTFrUWJieTZRejBRNE1TTWpsRzRDTnE3cDh3OFNGUzRHWUdtRWhza1h0anNRaw?oc=5)
 
@@ -81,6 +81,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">対応：「ハンセン病」→ 予測適応症「leprosy」（L5）</span>
 
 出典: [毎日新聞](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FV2hKYUtibWo2UWJFQmdGWlNWQ0FfdUhyQWgtNHp2YkJCRFdzcWozWjlCVEcwQndXN2lFWkhkMThNZ2NEVFcwYUJFakk4YVdWdlpZeUQxTE5KbXBCMElLbEg3emViWjhV?oc=5)
+
+---
+
+### [森元美代治さん死去、８８歳 ハンセン病訴訟原告で邑久高新良田教室１期生](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWVXFHR1dDVGV2dFFzRmRzQzBpYXEyeVhvNDE4Nlh5ZlFCaEhrUUM4cVpoaldWRU9KdTAtdE83TFRYazZYanV6Q1pCSkdMeGlaY0J6WGlsOXZzU0NvWE1zUVZwQWdBVjQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">ハンセン病</span>
+
+<span class="news-basis">対応：「ハンセン病」→ 予測適応症「leprosy」（L5）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWVXFHR1dDVGV2dFFzRmRzQzBpYXEyeVhvNDE4Nlh5ZlFCaEhrUUM4cVpoaldWRU9KdTAtdE83TFRYazZYanV6Q1pCSkdMeGlaY0J6WGlsOXZzU0NvWE1zUVZwQWdBVjQ?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "関節リウマチ (rheumatoid arthritis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "関節リウマチ (rheumatoid arthritis) に関する健康ニュース。ニュース 26 件、関連医薬品 36 件。"
+description: "関節リウマチ (rheumatoid arthritis) に関する健康ニュース。ニュース 27 件、関連医薬品 36 件。"
 permalink: /news/rheumatoid-arthritis/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # 関節リウマチ (rheumatoid arthritis) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="関節リウマチ (rheumatoid arthritis) に関するニュースは？">
-<strong>関節リウマチ (rheumatoid arthritis)</strong> には現在 <strong>26 件</strong>の関連ニュースと 36 件の関連医薬品があります。
+<strong>関節リウマチ (rheumatoid arthritis)</strong> には現在 <strong>27 件</strong>の関連ニュースと 36 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -72,7 +72,7 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## 関連ニュース（26 件）
+## 関連ニュース（27 件）
 
 ### [【闘病】運動会で走れず「ズル休み」と言われた… 幼少期からの不調は『悪性関節リウマチ』](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRbGZ1WXVaeXB0UWYtSFc4ZWVMUEFaSy1meHAxZ2Y4aFc0clJhTHRKYk1ZMklIV2U1ejcyNkZXb0w0WTlxeEhHMjA2U1BOSmdoR3o2dmNzR0c1MndpaU1F?oc=5)
 
@@ -143,6 +143,14 @@ last_modified_at: 2026-12-12
 2026-12-09
 
 出典: [大阪大学](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HTlRPN3FGVDBJd2lDYjBYdmoxMWlWcFg1bUJ0UzhGRG8wMUFtWks1WW50UFNGN2tnM0FrWkFhc3RoZHJ6SlkzLVdQMGhtTGlmRVJZYmFvX3paV0d2UlBHOUMwTE0wQQ?oc=5)
+
+---
+
+### [古典的ホジキンリンパ腫、リウマチ治療とのジレンマを抱えながら自らの経験をSNSで発信](https://news.google.com/rss/articles/CBMiU0FVX3lxTE56U2xud1ZwbF9YVTRocTVtMlNYYndCSHRLeTFNS1JnVWJwblFaMGZ0SzdPcGo4clp5RzEwbE5HMC1kVExhbVhmLUZhSGt0Qm5Xd0lB?oc=5)
+
+2026-12-08
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE56U2xud1ZwbF9YVTRocTVtMlNYYndCSHRLeTFNS1JnVWJwblFaMGZ0SzdPcGo4clp5RzEwbE5HMC1kVExhbVhmLUZhSGt0Qm5Xd0lB?oc=5)
 
 ---
 

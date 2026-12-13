@@ -3,9 +3,9 @@ layout: default
 title: "ニキビ (acne) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "ニキビ (acne) に関する健康ニュース。ニュース 6 件、関連医薬品 9 件。"
+description: "ニキビ (acne) に関する健康ニュース。ニュース 8 件、関連医薬品 9 件。"
 permalink: /news/acne/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # ニキビ (acne) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="ニキビ (acne) に関するニュースは？">
-<strong>ニキビ (acne)</strong> には現在 <strong>6 件</strong>の関連ニュースと 9 件の関連医薬品があります。
+<strong>ニキビ (acne)</strong> には現在 <strong>8 件</strong>の関連ニュースと 9 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,23 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## 関連ニュース（6 件）
+## 関連ニュース（8 件）
+
+### [韓国ニキビ治療薬市場、輸入品の独占崩れ競争激化](https://news.google.com/rss/articles/CBMigAFBVV95cUxQWXFqcW5oWTFJNldyR01XTmRHVjQ3R1R4TldnZXF2VnJWUzI4dXl6RTNJaHBQWXlHemVRekpjbEpqelFVaFdBT055T2kxVjRua2hObEpSYlNkOUJkeEw3bU9ENEw3SFVObXRHUXFLQjRPSHpIenlZQTdGVmRJOGNZQdIBlAFBVV95cUxPMVQ1RzZxbEJmRkNISnF2NzhGc3dDM2l1YTFrQklBN2h6UWNZVmZNckhaNnl2aEN5cHVBM2xURS14M3p1bk9qdks2OXNzeE92em9xci1kWThydU5DWlpMa19tODhtUXV1bGlmWXlGODZUTE1vOFVndGNFb1NXWWQ2ZGV0X3NfTjVxRjNEQjFoUlNWb0Nn?oc=5)
+
+2026-12-12
+
+出典: [Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxQWXFqcW5oWTFJNldyR01XTmRHVjQ3R1R4TldnZXF2VnJWUzI4dXl6RTNJaHBQWXlHemVRekpjbEpqelFVaFdBT055T2kxVjRua2hObEpSYlNkOUJkeEw3bU9ENEw3SFVObXRHUXFLQjRPSHpIenlZQTdGVmRJOGNZQdIBlAFBVV95cUxPMVQ1RzZxbEJmRkNISnF2NzhGc3dDM2l1YTFrQklBN2h6UWNZVmZNckhaNnl2aEN5cHVBM2xURS14M3p1bk9qdks2OXNzeE92em9xci1kWThydU5DWlpMa19tODhtUXV1bGlmWXlGODZUTE1vOFVndGNFb1NXWWQ2ZGV0X3NfTjVxRjNEQjFoUlNWb0Nn?oc=5)
+
+---
+
+### [【30代前半の肌悩み】毛穴・ニキビケアの正解を皮膚科医が解説！](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1UTlBHYl91cm5ZYkFmcFY4cVlxSzI2dmFXSDF4WkdvU3N4V1J6cWF5YkVlM0ZzZ3RMMUpBa1BpYk13T29UTGgtTGxlVDFURzQ?oc=5)
+
+2026-12-12
+
+出典: [TRILL](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1UTlBHYl91cm5ZYkFmcFY4cVlxSzI2dmFXSDF4WkdvU3N4V1J6cWF5YkVlM0ZzZ3RMMUpBa1BpYk13T29UTGgtTGxlVDFURzQ?oc=5)
+
+---
 
 ### [【30代前半の肌悩み】毛穴・ニキビケアの正解を皮膚科医が解説！](https://news.google.com/rss/articles/CBMiekFVX3lxTE1fb2NpNG9FTmt1d1ZpbVRIUDU2LS1LNWZ0d3RfZU5YdUFKUl9kdU9RbGEyeGRXejRXUXJtaFdfWE1DTEpPYnd4TFFlMnBIMmh1SEN6aEJEX3R6YjdNcmpxS19ncjgxSTN1amZuUnk0YnV0azJZTng3dHNn0gF_QVVfeXFMTUwwNFBuNVZ3WUc0Z2c4cjZTQThmc1d1R2RoakRGd1dDbi1fVmhYQXRyX1IwM29GbjRvUTNicWhkUWlsV2pjVmFESzhlbTZBeWQ3cEF0RElVWUZCaC1lekRobm5OLTdMclptRW9RWkY1Yk1iRk1ETm0wbk9OUzRWdw?oc=5)
 
@@ -74,7 +90,7 @@ last_modified_at: 2026-12-12
 
 2026-12-11
 
-出典: [文春オンライン](https://news.google.com/rss/articles/CBMiS0FVX3lxTE83RmJpWVRXeWZFSEhaZ1U1c0NYT0tmUVpXX3dQOS1QQnVjQWdhNDlLV0R3RTgzT0NrTEJBd255TnBscXI0Q3Z2aF91Yw?oc=5) · [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9kelRPTUx5bnJfR1I2ZU5FUmVCdE12LUFWMF9Ed0djU1F1cm51WUFqVmVlYTZFeUdYa1FJ?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QNTRTLS12M0ViX0dqMVUyOXhDX0RmQTh5emptbHNnZ0ZDUUo0MkdqUk5haEpMSkxGZTBRYUQxeUJrYWJaSXVuVlUyTDdFUEtsNXNHZ2EzazhEQ2RlT19V?oc=5)
+出典: [文春オンライン](https://news.google.com/rss/articles/CBMiS0FVX3lxTE83RmJpWVRXeWZFSEhaZ1U1c0NYT0tmUVpXX3dQOS1QQnVjQWdhNDlLV0R3RTgzT0NrTEJBd255TnBscXI0Q3Z2aF91Yw?oc=5) · [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9kelRPTUx5bnJfR1I2ZU5FUmVCdE12LUFWMF9Ed0djU1F1cm51WUFqVmVlYTZFeUdYa1FJ?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "マラリア (malaria) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "マラリア (malaria) に関する健康ニュース。ニュース 15 件、関連医薬品 2 件。"
+description: "マラリア (malaria) に関する健康ニュース。ニュース 16 件、関連医薬品 2 件。"
 permalink: /news/malaria/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # マラリア (malaria) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="マラリア (malaria) に関するニュースは？">
-<strong>マラリア (malaria)</strong> には現在 <strong>15 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>マラリア (malaria)</strong> には現在 <strong>16 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## 関連ニュース（15 件）
+## 関連ニュース（16 件）
+
+### [26の州がマラリア撲滅を達成したと認定されている。](https://news.google.com/rss/articles/CBMid0FVX3lxTFBrRU8wXzZRNlotU1djMjFkaDFvNEk1VHl5cFlBVDZJczRDeXM1UGhnbHh5anVieEZtV2xFMWNQYTJQRXVRY21pd2lvMzcxZGVoX25vVTdLVm43WVF0ZDNtdHQ5QW5aMTFIZHRhUHR5QlVtZzhtLXJJ?oc=5)
+
+2026-12-12
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTFBrRU8wXzZRNlotU1djMjFkaDFvNEk1VHl5cFlBVDZJczRDeXM1UGhnbHh5anVieEZtV2xFMWNQYTJQRXVRY21pd2lvMzcxZGVoX25vVTdLVm43WVF0ZDNtdHQ5QW5aMTFIZHRhUHR5QlVtZzhtLXJJ?oc=5)
+
+---
 
 ### [ラムドン省はマラリアの予防と抑制に積極的に取り組んでいる。](https://news.google.com/rss/articles/CBMid0FVX3lxTE1sZHhLR3BQZndRYTVrc0VkaWlQN18zWDJvQW02R0EzZkFnNVpOTUdjNEU5VmNLUmlMYzVJeE1aS0JrNm9FRDU5cFhoc1JQN0dZNnJxaWdtcnRtb3JCNmJuQ01YY29rcUp3dzVZanJjVE00dEZFODJN?oc=5)
 

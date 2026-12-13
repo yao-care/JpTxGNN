@@ -3,9 +3,9 @@ layout: default
 title: "クインケ浮腫 (angioedema) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "クインケ浮腫 (angioedema) に関する健康ニュース。ニュース 1 件、関連医薬品 1 件。"
+description: "クインケ浮腫 (angioedema) に関する健康ニュース。ニュース 2 件、関連医薬品 1 件。"
 permalink: /news/angioedema/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-13
 ---
 
 # クインケ浮腫 (angioedema) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="クインケ浮腫 (angioedema) に関するニュースは？">
-<strong>クインケ浮腫 (angioedema)</strong> には現在 <strong>1 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>クインケ浮腫 (angioedema)</strong> には現在 <strong>2 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 関連ニュース（1 件）
+## 関連ニュース（2 件）
+
+### [顔が別人のように腫れる「クインケ浮腫」とは？ 熊切あさ美・しなこも苦しんだ症状の特徴と、絶対に見逃してはいけない危険なサイン（4ページ目）](https://news.google.com/rss/articles/CBMiWEFVX3lxTFAxM0xCWUk1V2tRUzlBV1g4Sm5oV1hlRGtwa0hwZnh6VFhPXzctaWVQcEE4dG9UcnAzMW1SeGxfT2NHOE9XSU9yN3lvYmo2ODI4cGlXU1FiMlc?oc=5)
+
+2026-12-12
+
+出典: [週刊女性PRIME](https://news.google.com/rss/articles/CBMiWEFVX3lxTFAxM0xCWUk1V2tRUzlBV1g4Sm5oV1hlRGtwa0hwZnh6VFhPXzctaWVQcEE4dG9UcnAzMW1SeGxfT2NHOE9XSU9yN3lvYmo2ODI4cGlXU1FiMlc?oc=5)
+
+---
 
 ### [「腫れ過ぎて心配」24歳誕生日にクインケ浮腫発症…〝瞼パンパン〟アイドル唐仁原伶に「さすがに可哀想すぎる」「少し休んでのサインかも」いたわる声 - 西スポWEB OTTO!](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1PR05Ka1FpR2gyaUtRUG5RUV9VdUd0NnU3UW1ZQWJRaExmTU92NExNWW9la3M4T1pUcnhjaEJ2alNLaktSWS1jQk4weFo1cXoxQlNMSzhuOUphbUtManBz?oc=5)
 
