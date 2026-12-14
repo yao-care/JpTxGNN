@@ -3,9 +3,9 @@ layout: default
 title: "血栓 (thrombosis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "血栓 (thrombosis) に関する健康ニュース。ニュース 3 件、関連医薬品 3 件。"
+description: "血栓 (thrombosis) に関する健康ニュース。ニュース 4 件、関連医薬品 3 件。"
 permalink: /news/thrombosis/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # 血栓 (thrombosis) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="血栓 (thrombosis) に関するニュースは？">
-<strong>血栓 (thrombosis)</strong> には現在 <strong>3 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>血栓 (thrombosis)</strong> には現在 <strong>4 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 関連ニュース（3 件）
+## 関連ニュース（4 件）
+
+### [【闘病】夏バテだと思っていた吐き気と体重8kg減…18歳で難病『バッド・キアリ症候群』(メディカルドック)](https://news.yahoo.co.jp/articles/3bca0a0f70d7a30f47990329e6091669f2c4b7fe?source=rss)
+
+2026-12-13
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/3bca0a0f70d7a30f47990329e6091669f2c4b7fe?source=rss)
+
+---
 
 ### [シングルセル解析により、慢性血栓塞栓性肺高血圧症の血栓が器質化し残存する仕組みを明らかに | 神戸大学ニュースサイト - Kobe University](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nWGlrdTNxeEJCaWFqU2pWU0wzZGg5RXJ2NnNJamhJYVAxTFozSUwwSERaS3dhRWRpVUw2TlFIQURlN0pUV2ItdDZIR19Ra0RkZ2lHYkRTWm5nTWs4czJtdzQ3MGNCWnc?oc=5)
 

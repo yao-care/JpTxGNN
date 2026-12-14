@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "サインバルタカプセル３０ｍｇ（選） に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/duloxetine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # サインバルタカプセル３０ｍｇ（選） 関連ニュース
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-13
 </div>
 
 ## 関連ニュース（50 件）
+
+### [糖尿病のサインは「手」に表れる!? 見逃してはいけない『4つのサイン』と、初期段階で発見する“裏ワザ”(メディカルドック)](https://news.yahoo.co.jp/articles/0d648b864de15525ac84e369262a1caa97d73c69?source=rss)
+
+2026-12-14 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/0d648b864de15525ac84e369262a1caa97d73c69?source=rss)
+
+---
 
 ### [「運動習慣」は速歩きだけでいい？2型糖尿病の人が組み合わせたい“もう一つの運動” (2026年12月13日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nempGWU9BSzJpMmZwbFJvMXZUVE5NVnJHWllLSFdFN29Ibm9udGRRVDUtSGFXclc0ZVVQaG9GVmU2bUVFYzZieWtNRGxBWUhEV213cEs1Z3NzSGxTM0E?oc=5)
 
@@ -201,6 +211,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/139db2f3c7d6dd1cebe20da4920971b552ca28ee?source=rss)
+
+---
+
+### [妊娠糖尿病歴あり、心血管・脳血管疾患リスクが45％増／BMJ｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE85SG1WUmcxS0NraFkzU0xaUlNHSGpoRDFQVjBWVVJpUDJhM2huTThDZVhETzdUZlBjanhNVHZGRW9kYUtPOF9MTmdKMktYd3NFR2QxWjRsaWE4LTVRU093?oc=5)
+
+2026-12-09 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">脳血管疾患</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE85SG1WUmcxS0NraFkzU0xaUlNHSGpoRDFQVjBWVVJpUDJhM2huTThDZVhETzdUZlBjanhNVHZGRW9kYUtPOF9MTmdKMktYd3NFR2QxWjRsaWE4LTVRU093?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4weFRBX3NSUXpqTU5iX1owc0lmd2VEVVhLQlg0Sk9CaE5WMTNPOFZOSm9EWWNMWk94U3pETXZxY2hscUthY3ZRRTJLZ2dJT3Y5Mm9pS2tlVkFKczVWNDZj?oc=5)
-
----
-
-### [【最新研究】糖尿病の人が血圧を厳しく下げても「認知症」は減らず “脳の小さな傷み”と高血圧のリスクを医師が解説](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JaTNHQ3FaTzV5Ql8tazlYTkVyMHlXb1gwWlpKQTN1blhGTEJsdUtxbDVZQUJ2bTV0MGxSLVVYUGtZNXlZWUZhMWw1eVU3TjNzbXpiamZqRmJUaWdsNmc?oc=5)
-
-2026-11-28 <span class="news-indication-tag">認知症</span> <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JaTNHQ3FaTzV5Ql8tazlYTkVyMHlXb1gwWlpKQTN1blhGTEJsdUtxbDVZQUJ2bTV0MGxSLVVYUGtZNXlZWUZhMWw1eVU3TjNzbXpiamZqRmJUaWdsNmc?oc=5)
-
----
-
-### [重度のうつ病を公表 はらぺこツインズ 姉のかこ(35)「頭が死ぬほど痛い」病気が悪化](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RRHowY3Y1ZXRzanJldjIzU2RpRGxMcW1ELXUxazY2d05IMk5YOFdodVVKUTR5RmVYRjhBc3c5ODlTa3lPX1JNcXZTQnJ2U0piR1ZBcjRnZ2xqZUlz?oc=5)
-
-2026-11-27 <span class="news-indication-tag">うつ病</span>
-
-<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
-
-出典: [ABEMA](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RRHowY3Y1ZXRzanJldjIzU2RpRGxMcW1ELXUxazY2d05IMk5YOFdodVVKUTR5RmVYRjhBc3c5ODlTa3lPX1JNcXZTQnJ2U0piR1ZBcjRnZ2xqZUlz?oc=5)
 
 ---
 

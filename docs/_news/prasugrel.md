@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "プラスグレル錠５ｍｇ「ＤＳＥＰ」 に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/prasugrel/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # プラスグレル錠５ｍｇ「ＤＳＥＰ」 関連ニュース
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-13
 </div>
 
 ## 関連ニュース（50 件）
+
+### [脳卒中患者5人に1人「1年以内に死亡」…心筋梗塞は10年で23％増](https://news.google.com/rss/articles/CBMijgFBVV95cUxOWnVjUzlaTUlOcnAwTXRpSFdZZEhDVXNGVHd1LTVBZXR2QjBmYVplZktiWjZqWTFvQnBuUW5QR2dwMkFFZHZqOUw4MGRSZGwtVW5VQkhlcGJPbHFTX2t5Zk55cFFIdnZOcUJoQzYyMjNUNW92eUhPRXowMnNfbVpQRGFTQUtzVUNIRDhtSUtn?oc=5)
+
+2026-12-14 <span class="news-indication-tag">心筋梗塞</span>
+
+<span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
+
+出典: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxOWnVjUzlaTUlOcnAwTXRpSFdZZEhDVXNGVHd1LTVBZXR2QjBmYVplZktiWjZqWTFvQnBuUW5QR2dwMkFFZHZqOUw4MGRSZGwtVW5VQkhlcGJPbHFTX2t5Zk55cFFIdnZOcUJoQzYyMjNUNW92eUhPRXowMnNfbVpQRGFTQUtzVUNIRDhtSUtn?oc=5)
+
+---
 
 ### [「バカの壁」がベストセラー、愛猫との別れ、心筋梗塞、肺がんで闘病...89歳・養老孟司さんの近影に「先生お元気そうで安心しました」「笑顔がチャーミング」 (西スポWEB OTTO!)](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVzhPWk05V3Z4OEJ5dDdFNmlUY0ZfaWp0YThpbE93UGNLUmRGWjZrRFROYVhJeHJhbGd5YXN3SHVFNWdPU2JCNDZNb3VuVDFIaGQ2T3BFRW1nZmZ5TUpSVjFIRVo2bTFzOVdid0ZjYllRbThVM0NoZUk3V3ItUjZVRGIzbVlWeEVBU25KNkhR?oc=5)
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
 
 出典: [時事メディカル](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBtelNJc1cyTmFKS1cxdHZ1Y3k2OGJETmwxRzdKR1NNbnF5R21BdHZGN3NhaF8xMElzVTJIbzZtNGJ1RHRKdm41a004UULSAVJBVV95cUxQcVJyR1Y1VC01UnlvT1UyakwzcXp6TUlnX2h0ZE5tZ0l4RXNrZlA2b0ZxaFNCcTAtYVIxTUI2OGJvcUFUN3R6ZFZxZDJCWGJWZnNR?oc=5)
-
----
-
-### [100歳以上の長寿者の腸内に共通点、健康長寿のカギは腸内細菌？](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5Ga1dTdWd5VHZfcDI4OUNyTm5qWjB5bzQ4UXcwM0FQVkZvSnZ6ZjQyM2M1WnZBQWx2VkNBLUNUNDBEWWNTdjA0?oc=5)
-
-2026-11-18 <span class="news-indication-tag">認知症</span> <span class="news-indication-tag">心筋梗塞</span>
-
-<span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
-
-出典: [フロントロウ](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5Ga1dTdWd5VHZfcDI4OUNyTm5qWjB5bzQ4UXcwM0FQVkZvSnZ6ZjQyM2M1WnZBQWx2VkNBLUNUNDBEWWNTdjA0?oc=5)
 
 ---
 

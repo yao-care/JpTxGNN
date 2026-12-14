@@ -3,9 +3,9 @@ layout: default
 title: "心筋梗塞 (myocardial infarction) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "心筋梗塞 (myocardial infarction) に関する健康ニュース。ニュース 17 件、関連医薬品 3 件。"
+description: "心筋梗塞 (myocardial infarction) に関する健康ニュース。ニュース 18 件、関連医薬品 3 件。"
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # 心筋梗塞 (myocardial infarction) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="心筋梗塞 (myocardial infarction) に関するニュースは？">
-<strong>心筋梗塞 (myocardial infarction)</strong> には現在 <strong>17 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>心筋梗塞 (myocardial infarction)</strong> には現在 <strong>18 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 関連ニュース（17 件）
+## 関連ニュース（18 件）
+
+### [脳卒中患者5人に1人「1年以内に死亡」…心筋梗塞は10年で23％増](https://news.google.com/rss/articles/CBMijgFBVV95cUxOWnVjUzlaTUlOcnAwTXRpSFdZZEhDVXNGVHd1LTVBZXR2QjBmYVplZktiWjZqWTFvQnBuUW5QR2dwMkFFZHZqOUw4MGRSZGwtVW5VQkhlcGJPbHFTX2t5Zk55cFFIdnZOcUJoQzYyMjNUNW92eUhPRXowMnNfbVpQRGFTQUtzVUNIRDhtSUtn?oc=5)
+
+2026-12-14
+
+出典: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxOWnVjUzlaTUlOcnAwTXRpSFdZZEhDVXNGVHd1LTVBZXR2QjBmYVplZktiWjZqWTFvQnBuUW5QR2dwMkFFZHZqOUw4MGRSZGwtVW5VQkhlcGJPbHFTX2t5Zk55cFFIdnZOcUJoQzYyMjNUNW92eUhPRXowMnNfbVpQRGFTQUtzVUNIRDhtSUtn?oc=5)
+
+---
 
 ### [「バカの壁」がベストセラー、愛猫との別れ、心筋梗塞、肺がんで闘病...89歳・養老孟司さんの近影に「先生お元気そうで安心しました」「笑顔がチャーミング」 (西スポWEB OTTO!)](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVzhPWk05V3Z4OEJ5dDdFNmlUY0ZfaWp0YThpbE93UGNLUmRGWjZrRFROYVhJeHJhbGd5YXN3SHVFNWdPU2JCNDZNb3VuVDFIaGQ2T3BFRW1nZmZ5TUpSVjFIRVo2bTFzOVdid0ZjYllRbThVM0NoZUk3V3ItUjZVRGIzbVlWeEVBU25KNkhR?oc=5)
 

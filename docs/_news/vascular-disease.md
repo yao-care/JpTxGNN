@@ -3,9 +3,9 @@ layout: default
 title: "血管疾患 (vascular disease) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "血管疾患 (vascular disease) に関する健康ニュース。ニュース 10 件、関連医薬品 1 件。"
+description: "血管疾患 (vascular disease) に関する健康ニュース。ニュース 11 件、関連医薬品 1 件。"
 permalink: /news/vascular-disease/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # 血管疾患 (vascular disease) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="血管疾患 (vascular disease) に関するニュースは？">
-<strong>血管疾患 (vascular disease)</strong> には現在 <strong>10 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>血管疾患 (vascular disease)</strong> には現在 <strong>11 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 関連ニュース（10 件）
+## 関連ニュース（11 件）
 
 ### [Vắc xin phòng bệnh zona có giúp giảm nguy cơ nhồi máu cơ tim, đột quỵ?](https://news.google.com/rss/articles/CBMimgFBVV95cUxOR01USG0tQXBHU3d4a2FOVFRYcVlBYXB0X3VKc0tZZkNkY2trellyNUx3OFdudzh4a25LN0Fsc2Y0Q29LTjI0Mi1UVTJoTng0TzkwVThDTGF3aU5oTlIzc1NpN3VEM2pQNDdWbHFiRVVuNWM4NWRyTDZMQ3dQRDZYYkNHSktiN0lOQjRZYUZnRnByQWVCbXM3eVhn?oc=5)
 
@@ -69,6 +69,14 @@ last_modified_at: 2026-12-13
 2026-12-08
 
 出典: [福井新聞社](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Xb1UxNDhYT3AwWHNBeUVRN2R1V3hManY0NnROSEptUzJIYmN0Ykh5Zi05dWF4ZFc4Q2gwcktHaTF4MGJ3WlBTRV9HRl9zWGd3bVpUZExnbVR5Q0tadGc?oc=5)
+
+---
+
+### [心血管系薬剤市場は2035年に2,432億5,000万米ドルへ拡大、CAGR 3.55％で進む心血管疾患の増加・高齢化社会に対応した革新的治療薬の需要拡大](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5LSGJPR04zODZCT2RRNXVYUHN4X2YwUTdwaFcwU3VDZTZMajQtTlpKdVhxNVpMa0toMGRZdklkb0VZWmVWLVVjcHVXeGxjbGM?oc=5)
+
+2026-12-08
+
+出典: [Newscast.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5LSGJPR04zODZCT2RRNXVYUHN4X2YwUTdwaFcwU3VDZTZMajQtTlpKdVhxNVpMa0toMGRZdklkb0VZWmVWLVVjcHVXeGxjbGM?oc=5)
 
 ---
 

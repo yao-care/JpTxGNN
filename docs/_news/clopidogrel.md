@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "プラビックス錠７５ｍｇ（選） に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/clopidogrel/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # プラビックス錠７５ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="プラビックス錠７５ｍｇ（選） に関するニュースは？">
-<strong>プラビックス錠７５ｍｇ（選）</strong> には現在 <strong>34 件</strong>の関連ニュースがあり、予測適応症は 7 件です。
+<strong>プラビックス錠７５ｍｇ（選）</strong> には現在 <strong>35 件</strong>の関連ニュースがあり、予測適応症は 7 件です。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/clopidogrel/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（34 件）
+## 関連ニュース（35 件）
 
 ### [【闘病】運動会で走れず「ズル休み」と言われた… 幼少期からの不調は『悪性関節リウマチ』](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRbGZ1WXVaeXB0UWYtSFc4ZWVMUEFaSy1meHAxZ2Y4aFc0clJhTHRKYk1ZMklIV2U1ejcyNkZXb0w0WTlxeEhHMjA2U1BOSmdoR3o2dmNzR0c1MndpaU1F?oc=5)
 
@@ -128,6 +128,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
 
 出典: [大阪大学](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HTlRPN3FGVDBJd2lDYjBYdmoxMWlWcFg1bUJ0UzhGRG8wMUFtWks1WW50UFNGN2tnM0FrWkFhc3RoZHJ6SlkzLVdQMGhtTGlmRVJZYmFvX3paV0d2UlBHOUMwTE0wQQ?oc=5)
+
+---
+
+### [妊娠糖尿病歴あり、心血管・脳血管疾患リスクが45％増／BMJ｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE85SG1WUmcxS0NraFkzU0xaUlNHSGpoRDFQVjBWVVJpUDJhM2huTThDZVhETzdUZlBjanhNVHZGRW9kYUtPOF9MTmdKMktYd3NFR2QxWjRsaWE4LTVRU093?oc=5)
+
+2026-12-09 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">脳血管疾患</span>
+
+<span class="news-basis">対応：「脳血管疾患」→ 既存の適応症</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE85SG1WUmcxS0NraFkzU0xaUlNHSGpoRDFQVjBWVVJpUDJhM2huTThDZVhETzdUZlBjanhNVHZGRW9kYUtPOF9MTmdKMktYd3NFR2QxWjRsaWE4LTVRU093?oc=5)
 
 ---
 

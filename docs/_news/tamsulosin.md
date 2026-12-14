@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ハルナールＤ錠０．２ｍｇ（選） に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/tamsulosin/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # ハルナールＤ錠０．２ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="ハルナールＤ錠０．２ｍｇ（選） に関するニュースは？">
-<strong>ハルナールＤ錠０．２ｍｇ（選）</strong> には現在 <strong>1 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>ハルナールＤ錠０．２ｍｇ（選）</strong> には現在 <strong>3 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/tamsulosin/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（1 件）
+## 関連ニュース（3 件）
+
+### [PLAGUES・深沼元昭、脱毛症公表後の経過を報告「焦らず回復を待ちます」 血液検査を受けるも原因は不明（写真・画像 1/1）](https://news.google.com/rss/articles/CBMiogFBVV95cUxQOVlUQjE4TmtjdXFKMUVxd2F2Y2pYTDJYZWx3OUN0VWZxaGk3MmZrSm5VcXU0OW8yQi0yWU1OTVNnUWRGMDJReVlvdUQxc0QzQTdTQVlqTWhEdVVNQ1RybnZWc0F4aWp0Y25lY0p3RERvdUE2NjZsOWM1eXExXzRNRHVyeHJNOFpGZzR5N2x3bkJKVWh5MjE5b1RLOHk4S0dRQ1E?oc=5)
+
+2026-12-11 <span class="news-indication-tag">脱毛症</span>
+
+<span class="news-basis">対応：「脱毛症」→ 予測適応症「脱毛症 (alopecia)」（L5）</span>
+
+出典: [産経ニュース](https://news.google.com/rss/articles/CBMiogFBVV95cUxQOVlUQjE4TmtjdXFKMUVxd2F2Y2pYTDJYZWx3OUN0VWZxaGk3MmZrSm5VcXU0OW8yQi0yWU1OTVNnUWRGMDJReVlvdUQxc0QzQTdTQVlqTWhEdVVNQ1RybnZWc0F4aWp0Y25lY0p3RERvdUE2NjZsOWM1eXExXzRNRHVyeHJNOFpGZzR5N2x3bkJKVWh5MjE5b1RLOHk4S0dRQ1E?oc=5) · [オリコンニュース](https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2eUk3cjVjbUU4S2EtTnAtMG9jOHZCODRqM3VKdU43UHBJUlVyd0hWLUU1M1FkMWQtMHpyeDM3VkZUQzE0UEZjNlpsWU9zSDJKeV8wZS1R?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxQekh0RXF3R0ZqNWZIYVItWXBpTklOZW1ZeFFwX3Fabk16ZzdRV1F5M2Zoa1d1by1OeDlBaktRcXJiNWk1aXlfSV92MjNFUzdsZ3Y3THBOajFmVzNTa0UxbTNkSzNjWGVGMml2WGVTcG01emg3T0lmUEtvN0ZlYXUxVWNtQjh1UC03S01DWE53?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IcWNFbUcwV1QyTDd2YzRtQzc0cGk4RkpaS01vaVJONEd1NzZHRTFxME11ZXJIcTBHeGxxOFZhcmZTUXppNkx3WGxlUjVVMG1aWmk3aHBmNldUNGpHb2Q0?oc=5)
+
+---
+
+### [脱毛症公表のミュージシャン「毛穴も10分の１になったかのようなつるつるな感じ」現状を説明](https://news.google.com/rss/articles/CBMilgFBVV95cUxPMEs2ZkVZb3ZJTlFpVk1MYXZZVmZ6dlR5Wkp5Q3BZckxCM3VmT0ZVUUpITW0tQ0djeE5meWVUY25IeGRReUZCNHpMd2dTZVFGcUJUZ29DNkxGV3BXSHJfX3pJUGdINkFfdktoNUFtdVdSTHJuYVlDSEZqMTFCbFlMLW5LMUs2UjBQSldqMGlvcW9tOHo4ekE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">脱毛症</span>
+
+<span class="news-basis">対応：「脱毛症」→ 予測適応症「脱毛症 (alopecia)」（L5）</span>
+
+出典: [日刊スポーツ](https://news.google.com/rss/articles/CBMilgFBVV95cUxPMEs2ZkVZb3ZJTlFpVk1MYXZZVmZ6dlR5Wkp5Q3BZckxCM3VmT0ZVUUpITW0tQ0djeE5meWVUY25IeGRReUZCNHpMd2dTZVFGcUJUZ29DNkxGV3BXSHJfX3pJUGdINkFfdktoNUFtdVdSTHJuYVlDSEZqMTFCbFlMLW5LMUs2UjBQSldqMGlvcW9tOHo4ekE?oc=5) · [日刊スポーツ](https://news.google.com/rss/articles/CBMid0FVX3lxTE9oVGlWSWcxNXh1ZHQ5MW5YWE5aSGFPcHVtX29oRTZqczQwQWxrRl9WaTJBSmdickIzUl9NZ040NzFDWEFIV2VsY2hZVFZkYXJTYmZQOU1KdGR4QWZjanRKN0YxNzJFOTNjS2hCR2VaMEhWc184RTVV0gF_QVVfeXFMTTNid2hIMUlJMTF2RHdzdlAzdGJpLU51aVBrbmp2U3cxcnpoYnlUMVFjXzVndWY2UXk3ZG1zZmVZMVRLV2tXSFNhZnh3U0VTMVFMeTlhUVd4WENPcU5TajhQcV9WMHU3blN6QlBGRExOQ2hZVzI3aDBKRmVkN2JXQQ?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOYld2VDlRaXNTd3gwLXJTTUxDeXJwUWZiYmJwekNORlZYSWlsM2JhMUthekZkV2VjeFV4RDJZbFJkdTlCT3U4MUdtSGlmWHFNVUZleWRDcWhRc3dzSFVHVkM1VE10QXdIb3NaODZiMWl0OVQ1X2VNSFNUdXBFZUNoNUk5dV9nbVEzdEJGUmlB?oc=5)
+
+---
 
 ### [COVID-19患者の脱毛症、特徴が明らかに｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFByNmlSOUZ6cEprdnVHMnAwcnFnRE9xNXF1UzJqTnNYUmVBRGRKZWoyRlBrQTNOaXRuc09wWDNEc0lsTk9xWGxGSkFVNUtyR1dwREZVYVdHczRVQ0Z6ZmJR?oc=5)
 

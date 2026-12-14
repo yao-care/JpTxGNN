@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Etoposide に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/etoposide/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Etoposide 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Etoposide に関するニュースは？">
-<strong>Etoposide</strong> には現在 <strong>33 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Etoposide</strong> には現在 <strong>37 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/etoposide/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（33 件）
+## 関連ニュース（37 件）
+
+### [ＢＤで注目のバン仲村が「悪性リンパ腫の疑い」約４ｃｍの腫瘍発見「視力も落ちて涙袋のあたりにシコリが」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtSFYtR0daM3NKQ3dkLVVuWDM1OVY2a3Jzdm5zSkpLcW5LRkoyd0FvNHRaaGI5YUtfaXZITE54S2NvUW5XbDkxVEgxVXpSWUZjNGFTazdCYUNlbVBQRUtKc0dPeDl5ZUU?oc=5)
+
+2026-12-14 <span class="news-indication-tag">腫瘍</span> <span class="news-indication-tag">悪性リンパ腫</span>
+
+<span class="news-basis">対応：「悪性リンパ腫」→ 既存の適応症</span>
+
+出典: [デイリースポーツ](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtSFYtR0daM3NKQ3dkLVVuWDM1OVY2a3Jzdm5zSkpLcW5LRkoyd0FvNHRaaGI5YUtfaXZITE54S2NvUW5XbDkxVEgxVXpSWUZjNGFTazdCYUNlbVBQRUtKc0dPeDl5ZUU?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBkYnNkc3piOU1jSWVxeVdBVW54VFZRcXlQc2t0Y0p5M3J6V0pxQV9kMTMzWFZ4MXFjWkx4X3BCaE5jME9WZTcwZmt4UjFVNnhUWnhZMlhqU0JMUkN1S2NMNzhPdUJXczI2bVBIVGU0d2FDbVc3cjE3a1JOd2p4YVk?oc=5)
+
+---
+
+### [元BD戦士・バン仲村、4cmの腫瘍発見で「悪性リンパ腫の疑い」報告 主治医から診断「流石に落ち込んだ､､､」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wRTRCRFhFMVRUOEpWTWRBanhHUW5ZTS0yWVJaVWpkLVM2alRNckZBSlhMVWdTY2V0bFU1OXVvc2N4SGdraERRWXlxS1F1YVhCZkFZ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">腫瘍</span> <span class="news-indication-tag">悪性リンパ腫</span>
+
+<span class="news-basis">対応：「悪性リンパ腫」→ 既存の適応症</span>
+
+出典: [ENCOUNT](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wRTRCRFhFMVRUOEpWTWRBanhHUW5ZTS0yWVJaVWpkLVM2alRNckZBSlhMVWdTY2V0bFU1OXVvc2N4SGdraERRWXlxS1F1YVhCZkFZ?oc=5) · [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNQ0pCOFZWOWZzMnd3LU9mbFAtcF9vZEdOWGY4bHl2NGJpeUdSYXRhcExHVTJVYnZhV3VqUmlwaGZxbEx0OVdIY0VFNEdhSFNCd2l2MFRTazc2Z2dNM1Rv?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9oOXhndUVZREwwaDlZSm9XOHItYXNGT3pObkkwYy1hbFZIeWVnNVBPNTFqZUxobFYxbDlvV2twZW1OYlJ1cnFOVDA4eFc1RXhqVE1Yb1BGakcwaXYxU0ZjeUprT0trQi0wU1EwOEo2bmFFeUJXTmtmdXBDVjFkRVE?oc=5)
+
+---
+
+### [バン仲村氏、悪性リンパ腫の疑いと診断「腫瘍は1番大きな場所で4cmほど」（写真・画像 1/1）](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQmRyeGVPd2JNSnlHNDNycmZwVmhXWnd1M0xjMmdnalg4NzB1dUxKek93eWtJTUMyUDk1VGlOVm9XUzF4WERhQVFDSGh3dG1aX0NYd3k4ZVZ5MW1pWkJZMURZZmZtbW5yZ1N1R19JUG9kUG85TGYxdWpvbXkxRk5TMExPTmJ0bUhBUkI4TE03Z1NLM3dZMXNteDdQQnNubVo0?oc=5)
+
+2026-12-14 <span class="news-indication-tag">腫瘍</span> <span class="news-indication-tag">悪性リンパ腫</span>
+
+<span class="news-basis">対応：「悪性リンパ腫」→ 既存の適応症</span>
+
+出典: [サンスポ](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQmRyeGVPd2JNSnlHNDNycmZwVmhXWnd1M0xjMmdnalg4NzB1dUxKek93eWtJTUMyUDk1VGlOVm9XUzF4WERhQVFDSGh3dG1aX0NYd3k4ZVZ5MW1pWkJZMURZZmZtbW5yZ1N1R19JUG9kUG85TGYxdWpvbXkxRk5TMExPTmJ0bUhBUkI4TE03Z1NLM3dZMXNteDdQQnNubVo0?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMipAFBVV95cUxONmVodnczdWZfV1J2Tk9hY2ktdTJDdGV2Y1dZQ2tWREJxQW9pcE9Lcmd1ZHNtUlZzc2s5R0tkUVRRSXVSUkNESFlqUC03eS1zY2tia3R0VEhiRWpfblVTRmFwTXAtQnF3OEhkY0xmUG9xSFJFZWNqYlJDd2lTVmFfSHMxUG1nMEtVZVo3MFY5aDJlbFFDNS1RM2RKSENBM2FGTy1TONIBqgFBVV95cUxNWWNkZldPQmowRFlQUThTSTJFWHBpSHpkOFlUcFJleTVxamQ0ODVWUHpoVUgxZUZBUzAtSHpIS0xROUpkNHdFV3N1Z1hUc2I5RGJTc1ZqajRXSHRYQzhaSm5wUlNmZFVreUprQ2wyVW91MjBjZ0p1YTRrU0IweEZOQ0VqaHEtM2VXbHJvcTZkcndqbHVOdDZqak9pZ1RXMnAyNUFoTEZ0T3Q0Zw?oc=5)
+
+---
+
+### [バン仲村氏 悪性リンパ腫の疑いを公表 腫瘍は最大４センチ「流石に落ち込んだ」 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTFBFQTFva1k3VU4xSkNLS2NqdHAwc0dhdHNMNW1uOUk2ZkRsWW1ub2FnRW52QWpHYnAxM25oRWkwMXhVLTJFTklJX1RGdndHY01yUHU2NHcyQUNzWUVHaFRoSTQzb0o5aWdiUHMxeGtR?oc=5)
+
+2026-12-14 <span class="news-indication-tag">腫瘍</span> <span class="news-indication-tag">悪性リンパ腫</span>
+
+<span class="news-basis">対応：「悪性リンパ腫」→ 既存の適応症</span>
+
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTFBFQTFva1k3VU4xSkNLS2NqdHAwc0dhdHNMNW1uOUk2ZkRsWW1ub2FnRW52QWpHYnAxM25oRWkwMXhVLTJFTklJX1RGdndHY01yUHU2NHcyQUNzWUVHaFRoSTQzb0o5aWdiUHMxeGtR?oc=5) · [Infoseek](https://news.google.com/rss/articles/CBMidEFVX3lxTE9VV0xPUW5qSExKYkxUT3BhbXlaRFpBVHNPNlhHZ1hOMl8xMXhQdkhMbFRMNjVLRTdFeFFxalk2dkdGbWYyd3kyUWtpS19rcHV5d0NLaFNsVTU0S2NLbUtsZDNFcE9BOVFfamhEQjR4a1JJbno00gF0QVVfeXFMT1VXTE9RbmpITEpiTFRPcGFteVpEWkFUc082WEdnWE4yXzExeFB2SExsVEw2NUtFN0V4UXFqWTZ2R0ZtZjJ3eTJRa2lLX2twdXl3Q0toU2xVNTRLY0ttS2xkM0VwT0E5UV9qaERCNHhrUkluejQ?oc=5)
+
+---
 
 ### [ハウ・ホアンの白血病治療：カン・ヴァンと1000人のスターファンからの「特効薬」。](https://news.google.com/rss/articles/CBMiowFBVV95cUxQWlh0cDhRcmJLSDR5WTdkX3ctUC1YZmg3OGk1Y2l4UlRVbzJYeE1RbVB2S2N2aUdQc0tWbUZfWFFrc2ZqQ1lpOWRMdDgtY1p3Y2FMdnBTN1NJaGlfUW5fdHoyTDdqNncxVUtSUThyaUVmV3FWaU5nb1lkOVVoTUd6U3hTMHJvYjhvdlRMZ24wVGlVQ2x0Ynl2bExaQkltSWtZOEww?oc=5)
 

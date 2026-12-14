@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Alectinib に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/alectinib/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Alectinib 関連ニュース
@@ -42,6 +42,56 @@ last_modified_at: 2026-12-13
 </div>
 
 ## 関連ニュース（50 件）
+
+### [ＢＤで注目のバン仲村が「悪性リンパ腫の疑い」約４ｃｍの腫瘍発見「視力も落ちて涙袋のあたりにシコリが」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtSFYtR0daM3NKQ3dkLVVuWDM1OVY2a3Jzdm5zSkpLcW5LRkoyd0FvNHRaaGI5YUtfaXZITE54S2NvUW5XbDkxVEgxVXpSWUZjNGFTazdCYUNlbVBQRUtKc0dPeDl5ZUU?oc=5)
+
+2026-12-14 <span class="news-indication-tag">腫瘍</span> <span class="news-indication-tag">悪性リンパ腫</span>
+
+<span class="news-basis">対応：「腫瘍」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
+
+出典: [デイリースポーツ](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtSFYtR0daM3NKQ3dkLVVuWDM1OVY2a3Jzdm5zSkpLcW5LRkoyd0FvNHRaaGI5YUtfaXZITE54S2NvUW5XbDkxVEgxVXpSWUZjNGFTazdCYUNlbVBQRUtKc0dPeDl5ZUU?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBkYnNkc3piOU1jSWVxeVdBVW54VFZRcXlQc2t0Y0p5M3J6V0pxQV9kMTMzWFZ4MXFjWkx4X3BCaE5jME9WZTcwZmt4UjFVNnhUWnhZMlhqU0JMUkN1S2NMNzhPdUJXczI2bVBIVGU0d2FDbVc3cjE3a1JOd2p4YVk?oc=5)
+
+---
+
+### [手術を恐れたその男性は、顔の腫瘍を20センチまで成長させてしまった。](https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ3ZEZHVYbi1VbVd5ZklzZ2pHMWJlUTYzTWpVSEJYcnVYZ0F5SU9xaW8zS3g4ZXNWSHlMaFp5TXhUbVVFVUh5NXJFX2Zqb2w4WlQzbDdqVG1yYkpSazNEZGpzVlByWFNjRkJWcWUtYUJ5aFpwVTV3Sm95aldDTXdJWGlpTkJKZnlVUW4zVFZfYw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">腫瘍</span>
+
+<span class="news-basis">対応：「腫瘍」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ3ZEZHVYbi1VbVd5ZklzZ2pHMWJlUTYzTWpVSEJYcnVYZ0F5SU9xaW8zS3g4ZXNWSHlMaFp5TXhUbVVFVUh5NXJFX2Zqb2w4WlQzbDdqVG1yYkpSazNEZGpzVlByWFNjRkJWcWUtYUJ5aFpwVTV3Sm95aldDTXdJWGlpTkJKZnlVUW4zVFZfYw?oc=5)
+
+---
+
+### [元BD戦士・バン仲村、4cmの腫瘍発見で「悪性リンパ腫の疑い」報告 主治医から診断「流石に落ち込んだ､､､」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wRTRCRFhFMVRUOEpWTWRBanhHUW5ZTS0yWVJaVWpkLVM2alRNckZBSlhMVWdTY2V0bFU1OXVvc2N4SGdraERRWXlxS1F1YVhCZkFZ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">腫瘍</span> <span class="news-indication-tag">悪性リンパ腫</span>
+
+<span class="news-basis">対応：「腫瘍」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
+
+出典: [ENCOUNT](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wRTRCRFhFMVRUOEpWTWRBanhHUW5ZTS0yWVJaVWpkLVM2alRNckZBSlhMVWdTY2V0bFU1OXVvc2N4SGdraERRWXlxS1F1YVhCZkFZ?oc=5) · [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNQ0pCOFZWOWZzMnd3LU9mbFAtcF9vZEdOWGY4bHl2NGJpeUdSYXRhcExHVTJVYnZhV3VqUmlwaGZxbEx0OVdIY0VFNEdhSFNCd2l2MFRTazc2Z2dNM1Rv?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9oOXhndUVZREwwaDlZSm9XOHItYXNGT3pObkkwYy1hbFZIeWVnNVBPNTFqZUxobFYxbDlvV2twZW1OYlJ1cnFOVDA4eFc1RXhqVE1Yb1BGakcwaXYxU0ZjeUprT0trQi0wU1EwOEo2bmFFeUJXTmtmdXBDVjFkRVE?oc=5)
+
+---
+
+### [バン仲村氏、悪性リンパ腫の疑いと診断「腫瘍は1番大きな場所で4cmほど」（写真・画像 1/1）](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQmRyeGVPd2JNSnlHNDNycmZwVmhXWnd1M0xjMmdnalg4NzB1dUxKek93eWtJTUMyUDk1VGlOVm9XUzF4WERhQVFDSGh3dG1aX0NYd3k4ZVZ5MW1pWkJZMURZZmZtbW5yZ1N1R19JUG9kUG85TGYxdWpvbXkxRk5TMExPTmJ0bUhBUkI4TE03Z1NLM3dZMXNteDdQQnNubVo0?oc=5)
+
+2026-12-14 <span class="news-indication-tag">腫瘍</span> <span class="news-indication-tag">悪性リンパ腫</span>
+
+<span class="news-basis">対応：「腫瘍」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
+
+出典: [サンスポ](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQmRyeGVPd2JNSnlHNDNycmZwVmhXWnd1M0xjMmdnalg4NzB1dUxKek93eWtJTUMyUDk1VGlOVm9XUzF4WERhQVFDSGh3dG1aX0NYd3k4ZVZ5MW1pWkJZMURZZmZtbW5yZ1N1R19JUG9kUG85TGYxdWpvbXkxRk5TMExPTmJ0bUhBUkI4TE03Z1NLM3dZMXNteDdQQnNubVo0?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMipAFBVV95cUxONmVodnczdWZfV1J2Tk9hY2ktdTJDdGV2Y1dZQ2tWREJxQW9pcE9Lcmd1ZHNtUlZzc2s5R0tkUVRRSXVSUkNESFlqUC03eS1zY2tia3R0VEhiRWpfblVTRmFwTXAtQnF3OEhkY0xmUG9xSFJFZWNqYlJDd2lTVmFfSHMxUG1nMEtVZVo3MFY5aDJlbFFDNS1RM2RKSENBM2FGTy1TONIBqgFBVV95cUxNWWNkZldPQmowRFlQUThTSTJFWHBpSHpkOFlUcFJleTVxamQ0ODVWUHpoVUgxZUZBUzAtSHpIS0xROUpkNHdFV3N1Z1hUc2I5RGJTc1ZqajRXSHRYQzhaSm5wUlNmZFVreUprQ2wyVW91MjBjZ0p1YTRrU0IweEZOQ0VqaHEtM2VXbHJvcTZkcndqbHVOdDZqak9pZ1RXMnAyNUFoTEZ0T3Q0Zw?oc=5)
+
+---
+
+### [バン仲村氏 悪性リンパ腫の疑いを公表 腫瘍は最大４センチ「流石に落ち込んだ」 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTFBFQTFva1k3VU4xSkNLS2NqdHAwc0dhdHNMNW1uOUk2ZkRsWW1ub2FnRW52QWpHYnAxM25oRWkwMXhVLTJFTklJX1RGdndHY01yUHU2NHcyQUNzWUVHaFRoSTQzb0o5aWdiUHMxeGtR?oc=5)
+
+2026-12-14 <span class="news-indication-tag">腫瘍</span> <span class="news-indication-tag">悪性リンパ腫</span>
+
+<span class="news-basis">対応：「腫瘍」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
+
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTFBFQTFva1k3VU4xSkNLS2NqdHAwc0dhdHNMNW1uOUk2ZkRsWW1ub2FnRW52QWpHYnAxM25oRWkwMXhVLTJFTklJX1RGdndHY01yUHU2NHcyQUNzWUVHaFRoSTQzb0o5aWdiUHMxeGtR?oc=5) · [Infoseek](https://news.google.com/rss/articles/CBMidEFVX3lxTE9VV0xPUW5qSExKYkxUT3BhbXlaRFpBVHNPNlhHZ1hOMl8xMXhQdkhMbFRMNjVLRTdFeFFxalk2dkdGbWYyd3kyUWtpS19rcHV5d0NLaFNsVTU0S2NLbUtsZDNFcE9BOVFfamhEQjR4a1JJbno00gF0QVVfeXFMT1VXTE9RbmpITEpiTFRPcGFteVpEWkFUc082WEdnWE4yXzExeFB2SExsVEw2NUtFN0V4UXFqWTZ2R0ZtZjJ3eTJRa2lLX2twdXl3Q0toU2xVNTRLY0ttS2xkM0VwT0E5UV9qaERCNHhrUkluejQ?oc=5)
+
+---
 
 ### [「バカの壁」がベストセラー、愛猫との別れ、心筋梗塞、肺がんで闘病...89歳・養老孟司さんの近影に「先生お元気そうで安心しました」「笑顔がチャーミング」 (西スポWEB OTTO!)](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVzhPWk05V3Z4OEJ5dDdFNmlUY0ZfaWp0YThpbE93UGNLUmRGWjZrRFROYVhJeHJhbGd5YXN3SHVFNWdPU2JCNDZNb3VuVDFIaGQ2T3BFRW1nZmZ5TUpSVjFIRVo2bTFzOVdid0ZjYllRbThVM0NoZUk3V3ItUjZVRGIzbVlWeEVBU25KNkhR?oc=5)
 
@@ -413,6 +463,16 @@ last_modified_at: 2026-12-13
 
 ---
 
+### [認知症は食事で予防できるもの？ 魚はやっぱりいいの？ 鍵は「地中海食」？（dancyu）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9BbWVQMk5JRDZrM0w4SnNUNEQxMWN1RnYtZmRNVmE0UzlJeEVMYWpKVFVXT0hMa1BqNUtXYUNtd3hfaGF3b3I2MmZoTGJOS3gzZzFTU2w5NEJibmJZaC02Y3FIcWhpWG5DdlZkQlktTlEtQ2pXLXo1Y293RTBiMEE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">認知症</span>
+
+<span class="news-basis">対応：「認知症」→ 予測適応症「inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia」（L4）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9BbWVQMk5JRDZrM0w4SnNUNEQxMWN1RnYtZmRNVmE0UzlJeEVMYWpKVFVXT0hMa1BqNUtXYUNtd3hfaGF3b3I2MmZoTGJOS3gzZzFTU2w5NEJibmJZaC02Y3FIcWhpWG5DdlZkQlktTlEtQ2pXLXo1Y293RTBiMEE?oc=5)
+
+---
+
 ### [「苦しまずに逝かせてやりたい」がんと闘った14歳の愛猫 「安楽死」を選んだ飼い主の思い](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMGg2Nmt4MkstWllobU95ZEFOUWJ3MllEamlFdXVFODRkOXhZNkZ1WXFPbHMwT1FNRVJGYWNrdkxDX2Q3YnZTbzIxbVBuMzgtb0NjcnVneWZpd2FQbUJBd2g5a2xtRzN1UmdQaDMxTXgxY0xGalk2UGZRS0tkdGNHUWlFRUsxLWJr?oc=5)
 
 2026-12-11 <span class="news-indication-tag">がん</span>
@@ -480,66 +540,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「がん」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
 
 出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE5RdWJUTkdsLVZvaUdoXzZEZTVSTnczaEk5SC1pSzI1ZmRTUXVvdV9QNkxzYTZyck1uVkNjcUkxTnZXZHNnVTl6LUZMQW50MWduZXZFd29jREdPRTRYVDdUUHNOU1hLOUhnQ1E?oc=5)
-
----
-
-### [がんと闘う3児のシンママ 45歳でアイドルデビュー「人生、何が起こるかわからない」集合写真は保護者枠？](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qU3FjRGl5SF82VFI3dFE4b1pfc0xyZkZiejVwMUlqS09Qd3ZfQ1pDTm9MamVOcjF4NTZpMTR0ME43SE1UbUxOVm45UXRtaUJ4?oc=5)
-
-2026-12-10 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
-
-出典: [よろず〜ニュース](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qU3FjRGl5SF82VFI3dFE4b1pfc0xyZkZiejVwMUlqS09Qd3ZfQ1pDTm9MamVOcjF4NTZpMTR0ME43SE1UbUxOVm45UXRtaUJ4?oc=5)
-
----
-
-### [がんと闘う3児のシンママ　45歳でアイドルデビュー「人生、何が起こるかわからない」集合写真は保護者枠？](https://news.google.com/rss/articles/CBMibkFVX3lxTE5xcGRDYzcySnpkTVlOTmJmbFNkRGwwWVFWbkxKa0hHWVRURWlIaDBSZ0hJRFZZOG9PdEd1RTBNTGo4SXhvR2tTSTlwYmhtRnBxNnFJOFNqS0hrSnh5ek9zUjJabWg3YnV3c1Z2UW9R0gFuQVVfeXFMTnFwZENjNzJKemRNWU5OYmZsU2REbDBZUVZuTEprSEdZVFRFaUhoMFJnSElEVlk4b090R3VFME1MajhJeG9Ha1NJOXBiaG1GcHE2cUk4U2pLSGtKeHl6T3NSMlptaDdidXdzVnZRb1E?oc=5)
-
-2026-12-10 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
-
-出典: [Infoseek](https://news.google.com/rss/articles/CBMibkFVX3lxTE5xcGRDYzcySnpkTVlOTmJmbFNkRGwwWVFWbkxKa0hHWVRURWlIaDBSZ0hJRFZZOG9PdEd1RTBNTGo4SXhvR2tTSTlwYmhtRnBxNnFJOFNqS0hrSnh5ek9zUjJabWg3YnV3c1Z2UW9R0gFuQVVfeXFMTnFwZENjNzJKemRNWU5OYmZsU2REbDBZUVZuTEprSEdZVFRFaUhoMFJnSElEVlk4b090R3VFME1MajhJeG9Ha1NJOXBiaG1GcHE2cUk4U2pLSGtKeHl6T3NSMlptaDdidXdzVnZRb1E?oc=5)
-
----
-
-### [「あそこは私の家じゃない。家に帰りたい…」と繰り返す〈老人ホーム入居中・要介護3〉の82歳妻。家に帰してあげられないかと話し合う夫と長女に、長男が投げかけた〈素朴な疑問〉【FPが解説】(THE GOLD ONLINE（ゴールドオンライン）)](https://news.yahoo.co.jp/articles/7a6a0491811d6ebba56e099a89c007e11822bc07?source=rss)
-
-2026-12-10 <span class="news-indication-tag">認知症</span>
-
-<span class="news-basis">対応：「認知症」→ 予測適応症「inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia」（L4）</span>
-
-出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/7a6a0491811d6ebba56e099a89c007e11822bc07?source=rss)
-
----
-
-### [認知症の母と13年綴ったエンディングノート、14年目にした決断と達成感の正体(介護ポストセブン)](https://news.yahoo.co.jp/articles/dbd28dc050be7ed44bace96cff203c2e1a342122?source=rss)
-
-2026-12-10 <span class="news-indication-tag">認知症</span>
-
-<span class="news-basis">対応：「認知症」→ 予測適応症「inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia」（L4）</span>
-
-出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/dbd28dc050be7ed44bace96cff203c2e1a342122?source=rss)
-
----
-
-### [【最新研究】1日5分の「息の上がる動き」が認知症リスクを半減させる | 長時間のまとまった運動はできなくても](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRcDB1WlliajI1Nnd6aVNkeHNZQ1dEMTZ3aVNVMTRldGZwVV9mOGxpUWF1X3J1R2JLYWU4Z0U3M2doVC1oclJDUTBWT201VUdRa1ZV?oc=5)
-
-2026-12-10 <span class="news-indication-tag">認知症</span>
-
-<span class="news-basis">対応：「認知症」→ 予測適応症「inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia」（L4）</span>
-
-出典: [クーリエ・ジャポン](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRcDB1WlliajI1Nnd6aVNkeHNZQ1dEMTZ3aVNVMTRldGZwVV9mOGxpUWF1X3J1R2JLYWU4Z0U3M2doVC1oclJDUTBWT201VUdRa1ZV?oc=5)
-
----
-
-### [サノフィがオンコロジーとアルツハイマー病から撤退 ー免疫・希少疾患・ワクチンに集中｜Taro Watanabe](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Va0RubE4tMFNrbzlFbXlNdnFHTTVoTnMtMjBjaFdNVXNEXy1xWU5DVmlQNkI0N2QtRDBlcDB4Z0M0X0szYTN6MnJreE51N091?oc=5)
-
-2026-12-10 <span class="news-indication-tag">アルツハイマー病</span>
-
-<span class="news-basis">対応：「アルツハイマー病」→ 予測適応症「inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia」（L4）</span>
-
-出典: [note](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Va0RubE4tMFNrbzlFbXlNdnFHTTVoTnMtMjBjaFdNVXNEXy1xWU5DVmlQNkI0N2QtRDBlcDB4Z0M0X0szYTN6MnJreE51N091?oc=5)
 
 ---
 

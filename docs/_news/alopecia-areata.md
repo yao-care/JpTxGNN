@@ -3,9 +3,9 @@ layout: default
 title: "円形脱毛症 (alopecia areata) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "円形脱毛症 (alopecia areata) に関する健康ニュース。ニュース 7 件、関連医薬品 2 件。"
+description: "円形脱毛症 (alopecia areata) に関する健康ニュース。ニュース 9 件、関連医薬品 2 件。"
 permalink: /news/alopecia-areata/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-14
 ---
 
 # 円形脱毛症 (alopecia areata) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="円形脱毛症 (alopecia areata) に関するニュースは？">
-<strong>円形脱毛症 (alopecia areata)</strong> には現在 <strong>7 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>円形脱毛症 (alopecia areata)</strong> には現在 <strong>9 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,29 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## 関連ニュース（7 件）
+## 関連ニュース（9 件）
+
+### [57歳♥さゆり、“最大9センチ”円形脱毛症の現状を告白 前向きな姿勢に小田切ヒロも涙「『私は私』っていうのがすごく伝わる」](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XM0QzSXF5anZpZ0tIcmVzZFVqeWJHaERMNk1YeVNraDZpVHdRQWxZWXNLRlROdTE4RGppRGlnZkYtQ0JwMmZPeklPMWdZc0RZekpiNzNjb3dWREhyZlE?oc=5)
+
+2026-12-12
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XM0QzSXF5anZpZ0tIcmVzZFVqeWJHaERMNk1YeVNraDZpVHdRQWxZWXNLRlROdTE4RGppRGlnZkYtQ0JwMmZPeklPMWdZc0RZekpiNzNjb3dWREhyZlE?oc=5)
+
+---
 
 ### [「猿岩石が大っ嫌いだった」ドロンズ石本（53）、嫉妬と葛藤で円形脱毛症に…有吉弘行との現在の交流も明かす](https://news.google.com/rss/articles/CBMif0FVX3lxTE9SR2Z2aF9GZDYwWjRaWGN0QXJLMVRJWGQtRXlJSS0yWDR1RmhZMjk3cXNTcm9GRmozTnRPbE85WFhPeF92R3owR3c5bFNhM0xCUGpiRHhEdk5qQU9nOHJSd0dCZzVzQnZ0T3lYTEx5VGpWMHh2cmpzVG1tRXFOLVE?oc=5)
 
 2026-12-12
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9SR2Z2aF9GZDYwWjRaWGN0QXJLMVRJWGQtRXlJSS0yWDR1RmhZMjk3cXNTcm9GRmozTnRPbE85WFhPeF92R3owR3c5bFNhM0xCUGpiRHhEdk5qQU9nOHJSd0dCZzVzQnZ0T3lYTEx5VGpWMHh2cmpzVG1tRXFOLVE?oc=5)
+
+---
+
+### [「猿岩石が大っ嫌いだった」ドロンズ石本（53）、嫉妬と葛藤で円形脱毛症に…有吉弘行との現在の交流も明かす - ABEMA TIMES](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9oRTNzYjYxX0tzSDJvX3pubVRUa19qcVhSMzB1TEF4TnE5b0c1MUVhZjdKNTZVaU9QRUFrLTBjcEZ5T0dhRU5pQW45TlhMdDhzSHpmaw?oc=5)
+
+2026-12-12
+
+出典: [ABEMA TIMES](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9oRTNzYjYxX0tzSDJvX3pubVRUa19qcVhSMzB1TEF4TnE5b0c1MUVhZjdKNTZVaU9QRUFrLTBjcEZ5T0dhRU5pQW45TlhMdDhzSHpmaw?oc=5) · [ABEMA TIMES](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SZUk2SGxaRy1Pb1hWd0EzbC1rbWkxU01NcGpJZzlnZEh3RXdTWm9qN2VleUM0M2NlT1NCZ0c2cmlpVDVFNEo4Q05KNTJBVEdOdlVVNndFUy1iUQ?oc=5)
 
 ---
 

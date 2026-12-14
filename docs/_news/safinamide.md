@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Safinamide に関する健康ニュース。予測適応症 3 件。"
 permalink: /news/safinamide/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-14
 ---
 
 # Safinamide 関連ニュース
@@ -37,16 +37,6 @@ last_modified_at: 2026-12-12
 
 ## 関連ニュース（5 件）
 
-### [【闘病】突然歩けなくなった原因は『若年性パーキンソン病』 目と鼻の先のコンビニに5分以上…(メディカルドック)](https://news.yahoo.co.jp/articles/53f9f9324d3909f09854c57a69a5d668dee443a1?source=rss)
-
-2026-12-12 <span class="news-indication-tag">パーキンソン病</span> <span class="news-indication-tag">若年性パーキンソン病</span>
-
-<span class="news-basis">対応：「パーキンソン病」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/53f9f9324d3909f09854c57a69a5d668dee443a1?source=rss)
-
----
-
 ### [脳膜における毒性タンパク質の発見は、パーキンソン病治療への新たな道を開く。](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMFB2NHViU1UzUHp5ZGF0ekkwY0o3VkZZY21xMUlUSWgxcnlYNU5OUmNGUXNwVUZhOHJBLV9IR2V3Mkk2ekh3bkszTmRNaFZRZlRPOElSbFpwODNxT3gtcHNucVNFYjRuUnFVY01YU3d4NEhDb0NtekFRNHlXTHZ5ZnRfOENHeVpqSFQzZHNwcFNrclVsVlRjS0Nn?oc=5)
 
 2026-12-11 <span class="news-indication-tag">パーキンソン病</span>
@@ -54,6 +44,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">対応：「パーキンソン病」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMFB2NHViU1UzUHp5ZGF0ekkwY0o3VkZZY21xMUlUSWgxcnlYNU5OUmNGUXNwVUZhOHJBLV9IR2V3Mkk2ekh3bkszTmRNaFZRZlRPOElSbFpwODNxT3gtcHNucVNFYjRuUnFVY01YU3d4NEhDb0NtekFRNHlXTHZ5ZnRfOENHeVpqSFQzZHNwcFNrclVsVlRjS0Nn?oc=5)
+
+---
+
+### [視神経脊髄炎で出現する脳幹症状とは？｜CareNet.com](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBtU2taZnNrQm1rVVlNaTdWWUFTWjE1TEtsaWM3WDdRYTBReUg2eUptRlh0UVlpZzBJTllON2VvNXFGXzFPQ0ZmclR1RENMUnhXTHpORHhDdjg3RUZvZk5NSlBOMA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">脊髄炎</span>
+
+<span class="news-basis">対応：「脊髄炎」→ 予測適応症「脊髄炎 (myelitis)」（L5）</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBtU2taZnNrQm1rVVlNaTdWWUFTWjE1TEtsaWM3WDdRYTBReUg2eUptRlh0UVlpZzBJTllON2VvNXFGXzFPQ0ZmclR1RENMUnhXTHpORHhDdjg3RUZvZk5NSlBOMA?oc=5)
 
 ---
 

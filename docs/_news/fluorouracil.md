@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Fluorouracil に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/fluorouracil/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Fluorouracil 関連ニュース
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-13
 </div>
 
 ## 関連ニュース（50 件）
+
+### [ウイルス性肝炎および肝臓がんの診断と治療における進歩に関する最新情報。](https://news.google.com/rss/articles/CBMingFBVV95cUxNRTJuTXlnTms0ZzZSYk5ocE9sUHJqZXR3VHBYRkZzZHlxbXRIek96ajUwNENheXpSZDhMbk9XMWxQM1JEOEhxS1JicW1iZk5fM2NsUjY0OVk0Skt3REhRMFh6NlNIWUlxV2lhVkp0dzYxSHF5STJOMlZtNmVOc1NhT1E1SnNoS1NNSmZ3MXJzOXV3MEhUaFgyb1Mydk5Idw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">肝臓がん</span>
+
+<span class="news-basis">対応：「肝臓がん」→ 予測適応症「liver sarcoma」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNRTJuTXlnTms0ZzZSYk5ocE9sUHJqZXR3VHBYRkZzZHlxbXRIek96ajUwNENheXpSZDhMbk9XMWxQM1JEOEhxS1JicW1iZk5fM2NsUjY0OVk0Skt3REhRMFh6NlNIWUlxV2lhVkp0dzYxSHF5STJOMlZtNmVOc1NhT1E1SnNoS1NNSmZ3MXJzOXV3MEhUaFgyb1Mydk5Idw?oc=5)
+
+---
 
 ### [「バカの壁」がベストセラー、愛猫との別れ、心筋梗塞、肺がんで闘病...89歳・養老孟司さんの近影に「先生お元気そうで安心しました」「笑顔がチャーミング」 (西スポWEB OTTO!)](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVzhPWk05V3Z4OEJ5dDdFNmlUY0ZfaWp0YThpbE93UGNLUmRGWjZrRFROYVhJeHJhbGd5YXN3SHVFNWdPU2JCNDZNb3VuVDFIaGQ2T3BFRW1nZmZ5TUpSVjFIRVo2bTFzOVdid0ZjYllRbThVM0NoZUk3V3ItUjZVRGIzbVlWeEVBU25KNkhR?oc=5)
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「非小細胞肺がん」→ 既存の適応症</span>
 
 出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xVXdyaDhPWFdfcVZfd2VlbC1Vc2I1M0R3SWE5ZGpUbGx1dDA2V0hyS0JTWC1aV195MVMtdEFlSUUwTHU3THotUDhSRDhtZ0IxSXQ4?oc=5)
-
----
-
-### [乳がん3期→転移判定まで..「余命宣告」を受けた妻「子どもが小さすぎてつらい」 [結婚地獄 星々TV]](https://news.google.com/rss/articles/CBMihAFBVV95cUxQbnJwWGJPSlpoX1NDb25zZVB4c1B0NXVZZEM1YWdmd21hX0phQ2tZdUQxQlRRZ2Q3djFoNF9fRlNtUkpVYkZuM0ZmblBRYWNlVzNGLTRwZC1RTzNKcmJQYWFZT0xodV9YcENuYWl0M19JTmZGTnZfdURTWWNnRnd6VTJ1UnU?oc=5)
-
-2026-12-07 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [스타뉴스](https://news.google.com/rss/articles/CBMihAFBVV95cUxQbnJwWGJPSlpoX1NDb25zZVB4c1B0NXVZZEM1YWdmd21hX0phQ2tZdUQxQlRRZ2Q3djFoNF9fRlNtUkpVYkZuM0ZmblBRYWNlVzNGLTRwZC1RTzNKcmJQYWFZT0xodV9YcENuYWl0M19JTmZGTnZfdURTWWNnRnd6VTJ1UnU?oc=5)
 
 ---
 

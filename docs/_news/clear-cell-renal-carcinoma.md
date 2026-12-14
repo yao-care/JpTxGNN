@@ -3,9 +3,9 @@ layout: default
 title: "腎臓がん (clear cell renal carcinoma) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "腎臓がん (clear cell renal carcinoma) に関する健康ニュース。ニュース 4 件、関連医薬品 1 件。"
+description: "腎臓がん (clear cell renal carcinoma) に関する健康ニュース。ニュース 9 件、関連医薬品 1 件。"
 permalink: /news/clear-cell-renal-carcinoma/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-14
 ---
 
 # 腎臓がん (clear cell renal carcinoma) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="腎臓がん (clear cell renal carcinoma) に関するニュースは？">
-<strong>腎臓がん (clear cell renal carcinoma)</strong> には現在 <strong>4 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>腎臓がん (clear cell renal carcinoma)</strong> には現在 <strong>9 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,47 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 関連ニュース（4 件）
+## 関連ニュース（9 件）
+
+### [研究：新たなAIツールがCTスキャンによる腎臓がんの検出を支援。](https://news.google.com/rss/articles/CBMingFBVV95cUxOR1FvZzMtYWhWN0lIaW9uSVdTc29nVmVzZDVTMnlmSVpmbmk4WWRtaUdJOUVMSVhWR0UweHI3S3JVUXdlRjlTTlZVMHNhNTBUN2F3ai1Oamd3NUFZNTNJSlRiSkItYmphLXFaTFRRY2VldTg5QUhtdkN4dWZlQXphTmR6TU5kZGtTQlE4XzEzUmM1UDVIYmtLazgxOGVSUQ?oc=5)
+
+2026-12-14
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxOR1FvZzMtYWhWN0lIaW9uSVdTc29nVmVzZDVTMnlmSVpmbmk4WWRtaUdJOUVMSVhWR0UweHI3S3JVUXdlRjlTTlZVMHNhNTBUN2F3ai1Oamd3NUFZNTNJSlRiSkItYmphLXFaTFRRY2VldTg5QUhtdkN4dWZlQXphTmR6TU5kZGtTQlE4XzEzUmM1UDVIYmtLazgxOGVSUQ?oc=5)
+
+---
+
+### [血中のPFOS濃度と腎細胞がんの関連 高濃度でリスク11倍 (FNNプライムオンライン)](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZVFqTm90SFN3LW9EbnFwcGRZeFhfTTkzNnNrV3MzMHVjbUxCNDQ0ejJlcUFlVHF6bWRyaC1acHRkemFxSWt0dm9oUmNGVVJRZFA1SGJlRGU4d0dmNmt1STZJVWdCTmhEV0dmU0JFU2szZWRlV3VnUVM5d3cyTEQ5TEpOWjQ2aldUWEJJVm1B?oc=5)
+
+2026-12-10
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZVFqTm90SFN3LW9EbnFwcGRZeFhfTTkzNnNrV3MzMHVjbUxCNDQ0ejJlcUFlVHF6bWRyaC1acHRkemFxSWt0dm9oUmNGVVJRZFA1SGJlRGU4d0dmNmt1STZJVWdCTmhEV0dmU0JFU2szZWRlV3VnUVM5d3cyTEQ5TEpOWjQ2aldUWEJJVm1B?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5LdzEzdHdFUG9EM2hLclU4N3pYVm9pNWdXOEdZbTQtVW42ZE9pZDFxV0NyZW9lbS1MaE5TTFVfMk8wUjlPNUEwVlI2QS1tVWJsWGUwRXlqd2MwZVFQMU9kN0owYWo0cmF3cDZuN29GLTZ2clA3YUl6OHlvcnZhbFk?oc=5)
+
+---
+
+### [血中のPFOS濃度と腎細胞がんの関連 高濃度でリスク11倍](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBhallIZFNqaTNZM1R1U3NtYnhHakhPekZlNjNCTk5idW9TdVl5UGtQNXJtSFVMbzJnQzZ3dUE4aU5LTXZwTjkwZ25mUzlTZw?oc=5)
+
+2026-12-10
+
+出典: [FNNプライムオンライン](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBhallIZFNqaTNZM1R1U3NtYnhHakhPekZlNjNCTk5idW9TdVl5UGtQNXJtSFVMbzJnQzZ3dUE4aU5LTXZwTjkwZ25mUzlTZw?oc=5)
+
+---
+
+### [【日本癌治療学会2012】腎がん治療の過去と未来｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5uSjZZcHpJa3JHTnpUSGlyUjBKeFJWcWs4alUxbzBNdWYtZXB1REZxZnpCOHoxV1lPelR6WGpfbW1EcDNxTV9hcmEtNVd4RXh2SVo3NXlSMkJsbmpKWEtF?oc=5)
+
+2026-12-09
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5uSjZZcHpJa3JHTnpUSGlyUjBKeFJWcWs4alUxbzBNdWYtZXB1REZxZnpCOHoxV1lPelR6WGpfbW1EcDNxTV9hcmEtNVd4RXh2SVo3NXlSMkJsbmpKWEtF?oc=5)
+
+---
+
+### [腎細胞がんステージ1、遠い未来よりも今を大切に生きる日々](https://news.google.com/rss/articles/CBMiU0FVX3lxTE04N09uSGlCT0FxQ09veXpBQk9sbTdCUjJiQ2syS3ptVmxVR0JDMGpTVVF5VU9TalIxa1Y5NFh6M2Fla2UxRmg5al9YTzV6NFpidWNz?oc=5)
+
+2026-12-08
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE04N09uSGlCT0FxQ09veXpBQk9sbTdCUjJiQ2syS3ptVmxVR0JDMGpTVVF5VU9TalIxa1Y5NFh6M2Fla2UxRmg5al9YTzV6NFpidWNz?oc=5)
+
+---
 
 ### [【闘病】半年続いた“夜中の痛み”は『腎臓がん』のサインだった… 右の腎臓を摘出](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hMzJhZFVBcjU1VkJQQUJJZVVfcExtN1d0LUtzRWRSNk01dzlvbTMybjVaQllCbTVVLS1vVFNLWkFSRTZFYkVhOGhnU0lDci1YbEdMcmtLMmViQzU3cEJJ?oc=5)
 

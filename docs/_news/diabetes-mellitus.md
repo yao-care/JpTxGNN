@@ -3,9 +3,9 @@ layout: default
 title: "糖尿病 (diabetes mellitus) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "糖尿病 (diabetes mellitus) に関する健康ニュース。ニュース 42 件、関連医薬品 14 件。"
+description: "糖尿病 (diabetes mellitus) に関する健康ニュース。ニュース 44 件、関連医薬品 14 件。"
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # 糖尿病 (diabetes mellitus) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="糖尿病 (diabetes mellitus) に関するニュースは？">
-<strong>糖尿病 (diabetes mellitus)</strong> には現在 <strong>42 件</strong>の関連ニュースと 14 件の関連医薬品があります。
+<strong>糖尿病 (diabetes mellitus)</strong> には現在 <strong>44 件</strong>の関連ニュースと 14 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,15 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 関連ニュース（42 件）
+## 関連ニュース（44 件）
+
+### [糖尿病のサインは「手」に表れる!? 見逃してはいけない『4つのサイン』と、初期段階で発見する“裏ワザ”(メディカルドック)](https://news.yahoo.co.jp/articles/0d648b864de15525ac84e369262a1caa97d73c69?source=rss)
+
+2026-12-14
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/0d648b864de15525ac84e369262a1caa97d73c69?source=rss)
+
+---
 
 ### [「運動習慣」は速歩きだけでいい？2型糖尿病の人が組み合わせたい“もう一つの運動” (2026年12月13日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nempGWU9BSzJpMmZwbFJvMXZUVE5NVnJHWllLSFdFN29Ibm9udGRRVDUtSGFXclc0ZVVQaG9GVmU2bUVFYzZieWtNRGxBWUhEV213cEs1Z3NzSGxTM0E?oc=5)
 
@@ -154,6 +162,14 @@ last_modified_at: 2026-12-13
 2026-12-09
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/139db2f3c7d6dd1cebe20da4920971b552ca28ee?source=rss)
+
+---
+
+### [妊娠糖尿病歴あり、心血管・脳血管疾患リスクが45％増／BMJ｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE85SG1WUmcxS0NraFkzU0xaUlNHSGpoRDFQVjBWVVJpUDJhM2huTThDZVhETzdUZlBjanhNVHZGRW9kYUtPOF9MTmdKMktYd3NFR2QxWjRsaWE4LTVRU093?oc=5)
+
+2026-12-09
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE85SG1WUmcxS0NraFkzU0xaUlNHSGpoRDFQVjBWVVJpUDJhM2huTThDZVhETzdUZlBjanhNVHZGRW9kYUtPOF9MTmdKMktYd3NFR2QxWjRsaWE4LTVRU093?oc=5)
 
 ---
 

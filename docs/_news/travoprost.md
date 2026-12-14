@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Travoprost に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/travoprost/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Travoprost 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Travoprost に関するニュースは？">
-<strong>Travoprost</strong> には現在 <strong>26 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Travoprost</strong> には現在 <strong>27 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（26 件）
+## 関連ニュース（27 件）
 
 ### [Vắc xin phòng bệnh zona có giúp giảm nguy cơ nhồi máu cơ tim, đột quỵ?](https://news.google.com/rss/articles/CBMimgFBVV95cUxOR01USG0tQXBHU3d4a2FOVFRYcVlBYXB0X3VKc0tZZkNkY2trellyNUx3OFdudzh4a25LN0Fsc2Y0Q29LTjI0Mi1UVTJoTng0TzkwVThDTGF3aU5oTlIzc1NpN3VEM2pQNDdWbHFiRVVuNWM4NWRyTDZMQ3dQRDZYYkNHSktiN0lOQjRZYUZnRnByQWVCbXM3eVhn?oc=5)
 
@@ -151,6 +151,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「血管疾患」→ 予測適応症「血管疾患 (vascular disease)」（L5）</span>
 
 出典: [福井新聞社](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Xb1UxNDhYT3AwWHNBeUVRN2R1V3hManY0NnROSEptUzJIYmN0Ykh5Zi05dWF4ZFc4Q2gwcktHaTF4MGJ3WlBTRV9HRl9zWGd3bVpUZExnbVR5Q0tadGc?oc=5)
+
+---
+
+### [心血管系薬剤市場は2035年に2,432億5,000万米ドルへ拡大、CAGR 3.55％で進む心血管疾患の増加・高齢化社会に対応した革新的治療薬の需要拡大](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5LSGJPR04zODZCT2RRNXVYUHN4X2YwUTdwaFcwU3VDZTZMajQtTlpKdVhxNVpMa0toMGRZdklkb0VZWmVWLVVjcHVXeGxjbGM?oc=5)
+
+2026-12-08 <span class="news-indication-tag">血管疾患</span>
+
+<span class="news-basis">対応：「血管疾患」→ 予測適応症「血管疾患 (vascular disease)」（L5）</span>
+
+出典: [Newscast.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5LSGJPR04zODZCT2RRNXVYUHN4X2YwUTdwaFcwU3VDZTZMajQtTlpKdVhxNVpMa0toMGRZdklkb0VZWmVWLVVjcHVXeGxjbGM?oc=5)
 
 ---
 

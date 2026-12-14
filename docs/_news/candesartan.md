@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Candesartan に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/candesartan/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Candesartan 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Candesartan に関するニュースは？">
-<strong>Candesartan</strong> には現在 <strong>16 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>Candesartan</strong> には現在 <strong>18 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/candesartan/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（16 件）
+## 関連ニュース（18 件）
 
 ### [健康ニュース速報（12月11日）：寒い季節には高血圧による脳卒中のリスクが高まるので注意しましょう。](https://news.google.com/rss/articles/CBMisAFBVV95cUxPbFhLUFBaUzNMTjNJM21sbkNaVjhRYW96WWJQb3oxNlpISjhaSVhzNGpSMDhPX1dwcWdyTUlULUNuUmlaaml4dGNIUF8tUXdlcXF6ZG5nNlk1VndBUm9pNlE0Q05xb3Y3SkdrQ2t2UUZYVXlEYmFwZ29TLVozeV9LVE9KUVQ4WnhLYTNnSEJIdThNM2N3Yk90R192emxpajFrVDlXM2ViOHRGYzU3SGRfcA?oc=5)
 
@@ -63,6 +63,16 @@ last_modified_at: 2026-12-13
 
 ---
 
+### [PLAGUES・深沼元昭、脱毛症公表後の経過を報告「焦らず回復を待ちます」 血液検査を受けるも原因は不明（写真・画像 1/1）](https://news.google.com/rss/articles/CBMiogFBVV95cUxQOVlUQjE4TmtjdXFKMUVxd2F2Y2pYTDJYZWx3OUN0VWZxaGk3MmZrSm5VcXU0OW8yQi0yWU1OTVNnUWRGMDJReVlvdUQxc0QzQTdTQVlqTWhEdVVNQ1RybnZWc0F4aWp0Y25lY0p3RERvdUE2NjZsOWM1eXExXzRNRHVyeHJNOFpGZzR5N2x3bkJKVWh5MjE5b1RLOHk4S0dRQ1E?oc=5)
+
+2026-12-11 <span class="news-indication-tag">脱毛症</span>
+
+<span class="news-basis">対応：「脱毛症」→ 予測適応症「脱毛症 (alopecia)」（L5）</span>
+
+出典: [産経ニュース](https://news.google.com/rss/articles/CBMiogFBVV95cUxQOVlUQjE4TmtjdXFKMUVxd2F2Y2pYTDJYZWx3OUN0VWZxaGk3MmZrSm5VcXU0OW8yQi0yWU1OTVNnUWRGMDJReVlvdUQxc0QzQTdTQVlqTWhEdVVNQ1RybnZWc0F4aWp0Y25lY0p3RERvdUE2NjZsOWM1eXExXzRNRHVyeHJNOFpGZzR5N2x3bkJKVWh5MjE5b1RLOHk4S0dRQ1E?oc=5) · [オリコンニュース](https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2eUk3cjVjbUU4S2EtTnAtMG9jOHZCODRqM3VKdU43UHBJUlVyd0hWLUU1M1FkMWQtMHpyeDM3VkZUQzE0UEZjNlpsWU9zSDJKeV8wZS1R?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxQekh0RXF3R0ZqNWZIYVItWXBpTklOZW1ZeFFwX3Fabk16ZzdRV1F5M2Zoa1d1by1OeDlBaktRcXJiNWk1aXlfSV92MjNFUzdsZ3Y3THBOajFmVzNTa0UxbTNkSzNjWGVGMml2WGVTcG01emg3T0lmUEtvN0ZlYXUxVWNtQjh1UC03S01DWE53?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IcWNFbUcwV1QyTDd2YzRtQzc0cGk4RkpaS01vaVJONEd1NzZHRTFxME11ZXJIcTBHeGxxOFZhcmZTUXppNkx3WGxlUjVVMG1aWmk3aHBmNldUNGpHb2Q0?oc=5)
+
+---
+
 ### [「天然」の食品着色料であっても高血圧リスクが大幅上昇、心疾患の要因にも　新研究(CNN.co.jp)](https://news.yahoo.co.jp/articles/15b12e926a16d9e11364dd2a6c74e9a1bf36e270?source=rss)
 
 2026-12-10 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">血管疾患</span>
@@ -70,6 +80,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/15b12e926a16d9e11364dd2a6c74e9a1bf36e270?source=rss)
+
+---
+
+### [脱毛症公表のミュージシャン「毛穴も10分の１になったかのようなつるつるな感じ」現状を説明](https://news.google.com/rss/articles/CBMilgFBVV95cUxPMEs2ZkVZb3ZJTlFpVk1MYXZZVmZ6dlR5Wkp5Q3BZckxCM3VmT0ZVUUpITW0tQ0djeE5meWVUY25IeGRReUZCNHpMd2dTZVFGcUJUZ29DNkxGV3BXSHJfX3pJUGdINkFfdktoNUFtdVdSTHJuYVlDSEZqMTFCbFlMLW5LMUs2UjBQSldqMGlvcW9tOHo4ekE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">脱毛症</span>
+
+<span class="news-basis">対応：「脱毛症」→ 予測適応症「脱毛症 (alopecia)」（L5）</span>
+
+出典: [日刊スポーツ](https://news.google.com/rss/articles/CBMilgFBVV95cUxPMEs2ZkVZb3ZJTlFpVk1MYXZZVmZ6dlR5Wkp5Q3BZckxCM3VmT0ZVUUpITW0tQ0djeE5meWVUY25IeGRReUZCNHpMd2dTZVFGcUJUZ29DNkxGV3BXSHJfX3pJUGdINkFfdktoNUFtdVdSTHJuYVlDSEZqMTFCbFlMLW5LMUs2UjBQSldqMGlvcW9tOHo4ekE?oc=5) · [日刊スポーツ](https://news.google.com/rss/articles/CBMid0FVX3lxTE9oVGlWSWcxNXh1ZHQ5MW5YWE5aSGFPcHVtX29oRTZqczQwQWxrRl9WaTJBSmdickIzUl9NZ040NzFDWEFIV2VsY2hZVFZkYXJTYmZQOU1KdGR4QWZjanRKN0YxNzJFOTNjS2hCR2VaMEhWc184RTVV0gF_QVVfeXFMTTNid2hIMUlJMTF2RHdzdlAzdGJpLU51aVBrbmp2U3cxcnpoYnlUMVFjXzVndWY2UXk3ZG1zZmVZMVRLV2tXSFNhZnh3U0VTMVFMeTlhUVd4WENPcU5TajhQcV9WMHU3blN6QlBGRExOQ2hZVzI3aDBKRmVkN2JXQQ?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOYld2VDlRaXNTd3gwLXJTTUxDeXJwUWZiYmJwekNORlZYSWlsM2JhMUthekZkV2VjeFV4RDJZbFJkdTlCT3U4MUdtSGlmWHFNVUZleWRDcWhRc3dzSFVHVkM1VE10QXdIb3NaODZiMWl0OVQ1X2VNSFNUdXBFZUNoNUk5dV9nbVEzdEJGUmlB?oc=5)
 
 ---
 

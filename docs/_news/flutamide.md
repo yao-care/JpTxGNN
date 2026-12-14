@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Flutamide に関する健康ニュース。予測適応症 8 件。"
 permalink: /news/flutamide/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Flutamide 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Flutamide に関するニュースは？">
-<strong>Flutamide</strong> には現在 <strong>9 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
+<strong>Flutamide</strong> には現在 <strong>10 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/flutamide/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（9 件）
+## 関連ニュース（10 件）
 
 ### [『猫エイズキャリア』について知っておきたい3つの知識 発症後に現れる症状や注意すべきこと - Excite エキサイト](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sTTBsRU9lXzQ0OXM3dFNmX2Q5ejRULV9PQVMyYWhIWTRJbHFrakJtZEZFNzk5dUpva043WndSUzQzOFlrRzBkV3h0WmROZEtlekdRQVJJbWtvaXp6WUlGWW5uSC1fUQ?oc=5)
 
@@ -49,6 +49,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「猫エイズ」→ 予測適応症「feline acquired immunodeficiency syndrome」（L5）</span>
 
 出典: [Excite エキサイト](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sTTBsRU9lXzQ0OXM3dFNmX2Q5ejRULV9PQVMyYWhIWTRJbHFrakJtZEZFNzk5dUpva043WndSUzQzOFlrRzBkV3h0WmROZEtlekdRQVJJbWtvaXp6WUlGWW5uSC1fUQ?oc=5)
+
+---
+
+### [前立腺がんの凍結治療法、京都府立医科大学が確立…体への負担軽く「機能を維持できる」（読売新聞オンライン）](https://news.google.com/rss/articles/CBMif0FVX3lxTFBfSEhIajFnWUIxZmNaamx0WFpOUF8yTmdnZV9xTzBaODA1SDRZSWJzaEZCWXIyQ0Q1X1B3X3c4djRRR3FOUXhILVRDNFliMmFCMHFVN0tYLXpwZGN0WmFaRlJUMFI0WUZsNTQwOUExMXVhOFhNVVloX1RnS0hCT00?oc=5)
+
+2026-12-11 <span class="news-indication-tag">前立腺がん</span>
+
+<span class="news-basis">対応：「前立腺がん」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBfSEhIajFnWUIxZmNaamx0WFpOUF8yTmdnZV9xTzBaODA1SDRZSWJzaEZCWXIyQ0Q1X1B3X3c4djRRR3FOUXhILVRDNFliMmFCMHFVN0tYLXpwZGN0WmFaRlJUMFI0WUZsNTQwOUExMXVhOFhNVVloX1RnS0hCT00?oc=5)
 
 ---
 

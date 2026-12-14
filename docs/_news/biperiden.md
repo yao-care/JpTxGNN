@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Biperiden に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/biperiden/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Biperiden 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Biperiden に関するニュースは？">
-<strong>Biperiden</strong> には現在 <strong>7 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Biperiden</strong> には現在 <strong>10 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,15 +42,15 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/biperiden/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（7 件）
+## 関連ニュース（10 件）
 
-### [【闘病】突然歩けなくなった原因は『若年性パーキンソン病』 目と鼻の先のコンビニに5分以上…(メディカルドック)](https://news.yahoo.co.jp/articles/53f9f9324d3909f09854c57a69a5d668dee443a1?source=rss)
+### [【闘病】突然歩けなくなった原因は『若年性パーキンソン病』 目と鼻の先のコンビニに5分以上…（メディカルドック）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5Qa1pzYTNaUkhKVDdrYWdnSS01NThzMHRWb0F4SXNGb0dseXQ5MnZtajV2enB2cml5ZjRnS0pCRXBfU3huUXBseVdsUWVsNEhuNmY4bHhaTkFlbHRBdFJ0eVNUdndNb0FQVVVUT0dTcnBlZFJZRWhPOXJJMzRfelE?oc=5)
 
-2026-12-12 <span class="news-indication-tag">パーキンソン病</span> <span class="news-indication-tag">若年性パーキンソン病</span>
+2026-12-12 <span class="news-indication-tag">若年性パーキンソン病</span>
 
 <span class="news-basis">対応：「若年性パーキンソン病」→ 予測適応症「paralysis agitans, juvenile, of Hunt」（L5）</span>
 
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/53f9f9324d3909f09854c57a69a5d668dee443a1?source=rss)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5Qa1pzYTNaUkhKVDdrYWdnSS01NThzMHRWb0F4SXNGb0dseXQ5MnZtajV2enB2cml5ZjRnS0pCRXBfU3huUXBseVdsUWVsNEhuNmY4bHhaTkFlbHRBdFJ0eVNUdndNb0FQVVVUT0dTcnBlZFJZRWhPOXJJMzRfelE?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNSW1SSTBfLTA2bmJKd0ZZdTVZRUZ4Wnc1cEx5cFkzaUVzS3VwVGthTTE1UUJsR3ZseS1QYm00aFBjcDBodTJqYzZ3QjN6T2F3dUx1cXR1c0N2dmN5YVdLalZRT1phLURRTVA2ckdpMXhIc2J2eHdPeEd4dlFpOG5GWjFRenN5a25MQUZLaDFn?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/53f9f9324d3909f09854c57a69a5d668dee443a1?source=rss)
 
 ---
 
@@ -61,6 +61,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「注意欠如多動症」→ 予測適応症「注意欠如・多動症 (attention deficit-hyperactivity disorder)」（L5）</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPcGpXa3dNSVdZYjhRd2tFZDd4N3hUcHowUE9lV0hUVWZNZWpFbUJGMXV5bWhiTElicFpjbjA0RlJwWUd0blZ5cjNBV1MtSWh6ZVVZZjFXa3FTanQxa0NuOUZuVGxWQnZBTEowbGRKRDkxZm5ldnhQYWFsTmNsWS1Rb2NqUjlRWEJyZ2s3T2Vn?oc=5) · [Wedge ONLINE(ウェッジ・オンライン)](https://news.google.com/rss/articles/CBMizgFBVV95cUxQT1hkSzcwWTJ1MFE2cmNuRkRSSXRxVTVRdXRfWmVuV2ZuV1RSX0MwQkc2OGExNTBncW5EM0JERUxqbmlvbWdLSkRyUWNLTGZSLVpTR3lZZlBFZ1U5UVBPMktpdlQ4SFE3NGJBX0h5Q09QWkVzMlJtRm9XT2s0SEJsSDF0bnVSdTloYW90MlJZT0R0OXRNaDZHVkExeWd3QW94eTMwWG5XcGRVSFJCLTVQSmpfSzhUcW52ZDdPQ3FiZmtLUThjSXdkcVp6Y29yZw?oc=5)
+
+---
+
+### [視神経脊髄炎で出現する脳幹症状とは？｜CareNet.com](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBtU2taZnNrQm1rVVlNaTdWWUFTWjE1TEtsaWM3WDdRYTBReUg2eUptRlh0UVlpZzBJTllON2VvNXFGXzFPQ0ZmclR1RENMUnhXTHpORHhDdjg3RUZvZk5NSlBOMA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">脊髄炎</span>
+
+<span class="news-basis">対応：「脊髄炎」→ 予測適応症「脊髄炎 (myelitis)」（L5）</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBtU2taZnNrQm1rVVlNaTdWWUFTWjE1TEtsaWM3WDdRYTBReUg2eUptRlh0UVlpZzBJTllON2VvNXFGXzFPQ0ZmclR1RENMUnhXTHpORHhDdjg3RUZvZk5NSlBOMA?oc=5)
 
 ---
 
@@ -81,6 +91,26 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「注意欠如多動症」→ 予測適応症「注意欠如・多動症 (attention deficit-hyperactivity disorder)」（L5）</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNFdVMG1sX2hkalRST0dNQU1UVVpwQWZIdC1LVmpEMmpWWE9iWkMxUHk0ZmtJczNPZm5MSkJObUpxYW1qelJ1cU1GcV9xNnd1M3E5c2RiUFJrSk03TEs0NDRPRGZWX21lR1BsMVJEUnhNMG1hX2hoaU5aajJKNi1IWHdfM3JpaU5aWXdOVWJn?oc=5) · [Wedge ONLINE(ウェッジ・オンライン)](https://news.google.com/rss/articles/CBMizgFBVV95cUxQcXgwYkx3c01Pc0xLajFVMzhxRV9YRmRNdGN1THFUeDZqY3JQbFZTNlRDdlVHcVp4SDA0RkJmYlduQ05jYmVEdE8xOHdUalVIYVNCT3VCSjZ2R3VXZjF1amJzUXEzLVNHZmc0cGEyNWkycXdDYWNmQURkbmVraUduMEZfdFlUVzE5MFBDRXNXMXliOTNLUlI1OXZHQ3ZMc0g0ZlU1YVd2Ui1ROF8tWlJoR3h2Ukc0aDBfTGFlSTFJMnUtTnRKRGpKUWFqZVRiUQ?oc=5)
+
+---
+
+### [30代で「若年性パーキンソン病」と診断。症状を公開した動画が400万再生…難病とともに生きるイラストレーターの思い](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BUmRXM0l1ajNYNk9pMWIyUUtNMmJoTUdnTUY3OGNHSWtzcnRtR25MeXdjQTV4WVB4aEFMZnFxNlJFM2Q2QkhNODJ4ZTdZWE0?oc=5)
+
+2026-12-08 <span class="news-indication-tag">若年性パーキンソン病</span>
+
+<span class="news-basis">対応：「若年性パーキンソン病」→ 予測適応症「paralysis agitans, juvenile, of Hunt」（L5）</span>
+
+出典: [TRILL](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BUmRXM0l1ajNYNk9pMWIyUUtNMmJoTUdnTUY3OGNHSWtzcnRtR25MeXdjQTV4WVB4aEFMZnFxNlJFM2Q2QkhNODJ4ZTdZWE0?oc=5)
+
+---
+
+### [「若年性パーキンソン病」でも支援が受けられず、子どもはヤングケアラーに…30代で難病と診断された母が直面した現実](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBsZTQtOFM0V3ZpM1lqR0VsOWFpV2JySDhCZ09vblY0dE83SHViVFdlU211ZmJlYWN0dXY5djB2Sm1xbTR3ajBzdURFUFQ4YkE?oc=5)
+
+2026-12-08 <span class="news-indication-tag">若年性パーキンソン病</span>
+
+<span class="news-basis">対応：「若年性パーキンソン病」→ 予測適応症「paralysis agitans, juvenile, of Hunt」（L5）</span>
+
+出典: [TRILL](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBsZTQtOFM0V3ZpM1lqR0VsOWFpV2JySDhCZ09vblY0dE83SHViVFdlU211ZmJlYWN0dXY5djB2Sm1xbTR3ajBzdURFUFQ4YkE?oc=5)
 
 ---
 
