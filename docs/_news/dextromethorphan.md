@@ -39,6 +39,16 @@ last_modified_at: 2026-12-15
 
 ## 関連ニュース（50 件）
 
+### [「結核は今もある」高知市で２０年ぶり集団感染 全国で今も年約１万人が発病 治る病気でも油断禁物 専門医「せき続けば早期受診を」](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaemhFbUlyZ0I1R3UzN0xjUjhfTnZ3LWpvVWw4d3BSRk5YQmRXblAybTdhRVRjcXhyZGRMbEdmYUFqeV9mbXB4eG02ek04eHkxeWE1Y3FOdks5OHh1clUw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">結核</span>
+
+<span class="news-basis">対応：「結核」→ 既存の適応症</span>
+
+出典: [高知新聞](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaemhFbUlyZ0I1R3UzN0xjUjhfTnZ3LWpvVWw4d3BSRk5YQmRXblAybTdhRVRjcXhyZGRMbEdmYUFqeV9mbXB4eG02ek04eHkxeWE1Y3FOdks5OHh1clUw?oc=5)
+
+---
+
 ### [おたふくかぜ定期接種へ ２０２７年度、ＲＳ抗体薬も](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaOGhnSlA1WnpQTlNNZkpJeTU2Y0k1TjFLaEhpTGUzb01xSlJiaU5tbTVjOVV4ZWc1S3FET0NsSFNMTHo2clBUTHJFTllNNVk?oc=5)
 
 2026-12-15 <span class="news-indication-tag">かぜ</span>
@@ -299,6 +309,16 @@ last_modified_at: 2026-12-15
 
 ---
 
+### [インフルエンザとRSウイルス感染症は冬に流行しやすい：免疫力を守るために、どのような食事を摂るべきか？](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSUpkT05lcUtpOG9Ib2ttdHh4MlFGQk14Uk1aTjFGbEM1QzlBQVJhcnVzSDlkdEFsbGxaYXVaYWNZeHdfdm9EaGhlRl82V2lGck5HdHBzT2o2R3dTR2hLa0pjOGczWm5uOUxCNS0xZDNKWWV4RGhUUUMtN3lfci1mbm12Wkp5VjdtRXo3eWhWMDdyVHNi?oc=5)
+
+2026-12-10 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSUpkT05lcUtpOG9Ib2ttdHh4MlFGQk14Uk1aTjFGbEM1QzlBQVJhcnVzSDlkdEFsbGxaYXVaYWNZeHdfdm9EaGhlRl82V2lGck5HdHBzT2o2R3dTR2hLa0pjOGczWm5uOUxCNS0xZDNKWWV4RGhUUUMtN3lfci1mbm12Wkp5VjdtRXo3eWhWMDdyVHNi?oc=5)
+
+---
+
 ### [『前立腺肥大症』の人が風邪のとき避けたい市販薬は？ “尿が出なくなる”成分に注意 (2026年12月10日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XNktQRF9rbEx4b0RqcnU5ZS1xMFVtRWI1d0hjMTd4Sm1UeTYxVjlOanZoMHpSTXpRUlA2dW92TDJsbFk0WWxubnpKdkNJWWx0N3RwT1YyS0JEOWFoMWc?oc=5)
 
 2026-12-09 <span class="news-indication-tag">風邪</span>
@@ -516,26 +536,6 @@ last_modified_at: 2026-12-15
 <span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
 
 出典: [Laodong.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNNFVfaFgwOG5FRm1jTTNkdWlpc2kxSU1UX1FqUWlRZEo3cGlkMDA3LWltTnZqVGRxVXJaek1ER2xFRW5uTGVENHFMRHg0clhuaW1MaUo4ME1GT0xkWTFlWG1lZ3hGblI1SW42Qm8xZWRwSjEyLWpXWXFvbEZWdVZHb29ZWGlsdE42WnBLNXNHbGxrR0FEZFVaa3BWWnRlaTdTLUxqUQ?oc=5)
-
----
-
-### [高齢者の肺炎球菌ワクチンはどうすべきか 定期接種の分類は医学的に間違い 日本では２０価より２１価が合理的](https://news.google.com/rss/articles/CBMibkFVX3lxTFBjSVFNMUx3TFhNY2JJMlFFZXQ0eUoyNU1XZTV6bFgzY2dRMm1qMG43ZFN0X25UOU93SlRWWHdNenIxeWN3ZnB0WFk3N0J3SFNCWGpSOWd0RXdpMnJtVFoxdV9MdXpmQWlTNS1OQ1hn?oc=5)
-
-2026-12-02 <span class="news-indication-tag">肺炎</span>
-
-<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMibkFVX3lxTFBjSVFNMUx3TFhNY2JJMlFFZXQ0eUoyNU1XZTV6bFgzY2dRMm1qMG43ZFN0X25UOU93SlRWWHdNenIxeWN3ZnB0WFk3N0J3SFNCWGpSOWd0RXdpMnJtVFoxdV9MdXpmQWlTNS1OQ1hn?oc=5)
-
----
-
-### [今年のインフルエンザは「偽陰性」 時間差で陽性反応・感染発覚 回復後も合併症や風邪の症状に注意（福島テレビ）](https://news.google.com/rss/articles/CBMif0FVX3lxTFBiTktreGdRM0JENmRiTjNBRnNTQ0UzOHVpczlSMUwxYVkwWk9GR0RER05LQ0NMX29haTZZSDRrYlRkQUdMbnE0N2FsUWY2b0p2R2xpQTRtRW9UemZGbmdxT3hOclNCQXp4SklwYUZSZTdMZnQyYktBVEdHS0RjVDA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBiTktreGdRM0JENmRiTjNBRnNTQ0UzOHVpczlSMUwxYVkwWk9GR0RER05LQ0NMX29haTZZSDRrYlRkQUdMbnE0N2FsUWY2b0p2R2xpQTRtRW9UemZGbmdxT3hOclNCQXp4SklwYUZSZTdMZnQyYktBVEdHS0RjVDA?oc=5)
 
 ---
 

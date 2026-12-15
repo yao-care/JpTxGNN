@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "クラリス錠５０小児用　５０ｍｇ（選） に関する健康ニュース。予測適応症 5 件。"
 permalink: /news/clarithromycin/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
 # クラリス錠５０小児用　５０ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="クラリス錠５０小児用　５０ｍｇ（選） に関するニュースは？">
-<strong>クラリス錠５０小児用　５０ｍｇ（選）</strong> には現在 <strong>2 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
+<strong>クラリス錠５０小児用　５０ｍｇ（選）</strong> には現在 <strong>3 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/clarithromycin/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（2 件）
+## 関連ニュース（3 件）
+
+### [「結核は今もある」高知市で２０年ぶり集団感染 全国で今も年約１万人が発病 治る病気でも油断禁物 専門医「せき続けば早期受診を」](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaemhFbUlyZ0I1R3UzN0xjUjhfTnZ3LWpvVWw4d3BSRk5YQmRXblAybTdhRVRjcXhyZGRMbEdmYUFqeV9mbXB4eG02ek04eHkxeWE1Y3FOdks5OHh1clUw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">結核</span>
+
+<span class="news-basis">対応：「結核」→ 既存の適応症</span>
+
+出典: [高知新聞](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaemhFbUlyZ0I1R3UzN0xjUjhfTnZ3LWpvVWw4d3BSRk5YQmRXblAybTdhRVRjcXhyZGRMbEdmYUFqeV9mbXB4eG02ek04eHkxeWE1Y3FOdks5OHh1clUw?oc=5)
+
+---
 
 ### [長引くせきに要注意「過去の病気ではない結核」 20年以上たってから再発するケースも 健康カフェ（305）（産経新聞）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9naDdtQVFydHdlOW50TVRwc2dKVHZBUzUwbHRjeENIT09NdXBKV01aS3JfX01scUdfQlZLVkxTNi10b0psWjNveFl3RHRJTGpkYTNXNG9ndC1YVnNuQk5OaGljZUtleEE2YUhvVEFPZDFqN1BLbi10cXk4Z0V6LWs?oc=5)
 

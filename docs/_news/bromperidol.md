@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Bromperidol に関するニュースは？">
-<strong>Bromperidol</strong> には現在 <strong>42 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>Bromperidol</strong> には現在 <strong>43 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-15
 <p><a href="{{ '/drugs/bromperidol/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（42 件）
+## 関連ニュース（43 件）
+
+### [【岡山大学】大規模データを用いて統合失調症患者さんの肺がん治療の受療率を明らかに～特に](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xbl9OZzByUzFxcWRTTlhpMDZzdEljVFVMUVNHX3plNzUtWEpYbG5ZZzRCZW1MUzdGMlVxWHRVVWd2Qkw0eExyZHpWbmlMSmVQUV81SHdoSEFtSjFDUW8wMF82dzJfV3c?oc=5)
+
+2026-12-15 <span class="news-indication-tag">肺がん</span> <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xbl9OZzByUzFxcWRTTlhpMDZzdEljVFVMUVNHX3plNzUtWEpYbG5ZZzRCZW1MUzdGMlVxWHRVVWd2Qkw0eExyZHpWbmlMSmVQUV81SHdoSEFtSjFDUW8wMF82dzJfV3c?oc=5)
+
+---
 
 ### [睡眠障害による健康リスクに関する警告。](https://news.google.com/rss/articles/CBMihAFBVV95cUxPUnpQUHJaQVJnUG9uWVVwTTNlWS1nZUtPblRNTDVvcFg0TFdUY2N6OE9QVmdhOTBac0pXcS05dkNnOWlQUmxnRUpwNnRiVndLOEpKaENlZWQ0c0xia0J0UTZVdW5la21EX2RFamt3ZG5zalU3NldHWVRxNS0teXRYRHY5UnM?oc=5)
 

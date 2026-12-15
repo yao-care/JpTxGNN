@@ -3,9 +3,9 @@ layout: default
 title: "胃がん (gastric cancer) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "胃がん (gastric cancer) に関する健康ニュース。ニュース 7 件、関連医薬品 10 件。"
+description: "胃がん (gastric cancer) に関する健康ニュース。ニュース 9 件、関連医薬品 10 件。"
 permalink: /news/gastric-cancer/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # 胃がん (gastric cancer) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="胃がん (gastric cancer) に関するニュースは？">
-<strong>胃がん (gastric cancer)</strong> には現在 <strong>7 件</strong>の関連ニュースと 10 件の関連医薬品があります。
+<strong>胃がん (gastric cancer)</strong> には現在 <strong>9 件</strong>の関連ニュースと 10 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,23 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 関連ニュース（7 件）
+## 関連ニュース（9 件）
+
+### [『慢性胃炎』の主な原因は“ピロリ菌”？ 進行すると胃がんリスクが高まる理由と受診の目安を医師が解説 (メディカルドック)](https://news.google.com/rss/articles/CBMijgFBVV95cUxQN084VXZ0Ri1nTE0wTFhuRWRyYlFXZXcyWnV6bE5lblFrN3pWaEkzemxrZ2UwcVd6QTJYYTRPSkRwN29PS3UzMFdiUlEtODNTNlVySEdnWEdPdzUyMGhYTVRBbHd2ckY5VkhWUll0SGpRTUh3eTd0YndaWHEtOWFaUmRPLWR2Tm1lY1VHY1NR?oc=5)
+
+2026-12-15
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxQN084VXZ0Ri1nTE0wTFhuRWRyYlFXZXcyWnV6bE5lblFrN3pWaEkzemxrZ2UwcVd6QTJYYTRPSkRwN29PS3UzMFdiUlEtODNTNlVySEdnWEdPdzUyMGhYTVRBbHd2ckY5VkhWUll0SGpRTUh3eTd0YndaWHEtOWFaUmRPLWR2Tm1lY1VHY1NR?oc=5)
+
+---
+
+### [イ・ヘヨン「母は1日前に胃がん」肺がん診断当時を回想](https://news.google.com/rss/articles/CBMihwFBVV95cUxPa2w0dHRmTHRfZDU4akhyVjdUM1Z4MFFEaEZGX0ZvdUhoLUptci1fczluT0JUdndLT0lQTXVKbWlUUm5NZWV4cThmWVhtYUo1T0YzWk5lbEF5NUx4cmR1TFVWS25CNUkyQ19uN19lcUJoVzVGU2w3VGxyRmlHeUhzM1ViSXNrVXc?oc=5)
+
+2026-12-14
+
+出典: [조선일보](https://news.google.com/rss/articles/CBMihwFBVV95cUxPa2w0dHRmTHRfZDU4akhyVjdUM1Z4MFFEaEZGX0ZvdUhoLUptci1fczluT0JUdndLT0lQTXVKbWlUUm5NZWV4cThmWVhtYUo1T0YzWk5lbEF5NUx4cmR1TFVWS25CNUkyQ19uN19lcUJoVzVGU2w3VGxyRmlHeUhzM1ViSXNrVXc?oc=5)
+
+---
 
 ### [【闘病】胃の不調を「ストレスのせい」と思った『胃がん』 続く『乳がん』と緩和ケアの支え](https://news.google.com/rss/articles/CBMiekFVX3lxTE5hQm5sVkxPMVNlOERleHJ6VDFwenk4WlpycTM4b0FEQm9GaC1PT2pjbURhb0VQRVA1eWl4eHhWd081dVJGQW8td28wTk1UNmM3bF8zcFhpZEw0dENRWGZyaE1RUmpNdUV0eG51anNlSVFPRVNDWEdZODhB?oc=5)
 

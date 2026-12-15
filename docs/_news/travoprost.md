@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Travoprost に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/travoprost/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Travoprost 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Travoprost に関するニュースは？">
-<strong>Travoprost</strong> には現在 <strong>27 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Travoprost</strong> には現在 <strong>28 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（27 件）
+## 関連ニュース（28 件）
+
+### [レポートオーシャン株式会社プレスリリース : 心血管系薬剤市場、2035年に2432億5000万米ドル到達へ、CAGR 3.55％で拡大する心血管疾患治療薬の需要と次世代医薬品開発の展望](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qRlNqcExjeUNRcHhGX3dIVzBpVjFMM1JTR0lSVENPcXM2c1lEaDVOek5oNWJVSXhGQ0d1Ql9UTHN0ZUpJM01US0xUNm1VM1lBYTlB?oc=5)
+
+2026-12-15 <span class="news-indication-tag">血管疾患</span>
+
+<span class="news-basis">対応：「血管疾患」→ 予測適応症「血管疾患 (vascular disease)」（L5）</span>
+
+出典: [ドリームニュース](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qRlNqcExjeUNRcHhGX3dIVzBpVjFMM1JTR0lSVENPcXM2c1lEaDVOek5oNWJVSXhGQ0d1Ql9UTHN0ZUpJM01US0xUNm1VM1lBYTlB?oc=5)
+
+---
+
+### [緑内障で通院が続く70歳以上、外来の年間上限は21万6000円。高額療養費はどこで効く？70〜74歳は医療費が年108万円を超えたとき（LIMO）](https://news.google.com/rss/articles/CBMif0FVX3lxTE0yeDhnQk1HX3d3ZU9wS1hVLWdXTVBiRkJhRks4QVEtdEVUUDNIMkMtMGRKcUZtWkZZU2k5dGRTYXpVc2Ruck92cW1KMUZkZG56YVVwcVotT0Jnd3lPaVpuczlJamRmRGxDQTEzR1ZHWjJVRXY0eThzbG1EWjZGUmM?oc=5)
+
+2026-12-14 <span class="news-indication-tag">緑内障</span>
+
+<span class="news-basis">対応：「緑内障」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE0yeDhnQk1HX3d3ZU9wS1hVLWdXTVBiRkJhRks4QVEtdEVUUDNIMkMtMGRKcUZtWkZZU2k5dGRTYXpVc2Ruck92cW1KMUZkZG56YVVwcVotT0Jnd3lPaVpuczlJamRmRGxDQTEzR1ZHWjJVRXY0eThzbG1EWjZGUmM?oc=5)
+
+---
 
 ### [Vắc xin phòng bệnh zona có giúp giảm nguy cơ nhồi máu cơ tim, đột quỵ?](https://news.google.com/rss/articles/CBMimgFBVV95cUxOR01USG0tQXBHU3d4a2FOVFRYcVlBYXB0X3VKc0tZZkNkY2trellyNUx3OFdudzh4a25LN0Fsc2Y0Q29LTjI0Mi1UVTJoTng0TzkwVThDTGF3aU5oTlIzc1NpN3VEM2pQNDdWbHFiRVVuNWM4NWRyTDZMQ3dQRDZYYkNHSktiN0lOQjRZYUZnRnByQWVCbXM3eVhn?oc=5)
 
@@ -100,17 +120,7 @@ last_modified_at: 2026-12-14
 
 <span class="news-basis">対応：「緑内障」→ 既存の適応症</span>
 
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SRU1nYzFBZWV4WlNPb0QxaENBVWY0MDhJeEY3WFVvQlg0djhtXzNmNURHZ0tfeHB5UTBORHZLbmhWMi1jdTJsRzUwU2pTUHBrM2FUT2JJOTRCZHNQUHc?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE95aTRJWDZQX1h3cEJIdFcxTGN1aVFMbE1UTEx0SDByS2Q4ZUhnVDNrb1JZMG1MUkctN1Z3TGhmaUJtM2hHYnlaTkdGQXVVajNpQ0tjdWtUTEVWaFRETFdyLTF4ZXNPVVoxbXZGT3Z0QnFoS3VhajJUMDJ2TkE?oc=5)
-
----
-
-### [緑内障で通院が続く70歳以上、外来の年間上限は21万6000円。高額療養費はどこで効く？70〜74歳は医療費が年108万円を超えたとき（LIMO）](https://news.google.com/rss/articles/CBMif0FVX3lxTE0yeDhnQk1HX3d3ZU9wS1hVLWdXTVBiRkJhRks4QVEtdEVUUDNIMkMtMGRKcUZtWkZZU2k5dGRTYXpVc2Ruck92cW1KMUZkZG56YVVwcVotT0Jnd3lPaVpuczlJamRmRGxDQTEzR1ZHWjJVRXY0eThzbG1EWjZGUmM?oc=5)
-
-2026-12-10 <span class="news-indication-tag">緑内障</span>
-
-<span class="news-basis">対応：「緑内障」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE0yeDhnQk1HX3d3ZU9wS1hVLWdXTVBiRkJhRks4QVEtdEVUUDNIMkMtMGRKcUZtWkZZU2k5dGRTYXpVc2Ruck92cW1KMUZkZG56YVVwcVotT0Jnd3lPaVpuczlJamRmRGxDQTEzR1ZHWjJVRXY0eThzbG1EWjZGUmM?oc=5)
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SRU1nYzFBZWV4WlNPb0QxaENBVWY0MDhJeEY3WFVvQlg0djhtXzNmNURHZ0tfeHB5UTBORHZLbmhWMi1jdTJsRzUwU2pTUHBrM2FUT2JJOTRCZHNQUHc?oc=5)
 
 ---
 

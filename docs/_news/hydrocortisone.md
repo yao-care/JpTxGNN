@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="ヘモレックス軟膏 に関するニュースは？">
-<strong>ヘモレックス軟膏</strong> には現在 <strong>39 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>ヘモレックス軟膏</strong> には現在 <strong>40 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-15
 <p><a href="{{ '/drugs/hydrocortisone/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（39 件）
+## 関連ニュース（40 件）
+
+### [円形脱毛症の母親に贈った、自らカットしたウィッグ（かにみそさんのThreads＠ku78aaより）](https://news.google.com/rss/articles/CBMiV0FVX3lxTE13NkJ3RGJINFpZaEdqck8xdndpU1dwM3RuR19kMG40d2E3VTNkcDlwVGQ2MGgtYVNvVlJBSTBaRzd0MFB3X0dzU3N5T2xTRGZjY19uNmt2Yw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">円形脱毛症</span>
+
+<span class="news-basis">対応：「円形脱毛症」→ 予測適応症「円形脱毛症 (alopecia areata)」（L3）</span>
+
+出典: [西日本新聞me](https://news.google.com/rss/articles/CBMiV0FVX3lxTE13NkJ3RGJINFpZaEdqck8xdndpU1dwM3RuR19kMG40d2E3VTNkcDlwVGQ2MGgtYVNvVlJBSTBaRzd0MFB3X0dzU3N5T2xTRGZjY19uNmt2Yw?oc=5)
+
+---
+
+### [ドロンズ石本、過酷な大陸縦断旅を達成も…“猿岩石の二番煎じ”に苦悩「本当に大っ嫌いでした」 円形脱毛症も告白 - AGARA 紀伊民報](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GTEhwVDdyTW1OenE1UVpjbjd4eEJ2TGw4WjRsaVRPaVp4aWVOdnFBYWFna0psMzhxckY3VG41OXd4U1JkM3p5SEU2UjY3Smwxd1dFcHkySGd0NkdaRUE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">円形脱毛症</span>
+
+<span class="news-basis">対応：「円形脱毛症」→ 予測適応症「円形脱毛症 (alopecia areata)」（L3）</span>
+
+出典: [AGARA 紀伊民報](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GTEhwVDdyTW1OenE1UVpjbjd4eEJ2TGw4WjRsaVRPaVp4aWVOdnFBYWFna0psMzhxckY3VG41OXd4U1JkM3p5SEU2UjY3Smwxd1dFcHkySGd0NkdaRUE?oc=5)
+
+---
 
 ### [ドロンズ石本、過酷な大陸縦断旅を達成も…“猿岩石の二番煎じ”に苦悩「本当に大っ嫌いでした」　円形脱毛症も告白](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYVNxOV9MRlJoWGhRV1Ixa09qMjRndUg5WXBTbHRZNW1XRDVZVWtYMWtkY3FOSzczQ0VLVUtEdEJCQWEtcUJBMWtodWt5UWU0eGdPZk9CQUtEbEl1SmNMVnNucUx6eEhpUERxd2F2VjdJY3g5TUhNMDJSMFRMTW5hRTZtUVl5UlVmOEx5dV81TDV3Tmh0VGozMDdCS1g2WGV0eTN0NWtITjVmb0NxeHYySUpNYk5hMndaVW5MNVM2WGxfdXpaX25mNkxSZU9mMk5LM09Db0tn0gGGAUFVX3lxTE1HSzB4eWFMWWRGempoWk95RHBGZng4YXVKV2RzcTRjZE1jczRUQlFfcjAwSDVKZFFmMzdKXy1XRXBRMFRKZmJ5N1VDMHZjOTVRR0VrMkU5dV9Xam9nWDhybW9EcVlyQm92b2dKVTAyclJ6dFIyUXhKS1kyRjlkMXlnRUUtQklR?oc=5)
 
@@ -53,13 +73,13 @@ last_modified_at: 2026-12-15
 
 ---
 
-### [『電波少年』ヒッチハイク芸人・ドロンズ石本「本当に大っ嫌いでしたね、猿岩石が」円形脱毛症になるほど思い悩んだ過去](https://news.google.com/rss/articles/CBMif0FVX3lxTE5hdjlEUzdwS3NKRFpUZkMzWXhTb3pTVVpxdDMyNVBsTDR1RmNLLVRYa3FvdkZKUnoyQkFmNkxYZWF1T3h2aVY5aGM3NVZXeVpNTUtzTUdDdkZqbGRMbkVtX2g0QThORlFPSlZKR1VPbHdxdTBTMGlNWE0yZHhjR00?oc=5)
+### [『電波少年』ヒッチハイク芸人・ドロンズ石本「本当に大っ嫌いでしたね、猿岩石が」円形脱毛症になるほど思い悩んだ過去(3/3)](https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwSUdhTkZpajV2NHNhakFsU0lCb2I3b0FaWDdCTnk1UmhxUVJOZU9rcjVnbUg2WURwU25SdWkyRHFlaVhZNFhlQ3FVYUFKeTBYbUE?oc=5)
 
 2026-12-14 <span class="news-indication-tag">円形脱毛症</span>
 
 <span class="news-basis">対応：「円形脱毛症」→ 予測適応症「円形脱毛症 (alopecia areata)」（L3）</span>
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5hdjlEUzdwS3NKRFpUZkMzWXhTb3pTVVpxdDMyNVBsTDR1RmNLLVRYa3FvdkZKUnoyQkFmNkxYZWF1T3h2aVY5aGM3NVZXeVpNTUtzTUdDdkZqbGRMbkVtX2g0QThORlFPSlZKR1VPbHdxdTBTMGlNWE0yZHhjR00?oc=5) · [WEBザテレビジョン](https://news.google.com/rss/articles/CBMiUkFVX3lxTE40LUJxcVJ1Z041R3poX19DNTN6T1NJd1dCMUFvdGFUWFZVaTBST3JnWGwwa2pjdXE0VkRHbEd5QUNXek1LcHVpM1llZmVQMHFZc3c?oc=5)
+出典: [WEBザテレビジョン](https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwSUdhTkZpajV2NHNhakFsU0lCb2I3b0FaWDdCTnk1UmhxUVJOZU9rcjVnbUg2WURwU25SdWkyRHFlaVhZNFhlQ3FVYUFKeTBYbUE?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5hdjlEUzdwS3NKRFpUZkMzWXhTb3pTVVpxdDMyNVBsTDR1RmNLLVRYa3FvdkZKUnoyQkFmNkxYZWF1T3h2aVY5aGM3NVZXeVpNTUtzTUdDdkZqbGRMbkVtX2g0QThORlFPSlZKR1VPbHdxdTBTMGlNWE0yZHhjR00?oc=5)
 
 ---
 
@@ -79,17 +99,7 @@ last_modified_at: 2026-12-15
 
 <span class="news-basis">対応：「円形脱毛症」→ 予測適応症「円形脱毛症 (alopecia areata)」（L3）</span>
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9SR2Z2aF9GZDYwWjRaWGN0QXJLMVRJWGQtRXlJSS0yWDR1RmhZMjk3cXNTcm9GRmozTnRPbE85WFhPeF92R3owR3c5bFNhM0xCUGpiRHhEdk5qQU9nOHJSd0dCZzVzQnZ0T3lYTEx5VGpWMHh2cmpzVG1tRXFOLVE?oc=5)
-
----
-
-### [「猿岩石が大っ嫌いだった」ドロンズ石本（53）、嫉妬と葛藤で円形脱毛症に…有吉弘行との現在の交流も明かす - ABEMA TIMES](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9oRTNzYjYxX0tzSDJvX3pubVRUa19qcVhSMzB1TEF4TnE5b0c1MUVhZjdKNTZVaU9QRUFrLTBjcEZ5T0dhRU5pQW45TlhMdDhzSHpmaw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">円形脱毛症</span>
-
-<span class="news-basis">対応：「円形脱毛症」→ 予測適応症「円形脱毛症 (alopecia areata)」（L3）</span>
-
-出典: [ABEMA TIMES](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9oRTNzYjYxX0tzSDJvX3pubVRUa19qcVhSMzB1TEF4TnE5b0c1MUVhZjdKNTZVaU9QRUFrLTBjcEZ5T0dhRU5pQW45TlhMdDhzSHpmaw?oc=5) · [ABEMA TIMES](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SZUk2SGxaRy1Pb1hWd0EzbC1rbWkxU01NcGpJZzlnZEh3RXdTWm9qN2VleUM0M2NlT1NCZ0c2cmlpVDVFNEo4Q05KNTJBVEdOdlVVNndFUy1iUQ?oc=5)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9SR2Z2aF9GZDYwWjRaWGN0QXJLMVRJWGQtRXlJSS0yWDR1RmhZMjk3cXNTcm9GRmozTnRPbE85WFhPeF92R3owR3c5bFNhM0xCUGpiRHhEdk5qQU9nOHJSd0dCZzVzQnZ0T3lYTEx5VGpWMHh2cmpzVG1tRXFOLVE?oc=5) · [ABEMA TIMES](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SZUk2SGxaRy1Pb1hWd0EzbC1rbWkxU01NcGpJZzlnZEh3RXdTWm9qN2VleUM0M2NlT1NCZ0c2cmlpVDVFNEo4Q05KNTJBVEdOdlVVNndFUy1iUQ?oc=5)
 
 ---
 

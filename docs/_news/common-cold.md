@@ -3,7 +3,7 @@ layout: default
 title: "かぜ (common cold) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "かぜ (common cold) に関する健康ニュース。ニュース 47 件、関連医薬品 3 件。"
+description: "かぜ (common cold) に関する健康ニュース。ニュース 48 件、関連医薬品 3 件。"
 permalink: /news/common-cold/
 last_modified_at: 2026-12-15
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="かぜ (common cold) に関するニュースは？">
-<strong>かぜ (common cold)</strong> には現在 <strong>47 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>かぜ (common cold)</strong> には現在 <strong>48 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-15
 </ul>
 </div>
 
-## 関連ニュース（47 件）
+## 関連ニュース（48 件）
 
 ### [おたふくかぜ定期接種へ ２０２７年度、ＲＳ抗体薬も](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaOGhnSlA1WnpQTlNNZkpJeTU2Y0k1TjFLaEhpTGUzb01xSlJiaU5tbTVjOVV4ZWc1S3FET0NsSFNMTHo2clBUTHJFTllNNVk?oc=5)
 
@@ -214,6 +214,14 @@ last_modified_at: 2026-12-15
 2026-12-10
 
 出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMiakFVX3lxTE5uSHg0T296UGV1U1lIYzJOYzNCcXhJTklyeEhmRi1QRVU3Z0ZWeFhIYlQxdTBiUl9pcHVDNmhLbURRZkxDUUNsbFFUTUtGOG92QlozeXFub09ZZF9JTTFFajloWHYzRmRiSkE?oc=5)
+
+---
+
+### [インフルエンザとRSウイルス感染症は冬に流行しやすい：免疫力を守るために、どのような食事を摂るべきか？](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSUpkT05lcUtpOG9Ib2ttdHh4MlFGQk14Uk1aTjFGbEM1QzlBQVJhcnVzSDlkdEFsbGxaYXVaYWNZeHdfdm9EaGhlRl82V2lGck5HdHBzT2o2R3dTR2hLa0pjOGczWm5uOUxCNS0xZDNKWWV4RGhUUUMtN3lfci1mbm12Wkp5VjdtRXo3eWhWMDdyVHNi?oc=5)
+
+2026-12-10
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSUpkT05lcUtpOG9Ib2ttdHh4MlFGQk14Uk1aTjFGbEM1QzlBQVJhcnVzSDlkdEFsbGxaYXVaYWNZeHdfdm9EaGhlRl82V2lGck5HdHBzT2o2R3dTR2hLa0pjOGczWm5uOUxCNS0xZDNKWWV4RGhUUUMtN3lfci1mbm12Wkp5VjdtRXo3eWhWMDdyVHNi?oc=5)
 
 ---
 

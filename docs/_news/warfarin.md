@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ワルファリンＫ細粒０．２％「ＮＳ」 に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/warfarin/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # ワルファリンＫ細粒０．２％「ＮＳ」 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="ワルファリンＫ細粒０．２％「ＮＳ」 に関するニュースは？">
-<strong>ワルファリンＫ細粒０．２％「ＮＳ」</strong> には現在 <strong>48 件</strong>の関連ニュースがあり、予測適応症は 7 件です。
+<strong>ワルファリンＫ細粒０．２％「ＮＳ」</strong> には現在 <strong>50 件</strong>の関連ニュースがあり、予測適応症は 7 件です。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/warfarin/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（48 件）
+## 関連ニュース（50 件）
+
+### [心臓発作や脳卒中が発生する数日前に予測：Before Health IntelligenceのAI技術を評価する「PREDICT-HS」 - ACROFAN Japan](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CZ3ppdkhRSmNRNkJYRGF3OUFvemxtTTk5c1dvZlFDQS1RbXdGNlpkYS1WNWlNWl9OMXFha18xd0xjWlRHUEotelpCYjVaaEJSOGhGSVZqNElUa0E?oc=5)
+
+2026-12-15 <span class="news-indication-tag">心臓発作</span>
+
+<span class="news-basis">対応：「心臓発作」→ 既存の適応症</span>
+
+出典: [ACROFAN Japan](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CZ3ppdkhRSmNRNkJYRGF3OUFvemxtTTk5c1dvZlFDQS1RbXdGNlpkYS1WNWlNWl9OMXFha18xd0xjWlRHUEotelpCYjVaaEJSOGhGSVZqNElUa0E?oc=5)
+
+---
 
 ### [脳卒中患者5人に1人「1年以内に死亡」…心筋梗塞は10年で23％増](https://news.google.com/rss/articles/CBMijgFBVV95cUxOWnVjUzlaTUlOcnAwTXRpSFdZZEhDVXNGVHd1LTVBZXR2QjBmYVplZktiWjZqWTFvQnBuUW5QR2dwMkFFZHZqOUw4MGRSZGwtVW5VQkhlcGJPbHFTX2t5Zk55cFFIdnZOcUJoQzYyMjNUNW92eUhPRXowMnNfbVpQRGFTQUtzVUNIRDhtSUtn?oc=5)
 
@@ -67,7 +77,7 @@ last_modified_at: 2026-12-14
 
 <span class="news-basis">対応：「血栓」→ 既存の適応症</span>
 
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/3bca0a0f70d7a30f47990329e6091669f2c4b7fe?source=rss)
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/3bca0a0f70d7a30f47990329e6091669f2c4b7fe?source=rss) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFB4Y1hpNXpXZUEwQ09EOUhZN09sc0p0VGhXdWlYTXFCT3ZOS0ZvS2ljMjFPNWs4enN1V3pJVmdRMVdhOTZRUDc1d1BzTDJCOVhrZ3N2VWpBTzd3c3hpSjNkMWtZSk9xN2FyNTFWZVFPeENyMVdKVkNMRWZPN1lnOVk?oc=5)
 
 ---
 
@@ -78,6 +88,16 @@ last_modified_at: 2026-12-14
 <span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
 
 出典: [西スポWEB OTTO!](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wTHBWN3gzMnZiVkFERGlmenpVcDRGOUp2RkRIcjZWZWlaeVZkT2l2U2VmNXp4czhwU1p2ZUJWV0V0ZFZ5bUNXZWlrcGgxSHNhOUk4WUZCQm5CaDdsbGx3?oc=5)
+
+---
+
+### [血栓回収術中の動脈内冷却生理食塩水、急性虚血性脳卒中で90日機能的自立率が高値](https://news.google.com/rss/articles/CBMiggFBVV95cUxOeUtGaGdiUm9uNWZ1UTlnSVNxeDNHSzduQkxUWS00TTZsZUEybTRPSERScFRpRm9FWjZPWkxQWmhuSVlkajJSR1p1RnpHZm5vUTVVS3JWcG1YQTZocDhxNXp0d1FIMGpGZy1FQTJ0cmdkZWFjd20yVXI4eWFpSzJyUWdB?oc=5)
+
+2026-12-12 <span class="news-indication-tag">血栓</span>
+
+<span class="news-basis">対応：「血栓」→ 既存の適応症</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiggFBVV95cUxOeUtGaGdiUm9uNWZ1UTlnSVNxeDNHSzduQkxUWS00TTZsZUEybTRPSERScFRpRm9FWjZPWkxQWmhuSVlkajJSR1p1RnpHZm5vUTVVS3JWcG1YQTZocDhxNXp0d1FIMGpGZy1FQTJ0cmdkZWFjd20yVXI4eWFpSzJyUWdB?oc=5)
 
 ---
 

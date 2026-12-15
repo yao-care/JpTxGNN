@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "リスパダール錠２ｍｇ（選） に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/risperidone/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # リスパダール錠２ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="リスパダール錠２ｍｇ（選） に関するニュースは？">
-<strong>リスパダール錠２ｍｇ（選）</strong> には現在 <strong>19 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
+<strong>リスパダール錠２ｍｇ（選）</strong> には現在 <strong>20 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/risperidone/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（19 件）
+## 関連ニュース（20 件）
+
+### [【岡山大学】大規模データを用いて統合失調症患者さんの肺がん治療の受療率を明らかに～特に](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xbl9OZzByUzFxcWRTTlhpMDZzdEljVFVMUVNHX3plNzUtWEpYbG5ZZzRCZW1MUzdGMlVxWHRVVWd2Qkw0eExyZHpWbmlMSmVQUV81SHdoSEFtSjFDUW8wMF82dzJfV3c?oc=5)
+
+2026-12-15 <span class="news-indication-tag">肺がん</span> <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xbl9OZzByUzFxcWRTTlhpMDZzdEljVFVMUVNHX3plNzUtWEpYbG5ZZzRCZW1MUzdGMlVxWHRVVWd2Qkw0eExyZHpWbmlMSmVQUV81SHdoSEFtSjFDUW8wMF82dzJfV3c?oc=5)
+
+---
 
 ### [画像87 / 92＞統合失調症で60年以上入院している患者が初めて発した言葉に衝撃。「目も耳も体も家族も…私には何もない」／ナース漫画](https://news.google.com/rss/articles/CBMibkFVX3lxTE9sWHhGWE1YOU9qQU9jT29jdXJ5ZXM4d3plTzVzRFFKLVp6dGRMLTJIbFUzbGRoSVRlaGJMeVF5SzJhQnBUTEtGdHBFOW5KSjRXOUtoZGNncVVzd1NlT3BOX0hFVVpYb1hyQ3VpeGZB?oc=5)
 

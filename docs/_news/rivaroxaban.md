@@ -74,7 +74,7 @@ last_modified_at: 2026-12-15
 
 <span class="news-basis">対応：「血栓」→ 既存の適応症</span>
 
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/3bca0a0f70d7a30f47990329e6091669f2c4b7fe?source=rss)
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/3bca0a0f70d7a30f47990329e6091669f2c4b7fe?source=rss) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFB4Y1hpNXpXZUEwQ09EOUhZN09sc0p0VGhXdWlYTXFCT3ZOS0ZvS2ljMjFPNWs4enN1V3pJVmdRMVdhOTZRUDc1d1BzTDJCOVhrZ3N2VWpBTzd3c3hpSjNkMWtZSk9xN2FyNTFWZVFPeENyMVdKVkNMRWZPN1lnOVk?oc=5)
 
 ---
 
@@ -85,6 +85,16 @@ last_modified_at: 2026-12-15
 <span class="news-basis">対応：「痛風」→ 予測適応症「痛風 (gout)」（L5）</span>
 
 出典: [IndexBox](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZjd5NHV0MkhpNmg4Nk5ERkRDVTVBeHc5Wm5PblZRWThHU1hTYTV1dXg1dFhMTUc4WFVOTGZwUkdMeVc2dGpITzVFWU9KTHN4T0p2eGlfY0J4b2Mxak1pNGtBeFFBbG5KSmtBckZOaERwc25zdUFtTDVxSnRESVBFOFN6TWw4d2xaVjVXNEx6Q0F5VXRVQkNNRUY2bFFXZ3VZZjJCMUMtWGVVdEpuRVc4U2R0Ym51ZzJEWHZvelVRY2JMM1lvdXRhVWZvTER2UmZsendRVQ?oc=5)
+
+---
+
+### [血栓回収術中の動脈内冷却生理食塩水、急性虚血性脳卒中で90日機能的自立率が高値](https://news.google.com/rss/articles/CBMiggFBVV95cUxOeUtGaGdiUm9uNWZ1UTlnSVNxeDNHSzduQkxUWS00TTZsZUEybTRPSERScFRpRm9FWjZPWkxQWmhuSVlkajJSR1p1RnpHZm5vUTVVS3JWcG1YQTZocDhxNXp0d1FIMGpGZy1FQTJ0cmdkZWFjd20yVXI4eWFpSzJyUWdB?oc=5)
+
+2026-12-12 <span class="news-indication-tag">血栓</span>
+
+<span class="news-basis">対応：「血栓」→ 既存の適応症</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiggFBVV95cUxOeUtGaGdiUm9uNWZ1UTlnSVNxeDNHSzduQkxUWS00TTZsZUEybTRPSERScFRpRm9FWjZPWkxQWmhuSVlkajJSR1p1RnpHZm5vUTVVS3JWcG1YQTZocDhxNXp0d1FIMGpGZy1FQTJ0cmdkZWFjd20yVXI4eWFpSzJyUWdB?oc=5)
 
 ---
 
@@ -525,16 +535,6 @@ last_modified_at: 2026-12-15
 <span class="news-basis">対応：「血栓」→ 既存の適応症</span>
 
 出典: [CNN](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1PVUxraTRwWjR6bkQzbzdvcjhETGNQWVJMMkJLQTB6c25wQTZzSW9sSldwVlFWVHV0LUtNa0ZyYWxYVlpoYjhnRDZyVy16aURvRkRPQg?oc=5)
-
----
-
-### [【闘病】コロナ感染から約9カ月の寝たきり生活へ…20代女性を襲った『慢性疲労症候群』(メディカルドック)](https://news.yahoo.co.jp/articles/8aa3c3bf7bf8dcb48de1751161a3a05be59b6f21?source=rss)
-
-2026-11-17 <span class="news-indication-tag">関節リウマチ</span>
-
-<span class="news-basis">対応：「関節リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/8aa3c3bf7bf8dcb48de1751161a3a05be59b6f21?source=rss)
 
 ---
 

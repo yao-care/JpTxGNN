@@ -41,6 +41,26 @@ last_modified_at: 2026-12-15
 
 ## 関連ニュース（50 件）
 
+### [『慢性胃炎』の主な原因は“ピロリ菌”？ 進行すると胃がんリスクが高まる理由と受診の目安を医師が解説 (メディカルドック)](https://news.google.com/rss/articles/CBMijgFBVV95cUxQN084VXZ0Ri1nTE0wTFhuRWRyYlFXZXcyWnV6bE5lblFrN3pWaEkzemxrZ2UwcVd6QTJYYTRPSkRwN29PS3UzMFdiUlEtODNTNlVySEdnWEdPdzUyMGhYTVRBbHd2ckY5VkhWUll0SGpRTUh3eTd0YndaWHEtOWFaUmRPLWR2Tm1lY1VHY1NR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">胃がん</span> <span class="news-indication-tag">胃炎</span>
+
+<span class="news-basis">対応：「胃がん」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxQN084VXZ0Ri1nTE0wTFhuRWRyYlFXZXcyWnV6bE5lblFrN3pWaEkzemxrZ2UwcVd6QTJYYTRPSkRwN29PS3UzMFdiUlEtODNTNlVySEdnWEdPdzUyMGhYTVRBbHd2ckY5VkhWUll0SGpRTUh3eTd0YndaWHEtOWFaUmRPLWR2Tm1lY1VHY1NR?oc=5)
+
+---
+
+### [60歳の患者に対する乳がん手術と同時乳房再建手術。](https://news.google.com/rss/articles/CBMioAFBVV95cUxOcHh6S2VlR0Qyc1hMcllXaVlIUGQ5Xy1ITlloZ0FjYTZwYU5ZQnd4UmxQb3U4UXNuY29BbHFmNFdNRmwwdVB5YVNrTXhDSHVPRHlnOEt2Vi02M3l6emlTbHdRV25KTGhfXzlfN3M4eWxsTGpWQjdyMlRtUks3cnhCWUhrVEM0ZV9nTzNXOVVmSF9vRjJlcGRCUWItUDE1Q2U5?oc=5)
+
+2026-12-15 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxOcHh6S2VlR0Qyc1hMcllXaVlIUGQ5Xy1ITlloZ0FjYTZwYU5ZQnd4UmxQb3U4UXNuY29BbHFmNFdNRmwwdVB5YVNrTXhDSHVPRHlnOEt2Vi02M3l6emlTbHdRV25KTGhfXzlfN3M4eWxsTGpWQjdyMlRtUks3cnhCWUhrVEM0ZV9nTzNXOVVmSF9vRjJlcGRCUWItUDE1Q2U5?oc=5)
+
+---
+
 ### [乳房温存手術を予定する乳癌患者に対する術前MRI追加はOSやRFSの有意な延長を認めず、ブラジルのRCTより【SABCS 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUmZZMkF6TXVmRVRTYzM5N1JZWGFZOVdPWWg3dVRLZGRhNDhqWExuYWZKZWxuS1JkYi1SN0lnenRVaDZYZTZmc3N0UWFBSHN3bXVmZ1g2SUNqZXNNeDd4QnhEenA4Z0tCWUhiWUc4NWpFckg2bTRscTA5MUp0YUp0QmdaclpLZ0Yz?oc=5)
 
 2026-12-15 <span class="news-indication-tag">乳癌</span>
@@ -81,6 +101,16 @@ last_modified_at: 2026-12-15
 
 ---
 
+### [イ・ヘヨン「母は1日前に胃がん」肺がん診断当時を回想](https://news.google.com/rss/articles/CBMihwFBVV95cUxPa2w0dHRmTHRfZDU4akhyVjdUM1Z4MFFEaEZGX0ZvdUhoLUptci1fczluT0JUdndLT0lQTXVKbWlUUm5NZWV4cThmWVhtYUo1T0YzWk5lbEF5NUx4cmR1TFVWS25CNUkyQ19uN19lcUJoVzVGU2w3VGxyRmlHeUhzM1ViSXNrVXc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">胃がん</span> <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「胃がん」→ 既存の適応症</span>
+
+出典: [조선일보](https://news.google.com/rss/articles/CBMihwFBVV95cUxPa2w0dHRmTHRfZDU4akhyVjdUM1Z4MFFEaEZGX0ZvdUhoLUptci1fczluT0JUdndLT0lQTXVKbWlUUm5NZWV4cThmWVhtYUo1T0YzWk5lbEF5NUx4cmR1TFVWS25CNUkyQ19uN19lcUJoVzVGU2w3VGxyRmlHeUhzM1ViSXNrVXc?oc=5)
+
+---
+
 ### [ダナン市は乳がんの予防と対策に関する計画を策定した。](https://news.google.com/rss/articles/CBMif0FVX3lxTE54QjNSTGMyS1oxZzBxNkhTZkNEWGRVSFJqVFI3aXRINk5QbzFCTzU4aTR2NThIdHA4UVIxVVhwTFNUSm12VzdFTHdBT3J1Mm9FZFRhb1lkWlFMQmphVk9uTUw3dktnUHJ4eElzT0lFY3NGZ0NaYlVQR245MDVQcnM?oc=5)
 
 2026-12-14 <span class="news-indication-tag">乳がん</span>
@@ -118,6 +148,16 @@ last_modified_at: 2026-12-15
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE0wbk1vcE5qbW9uSnRwZlphYnV1N3UyYWhzX2FTell6NGsyNjdKbXBwWkNPWkZlTENaREFSZ09LN0hVanBOcE5Sdnk5RXZJRmdrNTg0MHM5OFJYbWNZc0JUNUFsN3RfUTZkZTZFYmtmWHFCcFA3?oc=5)
+
+---
+
+### [初期乳がん患者向け新薬、米国で承認…巨大市場を狙う（朝鮮日報日本語版）](https://news.google.com/rss/articles/CBMif0FVX3lxTE01Z1dXLVIwNnZBb3dUN3hsRUFPa3MyR0tnREFWS1k0d3hzMmZXQjZGcUJhdmJDQ3FRaVlBMk9WMllrdnAwOUZsUFlhVFBjOEdqRFNTR2VDNVVBRm9pZWhPMy1CZFp3LUVLaHhJZ0JpNVBYeVFhTm9WT0h4c2xBWDA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE01Z1dXLVIwNnZBb3dUN3hsRUFPa3MyR0tnREFWS1k0d3hzMmZXQjZGcUJhdmJDQ3FRaVlBMk9WMllrdnAwOUZsUFlhVFBjOEdqRFNTR2VDNVVBRm9pZWhPMy1CZFp3LUVLaHhJZ0JpNVBYeVFhTm9WT0h4c2xBWDA?oc=5)
 
 ---
 
@@ -498,46 +538,6 @@ last_modified_at: 2026-12-15
 <span class="news-basis">対応：「白血病」→ 既存の適応症</span>
 
 出典: [Excite エキサイト](https://news.google.com/rss/articles/CBMic0FVX3lxTE42RUFrSURrUWt1dFR1eC1RR3hjTGQ1eEZRTDNUN0NYT0FrNzRTVHM3eGNVLWo3LXJTR3pPb09na2hENFdQLVU0eVlwaWljSmxQRTE5b2ttNzR0Wm9Qd190cmlqLTNpMHk1eWxjenVINFB1Qjg?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMieEFVX3lxTE1GMjhlMVRITVBESmRELVN3OGs4cVJUbkFOZ21CeUFFa1MxRXczbnVxTEZpMU5PVzNIRzA1RW1hLWdfWnk5bll5ZFN2QmUzQ3lqZFVjS0FqQXRuWk9mUGVyNGVvWGRlZGRBMkZBdTJ5RDBIZEJjc25oR9IBfkFVX3lxTE5XRVVtRWlHRnczcHVxZFdZajloVWY4MzJMY3BsQXEzRzZfcTBHT0dLWkhFaTVoRVNCNTZtQWxHTi0tYXRfd3gwcklpVGMyemxkM2k1TGdTeFJ3VTVlRHBYenVlS3kxWjVJdzh1cmozdkY3M20tbmxOYUk4NUZvQQ?oc=5)
-
----
-
-### [カルナバイオが底堅い、慢性リンパ性白血病治療関連で特許査定](https://news.google.com/rss/articles/CBMiYEFVX3lxTE4ybHk2SEM0THoyeFIwVk9sd0FqQXFvTHJkcEhYSi1hS1QwTzZ5QUVmNlE1cUhRSGFqRGt2elVDeTllVDJPc2xhZ3RvUXFreEtEcGFCWjhkN3pZMmdkUzZCag?oc=5)
-
-2026-12-10 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
-
-出典: [株探](https://news.google.com/rss/articles/CBMiYEFVX3lxTE4ybHk2SEM0THoyeFIwVk9sd0FqQXFvTHJkcEhYSi1hS1QwTzZ5QUVmNlE1cUhRSGFqRGt2elVDeTllVDJPc2xhZ3RvUXFreEtEcGFCWjhkN3pZMmdkUzZCag?oc=5)
-
----
-
-### [白血病患う松尾さん（浅口）へエール 俳優阿部寛さんから「ファイト」の色紙](https://news.google.com/rss/articles/CBMiY0FVX3lxTE43RVJvUkdwRVg4amMxenhKZUMyX2NiSmRDNnozRjNtc0x1MkcySnRBVmxqTENxV1hLSGYtRlBDV2dIMGNxLTBSbUJrUmRDdzZ1OHRaY1FtREtWWXZyUVh2Z2FHQQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMiY0FVX3lxTE43RVJvUkdwRVg4amMxenhKZUMyX2NiSmRDNnozRjNtc0x1MkcySnRBVmxqTENxV1hLSGYtRlBDV2dIMGNxLTBSbUJrUmRDdzZ1OHRaY1FtREtWWXZyUVh2Z2FHQQ?oc=5)
-
----
-
-### [31歳で白血病の治療を受けているハウ・ホアンさんの状況：母親のことを感情的に思い出す。](https://news.google.com/rss/articles/CBMinwFBVV95cUxNeXV0Uno4azdiMVNGMDVJVzN3N0h2T1A1V2NtcExfVjlMbEtwOGFBc0ZsM3FQMmJ2Z0dMZ3RJWDZ4S1I0cGdtUjdON0JzZHBfYl93X1ZtMDR6a1lpQnpCVDV5MVZxbEt2ZHI5VnpLTmM1ekdFMzFoeEtmRTZkUVl6WXJmVTFHSmp4ZVB3dExid2ZPX0R1Nko2bVYtaVRLNTQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNeXV0Uno4azdiMVNGMDVJVzN3N0h2T1A1V2NtcExfVjlMbEtwOGFBc0ZsM3FQMmJ2Z0dMZ3RJWDZ4S1I0cGdtUjdON0JzZHBfYl93X1ZtMDR6a1lpQnpCVDV5MVZxbEt2ZHI5VnpLTmM1ekdFMzFoeEtmRTZkUVl6WXJmVTFHSmp4ZVB3dExid2ZPX0R1Nko2bVYtaVRLNTQ?oc=5)
-
----
-
-### [COVID-19感染後、積極的な治療を要する自己免疫性炎症性リウマチ性疾患の発症が約2倍に](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HTlRPN3FGVDBJd2lDYjBYdmoxMWlWcFg1bUJ0UzhGRG8wMUFtWks1WW50UFNGN2tnM0FrWkFhc3RoZHJ6SlkzLVdQMGhtTGlmRVJZYmFvX3paV0d2UlBHOUMwTE0wQQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">リウマチ</span>
-
-<span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
-
-出典: [大阪大学](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HTlRPN3FGVDBJd2lDYjBYdmoxMWlWcFg1bUJ0UzhGRG8wMUFtWks1WW50UFNGN2tnM0FrWkFhc3RoZHJ6SlkzLVdQMGhtTGlmRVJZYmFvX3paV0d2UlBHOUMwTE0wQQ?oc=5)
 
 ---
 

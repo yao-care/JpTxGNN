@@ -44,6 +44,26 @@ last_modified_at: 2026-12-15
 
 ## 関連ニュース（50 件）
 
+### [米国糖尿病学会、糖尿病診療ガイドライン「Standards of Care in Diabetes—2027」を発表](https://news.google.com/rss/articles/CBMia0FVX3lxTE40RnlLQXJHZWdMQ0lzb2FLWjNYeXBFT2V5bl9mQ2hkak1GTFYydkdXZWNlTzdmWGFyQVo2Y0RjbDcwVkMtWWZKd2JvVnlMUDZubHViaVFreUhRYWxkdXhTTGdQV0dXTzhHTWRN?oc=5)
+
+2026-12-15 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [糖尿病リソースガイド](https://news.google.com/rss/articles/CBMia0FVX3lxTE40RnlLQXJHZWdMQ0lzb2FLWjNYeXBFT2V5bl9mQ2hkak1GTFYydkdXZWNlTzdmWGFyQVo2Y0RjbDcwVkMtWWZKd2JvVnlMUDZubHViaVFreUhRYWxkdXhTTGdQV0dXTzhHTWRN?oc=5)
+
+---
+
+### [ミスター血圧の異名を持つ医師「数値だけを根拠に安易に処方される降圧剤は飲みたくない」 重複処方で“下がりすぎ”の懸念、転倒や副作用にも要注意](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9mT2dLTGpOeU83TTdYbE9DQWZDSFlCWEc1SFVkd1BsNFE3bGUwTmtuLVJOQkdJdlAwWlZFUjg4SVFCbVRmLWow?oc=5)
+
+2026-12-15 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [マネーポストWEB](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9mT2dLTGpOeU83TTdYbE9DQWZDSFlCWEc1SFVkd1BsNFE3bGUwTmtuLVJOQkdJdlAwWlZFUjg4SVFCbVRmLWow?oc=5)
+
+---
+
 ### [糖尿病のサインは「手」に表れる!? 見逃してはいけない『4つのサイン』と、初期段階で発見する“裏ワザ”(メディカルドック)](https://news.yahoo.co.jp/articles/0d648b864de15525ac84e369262a1caa97d73c69?source=rss)
 
 2026-12-14 <span class="news-indication-tag">糖尿病</span>
@@ -211,6 +231,16 @@ last_modified_at: 2026-12-15
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/b564b8ba4cc8b7c91944e83a3e3f3ab01843ebf6?source=rss)
+
+---
+
+### [血糖値の日内変動や日差変動にも注意 糖尿病未満でも必要なチェック （3ページ目）](https://news.google.com/rss/articles/CBMimgFBVV95cUxNMGwxWVBtYXZCbGI3MFJwTHdFQy1yR0g2QXp4QkxNcWRKYUhVWXRpdVFuTnZTS0JDaV9WNm1vbHNyeWJ3VGdpV0p4ajBlSFVvVnJSN0ZWMERjTWlES2pLOXlxZ29scUV5OWVmU0ZwVnRpSG9uenQ2QTFhUkZPNE1XSVpoVHYxT0c4U19rRzNmeUVnNWxKZU1tVkh3?oc=5)
+
+2026-12-10 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [日本経済新聞](https://news.google.com/rss/articles/CBMimgFBVV95cUxNMGwxWVBtYXZCbGI3MFJwTHdFQy1yR0g2QXp4QkxNcWRKYUhVWXRpdVFuTnZTS0JDaV9WNm1vbHNyeWJ3VGdpV0p4ajBlSFVvVnJSN0ZWMERjTWlES2pLOXlxZ29scUV5OWVmU0ZwVnRpSG9uenQ2QTFhUkZPNE1XSVpoVHYxT0c4U19rRzNmeUVnNWxKZU1tVkh3?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ last_modified_at: 2026-12-15
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [毎日新聞](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Gd2x0TmdUeTVyUktOMWd1aXF1RWE1enVOLUVBVU9obE0tc3k2TmwyQTFFV0dqTnI2aGRIdHhqWEU0N3cyaUIzWG43UHFMVjA5SjVxRlRqamZCVUF2U0ZWVmFoSFljZEo5?oc=5)
-
----
-
-### [トマトジュース、飲み過ぎると糖尿病になる？管理栄養士が解説](https://news.google.com/rss/articles/CBMicEFVX3lxTE9aS2p3clBuVGl5TllOa1lRX3hpWm02c2lNbDJHc1FzVGFMVXZTWXBHRENpTWltZ1V0S1BBeHFpSjRZMnhIdU5LYjhtZjlQcVNrRHNwVDhfNWxEdUlva010M0VJUTNyRXJoWGVNVUgyUnk?oc=5)
-
-2026-12-02 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [スポーツナビ](https://news.google.com/rss/articles/CBMicEFVX3lxTE9aS2p3clBuVGl5TllOa1lRX3hpWm02c2lNbDJHc1FzVGFMVXZTWXBHRENpTWltZ1V0S1BBeHFpSjRZMnhIdU5LYjhtZjlQcVNrRHNwVDhfNWxEdUlva010M0VJUTNyRXJoWGVNVUgyUnk?oc=5)
-
----
-
-### [ごく初期にコラーゲン減少 変形性関節症の軟骨で](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbkVhRzRHQ3BJSmt2cDRZQkJMbm9YNTNfc1FLam94RE5kemtzYmowaFM3dE85NTU2Yi1vbENtV2p4SVhXVmJpaWtzTTJfQ2hXZ1ViNi1VMmh3Z0RLWTVQb2ZuMGxkQk1GLTdyR2JkY1FEbWxadVpCcUJSM2JKTlY1bkhyVUlsdnFU?oc=5)
-
-2026-12-01 <span class="news-indication-tag">変形性関節症</span>
-
-<span class="news-basis">対応：「変形性関節症」→ 既存の適応症</span>
-
-出典: [北海道新聞デジタル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbkVhRzRHQ3BJSmt2cDRZQkJMbm9YNTNfc1FLam94RE5kemtzYmowaFM3dE85NTU2Yi1vbENtV2p4SVhXVmJpaWtzTTJfQ2hXZ1ViNi1VMmh3Z0RLWTVQb2ZuMGxkQk1GLTdyR2JkY1FEbWxadVpCcUJSM2JKTlY1bkhyVUlsdnFU?oc=5)
-
----
-
-### [「角膜潰瘍」の“4つの原因”と日常リスク！『糖尿病』やドライアイも要注意](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZYlgxOFlaTlNDWjVNVFNfaEkyRUwxZnl2Qkc4ajBCUXotSjh0ckN1dWprSWJJTzh3VDJfdzZnOFYzUmdKYlVUcURPQzNwUG5faTNjeTZkYldVUEZjeGZZ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZYlgxOFlaTlNDWjVNVFNfaEkyRUwxZnl2Qkc4ajBCUXotSjh0ckN1dWprSWJJTzh3VDJfdzZnOFYzUmdKYlVUcURPQzNwUG5faTNjeTZkYldVUEZjeGZZ?oc=5)
 
 ---
 

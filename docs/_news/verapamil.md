@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="ワソラン錠４０ｍｇ（選） に関するニュースは？">
-<strong>ワソラン錠４０ｍｇ（選）</strong> には現在 <strong>23 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
+<strong>ワソラン錠４０ｍｇ（選）</strong> には現在 <strong>25 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ last_modified_at: 2026-12-15
 <p><a href="{{ '/drugs/verapamil/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（23 件）
+## 関連ニュース（25 件）
+
+### [心臓発作や脳卒中が発生する数日前に予測：Before Health IntelligenceのAI技術を評価する「PREDICT-HS」 - ACROFAN Japan](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CZ3ppdkhRSmNRNkJYRGF3OUFvemxtTTk5c1dvZlFDQS1RbXdGNlpkYS1WNWlNWl9OMXFha18xd0xjWlRHUEotelpCYjVaaEJSOGhGSVZqNElUa0E?oc=5)
+
+2026-12-15 <span class="news-indication-tag">心臓発作</span>
+
+<span class="news-basis">対応：「心臓発作」→ 既存の適応症</span>
+
+出典: [ACROFAN Japan](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CZ3ppdkhRSmNRNkJYRGF3OUFvemxtTTk5c1dvZlFDQS1RbXdGNlpkYS1WNWlNWl9OMXFha18xd0xjWlRHUEotelpCYjVaaEJSOGhGSVZqNElUa0E?oc=5)
+
+---
+
+### [急性の症状を緩和する「郄門」は胸の痛みや動悸、鼻血や吐血にも用いるツボ(家庭画報.com)](https://news.yahoo.co.jp/articles/be8c55677fc90cffa00d5c89e78d2826d709bd7a?source=rss)
+
+2026-12-15 <span class="news-indication-tag">動悸</span>
+
+<span class="news-basis">対応：「動悸」→ 既存の適応症</span>
+
+出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/be8c55677fc90cffa00d5c89e78d2826d709bd7a?source=rss)
+
+---
 
 ### [脳卒中患者5人に1人「1年以内に死亡」…心筋梗塞は10年で23％増](https://news.google.com/rss/articles/CBMijgFBVV95cUxOWnVjUzlaTUlOcnAwTXRpSFdZZEhDVXNGVHd1LTVBZXR2QjBmYVplZktiWjZqWTFvQnBuUW5QR2dwMkFFZHZqOUw4MGRSZGwtVW5VQkhlcGJPbHFTX2t5Zk55cFFIdnZOcUJoQzYyMjNUNW92eUhPRXowMnNfbVpQRGFTQUtzVUNIRDhtSUtn?oc=5)
 

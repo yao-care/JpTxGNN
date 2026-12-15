@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ハルナールＤ錠０．２ｍｇ（選） に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/tamsulosin/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # ハルナールＤ錠０．２ｍｇ（選） 関連ニュース
@@ -50,7 +50,7 @@ last_modified_at: 2026-12-14
 
 <span class="news-basis">対応：「脱毛症」→ 予測適応症「脱毛症 (alopecia)」（L5）</span>
 
-出典: [産経ニュース](https://news.google.com/rss/articles/CBMiogFBVV95cUxQOVlUQjE4TmtjdXFKMUVxd2F2Y2pYTDJYZWx3OUN0VWZxaGk3MmZrSm5VcXU0OW8yQi0yWU1OTVNnUWRGMDJReVlvdUQxc0QzQTdTQVlqTWhEdVVNQ1RybnZWc0F4aWp0Y25lY0p3RERvdUE2NjZsOWM1eXExXzRNRHVyeHJNOFpGZzR5N2x3bkJKVWh5MjE5b1RLOHk4S0dRQ1E?oc=5) · [オリコンニュース](https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2eUk3cjVjbUU4S2EtTnAtMG9jOHZCODRqM3VKdU43UHBJUlVyd0hWLUU1M1FkMWQtMHpyeDM3VkZUQzE0UEZjNlpsWU9zSDJKeV8wZS1R?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxQekh0RXF3R0ZqNWZIYVItWXBpTklOZW1ZeFFwX3Fabk16ZzdRV1F5M2Zoa1d1by1OeDlBaktRcXJiNWk1aXlfSV92MjNFUzdsZ3Y3THBOajFmVzNTa0UxbTNkSzNjWGVGMml2WGVTcG01emg3T0lmUEtvN0ZlYXUxVWNtQjh1UC03S01DWE53?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IcWNFbUcwV1QyTDd2YzRtQzc0cGk4RkpaS01vaVJONEd1NzZHRTFxME11ZXJIcTBHeGxxOFZhcmZTUXppNkx3WGxlUjVVMG1aWmk3aHBmNldUNGpHb2Q0?oc=5)
+出典: [産経ニュース](https://news.google.com/rss/articles/CBMiogFBVV95cUxQOVlUQjE4TmtjdXFKMUVxd2F2Y2pYTDJYZWx3OUN0VWZxaGk3MmZrSm5VcXU0OW8yQi0yWU1OTVNnUWRGMDJReVlvdUQxc0QzQTdTQVlqTWhEdVVNQ1RybnZWc0F4aWp0Y25lY0p3RERvdUE2NjZsOWM1eXExXzRNRHVyeHJNOFpGZzR5N2x3bkJKVWh5MjE5b1RLOHk4S0dRQ1E?oc=5) · [オリコンニュース](https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2eUk3cjVjbUU4S2EtTnAtMG9jOHZCODRqM3VKdU43UHBJUlVyd0hWLUU1M1FkMWQtMHpyeDM3VkZUQzE0UEZjNlpsWU9zSDJKeV8wZS1R?oc=5)
 
 ---
 

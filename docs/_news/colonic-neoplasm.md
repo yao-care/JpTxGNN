@@ -33,6 +33,14 @@ last_modified_at: 2026-12-15
 
 ## 関連ニュース（50 件）
 
+### [「腸活」と「大腸がん予防」は別もの。食生活を見直すための“無理なく続く習慣”3つ (2026年12月15日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oMFlPWDdwb0pKWmpiSklDMDRFUkN4QVZiTVRRYnNvZzlPNk5sUUpsUHRTcTJhWUZ5cFM2TTZuNHNCMFB0TTFHNHU3V1NLMUJfZ1FLdVpMNjcyWXg2LWc?oc=5)
+
+2026-12-14
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oMFlPWDdwb0pKWmpiSklDMDRFUkN4QVZiTVRRYnNvZzlPNk5sUUpsUHRTcTJhWUZ5cFM2TTZuNHNCMFB0TTFHNHU3V1NLMUJfZ1FLdVpMNjcyWXg2LWc?oc=5)
+
+---
+
 ### [「毎日ヨーグルトを食べているから安心」は危険？　実は「大腸がん」リスクを高める5つの“落とし穴”【医師解説】](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0ZHp1Y2t6RXJhZEhhNTE5RUJKbUIwRXQzRWJCSG1UTTZlUGhIOUZUbEZQTW9WRHVwR3p3NzZESlBPYnBySmxoTjlHTUJsa2JPTjRYMElxNnEwdWI5aExFRkliZ3PSAWpBVV95cUxNZzhDX1RoeThWRzRkd1dtdWluUk1sY3BVVGd1aTZVbklSdHZOQVRtSHd2c1JOTHBzMlFrRUNjZmprVmNOY19DU3hsT3VRc3pwZHNWemozQ0xlQ2ZXa29PdGxOLWRweldJdE1n?oc=5)
 
 2026-12-13
@@ -422,14 +430,6 @@ last_modified_at: 2026-12-15
 2026-12-02
 
 出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMidkFVX3lxTE90SDBXb0JSaHdSYzRJZTIxYVdGZEl1ckJpMGY2WTRwT25aUzhSNVFDdUtnS2ZMS1FETkNKcUZ5cmdRS0JOc0RxeDFmYUMwdkdrRXpIQjEtWXNpTVlvY3R2MWh1a29ZYXl1RkdET0U2Y0ZwQU1qTGc?oc=5)
-
----
-
-### [ウインナーを1日2本増やすと…「大腸がん」リスク18％上昇？ 加工肉＆赤肉が招く危険なメカニズム【医師が解説】](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5hVVFwNzVPQ0IxTTVQc1lNZ3pNYnQyaDlzYkQ2NFlwSUxMZWphYklqTzZOMEZaRXlCVXgtdHJyZWxyaUVLQXl6N0U3RXdRVWpVNzFBVm5fbE9VaVE0Vzh1d09RYw?oc=5)
-
-2026-12-02
-
-出典: [Infoseek](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5hVVFwNzVPQ0IxTTVQc1lNZ3pNYnQyaDlzYkQ2NFlwSUxMZWphYklqTzZOMEZaRXlCVXgtdHJyZWxyaUVLQXl6N0U3RXdRVWpVNzFBVm5fbE9VaVE0Vzh1d09RYw?oc=5)
 
 ---
 

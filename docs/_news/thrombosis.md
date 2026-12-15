@@ -3,9 +3,9 @@ layout: default
 title: "血栓 (thrombosis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "血栓 (thrombosis) に関する健康ニュース。ニュース 4 件、関連医薬品 3 件。"
+description: "血栓 (thrombosis) に関する健康ニュース。ニュース 5 件、関連医薬品 3 件。"
 permalink: /news/thrombosis/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # 血栓 (thrombosis) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="血栓 (thrombosis) に関するニュースは？">
-<strong>血栓 (thrombosis)</strong> には現在 <strong>4 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>血栓 (thrombosis)</strong> には現在 <strong>5 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -32,13 +32,21 @@ last_modified_at: 2026-12-14
 </ul>
 </div>
 
-## 関連ニュース（4 件）
+## 関連ニュース（5 件）
 
 ### [【闘病】夏バテだと思っていた吐き気と体重8kg減…18歳で難病『バッド・キアリ症候群』(メディカルドック)](https://news.yahoo.co.jp/articles/3bca0a0f70d7a30f47990329e6091669f2c4b7fe?source=rss)
 
 2026-12-13
 
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/3bca0a0f70d7a30f47990329e6091669f2c4b7fe?source=rss)
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/3bca0a0f70d7a30f47990329e6091669f2c4b7fe?source=rss) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFB4Y1hpNXpXZUEwQ09EOUhZN09sc0p0VGhXdWlYTXFCT3ZOS0ZvS2ljMjFPNWs4enN1V3pJVmdRMVdhOTZRUDc1d1BzTDJCOVhrZ3N2VWpBTzd3c3hpSjNkMWtZSk9xN2FyNTFWZVFPeENyMVdKVkNMRWZPN1lnOVk?oc=5)
+
+---
+
+### [血栓回収術中の動脈内冷却生理食塩水、急性虚血性脳卒中で90日機能的自立率が高値](https://news.google.com/rss/articles/CBMiggFBVV95cUxOeUtGaGdiUm9uNWZ1UTlnSVNxeDNHSzduQkxUWS00TTZsZUEybTRPSERScFRpRm9FWjZPWkxQWmhuSVlkajJSR1p1RnpHZm5vUTVVS3JWcG1YQTZocDhxNXp0d1FIMGpGZy1FQTJ0cmdkZWFjd20yVXI4eWFpSzJyUWdB?oc=5)
+
+2026-12-12
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiggFBVV95cUxOeUtGaGdiUm9uNWZ1UTlnSVNxeDNHSzduQkxUWS00TTZsZUEybTRPSERScFRpRm9FWjZPWkxQWmhuSVlkajJSR1p1RnpHZm5vUTVVS3JWcG1YQTZocDhxNXp0d1FIMGpGZy1FQTJ0cmdkZWFjd20yVXI4eWFpSzJyUWdB?oc=5)
 
 ---
 

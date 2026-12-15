@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "腎臓がん (clear cell renal carcinoma) 関連ニュース"
+title: "腎細胞がん (clear cell renal carcinoma) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "腎臓がん (clear cell renal carcinoma) に関する健康ニュース。ニュース 9 件、関連医薬品 1 件。"
+description: "腎細胞がん (clear cell renal carcinoma) に関する健康ニュース。ニュース 10 件、関連医薬品 1 件。"
 permalink: /news/clear-cell-renal-carcinoma/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
-# 腎臓がん (clear cell renal carcinoma) 関連ニュース
+# 腎細胞がん (clear cell renal carcinoma) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="腎臓がん (clear cell renal carcinoma) に関するニュースは？">
-<strong>腎臓がん (clear cell renal carcinoma)</strong> には現在 <strong>9 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<p class="key-answer" data-question="腎細胞がん (clear cell renal carcinoma) に関するニュースは？">
+<strong>腎細胞がん (clear cell renal carcinoma)</strong> には現在 <strong>10 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「腎臓がん」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「腎細胞がん」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-14
 </ul>
 </div>
 
-## 関連ニュース（9 件）
+## 関連ニュース（10 件）
+
+### [腎細胞がんステージ4、闘病を経てたどり着いた無理のない生活](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5EV2hFQ29PRDhDQ0hvSFlKSW13X1N0TDdtaXE5dncyZDRLWVdpRW1qdS10MFE1UGpic0NLRE96YTNaTVdfQ1c3dGFUMVBSZGNWMXVz?oc=5)
+
+2026-12-15
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5EV2hFQ29PRDhDQ0hvSFlKSW13X1N0TDdtaXE5dncyZDRLWVdpRW1qdS10MFE1UGpic0NLRE96YTNaTVdfQ1c3dGFUMVBSZGNWMXVz?oc=5)
+
+---
 
 ### [研究：新たなAIツールがCTスキャンによる腎臓がんの検出を支援。](https://news.google.com/rss/articles/CBMingFBVV95cUxOR1FvZzMtYWhWN0lIaW9uSVdTc29nVmVzZDVTMnlmSVpmbmk4WWRtaUdJOUVMSVhWR0UweHI3S3JVUXdlRjlTTlZVMHNhNTBUN2F3ai1Oamd3NUFZNTNJSlRiSkItYmphLXFaTFRRY2VldTg5QUhtdkN4dWZlQXphTmR6TU5kZGtTQlE4XzEzUmM1UDVIYmtLazgxOGVSUQ?oc=5)
 

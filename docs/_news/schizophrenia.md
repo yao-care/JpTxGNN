@@ -3,9 +3,9 @@ layout: default
 title: "統合失調症 (schizophrenia) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "統合失調症 (schizophrenia) に関する健康ニュース。ニュース 18 件、関連医薬品 14 件。"
+description: "統合失調症 (schizophrenia) に関する健康ニュース。ニュース 19 件、関連医薬品 14 件。"
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # 統合失調症 (schizophrenia) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="統合失調症 (schizophrenia) に関するニュースは？">
-<strong>統合失調症 (schizophrenia)</strong> には現在 <strong>18 件</strong>の関連ニュースと 14 件の関連医薬品があります。
+<strong>統合失調症 (schizophrenia)</strong> には現在 <strong>19 件</strong>の関連ニュースと 14 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -50,7 +50,15 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 関連ニュース（18 件）
+## 関連ニュース（19 件）
+
+### [【岡山大学】大規模データを用いて統合失調症患者さんの肺がん治療の受療率を明らかに～特に](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xbl9OZzByUzFxcWRTTlhpMDZzdEljVFVMUVNHX3plNzUtWEpYbG5ZZzRCZW1MUzdGMlVxWHRVVWd2Qkw0eExyZHpWbmlMSmVQUV81SHdoSEFtSjFDUW8wMF82dzJfV3c?oc=5)
+
+2026-12-15
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xbl9OZzByUzFxcWRTTlhpMDZzdEljVFVMUVNHX3plNzUtWEpYbG5ZZzRCZW1MUzdGMlVxWHRVVWd2Qkw0eExyZHpWbmlMSmVQUV81SHdoSEFtSjFDUW8wMF82dzJfV3c?oc=5)
+
+---
 
 ### [画像87 / 92＞統合失調症で60年以上入院している患者が初めて発した言葉に衝撃。「目も耳も体も家族も…私には何もない」／ナース漫画](https://news.google.com/rss/articles/CBMibkFVX3lxTE9sWHhGWE1YOU9qQU9jT29jdXJ5ZXM4d3plTzVzRFFKLVp6dGRMLTJIbFUzbGRoSVRlaGJMeVF5SzJhQnBUTEtGdHBFOW5KSjRXOUtoZGNncVVzd1NlT3BOX0hFVVpYb1hyQ3VpeGZB?oc=5)
 

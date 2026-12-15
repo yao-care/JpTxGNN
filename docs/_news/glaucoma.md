@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "緑内障 (glaucoma) に関する健康ニュース。ニュース 16 件、関連医薬品 6 件。"
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # 緑内障 (glaucoma) 関連ニュース
@@ -44,6 +44,14 @@ last_modified_at: 2026-12-13
 
 ## 関連ニュース（16 件）
 
+### [緑内障で通院が続く70歳以上、外来の年間上限は21万6000円。高額療養費はどこで効く？70〜74歳は医療費が年108万円を超えたとき（LIMO）](https://news.google.com/rss/articles/CBMif0FVX3lxTE0yeDhnQk1HX3d3ZU9wS1hVLWdXTVBiRkJhRks4QVEtdEVUUDNIMkMtMGRKcUZtWkZZU2k5dGRTYXpVc2Ruck92cW1KMUZkZG56YVVwcVotT0Jnd3lPaVpuczlJamRmRGxDQTEzR1ZHWjJVRXY0eThzbG1EWjZGUmM?oc=5)
+
+2026-12-14
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE0yeDhnQk1HX3d3ZU9wS1hVLWdXTVBiRkJhRks4QVEtdEVUUDNIMkMtMGRKcUZtWkZZU2k5dGRTYXpVc2Ruck92cW1KMUZkZG56YVVwcVotT0Jnd3lPaVpuczlJamRmRGxDQTEzR1ZHWjJVRXY0eThzbG1EWjZGUmM?oc=5)
+
+---
+
 ### [コメント | 中村江里子、57歳で「閉塞隅角緑内障」が判明し手術へ 医師から「すぐに手術の日程を決めてください！」](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KOWpqUXYzLVpEY2cwX2JtaWJ4aGRsWnlqOElLaVdrazhqYVpndzZ6VndyV1MwWWRLVVk5cUVmenlFVDNfLUY5MWd6QjE3a0FvVTJvcHNXU19WZw?oc=5)
 
 2026-12-12
@@ -72,15 +80,7 @@ last_modified_at: 2026-12-13
 
 2026-12-10
 
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SRU1nYzFBZWV4WlNPb0QxaENBVWY0MDhJeEY3WFVvQlg0djhtXzNmNURHZ0tfeHB5UTBORHZLbmhWMi1jdTJsRzUwU2pTUHBrM2FUT2JJOTRCZHNQUHc?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE95aTRJWDZQX1h3cEJIdFcxTGN1aVFMbE1UTEx0SDByS2Q4ZUhnVDNrb1JZMG1MUkctN1Z3TGhmaUJtM2hHYnlaTkdGQXVVajNpQ0tjdWtUTEVWaFRETFdyLTF4ZXNPVVoxbXZGT3Z0QnFoS3VhajJUMDJ2TkE?oc=5)
-
----
-
-### [緑内障で通院が続く70歳以上、外来の年間上限は21万6000円。高額療養費はどこで効く？70〜74歳は医療費が年108万円を超えたとき（LIMO）](https://news.google.com/rss/articles/CBMif0FVX3lxTE0yeDhnQk1HX3d3ZU9wS1hVLWdXTVBiRkJhRks4QVEtdEVUUDNIMkMtMGRKcUZtWkZZU2k5dGRTYXpVc2Ruck92cW1KMUZkZG56YVVwcVotT0Jnd3lPaVpuczlJamRmRGxDQTEzR1ZHWjJVRXY0eThzbG1EWjZGUmM?oc=5)
-
-2026-12-10
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE0yeDhnQk1HX3d3ZU9wS1hVLWdXTVBiRkJhRks4QVEtdEVUUDNIMkMtMGRKcUZtWkZZU2k5dGRTYXpVc2Ruck92cW1KMUZkZG56YVVwcVotT0Jnd3lPaVpuczlJamRmRGxDQTEzR1ZHWjJVRXY0eThzbG1EWjZGUmM?oc=5)
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SRU1nYzFBZWV4WlNPb0QxaENBVWY0MDhJeEY3WFVvQlg0djhtXzNmNURHZ0tfeHB5UTBORHZLbmhWMi1jdTJsRzUwU2pTUHBrM2FUT2JJOTRCZHNQUHc?oc=5)
 
 ---
 

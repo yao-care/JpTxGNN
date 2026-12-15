@@ -32,6 +32,22 @@ last_modified_at: 2026-12-15
 
 ## 関連ニュース（50 件）
 
+### [『慢性的な孤独』で認知症リスク増？一人暮らしでなくても要注意、親世代の脳を守る「心のつながり」(ヨガジャーナルオンライン)](https://news.yahoo.co.jp/articles/e280d6af048afc5a4b9d13fa742ea342d5a6939b?source=rss)
+
+2026-12-15
+
+出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/e280d6af048afc5a4b9d13fa742ea342d5a6939b?source=rss)
+
+---
+
+### [KSIコラム：認知症の人が自分らしく暮らすために――政策に必要な3つの支援](https://news.google.com/rss/articles/CBMib0FVX3lxTE9hdXV5bW45SUJzTFdGTXZ4V3FVQVd1MXVUbVktN3JlTDUtdFJGeUJnM1p2WDNPUEwzYTdITUpjNVFBNElLSEV2elBFSHZhZ1puOTVmdHlob1ZpREtxSy1HUjJqTFp0Skstd1UwR054Yw?oc=5)
+
+2026-12-15
+
+出典: [紀尾井町戦略研究所株式会社](https://news.google.com/rss/articles/CBMib0FVX3lxTE9hdXV5bW45SUJzTFdGTXZ4V3FVQVd1MXVUbVktN3JlTDUtdFJGeUJnM1p2WDNPUEwzYTdITUpjNVFBNElLSEV2elBFSHZhZ1puOTVmdHlob1ZpREtxSy1HUjJqTFp0Skstd1UwR054Yw?oc=5)
+
+---
+
 ### [1回15秒、1日2分弱 激しめの運動が認知症リスク低下と関連](https://news.google.com/rss/articles/CBMiaEFVX3lxTE41TDZNcmthdGxpSGhGZWljWGE4NU84eWRpcTFjT2wtRzJjVHo3b1VlVzU4RlZQWFg1YzJ0MXFhbWhRM2xFOVdRd2pyNEhKU05LanBHR19SdlB3RmJZRnlWZXRYMUhENWZu?oc=5)
 
 2026-12-14
@@ -413,22 +429,6 @@ last_modified_at: 2026-12-15
 2026-11-19
 
 出典: [PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBERkNjeFBpbkNwN0M0TjFXR0Frc3lLbVU4OWtUYlBNNUt2MjBEcU1wMnk0RW00MnRNMDNyYnBQZVFTY3FkNjVqcGY3cjhkSDBvTWY0SQ?oc=5)
-
----
-
-### [脳の健康、早期に意識を 認知症予防へイベント イーライリリー](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qbXVvMklndExveElzM2haUXJ3dmdXRFBQRHdHdk5aUnB4SkFhaHU3UHFEWTRPSlpQZFV3NGw3ZWZLQ1lpeldwblpiS0NiaGZpdjRPM0Zvck9YMzUxWnh2X1dMZTA?oc=5)
-
-2026-11-19
-
-出典: [十勝毎日新聞](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qbXVvMklndExveElzM2haUXJ3dmdXRFBQRHdHdk5aUnB4SkFhaHU3UHFEWTRPSlpQZFV3NGw3ZWZLQ1lpeldwblpiS0NiaGZpdjRPM0Zvck9YMzUxWnh2X1dMZTA?oc=5)
-
----
-
-### [「うっかり昼寝」が続くのは認知症の前ぶれ？ 記憶の衰えより先に現れる「サイン」（クーリエ・ジャポン）](https://news.google.com/rss/articles/CBMif0FVX3lxTE82djNHcWxsRl9RM1NmUXdhSkdtbTBqUlJyRngyb1NaY01SSVRFMC1IRjdVTFFrTkhmY0txZGJMYmY4MVJBYXZQb2thZGI1TjY1X09vMzIwaEZlSkRsZDk4TzhkU0VPZWlIVkxCOGFtc0RaUGxtNVZsMmtZTGpsVzQ?oc=5)
-
-2026-11-19
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE82djNHcWxsRl9RM1NmUXdhSkdtbTBqUlJyRngyb1NaY01SSVRFMC1IRjdVTFFrTkhmY0txZGJMYmY4MVJBYXZQb2thZGI1TjY1X09vMzIwaEZlSkRsZDk4TzhkU0VPZWlIVkxCOGFtc0RaUGxtNVZsMmtZTGpsVzQ?oc=5)
 
 ---
 
