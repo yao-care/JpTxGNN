@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Carfilzomib に関する健康ニュース。予測適応症 5 件。"
 permalink: /news/carfilzomib/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Carfilzomib 関連ニュース
@@ -38,6 +38,16 @@ last_modified_at: 2026-12-14
 </div>
 
 ## 関連ニュース（50 件）
+
+### [Ⅱ期トリプルネガティブ乳がんの70代女性、標準治療で使う免疫系治療薬の副作用が心配 がん電話相談から](https://news.google.com/rss/articles/CBMidkFVX3lxTE5xcTZCUXo5MkpPV09VNGM1a1p4MWF1b1NZejVsV3hEbHNMOEkzYUcwQ0VkM1JGZDFzTFc5SXBPVmZUZE0wUndnWU5hczlJUGJ2YXZlOUFMQ3p6bjlfNTdlS2lCaXQ2ZTFnY0NJZ1dvNDVmb204Nmc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">トリプルネガティブ乳がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「melanoma」（L4）</span>
+
+出典: [産経ニュース](https://news.google.com/rss/articles/CBMidkFVX3lxTE5xcTZCUXo5MkpPV09VNGM1a1p4MWF1b1NZejVsV3hEbHNMOEkzYUcwQ0VkM1JGZDFzTFc5SXBPVmZUZE0wUndnWU5hczlJUGJ2YXZlOUFMQ3p6bjlfNTdlS2lCaXQ2ZTFnY0NJZ1dvNDVmb204Nmc?oc=5)
+
+---
 
 ### [ＢＤで注目のバン仲村が「悪性リンパ腫の疑い」約４ｃｍの腫瘍発見「視力も落ちて涙袋のあたりにシコリが」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtSFYtR0daM3NKQ3dkLVVuWDM1OVY2a3Jzdm5zSkpLcW5LRkoyd0FvNHRaaGI5YUtfaXZITE54S2NvUW5XbDkxVEgxVXpSWUZjNGFTazdCYUNlbVBQRUtKc0dPeDl5ZUU?oc=5)
 
@@ -89,6 +99,16 @@ last_modified_at: 2026-12-14
 
 ---
 
+### [画像64 / 227＞「限りなく黒です」医師に乳がんを告知された誕生日！抗がん剤から手術にいたるまでを赤裸々に描く【インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTFAwbWNJQXlxUWpmdlRxb2lWdHZlem9lc3lVQmJzeGZuTkthUGluZlRrT1BXcDdILU45VEg3WHBZWjJmSkRtM2JDdTV6cm9aYzNIM19QUlNIa2dyWmwtX0w1ZGJ4clJTX3V1OUpPSVZR?oc=5)
+
+2026-12-13 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「melanoma」（L4）</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFAwbWNJQXlxUWpmdlRxb2lWdHZlem9lc3lVQmJzeGZuTkthUGluZlRrT1BXcDdILU45VEg3WHBZWjJmSkRtM2JDdTV6cm9aYzNIM19QUlNIa2dyWmwtX0w1ZGJ4clJTX3V1OUpPSVZR?oc=5)
+
+---
+
 ### [若年層におけるがんの増加：生物学的年齢から読み取れる手がかり。](https://news.google.com/rss/articles/CBMihwFBVV95cUxPb2dNY01YNEtjX0k3SkZSYmpXTmZrcHFfTjV1TVhUME8tWExQQUNFMXFGaVZRX0tNRXllckpnZ2JCNXpicklibVNILWlDc0NoS0pmOVMzNmN0S1lVbktyTV8wWUZBcklEbTZtakNuZlJPU2RWZUlxMlJrcWJyUWRmejNjdmxpLWc?oc=5)
 
 2026-12-13 <span class="news-indication-tag">がん</span>
@@ -116,6 +136,16 @@ last_modified_at: 2026-12-14
 <span class="news-basis">対応：「腫瘍」→ 予測適応症「melanoma」（L4）</span>
 
 出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5VNG5HLTFnelNiWUFXd3hKUVVOM09DSjU0N0Jwa3B1TFp4S2hmNU9kbzVlQ0piMkdPSEliZm1yc1U2WFA2ekl4RF9ZTlV2cG42QXBLemxGZkxDQVllLXBMSFFySlFjY0tHU3l1bElR?oc=5)
+
+---
+
+### [高リスクHR陽性HER2陰性早期乳癌に対する術後アベマシクリブ上乗せはPIK3CA遺伝子変異例や浸潤性小葉癌では効果が弱まる可能性【SABCS 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSkJEYnVpQVkyMjI5YVhPdS1CMXI4dHVvRnJDNDN3NVVwSTBqcDJsMGt3UWpJWHJZZWpUdHJXUFNUdFktVlRwVXgweG43UWRlN0QyOWJHM2RlcVBMY0VYWk1sZnhBT1hlOHJFTjFLMkJMX3V2NElPQXhpR2tLeWJ5ZnJfNGlobHBz?oc=5)
+
+2026-12-13 <span class="news-indication-tag">癌</span> <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">対応：「癌」→ 予測適応症「melanoma」（L4）</span>
+
+出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSkJEYnVpQVkyMjI5YVhPdS1CMXI4dHVvRnJDNDN3NVVwSTBqcDJsMGt3UWpJWHJZZWpUdHJXUFNUdFktVlRwVXgweG43UWRlN0QyOWJHM2RlcVBMY0VYWk1sZnhBT1hlOHJFTjFLMkJMX3V2NElPQXhpR2tLeWJ5ZnJfNGlobHBz?oc=5)
 
 ---
 
@@ -506,36 +536,6 @@ last_modified_at: 2026-12-14
 <span class="news-basis">対応：「がん」→ 予測適応症「melanoma」（L4）</span>
 
 出典: [タウンニュース](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIMnR5VjNyNDJPcXZGQnF1U01nc1JqdExjRkdMd1JscTc4bVRXcDBQdGhKXzJ5QVUwWDYwMjA3dFVtRVlaa180V29SWXY1dS1ZTmNKWW1yOTg3R2QyZEtZS1NpOUs?oc=5)
-
----
-
-### [すい臓がんユーチューバー、「元気だね。本当にがんなの？」と聞かれることに本音「どういう意味？」（スポニチアネックス）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1Fd1RHaUFXMFRZMTR6cjBkRlU0R1JPXzQ2eV9RMUI2QnZ4QUM5c25NT0I1M1dmc1dNSllhbW5JcUYybm1MOXA4TzlOZ190S2VYQjlsNTYwT0dGQkFXSnNiQWNKYnlOX0pXZmstQkYyNlJ4Qm9uTUtINkwwRHpCTmM?oc=5)
-
-2026-12-10 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「melanoma」（L4）</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1Fd1RHaUFXMFRZMTR6cjBkRlU0R1JPXzQ2eV9RMUI2QnZ4QUM5c25NT0I1M1dmc1dNSllhbW5JcUYybm1MOXA4TzlOZ190S2VYQjlsNTYwT0dGQkFXSnNiQWNKYnlOX0pXZmstQkYyNlJ4Qm9uTUtINkwwRHpCTmM?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNTkY1VU54dmdhQmRlQzZuUzRtS2FwZjJCQWRIZmstZ25RV3VrTmdBazc5dV81M0ZTeWx6QllVTUR0cWxsUjhuUTh5eHJ2WEVpWlJEUFAyZ3dDcGUyS3hDRzl5MGhqdURNd1VPUV9nd05FV2dBV2ptNktaS2EzT2lxR0lMNHpnbUI5c09kWUZn?oc=5)
-
----
-
-### [がんおよび自己免疫疾患の治療に向けた治療薬の創薬・開発を手掛けるBioTechの"Georgiamune"がSeries Bで$95Mを調達 - AT PARTNERS](https://news.google.com/rss/articles/CBMicEFVX3lxTE51UmI3UENnNXVJUkFHeVY2N2d0LUowWFRra0lJZ2M3R3NtSDBkaTJWQ1E3N29jN0tVNFU4Q3R4MVQwS2FRamFSdVN6ZzZoa3pIODdjX2JQSGI2OTAyVjNIdVdFYUQ5N2lfbFdrZDBoZHg?oc=5)
-
-2026-12-10 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「melanoma」（L4）</span>
-
-出典: [AT PARTNERS](https://news.google.com/rss/articles/CBMicEFVX3lxTE51UmI3UENnNXVJUkFHeVY2N2d0LUowWFRra0lJZ2M3R3NtSDBkaTJWQ1E3N29jN0tVNFU4Q3R4MVQwS2FRamFSdVN6ZzZoa3pIODdjX2JQSGI2OTAyVjNIdVdFYUQ5N2lfbFdrZDBoZHg?oc=5)
-
----
-
-### [北村総一朗さん死去 膵臓がんとは](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBuZFhLUDNRUGtaNTBrUEhBT1pfS2ZRNzczNldiV3VoeDN6b1R4NmhUTU5EbTNfemc0UFNMdnB0dVVzMXpkb0NmNU5XMEp4YXJB?oc=5)
-
-2026-12-10 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「melanoma」（L4）</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBuZFhLUDNRUGtaNTBrUEhBT1pfS2ZRNzczNldiV3VoeDN6b1R4NmhUTU5EbTNfemc0UFNMdnB0dVVzMXpkb0NmNU5XMEp4YXJB?oc=5)
 
 ---
 

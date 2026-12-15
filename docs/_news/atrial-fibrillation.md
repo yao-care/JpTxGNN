@@ -3,9 +3,9 @@ layout: default
 title: "不整脈 (atrial fibrillation) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "不整脈 (atrial fibrillation) に関する健康ニュース。ニュース 1 件、関連医薬品 10 件。"
+description: "不整脈 (atrial fibrillation) に関する健康ニュース。ニュース 2 件、関連医薬品 10 件。"
 permalink: /news/atrial-fibrillation/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # 不整脈 (atrial fibrillation) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="不整脈 (atrial fibrillation) に関するニュースは？">
-<strong>不整脈 (atrial fibrillation)</strong> には現在 <strong>1 件</strong>の関連ニュースと 10 件の関連医薬品があります。
+<strong>不整脈 (atrial fibrillation)</strong> には現在 <strong>2 件</strong>の関連ニュースと 10 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -39,13 +39,21 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 関連ニュース（1 件）
+## 関連ニュース（2 件）
 
 ### [【医師や薬剤師が警鐘】薬の副作用でさらに薬が増える「処方カスケード」 降圧剤、糖尿病薬、鎮痛薬など注意すべき薬と悪循環を断つ防衛策（介護ポストセブン）](https://news.google.com/rss/articles/CBMif0FVX3lxTE52X0pLUDhTbEgtSFhRYWI5OFI1b1pXYXZpaDhQOUI1MW9PU2xCdzcwZkhfMUFtcHNESjAxYjNWb2NyUC1qWDVoSGltVHFhaVlIYl91eGNrZEw0UHBuUE5tSk5scFZVaE9GLUdaQ0I1V2ZreE43bEhESGZIcnV0STA?oc=5)
 
 2026-12-13
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE52X0pLUDhTbEgtSFhRYWI5OFI1b1pXYXZpaDhQOUI1MW9PU2xCdzcwZkhfMUFtcHNESjAxYjNWb2NyUC1qWDVoSGltVHFhaVlIYl91eGNrZEw0UHBuUE5tSk5scFZVaE9GLUdaQ0I1V2ZreE43bEhESGZIcnV0STA?oc=5)
+
+---
+
+### [【医師や薬剤師が警鐘】薬の副作用でさらに薬が増える「処方カスケード」 降圧剤、糖尿病薬、鎮痛薬など注意すべき薬と悪循環を断つ防衛策 (1/1)](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5VN3J0UWx1OENJam82U05RVzNaeERnXy1XMlRoLUp1ZWdsN19KazF0cEtOaWpaclJzTjl4Ml8zMVp0ODNkSVpQeVh3?oc=5)
+
+2026-12-13
+
+出典: [介護ポストセブン](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5VN3J0UWx1OENJam82U05RVzNaeERnXy1XMlRoLUp1ZWdsN19KazF0cEtOaWpaclJzTjl4Ml8zMVp0ODNkSVpQeVh3?oc=5)
 
 ---
 

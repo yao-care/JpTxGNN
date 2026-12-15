@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Doxycycline に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/doxycycline/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Doxycycline 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Doxycycline に関するニュースは？">
-<strong>Doxycycline</strong> には現在 <strong>29 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Doxycycline</strong> には現在 <strong>28 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/doxycycline/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（29 件）
+## 関連ニュース（28 件）
 
 ### [韓国ニキビ治療薬市場、輸入品の独占崩れ競争激化](https://news.google.com/rss/articles/CBMigAFBVV95cUxQWXFqcW5oWTFJNldyR01XTmRHVjQ3R1R4TldnZXF2VnJWUzI4dXl6RTNJaHBQWXlHemVRekpjbEpqelFVaFdBT055T2kxVjRua2hObEpSYlNkOUJkeEw3bU9ENEw3SFVObXRHUXFLQjRPSHpIenlZQTdGVmRJOGNZQdIBlAFBVV95cUxPMVQ1RzZxbEJmRkNISnF2NzhGc3dDM2l1YTFrQklBN2h6UWNZVmZNckhaNnl2aEN5cHVBM2xURS14M3p1bk9qdks2OXNzeE92em9xci1kWThydU5DWlpMa19tODhtUXV1bGlmWXlGODZUTE1vOFVndGNFb1NXWWQ2ZGV0X3NfTjVxRjNEQjFoUlNWb0Nn?oc=5)
 
@@ -71,16 +71,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaVVvTm5mTXhabTk2LUVFSFNJaWRNUUVPdjJvWXZUT201VmpyYkNKUzlZNWdKN2hhR09WQjhPQy1lbExNTHg1a3pNNnkwaGRYLU5MeEVGUDFEUV9iSElsT3ZlVE5ZRW5obXQ3X1JoX3NPbGEzTjY1WU1TTU1VbVZYbTIzV0tkenNK?oc=5)
-
----
-
-### [インフルエンザA型感染後2日目に急性呼吸不全を発症。](https://news.google.com/rss/articles/CBMibkFVX3lxTE13eTFPRW1VMjZJb01ib1pYVmN0NllBazdncU42WFNRLVFZMUcxeHNUenBxM2VCQk10S2szWVNMZFMtWWNMN1E5czZMcVRQOEtLRHBpdDhhcmZ5SllaTDBXOWJONWhRUV9QaU9tZTlB?oc=5)
-
-2026-12-11 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">呼吸不全</span>
-
-<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMibkFVX3lxTE13eTFPRW1VMjZJb01ib1pYVmN0NllBazdncU42WFNRLVFZMUcxeHNUenBxM2VCQk10S2szWVNMZFMtWWNMN1E5czZMcVRQOEtLRHBpdDhhcmZ5SllaTDBXOWJONWhRUV9QaU9tZTlB?oc=5)
 
 ---
 

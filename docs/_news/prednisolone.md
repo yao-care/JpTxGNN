@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "プレドネマ注腸２０ｍｇ に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/prednisolone/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # プレドネマ注腸２０ｍｇ 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="プレドネマ注腸２０ｍｇ に関するニュースは？">
-<strong>プレドネマ注腸２０ｍｇ</strong> には現在 <strong>45 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>プレドネマ注腸２０ｍｇ</strong> には現在 <strong>47 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/prednisolone/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（45 件）
+## 関連ニュース（47 件）
+
+### [ドロンズ石本、過酷な大陸縦断旅を達成も…“猿岩石の二番煎じ”に苦悩「本当に大っ嫌いでした」　円形脱毛症も告白](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYVNxOV9MRlJoWGhRV1Ixa09qMjRndUg5WXBTbHRZNW1XRDVZVWtYMWtkY3FOSzczQ0VLVUtEdEJCQWEtcUJBMWtodWt5UWU0eGdPZk9CQUtEbEl1SmNMVnNucUx6eEhpUERxd2F2VjdJY3g5TUhNMDJSMFRMTW5hRTZtUVl5UlVmOEx5dV81TDV3Tmh0VGozMDdCS1g2WGV0eTN0NWtITjVmb0NxeHYySUpNYk5hMndaVW5MNVM2WGxfdXpaX25mNkxSZU9mMk5LM09Db0tn0gGGAUFVX3lxTE1HSzB4eWFMWWRGempoWk95RHBGZng4YXVKV2RzcTRjZE1jczRUQlFfcjAwSDVKZFFmMzdKXy1XRXBRMFRKZmJ5N1VDMHZjOTVRR0VrMkU5dV9Xam9nWDhybW9EcVlyQm92b2dKVTAyclJ6dFIyUXhKS1kyRjlkMXlnRUUtQklR?oc=5)
+
+2026-12-14 <span class="news-indication-tag">円形脱毛症</span>
+
+<span class="news-basis">対応：「円形脱毛症」→ 予測適応症「円形脱毛症 (alopecia areata)」（L5）</span>
+
+出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYVNxOV9MRlJoWGhRV1Ixa09qMjRndUg5WXBTbHRZNW1XRDVZVWtYMWtkY3FOSzczQ0VLVUtEdEJCQWEtcUJBMWtodWt5UWU0eGdPZk9CQUtEbEl1SmNMVnNucUx6eEhpUERxd2F2VjdJY3g5TUhNMDJSMFRMTW5hRTZtUVl5UlVmOEx5dV81TDV3Tmh0VGozMDdCS1g2WGV0eTN0NWtITjVmb0NxeHYySUpNYk5hMndaVW5MNVM2WGxfdXpaX25mNkxSZU9mMk5LM09Db0tn0gGGAUFVX3lxTE1HSzB4eWFMWWRGempoWk95RHBGZng4YXVKV2RzcTRjZE1jczRUQlFfcjAwSDVKZFFmMzdKXy1XRXBRMFRKZmJ5N1VDMHZjOTVRR0VrMkU5dV9Xam9nWDhybW9EcVlyQm92b2dKVTAyclJ6dFIyUXhKS1kyRjlkMXlnRUUtQklR?oc=5) · [オリコンニュース](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DVVBtU2tGcDFjQ0QyNjZxYzZXMnlQRkFUMmVoLTQyQVdWUzFDRlRMOGhCelI2WTJHVkhsc2gyejg5aDlhVTFQamNEVndMLUU?oc=5) · [オリコンニュース](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BV2J0elgxaEJPLXNpa2xZSFNkb3hOcFI0eFlxN3dyTHBKUFFKUF8xYURMUjdoeVlXWlFIQkRhZTdqa2xVMXl2b3pHM3BMY0ltSzRKQ1lQMjMxUQ?oc=5) · [Infoseek](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCcW0tUDZMZkoxQWplcmxCa3dHbWZ4bG9VTnNPam5PenNWRnpQcl8zNThnbUNaakNPeVdoejhJb1FrNU5kaEdJdUV0MUVMdGdwMFhBN0lnM0dEYXYzX3pv?oc=5) · [オリコンニュース](https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wTDBxbnNOVkVsejJBLWtRbDdGR3pRdG0wRjFGU0ZpazQyZ0xHZGhXblJNT080TnNVOFRXc3dUZFp4b2YzTUo1Ulh5OWQ0eFh4RUk3dEFvTUpvdw?oc=5) · [オリコンニュース](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LT3ZXRS1qQXVFdlZtODk4WmViLURabF9FeEVCQ3J5YnR3SEpDUjc4UjF2eGp5N0RmdklxOXNKYWUxcUN3WXNBdGJGc2NIMUVVUXMtY0NfYlJaUQ?oc=5) · [オリコンニュース](https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0M3FxYXRXb0RMaDBoQW9lcmFyaFlCdzk3aldBcGlHeXhpQUZhY08wX2F0SDdGV3JIb2hQTWpiUUJUVjZhRVRna1hGbF9HdGtLNUIwOGZEanhCZw?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9senZ1ZUJ6VkxOcFNaRGFDajE5QXpySTkxR2EtWUhteGsxVEpHazNzSzI5Q0ItNHdUSXJWc2tKbUJxcnl5bG54UWlsWWgtSlFHWEt6VGtMbHdUenZXTkJ3?oc=5)
+
+---
+
+### [『電波少年』ヒッチハイク芸人・ドロンズ石本「本当に大っ嫌いでしたね、猿岩石が」円形脱毛症になるほど思い悩んだ過去](https://news.google.com/rss/articles/CBMif0FVX3lxTE5hdjlEUzdwS3NKRFpUZkMzWXhTb3pTVVpxdDMyNVBsTDR1RmNLLVRYa3FvdkZKUnoyQkFmNkxYZWF1T3h2aVY5aGM3NVZXeVpNTUtzTUdDdkZqbGRMbkVtX2g0QThORlFPSlZKR1VPbHdxdTBTMGlNWE0yZHhjR00?oc=5)
+
+2026-12-14 <span class="news-indication-tag">円形脱毛症</span>
+
+<span class="news-basis">対応：「円形脱毛症」→ 予測適応症「円形脱毛症 (alopecia areata)」（L5）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5hdjlEUzdwS3NKRFpUZkMzWXhTb3pTVVpxdDMyNVBsTDR1RmNLLVRYa3FvdkZKUnoyQkFmNkxYZWF1T3h2aVY5aGM3NVZXeVpNTUtzTUdDdkZqbGRMbkVtX2g0QThORlFPSlZKR1VPbHdxdTBTMGlNWE0yZHhjR00?oc=5) · [WEBザテレビジョン](https://news.google.com/rss/articles/CBMiUkFVX3lxTE40LUJxcVJ1Z041R3poX19DNTN6T1NJd1dCMUFvdGFUWFZVaTBST3JnWGwwa2pjdXE0VkRHbEd5QUNXek1LcHVpM1llZmVQMHFZc3c?oc=5)
+
+---
 
 ### [57歳♥さゆり、“最大9センチ”円形脱毛症の現状を告白 前向きな姿勢に小田切ヒロも涙「『私は私』っていうのがすごく伝わる」](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XM0QzSXF5anZpZ0tIcmVzZFVqeWJHaERMNk1YeVNraDZpVHdRQWxZWXNLRlROdTE4RGppRGlnZkYtQ0JwMmZPeklPMWdZc0RZekpiNzNjb3dWREhyZlE?oc=5)
 

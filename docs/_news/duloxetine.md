@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "サインバルタカプセル３０ｍｇ（選） に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/duloxetine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # サインバルタカプセル３０ｍｇ（選） 関連ニュース
@@ -54,6 +54,26 @@ last_modified_at: 2026-12-14
 
 ---
 
+### [食べるものとは無関係のある習慣に血糖値を下げる可能性、研究結果を解説](https://news.google.com/rss/articles/CBMirgFBVV95cUxQT1paWmg1cFBmY2JINnVUbkVDcHRxcms1dmNxdGZTa1IzTmRGQXRXQUVBbVBiSWktVVZubHBhTGJRTVNvMldISF95azFfTHBETFZuUDVWX3RFQlFyNkhDLW5MTHptNldnVWNHU3k5UW5NQ0pDbTkyVDZlY24ybjZyallhVy1nVWVXOWxqd1A2VDVTdjB6UVNSZ1NNZ293a25LcGp3dFptdXlVNGl6RUE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [ELLE](https://news.google.com/rss/articles/CBMirgFBVV95cUxQT1paWmg1cFBmY2JINnVUbkVDcHRxcms1dmNxdGZTa1IzTmRGQXRXQUVBbVBiSWktVVZubHBhTGJRTVNvMldISF95azFfTHBETFZuUDVWX3RFQlFyNkhDLW5MTHptNldnVWNHU3k5UW5NQ0pDbTkyVDZlY24ybjZyallhVy1nVWVXOWxqd1A2VDVTdjB6UVNSZ1NNZ293a25LcGp3dFptdXlVNGl6RUE?oc=5)
+
+---
+
+### [1型糖尿病、いま知っておきたいこと｜松田友和](https://news.google.com/rss/articles/CBMia0FVX3lxTFBqQlhpUzNEVC1RVk9MQ3hyVjhMbHhlV3IxTUMyc2NjclhEMzV2SjhYTVdwdjVOS2plTFhOeFhLbUZTRkotbF93bWctVklqSFJBMHg2cEVKSklza3EwS1lPRTZiMWFBeUp6VkEw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [JIJICO](https://news.google.com/rss/articles/CBMia0FVX3lxTFBqQlhpUzNEVC1RVk9MQ3hyVjhMbHhlV3IxTUMyc2NjclhEMzV2SjhYTVdwdjVOS2plTFhOeFhLbUZTRkotbF93bWctVklqSFJBMHg2cEVKSklza3EwS1lPRTZiMWFBeUp6VkEw?oc=5)
+
+---
+
 ### [「運動習慣」は速歩きだけでいい？2型糖尿病の人が組み合わせたい“もう一つの運動” (2026年12月13日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nempGWU9BSzJpMmZwbFJvMXZUVE5NVnJHWllLSFdFN29Ibm9udGRRVDUtSGFXclc0ZVVQaG9GVmU2bUVFYzZieWtNRGxBWUhEV213cEs1Z3NzSGxTM0E?oc=5)
 
 2026-12-13 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">2型糖尿病</span>
@@ -71,6 +91,26 @@ last_modified_at: 2026-12-14
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE52X0pLUDhTbEgtSFhRYWI5OFI1b1pXYXZpaDhQOUI1MW9PU2xCdzcwZkhfMUFtcHNESjAxYjNWb2NyUC1qWDVoSGltVHFhaVlIYl91eGNrZEw0UHBuUE5tSk5scFZVaE9GLUdaQ0I1V2ZreE43bEhESGZIcnV0STA?oc=5)
+
+---
+
+### [【医師や薬剤師が警鐘】薬の副作用でさらに薬が増える「処方カスケード」 降圧剤、糖尿病薬、鎮痛薬など注意すべき薬と悪循環を断つ防衛策 (1/1)](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5VN3J0UWx1OENJam82U05RVzNaeERnXy1XMlRoLUp1ZWdsN19KazF0cEtOaWpaclJzTjl4Ml8zMVp0ODNkSVpQeVh3?oc=5)
+
+2026-12-13 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">不整脈</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [介護ポストセブン](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5VN3J0UWx1OENJam82U05RVzNaeERnXy1XMlRoLUp1ZWdsN19KazF0cEtOaWpaclJzTjl4Ml8zMVp0ODNkSVpQeVh3?oc=5)
+
+---
+
+### [なぜ血糖値は冬に悪化しがちなのか？ 知っておきたい糖尿病治療の現在地（THE21オンライン）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUVVieFlseWFHbTZJMlNaOVdCcXBka2VfOFZWd05OWTlYVHNLZ2dWT0dRYUplVGQwOWxWUEdoWmNLeDBLWERHeWF3empVdEZVaVVfQ3E2aXhTU19oc0hBNXI0ek16aDNHcmRzSEFYVTAtZ2FfdFRYNUc5a0Y4RzZvTm9uVWYzSkJq?oc=5)
+
+2026-12-13 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUVVieFlseWFHbTZJMlNaOVdCcXBka2VfOFZWd05OWTlYVHNLZ2dWT0dRYUplVGQwOWxWUEdoWmNLeDBLWERHeWF3empVdEZVaVVfQ3E2aXhTU19oc0hBNXI0ek16aDNHcmRzSEFYVTAtZ2FfdFRYNUc5a0Y4RzZvTm9uVWYzSkJq?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ last_modified_at: 2026-12-14
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZYlgxOFlaTlNDWjVNVFNfaEkyRUwxZnl2Qkc4ajBCUXotSjh0ckN1dWprSWJJTzh3VDJfdzZnOFYzUmdKYlVUcURPQzNwUG5faTNjeTZkYldVUEZjeGZZ?oc=5)
-
----
-
-### [糖尿病の入院食が「角砂糖18個分」…血糖値478で緊急入院した作家に、病院が“大盛り白米”を出した根深い矛盾](https://news.google.com/rss/articles/CBMif0FVX3lxTFA4U1VqOGJiYW4wVV90ZmpRcTJuWHU0UFNWeEhlZTc0RzFkUEw0NDlkQ3NvUWtMSjd5YnVyUFY5Rkp3Zi11MTNXckNYNnF0X25RcVJRaDZvR3EyTE9qdUtzSXJhLWNtWXZ3VGtLZ2hZd2JJMmx2SDdmbXFPeTRYQmc?oc=5)
-
-2026-11-30 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFA4U1VqOGJiYW4wVV90ZmpRcTJuWHU0UFNWeEhlZTc0RzFkUEw0NDlkQ3NvUWtMSjd5YnVyUFY5Rkp3Zi11MTNXckNYNnF0X25RcVJRaDZvR3EyTE9qdUtzSXJhLWNtWXZ3VGtLZ2hZd2JJMmx2SDdmbXFPeTRYQmc?oc=5)
-
----
-
-### [糖尿病の入院食が「角砂糖18個分」…血糖値478で緊急入院した作家に、病院が“大盛り白米”を出した根深い矛盾](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5fWEE1aHhsejVCMHZ6YjQyU290SUlyUTh1cnBRa3FiS3JuYjdhQUpSRS13QnM3N3VQdVRROXpJWDVOemtzckJZUHVmOA?oc=5)
-
-2026-11-30 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [文春オンライン](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5fWEE1aHhsejVCMHZ6YjQyU290SUlyUTh1cnBRa3FiS3JuYjdhQUpSRS13QnM3N3VQdVRROXpJWDVOemtzckJZUHVmOA?oc=5)
-
----
-
-### [重度のうつ病を公表 はらぺこツインズ 姉のかこ（35）「頭が死ぬほど痛い」病気が悪化](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LdDFFVmFOQWdGU1FvQzJmWTItcjFxQTJDckJYQUdWNnhmWkVLeWcxdWpPWk1qNVdsTHZrb2h6dHZ2Ql9qNkRUc2VmRXNfeEZnVmd4Vk1rWWlZOXA1TUwzRUhlVk02RWPSAWxBVV95cUxQdUNuYmJGc3VHT1pQZTlqZ0JteEZ6ZUJvZjhRTVlEbHh6NWs2dF84TnpmcWNmb2ZGdVF1RFFLZGJHX29kdHNRMExuU3Awc2hDQ1hPYVR6QUl1YVBqYUZzUkJ5RFlkanZDRTlxN0s?oc=5)
-
-2026-11-28 <span class="news-indication-tag">うつ病</span>
-
-<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
-
-出典: [Infoseek](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LdDFFVmFOQWdGU1FvQzJmWTItcjFxQTJDckJYQUdWNnhmWkVLeWcxdWpPWk1qNVdsTHZrb2h6dHZ2Ql9qNkRUc2VmRXNfeEZnVmd4Vk1rWWlZOXA1TUwzRUhlVk02RWPSAWxBVV95cUxQdUNuYmJGc3VHT1pQZTlqZ0JteEZ6ZUJvZjhRTVlEbHh6NWs2dF84TnpmcWNmb2ZGdVF1RFFLZGJHX29kdHNRMExuU3Awc2hDQ1hPYVR6QUl1YVBqYUZzUkJ5RFlkanZDRTlxN0s?oc=5)
-
----
-
-### [【最新研究】糖尿病の人が血圧を厳しく下げても「認知症」は減らず “脳の小さな傷み”と高血圧のリスクを医師が解説](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4weFRBX3NSUXpqTU5iX1owc0lmd2VEVVhLQlg0Sk9CaE5WMTNPOFZOSm9EWWNMWk94U3pETXZxY2hscUthY3ZRRTJLZ2dJT3Y5Mm9pS2tlVkFKczVWNDZj?oc=5)
-
-2026-11-28 <span class="news-indication-tag">認知症</span> <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4weFRBX3NSUXpqTU5iX1owc0lmd2VEVVhLQlg0Sk9CaE5WMTNPOFZOSm9EWWNMWk94U3pETXZxY2hscUthY3ZRRTJLZ2dJT3Y5Mm9pS2tlVkFKczVWNDZj?oc=5)
 
 ---
 

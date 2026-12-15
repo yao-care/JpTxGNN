@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Imipenem に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/imipenem/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Imipenem 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Imipenem に関するニュースは？">
-<strong>Imipenem</strong> には現在 <strong>47 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>Imipenem</strong> には現在 <strong>49 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,11 +41,11 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/imipenem/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（47 件）
+## 関連ニュース（49 件）
 
 ### [敗血症疑い、救急搬送中の抗菌薬投与は予後を改善するか／JAMA｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE50Tll6UGRjYW9tNmdwUjFMN2RhUlJVY1VQc243eUxab2RUZ1ZTaWJEcnkycV96d2doOGpldHhPRGltdi1ZWlpuRGVDZHFlREVFZ1lNbWRxU213YV9rTkk0?oc=5)
 
-2026-12-13 <span class="news-indication-tag">敗血症</span>
+2026-12-14 <span class="news-indication-tag">敗血症</span>
 
 <span class="news-basis">対応：「敗血症」→ 既存の適応症</span>
 
@@ -113,6 +113,16 @@ last_modified_at: 2026-12-13
 
 ---
 
+### [【2026年】東京都の副鼻腔炎治療 おすすめしたい11医院](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVSFhDXzVHQnBsMnBzZzBDc1F4ZFNSVGVETkcwQ3JiVzhZaWdJQXFBZGdwdFBjLW1lVmpOMjhsMUxSa0RleEdTSERvTEM1a2pRcmFtdVRGZlhPcWVKR05PZTVn?oc=5)
+
+2026-12-11 <span class="news-indication-tag">副鼻腔炎</span>
+
+<span class="news-basis">対応：「副鼻腔炎」→ 予測適応症「副鼻腔炎 (sinusitis)」（L5）</span>
+
+出典: [メディカルドック](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVSFhDXzVHQnBsMnBzZzBDc1F4ZFNSVGVETkcwQ3JiVzhZaWdJQXFBZGdwdFBjLW1lVmpOMjhsMUxSa0RleEdTSERvTEM1a2pRcmFtdVRGZlhPcWVKR05PZTVn?oc=5)
+
+---
+
 ### [韓国のPenitrium Bio、リウマチ事業権を返還し抗がん剤に集中…CnPharmから30億ウォン（約3.6億円）で技術導入 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE11SnY2eWZoZmc3NDNEbHRaZ0RXLU1URTQ3LUVKdFk1eWxobnNXaHFmOGhpTjFYc2lPR05SNndwRklRc29uUkV1cUh2YXg2d2g5UjM3Z0RaR2RiaWxGb0pSeU14RzAtRGFWbUt4WkFqZ3ZjYk1y?oc=5)
 
 2026-12-11 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">リウマチ</span>
@@ -170,6 +180,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
 
 出典: [大阪大学](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HTlRPN3FGVDBJd2lDYjBYdmoxMWlWcFg1bUJ0UzhGRG8wMUFtWks1WW50UFNGN2tnM0FrWkFhc3RoZHJ6SlkzLVdQMGhtTGlmRVJZYmFvX3paV0d2UlBHOUMwTE0wQQ?oc=5)
+
+---
+
+### [副鼻腔炎に抗生物質の使用を正当化する臨床徴候、症状はない｜CareNet.com](https://news.google.com/rss/articles/CBMiXkFVX3lxTE82cXdLeVFLakxwVnctSUtOeUhTaTZaSVBOMUxBa0NwQlprMTFORkd0NlVIMkNTWXJHR0tIUWdsdDFqbFFPa2Y4LWttWkRud1NNWm9EUXJCd0dXYUN4bHc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">副鼻腔炎</span>
+
+<span class="news-basis">対応：「副鼻腔炎」→ 予測適応症「副鼻腔炎 (sinusitis)」（L5）</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiXkFVX3lxTE82cXdLeVFLakxwVnctSUtOeUhTaTZaSVBOMUxBa0NwQlprMTFORkd0NlVIMkNTWXJHR0tIUWdsdDFqbFFPa2Y4LWttWkRud1NNWm9EUXJCd0dXYUN4bHc?oc=5)
 
 ---
 

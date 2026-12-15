@@ -3,9 +3,9 @@ layout: default
 title: "トリプルネガティブ乳がん (estrogen-receptor negative breast cancer) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "トリプルネガティブ乳がん (estrogen-receptor negative breast cancer) に関する健康ニュース。ニュース 1 件、関連医薬品 2 件。"
+description: "トリプルネガティブ乳がん (estrogen-receptor negative breast cancer) に関する健康ニュース。ニュース 2 件、関連医薬品 2 件。"
 permalink: /news/estrogen-receptor-negative-breast-cancer/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
 # トリプルネガティブ乳がん (estrogen-receptor negative breast cancer) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="トリプルネガティブ乳がん (estrogen-receptor negative breast cancer) に関するニュースは？">
-<strong>トリプルネガティブ乳がん (estrogen-receptor negative breast cancer)</strong> には現在 <strong>1 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>トリプルネガティブ乳がん (estrogen-receptor negative breast cancer)</strong> には現在 <strong>2 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## 関連ニュース（1 件）
+## 関連ニュース（2 件）
+
+### [Ⅱ期トリプルネガティブ乳がんの70代女性、標準治療で使う免疫系治療薬の副作用が心配 がん電話相談から](https://news.google.com/rss/articles/CBMidkFVX3lxTE5xcTZCUXo5MkpPV09VNGM1a1p4MWF1b1NZejVsV3hEbHNMOEkzYUcwQ0VkM1JGZDFzTFc5SXBPVmZUZE0wUndnWU5hczlJUGJ2YXZlOUFMQ3p6bjlfNTdlS2lCaXQ2ZTFnY0NJZ1dvNDVmb204Nmc?oc=5)
+
+2026-12-14
+
+出典: [産経ニュース](https://news.google.com/rss/articles/CBMidkFVX3lxTE5xcTZCUXo5MkpPV09VNGM1a1p4MWF1b1NZejVsV3hEbHNMOEkzYUcwQ0VkM1JGZDFzTFc5SXBPVmZUZE0wUndnWU5hczlJUGJ2YXZlOUFMQ3p6bjlfNTdlS2lCaXQ2ZTFnY0NJZ1dvNDVmb204Nmc?oc=5)
+
+---
 
 ### [【闘病】脇の上の“パチンコ玉ほどのしこり”は『トリプルネガティブ乳がん』だった](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HVVFmdThOcjhLUkVwbDJfczVqWUZtc1lOTk9TQ0Nabk1VT3FfVlE1TnRRV0V3dHdVQXE2SWlQNG54RmE5bUE4ZWlBbW5nZmJDNHhsdFNpUGRxRnJpejNn?oc=5)
 

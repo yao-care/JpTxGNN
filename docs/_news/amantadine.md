@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Amantadine に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/amantadine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Amantadine 関連ニュース
@@ -38,6 +38,36 @@ last_modified_at: 2026-12-14
 
 ## 関連ニュース（50 件）
 
+### [鳥インフルエンザの“救世主”はダチョウ? 生存率98％の「抗体」が持つ可能性と国内実用化の壁【THE TIME,】【追っかけTIME】](https://news.google.com/rss/articles/CBMif0FVX3lxTE9YMHVrTWV3MW9GVzN3Z2lJcm1wMmdhNWpjdm5CWWFIUWZRNXdlSnFoN1JYN0VSeXZ1VC1XRzdSajRxcThDblJVR09DdjFCWkhtVzBCSERKRGYzRktBOUVqLTNaXzZGWUhycWRITWFuUEVKbTRmRlJLYUd4RUFsZDg?oc=5)
+
+2026-12-14 <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9YMHVrTWV3MW9GVzN3Z2lJcm1wMmdhNWpjdm5CWWFIUWZRNXdlSnFoN1JYN0VSeXZ1VC1XRzdSajRxcThDblJVR09DdjFCWkhtVzBCSERKRGYzRktBOUVqLTNaXzZGWUhycWRITWFuUEVKbTRmRlJLYUd4RUFsZDg?oc=5)
+
+---
+
+### [冬の呼吸器疾患予防：免疫力を高め、危険な兆候を見逃さないようにしましょう。](https://news.google.com/rss/articles/CBMingFBVV95cUxPYmFTLWlYT1pEZGdFVWRXWGNvVHE2RmJHZXhBWU5OT2Z2blZmOWJZRW5qVDg5SGJzUFBwWU5MSU5CeFNqeG1mQzY0dEZoaGx6LVk4ZHc2Qmw4UVBFV19udXprODB5QUk2aHJHVE02emdOTVJqNEM1cm9ZX3NDcjc4X2ZiYVBpVWZvN2VnSnpYY0xqREhJeHZhd3ZsMy03dw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPYmFTLWlYT1pEZGdFVWRXWGNvVHE2RmJHZXhBWU5OT2Z2blZmOWJZRW5qVDg5SGJzUFBwWU5MSU5CeFNqeG1mQzY0dEZoaGx6LVk4ZHc2Qmw4UVBFV19udXprODB5QUk2aHJHVE02emdOTVJqNEM1cm9ZX3NDcjc4X2ZiYVBpVWZvN2VnSnpYY0xqREhJeHZhd3ZsMy03dw?oc=5)
+
+---
+
+### [季節性インフルエンザは呼吸器疾患を引き起こすだけでなく、心臓や脳の合併症にもつながる可能性がある。](https://news.google.com/rss/articles/CBMinAFBVV95cUxQbzN6cGdmQVpIaWZ4X1RhQ1dIWHQxM202QW9kT0JsUFM0RDRYS1M5WGZDZ294a2tGRS1aUlhkaWJKSDBLV2wwLVZkZHNGYmhyaEl6NTlrTzc4SEp2MlIxTlQ3cUxjUEVsTTFjZUQzY1k4bkI4Q2RvM1dSN1hJeHJMaWJjY1lJcW9aelFWVUdsN3hhOEVLRlN0NkdLYXE?oc=5)
+
+2026-12-13 <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQbzN6cGdmQVpIaWZ4X1RhQ1dIWHQxM202QW9kT0JsUFM0RDRYS1M5WGZDZ294a2tGRS1aUlhkaWJKSDBLV2wwLVZkZHNGYmhyaEl6NTlrTzc4SEp2MlIxTlQ3cUxjUEVsTTFjZUQzY1k4bkI4Q2RvM1dSN1hJeHJMaWJjY1lJcW9aelFWVUdsN3hhOEVLRlN0NkdLYXE?oc=5)
+
+---
+
 ### [インフルエンザから早く復活したい。医師の教える「風邪の日に気をつけたい食事と行動」 - Business Insider Japan](https://news.google.com/rss/articles/CBMigwFBVV95cUxORnA3LWJvNXFJQUVrZ2NmQUYzTF9faDRmaFhldEQyc0NCNURCb0pQY3Njcy1KRmxLOEdDMXVDMlNqQWdqcENSQjVyUDBNaDZQNjVxc1pESnAwYkVDeF9zMVVQRV93UjAxbVB2TjRXQXpnbjNUcmF5X05xRDBqbUlEVTQ0RQ?oc=5)
 
 2026-12-13 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
@@ -68,6 +98,16 @@ last_modified_at: 2026-12-14
 
 ---
 
+### [【闘病】突然歩けなくなった原因は『若年性パーキンソン病』 目と鼻の先のコンビニに5分以上…(メディカルドック)](https://news.yahoo.co.jp/articles/53f9f9324d3909f09854c57a69a5d668dee443a1?source=rss)
+
+2026-12-12 <span class="news-indication-tag">パーキンソン病</span> <span class="news-indication-tag">若年性パーキンソン病</span>
+
+<span class="news-basis">対応：「パーキンソン病」→ 既存の適応症</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/53f9f9324d3909f09854c57a69a5d668dee443a1?source=rss)
+
+---
+
 ### [慣れっこになっていないか「インフルエンザ」の流行──対策は今のままでいいの？ #エキスパートトピ（石田雅彦） - エキスパート](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaVVvTm5mTXhabTk2LUVFSFNJaWRNUUVPdjJvWXZUT201VmpyYkNKUzlZNWdKN2hhR09WQjhPQy1lbExNTHg1a3pNNnkwaGRYLU5MeEVGUDFEUV9iSElsT3ZlVE5ZRW5obXQ3X1JoX3NPbGEzTjY1WU1TTU1VbVZYbTIzV0tkenNK?oc=5)
 
 2026-12-11 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">インフルエンザ</span>
@@ -80,7 +120,7 @@ last_modified_at: 2026-12-14
 
 ### [インフルエンザA型感染後2日目に急性呼吸不全を発症。](https://news.google.com/rss/articles/CBMibkFVX3lxTE13eTFPRW1VMjZJb01ib1pYVmN0NllBazdncU42WFNRLVFZMUcxeHNUenBxM2VCQk10S2szWVNMZFMtWWNMN1E5czZMcVRQOEtLRHBpdDhhcmZ5SllaTDBXOWJONWhRUV9QaU9tZTlB?oc=5)
 
-2026-12-11 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">呼吸不全</span>
+2026-12-11 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">呼吸不全</span>
 
 <span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
 
@@ -495,46 +535,6 @@ last_modified_at: 2026-12-14
 <span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
 
 出典: [m3.com](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaTFRvWHZLUXMwZWxoOV8yWmJBajZMcHJCbW5WZnFESGFZOW9QeHNzOGN6TGhHVnJLYVppamR1VjRRbjRDVzF1UWpTdGJLMW1qQVE?oc=5)
-
----
-
-### [今年のインフルエンザは「偽陰性」 時間差で陽性反応・感染発覚 回復後も合併症や風邪の症状に注意（福島テレビ）](https://news.google.com/rss/articles/CBMif0FVX3lxTFBiTktreGdRM0JENmRiTjNBRnNTQ0UzOHVpczlSMUwxYVkwWk9GR0RER05LQ0NMX29haTZZSDRrYlRkQUdMbnE0N2FsUWY2b0p2R2xpQTRtRW9UemZGbmdxT3hOclNCQXp4SklwYUZSZTdMZnQyYktBVEdHS0RjVDA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBiTktreGdRM0JENmRiTjNBRnNTQ0UzOHVpczlSMUwxYVkwWk9GR0RER05LQ0NMX29haTZZSDRrYlRkQUdMbnE0N2FsUWY2b0p2R2xpQTRtRW9UemZGbmdxT3hOclNCQXp4SklwYUZSZTdMZnQyYktBVEdHS0RjVDA?oc=5)
-
----
-
-### [小児における季節性インフルエンザ：病状悪化の兆候。](https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZaUdPTHc0S3BITE8tTU9BOFpKSUtEa3Q4T2hoYmdvdENmM2l4ellOLWFkZzlib0VINE1OejRhQzNlZTlwR3dsSEd2QUNtQ21kMTAwdVJ3XzY0cVBfQm9NdFdlUWYyVGhuaUNpNGFnYWJBdFdidjZoM2gtSW80RzA?oc=5)
-
-2026-12-01 <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZaUdPTHc0S3BITE8tTU9BOFpKSUtEa3Q4T2hoYmdvdENmM2l4ellOLWFkZzlib0VINE1OejRhQzNlZTlwR3dsSEd2QUNtQ21kMTAwdVJ3XzY0cVBfQm9NdFdlUWYyVGhuaUNpNGFnYWJBdFdidjZoM2gtSW80RzA?oc=5)
-
----
-
-### [インフルエンザや風邪の症状が4割減？1日30分、一度に2、3個食べるとよいものとは【専門家が解説】（OTONA SALONE）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JME52YWZfWjRIaHhWaUNmdGlTQlQ0T1pzeWJNMkw3NGotM05JdDNzWHFBNGZuT21Va2thVFB4eExKeE1SUFJ0RU9BZ2U4aGNPWUw4c2g3S2ZLazNWd0ZtYmd4S011U2k2MVd1YVZoMzd0Sk45dDFwOWRXOHk5WXc?oc=5)
-
-2026-11-28 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JME52YWZfWjRIaHhWaUNmdGlTQlQ0T1pzeWJNMkw3NGotM05JdDNzWHFBNGZuT21Va2thVFB4eExKeE1SUFJ0RU9BZ2U4aGNPWUw4c2g3S2ZLazNWd0ZtYmd4S011U2k2MVd1YVZoMzd0Sk45dDFwOWRXOHk5WXc?oc=5)
-
----
-
-### [家族同士でうつさない！【風邪・インフルエンザ対策】「一緒に使わない！」医師が教える2つのコツ (2026年11月28日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9CRnRqWHh2T3hTMnFpOV93N0QySlE0NkNNbDh4WlFwQ3dNcm5SR01JUUYzV2ZyOVRsNlEzSnNkZGx0a1dYNDBzeFh2aHFZVDZkMGozUUpYdkVKRU1QSVE?oc=5)
-
-2026-11-27 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9CRnRqWHh2T3hTMnFpOV93N0QySlE0NkNNbDh4WlFwQ3dNcm5SR01JUUYzV2ZyOVRsNlEzSnNkZGx0a1dYNDBzeFh2aHFZVDZkMGozUUpYdkVKRU1QSVE?oc=5)
 
 ---
 

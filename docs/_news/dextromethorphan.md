@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "デキストロメトルファン臭化水素酸塩細粒１０％「ツルハラ」 に関する健康ニュース。予測適応症 5 件。"
 permalink: /news/dextromethorphan/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # デキストロメトルファン臭化水素酸塩細粒１０％「ツルハラ」 関連ニュース
@@ -38,6 +38,26 @@ last_modified_at: 2026-12-13
 </div>
 
 ## 関連ニュース（50 件）
+
+### [おたふくかぜ定期接種へ ２０２７年度、ＲＳ抗体薬も](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaOGhnSlA1WnpQTlNNZkpJeTU2Y0k1TjFLaEhpTGUzb01xSlJiaU5tbTVjOVV4ZWc1S3FET0NsSFNMTHo2clBUTHJFTllNNVk?oc=5)
+
+2026-12-15 <span class="news-indication-tag">かぜ</span>
+
+<span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
+
+出典: [福島民報デジタル](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaOGhnSlA1WnpQTlNNZkpJeTU2Y0k1TjFLaEhpTGUzb01xSlJiaU5tbTVjOVV4ZWc1S3FET0NsSFNMTHo2clBUTHJFTllNNVk?oc=5)
+
+---
+
+### [冬の呼吸器疾患予防：免疫力を高め、危険な兆候を見逃さないようにしましょう。](https://news.google.com/rss/articles/CBMingFBVV95cUxPYmFTLWlYT1pEZGdFVWRXWGNvVHE2RmJHZXhBWU5OT2Z2blZmOWJZRW5qVDg5SGJzUFBwWU5MSU5CeFNqeG1mQzY0dEZoaGx6LVk4ZHc2Qmw4UVBFV19udXprODB5QUk2aHJHVE02emdOTVJqNEM1cm9ZX3NDcjc4X2ZiYVBpVWZvN2VnSnpYY0xqREhJeHZhd3ZsMy03dw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPYmFTLWlYT1pEZGdFVWRXWGNvVHE2RmJHZXhBWU5OT2Z2blZmOWJZRW5qVDg5SGJzUFBwWU5MSU5CeFNqeG1mQzY0dEZoaGx6LVk4ZHc2Qmw4UVBFV19udXprODB5QUk2aHJHVE02emdOTVJqNEM1cm9ZX3NDcjc4X2ZiYVBpVWZvN2VnSnpYY0xqREhJeHZhd3ZsMy03dw?oc=5)
+
+---
 
 ### [インフルエンザから早く復活したい。医師の教える「風邪の日に気をつけたい食事と行動」 - Business Insider Japan](https://news.google.com/rss/articles/CBMigwFBVV95cUxORnA3LWJvNXFJQUVrZ2NmQUYzTF9faDRmaFhldEQyc0NCNURCb0pQY3Njcy1KRmxLOEdDMXVDMlNqQWdqcENSQjVyUDBNaDZQNjVxc1pESnAwYkVDeF9zMVVQRV93UjAxbVB2TjRXQXpnbjNUcmF5X05xRDBqbUlEVTQ0RQ?oc=5)
 
@@ -76,16 +96,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「結核」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9naDdtQVFydHdlOW50TVRwc2dKVHZBUzUwbHRjeENIT09NdXBKV01aS3JfX01scUdfQlZLVkxTNi10b0psWjNveFl3RHRJTGpkYTNXNG9ndC1YVnNuQk5OaGljZUtleEE2YUhvVEFPZDFqN1BLbi10cXk4Z0V6LWs?oc=5)
-
----
-
-### [インフルエンザA型感染後2日目に急性呼吸不全を発症。](https://news.google.com/rss/articles/CBMibkFVX3lxTE13eTFPRW1VMjZJb01ib1pYVmN0NllBazdncU42WFNRLVFZMUcxeHNUenBxM2VCQk10S2szWVNMZFMtWWNMN1E5czZMcVRQOEtLRHBpdDhhcmZ5SllaTDBXOWJONWhRUV9QaU9tZTlB?oc=5)
-
-2026-12-11 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">呼吸不全</span>
-
-<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMibkFVX3lxTE13eTFPRW1VMjZJb01ib1pYVmN0NllBazdncU42WFNRLVFZMUcxeHNUenBxM2VCQk10S2szWVNMZFMtWWNMN1E5czZMcVRQOEtLRHBpdDhhcmZ5SllaTDBXOWJONWhRUV9QaU9tZTlB?oc=5)
 
 ---
 
@@ -526,16 +536,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「風邪」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBiTktreGdRM0JENmRiTjNBRnNTQ0UzOHVpczlSMUwxYVkwWk9GR0RER05LQ0NMX29haTZZSDRrYlRkQUdMbnE0N2FsUWY2b0p2R2xpQTRtRW9UemZGbmdxT3hOclNCQXp4SklwYUZSZTdMZnQyYktBVEdHS0RjVDA?oc=5)
-
----
-
-### [蒼井そらが海外で夜間救急に駆け込んだと告白「急性気管支炎になって」 (2026年12月1日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mR3E1eVhmRGplc2lyejlRWXF4REYyblpzLUpsUG11Qm4wR3pmUjA0dWZtRWdPVUE0WWN4dmIwM3YxcnAtVWczUDhVRnA0SlBtTExYZjRPX295VnZuOGc?oc=5)
-
-2026-12-01 <span class="news-indication-tag">気管支炎</span>
-
-<span class="news-basis">対応：「気管支炎」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mR3E1eVhmRGplc2lyejlRWXF4REYyblpzLUpsUG11Qm4wR3pmUjA0dWZtRWdPVUE0WWN4dmIwM3YxcnAtVWczUDhVRnA0SlBtTExYZjRPX295VnZuOGc?oc=5)
 
 ---
 

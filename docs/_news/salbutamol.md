@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Salbutamol に関する健康ニュース。予測適応症 8 件。"
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Salbutamol 関連ニュース
@@ -41,6 +41,26 @@ last_modified_at: 2026-12-13
 </div>
 
 ## 関連ニュース（50 件）
+
+### [おたふくかぜ定期接種へ ２０２７年度、ＲＳ抗体薬も](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaOGhnSlA1WnpQTlNNZkpJeTU2Y0k1TjFLaEhpTGUzb01xSlJiaU5tbTVjOVV4ZWc1S3FET0NsSFNMTHo2clBUTHJFTllNNVk?oc=5)
+
+2026-12-15 <span class="news-indication-tag">かぜ</span>
+
+<span class="news-basis">対応：「かぜ」→ 予測適応症「風邪 (common cold)」（L5）</span>
+
+出典: [福島民報デジタル](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaOGhnSlA1WnpQTlNNZkpJeTU2Y0k1TjFLaEhpTGUzb01xSlJiaU5tbTVjOVV4ZWc1S3FET0NsSFNMTHo2clBUTHJFTllNNVk?oc=5)
+
+---
+
+### [冬の呼吸器疾患予防：免疫力を高め、危険な兆候を見逃さないようにしましょう。](https://news.google.com/rss/articles/CBMingFBVV95cUxPYmFTLWlYT1pEZGdFVWRXWGNvVHE2RmJHZXhBWU5OT2Z2blZmOWJZRW5qVDg5SGJzUFBwWU5MSU5CeFNqeG1mQzY0dEZoaGx6LVk4ZHc2Qmw4UVBFV19udXprODB5QUk2aHJHVE02emdOTVJqNEM1cm9ZX3NDcjc4X2ZiYVBpVWZvN2VnSnpYY0xqREhJeHZhd3ZsMy03dw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPYmFTLWlYT1pEZGdFVWRXWGNvVHE2RmJHZXhBWU5OT2Z2blZmOWJZRW5qVDg5SGJzUFBwWU5MSU5CeFNqeG1mQzY0dEZoaGx6LVk4ZHc2Qmw4UVBFV19udXprODB5QUk2aHJHVE02emdOTVJqNEM1cm9ZX3NDcjc4X2ZiYVBpVWZvN2VnSnpYY0xqREhJeHZhd3ZsMy03dw?oc=5)
+
+---
 
 ### [インフルエンザから早く復活したい。医師の教える「風邪の日に気をつけたい食事と行動」 - Business Insider Japan](https://news.google.com/rss/articles/CBMigwFBVV95cUxORnA3LWJvNXFJQUVrZ2NmQUYzTF9faDRmaFhldEQyc0NCNURCb0pQY3Njcy1KRmxLOEdDMXVDMlNqQWdqcENSQjVyUDBNaDZQNjVxc1pESnAwYkVDeF9zMVVQRV93UjAxbVB2TjRXQXpnbjNUcmF5X05xRDBqbUlEVTQ0RQ?oc=5)
 
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YOHU2cWlXby01VVB4OU9nSVJBYko5bHFiSWZHMW8tN3YyY2MtZ1VEclM1WExRVXBGTTZaa29zaUU4TENlNFVSWk9mWXl1UHd1YVMxNWpnMF85LVdiQmc?oc=5)
-
----
-
-### [子どものかぜはすぐケアするのに⋯子育て層の85.1%が「自分の健康管理」を後回しに - 第一三共ヘルスケア調査 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTFAyRWR2Q2d2R0R1Wk10QTg0TG0zVktleFo1VC1DSE9GX1hPNDRfYzM1cWcyQ1FmaVhPaEI1ZHd1d2xtWGgzaTF2SkZiZDRlX2RJUkhhVFBGT3cxLWpPY0Z4clczOHpqZnRDUndGUjBB?oc=5)
-
-2026-11-26 <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
-
-出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTFAyRWR2Q2d2R0R1Wk10QTg0TG0zVktleFo1VC1DSE9GX1hPNDRfYzM1cWcyQ1FmaVhPaEI1ZHd1d2xtWGgzaTF2SkZiZDRlX2RJUkhhVFBGT3cxLWpPY0Z4clczOHpqZnRDUndGUjBB?oc=5)
-
----
-
-### [頑張って掃除してもホコリが溜まる。そんな時に見直したい「空気の通り道」(ライフハッカー・ジャパン)](https://news.yahoo.co.jp/articles/ad4816660ace446cb5f1e1bb02c2532f528eec50?source=rss)
-
-2026-11-22 <span class="news-indication-tag">喘息</span>
-
-<span class="news-basis">対応：「喘息」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/ad4816660ace446cb5f1e1bb02c2532f528eec50?source=rss)
 
 ---
 

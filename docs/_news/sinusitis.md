@@ -3,9 +3,9 @@ layout: default
 title: "副鼻腔炎 (sinusitis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "副鼻腔炎 (sinusitis) に関する健康ニュース。ニュース 6 件、関連医薬品 1 件。"
+description: "副鼻腔炎 (sinusitis) に関する健康ニュース。ニュース 8 件、関連医薬品 1 件。"
 permalink: /news/sinusitis/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
 # 副鼻腔炎 (sinusitis) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="副鼻腔炎 (sinusitis) に関するニュースは？">
-<strong>副鼻腔炎 (sinusitis)</strong> には現在 <strong>6 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>副鼻腔炎 (sinusitis)</strong> には現在 <strong>8 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,29 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## 関連ニュース（6 件）
+## 関連ニュース（8 件）
+
+### [【2026年】東京都の副鼻腔炎治療 おすすめしたい11医院](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVSFhDXzVHQnBsMnBzZzBDc1F4ZFNSVGVETkcwQ3JiVzhZaWdJQXFBZGdwdFBjLW1lVmpOMjhsMUxSa0RleEdTSERvTEM1a2pRcmFtdVRGZlhPcWVKR05PZTVn?oc=5)
+
+2026-12-11
+
+出典: [メディカルドック](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVSFhDXzVHQnBsMnBzZzBDc1F4ZFNSVGVETkcwQ3JiVzhZaWdJQXFBZGdwdFBjLW1lVmpOMjhsMUxSa0RleEdTSERvTEM1a2pRcmFtdVRGZlhPcWVKR05PZTVn?oc=5)
+
+---
 
 ### [宇徳敬子、副鼻腔炎を報告「色んなこと乗り越えながら今を生きてます」（テレビ朝日系（ANN））](https://news.google.com/rss/articles/CBMif0FVX3lxTE4xWk44b3MyLWx5OFJLdDV4WXFUdFZlY0xYTkFtQVUzaFIxUkdSY2oxZVdGM0F4RlQ3cm4yX0ZLbUpoeF9Wekt2MmJ2ZERrWGtVcnoxOWpmY2xxNU94VW4xYXdBNVpQRnh0NkRQVkVOeDhrcGpEemFGOHQ4Rm44eW8?oc=5)
 
 2026-12-10
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE4xWk44b3MyLWx5OFJLdDV4WXFUdFZlY0xYTkFtQVUzaFIxUkdSY2oxZVdGM0F4RlQ3cm4yX0ZLbUpoeF9Wekt2MmJ2ZERrWGtVcnoxOWpmY2xxNU94VW4xYXdBNVpQRnh0NkRQVkVOeDhrcGpEemFGOHQ4Rm44eW8?oc=5) · [テレ朝NEWS](https://news.google.com/rss/articles/CBMicEFVX3lxTE9xNGFIQTFrSjFxLXE0X29ES1dBeGhoUWszaVJXb1Jka3JxT3kweGZ2WUk0S01PUW9MSFBZQVlpMmNFQzdRWlNQQU1qMDdtQUc0UFoyRGZpUzFPLUd0ajNJN1RpazlEcUdWTlpvRjBsNGc?oc=5)
+
+---
+
+### [副鼻腔炎に抗生物質の使用を正当化する臨床徴候、症状はない｜CareNet.com](https://news.google.com/rss/articles/CBMiXkFVX3lxTE82cXdLeVFLakxwVnctSUtOeUhTaTZaSVBOMUxBa0NwQlprMTFORkd0NlVIMkNTWXJHR0tIUWdsdDFqbFFPa2Y4LWttWkRud1NNWm9EUXJCd0dXYUN4bHc?oc=5)
+
+2026-12-09
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiXkFVX3lxTE82cXdLeVFLakxwVnctSUtOeUhTaTZaSVBOMUxBa0NwQlprMTFORkd0NlVIMkNTWXJHR0tIUWdsdDFqbFFPa2Y4LWttWkRud1NNWm9EUXJCd0dXYUN4bHc?oc=5)
 
 ---
 

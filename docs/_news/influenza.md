@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "インフルエンザ (influenza) に関する健康ニュース。ニュース 50 件、関連医薬品 1 件。"
 permalink: /news/influenza/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # インフルエンザ (influenza) 関連ニュース
@@ -31,6 +31,30 @@ last_modified_at: 2026-12-13
 </div>
 
 ## 関連ニュース（50 件）
+
+### [鳥インフルエンザの“救世主”はダチョウ? 生存率98％の「抗体」が持つ可能性と国内実用化の壁【THE TIME,】【追っかけTIME】](https://news.google.com/rss/articles/CBMif0FVX3lxTE9YMHVrTWV3MW9GVzN3Z2lJcm1wMmdhNWpjdm5CWWFIUWZRNXdlSnFoN1JYN0VSeXZ1VC1XRzdSajRxcThDblJVR09DdjFCWkhtVzBCSERKRGYzRktBOUVqLTNaXzZGWUhycWRITWFuUEVKbTRmRlJLYUd4RUFsZDg?oc=5)
+
+2026-12-14
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9YMHVrTWV3MW9GVzN3Z2lJcm1wMmdhNWpjdm5CWWFIUWZRNXdlSnFoN1JYN0VSeXZ1VC1XRzdSajRxcThDblJVR09DdjFCWkhtVzBCSERKRGYzRktBOUVqLTNaXzZGWUhycWRITWFuUEVKbTRmRlJLYUd4RUFsZDg?oc=5)
+
+---
+
+### [冬の呼吸器疾患予防：免疫力を高め、危険な兆候を見逃さないようにしましょう。](https://news.google.com/rss/articles/CBMingFBVV95cUxPYmFTLWlYT1pEZGdFVWRXWGNvVHE2RmJHZXhBWU5OT2Z2blZmOWJZRW5qVDg5SGJzUFBwWU5MSU5CeFNqeG1mQzY0dEZoaGx6LVk4ZHc2Qmw4UVBFV19udXprODB5QUk2aHJHVE02emdOTVJqNEM1cm9ZX3NDcjc4X2ZiYVBpVWZvN2VnSnpYY0xqREhJeHZhd3ZsMy03dw?oc=5)
+
+2026-12-14
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPYmFTLWlYT1pEZGdFVWRXWGNvVHE2RmJHZXhBWU5OT2Z2blZmOWJZRW5qVDg5SGJzUFBwWU5MSU5CeFNqeG1mQzY0dEZoaGx6LVk4ZHc2Qmw4UVBFV19udXprODB5QUk2aHJHVE02emdOTVJqNEM1cm9ZX3NDcjc4X2ZiYVBpVWZvN2VnSnpYY0xqREhJeHZhd3ZsMy03dw?oc=5)
+
+---
+
+### [季節性インフルエンザは呼吸器疾患を引き起こすだけでなく、心臓や脳の合併症にもつながる可能性がある。](https://news.google.com/rss/articles/CBMinAFBVV95cUxQbzN6cGdmQVpIaWZ4X1RhQ1dIWHQxM202QW9kT0JsUFM0RDRYS1M5WGZDZ294a2tGRS1aUlhkaWJKSDBLV2wwLVZkZHNGYmhyaEl6NTlrTzc4SEp2MlIxTlQ3cUxjUEVsTTFjZUQzY1k4bkI4Q2RvM1dSN1hJeHJMaWJjY1lJcW9aelFWVUdsN3hhOEVLRlN0NkdLYXE?oc=5)
+
+2026-12-13
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQbzN6cGdmQVpIaWZ4X1RhQ1dIWHQxM202QW9kT0JsUFM0RDRYS1M5WGZDZ294a2tGRS1aUlhkaWJKSDBLV2wwLVZkZHNGYmhyaEl6NTlrTzc4SEp2MlIxTlQ3cUxjUEVsTTFjZUQzY1k4bkI4Q2RvM1dSN1hJeHJMaWJjY1lJcW9aelFWVUdsN3hhOEVLRlN0NkdLYXE?oc=5)
+
+---
 
 ### [インフルエンザから早く復活したい。医師の教える「風邪の日に気をつけたい食事と行動」 - Business Insider Japan](https://news.google.com/rss/articles/CBMigwFBVV95cUxORnA3LWJvNXFJQUVrZ2NmQUYzTF9faDRmaFhldEQyc0NCNURCb0pQY3Njcy1KRmxLOEdDMXVDMlNqQWdqcENSQjVyUDBNaDZQNjVxc1pESnAwYkVDeF9zMVVQRV93UjAxbVB2TjRXQXpnbjNUcmF5X05xRDBqbUlEVTQ0RQ?oc=5)
 
@@ -405,30 +429,6 @@ last_modified_at: 2026-12-13
 2026-11-27
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNnpGenBwNkg1ZXVZdnhJMWtZdW1fWHJsSkltNElLQWZnaHh1Um03emNEZHdfd2g5dFdjdDZsbGpTTG5yeFJjWjdkU08taE5WSUUxRWJadUN0T1FscjBaR09SZlp5eHFWeEVNOGRYQmZGVTZYUWVfWGhwZUdvVzNnMTk3aXFIbmVR?oc=5)
-
----
-
-### [【医師に聞くインフルエンザ対策】今すぐ始めて！喉のバリア機能の守り方](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkUDNhd0NORW5kNDZsRHl3eGRKOXZkMkVXNWNTWkhOZnFPb1dtdjAyQW9RQVlSX0ZjS1djUGROMzNrZW9fUjFtWlNpYWtLS1d4R1ZmY0JiZXVQZmxFemFWZEZWdHBOZzdw?oc=5)
-
-2026-11-27
-
-出典: [Infoseek](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkUDNhd0NORW5kNDZsRHl3eGRKOXZkMkVXNWNTWkhOZnFPb1dtdjAyQW9RQVlSX0ZjS1djUGROMzNrZW9fUjFtWlNpYWtLS1d4R1ZmY0JiZXVQZmxFemFWZEZWdHBOZzdw?oc=5)
-
----
-
-### [オンライン相談：呼吸器疾患ワクチン接種](https://news.google.com/rss/articles/CBMif0FVX3lxTE50LU9BU3NBRGtuWUhpQWtIT3FyaDkydVhJOEdBWTBoWFJsSlZNZFVyWG13S0RlLXRfT09hNGk1eWRNZ3NzeWJvUTBKdWNWZk1wSEpiMFRiY3E5cDhHRTNVT1VUODZ6UmU3cmtRZTVFTy11Nm9zdXZ1Y3RYdWJFQWc?oc=5)
-
-2026-11-27
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE50LU9BU3NBRGtuWUhpQWtIT3FyaDkydVhJOEdBWTBoWFJsSlZNZFVyWG13S0RlLXRfT09hNGk1eWRNZ3NzeWJvUTBKdWNWZk1wSEpiMFRiY3E5cDhHRTNVT1VUODZ6UmU3cmtRZTVFTy11Nm9zdXZ1Y3RYdWJFQWc?oc=5)
-
----
-
-### [米 鳥インフル感染1人亡くなる](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VdUd2NUtZRXh6SFRQN1hjQ0R1ZEN6SFptQlhCRnFTa3FnZld6RzMtd2VjV0RXOFdRaWF0RkQzYUU2Y0hFMXE1QWo2OWllSGlSRXN2VGxwLUJ2LUh4UDRxV2lVN1BxaTBf?oc=5)
-
-2026-11-26
-
-出典: [朝日新聞](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VdUd2NUtZRXh6SFRQN1hjQ0R1ZEN6SFptQlhCRnFTa3FnZld6RzMtd2VjV0RXOFdRaWF0RkQzYUU2Y0hFMXE1QWo2OWllSGlSRXN2VGxwLUJ2LUh4UDRxV2lVN1BxaTBf?oc=5)
 
 ---
 

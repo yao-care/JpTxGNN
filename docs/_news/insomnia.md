@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "不眠症 (insomnia) 関連ニュース"
+title: "睡眠障害 (insomnia) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "不眠症 (insomnia) に関する健康ニュース。ニュース 19 件、関連医薬品 10 件。"
+description: "睡眠障害 (insomnia) に関する健康ニュース。ニュース 24 件、関連医薬品 10 件。"
 permalink: /news/insomnia/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
-# 不眠症 (insomnia) 関連ニュース
+# 睡眠障害 (insomnia) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="不眠症 (insomnia) に関するニュースは？">
-<strong>不眠症 (insomnia)</strong> には現在 <strong>19 件</strong>の関連ニュースと 10 件の関連医薬品があります。
+<p class="key-answer" data-question="睡眠障害 (insomnia) に関するニュースは？">
+<strong>睡眠障害 (insomnia)</strong> には現在 <strong>24 件</strong>の関連ニュースと 10 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「不眠症」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「睡眠障害」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -46,7 +46,47 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 関連ニュース（19 件）
+## 関連ニュース（24 件）
+
+### [睡眠障害による健康リスクに関する警告。](https://news.google.com/rss/articles/CBMihAFBVV95cUxPUnpQUHJaQVJnUG9uWVVwTTNlWS1nZUtPblRNTDVvcFg0TFdUY2N6OE9QVmdhOTBac0pXcS05dkNnOWlQUmxnRUpwNnRiVndLOEpKaENlZWQ0c0xia0J0UTZVdW5la21EX2RFamt3ZG5zalU3NldHWVRxNS0teXRYRHY5UnM?oc=5)
+
+2026-12-14
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxPUnpQUHJaQVJnUG9uWVVwTTNlWS1nZUtPblRNTDVvcFg0TFdUY2N6OE9QVmdhOTBac0pXcS05dkNnOWlQUmxnRUpwNnRiVndLOEpKaENlZWQ0c0xia0J0UTZVdW5la21EX2RFamt3ZG5zalU3NldHWVRxNS0teXRYRHY5UnM?oc=5)
+
+---
+
+### [長期間の不眠症に悩まされていたその女性は、繰り返し夢遊病の症状を経験した。](https://news.google.com/rss/articles/CBMihwFBVV95cUxNOHRMWGxHZGV0UlhLUE1nSWIyd1pFOE5XWnRWUkNaOHRZd0RRVDFLelJxd2pwOEhQOUxzNHRMTEJQOUp0VlFVWnBfWEZ0bnV5bkp1NFh5WVJyU01GRUZpVU84MHRFWkF5dVF4MFdXdlkxN3c4cHVZYldNOE95WENYZFJtZm1UUE0?oc=5)
+
+2026-12-14
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxNOHRMWGxHZGV0UlhLUE1nSWIyd1pFOE5XWnRWUkNaOHRZd0RRVDFLelJxd2pwOEhQOUxzNHRMTEJQOUp0VlFVWnBfWEZ0bnV5bkp1NFh5WVJyU01GRUZpVU84MHRFWkF5dVF4MFdXdlkxN3c4cHVZYldNOE95WENYZFJtZm1UUE0?oc=5)
+
+---
+
+### [不眠症や長期にわたるストレスは、夢遊病の発作を引き起こす可能性がある。](https://news.google.com/rss/articles/CBMijgFBVV95cUxQWF9qZUtTQUg5SXdEYzdXeTRWWnpNc0pCYkZiZEhoYkVlT3lNSktFcU1EM2xmVWhHRjRvbXZYS3BjWFN1UHhzOFFjblBoX2JCRjVfMmJ0REpucnM4T0xGcnZfVG9tUENCY2M0aGhPRkxoUktYYlhqUEh5MWdodERza3RNNUhRRjh0ekR6LW5B?oc=5)
+
+2026-12-14
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxQWF9qZUtTQUg5SXdEYzdXeTRWWnpNc0pCYkZiZEhoYkVlT3lNSktFcU1EM2xmVWhHRjRvbXZYS3BjWFN1UHhzOFFjblBoX2JCRjVfMmJ0REpucnM4T0xGcnZfVG9tUENCY2M0aGhPRkxoUktYYlhqUEh5MWdodERza3RNNUhRRjh0ekR6LW5B?oc=5)
+
+---
+
+### [「不眠症」の薬レンボレキサント、レビュー投稿者の約7割が副作用を報告 “服用者の7割”ではない理由を医師が解説](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1rd0xaRlFwOUhnRXVmNXZfb1FvMWpHcnhxOGc0eC1HWlpkUW5oWmhMWnk5ZDFkRkxkVE9JS1F1WG5nZnpocGRrV0lQZDFYV3JVQV9FcW9pZw?oc=5)
+
+2026-12-14
+
+出典: [メディカルドック](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1rd0xaRlFwOUhnRXVmNXZfb1FvMWpHcnhxOGc0eC1HWlpkUW5oWmhMWnk5ZDFkRkxkVE9JS1F1WG5nZnpocGRrV0lQZDFYV3JVQV9FcW9pZw?oc=5)
+
+---
+
+### [俳優ミン・ジヨン、キャンピングカー生活3年目の不眠症とめまいに苦悩](https://news.google.com/rss/articles/CBMickFVX3lxTE1nRGZHSHNtMmxyX3dfbWJpbFNCbkZVRzlWM1kybUl4cEpQUjNndVRHSTUzakxrWGZvTFdsU0ZIWkZLLVJMakZHYVg3QWdHS3BrNU9PTkxrY0J4SlNTSGhEME1faWRSdm8wUWpwbHBzcE5zdw?oc=5)
+
+2026-12-14
+
+出典: [www.famtimes.co.kr](https://news.google.com/rss/articles/CBMickFVX3lxTE1nRGZHSHNtMmxyX3dfbWJpbFNCbkZVRzlWM1kybUl4cEpQUjNndVRHSTUzakxrWGZvTFdsU0ZIWkZLLVJMakZHYVg3QWdHS3BrNU9PTkxrY0J4SlNTSGhEME1faWRSdm8wUWpwbHBzcE5zdw?oc=5)
+
+---
 
 ### [画像55 / 55＞帰宅すると壁から女子大生が…!!不眠症のサラリーマンと空腹女が足りないものを補いあう奇妙でやさしい物語【作者に聞いた】](https://news.google.com/rss/articles/CBMibkFVX3lxTE01R1hSTWlnWkl3ek1Lb0dLNkNpd2NjT2FqNEJtNkJyMWhFVzAzby1KVS1MNnJxb3ZkdGpIckVCRGgxbEhuLUx2NlNmQ0h5N05TYW13NDROUXJRZWFpcm5yVmJyRVhGZERyUFUzZ3RB?oc=5)
 

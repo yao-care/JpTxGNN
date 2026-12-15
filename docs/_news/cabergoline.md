@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Cabergoline に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/cabergoline/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Cabergoline 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Cabergoline に関するニュースは？">
-<strong>Cabergoline</strong> には現在 <strong>19 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
+<strong>Cabergoline</strong> には現在 <strong>20 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/cabergoline/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（19 件）
+## 関連ニュース（20 件）
 
 ### [コメント | 中村江里子、57歳で「閉塞隅角緑内障」が判明し手術へ 医師から「すぐに手術の日程を決めてください！」](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KOWpqUXYzLVpEY2cwX2JtaWJ4aGRsWnlqOElLaVdrazhqYVpndzZ6VndyV1MwWWRLVVk5cUVmenlFVDNfLUY5MWd6QjE3a0FvVTJvcHNXU19WZw?oc=5)
 
@@ -45,6 +45,16 @@ last_modified_at: 2026-12-14
 <span class="news-basis">対応：「緑内障」→ 予測適応症「緑内障 (glaucoma)」（L5）</span>
 
 出典: [オリコンニュース](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KOWpqUXYzLVpEY2cwX2JtaWJ4aGRsWnlqOElLaVdrazhqYVpndzZ6VndyV1MwWWRLVVk5cUVmenlFVDNfLUY5MWd6QjE3a0FvVTJvcHNXU19WZw?oc=5)
+
+---
+
+### [【闘病】突然歩けなくなった原因は『若年性パーキンソン病』 目と鼻の先のコンビニに5分以上…(メディカルドック)](https://news.yahoo.co.jp/articles/53f9f9324d3909f09854c57a69a5d668dee443a1?source=rss)
+
+2026-12-12 <span class="news-indication-tag">パーキンソン病</span> <span class="news-indication-tag">若年性パーキンソン病</span>
+
+<span class="news-basis">対応：「パーキンソン病」→ 既存の適応症</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/53f9f9324d3909f09854c57a69a5d668dee443a1?source=rss)
 
 ---
 

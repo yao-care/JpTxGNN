@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ラグノスＮＦ経口ゼリー分包１２ｇ　５４．１６７％ に関する健康ニュース。予測適応症 8 件。"
 permalink: /news/lactulose/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # ラグノスＮＦ経口ゼリー分包１２ｇ　５４．１６７％ 関連ニュース
@@ -44,7 +44,7 @@ last_modified_at: 2026-12-14
 
 ### [同大学で行われた内視鏡による腎結石除去手術2件がテレビで生中継された。](https://news.google.com/rss/articles/CBMimgFBVV95cUxOYi0zd2FqRGkzMk1DR3lqQzRBOE5EaGl4NmR4d1A0QlVDdlZramN4T2V6UUU2aG1zanhQdVlxZV9ZVXFERnVRRXY1dmF3TlNyazJoa1VidmhKazlSdHBwcWpET191RF8wM0tNUDh1MDF4ODE4cVZndThUUVU0bHJwbHJRaXpQSTd4Q1QtaVFNQV95WTBkbU5VQWFn?oc=5)
 
-2026-12-14 <span class="news-indication-tag">腎結石</span>
+2026-12-14 <span class="news-indication-tag">肝臓がん</span> <span class="news-indication-tag">腎結石</span>
 
 <span class="news-basis">対応：「腎結石」→ 予測適応症「nephrolithiasis」（L5）</span>
 

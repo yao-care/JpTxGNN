@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Empagliflozin に関する健康ニュース。予測適応症 3 件。"
 permalink: /news/empagliflozin/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Empagliflozin 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Empagliflozin に関するニュースは？">
-<strong>Empagliflozin</strong> には現在 <strong>44 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
+<strong>Empagliflozin</strong> には現在 <strong>48 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/empagliflozin/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（44 件）
+## 関連ニュース（48 件）
 
 ### [糖尿病のサインは「手」に表れる!? 見逃してはいけない『4つのサイン』と、初期段階で発見する“裏ワザ”(メディカルドック)](https://news.yahoo.co.jp/articles/0d648b864de15525ac84e369262a1caa97d73c69?source=rss)
 
@@ -44,6 +44,26 @@ last_modified_at: 2026-12-14
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/0d648b864de15525ac84e369262a1caa97d73c69?source=rss)
+
+---
+
+### [食べるものとは無関係のある習慣に血糖値を下げる可能性、研究結果を解説](https://news.google.com/rss/articles/CBMirgFBVV95cUxQT1paWmg1cFBmY2JINnVUbkVDcHRxcms1dmNxdGZTa1IzTmRGQXRXQUVBbVBiSWktVVZubHBhTGJRTVNvMldISF95azFfTHBETFZuUDVWX3RFQlFyNkhDLW5MTHptNldnVWNHU3k5UW5NQ0pDbTkyVDZlY24ybjZyallhVy1nVWVXOWxqd1A2VDVTdjB6UVNSZ1NNZ293a25LcGp3dFptdXlVNGl6RUE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [ELLE](https://news.google.com/rss/articles/CBMirgFBVV95cUxQT1paWmg1cFBmY2JINnVUbkVDcHRxcms1dmNxdGZTa1IzTmRGQXRXQUVBbVBiSWktVVZubHBhTGJRTVNvMldISF95azFfTHBETFZuUDVWX3RFQlFyNkhDLW5MTHptNldnVWNHU3k5UW5NQ0pDbTkyVDZlY24ybjZyallhVy1nVWVXOWxqd1A2VDVTdjB6UVNSZ1NNZ293a25LcGp3dFptdXlVNGl6RUE?oc=5)
+
+---
+
+### [1型糖尿病、いま知っておきたいこと｜松田友和](https://news.google.com/rss/articles/CBMia0FVX3lxTFBqQlhpUzNEVC1RVk9MQ3hyVjhMbHhlV3IxTUMyc2NjclhEMzV2SjhYTVdwdjVOS2plTFhOeFhLbUZTRkotbF93bWctVklqSFJBMHg2cEVKSklza3EwS1lPRTZiMWFBeUp6VkEw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [JIJICO](https://news.google.com/rss/articles/CBMia0FVX3lxTFBqQlhpUzNEVC1RVk9MQ3hyVjhMbHhlV3IxTUMyc2NjclhEMzV2SjhYTVdwdjVOS2plTFhOeFhLbUZTRkotbF93bWctVklqSFJBMHg2cEVKSklza3EwS1lPRTZiMWFBeUp6VkEw?oc=5)
 
 ---
 
@@ -64,6 +84,26 @@ last_modified_at: 2026-12-14
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE52X0pLUDhTbEgtSFhRYWI5OFI1b1pXYXZpaDhQOUI1MW9PU2xCdzcwZkhfMUFtcHNESjAxYjNWb2NyUC1qWDVoSGltVHFhaVlIYl91eGNrZEw0UHBuUE5tSk5scFZVaE9GLUdaQ0I1V2ZreE43bEhESGZIcnV0STA?oc=5)
+
+---
+
+### [【医師や薬剤師が警鐘】薬の副作用でさらに薬が増える「処方カスケード」 降圧剤、糖尿病薬、鎮痛薬など注意すべき薬と悪循環を断つ防衛策 (1/1)](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5VN3J0UWx1OENJam82U05RVzNaeERnXy1XMlRoLUp1ZWdsN19KazF0cEtOaWpaclJzTjl4Ml8zMVp0ODNkSVpQeVh3?oc=5)
+
+2026-12-13 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">不整脈</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [介護ポストセブン](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5VN3J0UWx1OENJam82U05RVzNaeERnXy1XMlRoLUp1ZWdsN19KazF0cEtOaWpaclJzTjl4Ml8zMVp0ODNkSVpQeVh3?oc=5)
+
+---
+
+### [なぜ血糖値は冬に悪化しがちなのか？ 知っておきたい糖尿病治療の現在地（THE21オンライン）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUVVieFlseWFHbTZJMlNaOVdCcXBka2VfOFZWd05OWTlYVHNLZ2dWT0dRYUplVGQwOWxWUEdoWmNLeDBLWERHeWF3empVdEZVaVVfQ3E2aXhTU19oc0hBNXI0ek16aDNHcmRzSEFYVTAtZ2FfdFRYNUc5a0Y4RzZvTm9uVWYzSkJq?oc=5)
+
+2026-12-13 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUVVieFlseWFHbTZJMlNaOVdCcXBka2VfOFZWd05OWTlYVHNLZ2dWT0dRYUplVGQwOWxWUEdoWmNLeDBLWERHeWF3empVdEZVaVVfQ3E2aXhTU19oc0hBNXI0ek16aDNHcmRzSEFYVTAtZ2FfdFRYNUc5a0Y4RzZvTm9uVWYzSkJq?oc=5)
 
 ---
 

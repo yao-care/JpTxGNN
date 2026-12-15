@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "敗血症 (sepsis) に関する健康ニュース。ニュース 6 件、関連医薬品 5 件。"
 permalink: /news/sepsis/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # 敗血症 (sepsis) 関連ニュース
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-13
 
 ### [敗血症疑い、救急搬送中の抗菌薬投与は予後を改善するか／JAMA｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE50Tll6UGRjYW9tNmdwUjFMN2RhUlJVY1VQc243eUxab2RUZ1ZTaWJEcnkycV96d2doOGpldHhPRGltdi1ZWlpuRGVDZHFlREVFZ1lNbWRxU213YV9rTkk0?oc=5)
 
-2026-12-13
+2026-12-14
 
 出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE50Tll6UGRjYW9tNmdwUjFMN2RhUlJVY1VQc243eUxab2RUZ1ZTaWJEcnkycV96d2doOGpldHhPRGltdi1ZWlpuRGVDZHFlREVFZ1lNbWRxU213YV9rTkk0?oc=5)
 

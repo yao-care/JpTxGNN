@@ -3,9 +3,9 @@ layout: default
 title: "動悸 (arrhythmia) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "動悸 (arrhythmia) に関する健康ニュース。ニュース 1 件、関連医薬品 7 件。"
+description: "動悸 (arrhythmia) に関する健康ニュース。ニュース 2 件、関連医薬品 7 件。"
 permalink: /news/arrhythmia/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # 動悸 (arrhythmia) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="動悸 (arrhythmia) に関するニュースは？">
-<strong>動悸 (arrhythmia)</strong> には現在 <strong>1 件</strong>の関連ニュースと 7 件の関連医薬品があります。
+<strong>動悸 (arrhythmia)</strong> には現在 <strong>2 件</strong>の関連ニュースと 7 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,15 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 関連ニュース（1 件）
+## 関連ニュース（2 件）
+
+### [「動悸がする」→慌てて買った“薬”を開けたら…… まさかの中身に「動悸が止まらない」「ガチャガチャから出てきた？」](https://news.google.com/rss/articles/CBMidkFVX3lxTE9iZm51OVRtQXE0eFBiMTJxVVRITkhqbHRfWkx2UE5yVDJza1hOQjhvd1lIa0U1aWlaRl93RndLRnBVSS11VllybmI1bU95VlhpNE1HRGEzM2ZES2RLbGMwLWt0eHlyV1BMeE1pSXpyNzY0XzdxNkE?oc=5)
+
+2026-12-12
+
+出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMidkFVX3lxTE9iZm51OVRtQXE0eFBiMTJxVVRITkhqbHRfWkx2UE5yVDJza1hOQjhvd1lIa0U1aWlaRl93RndLRnBVSS11VllybmI1bU95VlhpNE1HRGEzM2ZES2RLbGMwLWt0eHlyV1BMeE1pSXpyNzY0XzdxNkE?oc=5)
+
+---
 
 ### [「動悸がする」→慌てて買った“薬”を開けたら…… まさかの中身に「動悸が止まらない」「ガチャガチャから出てきた？」（ねとらぼ）](https://news.google.com/rss/articles/CBMif0FVX3lxTE51WmRpVjZBbGdpd0hla1pCLTFjckxuRHdRSENnVGg2ZnFlUGw4OWUyR3VYaGFWMXNhQUZ5NDNMUUt6dDBYS1gwbFVQblJqN3llaDBqNWRFSU5rQzgyVDFYYzI5dUIyalhyNWRIQzYzOTNCTTloRjEyX3JXdXhKN3M?oc=5)
 

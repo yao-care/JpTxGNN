@@ -3,9 +3,9 @@ layout: default
 title: "呼吸不全 (respiratory failure) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "呼吸不全 (respiratory failure) に関する健康ニュース。ニュース 9 件、関連医薬品 1 件。"
+description: "呼吸不全 (respiratory failure) に関する健康ニュース。ニュース 10 件、関連医薬品 1 件。"
 permalink: /news/respiratory-failure/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # 呼吸不全 (respiratory failure) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="呼吸不全 (respiratory failure) に関するニュースは？">
-<strong>呼吸不全 (respiratory failure)</strong> には現在 <strong>9 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>呼吸不全 (respiratory failure)</strong> には現在 <strong>10 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 関連ニュース（9 件）
+## 関連ニュース（10 件）
 
 ### [63歳の女性が、A型インフルエンザに感染した孫と接触した後、呼吸不全を起こし重篤な状態にある。](https://news.google.com/rss/articles/CBMinwFBVV95cUxOVDVrclo5MjI1NEpjenAwall5UEJ4U1p5OUNpdFE1d2hkeG5Hc3NEa2tTQmRnMHQ2Rk04V0dOdUh3YXk5X1JRdFpNTFJKNnZXX3I3LW9qNkpoaXFhdnNBUTl5TWxhOHgxT0Y3c1hiTmtfRVlnbkJUOHltWnFZRGZ0NGFLZUROZHBnemZCZk5oSE5kVHJ2S1BjRzY5ZTFtRjg?oc=5)
 
@@ -45,6 +45,14 @@ last_modified_at: 2026-12-13
 2026-12-11
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMibkFVX3lxTE13eTFPRW1VMjZJb01ib1pYVmN0NllBazdncU42WFNRLVFZMUcxeHNUenBxM2VCQk10S2szWVNMZFMtWWNMN1E5czZMcVRQOEtLRHBpdDhhcmZ5SllaTDBXOWJONWhRUV9QaU9tZTlB?oc=5)
+
+---
+
+### [18歳のラッコ｢キラ｣死ぬ 呼吸不全による心肺停止が死因か 最期は｢メイ｣たちに見守られながら… 国内飼育は1頭だけに 鳥羽水族館 三重 - TBS NEWS DIG](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RbE5qc1FUMGxlSkdvMFkxeGRzcG4xc3diUDVJdjgxWFR2bHQzZmxsNGZteXN6WG5LVjhOWkVycWpZQ1ZiYTZ5bDhiYUtsd3RhaWo0QjljQ0FBc0NhYlM4?oc=5)
+
+2026-12-11
+
+出典: [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RbE5qc1FUMGxlSkdvMFkxeGRzcG4xc3diUDVJdjgxWFR2bHQzZmxsNGZteXN6WG5LVjhOWkVycWpZQ1ZiYTZ5bDhiYUtsd3RhaWo0QjljQ0FBc0NhYlM4?oc=5)
 
 ---
 

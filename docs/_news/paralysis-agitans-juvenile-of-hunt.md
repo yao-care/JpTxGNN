@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "若年性パーキンソン病 (paralysis agitans, juvenile, of hunt) に関する健康ニュース。ニュース 4 件、関連医薬品 3 件。"
 permalink: /news/paralysis-agitans-juvenile-of-hunt/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # 若年性パーキンソン病 (paralysis agitans, juvenile, of hunt) 関連ニュース
@@ -34,11 +34,11 @@ last_modified_at: 2026-12-14
 
 ## 関連ニュース（4 件）
 
-### [【闘病】突然歩けなくなった原因は『若年性パーキンソン病』 目と鼻の先のコンビニに5分以上…（メディカルドック）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5Qa1pzYTNaUkhKVDdrYWdnSS01NThzMHRWb0F4SXNGb0dseXQ5MnZtajV2enB2cml5ZjRnS0pCRXBfU3huUXBseVdsUWVsNEhuNmY4bHhaTkFlbHRBdFJ0eVNUdndNb0FQVVVUT0dTcnBlZFJZRWhPOXJJMzRfelE?oc=5)
+### [【闘病】突然歩けなくなった原因は『若年性パーキンソン病』 目と鼻の先のコンビニに5分以上…(メディカルドック)](https://news.yahoo.co.jp/articles/53f9f9324d3909f09854c57a69a5d668dee443a1?source=rss)
 
 2026-12-12
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5Qa1pzYTNaUkhKVDdrYWdnSS01NThzMHRWb0F4SXNGb0dseXQ5MnZtajV2enB2cml5ZjRnS0pCRXBfU3huUXBseVdsUWVsNEhuNmY4bHhaTkFlbHRBdFJ0eVNUdndNb0FQVVVUT0dTcnBlZFJZRWhPOXJJMzRfelE?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNSW1SSTBfLTA2bmJKd0ZZdTVZRUZ4Wnc1cEx5cFkzaUVzS3VwVGthTTE1UUJsR3ZseS1QYm00aFBjcDBodTJqYzZ3QjN6T2F3dUx1cXR1c0N2dmN5YVdLalZRT1phLURRTVA2ckdpMXhIc2J2eHdPeEd4dlFpOG5GWjFRenN5a25MQUZLaDFn?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/53f9f9324d3909f09854c57a69a5d668dee443a1?source=rss)
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/53f9f9324d3909f09854c57a69a5d668dee443a1?source=rss)
 
 ---
 

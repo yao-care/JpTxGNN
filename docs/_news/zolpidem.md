@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "マイスリー錠１０ｍｇ（選） に関する健康ニュース。予測適応症 2 件。"
 permalink: /news/zolpidem/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # マイスリー錠１０ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="マイスリー錠１０ｍｇ（選） に関するニュースは？">
-<strong>マイスリー錠１０ｍｇ（選）</strong> には現在 <strong>46 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
+<strong>マイスリー錠１０ｍｇ（選）</strong> には現在 <strong>50 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,57 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/zolpidem/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（46 件）
+## 関連ニュース（50 件）
+
+### [睡眠障害による健康リスクに関する警告。](https://news.google.com/rss/articles/CBMihAFBVV95cUxPUnpQUHJaQVJnUG9uWVVwTTNlWS1nZUtPblRNTDVvcFg0TFdUY2N6OE9QVmdhOTBac0pXcS05dkNnOWlQUmxnRUpwNnRiVndLOEpKaENlZWQ0c0xia0J0UTZVdW5la21EX2RFamt3ZG5zalU3NldHWVRxNS0teXRYRHY5UnM?oc=5)
+
+2026-12-14 <span class="news-indication-tag">睡眠障害</span>
+
+<span class="news-basis">対応：「睡眠障害」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxPUnpQUHJaQVJnUG9uWVVwTTNlWS1nZUtPblRNTDVvcFg0TFdUY2N6OE9QVmdhOTBac0pXcS05dkNnOWlQUmxnRUpwNnRiVndLOEpKaENlZWQ0c0xia0J0UTZVdW5la21EX2RFamt3ZG5zalU3NldHWVRxNS0teXRYRHY5UnM?oc=5)
+
+---
+
+### [長期間の不眠症に悩まされていたその女性は、繰り返し夢遊病の症状を経験した。](https://news.google.com/rss/articles/CBMihwFBVV95cUxNOHRMWGxHZGV0UlhLUE1nSWIyd1pFOE5XWnRWUkNaOHRZd0RRVDFLelJxd2pwOEhQOUxzNHRMTEJQOUp0VlFVWnBfWEZ0bnV5bkp1NFh5WVJyU01GRUZpVU84MHRFWkF5dVF4MFdXdlkxN3c4cHVZYldNOE95WENYZFJtZm1UUE0?oc=5)
+
+2026-12-14 <span class="news-indication-tag">不眠症</span>
+
+<span class="news-basis">対応：「不眠症」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxNOHRMWGxHZGV0UlhLUE1nSWIyd1pFOE5XWnRWUkNaOHRZd0RRVDFLelJxd2pwOEhQOUxzNHRMTEJQOUp0VlFVWnBfWEZ0bnV5bkp1NFh5WVJyU01GRUZpVU84MHRFWkF5dVF4MFdXdlkxN3c4cHVZYldNOE95WENYZFJtZm1UUE0?oc=5)
+
+---
+
+### [不眠症や長期にわたるストレスは、夢遊病の発作を引き起こす可能性がある。](https://news.google.com/rss/articles/CBMijgFBVV95cUxQWF9qZUtTQUg5SXdEYzdXeTRWWnpNc0pCYkZiZEhoYkVlT3lNSktFcU1EM2xmVWhHRjRvbXZYS3BjWFN1UHhzOFFjblBoX2JCRjVfMmJ0REpucnM4T0xGcnZfVG9tUENCY2M0aGhPRkxoUktYYlhqUEh5MWdodERza3RNNUhRRjh0ekR6LW5B?oc=5)
+
+2026-12-14 <span class="news-indication-tag">不眠症</span>
+
+<span class="news-basis">対応：「不眠症」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxQWF9qZUtTQUg5SXdEYzdXeTRWWnpNc0pCYkZiZEhoYkVlT3lNSktFcU1EM2xmVWhHRjRvbXZYS3BjWFN1UHhzOFFjblBoX2JCRjVfMmJ0REpucnM4T0xGcnZfVG9tUENCY2M0aGhPRkxoUktYYlhqUEh5MWdodERza3RNNUhRRjh0ekR6LW5B?oc=5)
+
+---
+
+### [「不眠症」の薬レンボレキサント、レビュー投稿者の約7割が副作用を報告 “服用者の7割”ではない理由を医師が解説](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1rd0xaRlFwOUhnRXVmNXZfb1FvMWpHcnhxOGc0eC1HWlpkUW5oWmhMWnk5ZDFkRkxkVE9JS1F1WG5nZnpocGRrV0lQZDFYV3JVQV9FcW9pZw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">不眠症</span>
+
+<span class="news-basis">対応：「不眠症」→ 既存の適応症</span>
+
+出典: [メディカルドック](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1rd0xaRlFwOUhnRXVmNXZfb1FvMWpHcnhxOGc0eC1HWlpkUW5oWmhMWnk5ZDFkRkxkVE9JS1F1WG5nZnpocGRrV0lQZDFYV3JVQV9FcW9pZw?oc=5)
+
+---
+
+### [俳優ミン・ジヨン、キャンピングカー生活3年目の不眠症とめまいに苦悩](https://news.google.com/rss/articles/CBMickFVX3lxTE1nRGZHSHNtMmxyX3dfbWJpbFNCbkZVRzlWM1kybUl4cEpQUjNndVRHSTUzakxrWGZvTFdsU0ZIWkZLLVJMakZHYVg3QWdHS3BrNU9PTkxrY0J4SlNTSGhEME1faWRSdm8wUWpwbHBzcE5zdw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">不眠症</span>
+
+<span class="news-basis">対応：「不眠症」→ 既存の適応症</span>
+
+出典: [www.famtimes.co.kr](https://news.google.com/rss/articles/CBMickFVX3lxTE1nRGZHSHNtMmxyX3dfbWJpbFNCbkZVRzlWM1kybUl4cEpQUjNndVRHSTUzakxrWGZvTFdsU0ZIWkZLLVJMakZHYVg3QWdHS3BrNU9PTkxrY0J4SlNTSGhEME1faWRSdm8wUWpwbHBzcE5zdw?oc=5)
+
+---
 
 ### [画像87 / 92＞統合失調症で60年以上入院している患者が初めて発した言葉に衝撃。「目も耳も体も家族も…私には何もない」／ナース漫画](https://news.google.com/rss/articles/CBMibkFVX3lxTE9sWHhGWE1YOU9qQU9jT29jdXJ5ZXM4d3plTzVzRFFKLVp6dGRMLTJIbFUzbGRoSVRlaGJMeVF5SzJhQnBUTEtGdHBFOW5KSjRXOUtoZGNncVVzd1NlT3BOX0hFVVpYb1hyQ3VpeGZB?oc=5)
 
@@ -483,16 +533,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
 
 出典: [Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxOLWdUcUhUS29ZcE1TSnFFS2MtTUgtVFFWN1VUSEJvS3BKcjVneXpXc2FKMVBrY2lNY2IzNkJqaG0yb0hHcWtKZGxnWUszLWxRZi1NcWVIUkJyNmpuT21YcGthUXppcnNZODNuamlmbFhuNGVlZ3lRWnF1QlN2czNJetIBlAFBVV95cUxPQUU3TDlMUXB3OXZiZXlpZTN1QVFyR3Z4NE9qQWNPa3BYQ0V1Z0E3SWo2OXo2RkRxdWhuVkxOWDR6Rk01OW9FYjl6TjRMQmlpX0lmYzlzSFNVc29CM2g0TTlPQlpvSnpLa0Y3bXJrMmZUTEVqdkVjQmNSX0htOHBha0FtWkZmaURxX0dPalBJRDRPaVNr?oc=5)
-
----
-
-### [ネアンデルタール人の遺伝子、現生人類の脳後頭葉を縮小・統合失調症リスクを10%低下させる - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE5lTV90ejd1N1Vkb3V2RUsxTGFLT21hQk1BT29GVk1Va1RMLVYtOGRGRnNObVprVlpqLU82NEhEdVpHZUJkYUJxNHpLTDdkUHJHd0F6dWdWZEhpcDFmYWFPRmxxNGs4N3FQeFlVUVpQamtSQjJp?oc=5)
-
-2026-11-16 <span class="news-indication-tag">統合失調症</span>
-
-<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
-
-出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE5lTV90ejd1N1Vkb3V2RUsxTGFLT21hQk1BT29GVk1Va1RMLVYtOGRGRnNObVprVlpqLU82NEhEdVpHZUJkYUJxNHpLTDdkUHJHd0F6dWdWZEhpcDFmYWFPRmxxNGs4N3FQeFlVUVpQamtSQjJp?oc=5)
 
 ---
 
