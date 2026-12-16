@@ -42,6 +42,16 @@ last_modified_at: 2026-12-16
 
 ## 関連ニュース（50 件）
 
+### [画像2 / 130＞【実話】1歳の娘が喘息性気管支炎で入院!?母は仕事を休めず親子のリアルな入院生活を描く【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kSGFPOUJKSXotZXF5c0RfZ1NMSmxhSFVubXZRZkxnajdDXzUyS3BJUEFFaWVmSC1OejJITDhlc0VqRkZ2d3JKc1NDbWZ0bENmUUZkT2lSajFmRVo0Q3BRMmtjNUY2X2FuX3VyWFV3?oc=5)
+
+2026-12-15 <span class="news-indication-tag">喘息</span> <span class="news-indication-tag">気管支炎</span>
+
+<span class="news-basis">対応：「喘息」→ 既存の適応症</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kSGFPOUJKSXotZXF5c0RfZ1NMSmxhSFVubXZRZkxnajdDXzUyS3BJUEFFaWVmSC1OejJITDhlc0VqRkZ2d3JKc1NDbWZ0bENmUUZkT2lSajFmRVo0Q3BRMmtjNUY2X2FuX3VyWFV3?oc=5)
+
+---
+
 ### [日本乾癬性疾患協会が小児向け啓発冊子を制作し世界乾癬デーに無料公開へ - Dellows News](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9WckdEblBldkF4bm52bTJsX2ZOYVR3TnpsaXg0RHFrYUFJRTF2YmVsanM1UUR3ZERtM2M4ekJoRmtNRk8zUDFOT1YxOHNCMV96UHg5M0wwMnlJeGpvVUE?oc=5)
 
 2026-12-14 <span class="news-indication-tag">乾癬</span>
@@ -49,6 +59,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">対応：「乾癬」→ 既存の適応症</span>
 
 出典: [Dellows News](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9WckdEblBldkF4bm52bTJsX2ZOYVR3TnpsaXg0RHFrYUFJRTF2YmVsanM1UUR3ZERtM2M4ekJoRmtNRk8zUDFOT1YxOHNCMV96UHg5M0wwMnlJeGpvVUE?oc=5)
+
+---
+
+### [画像7 / 130＞【実話】1歳の娘が喘息性気管支炎で入院!?母は仕事を休めず親子のリアルな入院生活を描く【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTFBZQXFmVTRJQmJJUnBVWWZwYmxRc2hxUDFwS0dYcXZnTHJkc2gxOVd4ckFidVZsd2F4MThvd3NaMWViYnZKMnJoQmVvc29ZWUlKd184LXZ4UHBTU2FwVk9qd1pmVXYxOVBsbnFNeVV3?oc=5)
+
+2026-12-13 <span class="news-indication-tag">喘息</span> <span class="news-indication-tag">気管支炎</span>
+
+<span class="news-basis">対応：「喘息」→ 既存の適応症</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBZQXFmVTRJQmJJUnBVWWZwYmxRc2hxUDFwS0dYcXZnTHJkc2gxOVd4ckFidVZsd2F4MThvd3NaMWViYnZKMnJoQmVvc29ZWUlKd184LXZ4UHBTU2FwVk9qd1pmVXYxOVBsbnFNeVV3?oc=5)
 
 ---
 
@@ -189,16 +209,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
 
 出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE5RdWJUTkdsLVZvaUdoXzZEZTVSTnczaEk5SC1pSzI1ZmRTUXVvdV9QNkxzYTZyck1uVkNjcUkxTnZXZHNnVTl6LUZMQW50MWduZXZFd29jREdPRTRYVDdUUHNOU1hLOUhnQ1E?oc=5)
-
----
-
-### [画像2 / 130＞【実話】1歳の娘が喘息性気管支炎で入院!?母は仕事を休めず親子のリアルな入院生活を描く【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kSGFPOUJKSXotZXF5c0RfZ1NMSmxhSFVubXZRZkxnajdDXzUyS3BJUEFFaWVmSC1OejJITDhlc0VqRkZ2d3JKc1NDbWZ0bENmUUZkT2lSajFmRVo0Q3BRMmtjNUY2X2FuX3VyWFV3?oc=5)
-
-2026-12-10 <span class="news-indication-tag">喘息</span> <span class="news-indication-tag">気管支炎</span>
-
-<span class="news-basis">対応：「喘息」→ 既存の適応症</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kSGFPOUJKSXotZXF5c0RfZ1NMSmxhSFVubXZRZkxnajdDXzUyS3BJUEFFaWVmSC1OejJITDhlc0VqRkZ2d3JKc1NDbWZ0bENmUUZkT2lSajFmRVo0Q3BRMmtjNUY2X2FuX3VyWFV3?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBZQXFmVTRJQmJJUnBVWWZwYmxRc2hxUDFwS0dYcXZnTHJkc2gxOVd4ckFidVZsd2F4MThvd3NaMWViYnZKMnJoQmVvc29ZWUlKd184LXZ4UHBTU2FwVk9qd1pmVXYxOVBsbnFNeVV3?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">対応：「喘息」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPcXA1dHh5OTRZeklleE5WMnFBeHFIYTk3WTJoclc4cm1VYmdIWDJsYzVpOEV6dDVqNVhSQTQ4em9MRFgxZnpaNzZEZnhHaXVHaFFORFpkSTlYMElDb0w5eHhTVHd4NXNhLVZMZFBqMzNkY054aDBjQWxEdkVWYlpTUjdxdnJLMmt4aUVpUFRIYmFPcTZWSnRNdngweXoyQQ?oc=5)
-
----
-
-### [【闘病】コロナ感染から約9カ月の寝たきり生活へ…20代女性を襲った『慢性疲労症候群』(メディカルドック)](https://news.yahoo.co.jp/articles/8aa3c3bf7bf8dcb48de1751161a3a05be59b6f21?source=rss)
-
-2026-11-17 <span class="news-indication-tag">関節リウマチ</span>
-
-<span class="news-basis">対応：「関節リウマチ」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/8aa3c3bf7bf8dcb48de1751161a3a05be59b6f21?source=rss)
 
 ---
 

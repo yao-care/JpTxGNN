@@ -38,6 +38,16 @@ last_modified_at: 2026-12-16
 
 ## 関連ニュース（50 件）
 
+### [男性不妊と精巣がんに関連、発症リスクは約2倍に──豪大学の研究](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBRdVJnal8zN1dUVkNIa0RZUjhVRFRpNWswYTN6eTVXdXZYRFdoZ1lOYzNSdnVWWkNmMnk1MzRPT0VwOThDNVJJ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
+
+出典: [フロントロウ](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBRdVJnal8zN1dUVkNIa0RZUjhVRFRpNWswYTN6eTVXdXZYRFdoZ1lOYzNSdnVWWkNmMnk1MzRPT0VwOThDNVJJ?oc=5)
+
+---
+
 ### [KISEKI試験の結果に基づきタグリッソの添付文書が改訂、T790M変異陰性の進行再発非小細胞肺がんに新たな治療選択肢](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1rQWxLV21jT1pfWHUwaXFRTHdEVU5lNHdLOUxURzMyZXZvMG9KR3NOWGJ0UDE4SmxsZ1hhbGRxUGZnT3hpTkUtVQ?oc=5)
 
 2026-12-16 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">非小細胞肺がん</span>
@@ -278,6 +288,16 @@ last_modified_at: 2026-12-16
 
 ---
 
+### [未治療で高腫瘍量の濾胞性リンパ腫にリツキシマブとエプコリタマブの固定期間投与は高いCMR率を達成【ASH 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaGNHZTZGa1JKWjRad3lKbzJEb095ZVN5ZEZyRnpVaHZicFlLLXNFRE9iRmZBZGt3VTBxMzhCRTZMSG1lTm14UHF1V1h4YUFpRVNzM2U0YVc5ZmtyUS02eXFUVXhFOWNrZ21jTWtReWh0OVJFd20wQi1QWXJKcUhHYWgtZnlYOU5l?oc=5)
+
+2026-12-14 <span class="news-indication-tag">腫瘍</span> <span class="news-indication-tag">濾胞性リンパ腫</span>
+
+<span class="news-basis">対応：「腫瘍」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
+
+出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaGNHZTZGa1JKWjRad3lKbzJEb095ZVN5ZEZyRnpVaHZicFlLLXNFRE9iRmZBZGt3VTBxMzhCRTZMSG1lTm14UHF1V1h4YUFpRVNzM2U0YVc5ZmtyUS02eXFUVXhFOWNrZ21jTWtReWh0OVJFd20wQi1QWXJKcUhHYWgtZnlYOU5l?oc=5)
+
+---
+
 ### [再発小細胞肺がんに対するルルビネクテジン単剤およびイリノテカン併用、治験医師選択の化学療法と比べて全生存期間を改善せず](https://news.google.com/rss/articles/CBMiSEFVX3lxTE03T216N1pIN0JuWjQ0UENucVlNdzI1SC1nYWVwb2xlZFpNS0RSdGVCTlI3azhyb0NkdWZOSThScXhsTkVJdUlSTw?oc=5)
 
 2026-12-14 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">小細胞肺がん</span>
@@ -515,26 +535,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">対応：「がん」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
 
 出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMie0FVX3lxTE5XaWlzN2xTVkNsSVlUZVdYVDd4c0tIeXJ6TEstYjU0enRRX0RkRVhYMVBhbUFoN0lNNWphMHdEMHlkclZBaGFGYkhDd3BYSDNRT1dZRC1xakQxY1E0Wmx5cDJ3am82alFZREVubHlhT2xRSURNdVkzMGcxbw?oc=5)
-
----
-
-### [抗がん剤「タレトレクチニブ」 英国で非小細胞肺がんに対する単剤療法での販売承認取得 エーザイ](https://news.google.com/rss/articles/CBMi2gJBVV95cUxNa1ZSUEM3aThYWEFXTFdYOWNzZEVWcnNVVGxnNk83cm5zanBwbzluNW1PdXlST3A2RVlqOWQtVjBvdjJ1dUdydlEtU1VfRklfT0FYV0JxaGxaWV9LYUplbWk5NnZRdXlEbEN4b1hvNkRjT1Jra0VtUUc1a3ltQVVDUnJCSzdVeUVjTEVleWduamJ6bmFydFNlTVBKN25mdXcxMkt0OU5vNjJGM0V4bnRMck1URlZySjB0LVZGdlZfLXczZl9kTC1salc4RTQ2NmlBcFAwaXVvV2lnSkhydVIySG1zN3JDQ2R0V25IRDJrUHF3S181Yy1FcHBhbkJhYVMyc2VkeTh1V1N5QzRWaFdPVW9JU09uSlJNdi16Vlc2SFBVMUR6MldzWktrWHc5TjgtVjFHcVpCdm9pQkd1WHEzQlhFVGZMeE5ReTRvUGQ0RHJITXdwSk00UGJR?oc=5)
-
-2026-12-11 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">非小細胞肺がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
-
-出典: [医薬通信社](https://news.google.com/rss/articles/CBMi2gJBVV95cUxNa1ZSUEM3aThYWEFXTFdYOWNzZEVWcnNVVGxnNk83cm5zanBwbzluNW1PdXlST3A2RVlqOWQtVjBvdjJ1dUdydlEtU1VfRklfT0FYV0JxaGxaWV9LYUplbWk5NnZRdXlEbEN4b1hvNkRjT1Jra0VtUUc1a3ltQVVDUnJCSzdVeUVjTEVleWduamJ6bmFydFNlTVBKN25mdXcxMkt0OU5vNjJGM0V4bnRMck1URlZySjB0LVZGdlZfLXczZl9kTC1salc4RTQ2NmlBcFAwaXVvV2lnSkhydVIySG1zN3JDQ2R0V25IRDJrUHF3S181Yy1FcHBhbkJhYVMyc2VkeTh1V1N5QzRWaFdPVW9JU09uSlJNdi16Vlc2SFBVMUR6MldzWktrWHc5TjgtVjFHcVpCdm9pQkd1WHEzQlhFVGZMeE5ReTRvUGQ0RHJITXdwSk00UGJR?oc=5)
-
----
-
-### [【記者解説】地域のがん治療の拠点に 東近江市蒲生医療センターが新始動（BBCびわ湖放送）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5TSlQ2VFNfaG1HODBlTXY3dGtYTWZQMTB2dnFSUmZncGNtRnFITXBaaklILVVNb0lHb1BkcGdFaEgwZUNpdDh5RXlkMW1ZQkRUUDhMSXI4Y0RaWHRSLTVZOGpxbEU5RlBUUjVxQ0ZlQjcyamo1SHd0RXI4aVk4ZzQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5TSlQ2VFNfaG1HODBlTXY3dGtYTWZQMTB2dnFSUmZncGNtRnFITXBaaklILVVNb0lHb1BkcGdFaEgwZUNpdDh5RXlkMW1ZQkRUUDhMSXI4Y0RaWHRSLTVZOGpxbEU5RlBUUjVxQ0ZlQjcyamo1SHd0RXI4aVk4ZzQ?oc=5)
 
 ---
 

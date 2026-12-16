@@ -42,6 +42,16 @@ last_modified_at: 2026-12-16
 
 ## 関連ニュース（50 件）
 
+### [男性不妊と精巣がんに関連、発症リスクは約2倍に──豪大学の研究](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBRdVJnal8zN1dUVkNIa0RZUjhVRFRpNWswYTN6eTVXdXZYRFdoZ1lOYzNSdnVWWkNmMnk1MzRPT0VwOThDNVJJ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L1）、予測適応症「原発性肺リンパ腫 (primary pulmonary lymphoma)」（L4）、予測適応症「肺芽腫 (pulmonary blastoma)」（L3）</span>
+
+出典: [フロントロウ](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBRdVJnal8zN1dUVkNIa0RZUjhVRFRpNWswYTN6eTVXdXZYRFdoZ1lOYzNSdnVWWkNmMnk1MzRPT0VwOThDNVJJ?oc=5)
+
+---
+
 ### [KISEKI試験の結果に基づきタグリッソの添付文書が改訂、T790M変異陰性の進行再発非小細胞肺がんに新たな治療選択肢](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1rQWxLV21jT1pfWHUwaXFRTHdEVU5lNHdLOUxURzMyZXZvMG9KR3NOWGJ0UDE4SmxsZ1hhbGRxUGZnT3hpTkUtVQ?oc=5)
 
 2026-12-16 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">非小細胞肺がん</span>
@@ -172,6 +182,16 @@ last_modified_at: 2026-12-16
 
 ---
 
+### [治療歴の多い再発・難治性大細胞型B細胞リンパ腫に対しglofitamab単剤の固定期間投与で持続的な奏効、5年の結果【ASH 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZDNDUGN0ZWItLXJBY1llZkFGS2tlUEttRDhhbGVWRXBLODhacmJRT1NWSTVjaGFUeEdfbTkxRGtXYzVtNUdUYUhpMXF5bDc5S2V5RDdfck9VcUl6dnZfS0NyRzZ5c3BaZFhzZHJSN29NdlBWVmZRTTdBdjQ0REY1NFhjYXFieXVl?oc=5)
+
+2026-12-16 <span class="news-indication-tag">B細胞リンパ腫</span>
+
+<span class="news-basis">対応：「B細胞リンパ腫」→ 既存の適応症</span>
+
+出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZDNDUGN0ZWItLXJBY1llZkFGS2tlUEttRDhhbGVWRXBLODhacmJRT1NWSTVjaGFUeEdfbTkxRGtXYzVtNUdUYUhpMXF5bDc5S2V5RDdfck9VcUl6dnZfS0NyRzZ5c3BaZFhzZHJSN29NdlBWVmZRTTdBdjQ0REY1NFhjYXFieXVl?oc=5)
+
+---
+
 ### [KMT2A遺伝子再構成を有する再発・難治性急性白血病に対する低分子メニン阻害薬enzomenibの有用性を確認【ASH 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMVNRVWhoR0JWa1lhc3RKdUtvMHBoWVNFdjdlV0VlUEluSElmUkVaSEJqNklrYU9xVGZzWlQyVjN6b0ZLSENqYzlCQ0Q3M05FejcyckRrWG5fazRla1hCU3g1MU1MVm9yTjRNSlY2MFdka0lpbmhleDlzMDhZQm9vUXg4N1BJcGZU?oc=5)
 
 2026-12-15 <span class="news-indication-tag">白血病</span>
@@ -229,6 +249,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxQS2tnOXZvalQ4VG5uOU9tVjQ3bm1rSmJzNm1rME9fWTAyMGhHb0JDRWNFaHUzNTVGLUp0bDJDYXpSdlZ2a2p6UTF6dzUyMFJGU1ZlVlp2WkVNWml0RG5QUXQzRlcyclZEdW94V3NzWnNSZm1SaXZCV05ISWs4S1ROc0pxY3FkUkkyLXJpeG4xR2RsUnQxMGlZd0J2cFYxMkM2UEZDS1hGMjBRQnNLY0s4?oc=5)
+
+---
+
+### [富士製薬 ラクオリア創製のテゴプラザン、日本で開発・商業化へ／中外、リンパ腫薬グローフィタマブを申請 など｜製薬業界きょうのニュースまとめ読み（2026年12月15日）](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9wSUFqeFhjOURabW5PeHZRa2xLYVJhTVVMSlVNeVJ5elRrcHJXbDUwYWZzWnJmWFJWSVF6SnYtRlM1cGF5dFJUT0RwdlpFX09aVzdoQVVwYw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">リンパ腫</span>
+
+<span class="news-basis">対応：「リンパ腫」→ 既存の適応症</span>
+
+出典: [Answers（アンサーズ）](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9wSUFqeFhjOURabW5PeHZRa2xLYVJhTVVMSlVNeVJ5elRrcHJXbDUwYWZzWnJmWFJWSVF6SnYtRlM1cGF5dFJUT0RwdlpFX09aVzdoQVVwYw?oc=5)
 
 ---
 
@@ -492,6 +522,16 @@ last_modified_at: 2026-12-16
 
 ---
 
+### [未治療で高腫瘍量の濾胞性リンパ腫にリツキシマブとエプコリタマブの固定期間投与は高いCMR率を達成【ASH 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaGNHZTZGa1JKWjRad3lKbzJEb095ZVN5ZEZyRnpVaHZicFlLLXNFRE9iRmZBZGt3VTBxMzhCRTZMSG1lTm14UHF1V1h4YUFpRVNzM2U0YVc5ZmtyUS02eXFUVXhFOWNrZ21jTWtReWh0OVJFd20wQi1QWXJKcUhHYWgtZnlYOU5l?oc=5)
+
+2026-12-14 <span class="news-indication-tag">腫瘍</span> <span class="news-indication-tag">濾胞性リンパ腫</span>
+
+<span class="news-basis">対応：「腫瘍」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L1）、予測適応症「原発性肺リンパ腫 (primary pulmonary lymphoma)」（L4）、予測適応症「肺芽腫 (pulmonary blastoma)」（L3）</span>
+
+出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaGNHZTZGa1JKWjRad3lKbzJEb095ZVN5ZEZyRnpVaHZicFlLLXNFRE9iRmZBZGt3VTBxMzhCRTZMSG1lTm14UHF1V1h4YUFpRVNzM2U0YVc5ZmtyUS02eXFUVXhFOWNrZ21jTWtReWh0OVJFd20wQi1QWXJKcUhHYWgtZnlYOU5l?oc=5)
+
+---
+
 ### [手術後の乳がん再発：見過ごしてはいけない警告サイン。](https://news.google.com/rss/articles/CBMiowFBVV95cUxPLVY2VE5jbEloOEQ5T1JXTkF6a2UxSGVNTnRXMkRZTktJM1ZhVFNNZm9VNDNyWG5vaGZIcVNYamNoS09CbElTREZvSHV6VXhuR3NMOWF6T3VBX0tuMkNLbkI4N3A5V2gxQXlwTWdHbnRCYW1mNTJlaVhuVmJBZEs3OVA4VzRWR0ItVm81cnRXNDEzdmJ2eDNjLTI1WEFzaWdsRlFn?oc=5)
 
 2026-12-14 <span class="news-indication-tag">乳がん</span>
@@ -499,46 +539,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxPLVY2VE5jbEloOEQ5T1JXTkF6a2UxSGVNTnRXMkRZTktJM1ZhVFNNZm9VNDNyWG5vaGZIcVNYamNoS09CbElTREZvSHV6VXhuR3NMOWF6T3VBX0tuMkNLbkI4N3A5V2gxQXlwTWdHbnRCYW1mNTJlaVhuVmJBZEs3OVA4VzRWR0ItVm81cnRXNDEzdmJ2eDNjLTI1WEFzaWdsRlFn?oc=5)
-
----
-
-### [ABL Bio、乳がん二重抗体の臨床で奏効率75%…ADC不応患者でも有効性 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE0wbk1vcE5qbW9uSnRwZlphYnV1N3UyYWhzX2FTell6NGsyNjdKbXBwWkNPWkZlTENaREFSZ09LN0hVanBOcE5Sdnk5RXZJRmdrNTg0MHM5OFJYbWNZc0JUNUFsN3RfUTZkZTZFYmtmWHFCcFA3?oc=5)
-
-2026-12-14 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE0wbk1vcE5qbW9uSnRwZlphYnV1N3UyYWhzX2FTell6NGsyNjdKbXBwWkNPWkZlTENaREFSZ09LN0hVanBOcE5Sdnk5RXZJRmdrNTg0MHM5OFJYbWNZc0JUNUFsN3RfUTZkZTZFYmtmWHFCcFA3?oc=5)
-
----
-
-### [初期乳がん患者向け新薬、米国で承認…巨大市場を狙う（朝鮮日報日本語版）](https://news.google.com/rss/articles/CBMif0FVX3lxTE01Z1dXLVIwNnZBb3dUN3hsRUFPa3MyR0tnREFWS1k0d3hzMmZXQjZGcUJhdmJDQ3FRaVlBMk9WMllrdnAwOUZsUFlhVFBjOEdqRFNTR2VDNVVBRm9pZWhPMy1CZFp3LUVLaHhJZ0JpNVBYeVFhTm9WT0h4c2xBWDA?oc=5)
-
-2026-12-14 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE01Z1dXLVIwNnZBb3dUN3hsRUFPa3MyR0tnREFWS1k0d3hzMmZXQjZGcUJhdmJDQ3FRaVlBMk9WMllrdnAwOUZsUFlhVFBjOEdqRFNTR2VDNVVBRm9pZWhPMy1CZFp3LUVLaHhJZ0JpNVBYeVFhTm9WT0h4c2xBWDA?oc=5)
-
----
-
-### [カルナバイオが切り返し急、急性骨髄性白血病対象の新薬治験で投与開始と発表 (2026年12月14日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zb0k5ZXF1TnFVYVBOczVfMmlMMWNvZ1NQOXZ3WjdBZ3FWRldPckEyeVk4aHVjbXFPbVZzWW0yVHE3TGFsczVWUVRlZVBDTklPTW5uZDhJNmFka3ctdHc?oc=5)
-
-2026-12-14 <span class="news-indication-tag">骨髄性白血病</span>
-
-<span class="news-basis">対応：「骨髄性白血病」→ 予測適応症「monocytic leukemia」（L5）</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zb0k5ZXF1TnFVYVBOczVfMmlMMWNvZ1NQOXZ3WjdBZ3FWRldPckEyeVk4aHVjbXFPbVZzWW0yVHE3TGFsczVWUVRlZVBDTklPTW5uZDhJNmFka3ctdHc?oc=5) · [株探](https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xcGoyOXp0eGlKX0M4eVhwM215QTNfLUtXMFIza3ZhTlFOdEJrdDdLeW50SmpkYlhjU2pCS2taWTBIX1JKMk1VbkZzRmpPM2lNbFE?oc=5)
-
----
-
-### [LigaChem Biosciences、Pfizer「Mylotarg」の毒性限界を超える次世代白血病ADCの前臨床結果を初公開 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE93Q0pPQV9sY0E0blp0dHpyekxPNE9EX2xuZ1haT2lGc3l0WlFXblItbnB2dlUzOHNBRkNnOEFkem1xejFiOExYQ2Vpc0FJU3hGaGl6QUQ3UURxTG9yendaaHpIcWhnUndPMTdlOUVQRVotdUVl?oc=5)
-
-2026-12-14 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 予測適応症「monocytic leukemia」（L5）</span>
-
-出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE93Q0pPQV9sY0E0blp0dHpyekxPNE9EX2xuZ1haT2lGc3l0WlFXblItbnB2dlUzOHNBRkNnOEFkem1xejFiOExYQ2Vpc0FJU3hGaGl6QUQ3UURxTG9yendaaHpIcWhnUndPMTdlOUVQRVotdUVl?oc=5)
 
 ---
 

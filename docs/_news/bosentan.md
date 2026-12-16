@@ -42,6 +42,46 @@ last_modified_at: 2026-12-16
 
 ## 関連ニュース（50 件）
 
+### [「痛風発作」が起きるとどんな症状が現れるかご存知ですか？対処法についても解説！ (2026年12月16日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE45N1k4YUExSnk1RUxZRGkybHMtOVI5MnFhN0tyN2xzUlZpZEZmdThSSFJiM3pZT2h0SEVZaWxZRC1TbG5rYXVndUx0aTNIX1locERFNjZ0SWUwWU84T0E?oc=5)
+
+2026-12-16 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">対応：「痛風」→ 予測適応症「痛風 (gout)」（L5）</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE45N1k4YUExSnk1RUxZRGkybHMtOVI5MnFhN0tyN2xzUlZpZEZmdThSSFJiM3pZT2h0SEVZaWxZRC1TbG5rYXVndUx0aTNIX1locERFNjZ0SWUwWU84T0E?oc=5)
+
+---
+
+### [画像・写真 ホンットマジで痛い…朝に発症した“痛風発作”で苦労した作者の体験談に「気をつけよう」と反響続出【漫画】(23/26)](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWY0ZCc2hlbl8xNGI3YmlUZEZKWlU1b2RVRHN3b2VvWWVTRTJ1ejlBSnNyQldZNkZlU2JFQlJGd0hDTHZveXM4djNEYVFkVlNERXNRWVFqV3lEUQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">対応：「痛風」→ 予測適応症「痛風 (gout)」（L5）</span>
+
+出典: [WEBザテレビジョン](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWY0ZCc2hlbl8xNGI3YmlUZEZKWlU1b2RVRHN3b2VvWWVTRTJ1ejlBSnNyQldZNkZlU2JFQlJGd0hDTHZveXM4djNEYVFkVlNERXNRWVFqV3lEUQ?oc=5)
+
+---
+
+### [「痛風鍋」がカキ・あん肝高騰でピンチ カロリー度外視「背徳グルメ」人気も物価高の影（FNNプライムオンライン（フジテレビ系））](https://news.google.com/rss/articles/CBMif0FVX3lxTE9xZktlX3JrQzdydmZldG16LWZFQUoyWHZWV3Z5OWIzYVZILXJuSlBVQ0FZWFRHYzR1RFQ0ZElDWEFMZ2poTVhVX0xuX2Exc2F0UmZwV2ZHWURiSW9BQ19NUGh6NEJQVU5qQVAxNFA3eXlFdFJqeGpSd0xuMEtWRVk?oc=5)
+
+2026-12-15 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">対応：「痛風」→ 予測適応症「痛風 (gout)」（L5）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9xZktlX3JrQzdydmZldG16LWZFQUoyWHZWV3Z5OWIzYVZILXJuSlBVQ0FZWFRHYzR1RFQ0ZElDWEFMZ2poTVhVX0xuX2Exc2F0UmZwV2ZHWURiSW9BQ19NUGh6NEJQVU5qQVAxNFA3eXlFdFJqeGpSd0xuMEtWRVk?oc=5)
+
+---
+
+### [「痛風鍋」がカキ・あん肝高騰でピンチ カロリー度外視「背徳グルメ」人気も物価高の影](https://news.google.com/rss/articles/CBMigAFBVV95cUxPX1hiUHZlcDFDdlNQVGc1d0J5eUxTVno4MDdZOTlvbTF2N0pva0JhYmFQeUhsaFJ0Zmk1RElaVnhJTlFBeVBqVVVpNnBWN2V6bTFLVjVoSnM1WjJxSnBpWGdPdnJCTklUYk5FSTQwUXktdDVNQU5PZDQ3ZnRLVl9NcA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">対応：「痛風」→ 予測適応症「痛風 (gout)」（L5）</span>
+
+出典: [UQライフ](https://news.google.com/rss/articles/CBMigAFBVV95cUxPX1hiUHZlcDFDdlNQVGc1d0J5eUxTVno4MDdZOTlvbTF2N0pva0JhYmFQeUhsaFJ0Zmk1RElaVnhJTlFBeVBqVVVpNnBWN2V6bTFLVjVoSnM1WjJxSnBpWGdPdnJCTklUYk5FSTQwUXktdDVNQU5PZDQ3ZnRLVl9NcA?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5nUE5JMjc5cno2SEhHNTRlMkl0N0RmNmJNRDBPREZyVzRSRTlaZXc1cmFpRS1FWUxYWjd0X045MGExMmNrVEdzVXVySXBTUEduWThvc0NGZm4wOGp2ekE?oc=5)
+
+---
+
 ### [痛風患者の食事中のオクラ](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRGtXVzdVV2JaTmZ1RXR4eVZnUldLdHd0OTNtTnNPRlRzalQxSUh6ZXVVVXNKVzU4UEVHVmp6XzhtNzFIYi0wckhtODFJQTBWZ1A4MnIxTjhrRlpNLS1aeHh3N2h1Wm9lbzJlRVFnQjFGd1VtQWJ2bENvcE9NNjVzM2lteEtZcUVEZURB?oc=5)
 
 2026-12-14 <span class="news-indication-tag">痛風</span>
@@ -59,6 +99,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
 
 出典: [新潮QUE](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5wQ3c2TzRwdWpTbktwZ0hIakZ5N1NYWG11ZlpyZC0tRmlSSk5zWUYwSFFDUnZ6UFJ6RnRMMTJ1M2ZEUGJLd2UtYWt0ZjUwakp5?oc=5)
+
+---
+
+### [＜画像2 / 6＞神奈川2020ブレイクする店を大予測！背徳感がたまらない！“悪魔鍋＆痛風鍋”](https://news.google.com/rss/articles/CBMifEFVX3lxTE1RNE5PbmZIWVhZWlpZVzZxM21vTE1uZTJjY1ZzWWlISmNzTGtwYWxpYTE3WU5sQjhfRjg3cW1NTDZ4TEZIZ28tcU1LMUZOUmlqTWtWS2dXWlhjY1VJWWRtNk1seFNQTEpYc0tKQ1pKRkE2SFFRclAxcmlDdGY?oc=5)
+
+2026-12-13 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">対応：「痛風」→ 予測適応症「痛風 (gout)」（L5）</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMifEFVX3lxTE1RNE5PbmZIWVhZWlpZVzZxM21vTE1uZTJjY1ZzWWlISmNzTGtwYWxpYTE3WU5sQjhfRjg3cW1NTDZ4TEZIZ28tcU1LMUZOUmlqTWtWS2dXWlhjY1VJWWRtNk1seFNQTEpYc0tKQ1pKRkE2SFFRclAxcmlDdGY?oc=5)
 
 ---
 
@@ -269,16 +319,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/15b12e926a16d9e11364dd2a6c74e9a1bf36e270?source=rss)
-
----
-
-### [画像・写真 ホンットマジで痛い…朝に発症した“痛風発作”で苦労した作者の体験談に「気をつけよう」と反響続出【漫画】(23/26)](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWY0ZCc2hlbl8xNGI3YmlUZEZKWlU1b2RVRHN3b2VvWWVTRTJ1ejlBSnNyQldZNkZlU2JFQlJGd0hDTHZveXM4djNEYVFkVlNERXNRWVFqV3lEUQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">痛風</span>
-
-<span class="news-basis">対応：「痛風」→ 予測適応症「痛風 (gout)」（L5）</span>
-
-出典: [WEBザテレビジョン](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWY0ZCc2hlbl8xNGI3YmlUZEZKWlU1b2RVRHN3b2VvWWVTRTJ1ejlBSnNyQldZNkZlU2JFQlJGd0hDTHZveXM4djNEYVFkVlNERXNRWVFqV3lEUQ?oc=5)
 
 ---
 
@@ -499,46 +539,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">対応：「痛風」→ 予測適応症「痛風 (gout)」（L5）</span>
 
 出典: [読売新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQkIxMDk5MHRMQ0NiS1RLQVhOWnFpUmhoT0szbl81aXBvOFNjbWV3WmhjUTJKS0RhRDJaTHdXTE5aeWVIeGpmV281SmxSSW5Za3IwVFQyZ3Q1ZDBwT1pyRVRZQ3pvWkxWZ3dLdEUyT0JLbi0yanBCaDBPSmpad1ktTGhqTEpOWUpv?oc=5)
-
----
-
-### [［女優 叶和貴子さん］関節リウマチ（３）舞台の合間 痛み止めの点滴](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdThjclpYSVJFZTVpN2RaUFoycm44YU9jdldNcElpclNSQVNQRTBVT2lmT0JuQTZQVmpiV2NMNmlBNEtaMUlKSGdKWVhOZ3B0RExCZWN5TzN1TWRqNEpLNVMxWUpWY1M2dXd5R09fU04wb0dDODNfQ1htbGZLTDBQZlVuSnJIRXBG?oc=5)
-
-2026-12-03 <span class="news-indication-tag">関節リウマチ</span>
-
-<span class="news-basis">対応：「関節リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L4）</span>
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdThjclpYSVJFZTVpN2RaUFoycm44YU9jdldNcElpclNSQVNQRTBVT2lmT0JuQTZQVmpiV2NMNmlBNEtaMUlKSGdKWVhOZ3B0RExCZWN5TzN1TWRqNEpLNVMxWUpWY1M2dXd5R09fU04wb0dDODNfQ1htbGZLTDBQZlVuSnJIRXBG?oc=5)
-
----
-
-### [［女優 叶和貴子さん］関節リウマチ（４）「声の仕事なら…」将来に光](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVEdkeF9ua0hZN3dSbU42cjdqSlNoMUlfS3NWcEpLcnREV3k4X0J1RWVRRUMtX1dvbng2ODFKaHNMZlZCSm5KcDFYTFZ3MWw1dThBN183TzZSVmtxYWkwNnZkSWx3Y0xoSjlKd3Y4anpsRzYzOElFWlgtX1BWYW1GM1ZqTnI3UEw2?oc=5)
-
-2026-12-03 <span class="news-indication-tag">関節リウマチ</span>
-
-<span class="news-basis">対応：「関節リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L4）</span>
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVEdkeF9ua0hZN3dSbU42cjdqSlNoMUlfS3NWcEpLcnREV3k4X0J1RWVRRUMtX1dvbng2ODFKaHNMZlZCSm5KcDFYTFZ3MWw1dThBN183TzZSVmtxYWkwNnZkSWx3Y0xoSjlKd3Y4anpsRzYzOElFWlgtX1BWYW1GM1ZqTnI3UEw2?oc=5)
-
----
-
-### [関節炎と皮膚炎に悩む５０代女性 「炎」との「縁」どう断ち切った？](https://news.google.com/rss/articles/CBMilgFBVV95cUxNXzA1MFNwdzF6MkZsekh6U2c2NkwxSVloNHEteEFuYnlxSG83VkdGbzhuS3ZFanNObEdrZUdIN2pMN09KZTAzUEFjMV9xM2V0aUZrN2JtVFZ6cWo0REFza0cyV2wwVmxBLVpMd2cwQlZQTDlOS0Qxa3RLeDBwcGMtall3Z3RkRFZNWHM5VTlESzFpWUNqVkE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">関節炎</span> <span class="news-indication-tag">皮膚炎</span>
-
-<span class="news-basis">対応：「関節炎」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L4）</span>
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxNXzA1MFNwdzF6MkZsekh6U2c2NkwxSVloNHEteEFuYnlxSG83VkdGbzhuS3ZFanNObEdrZUdIN2pMN09KZTAzUEFjMV9xM2V0aUZrN2JtVFZ6cWo0REFza0cyV2wwVmxBLVpMd2cwQlZQTDlOS0Qxa3RLeDBwcGMtall3Z3RkRFZNWHM5VTlESzFpWUNqVkE?oc=5)
-
----
-
-### [経口JAK阻害剤「ジセレカ(R)錠100 mg、同錠200 mg」の関節リウマチに係る適応の 承認条件（全例調査）解除について](https://news.google.com/rss/articles/CBMiX0FVX3lxTE93REFjNlI2MVNqUExtNzc0S1dKdUlyZ3lseS1SYWJpZXRxaGVrM3hBQmxraF9BVjJYUjdMZ1pva25MQV92UG1OYlVjNDZFYWNObWFGYXE0U0tmaTNEME9v?oc=5)
-
-2026-12-03 <span class="news-indication-tag">関節リウマチ</span>
-
-<span class="news-basis">対応：「関節リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L4）</span>
-
-出典: [千葉テレビ放送](https://news.google.com/rss/articles/CBMiX0FVX3lxTE93REFjNlI2MVNqUExtNzc0S1dKdUlyZ3lseS1SYWJpZXRxaGVrM3hBQmxraF9BVjJYUjdMZ1pva25MQV92UG1OYlVjNDZFYWNObWFGYXE0U0tmaTNEME9v?oc=5) · [共同通信PRワイヤー](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CaFB3aFdkMjR2dHhtaEtaR25abWN5SW5hNnVEYlpxSzdIOGI5SU0tRS1oN1U1MTFHbExJTG4wcGlrQ0RTTUI1Z1NXUDBzSjlhUHJtYjFfNGJLcjg?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXU3pReTZfUlczMGFScXFiNVJscl9HdUJUQ25nWHFDX0tIWjN4QVExRHZuQ01ITDhoQ21UMHFOUE9xR0RKM1dobXVKZkJGcWEyZVRwVnVvSFYxRHFpdW9FeEdR?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Venetoclax に関するニュースは？">
-<strong>Venetoclax</strong> には現在 <strong>46 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
+<strong>Venetoclax</strong> には現在 <strong>50 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（46 件）
+## 関連ニュース（50 件）
 
 ### [韓美薬品の白血病薬、初期治験で奏効率82%](https://news.google.com/rss/articles/CBMigAFBVV95cUxPeWZVNXQtUVlNQmpNTkRteHVuZ1g0WkRFM0Y4MTdtd3Q4dXVZVWdKeDFBR3VyX1RHVDRaTVBHazRqTjViZlp4M1g4c0pnZ1pCeXlIcDFZVk9DekNfUmd1VndiNm9KamNxOHE0Ul9yLVZsc2x0cHdoVGF5VFp1Y3hmRNIBlAFBVV95cUxPUk44NU1rZjJXaDloeE9OME5LSHc2SllBSDdzMXdQSjk4XzF5U2hiaG1ObVdwd3dpemRfd1RuWjQyT0RvU2U4OUQwd2dtOUpkc0lDc1dpbll1ek4wZW5OZ1BSYk5ZcVVFcFpxZlFsb1JDcjhZWFltcmpNby1Ra2V3RGdMVF84elZsZUp0ZnBKc0lyRl9w?oc=5)
 
@@ -50,6 +50,26 @@ last_modified_at: 2026-12-16
 
 ---
 
+### [治療歴の多い再発・難治性大細胞型B細胞リンパ腫に対しglofitamab単剤の固定期間投与で持続的な奏効、5年の結果【ASH 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZDNDUGN0ZWItLXJBY1llZkFGS2tlUEttRDhhbGVWRXBLODhacmJRT1NWSTVjaGFUeEdfbTkxRGtXYzVtNUdUYUhpMXF5bDc5S2V5RDdfck9VcUl6dnZfS0NyRzZ5c3BaZFhzZHJSN29NdlBWVmZRTTdBdjQ0REY1NFhjYXFieXVl?oc=5)
+
+2026-12-16 <span class="news-indication-tag">B細胞リンパ腫</span>
+
+<span class="news-basis">対応：「B細胞リンパ腫」→ 既存の適応症</span>
+
+出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZDNDUGN0ZWItLXJBY1llZkFGS2tlUEttRDhhbGVWRXBLODhacmJRT1NWSTVjaGFUeEdfbTkxRGtXYzVtNUdUYUhpMXF5bDc5S2V5RDdfck9VcUl6dnZfS0NyRzZ5c3BaZFhzZHJSN29NdlBWVmZRTTdBdjQ0REY1NFhjYXFieXVl?oc=5)
+
+---
+
+### [前治療を受けた再発・難治性の濾胞性リンパ腫にモスネツズマブとレナリドミドの併用はリツキシマブとレナリドミドの併用よりも無増悪生存期間を有意に延長【ASH 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZkw4QmdVNjRsNkZQOUl0Vklza3doZ3BsbFJRajJnYWZIZXhiQXJwZ1ZKb3FfYnE3WmhmWGdHclZ1TC15YVFuVGtHR09CMmFDZjBXYXg1Z1U1cDJwQURzeWEwR2ZWMFdXclYwWFQ0SERMX2hORzhVOUxiYjM5MHFfNmpnRElzTkxy?oc=5)
+
+2026-12-16 <span class="news-indication-tag">濾胞性リンパ腫</span>
+
+<span class="news-basis">対応：「濾胞性リンパ腫」→ 予測適応症「follicular lymphoma」（L5）</span>
+
+出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZkw4QmdVNjRsNkZQOUl0Vklza3doZ3BsbFJRajJnYWZIZXhiQXJwZ1ZKb3FfYnE3WmhmWGdHclZ1TC15YVFuVGtHR09CMmFDZjBXYXg1Z1U1cDJwQURzeWEwR2ZWMFdXclYwWFQ0SERMX2hORzhVOUxiYjM5MHFfNmpnRElzTkxy?oc=5)
+
+---
+
 ### [KMT2A遺伝子再構成を有する再発・難治性急性白血病に対する低分子メニン阻害薬enzomenibの有用性を確認【ASH 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMVNRVWhoR0JWa1lhc3RKdUtvMHBoWVNFdjdlV0VlUEluSElmUkVaSEJqNklrYU9xVGZzWlQyVjN6b0ZLSENqYzlCQ0Q3M05FejcyckRrWG5fazRla1hCU3g1MU1MVm9yTjRNSlY2MFdka0lpbmhleDlzMDhZQm9vUXg4N1BJcGZU?oc=5)
 
 2026-12-15 <span class="news-indication-tag">白血病</span>
@@ -57,6 +77,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">対応：「白血病」→ 既存の適応症</span>
 
 出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMVNRVWhoR0JWa1lhc3RKdUtvMHBoWVNFdjdlV0VlUEluSElmUkVaSEJqNklrYU9xVGZzWlQyVjN6b0ZLSENqYzlCQ0Q3M05FejcyckRrWG5fazRla1hCU3g1MU1MVm9yTjRNSlY2MFdka0lpbmhleDlzMDhZQm9vUXg4N1BJcGZU?oc=5)
+
+---
+
+### [富士製薬 ラクオリア創製のテゴプラザン、日本で開発・商業化へ／中外、リンパ腫薬グローフィタマブを申請 など｜製薬業界きょうのニュースまとめ読み（2026年12月15日）](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9wSUFqeFhjOURabW5PeHZRa2xLYVJhTVVMSlVNeVJ5elRrcHJXbDUwYWZzWnJmWFJWSVF6SnYtRlM1cGF5dFJUT0RwdlpFX09aVzdoQVVwYw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">リンパ腫</span>
+
+<span class="news-basis">対応：「リンパ腫」→ 既存の適応症</span>
+
+出典: [Answers（アンサーズ）](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9wSUFqeFhjOURabW5PeHZRa2xLYVJhTVVMSlVNeVJ5elRrcHJXbDUwYWZzWnJmWFJWSVF6SnYtRlM1cGF5dFJUT0RwdlpFX09aVzdoQVVwYw?oc=5)
 
 ---
 
@@ -107,6 +137,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">対応：「悪性リンパ腫」→ 既存の適応症</span>
 
 出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTFBFQTFva1k3VU4xSkNLS2NqdHAwc0dhdHNMNW1uOUk2ZkRsWW1ub2FnRW52QWpHYnAxM25oRWkwMXhVLTJFTklJX1RGdndHY01yUHU2NHcyQUNzWUVHaFRoSTQzb0o5aWdiUHMxeGtR?oc=5) · [Infoseek](https://news.google.com/rss/articles/CBMidEFVX3lxTE9VV0xPUW5qSExKYkxUT3BhbXlaRFpBVHNPNlhHZ1hOMl8xMXhQdkhMbFRMNjVLRTdFeFFxalk2dkdGbWYyd3kyUWtpS19rcHV5d0NLaFNsVTU0S2NLbUtsZDNFcE9BOVFfamhEQjR4a1JJbno00gF0QVVfeXFMT1VXTE9RbmpITEpiTFRPcGFteVpEWkFUc082WEdnWE4yXzExeFB2SExsVEw2NUtFN0V4UXFqWTZ2R0ZtZjJ3eTJRa2lLX2twdXl3Q0toU2xVNTRLY0ttS2xkM0VwT0E5UV9qaERCNHhrUkluejQ?oc=5)
+
+---
+
+### [未治療で高腫瘍量の濾胞性リンパ腫にリツキシマブとエプコリタマブの固定期間投与は高いCMR率を達成【ASH 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaGNHZTZGa1JKWjRad3lKbzJEb095ZVN5ZEZyRnpVaHZicFlLLXNFRE9iRmZBZGt3VTBxMzhCRTZMSG1lTm14UHF1V1h4YUFpRVNzM2U0YVc5ZmtyUS02eXFUVXhFOWNrZ21jTWtReWh0OVJFd20wQi1QWXJKcUhHYWgtZnlYOU5l?oc=5)
+
+2026-12-14 <span class="news-indication-tag">腫瘍</span> <span class="news-indication-tag">濾胞性リンパ腫</span>
+
+<span class="news-basis">対応：「濾胞性リンパ腫」→ 予測適応症「follicular lymphoma」（L5）</span>
+
+出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaGNHZTZGa1JKWjRad3lKbzJEb095ZVN5ZEZyRnpVaHZicFlLLXNFRE9iRmZBZGt3VTBxMzhCRTZMSG1lTm14UHF1V1h4YUFpRVNzM2U0YVc5ZmtyUS02eXFUVXhFOWNrZ21jTWtReWh0OVJFd20wQi1QWXJKcUhHYWgtZnlYOU5l?oc=5)
 
 ---
 

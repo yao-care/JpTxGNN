@@ -43,6 +43,16 @@ last_modified_at: 2026-12-16
 
 ## 関連ニュース（50 件）
 
+### [皮膚がん「メラノーマ」はどこにできやすい？色や形など“5つのチェック項目”も解説 (2026年12月16日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IUTAwblBaUVFzak5NajV2anUyTnlOOElmM1Q5Qk9Nd1VGWWRqX2pKeFVkOXVEN1RDQVFZQXFlclkzQS02TzhOQnBIcnZ6YTVsRVRvMjFyWk1DTFRkZ3c?oc=5)
+
+2026-12-16 <span class="news-indication-tag">皮膚がん</span>
+
+<span class="news-basis">対応：「皮膚がん」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IUTAwblBaUVFzak5NajV2anUyTnlOOElmM1Q5Qk9Nd1VGWWRqX2pKeFVkOXVEN1RDQVFZQXFlclkzQS02TzhOQnBIcnZ6YTVsRVRvMjFyWk1DTFRkZ3c?oc=5)
+
+---
+
 ### [KISEKI試験の結果に基づきタグリッソの添付文書が改訂、T790M変異陰性の進行再発非小細胞肺がんに新たな治療選択肢](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1rQWxLV21jT1pfWHUwaXFRTHdEVU5lNHdLOUxURzMyZXZvMG9KR3NOWGJ0UDE4SmxsZ1hhbGRxUGZnT3hpTkUtVQ?oc=5)
 
 2026-12-16 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">非小細胞肺がん</span>
@@ -63,6 +73,16 @@ last_modified_at: 2026-12-16
 
 ---
 
+### [治療歴の多い再発・難治性大細胞型B細胞リンパ腫に対しglofitamab単剤の固定期間投与で持続的な奏効、5年の結果【ASH 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZDNDUGN0ZWItLXJBY1llZkFGS2tlUEttRDhhbGVWRXBLODhacmJRT1NWSTVjaGFUeEdfbTkxRGtXYzVtNUdUYUhpMXF5bDc5S2V5RDdfck9VcUl6dnZfS0NyRzZ5c3BaZFhzZHJSN29NdlBWVmZRTTdBdjQ0REY1NFhjYXFieXVl?oc=5)
+
+2026-12-16 <span class="news-indication-tag">B細胞リンパ腫</span>
+
+<span class="news-basis">対応：「B細胞リンパ腫」→ 既存の適応症</span>
+
+出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZDNDUGN0ZWItLXJBY1llZkFGS2tlUEttRDhhbGVWRXBLODhacmJRT1NWSTVjaGFUeEdfbTkxRGtXYzVtNUdUYUhpMXF5bDc5S2V5RDdfck9VcUl6dnZfS0NyRzZ5c3BaZFhzZHJSN29NdlBWVmZRTTdBdjQ0REY1NFhjYXFieXVl?oc=5)
+
+---
+
 ### [バクマイ病院の腫瘍科部長は、肺がん検診を受けるべき5つのグループの人々を列挙した。](https://news.google.com/rss/articles/CBMirwFBVV95cUxQS2tnOXZvalQ4VG5uOU9tVjQ3bm1rSmJzNm1rME9fWTAyMGhHb0JDRWNFaHUzNTVGLUp0bDJDYXpSdlZ2a2p6UTF6dzUyMFJGU1ZlVlp2WkVNWml0RG5QUXQzRlcyclZEdW94V3NzWnNSZm1SaXZCV05ISWs4S1ROc0pxY3FkUkkyLXJpeG4xR2RsUnQxMGlZd0J2cFYxMkM2UEZDS1hGMjBRQnNLY0s4?oc=5)
 
 2026-12-15 <span class="news-indication-tag">肺がん</span>
@@ -70,6 +90,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxQS2tnOXZvalQ4VG5uOU9tVjQ3bm1rSmJzNm1rME9fWTAyMGhHb0JDRWNFaHUzNTVGLUp0bDJDYXpSdlZ2a2p6UTF6dzUyMFJGU1ZlVlp2WkVNWml0RG5QUXQzRlcyclZEdW94V3NzWnNSZm1SaXZCV05ISWs4S1ROc0pxY3FkUkkyLXJpeG4xR2RsUnQxMGlZd0J2cFYxMkM2UEZDS1hGMjBRQnNLY0s4?oc=5)
+
+---
+
+### [富士製薬 ラクオリア創製のテゴプラザン、日本で開発・商業化へ／中外、リンパ腫薬グローフィタマブを申請 など｜製薬業界きょうのニュースまとめ読み（2026年12月15日）](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9wSUFqeFhjOURabW5PeHZRa2xLYVJhTVVMSlVNeVJ5elRrcHJXbDUwYWZzWnJmWFJWSVF6SnYtRlM1cGF5dFJUT0RwdlpFX09aVzdoQVVwYw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">リンパ腫</span>
+
+<span class="news-basis">対応：「リンパ腫」→ 既存の適応症</span>
+
+出典: [Answers（アンサーズ）](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9wSUFqeFhjOURabW5PeHZRa2xLYVJhTVVMSlVNeVJ5elRrcHJXbDUwYWZzWnJmWFJWSVF6SnYtRlM1cGF5dFJUT0RwdlpFX09aVzdoQVVwYw?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">対応：「皮膚がん」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxPM2d4Y3Z2aG5vajFxUWRQdFhQWVNMR2FXM3c5YmRsWVJkZE96SkVaVDFXUVp2N0lMNkV0Q1BIbkpVdHFkejhZc1c2bUNFTG5UeEdPYzVGaUJDLW84SmRTek00YnVtRTJSWnprTWItbkFaem1wRmtiVVhNc2YwSGw0Zk8xTEh1WjNPUEt3OVdWc0p1UmJCX3RhNFlCcUVPTDRZ?oc=5)
-
----
-
-### [完全切除後の高リスク皮膚悪性黒色腫に対する術後補助療法としてのインティスメラン オートジーン＋キイトルーダ、無再発生存期間を有意に改善](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1QbzZkOEp1Z19RQzRPQWtac2g3OEROQmFzTXUzU0tWYWMyVWVZZmJOQXprdlN1ZldRd1RkQXZLM2VsWDVUUGRtTw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">悪性黒色腫</span>
-
-<span class="news-basis">対応：「悪性黒色腫」→ 既存の適応症</span>
-
-出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1QbzZkOEp1Z19RQzRPQWtac2g3OEROQmFzTXUzU0tWYWMyVWVZZmJOQXprdlN1ZldRd1RkQXZLM2VsWDVUUGRtTw?oc=5)
-
----
-
-### [肺がん疑いで経過観察中に病変が増大、体への負担が少ない治療は手術？放射線療法？　がん電話相談から(産経新聞)](https://news.yahoo.co.jp/articles/56d12217c73b48dffc7543d363d932cac4c1ed34?source=rss)
-
-2026-12-05 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肺がん</span>
-
-<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/56d12217c73b48dffc7543d363d932cac4c1ed34?source=rss)
-
----
-
-### [ALK転座陽性の進行NSCLCに対するロルラチニブの有効性は約7年の長期観察でも維持されることが日本人で確認【日本肺癌学会2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMlkyUHo0Q0hybmJmb3FxM3dSVzJDSTAtQW8zTzVFZjhDelpWZTdqX3A3NnFRY3IxaHVRVjJtcWVDdlVCdWxMTzlBTDdvRUx4a2YxU29Vb2RMa3dkSmVqNjdIT3V3NmZBdzgxNlA0bW1VNWl2R1NFd1FGa3o0cEdGbjl4MF9hWmNk?oc=5)
-
-2026-12-04 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">対応：「肺癌」→ 既存の適応症</span>
-
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMlkyUHo0Q0hybmJmb3FxM3dSVzJDSTAtQW8zTzVFZjhDelpWZTdqX3A3NnFRY3IxaHVRVjJtcWVDdlVCdWxMTzlBTDdvRUx4a2YxU29Vb2RMa3dkSmVqNjdIT3V3NmZBdzgxNlA0bW1VNWl2R1NFd1FGa3o0cEdGbjl4MF9hWmNk?oc=5)
 
 ---
 

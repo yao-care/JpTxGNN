@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ぜんそく (asthma) 関連ニュース"
+title: "喘息 (asthma) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "ぜんそく (asthma) に関する健康ニュース。ニュース 9 件、関連医薬品 11 件。"
+description: "喘息 (asthma) に関する健康ニュース。ニュース 10 件、関連医薬品 11 件。"
 permalink: /news/asthma/
 last_modified_at: 2026-12-16
 ---
 
-# ぜんそく (asthma) 関連ニュース
+# 喘息 (asthma) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="ぜんそく (asthma) に関するニュースは？">
-<strong>ぜんそく (asthma)</strong> には現在 <strong>9 件</strong>の関連ニュースと 11 件の関連医薬品があります。
+<p class="key-answer" data-question="喘息 (asthma) に関するニュースは？">
+<strong>喘息 (asthma)</strong> には現在 <strong>10 件</strong>の関連ニュースと 11 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「ぜんそく」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「喘息」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -39,21 +39,29 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## 関連ニュース（9 件）
+## 関連ニュース（10 件）
+
+### [画像2 / 130＞【実話】1歳の娘が喘息性気管支炎で入院!?母は仕事を休めず親子のリアルな入院生活を描く【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kSGFPOUJKSXotZXF5c0RfZ1NMSmxhSFVubXZRZkxnajdDXzUyS3BJUEFFaWVmSC1OejJITDhlc0VqRkZ2d3JKc1NDbWZ0bENmUUZkT2lSajFmRVo0Q3BRMmtjNUY2X2FuX3VyWFV3?oc=5)
+
+2026-12-15
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kSGFPOUJKSXotZXF5c0RfZ1NMSmxhSFVubXZRZkxnajdDXzUyS3BJUEFFaWVmSC1OejJITDhlc0VqRkZ2d3JKc1NDbWZ0bENmUUZkT2lSajFmRVo0Q3BRMmtjNUY2X2FuX3VyWFV3?oc=5)
+
+---
+
+### [画像7 / 130＞【実話】1歳の娘が喘息性気管支炎で入院!?母は仕事を休めず親子のリアルな入院生活を描く【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTFBZQXFmVTRJQmJJUnBVWWZwYmxRc2hxUDFwS0dYcXZnTHJkc2gxOVd4ckFidVZsd2F4MThvd3NaMWViYnZKMnJoQmVvc29ZWUlKd184LXZ4UHBTU2FwVk9qd1pmVXYxOVBsbnFNeVV3?oc=5)
+
+2026-12-13
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBZQXFmVTRJQmJJUnBVWWZwYmxRc2hxUDFwS0dYcXZnTHJkc2gxOVd4ckFidVZsd2F4MThvd3NaMWViYnZKMnJoQmVvc29ZWUlKd184LXZ4UHBTU2FwVk9qd1pmVXYxOVBsbnFNeVV3?oc=5)
+
+---
 
 ### [長引く「謎の咳」の正体は…インフルの名残り？ 咳ぜんそく？ 厚労省が啓発する「NTM症」の可能性も【医師解説】](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5UWmd4dFFDWXo3MElmNi0ydE9EZ1hkR3hOVG5pR2JtTWl6RnJuSW9XbHFPUlBsSExKaUFRTWhvRW05bldLVnJGRnNyVFlhU3AyVnEyWGp5b2s?oc=5)
 
 2026-12-11
 
 出典: [山陽新聞](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5UWmd4dFFDWXo3MElmNi0ydE9EZ1hkR3hOVG5pR2JtTWl6RnJuSW9XbHFPUlBsSExKaUFRTWhvRW05bldLVnJGRnNyVFlhU3AyVnEyWGp5b2s?oc=5)
-
----
-
-### [画像2 / 130＞【実話】1歳の娘が喘息性気管支炎で入院!?母は仕事を休めず親子のリアルな入院生活を描く【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kSGFPOUJKSXotZXF5c0RfZ1NMSmxhSFVubXZRZkxnajdDXzUyS3BJUEFFaWVmSC1OejJITDhlc0VqRkZ2d3JKc1NDbWZ0bENmUUZkT2lSajFmRVo0Q3BRMmtjNUY2X2FuX3VyWFV3?oc=5)
-
-2026-12-10
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kSGFPOUJKSXotZXF5c0RfZ1NMSmxhSFVubXZRZkxnajdDXzUyS3BJUEFFaWVmSC1OejJITDhlc0VqRkZ2d3JKc1NDbWZ0bENmUUZkT2lSajFmRVo0Q3BRMmtjNUY2X2FuX3VyWFV3?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBZQXFmVTRJQmJJUnBVWWZwYmxRc2hxUDFwS0dYcXZnTHJkc2gxOVd4ckFidVZsd2F4MThvd3NaMWViYnZKMnJoQmVvc29ZWUlKd184LXZ4UHBTU2FwVk9qd1pmVXYxOVBsbnFNeVV3?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "不安症 (anxiety disorder) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "不安症 (anxiety disorder) に関する健康ニュース。ニュース 10 件、関連医薬品 3 件。"
+description: "不安症 (anxiety disorder) に関する健康ニュース。ニュース 11 件、関連医薬品 3 件。"
 permalink: /news/anxiety-disorder/
 last_modified_at: 2026-12-16
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="不安症 (anxiety disorder) に関するニュースは？">
-<strong>不安症 (anxiety disorder)</strong> には現在 <strong>10 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>不安症 (anxiety disorder)</strong> には現在 <strong>11 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -39,13 +39,21 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## 関連ニュース（10 件）
+## 関連ニュース（11 件）
 
 ### [精神科外来患者研究「PRADO Study」の研究成果が国際学術誌に掲載 全般不安症（GAD）患者、生活に重い負担がありながら十分に診断されていない可能性 - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTFBzeWtIRkRJSUFiTHUxRk1hd1hnTFlWamEycGstSVNfOVMzVDBLZjhIOHFIbmlyYVNqeC1VcWFwUy10UlhvT2VTQk12dUc2NUNhb3FSX2RSSVF1c0NkNXh2akxLSnY5US0yV0E?oc=5)
 
 2026-12-15
 
 出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTFBzeWtIRkRJSUFiTHUxRk1hd1hnTFlWamEycGstSVNfOVMzVDBLZjhIOHFIbmlyYVNqeC1VcWFwUy10UlhvT2VTQk12dUc2NUNhb3FSX2RSSVF1c0NkNXh2akxLSnY5US0yV0E?oc=5)
+
+---
+
+### [精神科外来患者研究「PRADO Study」の研究成果が国際学術誌に掲載 全般不安症（GAD）患者、生活に重い負担がありながら十分に診断されていない可能性](https://news.google.com/rss/articles/CBMickFVX3lxTFA4eFltYVlEUnBwb3VhVUZXdVZqdmE0ci1ib0dNTGlsUHdsUzE4X0hoWnRyQ2c0ZTVyd3NJdUthVEJKdGRGLXNxb09ENDRfMlFsQ2N0cEdBNkVtbF9OQzM1dDd3c1FXaVNIN0JxblYtOFh0UQ?oc=5)
+
+2026-12-15
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMickFVX3lxTFA4eFltYVlEUnBwb3VhVUZXdVZqdmE0ci1ib0dNTGlsUHdsUzE4X0hoWnRyQ2c0ZTVyd3NJdUthVEJKdGRGLXNxb09ENDRfMlFsQ2N0cEdBNkVtbF9OQzM1dDd3c1FXaVNIN0JxblYtOFh0UQ?oc=5)
 
 ---
 

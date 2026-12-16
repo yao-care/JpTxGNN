@@ -32,6 +32,14 @@ last_modified_at: 2026-12-16
 
 ## 関連ニュース（50 件）
 
+### [6歳の子供がインフルエンザA型による重度の肺損傷で危篤状態にある。](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdWJUZVE2bTRXZ0gtMXVYWEVfVXFWdmpvQnVpTHhmaVU3VzkzWVBwV2NiZnZ4dWNpcTRJazY1SGNtdXNOMkd2VDlJVHRwNF9pM2hCQ2RwLUtuOXZKLW5xVUdLZjhmYmRxVkZYMVZnYTJSVko3SmhwYndEU25YSFAtcw?oc=5)
+
+2026-12-16
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdWJUZVE2bTRXZ0gtMXVYWEVfVXFWdmpvQnVpTHhmaVU3VzkzWVBwV2NiZnZ4dWNpcTRJazY1SGNtdXNOMkd2VDlJVHRwNF9pM2hCQ2RwLUtuOXZKLW5xVUdLZjhmYmRxVkZYMVZnYTJSVko3SmhwYndEU25YSFAtcw?oc=5)
+
+---
+
 ### [小児におけるA型インフルエンザの重篤な合併症に注意してください。](https://news.google.com/rss/articles/CBMifkFVX3lxTE14R05SNmJqZTcwMjhjaU5BNGM5V3hIb2dPTldnN1RXNktmbkl6VS1qY0RadXQzdGdWb1diSmhhR0pXWEpxd2NNNTA5cmJXdHhWdzZMUzM5aWtVREdkVThteEhzT1FURGxaMDdYVkpsX2lEQ1NDRTBmZlNQTUtaUQ?oc=5)
 
 2026-12-16
@@ -80,11 +88,27 @@ last_modified_at: 2026-12-16
 
 ---
 
+### [インフルエンザA型およびRSウイルス感染症による小児の入院が増加している。](https://news.google.com/rss/articles/CBMickFVX3lxTE5QR0RuNHhkU1F6cHlibW9zQTFwNmc3V2FuTmhoU1B2cll4VTRCcklOdXNSZ3VtMEZxV2VBeUlLNzBTbFlIOTdYVHQ2Zm52QmRmbWhORERraHNHTVRxWldrbndta3c3VldJcmpabnJKNWlNUQ?oc=5)
+
+2026-12-14
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMickFVX3lxTE5QR0RuNHhkU1F6cHlibW9zQTFwNmc3V2FuTmhoU1B2cll4VTRCcklOdXNSZ3VtMEZxV2VBeUlLNzBTbFlIOTdYVHQ2Zm52QmRmbWhORERraHNHTVRxWldrbndta3c3VldJcmpabnJKNWlNUQ?oc=5)
+
+---
+
 ### [季節性インフルエンザは呼吸器疾患を引き起こすだけでなく、心臓や脳の合併症にもつながる可能性がある。](https://news.google.com/rss/articles/CBMinAFBVV95cUxQbzN6cGdmQVpIaWZ4X1RhQ1dIWHQxM202QW9kT0JsUFM0RDRYS1M5WGZDZ294a2tGRS1aUlhkaWJKSDBLV2wwLVZkZHNGYmhyaEl6NTlrTzc4SEp2MlIxTlQ3cUxjUEVsTTFjZUQzY1k4bkI4Q2RvM1dSN1hJeHJMaWJjY1lJcW9aelFWVUdsN3hhOEVLRlN0NkdLYXE?oc=5)
 
 2026-12-13
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQbzN6cGdmQVpIaWZ4X1RhQ1dIWHQxM202QW9kT0JsUFM0RDRYS1M5WGZDZ294a2tGRS1aUlhkaWJKSDBLV2wwLVZkZHNGYmhyaEl6NTlrTzc4SEp2MlIxTlQ3cUxjUEVsTTFjZUQzY1k4bkI4Q2RvM1dSN1hJeHJMaWJjY1lJcW9aelFWVUdsN3hhOEVLRlN0NkdLYXE?oc=5)
+
+---
+
+### [Mrs. GREEN APPLE、18・19日の長野公演を延期 大森元貴がインフルエンザA型と診断](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tbDVCOTRiQzZrVXctSFZSenY1X1JJZk55bERERlhpXy1KaXJrTTZ3cFo3NmN3M3VHYWcxekhLYlh4djlfNmc4QXh1QlBsY2ZKcHhoRTZOaE1CaWVIR2c?oc=5)
+
+2026-12-13
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tbDVCOTRiQzZrVXctSFZSenY1X1JJZk55bERERlhpXy1KaXJrTTZ3cFo3NmN3M3VHYWcxekhLYlh4djlfNmc4QXh1QlBsY2ZKcHhoRTZOaE1CaWVIR2c?oc=5)
 
 ---
 
@@ -405,30 +429,6 @@ last_modified_at: 2026-12-16
 2026-12-03
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9FeXlZaWpTRWNybG5INHlNbUVGQ1R4WVIxYnc5N19hMEJBMUpTMHRvbnpyOEVrWm9EeEI1ZkJBU0pLYlF4UTVlYXlQcExQWXJrZTRNWUVON0NvWm5oNFRjODMxbnJZalFrZ2J3cFgyLUxrN3pSNEt5WWdMNjA3ZlU?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMidEFVX3lxTE9LTHF2ODFkcHJ5UnpRTjF4YWZKOGYxd0liazlLRE91MjgwQWtueTA4c2hOem84b0c1RHJPblk5TFQwN3V3V2FTTHJadnh1LWpVWUFfd2VlZUpYMFlWZW1jcnI5MC1IdklDVUZkZy1uVl9FR3FX0gF0QVVfeXFMT0tMcXY4MWRwcnlSelFOMXhhZko4ZjF3SWJrOUtET3UyODBBa255MDhzaE56bzhvRzVEck9uWTlMVDA3dXdXYVNMclp2eHUtalVZQV93ZWVlSlgwWVZlbWNycjkwLUh2SUNVRmRnLW5WX0VHcVc?oc=5)
-
----
-
-### [インフルエンザ患者数増加 上越の児童福祉施設3件で集団発生](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fWGtsMktMdmxlNm5wWXdWbnA3UUhaQVJ3VmNKT2NoN1E0dW5KWlVaN2FuekxIa3gzdXVjbDNZM2haRGc1OXRfQzVkWHYzbV9ySS1JVEhB?oc=5)
-
-2026-12-03
-
-出典: [上越妙高タウン情報](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fWGtsMktMdmxlNm5wWXdWbnA3UUhaQVJ3VmNKT2NoN1E0dW5KWlVaN2FuekxIa3gzdXVjbDNZM2haRGc1OXRfQzVkWHYzbV9ySS1JVEhB?oc=5)
-
----
-
-### [高用量のインフルエンザワクチンでアルツハイマー病のリスク約55％低下](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaTFRvWHZLUXMwZWxoOV8yWmJBajZMcHJCbW5WZnFESGFZOW9QeHNzOGN6TGhHVnJLYVppamR1VjRRbjRDVzF1UWpTdGJLMW1qQVE?oc=5)
-
-2026-12-03
-
-出典: [m3.com](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaTFRvWHZLUXMwZWxoOV8yWmJBajZMcHJCbW5WZnFESGFZOW9QeHNzOGN6TGhHVnJLYVppamR1VjRRbjRDVzF1UWpTdGJLMW1qQVE?oc=5)
-
----
-
-### [今年のインフルエンザは「偽陰性」 時間差で陽性反応・感染発覚 回復後も合併症や風邪の症状に注意（福島テレビ）](https://news.google.com/rss/articles/CBMif0FVX3lxTFBiTktreGdRM0JENmRiTjNBRnNTQ0UzOHVpczlSMUwxYVkwWk9GR0RER05LQ0NMX29haTZZSDRrYlRkQUdMbnE0N2FsUWY2b0p2R2xpQTRtRW9UemZGbmdxT3hOclNCQXp4SklwYUZSZTdMZnQyYktBVEdHS0RjVDA?oc=5)
-
-2026-12-02
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBiTktreGdRM0JENmRiTjNBRnNTQ0UzOHVpczlSMUwxYVkwWk9GR0RER05LQ0NMX29haTZZSDRrYlRkQUdMbnE0N2FsUWY2b0p2R2xpQTRtRW9UemZGbmdxT3hOclNCQXp4SklwYUZSZTdMZnQyYktBVEdHS0RjVDA?oc=5)
 
 ---
 

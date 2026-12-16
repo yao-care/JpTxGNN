@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "エプジコム配合錠（選） に関する健康ニュース。予測適応症 5 件。"
 permalink: /news/lamivudine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # エプジコム配合錠（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="エプジコム配合錠（選） に関するニュースは？">
-<strong>エプジコム配合錠（選）</strong> には現在 <strong>14 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
+<strong>エプジコム配合錠（選）</strong> には現在 <strong>12 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
 </p>
 
 <div class="key-takeaway">
@@ -37,17 +37,7 @@ last_modified_at: 2026-12-15
 <p><a href="{{ '/drugs/lamivudine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（14 件）
-
-### [肝臓がんの主な原因について、医師たちは警告サインを指摘している。](https://news.google.com/rss/articles/CBMilwFBVV95cUxPNFZ0aUtjSHZRRVdnUFM5S1lNVzJWcHlycWh1NUJveFJTcUZTRkctZkpzc3RyRWJIbWdvdlRuTzhYR29FNm9SNVFTRjhfNUJwMmpkOVgyeGhiR0tjMGxKS0puMXd6eW1GX3lDSV8xRXdnaFFJaFdVNk44TGgtZjdGLTdSdWU1SXp4eFNYOEFsUTgyN0xBVi04?oc=5)
-
-2026-12-13 <span class="news-indication-tag">肝臓がん</span> <span class="news-indication-tag">B型肝炎</span>
-
-<span class="news-basis">対応：「B型肝炎」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPNFZ0aUtjSHZRRVdnUFM5S1lNVzJWcHlycWh1NUJveFJTcUZTRkctZkpzc3RyRWJIbWdvdlRuTzhYR29FNm9SNVFTRjhfNUJwMmpkOVgyeGhiR0tjMGxKS0puMXd6eW1GX3lDSV8xRXdnaFFJaFdVNk44TGgtZjdGLTdSdWU1SXp4eFNYOEFsUTgyN0xBVi04?oc=5)
-
----
+## 関連ニュース（12 件）
 
 ### [『猫エイズキャリア』について知っておきたい3つの知識 発症後に現れる症状や注意すべきこと - Excite エキサイト](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sTTBsRU9lXzQ0OXM3dFNmX2Q5ejRULV9PQVMyYWhIWTRJbHFrakJtZEZFNzk5dUpva043WndSUzQzOFlrRzBkV3h0WmROZEtlekdRQVJJbWtvaXp6WUlGWW5uSC1fUQ?oc=5)
 
@@ -166,16 +156,6 @@ last_modified_at: 2026-12-15
 <span class="news-basis">対応：「エイズ」→ 既存の適応症</span>
 
 出典: [静岡新聞DIGITAL](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9fcTV5cjY3S2JFQTRiUi1jZnFBaVZHQlR5ODNNQ1c3Qlp5TG9kUUpzVHg2b0xhNEFhNXdnYncyTlpRWkFqNTRCd3djRDBtUQ?oc=5)
-
----
-
-### [【写真】鹿児島県が17日からHIV無料検査―レッドリボン月間で平日夜と休日、県内14保健所](https://news.google.com/rss/articles/CBMiV0FVX3lxTE0zdURQNWlPZWJmamgySUVsNzdEaVhHTHBqaTBQUndPa0w5SGFzUlY5UkV2b09paHhkZGhReFZmQzF1X0JnR1VQRUZOV2RxczBPZU1VZV9Qbw?oc=5)
-
-2026-11-16 <span class="news-indication-tag">エイズ</span>
-
-<span class="news-basis">対応：「エイズ」→ 既存の適応症</span>
-
-出典: [南日本新聞](https://news.google.com/rss/articles/CBMiV0FVX3lxTE0zdURQNWlPZWJmamgySUVsNzdEaVhHTHBqaTBQUndPa0w5SGFzUlY5UkV2b09paHhkZGhReFZmQzF1X0JnR1VQRUZOV2RxczBPZU1VZV9Qbw?oc=5)
 
 ---
 

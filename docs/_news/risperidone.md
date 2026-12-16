@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "リスパダール錠２ｍｇ（選） に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/risperidone/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # リスパダール錠２ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="リスパダール錠２ｍｇ（選） に関するニュースは？">
-<strong>リスパダール錠２ｍｇ（選）</strong> には現在 <strong>20 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
+<strong>リスパダール錠２ｍｇ（選）</strong> には現在 <strong>21 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-15
 <p><a href="{{ '/drugs/risperidone/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（20 件）
+## 関連ニュース（21 件）
 
 ### [【岡山大学】大規模データを用いて統合失調症患者さんの肺がん治療の受療率を明らかに～特に](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xbl9OZzByUzFxcWRTTlhpMDZzdEljVFVMUVNHX3plNzUtWEpYbG5ZZzRCZW1MUzdGMlVxWHRVVWd2Qkw0eExyZHpWbmlMSmVQUV81SHdoSEFtSjFDUW8wMF82dzJfV3c?oc=5)
 
@@ -45,6 +45,16 @@ last_modified_at: 2026-12-15
 <span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
 
 出典: [山陽新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xbl9OZzByUzFxcWRTTlhpMDZzdEljVFVMUVNHX3plNzUtWEpYbG5ZZzRCZW1MUzdGMlVxWHRVVWd2Qkw0eExyZHpWbmlMSmVQUV81SHdoSEFtSjFDUW8wMF82dzJfV3c?oc=5)
+
+---
+
+### [画像34 / 104＞【実話】13年間も「抜毛症」に悩み続けた女性!?受験勉強のストレスが原因＆当時の心境を語る【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTE1vM0U5WmtaMjFMUWVTZHZwNExGajZ5MF9STTh2VnlKdV81VXZma1BPTUFZMXlaU09pbWMtZDdKVkZ4a2NUSDJyTnlSRUpKVzJoM1JMTHFoTjBLaFBwdzVOdlB3LWZKXzY2emR0SnB3?oc=5)
+
+2026-12-13 <span class="news-indication-tag">抜毛症</span>
+
+<span class="news-basis">対応：「抜毛症」→ 予測適応症「抜毛症 (trichotillomania)」（L5）</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1vM0U5WmtaMjFMUWVTZHZwNExGajZ5MF9STTh2VnlKdV81VXZma1BPTUFZMXlaU09pbWMtZDdKVkZ4a2NUSDJyTnlSRUpKVzJoM1JMTHFoTjBLaFBwdzVOdlB3LWZKXzY2emR0SnB3?oc=5)
 
 ---
 
@@ -75,6 +85,16 @@ last_modified_at: 2026-12-15
 <span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
 
 出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9LempzRVNNM2daQ3FkUWRWYXVYODcteWdqOUg4LTdnUWN2RWtlXzVSQnRMbWN0LVVRLW5IYWlSa1ZtNXRYaExRVWR3dGFVZDRQemdxdHlNTE9IR3JWdngySTJPZDNJVGZoMXhjUVNR?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFAzLTdCUnpBcXhaWDJTeWtwNlpwMDVGUEtHQ1FaTFVuR2taRHg3VnZKZ3BkTldadUxGdGJub3NTS0NxemhMOEdNZ0lQV2QteVd4eXFpaTZEVTNseFRTY0lkVGVyanZOSXZsSUFYaXVn?oc=5)
+
+---
+
+### [画像56 / 104＞【実話】13年間も「抜毛症」に悩み続けた女性!?受験勉強のストレスが原因＆当時の心境を語る【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTE1yY01POUxfdmJOQ3hUZThGTjUwZ3Nuc2dtMGxmQUdmdllCWmdzYkNJWFBsaFFWYnJNRUtERW1uS0tjZVlnT2lKdDc4VWxpNHpaZlNURkRIUV80UnVzUU16alNORGVGcnBPazFwaUhn?oc=5)
+
+2026-12-12 <span class="news-indication-tag">抜毛症</span>
+
+<span class="news-basis">対応：「抜毛症」→ 予測適応症「抜毛症 (trichotillomania)」（L5）</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1yY01POUxfdmJOQ3hUZThGTjUwZ3Nuc2dtMGxmQUdmdllCWmdzYkNJWFBsaFFWYnJNRUtERW1uS0tjZVlnT2lKdDc4VWxpNHpaZlNURkRIUV80UnVzUU16alNORGVGcnBPazFwaUhn?oc=5)
 
 ---
 
@@ -165,16 +185,6 @@ last_modified_at: 2026-12-15
 <span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
 
 出典: [EurekAlert!](https://news.google.com/rss/articles/CBMidEFVX3lxTE9XNjlfeUkzMDA2eElnbnZqN3hldnc3UlpmV09BbWxKZGROTlVnT3JqTWlYQjFZaFRpRWNuZndpVl9na0o1NWxTZFNQamdtYXNBaWR2QkxzZEtmVnFlMkM5NFpqVHpnRzNDVlZOOFp6Y0ZBNGVV?oc=5)
-
----
-
-### [画像56 / 104＞【実話】13年間も「抜毛症」に悩み続けた女性!?受験勉強のストレスが原因＆当時の心境を語る【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTE1yY01POUxfdmJOQ3hUZThGTjUwZ3Nuc2dtMGxmQUdmdllCWmdzYkNJWFBsaFFWYnJNRUtERW1uS0tjZVlnT2lKdDc4VWxpNHpaZlNURkRIUV80UnVzUU16alNORGVGcnBPazFwaUhn?oc=5)
-
-2026-12-05 <span class="news-indication-tag">抜毛症</span>
-
-<span class="news-basis">対応：「抜毛症」→ 予測適応症「抜毛症 (trichotillomania)」（L5）</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1yY01POUxfdmJOQ3hUZThGTjUwZ3Nuc2dtMGxmQUdmdllCWmdzYkNJWFBsaFFWYnJNRUtERW1uS0tjZVlnT2lKdDc4VWxpNHpaZlNURkRIUV80UnVzUU16alNORGVGcnBPazFwaUhn?oc=5)
 
 ---
 

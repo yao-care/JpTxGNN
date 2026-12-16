@@ -38,6 +38,16 @@ last_modified_at: 2026-12-16
 
 ## 関連ニュース（50 件）
 
+### [6歳の子供がインフルエンザA型による重度の肺損傷で危篤状態にある。](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdWJUZVE2bTRXZ0gtMXVYWEVfVXFWdmpvQnVpTHhmaVU3VzkzWVBwV2NiZnZ4dWNpcTRJazY1SGNtdXNOMkd2VDlJVHRwNF9pM2hCQ2RwLUtuOXZKLW5xVUdLZjhmYmRxVkZYMVZnYTJSVko3SmhwYndEU25YSFAtcw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdWJUZVE2bTRXZ0gtMXVYWEVfVXFWdmpvQnVpTHhmaVU3VzkzWVBwV2NiZnZ4dWNpcTRJazY1SGNtdXNOMkd2VDlJVHRwNF9pM2hCQ2RwLUtuOXZKLW5xVUdLZjhmYmRxVkZYMVZnYTJSVko3SmhwYndEU25YSFAtcw?oc=5)
+
+---
+
 ### [小児におけるA型インフルエンザの重篤な合併症に注意してください。](https://news.google.com/rss/articles/CBMifkFVX3lxTE14R05SNmJqZTcwMjhjaU5BNGM5V3hIb2dPTldnN1RXNktmbkl6VS1qY0RadXQzdGdWb1diSmhhR0pXWEpxd2NNNTA5cmJXdHhWdzZMUzM5aWtVREdkVThteEhzT1FURGxaMDdYVkpsX2lEQ1NDRTBmZlNQTUtaUQ?oc=5)
 
 2026-12-16 <span class="news-indication-tag">インフルエンザ</span>
@@ -108,6 +118,16 @@ last_modified_at: 2026-12-16
 
 ---
 
+### [インフルエンザA型およびRSウイルス感染症による小児の入院が増加している。](https://news.google.com/rss/articles/CBMickFVX3lxTE5QR0RuNHhkU1F6cHlibW9zQTFwNmc3V2FuTmhoU1B2cll4VTRCcklOdXNSZ3VtMEZxV2VBeUlLNzBTbFlIOTdYVHQ2Zm52QmRmbWhORERraHNHTVRxWldrbndta3c3VldJcmpabnJKNWlNUQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMickFVX3lxTE5QR0RuNHhkU1F6cHlibW9zQTFwNmc3V2FuTmhoU1B2cll4VTRCcklOdXNSZ3VtMEZxV2VBeUlLNzBTbFlIOTdYVHQ2Zm52QmRmbWhORERraHNHTVRxWldrbndta3c3VldJcmpabnJKNWlNUQ?oc=5)
+
+---
+
 ### [季節性インフルエンザは呼吸器疾患を引き起こすだけでなく、心臓や脳の合併症にもつながる可能性がある。](https://news.google.com/rss/articles/CBMinAFBVV95cUxQbzN6cGdmQVpIaWZ4X1RhQ1dIWHQxM202QW9kT0JsUFM0RDRYS1M5WGZDZ294a2tGRS1aUlhkaWJKSDBLV2wwLVZkZHNGYmhyaEl6NTlrTzc4SEp2MlIxTlQ3cUxjUEVsTTFjZUQzY1k4bkI4Q2RvM1dSN1hJeHJMaWJjY1lJcW9aelFWVUdsN3hhOEVLRlN0NkdLYXE?oc=5)
 
 2026-12-13 <span class="news-indication-tag">インフルエンザ</span>
@@ -115,6 +135,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQbzN6cGdmQVpIaWZ4X1RhQ1dIWHQxM202QW9kT0JsUFM0RDRYS1M5WGZDZ294a2tGRS1aUlhkaWJKSDBLV2wwLVZkZHNGYmhyaEl6NTlrTzc4SEp2MlIxTlQ3cUxjUEVsTTFjZUQzY1k4bkI4Q2RvM1dSN1hJeHJMaWJjY1lJcW9aelFWVUdsN3hhOEVLRlN0NkdLYXE?oc=5)
+
+---
+
+### [Mrs. GREEN APPLE、18・19日の長野公演を延期 大森元貴がインフルエンザA型と診断](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tbDVCOTRiQzZrVXctSFZSenY1X1JJZk55bERERlhpXy1KaXJrTTZ3cFo3NmN3M3VHYWcxekhLYlh4djlfNmc4QXh1QlBsY2ZKcHhoRTZOaE1CaWVIR2c?oc=5)
+
+2026-12-13 <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tbDVCOTRiQzZrVXctSFZSenY1X1JJZk55bERERlhpXy1KaXJrTTZ3cFo3NmN3M3VHYWcxekhLYlh4djlfNmc4QXh1QlBsY2ZKcHhoRTZOaE1CaWVIR2c?oc=5)
 
 ---
 
@@ -505,36 +535,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1yTHgxUDczbHJnOEU1WnlWdmZSWERLOGdmTWNtdEZMYjNLd2dlMDVSbDFOZWtMVUtnUUpZWWJnS0xsR3dKYVRnNmVyXzlTcmh5cVZvMzltLUhIbWFIdmt3MU5zWXFYa2tPRktsNmotdllrZm4ya3pvaVpIRGlmajQ?oc=5)
-
----
-
-### [インフルエンザが熊本県で注意報レベルに “謎かぜ”とは？咳や高熱が長引く場合は注意（熊本ニュース KAB ONLINE）](https://news.google.com/rss/articles/CBMidkFVX3lxTFBrRE5kSjNBNDZqNy1kTjNNTEhkRk1rZTFRQlJZbm55c1F0bllXcXB2Q3gzRFZuak1FcFNQMnRPNFNhTzlpTU9vd3J5T3RJUF80d1lyODJhMHZVcl9EX0c0U1M0ek1vNFg2UVhNT24wM3UtdDNCVkE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">かぜ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMidkFVX3lxTFBrRE5kSjNBNDZqNy1kTjNNTEhkRk1rZTFRQlJZbm55c1F0bllXcXB2Q3gzRFZuak1FcFNQMnRPNFNhTzlpTU9vd3J5T3RJUF80d1lyODJhMHZVcl9EX0c0U1M0ek1vNFg2UVhNT24wM3UtdDNCVkE?oc=5)
-
----
-
-### [約1万5000回分のインフルエンザワクチンが高齢者に無料で接種された。](https://news.google.com/rss/articles/CBMijwFBVV95cUxQLUJGVy1uaDN5TFpyanVmM3lxdzg5Mm52Q250S0JwbWU2ckZYaHljVlA3V0xDeS1Qcnc3b3pIdzN6OFNKWnFSanVQYzh2VmViQUs4YUZEekNCWkxHOFByc1VnbUVTZ3c1Yl9IN2pEQlFLTjhIeGpodzhEeTRaVGxTYzJHdXhjbHFidUNYelhGZw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxQLUJGVy1uaDN5TFpyanVmM3lxdzg5Mm52Q250S0JwbWU2ckZYaHljVlA3V0xDeS1Qcnc3b3pIdzN6OFNKWnFSanVQYzh2VmViQUs4YUZEekNCWkxHOFByc1VnbUVTZ3c1Yl9IN2pEQlFLTjhIeGpodzhEeTRaVGxTYzJHdXhjbHFidUNYelhGZw?oc=5)
-
----
-
-### [呼吸器疾患シーズン前にインフルエンザと肺炎球菌ワクチンを積極的に接種する](https://news.google.com/rss/articles/CBMipAFBVV95cUxNNFVfaFgwOG5FRm1jTTNkdWlpc2kxSU1UX1FqUWlRZEo3cGlkMDA3LWltTnZqVGRxVXJaek1ER2xFRW5uTGVENHFMRHg0clhuaW1MaUo4ME1GT0xkWTFlWG1lZ3hGblI1SW42Qm8xZWRwSjEyLWpXWXFvbEZWdVZHb29ZWGlsdE42WnBLNXNHbGxrR0FEZFVaa3BWWnRlaTdTLUxqUQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [Laodong.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNNFVfaFgwOG5FRm1jTTNkdWlpc2kxSU1UX1FqUWlRZEo3cGlkMDA3LWltTnZqVGRxVXJaek1ER2xFRW5uTGVENHFMRHg0clhuaW1MaUo4ME1GT0xkWTFlWG1lZ3hGblI1SW42Qm8xZWRwSjEyLWpXWXFvbEZWdVZHb29ZWGlsdE42WnBLNXNHbGxrR0FEZFVaa3BWWnRlaTdTLUxqUQ?oc=5)
 
 ---
 

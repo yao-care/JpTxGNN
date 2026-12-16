@@ -3,9 +3,9 @@ layout: default
 title: "血管疾患 (vascular disease) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "血管疾患 (vascular disease) に関する健康ニュース。ニュース 12 件、関連医薬品 1 件。"
+description: "血管疾患 (vascular disease) に関する健康ニュース。ニュース 13 件、関連医薬品 1 件。"
 permalink: /news/vascular-disease/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # 血管疾患 (vascular disease) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="血管疾患 (vascular disease) に関するニュースは？">
-<strong>血管疾患 (vascular disease)</strong> には現在 <strong>12 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>血管疾患 (vascular disease)</strong> には現在 <strong>13 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-15
 </ul>
 </div>
 
-## 関連ニュース（12 件）
+## 関連ニュース（13 件）
+
+### [約2,200人に対し、無料の心血管疾患検診と相談が提供された。](https://news.google.com/rss/articles/CBMikwFBVV95cUxQM2k4Ni1VZHB1YndyUnBtQkFlM1hEaFN3SzNqN20yWXc1RGJzSDdGSG1abUZxaDM1bUJ1WVR0b2hhS3R5dE1NbmY2N1B5Mms5MmhpZVpZQ0Uzb1A3WWd4dXh4Tl9rTFFUMDUwRmRzZXZHTGR4THp0bzFKSkFpb29ZVmoxcEkzLVhqNHJMT0luM1U0MjQ?oc=5)
+
+2026-12-16
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQM2k4Ni1VZHB1YndyUnBtQkFlM1hEaFN3SzNqN20yWXc1RGJzSDdGSG1abUZxaDM1bUJ1WVR0b2hhS3R5dE1NbmY2N1B5Mms5MmhpZVpZQ0Uzb1A3WWd4dXh4Tl9rTFFUMDUwRmRzZXZHTGR4THp0bzFKSkFpb29ZVmoxcEkzLVhqNHJMT0luM1U0MjQ?oc=5)
+
+---
 
 ### [レポートオーシャン株式会社プレスリリース : 心血管系薬剤市場、2035年に2432億5000万米ドル到達へ、CAGR 3.55％で拡大する心血管疾患治療薬の需要と次世代医薬品開発の展望](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qRlNqcExjeUNRcHhGX3dIVzBpVjFMM1JTR0lSVENPcXM2c1lEaDVOek5oNWJVSXhGQ0d1Ql9UTHN0ZUpJM01US0xUNm1VM1lBYTlB?oc=5)
 

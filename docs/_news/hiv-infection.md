@@ -3,9 +3,9 @@ layout: default
 title: "エイズ (HIV infection) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "エイズ (HIV infection) に関する健康ニュース。ニュース 7 件、関連医薬品 1 件。"
+description: "エイズ (HIV infection) に関する健康ニュース。ニュース 6 件、関連医薬品 1 件。"
 permalink: /news/hiv-infection/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-16
 ---
 
 # エイズ (HIV infection) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="エイズ (HIV infection) に関するニュースは？">
-<strong>エイズ (HIV infection)</strong> には現在 <strong>7 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>エイズ (HIV infection)</strong> には現在 <strong>6 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## 関連ニュース（7 件）
+## 関連ニュース（6 件）
 
 ### [岐路に立つ世界のエイズ対策](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1ZzlDOHplX3BGdzZ3a2ZUbDltOG9FMUtWbm9aVVlrUG9mQV9LWVIzeXBzbjV0RlQzM0JnWktkWkJ3QUN3SzU4eEo2XzJOaExMWHhneUp3X2tadlBFcnh3?oc=5)
 
@@ -77,14 +77,6 @@ last_modified_at: 2026-12-05
 2026-11-25
 
 出典: [静岡新聞DIGITAL](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9fcTV5cjY3S2JFQTRiUi1jZnFBaVZHQlR5ODNNQ1c3Qlp5TG9kUUpzVHg2b0xhNEFhNXdnYncyTlpRWkFqNTRCd3djRDBtUQ?oc=5)
-
----
-
-### [【写真】鹿児島県が17日からHIV無料検査―レッドリボン月間で平日夜と休日、県内14保健所](https://news.google.com/rss/articles/CBMiV0FVX3lxTE0zdURQNWlPZWJmamgySUVsNzdEaVhHTHBqaTBQUndPa0w5SGFzUlY5UkV2b09paHhkZGhReFZmQzF1X0JnR1VQRUZOV2RxczBPZU1VZV9Qbw?oc=5)
-
-2026-11-16
-
-出典: [南日本新聞](https://news.google.com/rss/articles/CBMiV0FVX3lxTE0zdURQNWlPZWJmamgySUVsNzdEaVhHTHBqaTBQUndPa0w5SGFzUlY5UkV2b09paHhkZGhReFZmQzF1X0JnR1VQRUZOV2RxczBPZU1VZV9Qbw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "アマリール０．５ｍｇ錠（選） に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/glimepiride/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # アマリール０．５ｍｇ錠（選） 関連ニュース
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-15
 
 ## 関連ニュース（50 件）
 
+### [糖尿病で歯の組織が治りにくいのはなぜ？ 高血糖で硬い組織をつくる力が低下 新潟大が細胞実験で確認](https://news.google.com/rss/articles/CBMiSkFVX3lxTE43VFZVdlRWaDJJTkRVRWEzZGQ0endvOFN5aGZrcy1DbEtrMEVoLTJhYi03T0ZFTG1FVE41M3FwTGN0ZW9qXy1adEpB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [ケンオー・ドットコム](https://news.google.com/rss/articles/CBMiSkFVX3lxTE43VFZVdlRWaDJJTkRVRWEzZGQ0endvOFN5aGZrcy1DbEtrMEVoLTJhYi03T0ZFTG1FVE41M3FwTGN0ZW9qXy1adEpB?oc=5)
+
+---
+
 ### [米国糖尿病学会、糖尿病診療ガイドライン「Standards of Care in Diabetes—2027」を発表](https://news.google.com/rss/articles/CBMia0FVX3lxTE40RnlLQXJHZWdMQ0lzb2FLWjNYeXBFT2V5bl9mQ2hkak1GTFYydkdXZWNlTzdmWGFyQVo2Y0RjbDcwVkMtWWZKd2JvVnlMUDZubHViaVFreUhRYWxkdXhTTGdQV0dXTzhHTWRN?oc=5)
 
 2026-12-15 <span class="news-indication-tag">糖尿病</span>
@@ -60,6 +70,16 @@ last_modified_at: 2026-12-15
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [マネーポストWEB](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9mT2dLTGpOeU83TTdYbE9DQWZDSFlCWEc1SFVkd1BsNFE3bGUwTmtuLVJOQkdJdlAwWlZFUjg4SVFCbVRmLWow?oc=5)
+
+---
+
+### [1型糖尿病「ハネムーン期」が続く人の特徴は｜ニュース](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wcUQyckk5aGk4aDZNTEtnSXJXRlNGUXVuQkhTQ2hWcE9pVEtRMVk5RjU2SG5pS1VONXJ6aV84SjNQVjJzYjJreUpVcndQWmFKbnBIdjlIWTI?oc=5)
+
+2026-12-14 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [糖尿病ネットワーク](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wcUQyckk5aGk4aDZNTEtnSXJXRlNGUXVuQkhTQ2hWcE9pVEtRMVk5RjU2SG5pS1VONXJ6aV84SjNQVjJzYjJreUpVcndQWmFKbnBIdjlIWTI?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ last_modified_at: 2026-12-15
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [糖尿病リソースガイド](https://news.google.com/rss/articles/CBMia0FVX3lxTE5XeFJYUF92Y0t1aDFDRUhTVXpLamlFTUY0dW5VZm5WUGtncG9BeVltZEFqVG12YV9odFdCM2hiSTV4WlBtOXF2OURTN2RuX3k3UjhKR1o4NTA5VG8wcHpjRERvVGRwaXBTQlhR?oc=5)
-
----
-
-### [連続血糖測定器を通じて、自分の食生活習慣と血糖の変化を持続的に観察することができる。 アイセンス](https://news.google.com/rss/articles/CBMiS0FVX3lxTE93Y3o2UEFOSFprcmJhN2NsWFhBUWozRVlIM3I2em9hbHl6N0RjSjFaUWZrNVJJRGItN01lZ0JDQkJjdUEtRHo1LVNSOA?oc=5)
-
-2026-11-17 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [매일경제](https://news.google.com/rss/articles/CBMiS0FVX3lxTE93Y3o2UEFOSFprcmJhN2NsWFhBUWozRVlIM3I2em9hbHl6N0RjSjFaUWZrNVJJRGItN01lZ0JDQkJjdUEtRHo1LVNSOA?oc=5)
-
----
-
-### [「太るのは自己管理が甘いだけ」は誤解―職場で取り組む肥満症対策が目指すものとは(メディカルドック)](https://news.yahoo.co.jp/articles/455f821abb778835d7d18b787e87a7ebd160a5c0?source=rss)
-
-2026-11-17 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/455f821abb778835d7d18b787e87a7ebd160a5c0?source=rss)
 
 ---
 

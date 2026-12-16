@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Clomipramine に関するニュースは？">
-<strong>Clomipramine</strong> には現在 <strong>16 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
+<strong>Clomipramine</strong> には現在 <strong>17 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/clomipramine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（16 件）
+## 関連ニュース（17 件）
 
 ### [精神科外来患者研究「PRADO Study」の研究成果が国際学術誌に掲載 全般不安症（GAD）患者、生活に重い負担がありながら十分に診断されていない可能性 - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTFBzeWtIRkRJSUFiTHUxRk1hd1hnTFlWamEycGstSVNfOVMzVDBLZjhIOHFIbmlyYVNqeC1VcWFwUy10UlhvT2VTQk12dUc2NUNhb3FSX2RSSVF1c0NkNXh2akxLSnY5US0yV0E?oc=5)
 
@@ -49,6 +49,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">対応：「不安症」→ 予測適応症「不安障害 (anxiety disorder)」（L2）</span>
 
 出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTFBzeWtIRkRJSUFiTHUxRk1hd1hnTFlWamEycGstSVNfOVMzVDBLZjhIOHFIbmlyYVNqeC1VcWFwUy10UlhvT2VTQk12dUc2NUNhb3FSX2RSSVF1c0NkNXh2akxLSnY5US0yV0E?oc=5)
+
+---
+
+### [精神科外来患者研究「PRADO Study」の研究成果が国際学術誌に掲載 全般不安症（GAD）患者、生活に重い負担がありながら十分に診断されていない可能性](https://news.google.com/rss/articles/CBMickFVX3lxTFA4eFltYVlEUnBwb3VhVUZXdVZqdmE0ci1ib0dNTGlsUHdsUzE4X0hoWnRyQ2c0ZTVyd3NJdUthVEJKdGRGLXNxb09ENDRfMlFsQ2N0cEdBNkVtbF9OQzM1dDd3c1FXaVNIN0JxblYtOFh0UQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">不安症</span>
+
+<span class="news-basis">対応：「不安症」→ 予測適応症「不安障害 (anxiety disorder)」（L2）</span>
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMickFVX3lxTFA4eFltYVlEUnBwb3VhVUZXdVZqdmE0ci1ib0dNTGlsUHdsUzE4X0hoWnRyQ2c0ZTVyd3NJdUthVEJKdGRGLXNxb09ENDRfMlFsQ2N0cEdBNkVtbF9OQzM1dDd3c1FXaVNIN0JxblYtOFh0UQ?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "悪性リンパ腫 (primary cutaneous B-cell lymphoma) 関連ニュース"
+title: "B細胞リンパ腫 (primary cutaneous B-cell lymphoma) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "悪性リンパ腫 (primary cutaneous B-cell lymphoma) に関する健康ニュース。ニュース 8 件、関連医薬品 7 件。"
+description: "B細胞リンパ腫 (primary cutaneous B-cell lymphoma) に関する健康ニュース。ニュース 10 件、関連医薬品 7 件。"
 permalink: /news/primary-cutaneous-b-cell-lymphoma/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
-# 悪性リンパ腫 (primary cutaneous B-cell lymphoma) 関連ニュース
+# B細胞リンパ腫 (primary cutaneous B-cell lymphoma) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="悪性リンパ腫 (primary cutaneous B-cell lymphoma) に関するニュースは？">
-<strong>悪性リンパ腫 (primary cutaneous B-cell lymphoma)</strong> には現在 <strong>8 件</strong>の関連ニュースと 7 件の関連医薬品があります。
+<p class="key-answer" data-question="B細胞リンパ腫 (primary cutaneous B-cell lymphoma) に関するニュースは？">
+<strong>B細胞リンパ腫 (primary cutaneous B-cell lymphoma)</strong> には現在 <strong>10 件</strong>の関連ニュースと 7 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「悪性リンパ腫」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「B細胞リンパ腫」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -36,7 +36,23 @@ last_modified_at: 2026-12-14
 </ul>
 </div>
 
-## 関連ニュース（8 件）
+## 関連ニュース（10 件）
+
+### [治療歴の多い再発・難治性大細胞型B細胞リンパ腫に対しglofitamab単剤の固定期間投与で持続的な奏効、5年の結果【ASH 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZDNDUGN0ZWItLXJBY1llZkFGS2tlUEttRDhhbGVWRXBLODhacmJRT1NWSTVjaGFUeEdfbTkxRGtXYzVtNUdUYUhpMXF5bDc5S2V5RDdfck9VcUl6dnZfS0NyRzZ5c3BaZFhzZHJSN29NdlBWVmZRTTdBdjQ0REY1NFhjYXFieXVl?oc=5)
+
+2026-12-16
+
+出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZDNDUGN0ZWItLXJBY1llZkFGS2tlUEttRDhhbGVWRXBLODhacmJRT1NWSTVjaGFUeEdfbTkxRGtXYzVtNUdUYUhpMXF5bDc5S2V5RDdfck9VcUl6dnZfS0NyRzZ5c3BaZFhzZHJSN29NdlBWVmZRTTdBdjQ0REY1NFhjYXFieXVl?oc=5)
+
+---
+
+### [富士製薬 ラクオリア創製のテゴプラザン、日本で開発・商業化へ／中外、リンパ腫薬グローフィタマブを申請 など｜製薬業界きょうのニュースまとめ読み（2026年12月15日）](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9wSUFqeFhjOURabW5PeHZRa2xLYVJhTVVMSlVNeVJ5elRrcHJXbDUwYWZzWnJmWFJWSVF6SnYtRlM1cGF5dFJUT0RwdlpFX09aVzdoQVVwYw?oc=5)
+
+2026-12-15
+
+出典: [Answers（アンサーズ）](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9wSUFqeFhjOURabW5PeHZRa2xLYVJhTVVMSlVNeVJ5elRrcHJXbDUwYWZzWnJmWFJWSVF6SnYtRlM1cGF5dFJUT0RwdlpFX09aVzdoQVVwYw?oc=5)
+
+---
 
 ### [ＢＤで注目のバン仲村が「悪性リンパ腫の疑い」約４ｃｍの腫瘍発見「視力も落ちて涙袋のあたりにシコリが」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtSFYtR0daM3NKQ3dkLVVuWDM1OVY2a3Jzdm5zSkpLcW5LRkoyd0FvNHRaaGI5YUtfaXZITE54S2NvUW5XbDkxVEgxVXpSWUZjNGFTazdCYUNlbVBQRUtKc0dPeDl5ZUU?oc=5)
 
