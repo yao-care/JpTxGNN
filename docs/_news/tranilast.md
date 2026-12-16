@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Tranilast に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/tranilast/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Tranilast 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Tranilast に関するニュースは？">
-<strong>Tranilast</strong> には現在 <strong>18 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Tranilast</strong> には現在 <strong>19 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/tranilast/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（18 件）
+## 関連ニュース（19 件）
 
 ### [【診断名はまさかの！？】口元が黒い子猫。皮膚炎を心配して急いで動物病院へ連れて行ったら……（PECO）](https://news.google.com/rss/articles/CBMijgFBVV95cUxPOEZKTnR6c2lnd1kzRWtaa0JBV3VDU2dHdXA1VXBMN2ltbEJXczlpY2pOem1zbnNtVk1HcWJUeUJDb3VDVEV0R3M5WDBNSGNFMGdLa2x2ZVV4c2dReWpjZVdNVjlQbERXV0Z6TUlBMHQ3c2VsY2pLbjFvYWNEb3MyQlBUY0ZWT2x3b2tiMjZB?oc=5)
 
@@ -51,6 +51,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「皮膚炎」→ 既存の適応症</span>
 
 出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPOEZKTnR6c2lnd1kzRWtaa0JBV3VDU2dHdXA1VXBMN2ltbEJXczlpY2pOem1zbnNtVk1HcWJUeUJDb3VDVEV0R3M5WDBNSGNFMGdLa2x2ZVV4c2dReWpjZVdNVjlQbERXV0Z6TUlBMHQ3c2VsY2pLbjFvYWNEb3MyQlBUY0ZWT2x3b2tiMjZB?oc=5)
+
+---
+
+### [長引く「謎の咳」の正体は…インフルの名残り？ 咳ぜんそく？ 厚労省が啓発する「NTM症」の可能性も【医師解説】](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5UWmd4dFFDWXo3MElmNi0ydE9EZ1hkR3hOVG5pR2JtTWl6RnJuSW9XbHFPUlBsSExKaUFRTWhvRW05bldLVnJGRnNyVFlhU3AyVnEyWGp5b2s?oc=5)
+
+2026-12-11 <span class="news-indication-tag">ぜんそく</span>
+
+<span class="news-basis">対応：「ぜんそく」→ 既存の適応症</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5UWmd4dFFDWXo3MElmNi0ydE9EZ1hkR3hOVG5pR2JtTWl6RnJuSW9XbHFPUlBsSExKaUFRTWhvRW05bldLVnJGRnNyVFlhU3AyVnEyWGp5b2s?oc=5)
 
 ---
 

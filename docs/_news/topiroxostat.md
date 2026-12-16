@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Topiroxostat に関する健康ニュース。予測適応症 3 件。"
 permalink: /news/topiroxostat/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Topiroxostat 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Topiroxostat に関するニュースは？">
-<strong>Topiroxostat</strong> には現在 <strong>17 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
+<strong>Topiroxostat</strong> には現在 <strong>18 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/topiroxostat/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（17 件）
+## 関連ニュース（18 件）
+
+### [痛風患者の食事中のオクラ](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRGtXVzdVV2JaTmZ1RXR4eVZnUldLdHd0OTNtTnNPRlRzalQxSUh6ZXVVVXNKVzU4UEVHVmp6XzhtNzFIYi0wckhtODFJQTBWZ1A4MnIxTjhrRlpNLS1aeHh3N2h1Wm9lbzJlRVFnQjFGd1VtQWJ2bENvcE9NNjVzM2lteEtZcUVEZURB?oc=5)
+
+2026-12-14 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">対応：「痛風」→ 既存の適応症</span>
+
+出典: [Laodong.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRGtXVzdVV2JaTmZ1RXR4eVZnUldLdHd0OTNtTnNPRlRzalQxSUh6ZXVVVXNKVzU4UEVHVmp6XzhtNzFIYi0wckhtODFJQTBWZ1A4MnIxTjhrRlpNLS1aeHh3N2h1Wm9lbzJlRVFnQjFGd1VtQWJ2bENvcE9NNjVzM2lteEtZcUVEZURB?oc=5)
+
+---
 
 ### [この時期は、多くの人が痛風を発症するリスクが高まる時期です。](https://news.google.com/rss/articles/CBMiekFVX3lxTFBkX18tZU5qNjZxV2ktWjdqSXRwLVpHWnhEd1BmNjBlOXktQXp1SlVhMDk2SWJ1OEYzNlNnS1VUNUVPSGJpS0duX09oSmpIeG9Xd2VrZVdWcGdIVHlVS0M0dzY0OS1nNk81T3lhZDRDOGhpbmFEN0oyR1VR?oc=5)
 

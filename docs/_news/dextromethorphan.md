@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "デキストロメトルファン臭化水素酸塩細粒１０％「ツルハラ」 に関する健康ニュース。予測適応症 5 件。"
 permalink: /news/dextromethorphan/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # デキストロメトルファン臭化水素酸塩細粒１０％「ツルハラ」 関連ニュース
@@ -39,6 +39,126 @@ last_modified_at: 2026-12-15
 
 ## 関連ニュース（50 件）
 
+### [久保純子の「骨折で220万円」だけじゃない！渡辺直美は風邪で10万円、野沢直子は歯の治療が年またぎ…在米タレントを襲う“医療費地獄”（女性自身）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1LT2pucGRqYjFqZy15SEo1SjRSak81b2d4V3JuZU9SZG1xVkRQSTVNQXk2cVRPTkhRYWRpSDBQSVVTbFItSWRQYm8zSTF6Z0hPdWNXbkRhTVhva1RjbzFjV21ja3F1aFV6a3JpSmlGYWJTRVd1MGhiSTFQZnU1YjA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1LT2pucGRqYjFqZy15SEo1SjRSak81b2d4V3JuZU9SZG1xVkRQSTVNQXk2cVRPTkhRYWRpSDBQSVVTbFItSWRQYm8zSTF6Z0hPdWNXbkRhTVhva1RjbzFjV21ja3F1aFV6a3JpSmlGYWJTRVd1MGhiSTFQZnU1YjA?oc=5)
+
+---
+
+### [透け透けハイレグ姿のモデル・黒瀬ひなに反響続々「待ってヤバい」「風邪引かないでね」 - 西スポWEB OTTO!](https://news.google.com/rss/articles/CBMigAFBVV95cUxQU2hicEd3SFJOSjgxTXRlOF9oSkhRVENOckdFU2wwV0lqOTFnVGlPXzlZUWY2ZTZubl9KbkRTSkRPenB5dGJId0NGcTRvOGVpanBvaExsM25RV1Q3aXhHd0NVYXE0NkdtSFRzb2FSMlFWTHkzSEFSUGxxSjJqNVhqNw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
+出典: [西スポWEB OTTO!](https://news.google.com/rss/articles/CBMigAFBVV95cUxQU2hicEd3SFJOSjgxTXRlOF9oSkhRVENOckdFU2wwV0lqOTFnVGlPXzlZUWY2ZTZubl9KbkRTSkRPenB5dGJId0NGcTRvOGVpanBvaExsM25RV1Q3aXhHd0NVYXE0NkdtSFRzb2FSMlFWTHkzSEFSUGxxSjJqNVhqNw?oc=5)
+
+---
+
+### [金沢・西南部小で集団風邪 6年生10人、学級閉鎖 (北國新聞社)](https://news.google.com/rss/articles/CBMijgFBVV95cUxOd2YtdlRCUmdWMWJyQ3JEOWd4MnczQTh4d2NwU2s2UFZCMTZwNkRPVEc1SVN1QUxmMnMxQ3g2enFKbDk5S29feGZBR2NSWkxsbWxmYmlrYmN1VGR3Rnd2eDB3V05JZUNta1oyZmlNemt1M2RabVQ3YTNaVVBsNVhfM2dFeC12NTB2WUNySWtn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOd2YtdlRCUmdWMWJyQ3JEOWd4MnczQTh4d2NwU2s2UFZCMTZwNkRPVEc1SVN1QUxmMnMxQ3g2enFKbDk5S29feGZBR2NSWkxsbWxmYmlrYmN1VGR3Rnd2eDB3V05JZUNta1oyZmlNemt1M2RabVQ3YTNaVVBsNVhfM2dFeC12NTB2WUNySWtn?oc=5) · [47NEWS](https://news.google.com/rss/articles/CBMiS0FVX3lxTE13X2IyZy00dDdYQmJPZDVVQnJMTndUd0RCQmRYQ3N6RlY1TjRDUURzLTNueVhYbUNjQ2FZN3VWcDVZaUNNQ0Z0bHdzOA?oc=5)
+
+---
+
+### [金沢・西南部小で集団風邪 6年生10人、学級閉鎖｜社会｜石川のニュース](https://news.google.com/rss/articles/CBMiV0FVX3lxTE14OXE4Tk9iOTJwbnlOZTZyQXowT3J4RnkwZ1doWURTcWZLZTVmZ1AxOEZxb0FJcTdsQmV6aElJWGhDTU9LaTFBbTBKWkxlWVdZX1Q2alZnSQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
+出典: [北國新聞](https://news.google.com/rss/articles/CBMiV0FVX3lxTE14OXE4Tk9iOTJwbnlOZTZyQXowT3J4RnkwZ1doWURTcWZLZTVmZ1AxOEZxb0FJcTdsQmV6aElJWGhDTU9LaTFBbTBKWkxlWVdZX1Q2alZnSQ?oc=5)
+
+---
+
+### [近鉄電車と「鳥獣戯画」が夢の共演！特急「ひのとり」や観光特急「しまかぜ」と沿線の魅力を描いたキーホルダー・エコバッグ・がまぐちなど全10種類のオリジナルグッズを12月20日（日）から発売！ - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE8yUTdnX1hXMUZPMEpObzVqWkRNSFZuWDVUM2hpWTdLbXduSzB4eGJKcEtjQ096bWhkV3hSTHN4YnhpV2x5cmE4bTVBZ0szOENlNktuNXE1Tk0yUDZ2NENSU0xiN3NfYjZLMEE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">かぜ</span>
+
+<span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
+
+出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE8yUTdnX1hXMUZPMEpObzVqWkRNSFZuWDVUM2hpWTdLbXduSzB4eGJKcEtjQ096bWhkV3hSTHN4YnhpV2x5cmE4bTVBZ0szOENlNktuNXE1Tk0yUDZ2NENSU0xiN3NfYjZLMEE?oc=5)
+
+---
+
+### [風邪の診察で「1万2000円」請求!? 病院で「マイナカードの電子証明書が期限切れです」と言われましたが、カードの有効期限は“まだ先”なのにナゼ？「多く払った分」を取り戻せるかも確認 (2026年12月16日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE84bHhhaWFjeU85WFhMcDNCd2xEcW90aFdMTkJEcE4wdXZrSHZVZmhOano1Tm9qbVNORjRVcG84VnZFd1dhNWtCVm9oWTFZM3ZwY19PaWxKZ3FHVWZNTkE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE84bHhhaWFjeU85WFhMcDNCd2xEcW90aFdMTkJEcE4wdXZrSHZVZmhOano1Tm9qbVNORjRVcG84VnZFd1dhNWtCVm9oWTFZM3ZwY19PaWxKZ3FHVWZNTkE?oc=5)
+
+---
+
+### [郡司選手「どんなポジションでもやるつもり」1000万円アップで契約更改 野村選手「目標は“３６５日風邪ひかない”」ファイターズ - 日テレNEWS NNN](https://news.google.com/rss/articles/CBMihgFBVV95cUxNRlpsYnEzUFliLXFFU2RYdEhIT1hjWlZYYVJaM0M2ZzZxNXhGdzN0LU00SWp1Z0RiSnktRzIyU2N1VnZxUVRwUy14ZVZtcTRnblpLakZPVTBzM0JPa0pUSzlnRG0zaWtxMElwS1BJUEVlT2ZIS3RjQUJGTy1NcUhTaG5XUC05Zw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
+出典: [日テレNEWS NNN](https://news.google.com/rss/articles/CBMihgFBVV95cUxNRlpsYnEzUFliLXFFU2RYdEhIT1hjWlZYYVJaM0M2ZzZxNXhGdzN0LU00SWp1Z0RiSnktRzIyU2N1VnZxUVRwUy14ZVZtcTRnblpLakZPVTBzM0JPa0pUSzlnRG0zaWtxMElwS1BJUEVlT2ZIS3RjQUJGTy1NcUhTaG5XUC05Zw?oc=5)
+
+---
+
+### [昔の当たり前は令和の非常識？ 「やけどに“すぐ”アロエ」「鼻血は上を向く」「熱が出たらすぐ解熱剤」「風邪の時は入浴NG」はなんと「非常識」 医師が解説 [写真ギャラリー2/4]](https://news.google.com/rss/articles/CBMib0FVX3lxTFB0WUpDZUllWmt2U1puUFRaQ1NmRlIybHNIQmlBWURLTnNENDhBUzVFdy13MElaQUJzazg3WVk5NmlGTkNKZ05COTlWVDRHRVBWWnhid2J1Tk9UNnp4RWRBT2J1aEs2ZlNRUnJPOUJpNA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
+出典: [ktv.jp](https://news.google.com/rss/articles/CBMib0FVX3lxTFB0WUpDZUllWmt2U1puUFRaQ1NmRlIybHNIQmlBWURLTnNENDhBUzVFdy13MElaQUJzazg3WVk5NmlGTkNKZ05COTlWVDRHRVBWWnhid2J1Tk9UNnp4RWRBT2J1aEs2ZlNRUnJPOUJpNA?oc=5)
+
+---
+
+### [風邪をひいたら「美味しいものを食べて早く寝なさい」というおばあちゃんの話が一番正しい！？](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GYnh6SzA4WWxJMzAzTVhzSTJNeWNMcGxwRVV6enYyMUtMbG91eFJJRkRNak9HLW16YkVfMDVXekxMRjV5Q3N5cnN5WVhHVktJemctSkhHUmpDUldMZ1E?oc=5)
+
+2026-12-16 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
+出典: [リスク対策.com](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GYnh6SzA4WWxJMzAzTVhzSTJNeWNMcGxwRVV6enYyMUtMbG91eFJJRkRNak9HLW16YkVfMDVXekxMRjV5Q3N5cnN5WVhHVktJemctSkhHUmpDUldMZ1E?oc=5)
+
+---
+
+### [「結核は今もある」高知市で２０年ぶり集団感染 全国で今も年約１万人が発病 治る病気でも油断禁物 専門医「せき続けば早期受診を」](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvLVpjZ0pyZ1hmTWcxOW9lbnVBbWI3TW9OZjNBY1RZRzJDdlFWYlRoZE10MnF0Ykg0VGI4MktZWlJ3M1oybm5waGZ6dw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">結核</span>
+
+<span class="news-basis">対応：「結核」→ 既存の適応症</span>
+
+出典: [47NEWS](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvLVpjZ0pyZ1hmTWcxOW9lbnVBbWI3TW9OZjNBY1RZRzJDdlFWYlRoZE10MnF0Ykg0VGI4MktZWlJ3M1oybm5waGZ6dw?oc=5)
+
+---
+
+### [感染症に負けないカラダとココロ＝日常ケア編　ノロウイルス、冬季に流行も｜四国新聞WEB朝刊](https://news.google.com/rss/articles/CBMid0FVX3lxTE5YMmVSQXhSaTZSUnVFSzltRElwZjIyMlc5ZWF6WFEtQzd1VmhTeGtVYjFYa2V0MTFFUnA2QjJhejdxcWE2M3E0eWhseS1WeDFJS0pGSFQyRnJZU0RhRTlpUVJ0M1JmeDhYM1NTZnVXSnRVdk9hNlFV0gF8QVVfeXFMTmNaMnNQMWIwOE1CZ0dBTGhRQjVleWpBSUtTVEk1N0lfcndjM3YzekFXVVlnMVppeDhrX2FfQWYwOXNiTkVjT1c1VUVZT3JaM2JuSEVDZkNNanVmMzlrLXVZQ0hZTG5FWU5JNEhENDZMd0o0ZXhkYlNSdk1mMQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
+出典: [四国新聞](https://news.google.com/rss/articles/CBMid0FVX3lxTE5YMmVSQXhSaTZSUnVFSzltRElwZjIyMlc5ZWF6WFEtQzd1VmhTeGtVYjFYa2V0MTFFUnA2QjJhejdxcWE2M3E0eWhseS1WeDFJS0pGSFQyRnJZU0RhRTlpUVJ0M1JmeDhYM1NTZnVXSnRVdk9hNlFV0gF8QVVfeXFMTmNaMnNQMWIwOE1CZ0dBTGhRQjVleWpBSUtTVEk1N0lfcndjM3YzekFXVVlnMVppeDhrX2FfQWYwOXNiTkVjT1c1VUVZT3JaM2JuSEVDZkNNanVmMzlrLXVZQ0hZTG5FWU5JNEhENDZMd0o0ZXhkYlNSdk1mMQ?oc=5)
+
+---
+
+### [19日に「クリスマスコンサート」 玉城町原の「摘み草かふぇ陽光桜のかぜ」（伊勢新聞）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9Pdng2ZHZ0bTV1ZXEtR3M5YUNuWlFDX1ZGeGxTZW1iV3lENWdsakxBTENMZGlGb05XU05Md3drYkxwQ01ZbmwyQTVWQWFrdmUwVHJ3VHNuSnVnX09NQmtCUFlfUHlEVjR3amhaWnJJYUNFUVAtTFFYNEJjWGRydXM?oc=5)
+
+2026-12-15 <span class="news-indication-tag">かぜ</span>
+
+<span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9Pdng2ZHZ0bTV1ZXEtR3M5YUNuWlFDX1ZGeGxTZW1iV3lENWdsakxBTENMZGlGb05XU05Md3drYkxwQ01ZbmwyQTVWQWFrdmUwVHJ3VHNuSnVnX09NQmtCUFlfUHlEVjR3amhaWnJJYUNFUVAtTFFYNEJjWGRydXM?oc=5)
+
+---
+
 ### [「結核は今もある」高知市で２０年ぶり集団感染 全国で今も年約１万人が発病 治る病気でも油断禁物 専門医「せき続けば早期受診を」](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaemhFbUlyZ0I1R3UzN0xjUjhfTnZ3LWpvVWw4d3BSRk5YQmRXblAybTdhRVRjcXhyZGRMbEdmYUFqeV9mbXB4eG02ek04eHkxeWE1Y3FOdks5OHh1clUw?oc=5)
 
 2026-12-15 <span class="news-indication-tag">結核</span>
@@ -46,6 +166,46 @@ last_modified_at: 2026-12-15
 <span class="news-basis">対応：「結核」→ 既存の適応症</span>
 
 出典: [高知新聞](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaemhFbUlyZ0I1R3UzN0xjUjhfTnZ3LWpvVWw4d3BSRk5YQmRXblAybTdhRVRjcXhyZGRMbEdmYUFqeV9mbXB4eG02ek04eHkxeWE1Y3FOdks5OHh1clUw?oc=5)
+
+---
+
+### [おたふくかぜワクチン定期接種化へ、2027年4月開始案（リセマム）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9ncE1lblJrY1hrRHJXdkEwMUNlUE1tSXBoSUlQVEhfM0xTeEF2T2VUdXo2T1otNDVnNjYzSU1MRVJkSGVXMTNVTENNMVFmY016MUJhWnRCZWlHblBiTURNTnFsdkdmVTJFbUktbXBIUmVzOTFZNms0MjRkSGo5dWs?oc=5)
+
+2026-12-15 <span class="news-indication-tag">かぜ</span>
+
+<span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9ncE1lblJrY1hrRHJXdkEwMUNlUE1tSXBoSUlQVEhfM0xTeEF2T2VUdXo2T1otNDVnNjYzSU1MRVJkSGVXMTNVTENNMVFmY016MUJhWnRCZWlHblBiTURNTnFsdkdmVTJFbUktbXBIUmVzOTFZNms0MjRkSGo5dWs?oc=5)
+
+---
+
+### [＜画像4 / 4＞Negicco×ヒャダイン！かぜ薬CMの“あるある”を盛り込んだMVが公開！](https://news.google.com/rss/articles/CBMiakFVX3lxTE5uSHg0T296UGV1U1lIYzJOYzNCcXhJTklyeEhmRi1QRVU3Z0ZWeFhIYlQxdTBiUl9pcHVDNmhLbURRZkxDUUNsbFFUTUtGOG92QlozeXFub09ZZF9JTTFFajloWHYzRmRiSkE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">かぜ</span>
+
+<span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMiakFVX3lxTE5uSHg0T296UGV1U1lIYzJOYzNCcXhJTklyeEhmRi1QRVU3Z0ZWeFhIYlQxdTBiUl9pcHVDNmhLbURRZkxDUUNsbFFUTUtGOG92QlozeXFub09ZZF9JTTFFajloWHYzRmRiSkE?oc=5)
+
+---
+
+### [金沢・小松・かほくの小学校5校で集団かぜ 「29人中16人が欠席」の学級も (石川テレビ)](https://news.google.com/rss/articles/CBMijgFBVV95cUxOMnAzc3pKVGF1SE52a0NvVklnWTkxNEtvYjhXQVRDOEJVdnZqblJkOU1FS2dUS1FkUkdhd2xnNHFRZ2M3WE5QMEZ6RG5QTmIzUFQ3OWkxdHBXRW15NllmTjZ2OHRONUxkT195OGRUXzhGczQyRnN6anl6VXJhTnBGX0hGQXlLYzV6RVRpMGVn?oc=5)
+
+2026-12-15 <span class="news-indication-tag">かぜ</span>
+
+<span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOMnAzc3pKVGF1SE52a0NvVklnWTkxNEtvYjhXQVRDOEJVdnZqblJkOU1FS2dUS1FkUkdhd2xnNHFRZ2M3WE5QMEZ6RG5QTmIzUFQ3OWkxdHBXRW15NllmTjZ2OHRONUxkT195OGRUXzhGczQyRnN6anl6VXJhTnBGX0hGQXlLYzV6RVRpMGVn?oc=5) · [FNNプライムオンライン](https://news.google.com/rss/articles/CBMiTkFVX3lxTE42Sjl2Ymh0V3JobnFxUWNqZFNaZks0ZnItcHdMT2ZYQWtTdkFSNUpBNk9jV3NTOGllUHR6M2RVRldGYjJUYkhyWFN6MmZEdw?oc=5)
+
+---
+
+### [画像2 / 21＞広々豪華シート！カフェ車両！快適空間で電車旅ができる近鉄観光特急「しまかぜ」が3/21（木）運行開始！](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ndEp0LWZSSFNpYWNkQVA5bmVfRW9YclhiM3dqcGJneFNuTTRhbmtkYTN4N2VMdFNIYzV0MUZZWXR4dEJtNGhzLTc2enctbTdya1ZpeUhrU1B5dnpDYjFZRTVHdVV1VHRG?oc=5)
+
+2026-12-15 <span class="news-indication-tag">かぜ</span>
+
+<span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ndEp0LWZSSFNpYWNkQVA5bmVfRW9YclhiM3dqcGJneFNuTTRhbmtkYTN4N2VMdFNIYzV0MUZZWXR4dEJtNGhzLTc2enctbTdya1ZpeUhrU1B5dnpDYjFZRTVHdVV1VHRG?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GZGNHX3Nnc2tLcElVV2hDblhvOXpsUXNvRFlaRG5ydTVNZkxIbDRjZ3ZLejNBQk1ENzlvNjU0NExuT2xLSlhRdE5KUTdFNDBMSS1zZEM2aHBHUE4tWGtRTTZXVGtIdE9a?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ucVNLOFVCTmFnbTZ4MnNMNHlRNHJ3cG4waXFtNVB3U3pqVEtBbU56T3BuLVZhNVRFV3dDVWwxaHFrd3c2RGhTQmI1aWRXRlE5NDBxTGhrNGg2NG9KdG1rajIxOW44bEsw?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9YZ1dMbHdWN3lHWmxlMnhuVzhZVXB6amRhN28tM3BSV3QydFFXeFNLVlRLZWdtSDBrVzB0YnV2WWdPRWVfbFA5Y2JjajQyT3M4Z1o3ZlM1WUtiRFE1dUtyQWdodS0tREhN?oc=5)
 
 ---
 
@@ -209,16 +369,6 @@ last_modified_at: 2026-12-15
 
 ---
 
-### [画像20 / 21＞広々豪華シート！カフェ車両！快適空間で電車旅ができる近鉄観光特急「しまかぜ」が3/21（木）運行開始！](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GZGNHX3Nnc2tLcElVV2hDblhvOXpsUXNvRFlaRG5ydTVNZkxIbDRjZ3ZLejNBQk1ENzlvNjU0NExuT2xLSlhRdE5KUTdFNDBMSS1zZEM2aHBHUE4tWGtRTTZXVGtIdE9a?oc=5)
-
-2026-12-10 <span class="news-indication-tag">かぜ</span>
-
-<span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GZGNHX3Nnc2tLcElVV2hDblhvOXpsUXNvRFlaRG5ydTVNZkxIbDRjZ3ZLejNBQk1ENzlvNjU0NExuT2xLSlhRdE5KUTdFNDBMSS1zZEM2aHBHUE4tWGtRTTZXVGtIdE9a?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ucVNLOFVCTmFnbTZ4MnNMNHlRNHJ3cG4waXFtNVB3U3pqVEtBbU56T3BuLVZhNVRFV3dDVWwxaHFrd3c2RGhTQmI1aWRXRlE5NDBxTGhrNGg2NG9KdG1rajIxOW44bEsw?oc=5)
-
----
-
 ### [岡山県内７校で集団風邪 患者は計７２人](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPRFVEN04xcjF5aFFyMjhDenFqdE5ZMDR1ZkZjMjFVZV9Uc0xyanp1UHBETDNDYXlXX284RndZMFYyQXJ1TkhSUzJqcw?oc=5)
 
 2026-12-10 <span class="news-indication-tag">風邪</span>
@@ -286,16 +436,6 @@ last_modified_at: 2026-12-15
 <span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
 
 出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5uZXlIWVQ5aHlMWVlhRU9ocnc4TWN3RTd1bWhwdmZ0X0kxRE1IS2lUMUhNZmFXd0pWWFVhWHpySlhUN3dpZkVKRzlQTmtRUFhnUnA0TFNJbW0zX0FIQUZJNi1RcXB0ZnNDS3ZfLTZn?oc=5) · [Gamer](https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yMDJvMkJza21Uakp6bHRNX1ptdksxbXhXLVM2UE1kbGJPQkhJaVp1REpUaHVLaHJ5N3NJaGhWdG9WN19kenQxVkI5bWVOeFREMWhWOQ?oc=5)
-
----
-
-### [＜画像4 / 4＞Negicco×ヒャダイン！かぜ薬CMの“あるある”を盛り込んだMVが公開！](https://news.google.com/rss/articles/CBMiakFVX3lxTE5uSHg0T296UGV1U1lIYzJOYzNCcXhJTklyeEhmRi1QRVU3Z0ZWeFhIYlQxdTBiUl9pcHVDNmhLbURRZkxDUUNsbFFUTUtGOG92QlozeXFub09ZZF9JTTFFajloWHYzRmRiSkE?oc=5)
-
-2026-12-10 <span class="news-indication-tag">かぜ</span>
-
-<span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMiakFVX3lxTE5uSHg0T296UGV1U1lIYzJOYzNCcXhJTklyeEhmRi1QRVU3Z0ZWeFhIYlQxdTBiUl9pcHVDNmhLbURRZkxDUUNsbFFUTUtGOG92QlozeXFub09ZZF9JTTFFajloWHYzRmRiSkE?oc=5)
 
 ---
 
@@ -396,146 +536,6 @@ last_modified_at: 2026-12-15
 <span class="news-basis">対応：「風邪」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBUZGpTSkFRV0JJWnJsejJjbTJ3ZnpjMlpfbnZGeml5Y01yLTBxNkd1eWxSTVBfSmd3TGRPMUNzSGRnUFZjSnZTMkJoLXQtLTVzQlV5dElZcHMzNDVrNDYxLUExVzlEaFM0YzZ4c3pBNXBJcWNtZVRud2xra25TSlE?oc=5)
-
----
-
-### [風邪薬でも咳止めでも治らない長引く咳､実は風邪の後遺症じゃなかった? 研究で判明｢咳喘息｣｢後鼻漏｣とは【医師解説】](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmZkt2SU9uU1JrSzFMdFpjSDV2b19FQlE5Z2NZblB1bF9CdEhuY3pCOUNMY3VmbDJBZmRYMkRuNGV2S1VqUFRkaGJuR1FaOGMyVTZMd0FmWkIzb2c?oc=5)
-
-2026-12-06 <span class="news-indication-tag">喘息</span> <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
-
-出典: [東洋経済オンライン](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmZkt2SU9uU1JrSzFMdFpjSDV2b19FQlE5Z2NZblB1bF9CdEhuY3pCOUNMY3VmbDJBZmRYMkRuNGV2S1VqUFRkaGJuR1FaOGMyVTZMd0FmWkIzb2c?oc=5)
-
----
-
-### [劇症型心筋炎を合併したデング熱。](https://news.google.com/rss/articles/CBMie0FVX3lxTE92am5iMVRjVDA1RGJXWDdhS1ZwUERRek9LajJEYUVscWQ1WkVkbU9MekFKcktiOTZsTTN4OTVaaWZiZVVtMGRNLUF3Z0I4cm04QkN3VFdwTzE2Z2RKQnhuTEtKSURSZl9mZXMzM2NVZXoyaXVUTkVvcnppMA?oc=5)
-
-2026-12-06 <span class="news-indication-tag">心臓発作</span> <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE92am5iMVRjVDA1RGJXWDdhS1ZwUERRek9LajJEYUVscWQ1WkVkbU9MekFKcktiOTZsTTN4OTVaaWZiZVVtMGRNLUF3Z0I4cm04QkN3VFdwTzE2Z2RKQnhuTEtKSURSZl9mZXMzM2NVZXoyaXVUTkVvcnppMA?oc=5)
-
----
-
-### [だから精神科を受診する人が増えた…2000年代に製薬企業が仕掛けた｢鬱は心の風邪｣キャンペーンの功罪](https://news.google.com/rss/articles/CBMihwFBVV95cUxQcHB4ZXEtV2cxMlFnanAyS2s4WUQ0ai1DNDViOEFPeGwwN2JOOW1oWElzTTVXcXBVX09OdHFPUDJ5TG1CU3FvcXhaQ1drcXluMWk4MkJFSXYyYkN0cXNIQlVmYXZXLW9PUWY5a3dEZVhZTGZsZjRZY2Vla3RxOXNXME9rTGJrMk0?oc=5)
-
-2026-12-06 <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
-
-出典: [Yahoo!ファイナンス](https://news.google.com/rss/articles/CBMihwFBVV95cUxQcHB4ZXEtV2cxMlFnanAyS2s4WUQ0ai1DNDViOEFPeGwwN2JOOW1oWElzTTVXcXBVX09OdHFPUDJ5TG1CU3FvcXhaQ1drcXluMWk4MkJFSXYyYkN0cXNIQlVmYXZXLW9PUWY5a3dEZVhZTGZsZjRZY2Vla3RxOXNXME9rTGJrMk0?oc=5)
-
----
-
-### [だから精神科を受診する人が増えた…2000年代に製薬企業が仕掛けた｢鬱は心の風邪｣キャンペーンの功罪 - PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5oc0FCenpZT0psR29zY2VFdFgxeGhPdEQ3dUw1LTZQSUpiUlVwMkVaeHN0cm1fOTdqRDI4WWJYR2pBcEowOTl4cWVMVVRZcTdwQnlEYXBMSGE?oc=5)
-
-2026-12-06 <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
-
-出典: [PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5oc0FCenpZT0psR29zY2VFdFgxeGhPdEQ3dUw1LTZQSUpiUlVwMkVaeHN0cm1fOTdqRDI4WWJYR2pBcEowOTl4cWVMVVRZcTdwQnlEYXBMSGE?oc=5)
-
----
-
-### [インフルエンザに感染したくない人は食べるべし！医師が薦める免疫ケア食材5選（＠ＤＩＭＥ）](https://news.google.com/rss/articles/CBMif0FVX3lxTFBHM0FoNDRqblVPbVkxd3ZXUDNlQ1VWb0k0WWpSX214Q3YtdkRzck55bXdLdk8wQjUxRGRXQnl1Tk4xcTI5SkxUOXJCTzdMcWQ3eVZMclh3LXRrWF9pTGNuNnhlR2NxNksyS1NWM08tbmlCY1NtOGdSd0ZzbUxWSG8?oc=5)
-
-2026-12-05 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBHM0FoNDRqblVPbVkxd3ZXUDNlQ1VWb0k0WWpSX214Q3YtdkRzck55bXdLdk8wQjUxRGRXQnl1Tk4xcTI5SkxUOXJCTzdMcWQ3eVZMclh3LXRrWF9pTGNuNnhlR2NxNksyS1NWM08tbmlCY1NtOGdSd0ZzbUxWSG8?oc=5)
-
----
-
-### [肺炎の主な原因“肺炎球菌” 65歳以上は要注意…入院リスク減へ新ワクチンで予防強化を（FNNプライムオンライン）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9OTmJmZTk3UENtTVlzdFdzczZSWVo0d1pCTjBSUUNmeVQ2RjdkdFZoelpONHVYNmgtSUFOYVVJeXRUVGhZcjkwNGthQlFWeHoxNkxJdERDNVFBUzhhUVZ4YWNobmRWdXBQQzBabWRaSVpIcDMzbENGd2ktMVFkNzg?oc=5)
-
-2026-12-05 <span class="news-indication-tag">肺炎</span>
-
-<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9OTmJmZTk3UENtTVlzdFdzczZSWVo0d1pCTjBSUUNmeVQ2RjdkdFZoelpONHVYNmgtSUFOYVVJeXRUVGhZcjkwNGthQlFWeHoxNkxJdERDNVFBUzhhUVZ4YWNobmRWdXBQQzBabWRaSVpIcDMzbENGd2ktMVFkNzg?oc=5)
-
----
-
-### [肺炎の主な原因“肺炎球菌” 65歳以上は要注意…入院リスク減へ新ワクチンで予防強化を](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1wTW1rMmlEbnBxdVh0RGFVanYwZnFRVURqa0ZfTklYcHFxbWZiVnFZeVd6bVFYckZGaXJFUWVpdkk1NTJScDg1UWpkQU9fZw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">肺炎</span>
-
-<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
-
-出典: [FNNプライムオンライン](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1wTW1rMmlEbnBxdVh0RGFVanYwZnFRVURqa0ZfTklYcHFxbWZiVnFZeVd6bVFYckZGaXJFUWVpdkk1NTJScDg1UWpkQU9fZw?oc=5)
-
----
-
-### [《“ツボ押し”で感染症予防》全身に「気」を巡らせて免疫力アップ、風邪・インフル・コロナを寄せ付けない習慣](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMQjV1U0Y0c0NrTXhyWjA4QlhBWFp0NDZTZGhIQzdMTndNb3R3UEo0LWNld25PVVV2ajd0QnlYSkN2M2tZX0RiUzFVd0J0eHlwcUhWR2h5VE1PWllY?oc=5)
-
-2026-12-04 <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
-
-出典: [週刊女性PRIME](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMQjV1U0Y0c0NrTXhyWjA4QlhBWFp0NDZTZGhIQzdMTndNb3R3UEo0LWNld25PVVV2ajd0QnlYSkN2M2tZX0RiUzFVd0J0eHlwcUhWR2h5VE1PWllY?oc=5)
-
----
-
-### [抗リウマチ薬の副作用…咳、息切れ、発熱といった風邪症状に注意する｜高齢者の正しいクスリとの付き合い方](https://news.google.com/rss/articles/CBMia0FVX3lxTE1YaFlqNHZUTFBNZUFVa29JZ0FwcTFjR1hRY3pIeGRTOEJqUHNNM1I5RThySjEtcER2d2I3SUVNeGhMb3lIUlNaY0dPUjV0UVkxMjVLZ1NtZzhpbG1uaWlNNENQckNJaUswVEln?oc=5)
-
-2026-12-04 <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">リウマチ</span>
-
-<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
-
-出典: [日刊ゲンダイDIGITAL](https://news.google.com/rss/articles/CBMia0FVX3lxTE1YaFlqNHZUTFBNZUFVa29JZ0FwcTFjR1hRY3pIeGRTOEJqUHNNM1I5RThySjEtcER2d2I3SUVNeGhMb3lIUlNaY0dPUjV0UVkxMjVLZ1NtZzhpbG1uaWlNNENQckNJaUswVEln?oc=5)
-
----
-
-### [抗リウマチ薬の副作用…咳、息切れ、発熱といった風邪症状に注意する｜高齢者の正しいクスリとの付き合い方](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zT0RfR0NaS0tDbFlOcUE3enY1aVpWZGlpYVZ2bko5MzRTS3drVHBsbWpOR2pCOEo4WmtZRzVTcEcxcXViSGsxcWpEMmRQZWxPVUh4SjgxdThyRWRuY3c1d2dUS3Rickhi?oc=5)
-
-2026-12-04 <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">リウマチ</span>
-
-<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
-
-出典: [日刊ゲンダイDIGITAL](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zT0RfR0NaS0tDbFlOcUE3enY1aVpWZGlpYVZ2bko5MzRTS3drVHBsbWpOR2pCOEo4WmtZRzVTcEcxcXViSGsxcWpEMmRQZWxPVUh4SjgxdThyRWRuY3c1d2dUS3Rickhi?oc=5)
-
----
-
-### [【２週間、ガムを噛む研究で判明】「よく噛まない」人は不調や免疫低下を起こしやすい！？専門医が教える咀嚼のすごい効果とは](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vcC0tYWF2UVc0cUQ2c0ZsRzl6M2l3WGZhRVNhdkJjT1h4ZjVWMHlSUWFaZ1JLX1lOVVFFYnkxcS1vMXEwUGNManlwZmdwUVhucERHOXR6LVFLX1U3RzFzQ3JtTGI0S00?oc=5)
-
-2026-12-04 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
-
-出典: [Infoseek](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vcC0tYWF2UVc0cUQ2c0ZsRzl6M2l3WGZhRVNhdkJjT1h4ZjVWMHlSUWFaZ1JLX1lOVVFFYnkxcS1vMXEwUGNManlwZmdwUVhucERHOXR6LVFLX1U3RzFzQ3JtTGI0S00?oc=5)
-
----
-
-### [インフルエンザが熊本県で注意報レベルに “謎かぜ”とは？咳や高熱が長引く場合は注意（熊本ニュース KAB ONLINE）](https://news.google.com/rss/articles/CBMidkFVX3lxTFBrRE5kSjNBNDZqNy1kTjNNTEhkRk1rZTFRQlJZbm55c1F0bllXcXB2Q3gzRFZuak1FcFNQMnRPNFNhTzlpTU9vd3J5T3RJUF80d1lyODJhMHZVcl9EX0c0U1M0ek1vNFg2UVhNT24wM3UtdDNCVkE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">かぜ</span>
-
-<span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
-
-出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMidkFVX3lxTFBrRE5kSjNBNDZqNy1kTjNNTEhkRk1rZTFRQlJZbm55c1F0bllXcXB2Q3gzRFZuak1FcFNQMnRPNFNhTzlpTU9vd3J5T3RJUF80d1lyODJhMHZVcl9EX0c0U1M0ek1vNFg2UVhNT24wM3UtdDNCVkE?oc=5)
-
----
-
-### [最初はただの風邪だったものが、5日目には心臓発作に発展し、心臓が血液を送り出すのがほぼ停止した。](https://news.google.com/rss/articles/CBMihwFBVV95cUxQTG04LXhwRHpqX0VuT2NnVHBpTDlDTXVLVnJuUjBOeXVpODJnb0pubGliQ2wzdV9ObEloMGVXQlBvek8zdEtmQTNYZTJkTnBOTzZhcEd1LVZiWk1xTU9nSXNPMVhVaGluLXJfbWZVdUZvb214SVhfb0VNanRzVEZxMGVubHdPaE0?oc=5)
-
-2026-12-04 <span class="news-indication-tag">心臓発作</span> <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxQTG04LXhwRHpqX0VuT2NnVHBpTDlDTXVLVnJuUjBOeXVpODJnb0pubGliQ2wzdV9ObEloMGVXQlBvek8zdEtmQTNYZTJkTnBOTzZhcEd1LVZiWk1xTU9nSXNPMVhVaGluLXJfbWZVdUZvb214SVhfb0VNanRzVEZxMGVubHdPaE0?oc=5)
-
----
-
-### [呼吸器疾患シーズン前にインフルエンザと肺炎球菌ワクチンを積極的に接種する](https://news.google.com/rss/articles/CBMipAFBVV95cUxNNFVfaFgwOG5FRm1jTTNkdWlpc2kxSU1UX1FqUWlRZEo3cGlkMDA3LWltTnZqVGRxVXJaek1ER2xFRW5uTGVENHFMRHg0clhuaW1MaUo4ME1GT0xkWTFlWG1lZ3hGblI1SW42Qm8xZWRwSjEyLWpXWXFvbEZWdVZHb29ZWGlsdE42WnBLNXNHbGxrR0FEZFVaa3BWWnRlaTdTLUxqUQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
-
-出典: [Laodong.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNNFVfaFgwOG5FRm1jTTNkdWlpc2kxSU1UX1FqUWlRZEo3cGlkMDA3LWltTnZqVGRxVXJaek1ER2xFRW5uTGVENHFMRHg0clhuaW1MaUo4ME1GT0xkWTFlWG1lZ3hGblI1SW42Qm8xZWRwSjEyLWpXWXFvbEZWdVZHb29ZWGlsdE42WnBLNXNHbGxrR0FEZFVaa3BWWnRlaTdTLUxqUQ?oc=5)
 
 ---
 

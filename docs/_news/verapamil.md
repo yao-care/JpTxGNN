@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ワソラン錠４０ｍｇ（選） に関する健康ニュース。予測適応症 6 件。"
 permalink: /news/verapamil/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # ワソラン錠４０ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="ワソラン錠４０ｍｇ（選） に関するニュースは？">
-<strong>ワソラン錠４０ｍｇ（選）</strong> には現在 <strong>25 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
+<strong>ワソラン錠４０ｍｇ（選）</strong> には現在 <strong>27 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-15
 <p><a href="{{ '/drugs/verapamil/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（25 件）
+## 関連ニュース（27 件）
+
+### [心臓発作や脳卒中が発生する数日前に予測：Before Health IntelligenceのAI技術を評価する「PREDICT-HS」](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MZjRnN3Q1WUNOampzN1Y3VU5vdFZHTHNiWVVPcGhpTEk5b0hsSE1FbUhMOFRTcU9Oa3B2VjliX1hHbGU2UlQ3SFBWQ1gxVVlreF8wUVNR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">心臓発作</span>
+
+<span class="news-basis">対応：「心臓発作」→ 既存の適応症</span>
+
+出典: [千葉日報オンライン](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MZjRnN3Q1WUNOampzN1Y3VU5vdFZHTHNiWVVPcGhpTEk5b0hsSE1FbUhMOFRTcU9Oa3B2VjliX1hHbGU2UlQ3SFBWQ1gxVVlreF8wUVNR?oc=5)
+
+---
 
 ### [心臓発作や脳卒中が発生する数日前に予測：Before Health IntelligenceのAI技術を評価する「PREDICT-HS」 - ACROFAN Japan](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CZ3ppdkhRSmNRNkJYRGF3OUFvemxtTTk5c1dvZlFDQS1RbXdGNlpkYS1WNWlNWl9OMXFha18xd0xjWlRHUEotelpCYjVaaEJSOGhGSVZqNElUa0E?oc=5)
 
@@ -57,6 +67,16 @@ last_modified_at: 2026-12-15
 <span class="news-basis">対応：「動悸」→ 既存の適応症</span>
 
 出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/be8c55677fc90cffa00d5c89e78d2826d709bd7a?source=rss)
+
+---
+
+### [内臓肥満がなくても、睡眠中の間欠的低酸素状態がメタボリックシンドローム罹患リスクと関連｜ニュース＆イベント](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVMFhlbzVLQ05TS0RqbHJ6NHBEU3NGeE1BMERuOWRGQWJKQ2pCRmVScEJLZ2dxS2g2Rk01emVlVGJqZnBCSVU2b3A5SVl1QnlObEpleQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">心筋梗塞</span>
+
+<span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
+
+出典: [順天堂大学](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVMFhlbzVLQ05TS0RqbHJ6NHBEU3NGeE1BMERuOWRGQWJKQ2pCRmVScEJLZ2dxS2g2Rk01emVlVGJqZnBCSVU2b3A5SVl1QnlObEpleQ?oc=5)
 
 ---
 

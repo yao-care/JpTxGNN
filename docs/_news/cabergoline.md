@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Cabergoline に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/cabergoline/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Cabergoline 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Cabergoline に関するニュースは？">
-<strong>Cabergoline</strong> には現在 <strong>20 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
+<strong>Cabergoline</strong> には現在 <strong>21 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2026-12-15
 <p><a href="{{ '/drugs/cabergoline/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（20 件）
+## 関連ニュース（21 件）
+
+### [週に一度歌うことでパーキンソン病患者の顔の柔軟性が改善される可能性、新しい研究が示唆](https://news.google.com/rss/articles/CBMiPEFVX3lxTE9kS1hDclRERExVNEZqS1VHVlk5Y1R0cmNkZmQzRHdOZ0UyTjdualBfRG1IbWJTbGZXd2VQRw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">パーキンソン病</span>
+
+<span class="news-basis">対応：「パーキンソン病」→ 既存の適応症</span>
+
+出典: [amass](https://news.google.com/rss/articles/CBMiPEFVX3lxTE9kS1hDclRERExVNEZqS1VHVlk5Y1R0cmNkZmQzRHdOZ0UyTjdualBfRG1IbWJTbGZXd2VQRw?oc=5)
+
+---
 
 ### [緑内障で通院が続く70歳以上、外来の年間上限は21万6000円。高額療養費はどこで効く？70〜74歳は医療費が年108万円を超えたとき（LIMO）](https://news.google.com/rss/articles/CBMif0FVX3lxTE0yeDhnQk1HX3d3ZU9wS1hVLWdXTVBiRkJhRks4QVEtdEVUUDNIMkMtMGRKcUZtWkZZU2k5dGRTYXpVc2Ruck92cW1KMUZkZG56YVVwcVotT0Jnd3lPaVpuczlJamRmRGxDQTEzR1ZHWjJVRXY0eThzbG1EWjZGUmM?oc=5)
 

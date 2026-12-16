@@ -3,9 +3,9 @@ layout: default
 title: "アルツハイマー病 (Alzheimer disease) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "アルツハイマー病 (Alzheimer disease) に関する健康ニュース。ニュース 17 件、関連医薬品 1 件。"
+description: "アルツハイマー病 (Alzheimer disease) に関する健康ニュース。ニュース 18 件、関連医薬品 1 件。"
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # アルツハイマー病 (Alzheimer disease) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="アルツハイマー病 (Alzheimer disease) に関するニュースは？">
-<strong>アルツハイマー病 (Alzheimer disease)</strong> には現在 <strong>17 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>アルツハイマー病 (Alzheimer disease)</strong> には現在 <strong>18 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 関連ニュース（17 件）
+## 関連ニュース（18 件）
+
+### [熱中症の高齢者、後にアルツハイマー病と診断される傾向 京大など調査(Science Portal)](https://news.yahoo.co.jp/articles/1e564364a77a400ccf1b54d31c2a049d7cd3bf74?source=rss)
+
+2026-12-16
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/1e564364a77a400ccf1b54d31c2a049d7cd3bf74?source=rss)
+
+---
+
+### [SGLT2阻害薬がアルツハイマー病の脳環境を改善する分子機序を解明－長寿研ほか](https://news.google.com/rss/articles/CBMivwFBVV95cUxPalVrdDVFN0poMVpoQk5OQjdVUnRhYnJrSjhUMzQzWkNYX0RUdzM5RjdUVkp2MldUR2o4SWlmU0N5RkZ4NUVXNm54bVRIRmhfX001LVJoRkd2a29HSTcyam5sMjZzQ1hhS2R6eUZUOXVDaWtzY0x4bGFldWtDTmFycW5JSGJGdkc2b2ZoWTBqdDRpX0FMdjZlNzhnWmVNMXU0Yi10bzIyY3NJZGgxbU9tX2hzTGJBS2Y2WHREcDNMRQ?oc=5)
+
+2026-12-16
+
+出典: [QLifePro](https://news.google.com/rss/articles/CBMivwFBVV95cUxPalVrdDVFN0poMVpoQk5OQjdVUnRhYnJrSjhUMzQzWkNYX0RUdzM5RjdUVkp2MldUR2o4SWlmU0N5RkZ4NUVXNm54bVRIRmhfX001LVJoRkd2a29HSTcyam5sMjZzQ1hhS2R6eUZUOXVDaWtzY0x4bGFldWtDTmFycW5JSGJGdkc2b2ZoWTBqdDRpX0FMdjZlNzhnWmVNMXU0Yi10bzIyY3NJZGgxbU9tX2hzTGJBS2Y2WHREcDNMRQ?oc=5)
+
+---
 
 ### [AI監査により、アルツハイマー病研究グループ上位200のうち17グループで、100ドル未満の画像再利用が判明](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeHV1aXl3ZW8tdnpQRjVfQUZZNmpDajdmY3h4SmhGbnprNXpoYUlnbW1yS3NhS0dfS1V5RktjcEk5dnNfeWFUX2dmalZoYlBzcDZBZzFZNDVXYjdMYnhWSHNXRmdoNGFwQjZvZUY0bUFyM2I1YjVsaHVQMkp1dDQ5Q2d5RnJTczl4a3JsSUk1NlBBM2hpeVczblZtakJibldyZzVyUXZjVkhSUWVpTVNmZVlYTEx0VGZ2SDhOTlBPdVQ0MFdpQUtrQVFPSkhGZ2FYN1hyWFdTdkZ6ZlRSeXFqcmlR?oc=5)
 
@@ -157,14 +173,6 @@ last_modified_at: 2026-12-13
 2026-11-24
 
 出典: [Mezha.net](https://news.google.com/rss/articles/CBMijwFBVV95cUxNZWNMV3F3eFV5aHIweTRnLXVua3d3ejJGOEtsTjZfRG5IZnNwYzZLaWpCMXRGcU9tN3lJTzFlY2lQelB2UGwtUHJrMnlQVk1LTVF5eEdSSDZHUXFsNEU2dzN4Mm40SmFta2h6MjdpcTBXOGhpQkFuQng0bHZZS2dUdFplLWhtTEQtUHZscE8tbw?oc=5)
-
----
-
-### [大きないびきや夜間の呼吸停止は、アルツハイマー病患者にとって危険な兆候である。](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUTR1MVlwQm9Tb3IybGtsUVBHQ1M0bXhHcXF4QTRGVGczQ3NLaEJqX3Y1SmFrN0poMmxmYTBUcEtTS2JkR05TN2JUOGtpVWd2M0UxNHFoUlBTWjZiX3dPcTJHRUo2QllpVXctcG9YV3ZRdXFHWGtXQXM3RkpHbHBqMWFHSi1BdU5hSnRSaGl6dW9UMWVkdHBWWEVTQXM5bkFBcTBj?oc=5)
-
-2026-11-16
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUTR1MVlwQm9Tb3IybGtsUVBHQ1M0bXhHcXF4QTRGVGczQ3NLaEJqX3Y1SmFrN0poMmxmYTBUcEtTS2JkR05TN2JUOGtpVWd2M0UxNHFoUlBTWjZiX3dPcTJHRUo2QllpVXctcG9YV3ZRdXFHWGtXQXM3RkpHbHBqMWFHSi1BdU5hSnRSaGl6dW9UMWVkdHBWWEVTQXM5bkFBcTBj?oc=5)
 
 ---
 

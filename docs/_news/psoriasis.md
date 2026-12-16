@@ -3,9 +3,9 @@ layout: default
 title: "乾癬 (psoriasis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "乾癬 (psoriasis) に関する健康ニュース。ニュース 2 件、関連医薬品 5 件。"
+description: "乾癬 (psoriasis) に関する健康ニュース。ニュース 3 件、関連医薬品 5 件。"
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-16
 ---
 
 # 乾癬 (psoriasis) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="乾癬 (psoriasis) に関するニュースは？">
-<strong>乾癬 (psoriasis)</strong> には現在 <strong>2 件</strong>の関連ニュースと 5 件の関連医薬品があります。
+<strong>乾癬 (psoriasis)</strong> には現在 <strong>3 件</strong>の関連ニュースと 5 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 関連ニュース（2 件）
+## 関連ニュース（3 件）
+
+### [日本乾癬性疾患協会が小児向け啓発冊子を制作し世界乾癬デーに無料公開へ - Dellows News](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9WckdEblBldkF4bm52bTJsX2ZOYVR3TnpsaXg0RHFrYUFJRTF2YmVsanM1UUR3ZERtM2M4ekJoRmtNRk8zUDFOT1YxOHNCMV96UHg5M0wwMnlJeGpvVUE?oc=5)
+
+2026-12-14
+
+出典: [Dellows News](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9WckdEblBldkF4bm52bTJsX2ZOYVR3TnpsaXg0RHFrYUFJRTF2YmVsanM1UUR3ZERtM2M4ekJoRmtNRk8zUDFOT1YxOHNCMV96UHg5M0wwMnlJeGpvVUE?oc=5)
+
+---
 
 ### [乾癬性関節炎がテーマ｜患者・家族向け無料オンライン講演会「第2回インスパイアセミナー」を2027年2月27日（土）に開催 - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE5SQ2lkVlFOdld3amxrNnZDd1B5VnJBMkYyYjRYMS13bThONTRsRU42VlJxenFtSGtZdVNMbjNRcEhzWFFkbEl4V1RvdlZUVEtUeWJvOTZ3SVRmeW5tSVcxdzRVUXpqS2dUbUE?oc=5)
 

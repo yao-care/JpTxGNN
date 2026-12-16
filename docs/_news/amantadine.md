@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Amantadine に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/amantadine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Amantadine 関連ニュース
@@ -37,6 +37,36 @@ last_modified_at: 2026-12-15
 </div>
 
 ## 関連ニュース（50 件）
+
+### [小児におけるA型インフルエンザの重篤な合併症に注意してください。](https://news.google.com/rss/articles/CBMifkFVX3lxTE14R05SNmJqZTcwMjhjaU5BNGM5V3hIb2dPTldnN1RXNktmbkl6VS1qY0RadXQzdGdWb1diSmhhR0pXWEpxd2NNNTA5cmJXdHhWdzZMUzM5aWtVREdkVThteEhzT1FURGxaMDdYVkpsX2lEQ1NDRTBmZlNQTUtaUQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE14R05SNmJqZTcwMjhjaU5BNGM5V3hIb2dPTldnN1RXNktmbkl6VS1qY0RadXQzdGdWb1diSmhhR0pXWEpxd2NNNTA5cmJXdHhWdzZMUzM5aWtVREdkVThteEhzT1FURGxaMDdYVkpsX2lEQ1NDRTBmZlNQTUtaUQ?oc=5)
+
+---
+
+### [週に一度歌うことでパーキンソン病患者の顔の柔軟性が改善される可能性、新しい研究が示唆](https://news.google.com/rss/articles/CBMiPEFVX3lxTE9kS1hDclRERExVNEZqS1VHVlk5Y1R0cmNkZmQzRHdOZ0UyTjdualBfRG1IbWJTbGZXd2VQRw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">パーキンソン病</span>
+
+<span class="news-basis">対応：「パーキンソン病」→ 既存の適応症</span>
+
+出典: [amass](https://news.google.com/rss/articles/CBMiPEFVX3lxTE9kS1hDclRERExVNEZqS1VHVlk5Y1R0cmNkZmQzRHdOZ0UyTjdualBfRG1IbWJTbGZXd2VQRw?oc=5)
+
+---
+
+### [感染症に負けないカラダとココロ＝日常ケア編　ノロウイルス、冬季に流行も｜四国新聞WEB朝刊](https://news.google.com/rss/articles/CBMid0FVX3lxTE5YMmVSQXhSaTZSUnVFSzltRElwZjIyMlc5ZWF6WFEtQzd1VmhTeGtVYjFYa2V0MTFFUnA2QjJhejdxcWE2M3E0eWhseS1WeDFJS0pGSFQyRnJZU0RhRTlpUVJ0M1JmeDhYM1NTZnVXSnRVdk9hNlFV0gF8QVVfeXFMTmNaMnNQMWIwOE1CZ0dBTGhRQjVleWpBSUtTVEk1N0lfcndjM3YzekFXVVlnMVppeDhrX2FfQWYwOXNiTkVjT1c1VUVZT3JaM2JuSEVDZkNNanVmMzlrLXVZQ0hZTG5FWU5JNEhENDZMd0o0ZXhkYlNSdk1mMQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [四国新聞](https://news.google.com/rss/articles/CBMid0FVX3lxTE5YMmVSQXhSaTZSUnVFSzltRElwZjIyMlc5ZWF6WFEtQzd1VmhTeGtVYjFYa2V0MTFFUnA2QjJhejdxcWE2M3E0eWhseS1WeDFJS0pGSFQyRnJZU0RhRTlpUVJ0M1JmeDhYM1NTZnVXSnRVdk9hNlFV0gF8QVVfeXFMTmNaMnNQMWIwOE1CZ0dBTGhRQjVleWpBSUtTVEk1N0lfcndjM3YzekFXVVlnMVppeDhrX2FfQWYwOXNiTkVjT1c1VUVZT3JaM2JuSEVDZkNNanVmMzlrLXVZQ0hZTG5FWU5JNEhENDZMd0o0ZXhkYlNSdk1mMQ?oc=5)
+
+---
 
 ### [【ヤフコメで話題】「鳥インフルエンザ対策にダチョウ抗体研究への期待」「全数殺処分の現状に疑問や葛藤」 - 鳥インフルエンザと家畜産業の課題](https://news.google.com/rss/articles/CBMif0FVX3lxTFBSSWhnMkgwTG1FTjdIRnkzbXEtY3hHRnBPbmFqSmdVcG1iSTVURVNmUTg2ZVFJeUhoUlZPRFdFbDZSUVI0aFVCczZrb0ZOZUEwNUlHNFphdVctb3kwQ2NmdVNPN1ZFYXJWWF93ZVJXZlJVWXNiUjlWcnVMNEVhUDQ?oc=5)
 
@@ -505,36 +535,6 @@ last_modified_at: 2026-12-15
 <span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
 
 出典: [Laodong.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNNFVfaFgwOG5FRm1jTTNkdWlpc2kxSU1UX1FqUWlRZEo3cGlkMDA3LWltTnZqVGRxVXJaek1ER2xFRW5uTGVENHFMRHg0clhuaW1MaUo4ME1GT0xkWTFlWG1lZ3hGblI1SW42Qm8xZWRwSjEyLWpXWXFvbEZWdVZHb29ZWGlsdE42WnBLNXNHbGxrR0FEZFVaa3BWWnRlaTdTLUxqUQ?oc=5)
-
----
-
-### [コロナ後遺症と筋痛性脳脊髄炎、慢性上咽頭炎の関係は？](https://news.google.com/rss/articles/CBMilgFBVV95cUxQQzEtd2FXS1BlSGtzRlZ0VzlmWUlkNGVwZDItckxnMXBhNXdTREhZZ0hBczJMN2tmUl9XSE9uN2h0V3Q4d1hOTG1YMXYxNU9seldVZ2lqMUtNTHcydGp0S1A5Y3pVa3k5aUVGWTBlRll0TmsyLXUtU3JqWXI2MEtJb3h3ZzE5ZWdBTENWakpCdEFUbWhxT0E?oc=5)
-
-2026-12-03 <span class="news-indication-tag">脊髄炎</span> <span class="news-indication-tag">咽頭炎</span>
-
-<span class="news-basis">対応：「脊髄炎」→ 予測適応症「脊髄炎 (myelitis)」（L5）</span>
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxQQzEtd2FXS1BlSGtzRlZ0VzlmWUlkNGVwZDItckxnMXBhNXdTREhZZ0hBczJMN2tmUl9XSE9uN2h0V3Q4d1hOTG1YMXYxNU9seldVZ2lqMUtNTHcydGp0S1A5Y3pVa3k5aUVGWTBlRll0TmsyLXUtU3JqWXI2MEtJb3h3ZzE5ZWdBTENWakpCdEFUbWhxT0E?oc=5)
-
----
-
-### [【感染者数発表】インフルエンザ883人 再び「注意報レベル」に　ほか感染性胃腸炎など（11月23日〜11月29日）](https://news.google.com/rss/articles/CBMib0FVX3lxTFA5dkM2UzY3NWhyS3o3U0FKUzBBR1JYVGhGMW1KeUpBTk9JNnVpN0lOUzVpWmgteC1HNEIzQ2ctRFM3dHZ3cXYxY1J4anlSaDJhNHVwMjlPelVDWjJocEFfbEdGYXZGMU1VY2ZLWnFYVdIBdEFVX3lxTE9LTHF2ODFkcHJ5UnpRTjF4YWZKOGYxd0liazlLRE91MjgwQWtueTA4c2hOem84b0c1RHJPblk5TFQwN3V3V2FTTHJadnh1LWpVWUFfd2VlZUpYMFlWZW1jcnI5MC1IdklDVUZkZy1uVl9FR3FX?oc=5)
-
-2026-12-03 <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMib0FVX3lxTFA5dkM2UzY3NWhyS3o3U0FKUzBBR1JYVGhGMW1KeUpBTk9JNnVpN0lOUzVpWmgteC1HNEIzQ2ctRFM3dHZ3cXYxY1J4anlSaDJhNHVwMjlPelVDWjJocEFfbEdGYXZGMU1VY2ZLWnFYVdIBdEFVX3lxTE9LTHF2ODFkcHJ5UnpRTjF4YWZKOGYxd0liazlLRE91MjgwQWtueTA4c2hOem84b0c1RHJPblk5TFQwN3V3V2FTTHJadnh1LWpVWUFfd2VlZUpYMFlWZW1jcnI5MC1IdklDVUZkZy1uVl9FR3FX?oc=5)
-
----
-
-### [【感染者数発表】インフルエンザ883人 再び「注意報レベル」に ほか感染性胃腸炎など（11月23日〜11月29日）（RKK熊本放送）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9FeXlZaWpTRWNybG5INHlNbUVGQ1R4WVIxYnc5N19hMEJBMUpTMHRvbnpyOEVrWm9EeEI1ZkJBU0pLYlF4UTVlYXlQcExQWXJrZTRNWUVON0NvWm5oNFRjODMxbnJZalFrZ2J3cFgyLUxrN3pSNEt5WWdMNjA3ZlU?oc=5)
-
-2026-12-03 <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9FeXlZaWpTRWNybG5INHlNbUVGQ1R4WVIxYnc5N19hMEJBMUpTMHRvbnpyOEVrWm9EeEI1ZkJBU0pLYlF4UTVlYXlQcExQWXJrZTRNWUVON0NvWm5oNFRjODMxbnJZalFrZ2J3cFgyLUxrN3pSNEt5WWdMNjA3ZlU?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMidEFVX3lxTE9LTHF2ODFkcHJ5UnpRTjF4YWZKOGYxd0liazlLRE91MjgwQWtueTA4c2hOem84b0c1RHJPblk5TFQwN3V3V2FTTHJadnh1LWpVWUFfd2VlZUpYMFlWZW1jcnI5MC1IdklDVUZkZy1uVl9FR3FX0gF0QVVfeXFMT0tMcXY4MWRwcnlSelFOMXhhZko4ZjF3SWJrOUtET3UyODBBa255MDhzaE56bzhvRzVEck9uWTlMVDA3dXdXYVNMclp2eHUtalVZQV93ZWVlSlgwWVZlbWNycjkwLUh2SUNVRmRnLW5WX0VHcVc?oc=5)
 
 ---
 

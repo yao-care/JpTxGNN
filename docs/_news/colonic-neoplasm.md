@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "大腸がん (colonic neoplasm) に関する健康ニュース。ニュース 50 件、関連医薬品 2 件。"
 permalink: /news/colonic-neoplasm/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # 大腸がん (colonic neoplasm) 関連ニュース
@@ -32,6 +32,14 @@ last_modified_at: 2026-12-15
 </div>
 
 ## 関連ニュース（50 件）
+
+### [日本人の大腸がんの約半数に残る、腸内細菌が付けた「傷跡」とは【時流◆特定の腸内細菌が大腸がんを引き起こす】](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GWWZSWUZ6NkV2dXhER1hXOElLMkdfa3JjSG5pdVU2eEpUQXJBbXpmMWRjZzVRS1A0ZDlXWkxFWjRVRVRmcFBmUE55SUdDbUpfOFE?oc=5)
+
+2026-12-15
+
+出典: [m3.com](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GWWZSWUZ6NkV2dXhER1hXOElLMkdfa3JjSG5pdVU2eEpUQXJBbXpmMWRjZzVRS1A0ZDlXWkxFWjRVRVRmcFBmUE55SUdDbUpfOFE?oc=5)
+
+---
 
 ### [「腸活」と「大腸がん予防」は別もの。食生活を見直すための“無理なく続く習慣”3つ (2026年12月15日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oMFlPWDdwb0pKWmpiSklDMDRFUkN4QVZiTVRRYnNvZzlPNk5sUUpsUHRTcTJhWUZ5cFM2TTZuNHNCMFB0TTFHNHU3V1NLMUJfZ1FLdVpMNjcyWXg2LWc?oc=5)
 
@@ -422,14 +430,6 @@ last_modified_at: 2026-12-15
 2026-12-03
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9NOG9tOVZKbFB4WFlFWm8xVUdNXzdGZGc5MFFHU3V3UXNhSXZEd19YMGhLcTdxTDk5aUVXRllkdkdxcEhHOUROZE1MVVhaYlQ5UlVndnV3X3VhQTZyUFBBaUtBZWZtQlhxZGo1TGNFS2lSMDVXZXJXbUFfU3MtWUk?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNYUhqYUN3MmgyanhsUUt4Y09VRjF3cDVzM0U2WFRDcElOMktXUl9HSF9vQXFKb2FCYWdhZVF0WUVPVHVITHRxQ0JpS0xkTERGc0lsM1JkTUFaVDFDbmRoSzlUdUlRVm1MVjhuTnA2OU9oNHowbUZrQVpxWENxcTRGWDhBb3FEVjFCRHEzZ1Zn?oc=5)
-
----
-
-### [ウインナーを1日2本増やすと…「大腸がん」リスク18％上昇？ 加工肉＆赤肉が招く危険なメカニズム【医師が解説】](https://news.google.com/rss/articles/CBMidkFVX3lxTE90SDBXb0JSaHdSYzRJZTIxYVdGZEl1ckJpMGY2WTRwT25aUzhSNVFDdUtnS2ZMS1FETkNKcUZ5cmdRS0JOc0RxeDFmYUMwdkdrRXpIQjEtWXNpTVlvY3R2MWh1a29ZYXl1RkdET0U2Y0ZwQU1qTGc?oc=5)
-
-2026-12-02
-
-出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMidkFVX3lxTE90SDBXb0JSaHdSYzRJZTIxYVdGZEl1ckJpMGY2WTRwT25aUzhSNVFDdUtnS2ZMS1FETkNKcUZ5cmdRS0JOc0RxeDFmYUMwdkdrRXpIQjEtWXNpTVlvY3R2MWh1a29ZYXl1RkdET0U2Y0ZwQU1qTGc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Clindamycin に関する健康ニュース。予測適応症 6 件。"
 permalink: /news/clindamycin/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Clindamycin 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Clindamycin に関するニュースは？">
-<strong>Clindamycin</strong> には現在 <strong>20 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
+<strong>Clindamycin</strong> には現在 <strong>19 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-15
 <p><a href="{{ '/drugs/clindamycin/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（20 件）
+## 関連ニュース（19 件）
 
 ### [流行性角結膜炎治療の世界市場（2026年～2032年）、市場規模（外用、内服）・分析レポートを発表](https://news.google.com/rss/articles/CBMiT0FVX3lxTE94NHhTaVdlM1hMR0xMcmxFMlgtZnllM3BvamtYT08wMW5aVGJtQTBwRXo5Qm5QSVBTdDMyd2FWWlVsYmhjcTRzWlVZVm9kYkk?oc=5)
 
@@ -227,16 +227,6 @@ last_modified_at: 2026-12-15
 <span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
 
 出典: [厚生労働省](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfMHhDRXhOSU1ZTmxjdGl6ai1rT0ZGdWhJejBLbHRtWTd5UWlzdkJmVFF6MXFFWXZoU1pCNXR1eW52YmpINk11OVRyRi1oR25XREQ4ejEtT3Y?oc=5)
-
----
-
-### [コロナで入院きっかけに「寝たきり」も 冬に流行、高齢者は高リスク](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yTndUMHBTWDFuVm5IRjltenhJaENrNVdHSDU1ZF9qMFloWU5SS1ZHMVNybDFVcHVyQ0FCUWtvTENocTIwRlptMktzaXVmZ0dUaFFqeXA3aTFKZw?oc=5)
-
-2026-11-16 <span class="news-indication-tag">肺炎</span>
-
-<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
-
-出典: [北海道新聞デジタル](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yTndUMHBTWDFuVm5IRjltenhJaENrNVdHSDU1ZF9qMFloWU5SS1ZHMVNybDFVcHVyQ0FCUWtvTENocTIwRlptMktzaXVmZ0dUaFFqeXA3aTFKZw?oc=5)
 
 ---
 

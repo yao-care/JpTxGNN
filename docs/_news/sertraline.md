@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ジェイゾロフトＯＤ錠１００ｍｇ（選） に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/sertraline/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # ジェイゾロフトＯＤ錠１００ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="ジェイゾロフトＯＤ錠１００ｍｇ（選） に関するニュースは？">
-<strong>ジェイゾロフトＯＤ錠１００ｍｇ（選）</strong> には現在 <strong>16 件</strong>の関連ニュースがあり、予測適応症は 7 件です。
+<strong>ジェイゾロフトＯＤ錠１００ｍｇ（選）</strong> には現在 <strong>17 件</strong>の関連ニュースがあり、予測適応症は 7 件です。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/sertraline/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（16 件）
+## 関連ニュース（17 件）
+
+### [精神科外来患者研究「PRADO Study」の研究成果が国際学術誌に掲載 全般不安症（GAD）患者、生活に重い負担がありながら十分に診断されていない可能性 - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTFBzeWtIRkRJSUFiTHUxRk1hd1hnTFlWamEycGstSVNfOVMzVDBLZjhIOHFIbmlyYVNqeC1VcWFwUy10UlhvT2VTQk12dUc2NUNhb3FSX2RSSVF1c0NkNXh2akxLSnY5US0yV0E?oc=5)
+
+2026-12-15 <span class="news-indication-tag">不安症</span>
+
+<span class="news-basis">対応：「不安症」→ 既存の適応症</span>
+
+出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTFBzeWtIRkRJSUFiTHUxRk1hd1hnTFlWamEycGstSVNfOVMzVDBLZjhIOHFIbmlyYVNqeC1VcWFwUy10UlhvT2VTQk12dUc2NUNhb3FSX2RSSVF1c0NkNXh2akxLSnY5US0yV0E?oc=5)
+
+---
 
 ### [「体の中に時限爆弾が」河本準一が明かす3度め「膵炎」からの復帰…パニック障害、うつ病でも「光は見えている」未来日記を書かなくなった理由とは](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MVG1kYlJjMW9SM3A3TWVTVW4tQ1lCN19JX0RTamU2dWJsQmZCMHdKendvT1o1N28tX29yR1JnZ3czYjdOZzBFSVBVZHpoSE5sX0lZbVQtcDBjQnZhUHlOQ2lPaFQ?oc=5)
 

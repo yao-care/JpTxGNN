@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Topotecan に関する健康ニュース。予測適応症 2 件。"
 permalink: /news/topotecan/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Topotecan 関連ニュース
@@ -36,6 +36,36 @@ last_modified_at: 2026-12-15
 
 ## 関連ニュース（50 件）
 
+### [KISEKI試験の結果に基づきタグリッソの添付文書が改訂、T790M変異陰性の進行再発非小細胞肺がんに新たな治療選択肢](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1rQWxLV21jT1pfWHUwaXFRTHdEVU5lNHdLOUxURzMyZXZvMG9KR3NOWGJ0UDE4SmxsZ1hhbGRxUGZnT3hpTkUtVQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">非小細胞肺がん</span>
+
+<span class="news-basis">対応：「非小細胞肺がん」→ 既存の適応症</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1rQWxLV21jT1pfWHUwaXFRTHdEVU5lNHdLOUxURzMyZXZvMG9KR3NOWGJ0UDE4SmxsZ1hhbGRxUGZnT3hpTkUtVQ?oc=5)
+
+---
+
+### [非小細胞肺がん治療薬「タグリッソ」 医師主導治験結果でEGFR T790M変異陰性非小細胞肺がん治療に関連する添付文書改訂 アストラゼネカ](https://news.google.com/rss/articles/CBMi2gJBVV95cUxNay1wRjlFRjdDY2JjWXVCaEpKWE1Tak52TFdIQmEtZFFuaS1qcnNma3BBd0JPOTZWNlNOOHpnakI2aEJoTWpadXdZcjgtRUpxLVBaUXpSVmVCQjVTVFIzSUV5a2g1b09NT3lUS0prd2NyWWJ3V25VYWlKSzczNzNfeXBvOHVHT25CN2NhNVJ6QW9VelFFSWVmSkw0eGhPVV9wbnJzUkhhUEJDbVh2ZkluR0gyXzNSMXBOMi16MjJhbTJwcmZlVGVuejlJcHBab0ZmLXl3Wmd5b1JDUURJRXNybm9sNER1c0Q3Y2E1cnUtWUhzRlNwMkZ3ZXFjVEtjMF84ZzluSkRpTDVTS3J0R0hhWXZ4dWdhVER1Zm9RXzl3MFd2OGpTNENqWWZhaTAxQU5Vcjh5a2F0aDdhNUlsYWRGYkU5a2hIYW9Sc1UtWXE5UXJoY196eWl0TlN3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">非小細胞肺がん</span>
+
+<span class="news-basis">対応：「非小細胞肺がん」→ 既存の適応症</span>
+
+出典: [医薬通信社](https://news.google.com/rss/articles/CBMi2gJBVV95cUxNay1wRjlFRjdDY2JjWXVCaEpKWE1Tak52TFdIQmEtZFFuaS1qcnNma3BBd0JPOTZWNlNOOHpnakI2aEJoTWpadXdZcjgtRUpxLVBaUXpSVmVCQjVTVFIzSUV5a2g1b09NT3lUS0prd2NyWWJ3V25VYWlKSzczNzNfeXBvOHVHT25CN2NhNVJ6QW9VelFFSWVmSkw0eGhPVV9wbnJzUkhhUEJDbVh2ZkluR0gyXzNSMXBOMi16MjJhbTJwcmZlVGVuejlJcHBab0ZmLXl3Wmd5b1JDUURJRXNybm9sNER1c0Q3Y2E1cnUtWUhzRlNwMkZ3ZXFjVEtjMF84ZzluSkRpTDVTS3J0R0hhWXZ4dWdhVER1Zm9RXzl3MFd2OGpTNENqWWZhaTAxQU5Vcjh5a2F0aDdhNUlsYWRGYkU5a2hIYW9Sc1UtWXE5UXJoY196eWl0TlN3?oc=5)
+
+---
+
+### [「乳がん」の手術と同時に乳房を再建できる？再建の“2つのタイミング”と選び方 (2026年12月16日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5WkZJNUx0UU50R0J1SEV2aWloeXFPQVVQMW8yLTFZbE5NNTFCbmRmZXV3bHRTM05lLWFYMm1nSThKd1U5eVctNmFVbDhIcG9LbWdXZy1MMlZ5VmR3cEE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 予測適応症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5WkZJNUx0UU50R0J1SEV2aWloeXFPQVVQMW8yLTFZbE5NNTFCbmRmZXV3bHRTM05lLWFYMm1nSThKd1U5eVctNmFVbDhIcG9LbWdXZy1MMlZ5VmR3cEE?oc=5)
+
+---
+
 ### [バクマイ病院の腫瘍科部長は、肺がん検診を受けるべき5つのグループの人々を列挙した。](https://news.google.com/rss/articles/CBMirwFBVV95cUxQS2tnOXZvalQ4VG5uOU9tVjQ3bm1rSmJzNm1rME9fWTAyMGhHb0JDRWNFaHUzNTVGLUp0bDJDYXpSdlZ2a2p6UTF6dzUyMFJGU1ZlVlp2WkVNWml0RG5QUXQzRlcyclZEdW94V3NzWnNSZm1SaXZCV05ISWs4S1ROc0pxY3FkUkkyLXJpeG4xR2RsUnQxMGlZd0J2cFYxMkM2UEZDS1hGMjBRQnNLY0s4?oc=5)
 
 2026-12-15 <span class="news-indication-tag">肺がん</span>
@@ -43,6 +73,16 @@ last_modified_at: 2026-12-15
 <span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxQS2tnOXZvalQ4VG5uOU9tVjQ3bm1rSmJzNm1rME9fWTAyMGhHb0JDRWNFaHUzNTVGLUp0bDJDYXpSdlZ2a2p6UTF6dzUyMFJGU1ZlVlp2WkVNWml0RG5QUXQzRlcyclZEdW94V3NzWnNSZm1SaXZCV05ISWs4S1ROc0pxY3FkUkkyLXJpeG4xR2RsUnQxMGlZd0J2cFYxMkM2UEZDS1hGMjBRQnNLY0s4?oc=5)
+
+---
+
+### [チロシンキナーゼ阻害剤「ゾンゲルチニブ」 進行性非小細胞肺がん治療P1b試験で好結果 ベーリンガーインゲルハイム](https://news.google.com/rss/articles/CBMi2gJBVV95cUxPc1ZxZEk3dGNZQ2dhZDFxS2kzOTRTV1VULWQwZGMyTGVEaXJwRnVBQjYwUlYzRUJPM1cwdVRoNTlheGhQa2RqaWQtMXFLRS1tRXBWdmRvRHduUTJ4MEhickE4LVhaZmJxS3JrTzVaODREbnYyM2JrZXBEa1Vobi1aUjA3eGxDRnR6SnlfczM5Mlk0bGJpYkU5RmdGeVl0MlZ1enhaQm84NzRxOXZxZXBxQ0VHeE9DV1lwczVEV1NXendXSU1pZzFRdTdETzliMTNMaUpDcjlreS0zZFkyQnFRZ0U3cVRDZGpsbjRZbWpOSVVnSnd0ZFBwazFWU2d6elBzRTBhS0RtX2haVjFEVEVnMVBUWGFrOVpYck9CVDBFeHAzTzA1VWx4UndxYm54T2JTdmsyT3hIZ3l4UW11d3UyRUp1dDlHRzlFTkJWUW5uWnFGZ0RfbEdITUZR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">非小細胞肺がん</span>
+
+<span class="news-basis">対応：「非小細胞肺がん」→ 既存の適応症</span>
+
+出典: [医薬通信社](https://news.google.com/rss/articles/CBMi2gJBVV95cUxPc1ZxZEk3dGNZQ2dhZDFxS2kzOTRTV1VULWQwZGMyTGVEaXJwRnVBQjYwUlYzRUJPM1cwdVRoNTlheGhQa2RqaWQtMXFLRS1tRXBWdmRvRHduUTJ4MEhickE4LVhaZmJxS3JrTzVaODREbnYyM2JrZXBEa1Vobi1aUjA3eGxDRnR6SnlfczM5Mlk0bGJpYkU5RmdGeVl0MlZ1enhaQm84NzRxOXZxZXBxQ0VHeE9DV1lwczVEV1NXendXSU1pZzFRdTdETzliMTNMaUpDcjlreS0zZFkyQnFRZ0U3cVRDZGpsbjRZbWpOSVVnSnd0ZFBwazFWU2d6elBzRTBhS0RtX2haVjFEVEVnMVBUWGFrOVpYck9CVDBFeHAzTzA1VWx4UndxYm54T2JTdmsyT3hIZ3l4UW11d3UyRUp1dDlHRzlFTkJWUW5uWnFGZ0RfbEdITUZR?oc=5)
 
 ---
 
@@ -246,6 +286,16 @@ last_modified_at: 2026-12-15
 
 ---
 
+### [再発小細胞肺がんに対するルルビネクテジン単剤およびイリノテカン併用、治験医師選択の化学療法と比べて全生存期間を改善せず](https://news.google.com/rss/articles/CBMiSEFVX3lxTE03T216N1pIN0JuWjQ0UENucVlNdzI1SC1nYWVwb2xlZFpNS0RSdGVCTlI3azhyb0NkdWZOSThScXhsTkVJdUlSTw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">小細胞肺がん</span>
+
+<span class="news-basis">対応：「小細胞肺がん」→ 既存の適応症</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiSEFVX3lxTE03T216N1pIN0JuWjQ0UENucVlNdzI1SC1nYWVwb2xlZFpNS0RSdGVCTlI3azhyb0NkdWZOSThScXhsTkVJdUlSTw?oc=5)
+
+---
+
 ### [HR陽性HER2陰性早期乳癌に対するWGSベースctDNA測定では臨床的再発の2年前にctDNAを検出【SABCS 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUnZrbGJBa1JBYzdxR1g1WUszV0pvZnI4VFBYbWNFbVNURjI2cnhkM2J5Wmw4NGZfRzVMZ1ZIeWZGOWo5Sl9MUDZZZGVaTFlwY3ZrZzlOSUFDZ25lc0Vva1NhbXVmX1d2SlVTZXRBakJZSFI5azFob1N1cmJvMUpVMk1fUHlPcGcy?oc=5)
 
 2026-12-13 <span class="news-indication-tag">乳癌</span>
@@ -293,6 +343,16 @@ last_modified_at: 2026-12-15
 <span class="news-basis">対応：「乳癌」→ 予測適応症「女性乳癌 (female breast carcinoma)」（L5）</span>
 
 出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSkJEYnVpQVkyMjI5YVhPdS1CMXI4dHVvRnJDNDN3NVVwSTBqcDJsMGt3UWpJWHJZZWpUdHJXUFNUdFktVlRwVXgweG43UWRlN0QyOWJHM2RlcVBMY0VYWk1sZnhBT1hlOHJFTjFLMkJMX3V2NElPQXhpR2tLeWJ5ZnJfNGlobHBz?oc=5)
+
+---
+
+### [エーザイの経口抗がん剤「タレトレクチニブ」、英国でROS1陽性肺がんに販売承認](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1sTjI2cUM0QzRPdDREejNnQXMybWxOaFVvLUpvZnlsZEpHd2xMLUdjR1h0cS1melB3NTN6NXpMRWp6Qm43S3Z6Qk5YR1JINWxxbXU2OU9Hc2NaVFVOdC01VXhlWHnSAWRBVV95cUxNbE4yNnFDNEM0T3Q0RHozZ0FzMm1sTmhVby1Kb2Z5bGRKR3dsTC1HY0dYdHEtZnpQdzUzejV6TEVqekJuN0t2ekJOWEdSSDVscW11NjlPR3NjWlRVTnQtNVV4ZVh5?oc=5)
+
+2026-12-12 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1sTjI2cUM0QzRPdDREejNnQXMybWxOaFVvLUpvZnlsZEpHd2xMLUdjR1h0cS1melB3NTN6NXpMRWp6Qm43S3Z6Qk5YR1JINWxxbXU2OU9Hc2NaVFVOdC01VXhlWHnSAWRBVV95cUxNbE4yNnFDNEM0T3Q0RHozZ0FzMm1sTmhVby1Kb2Z5bGRKR3dsTC1HY0dYdHEtZnpQdzUzejV6TEVqekJuN0t2ekJOWEdSSDVscW11NjlPR3NjWlRVTnQtNVV4ZVh5?oc=5)
 
 ---
 
@@ -466,73 +526,13 @@ last_modified_at: 2026-12-15
 
 ---
 
-### [『 12月』の医療連携ニュース（産婦人科） ～子宮頸癌は早期発見・早期治療が良好な予後に ～ - 社会医療法人 製鉄記念室蘭病院](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBhSDk5TnBDZDhUbmJLd3B0T2xvT1NYLWVwclp6QnlIdmthM3RXZ3F3VGp2cXhEcm1UZWpNcEZGMnNsUDNXVHpwbkR1Yjg0UQ?oc=5)
+### [持続的な乾いた咳があり、その後の診察で2種類の肺がんが同時に診断された。](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbHdyWndHVzZEcWVkSnk5NUYzdEYwS29RUlZ6TnhISUEwckFFWmdzUDZmR1FFNkt0X2hCMjdxSEhIdlZyUUphM3Q1eGE2cF9vN0RkNEdkZ3NHdmlQX0xQSFliQmszT2NXNUx6VGRndkp0bXp4aTljd3kwN0t1NE84T0VtVlk5TXI0VHBDbmVjZ3FMN3FfUWpJ?oc=5)
 
-2026-12-11 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">子宮頸癌</span>
+2026-12-11 <span class="news-indication-tag">肺がん</span>
 
-<span class="news-basis">対応：「子宮頸癌」→ 既存の適応症</span>
+<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
 
-出典: [社会医療法人 製鉄記念室蘭病院](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBhSDk5TnBDZDhUbmJLd3B0T2xvT1NYLWVwclp6QnlIdmthM3RXZ3F3VGp2cXhEcm1UZWpNcEZGMnNsUDNXVHpwbkR1Yjg0UQ?oc=5)
-
----
-
-### [術前療法後センチネルリンパ節に微小転移のある乳癌は腋窩リンパ節郭清を省略しても腋窩再発率は低い可能性【SABCS 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMXlBOVlkVVlmczB3Y3B5WmU5VVRDODhNemtRbVo4NVdpeC0wTmZzT194RkpSeVlYWE92QUVYc0I3VGFSdy1kWmtlWmNfVlU4dlVaMTA2OUdRTm1ma2JERE5BTkhOZVhNZXJYNERfQlhFTmdIa21LdTZLcmhHSXdockgwOFBjY1h5?oc=5)
-
-2026-12-11 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">対応：「乳癌」→ 予測適応症「女性乳癌 (female breast carcinoma)」（L5）</span>
-
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMXlBOVlkVVlmczB3Y3B5WmU5VVRDODhNemtRbVo4NVdpeC0wTmZzT194RkpSeVlYWE92QUVYc0I3VGFSdy1kWmtlWmNfVlU4dlVaMTA2OUdRTm1ma2JERE5BTkhOZVhNZXJYNERfQlhFTmdIa21LdTZLcmhHSXdockgwOFBjY1h5?oc=5)
-
----
-
-### [HR陽性HER2陰性の転移乳癌へのT-DXd投与で病勢進行後にDato-DXdへ切り替えても有用な臨床効果は認められない可能性【SABCS 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxONnV1WmFnMzhJTUR6UlFsbFlJSElLanU1TlhJZk54V2FvMF9uN2lKZVJYWjkxVmZOU1diQ2lkcTBjWG5KbF9aVDRuNEladDBmd3NxcjFndi1QSlhUUEVFcDJJeE9jTEJ6VElkd3FTRzNxVDktUVlia2RwdHI3Wkh6RE9WeVp1cGRX?oc=5)
-
-2026-12-11 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">対応：「乳癌」→ 予測適応症「女性乳癌 (female breast carcinoma)」（L5）</span>
-
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxONnV1WmFnMzhJTUR6UlFsbFlJSElLanU1TlhJZk54V2FvMF9uN2lKZVJYWjkxVmZOU1diQ2lkcTBjWG5KbF9aVDRuNEladDBmd3NxcjFndi1QSlhUUEVFcDJJeE9jTEJ6VElkd3FTRzNxVDktUVlia2RwdHI3Wkh6RE9WeVp1cGRX?oc=5)
-
----
-
-### [術前MRIと病理学的因子で早期乳癌の乳房温存術後の放射線治療省略が可能な患者を同定できる可能性【SABCS 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdlQxbG1FUG94QTVydEE0cXRZTUdtMWtqcjczVEtqV3ptSzdnTXFtb040QjQxaHN2NDR4T0VQYi0zMk9famNPN0g1MGMwSk5ZOTFZMXZxNlZWaldBWXZTa2l4UklnNVRaaWV2bW5IS1E2T1J5MlpsRzZ4RGRNSzBVVU1Fb0JzUXZV?oc=5)
-
-2026-12-11 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">対応：「乳癌」→ 予測適応症「女性乳癌 (female breast carcinoma)」（L5）</span>
-
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdlQxbG1FUG94QTVydEE0cXRZTUdtMWtqcjczVEtqV3ptSzdnTXFtb040QjQxaHN2NDR4T0VQYi0zMk9famNPN0g1MGMwSk5ZOTFZMXZxNlZWaldBWXZTa2l4UklnNVRaaWV2bW5IS1E2T1J5MlpsRzZ4RGRNSzBVVU1Fb0JzUXZV?oc=5)
-
----
-
-### [術前化学療法でリンパ節転移陰性となった乳癌への術後放射線治療に領域リンパ節照射の追加は浸潤性乳癌無再発期間を改善しないことが8年観察でも確認【SABCS 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxON2dZaWRnb0ZiVHN5NjJkcl9Fd01lQmtEYlZsYXpsNlp6eXdOQ3pySHVQR1lLaVJLZUlVYy1IOVZYeGg0VWxjN3RBSnJnYzdxQlQ3UXRtR3hzc2U3eWh1LVA1LVFXTHVXQnRUTGVXeDQ5YUd3bWdNclpvcW5aVmpOUmVXZzRueHlO?oc=5)
-
-2026-12-11 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">対応：「乳癌」→ 予測適応症「女性乳癌 (female breast carcinoma)」（L5）</span>
-
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxON2dZaWRnb0ZiVHN5NjJkcl9Fd01lQmtEYlZsYXpsNlp6eXdOQ3pySHVQR1lLaVJLZUlVYy1IOVZYeGg0VWxjN3RBSnJnYzdxQlQ3UXRtR3hzc2U3eWh1LVA1LVFXTHVXQnRUTGVXeDQ5YUd3bWdNclpvcW5aVmpOUmVXZzRueHlO?oc=5)
-
----
-
-### [cT1-2N0M0の浸潤性HER2陽性早期乳癌への術前全身療法で臨床的完全奏効を達成した患者では乳房手術の省略が治療選択肢の1つになり得る【SABCS 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYUVOdHZna0VIN1RpVnhsT08xdC1kYmVGa0E1TWhLd00yNkFseEstVXJZd0dqQVZTWXpwb29uRUxKRnRKWVJValg0T0VpeGVZMFhjdEdieXhpekd4Z215dnlETE5sX3hYTW92dEd3a1NkMVhXdThPQ2xnWnlIVW5HUTh6NWdOS3Bk?oc=5)
-
-2026-12-11 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">対応：「乳癌」→ 予測適応症「女性乳癌 (female breast carcinoma)」（L5）</span>
-
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYUVOdHZna0VIN1RpVnhsT08xdC1kYmVGa0E1TWhLd00yNkFseEstVXJZd0dqQVZTWXpwb29uRUxKRnRKWVJValg0T0VpeGVZMFhjdEdieXhpekd4Z215dnlETE5sX3hYTW92dEd3a1NkMVhXdThPQ2xnWnlIVW5HUTh6NWdOS3Bk?oc=5)
-
----
-
-### [【闘病】脇の上の“パチンコ玉ほどのしこり”は『トリプルネガティブ乳がん』だった](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HVVFmdThOcjhLUkVwbDJfczVqWUZtc1lOTk9TQ0Nabk1VT3FfVlE1TnRRV0V3dHdVQXE2SWlQNG54RmE5bUE4ZWlBbW5nZmJDNHhsdFNpUGRxRnJpejNn?oc=5)
-
-2026-12-11 <span class="news-indication-tag">トリプルネガティブ乳がん</span>
-
-<span class="news-basis">対応：「トリプルネガティブ乳がん」→ 予測適応症「女性乳癌 (female breast carcinoma)」（L5）</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HVVFmdThOcjhLUkVwbDJfczVqWUZtc1lOTk9TQ0Nabk1VT3FfVlE1TnRRV0V3dHdVQXE2SWlQNG54RmE5bUE4ZWlBbW5nZmJDNHhsdFNpUGRxRnJpejNn?oc=5)
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbHdyWndHVzZEcWVkSnk5NUYzdEYwS29RUlZ6TnhISUEwckFFWmdzUDZmR1FFNkt0X2hCMjdxSEhIdlZyUUphM3Q1eGE2cF9vN0RkNEdkZ3NHdmlQX0xQSFliQmszT2NXNUx6VGRndkp0bXp4aTljd3kwN0t1NE84T0VtVlk5TXI0VHBDbmVjZ3FMN3FfUWpJ?oc=5)
 
 ---
 

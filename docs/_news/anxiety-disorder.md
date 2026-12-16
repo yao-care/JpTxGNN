@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "パニック障害 (anxiety disorder) 関連ニュース"
+title: "不安症 (anxiety disorder) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "パニック障害 (anxiety disorder) に関する健康ニュース。ニュース 9 件、関連医薬品 3 件。"
+description: "不安症 (anxiety disorder) に関する健康ニュース。ニュース 10 件、関連医薬品 3 件。"
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
-# パニック障害 (anxiety disorder) 関連ニュース
+# 不安症 (anxiety disorder) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="パニック障害 (anxiety disorder) に関するニュースは？">
-<strong>パニック障害 (anxiety disorder)</strong> には現在 <strong>9 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<p class="key-answer" data-question="不安症 (anxiety disorder) に関するニュースは？">
+<strong>不安症 (anxiety disorder)</strong> には現在 <strong>10 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「パニック障害」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「不安症」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -39,7 +39,15 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 関連ニュース（9 件）
+## 関連ニュース（10 件）
+
+### [精神科外来患者研究「PRADO Study」の研究成果が国際学術誌に掲載 全般不安症（GAD）患者、生活に重い負担がありながら十分に診断されていない可能性 - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTFBzeWtIRkRJSUFiTHUxRk1hd1hnTFlWamEycGstSVNfOVMzVDBLZjhIOHFIbmlyYVNqeC1VcWFwUy10UlhvT2VTQk12dUc2NUNhb3FSX2RSSVF1c0NkNXh2akxLSnY5US0yV0E?oc=5)
+
+2026-12-15
+
+出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTFBzeWtIRkRJSUFiTHUxRk1hd1hnTFlWamEycGstSVNfOVMzVDBLZjhIOHFIbmlyYVNqeC1VcWFwUy10UlhvT2VTQk12dUc2NUNhb3FSX2RSSVF1c0NkNXh2akxLSnY5US0yV0E?oc=5)
+
+---
 
 ### [「体の中に時限爆弾が」河本準一が明かす3度め「膵炎」からの復帰…パニック障害、うつ病でも「光は見えている」未来日記を書かなくなった理由とは](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MVG1kYlJjMW9SM3A3TWVTVW4tQ1lCN19JX0RTamU2dWJsQmZCMHdKendvT1o1N28tX29yR1JnZ3czYjdOZzBFSVBVZHpoSE5sX0lZbVQtcDBjQnZhUHlOQ2lPaFQ?oc=5)
 

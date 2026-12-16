@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "認知症 (dementia) に関する健康ニュース。ニュース 50 件、関連医薬品 1 件。"
 permalink: /news/dementia/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # 認知症 (dementia) 関連ニュース
@@ -32,6 +32,22 @@ last_modified_at: 2026-12-15
 
 ## 関連ニュース（50 件）
 
+### [「見えにくさの放置」が認知症リスクにも―人工知能(AI)と遠隔診療が変える10年後の眼科医療(メディカルドック)](https://news.yahoo.co.jp/articles/e2d82d55b54b39887be0a58cf30df7ddad7cf45e?source=rss)
+
+2026-12-16
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/e2d82d55b54b39887be0a58cf30df7ddad7cf45e?source=rss)
+
+---
+
+### [認知症一歩手前？ 見逃してはいけない“7つのサイン”と発症予防で取り入れたい『2つの習慣』(メディカルドック)](https://news.yahoo.co.jp/articles/3b260f017ae762eb92de0b42b21697d0148eefcb?source=rss)
+
+2026-12-16
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/3b260f017ae762eb92de0b42b21697d0148eefcb?source=rss)
+
+---
+
 ### [『慢性的な孤独』で認知症リスク増？一人暮らしでなくても要注意、親世代の脳を守る「心のつながり」(ヨガジャーナルオンライン)](https://news.yahoo.co.jp/articles/e280d6af048afc5a4b9d13fa742ea342d5a6939b?source=rss)
 
 2026-12-15
@@ -45,6 +61,14 @@ last_modified_at: 2026-12-15
 2026-12-15
 
 出典: [紀尾井町戦略研究所株式会社](https://news.google.com/rss/articles/CBMib0FVX3lxTE9hdXV5bW45SUJzTFdGTXZ4V3FVQVd1MXVUbVktN3JlTDUtdFJGeUJnM1p2WDNPUEwzYTdITUpjNVFBNElLSEV2elBFSHZhZ1puOTVmdHlob1ZpREtxSy1HUjJqTFp0Skstd1UwR054Yw?oc=5)
+
+---
+
+### [「認知症にならないために生きているわけではない。」老年科医の私が、いちばん伝えたかったこと](https://news.google.com/rss/articles/CBMicEFVX3lxTE92UEVrMGNybFNUR01UdXRueDg3aGhoRkhPLTJBZTMtRmR3WXhmeXdwbC1KZTRTMWJkVGlEUXlSMjF3OWFmcWpSNEhXZnFCNi1sWWtpbTRDN0dYbnN1ZnhXWWxkcWNrNGJobnJDcXIzQXk?oc=5)
+
+2026-12-14
+
+出典: [NewsPicks](https://news.google.com/rss/articles/CBMicEFVX3lxTE92UEVrMGNybFNUR01UdXRueDg3aGhoRkhPLTJBZTMtRmR3WXhmeXdwbC1KZTRTMWJkVGlEUXlSMjF3OWFmcWpSNEhXZnFCNi1sWWtpbTRDN0dYbnN1ZnhXWWxkcWNrNGJobnJDcXIzQXk?oc=5)
 
 ---
 
@@ -405,30 +429,6 @@ last_modified_at: 2026-12-15
 2026-11-19
 
 出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/b39e0af18922967dca9d6c283b077d9957da83be?source=rss)
-
----
-
-### [歯の喪失は認知症リスクと関連、噛む習慣や入れ歯で変わる？](https://news.google.com/rss/articles/CBMiY0FVX3lxTE53QVpGbzhQVnZRUWxpb2F6azlvODN3dUdHeF93N1B4Vl9Hdm5KdmpyM2lLSjRhdkhmTFZWMkxqRnFtRDIxTXVhZEgyOU1xUFctYmNsc1daR0xxeWIxUVpuTDJyWQ?oc=5)
-
-2026-11-19
-
-出典: [ナショナルジオグラフィック日本版](https://news.google.com/rss/articles/CBMiY0FVX3lxTE53QVpGbzhQVnZRUWxpb2F6azlvODN3dUdHeF93N1B4Vl9Hdm5KdmpyM2lLSjRhdkhmTFZWMkxqRnFtRDIxTXVhZEgyOU1xUFctYmNsc1daR0xxeWIxUVpuTDJyWQ?oc=5)
-
----
-
-### [レモン果汁や酢で～血糖値の急上昇を抑制（同志社大生命医科学部　八木雅之博士）～](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBtelNJc1cyTmFKS1cxdHZ1Y3k2OGJETmwxRzdKR1NNbnF5R21BdHZGN3NhaF8xMElzVTJIbzZtNGJ1RHRKdm41a004UULSAVJBVV95cUxQcVJyR1Y1VC01UnlvT1UyakwzcXp6TUlnX2h0ZE5tZ0l4RXNrZlA2b0ZxaFNCcTAtYVIxTUI2OGJvcUFUN3R6ZFZxZDJCWGJWZnNR?oc=5)
-
-2026-11-19
-
-出典: [時事メディカル](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBtelNJc1cyTmFKS1cxdHZ1Y3k2OGJETmwxRzdKR1NNbnF5R21BdHZGN3NhaF8xMElzVTJIbzZtNGJ1RHRKdm41a004UULSAVJBVV95cUxQcVJyR1Y1VC01UnlvT1UyakwzcXp6TUlnX2h0ZE5tZ0l4RXNrZlA2b0ZxaFNCcTAtYVIxTUI2OGJvcUFUN3R6ZFZxZDJCWGJWZnNR?oc=5)
-
----
-
-### [画像 | 特急｢はるか｣でもリムジンでもない…関空→京都を"25分･2万円"で結ぶ､世界の富裕層御用達の乗り物の正体 - PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBERkNjeFBpbkNwN0M0TjFXR0Frc3lLbVU4OWtUYlBNNUt2MjBEcU1wMnk0RW00MnRNMDNyYnBQZVFTY3FkNjVqcGY3cjhkSDBvTWY0SQ?oc=5)
-
-2026-11-19
-
-出典: [PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBERkNjeFBpbkNwN0M0TjFXR0Frc3lLbVU4OWtUYlBNNUt2MjBEcU1wMnk0RW00MnRNMDNyYnBQZVFTY3FkNjVqcGY3cjhkSDBvTWY0SQ?oc=5)
 
 ---
 

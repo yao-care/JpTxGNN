@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Salmeterol に関する健康ニュース。予測適応症 3 件。"
 permalink: /news/salmeterol/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Salmeterol 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Salmeterol に関するニュースは？">
-<strong>Salmeterol</strong> には現在 <strong>9 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
+<strong>Salmeterol</strong> には現在 <strong>10 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/salmeterol/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（9 件）
+## 関連ニュース（10 件）
+
+### [長引く「謎の咳」の正体は…インフルの名残り？ 咳ぜんそく？ 厚労省が啓発する「NTM症」の可能性も【医師解説】](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5UWmd4dFFDWXo3MElmNi0ydE9EZ1hkR3hOVG5pR2JtTWl6RnJuSW9XbHFPUlBsSExKaUFRTWhvRW05bldLVnJGRnNyVFlhU3AyVnEyWGp5b2s?oc=5)
+
+2026-12-11 <span class="news-indication-tag">ぜんそく</span>
+
+<span class="news-basis">対応：「ぜんそく」→ 既存の適応症</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5UWmd4dFFDWXo3MElmNi0ydE9EZ1hkR3hOVG5pR2JtTWl6RnJuSW9XbHFPUlBsSExKaUFRTWhvRW05bldLVnJGRnNyVFlhU3AyVnEyWGp5b2s?oc=5)
+
+---
 
 ### [画像2 / 130＞【実話】1歳の娘が喘息性気管支炎で入院!?母は仕事を休めず親子のリアルな入院生活を描く【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kSGFPOUJKSXotZXF5c0RfZ1NMSmxhSFVubXZRZkxnajdDXzUyS3BJUEFFaWVmSC1OejJITDhlc0VqRkZ2d3JKc1NDbWZ0bENmUUZkT2lSajFmRVo0Q3BRMmtjNUY2X2FuX3VyWFV3?oc=5)
 
