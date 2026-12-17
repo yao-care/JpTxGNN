@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Meropenem に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/meropenem/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Meropenem 関連ニュース
@@ -40,6 +40,16 @@ last_modified_at: 2026-12-16
 </div>
 
 ## 関連ニュース（50 件）
+
+### [7つの保健所で疾病予防・管理および肺炎球菌ワクチン接種のモニタリングを実施。](https://news.google.com/rss/articles/CBMipAFBVV95cUxNU2lJZ0Z2eUZPUGsxMU9pQ2ZzbG1QQ2sxLUdCc2ZuWHd1N2drYUkteVlqWVN6TTdKeWdPQW1RRWxtV2ltZTNBbGRaSGVUdlBlMmFXVlNBX2txcGVieGl2Y2xIcklhRkxkOEs2Y1NZWlRMX1JreWFXQkJkcGc1Z1c1QmxYcnBPV19JRklWN2poSXpSSTV6cS1kMXdYUHJNZk5JbkVpLQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNU2lJZ0Z2eUZPUGsxMU9pQ2ZzbG1QQ2sxLUdCc2ZuWHd1N2drYUkteVlqWVN6TTdKeWdPQW1RRWxtV2ltZTNBbGRaSGVUdlBlMmFXVlNBX2txcGVieGl2Y2xIcklhRkxkOEs2Y1NZWlRMX1JreWFXQkJkcGc1Z1c1QmxYcnBPV19JRklWN2poSXpSSTV6cS1kMXdYUHJNZk5JbkVpLQ?oc=5)
+
+---
 
 ### [敗血症疑い、救急搬送中の抗菌薬投与は予後を改善するか／JAMA｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE50Tll6UGRjYW9tNmdwUjFMN2RhUlJVY1VQc243eUxab2RUZ1ZTaWJEcnkycV96d2doOGpldHhPRGltdi1ZWlpuRGVDZHFlREVFZ1lNbWRxU213YV9rTkk0?oc=5)
 
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">対応：「敗血症」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPcXA1dHh5OTRZeklleE5WMnFBeHFIYTk3WTJoclc4cm1VYmdIWDJsYzVpOEV6dDVqNVhSQTQ4em9MRFgxZnpaNzZEZnhHaXVHaFFORFpkSTlYMElDb0w5eHhTVHd4NXNhLVZMZFBqMzNkY054aDBjQWxEdkVWYlpTUjdxdnJLMmt4aUVpUFRIYmFPcTZWSnRNdngweXoyQQ?oc=5)
-
----
-
-### [気温が下がるにつれて、非典型的な症状を伴う肺炎に注意してください。](https://news.google.com/rss/articles/CBMimgFBVV95cUxONUFGZkZMUXBHMFRqX0tRRlFxU1A5UE9CX1dsYWt3V2lNV1JqRmF0T2dIeWktdTJVb3dXbkxYOGJQUkVCVEZpUmtuZjdtNEV3RTU1OUJ6NTdvN3E1blF4a21rTFhFWjlhY1U0ZXg1N1ZGNFdzUFpfUVdsNGRBQi1zRFl4RnY0N2k0NElTdm1oeGhrNXdwNFZYM3VR?oc=5)
-
-2026-11-21 <span class="news-indication-tag">肺炎</span>
-
-<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxONUFGZkZMUXBHMFRqX0tRRlFxU1A5UE9CX1dsYWt3V2lNV1JqRmF0T2dIeWktdTJVb3dXbkxYOGJQUkVCVEZpUmtuZjdtNEV3RTU1OUJ6NTdvN3E1blF4a21rTFhFWjlhY1U0ZXg1N1ZGNFdzUFpfUVdsNGRBQi1zRFl4RnY0N2k0NElTdm1oeGhrNXdwNFZYM3VR?oc=5)
 
 ---
 

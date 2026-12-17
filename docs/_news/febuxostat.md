@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "フェブリク錠４０ｍｇ（選） に関する健康ニュース。予測適応症 3 件。"
 permalink: /news/febuxostat/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # フェブリク錠４０ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="フェブリク錠４０ｍｇ（選） に関するニュースは？">
-<strong>フェブリク錠４０ｍｇ（選）</strong> には現在 <strong>22 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
+<strong>フェブリク錠４０ｍｇ（選）</strong> には現在 <strong>23 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/febuxostat/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（22 件）
+## 関連ニュース（23 件）
+
+### [痛風患者は、規制されていない薬剤の使用により、関節の変形や副腎機能不全を発症する。](https://news.google.com/rss/articles/CBMikwFBVV95cUxQYWZScGpNUzhmd1dYbTU5SjRpVFpfV3JuRjdQZ2U5SFJPbkR2VWNXdHVuYzBSQjVnOEZrcWlwanlnUFJqdE9CTG5zRllEQ2dhMEhRemo0TDdidHFfZWwyNThxQk1oaVlZRVBxNlRmakI1T1g2WXYwMzROSTJXZnJfM2k3eTJRc2lwcjRuWGJxYUhSZlU?oc=5)
+
+2026-12-17 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">対応：「痛風」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQYWZScGpNUzhmd1dYbTU5SjRpVFpfV3JuRjdQZ2U5SFJPbkR2VWNXdHVuYzBSQjVnOEZrcWlwanlnUFJqdE9CTG5zRllEQ2dhMEhRemo0TDdidHFfZWwyNThxQk1oaVlZRVBxNlRmakI1T1g2WXYwMzROSTJXZnJfM2k3eTJRc2lwcjRuWGJxYUhSZlU?oc=5)
+
+---
 
 ### [「痛風発作」が起きるとどんな症状が現れるかご存知ですか？対処法についても解説！ (2026年12月16日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE45N1k4YUExSnk1RUxZRGkybHMtOVI5MnFhN0tyN2xzUlZpZEZmdThSSFJiM3pZT2h0SEVZaWxZRC1TbG5rYXVndUx0aTNIX1locERFNjZ0SWUwWU84T0E?oc=5)
 

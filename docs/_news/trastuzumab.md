@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Trastuzumab に関する健康ニュース。予測適応症 6 件。"
 permalink: /news/trastuzumab/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Trastuzumab 関連ニュース
@@ -39,6 +39,16 @@ last_modified_at: 2026-12-16
 </div>
 
 ## 関連ニュース（50 件）
+
+### [乳がんステージ0、経験から得た知識が生んだ不安と安心](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBiV1FmNlFGbTB6LUdmY2ZvZUhBRDlqay01R1dRQ1NmYXFuYUprUTk4LWRObFB5Ykc5UUlZMkgyTV9oUnlLZ0VTanpGaDFQdjg5NXZz?oc=5)
+
+2026-12-17 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBiV1FmNlFGbTB6LUdmY2ZvZUhBRDlqay01R1dRQ1NmYXFuYUprUTk4LWRObFB5Ykc5UUlZMkgyTV9oUnlLZ0VTanpGaDFQdjg5NXZz?oc=5)
+
+---
 
 ### [「乳がん」の手術と同時に乳房を再建できる？再建の“2つのタイミング”と選び方 (2026年12月16日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5WkZJNUx0UU50R0J1SEV2aWloeXFPQVVQMW8yLTFZbE5NNTFCbmRmZXV3bHRTM05lLWFYMm1nSThKd1U5eVctNmFVbDhIcG9LbWdXZy1MMlZ5VmR3cEE?oc=5)
 
@@ -527,16 +537,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [山陽新聞](https://news.google.com/rss/articles/CBMizgJBVV95cUxOcE5zekQtTXNMaUplMHEtSmxrZ2xzdWwxX0hhbWY1TXNBWkFUN3VUY2dzakhpVXE0TTBXRnVRdUR1RU1lQ3BZcE95bEVKV1NOX09qdkxJX1VrU0dVZHVpYnhCR2ZsY0ZuTVlYYUtleURVZDJxbVhNX0lzTm1JM1ZWVmllOUpZTDhKTnZoNlhpaV9HVVhwdUd4cjdCT1Vyb1hEZy1pSHlNWTFEdi1xRmd6UzQ1d0FsSktzeEt2ekk2cVVPSU5nQ3A1YmlMRWl4YWhIa0w4cWlOdGtiLVpvNlEzY0RHMzFUNmZQNFV3YzI4dE9FUW1ST0pmN0FMRi1tODBYMHRnYzdOb1RLNlExdVFJWmx5TmpZVkIxNWd1UHFDekw5eTV6WDlGMklTdUxHcExoaUFxZ2Fsa0NFRjZlTTlhQ1hTdS1VNzBjOXZPMFlR?oc=5)
-
----
-
-### [【透視技術】乳がんも、ビルの中の鉄骨も見える！最新の研究で超能力が現実に！？](https://news.google.com/rss/articles/CBMickFVX3lxTE8tdUJCRnZfQVk3Rk95NlAzNjVYOXRPaU9LbU1NN2JOeW9NMkNJRXBSQzlGY2R6NWdackZaWU5pbVF2NjNtWEdHUWxOM291S1NWWmJHTTU4Q1k1b0d6WVFSMHNnMEFZZUtDdFdkeURHckQ2dw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [テレビ東京](https://news.google.com/rss/articles/CBMickFVX3lxTE8tdUJCRnZfQVk3Rk95NlAzNjVYOXRPaU9LbU1NN2JOeW9NMkNJRXBSQzlGY2R6NWdackZaWU5pbVF2NjNtWEdHUWxOM291S1NWWmJHTTU4Q1k1b0d6WVFSMHNnMEFZZUtDdFdkeURHckQ2dw?oc=5)
 
 ---
 

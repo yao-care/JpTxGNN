@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Granisetron に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/granisetron/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Granisetron 関連ニュース
@@ -44,6 +44,16 @@ last_modified_at: 2026-12-16
 
 ## 関連ニュース（8 件）
 
+### [画像56 / 104＞【実話】13年間も「抜毛症」に悩み続けた女性!?受験勉強のストレスが原因＆当時の心境を語る【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTE1yY01POUxfdmJOQ3hUZThGTjUwZ3Nuc2dtMGxmQUdmdllCWmdzYkNJWFBsaFFWYnJNRUtERW1uS0tjZVlnT2lKdDc4VWxpNHpaZlNURkRIUV80UnVzUU16alNORGVGcnBPazFwaUhn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">抜毛症</span>
+
+<span class="news-basis">対応：「抜毛症」→ 予測適応症「抜毛症 (trichotillomania)」（L5）</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1yY01POUxfdmJOQ3hUZThGTjUwZ3Nuc2dtMGxmQUdmdllCWmdzYkNJWFBsaFFWYnJNRUtERW1uS0tjZVlnT2lKdDc4VWxpNHpaZlNURkRIUV80UnVzUU16alNORGVGcnBPazFwaUhn?oc=5)
+
+---
+
 ### [画像2 / 130＞【実話】1歳の娘が喘息性気管支炎で入院!?母は仕事を休めず親子のリアルな入院生活を描く【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kSGFPOUJKSXotZXF5c0RfZ1NMSmxhSFVubXZRZkxnajdDXzUyS3BJUEFFaWVmSC1OejJITDhlc0VqRkZ2d3JKc1NDbWZ0bENmUUZkT2lSajFmRVo0Q3BRMmtjNUY2X2FuX3VyWFV3?oc=5)
 
 2026-12-15 <span class="news-indication-tag">喘息</span> <span class="news-indication-tag">気管支炎</span>
@@ -81,16 +91,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">対応：「クインケ浮腫」→ 予測適応症「angioedema」（L5）</span>
 
 出典: [週刊女性PRIME](https://news.google.com/rss/articles/CBMiWEFVX3lxTFAxM0xCWUk1V2tRUzlBV1g4Sm5oV1hlRGtwa0hwZnh6VFhPXzctaWVQcEE4dG9UcnAzMW1SeGxfT2NHOE9XSU9yN3lvYmo2ODI4cGlXU1FiMlc?oc=5)
-
----
-
-### [画像56 / 104＞【実話】13年間も「抜毛症」に悩み続けた女性!?受験勉強のストレスが原因＆当時の心境を語る【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTE1yY01POUxfdmJOQ3hUZThGTjUwZ3Nuc2dtMGxmQUdmdllCWmdzYkNJWFBsaFFWYnJNRUtERW1uS0tjZVlnT2lKdDc4VWxpNHpaZlNURkRIUV80UnVzUU16alNORGVGcnBPazFwaUhn?oc=5)
-
-2026-12-12 <span class="news-indication-tag">抜毛症</span>
-
-<span class="news-basis">対応：「抜毛症」→ 予測適応症「抜毛症 (trichotillomania)」（L5）</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1yY01POUxfdmJOQ3hUZThGTjUwZ3Nuc2dtMGxmQUdmdllCWmdzYkNJWFBsaFFWYnJNRUtERW1uS0tjZVlnT2lKdDc4VWxpNHpaZlNURkRIUV80UnVzUU16alNORGVGcnBPazFwaUhn?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "副鼻腔炎 (sinusitis) に関する健康ニュース。ニュース 8 件、関連医薬品 1 件。"
 permalink: /news/sinusitis/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # 副鼻腔炎 (sinusitis) 関連ニュース
@@ -32,11 +32,11 @@ last_modified_at: 2026-12-15
 
 ## 関連ニュース（8 件）
 
-### [【2026年】東京都の副鼻腔炎治療 おすすめしたい11医院](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVSFhDXzVHQnBsMnBzZzBDc1F4ZFNSVGVETkcwQ3JiVzhZaWdJQXFBZGdwdFBjLW1lVmpOMjhsMUxSa0RleEdTSERvTEM1a2pRcmFtdVRGZlhPcWVKR05PZTVn?oc=5)
+### [難治性副鼻腔炎に対する抗体治療の作用機序を1細胞レベルで解明－千葉大](https://news.google.com/rss/articles/CBMic0FVX3lxTE1iUzlIbzB0UzNqdnJ4YVl4MXpydmlNZXRycldrQ3hRUU5fUXJwNzB5emVMaUdWOFhLM2JURVl0Rl94bkU2a0NpX2lqb1pZcXJXQk1fbnpOa2x5Zko4NFZ5bDNSMDJURFAzRjF5akVMOEhSQU0?oc=5)
 
-2026-12-11
+2026-12-17
 
-出典: [メディカルドック](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVSFhDXzVHQnBsMnBzZzBDc1F4ZFNSVGVETkcwQ3JiVzhZaWdJQXFBZGdwdFBjLW1lVmpOMjhsMUxSa0RleEdTSERvTEM1a2pRcmFtdVRGZlhPcWVKR05PZTVn?oc=5)
+出典: [QLifePro](https://news.google.com/rss/articles/CBMic0FVX3lxTE1iUzlIbzB0UzNqdnJ4YVl4MXpydmlNZXRycldrQ3hRUU5fUXJwNzB5emVMaUdWOFhLM2JURVl0Rl94bkU2a0NpX2lqb1pZcXJXQk1fbnpOa2x5Zko4NFZ5bDNSMDJURFAzRjF5akVMOEhSQU0?oc=5)
 
 ---
 

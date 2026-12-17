@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ネオーラル５０ｍｇカプセル（選） に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/cyclosporine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # ネオーラル５０ｍｇカプセル（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="ネオーラル５０ｍｇカプセル（選） に関するニュースは？">
-<strong>ネオーラル５０ｍｇカプセル（選）</strong> には現在 <strong>1 件</strong>の関連ニュースがあり、予測適応症は 7 件です。
+<strong>ネオーラル５０ｍｇカプセル（選）</strong> には現在 <strong>2 件</strong>の関連ニュースがあり、予測適応症は 7 件です。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/cyclosporine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（1 件）
+## 関連ニュース（2 件）
+
+### [脳梗塞と脳動脈瘤のダブル発覚から2年...〝両親と3ショット〟藤崎奈々子の近影に「ステキな家族」「透明感ある」「パパとママかわいい」の声 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE56NHRZV2szd1NiZmFEV0czY3NicmVsYU1yZ3ZnRzVJWnB2aEdVbF9VWWp0M0ttWnBfYndmbEFyN1pneGZqak9TVDkyT1VxSFFvQXpqTW03LXBjQUZSbXN6UmZWWGxTTi1NYldkQXJ3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">脳動脈瘤</span>
+
+<span class="news-basis">対応：「脳動脈瘤」→ 予測適応症「brain aneurysm」（L5）</span>
+
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE56NHRZV2szd1NiZmFEV0czY3NicmVsYU1yZ3ZnRzVJWnB2aEdVbF9VWWp0M0ttWnBfYndmbEFyN1pneGZqak9TVDkyT1VxSFFvQXpqTW03LXBjQUZSbXN6UmZWWGxTTi1NYldkQXJ3?oc=5)
+
+---
 
 ### [くも膜下出血の原因「脳動脈瘤」調べる脳ドック、毎年受ける必要ある？１万人超データから見えた「発生率」](https://news.google.com/rss/articles/CBMickFVX3lxTFA3RWpCR2ItaXN4ak9aSnNXcnJUMVBnY1A0YVpaMDVXdVZtcHZZWnlrRjU4dHJGWEMtbHZuU2pGTTVEbTJDWGw3WC0xclh4Q1hxcUlNejhxYWVlcU9SSXdOaDBpZnBpYWtkY2dqdU9VUXRidw?oc=5)
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Ciprofloxacin に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/ciprofloxacin/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Ciprofloxacin 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Ciprofloxacin に関するニュースは？">
-<strong>Ciprofloxacin</strong> には現在 <strong>22 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>Ciprofloxacin</strong> には現在 <strong>23 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/ciprofloxacin/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（22 件）
+## 関連ニュース（23 件）
+
+### [7つの保健所で疾病予防・管理および肺炎球菌ワクチン接種のモニタリングを実施。](https://news.google.com/rss/articles/CBMipAFBVV95cUxNU2lJZ0Z2eUZPUGsxMU9pQ2ZzbG1QQ2sxLUdCc2ZuWHd1N2drYUkteVlqWVN6TTdKeWdPQW1RRWxtV2ltZTNBbGRaSGVUdlBlMmFXVlNBX2txcGVieGl2Y2xIcklhRkxkOEs2Y1NZWlRMX1JreWFXQkJkcGc1Z1c1QmxYcnBPV19JRklWN2poSXpSSTV6cS1kMXdYUHJNZk5JbkVpLQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNU2lJZ0Z2eUZPUGsxMU9pQ2ZzbG1QQ2sxLUdCc2ZuWHd1N2drYUkteVlqWVN6TTdKeWdPQW1RRWxtV2ltZTNBbGRaSGVUdlBlMmFXVlNBX2txcGVieGl2Y2xIcklhRkxkOEs2Y1NZWlRMX1JreWFXQkJkcGc1Z1c1QmxYcnBPV19JRklWN2poSXpSSTV6cS1kMXdYUHJNZk5JbkVpLQ?oc=5)
+
+---
 
 ### [敗血症疑い、救急搬送中の抗菌薬投与は予後を改善するか／JAMA｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE50Tll6UGRjYW9tNmdwUjFMN2RhUlJVY1VQc243eUxab2RUZ1ZTaWJEcnkycV96d2doOGpldHhPRGltdi1ZWlpuRGVDZHFlREVFZ1lNbWRxU213YV9rTkk0?oc=5)
 

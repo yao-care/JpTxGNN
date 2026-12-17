@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Ozenoxacin に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/ozenoxacin/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Ozenoxacin 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Ozenoxacin に関するニュースは？">
-<strong>Ozenoxacin</strong> には現在 <strong>25 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>Ozenoxacin</strong> には現在 <strong>26 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/ozenoxacin/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（25 件）
+## 関連ニュース（26 件）
+
+### [小児結核治療薬およびマラリア、エボラウイルス病の診断薬開発に約18.7億円を投資 - Excite エキサイト](https://news.google.com/rss/articles/CBMidkFVX3lxTE14M0Fnb21mSlcxTlFMNWpCSzN1NjdDQ3lNVWktSmYyZU1nTDZkNkl1V05IZHlyV2R5V2UtS2dxR0FlSl91aEZQZWswV29TeVA0ZWY2RDRXQkRzOFNFOGRBRFRiek1qeng0VU9KRzBzeWc3dUlZUWc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">結核</span> <span class="news-indication-tag">マラリア</span>
+
+<span class="news-basis">対応：「マラリア」→ 予測適応症「マラリア (malaria)」（L5）</span>
+
+出典: [Excite エキサイト](https://news.google.com/rss/articles/CBMidkFVX3lxTE14M0Fnb21mSlcxTlFMNWpCSzN1NjdDQ3lNVWktSmYyZU1nTDZkNkl1V05IZHlyV2R5V2UtS2dxR0FlSl91aEZQZWswV29TeVA0ZWY2RDRXQkRzOFNFOGRBRFRiek1qeng0VU9KRzBzeWc3dUlZUWc?oc=5) · [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTFBBWElrelRndmtzWEFnRG1rMzBTTFg4Q1d1anI0dDhmbGYyMnJzM19ybmZiQUFDa29CZ0RXQjBhMV9BZzVLYUN2dzVsZWFDVS1jemRzUG5KOTZER1RscjJieUwtTVphMlBKYlE?oc=5)
+
+---
 
 ### [子どもの抗菌薬、６割減 思春期のにきび治療は増](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1hTTYtcnk4UDZydHRvU0tRSnZCWE5abm44YWM0aGJZXy15ZGJTZnlDNU5MZ3JXcjhRN2VNQkNpR1ZqTmpGblEzbHFCbw?oc=5)
 

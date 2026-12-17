@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "グリベック錠１００ｍｇ（選） に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/imatinib/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # グリベック錠１００ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="グリベック錠１００ｍｇ（選） に関するニュースは？">
-<strong>グリベック錠１００ｍｇ（選）</strong> には現在 <strong>36 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>グリベック錠１００ｍｇ（選）</strong> には現在 <strong>40 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/imatinib/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（36 件）
+## 関連ニュース（40 件）
+
+### [白血病は「分子標的薬」が登場して治療が劇的に進歩した【「白血病」は不治の病から治療できる時代に】#1](https://news.google.com/rss/articles/CBMijgFBVV95cUxNLWh6LWsxSUp5bFlrQU1NSTBxWUJrSU1FMHVMNHhmcHpSSVdnRkJfc2pqaXNFUHZnT1Z6ekVDeUtEZXoyZWZnV0FRY1FJdkU0SDc5U2ZtMlBrQlhXcHBCdmh4aUYtZy1VTDlLTUNvNFNfRGVJQU1PMGo2WHY5Y195X3FOX1MyMlNMOC1XRUl30gGKAUFVX3lxTFBmWmpqSGpyU3c1cXE5U213ZVZyc3BPTnlNenlFV3hiaXZLUnJxbWNpNEZZTVF2dE5lNXhPRDhSY05CdE5sZlgxSkhwSG5UaGhMRVpSSmpxMHpBTDBNSzBFMmFMZzhfWHI0Q0x3RmVfSzJWT1ZVOEVJZ042RW5UMjZkNkRfOHB1aDc1Zw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNLWh6LWsxSUp5bFlrQU1NSTBxWUJrSU1FMHVMNHhmcHpSSVdnRkJfc2pqaXNFUHZnT1Z6ekVDeUtEZXoyZWZnV0FRY1FJdkU0SDc5U2ZtMlBrQlhXcHBCdmh4aUYtZy1VTDlLTUNvNFNfRGVJQU1PMGo2WHY5Y195X3FOX1MyMlNMOC1XRUl30gGKAUFVX3lxTFBmWmpqSGpyU3c1cXE5U213ZVZyc3BPTnlNenlFV3hiaXZLUnJxbWNpNEZZTVF2dE5lNXhPRDhSY05CdE5sZlgxSkhwSG5UaGhMRVpSSmpxMHpBTDBNSzBFMmFMZzhfWHI0Q0x3RmVfSzJWT1ZVOEVJZ042RW5UMjZkNkRfOHB1aDc1Zw?oc=5)
+
+---
 
 ### [韓美薬品の白血病薬、初期治験で奏効率82%](https://news.google.com/rss/articles/CBMigAFBVV95cUxPeWZVNXQtUVlNQmpNTkRteHVuZ1g0WkRFM0Y4MTdtd3Q4dXVZVWdKeDFBR3VyX1RHVDRaTVBHazRqTjViZlp4M1g4c0pnZ1pCeXlIcDFZVk9DekNfUmd1VndiNm9KamNxOHE0Ul9yLVZsc2x0cHdoVGF5VFp1Y3hmRNIBlAFBVV95cUxPUk44NU1rZjJXaDloeE9OME5LSHc2SllBSDdzMXdQSjk4XzF5U2hiaG1ObVdwd3dpemRfd1RuWjQyT0RvU2U4OUQwd2dtOUpkc0lDc1dpbll1ek4wZW5OZ1BSYk5ZcVVFcFpxZlFsb1JDcjhZWFltcmpNby1Ra2V3RGdMVF84elZsZUp0ZnBKc0lyRl9w?oc=5)
 
@@ -61,6 +71,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">対応：「白血病」→ 既存の適応症</span>
 
 出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMVNRVWhoR0JWa1lhc3RKdUtvMHBoWVNFdjdlV0VlUEluSElmUkVaSEJqNklrYU9xVGZzWlQyVjN6b0ZLSENqYzlCQ0Q3M05FejcyckRrWG5fazRla1hCU3g1MU1MVm9yTjRNSlY2MFdka0lpbmhleDlzMDhZQm9vUXg4N1BJcGZU?oc=5)
+
+---
+
+### [白血病は高齢者にも増えている…高齢化で変わる患者像と治療【「白血病」は不治の病から治療できる時代に】#4](https://news.google.com/rss/articles/CBMijgFBVV95cUxONTJRSjJpa1BxbmpmNjBEVE1KaFU0b21XT3dsNF8zUUExejNkLWZabmo2VkNvM3BBM1poanhkdkdIak9HRVJlMDJ3bEtHQWZBZmVlVXVfalZLVWo1ZFY2TjRZbm10djNGSmxoTlkwMDJOWWFFOWJxbVpKVTl3d21QdEl6SW9aTldtRWFLUmRB0gGKAUFVX3lxTFBtWWgtVXhKdW8tUHgtN044TkQ5YmFSTGY2SVpLXzB2azV0Ty1TWkw1UzlwMG5meV9VTHVsV3ByWkxIUEYzNUw4ZUh2RW56NHBjal9WV1QweUlPNUhtZzhtSG9jRHNlZFcwVW1TV0J4a3l3SnNBTWJUUHgyX2d4aVgydHlFY2hjNnlFUQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxONTJRSjJpa1BxbmpmNjBEVE1KaFU0b21XT3dsNF8zUUExejNkLWZabmo2VkNvM3BBM1poanhkdkdIak9HRVJlMDJ3bEtHQWZBZmVlVXVfalZLVWo1ZFY2TjRZbm10djNGSmxoTlkwMDJOWWFFOWJxbVpKVTl3d21QdEl6SW9aTldtRWFLUmRB0gGKAUFVX3lxTFBtWWgtVXhKdW8tUHgtN044TkQ5YmFSTGY2SVpLXzB2azV0Ty1TWkw1UzlwMG5meV9VTHVsV3ByWkxIUEYzNUw4ZUh2RW56NHBjal9WV1QweUlPNUhtZzhtSG9jRHNlZFcwVW1TV0J4a3l3SnNBTWJUUHgyX2d4aVgydHlFY2hjNnlFUQ?oc=5)
 
 ---
 
@@ -104,6 +124,16 @@ last_modified_at: 2026-12-16
 
 ---
 
+### [セムブリックスは新規作用機序の慢性骨髄性白血病治療薬／ノバルティス ファーマ｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tdF9nOE4wbUt3bW95YWpWa3J1cFI1TzRZNHVYcnB4b3RxUFRWQTBsdXk2a3I5cGV6R2hSRHQ1Rl94NTFOMk9hSTh2SkxhUjZFTFlmZFNCdmkwSjhjYk9v?oc=5)
+
+2026-12-13 <span class="news-indication-tag">慢性骨髄性白血病</span>
+
+<span class="news-basis">対応：「慢性骨髄性白血病」→ 既存の適応症</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tdF9nOE4wbUt3bW95YWpWa3J1cFI1TzRZNHVYcnB4b3RxUFRWQTBsdXk2a3I5cGV6R2hSRHQ1Rl94NTFOMk9hSTh2SkxhUjZFTFlmZFNCdmkwSjhjYk9v?oc=5)
+
+---
+
 ### [ハウ・ホアンの白血病治療：カン・ヴァンと1000人のスターファンからの「特効薬」。](https://news.google.com/rss/articles/CBMiowFBVV95cUxQWlh0cDhRcmJLSDR5WTdkX3ctUC1YZmg3OGk1Y2l4UlRVbzJYeE1RbVB2S2N2aUdQc0tWbUZfWFFrc2ZqQ1lpOWRMdDgtY1p3Y2FMdnBTN1NJaGlfUW5fdHoyTDdqNncxVUtSUThyaUVmV3FWaU5nb1lkOVVoTUd6U3hTMHJvYjhvdlRMZ24wVGlVQ2x0Ynl2bExaQkltSWtZOEww?oc=5)
 
 2026-12-13 <span class="news-indication-tag">白血病</span>
@@ -131,6 +161,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">対応：「白血病」→ 既存の適応症</span>
 
 出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vN2Z6SFpXTGhOai1IdXlSUHczcFcxRXdISU9lVnVYUGh6ZjZBWDNqUklkdXhHQ1RaQjZqcFo3MXNEakd1OTVJRjRkVEFwLVo3NTZlRW9QVmNQZw?oc=5)
+
+---
+
+### [「白血病」闘病中のネイボール、今年２度インフルエンザ罹患し「落ちた免疫力を実感」告白 (2026年12月11日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE43QlphaWJWUk9vX3J2LXRfbnlDekR5cFF4clg5cllzUUpwRG1sbU9YV21YNW5SUWZFSldhREtGdmRQMkF5bWwyVkpPT21hdjhyUmQzeC13Wmg5M1BBdkE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE43QlphaWJWUk9vX3J2LXRfbnlDekR5cFF4clg5cllzUUpwRG1sbU9YV21YNW5SUWZFSldhREtGdmRQMkF5bWwyVkpPT21hdjhyUmQzeC13Wmg5M1BBdkE?oc=5)
 
 ---
 

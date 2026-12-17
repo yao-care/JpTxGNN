@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Benzbromarone に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/benzbromarone/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Benzbromarone 関連ニュース
@@ -34,6 +34,16 @@ last_modified_at: 2026-12-16
 </div>
 
 ## 関連ニュース（38 件）
+
+### [痛風患者は、規制されていない薬剤の使用により、関節の変形や副腎機能不全を発症する。](https://news.google.com/rss/articles/CBMikwFBVV95cUxQYWZScGpNUzhmd1dYbTU5SjRpVFpfV3JuRjdQZ2U5SFJPbkR2VWNXdHVuYzBSQjVnOEZrcWlwanlnUFJqdE9CTG5zRllEQ2dhMEhRemo0TDdidHFfZWwyNThxQk1oaVlZRVBxNlRmakI1T1g2WXYwMzROSTJXZnJfM2k3eTJRc2lwcjRuWGJxYUhSZlU?oc=5)
+
+2026-12-17 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">対応：「痛風」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQYWZScGpNUzhmd1dYbTU5SjRpVFpfV3JuRjdQZ2U5SFJPbkR2VWNXdHVuYzBSQjVnOEZrcWlwanlnUFJqdE9CTG5zRllEQ2dhMEhRemo0TDdidHFfZWwyNThxQk1oaVlZRVBxNlRmakI1T1g2WXYwMzROSTJXZnJfM2k3eTJRc2lwcjRuWGJxYUhSZlU?oc=5)
+
+---
 
 ### [「痛風発作」が起きるとどんな症状が現れるかご存知ですか？対処法についても解説！ (2026年12月16日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE45N1k4YUExSnk1RUxZRGkybHMtOVI5MnFhN0tyN2xzUlZpZEZmdThSSFJiM3pZT2h0SEVZaWxZRC1TbG5rYXVndUx0aTNIX1locERFNjZ0SWUwWU84T0E?oc=5)
 
@@ -402,16 +412,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMixgFBVV95cUxNckZIcG9HZHdXT3JYVmlQalJ0Vm1EaTA4Y3BLU1NlSExXYkMyWVJ5clV4VFNHVzFIdU81NkJhbjBsamgwMTR4U3d2blpQdGtzZzRfeVJCMjlFZkdkVHJSemx1NE9sLXRZWDdQSmNKNnpxbGdJeWRfN3RPdTVaOFlPMFktZzdxdkVZTkVhem5PQklxMDlHdlVyUlRGUzVkUmFaa0VWY3lKNzRYeFh6UkcyTWtDSTZmNjEzdlNQbWhRMWtpTVlGdUE?oc=5)
-
----
-
-### [「太るのは自己管理が甘いだけ」は誤解―職場で取り組む肥満症対策が目指すものとは(メディカルドック)](https://news.yahoo.co.jp/articles/455f821abb778835d7d18b787e87a7ebd160a5c0?source=rss)
-
-2026-11-17 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/455f821abb778835d7d18b787e87a7ebd160a5c0?source=rss)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "睡眠障害 (insomnia) 関連ニュース"
+title: "不眠症 (insomnia) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "睡眠障害 (insomnia) に関する健康ニュース。ニュース 24 件、関連医薬品 10 件。"
+description: "不眠症 (insomnia) に関する健康ニュース。ニュース 25 件、関連医薬品 10 件。"
 permalink: /news/insomnia/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
-# 睡眠障害 (insomnia) 関連ニュース
+# 不眠症 (insomnia) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="睡眠障害 (insomnia) に関するニュースは？">
-<strong>睡眠障害 (insomnia)</strong> には現在 <strong>24 件</strong>の関連ニュースと 10 件の関連医薬品があります。
+<p class="key-answer" data-question="不眠症 (insomnia) に関するニュースは？">
+<strong>不眠症 (insomnia)</strong> には現在 <strong>25 件</strong>の関連ニュースと 10 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「睡眠障害」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「不眠症」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -46,7 +46,15 @@ last_modified_at: 2026-12-15
 </ul>
 </div>
 
-## 関連ニュース（24 件）
+## 関連ニュース（25 件）
+
+### [実は若者にも多い「寝つきの悪さ」、睡眠薬は無効　原因と改善法を専門医が解説(ナショナル ジオグラフィック日本版)](https://news.yahoo.co.jp/articles/5e126ccd16aace5106582452bb44f3ac9b707c21?source=rss)
+
+2026-12-17
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/5e126ccd16aace5106582452bb44f3ac9b707c21?source=rss)
+
+---
 
 ### [睡眠障害による健康リスクに関する警告。](https://news.google.com/rss/articles/CBMihAFBVV95cUxPUnpQUHJaQVJnUG9uWVVwTTNlWS1nZUtPblRNTDVvcFg0TFdUY2N6OE9QVmdhOTBac0pXcS05dkNnOWlQUmxnRUpwNnRiVndLOEpKaENlZWQ0c0xia0J0UTZVdW5la21EX2RFamt3ZG5zalU3NldHWVRxNS0teXRYRHY5UnM?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "肺炎 (pneumonia) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "肺炎 (pneumonia) に関する健康ニュース。ニュース 16 件、関連医薬品 9 件。"
+description: "肺炎 (pneumonia) に関する健康ニュース。ニュース 17 件、関連医薬品 9 件。"
 permalink: /news/pneumonia/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # 肺炎 (pneumonia) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="肺炎 (pneumonia) に関するニュースは？">
-<strong>肺炎 (pneumonia)</strong> には現在 <strong>16 件</strong>の関連ニュースと 9 件の関連医薬品があります。
+<strong>肺炎 (pneumonia)</strong> には現在 <strong>17 件</strong>の関連ニュースと 9 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## 関連ニュース（16 件）
+## 関連ニュース（17 件）
+
+### [7つの保健所で疾病予防・管理および肺炎球菌ワクチン接種のモニタリングを実施。](https://news.google.com/rss/articles/CBMipAFBVV95cUxNU2lJZ0Z2eUZPUGsxMU9pQ2ZzbG1QQ2sxLUdCc2ZuWHd1N2drYUkteVlqWVN6TTdKeWdPQW1RRWxtV2ltZTNBbGRaSGVUdlBlMmFXVlNBX2txcGVieGl2Y2xIcklhRkxkOEs2Y1NZWlRMX1JreWFXQkJkcGc1Z1c1QmxYcnBPV19JRklWN2poSXpSSTV6cS1kMXdYUHJNZk5JbkVpLQ?oc=5)
+
+2026-12-17
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNU2lJZ0Z2eUZPUGsxMU9pQ2ZzbG1QQ2sxLUdCc2ZuWHd1N2drYUkteVlqWVN6TTdKeWdPQW1RRWxtV2ltZTNBbGRaSGVUdlBlMmFXVlNBX2txcGVieGl2Y2xIcklhRkxkOEs2Y1NZWlRMX1JreWFXQkJkcGc1Z1c1QmxYcnBPV19JRklWN2poSXpSSTV6cS1kMXdYUHJNZk5JbkVpLQ?oc=5)
+
+---
 
 ### [慣れっこになっていないか「インフルエンザ」の流行──対策は今のままでいいの？ #エキスパートトピ（石田雅彦） - エキスパート](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaVVvTm5mTXhabTk2LUVFSFNJaWRNUUVPdjJvWXZUT201VmpyYkNKUzlZNWdKN2hhR09WQjhPQy1lbExNTHg1a3pNNnkwaGRYLU5MeEVGUDFEUV9iSElsT3ZlVE5ZRW5obXQ3X1JoX3NPbGEzTjY1WU1TTU1VbVZYbTIzV0tkenNK?oc=5)
 

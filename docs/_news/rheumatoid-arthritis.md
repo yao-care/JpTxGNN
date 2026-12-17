@@ -3,9 +3,9 @@ layout: default
 title: "関節炎 (rheumatoid arthritis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "関節炎 (rheumatoid arthritis) に関する健康ニュース。ニュース 31 件、関連医薬品 36 件。"
+description: "関節炎 (rheumatoid arthritis) に関する健康ニュース。ニュース 30 件、関連医薬品 36 件。"
 permalink: /news/rheumatoid-arthritis/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # 関節炎 (rheumatoid arthritis) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="関節炎 (rheumatoid arthritis) に関するニュースは？">
-<strong>関節炎 (rheumatoid arthritis)</strong> には現在 <strong>31 件</strong>の関連ニュースと 36 件の関連医薬品があります。
+<strong>関節炎 (rheumatoid arthritis)</strong> には現在 <strong>30 件</strong>の関連ニュースと 36 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -72,7 +72,7 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## 関連ニュース（31 件）
+## 関連ニュース（30 件）
 
 ### [精神的ストレスで関節炎が再燃する仕組み解明 神経・脂肪組織つなぐ新経路を発見 - Dellows News](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Bc2UxRFg3REJ2b0wwVXBuLTFNMEtjVGg4MUhUaXdZS0sxam1VM1RlcHhnRnQ1UktnR1QzUDZDXzJaSzR0ai1pUV93eUtvemN5S0t4OE9hSk4yMnBuQUlxVQ?oc=5)
 
@@ -311,14 +311,6 @@ last_modified_at: 2026-12-16
 2026-11-30
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1BSWtiZHlaUW1UaDRJbE5LSkRCcTdlZEd3blkya2ZxblVqTDRfYnZPQVdUSlgtZGcyZWNKQVRqZ2VmaDBncl9uUDF0b0dHR1dRU1RwRzc3YnZaSHdpT3FicXp0S296RXlPanRLWWNzZHp0djZNR0d2ZjJndmVlVUU?oc=5)
-
----
-
-### [【闘病】コロナ感染から約9カ月の寝たきり生活へ…20代女性を襲った『慢性疲労症候群』(メディカルドック)](https://news.yahoo.co.jp/articles/8aa3c3bf7bf8dcb48de1751161a3a05be59b6f21?source=rss)
-
-2026-11-17
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/8aa3c3bf7bf8dcb48de1751161a3a05be59b6f21?source=rss)
 
 ---
 

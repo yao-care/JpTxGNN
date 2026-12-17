@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Alimemazine に関する健康ニュース。予測適応症 3 件。"
 permalink: /news/alimemazine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Alimemazine 関連ニュース
@@ -36,6 +36,16 @@ last_modified_at: 2026-12-16
 </div>
 
 ## 関連ニュース（50 件）
+
+### [おたふくかぜワクチン、定期接種に。やった！](https://news.google.com/rss/articles/CBMiSkFVX3lxTFBINlg3LV9xdTIzTTRheGNSUkJwOTB1NnpXOExMLTdCWVVnS2RJX2ZuQW9yZ05Dd2pmWDFkWmJtLURZS2VVVV8xU3dR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">かぜ</span>
+
+<span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
+
+出典: [https://momono.info/](https://news.google.com/rss/articles/CBMiSkFVX3lxTFBINlg3LV9xdTIzTTRheGNSUkJwOTB1NnpXOExMLTdCWVVnS2RJX2ZuQW9yZ05Dd2pmWDFkWmJtLURZS2VVVV8xU3dR?oc=5)
+
+---
 
 ### [久保純子の「骨折で220万円」だけじゃない！渡辺直美は風邪で10万円、野沢直子は歯の治療が年またぎ…在米タレントを襲う“医療費地獄”（女性自身）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1LT2pucGRqYjFqZy15SEo1SjRSak81b2d4V3JuZU9SZG1xVkRQSTVNQXk2cVRPTkhRYWRpSDBQSVVTbFItSWRQYm8zSTF6Z0hPdWNXbkRhTVhva1RjbzFjV21ja3F1aFV6a3JpSmlGYWJTRVd1MGhiSTFQZnU1YjA?oc=5)
 
@@ -524,16 +534,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">対応：「アトピー性皮膚炎」→ 既存の適応症</span>
 
 出典: [千葉テレビ放送](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xUHpnaEJqMGR2NlZpRlkwWlotS0sxcmMxdzFNdjZ3ZnJ5SVZObG1MeGt4WFRmV2NER2JmV1c2Um1qak5tSkVYQVhwcUNlV2ozUnM0U3B5ZUdkZ0QwN3M0?oc=5)
-
----
-
-### [鳥居薬品、小児アトピー性皮膚炎治療薬「ブイタマークリーム0.5%」発売](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yZ1pkdGxNTGNyeUZmUFBvYTJKWkxSSjZjQkcxVVFweGFhWUVUSjFjRXZuWmxHcWtBLXBzRktYY1N5eTNQanJra18wb0prU2ZkMlVySmp2dWZCZVBKSlM40gFkQVVfeXFMTldMbUFaQ3QzenlkNlBDdF9xOEFzYnVGWnNSZkx2YWlPdFY5NzZBejBJUnAwbFlSQUc3MmJqQTA1dU04WDd0SzBnVlhOSnl5a1hIRFlQTnp0cGhxQnNoYzlpdzNVeA?oc=5)
-
-2026-12-05 <span class="news-indication-tag">アトピー性皮膚炎</span>
-
-<span class="news-basis">対応：「アトピー性皮膚炎」→ 既存の適応症</span>
-
-出典: [Infoseek](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yZ1pkdGxNTGNyeUZmUFBvYTJKWkxSSjZjQkcxVVFweGFhWUVUSjFjRXZuWmxHcWtBLXBzRktYY1N5eTNQanJra18wb0prU2ZkMlVySmp2dWZCZVBKSlM40gFkQVVfeXFMTldMbUFaQ3QzenlkNlBDdF9xOEFzYnVGWnNSZkx2YWlPdFY5NzZBejBJUnAwbFlSQUc3MmJqQTA1dU04WDd0SzBnVlhOSnl5a1hIRFlQTnp0cGhxQnNoYzlpdzNVeA?oc=5)
 
 ---
 

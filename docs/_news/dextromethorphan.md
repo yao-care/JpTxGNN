@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "デキストロメトルファン臭化水素酸塩細粒１０％「ツルハラ」 に関する健康ニュース。予測適応症 5 件。"
 permalink: /news/dextromethorphan/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # デキストロメトルファン臭化水素酸塩細粒１０％「ツルハラ」 関連ニュース
@@ -38,6 +38,56 @@ last_modified_at: 2026-12-16
 </div>
 
 ## 関連ニュース（50 件）
+
+### [7つの保健所で疾病予防・管理および肺炎球菌ワクチン接種のモニタリングを実施。](https://news.google.com/rss/articles/CBMipAFBVV95cUxNU2lJZ0Z2eUZPUGsxMU9pQ2ZzbG1QQ2sxLUdCc2ZuWHd1N2drYUkteVlqWVN6TTdKeWdPQW1RRWxtV2ltZTNBbGRaSGVUdlBlMmFXVlNBX2txcGVieGl2Y2xIcklhRkxkOEs2Y1NZWlRMX1JreWFXQkJkcGc1Z1c1QmxYcnBPV19JRklWN2poSXpSSTV6cS1kMXdYUHJNZk5JbkVpLQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNU2lJZ0Z2eUZPUGsxMU9pQ2ZzbG1QQ2sxLUdCc2ZuWHd1N2drYUkteVlqWVN6TTdKeWdPQW1RRWxtV2ltZTNBbGRaSGVUdlBlMmFXVlNBX2txcGVieGl2Y2xIcklhRkxkOEs2Y1NZWlRMX1JreWFXQkJkcGc1Z1c1QmxYcnBPV19JRklWN2poSXpSSTV6cS1kMXdYUHJNZk5JbkVpLQ?oc=5)
+
+---
+
+### [小児結核治療薬およびマラリア、エボラウイルス病の診断薬開発に約18.7億円を投資 - Excite エキサイト](https://news.google.com/rss/articles/CBMidkFVX3lxTE14M0Fnb21mSlcxTlFMNWpCSzN1NjdDQ3lNVWktSmYyZU1nTDZkNkl1V05IZHlyV2R5V2UtS2dxR0FlSl91aEZQZWswV29TeVA0ZWY2RDRXQkRzOFNFOGRBRFRiek1qeng0VU9KRzBzeWc3dUlZUWc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">結核</span> <span class="news-indication-tag">マラリア</span>
+
+<span class="news-basis">対応：「結核」→ 既存の適応症</span>
+
+出典: [Excite エキサイト](https://news.google.com/rss/articles/CBMidkFVX3lxTE14M0Fnb21mSlcxTlFMNWpCSzN1NjdDQ3lNVWktSmYyZU1nTDZkNkl1V05IZHlyV2R5V2UtS2dxR0FlSl91aEZQZWswV29TeVA0ZWY2RDRXQkRzOFNFOGRBRFRiek1qeng0VU9KRzBzeWc3dUlZUWc?oc=5) · [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTFBBWElrelRndmtzWEFnRG1rMzBTTFg4Q1d1anI0dDhmbGYyMnJzM19ybmZiQUFDa29CZ0RXQjBhMV9BZzVLYUN2dzVsZWFDVS1jemRzUG5KOTZER1RscjJieUwtTVphMlBKYlE?oc=5)
+
+---
+
+### [GHIT Fund、小児結核薬など製品開発4件に約18.7億円を投資 - Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE82YVVuQjFrQS1LSFlPbDFGSDBnSF9DbW1JbjEta29tZVJVc0NzVGpVYUdZR18zbEowdnQzX1RTYTExdVBTUm00?oc=5)
+
+2026-12-17 <span class="news-indication-tag">結核</span>
+
+<span class="news-basis">対応：「結核」→ 既存の適応症</span>
+
+出典: [Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE82YVVuQjFrQS1LSFlPbDFGSDBnSF9DbW1JbjEta29tZVJVc0NzVGpVYUdZR18zbEowdnQzX1RTYTExdVBTUm00?oc=5)
+
+---
+
+### [カナダの研究者らは、結核および一部の薬剤耐性菌に対して有望な抗生物質、サスケミシンを発見した](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTmM3RzRzTndDMUJoQXJXd0xEY1ljQ2UxLVNEUWt0T3FmZC01YURSaUVNa3hSX3dXeTREbVNCaEdHd0xpVGlST3pCUnJFc25Pa0YySUtpRUp5VEFwTTNWNlIyTlJWZ3ZHcjZPWUxYV09hZ2lFR0VxVzdNTVBJLS13TlZ4R0pWWFVTR2VrZUFFeG5vYkdNUWFSQllMMF9fZFpJcjh3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">結核</span>
+
+<span class="news-basis">対応：「結核」→ 既存の適応症</span>
+
+出典: [Informat.ro](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTmM3RzRzTndDMUJoQXJXd0xEY1ljQ2UxLVNEUWt0T3FmZC01YURSaUVNa3hSX3dXeTREbVNCaEdHd0xpVGlST3pCUnJFc25Pa0YySUtpRUp5VEFwTTNWNlIyTlJWZ3ZHcjZPWUxYV09hZ2lFR0VxVzdNTVBJLS13TlZ4R0pWWFVTR2VrZUFFeG5vYkdNUWFSQllMMF9fZFpJcjh3?oc=5)
+
+---
+
+### [おたふくかぜワクチン、定期接種に。やった！](https://news.google.com/rss/articles/CBMiSkFVX3lxTFBINlg3LV9xdTIzTTRheGNSUkJwOTB1NnpXOExMLTdCWVVnS2RJX2ZuQW9yZ05Dd2pmWDFkWmJtLURZS2VVVV8xU3dR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">かぜ</span>
+
+<span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
+
+出典: [https://momono.info/](https://news.google.com/rss/articles/CBMiSkFVX3lxTFBINlg3LV9xdTIzTTRheGNSUkJwOTB1NnpXOExMLTdCWVVnS2RJX2ZuQW9yZ05Dd2pmWDFkWmJtLURZS2VVVV8xU3dR?oc=5)
+
+---
 
 ### [久保純子の「骨折で220万円」だけじゃない！渡辺直美は風邪で10万円、野沢直子は歯の治療が年またぎ…在米タレントを襲う“医療費地獄”（女性自身）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1LT2pucGRqYjFqZy15SEo1SjRSak81b2d4V3JuZU9SZG1xVkRQSTVNQXk2cVRPTkhRYWRpSDBQSVVTbFItSWRQYm8zSTF6Z0hPdWNXbkRhTVhva1RjbzFjV21ja3F1aFV6a3JpSmlGYWJTRVd1MGhiSTFQZnU1YjA?oc=5)
 
@@ -486,56 +536,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">対応：「風邪」→ 既存の適応症</span>
 
 出典: [TRILL](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9FLUpZVElkX2xreEpBZ0tLdXRQSEdCOHRFWW8wVGY3YWpBbUZ4ZG5hNFZXNlNraEFkcUdJNE0tTDM2cElvMXNQbnJ5Z3JnZEk?oc=5)
-
----
-
-### [インフルエンザA型の症例が増加しています。合併症のリスクに注意してください。](https://news.google.com/rss/articles/CBMieEFVX3lxTFBGNTdGWGVvUVRNWERhUlBpS3YwOER0OWwwUTg0TVV0S2I4akcxTldDYUc0dURDelJzUERrdFlBaGMxMS0tWkRlb3JMakxyWHB3QVhTZFM2bnJmTTRWSVNtUC0wd3FiU1l6VjRHcWJZQ0lLQ2xic2ZLbw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTFBGNTdGWGVvUVRNWERhUlBpS3YwOER0OWwwUTg0TVV0S2I4akcxTldDYUc0dURDelJzUERrdFlBaGMxMS0tWkRlb3JMakxyWHB3QVhTZFM2bnJmTTRWSVNtUC0wd3FiU1l6VjRHcWJZQ0lLQ2xic2ZLbw?oc=5)
-
----
-
-### [インフルエンザ流行「マスク着用を」若年者でも肺炎リスク　医師に聞く今シーズン《A型》の特徴と予防策(FNNプライムオンライン)](https://news.yahoo.co.jp/articles/973d9a1cb9d051459f552db46fd3e7da9d1f2e32?source=rss)
-
-2026-12-09 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/973d9a1cb9d051459f552db46fd3e7da9d1f2e32?source=rss)
-
----
-
-### [EuBiologics、デンマーク研究所の結核ワクチン製造に参画](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNW92TF94RmEwM2p2SllSU3dVRkVCSi02VG56b2ljbjhnQTc2aVJGelNrdHRQQ3RST3BEYkRaR0tFYlZNb2VHQmJDOHFaQmt2T2xSYmJMSFZUVDRGTWw1dmVvazByelpKbzVmRzQwZDE3WXNydFJQWHB2eHVSb2xyTNIBlAFBVV95cUxQcVVaRktycHU0TjRfNGd0Z0t2NnQ2VTN4cjlwVFRYTGY4LXl0Ty1EMHh4MEZUcXhnT2ExQW1DVi1meF9NSWFDTW1KR1lKR2pQT1c4bGxxRS0zUjJyYVpJZDctWWc2TW5tcEotdWRFOHFqWFd0ZUpQeFQwaUc2Ry05dzdwQmNkel9UcEo2SmRpM3ViaXpz?oc=5)
-
-2026-12-08 <span class="news-indication-tag">結核</span>
-
-<span class="news-basis">対応：「結核」→ 既存の適応症</span>
-
-出典: [Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNW92TF94RmEwM2p2SllSU3dVRkVCSi02VG56b2ljbjhnQTc2aVJGelNrdHRQQ3RST3BEYkRaR0tFYlZNb2VHQmJDOHFaQmt2T2xSYmJMSFZUVDRGTWw1dmVvazByelpKbzVmRzQwZDE3WXNydFJQWHB2eHVSb2xyTNIBlAFBVV95cUxQcVVaRktycHU0TjRfNGd0Z0t2NnQ2VTN4cjlwVFRYTGY4LXl0Ty1EMHh4MEZUcXhnT2ExQW1DVi1meF9NSWFDTW1KR1lKR2pQT1c4bGxxRS0zUjJyYVpJZDctWWc2TW5tcEotdWRFOHFqWFd0ZUpQeFQwaUc2Ry05dzdwQmNkel9UcEo2SmRpM3ViaXpz?oc=5)
-
----
-
-### [間質性肺炎に伴う肺高血圧症、「超エキスパートに任せる時代は終わった」](https://news.google.com/rss/articles/CBMif0FVX3lxTE95bjZsZndxS0RIemhvLWF0QVBmRm9FLXRiUHluSHRTWnJhUWd6elZKYjZFdnNWczRWUUU3UDctRlhzeC1CSWVpazZKMzBQUEp5X0NJZEhYc2xxYm9zUDh1QWcwcWxZZmUwNWVRczBZdWtaVGRKZmhzV2JXVkpkRUk?oc=5)
-
-2026-12-08 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">肺高血圧症</span>
-
-<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
-
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMif0FVX3lxTE95bjZsZndxS0RIemhvLWF0QVBmRm9FLXRiUHluSHRTWnJhUWd6elZKYjZFdnNWczRWUUU3UDctRlhzeC1CSWVpazZKMzBQUEp5X0NJZEhYc2xxYm9zUDh1QWcwcWxZZmUwNWVRczBZdWtaVGRKZmhzV2JXVkpkRUk?oc=5)
-
----
-
-### [季節性インフルエンザにかかった際は、肺炎などの合併症のリスクがあることに注意してください。](https://news.google.com/rss/articles/CBMifEFVX3lxTE50ZU5Gci10cnJ3cVQxMUptRnE4TG00YnRUaUtOc2RJVHYyNVhtWTFSU2x0U3hhVVZkQTVtWnJyeTRuUk5vaVVlLXh5T0pBR3pKZl9KVERpNmRORC01aEo2X18yUW1weVBrdDV6dVZUV1FkZDdERXRRWDJUV08?oc=5)
-
-2026-12-07 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTE50ZU5Gci10cnJ3cVQxMUptRnE4TG00YnRUaUtOc2RJVHYyNVhtWTFSU2x0U3hhVVZkQTVtWnJyeTRuUk5vaVVlLXh5T0pBR3pKZl9KVERpNmRORC01aEo2X18yUW1weVBrdDV6dVZUV1FkZDdERXRRWDJUV08?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ミカムロ配合錠ＢＰ（選） に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # ミカムロ配合錠ＢＰ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="ミカムロ配合錠ＢＰ（選） に関するニュースは？">
-<strong>ミカムロ配合錠ＢＰ（選）</strong> には現在 <strong>22 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>ミカムロ配合錠ＢＰ（選）</strong> には現在 <strong>21 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-15
 <p><a href="{{ '/drugs/telmisartan/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（22 件）
+## 関連ニュース（21 件）
 
 ### [脳内出血で療養中の清原翔、近影ショット公開 海辺で見せた笑顔にファン歓喜「元気なお顔にうれしいです」](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MMHkxZUEzTnBlNFNrUFB2NFpQQm0zRXVKQkJXckI0bk9XVWNVNnJiamdfeEtsSmhBeWVfbm9mMFRRbmVHVlNSR3J2bEdjTkVlc3FRbjktZ3BQX053X3pvQXFxUVQ?oc=5)
 
@@ -250,16 +250,6 @@ last_modified_at: 2026-12-15
 <span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMixgFBVV95cUxNckZIcG9HZHdXT3JYVmlQalJ0Vm1EaTA4Y3BLU1NlSExXYkMyWVJ5clV4VFNHVzFIdU81NkJhbjBsamgwMTR4U3d2blpQdGtzZzRfeVJCMjlFZkdkVHJSemx1NE9sLXRZWDdQSmNKNnpxbGdJeWRfN3RPdTVaOFlPMFktZzdxdkVZTkVhem5PQklxMDlHdlVyUlRGUzVkUmFaa0VWY3lKNzRYeFh6UkcyTWtDSTZmNjEzdlNQbWhRMWtpTVlGdUE?oc=5)
-
----
-
-### [「太るのは自己管理が甘いだけ」は誤解―職場で取り組む肥満症対策が目指すものとは(メディカルドック)](https://news.yahoo.co.jp/articles/455f821abb778835d7d18b787e87a7ebd160a5c0?source=rss)
-
-2026-11-17 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/455f821abb778835d7d18b787e87a7ebd160a5c0?source=rss)
 
 ---
 

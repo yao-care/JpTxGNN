@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "インフルエンザ (influenza) に関する健康ニュース。ニュース 50 件、関連医薬品 1 件。"
 permalink: /news/influenza/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # インフルエンザ (influenza) 関連ニュース
@@ -31,6 +31,14 @@ last_modified_at: 2026-12-16
 </div>
 
 ## 関連ニュース（50 件）
+
+### [インフルエンザA型は高齢者や幼児を襲う。ある子供は重篤な状態に陥り、38日間ECMO（体外式膜型人工肺）による治療を受けなければならなかった。](https://news.google.com/rss/articles/CBMingFBVV95cUxNcF96bFl0ZVBjejBIYzdTbWtDUVpaNzJNQmQ4bTJNcUphV1kwc0JRcUl5X2k4ZXYzanhNZ1ZJNVlOYVQxMzV4dk41eHM5cldBMHJkZUduQXRTbld0NDE4ZklWeFI3Y2s0RXFDaVktRVlJTWl5U3cxMzdPVGJ5Um50NVFtajA1a2pUS250TThzdFFzU0MtTFFMYmx4WURxdw?oc=5)
+
+2026-12-17
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNcF96bFl0ZVBjejBIYzdTbWtDUVpaNzJNQmQ4bTJNcUphV1kwc0JRcUl5X2k4ZXYzanhNZ1ZJNVlOYVQxMzV4dk41eHM5cldBMHJkZUduQXRTbld0NDE4ZklWeFI3Y2s0RXFDaVktRVlJTWl5U3cxMzdPVGJ5Um50NVFtajA1a2pUS250TThzdFFzU0MtTFFMYmx4WURxdw?oc=5)
+
+---
 
 ### [6歳の子供がインフルエンザA型による重度の肺損傷で危篤状態にある。](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdWJUZVE2bTRXZ0gtMXVYWEVfVXFWdmpvQnVpTHhmaVU3VzkzWVBwV2NiZnZ4dWNpcTRJazY1SGNtdXNOMkd2VDlJVHRwNF9pM2hCQ2RwLUtuOXZKLW5xVUdLZjhmYmRxVkZYMVZnYTJSVko3SmhwYndEU25YSFAtcw?oc=5)
 
@@ -157,6 +165,14 @@ last_modified_at: 2026-12-16
 2026-12-11
 
 出典: [SODANE](https://news.google.com/rss/articles/CBMiY0FVX3lxTE85UHpUQWRuOUNfWnBsU2FRXzVEUGdBUTFFSEJhaVZiWVhzdEpKbU9EeXh6Q2p5T2hxSXVlVmVjZlNCSk12Z2NrV01UZHhwa2NXQnNfdmp3ZTVYWWNjR0s2bTd4aw?oc=5)
+
+---
+
+### [「白血病」闘病中のネイボール、今年２度インフルエンザ罹患し「落ちた免疫力を実感」告白 (2026年12月11日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE43QlphaWJWUk9vX3J2LXRfbnlDekR5cFF4clg5cllzUUpwRG1sbU9YV21YNW5SUWZFSldhREtGdmRQMkF5bWwyVkpPT21hdjhyUmQzeC13Wmg5M1BBdkE?oc=5)
+
+2026-12-11
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE43QlphaWJWUk9vX3J2LXRfbnlDekR5cFF4clg5cllzUUpwRG1sbU9YV21YNW5SUWZFSldhREtGdmRQMkF5bWwyVkpPT21hdjhyUmQzeC13Wmg5M1BBdkE?oc=5)
 
 ---
 
@@ -413,22 +429,6 @@ last_modified_at: 2026-12-16
 2026-12-03
 
 出典: [Laodong.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNNFVfaFgwOG5FRm1jTTNkdWlpc2kxSU1UX1FqUWlRZEo3cGlkMDA3LWltTnZqVGRxVXJaek1ER2xFRW5uTGVENHFMRHg0clhuaW1MaUo4ME1GT0xkWTFlWG1lZ3hGblI1SW42Qm8xZWRwSjEyLWpXWXFvbEZWdVZHb29ZWGlsdE42WnBLNXNHbGxrR0FEZFVaa3BWWnRlaTdTLUxqUQ?oc=5)
-
----
-
-### [【感染者数発表】インフルエンザ883人 再び「注意報レベル」に　ほか感染性胃腸炎など（11月23日〜11月29日）](https://news.google.com/rss/articles/CBMib0FVX3lxTFA5dkM2UzY3NWhyS3o3U0FKUzBBR1JYVGhGMW1KeUpBTk9JNnVpN0lOUzVpWmgteC1HNEIzQ2ctRFM3dHZ3cXYxY1J4anlSaDJhNHVwMjlPelVDWjJocEFfbEdGYXZGMU1VY2ZLWnFYVdIBdEFVX3lxTE9LTHF2ODFkcHJ5UnpRTjF4YWZKOGYxd0liazlLRE91MjgwQWtueTA4c2hOem84b0c1RHJPblk5TFQwN3V3V2FTTHJadnh1LWpVWUFfd2VlZUpYMFlWZW1jcnI5MC1IdklDVUZkZy1uVl9FR3FX?oc=5)
-
-2026-12-03
-
-出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMib0FVX3lxTFA5dkM2UzY3NWhyS3o3U0FKUzBBR1JYVGhGMW1KeUpBTk9JNnVpN0lOUzVpWmgteC1HNEIzQ2ctRFM3dHZ3cXYxY1J4anlSaDJhNHVwMjlPelVDWjJocEFfbEdGYXZGMU1VY2ZLWnFYVdIBdEFVX3lxTE9LTHF2ODFkcHJ5UnpRTjF4YWZKOGYxd0liazlLRE91MjgwQWtueTA4c2hOem84b0c1RHJPblk5TFQwN3V3V2FTTHJadnh1LWpVWUFfd2VlZUpYMFlWZW1jcnI5MC1IdklDVUZkZy1uVl9FR3FX?oc=5)
-
----
-
-### [【感染者数発表】インフルエンザ883人 再び「注意報レベル」に ほか感染性胃腸炎など（11月23日〜11月29日）（RKK熊本放送）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9FeXlZaWpTRWNybG5INHlNbUVGQ1R4WVIxYnc5N19hMEJBMUpTMHRvbnpyOEVrWm9EeEI1ZkJBU0pLYlF4UTVlYXlQcExQWXJrZTRNWUVON0NvWm5oNFRjODMxbnJZalFrZ2J3cFgyLUxrN3pSNEt5WWdMNjA3ZlU?oc=5)
-
-2026-12-03
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9FeXlZaWpTRWNybG5INHlNbUVGQ1R4WVIxYnc5N19hMEJBMUpTMHRvbnpyOEVrWm9EeEI1ZkJBU0pLYlF4UTVlYXlQcExQWXJrZTRNWUVON0NvWm5oNFRjODMxbnJZalFrZ2J3cFgyLUxrN3pSNEt5WWdMNjA3ZlU?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMidEFVX3lxTE9LTHF2ODFkcHJ5UnpRTjF4YWZKOGYxd0liazlLRE91MjgwQWtueTA4c2hOem84b0c1RHJPblk5TFQwN3V3V2FTTHJadnh1LWpVWUFfd2VlZUpYMFlWZW1jcnI5MC1IdklDVUZkZy1uVl9FR3FX0gF0QVVfeXFMT0tMcXY4MWRwcnlSelFOMXhhZko4ZjF3SWJrOUtET3UyODBBa255MDhzaE56bzhvRzVEck9uWTlMVDA3dXdXYVNMclp2eHUtalVZQV93ZWVlSlgwWVZlbWNycjkwLUh2SUNVRmRnLW5WX0VHcVc?oc=5)
 
 ---
 

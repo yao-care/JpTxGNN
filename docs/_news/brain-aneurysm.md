@@ -3,9 +3,9 @@ layout: default
 title: "脳動脈瘤 (brain aneurysm) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "脳動脈瘤 (brain aneurysm) に関する健康ニュース。ニュース 1 件、関連医薬品 1 件。"
+description: "脳動脈瘤 (brain aneurysm) に関する健康ニュース。ニュース 2 件、関連医薬品 1 件。"
 permalink: /news/brain-aneurysm/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # 脳動脈瘤 (brain aneurysm) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="脳動脈瘤 (brain aneurysm) に関するニュースは？">
-<strong>脳動脈瘤 (brain aneurysm)</strong> には現在 <strong>1 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>脳動脈瘤 (brain aneurysm)</strong> には現在 <strong>2 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-14
 </ul>
 </div>
 
-## 関連ニュース（1 件）
+## 関連ニュース（2 件）
+
+### [脳梗塞と脳動脈瘤のダブル発覚から2年...〝両親と3ショット〟藤崎奈々子の近影に「ステキな家族」「透明感ある」「パパとママかわいい」の声 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE56NHRZV2szd1NiZmFEV0czY3NicmVsYU1yZ3ZnRzVJWnB2aEdVbF9VWWp0M0ttWnBfYndmbEFyN1pneGZqak9TVDkyT1VxSFFvQXpqTW03LXBjQUZSbXN6UmZWWGxTTi1NYldkQXJ3?oc=5)
+
+2026-12-17
+
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE56NHRZV2szd1NiZmFEV0czY3NicmVsYU1yZ3ZnRzVJWnB2aEdVbF9VWWp0M0ttWnBfYndmbEFyN1pneGZqak9TVDkyT1VxSFFvQXpqTW03LXBjQUZSbXN6UmZWWGxTTi1NYldkQXJ3?oc=5)
+
+---
 
 ### [くも膜下出血の原因「脳動脈瘤」調べる脳ドック、毎年受ける必要ある？１万人超データから見えた「発生率」](https://news.google.com/rss/articles/CBMickFVX3lxTFA3RWpCR2ItaXN4ak9aSnNXcnJUMVBnY1A0YVpaMDVXdVZtcHZZWnlrRjU4dHJGWEMtbHZuU2pGTTVEbTJDWGw3WC0xclh4Q1hxcUlNejhxYWVlcU9SSXdOaDBpZnBpYWtkY2dqdU9VUXRidw?oc=5)
 

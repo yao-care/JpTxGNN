@@ -3,9 +3,9 @@ layout: default
 title: "慢性骨髄性白血病 (chronic myelogenous leukemia, bcr-abl1 positive) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "慢性骨髄性白血病 (chronic myelogenous leukemia, bcr-abl1 positive) に関する健康ニュース。ニュース 3 件、関連医薬品 5 件。"
+description: "慢性骨髄性白血病 (chronic myelogenous leukemia, bcr-abl1 positive) に関する健康ニュース。ニュース 4 件、関連医薬品 5 件。"
 permalink: /news/chronic-myelogenous-leukemia-bcr-abl1-positive/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-17
 ---
 
 # 慢性骨髄性白血病 (chronic myelogenous leukemia, bcr-abl1 positive) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="慢性骨髄性白血病 (chronic myelogenous leukemia, bcr-abl1 positive) に関するニュースは？">
-<strong>慢性骨髄性白血病 (chronic myelogenous leukemia, bcr-abl1 positive)</strong> には現在 <strong>3 件</strong>の関連ニュースと 5 件の関連医薬品があります。
+<strong>慢性骨髄性白血病 (chronic myelogenous leukemia, bcr-abl1 positive)</strong> には現在 <strong>4 件</strong>の関連ニュースと 5 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,15 @@ last_modified_at: 2026-12-10
 </ul>
 </div>
 
-## 関連ニュース（3 件）
+## 関連ニュース（4 件）
+
+### [セムブリックスは新規作用機序の慢性骨髄性白血病治療薬／ノバルティス ファーマ｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tdF9nOE4wbUt3bW95YWpWa3J1cFI1TzRZNHVYcnB4b3RxUFRWQTBsdXk2a3I5cGV6R2hSRHQ1Rl94NTFOMk9hSTh2SkxhUjZFTFlmZFNCdmkwSjhjYk9v?oc=5)
+
+2026-12-13
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tdF9nOE4wbUt3bW95YWpWa3J1cFI1TzRZNHVYcnB4b3RxUFRWQTBsdXk2a3I5cGV6R2hSRHQ1Rl94NTFOMk9hSTh2SkxhUjZFTFlmZFNCdmkwSjhjYk9v?oc=5)
+
+---
 
 ### [【がん治験体験】慢性骨髄性白血病、「いつかは薬を止めたい」という願いを胸に臨床試験に参加](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sZmlETHQ4aWtXbHl1c1BiNjFXOWdRMmFicXc3cUZJOWZ3WWtKQzF0cDRFR1hOOE1tY094YUpydlBKUHZWSmhBZTlPWDR5RDNRTE1vbWt3?oc=5)
 

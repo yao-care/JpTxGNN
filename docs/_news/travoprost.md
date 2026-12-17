@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Travoprost に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/travoprost/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Travoprost 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Travoprost に関するニュースは？">
-<strong>Travoprost</strong> には現在 <strong>29 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Travoprost</strong> には現在 <strong>31 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（29 件）
+## 関連ニュース（31 件）
+
+### [帯状疱疹とストレス｜その悩み、女医が解決！文春女性外来【第48回】 | 週刊文春](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5uSnpldkFDbjFDbm5NV0VtX0xISllwV09DVVpWQVdydXp4QXdrSWJuVXlhTmE2enB0M0o2V0xOM1oySFB3VXJrc1BQeEVJXzFlQVlNLTZhRQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">血管疾患</span>
+
+<span class="news-basis">対応：「血管疾患」→ 予測適応症「血管疾患 (vascular disease)」（L5）</span>
+
+出典: [文春オンライン](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5uSnpldkFDbjFDbm5NV0VtX0xISllwV09DVVpWQVdydXp4QXdrSWJuVXlhTmE2enB0M0o2V0xOM1oySFB3VXJrc1BQeEVJXzFlQVlNLTZhRQ?oc=5)
+
+---
 
 ### [約2,200人に対し、無料の心血管疾患検診と相談が提供された。](https://news.google.com/rss/articles/CBMikwFBVV95cUxQM2k4Ni1VZHB1YndyUnBtQkFlM1hEaFN3SzNqN20yWXc1RGJzSDdGSG1abUZxaDM1bUJ1WVR0b2hhS3R5dE1NbmY2N1B5Mms5MmhpZVpZQ0Uzb1A3WWd4dXh4Tl9rTFFUMDUwRmRzZXZHTGR4THp0bzFKSkFpb29ZVmoxcEkzLVhqNHJMT0luM1U0MjQ?oc=5)
 
@@ -51,6 +61,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">対応：「血管疾患」→ 予測適応症「血管疾患 (vascular disease)」（L5）</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQM2k4Ni1VZHB1YndyUnBtQkFlM1hEaFN3SzNqN20yWXc1RGJzSDdGSG1abUZxaDM1bUJ1WVR0b2hhS3R5dE1NbmY2N1B5Mms5MmhpZVpZQ0Uzb1A3WWd4dXh4Tl9rTFFUMDUwRmRzZXZHTGR4THp0bzFKSkFpb29ZVmoxcEkzLVhqNHJMT0luM1U0MjQ?oc=5)
+
+---
+
+### [心血管疾患予防に関する新たなガイドラインから得られる5つの重要なポイント。](https://news.google.com/rss/articles/CBMilgFBVV95cUxPdjFpZi1tbzQ3T2VHdlFhNlVIR0FkTnNHZlVmUDEwXzI4N2ZjbGtXOGJ2Nlg5RnhYd2lnOEV1SG5tOFkwbDcyWXcyY2JrRG8zTFphcFAtU0NBRG0wRHFyc0FRTkF5SkRoVk04QnNDelRqdW1rYkVTeDBBc0dVaXltcGg2cTZYM3NtVF9QU2Nmc2V6ZmU5bVE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">血管疾患</span>
+
+<span class="news-basis">対応：「血管疾患」→ 予測適応症「血管疾患 (vascular disease)」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxPdjFpZi1tbzQ3T2VHdlFhNlVIR0FkTnNHZlVmUDEwXzI4N2ZjbGtXOGJ2Nlg5RnhYd2lnOEV1SG5tOFkwbDcyWXcyY2JrRG8zTFphcFAtU0NBRG0wRHFyc0FRTkF5SkRoVk04QnNDelRqdW1rYkVTeDBBc0dVaXltcGg2cTZYM3NtVF9QU2Nmc2V6ZmU5bVE?oc=5)
 
 ---
 
