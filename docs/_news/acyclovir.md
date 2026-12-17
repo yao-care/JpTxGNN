@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ゾビラックス軟膏５％（選） に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # ゾビラックス軟膏５％（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="ゾビラックス軟膏５％（選） に関するニュースは？">
-<strong>ゾビラックス軟膏５％（選）</strong> には現在 <strong>5 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>ゾビラックス軟膏５％（選）</strong> には現在 <strong>6 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（5 件）
+## 関連ニュース（6 件）
+
+### [流行性角結膜炎治療の世界市場（2026年～2032年）、市場規模（外用、内服）・分析レポートを発表](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mNFdQWjcwZWdPa3FPVXJ4YTJsZ2lwMGUxd3YwTlJja1BuYllvbGxfalNvQk1zRFJoc081WngxVnVzTzhwYlpXZ0x4ZUlIRjQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">流行性角結膜炎</span>
+
+<span class="news-basis">対応：「流行性角結膜炎」→ 予測適応症「epidemic keratoconjunctivitis」（L5）</span>
+
+出典: [Newscast.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mNFdQWjcwZWdPa3FPVXJ4YTJsZ2lwMGUxd3YwTlJja1BuYllvbGxfalNvQk1zRFJoc081WngxVnVzTzhwYlpXZ0x4ZUlIRjQ?oc=5)
+
+---
 
 ### [流行性角結膜炎治療の世界市場（2026年～2032年）、市場規模（外用、内服）・分析レポートを発表](https://news.google.com/rss/articles/CBMiT0FVX3lxTE94NHhTaVdlM1hMR0xMcmxFMlgtZnllM3BvamtYT08wMW5aVGJtQTBwRXo5Qm5QSVBTdDMyd2FWWlVsYmhjcTRzWlVZVm9kYkk?oc=5)
 

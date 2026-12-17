@@ -38,6 +38,16 @@ last_modified_at: 2026-12-17
 
 ## 関連ニュース（50 件）
 
+### [インフルエンザA型は、危険な合併症を引き起こす可能性があります。](https://news.google.com/rss/articles/CBMicEFVX3lxTE43dGFTUmhxcjhSNHA1QUFTWXNza1ZDbWJiUFI1TVZ2VUhuc1UxTHNNd0JpQlBsT01VUVNCN3c4M2x6SEI3TjFkTW1MWmpmMmR6MzdLUmpwZ3JNTlpScjNiVkk1alVsTkwyNXYtb1FVVVI?oc=5)
+
+2026-12-17 <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMicEFVX3lxTE43dGFTUmhxcjhSNHA1QUFTWXNza1ZDbWJiUFI1TVZ2VUhuc1UxTHNNd0JpQlBsT01VUVNCN3c4M2x6SEI3TjFkTW1MWmpmMmR6MzdLUmpwZ3JNTlpScjNiVkk1alVsTkwyNXYtb1FVVVI?oc=5)
+
+---
+
 ### [タカ科の野鳥・ノスリ死骸から鳥インフルエンザウイルス検出 県内で今シーズン3例目 秋田市](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qU04zQ0tacVgtVTVyZmkzaXA3eFg2amtvV2x2TW9HSGpCcVg5Q214T1hpTlhqSVhJc2JhbHZfLTlYNTEtQVZ6MEdhakltQQ?oc=5)
 
 2026-12-17 <span class="news-indication-tag">インフルエンザ</span>
@@ -45,6 +55,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
 
 出典: [FNNプライムオンライン](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qU04zQ0tacVgtVTVyZmkzaXA3eFg2amtvV2x2TW9HSGpCcVg5Q214T1hpTlhqSVhJc2JhbHZfLTlYNTEtQVZ6MEdhakltQQ?oc=5)
+
+---
+
+### [脳波の「振動の速さ」が、少し先の「波の大きさ」を予測する手がかりに─ 健康な成人29人の安静時の脳波で確認 ─](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HS1ZaSERKeWVnajlodUdGVnp0MW4tUm00cXRrejBUWENFa1l3MWowdWdISXU2c1FFdGZmRzh6UnhLQlJfWlZ3MXNTQWhoUkpCRzdXck90b1dOMXgyZ2c?oc=5)
+
+2026-12-17 <span class="news-indication-tag">パーキンソン病</span>
+
+<span class="news-basis">対応：「パーキンソン病」→ 既存の適応症</span>
+
+出典: [沖縄タイムス社](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HS1ZaSERKeWVnajlodUdGVnp0MW4tUm00cXRrejBUWENFa1l3MWowdWdISXU2c1FFdGZmRzh6UnhLQlJfWlZ3MXNTQWhoUkpCRzdXck90b1dOMXgyZ2c?oc=5)
 
 ---
 
@@ -115,6 +135,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
 
 出典: [四国新聞](https://news.google.com/rss/articles/CBMid0FVX3lxTE5YMmVSQXhSaTZSUnVFSzltRElwZjIyMlc5ZWF6WFEtQzd1VmhTeGtVYjFYa2V0MTFFUnA2QjJhejdxcWE2M3E0eWhseS1WeDFJS0pGSFQyRnJZU0RhRTlpUVJ0M1JmeDhYM1NTZnVXSnRVdk9hNlFV0gF8QVVfeXFMTmNaMnNQMWIwOE1CZ0dBTGhRQjVleWpBSUtTVEk1N0lfcndjM3YzekFXVVlnMVppeDhrX2FfQWYwOXNiTkVjT1c1VUVZT3JaM2JuSEVDZkNNanVmMzlrLXVZQ0hZTG5FWU5JNEhENDZMd0o0ZXhkYlNSdk1mMQ?oc=5)
+
+---
+
+### [冬の感染症対策を動画で解説！インフルエンザ・ノロウイルスの予防法](https://news.google.com/rss/articles/CBMiTkFVX3lxTE95VW1iTFJLVGk0bW42dkV6ZGFNU1RVS092SEtDUzdUZjRKdUQwXzZvckxuLUNCNDQtSENUNGNOTEJfWHJwMGVMY3JiUWw0QQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [アットプレス](https://news.google.com/rss/articles/CBMiTkFVX3lxTE95VW1iTFJLVGk0bW42dkV6ZGFNU1RVS092SEtDUzdUZjRKdUQwXzZvckxuLUNCNDQtSENUNGNOTEJfWHJwMGVMY3JiUWw0QQ?oc=5)
 
 ---
 
@@ -505,36 +535,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
 
 出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/8cddf98b62c0e47c6b50f3000c6476305378a601?source=rss)
-
----
-
-### [高齢者における季節性インフルエンザ合併症のリスク](https://news.google.com/rss/articles/CBMieEFVX3lxTE5UMFpYODg5aUhSUDl1d05MNjVnZGVWR3hOVEdiR3FFNjU0NTFOYWoxeHdpNlpyZ1J0ZnB6b0tQQkRJdVZ0akdlMWNtTnRxYVdPN2d6TzJXSkloQnZjczI4d1QwUzZYYXREZ2s1ZFFHVTZBSkt6dkFQMQ?oc=5)
-
-2026-12-06 <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTE5UMFpYODg5aUhSUDl1d05MNjVnZGVWR3hOVEdiR3FFNjU0NTFOYWoxeHdpNlpyZ1J0ZnB6b0tQQkRJdVZ0akdlMWNtTnRxYVdPN2d6TzJXSkloQnZjczI4d1QwUzZYYXREZ2s1ZFFHVTZBSkt6dkFQMQ?oc=5)
-
----
-
-### [自分と大切な誰かを守るインフルエンザ予防接種の3つの理由と江戸川区の子どもへの費用助成](https://news.google.com/rss/articles/CBMiX0FVX3lxTE94Tl9SUHVEdXNnMXdwX3R1TEFlSl9BWjk5YzlZMHp4alNJaU8tU09zWXlfRjFYc3ZLUV8xSW9NZlhtdThvMW9OOVdpNVdrOGYyVENhckk5YW0zNWhRbk53?oc=5)
-
-2026-12-05 <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTE94Tl9SUHVEdXNnMXdwX3R1TEFlSl9BWjk5YzlZMHp4alNJaU8tU09zWXlfRjFYc3ZLUV8xSW9NZlhtdThvMW9OOVdpNVdrOGYyVENhckk5YW0zNWhRbk53?oc=5)
-
----
-
-### [インフルエンザに負けない「免疫力」で見逃せない3つのこと、こじらせないための基礎知識｜人生100年時代の歩き方](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1La2dVQUFnUGJtem1hbmpGaFEwYzJGS2JuNzRfemtOVDM0M1VWcVRlXzBLWnlNZ04wcDR3dzl4WUl4cWpla3o1VmdSRTlua2VNRnpFay1tbk11QU0tZVhVVi1zV1ZUeUZX?oc=5)
-
-2026-12-05 <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [日刊ゲンダイDIGITAL](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1La2dVQUFnUGJtem1hbmpGaFEwYzJGS2JuNzRfemtOVDM0M1VWcVRlXzBLWnlNZ04wcDR3dzl4WUl4cWpla3o1VmdSRTlua2VNRnpFay1tbk11QU0tZVhVVi1zV1ZUeUZX?oc=5)
 
 ---
 

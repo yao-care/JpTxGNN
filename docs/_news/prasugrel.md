@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "プラスグレル錠５ｍｇ「ＤＳＥＰ」 に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/prasugrel/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # プラスグレル錠５ｍｇ「ＤＳＥＰ」 関連ニュース
@@ -60,6 +60,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">対応：「心臓発作」→ 既存の適応症</span>
 
 出典: [ACROFAN Japan](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CZ3ppdkhRSmNRNkJYRGF3OUFvemxtTTk5c1dvZlFDQS1RbXdGNlpkYS1WNWlNWl9OMXFha18xd0xjWlRHUEotelpCYjVaaEJSOGhGSVZqNElUa0E?oc=5)
+
+---
+
+### [内臓肥満がなくても、睡眠中の間欠的低酸素状態がメタボリックシンドローム罹患リスクと関連｜ニュース＆イベント](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVMFhlbzVLQ05TS0RqbHJ6NHBEU3NGeE1BMERuOWRGQWJKQ2pCRmVScEJLZ2dxS2g2Rk01emVlVGJqZnBCSVU2b3A5SVl1QnlObEpleQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">心筋梗塞</span>
+
+<span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
+
+出典: [順天堂大学](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVMFhlbzVLQ05TS0RqbHJ6NHBEU3NGeE1BMERuOWRGQWJKQ2pCRmVScEJLZ2dxS2g2Rk01emVlVGJqZnBCSVU2b3A5SVl1QnlObEpleQ?oc=5)
 
 ---
 
@@ -190,16 +200,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">対応：「リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
 
 出典: [西スポWEB OTTO!](https://news.google.com/rss/articles/CBMiX0FVX3lxTE54ZHBGMF9mclJGdFZ5VjYyaF9qM1pwZ1pSZTdQQjJlOElvWnFlRzZ6OFowQnhBelpjMXpoWWlpMEkxQTVhNTBYVy1TSUhEQlBIRUVrMTdBYXU2YWJvWTBR?oc=5)
-
----
-
-### [内臓肥満がなくても、睡眠中の間欠的低酸素状態がメタボリックシンドローム罹患リスクと関連｜ニュース＆イベント](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVMFhlbzVLQ05TS0RqbHJ6NHBEU3NGeE1BMERuOWRGQWJKQ2pCRmVScEJLZ2dxS2g2Rk01emVlVGJqZnBCSVU2b3A5SVl1QnlObEpleQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">心筋梗塞</span>
-
-<span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
-
-出典: [順天堂大学](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVMFhlbzVLQ05TS0RqbHJ6NHBEU3NGeE1BMERuOWRGQWJKQ2pCRmVScEJLZ2dxS2g2Rk01emVlVGJqZnBCSVU2b3A5SVl1QnlObEpleQ?oc=5)
 
 ---
 

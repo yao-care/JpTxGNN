@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ワルファリンＫ細粒０．２％「ＮＳ」 に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/warfarin/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # ワルファリンＫ細粒０．２％「ＮＳ」 関連ニュース
@@ -71,6 +71,16 @@ last_modified_at: 2026-12-16
 
 ---
 
+### [内臓肥満がなくても、睡眠中の間欠的低酸素状態がメタボリックシンドローム罹患リスクと関連｜ニュース＆イベント](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVMFhlbzVLQ05TS0RqbHJ6NHBEU3NGeE1BMERuOWRGQWJKQ2pCRmVScEJLZ2dxS2g2Rk01emVlVGJqZnBCSVU2b3A5SVl1QnlObEpleQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">心筋梗塞</span>
+
+<span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
+
+出典: [順天堂大学](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVMFhlbzVLQ05TS0RqbHJ6NHBEU3NGeE1BMERuOWRGQWJKQ2pCRmVScEJLZ2dxS2g2Rk01emVlVGJqZnBCSVU2b3A5SVl1QnlObEpleQ?oc=5)
+
+---
+
 ### [脳卒中患者5人に1人「1年以内に死亡」…心筋梗塞は10年で23％増](https://news.google.com/rss/articles/CBMijgFBVV95cUxOWnVjUzlaTUlOcnAwTXRpSFdZZEhDVXNGVHd1LTVBZXR2QjBmYVplZktiWjZqWTFvQnBuUW5QR2dwMkFFZHZqOUw4MGRSZGwtVW5VQkhlcGJPbHFTX2t5Zk55cFFIdnZOcUJoQzYyMjNUNW92eUhPRXowMnNfbVpQRGFTQUtzVUNIRDhtSUtn?oc=5)
 
 2026-12-14 <span class="news-indication-tag">心筋梗塞</span>
@@ -88,16 +98,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVzhPWk05V3Z4OEJ5dDdFNmlUY0ZfaWp0YThpbE93UGNLUmRGWjZrRFROYVhJeHJhbGd5YXN3SHVFNWdPU2JCNDZNb3VuVDFIaGQ2T3BFRW1nZmZ5TUpSVjFIRVo2bTFzOVdid0ZjYllRbThVM0NoZUk3V3ItUjZVRGIzbVlWeEVBU25KNkhR?oc=5)
-
----
-
-### [【闘病】夏バテだと思っていた吐き気と体重8kg減…18歳で難病『バッド・キアリ症候群』(メディカルドック)](https://news.yahoo.co.jp/articles/3bca0a0f70d7a30f47990329e6091669f2c4b7fe?source=rss)
-
-2026-12-13 <span class="news-indication-tag">血栓</span>
-
-<span class="news-basis">対応：「血栓」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/3bca0a0f70d7a30f47990329e6091669f2c4b7fe?source=rss) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFB4Y1hpNXpXZUEwQ09EOUhZN09sc0p0VGhXdWlYTXFCT3ZOS0ZvS2ljMjFPNWs4enN1V3pJVmdRMVdhOTZRUDc1d1BzTDJCOVhrZ3N2VWpBTzd3c3hpSjNkMWtZSk9xN2FyNTFWZVFPeENyMVdKVkNMRWZPN1lnOVk?oc=5)
 
 ---
 
@@ -208,16 +208,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">対応：「リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
 
 出典: [西スポWEB OTTO!](https://news.google.com/rss/articles/CBMiX0FVX3lxTE54ZHBGMF9mclJGdFZ5VjYyaF9qM1pwZ1pSZTdQQjJlOElvWnFlRzZ6OFowQnhBelpjMXpoWWlpMEkxQTVhNTBYVy1TSUhEQlBIRUVrMTdBYXU2YWJvWTBR?oc=5)
-
----
-
-### [内臓肥満がなくても、睡眠中の間欠的低酸素状態がメタボリックシンドローム罹患リスクと関連｜ニュース＆イベント](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVMFhlbzVLQ05TS0RqbHJ6NHBEU3NGeE1BMERuOWRGQWJKQ2pCRmVScEJLZ2dxS2g2Rk01emVlVGJqZnBCSVU2b3A5SVl1QnlObEpleQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">心筋梗塞</span>
-
-<span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
-
-出典: [順天堂大学](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVMFhlbzVLQ05TS0RqbHJ6NHBEU3NGeE1BMERuOWRGQWJKQ2pCRmVScEJLZ2dxS2g2Rk01emVlVGJqZnBCSVU2b3A5SVl1QnlObEpleQ?oc=5)
 
 ---
 
@@ -538,6 +528,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
 
 出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMihgFBVV95cUxNN2prcUw2UWxfeHBqYWNsVFVYcmFyZVA0NTF0cGl3NzdWYnN2THdHU25pUURBSlRFWUVTaHE3VmtQVVdpRk5rU2pEb1c2NkFfUkhlbGYtQjNaSUNQZ2JFTnVJQjBCcmxVVkNBZXVvZHRyUHJqblU3dEJZNlBmZUlLTDJPdmo2Z9IBggFBVV95cUxORGhpWjBFQTFERFZiSHV4TlhvSk9UX0tDZGYtQTVrQ1hwZmpCU3RKRmR5cFNPQU8zNXhkVmxKZHQxbTJfVXprS0lSQ3ZhUXpvaXNzdEt2SWtWT0kxbVFyTC1iZ1pNdVNfdGtHU3AzRE5ITkc4ZVRnMjF2X3RFWmNyc1p3?oc=5)
+
+---
+
+### [今朝、「脳卒中は若者を襲う」と題したパネルディスカッションをライブ配信しました。](https://news.google.com/rss/articles/CBMijAFBVV95cUxPLVpjYTRYazRKcVRObFZLb2pWaE55eWFVZEE3a1ZQX3B2ZEtmUTRLNzROSUFOQXl2RkpfUjdzOGVERTNFc2p0MURSZUg2di1xd3I0VkloOXZNSXl5cDR5X3hlOGVjd3NLZEVvdXV2eDA2ZFhGRWxoZ0ZmWGhvWFYxcUFWdG5JNlBDdUVNUQ?oc=5)
+
+2026-11-20 <span class="news-indication-tag">心臓発作</span>
+
+<span class="news-basis">対応：「心臓発作」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxPLVpjYTRYazRKcVRObFZLb2pWaE55eWFVZEE3a1ZQX3B2ZEtmUTRLNzROSUFOQXl2RkpfUjdzOGVERTNFc2p0MURSZUg2di1xd3I0VkloOXZNSXl5cDR5X3hlOGVjd3NLZEVvdXV2eDA2ZFhGRWxoZ0ZmWGhvWFYxcUFWdG5JNlBDdUVNUQ?oc=5)
 
 ---
 

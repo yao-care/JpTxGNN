@@ -33,7 +33,7 @@ last_modified_at: 2026-12-17
 <li>embryonal extrahepatic bile duct rhabdomyosarcoma</li>
 <li>prostate embryonal rhabdomyosarcoma</li>
 <li>extrahepatic bile duct rhabdomyosarcoma</li>
-<li class="indication-matched">liver sarcoma<span class="indication-tag">📰 肝臓がん</span></li>
+<li class="indication-matched">liver sarcoma<span class="indication-tag">📰 肝がん</span></li>
 <li>sickle cell-hemoglobin d disease syndrome</li>
 <li>sickle cell-beta-thalassemia disease syndrome</li>
 <li>hereditary persistence of fetal hemoglobin-sickle cell disease syndrome</li>
@@ -43,6 +43,26 @@ last_modified_at: 2026-12-17
 </div>
 
 ## 関連ニュース（50 件）
+
+### [CoBiA｜FGF21を介した細胞競合が肝細胞がんの形成を抑制する - 医学情報・医療情報 UMIN](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FSTNyc3hmMVZWeWFfQmxsZEF6WF9fOHB0Z3hIODJYeldTZTZoVXk2VGM2eGYxQ2tLS2lRWmdJVUpXUy1JcFczdzFOb2piNXNSRW9KVnh2MXh3RkV6REpxOGh3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">肝細胞がん</span>
+
+<span class="news-basis">対応：「肝細胞がん」→ 予測適応症「liver sarcoma」（L5）</span>
+
+出典: [医学情報・医療情報 UMIN](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FSTNyc3hmMVZWeWFfQmxsZEF6WF9fOHB0Z3hIODJYeldTZTZoVXk2VGM2eGYxQ2tLS2lRWmdJVUpXUy1JcFczdzFOb2piNXNSRW9KVnh2MXh3RkV6REpxOGh3?oc=5)
+
+---
+
+### [医療AIはどこで役立つのか 乳がん検診、眼科、創薬の臨床データ](https://news.google.com/rss/articles/CBMipgFBVV95cUxQc0I4MXJpbGFXWWVldUVQcXc4VTlndk1hdFp6UjNITnJVSjluRzZTaWlCQUIyc2ppaHdrU2tkVms1bUQycmF1SzFsWmVOeGV4YWxEcGhtaUNXeTdrWWJ3ckJJNW9JX3RoNVpBQWdfZWVuZTlfZjhHYXBuYnVBczhyOVZqU3RSZVd0Vm93aFAxeDMzRkdVVVZBampoNllfZmY4VUYwZWZ3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [www.razonysaber.com](https://news.google.com/rss/articles/CBMipgFBVV95cUxQc0I4MXJpbGFXWWVldUVQcXc4VTlndk1hdFp6UjNITnJVSjluRzZTaWlCQUIyc2ppaHdrU2tkVms1bUQycmF1SzFsWmVOeGV4YWxEcGhtaUNXeTdrWWJ3ckJJNW9JX3RoNVpBQWdfZWVuZTlfZjhHYXBuYnVBczhyOVZqU3RSZVd0Vm93aFAxeDMzRkdVVVZBampoNllfZmY4VUYwZWZ3?oc=5)
+
+---
 
 ### [乳がんステージ0、経験から得た知識が生んだ不安と安心](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBiV1FmNlFGbTB6LUdmY2ZvZUhBRDlqay01R1dRQ1NmYXFuYUprUTk4LWRObFB5Ykc5UUlZMkgyTV9oUnlLZ0VTanpGaDFQdjg5NXZz?oc=5)
 
@@ -91,6 +111,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5WkZJNUx0UU50R0J1SEV2aWloeXFPQVVQMW8yLTFZbE5NNTFCbmRmZXV3bHRTM05lLWFYMm1nSThKd1U5eVctNmFVbDhIcG9LbWdXZy1MMlZ5VmR3cEE?oc=5)
+
+---
+
+### [“切らない乳がん治療”開始から1年 体への負担少も…保険適用外「選択肢の一つに」（TOKYO MX）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5oYktSU0ViWkVKQ0ljM2N1MXNQMGlwSUpMbEY2cFpHY2txcmVIZ0Zic0xsYUlRY3BRQkkxTy1pS1o4OFZGSzhPc0c1NWVOcDR4OVFFaW8zZGtYcklBc1Q0ejBfb2paZVRobDhUS3E1YWhHckRjcVlUNVR4UFlCT2M?oc=5)
+
+2026-12-16 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5oYktSU0ViWkVKQ0ljM2N1MXNQMGlwSUpMbEY2cFpHY2txcmVIZ0Zic0xsYUlRY3BRQkkxTy1pS1o4OFZGSzhPc0c1NWVOcDR4OVFFaW8zZGtYcklBc1Q0ejBfb2paZVRobDhUS3E1YWhHckRjcVlUNVR4UFlCT2M?oc=5)
 
 ---
 
@@ -404,6 +434,16 @@ last_modified_at: 2026-12-17
 
 ---
 
+### [肝がん、乳がんが多い都道府県は？「がんの県民性」を知る｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Ea3d1VDlKNTgwODlqWlhRb3Rvcm9OcWVGdWVXWk4tdWpCTTBkNTJIQldzbnBoWDZ3UlZnOEFhWmZCU3Nxb0Nvcm5JZ09BbjBUV3hBdEd5dGxpMG93czRV?oc=5)
+
+2026-12-13 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span> <span class="news-indication-tag">肝がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症；「肝がん」→ 予測適応症「liver sarcoma」（L5）</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Ea3d1VDlKNTgwODlqWlhRb3Rvcm9OcWVGdWVXWk4tdWpCTTBkNTJIQldzbnBoWDZ3UlZnOEFhWmZCU3Nxb0Nvcm5JZ09BbjBUV3hBdEd5dGxpMG93czRV?oc=5)
+
+---
+
 ### [食道がんに腫瘍溶解ウイルス「テロメライシン」発売――岡山大学発の研究を実用化｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PcGw5U00tcjB5d202TVJ3eTA5VTRvN0hZUl9xQTFLWC1WTkJzVTRQdjBPOW5fa1Jobl9HYVdua3FmWmszdC0waGw1d2NJZFp2SGpha0J0NUpJb0Ita0hZ?oc=5)
 
 2026-12-13 <span class="news-indication-tag">腫瘍</span> <span class="news-indication-tag">食道がん</span>
@@ -501,46 +541,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
 
 出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdmpxU2UyRjh3eldSN1BNYWNlM2RQS3VvREF0VTA0ajVXNExTSWRsSHQ0dUk3S096dUhpdEVhcDM5QkprVzJ1dENVU3oyanhRRjI4eXJodjctdE5jV0lhNkdESjdwZEZVTXh4cGs1OFpGUkdlOGM0bWFmZFVHa2ZsUU5mVDk4NmF4?oc=5)
-
----
-
-### [未治療HER2陽性進行乳癌にHER2標的ADCのtrastuzumab rezetecan単剤および併用療法は標準治療と比較してPFSを有意に延長【SABCS 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPR2UxRjcwckxkc3pPYUhpRTliZnl5YVZvLUhWUzNZOW1CU1FiWVBiV0pZaUl5UW1qeWp3U3AtM005UkpFYkg1MWgyRU0ySEJLeFlPNXhIb2VTckNjaWpyWncybFRXZlhIcmx0SDU3NklPaWJuUjJoTHBZSkZQWnhmODBqX3VNRVpO?oc=5)
-
-2026-12-12 <span class="news-drug-tag">Trastuzumab</span> <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
-
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPR2UxRjcwckxkc3pPYUhpRTliZnl5YVZvLUhWUzNZOW1CU1FiWVBiV0pZaUl5UW1qeWp3U3AtM005UkpFYkg1MWgyRU0ySEJLeFlPNXhIb2VTckNjaWpyWncybFRXZlhIcmx0SDU3NklPaWJuUjJoTHBZSkZQWnhmODBqX3VNRVpO?oc=5)
-
----
-
-### [ER陽性HER2陰性進行乳癌の1次治療で経口SERDカミゼストラントとパルボシクリブ併用はアナストロゾールとパルボシクリブ併用と比べPFSは数値上改善したが有意差は認めず【SABCS 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSktIcFJsR0tXalBjd0ZVSWFaRUNuTms4QTc4VEkwUjM1QzRFdzdDY0ItLXJNSTk5RERZamVuTUJzU1ltSmpoMXhfMlRzNFBobDJRNjV3U0FmQ0d5d1pkVWIwanR1cFBabUtMRlljY2JtNUswV1ZTTTdrX1VOWnZ5MGVQWG1lYm8z?oc=5)
-
-2026-12-12 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
-
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSktIcFJsR0tXalBjd0ZVSWFaRUNuTms4QTc4VEkwUjM1QzRFdzdDY0ItLXJNSTk5RERZamVuTUJzU1ltSmpoMXhfMlRzNFBobDJRNjV3U0FmQ0d5d1pkVWIwanR1cFBabUtMRlljY2JtNUswV1ZTTTdrX1VOWnZ5MGVQWG1lYm8z?oc=5)
-
----
-
-### [内分泌療法既治療のER陽性ESR1変異陽性進行乳癌でSERDのイムルネストラントは医師選択内分泌療法よりOS中央値が11カ月長いも有意差は示せず【SABCS 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVEEtZDRIcmZrU0JBeDhMd1FueURObHVTSHR0UnZJRXdndkw1M1JkS1VVN1lpc0tvTS1TOTNIR0NSdF96R0IwWElLV1o3Z0dqLW1jZVlCeFkxS1dBcmlRZzRxN2xvNTVQWUFlZE9sODVfbU0wOVZhV3hvVDlfM1ZocldnSlNzaWZx?oc=5)
-
-2026-12-12 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
-
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVEEtZDRIcmZrU0JBeDhMd1FueURObHVTSHR0UnZJRXdndkw1M1JkS1VVN1lpc0tvTS1TOTNIR0NSdF96R0IwWElLV1o3Z0dqLW1jZVlCeFkxS1dBcmlRZzRxN2xvNTVQWUFlZE9sODVfbU0wOVZhV3hvVDlfM1ZocldnSlNzaWZx?oc=5)
-
----
-
-### [厚労省が指針改正…乳がん検診後の「高濃度乳房通知」をめぐる問題と不安【中川恵一 がんサバイバーの知恵】](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUMGR0OE8tUTdwQjRKblhqampLeWt0Z1lqcUY4ckRlTmt1WUxmRUNXZ1I1d3NPM3BEal9PSVNnbVhaekROa18xREhFYkh6ZE40cXJ3Q2ZTU1VyZ3VqSmlVWTNqc2Y?oc=5)
-
-2026-12-11 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [Infoseek](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUMGR0OE8tUTdwQjRKblhqampLeWt0Z1lqcUY4ckRlTmt1WUxmRUNXZ1I1d3NPM3BEal9PSVNnbVhaekROa18xREhFYkh6ZE40cXJ3Q2ZTU1VyZ3VqSmlVWTNqc2Y?oc=5) · [日刊ゲンダイDIGITAL](https://news.google.com/rss/articles/CBMia0FVX3lxTE8yajhRTEE4MkNIdGx3Y0RVcllmN21PcHllTE15dXFJVHZnTnB3Z0czdWlkRDlKN200RlYwVVhkNlB6LW04NERERzRqeTN6X0hSVDdabVFmeWZiYmVMUzlnQXg3VkUtMWd3VVM4?oc=5)
 
 ---
 

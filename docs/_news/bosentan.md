@@ -42,6 +42,16 @@ last_modified_at: 2026-12-17
 
 ## 関連ニュース（50 件）
 
+### [痛風と脳卒中の治療において、伝統医学と現代医学を組み合わせる。](https://news.google.com/rss/articles/CBMikwFBVV95cUxOblRJYkpHSF8tZDA5NThWWlAzYXg5dzhTM2dJQUZZZ2huZEdFWm5PM0pkU2RoMVEtWTJKS042eGxGY0F3M19VWXhJbmx6aVhjSF9TRDVfSFBuNUJ2MjZFR0pKdTF5Q0t3dlQ2Q2lvdi1veVk4UkZCNmJxY3hlZ2VyR2pDZExFOFBOMHNvblNPY2tjUmc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">対応：「痛風」→ 予測適応症「痛風 (gout)」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOblRJYkpHSF8tZDA5NThWWlAzYXg5dzhTM2dJQUZZZ2huZEdFWm5PM0pkU2RoMVEtWTJKS042eGxGY0F3M19VWXhJbmx6aVhjSF9TRDVfSFBuNUJ2MjZFR0pKdTF5Q0t3dlQ2Q2lvdi1veVk4UkZCNmJxY3hlZ2VyR2pDZExFOFBOMHNvblNPY2tjUmc?oc=5)
+
+---
+
 ### [痛風患者は、規制されていない薬剤の使用により、関節の変形や副腎機能不全を発症する。](https://news.google.com/rss/articles/CBMikwFBVV95cUxQYWZScGpNUzhmd1dYbTU5SjRpVFpfV3JuRjdQZ2U5SFJPbkR2VWNXdHVuYzBSQjVnOEZrcWlwanlnUFJqdE9CTG5zRllEQ2dhMEhRemo0TDdidHFfZWwyNThxQk1oaVlZRVBxNlRmakI1T1g2WXYwMzROSTJXZnJfM2k3eTJRc2lwcjRuWGJxYUhSZlU?oc=5)
 
 2026-12-17 <span class="news-indication-tag">痛風</span>
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「痛風」→ 予測適応症「痛風 (gout)」（L5）</span>
 
 出典: [Laodong.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUnRPM2pLQ1lsTkRIRldsZUJZb3ViYm10X1NGbVo0V0c1Mzgxa1VUalMtcllGWTdzLUJwTGZYMWs2QV9hY1NpeG05ZWNZaHB4R2h0X0RicTY1Q1Q5Y0lEdGtLVmszU24yanhncTFrdzAtcVpPYkpmUzVTLVMyNTlUNGpaZmdPYTlhdzJvSXd1eEdMOFJoQThySVU3MnEyQTBveHhOUzRLWkl5UjJmNDNUU0Q5bHNoa3pS?oc=5)
-
----
-
-### [「悪性関節リウマチ」を発症すると初期にどんな変化が現れる？【医師監修】](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EaXZ1Y2Y1X2dzeUpPREpXRWkzTGlCckpySXYxeHRfUl9QOVdaQ0RMaGVnUFNBQjYxRzctRHRHRUpoSXJKQlBTc3pQX3o0ZTNhS3RTN25VQkJVYlFTQ1Jz?oc=5)
-
-2026-12-03 <span class="news-indication-tag">関節リウマチ</span>
-
-<span class="news-basis">対応：「関節リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L4）</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EaXZ1Y2Y1X2dzeUpPREpXRWkzTGlCckpySXYxeHRfUl9QOVdaQ0RMaGVnUFNBQjYxRzctRHRHRUpoSXJKQlBTc3pQX3o0ZTNhS3RTN25VQkJVYlFTQ1Jz?oc=5)
 
 ---
 

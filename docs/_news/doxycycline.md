@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Doxycycline に関するニュースは？">
-<strong>Doxycycline</strong> には現在 <strong>31 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Doxycycline</strong> には現在 <strong>32 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ last_modified_at: 2026-12-17
 <li><strong>エビデンスレベル</strong>: L5</li>
 <li><strong>予測適応症（10 件）</strong>:<ul>
 <li>点状表層角膜炎 (punctate epithelial keratoconjunctivitis)</li>
-<li>otitis externa</li>
+<li class="indication-matched">otitis externa<span class="indication-tag">📰 外耳炎</span></li>
 <li>postinfectious vasculitis</li>
 <li>post-bacterial disorder</li>
 <li>post-infectious syndrome</li>
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/doxycycline/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（31 件）
+## 関連ニュース（32 件）
 
 ### [気管支炎 - NHK ONE](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XSFBadmpxeVNEWGhQMHdPSi1NM3BZM3QwU1pnZ01PSEZvY1gzSzd3ejNSLWtmbkpQY1VjVmRTNFFfN1pLbWtRRlJfcTlDLV9FN0plRWFfdVJrQ3ktdFZJ?oc=5)
 
@@ -51,6 +51,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「気管支炎」→ 既存の適応症</span>
 
 出典: [NHK ONE](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XSFBadmpxeVNEWGhQMHdPSi1NM3BZM3QwU1pnZ01PSEZvY1gzSzd3ejNSLWtmbkpQY1VjVmRTNFFfN1pLbWtRRlJfcTlDLV9FN0plRWFfdVJrQ3ktdFZJ?oc=5)
+
+---
+
+### [愛犬・愛猫の傷病を調査、犬は「外耳炎」、猫は「嘔吐」が最多：「PS保険」のペットメディカルサポート株式会社調べ](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SU0hpRHg3Mnk0VW1RX0hacGlZMDlLYTdlUzBzOXQxRHlQM041SzhDQUNMWVNxLVUtM0pFX2kyb1FqbC1lNlc5bVFUMDJIWkRtWlFOazBsdDBOZUoxeGotNVBxdjBoVExy?oc=5)
+
+2026-12-17 <span class="news-indication-tag">外耳炎</span>
+
+<span class="news-basis">対応：「外耳炎」→ 予測適応症「otitis externa」（L5）</span>
+
+出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SU0hpRHg3Mnk0VW1RX0hacGlZMDlLYTdlUzBzOXQxRHlQM041SzhDQUNMWVNxLVUtM0pFX2kyb1FqbC1lNlc5bVFUMDJIWkRtWlFOazBsdDBOZUoxeGotNVBxdjBoVExy?oc=5)
 
 ---
 

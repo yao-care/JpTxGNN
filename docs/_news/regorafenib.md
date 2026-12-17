@@ -52,13 +52,13 @@ last_modified_at: 2026-12-17
 
 ---
 
-### [日本で公的な検診が勧められる「がん」は？対象となる“5種類”と検診の役割を解説](https://news.google.com/rss/articles/CBMiX0FVX3lxTE50OGl0bjdfUVh0Q3R0QjFnVndlaUctTC16WGRJY1Z6ek4yZjZJbXZhbkpENjZFSXU4c0JZZ2IzY292V3JDNGlFb2hQZ2FfSDY5ejdxMjVtczBWRVVMdDZr?oc=5)
+### [レポートオーシャン株式会社プレスリリース : CAR T細胞療法市場、2035年に269億8230万米ドル規模へ拡大、CAGR17.88％で進む次世代がん免疫療法の市場成長と将来展望](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9UQ1ZwbFlJRzAyXzJTS1VFc2tybkIzSWFiOWJBMGNwSHVRXzI4OF9POERpaWw4WjM1OFE2TU9SYkMtYmFTSGprdFFJM0t4bXZqejRv?oc=5)
 
 2026-12-17 <span class="news-indication-tag">がん</span>
 
 <span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L2）</span>
 
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE50OGl0bjdfUVh0Q3R0QjFnVndlaUctTC16WGRJY1Z6ek4yZjZJbXZhbkpENjZFSXU4c0JZZ2IzY292V3JDNGlFb2hQZ2FfSDY5ejdxMjVtczBWRVVMdDZr?oc=5)
+出典: [ドリームニュース](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9UQ1ZwbFlJRzAyXzJTS1VFc2tybkIzSWFiOWJBMGNwSHVRXzI4OF9POERpaWw4WjM1OFE2TU9SYkMtYmFTSGprdFFJM0t4bXZqejRv?oc=5)
 
 ---
 
@@ -79,6 +79,46 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「癌」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L2）</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMHNWR05jeGJfTUZyUm9KUmtVdnNPa2hJVU5scEJudVpYLTgtTHI3U1p5Q2d1WXI3c00yVHl2TEk4MWItYjlDVlppdnZKSjJDY0E2SmhWUGhMampJYmtwUzNmRDB6Y1hyQ0s3SC1PeW9yZU5qQ0pYOHpydE1uRUV0aEtvT3Q2UHRLdHJIUlh5NjdXSTF3ZlF1RGJxUEZ0c2hSV21CZ0FTbXA?oc=5)
+
+---
+
+### [血液がん根絶なるか…J&J新薬、患者90.5％でがん消失](https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ0tScDVoMzROWmh6VnZQUTg4d2hEdE83RUxfcDBVVlFEZ1J1amVUay1wUHQySC01cnU2MXl5YjR4emt2dXhIMkROenhfUWgtZThHLTVYWm9JWnQ1QnFoQWl0SEFSYlZPelY3RFhGVlZhYnNiX3dObWxYSXJzWTcwNA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">血液がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L2）</span>
+
+出典: [조선일보](https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ0tScDVoMzROWmh6VnZQUTg4d2hEdE83RUxfcDBVVlFEZ1J1amVUay1wUHQySC01cnU2MXl5YjR4emt2dXhIMkROenhfUWgtZThHLTVYWm9JWnQ1QnFoQWl0SEFSYlZPelY3RFhGVlZhYnNiX3dObWxYSXJzWTcwNA?oc=5)
+
+---
+
+### [日本で公的な検診が勧められる「がん」は？対象となる“5種類”と検診の役割を解説](https://news.google.com/rss/articles/CBMiX0FVX3lxTE50OGl0bjdfUVh0Q3R0QjFnVndlaUctTC16WGRJY1Z6ek4yZjZJbXZhbkpENjZFSXU4c0JZZ2IzY292V3JDNGlFb2hQZ2FfSDY5ejdxMjVtczBWRVVMdDZr?oc=5)
+
+2026-12-16 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L2）</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE50OGl0bjdfUVh0Q3R0QjFnVndlaUctTC16WGRJY1Z6ek4yZjZJbXZhbkpENjZFSXU4c0JZZ2IzY292V3JDNGlFb2hQZ2FfSDY5ejdxMjVtczBWRVVMdDZr?oc=5)
+
+---
+
+### [バリウム検査と胸部X線検査は本当に有効か がん検診の2つの疑問](https://news.google.com/rss/articles/CBMijAFBVV95cUxPMUxsbmlKSXFobURTamdIM3duMlN3b1VEYTVUeXhRMXFyblBRSERVQnY4WU1nOEkzdEZINjVTQ0hXQkpkcko1T2kxSFJtNnQxb3lUN0V1cDBWSWY1aHVjbm02Ynh4bVdPOEJKRktsVi1odDM2NThQZ3I4MzNtdkNzQjdHOTVHNi03WjdlTg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L2）</span>
+
+出典: [日経Gooday](https://news.google.com/rss/articles/CBMijAFBVV95cUxPMUxsbmlKSXFobURTamdIM3duMlN3b1VEYTVUeXhRMXFyblBRSERVQnY4WU1nOEkzdEZINjVTQ0hXQkpkcko1T2kxSFJtNnQxb3lUN0V1cDBWSWY1aHVjbm02Ynh4bVdPOEJKRktsVi1odDM2NThQZ3I4MzNtdkNzQjdHOTVHNi03WjdlTg?oc=5)
+
+---
+
+### [画像検査では異常がないのに、腫瘍DNAが残っているとき](https://news.google.com/rss/articles/CBMieEFVX3lxTE10SVpEUzN0ajZBOENibEM5YTFCc01lTVFhTEZDNTRPSlRfNU81M282NXItMkJqWEFRTmxDRFB3WktxRlFsX2xUcVlXUi1tMk4yWGtrbjhYSnZEVmtVa1JlWVFOZ3QtLUEtZnBoOTN0TlVjbmY2bDE2Zw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">腫瘍</span>
+
+<span class="news-basis">対応：「腫瘍」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L2）</span>
+
+出典: [Securities.io](https://news.google.com/rss/articles/CBMieEFVX3lxTE10SVpEUzN0ajZBOENibEM5YTFCc01lTVFhTEZDNTRPSlRfNU81M282NXItMkJqWEFRTmxDRFB3WktxRlFsX2xUcVlXUi1tMk4yWGtrbjhYSnZEVmtVa1JlWVFOZ3QtLUEtZnBoOTN0TlVjbmY2bDE2Zw?oc=5)
 
 ---
 
@@ -252,6 +292,16 @@ last_modified_at: 2026-12-17
 
 ---
 
+### [今年度のがん検診は2月末で終わる市も。しまったお知らせ、今からでも間に合う？（マネーの達人）](https://news.google.com/rss/articles/CBMif0FVX3lxTE44X3N4VlBleUhqWER1ZHdlNWxmQVFDbVNJZUtDQ3NvajZTRWI5UTYweFM4SHdYODlaWk0zNE03Tm0wbW1ISy1Ha0lCRzgtTjdBaXpraEZseEZZZ2Z6SjgtVXJ6N0YzQ3RKbU9KSGxVT1RZWVV6M2s1WUtJYUxmX1E?oc=5)
+
+2026-12-15 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L2）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE44X3N4VlBleUhqWER1ZHdlNWxmQVFDbVNJZUtDQ3NvajZTRWI5UTYweFM4SHdYODlaWk0zNE03Tm0wbW1ISy1Ha0lCRzgtTjdBaXpraEZseEZZZ2Z6SjgtVXJ6N0YzQ3RKbU9KSGxVT1RZWVV6M2s1WUtJYUxmX1E?oc=5)
+
+---
+
 ### [Ⅱ期トリプルネガティブ乳がんの70代女性、標準治療で使う免疫系治療薬の副作用が心配 がん電話相談から](https://news.google.com/rss/articles/CBMidkFVX3lxTE5xcTZCUXo5MkpPV09VNGM1a1p4MWF1b1NZejVsV3hEbHNMOEkzYUcwQ0VkM1JGZDFzTFc5SXBPVmZUZE0wUndnWU5hczlJUGJ2YXZlOUFMQ3p6bjlfNTdlS2lCaXQ2ZTFnY0NJZ1dvNDVmb204Nmc?oc=5)
 
 2026-12-14 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">トリプルネガティブ乳がん</span>
@@ -392,6 +442,16 @@ last_modified_at: 2026-12-17
 
 ---
 
+### [肝がん、乳がんが多い都道府県は？「がんの県民性」を知る｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Ea3d1VDlKNTgwODlqWlhRb3Rvcm9OcWVGdWVXWk4tdWpCTTBkNTJIQldzbnBoWDZ3UlZnOEFhWmZCU3Nxb0Nvcm5JZ09BbjBUV3hBdEd5dGxpMG93czRV?oc=5)
+
+2026-12-13 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span> <span class="news-indication-tag">肝がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L2）</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Ea3d1VDlKNTgwODlqWlhRb3Rvcm9OcWVGdWVXWk4tdWpCTTBkNTJIQldzbnBoWDZ3UlZnOEFhWmZCU3Nxb0Nvcm5JZ09BbjBUV3hBdEd5dGxpMG93czRV?oc=5)
+
+---
+
 ### [食道がんに腫瘍溶解ウイルス「テロメライシン」発売――岡山大学発の研究を実用化｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PcGw5U00tcjB5d202TVJ3eTA5VTRvN0hZUl9xQTFLWC1WTkJzVTRQdjBPOW5fa1Jobl9HYVdua3FmWmszdC0waGw1d2NJZFp2SGpha0J0NUpJb0Ita0hZ?oc=5)
 
 2026-12-13 <span class="news-indication-tag">腫瘍</span> <span class="news-indication-tag">食道がん</span>
@@ -479,66 +539,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L2）</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1fRHBTa0tuSEdxMTdQYkRFdjVzWV9iNWJQTDkwdnZpRVdNN0phQjhXOUlONHR3VVJTZ2NoOFdiaFk4UWRjRzBDLVdkaVNLNS15?oc=5)
-
----
-
-### [医師「無意識にやってしまっている」→実は『がん』を発症させる原因に…注意すべき「4つのNG生活習慣」とは？](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9KeFR5Rm9iblZpclVvMDdteEZFRUFFR0Y1ajZYOS1tWld4ODQ2eW5CMDBsdnJpWVNtZDBUVzFJSDhyT09KekppdU10RTNaZmc?oc=5)
-
-2026-12-12 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L2）</span>
-
-出典: [TRILL](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9KeFR5Rm9iblZpclVvMDdteEZFRUFFR0Y1ajZYOS1tWld4ODQ2eW5CMDBsdnJpWVNtZDBUVzFJSDhyT09KekppdU10RTNaZmc?oc=5)
-
----
-
-### [リエン・チウ・ワードは、困難な状況にある女性を対象にがん検診を実施している。](https://news.google.com/rss/articles/CBMinwFBVV95cUxNbERoQU5RUlUwWjhiRGtLdFFpamNvVnBxbzY3TWx1VHJQeXNaVDBhUy1RTDVUQ2pyWDVncDdmbzFhMnBVT2ZXQTcweFA0M3l5Sktndzk5Nzluek9uSktPMm1VR1NJZC1SUzlYeWFPbUlTVjF5R0VzdGJlQ1FpSXZQUGw2ckJFZHJFTVVmRTY1SkJ6MWdpVWJYZnVJRFRkNUE?oc=5)
-
-2026-12-12 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L2）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNbERoQU5RUlUwWjhiRGtLdFFpamNvVnBxbzY3TWx1VHJQeXNaVDBhUy1RTDVUQ2pyWDVncDdmbzFhMnBVT2ZXQTcweFA0M3l5Sktndzk5Nzluek9uSktPMm1VR1NJZC1SUzlYeWFPbUlTVjF5R0VzdGJlQ1FpSXZQUGw2ckJFZHJFTVVmRTY1SkJ6MWdpVWJYZnVJRFRkNUE?oc=5)
-
----
-
-### [がん治療における新たなアプローチの発見。](https://news.google.com/rss/articles/CBMigwFBVV95cUxPaWVIbHdmRlg0VV9zNEkwelE0Vk1kRTZrRjJXR1ZJbDNvel94aE5UXzlaN1B5eEJsWk1ObjhyLXhYS1lHRzZERFNoVHVodDlta1V1aU1aUnJRSkJPZUFQNDZpWjN6LWdGRFllR3N6LXFwVENsdXp5TXpNWkhsNjEybnI1aw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L2）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxPaWVIbHdmRlg0VV9zNEkwelE0Vk1kRTZrRjJXR1ZJbDNvel94aE5UXzlaN1B5eEJsWk1ObjhyLXhYS1lHRzZERFNoVHVodDlta1V1aU1aUnJRSkJPZUFQNDZpWjN6LWdGRFllR3N6LXFwVENsdXp5TXpNWkhsNjEybnI1aw?oc=5)
-
----
-
-### [「治ってごめんなさい」という気持ちにも…33歳で血液のがんを患ったママYouTuber…寛解後に「がん商法かよ」と批判されるようになったワケ（集英社オンライン）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1pZHE1cE9qMEZTeHNPempxRFF0X1QzSXNHQ3hEaExwcGxfLWFDTVJsM0hwZDBsMTJJSTk1Y3p5elNYVks2LWctbEZfaHFLQ2NUcGRIY1ZjX1NMZ0lCMUVDUGhOLUVKcXE5TnJjbTZiX2hkemVuQk9XYWp6X2Vzalk?oc=5)
-
-2026-12-12 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L2）</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1pZHE1cE9qMEZTeHNPempxRFF0X1QzSXNHQ3hEaExwcGxfLWFDTVJsM0hwZDBsMTJJSTk1Y3p5elNYVks2LWctbEZfaHFLQ2NUcGRIY1ZjX1NMZ0lCMUVDUGhOLUVKcXE5TnJjbTZiX2hkemVuQk9XYWp6X2Vzalk?oc=5)
-
----
-
-### [「治ってごめんなさい」という気持ちにも…33歳で血液のがんを患ったママYouTuber…寛解後に「がん商法かよ」と批判されるようになったワケ - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTFAtem5rWkNlOHk1LWYzNEpzeWhlS2FxYW00NjRneUlhSEc4djBoNTRrVTNWLWFUNi1mX2ktR2xGdWNXYVVGV1d0Vm1hdlEtdTA2N0xIZTF6QUVfOVJ5Q0dSQ0ZIR25fUV8yMEtkeWNR?oc=5)
-
-2026-12-12 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L2）</span>
-
-出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTFAtem5rWkNlOHk1LWYzNEpzeWhlS2FxYW00NjRneUlhSEc4djBoNTRrVTNWLWFUNi1mX2ktR2xGdWNXYVVGV1d0Vm1hdlEtdTA2N0xIZTF6QUVfOVJ5Q0dSQ0ZIR25fUV8yMEtkeWNR?oc=5)
-
----
-
-### [Cartography CEOケビン・パーカー氏、腫瘍学は標的あたり10薬剤で新規標的が不足——Keytrudaが届かない大腸がんの95%を対象にLY6G6Dから着手 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zMnRmWWlBZGxXVmFaT0J0My1DTVlMSUM5OS1GR0tCV0NfQm4zVVZXb1VBRk1HbHVma0ItWklXQU5vNjNVRG8zekp2M2thOHQ5aTFpWG83Rm9Mdw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">腫瘍</span> <span class="news-indication-tag">大腸がん</span>
-
-<span class="news-basis">対応：「腫瘍」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L2）</span>
-
-出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zMnRmWWlBZGxXVmFaT0J0My1DTVlMSUM5OS1GR0tCV0NfQm4zVVZXb1VBRk1HbHVma0ItWklXQU5vNjNVRG8zekp2M2thOHQ5aTFpWG83Rm9Mdw?oc=5)
 
 ---
 

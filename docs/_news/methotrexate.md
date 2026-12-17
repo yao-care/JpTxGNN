@@ -41,6 +41,26 @@ last_modified_at: 2026-12-17
 
 ## 関連ニュース（50 件）
 
+### [稲垣来泉＞新海誠監督最新作でヒロイン務める15歳 白血病の娘役で話題 今夏放送の「GTO」では生徒役も（MANTANWEB）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1MTWt5Qk1UX2lHOG9wVi1wN0l2Tlp4WllndHh3cGpzMVFFQmZoSEpLeGd5UExnd2QwR0V0d0VXcHZ2YlQwTVhadVE3OFl5TWM3Wkc4UnRNbzNBcTByamI5bzRTNWluSE8wd2xXeWl0WTdONEpnQzZQZDBiQzhlWm8?oc=5)
+
+2026-12-17 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1MTWt5Qk1UX2lHOG9wVi1wN0l2Tlp4WllndHh3cGpzMVFFQmZoSEpLeGd5UExnd2QwR0V0d0VXcHZ2YlQwTVhadVE3OFl5TWM3Wkc4UnRNbzNBcTByamI5bzRTNWluSE8wd2xXeWl0WTdONEpnQzZQZDBiQzhlWm8?oc=5)
+
+---
+
+### [医療AIはどこで役立つのか 乳がん検診、眼科、創薬の臨床データ](https://news.google.com/rss/articles/CBMipgFBVV95cUxQc0I4MXJpbGFXWWVldUVQcXc4VTlndk1hdFp6UjNITnJVSjluRzZTaWlCQUIyc2ppaHdrU2tkVms1bUQycmF1SzFsWmVOeGV4YWxEcGhtaUNXeTdrWWJ3ckJJNW9JX3RoNVpBQWdfZWVuZTlfZjhHYXBuYnVBczhyOVZqU3RSZVd0Vm93aFAxeDMzRkdVVVZBampoNllfZmY4VUYwZWZ3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [www.razonysaber.com](https://news.google.com/rss/articles/CBMipgFBVV95cUxQc0I4MXJpbGFXWWVldUVQcXc4VTlndk1hdFp6UjNITnJVSjluRzZTaWlCQUIyc2ppaHdrU2tkVms1bUQycmF1SzFsWmVOeGV4YWxEcGhtaUNXeTdrWWJ3ckJJNW9JX3RoNVpBQWdfZWVuZTlfZjhHYXBuYnVBczhyOVZqU3RSZVd0Vm93aFAxeDMzRkdVVVZBampoNllfZmY4VUYwZWZ3?oc=5)
+
+---
+
 ### [乳がんステージ0、経験から得た知識が生んだ不安と安心](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBiV1FmNlFGbTB6LUdmY2ZvZUhBRDlqay01R1dRQ1NmYXFuYUprUTk4LWRObFB5Ykc5UUlZMkgyTV9oUnlLZ0VTanpGaDFQdjg5NXZz?oc=5)
 
 2026-12-17 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
@@ -61,6 +81,36 @@ last_modified_at: 2026-12-17
 
 ---
 
+### [血液がん根絶なるか…J&J新薬、患者90.5％でがん消失](https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ0tScDVoMzROWmh6VnZQUTg4d2hEdE83RUxfcDBVVlFEZ1J1amVUay1wUHQySC01cnU2MXl5YjR4emt2dXhIMkROenhfUWgtZThHLTVYWm9JWnQ1QnFoQWl0SEFSYlZPelY3RFhGVlZhYnNiX3dObWxYSXJzWTcwNA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">血液がん</span>
+
+<span class="news-basis">対応：「血液がん」→ 既存の適応症</span>
+
+出典: [조선일보](https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ0tScDVoMzROWmh6VnZQUTg4d2hEdE83RUxfcDBVVlFEZ1J1amVUay1wUHQySC01cnU2MXl5YjR4emt2dXhIMkROenhfUWgtZThHLTVYWm9JWnQ1QnFoQWl0SEFSYlZPelY3RFhGVlZhYnNiX3dObWxYSXJzWTcwNA?oc=5)
+
+---
+
+### [米Charm TherapeuticsのCBOベバリー・カー氏、AIプラットフォームを手放し急性骨髄性白血病薬1本と新規資金8,000万ドルに賭ける - BigGo ファイナンス](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Da1BMRVFyM1VBYTFWSm1OWHdBTi1KOE1mTlYwTVJzYVJmbjh5NmhRam5USDVzQnlqSHhMdWhyVXBwSk1wUjZEUGxyYkxGcld5dks1b0RtbGRDUQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">骨髄性白血病</span>
+
+<span class="news-basis">対応：「骨髄性白血病」→ 既存の適応症</span>
+
+出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Da1BMRVFyM1VBYTFWSm1OWHdBTi1KOE1mTlYwTVJzYVJmbjh5NmhRam5USDVzQnlqSHhMdWhyVXBwSk1wUjZEUGxyYkxGcld5dks1b0RtbGRDUQ?oc=5)
+
+---
+
+### [頭痛、長引く発熱、16歳の少女が白血病を発症](https://news.google.com/rss/articles/CBMipgFBVV95cUxPUEhXa29lUjgzTmlrekhESmxHNzlqYWdIaEtJYlhITjktVVlLbFE2TjREUklXYXFrS0tmU3ItUXkxMUEydjg2aV9McDZmNE9pQ2gtUTZLb21fOGRnaWxfdFlnS0Jab01ocnk1UDlYd29hdmZ1bC1FS0dLZGhvaDBIZEVXSXdwUERrak9GLXdDakcwSWJzY0VfUGJYUE5PMnNKeU1raEx3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">頭痛</span> <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [Laodong.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxPUEhXa29lUjgzTmlrekhESmxHNzlqYWdIaEtJYlhITjktVVlLbFE2TjREUklXYXFrS0tmU3ItUXkxMUEydjg2aV9McDZmNE9pQ2gtUTZLb21fOGRnaWxfdFlnS0Jab01ocnk1UDlYd29hdmZ1bC1FS0dLZGhvaDBIZEVXSXdwUERrak9GLXdDakcwSWJzY0VfUGJYUE5PMnNKeU1raEx3?oc=5)
+
+---
+
 ### [白血病は「分子標的薬」が登場して治療が劇的に進歩した【「白血病」は不治の病から治療できる時代に】#1](https://news.google.com/rss/articles/CBMijgFBVV95cUxNLWh6LWsxSUp5bFlrQU1NSTBxWUJrSU1FMHVMNHhmcHpSSVdnRkJfc2pqaXNFUHZnT1Z6ekVDeUtEZXoyZWZnV0FRY1FJdkU0SDc5U2ZtMlBrQlhXcHBCdmh4aUYtZy1VTDlLTUNvNFNfRGVJQU1PMGo2WHY5Y195X3FOX1MyMlNMOC1XRUl30gGKAUFVX3lxTFBmWmpqSGpyU3c1cXE5U213ZVZyc3BPTnlNenlFV3hiaXZLUnJxbWNpNEZZTVF2dE5lNXhPRDhSY05CdE5sZlgxSkhwSG5UaGhMRVpSSmpxMHpBTDBNSzBFMmFMZzhfWHI0Q0x3RmVfSzJWT1ZVOEVJZ042RW5UMjZkNkRfOHB1aDc1Zw?oc=5)
 
 2026-12-16 <span class="news-indication-tag">白血病</span>
@@ -68,6 +118,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「白血病」→ 既存の適応症</span>
 
 出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNLWh6LWsxSUp5bFlrQU1NSTBxWUJrSU1FMHVMNHhmcHpSSVdnRkJfc2pqaXNFUHZnT1Z6ekVDeUtEZXoyZWZnV0FRY1FJdkU0SDc5U2ZtMlBrQlhXcHBCdmh4aUYtZy1VTDlLTUNvNFNfRGVJQU1PMGo2WHY5Y195X3FOX1MyMlNMOC1XRUl30gGKAUFVX3lxTFBmWmpqSGpyU3c1cXE5U213ZVZyc3BPTnlNenlFV3hiaXZLUnJxbWNpNEZZTVF2dE5lNXhPRDhSY05CdE5sZlgxSkhwSG5UaGhMRVpSSmpxMHpBTDBNSzBFMmFMZzhfWHI0Q0x3RmVfSzJWT1ZVOEVJZ042RW5UMjZkNkRfOHB1aDc1Zw?oc=5)
+
+---
+
+### [発達による関節痛を疑い、診察で白血病と診断](https://news.google.com/rss/articles/CBMisAFBVV95cUxNTjdIM01fU0VZSzJTNjZwTXVZLUE0ZnpRRE5wOEdFR3QzU2R3djJFT0JtTFpXa0l2SVB4bndUdW5jb3pTekR6V0Zscjh0NWpiUFJKSTEtb2tMVVlwWnhWaGNtS1BvQllLbWxUbU8wVy1WNjQ4RF9fbDBhTlpNWWZBZXZqR2NER1NlZHptTmEwQXhoOFlid1E5SnI2a2pNa2JaWWN0TWRnLTczY0NmVFc3ag?oc=5)
+
+2026-12-16 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [Laodong.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxNTjdIM01fU0VZSzJTNjZwTXVZLUE0ZnpRRE5wOEdFR3QzU2R3djJFT0JtTFpXa0l2SVB4bndUdW5jb3pTekR6V0Zscjh0NWpiUFJKSTEtb2tMVVlwWnhWaGNtS1BvQllLbWxUbU8wVy1WNjQ4RF9fbDBhTlpNWWZBZXZqR2NER1NlZHptTmEwQXhoOFlid1E5SnI2a2pNa2JaWWN0TWRnLTczY0NmVFc3ag?oc=5)
 
 ---
 
@@ -91,6 +151,26 @@ last_modified_at: 2026-12-17
 
 ---
 
+### [小児の骨痛症状に基づいて、急性白血病の可能性に注意してください。](https://news.google.com/rss/articles/CBMijAFBVV95cUxPNGlzN1dIZV83MU82aHBaNi1uSXQwZzlHUGRfeEtGTlppTTZhY1UweGlvSnl3azdnTGtVMjlVWER5dVdSSldSX0JhMFNtU0VvSlhpTEZHTk9kdkRlYm1JZ0NrQjRvejJCTnVVRHhaSGxFUzJ3ZHhmYUY4X0lTdHZHbnlIYmx6cEJJRm9ySA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxPNGlzN1dIZV83MU82aHBaNi1uSXQwZzlHUGRfeEtGTlppTTZhY1UweGlvSnl3azdnTGtVMjlVWER5dVdSSldSX0JhMFNtU0VvSlhpTEZHTk9kdkRlYm1JZ0NrQjRvejJCTnVVRHhaSGxFUzJ3ZHhmYUY4X0lTdHZHbnlIYmx6cEJJRm9ySA?oc=5)
+
+---
+
+### [「自分自身に期待してきた」急性白血病の診断から10年。アルビレックス新潟・早川史哉が今、最高の自分を実感する理由【コラム】](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3ZGxwV3pnaWJUaEtwaDVyT3E1RVNIWl9kbnp0enNub1FzR2ZQemd4YXNqLUtkc0t1SW4tR1k4bE9QekFKdTNRZVFYRm5tNzZTaXluMkVrR0R0TWxDUmVMSVYxWEw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [フットボールチャンネル](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3ZGxwV3pnaWJUaEtwaDVyT3E1RVNIWl9kbnp0enNub1FzR2ZQemd4YXNqLUtkc0t1SW4tR1k4bE9QekFKdTNRZVFYRm5tNzZTaXluMkVrR0R0TWxDUmVMSVYxWEw?oc=5)
+
+---
+
 ### [「乳がん」の手術と同時に乳房を再建できる？再建の“2つのタイミング”と選び方 (2026年12月16日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5WkZJNUx0UU50R0J1SEV2aWloeXFPQVVQMW8yLTFZbE5NNTFCbmRmZXV3bHRTM05lLWFYMm1nSThKd1U5eVctNmFVbDhIcG9LbWdXZy1MMlZ5VmR3cEE?oc=5)
 
 2026-12-16 <span class="news-indication-tag">乳がん</span>
@@ -98,6 +178,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5WkZJNUx0UU50R0J1SEV2aWloeXFPQVVQMW8yLTFZbE5NNTFCbmRmZXV3bHRTM05lLWFYMm1nSThKd1U5eVctNmFVbDhIcG9LbWdXZy1MMlZ5VmR3cEE?oc=5)
+
+---
+
+### [“切らない乳がん治療”開始から1年 体への負担少も…保険適用外「選択肢の一つに」（TOKYO MX）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5oYktSU0ViWkVKQ0ljM2N1MXNQMGlwSUpMbEY2cFpHY2txcmVIZ0Zic0xsYUlRY3BRQkkxTy1pS1o4OFZGSzhPc0c1NWVOcDR4OVFFaW8zZGtYcklBc1Q0ejBfb2paZVRobDhUS3E1YWhHckRjcVlUNVR4UFlCT2M?oc=5)
+
+2026-12-16 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5oYktSU0ViWkVKQ0ljM2N1MXNQMGlwSUpMbEY2cFpHY2txcmVIZ0Zic0xsYUlRY3BRQkkxTy1pS1o4OFZGSzhPc0c1NWVOcDR4OVFFaW8zZGtYcklBc1Q0ejBfb2paZVRobDhUS3E1YWhHckRjcVlUNVR4UFlCT2M?oc=5)
 
 ---
 
@@ -301,6 +391,16 @@ last_modified_at: 2026-12-17
 
 ---
 
+### [肝がん、乳がんが多い都道府県は？「がんの県民性」を知る｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Ea3d1VDlKNTgwODlqWlhRb3Rvcm9OcWVGdWVXWk4tdWpCTTBkNTJIQldzbnBoWDZ3UlZnOEFhWmZCU3Nxb0Nvcm5JZ09BbjBUV3hBdEd5dGxpMG93czRV?oc=5)
+
+2026-12-13 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span> <span class="news-indication-tag">肝がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Ea3d1VDlKNTgwODlqWlhRb3Rvcm9OcWVGdWVXWk4tdWpCTTBkNTJIQldzbnBoWDZ3UlZnOEFhWmZCU3Nxb0Nvcm5JZ09BbjBUV3hBdEd5dGxpMG93czRV?oc=5)
+
+---
+
 ### [セムブリックスは新規作用機序の慢性骨髄性白血病治療薬／ノバルティス ファーマ｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tdF9nOE4wbUt3bW95YWpWa3J1cFI1TzRZNHVYcnB4b3RxUFRWQTBsdXk2a3I5cGV6R2hSRHQ1Rl94NTFOMk9hSTh2SkxhUjZFTFlmZFNCdmkwSjhjYk9v?oc=5)
 
 2026-12-13 <span class="news-indication-tag">慢性骨髄性白血病</span>
@@ -438,106 +538,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
 
 出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVEEtZDRIcmZrU0JBeDhMd1FueURObHVTSHR0UnZJRXdndkw1M1JkS1VVN1lpc0tvTS1TOTNIR0NSdF96R0IwWElLV1o3Z0dqLW1jZVlCeFkxS1dBcmlRZzRxN2xvNTVQWUFlZE9sODVfbU0wOVZhV3hvVDlfM1ZocldnSlNzaWZx?oc=5)
-
----
-
-### [【闘病】親しい友人にも病気を隠していた… 『悪性関節リウマチ』を公表し「気持ちが楽に」](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGSjd5ek10aThyM08taVA4SVI4TXpGZV84dWxQbm11YkFJdldYTEFwdWNUcS1GMDI5Z3J4WlBwRklmOGJ0NlVwNGdJTUExSEZNbzhwQ3VZVnBaaTBMalFJ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">関節リウマチ</span>
-
-<span class="news-basis">対応：「関節リウマチ」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGSjd5ek10aThyM08taVA4SVI4TXpGZV84dWxQbm11YkFJdldYTEFwdWNUcS1GMDI5Z3J4WlBwRklmOGJ0NlVwNGdJTUExSEZNbzhwQ3VZVnBaaTBMalFJ?oc=5)
-
----
-
-### [関節リウマチ治療…従来の治療薬では不十分なケースで使われるクスリ【高齢者の正しいクスリとの付き合い方】](https://news.google.com/rss/articles/CBMiX0FVX3lxTE44dHpSMmxEbHFTQUNqeXVOQ0NVRG0tVXg3RmJMMWRHMFpWU0pIWG0zTkJSaGZhNVE0QUhVMEZQTGNSaGhvbXBEVTNSSjZZNk92ekFzaFNCTlFUNXZIVEFz?oc=5)
-
-2026-12-11 <span class="news-indication-tag">関節リウマチ</span>
-
-<span class="news-basis">対応：「関節リウマチ」→ 既存の適応症</span>
-
-出典: [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiX0FVX3lxTE44dHpSMmxEbHFTQUNqeXVOQ0NVRG0tVXg3RmJMMWRHMFpWU0pIWG0zTkJSaGZhNVE0QUhVMEZQTGNSaGhvbXBEVTNSSjZZNk92ekFzaFNCTlFUNXZIVEFz?oc=5) · [日刊ゲンダイDIGITAL](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VMkE2RlJza0dDbHdVUFE1dm56MUxUNnVCUmZDdFFTTFY4UUtjQ3BnYnNKN2UwWUVfa20wR0xPQzhhOGd4Ykp5N0UxVWdlMDdNcHpfTEtkc29FYmE3WWxHcVdvTDFTLVQ2?oc=5)
-
----
-
-### [厚労省が指針改正…乳がん検診後の「高濃度乳房通知」をめぐる問題と不安【中川恵一 がんサバイバーの知恵】](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUMGR0OE8tUTdwQjRKblhqampLeWt0Z1lqcUY4ckRlTmt1WUxmRUNXZ1I1d3NPM3BEal9PSVNnbVhaekROa18xREhFYkh6ZE40cXJ3Q2ZTU1VyZ3VqSmlVWTNqc2Y?oc=5)
-
-2026-12-11 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [Infoseek](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUMGR0OE8tUTdwQjRKblhqampLeWt0Z1lqcUY4ckRlTmt1WUxmRUNXZ1I1d3NPM3BEal9PSVNnbVhaekROa18xREhFYkh6ZE40cXJ3Q2ZTU1VyZ3VqSmlVWTNqc2Y?oc=5) · [日刊ゲンダイDIGITAL](https://news.google.com/rss/articles/CBMia0FVX3lxTE8yajhRTEE4MkNIdGx3Y0RVcllmN21PcHllTE15dXFJVHZnTnB3Z0czdWlkRDlKN200RlYwVVhkNlB6LW04NERERzRqeTN6X0hSVDdabVFmeWZiYmVMUzlnQXg3VkUtMWd3VVM4?oc=5)
-
----
-
-### [関節リウマチ治療…従来の治療薬では不十分なケースで使われるクスリ｜高齢者の正しいクスリとの付き合い方](https://news.google.com/rss/articles/CBMia0FVX3lxTE9mLWM3NHRaeUdUTlhIbEFoUHFNWXZnNHJfUy1OSXAtcnJScGdTZ1RIUmFmdU5tZWxrcUZRU2F4NW9WbVpqTEI5RWFrY1FrRWF5RFZDNTR3N1RuY0hNcGgta25CSVVreDl2TUc0?oc=5)
-
-2026-12-11 <span class="news-indication-tag">関節リウマチ</span>
-
-<span class="news-basis">対応：「関節リウマチ」→ 既存の適応症</span>
-
-出典: [日刊ゲンダイDIGITAL](https://news.google.com/rss/articles/CBMia0FVX3lxTE9mLWM3NHRaeUdUTlhIbEFoUHFNWXZnNHJfUy1OSXAtcnJScGdTZ1RIUmFmdU5tZWxrcUZRU2F4NW9WbVpqTEI5RWFrY1FrRWF5RFZDNTR3N1RuY0hNcGgta25CSVVreDl2TUc0?oc=5)
-
----
-
-### [乳がん「切らない」選択肢に期待、針を刺し焼滅 手術痕目立たず、浜松医療センター](https://news.google.com/rss/articles/CBMiVEFVX3lxTE4ySUxVd0pzdGNqeGlSaE5PWWpXUmVGMW83VFdRaGJNekQ2RzdMdHZ2aTU0ZDV0R3hDdmV0b1FfZ2g1bFA5Rnl4Q3lxUzZ4a240WnU2aw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [中日新聞Web](https://news.google.com/rss/articles/CBMiVEFVX3lxTE4ySUxVd0pzdGNqeGlSaE5PWWpXUmVGMW83VFdRaGJNekQ2RzdMdHZ2aTU0ZDV0R3hDdmV0b1FfZ2g1bFA5Rnl4Q3lxUzZ4a240WnU2aw?oc=5) · [47NEWS](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB2ek40TlJPcDl0RXBKUjNGS2J3UV96WDl0ZVFVMkxEQ2F4OWFnWnRyODVoWWliRm1pbkl0TDFXNFYyUHdfZmZ4RWZNMA?oc=5)
-
----
-
-### [あす乳がんと卵巣がんを学ぶ公開講座](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JaC13NzlJTjRGTFdmRXN1UUIyOVBLQVBCWXdILW9KcW5ncjdQck5VM2ZURWZib19OczJnckZIX0FTUS1Wc2YxNFBjQjByTDBjcDF0T3BiVUNjUQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">乳がん</span> <span class="news-indication-tag">卵巣がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [北海道新聞デジタル](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JaC13NzlJTjRGTFdmRXN1UUIyOVBLQVBCWXdILW9KcW5ncjdQck5VM2ZURWZib19OczJnckZIX0FTUS1Wc2YxNFBjQjByTDBjcDF0T3BiVUNjUQ?oc=5)
-
----
-
-### [太田裕美さん死去、同い年で同じ乳がん経験者のアグネス・チャンが追悼 生前のやり取り明かす「『頑張ろうね！』と話し合って…」](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QazNGbGp3bGdkWEo2MmhiUGZEaFBuZjBxZWdBME8zeVJkcDRPOVdYcXJNbXRoeERxLUVuQnZvWVphMnZlWGQyYXU0ZGZOX3ZkUzlrR1lGby15WmRXT1E?oc=5)
-
-2026-12-11 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QazNGbGp3bGdkWEo2MmhiUGZEaFBuZjBxZWdBME8zeVJkcDRPOVdYcXJNbXRoeERxLUVuQnZvWVphMnZlWGQyYXU0ZGZOX3ZkUzlrR1lGby15WmRXT1E?oc=5)
-
----
-
-### [【闘病】「片胸モデルもいいじゃない！ これが私！」 右胸を全摘した『乳がん』を経て](https://news.google.com/rss/articles/CBMiX0FVX3lxTE56ektuSERkSEJmXzlKb3Z1cFBlaEd0TTRqSVY2dmxrNnF0V25FcWtCRmFHWmxQMVhQRFpaS25IUVhUS0lSOEhyQ1pwai16R1l3cU40Uy1McXJZckRtNnRR?oc=5)
-
-2026-12-11 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE56ektuSERkSEJmXzlKb3Z1cFBlaEd0TTRqSVY2dmxrNnF0V25FcWtCRmFHWmxQMVhQRFpaS25IUVhUS0lSOEhyQ1pwai16R1l3cU40Uy1McXJZckRtNnRR?oc=5)
-
----
-
-### [【闘病】運動会で走れず「ズル休み」と言われた… 幼少期からの不調は『悪性関節リウマチ』](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRbGZ1WXVaeXB0UWYtSFc4ZWVMUEFaSy1meHAxZ2Y4aFc0clJhTHRKYk1ZMklIV2U1ejcyNkZXb0w0WTlxeEhHMjA2U1BOSmdoR3o2dmNzR0c1MndpaU1F?oc=5)
-
-2026-12-11 <span class="news-indication-tag">関節リウマチ</span>
-
-<span class="news-basis">対応：「関節リウマチ」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRbGZ1WXVaeXB0UWYtSFc4ZWVMUEFaSy1meHAxZ2Y4aFc0clJhTHRKYk1ZMklIV2U1ejcyNkZXb0w0WTlxeEhHMjA2U1BOSmdoR3o2dmNzR0c1MndpaU1F?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5mZnhpcllfQ1U0VkZib1d0NS02eXZ1RVY5YXNqTTROS0R1c2tFVUNHRDRVeWx0UmpZMXA4clVTT2ROdDYzNzAwM29GWUpOT3ZIM3lacDlRcmJZUEVNN21CX3dhVnM3REZCU2xpdkhUdkpuMFo2eWEyS2VmNEw?oc=5)
-
----
-
-### [＜事前調査＞胃がん患者さんへ アンケート内容の事前確認にご協力ください](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDSGNvRng1Y2FBai1jZFNOUEJBT1JYTW1LbnRoSHJQMDJWZXZOTjczTUNWSmc3dWRtVHdoNjA3U3Y5cWptMThndjZNSTVCRlpaZFE?oc=5)
-
-2026-12-11 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">胃がん</span>
-
-<span class="news-basis">対応：「胃がん」→ 既存の適応症</span>
-
-出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDSGNvRng1Y2FBai1jZFNOUEJBT1JYTW1LbnRoSHJQMDJWZXZOTjczTUNWSmc3dWRtVHdoNjA3U3Y5cWptMThndjZNSTVCRlpaZFE?oc=5)
 
 ---
 

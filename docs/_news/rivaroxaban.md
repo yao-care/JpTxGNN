@@ -38,6 +38,16 @@ last_modified_at: 2026-12-17
 
 ## 関連ニュース（50 件）
 
+### [痛風と脳卒中の治療において、伝統医学と現代医学を組み合わせる。](https://news.google.com/rss/articles/CBMikwFBVV95cUxOblRJYkpHSF8tZDA5NThWWlAzYXg5dzhTM2dJQUZZZ2huZEdFWm5PM0pkU2RoMVEtWTJKS042eGxGY0F3M19VWXhJbmx6aVhjSF9TRDVfSFBuNUJ2MjZFR0pKdTF5Q0t3dlQ2Q2lvdi1veVk4UkZCNmJxY3hlZ2VyR2pDZExFOFBOMHNvblNPY2tjUmc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">対応：「痛風」→ 予測適応症「痛風 (gout)」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOblRJYkpHSF8tZDA5NThWWlAzYXg5dzhTM2dJQUZZZ2huZEdFWm5PM0pkU2RoMVEtWTJKS042eGxGY0F3M19VWXhJbmx6aVhjSF9TRDVfSFBuNUJ2MjZFR0pKdTF5Q0t3dlQ2Q2lvdi1veVk4UkZCNmJxY3hlZ2VyR2pDZExFOFBOMHNvblNPY2tjUmc?oc=5)
+
+---
+
 ### [痛風患者は、規制されていない薬剤の使用により、関節の変形や副腎機能不全を発症する。](https://news.google.com/rss/articles/CBMikwFBVV95cUxQYWZScGpNUzhmd1dYbTU5SjRpVFpfV3JuRjdQZ2U5SFJPbkR2VWNXdHVuYzBSQjVnOEZrcWlwanlnUFJqdE9CTG5zRllEQ2dhMEhRemo0TDdidHFfZWwyNThxQk1oaVlZRVBxNlRmakI1T1g2WXYwMzROSTJXZnJfM2k3eTJRc2lwcjRuWGJxYUhSZlU?oc=5)
 
 2026-12-17 <span class="news-indication-tag">痛風</span>
@@ -48,16 +58,6 @@ last_modified_at: 2026-12-17
 
 ---
 
-### [「痛風発作」が起きるとどんな症状が現れるかご存知ですか？対処法についても解説！ (2026年12月16日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE45N1k4YUExSnk1RUxZRGkybHMtOVI5MnFhN0tyN2xzUlZpZEZmdThSSFJiM3pZT2h0SEVZaWxZRC1TbG5rYXVndUx0aTNIX1locERFNjZ0SWUwWU84T0E?oc=5)
-
-2026-12-16 <span class="news-indication-tag">痛風</span>
-
-<span class="news-basis">対応：「痛風」→ 予測適応症「痛風 (gout)」（L5）</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE45N1k4YUExSnk1RUxZRGkybHMtOVI5MnFhN0tyN2xzUlZpZEZmdThSSFJiM3pZT2h0SEVZaWxZRC1TbG5rYXVndUx0aTNIX1locERFNjZ0SWUwWU84T0E?oc=5)
-
----
-
 ### [整形外科の股関節・膝関節手術のときの予防的抗血栓薬はどうする？（解説：後藤 信哉 氏）－2203｜CareNet.com](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1qSzhVNUZzVDc3dmlDVG5Pa01NWG5aWGItRGxkUmVmN2FqZ1VEMDAzQkNWejZqYUNtMVdCWW04dzhTYm9CTGw0ZkM1eGM0TW9nMTAyc2dzT2E2TFNQ?oc=5)
 
 2026-12-16 <span class="news-indication-tag">血栓</span>
@@ -65,6 +65,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「血栓」→ 既存の適応症</span>
 
 出典: [CareNet.com](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1qSzhVNUZzVDc3dmlDVG5Pa01NWG5aWGItRGxkUmVmN2FqZ1VEMDAzQkNWejZqYUNtMVdCWW04dzhTYm9CTGw0ZkM1eGM0TW9nMTAyc2dzT2E2TFNQ?oc=5)
+
+---
+
+### [「痛風発作」が起きるとどんな症状が現れるかご存知ですか？対処法についても解説！ (2026年12月16日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE45N1k4YUExSnk1RUxZRGkybHMtOVI5MnFhN0tyN2xzUlZpZEZmdThSSFJiM3pZT2h0SEVZaWxZRC1TbG5rYXVndUx0aTNIX1locERFNjZ0SWUwWU84T0E?oc=5)
+
+2026-12-16 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">対応：「痛風」→ 予測適応症「痛風 (gout)」（L5）</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE45N1k4YUExSnk1RUxZRGkybHMtOVI5MnFhN0tyN2xzUlZpZEZmdThSSFJiM3pZT2h0SEVZaWxZRC1TbG5rYXVndUx0aTNIX1locERFNjZ0SWUwWU84T0E?oc=5)
 
 ---
 
@@ -145,16 +155,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「痛風」→ 予測適応症「痛風 (gout)」（L5）</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiekFVX3lxTFBkX18tZU5qNjZxV2ktWjdqSXRwLVpHWnhEd1BmNjBlOXktQXp1SlVhMDk2SWJ1OEYzNlNnS1VUNUVPSGJpS0duX09oSmpIeG9Xd2VrZVdWcGdIVHlVS0M0dzY0OS1nNk81T3lhZDRDOGhpbmFEN0oyR1VR?oc=5)
-
----
-
-### [【闘病】夏バテだと思っていた吐き気と体重8kg減…18歳で難病『バッド・キアリ症候群』(メディカルドック)](https://news.yahoo.co.jp/articles/3bca0a0f70d7a30f47990329e6091669f2c4b7fe?source=rss)
-
-2026-12-13 <span class="news-indication-tag">血栓</span>
-
-<span class="news-basis">対応：「血栓」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/3bca0a0f70d7a30f47990329e6091669f2c4b7fe?source=rss) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFB4Y1hpNXpXZUEwQ09EOUhZN09sc0p0VGhXdWlYTXFCT3ZOS0ZvS2ljMjFPNWs4enN1V3pJVmdRMVdhOTZRUDc1d1BzTDJCOVhrZ3N2VWpBTzd3c3hpSjNkMWtZSk9xN2FyNTFWZVFPeENyMVdKVkNMRWZPN1lnOVk?oc=5)
 
 ---
 

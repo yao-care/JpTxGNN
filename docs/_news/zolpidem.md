@@ -56,6 +56,66 @@ last_modified_at: 2026-12-17
 
 ---
 
+### [画像24 / 32＞「統合失調症患者に起きているかもしれない世界」を追体験できる完全没入型イベントが、2024年10/12～14に東京タワーで開催](https://news.google.com/rss/articles/CBMibkFVX3lxTFBpdlVTQWJnZkdWb0FIUDBFSENGazlWSWtzbXc2d20tRDNENlFOSEpLMUIySlpHMzladnkweU4yTU9RN1dXMmY2cjNYZjBjNjJTVkU2VVJuNWZNUGc3ajFCQTF3Ti1fTXByTjhMdzhn?oc=5)
+
+2026-12-17 <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBpdlVTQWJnZkdWb0FIUDBFSENGazlWSWtzbXc2d20tRDNENlFOSEpLMUIySlpHMzladnkweU4yTU9RN1dXMmY2cjNYZjBjNjJTVkU2VVJuNWZNUGc3ajFCQTF3Ti1fTXByTjhMdzhn?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFA2bWhhUzdOVzdIR05UOHFyN1JEWkpCV3hEanNFYU5VdW81V1gzZ0tvOFYxQ04xTUV3YVZXUG9SVWtKV2U5NXV4cHZpMVl2Vm9kTWVxY3N0eXduamhYSkdKVUtoRTlwdU1VdG03Mkxn?oc=5)
+
+---
+
+### [画像9 / 53＞「統合失調症患者に起きているかもしれない世界」とは？幻覚と妄想に苦しむ〝患者の部屋〟をイベントで再現](https://news.google.com/rss/articles/CBMibkFVX3lxTE9CNmhUX1Fwdm9MQnRqTHd5dmhIX2xKc2Z3eFhlY3daNThfX2V4ZXFYZG0xTlVPOFUza3pZbEExUG1PUzZLLXp4OHJGZFl0ajRudlFCUndQcWFBQ0ZXLW5vV3lvOUgyUkF0WDNuNFpn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9CNmhUX1Fwdm9MQnRqTHd5dmhIX2xKc2Z3eFhlY3daNThfX2V4ZXFYZG0xTlVPOFUza3pZbEExUG1PUzZLLXp4OHJGZFl0ajRudlFCUndQcWFBQ0ZXLW5vV3lvOUgyUkF0WDNuNFpn?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1zSDI0dWVZM1dINkFqU0hRMngyczdTdC1ROXptRXprMXM3TEYxVGZrSDFmYUdxN2VEcXQySVcwbksxQWx0OURNNWx0LXNNTGEwcXhnbjFxbFF0N1ZzMHVkaWpHb1NRNUdvWGpQdkF3?oc=5)
+
+---
+
+### [アルカーメス株が12%上昇、睡眠障害薬の第2相試験で良好な結果 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTE96UUhqY3VRX1AzTmZDZnFLSGdsYXhwLUJCaVFCYi1KOTJnMXBZYmctVUk4VnhHbl9tZTgwUlNLbGhGdnMtdjh3bnlzWTVjRnRmSlJkdXF1Q2RBTHhfamoxai1rbmhwLVBZalVjRnlFSjM?oc=5)
+
+2026-12-16 <span class="news-indication-tag">睡眠障害</span>
+
+<span class="news-basis">対応：「睡眠障害」→ 既存の適応症</span>
+
+出典: [Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTE96UUhqY3VRX1AzTmZDZnFLSGdsYXhwLUJCaVFCYi1KOTJnMXBZYmctVUk4VnhHbl9tZTgwUlNLbGhGdnMtdjh3bnlzWTVjRnRmSlJkdXF1Q2RBTHhfamoxai1rbmhwLVBZalVjRnlFSjM?oc=5)
+
+---
+
+### [画像48 / 53＞「統合失調症患者に起きているかもしれない世界」とは？幻覚と妄想に苦しむ〝患者の部屋〟をイベントで再現](https://news.google.com/rss/articles/CBMibkFVX3lxTE1yMFhfamZYRjRGcnpZaUpNMGN1ckIxSlA1NDVPTy1EcURYS2hxZHJxWVUzbmhXOHdDc2tZOFlCNGNzYnNXckg3QVgyUWRPbktia2gzaVM0NVMwXzU3NXBpRHJ0RS12WWF6YUpmRjlR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1yMFhfamZYRjRGcnpZaUpNMGN1ckIxSlA1NDVPTy1EcURYS2hxZHJxWVUzbmhXOHdDc2tZOFlCNGNzYnNXckg3QVgyUWRPbktia2gzaVM0NVMwXzU3NXBpRHJ0RS12WWF6YUpmRjlR?oc=5)
+
+---
+
+### [アルカーメスの睡眠障害薬、フェーズ2試験で主要評価項目を達成 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTE94X0FvbXkwUUZ2VUpCSEF6RENGbmxkMHBiMm8tYXNPdWlOR2FBNTF5VnVRaVM3X3dkdncxR2tNUG1fZzNsd3VLOEVna0k4S0RVUlEyb1hieU1EYVNWaVN1d3lndU4yd1lFOFpEcDlMUm8?oc=5)
+
+2026-12-16 <span class="news-indication-tag">睡眠障害</span>
+
+<span class="news-basis">対応：「睡眠障害」→ 既存の適応症</span>
+
+出典: [Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTE94X0FvbXkwUUZ2VUpCSEF6RENGbmxkMHBiMm8tYXNPdWlOR2FBNTF5VnVRaVM3X3dkdncxR2tNUG1fZzNsd3VLOEVna0k4S0RVUlEyb1hieU1EYVNWaVN1d3lndU4yd1lFOFpEcDlMUm8?oc=5)
+
+---
+
+### [画像52 / 55＞統合失調症の〝患者の部屋〟をイベントで再現！無気力、無関心ですさんだ生活を没入体験](https://news.google.com/rss/articles/CBMibkFVX3lxTE9kWVFuWkw5UjFkSDNqREZUU0V4R3BTbWdoWW9WNGhLTWhBaGZXYzRVMDVUc1RFeXZ3Y2VZYWZhZDBhUWtWYjFwdlphVlhyWElQTUNHaU42dERVdmpEMkkzMUZOSEJuQ2did0tWeWF3?oc=5)
+
+2026-12-15 <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9kWVFuWkw5UjFkSDNqREZUU0V4R3BTbWdoWW9WNGhLTWhBaGZXYzRVMDVUc1RFeXZ3Y2VZYWZhZDBhUWtWYjFwdlphVlhyWElQTUNHaU42dERVdmpEMkkzMUZOSEJuQ2did0tWeWF3?oc=5)
+
+---
+
 ### [【岡山大学】大規模データを用いて統合失調症患者さんの肺がん治療の受療率を明らかに～特に](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xbl9OZzByUzFxcWRTTlhpMDZzdEljVFVMUVNHX3plNzUtWEpYbG5ZZzRCZW1MUzdGMlVxWHRVVWd2Qkw0eExyZHpWbmlMSmVQUV81SHdoSEFtSjFDUW8wMF82dzJfV3c?oc=5)
 
 2026-12-15 <span class="news-indication-tag">肺がん</span> <span class="news-indication-tag">統合失調症</span>
@@ -126,16 +186,6 @@ last_modified_at: 2026-12-17
 
 ---
 
-### [画像19 / 32＞「統合失調症患者に起きているかもしれない世界」を追体験できる完全没入型イベントが、2024年10/12～14に東京タワーで開催](https://news.google.com/rss/articles/CBMibkFVX3lxTFA2bWhhUzdOVzdIR05UOHFyN1JEWkpCV3hEanNFYU5VdW81V1gzZ0tvOFYxQ04xTUV3YVZXUG9SVWtKV2U5NXV4cHZpMVl2Vm9kTWVxY3N0eXduamhYSkdKVUtoRTlwdU1VdG03Mkxn?oc=5)
-
-2026-12-13 <span class="news-indication-tag">統合失調症</span>
-
-<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFA2bWhhUzdOVzdIR05UOHFyN1JEWkpCV3hEanNFYU5VdW81V1gzZ0tvOFYxQ04xTUV3YVZXUG9SVWtKV2U5NXV4cHZpMVl2Vm9kTWVxY3N0eXduamhYSkdKVUtoRTlwdU1VdG03Mkxn?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5GNzctRV9JSS1TWWVrV0gzOUFLZ09xSmJxUTlCY0NJNFAwWnB3RWo4QS1zV1ppWERjcTJfVHJyOVozNkVLRGx0MUM1dHk5T3BCVXRDakg3MkM3eWxtSG1WNUEzTUpHbjQwWXI1cm1n?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBpdlVTQWJnZkdWb0FIUDBFSENGazlWSWtzbXc2d20tRDNENlFOSEpLMUIySlpHMzladnkweU4yTU9RN1dXMmY2cjNYZjBjNjJTVkU2VVJuNWZNUGc3ajFCQTF3Ti1fTXByTjhMdzhn?oc=5)
-
----
-
 ### [画像34 / 53＞「統合失調症患者に起きているかもしれない世界」とは？幻覚と妄想に苦しむ〝患者の部屋〟をイベントで再現](https://news.google.com/rss/articles/CBMibkFVX3lxTE9LempzRVNNM2daQ3FkUWRWYXVYODcteWdqOUg4LTdnUWN2RWtlXzVSQnRMbWN0LVVRLW5IYWlSa1ZtNXRYaExRVWR3dGFVZDRQemdxdHlNTE9IR3JWdngySTJPZDNJVGZoMXhjUVNR?oc=5)
 
 2026-12-13 <span class="news-indication-tag">統合失調症</span>
@@ -143,16 +193,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
 
 出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9LempzRVNNM2daQ3FkUWRWYXVYODcteWdqOUg4LTdnUWN2RWtlXzVSQnRMbWN0LVVRLW5IYWlSa1ZtNXRYaExRVWR3dGFVZDRQemdxdHlNTE9IR3JWdngySTJPZDNJVGZoMXhjUVNR?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFAzLTdCUnpBcXhaWDJTeWtwNlpwMDVGUEtHQ1FaTFVuR2taRHg3VnZKZ3BkTldadUxGdGJub3NTS0NxemhMOEdNZ0lQV2QteVd4eXFpaTZEVTNseFRTY0lkVGVyanZOSXZsSUFYaXVn?oc=5)
-
----
-
-### [画像52 / 55＞統合失調症の〝患者の部屋〟をイベントで再現！無気力、無関心ですさんだ生活を没入体験](https://news.google.com/rss/articles/CBMibkFVX3lxTE9kWVFuWkw5UjFkSDNqREZUU0V4R3BTbWdoWW9WNGhLTWhBaGZXYzRVMDVUc1RFeXZ3Y2VZYWZhZDBhUWtWYjFwdlphVlhyWElQTUNHaU42dERVdmpEMkkzMUZOSEJuQ2did0tWeWF3?oc=5)
-
-2026-12-12 <span class="news-indication-tag">統合失調症</span>
-
-<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9kWVFuWkw5UjFkSDNqREZUU0V4R3BTbWdoWW9WNGhLTWhBaGZXYzRVMDVUc1RFeXZ3Y2VZYWZhZDBhUWtWYjFwdlphVlhyWElQTUNHaU42dERVdmpEMkkzMUZOSEJuQ2did0tWeWF3?oc=5)
 
 ---
 
@@ -293,16 +333,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
 
 出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE55V2p3Um9SaWRsdE1vbW9zb0Y2LTRLUGJhT0VxbXZjNDlnaDBtal9yNWM3TjU3MTBnX0lWQnpmdUxXbnVFbkEtLTNGaDBDRXRCWUxtX1lVS0RDNlB1SEFZT2dCZnk4d084bmc?oc=5)
-
----
-
-### [画像39 / 53＞「統合失調症患者に起きているかもしれない世界」とは？幻覚と妄想に苦しむ〝患者の部屋〟をイベントで再現](https://news.google.com/rss/articles/CBMibkFVX3lxTE1zSDI0dWVZM1dINkFqU0hRMngyczdTdC1ROXptRXprMXM3TEYxVGZrSDFmYUdxN2VEcXQySVcwbksxQWx0OURNNWx0LXNNTGEwcXhnbjFxbFF0N1ZzMHVkaWpHb1NRNUdvWGpQdkF3?oc=5)
-
-2026-12-08 <span class="news-indication-tag">統合失調症</span>
-
-<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1zSDI0dWVZM1dINkFqU0hRMngyczdTdC1ROXptRXprMXM3TEYxVGZrSDFmYUdxN2VEcXQySVcwbksxQWx0OURNNWx0LXNNTGEwcXhnbjFxbFF0N1ZzMHVkaWpHb1NRNUdvWGpQdkF3?oc=5)
 
 ---
 
@@ -503,36 +533,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
 
 出典: [ABEMA](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RRHowY3Y1ZXRzanJldjIzU2RpRGxMcW1ELXUxazY2d05IMk5YOFdodVVKUTR5RmVYRjhBc3c5ODlTa3lPX1JNcXZTQnJ2U0piR1ZBcjRnZ2xqZUlz?oc=5)
-
----
-
-### [ネアンデルタール人のDNAが現代人の脳にもたらす意外なメリット、統合失調症リスクが低下（ナショナル ジオグラフィック日本版）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1ST0pNbm9GbWM4dUhWNVdudWNkeUlSY3kyZGNKM3o1SUNacVc5YXhtWTBEZHpoc2FCbEpiZ0tKUzBvSDB3V05DTXBsRjZlSVlxN0o1VS15YUo1aXpuMWJ6ZzZoRWZmWlA1eXdUMlRnanNzSGVyc0xXaXF3NTNCazg?oc=5)
-
-2026-11-27 <span class="news-indication-tag">統合失調症</span>
-
-<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1ST0pNbm9GbWM4dUhWNVdudWNkeUlSY3kyZGNKM3o1SUNacVc5YXhtWTBEZHpoc2FCbEpiZ0tKUzBvSDB3V05DTXBsRjZlSVlxN0o1VS15YUo1aXpuMWJ6ZzZoRWZmWlA1eXdUMlRnanNzSGVyc0xXaXF3NTNCazg?oc=5)
-
----
-
-### [ネアンデルタール人のDNAが現代人の脳にもたらす意外なメリット、統合失調症リスクが低下(ナショナル ジオグラフィック日本版)](https://news.yahoo.co.jp/articles/4c9ba7b329f7a4844240ae4a03d51d28bc9bf953?source=rss)
-
-2026-11-27 <span class="news-indication-tag">統合失調症</span>
-
-<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/4c9ba7b329f7a4844240ae4a03d51d28bc9bf953?source=rss)
-
----
-
-### [うつ病公表の姉妹ユーチューバー、２カ月以上続く病気明かす「毎日頭が死ぬほど痛い」（日刊スポーツ）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1fdG5iUUU0WmhVQTl0eHFYTS1ucU83emxpeXNkbzN2ZDEydHVIbVZ2Q08za1JJbGFIZlZwdGlUbmFRRzRqUXUtY2JZNVdiUVFKMG0zblljem9sXzBOWlNOd3ZuWkRiSkM1N01ST2lJT0t2M2NvWlhQRDQxeGtDcDg?oc=5)
-
-2026-11-27 <span class="news-indication-tag">うつ病</span>
-
-<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1fdG5iUUU0WmhVQTl0eHFYTS1ucU83emxpeXNkbzN2ZDEydHVIbVZ2Q08za1JJbGFIZlZwdGlUbmFRRzRqUXUtY2JZNVdiUVFKMG0zblljem9sXzBOWlNOd3ZuWkRiSkM1N01ST2lJT0t2M2NvWlhQRDQxeGtDcDg?oc=5)
 
 ---
 

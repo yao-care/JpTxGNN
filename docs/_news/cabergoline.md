@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Cabergoline に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/cabergoline/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Cabergoline 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Cabergoline に関するニュースは？">
-<strong>Cabergoline</strong> には現在 <strong>21 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
+<strong>Cabergoline</strong> には現在 <strong>25 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,47 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/cabergoline/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（21 件）
+## 関連ニュース（25 件）
+
+### [野菜やナッツをよく食べる人は緑内障が少ない？ - 大紀元 エポックタイムズ](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sUWRpdXRMdVZvY283NXA2NXprNnZ0dFBSTGpxbWRWV0xSenFXbFVidzZkVGlLblJkbk0xVVpWU1NzdGFIZFFBazZvd0VKR1hfTTRIaUU4UUhrc2p6Q0HSAV5BVV95cUxPbFFkaXV0THVWb2NvNzVwNjV6azZ2dHRQUkxqcW1kVldMUnpxV2xVYnc2ZFRpS25SZG5NMVVaVlNTc3RhSGRRQWs2b3dFSkdYX000SGlFOFFIa3NqekNB?oc=5)
+
+2026-12-17 <span class="news-indication-tag">緑内障</span>
+
+<span class="news-basis">対応：「緑内障」→ 予測適応症「緑内障 (glaucoma)」（L5）</span>
+
+出典: [大紀元 エポックタイムズ](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sUWRpdXRMdVZvY283NXA2NXprNnZ0dFBSTGpxbWRWV0xSenFXbFVidzZkVGlLblJkbk0xVVpWU1NzdGFIZFFBazZvd0VKR1hfTTRIaUU4UUhrc2p6Q0HSAV5BVV95cUxPbFFkaXV0THVWb2NvNzVwNjV6azZ2dHRQUkxqcW1kVldMUnpxV2xVYnc2ZFRpS25SZG5NMVVaVlNTc3RhSGRRQWs2b3dFSkdYX000SGlFOFFIa3NqekNB?oc=5)
+
+---
+
+### [脳波の「振動の速さ」が、少し先の「波の大きさ」を予測する手がかりに─ 健康な成人29人の安静時の脳波で確認 ─](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HS1ZaSERKeWVnajlodUdGVnp0MW4tUm00cXRrejBUWENFa1l3MWowdWdISXU2c1FFdGZmRzh6UnhLQlJfWlZ3MXNTQWhoUkpCRzdXck90b1dOMXgyZ2c?oc=5)
+
+2026-12-17 <span class="news-indication-tag">パーキンソン病</span>
+
+<span class="news-basis">対応：「パーキンソン病」→ 既存の適応症</span>
+
+出典: [沖縄タイムス社](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HS1ZaSERKeWVnajlodUdGVnp0MW4tUm00cXRrejBUWENFa1l3MWowdWdISXU2c1FFdGZmRzh6UnhLQlJfWlZ3MXNTQWhoUkpCRzdXck90b1dOMXgyZ2c?oc=5)
+
+---
+
+### [ものもらいで受診して「緑内障」が見つかることも？ 目の気になる症状は早めに眼科へ](https://news.google.com/rss/articles/CBMiX0FVX3lxTE42eFJUR2pDTFpyZ1hUREs2Vk0xQ2g1MkJOZzg4N0ZoR3hXdWgxQ0xGeXFOM1pXMXA3N2dNZzBBem0tRFZJT20wOWlTbDN1OEhIZHZNalMwY0VCOHpYZWtZ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">緑内障</span>
+
+<span class="news-basis">対応：「緑内障」→ 予測適応症「緑内障 (glaucoma)」（L5）</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE42eFJUR2pDTFpyZ1hUREs2Vk0xQ2g1MkJOZzg4N0ZoR3hXdWgxQ0xGeXFOM1pXMXA3N2dNZzBBem0tRFZJT20wOWlTbDN1OEhIZHZNalMwY0VCOHpYZWtZ?oc=5)
+
+---
+
+### [緑内障患者の運転事故、視野障害と水平方向の視線の広がりが独立して関連…筑波大など調査](https://news.google.com/rss/articles/CBMiX0FVX3lxTE05aHFsSjBTVVlYUzBkX3dnU2huYlN2S3djcDFMMzBiQW1hT0drM3hRT3puLTFXSGlZRndUZEYtVDdZUDVuQmdDRzJ1Q1dtdXl1Vl9hVi1ockFZNjdIblZr?oc=5)
+
+2026-12-16 <span class="news-indication-tag">緑内障</span>
+
+<span class="news-basis">対応：「緑内障」→ 予測適応症「緑内障 (glaucoma)」（L5）</span>
+
+出典: [レスポンス（Response.jp）](https://news.google.com/rss/articles/CBMiX0FVX3lxTE05aHFsSjBTVVlYUzBkX3dnU2huYlN2S3djcDFMMzBiQW1hT0drM3hRT3puLTFXSGlZRndUZEYtVDdZUDVuQmdDRzJ1Q1dtdXl1Vl9hVi1ockFZNjdIblZr?oc=5) · [レスポンス（Response.jp）](https://news.google.com/rss/articles/CBMickFVX3lxTE5iaFI5VFJ5eFdBc0xTZHRfQUMzV3BITUJad2J6OWo5X2VGV09oSVdFSHE0ZVgteWVDd2RaZTFIV2ljOEVwNDRkWEJUREF6eGI5ak1LVERiT1U3b2FvRjBNYkQ0RWZlX2ZLVTQyYjEyRWxpUQ?oc=5) · [レスポンス（Response.jp）](https://news.google.com/rss/articles/CBMijwFBVV95cUxPWTFxVWtTbU1GdGU5a3BwMnNMUHg2ZlROQ3NyTUxSMEkzcVhtU3FKM21RVFUyV0VvYVlNaWkwWDV2cVE1alpyc0ZtTy1qZkpLaVRhQXZzNm83QnUtN0dIREdjRmZtOWsxRUNIUVQxaGVQSllBcHZ0eENxYi1Sc1VyM3FaVTN0c3ZRZ3FaM3lvMA?oc=5)
+
+---
 
 ### [週に一度歌うことでパーキンソン病患者の顔の柔軟性が改善される可能性、新しい研究が示唆](https://news.google.com/rss/articles/CBMiPEFVX3lxTE9kS1hDclRERExVNEZqS1VHVlk5Y1R0cmNkZmQzRHdOZ0UyTjdualBfRG1IbWJTbGZXd2VQRw?oc=5)
 

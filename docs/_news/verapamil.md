@@ -70,6 +70,16 @@ last_modified_at: 2026-12-17
 
 ---
 
+### [内臓肥満がなくても、睡眠中の間欠的低酸素状態がメタボリックシンドローム罹患リスクと関連｜ニュース＆イベント](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVMFhlbzVLQ05TS0RqbHJ6NHBEU3NGeE1BMERuOWRGQWJKQ2pCRmVScEJLZ2dxS2g2Rk01emVlVGJqZnBCSVU2b3A5SVl1QnlObEpleQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">心筋梗塞</span>
+
+<span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
+
+出典: [順天堂大学](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVMFhlbzVLQ05TS0RqbHJ6NHBEU3NGeE1BMERuOWRGQWJKQ2pCRmVScEJLZ2dxS2g2Rk01emVlVGJqZnBCSVU2b3A5SVl1QnlObEpleQ?oc=5)
+
+---
+
 ### [脳卒中患者5人に1人「1年以内に死亡」…心筋梗塞は10年で23％増](https://news.google.com/rss/articles/CBMijgFBVV95cUxOWnVjUzlaTUlOcnAwTXRpSFdZZEhDVXNGVHd1LTVBZXR2QjBmYVplZktiWjZqWTFvQnBuUW5QR2dwMkFFZHZqOUw4MGRSZGwtVW5VQkhlcGJPbHFTX2t5Zk55cFFIdnZOcUJoQzYyMjNUNW92eUhPRXowMnNfbVpQRGFTQUtzVUNIRDhtSUtn?oc=5)
 
 2026-12-14 <span class="news-indication-tag">心筋梗塞</span>
@@ -147,16 +157,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
 
 出典: [西スポWEB OTTO!](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wTHBWN3gzMnZiVkFERGlmenpVcDRGOUp2RkRIcjZWZWlaeVZkT2l2U2VmNXp4czhwU1p2ZUJWV0V0ZFZ5bUNXZWlrcGgxSHNhOUk4WUZCQm5CaDdsbGx3?oc=5)
-
----
-
-### [内臓肥満がなくても、睡眠中の間欠的低酸素状態がメタボリックシンドローム罹患リスクと関連｜ニュース＆イベント](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVMFhlbzVLQ05TS0RqbHJ6NHBEU3NGeE1BMERuOWRGQWJKQ2pCRmVScEJLZ2dxS2g2Rk01emVlVGJqZnBCSVU2b3A5SVl1QnlObEpleQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">心筋梗塞</span>
-
-<span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
-
-出典: [順天堂大学](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVMFhlbzVLQ05TS0RqbHJ6NHBEU3NGeE1BMERuOWRGQWJKQ2pCRmVScEJLZ2dxS2g2Rk01emVlVGJqZnBCSVU2b3A5SVl1QnlObEpleQ?oc=5)
 
 ---
 

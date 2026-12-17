@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Travoprost に関するニュースは？">
-<strong>Travoprost</strong> には現在 <strong>31 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Travoprost</strong> には現在 <strong>34 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（31 件）
+## 関連ニュース（34 件）
+
+### [野菜やナッツをよく食べる人は緑内障が少ない？ - 大紀元 エポックタイムズ](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sUWRpdXRMdVZvY283NXA2NXprNnZ0dFBSTGpxbWRWV0xSenFXbFVidzZkVGlLblJkbk0xVVpWU1NzdGFIZFFBazZvd0VKR1hfTTRIaUU4UUhrc2p6Q0HSAV5BVV95cUxPbFFkaXV0THVWb2NvNzVwNjV6azZ2dHRQUkxqcW1kVldMUnpxV2xVYnc2ZFRpS25SZG5NMVVaVlNTc3RhSGRRQWs2b3dFSkdYX000SGlFOFFIa3NqekNB?oc=5)
+
+2026-12-17 <span class="news-indication-tag">緑内障</span>
+
+<span class="news-basis">対応：「緑内障」→ 既存の適応症</span>
+
+出典: [大紀元 エポックタイムズ](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sUWRpdXRMdVZvY283NXA2NXprNnZ0dFBSTGpxbWRWV0xSenFXbFVidzZkVGlLblJkbk0xVVpWU1NzdGFIZFFBazZvd0VKR1hfTTRIaUU4UUhrc2p6Q0HSAV5BVV95cUxPbFFkaXV0THVWb2NvNzVwNjV6azZ2dHRQUkxqcW1kVldMUnpxV2xVYnc2ZFRpS25SZG5NMVVaVlNTc3RhSGRRQWs2b3dFSkdYX000SGlFOFFIa3NqekNB?oc=5)
+
+---
+
+### [ものもらいで受診して「緑内障」が見つかることも？ 目の気になる症状は早めに眼科へ](https://news.google.com/rss/articles/CBMiX0FVX3lxTE42eFJUR2pDTFpyZ1hUREs2Vk0xQ2g1MkJOZzg4N0ZoR3hXdWgxQ0xGeXFOM1pXMXA3N2dNZzBBem0tRFZJT20wOWlTbDN1OEhIZHZNalMwY0VCOHpYZWtZ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">緑内障</span>
+
+<span class="news-basis">対応：「緑内障」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE42eFJUR2pDTFpyZ1hUREs2Vk0xQ2g1MkJOZzg4N0ZoR3hXdWgxQ0xGeXFOM1pXMXA3N2dNZzBBem0tRFZJT20wOWlTbDN1OEhIZHZNalMwY0VCOHpYZWtZ?oc=5)
+
+---
 
 ### [帯状疱疹とストレス｜その悩み、女医が解決！文春女性外来【第48回】 | 週刊文春](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5uSnpldkFDbjFDbm5NV0VtX0xISllwV09DVVpWQVdydXp4QXdrSWJuVXlhTmE2enB0M0o2V0xOM1oySFB3VXJrc1BQeEVJXzFlQVlNLTZhRQ?oc=5)
 
@@ -71,6 +91,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「血管疾患」→ 予測適応症「血管疾患 (vascular disease)」（L5）</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxPdjFpZi1tbzQ3T2VHdlFhNlVIR0FkTnNHZlVmUDEwXzI4N2ZjbGtXOGJ2Nlg5RnhYd2lnOEV1SG5tOFkwbDcyWXcyY2JrRG8zTFphcFAtU0NBRG0wRHFyc0FRTkF5SkRoVk04QnNDelRqdW1rYkVTeDBBc0dVaXltcGg2cTZYM3NtVF9QU2Nmc2V6ZmU5bVE?oc=5)
+
+---
+
+### [緑内障患者の運転事故、視野障害と水平方向の視線の広がりが独立して関連…筑波大など調査](https://news.google.com/rss/articles/CBMiX0FVX3lxTE05aHFsSjBTVVlYUzBkX3dnU2huYlN2S3djcDFMMzBiQW1hT0drM3hRT3puLTFXSGlZRndUZEYtVDdZUDVuQmdDRzJ1Q1dtdXl1Vl9hVi1ockFZNjdIblZr?oc=5)
+
+2026-12-16 <span class="news-indication-tag">緑内障</span>
+
+<span class="news-basis">対応：「緑内障」→ 既存の適応症</span>
+
+出典: [レスポンス（Response.jp）](https://news.google.com/rss/articles/CBMiX0FVX3lxTE05aHFsSjBTVVlYUzBkX3dnU2huYlN2S3djcDFMMzBiQW1hT0drM3hRT3puLTFXSGlZRndUZEYtVDdZUDVuQmdDRzJ1Q1dtdXl1Vl9hVi1ockFZNjdIblZr?oc=5) · [レスポンス（Response.jp）](https://news.google.com/rss/articles/CBMickFVX3lxTE5iaFI5VFJ5eFdBc0xTZHRfQUMzV3BITUJad2J6OWo5X2VGV09oSVdFSHE0ZVgteWVDd2RaZTFIV2ljOEVwNDRkWEJUREF6eGI5ak1LVERiT1U3b2FvRjBNYkQ0RWZlX2ZLVTQyYjEyRWxpUQ?oc=5) · [レスポンス（Response.jp）](https://news.google.com/rss/articles/CBMijwFBVV95cUxPWTFxVWtTbU1GdGU5a3BwMnNMUHg2ZlROQ3NyTUxSMEkzcVhtU3FKM21RVFUyV0VvYVlNaWkwWDV2cVE1alpyc0ZtTy1qZkpLaVRhQXZzNm83QnUtN0dIREdjRmZtOWsxRUNIUVQxaGVQSllBcHZ0eENxYi1Sc1VyM3FaVTN0c3ZRZ3FaM3lvMA?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="ホリゾン錠５ｍｇ（選） に関するニュースは？">
-<strong>ホリゾン錠５ｍｇ（選）</strong> には現在 <strong>38 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>ホリゾン錠５ｍｇ（選）</strong> には現在 <strong>40 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/diazepam/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（38 件）
+## 関連ニュース（40 件）
 
 ### [「不眠症」の薬レンボレキサント、レビュー投稿者の約7割が副作用を報告　“服用者の7割”ではない理由を医師が解説(メディカルドック)](https://news.yahoo.co.jp/articles/931ef6aaecd30e09274240fa74b01a375ae5ab76?source=rss)
 
@@ -61,6 +61,26 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L2）</span>
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/5e126ccd16aace5106582452bb44f3ac9b707c21?source=rss)
+
+---
+
+### [アルカーメス株が12%上昇、睡眠障害薬の第2相試験で良好な結果 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTE96UUhqY3VRX1AzTmZDZnFLSGdsYXhwLUJCaVFCYi1KOTJnMXBZYmctVUk4VnhHbl9tZTgwUlNLbGhGdnMtdjh3bnlzWTVjRnRmSlJkdXF1Q2RBTHhfamoxai1rbmhwLVBZalVjRnlFSjM?oc=5)
+
+2026-12-16 <span class="news-indication-tag">睡眠障害</span>
+
+<span class="news-basis">対応：「睡眠障害」→ 予測適応症「不眠症 (insomnia (disease))」（L2）</span>
+
+出典: [Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTE96UUhqY3VRX1AzTmZDZnFLSGdsYXhwLUJCaVFCYi1KOTJnMXBZYmctVUk4VnhHbl9tZTgwUlNLbGhGdnMtdjh3bnlzWTVjRnRmSlJkdXF1Q2RBTHhfamoxai1rbmhwLVBZalVjRnlFSjM?oc=5)
+
+---
+
+### [アルカーメスの睡眠障害薬、フェーズ2試験で主要評価項目を達成 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTE94X0FvbXkwUUZ2VUpCSEF6RENGbmxkMHBiMm8tYXNPdWlOR2FBNTF5VnVRaVM3X3dkdncxR2tNUG1fZzNsd3VLOEVna0k4S0RVUlEyb1hieU1EYVNWaVN1d3lndU4yd1lFOFpEcDlMUm8?oc=5)
+
+2026-12-16 <span class="news-indication-tag">睡眠障害</span>
+
+<span class="news-basis">対応：「睡眠障害」→ 予測適応症「不眠症 (insomnia (disease))」（L2）</span>
+
+出典: [Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTE94X0FvbXkwUUZ2VUpCSEF6RENGbmxkMHBiMm8tYXNPdWlOR2FBNTF5VnVRaVM3X3dkdncxR2tNUG1fZzNsd3VLOEVna0k4S0RVUlEyb1hieU1EYVNWaVN1d3lndU4yd1lFOFpEcDlMUm8?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "大腸がん (colonic neoplasm) に関する健康ニュース。ニュース 50 件、関連医薬品 2 件。"
 permalink: /news/colonic-neoplasm/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # 大腸がん (colonic neoplasm) 関連ニュース
@@ -33,6 +33,38 @@ last_modified_at: 2026-12-16
 
 ## 関連ニュース（50 件）
 
+### [大腸がんの初期症状を見逃さないで！ 英国医師が警告する「5つの危険な兆候」。早期対応が運命を分ける（MEN’S CLUB）](https://news.google.com/rss/articles/CBMif0FVX3lxTFBwUTJGSThoOGJEMDQzSExPN3BZeWFKQ1l1STA5VjJIUGRNR2NsVmxrME5NdS0yUGJtZV9hejRBR3ZPaHJlcXJEV2EwNnZLeE1ZVDd6YjhSSVJ6YW9EU2xyckRoRG9UNGlRWkpueS13Sm1RbjRyUFRtWFQwZ1pBM28?oc=5)
+
+2026-12-17
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBwUTJGSThoOGJEMDQzSExPN3BZeWFKQ1l1STA5VjJIUGRNR2NsVmxrME5NdS0yUGJtZV9hejRBR3ZPaHJlcXJEV2EwNnZLeE1ZVDd6YjhSSVJ6YW9EU2xyckRoRG9UNGlRWkpueS13Sm1RbjRyUFRtWFQwZ1pBM28?oc=5)
+
+---
+
+### [「変わり果てた立花理佐をみせたくなくて…」48歳で直腸がん判明…闘病を支えた女優と〝思い出2ショット〟に反響「壮絶すぎる」「励まされます」 - Excite エキサイト](https://news.google.com/rss/articles/CBMibkFVX3lxTE9SR281Sm1FakxfaFdtZy1yRndoVkJtYmlQWDFVYzFicnduc20tRzh4S1p3aW5nRW1RMEh0S3hOWmNBV0F4TC1vRlZrb3RIdmV5RzJ2OElnRWRZOWgwNVNMNXNWUDNhekFJWkE1RENn?oc=5)
+
+2026-12-17
+
+出典: [Excite エキサイト](https://news.google.com/rss/articles/CBMibkFVX3lxTE9SR281Sm1FakxfaFdtZy1yRndoVkJtYmlQWDFVYzFicnduc20tRzh4S1p3aW5nRW1RMEh0S3hOWmNBV0F4TC1vRlZrb3RIdmV5RzJ2OElnRWRZOWgwNVNMNXNWUDNhekFJWkE1RENn?oc=5) · [西スポWEB OTTO!](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JQmFlMjJ5T2RvNFRLRFF4cXBmaE5idkhoRnhjTUtIRm41SEZLdFNXZnJmajh1MGNXQWNCMlVia3BfZ0VHV2k2amhHeFZLS1VicThjT0ZnbkRFQ2xJWmxj?oc=5)
+
+---
+
+### [S状結腸がん公表のBRAHMAN・TOSHI-LOW、切除手術が延期に 新たに3公演の出演見合わせを発表](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNdC1HalFNMFpkbDlTS1JnSnZTajRvNVB6VmxxSGpiNF9ZVzh2a2tMSFg1WW40THQ5b19rX1JzTFJYRU95WHhNQ3J5dWJERDJpR1dVWDNFelV2QjV4?oc=5)
+
+2026-12-16
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNdC1HalFNMFpkbDlTS1JnSnZTajRvNVB6VmxxSGpiNF9ZVzh2a2tMSFg1WW40THQ5b19rX1JzTFJYRU95WHhNQ3J5dWJERDJpR1dVWDNFelV2QjV4?oc=5)
+
+---
+
+### [BRAHMAN・TOSHI-LOW、S状結腸がんを公表 近日中に切除手術 一定期間療養](https://news.google.com/rss/articles/CBMib0FVX3lxTFBLTmFUY2tyWVM3cm9vYVJKanBZbWh0WXRjVnZvN3JLTlVBVHcyUTFveWQwWWpmOTl0SlVnV1NpWWhBZWlJWkJxaXV1dmdXckNyQmRSRkRqQ3RBVllDM042MzRuV1V6ZDlmSXZ1VDdBQQ?oc=5)
+
+2026-12-16
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTFBLTmFUY2tyWVM3cm9vYVJKanBZbWh0WXRjVnZvN3JLTlVBVHcyUTFveWQwWWpmOTl0SlVnV1NpWWhBZWlJWkJxaXV1dmdXckNyQmRSRkRqQ3RBVllDM042MzRuV1V6ZDlmSXZ1VDdBQQ?oc=5)
+
+---
+
 ### [日本人の大腸がんの約半数に残る、腸内細菌が付けた「傷跡」とは【時流◆特定の腸内細菌が大腸がんを引き起こす】](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GWWZSWUZ6NkV2dXhER1hXOElLMkdfa3JjSG5pdVU2eEpUQXJBbXpmMWRjZzVRS1A0ZDlXWkxFWjRVRVRmcFBmUE55SUdDbUpfOFE?oc=5)
 
 2026-12-15
@@ -41,11 +73,27 @@ last_modified_at: 2026-12-16
 
 ---
 
+### [生活習慣は結腸がんのリスクにどれほど影響するのか - 大紀元 エポックタイムズ](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DUnlWOVBpSnB4RjB1d0ZHanNDTWZsQzBtbTdRbzd3MDlGd05VRU01YlR1Y3JkM0ZWU3RydnZIYzUzeWs1b1ZaRk9ZeEd5QVBHYnV6cndKN2fSAV5BVV95cUxNRi1hcTlmTkozN1RUVjVBZUhOaFFtbXFJTDdZOTM1T1hRVGhYenczZlNBempRUmtpOFVJS1NhMUw0OVI3a2pQMjh3TWxhMkRNZldQa2d3bzdlWXNsM3pR?oc=5)
+
+2026-12-15
+
+出典: [大紀元 エポックタイムズ](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DUnlWOVBpSnB4RjB1d0ZHanNDTWZsQzBtbTdRbzd3MDlGd05VRU01YlR1Y3JkM0ZWU3RydnZIYzUzeWs1b1ZaRk9ZeEd5QVBHYnV6cndKN2fSAV5BVV95cUxNRi1hcTlmTkozN1RUVjVBZUhOaFFtbXFJTDdZOTM1T1hRVGhYenczZlNBempRUmtpOFVJS1NhMUw0OVI3a2pQMjh3TWxhMkRNZldQa2d3bzdlWXNsM3pR?oc=5)
+
+---
+
 ### [「腸活」と「大腸がん予防」は別もの。食生活を見直すための“無理なく続く習慣”3つ (2026年12月15日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oMFlPWDdwb0pKWmpiSklDMDRFUkN4QVZiTVRRYnNvZzlPNk5sUUpsUHRTcTJhWUZ5cFM2TTZuNHNCMFB0TTFHNHU3V1NLMUJfZ1FLdVpMNjcyWXg2LWc?oc=5)
 
 2026-12-14
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oMFlPWDdwb0pKWmpiSklDMDRFUkN4QVZiTVRRYnNvZzlPNk5sUUpsUHRTcTJhWUZ5cFM2TTZuNHNCMFB0TTFHNHU3V1NLMUJfZ1FLdVpMNjcyWXg2LWc?oc=5)
+
+---
+
+### [結腸がん再発率、死亡率を下げる ナッツは「最強の健康食」 (1/2)](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5xS2d3RnR1UGRTa253bFd5bDU1U19Wd3VwN05ha3NWRzZBRVoxRzFneTRvb2NDRURkOFhoTUpRZExDV3BRNkY0?oc=5)
+
+2026-12-14
+
+出典: [介護ポストセブン](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5xS2d3RnR1UGRTa253bFd5bDU1U19Wd3VwN05ha3NWRzZBRVoxRzFneTRvb2NDRURkOFhoTUpRZExDV3BRNkY0?oc=5)
 
 ---
 
@@ -62,14 +110,6 @@ last_modified_at: 2026-12-16
 2026-12-13
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMidEFVX3lxTE41aU1tZks0UHdJc2J1VjV1TC1fR3dpaUxhd1RFWmE2T0NVN3dtTE01M0ZmWFZ2NkJpdEtoUmFkdVVyVDg3WTd4NGQ0Zzc4dGtDOHRTLXlDTTczWWpFaWUwRDJtT3ZSSlpWdjBFSmdvYzJfb2pR?oc=5)
-
----
-
-### [S状結腸がん公表のBRAHMAN・TOSHI-LOW、切除手術が延期に 新たに3公演の出演見合わせを発表](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNdC1HalFNMFpkbDlTS1JnSnZTajRvNVB6VmxxSGpiNF9ZVzh2a2tMSFg1WW40THQ5b19rX1JzTFJYRU95WHhNQ3J5dWJERDJpR1dVWDNFelV2QjV4?oc=5)
-
-2026-12-12
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNdC1HalFNMFpkbDlTS1JnSnZTajRvNVB6VmxxSGpiNF9ZVzh2a2tMSFg1WW40THQ5b19rX1JzTFJYRU95WHhNQ3J5dWJERDJpR1dVWDNFelV2QjV4?oc=5)
 
 ---
 
@@ -390,46 +430,6 @@ last_modified_at: 2026-12-16
 2026-12-04
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMG44a2VrZlE4bUgzR3docDNqU2VRNXFidVljaVlCb0xEaEgyZUJsUVRvZmxrT3dsUHlEM0ZMLXYzZExjMzh6RHpKT09lU3psNk9zaHk3OTBHaDhoeGFUdk5GZUF5WmNyNlRqUmJPcHhIVUl0V1FoYnJJOVU5dUhoQlBaRUJ2QjZqSEhVMnlnT0NHRW0xcVZZYXZB?oc=5)
-
----
-
-### [歩りえこ、直腸がん手術を乗り越えてグラビア がんサバイバーとして3児の育児もまい進中「多くの人に知ってもらいたい」](https://news.google.com/rss/articles/CBMibEFVX3lxTFBibEh2ZWdVODdyaEZQOXc3RUJCZGtFYnhyWEpkeEp0UHNhenhUUWFpZGtzeFJJUWkzX2pHOHVhVlpnWHpESEhocU1yN1RXMmJ1ZmV6SGJ4LXZHVEc1Mlpzd3pDNUJGdU5aRmJtYg?oc=5)
-
-2026-12-03
-
-出典: [福井新聞社](https://news.google.com/rss/articles/CBMibEFVX3lxTFBibEh2ZWdVODdyaEZQOXc3RUJCZGtFYnhyWEpkeEp0UHNhenhUUWFpZGtzeFJJUWkzX2pHOHVhVlpnWHpESEhocU1yN1RXMmJ1ZmV6SGJ4LXZHVEc1Mlpzd3pDNUJGdU5aRmJtYg?oc=5)
-
----
-
-### [日本人の大腸がんの半数は腸内細菌の感染症！？という驚きの報告、親のリスクが子に伝わるのはこのせいかも…ではどんな対策がある？](https://news.google.com/rss/articles/CBMibkFVX3lxTE9iTVRBNHdPZGdST2ZqYXcyaW1iUU03N3kxNVN6V29NczVFX0l6bXhoLUhPcmNZWVpTcXpSUm4ya09MS0lJdG1LeUxvUEhKYnRqYU8xV0h2SGpWWndnQmZoa3h0bUZwTlhSelhWNndn?oc=5)
-
-2026-12-03
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMibkFVX3lxTE9iTVRBNHdPZGdST2ZqYXcyaW1iUU03N3kxNVN6V29NczVFX0l6bXhoLUhPcmNZWVpTcXpSUm4ya09MS0lJdG1LeUxvUEhKYnRqYU8xV0h2SGpWWndnQmZoa3h0bUZwTlhSelhWNndn?oc=5)
-
----
-
-### [【長聖国際生技 FY2026 Q3 決算説明会】CAR001固形腫瘍臨床で朗報、大腸直腸がんで腫瘍72.89%縮小 ライセンス料目標は10億ドル - BigGo ファイナンス](https://news.google.com/rss/articles/CBMiYEFVX3lxTE15RFFvaEJiRzE2OTRacm1Fc3F5SFVadElxYkw4NGtjNlQwVXQ5SnNqOGZfb2dpQ3BGLXRwZDJBYkw3bzQ5UUpRM001RWlKZEFyWUJTT05sU091VTJSZW1FLQ?oc=5)
-
-2026-12-03
-
-出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMiYEFVX3lxTE15RFFvaEJiRzE2OTRacm1Fc3F5SFVadElxYkw4NGtjNlQwVXQ5SnNqOGZfb2dpQ3BGLXRwZDJBYkw3bzQ5UUpRM001RWlKZEFyWUJTT05sU091VTJSZW1FLQ?oc=5)
-
----
-
-### [カ・マウ医師は、2例の結腸がん患者に対し、腹腔鏡手術を成功させた。](https://news.google.com/rss/articles/CBMijgFBVV95cUxPc3QtcHU0VnZwNDhNSTMwNVJmTzFtQUVuQTR6SjU3RU5BSkVmYmVuYTdBUGcwX05TSVh3WW0ybUlrMUVrQlhLMkw2NFdzMnBPUzdhTzZCUHJPLXJWaGFFWDZMLWE1Z3lPVkVycFU3NXFkOEVvSjFVcXZ2Q1oyZzNaZDUxWjRYZ0xGd0hxZlJ3?oc=5)
-
-2026-12-03
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxPc3QtcHU0VnZwNDhNSTMwNVJmTzFtQUVuQTR6SjU3RU5BSkVmYmVuYTdBUGcwX05TSVh3WW0ybUlrMUVrQlhLMkw2NFdzMnBPUzdhTzZCUHJPLXJWaGFFWDZMLWE1Z3lPVkVycFU3NXFkOEVvSjFVcXZ2Q1oyZzNaZDUxWjRYZ0xGd0hxZlJ3?oc=5)
-
----
-
-### [突然の強い便意、我慢できずお漏らし…直腸がん術後の排便障害 リハビリと食事で改善へ（西日本新聞me）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9NOG9tOVZKbFB4WFlFWm8xVUdNXzdGZGc5MFFHU3V3UXNhSXZEd19YMGhLcTdxTDk5aUVXRllkdkdxcEhHOUROZE1MVVhaYlQ5UlVndnV3X3VhQTZyUFBBaUtBZWZtQlhxZGo1TGNFS2lSMDVXZXJXbUFfU3MtWUk?oc=5)
-
-2026-12-03
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9NOG9tOVZKbFB4WFlFWm8xVUdNXzdGZGc5MFFHU3V3UXNhSXZEd19YMGhLcTdxTDk5aUVXRllkdkdxcEhHOUROZE1MVVhaYlQ5UlVndnV3X3VhQTZyUFBBaUtBZWZtQlhxZGo1TGNFS2lSMDVXZXJXbUFfU3MtWUk?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNYUhqYUN3MmgyanhsUUt4Y09VRjF3cDVzM0U2WFRDcElOMktXUl9HSF9vQXFKb2FCYWdhZVF0WUVPVHVITHRxQ0JpS0xkTERGc0lsM1JkTUFaVDFDbmRoSzlUdUlRVm1MVjhuTnA2OU9oNHowbUZrQVpxWENxcTRGWDhBb3FEVjFCRHEzZ1Zn?oc=5)
 
 ---
 

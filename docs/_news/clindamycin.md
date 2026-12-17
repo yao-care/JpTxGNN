@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Clindamycin に関するニュースは？">
-<strong>Clindamycin</strong> には現在 <strong>22 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
+<strong>Clindamycin</strong> には現在 <strong>23 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/clindamycin/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（22 件）
+## 関連ニュース（23 件）
 
 ### [気管支炎 - NHK ONE](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XSFBadmpxeVNEWGhQMHdPSi1NM3BZM3QwU1pnZ01PSEZvY1gzSzd3ejNSLWtmbkpQY1VjVmRTNFFfN1pLbWtRRlJfcTlDLV9FN0plRWFfdVJrQ3ktdFZJ?oc=5)
 
@@ -77,6 +77,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「気管支炎」→ 既存の適応症</span>
 
 出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBZQXFmVTRJQmJJUnBVWWZwYmxRc2hxUDFwS0dYcXZnTHJkc2gxOVd4ckFidVZsd2F4MThvd3NaMWViYnZKMnJoQmVvc29ZWUlKd184LXZ4UHBTU2FwVk9qd1pmVXYxOVBsbnFNeVV3?oc=5)
+
+---
+
+### [流行性角結膜炎治療の世界市場（2026年～2032年）、市場規模（外用、内服）・分析レポートを発表](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mNFdQWjcwZWdPa3FPVXJ4YTJsZ2lwMGUxd3YwTlJja1BuYllvbGxfalNvQk1zRFJoc081WngxVnVzTzhwYlpXZ0x4ZUlIRjQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">流行性角結膜炎</span>
+
+<span class="news-basis">対応：「流行性角結膜炎」→ 予測適応症「epidemic keratoconjunctivitis」（L5）</span>
+
+出典: [Newscast.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mNFdQWjcwZWdPa3FPVXJ4YTJsZ2lwMGUxd3YwTlJja1BuYllvbGxfalNvQk1zRFJoc081WngxVnVzTzhwYlpXZ0x4ZUlIRjQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Rizatriptan に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/rizatriptan/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Rizatriptan 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Rizatriptan に関するニュースは？">
-<strong>Rizatriptan</strong> には現在 <strong>8 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>Rizatriptan</strong> には現在 <strong>9 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/rizatriptan/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（8 件）
+## 関連ニュース（9 件）
+
+### [頭痛、長引く発熱、16歳の少女が白血病を発症](https://news.google.com/rss/articles/CBMipgFBVV95cUxPUEhXa29lUjgzTmlrekhESmxHNzlqYWdIaEtJYlhITjktVVlLbFE2TjREUklXYXFrS0tmU3ItUXkxMUEydjg2aV9McDZmNE9pQ2gtUTZLb21fOGRnaWxfdFlnS0Jab01ocnk1UDlYd29hdmZ1bC1FS0dLZGhvaDBIZEVXSXdwUERrak9GLXdDakcwSWJzY0VfUGJYUE5PMnNKeU1raEx3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">頭痛</span> <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「頭痛」→ 既存の適応症</span>
+
+出典: [Laodong.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxPUEhXa29lUjgzTmlrekhESmxHNzlqYWdIaEtJYlhITjktVVlLbFE2TjREUklXYXFrS0tmU3ItUXkxMUEydjg2aV9McDZmNE9pQ2gtUTZLb21fOGRnaWxfdFlnS0Jab01ocnk1UDlYd29hdmZ1bC1FS0dLZGhvaDBIZEVXSXdwUERrak9GLXdDakcwSWJzY0VfUGJYUE5PMnNKeU1raEx3?oc=5)
+
+---
 
 ### [｢痛み止めを飲むほど頭痛がひどくなる｣残酷なワナ…"片頭痛持ち"の医師が実体験と医学の知見から明かす､本当に効く薬](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TS3RQZFVHX1R6Yzd5VFBVY1hsZ1IxTTl4LW9YZjZxbGtJWG13ZDExSzd2YzdsYy0wdzJpUmJqU2FxYnhzdE81cDdVQ3lKY0pKejBhSnhlbktTNnM?oc=5)
 

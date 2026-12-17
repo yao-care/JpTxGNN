@@ -31,7 +31,7 @@ last_modified_at: 2026-12-17
 <li>鼻腔疾患 (nasal cavity disease)</li>
 <li>咽頭炎 (pharyngitis)</li>
 <li>急性喉頭咽頭炎 (acute laryngopharyngitis)</li>
-<li class="indication-matched">anaphylaxis<span class="indication-tag">📰 アナフィラキシーショック</span></li>
+<li>anaphylaxis</li>
 <li>風邪 (common cold)</li>
 <li>アトピー性結膜炎 (atopic conjunctivitis)</li>
 <li>anorectal stricture</li>
@@ -41,6 +41,16 @@ last_modified_at: 2026-12-17
 </div>
 
 ## 関連ニュース（50 件）
+
+### [おたふくかぜワクチンなど定期接種化へ 厚労省](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIT1ZDUUZsbWt2VW1CQTE3QUxZZ0ZFelVGcHpYN1JIQjBrUk9xVkdlRlk0by0xeE9LN0tNUzFZZWJPSno3VFlQTWJ4VFhwcFZ2SzNfc2lfQUtlQktTRzVF?oc=5)
+
+2026-12-17 <span class="news-indication-tag">かぜ</span>
+
+<span class="news-basis">対応：「かぜ」→ 予測適応症「風邪 (common cold)」（L5）</span>
+
+出典: [NHKニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIT1ZDUUZsbWt2VW1CQTE3QUxZZ0ZFelVGcHpYN1JIQjBrUk9xVkdlRlk0by0xeE9LN0tNUzFZZWJPSno3VFlQTWJ4VFhwcFZ2SzNfc2lfQUtlQktTRzVF?oc=5)
+
+---
 
 ### [熱はないのにせきが止まらない 冬に増える「せき喘息」に注意 放置で重症化の恐れも - 日テレNEWS NNN](https://news.google.com/rss/articles/CBMigwFBVV95cUxNRmswNnRGeDdVNENPY2dzdHJXTFkyNlVuemE1VUo2YjJRdV9qQlF2d1ZUYVhiZmI4eVl2Zzg5SGlkRkVpcHVNSVVuZ2E1emtwcHVwWHdFLVJvelpRTFBOV1gxOWpEeDhLUGpnTmsxVUlwMWJRTEJEaUJYd2RLUVlDVGN5SQ?oc=5)
 
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
 
 出典: [PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5oc0FCenpZT0psR29zY2VFdFgxeGhPdEQ3dUw1LTZQSUpiUlVwMkVaeHN0cm1fOTdqRDI4WWJYR2pBcEowOTl4cWVMVVRZcTdwQnlEYXBMSGE?oc=5)
-
----
-
-### [治療のための注射でアナフィラキシーショックに……プロ1年目を終えた女子ゴルファー、「死にかけた」体験を告白](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCNzc0QzRnbFk1c0RCSXZHOXhMTHhoZ3UzSTdoRHRjWVpwMkNGd3hScG54amlpd3cySVZPZmRfNFZjdUg2SmdGWEE0VlZiczRzZkJmWk9zelh6dzNqN25z?oc=5)
-
-2026-12-05 <span class="news-indication-tag">アナフィラキシーショック</span>
-
-<span class="news-basis">対応：「アナフィラキシーショック」→ 予測適応症「anaphylaxis」（L5）</span>
-
-出典: [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCNzc0QzRnbFk1c0RCSXZHOXhMTHhoZ3UzSTdoRHRjWVpwMkNGd3hScG54amlpd3cySVZPZmRfNFZjdUg2SmdGWEE0VlZiczRzZkJmWk9zelh6dzNqN25z?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMingFBVV95cUxOWDJROFQ3VVVKVm9HdVl6VXpXQ2xjcFdaNTNDVUNoY3JLYmpzdXRsQThZV3g3RllMRXJjN1ZGNGRnaUJHT2F3RURaUTNjbHhxOXE4bGEzbHl4SnJzaFlkUk1Pb3FNVG9McEtXcWxPdVRvNmZUMm9EVHl6cDNTWGgwLUNETEFMY2o4WWFJZjJpT0Q0ZUNpQzhQOUZwSklKZ9IBowFBVV95cUxPQlNJM2dMeVcteDQ3MmNfRW5mWVhXZEZ4Rk5aS2JKUmFvSU1oYno0QW1TdWJqZHVpVzc5SE5nQUNPLXFjVWsxSmFURDZJMm52dnN4djJSY3hZZ0liWTJRNHdlcUszakZLVDZ2Q2NwbkNQVTNEZnN1TjQxRUM4bTVEVF96M2hjUEFkVHFrMDh5blE0VzFudGh0ZHU4cVN5NERvZ0xn?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "片頭痛 (migraine) 関連ニュース"
+title: "頭痛 (migraine) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "片頭痛 (migraine) に関する健康ニュース。ニュース 8 件、関連医薬品 3 件。"
+description: "頭痛 (migraine) に関する健康ニュース。ニュース 9 件、関連医薬品 3 件。"
 permalink: /news/migraine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
-# 片頭痛 (migraine) 関連ニュース
+# 頭痛 (migraine) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="片頭痛 (migraine) に関するニュースは？">
-<strong>片頭痛 (migraine)</strong> には現在 <strong>8 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<p class="key-answer" data-question="頭痛 (migraine) に関するニュースは？">
+<strong>頭痛 (migraine)</strong> には現在 <strong>9 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「片頭痛」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「頭痛」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## 関連ニュース（8 件）
+## 関連ニュース（9 件）
+
+### [頭痛、長引く発熱、16歳の少女が白血病を発症](https://news.google.com/rss/articles/CBMipgFBVV95cUxPUEhXa29lUjgzTmlrekhESmxHNzlqYWdIaEtJYlhITjktVVlLbFE2TjREUklXYXFrS0tmU3ItUXkxMUEydjg2aV9McDZmNE9pQ2gtUTZLb21fOGRnaWxfdFlnS0Jab01ocnk1UDlYd29hdmZ1bC1FS0dLZGhvaDBIZEVXSXdwUERrak9GLXdDakcwSWJzY0VfUGJYUE5PMnNKeU1raEx3?oc=5)
+
+2026-12-16
+
+出典: [Laodong.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxPUEhXa29lUjgzTmlrekhESmxHNzlqYWdIaEtJYlhITjktVVlLbFE2TjREUklXYXFrS0tmU3ItUXkxMUEydjg2aV9McDZmNE9pQ2gtUTZLb21fOGRnaWxfdFlnS0Jab01ocnk1UDlYd29hdmZ1bC1FS0dLZGhvaDBIZEVXSXdwUERrak9GLXdDakcwSWJzY0VfUGJYUE5PMnNKeU1raEx3?oc=5)
+
+---
 
 ### [｢痛み止めを飲むほど頭痛がひどくなる｣残酷なワナ…"片頭痛持ち"の医師が実体験と医学の知見から明かす､本当に効く薬](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TS3RQZFVHX1R6Yzd5VFBVY1hsZ1IxTTl4LW9YZjZxbGtJWG13ZDExSzd2YzdsYy0wdzJpUmJqU2FxYnhzdE81cDdVQ3lKY0pKejBhSnhlbktTNnM?oc=5)
 

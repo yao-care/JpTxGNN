@@ -40,11 +40,11 @@ last_modified_at: 2026-12-17
 
 ---
 
-### [認知症一歩手前？ 見逃してはいけない“7つのサイン”と発症予防で取り入れたい『2つの習慣』(メディカルドック)](https://news.yahoo.co.jp/articles/3b260f017ae762eb92de0b42b21697d0148eefcb?source=rss)
+### [認知症一歩手前？ 見逃してはいけない“7つのサイン”と発症予防で取り入れたい『2つの習慣』（メディカルドック）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxONGY2TTdfVzhJbzNPU3NwYUdIX18zN1VRTUR1U24zY1hqU1hDX0JrTU84MkF0cmNLdmtIVzJqT212N0huLWdfWk1yN0RfOXBrMDdTSm5QOHNsNGQ3YlE3N0swbnpUNklaYlBPY3F0Q0c3T0o3OGFaMDFFVnJ1UXdWcVBiVkZ5QnhH?oc=5)
 
 2026-12-16
 
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/3b260f017ae762eb92de0b42b21697d0148eefcb?source=rss)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxONGY2TTdfVzhJbzNPU3NwYUdIX18zN1VRTUR1U24zY1hqU1hDX0JrTU84MkF0cmNLdmtIVzJqT212N0huLWdfWk1yN0RfOXBrMDdTSm5QOHNsNGQ3YlE3N0swbnpUNklaYlBPY3F0Q0c3T0o3OGFaMDFFVnJ1UXdWcVBiVkZ5QnhH?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/3b260f017ae762eb92de0b42b21697d0148eefcb?source=rss)
 
 ---
 
@@ -96,6 +96,14 @@ last_modified_at: 2026-12-17
 
 ---
 
+### [「自転車に乗って移動する人は認知症になる可能性が低い」という研究結果](https://news.google.com/rss/articles/CBMiekFVX3lxTE9scVM1ajBzbnJJSlBsR05LdHlRd0RNZm5zSS1kRVNsRzhGdFBUV24xamlDTEJteVlUd0pvNEpkMTQ0ampzZEtMcEQ3RkI1VmxkNTNlQWljWUo0d0RTbTFiVDhMWmU5dkptYlJ0ekttZW5GWlRPSFZHWG93?oc=5)
+
+2026-12-13
+
+出典: [GIGAZINE](https://news.google.com/rss/articles/CBMiekFVX3lxTE9scVM1ajBzbnJJSlBsR05LdHlRd0RNZm5zSS1kRVNsRzhGdFBUV24xamlDTEJteVlUd0pvNEpkMTQ0ampzZEtMcEQ3RkI1VmxkNTNlQWljWUo0d0RTbTFiVDhMWmU5dkptYlJ0ekttZW5GWlRPSFZHWG93?oc=5)
+
+---
+
 ### [いつもの食事に一品足すだけ…内科医が｢30代からの認知症予防｣に常備を勧める｢コンビニで買える3つの食材｣(プレジデントオンライン)](https://news.yahoo.co.jp/articles/0ddebeedc472aa2d0e9ff8d88a742403132f45ed?source=rss)
 
 2026-12-12
@@ -133,6 +141,14 @@ last_modified_at: 2026-12-17
 2026-12-11
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9BbWVQMk5JRDZrM0w4SnNUNEQxMWN1RnYtZmRNVmE0UzlJeEVMYWpKVFVXT0hMa1BqNUtXYUNtd3hfaGF3b3I2MmZoTGJOS3gzZzFTU2w5NEJibmJZaC02Y3FIcWhpWG5DdlZkQlktTlEtQ2pXLXo1Y293RTBiMEE?oc=5)
+
+---
+
+### [認知症リスクを50%低減 「脳の健康」を守るための「1日5分」の動きとは（クーリエ・ジャポン）](https://news.google.com/rss/articles/CBMif0FVX3lxTE0wX1U3TlphMGpyTzVkY3cwbjhyYTkyS2ducFExN1pVNVNMaW0zY2stSUQ0Q2J4WW5OQlBlWVV1VzZxZWFDMlhtNVJBQi1fcmNfaFJydHpUeUhSTjBZMzdxNUhobmVjR2hfMENqdWdnWXhBaGRhNTBiTDRCOVdLdU0?oc=5)
+
+2026-12-10
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE0wX1U3TlphMGpyTzVkY3cwbjhyYTkyS2ducFExN1pVNVNMaW0zY2stSUQ0Q2J4WW5OQlBlWVV1VzZxZWFDMlhtNVJBQi1fcmNfaFJydHpUeUhSTjBZMzdxNUhobmVjR2hfMENqdWdnWXhBaGRhNTBiTDRCOVdLdU0?oc=5)
 
 ---
 
@@ -413,22 +429,6 @@ last_modified_at: 2026-12-17
 2026-11-21
 
 出典: [valuepress](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vYl9fdTRUMHc1Z0QtVHh6UnpkZmNqVUFOc3FFQkVZOWFnN2dDcDY2VjlIT0JlZEY4emM0U2trZV9BejdwLXZlWjQzb1JkUTJqMkRLdlliMFNGOU0?oc=5)
-
----
-
-### [【新刊案内】認知症にはスイッチがある。 専門医がやさしく解説する人生100年時代の脳活習慣『認知症スイッチの切り方』が11月20日発売！](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMeFdrSFFFZEZtLWFKRGhkRXpjRXd1eXRIQ3RDc0NrZkg3aDVFRS1MYm1SNmRtT2R0WlhXUjhHS2FHaG85MXZJSjJwNkJRcWJjQTRfNmg4Ml9rNGJBbVE?oc=5)
-
-2026-11-21
-
-出典: [valuepress](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMeFdrSFFFZEZtLWFKRGhkRXpjRXd1eXRIQ3RDc0NrZkg3aDVFRS1MYm1SNmRtT2R0WlhXUjhHS2FHaG85MXZJSjJwNkJRcWJjQTRfNmg4Ml9rNGJBbVE?oc=5)
-
----
-
-### [孤独感が認知症リスクを上昇させる？　仏で20年間調査](https://news.google.com/rss/articles/CBMid0FVX3lxTE5FdVpsWDJQOW5oOU9GZ3g2YUtyam9EOEtPdjBGY2s2c2Nld281cnFrOVE1VDVlZ042WXRpdGhNZnJkbXN5TlFJVDgwLUhxckp4eGdNeXFtTTRTcWl1MkNtQk9ReWRBVFNzblNtVEg1WUtaRlgyUXdJ0gF8QVVfeXFMT0dpaC15QUl2eVVpMjNJa0FlZ3l5QURNYmw4NTVwUGRuNnowYi1oa0NHOWl2QXR4b1ZQOTNTZWh1c3NsNFpKaTBYZGh4WnpvZC11WEZpTlhENmJYWS1TbTFXWkRaTGg1cEZZVUxtYW9ZYUJFRWlqTzNvQWdGaQ?oc=5)
-
-2026-11-21
-
-出典: [Infoseek](https://news.google.com/rss/articles/CBMid0FVX3lxTE5FdVpsWDJQOW5oOU9GZ3g2YUtyam9EOEtPdjBGY2s2c2Nld281cnFrOVE1VDVlZ042WXRpdGhNZnJkbXN5TlFJVDgwLUhxckp4eGdNeXFtTTRTcWl1MkNtQk9ReWRBVFNzblNtVEg1WUtaRlgyUXdJ0gF8QVVfeXFMT0dpaC15QUl2eVVpMjNJa0FlZ3l5QURNYmw4NTVwUGRuNnowYi1oa0NHOWl2QXR4b1ZQOTNTZWh1c3NsNFpKaTBYZGh4WnpvZC11WEZpTlhENmJYWS1TbTFXWkRaTGg1cEZZVUxtYW9ZYUJFRWlqTzNvQWdGaQ?oc=5)
 
 ---
 
