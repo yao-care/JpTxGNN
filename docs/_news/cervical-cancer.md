@@ -3,9 +3,9 @@ layout: default
 title: "子宮頸がん (cervical cancer) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "子宮頸がん (cervical cancer) に関する健康ニュース。ニュース 12 件、関連医薬品 3 件。"
+description: "子宮頸がん (cervical cancer) に関する健康ニュース。ニュース 11 件、関連医薬品 3 件。"
 permalink: /news/cervical-cancer/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # 子宮頸がん (cervical cancer) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="子宮頸がん (cervical cancer) に関するニュースは？">
-<strong>子宮頸がん (cervical cancer)</strong> には現在 <strong>12 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>子宮頸がん (cervical cancer)</strong> には現在 <strong>11 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ last_modified_at: 2026-12-15
 </ul>
 </div>
 
-## 関連ニュース（12 件）
+## 関連ニュース（11 件）
 
 ### [子宮頸がんワクチンで伸びるセグメント](https://news.google.com/rss/articles/CBMiSkFVX3lxTFBtUHNobUlFVGR6TlZ0cUVfQzVsdW9LSEdMZTdNYlhsNE9TeHdqVDdvczFhSWFCRGZZU1dPTEhva0FtNmRqblVadXV3?oc=5)
 
@@ -119,14 +119,6 @@ last_modified_at: 2026-12-15
 2026-11-18
 
 出典: [選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YUUZwQ1ZfUjZRRnFVdWExN3pmbVJHcVJlME1xWWVCdk5YLWVvTC13T0xUV0pjT2I2dUE4R2hoVUExeF9feENIZV92NFJBMTZwbWQwNHZXTlRKYUZsb2c0?oc=5)
-
----
-
-### [交際1人でも子宮頸がん、子供諦め「同じ悲しみ負わないで」国際目標6年、予防と理解課題](https://news.google.com/rss/articles/CBMijAFBVV95cUxOcWNMU2czbi1maHFGbEprRmpCeEJnYjdkX1dYWGtaUWpJTUQ2UUQwSnZaNzBHOFJPZDhOeXI2cEd1YUxNbmhMTjFiVXB2WnZid3ZLcC1xOW42anhsR1NISThra0NRY1V5Wk1NbDA1UDZTZ0JkdVFvSEFNZERPaFVOYnlUQ2xHQS0xcHFCSg?oc=5)
-
-2026-11-17
-
-出典: [産経ニュース](https://news.google.com/rss/articles/CBMijAFBVV95cUxOcWNMU2czbi1maHFGbEprRmpCeEJnYjdkX1dYWGtaUWpJTUQ2UUQwSnZaNzBHOFJPZDhOeXI2cEd1YUxNbmhMTjFiVXB2WnZid3ZLcC1xOW42anhsR1NISThra0NRY1V5Wk1NbDA1UDZTZ0JkdVFvSEFNZERPaFVOYnlUQ2xHQS0xcHFCSg?oc=5)
 
 ---
 

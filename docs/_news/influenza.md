@@ -32,6 +32,22 @@ last_modified_at: 2026-12-17
 
 ## 関連ニュース（50 件）
 
+### [タカ科の野鳥・ノスリ死骸から鳥インフルエンザウイルス検出 県内で今シーズン3例目 秋田市](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qU04zQ0tacVgtVTVyZmkzaXA3eFg2amtvV2x2TW9HSGpCcVg5Q214T1hpTlhqSVhJc2JhbHZfLTlYNTEtQVZ6MEdhakltQQ?oc=5)
+
+2026-12-17
+
+出典: [FNNプライムオンライン](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qU04zQ0tacVgtVTVyZmkzaXA3eFg2amtvV2x2TW9HSGpCcVg5Q214T1hpTlhqSVhJc2JhbHZfLTlYNTEtQVZ6MEdhakltQQ?oc=5)
+
+---
+
+### [インフルエンザの罹患率に約2倍の差＞かかりやすい人、かかりにくい人の「口の中」の違いとは？ お煎餅が喉に引っかかる人は要注意（婦人公論.jp）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdDVheDFFbXF5Y1QtMi1VY0x5MkFnR19QYlBiV3NJRXVVS2RHZmEzWDJ3VXJCOUxNVkdUV2JUNWF2M2lNYzItWW1sSVdFbGxtTjFXcXk5dU91aW5taDZvQVZFRXhfNV9rZUFLdWpLVGNQX0NZOUZaWHdsbjNlS0NNY1lKU0lXQ1pB?oc=5)
+
+2026-12-17
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdDVheDFFbXF5Y1QtMi1VY0x5MkFnR19QYlBiV3NJRXVVS2RHZmEzWDJ3VXJCOUxNVkdUV2JUNWF2M2lNYzItWW1sSVdFbGxtTjFXcXk5dU91aW5taDZvQVZFRXhfNV9rZUFLdWpLVGNQX0NZOUZaWHdsbjNlS0NNY1lKU0lXQ1pB?oc=5)
+
+---
+
 ### [インフルエンザA型は高齢者や幼児を襲う。ある子供は重篤な状態に陥り、38日間ECMO（体外式膜型人工肺）による治療を受けなければならなかった。](https://news.google.com/rss/articles/CBMingFBVV95cUxNcF96bFl0ZVBjejBIYzdTbWtDUVpaNzJNQmQ4bTJNcUphV1kwc0JRcUl5X2k4ZXYzanhNZ1ZJNVlOYVQxMzV4dk41eHM5cldBMHJkZUduQXRTbld0NDE4ZklWeFI3Y2s0RXFDaVktRVlJTWl5U3cxMzdPVGJ5Um50NVFtajA1a2pUS250TThzdFFzU0MtTFFMYmx4WURxdw?oc=5)
 
 2026-12-17
@@ -45,6 +61,14 @@ last_modified_at: 2026-12-17
 2026-12-16
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdWJUZVE2bTRXZ0gtMXVYWEVfVXFWdmpvQnVpTHhmaVU3VzkzWVBwV2NiZnZ4dWNpcTRJazY1SGNtdXNOMkd2VDlJVHRwNF9pM2hCQ2RwLUtuOXZKLW5xVUdLZjhmYmRxVkZYMVZnYTJSVko3SmhwYndEU25YSFAtcw?oc=5)
+
+---
+
+### [高齢者の約9割が強化型インフルエンザワクチンを知らず！ 台湾では1月5日から65歳以上への公費接種開始 - VOCO News](https://news.google.com/rss/articles/CBMie0FVX3lxTE42Vlc1SEFCOFVJaGhBRFRrMGpNdG5BUzVpN2JHV3RqRldvbENuUWRxN0JoekFmQkJySWoyOWxaaGZXbm1VWjR6WlNmdkExLU1nNWI5TmhWREdRTmE1REFoRzVEaUowVDMzMktWejdjc2I5QjJDd3oxTFFmUQ?oc=5)
+
+2026-12-16
+
+出典: [VOCO News](https://news.google.com/rss/articles/CBMie0FVX3lxTE42Vlc1SEFCOFVJaGhBRFRrMGpNdG5BUzVpN2JHV3RqRldvbENuUWRxN0JoekFmQkJySWoyOWxaaGZXbm1VWjR6WlNmdkExLU1nNWI5TmhWREdRTmE1REFoRzVEaUowVDMzMktWejdjc2I5QjJDd3oxTFFmUQ?oc=5)
 
 ---
 
@@ -176,11 +200,11 @@ last_modified_at: 2026-12-17
 
 ---
 
-### [「白血病」闘病中のネイボール、今年２度インフルエンザ罹患し「落ちた免疫力を実感」告白 (日刊スポーツ)](https://news.google.com/rss/articles/CBMijgFBVV95cUxORExCaHVXeno2YlZzWDR4TF9RXzVSSlVXajdqd2FLaUt6bDhCNnpsMV9aYmVNam11YzUtYk9wNDB4aDl1SmQ4UWVNOUN5U2JMQW00b2hXWUF5ZkRNeG1mVnJrNko4MTJNNGVRSjl3a19YakthalVTTWQtM3k1T1pjWVJCZm9NNEk5cmZoQ19R?oc=5)
+### [「白血病」闘病中のネイボール、今年２度インフルエンザ罹患し「落ちた免疫力を実感」告白](https://news.google.com/rss/articles/CBMid0FVX3lxTE53VjRCSDRZeTdKRVJsQUNxY2Vsd2pVQUlrdUV5Z0E2ZEtSelplVDFpbVZsaW5rXzd6NUZCMUJkU0c0WEdwRHZZYmpCU1ExSTZlTUxPakhpdDhHRjYzc0RUbzd4R1UyRGxrenlnVExNclhqeDY4V3Vn0gF_QVVfeXFMTURVQ292QlNxS0NCUkRlV3lkeTIwRzRRQ25OOUh6MXlXVmNMWFN5eE9TOGUzN2VrOUYwX2ViSTVtdzVXUGY0bVZLaDQwVzFLeVl6V1plYkRyQnhwUVlvLURYMzJFckRURlpWc245bE5SbXZIZ2dhOUhtbEtmTjZNcw?oc=5)
 
 2026-12-11
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxORExCaHVXeno2YlZzWDR4TF9RXzVSSlVXajdqd2FLaUt6bDhCNnpsMV9aYmVNam11YzUtYk9wNDB4aDl1SmQ4UWVNOUN5U2JMQW00b2hXWUF5ZkRNeG1mVnJrNko4MTJNNGVRSjl3a19YakthalVTTWQtM3k1T1pjWVJCZm9NNEk5cmZoQ19R?oc=5) · [日刊スポーツ](https://news.google.com/rss/articles/CBMid0FVX3lxTE53VjRCSDRZeTdKRVJsQUNxY2Vsd2pVQUlrdUV5Z0E2ZEtSelplVDFpbVZsaW5rXzd6NUZCMUJkU0c0WEdwRHZZYmpCU1ExSTZlTUxPakhpdDhHRjYzc0RUbzd4R1UyRGxrenlnVExNclhqeDY4V3Vn0gF_QVVfeXFMTURVQ292QlNxS0NCUkRlV3lkeTIwRzRRQ25OOUh6MXlXVmNMWFN5eE9TOGUzN2VrOUYwX2ViSTVtdzVXUGY0bVZLaDQwVzFLeVl6V1plYkRyQnhwUVlvLURYMzJFckRURlpWc245bE5SbXZIZ2dhOUhtbEtmTjZNcw?oc=5)
+出典: [日刊スポーツ](https://news.google.com/rss/articles/CBMid0FVX3lxTE53VjRCSDRZeTdKRVJsQUNxY2Vsd2pVQUlrdUV5Z0E2ZEtSelplVDFpbVZsaW5rXzd6NUZCMUJkU0c0WEdwRHZZYmpCU1ExSTZlTUxPakhpdDhHRjYzc0RUbzd4R1UyRGxrenlnVExNclhqeDY4V3Vn0gF_QVVfeXFMTURVQ292QlNxS0NCUkRlV3lkeTIwRzRRQ25OOUh6MXlXVmNMWFN5eE9TOGUzN2VrOUYwX2ViSTVtdzVXUGY0bVZLaDQwVzFLeVl6V1plYkRyQnhwUVlvLURYMzJFckRURlpWc245bE5SbXZIZ2dhOUhtbEtmTjZNcw?oc=5)
 
 ---
 
@@ -405,30 +429,6 @@ last_modified_at: 2026-12-17
 2026-12-04
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1yTHgxUDczbHJnOEU1WnlWdmZSWERLOGdmTWNtdEZMYjNLd2dlMDVSbDFOZWtMVUtnUUpZWWJnS0xsR3dKYVRnNmVyXzlTcmh5cVZvMzltLUhIbWFIdmt3MU5zWXFYa2tPRktsNmotdllrZm4ya3pvaVpIRGlmajQ?oc=5)
-
----
-
-### [インフルエンザが熊本県で注意報レベルに “謎かぜ”とは？咳や高熱が長引く場合は注意（熊本ニュース KAB ONLINE）](https://news.google.com/rss/articles/CBMidkFVX3lxTFBrRE5kSjNBNDZqNy1kTjNNTEhkRk1rZTFRQlJZbm55c1F0bllXcXB2Q3gzRFZuak1FcFNQMnRPNFNhTzlpTU9vd3J5T3RJUF80d1lyODJhMHZVcl9EX0c0U1M0ek1vNFg2UVhNT24wM3UtdDNCVkE?oc=5)
-
-2026-12-04
-
-出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMidkFVX3lxTFBrRE5kSjNBNDZqNy1kTjNNTEhkRk1rZTFRQlJZbm55c1F0bllXcXB2Q3gzRFZuak1FcFNQMnRPNFNhTzlpTU9vd3J5T3RJUF80d1lyODJhMHZVcl9EX0c0U1M0ek1vNFg2UVhNT24wM3UtdDNCVkE?oc=5)
-
----
-
-### [約1万5000回分のインフルエンザワクチンが高齢者に無料で接種された。](https://news.google.com/rss/articles/CBMijwFBVV95cUxQLUJGVy1uaDN5TFpyanVmM3lxdzg5Mm52Q250S0JwbWU2ckZYaHljVlA3V0xDeS1Qcnc3b3pIdzN6OFNKWnFSanVQYzh2VmViQUs4YUZEekNCWkxHOFByc1VnbUVTZ3c1Yl9IN2pEQlFLTjhIeGpodzhEeTRaVGxTYzJHdXhjbHFidUNYelhGZw?oc=5)
-
-2026-12-04
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxQLUJGVy1uaDN5TFpyanVmM3lxdzg5Mm52Q250S0JwbWU2ckZYaHljVlA3V0xDeS1Qcnc3b3pIdzN6OFNKWnFSanVQYzh2VmViQUs4YUZEekNCWkxHOFByc1VnbUVTZ3c1Yl9IN2pEQlFLTjhIeGpodzhEeTRaVGxTYzJHdXhjbHFidUNYelhGZw?oc=5)
-
----
-
-### [呼吸器疾患シーズン前にインフルエンザと肺炎球菌ワクチンを積極的に接種する](https://news.google.com/rss/articles/CBMipAFBVV95cUxNNFVfaFgwOG5FRm1jTTNkdWlpc2kxSU1UX1FqUWlRZEo3cGlkMDA3LWltTnZqVGRxVXJaek1ER2xFRW5uTGVENHFMRHg0clhuaW1MaUo4ME1GT0xkWTFlWG1lZ3hGblI1SW42Qm8xZWRwSjEyLWpXWXFvbEZWdVZHb29ZWGlsdE42WnBLNXNHbGxrR0FEZFVaa3BWWnRlaTdTLUxqUQ?oc=5)
-
-2026-12-03
-
-出典: [Laodong.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNNFVfaFgwOG5FRm1jTTNkdWlpc2kxSU1UX1FqUWlRZEo3cGlkMDA3LWltTnZqVGRxVXJaek1ER2xFRW5uTGVENHFMRHg0clhuaW1MaUo4ME1GT0xkWTFlWG1lZ3hGblI1SW42Qm8xZWRwSjEyLWpXWXFvbEZWdVZHb29ZWGlsdE42WnBLNXNHbGxrR0FEZFVaa3BWWnRlaTdTLUxqUQ?oc=5)
 
 ---
 

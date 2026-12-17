@@ -42,6 +42,26 @@ last_modified_at: 2026-12-17
 
 ## 関連ニュース（50 件）
 
+### [【闘病】32歳『甲状腺がん』の絶望から再起…2児の父が「命の授業」を届ける理由(メディカルドック)](https://news.yahoo.co.jp/articles/e23bb223aa162ea82323df9cc2d7dd0d4701c983?source=rss)
+
+2026-12-17 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L1）、予測適応症「原発性肺リンパ腫 (primary pulmonary lymphoma)」（L4）、予測適応症「肺芽腫 (pulmonary blastoma)」（L3）</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/e23bb223aa162ea82323df9cc2d7dd0d4701c983?source=rss)
+
+---
+
+### [日本で公的な検診が勧められる「がん」は？対象となる“5種類”と検診の役割を解説](https://news.google.com/rss/articles/CBMiX0FVX3lxTE50OGl0bjdfUVh0Q3R0QjFnVndlaUctTC16WGRJY1Z6ek4yZjZJbXZhbkpENjZFSXU4c0JZZ2IzY292V3JDNGlFb2hQZ2FfSDY5ejdxMjVtczBWRVVMdDZr?oc=5)
+
+2026-12-17 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L1）、予測適応症「原発性肺リンパ腫 (primary pulmonary lymphoma)」（L4）、予測適応症「肺芽腫 (pulmonary blastoma)」（L3）</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE50OGl0bjdfUVh0Q3R0QjFnVndlaUctTC16WGRJY1Z6ek4yZjZJbXZhbkpENjZFSXU4c0JZZ2IzY292V3JDNGlFb2hQZ2FfSDY5ejdxMjVtczBWRVVMdDZr?oc=5)
+
+---
+
 ### [乳がんステージ0、経験から得た知識が生んだ不安と安心](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBiV1FmNlFGbTB6LUdmY2ZvZUhBRDlqay01R1dRQ1NmYXFuYUprUTk4LWRObFB5Ykc5UUlZMkgyTV9oUnlLZ0VTanpGaDFQdjg5NXZz?oc=5)
 
 2026-12-17 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
@@ -59,6 +79,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「癌」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L1）、予測適応症「原発性肺リンパ腫 (primary pulmonary lymphoma)」（L4）、予測適応症「肺芽腫 (pulmonary blastoma)」（L3）</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMHNWR05jeGJfTUZyUm9KUmtVdnNPa2hJVU5scEJudVpYLTgtTHI3U1p5Q2d1WXI3c00yVHl2TEk4MWItYjlDVlppdnZKSjJDY0E2SmhWUGhMampJYmtwUzNmRDB6Y1hyQ0s3SC1PeW9yZU5qQ0pYOHpydE1uRUV0aEtvT3Q2UHRLdHJIUlh5NjdXSTF3ZlF1RGJxUEZ0c2hSV21CZ0FTbXA?oc=5)
+
+---
+
+### [男性不妊と精巣がんに関連、発症リスクは約2倍に──豪大学の研究](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBrYXlMbzJFQVIwR1o1TUpFbHZjYmNfZEk3a1Z6eXMyUzFBWHhZMmNEWlVlZ0s5Y3Q1SFZ1MU5zejA1MTNVNHlfb1ZjU1doVG8?oc=5)
+
+2026-12-16 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L1）、予測適応症「原発性肺リンパ腫 (primary pulmonary lymphoma)」（L4）、予測適応症「肺芽腫 (pulmonary blastoma)」（L3）</span>
+
+出典: [TRILL](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBrYXlMbzJFQVIwR1o1TUpFbHZjYmNfZEk3a1Z6eXMyUzFBWHhZMmNEWlVlZ0s5Y3Q1SFZ1MU5zejA1MTNVNHlfb1ZjU1doVG8?oc=5)
 
 ---
 
@@ -159,6 +189,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「非小細胞肺がん」→ 既存の適応症</span>
 
 出典: [医薬通信社](https://news.google.com/rss/articles/CBMi2gJBVV95cUxNay1wRjlFRjdDY2JjWXVCaEpKWE1Tak52TFdIQmEtZFFuaS1qcnNma3BBd0JPOTZWNlNOOHpnakI2aEJoTWpadXdZcjgtRUpxLVBaUXpSVmVCQjVTVFIzSUV5a2g1b09NT3lUS0prd2NyWWJ3V25VYWlKSzczNzNfeXBvOHVHT25CN2NhNVJ6QW9VelFFSWVmSkw0eGhPVV9wbnJzUkhhUEJDbVh2ZkluR0gyXzNSMXBOMi16MjJhbTJwcmZlVGVuejlJcHBab0ZmLXl3Wmd5b1JDUURJRXNybm9sNER1c0Q3Y2E1cnUtWUhzRlNwMkZ3ZXFjVEtjMF84ZzluSkRpTDVTS3J0R0hhWXZ4dWdhVER1Zm9RXzl3MFd2OGpTNENqWWZhaTAxQU5Vcjh5a2F0aDdhNUlsYWRGYkU5a2hIYW9Sc1UtWXE5UXJoY196eWl0TlN3?oc=5)
+
+---
+
+### [レビー小体型認知症研究の第一人者が「バリウム検査」を疑問視する理由　「胃がんの有無を調べるなら、より早く確実な胃カメラ検査を受けます」](https://news.google.com/rss/articles/CBMifEFVX3lxTE1QRHBNQ2RWVV9FTFlURUUxU3J1YzRmcmFhTFQ0TG1IMnR0NXdTOG04cmJXOWNOaTNuelBVNFNVdVE2VnlxQ3g0dThSM2pKcF9Mb3BSa0VDX25vSlR0c1dkRWtGUWhDUXJwN1RIQUppdzljTGlMOUotcVdpT0rSAYIBQVVfeXFMT0FaZ01rblNpWlZ3UmdFR0kzYU5BT0t5NkFWUFZmNTBTdVQ1ZzQzbTlfTEc0eC03S3cya1d5Wkd6anRWanA5a1hVYzJkNHloZzVGekpsNGFRQXVGTHNWcGgwMjFDc1pXVXpDUHBRdzFoRDZlZkJKMnVlR1VEUFNCODBHUQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">胃がん</span> <span class="news-indication-tag">レビー小体型認知症</span>
+
+<span class="news-basis">対応：「胃がん」→ 既存の適応症</span>
+
+出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE1QRHBNQ2RWVV9FTFlURUUxU3J1YzRmcmFhTFQ0TG1IMnR0NXdTOG04cmJXOWNOaTNuelBVNFNVdVE2VnlxQ3g0dThSM2pKcF9Mb3BSa0VDX25vSlR0c1dkRWtGUWhDUXJwN1RIQUppdzljTGlMOUotcVdpT0rSAYIBQVVfeXFMT0FaZ01rblNpWlZ3UmdFR0kzYU5BT0t5NkFWUFZmNTBTdVQ1ZzQzbTlfTEc0eC03S3cya1d5Wkd6anRWanA5a1hVYzJkNHloZzVGekpsNGFRQXVGTHNWcGgwMjFDc1pXVXpDUHBRdzFoRDZlZkJKMnVlR1VEUFNCODBHUQ?oc=5)
 
 ---
 
@@ -432,6 +472,16 @@ last_modified_at: 2026-12-17
 
 ---
 
+### [「また絶対来る！！」 ひーちゃんファミリー、もう一度ディズニーへ | セント・フォースから小児がんのこどもたちへ贈るクリスマスチャリティー](https://news.google.com/rss/articles/CBMia0FVX3lxTE5ybmhUd2dkOHI2dExMdHhVZVE5TC1iTmVaZEo2NG9Qc2M5NU11SFZ6V01TTkVqc1R4VHJXUmdlbVUyZjA2VUVBaEVZaUpaQmtmUUNHZ2tpckRfd0hIdXIzaHFIRG5oVVZLbjEw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L1）、予測適応症「原発性肺リンパ腫 (primary pulmonary lymphoma)」（L4）、予測適応症「肺芽腫 (pulmonary blastoma)」（L3）</span>
+
+出典: [コングラント](https://news.google.com/rss/articles/CBMia0FVX3lxTE5ybmhUd2dkOHI2dExMdHhVZVE5TC1iTmVaZEo2NG9Qc2M5NU11SFZ6V01TTkVqc1R4VHJXUmdlbVUyZjA2VUVBaEVZaUpaQmtmUUNHZ2tpckRfd0hIdXIzaHFIRG5oVVZLbjEw?oc=5)
+
+---
+
 ### [乳がんの検査とスクリーニング市場シェア上位メーカー](https://news.google.com/rss/articles/CBMiSkFVX3lxTE12TGJDUTg1cVNkS2l0eGtZWkpBYTVNZHNYX0tBZDZaUGQ0RXY0WHZVRDlqUl9mZUhjZXFGSWpyRm9YUEt0MHNSNjhB?oc=5)
 
 2026-12-14 <span class="news-indication-tag">乳がん</span>
@@ -489,56 +539,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
 
 出典: [스타뉴스](https://news.google.com/rss/articles/CBMihAFBVV95cUxOa2VSSkVUM3pnOWJiSWZyOFJwdjBCSFJ0Ui13U2h1Uy0tUlFiak9YQmhpS3ZMTHo5WG5IV0c0WXRVS3p3dWd1VmsyRmEtYm9JOHJtQ2dxZGFmUjZfdnVOYUtQaU1ObzZBOVl0TTc5b0xKN2FaSEpqQTlpenB1cWRvcDV6eUU?oc=5)
-
----
-
-### [イ・ヘヨン「母は1日前に胃がん」肺がん診断当時を回想](https://news.google.com/rss/articles/CBMihwFBVV95cUxPa2w0dHRmTHRfZDU4akhyVjdUM1Z4MFFEaEZGX0ZvdUhoLUptci1fczluT0JUdndLT0lQTXVKbWlUUm5NZWV4cThmWVhtYUo1T0YzWk5lbEF5NUx4cmR1TFVWS25CNUkyQ19uN19lcUJoVzVGU2w3VGxyRmlHeUhzM1ViSXNrVXc?oc=5)
-
-2026-12-14 <span class="news-indication-tag">胃がん</span> <span class="news-indication-tag">肺がん</span>
-
-<span class="news-basis">対応：「胃がん」→ 既存の適応症；「肺がん」→ 既存の適応症</span>
-
-出典: [조선일보](https://news.google.com/rss/articles/CBMihwFBVV95cUxPa2w0dHRmTHRfZDU4akhyVjdUM1Z4MFFEaEZGX0ZvdUhoLUptci1fczluT0JUdndLT0lQTXVKbWlUUm5NZWV4cThmWVhtYUo1T0YzWk5lbEF5NUx4cmR1TFVWS25CNUkyQ19uN19lcUJoVzVGU2w3VGxyRmlHeUhzM1ViSXNrVXc?oc=5)
-
----
-
-### [手術を恐れたその男性は、顔の腫瘍を20センチまで成長させてしまった。](https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ3ZEZHVYbi1VbVd5ZklzZ2pHMWJlUTYzTWpVSEJYcnVYZ0F5SU9xaW8zS3g4ZXNWSHlMaFp5TXhUbVVFVUh5NXJFX2Zqb2w4WlQzbDdqVG1yYkpSazNEZGpzVlByWFNjRkJWcWUtYUJ5aFpwVTV3Sm95aldDTXdJWGlpTkJKZnlVUW4zVFZfYw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">腫瘍</span>
-
-<span class="news-basis">対応：「腫瘍」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L1）、予測適応症「原発性肺リンパ腫 (primary pulmonary lymphoma)」（L4）、予測適応症「肺芽腫 (pulmonary blastoma)」（L3）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ3ZEZHVYbi1VbVd5ZklzZ2pHMWJlUTYzTWpVSEJYcnVYZ0F5SU9xaW8zS3g4ZXNWSHlMaFp5TXhUbVVFVUh5NXJFX2Zqb2w4WlQzbDdqVG1yYkpSazNEZGpzVlByWFNjRkJWcWUtYUJ5aFpwVTV3Sm95aldDTXdJWGlpTkJKZnlVUW4zVFZfYw?oc=5)
-
----
-
-### [元BD戦士・バン仲村、4cmの腫瘍発見で「悪性リンパ腫の疑い」報告 主治医から診断「流石に落ち込んだ､､､」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wRTRCRFhFMVRUOEpWTWRBanhHUW5ZTS0yWVJaVWpkLVM2alRNckZBSlhMVWdTY2V0bFU1OXVvc2N4SGdraERRWXlxS1F1YVhCZkFZ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">腫瘍</span> <span class="news-indication-tag">悪性リンパ腫</span>
-
-<span class="news-basis">対応：「腫瘍」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L1）、予測適応症「原発性肺リンパ腫 (primary pulmonary lymphoma)」（L4）、予測適応症「肺芽腫 (pulmonary blastoma)」（L3）；「悪性リンパ腫」→ 既存の適応症</span>
-
-出典: [ENCOUNT](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wRTRCRFhFMVRUOEpWTWRBanhHUW5ZTS0yWVJaVWpkLVM2alRNckZBSlhMVWdTY2V0bFU1OXVvc2N4SGdraERRWXlxS1F1YVhCZkFZ?oc=5) · [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNQ0pCOFZWOWZzMnd3LU9mbFAtcF9vZEdOWGY4bHl2NGJpeUdSYXRhcExHVTJVYnZhV3VqUmlwaGZxbEx0OVdIY0VFNEdhSFNCd2l2MFRTazc2Z2dNM1Rv?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9oOXhndUVZREwwaDlZSm9XOHItYXNGT3pObkkwYy1hbFZIeWVnNVBPNTFqZUxobFYxbDlvV2twZW1OYlJ1cnFOVDA4eFc1RXhqVE1Yb1BGakcwaXYxU0ZjeUprT0trQi0wU1EwOEo2bmFFeUJXTmtmdXBDVjFkRVE?oc=5)
-
----
-
-### [バン仲村氏、悪性リンパ腫の疑いと診断「腫瘍は1番大きな場所で4cmほど」（写真・画像 1/1）](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQmRyeGVPd2JNSnlHNDNycmZwVmhXWnd1M0xjMmdnalg4NzB1dUxKek93eWtJTUMyUDk1VGlOVm9XUzF4WERhQVFDSGh3dG1aX0NYd3k4ZVZ5MW1pWkJZMURZZmZtbW5yZ1N1R19JUG9kUG85TGYxdWpvbXkxRk5TMExPTmJ0bUhBUkI4TE03Z1NLM3dZMXNteDdQQnNubVo0?oc=5)
-
-2026-12-14 <span class="news-indication-tag">腫瘍</span> <span class="news-indication-tag">悪性リンパ腫</span>
-
-<span class="news-basis">対応：「腫瘍」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L1）、予測適応症「原発性肺リンパ腫 (primary pulmonary lymphoma)」（L4）、予測適応症「肺芽腫 (pulmonary blastoma)」（L3）；「悪性リンパ腫」→ 既存の適応症</span>
-
-出典: [サンスポ](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQmRyeGVPd2JNSnlHNDNycmZwVmhXWnd1M0xjMmdnalg4NzB1dUxKek93eWtJTUMyUDk1VGlOVm9XUzF4WERhQVFDSGh3dG1aX0NYd3k4ZVZ5MW1pWkJZMURZZmZtbW5yZ1N1R19JUG9kUG85TGYxdWpvbXkxRk5TMExPTmJ0bUhBUkI4TE03Z1NLM3dZMXNteDdQQnNubVo0?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMipAFBVV95cUxONmVodnczdWZfV1J2Tk9hY2ktdTJDdGV2Y1dZQ2tWREJxQW9pcE9Lcmd1ZHNtUlZzc2s5R0tkUVRRSXVSUkNESFlqUC03eS1zY2tia3R0VEhiRWpfblVTRmFwTXAtQnF3OEhkY0xmUG9xSFJFZWNqYlJDd2lTVmFfSHMxUG1nMEtVZVo3MFY5aDJlbFFDNS1RM2RKSENBM2FGTy1TONIBqgFBVV95cUxNWWNkZldPQmowRFlQUThTSTJFWHBpSHpkOFlUcFJleTVxamQ0ODVWUHpoVUgxZUZBUzAtSHpIS0xROUpkNHdFV3N1Z1hUc2I5RGJTc1ZqajRXSHRYQzhaSm5wUlNmZFVreUprQ2wyVW91MjBjZ0p1YTRrU0IweEZOQ0VqaHEtM2VXbHJvcTZkcndqbHVOdDZqak9pZ1RXMnAyNUFoTEZ0T3Q0Zw?oc=5)
-
----
-
-### [バン仲村氏 悪性リンパ腫の疑いを公表 腫瘍は最大４センチ「流石に落ち込んだ」 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTFBFQTFva1k3VU4xSkNLS2NqdHAwc0dhdHNMNW1uOUk2ZkRsWW1ub2FnRW52QWpHYnAxM25oRWkwMXhVLTJFTklJX1RGdndHY01yUHU2NHcyQUNzWUVHaFRoSTQzb0o5aWdiUHMxeGtR?oc=5)
-
-2026-12-14 <span class="news-indication-tag">腫瘍</span> <span class="news-indication-tag">悪性リンパ腫</span>
-
-<span class="news-basis">対応：「腫瘍」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L1）、予測適応症「原発性肺リンパ腫 (primary pulmonary lymphoma)」（L4）、予測適応症「肺芽腫 (pulmonary blastoma)」（L3）；「悪性リンパ腫」→ 既存の適応症</span>
-
-出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTFBFQTFva1k3VU4xSkNLS2NqdHAwc0dhdHNMNW1uOUk2ZkRsWW1ub2FnRW52QWpHYnAxM25oRWkwMXhVLTJFTklJX1RGdndHY01yUHU2NHcyQUNzWUVHaFRoSTQzb0o5aWdiUHMxeGtR?oc=5) · [Infoseek](https://news.google.com/rss/articles/CBMidEFVX3lxTE9VV0xPUW5qSExKYkxUT3BhbXlaRFpBVHNPNlhHZ1hOMl8xMXhQdkhMbFRMNjVLRTdFeFFxalk2dkdGbWYyd3kyUWtpS19rcHV5d0NLaFNsVTU0S2NLbUtsZDNFcE9BOVFfamhEQjR4a1JJbno00gF0QVVfeXFMT1VXTE9RbmpITEpiTFRPcGFteVpEWkFUc082WEdnWE4yXzExeFB2SExsVEw2NUtFN0V4UXFqWTZ2R0ZtZjJ3eTJRa2lLX2twdXl3Q0toU2xVNTRLY0ttS2xkM0VwT0E5UV9qaERCNHhrUkluejQ?oc=5)
 
 ---
 

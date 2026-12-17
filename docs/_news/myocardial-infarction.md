@@ -3,9 +3,9 @@ layout: default
 title: "心臓発作 (myocardial infarction) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "心臓発作 (myocardial infarction) に関する健康ニュース。ニュース 21 件、関連医薬品 3 件。"
+description: "心臓発作 (myocardial infarction) に関する健康ニュース。ニュース 18 件、関連医薬品 3 件。"
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # 心臓発作 (myocardial infarction) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="心臓発作 (myocardial infarction) に関するニュースは？">
-<strong>心臓発作 (myocardial infarction)</strong> には現在 <strong>21 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>心臓発作 (myocardial infarction)</strong> には現在 <strong>18 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## 関連ニュース（21 件）
+## 関連ニュース（18 件）
 
 ### [心臓発作や脳卒中が発生する数日前に予測：Before Health IntelligenceのAI技術を評価する「PREDICT-HS」](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MZjRnN3Q1WUNOampzN1Y3VU5vdFZHTHNiWVVPcGhpTEk5b0hsSE1FbUhMOFRTcU9Oa3B2VjliX1hHbGU2UlQ3SFBWQ1gxVVlreF8wUVNR?oc=5)
 
@@ -175,30 +175,6 @@ last_modified_at: 2026-12-16
 2026-11-18
 
 出典: [フロントロウ](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5Ga1dTdWd5VHZfcDI4OUNyTm5qWjB5bzQ4UXcwM0FQVkZvSnZ6ZjQyM2M1WnZBQWx2VkNBLUNUNDBEWWNTdjA0?oc=5)
-
----
-
-### [ゼロカロリー甘味料で血栓リスク2倍超、心臓発作のリスク増大 24年研究](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1PVUxraTRwWjR6bkQzbzdvcjhETGNQWVJMMkJLQTB6c25wQTZzSW9sSldwVlFWVHV0LUtNa0ZyYWxYVlpoYjhnRDZyVy16aURvRkRPQg?oc=5)
-
-2026-11-17
-
-出典: [CNN](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1PVUxraTRwWjR6bkQzbzdvcjhETGNQWVJMMkJLQTB6c25wQTZzSW9sSldwVlFWVHV0LUtNa0ZyYWxYVlpoYjhnRDZyVy16aURvRkRPQg?oc=5)
-
----
-
-### [食後の血糖値スパイクを抑える「オイルファースト」 心筋梗塞や脳梗塞など血管の疾患の予防に期待 「オリーブオイル」「菜種油」「えごま油」…最強の油はどれか (1/2)](https://news.google.com/rss/articles/CBMiOEFVX3lxTE9EX3RGUVY0OFdYNjcyelVhUThkczRZeURDMDM1aG81S1pFWlR6V0JnN05PcXJaY1d5?oc=5)
-
-2026-11-17
-
-出典: [女性セブンプラス](https://news.google.com/rss/articles/CBMiOEFVX3lxTE9EX3RGUVY0OFdYNjcyelVhUThkczRZeURDMDM1aG81S1pFWlR6V0JnN05PcXJaY1d5?oc=5)
-
----
-
-### [食後の血糖値スパイクを抑える「オイルファースト」　心筋梗塞や脳梗塞など血管の疾患の予防に期待　「オリーブオイル」「菜種油」「えごま油」…最強の油はどれか](https://news.google.com/rss/articles/CBMia0FVX3lxTFBsb2RDOXBPNE83aFNlUGN6YmRlN2E0WWlDNWdocmk2cDNGazJuZmVpdUp3UXJZa1pab0h3ZVNmdDZ2dWl6WW43RWFTcmVJSE41aTdVQlVKVDNJVWRMblBvMjkzWVhTWGViNEp30gFwQVVfeXFMUDlwdlVkYzBlbGc0dC1UTllDVkNsWkMtelAwSklHdVl4ODVpUWFublJSTDVPRkhxZy1CMVdWWm9ZR3Atb0xaU09sVjB6aEUzQmsxaWpVOGo3Ung2SUQxV0J1QV9ZSkJxN2VsRHZjTGpPWA?oc=5)
-
-2026-11-17
-
-出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMia0FVX3lxTFBsb2RDOXBPNE83aFNlUGN6YmRlN2E0WWlDNWdocmk2cDNGazJuZmVpdUp3UXJZa1pab0h3ZVNmdDZ2dWl6WW43RWFTcmVJSE41aTdVQlVKVDNJVWRMblBvMjkzWVhTWGViNEp30gFwQVVfeXFMUDlwdlVkYzBlbGc0dC1UTllDVkNsWkMtelAwSklHdVl4ODVpUWFublJSTDVPRkhxZy1CMVdWWm9ZR3Atb0xaU09sVjB6aEUzQmsxaWpVOGo3Ung2SUQxV0J1QV9ZSkJxN2VsRHZjTGpPWA?oc=5)
 
 ---
 

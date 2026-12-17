@@ -185,6 +185,14 @@ last_modified_at: 2026-12-17
 
 ---
 
+### [「風邪」への抗菌薬処方、原則算定不可へ／社会保険診療報酬支払基金｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lSXJnT2F5S3BWSTIxbmVveU12Y01QbEh3d285YmVvN2N4TmR2b2FIa0FwSXBCM2VnX2VvdmpJbU43T2ZzbW1hLThyMi15MjlUSEFoWDlPZUdtbk1NemFJ?oc=5)
+
+2026-12-13
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lSXJnT2F5S3BWSTIxbmVveU12Y01QbEh3d285YmVvN2N4TmR2b2FIa0FwSXBCM2VnX2VvdmpJbU43T2ZzbW1hLThyMi15MjlUSEFoWDlPZUdtbk1NemFJ?oc=5)
+
+---
+
 ### [インフルエンザから早く復活したい。医師の教える「風邪の日に気をつけたい食事と行動」 - Business Insider Japan](https://news.google.com/rss/articles/CBMigwFBVV95cUxORnA3LWJvNXFJQUVrZ2NmQUYzTF9faDRmaFhldEQyc0NCNURCb0pQY3Njcy1KRmxLOEdDMXVDMlNqQWdqcENSQjVyUDBNaDZQNjVxc1pESnAwYkVDeF9zMVVQRV93UjAxbVB2TjRXQXpnbjNUcmF5X05xRDBqbUlEVTQ0RQ?oc=5)
 
 2026-12-13
@@ -430,14 +438,6 @@ last_modified_at: 2026-12-17
 2026-12-04
 
 出典: [Infoseek](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vcC0tYWF2UVc0cUQ2c0ZsRzl6M2l3WGZhRVNhdkJjT1h4ZjVWMHlSUWFaZ1JLX1lOVVFFYnkxcS1vMXEwUGNManlwZmdwUVhucERHOXR6LVFLX1U3RzFzQ3JtTGI0S00?oc=5)
-
----
-
-### [インフルエンザが熊本県で注意報レベルに “謎かぜ”とは？咳や高熱が長引く場合は注意（熊本ニュース KAB ONLINE）](https://news.google.com/rss/articles/CBMidkFVX3lxTFBrRE5kSjNBNDZqNy1kTjNNTEhkRk1rZTFRQlJZbm55c1F0bllXcXB2Q3gzRFZuak1FcFNQMnRPNFNhTzlpTU9vd3J5T3RJUF80d1lyODJhMHZVcl9EX0c0U1M0ek1vNFg2UVhNT24wM3UtdDNCVkE?oc=5)
-
-2026-12-04
-
-出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMidkFVX3lxTFBrRE5kSjNBNDZqNy1kTjNNTEhkRk1rZTFRQlJZbm55c1F0bllXcXB2Q3gzRFZuak1FcFNQMnRPNFNhTzlpTU9vd3J5T3RJUF80d1lyODJhMHZVcl9EX0c0U1M0ek1vNFg2UVhNT24wM3UtdDNCVkE?oc=5)
 
 ---
 

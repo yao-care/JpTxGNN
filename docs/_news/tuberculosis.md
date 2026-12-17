@@ -33,11 +33,11 @@ last_modified_at: 2026-12-17
 
 ## 関連ニュース（7 件）
 
-### [小児結核治療薬およびマラリア、エボラウイルス病の診断薬開発に約18.7億円を投資 - Excite エキサイト](https://news.google.com/rss/articles/CBMidkFVX3lxTE14M0Fnb21mSlcxTlFMNWpCSzN1NjdDQ3lNVWktSmYyZU1nTDZkNkl1V05IZHlyV2R5V2UtS2dxR0FlSl91aEZQZWswV29TeVA0ZWY2RDRXQkRzOFNFOGRBRFRiek1qeng0VU9KRzBzeWc3dUlZUWc?oc=5)
+### [小児結核治療薬およびマラリア、エボラウイルス病の診断薬開発に約18.7億円を投資 - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTFBBWElrelRndmtzWEFnRG1rMzBTTFg4Q1d1anI0dDhmbGYyMnJzM19ybmZiQUFDa29CZ0RXQjBhMV9BZzVLYUN2dzVsZWFDVS1jemRzUG5KOTZER1RscjJieUwtTVphMlBKYlE?oc=5)
 
 2026-12-17
 
-出典: [Excite エキサイト](https://news.google.com/rss/articles/CBMidkFVX3lxTE14M0Fnb21mSlcxTlFMNWpCSzN1NjdDQ3lNVWktSmYyZU1nTDZkNkl1V05IZHlyV2R5V2UtS2dxR0FlSl91aEZQZWswV29TeVA0ZWY2RDRXQkRzOFNFOGRBRFRiek1qeng0VU9KRzBzeWc3dUlZUWc?oc=5) · [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTFBBWElrelRndmtzWEFnRG1rMzBTTFg4Q1d1anI0dDhmbGYyMnJzM19ybmZiQUFDa29CZ0RXQjBhMV9BZzVLYUN2dzVsZWFDVS1jemRzUG5KOTZER1RscjJieUwtTVphMlBKYlE?oc=5)
+出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTFBBWElrelRndmtzWEFnRG1rMzBTTFg4Q1d1anI0dDhmbGYyMnJzM19ybmZiQUFDa29CZ0RXQjBhMV9BZzVLYUN2dzVsZWFDVS1jemRzUG5KOTZER1RscjJieUwtTVphMlBKYlE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ニューロタン錠５０ｍｇ（選） に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/losartan/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # ニューロタン錠５０ｍｇ（選） 関連ニュース
@@ -48,6 +48,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [ケンオー・ドットコム](https://news.google.com/rss/articles/CBMiSkFVX3lxTE43VFZVdlRWaDJJTkRVRWEzZGQ0endvOFN5aGZrcy1DbEtrMEVoLTJhYi03T0ZFTG1FVE41M3FwTGN0ZW9qXy1adEpB?oc=5)
+
+---
+
+### [糖尿病で歯の組織が治りにくくなる理由に迫る](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jX2o2WnBzRDRKbzhKWl9MUC1nUDczVUtZTXNnSDVEb0RvdXNtckdlU01sUkVjbkI3Zk9Yc0EwR1NrSWpTRnc5OWo0UDlLREJrcWFzakFZNEd4Q2s?oc=5)
+
+2026-12-16 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [下野新聞社](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jX2o2WnBzRDRKbzhKWl9MUC1nUDczVUtZTXNnSDVEb0RvdXNtckdlU01sUkVjbkI3Zk9Yc0EwR1NrSWpTRnc5OWo0UDlLREJrcWFzakFZNEd4Q2s?oc=5)
 
 ---
 
@@ -151,16 +161,6 @@ last_modified_at: 2026-12-16
 
 ---
 
-### [なぜ血糖値は冬に悪化しがちなのか？ 知っておきたい糖尿病治療の現在地（THE21オンライン）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUVVieFlseWFHbTZJMlNaOVdCcXBka2VfOFZWd05OWTlYVHNLZ2dWT0dRYUplVGQwOWxWUEdoWmNLeDBLWERHeWF3empVdEZVaVVfQ3E2aXhTU19oc0hBNXI0ek16aDNHcmRzSEFYVTAtZ2FfdFRYNUc5a0Y4RzZvTm9uVWYzSkJq?oc=5)
-
-2026-12-13 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUVVieFlseWFHbTZJMlNaOVdCcXBka2VfOFZWd05OWTlYVHNLZ2dWT0dRYUplVGQwOWxWUEdoWmNLeDBLWERHeWF3empVdEZVaVVfQ3E2aXhTU19oc0hBNXI0ek16aDNHcmRzSEFYVTAtZ2FfdFRYNUc5a0Y4RzZvTm9uVWYzSkJq?oc=5)
-
----
-
 ### [なぜ血糖値は冬に悪化しがちなのか？ 知っておきたい糖尿病治療の現在地（THE21オンライン）](https://news.google.com/rss/articles/CBMif0FVX3lxTFBWZVFvN01jT1V6Snl0ai03VFdjQ2E4Ny13bFBnY1pUcUZzak8yVlpocW5KUmNCNy1WT0tXWkxpdmVSNDFrNEJ6cmtLa3dMMzFnNklicUZ0NkxudFBHclJFZE1HNmFrYzJjZFB1c0NMRTl1NUlneXQxYVlQOGJPT2c?oc=5)
 
 2026-12-13 <span class="news-indication-tag">糖尿病</span>
@@ -168,6 +168,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBWZVFvN01jT1V6Snl0ai03VFdjQ2E4Ny13bFBnY1pUcUZzak8yVlpocW5KUmNCNy1WT0tXWkxpdmVSNDFrNEJ6cmtLa3dMMzFnNklicUZ0NkxudFBHclJFZE1HNmFrYzJjZFB1c0NMRTl1NUlneXQxYVlQOGJPT2c?oc=5)
+
+---
+
+### [なぜ血糖値は冬に悪化しがちなのか？ 知っておきたい糖尿病治療の現在地（THE21オンライン）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUVVieFlseWFHbTZJMlNaOVdCcXBka2VfOFZWd05OWTlYVHNLZ2dWT0dRYUplVGQwOWxWUEdoWmNLeDBLWERHeWF3empVdEZVaVVfQ3E2aXhTU19oc0hBNXI0ek16aDNHcmRzSEFYVTAtZ2FfdFRYNUc5a0Y4RzZvTm9uVWYzSkJq?oc=5)
+
+2026-12-13 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUVVieFlseWFHbTZJMlNaOVdCcXBka2VfOFZWd05OWTlYVHNLZ2dWT0dRYUplVGQwOWxWUEdoWmNLeDBLWERHeWF3empVdEZVaVVfQ3E2aXhTU19oc0hBNXI0ek16aDNHcmRzSEFYVTAtZ2FfdFRYNUc5a0Y4RzZvTm9uVWYzSkJq?oc=5)
 
 ---
 
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [文春オンライン](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5fWEE1aHhsejVCMHZ6YjQyU290SUlyUTh1cnBRa3FiS3JuYjdhQUpSRS13QnM3N3VQdVRROXpJWDVOemtzckJZUHVmOA?oc=5)
-
----
-
-### [慢性腎臓病を患う35歳の男性が、医師から食生活について注意を受けた。](https://news.google.com/rss/articles/CBMioAFBVV95cUxOZkJLVENFdXlEUTdwT2drbmFvdExzR0ZQdURfUUZEcWhTMi1oaGVjdU42R2QzM1pxOGhrQXd3WVoycTN4Y05fb2VLRGt1cjZUZDRQc051YnZxVEdqVHAwV3hraGZaS1BpZmNqTm5jMlpLUWlfaFg3UVhFWTZ1c3JpdUVubmdNU2QwSlU3blQ5OGdvZE51UXZ0UjhVNWdIR2tD?oc=5)
-
-2026-11-29 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">慢性腎臓病</span>
-
-<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxOZkJLVENFdXlEUTdwT2drbmFvdExzR0ZQdURfUUZEcWhTMi1oaGVjdU42R2QzM1pxOGhrQXd3WVoycTN4Y05fb2VLRGt1cjZUZDRQc051YnZxVEdqVHAwV3hraGZaS1BpZmNqTm5jMlpLUWlfaFg3UVhFWTZ1c3JpdUVubmdNU2QwSlU3blQ5OGdvZE51UXZ0UjhVNWdIR2tD?oc=5)
 
 ---
 

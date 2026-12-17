@@ -42,6 +42,16 @@ last_modified_at: 2026-12-17
 
 ## 関連ニュース（50 件）
 
+### [熱はないのにせきが止まらない 冬に増える「せき喘息」に注意 放置で重症化の恐れも - 日テレNEWS NNN](https://news.google.com/rss/articles/CBMigwFBVV95cUxNRmswNnRGeDdVNENPY2dzdHJXTFkyNlVuemE1VUo2YjJRdV9qQlF2d1ZUYVhiZmI4eVl2Zzg5SGlkRkVpcHVNSVVuZ2E1emtwcHVwWHdFLVJvelpRTFBOV1gxOWpEeDhLUGpnTmsxVUlwMWJRTEJEaUJYd2RLUVlDVGN5SQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">喘息</span>
+
+<span class="news-basis">対応：「喘息」→ 既存の適応症</span>
+
+出典: [日テレNEWS NNN](https://news.google.com/rss/articles/CBMigwFBVV95cUxNRmswNnRGeDdVNENPY2dzdHJXTFkyNlVuemE1VUo2YjJRdV9qQlF2d1ZUYVhiZmI4eVl2Zzg5SGlkRkVpcHVNSVVuZ2E1emtwcHVwWHdFLVJvelpRTFBOV1gxOWpEeDhLUGpnTmsxVUlwMWJRTEJEaUJYd2RLUVlDVGN5SQ?oc=5)
+
+---
+
 ### [おたふくかぜワクチン、定期接種に。やった！](https://news.google.com/rss/articles/CBMiSkFVX3lxTFBINlg3LV9xdTIzTTRheGNSUkJwOTB1NnpXOExMLTdCWVVnS2RJX2ZuQW9yZ05Dd2pmWDFkWmJtLURZS2VVVV8xU3dR?oc=5)
 
 2026-12-16 <span class="news-indication-tag">かぜ</span>
@@ -239,6 +249,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「喘息」→ 既存の適応症</span>
 
 出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBZQXFmVTRJQmJJUnBVWWZwYmxRc2hxUDFwS0dYcXZnTHJkc2gxOVd4ckFidVZsd2F4MThvd3NaMWViYnZKMnJoQmVvc29ZWUlKd184LXZ4UHBTU2FwVk9qd1pmVXYxOVBsbnFNeVV3?oc=5)
+
+---
+
+### [「風邪」への抗菌薬処方、原則算定不可へ／社会保険診療報酬支払基金｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lSXJnT2F5S3BWSTIxbmVveU12Y01QbEh3d285YmVvN2N4TmR2b2FIa0FwSXBCM2VnX2VvdmpJbU43T2ZzbW1hLThyMi15MjlUSEFoWDlPZUdtbk1NemFJ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lSXJnT2F5S3BWSTIxbmVveU12Y01QbEh3d285YmVvN2N4TmR2b2FIa0FwSXBCM2VnX2VvdmpJbU43T2ZzbW1hLThyMi15MjlUSEFoWDlPZUdtbk1NemFJ?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「アナフィラキシーショック」→ 予測適応症「anaphylaxis」（L5）</span>
 
 出典: [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCNzc0QzRnbFk1c0RCSXZHOXhMTHhoZ3UzSTdoRHRjWVpwMkNGd3hScG54amlpd3cySVZPZmRfNFZjdUg2SmdGWEE0VlZiczRzZkJmWk9zelh6dzNqN25z?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMingFBVV95cUxOWDJROFQ3VVVKVm9HdVl6VXpXQ2xjcFdaNTNDVUNoY3JLYmpzdXRsQThZV3g3RllMRXJjN1ZGNGRnaUJHT2F3RURaUTNjbHhxOXE4bGEzbHl4SnJzaFlkUk1Pb3FNVG9McEtXcWxPdVRvNmZUMm9EVHl6cDNTWGgwLUNETEFMY2o4WWFJZjJpT0Q0ZUNpQzhQOUZwSklKZ9IBowFBVV95cUxPQlNJM2dMeVcteDQ3MmNfRW5mWVhXZEZ4Rk5aS2JKUmFvSU1oYno0QW1TdWJqZHVpVzc5SE5nQUNPLXFjVWsxSmFURDZJMm52dnN4djJSY3hZZ0liWTJRNHdlcUszakZLVDZ2Q2NwbkNQVTNEZnN1TjQxRUM4bTVEVF96M2hjUEFkVHFrMDh5blE0VzFudGh0ZHU4cVN5NERvZ0xn?oc=5)
-
----
-
-### [インフルエンザに感染したくない人は食べるべし！医師が薦める免疫ケア食材5選（＠ＤＩＭＥ）](https://news.google.com/rss/articles/CBMif0FVX3lxTFBHM0FoNDRqblVPbVkxd3ZXUDNlQ1VWb0k0WWpSX214Q3YtdkRzck55bXdLdk8wQjUxRGRXQnl1Tk4xcTI5SkxUOXJCTzdMcWQ3eVZMclh3LXRrWF9pTGNuNnhlR2NxNksyS1NWM08tbmlCY1NtOGdSd0ZzbUxWSG8?oc=5)
-
-2026-12-05 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBHM0FoNDRqblVPbVkxd3ZXUDNlQ1VWb0k0WWpSX214Q3YtdkRzck55bXdLdk8wQjUxRGRXQnl1Tk4xcTI5SkxUOXJCTzdMcWQ3eVZMclh3LXRrWF9pTGNuNnhlR2NxNksyS1NWM08tbmlCY1NtOGdSd0ZzbUxWSG8?oc=5)
-
----
-
-### [《“ツボ押し”で感染症予防》全身に「気」を巡らせて免疫力アップ、風邪・インフル・コロナを寄せ付けない習慣](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMQjV1U0Y0c0NrTXhyWjA4QlhBWFp0NDZTZGhIQzdMTndNb3R3UEo0LWNld25PVVV2ajd0QnlYSkN2M2tZX0RiUzFVd0J0eHlwcUhWR2h5VE1PWllY?oc=5)
-
-2026-12-04 <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
-
-出典: [週刊女性PRIME](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMQjV1U0Y0c0NrTXhyWjA4QlhBWFp0NDZTZGhIQzdMTndNb3R3UEo0LWNld25PVVV2ajd0QnlYSkN2M2tZX0RiUzFVd0J0eHlwcUhWR2h5VE1PWllY?oc=5)
 
 ---
 

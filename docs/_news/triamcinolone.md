@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "レダコート軟膏０．１％（選） に関する健康ニュース。予測適応症 8 件。"
 permalink: /news/triamcinolone/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # レダコート軟膏０．１％（選） 関連ニュース
@@ -41,6 +41,16 @@ last_modified_at: 2026-12-16
 </div>
 
 ## 関連ニュース（50 件）
+
+### [熱はないのにせきが止まらない 冬に増える「せき喘息」に注意 放置で重症化の恐れも - 日テレNEWS NNN](https://news.google.com/rss/articles/CBMigwFBVV95cUxNRmswNnRGeDdVNENPY2dzdHJXTFkyNlVuemE1VUo2YjJRdV9qQlF2d1ZUYVhiZmI4eVl2Zzg5SGlkRkVpcHVNSVVuZ2E1emtwcHVwWHdFLVJvelpRTFBOV1gxOWpEeDhLUGpnTmsxVUlwMWJRTEJEaUJYd2RLUVlDVGN5SQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">喘息</span>
+
+<span class="news-basis">対応：「喘息」→ 既存の適応症</span>
+
+出典: [日テレNEWS NNN](https://news.google.com/rss/articles/CBMigwFBVV95cUxNRmswNnRGeDdVNENPY2dzdHJXTFkyNlVuemE1VUo2YjJRdV9qQlF2d1ZUYVhiZmI4eVl2Zzg5SGlkRkVpcHVNSVVuZ2E1emtwcHVwWHdFLVJvelpRTFBOV1gxOWpEeDhLUGpnTmsxVUlwMWJRTEJEaUJYd2RLUVlDVGN5SQ?oc=5)
+
+---
 
 ### [画像2 / 130＞【実話】1歳の娘が喘息性気管支炎で入院!?母は仕事を休めず親子のリアルな入院生活を描く【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kSGFPOUJKSXotZXF5c0RfZ1NMSmxhSFVubXZRZkxnajdDXzUyS3BJUEFFaWVmSC1OejJITDhlc0VqRkZ2d3JKc1NDbWZ0bENmUUZkT2lSajFmRVo0Q3BRMmtjNUY2X2FuX3VyWFV3?oc=5)
 
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">対応：「喘息」→ 既存の適応症</span>
 
 出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/ad4816660ace446cb5f1e1bb02c2532f528eec50?source=rss)
-
----
-
-### [重度の喘息発作により、患者は呼吸不全と敗血症を発症した。](https://news.google.com/rss/articles/CBMingFBVV95cUxPcXA1dHh5OTRZeklleE5WMnFBeHFIYTk3WTJoclc4cm1VYmdIWDJsYzVpOEV6dDVqNVhSQTQ4em9MRFgxZnpaNzZEZnhHaXVHaFFORFpkSTlYMElDb0w5eHhTVHd4NXNhLVZMZFBqMzNkY054aDBjQWxEdkVWYlpTUjdxdnJLMmt4aUVpUFRIYmFPcTZWSnRNdngweXoyQQ?oc=5)
-
-2026-11-21 <span class="news-indication-tag">喘息</span> <span class="news-indication-tag">敗血症</span> <span class="news-indication-tag">呼吸不全</span>
-
-<span class="news-basis">対応：「喘息」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPcXA1dHh5OTRZeklleE5WMnFBeHFIYTk3WTJoclc4cm1VYmdIWDJsYzVpOEV6dDVqNVhSQTQ4em9MRFgxZnpaNzZEZnhHaXVHaFFORFpkSTlYMElDb0w5eHhTVHd4NXNhLVZMZFBqMzNkY054aDBjQWxEdkVWYlpTUjdxdnJLMmt4aUVpUFRIYmFPcTZWSnRNdngweXoyQQ?oc=5)
 
 ---
 

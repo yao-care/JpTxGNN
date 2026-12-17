@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "エプジコム配合錠（選） に関する健康ニュース。予測適応症 5 件。"
 permalink: /news/lamivudine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # エプジコム配合錠（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="エプジコム配合錠（選） に関するニュースは？">
-<strong>エプジコム配合錠（選）</strong> には現在 <strong>12 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
+<strong>エプジコム配合錠（選）</strong> には現在 <strong>13 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/lamivudine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（12 件）
+## 関連ニュース（13 件）
+
+### [「エイズ撲滅は、アクセス確保から始まる。」](https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZNU1LVEhIVHVkbXd1aVpBek5tb1NxM0U4bHNSSlBzNmJBLXB2TmczaE9xcm85ZF9mOFhGU2xmbHhEXzFrelJsaWtKQ08yNkdlNGdnOENKU3BDQTZxR2gtelFJNDRKUlhHUEZoTXkxOXF0bkJsSVdJ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">エイズ</span>
+
+<span class="news-basis">対応：「エイズ」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZNU1LVEhIVHVkbXd1aVpBek5tb1NxM0U4bHNSSlBzNmJBLXB2TmczaE9xcm85ZF9mOFhGU2xmbHhEXzFrelJsaWtKQ08yNkdlNGdnOENKU3BDQTZxR2gtelFJNDRKUlhHUEZoTXkxOXF0bkJsSVdJ?oc=5)
+
+---
 
 ### [『猫エイズキャリア』について知っておきたい3つの知識 発症後に現れる症状や注意すべきこと - Excite エキサイト](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sTTBsRU9lXzQ0OXM3dFNmX2Q5ejRULV9PQVMyYWhIWTRJbHFrakJtZEZFNzk5dUpva043WndSUzQzOFlrRzBkV3h0WmROZEtlekdRQVJJbWtvaXp6WUlGWW5uSC1fUQ?oc=5)
 

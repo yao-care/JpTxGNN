@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "膀胱癌 (urinary bladder cancer) 関連ニュース"
+title: "膀胱がん (urinary bladder cancer) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "膀胱癌 (urinary bladder cancer) に関する健康ニュース。ニュース 2 件、関連医薬品 2 件。"
+description: "膀胱がん (urinary bladder cancer) に関する健康ニュース。ニュース 3 件、関連医薬品 2 件。"
 permalink: /news/urinary-bladder-cancer/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-17
 ---
 
-# 膀胱癌 (urinary bladder cancer) 関連ニュース
+# 膀胱がん (urinary bladder cancer) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="膀胱癌 (urinary bladder cancer) に関するニュースは？">
-<strong>膀胱癌 (urinary bladder cancer)</strong> には現在 <strong>2 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<p class="key-answer" data-question="膀胱がん (urinary bladder cancer) に関するニュースは？">
+<strong>膀胱がん (urinary bladder cancer)</strong> には現在 <strong>3 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「膀胱癌」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「膀胱がん」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-03
 </ul>
 </div>
 
-## 関連ニュース（2 件）
+## 関連ニュース（3 件）
+
+### [募集終了＞筋層非浸潤性膀胱がん（NMIBC）の治療に関する患者さんの考え方をお伺いするインタビュー](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HY3daMW16OFgyYlN6cHJrS1BSWExHLVlmcjE1YWZ0VzhtRjNQRFlJbDByTjJoaG50ak9yNER0RWQ2TXVRdWNIaWItV0NiSTRZQkhV?oc=5)
+
+2026-12-14
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HY3daMW16OFgyYlN6cHJrS1BSWExHLVlmcjE1YWZ0VzhtRjNQRFlJbDByTjJoaG50ak9yNER0RWQ2TXVRdWNIaWItV0NiSTRZQkhV?oc=5)
+
+---
 
 ### [トリプルネガティブ乳癌の1次治療におけるサシツズマブ ゴビテカン、術後ctDNA陽性膀胱癌に対するアテゾリズマブなどが厚労省部会を通過](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWmNmTXllamM2UWtuTFl1MVNmdWVrNFFjaUoxWmt0VElPc1NPbHU3Y0FsOEstczZqUEVxOFpVVjVJTUxfTm9CWmotX3NleHlpUU9nRm9pOFBKaTVsZFZJUGI3V3R0Zi1BUnh1VExMTnZ6WGZzVWttblkxaURGbkdVN1NlaWRjdzRW?oc=5)
 

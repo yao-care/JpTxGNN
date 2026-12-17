@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Pembrolizumab に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/pembrolizumab/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Pembrolizumab 関連ニュース
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-16
 </div>
 
 ## 関連ニュース（50 件）
+
+### [Menarini GroupとRyvu Therapeutics、多数の前治療歴を有する再発・難治性アグレッシブB細胞非ホジキンリンパ腫を対象とした第II相JASPIS-01試験の初期データを2026年米国血液学会年次総会（2026 American Society of Hematology (ASH) Annual Meeting）で発表 M](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mdWRscTMwUTNGVV8tbHJlUllLck1TMmxwUFI4ZUJqUVhkaXRoUWNOLTJBc0ZQcFpSZS11VUpvZXpFY2tHWEk5LTNQOG5MRk45NlVsMlRSZjZ1dw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ホジキンリンパ腫</span>
+
+<span class="news-basis">対応：「ホジキンリンパ腫」→ 既存の適応症</span>
+
+出典: [上毛新聞電子版](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mdWRscTMwUTNGVV8tbHJlUllLck1TMmxwUFI4ZUJqUVhkaXRoUWNOLTJBc0ZQcFpSZS11VUpvZXpFY2tHWEk5LTNQOG5MRk45NlVsMlRSZjZ1dw?oc=5)
+
+---
 
 ### [皮膚がん「メラノーマ」はどこにできやすい？色や形など“5つのチェック項目”も解説 (2026年12月16日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IUTAwblBaUVFzak5NajV2anUyTnlOOElmM1Q5Qk9Nd1VGWWRqX2pKeFVkOXVEN1RDQVFZQXFlclkzQS02TzhOQnBIcnZ6YTVsRVRvMjFyWk1DTFRkZ3c?oc=5)
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">対応：「皮膚がん」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxOSVE4bnFTV2FSMlhpZFpZaWxUMmRiUWx1V1pXc1VJMXAxZTh5REM5dF9Rc0xpU1pUTFotRlVVa0pjSXMxeVRYNmN6b2FpbjFYQXlUSDdHb1FVdWRlYUN4bGlWYVRudTJmVWFkRlZWYi16NlhhY2ZWeFI3RV9aQTRvSTN5SWl2UXBDLUhKOG1xaGN2NlhSbEE?oc=5)
-
----
-
-### [医療ニュース速報（12月7日）：爪の周りの小さなあざから皮膚がんが発見された。](https://news.google.com/rss/articles/CBMioAFBVV95cUxPM2d4Y3Z2aG5vajFxUWRQdFhQWVNMR2FXM3c5YmRsWVJkZE96SkVaVDFXUVp2N0lMNkV0Q1BIbkpVdHFkejhZc1c2bUNFTG5UeEdPYzVGaUJDLW84SmRTek00YnVtRTJSWnprTWItbkFaem1wRmtiVVhNc2YwSGw0Zk8xTEh1WjNPUEt3OVdWc0p1UmJCX3RhNFlCcUVPTDRZ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">皮膚がん</span>
-
-<span class="news-basis">対応：「皮膚がん」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxPM2d4Y3Z2aG5vajFxUWRQdFhQWVNMR2FXM3c5YmRsWVJkZE96SkVaVDFXUVp2N0lMNkV0Q1BIbkpVdHFkejhZc1c2bUNFTG5UeEdPYzVGaUJDLW84SmRTek00YnVtRTJSWnprTWItbkFaem1wRmtiVVhNc2YwSGw0Zk8xTEh1WjNPUEt3OVdWc0p1UmJCX3RhNFlCcUVPTDRZ?oc=5)
 
 ---
 

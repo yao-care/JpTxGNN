@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="ネオーラル５０ｍｇカプセル（選） に関するニュースは？">
-<strong>ネオーラル５０ｍｇカプセル（選）</strong> には現在 <strong>2 件</strong>の関連ニュースがあり、予測適応症は 7 件です。
+<strong>ネオーラル５０ｍｇカプセル（選）</strong> には現在 <strong>3 件</strong>の関連ニュースがあり、予測適応症は 7 件です。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/cyclosporine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（2 件）
+## 関連ニュース（3 件）
 
 ### [脳梗塞と脳動脈瘤のダブル発覚から2年...〝両親と3ショット〟藤崎奈々子の近影に「ステキな家族」「透明感ある」「パパとママかわいい」の声 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE56NHRZV2szd1NiZmFEV0czY3NicmVsYU1yZ3ZnRzVJWnB2aEdVbF9VWWp0M0ttWnBfYndmbEFyN1pneGZqak9TVDkyT1VxSFFvQXpqTW03LXBjQUZSbXN6UmZWWGxTTi1NYldkQXJ3?oc=5)
 
@@ -48,6 +48,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「脳動脈瘤」→ 予測適応症「brain aneurysm」（L5）</span>
 
 出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE56NHRZV2szd1NiZmFEV0czY3NicmVsYU1yZ3ZnRzVJWnB2aEdVbF9VWWp0M0ttWnBfYndmbEFyN1pneGZqak9TVDkyT1VxSFFvQXpqTW03LXBjQUZSbXN6UmZWWGxTTi1NYldkQXJ3?oc=5)
+
+---
+
+### [脳梗塞と脳動脈瘤のダブル発覚から2年...〝両親と3ショット〟藤崎奈々子の近影に「ステキな家族」「透明感ある」「パパとママかわいい」の声 - 西スポWEB OTTO!](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hTTc1d2pKb01SMHJyTWhkeHN5Q2liZmt2QnFGNTFoQ19rbGMwUkUzYTJLWUl3bmNudjNXWFg5cDNkZXVxZDNFUFJEalRKVER1aGtaRzdJZ00wT0hNWDZR?oc=5)
+
+2026-12-17 <span class="news-indication-tag">脳動脈瘤</span>
+
+<span class="news-basis">対応：「脳動脈瘤」→ 予測適応症「brain aneurysm」（L5）</span>
+
+出典: [西スポWEB OTTO!](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hTTc1d2pKb01SMHJyTWhkeHN5Q2liZmt2QnFGNTFoQ19rbGMwUkUzYTJLWUl3bmNudjNXWFg5cDNkZXVxZDNFUFJEalRKVER1aGtaRzdJZ00wT0hNWDZR?oc=5)
 
 ---
 
