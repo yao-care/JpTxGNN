@@ -37,6 +37,16 @@ last_modified_at: 2026-12-18
 
 ## 関連ニュース（50 件）
 
+### [｢早めに飲んだら早く治った｣は医学的にありえない…現役医師が明かす"市販の総合かぜ薬"の不都合な真実(プレジデントオンライン)](https://news.yahoo.co.jp/articles/06d6be841f9ba4d78c0199e1537921402d894b61?source=rss)
+
+2026-12-18 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">対応：「感冒」→ 既存の適応症</span>
+
+出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/06d6be841f9ba4d78c0199e1537921402d894b61?source=rss)
+
+---
+
 ### [インフルエンザが気になる季節に！50代から始めたい冷え対策「4つの温活習慣」(HALMEK up)](https://news.yahoo.co.jp/articles/3a967e89431e35584e2af9a09102e10c5a8840c4?source=rss)
 
 2026-12-18 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
@@ -524,16 +534,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">対応：「風邪」→ 既存の適応症</span>
 
 出典: [東洋経済オンライン](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmZkt2SU9uU1JrSzFMdFpjSDV2b19FQlE5Z2NZblB1bF9CdEhuY3pCOUNMY3VmbDJBZmRYMkRuNGV2S1VqUFRkaGJuR1FaOGMyVTZMd0FmWkIzb2c?oc=5)
-
----
-
-### [アトピー性皮膚炎 ステロイドを正しく使って完治 （2ページ目）](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IV1BMNUJTZ29iNlNCSFhPQk9sWE40Z3ozbHFLSm01X2Fqc3ZRVmRJc3pWUUFHUjF1R1RLVGgzYk9CU2FtTUxqNW01cjhZeTVBaG1zYjVKLVBqcVp4Q3Zr?oc=5)
-
-2026-12-06 <span class="news-indication-tag">アトピー性皮膚炎</span>
-
-<span class="news-basis">対応：「アトピー性皮膚炎」→ 既存の適応症</span>
-
-出典: [日本経済新聞](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IV1BMNUJTZ29iNlNCSFhPQk9sWE40Z3ozbHFLSm01X2Fqc3ZRVmRJc3pWUUFHUjF1R1RLVGgzYk9CU2FtTUxqNW01cjhZeTVBaG1zYjVKLVBqcVp4Q3Zr?oc=5)
 
 ---
 

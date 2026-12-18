@@ -38,6 +38,16 @@ last_modified_at: 2026-12-18
 
 ## 関連ニュース（50 件）
 
+### [【漫画】突然の血便に「がん」の文字が頭をよぎる…　病院へ駆け込み、告げられた一言に大焦りしたワケ【作者取材】(オトナンサー)](https://news.yahoo.co.jp/articles/30cad9a602a046ecd076486312e9bd6ce0c2156e?source=rss)
+
+2026-12-18 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/30cad9a602a046ecd076486312e9bd6ce0c2156e?source=rss)
+
+---
+
 ### [抗PD-1抗体/抗悪性腫瘍剤「キイトルーダ®」「キイジェクト®」「パドセブ™」との併用療法について膀胱癌における術前・術後補助療法としての承認を取得](https://news.google.com/rss/articles/CBMiXkFVX3lxTE44QjV2ekk4aTh0WE54NWdCOHIwYWpOZjFtMXRDaTFHWDJPQWZKTlNGUG1PNWZZNTZGZzNDVF95V3VIaUZsUmZqVzlyZkJnOGJicVQwczMwMGRrZFA1SlE?oc=5)
 
 2026-12-18 <span class="news-indication-tag">悪性腫瘍</span> <span class="news-indication-tag">膀胱癌</span>
@@ -525,16 +535,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">対応：「白血病」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
 
 出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxONTJRSjJpa1BxbmpmNjBEVE1KaFU0b21XT3dsNF8zUUExejNkLWZabmo2VkNvM3BBM1poanhkdkdIak9HRVJlMDJ3bEtHQWZBZmVlVXVfalZLVWo1ZFY2TjRZbm10djNGSmxoTlkwMDJOWWFFOWJxbVpKVTl3d21QdEl6SW9aTldtRWFLUmRB0gGKAUFVX3lxTFBtWWgtVXhKdW8tUHgtN044TkQ5YmFSTGY2SVpLXzB2azV0Ty1TWkw1UzlwMG5meV9VTHVsV3ByWkxIUEYzNUw4ZUh2RW56NHBjal9WV1QweUlPNUhtZzhtSG9jRHNlZFcwVW1TV0J4a3l3SnNBTWJUUHgyX2d4aVgydHlFY2hjNnlFUQ?oc=5)
-
----
-
-### [今年度のがん検診は2月末で終わる市も。しまったお知らせ、今からでも間に合う？（マネーの達人）](https://news.google.com/rss/articles/CBMif0FVX3lxTE44X3N4VlBleUhqWER1ZHdlNWxmQVFDbVNJZUtDQ3NvajZTRWI5UTYweFM4SHdYODlaWk0zNE03Tm0wbW1ISy1Ha0lCRzgtTjdBaXpraEZseEZZZ2Z6SjgtVXJ6N0YzQ3RKbU9KSGxVT1RZWVV6M2s1WUtJYUxmX1E?oc=5)
-
-2026-12-15 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE44X3N4VlBleUhqWER1ZHdlNWxmQVFDbVNJZUtDQ3NvajZTRWI5UTYweFM4SHdYODlaWk0zNE03Tm0wbW1ISy1Ha0lCRzgtTjdBaXpraEZseEZZZ2Z6SjgtVXJ6N0YzQ3RKbU9KSGxVT1RZWVV6M2s1WUtJYUxmX1E?oc=5)
 
 ---
 

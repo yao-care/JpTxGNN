@@ -39,6 +39,16 @@ last_modified_at: 2026-12-18
 
 ## 関連ニュース（50 件）
 
+### [｢早めに飲んだら早く治った｣は医学的にありえない…現役医師が明かす"市販の総合かぜ薬"の不都合な真実(プレジデントオンライン)](https://news.yahoo.co.jp/articles/06d6be841f9ba4d78c0199e1537921402d894b61?source=rss)
+
+2026-12-18 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">対応：「感冒」→ 既存の適応症</span>
+
+出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/06d6be841f9ba4d78c0199e1537921402d894b61?source=rss)
+
+---
+
 ### [インフルエンザが気になる季節に！50代から始めたい冷え対策「4つの温活習慣」(HALMEK up)](https://news.yahoo.co.jp/articles/3a967e89431e35584e2af9a09102e10c5a8840c4?source=rss)
 
 2026-12-18 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
@@ -526,16 +536,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">対応：「風邪」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxQTWhRV2s2ZDktZmFtYUJTQVBUTEN6aE9zdENOT2JOLWw5V1ZNVTU2dVRoWkpSQkJQejNJTGhJaFNwWGx2bW0yenlMcU5mMkd4Z0EzWF9VWmdHOFJySnFNVjNkekFuYlFzeV83UVMtSVVFVVBNcTF1c2VTRHdaUkNaNWF3a3M1bkNrYW1aVDFB?oc=5)
-
----
-
-### [金沢・城南中で集団風邪 1年生11人 学級閉鎖 (北國新聞社)](https://news.google.com/rss/articles/CBMijgFBVV95cUxNQlJ0WFhNbHJqRnN1c21ZQlZSU3dSc0tjZ1NWcmZzaGNPamZISG5NbXl3WjFuY05xcVVvRXJOd1FBR3h3cWZIV1FWNS1SaXdTRWQ4RjQyZG44RG8zMEZhMXNjQWw4MGhXZnJOcnFYNmlfRHYyRFlUcUJONGZHdVVjYU11SGFzLU5Nc2lGRU5R?oc=5)
-
-2026-12-10 <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNQlJ0WFhNbHJqRnN1c21ZQlZSU3dSc0tjZ1NWcmZzaGNPamZISG5NbXl3WjFuY05xcVVvRXJOd1FBR3h3cWZIV1FWNS1SaXdTRWQ4RjQyZG44RG8zMEZhMXNjQWw4MGhXZnJOcnFYNmlfRHYyRFlUcUJONGZHdVVjYU11SGFzLU5Nc2lGRU5R?oc=5)
 
 ---
 

@@ -42,6 +42,16 @@ last_modified_at: 2026-12-18
 
 ## 関連ニュース（50 件）
 
+### [｢早めに飲んだら早く治った｣は医学的にありえない…現役医師が明かす"市販の総合かぜ薬"の不都合な真実(プレジデントオンライン)](https://news.yahoo.co.jp/articles/06d6be841f9ba4d78c0199e1537921402d894b61?source=rss)
+
+2026-12-18 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">対応：「感冒」→ 予測適応症「風邪 (common cold)」（L5）</span>
+
+出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/06d6be841f9ba4d78c0199e1537921402d894b61?source=rss)
+
+---
+
 ### [インフルエンザが気になる季節に！50代から始めたい冷え対策「4つの温活習慣」(HALMEK up)](https://news.yahoo.co.jp/articles/3a967e89431e35584e2af9a09102e10c5a8840c4?source=rss)
 
 2026-12-18 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XNktQRF9rbEx4b0RqcnU5ZS1xMFVtRWI1d0hjMTd4Sm1UeTYxVjlOanZoMHpSTXpRUlA2dW92TDJsbFk0WWxubnpKdkNJWWx0N3RwT1YyS0JEOWFoMWc?oc=5)
-
----
-
-### [風邪が落ち着いてきた6歳息子→ある晩、足首に“謎の斑点”が出始めて…病院で知った“驚きの原因”に母「早めに受診してよかった…」](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9FLUpZVElkX2xreEpBZ0tLdXRQSEdCOHRFWW8wVGY3YWpBbUZ4ZG5hNFZXNlNraEFkcUdJNE0tTDM2cElvMXNQbnJ5Z3JnZEk?oc=5)
-
-2026-12-09 <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
-
-出典: [TRILL](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9FLUpZVElkX2xreEpBZ0tLdXRQSEdCOHRFWW8wVGY3YWpBbUZ4ZG5hNFZXNlNraEFkcUdJNE0tTDM2cElvMXNQbnJ5Z3JnZEk?oc=5)
 
 ---
 

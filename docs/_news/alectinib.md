@@ -43,6 +43,16 @@ last_modified_at: 2026-12-18
 
 ## 関連ニュース（50 件）
 
+### [【漫画】突然の血便に「がん」の文字が頭をよぎる…　病院へ駆け込み、告げられた一言に大焦りしたワケ【作者取材】(オトナンサー)](https://news.yahoo.co.jp/articles/30cad9a602a046ecd076486312e9bd6ce0c2156e?source=rss)
+
+2026-12-18 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
+
+出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/30cad9a602a046ecd076486312e9bd6ce0c2156e?source=rss)
+
+---
+
 ### [［日本イーライリリー］アルツハイマー病は発症前から脳に変化あり。専門医が語る「脳の健康」 のヒント](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zdmY3Wk03cG1RWXY3cUV4N1E3MmRjQkNOQXJvdWhIR012Q1Q3RjEzR1NRbm1OVFRhbFBqamg5X0NuSHZUdEhsVnhrZi1iWlIxZVE?oc=5)
 
 2026-12-18 <span class="news-indication-tag">アルツハイマー病</span>
@@ -463,13 +473,13 @@ last_modified_at: 2026-12-18
 
 ---
 
-### [認知症一歩手前？ 見逃してはいけない“7つのサイン”と発症予防で取り入れたい『2つの習慣』（メディカルドック）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxONGY2TTdfVzhJbzNPU3NwYUdIX18zN1VRTUR1U24zY1hqU1hDX0JrTU84MkF0cmNLdmtIVzJqT212N0huLWdfWk1yN0RfOXBrMDdTSm5QOHNsNGQ3YlE3N0swbnpUNklaYlBPY3F0Q0c3T0o3OGFaMDFFVnJ1UXdWcVBiVkZ5QnhH?oc=5)
+### [認知症一歩手前？ 見逃してはいけない“7つのサイン”と発症予防で取り入れたい『2つの習慣』(メディカルドック)](https://news.yahoo.co.jp/articles/3b260f017ae762eb92de0b42b21697d0148eefcb?source=rss)
 
 2026-12-16 <span class="news-indication-tag">認知症</span>
 
 <span class="news-basis">対応：「認知症」→ 予測適応症「inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia」（L4）</span>
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxONGY2TTdfVzhJbzNPU3NwYUdIX18zN1VRTUR1U24zY1hqU1hDX0JrTU84MkF0cmNLdmtIVzJqT212N0huLWdfWk1yN0RfOXBrMDdTSm5QOHNsNGQ3YlE3N0swbnpUNklaYlBPY3F0Q0c3T0o3OGFaMDFFVnJ1UXdWcVBiVkZ5QnhH?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/3b260f017ae762eb92de0b42b21697d0148eefcb?source=rss)
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/3b260f017ae762eb92de0b42b21697d0148eefcb?source=rss)
 
 ---
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">対応：「がん」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
 
 出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/2f790f03c3ab0a746bf0daf1dea9c943d47a01b0?source=rss)
-
----
-
-### [ドンナイ：腹腔鏡手術で6kgの卵巣腫瘍の摘出に成功。](https://news.google.com/rss/articles/CBMimwFBVV95cUxQTkxxajIySFhNR3I2MnhHNkpXZHVsUjdYc2w4aWRJQ2paMkp3QU9YcUNVUkdteW5mX0tyUVBBWFZ3d2xYdG1oOTZjQ09kVXBsZTBKWVJOajFVWTZpWmNuOTJCeTVEZjVmQ1hLOUpqSGhGTUxjdk9CT3NaVFJDeFkyQjZqaGVCcFN3aDhqYmx5WU9hcEdFXzFlRm9Scw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">腫瘍</span>
-
-<span class="news-basis">対応：「腫瘍」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQTkxxajIySFhNR3I2MnhHNkpXZHVsUjdYc2w4aWRJQ2paMkp3QU9YcUNVUkdteW5mX0tyUVBBWFZ3d2xYdG1oOTZjQ09kVXBsZTBKWVJOajFVWTZpWmNuOTJCeTVEZjVmQ1hLOUpqSGhGTUxjdk9CT3NaVFJDeFkyQjZqaGVCcFN3aDhqYmx5WU9hcEdFXzFlRm9Scw?oc=5)
 
 ---
 
