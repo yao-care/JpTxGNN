@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Ozenoxacin に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/ozenoxacin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Ozenoxacin 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Ozenoxacin に関するニュースは？">
-<strong>Ozenoxacin</strong> には現在 <strong>26 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>Ozenoxacin</strong> には現在 <strong>27 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/ozenoxacin/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（26 件）
+## 関連ニュース（27 件）
+
+### [南部地域では国内感​​染によるマラリア症例は確認されず、輸入症例に対する取り締まりが強化された。](https://news.google.com/rss/articles/CBMisgFBVV95cUxOQjYwbGxtNVRyMlVqaXB5UnJNODB6dWswU3ZzSDQyZU93TThWdG1vcUhfN3E2eVh3OXFiZ281S0ZBUFRiUjdaVHZuNThHVlc1WTh1ejJ5NmlYRDVNZXZRZjhQQUlBZUdxcUYwNHNFSWdndEZPZ3FIdEdDZVZ4MlhmLWo1MktFVUVMcldwRngwaFNlTElySTRVd1BPZFAxcGFRUG96VjlYalRZSWxJaWg5WTlB?oc=5)
+
+2026-12-17 <span class="news-indication-tag">マラリア</span>
+
+<span class="news-basis">対応：「マラリア」→ 予測適応症「マラリア (malaria)」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMisgFBVV95cUxOQjYwbGxtNVRyMlVqaXB5UnJNODB6dWswU3ZzSDQyZU93TThWdG1vcUhfN3E2eVh3OXFiZ281S0ZBUFRiUjdaVHZuNThHVlc1WTh1ejJ5NmlYRDVNZXZRZjhQQUlBZUdxcUYwNHNFSWdndEZPZ3FIdEdDZVZ4MlhmLWo1MktFVUVMcldwRngwaFNlTElySTRVd1BPZFAxcGFRUG96VjlYalRZSWxJaWg5WTlB?oc=5)
+
+---
 
 ### [小児結核治療薬およびマラリア、エボラウイルス病の診断薬開発に約18.7億円を投資 - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTFBBWElrelRndmtzWEFnRG1rMzBTTFg4Q1d1anI0dDhmbGYyMnJzM19ybmZiQUFDa29CZ0RXQjBhMV9BZzVLYUN2dzVsZWFDVS1jemRzUG5KOTZER1RscjJieUwtTVphMlBKYlE?oc=5)
 

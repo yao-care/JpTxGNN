@@ -3,9 +3,9 @@ layout: default
 title: "パーキンソン病 (Parkinson disease) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "パーキンソン病 (Parkinson disease) に関する健康ニュース。ニュース 6 件、関連医薬品 13 件。"
+description: "パーキンソン病 (Parkinson disease) に関する健康ニュース。ニュース 5 件、関連医薬品 13 件。"
 permalink: /news/parkinson-disease/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # パーキンソン病 (Parkinson disease) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="パーキンソン病 (Parkinson disease) に関するニュースは？">
-<strong>パーキンソン病 (Parkinson disease)</strong> には現在 <strong>6 件</strong>の関連ニュースと 13 件の関連医薬品があります。
+<strong>パーキンソン病 (Parkinson disease)</strong> には現在 <strong>5 件</strong>の関連ニュースと 13 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -42,15 +42,7 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## 関連ニュース（6 件）
-
-### [脳波の「振動の速さ」が、少し先の「波の大きさ」を予測する手がかりに─ 健康な成人29人の安静時の脳波で確認 ─](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HS1ZaSERKeWVnajlodUdGVnp0MW4tUm00cXRrejBUWENFa1l3MWowdWdISXU2c1FFdGZmRzh6UnhLQlJfWlZ3MXNTQWhoUkpCRzdXck90b1dOMXgyZ2c?oc=5)
-
-2026-12-17
-
-出典: [沖縄タイムス社](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HS1ZaSERKeWVnajlodUdGVnp0MW4tUm00cXRrejBUWENFa1l3MWowdWdISXU2c1FFdGZmRzh6UnhLQlJfWlZ3MXNTQWhoUkpCRzdXck90b1dOMXgyZ2c?oc=5)
-
----
+## 関連ニュース（5 件）
 
 ### [週に一度歌うことでパーキンソン病患者の顔の柔軟性が改善される可能性、新しい研究が示唆](https://news.google.com/rss/articles/CBMiPEFVX3lxTE9kS1hDclRERExVNEZqS1VHVlk5Y1R0cmNkZmQzRHdOZ0UyTjdualBfRG1IbWJTbGZXd2VQRw?oc=5)
 

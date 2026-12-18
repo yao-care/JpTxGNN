@@ -38,6 +38,16 @@ last_modified_at: 2026-12-18
 
 ## 関連ニュース（50 件）
 
+### [抗PD-1抗体/抗悪性腫瘍剤「キイトルーダ®」「キイジェクト®」「パドセブ™」との併用療法について膀胱癌における術前・術後補助療法としての承認を取得](https://news.google.com/rss/articles/CBMiXkFVX3lxTE44QjV2ekk4aTh0WE54NWdCOHIwYWpOZjFtMXRDaTFHWDJPQWZKTlNGUG1PNWZZNTZGZzNDVF95V3VIaUZsUmZqVzlyZkJnOGJicVQwczMwMGRrZFA1SlE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">悪性腫瘍</span> <span class="news-indication-tag">膀胱癌</span>
+
+<span class="news-basis">対応：「悪性腫瘍」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [MSD](https://news.google.com/rss/articles/CBMiXkFVX3lxTE44QjV2ekk4aTh0WE54NWdCOHIwYWpOZjFtMXRDaTFHWDJPQWZKTlNGUG1PNWZZNTZGZzNDVF95V3VIaUZsUmZqVzlyZkJnOGJicVQwczMwMGRrZFA1SlE?oc=5)
+
+---
+
 ### [凍結するなら“若いうち”って本当？ 社会的卵子凍結、国のモデル事業開始に際して知っておきたいこと(Medical Note)](https://news.yahoo.co.jp/articles/e757c22e839de7e41bd8aa196543ab54234cb123?source=rss)
 
 2026-12-18 <span class="news-indication-tag">がん</span>
@@ -45,6 +55,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/e757c22e839de7e41bd8aa196543ab54234cb123?source=rss)
+
+---
+
+### [レーザー光でがん兆候を発見する新技術「ＬＡＣ―ＳＹＳ」とは 大腸がんで研究…認知症や感染症などへの応用も](https://news.google.com/rss/articles/CBMiggFBVV95cUxNem1RXzBPRGpDU2YxYUI0SDBRcXdDNTV2UzVvaXFlUVdjUHZHWFVuVHdVRzVad1VHSUdwUmVQNUo4OVBpMVFxQk03MDRCQ1JSMTZXSFVqWG9STzRvTnFFLXhQNnY3SjAzVmNHbi0yNEpLWkk2SXhwZ2RHa01PMnNOMGFn?oc=5)
+
+2026-12-18 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">認知症</span> <span class="news-indication-tag">大腸がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMiggFBVV95cUxNem1RXzBPRGpDU2YxYUI0SDBRcXdDNTV2UzVvaXFlUVdjUHZHWFVuVHdVRzVad1VHSUdwUmVQNUo4OVBpMVFxQk03MDRCQ1JSMTZXSFVqWG9STzRvTnFFLXhQNnY3SjAzVmNHbi0yNEpLWkk2SXhwZ2RHa01PMnNOMGFn?oc=5)
 
 ---
 
@@ -65,6 +85,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
 
 出典: [CareNet.com](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xeTVkVWlydF8tY3NsRHZ1OFJONUs1SXN3SVRJaDZBYk44N3p1Y1p2b1pTbHFQa2lrTlhGVktkVENYVUk0dW82NHV6ZncyX0RMb2lr?oc=5)
+
+---
+
+### [【米国がん協会（ACS）の報告書】がん患者のほぼ半数（49.2%）が喫煙歴がある | Tweeter BreakingＮews－ツイッ速！](https://news.google.com/rss/articles/CBMiO0FVX3lxTE8ybEFSSkRTWnJTSDlPVDlBLVdFdUNNRVBBUkVENFl6UVNHX2JJSHBob0JYbVpzZWNaZjYw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE8ybEFSSkRTWnJTSDlPVDlBLVdFdUNNRVBBUkVENFl6UVNHX2JJSHBob0JYbVpzZWNaZjYw?oc=5)
 
 ---
 
@@ -145,6 +175,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE50OGl0bjdfUVh0Q3R0QjFnVndlaUctTC16WGRJY1Z6ek4yZjZJbXZhbkpENjZFSXU4c0JZZ2IzY292V3JDNGlFb2hQZ2FfSDY5ejdxMjVtczBWRVVMdDZr?oc=5)
+
+---
+
+### [バリウム検査と胸部X線検査は本当に有効か がん検診の2つの疑問](https://news.google.com/rss/articles/CBMihwFBVV95cUxOMmZWVVFBNklkRnM1NUp1VVg2NVZxdFN4ZG9vd195SWszQjJjYndDMXo0VGNXbGtyal9TUS1jSnBLbFQyUmFEMUpCeDBidGRYS05Hb2szYmRZUzZfM2t1NXhoNG1COTJEX2F3VDhfLUpnNFlUSTExbWFGVk1mcDd6Yk5HNkhPRDg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [日経Gooday](https://news.google.com/rss/articles/CBMihwFBVV95cUxOMmZWVVFBNklkRnM1NUp1VVg2NVZxdFN4ZG9vd195SWszQjJjYndDMXo0VGNXbGtyal9TUS1jSnBLbFQyUmFEMUpCeDBidGRYS05Hb2szYmRZUzZfM2t1NXhoNG1COTJEX2F3VDhfLUpnNFlUSTExbWFGVk1mcDd6Yk5HNkhPRDg?oc=5)
 
 ---
 
@@ -245,6 +285,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
 
 出典: [フロントロウ](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBRdVJnal8zN1dUVkNIa0RZUjhVRFRpNWswYTN6eTVXdXZYRFdoZ1lOYzNSdnVWWkNmMnk1MzRPT0VwOThDNVJJ?oc=5)
+
+---
+
+### [タグリッソと抗がん剤を併用されたことのある肺がん患者さんへインタビュー](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKTVloc2EwdXhQREJPV1pMLWNDUmtpSzhJOFhHTjVxNy1Zck8wbkRTci1WdVBwTGVzSU1zcU04Zmd0a1g3TDBPUE5tZUhjZ28yMjBr?oc=5)
+
+2026-12-16 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKTVloc2EwdXhQREJPV1pMLWNDUmtpSzhJOFhHTjVxNy1Zck8wbkRTci1WdVBwTGVzSU1zcU04Zmd0a1g3TDBPUE5tZUhjZ28yMjBr?oc=5)
 
 ---
 
@@ -408,6 +458,16 @@ last_modified_at: 2026-12-18
 
 ---
 
+### [髄様甲状腺がん：家族のうち1人が診断された場合、家族全員のリスク評価が必要となります。](https://news.google.com/rss/articles/CBMiogFBVV95cUxNLUNubFRxNDRZM0FwS3F2TEtETno0dEJHdzE0dFd3bGhpa1VMd1FGa1g2dnFadEtjcGRTTmNhbzZRakxrMVVYTjNhWUJnNzJGbUsxdGNUX0xtNk1IMjVqLXlNVm9LeDhfekdzY2R6em1kZHRDMnM3b25YWkJQQzluLWI4aG5vRlkyWTlYVDVrVUhsN254NE1WYU5od2VtSDVOaHc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxNLUNubFRxNDRZM0FwS3F2TEtETno0dEJHdzE0dFd3bGhpa1VMd1FGa1g2dnFadEtjcGRTTmNhbzZRakxrMVVYTjNhWUJnNzJGbUsxdGNUX0xtNk1IMjVqLXlNVm9LeDhfekdzY2R6em1kZHRDMnM3b25YWkJQQzluLWI4aG5vRlkyWTlYVDVrVUhsN254NE1WYU5od2VtSDVOaHc?oc=5)
+
+---
+
 ### [KMT2A遺伝子再構成を有する再発・難治性急性白血病に対する低分子メニン阻害薬enzomenibの有用性を確認【ASH 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMVNRVWhoR0JWa1lhc3RKdUtvMHBoWVNFdjdlV0VlUEluSElmUkVaSEJqNklrYU9xVGZzWlQyVjN6b0ZLSENqYzlCQ0Q3M05FejcyckRrWG5fazRla1hCU3g1MU1MVm9yTjRNSlY2MFdka0lpbmhleDlzMDhZQm9vUXg4N1BJcGZU?oc=5)
 
 2026-12-15 <span class="news-indication-tag">白血病</span>
@@ -475,66 +535,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE44X3N4VlBleUhqWER1ZHdlNWxmQVFDbVNJZUtDQ3NvajZTRWI5UTYweFM4SHdYODlaWk0zNE03Tm0wbW1ISy1Ha0lCRzgtTjdBaXpraEZseEZZZ2Z6SjgtVXJ6N0YzQ3RKbU9KSGxVT1RZWVV6M2s1WUtJYUxmX1E?oc=5)
-
----
-
-### [Ⅱ期トリプルネガティブ乳がんの70代女性、標準治療で使う免疫系治療薬の副作用が心配 がん電話相談から](https://news.google.com/rss/articles/CBMidkFVX3lxTE5xcTZCUXo5MkpPV09VNGM1a1p4MWF1b1NZejVsV3hEbHNMOEkzYUcwQ0VkM1JGZDFzTFc5SXBPVmZUZE0wUndnWU5hczlJUGJ2YXZlOUFMQ3p6bjlfNTdlS2lCaXQ2ZTFnY0NJZ1dvNDVmb204Nmc?oc=5)
-
-2026-12-14 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">トリプルネガティブ乳がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [産経ニュース](https://news.google.com/rss/articles/CBMidkFVX3lxTE5xcTZCUXo5MkpPV09VNGM1a1p4MWF1b1NZejVsV3hEbHNMOEkzYUcwQ0VkM1JGZDFzTFc5SXBPVmZUZE0wUndnWU5hczlJUGJ2YXZlOUFMQ3p6bjlfNTdlS2lCaXQ2ZTFnY0NJZ1dvNDVmb204Nmc?oc=5)
-
----
-
-### [画像29 / 31＞「余命半年」を宣告された夫→誰もが認める「黄色さ」で病院へ行き余命宣告…初診の「胃炎」から末期のすい臓がん判明まで【作者に聞く】](https://news.google.com/rss/articles/CBMibkFVX3lxTE9HZ2VPeDRPcHh5Ni1pa01aTHh1OGNuY1VlaDI0SHBiZlJzOHh3U0h5MFN5UDBaTHJKSXVqM29GSFhhWlh0U05IdTA5UHJ3M1I4a2tHZmd6blEtMlk2VEpPTGYzSkFTU0p1U0UwQnR3?oc=5)
-
-2026-12-14 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">胃炎</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9HZ2VPeDRPcHh5Ni1pa01aTHh1OGNuY1VlaDI0SHBiZlJzOHh3U0h5MFN5UDBaTHJKSXVqM29GSFhhWlh0U05IdTA5UHJ3M1I4a2tHZmd6blEtMlk2VEpPTGYzSkFTU0p1U0UwQnR3?oc=5)
-
----
-
-### [米SELLASの白血病併用療法、TP53変異型AMLで奏効率89%も株価は下落 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE9LdUtXLUNqdTlaTzZBaGUtWkpNamcyMnlPRF9XRGx4LTRwcW9xeDFEcmNqN2MtQjJ4enFJS1RKbDhMa3JVU1lDd29pcHJUc0ZBWmxMQWFZMFpXYVItenQ1bi1POE5vQXRJWjFMQUoydGVyX3lC?oc=5)
-
-2026-12-14 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE9LdUtXLUNqdTlaTzZBaGUtWkpNamcyMnlPRF9XRGx4LTRwcW9xeDFEcmNqN2MtQjJ4enFJS1RKbDhMa3JVU1lDd29pcHJUc0ZBWmxMQWFZMFpXYVItenQ1bi1POE5vQXRJWjFMQUoydGVyX3lC?oc=5)
-
----
-
-### [「また絶対来る！！」 ひーちゃんファミリー、もう一度ディズニーへ | セント・フォースから小児がんのこどもたちへ贈るクリスマスチャリティー](https://news.google.com/rss/articles/CBMia0FVX3lxTE5ybmhUd2dkOHI2dExMdHhVZVE5TC1iTmVaZEo2NG9Qc2M5NU11SFZ6V01TTkVqc1R4VHJXUmdlbVUyZjA2VUVBaEVZaUpaQmtmUUNHZ2tpckRfd0hIdXIzaHFIRG5oVVZLbjEw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [コングラント](https://news.google.com/rss/articles/CBMia0FVX3lxTE5ybmhUd2dkOHI2dExMdHhVZVE5TC1iTmVaZEo2NG9Qc2M5NU11SFZ6V01TTkVqc1R4VHJXUmdlbVUyZjA2VUVBaEVZaUpaQmtmUUNHZ2tpckRfd0hIdXIzaHFIRG5oVVZLbjEw?oc=5)
-
----
-
-### [ＢＤで注目のバン仲村が「悪性リンパ腫の疑い」約４ｃｍの腫瘍発見「視力も落ちて涙袋のあたりにシコリが」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtSFYtR0daM3NKQ3dkLVVuWDM1OVY2a3Jzdm5zSkpLcW5LRkoyd0FvNHRaaGI5YUtfaXZITE54S2NvUW5XbDkxVEgxVXpSWUZjNGFTazdCYUNlbVBQRUtKc0dPeDl5ZUU?oc=5)
-
-2026-12-14 <span class="news-indication-tag">腫瘍</span> <span class="news-indication-tag">悪性リンパ腫</span>
-
-<span class="news-basis">対応：「腫瘍」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [デイリースポーツ](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtSFYtR0daM3NKQ3dkLVVuWDM1OVY2a3Jzdm5zSkpLcW5LRkoyd0FvNHRaaGI5YUtfaXZITE54S2NvUW5XbDkxVEgxVXpSWUZjNGFTazdCYUNlbVBQRUtKc0dPeDl5ZUU?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBkYnNkc3piOU1jSWVxeVdBVW54VFZRcXlQc2t0Y0p5M3J6V0pxQV9kMTMzWFZ4MXFjWkx4X3BCaE5jME9WZTcwZmt4UjFVNnhUWnhZMlhqU0JMUkN1S2NMNzhPdUJXczI2bVBIVGU0d2FDbVc3cjE3a1JOd2p4YVk?oc=5)
-
----
-
-### [手術を恐れたその男性は、顔の腫瘍を20センチまで成長させてしまった。](https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ3ZEZHVYbi1VbVd5ZklzZ2pHMWJlUTYzTWpVSEJYcnVYZ0F5SU9xaW8zS3g4ZXNWSHlMaFp5TXhUbVVFVUh5NXJFX2Zqb2w4WlQzbDdqVG1yYkpSazNEZGpzVlByWFNjRkJWcWUtYUJ5aFpwVTV3Sm95aldDTXdJWGlpTkJKZnlVUW4zVFZfYw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">腫瘍</span>
-
-<span class="news-basis">対応：「腫瘍」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ3ZEZHVYbi1VbVd5ZklzZ2pHMWJlUTYzTWpVSEJYcnVYZ0F5SU9xaW8zS3g4ZXNWSHlMaFp5TXhUbVVFVUh5NXJFX2Zqb2w4WlQzbDdqVG1yYkpSazNEZGpzVlByWFNjRkJWcWUtYUJ5aFpwVTV3Sm95aldDTXdJWGlpTkJKZnlVUW4zVFZfYw?oc=5)
 
 ---
 

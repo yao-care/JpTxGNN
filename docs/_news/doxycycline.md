@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Doxycycline に関するニュースは？">
-<strong>Doxycycline</strong> には現在 <strong>32 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Doxycycline</strong> には現在 <strong>34 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/doxycycline/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（32 件）
+## 関連ニュース（34 件）
 
 ### [気管支炎 - NHK ONE](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XSFBadmpxeVNEWGhQMHdPSi1NM3BZM3QwU1pnZ01PSEZvY1gzSzd3ejNSLWtmbkpQY1VjVmRTNFFfN1pLbWtRRlJfcTlDLV9FN0plRWFfdVJrQ3ktdFZJ?oc=5)
 
@@ -51,16 +51,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">対応：「気管支炎」→ 既存の適応症</span>
 
 出典: [NHK ONE](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XSFBadmpxeVNEWGhQMHdPSi1NM3BZM3QwU1pnZ01PSEZvY1gzSzd3ejNSLWtmbkpQY1VjVmRTNFFfN1pLbWtRRlJfcTlDLV9FN0plRWFfdVJrQ3ktdFZJ?oc=5)
-
----
-
-### [愛犬・愛猫の傷病を調査、犬は「外耳炎」、猫は「嘔吐」が最多：「PS保険」のペットメディカルサポート株式会社調べ](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SU0hpRHg3Mnk0VW1RX0hacGlZMDlLYTdlUzBzOXQxRHlQM041SzhDQUNMWVNxLVUtM0pFX2kyb1FqbC1lNlc5bVFUMDJIWkRtWlFOazBsdDBOZUoxeGotNVBxdjBoVExy?oc=5)
-
-2026-12-17 <span class="news-indication-tag">外耳炎</span>
-
-<span class="news-basis">対応：「外耳炎」→ 予測適応症「otitis externa」（L5）</span>
-
-出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SU0hpRHg3Mnk0VW1RX0hacGlZMDlLYTdlUzBzOXQxRHlQM041SzhDQUNMWVNxLVUtM0pFX2kyb1FqbC1lNlc5bVFUMDJIWkRtWlFOazBsdDBOZUoxeGotNVBxdjBoVExy?oc=5)
 
 ---
 
@@ -84,6 +74,36 @@ last_modified_at: 2026-12-18
 
 ---
 
+### [犬は外耳炎、猫は嘔吐が最多 PS保険の請求172,293件を集計 - Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9WYW1qdVBTX05nNC1zeWZrZy1aR0RJNHBtY2hLLWF0dTJOdkZtWTNESG1pT3VqSFJKVzRZWGlkcU9NN21MTDJN?oc=5)
+
+2026-12-17 <span class="news-indication-tag">外耳炎</span>
+
+<span class="news-basis">対応：「外耳炎」→ 予測適応症「otitis externa」（L5）</span>
+
+出典: [Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9WYW1qdVBTX05nNC1zeWZrZy1aR0RJNHBtY2hLLWF0dTJOdkZtWTNESG1pT3VqSFJKVzRZWGlkcU9NN21MTDJN?oc=5)
+
+---
+
+### [愛犬・愛猫の傷病を調査、犬は「外耳炎」、猫は「嘔吐」が最多：「PS保険」のペットメディカルサポート株式会社調べ](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SU0hpRHg3Mnk0VW1RX0hacGlZMDlLYTdlUzBzOXQxRHlQM041SzhDQUNMWVNxLVUtM0pFX2kyb1FqbC1lNlc5bVFUMDJIWkRtWlFOazBsdDBOZUoxeGotNVBxdjBoVExy?oc=5)
+
+2026-12-17 <span class="news-indication-tag">外耳炎</span>
+
+<span class="news-basis">対応：「外耳炎」→ 予測適応症「otitis externa」（L5）</span>
+
+出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SU0hpRHg3Mnk0VW1RX0hacGlZMDlLYTdlUzBzOXQxRHlQM041SzhDQUNMWVNxLVUtM0pFX2kyb1FqbC1lNlc5bVFUMDJIWkRtWlFOazBsdDBOZUoxeGotNVBxdjBoVExy?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiYkFVX3lxTE55cUtMT1dXX1VuRFI0NlRJTU1Ia0h3aEttWTRGSG1PRkZUOTNUUTB4ci14ZG1IcVl3WGRBRDBrMnBkZU0xYV9YdWhWeEgtdVFOQzAyTzRmWXF4Qm41cnZfc2R3?oc=5)
+
+---
+
+### [レンサ球菌咽頭炎の患者が増加 直近３週間、過去１０年最多ペース 岡山県内](https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zYmJkcE9KeUpCTExncmU1UEN2bkh4YmF4elBYcUUxQzFiLUNPdW55N1Blb2hkSHFVRURvVkhkU05oS0pjdHNmVnduOTJzYTNiUXc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">咽頭炎</span>
+
+<span class="news-basis">対応：「咽頭炎」→ 既存の適応症</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zYmJkcE9KeUpCTExncmU1UEN2bkh4YmF4elBYcUUxQzFiLUNPdW55N1Blb2hkSHFVRURvVkhkU05oS0pjdHNmVnduOTJzYTNiUXc?oc=5)
+
+---
+
 ### [画像2 / 130＞【実話】1歳の娘が喘息性気管支炎で入院!?母は仕事を休めず親子のリアルな入院生活を描く【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kSGFPOUJKSXotZXF5c0RfZ1NMSmxhSFVubXZRZkxnajdDXzUyS3BJUEFFaWVmSC1OejJITDhlc0VqRkZ2d3JKc1NDbWZ0bENmUUZkT2lSajFmRVo0Q3BRMmtjNUY2X2FuX3VyWFV3?oc=5)
 
 2026-12-15 <span class="news-indication-tag">喘息</span> <span class="news-indication-tag">気管支炎</span>
@@ -91,6 +111,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">対応：「気管支炎」→ 既存の適応症</span>
 
 出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kSGFPOUJKSXotZXF5c0RfZ1NMSmxhSFVubXZRZkxnajdDXzUyS3BJUEFFaWVmSC1OejJITDhlc0VqRkZ2d3JKc1NDbWZ0bENmUUZkT2lSajFmRVo0Q3BRMmtjNUY2X2FuX3VyWFV3?oc=5)
+
+---
+
+### [【写真・画像】Juice=Juice江端妃咲、咽頭炎による発熱できょう17日のコンサートも欠席 2日連続の欠席に | | オリコンニュース](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RQ09QTF9HUVdOZTRHSjhJSGFlSHNDYlhZR3JyUHo2YWR5amh5ZEQzWGdhcTcxVVFfODhkSy1JdHVscmdCbHZLWlItX2czd3JCYjBSQi1ncF9sWTQ2NHNYTTdDckw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">咽頭炎</span>
+
+<span class="news-basis">対応：「咽頭炎」→ 既存の適応症</span>
+
+出典: [佐賀新聞](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RQ09QTF9HUVdOZTRHSjhJSGFlSHNDYlhZR3JyUHo2YWR5amh5ZEQzWGdhcTcxVVFfODhkSy1JdHVscmdCbHZLWlItX2czd3JCYjBSQi1ncF9sWTQ2NHNYTTdDckw?oc=5)
 
 ---
 
@@ -351,16 +381,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxQYVpROVdVVFpCVW54WnBwbUJYZkh3a054cnI5dXNycDdHOU5pMlZlcWN3QzN3NjA1aG9LTFl6d2FRQ3FaQUdwak1ZT3JCeUVfaVRrRGZ3d1I5V0RZTkRURXlhQzVvRkh2UzR4MmFfc20wSHIzZ2NIWHh1eFV6SEk1RFd3UHp4ZTNCVXc?oc=5)
-
----
-
-### [高齢者に対する肺炎球菌ワクチン及び小児におけるRSウイルス感染症の予防についての議論のまとめ](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfMHhDRXhOSU1ZTmxjdGl6ai1rT0ZGdWhJejBLbHRtWTd5UWlzdkJmVFF6MXFFWXZoU1pCNXR1eW52YmpINk11OVRyRi1oR25XREQ4ejEtT3Y?oc=5)
-
-2026-11-18 <span class="news-indication-tag">肺炎</span>
-
-<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
-
-出典: [厚生労働省](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfMHhDRXhOSU1ZTmxjdGl6ai1rT0ZGdWhJejBLbHRtWTd5UWlzdkJmVFF6MXFFWXZoU1pCNXR1eW52YmpINk11OVRyRi1oR25XREQ4ejEtT3Y?oc=5)
 
 ---
 

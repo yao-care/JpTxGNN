@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "かぜ (common cold) 関連ニュース"
+title: "風邪 (common cold) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "かぜ (common cold) に関する健康ニュース。ニュース 50 件、関連医薬品 3 件。"
+description: "風邪 (common cold) に関する健康ニュース。ニュース 50 件、関連医薬品 3 件。"
 permalink: /news/common-cold/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
-# かぜ (common cold) 関連ニュース
+# 風邪 (common cold) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="かぜ (common cold) に関するニュースは？">
-<strong>かぜ (common cold)</strong> には現在 <strong>50 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<p class="key-answer" data-question="風邪 (common cold) に関するニュースは？">
+<strong>風邪 (common cold)</strong> には現在 <strong>50 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「かぜ」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「風邪」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -40,6 +40,14 @@ last_modified_at: 2026-12-17
 </div>
 
 ## 関連ニュース（50 件）
+
+### [インフルエンザが気になる季節に！50代から始めたい冷え対策「4つの温活習慣」(HALMEK up)](https://news.yahoo.co.jp/articles/3a967e89431e35584e2af9a09102e10c5a8840c4?source=rss)
+
+2026-12-18
+
+出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/3a967e89431e35584e2af9a09102e10c5a8840c4?source=rss)
+
+---
 
 ### [おたふくかぜワクチンなど定期接種化へ 厚労省](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIT1ZDUUZsbWt2VW1CQTE3QUxZZ0ZFelVGcHpYN1JIQjBrUk9xVkdlRlk0by0xeE9LN0tNUzFZZWJPSno3VFlQTWJ4VFhwcFZ2SzNfc2lfQUtlQktTRzVF?oc=5)
 
@@ -190,6 +198,14 @@ last_modified_at: 2026-12-17
 2026-12-14
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPYmFTLWlYT1pEZGdFVWRXWGNvVHE2RmJHZXhBWU5OT2Z2blZmOWJZRW5qVDg5SGJzUFBwWU5MSU5CeFNqeG1mQzY0dEZoaGx6LVk4ZHc2Qmw4UVBFV19udXprODB5QUk2aHJHVE02emdOTVJqNEM1cm9ZX3NDcjc4X2ZiYVBpVWZvN2VnSnpYY0xqREhJeHZhd3ZsMy03dw?oc=5)
+
+---
+
+### [おたふくかぜワクチンを定期接種に、厚労省部会が了承 空白解消へ](https://news.google.com/rss/articles/CBMibEFVX3lxTE9mLU5CQVo1dW9maXJpMUttT05GWUZJQTBkbG94SUdjOFRaYUg2by1vN2kzeVdTQ3lPVTZpX01KUVh5THdhYk5hcHE1VjJmWldDX0EzXzFuMDRwbGhGNWdfblNULVpydnB1OW5vaw?oc=5)
+
+2026-12-14
+
+出典: [日本経済新聞](https://news.google.com/rss/articles/CBMibEFVX3lxTE9mLU5CQVo1dW9maXJpMUttT05GWUZJQTBkbG94SUdjOFRaYUg2by1vN2kzeVdTQ3lPVTZpX01KUVh5THdhYk5hcHE1VjJmWldDX0EzXzFuMDRwbGhGNWdfblNULVpydnB1OW5vaw?oc=5)
 
 ---
 
@@ -422,22 +438,6 @@ last_modified_at: 2026-12-17
 2026-12-04
 
 出典: [週刊女性PRIME](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMQjV1U0Y0c0NrTXhyWjA4QlhBWFp0NDZTZGhIQzdMTndNb3R3UEo0LWNld25PVVV2ajd0QnlYSkN2M2tZX0RiUzFVd0J0eHlwcUhWR2h5VE1PWllY?oc=5)
-
----
-
-### [抗リウマチ薬の副作用…咳、息切れ、発熱といった風邪症状に注意する｜高齢者の正しいクスリとの付き合い方](https://news.google.com/rss/articles/CBMia0FVX3lxTE1YaFlqNHZUTFBNZUFVa29JZ0FwcTFjR1hRY3pIeGRTOEJqUHNNM1I5RThySjEtcER2d2I3SUVNeGhMb3lIUlNaY0dPUjV0UVkxMjVLZ1NtZzhpbG1uaWlNNENQckNJaUswVEln?oc=5)
-
-2026-12-04
-
-出典: [日刊ゲンダイDIGITAL](https://news.google.com/rss/articles/CBMia0FVX3lxTE1YaFlqNHZUTFBNZUFVa29JZ0FwcTFjR1hRY3pIeGRTOEJqUHNNM1I5RThySjEtcER2d2I3SUVNeGhMb3lIUlNaY0dPUjV0UVkxMjVLZ1NtZzhpbG1uaWlNNENQckNJaUswVEln?oc=5)
-
----
-
-### [抗リウマチ薬の副作用…咳、息切れ、発熱といった風邪症状に注意する｜高齢者の正しいクスリとの付き合い方](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zT0RfR0NaS0tDbFlOcUE3enY1aVpWZGlpYVZ2bko5MzRTS3drVHBsbWpOR2pCOEo4WmtZRzVTcEcxcXViSGsxcWpEMmRQZWxPVUh4SjgxdThyRWRuY3c1d2dUS3Rickhi?oc=5)
-
-2026-12-04
-
-出典: [日刊ゲンダイDIGITAL](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zT0RfR0NaS0tDbFlOcUE3enY1aVpWZGlpYVZ2bko5MzRTS3drVHBsbWpOR2pCOEo4WmtZRzVTcEcxcXViSGsxcWpEMmRQZWxPVUh4SjgxdThyRWRuY3c1d2dUS3Rickhi?oc=5)
 
 ---
 

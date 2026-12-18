@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Etodolac に関する健康ニュース。予測適応症 6 件。"
 permalink: /news/etodolac/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Etodolac 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Etodolac に関するニュースは？">
-<strong>Etodolac</strong> には現在 <strong>37 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
+<strong>Etodolac</strong> には現在 <strong>42 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,57 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/etodolac/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（37 件）
+## 関連ニュース（42 件）
+
+### [吉永みち子「60代半ばに椎間板ヘルニアから坐骨神経痛に。さらに変形性膝関節症で、電車の座席から立ち上がれなくなって」](https://news.google.com/rss/articles/CBMijgFBVV95cUxPX1hfbms2MW4zUmQtVWdSWTJOcDgtREczUDJnVktDQWZIQ2ZKRDRxTVhDd0tGTFZVamJJVUI3M1d2SXoxaXdPOFptNHJSNE9ISi1faXgteWUwc2IxWmpPMXNHckh3SHkzV25KSnZfbWtMb3RVZWxXaUlERGkxdUV3anhPS1UzQUFoc2hiUklB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">変形性膝関節症</span>
+
+<span class="news-basis">対応：「変形性膝関節症」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPX1hfbms2MW4zUmQtVWdSWTJOcDgtREczUDJnVktDQWZIQ2ZKRDRxTVhDd0tGTFZVamJJVUI3M1d2SXoxaXdPOFptNHJSNE9ISi1faXgteWUwc2IxWmpPMXNHckh3SHkzV25KSnZfbWtMb3RVZWxXaUlERGkxdUV3anhPS1UzQUFoc2hiUklB?oc=5) · [婦人公論.jp](https://news.google.com/rss/articles/CBMiVEFVX3lxTE44TDljNEZUV05qejBYN3hNUVRlY3l0RFRQWGhVQ0t4aUQtWXRhQ2tYcEt6ZUtnYjZMdDg4VzJEb2k5QzdZSmZBYV9ER2FNSHhDdjh1VQ?oc=5) · [婦人公論.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oTTVaSFVod2dJWHZGRkdfQWlxNTd5Z2VYNVpmYWhOT1ViZDV3UVBfZWtReHdWMzk1SXRMQUhKYWNZZXZNaWs2MmJzaXJMUlk?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtMHZuYVdkbloyY0JDTFlrTDV5ajF5YndHOENWWDAzR1dhVXo2OUUwYnVZeE1ob0JadFM0OEdBTDdQWDBLWkhvWXRuaEFGanlDTzFPVmg1U3pQUVZ5RFRF?oc=5)
+
+---
+
+### [変形性膝関節症に対するPFC-FD™（PRP-FD）の3回注射は「痛み」「日常生活動作」の項目で1回注射より改善割合が高い結果に - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE01QlY4aE96SDM0S1E3Z252dzlVRXpOM0ItUWtCYlZoVWJHdEY2em5MU2E2UU16SVlnWWQ3Z2daQ3llZ2pScWFULUhGcGVPbElkdVlKazZfWVpMSjdraTBiS0JOcVp6eUtldHc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">変形性膝関節症</span>
+
+<span class="news-basis">対応：「変形性膝関節症」→ 既存の適応症</span>
+
+出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE01QlY4aE96SDM0S1E3Z252dzlVRXpOM0ItUWtCYlZoVWJHdEY2em5MU2E2UU16SVlnWWQ3Z2daQ3llZ2pScWFULUhGcGVPbElkdVlKazZfWVpMSjdraTBiS0JOcVp6eUtldHc?oc=5)
+
+---
+
+### [変形性膝関節症の注射回数を比較した研究論文が掲載 - Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1HbWROY3pkSlM5ZnEyV205c2FqRGtpZS02TEthaW5FMy1IdTV1VEdBSVZVMEpjemVETU9fTWN0Ml9hODV0QXpJ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">変形性膝関節症</span>
+
+<span class="news-basis">対応：「変形性膝関節症」→ 既存の適応症</span>
+
+出典: [Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1HbWROY3pkSlM5ZnEyV205c2FqRGtpZS02TEthaW5FMy1IdTV1VEdBSVZVMEpjemVETU9fTWN0Ml9hODV0QXpJ?oc=5)
+
+---
+
+### [天候が寒くなり、変形性関節症の人は痛みが長引く](https://news.google.com/rss/articles/CBMisgFBVV95cUxQNjNZdWxEN294RGkwa0xtaVJEVGFlTno0eGhSX1pTYjRvdzFZT1VKaWhHWExua1VKd1o4STduT1FSaFZEazFYcUZBZUJIc0x5OXFUTV9fRnVUclBKZkhZT1Q2b1AtaVdobWtMWFZWZVFITGs4UnBUZGlWRFh2bVhPRjNkbWZEOGtmMDRTN2cyMTBUYW9tMU80ZjAtaTI1UTJ0bllWcnlTdTZCWWdsZVhKemd3?oc=5)
+
+2026-12-13 <span class="news-indication-tag">変形性関節症</span>
+
+<span class="news-basis">対応：「変形性関節症」→ 既存の適応症</span>
+
+出典: [Laodong.vn](https://news.google.com/rss/articles/CBMisgFBVV95cUxQNjNZdWxEN294RGkwa0xtaVJEVGFlTno0eGhSX1pTYjRvdzFZT1VKaWhHWExua1VKd1o4STduT1FSaFZEazFYcUZBZUJIc0x5OXFUTV9fRnVUclBKZkhZT1Q2b1AtaVdobWtMWFZWZVFITGs4UnBUZGlWRFh2bVhPRjNkbWZEOGtmMDRTN2cyMTBUYW9tMU80ZjAtaTI1UTJ0bllWcnlTdTZCWWdsZVhKemd3?oc=5)
+
+---
+
+### [変形性股関節症に対する運動、期待ほどの効果は得られない？｜CareNet.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WTnhTcWMzOEpWUUtUZFVfWGkyeHIwZEdjbmlVajB5NHBrOHBhMnBYSjFBYWI2Ym5tdmQwQUdxMXVtc2RFZjRQMUxEUUhuakdlb0NRYm9yb21XUQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">変形性股関節症</span>
+
+<span class="news-basis">対応：「変形性股関節症」→ 既存の適応症</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WTnhTcWMzOEpWUUtUZFVfWGkyeHIwZEdjbmlVajB5NHBrOHBhMnBYSjFBYWI2Ym5tdmQwQUdxMXVtc2RFZjRQMUxEUUhuakdlb0NRYm9yb21XUQ?oc=5)
+
+---
 
 ### [精神的ストレスで関節炎が再燃する仕組み解明 神経・脂肪組織つなぐ新経路を発見 - Dellows News](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Bc2UxRFg3REJ2b0wwVXBuLTFNMEtjVGg4MUhUaXdZS0sxam1VM1RlcHhnRnQ1UktnR1QzUDZDXzJaSzR0ai1pUV93eUtvemN5S0t4OE9hSk4yMnBuQUlxVQ?oc=5)
 

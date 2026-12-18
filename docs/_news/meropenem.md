@@ -41,7 +41,7 @@ last_modified_at: 2026-12-18
 
 ## 関連ニュース（50 件）
 
-### [IASR Vol.47, No.12（No.562）Decemberr 2026 ライム病, 回帰熱 2011年1月1日～2026年8月31日](https://news.google.com/rss/articles/CBMigAFBVV95cUxPRlJIM2dwaEg5em9CdTJ4REY5ekgwUVNaUks0OS1scnBMckl4LUpvbWZXU2FkNjhNTU9UT0FoNl94QTBDR19VNF9IazdYWi1XV3hqNHlNQmxYUTRkQXMySm1ldkpPUF9PbFZKNG5oSlFSX0w4Q2Ficmsyd0RuQjNEQQ?oc=5)
+### [IASR Vol.47, No.12（No.562）December 2026 ライム病, 回帰熱 2011年1月1日～2026年8月31日](https://news.google.com/rss/articles/CBMigAFBVV95cUxPRlJIM2dwaEg5em9CdTJ4REY5ekgwUVNaUks0OS1scnBMckl4LUpvbWZXU2FkNjhNTU9UT0FoNl94QTBDR19VNF9IazdYWi1XV3hqNHlNQmxYUTRkQXMySm1ldkpPUF9PbFZKNG5oSlFSX0w4Q2Ficmsyd0RuQjNEQQ?oc=5)
 
 2026-12-18 <span class="news-indication-tag">ライム病</span>
 

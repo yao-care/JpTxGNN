@@ -34,6 +34,14 @@ last_modified_at: 2026-12-18
 
 ## 関連ニュース（19 件）
 
+### [放置すると「心筋梗塞」「脳卒中」のリスクも 睡眠時無呼吸症候群と体重管理の関係を解説(メディカルドック)](https://news.yahoo.co.jp/articles/6e5829a710bf7d61fd57e9055e888c88737c29ed?source=rss)
+
+2026-12-18
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/6e5829a710bf7d61fd57e9055e888c88737c29ed?source=rss)
+
+---
+
 ### [サムスン電子・ギャラクシーウォッチの睡眠時無呼吸検知、病院検査と94％一致](https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3ZkE1X19aNnFGMXE4OVBCRFdqWkl4X3NzaWdIWldBeE54V0dGWFdXVVBrR2tGaUFUSjdYRnowTkprYTRHV0JyeFIwM2JJYXZUbFZwZkxKNzRiVmFn?oc=5)
 
 2026-12-18
@@ -175,14 +183,6 @@ last_modified_at: 2026-12-18
 2026-11-19
 
 出典: [時事メディカル](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBtelNJc1cyTmFKS1cxdHZ1Y3k2OGJETmwxRzdKR1NNbnF5R21BdHZGN3NhaF8xMElzVTJIbzZtNGJ1RHRKdm41a004UULSAVJBVV95cUxQcVJyR1Y1VC01UnlvT1UyakwzcXp6TUlnX2h0ZE5tZ0l4RXNrZlA2b0ZxaFNCcTAtYVIxTUI2OGJvcUFUN3R6ZFZxZDJCWGJWZnNR?oc=5)
-
----
-
-### [100歳以上の長寿者の腸内に共通点、健康長寿のカギは腸内細菌？](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5Ga1dTdWd5VHZfcDI4OUNyTm5qWjB5bzQ4UXcwM0FQVkZvSnZ6ZjQyM2M1WnZBQWx2VkNBLUNUNDBEWWNTdjA0?oc=5)
-
-2026-11-18
-
-出典: [フロントロウ](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5Ga1dTdWd5VHZfcDI4OUNyTm5qWjB5bzQ4UXcwM0FQVkZvSnZ6ZjQyM2M1WnZBQWx2VkNBLUNUNDBEWWNTdjA0?oc=5)
 
 ---
 

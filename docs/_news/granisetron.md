@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Granisetron に関するニュースは？">
-<strong>Granisetron</strong> には現在 <strong>10 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Granisetron</strong> には現在 <strong>11 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/granisetron/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（10 件）
+## 関連ニュース（11 件）
 
 ### [気管支炎 - NHK ONE](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XSFBadmpxeVNEWGhQMHdPSi1NM3BZM3QwU1pnZ01PSEZvY1gzSzd3ejNSLWtmbkpQY1VjVmRTNFFfN1pLbWtRRlJfcTlDLV9FN0plRWFfdVJrQ3ktdFZJ?oc=5)
 
@@ -81,6 +81,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">対応：「気管支炎」→ 予測適応症「気管支炎 (bronchitis)」（L5）</span>
 
 出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kSGFPOUJKSXotZXF5c0RfZ1NMSmxhSFVubXZRZkxnajdDXzUyS3BJUEFFaWVmSC1OejJITDhlc0VqRkZ2d3JKc1NDbWZ0bENmUUZkT2lSajFmRVo0Q3BRMmtjNUY2X2FuX3VyWFV3?oc=5)
+
+---
+
+### [日本の北と南で気温差50℃ 都心は真冬の寒さ 受診数が増加「寒冷じんましん」要注意 放置すると「アナフィラキシーショック」も](https://news.google.com/rss/articles/CBMigAFBVV95cUxQUXpCWHFKdmRER2cxY21fVXpWNHhZQmhONnRFMEYyVndxeTdmVzdKY21ORXZlaDUtVlFZeEMwMWxyQ18xX3pFZF9JNWF6ZlhIVHM0OGQ1VTNkVVhtc2NwbFRQUkZCbUlGdFdLQ3ZUSTUzT2Z4Z1JZbXF4YzR4akFEQw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">寒冷じんましん</span> <span class="news-indication-tag">アナフィラキシーショック</span>
+
+<span class="news-basis">対応：「寒冷じんましん」→ 予測適応症「寒冷蕁麻疹 (cold urticaria)」（L5）</span>
+
+出典: [UQライフ](https://news.google.com/rss/articles/CBMigAFBVV95cUxQUXpCWHFKdmRER2cxY21fVXpWNHhZQmhONnRFMEYyVndxeTdmVzdKY21ORXZlaDUtVlFZeEMwMWxyQ18xX3pFZF9JNWF6ZlhIVHM0OGQ1VTNkVVhtc2NwbFRQUkZCbUlGdFdLQ3ZUSTUzT2Z4Z1JZbXF4YzR4akFEQw?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBBU0o3TjVzVGVVaW9hNWhqRHplQk9YNDFRUVI4Ulhlc0tIZVpvTU5aeWN3cURPYWFYRU9lckhDcldFTXBIZmF0SVBjNmY1Zm5LMXBZOVNqYm5BVzlJVUdSdW9iZnRqVzRqWnQ4S21fUmhuaDV0cmVIUjh3RHFKbmc?oc=5)
 
 ---
 

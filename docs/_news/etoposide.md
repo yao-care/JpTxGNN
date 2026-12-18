@@ -44,6 +44,16 @@ last_modified_at: 2026-12-18
 
 ## 関連ニュース（50 件）
 
+### [抗PD-1抗体/抗悪性腫瘍剤「キイトルーダ®」「キイジェクト®」「パドセブ™」との併用療法について膀胱癌における術前・術後補助療法としての承認を取得](https://news.google.com/rss/articles/CBMiXkFVX3lxTE44QjV2ekk4aTh0WE54NWdCOHIwYWpOZjFtMXRDaTFHWDJPQWZKTlNGUG1PNWZZNTZGZzNDVF95V3VIaUZsUmZqVzlyZkJnOGJicVQwczMwMGRrZFA1SlE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">悪性腫瘍</span> <span class="news-indication-tag">膀胱癌</span>
+
+<span class="news-basis">対応：「膀胱癌」→ 既存の適応症</span>
+
+出典: [MSD](https://news.google.com/rss/articles/CBMiXkFVX3lxTE44QjV2ekk4aTh0WE54NWdCOHIwYWpOZjFtMXRDaTFHWDJPQWZKTlNGUG1PNWZZNTZGZzNDVF95V3VIaUZsUmZqVzlyZkJnOGJicVQwczMwMGRrZFA1SlE?oc=5)
+
+---
+
 ### [血液がんは急速に進行する可能性があるのに、なぜ発見が遅れることが多いのでしょうか？](https://news.google.com/rss/articles/CBMikgFBVV95cUxNNTVxTDJnWTJnOU0yYnZLOXlzbE5tOTQzRExPeDRPZ3FnYk9fQ2R4cjlWMmRoUDhKaWtaZzBGYTQ1SHRwaXc4eV9VbXZmOEZ5QldDSkdXcFpsUFZJamVJbmFULW4zdzdTU2tQTkJYM29NVlh6Z0xIVnBoY1JhdzJjXzBmZHRXZ2RPNXQ4LVB2R2Q3UQ?oc=5)
 
 2026-12-18 <span class="news-indication-tag">血液がん</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">対応：「白血病」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxOSzIycUZ1d3MteFh0R295cGxBYXZ5cklFUWNpY2h5OFlnY2Y5Y1RCcmJTbHdTdWY4RVotUkZ2cFFPNFA4NWZfNS00YmhlZW1DXzhtVV9KSjdVQ0FXZENOT3lpZmh6ZGZyaVkxNjFGb1dPTFloclRzM2t5M0hoVndaOWtOeDJGZVdNZEJpLURVRU5qZWNNU3JQTjZfNXQ2ejVnVlFmWWgxWnh3SGFfbXp4SVZZV1g?oc=5)
-
----
-
-### [TikTokerのダン・タイが白血病のため23歳で死去：皮膚に現れる見落としやすい兆候。](https://news.google.com/rss/articles/CBMinwFBVV95cUxNX0Z0QTFzdW9jVWZyRDlZeDQzRVp1cG02SlRFR3R4V0ROczB0ZTdLdUFIa2lkdjZDOE9SY0NMMDNXazQzZzJicEpNU2tYMFlhT001bU50QVpTRzdORkpoZmJLZmZXZGEtRHplQVVYOFlCRGxEWVlWa2xlWHRpbFFFMXVtaEpkTTV4MmZSa1BvQS1pUjAxSTVJU00yWWx0Mkk?oc=5)
-
-2026-12-07 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNX0Z0QTFzdW9jVWZyRDlZeDQzRVp1cG02SlRFR3R4V0ROczB0ZTdLdUFIa2lkdjZDOE9SY0NMMDNXazQzZzJicEpNU2tYMFlhT001bU50QVpTRzdORkpoZmJLZmZXZGEtRHplQVVYOFlCRGxEWVlWa2xlWHRpbFFFMXVtaEpkTTV4MmZSa1BvQS1pUjAxSTVJU00yWWx0Mkk?oc=5)
 
 ---
 

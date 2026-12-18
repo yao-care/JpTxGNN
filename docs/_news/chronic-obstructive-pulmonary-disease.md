@@ -1,0 +1,48 @@
+---
+layout: default
+title: "慢性閉塞性肺疾患 (chronic obstructive pulmonary disease) 関連ニュース"
+parent: 健康ニュース
+nav_exclude: true
+description: "慢性閉塞性肺疾患 (chronic obstructive pulmonary disease) に関する健康ニュース。ニュース 1 件、関連医薬品 3 件。"
+permalink: /news/chronic-obstructive-pulmonary-disease/
+last_modified_at: 2026-12-18
+---
+
+# 慢性閉塞性肺疾患 (chronic obstructive pulmonary disease) 関連ニュース
+
+[← ニュース一覧に戻る]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="慢性閉塞性肺疾患 (chronic obstructive pulmonary disease) に関するニュースは？">
+<strong>慢性閉塞性肺疾患 (chronic obstructive pulmonary disease)</strong> には現在 <strong>1 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+</p>
+
+<div class="key-takeaway">
+このページは「慢性閉塞性肺疾患」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+</div>
+
+<div class="related-drugs-card">
+<strong>既存の適応症にこの疾患が記載されている医薬品</strong>
+<p>以下の医薬品の既存の適応症の記載にこの疾患が含まれます。これは既存の用途で、予測ではありません：</p>
+<ul>
+<li><a href="{{ '/drugs/salmeterol/' | relative_url }}">Salmeterol</a></li>
+<li><a href="{{ '/drugs/theophylline/' | relative_url }}">ユニコン錠１００　１００ｍｇ（選）</a></li>
+<li><a href="{{ '/drugs/tiotropium/' | relative_url }}">Tiotropium</a></li>
+</ul>
+</div>
+
+## 関連ニュース（1 件）
+
+### [COPD（慢性閉塞性肺疾患）の早期発見・重症化予防に向けて : ブログ : 改田 勝彦 オフィシャルwebサイト](https://news.google.com/rss/articles/CBMi7wJBVV95cUxPMmNyUWZMMFFpWnNkS2NKb3dmU1hhZDRQUllkQm9UWE9TcHpXd2RLTEwxcHBab1BBalJBT2VoWUZLeHVDV0p5QS1IemZteWE4TEw5YXdSWU45ZDVTckxlSXcxRVpUZENweHIyVXFlVGJXWE1UWUk5MHhRZ3JSeTV0U1JIdWFVV3pKQXZGdmQ0VmZ5eFZNcUlaQmxZWHUtR0h2d3hfQTNUY0M3cllRNXlVaF9jQWlCZ2VmdUk1Y0dDOFpLVXBVc2QzcDd6cFBMZ2RMX2VzYmo0azd1UFB3T09MQ3VOeW5yaHJxM05RWnctYmlRQ2F5UW5DMmRRUWJINFBjTHdSN2dzdlpHbDlnUkpZMkJ0ZHVyaWFGSGNSb0FHUTh5OC11U0g2cDFHano1OEtaMXhtYjNiaWZNeExUM2dEbVMtcWhrUXdjbmRaOHRPRENTU3oyaDZXUm5Wbm9PU05qT25HcUpEX3pNM3lwakRv?oc=5)
+
+2026-12-16
+
+出典: [公明党](https://news.google.com/rss/articles/CBMi7wJBVV95cUxPMmNyUWZMMFFpWnNkS2NKb3dmU1hhZDRQUllkQm9UWE9TcHpXd2RLTEwxcHBab1BBalJBT2VoWUZLeHVDV0p5QS1IemZteWE4TEw5YXdSWU45ZDVTckxlSXcxRVpUZENweHIyVXFlVGJXWE1UWUk5MHhRZ3JSeTV0U1JIdWFVV3pKQXZGdmQ0VmZ5eFZNcUlaQmxZWHUtR0h2d3hfQTNUY0M3cllRNXlVaF9jQWlCZ2VmdUk1Y0dDOFpLVXBVc2QzcDd6cFBMZ2RMX2VzYmo0azd1UFB3T09MQ3VOeW5yaHJxM05RWnctYmlRQ2F5UW5DMmRRUWJINFBjTHdSN2dzdlpHbDlnUkpZMkJ0ZHVyaWFGSGNSb0FHUTh5OC11U0g2cDFHano1OEtaMXhtYjNiaWZNeExUM2dEbVMtcWhrUXdjbmRaOHRPRENTU3oyaDZXUm5Wbm9PU05qT25HcUpEX3pNM3lwakRv?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責事項</strong>: 本ページのニュースはシステムが自動収集したものであり、研究上の参考情報にすぎず、医療アドバイスを構成するものではありません。
+</div>

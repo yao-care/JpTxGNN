@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Safinamide に関する健康ニュース。予測適応症 3 件。"
 permalink: /news/safinamide/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Safinamide 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Safinamide に関するニュースは？">
-<strong>Safinamide</strong> には現在 <strong>8 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
+<strong>Safinamide</strong> には現在 <strong>7 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
 </p>
 
 <div class="key-takeaway">
@@ -35,17 +35,7 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/safinamide/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（8 件）
-
-### [脳波の「振動の速さ」が、少し先の「波の大きさ」を予測する手がかりに─ 健康な成人29人の安静時の脳波で確認 ─](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HS1ZaSERKeWVnajlodUdGVnp0MW4tUm00cXRrejBUWENFa1l3MWowdWdISXU2c1FFdGZmRzh6UnhLQlJfWlZ3MXNTQWhoUkpCRzdXck90b1dOMXgyZ2c?oc=5)
-
-2026-12-17 <span class="news-indication-tag">パーキンソン病</span>
-
-<span class="news-basis">対応：「パーキンソン病」→ 既存の適応症</span>
-
-出典: [沖縄タイムス社](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HS1ZaSERKeWVnajlodUdGVnp0MW4tUm00cXRrejBUWENFa1l3MWowdWdISXU2c1FFdGZmRzh6UnhLQlJfWlZ3MXNTQWhoUkpCRzdXck90b1dOMXgyZ2c?oc=5)
-
----
+## 関連ニュース（7 件）
 
 ### [週に一度歌うことでパーキンソン病患者の顔の柔軟性が改善される可能性、新しい研究が示唆](https://news.google.com/rss/articles/CBMiPEFVX3lxTE9kS1hDclRERExVNEZqS1VHVlk5Y1R0cmNkZmQzRHdOZ0UyTjdualBfRG1IbWJTbGZXd2VQRw?oc=5)
 

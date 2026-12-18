@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Ropinirole に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/ropinirole/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Ropinirole 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Ropinirole に関するニュースは？">
-<strong>Ropinirole</strong> には現在 <strong>25 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Ropinirole</strong> には現在 <strong>24 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,17 +42,7 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/ropinirole/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（25 件）
-
-### [脳波の「振動の速さ」が、少し先の「波の大きさ」を予測する手がかりに─ 健康な成人29人の安静時の脳波で確認 ─](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HS1ZaSERKeWVnajlodUdGVnp0MW4tUm00cXRrejBUWENFa1l3MWowdWdISXU2c1FFdGZmRzh6UnhLQlJfWlZ3MXNTQWhoUkpCRzdXck90b1dOMXgyZ2c?oc=5)
-
-2026-12-17 <span class="news-indication-tag">パーキンソン病</span>
-
-<span class="news-basis">対応：「パーキンソン病」→ 既存の適応症</span>
-
-出典: [沖縄タイムス社](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HS1ZaSERKeWVnajlodUdGVnp0MW4tUm00cXRrejBUWENFa1l3MWowdWdISXU2c1FFdGZmRzh6UnhLQlJfWlZ3MXNTQWhoUkpCRzdXck90b1dOMXgyZ2c?oc=5)
-
----
+## 関連ニュース（24 件）
 
 ### [画像24 / 32＞「統合失調症患者に起きているかもしれない世界」を追体験できる完全没入型イベントが、2024年10/12～14に東京タワーで開催](https://news.google.com/rss/articles/CBMibkFVX3lxTFBpdlVTQWJnZkdWb0FIUDBFSENGazlWSWtzbXc2d20tRDNENlFOSEpLMUIySlpHMzladnkweU4yTU9RN1dXMmY2cjNYZjBjNjJTVkU2VVJuNWZNUGc3ajFCQTF3Ti1fTXByTjhMdzhn?oc=5)
 

@@ -38,6 +38,16 @@ last_modified_at: 2026-12-18
 
 ## 関連ニュース（50 件）
 
+### [インフルエンザが気になる季節に！50代から始めたい冷え対策「4つの温活習慣」(HALMEK up)](https://news.yahoo.co.jp/articles/3a967e89431e35584e2af9a09102e10c5a8840c4?source=rss)
+
+2026-12-18 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/3a967e89431e35584e2af9a09102e10c5a8840c4?source=rss)
+
+---
+
 ### [インフルエンザ「重症化しやすい」のはどんな人？ #エキスパートトピ（石田雅彦） - エキスパート](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd3o0ODJDVEYtV01iajllT09VLWpVWXRoQ3VSYUVUeEljbGN5NGp4TTJpVC1UOGIzQm9ZMzBEYmJrNU9rQ21pNmk2cE52ckVYRG1QQ1ZrQmMxTkFGY0tCckptUVMzUzdXdmRFMmlqdzBENFh3NzJMNEVuX2xRZnJiQmV5aGszZ2Rh?oc=5)
 
 2026-12-18 <span class="news-indication-tag">インフルエンザ</span>
@@ -68,13 +78,43 @@ last_modified_at: 2026-12-18
 
 ---
 
-### [脳波の「振動の速さ」が、少し先の「波の大きさ」を予測する手がかりに─ 健康な成人29人の安静時の脳波で確認 ─](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HS1ZaSERKeWVnajlodUdGVnp0MW4tUm00cXRrejBUWENFa1l3MWowdWdISXU2c1FFdGZmRzh6UnhLQlJfWlZ3MXNTQWhoUkpCRzdXck90b1dOMXgyZ2c?oc=5)
+### [インフルエンザの感染者数が増加しており、多くの患者が集中治療を必要としている。](https://news.google.com/rss/articles/CBMimwFBVV95cUxQVE41SE0wb0NYSmMzNW5XWDAxV0tUN0QwVmxtcHhmdlpreHZQRVVSWUJ1MUtIUEdESkpPM1kyXzJ1Sy1QMVptSUtRTFV1eXllLUlDbTVyRmFDZGZUU0s1UW90S2lBNGV0ZnpvVFBrSDJqbXVQd21lb1FjSTlFMG05N0lBSG5vckdoUkFETm9fVmhxQ0w3VkRsSHo4RQ?oc=5)
 
-2026-12-17 <span class="news-indication-tag">パーキンソン病</span>
+2026-12-17 <span class="news-indication-tag">インフルエンザ</span>
 
-<span class="news-basis">対応：「パーキンソン病」→ 既存の適応症</span>
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
 
-出典: [沖縄タイムス社](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HS1ZaSERKeWVnajlodUdGVnp0MW4tUm00cXRrejBUWENFa1l3MWowdWdISXU2c1FFdGZmRzh6UnhLQlJfWlZ3MXNTQWhoUkpCRzdXck90b1dOMXgyZ2c?oc=5)
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQVE41SE0wb0NYSmMzNW5XWDAxV0tUN0QwVmxtcHhmdlpreHZQRVVSWUJ1MUtIUEdESkpPM1kyXzJ1Sy1QMVptSUtRTFV1eXllLUlDbTVyRmFDZGZUU0s1UW90S2lBNGV0ZnpvVFBrSDJqbXVQd21lb1FjSTlFMG05N0lBSG5vckdoUkFETm9fVmhxQ0w3VkRsSHo4RQ?oc=5)
+
+---
+
+### [山形県内のインフルエンザ感染者数は前の週より21人減少 3つの保健所で警報レベルが続く - 日テレNEWS NNN](https://news.google.com/rss/articles/CBMihwFBVV95cUxONHM5T3NlVEtBRW5fVTB1Ykl0S2JHRmRJNTh2NjF0cUdJZm9ETGtXd2RleVZsai1iem9FaU9VUWFUb3FaZ3dCb3g5RHpqVXlEcV92QVRZWlZfMjlXUEhOQ0dtWnE5VnljTF9sYUROS0w1R1VtMTVtdEltRW8wLUFRRktWUDA1aHc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [日テレNEWS NNN](https://news.google.com/rss/articles/CBMihwFBVV95cUxONHM5T3NlVEtBRW5fVTB1Ykl0S2JHRmRJNTh2NjF0cUdJZm9ETGtXd2RleVZsai1iem9FaU9VUWFUb3FaZ3dCb3g5RHpqVXlEcV92QVRZWlZfMjlXUEhOQ0dtWnE5VnljTF9sYUROS0w1R1VtMTVtdEltRW8wLUFRRktWUDA1aHc?oc=5)
+
+---
+
+### [【感染者数発表】インフルエンザ1552人 徐々に警報レベルに近づく　ほか感染性胃腸炎など（12月7日〜12月13日）　熊本](https://news.google.com/rss/articles/CBMib0FVX3lxTFBEcXN1cnlpSlYzamVzMGZab0NXczdaYy1VRlpaN0hfQnRpWktfUnhpTjY4d0xQN01PbXZ6VUF4c3RseWN1LXViYlRMdEVVRmVZNzJIMThNXzVtYkhBakx6M3BpZGJHcjM5ZDdsbno5Z9IBdEFVX3lxTE5tN3FldDRPZ1dWRm5pR2lNbGhDenprbkRCZmlsNG5ZSHJfelY1WnlvVEpmcEdVcXh3WHlsUEtlZngwRl9ud0ZPb3hsLXB5WHd5SGpuQVF1U2xZZVZuS0RId0ExZDV6YzRwYWhDN09kam1FOXZq?oc=5)
+
+2026-12-17 <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMib0FVX3lxTFBEcXN1cnlpSlYzamVzMGZab0NXczdaYy1VRlpaN0hfQnRpWktfUnhpTjY4d0xQN01PbXZ6VUF4c3RseWN1LXViYlRMdEVVRmVZNzJIMThNXzVtYkhBakx6M3BpZGJHcjM5ZDdsbno5Z9IBdEFVX3lxTE5tN3FldDRPZ1dWRm5pR2lNbGhDenprbkRCZmlsNG5ZSHJfelY1WnlvVEpmcEdVcXh3WHlsUEtlZngwRl9ud0ZPb3hsLXB5WHd5SGpuQVF1U2xZZVZuS0RId0ExZDV6YzRwYWhDN09kam1FOXZq?oc=5)
+
+---
+
+### [インフルエンザ 上越で集団発生9件 患者数も増加](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HdWJqNXE3eTlzMU9GZmdYVVhpcGloaVZzX3hBVTFZcW9hSFdpc19EeDFhSVJHMjhiZ2l4dlJOaFV4akFpUGl1ZmJaRnVjTFdyTUs2YjZ3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [上越妙高タウン情報](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HdWJqNXE3eTlzMU9GZmdYVVhpcGloaVZzX3hBVTFZcW9hSFdpc19EeDFhSVJHMjhiZ2l4dlJOaFV4akFpUGl1ZmJaRnVjTFdyTUs2YjZ3?oc=5)
 
 ---
 
@@ -115,6 +155,36 @@ last_modified_at: 2026-12-18
 <span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
 
 出典: [VOCO News](https://news.google.com/rss/articles/CBMie0FVX3lxTE42Vlc1SEFCOFVJaGhBRFRrMGpNdG5BUzVpN2JHV3RqRldvbENuUWRxN0JoekFmQkJySWoyOWxaaGZXbm1VWjR6WlNmdkExLU1nNWI5TmhWREdRTmE1REFoRzVEaUowVDMzMktWejdjc2I5QjJDd3oxTFFmUQ?oc=5)
+
+---
+
+### [単なるインフルエンザと思われていた症状が、6歳の男の子にとって38日間にわたるECMO治療へと発展した。](https://news.google.com/rss/articles/CBMimgFBVV95cUxQSGpnajhrWF9oMVQ4WHdnUkNKcXJTNnpSblNGQkhPYXB1VFRJTVF4TFR6YTAzR0c3blRMSS0zVE1rU25MU2I0VFBjSkpyTTNCc3FNN1M0b2JGLXZQS3U0Nkxib3VFYllJSWxFQ2N0YWZHNW00eWdOaTRhcHdnV09xc1otS004RU0xcENDNnpFY1dKbUU5MTVEbm13?oc=5)
+
+2026-12-16 <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxQSGpnajhrWF9oMVQ4WHdnUkNKcXJTNnpSblNGQkhPYXB1VFRJTVF4TFR6YTAzR0c3blRMSS0zVE1rU25MU2I0VFBjSkpyTTNCc3FNN1M0b2JGLXZQS3U0Nkxib3VFYllJSWxFQ2N0YWZHNW00eWdOaTRhcHdnV09xc1otS004RU0xcENDNnpFY1dKbUU5MTVEbm13?oc=5)
+
+---
+
+### [【インフルエンザ／山形】患者数996人（前週比-21人）・7週連続で注意報レベル｜ニュース](https://news.google.com/rss/articles/CBMic0FVX3lxTE50Qm5DbV80ak94VTdBSnB0SHpxZmNhN2hnUFhvR2R0dWdBQmwwbTh5MzVNSXkyXzdxVXN4ZzRqWG9YenJwdTN3eTBvbDdjVl82SU5PdWxfNHRCdmNLU09obHE5Rk5qWGZHQXVMQmJSdW1jaEU?oc=5)
+
+2026-12-16 <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [さくらんぼテレビ](https://news.google.com/rss/articles/CBMic0FVX3lxTE50Qm5DbV80ak94VTdBSnB0SHpxZmNhN2hnUFhvR2R0dWdBQmwwbTh5MzVNSXkyXzdxVXN4ZzRqWG9YenJwdTN3eTBvbDdjVl82SU5PdWxfNHRCdmNLU09obHE5Rk5qWGZHQXVMQmJSdW1jaEU?oc=5)
+
+---
+
+### [インフルエンザにかかった妊婦への注意点](https://news.google.com/rss/articles/CBMimwFBVV95cUxQMTlSbGp1dlh1THVGbXdKcmlwQzJBWFhaSWczRDY0cjlDWHFybzVmLWZILVFwT1pCbTNHUDJBZXFGNlY4TVBaTkphcFFiSmhtYUsxYkpWcTdIMFVPTWtnQ1JaX3hoSGJ0ZkxMNGZWeXRVeTRzckU5VGYycU9lSzlnVUJrSGthbzZNdENCMTZtaWxOTDFPcGp2LXl3TQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [Laodong.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQMTlSbGp1dlh1THVGbXdKcmlwQzJBWFhaSWczRDY0cjlDWHFybzVmLWZILVFwT1pCbTNHUDJBZXFGNlY4TVBaTkphcFFiSmhtYUsxYkpWcTdIMFVPTWtnQ1JaX3hoSGJ0ZkxMNGZWeXRVeTRzckU5VGYycU9lSzlnVUJrSGthbzZNdENCMTZtaWxOTDFPcGp2LXl3TQ?oc=5)
 
 ---
 
@@ -188,6 +258,16 @@ last_modified_at: 2026-12-18
 
 ---
 
+### [鳥インフルエンザの“救世主”はダチョウ？ 生存率98％の「抗体」が持つ可能性と国内実用化の壁【THE TIME,】【追っかけTIME】 - TBS NEWS DIG](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1COTd4SkdVYzhENTJiSnF4R1JTLXZBRGRkZnhRaFNYN1pKZG5YeU1veWswcTUzbFExLWtwQ1M2RG5EWE5uWnNlcnZrcmNsTkI2QXJYVmxCSQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1COTd4SkdVYzhENTJiSnF4R1JTLXZBRGRkZnhRaFNYN1pKZG5YeU1veWswcTUzbFExLWtwQ1M2RG5EWE5uWnNlcnZrcmNsTkI2QXJYVmxCSQ?oc=5)
+
+---
+
 ### [冬の呼吸器疾患予防：免疫力を高め、危険な兆候を見逃さないようにしましょう。](https://news.google.com/rss/articles/CBMingFBVV95cUxPYmFTLWlYT1pEZGdFVWRXWGNvVHE2RmJHZXhBWU5OT2Z2blZmOWJZRW5qVDg5SGJzUFBwWU5MSU5CeFNqeG1mQzY0dEZoaGx6LVk4ZHc2Qmw4UVBFV19udXprODB5QUk2aHJHVE02emdOTVJqNEM1cm9ZX3NDcjc4X2ZiYVBpVWZvN2VnSnpYY0xqREhJeHZhd3ZsMy03dw?oc=5)
 
 2026-12-14 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
@@ -195,6 +275,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPYmFTLWlYT1pEZGdFVWRXWGNvVHE2RmJHZXhBWU5OT2Z2blZmOWJZRW5qVDg5SGJzUFBwWU5MSU5CeFNqeG1mQzY0dEZoaGx6LVk4ZHc2Qmw4UVBFV19udXprODB5QUk2aHJHVE02emdOTVJqNEM1cm9ZX3NDcjc4X2ZiYVBpVWZvN2VnSnpYY0xqREhJeHZhd3ZsMy03dw?oc=5)
+
+---
+
+### [季節性インフルエンザは心臓や脳に合併症を引き起こし、生命を脅かす可能性がある。](https://news.google.com/rss/articles/CBMihwFBVV95cUxNOUhSTkJlSWRwNzJGT1JUUEhuOWdTVXdpLW1qX0JUanBvNXdXbFpobEh2WUwtMGFDNFJGOFNJNWJobmF0OFBsU2JVMXFEbGtUS3ZYWXFOZ1ozZHdKcW5ZaWhtM2h5ZW5JYnRyck9FVFhNTHRvQ0dNNVBvNXJhVUs3QlNhZXFBSmM?oc=5)
+
+2026-12-14 <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxNOUhSTkJlSWRwNzJGT1JUUEhuOWdTVXdpLW1qX0JUanBvNXdXbFpobEh2WUwtMGFDNFJGOFNJNWJobmF0OFBsU2JVMXFEbGtUS3ZYWXFOZ1ozZHdKcW5ZaWhtM2h5ZW5JYnRyck9FVFhNTHRvQ0dNNVBvNXJhVUs3QlNhZXFBSmM?oc=5)
 
 ---
 
@@ -445,96 +535,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/973d9a1cb9d051459f552db46fd3e7da9d1f2e32?source=rss)
-
----
-
-### [LA郡でインフルエンザの感染急増、発熱長引き目の充血ともなう「アデノウイルス」も流行中（12/8） - LALALA USA](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5jempaNktpa2pRSVlBZG9JTVJ0STBvOUxLUExaWVhHY1hkbmtQaVBhTkRId2JMSGI5NnBmTlVDV05DamJkZ3drSG95WlM?oc=5)
-
-2026-12-09 <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [LALALA USA](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5jempaNktpa2pRSVlBZG9JTVJ0STBvOUxLUExaWVhHY1hkbmtQaVBhTkRId2JMSGI5NnBmTlVDV05DamJkZ3drSG95WlM?oc=5)
-
----
-
-### [高病原性鳥インフルエンザ発生に係る移動制限区域の解除について（第9報）（今季県内1例目）（令和8年12月9日）](https://news.google.com/rss/articles/CBMifEFVX3lxTFBKY0g2Vi1Dck1ZV1JPcXc0MXBwb3BqcHlRbkVJWjN1WmNIZ01KODFfWEFGeGVEQXBCSUV5bXVrUF8yRFVvU2t1OEJUTGdyQlVvVnVtYTZ4VXhGZnVQcE5MM0wwXzRyZ3Bhdm9XVVRxNnc5Tm52bUJjX1FpeWU?oc=5)
-
-2026-12-09 <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [千葉県公式ホームページ](https://news.google.com/rss/articles/CBMifEFVX3lxTFBKY0g2Vi1Dck1ZV1JPcXc0MXBwb3BqcHlRbkVJWjN1WmNIZ01KODFfWEFGeGVEQXBCSUV5bXVrUF8yRFVvU2t1OEJUTGdyQlVvVnVtYTZ4VXhGZnVQcE5MM0wwXzRyZ3Bhdm9XVVRxNnc5Tm52bUJjX1FpeWU?oc=5)
-
----
-
-### [感染症に負けないカラダとココロ＝日常ケア編　インフル予防接種、早めに済ませよう｜四国新聞WEB朝刊](https://news.google.com/rss/articles/CBMid0FVX3lxTE43VzJ5bG1tamtUMklvME9IblczdlctSlllbFhLUXdEdnFyWHVFLTltU09NblNvbDNTYXFzRTJSaW5hM01vWU5GRkVFbWl5TWJZV3FfdkY5LWlEQXRUdV84TmozQ0t0Uk0zU0xkWUFub0diVzVWRG5V0gF8QVVfeXFMUEJvRXVkOExROUV2LTRyOUtwUm9Mb3lXSWZsS0ZSWGJLd0g1TkJWNFB3RXJHSHFpU1NfY1lmbGNSMEhUZEQ1WDVrX2NDN1RzUTQ0eENIMFFJNW5aOHNuY1QweWNJaFpFVnVneDhoTFZaaVVIX09Kb1hWbWFzOA?oc=5)
-
-2026-12-08 <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [四国新聞](https://news.google.com/rss/articles/CBMid0FVX3lxTE43VzJ5bG1tamtUMklvME9IblczdlctSlllbFhLUXdEdnFyWHVFLTltU09NblNvbDNTYXFzRTJSaW5hM01vWU5GRkVFbWl5TWJZV3FfdkY5LWlEQXRUdV84TmozQ0t0Uk0zU0xkWUFub0diVzVWRG5V0gF8QVVfeXFMUEJvRXVkOExROUV2LTRyOUtwUm9Mb3lXSWZsS0ZSWGJLd0g1TkJWNFB3RXJHSHFpU1NfY1lmbGNSMEhUZEQ1WDVrX2NDN1RzUTQ0eENIMFFJNW5aOHNuY1QweWNJaFpFVnVneDhoTFZaaVVIX09Kb1hWbWFzOA?oc=5)
-
----
-
-### [感染症に負けないカラダとココロ＝日常ケア編　感染症流行続く対策徹底しよう｜四国新聞WEB朝刊](https://news.google.com/rss/articles/CBMid0FVX3lxTE1jYXZuN3ZKal9vbFpVUGJhalZtN0ZqMHZ1VVo2WXlIQUFRbmZPbVZYRksxYTFfZlk4aE1aQTBmVXZnRHNUSXdoeHRPVGJDMzluWDRnVm5CR1l5R3FiNmxvVWdzbldYVTJkcmJMWmdja1cybE5lUGVn0gF8QVVfeXFMTTZLS210cjA1ZGVUaS1tNVY4MUpmcnJ0U1o0WjFxMUtKRV9JcnJvQ2pvVXdIeUl5Umpna19mT04tSFRzRTR1Z0g1VXd2X3dlaTB5Qm0xMjY2NVRBWmtqU0xFNHRDd3pkV0J2Ukt2dXcwQ2NSUF9SYjBiRlZJYw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [四国新聞](https://news.google.com/rss/articles/CBMid0FVX3lxTE1jYXZuN3ZKal9vbFpVUGJhalZtN0ZqMHZ1VVo2WXlIQUFRbmZPbVZYRksxYTFfZlk4aE1aQTBmVXZnRHNUSXdoeHRPVGJDMzluWDRnVm5CR1l5R3FiNmxvVWdzbldYVTJkcmJMWmdja1cybE5lUGVn0gF8QVVfeXFMTTZLS210cjA1ZGVUaS1tNVY4MUpmcnJ0U1o0WjFxMUtKRV9JcnJvQ2pvVXdIeUl5Umpna19mT04tSFRzRTR1Z0g1VXd2X3dlaTB5Qm0xMjY2NVRBWmtqU0xFNHRDd3pkV0J2Ukt2dXcwQ2NSUF9SYjBiRlZJYw?oc=5)
-
----
-
-### [季節性インフルエンザにかかった際は、肺炎などの合併症のリスクがあることに注意してください。](https://news.google.com/rss/articles/CBMifEFVX3lxTE50ZU5Gci10cnJ3cVQxMUptRnE4TG00YnRUaUtOc2RJVHYyNVhtWTFSU2x0U3hhVVZkQTVtWnJyeTRuUk5vaVVlLXh5T0pBR3pKZl9KVERpNmRORC01aEo2X18yUW1weVBrdDV6dVZUV1FkZDdERXRRWDJUV08?oc=5)
-
-2026-12-07 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTE50ZU5Gci10cnJ3cVQxMUptRnE4TG00YnRUaUtOc2RJVHYyNVhtWTFSU2x0U3hhVVZkQTVtWnJyeTRuUk5vaVVlLXh5T0pBR3pKZl9KVERpNmRORC01aEo2X18yUW1weVBrdDV6dVZUV1FkZDdERXRRWDJUV08?oc=5)
-
----
-
-### [感染症に負けないカラダとココロ＝日常ケア編　マスク着用など感染対策徹底を｜四国新聞WEB朝刊](https://news.google.com/rss/articles/CBMidkFVX3lxTE50dTUtblpFYi1tVHVsOXlNeW1YZjNmTVhRc3VBMVNZSkktT3ZUZEhkNXZydUJHNWNOQUNUOFJZRnNKd0tDblVOUFhzeERUaGFnSEc0YTVPdHNGOGJzbXpVSjE4TmZSekJ3UVd3bFJWSXNfOVYwWkHSAXxBVV95cUxOa1FKeS1Yb1FuMjFBNzFicjN0cGcwbUI1allSWXJfcHhubGlBVHN6dGQ5NlpjMG9qT1k5OFBsakUycVZ5QnJfWDVmRDVTZWVaN3pWV3pWNWcxLVVreE1vZEhIRUhRRTYwLXFVamh0dDBzczJpME1xZHB1ajBB?oc=5)
-
-2026-12-06 <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [四国新聞](https://news.google.com/rss/articles/CBMidkFVX3lxTE50dTUtblpFYi1tVHVsOXlNeW1YZjNmTVhRc3VBMVNZSkktT3ZUZEhkNXZydUJHNWNOQUNUOFJZRnNKd0tDblVOUFhzeERUaGFnSEc0YTVPdHNGOGJzbXpVSjE4TmZSekJ3UVd3bFJWSXNfOVYwWkHSAXxBVV95cUxOa1FKeS1Yb1FuMjFBNzFicjN0cGcwbUI1allSWXJfcHhubGlBVHN6dGQ5NlpjMG9qT1k5OFBsakUycVZ5QnJfWDVmRDVTZWVaN3pWV3pWNWcxLVVreE1vZEhIRUhRRTYwLXFVamh0dDBzczJpME1xZHB1ajBB?oc=5)
-
----
-
-### [近所の病院は「インフルエンザの予防接種」が“4500円”なのに、ママ友に「ウチの近所は3000円だよ」と聞き驚き！ なぜ“同じワクチン”なのに「1500円も違う」のでしょうか？ 医療機関によって異なる理由](https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwZDBWZFY0WE9ZMTdyREpSQlF1d2kzQ19oTFRpWmlqd19NUVFCYjVZSVpRNklCenFOOVY5b3NRZnd3YUNxRjZGVjBpWDJCZFZERFdBc1pHNW43TzRua2l3?oc=5)
-
-2026-12-06 <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwZDBWZFY0WE9ZMTdyREpSQlF1d2kzQ19oTFRpWmlqd19NUVFCYjVZSVpRNklCenFOOVY5b3NRZnd3YUNxRjZGVjBpWDJCZFZERFdBc1pHNW43TzRua2l3?oc=5)
-
----
-
-### [「ふつうって何？」パーキンソン病と診断され絶望する妻を救った、70歳の夫の言葉 - @DIME アットダイム](https://news.google.com/rss/articles/CBMiREFVX3lxTE4yUl9Pa1NHbmI2YzNwcXNnRXFJWlRZVllIbl9ueHdXa1Qxc0M5WDJwZGpVNHExUTFoVm1BWno5MWJqazYw?oc=5)
-
-2026-12-06 <span class="news-indication-tag">パーキンソン病</span>
-
-<span class="news-basis">対応：「パーキンソン病」→ 既存の適応症</span>
-
-出典: [@DIME アットダイム](https://news.google.com/rss/articles/CBMiREFVX3lxTE4yUl9Pa1NHbmI2YzNwcXNnRXFJWlRZVllIbl9ueHdXa1Qxc0M5WDJwZGpVNHExUTFoVm1BWno5MWJqazYw?oc=5)
-
----
-
-### [全国の高齢者に対し、約1万5000回分のインフルエンザワクチンが無料で接種された。](https://news.google.com/rss/articles/CBMiowFBVV95cUxPc0tyd3Qxam5PLXp3TWkwNFdpMHJuZzhJTjZaUmpnaG9Qb3B2Z3hnVWllMVRTOXl2OFVlZ1dOSHpIVWVZUkxWTnFDemZxenpKbmdDWGVkVkF1allDRDBZYTVtM3NLSzhwUzEzWXhTY2RpMTBneW12VEhkMVB5Y05KS0pEVzhMVmRIZFEwSVJ6TTJWTk9rNk94S2hfblBSa0lwcERz?oc=5)
-
-2026-12-06 <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxPc0tyd3Qxam5PLXp3TWkwNFdpMHJuZzhJTjZaUmpnaG9Qb3B2Z3hnVWllMVRTOXl2OFVlZ1dOSHpIVWVZUkxWTnFDemZxenpKbmdDWGVkVkF1allDRDBZYTVtM3NLSzhwUzEzWXhTY2RpMTBneW12VEhkMVB5Y05KS0pEVzhMVmRIZFEwSVJ6TTJWTk9rNk94S2hfblBSa0lwcERz?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "外耳炎 (otitis externa) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "外耳炎 (otitis externa) に関する健康ニュース。ニュース 1 件、関連医薬品 2 件。"
+description: "外耳炎 (otitis externa) に関する健康ニュース。ニュース 2 件、関連医薬品 2 件。"
 permalink: /news/otitis-externa/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # 外耳炎 (otitis externa) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="外耳炎 (otitis externa) に関するニュースは？">
-<strong>外耳炎 (otitis externa)</strong> には現在 <strong>1 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>外耳炎 (otitis externa)</strong> には現在 <strong>2 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## 関連ニュース（1 件）
+## 関連ニュース（2 件）
+
+### [犬は外耳炎、猫は嘔吐が最多 PS保険の請求172,293件を集計 - Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9WYW1qdVBTX05nNC1zeWZrZy1aR0RJNHBtY2hLLWF0dTJOdkZtWTNESG1pT3VqSFJKVzRZWGlkcU9NN21MTDJN?oc=5)
+
+2026-12-17
+
+出典: [Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9WYW1qdVBTX05nNC1zeWZrZy1aR0RJNHBtY2hLLWF0dTJOdkZtWTNESG1pT3VqSFJKVzRZWGlkcU9NN21MTDJN?oc=5)
+
+---
 
 ### [愛犬・愛猫の傷病を調査、犬は「外耳炎」、猫は「嘔吐」が最多：「PS保険」のペットメディカルサポート株式会社調べ](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SU0hpRHg3Mnk0VW1RX0hacGlZMDlLYTdlUzBzOXQxRHlQM041SzhDQUNMWVNxLVUtM0pFX2kyb1FqbC1lNlc5bVFUMDJIWkRtWlFOazBsdDBOZUoxeGotNVBxdjBoVExy?oc=5)
 
 2026-12-17
 
-出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SU0hpRHg3Mnk0VW1RX0hacGlZMDlLYTdlUzBzOXQxRHlQM041SzhDQUNMWVNxLVUtM0pFX2kyb1FqbC1lNlc5bVFUMDJIWkRtWlFOazBsdDBOZUoxeGotNVBxdjBoVExy?oc=5)
+出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SU0hpRHg3Mnk0VW1RX0hacGlZMDlLYTdlUzBzOXQxRHlQM041SzhDQUNMWVNxLVUtM0pFX2kyb1FqbC1lNlc5bVFUMDJIWkRtWlFOazBsdDBOZUoxeGotNVBxdjBoVExy?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiYkFVX3lxTE55cUtMT1dXX1VuRFI0NlRJTU1Ia0h3aEttWTRGSG1PRkZUOTNUUTB4ci14ZG1IcVl3WGRBRDBrMnBkZU0xYV9YdWhWeEgtdVFOQzAyTzRmWXF4Qm41cnZfc2R3?oc=5)
 
 ---
 

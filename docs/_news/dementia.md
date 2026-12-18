@@ -40,11 +40,27 @@ last_modified_at: 2026-12-18
 
 ---
 
+### [レーザー光でがん兆候を発見する新技術「ＬＡＣ―ＳＹＳ」とは 大腸がんで研究…認知症や感染症などへの応用も](https://news.google.com/rss/articles/CBMiggFBVV95cUxNem1RXzBPRGpDU2YxYUI0SDBRcXdDNTV2UzVvaXFlUVdjUHZHWFVuVHdVRzVad1VHSUdwUmVQNUo4OVBpMVFxQk03MDRCQ1JSMTZXSFVqWG9STzRvTnFFLXhQNnY3SjAzVmNHbi0yNEpLWkk2SXhwZ2RHa01PMnNOMGFn?oc=5)
+
+2026-12-18
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMiggFBVV95cUxNem1RXzBPRGpDU2YxYUI0SDBRcXdDNTV2UzVvaXFlUVdjUHZHWFVuVHdVRzVad1VHSUdwUmVQNUo4OVBpMVFxQk03MDRCQ1JSMTZXSFVqWG9STzRvTnFFLXhQNnY3SjAzVmNHbi0yNEpLWkk2SXhwZ2RHa01PMnNOMGFn?oc=5)
+
+---
+
 ### [【1日7gで認知症リスク28％減】日本を抜いて平均寿命1位になるスペイン人が「日本の30倍」摂っている“若返り食材”とは【医師が解説】（OTONA SALONE）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS2ZiZXFzSEpzS3pPU0cyV0JoUjJTTzRfMHFjU1NHOWJXdE40S19ZTnFzMEg5cEZhc2VRcFJDeS1ESk8zVGR3RmRJYklvOWo3T1BPMWtkWlRhWUZWWUVLdS1kNkhVTG5GZUtQMXVvajVzaUVfb1hXa2llZ3pFMUU2WTV0ZThQUnRi?oc=5)
 
 2026-12-17
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS2ZiZXFzSEpzS3pPU0cyV0JoUjJTTzRfMHFjU1NHOWJXdE40S19ZTnFzMEg5cEZhc2VRcFJDeS1ESk8zVGR3RmRJYklvOWo3T1BPMWtkWlRhWUZWWUVLdS1kNkhVTG5GZUtQMXVvajVzaUVfb1hXa2llZ3pFMUU2WTV0ZThQUnRi?oc=5)
+
+---
+
+### [【1日7gで認知症リスク28％減】日本を抜いて平均寿命1位になるスペイン人が「日本の30倍」摂っている“若返り食材”とは【医師が解説】](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXZ3VZVWdNWDE1bW94SmZ6WXJ0TUM1b3V3MGlDRVg1cWpmdmtJYXUxcEprN1M3UzZOWC1jSnRxcXFJY1RIOEp4YUtmb2FDM1c2QlZCdmZMYTBsZHBaSEFUaHROcTk0NjA?oc=5)
+
+2026-12-17
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXZ3VZVWdNWDE1bW94SmZ6WXJ0TUM1b3V3MGlDRVg1cWpmdmtJYXUxcEprN1M3UzZOWC1jSnRxcXFJY1RIOEp4YUtmb2FDM1c2QlZCdmZMYTBsZHBaSEFUaHROcTk0NjA?oc=5)
 
 ---
 
@@ -413,22 +429,6 @@ last_modified_at: 2026-12-18
 2026-11-28
 
 出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/a45933c3e3efe512df989bc046e6dcb1914e7600?source=rss)
-
----
-
-### [認知症の免許取り消し 早期検査迷わせる要因に 【記者の視点】](https://news.google.com/rss/articles/CBMidEFVX3lxTE9YOW5WQXk3cUl4NUhReFdWc0w3cF9WblVWQUdHMXRBblJDQTJiVnpXQWJWb1F4bDlWUmMzUGE5SGpRRWc4Q2ZmQ3p5Sl9wNVc0eERuU2lYWnF5dTZBUkVvRDJUNi1qSHlPLXZIVkE0UWUzYTZ0?oc=5)
-
-2026-11-26
-
-出典: [世界日報DIGITAL](https://news.google.com/rss/articles/CBMidEFVX3lxTE9YOW5WQXk3cUl4NUhReFdWc0w3cF9WblVWQUdHMXRBblJDQTJiVnpXQWJWb1F4bDlWUmMzUGE5SGpRRWc4Q2ZmQ3p5Sl9wNVc0eERuU2lYWnF5dTZBUkVvRDJUNi1qSHlPLXZIVkE0UWUzYTZ0?oc=5)
-
----
-
-### [孤独が長く続く人ほど認知症のリスクが38%高いと判明](https://news.google.com/rss/articles/CBMiekFVX3lxTE1HLXhvc2VudkxjcXY0eWcwX3lRLVgybjRiQTVaai1ER1NYeE5FbXp0SWRCNlBTcEJUbzg1MmdLVWR6NWNKblpNTGZNT3laWkpxVlgyOHB1dlN1NW1nQ2R4T3Yxa1FZN2V0eVpHTDdWZ1htcW84UXExNkhR0gF_QVVfeXFMTThpcUFCSEV0bVl5UGM5NjUza294alNFTUQyQ3VwQ0tuSzlRMXFiTWYyRmhPaTBCUHFUMGJuNnZ5QUVHVGNCamJLZ1VfdTI2ellFYnlwRF9weFNXMDRaaFZZbzJmMEhEcE5TMDBWNXNTVy05eGx4YXBSQWlSdV9tUQ?oc=5)
-
-2026-11-23
-
-出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiekFVX3lxTE1HLXhvc2VudkxjcXY0eWcwX3lRLVgybjRiQTVaai1ER1NYeE5FbXp0SWRCNlBTcEJUbzg1MmdLVWR6NWNKblpNTGZNT3laWkpxVlgyOHB1dlN1NW1nQ2R4T3Yxa1FZN2V0eVpHTDdWZ1htcW84UXExNkhR0gF_QVVfeXFMTThpcUFCSEV0bVl5UGM5NjUza294alNFTUQyQ3VwQ0tuSzlRMXFiTWYyRmhPaTBCUHFUMGJuNnZ5QUVHVGNCamJLZ1VfdTI2ellFYnlwRF9weFNXMDRaaFZZbzJmMEhEcE5TMDBWNXNTVy05eGx4YXBSQWlSdV9tUQ?oc=5)
 
 ---
 

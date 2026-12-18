@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Salmeterol に関するニュースは？">
-<strong>Salmeterol</strong> には現在 <strong>13 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
+<strong>Salmeterol</strong> には現在 <strong>14 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/salmeterol/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（13 件）
+## 関連ニュース（14 件）
 
 ### [熱はないのにせきが止まらない 冬に増える「せき喘息」に注意 放置で重症化の恐れも - 日テレNEWS NNN](https://news.google.com/rss/articles/CBMigwFBVV95cUxNRmswNnRGeDdVNENPY2dzdHJXTFkyNlVuemE1VUo2YjJRdV9qQlF2d1ZUYVhiZmI4eVl2Zzg5SGlkRkVpcHVNSVVuZ2E1emtwcHVwWHdFLVJvelpRTFBOV1gxOWpEeDhLUGpnTmsxVUlwMWJRTEJEaUJYd2RLUVlDVGN5SQ?oc=5)
 
@@ -64,6 +64,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">対応：「喘息」→ 既存の適応症；「気管支炎」→ 既存の適応症</span>
 
 出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBZQXFmVTRJQmJJUnBVWWZwYmxRc2hxUDFwS0dYcXZnTHJkc2gxOVd4ckFidVZsd2F4MThvd3NaMWViYnZKMnJoQmVvc29ZWUlKd184LXZ4UHBTU2FwVk9qd1pmVXYxOVBsbnFNeVV3?oc=5)
+
+---
+
+### [COPD（慢性閉塞性肺疾患）の早期発見・重症化予防に向けて : ブログ : 改田 勝彦 オフィシャルwebサイト](https://news.google.com/rss/articles/CBMi7wJBVV95cUxPMmNyUWZMMFFpWnNkS2NKb3dmU1hhZDRQUllkQm9UWE9TcHpXd2RLTEwxcHBab1BBalJBT2VoWUZLeHVDV0p5QS1IemZteWE4TEw5YXdSWU45ZDVTckxlSXcxRVpUZENweHIyVXFlVGJXWE1UWUk5MHhRZ3JSeTV0U1JIdWFVV3pKQXZGdmQ0VmZ5eFZNcUlaQmxZWHUtR0h2d3hfQTNUY0M3cllRNXlVaF9jQWlCZ2VmdUk1Y0dDOFpLVXBVc2QzcDd6cFBMZ2RMX2VzYmo0azd1UFB3T09MQ3VOeW5yaHJxM05RWnctYmlRQ2F5UW5DMmRRUWJINFBjTHdSN2dzdlpHbDlnUkpZMkJ0ZHVyaWFGSGNSb0FHUTh5OC11U0g2cDFHano1OEtaMXhtYjNiaWZNeExUM2dEbVMtcWhrUXdjbmRaOHRPRENTU3oyaDZXUm5Wbm9PU05qT25HcUpEX3pNM3lwakRv?oc=5)
+
+2026-12-16 <span class="news-indication-tag">慢性閉塞性肺疾患</span>
+
+<span class="news-basis">対応：「慢性閉塞性肺疾患」→ 既存の適応症</span>
+
+出典: [公明党](https://news.google.com/rss/articles/CBMi7wJBVV95cUxPMmNyUWZMMFFpWnNkS2NKb3dmU1hhZDRQUllkQm9UWE9TcHpXd2RLTEwxcHBab1BBalJBT2VoWUZLeHVDV0p5QS1IemZteWE4TEw5YXdSWU45ZDVTckxlSXcxRVpUZENweHIyVXFlVGJXWE1UWUk5MHhRZ3JSeTV0U1JIdWFVV3pKQXZGdmQ0VmZ5eFZNcUlaQmxZWHUtR0h2d3hfQTNUY0M3cllRNXlVaF9jQWlCZ2VmdUk1Y0dDOFpLVXBVc2QzcDd6cFBMZ2RMX2VzYmo0azd1UFB3T09MQ3VOeW5yaHJxM05RWnctYmlRQ2F5UW5DMmRRUWJINFBjTHdSN2dzdlpHbDlnUkpZMkJ0ZHVyaWFGSGNSb0FHUTh5OC11U0g2cDFHano1OEtaMXhtYjNiaWZNeExUM2dEbVMtcWhrUXdjbmRaOHRPRENTU3oyaDZXUm5Wbm9PU05qT25HcUpEX3pNM3lwakRv?oc=5)
 
 ---
 

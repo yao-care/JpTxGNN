@@ -3,9 +3,9 @@ layout: default
 title: "アナフィラキシーショック (anaphylaxis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "アナフィラキシーショック (anaphylaxis) に関する健康ニュース。ニュース 1 件、関連医薬品 1 件。"
+description: "アナフィラキシーショック (anaphylaxis) に関する健康ニュース。ニュース 2 件、関連医薬品 1 件。"
 permalink: /news/anaphylaxis/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-18
 ---
 
 # アナフィラキシーショック (anaphylaxis) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="アナフィラキシーショック (anaphylaxis) に関するニュースは？">
-<strong>アナフィラキシーショック (anaphylaxis)</strong> には現在 <strong>1 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>アナフィラキシーショック (anaphylaxis)</strong> には現在 <strong>2 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-11
 </ul>
 </div>
 
-## 関連ニュース（1 件）
+## 関連ニュース（2 件）
+
+### [日本の北と南で気温差50℃ 都心は真冬の寒さ 受診数が増加「寒冷じんましん」要注意 放置すると「アナフィラキシーショック」も](https://news.google.com/rss/articles/CBMigAFBVV95cUxQUXpCWHFKdmRER2cxY21fVXpWNHhZQmhONnRFMEYyVndxeTdmVzdKY21ORXZlaDUtVlFZeEMwMWxyQ18xX3pFZF9JNWF6ZlhIVHM0OGQ1VTNkVVhtc2NwbFRQUkZCbUlGdFdLQ3ZUSTUzT2Z4Z1JZbXF4YzR4akFEQw?oc=5)
+
+2026-12-15
+
+出典: [UQライフ](https://news.google.com/rss/articles/CBMigAFBVV95cUxQUXpCWHFKdmRER2cxY21fVXpWNHhZQmhONnRFMEYyVndxeTdmVzdKY21ORXZlaDUtVlFZeEMwMWxyQ18xX3pFZF9JNWF6ZlhIVHM0OGQ1VTNkVVhtc2NwbFRQUkZCbUlGdFdLQ3ZUSTUzT2Z4Z1JZbXF4YzR4akFEQw?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBBU0o3TjVzVGVVaW9hNWhqRHplQk9YNDFRUVI4Ulhlc0tIZVpvTU5aeWN3cURPYWFYRU9lckhDcldFTXBIZmF0SVBjNmY1Zm5LMXBZOVNqYm5BVzlJVUdSdW9iZnRqVzRqWnQ4S21fUmhuaDV0cmVIUjh3RHFKbmc?oc=5)
+
+---
 
 ### [治療のための注射でアナフィラキシーショックに……プロ1年目を終えた女子ゴルファー、「死にかけた」体験を告白](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCNzc0QzRnbFk1c0RCSXZHOXhMTHhoZ3UzSTdoRHRjWVpwMkNGd3hScG54amlpd3cySVZPZmRfNFZjdUg2SmdGWEE0VlZiczRzZkJmWk9zelh6dzNqN25z?oc=5)
 
