@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Pembrolizumab に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/pembrolizumab/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Pembrolizumab 関連ニュース
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-17
 </div>
 
 ## 関連ニュース（50 件）
+
+### [Menarini GroupとRyvu Therapeutics、多数の前治療歴を有する再発・難治性アグレッシブB細胞非ホジキンリンパ腫を対象とした第II相JASPIS-01試験の初期データを2026年米国血液学会年次総会（2026 American Society of Hematology (ASH) Annual Meeting）で発表｜I](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8waktUWGtRbGNJcWJyV2NHVTdOYlZLcF9sWFJUZjZlM1ZZR1ZweXhCSGp0Y3J0X2dXR0pfSTZyWEwweGZETUQ1LUhjV3M0elBJN3Zsa1YzbmRIRFJWS3RZdEpjTmJsSUU?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ホジキンリンパ腫</span>
+
+<span class="news-basis">対応：「ホジキンリンパ腫」→ 既存の適応症</span>
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8waktUWGtRbGNJcWJyV2NHVTdOYlZLcF9sWFJUZjZlM1ZZR1ZweXhCSGp0Y3J0X2dXR0pfSTZyWEwweGZETUQ1LUhjV3M0elBJN3Zsa1YzbmRIRFJWS3RZdEpjTmJsSUU?oc=5)
+
+---
 
 ### [Menarini GroupとRyvu Therapeutics、多数の前治療歴を有する再発・難治性アグレッシブB細胞非ホジキンリンパ腫を対象とした第II相JASPIS-01試験の初期データを2026年米国血液学会年次総会（2026 American Society of Hematology (ASH) Annual Meeting）で発表 M](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mdWRscTMwUTNGVV8tbHJlUllLck1TMmxwUFI4ZUJqUVhkaXRoUWNOLTJBc0ZQcFpSZS11VUpvZXpFY2tHWEk5LTNQOG5MRk45NlVsMlRSZjZ1dw?oc=5)
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「非小細胞肺がん」→ 既存の適応症</span>
 
 出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xVXdyaDhPWFdfcVZfd2VlbC1Vc2I1M0R3SWE5ZGpUbGx1dDA2V0hyS0JTWC1aV195MVMtdEFlSUUwTHU3THotUDhSRDhtZ0IxSXQ4?oc=5)
-
----
-
-### [この30歳の患者は、2年前から癌の兆候があったにもかかわらず、それに気づいていなかった。](https://news.google.com/rss/articles/CBMilgFBVV95cUxOSVE4bnFTV2FSMlhpZFpZaWxUMmRiUWx1V1pXc1VJMXAxZTh5REM5dF9Rc0xpU1pUTFotRlVVa0pjSXMxeVRYNmN6b2FpbjFYQXlUSDdHb1FVdWRlYUN4bGlWYVRudTJmVWFkRlZWYi16NlhhY2ZWeFI3RV9aQTRvSTN5SWl2UXBDLUhKOG1xaGN2NlhSbEE?oc=5)
-
-2026-12-07 <span class="news-indication-tag">癌</span> <span class="news-indication-tag">皮膚がん</span>
-
-<span class="news-basis">対応：「皮膚がん」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxOSVE4bnFTV2FSMlhpZFpZaWxUMmRiUWx1V1pXc1VJMXAxZTh5REM5dF9Rc0xpU1pUTFotRlVVa0pjSXMxeVRYNmN6b2FpbjFYQXlUSDdHb1FVdWRlYUN4bGlWYVRudTJmVWFkRlZWYi16NlhhY2ZWeFI3RV9aQTRvSTN5SWl2UXBDLUhKOG1xaGN2NlhSbEE?oc=5)
 
 ---
 

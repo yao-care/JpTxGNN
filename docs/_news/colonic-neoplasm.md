@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "大腸がん (colonic neoplasm) に関する健康ニュース。ニュース 50 件、関連医薬品 2 件。"
 permalink: /news/colonic-neoplasm/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # 大腸がん (colonic neoplasm) 関連ニュース
@@ -62,6 +62,14 @@ last_modified_at: 2026-12-17
 2026-12-16
 
 出典: [山陽新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTFBLTmFUY2tyWVM3cm9vYVJKanBZbWh0WXRjVnZvN3JLTlVBVHcyUTFveWQwWWpmOTl0SlVnV1NpWWhBZWlJWkJxaXV1dmdXckNyQmRSRkRqQ3RBVllDM042MzRuV1V6ZDlmSXZ1VDdBQQ?oc=5)
+
+---
+
+### [大腸がん手術公表のジャガー横田、プロレス復帰戦で自ら勝利「生き延びました」１０月内視鏡手術で除去ポリープが悪性腫瘍も早期発見で転移なし「運よかった」 (デイリースポーツ)](https://news.google.com/rss/articles/CBMijgFBVV95cUxNZHlmbXVuRWd0dzl0RUhHTU1tb0lnUDRqZmVNTEFObjJoSnhBelVBUFNFVXlkVVdXZjBkaHItTFlJWGZpa2NhczhLaVhoY1NXbGlLZTl0aXBfYUtIcG5ReTNRVEp0VkFpNkd5RGJTVTk3d1V2TEltLVlmcWVYVTZwQUc4RzUzVnh0RDljMU5n?oc=5)
+
+2026-12-16
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNZHlmbXVuRWd0dzl0RUhHTU1tb0lnUDRqZmVNTEFObjJoSnhBelVBUFNFVXlkVVdXZjBkaHItTFlJWGZpa2NhczhLaVhoY1NXbGlLZTl0aXBfYUtIcG5ReTNRVEp0VkFpNkd5RGJTVTk3d1V2TEltLVlmcWVYVTZwQUc4RzUzVnh0RDljMU5n?oc=5) · [デイリースポーツ](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LRnZrbS1DX1RlSFJwdkJYRjVaNEtKYnRjRlNmNERsU3o3M2NCSkJfcjFDdXFJNVItMVBPRjNSVndwVEJ2SnNJM1kySzNaWEtqemJ3Nmw5MGV5WVFYRFJYQ180SUpiX2c?oc=5)
 
 ---
 
@@ -422,14 +430,6 @@ last_modified_at: 2026-12-17
 2026-12-05
 
 出典: [福井新聞社](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FcHROeTM1TVo1MjlRYUpLZHJLcFhlUmkzMUFheksyZm1IM1lBNndLcE1lY2tRc2xkdUVrd0dGdjJnU0ZFczdJZm16TThMdjRIdGZNbEt1MG9aekRCazFfaFh3THlXUQ?oc=5)
-
----
-
-### [32歳で、身近な症状から大腸がんが発見された。](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMG44a2VrZlE4bUgzR3docDNqU2VRNXFidVljaVlCb0xEaEgyZUJsUVRvZmxrT3dsUHlEM0ZMLXYzZExjMzh6RHpKT09lU3psNk9zaHk3OTBHaDhoeGFUdk5GZUF5WmNyNlRqUmJPcHhIVUl0V1FoYnJJOVU5dUhoQlBaRUJ2QjZqSEhVMnlnT0NHRW0xcVZZYXZB?oc=5)
-
-2026-12-04
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMG44a2VrZlE4bUgzR3docDNqU2VRNXFidVljaVlCb0xEaEgyZUJsUVRvZmxrT3dsUHlEM0ZMLXYzZExjMzh6RHpKT09lU3psNk9zaHk3OTBHaDhoeGFUdk5GZUF5WmNyNlRqUmJPcHhIVUl0V1FoYnJJOVU5dUhoQlBaRUJ2QjZqSEhVMnlnT0NHRW0xcVZZYXZB?oc=5)
 
 ---
 

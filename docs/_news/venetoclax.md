@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Venetoclax に関する健康ニュース。予測適応症 6 件。"
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Venetoclax 関連ニュース
@@ -40,6 +40,16 @@ last_modified_at: 2026-12-17
 
 ## 関連ニュース（50 件）
 
+### [血液がんは急速に進行する可能性があるのに、なぜ発見が遅れることが多いのでしょうか？](https://news.google.com/rss/articles/CBMikgFBVV95cUxNNTVxTDJnWTJnOU0yYnZLOXlzbE5tOTQzRExPeDRPZ3FnYk9fQ2R4cjlWMmRoUDhKaWtaZzBGYTQ1SHRwaXc4eV9VbXZmOEZ5QldDSkdXcFpsUFZJamVJbmFULW4zdzdTU2tQTkJYM29NVlh6Z0xIVnBoY1JhdzJjXzBmZHRXZ2RPNXQ4LVB2R2Q3UQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">血液がん</span>
+
+<span class="news-basis">対応：「血液がん」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxNNTVxTDJnWTJnOU0yYnZLOXlzbE5tOTQzRExPeDRPZ3FnYk9fQ2R4cjlWMmRoUDhKaWtaZzBGYTQ1SHRwaXc4eV9VbXZmOEZ5QldDSkdXcFpsUFZJamVJbmFULW4zdzdTU2tQTkJYM29NVlh6Z0xIVnBoY1JhdzJjXzBmZHRXZ2RPNXQ4LVB2R2Q3UQ?oc=5)
+
+---
+
 ### [稲垣来泉＞新海誠監督最新作でヒロイン務める15歳 白血病の娘役で話題 今夏放送の「GTO」では生徒役も（MANTANWEB）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1MTWt5Qk1UX2lHOG9wVi1wN0l2Tlp4WllndHh3cGpzMVFFQmZoSEpLeGd5UExnd2QwR0V0d0VXcHZ2YlQwTVhadVE3OFl5TWM3Wkc4UnRNbzNBcTByamI5bzRTNWluSE8wd2xXeWl0WTdONEpnQzZQZDBiQzhlWm8?oc=5)
 
 2026-12-17 <span class="news-indication-tag">白血病</span>
@@ -47,6 +57,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「白血病」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1MTWt5Qk1UX2lHOG9wVi1wN0l2Tlp4WllndHh3cGpzMVFFQmZoSEpLeGd5UExnd2QwR0V0d0VXcHZ2YlQwTVhadVE3OFl5TWM3Wkc4UnRNbzNBcTByamI5bzRTNWluSE8wd2xXeWl0WTdONEpnQzZQZDBiQzhlWm8?oc=5)
+
+---
+
+### [Menarini GroupとRyvu Therapeutics、多数の前治療歴を有する再発・難治性アグレッシブB細胞非ホジキンリンパ腫を対象とした第II相JASPIS-01試験の初期データを2026年米国血液学会年次総会（2026 American Society of Hematology (ASH) Annual Meeting）で発表｜I](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8waktUWGtRbGNJcWJyV2NHVTdOYlZLcF9sWFJUZjZlM1ZZR1ZweXhCSGp0Y3J0X2dXR0pfSTZyWEwweGZETUQ1LUhjV3M0elBJN3Zsa1YzbmRIRFJWS3RZdEpjTmJsSUU?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ホジキンリンパ腫</span>
+
+<span class="news-basis">対応：「ホジキンリンパ腫」→ 予測適応症「Hodgkins lymphoma」（L5）</span>
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8waktUWGtRbGNJcWJyV2NHVTdOYlZLcF9sWFJUZjZlM1ZZR1ZweXhCSGp0Y3J0X2dXR0pfSTZyWEwweGZETUQ1LUhjV3M0elBJN3Zsa1YzbmRIRFJWS3RZdEpjTmJsSUU?oc=5)
 
 ---
 
@@ -517,26 +537,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「白血病」→ 既存の適応症</span>
 
 出典: [沖縄タイムス社](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qMldPeWNrVzRiYTIxQjJKa2ljbTFmTVR0ZTc0VTF2NGh0aTdBaHprWDRvQllob3FYUDZ4bmFzdERtd0luZndwSmNqbXZHbHUyc3I1MGlyaHR6TFd6dHc?oc=5)
-
----
-
-### [ココリコ遠藤の妻、夫と20年来のゴルフ仲間を追悼 50代で急性骨髄性白血病が判明…3ヶ月で死去「笑ってた顔が今でも残ってます」](https://news.google.com/rss/articles/CBMiXkFVX3lxTE81MzNLbjV4VUFtMXYtQVlZMF8zTXNOOU52SGxpYTE2SVJLUHNJb0NMaldpNFUyUFl0OXMxY2pzc2tWTVpGMkdtX2pCLWZmQldpeXRLSEIwaUt5MnB5cmc?oc=5)
-
-2026-12-07 <span class="news-indication-tag">骨髄性白血病</span>
-
-<span class="news-basis">対応：「骨髄性白血病」→ 既存の適応症</span>
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTE81MzNLbjV4VUFtMXYtQVlZMF8zTXNOOU52SGxpYTE2SVJLUHNJb0NMaldpNFUyUFl0OXMxY2pzc2tWTVpGMkdtX2pCLWZmQldpeXRLSEIwaUt5MnB5cmc?oc=5)
-
----
-
-### [バンコクの有名ホテルのシェフ（38歳）が、ラマ3世橋付近で転落死。白血病の治療薬も発見。](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KOHdBUnJUTEg0dHJ6dDdZWlRPeG9TS0JqQVd1WEo2c0ktX3Nrb3dlRkZOSm1qVE10bm1JTTVSN3VkVDJMWW0xLUNtUm5CVHgxcGZQdg?oc=5)
-
-2026-12-07 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
-
-出典: [タイニュース・クロスボンバー](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KOHdBUnJUTEg0dHJ6dDdZWlRPeG9TS0JqQVd1WEo2c0ktX3Nrb3dlRkZOSm1qVE10bm1JTTVSN3VkVDJMWW0xLUNtUm5CVHgxcGZQdg?oc=5)
 
 ---
 

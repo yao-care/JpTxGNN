@@ -3,9 +3,9 @@ layout: default
 title: "脱毛症 (alopecia) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "脱毛症 (alopecia) に関する健康ニュース。ニュース 3 件、関連医薬品 6 件。"
+description: "脱毛症 (alopecia) に関する健康ニュース。ニュース 4 件、関連医薬品 6 件。"
 permalink: /news/alopecia/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # 脱毛症 (alopecia) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="脱毛症 (alopecia) に関するニュースは？">
-<strong>脱毛症 (alopecia)</strong> には現在 <strong>3 件</strong>の関連ニュースと 6 件の関連医薬品があります。
+<strong>脱毛症 (alopecia)</strong> には現在 <strong>4 件</strong>の関連ニュースと 6 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,15 @@ last_modified_at: 2026-12-15
 </ul>
 </div>
 
-## 関連ニュース（3 件）
+## 関連ニュース（4 件）
+
+### [「スポーツウィッグ®だからできる」ー脱毛症当事者の実体験から生まれたスポーツができる医療用ウィッグを手がける株式会社ハリイの想いー](https://news.google.com/rss/articles/CBMiYkFVX3lxTE45UXlJUThIZEw1YWNNZVpvaFR0U3JWS0FEM3ZLcjJOOTBlRWFVU29iZDJQaVdabVpQX3VZYzB3OGZrNFFZelJKM3h4U0FGdGJ1d0ZSVTREcGF4RktOUVhiNE9R?oc=5)
+
+2026-12-16
+
+出典: [愛媛新聞](https://news.google.com/rss/articles/CBMiYkFVX3lxTE45UXlJUThIZEw1YWNNZVpvaFR0U3JWS0FEM3ZLcjJOOTBlRWFVU29iZDJQaVdabVpQX3VZYzB3OGZrNFFZelJKM3h4U0FGdGJ1d0ZSVTREcGF4RktOUVhiNE9R?oc=5)
+
+---
 
 ### [PLAGUES・深沼元昭、脱毛症公表後の経過を報告「焦らず回復を待ちます」 血液検査を受けるも原因は不明（写真・画像 1/1）](https://news.google.com/rss/articles/CBMiogFBVV95cUxQOVlUQjE4TmtjdXFKMUVxd2F2Y2pYTDJYZWx3OUN0VWZxaGk3MmZrSm5VcXU0OW8yQi0yWU1OTVNnUWRGMDJReVlvdUQxc0QzQTdTQVlqTWhEdVVNQ1RybnZWc0F4aWp0Y25lY0p3RERvdUE2NjZsOWM1eXExXzRNRHVyeHJNOFpGZzR5N2x3bkJKVWh5MjE5b1RLOHk4S0dRQ1E?oc=5)
 

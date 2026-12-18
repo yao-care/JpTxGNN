@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Fluorouracil に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/fluorouracil/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Fluorouracil 関連ニュース
@@ -43,6 +43,26 @@ last_modified_at: 2026-12-17
 </div>
 
 ## 関連ニュース（50 件）
+
+### [乳房切らない乳がん治療例を報告 “マイブレスト、マイチョイス”尊重 江戸川病院](https://news.google.com/rss/articles/CBMiXEFVX3lxTE55RWU4cXY5NkFwZmtkSVZ2aTZDVFVvdmlvUjFkNW5RdU5BWlNuTzY0X0dob1ZtdjJWakZ2NGFWYkJJdGVCUGUzYnk1QnBDaFBXbFFSY1RMdjVJSTlS?oc=5)
+
+2026-12-18 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [株式会社共同通信社](https://news.google.com/rss/articles/CBMiXEFVX3lxTE55RWU4cXY5NkFwZmtkSVZ2aTZDVFVvdmlvUjFkNW5RdU5BWlNuTzY0X0dob1ZtdjJWakZ2NGFWYkJJdGVCUGUzYnk1QnBDaFBXbFFSY1RMdjVJSTlS?oc=5)
+
+---
+
+### [肝臓がんは肝硬変がなくても発症する可能性があります。B型肝炎ウイルスに感染している場合は、決して油断しないでください。](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZjAxOXhzOU9iT0xuSmd1enFHSjhRMi1zNlphUVUxYjdfRGN0N194bzdaZndQYUhvR2ktMEQ4N1FWVXVxMGdYcUVkMUNBcVNPb2VEWGcyX1BWc0R5eDExYS1mVmptSVcxT0ZSVzA2S09rcXRPNFcyU2t5TXJNck5qY29UbzludjdVMUMtaU5ySHJ3ZWN4WXZSSzgweTNuLVE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">肝臓がん</span> <span class="news-indication-tag">B型肝炎</span> <span class="news-indication-tag">肝硬変</span>
+
+<span class="news-basis">対応：「肝臓がん」→ 予測適応症「liver sarcoma」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZjAxOXhzOU9iT0xuSmd1enFHSjhRMi1zNlphUVUxYjdfRGN0N194bzdaZndQYUhvR2ktMEQ4N1FWVXVxMGdYcUVkMUNBcVNPb2VEWGcyX1BWc0R5eDExYS1mVmptSVcxT0ZSVzA2S09rcXRPNFcyU2t5TXJNck5qY29UbzludjdVMUMtaU5ySHJ3ZWN4WXZSSzgweTNuLVE?oc=5)
+
+---
 
 ### [CoBiA｜FGF21を介した細胞競合が肝細胞がんの形成を抑制する - 医学情報・医療情報 UMIN](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FSTNyc3hmMVZWeWFfQmxsZEF6WF9fOHB0Z3hIODJYeldTZTZoVXk2VGM2eGYxQ2tLS2lRWmdJVUpXUy1JcFczdzFOb2piNXNSRW9KVnh2MXh3RkV6REpxOGh3?oc=5)
 
@@ -521,26 +541,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「胃がん」→ 既存の適応症；「乳がん」→ 既存の適応症</span>
 
 出典: [メディカルドック](https://news.google.com/rss/articles/CBMiekFVX3lxTE5hQm5sVkxPMVNlOERleHJ6VDFwenk4WlpycTM4b0FEQm9GaC1PT2pjbURhb0VQRVA1eWl4eHhWd081dVJGQW8td28wTk1UNmM3bF8zcFhpZEw0dENRWGZyaE1RUmpNdUV0eG51anNlSVFPRVNDWEdZODhB?oc=5)
-
----
-
-### [HER2陽性転移乳癌で抗HER2治療を3年以上継続し病勢進行のない患者では治療を中止できる可能性【SABCS 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMGs2X0c2TVpCVVV5cnpobkNsLUVQdkU4NzFsNFZUUnM5Vm5RNVZmMEY1MGViTUJ5Y0loOHdIYUpRVUJsNXMyeTNmcmdyd0RLRkZxZDZUenhRU3BwOXhiRzd0Rms0Q0Z1UDNNU0VQVm1fLVk4aVVLaEd5T0Zvd2pvZ0s1ZjAwZnV4?oc=5)
-
-2026-12-12 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
-
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMGs2X0c2TVpCVVV5cnpobkNsLUVQdkU4NzFsNFZUUnM5Vm5RNVZmMEY1MGViTUJ5Y0loOHdIYUpRVUJsNXMyeTNmcmdyd0RLRkZxZDZUenhRU3BwOXhiRzd0Rms0Q0Z1UDNNU0VQVm1fLVk4aVVLaEd5T0Zvd2pvZ0s1ZjAwZnV4?oc=5)
-
----
-
-### [再発高リスクの局所進行乳癌でも術前化学療法で効果が得られた患者は乳房温存術も選択肢に【SABCS 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdmpxU2UyRjh3eldSN1BNYWNlM2RQS3VvREF0VTA0ajVXNExTSWRsSHQ0dUk3S096dUhpdEVhcDM5QkprVzJ1dENVU3oyanhRRjI4eXJodjctdE5jV0lhNkdESjdwZEZVTXh4cGs1OFpGUkdlOGM0bWFmZFVHa2ZsUU5mVDk4NmF4?oc=5)
-
-2026-12-12 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
-
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdmpxU2UyRjh3eldSN1BNYWNlM2RQS3VvREF0VTA0ajVXNExTSWRsSHQ0dUk3S096dUhpdEVhcDM5QkprVzJ1dENVU3oyanhRRjI4eXJodjctdE5jV0lhNkdESjdwZEZVTXh4cGs1OFpGUkdlOGM0bWFmZFVHa2ZsUU5mVDk4NmF4?oc=5)
 
 ---
 

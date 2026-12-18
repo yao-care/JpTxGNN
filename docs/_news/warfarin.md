@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ワルファリンＫ細粒０．２％「ＮＳ」 に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/warfarin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # ワルファリンＫ細粒０．２％「ＮＳ」 関連ニュース
@@ -40,6 +40,16 @@ last_modified_at: 2026-12-17
 </div>
 
 ## 関連ニュース（50 件）
+
+### [サムスン電子・ギャラクシーウォッチの睡眠時無呼吸検知、病院検査と94％一致](https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3ZkE1X19aNnFGMXE4OVBCRFdqWkl4X3NzaWdIWldBeE54V0dGWFdXVVBrR2tGaUFUSjdYRnowTkprYTRHV0JyeFIwM2JJYXZUbFZwZkxKNzRiVmFn?oc=5)
+
+2026-12-18 <span class="news-indication-tag">心筋梗塞</span>
+
+<span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
+
+出典: [亜州日報](https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3ZkE1X19aNnFGMXE4OVBCRFdqWkl4X3NzaWdIWldBeE54V0dGWFdXVVBrR2tGaUFUSjdYRnowTkprYTRHV0JyeFIwM2JJYXZUbFZwZkxKNzRiVmFn?oc=5)
+
+---
 
 ### [心臓発作や脳卒中が発生する数日前に予測：Before Health IntelligenceのAI技術を評価する「PREDICT-HS」](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MZjRnN3Q1WUNOampzN1Y3VU5vdFZHTHNiWVVPcGhpTEk5b0hsSE1FbUhMOFRTcU9Oa3B2VjliX1hHbGU2UlQ3SFBWQ1gxVVlreF8wUVNR?oc=5)
 
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
 
 出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMihgFBVV95cUxNN2prcUw2UWxfeHBqYWNsVFVYcmFyZVA0NTF0cGl3NzdWYnN2THdHU25pUURBSlRFWUVTaHE3VmtQVVdpRk5rU2pEb1c2NkFfUkhlbGYtQjNaSUNQZ2JFTnVJQjBCcmxVVkNBZXVvZHRyUHJqblU3dEJZNlBmZUlLTDJPdmo2Z9IBggFBVV95cUxORGhpWjBFQTFERFZiSHV4TlhvSk9UX0tDZGYtQTVrQ1hwZmpCU3RKRmR5cFNPQU8zNXhkVmxKZHQxbTJfVXprS0lSQ3ZhUXpvaXNzdEt2SWtWT0kxbVFyTC1iZ1pNdVNfdGtHU3AzRE5ITkc4ZVRnMjF2X3RFWmNyc1p3?oc=5)
-
----
-
-### [今朝、「脳卒中は若者を襲う」と題したパネルディスカッションをライブ配信しました。](https://news.google.com/rss/articles/CBMijAFBVV95cUxPLVpjYTRYazRKcVRObFZLb2pWaE55eWFVZEE3a1ZQX3B2ZEtmUTRLNzROSUFOQXl2RkpfUjdzOGVERTNFc2p0MURSZUg2di1xd3I0VkloOXZNSXl5cDR5X3hlOGVjd3NLZEVvdXV2eDA2ZFhGRWxoZ0ZmWGhvWFYxcUFWdG5JNlBDdUVNUQ?oc=5)
-
-2026-11-20 <span class="news-indication-tag">心臓発作</span>
-
-<span class="news-basis">対応：「心臓発作」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxPLVpjYTRYazRKcVRObFZLb2pWaE55eWFVZEE3a1ZQX3B2ZEtmUTRLNzROSUFOQXl2RkpfUjdzOGVERTNFc2p0MURSZUg2di1xd3I0VkloOXZNSXl5cDR5X3hlOGVjd3NLZEVvdXV2eDA2ZFhGRWxoZ0ZmWGhvWFYxcUFWdG5JNlBDdUVNUQ?oc=5)
 
 ---
 

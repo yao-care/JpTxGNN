@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Bimatoprost に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/bimatoprost/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Bimatoprost 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Bimatoprost に関するニュースは？">
-<strong>Bimatoprost</strong> には現在 <strong>22 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Bimatoprost</strong> には現在 <strong>23 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/bimatoprost/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（22 件）
+## 関連ニュース（23 件）
 
 ### [野菜やナッツをよく食べる人は緑内障が少ない？ - 大紀元 エポックタイムズ](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sUWRpdXRMdVZvY283NXA2NXprNnZ0dFBSTGpxbWRWV0xSenFXbFVidzZkVGlLblJkbk0xVVpWU1NzdGFIZFFBazZvd0VKR1hfTTRIaUU4UUhrc2p6Q0HSAV5BVV95cUxPbFFkaXV0THVWb2NvNzVwNjV6azZ2dHRQUkxqcW1kVldMUnpxV2xVYnc2ZFRpS25SZG5NMVVaVlNTc3RhSGRRQWs2b3dFSkdYX000SGlFOFFIa3NqekNB?oc=5)
 
@@ -61,6 +61,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「緑内障」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE42eFJUR2pDTFpyZ1hUREs2Vk0xQ2g1MkJOZzg4N0ZoR3hXdWgxQ0xGeXFOM1pXMXA3N2dNZzBBem0tRFZJT20wOWlTbDN1OEhIZHZNalMwY0VCOHpYZWtZ?oc=5)
+
+---
+
+### [「スポーツウィッグ®だからできる」ー脱毛症当事者の実体験から生まれたスポーツができる医療用ウィッグを手がける株式会社ハリイの想いー](https://news.google.com/rss/articles/CBMiYkFVX3lxTE45UXlJUThIZEw1YWNNZVpvaFR0U3JWS0FEM3ZLcjJOOTBlRWFVU29iZDJQaVdabVpQX3VZYzB3OGZrNFFZelJKM3h4U0FGdGJ1d0ZSVTREcGF4RktOUVhiNE9R?oc=5)
+
+2026-12-16 <span class="news-indication-tag">脱毛症</span>
+
+<span class="news-basis">対応：「脱毛症」→ 予測適応症「脱毛症 (alopecia)」（L5）</span>
+
+出典: [愛媛新聞](https://news.google.com/rss/articles/CBMiYkFVX3lxTE45UXlJUThIZEw1YWNNZVpvaFR0U3JWS0FEM3ZLcjJOOTBlRWFVU29iZDJQaVdabVpQX3VZYzB3OGZrNFFZelJKM3h4U0FGdGJ1d0ZSVTREcGF4RktOUVhiNE9R?oc=5)
 
 ---
 

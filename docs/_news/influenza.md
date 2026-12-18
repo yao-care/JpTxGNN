@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "インフルエンザ (influenza) に関する健康ニュース。ニュース 50 件、関連医薬品 1 件。"
 permalink: /news/influenza/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # インフルエンザ (influenza) 関連ニュース
@@ -31,6 +31,14 @@ last_modified_at: 2026-12-17
 </div>
 
 ## 関連ニュース（50 件）
+
+### [インフルエンザ「重症化しやすい」のはどんな人？ #エキスパートトピ（石田雅彦） - エキスパート](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd3o0ODJDVEYtV01iajllT09VLWpVWXRoQ3VSYUVUeEljbGN5NGp4TTJpVC1UOGIzQm9ZMzBEYmJrNU9rQ21pNmk2cE52ckVYRG1QQ1ZrQmMxTkFGY0tCckptUVMzUzdXdmRFMmlqdzBENFh3NzJMNEVuX2xRZnJiQmV5aGszZ2Rh?oc=5)
+
+2026-12-18
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd3o0ODJDVEYtV01iajllT09VLWpVWXRoQ3VSYUVUeEljbGN5NGp4TTJpVC1UOGIzQm9ZMzBEYmJrNU9rQ21pNmk2cE52ckVYRG1QQ1ZrQmMxTkFGY0tCckptUVMzUzdXdmRFMmlqdzBENFh3NzJMNEVuX2xRZnJiQmV5aGszZ2Rh?oc=5)
+
+---
 
 ### [インフルエンザA型は、危険な合併症を引き起こす可能性があります。](https://news.google.com/rss/articles/CBMicEFVX3lxTE43dGFTUmhxcjhSNHA1QUFTWXNza1ZDbWJiUFI1TVZ2VUhuc1UxTHNNd0JpQlBsT01VUVNCN3c4M2x6SEI3TjFkTW1MWmpmMmR6MzdLUmpwZ3JNTlpScjNiVkk1alVsTkwyNXYtb1FVVVI?oc=5)
 
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-17
 2026-12-05
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTFB3eHFfeUcwZ3dxVUd5TzZMR1pCUGZYdFhBd2kxblQ5UlhnbUpqTnlJcFpyaEdjbmJob3dISGM0VXBVTjN2OEQyZ2p4SzJ5UmxNdWNMUmlqajFKMXV3WE1VamZ0TWVpTDVSYjB5MnlqNl9SWEQyVTF5RGJnRERQZXc?oc=5)
-
----
-
-### [【２週間、ガムを噛む研究で判明】「よく噛まない」人は不調や免疫低下を起こしやすい！？専門医が教える咀嚼のすごい効果とは](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vcC0tYWF2UVc0cUQ2c0ZsRzl6M2l3WGZhRVNhdkJjT1h4ZjVWMHlSUWFaZ1JLX1lOVVFFYnkxcS1vMXEwUGNManlwZmdwUVhucERHOXR6LVFLX1U3RzFzQ3JtTGI0S00?oc=5)
-
-2026-12-04
-
-出典: [Infoseek](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vcC0tYWF2UVc0cUQ2c0ZsRzl6M2l3WGZhRVNhdkJjT1h4ZjVWMHlSUWFaZ1JLX1lOVVFFYnkxcS1vMXEwUGNManlwZmdwUVhucERHOXR6LVFLX1U3RzFzQ3JtTGI0S00?oc=5)
 
 ---
 

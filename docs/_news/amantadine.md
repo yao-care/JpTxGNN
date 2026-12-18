@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Amantadine に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/amantadine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Amantadine 関連ニュース
@@ -37,6 +37,16 @@ last_modified_at: 2026-12-17
 </div>
 
 ## 関連ニュース（50 件）
+
+### [インフルエンザ「重症化しやすい」のはどんな人？ #エキスパートトピ（石田雅彦） - エキスパート](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd3o0ODJDVEYtV01iajllT09VLWpVWXRoQ3VSYUVUeEljbGN5NGp4TTJpVC1UOGIzQm9ZMzBEYmJrNU9rQ21pNmk2cE52ckVYRG1QQ1ZrQmMxTkFGY0tCckptUVMzUzdXdmRFMmlqdzBENFh3NzJMNEVuX2xRZnJiQmV5aGszZ2Rh?oc=5)
+
+2026-12-18 <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd3o0ODJDVEYtV01iajllT09VLWpVWXRoQ3VSYUVUeEljbGN5NGp4TTJpVC1UOGIzQm9ZMzBEYmJrNU9rQ21pNmk2cE52ckVYRG1QQ1ZrQmMxTkFGY0tCckptUVMzUzdXdmRFMmlqdzBENFh3NzJMNEVuX2xRZnJiQmV5aGszZ2Rh?oc=5)
+
+---
 
 ### [インフルエンザA型は、危険な合併症を引き起こす可能性があります。](https://news.google.com/rss/articles/CBMicEFVX3lxTE43dGFTUmhxcjhSNHA1QUFTWXNza1ZDbWJiUFI1TVZ2VUhuc1UxTHNNd0JpQlBsT01VUVNCN3c4M2x6SEI3TjFkTW1MWmpmMmR6MzdLUmpwZ3JNTlpScjNiVkk1alVsTkwyNXYtb1FVVVI?oc=5)
 
@@ -525,16 +535,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxPc0tyd3Qxam5PLXp3TWkwNFdpMHJuZzhJTjZaUmpnaG9Qb3B2Z3hnVWllMVRTOXl2OFVlZ1dOSHpIVWVZUkxWTnFDemZxenpKbmdDWGVkVkF1allDRDBZYTVtM3NLSzhwUzEzWXhTY2RpMTBneW12VEhkMVB5Y05KS0pEVzhMVmRIZFEwSVJ6TTJWTk9rNk94S2hfblBSa0lwcERz?oc=5)
-
----
-
-### [近所の病院は「インフルエンザの予防接種」が“4500円”なのに、ママ友に「ウチの近所は3000円だよ」と聞き驚き！ なぜ“同じワクチン”なのに「1500円も違う」のでしょうか？ 医療機関によって異なる理由(ファイナンシャルフィールド)](https://news.yahoo.co.jp/articles/8cddf98b62c0e47c6b50f3000c6476305378a601?source=rss)
-
-2026-12-06 <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/8cddf98b62c0e47c6b50f3000c6476305378a601?source=rss)
 
 ---
 

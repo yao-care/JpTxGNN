@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "リウマトレックスカプセル２ｍｇ（選） に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/methotrexate/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # リウマトレックスカプセル２ｍｇ（選） 関連ニュース
@@ -41,6 +41,26 @@ last_modified_at: 2026-12-17
 
 ## 関連ニュース（50 件）
 
+### [血液がんは急速に進行する可能性があるのに、なぜ発見が遅れることが多いのでしょうか？](https://news.google.com/rss/articles/CBMikgFBVV95cUxNNTVxTDJnWTJnOU0yYnZLOXlzbE5tOTQzRExPeDRPZ3FnYk9fQ2R4cjlWMmRoUDhKaWtaZzBGYTQ1SHRwaXc4eV9VbXZmOEZ5QldDSkdXcFpsUFZJamVJbmFULW4zdzdTU2tQTkJYM29NVlh6Z0xIVnBoY1JhdzJjXzBmZHRXZ2RPNXQ4LVB2R2Q3UQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">血液がん</span>
+
+<span class="news-basis">対応：「血液がん」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxNNTVxTDJnWTJnOU0yYnZLOXlzbE5tOTQzRExPeDRPZ3FnYk9fQ2R4cjlWMmRoUDhKaWtaZzBGYTQ1SHRwaXc4eV9VbXZmOEZ5QldDSkdXcFpsUFZJamVJbmFULW4zdzdTU2tQTkJYM29NVlh6Z0xIVnBoY1JhdzJjXzBmZHRXZ2RPNXQ4LVB2R2Q3UQ?oc=5)
+
+---
+
+### [乳房切らない乳がん治療例を報告 “マイブレスト、マイチョイス”尊重 江戸川病院](https://news.google.com/rss/articles/CBMiXEFVX3lxTE55RWU4cXY5NkFwZmtkSVZ2aTZDVFVvdmlvUjFkNW5RdU5BWlNuTzY0X0dob1ZtdjJWakZ2NGFWYkJJdGVCUGUzYnk1QnBDaFBXbFFSY1RMdjVJSTlS?oc=5)
+
+2026-12-18 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [株式会社共同通信社](https://news.google.com/rss/articles/CBMiXEFVX3lxTE55RWU4cXY5NkFwZmtkSVZ2aTZDVFVvdmlvUjFkNW5RdU5BWlNuTzY0X0dob1ZtdjJWakZ2NGFWYkJJdGVCUGUzYnk1QnBDaFBXbFFSY1RMdjVJSTlS?oc=5)
+
+---
+
 ### [稲垣来泉＞新海誠監督最新作でヒロイン務める15歳 白血病の娘役で話題 今夏放送の「GTO」では生徒役も（MANTANWEB）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1MTWt5Qk1UX2lHOG9wVi1wN0l2Tlp4WllndHh3cGpzMVFFQmZoSEpLeGd5UExnd2QwR0V0d0VXcHZ2YlQwTVhadVE3OFl5TWM3Wkc4UnRNbzNBcTByamI5bzRTNWluSE8wd2xXeWl0WTdONEpnQzZQZDBiQzhlWm8?oc=5)
 
 2026-12-17 <span class="news-indication-tag">白血病</span>
@@ -68,6 +88,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBiV1FmNlFGbTB6LUdmY2ZvZUhBRDlqay01R1dRQ1NmYXFuYUprUTk4LWRObFB5Ykc5UUlZMkgyTV9oUnlLZ0VTanpGaDFQdjg5NXZz?oc=5)
+
+---
+
+### [Menarini GroupとRyvu Therapeutics、多数の前治療歴を有する再発・難治性アグレッシブB細胞非ホジキンリンパ腫を対象とした第II相JASPIS-01試験の初期データを2026年米国血液学会年次総会（2026 American Society of Hematology (ASH) Annual Meeting）で発表｜I](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8waktUWGtRbGNJcWJyV2NHVTdOYlZLcF9sWFJUZjZlM1ZZR1ZweXhCSGp0Y3J0X2dXR0pfSTZyWEwweGZETUQ1LUhjV3M0elBJN3Zsa1YzbmRIRFJWS3RZdEpjTmJsSUU?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ホジキンリンパ腫</span>
+
+<span class="news-basis">対応：「ホジキンリンパ腫」→ 予測適応症「Hodgkins lymphoma」（L5）</span>
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8waktUWGtRbGNJcWJyV2NHVTdOYlZLcF9sWFJUZjZlM1ZZR1ZweXhCSGp0Y3J0X2dXR0pfSTZyWEwweGZETUQ1LUhjV3M0elBJN3Zsa1YzbmRIRFJWS3RZdEpjTmJsSUU?oc=5)
 
 ---
 
@@ -391,16 +421,6 @@ last_modified_at: 2026-12-17
 
 ---
 
-### [肝がん、乳がんが多い都道府県は？「がんの県民性」を知る｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Ea3d1VDlKNTgwODlqWlhRb3Rvcm9OcWVGdWVXWk4tdWpCTTBkNTJIQldzbnBoWDZ3UlZnOEFhWmZCU3Nxb0Nvcm5JZ09BbjBUV3hBdEd5dGxpMG93czRV?oc=5)
-
-2026-12-13 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span> <span class="news-indication-tag">肝がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Ea3d1VDlKNTgwODlqWlhRb3Rvcm9OcWVGdWVXWk4tdWpCTTBkNTJIQldzbnBoWDZ3UlZnOEFhWmZCU3Nxb0Nvcm5JZ09BbjBUV3hBdEd5dGxpMG93czRV?oc=5)
-
----
-
 ### [セムブリックスは新規作用機序の慢性骨髄性白血病治療薬／ノバルティス ファーマ｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tdF9nOE4wbUt3bW95YWpWa3J1cFI1TzRZNHVYcnB4b3RxUFRWQTBsdXk2a3I5cGV6R2hSRHQ1Rl94NTFOMk9hSTh2SkxhUjZFTFlmZFNCdmkwSjhjYk9v?oc=5)
 
 2026-12-13 <span class="news-indication-tag">慢性骨髄性白血病</span>
@@ -408,6 +428,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「慢性骨髄性白血病」→ 既存の適応症</span>
 
 出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tdF9nOE4wbUt3bW95YWpWa3J1cFI1TzRZNHVYcnB4b3RxUFRWQTBsdXk2a3I5cGV6R2hSRHQ1Rl94NTFOMk9hSTh2SkxhUjZFTFlmZFNCdmkwSjhjYk9v?oc=5)
+
+---
+
+### [肝がん、乳がんが多い都道府県は？「がんの県民性」を知る｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Ea3d1VDlKNTgwODlqWlhRb3Rvcm9OcWVGdWVXWk4tdWpCTTBkNTJIQldzbnBoWDZ3UlZnOEFhWmZCU3Nxb0Nvcm5JZ09BbjBUV3hBdEd5dGxpMG93czRV?oc=5)
+
+2026-12-13 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span> <span class="news-indication-tag">肝がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Ea3d1VDlKNTgwODlqWlhRb3Rvcm9OcWVGdWVXWk4tdWpCTTBkNTJIQldzbnBoWDZ3UlZnOEFhWmZCU3Nxb0Nvcm5JZ09BbjBUV3hBdEd5dGxpMG93czRV?oc=5)
 
 ---
 
@@ -508,36 +538,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
 
 出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdmpxU2UyRjh3eldSN1BNYWNlM2RQS3VvREF0VTA0ajVXNExTSWRsSHQ0dUk3S096dUhpdEVhcDM5QkprVzJ1dENVU3oyanhRRjI4eXJodjctdE5jV0lhNkdESjdwZEZVTXh4cGs1OFpGUkdlOGM0bWFmZFVHa2ZsUU5mVDk4NmF4?oc=5)
-
----
-
-### [未治療HER2陽性進行乳癌にHER2標的ADCのtrastuzumab rezetecan単剤および併用療法は標準治療と比較してPFSを有意に延長【SABCS 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPR2UxRjcwckxkc3pPYUhpRTliZnl5YVZvLUhWUzNZOW1CU1FiWVBiV0pZaUl5UW1qeWp3U3AtM005UkpFYkg1MWgyRU0ySEJLeFlPNXhIb2VTckNjaWpyWncybFRXZlhIcmx0SDU3NklPaWJuUjJoTHBZSkZQWnhmODBqX3VNRVpO?oc=5)
-
-2026-12-12 <span class="news-drug-tag">Trastuzumab</span> <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
-
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPR2UxRjcwckxkc3pPYUhpRTliZnl5YVZvLUhWUzNZOW1CU1FiWVBiV0pZaUl5UW1qeWp3U3AtM005UkpFYkg1MWgyRU0ySEJLeFlPNXhIb2VTckNjaWpyWncybFRXZlhIcmx0SDU3NklPaWJuUjJoTHBZSkZQWnhmODBqX3VNRVpO?oc=5)
-
----
-
-### [ER陽性HER2陰性進行乳癌の1次治療で経口SERDカミゼストラントとパルボシクリブ併用はアナストロゾールとパルボシクリブ併用と比べPFSは数値上改善したが有意差は認めず【SABCS 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSktIcFJsR0tXalBjd0ZVSWFaRUNuTms4QTc4VEkwUjM1QzRFdzdDY0ItLXJNSTk5RERZamVuTUJzU1ltSmpoMXhfMlRzNFBobDJRNjV3U0FmQ0d5d1pkVWIwanR1cFBabUtMRlljY2JtNUswV1ZTTTdrX1VOWnZ5MGVQWG1lYm8z?oc=5)
-
-2026-12-12 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
-
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSktIcFJsR0tXalBjd0ZVSWFaRUNuTms4QTc4VEkwUjM1QzRFdzdDY0ItLXJNSTk5RERZamVuTUJzU1ltSmpoMXhfMlRzNFBobDJRNjV3U0FmQ0d5d1pkVWIwanR1cFBabUtMRlljY2JtNUswV1ZTTTdrX1VOWnZ5MGVQWG1lYm8z?oc=5)
-
----
-
-### [内分泌療法既治療のER陽性ESR1変異陽性進行乳癌でSERDのイムルネストラントは医師選択内分泌療法よりOS中央値が11カ月長いも有意差は示せず【SABCS 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVEEtZDRIcmZrU0JBeDhMd1FueURObHVTSHR0UnZJRXdndkw1M1JkS1VVN1lpc0tvTS1TOTNIR0NSdF96R0IwWElLV1o3Z0dqLW1jZVlCeFkxS1dBcmlRZzRxN2xvNTVQWUFlZE9sODVfbU0wOVZhV3hvVDlfM1ZocldnSlNzaWZx?oc=5)
-
-2026-12-12 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
-
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVEEtZDRIcmZrU0JBeDhMd1FueURObHVTSHR0UnZJRXdndkw1M1JkS1VVN1lpc0tvTS1TOTNIR0NSdF96R0IwWElLV1o3Z0dqLW1jZVlCeFkxS1dBcmlRZzRxN2xvNTVQWUFlZE9sODVfbU0wOVZhV3hvVDlfM1ZocldnSlNzaWZx?oc=5)
 
 ---
 

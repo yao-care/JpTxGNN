@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Lenalidomide に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/lenalidomide/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Lenalidomide 関連ニュース
@@ -38,6 +38,36 @@ last_modified_at: 2026-12-17
 
 ## 関連ニュース（50 件）
 
+### [凍結するなら“若いうち”って本当？ 社会的卵子凍結、国のモデル事業開始に際して知っておきたいこと(Medical Note)](https://news.yahoo.co.jp/articles/e757c22e839de7e41bd8aa196543ab54234cb123?source=rss)
+
+2026-12-18 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/e757c22e839de7e41bd8aa196543ab54234cb123?source=rss)
+
+---
+
+### [血液がんは急速に進行する可能性があるのに、なぜ発見が遅れることが多いのでしょうか？](https://news.google.com/rss/articles/CBMikgFBVV95cUxNNTVxTDJnWTJnOU0yYnZLOXlzbE5tOTQzRExPeDRPZ3FnYk9fQ2R4cjlWMmRoUDhKaWtaZzBGYTQ1SHRwaXc4eV9VbXZmOEZ5QldDSkdXcFpsUFZJamVJbmFULW4zdzdTU2tQTkJYM29NVlh6Z0xIVnBoY1JhdzJjXzBmZHRXZ2RPNXQ4LVB2R2Q3UQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">血液がん</span>
+
+<span class="news-basis">対応：「血液がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxNNTVxTDJnWTJnOU0yYnZLOXlzbE5tOTQzRExPeDRPZ3FnYk9fQ2R4cjlWMmRoUDhKaWtaZzBGYTQ1SHRwaXc4eV9VbXZmOEZ5QldDSkdXcFpsUFZJamVJbmFULW4zdzdTU2tQTkJYM29NVlh6Z0xIVnBoY1JhdzJjXzBmZHRXZ2RPNXQ4LVB2R2Q3UQ?oc=5)
+
+---
+
+### [第341回 がん患者の食事相談、医師はどう答えるべき？｜連載企画｜CareNet.com](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xeTVkVWlydF8tY3NsRHZ1OFJONUs1SXN3SVRJaDZBYk44N3p1Y1p2b1pTbHFQa2lrTlhGVktkVENYVUk0dW82NHV6ZncyX0RMb2lr?oc=5)
+
+2026-12-18 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xeTVkVWlydF8tY3NsRHZ1OFJONUs1SXN3SVRJaDZBYk44N3p1Y1p2b1pTbHFQa2lrTlhGVktkVENYVUk0dW82NHV6ZncyX0RMb2lr?oc=5)
+
+---
+
 ### [【闘病】32歳『甲状腺がん』の絶望から再起…2児の父が「命の授業」を届ける理由(メディカルドック)](https://news.yahoo.co.jp/articles/e23bb223aa162ea82323df9cc2d7dd0d4701c983?source=rss)
 
 2026-12-17 <span class="news-indication-tag">がん</span>
@@ -45,6 +75,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/e23bb223aa162ea82323df9cc2d7dd0d4701c983?source=rss)
+
+---
+
+### [20歳の男性が、数日間胸の痛みに悩まされた後、稀な悪性腫瘍を発見した。](https://news.google.com/rss/articles/CBMingFBVV95cUxONVNvLU9VRUY2RzR6blNQek1LWFBGaGdqRERZRWczYWFRbXVEMFpfRG5xN01pNnVoWnBzMXZiVFl2bEZMb0hvR2Qwa19xamZ4XzNTeVR0Z2N4MVZKQ1dGMmV3SzdJa3ZkUHlxREt1YWpLWVJMTHB1WDZjQnd2M3RuUFZGQzZNRnNwZl84Y3J3VUFpazg3RVZIQkhEU21tdw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">悪性腫瘍</span>
+
+<span class="news-basis">対応：「悪性腫瘍」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxONVNvLU9VRUY2RzR6blNQek1LWFBGaGdqRERZRWczYWFRbXVEMFpfRG5xN01pNnVoWnBzMXZiVFl2bEZMb0hvR2Qwa19xamZ4XzNTeVR0Z2N4MVZKQ1dGMmV3SzdJa3ZkUHlxREt1YWpLWVJMTHB1WDZjQnd2M3RuUFZGQzZNRnNwZl84Y3J3VUFpazg3RVZIQkhEU21tdw?oc=5)
 
 ---
 
@@ -115,6 +155,46 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
 
 出典: [日経Gooday](https://news.google.com/rss/articles/CBMijAFBVV95cUxPMUxsbmlKSXFobURTamdIM3duMlN3b1VEYTVUeXhRMXFyblBRSERVQnY4WU1nOEkzdEZINjVTQ0hXQkpkcko1T2kxSFJtNnQxb3lUN0V1cDBWSWY1aHVjbm02Ynh4bVdPOEJKRktsVi1odDM2NThQZ3I4MzNtdkNzQjdHOTVHNi03WjdlTg?oc=5)
+
+---
+
+### [ジャガー横田65歳 大腸の悪性腫瘍公表後の復帰戦で勝利 (2026年12月16日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE93QzRLdS1RN2JGdzdHWkF4bndNekZGM0dZcFBweWh1cHl3eGs2Y01UWm1IWDloeTNUUVdWcmxtX2tZNnJOaVJCVmpmbGlTbXJrWHJpbnE3OTJ0WXV2bnc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">悪性腫瘍</span>
+
+<span class="news-basis">対応：「悪性腫瘍」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE93QzRLdS1RN2JGdzdHWkF4bndNekZGM0dZcFBweWh1cHl3eGs2Y01UWm1IWDloeTNUUVdWcmxtX2tZNnJOaVJCVmpmbGlTbXJrWHJpbnE3OTJ0WXV2bnc?oc=5)
+
+---
+
+### [【画像】ジャガー横田65歳 大腸の悪性腫瘍公表後の復帰戦で勝利](https://news.google.com/rss/articles/CBMifEFVX3lxTE1QTlFDTkVaaDNsczFRQzlVTTE3aXRJejBydU5pZWNjR1NEMEpIbER3QVpyNVIxbWFJQTBjUXVDdUJwNW9Zbndjb1plazFreVhTRW80cVBqUHdJMkJYQklWMnhTbm53NnZQUGk0MmxZaVdnYTE5M2xoaWRYR1E?oc=5)
+
+2026-12-16 <span class="news-indication-tag">悪性腫瘍</span>
+
+<span class="news-basis">対応：「悪性腫瘍」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE1QTlFDTkVaaDNsczFRQzlVTTE3aXRJejBydU5pZWNjR1NEMEpIbER3QVpyNVIxbWFJQTBjUXVDdUJwNW9Zbndjb1plazFreVhTRW80cVBqUHdJMkJYQklWMnhTbm53NnZQUGk0MmxZaVdnYTE5M2xoaWRYR1E?oc=5)
+
+---
+
+### [大腸がん手術公表のジャガー横田、プロレス復帰戦で自ら勝利「生き延びました」１０月内視鏡手術で除去ポリープが悪性腫瘍も早期発見で転移なし「運よかった」 (デイリースポーツ)](https://news.google.com/rss/articles/CBMijgFBVV95cUxNZHlmbXVuRWd0dzl0RUhHTU1tb0lnUDRqZmVNTEFObjJoSnhBelVBUFNFVXlkVVdXZjBkaHItTFlJWGZpa2NhczhLaVhoY1NXbGlLZTl0aXBfYUtIcG5ReTNRVEp0VkFpNkd5RGJTVTk3d1V2TEltLVlmcWVYVTZwQUc4RzUzVnh0RDljMU5n?oc=5)
+
+2026-12-16 <span class="news-indication-tag">悪性腫瘍</span> <span class="news-indication-tag">大腸がん</span>
+
+<span class="news-basis">対応：「悪性腫瘍」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNZHlmbXVuRWd0dzl0RUhHTU1tb0lnUDRqZmVNTEFObjJoSnhBelVBUFNFVXlkVVdXZjBkaHItTFlJWGZpa2NhczhLaVhoY1NXbGlLZTl0aXBfYUtIcG5ReTNRVEp0VkFpNkd5RGJTVTk3d1V2TEltLVlmcWVYVTZwQUc4RzUzVnh0RDljMU5n?oc=5) · [デイリースポーツ](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LRnZrbS1DX1RlSFJwdkJYRjVaNEtKYnRjRlNmNERsU3o3M2NCSkJfcjFDdXFJNVItMVBPRjNSVndwVEJ2SnNJM1kySzNaWEtqemJ3Nmw5MGV5WVFYRFJYQ180SUpiX2c?oc=5)
+
+---
+
+### [【プロレス】ジャガー横田復帰に夫の木下博勝医師「すぐ進行がんとわかりましたけど、意外に早期だった」](https://news.google.com/rss/articles/CBMilAFBVV95cUxOamN3Ul8yaHQtaGRHMDlONVNLNlNvQnVnQXFxTGxWNE50SncxRy13RlloOGdiV2RCN2dZTTdNQlpYeFFJelo1SDFCdFhmcUFPcmhVVDBZZ0VON2NTZTh2VGNOdzQ1Sks3Rk1rdmFDM3MtSU9nMDBrQlNwb3lxZ210Y0tmRVhaN2wyVHJRZVRXV0xZWFFN?oc=5)
+
+2026-12-16 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [サンスポ](https://news.google.com/rss/articles/CBMilAFBVV95cUxOamN3Ul8yaHQtaGRHMDlONVNLNlNvQnVnQXFxTGxWNE50SncxRy13RlloOGdiV2RCN2dZTTdNQlpYeFFJelo1SDFCdFhmcUFPcmhVVDBZZ0VON2NTZTh2VGNOdzQ1Sks3Rk1rdmFDM3MtSU9nMDBrQlNwb3lxZ210Y0tmRVhaN2wyVHJRZVRXV0xZWFFN?oc=5)
 
 ---
 
@@ -455,86 +535,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「腫瘍」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ3ZEZHVYbi1VbVd5ZklzZ2pHMWJlUTYzTWpVSEJYcnVYZ0F5SU9xaW8zS3g4ZXNWSHlMaFp5TXhUbVVFVUh5NXJFX2Zqb2w4WlQzbDdqVG1yYkpSazNEZGpzVlByWFNjRkJWcWUtYUJ5aFpwVTV3Sm95aldDTXdJWGlpTkJKZnlVUW4zVFZfYw?oc=5)
-
----
-
-### [元BD戦士・バン仲村、4cmの腫瘍発見で「悪性リンパ腫の疑い」報告 主治医から診断「流石に落ち込んだ､､､」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wRTRCRFhFMVRUOEpWTWRBanhHUW5ZTS0yWVJaVWpkLVM2alRNckZBSlhMVWdTY2V0bFU1OXVvc2N4SGdraERRWXlxS1F1YVhCZkFZ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">腫瘍</span> <span class="news-indication-tag">悪性リンパ腫</span>
-
-<span class="news-basis">対応：「腫瘍」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [ENCOUNT](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wRTRCRFhFMVRUOEpWTWRBanhHUW5ZTS0yWVJaVWpkLVM2alRNckZBSlhMVWdTY2V0bFU1OXVvc2N4SGdraERRWXlxS1F1YVhCZkFZ?oc=5) · [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNQ0pCOFZWOWZzMnd3LU9mbFAtcF9vZEdOWGY4bHl2NGJpeUdSYXRhcExHVTJVYnZhV3VqUmlwaGZxbEx0OVdIY0VFNEdhSFNCd2l2MFRTazc2Z2dNM1Rv?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9oOXhndUVZREwwaDlZSm9XOHItYXNGT3pObkkwYy1hbFZIeWVnNVBPNTFqZUxobFYxbDlvV2twZW1OYlJ1cnFOVDA4eFc1RXhqVE1Yb1BGakcwaXYxU0ZjeUprT0trQi0wU1EwOEo2bmFFeUJXTmtmdXBDVjFkRVE?oc=5)
-
----
-
-### [バン仲村氏、悪性リンパ腫の疑いと診断「腫瘍は1番大きな場所で4cmほど」（写真・画像 1/1）](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQmRyeGVPd2JNSnlHNDNycmZwVmhXWnd1M0xjMmdnalg4NzB1dUxKek93eWtJTUMyUDk1VGlOVm9XUzF4WERhQVFDSGh3dG1aX0NYd3k4ZVZ5MW1pWkJZMURZZmZtbW5yZ1N1R19JUG9kUG85TGYxdWpvbXkxRk5TMExPTmJ0bUhBUkI4TE03Z1NLM3dZMXNteDdQQnNubVo0?oc=5)
-
-2026-12-14 <span class="news-indication-tag">腫瘍</span> <span class="news-indication-tag">悪性リンパ腫</span>
-
-<span class="news-basis">対応：「腫瘍」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [サンスポ](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQmRyeGVPd2JNSnlHNDNycmZwVmhXWnd1M0xjMmdnalg4NzB1dUxKek93eWtJTUMyUDk1VGlOVm9XUzF4WERhQVFDSGh3dG1aX0NYd3k4ZVZ5MW1pWkJZMURZZmZtbW5yZ1N1R19JUG9kUG85TGYxdWpvbXkxRk5TMExPTmJ0bUhBUkI4TE03Z1NLM3dZMXNteDdQQnNubVo0?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMipAFBVV95cUxONmVodnczdWZfV1J2Tk9hY2ktdTJDdGV2Y1dZQ2tWREJxQW9pcE9Lcmd1ZHNtUlZzc2s5R0tkUVRRSXVSUkNESFlqUC03eS1zY2tia3R0VEhiRWpfblVTRmFwTXAtQnF3OEhkY0xmUG9xSFJFZWNqYlJDd2lTVmFfSHMxUG1nMEtVZVo3MFY5aDJlbFFDNS1RM2RKSENBM2FGTy1TONIBqgFBVV95cUxNWWNkZldPQmowRFlQUThTSTJFWHBpSHpkOFlUcFJleTVxamQ0ODVWUHpoVUgxZUZBUzAtSHpIS0xROUpkNHdFV3N1Z1hUc2I5RGJTc1ZqajRXSHRYQzhaSm5wUlNmZFVreUprQ2wyVW91MjBjZ0p1YTRrU0IweEZOQ0VqaHEtM2VXbHJvcTZkcndqbHVOdDZqak9pZ1RXMnAyNUFoTEZ0T3Q0Zw?oc=5)
-
----
-
-### [バン仲村氏 悪性リンパ腫の疑いを公表 腫瘍は最大４センチ「流石に落ち込んだ」 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTFBFQTFva1k3VU4xSkNLS2NqdHAwc0dhdHNMNW1uOUk2ZkRsWW1ub2FnRW52QWpHYnAxM25oRWkwMXhVLTJFTklJX1RGdndHY01yUHU2NHcyQUNzWUVHaFRoSTQzb0o5aWdiUHMxeGtR?oc=5)
-
-2026-12-14 <span class="news-indication-tag">腫瘍</span> <span class="news-indication-tag">悪性リンパ腫</span>
-
-<span class="news-basis">対応：「腫瘍」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTFBFQTFva1k3VU4xSkNLS2NqdHAwc0dhdHNMNW1uOUk2ZkRsWW1ub2FnRW52QWpHYnAxM25oRWkwMXhVLTJFTklJX1RGdndHY01yUHU2NHcyQUNzWUVHaFRoSTQzb0o5aWdiUHMxeGtR?oc=5) · [Infoseek](https://news.google.com/rss/articles/CBMidEFVX3lxTE9VV0xPUW5qSExKYkxUT3BhbXlaRFpBVHNPNlhHZ1hOMl8xMXhQdkhMbFRMNjVLRTdFeFFxalk2dkdGbWYyd3kyUWtpS19rcHV5d0NLaFNsVTU0S2NLbUtsZDNFcE9BOVFfamhEQjR4a1JJbno00gF0QVVfeXFMT1VXTE9RbmpITEpiTFRPcGFteVpEWkFUc082WEdnWE4yXzExeFB2SExsVEw2NUtFN0V4UXFqWTZ2R0ZtZjJ3eTJRa2lLX2twdXl3Q0toU2xVNTRLY0ttS2xkM0VwT0E5UV9qaERCNHhrUkluejQ?oc=5)
-
----
-
-### [開発中の抗がん剤エンゾメニブとヌビセルチブ P1/2試験最新データでも好結果 住友ファーマ](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPLTdjcWN5ZlVLRGhfUG5rbnRaYzd5SHBfb2lzUkZoUVNBS2NvRWs4VXU1TVFBdlYxcHpGYUVMcmtYSDNQX0tVQUdDYUwtSW51Y21aRWRvRFlrNk1INnRXclNtY1pyX2EtQUNFS1VZcFhTeG9GemZhTUNoVlZ6bElXajBuWk9oWEE4V1h2SEtIN19YZVByTDdlRkcxTlBEOXNIc2hacmxLa1FSY1lQVk0tQnd5bW03dWtibmN5dDNOUGl1dzVMX3RTTU1vaG14MURQbW5iTWNteUNPVjdXcTRmOS1Udnc5eTdkXzU5T0E4QmtEX1JtX1lTRS1FNnhuRGxpYk5OQzJFLUY1R0FRZFFPMkFiVzlTcWhWVFA4TlREUF9sclI1RWt5ZzFTbnRNRi1NVlBJSkNSY2stLUNlZ0c0RVBKVlhWOExmejFDeHJ1MFZmOXJxYU1sS2IwbVE?oc=5)
-
-2026-12-14 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [医薬通信社](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPLTdjcWN5ZlVLRGhfUG5rbnRaYzd5SHBfb2lzUkZoUVNBS2NvRWs4VXU1TVFBdlYxcHpGYUVMcmtYSDNQX0tVQUdDYUwtSW51Y21aRWRvRFlrNk1INnRXclNtY1pyX2EtQUNFS1VZcFhTeG9GemZhTUNoVlZ6bElXajBuWk9oWEE4V1h2SEtIN19YZVByTDdlRkcxTlBEOXNIc2hacmxLa1FSY1lQVk0tQnd5bW03dWtibmN5dDNOUGl1dzVMX3RTTU1vaG14MURQbW5iTWNteUNPVjdXcTRmOS1Udnc5eTdkXzU5T0E4QmtEX1JtX1lTRS1FNnhuRGxpYk5OQzJFLUY1R0FRZFFPMkFiVzlTcWhWVFA4TlREUF9sclI1RWt5ZzFTbnRNRi1NVlBJSkNSY2stLUNlZ0c0RVBKVlhWOExmejFDeHJ1MFZmOXJxYU1sS2IwbVE?oc=5)
-
----
-
-### [募集終了＞筋層非浸潤性膀胱がん（NMIBC）の治療に関する患者さんの考え方をお伺いするインタビュー](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HY3daMW16OFgyYlN6cHJrS1BSWExHLVlmcjE1YWZ0VzhtRjNQRFlJbDByTjJoaG50ak9yNER0RWQ2TXVRdWNIaWItV0NiSTRZQkhV?oc=5)
-
-2026-12-14 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">膀胱がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HY3daMW16OFgyYlN6cHJrS1BSWExHLVlmcjE1YWZ0VzhtRjNQRFlJbDByTjJoaG50ak9yNER0RWQ2TXVRdWNIaWItV0NiSTRZQkhV?oc=5)
-
----
-
-### [未治療で高腫瘍量の濾胞性リンパ腫にリツキシマブとエプコリタマブの固定期間投与は高いCMR率を達成【ASH 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaGNHZTZGa1JKWjRad3lKbzJEb095ZVN5ZEZyRnpVaHZicFlLLXNFRE9iRmZBZGt3VTBxMzhCRTZMSG1lTm14UHF1V1h4YUFpRVNzM2U0YVc5ZmtyUS02eXFUVXhFOWNrZ21jTWtReWh0OVJFd20wQi1QWXJKcUhHYWgtZnlYOU5l?oc=5)
-
-2026-12-14 <span class="news-indication-tag">腫瘍</span> <span class="news-indication-tag">濾胞性リンパ腫</span>
-
-<span class="news-basis">対応：「腫瘍」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaGNHZTZGa1JKWjRad3lKbzJEb095ZVN5ZEZyRnpVaHZicFlLLXNFRE9iRmZBZGt3VTBxMzhCRTZMSG1lTm14UHF1V1h4YUFpRVNzM2U0YVc5ZmtyUS02eXFUVXhFOWNrZ21jTWtReWh0OVJFd20wQi1QWXJKcUhHYWgtZnlYOU5l?oc=5)
-
----
-
-### [カルナバイオが切り返し急、急性骨髄性白血病対象の新薬治験で投与開始と発表 (2026年12月14日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zb0k5ZXF1TnFVYVBOczVfMmlMMWNvZ1NQOXZ3WjdBZ3FWRldPckEyeVk4aHVjbXFPbVZzWW0yVHE3TGFsczVWUVRlZVBDTklPTW5uZDhJNmFka3ctdHc?oc=5)
-
-2026-12-14 <span class="news-indication-tag">骨髄性白血病</span>
-
-<span class="news-basis">対応：「骨髄性白血病」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zb0k5ZXF1TnFVYVBOczVfMmlMMWNvZ1NQOXZ3WjdBZ3FWRldPckEyeVk4aHVjbXFPbVZzWW0yVHE3TGFsczVWUVRlZVBDTklPTW5uZDhJNmFka3ctdHc?oc=5) · [株探](https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xcGoyOXp0eGlKX0M4eVhwM215QTNfLUtXMFIza3ZhTlFOdEJrdDdLeW50SmpkYlhjU2pCS2taWTBIX1JKMk1VbkZzRmpPM2lNbFE?oc=5)
-
----
-
-### [LigaChem Biosciences、Pfizer「Mylotarg」の毒性限界を超える次世代白血病ADCの前臨床結果を初公開 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE93Q0pPQV9sY0E0blp0dHpyekxPNE9EX2xuZ1haT2lGc3l0WlFXblItbnB2dlUzOHNBRkNnOEFkem1xejFiOExYQ2Vpc0FJU3hGaGl6QUQ3UURxTG9yendaaHpIcWhnUndPMTdlOUVQRVotdUVl?oc=5)
-
-2026-12-14 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE93Q0pPQV9sY0E0blp0dHpyekxPNE9EX2xuZ1haT2lGc3l0WlFXblItbnB2dlUzOHNBRkNnOEFkem1xejFiOExYQ2Vpc0FJU3hGaGl6QUQ3UURxTG9yendaaHpIcWhnUndPMTdlOUVQRVotdUVl?oc=5)
 
 ---
 

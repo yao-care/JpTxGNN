@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "心臓発作 (myocardial infarction) 関連ニュース"
+title: "心筋梗塞 (myocardial infarction) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "心臓発作 (myocardial infarction) に関する健康ニュース。ニュース 18 件、関連医薬品 3 件。"
+description: "心筋梗塞 (myocardial infarction) に関する健康ニュース。ニュース 19 件、関連医薬品 3 件。"
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
-# 心臓発作 (myocardial infarction) 関連ニュース
+# 心筋梗塞 (myocardial infarction) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="心臓発作 (myocardial infarction) に関するニュースは？">
-<strong>心臓発作 (myocardial infarction)</strong> には現在 <strong>18 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<p class="key-answer" data-question="心筋梗塞 (myocardial infarction) に関するニュースは？">
+<strong>心筋梗塞 (myocardial infarction)</strong> には現在 <strong>19 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「心臓発作」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「心筋梗塞」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## 関連ニュース（18 件）
+## 関連ニュース（19 件）
+
+### [サムスン電子・ギャラクシーウォッチの睡眠時無呼吸検知、病院検査と94％一致](https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3ZkE1X19aNnFGMXE4OVBCRFdqWkl4X3NzaWdIWldBeE54V0dGWFdXVVBrR2tGaUFUSjdYRnowTkprYTRHV0JyeFIwM2JJYXZUbFZwZkxKNzRiVmFn?oc=5)
+
+2026-12-18
+
+出典: [亜州日報](https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3ZkE1X19aNnFGMXE4OVBCRFdqWkl4X3NzaWdIWldBeE54V0dGWFdXVVBrR2tGaUFUSjdYRnowTkprYTRHV0JyeFIwM2JJYXZUbFZwZkxKNzRiVmFn?oc=5)
+
+---
 
 ### [心臓発作や脳卒中が発生する数日前に予測：Before Health IntelligenceのAI技術を評価する「PREDICT-HS」](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MZjRnN3Q1WUNOampzN1Y3VU5vdFZHTHNiWVVPcGhpTEk5b0hsSE1FbUhMOFRTcU9Oa3B2VjliX1hHbGU2UlQ3SFBWQ1gxVVlreF8wUVNR?oc=5)
 

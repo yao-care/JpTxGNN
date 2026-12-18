@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Gemcitabine に関する健康ニュース。予測適応症 8 件。"
 permalink: /news/gemcitabine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Gemcitabine 関連ニュース
@@ -41,6 +41,16 @@ last_modified_at: 2026-12-17
 </div>
 
 ## 関連ニュース（50 件）
+
+### [乳房切らない乳がん治療例を報告 “マイブレスト、マイチョイス”尊重 江戸川病院](https://news.google.com/rss/articles/CBMiXEFVX3lxTE55RWU4cXY5NkFwZmtkSVZ2aTZDVFVvdmlvUjFkNW5RdU5BWlNuTzY0X0dob1ZtdjJWakZ2NGFWYkJJdGVCUGUzYnk1QnBDaFBXbFFSY1RMdjVJSTlS?oc=5)
+
+2026-12-18 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [株式会社共同通信社](https://news.google.com/rss/articles/CBMiXEFVX3lxTE55RWU4cXY5NkFwZmtkSVZ2aTZDVFVvdmlvUjFkNW5RdU5BWlNuTzY0X0dob1ZtdjJWakZ2NGFWYkJJdGVCUGUzYnk1QnBDaFBXbFFSY1RMdjVJSTlS?oc=5)
+
+---
 
 ### [大腸がんの初期症状を見逃さないで！ 英国医師が警告する「5つの危険な兆候」。早期対応が運命を分ける（MEN’S CLUB）](https://news.google.com/rss/articles/CBMif0FVX3lxTFBwUTJGSThoOGJEMDQzSExPN3BZeWFKQ1l1STA5VjJIUGRNR2NsVmxrME5NdS0yUGJtZV9hejRBR3ZPaHJlcXJEV2EwNnZLeE1ZVDd6YjhSSVJ6YW9EU2xyckRoRG9UNGlRWkpueS13Sm1RbjRyUFRtWFQwZ1pBM28?oc=5)
 
@@ -99,6 +109,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「結腸がん」→ 予測適応症「直腸粘液腺癌 (rectum mucinous adenocarcinoma)」（L5）、予測適応症「colon mucinous adenocarcinoma」（L5）</span>
 
 出典: [山陽新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTFBLTmFUY2tyWVM3cm9vYVJKanBZbWh0WXRjVnZvN3JLTlVBVHcyUTFveWQwWWpmOTl0SlVnV1NpWWhBZWlJWkJxaXV1dmdXckNyQmRSRkRqQ3RBVllDM042MzRuV1V6ZDlmSXZ1VDdBQQ?oc=5)
+
+---
+
+### [大腸がん手術公表のジャガー横田、プロレス復帰戦で自ら勝利「生き延びました」１０月内視鏡手術で除去ポリープが悪性腫瘍も早期発見で転移なし「運よかった」 (デイリースポーツ)](https://news.google.com/rss/articles/CBMijgFBVV95cUxNZHlmbXVuRWd0dzl0RUhHTU1tb0lnUDRqZmVNTEFObjJoSnhBelVBUFNFVXlkVVdXZjBkaHItTFlJWGZpa2NhczhLaVhoY1NXbGlLZTl0aXBfYUtIcG5ReTNRVEp0VkFpNkd5RGJTVTk3d1V2TEltLVlmcWVYVTZwQUc4RzUzVnh0RDljMU5n?oc=5)
+
+2026-12-16 <span class="news-indication-tag">悪性腫瘍</span> <span class="news-indication-tag">大腸がん</span>
+
+<span class="news-basis">対応：「大腸がん」→ 予測適応症「直腸粘液腺癌 (rectum mucinous adenocarcinoma)」（L5）、予測適応症「colon mucinous adenocarcinoma」（L5）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNZHlmbXVuRWd0dzl0RUhHTU1tb0lnUDRqZmVNTEFObjJoSnhBelVBUFNFVXlkVVdXZjBkaHItTFlJWGZpa2NhczhLaVhoY1NXbGlLZTl0aXBfYUtIcG5ReTNRVEp0VkFpNkd5RGJTVTk3d1V2TEltLVlmcWVYVTZwQUc4RzUzVnh0RDljMU5n?oc=5) · [デイリースポーツ](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LRnZrbS1DX1RlSFJwdkJYRjVaNEtKYnRjRlNmNERsU3o3M2NCSkJfcjFDdXFJNVItMVBPRjNSVndwVEJ2SnNJM1kySzNaWEtqemJ3Nmw5MGV5WVFYRFJYQ180SUpiX2c?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VTVZWSFJuRTZrcnZsWXBHX1V5TEZuMndlZW1jSVB1RFFvOHdHQXhCckR1d1Iyb1VESkdfaXlSdENBbFJUeVowdFctMXZlVzdKak1wbExaWFBRY1BSZVdF?oc=5) · [Infoseek](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZVlNVbFNGQ2lZd2lETVlxc3ZLa05vQXg5ajI1YTFEWkhHLU1DTlNCb0poVmZJSWx3SHp5VzVQbExpQkZvc3BnZ0Fhd0NRT01DMWhxbm96Rk1vSzh2X19v0gFkQVVfeXFMTWxOMjZxQzRDNE90NER6M2dBczJtbE5oVW8tSm9meWxkSkd3bEwtR2NHWHRxLWZ6UHc1M3o1ekxFanpCbjdLdnpCTlhHUkg1bHFtdTY5T0dzY1pUVU50LTVVeGVYeQ?oc=5) · [UQライフ](https://news.google.com/rss/articles/CBMigAFBVV95cUxORHlLbmZxMDdFV1FwbnJBbVhvVURHTkFXYWUxRzFvTW9HQTJVUzNTTnRuQlVLNURLbXdDcmxPQWpWS0xKMGFCUE9SZHpSS3hIdDF2NU1VMXNGWk1leFlwN0pER1VONm4wOUZ4YjJtMmNpRDFzd1d3emZUanBaSU5nOA?oc=5)
-
----
-
-### [プレスリリース：その一歩が、いのちと毎日を守る。大腸がん検診の大切さを発信（PR TIMES）](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfQ3RQaDlEV2JCYnJNZndkUkxLRWNYa0xPV0RSVE1SOVJwWkJfTWZIU1ZHTnoyX3NXek4wcC1qVC00dExtQThCTVQ3aE5jZW9zX2VyMkpJSnZjM0lsRl9hRlUyYUN4akdr?oc=5)
-
-2026-12-12 <span class="news-indication-tag">大腸がん</span>
-
-<span class="news-basis">対応：「大腸がん」→ 予測適応症「直腸粘液腺癌 (rectum mucinous adenocarcinoma)」（L5）、予測適応症「colon mucinous adenocarcinoma」（L5）</span>
-
-出典: [毎日新聞](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfQ3RQaDlEV2JCYnJNZndkUkxLRWNYa0xPV0RSVE1SOVJwWkJfTWZIU1ZHTnoyX3NXek4wcC1qVC00dExtQThCTVQ3aE5jZW9zX2VyMkpJSnZjM0lsRl9hRlUyYUN4akdr?oc=5)
-
----
-
-### [【闘病】37歳『乳がん』全摘出の悲痛。5年続くホルモン治療への不安と職場の無理解](https://news.google.com/rss/articles/CBMidkFVX3lxTE01aUhaU05kRUJCMXJKU3BKaFRDaFVjVmRlQmRydUlIdzhTLU5yM2VFSmJUQ3oyaFFqUDRaS0JCSUVOOU5DT2hjYjFOWHBIUkhraEFydklwTXIyNXpaNWE3WGU3dlJGbWhvSTIzbVEyc1pXSjJiVUE?oc=5)
-
-2026-12-12 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [メディカルドック](https://news.google.com/rss/articles/CBMidkFVX3lxTE01aUhaU05kRUJCMXJKU3BKaFRDaFVjVmRlQmRydUlIdzhTLU5yM2VFSmJUQ3oyaFFqUDRaS0JCSUVOOU5DT2hjYjFOWHBIUkhraEFydklwTXIyNXpaNWE3WGU3dlJGbWhvSTIzbVEyc1pXSjJiVUE?oc=5)
 
 ---
 

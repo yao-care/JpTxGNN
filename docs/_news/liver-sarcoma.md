@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "肝細胞がん (liver sarcoma) 関連ニュース"
+title: "肝臓がん (liver sarcoma) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "肝細胞がん (liver sarcoma) に関する健康ニュース。ニュース 22 件、関連医薬品 1 件。"
+description: "肝臓がん (liver sarcoma) に関する健康ニュース。ニュース 23 件、関連医薬品 1 件。"
 permalink: /news/liver-sarcoma/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
-# 肝細胞がん (liver sarcoma) 関連ニュース
+# 肝臓がん (liver sarcoma) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="肝細胞がん (liver sarcoma) に関するニュースは？">
-<strong>肝細胞がん (liver sarcoma)</strong> には現在 <strong>22 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<p class="key-answer" data-question="肝臓がん (liver sarcoma) に関するニュースは？">
+<strong>肝臓がん (liver sarcoma)</strong> には現在 <strong>23 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「肝細胞がん」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「肝臓がん」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## 関連ニュース（22 件）
+## 関連ニュース（23 件）
+
+### [肝臓がんは肝硬変がなくても発症する可能性があります。B型肝炎ウイルスに感染している場合は、決して油断しないでください。](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZjAxOXhzOU9iT0xuSmd1enFHSjhRMi1zNlphUVUxYjdfRGN0N194bzdaZndQYUhvR2ktMEQ4N1FWVXVxMGdYcUVkMUNBcVNPb2VEWGcyX1BWc0R5eDExYS1mVmptSVcxT0ZSVzA2S09rcXRPNFcyU2t5TXJNck5qY29UbzludjdVMUMtaU5ySHJ3ZWN4WXZSSzgweTNuLVE?oc=5)
+
+2026-12-18
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZjAxOXhzOU9iT0xuSmd1enFHSjhRMi1zNlphUVUxYjdfRGN0N194bzdaZndQYUhvR2ktMEQ4N1FWVXVxMGdYcUVkMUNBcVNPb2VEWGcyX1BWc0R5eDExYS1mVmptSVcxT0ZSVzA2S09rcXRPNFcyU2t5TXJNck5qY29UbzludjdVMUMtaU5ySHJ3ZWN4WXZSSzgweTNuLVE?oc=5)
+
+---
 
 ### [CoBiA｜FGF21を介した細胞競合が肝細胞がんの形成を抑制する - 医学情報・医療情報 UMIN](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FSTNyc3hmMVZWeWFfQmxsZEF6WF9fOHB0Z3hIODJYeldTZTZoVXk2VGM2eGYxQ2tLS2lRWmdJVUpXUy1JcFczdzFOb2piNXNSRW9KVnh2MXh3RkV6REpxOGh3?oc=5)
 

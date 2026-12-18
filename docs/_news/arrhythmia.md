@@ -3,9 +3,9 @@ layout: default
 title: "動悸 (arrhythmia) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "動悸 (arrhythmia) に関する健康ニュース。ニュース 4 件、関連医薬品 7 件。"
+description: "動悸 (arrhythmia) に関する健康ニュース。ニュース 5 件、関連医薬品 7 件。"
 permalink: /news/arrhythmia/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # 動悸 (arrhythmia) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="動悸 (arrhythmia) に関するニュースは？">
-<strong>動悸 (arrhythmia)</strong> には現在 <strong>4 件</strong>の関連ニュースと 7 件の関連医薬品があります。
+<strong>動悸 (arrhythmia)</strong> には現在 <strong>5 件</strong>の関連ニュースと 7 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## 関連ニュース（4 件）
+## 関連ニュース（5 件）
 
 ### [急性の症状を緩和する「郄門」は胸の痛みや動悸、鼻血や吐血にも用いるツボ(家庭画報.com)](https://news.yahoo.co.jp/articles/be8c55677fc90cffa00d5c89e78d2826d709bd7a?source=rss)
 
@@ -51,6 +51,14 @@ last_modified_at: 2026-12-17
 2026-12-12
 
 出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMidkFVX3lxTE9iZm51OVRtQXE0eFBiMTJxVVRITkhqbHRfWkx2UE5yVDJza1hOQjhvd1lIa0U1aWlaRl93RndLRnBVSS11VllybmI1bU95VlhpNE1HRGEzM2ZES2RLbGMwLWt0eHlyV1BMeE1pSXpyNzY0XzdxNkE?oc=5)
+
+---
+
+### [「動悸がする」→慌てて買った“薬”を開けたら……　まさかの中身に「動悸が止まらない」「ガチャガチャから出てきた？」（1/3） | ライフスタイル ねとらぼ](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aYk9NZGtSSHhrSGVNRHZyODBidjg0VWlLaVBlTHd0a0xkeTB3cUpVTHBzd1R6RlgxczdoYkpKRE9ldXNXelZWX0tCV2RHa1JnWkxocUMxUXlHQ21MR2fSAWNBVV95cUxQdHZKek9lSlZXbXdxNzZuR2s2ZXl4T2RGV0paMFFSX2M2b0dCS1RkNmhzakZHd2RxeGgwS2ZvRGxpdGlhRnBHUVp3eVRQZGNCMnJWc2F3NEVGRGR6c29qaExpQWs?oc=5)
+
+2026-12-12
+
+出典: [ねとらぼ](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aYk9NZGtSSHhrSGVNRHZyODBidjg0VWlLaVBlTHd0a0xkeTB3cUpVTHBzd1R6RlgxczdoYkpKRE9ldXNXelZWX0tCV2RHa1JnWkxocUMxUXlHQ21MR2fSAWNBVV95cUxQdHZKek9lSlZXbXdxNzZuR2s2ZXl4T2RGV0paMFFSX2M2b0dCS1RkNmhzakZHd2RxeGgwS2ZvRGxpdGlhRnBHUVp3eVRQZGNCMnJWc2F3NEVGRGR6c29qaExpQWs?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "認知症 (dementia) に関する健康ニュース。ニュース 50 件、関連医薬品 1 件。"
 permalink: /news/dementia/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # 認知症 (dementia) 関連ニュース
@@ -31,6 +31,22 @@ last_modified_at: 2026-12-17
 </div>
 
 ## 関連ニュース（50 件）
+
+### [グループホームか特養か？気になる介護施設の入居費用は月額いくらか。義父母ともに入居して約1年(婦人公論.jp)](https://news.yahoo.co.jp/articles/cb3180ba26196806b18970ecf3bf79a59fba9305?source=rss)
+
+2026-12-18
+
+出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/cb3180ba26196806b18970ecf3bf79a59fba9305?source=rss)
+
+---
+
+### [【1日7gで認知症リスク28％減】日本を抜いて平均寿命1位になるスペイン人が「日本の30倍」摂っている“若返り食材”とは【医師が解説】（OTONA SALONE）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS2ZiZXFzSEpzS3pPU0cyV0JoUjJTTzRfMHFjU1NHOWJXdE40S19ZTnFzMEg5cEZhc2VRcFJDeS1ESk8zVGR3RmRJYklvOWo3T1BPMWtkWlRhWUZWWUVLdS1kNkhVTG5GZUtQMXVvajVzaUVfb1hXa2llZ3pFMUU2WTV0ZThQUnRi?oc=5)
+
+2026-12-17
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS2ZiZXFzSEpzS3pPU0cyV0JoUjJTTzRfMHFjU1NHOWJXdE40S19ZTnFzMEg5cEZhc2VRcFJDeS1ESk8zVGR3RmRJYklvOWo3T1BPMWtkWlRhWUZWWUVLdS1kNkhVTG5GZUtQMXVvajVzaUVfb1hXa2llZ3pFMUU2WTV0ZThQUnRi?oc=5)
+
+---
 
 ### [「見えにくさの放置」が認知症リスクにも―人工知能(AI)と遠隔診療が変える10年後の眼科医療(メディカルドック)](https://news.yahoo.co.jp/articles/e2d82d55b54b39887be0a58cf30df7ddad7cf45e?source=rss)
 
@@ -413,22 +429,6 @@ last_modified_at: 2026-12-17
 2026-11-23
 
 出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiekFVX3lxTE1HLXhvc2VudkxjcXY0eWcwX3lRLVgybjRiQTVaai1ER1NYeE5FbXp0SWRCNlBTcEJUbzg1MmdLVWR6NWNKblpNTGZNT3laWkpxVlgyOHB1dlN1NW1nQ2R4T3Yxa1FZN2V0eVpHTDdWZ1htcW84UXExNkhR0gF_QVVfeXFMTThpcUFCSEV0bVl5UGM5NjUza294alNFTUQyQ3VwQ0tuSzlRMXFiTWYyRmhPaTBCUHFUMGJuNnZ5QUVHVGNCamJLZ1VfdTI2ellFYnlwRF9weFNXMDRaaFZZbzJmMEhEcE5TMDBWNXNTVy05eGx4YXBSQWlSdV9tUQ?oc=5)
-
----
-
-### [【新刊案内】認知症にはスイッチがある。 専門医がやさしく解説する人生100年時代の脳活習慣『認知症スイッチの切り方』が11月20日発売！ | 投資信託最新情報](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5nVURBcjdzZDZ4WENsVER4R0hnUFJlM3g4aHBBaXlhUGI3YjBpenFWLVZPUzVqV0ZxeHdzcVlTYTBjNmZDNEw1SVhGZ0VpbHBrZHB3MkVYZFFFcm1R?oc=5)
-
-2026-11-21
-
-出典: [社長のための経済ニュース](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5nVURBcjdzZDZ4WENsVER4R0hnUFJlM3g4aHBBaXlhUGI3YjBpenFWLVZPUzVqV0ZxeHdzcVlTYTBjNmZDNEw1SVhGZ0VpbHBrZHB3MkVYZFFFcm1R?oc=5)
-
----
-
-### [【新刊案内】認知症にはスイッチがある。 専門医がやさしく解説する人生100年時代の脳活習慣『認知症スイッチの切り方』が11月20日発売！](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vYl9fdTRUMHc1Z0QtVHh6UnpkZmNqVUFOc3FFQkVZOWFnN2dDcDY2VjlIT0JlZEY4emM0U2trZV9BejdwLXZlWjQzb1JkUTJqMkRLdlliMFNGOU0?oc=5)
-
-2026-11-21
-
-出典: [valuepress](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vYl9fdTRUMHc1Z0QtVHh6UnpkZmNqVUFOc3FFQkVZOWFnN2dDcDY2VjlIT0JlZEY4emM0U2trZV9BejdwLXZlWjQzb1JkUTJqMkRLdlliMFNGOU0?oc=5)
 
 ---
 

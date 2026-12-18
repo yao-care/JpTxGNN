@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Amiodarone に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/amiodarone/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Amiodarone 関連ニュース
@@ -190,6 +190,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「動悸」→ 既存の適応症</span>
 
 出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMidkFVX3lxTE9iZm51OVRtQXE0eFBiMTJxVVRITkhqbHRfWkx2UE5yVDJza1hOQjhvd1lIa0U1aWlaRl93RndLRnBVSS11VllybmI1bU95VlhpNE1HRGEzM2ZES2RLbGMwLWt0eHlyV1BMeE1pSXpyNzY0XzdxNkE?oc=5)
+
+---
+
+### [「動悸がする」→慌てて買った“薬”を開けたら……　まさかの中身に「動悸が止まらない」「ガチャガチャから出てきた？」（1/3） | ライフスタイル ねとらぼ](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aYk9NZGtSSHhrSGVNRHZyODBidjg0VWlLaVBlTHd0a0xkeTB3cUpVTHBzd1R6RlgxczdoYkpKRE9ldXNXelZWX0tCV2RHa1JnWkxocUMxUXlHQ21MR2fSAWNBVV95cUxQdHZKek9lSlZXbXdxNzZuR2s2ZXl4T2RGV0paMFFSX2M2b0dCS1RkNmhzakZHd2RxeGgwS2ZvRGxpdGlhRnBHUVp3eVRQZGNCMnJWc2F3NEVGRGR6c29qaExpQWs?oc=5)
+
+2026-12-12 <span class="news-indication-tag">動悸</span>
+
+<span class="news-basis">対応：「動悸」→ 既存の適応症</span>
+
+出典: [ねとらぼ](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aYk9NZGtSSHhrSGVNRHZyODBidjg0VWlLaVBlTHd0a0xkeTB3cUpVTHBzd1R6RlgxczdoYkpKRE9ldXNXelZWX0tCV2RHa1JnWkxocUMxUXlHQ21MR2fSAWNBVV95cUxQdHZKek9lSlZXbXdxNzZuR2s2ZXl4T2RGV0paMFFSX2M2b0dCS1RkNmhzakZHd2RxeGgwS2ZvRGxpdGlhRnBHUVp3eVRQZGNCMnJWc2F3NEVGRGR6c29qaExpQWs?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「関節リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EaXZ1Y2Y1X2dzeUpPREpXRWkzTGlCckpySXYxeHRfUl9QOVdaQ0RMaGVnUFNBQjYxRzctRHRHRUpoSXJKQlBTc3pQX3o0ZTNhS3RTN25VQkJVYlFTQ1Jz?oc=5)
-
----
-
-### [［俳優 石倉三郎さん］痛風（１）劣等感の塊だった頃](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQkIxMDk5MHRMQ0NiS1RLQVhOWnFpUmhoT0szbl81aXBvOFNjbWV3WmhjUTJKS0RhRDJaTHdXTE5aeWVIeGpmV281SmxSSW5Za3IwVFQyZ3Q1ZDBwT1pyRVRZQ3pvWkxWZ3dLdEUyT0JLbi0yanBCaDBPSmpad1ktTGhqTEpOWUpv?oc=5)
-
-2026-12-03 <span class="news-indication-tag">痛風</span>
-
-<span class="news-basis">対応：「痛風」→ 予測適応症「痛風 (gout)」（L5）</span>
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQkIxMDk5MHRMQ0NiS1RLQVhOWnFpUmhoT0szbl81aXBvOFNjbWV3WmhjUTJKS0RhRDJaTHdXTE5aeWVIeGpmV281SmxSSW5Za3IwVFQyZ3Q1ZDBwT1pyRVRZQ3pvWkxWZ3dLdEUyT0JLbi0yanBCaDBPSmpad1ktTGhqTEpOWUpv?oc=5)
 
 ---
 

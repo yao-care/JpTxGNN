@@ -357,7 +357,7 @@
     {
       "url": "/news/arrhythmia/",
       "title": "動悸 (arrhythmia) 関連ニュース",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/trichotillomania/",
@@ -467,8 +467,8 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "白血病 (myeloid leukemia) 関連ニュース",
-      "count": 43
+      "title": "血液がん (myeloid leukemia) 関連ニュース",
+      "count": 44
     }
   ],
   "/drugs/aprepitant/": [
@@ -770,7 +770,7 @@
     {
       "url": "/news/bimatoprost/",
       "title": "Bimatoprost 関連ニュース",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/glaucoma/",
@@ -780,7 +780,7 @@
     {
       "url": "/news/alopecia/",
       "title": "脱毛症 (alopecia) 関連ニュース",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/biperiden/": [
@@ -1020,7 +1020,7 @@
     {
       "url": "/news/candesartan/",
       "title": "Candesartan 関連ニュース",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/hypertension/",
@@ -1028,13 +1028,13 @@
       "count": 15
     },
     {
-      "url": "/news/pulmonary-hypertension/",
-      "title": "肺高血圧症 (pulmonary hypertension) 関連ニュース",
-      "count": 3
-    },
-    {
       "url": "/news/alopecia/",
       "title": "脱毛症 (alopecia) 関連ニュース",
+      "count": 4
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "肺高血圧症 (pulmonary hypertension) 関連ニュース",
       "count": 3
     },
     {
@@ -1154,13 +1154,13 @@
       "count": 50
     },
     {
-      "url": "/news/colonic-neoplasm/",
-      "title": "大腸がん (colonic neoplasm) 関連ニュース",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳がん (female breast carcinoma) 関連ニュース",
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳がん (female breast carcinoma) 関連ニュース",
+      "url": "/news/colonic-neoplasm/",
+      "title": "大腸がん (colonic neoplasm) 関連ニュース",
       "count": 50
     },
     {
@@ -1174,13 +1174,13 @@
       "count": 13
     },
     {
-      "url": "/news/cervical-cancer/",
-      "title": "子宮頸がん (cervical cancer) 関連ニュース",
-      "count": 11
-    },
-    {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
       "title": "B細胞リンパ腫 (primary cutaneous B-cell lymphoma) 関連ニュース",
+      "count": 10
+    },
+    {
+      "url": "/news/cervical-cancer/",
+      "title": "子宮頸がん (cervical cancer) 関連ニュース",
       "count": 10
     },
     {
@@ -2027,12 +2027,12 @@
     {
       "url": "/news/disopyramide/",
       "title": "Disopyramide 関連ニュース",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/arrhythmia/",
       "title": "動悸 (arrhythmia) 関連ニュース",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/trichotillomania/",
@@ -2125,7 +2125,7 @@
     {
       "url": "/news/dorzolamide/",
       "title": "Dorzolamide 関連ニュース",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/glaucoma/",
@@ -2140,7 +2140,7 @@
     {
       "url": "/news/alopecia/",
       "title": "脱毛症 (alopecia) 関連ニュース",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/doxorubicin/": [
@@ -2161,8 +2161,8 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "白血病 (myeloid leukemia) 関連ニュース",
-      "count": 43
+      "title": "血液がん (myeloid leukemia) 関連ニュース",
+      "count": 44
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -2363,12 +2363,12 @@
     {
       "url": "/news/entecavir/",
       "title": "Entecavir 関連ニュース",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/hepatitis-b/",
       "title": "B型肝炎 (hepatitis B) 関連ニュース",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/feline-acquired-immunodeficiency-syndrome/",
@@ -2423,8 +2423,8 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "白血病 (myeloid leukemia) 関連ニュース",
-      "count": 43
+      "title": "血液がん (myeloid leukemia) 関連ニュース",
+      "count": 44
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -2594,8 +2594,8 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "白血病 (myeloid leukemia) 関連ニュース",
-      "count": 43
+      "title": "血液がん (myeloid leukemia) 関連ニュース",
+      "count": 44
     },
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
@@ -2849,12 +2849,12 @@
     {
       "url": "/news/flecainide/",
       "title": "Flecainide 関連ニュース",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/arrhythmia/",
       "title": "動悸 (arrhythmia) 関連ニュース",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/atrial-fibrillation/",
@@ -2885,8 +2885,8 @@
     },
     {
       "url": "/news/liver-sarcoma/",
-      "title": "肝細胞がん (liver sarcoma) 関連ニュース",
-      "count": 22
+      "title": "肝臓がん (liver sarcoma) 関連ニュース",
+      "count": 23
     },
     {
       "url": "/news/non-small-cell-lung-carcinoma/",
@@ -2894,13 +2894,13 @@
       "count": 13
     },
     {
-      "url": "/news/cervical-cancer/",
-      "title": "子宮頸がん (cervical cancer) 関連ニュース",
-      "count": 11
-    },
-    {
       "url": "/news/gastric-cancer/",
       "title": "胃がん (gastric cancer) 関連ニュース",
+      "count": 10
+    },
+    {
+      "url": "/news/cervical-cancer/",
+      "title": "子宮頸がん (cervical cancer) 関連ニュース",
       "count": 10
     },
     {
@@ -3031,13 +3031,13 @@
       "count": 50
     },
     {
-      "url": "/news/colonic-neoplasm/",
-      "title": "大腸がん (colonic neoplasm) 関連ニュース",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳がん (female breast carcinoma) 関連ニュース",
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳がん (female breast carcinoma) 関連ニュース",
+      "url": "/news/colonic-neoplasm/",
+      "title": "大腸がん (colonic neoplasm) 関連ニュース",
       "count": 50
     },
     {
@@ -3331,52 +3331,52 @@
     {
       "url": "/news/imatinib/",
       "title": "グリベック錠１００ｍｇ（選） 関連ニュース",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/imatinib/",
       "title": "グリベック錠１００ｍｇ（選） 関連ニュース",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/imatinib/",
       "title": "グリベック錠１００ｍｇ（選） 関連ニュース",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/imatinib/",
       "title": "グリベック錠１００ｍｇ（選） 関連ニュース",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/imatinib/",
       "title": "グリベック錠１００ｍｇ（選） 関連ニュース",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/imatinib/",
       "title": "グリベック錠１００ｍｇ（選） 関連ニュース",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/imatinib/",
       "title": "グリベック錠１００ｍｇ（選） 関連ニュース",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/imatinib/",
       "title": "グリベック錠１００ｍｇ（選） 関連ニュース",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/imatinib/",
       "title": "グリベック錠１００ｍｇ（選） 関連ニュース",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/imatinib/",
       "title": "グリベック錠１００ｍｇ（選） 関連ニュース",
-      "count": 47
+      "count": 48
     }
   ],
   "/drugs/imipenem/": [
@@ -3558,17 +3558,17 @@
     {
       "url": "/news/lamivudine/",
       "title": "エプジコム配合錠（選） 関連ニュース",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/lamivudine/",
       "title": "エプジコム配合錠（選） 関連ニュース",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/lamivudine/",
       "title": "エプジコム配合錠（選） 関連ニュース",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/hiv-infection/",
@@ -3578,7 +3578,7 @@
     {
       "url": "/news/hepatitis-b/",
       "title": "B型肝炎 (hepatitis B) 関連ニュース",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/feline-acquired-immunodeficiency-syndrome/",
@@ -3767,8 +3767,8 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "白血病 (myeloid leukemia) 関連ニュース",
-      "count": 43
+      "title": "血液がん (myeloid leukemia) 関連ニュース",
+      "count": 44
     }
   ],
   "/drugs/lenvatinib/": [
@@ -4226,6 +4226,11 @@
       "count": 6
     },
     {
+      "url": "/news/lyme-disease/",
+      "title": "ライム病 (lyme disease) 関連ニュース",
+      "count": 1
+    },
+    {
       "url": "/news/paratyphoid-fever/",
       "title": "パラチフス (paratyphoid fever) 関連ニュース",
       "count": 1
@@ -4420,52 +4425,52 @@
     {
       "url": "/news/metoprolol/",
       "title": "ロプレソール錠４０ｍｇ（選） 関連ニュース",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/metoprolol/",
       "title": "ロプレソール錠４０ｍｇ（選） 関連ニュース",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/metoprolol/",
       "title": "ロプレソール錠４０ｍｇ（選） 関連ニュース",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/metoprolol/",
       "title": "ロプレソール錠４０ｍｇ（選） 関連ニュース",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/metoprolol/",
       "title": "ロプレソール錠４０ｍｇ（選） 関連ニュース",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/metoprolol/",
       "title": "ロプレソール錠４０ｍｇ（選） 関連ニュース",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/metoprolol/",
       "title": "ロプレソール錠４０ｍｇ（選） 関連ニュース",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/metoprolol/",
       "title": "ロプレソール錠４０ｍｇ（選） 関連ニュース",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/metoprolol/",
       "title": "ロプレソール錠４０ｍｇ（選） 関連ニュース",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/metoprolol/",
       "title": "ロプレソール錠４０ｍｇ（選） 関連ニュース",
-      "count": 25
+      "count": 26
     }
   ],
   "/drugs/miglitol/": [
@@ -4727,12 +4732,12 @@
     {
       "url": "/news/nilotinib/",
       "title": "Nilotinib 関連ニュース",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "白血病 (myeloid leukemia) 関連ニュース",
-      "count": 43
+      "title": "血液がん (myeloid leukemia) 関連ニュース",
+      "count": 44
     },
     {
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
@@ -4813,7 +4818,7 @@
     {
       "url": "/news/olmesartan/",
       "title": "Olmesartan 関連ニュース",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/hypertension/",
@@ -4821,13 +4826,13 @@
       "count": 15
     },
     {
-      "url": "/news/pulmonary-hypertension/",
-      "title": "肺高血圧症 (pulmonary hypertension) 関連ニュース",
-      "count": 3
-    },
-    {
       "url": "/news/alopecia/",
       "title": "脱毛症 (alopecia) 関連ニュース",
+      "count": 4
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "肺高血圧症 (pulmonary hypertension) 関連ニュース",
       "count": 3
     },
     {
@@ -5074,7 +5079,7 @@
     {
       "url": "/news/hodgkins-lymphoma/",
       "title": "ホジキンリンパ腫 (hodgkins lymphoma) 関連ニュース",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/perampanel/": [
@@ -5203,12 +5208,12 @@
     {
       "url": "/news/ponatinib/",
       "title": "Ponatinib 関連ニュース",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "白血病 (myeloid leukemia) 関連ニュース",
-      "count": 43
+      "title": "血液がん (myeloid leukemia) 関連ニュース",
+      "count": 44
     },
     {
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
@@ -5410,12 +5415,12 @@
     {
       "url": "/news/propafenone/",
       "title": "Propafenone 関連ニュース",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/arrhythmia/",
       "title": "動悸 (arrhythmia) 関連ニュース",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/trichotillomania/",
@@ -5817,12 +5822,12 @@
     {
       "url": "/news/sennosides/",
       "title": "Sennosides 関連ニュース",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/alopecia/",
       "title": "脱毛症 (alopecia) 関連ニュース",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/sertraline/": [
@@ -5950,12 +5955,12 @@
     {
       "url": "/news/sotalol/",
       "title": "Sotalol 関連ニュース",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/arrhythmia/",
       "title": "動悸 (arrhythmia) 関連ニュース",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/atrial-fibrillation/",
@@ -6233,52 +6238,52 @@
     {
       "url": "/news/tamsulosin/",
       "title": "ハルナールＤ錠０．２ｍｇ（選） 関連ニュース",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/tamsulosin/",
       "title": "ハルナールＤ錠０．２ｍｇ（選） 関連ニュース",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/tamsulosin/",
       "title": "ハルナールＤ錠０．２ｍｇ（選） 関連ニュース",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/tamsulosin/",
       "title": "ハルナールＤ錠０．２ｍｇ（選） 関連ニュース",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/tamsulosin/",
       "title": "ハルナールＤ錠０．２ｍｇ（選） 関連ニュース",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/tamsulosin/",
       "title": "ハルナールＤ錠０．２ｍｇ（選） 関連ニュース",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/tamsulosin/",
       "title": "ハルナールＤ錠０．２ｍｇ（選） 関連ニュース",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/tamsulosin/",
       "title": "ハルナールＤ錠０．２ｍｇ（選） 関連ニュース",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/tamsulosin/",
       "title": "ハルナールＤ錠０．２ｍｇ（選） 関連ニュース",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/tamsulosin/",
       "title": "ハルナールＤ錠０．２ｍｇ（選） 関連ニュース",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/tegafur/": [
@@ -6517,12 +6522,12 @@
     {
       "url": "/news/tolvaptan/",
       "title": "Tolvaptan 関連ニュース",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/cirrhosis/",
       "title": "肝硬変 (cirrhosis) 関連ニュース",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/topiramate/": [
@@ -6613,7 +6618,7 @@
     {
       "url": "/news/cervical-cancer/",
       "title": "子宮頸がん (cervical cancer) 関連ニュース",
-      "count": 11
+      "count": 10
     },
     {
       "url": "/news/ovarian-carcinoma/",
@@ -6955,8 +6960,8 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "白血病 (myeloid leukemia) 関連ニュース",
-      "count": 43
+      "title": "血液がん (myeloid leukemia) 関連ニュース",
+      "count": 44
     },
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
@@ -6964,61 +6969,61 @@
       "count": 10
     },
     {
-      "url": "/news/follicular-lymphoma/",
-      "title": "濾胞性リンパ腫 (follicular lymphoma) 関連ニュース",
-      "count": 4
-    },
-    {
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
       "title": "慢性骨髄性白血病 (chronic myelogenous leukemia, bcr-abl1 positive) 関連ニュース",
       "count": 4
     },
     {
+      "url": "/news/follicular-lymphoma/",
+      "title": "濾胞性リンパ腫 (follicular lymphoma) 関連ニュース",
+      "count": 4
+    },
+    {
       "url": "/news/hodgkins-lymphoma/",
       "title": "ホジキンリンパ腫 (hodgkins lymphoma) 関連ニュース",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/verapamil/": [
     {
       "url": "/news/verapamil/",
       "title": "ワソラン錠４０ｍｇ（選） 関連ニュース",
-      "count": 25
+      "count": 27
     },
     {
       "url": "/news/verapamil/",
       "title": "ワソラン錠４０ｍｇ（選） 関連ニュース",
-      "count": 25
+      "count": 27
     },
     {
       "url": "/news/verapamil/",
       "title": "ワソラン錠４０ｍｇ（選） 関連ニュース",
-      "count": 25
+      "count": 27
     },
     {
       "url": "/news/verapamil/",
       "title": "ワソラン錠４０ｍｇ（選） 関連ニュース",
-      "count": 25
+      "count": 27
     },
     {
       "url": "/news/verapamil/",
       "title": "ワソラン錠４０ｍｇ（選） 関連ニュース",
-      "count": 25
+      "count": 27
     },
     {
       "url": "/news/verapamil/",
       "title": "ワソラン錠４０ｍｇ（選） 関連ニュース",
-      "count": 25
+      "count": 27
     },
     {
       "url": "/news/myocardial-infarction/",
-      "title": "心臓発作 (myocardial infarction) 関連ニュース",
-      "count": 18
+      "title": "心筋梗塞 (myocardial infarction) 関連ニュース",
+      "count": 19
     },
     {
       "url": "/news/arrhythmia/",
       "title": "動悸 (arrhythmia) 関連ニュース",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/atrial-fibrillation/",
@@ -7056,8 +7061,8 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "白血病 (myeloid leukemia) 関連ニュース",
-      "count": 43
+      "title": "血液がん (myeloid leukemia) 関連ニュース",
+      "count": 44
     },
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
@@ -7067,7 +7072,7 @@
     {
       "url": "/news/hodgkins-lymphoma/",
       "title": "ホジキンリンパ腫 (hodgkins lymphoma) 関連ニュース",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/voglibose/": [
@@ -7112,8 +7117,8 @@
     },
     {
       "url": "/news/myocardial-infarction/",
-      "title": "心臓発作 (myocardial infarction) 関連ニュース",
-      "count": 18
+      "title": "心筋梗塞 (myocardial infarction) 関連ニュース",
+      "count": 19
     },
     {
       "url": "/news/thrombosis/",

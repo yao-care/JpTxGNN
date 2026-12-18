@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "血管疾患 (vascular disease) に関する健康ニュース。ニュース 15 件、関連医薬品 1 件。"
 permalink: /news/vascular-disease/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # 血管疾患 (vascular disease) 関連ニュース
@@ -32,7 +32,7 @@ last_modified_at: 2026-12-17
 
 ## 関連ニュース（15 件）
 
-### [帯状疱疹とストレス｜その悩み、女医が解決！文春女性外来【第48回】 | 週刊文春](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5uSnpldkFDbjFDbm5NV0VtX0xISllwV09DVVpWQVdydXp4QXdrSWJuVXlhTmE2enB0M0o2V0xOM1oySFB3VXJrc1BQeEVJXzFlQVlNLTZhRQ?oc=5)
+### [帯状疱疹とストレス｜その悩み、女医が解決！文春女性外来【第48回】](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5uSnpldkFDbjFDbm5NV0VtX0xISllwV09DVVpWQVdydXp4QXdrSWJuVXlhTmE2enB0M0o2V0xOM1oySFB3VXJrc1BQeEVJXzFlQVlNLTZhRQ?oc=5)
 
 2026-12-16
 
