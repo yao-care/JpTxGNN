@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Entacapone に関するニュースは？">
-<strong>Entacapone</strong> には現在 <strong>12 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Entacapone</strong> には現在 <strong>11 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/entacapone/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（12 件）
+## 関連ニュース（11 件）
 
 ### [レビー小体型認知症研究の第一人者が「バリウム検査」を疑問視する理由　「胃がんの有無を調べるなら、より早く確実な胃カメラ検査を受けます」](https://news.google.com/rss/articles/CBMifEFVX3lxTE1QRHBNQ2RWVV9FTFlURUUxU3J1YzRmcmFhTFQ0TG1IMnR0NXdTOG04cmJXOWNOaTNuelBVNFNVdVE2VnlxQ3g0dThSM2pKcF9Mb3BSa0VDX25vSlR0c1dkRWtGUWhDUXJwN1RIQUppdzljTGlMOUotcVdpT0rSAYIBQVVfeXFMT0FaZ01rblNpWlZ3UmdFR0kzYU5BT0t5NkFWUFZmNTBTdVQ1ZzQzbTlfTEc0eC03S3cya1d5Wkd6anRWanA5a1hVYzJkNHloZzVGekpsNGFRQXVGTHNWcGgwMjFDc1pXVXpDUHBRdzFoRDZlZkJKMnVlR1VEUFNCODBHUQ?oc=5)
 
@@ -151,16 +151,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">対応：「若年性パーキンソン病」→ 予測適応症「paralysis agitans, juvenile, of Hunt」（L5）</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNdWY5dDRydS1kRGpPWFVHaHdWTldZWkVBdHpOY2dRMEVUVDNKblFBMTdUS1U2UU9aLUhsc3ozdUFfLWN6UmZWbXJEb01oOExNQ3J6aDFqZFJlbldVVmNWZUc4ZEJYQU1Db0VmdXd0RG1MeElBbXg4RjFvMEI3Q2tTMWVjeHNtMm5OdVlrcnB3?oc=5) · [メディカルドック](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NakRYSk4yVHFTQmdZUXRtanV3SXI1YU02amZHU2lMOF9TQ1RjSHAxX0NHT3dBSVpCeWtKSEUxdnVGLUdyb0c3eGhrMDJRb3JPVFhLT0tzT1JtRnlzT2R4dkUwUQ?oc=5)
-
----
-
-### [生活習慣と健康・慢性疾患をつなぐ腸内細菌の「対照的な2つの媒介軸」を発見 ― 日本人約6,800人の大規模解析から「腸活」のエビデンスを提示 ｜関連資料・リリース](https://news.google.com/rss/articles/CBMic0FVX3lxTFBtQnZTTWRFc3pWVWJxb3FJdWE0WDhTSVJjM01CaW1TR3FkYjdIWDlmdTlIejBpdmRLWG1fcDVuaU92QVE1VWx2dXBwSXUyc29RMFZhcXhOVEQtWWlPY3JCQ1VBS3JCRGhDT1NLYTUxN1M5RHc?oc=5)
-
-2026-11-19 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">パーキンソン病</span>
-
-<span class="news-basis">対応：「パーキンソン病」→ 既存の適応症</span>
-
-出典: [保健指導リソースガイド](https://news.google.com/rss/articles/CBMic0FVX3lxTFBtQnZTTWRFc3pWVWJxb3FJdWE0WDhTSVJjM01CaW1TR3FkYjdIWDlmdTlIejBpdmRLWG1fcDVuaU92QVE1VWx2dXBwSXUyc29RMFZhcXhOVEQtWWlPY3JCQ1VBS3JCRGhDT1NLYTUxN1M5RHc?oc=5)
 
 ---
 

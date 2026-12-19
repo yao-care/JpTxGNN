@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "十二指腸潰瘍 (duodenal ulcer) に関する健康ニュース。ニュース 8 件、関連医薬品 10 件。"
 permalink: /news/duodenal-ulcer/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-19
 ---
 
 # 十二指腸潰瘍 (duodenal ulcer) 関連ニュース
@@ -48,6 +48,14 @@ last_modified_at: 2026-12-12
 
 ## 関連ニュース（8 件）
 
+### [十二指腸潰瘍の症状は？…主な原因はピロリ菌 薬の副作用で発症することも](https://news.google.com/rss/articles/CBMijAFBVV95cUxPRElGQlRXMkF2OVV2YlFLMGRha2tCTXpVclRNSjMwR0F2QkI2cGttdTNJSjJoVHZaOG5ieG5sYjZmZUM4WllBZzRWU3hWV2pheEhxNG5HYUpoWlItMTR6LV85SUxyazJHQVhldWUtcFRPbkM5M2VKYUpndnV1Y2ZXbUdOdlNGOGRBOWx3cw?oc=5)
+
+2026-12-16
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxPRElGQlRXMkF2OVV2YlFLMGRha2tCTXpVclRNSjMwR0F2QkI2cGttdTNJSjJoVHZaOG5ieG5sYjZmZUM4WllBZzRWU3hWV2pheEhxNG5HYUpoWlItMTR6LV85SUxyazJHQVhldWUtcFRPbkM5M2VKYUpndnV1Y2ZXbUdOdlNGOGRBOWx3cw?oc=5)
+
+---
+
 ### [「十二指腸潰瘍」の『原因』は5つの習慣！粘膜を弱める“あの身近な薬”とは？ (2026年12月7日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBbkExRTk1QUZKY1VnLVQtTGVsMXJndkR3THdJa2cwTzZHM056OF9DRGFOUUk1M0ZoMi12MW9pQUVVdXRTbF9NNUxwdUE3ZEVNNzBOMzdIdmc2RGxjVHc?oc=5)
 
 2026-12-06
@@ -69,14 +77,6 @@ last_modified_at: 2026-12-12
 2026-12-05
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RWmVYeDhpT0g5RXk1dmZCN212dlhxbFMyamhSTHBlUkpZaEVUaEtfalA3YTlZbjNIYV9RbDFYY0Ywc2hMNks5UVVHaGdPQWJrWGJESzJoZEdlVWt1RHc?oc=5)
-
----
-
-### [十二指腸潰瘍の症状は？…主な原因はピロリ菌 薬の副作用で発症することも](https://news.google.com/rss/articles/CBMijAFBVV95cUxPRElGQlRXMkF2OVV2YlFLMGRha2tCTXpVclRNSjMwR0F2QkI2cGttdTNJSjJoVHZaOG5ieG5sYjZmZUM4WllBZzRWU3hWV2pheEhxNG5HYUpoWlItMTR6LV85SUxyazJHQVhldWUtcFRPbkM5M2VKYUpndnV1Y2ZXbUdOdlNGOGRBOWx3cw?oc=5)
-
-2026-12-03
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxPRElGQlRXMkF2OVV2YlFLMGRha2tCTXpVclRNSjMwR0F2QkI2cGttdTNJSjJoVHZaOG5ieG5sYjZmZUM4WllBZzRWU3hWV2pheEhxNG5HYUpoWlItMTR6LV85SUxyazJHQVhldWUtcFRPbkM5M2VKYUpndnV1Y2ZXbUdOdlNGOGRBOWx3cw?oc=5)
 
 ---
 

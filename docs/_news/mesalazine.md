@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Mesalazine に関する健康ニュース。予測適応症 6 件。"
 permalink: /news/mesalazine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Mesalazine 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Mesalazine に関するニュースは？">
-<strong>Mesalazine</strong> には現在 <strong>42 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
+<strong>Mesalazine</strong> には現在 <strong>43 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/mesalazine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（42 件）
+## 関連ニュース（43 件）
+
+### [「変形性膝関節症」で薬は効くのか？ 主要な薬の特徴と気をつけたい副作用を「徹底解説」](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wYmJLZXVsTWoxbERfdjI1eWJtRUlkYkZjMlI4TXdHcE1UUW9EV1RrMXQtRm9vbDJYUlV6dzBOQS1yZlFVbnNIUmhTWlFzS0RqTXNCaUxB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">変形性膝関節症</span>
+
+<span class="news-basis">対応：「変形性膝関節症」→ 予測適応症「変形性関節症 (osteoarthritis)」（L5）</span>
+
+出典: [現代ビジネス](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wYmJLZXVsTWoxbERfdjI1eWJtRUlkYkZjMlI4TXdHcE1UUW9EV1RrMXQtRm9vbDJYUlV6dzBOQS1yZlFVbnNIUmhTWlFzS0RqTXNCaUxB?oc=5)
+
+---
 
 ### [吉永みち子「60代半ばに椎間板ヘルニアから坐骨神経痛に。さらに変形性膝関節症で、電車の座席から立ち上がれなくなって」](https://news.google.com/rss/articles/CBMijgFBVV95cUxPX1hfbms2MW4zUmQtVWdSWTJOcDgtREczUDJnVktDQWZIQ2ZKRDRxTVhDd0tGTFZVamJJVUI3M1d2SXoxaXdPOFptNHJSNE9ISi1faXgteWUwc2IxWmpPMXNHckh3SHkzV25KSnZfbWtMb3RVZWxXaUlERGkxdUV3anhPS1UzQUFoc2hiUklB?oc=5)
 

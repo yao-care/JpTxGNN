@@ -42,6 +42,26 @@ last_modified_at: 2026-12-19
 
 ## 関連ニュース（50 件）
 
+### [その発熱、本当にただの風邪？ 国内で再流行の「エムポックス（サル痘）」、症状・潜伏期間・感染経路 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Odml3VF9GamJDQ2JCTjNhRmltcHkxRUVzMGhTZHdBR0t2ZjZNYmM2MmpqaF93NDE2S2hsbEhxVEdieVVlQm9wa0lKRmJMRWo4SG5UekdlWlE0eDZDSTM0OVhYMzV5ajJuNDJCVkRn?oc=5)
+
+2026-12-19 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
+
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Odml3VF9GamJDQ2JCTjNhRmltcHkxRUVzMGhTZHdBR0t2ZjZNYmM2MmpqaF93NDE2S2hsbEhxVEdieVVlQm9wa0lKRmJMRWo4SG5UekdlWlE0eDZDSTM0OVhYMzV5ajJuNDJCVkRn?oc=5) · [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/975bd0d228ef130156d1ca0679403e9c95d00ff0?source=rss)
+
+---
+
+### [RESCENEウォニ、風邪と発熱で19日のファンサイン会を欠席 登録者240万人超の個人YouTubeと巨済出身リーダーの経歴](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBMLUZoZTMySzFGZm9CaERvbkxoQXBqRU5ZU09rcjd2eE9oZVJVNWlMX2dRcmo3dW02Xzd2TkFpM1NyNVF0bjNybWJRek1ySXBydDM2Q1VpSDhjbXA4SHRNcXQ0QQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
+
+出典: [https://mediadogs.jp/](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBMLUZoZTMySzFGZm9CaERvbkxoQXBqRU5ZU09rcjd2eE9oZVJVNWlMX2dRcmo3dW02Xzd2TkFpM1NyNVF0bjNybWJRek1ySXBydDM2Q1VpSDhjbXA4SHRNcXQ0QQ?oc=5)
+
+---
+
 ### [その発熱、本当にただの風邪？ 国内で再流行の「エムポックス（サル痘）」、症状・潜伏期間・感染経路 - All About（オールアバウト）](https://news.google.com/rss/articles/CBMizgFBVV95cUxPUDF6TWxHUHNkRDRIZWRjZ21LZlBlb1BmYWkyRzVFbVg3M05RU3hHYk91ay01dEVRU0w0SkxUNVdUMDRtSXFaTG1HeFg1UEgyUmp3RU45X0oxVi1uVGcwZE4wUmZqdFJjeEVJUDJua3ZIX0dTdHlGNHBDT1JfX1FLWnhNYTZPQTAwREtla0VYNUhyRHUwUXZUUXNiUEdRM0lhMEhvcDlTMUw3bjF6Rm94U2RNTTBTUkF2anFtQjhzbFZ3UjdxQTBsVUhfZjkxZw?oc=5)
 
 2026-12-18 <span class="news-indication-tag">風邪</span>
@@ -128,7 +148,7 @@ last_modified_at: 2026-12-19
 
 <span class="news-basis">対応：「咽頭炎」→ 予測適応症「咽頭炎 (pharyngitis)」（L5）</span>
 
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zYmJkcE9KeUpCTExncmU1UEN2bkh4YmF4elBYcUUxQzFiLUNPdW55N1Blb2hkSHFVRURvVkhkU05oS0pjdHNmVnduOTJzYTNiUXc?oc=5)
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zYmJkcE9KeUpCTExncmU1UEN2bkh4YmF4elBYcUUxQzFiLUNPdW55N1Blb2hkSHFVRURvVkhkU05oS0pjdHNmVnduOTJzYTNiUXc?oc=5) · [山陽新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IaW16ZUxBM2gtRzlGMGEtQ1UtQ2VGNkEyNjFRczRMUjkwcDlqeU1kZUxXMDVDTTJOSUViQjhhT3I0RUhZM1NKdG1xcWtPbHNZS0xWZXZLWjJ1SHRteGVJLWJUTTU2Z3M?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxQTWhRV2s2ZDktZmFtYUJTQVBUTEN6aE9zdENOT2JOLWw5V1ZNVTU2dVRoWkpSQkJQejNJTGhJaFNwWGx2bW0yenlMcU5mMkd4Z0EzWF9VWmdHOFJySnFNVjNkekFuYlFzeV83UVMtSVVFVVBNcTF1c2VTRHdaUkNaNWF3a3M1bkNrYW1aVDFB?oc=5)
-
----
-
-### [金沢・城南中で集団風邪 1年生11人 学級閉鎖 (北國新聞社)](https://news.google.com/rss/articles/CBMijgFBVV95cUxNQlJ0WFhNbHJqRnN1c21ZQlZSU3dSc0tjZ1NWcmZzaGNPamZISG5NbXl3WjFuY05xcVVvRXJOd1FBR3h3cWZIV1FWNS1SaXdTRWQ4RjQyZG44RG8zMEZhMXNjQWw4MGhXZnJOcnFYNmlfRHYyRFlUcUJONGZHdVVjYU11SGFzLU5Nc2lGRU5R?oc=5)
-
-2026-12-10 <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNQlJ0WFhNbHJqRnN1c21ZQlZSU3dSc0tjZ1NWcmZzaGNPamZISG5NbXl3WjFuY05xcVVvRXJOd1FBR3h3cWZIV1FWNS1SaXdTRWQ4RjQyZG44RG8zMEZhMXNjQWw4MGhXZnJOcnFYNmlfRHYyRFlUcUJONGZHdVVjYU11SGFzLU5Nc2lGRU5R?oc=5)
-
----
-
-### [「対魔忍RPG」ゆきかぜの母親・水城不知火がリニューアルされて新装ガチャに登場！DMM15周年記念パッケージも販売開始 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5uZXlIWVQ5aHlMWVlhRU9ocnc4TWN3RTd1bWhwdmZ0X0kxRE1IS2lUMUhNZmFXd0pWWFVhWHpySlhUN3dpZkVKRzlQTmtRUFhnUnA0TFNJbW0zX0FIQUZJNi1RcXB0ZnNDS3ZfLTZn?oc=5)
-
-2026-12-10 <span class="news-indication-tag">かぜ</span>
-
-<span class="news-basis">対応：「かぜ」→ 予測適応症「風邪 (common cold)」（L5）</span>
-
-出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5uZXlIWVQ5aHlMWVlhRU9ocnc4TWN3RTd1bWhwdmZ0X0kxRE1IS2lUMUhNZmFXd0pWWFVhWHpySlhUN3dpZkVKRzlQTmtRUFhnUnA0TFNJbW0zX0FIQUZJNi1RcXB0ZnNDS3ZfLTZn?oc=5) · [Gamer](https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yMDJvMkJza21Uakp6bHRNX1ptdksxbXhXLVM2UE1kbGJPQkhJaVp1REpUaHVLaHJ5N3NJaGhWdG9WN19kenQxVkI5bWVOeFREMWhWOQ?oc=5)
 
 ---
 

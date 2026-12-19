@@ -124,6 +124,16 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [日本で公的な検診が勧められる「がん」は？対象となる“5種類”と検診の役割を解説](https://news.google.com/rss/articles/CBMiX0FVX3lxTE50OGl0bjdfUVh0Q3R0QjFnVndlaUctTC16WGRJY1Z6ek4yZjZJbXZhbkpENjZFSXU4c0JZZ2IzY292V3JDNGlFb2hQZ2FfSDY5ejdxMjVtczBWRVVMdDZr?oc=5)
+
+2026-12-16 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE50OGl0bjdfUVh0Q3R0QjFnVndlaUctTC16WGRJY1Z6ek4yZjZJbXZhbkpENjZFSXU4c0JZZ2IzY292V3JDNGlFb2hQZ2FfSDY5ejdxMjVtczBWRVVMdDZr?oc=5)
+
+---
+
 ### [タグリッソと抗がん剤を併用されたことのある肺がん患者さんへインタビュー](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKTVloc2EwdXhQREJPV1pMLWNDUmtpSzhJOFhHTjVxNy1Zck8wbkRTci1WdVBwTGVzSU1zcU04Zmd0a1g3TDBPUE5tZUhjZ28yMjBr?oc=5)
 
 2026-12-16 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肺がん</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
 
 出典: [Infoseek](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZVlNVbFNGQ2lZd2lETVlxc3ZLa05vQXg5ajI1YTFEWkhHLU1DTlNCb0poVmZJSWx3SHp5VzVQbExpQkZvc3BnZ0Fhd0NRT01DMWhxbm96Rk1vSzh2X19v0gFkQVVfeXFMTWxOMjZxQzRDNE90NER6M2dBczJtbE5oVW8tSm9meWxkSkd3bEwtR2NHWHRxLWZ6UHc1M3o1ekxFanpCbjdLdnpCTlhHUkg1bHFtdTY5T0dzY1pUVU50LTVVeGVYeQ?oc=5)
-
----
-
-### [エーザイの経口抗がん剤「タレトレクチニブ」、英国でROS1陽性肺がんに販売承認](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1sTjI2cUM0QzRPdDREejNnQXMybWxOaFVvLUpvZnlsZEpHd2xMLUdjR1h0cS1melB3NTN6NXpMRWp6Qm43S3Z6Qk5YR1JINWxxbXU2OU9Hc2NaVFVOdC01VXhlWHnSAWRBVV95cUxNbE4yNnFDNEM0T3Q0RHozZ0FzMm1sTmhVby1Kb2Z5bGRKR3dsTC1HY0dYdHEtZnpQdzUzejV6TEVqekJuN0t2ekJOWEdSSDVscW11NjlPR3NjWlRVTnQtNVV4ZVh5?oc=5)
-
-2026-12-12 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肺がん</span>
-
-<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
-
-出典: [Infoseek](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1sTjI2cUM0QzRPdDREejNnQXMybWxOaFVvLUpvZnlsZEpHd2xMLUdjR1h0cS1melB3NTN6NXpMRWp6Qm43S3Z6Qk5YR1JINWxxbXU2OU9Hc2NaVFVOdC01VXhlWHnSAWRBVV95cUxNbE4yNnFDNEM0T3Q0RHozZ0FzMm1sTmhVby1Kb2Z5bGRKR3dsTC1HY0dYdHEtZnpQdzUzejV6TEVqekJuN0t2ekJOWEdSSDVscW11NjlPR3NjWlRVTnQtNVV4ZVh5?oc=5)
 
 ---
 

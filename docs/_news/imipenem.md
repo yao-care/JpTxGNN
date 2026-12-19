@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Imipenem に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/imipenem/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Imipenem 関連ニュース
@@ -43,6 +43,26 @@ last_modified_at: 2026-12-18
 
 ## 関連ニュース（50 件）
 
+### [医師が副鼻腔炎の治療における抗生物質の乱用リスクを警告](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbmdOTVlfM3puZFZtSUttUk92SXRLNndvRXd1WmZOMDBGMHhjT2VTdXBEUnM1UmlWcl9VeWJCeC1ISWFha0x1dzdKaHBzT3dVT21ETkRJVzY2U0I1Y1JESVNzRGhwQUY1WGg2MUFGdERmN3lDdURpTFdTdGY5T2NWaDRxamRlVGxqZmxQb3F4OC1nU1hCRHoxdFJ1RFp0dkN4Ny1INExfcERqNFpTMmdXU0wzSTg?oc=5)
+
+2026-12-19 <span class="news-indication-tag">副鼻腔炎</span>
+
+<span class="news-basis">対応：「副鼻腔炎」→ 予測適応症「副鼻腔炎 (sinusitis)」（L5）</span>
+
+出典: [Laodong.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbmdOTVlfM3puZFZtSUttUk92SXRLNndvRXd1WmZOMDBGMHhjT2VTdXBEUnM1UmlWcl9VeWJCeC1ISWFha0x1dzdKaHBzT3dVT21ETkRJVzY2U0I1Y1JESVNzRGhwQUY1WGg2MUFGdERmN3lDdURpTFdTdGY5T2NWaDRxamRlVGxqZmxQb3F4OC1nU1hCRHoxdFJ1RFp0dkN4Ny1INExfcERqNFpTMmdXU0wzSTg?oc=5)
+
+---
+
+### [【2026年】世田谷区の副鼻腔炎治療 おすすめしたい2医院](https://news.google.com/rss/articles/CBMiakFVX3lxTE00aWY3VGUtR0t3aWFyY3FObFE5QVpfNnBFYlNYQjJSOHBqeHAwVnFFM1Jod2RtQjFZRVExWUFIcnpuNWFIa0hRWi1QWEw1eHNoMENtU203MFhnVWV6c3R4S1k0TkN4Q3FXRmc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">副鼻腔炎</span>
+
+<span class="news-basis">対応：「副鼻腔炎」→ 予測適応症「副鼻腔炎 (sinusitis)」（L5）</span>
+
+出典: [メディカルドック](https://news.google.com/rss/articles/CBMiakFVX3lxTE00aWY3VGUtR0t3aWFyY3FObFE5QVpfNnBFYlNYQjJSOHBqeHAwVnFFM1Jod2RtQjFZRVExWUFIcnpuNWFIa0hRWi1QWEw1eHNoMENtU203MFhnVWV6c3R4S1k0TkN4Q3FXRmc?oc=5)
+
+---
+
 ### [気管支炎 - NHK ONE](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XSFBadmpxeVNEWGhQMHdPSi1NM3BZM3QwU1pnZ01PSEZvY1gzSzd3ejNSLWtmbkpQY1VjVmRTNFFfN1pLbWtRRlJfcTlDLV9FN0plRWFfdVJrQ3ktdFZJ?oc=5)
 
 2026-12-17 <span class="news-indication-tag">気管支炎</span>
@@ -70,6 +90,26 @@ last_modified_at: 2026-12-18
 <span class="news-basis">対応：「副鼻腔炎」→ 予測適応症「副鼻腔炎 (sinusitis)」（L5）</span>
 
 出典: [QLifePro](https://news.google.com/rss/articles/CBMic0FVX3lxTE1iUzlIbzB0UzNqdnJ4YVl4MXpydmlNZXRycldrQ3hRUU5fUXJwNzB5emVMaUdWOFhLM2JURVl0Rl94bkU2a0NpX2lqb1pZcXJXQk1fbnpOa2x5Zko4NFZ5bDNSMDJURFAzRjF5akVMOEhSQU0?oc=5)
+
+---
+
+### [慢性副鼻腔炎の再発予防…鼻にステロイド含む器具](https://news.google.com/rss/articles/CBMijwFBVV95cUxOMFZ2YXNkcFhlODlOT0hDWTdrcEdfbFE1T25DT3ZWcDItSzlvczlvVnNxZUtTUEtIVXB0M3NMdEVMQ1lMYWl3WEFvTGwyNU9HdWJrcmhNS0JkOV9FSDdDSEJod2I1Ynd3bEUzdnBNOTlacWFpc3FJV3VqYlN2Unh1OWtpNTBCTFhqZldIS2RHRQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">慢性副鼻腔炎</span>
+
+<span class="news-basis">対応：「慢性副鼻腔炎」→ 予測適応症「慢性副鼻腔炎 (chronic rhinosinusitis)」（L5）</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxOMFZ2YXNkcFhlODlOT0hDWTdrcEdfbFE1T25DT3ZWcDItSzlvczlvVnNxZUtTUEtIVXB0M3NMdEVMQ1lMYWl3WEFvTGwyNU9HdWJrcmhNS0JkOV9FSDdDSEJod2I1Ynd3bEUzdnBNOTlacWFpc3FJV3VqYlN2Unh1OWtpNTBCTFhqZldIS2RHRQ?oc=5)
+
+---
+
+### [粘り気強い鼻水が…治療難しい好酸球性副鼻腔炎 鼻茸切除とステロイドで症状コントロール](https://news.google.com/rss/articles/CBMijwFBVV95cUxOeXdLOERlR0lQcm9TdkNMQXBLZHlpN1F5eFFhLVA0aWZHbDUybkNpbDhpMXlIcENpQ2x3dHRtOVM1VGlVOHp0VnVNYS1DeVc3bUtzVzM5OV9idkdwX1JMVl9WUXlKUVJXX3I0c0QzYkU5TV9SVW9NRWhkQzRMXzl3ZDBoODhXZ2E1aFRuUjgxMA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">副鼻腔炎</span>
+
+<span class="news-basis">対応：「副鼻腔炎」→ 予測適応症「副鼻腔炎 (sinusitis)」（L5）</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxOeXdLOERlR0lQcm9TdkNMQXBLZHlpN1F5eFFhLVA0aWZHbDUybkNpbDhpMXlIcENpQ2x3dHRtOVM1VGlVOHp0VnVNYS1DeVc3bUtzVzM5OV9idkdwX1JMVl9WUXlKUVJXX3I0c0QzYkU5TV9SVW9NRWhkQzRMXzl3ZDBoODhXZ2E1aFRuUjgxMA?oc=5)
 
 ---
 
@@ -383,16 +423,6 @@ last_modified_at: 2026-12-18
 
 ---
 
-### [慢性副鼻腔炎の再発予防…鼻にステロイド含む器具](https://news.google.com/rss/articles/CBMijwFBVV95cUxOMFZ2YXNkcFhlODlOT0hDWTdrcEdfbFE1T25DT3ZWcDItSzlvczlvVnNxZUtTUEtIVXB0M3NMdEVMQ1lMYWl3WEFvTGwyNU9HdWJrcmhNS0JkOV9FSDdDSEJod2I1Ynd3bEUzdnBNOTlacWFpc3FJV3VqYlN2Unh1OWtpNTBCTFhqZldIS2RHRQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">慢性副鼻腔炎</span>
-
-<span class="news-basis">対応：「慢性副鼻腔炎」→ 予測適応症「慢性副鼻腔炎 (chronic rhinosinusitis)」（L5）</span>
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxOMFZ2YXNkcFhlODlOT0hDWTdrcEdfbFE1T25DT3ZWcDItSzlvczlvVnNxZUtTUEtIVXB0M3NMdEVMQ1lMYWl3WEFvTGwyNU9HdWJrcmhNS0JkOV9FSDdDSEJod2I1Ynd3bEUzdnBNOTlacWFpc3FJV3VqYlN2Unh1OWtpNTBCTFhqZldIS2RHRQ?oc=5)
-
----
-
 ### [［女優 叶和貴子さん］関節リウマチ（３）舞台の合間 痛み止めの点滴](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdThjclpYSVJFZTVpN2RaUFoycm44YU9jdldNcElpclNSQVNQRTBVT2lmT0JuQTZQVmpiV2NMNmlBNEtaMUlKSGdKWVhOZ3B0RExCZWN5TzN1TWRqNEpLNVMxWUpWY1M2dXd5R09fU04wb0dDODNfQ1htbGZLTDBQZlVuSnJIRXBG?oc=5)
 
 2026-12-03 <span class="news-indication-tag">関節リウマチ</span>
@@ -420,16 +450,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">対応：「関節炎」→ 既存の適応症</span>
 
 出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxNXzA1MFNwdzF6MkZsekh6U2c2NkwxSVloNHEteEFuYnlxSG83VkdGbzhuS3ZFanNObEdrZUdIN2pMN09KZTAzUEFjMV9xM2V0aUZrN2JtVFZ6cWo0REFza0cyV2wwVmxBLVpMd2cwQlZQTDlOS0Qxa3RLeDBwcGMtall3Z3RkRFZNWHM5VTlESzFpWUNqVkE?oc=5)
-
----
-
-### [粘り気強い鼻水が…治療難しい好酸球性副鼻腔炎 鼻茸切除とステロイドで症状コントロール](https://news.google.com/rss/articles/CBMijwFBVV95cUxOeXdLOERlR0lQcm9TdkNMQXBLZHlpN1F5eFFhLVA0aWZHbDUybkNpbDhpMXlIcENpQ2x3dHRtOVM1VGlVOHp0VnVNYS1DeVc3bUtzVzM5OV9idkdwX1JMVl9WUXlKUVJXX3I0c0QzYkU5TV9SVW9NRWhkQzRMXzl3ZDBoODhXZ2E1aFRuUjgxMA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">副鼻腔炎</span>
-
-<span class="news-basis">対応：「副鼻腔炎」→ 予測適応症「副鼻腔炎 (sinusitis)」（L5）</span>
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxOeXdLOERlR0lQcm9TdkNMQXBLZHlpN1F5eFFhLVA0aWZHbDUybkNpbDhpMXlIcENpQ2x3dHRtOVM1VGlVOHp0VnVNYS1DeVc3bUtzVzM5OV9idkdwX1JMVl9WUXlKUVJXX3I0c0QzYkU5TV9SVW9NRWhkQzRMXzl3ZDBoODhXZ2E1aFRuUjgxMA?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">対応：「関節炎」→ 既存の適応症</span>
 
 出典: [北海道新聞デジタル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZUtoUTBjS2drUFhyVzNjLTh1bGQ4dWd3c2pjV2RUU3FGYUE4ZEhLcTJ0d3F2bEVHZFRpaUxxWVhhNWwzTW1OYUJGU3J1QlFoMjFsM1VRVjBEOUo0UWllZnNmMmJ4RFhwN01JOFhEYUk0SW92OWhjRlJ0LTlaNkQ5VS1sQnM1Unkw?oc=5)
-
----
-
-### [【40代5児ママ】全身の関節痛で体が動かない…リウマチや膠原病を疑い病院で検査した診断結果は？](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UNlB4V1VCSXctWGMwcXBRQXczSGtOWll2X2NNSnB1elZhcTV1bGozcnQ2WXQtaEI1UmNzUGxJeGpoejZ1N0M5ak45dmx5QTlRRmFCeXFOSzNMYXgxdnVJ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">リウマチ</span>
-
-<span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UNlB4V1VCSXctWGMwcXBRQXczSGtOWll2X2NNSnB1elZhcTV1bGozcnQ2WXQtaEI1UmNzUGxJeGpoejZ1N0M5ak45dmx5QTlRRmFCeXFOSzNMYXgxdnVJ?oc=5)
-
----
-
-### [蒼井そらが海外で夜間救急に駆け込んだと告白「急性気管支炎になって」 (2026年12月1日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mR3E1eVhmRGplc2lyejlRWXF4REYyblpzLUpsUG11Qm4wR3pmUjA0dWZtRWdPVUE0WWN4dmIwM3YxcnAtVWczUDhVRnA0SlBtTExYZjRPX295VnZuOGc?oc=5)
-
-2026-12-01 <span class="news-indication-tag">気管支炎</span>
-
-<span class="news-basis">対応：「気管支炎」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mR3E1eVhmRGplc2lyejlRWXF4REYyblpzLUpsUG11Qm4wR3pmUjA0dWZtRWdPVUE0WWN4dmIwM3YxcnAtVWczUDhVRnA0SlBtTExYZjRPX295VnZuOGc?oc=5)
 
 ---
 

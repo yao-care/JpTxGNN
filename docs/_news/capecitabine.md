@@ -65,6 +65,16 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [日本で公的な検診が勧められる「がん」は？対象となる“5種類”と検診の役割を解説](https://news.google.com/rss/articles/CBMiX0FVX3lxTE50OGl0bjdfUVh0Q3R0QjFnVndlaUctTC16WGRJY1Z6ek4yZjZJbXZhbkpENjZFSXU4c0JZZ2IzY292V3JDNGlFb2hQZ2FfSDY5ejdxMjVtczBWRVVMdDZr?oc=5)
+
+2026-12-16 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE50OGl0bjdfUVh0Q3R0QjFnVndlaUctTC16WGRJY1Z6ek4yZjZJbXZhbkpENjZFSXU4c0JZZ2IzY292V3JDNGlFb2hQZ2FfSDY5ejdxMjVtczBWRVVMdDZr?oc=5)
+
+---
+
 ### [レビー小体型認知症研究の第一人者が「バリウム検査」を疑問視する理由　「胃がんの有無を調べるなら、より早く確実な胃カメラ検査を受けます」](https://news.google.com/rss/articles/CBMifEFVX3lxTE1QRHBNQ2RWVV9FTFlURUUxU3J1YzRmcmFhTFQ0TG1IMnR0NXdTOG04cmJXOWNOaTNuelBVNFNVdVE2VnlxQ3g0dThSM2pKcF9Mb3BSa0VDX25vSlR0c1dkRWtGUWhDUXJwN1RIQUppdzljTGlMOUotcVdpT0rSAYIBQVVfeXFMT0FaZ01rblNpWlZ3UmdFR0kzYU5BT0t5NkFWUFZmNTBTdVQ1ZzQzbTlfTEc0eC03S3cya1d5Wkd6anRWanA5a1hVYzJkNHloZzVGekpsNGFRQXVGTHNWcGgwMjFDc1pXVXpDUHBRdzFoRDZlZkJKMnVlR1VEUFNCODBHUQ?oc=5)
 
 2026-12-16 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">胃がん</span> <span class="news-indication-tag">乳がん</span> <span class="news-indication-tag">レビー小体型認知症</span>
@@ -522,16 +532,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/5e1bd562a956f4e1db1b88095357cf6b04b0e49c?source=rss)
-
----
-
-### [胃がん・食道がん・大腸がん…手術だけど痛くない「内視鏡のプロ」がいる「本当に実力ある病院」を一挙大公開](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Yb29FS2JfQ0pZUW5NQjZMVFlJRmUtbUlxVEk5WlFoNzhkWURseC1USFRSMVZSNG1naFNzT1FfU29oOUtjM2JNZS1kU0VIVnM2MjY0dDRVSTQ4ZDRRd1RR?oc=5)
-
-2026-12-05 <span class="news-indication-tag">胃がん</span> <span class="news-indication-tag">食道がん</span> <span class="news-indication-tag">大腸がん</span>
-
-<span class="news-basis">対応：「胃がん」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Yb29FS2JfQ0pZUW5NQjZMVFlJRmUtbUlxVEk5WlFoNzhkWURseC1USFRSMVZSNG1naFNzT1FfU29oOUtjM2JNZS1kU0VIVnM2MjY0dDRVSTQ4ZDRRd1RR?oc=5)
 
 ---
 

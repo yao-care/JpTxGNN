@@ -3,9 +3,9 @@ layout: default
 title: "変形性膝関節症 (osteoarthritis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "変形性膝関節症 (osteoarthritis) に関する健康ニュース。ニュース 12 件、関連医薬品 16 件。"
+description: "変形性膝関節症 (osteoarthritis) に関する健康ニュース。ニュース 13 件、関連医薬品 16 件。"
 permalink: /news/osteoarthritis/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # 変形性膝関節症 (osteoarthritis) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="変形性膝関節症 (osteoarthritis) に関するニュースは？">
-<strong>変形性膝関節症 (osteoarthritis)</strong> には現在 <strong>12 件</strong>の関連ニュースと 16 件の関連医薬品があります。
+<strong>変形性膝関節症 (osteoarthritis)</strong> には現在 <strong>13 件</strong>の関連ニュースと 16 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -51,7 +51,15 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## 関連ニュース（12 件）
+## 関連ニュース（13 件）
+
+### [「変形性膝関節症」で薬は効くのか？ 主要な薬の特徴と気をつけたい副作用を「徹底解説」](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wYmJLZXVsTWoxbERfdjI1eWJtRUlkYkZjMlI4TXdHcE1UUW9EV1RrMXQtRm9vbDJYUlV6dzBOQS1yZlFVbnNIUmhTWlFzS0RqTXNCaUxB?oc=5)
+
+2026-12-18
+
+出典: [現代ビジネス](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wYmJLZXVsTWoxbERfdjI1eWJtRUlkYkZjMlI4TXdHcE1UUW9EV1RrMXQtRm9vbDJYUlV6dzBOQS1yZlFVbnNIUmhTWlFzS0RqTXNCaUxB?oc=5)
+
+---
 
 ### [吉永みち子「60代半ばに椎間板ヘルニアから坐骨神経痛に。さらに変形性膝関節症で、電車の座席から立ち上がれなくなって」](https://news.google.com/rss/articles/CBMijgFBVV95cUxPX1hfbms2MW4zUmQtVWdSWTJOcDgtREczUDJnVktDQWZIQ2ZKRDRxTVhDd0tGTFZVamJJVUI3M1d2SXoxaXdPOFptNHJSNE9ISi1faXgteWUwc2IxWmpPMXNHckh3SHkzV25KSnZfbWtMb3RVZWxXaUlERGkxdUV3anhPS1UzQUFoc2hiUklB?oc=5)
 

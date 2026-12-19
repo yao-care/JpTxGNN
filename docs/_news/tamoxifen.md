@@ -67,6 +67,16 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [日本で公的な検診が勧められる「がん」は？対象となる“5種類”と検診の役割を解説](https://news.google.com/rss/articles/CBMiX0FVX3lxTE50OGl0bjdfUVh0Q3R0QjFnVndlaUctTC16WGRJY1Z6ek4yZjZJbXZhbkpENjZFSXU4c0JZZ2IzY292V3JDNGlFb2hQZ2FfSDY5ejdxMjVtczBWRVVMdDZr?oc=5)
+
+2026-12-16 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE50OGl0bjdfUVh0Q3R0QjFnVndlaUctTC16WGRJY1Z6ek4yZjZJbXZhbkpENjZFSXU4c0JZZ2IzY292V3JDNGlFb2hQZ2FfSDY5ejdxMjVtczBWRVVMdDZr?oc=5)
+
+---
+
 ### [レビー小体型認知症研究の第一人者が「バリウム検査」を疑問視する理由　「胃がんの有無を調べるなら、より早く確実な胃カメラ検査を受けます」](https://news.google.com/rss/articles/CBMifEFVX3lxTE1QRHBNQ2RWVV9FTFlURUUxU3J1YzRmcmFhTFQ0TG1IMnR0NXdTOG04cmJXOWNOaTNuelBVNFNVdVE2VnlxQ3g0dThSM2pKcF9Mb3BSa0VDX25vSlR0c1dkRWtGUWhDUXJwN1RIQUppdzljTGlMOUotcVdpT0rSAYIBQVVfeXFMT0FaZ01rblNpWlZ3UmdFR0kzYU5BT0t5NkFWUFZmNTBTdVQ1ZzQzbTlfTEc0eC03S3cya1d5Wkd6anRWanA5a1hVYzJkNHloZzVGekpsNGFRQXVGTHNWcGgwMjFDc1pXVXpDUHBRdzFoRDZlZkJKMnVlR1VEUFNCODBHUQ?oc=5)
 
 2026-12-16 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">胃がん</span> <span class="news-indication-tag">乳がん</span> <span class="news-indication-tag">レビー小体型認知症</span>
@@ -524,16 +534,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [山陽新聞](https://news.google.com/rss/articles/CBMizgJBVV95cUxOcE5zekQtTXNMaUplMHEtSmxrZ2xzdWwxX0hhbWY1TXNBWkFUN3VUY2dzakhpVXE0TTBXRnVRdUR1RU1lQ3BZcE95bEVKV1NOX09qdkxJX1VrU0dVZHVpYnhCR2ZsY0ZuTVlYYUtleURVZDJxbVhNX0lzTm1JM1ZWVmllOUpZTDhKTnZoNlhpaV9HVVhwdUd4cjdCT1Vyb1hEZy1pSHlNWTFEdi1xRmd6UzQ1d0FsSktzeEt2ekk2cVVPSU5nQ3A1YmlMRWl4YWhIa0w4cWlOdGtiLVpvNlEzY0RHMzFUNmZQNFV3YzI4dE9FUW1ST0pmN0FMRi1tODBYMHRnYzdOb1RLNlExdVFJWmx5TmpZVkIxNWd1UHFDekw5eTV6WDlGMklTdUxHcExoaUFxZ2Fsa0NFRjZlTTlhQ1hTdS1VNzBjOXZPMFlR?oc=5)
-
----
-
-### [【透視技術】乳がんも、ビルの中の鉄骨も見える！最新の研究で超能力が現実に！？](https://news.google.com/rss/articles/CBMickFVX3lxTE8tdUJCRnZfQVk3Rk95NlAzNjVYOXRPaU9LbU1NN2JOeW9NMkNJRXBSQzlGY2R6NWdackZaWU5pbVF2NjNtWEdHUWxOM291S1NWWmJHTTU4Q1k1b0d6WVFSMHNnMEFZZUtDdFdkeURHckQ2dw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [テレビ東京](https://news.google.com/rss/articles/CBMickFVX3lxTE8tdUJCRnZfQVk3Rk95NlAzNjVYOXRPaU9LbU1NN2JOeW9NMkNJRXBSQzlGY2R6NWdackZaWU5pbVF2NjNtWEdHUWxOM291S1NWWmJHTTU4Q1k1b0d6WVFSMHNnMEFZZUtDdFdkeURHckQ2dw?oc=5)
 
 ---
 

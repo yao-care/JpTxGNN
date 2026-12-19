@@ -53,6 +53,14 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [【医師が解説】韓国で話題の美容法「オレショット」とは？便秘も脳の老化も防ぐ、オリーブオイルの“最強の摂り方”｜2ページ目 - OTONA SALONE](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBsYU43NW5reTRVd2tmTVhZMXZOYjYxck5VdjJ4YXhESG9UdHNYLUZ1YlZDTUR4OVc0UHM4c3JuYzV3UnBRTll6Vw?oc=5)
+
+2026-12-17
+
+出典: [OTONA SALONE](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBsYU43NW5reTRVd2tmTVhZMXZOYjYxck5VdjJ4YXhESG9UdHNYLUZ1YlZDTUR4OVc0UHM4c3JuYzV3UnBRTll6Vw?oc=5)
+
+---
+
 ### [糖尿病で歯の組織が治りにくいのはなぜ？ 高血糖で硬い組織をつくる力が低下 新潟大が細胞実験で確認](https://news.google.com/rss/articles/CBMiSkFVX3lxTE43VFZVdlRWaDJJTkRVRWEzZGQ0endvOFN5aGZrcy1DbEtrMEVoLTJhYi03T0ZFTG1FVE41M3FwTGN0ZW9qXy1adEpB?oc=5)
 
 2026-12-16
@@ -434,14 +442,6 @@ last_modified_at: 2026-12-19
 2026-11-22
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeHBEd2tWTGtFbzBSYWFnQy1VdmtsWFRPQlBIX3ZxanNDWVRIaGc0QmZkSVVDSFNfMnN4UzVhN05qMXA5bHV6UjFLMTRKWV94ZDhhUVJMeFhoYTh4eDJPSnZpYlhzakNPa3ZsUW1mdzQwcTJIQUxaTUF2Z3JmdFpZY3BVOF9HZzlP?oc=5)
-
----
-
-### [「食後の眠気」は危険！糖尿病や認知症リスクにつながる「血糖値スパイク」を防ぐ毎日の習慣とは](https://news.google.com/rss/articles/CBMihgFBVV95cUxNN2prcUw2UWxfeHBqYWNsVFVYcmFyZVA0NTF0cGl3NzdWYnN2THdHU25pUURBSlRFWUVTaHE3VmtQVVdpRk5rU2pEb1c2NkFfUkhlbGYtQjNaSUNQZ2JFTnVJQjBCcmxVVkNBZXVvZHRyUHJqblU3dEJZNlBmZUlLTDJPdmo2Z9IBggFBVV95cUxORGhpWjBFQTFERFZiSHV4TlhvSk9UX0tDZGYtQTVrQ1hwZmpCU3RKRmR5cFNPQU8zNXhkVmxKZHQxbTJfVXprS0lSQ3ZhUXpvaXNzdEt2SWtWT0kxbVFyTC1iZ1pNdVNfdGtHU3AzRE5ITkc4ZVRnMjF2X3RFWmNyc1p3?oc=5)
-
-2026-11-20
-
-出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMihgFBVV95cUxNN2prcUw2UWxfeHBqYWNsVFVYcmFyZVA0NTF0cGl3NzdWYnN2THdHU25pUURBSlRFWUVTaHE3VmtQVVdpRk5rU2pEb1c2NkFfUkhlbGYtQjNaSUNQZ2JFTnVJQjBCcmxVVkNBZXVvZHRyUHJqblU3dEJZNlBmZUlLTDJPdmo2Z9IBggFBVV95cUxORGhpWjBFQTFERFZiSHV4TlhvSk9UX0tDZGYtQTVrQ1hwZmpCU3RKRmR5cFNPQU8zNXhkVmxKZHQxbTJfVXprS0lSQ3ZhUXpvaXNzdEt2SWtWT0kxbVFyTC1iZ1pNdVNfdGtHU3AzRE5ITkc4ZVRnMjF2X3RFWmNyc1p3?oc=5)
 
 ---
 

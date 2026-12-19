@@ -131,6 +131,16 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [日本で公的な検診が勧められる「がん」は？対象となる“5種類”と検診の役割を解説](https://news.google.com/rss/articles/CBMiX0FVX3lxTE50OGl0bjdfUVh0Q3R0QjFnVndlaUctTC16WGRJY1Z6ek4yZjZJbXZhbkpENjZFSXU4c0JZZ2IzY292V3JDNGlFb2hQZ2FfSDY5ejdxMjVtczBWRVVMdDZr?oc=5)
+
+2026-12-16 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE50OGl0bjdfUVh0Q3R0QjFnVndlaUctTC16WGRJY1Z6ek4yZjZJbXZhbkpENjZFSXU4c0JZZ2IzY292V3JDNGlFb2hQZ2FfSDY5ejdxMjVtczBWRVVMdDZr?oc=5)
+
+---
+
 ### [米Charm TherapeuticsのCBOベバリー・カー氏、AIプラットフォームを手放し急性骨髄性白血病薬1本と新規資金8,000万ドルに賭ける - BigGo ファイナンス](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Da1BMRVFyM1VBYTFWSm1OWHdBTi1KOE1mTlYwTVJzYVJmbjh5NmhRam5USDVzQnlqSHhMdWhyVXBwSk1wUjZEUGxyYkxGcld5dks1b0RtbGRDUQ?oc=5)
 
 2026-12-16 <span class="news-indication-tag">骨髄性白血病</span>
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">対応：「胃がん」→ 既存の適応症；「乳がん」→ 既存の適応症</span>
 
 出典: [メディカルドック](https://news.google.com/rss/articles/CBMiekFVX3lxTE5hQm5sVkxPMVNlOERleHJ6VDFwenk4WlpycTM4b0FEQm9GaC1PT2pjbURhb0VQRVA1eWl4eHhWd081dVJGQW8td28wTk1UNmM3bF8zcFhpZEw0dENRWGZyaE1RUmpNdUV0eG51anNlSVFPRVNDWEdZODhB?oc=5)
-
----
-
-### [HER2陽性転移乳癌で抗HER2治療を3年以上継続し病勢進行のない患者では治療を中止できる可能性【SABCS 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMGs2X0c2TVpCVVV5cnpobkNsLUVQdkU4NzFsNFZUUnM5Vm5RNVZmMEY1MGViTUJ5Y0loOHdIYUpRVUJsNXMyeTNmcmdyd0RLRkZxZDZUenhRU3BwOXhiRzd0Rms0Q0Z1UDNNU0VQVm1fLVk4aVVLaEd5T0Zvd2pvZ0s1ZjAwZnV4?oc=5)
-
-2026-12-12 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
-
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMGs2X0c2TVpCVVV5cnpobkNsLUVQdkU4NzFsNFZUUnM5Vm5RNVZmMEY1MGViTUJ5Y0loOHdIYUpRVUJsNXMyeTNmcmdyd0RLRkZxZDZUenhRU3BwOXhiRzd0Rms0Q0Z1UDNNU0VQVm1fLVk4aVVLaEd5T0Zvd2pvZ0s1ZjAwZnV4?oc=5)
 
 ---
 

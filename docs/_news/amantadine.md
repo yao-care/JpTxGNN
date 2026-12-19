@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Amantadine に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/amantadine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Amantadine 関連ニュース
@@ -168,13 +168,13 @@ last_modified_at: 2026-12-18
 
 ---
 
-### [【インフルエンザ／山形】患者数996人（前週比-21人）・7週連続で注意報レベル｜ニュース](https://news.google.com/rss/articles/CBMic0FVX3lxTE50Qm5DbV80ak94VTdBSnB0SHpxZmNhN2hnUFhvR2R0dWdBQmwwbTh5MzVNSXkyXzdxVXN4ZzRqWG9YenJwdTN3eTBvbDdjVl82SU5PdWxfNHRCdmNLU09obHE5Rk5qWGZHQXVMQmJSdW1jaEU?oc=5)
+### [【インフルエンザ／山形】患者数996人（前週比-21人）・7週連続で注意報レベル - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTFBuVXNWdzZpSDNLMF82SFpKZTc3dXJMcDVyNUNVVUpQVTh2UlFPOUE1ZDdhbXM4cjRKVDMtMlNLa2tQZEVncDYybU5PUnJidE1PeFcxaG9lWkJPbzVtTGJGZ21DMkRCT2FJMjczcEJ3?oc=5)
 
 2026-12-16 <span class="news-indication-tag">インフルエンザ</span>
 
 <span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
 
-出典: [さくらんぼテレビ](https://news.google.com/rss/articles/CBMic0FVX3lxTE50Qm5DbV80ak94VTdBSnB0SHpxZmNhN2hnUFhvR2R0dWdBQmwwbTh5MzVNSXkyXzdxVXN4ZzRqWG9YenJwdTN3eTBvbDdjVl82SU5PdWxfNHRCdmNLU09obHE5Rk5qWGZHQXVMQmJSdW1jaEU?oc=5)
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTFBuVXNWdzZpSDNLMF82SFpKZTc3dXJMcDVyNUNVVUpQVTh2UlFPOUE1ZDdhbXM4cjRKVDMtMlNLa2tQZEVncDYybU5PUnJidE1PeFcxaG9lWkJPbzVtTGJGZ21DMkRCT2FJMjczcEJ3?oc=5) · [さくらんぼテレビ](https://news.google.com/rss/articles/CBMic0FVX3lxTE50Qm5DbV80ak94VTdBSnB0SHpxZmNhN2hnUFhvR2R0dWdBQmwwbTh5MzVNSXkyXzdxVXN4ZzRqWG9YenJwdTN3eTBvbDdjVl82SU5PdWxfNHRCdmNLU09obHE5Rk5qWGZHQXVMQmJSdW1jaEU?oc=5)
 
 ---
 

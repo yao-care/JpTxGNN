@@ -53,6 +53,16 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [【医師が解説】韓国で話題の美容法「オレショット」とは？便秘も脳の老化も防ぐ、オリーブオイルの“最強の摂り方”｜2ページ目 - OTONA SALONE](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBsYU43NW5reTRVd2tmTVhZMXZOYjYxck5VdjJ4YXhESG9UdHNYLUZ1YlZDTUR4OVc0UHM4c3JuYzV3UnBRTll6Vw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">認知症</span> <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [OTONA SALONE](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBsYU43NW5reTRVd2tmTVhZMXZOYjYxck5VdjJ4YXhESG9UdHNYLUZ1YlZDTUR4OVc0UHM4c3JuYzV3UnBRTll6Vw?oc=5)
+
+---
+
 ### [糖尿病で歯の組織が治りにくいのはなぜ？ 高血糖で硬い組織をつくる力が低下 新潟大が細胞実験で確認](https://news.google.com/rss/articles/CBMiSkFVX3lxTE43VFZVdlRWaDJJTkRVRWEzZGQ0endvOFN5aGZrcy1DbEtrMEVoLTJhYi03T0ZFTG1FVE41M3FwTGN0ZW9qXy1adEpB?oc=5)
 
 2026-12-16 <span class="news-indication-tag">糖尿病</span>
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4weFRBX3NSUXpqTU5iX1owc0lmd2VEVVhLQlg0Sk9CaE5WMTNPOFZOSm9EWWNMWk94U3pETXZxY2hscUthY3ZRRTJLZ2dJT3Y5Mm9pS2tlVkFKczVWNDZj?oc=5)
-
----
-
-### [2型糖尿病患者は、アルツハイマー病を発症するリスクが高い。](https://news.google.com/rss/articles/CBMijgFBVV95cUxOVkhuMl96LWVubXhrQXNtUTRLY3lzekRnblBSVDc0ckZLUVhSN2xrdGQ4cGRxZUhTOW41WFo2cTVKUnVwYkhXNU5FWkRHM0hqMWVZM3hpSGk1VmttNldUOXpyWHA5QTktQTBxVVYwc2gwS2JnZTFiX1NHN1BKV0FvX0hEVlFqblI5MWxSUkpR?oc=5)
-
-2026-11-28 <span class="news-indication-tag">アルツハイマー病</span> <span class="news-indication-tag">2型糖尿病</span>
-
-<span class="news-basis">対応：「2型糖尿病」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxOVkhuMl96LWVubXhrQXNtUTRLY3lzekRnblBSVDc0ckZLUVhSN2xrdGQ4cGRxZUhTOW41WFo2cTVKUnVwYkhXNU5FWkRHM0hqMWVZM3hpSGk1VmttNldUOXpyWHA5QTktQTBxVVYwc2gwS2JnZTFiX1NHN1BKV0FvX0hEVlFqblI5MWxSUkpR?oc=5)
 
 ---
 

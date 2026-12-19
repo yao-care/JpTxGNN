@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Doxycycline に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/doxycycline/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Doxycycline 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Doxycycline に関するニュースは？">
-<strong>Doxycycline</strong> には現在 <strong>34 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Doxycycline</strong> には現在 <strong>35 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/doxycycline/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（34 件）
+## 関連ニュース（35 件）
+
+### [愛犬・愛猫の傷病を調査、犬は「外耳炎」、猫は「嘔吐」が最多：「PS保険」のペットメディカルサポート株式会社調べ - Excite エキサイト](https://news.google.com/rss/articles/CBMidEFVX3lxTE9COG5rc0ZFUUN3TFpjeUZuRW8tWjU1cHpGdlgtQjc0bGQ0TTFUR243OENpM0lVWkRKNDdZc2V6S2p0bkN5Z2FaQVRlMXM4X2prSEpmTEZLQ0U0Q2ZLM3dHUk9XNXNvM2pLSUUwN201RXlwYnRa?oc=5)
+
+2026-12-17 <span class="news-indication-tag">外耳炎</span>
+
+<span class="news-basis">対応：「外耳炎」→ 予測適応症「otitis externa」（L5）</span>
+
+出典: [Excite エキサイト](https://news.google.com/rss/articles/CBMidEFVX3lxTE9COG5rc0ZFUUN3TFpjeUZuRW8tWjU1cHpGdlgtQjc0bGQ0TTFUR243OENpM0lVWkRKNDdZc2V6S2p0bkN5Z2FaQVRlMXM4X2prSEpmTEZLQ0U0Q2ZLM3dHUk9XNXNvM2pLSUUwN201RXlwYnRa?oc=5)
+
+---
 
 ### [気管支炎 - NHK ONE](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XSFBadmpxeVNEWGhQMHdPSi1NM3BZM3QwU1pnZ01PSEZvY1gzSzd3ejNSLWtmbkpQY1VjVmRTNFFfN1pLbWtRRlJfcTlDLV9FN0plRWFfdVJrQ3ktdFZJ?oc=5)
 
@@ -100,7 +110,7 @@ last_modified_at: 2026-12-18
 
 <span class="news-basis">対応：「咽頭炎」→ 既存の適応症</span>
 
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zYmJkcE9KeUpCTExncmU1UEN2bkh4YmF4elBYcUUxQzFiLUNPdW55N1Blb2hkSHFVRURvVkhkU05oS0pjdHNmVnduOTJzYTNiUXc?oc=5)
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zYmJkcE9KeUpCTExncmU1UEN2bkh4YmF4elBYcUUxQzFiLUNPdW55N1Blb2hkSHFVRURvVkhkU05oS0pjdHNmVnduOTJzYTNiUXc?oc=5) · [山陽新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IaW16ZUxBM2gtRzlGMGEtQ1UtQ2VGNkEyNjFRczRMUjkwcDlqeU1kZUxXMDVDTTJOSUViQjhhT3I0RUhZM1NKdG1xcWtPbHNZS0xWZXZLWjJ1SHRteGVJLWJUTTU2Z3M?oc=5)
 
 ---
 

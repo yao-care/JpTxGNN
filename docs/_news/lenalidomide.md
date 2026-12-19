@@ -38,6 +38,26 @@ last_modified_at: 2026-12-19
 
 ## 関連ニュース（50 件）
 
+### [ジュエリーはセンスだけで選んで大丈夫？モチーフの意味と贈る相手別の選び方(HALMEK up)](https://news.yahoo.co.jp/articles/5c837355f27739656416de9bf70e9cb910725516?source=rss)
+
+2026-12-19 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/5c837355f27739656416de9bf70e9cb910725516?source=rss)
+
+---
+
+### [わずか数ヶ月で18キロも体重が減ると、がん治療が難しくなる。](https://news.google.com/rss/articles/CBMikAFBVV95cUxPRUtUbHZ5VXlpdWJfWVBiN0dfRWpqQ1YyUWRVMnBDaV9EZFpTbXV0YVlDRVZ3UE9CTlRNNUt0cWRXb1lWTWYwcURmQnFtS1JjU2tpeGdfb3JjUVotMWlnS05pTEkwVnpCUWdYT1IyWlM3dE1nc0dnSjZOYXpiQ2hBeFp4MHhWeWZvN0JXQlhkRk0?oc=5)
+
+2026-12-19 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPRUtUbHZ5VXlpdWJfWVBiN0dfRWpqQ1YyUWRVMnBDaV9EZFpTbXV0YVlDRVZ3UE9CTlRNNUt0cWRXb1lWTWYwcURmQnFtS1JjU2tpeGdfb3JjUVotMWlnS05pTEkwVnpCUWdYT1IyWlM3dE1nc0dnSjZOYXpiQ2hBeFp4MHhWeWZvN0JXQlhkRk0?oc=5)
+
+---
+
 ### [夜更かし、タピオカティーを飲むこと、夜にシャワーを浴びることなどの習慣は、白血病の原因になるのでしょうか？](https://news.google.com/rss/articles/CBMilwFBVV95cUxPNnBadTd3RUtfVDlfYzBicVktVGNVUjNTeGREbjVyajlqUWF3OTJlNEJwQi1iUzFZc3Jvc1ZybjI3R0pjcFQ2d3ZOY3pRZWdTQW5sVXlxbFZuaE1xWHRucVRraXJMRmNxLTVRaFBzc1dJU0RRaFNMME5MVndRS0J2VkQtdWw4Q2Z2M1FiWXRid0Ria3ZrcW5N?oc=5)
 
 2026-12-19 <span class="news-indication-tag">白血病</span>
@@ -58,6 +78,26 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [52歳の女性がステージ4の癌を患っている。医師たちは彼女の「誤った貯蓄習慣」について警告している。](https://news.google.com/rss/articles/CBMirgFBVV95cUxNWnVfa2ZHb083djFCVVZxMWc4Q1RhODdJQlhJVzlKUFFoQ012MTE0V09ob0dQV3g0amxDNTRVZjVGTUxvaVZwTVRaa1Q4ckdyaXlKclViaVRFd1VCNnJlTl9SSVRmTk1WdXpzVUZqVGJCaGF4akxOZDRVU3lFQmVXdE9vUzVwOHRuYnR1THZGS1lQanZUSGktcWxZVUFsN19NRmpsc2RiTmFxeXowX1E?oc=5)
+
+2026-12-18 <span class="news-indication-tag">癌</span>
+
+<span class="news-basis">対応：「癌」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNWnVfa2ZHb083djFCVVZxMWc4Q1RhODdJQlhJVzlKUFFoQ012MTE0V09ob0dQV3g0amxDNTRVZjVGTUxvaVZwTVRaa1Q4ckdyaXlKclViaVRFd1VCNnJlTl9SSVRmTk1WdXpzVUZqVGJCaGF4akxOZDRVU3lFQmVXdE9vUzVwOHRuYnR1THZGS1lQanZUSGktcWxZVUFsN19NRmpsc2RiTmFxeXowX1E?oc=5)
+
+---
+
+### [【特集】｢がん検診｣受診率上げたい…高校生が中学生に伝えるがんのこと「身近な大人へ検診の大切さ」を【長野・茅野市】 - 日テレNEWS NNN](https://news.google.com/rss/articles/CBMif0FVX3lxTE8xZndDM2M3VWF6RENXdGljNUtyTk4xSUVjdF9pS0JINmtvUk5WLWswd0hLYk9Zc1ExUzE2OEpyUjZyRktqTXl0eTFCQXN2QU9feEl1eV9fUVptNUNaNE5rWFgtWU9DY3hxWHdIMlNLb3JQT2VIVl8wdE9FUkc5VVE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [日テレNEWS NNN](https://news.google.com/rss/articles/CBMif0FVX3lxTE8xZndDM2M3VWF6RENXdGljNUtyTk4xSUVjdF9pS0JINmtvUk5WLWswd0hLYk9Zc1ExUzE2OEpyUjZyRktqTXl0eTFCQXN2QU9feEl1eV9fUVptNUNaNE5rWFgtWU9DY3hxWHdIMlNLb3JQT2VIVl8wdE9FUkc5VVE?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ySVk5TUl2SWlqY2VxclVaRHZjQ1ZSRjlGbHZxZHE5bjVHUlhmSjBMU3d6NlI2VGJ2VUdnLVBfWGpUWjZ6alhTY1Y4TDR5eGxPVnFSekNQT19FZnZyRmRv?oc=5)
+
+---
+
 ### [抗PD-1抗体/抗悪性腫瘍剤「キイトルーダ®」「キイジェクト®」「パドセブ™」との併用療法について膀胱癌における術前・術後補助療法としての承認を取得](https://news.google.com/rss/articles/CBMiXkFVX3lxTE44QjV2ekk4aTh0WE54NWdCOHIwYWpOZjFtMXRDaTFHWDJPQWZKTlNGUG1PNWZZNTZGZzNDVF95V3VIaUZsUmZqVzlyZkJnOGJicVQwczMwMGRrZFA1SlE?oc=5)
 
 2026-12-18 <span class="news-indication-tag">悪性腫瘍</span> <span class="news-indication-tag">膀胱癌</span>
@@ -75,6 +115,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/e757c22e839de7e41bd8aa196543ab54234cb123?source=rss)
+
+---
+
+### [レーザー光でがん兆候を発見する新技術、大腸がん研究で…照射から結果まで「5分」認知症や感染症などに応用も](https://news.google.com/rss/articles/CBMif0FVX3lxTFBfandzWWZOZlNTREYycE5zaFRUOGFSX3lYMDVBV1hBbVZLSjAxeUlLc3UwNDhuSlktMzRDZV9BS3ZmWFFBeTBBVjJBVDVsQWlOZ2hQV041Z2l2cHNsZHVtdTYybzlxZllQXzRkYTZTd0VIdy1reHduMVhhZUFrblE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">認知症</span> <span class="news-indication-tag">大腸がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBfandzWWZOZlNTREYycE5zaFRUOGFSX3lYMDVBV1hBbVZLSjAxeUlLc3UwNDhuSlktMzRDZV9BS3ZmWFFBeTBBVjJBVDVsQWlOZ2hQV041Z2l2cHNsZHVtdTYybzlxZllQXzRkYTZTd0VIdy1reHduMVhhZUFrblE?oc=5)
 
 ---
 
@@ -190,7 +240,7 @@ last_modified_at: 2026-12-19
 
 ### [日本で公的な検診が勧められる「がん」は？対象となる“5種類”と検診の役割を解説](https://news.google.com/rss/articles/CBMiX0FVX3lxTE50OGl0bjdfUVh0Q3R0QjFnVndlaUctTC16WGRJY1Z6ek4yZjZJbXZhbkpENjZFSXU4c0JZZ2IzY292V3JDNGlFb2hQZ2FfSDY5ejdxMjVtczBWRVVMdDZr?oc=5)
 
-2026-12-16 <span class="news-indication-tag">がん</span>
+2026-12-16 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
 
 <span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
 
@@ -485,56 +535,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
 
 出典: [建設通信新聞Digital](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBua3NjRlE0UVY1aklrS09ycnJyLU5JT0tYSE5jZmotalpURXRSdlozbTZhb2VXdXpXRVRtdlpkMFR3dndieUdzQXRfdVVCZ1o0VElSTVJ3?oc=5)
-
----
-
-### [髄様甲状腺がん：家族のうち1人が診断された場合、家族全員のリスク評価が必要となります。](https://news.google.com/rss/articles/CBMiogFBVV95cUxNLUNubFRxNDRZM0FwS3F2TEtETno0dEJHdzE0dFd3bGhpa1VMd1FGa1g2dnFadEtjcGRTTmNhbzZRakxrMVVYTjNhWUJnNzJGbUsxdGNUX0xtNk1IMjVqLXlNVm9LeDhfekdzY2R6em1kZHRDMnM3b25YWkJQQzluLWI4aG5vRlkyWTlYVDVrVUhsN254NE1WYU5od2VtSDVOaHc?oc=5)
-
-2026-12-16 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxNLUNubFRxNDRZM0FwS3F2TEtETno0dEJHdzE0dFd3bGhpa1VMd1FGa1g2dnFadEtjcGRTTmNhbzZRakxrMVVYTjNhWUJnNzJGbUsxdGNUX0xtNk1IMjVqLXlNVm9LeDhfekdzY2R6em1kZHRDMnM3b25YWkJQQzluLWI4aG5vRlkyWTlYVDVrVUhsN254NE1WYU5od2VtSDVOaHc?oc=5)
-
----
-
-### [KMT2A遺伝子再構成を有する再発・難治性急性白血病に対する低分子メニン阻害薬enzomenibの有用性を確認【ASH 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMVNRVWhoR0JWa1lhc3RKdUtvMHBoWVNFdjdlV0VlUEluSElmUkVaSEJqNklrYU9xVGZzWlQyVjN6b0ZLSENqYzlCQ0Q3M05FejcyckRrWG5fazRla1hCU3g1MU1MVm9yTjRNSlY2MFdka0lpbmhleDlzMDhZQm9vUXg4N1BJcGZU?oc=5)
-
-2026-12-15 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMVNRVWhoR0JWa1lhc3RKdUtvMHBoWVNFdjdlV0VlUEluSElmUkVaSEJqNklrYU9xVGZzWlQyVjN6b0ZLSENqYzlCQ0Q3M05FejcyckRrWG5fazRla1hCU3g1MU1MVm9yTjRNSlY2MFdka0lpbmhleDlzMDhZQm9vUXg4N1BJcGZU?oc=5)
-
----
-
-### [ドンナイ：腹腔鏡手術で6kgの卵巣腫瘍の摘出に成功。](https://news.google.com/rss/articles/CBMinAFBVV95cUxQUGRpdWRMZFJ4VlhFZy1yR1M5dlpVWXkwc1pPZEUzV0dPZW1YYUxpN0N2T0UzNWg0blFaWUFsMkZ3Q0tVLVZDaEw2NV9YamZqZlhmcGItdy1qUzVicDV5LXFwNG9hSFdJaER4UE9FOWg4REp6TmJxT2ZINFVtUDdBOW1EWU9tLXF2ZjFuMTlqTkNhRnhRSVhTNTlDTnI?oc=5)
-
-2026-12-15 <span class="news-indication-tag">腫瘍</span>
-
-<span class="news-basis">対応：「腫瘍」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQUGRpdWRMZFJ4VlhFZy1yR1M5dlpVWXkwc1pPZEUzV0dPZW1YYUxpN0N2T0UzNWg0blFaWUFsMkZ3Q0tVLVZDaEw2NV9YamZqZlhmcGItdy1qUzVicDV5LXFwNG9hSFdJaER4UE9FOWg4REp6TmJxT2ZINFVtUDdBOW1EWU9tLXF2ZjFuMTlqTkNhRnhRSVhTNTlDTnI?oc=5)
-
----
-
-### [小4男子が休み時間に「鉛筆の芯だけ取り出す」　見事な長い芯に「意味わからんくて本当可愛い」(LIMO)](https://news.yahoo.co.jp/articles/2f790f03c3ab0a746bf0daf1dea9c943d47a01b0?source=rss)
-
-2026-12-15 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/2f790f03c3ab0a746bf0daf1dea9c943d47a01b0?source=rss)
-
----
-
-### [ドンナイ：腹腔鏡手術で6kgの卵巣腫瘍の摘出に成功。](https://news.google.com/rss/articles/CBMimwFBVV95cUxQTkxxajIySFhNR3I2MnhHNkpXZHVsUjdYc2w4aWRJQ2paMkp3QU9YcUNVUkdteW5mX0tyUVBBWFZ3d2xYdG1oOTZjQ09kVXBsZTBKWVJOajFVWTZpWmNuOTJCeTVEZjVmQ1hLOUpqSGhGTUxjdk9CT3NaVFJDeFkyQjZqaGVCcFN3aDhqYmx5WU9hcEdFXzFlRm9Scw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">腫瘍</span>
-
-<span class="news-basis">対応：「腫瘍」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQTkxxajIySFhNR3I2MnhHNkpXZHVsUjdYc2w4aWRJQ2paMkp3QU9YcUNVUkdteW5mX0tyUVBBWFZ3d2xYdG1oOTZjQ09kVXBsZTBKWVJOajFVWTZpWmNuOTJCeTVEZjVmQ1hLOUpqSGhGTUxjdk9CT3NaVFJDeFkyQjZqaGVCcFN3aDhqYmx5WU9hcEdFXzFlRm9Scw?oc=5)
 
 ---
 

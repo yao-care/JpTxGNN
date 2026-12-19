@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "咽頭炎 (pharyngitis) に関する健康ニュース。ニュース 3 件、関連医薬品 4 件。"
 permalink: /news/pharyngitis/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # 咽頭炎 (pharyngitis) 関連ニュース
@@ -46,7 +46,7 @@ last_modified_at: 2026-12-18
 
 2026-12-16
 
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zYmJkcE9KeUpCTExncmU1UEN2bkh4YmF4elBYcUUxQzFiLUNPdW55N1Blb2hkSHFVRURvVkhkU05oS0pjdHNmVnduOTJzYTNiUXc?oc=5)
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zYmJkcE9KeUpCTExncmU1UEN2bkh4YmF4elBYcUUxQzFiLUNPdW55N1Blb2hkSHFVRURvVkhkU05oS0pjdHNmVnduOTJzYTNiUXc?oc=5) · [山陽新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IaW16ZUxBM2gtRzlGMGEtQ1UtQ2VGNkEyNjFRczRMUjkwcDlqeU1kZUxXMDVDTTJOSUViQjhhT3I0RUhZM1NKdG1xcWtPbHNZS0xWZXZLWjJ1SHRteGVJLWJUTTU2Z3M?oc=5)
 
 ---
 

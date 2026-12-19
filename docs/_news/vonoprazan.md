@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Vonoprazan に関する健康ニュース。予測適応症 8 件。"
 permalink: /news/vonoprazan/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-19
 ---
 
 # Vonoprazan 関連ニュース
@@ -41,6 +41,16 @@ last_modified_at: 2026-12-16
 </div>
 
 ## 関連ニュース（17 件）
+
+### [十二指腸潰瘍の症状は？…主な原因はピロリ菌 薬の副作用で発症することも](https://news.google.com/rss/articles/CBMijAFBVV95cUxPRElGQlRXMkF2OVV2YlFLMGRha2tCTXpVclRNSjMwR0F2QkI2cGttdTNJSjJoVHZaOG5ieG5sYjZmZUM4WllBZzRWU3hWV2pheEhxNG5HYUpoWlItMTR6LV85SUxyazJHQVhldWUtcFRPbkM5M2VKYUpndnV1Y2ZXbUdOdlNGOGRBOWx3cw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">十二指腸潰瘍</span>
+
+<span class="news-basis">対応：「十二指腸潰瘍」→ 既存の適応症</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxPRElGQlRXMkF2OVV2YlFLMGRha2tCTXpVclRNSjMwR0F2QkI2cGttdTNJSjJoVHZaOG5ieG5sYjZmZUM4WllBZzRWU3hWV2pheEhxNG5HYUpoWlItMTR6LV85SUxyazJHQVhldWUtcFRPbkM5M2VKYUpndnV1Y2ZXbUdOdlNGOGRBOWx3cw?oc=5)
+
+---
 
 ### [猫のカプセル薬による食道炎を防ぐための服用後の重要動作](https://news.google.com/rss/articles/CBMickFVX3lxTE9xcndiR2tJcWpMSDZvTzVUbDhWbVNEYWsxdHVlemU4cmtkOHdqekxfbDhQSExNZE11eGxNMFpqVzhROFp0N2lyN1JTTUUyMGE1OUs2VXk3SHl3VXo1bkN6N3M2RzZMc1dtd0R2SFdEbmdfUQ?oc=5)
 
@@ -109,16 +119,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">対応：「食道炎」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iaHBhUzFWMk9rSU8yRS1SbHRzWGhXZ3FDME5RbzdzTXYtSVRFaHlyRGFtalBqYmtDT2ViSzAwUnJjU0JCa1hpVmRiNVN0QW9yY083c3hOd0k5LTJCRmo0?oc=5)
-
----
-
-### [十二指腸潰瘍の症状は？…主な原因はピロリ菌 薬の副作用で発症することも](https://news.google.com/rss/articles/CBMijAFBVV95cUxPRElGQlRXMkF2OVV2YlFLMGRha2tCTXpVclRNSjMwR0F2QkI2cGttdTNJSjJoVHZaOG5ieG5sYjZmZUM4WllBZzRWU3hWV2pheEhxNG5HYUpoWlItMTR6LV85SUxyazJHQVhldWUtcFRPbkM5M2VKYUpndnV1Y2ZXbUdOdlNGOGRBOWx3cw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">十二指腸潰瘍</span>
-
-<span class="news-basis">対応：「十二指腸潰瘍」→ 既存の適応症</span>
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxPRElGQlRXMkF2OVV2YlFLMGRha2tCTXpVclRNSjMwR0F2QkI2cGttdTNJSjJoVHZaOG5ieG5sYjZmZUM4WllBZzRWU3hWV2pheEhxNG5HYUpoWlItMTR6LV85SUxyazJHQVhldWUtcFRPbkM5M2VKYUpndnV1Y2ZXbUdOdlNGOGRBOWx3cw?oc=5)
 
 ---
 

@@ -42,6 +42,76 @@ last_modified_at: 2026-12-19
 
 ## 関連ニュース（50 件）
 
+### [AIRSTAR代表・杉元隆太郎さん、大腸がんを公表し治療に専念 天草出身、学生起業から民泊・ホテル70棟以上の運営への経歴と歩み](https://news.google.com/rss/articles/CBMickFVX3lxTE1EYk5lVHEtWmluZWdOdHRPMUZsX1d4Vk5tV0gxOHpRY055Y2MzSWlnckJITmNScUZhYWxWYmFKdDNCMXNkUWNyVlFJZTRBck5hR1k2Vi1zeUZWZE9KTGtURnhZZnhmRlI1WVllQVlocEJHUQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">大腸がん</span>
+
+<span class="news-basis">対応：「大腸がん」→ 予測適応症「直腸粘液腺癌 (rectum mucinous adenocarcinoma)」（L5）、予測適応症「colon mucinous adenocarcinoma」（L5）</span>
+
+出典: [https://mediadogs.jp/](https://news.google.com/rss/articles/CBMickFVX3lxTE1EYk5lVHEtWmluZWdOdHRPMUZsX1d4Vk5tV0gxOHpRY055Y2MzSWlnckJITmNScUZhYWxWYmFKdDNCMXNkUWNyVlFJZTRBck5hR1k2Vi1zeUZWZE9KTGtURnhZZnhmRlI1WVllQVlocEJHUQ?oc=5)
+
+---
+
+### [「初めて見たかも」財津和夫、大腸がん公表から9年〝78歳の激レア姿〟に「確か結構背は高いんだよね」「超超素敵!!」の声 - Excite エキサイト](https://news.google.com/rss/articles/CBMibkFVX3lxTE41NDJVa250amZXbmJRSFp4YnBDOUVmRTlDWnpEOG92Y0JxSnlUdnppVmRuWksyMzhBdjFiTDdBSEZhSUdhYmxfTmlMYVBpWmd6MmlsQjE5YlF4OGdPU3pmWW02WUZNd2d6WTlxTzJn?oc=5)
+
+2026-12-19 <span class="news-indication-tag">大腸がん</span>
+
+<span class="news-basis">対応：「大腸がん」→ 予測適応症「直腸粘液腺癌 (rectum mucinous adenocarcinoma)」（L5）、予測適応症「colon mucinous adenocarcinoma」（L5）</span>
+
+出典: [Excite エキサイト](https://news.google.com/rss/articles/CBMibkFVX3lxTE41NDJVa250amZXbmJRSFp4YnBDOUVmRTlDWnpEOG92Y0JxSnlUdnppVmRuWksyMzhBdjFiTDdBSEZhSUdhYmxfTmlMYVBpWmd6MmlsQjE5YlF4OGdPU3pmWW02WUZNd2d6WTlxTzJn?oc=5)
+
+---
+
+### [落語家・立川談四楼、脳梗塞と大腸がんで療養中 今後についても言及](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtT2FVWlh0RjViYXFCRTdvOEo4b0IwZXY0NVBvc3dmTkxjLXpJYlREQk5wbE9QT0dWdjBqTXhDSlpHWGhuU25vMkdzVFJGMFUtNnFNeklIR1daMVQwUFE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">大腸がん</span>
+
+<span class="news-basis">対応：「大腸がん」→ 予測適応症「直腸粘液腺癌 (rectum mucinous adenocarcinoma)」（L5）、予測適応症「colon mucinous adenocarcinoma」（L5）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtT2FVWlh0RjViYXFCRTdvOEo4b0IwZXY0NVBvc3dmTkxjLXpJYlREQk5wbE9QT0dWdjBqTXhDSlpHWGhuU25vMkdzVFJGMFUtNnFNeklIR1daMVQwUFE?oc=5)
+
+---
+
+### [立川志らく、脳梗塞と大腸がん療養の立川談四楼にエール “政治思想”真逆も「互いに尊重し合っている」](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBFMVpZaG9nNlVEeTdVay1Vd09lbXMtN2V1SjJ2Tll5V1NVeUx0bzlKMklDaEN5RmJvT2dZalJJZDJfYkZUdmFQNzNTZXJzMTVpeWNHdk9xY3g2MUUwdEN4cWEzVQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">大腸がん</span>
+
+<span class="news-basis">対応：「大腸がん」→ 予測適応症「直腸粘液腺癌 (rectum mucinous adenocarcinoma)」（L5）、予測適応症「colon mucinous adenocarcinoma」（L5）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBFMVpZaG9nNlVEeTdVay1Vd09lbXMtN2V1SjJ2Tll5V1NVeUx0bzlKMklDaEN5RmJvT2dZalJJZDJfYkZUdmFQNzNTZXJzMTVpeWNHdk9xY3g2MUUwdEN4cWEzVQ?oc=5)
+
+---
+
+### [【独自】大腸がん検診、７割超 １ 年未受診 早期発見が要も定着道半ば](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9kQ1lzamRGdjVvcVNVR3VySmlDZWZqcVd2SUhaci1tTlJZbDk0bEU3MGdELXZUTjBnbmk5ZVF0NEZnUEVYRHVfQUIzUThxZDNIV3BQSkRNR0p3QzVPXzlmX1o4aw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">大腸がん</span>
+
+<span class="news-basis">対応：「大腸がん」→ 予測適応症「直腸粘液腺癌 (rectum mucinous adenocarcinoma)」（L5）、予測適応症「colon mucinous adenocarcinoma」（L5）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9kQ1lzamRGdjVvcVNVR3VySmlDZWZqcVd2SUhaci1tTlJZbDk0bEU3MGdELXZUTjBnbmk5ZVF0NEZnUEVYRHVfQUIzUThxZDNIV3BQSkRNR0p3QzVPXzlmX1o4aw?oc=5) · [北海道新聞デジタル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSWs1aUxySmxLZkJxQTVJenJnV192R180c1drN21IX0gyZmVwYmNDRVo4eXRKeVYza1JHV2ppWjB4MllSd0hlTkRTVmRZX0J0UWRkNVFoaHEySEtpb2RxYXhmZGxmMG9fQW1QNWwtLWFlZXBhRnZZbnlPeDNIRi1QeXJSLU9wYWd6?oc=5)
+
+---
+
+### [【写真・画像】【独自】大腸がん検診、７割超１年未受診 早期発見が要も定着道半ば | | 全国のニュース](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqSnpmUmJPcTAzbUkzaGsxRHh6cURRcVoxSVBtdVhfcU9ybngwY290blFMamc2bVVvUjNVbzUzcVZEdy01ejVQLWxpQndDajI1MDNDc01FUFAtb0JUTU5rV2lZWHc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">大腸がん</span>
+
+<span class="news-basis">対応：「大腸がん」→ 予測適応症「直腸粘液腺癌 (rectum mucinous adenocarcinoma)」（L5）、予測適応症「colon mucinous adenocarcinoma」（L5）</span>
+
+出典: [佐賀新聞](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqSnpmUmJPcTAzbUkzaGsxRHh6cURRcVoxSVBtdVhfcU9ybngwY290blFMamc2bVVvUjNVbzUzcVZEdy01ejVQLWxpQndDajI1MDNDc01FUFAtb0JUTU5rV2lZWHc?oc=5)
+
+---
+
+### [レーザー光でがん兆候を発見する新技術、大腸がん研究で…照射から結果まで「5分」認知症や感染症などに応用も](https://news.google.com/rss/articles/CBMif0FVX3lxTFBfandzWWZOZlNTREYycE5zaFRUOGFSX3lYMDVBV1hBbVZLSjAxeUlLc3UwNDhuSlktMzRDZV9BS3ZmWFFBeTBBVjJBVDVsQWlOZ2hQV041Z2l2cHNsZHVtdTYybzlxZllQXzRkYTZTd0VIdy1reHduMVhhZUFrblE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">認知症</span> <span class="news-indication-tag">大腸がん</span>
+
+<span class="news-basis">対応：「大腸がん」→ 予測適応症「直腸粘液腺癌 (rectum mucinous adenocarcinoma)」（L5）、予測適応症「colon mucinous adenocarcinoma」（L5）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBfandzWWZOZlNTREYycE5zaFRUOGFSX3lYMDVBV1hBbVZLSjAxeUlLc3UwNDhuSlktMzRDZV9BS3ZmWFFBeTBBVjJBVDVsQWlOZ2hQV041Z2l2cHNsZHVtdTYybzlxZllQXzRkYTZTd0VIdy1reHduMVhhZUFrblE?oc=5)
+
+---
+
 ### [乳房切らない乳がん治療例を報告 “マイブレスト、マイチョイス”尊重 江戸川病院](https://news.google.com/rss/articles/CBMiXEFVX3lxTE55RWU4cXY5NkFwZmtkSVZ2aTZDVFVvdmlvUjFkNW5RdU5BWlNuTzY0X0dob1ZtdjJWakZ2NGFWYkJJdGVCUGUzYnk1QnBDaFBXbFFSY1RMdjVJSTlS?oc=5)
 
 2026-12-18 <span class="news-indication-tag">乳がん</span>
@@ -149,6 +219,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">対応：「結腸がん」→ 予測適応症「直腸粘液腺癌 (rectum mucinous adenocarcinoma)」（L5）、予測適応症「colon mucinous adenocarcinoma」（L5）</span>
 
 出典: [山陽新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTFBLTmFUY2tyWVM3cm9vYVJKanBZbWh0WXRjVnZvN3JLTlVBVHcyUTFveWQwWWpmOTl0SlVnV1NpWWhBZWlJWkJxaXV1dmdXckNyQmRSRkRqQ3RBVllDM042MzRuV1V6ZDlmSXZ1VDdBQQ?oc=5)
+
+---
+
+### [日本で公的な検診が勧められる「がん」は？対象となる“5種類”と検診の役割を解説](https://news.google.com/rss/articles/CBMiX0FVX3lxTE50OGl0bjdfUVh0Q3R0QjFnVndlaUctTC16WGRJY1Z6ek4yZjZJbXZhbkpENjZFSXU4c0JZZ2IzY292V3JDNGlFb2hQZ2FfSDY5ejdxMjVtczBWRVVMdDZr?oc=5)
+
+2026-12-16 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE50OGl0bjdfUVh0Q3R0QjFnVndlaUctTC16WGRJY1Z6ek4yZjZJbXZhbkpENjZFSXU4c0JZZ2IzY292V3JDNGlFb2hQZ2FfSDY5ejdxMjVtczBWRVVMdDZr?oc=5)
 
 ---
 
@@ -459,86 +539,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">対応：「小細胞肺がん」→ 既存の適応症</span>
 
 出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiSEFVX3lxTE03T216N1pIN0JuWjQ0UENucVlNdzI1SC1nYWVwb2xlZFpNS0RSdGVCTlI3azhyb0NkdWZOSThScXhsTkVJdUlSTw?oc=5)
-
----
-
-### [HR陽性HER2陰性早期乳癌に対するWGSベースctDNA測定では臨床的再発の2年前にctDNAを検出【SABCS 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUnZrbGJBa1JBYzdxR1g1WUszV0pvZnI4VFBYbWNFbVNURjI2cnhkM2J5Wmw4NGZfRzVMZ1ZIeWZGOWo5Sl9MUDZZZGVaTFlwY3ZrZzlOSUFDZ25lc0Vva1NhbXVmX1d2SlVTZXRBakJZSFI5azFob1N1cmJvMUpVMk1fUHlPcGcy?oc=5)
-
-2026-12-13 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
-
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUnZrbGJBa1JBYzdxR1g1WUszV0pvZnI4VFBYbWNFbVNURjI2cnhkM2J5Wmw4NGZfRzVMZ1ZIeWZGOWo5Sl9MUDZZZGVaTFlwY3ZrZzlOSUFDZ25lc0Vva1NhbXVmX1d2SlVTZXRBakJZSFI5azFob1N1cmJvMUpVMk1fUHlPcGcy?oc=5)
-
----
-
-### [「毎日ヨーグルトを食べているから安心」は危険？　実は「大腸がん」リスクを高める5つの“落とし穴”【医師解説】](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0ZHp1Y2t6RXJhZEhhNTE5RUJKbUIwRXQzRWJCSG1UTTZlUGhIOUZUbEZQTW9WRHVwR3p3NzZESlBPYnBySmxoTjlHTUJsa2JPTjRYMElxNnEwdWI5aExFRkliZ3PSAWpBVV95cUxNZzhDX1RoeThWRzRkd1dtdWluUk1sY3BVVGd1aTZVbklSdHZOQVRtSHd2c1JOTHBzMlFrRUNjZmprVmNOY19DU3hsT3VRc3pwZHNWemozQ0xlQ2ZXa29PdGxOLWRweldJdE1n?oc=5)
-
-2026-12-13 <span class="news-indication-tag">大腸がん</span>
-
-<span class="news-basis">対応：「大腸がん」→ 予測適応症「直腸粘液腺癌 (rectum mucinous adenocarcinoma)」（L5）、予測適応症「colon mucinous adenocarcinoma」（L5）</span>
-
-出典: [Infoseek](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0ZHp1Y2t6RXJhZEhhNTE5RUJKbUIwRXQzRWJCSG1UTTZlUGhIOUZUbEZQTW9WRHVwR3p3NzZESlBPYnBySmxoTjlHTUJsa2JPTjRYMElxNnEwdWI5aExFRkliZ3PSAWpBVV95cUxNZzhDX1RoeThWRzRkd1dtdWluUk1sY3BVVGd1aTZVbklSdHZOQVRtSHd2c1JOTHBzMlFrRUNjZmprVmNOY19DU3hsT3VRc3pwZHNWemozQ0xlQ2ZXa29PdGxOLWRweldJdE1n?oc=5)
-
----
-
-### [「バカの壁」がベストセラー、愛猫との別れ、心筋梗塞、肺がんで闘病...89歳・養老孟司さんの近影に「先生お元気そうで安心しました」「笑顔がチャーミング」 (西スポWEB OTTO!)](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVzhPWk05V3Z4OEJ5dDdFNmlUY0ZfaWp0YThpbE93UGNLUmRGWjZrRFROYVhJeHJhbGd5YXN3SHVFNWdPU2JCNDZNb3VuVDFIaGQ2T3BFRW1nZmZ5TUpSVjFIRVo2bTFzOVdid0ZjYllRbThVM0NoZUk3V3ItUjZVRGIzbVlWeEVBU25KNkhR?oc=5)
-
-2026-12-13 <span class="news-indication-tag">肺がん</span> <span class="news-indication-tag">心筋梗塞</span>
-
-<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVzhPWk05V3Z4OEJ5dDdFNmlUY0ZfaWp0YThpbE93UGNLUmRGWjZrRFROYVhJeHJhbGd5YXN3SHVFNWdPU2JCNDZNb3VuVDFIaGQ2T3BFRW1nZmZ5TUpSVjFIRVo2bTFzOVdid0ZjYllRbThVM0NoZUk3V3ItUjZVRGIzbVlWeEVBU25KNkhR?oc=5)
-
----
-
-### [画像64 / 227＞「限りなく黒です」医師に乳がんを告知された誕生日！抗がん剤から手術にいたるまでを赤裸々に描く【インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTFAwbWNJQXlxUWpmdlRxb2lWdHZlem9lc3lVQmJzeGZuTkthUGluZlRrT1BXcDdILU45VEg3WHBZWjJmSkRtM2JDdTV6cm9aYzNIM19QUlNIa2dyWmwtX0w1ZGJ4clJTX3V1OUpPSVZR?oc=5)
-
-2026-12-13 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFAwbWNJQXlxUWpmdlRxb2lWdHZlem9lc3lVQmJzeGZuTkthUGluZlRrT1BXcDdILU45VEg3WHBZWjJmSkRtM2JDdTV6cm9aYzNIM19QUlNIa2dyWmwtX0w1ZGJ4clJTX3V1OUpPSVZR?oc=5)
-
----
-
-### [肝がん、乳がんが多い都道府県は？「がんの県民性」を知る｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Ea3d1VDlKNTgwODlqWlhRb3Rvcm9OcWVGdWVXWk4tdWpCTTBkNTJIQldzbnBoWDZ3UlZnOEFhWmZCU3Nxb0Nvcm5JZ09BbjBUV3hBdEd5dGxpMG93czRV?oc=5)
-
-2026-12-13 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span> <span class="news-indication-tag">肝がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Ea3d1VDlKNTgwODlqWlhRb3Rvcm9OcWVGdWVXWk4tdWpCTTBkNTJIQldzbnBoWDZ3UlZnOEFhWmZCU3Nxb0Nvcm5JZ09BbjBUV3hBdEd5dGxpMG93czRV?oc=5)
-
----
-
-### [夫婦は二人とも大腸がんを患っている。](https://news.google.com/rss/articles/CBMidEFVX3lxTE41aU1tZks0UHdJc2J1VjV1TC1fR3dpaUxhd1RFWmE2T0NVN3dtTE01M0ZmWFZ2NkJpdEtoUmFkdVVyVDg3WTd4NGQ0Zzc4dGtDOHRTLXlDTTczWWpFaWUwRDJtT3ZSSlpWdjBFSmdvYzJfb2pR?oc=5)
-
-2026-12-13 <span class="news-indication-tag">大腸がん</span>
-
-<span class="news-basis">対応：「大腸がん」→ 予測適応症「直腸粘液腺癌 (rectum mucinous adenocarcinoma)」（L5）、予測適応症「colon mucinous adenocarcinoma」（L5）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMidEFVX3lxTE41aU1tZks0UHdJc2J1VjV1TC1fR3dpaUxhd1RFWmE2T0NVN3dtTE01M0ZmWFZ2NkJpdEtoUmFkdVVyVDg3WTd4NGQ0Zzc4dGtDOHRTLXlDTTczWWpFaWUwRDJtT3ZSSlpWdjBFSmdvYzJfb2pR?oc=5)
-
----
-
-### [センチネルリンパ節に1～2個のマクロ転移を認める早期乳癌に腋窩治療の省略は統計的非劣性を示さず【SABCS 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMHU1ZHc5dzRocGNWT0Z6X2JBM29HNVpkT2tXWVM0Ynh2VmhZS3huX3F6NVAyV1hrb2VMUUlBMWNBMG1yQVByYzViTmx2VlYzYkRCXy1ycVNtOFlPbW45RFNHYXc2Ykt1bkFVdmM3R3lJTzBXX1hFdGkwVEp3NmkxbXNISFpPb3VX?oc=5)
-
-2026-12-13 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
-
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMHU1ZHc5dzRocGNWT0Z6X2JBM29HNVpkT2tXWVM0Ynh2VmhZS3huX3F6NVAyV1hrb2VMUUlBMWNBMG1yQVByYzViTmx2VlYzYkRCXy1ycVNtOFlPbW45RFNHYXc2Ykt1bkFVdmM3R3lJTzBXX1hFdGkwVEp3NmkxbXNISFpPb3VX?oc=5)
-
----
-
-### [高リスクHR陽性HER2陰性早期乳癌に対する術後アベマシクリブ上乗せはPIK3CA遺伝子変異例や浸潤性小葉癌では効果が弱まる可能性【SABCS 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSkJEYnVpQVkyMjI5YVhPdS1CMXI4dHVvRnJDNDN3NVVwSTBqcDJsMGt3UWpJWHJZZWpUdHJXUFNUdFktVlRwVXgweG43UWRlN0QyOWJHM2RlcVBMY0VYWk1sZnhBT1hlOHJFTjFLMkJMX3V2NElPQXhpR2tLeWJ5ZnJfNGlobHBz?oc=5)
-
-2026-12-13 <span class="news-indication-tag">癌</span> <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
-
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSkJEYnVpQVkyMjI5YVhPdS1CMXI4dHVvRnJDNDN3NVVwSTBqcDJsMGt3UWpJWHJZZWpUdHJXUFNUdFktVlRwVXgweG43UWRlN0QyOWJHM2RlcVBMY0VYWk1sZnhBT1hlOHJFTjFLMkJMX3V2NElPQXhpR2tLeWJ5ZnJfNGlobHBz?oc=5)
 
 ---
 

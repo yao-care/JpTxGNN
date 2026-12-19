@@ -37,6 +37,26 @@ last_modified_at: 2026-12-19
 
 ## 関連ニュース（50 件）
 
+### [その発熱、本当にただの風邪？ 国内で再流行の「エムポックス（サル痘）」、症状・潜伏期間・感染経路 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Odml3VF9GamJDQ2JCTjNhRmltcHkxRUVzMGhTZHdBR0t2ZjZNYmM2MmpqaF93NDE2S2hsbEhxVEdieVVlQm9wa0lKRmJMRWo4SG5UekdlWlE0eDZDSTM0OVhYMzV5ajJuNDJCVkRn?oc=5)
+
+2026-12-19 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Odml3VF9GamJDQ2JCTjNhRmltcHkxRUVzMGhTZHdBR0t2ZjZNYmM2MmpqaF93NDE2S2hsbEhxVEdieVVlQm9wa0lKRmJMRWo4SG5UekdlWlE0eDZDSTM0OVhYMzV5ajJuNDJCVkRn?oc=5) · [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/975bd0d228ef130156d1ca0679403e9c95d00ff0?source=rss)
+
+---
+
+### [RESCENEウォニ、風邪と発熱で19日のファンサイン会を欠席 登録者240万人超の個人YouTubeと巨済出身リーダーの経歴](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBMLUZoZTMySzFGZm9CaERvbkxoQXBqRU5ZU09rcjd2eE9oZVJVNWlMX2dRcmo3dW02Xzd2TkFpM1NyNVF0bjNybWJRek1ySXBydDM2Q1VpSDhjbXA4SHRNcXQ0QQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
+出典: [https://mediadogs.jp/](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBMLUZoZTMySzFGZm9CaERvbkxoQXBqRU5ZU09rcjd2eE9oZVJVNWlMX2dRcmo3dW02Xzd2TkFpM1NyNVF0bjNybWJRek1ySXBydDM2Q1VpSDhjbXA4SHRNcXQ0QQ?oc=5)
+
+---
+
 ### [その発熱、本当にただの風邪？ 国内で再流行の「エムポックス（サル痘）」、症状・潜伏期間・感染経路 - All About（オールアバウト）](https://news.google.com/rss/articles/CBMizgFBVV95cUxPUDF6TWxHUHNkRDRIZWRjZ21LZlBlb1BmYWkyRzVFbVg3M05RU3hHYk91ay01dEVRU0w0SkxUNVdUMDRtSXFaTG1HeFg1UEgyUmp3RU45X0oxVi1uVGcwZE4wUmZqdFJjeEVJUDJua3ZIX0dTdHlGNHBDT1JfX1FLWnhNYTZPQTAwREtla0VYNUhyRHUwUXZUUXNiUEdRM0lhMEhvcDlTMUw3bjF6Rm94U2RNTTBTUkF2anFtQjhzbFZ3UjdxQTBsVUhfZjkxZw?oc=5)
 
 2026-12-18 <span class="news-indication-tag">風邪</span>
@@ -514,26 +534,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">対応：「風邪」→ 既存の適応症</span>
 
 出典: [TRILL](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9FLUpZVElkX2xreEpBZ0tLdXRQSEdCOHRFWW8wVGY3YWpBbUZ4ZG5hNFZXNlNraEFkcUdJNE0tTDM2cElvMXNQbnJ5Z3JnZEk?oc=5)
-
----
-
-### [国際高麗人参シンポジウムで紅参の抗老化作用やアトピー性皮膚炎緩和効果に関する科学的知見を発表](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mdXFNSFlBWl9VMHFJTlR0RTJpT0ROMV9OQW9vUzkzLXdfajVIeTdDeG85WnhJUlhYZ1BnX0t6OFJOalVKOHZSbjYxYV9FYTFWV3VsSDJLa1J6Vmc?oc=5)
-
-2026-12-08 <span class="news-indication-tag">アトピー性皮膚炎</span>
-
-<span class="news-basis">対応：「アトピー性皮膚炎」→ 既存の適応症</span>
-
-出典: [朝日新聞](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mdXFNSFlBWl9VMHFJTlR0RTJpT0ROMV9OQW9vUzkzLXdfajVIeTdDeG85WnhJUlhYZ1BnX0t6OFJOalVKOHZSbjYxYV9FYTFWV3VsSDJLa1J6Vmc?oc=5)
-
----
-
-### [アトピー性皮膚炎に新たな治療の選択肢、1日1回の飲み薬候補で皮膚症状とかゆみが改善 - DAILYSUN NEW YORK](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLbEFsQWpWVmc0YzdsclRFM3lEZFNpVHFoOVM0OG1hbWswLXBiRHFQSGNXM2dfYmlmYkxoM2VkSE14MnYyb3hKMm0yampwZV9BdmNKcEs5OTJIVWdSS1h5YQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">アトピー性皮膚炎</span>
-
-<span class="news-basis">対応：「アトピー性皮膚炎」→ 既存の適応症</span>
-
-出典: [DAILYSUN NEW YORK](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLbEFsQWpWVmc0YzdsclRFM3lEZFNpVHFoOVM0OG1hbWswLXBiRHFQSGNXM2dfYmlmYkxoM2VkSE14MnYyb3hKMm0yampwZV9BdmNKcEs5OTJIVWdSS1h5YQ?oc=5)
 
 ---
 

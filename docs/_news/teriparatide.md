@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Teriparatide に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/teriparatide/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-19
 ---
 
 # Teriparatide 関連ニュース
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-12
 </div>
 
 ## 関連ニュース（13 件）
+
+### [十二指腸潰瘍の症状は？…主な原因はピロリ菌 薬の副作用で発症することも](https://news.google.com/rss/articles/CBMijAFBVV95cUxPRElGQlRXMkF2OVV2YlFLMGRha2tCTXpVclRNSjMwR0F2QkI2cGttdTNJSjJoVHZaOG5ieG5sYjZmZUM4WllBZzRWU3hWV2pheEhxNG5HYUpoWlItMTR6LV85SUxyazJHQVhldWUtcFRPbkM5M2VKYUpndnV1Y2ZXbUdOdlNGOGRBOWx3cw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">十二指腸潰瘍</span>
+
+<span class="news-basis">対応：「十二指腸潰瘍」→ 予測適応症「十二指腸潰瘍 (duodenal ulcer) (duodenal ulcer (disease))」（L5）</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxPRElGQlRXMkF2OVV2YlFLMGRha2tCTXpVclRNSjMwR0F2QkI2cGttdTNJSjJoVHZaOG5ieG5sYjZmZUM4WllBZzRWU3hWV2pheEhxNG5HYUpoWlItMTR6LV85SUxyazJHQVhldWUtcFRPbkM5M2VKYUpndnV1Y2ZXbUdOdlNGOGRBOWx3cw?oc=5)
+
+---
 
 ### [「十二指腸潰瘍」の『原因』は5つの習慣！粘膜を弱める“あの身近な薬”とは？ (2026年12月7日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBbkExRTk1QUZKY1VnLVQtTGVsMXJndkR3THdJa2cwTzZHM056OF9DRGFOUUk1M0ZoMi12MW9pQUVVdXRTbF9NNUxwdUE3ZEVNNzBOMzdIdmc2RGxjVHc?oc=5)
 
@@ -100,16 +110,6 @@ last_modified_at: 2026-12-12
 <span class="news-basis">対応：「無月経」→ 予測適応症「無月経 (Amenorrhea) (amenorrhea (disease))」（L5）</span>
 
 出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxNMzRKaWxVT0NWdkRPbEl6dlB3Q0hlLVBoWkcweTA5Rjk4VVRhNklkTDRLZXlkUWpGajdDbUdudlRTbm5ZTjlGbjBZNGhqQ3hqOERWaXIzVlpsdkFJc1Q3Z0swUWpXTnh5UVJibGlBQS1HMm1HN1Z1cjRFaHlXY21VemJjMXpYSlRiZ2pDdjVOZmt3THlBTmc?oc=5)
-
----
-
-### [十二指腸潰瘍の症状は？…主な原因はピロリ菌 薬の副作用で発症することも](https://news.google.com/rss/articles/CBMijAFBVV95cUxPRElGQlRXMkF2OVV2YlFLMGRha2tCTXpVclRNSjMwR0F2QkI2cGttdTNJSjJoVHZaOG5ieG5sYjZmZUM4WllBZzRWU3hWV2pheEhxNG5HYUpoWlItMTR6LV85SUxyazJHQVhldWUtcFRPbkM5M2VKYUpndnV1Y2ZXbUdOdlNGOGRBOWx3cw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">十二指腸潰瘍</span>
-
-<span class="news-basis">対応：「十二指腸潰瘍」→ 予測適応症「十二指腸潰瘍 (duodenal ulcer) (duodenal ulcer (disease))」（L5）</span>
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxPRElGQlRXMkF2OVV2YlFLMGRha2tCTXpVclRNSjMwR0F2QkI2cGttdTNJSjJoVHZaOG5ieG5sYjZmZUM4WllBZzRWU3hWV2pheEhxNG5HYUpoWlItMTR6LV85SUxyazJHQVhldWUtcFRPbkM5M2VKYUpndnV1Y2ZXbUdOdlNGOGRBOWx3cw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Rasagiline に関する健康ニュース。予測適応症 6 件。"
 permalink: /news/rasagiline/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Rasagiline 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Rasagiline に関するニュースは？">
-<strong>Rasagiline</strong> には現在 <strong>10 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
+<strong>Rasagiline</strong> には現在 <strong>9 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/rasagiline/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（10 件）
+## 関連ニュース（9 件）
 
 ### [週に一度歌うことでパーキンソン病患者の顔の柔軟性が改善される可能性、新しい研究が示唆](https://news.google.com/rss/articles/CBMiPEFVX3lxTE9kS1hDclRERExVNEZqS1VHVlk5Y1R0cmNkZmQzRHdOZ0UyTjdualBfRG1IbWJTbGZXd2VQRw?oc=5)
 
@@ -127,16 +127,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">対応：「若年性パーキンソン病」→ 予測適応症「paralysis agitans, juvenile, of Hunt」（L5）</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNdWY5dDRydS1kRGpPWFVHaHdWTldZWkVBdHpOY2dRMEVUVDNKblFBMTdUS1U2UU9aLUhsc3ozdUFfLWN6UmZWbXJEb01oOExNQ3J6aDFqZFJlbldVVmNWZUc4ZEJYQU1Db0VmdXd0RG1MeElBbXg4RjFvMEI3Q2tTMWVjeHNtMm5OdVlrcnB3?oc=5) · [メディカルドック](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NakRYSk4yVHFTQmdZUXRtanV3SXI1YU02amZHU2lMOF9TQ1RjSHAxX0NHT3dBSVpCeWtKSEUxdnVGLUdyb0c3eGhrMDJRb3JPVFhLT0tzT1JtRnlzT2R4dkUwUQ?oc=5)
-
----
-
-### [生活習慣と健康・慢性疾患をつなぐ腸内細菌の「対照的な2つの媒介軸」を発見 ― 日本人約6,800人の大規模解析から「腸活」のエビデンスを提示 ｜関連資料・リリース](https://news.google.com/rss/articles/CBMic0FVX3lxTFBtQnZTTWRFc3pWVWJxb3FJdWE0WDhTSVJjM01CaW1TR3FkYjdIWDlmdTlIejBpdmRLWG1fcDVuaU92QVE1VWx2dXBwSXUyc29RMFZhcXhOVEQtWWlPY3JCQ1VBS3JCRGhDT1NLYTUxN1M5RHc?oc=5)
-
-2026-11-19 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">パーキンソン病</span>
-
-<span class="news-basis">対応：「パーキンソン病」→ 既存の適応症</span>
-
-出典: [保健指導リソースガイド](https://news.google.com/rss/articles/CBMic0FVX3lxTFBtQnZTTWRFc3pWVWJxb3FJdWE0WDhTSVJjM01CaW1TR3FkYjdIWDlmdTlIejBpdmRLWG1fcDVuaU92QVE1VWx2dXBwSXUyc29RMFZhcXhOVEQtWWlPY3JCQ1VBS3JCRGhDT1NLYTUxN1M5RHc?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Candesartan に関するニュースは？">
-<strong>Candesartan</strong> には現在 <strong>20 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>Candesartan</strong> には現在 <strong>21 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/candesartan/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（20 件）
+## 関連ニュース（21 件）
+
+### [わずか数か月で髪も眉毛もまつ毛も失った……26歳で全身性脱毛症を発症した女性 恋愛も結婚も諦めていた彼女が35歳で気づいた本心 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9sdFUzRHkyQmVLZWhacDdDZFpqdXlSNWRscWpsbkN3dFVzTHlqTVFIZ0xqYzdHeXdreGhMWEJPTURkZDJoX2tqOFBYQ0g5SGdSaFBoQkplZ05BTmtHaFBiR280UjZPam96RWZSVEFB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">脱毛症</span>
+
+<span class="news-basis">対応：「脱毛症」→ 予測適応症「脱毛症 (alopecia)」（L5）</span>
+
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9sdFUzRHkyQmVLZWhacDdDZFpqdXlSNWRscWpsbkN3dFVzTHlqTVFIZ0xqYzdHeXdreGhMWEJPTURkZDJoX2tqOFBYQ0g5SGdSaFBoQkplZ05BTmtHaFBiR280UjZPam96RWZSVEFB?oc=5)
+
+---
 
 ### [「スポーツウィッグ®だからできる」ー脱毛症当事者の実体験から生まれたスポーツができる医療用ウィッグを手がける株式会社ハリイの想いー](https://news.google.com/rss/articles/CBMiYkFVX3lxTE45UXlJUThIZEw1YWNNZVpvaFR0U3JWS0FEM3ZLcjJOOTBlRWFVU29iZDJQaVdabVpQX3VZYzB3OGZrNFFZelJKM3h4U0FGdGJ1d0ZSVTREcGF4RktOUVhiNE9R?oc=5)
 

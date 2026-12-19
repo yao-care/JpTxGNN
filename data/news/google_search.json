@@ -1,668 +1,317 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-19T05:19:09.423189+00:00",
-  "count": 63,
+  "fetched_at": "2026-12-19T12:18:39.520972+00:00",
+  "count": 94,
   "queries": [
-    "寒冷蕁麻疹",
-    "封入体筋炎",
-    "尋常性ざ瘡",
-    "尋常性疣贅",
-    "小児不応性血球減少症",
-    "小細胞肺がん",
-    "小細胞肺癌",
-    "小腸クローン病",
-    "尾骨過可動症",
-    "尿管ポリープ",
-    "尿細管性アシドーシス",
-    "巨大乳頭結膜炎",
-    "常染色体劣性慢性肉芽腫症",
-    "幻覚剤乱用",
-    "幽門痙攣",
-    "広場恐怖症",
-    "強直性脊椎炎",
-    "強迫性障害",
-    "強迫症",
-    "後腹膜腫瘍",
-    "心因性運動障害",
-    "心筋虚血",
-    "心臓線維肉腫",
-    "急性伝染性結膜炎",
-    "急性喉頭咽頭炎",
-    "急性喉頭蓋炎",
-    "急性尿酸性腎症",
-    "急性尿酸腎症",
-    "急性痘瘡状苔癬状粃糠疹",
-    "急性肺性心",
-    "急性間欠性ポルフィリン症",
-    "性病性リンパ肉芽腫",
-    "悪性胸膜中皮腫",
-    "悪性腎硬化症",
-    "悪性腫瘍",
-    "悪性高血圧性腎疾患",
-    "感冒",
-    "感染後症候群",
-    "慢性C型肝炎",
-    "慢性C型肝炎ウイルス感染",
-    "慢性チック症",
-    "慢性チック障害",
-    "慢性中耳炎",
-    "慢性副鼻腔炎",
-    "慢性歯肉炎",
-    "慢性篩骨洞炎",
-    "慢性肺性心",
-    "慢性萎縮性肢端皮膚炎",
-    "慢性骨髄性白血病",
-    "抗ARS抗体症候群",
-    "抜毛症",
-    "抜毛癖",
-    "振戦せん妄",
-    "接合部型表皮水疱症",
-    "敗血症ペスト",
-    "新型コロナ後遺症",
-    "新生児溶血性疾患",
-    "日光口唇炎",
-    "智歯周囲炎",
-    "暴露性角膜炎"
+    "先天性プロトロンビン欠乏症",
+    "先天性魚鱗癬様紅皮症",
+    "光線性口唇炎",
+    "免疫介在性壊死性ミオパチー",
+    "兎眼性角膜炎",
+    "入眠・睡眠維持障害",
+    "入眠障害",
+    "内反性乳頭腫",
+    "内臓カルシフィラキシス",
+    "円形脱毛症",
+    "冠動脈性心疾患",
+    "冠攣縮性狭心症",
+    "前悪性腫瘍",
+    "前立腺平滑筋腫",
+    "前立腺線維腫",
+    "前立腺部尿道尿路上皮癌",
+    "副鼻腔炎",
+    "化膿性関節炎",
+    "十二指腸潰瘍",
+    "十二指腸潰瘍穿孔",
+    "十二指腸胃逆流",
+    "十二指腸閉塞",
+    "単球性白血病",
+    "原因不明の多因子性肺高血圧症",
+    "原発性肺リンパ腫",
+    "原発性遺伝性緑内障",
+    "口角炎",
+    "古典的スティッフパーソン症候群",
+    "呼吸不全",
+    "呼吸器奇形",
+    "咽頭ジフテリア",
+    "咽頭炎",
+    "喉頭気管炎",
+    "喉頭炎",
+    "喉頭蓋炎",
+    "喉頭蓋腫瘍",
+    "嚢胞性腫瘍",
+    "壊死性ミオパチー",
+    "壊死性潰瘍性歯肉炎",
+    "声帯ポリープ",
+    "変形性股関節症",
+    "変形性膝関節症",
+    "変形性関節症",
+    "外耳炎",
+    "外耳道炎",
+    "外陰潰瘍",
+    "外陰炎",
+    "外陰腟カンジダ症",
+    "外陰腟炎",
+    "外陰膣カンジダ症",
+    "外陰逆性毛包性角化症",
+    "多クローン性高粘稠度症候群",
+    "多発性内分泌腫瘍症",
+    "大腸がん",
+    "大腸脂肪腫",
+    "女性乳癌",
+    "好酸球増多筋痛症候群",
+    "好酸球性膿疱性毛包炎",
+    "妄想性パーソナリティ障害",
+    "子宮ポリープ"
   ],
   "failed": 0,
   "news": [
     {
-      "id": "0fc18758b1d7",
-      "title": "ジェンキュリクス、肺がん「METエクソン14スキッピング」診断製品で食品医薬品安全処（MFDS）から初承認 - 매일경제",
-      "published": "2026-12-18T01:07:52+00:00",
-      "summary": "ジェンキュリクス、肺がん「METエクソン14スキッピング」診断製品で食品医薬品安全処（MFDS）から初承認&nbsp;&nbsp;매일경제",
+      "id": "4eca749f56f9",
+      "title": "わずか数か月で髪も眉毛もまつ毛も失った……26歳で全身性脱毛症を発症した女性 恋愛も結婚も諦めていた彼女が35歳で気づいた本心 - au Webポータル",
+      "published": "2026-12-18T21:52:11+00:00",
+      "summary": "わずか数か月で髪も眉毛もまつ毛も失った……26歳で全身性脱毛症を発症した女性 恋愛も結婚も諦めていた彼女が35歳で気づいた本心&nbsp;&nbsp;au Webポータル",
       "sources": [
         {
-          "name": "매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5EdE9na20zMTFvSHlmZWV0TTI2UFA4dmg0S2RoTmlqWEJiX2tPQ0NjemVYZ2hTSF9PRE9jalRSN1NMYUJOWERIaklGWG5NR2s?oc=5"
+          "name": "au Webポータル",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9sdFUzRHkyQmVLZWhacDdDZFpqdXlSNWRscWpsbkN3dFVzTHlqTVFIZ0xqYzdHeXdreGhMWEJPTURkZDJoX2tqOFBYQ0g5SGdSaFBoQkplZ05BTmtHaFBiR280UjZPam96RWZSVEFB?oc=5"
         }
       ],
-      "query": "小細胞肺がん"
+      "query": "円形脱毛症"
     },
     {
-      "id": "598c659db1bc",
-      "title": "米イオバンスのフレッド・ボクト氏：アムタグビは商用患者1,000人を治療、肺がん申請は2027年に予定 - BigGo ファイナンス",
-      "published": "2026-12-17T11:08:00+00:00",
-      "summary": "米イオバンスのフレッド・ボクト氏：アムタグビは商用患者1,000人を治療、肺がん申請は2027年に予定&nbsp;&nbsp;BigGo ファイナンス",
+      "id": "82462721f9c0",
+      "title": "円形脱毛症治療に革命！治りにくい人にも効く薬、そのしくみとは - 日本経済新聞",
+      "published": "2026-12-18T09:36:02+00:00",
+      "summary": "円形脱毛症治療に革命！治りにくい人にも効く薬、そのしくみとは&nbsp;&nbsp;日本経済新聞",
       "sources": [
         {
-          "name": "BigGo ファイナンス",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8ySVdrYkdFeG5SY0Z6UmppeHFTODRLWk1YNkY4MkdNQzRObDA4SzNpMXN4UFlQZ04tZGc0TzNUSi1nVjFZLTdBQW1NMEpBUVJOdVVlYl91WkV2Zw?oc=5"
+          "name": "日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84NDlmTHpXeDJMY0hnMkFKdTBRUjhsdGdRZGJsYUdyQ1pKRVliZ2Y0bUxHTzJaRmNZVmlEYWpBeHBaUjlOQnZKX3VBREd4WlNmOHF3SWFWMTZQSWpoWHVCeU5iRGlETDJPZDI4?oc=5"
         }
       ],
-      "query": "小細胞肺がん"
+      "query": "円形脱毛症"
     },
     {
-      "id": "d77bbeae856e",
-      "title": "エラサカ、脳移行性PRMT5阻害薬を最大5億2000万ドルで導入 - 더파마뉴스",
-      "published": "2026-12-17T04:02:49+00:00",
-      "summary": "エラサカ、脳移行性PRMT5阻害薬を最大5億2000万ドルで導入&nbsp;&nbsp;더파마뉴스",
-      "sources": [
-        {
-          "name": "더파마뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORHVSYmtsaWJuNHNHLWdiSXZ5TEVici13aUJHMmttOTlUX2JPeXBreTZ5cU92NF94LVhYWEM0Ny1YaENnSEdWSTNsdlVXa25mYnBUeHA1d2ZZTUdGOVdtV1FXMTcyZ0FCZzNJU2wtRGx1S2RZc3ltUF91UGFJZ1B1aVkwYTFEbjJEdTlmdlh1eVh1R3FfcEdCNjdkUE1rZnlmaVE?oc=5"
-        }
-      ],
-      "query": "小細胞肺がん"
-    },
-    {
-      "id": "fdf8c234015d",
-      "title": "画像 | ｢おまかせします｣とは言わない…78歳でステージ3Aの｢小細胞肺がん｣と診断された落合恵子さんの\"自分で選ぶ\"決意 - 東洋経済オンライン",
-      "published": "2026-12-17T00:00:00+00:00",
-      "summary": "画像 | ｢おまかせします｣とは言わない…78歳でステージ3Aの｢小細胞肺がん｣と診断された落合恵子さんの\"自分で選ぶ\"決意&nbsp;&nbsp;東洋経済オンライン",
-      "sources": [
-        {
-          "name": "東洋経済オンライン",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jOV83WlJCVndzX1NmclBJSzNVaXdFMGNjb1dzUndhcEE2clJ4b3JrUDZjMTR4bURiR1VNcXBWU0ZEVGxpMkhrMTgzSWJ6RUtDOFNGaWhaR2lpdUczS1E?oc=5"
-        }
-      ],
-      "query": "小細胞肺がん"
-    },
-    {
-      "id": "b975a84163f4",
-      "title": "タグリッソと抗がん剤を併用されたことのある肺がん患者さんへインタビュー - がん情報サイト「オンコロ」",
-      "published": "2026-12-16T08:58:40+00:00",
-      "summary": "タグリッソと抗がん剤を併用されたことのある肺がん患者さんへインタビュー&nbsp;&nbsp;がん情報サイト「オンコロ」",
-      "sources": [
-        {
-          "name": "がん情報サイト「オンコロ」",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKTVloc2EwdXhQREJPV1pMLWNDUmtpSzhJOFhHTjVxNy1Zck8wbkRTci1WdVBwTGVzSU1zcU04Zmd0a1g3TDBPUE5tZUhjZ28yMjBr?oc=5"
-        }
-      ],
-      "query": "小細胞肺がん"
-    },
-    {
-      "id": "d64764377f4d",
-      "title": "チロシンキナーゼ阻害剤「ゾンゲルチニブ」 進行性非小細胞肺がん治療P1b試験で好結果 ベーリンガーインゲルハイム - 医薬通信社",
-      "published": "2026-12-15T08:58:47+00:00",
-      "summary": "チロシンキナーゼ阻害剤「ゾンゲルチニブ」 進行性非小細胞肺がん治療P1b試験で好結果 ベーリンガーインゲルハイム&nbsp;&nbsp;医薬通信社",
-      "sources": [
-        {
-          "name": "医薬通信社",
-          "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPc1ZxZEk3dGNZQ2dhZDFxS2kzOTRTV1VULWQwZGMyTGVEaXJwRnVBQjYwUlYzRUJPM1cwdVRoNTlheGhQa2RqaWQtMXFLRS1tRXBWdmRvRHduUTJ4MEhickE4LVhaZmJxS3JrTzVaODREbnYyM2JrZXBEa1Vobi1aUjA3eGxDRnR6SnlfczM5Mlk0bGJpYkU5RmdGeVl0MlZ1enhaQm84NzRxOXZxZXBxQ0VHeE9DV1lwczVEV1NXendXSU1pZzFRdTdETzliMTNMaUpDcjlreS0zZFkyQnFRZ0U3cVRDZGpsbjRZbWpOSVVnSnd0ZFBwazFWU2d6elBzRTBhS0RtX2haVjFEVEVnMVBUWGFrOVpYck9CVDBFeHAzTzA1VWx4UndxYm54T2JTdmsyT3hIZ3l4UW11d3UyRUp1dDlHRzlFTkJWUW5uWnFGZ0RfbEdITUZR?oc=5"
-        }
-      ],
-      "query": "小細胞肺がん"
-    },
-    {
-      "id": "84ca7e2f2aa1",
-      "title": "小細胞肺がん2次治療、lurbinectedin単剤・併用でOS改善せず（LAGOON）／JTO｜CareNet.com - CareNet.com",
-      "published": "2026-12-14T19:00:00+00:00",
-      "summary": "小細胞肺がん2次治療、lurbinectedin単剤・併用でOS改善せず（LAGOON）／JTO｜CareNet.com&nbsp;&nbsp;CareNet.com",
-      "sources": [
-        {
-          "name": "CareNet.com",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqZTNNYlFJTVM4VEwyNlJ5bG1Td290Mkg4RDhuZ0hXUm1mYktUT2RRVVlHOFFzeEhSNGlBY25KU21idmF6WUNrU1E0TzhJblRSOEZSeFVWSGlfMFpUc0tJ?oc=5"
-        }
-      ],
-      "query": "小細胞肺がん"
-    },
-    {
-      "id": "cb3eab87790d",
-      "title": "EGFR exon20挿入変異陽性進行NSCLCの初回治療、経口sunvozertinibが有効（WU-KONG28）／NEJM - CareNet.com",
-      "published": "2026-12-13T08:00:00+00:00",
-      "summary": "EGFR exon20挿入変異陽性進行NSCLCの初回治療、経口sunvozertinibが有効（WU-KONG28）／NEJM&nbsp;&nbsp;CareNet.com",
-      "sources": [
-        {
-          "name": "CareNet.com",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04dzQtUTVCUlVIUGEtemp4RncySHBsWFl5VGlhaDNIT3ZtN3NNbmNxclp2akk0MlZSQmI0ZldRam02WGZ5MmQxcnpndlZQaEVaVEluaUtuNF9DQ2NzcVNj?oc=5"
-        }
-      ],
-      "query": "小細胞肺がん"
-    },
-    {
-      "id": "8d0965cc7bf8",
-      "title": "エーザイの経口抗がん剤「タレトレクチニブ」、英国でROS1陽性肺がんに販売承認 - Infoseek",
-      "published": "2026-12-12T09:53:53+00:00",
-      "summary": "エーザイの経口抗がん剤「タレトレクチニブ」、英国でROS1陽性肺がんに販売承認&nbsp;&nbsp;Infoseek",
-      "sources": [
-        {
-          "name": "Infoseek",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZVlNVbFNGQ2lZd2lETVlxc3ZLa05vQXg5ajI1YTFEWkhHLU1DTlNCb0poVmZJSWx3SHp5VzVQbExpQkZvc3BnZ0Fhd0NRT01DMWhxbm96Rk1vSzh2X19v0gFkQVVfeXFMTWxOMjZxQzRDNE90NER6M2dBczJtbE5oVW8tSm9meWxkSkd3bEwtR2NHWHRxLWZ6UHc1M3o1ekxFanpCbjdLdnpCTlhHUkg1bHFtdTY5T0dzY1pUVU50LTVVeGVYeQ?oc=5"
-        }
-      ],
-      "query": "小細胞肺がん"
-    },
-    {
-      "id": "778681d8e332",
-      "title": "抗PD-1抗体/抗悪性腫瘍剤「キイトルーダ®」「キイジェクト®」「パドセブ™」との併用療法について膀胱癌における術前・術後補助療法としての承認を取得 - MSD",
-      "published": "2026-12-18T06:00:00+00:00",
-      "summary": "抗PD-1抗体/抗悪性腫瘍剤「キイトルーダ®」「キイジェクト®」「パドセブ™」との併用療法について膀胱癌における術前・術後補助療法としての承認を取得&nbsp;&nbsp;MSD",
-      "sources": [
-        {
-          "name": "MSD",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44QjV2ekk4aTh0WE54NWdCOHIwYWpOZjFtMXRDaTFHWDJPQWZKTlNGUG1PNWZZNTZGZzNDVF95V3VIaUZsUmZqVzlyZkJnOGJicVQwczMwMGRrZFA1SlE?oc=5"
-        }
-      ],
-      "query": "小細胞肺癌"
-    },
-    {
-      "id": "777c95fbba1e",
-      "title": "【米国がん協会（ACS）の報告書】がん患者のほぼ半数（49.2%）が喫煙歴がある | Tweeter BreakingＮews－ツイッ速！ - Howl.Link",
-      "published": "2026-12-17T10:14:47+00:00",
-      "summary": "【米国がん協会（ACS）の報告書】がん患者のほぼ半数（49.2%）が喫煙歴がある | Tweeter BreakingＮews－ツイッ速！&nbsp;&nbsp;Howl.Link",
-      "sources": [
-        {
-          "name": "Howl.Link",
-          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8ybEFSSkRTWnJTSDlPVDlBLVdFdUNNRVBBUkVENFl6UVNHX2JJSHBob0JYbVpzZWNaZjYw?oc=5"
-        }
-      ],
-      "query": "小細胞肺癌"
-    },
-    {
-      "id": "32ddf9d2ea15",
-      "title": "画像58 / 71＞「鍵閉めたよね？」何度確認しても不安が消えない!?強迫性障害の原因は家庭環境に？どんな障害があっても「自身を大事に」作者の思い【インタビュー】 - ウォーカープラス",
-      "published": "2026-12-17T16:39:04+00:00",
-      "summary": "画像58 / 71＞「鍵閉めたよね？」何度確認しても不安が消えない!?強迫性障害の原因は家庭環境に？どんな障害があっても「自身を大事に」作者の思い【インタビュー】&nbsp;&nbsp;ウォーカープラス",
-      "sources": [
-        {
-          "name": "ウォーカープラス",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VcUZLLXpvbl9kY0lqVlJRa1J5QnZwTmZuZ2dITVlneTVaWnhpcHJtNmRucHk3b3g3TVdJeXNFejZlOXRUX0xxaUQ2V2xPYXFZREZvSTB2OHhCamYyZTViTFlyTThQTTVlbi1JWV93?oc=5"
-        }
-      ],
-      "query": "強迫性障害"
-    },
-    {
-      "id": "9e34b9348a2c",
-      "title": "＜画像142 / 209＞【SDGs漫画】「強迫性障害を発症した話」著：ゆめの - ウォーカープラス",
-      "published": "2026-12-17T13:57:01+00:00",
-      "summary": "＜画像142 / 209＞【SDGs漫画】「強迫性障害を発症した話」著：ゆめの&nbsp;&nbsp;ウォーカープラス",
-      "sources": [
-        {
-          "name": "ウォーカープラス",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HSUp1VE9iRTl3NW14bThuUUxNX1NqNlZMOE9LUHlpcDFMOE1OdEVkUHFCS2R3LUMtUVptZzZ1eEU2WlFrc3BjeDE2cEM1M1A2TFFpOFphMnE4WEJIVGlLU3BrSFFNN0ZCd2xOa1BR?oc=5"
-        }
-      ],
-      "query": "強迫性障害"
-    },
-    {
-      "id": "59b8aeed9010",
-      "title": "＜画像91 / 209＞【SDGs漫画】「強迫性障害を発症した話」著：ゆめの - ウォーカープラス",
-      "published": "2026-12-17T07:32:19+00:00",
-      "summary": "＜画像91 / 209＞【SDGs漫画】「強迫性障害を発症した話」著：ゆめの&nbsp;&nbsp;ウォーカープラス",
-      "sources": [
-        {
-          "name": "ウォーカープラス",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtU3ZOaGpwWEtSRlhiQllyOHlkdmpCR3JYb09UTm5oaWdJQWMwdjFTWnFVaTZSX19Bc1NrcmJUaW12b0JzeFpNaVRLVWcwU3hDWDBHYWIydjk2czBqV3FGMUVzN0VUVHQtci1Jb3B3?oc=5"
-        }
-      ],
-      "query": "強迫性障害"
-    },
-    {
-      "id": "1ea089900616",
-      "title": "オ・ユナ妊娠させ姿消したパク・ジョンチョル、イ・ヨンドゥと新生活…『禁じられた女』ヘソン家 - 조선일보",
-      "published": "2026-12-17T06:40:00+00:00",
-      "summary": "オ・ユナ妊娠させ姿消したパク・ジョンチョル、イ・ヨンドゥと新生活…『禁じられた女』ヘソン家&nbsp;&nbsp;조선일보",
-      "sources": [
-        {
-          "name": "조선일보",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPN2o0cEJIbFpQaXYydkpLb2E1WUs5bG5zMG82WGhOeGFGQU1HVVNQX3BwNUxDUnVMeGl0UlVsQmpUSWM4aFlUNzR3d3VoR0tJbTNuNzJ3cnlCZmh0YUF3Mk5yeGdlTURMeUxnOTE0SmJMbEE4T3ZFTEgxSHZvNDM4YmFHaFBXeVk?oc=5"
-        }
-      ],
-      "query": "強迫性障害"
-    },
-    {
-      "id": "8cfbefa9dfd7",
-      "title": "画像1 / 71＞「鍵閉めたよね？」何度確認しても不安が消えない!?強迫性障害の原因は家庭環境に？どんな障害があっても「自身を大事に」作者の思い【インタビュー】 - ウォーカープラス",
-      "published": "2026-12-16T15:13:58+00:00",
-      "summary": "画像1 / 71＞「鍵閉めたよね？」何度確認しても不安が消えない!?強迫性障害の原因は家庭環境に？どんな障害があっても「自身を大事に」作者の思い【インタビュー】&nbsp;&nbsp;ウォーカープラス",
-      "sources": [
-        {
-          "name": "ウォーカープラス",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5a2dhQzRrc25vOVVnR0NJRTY5cEtiWDBvREJiQ180VW5sTGpsSTE4b3VNd0xYMU91QTJQTWVfT3lVV1JtM0swcHpRWEs3ckpWak1UMEhuTjZSc1pveUgwSjhBLUR1UU01SUdoQm1B?oc=5"
-        }
-      ],
-      "query": "強迫性障害"
-    },
-    {
-      "id": "3c7168319954",
-      "title": "2神経回路 「習慣」に関わる 京都大のチーム発表 - 沖縄タイムス社",
-      "published": "2026-12-15T18:57:00+00:00",
-      "summary": "2神経回路 「習慣」に関わる 京都大のチーム発表&nbsp;&nbsp;沖縄タイムス社",
-      "sources": [
-        {
-          "name": "沖縄タイムス社",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5bEk5WWZMc3R2dnFqaG9OcXk3ZXNGMFZXcm9kVzNQMTlXdzg4OVNjZjdDLW1DOU5NcW9waHhPc3VVTjZmZTgzdjdueDJnNDRnanAzeWprSGY5YjRkNWc?oc=5"
-        }
-      ],
-      "query": "強迫性障害"
-    },
-    {
-      "id": "2bc345646daa",
-      "title": "画像7 / 71＞「鍵閉めたよね？」何度確認しても不安が消えない!?強迫性障害の原因は家庭環境に？どんな障害があっても「自身を大事に」作者の思い【インタビュー】 - ウォーカープラス",
-      "published": "2026-12-15T16:58:06+00:00",
-      "summary": "画像7 / 71＞「鍵閉めたよね？」何度確認しても不安が消えない!?強迫性障害の原因は家庭環境に？どんな障害があっても「自身を大事に」作者の思い【インタビュー】&nbsp;&nbsp;ウォーカープラス",
-      "sources": [
-        {
-          "name": "ウォーカープラス",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqS25wNzI1aWtOMWF5a1RiYTNlczc5NEVLVHdiOGxveDBhWGxrOXRZVHYyb25GREVVb2x3X2FMRzU2ZEtHUUw1djFfR2psWWptRHJycnNodzc5SU8wN3JBZ1JUaXBGVGNPQVg5R2tn?oc=5"
-        }
-      ],
-      "query": "強迫性障害"
-    },
-    {
-      "id": "4e52513d731d",
-      "title": "画像241 / 311＞【モンズース著】『洗濯物を干していたら助けを求められた話』『汚部屋で起きた不思議な出来事』『家族から放置されて発達障害に気づかないまま大人になりました』 - ウォーカープラス",
-      "published": "2026-12-15T10:51:37+00:00",
-      "summary": "画像241 / 311＞【モンズース著】『洗濯物を干していたら助けを求められた話』『汚部屋で起きた不思議な出来事』『家族から放置されて発達障害に気づかないまま大人になりました』&nbsp;&nbsp;ウォーカープラス",
-      "sources": [
-        {
-          "name": "ウォーカープラス",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uNHBzakM0U0R5emR5YndTb1AyZDVjRElLbkVjaS1vSU9rMHpZX3lpTmVYQVNfVzZadjV4M01SV1NWMjRvZWYxMnVUQ1BCM082MHFXU0F5VVpNU2NSREhaUjVnZTlsTWxHWVk2UUV3?oc=5"
-        }
-      ],
-      "query": "強迫性障害"
-    },
-    {
-      "id": "6d83b6ae4984",
-      "title": "強迫性障害でいつも手袋を着けている少年。心を開いた看護師との別れの日、「最後にしてほしいこと」とは？／ナース漫画 - ウォーカープラス",
-      "published": "2026-12-15T05:30:17+00:00",
-      "summary": "強迫性障害でいつも手袋を着けている少年。心を開いた看護師との別れの日、「最後にしてほしいこと」とは？／ナース漫画&nbsp;&nbsp;ウォーカープラス",
-      "sources": [
-        {
-          "name": "ウォーカープラス",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94cGM0LXFkbzE2Y0FIOVF3WFpkdUE0Y1p0MnlmSmtxQ29MTUFib21RUHlCOUR4VHBSQnJBWkp3M2l2NFVvTkdjNlo1V0ZvazZVM1lKRWFB0gFbQVVfeXFMTW1wXzJEam9lYzY2WjUyemlnUHJWMFE1c0VYQXJoNU5WV09kNVJYeTZOaHFCcVZlb1pLRmZ6MEs1S1U5c2l1UXlwaE9ZQXF1UGZtNkpkYVlscXdBaw?oc=5"
-        }
-      ],
-      "query": "強迫性障害"
-    },
-    {
-      "id": "eb997eb4d7fb",
-      "title": "『繰り返すことの民俗学 私のフィールドはどこにある？』辻本侑生著（柏書房） - 読売新聞",
-      "published": "2026-12-18T06:20:00+00:00",
-      "summary": "『繰り返すことの民俗学 私のフィールドはどこにある？』辻本侑生著（柏書房）&nbsp;&nbsp;読売新聞",
-      "sources": [
-        {
-          "name": "読売新聞",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpZzEyR0ZOaHgzX01ibFF5aFV2ZFZ6UGM5cXcxV2hfdi1DRkVadi1zNzlFTDNPanBVS1BfOF9PVjV4N1ROR0RRSjdBWWNMbVBCZG0tLWY1REF1Q3JxYzRRWWE0TlVRTjBweDhseURhTEhfdmg0d3c?oc=5"
-        }
-      ],
-      "query": "強迫症"
-    },
-    {
-      "id": "20c2b006c992",
-      "title": "イ・セヨン「強迫症、私を縛るもの多い…直そうと努力」 - 조선일보",
-      "published": "2026-12-17T13:51:00+00:00",
-      "summary": "イ・セヨン「強迫症、私を縛るもの多い…直そうと努力」&nbsp;&nbsp;조선일보",
-      "sources": [
-        {
-          "name": "조선일보",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPakRQSTVLVERvSmpfS1pTVXFXQ29lN2RaMjd5aDIteXJHakRXdnN4MEozQjVfNF85S196TkQwYmxfUEM1bkk0V1JPeUwtWDlTNzhpOFFoRXM4TktXbmtBanNKajJqRFkxazNITk80RE43NjNvWmR2VUFSVkE0YUFkaGhaaUVJUXc?oc=5"
-        }
-      ],
-      "query": "強迫症"
-    },
-    {
-      "id": "367ac30dbb5c",
-      "title": "常陸宮さま（91）が脳梗塞と診断され入院 意識はあり会話もできる状態 - テレ朝NEWS",
-      "published": "2026-12-14T06:22:50+00:00",
-      "summary": "常陸宮さま（91）が脳梗塞と診断され入院 意識はあり会話もできる状態&nbsp;&nbsp;テレ朝NEWS",
-      "sources": [
-        {
-          "name": "テレ朝NEWS",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE04TktjQXVQNVZEZzJjSHBmdHVub0pKRGF5dk1ZQUtiN1ppUG91eWNrN0hQM3BwNWkxLS1oZi1OUW0xUDFuY1YyZDJUU19NVkNISUV3MW5Nc2M2anFBWkFEdGJ6TGc0QkNpMTU1UFFObUsxUQ?oc=5"
-        }
-      ],
-      "query": "心筋虚血"
-    },
-    {
-      "id": "a7340f014ed9",
-      "title": "12月14日医療ニュース速報：安価で手軽な美容施術で旧正月のお祝いを台無しにしないようご注意ください。 - Vietnam.vn",
-      "published": "2026-12-14T04:29:25+00:00",
-      "summary": "12月14日医療ニュース速報：安価で手軽な美容施術で旧正月のお祝いを台無しにしないようご注意ください。&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONFZpdWVzYTFMVi1XRFFRUlRZclU5RWROTHRJU0RBd1NBdEZSQkpQeDZCS0xkWkJUOHNIbXBRdTRwMy03LV9JcE1DYkFuLTRlQzV0a3l3UVh5azBvTHo5a0hoSnZyS2l5ZFVFUWw5c01FZ2g4dDFjX0Jid0R6em9rVE1LVE5DOF9Vd2M5Mks4Q1hFX3VTRXkxMA?oc=5"
-        }
-      ],
-      "query": "心筋虚血"
-    },
-    {
-      "id": "732365c7f3b8",
-      "title": "トロポニンIとトロポニンT：心臓検査の違い - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-12T08:00:00+00:00",
-      "summary": "トロポニンIとトロポニンT：心臓検査の違い&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNVUxBLWh2Q2g5bGJWSU1oY0JDWWxOeHdmNmdTY2FlREVJbkxlaG5ibVBlTGxvQkVjQksxWGpQZ29OaEhyT0ZCXzVrQmRPaVlnR0JkampweVp4dzVGNWVJSGZlaElfbVZHU2VzSEVBZkV4MFNtcXJWZ1l5V2tDbU9FdThraUJEWE1KQUpHaXNsU2xlNFNCLWx1VkhBeVE4enJTTnVvekZka2wxTjN4YTVHVE1EMko1WWNYdDRBNkZpX205WDlXNE5Bc3FtaHd0Y2hFVkw2VTJSbXU0WmNsTTVieXNQN2xEMUxBekZEYkQxYkQ0OVg5UE9IdmVreDJ5RlVGMDFvNGpuNUNQY0h4NkhUbnBubG1na0l6eGNHdVZ2a1V2RHgwQjQ5X2lJdHVSRmRvNUxEbzhnY01acWZOTnJnVFc5dw?oc=5"
-        }
-      ],
-      "query": "心筋虚血"
-    },
-    {
-      "id": "44925bd29137",
-      "title": "医療用手袋使用で労災認定 石綿吸引と推認、全国初 茨城（時事通信） - Yahoo!ニュース",
-      "published": "2026-12-16T09:03:16+00:00",
-      "summary": "医療用手袋使用で労災認定 石綿吸引と推認、全国初 茨城（時事通信）&nbsp;&nbsp;Yahoo!ニュース",
-      "sources": [
-        {
-          "name": "Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wdlctMzNmYkFZYngyMU5QLUpLa2NXRU1Ub3VvVzM1bWJTQ0J5Z2ZCUUdiaC13TEJ5NE9GU1ZpQklmSmtDYUNmT1JJakczd3Z4OUhlcnRjbTdBaEI1OG5nTjdNQWpzc0ZxLU45OVJ3cnpleG5TLWxXbjk0cHZLajA?oc=5"
-        }
-      ],
-      "query": "悪性胸膜中皮腫"
-    },
-    {
-      "id": "758698d5339f",
-      "title": "医療用手袋使用で労災認定＝石綿吸引と推認、全国初―茨城 - Excite エキサイト",
-      "published": "2026-12-16T09:02:00+00:00",
-      "summary": "医療用手袋使用で労災認定＝石綿吸引と推認、全国初―茨城&nbsp;&nbsp;Excite エキサイト",
-      "sources": [
-        {
-          "name": "Excite エキサイト",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCQ0g1RXdDZ1diVm1PZ1Nqc200YzJqN040N2VMaThHbzlPdHB4Y2dveG9hYkc5Nld0Q093WnFwbjNkM1RNUllIR2lCOHhGY2R3WXBPZml2SmxpWFZuN093?oc=5"
-        }
-      ],
-      "query": "悪性胸膜中皮腫"
-    },
-    {
-      "id": "944f8ad3c8b3",
-      "title": "医療用手袋付着の石綿で中皮腫に 茨城の看護師を労災認定 - 山陽新聞",
-      "published": "2026-12-16T07:27:00+00:00",
-      "summary": "医療用手袋付着の石綿で中皮腫に 茨城の看護師を労災認定&nbsp;&nbsp;山陽新聞",
+      "id": "4e180885038a",
+      "title": "57歳♥さゆり、“最大9センチ”円形脱毛症の現状を告白 前向きな姿勢に小田切ヒロも涙「『私は私』っていうのがすごく伝わる」 - 山陽新聞",
+      "published": "2026-12-16T15:24:39+00:00",
+      "summary": "57歳♥さゆり、“最大9センチ”円形脱毛症の現状を告白 前向きな姿勢に小田切ヒロも涙「『私は私』っていうのがすごく伝わる」&nbsp;&nbsp;山陽新聞",
       "sources": [
         {
           "name": "山陽新聞",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94bGtqc2FDVXB1dDhiMTgzSDJpTmphMXUyX3E1Vjc4Y213eGk3dzFkeEd5c0Y5dFZxelg5RjRfUzZScVQwRDktckhHdEFwb1dBZG5NcTkwWk41Z2pkSWFlTmRXRlRyckExaExMXw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMTng2a0s2S0RERnV5QllWblVJZWxmdnFnVmZpM09HN0dTVXg4YktDOHVpeDJEOFA4eUhEcnhRdmRHb1hnNmpZY2w0VW9XcnhQZkxFY2VwaUxaWU9TM2c?oc=5"
         }
       ],
-      "query": "悪性胸膜中皮腫"
+      "query": "円形脱毛症"
     },
     {
-      "id": "7ecc0f6242bb",
-      "title": "医療用手袋付着の石綿で中皮腫に 茨城の看護師を労災認定 - 新潟日報",
-      "published": "2026-12-16T07:26:00+00:00",
-      "summary": "医療用手袋付着の石綿で中皮腫に 茨城の看護師を労災認定&nbsp;&nbsp;新潟日報",
+      "id": "41029cf94295",
+      "title": "円形脱毛症（３）範囲や年齢に合わせ治療 - 読売新聞",
+      "published": "2026-12-16T08:00:00+00:00",
+      "summary": "円形脱毛症（３）範囲や年齢に合わせ治療&nbsp;&nbsp;読売新聞",
       "sources": [
         {
-          "name": "新潟日報",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03c0cwVmdCa1N4QllHVGZzdTNCa2lOUk1WekhqbkdUeG9fWXU4MHgzeDJ5bGZoU1FrVTRGM1EtZ2RUbG9BYnhDWG50QzRkanRZUzlacGJQZ0NqZjZTZHc?oc=5"
+          "name": "読売新聞",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM3pmanJPUGRIXzRLbzlFN3Bsb0pLWE1INUliTloxNkZqTEw5ZnNyWnZ3WFpVRFhVa1h6dmx6YUg1TFd3c3lOVGk1eVdMN1RIWVMycjRoaTM3RnNyN2hXUWRPenJYVzlZb2pyOHhVZWhQQlZrQnlLcDZfQXVPcUhjNmRlTVhreVZSUU5NTUFSTEJ2NkltX2c?oc=5"
         }
       ],
-      "query": "悪性胸膜中皮腫"
+      "query": "円形脱毛症"
     },
     {
-      "id": "b7454d23630a",
-      "title": "医療用手袋付着の石綿で中皮腫に 茨城の看護師を労災認定 - 琉球新報デジタル",
-      "published": "2026-12-16T07:26:00+00:00",
-      "summary": "医療用手袋付着の石綿で中皮腫に 茨城の看護師を労災認定&nbsp;&nbsp;琉球新報デジタル",
+      "id": "db6a97976537",
+      "title": "円形脱毛症 症状は様々…気づいたら すぐ皮膚科 - 読売新聞",
+      "published": "2026-12-16T08:00:00+00:00",
+      "summary": "円形脱毛症 症状は様々…気づいたら すぐ皮膚科&nbsp;&nbsp;読売新聞",
       "sources": [
         {
-          "name": "琉球新報デジタル",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE94cTR3MVZjQ3JsemlBZ2gtWWRVUmdrTXdFNWplN2hzUmtieUFJTWFUMVBfY1Q5WWJaR3RydDNDeVZXLWJlaGpNcGhWTk43RXFQbHJqRXJya0hWazBE?oc=5"
+          "name": "読売新聞",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3ZGLUcwOU96STFwZURYd09QY19fYmdLOUpHR0VZczRpVktyekZVcTZxOVZhNTM0cHdWR0s0dndjeEF3QTVXcEtHNGs1a1FNMFROX0t1YjVVLUxyZXFxUGk1OUFBX1pwUEFRVXFEbHV1VDF1NUdaU3lrdlkxQzNTN2dHRVgtbGZ1NVZONGNfWnpZWkNXTWc?oc=5"
         }
       ],
-      "query": "悪性胸膜中皮腫"
+      "query": "円形脱毛症"
     },
     {
-      "id": "e2b32b00f454",
-      "title": "信大病院が小児疾患の新治療 高リスク神経芽腫 中部地方で２施設目 - 市民タイムス",
-      "published": "2026-12-18T20:02:36+00:00",
-      "summary": "信大病院が小児疾患の新治療 高リスク神経芽腫 中部地方で２施設目&nbsp;&nbsp;市民タイムス",
+      "id": "817583e3f8df",
+      "title": "重症の円形脱毛症に新しい飲み薬…抜け毛 国際的な臨床試験で３分の１強の人が改善 - 読売新聞",
+      "published": "2026-12-16T08:00:00+00:00",
+      "summary": "重症の円形脱毛症に新しい飲み薬…抜け毛 国際的な臨床試験で３分の１強の人が改善&nbsp;&nbsp;読売新聞",
       "sources": [
         {
-          "name": "市民タイムス",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aVm93b0lWWEI5MGdsWmxZUmcxLXRISXZnYmZsbVR4aEpZZVZWZU9mX1Excm9sNkVmU3hrZzQ0ZUNnU0hZUnpvenZ4eUE1MmVrZUtmVjN6R2ZJemtPTHg5QUY0bGo?oc=5"
+          "name": "読売新聞",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOXVMN1RzTGoyVXVGT2kyZm8xcG9ZUVVOZ3hkTGRZUVE1MldvelpzUnA5SjZWNzh0Q2g3b0RsTG5jQ2tVdFBHTkhmRVNTZ2s1V0NyQWhQUFpmOElYOXdidXA0dUdaS19penUwOVdEU1ZjVzRJY1F4OUViNTR6SzhoU05UMEVIZnBwZnNzUllabw?oc=5"
         }
       ],
-      "query": "悪性腫瘍"
+      "query": "円形脱毛症"
     },
     {
-      "id": "41492a0bd5e7",
-      "title": "テクベイリの一変で留意事項通知 厚労省・医薬品審査管理課 | 日刊薬業 - 医薬品産業の総合情報サイト - 日刊薬業",
-      "published": "2026-12-18T11:59:15+00:00",
-      "summary": "テクベイリの一変で留意事項通知 厚労省・医薬品審査管理課 | 日刊薬業 - 医薬品産業の総合情報サイト&nbsp;&nbsp;日刊薬業",
-      "sources": [
-        {
-          "name": "日刊薬業",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ONWRQUXItNDIzTXMydEJWMXhOdDN3eHdtTlYzdVIwVElMOFNWTDNlejViVTJDSnJrU2gwTUt4M1Y5aU5RZVYwRQ?oc=5"
-        }
-      ],
-      "query": "悪性腫瘍"
-    },
-    {
-      "id": "094bbd1f8235",
-      "title": "テモゾロミドが適応追加 日本化薬、下垂体がんと難治性下垂体腺腫 | 日刊薬業 - 医薬品産業の総合情報サイト - 日刊薬業",
-      "published": "2026-12-18T08:30:13+00:00",
-      "summary": "テモゾロミドが適応追加 日本化薬、下垂体がんと難治性下垂体腺腫 | 日刊薬業 - 医薬品産業の総合情報サイト&nbsp;&nbsp;日刊薬業",
-      "sources": [
-        {
-          "name": "日刊薬業",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5sZUFLZks5NndiV01NTzlwSXBBSXVBRVh2Y3M1ckVnaVUxTDMzTUxBN2pRQnlseGdLbnNURzNZNDRtTzdNaHlLRA?oc=5"
-        }
-      ],
-      "query": "悪性腫瘍"
-    },
-    {
-      "id": "004995ea9256",
-      "title": "20歳の男性が、数日間胸の痛みに悩まされた後、稀な悪性腫瘍を発見した。 - Vietnam.vn",
-      "published": "2026-12-17T07:52:56+00:00",
-      "summary": "20歳の男性が、数日間胸の痛みに悩まされた後、稀な悪性腫瘍を発見した。&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONVNvLU9VRUY2RzR6blNQek1LWFBGaGdqRERZRWczYWFRbXVEMFpfRG5xN01pNnVoWnBzMXZiVFl2bEZMb0hvR2Qwa19xamZ4XzNTeVR0Z2N4MVZKQ1dGMmV3SzdJa3ZkUHlxREt1YWpLWVJMTHB1WDZjQnd2M3RuUFZGQzZNRnNwZl84Y3J3VUFpazg3RVZIQkhEU21tdw?oc=5"
-        }
-      ],
-      "query": "悪性腫瘍"
-    },
-    {
-      "id": "c57212b2dc79",
-      "title": "レポートオーシャン株式会社プレスリリース : CAR T細胞療法市場、2035年に269億8230万米ドル規模へ拡大、CAGR17.88％で進む次世代がん免疫療法の市場成長と将来展望 - ドリームニュース",
-      "published": "2026-12-17T04:00:00+00:00",
-      "summary": "レポートオーシャン株式会社プレスリリース : CAR T細胞療法市場、2035年に269億8230万米ドル規模へ拡大、CAGR17.88％で進む次世代がん免疫療法の市場成長と将来展望&nbsp;&nbsp;ドリームニュース",
-      "sources": [
-        {
-          "name": "ドリームニュース",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9UQ1ZwbFlJRzAyXzJTS1VFc2tybkIzSWFiOWJBMGNwSHVRXzI4OF9POERpaWw4WjM1OFE2TU9SYkMtYmFTSGprdFFJM0t4bXZqejRv?oc=5"
-        }
-      ],
-      "query": "悪性腫瘍"
-    },
-    {
-      "id": "ceaeecc5b0c8",
-      "title": "Menarini GroupとRyvu Therapeutics、多数の前治療歴を有する再発・難治性アグレッシブB細胞非ホジキンリンパ腫を対象とした第II相JASPIS-01試験の初期データを2026年米国血液学会年次総会（2026 American Society of Hematology (ASH) Annual Meeting）で発表｜I - Infoseek",
-      "published": "2026-12-17T00:59:00+00:00",
-      "summary": "Menarini GroupとRyvu Therapeutics、多数の前治療歴を有する再発・難治性アグレッシブB細胞非ホジキンリンパ腫を対象とした第II相JASPIS-01試験の初期データを2026年米国血液学会年次総会（2026 American Society of Hematology (ASH) Annual Meeting）で発表｜I&nbsp;&nbsp;Infoseek",
-      "sources": [
-        {
-          "name": "Infoseek",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8waktUWGtRbGNJcWJyV2NHVTdOYlZLcF9sWFJUZjZlM1ZZR1ZweXhCSGp0Y3J0X2dXR0pfSTZyWEwweGZETUQ1LUhjV3M0elBJN3Zsa1YzbmRIRFJWS3RZdEpjTmJsSUU?oc=5"
-        }
-      ],
-      "query": "悪性腫瘍"
-    },
-    {
-      "id": "748d42227726",
-      "title": "ジャガー横田65歳 大腸の悪性腫瘍公表後の復帰戦で勝利 (2026年12月16日掲載) - ライブドアニュース",
-      "published": "2026-12-16T13:07:48+00:00",
-      "summary": "ジャガー横田65歳 大腸の悪性腫瘍公表後の復帰戦で勝利 (2026年12月16日掲載)&nbsp;&nbsp;ライブドアニュース",
-      "sources": [
-        {
-          "name": "ライブドアニュース",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93QzRLdS1RN2JGdzdHWkF4bndNekZGM0dZcFBweWh1cHl3eGs2Y01UWm1IWDloeTNUUVdWcmxtX2tZNnJOaVJCVmpmbGlTbXJrWHJpbnE3OTJ0WXV2bnc?oc=5"
-        }
-      ],
-      "query": "悪性腫瘍"
-    },
-    {
-      "id": "99eb6775ef11",
-      "title": "大腸がん手術公表のジャガー横田、プロレス復帰戦で自ら勝利「生き延びました」１０月内視鏡手術で除去ポリープが悪性腫瘍も早期発見で転移なし「運よかった」 (デイリースポーツ) - Yahoo!ニュース",
-      "published": "2026-12-16T13:07:48+00:00",
-      "summary": "大腸がん手術公表のジャガー横田、プロレス復帰戦で自ら勝利「生き延びました」１０月内視鏡手術で除去ポリープが悪性腫瘍も早期発見で転移なし「運よかった」 (デイリースポーツ)&nbsp;&nbsp;Yahoo!ニュース",
+      "id": "784ec028702b",
+      "title": "『円形脱毛症』3年間帽子の母のため、美容師の娘が本領発揮！安価 ウィッグを〝見事な仕上がり〟に反響「すごく人気出そう」 - Yahoo!ニュース",
+      "published": "2026-12-15T14:40:20+00:00",
+      "summary": "『円形脱毛症』3年間帽子の母のため、美容師の娘が本領発揮！安価 ウィッグを〝見事な仕上がり〟に反響「すごく人気出そう」&nbsp;&nbsp;Yahoo!ニュース",
       "sources": [
         {
           "name": "Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZHlmbXVuRWd0dzl0RUhHTU1tb0lnUDRqZmVNTEFObjJoSnhBelVBUFNFVXlkVVdXZjBkaHItTFlJWGZpa2NhczhLaVhoY1NXbGlLZTl0aXBfYUtIcG5ReTNRVEp0VkFpNkd5RGJTVTk3d1V2TEltLVlmcWVYVTZwQUc4RzUzVnh0RDljMU5n?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcDVrZVdzT0F2QVhiM0FkdVhFMWNFTmxQY2xmQ2E4YlR0VUpiRGNXTmNjRi1zbDNqYTJabFM0Rm1wTmxyRU1kVW5idjVVcUlTUnByc2F4SGR5SmJJT3hOVUtLX1ZtWm9EbXdHZEFnZ1JRTEJ4cVdIX0VGTFB2anAyWWNfNHpJa2RhSHBOVFR3?oc=5"
         }
       ],
-      "query": "悪性腫瘍"
+      "query": "円形脱毛症"
     },
     {
-      "id": "2e979c961387",
-      "title": "【画像】ジャガー横田65歳 大腸の悪性腫瘍公表後の復帰戦で勝利 - ライブドアニュース",
-      "published": "2026-12-16T13:07:48+00:00",
-      "summary": "【画像】ジャガー横田65歳 大腸の悪性腫瘍公表後の復帰戦で勝利&nbsp;&nbsp;ライブドアニュース",
+      "id": "7074aa1fca1b",
+      "title": "円形脱毛症の母親に贈った、自らカットしたウィッグ（かにみそさんのThreads＠ku78aaより） - 西日本新聞me",
+      "published": "2026-12-15T09:48:54+00:00",
+      "summary": "円形脱毛症の母親に贈った、自らカットしたウィッグ（かにみそさんのThreads＠ku78aaより）&nbsp;&nbsp;西日本新聞me",
       "sources": [
         {
-          "name": "ライブドアニュース",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1QTlFDTkVaaDNsczFRQzlVTTE3aXRJejBydU5pZWNjR1NEMEpIbER3QVpyNVIxbWFJQTBjUXVDdUJwNW9Zbndjb1plazFreVhTRW80cVBqUHdJMkJYQklWMnhTbm53NnZQUGk0MmxZaVdnYTE5M2xoaWRYR1E?oc=5"
+          "name": "西日本新聞me",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE13NkJ3RGJINFpZaEdqck8xdndpU1dwM3RuR19kMG40d2E3VTNkcDlwVGQ2MGgtYVNvVlJBSTBaRzd0MFB3X0dzU3N5T2xTRGZjY19uNmt2Yw?oc=5"
         }
       ],
-      "query": "悪性腫瘍"
+      "query": "円形脱毛症"
     },
     {
-      "id": "6894175fadd3",
-      "title": "｢早めに飲んだら早く治った｣は医学的にありえない…現役医師が明かす\"市販の総合かぜ薬\"の不都合な真実 - Yahoo!ニュース",
-      "published": "2026-12-18T21:15:37+00:00",
-      "summary": "｢早めに飲んだら早く治った｣は医学的にありえない…現役医師が明かす\"市販の総合かぜ薬\"の不都合な真実&nbsp;&nbsp;Yahoo!ニュース",
+      "id": "2b73470b30f9",
+      "title": "電波少年ヒッチハイク芸人・ドロンズ石本が真相激白、猿岩石の“二番煎じ”でノイローゼ「円形脱毛症に」 (エンタメNEXT) - Yahoo!ニュース",
+      "published": "2026-12-15T06:45:00+00:00",
+      "summary": "電波少年ヒッチハイク芸人・ドロンズ石本が真相激白、猿岩石の“二番煎じ”でノイローゼ「円形脱毛症に」 (エンタメNEXT)&nbsp;&nbsp;Yahoo!ニュース",
       "sources": [
         {
           "name": "Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiZ3M1akhSSjV1WVVuVEtjOFdBdE5iTjJWUnJ6YWFXcVJpd1ZENkI3cmg0eXpkMEx4U1BjZVo1bVA1N3NDY2Y0Yko0SHhROXhYdEZIdW1nRFBvLWVRVkc3WlZKRUJCQkJ1WU1mS29IWWZScWptVlJXMUhGN1o1eVU?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTmF4SVVaeFByeFE1endpdF9ZRjNyQ3JZWG5ZYzNWQXhSa0tHcFlDeTRZQnpyY0ZNOG5UZjd1MXJSa0JjU2lyTTVpMWdmajhTTlZTV0pZNUZCLVlSbEQ1NXVYRElqVVN5YjVVc0d6SDA5clc1ZWVGTEQyVHM2elhxX19jbmhJZHBfZU1PVXpB?oc=5"
         }
       ],
-      "query": "感冒"
+      "query": "円形脱毛症"
     },
     {
-      "id": "57bee328d891",
-      "title": "｢早めに飲んだら早く治った｣は医学的にありえない…現役医師が明かす\"市販の総合かぜ薬\"の不都合な真実 - ライブドアニュース",
-      "published": "2026-12-18T21:15:00+00:00",
-      "summary": "｢早めに飲んだら早く治った｣は医学的にありえない…現役医師が明かす\"市販の総合かぜ薬\"の不都合な真実&nbsp;&nbsp;ライブドアニュース",
+      "id": "ef58ad0c037f",
+      "title": "ドロンズ石本、過酷な大陸縦断旅を達成も…“猿岩石の二番煎じ”に苦悩「本当に大っ嫌いでした」 円形脱毛症も告白 - オリコンニュース",
+      "published": "2026-12-14T23:20:00+00:00",
+      "summary": "ドロンズ石本、過酷な大陸縦断旅を達成も…“猿岩石の二番煎じ”に苦悩「本当に大っ嫌いでした」 円形脱毛症も告白&nbsp;&nbsp;オリコンニュース",
       "sources": [
         {
-          "name": "ライブドアニュース",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0tTThBd3J3ZEc2akhyV1libVdKeTF4ZGZYQUc2eTllbnBXT3BJblNEbXJGR1JTMVFKOVRGYS1lT1huamwyeVcyZ2FQWl9oUWxIbnNkU0dYRzcxMjVES0JZ?oc=5"
+          "name": "オリコンニュース",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DVVBtU2tGcDFjQ0QyNjZxYzZXMnlQRkFUMmVoLTQyQVdWUzFDRlRMOGhCelI2WTJHVkhsc2gyejg5aDlhVTFQamNEVndMLUU?oc=5"
         }
       ],
-      "query": "感冒"
+      "query": "円形脱毛症"
     },
     {
-      "id": "384b6fedbaa7",
-      "title": "レビー小体型認知症研究の第一人者が「バリウム検査」を疑問視する理由　「胃がんの有無を調べるなら、より早く確実な胃カメラ検査を受けます」 - ｄメニューニュース",
-      "published": "2026-12-16T06:15:00+00:00",
-      "summary": "レビー小体型認知症研究の第一人者が「バリウム検査」を疑問視する理由 「胃がんの有無を調べるなら、より早く確実な胃カメラ検査を受けます」&nbsp;&nbsp;ｄメニューニュース",
+      "id": "4fbc4560d181",
+      "title": "総括2026／Annual review 2026［Dr.ヒロの学び直し！心電図塾（第113回）］ - 日本医事新報社",
+      "published": "2026-12-18T06:04:53+00:00",
+      "summary": "総括2026／Annual review 2026［Dr.ヒロの学び直し！心電図塾（第113回）］&nbsp;&nbsp;日本医事新報社",
       "sources": [
         {
-          "name": "ｄメニューニュース",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1QRHBNQ2RWVV9FTFlURUUxU3J1YzRmcmFhTFQ0TG1IMnR0NXdTOG04cmJXOWNOaTNuelBVNFNVdVE2VnlxQ3g0dThSM2pKcF9Mb3BSa0VDX25vSlR0c1dkRWtGUWhDUXJwN1RIQUppdzljTGlMOUotcVdpT0rSAYIBQVVfeXFMT0FaZ01rblNpWlZ3UmdFR0kzYU5BT0t5NkFWUFZmNTBTdVQ1ZzQzbTlfTEc0eC03S3cya1d5Wkd6anRWanA5a1hVYzJkNHloZzVGekpsNGFRQXVGTHNWcGgwMjFDc1pXVXpDUHBRdzFoRDZlZkJKMnVlR1VEUFNCODBHUQ?oc=5"
+          "name": "日本医事新報社",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE03dlk3WmtNSC1CYTdjR1AydTJ1UHRRZWNFQ1NOVmFTSGFROFUxZjB0RWNBRHI4SHFzTm12aGFNSE1nWFFsLWRmLTNJVWk3M1RZaEdpa2dVcTR5eUJKczBTVw?oc=5"
         }
       ],
-      "query": "感冒"
+      "query": "冠攣縮性狭心症"
     },
     {
-      "id": "0961c2371b9e",
-      "title": "「風邪」への抗菌薬処方、原則算定不可へ／社会保険診療報酬支払基金｜CareNet.com - CareNet.com",
-      "published": "2026-12-13T08:00:00+00:00",
-      "summary": "「風邪」への抗菌薬処方、原則算定不可へ／社会保険診療報酬支払基金｜CareNet.com&nbsp;&nbsp;CareNet.com",
+      "id": "9836e8e3601b",
+      "title": "動脈硬化には抗炎症薬、それとも猫？【Dr.中川の「論文・見聞・いい気分」】第103回 - CareNet.com",
+      "published": "2026-12-14T00:00:00+00:00",
+      "summary": "動脈硬化には抗炎症薬、それとも猫？【Dr.中川の「論文・見聞・いい気分」】第103回&nbsp;&nbsp;CareNet.com",
       "sources": [
         {
           "name": "CareNet.com",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lSXJnT2F5S3BWSTIxbmVveU12Y01QbEh3d285YmVvN2N4TmR2b2FIa0FwSXBCM2VnX2VvdmpJbU43T2ZzbW1hLThyMi15MjlUSEFoWDlPZUdtbk1NemFJ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBia1ZObl9la1Q2cTJQdDZJcXJWZy1UcnNpdXpnMmhjRDZweFdKOU5raExaOThoTlVJLW5wUEczSjUxZTh6cmFQTjhuVUZFWEZGWFRfY1RVVTRWb2ctakoyY1JFM0tqekhy?oc=5"
         }
       ],
-      "query": "感冒"
+      "query": "冠攣縮性狭心症"
     },
     {
-      "id": "ffedc799cf8a",
-      "title": "医薬品価格の透明性向上、患者への給付増加。 - Vietnam.vn",
-      "published": "2026-12-13T16:34:26+00:00",
-      "summary": "医薬品価格の透明性向上、患者への給付増加。&nbsp;&nbsp;Vietnam.vn",
+      "id": "345b283aecb2",
+      "title": "医師が副鼻腔炎の治療における抗生物質の乱用リスクを警告 - Laodong.vn",
+      "published": "2026-12-19T09:03:59+00:00",
+      "summary": "医師が副鼻腔炎の治療における抗生物質の乱用リスクを警告&nbsp;&nbsp;Laodong.vn",
+      "sources": [
+        {
+          "name": "Laodong.vn",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbmdOTVlfM3puZFZtSUttUk92SXRLNndvRXd1WmZOMDBGMHhjT2VTdXBEUnM1UmlWcl9VeWJCeC1ISWFha0x1dzdKaHBzT3dVT21ETkRJVzY2U0I1Y1JESVNzRGhwQUY1WGg2MUFGdERmN3lDdURpTFdTdGY5T2NWaDRxamRlVGxqZmxQb3F4OC1nU1hCRHoxdFJ1RFp0dkN4Ny1INExfcERqNFpTMmdXU0wzSTg?oc=5"
+        }
+      ],
+      "query": "副鼻腔炎"
+    },
+    {
+      "id": "3d31337a7b44",
+      "title": "【2026年】世田谷区の副鼻腔炎治療 おすすめしたい2医院 - メディカルドック",
+      "published": "2026-12-18T11:30:56+00:00",
+      "summary": "【2026年】世田谷区の副鼻腔炎治療 おすすめしたい2医院&nbsp;&nbsp;メディカルドック",
+      "sources": [
+        {
+          "name": "メディカルドック",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00aWY3VGUtR0t3aWFyY3FObFE5QVpfNnBFYlNYQjJSOHBqeHAwVnFFM1Jod2RtQjFZRVExWUFIcnpuNWFIa0hRWi1QWEw1eHNoMENtU203MFhnVWV6c3R4S1k0TkN4Q3FXRmc?oc=5"
+        }
+      ],
+      "query": "副鼻腔炎"
+    },
+    {
+      "id": "2cd4ef31c30b",
+      "title": "寒さによる喉の痛みだと思っていた男性は、口を開ける前に膿を排出してもらう必要があった。 - Vietnam.vn",
+      "published": "2026-12-18T02:20:05+00:00",
+      "summary": "寒さによる喉の痛みだと思っていた男性は、口を開ける前に膿を排出してもらう必要があった。&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92SmpkZnF5MVllTUpDSlRyMkQxbkdxWk9KNHBYVXVuUG9nb2xpcFdpaktST2VFbFhYYWZCMkZwT2RUYXZqbmdzcDF6X1h1NWlvc1hEZVV6YU40MmlwOFItNEIwdWpYbWFITFBob2poTXhVd3lYVWloVGRfZw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb1Q0NDFoLXpINThpNzdjX2I3SktNMVJqTGNZcE85bmR1N0VhWE1mNnh0RE45bm1jdU9QWHVBTU0xZi0tT1hIc2FWYnBMcjJwUkE0c2J6MU92cTgtYkVIbDVHSWtSSU1BQ0lLYjUycmR3cUN4aFlqbXowZWVCUngwUk5OMXBxZXlfRC1taG50SnFwdGMwTDNUTms0OHhNUVU?oc=5"
         }
       ],
-      "query": "慢性C型肝炎"
+      "query": "副鼻腔炎"
     },
     {
-      "id": "7c0e657cb770",
-      "title": "Upstream Bio、第2相CRSwNP試験データを「ランセット」に発表 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-      "published": "2026-12-17T12:09:00+00:00",
-      "summary": "Upstream Bio、第2相CRSwNP試験データを「ランセット」に発表&nbsp;&nbsp;Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-      "sources": [
-        {
-          "name": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9IYV9JeHpIU213WEdxSm05b0p2RnJZMzlKcjVZclI0WERMbldBaEVhZmxsQ3Z6NnZDQURWc05xd3c1VUp1ZzdtTFo5am9IbVhJMnlTbUFBMlUzYUJnRGg3MGZDTDNhWU04VU04Z1YxYnU?oc=5"
-        }
-      ],
-      "query": "慢性副鼻腔炎"
-    },
-    {
-      "id": "3aee8982ed39",
-      "title": "組換えヒト抗IL-4Rαモノクローナル抗体の世界市場（2026年～2032年）、市場規模（皮下注射、吸入製剤、その他）・分析レポートを発表 - Newscast.jp",
+      "id": "183826044dcc",
+      "title": "組換えヒト抗IL-4Rαモノクローナル抗体の世界市場（2026年～2032年）、市場規模（皮下注射、吸入製剤、その他）・分析レポートを発表 - アットプレス",
       "published": "2026-12-17T07:30:00+00:00",
-      "summary": "組換えヒト抗IL-4Rαモノクローナル抗体の世界市場（2026年～2032年）、市場規模（皮下注射、吸入製剤、その他）・分析レポートを発表&nbsp;&nbsp;Newscast.jp",
+      "summary": "組換えヒト抗IL-4Rαモノクローナル抗体の世界市場（2026年～2032年）、市場規模（皮下注射、吸入製剤、その他）・分析レポートを発表&nbsp;&nbsp;アットプレス",
       "sources": [
         {
-          "name": "Newscast.jp",
-          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9nVnlNV1dnenk0bFV5b0lOQ0NYWmJsNi1CTUs5SmJCZGxqa29fUm9aRW5SR01SMEJiT0s4aVViVmZaZk9UTWpJ?oc=5"
+          "name": "アットプレス",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Lc0R6ZmZRS3lrZDJZTWhvSXpWTmFiVWloeVdldldQUDJMcVozYk83a0xKMVF0ZkxDdmpac1FkUkNvVk5EZW81cG1mNGhGMFE?oc=5"
         }
       ],
-      "query": "慢性副鼻腔炎"
+      "query": "副鼻腔炎"
+    },
+    {
+      "id": "4b578caea69c",
+      "title": "難治性副鼻腔炎に対する抗体治療の作用機序を1細胞レベルで解明－千葉大 - QLifePro",
+      "published": "2026-12-17T00:10:00+00:00",
+      "summary": "難治性副鼻腔炎に対する抗体治療の作用機序を1細胞レベルで解明－千葉大&nbsp;&nbsp;QLifePro",
+      "sources": [
+        {
+          "name": "QLifePro",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1iUzlIbzB0UzNqdnJ4YVl4MXpydmlNZXRycldrQ3hRUU5fUXJwNzB5emVMaUdWOFhLM2JURVl0Rl94bkU2a0NpX2lqb1pZcXJXQk1fbnpOa2x5Zko4NFZ5bDNSMDJURFAzRjF5akVMOEhSQU0?oc=5"
+        }
+      ],
+      "query": "副鼻腔炎"
+    },
+    {
+      "id": "8f784695145a",
+      "title": "慢性副鼻腔炎の再発予防…鼻にステロイド含む器具 - 読売新聞",
+      "published": "2026-12-16T08:00:00+00:00",
+      "summary": "慢性副鼻腔炎の再発予防…鼻にステロイド含む器具&nbsp;&nbsp;読売新聞",
+      "sources": [
+        {
+          "name": "読売新聞",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMFZ2YXNkcFhlODlOT0hDWTdrcEdfbFE1T25DT3ZWcDItSzlvczlvVnNxZUtTUEtIVXB0M3NMdEVMQ1lMYWl3WEFvTGwyNU9HdWJrcmhNS0JkOV9FSDdDSEJod2I1Ynd3bEUzdnBNOTlacWFpc3FJV3VqYlN2Unh1OWtpNTBCTFhqZldIS2RHRQ?oc=5"
+        }
+      ],
+      "query": "副鼻腔炎"
+    },
+    {
+      "id": "6dda6635f6dc",
+      "title": "粘り気強い鼻水が…治療難しい好酸球性副鼻腔炎 鼻茸切除とステロイドで症状コントロール - 読売新聞",
+      "published": "2026-12-16T08:00:00+00:00",
+      "summary": "粘り気強い鼻水が…治療難しい好酸球性副鼻腔炎 鼻茸切除とステロイドで症状コントロール&nbsp;&nbsp;読売新聞",
+      "sources": [
+        {
+          "name": "読売新聞",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeXdLOERlR0lQcm9TdkNMQXBLZHlpN1F5eFFhLVA0aWZHbDUybkNpbDhpMXlIcENpQ2x3dHRtOVM1VGlVOHp0VnVNYS1DeVc3bUtzVzM5OV9idkdwX1JMVl9WUXlKUVJXX3I0c0QzYkU5TV9SVW9NRWhkQzRMXzl3ZDBoODhXZ2E1aFRuUjgxMA?oc=5"
+        }
+      ],
+      "query": "副鼻腔炎"
     },
     {
       "id": "8169fd92269c",
@@ -675,215 +324,969 @@
           "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNC0yaGtJa3NtMVdvMndPb2U4Ry1BQktmMEd6dElXSG1nOTdodGl1bHAxMWJGWnhJQTlWZmNHWGFhUE95ZzVQOGR2d1p3QTl4ZGhLd0xVQk16VXk1T3ZsaS1IN01mSEFkNk85SkQ4ZklIa2hjWkVxTFpHb0pmVWh1TERhRG03TkJK?oc=5"
         }
       ],
-      "query": "慢性副鼻腔炎"
+      "query": "副鼻腔炎"
     },
     {
-      "id": "7f74d96f21d2",
-      "title": "血液がんは急速に進行する可能性があるのに、なぜ発見が遅れることが多いのでしょうか？ - Vietnam.vn",
-      "published": "2026-12-18T02:39:41+00:00",
-      "summary": "血液がんは急速に進行する可能性があるのに、なぜ発見が遅れることが多いのでしょうか？&nbsp;&nbsp;Vietnam.vn",
+      "id": "0ec82f1ba2a2",
+      "title": "アイファガン点眼液0.1%の基本情報（薬効分類・副作用・添付文書など）｜日経メディカル処方薬事典 - 日経メディカル",
+      "published": "2026-12-15T06:55:57+00:00",
+      "summary": "アイファガン点眼液0.1%の基本情報（薬効分類・副作用・添付文書など）｜日経メディカル処方薬事典&nbsp;&nbsp;日経メディカル",
+      "sources": [
+        {
+          "name": "日経メディカル",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE55NjBNTVJNYUFibmdMdGxzMEpZXzRfNHg1aGxoZVNlVWlFdTZveWFNRzM2aDRyQlJVRzVHdGdwZ1ZSMU9uYlhud01aMERXdGFqYVpYMHhKRUZrbFUycnJOckdpZkRjMVk3VDRVbU1FREo4NUJTbVBTZ2R6TQ?oc=5"
+        }
+      ],
+      "query": "副鼻腔炎"
+    },
+    {
+      "id": "8aa8a65a3cbc",
+      "title": "「痛風発作」が起きるとどんな症状が現れるかご存知ですか？対処法についても解説！ (2026年12月16日掲載) - ライブドアニュース",
+      "published": "2026-12-16T00:30:56+00:00",
+      "summary": "「痛風発作」が起きるとどんな症状が現れるかご存知ですか？対処法についても解説！ (2026年12月16日掲載)&nbsp;&nbsp;ライブドアニュース",
+      "sources": [
+        {
+          "name": "ライブドアニュース",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE45N1k4YUExSnk1RUxZRGkybHMtOVI5MnFhN0tyN2xzUlZpZEZmdThSSFJiM3pZT2h0SEVZaWxZRC1TbG5rYXVndUx0aTNIX1locERFNjZ0SWUwWU84T0E?oc=5"
+        }
+      ],
+      "query": "化膿性関節炎"
+    },
+    {
+      "id": "27e7b79537d6",
+      "title": "十二指腸潰瘍の症状は？…主な原因はピロリ菌 薬の副作用で発症することも - 読売新聞",
+      "published": "2026-12-16T08:00:00+00:00",
+      "summary": "十二指腸潰瘍の症状は？…主な原因はピロリ菌 薬の副作用で発症することも&nbsp;&nbsp;読売新聞",
+      "sources": [
+        {
+          "name": "読売新聞",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRElGQlRXMkF2OVV2YlFLMGRha2tCTXpVclRNSjMwR0F2QkI2cGttdTNJSjJoVHZaOG5ieG5sYjZmZUM4WllBZzRWU3hWV2pheEhxNG5HYUpoWlItMTR6LV85SUxyazJHQVhldWUtcFRPbkM5M2VKYUpndnV1Y2ZXbUdOdlNGOGRBOWx3cw?oc=5"
+        }
+      ],
+      "query": "十二指腸潰瘍"
+    },
+    {
+      "id": "6f067ed38265",
+      "title": "HK inno.N、K-CABの日本への技術輸出…531億ウォン規模、P-CAB 9400億ウォン市場で正面勝負 - BigGo ファイナンス",
+      "published": "2026-12-15T09:57:52+00:00",
+      "summary": "HK inno.N、K-CABの日本への技術輸出…531億ウォン規模、P-CAB 9400億ウォン市場で正面勝負&nbsp;&nbsp;BigGo ファイナンス",
+      "sources": [
+        {
+          "name": "BigGo ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE91MDBYVzNYVUVuSnFyUkk1cGNvRDJzLW1qdmU0SWs5NDBLV3JMRkhYYlFCaVk0NzBqWGNVMUdaekdlSldUa1RtR21ncnFJNHoyT0pkZUk3dzkyaUM0azFQbWpaejNxcThSOEdKcDB3TUIydlQ3?oc=5"
+        }
+      ],
+      "query": "十二指腸潰瘍"
+    },
+    {
+      "id": "efbe0087b184",
+      "title": "『プロ野球 レジェン堂』 - BSフジ",
+      "published": "2026-12-15T08:00:00+00:00",
+      "summary": "『プロ野球 レジェン堂』&nbsp;&nbsp;BSフジ",
+      "sources": [
+        {
+          "name": "BSフジ",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5iYjJfR0JYQlhxM0lKRkFYVU5SSFI1akVEdVhHTnJJakgtNUpvV3NrNTVtM094UnFPamJ4QThkdDF2X1FwbUlvcV85NUZWTkV0WDEw?oc=5"
+        }
+      ],
+      "query": "十二指腸潰瘍"
+    },
+    {
+      "id": "3b2596edfea9",
+      "title": "【意外と知らない】歯痛の真実。ロキソニンかカロナールか、歯科医が明かす「絶対に間違えてはいけない」選び方 - ライブドアニュース",
+      "published": "2026-12-14T09:00:00+00:00",
+      "summary": "【意外と知らない】歯痛の真実。ロキソニンかカロナールか、歯科医が明かす「絶対に間違えてはいけない」選び方&nbsp;&nbsp;ライブドアニュース",
+      "sources": [
+        {
+          "name": "ライブドアニュース",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55VTdRTTByX2ZwejBRSkJRa1JtSUVpQVp0RFNrOU5nLXdBNkRERW5pb3plT3JyVUU3eFYzOGpuSm9NakQ1WXR3ZG5EMGUySVpUZ05EVmhvTjNrQUFIb2c?oc=5"
+        }
+      ],
+      "query": "十二指腸潰瘍"
+    },
+    {
+      "id": "1079c31ded83",
+      "title": "生後1日の女児は肛門がない状態で生まれたため、医師たちは胎便を排出するための通路を作った。 - Vietnam.vn",
+      "published": "2026-12-14T11:47:22+00:00",
+      "summary": "生後1日の女児は肛門がない状態で生まれたため、医師たちは胎便を排出するための通路を作った。&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNTVxTDJnWTJnOU0yYnZLOXlzbE5tOTQzRExPeDRPZ3FnYk9fQ2R4cjlWMmRoUDhKaWtaZzBGYTQ1SHRwaXc4eV9VbXZmOEZ5QldDSkdXcFpsUFZJamVJbmFULW4zdzdTU2tQTkJYM29NVlh6Z0xIVnBoY1JhdzJjXzBmZHRXZ2RPNXQ4LVB2R2Q3UQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTG94UUVLd0U1dWktVEZFYktvU090ajFwYmVaeVJhelh0QlpjUzRnZW4yNTZGOXljMnFPRWtoU0RWYmV0dC0wbDhheFNkUkJKUTBwbGVuVi1jWDFWMExPV2RfVUp5UW9taTF6eFBSVVpLeXJtVWUwNjQyZzNlZGZtcS1KUkhDZWpsY0sxcHlJdC04RXhjaGpv?oc=5"
         }
       ],
-      "query": "慢性骨髄性白血病"
+      "query": "十二指腸閉塞"
     },
     {
-      "id": "40863ade762d",
-      "title": "セムブリックス、治療中止率9.9% ニロチニブは22.7% - 더파마뉴스",
-      "published": "2026-12-16T16:26:00+00:00",
-      "summary": "セムブリックス、治療中止率9.9% ニロチニブは22.7%&nbsp;&nbsp;더파마뉴스",
+      "id": "3bcfbfcbce45",
+      "title": "がん患者３人に１人が治療費の生活・治療への悪影響を経験 大阪医科薬科大学などが大規模データを分析 - 大学ジャーナルオンライン",
+      "published": "2026-12-16T08:12:43+00:00",
+      "summary": "がん患者３人に１人が治療費の生活・治療への悪影響を経験 大阪医科薬科大学などが大規模データを分析&nbsp;&nbsp;大学ジャーナルオンライン",
       "sources": [
         {
-          "name": "더파마뉴스",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5zcFZSZXl1dlBVUkRvUExtRzJIanhRUGVjMlRMdlc0azNEbjFyd29yNXRWVTFuSUUxV09tb2xxWEQ5N1RRZmNlZndqWWtYTDRTVm5pX0paaVlJN3k2SFJ1SFl6LWw2d3BjWGcxZ0czdm5NOVQ5SW1LMDJHeks?oc=5"
+          "name": "大学ジャーナルオンライン",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE15WXZYanprYktiX3NTTXh5WmYxY05JdWplQ1BjRHYwYU9zR19wZEVGT2dQdUFSSjdOUHNGNzBhTmhGNDR1YWp3?oc=5"
         }
       ],
-      "query": "慢性骨髄性白血病"
+      "query": "単球性白血病"
     },
     {
-      "id": "a91ac256ff1f",
-      "title": "白血病は高齢者にも増えている…高齢化で変わる患者像と治療【「白血病」は不治の病から治療できる時代に】#4 - ｄメニューニュース",
-      "published": "2026-12-15T08:52:29+00:00",
-      "summary": "白血病は高齢者にも増えている…高齢化で変わる患者像と治療【「白血病」は不治の病から治療できる時代に】#4&nbsp;&nbsp;ｄメニューニュース",
+      "id": "286c306d7de0",
+      "title": "RSウイルス感染症で重篤な状態にあった生後15日の女児に対する救命処置。 - Vietnam.vn",
+      "published": "2026-12-17T09:10:35+00:00",
+      "summary": "RSウイルス感染症で重篤な状態にあった生後15日の女児に対する救命処置。&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNlhTVWRPV21lOVg2NjBzQXFDa3FneHRjQWlXMWx1UXpJVkVUVHVKYWVyOEhWMVRjVU4tUDBFaUd6TXVPa3pSOFNfRlVoRXEta0E2OVNwdnpJd0Y2dF90NmxCZjZmVFVzZDBYYW9jTzZGTjdJcjlCaVluN0F0Q2ItbURtQlUxUjhFdjRWV0hIRzJvVmVwdjBn?oc=5"
+        }
+      ],
+      "query": "呼吸不全"
+    },
+    {
+      "id": "3cf53ca150e1",
+      "title": "インフルエンザの感染者数が増加しており、多くの患者が集中治療を必要としている。 - Vietnam.vn",
+      "published": "2026-12-17T09:07:14+00:00",
+      "summary": "インフルエンザの感染者数が増加しており、多くの患者が集中治療を必要としている。&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVE41SE0wb0NYSmMzNW5XWDAxV0tUN0QwVmxtcHhmdlpreHZQRVVSWUJ1MUtIUEdESkpPM1kyXzJ1Sy1QMVptSUtRTFV1eXllLUlDbTVyRmFDZGZUU0s1UW90S2lBNGV0ZnpvVFBrSDJqbXVQd21lb1FjSTlFMG05N0lBSG5vckdoUkFETm9fVmhxQ0w3VkRsSHo4RQ?oc=5"
+        }
+      ],
+      "query": "呼吸不全"
+    },
+    {
+      "id": "b4e078f2a884",
+      "title": "人気ドラマ医療監修医が贈る初の体系的入門書！ - ニコニコニュース",
+      "published": "2026-12-17T00:51:41+00:00",
+      "summary": "人気ドラマ医療監修医が贈る初の体系的入門書！&nbsp;&nbsp;ニコニコニュース",
+      "sources": [
+        {
+          "name": "ニコニコニュース",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4xc3I5WVNyR2MwZEFydXFDbXE0Q2xqZ0Z4Y0FlbE9takItZE56MUxnX0plTnJaU1llZkJjMDZ1aEFORkFxUHNRbVJ4VXR0NExNSVdkSEhScWJfMmZtTFpEdkJmM09ZZnlia2pPWE44UWQybWZ2UDFnYg?oc=5"
+        }
+      ],
+      "query": "呼吸不全"
+    },
+    {
+      "id": "7ea7f9819470",
+      "title": "6歳の子供がインフルエンザA型による重度の肺損傷で危篤状態にある。 - Vietnam.vn",
+      "published": "2026-12-16T13:31:17+00:00",
+      "summary": "6歳の子供がインフルエンザA型による重度の肺損傷で危篤状態にある。&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdWJUZVE2bTRXZ0gtMXVYWEVfVXFWdmpvQnVpTHhmaVU3VzkzWVBwV2NiZnZ4dWNpcTRJazY1SGNtdXNOMkd2VDlJVHRwNF9pM2hCQ2RwLUtuOXZKLW5xVUdLZjhmYmRxVkZYMVZnYTJSVko3SmhwYndEU25YSFAtcw?oc=5"
+        }
+      ],
+      "query": "呼吸不全"
+    },
+    {
+      "id": "8d466dc6e0a9",
+      "title": "単なるインフルエンザと思われていた症状が、6歳の男の子にとって38日間にわたるECMO治療へと発展した。 - Vietnam.vn",
+      "published": "2026-12-16T10:55:38+00:00",
+      "summary": "単なるインフルエンザと思われていた症状が、6歳の男の子にとって38日間にわたるECMO治療へと発展した。&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSGpnajhrWF9oMVQ4WHdnUkNKcXJTNnpSblNGQkhPYXB1VFRJTVF4TFR6YTAzR0c3blRMSS0zVE1rU25MU2I0VFBjSkpyTTNCc3FNN1M0b2JGLXZQS3U0Nkxib3VFYllJSWxFQ2N0YWZHNW00eWdOaTRhcHdnV09xc1otS004RU0xcENDNnpFY1dKbUU5MTVEbm13?oc=5"
+        }
+      ],
+      "query": "呼吸不全"
+    },
+    {
+      "id": "dabfd2b4b34a",
+      "title": "インフルエンザにかかった妊婦への注意点 - Laodong.vn",
+      "published": "2026-12-16T09:30:00+00:00",
+      "summary": "インフルエンザにかかった妊婦への注意点&nbsp;&nbsp;Laodong.vn",
+      "sources": [
+        {
+          "name": "Laodong.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMTlSbGp1dlh1THVGbXdKcmlwQzJBWFhaSWczRDY0cjlDWHFybzVmLWZILVFwT1pCbTNHUDJBZXFGNlY4TVBaTkphcFFiSmhtYUsxYkpWcTdIMFVPTWtnQ1JaX3hoSGJ0ZkxMNGZWeXRVeTRzckU5VGYycU9lSzlnVUJrSGthbzZNdENCMTZtaWxOTDFPcGp2LXl3TQ?oc=5"
+        }
+      ],
+      "query": "呼吸不全"
+    },
+    {
+      "id": "654629191aa9",
+      "title": "季節性インフルエンザは心臓や脳に合併症を引き起こし、生命を脅かす可能性がある。 - Vietnam.vn",
+      "published": "2026-12-14T08:04:33+00:00",
+      "summary": "季節性インフルエンザは心臓や脳に合併症を引き起こし、生命を脅かす可能性がある。&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOUhSTkJlSWRwNzJGT1JUUEhuOWdTVXdpLW1qX0JUanBvNXdXbFpobEh2WUwtMGFDNFJGOFNJNWJobmF0OFBsU2JVMXFEbGtUS3ZYWXFOZ1ozZHdKcW5ZaWhtM2h5ZW5JYnRyck9FVFhNTHRvQ0dNNVBvNXJhVUs3QlNhZXFBSmM?oc=5"
+        }
+      ],
+      "query": "呼吸不全"
+    },
+    {
+      "id": "3dd7176dee82",
+      "title": "季節性インフルエンザは呼吸器疾患を引き起こすだけでなく、心臓や脳の合併症にもつながる可能性がある。 - Vietnam.vn",
+      "published": "2026-12-13T23:28:42+00:00",
+      "summary": "季節性インフルエンザは呼吸器疾患を引き起こすだけでなく、心臓や脳の合併症にもつながる可能性がある。&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbzN6cGdmQVpIaWZ4X1RhQ1dIWHQxM202QW9kT0JsUFM0RDRYS1M5WGZDZ294a2tGRS1aUlhkaWJKSDBLV2wwLVZkZHNGYmhyaEl6NTlrTzc4SEp2MlIxTlQ3cUxjUEVsTTFjZUQzY1k4bkI4Q2RvM1dSN1hJeHJMaWJjY1lJcW9aelFWVUdsN3hhOEVLRlN0NkdLYXE?oc=5"
+        }
+      ],
+      "query": "呼吸不全"
+    },
+    {
+      "id": "933ea104c415",
+      "title": "63歳の女性が、A型インフルエンザに感染した孫と接触した後、呼吸不全を起こし重篤な状態にある。 - Vietnam.vn",
+      "published": "2026-12-13T01:40:37+00:00",
+      "summary": "63歳の女性が、A型インフルエンザに感染した孫と接触した後、呼吸不全を起こし重篤な状態にある。&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVDVrclo5MjI1NEpjenAwall5UEJ4U1p5OUNpdFE1d2hkeG5Hc3NEa2tTQmRnMHQ2Rk04V0dOdUh3YXk5X1JRdFpNTFJKNnZXX3I3LW9qNkpoaXFhdnNBUTl5TWxhOHgxT0Y3c1hiTmtfRVlnbkJUOHltWnFZRGZ0NGFLZUROZHBnemZCZk5oSE5kVHJ2S1BjRzY5ZTFtRjg?oc=5"
+        }
+      ],
+      "query": "呼吸不全"
+    },
+    {
+      "id": "42009823cdd0",
+      "title": "ユルトミリス、成人IgA腎症の適応で承認取得 - Dellows News",
+      "published": "2026-12-18T06:40:57+00:00",
+      "summary": "ユルトミリス、成人IgA腎症の適応で承認取得&nbsp;&nbsp;Dellows News",
+      "sources": [
+        {
+          "name": "Dellows News",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5rYUZaSDZCcUM3YUxxZmVEWDZQLTVGTkprakQwTzNBcEVDZDNmcU1OcHVFNkhkZWd0ZWVPaVdYLWdvamVZS2NJ?oc=5"
+        }
+      ],
+      "query": "咽頭炎"
+    },
+    {
+      "id": "5cf8050524ba",
+      "title": "神奈川県ARI情報2026年49週｜神奈川県衛生研究所 - 神奈川県",
+      "published": "2026-12-18T04:24:47+00:00",
+      "summary": "神奈川県ARI情報2026年49週｜神奈川県衛生研究所&nbsp;&nbsp;神奈川県",
+      "sources": [
+        {
+          "name": "神奈川県",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU2UtUEVNYTBqRmxZdEx3YW1rS2lNM3d1ckpsNE5LTEJmd3lXQlItRkxkUnRZaW9HVHloVmRxdDBOZFhTY3JSNjRyeHNRbmFCMUdoTjFEdDNKanZnS18zWTBBSDBkNmpHRms3akxJWlkzdzIzbnBFbjQ3T19RUzRTY3hxd3M5X2VkWkJhVENn?oc=5"
+        }
+      ],
+      "query": "咽頭炎"
+    },
+    {
+      "id": "12f9df63f444",
+      "title": "山形県内のインフルエンザ感染者数は前の週より21人減少 3つの保健所で警報レベルが続く - 日テレNEWS NNN",
+      "published": "2026-12-17T08:29:00+00:00",
+      "summary": "山形県内のインフルエンザ感染者数は前の週より21人減少 3つの保健所で警報レベルが続く&nbsp;&nbsp;日テレNEWS NNN",
+      "sources": [
+        {
+          "name": "日テレNEWS NNN",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONHM5T3NlVEtBRW5fVTB1Ykl0S2JHRmRJNTh2NjF0cUdJZm9ETGtXd2RleVZsai1iem9FaU9VUWFUb3FaZ3dCb3g5RHpqVXlEcV92QVRZWlZfMjlXUEhOQ0dtWnE5VnljTF9sYUROS0w1R1VtMTVtdEltRW8wLUFRRktWUDA1aHc?oc=5"
+        }
+      ],
+      "query": "咽頭炎"
+    },
+    {
+      "id": "1ff80d5d2622",
+      "title": "【感染者数発表】インフルエンザ1552人 徐々に警報レベルに近づく　ほか感染性胃腸炎など（12月7日〜12月13日）　熊本 - ｄメニューニュース",
+      "published": "2026-12-17T06:53:36+00:00",
+      "summary": "【感染者数発表】インフルエンザ1552人 徐々に警報レベルに近づく ほか感染性胃腸炎など（12月7日〜12月13日） 熊本&nbsp;&nbsp;ｄメニューニュース",
       "sources": [
         {
           "name": "ｄメニューニュース",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONTJRSjJpa1BxbmpmNjBEVE1KaFU0b21XT3dsNF8zUUExejNkLWZabmo2VkNvM3BBM1poanhkdkdIak9HRVJlMDJ3bEtHQWZBZmVlVXVfalZLVWo1ZFY2TjRZbm10djNGSmxoTlkwMDJOWWFFOWJxbVpKVTl3d21QdEl6SW9aTldtRWFLUmRB0gGKAUFVX3lxTFBtWWgtVXhKdW8tUHgtN044TkQ5YmFSTGY2SVpLXzB2azV0Ty1TWkw1UzlwMG5meV9VTHVsV3ByWkxIUEYzNUw4ZUh2RW56NHBjal9WV1QweUlPNUhtZzhtSG9jRHNlZFcwVW1TV0J4a3l3SnNBTWJUUHgyX2d4aVgydHlFY2hjNnlFUQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBEcXN1cnlpSlYzamVzMGZab0NXczdaYy1VRlpaN0hfQnRpWktfUnhpTjY4d0xQN01PbXZ6VUF4c3RseWN1LXViYlRMdEVVRmVZNzJIMThNXzVtYkhBakx6M3BpZGJHcjM5ZDdsbno5Z9IBdEFVX3lxTE5tN3FldDRPZ1dWRm5pR2lNbGhDenprbkRCZmlsNG5ZSHJfelY1WnlvVEpmcEdVcXh3WHlsUEtlZngwRl9ud0ZPb3hsLXB5WHd5SGpuQVF1U2xZZVZuS0RId0ExZDV6YzRwYWhDN09kam1FOXZq?oc=5"
         }
       ],
-      "query": "慢性骨髄性白血病"
+      "query": "咽頭炎"
     },
     {
-      "id": "f7735f9f8b33",
-      "title": "「また絶対来る！！」 ひーちゃんファミリー、もう一度ディズニーへ | セント・フォースから小児がんのこどもたちへ贈るクリスマスチャリティー - コングラント",
-      "published": "2026-12-14T18:00:00+00:00",
-      "summary": "「また絶対来る！！」 ひーちゃんファミリー、もう一度ディズニーへ | セント・フォースから小児がんのこどもたちへ贈るクリスマスチャリティー&nbsp;&nbsp;コングラント",
+      "id": "aae06e3fce58",
+      "title": "インフルエンザ 上越で集団発生9件 患者数も増加 - 上越妙高タウン情報",
+      "published": "2026-12-17T06:39:00+00:00",
+      "summary": "インフルエンザ 上越で集団発生9件 患者数も増加&nbsp;&nbsp;上越妙高タウン情報",
       "sources": [
         {
-          "name": "コングラント",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ybmhUd2dkOHI2dExMdHhVZVE5TC1iTmVaZEo2NG9Qc2M5NU11SFZ6V01TTkVqc1R4VHJXUmdlbVUyZjA2VUVBaEVZaUpaQmtmUUNHZ2tpckRfd0hIdXIzaHFIRG5oVVZLbjEw?oc=5"
+          "name": "上越妙高タウン情報",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HdWJqNXE3eTlzMU9GZmdYVVhpcGloaVZzX3hBVTFZcW9hSFdpc19EeDFhSVJHMjhiZ2l4dlJOaFV4akFpUGl1ZmJaRnVjTFdyTUs2YjZ3?oc=5"
         }
       ],
-      "query": "慢性骨髄性白血病"
+      "query": "咽頭炎"
     },
     {
-      "id": "a6d85bf1f8d0",
-      "title": "セムブリックスは新規作用機序の慢性骨髄性白血病治療薬／ノバルティス ファーマ｜CareNet.com - CareNet.com",
-      "published": "2026-12-13T08:00:00+00:00",
-      "summary": "セムブリックスは新規作用機序の慢性骨髄性白血病治療薬／ノバルティス ファーマ｜CareNet.com&nbsp;&nbsp;CareNet.com",
+      "id": "e2f3a5aae201",
+      "title": "医療ビッグデータで食と健康の関係を検証 - ニコニコニュース",
+      "published": "2026-12-16T16:00:38+00:00",
+      "summary": "医療ビッグデータで食と健康の関係を検証&nbsp;&nbsp;ニコニコニュース",
       "sources": [
         {
-          "name": "CareNet.com",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tdF9nOE4wbUt3bW95YWpWa3J1cFI1TzRZNHVYcnB4b3RxUFRWQTBsdXk2a3I5cGV6R2hSRHQ1Rl94NTFOMk9hSTh2SkxhUjZFTFlmZFNCdmkwSjhjYk9v?oc=5"
+          "name": "ニコニコニュース",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9IX0UxLWdVYXRtV0JUT0loWGFWUmxOU3FSeHB6a3JZTkJHUEFveUJYYWZadnNYdlgycFhMclBwRklScEM4QlhCckpLbmtNdmlfd0E5QkR0Y1REaFBqUnRqTWZYcDU5eGxBYVEwbjVMUkxpZnN4OWk5Zk83VQ?oc=5"
         }
       ],
-      "query": "慢性骨髄性白血病"
+      "query": "咽頭炎"
     },
     {
-      "id": "490ba26b0f40",
-      "title": "【ｉＰＳ再生医療】「夢の発見」、治療現場に 大きな一歩、歓迎の声 - 山陽新聞",
-      "published": "2026-12-13T08:00:00+00:00",
-      "summary": "【ｉＰＳ再生医療】「夢の発見」、治療現場に 大きな一歩、歓迎の声&nbsp;&nbsp;山陽新聞",
+      "id": "da4c209fc7ab",
+      "title": "レンサ球菌咽頭炎の患者が増加 直近３週間、過去１０年最多ペース 岡山県内 - 山陽新聞",
+      "published": "2026-12-16T10:37:00+00:00",
+      "summary": "レンサ球菌咽頭炎の患者が増加 直近３週間、過去１０年最多ペース 岡山県内&nbsp;&nbsp;山陽新聞",
       "sources": [
         {
           "name": "山陽新聞",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OTjBuUkhVWlNZWW1FVVhTS2FXb2RvbjFtMVJSQ2FTMzYzemlDMWZNQ1Y2bm5zb1E5RGdUVjc4SDdmZURoOVlaR1N2T2FvdS1UVEE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zYmJkcE9KeUpCTExncmU1UEN2bkh4YmF4elBYcUUxQzFiLUNPdW55N1Blb2hkSHFVRURvVkhkU05oS0pjdHNmVnduOTJzYTNiUXc?oc=5"
         }
       ],
-      "query": "慢性骨髄性白血病"
+      "query": "咽頭炎"
     },
     {
-      "id": "807ecdd1286b",
-      "title": "面接でカエルの話だけして合格…ギフテッド向け小学校に通った｢IQ130超･26歳男性｣が\"いい子\"を演じずに済んだワケ - Infoseek",
-      "published": "2026-12-16T23:45:00+00:00",
-      "summary": "面接でカエルの話だけして合格…ギフテッド向け小学校に通った｢IQ130超･26歳男性｣が\"いい子\"を演じずに済んだワケ&nbsp;&nbsp;Infoseek",
+      "id": "3e5e5de2c2ee",
+      "title": "レンサ球菌咽頭炎の患者が増加 直近３週間、過去１０年最多ペース 岡山県内 - 山陽新聞",
+      "published": "2026-12-16T10:37:00+00:00",
+      "summary": "レンサ球菌咽頭炎の患者が増加 直近３週間、過去１０年最多ペース 岡山県内&nbsp;&nbsp;山陽新聞",
       "sources": [
         {
-          "name": "Infoseek",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HVXhQRV9UeEJPUWs0WnBZaFkyZEd6eDlLREdJUGlzLTd5NDNmbEw0Q01UNU53UlRFVzN4dzFjaWtqTTNOcWVFeWdyU0pmbXZTN3UzbFFwSWpUN25EVEtFaUxqZDExMmIxaEl5NUlSSVg?oc=5"
+          "name": "山陽新聞",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IaW16ZUxBM2gtRzlGMGEtQ1UtQ2VGNkEyNjFRczRMUjkwcDlqeU1kZUxXMDVDTTJOSUViQjhhT3I0RUhZM1NKdG1xcWtPbHNZS0xWZXZLWjJ1SHRteGVJLWJUTTU2Z3M?oc=5"
         }
       ],
-      "query": "抜毛症"
+      "query": "咽頭炎"
     },
     {
-      "id": "e4b0d043340d",
-      "title": "IQ130超､非言語は上位0.1%に該当…｢ギフテッド向け小学校｣出身の26歳が社会人になって抱いた\"意外すぎる悩み\" - Infoseek",
-      "published": "2026-12-16T23:45:00+00:00",
-      "summary": "IQ130超､非言語は上位0.1%に該当…｢ギフテッド向け小学校｣出身の26歳が社会人になって抱いた\"意外すぎる悩み\"&nbsp;&nbsp;Infoseek",
+      "id": "f6a4a178991f",
+      "title": "【インフルエンザ／山形】患者数996人（前週比-21人）・7週連続で注意報レベル - au Webポータル",
+      "published": "2026-12-16T09:56:26+00:00",
+      "summary": "【インフルエンザ／山形】患者数996人（前週比-21人）・7週連続で注意報レベル&nbsp;&nbsp;au Webポータル",
       "sources": [
         {
-          "name": "Infoseek",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PdUxaVk4tYVpoZUN2QnFCdVlySXhFVi1Nd0N0M29xYk5JMFdHY3E4Qi0zeFBoNDNaWHNaWnh0WXF3RWpjTld0VEpRM3dqMFN0TXdBNHVubVBLZmFFcG5odjBJS3dUQ2tWX25tbkp0UHA?oc=5"
+          "name": "au Webポータル",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBuVXNWdzZpSDNLMF82SFpKZTc3dXJMcDVyNUNVVUpQVTh2UlFPOUE1ZDdhbXM4cjRKVDMtMlNLa2tQZEVncDYybU5PUnJidE1PeFcxaG9lWkJPbzVtTGJGZ21DMkRCT2FJMjczcEJ3?oc=5"
         }
       ],
-      "query": "抜毛症"
+      "query": "咽頭炎"
     },
     {
-      "id": "d49a707f4803",
-      "title": "面接でカエルの話だけして合格…ギフテッド向け小学校に通った｢IQ130超･26歳男性｣が\"いい子\"を演じずに済んだワケ - ｄメニューニュース",
-      "published": "2026-12-16T21:45:00+00:00",
-      "summary": "面接でカエルの話だけして合格…ギフテッド向け小学校に通った｢IQ130超･26歳男性｣が\"いい子\"を演じずに済んだワケ&nbsp;&nbsp;ｄメニューニュース",
+      "id": "4a2972403092",
+      "title": "【インフルエンザ／山形】患者数996人（前週比-21人）・7週連続で注意報レベル｜ニュース - さくらんぼテレビ",
+      "published": "2026-12-16T09:53:00+00:00",
+      "summary": "【インフルエンザ／山形】患者数996人（前週比-21人）・7週連続で注意報レベル｜ニュース&nbsp;&nbsp;さくらんぼテレビ",
       "sources": [
         {
-          "name": "ｄメニューニュース",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxON1BOWTR2UmZZaVVxeUxmRV9YVFRSYmZkbDFTQmlMVE1tMWVZcHdKclhROEw2QV9hemI0R1BSVXp4VmpsVFFIdEtieWRUZVQ0bVEtOU5JbkZjZDhyTFQ4bmRKTnV0R0pUU1FoYzhPcTg2MEw4M3J2bGJQdlZLRHNSRHo2NUs5UXc?oc=5"
+          "name": "さくらんぼテレビ",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE50Qm5DbV80ak94VTdBSnB0SHpxZmNhN2hnUFhvR2R0dWdBQmwwbTh5MzVNSXkyXzdxVXN4ZzRqWG9YenJwdTN3eTBvbDdjVl82SU5PdWxfNHRCdmNLU09obHE5Rk5qWGZHQXVMQmJSdW1jaEU?oc=5"
         }
       ],
-      "query": "抜毛症"
+      "query": "咽頭炎"
     },
     {
-      "id": "8bf8c85ba8d9",
-      "title": "画像40 / 104＞【実話】13年間も「抜毛症」に悩み続けた女性!?受験勉強のストレスが原因＆当時の心境を語る【著者インタビュー】 - ウォーカープラス",
-      "published": "2026-12-16T18:52:29+00:00",
-      "summary": "画像40 / 104＞【実話】13年間も「抜毛症」に悩み続けた女性!?受験勉強のストレスが原因＆当時の心境を語る【著者インタビュー】&nbsp;&nbsp;ウォーカープラス",
+      "id": "2832442ea101",
+      "title": "EBV 血液検査結果: VCA IgM、IgG、EBNA パターン - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-14T08:00:00+00:00",
+      "summary": "EBV 血液検査結果: VCA IgM、IgG、EBNA パターン&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
       "sources": [
         {
-          "name": "ウォーカープラス",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE05eURBTm1PNFg1c2NVMVFOQ0Y3TEtwS0RpQ1R6YTl2UnFiOGFudVZwZDJmbUw5WXZUWFJaeEMya010dE1WMnBzRS1NdmwzWElHbTFaRzVZR0g1QjgzZGpDMEdYZVp3RzFPOTdDWFdR?oc=5"
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYkpSd2NLWVFicm5vOC1xalEzQU5CQVUtaElnOXpJR21tQWl6SEpZbmVIYWU1TUo3Tmw0aE1NVEFYbFVUWXV4UWIzZ1dRb0ZOZVpKRi0yV3ZSM21qdzRNR2J3X2hONTRVRDhMb0tmdjREaEtSc3ZVODZFaTdMeFNfT3hLSm0wTW9Tb3QydzgtbEVvOE1ZSHpZTWdDV1ZHWTRrSnFNa1AtS2t6WWM5Q2paM3hxQUtOb1hWWUJ4MEMwMWQ?oc=5"
         }
       ],
-      "query": "抜毛症"
+      "query": "喉頭炎"
     },
     {
-      "id": "8a6ad3bdfe9e",
-      "title": "画像56 / 104＞【実話】13年間も「抜毛症」に悩み続けた女性!?受験勉強のストレスが原因＆当時の心境を語る【著者インタビュー】 - ウォーカープラス",
-      "published": "2026-12-16T14:05:22+00:00",
-      "summary": "画像56 / 104＞【実話】13年間も「抜毛症」に悩み続けた女性!?受験勉強のストレスが原因＆当時の心境を語る【著者インタビュー】&nbsp;&nbsp;ウォーカープラス",
+      "id": "aee183326255",
+      "title": "月経後の腹痛：虫垂炎と間違われる可能性のある卵巣嚢胞に注意してください。 - Vietnam.vn",
+      "published": "2026-12-16T14:50:43+00:00",
+      "summary": "月経後の腹痛：虫垂炎と間違われる可能性のある卵巣嚢胞に注意してください。&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "ウォーカープラス",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1yY01POUxfdmJOQ3hUZThGTjUwZ3Nuc2dtMGxmQUdmdllCWmdzYkNJWFBsaFFWYnJNRUtERW1uS0tjZVlnT2lKdDc4VWxpNHpaZlNURkRIUV80UnVzUU16alNORGVGcnBPazFwaUhn?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM2dLYnRXUzZ4NWQzS2JPbDVzZEgyZDJibmZ2bFhiQ3NSMm5QeWZhN09vZWRvTm1WV0xjR1VDSjN1ZFVfcTBYS05NM2FTMmNwU0lrblJyZmtyTHNBM014ek91S3drRlNzZGZla3hHRC1wOFVIREFwYUxnVXhDZFQ0UjV2Q3ZsMDVVN1dEN1haOGpPNWVaempRdkhtV0V4dw?oc=5"
         }
       ],
-      "query": "抜毛症"
+      "query": "嚢胞性腫瘍"
     },
     {
-      "id": "9342fe996d53",
-      "title": "「スポーツウィッグ®だからできる」ー脱毛症当事者の実体験から生まれたスポーツができる医療用ウィッグを手がける株式会社ハリイの想いー - 愛媛新聞",
-      "published": "2026-12-16T09:22:08+00:00",
-      "summary": "「スポーツウィッグ®だからできる」ー脱毛症当事者の実体験から生まれたスポーツができる医療用ウィッグを手がける株式会社ハリイの想いー&nbsp;&nbsp;愛媛新聞",
+      "id": "06224b3316eb",
+      "title": "RESCENEウォニ、風邪と発熱で19日のファンサイン会を欠席 登録者240万人超の個人YouTubeと巨済出身リーダーの経歴 - https://mediadogs.jp/",
+      "published": "2026-12-19T03:35:10+00:00",
+      "summary": "RESCENEウォニ、風邪と発熱で19日のファンサイン会を欠席 登録者240万人超の個人YouTubeと巨済出身リーダーの経歴&nbsp;&nbsp;https://mediadogs.jp/",
       "sources": [
         {
-          "name": "愛媛新聞",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE45UXlJUThIZEw1YWNNZVpvaFR0U3JWS0FEM3ZLcjJOOTBlRWFVU29iZDJQaVdabVpQX3VZYzB3OGZrNFFZelJKM3h4U0FGdGJ1d0ZSVTREcGF4RktOUVhiNE9R?oc=5"
+          "name": "https://mediadogs.jp/",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBMLUZoZTMySzFGZm9CaERvbkxoQXBqRU5ZU09rcjd2eE9oZVJVNWlMX2dRcmo3dW02Xzd2TkFpM1NyNVF0bjNybWJRek1ySXBydDM2Q1VpSDhjbXA4SHRNcXQ0QQ?oc=5"
         }
       ],
-      "query": "抜毛症"
+      "query": "声帯ポリープ"
     },
     {
-      "id": "46983a424988",
-      "title": "「垢抜けすごーい」人気YouTuber・おさき、弟との成長写真に「うわ、やばい」「このきょうだいかわいすぎだろ」の声 - Infoseek",
-      "published": "2026-12-15T07:25:00+00:00",
-      "summary": "「垢抜けすごーい」人気YouTuber・おさき、弟との成長写真に「うわ、やばい」「このきょうだいかわいすぎだろ」の声&nbsp;&nbsp;Infoseek",
+      "id": "665e80d90f73",
+      "title": "RIIZE・WONBIN（ウォンビン）が『SPUR』特別版で日本のファッション誌初の単独表紙 12月23日発売、着けたシャネルは「ココ クラッシュ」 - https://mediadogs.jp/",
+      "published": "2026-12-18T07:16:44+00:00",
+      "summary": "RIIZE・WONBIN（ウォンビン）が『SPUR』特別版で日本のファッション誌初の単独表紙 12月23日発売、着けたシャネルは「ココ クラッシュ」&nbsp;&nbsp;https://mediadogs.jp/",
       "sources": [
         {
-          "name": "Infoseek",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE42Ym1MQklpZ1o3UVNITml0UmxXd1U4My1FejlHdUkzcDhkekF4djVaOWt6UjUycWVlUC05TndwOU5aZmJ3c1A5d0liRVo0V3V1dklHbDVQTndnV0thcWNFaGZB?oc=5"
+          "name": "https://mediadogs.jp/",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OQmFCWXFZMXRsMVpjbzROdHR5aVd2M3NCQmFYbkd1Tm9ORFg1TGFwb2EzWEtDclF1d3lCN2hGUmRNamJ0ZzhhOEdnNUx3WmV4ME5ySlBCeHZDMDZfdGNmY0psNnVWb1U?oc=5"
         }
       ],
-      "query": "抜毛症"
+      "query": "声帯ポリープ"
     },
     {
-      "id": "6e9b20f9ded9",
-      "title": "画像15 / 104＞【実話】13年間も「抜毛症」に悩み続けた女性!?受験勉強のストレスが原因＆当時の心境を語る【著者インタビュー】 - ウォーカープラス",
-      "published": "2026-12-12T22:46:39+00:00",
-      "summary": "画像15 / 104＞【実話】13年間も「抜毛症」に悩み続けた女性!?受験勉強のストレスが原因＆当時の心境を語る【著者インタビュー】&nbsp;&nbsp;ウォーカープラス",
+      "id": "7f504e46204f",
+      "title": "Stray Kids『SUIATSU』が累計100万枚を突破 日本1st EP以来2作目のミリオン、2026年発売アルバムでは3作目 - https://mediadogs.jp/",
+      "published": "2026-12-17T04:36:24+00:00",
+      "summary": "Stray Kids『SUIATSU』が累計100万枚を突破 日本1st EP以来2作目のミリオン、2026年発売アルバムでは3作目&nbsp;&nbsp;https://mediadogs.jp/",
       "sources": [
         {
-          "name": "ウォーカープラス",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGMVR2eGFlaTFDV2hhNTJ5aWJjUXpPMEdEMldaX05LOGM1OFVTbUdSNGl6bVg2UkxEdEw2UW1CTkxQMzVrbzhNMEpwN0JGWWdRcW9SUXFsZ3B6YkRxTzhDaDY3bzBMam1zdUFYLXBB?oc=5"
+          "name": "https://mediadogs.jp/",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OWWlYMnE2ZXJUSHNDSjZPQXZ3elY3bWp0a2gzWkFia1VIZm9mSnJmbVZNZTRDMkwwRUVjVVpQem9EUGZWai1ZWTJ4cUt2YUZ2ZkVoTmtneGhNMkxkUFVjQUVDYVVDVUdDSzFLUXlVb0UyY0E?oc=5"
         }
       ],
-      "query": "抜毛症"
+      "query": "声帯ポリープ"
     },
     {
-      "id": "0be11218ba5d",
-      "title": "仕事も家事もできない、学校にも行けない…コロナは「終わった感染症」ではない。今も後遺症に苦しむ人へ、第一人者が伝えたいこと - 現代ビジネス",
-      "published": "2026-12-15T21:14:05+00:00",
-      "summary": "仕事も家事もできない、学校にも行けない…コロナは「終わった感染症」ではない。今も後遺症に苦しむ人へ、第一人者が伝えたいこと&nbsp;&nbsp;現代ビジネス",
+      "id": "6918b1a1427f",
+      "title": "Girls Archives.がメンバー5人の素顔を初公開 HYBE傘下の新会社が企画に参画する日韓グループ、新曲はアニメ『スピリットサークル』OP - https://mediadogs.jp/",
+      "published": "2026-12-17T00:26:17+00:00",
+      "summary": "Girls Archives.がメンバー5人の素顔を初公開 HYBE傘下の新会社が企画に参画する日韓グループ、新曲はアニメ『スピリットサークル』OP&nbsp;&nbsp;https://mediadogs.jp/",
+      "sources": [
+        {
+          "name": "https://mediadogs.jp/",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONFJRTUQ2YnhRT3ZxOXJtVjdQTUhZTkpUNWVmcTZaLU1tMUZOTXBLcDJZSUlzOTN6OUVsWGl3NnpZSU0xNlFVNVFGOHJ2LXdQNXVuSWRrUXlnY1NyS2RDVm1RNWdTaVNrcXZlc014U3RuV21na2RybVJ2NGlmSFFpeg?oc=5"
+        }
+      ],
+      "query": "声帯ポリープ"
+    },
+    {
+      "id": "3fe1ce59283b",
+      "title": "The Novembers - ナタリー",
+      "published": "2026-12-15T09:05:32+00:00",
+      "summary": "The Novembers&nbsp;&nbsp;ナタリー",
+      "sources": [
+        {
+          "name": "ナタリー",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SSTJmQXM2enZldXplelplSEUtQmhCVlJjYUdBV2RySVkwWkhzM0llSDhBa3NUaU9iaXZ5enRXNjVLMEwwMGhGQ05kYVBWYUtrNDR2NW5sV2YyYlVVd09oa1RR?oc=5"
+        }
+      ],
+      "query": "声帯ポリープ"
+    },
+    {
+      "id": "fa639f2ace17",
+      "title": "約2年ぶり「BODY」にThe Novembers、Lillies and Remains、プラズSho Asakawa - JOYSOUND 音楽ニュース",
+      "published": "2026-12-14T16:02:00+00:00",
+      "summary": "約2年ぶり「BODY」にThe Novembers、Lillies and Remains、プラズSho Asakawa&nbsp;&nbsp;JOYSOUND 音楽ニュース",
+      "sources": [
+        {
+          "name": "JOYSOUND 音楽ニュース",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ObEFJNjllSE8yckhyOXhBUWFob0t3ZGRVM2lNaVBPdXdhaDc3SkdpV25MSFRLSmFSRENXdHpTdThFSTZvVjhpMHBUSVdENmF4VWc?oc=5"
+        }
+      ],
+      "query": "声帯ポリープ"
+    },
+    {
+      "id": "02f9d89cfcb6",
+      "title": "The Novembersツアー「Your November」振替公演決定、東京で追加公演も実施（コメントあり） - ナタリー",
+      "published": "2026-12-14T01:00:00+00:00",
+      "summary": "The Novembersツアー「Your November」振替公演決定、東京で追加公演も実施（コメントあり）&nbsp;&nbsp;ナタリー",
+      "sources": [
+        {
+          "name": "ナタリー",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5LUTFHX0Q0YlhNTXlxbXRUZ3NTeWpVbmFtTXdZRkxmcUp2dVJ5M1JfZTZ2WWMwem1hRVhRRmJpMDAtdFJkVzFIMFBFb28?oc=5"
+        }
+      ],
+      "query": "声帯ポリープ"
+    },
+    {
+      "id": "1a67983c1369",
+      "title": "ランニングで心も体も軽くなる！「俵屋旅館」佐藤春華さん｜人生を巡らせる体づくり - 婦人画報デジタル",
+      "published": "2026-12-18T21:09:04+00:00",
+      "summary": "ランニングで心も体も軽くなる！「俵屋旅館」佐藤春華さん｜人生を巡らせる体づくり&nbsp;&nbsp;婦人画報デジタル",
+      "sources": [
+        {
+          "name": "婦人画報デジタル",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeUkxR2ljSkRCaWM5a1FLNlRXSG9SMjF4WDQ2SzlUZHVrVVZwNU5fYnVNTElQVDd4ZTVFLVdjSWt6SEVKNzh6eGZZeFdLRkRKbjZUdGFsLTVyd3dfR0RnYmhGdHRYZEFhdmJrLVo1dEVVX21FX0JxTkFYNzVyVVZvWWctWkhZWkJyOTNwaE9mWE1jNnoyVGJHVEZLYnA3WWphTi0tbnJyNVdiV242Z1E?oc=5"
+        }
+      ],
+      "query": "変形性股関節症"
+    },
+    {
+      "id": "7cee4db4d9c7",
+      "title": "吉永みち子「60代半ばに椎間板ヘルニアから坐骨神経痛に。さらに変形性膝関節症で、電車の座席から立ち上がれなくなって」 - Yahoo!ニュース",
+      "published": "2026-12-16T04:20:35+00:00",
+      "summary": "吉永みち子「60代半ばに椎間板ヘルニアから坐骨神経痛に。さらに変形性膝関節症で、電車の座席から立ち上がれなくなって」&nbsp;&nbsp;Yahoo!ニュース",
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX1hfbms2MW4zUmQtVWdSWTJOcDgtREczUDJnVktDQWZIQ2ZKRDRxTVhDd0tGTFZVamJJVUI3M1d2SXoxaXdPOFptNHJSNE9ISi1faXgteWUwc2IxWmpPMXNHckh3SHkzV25KSnZfbWtMb3RVZWxXaUlERGkxdUV3anhPS1UzQUFoc2hiUklB?oc=5"
+        }
+      ],
+      "query": "変形性股関節症"
+    },
+    {
+      "id": "aec6ae6eedb2",
+      "title": "吉永みち子「60代半ばに椎間板ヘルニアから坐骨神経痛に。さらに変形性膝関節症で、電車の座席から立ち上がれなくなって」 - 婦人公論.jp",
+      "published": "2026-12-16T02:30:00+00:00",
+      "summary": "吉永みち子「60代半ばに椎間板ヘルニアから坐骨神経痛に。さらに変形性膝関節症で、電車の座席から立ち上がれなくなって」&nbsp;&nbsp;婦人公論.jp",
+      "sources": [
+        {
+          "name": "婦人公論.jp",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE44TDljNEZUV05qejBYN3hNUVRlY3l0RFRQWGhVQ0t4aUQtWXRhQ2tYcEt6ZUtnYjZMdDg4VzJEb2k5QzdZSmZBYV9ER2FNSHhDdjh1VQ?oc=5"
+        }
+      ],
+      "query": "変形性股関節症"
+    },
+    {
+      "id": "2d26a3c38a8c",
+      "title": "冬の「股関節の骨折」は雪の日より“寒い日”に注意？ 信州大学の研究と高齢者の転倒を防ぐポイントを医師が解説 - Yahoo!ニュース",
+      "published": "2026-12-15T03:10:01+00:00",
+      "summary": "冬の「股関節の骨折」は雪の日より“寒い日”に注意？ 信州大学の研究と高齢者の転倒を防ぐポイントを医師が解説&nbsp;&nbsp;Yahoo!ニュース",
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMUZraFN3Rm5YcVl4UU5xWEJfaE4tSlN6YWIzQ3dtZ2xWMXVlLUJNYVNIVFFKSnV3V2ZPWkRzel9EQWZvTDFkeXBZSVVpUFRPVVV2VUp1UlhYdXFNQlhwa0ZoT24xcnlWMExZZ2Jza292Slk0MzRnVnF6eW5MbXRXSFFnaE42ME9rRUhvQVhn?oc=5"
+        }
+      ],
+      "query": "変形性股関節症"
+    },
+    {
+      "id": "08865af4f1f2",
+      "title": "冬の「股関節の骨折」は雪の日より“寒い日”に注意？ 信州大学の研究と高齢者の転倒を防ぐポイントを医師が解説 - Yahoo!ニュース",
+      "published": "2026-12-15T02:00:02+00:00",
+      "summary": "冬の「股関節の骨折」は雪の日より“寒い日”に注意？ 信州大学の研究と高齢者の転倒を防ぐポイントを医師が解説&nbsp;&nbsp;Yahoo!ニュース",
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZElGZ3pVVW1NVmpRcjdoakFYbTNnMFFsSVBFYzJYZ2VuZm9WUHRlb3lNd3Y4cjI0SGRybjNRMEp2S2hfdV9lUnp2OVp1dmJWZ1NhQjFUUHlROWFRZVd0MWI4YTRvTmhqeWpQWnNVNFp1a2hJSHVZQ3BqSnQwS3pDb0NhNWk1a2hT?oc=5"
+        }
+      ],
+      "query": "変形性股関節症"
+    },
+    {
+      "id": "35d36e69d877",
+      "title": "シール付きでかわいい！ サンリオキャラクターズと楽しく遊ぶ！ ちいさなおりがみあそび『ハローキティのたべもの』『シナモロールのカフェ』『クロミのおはな』が同時発売！ - PR TIMES",
+      "published": "2026-12-15T00:10:01+00:00",
+      "summary": "シール付きでかわいい！ サンリオキャラクターズと楽しく遊ぶ！ ちいさなおりがみあそび『ハローキティのたべもの』『シナモロールのカフェ』『クロミのおはな』が同時発売！&nbsp;&nbsp;PR TIMES",
+      "sources": [
+        {
+          "name": "PR TIMES",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBISW50ZVJlaHFsTXUtbVJ4N2hCVElZWml6TlBUSjhWLXVJRFI0Vy1qcDVjNlFfbXRnZVNLWDVkdXprZDVieU9UaHl5X2o0S1VlOFYyQ0oyZU5JSnpGZEtwb2gzUXpiWEhRRlE?oc=5"
+        }
+      ],
+      "query": "変形性股関節症"
+    },
+    {
+      "id": "e3193dd2e668",
+      "title": "【中国ドラマファン必携！】話題作はもちろん、日本初上陸の最新作も網羅した『中国ドラマメモリアルBOOK2027』が12月14日発売！ - PR TIMES",
+      "published": "2026-12-14T01:00:02+00:00",
+      "summary": "【中国ドラマファン必携！】話題作はもちろん、日本初上陸の最新作も網羅した『中国ドラマメモリアルBOOK2027』が12月14日発売！&nbsp;&nbsp;PR TIMES",
+      "sources": [
+        {
+          "name": "PR TIMES",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVMEVaOUQxN1M1bU5XTVdsN2Y2V3Vzekw0dGlWSklJVnQzZXdVSGZxNE9qZGN2MVNRVGcwa0Q5VE5LbjdBYzlPbnJoR29FbXVUMXZwd3FHTzdDMjk3Z3pBbGVBYUdJMllib0E?oc=5"
+        }
+      ],
+      "query": "変形性股関節症"
+    },
+    {
+      "id": "09eb6db55cd2",
+      "title": "【人工股関節手術体験記】|第５回 手術はまだ早い？新たな保存療法PRP注射の可能性は？｜医療ジャーナリスト・増田美加の「歩く人生」 - 婦人画報デジタル",
+      "published": "2026-12-12T14:44:06+00:00",
+      "summary": "【人工股関節手術体験記】|第５回 手術はまだ早い？新たな保存療法PRP注射の可能性は？｜医療ジャーナリスト・増田美加の「歩く人生」&nbsp;&nbsp;婦人画報デジタル",
+      "sources": [
+        {
+          "name": "婦人画報デジタル",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWE1CUmQ1TmxEazJjN1V2RkVETGEyVmYzZWdoejdsZTJ3UGpteVpyQng0cldKa0YtdXRhU250Um1HOWR1blY1X1B5cUVhWjNibGJXX3hqSktLcjFpRU9FYzlVQmZBeGFqOUgwRWs4ZTQzV2M0UUNKRmpZck9pUzZpcGZyZWpWWml2VkE?oc=5"
+        }
+      ],
+      "query": "変形性股関節症"
+    },
+    {
+      "id": "6718518ac3e0",
+      "title": "「変形性膝関節症」で薬は効くのか？ 主要な薬の特徴と気をつけたい副作用を「徹底解説」 - 現代ビジネス",
+      "published": "2026-12-18T16:17:04+00:00",
+      "summary": "「変形性膝関節症」で薬は効くのか？ 主要な薬の特徴と気をつけたい副作用を「徹底解説」&nbsp;&nbsp;現代ビジネス",
       "sources": [
         {
           "name": "現代ビジネス",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkelJUaHBFQ3ZFU3hhZ0c5bnhOT2IxRGM2c1VyUGtGSm1WMTEwR2FDOUtTcVhtNjNKWGVNTmVsWE16dTdWd29HcXRQdzlJZEU?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wYmJLZXVsTWoxbERfdjI1eWJtRUlkYkZjMlI4TXdHcE1UUW9EV1RrMXQtRm9vbDJYUlV6dzBOQS1yZlFVbnNIUmhTWlFzS0RqTXNCaUxB?oc=5"
         }
       ],
-      "query": "新型コロナ後遺症"
+      "query": "変形性膝関節症"
     },
     {
-      "id": "fa1bb7c27d81",
-      "title": "「疲れた」は活動能力低下のサイン…人類史上もっとも休養が必要な時代【攻めの休養のススメ】#1 - Infoseek",
-      "published": "2026-12-15T09:05:00+00:00",
-      "summary": "「疲れた」は活動能力低下のサイン…人類史上もっとも休養が必要な時代【攻めの休養のススメ】#1&nbsp;&nbsp;Infoseek",
+      "id": "744ef63d0a93",
+      "title": "ひざ痛の名医が「二度と飲まない」と語る“依存度の低い睡眠薬”のデメリット「飲むと悪夢を見ました」 - ｄメニューニュース",
+      "published": "2026-12-18T06:15:00+00:00",
+      "summary": "ひざ痛の名医が「二度と飲まない」と語る“依存度の低い睡眠薬”のデメリット「飲むと悪夢を見ました」&nbsp;&nbsp;ｄメニューニュース",
+      "sources": [
+        {
+          "name": "ｄメニューニュース",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYTFMeXN5eEpOX25VakF4c0tvM3BhUzBrMXZSa2dZZXZzUEtOU1gtWS0xT2k3cENTWnoxb3dhdUFFcnVCMG9wcGZuVHNYV2tjYldIaTRlVWlUbktoYjMycTNlUWlwbllwZFV6ZGpfSnJGTG9YbFFlSFNqNDczRmNLekNR0gGCAUFVX3lxTE5hMUx5c3l4Sk5fblVqQXhzS28zcGFTMGsxdlJrZ1lldnNQS05TWC1ZLTFPaTdwQ1NaejFvd2F1QUVydUIwb3BwZm5Uc1hXa2NiV0hpNGVVaVRuS2hiMzJxM2VRaXBuWXBkVXpkal9KckZMb1hsUWVIU2o0NzNGY0t6Q1E?oc=5"
+        }
+      ],
+      "query": "変形性膝関節症"
+    },
+    {
+      "id": "9c86f52a1cc9",
+      "title": "【2026年】練馬区の膝関節症治療 おすすめしたい6医院 - メディカルドック",
+      "published": "2026-12-17T08:00:00+00:00",
+      "summary": "【2026年】練馬区の膝関節症治療 おすすめしたい6医院&nbsp;&nbsp;メディカルドック",
+      "sources": [
+        {
+          "name": "メディカルドック",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5kTV9LZlB4WW9SVUJMN2dxTDBEWHZUNlZCbnNxdHQyRm92WDQ4XzF0ZmpETVNLTG02TVAxTnBsdC1rVlpaRy1yaXZXVG4xdC1ndWZTZTZrQVBxWm1wZm9jN1p6Q0Q5cGRibUd4Z2M4UlBrbndy?oc=5"
+        }
+      ],
+      "query": "変形性膝関節症"
+    },
+    {
+      "id": "0838b6a4215e",
+      "title": "韓国の再生医療企業イプセル、JETRO「JEAP 2026」に採択。日本での共同開発パートナーを募集 - ニコニコニュース",
+      "published": "2026-12-16T13:30:25+00:00",
+      "summary": "韓国の再生医療企業イプセル、JETRO「JEAP 2026」に採択。日本での共同開発パートナーを募集&nbsp;&nbsp;ニコニコニュース",
+      "sources": [
+        {
+          "name": "ニコニコニュース",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBPNjBVbjJYZnh5eUtRMGZIVUJ0MjNWOWZRUEpZQnFwRHpYTDNucHV1dEpKR25MOEk1V3BoTE9NQnp6Vlc5Q0dEaEJHMm5US3VNWXRtbFdXekJmWVF6aFZnNWtSNTFzODJfR21YWkRKYTJPWEd2V2lDeFRDVQ?oc=5"
+        }
+      ],
+      "query": "変形性膝関節症"
+    },
+    {
+      "id": "9392e901964b",
+      "title": "吉永みち子「60代半ばに椎間板ヘルニアから坐骨神経痛に。さらに変形性膝関節症で、電車の座席から立ち上がれなくなって」 - 婦人公論.jp",
+      "published": "2026-12-16T02:30:00+00:00",
+      "summary": "吉永みち子「60代半ばに椎間板ヘルニアから坐骨神経痛に。さらに変形性膝関節症で、電車の座席から立ち上がれなくなって」&nbsp;&nbsp;婦人公論.jp",
+      "sources": [
+        {
+          "name": "婦人公論.jp",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oTTVaSFVod2dJWHZGRkdfQWlxNTd5Z2VYNVpmYWhOT1ViZDV3UVBfZWtReHdWMzk1SXRMQUhKYWNZZXZNaWs2MmJzaXJMUlk?oc=5"
+        }
+      ],
+      "query": "変形性膝関節症"
+    },
+    {
+      "id": "74a3a14e8370",
+      "title": "吉永みち子「60代半ばに椎間板ヘルニアから坐骨神経痛に。さらに変形性膝関節症で、電車の座席から立ち上がれなくなって」 - ライブドアニュース",
+      "published": "2026-12-16T02:30:00+00:00",
+      "summary": "吉永みち子「60代半ばに椎間板ヘルニアから坐骨神経痛に。さらに変形性膝関節症で、電車の座席から立ち上がれなくなって」&nbsp;&nbsp;ライブドアニュース",
+      "sources": [
+        {
+          "name": "ライブドアニュース",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtMHZuYVdkbloyY0JDTFlrTDV5ajF5YndHOENWWDAzR1dhVXo2OUUwYnVZeE1ob0JadFM0OEdBTDdQWDBLWkhvWXRuaEFGanlDTzFPVmg1U3pQUVZ5RFRF?oc=5"
+        }
+      ],
+      "query": "変形性膝関節症"
+    },
+    {
+      "id": "5eab68484568",
+      "title": "手足や腰のこわばり、しびれ、だるさの原因は？ 症状や部位から疑われる病名一覧 - 婦人公論.jp",
+      "published": "2026-12-15T02:30:00+00:00",
+      "summary": "手足や腰のこわばり、しびれ、だるさの原因は？ 症状や部位から疑われる病名一覧&nbsp;&nbsp;婦人公論.jp",
+      "sources": [
+        {
+          "name": "婦人公論.jp",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9NMHZvcVV4N3BmX3ZfOWkzUG11X0RyWTlWQUtzdmxkREdIRmpINjVENDE0SmNFR1hhbEpFOGVTMXEzdmVNYm0wSHZMOTFldWQyRkxZaQ?oc=5"
+        }
+      ],
+      "query": "変形性膝関節症"
+    },
+    {
+      "id": "dc3d8a473f3b",
+      "title": "変形性膝関節症に対するPFC-FD™（PRP-FD）の3回注射は「痛み」「日常生活動作」の項目で1回注射より改善割合が高い結果に - PR TIMES",
+      "published": "2026-12-15T02:00:02+00:00",
+      "summary": "変形性膝関節症に対するPFC-FD™（PRP-FD）の3回注射は「痛み」「日常生活動作」の項目で1回注射より改善割合が高い結果に&nbsp;&nbsp;PR TIMES",
+      "sources": [
+        {
+          "name": "PR TIMES",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01QlY4aE96SDM0S1E3Z252dzlVRXpOM0ItUWtCYlZoVWJHdEY2em5MU2E2UU16SVlnWWQ3Z2daQ3llZ2pScWFULUhGcGVPbElkdVlKazZfWVpMSjdraTBiS0JOcVp6eUtldHc?oc=5"
+        }
+      ],
+      "query": "変形性膝関節症"
+    },
+    {
+      "id": "c735e535334b",
+      "title": "心臓が右側に位置する患者に対する、両膝同時関節鏡検査。 - Vietnam.vn",
+      "published": "2026-12-17T01:16:17+00:00",
+      "summary": "心臓が右側に位置する患者に対する、両膝同時関節鏡検査。&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeVFmMTdhZEU1bDQ2UGtOaUZpSmMwTWN3UXVuRzkxVnUyT1ZHU1BSMWJlRmlaSy1ncWpOc1l4OV82MnFIMG9Nei1sUk5yTjNlei1QTmdNcFo4N3ZoRVBsNE1IRi1JLWZaVl9CS0RnQzNZWHh4TFl1S2Q3aDJUbjRrUVlCSjBHZ2VITmx6WloyY3ozYm5XR1hzd3U0T1RuZlFRaDVR?oc=5"
+        }
+      ],
+      "query": "変形性関節症"
+    },
+    {
+      "id": "8b06f78f0e9e",
+      "title": "韓国の再生医療企業イプセル、JETRO「JEAP 2026」に採択。日本での共同開発パートナーを募集 - ニコニコニュース",
+      "published": "2026-12-16T13:30:25+00:00",
+      "summary": "韓国の再生医療企業イプセル、JETRO「JEAP 2026」に採択。日本での共同開発パートナーを募集&nbsp;&nbsp;ニコニコニュース",
+      "sources": [
+        {
+          "name": "ニコニコニュース",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42Nl9LeUJvZFVMQWZwZGhwY3VCTWdsNHc5VjVlQXYtTDNITE5RYVdxNzM3UkJpeEFvQXE3TW53U29sYUJfMTdzdVRzaTBsSy1jTjNPdw?oc=5"
+        }
+      ],
+      "query": "変形性関節症"
+    },
+    {
+      "id": "c199d256ff00",
+      "title": "47歳・元日テレ宮崎宣子アナ、生牡蠣を食べた後に体調不良 嘔吐・下痢を繰り返し「着くなり車椅子」「震えながら点滴3時間…」 - Infoseek",
+      "published": "2026-12-19T02:10:32+00:00",
+      "summary": "47歳・元日テレ宮崎宣子アナ、生牡蠣を食べた後に体調不良 嘔吐・下痢を繰り返し「着くなり車椅子」「震えながら点滴3時間…」&nbsp;&nbsp;Infoseek",
       "sources": [
         {
           "name": "Infoseek",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3dzRpbzZuRlljUGEwT0tTRUtnOXV3ajE3YXhMdktvV3RaT1pWdlc4ZjBUS3hDaERRUGhIbHZLRFByLXNYUXlsaERhRUJBeXA2SGxxeVJfdDA0bURGVnV4S1U4Q1c?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCY3pCZlZGU3QwUDBDZ2ZvZU1iWEIzWTBiNzVtSWxabXJuVTd0RDFpOWtIa1JqdHhKVWFpSGNNSWVrQjlCdUlvaG5ndGNIVTFocEs0N05DVHd0c0plLU1rMg?oc=5"
         }
       ],
-      "query": "新型コロナ後遺症"
+      "query": "外耳炎"
+    },
+    {
+      "id": "3c3786cfb597",
+      "title": "愛犬・愛猫の傷病を調査、犬は「外耳炎」、猫は「嘔吐」が最多：「PS保険」のペットメディカルサポート株式会社調べ - Excite エキサイト",
+      "published": "2026-12-17T13:40:00+00:00",
+      "summary": "愛犬・愛猫の傷病を調査、犬は「外耳炎」、猫は「嘔吐」が最多：「PS保険」のペットメディカルサポート株式会社調べ&nbsp;&nbsp;Excite エキサイト",
+      "sources": [
+        {
+          "name": "Excite エキサイト",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9COG5rc0ZFUUN3TFpjeUZuRW8tWjU1cHpGdlgtQjc0bGQ0TTFUR243OENpM0lVWkRKNDdZc2V6S2p0bkN5Z2FaQVRlMXM4X2prSEpmTEZLQ0U0Q2ZLM3dHUk9XNXNvM2pLSUUwN201RXlwYnRa?oc=5"
+        }
+      ],
+      "query": "外耳炎"
+    },
+    {
+      "id": "0146cf0fa88a",
+      "title": "犬は外耳炎、猫は嘔吐が最多 PS保険の請求172,293件を集計 - Dellows News",
+      "published": "2026-12-17T01:30:02+00:00",
+      "summary": "犬は外耳炎、猫は嘔吐が最多 PS保険の請求172,293件を集計&nbsp;&nbsp;Dellows News",
+      "sources": [
+        {
+          "name": "Dellows News",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9WYW1qdVBTX05nNC1zeWZrZy1aR0RJNHBtY2hLLWF0dTJOdkZtWTNESG1pT3VqSFJKVzRZWGlkcU9NN21MTDJN?oc=5"
+        }
+      ],
+      "query": "外耳炎"
+    },
+    {
+      "id": "211e184432cf",
+      "title": "クロベタゾールプロピオン酸エステル軟膏0.05%「ニットー」の基本情報 - 日経メディカル",
+      "published": "2026-12-13T01:17:31+00:00",
+      "summary": "クロベタゾールプロピオン酸エステル軟膏0.05%「ニットー」の基本情報&nbsp;&nbsp;日経メディカル",
+      "sources": [
+        {
+          "name": "日経メディカル",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwZTZiNUx1NEJ0N0V5c184Qm5oeGl5UkN1V1JHdXlCTHFKWFVueUppYm1fdGlrZlRNaUFxV09MZFhKcHFaRmtmazhmWGtfeWxsMHhaa0NMSEZlOHBMRGhkbGZPNEJJcGszYzlxTnlaVnRYWW10RnRibXVJWQ?oc=5"
+        }
+      ],
+      "query": "外耳道炎"
+    },
+    {
+      "id": "67f69a647a04",
+      "title": "アストラゼネカ、米リズムを買収／ブリストルのmilvexian、脳卒中再発予防のP3失敗 など｜製薬業界 今週の海外ニュースセレクト（2026年12月14日～12月18日） - Answers（アンサーズ）",
+      "published": "2026-12-18T22:45:00+00:00",
+      "summary": "アストラゼネカ、米リズムを買収／ブリストルのmilvexian、脳卒中再発予防のP3失敗 など｜製薬業界 今週の海外ニュースセレクト（2026年12月14日～12月18日）&nbsp;&nbsp;Answers（アンサーズ）",
+      "sources": [
+        {
+          "name": "Answers（アンサーズ）",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5xQUc0eHJoNUJadjBaWWI2ZXV5RFJjdERWYVZyNnIwQV9XOHFmV080LTl6azNQQzU3blVjVnF4ZEFBQXZKa0hWVUtBSFZ5dVFNb2d3Q21UYw?oc=5"
+        }
+      ],
+      "query": "多発性内分泌腫瘍症"
+    },
+    {
+      "id": "ca196b04c651",
+      "title": "ノボが次世代肥満症薬の米承認取得、イーライリリーとの競争激化 - Reuters",
+      "published": "2026-12-18T01:53:00+00:00",
+      "summary": "ノボが次世代肥満症薬の米承認取得、イーライリリーとの競争激化&nbsp;&nbsp;Reuters",
+      "sources": [
+        {
+          "name": "Reuters",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdGMwOVotMDQzOHlCTlo1T1B3WDNxWEk1NnptOWc0a3RKbEZCSm1PbWtsaGNPakE5bHBHcW5qU09xeTJEb2tsR1FrN1cwY3VwNlRDT2NfTzRSd0RSTWpfQTR3dmJNVFNtREdYeEdoa2dmLURhYXdYY3VEM0tkZldMMG53ZUFhZw?oc=5"
+        }
+      ],
+      "query": "多発性内分泌腫瘍症"
+    },
+    {
+      "id": "7a11ce501868",
+      "title": "ノボが次世代肥満症薬の米承認取得、イーライリリーとの競争激化 - Infoseek",
+      "published": "2026-12-18T01:52:53+00:00",
+      "summary": "ノボが次世代肥満症薬の米承認取得、イーライリリーとの競争激化&nbsp;&nbsp;Infoseek",
+      "sources": [
+        {
+          "name": "Infoseek",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Sb29vaWJoVG13TjJZNU85X1ctRV9ab3ZucHNBd1ROZzd4NmxIalAxb3NvM1M1UTA2RnhlY29YbjBQYjl6a3RkRm03LUdzZ0R2eEhyNWNGWDRjT0ZscjJJakNHZUZIX2dkMFVVRFNR?oc=5"
+        }
+      ],
+      "query": "多発性内分泌腫瘍症"
+    },
+    {
+      "id": "812b8490e3d6",
+      "title": "GLP-1治療の次へ レタトルチド、新しい飲み薬と臓器への効果 - www.razonysaber.com",
+      "published": "2026-12-17T03:56:08+00:00",
+      "summary": "GLP-1治療の次へ レタトルチド、新しい飲み薬と臓器への効果&nbsp;&nbsp;www.razonysaber.com",
+      "sources": [
+        {
+          "name": "www.razonysaber.com",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRzI0MHlobUV3RW0zeDAxM2w1UHZiZ1NoamdJOWp1MGVrdW8tTUVnODBFNy10N0t0RFViQWJVd1pVWTlYMUczeHRtNXBPSW42MHIzZE11cVpNQk1iV3R6TTFSckhpbm41YTI1Q1kwN1pOVjk2SzVoVkFxZEFlbEFldzM4S1hrdDlzb3V3bWlGeVk1X0hfQmJpUjBFVHlQeEd3MmV5SF9Qbktpenk5?oc=5"
+        }
+      ],
+      "query": "多発性内分泌腫瘍症"
+    },
+    {
+      "id": "f02595755acd",
+      "title": "髄様甲状腺がん：家族のうち1人が診断された場合、家族全員のリスク評価が必要となります。 - Vietnam.vn",
+      "published": "2026-12-16T00:37:19+00:00",
+      "summary": "髄様甲状腺がん：家族のうち1人が診断された場合、家族全員のリスク評価が必要となります。&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNLUNubFRxNDRZM0FwS3F2TEtETno0dEJHdzE0dFd3bGhpa1VMd1FGa1g2dnFadEtjcGRTTmNhbzZRakxrMVVYTjNhWUJnNzJGbUsxdGNUX0xtNk1IMjVqLXlNVm9LeDhfekdzY2R6em1kZHRDMnM3b25YWkJQQzluLWI4aG5vRlkyWTlYVDVrVUhsN254NE1WYU5od2VtSDVOaHc?oc=5"
+        }
+      ],
+      "query": "多発性内分泌腫瘍症"
+    },
+    {
+      "id": "53a0bb346253",
+      "title": "AIRSTAR代表・杉元隆太郎さん、大腸がんを公表し治療に専念 天草出身、学生起業から民泊・ホテル70棟以上の運営への経歴と歩み - https://mediadogs.jp/",
+      "published": "2026-12-19T06:18:49+00:00",
+      "summary": "AIRSTAR代表・杉元隆太郎さん、大腸がんを公表し治療に専念 天草出身、学生起業から民泊・ホテル70棟以上の運営への経歴と歩み&nbsp;&nbsp;https://mediadogs.jp/",
+      "sources": [
+        {
+          "name": "https://mediadogs.jp/",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1EYk5lVHEtWmluZWdOdHRPMUZsX1d4Vk5tV0gxOHpRY055Y2MzSWlnckJITmNScUZhYWxWYmFKdDNCMXNkUWNyVlFJZTRBck5hR1k2Vi1zeUZWZE9KTGtURnhZZnhmRlI1WVllQVlocEJHUQ?oc=5"
+        }
+      ],
+      "query": "大腸がん"
+    },
+    {
+      "id": "3d00db586c3f",
+      "title": "【独自】大腸がん検診、７割超 １ 年未受診 早期発見が要も定着道半ば - 山陽新聞",
+      "published": "2026-12-19T04:39:46+00:00",
+      "summary": "【独自】大腸がん検診、７割超 １ 年未受診 早期発見が要も定着道半ば&nbsp;&nbsp;山陽新聞",
+      "sources": [
+        {
+          "name": "山陽新聞",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9kQ1lzamRGdjVvcVNVR3VySmlDZWZqcVd2SUhaci1tTlJZbDk0bEU3MGdELXZUTjBnbmk5ZVF0NEZnUEVYRHVfQUIzUThxZDNIV3BQSkRNR0p3QzVPXzlmX1o4aw?oc=5"
+        }
+      ],
+      "query": "大腸がん"
+    },
+    {
+      "id": "8718a5f3cbeb",
+      "title": "「初めて見たかも」財津和夫、大腸がん公表から9年〝78歳の激レア姿〟に「確か結構背は高いんだよね」「超超素敵!!」の声 - Excite エキサイト",
+      "published": "2026-12-19T03:49:00+00:00",
+      "summary": "「初めて見たかも」財津和夫、大腸がん公表から9年〝78歳の激レア姿〟に「確か結構背は高いんだよね」「超超素敵!!」の声&nbsp;&nbsp;Excite エキサイト",
+      "sources": [
+        {
+          "name": "Excite エキサイト",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE41NDJVa250amZXbmJRSFp4YnBDOUVmRTlDWnpEOG92Y0JxSnlUdnppVmRuWksyMzhBdjFiTDdBSEZhSUdhYmxfTmlMYVBpWmd6MmlsQjE5YlF4OGdPU3pmWW02WUZNd2d6WTlxTzJn?oc=5"
+        }
+      ],
+      "query": "大腸がん"
+    },
+    {
+      "id": "62af40dfd136",
+      "title": "落語家・立川談四楼、脳梗塞と大腸がんで療養中 今後についても言及 - 山陽新聞",
+      "published": "2026-12-18T16:53:11+00:00",
+      "summary": "落語家・立川談四楼、脳梗塞と大腸がんで療養中 今後についても言及&nbsp;&nbsp;山陽新聞",
+      "sources": [
+        {
+          "name": "山陽新聞",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtT2FVWlh0RjViYXFCRTdvOEo4b0IwZXY0NVBvc3dmTkxjLXpJYlREQk5wbE9QT0dWdjBqTXhDSlpHWGhuU25vMkdzVFJGMFUtNnFNeklIR1daMVQwUFE?oc=5"
+        }
+      ],
+      "query": "大腸がん"
+    },
+    {
+      "id": "9389c44a3f7e",
+      "title": "52歳の女性がステージ4の癌を患っている。医師たちは彼女の「誤った貯蓄習慣」について警告している。 - Vietnam.vn",
+      "published": "2026-12-18T16:44:27+00:00",
+      "summary": "52歳の女性がステージ4の癌を患っている。医師たちは彼女の「誤った貯蓄習慣」について警告している。&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWnVfa2ZHb083djFCVVZxMWc4Q1RhODdJQlhJVzlKUFFoQ012MTE0V09ob0dQV3g0amxDNTRVZjVGTUxvaVZwTVRaa1Q4ckdyaXlKclViaVRFd1VCNnJlTl9SSVRmTk1WdXpzVUZqVGJCaGF4akxOZDRVU3lFQmVXdE9vUzVwOHRuYnR1THZGS1lQanZUSGktcWxZVUFsN19NRmpsc2RiTmFxeXowX1E?oc=5"
+        }
+      ],
+      "query": "大腸がん"
+    },
+    {
+      "id": "4c0dc33e2767",
+      "title": "立川志らく、脳梗塞と大腸がん療養の立川談四楼にエール “政治思想”真逆も「互いに尊重し合っている」 - 山陽新聞",
+      "published": "2026-12-18T15:30:03+00:00",
+      "summary": "立川志らく、脳梗塞と大腸がん療養の立川談四楼にエール “政治思想”真逆も「互いに尊重し合っている」&nbsp;&nbsp;山陽新聞",
+      "sources": [
+        {
+          "name": "山陽新聞",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBFMVpZaG9nNlVEeTdVay1Vd09lbXMtN2V1SjJ2Tll5V1NVeUx0bzlKMklDaEN5RmJvT2dZalJJZDJfYkZUdmFQNzNTZXJzMTVpeWNHdk9xY3g2MUUwdEN4cWEzVQ?oc=5"
+        }
+      ],
+      "query": "大腸がん"
+    },
+    {
+      "id": "e7e652f730b5",
+      "title": "【特集】｢がん検診｣受診率上げたい…高校生が中学生に伝えるがんのこと「身近な大人へ検診の大切さ」を【長野・茅野市】 - 日テレNEWS NNN",
+      "published": "2026-12-18T10:50:00+00:00",
+      "summary": "【特集】｢がん検診｣受診率上げたい…高校生が中学生に伝えるがんのこと「身近な大人へ検診の大切さ」を【長野・茅野市】&nbsp;&nbsp;日テレNEWS NNN",
+      "sources": [
+        {
+          "name": "日テレNEWS NNN",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xZndDM2M3VWF6RENXdGljNUtyTk4xSUVjdF9pS0JINmtvUk5WLWswd0hLYk9Zc1ExUzE2OEpyUjZyRktqTXl0eTFCQXN2QU9feEl1eV9fUVptNUNaNE5rWFgtWU9DY3hxWHdIMlNLb3JQT2VIVl8wdE9FUkc5VVE?oc=5"
+        }
+      ],
+      "query": "大腸がん"
+    },
+    {
+      "id": "8ff8d16d3560",
+      "title": "【特集】｢がん検診｣受診率上げたい…高校生が中学生に伝えるがんのこと「身近な大人へ検診の大切さ」を【長野・茅野市】 - ライブドアニュース",
+      "published": "2026-12-18T09:40:00+00:00",
+      "summary": "【特集】｢がん検診｣受診率上げたい…高校生が中学生に伝えるがんのこと「身近な大人へ検診の大切さ」を【長野・茅野市】&nbsp;&nbsp;ライブドアニュース",
+      "sources": [
+        {
+          "name": "ライブドアニュース",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ySVk5TUl2SWlqY2VxclVaRHZjQ1ZSRjlGbHZxZHE5bjVHUlhmSjBMU3d6NlI2VGJ2VUdnLVBfWGpUWjZ6alhTY1Y4TDR5eGxPVnFSekNQT19FZnZyRmRv?oc=5"
+        }
+      ],
+      "query": "大腸がん"
+    },
+    {
+      "id": "a661f3e727c4",
+      "title": "【独自】大腸がん検診、7割超1年未受診 早期発見が要も定着道半ば - 北海道新聞デジタル",
+      "published": "2026-12-18T07:43:43+00:00",
+      "summary": "【独自】大腸がん検診、7割超1年未受診 早期発見が要も定着道半ば&nbsp;&nbsp;北海道新聞デジタル",
+      "sources": [
+        {
+          "name": "北海道新聞デジタル",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSWs1aUxySmxLZkJxQTVJenJnV192R180c1drN21IX0gyZmVwYmNDRVo4eXRKeVYza1JHV2ppWjB4MllSd0hlTkRTVmRZX0J0UWRkNVFoaHEySEtpb2RxYXhmZGxmMG9fQW1QNWwtLWFlZXBhRnZZbnlPeDNIRi1QeXJSLU9wYWd6?oc=5"
+        }
+      ],
+      "query": "大腸がん"
+    },
+    {
+      "id": "45f7ca3e0f0d",
+      "title": "【写真・画像】【独自】大腸がん検診、７割超１年未受診 早期発見が要も定着道半ば | | 全国のニュース - 佐賀新聞",
+      "published": "2026-12-18T05:36:17+00:00",
+      "summary": "【写真・画像】【独自】大腸がん検診、７割超１年未受診 早期発見が要も定着道半ば | | 全国のニュース&nbsp;&nbsp;佐賀新聞",
+      "sources": [
+        {
+          "name": "佐賀新聞",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqSnpmUmJPcTAzbUkzaGsxRHh6cURRcVoxSVBtdVhfcU9ybngwY290blFMamc2bVVvUjNVbzUzcVZEdy01ejVQLWxpQndDajI1MDNDc01FUFAtb0JUTU5rV2lZWHc?oc=5"
+        }
+      ],
+      "query": "大腸がん"
+    },
+    {
+      "id": "7aa818f6eded",
+      "title": "不妊治療はなぜ健康保険の対象にならないのですか？ - Vietnam.vn",
+      "published": "2026-12-15T13:27:40+00:00",
+      "summary": "不妊治療はなぜ健康保険の対象にならないのですか？&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSXhfWFdBLWk1M1lLV3p1VTNQWFMyd0lFS3BYalBiRWJIaEhBNzN1bUplMkJtekk2TS1jYUpvTEUwa0hhNGViVF9ld19OUjlreFBlWE5YU2NTdWllUGFweUdmMDBDUkpIQmotUm41d0w0LXQwVnl5RW9oZDgxOENvaEExdmpmUFl6NmJCbVl3RFFBT0VPYUE?oc=5"
+        }
+      ],
+      "query": "子宮ポリープ"
     }
   ]
 }

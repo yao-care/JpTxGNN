@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Rizatriptan に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/rizatriptan/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Rizatriptan 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Rizatriptan に関するニュースは？">
-<strong>Rizatriptan</strong> には現在 <strong>9 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>Rizatriptan</strong> には現在 <strong>10 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/rizatriptan/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（9 件）
+## 関連ニュース（10 件）
+
+### [髄膜炎菌感染症は、発熱や頭痛といった症状が見過ごされやすいため、危険な病気である。](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZnhCZUlNSk1YOUlpbDZQWFRRWlVwWnVlQTFNdjZQR2g2ZWlwNEF3emZZaDZmel8zd09TeDhOWWp3cVZCQWIwUVdKZlNuNDFpWEVmMTNkbWxwVFJGNnNYRFYyYTIzV0xMY2MxMDl0bzJaaW1xNlhwMk93ZDVZMWE1MFNpaW95VVhrd3dFLS11LXJGS1BST2MzYQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">頭痛</span>
+
+<span class="news-basis">対応：「頭痛」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZnhCZUlNSk1YOUlpbDZQWFRRWlVwWnVlQTFNdjZQR2g2ZWlwNEF3emZZaDZmel8zd09TeDhOWWp3cVZCQWIwUVdKZlNuNDFpWEVmMTNkbWxwVFJGNnNYRFYyYTIzV0xMY2MxMDl0bzJaaW1xNlhwMk93ZDVZMWE1MFNpaW95VVhrd3dFLS11LXJGS1BST2MzYQ?oc=5)
+
+---
 
 ### [頭痛、長引く発熱、16歳の少女が白血病を発症](https://news.google.com/rss/articles/CBMipgFBVV95cUxPUEhXa29lUjgzTmlrekhESmxHNzlqYWdIaEtJYlhITjktVVlLbFE2TjREUklXYXFrS0tmU3ItUXkxMUEydjg2aV9McDZmNE9pQ2gtUTZLb21fOGRnaWxfdFlnS0Jab01ocnk1UDlYd29hdmZ1bC1FS0dLZGhvaDBIZEVXSXdwUERrak9GLXdDakcwSWJzY0VfUGJYUE5PMnNKeU1raEx3?oc=5)
 

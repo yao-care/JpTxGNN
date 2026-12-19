@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "プレドネマ注腸２０ｍｇ に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/prednisolone/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # プレドネマ注腸２０ｍｇ 関連ニュース
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-18
 
 ## 関連ニュース（50 件）
 
+### [円形脱毛症治療に革命！治りにくい人にも効く薬、そのしくみとは](https://news.google.com/rss/articles/CBMia0FVX3lxTE84NDlmTHpXeDJMY0hnMkFKdTBRUjhsdGdRZGJsYUdyQ1pKRVliZ2Y0bUxHTzJaRmNZVmlEYWpBeHBaUjlOQnZKX3VBREd4WlNmOHF3SWFWMTZQSWpoWHVCeU5iRGlETDJPZDI4?oc=5)
+
+2026-12-18 <span class="news-indication-tag">円形脱毛症</span>
+
+<span class="news-basis">対応：「円形脱毛症」→ 予測適応症「円形脱毛症 (alopecia areata)」（L5）</span>
+
+出典: [日本経済新聞](https://news.google.com/rss/articles/CBMia0FVX3lxTE84NDlmTHpXeDJMY0hnMkFKdTBRUjhsdGdRZGJsYUdyQ1pKRVliZ2Y0bUxHTzJaRmNZVmlEYWpBeHBaUjlOQnZKX3VBREd4WlNmOHF3SWFWMTZQSWpoWHVCeU5iRGlETDJPZDI4?oc=5)
+
+---
+
 ### [熱はないのにせきが止まらない 冬に増える「せき喘息」に注意 放置で重症化の恐れも - 日テレNEWS NNN](https://news.google.com/rss/articles/CBMigwFBVV95cUxNRmswNnRGeDdVNENPY2dzdHJXTFkyNlVuemE1VUo2YjJRdV9qQlF2d1ZUYVhiZmI4eVl2Zzg5SGlkRkVpcHVNSVVuZ2E1emtwcHVwWHdFLVJvelpRTFBOV1gxOWpEeDhLUGpnTmsxVUlwMWJRTEJEaUJYd2RLUVlDVGN5SQ?oc=5)
 
 2026-12-17 <span class="news-indication-tag">喘息</span>
@@ -60,6 +70,56 @@ last_modified_at: 2026-12-18
 <span class="news-basis">対応：「喘息」→ 既存の適応症</span>
 
 出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBZQXFmVTRJQmJJUnBVWWZwYmxRc2hxUDFwS0dYcXZnTHJkc2gxOVd4ckFidVZsd2F4MThvd3NaMWViYnZKMnJoQmVvc29ZWUlKd184LXZ4UHBTU2FwVk9qd1pmVXYxOVBsbnFNeVV3?oc=5)
+
+---
+
+### [57歳♥さゆり、“最大9センチ”円形脱毛症の現状を告白 前向きな姿勢に小田切ヒロも涙「『私は私』っていうのがすごく伝わる」](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMTng2a0s2S0RERnV5QllWblVJZWxmdnFnVmZpM09HN0dTVXg4YktDOHVpeDJEOFA4eUhEcnhRdmRHb1hnNmpZY2w0VW9XcnhQZkxFY2VwaUxaWU9TM2c?oc=5)
+
+2026-12-16 <span class="news-indication-tag">円形脱毛症</span>
+
+<span class="news-basis">対応：「円形脱毛症」→ 予測適応症「円形脱毛症 (alopecia areata)」（L5）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMTng2a0s2S0RERnV5QllWblVJZWxmdnFnVmZpM09HN0dTVXg4YktDOHVpeDJEOFA4eUhEcnhRdmRHb1hnNmpZY2w0VW9XcnhQZkxFY2VwaUxaWU9TM2c?oc=5)
+
+---
+
+### [円形脱毛症（３）範囲や年齢に合わせ治療](https://news.google.com/rss/articles/CBMilgFBVV95cUxOM3pmanJPUGRIXzRLbzlFN3Bsb0pLWE1INUliTloxNkZqTEw5ZnNyWnZ3WFpVRFhVa1h6dmx6YUg1TFd3c3lOVGk1eVdMN1RIWVMycjRoaTM3RnNyN2hXUWRPenJYVzlZb2pyOHhVZWhQQlZrQnlLcDZfQXVPcUhjNmRlTVhreVZSUU5NTUFSTEJ2NkltX2c?oc=5)
+
+2026-12-16 <span class="news-indication-tag">円形脱毛症</span>
+
+<span class="news-basis">対応：「円形脱毛症」→ 予測適応症「円形脱毛症 (alopecia areata)」（L5）</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxOM3pmanJPUGRIXzRLbzlFN3Bsb0pLWE1INUliTloxNkZqTEw5ZnNyWnZ3WFpVRFhVa1h6dmx6YUg1TFd3c3lOVGk1eVdMN1RIWVMycjRoaTM3RnNyN2hXUWRPenJYVzlZb2pyOHhVZWhQQlZrQnlLcDZfQXVPcUhjNmRlTVhreVZSUU5NTUFSTEJ2NkltX2c?oc=5)
+
+---
+
+### [円形脱毛症 症状は様々…気づいたら すぐ皮膚科](https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3ZGLUcwOU96STFwZURYd09QY19fYmdLOUpHR0VZczRpVktyekZVcTZxOVZhNTM0cHdWR0s0dndjeEF3QTVXcEtHNGs1a1FNMFROX0t1YjVVLUxyZXFxUGk1OUFBX1pwUEFRVXFEbHV1VDF1NUdaU3lrdlkxQzNTN2dHRVgtbGZ1NVZONGNfWnpZWkNXTWc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">円形脱毛症</span>
+
+<span class="news-basis">対応：「円形脱毛症」→ 予測適応症「円形脱毛症 (alopecia areata)」（L5）</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3ZGLUcwOU96STFwZURYd09QY19fYmdLOUpHR0VZczRpVktyekZVcTZxOVZhNTM0cHdWR0s0dndjeEF3QTVXcEtHNGs1a1FNMFROX0t1YjVVLUxyZXFxUGk1OUFBX1pwUEFRVXFEbHV1VDF1NUdaU3lrdlkxQzNTN2dHRVgtbGZ1NVZONGNfWnpZWkNXTWc?oc=5)
+
+---
+
+### [重症の円形脱毛症に新しい飲み薬…抜け毛 国際的な臨床試験で３分の１強の人が改善](https://news.google.com/rss/articles/CBMijwFBVV95cUxOOXVMN1RzTGoyVXVGT2kyZm8xcG9ZUVVOZ3hkTGRZUVE1MldvelpzUnA5SjZWNzh0Q2g3b0RsTG5jQ2tVdFBHTkhmRVNTZ2s1V0NyQWhQUFpmOElYOXdidXA0dUdaS19penUwOVdEU1ZjVzRJY1F4OUViNTR6SzhoU05UMEVIZnBwZnNzUllabw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">円形脱毛症</span>
+
+<span class="news-basis">対応：「円形脱毛症」→ 予測適応症「円形脱毛症 (alopecia areata)」（L5）</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxOOXVMN1RzTGoyVXVGT2kyZm8xcG9ZUVVOZ3hkTGRZUVE1MldvelpzUnA5SjZWNzh0Q2g3b0RsTG5jQ2tVdFBHTkhmRVNTZ2s1V0NyQWhQUFpmOElYOXdidXA0dUdaS19penUwOVdEU1ZjVzRJY1F4OUViNTR6SzhoU05UMEVIZnBwZnNzUllabw?oc=5)
+
+---
+
+### [『円形脱毛症』3年間帽子の母のため、美容師の娘が本領発揮！安価 ウィッグを〝見事な仕上がり〟に反響「すごく人気出そう」](https://news.google.com/rss/articles/CBMijgFBVV95cUxOcDVrZVdzT0F2QVhiM0FkdVhFMWNFTmxQY2xmQ2E4YlR0VUpiRGNXTmNjRi1zbDNqYTJabFM0Rm1wTmxyRU1kVW5idjVVcUlTUnByc2F4SGR5SmJJT3hOVUtLX1ZtWm9EbXdHZEFnZ1JRTEJ4cVdIX0VGTFB2anAyWWNfNHpJa2RhSHBOVFR3?oc=5)
+
+2026-12-15 <span class="news-indication-tag">円形脱毛症</span>
+
+<span class="news-basis">対応：「円形脱毛症」→ 予測適応症「円形脱毛症 (alopecia areata)」（L5）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOcDVrZVdzT0F2QVhiM0FkdVhFMWNFTmxQY2xmQ2E4YlR0VUpiRGNXTmNjRi1zbDNqYTJabFM0Rm1wTmxyRU1kVW5idjVVcUlTUnByc2F4SGR5SmJJT3hOVUtLX1ZtWm9EbXdHZEFnZ1JRTEJ4cVdIX0VGTFB2anAyWWNfNHpJa2RhSHBOVFR3?oc=5)
 
 ---
 
@@ -83,6 +143,26 @@ last_modified_at: 2026-12-18
 
 ---
 
+### [電波少年ヒッチハイク芸人・ドロンズ石本が真相激白、猿岩石の“二番煎じ”でノイローゼ「円形脱毛症に」 (エンタメNEXT)](https://news.google.com/rss/articles/CBMijgFBVV95cUxNTmF4SVVaeFByeFE1endpdF9ZRjNyQ3JZWG5ZYzNWQXhSa0tHcFlDeTRZQnpyY0ZNOG5UZjd1MXJSa0JjU2lyTTVpMWdmajhTTlZTV0pZNUZCLVlSbEQ1NXVYRElqVVN5YjVVc0d6SDA5clc1ZWVGTEQyVHM2elhxX19jbmhJZHBfZU1PVXpB?oc=5)
+
+2026-12-15 <span class="news-indication-tag">円形脱毛症</span>
+
+<span class="news-basis">対応：「円形脱毛症」→ 予測適応症「円形脱毛症 (alopecia areata)」（L5）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNTmF4SVVaeFByeFE1endpdF9ZRjNyQ3JZWG5ZYzNWQXhSa0tHcFlDeTRZQnpyY0ZNOG5UZjd1MXJSa0JjU2lyTTVpMWdmajhTTlZTV0pZNUZCLVlSbEQ1NXVYRElqVVN5YjVVc0d6SDA5clc1ZWVGTEQyVHM2elhxX19jbmhJZHBfZU1PVXpB?oc=5)
+
+---
+
+### [ドロンズ石本、過酷な大陸縦断旅を達成も…“猿岩石の二番煎じ”に苦悩「本当に大っ嫌いでした」 円形脱毛症も告白](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DVVBtU2tGcDFjQ0QyNjZxYzZXMnlQRkFUMmVoLTQyQVdWUzFDRlRMOGhCelI2WTJHVkhsc2gyejg5aDlhVTFQamNEVndMLUU?oc=5)
+
+2026-12-14 <span class="news-indication-tag">円形脱毛症</span>
+
+<span class="news-basis">対応：「円形脱毛症」→ 予測適応症「円形脱毛症 (alopecia areata)」（L5）</span>
+
+出典: [オリコンニュース](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DVVBtU2tGcDFjQ0QyNjZxYzZXMnlQRkFUMmVoLTQyQVdWUzFDRlRMOGhCelI2WTJHVkhsc2gyejg5aDlhVTFQamNEVndMLUU?oc=5)
+
+---
+
 ### [ドロンズ石本、過酷な大陸縦断旅を達成も…“猿岩石の二番煎じ”に苦悩「本当に大っ嫌いでした」 円形脱毛症も告白 - AGARA 紀伊民報](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GTEhwVDdyTW1OenE1UVpjbjd4eEJ2TGw4WjRsaVRPaVp4aWVOdnFBYWFna0psMzhxckY3VG41OXd4U1JkM3p5SEU2UjY3Smwxd1dFcHkySGd0NkdaRUE?oc=5)
 
 2026-12-14 <span class="news-indication-tag">円形脱毛症</span>
@@ -90,16 +170,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">対応：「円形脱毛症」→ 予測適応症「円形脱毛症 (alopecia areata)」（L5）</span>
 
 出典: [AGARA 紀伊民報](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GTEhwVDdyTW1OenE1UVpjbjd4eEJ2TGw4WjRsaVRPaVp4aWVOdnFBYWFna0psMzhxckY3VG41OXd4U1JkM3p5SEU2UjY3Smwxd1dFcHkySGd0NkdaRUE?oc=5)
-
----
-
-### [ドロンズ石本、過酷な大陸縦断旅を達成も…“猿岩石の二番煎じ”に苦悩「本当に大っ嫌いでした」　円形脱毛症も告白](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYVNxOV9MRlJoWGhRV1Ixa09qMjRndUg5WXBTbHRZNW1XRDVZVWtYMWtkY3FOSzczQ0VLVUtEdEJCQWEtcUJBMWtodWt5UWU0eGdPZk9CQUtEbEl1SmNMVnNucUx6eEhpUERxd2F2VjdJY3g5TUhNMDJSMFRMTW5hRTZtUVl5UlVmOEx5dV81TDV3Tmh0VGozMDdCS1g2WGV0eTN0NWtITjVmb0NxeHYySUpNYk5hMndaVW5MNVM2WGxfdXpaX25mNkxSZU9mMk5LM09Db0tn0gGGAUFVX3lxTE1HSzB4eWFMWWRGempoWk95RHBGZng4YXVKV2RzcTRjZE1jczRUQlFfcjAwSDVKZFFmMzdKXy1XRXBRMFRKZmJ5N1VDMHZjOTVRR0VrMkU5dV9Xam9nWDhybW9EcVlyQm92b2dKVTAyclJ6dFIyUXhKS1kyRjlkMXlnRUUtQklR?oc=5)
-
-2026-12-14 <span class="news-indication-tag">円形脱毛症</span>
-
-<span class="news-basis">対応：「円形脱毛症」→ 予測適応症「円形脱毛症 (alopecia areata)」（L5）</span>
-
-出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYVNxOV9MRlJoWGhRV1Ixa09qMjRndUg5WXBTbHRZNW1XRDVZVWtYMWtkY3FOSzczQ0VLVUtEdEJCQWEtcUJBMWtodWt5UWU0eGdPZk9CQUtEbEl1SmNMVnNucUx6eEhpUERxd2F2VjdJY3g5TUhNMDJSMFRMTW5hRTZtUVl5UlVmOEx5dV81TDV3Tmh0VGozMDdCS1g2WGV0eTN0NWtITjVmb0NxeHYySUpNYk5hMndaVW5MNVM2WGxfdXpaX25mNkxSZU9mMk5LM09Db0tn0gGGAUFVX3lxTE1HSzB4eWFMWWRGempoWk95RHBGZng4YXVKV2RzcTRjZE1jczRUQlFfcjAwSDVKZFFmMzdKXy1XRXBRMFRKZmJ5N1VDMHZjOTVRR0VrMkU5dV9Xam9nWDhybW9EcVlyQm92b2dKVTAyclJ6dFIyUXhKS1kyRjlkMXlnRUUtQklR?oc=5) · [オリコンニュース](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DVVBtU2tGcDFjQ0QyNjZxYzZXMnlQRkFUMmVoLTQyQVdWUzFDRlRMOGhCelI2WTJHVkhsc2gyejg5aDlhVTFQamNEVndMLUU?oc=5) · [オリコンニュース](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BV2J0elgxaEJPLXNpa2xZSFNkb3hOcFI0eFlxN3dyTHBKUFFKUF8xYURMUjdoeVlXWlFIQkRhZTdqa2xVMXl2b3pHM3BMY0ltSzRKQ1lQMjMxUQ?oc=5) · [Infoseek](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCcW0tUDZMZkoxQWplcmxCa3dHbWZ4bG9VTnNPam5PenNWRnpQcl8zNThnbUNaakNPeVdoejhJb1FrNU5kaEdJdUV0MUVMdGdwMFhBN0lnM0dEYXYzX3pv?oc=5) · [オリコンニュース](https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wTDBxbnNOVkVsejJBLWtRbDdGR3pRdG0wRjFGU0ZpazQyZ0xHZGhXblJNT080TnNVOFRXc3dUZFp4b2YzTUo1Ulh5OWQ0eFh4RUk3dEFvTUpvdw?oc=5) · [オリコンニュース](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LT3ZXRS1qQXVFdlZtODk4WmViLURabF9FeEVCQ3J5YnR3SEpDUjc4UjF2eGp5N0RmdklxOXNKYWUxcUN3WXNBdGJGc2NIMUVVUXMtY0NfYlJaUQ?oc=5) · [オリコンニュース](https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0M3FxYXRXb0RMaDBoQW9lcmFyaFlCdzk3aldBcGlHeXhpQUZhY08wX2F0SDdGV3JIb2hQTWpiUUJUVjZhRVRna1hGbF9HdGtLNUIwOGZEanhCZw?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9senZ1ZUJ6VkxOcFNaRGFDajE5QXpySTkxR2EtWUhteGsxVEpHazNzSzI5Q0ItNHdUSXJWc2tKbUJxcnl5bG54UWlsWWgtSlFHWEt6VGtMbHdUenZXTkJ3?oc=5)
 
 ---
 
@@ -333,16 +403,6 @@ last_modified_at: 2026-12-18
 
 ---
 
-### [円形脱毛症治療に革命！治りにくい人にも効く薬、そのしくみとは](https://news.google.com/rss/articles/CBMia0FVX3lxTE84NDlmTHpXeDJMY0hnMkFKdTBRUjhsdGdRZGJsYUdyQ1pKRVliZ2Y0bUxHTzJaRmNZVmlEYWpBeHBaUjlOQnZKX3VBREd4WlNmOHF3SWFWMTZQSWpoWHVCeU5iRGlETDJPZDI4?oc=5)
-
-2026-12-05 <span class="news-indication-tag">円形脱毛症</span>
-
-<span class="news-basis">対応：「円形脱毛症」→ 予測適応症「円形脱毛症 (alopecia areata)」（L5）</span>
-
-出典: [日本経済新聞](https://news.google.com/rss/articles/CBMia0FVX3lxTE84NDlmTHpXeDJMY0hnMkFKdTBRUjhsdGdRZGJsYUdyQ1pKRVliZ2Y0bUxHTzJaRmNZVmlEYWpBeHBaUjlOQnZKX3VBREd4WlNmOHF3SWFWMTZQSWpoWHVCeU5iRGlETDJPZDI4?oc=5)
-
----
-
 ### [抗リウマチ薬の副作用…咳、息切れ、発熱といった風邪症状に注意する｜高齢者の正しいクスリとの付き合い方](https://news.google.com/rss/articles/CBMia0FVX3lxTE1YaFlqNHZUTFBNZUFVa29JZ0FwcTFjR1hRY3pIeGRTOEJqUHNNM1I5RThySjEtcER2d2I3SUVNeGhMb3lIUlNaY0dPUjV0UVkxMjVLZ1NtZzhpbG1uaWlNNENQckNJaUswVEln?oc=5)
 
 2026-12-04 <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">リウマチ</span>
@@ -423,16 +483,6 @@ last_modified_at: 2026-12-18
 
 ---
 
-### [円形脱毛症 症状は様々…気づいたら すぐ皮膚科](https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3ZGLUcwOU96STFwZURYd09QY19fYmdLOUpHR0VZczRpVktyekZVcTZxOVZhNTM0cHdWR0s0dndjeEF3QTVXcEtHNGs1a1FNMFROX0t1YjVVLUxyZXFxUGk1OUFBX1pwUEFRVXFEbHV1VDF1NUdaU3lrdlkxQzNTN2dHRVgtbGZ1NVZONGNfWnpZWkNXTWc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">円形脱毛症</span>
-
-<span class="news-basis">対応：「円形脱毛症」→ 予測適応症「円形脱毛症 (alopecia areata)」（L5）</span>
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3ZGLUcwOU96STFwZURYd09QY19fYmdLOUpHR0VZczRpVktyekZVcTZxOVZhNTM0cHdWR0s0dndjeEF3QTVXcEtHNGs1a1FNMFROX0t1YjVVLUxyZXFxUGk1OUFBX1pwUEFRVXFEbHV1VDF1NUdaU3lrdlkxQzNTN2dHRVgtbGZ1NVZONGNfWnpZWkNXTWc?oc=5)
-
----
-
 ### [経口JAK阻害剤「ジセレカ(R)錠100 mg、同錠200 mg」の関節リウマチに係る適応の 承認条件（全例調査）解除について](https://news.google.com/rss/articles/CBMiX0FVX3lxTE93REFjNlI2MVNqUExtNzc0S1dKdUlyZ3lseS1SYWJpZXRxaGVrM3hBQmxraF9BVjJYUjdMZ1pva25MQV92UG1OYlVjNDZFYWNObWFGYXE0U0tmaTNEME9v?oc=5)
 
 2026-12-03 <span class="news-indication-tag">関節リウマチ</span>
@@ -490,56 +540,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">対応：「円形脱毛症」→ 予測適応症「円形脱毛症 (alopecia areata)」（L5）</span>
 
 出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE1jaUZZV1ByOU9IMk1PelYxeUZXMGk4MGdkM21HZ2cyRU9yc1N6aW9MdElidExPVmlkaTBPUTBLUU1JZGNrbHZsSDd6Q2tyTmdoWDZ0UHRQU2w0Nk04UjJWVU9YWl9YalVFVGV2dHJ2S3NDUEZv?oc=5)
-
----
-
-### [家事や仕事がつらいママに関節リウマチの可能性](https://news.google.com/rss/articles/CBMicEFVX3lxTE5FX0ZqSlRlc3RGM1RDNDZ2UGU3Z1Z5YzIwd1B0eVFhcDByd2YtMVpVRmZmNFlfTm8zb2dsOU5uLWRlTWFCVnlaeC05WlhETlNldFZvMEo5a253T1NHRXppUG9uYVlma0RSSFpTVUw2RWk?oc=5)
-
-2026-12-02 <span class="news-indication-tag">関節リウマチ</span>
-
-<span class="news-basis">対応：「関節リウマチ」→ 既存の適応症</span>
-
-出典: [日本経済新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE5FX0ZqSlRlc3RGM1RDNDZ2UGU3Z1Z5YzIwd1B0eVFhcDByd2YtMVpVRmZmNFlfTm8zb2dsOU5uLWRlTWFCVnlaeC05WlhETlNldFZvMEo5a253T1NHRXppUG9uYVlma0RSSFpTVUw2RWk?oc=5)
-
----
-
-### [関節炎を抑える新たな化合物を発見](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZUtoUTBjS2drUFhyVzNjLTh1bGQ4dWd3c2pjV2RUU3FGYUE4ZEhLcTJ0d3F2bEVHZFRpaUxxWVhhNWwzTW1OYUJGU3J1QlFoMjFsM1VRVjBEOUo0UWllZnNmMmJ4RFhwN01JOFhEYUk0SW92OWhjRlJ0LTlaNkQ5VS1sQnM1Unkw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">関節炎</span>
-
-<span class="news-basis">対応：「関節炎」→ 既存の適応症</span>
-
-出典: [北海道新聞デジタル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZUtoUTBjS2drUFhyVzNjLTh1bGQ4dWd3c2pjV2RUU3FGYUE4ZEhLcTJ0d3F2bEVHZFRpaUxxWVhhNWwzTW1OYUJGU3J1QlFoMjFsM1VRVjBEOUo0UWllZnNmMmJ4RFhwN01JOFhEYUk0SW92OWhjRlJ0LTlaNkQ5VS1sQnM1Unkw?oc=5)
-
----
-
-### [【40代5児ママ】全身の関節痛で体が動かない…リウマチや膠原病を疑い病院で検査した診断結果は？](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UNlB4V1VCSXctWGMwcXBRQXczSGtOWll2X2NNSnB1elZhcTV1bGozcnQ2WXQtaEI1UmNzUGxJeGpoejZ1N0M5ak45dmx5QTlRRmFCeXFOSzNMYXgxdnVJ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">リウマチ</span>
-
-<span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UNlB4V1VCSXctWGMwcXBRQXczSGtOWll2X2NNSnB1elZhcTV1bGozcnQ2WXQtaEI1UmNzUGxJeGpoejZ1N0M5ak45dmx5QTlRRmFCeXFOSzNMYXgxdnVJ?oc=5)
-
----
-
-### [「髪があってもなくても」円形脱毛症を公表したWWE女子選手、リングで頭を剃る……外見の完璧さを求める風潮に訴え - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTFBnTS05YlhXRllkX0hLNXg4XzdzYktidjBERXRpb0NPcGEwSWlETGU5aU9jN3J6Q2FXaGhLMlQ0Nm9sSzh1QTJHZDNicUFLOXBnalY0NXBnZWFTank2eEVIMjQ3TkdXLUVPU0NvSkFR?oc=5)
-
-2026-12-01 <span class="news-indication-tag">円形脱毛症</span>
-
-<span class="news-basis">対応：「円形脱毛症」→ 予測適応症「円形脱毛症 (alopecia areata)」（L5）</span>
-
-出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTFBnTS05YlhXRllkX0hLNXg4XzdzYktidjBERXRpb0NPcGEwSWlETGU5aU9jN3J6Q2FXaGhLMlQ0Nm9sSzh1QTJHZDNicUFLOXBnalY0NXBnZWFTank2eEVIMjQ3TkdXLUVPU0NvSkFR?oc=5) · [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WZXF6N3M0OGtpbXY1NlpBVTBMSzBiZW1DZF81dFNJaXd3WnVZZUV1SV9laXNaX0ZtTzRoNzBnQmZJWFhRcmJPeDBpUHV2Q016TDRHUEplQzNzNG1IRVczYTlEb3I?oc=5)
-
----
-
-### [リウマチ患者向けの握力計開発、メディエリアサポート 指関節の変形や痛みある人も使いやすく](https://news.google.com/rss/articles/CBMibEFVX3lxTE1jZHhGdUdRYWN0ZGxUc19hX0llTWNDejk2dVJIRUstUERQcHd1bjVrTi1HaDJOenk5TklQMm1DOHNrTzE0a0ZqVV9iQUZaYnhVd2xDZTVyMUZ6bG1oUlZSQUF0MFdhdmV0bmRYaQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">リウマチ</span>
-
-<span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMibEFVX3lxTE1jZHhGdUdRYWN0ZGxUc19hX0llTWNDejk2dVJIRUstUERQcHd1bjVrTi1HaDJOenk5TklQMm1DOHNrTzE0a0ZqVV9iQUZaYnhVd2xDZTVyMUZ6bG1oUlZSQUF0MFdhdmV0bmRYaQ?oc=5)
 
 ---
 

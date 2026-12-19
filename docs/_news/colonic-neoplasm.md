@@ -33,6 +33,62 @@ last_modified_at: 2026-12-19
 
 ## 関連ニュース（50 件）
 
+### [AIRSTAR代表・杉元隆太郎さん、大腸がんを公表し治療に専念 天草出身、学生起業から民泊・ホテル70棟以上の運営への経歴と歩み](https://news.google.com/rss/articles/CBMickFVX3lxTE1EYk5lVHEtWmluZWdOdHRPMUZsX1d4Vk5tV0gxOHpRY055Y2MzSWlnckJITmNScUZhYWxWYmFKdDNCMXNkUWNyVlFJZTRBck5hR1k2Vi1zeUZWZE9KTGtURnhZZnhmRlI1WVllQVlocEJHUQ?oc=5)
+
+2026-12-19
+
+出典: [https://mediadogs.jp/](https://news.google.com/rss/articles/CBMickFVX3lxTE1EYk5lVHEtWmluZWdOdHRPMUZsX1d4Vk5tV0gxOHpRY055Y2MzSWlnckJITmNScUZhYWxWYmFKdDNCMXNkUWNyVlFJZTRBck5hR1k2Vi1zeUZWZE9KTGtURnhZZnhmRlI1WVllQVlocEJHUQ?oc=5)
+
+---
+
+### [「初めて見たかも」財津和夫、大腸がん公表から9年〝78歳の激レア姿〟に「確か結構背は高いんだよね」「超超素敵!!」の声 - Excite エキサイト](https://news.google.com/rss/articles/CBMibkFVX3lxTE41NDJVa250amZXbmJRSFp4YnBDOUVmRTlDWnpEOG92Y0JxSnlUdnppVmRuWksyMzhBdjFiTDdBSEZhSUdhYmxfTmlMYVBpWmd6MmlsQjE5YlF4OGdPU3pmWW02WUZNd2d6WTlxTzJn?oc=5)
+
+2026-12-19
+
+出典: [Excite エキサイト](https://news.google.com/rss/articles/CBMibkFVX3lxTE41NDJVa250amZXbmJRSFp4YnBDOUVmRTlDWnpEOG92Y0JxSnlUdnppVmRuWksyMzhBdjFiTDdBSEZhSUdhYmxfTmlMYVBpWmd6MmlsQjE5YlF4OGdPU3pmWW02WUZNd2d6WTlxTzJn?oc=5)
+
+---
+
+### [落語家・立川談四楼、脳梗塞と大腸がんで療養中 今後についても言及](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtT2FVWlh0RjViYXFCRTdvOEo4b0IwZXY0NVBvc3dmTkxjLXpJYlREQk5wbE9QT0dWdjBqTXhDSlpHWGhuU25vMkdzVFJGMFUtNnFNeklIR1daMVQwUFE?oc=5)
+
+2026-12-18
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtT2FVWlh0RjViYXFCRTdvOEo4b0IwZXY0NVBvc3dmTkxjLXpJYlREQk5wbE9QT0dWdjBqTXhDSlpHWGhuU25vMkdzVFJGMFUtNnFNeklIR1daMVQwUFE?oc=5)
+
+---
+
+### [立川志らく、脳梗塞と大腸がん療養の立川談四楼にエール “政治思想”真逆も「互いに尊重し合っている」](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBFMVpZaG9nNlVEeTdVay1Vd09lbXMtN2V1SjJ2Tll5V1NVeUx0bzlKMklDaEN5RmJvT2dZalJJZDJfYkZUdmFQNzNTZXJzMTVpeWNHdk9xY3g2MUUwdEN4cWEzVQ?oc=5)
+
+2026-12-18
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBFMVpZaG9nNlVEeTdVay1Vd09lbXMtN2V1SjJ2Tll5V1NVeUx0bzlKMklDaEN5RmJvT2dZalJJZDJfYkZUdmFQNzNTZXJzMTVpeWNHdk9xY3g2MUUwdEN4cWEzVQ?oc=5)
+
+---
+
+### [【独自】大腸がん検診、７割超 １ 年未受診 早期発見が要も定着道半ば](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9kQ1lzamRGdjVvcVNVR3VySmlDZWZqcVd2SUhaci1tTlJZbDk0bEU3MGdELXZUTjBnbmk5ZVF0NEZnUEVYRHVfQUIzUThxZDNIV3BQSkRNR0p3QzVPXzlmX1o4aw?oc=5)
+
+2026-12-18
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9kQ1lzamRGdjVvcVNVR3VySmlDZWZqcVd2SUhaci1tTlJZbDk0bEU3MGdELXZUTjBnbmk5ZVF0NEZnUEVYRHVfQUIzUThxZDNIV3BQSkRNR0p3QzVPXzlmX1o4aw?oc=5) · [北海道新聞デジタル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSWs1aUxySmxLZkJxQTVJenJnV192R180c1drN21IX0gyZmVwYmNDRVo4eXRKeVYza1JHV2ppWjB4MllSd0hlTkRTVmRZX0J0UWRkNVFoaHEySEtpb2RxYXhmZGxmMG9fQW1QNWwtLWFlZXBhRnZZbnlPeDNIRi1QeXJSLU9wYWd6?oc=5)
+
+---
+
+### [【写真・画像】【独自】大腸がん検診、７割超１年未受診 早期発見が要も定着道半ば | | 全国のニュース](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqSnpmUmJPcTAzbUkzaGsxRHh6cURRcVoxSVBtdVhfcU9ybngwY290blFMamc2bVVvUjNVbzUzcVZEdy01ejVQLWxpQndDajI1MDNDc01FUFAtb0JUTU5rV2lZWHc?oc=5)
+
+2026-12-18
+
+出典: [佐賀新聞](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqSnpmUmJPcTAzbUkzaGsxRHh6cURRcVoxSVBtdVhfcU9ybngwY290blFMamc2bVVvUjNVbzUzcVZEdy01ejVQLWxpQndDajI1MDNDc01FUFAtb0JUTU5rV2lZWHc?oc=5)
+
+---
+
+### [レーザー光でがん兆候を発見する新技術、大腸がん研究で…照射から結果まで「5分」認知症や感染症などに応用も](https://news.google.com/rss/articles/CBMif0FVX3lxTFBfandzWWZOZlNTREYycE5zaFRUOGFSX3lYMDVBV1hBbVZLSjAxeUlLc3UwNDhuSlktMzRDZV9BS3ZmWFFBeTBBVjJBVDVsQWlOZ2hQV041Z2l2cHNsZHVtdTYybzlxZllQXzRkYTZTd0VIdy1reHduMVhhZUFrblE?oc=5)
+
+2026-12-18
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBfandzWWZOZlNTREYycE5zaFRUOGFSX3lYMDVBV1hBbVZLSjAxeUlLc3UwNDhuSlktMzRDZV9BS3ZmWFFBeTBBVjJBVDVsQWlOZ2hQV041Z2l2cHNsZHVtdTYybzlxZllQXzRkYTZTd0VIdy1reHduMVhhZUFrblE?oc=5)
+
+---
+
 ### [レーザー光でがん兆候を発見する新技術「ＬＡＣ―ＳＹＳ」とは 大腸がんで研究…認知症や感染症などへの応用も](https://news.google.com/rss/articles/CBMiggFBVV95cUxNem1RXzBPRGpDU2YxYUI0SDBRcXdDNTV2UzVvaXFlUVdjUHZHWFVuVHdVRzVad1VHSUdwUmVQNUo4OVBpMVFxQk03MDRCQ1JSMTZXSFVqWG9STzRvTnFFLXhQNnY3SjAzVmNHbi0yNEpLWkk2SXhwZ2RHa01PMnNOMGFn?oc=5)
 
 2026-12-17
@@ -374,62 +430,6 @@ last_modified_at: 2026-12-19
 2026-12-05
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aUm5NTHpPUHFFejlaNC1nU3EtejlkM09tMkV4TlhraHROWHFXSHlmX2h3LThJSjhjOXNOM1BNUk1nVGdWX3lMYnYzUnBqMU56NVFseWhHMUVaWV9aVVE?oc=5)
-
----
-
-### [大腸がん予防のため意識したい“5つの食習慣”](https://news.google.com/rss/articles/CBMiekFVX3lxTE00djdLdnd1N21NS2xHR3luNl9NRVQwYjZqaGV3M0E0WjIyLWphWjJnTEFlTlpRYjczT2I1bFZRRGxTM1YtYlJJdW9SUHFMcDZCck1nYndpRlNxTVJySVVGV3ZzSk9ZWGs2RXEyaGUwOUhwZlNmeF9kS2xB0gF_QVVfeXFMT1pRcFZMTUgwRlY5amVZenJxNE9VZkN1ZEVFU0xSb19JQzFsQkJKa0VDSER4U3VSdzlqamdXYW41QXhwS3BhQW9DdDd2UHd4V0x4UTRkWG4yclVjMk5CenhLY2ZJYS1GR3B4UzRza3BybFRzMVAzelAyUi14OEpqZw?oc=5)
-
-2026-12-05
-
-出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiekFVX3lxTE00djdLdnd1N21NS2xHR3luNl9NRVQwYjZqaGV3M0E0WjIyLWphWjJnTEFlTlpRYjczT2I1bFZRRGxTM1YtYlJJdW9SUHFMcDZCck1nYndpRlNxTVJySVVGV3ZzSk9ZWGs2RXEyaGUwOUhwZlNmeF9kS2xB0gF_QVVfeXFMT1pRcFZMTUgwRlY5amVZenJxNE9VZkN1ZEVFU0xSb19JQzFsQkJKa0VDSER4U3VSdzlqamdXYW41QXhwS3BhQW9DdDd2UHd4V0x4UTRkWG4yclVjMk5CenhLY2ZJYS1GR3B4UzRza3BybFRzMVAzelAyUi14OEpqZw?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vNFRBb2ZOVHlqeEVGdld2a2JxTlNvWHpOeDA0U29xYU9sMmRua1RhbEo3VnpLckt0UzNOb3lKNW4taVVwSWJhTE1nbFE3T1dUOEtSZTRKVW43WlFTelFR?oc=5)
-
----
-
-### [胃がん・食道がん・大腸がん…手術だけど痛くない「内視鏡のプロ」がいる「本当に実力ある病院」を一挙大公開](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VdHZLczBwbW1nVW5MaV9La0FGc2VHTTYwZmVsS0FJR3ZXOTVzajJaaEhYaG40SU9QeEU4UHowRXcyYUhsYkwxY3BKUDBrUW1CVE0tclUtcnQtMTlhTEE?oc=5)
-
-2026-12-05
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VdHZLczBwbW1nVW5MaV9La0FGc2VHTTYwZmVsS0FJR3ZXOTVzajJaaEhYaG40SU9QeEU4UHowRXcyYUhsYkwxY3BKUDBrUW1CVE0tclUtcnQtMTlhTEE?oc=5)
-
----
-
-### [松本人志 大腸がん療養から復帰「毎日が地獄」入院生活を赤裸々告白 マッチョ姿見せ快復アピール「もう今は大丈夫だと思う」](https://news.google.com/rss/articles/CBMiakFVX3lxTE5MRDB6cVBsZmhQWFJUeDFpdHBKcHUweGhDQVBDaDJtaHNYVFZFOU56TVNkY1JaUS1BdnJPVlB6bkNhWjVNWEwzbGJoNGJGclJZWnltSFlsV0lkMGFrV1JRQ18tTWNEVFRXT2c?oc=5)
-
-2026-12-05
-
-出典: [デイリースポーツ](https://news.google.com/rss/articles/CBMiakFVX3lxTE5MRDB6cVBsZmhQWFJUeDFpdHBKcHUweGhDQVBDaDJtaHNYVFZFOU56TVNkY1JaUS1BdnJPVlB6bkNhWjVNWEwzbGJoNGJGclJZWnltSFlsV0lkMGFrV1JRQ18tTWNEVFRXT2c?oc=5)
-
----
-
-### [川口春奈が「ステージⅣの大腸がん」患者役…「大号泣」の声 興行収入10億円突破 映画『ママがもうこの世界にいなくても』](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZWFjaFp1Qmp6ay1uLS1pUHpNdHV1U3gtRTJwS0NIVkhvM1ZEVjBoamRlS1pSZFhseV9GdzY1Ml81bjlrdVNITFU2MTd4OHNiaXg3cUppX01HVXlDQ2t0T0w2UzZvazRPZUd4X01NR0hYdzVNbFZXdEdDZ21VSEZMeENzYUNXR0NadWc?oc=5)
-
-2026-12-05
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZWFjaFp1Qmp6ay1uLS1pUHpNdHV1U3gtRTJwS0NIVkhvM1ZEVjBoamRlS1pSZFhseV9GdzY1Ml81bjlrdVNITFU2MTd4OHNiaXg3cUppX01HVXlDQ2t0T0w2UzZvazRPZUd4X01NR0hYdzVNbFZXdEdDZ21VSEZMeENzYUNXR0NadWc?oc=5)
-
----
-
-### [高繊維食は大腸がんのリスクを下げる可能性があり、1日あたりの必要量は?](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0OUFFbmpjLVd2US1CemQzN0wtWFNrb0x5Wm5WenJxTlE1aU1nTHFKbGZLalpqcU96eDRSaWM0U21UVnFjMDd2Nk5DSQ?oc=5)
-
-2026-12-05
-
-出典: [VOI.ID](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0OUFFbmpjLVd2US1CemQzN0wtWFNrb0x5Wm5WenJxTlE1aU1nTHFKbGZLalpqcU96eDRSaWM0U21UVnFjMDd2Nk5DSQ?oc=5)
-
----
-
-### [S状結腸がん公表のBRAHMAN・TOSHI-LOW、切除手術が延期に 新たに3公演の出演見合わせを発表](https://news.google.com/rss/articles/CBMiywFBVV95cUxPc0ZfSzZBRGhWRUJ6eG93TFpXRjFoMkdKcUNITjBMdTV6dHFONTQ1eTY3bFk1b0ZZeHJGbkRhcnREb0pOdnhzRHlrdTExd0p0WDUyOElncExUNl9RQmhWTmRuUkI0QTcyd0l5aGc2eVVDWXBIX3ZRWVA2THIzUUJ6M3JGTU9zWG1tc1NiUllPMi1zclRIa2paekdiYURmajVSR1d0QjdBUk9IWTZXem14bHNHdFJfdjFxNmZGa2dpS25XaDhWMEdsT3lqVQ?oc=5)
-
-2026-12-05
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMiywFBVV95cUxPc0ZfSzZBRGhWRUJ6eG93TFpXRjFoMkdKcUNITjBMdTV6dHFONTQ1eTY3bFk1b0ZZeHJGbkRhcnREb0pOdnhzRHlrdTExd0p0WDUyOElncExUNl9RQmhWTmRuUkI0QTcyd0l5aGc2eVVDWXBIX3ZRWVA2THIzUUJ6M3JGTU9zWG1tc1NiUllPMi1zclRIa2paekdiYURmajVSR1d0QjdBUk9IWTZXem14bHNHdFJfdjFxNmZGa2dpS25XaDhWMEdsT3lqVQ?oc=5)
-
----
-
-### [大腸がんで休養していた松本人志が仕事復帰 入院生活は「毎日が地獄」（中日スポーツ）](https://news.google.com/rss/articles/CBMif0FVX3lxTE0zYW1uck1LRkQ2cHEweXl0UmdXUnFUeUM3OFdYSFFwZk9ZaTJ5VGdSTGZyY00yYklLeUZtQXNETjJ4MlNNTW1VNXZEeEkxWS1MY1ZBVkNYSGN1dU1Sa0YxQm5UbXdMUGczakNWVVBZbF9Hc05aOVZOUmNrS0pwMmc?oc=5)
-
-2026-12-05
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE0zYW1uck1LRkQ2cHEweXl0UmdXUnFUeUM3OFdYSFFwZk9ZaTJ5VGdSTGZyY00yYklLeUZtQXNETjJ4MlNNTW1VNXZEeEkxWS1MY1ZBVkNYSGN1dU1Sa0YxQm5UbXdMUGczakNWVVBZbF9Hc05aOVZOUmNrS0pwMmc?oc=5)
 
 ---
 

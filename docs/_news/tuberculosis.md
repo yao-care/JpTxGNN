@@ -3,9 +3,9 @@ layout: default
 title: "結核 (tuberculosis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "結核 (tuberculosis) に関する健康ニュース。ニュース 7 件、関連医薬品 2 件。"
+description: "結核 (tuberculosis) に関する健康ニュース。ニュース 8 件、関連医薬品 2 件。"
 permalink: /news/tuberculosis/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # 結核 (tuberculosis) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="結核 (tuberculosis) に関するニュースは？">
-<strong>結核 (tuberculosis)</strong> には現在 <strong>7 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>結核 (tuberculosis)</strong> には現在 <strong>8 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## 関連ニュース（7 件）
+## 関連ニュース（8 件）
+
+### [結核の早期発見と効果的な治療。](https://news.google.com/rss/articles/CBMieEFVX3lxTE80TUR2YThQN293SkR4T0xSVTh0aHRHT1o2eE9MQjZGMTZtN2NMcTVPWVJFajI4N3VweFNGazZLWHUxMmVPSWthMGFTRFFaU2pLMk9zMzRBNE5TRkZEa1REbVNyRGRrd3ZIOFAyYW5zbURBeFhldjRveg?oc=5)
+
+2026-12-19
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTE80TUR2YThQN293SkR4T0xSVTh0aHRHT1o2eE9MQjZGMTZtN2NMcTVPWVJFajI4N3VweFNGazZLWHUxMmVPSWthMGFTRFFaU2pLMk9zMzRBNE5TRkZEa1REbVNyRGRrd3ZIOFAyYW5zbURBeFhldjRveg?oc=5)
+
+---
 
 ### [小児結核治療薬およびマラリア、エボラウイルス病の診断薬開発に約18.7億円を投資 - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTFBBWElrelRndmtzWEFnRG1rMzBTTFg4Q1d1anI0dDhmbGYyMnJzM19ybmZiQUFDa29CZ0RXQjBhMV9BZzVLYUN2dzVsZWFDVS1jemRzUG5KOTZER1RscjJieUwtTVphMlBKYlE?oc=5)
 
