@@ -42,6 +42,26 @@ last_modified_at: 2026-12-19
 
 ## 関連ニュース（50 件）
 
+### [“水っぽい鼻水”が止まらない40代女性→「ただの風邪」と思いきや…数日後、病院で判明した“驚きの原因”に「早く受診していれば…」](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NMndjNy1hZ1ZTOHFZb2VpYUU3a1I5OG1aR09Xd0V4MFFVQmMxbHRySHhXSm1MdUpUenNHNXNybVZxanNDaEpId2hhN0d1WFU?oc=5)
+
+2026-12-19 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
+
+出典: [TRILL](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NMndjNy1hZ1ZTOHFZb2VpYUU3a1I5OG1aR09Xd0V4MFFVQmMxbHRySHhXSm1MdUpUenNHNXNybVZxanNDaEpId2hhN0d1WFU?oc=5)
+
+---
+
+### [その発熱、本当にただの風邪？ 国内で再流行の「エムポックス（サル痘）」、症状・潜伏期間・感染経路（All About）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY1ZYQzVlRlF1NUdkU2g5YVp0YVE4OGhVZkpZWmtuN0NEWW1sWTdpc0FVX192c0JPS0NHWmtNUXZDWVA2enlwM2RyNmZyNlEtTDJrQ2VIMEpzMlJtVWFlZlB6NnJKazgyb0xpYmsxRUtmREVmUVl4Q3lWcFhZeF9zUl9pRi02WmFp?oc=5)
+
+2026-12-19 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY1ZYQzVlRlF1NUdkU2g5YVp0YVE4OGhVZkpZWmtuN0NEWW1sWTdpc0FVX192c0JPS0NHWmtNUXZDWVA2enlwM2RyNmZyNlEtTDJrQ2VIMEpzMlJtVWFlZlB6NnJKazgyb0xpYmsxRUtmREVmUVl4Q3lWcFhZeF9zUl9pRi02WmFp?oc=5)
+
+---
+
 ### [その発熱、本当にただの風邪？ 国内で再流行の「エムポックス（サル痘）」、症状・潜伏期間・感染経路 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Odml3VF9GamJDQ2JCTjNhRmltcHkxRUVzMGhTZHdBR0t2ZjZNYmM2MmpqaF93NDE2S2hsbEhxVEdieVVlQm9wa0lKRmJMRWo4SG5UekdlWlE0eDZDSTM0OVhYMzV5ajJuNDJCVkRn?oc=5)
 
 2026-12-19 <span class="news-indication-tag">風邪</span>
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
 
 出典: [サライ.jp](https://news.google.com/rss/articles/CBMiQEFVX3lxTE80OTdxUDlnODdzbEdBSnRaS21JQnE4bFhuMmc2V1RsZ3d3bWJCVnJqaE5WRjE3N0RUOHRIdm1WSmk?oc=5)
-
----
-
-### [大正製薬が「かぜの初期症状とその対応」について調査、かぜの初期症状を「様子見」した人の約半数が困った経験あり](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kYWNGXzF4cEEtbW5CYXVFZzhhbklrMFhWeDRwR2djR19WU3loVXpNZmg2S3M1a3Q2RzZOM09nQmRHLTJGLS1WZnpLRjNROFFTLUlaWlVQODBJQ3l5cXBz?oc=5)
-
-2026-12-10 <span class="news-indication-tag">かぜ</span>
-
-<span class="news-basis">対応：「かぜ」→ 予測適応症「風邪 (common cold)」（L5）</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kYWNGXzF4cEEtbW5CYXVFZzhhbklrMFhWeDRwR2djR19WU3loVXpNZmg2S3M1a3Q2RzZOM09nQmRHLTJGLS1WZnpLRjNROFFTLUlaWlVQODBJQ3l5cXBz?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5kZGdMVWM1THdmV1B1ckdCdTBuUl8zZ1FiSFdHejZEb19GZHpQc0ZIb0RnbEp3YW1rWFFsc0gwUFJkNmM5bHNuTmhPemc4VTJ1T2I3OWI3bEtuY2VCT3poVDl6ckZmMi1OSVl2cDN6YkxUUW41MGU0Uzlmc24?oc=5)
-
----
-
-### [【風邪シーズンの小ワザ】「箱、もう捨てていいかも！」「え、かわいい！」巾着袋1つでティッシュをかわいく持ち運びもラクに。「車やベビーカーに便利」「生活感が消えた！」の声 (レタスクラブ)](https://news.google.com/rss/articles/CBMijgFBVV95cUxQTWhRV2s2ZDktZmFtYUJTQVBUTEN6aE9zdENOT2JOLWw5V1ZNVTU2dVRoWkpSQkJQejNJTGhJaFNwWGx2bW0yenlMcU5mMkd4Z0EzWF9VWmdHOFJySnFNVjNkekFuYlFzeV83UVMtSVVFVVBNcTF1c2VTRHdaUkNaNWF3a3M1bkNrYW1aVDFB?oc=5)
-
-2026-12-10 <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxQTWhRV2s2ZDktZmFtYUJTQVBUTEN6aE9zdENOT2JOLWw5V1ZNVTU2dVRoWkpSQkJQejNJTGhJaFNwWGx2bW0yenlMcU5mMkd4Z0EzWF9VWmdHOFJySnFNVjNkekFuYlFzeV83UVMtSVVFVVBNcTF1c2VTRHdaUkNaNWF3a3M1bkNrYW1aVDFB?oc=5)
 
 ---
 

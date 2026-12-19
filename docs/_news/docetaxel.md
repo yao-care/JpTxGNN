@@ -41,6 +41,16 @@ last_modified_at: 2026-12-19
 
 ## 関連ニュース（50 件）
 
+### [がんサバイバーが自分の治療情報を医療者に伝えることが質の高いケアや支援に繫がる【QOLを高めるがんサポーティブケア】(家庭画報.com)](https://news.yahoo.co.jp/articles/75d272e1f69e3809f79f364f2270866ce1b3e854?source=rss)
+
+2026-12-19 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
+
+出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/75d272e1f69e3809f79f364f2270866ce1b3e854?source=rss)
+
+---
+
 ### [ジュエリーはセンスだけで選んで大丈夫？モチーフの意味と贈る相手別の選び方(HALMEK up)](https://news.yahoo.co.jp/articles/5c837355f27739656416de9bf70e9cb910725516?source=rss)
 
 2026-12-19 <span class="news-indication-tag">がん</span>
@@ -48,6 +58,26 @@ last_modified_at: 2026-12-19
 <span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
 
 出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/5c837355f27739656416de9bf70e9cb910725516?source=rss)
+
+---
+
+### [元『報ステ』キャスター、顎の腫瘍摘出手術を報告「知覚麻痺は100％出る」宣告も術後に起きた“奇跡”](https://news.google.com/rss/articles/CBMiigFBVV95cUxNXy1nbl9hMDRMSW11cnV1UHloOGhLMFRiSkxtZUxxRGdIUERJcFM4THlJYzNBQU5DSVRjTy1OenRnUjhLWWtOTzU0NHlicFNZamNFRkY0Z01uZXBYVUF5aXFhMG9LZ2FQclNITi0tdHpzaTU1Tm1sYkU1OVY0YjB4TXpmX2tQS0tVY1HSAY8BQVVfeXFMT19NbkprSHBzenVXUjRXVW15XzR6S3E5OVIwWi1ESW1PUGdoZVJQZ3h4akJ0TXpUNmFzMHhYMXRWbC1fTGhNVVZWM2ZZYlNmbldicUFiNVVuWlU0RzU0VGp3X0k4T04yem1PQm9leXRyX056NkF5UjNUb1ZNT244VU5jS18ydnlqaTN3YXJJdzQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">腫瘍</span>
+
+<span class="news-basis">対応：「腫瘍」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
+
+出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiigFBVV95cUxNXy1nbl9hMDRMSW11cnV1UHloOGhLMFRiSkxtZUxxRGdIUERJcFM4THlJYzNBQU5DSVRjTy1OenRnUjhLWWtOTzU0NHlicFNZamNFRkY0Z01uZXBYVUF5aXFhMG9LZ2FQclNITi0tdHpzaTU1Tm1sYkU1OVY0YjB4TXpmX2tQS0tVY1HSAY8BQVVfeXFMT19NbkprSHBzenVXUjRXVW15XzR6S3E5OVIwWi1ESW1PUGdoZVJQZ3h4akJ0TXpUNmFzMHhYMXRWbC1fTGhNVVZWM2ZZYlNmbldicUFiNVVuWlU0RzU0VGp3X0k4T04yem1PQm9leXRyX056NkF5UjNUb1ZNT244VU5jS18ydnlqaTN3YXJJdzQ?oc=5)
+
+---
+
+### [恵まれない女性たちに2,210件以上の癌検診を無償提供した。](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZ3MxY1NWOV9FdFpaNUlsenlxQXNNcDgzVENmWGVYREFHQnMxbXZPLXI2d2kyMXZOSzRhcFdhWHpEWk40czNueTRxYWNKLWZGUFZNalE4TUhHVHF5MzhXTGJBWURFT0xGV2dDcFhYaHhVaTVHOTYzMWVuYmJfVVA3QW1ZMXNJRmRC?oc=5)
+
+2026-12-19 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZ3MxY1NWOV9FdFpaNUlsenlxQXNNcDgzVENmWGVYREFHQnMxbXZPLXI2d2kyMXZOSzRhcFdhWHpEWk40czNueTRxYWNKLWZGUFZNalE4TUhHVHF5MzhXTGJBWURFT0xGV2dDcFhYaHhVaTVHOTYzMWVuYmJfVVA3QW1ZMXNJRmRC?oc=5)
 
 ---
 
@@ -78,6 +108,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">対応：「癌」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNWnVfa2ZHb083djFCVVZxMWc4Q1RhODdJQlhJVzlKUFFoQ012MTE0V09ob0dQV3g0amxDNTRVZjVGTUxvaVZwTVRaa1Q4ckdyaXlKclViaVRFd1VCNnJlTl9SSVRmTk1WdXpzVUZqVGJCaGF4akxOZDRVU3lFQmVXdE9vUzVwOHRuYnR1THZGS1lQanZUSGktcWxZVUFsN19NRmpsc2RiTmFxeXowX1E?oc=5)
+
+---
+
+### [【特集】｢がん検診｣受診率上げたい…高校生が中学生に伝えるがんのこと「身近な大人へ検診の大切さ」を【長野・茅野市】](https://news.google.com/rss/articles/CBMif0FVX3lxTE9SRUo0cTg0ZmRiZmNfaHM3NkRTU2tNc2RLdWRXSmxrc0tjM3FieXVPNktSTXVKRW1Fd05obzRhSkJDUWkwZm5uSkE1R1FvTzZNcWtHU0pLTEVZOWxlTGNGWmNkekpVaDdUR1VHOGZaN01tXzlkSmpVRXZYdG5HOG8?oc=5)
+
+2026-12-18 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9SRUo0cTg0ZmRiZmNfaHM3NkRTU2tNc2RLdWRXSmxrc0tjM3FieXVPNktSTXVKRW1Fd05obzRhSkJDUWkwZm5uSkE1R1FvTzZNcWtHU0pLTEVZOWxlTGNGWmNkekpVaDdUR1VHOGZaN01tXzlkSmpVRXZYdG5HOG8?oc=5)
 
 ---
 
@@ -301,16 +341,6 @@ last_modified_at: 2026-12-19
 
 ---
 
-### [大腸がん手術公表のジャガー横田、プロレス復帰戦で自ら勝利「生き延びました」１０月内視鏡手術で除去ポリープが悪性腫瘍も早期発見で転移なし「運よかった」 (デイリースポーツ)](https://news.google.com/rss/articles/CBMijgFBVV95cUxNZHlmbXVuRWd0dzl0RUhHTU1tb0lnUDRqZmVNTEFObjJoSnhBelVBUFNFVXlkVVdXZjBkaHItTFlJWGZpa2NhczhLaVhoY1NXbGlLZTl0aXBfYUtIcG5ReTNRVEp0VkFpNkd5RGJTVTk3d1V2TEltLVlmcWVYVTZwQUc4RzUzVnh0RDljMU5n?oc=5)
-
-2026-12-16 <span class="news-indication-tag">悪性腫瘍</span> <span class="news-indication-tag">大腸がん</span>
-
-<span class="news-basis">対応：「悪性腫瘍」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNZHlmbXVuRWd0dzl0RUhHTU1tb0lnUDRqZmVNTEFObjJoSnhBelVBUFNFVXlkVVdXZjBkaHItTFlJWGZpa2NhczhLaVhoY1NXbGlLZTl0aXBfYUtIcG5ReTNRVEp0VkFpNkd5RGJTVTk3d1V2TEltLVlmcWVYVTZwQUc4RzUzVnh0RDljMU5n?oc=5)
-
----
-
 ### [【画像】ジャガー横田65歳 大腸の悪性腫瘍公表後の復帰戦で勝利](https://news.google.com/rss/articles/CBMifEFVX3lxTE1QTlFDTkVaaDNsczFRQzlVTTE3aXRJejBydU5pZWNjR1NEMEpIbER3QVpyNVIxbWFJQTBjUXVDdUJwNW9Zbndjb1plazFreVhTRW80cVBqUHdJMkJYQklWMnhTbm53NnZQUGk0MmxZaVdnYTE5M2xoaWRYR1E?oc=5)
 
 2026-12-16 <span class="news-indication-tag">悪性腫瘍</span>
@@ -318,6 +348,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">対応：「悪性腫瘍」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE1QTlFDTkVaaDNsczFRQzlVTTE3aXRJejBydU5pZWNjR1NEMEpIbER3QVpyNVIxbWFJQTBjUXVDdUJwNW9Zbndjb1plazFreVhTRW80cVBqUHdJMkJYQklWMnhTbm53NnZQUGk0MmxZaVdnYTE5M2xoaWRYR1E?oc=5)
+
+---
+
+### [大腸がん手術公表のジャガー横田、プロレス復帰戦で自ら勝利「生き延びました」１０月内視鏡手術で除去ポリープが悪性腫瘍も早期発見で転移なし「運よかった」 (デイリースポーツ)](https://news.google.com/rss/articles/CBMijgFBVV95cUxNZHlmbXVuRWd0dzl0RUhHTU1tb0lnUDRqZmVNTEFObjJoSnhBelVBUFNFVXlkVVdXZjBkaHItTFlJWGZpa2NhczhLaVhoY1NXbGlLZTl0aXBfYUtIcG5ReTNRVEp0VkFpNkd5RGJTVTk3d1V2TEltLVlmcWVYVTZwQUc4RzUzVnh0RDljMU5n?oc=5)
+
+2026-12-16 <span class="news-indication-tag">悪性腫瘍</span> <span class="news-indication-tag">大腸がん</span>
+
+<span class="news-basis">対応：「悪性腫瘍」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNZHlmbXVuRWd0dzl0RUhHTU1tb0lnUDRqZmVNTEFObjJoSnhBelVBUFNFVXlkVVdXZjBkaHItTFlJWGZpa2NhczhLaVhoY1NXbGlLZTl0aXBfYUtIcG5ReTNRVEp0VkFpNkd5RGJTVTk3d1V2TEltLVlmcWVYVTZwQUc4RzUzVnh0RDljMU5n?oc=5) · [デイリースポーツ](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LRnZrbS1DX1RlSFJwdkJYRjVaNEtKYnRjRlNmNERsU3o3M2NCSkJfcjFDdXFJNVItMVBPRjNSVndwVEJ2SnNJM1kySzNaWEtqemJ3Nmw5MGV5WVFYRFJYQ180SUpiX2c?oc=5)
 
 ---
 
@@ -401,6 +441,16 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [小細胞肺がん…再発後に新薬 効果に期待](https://news.google.com/rss/articles/CBMijwFBVV95cUxPNTczX25SbEVYU0ZhaUU1ZE9pTEhHOGZwYVU3cGlkdGtyWHczOUdHRktrc1p3ZnlFMThiYnpveE9ZQlg1ZktTXzNtTmF1dzQ2TE54Z2J4TXVSNVdKWUl3cW5Wb3BGUHMzbkJ1elhQRlhYTXBsZmRIUExqLVhKbUhSRzk2Z0dYanhmdFlGQnVPOA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">小細胞肺がん</span>
+
+<span class="news-basis">対応：「小細胞肺がん」→ 既存の適応症</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxPNTczX25SbEVYU0ZhaUU1ZE9pTEhHOGZwYVU3cGlkdGtyWHczOUdHRktrc1p3ZnlFMThiYnpveE9ZQlg1ZktTXzNtTmF1dzQ2TE54Z2J4TXVSNVdKWUl3cW5Wb3BGUHMzbkJ1elhQRlhYTXBsZmRIUExqLVhKbUhSRzk2Z0dYanhmdFlGQnVPOA?oc=5)
+
+---
+
 ### [高校生、がん患者支える 帽子作製／ホスピスの装飾／寄付 県立盛岡一高の5人 当事者から感謝の声 ／岩手](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1COXp0cUhtcnA4TVB6bnVHOWhmX0cxVFd1b3lSdWhpZWRwc29PN19YalVYaTV6SGRadE92XzZZRzVjTGx3V0ozY3hJZGFVOEtMa2lNZkppNkYtbVFhVGMxbm9oRmJRaWFH?oc=5)
 
 2026-12-16 <span class="news-indication-tag">がん</span>
@@ -443,9 +493,9 @@ last_modified_at: 2026-12-19
 
 ### [レビー小体型認知症研究の第一人者が「バリウム検査」を疑問視する理由　「胃がんの有無を調べるなら、より早く確実な胃カメラ検査を受けます」](https://news.google.com/rss/articles/CBMifEFVX3lxTE1QRHBNQ2RWVV9FTFlURUUxU3J1YzRmcmFhTFQ0TG1IMnR0NXdTOG04cmJXOWNOaTNuelBVNFNVdVE2VnlxQ3g0dThSM2pKcF9Mb3BSa0VDX25vSlR0c1dkRWtGUWhDUXJwN1RIQUppdzljTGlMOUotcVdpT0rSAYIBQVVfeXFMT0FaZ01rblNpWlZ3UmdFR0kzYU5BT0t5NkFWUFZmNTBTdVQ1ZzQzbTlfTEc0eC03S3cya1d5Wkd6anRWanA5a1hVYzJkNHloZzVGekpsNGFRQXVGTHNWcGgwMjFDc1pXVXpDUHBRdzFoRDZlZkJKMnVlR1VEUFNCODBHUQ?oc=5)
 
-2026-12-16 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">胃がん</span> <span class="news-indication-tag">乳がん</span> <span class="news-indication-tag">レビー小体型認知症</span>
+2026-12-16 <span class="news-indication-tag">胃がん</span> <span class="news-indication-tag">レビー小体型認知症</span>
 
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）；「胃がん」→ 既存の適応症；「乳がん」→ 既存の適応症</span>
+<span class="news-basis">対応：「胃がん」→ 既存の適応症</span>
 
 出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE1QRHBNQ2RWVV9FTFlURUUxU3J1YzRmcmFhTFQ0TG1IMnR0NXdTOG04cmJXOWNOaTNuelBVNFNVdVE2VnlxQ3g0dThSM2pKcF9Mb3BSa0VDX25vSlR0c1dkRWtGUWhDUXJwN1RIQUppdzljTGlMOUotcVdpT0rSAYIBQVVfeXFMT0FaZ01rblNpWlZ3UmdFR0kzYU5BT0t5NkFWUFZmNTBTdVQ1ZzQzbTlfTEc0eC03S3cya1d5Wkd6anRWanA5a1hVYzJkNHloZzVGekpsNGFRQXVGTHNWcGgwMjFDc1pXVXpDUHBRdzFoRDZlZkJKMnVlR1VEUFNCODBHUQ?oc=5)
 
@@ -488,56 +538,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5WkZJNUx0UU50R0J1SEV2aWloeXFPQVVQMW8yLTFZbE5NNTFCbmRmZXV3bHRTM05lLWFYMm1nSThKd1U5eVctNmFVbDhIcG9LbWdXZy1MMlZ5VmR3cEE?oc=5)
-
----
-
-### [本田圭佑さんはなぜ“がん啓発”に? 主催企業への投資がきっかけ 鹿児島で約350人にがん検診を呼びかけ](https://news.google.com/rss/articles/CBMif0FVX3lxTE4ta3hiSWhBUGJYTlZmMlVpU3h1RFFNbllJLW1TeUE1SGZvNVAzUFBGeHpHWUhWd1FzZmZmUUNfMlJXYnBKOHFCNDZsZU84OHRKT29mTFRZbmZpM3NuQ1M1TlJudDFsRjZLME9zdm9YT3g1aU5PVWptUEVQYnVpeXM?oc=5)
-
-2026-12-16 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE4ta3hiSWhBUGJYTlZmMlVpU3h1RFFNbllJLW1TeUE1SGZvNVAzUFBGeHpHWUhWd1FzZmZmUUNfMlJXYnBKOHFCNDZsZU84OHRKT29mTFRZbmZpM3NuQ1M1TlJudDFsRjZLME9zdm9YT3g1aU5PVWptUEVQYnVpeXM?oc=5)
-
----
-
-### [“切らない乳がん治療”開始から1年 体への負担少も…保険適用外「選択肢の一つに」（TOKYO MX）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5oYktSU0ViWkVKQ0ljM2N1MXNQMGlwSUpMbEY2cFpHY2txcmVIZ0Zic0xsYUlRY3BRQkkxTy1pS1o4OFZGSzhPc0c1NWVOcDR4OVFFaW8zZGtYcklBc1Q0ejBfb2paZVRobDhUS3E1YWhHckRjcVlUNVR4UFlCT2M?oc=5)
-
-2026-12-16 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5oYktSU0ViWkVKQ0ljM2N1MXNQMGlwSUpMbEY2cFpHY2txcmVIZ0Zic0xsYUlRY3BRQkkxTy1pS1o4OFZGSzhPc0c1NWVOcDR4OVFFaW8zZGtYcklBc1Q0ejBfb2paZVRobDhUS3E1YWhHckRjcVlUNVR4UFlCT2M?oc=5)
-
----
-
-### [栃木県立病院、がん診療と総合病院を融合 精神科は独立整備](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBua3NjRlE0UVY1aklrS09ycnJyLU5JT0tYSE5jZmotalpURXRSdlozbTZhb2VXdXpXRVRtdlpkMFR3dndieUdzQXRfdVVCZ1o0VElSTVJ3?oc=5)
-
-2026-12-16 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [建設通信新聞Digital](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBua3NjRlE0UVY1aklrS09ycnJyLU5JT0tYSE5jZmotalpURXRSdlozbTZhb2VXdXpXRVRtdlpkMFR3dndieUdzQXRfdVVCZ1o0VElSTVJ3?oc=5)
-
----
-
-### [髄様甲状腺がん：家族のうち1人が診断された場合、家族全員のリスク評価が必要となります。](https://news.google.com/rss/articles/CBMiogFBVV95cUxNLUNubFRxNDRZM0FwS3F2TEtETno0dEJHdzE0dFd3bGhpa1VMd1FGa1g2dnFadEtjcGRTTmNhbzZRakxrMVVYTjNhWUJnNzJGbUsxdGNUX0xtNk1IMjVqLXlNVm9LeDhfekdzY2R6em1kZHRDMnM3b25YWkJQQzluLWI4aG5vRlkyWTlYVDVrVUhsN254NE1WYU5od2VtSDVOaHc?oc=5)
-
-2026-12-16 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxNLUNubFRxNDRZM0FwS3F2TEtETno0dEJHdzE0dFd3bGhpa1VMd1FGa1g2dnFadEtjcGRTTmNhbzZRakxrMVVYTjNhWUJnNzJGbUsxdGNUX0xtNk1IMjVqLXlNVm9LeDhfekdzY2R6em1kZHRDMnM3b25YWkJQQzluLWI4aG5vRlkyWTlYVDVrVUhsN254NE1WYU5od2VtSDVOaHc?oc=5)
-
----
-
-### [ドンナイ：腹腔鏡手術で6kgの卵巣腫瘍の摘出に成功。](https://news.google.com/rss/articles/CBMinAFBVV95cUxQUGRpdWRMZFJ4VlhFZy1yR1M5dlpVWXkwc1pPZEUzV0dPZW1YYUxpN0N2T0UzNWg0blFaWUFsMkZ3Q0tVLVZDaEw2NV9YamZqZlhmcGItdy1qUzVicDV5LXFwNG9hSFdJaER4UE9FOWg4REp6TmJxT2ZINFVtUDdBOW1EWU9tLXF2ZjFuMTlqTkNhRnhRSVhTNTlDTnI?oc=5)
-
-2026-12-15 <span class="news-indication-tag">腫瘍</span>
-
-<span class="news-basis">対応：「腫瘍」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQUGRpdWRMZFJ4VlhFZy1yR1M5dlpVWXkwc1pPZEUzV0dPZW1YYUxpN0N2T0UzNWg0blFaWUFsMkZ3Q0tVLVZDaEw2NV9YamZqZlhmcGItdy1qUzVicDV5LXFwNG9hSFdJaER4UE9FOWg4REp6TmJxT2ZINFVtUDdBOW1EWU9tLXF2ZjFuMTlqTkNhRnhRSVhTNTlDTnI?oc=5)
 
 ---
 

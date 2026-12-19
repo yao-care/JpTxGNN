@@ -39,6 +39,26 @@ last_modified_at: 2026-12-19
 
 ## 関連ニュース（50 件）
 
+### [“水っぽい鼻水”が止まらない40代女性→「ただの風邪」と思いきや…数日後、病院で判明した“驚きの原因”に「早く受診していれば…」](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NMndjNy1hZ1ZTOHFZb2VpYUU3a1I5OG1aR09Xd0V4MFFVQmMxbHRySHhXSm1MdUpUenNHNXNybVZxanNDaEpId2hhN0d1WFU?oc=5)
+
+2026-12-19 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
+出典: [TRILL](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NMndjNy1hZ1ZTOHFZb2VpYUU3a1I5OG1aR09Xd0V4MFFVQmMxbHRySHhXSm1MdUpUenNHNXNybVZxanNDaEpId2hhN0d1WFU?oc=5)
+
+---
+
+### [その発熱、本当にただの風邪？ 国内で再流行の「エムポックス（サル痘）」、症状・潜伏期間・感染経路（All About）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY1ZYQzVlRlF1NUdkU2g5YVp0YVE4OGhVZkpZWmtuN0NEWW1sWTdpc0FVX192c0JPS0NHWmtNUXZDWVA2enlwM2RyNmZyNlEtTDJrQ2VIMEpzMlJtVWFlZlB6NnJKazgyb0xpYmsxRUtmREVmUVl4Q3lWcFhZeF9zUl9pRi02WmFp?oc=5)
+
+2026-12-19 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY1ZYQzVlRlF1NUdkU2g5YVp0YVE4OGhVZkpZWmtuN0NEWW1sWTdpc0FVX192c0JPS0NHWmtNUXZDWVA2enlwM2RyNmZyNlEtTDJrQ2VIMEpzMlJtVWFlZlB6NnJKazgyb0xpYmsxRUtmREVmUVl4Q3lWcFhZeF9zUl9pRi02WmFp?oc=5)
+
+---
+
 ### [その発熱、本当にただの風邪？ 国内で再流行の「エムポックス（サル痘）」、症状・潜伏期間・感染経路 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Odml3VF9GamJDQ2JCTjNhRmltcHkxRUVzMGhTZHdBR0t2ZjZNYmM2MmpqaF93NDE2S2hsbEhxVEdieVVlQm9wa0lKRmJMRWo4SG5UekdlWlE0eDZDSTM0OVhYMzV5ajJuNDJCVkRn?oc=5)
 
 2026-12-19 <span class="news-indication-tag">風邪</span>
@@ -516,26 +536,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">対応：「風邪」→ 既存の適応症</span>
 
 出典: [メディカルドック](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qSThSY3VmTjNybEt4SEdkeTdDYVZRRzZmYVRKd3FFY2dJeWNpamJMWi1GbF8tS0xJTE5LNlBrYXRVbmZBaC1zVmxOVF9uaVQzN3NVNnFDaHNkN1JtVVlfN2J4MGU2OVE?oc=5)
-
----
-
-### [おおかぜ61 (@vhy0VkA8FF1hPLU) on X](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9CbHBKbExhMjRFRTROZnhJdU5oSU01bmZqNl96R0twY0xId3RfWG1ESDh1QlJwYlJ3X3k4?oc=5)
-
-2026-12-10 <span class="news-indication-tag">かぜ</span>
-
-<span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
-
-出典: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9CbHBKbExhMjRFRTROZnhJdU5oSU01bmZqNl96R0twY0xId3RfWG1ESDh1QlJwYlJ3X3k4?oc=5)
-
----
-
-### [岡山県内7校で集団風邪 患者は計72人 (山陽新聞デジタル)](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSXRTdUVHbS1PV2Q5d2RWV1h2a1lmMDNxSFlnZHFoR2VNbGMtUlFWTEZleFBSa2k2UzIybHdMX0RYNTlmWXpMMHBSRVVLb2JjMlVQZW9RZWJOUDh3Z2M5b0hORWxJeEhVYzRDTjFHRTI3STBtNHNWU0FZUDRvWlVPYVFpaUNCRjZIQTJhSDh3?oc=5)
-
-2026-12-10 <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSXRTdUVHbS1PV2Q5d2RWV1h2a1lmMDNxSFlnZHFoR2VNbGMtUlFWTEZleFBSa2k2UzIybHdMX0RYNTlmWXpMMHBSRVVLb2JjMlVQZW9RZWJOUDh3Z2M5b0hORWxJeEhVYzRDTjFHRTI3STBtNHNWU0FZUDRvWlVPYVFpaUNCRjZIQTJhSDh3?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE14UXlvOXhwVlZ6U0NUaTVobG8wTnpSWUtRakMtUlVlQm5CTFNhUThoRmoyUUhXbVF4VFpmQlh1a1gyYUx3UHNTWGdiMHgtbG51ODAwM2trZDNHYXNPNEQ0MzJ0Ull1V080aFB5VDFLd2dNVEYxYVREdkcxMzBRZG8?oc=5)
 
 ---
 

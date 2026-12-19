@@ -41,6 +41,22 @@ last_modified_at: 2026-12-19
 
 ## 関連ニュース（50 件）
 
+### [“水っぽい鼻水”が止まらない40代女性→「ただの風邪」と思いきや…数日後、病院で判明した“驚きの原因”に「早く受診していれば…」](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NMndjNy1hZ1ZTOHFZb2VpYUU3a1I5OG1aR09Xd0V4MFFVQmMxbHRySHhXSm1MdUpUenNHNXNybVZxanNDaEpId2hhN0d1WFU?oc=5)
+
+2026-12-19
+
+出典: [TRILL](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NMndjNy1hZ1ZTOHFZb2VpYUU3a1I5OG1aR09Xd0V4MFFVQmMxbHRySHhXSm1MdUpUenNHNXNybVZxanNDaEpId2hhN0d1WFU?oc=5)
+
+---
+
+### [その発熱、本当にただの風邪？ 国内で再流行の「エムポックス（サル痘）」、症状・潜伏期間・感染経路（All About）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY1ZYQzVlRlF1NUdkU2g5YVp0YVE4OGhVZkpZWmtuN0NEWW1sWTdpc0FVX192c0JPS0NHWmtNUXZDWVA2enlwM2RyNmZyNlEtTDJrQ2VIMEpzMlJtVWFlZlB6NnJKazgyb0xpYmsxRUtmREVmUVl4Q3lWcFhZeF9zUl9pRi02WmFp?oc=5)
+
+2026-12-19
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY1ZYQzVlRlF1NUdkU2g5YVp0YVE4OGhVZkpZWmtuN0NEWW1sWTdpc0FVX192c0JPS0NHWmtNUXZDWVA2enlwM2RyNmZyNlEtTDJrQ2VIMEpzMlJtVWFlZlB6NnJKazgyb0xpYmsxRUtmREVmUVl4Q3lWcFhZeF9zUl9pRi02WmFp?oc=5)
+
+---
+
 ### [その発熱、本当にただの風邪？ 国内で再流行の「エムポックス（サル痘）」、症状・潜伏期間・感染経路 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Odml3VF9GamJDQ2JCTjNhRmltcHkxRUVzMGhTZHdBR0t2ZjZNYmM2MmpqaF93NDE2S2hsbEhxVEdieVVlQm9wa0lKRmJMRWo4SG5UekdlWlE0eDZDSTM0OVhYMzV5ajJuNDJCVkRn?oc=5)
 
 2026-12-19
@@ -422,22 +438,6 @@ last_modified_at: 2026-12-19
 2026-12-09
 
 出典: [TRILL](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9FLUpZVElkX2xreEpBZ0tLdXRQSEdCOHRFWW8wVGY3YWpBbUZ4ZG5hNFZXNlNraEFkcUdJNE0tTDM2cElvMXNQbnJ5Z3JnZEk?oc=5)
-
----
-
-### [風邪薬でも咳止めでも治らない長引く咳、実は風邪の後遺症じゃなかった？ 研究で判明「咳喘息」「後鼻漏」とは【医師解説】](https://news.google.com/rss/articles/CBMif0FVX3lxTFBUZGpTSkFRV0JJWnJsejJjbTJ3ZnpjMlpfbnZGeml5Y01yLTBxNkd1eWxSTVBfSmd3TGRPMUNzSGRnUFZjSnZTMkJoLXQtLTVzQlV5dElZcHMzNDVrNDYxLUExVzlEaFM0YzZ4c3pBNXBJcWNtZVRud2xra25TSlE?oc=5)
-
-2026-12-06
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBUZGpTSkFRV0JJWnJsejJjbTJ3ZnpjMlpfbnZGeml5Y01yLTBxNkd1eWxSTVBfSmd3TGRPMUNzSGRnUFZjSnZTMkJoLXQtLTVzQlV5dElZcHMzNDVrNDYxLUExVzlEaFM0YzZ4c3pBNXBJcWNtZVRud2xra25TSlE?oc=5)
-
----
-
-### [風邪薬でも咳止めでも治らない長引く咳､実は風邪の後遺症じゃなかった? 研究で判明｢咳喘息｣｢後鼻漏｣とは【医師解説】](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmZkt2SU9uU1JrSzFMdFpjSDV2b19FQlE5Z2NZblB1bF9CdEhuY3pCOUNMY3VmbDJBZmRYMkRuNGV2S1VqUFRkaGJuR1FaOGMyVTZMd0FmWkIzb2c?oc=5)
-
-2026-12-06
-
-出典: [東洋経済オンライン](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmZkt2SU9uU1JrSzFMdFpjSDV2b19FQlE5Z2NZblB1bF9CdEhuY3pCOUNMY3VmbDJBZmRYMkRuNGV2S1VqUFRkaGJuR1FaOGMyVTZMd0FmWkIzb2c?oc=5)
 
 ---
 
