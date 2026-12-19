@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Benzbromarone に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/benzbromarone/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Benzbromarone 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Benzbromarone に関するニュースは？">
-<strong>Benzbromarone</strong> には現在 <strong>39 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>Benzbromarone</strong> には現在 <strong>38 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/benzbromarone/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（39 件）
+## 関連ニュース（38 件）
 
 ### [痛風と脳卒中の治療において、伝統医学と現代医学を組み合わせる。](https://news.google.com/rss/articles/CBMikwFBVV95cUxOblRJYkpHSF8tZDA5NThWWlAzYXg5dzhTM2dJQUZZZ2huZEdFWm5PM0pkU2RoMVEtWTJKS042eGxGY0F3M19VWXhJbmx6aVhjSF9TRDVfSFBuNUJ2MjZFR0pKdTF5Q0t3dlQ2Q2lvdi1veVk4UkZCNmJxY3hlZ2VyR2pDZExFOFBOMHNvblNPY2tjUmc?oc=5)
 
@@ -412,16 +412,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeHBEd2tWTGtFbzBSYWFnQy1VdmtsWFRPQlBIX3ZxanNDWVRIaGc0QmZkSVVDSFNfMnN4UzVhN05qMXA5bHV6UjFLMTRKWV94ZDhhUVJMeFhoYTh4eDJPSnZpYlhzakNPa3ZsUW1mdzQwcTJIQUxaTUF2Z3JmdFpZY3BVOF9HZzlP?oc=5)
-
----
-
-### [脳出血で重篤な状態となった38歳の男性：多くの若者が軽視しがちな病気から学ぶ教訓。](https://news.google.com/rss/articles/CBMixgFBVV95cUxNckZIcG9HZHdXT3JYVmlQalJ0Vm1EaTA4Y3BLU1NlSExXYkMyWVJ5clV4VFNHVzFIdU81NkJhbjBsamgwMTR4U3d2blpQdGtzZzRfeVJCMjlFZkdkVHJSemx1NE9sLXRZWDdQSmNKNnpxbGdJeWRfN3RPdTVaOFlPMFktZzdxdkVZTkVhem5PQklxMDlHdlVyUlRGUzVkUmFaa0VWY3lKNzRYeFh6UkcyTWtDSTZmNjEzdlNQbWhRMWtpTVlGdUE?oc=5)
-
-2026-11-19 <span class="news-indication-tag">高血圧</span>
-
-<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMixgFBVV95cUxNckZIcG9HZHdXT3JYVmlQalJ0Vm1EaTA4Y3BLU1NlSExXYkMyWVJ5clV4VFNHVzFIdU81NkJhbjBsamgwMTR4U3d2blpQdGtzZzRfeVJCMjlFZkdkVHJSemx1NE9sLXRZWDdQSmNKNnpxbGdJeWRfN3RPdTVaOFlPMFktZzdxdkVZTkVhem5PQklxMDlHdlVyUlRGUzVkUmFaa0VWY3lKNzRYeFh6UkcyTWtDSTZmNjEzdlNQbWhRMWtpTVlGdUE?oc=5)
 
 ---
 

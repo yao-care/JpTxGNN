@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Epirubicin に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/epirubicin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Epirubicin 関連ニュース
@@ -40,6 +40,16 @@ last_modified_at: 2026-12-18
 </div>
 
 ## 関連ニュース（50 件）
+
+### [夜更かし、タピオカティーを飲むこと、夜にシャワーを浴びることなどの習慣は、白血病の原因になるのでしょうか？](https://news.google.com/rss/articles/CBMilwFBVV95cUxPNnBadTd3RUtfVDlfYzBicVktVGNVUjNTeGREbjVyajlqUWF3OTJlNEJwQi1iUzFZc3Jvc1ZybjI3R0pjcFQ2d3ZOY3pRZWdTQW5sVXlxbFZuaE1xWHRucVRraXJMRmNxLTVRaFBzc1dJU0RRaFNMME5MVndRS0J2VkQtdWw4Q2Z2M1FiWXRid0Ria3ZrcW5N?oc=5)
+
+2026-12-19 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPNnBadTd3RUtfVDlfYzBicVktVGNVUjNTeGREbjVyajlqUWF3OTJlNEJwQi1iUzFZc3Jvc1ZybjI3R0pjcFQ2d3ZOY3pRZWdTQW5sVXlxbFZuaE1xWHRucVRraXJMRmNxLTVRaFBzc1dJU0RRaFNMME5MVndRS0J2VkQtdWw4Q2Z2M1FiWXRid0Ria3ZrcW5N?oc=5)
+
+---
 
 ### [抗PD-1抗体/抗悪性腫瘍剤「キイトルーダ®」「キイジェクト®」「パドセブ™」との併用療法について膀胱癌における術前・術後補助療法としての承認を取得](https://news.google.com/rss/articles/CBMiXkFVX3lxTE44QjV2ekk4aTh0WE54NWdCOHIwYWpOZjFtMXRDaTFHWDJPQWZKTlNGUG1PNWZZNTZGZzNDVF95V3VIaUZsUmZqVzlyZkJnOGJicVQwczMwMGRrZFA1SlE?oc=5)
 
@@ -223,9 +233,9 @@ last_modified_at: 2026-12-18
 
 ### [レビー小体型認知症研究の第一人者が「バリウム検査」を疑問視する理由　「胃がんの有無を調べるなら、より早く確実な胃カメラ検査を受けます」](https://news.google.com/rss/articles/CBMifEFVX3lxTE1QRHBNQ2RWVV9FTFlURUUxU3J1YzRmcmFhTFQ0TG1IMnR0NXdTOG04cmJXOWNOaTNuelBVNFNVdVE2VnlxQ3g0dThSM2pKcF9Mb3BSa0VDX25vSlR0c1dkRWtGUWhDUXJwN1RIQUppdzljTGlMOUotcVdpT0rSAYIBQVVfeXFMT0FaZ01rblNpWlZ3UmdFR0kzYU5BT0t5NkFWUFZmNTBTdVQ1ZzQzbTlfTEc0eC03S3cya1d5Wkd6anRWanA5a1hVYzJkNHloZzVGekpsNGFRQXVGTHNWcGgwMjFDc1pXVXpDUHBRdzFoRDZlZkJKMnVlR1VEUFNCODBHUQ?oc=5)
 
-2026-12-16 <span class="news-indication-tag">胃がん</span> <span class="news-indication-tag">レビー小体型認知症</span>
+2026-12-16 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">胃がん</span> <span class="news-indication-tag">乳がん</span> <span class="news-indication-tag">レビー小体型認知症</span>
 
-<span class="news-basis">対応：「胃がん」→ 既存の適応症</span>
+<span class="news-basis">対応：「胃がん」→ 既存の適応症；「乳がん」→ 既存の適応症</span>
 
 出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE1QRHBNQ2RWVV9FTFlURUUxU3J1YzRmcmFhTFQ0TG1IMnR0NXdTOG04cmJXOWNOaTNuelBVNFNVdVE2VnlxQ3g0dThSM2pKcF9Mb3BSa0VDX25vSlR0c1dkRWtGUWhDUXJwN1RIQUppdzljTGlMOUotcVdpT0rSAYIBQVVfeXFMT0FaZ01rblNpWlZ3UmdFR0kzYU5BT0t5NkFWUFZmNTBTdVQ1ZzQzbTlfTEc0eC03S3cya1d5Wkd6anRWanA5a1hVYzJkNHloZzVGekpsNGFRQXVGTHNWcGgwMjFDc1pXVXpDUHBRdzFoRDZlZkJKMnVlR1VEUFNCODBHUQ?oc=5)
 
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMisgFBVV95cUxQTFp3QWRROXllWWZGdWY1ZHl5RF9DemZBTE5XckpBLV9xVlpKajI3LXUxZXo0YWhxQ1hHU1BhRWZiYmJFQUN6c3NVRHBMU3plcHBENmRVZ25mRmYtUV9wcW9wdDRLZEpqVWhtVDJYekxKRjZfbXBubXJJNUFvdkR2U0h1M2lHMXBMYy13T3VzZmFxb1E4SWVOeXZsZDRKdGlNYzVKSjVjUWpjTWo1VF82Yldn?oc=5)
-
----
-
-### [募集終了＞筋層非浸潤性膀胱がん（NMIBC）の治療に関する患者さんの考え方をお伺いするインタビュー](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HY3daMW16OFgyYlN6cHJrS1BSWExHLVlmcjE1YWZ0VzhtRjNQRFlJbDByTjJoaG50ak9yNER0RWQ2TXVRdWNIaWItV0NiSTRZQkhV?oc=5)
-
-2026-12-14 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">膀胱がん</span>
-
-<span class="news-basis">対応：「膀胱がん」→ 既存の適応症</span>
-
-出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HY3daMW16OFgyYlN6cHJrS1BSWExHLVlmcjE1YWZ0VzhtRjNQRFlJbDByTjJoaG50ak9yNER0RWQ2TXVRdWNIaWItV0NiSTRZQkhV?oc=5)
 
 ---
 

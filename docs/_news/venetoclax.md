@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Venetoclax に関する健康ニュース。予測適応症 6 件。"
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Venetoclax 関連ニュース
@@ -39,6 +39,16 @@ last_modified_at: 2026-12-18
 </div>
 
 ## 関連ニュース（50 件）
+
+### [夜更かし、タピオカティーを飲むこと、夜にシャワーを浴びることなどの習慣は、白血病の原因になるのでしょうか？](https://news.google.com/rss/articles/CBMilwFBVV95cUxPNnBadTd3RUtfVDlfYzBicVktVGNVUjNTeGREbjVyajlqUWF3OTJlNEJwQi1iUzFZc3Jvc1ZybjI3R0pjcFQ2d3ZOY3pRZWdTQW5sVXlxbFZuaE1xWHRucVRraXJMRmNxLTVRaFBzc1dJU0RRaFNMME5MVndRS0J2VkQtdWw4Q2Z2M1FiWXRid0Ria3ZrcW5N?oc=5)
+
+2026-12-19 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPNnBadTd3RUtfVDlfYzBicVktVGNVUjNTeGREbjVyajlqUWF3OTJlNEJwQi1iUzFZc3Jvc1ZybjI3R0pjcFQ2d3ZOY3pRZWdTQW5sVXlxbFZuaE1xWHRucVRraXJMRmNxLTVRaFBzc1dJU0RRaFNMME5MVndRS0J2VkQtdWw4Q2Z2M1FiWXRid0Ria3ZrcW5N?oc=5)
+
+---
 
 ### [血液がんは急速に進行する可能性があるのに、なぜ発見が遅れることが多いのでしょうか？](https://news.google.com/rss/articles/CBMikgFBVV95cUxNNTVxTDJnWTJnOU0yYnZLOXlzbE5tOTQzRExPeDRPZ3FnYk9fQ2R4cjlWMmRoUDhKaWtaZzBGYTQ1SHRwaXc4eV9VbXZmOEZ5QldDSkdXcFpsUFZJamVJbmFULW4zdzdTU2tQTkJYM29NVlh6Z0xIVnBoY1JhdzJjXzBmZHRXZ2RPNXQ4LVB2R2Q3UQ?oc=5)
 
@@ -527,16 +537,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">対応：「慢性骨髄性白血病」→ 予測適応症「BCR-ABL1 陽性慢性骨髄性白血病 (chronic myelogenous leukemia, BCR-ABL1 positive)」（L5）</span>
 
 出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sZmlETHQ4aWtXbHl1c1BiNjFXOWdRMmFicXc3cUZJOWZ3WWtKQzF0cDRFR1hOOE1tY094YUpydlBKUHZWSmhBZTlPWDR5RDNRTE1vbWt3?oc=5)
-
----
-
-### [白血病を乗り越えた16歳、父とNAHAマラソンを走る 「病気と闘う子どもたちに勇気を」](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qMldPeWNrVzRiYTIxQjJKa2ljbTFmTVR0ZTc0VTF2NGh0aTdBaHprWDRvQllob3FYUDZ4bmFzdERtd0luZndwSmNqbXZHbHUyc3I1MGlyaHR6TFd6dHc?oc=5)
-
-2026-12-08 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
-
-出典: [沖縄タイムス社](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qMldPeWNrVzRiYTIxQjJKa2ljbTFmTVR0ZTc0VTF2NGh0aTdBaHprWDRvQllob3FYUDZ4bmFzdERtd0luZndwSmNqbXZHbHUyc3I1MGlyaHR6TFd6dHc?oc=5)
 
 ---
 

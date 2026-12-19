@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "認知症 (dementia) に関する健康ニュース。ニュース 50 件、関連医薬品 1 件。"
 permalink: /news/dementia/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # 認知症 (dementia) 関連ニュース
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-18
 
 ### [レーザー光でがん兆候を発見する新技術「ＬＡＣ―ＳＹＳ」とは 大腸がんで研究…認知症や感染症などへの応用も](https://news.google.com/rss/articles/CBMiggFBVV95cUxNem1RXzBPRGpDU2YxYUI0SDBRcXdDNTV2UzVvaXFlUVdjUHZHWFVuVHdVRzVad1VHSUdwUmVQNUo4OVBpMVFxQk03MDRCQ1JSMTZXSFVqWG9STzRvTnFFLXhQNnY3SjAzVmNHbi0yNEpLWkk2SXhwZ2RHa01PMnNOMGFn?oc=5)
 
-2026-12-18
+2026-12-17
 
 出典: [読売新聞](https://news.google.com/rss/articles/CBMiggFBVV95cUxNem1RXzBPRGpDU2YxYUI0SDBRcXdDNTV2UzVvaXFlUVdjUHZHWFVuVHdVRzVad1VHSUdwUmVQNUo4OVBpMVFxQk03MDRCQ1JSMTZXSFVqWG9STzRvTnFFLXhQNnY3SjAzVmNHbi0yNEpLWkk2SXhwZ2RHa01PMnNOMGFn?oc=5)
 

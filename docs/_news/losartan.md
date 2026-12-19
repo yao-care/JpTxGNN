@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ニューロタン錠５０ｍｇ（選） に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/losartan/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # ニューロタン錠５０ｍｇ（選） 関連ニュース
@@ -58,6 +58,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [ケンオー・ドットコム](https://news.google.com/rss/articles/CBMiSkFVX3lxTE43VFZVdlRWaDJJTkRVRWEzZGQ0endvOFN5aGZrcy1DbEtrMEVoLTJhYi03T0ZFTG1FVE41M3FwTGN0ZW9qXy1adEpB?oc=5)
+
+---
+
+### [糖尿病で歯の組織が治りにくくなる理由に迫る](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwdDBUWkZxTnp1aTFYTWN1NlNyY18yRWxobDNYdWplT3lsSHVTSmh0bXRUVERVQ1NRalNSRGotVUowT0lTcW5MTlpqWmxQb3BhYjB4R19HVTNIZllRck9Zbl9B?oc=5)
+
+2026-12-16 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [秋田魁新報電子版](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwdDBUWkZxTnp1aTFYTWN1NlNyY18yRWxobDNYdWplT3lsSHVTSmh0bXRUVERVQ1NRalNSRGotVUowT0lTcW5MTlpqWmxQb3BhYjB4R19HVTNIZllRck9Zbl9B?oc=5)
 
 ---
 
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「高血圧症」→ 既存の適応症</span>
 
 出典: [47NEWS](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rWm1BU1RMbzhDTW9pc294SU9ub1prOWNlOU1sai03S25KY1pnQk9xd0N5emh4c29NeGR0Yy04UnliaFp2UGowVEY1bw?oc=5)
-
----
-
-### [糖尿病の入院食が「角砂糖18個分」…血糖値478で緊急入院した作家に、病院が“大盛り白米”を出した根深い矛盾](https://news.google.com/rss/articles/CBMif0FVX3lxTFA4U1VqOGJiYW4wVV90ZmpRcTJuWHU0UFNWeEhlZTc0RzFkUEw0NDlkQ3NvUWtMSjd5YnVyUFY5Rkp3Zi11MTNXckNYNnF0X25RcVJRaDZvR3EyTE9qdUtzSXJhLWNtWXZ3VGtLZ2hZd2JJMmx2SDdmbXFPeTRYQmc?oc=5)
-
-2026-11-30 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFA4U1VqOGJiYW4wVV90ZmpRcTJuWHU0UFNWeEhlZTc0RzFkUEw0NDlkQ3NvUWtMSjd5YnVyUFY5Rkp3Zi11MTNXckNYNnF0X25RcVJRaDZvR3EyTE9qdUtzSXJhLWNtWXZ3VGtLZ2hZd2JJMmx2SDdmbXFPeTRYQmc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "がん に関する健康ニュース。ニュース 50 件、関連医薬品 11 件。"
 permalink: /news/generic-cancer/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # がん 関連ニュース
@@ -66,19 +66,19 @@ last_modified_at: 2026-12-18
 
 ---
 
-### [レーザー光でがん兆候を発見する新技術「ＬＡＣ―ＳＹＳ」とは 大腸がんで研究…認知症や感染症などへの応用も](https://news.google.com/rss/articles/CBMiggFBVV95cUxNem1RXzBPRGpDU2YxYUI0SDBRcXdDNTV2UzVvaXFlUVdjUHZHWFVuVHdVRzVad1VHSUdwUmVQNUo4OVBpMVFxQk03MDRCQ1JSMTZXSFVqWG9STzRvTnFFLXhQNnY3SjAzVmNHbi0yNEpLWkk2SXhwZ2RHa01PMnNOMGFn?oc=5)
-
-2026-12-18
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMiggFBVV95cUxNem1RXzBPRGpDU2YxYUI0SDBRcXdDNTV2UzVvaXFlUVdjUHZHWFVuVHdVRzVad1VHSUdwUmVQNUo4OVBpMVFxQk03MDRCQ1JSMTZXSFVqWG9STzRvTnFFLXhQNnY3SjAzVmNHbi0yNEpLWkk2SXhwZ2RHa01PMnNOMGFn?oc=5)
-
----
-
 ### [第341回 がん患者の食事相談、医師はどう答えるべき？｜連載企画｜CareNet.com](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xeTVkVWlydF8tY3NsRHZ1OFJONUs1SXN3SVRJaDZBYk44N3p1Y1p2b1pTbHFQa2lrTlhGVktkVENYVUk0dW82NHV6ZncyX0RMb2lr?oc=5)
 
 2026-12-18
 
 出典: [CareNet.com](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xeTVkVWlydF8tY3NsRHZ1OFJONUs1SXN3SVRJaDZBYk44N3p1Y1p2b1pTbHFQa2lrTlhGVktkVENYVUk0dW82NHV6ZncyX0RMb2lr?oc=5)
+
+---
+
+### [レーザー光でがん兆候を発見する新技術「ＬＡＣ―ＳＹＳ」とは 大腸がんで研究…認知症や感染症などへの応用も](https://news.google.com/rss/articles/CBMiggFBVV95cUxNem1RXzBPRGpDU2YxYUI0SDBRcXdDNTV2UzVvaXFlUVdjUHZHWFVuVHdVRzVad1VHSUdwUmVQNUo4OVBpMVFxQk03MDRCQ1JSMTZXSFVqWG9STzRvTnFFLXhQNnY3SjAzVmNHbi0yNEpLWkk2SXhwZ2RHa01PMnNOMGFn?oc=5)
+
+2026-12-17
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMiggFBVV95cUxNem1RXzBPRGpDU2YxYUI0SDBRcXdDNTV2UzVvaXFlUVdjUHZHWFVuVHdVRzVad1VHSUdwUmVQNUo4OVBpMVFxQk03MDRCQ1JSMTZXSFVqWG9STzRvTnFFLXhQNnY3SjAzVmNHbi0yNEpLWkk2SXhwZ2RHa01PMnNOMGFn?oc=5)
 
 ---
 
@@ -170,19 +170,19 @@ last_modified_at: 2026-12-18
 
 ---
 
+### [大腸がん手術公表のジャガー横田、プロレス復帰戦で自ら勝利「生き延びました」１０月内視鏡手術で除去ポリープが悪性腫瘍も早期発見で転移なし「運よかった」 (デイリースポーツ)](https://news.google.com/rss/articles/CBMijgFBVV95cUxNZHlmbXVuRWd0dzl0RUhHTU1tb0lnUDRqZmVNTEFObjJoSnhBelVBUFNFVXlkVVdXZjBkaHItTFlJWGZpa2NhczhLaVhoY1NXbGlLZTl0aXBfYUtIcG5ReTNRVEp0VkFpNkd5RGJTVTk3d1V2TEltLVlmcWVYVTZwQUc4RzUzVnh0RDljMU5n?oc=5)
+
+2026-12-16
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNZHlmbXVuRWd0dzl0RUhHTU1tb0lnUDRqZmVNTEFObjJoSnhBelVBUFNFVXlkVVdXZjBkaHItTFlJWGZpa2NhczhLaVhoY1NXbGlLZTl0aXBfYUtIcG5ReTNRVEp0VkFpNkd5RGJTVTk3d1V2TEltLVlmcWVYVTZwQUc4RzUzVnh0RDljMU5n?oc=5)
+
+---
+
 ### [【画像】ジャガー横田65歳 大腸の悪性腫瘍公表後の復帰戦で勝利](https://news.google.com/rss/articles/CBMifEFVX3lxTE1QTlFDTkVaaDNsczFRQzlVTTE3aXRJejBydU5pZWNjR1NEMEpIbER3QVpyNVIxbWFJQTBjUXVDdUJwNW9Zbndjb1plazFreVhTRW80cVBqUHdJMkJYQklWMnhTbm53NnZQUGk0MmxZaVdnYTE5M2xoaWRYR1E?oc=5)
 
 2026-12-16
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE1QTlFDTkVaaDNsczFRQzlVTTE3aXRJejBydU5pZWNjR1NEMEpIbER3QVpyNVIxbWFJQTBjUXVDdUJwNW9Zbndjb1plazFreVhTRW80cVBqUHdJMkJYQklWMnhTbm53NnZQUGk0MmxZaVdnYTE5M2xoaWRYR1E?oc=5)
-
----
-
-### [大腸がん手術公表のジャガー横田、プロレス復帰戦で自ら勝利「生き延びました」１０月内視鏡手術で除去ポリープが悪性腫瘍も早期発見で転移なし「運よかった」 (デイリースポーツ)](https://news.google.com/rss/articles/CBMijgFBVV95cUxNZHlmbXVuRWd0dzl0RUhHTU1tb0lnUDRqZmVNTEFObjJoSnhBelVBUFNFVXlkVVdXZjBkaHItTFlJWGZpa2NhczhLaVhoY1NXbGlLZTl0aXBfYUtIcG5ReTNRVEp0VkFpNkd5RGJTVTk3d1V2TEltLVlmcWVYVTZwQUc4RzUzVnh0RDljMU5n?oc=5)
-
-2026-12-16
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNZHlmbXVuRWd0dzl0RUhHTU1tb0lnUDRqZmVNTEFObjJoSnhBelVBUFNFVXlkVVdXZjBkaHItTFlJWGZpa2NhczhLaVhoY1NXbGlLZTl0aXBfYUtIcG5ReTNRVEp0VkFpNkd5RGJTVTk3d1V2TEltLVlmcWVYVTZwQUc4RzUzVnh0RDljMU5n?oc=5) · [デイリースポーツ](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LRnZrbS1DX1RlSFJwdkJYRjVaNEtKYnRjRlNmNERsU3o3M2NCSkJfcjFDdXFJNVItMVBPRjNSVndwVEJ2SnNJM1kySzNaWEtqemJ3Nmw5MGV5WVFYRFJYQ180SUpiX2c?oc=5)
 
 ---
 
@@ -271,6 +271,14 @@ last_modified_at: 2026-12-18
 2026-12-16
 
 出典: [済生会横浜市東部病院](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tM0dXZFVobkpDN3VCbDZoc0FOd3VuX3ZKQV9PY3h2UjU5bjhJbVdGTWtMZGpxWkFWWFFhQ21KaTJwUExsOV9lUzB1aU5KblIxZDdoeHdfR2hCT1k?oc=5)
+
+---
+
+### [レビー小体型認知症研究の第一人者が「バリウム検査」を疑問視する理由　「胃がんの有無を調べるなら、より早く確実な胃カメラ検査を受けます」](https://news.google.com/rss/articles/CBMifEFVX3lxTE1QRHBNQ2RWVV9FTFlURUUxU3J1YzRmcmFhTFQ0TG1IMnR0NXdTOG04cmJXOWNOaTNuelBVNFNVdVE2VnlxQ3g0dThSM2pKcF9Mb3BSa0VDX25vSlR0c1dkRWtGUWhDUXJwN1RIQUppdzljTGlMOUotcVdpT0rSAYIBQVVfeXFMT0FaZ01rblNpWlZ3UmdFR0kzYU5BT0t5NkFWUFZmNTBTdVQ1ZzQzbTlfTEc0eC03S3cya1d5Wkd6anRWanA5a1hVYzJkNHloZzVGekpsNGFRQXVGTHNWcGgwMjFDc1pXVXpDUHBRdzFoRDZlZkJKMnVlR1VEUFNCODBHUQ?oc=5)
+
+2026-12-16
+
+出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE1QRHBNQ2RWVV9FTFlURUUxU3J1YzRmcmFhTFQ0TG1IMnR0NXdTOG04cmJXOWNOaTNuelBVNFNVdVE2VnlxQ3g0dThSM2pKcF9Mb3BSa0VDX25vSlR0c1dkRWtGUWhDUXJwN1RIQUppdzljTGlMOUotcVdpT0rSAYIBQVVfeXFMT0FaZ01rblNpWlZ3UmdFR0kzYU5BT0t5NkFWUFZmNTBTdVQ1ZzQzbTlfTEc0eC03S3cya1d5Wkd6anRWanA5a1hVYzJkNHloZzVGekpsNGFRQXVGTHNWcGgwMjFDc1pXVXpDUHBRdzFoRDZlZkJKMnVlR1VEUFNCODBHUQ?oc=5)
 
 ---
 
@@ -431,14 +439,6 @@ last_modified_at: 2026-12-18
 2026-12-14
 
 出典: [医薬通信社](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPLTdjcWN5ZlVLRGhfUG5rbnRaYzd5SHBfb2lzUkZoUVNBS2NvRWs4VXU1TVFBdlYxcHpGYUVMcmtYSDNQX0tVQUdDYUwtSW51Y21aRWRvRFlrNk1INnRXclNtY1pyX2EtQUNFS1VZcFhTeG9GemZhTUNoVlZ6bElXajBuWk9oWEE4V1h2SEtIN19YZVByTDdlRkcxTlBEOXNIc2hacmxLa1FSY1lQVk0tQnd5bW03dWtibmN5dDNOUGl1dzVMX3RTTU1vaG14MURQbW5iTWNteUNPVjdXcTRmOS1Udnc5eTdkXzU5T0E4QmtEX1JtX1lTRS1FNnhuRGxpYk5OQzJFLUY1R0FRZFFPMkFiVzlTcWhWVFA4TlREUF9sclI1RWt5ZzFTbnRNRi1NVlBJSkNSY2stLUNlZ0c0RVBKVlhWOExmejFDeHJ1MFZmOXJxYU1sS2IwbVE?oc=5)
-
----
-
-### [募集終了＞筋層非浸潤性膀胱がん（NMIBC）の治療に関する患者さんの考え方をお伺いするインタビュー](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HY3daMW16OFgyYlN6cHJrS1BSWExHLVlmcjE1YWZ0VzhtRjNQRFlJbDByTjJoaG50ak9yNER0RWQ2TXVRdWNIaWItV0NiSTRZQkhV?oc=5)
-
-2026-12-14
-
-出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HY3daMW16OFgyYlN6cHJrS1BSWExHLVlmcjE1YWZ0VzhtRjNQRFlJbDByTjJoaG50ak9yNER0RWQ2TXVRdWNIaWItV0NiSTRZQkhV?oc=5)
 
 ---
 

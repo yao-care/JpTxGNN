@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Tofogliflozin に関する健康ニュース。予測適応症 8 件。"
 permalink: /news/tofogliflozin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Tofogliflozin 関連ニュース
@@ -59,6 +59,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [ケンオー・ドットコム](https://news.google.com/rss/articles/CBMiSkFVX3lxTE43VFZVdlRWaDJJTkRVRWEzZGQ0endvOFN5aGZrcy1DbEtrMEVoLTJhYi03T0ZFTG1FVE41M3FwTGN0ZW9qXy1adEpB?oc=5)
+
+---
+
+### [糖尿病で歯の組織が治りにくくなる理由に迫る](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwdDBUWkZxTnp1aTFYTWN1NlNyY18yRWxobDNYdWplT3lsSHVTSmh0bXRUVERVQ1NRalNSRGotVUowT0lTcW5MTlpqWmxQb3BhYjB4R19HVTNIZllRck9Zbl9B?oc=5)
+
+2026-12-16 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [秋田魁新報電子版](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwdDBUWkZxTnp1aTFYTWN1NlNyY18yRWxobDNYdWplT3lsSHVTSmh0bXRUVERVQ1NRalNSRGotVUowT0lTcW5MTlpqWmxQb3BhYjB4R19HVTNIZllRck9Zbl9B?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「2型糖尿病」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxOVkhuMl96LWVubXhrQXNtUTRLY3lzekRnblBSVDc0ckZLUVhSN2xrdGQ4cGRxZUhTOW41WFo2cTVKUnVwYkhXNU5FWkRHM0hqMWVZM3hpSGk1VmttNldUOXpyWHA5QTktQTBxVVYwc2gwS2JnZTFiX1NHN1BKV0FvX0hEVlFqblI5MWxSUkpR?oc=5)
-
----
-
-### [【最新研究】糖尿病の人が血圧を厳しく下げても「認知症」は減らず “脳の小さな傷み”と高血圧のリスクを医師が解説](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JaTNHQ3FaTzV5Ql8tazlYTkVyMHlXb1gwWlpKQTN1blhGTEJsdUtxbDVZQUJ2bTV0MGxSLVVYUGtZNXlZWUZhMWw1eVU3TjNzbXpiamZqRmJUaWdsNmc?oc=5)
-
-2026-11-28 <span class="news-indication-tag">認知症</span> <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JaTNHQ3FaTzV5Ql8tazlYTkVyMHlXb1gwWlpKQTN1blhGTEJsdUtxbDVZQUJ2bTV0MGxSLVVYUGtZNXlZWUZhMWw1eVU3TjNzbXpiamZqRmJUaWdsNmc?oc=5)
 
 ---
 

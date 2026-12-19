@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Cabergoline に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/cabergoline/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Cabergoline 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Cabergoline に関するニュースは？">
-<strong>Cabergoline</strong> には現在 <strong>24 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
+<strong>Cabergoline</strong> には現在 <strong>25 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/cabergoline/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（24 件）
+## 関連ニュース（25 件）
+
+### [テモゾロミドが適応追加 日本化薬、下垂体がんと難治性下垂体腺腫 | 日刊薬業 - 医薬品産業の総合情報サイト](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5sZUFLZks5NndiV01NTzlwSXBBSXVBRVh2Y3M1ckVnaVUxTDMzTUxBN2pRQnlseGdLbnNURzNZNDRtTzdNaHlLRA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">下垂体がん</span>
+
+<span class="news-basis">対応：「下垂体がん」→ 予測適応症「下垂体癌 (pituitary cancer)」（L5）</span>
+
+出典: [日刊薬業](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5sZUFLZks5NndiV01NTzlwSXBBSXVBRVh2Y3M1ckVnaVUxTDMzTUxBN2pRQnlseGdLbnNURzNZNDRtTzdNaHlLRA?oc=5)
+
+---
 
 ### [野菜やナッツをよく食べる人は緑内障が少ない？ - 大紀元 エポックタイムズ](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sUWRpdXRMdVZvY283NXA2NXprNnZ0dFBSTGpxbWRWV0xSenFXbFVidzZkVGlLblJkbk0xVVpWU1NzdGFIZFFBazZvd0VKR1hfTTRIaUU4UUhrc2p6Q0HSAV5BVV95cUxPbFFkaXV0THVWb2NvNzVwNjV6azZ2dHRQUkxqcW1kVldMUnpxV2xVYnc2ZFRpS25SZG5NMVVaVlNTc3RhSGRRQWs2b3dFSkdYX000SGlFOFFIa3NqekNB?oc=5)
 

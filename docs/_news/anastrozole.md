@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Anastrozole に関する健康ニュース。予測適応症 5 件。"
 permalink: /news/anastrozole/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Anastrozole 関連ニュース
@@ -38,6 +38,26 @@ last_modified_at: 2026-12-18
 </div>
 
 ## 関連ニュース（50 件）
+
+### [夜更かし、タピオカティーを飲むこと、夜にシャワーを浴びることなどの習慣は、白血病の原因になるのでしょうか？](https://news.google.com/rss/articles/CBMilwFBVV95cUxPNnBadTd3RUtfVDlfYzBicVktVGNVUjNTeGREbjVyajlqUWF3OTJlNEJwQi1iUzFZc3Jvc1ZybjI3R0pjcFQ2d3ZOY3pRZWdTQW5sVXlxbFZuaE1xWHRucVRraXJMRmNxLTVRaFBzc1dJU0RRaFNMME5MVndRS0J2VkQtdWw4Q2Z2M1FiWXRid0Ria3ZrcW5N?oc=5)
+
+2026-12-19 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 予測適応症「monocytic leukemia」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPNnBadTd3RUtfVDlfYzBicVktVGNVUjNTeGREbjVyajlqUWF3OTJlNEJwQi1iUzFZc3Jvc1ZybjI3R0pjcFQ2d3ZOY3pRZWdTQW5sVXlxbFZuaE1xWHRucVRraXJMRmNxLTVRaFBzc1dJU0RRaFNMME5MVndRS0J2VkQtdWw4Q2Z2M1FiWXRid0Ria3ZrcW5N?oc=5)
+
+---
+
+### [信大病院が小児疾患の新治療 高リスク神経芽腫 中部地方で２施設目](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aVm93b0lWWEI5MGdsWmxZUmcxLXRISXZnYmZsbVR4aEpZZVZWZU9mX1Excm9sNkVmU3hrZzQ0ZUNnU0hZUnpvenZ4eUE1MmVrZUtmVjN6R2ZJemtPTHg5QUY0bGo?oc=5)
+
+2026-12-18 <span class="news-indication-tag">神経芽腫</span>
+
+<span class="news-basis">対応：「神経芽腫」→ 予測適応症「神経芽腫 (neuroblastoma)」（L5）</span>
+
+出典: [市民タイムス](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aVm93b0lWWEI5MGdsWmxZUmcxLXRISXZnYmZsbVR4aEpZZVZWZU9mX1Excm9sNkVmU3hrZzQ0ZUNnU0hZUnpvenZ4eUE1MmVrZUtmVjN6R2ZJemtPTHg5QUY0bGo?oc=5)
+
+---
 
 ### [血液がんは急速に進行する可能性があるのに、なぜ発見が遅れることが多いのでしょうか？](https://news.google.com/rss/articles/CBMikgFBVV95cUxNNTVxTDJnWTJnOU0yYnZLOXlzbE5tOTQzRExPeDRPZ3FnYk9fQ2R4cjlWMmRoUDhKaWtaZzBGYTQ1SHRwaXc4eV9VbXZmOEZ5QldDSkdXcFpsUFZJamVJbmFULW4zdzdTU2tQTkJYM29NVlh6Z0xIVnBoY1JhdzJjXzBmZHRXZ2RPNXQ4LVB2R2Q3UQ?oc=5)
 
@@ -146,6 +166,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">対応：「白血病」→ 予測適応症「monocytic leukemia」（L5）</span>
 
 出典: [Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxPeWZVNXQtUVlNQmpNTkRteHVuZ1g0WkRFM0Y4MTdtd3Q4dXVZVWdKeDFBR3VyX1RHVDRaTVBHazRqTjViZlp4M1g4c0pnZ1pCeXlIcDFZVk9DekNfUmd1VndiNm9KamNxOHE0Ul9yLVZsc2x0cHdoVGF5VFp1Y3hmRNIBlAFBVV95cUxPUk44NU1rZjJXaDloeE9OME5LSHc2SllBSDdzMXdQSjk4XzF5U2hiaG1ObVdwd3dpemRfd1RuWjQyT0RvU2U4OUQwd2dtOUpkc0lDc1dpbll1ek4wZW5OZ1BSYk5ZcVVFcFpxZlFsb1JDcjhZWFltcmpNby1Ra2V3RGdMVF84elZsZUp0ZnBKc0lyRl9w?oc=5)
+
+---
+
+### [レビー小体型認知症研究の第一人者が「バリウム検査」を疑問視する理由　「胃がんの有無を調べるなら、より早く確実な胃カメラ検査を受けます」](https://news.google.com/rss/articles/CBMifEFVX3lxTE1QRHBNQ2RWVV9FTFlURUUxU3J1YzRmcmFhTFQ0TG1IMnR0NXdTOG04cmJXOWNOaTNuelBVNFNVdVE2VnlxQ3g0dThSM2pKcF9Mb3BSa0VDX25vSlR0c1dkRWtGUWhDUXJwN1RIQUppdzljTGlMOUotcVdpT0rSAYIBQVVfeXFMT0FaZ01rblNpWlZ3UmdFR0kzYU5BT0t5NkFWUFZmNTBTdVQ1ZzQzbTlfTEc0eC03S3cya1d5Wkd6anRWanA5a1hVYzJkNHloZzVGekpsNGFRQXVGTHNWcGgwMjFDc1pXVXpDUHBRdzFoRDZlZkJKMnVlR1VEUFNCODBHUQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">胃がん</span> <span class="news-indication-tag">乳がん</span> <span class="news-indication-tag">レビー小体型認知症</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE1QRHBNQ2RWVV9FTFlURUUxU3J1YzRmcmFhTFQ0TG1IMnR0NXdTOG04cmJXOWNOaTNuelBVNFNVdVE2VnlxQ3g0dThSM2pKcF9Mb3BSa0VDX25vSlR0c1dkRWtGUWhDUXJwN1RIQUppdzljTGlMOUotcVdpT0rSAYIBQVVfeXFMT0FaZ01rblNpWlZ3UmdFR0kzYU5BT0t5NkFWUFZmNTBTdVQ1ZzQzbTlfTEc0eC03S3cya1d5Wkd6anRWanA5a1hVYzJkNHloZzVGekpsNGFRQXVGTHNWcGgwMjFDc1pXVXpDUHBRdzFoRDZlZkJKMnVlR1VEUFNCODBHUQ?oc=5)
 
 ---
 
@@ -506,36 +536,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [Infoseek](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUMGR0OE8tUTdwQjRKblhqampLeWt0Z1lqcUY4ckRlTmt1WUxmRUNXZ1I1d3NPM3BEal9PSVNnbVhaekROa18xREhFYkh6ZE40cXJ3Q2ZTU1VyZ3VqSmlVWTNqc2Y?oc=5) · [日刊ゲンダイDIGITAL](https://news.google.com/rss/articles/CBMia0FVX3lxTE8yajhRTEE4MkNIdGx3Y0RVcllmN21PcHllTE15dXFJVHZnTnB3Z0czdWlkRDlKN200RlYwVVhkNlB6LW04NERERzRqeTN6X0hSVDdabVFmeWZiYmVMUzlnQXg3VkUtMWd3VVM4?oc=5)
-
----
-
-### [乳がん「切らない」選択肢に期待、針を刺し焼滅 手術痕目立たず、浜松医療センター](https://news.google.com/rss/articles/CBMiVEFVX3lxTE4ySUxVd0pzdGNqeGlSaE5PWWpXUmVGMW83VFdRaGJNekQ2RzdMdHZ2aTU0ZDV0R3hDdmV0b1FfZ2g1bFA5Rnl4Q3lxUzZ4a240WnU2aw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [中日新聞Web](https://news.google.com/rss/articles/CBMiVEFVX3lxTE4ySUxVd0pzdGNqeGlSaE5PWWpXUmVGMW83VFdRaGJNekQ2RzdMdHZ2aTU0ZDV0R3hDdmV0b1FfZ2g1bFA5Rnl4Q3lxUzZ4a240WnU2aw?oc=5) · [47NEWS](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB2ek40TlJPcDl0RXBKUjNGS2J3UV96WDl0ZVFVMkxEQ2F4OWFnWnRyODVoWWliRm1pbkl0TDFXNFYyUHdfZmZ4RWZNMA?oc=5)
-
----
-
-### [あす乳がんと卵巣がんを学ぶ公開講座](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JaC13NzlJTjRGTFdmRXN1UUIyOVBLQVBCWXdILW9KcW5ncjdQck5VM2ZURWZib19OczJnckZIX0FTUS1Wc2YxNFBjQjByTDBjcDF0T3BiVUNjUQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">乳がん</span> <span class="news-indication-tag">卵巣がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [北海道新聞デジタル](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JaC13NzlJTjRGTFdmRXN1UUIyOVBLQVBCWXdILW9KcW5ncjdQck5VM2ZURWZib19OczJnckZIX0FTUS1Wc2YxNFBjQjByTDBjcDF0T3BiVUNjUQ?oc=5)
-
----
-
-### [太田裕美さん死去、同い年で同じ乳がん経験者のアグネス・チャンが追悼 生前のやり取り明かす「『頑張ろうね！』と話し合って…」](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QazNGbGp3bGdkWEo2MmhiUGZEaFBuZjBxZWdBME8zeVJkcDRPOVdYcXJNbXRoeERxLUVuQnZvWVphMnZlWGQyYXU0ZGZOX3ZkUzlrR1lGby15WmRXT1E?oc=5)
-
-2026-12-11 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QazNGbGp3bGdkWEo2MmhiUGZEaFBuZjBxZWdBME8zeVJkcDRPOVdYcXJNbXRoeERxLUVuQnZvWVphMnZlWGQyYXU0ZGZOX3ZkUzlrR1lGby15WmRXT1E?oc=5)
 
 ---
 

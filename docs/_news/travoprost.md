@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Travoprost に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/travoprost/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Travoprost 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Travoprost に関するニュースは？">
-<strong>Travoprost</strong> には現在 <strong>33 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Travoprost</strong> には現在 <strong>34 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（33 件）
+## 関連ニュース（34 件）
+
+### [心血管疾患治療における進歩に関する科学会議。](https://news.google.com/rss/articles/CBMihgFBVV95cUxQbDNPLVlCcDVCZjFmclZrNkpWUk1BNjNXS1pBRmNmbTRNQzEzZkgyazlHazZjZWdZYkg0T0ZiekNEZ0JpbUc2NGk2TVpHRk41WHRDWVNvQ2Z2UlAtUnBzazhEcktsU05EZmZDcHRhaDRJRURJSkVwLW96QWJtWVQzV2labnNkdw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">血管疾患</span>
+
+<span class="news-basis">対応：「血管疾患」→ 予測適応症「血管疾患 (vascular disease)」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxQbDNPLVlCcDVCZjFmclZrNkpWUk1BNjNXS1pBRmNmbTRNQzEzZkgyazlHazZjZWdZYkg0T0ZiekNEZ0JpbUc2NGk2TVpHRk41WHRDWVNvQ2Z2UlAtUnBzazhEcktsU05EZmZDcHRhaDRJRURJSkVwLW96QWJtWVQzV2labnNkdw?oc=5)
+
+---
 
 ### [野菜やナッツをよく食べる人は緑内障が少ない？ - 大紀元 エポックタイムズ](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sUWRpdXRMdVZvY283NXA2NXprNnZ0dFBSTGpxbWRWV0xSenFXbFVidzZkVGlLblJkbk0xVVpWU1NzdGFIZFFBazZvd0VKR1hfTTRIaUU4UUhrc2p6Q0HSAV5BVV95cUxPbFFkaXV0THVWb2NvNzVwNjV6azZ2dHRQUkxqcW1kVldMUnpxV2xVYnc2ZFRpS25SZG5NMVVaVlNTc3RhSGRRQWs2b3dFSkdYX000SGlFOFFIa3NqekNB?oc=5)
 

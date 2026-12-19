@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "糖尿病 (diabetes mellitus) に関する健康ニュース。ニュース 50 件、関連医薬品 14 件。"
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # 糖尿病 (diabetes mellitus) 関連ニュース
@@ -58,6 +58,14 @@ last_modified_at: 2026-12-17
 2026-12-16
 
 出典: [ケンオー・ドットコム](https://news.google.com/rss/articles/CBMiSkFVX3lxTE43VFZVdlRWaDJJTkRVRWEzZGQ0endvOFN5aGZrcy1DbEtrMEVoLTJhYi03T0ZFTG1FVE41M3FwTGN0ZW9qXy1adEpB?oc=5)
+
+---
+
+### [糖尿病で歯の組織が治りにくくなる理由に迫る](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwdDBUWkZxTnp1aTFYTWN1NlNyY18yRWxobDNYdWplT3lsSHVTSmh0bXRUVERVQ1NRalNSRGotVUowT0lTcW5MTlpqWmxQb3BhYjB4R19HVTNIZllRck9Zbl9B?oc=5)
+
+2026-12-16
+
+出典: [秋田魁新報電子版](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwdDBUWkZxTnp1aTFYTWN1NlNyY18yRWxobDNYdWplT3lsSHVTSmh0bXRUVERVQ1NRalNSRGotVUowT0lTcW5MTlpqWmxQb3BhYjB4R19HVTNIZllRck9Zbl9B?oc=5)
 
 ---
 
@@ -434,14 +442,6 @@ last_modified_at: 2026-12-17
 2026-11-20
 
 出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMihgFBVV95cUxNN2prcUw2UWxfeHBqYWNsVFVYcmFyZVA0NTF0cGl3NzdWYnN2THdHU25pUURBSlRFWUVTaHE3VmtQVVdpRk5rU2pEb1c2NkFfUkhlbGYtQjNaSUNQZ2JFTnVJQjBCcmxVVkNBZXVvZHRyUHJqblU3dEJZNlBmZUlLTDJPdmo2Z9IBggFBVV95cUxORGhpWjBFQTFERFZiSHV4TlhvSk9UX0tDZGYtQTVrQ1hwZmpCU3RKRmR5cFNPQU8zNXhkVmxKZHQxbTJfVXprS0lSQ3ZhUXpvaXNzdEt2SWtWT0kxbVFyTC1iZ1pNdVNfdGtHU3AzRE5ITkc4ZVRnMjF2X3RFWmNyc1p3?oc=5)
-
----
-
-### [脳梗塞後SBP＜120試験「＜130否定の結果ではない」――国循・古賀氏コメント【時流◆AHA2026ピックアップ】](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FSlJDNVpYaEFWY2RDQXBpR0F0cTQtTmliSm9LNkkwdkxqUm9yY2pSVW9xS0RTZDNpeWFia2h4eEhWU180TVhlc3psX0lIQlFLSlE?oc=5)
-
-2026-11-19
-
-出典: [m3.com](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FSlJDNVpYaEFWY2RDQXBpR0F0cTQtTmliSm9LNkkwdkxqUm9yY2pSVW9xS0RTZDNpeWFia2h4eEhWU180TVhlc3psX0lIQlFLSlE?oc=5)
 
 ---
 

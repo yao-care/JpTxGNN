@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "パロキセチン錠２０ｍｇ「ＳＰＫＫ」 に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/paroxetine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-19
 ---
 
 # パロキセチン錠２０ｍｇ「ＳＰＫＫ」 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="パロキセチン錠２０ｍｇ「ＳＰＫＫ」 に関するニュースは？">
-<strong>パロキセチン錠２０ｍｇ「ＳＰＫＫ」</strong> には現在 <strong>21 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>パロキセチン錠２０ｍｇ「ＳＰＫＫ」</strong> には現在 <strong>23 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,57 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/paroxetine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（21 件）
+## 関連ニュース（23 件）
+
+### [画像58 / 71＞「鍵閉めたよね？」何度確認しても不安が消えない!?強迫性障害の原因は家庭環境に？どんな障害があっても「自身を大事に」作者の思い【インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTE1VcUZLLXpvbl9kY0lqVlJRa1J5QnZwTmZuZ2dITVlneTVaWnhpcHJtNmRucHk3b3g3TVdJeXNFejZlOXRUX0xxaUQ2V2xPYXFZREZvSTB2OHhCamYyZTViTFlyTThQTTVlbi1JWV93?oc=5)
+
+2026-12-17 <span class="news-indication-tag">強迫性障害</span>
+
+<span class="news-basis">対応：「強迫性障害」→ 既存の適応症</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1VcUZLLXpvbl9kY0lqVlJRa1J5QnZwTmZuZ2dITVlneTVaWnhpcHJtNmRucHk3b3g3TVdJeXNFejZlOXRUX0xxaUQ2V2xPYXFZREZvSTB2OHhCamYyZTViTFlyTThQTTVlbi1JWV93?oc=5)
+
+---
+
+### [イ・セヨン「強迫症、私を縛るもの多い…直そうと努力」](https://news.google.com/rss/articles/CBMihwFBVV95cUxPakRQSTVLVERvSmpfS1pTVXFXQ29lN2RaMjd5aDIteXJHakRXdnN4MEozQjVfNF85S196TkQwYmxfUEM1bkk0V1JPeUwtWDlTNzhpOFFoRXM4TktXbmtBanNKajJqRFkxazNITk80RE43NjNvWmR2VUFSVkE0YUFkaGhaaUVJUXc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">強迫症</span>
+
+<span class="news-basis">対応：「強迫症」→ 既存の適応症</span>
+
+出典: [조선일보](https://news.google.com/rss/articles/CBMihwFBVV95cUxPakRQSTVLVERvSmpfS1pTVXFXQ29lN2RaMjd5aDIteXJHakRXdnN4MEozQjVfNF85S196TkQwYmxfUEM1bkk0V1JPeUwtWDlTNzhpOFFoRXM4TktXbmtBanNKajJqRFkxazNITk80RE43NjNvWmR2VUFSVkE0YUFkaGhaaUVJUXc?oc=5)
+
+---
+
+### [＜画像142 / 209＞【SDGs漫画】「強迫性障害を発症した話」著：ゆめの](https://news.google.com/rss/articles/CBMibkFVX3lxTE5HSUp1VE9iRTl3NW14bThuUUxNX1NqNlZMOE9LUHlpcDFMOE1OdEVkUHFCS2R3LUMtUVptZzZ1eEU2WlFrc3BjeDE2cEM1M1A2TFFpOFphMnE4WEJIVGlLU3BrSFFNN0ZCd2xOa1BR?oc=5)
+
+2026-12-17 <span class="news-indication-tag">強迫性障害</span>
+
+<span class="news-basis">対応：「強迫性障害」→ 既存の適応症</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5HSUp1VE9iRTl3NW14bThuUUxNX1NqNlZMOE9LUHlpcDFMOE1OdEVkUHFCS2R3LUMtUVptZzZ1eEU2WlFrc3BjeDE2cEM1M1A2TFFpOFphMnE4WEJIVGlLU3BrSFFNN0ZCd2xOa1BR?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBtU3ZOaGpwWEtSRlhiQllyOHlkdmpCR3JYb09UTm5oaWdJQWMwdjFTWnFVaTZSX19Bc1NrcmJUaW12b0JzeFpNaVRLVWcwU3hDWDBHYWIydjk2czBqV3FGMUVzN0VUVHQtci1Jb3B3?oc=5)
+
+---
+
+### [画像1 / 71＞「鍵閉めたよね？」何度確認しても不安が消えない!?強迫性障害の原因は家庭環境に？どんな障害があっても「自身を大事に」作者の思い【インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTFA5a2dhQzRrc25vOVVnR0NJRTY5cEtiWDBvREJiQ180VW5sTGpsSTE4b3VNd0xYMU91QTJQTWVfT3lVV1JtM0swcHpRWEs3ckpWak1UMEhuTjZSc1pveUgwSjhBLUR1UU01SUdoQm1B?oc=5)
+
+2026-12-15 <span class="news-indication-tag">強迫性障害</span>
+
+<span class="news-basis">対応：「強迫性障害」→ 既存の適応症</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFA5a2dhQzRrc25vOVVnR0NJRTY5cEtiWDBvREJiQ180VW5sTGpsSTE4b3VNd0xYMU91QTJQTWVfT3lVV1JtM0swcHpRWEs3ckpWak1UMEhuTjZSc1pveUgwSjhBLUR1UU01SUdoQm1B?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBqS25wNzI1aWtOMWF5a1RiYTNlczc5NEVLVHdiOGxveDBhWGxrOXRZVHYyb25GREVVb2x3X2FMRzU2ZEtHUUw1djFfR2psWWptRHJycnNodzc5SU8wN3JBZ1JUaXBGVGNPQVg5R2tn?oc=5)
+
+---
+
+### [強迫性障害でいつも手袋を着けている少年。心を開いた看護師との別れの日、「最後にしてほしいこと」とは？／ナース漫画](https://news.google.com/rss/articles/CBMiVkFVX3lxTE94cGM0LXFkbzE2Y0FIOVF3WFpkdUE0Y1p0MnlmSmtxQ29MTUFib21RUHlCOUR4VHBSQnJBWkp3M2l2NFVvTkdjNlo1V0ZvazZVM1lKRWFB0gFbQVVfeXFMTW1wXzJEam9lYzY2WjUyemlnUHJWMFE1c0VYQXJoNU5WV09kNVJYeTZOaHFCcVZlb1pLRmZ6MEs1S1U5c2l1UXlwaE9ZQXF1UGZtNkpkYVlscXdBaw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">強迫性障害</span>
+
+<span class="news-basis">対応：「強迫性障害」→ 既存の適応症</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMiVkFVX3lxTE94cGM0LXFkbzE2Y0FIOVF3WFpkdUE0Y1p0MnlmSmtxQ29MTUFib21RUHlCOUR4VHBSQnJBWkp3M2l2NFVvTkdjNlo1V0ZvazZVM1lKRWFB0gFbQVVfeXFMTW1wXzJEam9lYzY2WjUyemlnUHJWMFE1c0VYQXJoNU5WV09kNVJYeTZOaHFCcVZlb1pLRmZ6MEs1S1U5c2l1UXlwaE9ZQXF1UGZtNkpkYVlscXdBaw?oc=5)
+
+---
 
 ### [精神科外来患者研究「PRADO Study」の研究成果が国際学術誌に掲載 全般不安症（GAD）患者、生活に重い負担がありながら十分に診断されていない可能性 - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTFBzeWtIRkRJSUFiTHUxRk1hd1hnTFlWamEycGstSVNfOVMzVDBLZjhIOHFIbmlyYVNqeC1VcWFwUy10UlhvT2VTQk12dUc2NUNhb3FSX2RSSVF1c0NkNXh2akxLSnY5US0yV0E?oc=5)
 
@@ -122,36 +172,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
 
 出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/7701c5b6ab93dd476eead34e664832b741a34b67?source=rss) · [オトナンサー](https://news.google.com/rss/articles/CBMiSkFVX3lxTE81YTdFbjlpRTE3Q2ozUnZCbGJaTUowemNVN1hPaFBkdU9OUFNNSDNSMWJGTG9mU2cwNFV4TThQTFl3QkxRWTZleFdB?oc=5)
-
----
-
-### [＜画像91 / 209＞【SDGs漫画】「強迫性障害を発症した話」著：ゆめの](https://news.google.com/rss/articles/CBMibkFVX3lxTFBtU3ZOaGpwWEtSRlhiQllyOHlkdmpCR3JYb09UTm5oaWdJQWMwdjFTWnFVaTZSX19Bc1NrcmJUaW12b0JzeFpNaVRLVWcwU3hDWDBHYWIydjk2czBqV3FGMUVzN0VUVHQtci1Jb3B3?oc=5)
-
-2026-12-05 <span class="news-indication-tag">強迫性障害</span>
-
-<span class="news-basis">対応：「強迫性障害」→ 既存の適応症</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBtU3ZOaGpwWEtSRlhiQllyOHlkdmpCR3JYb09UTm5oaWdJQWMwdjFTWnFVaTZSX19Bc1NrcmJUaW12b0JzeFpNaVRLVWcwU3hDWDBHYWIydjk2czBqV3FGMUVzN0VUVHQtci1Jb3B3?oc=5)
-
----
-
-### [画像1 / 71＞「鍵閉めたよね？」何度確認しても不安が消えない!?強迫性障害の原因は家庭環境に？どんな障害があっても「自身を大事に」作者の思い【インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTFA5a2dhQzRrc25vOVVnR0NJRTY5cEtiWDBvREJiQ180VW5sTGpsSTE4b3VNd0xYMU91QTJQTWVfT3lVV1JtM0swcHpRWEs3ckpWak1UMEhuTjZSc1pveUgwSjhBLUR1UU01SUdoQm1B?oc=5)
-
-2026-12-04 <span class="news-indication-tag">強迫性障害</span>
-
-<span class="news-basis">対応：「強迫性障害」→ 既存の適応症</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFA5a2dhQzRrc25vOVVnR0NJRTY5cEtiWDBvREJiQ180VW5sTGpsSTE4b3VNd0xYMU91QTJQTWVfT3lVV1JtM0swcHpRWEs3ckpWak1UMEhuTjZSc1pveUgwSjhBLUR1UU01SUdoQm1B?oc=5)
-
----
-
-### [画像7 / 71＞「鍵閉めたよね？」何度確認しても不安が消えない!?強迫性障害の原因は家庭環境に？どんな障害があっても「自身を大事に」作者の思い【インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTFBqS25wNzI1aWtOMWF5a1RiYTNlczc5NEVLVHdiOGxveDBhWGxrOXRZVHYyb25GREVVb2x3X2FMRzU2ZEtHUUw1djFfR2psWWptRHJycnNodzc5SU8wN3JBZ1JUaXBGVGNPQVg5R2tn?oc=5)
-
-2026-12-02 <span class="news-indication-tag">強迫性障害</span>
-
-<span class="news-basis">対応：「強迫性障害」→ 既存の適応症</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBqS25wNzI1aWtOMWF5a1RiYTNlczc5NEVLVHdiOGxveDBhWGxrOXRZVHYyb25GREVVb2x3X2FMRzU2ZEtHUUw1djFfR2psWWptRHJycnNodzc5SU8wN3JBZ1JUaXBGVGNPQVg5R2tn?oc=5)
 
 ---
 

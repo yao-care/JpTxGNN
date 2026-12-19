@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "感冒 (common cold) 関連ニュース"
+title: "風邪 (common cold) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "感冒 (common cold) に関する健康ニュース。ニュース 50 件、関連医薬品 3 件。"
+description: "風邪 (common cold) に関する健康ニュース。ニュース 50 件、関連医薬品 3 件。"
 permalink: /news/common-cold/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
-# 感冒 (common cold) 関連ニュース
+# 風邪 (common cold) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="感冒 (common cold) に関するニュースは？">
-<strong>感冒 (common cold)</strong> には現在 <strong>50 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<p class="key-answer" data-question="風邪 (common cold) に関するニュースは？">
+<strong>風邪 (common cold)</strong> には現在 <strong>50 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「感冒」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「風邪」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -41,11 +41,27 @@ last_modified_at: 2026-12-18
 
 ## 関連ニュース（50 件）
 
+### [その発熱、本当にただの風邪？ 国内で再流行の「エムポックス（サル痘）」、症状・潜伏期間・感染経路 - All About（オールアバウト）](https://news.google.com/rss/articles/CBMizgFBVV95cUxPUDF6TWxHUHNkRDRIZWRjZ21LZlBlb1BmYWkyRzVFbVg3M05RU3hHYk91ay01dEVRU0w0SkxUNVdUMDRtSXFaTG1HeFg1UEgyUmp3RU45X0oxVi1uVGcwZE4wUmZqdFJjeEVJUDJua3ZIX0dTdHlGNHBDT1JfX1FLWnhNYTZPQTAwREtla0VYNUhyRHUwUXZUUXNiUEdRM0lhMEhvcDlTMUw3bjF6Rm94U2RNTTBTUkF2anFtQjhzbFZ3UjdxQTBsVUhfZjkxZw?oc=5)
+
+2026-12-18
+
+出典: [All About（オールアバウト）](https://news.google.com/rss/articles/CBMizgFBVV95cUxPUDF6TWxHUHNkRDRIZWRjZ21LZlBlb1BmYWkyRzVFbVg3M05RU3hHYk91ay01dEVRU0w0SkxUNVdUMDRtSXFaTG1HeFg1UEgyUmp3RU45X0oxVi1uVGcwZE4wUmZqdFJjeEVJUDJua3ZIX0dTdHlGNHBDT1JfX1FLWnhNYTZPQTAwREtla0VYNUhyRHUwUXZUUXNiUEdRM0lhMEhvcDlTMUw3bjF6Rm94U2RNTTBTUkF2anFtQjhzbFZ3UjdxQTBsVUhfZjkxZw?oc=5)
+
+---
+
 ### [｢早めに飲んだら早く治った｣は医学的にありえない…現役医師が明かす"市販の総合かぜ薬"の不都合な真実(プレジデントオンライン)](https://news.yahoo.co.jp/articles/06d6be841f9ba4d78c0199e1537921402d894b61?source=rss)
 
 2026-12-18
 
 出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/06d6be841f9ba4d78c0199e1537921402d894b61?source=rss)
+
+---
+
+### [｢早めに飲んだら早く治った｣は医学的にありえない…現役医師が明かす"市販の総合かぜ薬"の不都合な真実](https://news.google.com/rss/articles/CBMif0FVX3lxTFBiZ3M1akhSSjV1WVVuVEtjOFdBdE5iTjJWUnJ6YWFXcVJpd1ZENkI3cmg0eXpkMEx4U1BjZVo1bVA1N3NDY2Y0Yko0SHhROXhYdEZIdW1nRFBvLWVRVkc3WlZKRUJCQkJ1WU1mS29IWWZScWptVlJXMUhGN1o1eVU?oc=5)
+
+2026-12-18
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBiZ3M1akhSSjV1WVVuVEtjOFdBdE5iTjJWUnJ6YWFXcVJpd1ZENkI3cmg0eXpkMEx4U1BjZVo1bVA1N3NDY2Y0Yko0SHhROXhYdEZIdW1nRFBvLWVRVkc3WlZKRUJCQkJ1WU1mS29IWWZScWptVlJXMUhGN1o1eVU?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0tTThBd3J3ZEc2akhyV1libVdKeTF4ZGZYQUc2eTllbnBXT3BJblNEbXJGR1JTMVFKOVRGYS1lT1huamwyeVcyZ2FQWl9oUWxIbnNkU0dYRzcxMjVES0JZ?oc=5)
 
 ---
 
@@ -422,22 +438,6 @@ last_modified_at: 2026-12-18
 2026-12-06
 
 出典: [Yahoo!ファイナンス](https://news.google.com/rss/articles/CBMihwFBVV95cUxQcHB4ZXEtV2cxMlFnanAyS2s4WUQ0ai1DNDViOEFPeGwwN2JOOW1oWElzTTVXcXBVX09OdHFPUDJ5TG1CU3FvcXhaQ1drcXluMWk4MkJFSXYyYkN0cXNIQlVmYXZXLW9PUWY5a3dEZVhZTGZsZjRZY2Vla3RxOXNXME9rTGJrMk0?oc=5)
-
----
-
-### [だから精神科を受診する人が増えた…2000年代に製薬企業が仕掛けた｢鬱は心の風邪｣キャンペーンの功罪 - PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5oc0FCenpZT0psR29zY2VFdFgxeGhPdEQ3dUw1LTZQSUpiUlVwMkVaeHN0cm1fOTdqRDI4WWJYR2pBcEowOTl4cWVMVVRZcTdwQnlEYXBMSGE?oc=5)
-
-2026-12-06
-
-出典: [PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5oc0FCenpZT0psR29zY2VFdFgxeGhPdEQ3dUw1LTZQSUpiUlVwMkVaeHN0cm1fOTdqRDI4WWJYR2pBcEowOTl4cWVMVVRZcTdwQnlEYXBMSGE?oc=5)
-
----
-
-### [インフルエンザに感染したくない人は食べるべし！医師が薦める免疫ケア食材5選（＠ＤＩＭＥ）](https://news.google.com/rss/articles/CBMif0FVX3lxTFBHM0FoNDRqblVPbVkxd3ZXUDNlQ1VWb0k0WWpSX214Q3YtdkRzck55bXdLdk8wQjUxRGRXQnl1Tk4xcTI5SkxUOXJCTzdMcWQ3eVZMclh3LXRrWF9pTGNuNnhlR2NxNksyS1NWM08tbmlCY1NtOGdSd0ZzbUxWSG8?oc=5)
-
-2026-12-05
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBHM0FoNDRqblVPbVkxd3ZXUDNlQ1VWb0k0WWpSX214Q3YtdkRzck55bXdLdk8wQjUxRGRXQnl1Tk4xcTI5SkxUOXJCTzdMcWQ3eVZMclh3LXRrWF9pTGNuNnhlR2NxNksyS1NWM08tbmlCY1NtOGdSd0ZzbUxWSG8?oc=5)
 
 ---
 

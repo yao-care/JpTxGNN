@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "サインバルタカプセル３０ｍｇ（選） に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/duloxetine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # サインバルタカプセル３０ｍｇ（選） 関連ニュース
@@ -44,6 +44,16 @@ last_modified_at: 2026-12-18
 
 ## 関連ニュース（50 件）
 
+### [画像58 / 71＞「鍵閉めたよね？」何度確認しても不安が消えない!?強迫性障害の原因は家庭環境に？どんな障害があっても「自身を大事に」作者の思い【インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTE1VcUZLLXpvbl9kY0lqVlJRa1J5QnZwTmZuZ2dITVlneTVaWnhpcHJtNmRucHk3b3g3TVdJeXNFejZlOXRUX0xxaUQ2V2xPYXFZREZvSTB2OHhCamYyZTViTFlyTThQTTVlbi1JWV93?oc=5)
+
+2026-12-17 <span class="news-indication-tag">強迫性障害</span>
+
+<span class="news-basis">対応：「強迫性障害」→ 予測適応症「obsessive-compulsive disorder」（L5）</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1VcUZLLXpvbl9kY0lqVlJRa1J5QnZwTmZuZ2dITVlneTVaWnhpcHJtNmRucHk3b3g3TVdJeXNFejZlOXRUX0xxaUQ2V2xPYXFZREZvSTB2OHhCamYyZTViTFlyTThQTTVlbi1JWV93?oc=5)
+
+---
+
 ### [座りがちな生活習慣と肥満および糖尿病のリスク。](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSFY3N3RiTWxsQ0FuUVFxMF9nVUZqVXpsem50ZTk1aGJPZFFFeFktZzR6MUNnb0d4TWxhaklHSDN2d0VTX2RLNG5yME5TMExzNy1Qa1UzZlBYLV9EdGxSeVdkbUZjemxNdGs2M0FYM2pWTVc0a3BOVnp0d0JxWURCNFE0OEJMZFFZ?oc=5)
 
 2026-12-17 <span class="news-indication-tag">糖尿病</span>
@@ -54,6 +64,26 @@ last_modified_at: 2026-12-18
 
 ---
 
+### [イ・セヨン「強迫症、私を縛るもの多い…直そうと努力」](https://news.google.com/rss/articles/CBMihwFBVV95cUxPakRQSTVLVERvSmpfS1pTVXFXQ29lN2RaMjd5aDIteXJHakRXdnN4MEozQjVfNF85S196TkQwYmxfUEM1bkk0V1JPeUwtWDlTNzhpOFFoRXM4TktXbmtBanNKajJqRFkxazNITk80RE43NjNvWmR2VUFSVkE0YUFkaGhaaUVJUXc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">強迫症</span>
+
+<span class="news-basis">対応：「強迫症」→ 予測適応症「obsessive-compulsive disorder」（L5）</span>
+
+出典: [조선일보](https://news.google.com/rss/articles/CBMihwFBVV95cUxPakRQSTVLVERvSmpfS1pTVXFXQ29lN2RaMjd5aDIteXJHakRXdnN4MEozQjVfNF85S196TkQwYmxfUEM1bkk0V1JPeUwtWDlTNzhpOFFoRXM4TktXbmtBanNKajJqRFkxazNITk80RE43NjNvWmR2VUFSVkE0YUFkaGhaaUVJUXc?oc=5)
+
+---
+
+### [＜画像142 / 209＞【SDGs漫画】「強迫性障害を発症した話」著：ゆめの](https://news.google.com/rss/articles/CBMibkFVX3lxTE5HSUp1VE9iRTl3NW14bThuUUxNX1NqNlZMOE9LUHlpcDFMOE1OdEVkUHFCS2R3LUMtUVptZzZ1eEU2WlFrc3BjeDE2cEM1M1A2TFFpOFphMnE4WEJIVGlLU3BrSFFNN0ZCd2xOa1BR?oc=5)
+
+2026-12-17 <span class="news-indication-tag">強迫性障害</span>
+
+<span class="news-basis">対応：「強迫性障害」→ 予測適応症「obsessive-compulsive disorder」（L5）</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5HSUp1VE9iRTl3NW14bThuUUxNX1NqNlZMOE9LUHlpcDFMOE1OdEVkUHFCS2R3LUMtUVptZzZ1eEU2WlFrc3BjeDE2cEM1M1A2TFFpOFphMnE4WEJIVGlLU3BrSFFNN0ZCd2xOa1BR?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBtU3ZOaGpwWEtSRlhiQllyOHlkdmpCR3JYb09UTm5oaWdJQWMwdjFTWnFVaTZSX19Bc1NrcmJUaW12b0JzeFpNaVRLVWcwU3hDWDBHYWIydjk2czBqV3FGMUVzN0VUVHQtci1Jb3B3?oc=5)
+
+---
+
 ### [糖尿病で歯の組織が治りにくいのはなぜ？ 高血糖で硬い組織をつくる力が低下 新潟大が細胞実験で確認](https://news.google.com/rss/articles/CBMiSkFVX3lxTE43VFZVdlRWaDJJTkRVRWEzZGQ0endvOFN5aGZrcy1DbEtrMEVoLTJhYi03T0ZFTG1FVE41M3FwTGN0ZW9qXy1adEpB?oc=5)
 
 2026-12-16 <span class="news-indication-tag">糖尿病</span>
@@ -61,6 +91,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [ケンオー・ドットコム](https://news.google.com/rss/articles/CBMiSkFVX3lxTE43VFZVdlRWaDJJTkRVRWEzZGQ0endvOFN5aGZrcy1DbEtrMEVoLTJhYi03T0ZFTG1FVE41M3FwTGN0ZW9qXy1adEpB?oc=5)
+
+---
+
+### [糖尿病で歯の組織が治りにくくなる理由に迫る](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwdDBUWkZxTnp1aTFYTWN1NlNyY18yRWxobDNYdWplT3lsSHVTSmh0bXRUVERVQ1NRalNSRGotVUowT0lTcW5MTlpqWmxQb3BhYjB4R19HVTNIZllRck9Zbl9B?oc=5)
+
+2026-12-16 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [秋田魁新報電子版](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwdDBUWkZxTnp1aTFYTWN1NlNyY18yRWxobDNYdWplT3lsSHVTSmh0bXRUVERVQ1NRalNSRGotVUowT0lTcW5MTlpqWmxQb3BhYjB4R19HVTNIZllRck9Zbl9B?oc=5)
 
 ---
 
@@ -84,6 +124,16 @@ last_modified_at: 2026-12-18
 
 ---
 
+### [画像1 / 71＞「鍵閉めたよね？」何度確認しても不安が消えない!?強迫性障害の原因は家庭環境に？どんな障害があっても「自身を大事に」作者の思い【インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTFA5a2dhQzRrc25vOVVnR0NJRTY5cEtiWDBvREJiQ180VW5sTGpsSTE4b3VNd0xYMU91QTJQTWVfT3lVV1JtM0swcHpRWEs3ckpWak1UMEhuTjZSc1pveUgwSjhBLUR1UU01SUdoQm1B?oc=5)
+
+2026-12-15 <span class="news-indication-tag">強迫性障害</span>
+
+<span class="news-basis">対応：「強迫性障害」→ 予測適応症「obsessive-compulsive disorder」（L5）</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFA5a2dhQzRrc25vOVVnR0NJRTY5cEtiWDBvREJiQ180VW5sTGpsSTE4b3VNd0xYMU91QTJQTWVfT3lVV1JtM0swcHpRWEs3ckpWak1UMEhuTjZSc1pveUgwSjhBLUR1UU01SUdoQm1B?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBqS25wNzI1aWtOMWF5a1RiYTNlczc5NEVLVHdiOGxveDBhWGxrOXRZVHYyb25GREVVb2x3X2FMRzU2ZEtHUUw1djFfR2psWWptRHJycnNodzc5SU8wN3JBZ1JUaXBGVGNPQVg5R2tn?oc=5)
+
+---
+
 ### [米国糖尿病学会、糖尿病診療ガイドライン「Standards of Care in Diabetes—2027」を発表](https://news.google.com/rss/articles/CBMia0FVX3lxTE40RnlLQXJHZWdMQ0lzb2FLWjNYeXBFT2V5bl9mQ2hkak1GTFYydkdXZWNlTzdmWGFyQVo2Y0RjbDcwVkMtWWZKd2JvVnlMUDZubHViaVFreUhRYWxkdXhTTGdQV0dXTzhHTWRN?oc=5)
 
 2026-12-15 <span class="news-indication-tag">糖尿病</span>
@@ -101,6 +151,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [マネーポストWEB](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9mT2dLTGpOeU83TTdYbE9DQWZDSFlCWEc1SFVkd1BsNFE3bGUwTmtuLVJOQkdJdlAwWlZFUjg4SVFCbVRmLWow?oc=5)
+
+---
+
+### [強迫性障害でいつも手袋を着けている少年。心を開いた看護師との別れの日、「最後にしてほしいこと」とは？／ナース漫画](https://news.google.com/rss/articles/CBMiVkFVX3lxTE94cGM0LXFkbzE2Y0FIOVF3WFpkdUE0Y1p0MnlmSmtxQ29MTUFib21RUHlCOUR4VHBSQnJBWkp3M2l2NFVvTkdjNlo1V0ZvazZVM1lKRWFB0gFbQVVfeXFMTW1wXzJEam9lYzY2WjUyemlnUHJWMFE1c0VYQXJoNU5WV09kNVJYeTZOaHFCcVZlb1pLRmZ6MEs1S1U5c2l1UXlwaE9ZQXF1UGZtNkpkYVlscXdBaw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">強迫性障害</span>
+
+<span class="news-basis">対応：「強迫性障害」→ 予測適応症「obsessive-compulsive disorder」（L5）</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMiVkFVX3lxTE94cGM0LXFkbzE2Y0FIOVF3WFpkdUE0Y1p0MnlmSmtxQ29MTUFib21RUHlCOUR4VHBSQnJBWkp3M2l2NFVvTkdjNlo1V0ZvazZVM1lKRWFB0gFbQVVfeXFMTW1wXzJEam9lYzY2WjUyemlnUHJWMFE1c0VYQXJoNU5WV09kNVJYeTZOaHFCcVZlb1pLRmZ6MEs1S1U5c2l1UXlwaE9ZQXF1UGZtNkpkYVlscXdBaw?oc=5)
 
 ---
 
@@ -481,66 +541,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">対応：「変形性関節症」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxOd1JOM3JnR1JjNDdjUHh1OENhT3dzYTdTb1phZmVtRW82MFZTbTk5OGhCaUVhdm9xM1V6TFdxOXBiUE12a1V5Q0dERXdFcURra05teGVKWlNVMmFDcWdlVmlzLVA4X0ZnU3FGZFdTWUQwNzJTaFZwUWpFMzhNcXZPTDFOUU9FRjRiQ01KY3o2c0x2bFp4b2NnaUZnNEtSTHpvZ2c?oc=5)
-
----
-
-### [音声によるうつ病スクリーニング、質問票次第で性能が変わる？ - The Medical AI Times](https://news.google.com/rss/articles/CBMiUEFVX3lxTE51dldaNWswSmlmUkJlSmZRWDYydXQ5U1k0VnRnYUhYRmQ5VG93Nm9yektLNjFMYjZqUzM4dHEyYnFUcEllN0lvTU5JaE94SVhP?oc=5)
-
-2026-12-07 <span class="news-indication-tag">うつ病</span>
-
-<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
-
-出典: [The Medical AI Times](https://news.google.com/rss/articles/CBMiUEFVX3lxTE51dldaNWswSmlmUkJlSmZRWDYydXQ5U1k0VnRnYUhYRmQ5VG93Nm9yektLNjFMYjZqUzM4dHEyYnFUcEllN0lvTU5JaE94SVhP?oc=5)
-
----
-
-### [乳製品の摂取量が多い人は変形性膝関節症の発症リスクが低い可能性：話題の論文 拾い読み！：日経Gooday（グッデイ）](https://news.google.com/rss/articles/CBMijAFBVV95cUxPZlVQcjBEb2l3UnJkWU1zNmUtbW40MEpYbzV5Y2I2YnNwZmlCUkQ2azRXTk1uVjdHVlRlUTV6S191N0ZGWE5yV2UzY0VYY2RQb1c1SlhBckY5T3dnalNiRmx5NThndnN3c2VoUHkxVk51YUFfVVZwM0tiOWVTSmplYkJHNmZVREhCdHdoSA?oc=5)
-
-2026-12-06 <span class="news-indication-tag">変形性膝関節症</span>
-
-<span class="news-basis">対応：「変形性膝関節症」→ 既存の適応症</span>
-
-出典: [日経Gooday](https://news.google.com/rss/articles/CBMijAFBVV95cUxPZlVQcjBEb2l3UnJkWU1zNmUtbW40MEpYbzV5Y2I2YnNwZmlCUkQ2azRXTk1uVjdHVlRlUTV6S191N0ZGWE5yV2UzY0VYY2RQb1c1SlhBckY5T3dnalNiRmx5NThndnN3c2VoUHkxVk51YUFfVVZwM0tiOWVTSmplYkJHNmZVREhCdHdoSA?oc=5)
-
----
-
-### [35歳の男性が、多くの人が見過ごしがちな症状から、糖尿病の合併症を発症していることに気づいた。](https://news.google.com/rss/articles/CBMirwFBVV95cUxQdGk5NUw3UDYzcGNoUzJDRElqQnAwcFlXSFNEcXF1LVh3VEZIeXJSM2pVNHNxZndDMkVNT3RMekwzMUN4RGsxcGRzZU9LWHBsTmx5RjhSNnU2ZEVBRU1EaUM1a19hVWJLcmJtZzRKZHlZM0x2dGpsWF9iazdUb1hONWkxQXh2cEpCaU13SGZiMk5iT2lRSlZUUy1UTnJnRnd3N1NUSzlMT2hwa1F0YVJN?oc=5)
-
-2026-12-06 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxQdGk5NUw3UDYzcGNoUzJDRElqQnAwcFlXSFNEcXF1LVh3VEZIeXJSM2pVNHNxZndDMkVNT3RMekwzMUN4RGsxcGRzZU9LWHBsTmx5RjhSNnU2ZEVBRU1EaUM1a19hVWJLcmJtZzRKZHlZM0x2dGpsWF9iazdUb1hONWkxQXh2cEpCaU13SGZiMk5iT2lRSlZUUy1UTnJnRnd3N1NUSzlMT2hwa1F0YVJN?oc=5)
-
----
-
-### [「発達障害」なのにうつ病と診断…大人になって二次障害を招く“重ね着症候群”の恐ろしさとは(オトナンサー)](https://news.yahoo.co.jp/articles/7701c5b6ab93dd476eead34e664832b741a34b67?source=rss)
-
-2026-12-05 <span class="news-indication-tag">うつ病</span>
-
-<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/7701c5b6ab93dd476eead34e664832b741a34b67?source=rss) · [オトナンサー](https://news.google.com/rss/articles/CBMiSkFVX3lxTE81YTdFbjlpRTE3Q2ozUnZCbGJaTUowemNVN1hPaFBkdU9OUFNNSDNSMWJGTG9mU2cwNFV4TThQTFl3QkxRWTZleFdB?oc=5)
-
----
-
-### [＜画像91 / 209＞【SDGs漫画】「強迫性障害を発症した話」著：ゆめの](https://news.google.com/rss/articles/CBMibkFVX3lxTFBtU3ZOaGpwWEtSRlhiQllyOHlkdmpCR3JYb09UTm5oaWdJQWMwdjFTWnFVaTZSX19Bc1NrcmJUaW12b0JzeFpNaVRLVWcwU3hDWDBHYWIydjk2czBqV3FGMUVzN0VUVHQtci1Jb3B3?oc=5)
-
-2026-12-05 <span class="news-indication-tag">強迫性障害</span>
-
-<span class="news-basis">対応：「強迫性障害」→ 予測適応症「obsessive-compulsive disorder」（L5）</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBtU3ZOaGpwWEtSRlhiQllyOHlkdmpCR3JYb09UTm5oaWdJQWMwdjFTWnFVaTZSX19Bc1NrcmJUaW12b0JzeFpNaVRLVWcwU3hDWDBHYWIydjk2czBqV3FGMUVzN0VUVHQtci1Jb3B3?oc=5)
-
----
-
-### [《なぜ女性の変形性膝関節症は男性の4倍も多いのか？》年齢とともに増えるひざ・肩・腰の痛みを防ぐ「発酵乳製品」習慣のすすめ](https://news.google.com/rss/articles/CBMidkFVX3lxTE5oMUNBUzBaQ3Z5R1ltUWlwYk9jSXU2V2poTC0taTVSUkxZaDZhbnAyMHhpcjQ0T2JEYUlPOUxQSlhmV285RGY0bW5zUkw5UkNTcWN0dXBXVjhGbGcydjZtUzZnT0RrNmVfQ2tTb3B2Zy1WN3hIVVHSAXJBVV95cUxNbWVyclZoeW1OOTVVc2FBVC1rVVFmWGZKZ1FUT3lkNV9mUjBaeWZGbVZfck8zSWJ4QXdTcDR0Y2pLR0NwQTl0cmgwd1BiNHREMVg5Y0pyTmpDMkZWeTJNM21COTFna0dNdjBlVVZFbUV6Qmc?oc=5)
-
-2026-12-05 <span class="news-indication-tag">変形性膝関節症</span>
-
-<span class="news-basis">対応：「変形性膝関節症」→ 既存の適応症</span>
-
-出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMidkFVX3lxTE5oMUNBUzBaQ3Z5R1ltUWlwYk9jSXU2V2poTC0taTVSUkxZaDZhbnAyMHhpcjQ0T2JEYUlPOUxQSlhmV285RGY0bW5zUkw5UkNTcWN0dXBXVjhGbGcydjZtUzZnT0RrNmVfQ2tTb3B2Zy1WN3hIVVHSAXJBVV95cUxNbWVyclZoeW1OOTVVc2FBVC1rVVFmWGZKZ1FUT3lkNV9mUjBaeWZGbVZfck8zSWJ4QXdTcDR0Y2pLR0NwQTl0cmgwd1BiNHREMVg5Y0pyTmpDMkZWeTJNM21COTFna0dNdjBlVVZFbUV6Qmc?oc=5) · [女性セブンプラス](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBieHVZQmVvYWE5ZmM1ODdYS0JCa04yMXZYdjluM09ycWh6NDF6RjVaSzZjd0RkMzBxMTNRQ2dodmhzYTVLWktQMkdGaVpOOUE?oc=5)
 
 ---
 

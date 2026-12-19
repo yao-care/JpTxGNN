@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ユニコン錠１００　１００ｍｇ（選） に関する健康ニュース。予測適応症 6 件。"
 permalink: /news/theophylline/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # ユニコン錠１００　１００ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="ユニコン錠１００　１００ｍｇ（選） に関するニュースは？">
-<strong>ユニコン錠１００　１００ｍｇ（選）</strong> には現在 <strong>16 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
+<strong>ユニコン錠１００　１００ｍｇ（選）</strong> には現在 <strong>17 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（16 件）
+## 関連ニュース（17 件）
+
+### [慢性肺疾患患者の治療効果を高め、医療費を削減する。](https://news.google.com/rss/articles/CBMinwFBVV95cUxNRHlKRXRWN3hsMHpDWElVZkNNMkVNVnlSenczR2k3TFhXWl9IVWx6YTFUVXhPd1pZVXB2OEx6Ykx5LUhIeTdzZlBtbFhsZmJRb1ZHUkg0SVN1MjlQVWY4ckNNUklmMVY2WDZtRjZHekZUX0I3NlpfWEpVaGk2M3VqdEtOUUVUYlhsaGppM2FmenVLcGlmLUFPTnpEM3Z0LUU?oc=5)
+
+2026-12-17 <span class="news-indication-tag">慢性閉塞性肺疾患</span>
+
+<span class="news-basis">対応：「慢性閉塞性肺疾患」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNRHlKRXRWN3hsMHpDWElVZkNNMkVNVnlSenczR2k3TFhXWl9IVWx6YTFUVXhPd1pZVXB2OEx6Ykx5LUhIeTdzZlBtbFhsZmJRb1ZHUkg0SVN1MjlQVWY4ckNNUklmMVY2WDZtRjZHekZUX0I3NlpfWEpVaGk2M3VqdEtOUUVUYlhsaGppM2FmenVLcGlmLUFPTnpEM3Z0LUU?oc=5)
+
+---
 
 ### [熱はないのにせきが止まらない 冬に増える「せき喘息」に注意 放置で重症化の恐れも - 日テレNEWS NNN](https://news.google.com/rss/articles/CBMigwFBVV95cUxNRmswNnRGeDdVNENPY2dzdHJXTFkyNlVuemE1VUo2YjJRdV9qQlF2d1ZUYVhiZmI4eVl2Zzg5SGlkRkVpcHVNSVVuZ2E1emtwcHVwWHdFLVJvelpRTFBOV1gxOWpEeDhLUGpnTmsxVUlwMWJRTEJEaUJYd2RLUVlDVGN5SQ?oc=5)
 
