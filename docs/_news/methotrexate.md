@@ -41,6 +41,16 @@ last_modified_at: 2026-12-20
 
 ## 関連ニュース（50 件）
 
+### [白血病患者は単に「一日一日を生きている」だけなのでしょうか？](https://news.google.com/rss/articles/CBMifkFVX3lxTFBoVVdiWGk1b3g3eHdrSWdBRDJiMGpyRWdtRkZ0UVozcEZ0MVdBWlhJUGhYc2VhNWdaS0F3am1wbzk2YXo2T21RTzZkd0JPNGxoQ3o4YWkxVVdQc3pqaHJ4UTN0UlhRZWxRSktBbXJzUjZmeHZIM3Bzdkg4TFlCZw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTFBoVVdiWGk1b3g3eHdrSWdBRDJiMGpyRWdtRkZ0UVozcEZ0MVdBWlhJUGhYc2VhNWdaS0F3am1wbzk2YXo2T21RTzZkd0JPNGxoQ3o4YWkxVVdQc3pqaHJ4UTN0UlhRZWxRSktBbXJzUjZmeHZIM3Bzdkg4TFlCZw?oc=5)
+
+---
+
 ### [初診から2年後に乳がん発覚…子宮頸がんも経験した45歳“シンママ社長”の壮絶闘病と新たな夢（週刊女性PRIME）](https://news.google.com/rss/articles/CBMif0FVX3lxTE93T2ZsandlOGdMUjdqSDVINkQ2N2E2MjJKRTNMdzByUkZGWmZRT0JRYTdhNF81UmlpVjZsVkp0RDd3a0p5Q0JiSkJjMjc5Rnh6Mndqbm8tRl8zTnhTTWZfUzhVdjg0d3ZqdFZ4N1RubjEzVG5MY1FDVHlEV0dDblU?oc=5)
 
 2026-12-20 <span class="news-indication-tag">子宮頸がん</span> <span class="news-indication-tag">乳がん</span>
@@ -228,6 +238,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE50OGl0bjdfUVh0Q3R0QjFnVndlaUctTC16WGRJY1Z6ek4yZjZJbXZhbkpENjZFSXU4c0JZZ2IzY292V3JDNGlFb2hQZ2FfSDY5ejdxMjVtczBWRVVMdDZr?oc=5)
+
+---
+
+### [バリウム検査と胸部X線検査は本当に有効か がん検診の2つの疑問](https://news.google.com/rss/articles/CBMihwFBVV95cUxOMmZWVVFBNklkRnM1NUp1VVg2NVZxdFN4ZG9vd195SWszQjJjYndDMXo0VGNXbGtyal9TUS1jSnBLbFQyUmFEMUpCeDBidGRYS05Hb2szYmRZUzZfM2t1NXhoNG1COTJEX2F3VDhfLUpnNFlUSTExbWFGVk1mcDd6Yk5HNkhPRDg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [日経Gooday](https://news.google.com/rss/articles/CBMihwFBVV95cUxOMmZWVVFBNklkRnM1NUp1VVg2NVZxdFN4ZG9vd195SWszQjJjYndDMXo0VGNXbGtyal9TUS1jSnBLbFQyUmFEMUpCeDBidGRYS05Hb2szYmRZUzZfM2t1NXhoNG1COTJEX2F3VDhfLUpnNFlUSTExbWFGVk1mcDd6Yk5HNkhPRDg?oc=5)
 
 ---
 
@@ -518,26 +538,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">対応：「白血病」→ 既存の適応症</span>
 
 出典: [Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxNeHlhNDB3cjJ5SEZkNnVjNDlObTdOcVd3WmVCblVvUS1ZeGdXQ1hZSzIyMDdsd3oxajdLQ2ZGdmJWdjVqd1VMSTlrZVgtYW84MkppZW9WaTVvaWh4QTEybGdJX29ZT3BHVlpVUDZfdlY4Ym84N1N6VElDeXFBZ2M3V9IBlAFBVV95cUxPdGlVZE1ZajV3QWpfMUZBSURmc3d5UkNCUGlQcXZlUG1qNEZqS05RNnAxN0hmMEpzMkFuSy15MXVVVm1kVnVJd3pJbUI0YzdlOFZuZ3JFV1l4ZmpMY0xQRXh0WXVsdl9QVjlzNk1WVmhiLS0tbXZsa3hqeVFfNng3UzR3dENFVll1alZFTUlwYmI5UFdz?oc=5)
-
----
-
-### [HR陽性HER2陰性早期乳癌に対するWGSベースctDNA測定では臨床的再発の2年前にctDNAを検出【SABCS 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUnZrbGJBa1JBYzdxR1g1WUszV0pvZnI4VFBYbWNFbVNURjI2cnhkM2J5Wmw4NGZfRzVMZ1ZIeWZGOWo5Sl9MUDZZZGVaTFlwY3ZrZzlOSUFDZ25lc0Vva1NhbXVmX1d2SlVTZXRBakJZSFI5azFob1N1cmJvMUpVMk1fUHlPcGcy?oc=5)
-
-2026-12-13 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
-
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUnZrbGJBa1JBYzdxR1g1WUszV0pvZnI4VFBYbWNFbVNURjI2cnhkM2J5Wmw4NGZfRzVMZ1ZIeWZGOWo5Sl9MUDZZZGVaTFlwY3ZrZzlOSUFDZ25lc0Vva1NhbXVmX1d2SlVTZXRBakJZSFI5azFob1N1cmJvMUpVMk1fUHlPcGcy?oc=5)
-
----
-
-### [画像64 / 227＞「限りなく黒です」医師に乳がんを告知された誕生日！抗がん剤から手術にいたるまでを赤裸々に描く【インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTFAwbWNJQXlxUWpmdlRxb2lWdHZlem9lc3lVQmJzeGZuTkthUGluZlRrT1BXcDdILU45VEg3WHBZWjJmSkRtM2JDdTV6cm9aYzNIM19QUlNIa2dyWmwtX0w1ZGJ4clJTX3V1OUpPSVZR?oc=5)
-
-2026-12-13 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFAwbWNJQXlxUWpmdlRxb2lWdHZlem9lc3lVQmJzeGZuTkthUGluZlRrT1BXcDdILU45VEg3WHBZWjJmSkRtM2JDdTV6cm9aYzNIM19QUlNIa2dyWmwtX0w1ZGJ4clJTX3V1OUpPSVZR?oc=5)
 
 ---
 

@@ -29,7 +29,7 @@ last_modified_at: 2026-12-20
 <li><strong>予測適応症（7 件）</strong>:<ul>
 <li>原発性肺リンパ腫 (primary pulmonary lymphoma)</li>
 <li>高分化型胎児型肺腺癌 (well-differentiated fetal adenocarcinoma of the lung)</li>
-<li class="indication-matched">small cell lung carcinoma<span class="indication-tag">📰 小細胞肺がん</span></li>
+<li class="indication-matched">small cell lung carcinoma<span class="indication-tag">📰 肺がん</span></li>
 <li>肺芽腫 (pulmonary blastoma)</li>
 <li>lung mixed small cell and squamous cell carcinoma</li>
 <li>骨髄性白血病 (myeloid leukemia)</li>
@@ -40,6 +40,16 @@ last_modified_at: 2026-12-20
 </div>
 
 ## 関連ニュース（50 件）
+
+### [白血病患者は単に「一日一日を生きている」だけなのでしょうか？](https://news.google.com/rss/articles/CBMifkFVX3lxTFBoVVdiWGk1b3g3eHdrSWdBRDJiMGpyRWdtRkZ0UVozcEZ0MVdBWlhJUGhYc2VhNWdaS0F3am1wbzk2YXo2T21RTzZkd0JPNGxoQ3o4YWkxVVdQc3pqaHJ4UTN0UlhRZWxRSktBbXJzUjZmeHZIM3Bzdkg4TFlCZw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTFBoVVdiWGk1b3g3eHdrSWdBRDJiMGpyRWdtRkZ0UVozcEZ0MVdBWlhJUGhYc2VhNWdaS0F3am1wbzk2YXo2T21RTzZkd0JPNGxoQ3o4YWkxVVdQc3pqaHJ4UTN0UlhRZWxRSktBbXJzUjZmeHZIM3Bzdkg4TFlCZw?oc=5)
+
+---
 
 ### [初診から2年後に乳がん発覚…子宮頸がんも経験した45歳“シンママ社長”の壮絶闘病と新たな夢（週刊女性PRIME）](https://news.google.com/rss/articles/CBMif0FVX3lxTE93T2ZsandlOGdMUjdqSDVINkQ2N2E2MjJKRTNMdzByUkZGWmZRT0JRYTdhNF81UmlpVjZsVkp0RDd3a0p5Q0JiSkJjMjc5Rnh6Mndqbm8tRl8zTnhTTWZfUzhVdjg0d3ZqdFZ4N1RubjEzVG5MY1FDVHlEV0dDblU?oc=5)
 
@@ -111,16 +121,6 @@ last_modified_at: 2026-12-20
 
 ---
 
-### [ギリアド、免疫療法が適応とならない「ホルモン受容体陰性かつ HER2陰性の手術不能又は再発乳癌」の一次治療として抗体薬物複合体「トロデルビ点滴静注用200mg」に対する適応追加の承認を取得](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vcDlBNXp6QkpIalh6Y2xaQWdXaHZZSWd4cjdlRVRZM1hjVFQ0Sm4xVGVJMVJoXzB5WkVUVzZHbEtHTkZPUlowcjFHQkxXNG1uRnhTVHJrM09tbjg?oc=5)
-
-2026-12-18 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
-
-出典: [共同通信PRワイヤー](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vcDlBNXp6QkpIalh6Y2xaQWdXaHZZSWd4cjdlRVRZM1hjVFQ0Sm4xVGVJMVJoXzB5WkVUVzZHbEtHTkZPUlowcjFHQkxXNG1uRnhTVHJrM09tbjg?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0ZXNuYkh2LWZPRkVGN1dyM01oRl8yeS1xTEVSWk9FRTRZT09RVm5iQVFSVS1EajFQNkNzUVUydF9tY1prQXJlTmxEb3BlMUlTRGhUTzJsLW42M19XbzA5UjVn?oc=5)
-
----
-
 ### [抗PD-1抗体/抗悪性腫瘍剤「キイトルーダ®」「キイジェクト®」「パドセブ™」との併用療法について膀胱癌における術前・術後補助療法としての承認を取得](https://news.google.com/rss/articles/CBMiXkFVX3lxTE44QjV2ekk4aTh0WE54NWdCOHIwYWpOZjFtMXRDaTFHWDJPQWZKTlNGUG1PNWZZNTZGZzNDVF95V3VIaUZsUmZqVzlyZkJnOGJicVQwczMwMGRrZFA1SlE?oc=5)
 
 2026-12-18 <span class="news-indication-tag">悪性腫瘍</span> <span class="news-indication-tag">膀胱癌</span>
@@ -128,6 +128,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">対応：「膀胱癌」→ 既存の適応症</span>
 
 出典: [MSD](https://news.google.com/rss/articles/CBMiXkFVX3lxTE44QjV2ekk4aTh0WE54NWdCOHIwYWpOZjFtMXRDaTFHWDJPQWZKTlNGUG1PNWZZNTZGZzNDVF95V3VIaUZsUmZqVzlyZkJnOGJicVQwczMwMGRrZFA1SlE?oc=5)
+
+---
+
+### [ギリアド、免疫療法が適応とならない「ホルモン受容体陰性かつ HER2陰性の手術不能又は再発乳癌」の一次治療として抗体薬物複合体「トロデルビ点滴静注用200mg」に対する適応追加の承認を取得](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vcDlBNXp6QkpIalh6Y2xaQWdXaHZZSWd4cjdlRVRZM1hjVFQ0Sm4xVGVJMVJoXzB5WkVUVzZHbEtHTkZPUlowcjFHQkxXNG1uRnhTVHJrM09tbjg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
+
+出典: [共同通信PRワイヤー](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vcDlBNXp6QkpIalh6Y2xaQWdXaHZZSWd4cjdlRVRZM1hjVFQ0Sm4xVGVJMVJoXzB5WkVUVzZHbEtHTkZPUlowcjFHQkxXNG1uRnhTVHJrM09tbjg?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0ZXNuYkh2LWZPRkVGN1dyM01oRl8yeS1xTEVSWk9FRTRZT09RVm5iQVFSVS1EajFQNkNzUVUydF9tY1prQXJlTmxEb3BlMUlTRGhUTzJsLW42M19XbzA5UjVn?oc=5)
 
 ---
 
@@ -251,6 +261,16 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [バリウム検査と胸部X線検査は本当に有効か がん検診の2つの疑問](https://news.google.com/rss/articles/CBMihwFBVV95cUxOMmZWVVFBNklkRnM1NUp1VVg2NVZxdFN4ZG9vd195SWszQjJjYndDMXo0VGNXbGtyal9TUS1jSnBLbFQyUmFEMUpCeDBidGRYS05Hb2szYmRZUzZfM2t1NXhoNG1COTJEX2F3VDhfLUpnNFlUSTExbWFGVk1mcDd6Yk5HNkhPRDg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [日経Gooday](https://news.google.com/rss/articles/CBMihwFBVV95cUxOMmZWVVFBNklkRnM1NUp1VVg2NVZxdFN4ZG9vd195SWszQjJjYndDMXo0VGNXbGtyal9TUS1jSnBLbFQyUmFEMUpCeDBidGRYS05Hb2szYmRZUzZfM2t1NXhoNG1COTJEX2F3VDhfLUpnNFlUSTExbWFGVk1mcDd6Yk5HNkhPRDg?oc=5)
+
+---
+
 ### [米Charm TherapeuticsのCBOベバリー・カー氏、AIプラットフォームを手放し急性骨髄性白血病薬1本と新規資金8,000万ドルに賭ける - BigGo ファイナンス](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Da1BMRVFyM1VBYTFWSm1OWHdBTi1KOE1mTlYwTVJzYVJmbjh5NmhRam5USDVzQnlqSHhMdWhyVXBwSk1wUjZEUGxyYkxGcld5dks1b0RtbGRDUQ?oc=5)
 
 2026-12-16 <span class="news-indication-tag">骨髄性白血病</span>
@@ -308,6 +328,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">対応：「小細胞肺がん」→ 予測適応症「small cell lung carcinoma」（L5）</span>
 
 出典: [読売新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxPNTczX25SbEVYU0ZhaUU1ZE9pTEhHOGZwYVU3cGlkdGtyWHczOUdHRktrc1p3ZnlFMThiYnpveE9ZQlg1ZktTXzNtTmF1dzQ2TE54Z2J4TXVSNVdKWUl3cW5Wb3BGUHMzbkJ1elhQRlhYTXBsZmRIUExqLVhKbUhSRzk2Z0dYanhmdFlGQnVPOA?oc=5)
+
+---
+
+### [小細胞肺がん（１）抗がん剤と放射線併用](https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ0JYZFA5QWhmeHpYOWV3amlNbE05d1hUMGh2M2J1V3BXUHJnWVZia004ZUkyeFE4V1hDZFhleTdvNXNVVzNOLTlfVlpvSUZpdXBQN0ZrZ3RpVWF3WnFFU2k5S0R5OWMtWVlWYUNaNXdKYzFhVnFEYXRMelp6SmdpbkkyZkE1TzhoYW1jc2o2X2xzTk82ekE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">小細胞肺がん</span>
+
+<span class="news-basis">対応：「小細胞肺がん」→ 予測適応症「small cell lung carcinoma」（L5）</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ0JYZFA5QWhmeHpYOWV3amlNbE05d1hUMGh2M2J1V3BXUHJnWVZia004ZUkyeFE4V1hDZFhleTdvNXNVVzNOLTlfVlpvSUZpdXBQN0ZrZ3RpVWF3WnFFU2k5S0R5OWMtWVlWYUNaNXdKYzFhVnFEYXRMelp6SmdpbkkyZkE1TzhoYW1jc2o2X2xzTk82ekE?oc=5)
 
 ---
 
@@ -508,36 +538,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
 
 出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLU9JVUs3NUVUdUhFWEFkWExUR2Ntd3lCNjJaTU5hNHo0Y2FydEFycG9EU1Z2SEMybm5WcEFnNktuNzVrQ0FkQXZkT19UNXhfQzUyRjU2OG5EMzFRQ0VESjRuTEdlV1JHVU1vMmFTR1hYeGFxdkp0UnU4R2Z6anV2dlZIaVN6MjZp?oc=5)
-
----
-
-### [30代乳がん女性が母に言えなかった本音とは…《調査で判明》患者と家族“最期の希望”が3分の1で食い違い【医師に取材】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWDc5MjhsampMdVpFNFEySGxOYjE4dlkwQzJyal9GRU02NjMwb2RzOXYwWEFWRkg2NTU3TElLZ0VPVmRvblZuOGlMSGJGeGhhZ2Joak1WQklXQ3FtRjhFWlcxYVlQNlhkaHlvR1FKdjlJbHF6eGRBbGZaclRvOFRxTFhseExnVjQ0?oc=5)
-
-2026-12-14 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWDc5MjhsampMdVpFNFEySGxOYjE4dlkwQzJyal9GRU02NjMwb2RzOXYwWEFWRkg2NTU3TElLZ0VPVmRvblZuOGlMSGJGeGhhZ2Joak1WQklXQ3FtRjhFWlcxYVlQNlhkaHlvR1FKdjlJbHF6eGRBbGZaclRvOFRxTFhseExnVjQ0?oc=5) · [東洋経済オンライン](https://news.google.com/rss/articles/CBMiW0FVX3lxTE95RVRSWDVoMURsd1l5WEw5N0xPSDNocWN5WU91bVppRk9ES05FMTdGQ3RRbjRKMHY1dGpjOEwwR2NGblRsaEQ3M3ZacjVvQUV6bGpIMFdqYTNRMzg?oc=5) · [東洋経済オンライン](https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5RWZ1dXFwWmxUd213OE5VZUZrN190bmFnLU5mS3BvTXF2X3p0bTdPZDd4dlBxT2hYa3RjeFgzZGxQazFSNXZueXFWQ1BmdUpDRFE?oc=5)
-
----
-
-### [米SELLASの白血病併用療法、TP53変異型AMLで奏効率89%も株価は下落 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE9LdUtXLUNqdTlaTzZBaGUtWkpNamcyMnlPRF9XRGx4LTRwcW9xeDFEcmNqN2MtQjJ4enFJS1RKbDhMa3JVU1lDd29pcHJUc0ZBWmxMQWFZMFpXYVItenQ1bi1POE5vQXRJWjFMQUoydGVyX3lC?oc=5)
-
-2026-12-14 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L5）</span>
-
-出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE9LdUtXLUNqdTlaTzZBaGUtWkpNamcyMnlPRF9XRGx4LTRwcW9xeDFEcmNqN2MtQjJ4enFJS1RKbDhMa3JVU1lDd29pcHJUc0ZBWmxMQWFZMFpXYVItenQ1bi1POE5vQXRJWjFMQUoydGVyX3lC?oc=5)
-
----
-
-### [小細胞肺がん2次治療、lurbinectedin単剤・併用でOS改善せず（LAGOON）／JTO｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqZTNNYlFJTVM4VEwyNlJ5bG1Td290Mkg4RDhuZ0hXUm1mYktUT2RRVVlHOFFzeEhSNGlBY25KU21idmF6WUNrU1E0TzhJblRSOEZSeFVWSGlfMFpUc0tJ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">小細胞肺がん</span>
-
-<span class="news-basis">対応：「小細胞肺がん」→ 予測適応症「small cell lung carcinoma」（L5）</span>
-
-出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqZTNNYlFJTVM4VEwyNlJ5bG1Td290Mkg4RDhuZ0hXUm1mYktUT2RRVVlHOFFzeEhSNGlBY25KU21idmF6WUNrU1E0TzhJblRSOEZSeFVWSGlfMFpUc0tJ?oc=5)
 
 ---
 

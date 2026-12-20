@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Doxycycline に関するニュースは？">
-<strong>Doxycycline</strong> には現在 <strong>37 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Doxycycline</strong> には現在 <strong>38 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/doxycycline/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（37 件）
+## 関連ニュース（38 件）
 
 ### [65歳以上は要注意…肺炎の主な原因“肺炎球菌” 入院リスク減へ新ワクチンで予防強化を - 新潟ニュース NST](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ncXBmY2VMeUFzR0Z5cWR3cDN1T0NobTJhU3ZmUUwyRXVqdEMycTdwcHNtVDZ5Rll4S1dReV9TQmQtTkNFMVJVQnRfWXZnRTRZTkYxSVlRZ1FyTG1MUVow?oc=5)
 
@@ -54,13 +54,23 @@ last_modified_at: 2026-12-20
 
 ---
 
-### [警告：RSウイルスは肺炎や重度の呼吸不全を引き起こす可能性があります。](https://news.google.com/rss/articles/CBMif0FVX3lxTE9zUl9XOXI2dGJQekFvLVM5WkRWdWg3S1JMT2ZoamhjYnl2V2tHc1JPV3pUR0lmQmJmWHRoc3JyeU1VZnNnYnhteTQ3b0tQQmJSMUEwb3lVeERWYXIwUnV5TWVJVkQ0dVM4bFlwcnptX0RwUjNXNVpKS0hlMURYTTA?oc=5)
+### [65歳以上は要注意…肺炎の主な原因“肺炎球菌”　入院リスク減へ新ワクチンで予防強化を](https://news.google.com/rss/articles/CBMihAFBVV95cUxPTkExclR3Ry1kNmZ3UFcxUjgwbUh0RWtXVkRObGlmT3Yxekc5Sm9xN0JiMDNpSzNPbGtJbERKY2NNV0FnX2g5UHp4ZWxfZTc3UnZTM1dobVVMTVA1ZnphTTV0T0V2VjFjUDYzc1VwY29Ib2FqTGwteE9OMDVhNFBxX0dtRzTSAXdBVV95cUxNUkhtclYwaVY3N2JSUmZsVF9tdmxMZ2N3ajRxTFpJYzZMcU4xMXN3UHRWTEVLX1pkSnpFZTViMmVsa2RoYWMycHNJR1BzUUIwMTg2OFFmZ3Y0b2hKc0dPM0dLeF9LODE2MndyVnlDUE5pMFhTSVJhWQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMihAFBVV95cUxPTkExclR3Ry1kNmZ3UFcxUjgwbUh0RWtXVkRObGlmT3Yxekc5Sm9xN0JiMDNpSzNPbGtJbERKY2NNV0FnX2g5UHp4ZWxfZTc3UnZTM1dobVVMTVA1ZnphTTV0T0V2VjFjUDYzc1VwY29Ib2FqTGwteE9OMDVhNFBxX0dtRzTSAXdBVV95cUxNUkhtclYwaVY3N2JSUmZsVF9tdmxMZ2N3ajRxTFpJYzZMcU4xMXN3UHRWTEVLX1pkSnpFZTViMmVsa2RoYWMycHNJR1BzUUIwMTg2OFFmZ3Y0b2hKc0dPM0dLeF9LODE2MndyVnlDUE5pMFhTSVJhWQ?oc=5)
+
+---
+
+### [警告：RSウイルスは肺炎や重度の呼吸不全を引き起こします。80%以上の子どもが感染する可能性があります。](https://news.google.com/rss/articles/CBMilwFBVV95cUxOb1oyUDh5WS12QzVMZkJjaUFzbWMwYzZjYVdrUDl1S01TT2FIRUl1OENJcmk4NEt4bDZscTRWRU90MzlvRkhnanRXMHBFaW1oWktFQWFaWnRIYzEweTVwTFpGaU1xRV9rbHhmLXdQQmZtclg3emR4UGdoVjZ4TjA5dHNaOWQ0R290akFFdFczbmpWNENnOWFr?oc=5)
 
 2026-12-19 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">呼吸不全</span>
 
 <span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
 
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE9zUl9XOXI2dGJQekFvLVM5WkRWdWg3S1JMT2ZoamhjYnl2V2tHc1JPV3pUR0lmQmJmWHRoc3JyeU1VZnNnYnhteTQ3b0tQQmJSMUEwb3lVeERWYXIwUnV5TWVJVkQ0dVM4bFlwcnptX0RwUjNXNVpKS0hlMURYTTA?oc=5) · [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOb1oyUDh5WS12QzVMZkJjaUFzbWMwYzZjYVdrUDl1S01TT2FIRUl1OENJcmk4NEt4bDZscTRWRU90MzlvRkhnanRXMHBFaW1oWktFQWFaWnRIYzEweTVwTFpGaU1xRV9rbHhmLXdQQmZtclg3emR4UGdoVjZ4TjA5dHNaOWQ0R290akFFdFczbmpWNENnOWFr?oc=5)
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOb1oyUDh5WS12QzVMZkJjaUFzbWMwYzZjYVdrUDl1S01TT2FIRUl1OENJcmk4NEt4bDZscTRWRU90MzlvRkhnanRXMHBFaW1oWktFQWFaWnRIYzEweTVwTFpGaU1xRV9rbHhmLXdQQmZtclg3emR4UGdoVjZ4TjA5dHNaOWQ0R290akFFdFczbmpWNENnOWFr?oc=5)
 
 ---
 
@@ -134,13 +144,13 @@ last_modified_at: 2026-12-20
 
 ---
 
-### [愛犬・愛猫の傷病を調査、犬は「外耳炎」、猫は「嘔吐」が最多：「PS保険」のペットメディカルサポート株式会社調べ](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SU0hpRHg3Mnk0VW1RX0hacGlZMDlLYTdlUzBzOXQxRHlQM041SzhDQUNMWVNxLVUtM0pFX2kyb1FqbC1lNlc5bVFUMDJIWkRtWlFOazBsdDBOZUoxeGotNVBxdjBoVExy?oc=5)
+### [愛犬・愛猫の傷病を調査、犬は「外耳炎」、猫は「嘔吐」が最多：「PS保険」のペットメディカルサポート株式会社調べ - PR TIMES](https://news.google.com/rss/articles/CBMia0FVX3lxTE1XV19HUGMzRm8tZHNzUXpxd0R0US1mZW05bzctT0hIWHdQQUNscU90SmV4d2R5T05IeC1TTVlNVjNoRm05SkdCU0VyUlFvazBPQk9rWmxuQTBrUGltS2NLUldwTnVvdE91X2J3?oc=5)
 
 2026-12-17 <span class="news-indication-tag">外耳炎</span>
 
 <span class="news-basis">対応：「外耳炎」→ 予測適応症「otitis externa」（L5）</span>
 
-出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SU0hpRHg3Mnk0VW1RX0hacGlZMDlLYTdlUzBzOXQxRHlQM041SzhDQUNMWVNxLVUtM0pFX2kyb1FqbC1lNlc5bVFUMDJIWkRtWlFOazBsdDBOZUoxeGotNVBxdjBoVExy?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiYkFVX3lxTE55cUtMT1dXX1VuRFI0NlRJTU1Ia0h3aEttWTRGSG1PRkZUOTNUUTB4ci14ZG1IcVl3WGRBRDBrMnBkZU0xYV9YdWhWeEgtdVFOQzAyTzRmWXF4Qm41cnZfc2R3?oc=5)
+出典: [PR TIMES](https://news.google.com/rss/articles/CBMia0FVX3lxTE1XV19HUGMzRm8tZHNzUXpxd0R0US1mZW05bzctT0hIWHdQQUNscU90SmV4d2R5T05IeC1TTVlNVjNoRm05SkdCU0VyUlFvazBPQk9rWmxuQTBrUGltS2NLUldwTnVvdE91X2J3?oc=5) · [産経ニュース](https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZOGhDdXBOYnAtSFpfbi1fYXVVNmhZX3NnV1pNbW5jc0xyYkpYcGZ2UGVDcG9zaFYzLUJ4NEFzdHF2dFNwMHNqTmZSMXhDR0hCTVh1S1ExOGNwUE9BOUFKTjhhWTJ6djFncVdzbENNWWZYQnBVc0pSbE9faw?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiYkFVX3lxTE55cUtMT1dXX1VuRFI0NlRJTU1Ia0h3aEttWTRGSG1PRkZUOTNUUTB4ci14ZG1IcVl3WGRBRDBrMnBkZU0xYV9YdWhWeEgtdVFOQzAyTzRmWXF4Qm41cnZfc2R3?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMid0FVX3lxTFBVeTF0dDJRZEVINDV1XzlYdWV0SHF0TDRzY0psQXJ0dW1LRFJnVm1CcFlmM0k2YkRkQ0FDWjFTUDNBYVNvNmlZRWFrSFR1TDB4c25PYVhSWnN3Q1E1NDFheW5Bd2R6dE9ueVJTQjVoVkgwbG55MnRJ?oc=5)
 
 ---
 

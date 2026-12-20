@@ -165,6 +165,16 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [バリウム検査と胸部X線検査は本当に有効か がん検診の2つの疑問](https://news.google.com/rss/articles/CBMihwFBVV95cUxOMmZWVVFBNklkRnM1NUp1VVg2NVZxdFN4ZG9vd195SWszQjJjYndDMXo0VGNXbGtyal9TUS1jSnBLbFQyUmFEMUpCeDBidGRYS05Hb2szYmRZUzZfM2t1NXhoNG1COTJEX2F3VDhfLUpnNFlUSTExbWFGVk1mcDd6Yk5HNkhPRDg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [日経Gooday](https://news.google.com/rss/articles/CBMihwFBVV95cUxOMmZWVVFBNklkRnM1NUp1VVg2NVZxdFN4ZG9vd195SWszQjJjYndDMXo0VGNXbGtyal9TUS1jSnBLbFQyUmFEMUpCeDBidGRYS05Hb2szYmRZUzZfM2t1NXhoNG1COTJEX2F3VDhfLUpnNFlUSTExbWFGVk1mcDd6Yk5HNkhPRDg?oc=5)
+
+---
+
 ### [レビー小体型認知症研究の第一人者が「バリウム検査」を疑問視する理由　「胃がんの有無を調べるなら、より早く確実な胃カメラ検査を受けます」](https://news.google.com/rss/articles/CBMifEFVX3lxTE1QRHBNQ2RWVV9FTFlURUUxU3J1YzRmcmFhTFQ0TG1IMnR0NXdTOG04cmJXOWNOaTNuelBVNFNVdVE2VnlxQ3g0dThSM2pKcF9Mb3BSa0VDX25vSlR0c1dkRWtGUWhDUXJwN1RIQUppdzljTGlMOUotcVdpT0rSAYIBQVVfeXFMT0FaZ01rblNpWlZ3UmdFR0kzYU5BT0t5NkFWUFZmNTBTdVQ1ZzQzbTlfTEc0eC03S3cya1d5Wkd6anRWanA5a1hVYzJkNHloZzVGekpsNGFRQXVGTHNWcGgwMjFDc1pXVXpDUHBRdzFoRDZlZkJKMnVlR1VEUFNCODBHUQ?oc=5)
 
 2026-12-16 <span class="news-indication-tag">胃がん</span> <span class="news-indication-tag">レビー小体型認知症</span>
@@ -522,16 +532,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
 
 出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMXlBOVlkVVlmczB3Y3B5WmU5VVRDODhNemtRbVo4NVdpeC0wTmZzT194RkpSeVlYWE92QUVYc0I3VGFSdy1kWmtlWmNfVlU4dlVaMTA2OUdRTm1ma2JERE5BTkhOZVhNZXJYNERfQlhFTmdIa21LdTZLcmhHSXdockgwOFBjY1h5?oc=5)
-
----
-
-### [HR陽性HER2陰性の転移乳癌へのT-DXd投与で病勢進行後にDato-DXdへ切り替えても有用な臨床効果は認められない可能性【SABCS 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxONnV1WmFnMzhJTUR6UlFsbFlJSElLanU1TlhJZk54V2FvMF9uN2lKZVJYWjkxVmZOU1diQ2lkcTBjWG5KbF9aVDRuNEladDBmd3NxcjFndi1QSlhUUEVFcDJJeE9jTEJ6VElkd3FTRzNxVDktUVlia2RwdHI3Wkh6RE9WeVp1cGRX?oc=5)
-
-2026-12-11 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
-
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxONnV1WmFnMzhJTUR6UlFsbFlJSElLanU1TlhJZk54V2FvMF9uN2lKZVJYWjkxVmZOU1diQ2lkcTBjWG5KbF9aVDRuNEladDBmd3NxcjFndi1QSlhUUEVFcDJJeE9jTEJ6VElkd3FTRzNxVDktUVlia2RwdHI3Wkh6RE9WeVp1cGRX?oc=5)
 
 ---
 

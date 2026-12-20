@@ -3,9 +3,9 @@ layout: default
 title: "てんかん (epilepsy) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "てんかん (epilepsy) に関する健康ニュース。ニュース 1 件、関連医薬品 12 件。"
+description: "てんかん (epilepsy) に関する健康ニュース。ニュース 2 件、関連医薬品 12 件。"
 permalink: /news/epilepsy/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-20
 ---
 
 # てんかん (epilepsy) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="てんかん (epilepsy) に関するニュースは？">
-<strong>てんかん (epilepsy)</strong> には現在 <strong>1 件</strong>の関連ニュースと 12 件の関連医薬品があります。
+<strong>てんかん (epilepsy)</strong> には現在 <strong>2 件</strong>の関連ニュースと 12 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,15 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 関連ニュース（1 件）
+## 関連ニュース（2 件）
+
+### [高齢発症てんかんは少量の薬で止められる！ 選択される5剤とは](https://news.google.com/rss/articles/CBMieEFVX3lxTFB1VTdVV2tuNF91Z01sTVJKMVJFYVNJWml6LVNBTU5iVXE1bDFlUEpMSlNTeTZlVHFwVmNBWE9pOFhGWWo1ZDF1TkZBbk9XOU9XdFp0T1RKRXVXb1EzZzYtUHVuSGk3bjAwRldnMC1WYTlUdnFRS0gzMw?oc=5)
+
+2026-12-16
+
+出典: [日経メディカル](https://news.google.com/rss/articles/CBMieEFVX3lxTFB1VTdVV2tuNF91Z01sTVJKMVJFYVNJWml6LVNBTU5iVXE1bDFlUEpMSlNTeTZlVHFwVmNBWE9pOFhGWWo1ZDF1TkZBbk9XOU9XdFp0T1RKRXVXb1EzZzYtUHVuSGk3bjAwRldnMC1WYTlUdnFRS0gzMw?oc=5)
+
+---
 
 ### [【薬価収載情報】抗てんかん薬「エキスコプリ」など16製品（11月13日収載）](https://news.google.com/rss/articles/CBMiYEFVX3lxTE40Q0ZrbjBaeGxBcndfdlF1a2RvV1RQRDhVeWc2S0tZSzJreGJZcVY5NHBJUG5KSXQxZDVsVV9rVnR0MnAwUmk4akVQcDhRYTh1S1Etd240QlRuclRJazFyTQ?oc=5)
 

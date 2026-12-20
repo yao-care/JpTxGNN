@@ -238,6 +238,16 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [冬の感染症対策を動画で解説！インフルエンザ・ノロウイルスの予防法](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BQVVwd3JOcXB0alJ0Vy1ZaWFIQXZOX3kxUTNFU0tBU3hZY1ZTN3hVQUlDLTV5QnpFZHlHeWIzQ2FZQ3lXVDAwUm5zM2RWSlk?oc=5)
+
+2026-12-15 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [アットプレス](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BQVVwd3JOcXB0alJ0Vy1ZaWFIQXZOX3kxUTNFU0tBU3hZY1ZTN3hVQUlDLTV5QnpFZHlHeWIzQ2FZQ3lXVDAwUm5zM2RWSlk?oc=5)
+
+---
+
 ### [冬の感染症対策を動画で解説！インフルエンザ・ノロウイルスの予防法](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9KSlFXaGx1ZE1LbllmeERVV0RfME4zTHh1a2hVWTV1TFBFSk56MzV1ZUtsQkxHTjgyMDZUNzhsTjVHVlg5dDdz?oc=5)
 
 2026-12-15 <span class="news-indication-tag">インフルエンザ</span>
@@ -525,16 +535,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSUpkT05lcUtpOG9Ib2ttdHh4MlFGQk14Uk1aTjFGbEM1QzlBQVJhcnVzSDlkdEFsbGxaYXVaYWNZeHdfdm9EaGhlRl82V2lGck5HdHBzT2o2R3dTR2hLa0pjOGczWm5uOUxCNS0xZDNKWWV4RGhUUUMtN3lfci1mbm12Wkp5VjdtRXo3eWhWMDdyVHNi?oc=5)
-
----
-
-### [“余命”公表ネイボール「39.2℃」インフルエンザに罹患し「もう死ぬかと思った…」（日刊スポーツ）](https://news.google.com/rss/articles/CBMif0FVX3lxTFBaeGN6TlNFdFR4eEhuZWUxTS1ydzZIUEVyZEJ3SjFNOWZ1VWhvMVBxU0tiSXNETVhfOHY3V3VISXFmbFV2d3d4Uk4xYUJ5QzBkOEphcy1yd0tSWk1tMEhrVUhhSC1ZaVVoYmd0V29tbzBEd2FGT3lqUmRoTFhQM2M?oc=5)
-
-2026-12-09 <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBaeGN6TlNFdFR4eEhuZWUxTS1ydzZIUEVyZEJ3SjFNOWZ1VWhvMVBxU0tiSXNETVhfOHY3V3VISXFmbFV2d3d4Uk4xYUJ5QzBkOEphcy1yd0tSWk1tMEhrVUhhSC1ZaVVoYmd0V29tbzBEd2FGT3lqUmRoTFhQM2M?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMipAFBVV95cUxPRFlPU3JYdnFVdmRwT3cwZDY1ZjZBdTl5bGdaeHZLakhiTm42cGkwdldmWFpSYmFNc1pMY0lFRTI5YkZEQ2MzY2dQSzZKcjZyQzJEUEdaWndiRWk5cUxHc3VvdjdLTk1NbmVSQ19XSzR6TEtzZWVSUjVQNWdoaEl4djhscmhoN2tBSGpQblZ0NDMtM3hSaEg0bmFNeHlobzgtdTBBVtIBpAFBVV95cUxPRFlPU3JYdnFVdmRwT3cwZDY1ZjZBdTl5bGdaeHZLakhiTm42cGkwdldmWFpSYmFNc1pMY0lFRTI5YkZEQ2MzY2dQSzZKcjZyQzJEUEdaWndiRWk5cUxHc3VvdjdLTk1NbmVSQ19XSzR6TEtzZWVSUjVQNWdoaEl4djhscmhoN2tBSGpQblZ0NDMtM3hSaEg0bmFNeHlobzgtdTBBVg?oc=5)
 
 ---
 

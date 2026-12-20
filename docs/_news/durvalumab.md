@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Durvalumab に関する健康ニュース。予測適応症 6 件。"
 permalink: /news/durvalumab/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Durvalumab 関連ニュース
@@ -100,6 +100,16 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [小細胞肺がん（１）抗がん剤と放射線併用](https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ0JYZFA5QWhmeHpYOWV3amlNbE05d1hUMGh2M2J1V3BXUHJnWVZia004ZUkyeFE4V1hDZFhleTdvNXNVVzNOLTlfVlpvSUZpdXBQN0ZrZ3RpVWF3WnFFU2k5S0R5OWMtWVlWYUNaNXdKYzFhVnFEYXRMelp6SmdpbkkyZkE1TzhoYW1jc2o2X2xzTk82ekE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">小細胞肺がん</span>
+
+<span class="news-basis">対応：「小細胞肺がん」→ 既存の適応症</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ0JYZFA5QWhmeHpYOWV3amlNbE05d1hUMGh2M2J1V3BXUHJnWVZia004ZUkyeFE4V1hDZFhleTdvNXNVVzNOLTlfVlpvSUZpdXBQN0ZrZ3RpVWF3WnFFU2k5S0R5OWMtWVlWYUNaNXdKYzFhVnFEYXRMelp6SmdpbkkyZkE1TzhoYW1jc2o2X2xzTk82ekE?oc=5)
+
+---
+
 ### [非小細胞肺がん治療薬「タグリッソ」 医師主導治験結果でEGFR T790M変異陰性非小細胞肺がん治療に関連する添付文書改訂 アストラゼネカ](https://news.google.com/rss/articles/CBMi2gJBVV95cUxNay1wRjlFRjdDY2JjWXVCaEpKWE1Tak52TFdIQmEtZFFuaS1qcnNma3BBd0JPOTZWNlNOOHpnakI2aEJoTWpadXdZcjgtRUpxLVBaUXpSVmVCQjVTVFIzSUV5a2g1b09NT3lUS0prd2NyWWJ3V25VYWlKSzczNzNfeXBvOHVHT25CN2NhNVJ6QW9VelFFSWVmSkw0eGhPVV9wbnJzUkhhUEJDbVh2ZkluR0gyXzNSMXBOMi16MjJhbTJwcmZlVGVuejlJcHBab0ZmLXl3Wmd5b1JDUURJRXNybm9sNER1c0Q3Y2E1cnUtWUhzRlNwMkZ3ZXFjVEtjMF84ZzluSkRpTDVTS3J0R0hhWXZ4dWdhVER1Zm9RXzl3MFd2OGpTNENqWWZhaTAxQU5Vcjh5a2F0aDdhNUlsYWRGYkU5a2hIYW9Sc1UtWXE5UXJoY196eWl0TlN3?oc=5)
 
 2026-12-16 <span class="news-indication-tag">非小細胞肺がん</span>
@@ -157,6 +167,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">対応：「小細胞肺がん」→ 既存の適応症</span>
 
 出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqZTNNYlFJTVM4VEwyNlJ5bG1Td290Mkg4RDhuZ0hXUm1mYktUT2RRVVlHOFFzeEhSNGlBY25KU21idmF6WUNrU1E0TzhJblRSOEZSeFVWSGlfMFpUc0tJ?oc=5)
+
+---
+
+### [HER2遺伝子変異陽性の進行性非小細胞肺がんを対象に、一次治療としてゾンゲルチニブを評価する第1b相Beamion LUNG-1試験の最新の結果において、PFS中央値16.5カ月を報告 - Boehringer Ingelheim](https://news.google.com/rss/articles/CBMiY0FVX3lxTE85U0dsdVhxQll6M2pmMHh2RnRnVTA2VEdvNHZhVGVYT1hMb2hrZ0xMR0QwS1NkeHJnRGxPbXVjUGRwcWlWaTBZRWFFSjVhRFFxT245QzkweGZDaU40aVNNZ2hHWQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">非小細胞肺がん</span>
+
+<span class="news-basis">対応：「非小細胞肺がん」→ 既存の適応症</span>
+
+出典: [Boehringer Ingelheim](https://news.google.com/rss/articles/CBMiY0FVX3lxTE85U0dsdVhxQll6M2pmMHh2RnRnVTA2VEdvNHZhVGVYT1hMb2hrZ0xMR0QwS1NkeHJnRGxPbXVjUGRwcWlWaTBZRWFFSjVhRFFxT245QzkweGZDaU40aVNNZ2hHWQ?oc=5)
 
 ---
 
@@ -517,26 +537,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">対応：「小細胞肺癌」→ 既存の適応症</span>
 
 出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVzRVcXNyWGZ6b3ZCOURpWDRPaEl4LXV0b0lNWGxuQlIxQ2M4bDk4UUIyRVlpcmktcGQzTHRrWi1GT2ppN0tpdDdsaHdhdGZIdnVWTFlncDM1MGxIM05QcEZRWVJtT2dmV1B4RlpUTGdPYzMzTERlbkRvaWlFNlVRSmxqNWlESWwy?oc=5)
-
----
-
-### [転移性非小細胞肺がんの初回治療としてのオプジーボ＋ヤーボイ、最終解析でも全生存期間の改善が持続](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1KSHVVNG02S1czcm5HQ3g3bnhFbjRTMGR2ZGpYNGZRTmdpWE5RTWNaREdCY0tTemREZE9La2ZaS2NFWU9qdFllUQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">非小細胞肺がん</span>
-
-<span class="news-basis">対応：「非小細胞肺がん」→ 既存の適応症</span>
-
-出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1KSHVVNG02S1czcm5HQ3g3bnhFbjRTMGR2ZGpYNGZRTmdpWE5RTWNaREdCY0tTemREZE9La2ZaS2NFWU9qdFllUQ?oc=5)
-
----
-
-### [【訃報】女優・小説家の高橋洋子さん 「肺がん」とは？ 初期症状や原因を医師が解説(メディカルドック)](https://news.yahoo.co.jp/articles/6796b3d9f14e4f4921917085db2772d52960b4c3?source=rss)
-
-2026-11-30 <span class="news-indication-tag">肺がん</span>
-
-<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/6796b3d9f14e4f4921917085db2772d52960b4c3?source=rss)
 
 ---
 

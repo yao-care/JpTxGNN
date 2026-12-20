@@ -3,9 +3,9 @@ layout: default
 title: "非小細胞肺がん (non-small cell lung carcinoma) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "非小細胞肺がん (non-small cell lung carcinoma) に関する健康ニュース。ニュース 13 件、関連医薬品 16 件。"
+description: "非小細胞肺がん (non-small cell lung carcinoma) に関する健康ニュース。ニュース 14 件、関連医薬品 16 件。"
 permalink: /news/non-small-cell-lung-carcinoma/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-20
 ---
 
 # 非小細胞肺がん (non-small cell lung carcinoma) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="非小細胞肺がん (non-small cell lung carcinoma) に関するニュースは？">
-<strong>非小細胞肺がん (non-small cell lung carcinoma)</strong> には現在 <strong>13 件</strong>の関連ニュースと 16 件の関連医薬品があります。
+<strong>非小細胞肺がん (non-small cell lung carcinoma)</strong> には現在 <strong>14 件</strong>の関連ニュースと 16 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -52,7 +52,7 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## 関連ニュース（13 件）
+## 関連ニュース（14 件）
 
 ### [KISEKI試験の結果に基づきタグリッソの添付文書が改訂、T790M変異陰性の進行再発非小細胞肺がんに新たな治療選択肢](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1rQWxLV21jT1pfWHUwaXFRTHdEVU5lNHdLOUxURzMyZXZvMG9KR3NOWGJ0UDE4SmxsZ1hhbGRxUGZnT3hpTkUtVQ?oc=5)
 
@@ -75,6 +75,14 @@ last_modified_at: 2026-12-16
 2026-12-15
 
 出典: [医薬通信社](https://news.google.com/rss/articles/CBMi2gJBVV95cUxPc1ZxZEk3dGNZQ2dhZDFxS2kzOTRTV1VULWQwZGMyTGVEaXJwRnVBQjYwUlYzRUJPM1cwdVRoNTlheGhQa2RqaWQtMXFLRS1tRXBWdmRvRHduUTJ4MEhickE4LVhaZmJxS3JrTzVaODREbnYyM2JrZXBEa1Vobi1aUjA3eGxDRnR6SnlfczM5Mlk0bGJpYkU5RmdGeVl0MlZ1enhaQm84NzRxOXZxZXBxQ0VHeE9DV1lwczVEV1NXendXSU1pZzFRdTdETzliMTNMaUpDcjlreS0zZFkyQnFRZ0U3cVRDZGpsbjRZbWpOSVVnSnd0ZFBwazFWU2d6elBzRTBhS0RtX2haVjFEVEVnMVBUWGFrOVpYck9CVDBFeHAzTzA1VWx4UndxYm54T2JTdmsyT3hIZ3l4UW11d3UyRUp1dDlHRzlFTkJWUW5uWnFGZ0RfbEdITUZR?oc=5)
+
+---
+
+### [HER2遺伝子変異陽性の進行性非小細胞肺がんを対象に、一次治療としてゾンゲルチニブを評価する第1b相Beamion LUNG-1試験の最新の結果において、PFS中央値16.5カ月を報告 - Boehringer Ingelheim](https://news.google.com/rss/articles/CBMiY0FVX3lxTE85U0dsdVhxQll6M2pmMHh2RnRnVTA2VEdvNHZhVGVYT1hMb2hrZ0xMR0QwS1NkeHJnRGxPbXVjUGRwcWlWaTBZRWFFSjVhRFFxT245QzkweGZDaU40aVNNZ2hHWQ?oc=5)
+
+2026-12-14
+
+出典: [Boehringer Ingelheim](https://news.google.com/rss/articles/CBMiY0FVX3lxTE85U0dsdVhxQll6M2pmMHh2RnRnVTA2VEdvNHZhVGVYT1hMb2hrZ0xMR0QwS1NkeHJnRGxPbXVjUGRwcWlWaTBZRWFFSjVhRFFxT245QzkweGZDaU40aVNNZ2hHWQ?oc=5)
 
 ---
 

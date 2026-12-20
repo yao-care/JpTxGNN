@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Naratriptan に関する健康ニュース。予測適応症 2 件。"
 permalink: /news/naratriptan/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Naratriptan 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Naratriptan に関するニュースは？">
-<strong>Naratriptan</strong> には現在 <strong>10 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
+<strong>Naratriptan</strong> には現在 <strong>11 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/naratriptan/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（10 件）
+## 関連ニュース（11 件）
+
+### [髄膜炎菌が公衆衛生上の脅威となるのを防ぐ。](https://news.google.com/rss/articles/CBMijgFBVV95cUxPLWxhdGRlNW82M3ZnZ2RVUHJGS29MMUFBeWNCRVhlQTJOSTFCZWFJaUpuMi0xLU5BWl9Rb3NhVTM0N0dRNTNYVS1hVEI0ZFYycUdiMHl2QUZDeVZBc092N25aSE5nTWFQcmRxX0lkNXVWNWtpMGZ3MnF3bjRmWTk2dThyZk5WSkd3U05zNVNR?oc=5)
+
+2026-12-20 <span class="news-indication-tag">頭痛</span>
+
+<span class="news-basis">対応：「頭痛」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxPLWxhdGRlNW82M3ZnZ2RVUHJGS29MMUFBeWNCRVhlQTJOSTFCZWFJaUpuMi0xLU5BWl9Rb3NhVTM0N0dRNTNYVS1hVEI0ZFYycUdiMHl2QUZDeVZBc092N25aSE5nTWFQcmRxX0lkNXVWNWtpMGZ3MnF3bjRmWTk2dThyZk5WSkd3U05zNVNR?oc=5)
+
+---
 
 ### [髄膜炎菌感染症は、発熱や頭痛といった症状が見過ごされやすいため、危険な病気である。](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZnhCZUlNSk1YOUlpbDZQWFRRWlVwWnVlQTFNdjZQR2g2ZWlwNEF3emZZaDZmel8zd09TeDhOWWp3cVZCQWIwUVdKZlNuNDFpWEVmMTNkbWxwVFJGNnNYRFYyYTIzV0xMY2MxMDl0bzJaaW1xNlhwMk93ZDVZMWE1MFNpaW95VVhrd3dFLS11LXJGS1BST2MzYQ?oc=5)
 

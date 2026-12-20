@@ -3,9 +3,9 @@ layout: default
 title: "変形性膝関節症 (osteoarthritis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "変形性膝関節症 (osteoarthritis) に関する健康ニュース。ニュース 13 件、関連医薬品 16 件。"
+description: "変形性膝関節症 (osteoarthritis) に関する健康ニュース。ニュース 14 件、関連医薬品 16 件。"
 permalink: /news/osteoarthritis/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # 変形性膝関節症 (osteoarthritis) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="変形性膝関節症 (osteoarthritis) に関するニュースは？">
-<strong>変形性膝関節症 (osteoarthritis)</strong> には現在 <strong>13 件</strong>の関連ニュースと 16 件の関連医薬品があります。
+<strong>変形性膝関節症 (osteoarthritis)</strong> には現在 <strong>14 件</strong>の関連ニュースと 16 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -51,13 +51,21 @@ last_modified_at: 2026-12-19
 </ul>
 </div>
 
-## 関連ニュース（13 件）
+## 関連ニュース（14 件）
 
 ### [「変形性膝関節症」で薬は効くのか？ 主要な薬の特徴と気をつけたい副作用を「徹底解説」](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wYmJLZXVsTWoxbERfdjI1eWJtRUlkYkZjMlI4TXdHcE1UUW9EV1RrMXQtRm9vbDJYUlV6dzBOQS1yZlFVbnNIUmhTWlFzS0RqTXNCaUxB?oc=5)
 
 2026-12-18
 
 出典: [現代ビジネス](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wYmJLZXVsTWoxbERfdjI1eWJtRUlkYkZjMlI4TXdHcE1UUW9EV1RrMXQtRm9vbDJYUlV6dzBOQS1yZlFVbnNIUmhTWlFzS0RqTXNCaUxB?oc=5)
+
+---
+
+### [変形性股関節症＜１＞運動療法で痛み軽減へ](https://news.google.com/rss/articles/CBMilgFBVV95cUxOOHN1WG5qdzdWZF96eGhQbGRiYUNpQUJleFBxRTNWSzZBWGxRRzU5Mnp3dGxtdjZoU29GZGJtcVZ1ako0OXRuX1NRdzJvRGZmUk9ZM0g1X1A2bzFPS01GTXhzSl90bXRpYU9FTnIxeDVnZV83Umtac2VOb2tZRFNJN2RYWlBTWUkxYTBENVpnQnYzRkdjMGc?oc=5)
+
+2026-12-16
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxOOHN1WG5qdzdWZF96eGhQbGRiYUNpQUJleFBxRTNWSzZBWGxRRzU5Mnp3dGxtdjZoU29GZGJtcVZ1ako0OXRuX1NRdzJvRGZmUk9ZM0g1X1A2bzFPS01GTXhzSl90bXRpYU9FTnIxeDVnZV83Umtac2VOb2tZRFNJN2RYWlBTWUkxYTBENVpnQnYzRkdjMGc?oc=5)
 
 ---
 

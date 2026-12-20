@@ -42,6 +42,16 @@ last_modified_at: 2026-12-20
 
 ## 関連ニュース（50 件）
 
+### [風邪への抗菌薬削減、高齢者の死亡は増えた？｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pV0hKZjBTaVRNcWtpSGNyLVExOXo0alZHbFZrREFzaWFtOVloVWFKWWY4UWRJZEVaYXk2ZnktdXg1dnhCV3g0UjV2X0QyR0tiTGNVLTJRMVZHZXo5dWlN?oc=5)
+
+2026-12-20 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pV0hKZjBTaVRNcWtpSGNyLVExOXo0alZHbFZrREFzaWFtOVloVWFKWWY4UWRJZEVaYXk2ZnktdXg1dnhCV3g0UjV2X0QyR0tiTGNVLTJRMVZHZXo5dWlN?oc=5)
+
+---
+
 ### [【競輪】斉藤楽、感冒明けの不安一掃する走り！高橋築との連係で連勝だ！～豊橋Ｆ１](https://news.google.com/rss/articles/CBMiYkFVX3lxTE95TlE0X25UTEN5YnE1cjhnOGtVQ3VjSWxwMkRjMU00YmtpQ0R0d2tvT2poZHJPWmRPbGxkMExEVmNrWmx1eGEwQTR5RzdiV0V5N0JieTRHZ09icGNtRVJEZE1n?oc=5)
 
 2026-12-20 <span class="news-indication-tag">感冒</span>
@@ -322,6 +332,16 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [冬の感染症対策を動画で解説！インフルエンザ・ノロウイルスの予防法](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BQVVwd3JOcXB0alJ0Vy1ZaWFIQXZOX3kxUTNFU0tBU3hZY1ZTN3hVQUlDLTV5QnpFZHlHeWIzQ2FZQ3lXVDAwUm5zM2RWSlk?oc=5)
+
+2026-12-15 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
+
+出典: [アットプレス](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BQVVwd3JOcXB0alJ0Vy1ZaWFIQXZOX3kxUTNFU0tBU3hZY1ZTN3hVQUlDLTV5QnpFZHlHeWIzQ2FZQ3lXVDAwUm5zM2RWSlk?oc=5)
+
+---
+
 ### [日本の北と南で気温差50℃ 都心は真冬の寒さ 受診数が増加「寒冷じんましん」要注意 放置すると「アナフィラキシーショック」も](https://news.google.com/rss/articles/CBMigAFBVV95cUxQUXpCWHFKdmRER2cxY21fVXpWNHhZQmhONnRFMEYyVndxeTdmVzdKY21ORXZlaDUtVlFZeEMwMWxyQ18xX3pFZF9JNWF6ZlhIVHM0OGQ1VTNkVVhtc2NwbFRQUkZCbUlGdFdLQ3ZUSTUzT2Z4Z1JZbXF4YzR4akFEQw?oc=5)
 
 2026-12-15 <span class="news-indication-tag">寒冷じんましん</span> <span class="news-indication-tag">アナフィラキシーショック</span>
@@ -399,6 +419,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPYmFTLWlYT1pEZGdFVWRXWGNvVHE2RmJHZXhBWU5OT2Z2blZmOWJZRW5qVDg5SGJzUFBwWU5MSU5CeFNqeG1mQzY0dEZoaGx6LVk4ZHc2Qmw4UVBFV19udXprODB5QUk2aHJHVE02emdOTVJqNEM1cm9ZX3NDcjc4X2ZiYVBpVWZvN2VnSnpYY0xqREhJeHZhd3ZsMy03dw?oc=5)
+
+---
+
+### [RSウイルス「抗体製剤」来年4月にも定期接種開始へ 赤ちゃん重症化の恐れ おたふくかぜワクチンも定期接種化の方針 厚労省](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LQXV0MFoyTC1nTXZZallJV2FseDFxYjZrYTAzMjk4ZUpqQlFINEFrNkl3MDktMWFTNDBTNGtsYnU0eWs2NE9nbzNkSW9Tb0s0eTJMdlFQQ2I2UnNy?oc=5)
+
+2026-12-14 <span class="news-indication-tag">かぜ</span>
+
+<span class="news-basis">対応：「かぜ」→ 予測適応症「風邪 (common cold)」（L5）</span>
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LQXV0MFoyTC1nTXZZallJV2FseDFxYjZrYTAzMjk4ZUpqQlFINEFrNkl3MDktMWFTNDBTNGtsYnU0eWs2NE9nbzNkSW9Tb0s0eTJMdlFQQ2I2UnNy?oc=5)
 
 ---
 
@@ -509,36 +539,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
 
 出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
-
----
-
-### [石川・能美市の寺井小で集団かぜ 3年2組は31人中9人が欠席し学級閉鎖に](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rem5kTl8tLThtaUkzcFh3a0FDcTZJUjFTOVFheW9Wa1dRdURQVHpRX3hHNTFmQVA0X1dtMm9Ya3dSUUI3XzZ0b0tKQXhvdHI0bmo3STBrbGd4QQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">かぜ</span>
-
-<span class="news-basis">対応：「かぜ」→ 予測適応症「風邪 (common cold)」（L5）</span>
-
-出典: [石川テレビ](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rem5kTl8tLThtaUkzcFh3a0FDcTZJUjFTOVFheW9Wa1dRdURQVHpRX3hHNTFmQVA0X1dtMm9Ya3dSUUI3XzZ0b0tKQXhvdHI0bmo3STBrbGd4QQ?oc=5) · [FNNプライムオンライン](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9yc1FDckNCY1B5T1huUF9XdHdkOVFpdDZXTWlCbnB1MTd6Y2M3OWV6VnRWNk1Da3dXRFZDdzBsS09zNEVrOUNacXpPM2tlQQ?oc=5)
-
----
-
-### [『前立腺肥大症』の人が風邪のとき避けたい市販薬は？ “尿が出なくなる”成分に注意【Gallery】](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qSThSY3VmTjNybEt4SEdkeTdDYVZRRzZmYVRKd3FFY2dJeWNpamJMWi1GbF8tS0xJTE5LNlBrYXRVbmZBaC1zVmxOVF9uaVQzN3NVNnFDaHNkN1JtVVlfN2J4MGU2OVE?oc=5)
-
-2026-12-10 <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
-
-出典: [メディカルドック](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qSThSY3VmTjNybEt4SEdkeTdDYVZRRzZmYVRKd3FFY2dJeWNpamJMWi1GbF8tS0xJTE5LNlBrYXRVbmZBaC1zVmxOVF9uaVQzN3NVNnFDaHNkN1JtVVlfN2J4MGU2OVE?oc=5)
-
----
-
-### [おおかぜ61 (@vhy0VkA8FF1hPLU) on X](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9CbHBKbExhMjRFRTROZnhJdU5oSU01bmZqNl96R0twY0xId3RfWG1ESDh1QlJwYlJ3X3k4?oc=5)
-
-2026-12-10 <span class="news-indication-tag">かぜ</span>
-
-<span class="news-basis">対応：「かぜ」→ 予測適応症「風邪 (common cold)」（L5）</span>
-
-出典: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9CbHBKbExhMjRFRTROZnhJdU5oSU01bmZqNl96R0twY0xId3RfWG1ESDh1QlJwYlJ3X3k4?oc=5)
 
 ---
 

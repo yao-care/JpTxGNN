@@ -42,6 +42,16 @@ last_modified_at: 2026-12-20
 
 ## 関連ニュース（50 件）
 
+### [白血病患者は単に「一日一日を生きている」だけなのでしょうか？](https://news.google.com/rss/articles/CBMifkFVX3lxTFBoVVdiWGk1b3g3eHdrSWdBRDJiMGpyRWdtRkZ0UVozcEZ0MVdBWlhJUGhYc2VhNWdaS0F3am1wbzk2YXo2T21RTzZkd0JPNGxoQ3o4YWkxVVdQc3pqaHJ4UTN0UlhRZWxRSktBbXJzUjZmeHZIM3Bzdkg4TFlCZw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 予測適応症「monocytic leukemia」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTFBoVVdiWGk1b3g3eHdrSWdBRDJiMGpyRWdtRkZ0UVozcEZ0MVdBWlhJUGhYc2VhNWdaS0F3am1wbzk2YXo2T21RTzZkd0JPNGxoQ3o4YWkxVVdQc3pqaHJ4UTN0UlhRZWxRSktBbXJzUjZmeHZIM3Bzdkg4TFlCZw?oc=5)
+
+---
+
 ### [何カ月も腹痛を我慢した中2女子、下された診断は「がん」だった。親が気づきたい10代のSOS【漫画3選】(レタスクラブ)](https://news.yahoo.co.jp/articles/bdb4035733a676a01db2e87bbf2023b143caf857?source=rss)
 
 2026-12-20 <span class="news-indication-tag">がん</span>
@@ -49,6 +59,26 @@ last_modified_at: 2026-12-20
 <span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L1）、予測適応症「原発性肺リンパ腫 (primary pulmonary lymphoma)」（L4）、予測適応症「肺芽腫 (pulmonary blastoma)」（L3）</span>
 
 出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/bdb4035733a676a01db2e87bbf2023b143caf857?source=rss)
+
+---
+
+### [脳が癌の転移と闘うのを助ける「星」を発見。](https://news.google.com/rss/articles/CBMif0FVX3lxTFBzY3R0cmlmNDVJeFpfRmJhRTJ6eVdjVkQycW00X0lEc3VrMmRza0FFTzI4Q2JIU2dMMGpJRHZPenpFcFBHQnJrWHh5RW5UZm9lWHpNdDBMQU9tTl95dm5Ka3piSnZRNURLeks1cjZ0ODRCWTYxVzA1T2pyMUFMRFU?oc=5)
+
+2026-12-20 <span class="news-indication-tag">癌</span>
+
+<span class="news-basis">対応：「癌」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L1）、予測適応症「原発性肺リンパ腫 (primary pulmonary lymphoma)」（L4）、予測適応症「肺芽腫 (pulmonary blastoma)」（L3）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTFBzY3R0cmlmNDVJeFpfRmJhRTJ6eVdjVkQycW00X0lEc3VrMmRza0FFTzI4Q2JIU2dMMGpJRHZPenpFcFBHQnJrWHh5RW5UZm9lWHpNdDBMQU9tTl95dm5Ka3piSnZRNURLeks1cjZ0ODRCWTYxVzA1T2pyMUFMRFU?oc=5)
+
+---
+
+### [がん患者は低カロリー食を摂るべきではありません。](https://news.google.com/rss/articles/CBMimwFBVV95cUxOLUxIeXlscGRtazktcWZkZnBwRy1QNFZDQ0RLM2NYY1hOLWZVNUZnNG1iZy1GSHVVNUtNUXRYVngtb2o0QUdya1EtWS1jSG1GMm9oRGdjUEtPSnhfMFZTNkZIRGZ2aEExN0thdG9tRnZFbHNfQ3ZUMzdMZnRaLUh4WHViRXpHOTVWdTFJME1NMU1oZUQxRkpQX0MxNA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L1）、予測適応症「原発性肺リンパ腫 (primary pulmonary lymphoma)」（L4）、予測適応症「肺芽腫 (pulmonary blastoma)」（L3）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxOLUxIeXlscGRtazktcWZkZnBwRy1QNFZDQ0RLM2NYY1hOLWZVNUZnNG1iZy1GSHVVNUtNUXRYVngtb2o0QUdya1EtWS1jSG1GMm9oRGdjUEtPSnhfMFZTNkZIRGZ2aEExN0thdG9tRnZFbHNfQ3ZUMzdMZnRaLUh4WHViRXpHOTVWdTFJME1NMU1oZUQxRkpQX0MxNA?oc=5)
 
 ---
 
@@ -272,16 +302,6 @@ last_modified_at: 2026-12-20
 
 ---
 
-### [ギリアド、免疫療法が適応とならない「ホルモン受容体陰性かつ HER2陰性の手術不能又は再発乳癌」の一次治療として抗体薬物複合体「トロデルビ点滴静注用200mg」に対する適応追加の承認を取得](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vcDlBNXp6QkpIalh6Y2xaQWdXaHZZSWd4cjdlRVRZM1hjVFQ0Sm4xVGVJMVJoXzB5WkVUVzZHbEtHTkZPUlowcjFHQkxXNG1uRnhTVHJrM09tbjg?oc=5)
-
-2026-12-18 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
-
-出典: [共同通信PRワイヤー](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vcDlBNXp6QkpIalh6Y2xaQWdXaHZZSWd4cjdlRVRZM1hjVFQ0Sm4xVGVJMVJoXzB5WkVUVzZHbEtHTkZPUlowcjFHQkxXNG1uRnhTVHJrM09tbjg?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0ZXNuYkh2LWZPRkVGN1dyM01oRl8yeS1xTEVSWk9FRTRZT09RVm5iQVFSVS1EajFQNkNzUVUydF9tY1prQXJlTmxEb3BlMUlTRGhUTzJsLW42M19XbzA5UjVn?oc=5)
-
----
-
 ### [抗PD-1抗体/抗悪性腫瘍剤「キイトルーダ®」「キイジェクト®」「パドセブ™」との併用療法について膀胱癌における術前・術後補助療法としての承認を取得](https://news.google.com/rss/articles/CBMiXkFVX3lxTE44QjV2ekk4aTh0WE54NWdCOHIwYWpOZjFtMXRDaTFHWDJPQWZKTlNGUG1PNWZZNTZGZzNDVF95V3VIaUZsUmZqVzlyZkJnOGJicVQwczMwMGRrZFA1SlE?oc=5)
 
 2026-12-18 <span class="news-indication-tag">悪性腫瘍</span> <span class="news-indication-tag">膀胱癌</span>
@@ -289,6 +309,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">対応：「悪性腫瘍」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L1）、予測適応症「原発性肺リンパ腫 (primary pulmonary lymphoma)」（L4）、予測適応症「肺芽腫 (pulmonary blastoma)」（L3）</span>
 
 出典: [MSD](https://news.google.com/rss/articles/CBMiXkFVX3lxTE44QjV2ekk4aTh0WE54NWdCOHIwYWpOZjFtMXRDaTFHWDJPQWZKTlNGUG1PNWZZNTZGZzNDVF95V3VIaUZsUmZqVzlyZkJnOGJicVQwczMwMGRrZFA1SlE?oc=5)
+
+---
+
+### [ギリアド、免疫療法が適応とならない「ホルモン受容体陰性かつ HER2陰性の手術不能又は再発乳癌」の一次治療として抗体薬物複合体「トロデルビ点滴静注用200mg」に対する適応追加の承認を取得](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vcDlBNXp6QkpIalh6Y2xaQWdXaHZZSWd4cjdlRVRZM1hjVFQ0Sm4xVGVJMVJoXzB5WkVUVzZHbEtHTkZPUlowcjFHQkxXNG1uRnhTVHJrM09tbjg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
+
+出典: [共同通信PRワイヤー](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vcDlBNXp6QkpIalh6Y2xaQWdXaHZZSWd4cjdlRVRZM1hjVFQ0Sm4xVGVJMVJoXzB5WkVUVzZHbEtHTkZPUlowcjFHQkxXNG1uRnhTVHJrM09tbjg?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0ZXNuYkh2LWZPRkVGN1dyM01oRl8yeS1xTEVSWk9FRTRZT09RVm5iQVFSVS1EajFQNkNzUVUydF9tY1prQXJlTmxEb3BlMUlTRGhUTzJsLW42M19XbzA5UjVn?oc=5)
 
 ---
 
@@ -504,41 +534,11 @@ last_modified_at: 2026-12-20
 
 ### [バリウム検査と胸部X線検査は本当に有効か がん検診の2つの疑問](https://news.google.com/rss/articles/CBMihwFBVV95cUxOMmZWVVFBNklkRnM1NUp1VVg2NVZxdFN4ZG9vd195SWszQjJjYndDMXo0VGNXbGtyal9TUS1jSnBLbFQyUmFEMUpCeDBidGRYS05Hb2szYmRZUzZfM2t1NXhoNG1COTJEX2F3VDhfLUpnNFlUSTExbWFGVk1mcDd6Yk5HNkhPRDg?oc=5)
 
-2026-12-16 <span class="news-indication-tag">がん</span>
+2026-12-16 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
 
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L1）、予測適応症「原発性肺リンパ腫 (primary pulmonary lymphoma)」（L4）、予測適応症「肺芽腫 (pulmonary blastoma)」（L3）</span>
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L1）、予測適応症「原発性肺リンパ腫 (primary pulmonary lymphoma)」（L4）、予測適応症「肺芽腫 (pulmonary blastoma)」（L3）；「乳がん」→ 既存の適応症</span>
 
 出典: [日経Gooday](https://news.google.com/rss/articles/CBMihwFBVV95cUxOMmZWVVFBNklkRnM1NUp1VVg2NVZxdFN4ZG9vd195SWszQjJjYndDMXo0VGNXbGtyal9TUS1jSnBLbFQyUmFEMUpCeDBidGRYS05Hb2szYmRZUzZfM2t1NXhoNG1COTJEX2F3VDhfLUpnNFlUSTExbWFGVk1mcDd6Yk5HNkhPRDg?oc=5)
-
----
-
-### [バリウム検査と胸部X線検査は本当に有効か がん検診の2つの疑問](https://news.google.com/rss/articles/CBMijAFBVV95cUxPMUxsbmlKSXFobURTamdIM3duMlN3b1VEYTVUeXhRMXFyblBRSERVQnY4WU1nOEkzdEZINjVTQ0hXQkpkcko1T2kxSFJtNnQxb3lUN0V1cDBWSWY1aHVjbm02Ynh4bVdPOEJKRktsVi1odDM2NThQZ3I4MzNtdkNzQjdHOTVHNi03WjdlTg?oc=5)
-
-2026-12-16 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L1）、予測適応症「原発性肺リンパ腫 (primary pulmonary lymphoma)」（L4）、予測適応症「肺芽腫 (pulmonary blastoma)」（L3）</span>
-
-出典: [日経Gooday](https://news.google.com/rss/articles/CBMijAFBVV95cUxPMUxsbmlKSXFobURTamdIM3duMlN3b1VEYTVUeXhRMXFyblBRSERVQnY4WU1nOEkzdEZINjVTQ0hXQkpkcko1T2kxSFJtNnQxb3lUN0V1cDBWSWY1aHVjbm02Ynh4bVdPOEJKRktsVi1odDM2NThQZ3I4MzNtdkNzQjdHOTVHNi03WjdlTg?oc=5)
-
----
-
-### [ジャガー横田65歳 大腸の悪性腫瘍公表後の復帰戦で勝利 (2026年12月16日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE93QzRLdS1RN2JGdzdHWkF4bndNekZGM0dZcFBweWh1cHl3eGs2Y01UWm1IWDloeTNUUVdWcmxtX2tZNnJOaVJCVmpmbGlTbXJrWHJpbnE3OTJ0WXV2bnc?oc=5)
-
-2026-12-16 <span class="news-indication-tag">悪性腫瘍</span>
-
-<span class="news-basis">対応：「悪性腫瘍」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L1）、予測適応症「原発性肺リンパ腫 (primary pulmonary lymphoma)」（L4）、予測適応症「肺芽腫 (pulmonary blastoma)」（L3）</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE93QzRLdS1RN2JGdzdHWkF4bndNekZGM0dZcFBweWh1cHl3eGs2Y01UWm1IWDloeTNUUVdWcmxtX2tZNnJOaVJCVmpmbGlTbXJrWHJpbnE3OTJ0WXV2bnc?oc=5)
-
----
-
-### [【画像】ジャガー横田65歳 大腸の悪性腫瘍公表後の復帰戦で勝利](https://news.google.com/rss/articles/CBMifEFVX3lxTE1QTlFDTkVaaDNsczFRQzlVTTE3aXRJejBydU5pZWNjR1NEMEpIbER3QVpyNVIxbWFJQTBjUXVDdUJwNW9Zbndjb1plazFreVhTRW80cVBqUHdJMkJYQklWMnhTbm53NnZQUGk0MmxZaVdnYTE5M2xoaWRYR1E?oc=5)
-
-2026-12-16 <span class="news-indication-tag">悪性腫瘍</span>
-
-<span class="news-basis">対応：「悪性腫瘍」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L1）、予測適応症「原発性肺リンパ腫 (primary pulmonary lymphoma)」（L4）、予測適応症「肺芽腫 (pulmonary blastoma)」（L3）</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE1QTlFDTkVaaDNsczFRQzlVTTE3aXRJejBydU5pZWNjR1NEMEpIbER3QVpyNVIxbWFJQTBjUXVDdUJwNW9Zbndjb1plazFreVhTRW80cVBqUHdJMkJYQklWMnhTbm53NnZQUGk0MmxZaVdnYTE5M2xoaWRYR1E?oc=5)
 
 ---
 

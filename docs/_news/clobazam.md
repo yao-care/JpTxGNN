@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Clobazam に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/clobazam/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-20
 ---
 
 # Clobazam 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Clobazam に関するニュースは？">
-<strong>Clobazam</strong> には現在 <strong>1 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Clobazam</strong> には現在 <strong>2 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（1 件）
+## 関連ニュース（2 件）
+
+### [高齢発症てんかんは少量の薬で止められる！ 選択される5剤とは](https://news.google.com/rss/articles/CBMieEFVX3lxTFB1VTdVV2tuNF91Z01sTVJKMVJFYVNJWml6LVNBTU5iVXE1bDFlUEpMSlNTeTZlVHFwVmNBWE9pOFhGWWo1ZDF1TkZBbk9XOU9XdFp0T1RKRXVXb1EzZzYtUHVuSGk3bjAwRldnMC1WYTlUdnFRS0gzMw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">てんかん</span>
+
+<span class="news-basis">対応：「てんかん」→ 既存の適応症</span>
+
+出典: [日経メディカル](https://news.google.com/rss/articles/CBMieEFVX3lxTFB1VTdVV2tuNF91Z01sTVJKMVJFYVNJWml6LVNBTU5iVXE1bDFlUEpMSlNTeTZlVHFwVmNBWE9pOFhGWWo1ZDF1TkZBbk9XOU9XdFp0T1RKRXVXb1EzZzYtUHVuSGk3bjAwRldnMC1WYTlUdnFRS0gzMw?oc=5)
+
+---
 
 ### [【薬価収載情報】抗てんかん薬「エキスコプリ」など16製品（11月13日収載）](https://news.google.com/rss/articles/CBMiYEFVX3lxTE40Q0ZrbjBaeGxBcndfdlF1a2RvV1RQRDhVeWc2S0tZSzJreGJZcVY5NHBJUG5KSXQxZDVsVV9rVnR0MnAwUmk4akVQcDhRYTh1S1Etd240QlRuclRJazFyTQ?oc=5)
 

@@ -48,6 +48,26 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [脳が癌の転移と闘うのを助ける「星」を発見。](https://news.google.com/rss/articles/CBMif0FVX3lxTFBzY3R0cmlmNDVJeFpfRmJhRTJ6eVdjVkQycW00X0lEc3VrMmRza0FFTzI4Q2JIU2dMMGpJRHZPenpFcFBHQnJrWHh5RW5UZm9lWHpNdDBMQU9tTl95dm5Ka3piSnZRNURLeks1cjZ0ODRCWTYxVzA1T2pyMUFMRFU?oc=5)
+
+2026-12-20 <span class="news-indication-tag">癌</span>
+
+<span class="news-basis">対応：「癌」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTFBzY3R0cmlmNDVJeFpfRmJhRTJ6eVdjVkQycW00X0lEc3VrMmRza0FFTzI4Q2JIU2dMMGpJRHZPenpFcFBHQnJrWHh5RW5UZm9lWHpNdDBMQU9tTl95dm5Ka3piSnZRNURLeks1cjZ0ODRCWTYxVzA1T2pyMUFMRFU?oc=5)
+
+---
+
+### [がん患者は低カロリー食を摂るべきではありません。](https://news.google.com/rss/articles/CBMimwFBVV95cUxOLUxIeXlscGRtazktcWZkZnBwRy1QNFZDQ0RLM2NYY1hOLWZVNUZnNG1iZy1GSHVVNUtNUXRYVngtb2o0QUdya1EtWS1jSG1GMm9oRGdjUEtPSnhfMFZTNkZIRGZ2aEExN0thdG9tRnZFbHNfQ3ZUMzdMZnRaLUh4WHViRXpHOTVWdTFJME1NMU1oZUQxRkpQX0MxNA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxOLUxIeXlscGRtazktcWZkZnBwRy1QNFZDQ0RLM2NYY1hOLWZVNUZnNG1iZy1GSHVVNUtNUXRYVngtb2o0QUdya1EtWS1jSG1GMm9oRGdjUEtPSnhfMFZTNkZIRGZ2aEExN0thdG9tRnZFbHNfQ3ZUMzdMZnRaLUh4WHViRXpHOTVWdTFJME1NMU1oZUQxRkpQX0MxNA?oc=5)
+
+---
+
 ### [【闘病】リンパ節転移が多数… 『乳がん』で全摘・抗がん剤・放射線を経験した50代女性 (2026年12月20日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFB5VDBETVQ0M2VTWnotc3pmWS1hZFhURnRGQW9udl83OWZYc2JwUWx4bXRvaEdCT19ac1JBSVRvbmhDeXlrdFN4RHJKSFNUSVM2cmcxVW1rUWFmcVh1UXc?oc=5)
 
 2026-12-20 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
@@ -340,7 +360,7 @@ last_modified_at: 2026-12-20
 
 ### [バリウム検査と胸部X線検査は本当に有効か がん検診の2つの疑問](https://news.google.com/rss/articles/CBMihwFBVV95cUxOMmZWVVFBNklkRnM1NUp1VVg2NVZxdFN4ZG9vd195SWszQjJjYndDMXo0VGNXbGtyal9TUS1jSnBLbFQyUmFEMUpCeDBidGRYS05Hb2szYmRZUzZfM2t1NXhoNG1COTJEX2F3VDhfLUpnNFlUSTExbWFGVk1mcDd6Yk5HNkhPRDg?oc=5)
 
-2026-12-16 <span class="news-indication-tag">がん</span>
+2026-12-16 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
 
 <span class="news-basis">対応：「がん」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
 
@@ -468,6 +488,16 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [小細胞肺がん（１）抗がん剤と放射線併用](https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ0JYZFA5QWhmeHpYOWV3amlNbE05d1hUMGh2M2J1V3BXUHJnWVZia004ZUkyeFE4V1hDZFhleTdvNXNVVzNOLTlfVlpvSUZpdXBQN0ZrZ3RpVWF3WnFFU2k5S0R5OWMtWVlWYUNaNXdKYzFhVnFEYXRMelp6SmdpbkkyZkE1TzhoYW1jc2o2X2xzTk82ekE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">小細胞肺がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ0JYZFA5QWhmeHpYOWV3amlNbE05d1hUMGh2M2J1V3BXUHJnWVZia004ZUkyeFE4V1hDZFhleTdvNXNVVzNOLTlfVlpvSUZpdXBQN0ZrZ3RpVWF3WnFFU2k5S0R5OWMtWVlWYUNaNXdKYzFhVnFEYXRMelp6SmdpbkkyZkE1TzhoYW1jc2o2X2xzTk82ekE?oc=5)
+
+---
+
 ### [高校生、がん患者支える 帽子作製／ホスピスの装飾／寄付 県立盛岡一高の5人 当事者から感謝の声 ／岩手](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1COXp0cUhtcnA4TVB6bnVHOWhmX0cxVFd1b3lSdWhpZWRwc29PN19YalVYaTV6SGRadE92XzZZRzVjTGx3V0ozY3hJZGFVOEtMa2lNZkppNkYtbVFhVGMxbm9oRmJRaWFH?oc=5)
 
 2026-12-16 <span class="news-indication-tag">がん</span>
@@ -505,36 +535,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">対応：「胃がん」→ 既存の適応症</span>
 
 出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE1QRHBNQ2RWVV9FTFlURUUxU3J1YzRmcmFhTFQ0TG1IMnR0NXdTOG04cmJXOWNOaTNuelBVNFNVdVE2VnlxQ3g0dThSM2pKcF9Mb3BSa0VDX25vSlR0c1dkRWtGUWhDUXJwN1RIQUppdzljTGlMOUotcVdpT0rSAYIBQVVfeXFMT0FaZ01rblNpWlZ3UmdFR0kzYU5BT0t5NkFWUFZmNTBTdVQ1ZzQzbTlfTEc0eC03S3cya1d5Wkd6anRWanA5a1hVYzJkNHloZzVGekpsNGFRQXVGTHNWcGgwMjFDc1pXVXpDUHBRdzFoRDZlZkJKMnVlR1VEUFNCODBHUQ?oc=5)
-
----
-
-### [「４年目の今年も行けることに感謝」がんサバイバー・秋野暢子がひとり旅に「行ってらっしゃーい」「素敵な旅行に」（スポーツ報知）](https://news.google.com/rss/articles/CBMif0FVX3lxTFByeVYyamgzbnNOR1dvNVI2b09qWkdoN2xDZ2tHWmh5dk5MYnI5NlZzTUNrc1VJWkpMNkI1OVhDN3A3WUpGWUgwQTJjbDJEbXI1bFdMY2NXaFJXMy15VjF1YmN1dDN0RDcxT1ZNeXBqRGNfZ0ozZnBBWldZcThrTGM?oc=5)
-
-2026-12-16 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFByeVYyamgzbnNOR1dvNVI2b09qWkdoN2xDZ2tHWmh5dk5MYnI5NlZzTUNrc1VJWkpMNkI1OVhDN3A3WUpGWUgwQTJjbDJEbXI1bFdMY2NXaFJXMy15VjF1YmN1dDN0RDcxT1ZNeXBqRGNfZ0ozZnBBWldZcThrTGM?oc=5)
-
----
-
-### [「がん」を正しく学ぶ 徳島大学医学部の学生が高校生に特別授業【徳島】](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5udzA3bU42MTJsdGk0Tm9LYTl6aWRMa0ExNDZWdThUeDhTWmlZbzd6bGxrNkctSVFiQUtlVUlobkVfXzNBVlo5QXM1cw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
-
-出典: [TVer](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5udzA3bU42MTJsdGk0Tm9LYTl6aWRMa0ExNDZWdThUeDhTWmlZbzd6bGxrNkctSVFiQUtlVUlobkVfXzNBVlo5QXM1cw?oc=5)
-
----
-
-### [【 堀ちえみ 】年内最後の舌がん手術後のリハビリ「来年はリハビリが始まり、まる8年になります。さらに頑張ろう」](https://news.google.com/rss/articles/CBMif0FVX3lxTFB4WFdoMGpHUzVvbVhtVjNibkhLaldHVnlkVjJJQWxfRDE0MC1iTzJrcnZDRDNqNktTYTZSTnVEdklaeUNqclZWWnVBV29CSElrZm8td0RUSVlCZzA0WlpfTmF2VF9MWklqdTVHRUtKNmgzOWZ4TXdPaEltLVFZY00?oc=5)
-
-2026-12-16 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「悪性胸膜中皮腫 (malignant pleural mesothelioma)」（L3）</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFB4WFdoMGpHUzVvbVhtVjNibkhLaldHVnlkVjJJQWxfRDE0MC1iTzJrcnZDRDNqNktTYTZSTnVEdklaeUNqclZWWnVBV29CSElrZm8td0RUSVlCZzA0WlpfTmF2VF9MWklqdTVHRUtKNmgzOWZ4TXdPaEltLVFZY00?oc=5) · [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBKQTdTNnFaYmhsVEplS015NWFFSXNyX0NPQS12NXRiMGkwVHFjcmdNVW41eEhSblNLWXVTaTJNWGw2SUpCQlJIaXVlMDVMVmo2ZjB5QXNFSQ?oc=5)
 
 ---
 

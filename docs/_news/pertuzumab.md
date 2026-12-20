@@ -170,6 +170,16 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [バリウム検査と胸部X線検査は本当に有効か がん検診の2つの疑問](https://news.google.com/rss/articles/CBMihwFBVV95cUxOMmZWVVFBNklkRnM1NUp1VVg2NVZxdFN4ZG9vd195SWszQjJjYndDMXo0VGNXbGtyal9TUS1jSnBLbFQyUmFEMUpCeDBidGRYS05Hb2szYmRZUzZfM2t1NXhoNG1COTJEX2F3VDhfLUpnNFlUSTExbWFGVk1mcDd6Yk5HNkhPRDg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [日経Gooday](https://news.google.com/rss/articles/CBMihwFBVV95cUxOMmZWVVFBNklkRnM1NUp1VVg2NVZxdFN4ZG9vd195SWszQjJjYndDMXo0VGNXbGtyal9TUS1jSnBLbFQyUmFEMUpCeDBidGRYS05Hb2szYmRZUzZfM2t1NXhoNG1COTJEX2F3VDhfLUpnNFlUSTExbWFGVk1mcDd6Yk5HNkhPRDg?oc=5)
+
+---
+
 ### [「乳がん」の手術と同時に乳房を再建できる？再建の“2つのタイミング”と選び方 (2026年12月16日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5WkZJNUx0UU50R0J1SEV2aWloeXFPQVVQMW8yLTFZbE5NNTFCbmRmZXV3bHRTM05lLWFYMm1nSThKd1U5eVctNmFVbDhIcG9LbWdXZy1MMlZ5VmR3cEE?oc=5)
 
 2026-12-16 <span class="news-indication-tag">乳がん</span>
@@ -527,16 +537,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aV2hva01xbVo0ZUxETzhUNy11VnQtN1U5Uk5zVnB1ekw4MDg2Y0VpdldLcDNsdHM3RmJIN05EZzBtRHU1SFVpRFJiV1J5TkFadVcxUHVCcGszbHVhbUFz?oc=5)
-
----
-
-### [難治性乳がん・膵がんに有効なsiRNAの開発に成功／東大医科研｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tRW0ydngwODJUbndpdTVlNGZOaXBpOGlMSWJqRXVuS3dYbHpXZHREZHZxX2VsM3QzbU5yRkdURjBrWGlBVUZKclRHT2lNRnFlanI3SFFvajE5eHFYNElV?oc=5)
-
-2026-12-09 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tRW0ydngwODJUbndpdTVlNGZOaXBpOGlMSWJqRXVuS3dYbHpXZHREZHZxX2VsM3QzbU5yRkdURjBrWGlBVUZKclRHT2lNRnFlanI3SFFvajE5eHFYNElV?oc=5)
 
 ---
 

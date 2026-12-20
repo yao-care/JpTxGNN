@@ -51,13 +51,23 @@ last_modified_at: 2026-12-20
 
 ---
 
-### [警告：RSウイルスは肺炎や重度の呼吸不全を引き起こす可能性があります。](https://news.google.com/rss/articles/CBMif0FVX3lxTE9zUl9XOXI2dGJQekFvLVM5WkRWdWg3S1JMT2ZoamhjYnl2V2tHc1JPV3pUR0lmQmJmWHRoc3JyeU1VZnNnYnhteTQ3b0tQQmJSMUEwb3lVeERWYXIwUnV5TWVJVkQ0dVM4bFlwcnptX0RwUjNXNVpKS0hlMURYTTA?oc=5)
+### [65歳以上は要注意…肺炎の主な原因“肺炎球菌”　入院リスク減へ新ワクチンで予防強化を](https://news.google.com/rss/articles/CBMihAFBVV95cUxPTkExclR3Ry1kNmZ3UFcxUjgwbUh0RWtXVkRObGlmT3Yxekc5Sm9xN0JiMDNpSzNPbGtJbERKY2NNV0FnX2g5UHp4ZWxfZTc3UnZTM1dobVVMTVA1ZnphTTV0T0V2VjFjUDYzc1VwY29Ib2FqTGwteE9OMDVhNFBxX0dtRzTSAXdBVV95cUxNUkhtclYwaVY3N2JSUmZsVF9tdmxMZ2N3ajRxTFpJYzZMcU4xMXN3UHRWTEVLX1pkSnpFZTViMmVsa2RoYWMycHNJR1BzUUIwMTg2OFFmZ3Y0b2hKc0dPM0dLeF9LODE2MndyVnlDUE5pMFhTSVJhWQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMihAFBVV95cUxPTkExclR3Ry1kNmZ3UFcxUjgwbUh0RWtXVkRObGlmT3Yxekc5Sm9xN0JiMDNpSzNPbGtJbERKY2NNV0FnX2g5UHp4ZWxfZTc3UnZTM1dobVVMTVA1ZnphTTV0T0V2VjFjUDYzc1VwY29Ib2FqTGwteE9OMDVhNFBxX0dtRzTSAXdBVV95cUxNUkhtclYwaVY3N2JSUmZsVF9tdmxMZ2N3ajRxTFpJYzZMcU4xMXN3UHRWTEVLX1pkSnpFZTViMmVsa2RoYWMycHNJR1BzUUIwMTg2OFFmZ3Y0b2hKc0dPM0dLeF9LODE2MndyVnlDUE5pMFhTSVJhWQ?oc=5)
+
+---
+
+### [警告：RSウイルスは肺炎や重度の呼吸不全を引き起こします。80%以上の子どもが感染する可能性があります。](https://news.google.com/rss/articles/CBMilwFBVV95cUxOb1oyUDh5WS12QzVMZkJjaUFzbWMwYzZjYVdrUDl1S01TT2FIRUl1OENJcmk4NEt4bDZscTRWRU90MzlvRkhnanRXMHBFaW1oWktFQWFaWnRIYzEweTVwTFpGaU1xRV9rbHhmLXdQQmZtclg3emR4UGdoVjZ4TjA5dHNaOWQ0R290akFFdFczbmpWNENnOWFr?oc=5)
 
 2026-12-19 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">呼吸不全</span>
 
 <span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
 
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE9zUl9XOXI2dGJQekFvLVM5WkRWdWg3S1JMT2ZoamhjYnl2V2tHc1JPV3pUR0lmQmJmWHRoc3JyeU1VZnNnYnhteTQ3b0tQQmJSMUEwb3lVeERWYXIwUnV5TWVJVkQ0dVM4bFlwcnptX0RwUjNXNVpKS0hlMURYTTA?oc=5) · [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOb1oyUDh5WS12QzVMZkJjaUFzbWMwYzZjYVdrUDl1S01TT2FIRUl1OENJcmk4NEt4bDZscTRWRU90MzlvRkhnanRXMHBFaW1oWktFQWFaWnRIYzEweTVwTFpGaU1xRV9rbHhmLXdQQmZtclg3emR4UGdoVjZ4TjA5dHNaOWQ0R290akFFdFczbmpWNENnOWFr?oc=5)
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOb1oyUDh5WS12QzVMZkJjaUFzbWMwYzZjYVdrUDl1S01TT2FIRUl1OENJcmk4NEt4bDZscTRWRU90MzlvRkhnanRXMHBFaW1oWktFQWFaWnRIYzEweTVwTFpGaU1xRV9rbHhmLXdQQmZtclg3emR4UGdoVjZ4TjA5dHNaOWQ0R290akFFdFczbmpWNENnOWFr?oc=5)
 
 ---
 
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">対応：「敗血症」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxOdUZ2VTNRRDRJeDlpV0ZsaHFuSlMwUFNTZmtMZmJSQ0hucXlBZUp6bDBMbEE5UVJ5dUNBeW9UQWtoQmVaakYzRWthMEtYT01JZ2dZem1NbDNkTG1uckFfY09MVFZnYnBGMEdndjhNX2xzTlJiVzhjUFRxVlhYVmJwQXVaMkhvbF8xMnhLUUNCZnFJSVRES3dNV002VQ?oc=5)
-
----
-
-### [リウマチ患者向けの握力計開発、メディエリアサポート 指関節の変形や痛みある人も使いやすく](https://news.google.com/rss/articles/CBMibEFVX3lxTE1jZHhGdUdRYWN0ZGxUc19hX0llTWNDejk2dVJIRUstUERQcHd1bjVrTi1HaDJOenk5TklQMm1DOHNrTzE0a0ZqVV9iQUZaYnhVd2xDZTVyMUZ6bG1oUlZSQUF0MFdhdmV0bmRYaQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">リウマチ</span>
-
-<span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMibEFVX3lxTE1jZHhGdUdRYWN0ZGxUc19hX0llTWNDejk2dVJIRUstUERQcHd1bjVrTi1HaDJOenk5TklQMm1DOHNrTzE0a0ZqVV9iQUZaYnhVd2xDZTVyMUZ6bG1oUlZSQUF0MFdhdmV0bmRYaQ?oc=5)
 
 ---
 

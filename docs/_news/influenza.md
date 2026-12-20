@@ -184,6 +184,14 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [冬の感染症対策を動画で解説！インフルエンザ・ノロウイルスの予防法](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BQVVwd3JOcXB0alJ0Vy1ZaWFIQXZOX3kxUTNFU0tBU3hZY1ZTN3hVQUlDLTV5QnpFZHlHeWIzQ2FZQ3lXVDAwUm5zM2RWSlk?oc=5)
+
+2026-12-15
+
+出典: [アットプレス](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BQVVwd3JOcXB0alJ0Vy1ZaWFIQXZOX3kxUTNFU0tBU3hZY1ZTN3hVQUlDLTV5QnpFZHlHeWIzQ2FZQ3lXVDAwUm5zM2RWSlk?oc=5)
+
+---
+
 ### [冬の感染症対策を動画で解説！インフルエンザ・ノロウイルスの予防法](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9KSlFXaGx1ZE1LbllmeERVV0RfME4zTHh1a2hVWTV1TFBFSk56MzV1ZUtsQkxHTjgyMDZUNzhsTjVHVlg5dDdz?oc=5)
 
 2026-12-15
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-20
 2026-12-09
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/973d9a1cb9d051459f552db46fd3e7da9d1f2e32?source=rss)
-
----
-
-### [LA郡でインフルエンザの感染急増、発熱長引き目の充血ともなう「アデノウイルス」も流行中（12/8） - LALALA USA](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5jempaNktpa2pRSVlBZG9JTVJ0STBvOUxLUExaWVhHY1hkbmtQaVBhTkRId2JMSGI5NnBmTlVDV05DamJkZ3drSG95WlM?oc=5)
-
-2026-12-09
-
-出典: [LALALA USA](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5jempaNktpa2pRSVlBZG9JTVJ0STBvOUxLUExaWVhHY1hkbmtQaVBhTkRId2JMSGI5NnBmTlVDV05DamJkZ3drSG95WlM?oc=5)
 
 ---
 
