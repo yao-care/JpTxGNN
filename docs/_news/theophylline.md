@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ユニコン錠１００　１００ｍｇ（選） に関する健康ニュース。予測適応症 6 件。"
 permalink: /news/theophylline/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # ユニコン錠１００　１００ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="ユニコン錠１００　１００ｍｇ（選） に関するニュースは？">
-<strong>ユニコン錠１００　１００ｍｇ（選）</strong> には現在 <strong>17 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
+<strong>ユニコン錠１００　１００ｍｇ（選）</strong> には現在 <strong>18 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（17 件）
+## 関連ニュース（18 件）
+
+### [Juice=Juice江端妃咲、咽頭炎による発熱できょう17日のコンサートも欠席 2日連続の欠席に](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05SldhYTRtOXFVSTBtTGhlM3hLNTNhcDdPc25CS2YxNUxPU0ROMjRxa0xzbUp5VDU5cUpjRmtVWmljak45VGI5SGlMVllBWWYzUHZOZDlXU0N5Yi1hOW5ZbnVjMnRUUVE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">咽頭炎</span>
+
+<span class="news-basis">対応：「咽頭炎」→ 予測適応症「咽頭炎 (pharyngitis)」（L5）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05SldhYTRtOXFVSTBtTGhlM3hLNTNhcDdPc25CS2YxNUxPU0ROMjRxa0xzbUp5VDU5cUpjRmtVWmljak45VGI5SGlMVllBWWYzUHZOZDlXU0N5Yi1hOW5ZbnVjMnRUUVE?oc=5)
+
+---
 
 ### [慢性肺疾患患者の治療効果を高め、医療費を削減する。](https://news.google.com/rss/articles/CBMinwFBVV95cUxNRHlKRXRWN3hsMHpDWElVZkNNMkVNVnlSenczR2k3TFhXWl9IVWx6YTFUVXhPd1pZVXB2OEx6Ykx5LUhIeTdzZlBtbFhsZmJRb1ZHUkg0SVN1MjlQVWY4ckNNUklmMVY2WDZtRjZHekZUX0I3NlpfWEpVaGk2M3VqdEtOUUVUYlhsaGppM2FmenVLcGlmLUFPTnpEM3Z0LUU?oc=5)
 

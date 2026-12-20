@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "クラリス錠５０小児用　５０ｍｇ（選） に関する健康ニュース。予測適応症 5 件。"
 permalink: /news/clarithromycin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # クラリス錠５０小児用　５０ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="クラリス錠５０小児用　５０ｍｇ（選） に関するニュースは？">
-<strong>クラリス錠５０小児用　５０ｍｇ（選）</strong> には現在 <strong>8 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
+<strong>クラリス錠５０小児用　５０ｍｇ（選）</strong> には現在 <strong>9 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/clarithromycin/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（8 件）
+## 関連ニュース（9 件）
+
+### [結核のスクリーニングを定期健康診断に組み込み、地域社会における結核の蔓延を未然に防ぐ。](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSXZ1TGVta3FmQ2gydnl6RU5wc2pwQkQtQXliUHJfRnY2NXRxSk9ObTM1MjVkM0syTDVtNG91VG9PR293UUU1aUNUNUNOblhrQUhocTFKenJJNzNtMGNNeGVNNmh4UWlvYXZlSW9hZ0RRZXF3el81SS1ubnA5VTJOWjdEWEVtNTJaMjlhV1dHTnZwZWpxU1BBY214OEhta2pIM2s0M0I2S2k?oc=5)
+
+2026-12-20 <span class="news-indication-tag">結核</span>
+
+<span class="news-basis">対応：「結核」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSXZ1TGVta3FmQ2gydnl6RU5wc2pwQkQtQXliUHJfRnY2NXRxSk9ObTM1MjVkM0syTDVtNG91VG9PR293UUU1aUNUNUNOblhrQUhocTFKenJJNzNtMGNNeGVNNmh4UWlvYXZlSW9hZ0RRZXF3el81SS1ubnA5VTJOWjdEWEVtNTJaMjlhV1dHTnZwZWpxU1BBY214OEhta2pIM2s0M0I2S2k?oc=5)
+
+---
 
 ### [結核の早期発見と効果的な治療。](https://news.google.com/rss/articles/CBMieEFVX3lxTE80TUR2YThQN293SkR4T0xSVTh0aHRHT1o2eE9MQjZGMTZtN2NMcTVPWVJFajI4N3VweFNGazZLWHUxMmVPSWthMGFTRFFaU2pLMk9zMzRBNE5TRkZEa1REbVNyRGRrd3ZIOFAyYW5zbURBeFhldjRveg?oc=5)
 

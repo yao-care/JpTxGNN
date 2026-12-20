@@ -29,7 +29,7 @@ last_modified_at: 2026-12-20
 <li><strong>予測適応症（7 件）</strong>:<ul>
 <li>原発性肺リンパ腫 (primary pulmonary lymphoma)</li>
 <li>高分化型胎児型肺腺癌 (well-differentiated fetal adenocarcinoma of the lung)</li>
-<li class="indication-matched">small cell lung carcinoma<span class="indication-tag">📰 肺がん</span></li>
+<li class="indication-matched">small cell lung carcinoma<span class="indication-tag">📰 小細胞肺がん</span></li>
 <li>肺芽腫 (pulmonary blastoma)</li>
 <li>lung mixed small cell and squamous cell carcinoma</li>
 <li>骨髄性白血病 (myeloid leukemia)</li>
@@ -41,6 +41,66 @@ last_modified_at: 2026-12-20
 
 ## 関連ニュース（50 件）
 
+### [初診から2年後に乳がん発覚…子宮頸がんも経験した45歳“シンママ社長”の壮絶闘病と新たな夢（週刊女性PRIME）](https://news.google.com/rss/articles/CBMif0FVX3lxTE93T2ZsandlOGdMUjdqSDVINkQ2N2E2MjJKRTNMdzByUkZGWmZRT0JRYTdhNF81UmlpVjZsVkp0RDd3a0p5Q0JiSkJjMjc5Rnh6Mndqbm8tRl8zTnhTTWZfUzhVdjg0d3ZqdFZ4N1RubjEzVG5MY1FDVHlEV0dDblU?oc=5)
+
+2026-12-20 <span class="news-indication-tag">子宮頸がん</span> <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE93T2ZsandlOGdMUjdqSDVINkQ2N2E2MjJKRTNMdzByUkZGWmZRT0JRYTdhNF81UmlpVjZsVkp0RDd3a0p5Q0JiSkJjMjc5Rnh6Mndqbm8tRl8zTnhTTWZfUzhVdjg0d3ZqdFZ4N1RubjEzVG5MY1FDVHlEV0dDblU?oc=5) · [週刊女性PRIME](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsZXBfODlDbHdJQnF1VGtpaTlMSDBxakRHZ2RXMmRjbTdnN1lOTmpNQXY3MlhPbnJERms0QVpxTjMzQjlTQTBmN3BMdkxIMFFZbVVqcg?oc=5)
+
+---
+
+### [子宮頸がんと乳がんを経験した45歳シンママ社長 次の夢 (2026年12月20日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9obnd5SnMxQkdGYk9vV2NKMDlWbDd6U0FpamI4WndYZ2dPZlRsc0QzbVlGWjdEUk5RVmEtVVV6MVNaSDNUcTRyZEJFMGMzNDNRUHpjdXM2UTJ3ejkyanc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">子宮頸がん</span> <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9obnd5SnMxQkdGYk9vV2NKMDlWbDd6U0FpamI4WndYZ2dPZlRsc0QzbVlGWjdEUk5RVmEtVVV6MVNaSDNUcTRyZEJFMGMzNDNRUHpjdXM2UTJ3ejkyanc?oc=5)
+
+---
+
+### [【闘病】リンパ節転移が多数… 『乳がん』で全摘・抗がん剤・放射線を経験した50代女性 (2026年12月20日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFB5VDBETVQ0M2VTWnotc3pmWS1hZFhURnRGQW9udl83OWZYc2JwUWx4bXRvaEdCT19ac1JBSVRvbmhDeXlrdFN4RHJKSFNUSVM2cmcxVW1rUWFmcVh1UXc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFB5VDBETVQ0M2VTWnotc3pmWS1hZFhURnRGQW9udl83OWZYc2JwUWx4bXRvaEdCT19ac1JBSVRvbmhDeXlrdFN4RHJKSFNUSVM2cmcxVW1rUWFmcVh1UXc?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMieEFVX3lxTE56NTlydnprb2N6UUpBeFpVNHI2RmcxNDRrcVkyLTltRVIwR3ZOSlNKWUxJYnA2VlhjMjlqeDMxYmdndFBfUERBQTVBS1c1c3NVbkVoTElqWVNPUms4cXNXSTY0V0NKaGozNWoweXcxSXNCT19YNXBRVg?oc=5)
+
+---
+
+### [札幌の鈴木麻代さん 乳がん治療でお世話になった函館中央病院にプレゼント](https://news.google.com/rss/articles/CBMijwFBVV95cUxNajhHT0ZNdmhYNXFmdFRVZHBlTWhpOEhzOE5WM2liLVRGQ1N3d0tDdlV4WTlTVjNLNGVjNEc0QmVVazJKdG1xUU0xcndXdm9hazNmbFdxbEVCWks3X3lmREVObUdYRTNIMzc5VmRCR21IR1BxNlQxN2VhRmttSUdraHUtckxGb3h0bFlRNUhJTQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [北海道新聞デジタル](https://news.google.com/rss/articles/CBMijwFBVV95cUxNajhHT0ZNdmhYNXFmdFRVZHBlTWhpOEhzOE5WM2liLVRGQ1N3d0tDdlV4WTlTVjNLNGVjNEc0QmVVazJKdG1xUU0xcndXdm9hazNmbFdxbEVCWks3X3lmREVObUdYRTNIMzc5VmRCR21IR1BxNlQxN2VhRmttSUdraHUtckxGb3h0bFlRNUhJTQ?oc=5)
+
+---
+
+### [画像・写真 乳がんは"標準治療"で進めたい作者…“強すぎる母”を説得する様子に「うちの母もこれ」と共感の声多数(21/32)](https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xT3hYdFowdnpMRzlnMWdhQkJtdkhjX3l2c2VqWm1RWGtRSkkxWWtsaUxCYm5jWlpIdUNfZFpCZ1hiODBBSXEwcUxNVGxLcE1jZ3N4cWJFNGNKdw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [WEBザテレビジョン](https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xT3hYdFowdnpMRzlnMWdhQkJtdkhjX3l2c2VqWm1RWGtRSkkxWWtsaUxCYm5jWlpIdUNfZFpCZ1hiODBBSXEwcUxNVGxLcE1jZ3N4cWJFNGNKdw?oc=5) · [WEBザテレビジョン](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGcEhiTVI4UFNBaTZhRnhSYzlhNURTVVFLelFqRmpkSjFLWUp4QUV0NGs5dDIwaHNXWENXdDc2UGg3aEduZXQ4NlVpclIzcF9LdUNqa0NRd05OZw?oc=5)
+
+---
+
+### [祖父は大横綱双葉山 食道がん＆乳がん患った女優 71歳迎えた川中美幸と忘年会「5時間超えの終電間近」](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tYTRsbjc3UVNNaTJlMmlLMFFoek55UXVnMnBDMkhXSlkycTA4SXQ2V3FMekVGOFRfU01iR1hTam5JTk5HdVh4aTNCQkpwQ3RqN1drTHVmLUhZTmFpd3c?oc=5)
+
+2026-12-19 <span class="news-indication-tag">食道がん</span> <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tYTRsbjc3UVNNaTJlMmlLMFFoek55UXVnMnBDMkhXSlkycTA4SXQ2V3FMekVGOFRfU01iR1hTam5JTk5HdVh4aTNCQkpwQ3RqN1drTHVmLUhZTmFpd3c?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ3MwdkxfS2Y5eGtTRm1EN3RJM3N3Z25NSGxNaXROV3VlZngwZVRDcWNYb0xLZUlEMmZjYlRwN0dIVkxxSHE2X21CaXIyWXFQa1dlX2ZFZTZmWERrWnVxSDJWOHNDV0dRWjdsY2ExMDVaUlZKSmdXWEVJRHVxSEhodTdTVzBwLUtSemdfWkNn?oc=5)
+
+---
+
 ### [夜更かし、タピオカティーを飲むこと、夜にシャワーを浴びることなどの習慣は、白血病の原因になるのでしょうか？](https://news.google.com/rss/articles/CBMilwFBVV95cUxPNnBadTd3RUtfVDlfYzBicVktVGNVUjNTeGREbjVyajlqUWF3OTJlNEJwQi1iUzFZc3Jvc1ZybjI3R0pjcFQ2d3ZOY3pRZWdTQW5sVXlxbFZuaE1xWHRucVRraXJMRmNxLTVRaFBzc1dJU0RRaFNMME5MVndRS0J2VkQtdWw4Q2Z2M1FiWXRid0Ria3ZrcW5N?oc=5)
 
 2026-12-19 <span class="news-indication-tag">白血病</span>
@@ -48,6 +108,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">対応：「白血病」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L5）</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPNnBadTd3RUtfVDlfYzBicVktVGNVUjNTeGREbjVyajlqUWF3OTJlNEJwQi1iUzFZc3Jvc1ZybjI3R0pjcFQ2d3ZOY3pRZWdTQW5sVXlxbFZuaE1xWHRucVRraXJMRmNxLTVRaFBzc1dJU0RRaFNMME5MVndRS0J2VkQtdWw4Q2Z2M1FiWXRid0Ria3ZrcW5N?oc=5)
+
+---
+
+### [ギリアド、免疫療法が適応とならない「ホルモン受容体陰性かつ HER2陰性の手術不能又は再発乳癌」の一次治療として抗体薬物複合体「トロデルビ点滴静注用200mg」に対する適応追加の承認を取得](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vcDlBNXp6QkpIalh6Y2xaQWdXaHZZSWd4cjdlRVRZM1hjVFQ0Sm4xVGVJMVJoXzB5WkVUVzZHbEtHTkZPUlowcjFHQkxXNG1uRnhTVHJrM09tbjg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
+
+出典: [共同通信PRワイヤー](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vcDlBNXp6QkpIalh6Y2xaQWdXaHZZSWd4cjdlRVRZM1hjVFQ0Sm4xVGVJMVJoXzB5WkVUVzZHbEtHTkZPUlowcjFHQkxXNG1uRnhTVHJrM09tbjg?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0ZXNuYkh2LWZPRkVGN1dyM01oRl8yeS1xTEVSWk9FRTRZT09RVm5iQVFSVS1EajFQNkNzUVUydF9tY1prQXJlTmxEb3BlMUlTRGhUTzJsLW42M19XbzA5UjVn?oc=5)
 
 ---
 
@@ -148,6 +218,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">対応：「小細胞肺がん」→ 予測適応症「small cell lung carcinoma」（L5）</span>
 
 出典: [東洋経済オンライン](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jOV83WlJCVndzX1NmclBJSzNVaXdFMGNjb1dzUndhcEE2clJ4b3JrUDZjMTR4bURiR1VNcXBWU0ZEVGxpMkhrMTgzSWJ6RUtDOFNGaWhaR2lpdUczS1E?oc=5)
+
+---
+
+### [乳がんは"標準治療"で進めたい作者…“強すぎる母”を説得する様子に「うちの母もこれ」と共感の声多数](https://news.google.com/rss/articles/CBMidkFVX3lxTFB5YjFlbmtRT3V0TFYxT18ybnZfTnJoVWZ1MS1oc3Ziclg4MlFOWC1NUmZscllIMUhOVXhJeTRxNng5MW1uOFZ4b0lfYlJ1X2hqSnhMdUFxazk1Y1JIcXdTMFRZVEIwREVtQzh0VlVHSFB0T1YwRUE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMidkFVX3lxTFB5YjFlbmtRT3V0TFYxT18ybnZfTnJoVWZ1MS1oc3Ziclg4MlFOWC1NUmZscllIMUhOVXhJeTRxNng5MW1uOFZ4b0lfYlJ1X2hqSnhMdUFxazk1Y1JIcXdTMFRZVEIwREVtQzh0VlVHSFB0T1YwRUE?oc=5)
 
 ---
 
@@ -421,6 +501,16 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [平均的な乳腺密度でマンモグラフィー陰性の女性に対する追加MRI検査が乳癌検出に有用な可能性【SABCS 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLU9JVUs3NUVUdUhFWEFkWExUR2Ntd3lCNjJaTU5hNHo0Y2FydEFycG9EU1Z2SEMybm5WcEFnNktuNzVrQ0FkQXZkT19UNXhfQzUyRjU2OG5EMzFRQ0VESjRuTEdlV1JHVU1vMmFTR1hYeGFxdkp0UnU4R2Z6anV2dlZIaVN6MjZp?oc=5)
+
+2026-12-15 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
+
+出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLU9JVUs3NUVUdUhFWEFkWExUR2Ntd3lCNjJaTU5hNHo0Y2FydEFycG9EU1Z2SEMybm5WcEFnNktuNzVrQ0FkQXZkT19UNXhfQzUyRjU2OG5EMzFRQ0VESjRuTEdlV1JHVU1vMmFTR1hYeGFxdkp0UnU4R2Z6anV2dlZIaVN6MjZp?oc=5)
+
+---
+
 ### [30代乳がん女性が母に言えなかった本音とは…《調査で判明》患者と家族“最期の希望”が3分の1で食い違い【医師に取材】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWDc5MjhsampMdVpFNFEySGxOYjE4dlkwQzJyal9GRU02NjMwb2RzOXYwWEFWRkg2NTU3TElLZ0VPVmRvblZuOGlMSGJGeGhhZ2Joak1WQklXQ3FtRjhFWlcxYVlQNlhkaHlvR1FKdjlJbHF6eGRBbGZaclRvOFRxTFhseExnVjQ0?oc=5)
 
 2026-12-14 <span class="news-indication-tag">乳がん</span>
@@ -448,96 +538,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">対応：「小細胞肺がん」→ 予測適応症「small cell lung carcinoma」（L5）</span>
 
 出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqZTNNYlFJTVM4VEwyNlJ5bG1Td290Mkg4RDhuZ0hXUm1mYktUT2RRVVlHOFFzeEhSNGlBY25KU21idmF6WUNrU1E0TzhJblRSOEZSeFVWSGlfMFpUc0tJ?oc=5)
-
----
-
-### [乳がんの検査とスクリーニング市場シェア上位メーカー](https://news.google.com/rss/articles/CBMiSkFVX3lxTE12TGJDUTg1cVNkS2l0eGtZWkpBYTVNZHNYX0tBZDZaUGQ0RXY0WHZVRDlqUl9mZUhjZXFGSWpyRm9YUEt0MHNSNjhB?oc=5)
-
-2026-12-14 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [pando.life](https://news.google.com/rss/articles/CBMiSkFVX3lxTE12TGJDUTg1cVNkS2l0eGtZWkpBYTVNZHNYX0tBZDZaUGQ0RXY0WHZVRDlqUl9mZUhjZXFGSWpyRm9YUEt0MHNSNjhB?oc=5)
-
----
-
-### [サミット・セラピューティクス（SMMT）の肺がん第III相臨床試験での成功に対し、投資家はどのように反応するか - Simply Wall St](https://news.google.com/rss/articles/CBMisgFBVV95cUxPYW9EN3ZNZi04dXh5bDVpTFMxS1dBX0VITVRjVmpETEExcTJIemlwT3RkSE5Mbm9wczA5TjhKNjhzX01BZ0p1eUM3MlpnZ3pMek1TUWZTbGxFcW5oamdoY1lIWGVKNWVCVGNDQjhINE4yNmxuZlpQcGcxeVJNaC03Y3ozaFN3SEFvQjd2QU5sOUd6b0M3Vl8yU1JldjhDVDY2dmRVbHIyTDV5XzY3MlZKYThB0gG3AUFVX3lxTFBSTnlqYXJVa0QxeUVWRFBJQWhmOWNpM3JTMEx2dTBKcEpmSWpOcnU0MjluS1hyVExsV2Q5ZGlGUjh5TlNvelJVcHpjSHoya09keVVmTUs2Z040X3JNOVZvdVdIRUZ0czBPMzhxM3lNSU9GVG5mdmVRZE5QSnA4bjlaLWRPMklERWhkM0YxRVV2SkFKdERjaEVOeHR4UFdhYkozYTR0UHpKNnpFendOZWpDS056VnBDaw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">肺がん</span>
-
-<span class="news-basis">対応：「肺がん」→ 予測適応症「small cell lung carcinoma」（L5）</span>
-
-出典: [Simply Wall St](https://news.google.com/rss/articles/CBMisgFBVV95cUxPYW9EN3ZNZi04dXh5bDVpTFMxS1dBX0VITVRjVmpETEExcTJIemlwT3RkSE5Mbm9wczA5TjhKNjhzX01BZ0p1eUM3MlpnZ3pMek1TUWZTbGxFcW5oamdoY1lIWGVKNWVCVGNDQjhINE4yNmxuZlpQcGcxeVJNaC03Y3ozaFN3SEFvQjd2QU5sOUd6b0M3Vl8yU1JldjhDVDY2dmRVbHIyTDV5XzY3MlZKYThB0gG3AUFVX3lxTFBSTnlqYXJVa0QxeUVWRFBJQWhmOWNpM3JTMEx2dTBKcEpmSWpOcnU0MjluS1hyVExsV2Q5ZGlGUjh5TlNvelJVcHpjSHoya09keVVmTUs2Z040X3JNOVZvdVdIRUZ0czBPMzhxM3lNSU9GVG5mdmVRZE5QSnA4bjlaLWRPMklERWhkM0YxRVV2SkFKdERjaEVOeHR4UFdhYkozYTR0UHpKNnpFendOZWpDS056VnBDaw?oc=5)
-
----
-
-### [イ・ヘヨン「ハワイで死のうと思った」5年の肺がん闘病告白](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWklQSFRDcWN5dTd2ajNlaDdqZ2Q0M1dWQzAxSFJCTmJvNEZLb0dDZml3OFQxcVUtR2tSLVczTm1vQnVzUVRldERneWJRY205aDI0TTVIelZQT0FvcGdWbWlJY055ZjhTUU9uWVdSaWFxbEROc2JsdG16aE9MMkI5X2hDcnBnQUU?oc=5)
-
-2026-12-14 <span class="news-indication-tag">肺がん</span>
-
-<span class="news-basis">対応：「肺がん」→ 予測適応症「small cell lung carcinoma」（L5）</span>
-
-出典: [조선일보](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWklQSFRDcWN5dTd2ajNlaDdqZ2Q0M1dWQzAxSFJCTmJvNEZLb0dDZml3OFQxcVUtR2tSLVczTm1vQnVzUVRldERneWJRY205aDI0TTVIelZQT0FvcGdWbWlJY055ZjhTUU9uWVdSaWFxbEROc2JsdG16aE9MMkI5X2hDcnBnQUU?oc=5)
-
----
-
-### [市内における乳がん予防・対策に関する経験を共有する。](https://news.google.com/rss/articles/CBMilgFBVV95cUxPWmx6NGJYUExpd1d6YW5pS0kxbUVHZEJfLXNwQjdZWXlrQXFrdGVxbzdKUzdiQ3pIN29ydnFHRXNGRGliNGxhUEtMMDhOLXE1VnhsNHZlVWJHMzRNS1pScmZQaU93OU5LbU5sZ1NkLWgzMnhVamJHWWFLeGlmbE9VcldsdTFfZG1Xb2JjUGotcXFmLUlzTXc?oc=5)
-
-2026-12-14 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxPWmx6NGJYUExpd1d6YW5pS0kxbUVHZEJfLXNwQjdZWXlrQXFrdGVxbzdKUzdiQ3pIN29ydnFHRXNGRGliNGxhUEtMMDhOLXE1VnhsNHZlVWJHMzRNS1pScmZQaU93OU5LbU5sZ1NkLWgzMnhVamJHWWFLeGlmbE9VcldsdTFfZG1Xb2JjUGotcXFmLUlzTXc?oc=5)
-
----
-
-### [ＢＤで注目のバン仲村が「悪性リンパ腫の疑い」約４ｃｍの腫瘍発見「視力も落ちて涙袋のあたりにシコリが」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtSFYtR0daM3NKQ3dkLVVuWDM1OVY2a3Jzdm5zSkpLcW5LRkoyd0FvNHRaaGI5YUtfaXZITE54S2NvUW5XbDkxVEgxVXpSWUZjNGFTazdCYUNlbVBQRUtKc0dPeDl5ZUU?oc=5)
-
-2026-12-14 <span class="news-indication-tag">腫瘍</span> <span class="news-indication-tag">悪性リンパ腫</span>
-
-<span class="news-basis">対応：「悪性リンパ腫」→ 既存の適応症</span>
-
-出典: [デイリースポーツ](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtSFYtR0daM3NKQ3dkLVVuWDM1OVY2a3Jzdm5zSkpLcW5LRkoyd0FvNHRaaGI5YUtfaXZITE54S2NvUW5XbDkxVEgxVXpSWUZjNGFTazdCYUNlbVBQRUtKc0dPeDl5ZUU?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBkYnNkc3piOU1jSWVxeVdBVW54VFZRcXlQc2t0Y0p5M3J6V0pxQV9kMTMzWFZ4MXFjWkx4X3BCaE5jME9WZTcwZmt4UjFVNnhUWnhZMlhqU0JMUkN1S2NMNzhPdUJXczI2bVBIVGU0d2FDbVc3cjE3a1JOd2p4YVk?oc=5)
-
----
-
-### [『残してどうする』イ・ヘヨン、肺がん闘病中の心境を告白【残してどうする】](https://news.google.com/rss/articles/CBMihAFBVV95cUxOa2VSSkVUM3pnOWJiSWZyOFJwdjBCSFJ0Ui13U2h1Uy0tUlFiak9YQmhpS3ZMTHo5WG5IV0c0WXRVS3p3dWd1VmsyRmEtYm9JOHJtQ2dxZGFmUjZfdnVOYUtQaU1ObzZBOVl0TTc5b0xKN2FaSEpqQTlpenB1cWRvcDV6eUU?oc=5)
-
-2026-12-14 <span class="news-indication-tag">肺がん</span>
-
-<span class="news-basis">対応：「肺がん」→ 予測適応症「small cell lung carcinoma」（L5）</span>
-
-出典: [스타뉴스](https://news.google.com/rss/articles/CBMihAFBVV95cUxOa2VSSkVUM3pnOWJiSWZyOFJwdjBCSFJ0Ui13U2h1Uy0tUlFiak9YQmhpS3ZMTHo5WG5IV0c0WXRVS3p3dWd1VmsyRmEtYm9JOHJtQ2dxZGFmUjZfdnVOYUtQaU1ObzZBOVl0TTc5b0xKN2FaSEpqQTlpenB1cWRvcDV6eUU?oc=5)
-
----
-
-### [イ・ヘヨン「母は1日前に胃がん」肺がん診断当時を回想](https://news.google.com/rss/articles/CBMihwFBVV95cUxPa2w0dHRmTHRfZDU4akhyVjdUM1Z4MFFEaEZGX0ZvdUhoLUptci1fczluT0JUdndLT0lQTXVKbWlUUm5NZWV4cThmWVhtYUo1T0YzWk5lbEF5NUx4cmR1TFVWS25CNUkyQ19uN19lcUJoVzVGU2w3VGxyRmlHeUhzM1ViSXNrVXc?oc=5)
-
-2026-12-14 <span class="news-indication-tag">胃がん</span> <span class="news-indication-tag">肺がん</span>
-
-<span class="news-basis">対応：「胃がん」→ 既存の適応症；「肺がん」→ 予測適応症「small cell lung carcinoma」（L5）</span>
-
-出典: [조선일보](https://news.google.com/rss/articles/CBMihwFBVV95cUxPa2w0dHRmTHRfZDU4akhyVjdUM1Z4MFFEaEZGX0ZvdUhoLUptci1fczluT0JUdndLT0lQTXVKbWlUUm5NZWV4cThmWVhtYUo1T0YzWk5lbEF5NUx4cmR1TFVWS25CNUkyQ19uN19lcUJoVzVGU2w3VGxyRmlHeUhzM1ViSXNrVXc?oc=5)
-
----
-
-### [元BD戦士・バン仲村、4cmの腫瘍発見で「悪性リンパ腫の疑い」報告 主治医から診断「流石に落ち込んだ､､､」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wRTRCRFhFMVRUOEpWTWRBanhHUW5ZTS0yWVJaVWpkLVM2alRNckZBSlhMVWdTY2V0bFU1OXVvc2N4SGdraERRWXlxS1F1YVhCZkFZ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">腫瘍</span> <span class="news-indication-tag">悪性リンパ腫</span>
-
-<span class="news-basis">対応：「悪性リンパ腫」→ 既存の適応症</span>
-
-出典: [ENCOUNT](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wRTRCRFhFMVRUOEpWTWRBanhHUW5ZTS0yWVJaVWpkLVM2alRNckZBSlhMVWdTY2V0bFU1OXVvc2N4SGdraERRWXlxS1F1YVhCZkFZ?oc=5) · [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNQ0pCOFZWOWZzMnd3LU9mbFAtcF9vZEdOWGY4bHl2NGJpeUdSYXRhcExHVTJVYnZhV3VqUmlwaGZxbEx0OVdIY0VFNEdhSFNCd2l2MFRTazc2Z2dNM1Rv?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9oOXhndUVZREwwaDlZSm9XOHItYXNGT3pObkkwYy1hbFZIeWVnNVBPNTFqZUxobFYxbDlvV2twZW1OYlJ1cnFOVDA4eFc1RXhqVE1Yb1BGakcwaXYxU0ZjeUprT0trQi0wU1EwOEo2bmFFeUJXTmtmdXBDVjFkRVE?oc=5)
-
----
-
-### [バン仲村氏、悪性リンパ腫の疑いと診断「腫瘍は1番大きな場所で4cmほど」（写真・画像 1/1）](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQmRyeGVPd2JNSnlHNDNycmZwVmhXWnd1M0xjMmdnalg4NzB1dUxKek93eWtJTUMyUDk1VGlOVm9XUzF4WERhQVFDSGh3dG1aX0NYd3k4ZVZ5MW1pWkJZMURZZmZtbW5yZ1N1R19JUG9kUG85TGYxdWpvbXkxRk5TMExPTmJ0bUhBUkI4TE03Z1NLM3dZMXNteDdQQnNubVo0?oc=5)
-
-2026-12-14 <span class="news-indication-tag">腫瘍</span> <span class="news-indication-tag">悪性リンパ腫</span>
-
-<span class="news-basis">対応：「悪性リンパ腫」→ 既存の適応症</span>
-
-出典: [サンスポ](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQmRyeGVPd2JNSnlHNDNycmZwVmhXWnd1M0xjMmdnalg4NzB1dUxKek93eWtJTUMyUDk1VGlOVm9XUzF4WERhQVFDSGh3dG1aX0NYd3k4ZVZ5MW1pWkJZMURZZmZtbW5yZ1N1R19JUG9kUG85TGYxdWpvbXkxRk5TMExPTmJ0bUhBUkI4TE03Z1NLM3dZMXNteDdQQnNubVo0?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMipAFBVV95cUxONmVodnczdWZfV1J2Tk9hY2ktdTJDdGV2Y1dZQ2tWREJxQW9pcE9Lcmd1ZHNtUlZzc2s5R0tkUVRRSXVSUkNESFlqUC03eS1zY2tia3R0VEhiRWpfblVTRmFwTXAtQnF3OEhkY0xmUG9xSFJFZWNqYlJDd2lTVmFfSHMxUG1nMEtVZVo3MFY5aDJlbFFDNS1RM2RKSENBM2FGTy1TONIBqgFBVV95cUxNWWNkZldPQmowRFlQUThTSTJFWHBpSHpkOFlUcFJleTVxamQ0ODVWUHpoVUgxZUZBUzAtSHpIS0xROUpkNHdFV3N1Z1hUc2I5RGJTc1ZqajRXSHRYQzhaSm5wUlNmZFVreUprQ2wyVW91MjBjZ0p1YTRrU0IweEZOQ0VqaHEtM2VXbHJvcTZkcndqbHVOdDZqak9pZ1RXMnAyNUFoTEZ0T3Q0Zw?oc=5)
 
 ---
 

@@ -128,6 +128,16 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [年末年始の飲みすぎに注意、「ホリデー・ハート症候群」とは──不整脈や脳卒中のリスクに心臓専門医が警鐘](https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1b2dvWGlqR2IxTEpXOXJrYnVybm9oVTVVcVpjUU1rSEFTbGZYNEVCWFBGcVlFZVVDSXN0YlF4NTN3TmZqdVhYNlRLU0F2N2s?oc=5)
+
+2026-12-14 <span class="news-indication-tag">不整脈</span>
+
+<span class="news-basis">対応：「不整脈」→ 既存の適応症</span>
+
+出典: [TRILL](https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1b2dvWGlqR2IxTEpXOXJrYnVybm9oVTVVcVpjUU1rSEFTbGZYNEVCWFBGcVlFZVVDSXN0YlF4NTN3TmZqdVhYNlRLU0F2N2s?oc=5)
+
+---
+
 ### [痛風患者の食事中のオクラ](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRGtXVzdVV2JaTmZ1RXR4eVZnUldLdHd0OTNtTnNPRlRzalQxSUh6ZXVVVXNKVzU4UEVHVmp6XzhtNzFIYi0wckhtODFJQTBWZ1A4MnIxTjhrRlpNLS1aeHh3N2h1Wm9lbzJlRVFnQjFGd1VtQWJ2bENvcE9NNjVzM2lteEtZcUVEZURB?oc=5)
 
 2026-12-14 <span class="news-indication-tag">痛風</span>
@@ -525,16 +535,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">対応：「痛風」→ 予測適応症「痛風 (gout)」（L5）</span>
 
 出典: [読売新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQkIxMDk5MHRMQ0NiS1RLQVhOWnFpUmhoT0szbl81aXBvOFNjbWV3WmhjUTJKS0RhRDJaTHdXTE5aeWVIeGpmV281SmxSSW5Za3IwVFQyZ3Q1ZDBwT1pyRVRZQ3pvWkxWZ3dLdEUyT0JLbi0yanBCaDBPSmpad1ktTGhqTEpOWUpv?oc=5)
-
----
-
-### [［女優 叶和貴子さん］関節リウマチ（３）舞台の合間 痛み止めの点滴](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdThjclpYSVJFZTVpN2RaUFoycm44YU9jdldNcElpclNSQVNQRTBVT2lmT0JuQTZQVmpiV2NMNmlBNEtaMUlKSGdKWVhOZ3B0RExCZWN5TzN1TWRqNEpLNVMxWUpWY1M2dXd5R09fU04wb0dDODNfQ1htbGZLTDBQZlVuSnJIRXBG?oc=5)
-
-2026-12-03 <span class="news-indication-tag">関節リウマチ</span>
-
-<span class="news-basis">対応：「関節リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdThjclpYSVJFZTVpN2RaUFoycm44YU9jdldNcElpclNSQVNQRTBVT2lmT0JuQTZQVmpiV2NMNmlBNEtaMUlKSGdKWVhOZ3B0RExCZWN5TzN1TWRqNEpLNVMxWUpWY1M2dXd5R09fU04wb0dDODNfQ1htbGZLTDBQZlVuSnJIRXBG?oc=5)
 
 ---
 

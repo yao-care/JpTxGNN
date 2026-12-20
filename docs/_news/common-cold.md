@@ -281,6 +281,14 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [おたふくかぜ、定期接種へ 27年度、RS抗体薬も](https://news.google.com/rss/articles/CBMia0FVX3lxTFBNeXRTWld5Z25vZ19Db2hYMmRLV25pWTN4VGN6Qlk4em1NcFFsR2hKV3Njc1ZDSE1rYi1saHM0NnY1c2R0WkgySFRReDd0c1B0aFdIZUQta1VnVG0tS3RvTUhLM3lENEdyWVpv?oc=5)
+
+2026-12-14
+
+出典: [信濃毎日新聞デジタル](https://news.google.com/rss/articles/CBMia0FVX3lxTFBNeXRTWld5Z25vZ19Db2hYMmRLV25pWTN4VGN6Qlk4em1NcFFsR2hKV3Njc1ZDSE1rYi1saHM0NnY1c2R0WkgySFRReDd0c1B0aFdIZUQta1VnVG0tS3RvTUhLM3lENEdyWVpv?oc=5)
+
+---
+
 ### [「風邪」への抗菌薬処方、原則算定不可へ／社会保険診療報酬支払基金｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lSXJnT2F5S3BWSTIxbmVveU12Y01QbEh3d285YmVvN2N4TmR2b2FIa0FwSXBCM2VnX2VvdmpJbU43T2ZzbW1hLThyMi15MjlUSEFoWDlPZUdtbk1NemFJ?oc=5)
 
 2026-12-13
@@ -430,14 +438,6 @@ last_modified_at: 2026-12-20
 2026-12-10
 
 出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5uZXlIWVQ5aHlMWVlhRU9ocnc4TWN3RTd1bWhwdmZ0X0kxRE1IS2lUMUhNZmFXd0pWWFVhWHpySlhUN3dpZkVKRzlQTmtRUFhnUnA0TFNJbW0zX0FIQUZJNi1RcXB0ZnNDS3ZfLTZn?oc=5) · [Gamer](https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yMDJvMkJza21Uakp6bHRNX1ptdksxbXhXLVM2UE1kbGJPQkhJaVp1REpUaHVLaHJ5N3NJaGhWdG9WN19kenQxVkI5bWVOeFREMWhWOQ?oc=5)
-
----
-
-### [インフルエンザとRSウイルス感染症は冬に流行しやすい：免疫力を守るために、どのような食事を摂るべきか？](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSUpkT05lcUtpOG9Ib2ttdHh4MlFGQk14Uk1aTjFGbEM1QzlBQVJhcnVzSDlkdEFsbGxaYXVaYWNZeHdfdm9EaGhlRl82V2lGck5HdHBzT2o2R3dTR2hLa0pjOGczWm5uOUxCNS0xZDNKWWV4RGhUUUMtN3lfci1mbm12Wkp5VjdtRXo3eWhWMDdyVHNi?oc=5)
-
-2026-12-10
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSUpkT05lcUtpOG9Ib2ttdHh4MlFGQk14Uk1aTjFGbEM1QzlBQVJhcnVzSDlkdEFsbGxaYXVaYWNZeHdfdm9EaGhlRl82V2lGck5HdHBzT2o2R3dTR2hLa0pjOGczWm5uOUxCNS0xZDNKWWV4RGhUUUMtN3lfci1mbm12Wkp5VjdtRXo3eWhWMDdyVHNi?oc=5)
 
 ---
 

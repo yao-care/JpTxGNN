@@ -337,6 +337,16 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [おたふくかぜ、定期接種へ 27年度、RS抗体薬も](https://news.google.com/rss/articles/CBMia0FVX3lxTFBNeXRTWld5Z25vZ19Db2hYMmRLV25pWTN4VGN6Qlk4em1NcFFsR2hKV3Njc1ZDSE1rYi1saHM0NnY1c2R0WkgySFRReDd0c1B0aFdIZUQta1VnVG0tS3RvTUhLM3lENEdyWVpv?oc=5)
+
+2026-12-14 <span class="news-indication-tag">かぜ</span>
+
+<span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
+
+出典: [信濃毎日新聞デジタル](https://news.google.com/rss/articles/CBMia0FVX3lxTFBNeXRTWld5Z25vZ19Db2hYMmRLV25pWTN4VGN6Qlk4em1NcFFsR2hKV3Njc1ZDSE1rYi1saHM0NnY1c2R0WkgySFRReDd0c1B0aFdIZUQta1VnVG0tS3RvTUhLM3lENEdyWVpv?oc=5)
+
+---
+
 ### [「風邪」への抗菌薬処方、原則算定不可へ／社会保険診療報酬支払基金｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lSXJnT2F5S3BWSTIxbmVveU12Y01QbEh3d285YmVvN2N4TmR2b2FIa0FwSXBCM2VnX2VvdmpJbU43T2ZzbW1hLThyMi15MjlUSEFoWDlPZUdtbk1NemFJ?oc=5)
 
 2026-12-13 <span class="news-indication-tag">風邪</span>
@@ -524,16 +534,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">対応：「風邪」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxQTWhRV2s2ZDktZmFtYUJTQVBUTEN6aE9zdENOT2JOLWw5V1ZNVTU2dVRoWkpSQkJQejNJTGhJaFNwWGx2bW0yenlMcU5mMkd4Z0EzWF9VWmdHOFJySnFNVjNkekFuYlFzeV83UVMtSVVFVVBNcTF1c2VTRHdaUkNaNWF3a3M1bkNrYW1aVDFB?oc=5)
-
----
-
-### [金沢・城南中で集団風邪 1年生11人 学級閉鎖 (北國新聞社)](https://news.google.com/rss/articles/CBMijgFBVV95cUxNQlJ0WFhNbHJqRnN1c21ZQlZSU3dSc0tjZ1NWcmZzaGNPamZISG5NbXl3WjFuY05xcVVvRXJOd1FBR3h3cWZIV1FWNS1SaXdTRWQ4RjQyZG44RG8zMEZhMXNjQWw4MGhXZnJOcnFYNmlfRHYyRFlUcUJONGZHdVVjYU11SGFzLU5Nc2lGRU5R?oc=5)
-
-2026-12-10 <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNQlJ0WFhNbHJqRnN1c21ZQlZSU3dSc0tjZ1NWcmZzaGNPamZISG5NbXl3WjFuY05xcVVvRXJOd1FBR3h3cWZIV1FWNS1SaXdTRWQ4RjQyZG44RG8zMEZhMXNjQWw4MGhXZnJOcnFYNmlfRHYyRFlUcUJONGZHdVVjYU11SGFzLU5Nc2lGRU5R?oc=5)
 
 ---
 

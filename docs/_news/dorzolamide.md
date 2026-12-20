@@ -41,13 +41,13 @@ last_modified_at: 2026-12-20
 
 ## 関連ニュース（35 件）
 
-### [警告：RSウイルスは肺炎や重度の呼吸不全を引き起こします。80%以上の子どもが感染する可能性があります。](https://news.google.com/rss/articles/CBMilwFBVV95cUxOb1oyUDh5WS12QzVMZkJjaUFzbWMwYzZjYVdrUDl1S01TT2FIRUl1OENJcmk4NEt4bDZscTRWRU90MzlvRkhnanRXMHBFaW1oWktFQWFaWnRIYzEweTVwTFpGaU1xRV9rbHhmLXdQQmZtclg3emR4UGdoVjZ4TjA5dHNaOWQ0R290akFFdFczbmpWNENnOWFr?oc=5)
+### [警告：RSウイルスは肺炎や重度の呼吸不全を引き起こす可能性があります。](https://news.google.com/rss/articles/CBMif0FVX3lxTE9zUl9XOXI2dGJQekFvLVM5WkRWdWg3S1JMT2ZoamhjYnl2V2tHc1JPV3pUR0lmQmJmWHRoc3JyeU1VZnNnYnhteTQ3b0tQQmJSMUEwb3lVeERWYXIwUnV5TWVJVkQ0dVM4bFlwcnptX0RwUjNXNVpKS0hlMURYTTA?oc=5)
 
 2026-12-19 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">呼吸不全</span>
 
 <span class="news-basis">対応：「呼吸不全」→ 予測適応症「respiratory failure」（L5）</span>
 
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOb1oyUDh5WS12QzVMZkJjaUFzbWMwYzZjYVdrUDl1S01TT2FIRUl1OENJcmk4NEt4bDZscTRWRU90MzlvRkhnanRXMHBFaW1oWktFQWFaWnRIYzEweTVwTFpGaU1xRV9rbHhmLXdQQmZtclg3emR4UGdoVjZ4TjA5dHNaOWQ0R290akFFdFczbmpWNENnOWFr?oc=5)
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE9zUl9XOXI2dGJQekFvLVM5WkRWdWg3S1JMT2ZoamhjYnl2V2tHc1JPV3pUR0lmQmJmWHRoc3JyeU1VZnNnYnhteTQ3b0tQQmJSMUEwb3lVeERWYXIwUnV5TWVJVkQ0dVM4bFlwcnptX0RwUjNXNVpKS0hlMURYTTA?oc=5) · [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOb1oyUDh5WS12QzVMZkJjaUFzbWMwYzZjYVdrUDl1S01TT2FIRUl1OENJcmk4NEt4bDZscTRWRU90MzlvRkhnanRXMHBFaW1oWktFQWFaWnRIYzEweTVwTFpGaU1xRV9rbHhmLXdQQmZtclg3emR4UGdoVjZ4TjA5dHNaOWQ0R290akFFdFczbmpWNENnOWFr?oc=5)
 
 ---
 

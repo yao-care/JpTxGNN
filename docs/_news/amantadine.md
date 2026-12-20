@@ -238,6 +238,16 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [冬の感染症対策を動画で解説！インフルエンザ・ノロウイルスの予防法](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9KSlFXaGx1ZE1LbllmeERVV0RfME4zTHh1a2hVWTV1TFBFSk56MzV1ZUtsQkxHTjgyMDZUNzhsTjVHVlg5dDdz?oc=5)
+
+2026-12-15 <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [Newscast.jp](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9KSlFXaGx1ZE1LbllmeERVV0RfME4zTHh1a2hVWTV1TFBFSk56MzV1ZUtsQkxHTjgyMDZUNzhsTjVHVlg5dDdz?oc=5)
+
+---
+
 ### [冬の感染症対策を動画で解説！インフルエンザ・ノロウイルスの予防法](https://news.google.com/rss/articles/CBMiTkFVX3lxTE95VW1iTFJLVGk0bW42dkV6ZGFNU1RVS092SEtDUzdUZjRKdUQwXzZvckxuLUNCNDQtSENUNGNOTEJfWHJwMGVMY3JiUWw0QQ?oc=5)
 
 2026-12-15 <span class="news-indication-tag">インフルエンザ</span>
@@ -525,16 +535,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBaeGN6TlNFdFR4eEhuZWUxTS1ydzZIUEVyZEJ3SjFNOWZ1VWhvMVBxU0tiSXNETVhfOHY3V3VISXFmbFV2d3d4Uk4xYUJ5QzBkOEphcy1yd0tSWk1tMEhrVUhhSC1ZaVVoYmd0V29tbzBEd2FGT3lqUmRoTFhQM2M?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMipAFBVV95cUxPRFlPU3JYdnFVdmRwT3cwZDY1ZjZBdTl5bGdaeHZLakhiTm42cGkwdldmWFpSYmFNc1pMY0lFRTI5YkZEQ2MzY2dQSzZKcjZyQzJEUEdaWndiRWk5cUxHc3VvdjdLTk1NbmVSQ19XSzR6TEtzZWVSUjVQNWdoaEl4djhscmhoN2tBSGpQblZ0NDMtM3hSaEg0bmFNeHlobzgtdTBBVtIBpAFBVV95cUxPRFlPU3JYdnFVdmRwT3cwZDY1ZjZBdTl5bGdaeHZLakhiTm42cGkwdldmWFpSYmFNc1pMY0lFRTI5YkZEQ2MzY2dQSzZKcjZyQzJEUEdaWndiRWk5cUxHc3VvdjdLTk1NbmVSQ19XSzR6TEtzZWVSUjVQNWdoaEl4djhscmhoN2tBSGpQblZ0NDMtM3hSaEg0bmFNeHlobzgtdTBBVg?oc=5)
-
----
-
-### [視神経脊髄炎で出現する脳幹症状とは？｜CareNet.com](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBtU2taZnNrQm1rVVlNaTdWWUFTWjE1TEtsaWM3WDdRYTBReUg2eUptRlh0UVlpZzBJTllON2VvNXFGXzFPQ0ZmclR1RENMUnhXTHpORHhDdjg3RUZvZk5NSlBOMA?oc=5)
-
-2026-12-09 <span class="news-indication-tag">脊髄炎</span>
-
-<span class="news-basis">対応：「脊髄炎」→ 予測適応症「脊髄炎 (myelitis)」（L5）</span>
-
-出典: [CareNet.com](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBtU2taZnNrQm1rVVlNaTdWWUFTWjE1TEtsaWM3WDdRYTBReUg2eUptRlh0UVlpZzBJTllON2VvNXFGXzFPQ0ZmclR1RENMUnhXTHpORHhDdjg3RUZvZk5NSlBOMA?oc=5)
 
 ---
 

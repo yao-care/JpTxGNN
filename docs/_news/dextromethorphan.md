@@ -39,6 +39,26 @@ last_modified_at: 2026-12-20
 
 ## 関連ニュース（50 件）
 
+### [65歳以上は要注意…肺炎の主な原因“肺炎球菌” 入院リスク減へ新ワクチンで予防強化を - 新潟ニュース NST](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ncXBmY2VMeUFzR0Z5cWR3cDN1T0NobTJhU3ZmUUwyRXVqdEMycTdwcHNtVDZ5Rll4S1dReV9TQmQtTkNFMVJVQnRfWXZnRTRZTkYxSVlRZ1FyTG1MUVow?oc=5)
+
+2026-12-20 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [新潟ニュース NST](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ncXBmY2VMeUFzR0Z5cWR3cDN1T0NobTJhU3ZmUUwyRXVqdEMycTdwcHNtVDZ5Rll4S1dReV9TQmQtTkNFMVJVQnRfWXZnRTRZTkYxSVlRZ1FyTG1MUVow?oc=5)
+
+---
+
+### [結核のスクリーニングを定期健康診断に組み込み、地域社会における結核の蔓延を未然に防ぐ。](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSXZ1TGVta3FmQ2gydnl6RU5wc2pwQkQtQXliUHJfRnY2NXRxSk9ObTM1MjVkM0syTDVtNG91VG9PR293UUU1aUNUNUNOblhrQUhocTFKenJJNzNtMGNNeGVNNmh4UWlvYXZlSW9hZ0RRZXF3el81SS1ubnA5VTJOWjdEWEVtNTJaMjlhV1dHTnZwZWpxU1BBY214OEhta2pIM2s0M0I2S2k?oc=5)
+
+2026-12-20 <span class="news-indication-tag">結核</span>
+
+<span class="news-basis">対応：「結核」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSXZ1TGVta3FmQ2gydnl6RU5wc2pwQkQtQXliUHJfRnY2NXRxSk9ObTM1MjVkM0syTDVtNG91VG9PR293UUU1aUNUNUNOblhrQUhocTFKenJJNzNtMGNNeGVNNmh4UWlvYXZlSW9hZ0RRZXF3el81SS1ubnA5VTJOWjdEWEVtNTJaMjlhV1dHTnZwZWpxU1BBY214OEhta2pIM2s0M0I2S2k?oc=5)
+
+---
+
 ### [【競輪】斉藤楽、感冒明けの不安一掃する走り！高橋築との連係で連勝だ！～豊橋Ｆ１](https://news.google.com/rss/articles/CBMiYkFVX3lxTE95TlE0X25UTEN5YnE1cjhnOGtVQ3VjSWxwMkRjMU00YmtpQ0R0d2tvT2poZHJPWmRPbGxkMExEVmNrWmx1eGEwQTR5RzdiV0V5N0JieTRHZ09icGNtRVJEZE1n?oc=5)
 
 2026-12-20 <span class="news-indication-tag">感冒</span>
@@ -49,13 +69,13 @@ last_modified_at: 2026-12-20
 
 ---
 
-### [警告：RSウイルスは肺炎や重度の呼吸不全を引き起こします。80%以上の子どもが感染する可能性があります。](https://news.google.com/rss/articles/CBMilwFBVV95cUxOb1oyUDh5WS12QzVMZkJjaUFzbWMwYzZjYVdrUDl1S01TT2FIRUl1OENJcmk4NEt4bDZscTRWRU90MzlvRkhnanRXMHBFaW1oWktFQWFaWnRIYzEweTVwTFpGaU1xRV9rbHhmLXdQQmZtclg3emR4UGdoVjZ4TjA5dHNaOWQ0R290akFFdFczbmpWNENnOWFr?oc=5)
+### [警告：RSウイルスは肺炎や重度の呼吸不全を引き起こす可能性があります。](https://news.google.com/rss/articles/CBMif0FVX3lxTE9zUl9XOXI2dGJQekFvLVM5WkRWdWg3S1JMT2ZoamhjYnl2V2tHc1JPV3pUR0lmQmJmWHRoc3JyeU1VZnNnYnhteTQ3b0tQQmJSMUEwb3lVeERWYXIwUnV5TWVJVkQ0dVM4bFlwcnptX0RwUjNXNVpKS0hlMURYTTA?oc=5)
 
 2026-12-19 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">呼吸不全</span>
 
 <span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
 
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOb1oyUDh5WS12QzVMZkJjaUFzbWMwYzZjYVdrUDl1S01TT2FIRUl1OENJcmk4NEt4bDZscTRWRU90MzlvRkhnanRXMHBFaW1oWktFQWFaWnRIYzEweTVwTFpGaU1xRV9rbHhmLXdQQmZtclg3emR4UGdoVjZ4TjA5dHNaOWQ0R290akFFdFczbmpWNENnOWFr?oc=5)
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE9zUl9XOXI2dGJQekFvLVM5WkRWdWg3S1JMT2ZoamhjYnl2V2tHc1JPV3pUR0lmQmJmWHRoc3JyeU1VZnNnYnhteTQ3b0tQQmJSMUEwb3lVeERWYXIwUnV5TWVJVkQ0dVM4bFlwcnptX0RwUjNXNVpKS0hlMURYTTA?oc=5) · [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOb1oyUDh5WS12QzVMZkJjaUFzbWMwYzZjYVdrUDl1S01TT2FIRUl1OENJcmk4NEt4bDZscTRWRU90MzlvRkhnanRXMHBFaW1oWktFQWFaWnRIYzEweTVwTFpGaU1xRV9rbHhmLXdQQmZtclg3emR4UGdoVjZ4TjA5dHNaOWQ0R290akFFdFczbmpWNENnOWFr?oc=5)
 
 ---
 
@@ -459,6 +479,16 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [おたふくかぜ、定期接種へ 27年度、RS抗体薬も](https://news.google.com/rss/articles/CBMia0FVX3lxTFBNeXRTWld5Z25vZ19Db2hYMmRLV25pWTN4VGN6Qlk4em1NcFFsR2hKV3Njc1ZDSE1rYi1saHM0NnY1c2R0WkgySFRReDd0c1B0aFdIZUQta1VnVG0tS3RvTUhLM3lENEdyWVpv?oc=5)
+
+2026-12-14 <span class="news-indication-tag">かぜ</span>
+
+<span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
+
+出典: [信濃毎日新聞デジタル](https://news.google.com/rss/articles/CBMia0FVX3lxTFBNeXRTWld5Z25vZ19Db2hYMmRLV25pWTN4VGN6Qlk4em1NcFFsR2hKV3Njc1ZDSE1rYi1saHM0NnY1c2R0WkgySFRReDd0c1B0aFdIZUQta1VnVG0tS3RvTUhLM3lENEdyWVpv?oc=5)
+
+---
+
 ### [「風邪」への抗菌薬処方、原則算定不可へ／社会保険診療報酬支払基金｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lSXJnT2F5S3BWSTIxbmVveU12Y01QbEh3d285YmVvN2N4TmR2b2FIa0FwSXBCM2VnX2VvdmpJbU43T2ZzbW1hLThyMi15MjlUSEFoWDlPZUdtbk1NemFJ?oc=5)
 
 2026-12-13 <span class="news-indication-tag">風邪</span>
@@ -506,36 +536,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">対応：「結核」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9naDdtQVFydHdlOW50TVRwc2dKVHZBUzUwbHRjeENIT09NdXBKV01aS3JfX01scUdfQlZLVkxTNi10b0psWjNveFl3RHRJTGpkYTNXNG9ndC1YVnNuQk5OaGljZUtleEE2YUhvVEFPZDFqN1BLbi10cXk4Z0V6LWs?oc=5)
-
----
-
-### [【ドラクエモンスターズ4】かぜきりのはねの入手方法と必要数・効果【DQM4】](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBzQlM3UnVqSDNDcll5UGw0ZkZ3WUlPdmcyMVJGZUUwU3BqNmw5LVRKcHUzLUJ3aUZsY0d0ZmZ6ZjZQS3FyRVlGVA?oc=5)
-
-2026-12-11 <span class="news-indication-tag">かぜ</span>
-
-<span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
-
-出典: [AppMedia](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBzQlM3UnVqSDNDcll5UGw0ZkZ3WUlPdmcyMVJGZUUwU3BqNmw5LVRKcHUzLUJ3aUZsY0d0ZmZ6ZjZQS3FyRVlGVA?oc=5)
-
----
-
-### [（1）かぜや新型コロナで死ぬのは年寄りだけではない…男性は要注意｜160万人多死社会の意外な死因](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUYm1oWHg0WmpVRTdyVWtnTml3dFBtb2NUZVZONndiejRISWxwbUVwSS11MnNLMlhqbHlXUTdNYzNkbzJ5Qi1zRVprUm5nanNsTFY3QUZlX2ZsV3BKNmI1QWxfcnpqMU9L?oc=5)
-
-2026-12-11 <span class="news-indication-tag">かぜ</span>
-
-<span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
-
-出典: [日刊ゲンダイDIGITAL](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUYm1oWHg0WmpVRTdyVWtnTml3dFBtb2NUZVZONndiejRISWxwbUVwSS11MnNLMlhqbHlXUTdNYzNkbzJ5Qi1zRVprUm5nanNsTFY3QUZlX2ZsV3BKNmI1QWxfcnpqMU9L?oc=5)
-
----
-
-### [新幹線レベルでくつろげる「豪華特急車両」に施された工夫とは？「しまかぜ」「青の交響曲(シンフォニー)」を運行する近畿日本鉄道に聞いてみた(1/2)](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lSEh4bWhncjZnSnpXUGUxeFE4MjFZeFlOQ1hhY3hiY0V1MjNPbXlOLVRqVVA5N1A4TXNYSlBwTmFnaFdSal9tR21yMWsyOHIxcVAyMW530gFbQVVfeXFMT0RIaUgtOEVJeEZRd1otUi01am9nb2x4VTR4aklqckJlV0hlSm5Qby1ZR09zdkxMdmtFUGgzRVhnTGFaOUpEWk04SjZpMVMwYk1TbkJMUXI4SThVYw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">かぜ</span>
-
-<span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lSEh4bWhncjZnSnpXUGUxeFE4MjFZeFlOQ1hhY3hiY0V1MjNPbXlOLVRqVVA5N1A4TXNYSlBwTmFnaFdSal9tR21yMWsyOHIxcVAyMW530gFbQVVfeXFMT0RIaUgtOEVJeEZRd1otUi01am9nb2x4VTR4aklqckJlV0hlSm5Qby1ZR09zdkxMdmtFUGgzRVhnTGFaOUpEWk04SjZpMVMwYk1TbkJMUXI4SThVYw?oc=5)
 
 ---
 

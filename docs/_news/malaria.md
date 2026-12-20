@@ -3,7 +3,7 @@ layout: default
 title: "マラリア (malaria) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "マラリア (malaria) に関する健康ニュース。ニュース 20 件、関連医薬品 2 件。"
+description: "マラリア (malaria) に関する健康ニュース。ニュース 21 件、関連医薬品 2 件。"
 permalink: /news/malaria/
 last_modified_at: 2026-12-20
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="マラリア (malaria) に関するニュースは？">
-<strong>マラリア (malaria)</strong> には現在 <strong>20 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>マラリア (malaria)</strong> には現在 <strong>21 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## 関連ニュース（20 件）
+## 関連ニュース（21 件）
+
+### [地域医療を強化し、感染症の流行に積極的に対応する。](https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZMVNDUHhQQjJWSUh2Ukk2b0ZORmZBbmctV01DYVBQNlJJSGNtclVRdzQ1bWNWQjZQSWllYXQ1MC1xZVZNWktQWEo0Q2lxZEc1VUhwaUM0a1hVTFkxc29GYnhYMWFTSTUwWTlYRWtpZE8yRzdRSGhxcUxndw?oc=5)
+
+2026-12-20
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZMVNDUHhQQjJWSUh2Ukk2b0ZORmZBbmctV01DYVBQNlJJSGNtclVRdzQ1bWNWQjZQSWllYXQ1MC1xZVZNWktQWEo0Q2lxZEc1VUhwaUM0a1hVTFkxc29GYnhYMWFTSTUwWTlYRWtpZE8yRzdRSGhxcUxndw?oc=5)
+
+---
 
 ### [多くの感染症は、複雑な病態へと発展する可能性がある。](https://news.google.com/rss/articles/CBMijAFBVV95cUxPakh2MGJBZFZVNlR2MVVNYjhsVEgxM3VIVkRSbGl6OG51alVsZUxmVXJFWW41ZXpzUV9CSVdfLXYwYmluTk9ZYTctTFRmOTNEYTVSUDdrZ0YwU01fZlJsRGx6b1dPcWhVcUlGZ2tsb21XT28wanBkbW8wTGQzUnViaURlQnJRMlJRNUNrUw?oc=5)
 
