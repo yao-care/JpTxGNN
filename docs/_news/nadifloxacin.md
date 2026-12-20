@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Nadifloxacin に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/nadifloxacin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Nadifloxacin 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Nadifloxacin に関するニュースは？">
-<strong>Nadifloxacin</strong> には現在 <strong>28 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>Nadifloxacin</strong> には現在 <strong>29 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/nadifloxacin/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（28 件）
+## 関連ニュース（29 件）
+
+### [多くの感染症は、複雑な病態へと発展する可能性がある。](https://news.google.com/rss/articles/CBMijAFBVV95cUxPakh2MGJBZFZVNlR2MVVNYjhsVEgxM3VIVkRSbGl6OG51alVsZUxmVXJFWW41ZXpzUV9CSVdfLXYwYmluTk9ZYTctTFRmOTNEYTVSUDdrZ0YwU01fZlJsRGx6b1dPcWhVcUlGZ2tsb21XT28wanBkbW8wTGQzUnViaURlQnJRMlJRNUNrUw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">マラリア</span>
+
+<span class="news-basis">対応：「マラリア」→ 予測適応症「マラリア (malaria)」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxPakh2MGJBZFZVNlR2MVVNYjhsVEgxM3VIVkRSbGl6OG51alVsZUxmVXJFWW41ZXpzUV9CSVdfLXYwYmluTk9ZYTctTFRmOTNEYTVSUDdrZ0YwU01fZlJsRGx6b1dPcWhVcUlGZ2tsb21XT28wanBkbW8wTGQzUnViaURlQnJRMlJRNUNrUw?oc=5)
+
+---
 
 ### [南部地域では国内感​​染によるマラリア症例は確認されず、輸入症例に対する取り締まりが強化された。](https://news.google.com/rss/articles/CBMisgFBVV95cUxOQjYwbGxtNVRyMlVqaXB5UnJNODB6dWswU3ZzSDQyZU93TThWdG1vcUhfN3E2eVh3OXFiZ281S0ZBUFRiUjdaVHZuNThHVlc1WTh1ejJ5NmlYRDVNZXZRZjhQQUlBZUdxcUYwNHNFSWdndEZPZ3FIdEdDZVZ4MlhmLWo1MktFVUVMcldwRngwaFNlTElySTRVd1BPZFAxcGFRUG96VjlYalRZSWxJaWg5WTlB?oc=5)
 

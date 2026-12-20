@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Anastrozole に関する健康ニュース。予測適応症 5 件。"
 permalink: /news/anastrozole/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Anastrozole 関連ニュース
@@ -66,6 +66,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">対応：「血液がん」→ 予測適応症「monocytic leukemia」（L5）</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxNNTVxTDJnWTJnOU0yYnZLOXlzbE5tOTQzRExPeDRPZ3FnYk9fQ2R4cjlWMmRoUDhKaWtaZzBGYTQ1SHRwaXc4eV9VbXZmOEZ5QldDSkdXcFpsUFZJamVJbmFULW4zdzdTU2tQTkJYM29NVlh6Z0xIVnBoY1JhdzJjXzBmZHRXZ2RPNXQ4LVB2R2Q3UQ?oc=5)
+
+---
+
+### [乳房切らない乳がん治療例を報告 “マイブレスト、マイチョイス”尊重 江戸川病院（オーヴォ）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5TbjlXdUUwS0NKQVE3X1pwNVJyQ1RqRy1VTDMtWDY3NThuLVN6c2JqT19pWmRUUG9IcDExT0J3Nnc3cTJ2TWxwbEdUZnZzTnAyaHJCc0FOZXd6UnBSc0wxQktJUldJb2p6c1FWOEkxZlhhWVkwNUt6VXlFcGQwU28?oc=5)
+
+2026-12-18 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5TbjlXdUUwS0NKQVE3X1pwNVJyQ1RqRy1VTDMtWDY3NThuLVN6c2JqT19pWmRUUG9IcDExT0J3Nnc3cTJ2TWxwbEdUZnZzTnAyaHJCc0FOZXd6UnBSc0wxQktJUldJb2p6c1FWOEkxZlhhWVkwNUt6VXlFcGQwU28?oc=5)
 
 ---
 
@@ -526,16 +536,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
 
 出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVEEtZDRIcmZrU0JBeDhMd1FueURObHVTSHR0UnZJRXdndkw1M1JkS1VVN1lpc0tvTS1TOTNIR0NSdF96R0IwWElLV1o3Z0dqLW1jZVlCeFkxS1dBcmlRZzRxN2xvNTVQWUFlZE9sODVfbU0wOVZhV3hvVDlfM1ZocldnSlNzaWZx?oc=5)
-
----
-
-### [厚労省が指針改正…乳がん検診後の「高濃度乳房通知」をめぐる問題と不安【中川恵一 がんサバイバーの知恵】](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUMGR0OE8tUTdwQjRKblhqampLeWt0Z1lqcUY4ckRlTmt1WUxmRUNXZ1I1d3NPM3BEal9PSVNnbVhaekROa18xREhFYkh6ZE40cXJ3Q2ZTU1VyZ3VqSmlVWTNqc2Y?oc=5)
-
-2026-12-11 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [Infoseek](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUMGR0OE8tUTdwQjRKblhqampLeWt0Z1lqcUY4ckRlTmt1WUxmRUNXZ1I1d3NPM3BEal9PSVNnbVhaekROa18xREhFYkh6ZE40cXJ3Q2ZTU1VyZ3VqSmlVWTNqc2Y?oc=5) · [日刊ゲンダイDIGITAL](https://news.google.com/rss/articles/CBMia0FVX3lxTE8yajhRTEE4MkNIdGx3Y0RVcllmN21PcHllTE15dXFJVHZnTnB3Z0czdWlkRDlKN200RlYwVVhkNlB6LW04NERERzRqeTN6X0hSVDdabVFmeWZiYmVMUzlnQXg3VkUtMWd3VVM4?oc=5)
 
 ---
 

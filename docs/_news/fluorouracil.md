@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Fluorouracil に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/fluorouracil/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Fluorouracil 関連ニュース
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-19
 </div>
 
 ## 関連ニュース（50 件）
+
+### [乳房切らない乳がん治療例を報告 “マイブレスト、マイチョイス”尊重 江戸川病院（オーヴォ）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5TbjlXdUUwS0NKQVE3X1pwNVJyQ1RqRy1VTDMtWDY3NThuLVN6c2JqT19pWmRUUG9IcDExT0J3Nnc3cTJ2TWxwbEdUZnZzTnAyaHJCc0FOZXd6UnBSc0wxQktJUldJb2p6c1FWOEkxZlhhWVkwNUt6VXlFcGQwU28?oc=5)
+
+2026-12-18 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5TbjlXdUUwS0NKQVE3X1pwNVJyQ1RqRy1VTDMtWDY3NThuLVN6c2JqT19pWmRUUG9IcDExT0J3Nnc3cTJ2TWxwbEdUZnZzTnAyaHJCc0FOZXd6UnBSc0wxQktJUldJb2p6c1FWOEkxZlhhWVkwNUt6VXlFcGQwU28?oc=5)
+
+---
 
 ### [乳房切らない乳がん治療例を報告 “マイブレスト、マイチョイス”尊重 江戸川病院](https://news.google.com/rss/articles/CBMiXEFVX3lxTE55RWU4cXY5NkFwZmtkSVZ2aTZDVFVvdmlvUjFkNW5RdU5BWlNuTzY0X0dob1ZtdjJWakZ2NGFWYkJJdGVCUGUzYnk1QnBDaFBXbFFSY1RMdjVJSTlS?oc=5)
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
 
 出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMHU1ZHc5dzRocGNWT0Z6X2JBM29HNVpkT2tXWVM0Ynh2VmhZS3huX3F6NVAyV1hrb2VMUUlBMWNBMG1yQVByYzViTmx2VlYzYkRCXy1ycVNtOFlPbW45RFNHYXc2Ykt1bkFVdmM3R3lJTzBXX1hFdGkwVEp3NmkxbXNISFpPb3VX?oc=5)
-
----
-
-### [高リスクHR陽性HER2陰性早期乳癌に対する術後アベマシクリブ上乗せはPIK3CA遺伝子変異例や浸潤性小葉癌では効果が弱まる可能性【SABCS 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSkJEYnVpQVkyMjI5YVhPdS1CMXI4dHVvRnJDNDN3NVVwSTBqcDJsMGt3UWpJWHJZZWpUdHJXUFNUdFktVlRwVXgweG43UWRlN0QyOWJHM2RlcVBMY0VYWk1sZnhBT1hlOHJFTjFLMkJMX3V2NElPQXhpR2tLeWJ5ZnJfNGlobHBz?oc=5)
-
-2026-12-13 <span class="news-indication-tag">癌</span> <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
-
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSkJEYnVpQVkyMjI5YVhPdS1CMXI4dHVvRnJDNDN3NVVwSTBqcDJsMGt3UWpJWHJZZWpUdHJXUFNUdFktVlRwVXgweG43UWRlN0QyOWJHM2RlcVBMY0VYWk1sZnhBT1hlOHJFTjFLMkJMX3V2NElPQXhpR2tLeWJ5ZnJfNGlobHBz?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Amantadine に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/amantadine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Amantadine 関連ニュース
@@ -145,6 +145,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNcF96bFl0ZVBjejBIYzdTbWtDUVpaNzJNQmQ4bTJNcUphV1kwc0JRcUl5X2k4ZXYzanhNZ1ZJNVlOYVQxMzV4dk41eHM5cldBMHJkZUduQXRTbld0NDE4ZklWeFI3Y2s0RXFDaVktRVlJTWl5U3cxMzdPVGJ5Um50NVFtajA1a2pUS250TThzdFFzU0MtTFFMYmx4WURxdw?oc=5)
+
+---
+
+### [＜インフルエンザの罹患率に約2倍の差＞かかりやすい人、かかりにくい人の「口の中」の違いとは？ お煎餅が喉に引っかかる人は要注意](https://news.google.com/rss/articles/CBMiYEFVX3lxTE85bVBVRHJ1aEIxd0RFUFFkclV4UmFhS1NTV0dmVzFxdzNqem1iUk1uS2ZHdzdpc1JuclQ0bGg2LWwtRUl2aTRKOVRjbzZ4ODZBUklMTkF6SmxXMTA2VGRFNQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [婦人公論.jp](https://news.google.com/rss/articles/CBMiYEFVX3lxTE85bVBVRHJ1aEIxd0RFUFFkclV4UmFhS1NTV0dmVzFxdzNqem1iUk1uS2ZHdzdpc1JuclQ0bGg2LWwtRUl2aTRKOVRjbzZ4ODZBUklMTkF6SmxXMTA2VGRFNQ?oc=5)
 
 ---
 
@@ -525,16 +535,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">対応：「脊髄炎」→ 予測適応症「脊髄炎 (myelitis)」（L5）</span>
 
 出典: [CareNet.com](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBtU2taZnNrQm1rVVlNaTdWWUFTWjE1TEtsaWM3WDdRYTBReUg2eUptRlh0UVlpZzBJTllON2VvNXFGXzFPQ0ZmclR1RENMUnhXTHpORHhDdjg3RUZvZk5NSlBOMA?oc=5)
-
----
-
-### [インフルエンザA型の症例が増加しています。合併症のリスクに注意してください。](https://news.google.com/rss/articles/CBMieEFVX3lxTFBGNTdGWGVvUVRNWERhUlBpS3YwOER0OWwwUTg0TVV0S2I4akcxTldDYUc0dURDelJzUERrdFlBaGMxMS0tWkRlb3JMakxyWHB3QVhTZFM2bnJmTTRWSVNtUC0wd3FiU1l6VjRHcWJZQ0lLQ2xic2ZLbw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTFBGNTdGWGVvUVRNWERhUlBpS3YwOER0OWwwUTg0TVV0S2I4akcxTldDYUc0dURDelJzUERrdFlBaGMxMS0tWkRlb3JMakxyWHB3QVhTZFM2bnJmTTRWSVNtUC0wd3FiU1l6VjRHcWJZQ0lLQ2xic2ZLbw?oc=5)
 
 ---
 

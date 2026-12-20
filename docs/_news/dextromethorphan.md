@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "デキストロメトルファン臭化水素酸塩細粒１０％「ツルハラ」 に関する健康ニュース。予測適応症 5 件。"
 permalink: /news/dextromethorphan/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # デキストロメトルファン臭化水素酸塩細粒１０％「ツルハラ」 関連ニュース
@@ -39,6 +39,26 @@ last_modified_at: 2026-12-19
 
 ## 関連ニュース（50 件）
 
+### [【競輪】斉藤楽、感冒明けの不安一掃する走り！高橋築との連係で連勝だ！～豊橋Ｆ１](https://news.google.com/rss/articles/CBMiYkFVX3lxTE95TlE0X25UTEN5YnE1cjhnOGtVQ3VjSWxwMkRjMU00YmtpQ0R0d2tvT2poZHJPWmRPbGxkMExEVmNrWmx1eGEwQTR5RzdiV0V5N0JieTRHZ09icGNtRVJEZE1n?oc=5)
+
+2026-12-20 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">対応：「感冒」→ 既存の適応症</span>
+
+出典: [スポーツ報知](https://news.google.com/rss/articles/CBMiYkFVX3lxTE95TlE0X25UTEN5YnE1cjhnOGtVQ3VjSWxwMkRjMU00YmtpQ0R0d2tvT2poZHJPWmRPbGxkMExEVmNrWmx1eGEwQTR5RzdiV0V5N0JieTRHZ09icGNtRVJEZE1n?oc=5)
+
+---
+
+### [警告：RSウイルスは肺炎や重度の呼吸不全を引き起こします。80%以上の子どもが感染する可能性があります。](https://news.google.com/rss/articles/CBMilwFBVV95cUxOb1oyUDh5WS12QzVMZkJjaUFzbWMwYzZjYVdrUDl1S01TT2FIRUl1OENJcmk4NEt4bDZscTRWRU90MzlvRkhnanRXMHBFaW1oWktFQWFaWnRIYzEweTVwTFpGaU1xRV9rbHhmLXdQQmZtclg3emR4UGdoVjZ4TjA5dHNaOWQ0R290akFFdFczbmpWNENnOWFr?oc=5)
+
+2026-12-19 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">呼吸不全</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOb1oyUDh5WS12QzVMZkJjaUFzbWMwYzZjYVdrUDl1S01TT2FIRUl1OENJcmk4NEt4bDZscTRWRU90MzlvRkhnanRXMHBFaW1oWktFQWFaWnRIYzEweTVwTFpGaU1xRV9rbHhmLXdQQmZtclg3emR4UGdoVjZ4TjA5dHNaOWQ0R290akFFdFczbmpWNENnOWFr?oc=5)
+
+---
+
 ### [“水っぽい鼻水”が止まらない40代女性→「ただの風邪」と思いきや…数日後、病院で判明した“驚きの原因”に「早く受診していれば…」](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NMndjNy1hZ1ZTOHFZb2VpYUU3a1I5OG1aR09Xd0V4MFFVQmMxbHRySHhXSm1MdUpUenNHNXNybVZxanNDaEpId2hhN0d1WFU?oc=5)
 
 2026-12-19 <span class="news-indication-tag">風邪</span>
@@ -46,6 +66,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">対応：「風邪」→ 既存の適応症</span>
 
 出典: [TRILL](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NMndjNy1hZ1ZTOHFZb2VpYUU3a1I5OG1aR09Xd0V4MFFVQmMxbHRySHhXSm1MdUpUenNHNXNybVZxanNDaEpId2hhN0d1WFU?oc=5)
+
+---
+
+### [その発熱、本当にただの風邪？ 国内で再流行の「エムポックス（サル痘）」、症状・潜伏期間・感染経路](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1LNTVocHFVUmxLR3VEbmZ1TTd6aEQtb3pOcDFTajl5Qkp0Q3dfZlE1VUxDWHhNRW0wSVVLUmZLVUU0cjdtUWxLWGVkUQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
+出典: [モデルプレス](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1LNTVocHFVUmxLR3VEbmZ1TTd6aEQtb3pOcDFTajl5Qkp0Q3dfZlE1VUxDWHhNRW0wSVVLUmZLVUU0cjdtUWxLWGVkUQ?oc=5)
 
 ---
 
@@ -146,6 +176,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">対応：「気管支炎」→ 既存の適応症</span>
 
 出典: [NHK ONE](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XSFBadmpxeVNEWGhQMHdPSi1NM3BZM3QwU1pnZ01PSEZvY1gzSzd3ejNSLWtmbkpQY1VjVmRTNFFfN1pLbWtRRlJfcTlDLV9FN0plRWFfdVJrQ3ktdFZJ?oc=5)
+
+---
+
+### [カントー市は無料の肺炎球菌ワクチン接種プログラムを実施している。](https://news.google.com/rss/articles/CBMif0FVX3lxTFBzVi1LcjEwUlJqZjJ4SkttNE5hRXZOX0luLXd3YTNzd0hpbng4X1N5eEROcXBqUDRCYmIxY2F3LWZlRExzYXZoMTRRVy04UVZjSVFVR1BsRnpoQUktVGFIcVJzclpqclIxbWliNDhuOHgxZ0VKUkRUWm1Td1lrMTg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTFBzVi1LcjEwUlJqZjJ4SkttNE5hRXZOX0luLXd3YTNzd0hpbng4X1N5eEROcXBqUDRCYmIxY2F3LWZlRExzYXZoMTRRVy04UVZjSVFVR1BsRnpoQUktVGFIcVJzclpqclIxbWliNDhuOHgxZ0VKUkRUWm1Td1lrMTg?oc=5)
 
 ---
 
@@ -496,46 +536,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
 
 出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lSEh4bWhncjZnSnpXUGUxeFE4MjFZeFlOQ1hhY3hiY0V1MjNPbXlOLVRqVVA5N1A4TXNYSlBwTmFnaFdSal9tR21yMWsyOHIxcVAyMW530gFbQVVfeXFMT0RIaUgtOEVJeEZRd1otUi01am9nb2x4VTR4aklqckJlV0hlSm5Qby1ZR09zdkxMdmtFUGgzRVhnTGFaOUpEWk04SjZpMVMwYk1TbkJMUXI4SThVYw?oc=5)
-
----
-
-### [うみかぜホースファーム (@umikazehf) on X](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9EZldXZFBYQzJ2WUpSNFBibnFDS2Y2cklXZ1JhQVN1a2RlMGY5aGFlZFVCMVo1cTh0VnlJ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">かぜ</span>
-
-<span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
-
-出典: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9EZldXZFBYQzJ2WUpSNFBibnFDS2Y2cklXZ1JhQVN1a2RlMGY5aGFlZFVCMVo1cTh0VnlJ?oc=5)
-
----
-
-### [画像8 / 279＞父が倒れた原因は、薬？リウマチの薬と風邪薬しか飲んでいなかったけれど、詳しく調べることに／父が全裸で倒れてた。](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
-
-2026-12-11 <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">リウマチ</span>
-
-<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
-
----
-
-### [石川・能美市の寺井小で集団かぜ 3年2組は31人中9人が欠席し学級閉鎖に](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rem5kTl8tLThtaUkzcFh3a0FDcTZJUjFTOVFheW9Wa1dRdURQVHpRX3hHNTFmQVA0X1dtMm9Ya3dSUUI3XzZ0b0tKQXhvdHI0bmo3STBrbGd4QQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">かぜ</span>
-
-<span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
-
-出典: [石川テレビ](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rem5kTl8tLThtaUkzcFh3a0FDcTZJUjFTOVFheW9Wa1dRdURQVHpRX3hHNTFmQVA0X1dtMm9Ya3dSUUI3XzZ0b0tKQXhvdHI0bmo3STBrbGd4QQ?oc=5) · [FNNプライムオンライン](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9yc1FDckNCY1B5T1huUF9XdHdkOVFpdDZXTWlCbnB1MTd6Y2M3OWV6VnRWNk1Da3dXRFZDdzBsS09zNEVrOUNacXpPM2tlQQ?oc=5)
-
----
-
-### [『前立腺肥大症』の人が風邪のとき避けたい市販薬は？ “尿が出なくなる”成分に注意【Gallery】](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qSThSY3VmTjNybEt4SEdkeTdDYVZRRzZmYVRKd3FFY2dJeWNpamJMWi1GbF8tS0xJTE5LNlBrYXRVbmZBaC1zVmxOVF9uaVQzN3NVNnFDaHNkN1JtVVlfN2J4MGU2OVE?oc=5)
-
-2026-12-10 <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
-
-出典: [メディカルドック](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qSThSY3VmTjNybEt4SEdkeTdDYVZRRzZmYVRKd3FFY2dJeWNpamJMWi1GbF8tS0xJTE5LNlBrYXRVbmZBaC1zVmxOVF9uaVQzN3NVNnFDaHNkN1JtVVlfN2J4MGU2OVE?oc=5)
 
 ---
 

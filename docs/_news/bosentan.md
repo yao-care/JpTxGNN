@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Bosentan に関する健康ニュース。予測適応症 8 件。"
 permalink: /news/bosentan/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # Bosentan 関連ニュース
@@ -41,6 +41,16 @@ last_modified_at: 2026-12-17
 </div>
 
 ## 関連ニュース（50 件）
+
+### [鎮痛剤乱用による副腎機能不全。](https://news.google.com/rss/articles/CBMif0FVX3lxTE9PNDBkZXpDQ2VTQWRuQjU3a1FlWjFDaEJlelZGSUlWNFZkNy1uSkE1REhJakNOb2thY0pLUG91V0tXa0pOdUNSQlRYX21fOWZjYWdBSjhNUnRvVW11R0pTQWRQNnJPUmhFa2d6ME1qOVRyWWEwaFNZcWttbE5XYXM?oc=5)
+
+2026-12-20 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">対応：「痛風」→ 予測適応症「痛風 (gout)」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE9PNDBkZXpDQ2VTQWRuQjU3a1FlWjFDaEJlelZGSUlWNFZkNy1uSkE1REhJakNOb2thY0pLUG91V0tXa0pOdUNSQlRYX21fOWZjYWdBSjhNUnRvVW11R0pTQWRQNnJPUmhFa2d6ME1qOVRyWWEwaFNZcWttbE5XYXM?oc=5)
+
+---
 
 ### [痛風と脳卒中の治療において、伝統医学と現代医学を組み合わせる。](https://news.google.com/rss/articles/CBMikwFBVV95cUxOblRJYkpHSF8tZDA5NThWWlAzYXg5dzhTM2dJQUZZZ2huZEdFWm5PM0pkU2RoMVEtWTJKS042eGxGY0F3M19VWXhJbmx6aVhjSF9TRDVfSFBuNUJ2MjZFR0pKdTF5Q0t3dlQ2Q2lvdi1veVk4UkZCNmJxY3hlZ2VyR2pDZExFOFBOMHNvblNPY2tjUmc?oc=5)
 
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L4）</span>
 
 出典: [日刊ゲンダイDIGITAL](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zT0RfR0NaS0tDbFlOcUE3enY1aVpWZGlpYVZ2bko5MzRTS3drVHBsbWpOR2pCOEo4WmtZRzVTcEcxcXViSGsxcWpEMmRQZWxPVUh4SjgxdThyRWRuY3c1d2dUS3Rickhi?oc=5)
-
----
-
-### [尿酸値を上げやすい魚介類、痛風患者は注意が必要](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUnRPM2pLQ1lsTkRIRldsZUJZb3ViYm10X1NGbVo0V0c1Mzgxa1VUalMtcllGWTdzLUJwTGZYMWs2QV9hY1NpeG05ZWNZaHB4R2h0X0RicTY1Q1Q5Y0lEdGtLVmszU24yanhncTFrdzAtcVpPYkpmUzVTLVMyNTlUNGpaZmdPYTlhdzJvSXd1eEdMOFJoQThySVU3MnEyQTBveHhOUzRLWkl5UjJmNDNUU0Q5bHNoa3pS?oc=5)
-
-2026-12-03 <span class="news-indication-tag">痛風</span>
-
-<span class="news-basis">対応：「痛風」→ 予測適応症「痛風 (gout)」（L5）</span>
-
-出典: [Laodong.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUnRPM2pLQ1lsTkRIRldsZUJZb3ViYm10X1NGbVo0V0c1Mzgxa1VUalMtcllGWTdzLUJwTGZYMWs2QV9hY1NpeG05ZWNZaHB4R2h0X0RicTY1Q1Q5Y0lEdGtLVmszU24yanhncTFrdzAtcVpPYkpmUzVTLVMyNTlUNGpaZmdPYTlhdzJvSXd1eEdMOFJoQThySVU3MnEyQTBveHhOUzRLWkl5UjJmNDNUU0Q5bHNoa3pS?oc=5)
 
 ---
 

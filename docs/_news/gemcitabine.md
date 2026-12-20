@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Gemcitabine に関する健康ニュース。予測適応症 8 件。"
 permalink: /news/gemcitabine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Gemcitabine 関連ニュース
@@ -139,6 +139,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">対応：「大腸がん」→ 予測適応症「直腸粘液腺癌 (rectum mucinous adenocarcinoma)」（L5）、予測適応症「colon mucinous adenocarcinoma」（L5）</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBfandzWWZOZlNTREYycE5zaFRUOGFSX3lYMDVBV1hBbVZLSjAxeUlLc3UwNDhuSlktMzRDZV9BS3ZmWFFBeTBBVjJBVDVsQWlOZ2hQV041Z2l2cHNsZHVtdTYybzlxZllQXzRkYTZTd0VIdy1reHduMVhhZUFrblE?oc=5)
+
+---
+
+### [乳房切らない乳がん治療例を報告 “マイブレスト、マイチョイス”尊重 江戸川病院（オーヴォ）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5TbjlXdUUwS0NKQVE3X1pwNVJyQ1RqRy1VTDMtWDY3NThuLVN6c2JqT19pWmRUUG9IcDExT0J3Nnc3cTJ2TWxwbEdUZnZzTnAyaHJCc0FOZXd6UnBSc0wxQktJUldJb2p6c1FWOEkxZlhhWVkwNUt6VXlFcGQwU28?oc=5)
+
+2026-12-18 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5TbjlXdUUwS0NKQVE3X1pwNVJyQ1RqRy1VTDMtWDY3NThuLVN6c2JqT19pWmRUUG9IcDExT0J3Nnc3cTJ2TWxwbEdUZnZzTnAyaHJCc0FOZXd6UnBSc0wxQktJUldJb2p6c1FWOEkxZlhhWVkwNUt6VXlFcGQwU28?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMisgFBVV95cUxQTFp3QWRROXllWWZGdWY1ZHl5RF9DemZBTE5XckpBLV9xVlpKajI3LXUxZXo0YWhxQ1hHU1BhRWZiYmJFQUN6c3NVRHBMU3plcHBENmRVZ25mRmYtUV9wcW9wdDRLZEpqVWhtVDJYekxKRjZfbXBubXJJNUFvdkR2U0h1M2lHMXBMYy13T3VzZmFxb1E4SWVOeXZsZDRKdGlNYzVKSjVjUWpjTWo1VF82Yldn?oc=5)
-
----
-
-### [手術後の乳がん再発：見過ごしてはいけない警告サイン。](https://news.google.com/rss/articles/CBMiowFBVV95cUxPLVY2VE5jbEloOEQ5T1JXTkF6a2UxSGVNTnRXMkRZTktJM1ZhVFNNZm9VNDNyWG5vaGZIcVNYamNoS09CbElTREZvSHV6VXhuR3NMOWF6T3VBX0tuMkNLbkI4N3A5V2gxQXlwTWdHbnRCYW1mNTJlaVhuVmJBZEs3OVA4VzRWR0ItVm81cnRXNDEzdmJ2eDNjLTI1WEFzaWdsRlFn?oc=5)
-
-2026-12-14 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxPLVY2VE5jbEloOEQ5T1JXTkF6a2UxSGVNTnRXMkRZTktJM1ZhVFNNZm9VNDNyWG5vaGZIcVNYamNoS09CbElTREZvSHV6VXhuR3NMOWF6T3VBX0tuMkNLbkI4N3A5V2gxQXlwTWdHbnRCYW1mNTJlaVhuVmJBZEs3OVA4VzRWR0ItVm81cnRXNDEzdmJ2eDNjLTI1WEFzaWdsRlFn?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "インフルエンザ (influenza) に関する健康ニュース。ニュース 50 件、関連医薬品 1 件。"
 permalink: /news/influenza/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # インフルエンザ (influenza) 関連ニュース
@@ -117,6 +117,14 @@ last_modified_at: 2026-12-19
 2026-12-17
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNcF96bFl0ZVBjejBIYzdTbWtDUVpaNzJNQmQ4bTJNcUphV1kwc0JRcUl5X2k4ZXYzanhNZ1ZJNVlOYVQxMzV4dk41eHM5cldBMHJkZUduQXRTbld0NDE4ZklWeFI3Y2s0RXFDaVktRVlJTWl5U3cxMzdPVGJ5Um50NVFtajA1a2pUS250TThzdFFzU0MtTFFMYmx4WURxdw?oc=5)
+
+---
+
+### [＜インフルエンザの罹患率に約2倍の差＞かかりやすい人、かかりにくい人の「口の中」の違いとは？ お煎餅が喉に引っかかる人は要注意](https://news.google.com/rss/articles/CBMiYEFVX3lxTE85bVBVRHJ1aEIxd0RFUFFkclV4UmFhS1NTV0dmVzFxdzNqem1iUk1uS2ZHdzdpc1JuclQ0bGg2LWwtRUl2aTRKOVRjbzZ4ODZBUklMTkF6SmxXMTA2VGRFNQ?oc=5)
+
+2026-12-17
+
+出典: [婦人公論.jp](https://news.google.com/rss/articles/CBMiYEFVX3lxTE85bVBVRHJ1aEIxd0RFUFFkclV4UmFhS1NTV0dmVzFxdzNqem1iUk1uS2ZHdzdpc1JuclQ0bGg2LWwtRUl2aTRKOVRjbzZ4ODZBUklMTkF6SmxXMTA2VGRFNQ?oc=5)
 
 ---
 
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-19
 2026-12-09
 
 出典: [千葉県公式ホームページ](https://news.google.com/rss/articles/CBMifEFVX3lxTFBKY0g2Vi1Dck1ZV1JPcXc0MXBwb3BqcHlRbkVJWjN1WmNIZ01KODFfWEFGeGVEQXBCSUV5bXVrUF8yRFVvU2t1OEJUTGdyQlVvVnVtYTZ4VXhGZnVQcE5MM0wwXzRyZ3Bhdm9XVVRxNnc5Tm52bUJjX1FpeWU?oc=5)
-
----
-
-### [感染症に負けないカラダとココロ＝日常ケア編　インフル予防接種、早めに済ませよう｜四国新聞WEB朝刊](https://news.google.com/rss/articles/CBMid0FVX3lxTE43VzJ5bG1tamtUMklvME9IblczdlctSlllbFhLUXdEdnFyWHVFLTltU09NblNvbDNTYXFzRTJSaW5hM01vWU5GRkVFbWl5TWJZV3FfdkY5LWlEQXRUdV84TmozQ0t0Uk0zU0xkWUFub0diVzVWRG5V0gF8QVVfeXFMUEJvRXVkOExROUV2LTRyOUtwUm9Mb3lXSWZsS0ZSWGJLd0g1TkJWNFB3RXJHSHFpU1NfY1lmbGNSMEhUZEQ1WDVrX2NDN1RzUTQ0eENIMFFJNW5aOHNuY1QweWNJaFpFVnVneDhoTFZaaVVIX09Kb1hWbWFzOA?oc=5)
-
-2026-12-08
-
-出典: [四国新聞](https://news.google.com/rss/articles/CBMid0FVX3lxTE43VzJ5bG1tamtUMklvME9IblczdlctSlllbFhLUXdEdnFyWHVFLTltU09NblNvbDNTYXFzRTJSaW5hM01vWU5GRkVFbWl5TWJZV3FfdkY5LWlEQXRUdV84TmozQ0t0Uk0zU0xkWUFub0diVzVWRG5V0gF8QVVfeXFMUEJvRXVkOExROUV2LTRyOUtwUm9Mb3lXSWZsS0ZSWGJLd0g1TkJWNFB3RXJHSHFpU1NfY1lmbGNSMEhUZEQ1WDVrX2NDN1RzUTQ0eENIMFFJNW5aOHNuY1QweWNJaFpFVnVneDhoTFZaaVVIX09Kb1hWbWFzOA?oc=5)
 
 ---
 
