@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "クラリス錠５０小児用　５０ｍｇ（選） に関する健康ニュース。予測適応症 5 件。"
 permalink: /news/clarithromycin/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-19
 ---
 
 # クラリス錠５０小児用　５０ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="クラリス錠５０小児用　５０ｍｇ（選） に関するニュースは？">
-<strong>クラリス錠５０小児用　５０ｍｇ（選）</strong> には現在 <strong>2 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
+<strong>クラリス錠５０小児用　５０ｍｇ（選）</strong> には現在 <strong>8 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,67 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/clarithromycin/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（2 件）
+## 関連ニュース（8 件）
+
+### [結核の早期発見と効果的な治療。](https://news.google.com/rss/articles/CBMieEFVX3lxTE80TUR2YThQN293SkR4T0xSVTh0aHRHT1o2eE9MQjZGMTZtN2NMcTVPWVJFajI4N3VweFNGazZLWHUxMmVPSWthMGFTRFFaU2pLMk9zMzRBNE5TRkZEa1REbVNyRGRrd3ZIOFAyYW5zbURBeFhldjRveg?oc=5)
+
+2026-12-19 <span class="news-indication-tag">結核</span>
+
+<span class="news-basis">対応：「結核」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTE80TUR2YThQN293SkR4T0xSVTh0aHRHT1o2eE9MQjZGMTZtN2NMcTVPWVJFajI4N3VweFNGazZLWHUxMmVPSWthMGFTRFFaU2pLMk9zMzRBNE5TRkZEa1REbVNyRGRrd3ZIOFAyYW5zbURBeFhldjRveg?oc=5)
+
+---
+
+### [小児結核治療薬およびマラリア、エボラウイルス病の診断薬開発に約18.7億円を投資 - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTFBBWElrelRndmtzWEFnRG1rMzBTTFg4Q1d1anI0dDhmbGYyMnJzM19ybmZiQUFDa29CZ0RXQjBhMV9BZzVLYUN2dzVsZWFDVS1jemRzUG5KOTZER1RscjJieUwtTVphMlBKYlE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">結核</span> <span class="news-indication-tag">マラリア</span>
+
+<span class="news-basis">対応：「結核」→ 既存の適応症</span>
+
+出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTFBBWElrelRndmtzWEFnRG1rMzBTTFg4Q1d1anI0dDhmbGYyMnJzM19ybmZiQUFDa29CZ0RXQjBhMV9BZzVLYUN2dzVsZWFDVS1jemRzUG5KOTZER1RscjJieUwtTVphMlBKYlE?oc=5)
+
+---
+
+### [GHIT Fund、小児結核薬など製品開発4件に約18.7億円を投資 - Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE82YVVuQjFrQS1LSFlPbDFGSDBnSF9DbW1JbjEta29tZVJVc0NzVGpVYUdZR18zbEowdnQzX1RTYTExdVBTUm00?oc=5)
+
+2026-12-17 <span class="news-indication-tag">結核</span>
+
+<span class="news-basis">対応：「結核」→ 既存の適応症</span>
+
+出典: [Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE82YVVuQjFrQS1LSFlPbDFGSDBnSF9DbW1JbjEta29tZVJVc0NzVGpVYUdZR18zbEowdnQzX1RTYTExdVBTUm00?oc=5)
+
+---
+
+### [カナダの研究者らは、結核および一部の薬剤耐性菌に対して有望な抗生物質、サスケミシンを発見した](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTmM3RzRzTndDMUJoQXJXd0xEY1ljQ2UxLVNEUWt0T3FmZC01YURSaUVNa3hSX3dXeTREbVNCaEdHd0xpVGlST3pCUnJFc25Pa0YySUtpRUp5VEFwTTNWNlIyTlJWZ3ZHcjZPWUxYV09hZ2lFR0VxVzdNTVBJLS13TlZ4R0pWWFVTR2VrZUFFeG5vYkdNUWFSQllMMF9fZFpJcjh3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">結核</span>
+
+<span class="news-basis">対応：「結核」→ 既存の適応症</span>
+
+出典: [Informat.ro](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTmM3RzRzTndDMUJoQXJXd0xEY1ljQ2UxLVNEUWt0T3FmZC01YURSaUVNa3hSX3dXeTREbVNCaEdHd0xpVGlST3pCUnJFc25Pa0YySUtpRUp5VEFwTTNWNlIyTlJWZ3ZHcjZPWUxYV09hZ2lFR0VxVzdNTVBJLS13TlZ4R0pWWFVTR2VrZUFFeG5vYkdNUWFSQllMMF9fZFpJcjh3?oc=5)
+
+---
+
+### [「結核は今もある」高知市で２０年ぶり集団感染 全国で今も年約１万人が発病 治る病気でも油断禁物 専門医「せき続けば早期受診を」](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvLVpjZ0pyZ1hmTWcxOW9lbnVBbWI3TW9OZjNBY1RZRzJDdlFWYlRoZE10MnF0Ykg0VGI4MktZWlJ3M1oybm5waGZ6dw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">結核</span>
+
+<span class="news-basis">対応：「結核」→ 既存の適応症</span>
+
+出典: [47NEWS](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvLVpjZ0pyZ1hmTWcxOW9lbnVBbWI3TW9OZjNBY1RZRzJDdlFWYlRoZE10MnF0Ykg0VGI4MktZWlJ3M1oybm5waGZ6dw?oc=5)
+
+---
+
+### [「結核は今もある」高知市で２０年ぶり集団感染 全国で今も年約１万人が発病 治る病気でも油断禁物 専門医「せき続けば早期受診を」](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaemhFbUlyZ0I1R3UzN0xjUjhfTnZ3LWpvVWw4d3BSRk5YQmRXblAybTdhRVRjcXhyZGRMbEdmYUFqeV9mbXB4eG02ek04eHkxeWE1Y3FOdks5OHh1clUw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">結核</span>
+
+<span class="news-basis">対応：「結核」→ 既存の適応症</span>
+
+出典: [高知新聞](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaemhFbUlyZ0I1R3UzN0xjUjhfTnZ3LWpvVWw4d3BSRk5YQmRXblAybTdhRVRjcXhyZGRMbEdmYUFqeV9mbXB4eG02ek04eHkxeWE1Y3FOdks5OHh1clUw?oc=5)
+
+---
 
 ### [長引くせきに要注意「過去の病気ではない結核」 20年以上たってから再発するケースも 健康カフェ（305）（産経新聞）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9naDdtQVFydHdlOW50TVRwc2dKVHZBUzUwbHRjeENIT09NdXBKV01aS3JfX01scUdfQlZLVkxTNi10b0psWjNveFl3RHRJTGpkYTNXNG9ndC1YVnNuQk5OaGljZUtleEE2YUhvVEFPZDFqN1BLbi10cXk4Z0V6LWs?oc=5)
 

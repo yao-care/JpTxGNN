@@ -3,9 +3,9 @@ layout: default
 title: "2型糖尿病 (type 2 diabetes mellitus) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "2型糖尿病 (type 2 diabetes mellitus) に関する健康ニュース。ニュース 14 件、関連医薬品 5 件。"
+description: "2型糖尿病 (type 2 diabetes mellitus) に関する健康ニュース。ニュース 13 件、関連医薬品 5 件。"
 permalink: /news/type-2-diabetes-mellitus/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # 2型糖尿病 (type 2 diabetes mellitus) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="2型糖尿病 (type 2 diabetes mellitus) に関するニュースは？">
-<strong>2型糖尿病 (type 2 diabetes mellitus)</strong> には現在 <strong>14 件</strong>の関連ニュースと 5 件の関連医薬品があります。
+<strong>2型糖尿病 (type 2 diabetes mellitus)</strong> には現在 <strong>13 件</strong>の関連ニュースと 5 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 関連ニュース（14 件）
+## 関連ニュース（13 件）
+
+### [「2型糖尿病」の初期症状は気づきにくい？見逃しやすい“皮膚や手足のサイン” (2026年12月15日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoZDFaOGM4dlkxdGpib1JGMGktRG5NQjRVZVJhcjBCalBubUlFUS03QWtFdXRiVnZYWVhic1hXeTdZT2ZlNTVVdFNHdmhQWmFEX1BvekhOZFFGYzdndGc?oc=5)
+
+2026-12-16
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoZDFaOGM4dlkxdGpib1JGMGktRG5NQjRVZVJhcjBCalBubUlFUS03QWtFdXRiVnZYWVhic1hXeTdZT2ZlNTVVdFNHdmhQWmFEX1BvekhOZFFGYzdndGc?oc=5)
+
+---
 
 ### [「運動習慣」は速歩きだけでいい？2型糖尿病の人が組み合わせたい“もう一つの運動” (2026年12月13日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nempGWU9BSzJpMmZwbFJvMXZUVE5NVnJHWllLSFdFN29Ibm9udGRRVDUtSGFXclc0ZVVQaG9GVmU2bUVFYzZieWtNRGxBWUhEV213cEs1Z3NzSGxTM0E?oc=5)
 
@@ -129,22 +137,6 @@ last_modified_at: 2026-12-13
 2026-11-23
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2UzU5Zk9RYmtveXBhSEM5N1FwMGNCLWJ0M0I3X1EtWTg2UnFZeVBzbFF1a0NFeE1yc0RZWUtKaTlYVHduSjhHV29iRzdaYm9EVGl3RkV2d0cxQTZVQWc?oc=5)
-
----
-
-### [脳梗塞後SBP＜120試験「＜130否定の結果ではない」――国循・古賀氏コメント【時流◆AHA2026ピックアップ】](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FSlJDNVpYaEFWY2RDQXBpR0F0cTQtTmliSm9LNkkwdkxqUm9yY2pSVW9xS0RTZDNpeWFia2h4eEhWU180TVhlc3psX0lIQlFLSlE?oc=5)
-
-2026-11-19
-
-出典: [m3.com](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FSlJDNVpYaEFWY2RDQXBpR0F0cTQtTmliSm9LNkkwdkxqUm9yY2pSVW9xS0RTZDNpeWFia2h4eEhWU180TVhlc3psX0lIQlFLSlE?oc=5)
-
----
-
-### [2型糖尿病患者の厳格な降圧が主要心血管イベントを抑制せず ブラジル・OPTIMAL-DIABETES試験](https://news.google.com/rss/articles/CBMia0FVX3lxTE5XeFJYUF92Y0t1aDFDRUhTVXpLamlFTUY0dW5VZm5WUGtncG9BeVltZEFqVG12YV9odFdCM2hiSTV4WlBtOXF2OURTN2RuX3k3UjhKR1o4NTA5VG8wcHpjRERvVGRwaXBTQlhR?oc=5)
-
-2026-11-19
-
-出典: [糖尿病リソースガイド](https://news.google.com/rss/articles/CBMia0FVX3lxTE5XeFJYUF92Y0t1aDFDRUhTVXpLamlFTUY0dW5VZm5WUGtncG9BeVltZEFqVG12YV9odFdCM2hiSTV4WlBtOXF2OURTN2RuX3k3UjhKR1o4NTA5VG8wcHpjRERvVGRwaXBTQlhR?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Olmesartan に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/olmesartan/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # Olmesartan 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Olmesartan に関するニュースは？">
-<strong>Olmesartan</strong> には現在 <strong>16 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Olmesartan</strong> には現在 <strong>21 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/olmesartan/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（16 件）
+## 関連ニュース（21 件）
+
+### [わずか数か月で髪も眉毛もまつ毛も失った……26歳で全身性脱毛症を発症した女性 恋愛も結婚も諦めていた彼女が35歳で気づいた本心 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9sdFUzRHkyQmVLZWhacDdDZFpqdXlSNWRscWpsbkN3dFVzTHlqTVFIZ0xqYzdHeXdreGhMWEJPTURkZDJoX2tqOFBYQ0g5SGdSaFBoQkplZ05BTmtHaFBiR280UjZPam96RWZSVEFB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">脱毛症</span>
+
+<span class="news-basis">対応：「脱毛症」→ 予測適応症「脱毛症 (alopecia)」（L5）</span>
+
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9sdFUzRHkyQmVLZWhacDdDZFpqdXlSNWRscWpsbkN3dFVzTHlqTVFIZ0xqYzdHeXdreGhMWEJPTURkZDJoX2tqOFBYQ0g5SGdSaFBoQkplZ05BTmtHaFBiR280UjZPam96RWZSVEFB?oc=5)
+
+---
+
+### [「スポーツウィッグ®だからできる」ー脱毛症当事者の実体験から生まれたスポーツができる医療用ウィッグを手がける株式会社ハリイの想いー](https://news.google.com/rss/articles/CBMiYkFVX3lxTE45UXlJUThIZEw1YWNNZVpvaFR0U3JWS0FEM3ZLcjJOOTBlRWFVU29iZDJQaVdabVpQX3VZYzB3OGZrNFFZelJKM3h4U0FGdGJ1d0ZSVTREcGF4RktOUVhiNE9R?oc=5)
+
+2026-12-16 <span class="news-indication-tag">脱毛症</span>
+
+<span class="news-basis">対応：「脱毛症」→ 予測適応症「脱毛症 (alopecia)」（L5）</span>
+
+出典: [愛媛新聞](https://news.google.com/rss/articles/CBMiYkFVX3lxTE45UXlJUThIZEw1YWNNZVpvaFR0U3JWS0FEM3ZLcjJOOTBlRWFVU29iZDJQaVdabVpQX3VZYzB3OGZrNFFZelJKM3h4U0FGdGJ1d0ZSVTREcGF4RktOUVhiNE9R?oc=5)
+
+---
+
+### [日本人の3人に1人が「高血圧」 尽きない「薬」にまつわる悩みの「全て」を医師・専門家にぶつけた](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5wQ3c2TzRwdWpTbktwZ0hIakZ5N1NYWG11ZlpyZC0tRmlSSk5zWUYwSFFDUnZ6UFJ6RnRMMTJ1M2ZEUGJLd2UtYWt0ZjUwakp5?oc=5)
+
+2026-12-14 <span class="news-indication-tag">高血圧</span>
+
+<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
+
+出典: [新潮QUE](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5wQ3c2TzRwdWpTbktwZ0hIakZ5N1NYWG11ZlpyZC0tRmlSSk5zWUYwSFFDUnZ6UFJ6RnRMMTJ1M2ZEUGJLd2UtYWt0ZjUwakp5?oc=5)
+
+---
 
 ### [健康ニュース速報（12月11日）：寒い季節には高血圧による脳卒中のリスクが高まるので注意しましょう。](https://news.google.com/rss/articles/CBMisAFBVV95cUxPbFhLUFBaUzNMTjNJM21sbkNaVjhRYW96WWJQb3oxNlpISjhaSVhzNGpSMDhPX1dwcWdyTUlULUNuUmlaaml4dGNIUF8tUXdlcXF6ZG5nNlk1VndBUm9pNlE0Q05xb3Y3SkdrQ2t2UUZYVXlEYmFwZ29TLVozeV9LVE9KUVQ4WnhLYTNnSEJIdThNM2N3Yk90R192emxpajFrVDlXM2ViOHRGYzU3SGRfcA?oc=5)
 
@@ -64,6 +94,16 @@ last_modified_at: 2026-12-13
 
 ---
 
+### [PLAGUES・深沼元昭、脱毛症公表後の経過を報告「焦らず回復を待ちます」 血液検査を受けるも原因は不明（写真・画像 1/1）](https://news.google.com/rss/articles/CBMiogFBVV95cUxQOVlUQjE4TmtjdXFKMUVxd2F2Y2pYTDJYZWx3OUN0VWZxaGk3MmZrSm5VcXU0OW8yQi0yWU1OTVNnUWRGMDJReVlvdUQxc0QzQTdTQVlqTWhEdVVNQ1RybnZWc0F4aWp0Y25lY0p3RERvdUE2NjZsOWM1eXExXzRNRHVyeHJNOFpGZzR5N2x3bkJKVWh5MjE5b1RLOHk4S0dRQ1E?oc=5)
+
+2026-12-11 <span class="news-indication-tag">脱毛症</span>
+
+<span class="news-basis">対応：「脱毛症」→ 予測適応症「脱毛症 (alopecia)」（L5）</span>
+
+出典: [産経ニュース](https://news.google.com/rss/articles/CBMiogFBVV95cUxQOVlUQjE4TmtjdXFKMUVxd2F2Y2pYTDJYZWx3OUN0VWZxaGk3MmZrSm5VcXU0OW8yQi0yWU1OTVNnUWRGMDJReVlvdUQxc0QzQTdTQVlqTWhEdVVNQ1RybnZWc0F4aWp0Y25lY0p3RERvdUE2NjZsOWM1eXExXzRNRHVyeHJNOFpGZzR5N2x3bkJKVWh5MjE5b1RLOHk4S0dRQ1E?oc=5) · [オリコンニュース](https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2eUk3cjVjbUU4S2EtTnAtMG9jOHZCODRqM3VKdU43UHBJUlVyd0hWLUU1M1FkMWQtMHpyeDM3VkZUQzE0UEZjNlpsWU9zSDJKeV8wZS1R?oc=5)
+
+---
+
 ### [「天然」の食品着色料であっても高血圧リスクが大幅上昇、心疾患の要因にも　新研究(CNN.co.jp)](https://news.yahoo.co.jp/articles/15b12e926a16d9e11364dd2a6c74e9a1bf36e270?source=rss)
 
 2026-12-10 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">血管疾患</span>
@@ -71,6 +111,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/15b12e926a16d9e11364dd2a6c74e9a1bf36e270?source=rss)
+
+---
+
+### [脱毛症公表のミュージシャン「毛穴も10分の１になったかのようなつるつるな感じ」現状を説明](https://news.google.com/rss/articles/CBMilgFBVV95cUxPMEs2ZkVZb3ZJTlFpVk1MYXZZVmZ6dlR5Wkp5Q3BZckxCM3VmT0ZVUUpITW0tQ0djeE5meWVUY25IeGRReUZCNHpMd2dTZVFGcUJUZ29DNkxGV3BXSHJfX3pJUGdINkFfdktoNUFtdVdSTHJuYVlDSEZqMTFCbFlMLW5LMUs2UjBQSldqMGlvcW9tOHo4ekE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">脱毛症</span>
+
+<span class="news-basis">対応：「脱毛症」→ 予測適応症「脱毛症 (alopecia)」（L5）</span>
+
+出典: [日刊スポーツ](https://news.google.com/rss/articles/CBMilgFBVV95cUxPMEs2ZkVZb3ZJTlFpVk1MYXZZVmZ6dlR5Wkp5Q3BZckxCM3VmT0ZVUUpITW0tQ0djeE5meWVUY25IeGRReUZCNHpMd2dTZVFGcUJUZ29DNkxGV3BXSHJfX3pJUGdINkFfdktoNUFtdVdSTHJuYVlDSEZqMTFCbFlMLW5LMUs2UjBQSldqMGlvcW9tOHo4ekE?oc=5) · [日刊スポーツ](https://news.google.com/rss/articles/CBMid0FVX3lxTE9oVGlWSWcxNXh1ZHQ5MW5YWE5aSGFPcHVtX29oRTZqczQwQWxrRl9WaTJBSmdickIzUl9NZ040NzFDWEFIV2VsY2hZVFZkYXJTYmZQOU1KdGR4QWZjanRKN0YxNzJFOTNjS2hCR2VaMEhWc184RTVV0gF_QVVfeXFMTTNid2hIMUlJMTF2RHdzdlAzdGJpLU51aVBrbmp2U3cxcnpoYnlUMVFjXzVndWY2UXk3ZG1zZmVZMVRLV2tXSFNhZnh3U0VTMVFMeTlhUVd4WENPcU5TajhQcV9WMHU3blN6QlBGRExOQ2hZVzI3aDBKRmVkN2JXQQ?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOYld2VDlRaXNTd3gwLXJTTUxDeXJwUWZiYmJwekNORlZYSWlsM2JhMUthekZkV2VjeFV4RDJZbFJkdTlCT3U4MUdtSGlmWHFNVUZleWRDcWhRc3dzSFVHVkM1VE10QXdIb3NaODZiMWl0OVQ1X2VNSFNUdXBFZUNoNUk5dV9nbVEzdEJGUmlB?oc=5)
 
 ---
 
@@ -94,6 +144,16 @@ last_modified_at: 2026-12-13
 
 ---
 
+### [健康診断中に、その十代の少年は予期せず高血圧と肺水腫を発症し、人工呼吸器による治療が必要となった。](https://news.google.com/rss/articles/CBMipgFBVV95cUxPbTJIbGQzNVR0Z3pScThtblFRWjhHNm9ETEtHQVB1cXZXYXpJaHB1SnNpam51M256UUxSSWNuaF81X0lBS1lfZjA2RlJVTjZlT19wQnF3YmV1WXZmV1o5TUc2N0lod2dua2NpbzFvaF9fS3A4NTg0RC1zajZnVnZWcS1CdXpodm9TR1F6dHFUTFl0ZGVfTDZsZWEwOV92NzUtLVIwOUV3?oc=5)
+
+2026-12-09 <span class="news-indication-tag">高血圧</span>
+
+<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxPbTJIbGQzNVR0Z3pScThtblFRWjhHNm9ETEtHQVB1cXZXYXpJaHB1SnNpam51M256UUxSSWNuaF81X0lBS1lfZjA2RlJVTjZlT19wQnF3YmV1WXZmV1o5TUc2N0lod2dua2NpbzFvaF9fS3A4NTg0RC1zajZnVnZWcS1CdXpodm9TR1F6dHFUTFl0ZGVfTDZsZWEwOV92NzUtLVIwOUV3?oc=5)
+
+---
+
 ### [遠隔医療のMaven Clinic、不妊支援AIを拡充し妊娠中の高血圧管理を強化 - AT PARTNERS](https://news.google.com/rss/articles/CBMicEFVX3lxTE4tTE9KRUt1X1FqYlpFQWpFU2R0bFBrdGN0TkZ2Nk53X1o0VmdLRkMyeWVoYlBCSXo5UERXZnNOMXVKNWhES3RwVXJ3cC1DQVdOWTZGeE9UaUlIMl9ZVVltMHlVeG5DZVRVMktDVDdLanI?oc=5)
 
 2026-12-09 <span class="news-indication-tag">高血圧</span>
@@ -101,6 +161,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
 
 出典: [AT PARTNERS](https://news.google.com/rss/articles/CBMicEFVX3lxTE4tTE9KRUt1X1FqYlpFQWpFU2R0bFBrdGN0TkZ2Nk53X1o0VmdLRkMyeWVoYlBCSXo5UERXZnNOMXVKNWhES3RwVXJ3cC1DQVdOWTZGeE9UaUlIMl9ZVVltMHlVeG5DZVRVMktDVDdLanI?oc=5)
+
+---
+
+### [15歳の少年が高血圧のため重篤な状態にある。](https://news.google.com/rss/articles/CBMieEFVX3lxTE1LQTIwckZQcXgxUWdraHBFT05Dcjh2YzNVejJjVGNYVnkwY0I2b3RtRG55a3hBNHVWdnZFazFzTzkwN0IydVdTbXlnazJrdWpSSVZGTDBYZnp4M1JNS3VVcTdJRURvRmlCZlgya3VuUnJGQkdiODRnTA?oc=5)
+
+2026-12-08 <span class="news-indication-tag">高血圧</span>
+
+<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTE1LQTIwckZQcXgxUWdraHBFT05Dcjh2YzNVejJjVGNYVnkwY0I2b3RtRG55a3hBNHVWdnZFazFzTzkwN0IydVdTbXlnazJrdWpSSVZGTDBYZnp4M1JNS3VVcTdJRURvRmlCZlgya3VuUnJGQkdiODRnTA?oc=5)
 
 ---
 
@@ -181,26 +251,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeHBEd2tWTGtFbzBSYWFnQy1VdmtsWFRPQlBIX3ZxanNDWVRIaGc0QmZkSVVDSFNfMnN4UzVhN05qMXA5bHV6UjFLMTRKWV94ZDhhUVJMeFhoYTh4eDJPSnZpYlhzakNPa3ZsUW1mdzQwcTJIQUxaTUF2Z3JmdFpZY3BVOF9HZzlP?oc=5)
-
----
-
-### [脳出血で重篤な状態となった38歳の男性：多くの若者が軽視しがちな病気から学ぶ教訓。](https://news.google.com/rss/articles/CBMixgFBVV95cUxNckZIcG9HZHdXT3JYVmlQalJ0Vm1EaTA4Y3BLU1NlSExXYkMyWVJ5clV4VFNHVzFIdU81NkJhbjBsamgwMTR4U3d2blpQdGtzZzRfeVJCMjlFZkdkVHJSemx1NE9sLXRZWDdQSmNKNnpxbGdJeWRfN3RPdTVaOFlPMFktZzdxdkVZTkVhem5PQklxMDlHdlVyUlRGUzVkUmFaa0VWY3lKNzRYeFh6UkcyTWtDSTZmNjEzdlNQbWhRMWtpTVlGdUE?oc=5)
-
-2026-11-19 <span class="news-indication-tag">高血圧</span>
-
-<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMixgFBVV95cUxNckZIcG9HZHdXT3JYVmlQalJ0Vm1EaTA4Y3BLU1NlSExXYkMyWVJ5clV4VFNHVzFIdU81NkJhbjBsamgwMTR4U3d2blpQdGtzZzRfeVJCMjlFZkdkVHJSemx1NE9sLXRZWDdQSmNKNnpxbGdJeWRfN3RPdTVaOFlPMFktZzdxdkVZTkVhem5PQklxMDlHdlVyUlRGUzVkUmFaa0VWY3lKNzRYeFh6UkcyTWtDSTZmNjEzdlNQbWhRMWtpTVlGdUE?oc=5)
-
----
-
-### [「太るのは自己管理が甘いだけ」は誤解―職場で取り組む肥満症対策が目指すものとは(メディカルドック)](https://news.yahoo.co.jp/articles/455f821abb778835d7d18b787e87a7ebd160a5c0?source=rss)
-
-2026-11-17 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/455f821abb778835d7d18b787e87a7ebd160a5c0?source=rss)
 
 ---
 

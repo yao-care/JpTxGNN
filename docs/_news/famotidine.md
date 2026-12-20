@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ガスター錠１０ｍｇ（選） に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/famotidine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # ガスター錠１０ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="ガスター錠１０ｍｇ（選） に関するニュースは？">
-<strong>ガスター錠１０ｍｇ（選）</strong> には現在 <strong>24 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
+<strong>ガスター錠１０ｍｇ（選）</strong> には現在 <strong>26 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,37 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/famotidine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（24 件）
+## 関連ニュース（26 件）
+
+### [十二指腸潰瘍の症状は？…主な原因はピロリ菌 薬の副作用で発症することも](https://news.google.com/rss/articles/CBMijAFBVV95cUxPRElGQlRXMkF2OVV2YlFLMGRha2tCTXpVclRNSjMwR0F2QkI2cGttdTNJSjJoVHZaOG5ieG5sYjZmZUM4WllBZzRWU3hWV2pheEhxNG5HYUpoWlItMTR6LV85SUxyazJHQVhldWUtcFRPbkM5M2VKYUpndnV1Y2ZXbUdOdlNGOGRBOWx3cw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">十二指腸潰瘍</span>
+
+<span class="news-basis">対応：「十二指腸潰瘍」→ 既存の適応症</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxPRElGQlRXMkF2OVV2YlFLMGRha2tCTXpVclRNSjMwR0F2QkI2cGttdTNJSjJoVHZaOG5ieG5sYjZmZUM4WllBZzRWU3hWV2pheEhxNG5HYUpoWlItMTR6LV85SUxyazJHQVhldWUtcFRPbkM5M2VKYUpndnV1Y2ZXbUdOdlNGOGRBOWx3cw?oc=5)
+
+---
+
+### [子どもの抗菌薬、６割減 思春期のにきび治療は増](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1hTTYtcnk4UDZydHRvU0tRSnZCWE5abm44YWM0aGJZXy15ZGJTZnlDNU5MZ3JXcjhRN2VNQkNpR1ZqTmpGblEzbHFCbw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">にきび</span>
+
+<span class="news-basis">対応：「にきび」→ 予測適応症「ニキビ (acne) (acne (disease))」（L5）</span>
+
+出典: [47NEWS](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1hTTYtcnk4UDZydHRvU0tRSnZCWE5abm44YWM0aGJZXy15ZGJTZnlDNU5MZ3JXcjhRN2VNQkNpR1ZqTmpGblEzbHFCbw?oc=5)
+
+---
+
+### [猫のカプセル薬による食道炎を防ぐための服用後の重要動作](https://news.google.com/rss/articles/CBMickFVX3lxTE9xcndiR2tJcWpMSDZvTzVUbDhWbVNEYWsxdHVlemU4cmtkOHdqekxfbDhQSExNZE11eGxNMFpqVzhROFp0N2lyN1JTTUUyMGE1OUs2VXk3SHl3VXo1bkN6N3M2RzZMc1dtd0R2SFdEbmdfUQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">食道炎</span>
+
+<span class="news-basis">対応：「食道炎」→ 既存の適応症</span>
+
+出典: [www.famtimes.co.kr](https://news.google.com/rss/articles/CBMickFVX3lxTE9xcndiR2tJcWpMSDZvTzVUbDhWbVNEYWsxdHVlemU4cmtkOHdqekxfbDhQSExNZE11eGxNMFpqVzhROFp0N2lyN1JTTUUyMGE1OUs2VXk3SHl3VXo1bkN6N3M2RzZMc1dtd0R2SFdEbmdfUQ?oc=5)
+
+---
 
 ### [韓国ニキビ治療薬市場、輸入品の独占崩れ競争激化](https://news.google.com/rss/articles/CBMigAFBVV95cUxQWXFqcW5oWTFJNldyR01XTmRHVjQ3R1R4TldnZXF2VnJWUzI4dXl6RTNJaHBQWXlHemVRekpjbEpqelFVaFdBT055T2kxVjRua2hObEpSYlNkOUJkeEw3bU9ENEw3SFVObXRHUXFLQjRPSHpIenlZQTdGVmRJOGNZQdIBlAFBVV95cUxPMVQ1RzZxbEJmRkNISnF2NzhGc3dDM2l1YTFrQklBN2h6UWNZVmZNckhaNnl2aEN5cHVBM2xURS14M3p1bk9qdks2OXNzeE92em9xci1kWThydU5DWlpMa19tODhtUXV1bGlmWXlGODZUTE1vOFVndGNFb1NXWWQ2ZGV0X3NfTjVxRjNEQjFoUlNWb0Nn?oc=5)
 
@@ -175,16 +205,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「食道炎」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iaHBhUzFWMk9rSU8yRS1SbHRzWGhXZ3FDME5RbzdzTXYtSVRFaHlyRGFtalBqYmtDT2ViSzAwUnJjU0JCa1hpVmRiNVN0QW9yY083c3hOd0k5LTJCRmo0?oc=5)
-
----
-
-### [十二指腸潰瘍の症状は？…主な原因はピロリ菌 薬の副作用で発症することも](https://news.google.com/rss/articles/CBMijAFBVV95cUxPRElGQlRXMkF2OVV2YlFLMGRha2tCTXpVclRNSjMwR0F2QkI2cGttdTNJSjJoVHZaOG5ieG5sYjZmZUM4WllBZzRWU3hWV2pheEhxNG5HYUpoWlItMTR6LV85SUxyazJHQVhldWUtcFRPbkM5M2VKYUpndnV1Y2ZXbUdOdlNGOGRBOWx3cw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">十二指腸潰瘍</span>
-
-<span class="news-basis">対応：「十二指腸潰瘍」→ 既存の適応症</span>
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxPRElGQlRXMkF2OVV2YlFLMGRha2tCTXpVclRNSjMwR0F2QkI2cGttdTNJSjJoVHZaOG5ieG5sYjZmZUM4WllBZzRWU3hWV2pheEhxNG5HYUpoWlItMTR6LV85SUxyazJHQVhldWUtcFRPbkM5M2VKYUpndnV1Y2ZXbUdOdlNGOGRBOWx3cw?oc=5)
 
 ---
 

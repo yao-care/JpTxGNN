@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Aprepitant に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/aprepitant/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Aprepitant 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Aprepitant に関するニュースは？">
-<strong>Aprepitant</strong> には現在 <strong>9 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Aprepitant</strong> には現在 <strong>10 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/aprepitant/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（9 件）
+## 関連ニュース（10 件）
 
 ### [台湾のハンセン病療養所で、強制退去に抗う人々を記録「大風之島」](https://news.google.com/rss/articles/CBMiV0FVX3lxTE40WTRoZE9vYlFqMUlMaEdIS25CUXpwX0NmVWZzak5NVUNXTTFrUWJieTZRejBRNE1TTWpsRzRDTnE3cDh3OFNGUzRHWUdtRWhza1h0anNRaw?oc=5)
 
@@ -81,6 +81,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「ハンセン病」→ 予測適応症「leprosy」（L5）</span>
 
 出典: [毎日新聞](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FV2hKYUtibWo2UWJFQmdGWlNWQ0FfdUhyQWgtNHp2YkJCRFdzcWozWjlCVEcwQndXN2lFWkhkMThNZ2NEVFcwYUJFakk4YVdWdlpZeUQxTE5KbXBCMElLbEg3emViWjhV?oc=5)
+
+---
+
+### [ハンセン病について](https://news.google.com/rss/articles/CBMinAFBVV95cUxNMWdqeXdSaUJ0Rk9RX2p2N292YU1RcGozSGZyc3lBYUZiLVJMQUVtdGVIZENJMTBGX0lLWWwySnFEMTlyX0JmS1dHRzlOT01vSnhyZlBzMjZmaW5aMjE5cWxmMDFMVVVZUnl3aFk2c21UYWpJbzdzQUxKVXA4Z1N1Y0diTXo4b214S1BqMDFNd3ljTU50Znd0SjZ6Yk8?oc=5)
+
+2026-12-10 <span class="news-indication-tag">ハンセン病</span>
+
+<span class="news-basis">対応：「ハンセン病」→ 予測適応症「leprosy」（L5）</span>
+
+出典: [堺市](https://news.google.com/rss/articles/CBMinAFBVV95cUxNMWdqeXdSaUJ0Rk9RX2p2N292YU1RcGozSGZyc3lBYUZiLVJMQUVtdGVIZENJMTBGX0lLWWwySnFEMTlyX0JmS1dHRzlOT01vSnhyZlBzMjZmaW5aMjE5cWxmMDFMVVVZUnl3aFk2c21UYWpJbzdzQUxKVXA4Z1N1Y0diTXo4b214S1BqMDFNd3ljTU50Znd0SjZ6Yk8?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "副鼻腔炎 (sinusitis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "副鼻腔炎 (sinusitis) に関する健康ニュース。ニュース 6 件、関連医薬品 1 件。"
+description: "副鼻腔炎 (sinusitis) に関する健康ニュース。ニュース 10 件、関連医薬品 1 件。"
 permalink: /news/sinusitis/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-19
 ---
 
 # 副鼻腔炎 (sinusitis) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="副鼻腔炎 (sinusitis) に関するニュースは？">
-<strong>副鼻腔炎 (sinusitis)</strong> には現在 <strong>6 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>副鼻腔炎 (sinusitis)</strong> には現在 <strong>10 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,53 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## 関連ニュース（6 件）
+## 関連ニュース（10 件）
+
+### [医師が副鼻腔炎の治療における抗生物質の乱用リスクを警告](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbmdOTVlfM3puZFZtSUttUk92SXRLNndvRXd1WmZOMDBGMHhjT2VTdXBEUnM1UmlWcl9VeWJCeC1ISWFha0x1dzdKaHBzT3dVT21ETkRJVzY2U0I1Y1JESVNzRGhwQUY1WGg2MUFGdERmN3lDdURpTFdTdGY5T2NWaDRxamRlVGxqZmxQb3F4OC1nU1hCRHoxdFJ1RFp0dkN4Ny1INExfcERqNFpTMmdXU0wzSTg?oc=5)
+
+2026-12-19
+
+出典: [Laodong.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbmdOTVlfM3puZFZtSUttUk92SXRLNndvRXd1WmZOMDBGMHhjT2VTdXBEUnM1UmlWcl9VeWJCeC1ISWFha0x1dzdKaHBzT3dVT21ETkRJVzY2U0I1Y1JESVNzRGhwQUY1WGg2MUFGdERmN3lDdURpTFdTdGY5T2NWaDRxamRlVGxqZmxQb3F4OC1nU1hCRHoxdFJ1RFp0dkN4Ny1INExfcERqNFpTMmdXU0wzSTg?oc=5)
+
+---
+
+### [【2026年】世田谷区の副鼻腔炎治療 おすすめしたい2医院](https://news.google.com/rss/articles/CBMiakFVX3lxTE00aWY3VGUtR0t3aWFyY3FObFE5QVpfNnBFYlNYQjJSOHBqeHAwVnFFM1Jod2RtQjFZRVExWUFIcnpuNWFIa0hRWi1QWEw1eHNoMENtU203MFhnVWV6c3R4S1k0TkN4Q3FXRmc?oc=5)
+
+2026-12-18
+
+出典: [メディカルドック](https://news.google.com/rss/articles/CBMiakFVX3lxTE00aWY3VGUtR0t3aWFyY3FObFE5QVpfNnBFYlNYQjJSOHBqeHAwVnFFM1Jod2RtQjFZRVExWUFIcnpuNWFIa0hRWi1QWEw1eHNoMENtU203MFhnVWV6c3R4S1k0TkN4Q3FXRmc?oc=5)
+
+---
+
+### [難治性副鼻腔炎に対する抗体治療の作用機序を1細胞レベルで解明－千葉大](https://news.google.com/rss/articles/CBMic0FVX3lxTE1iUzlIbzB0UzNqdnJ4YVl4MXpydmlNZXRycldrQ3hRUU5fUXJwNzB5emVMaUdWOFhLM2JURVl0Rl94bkU2a0NpX2lqb1pZcXJXQk1fbnpOa2x5Zko4NFZ5bDNSMDJURFAzRjF5akVMOEhSQU0?oc=5)
+
+2026-12-17
+
+出典: [QLifePro](https://news.google.com/rss/articles/CBMic0FVX3lxTE1iUzlIbzB0UzNqdnJ4YVl4MXpydmlNZXRycldrQ3hRUU5fUXJwNzB5emVMaUdWOFhLM2JURVl0Rl94bkU2a0NpX2lqb1pZcXJXQk1fbnpOa2x5Zko4NFZ5bDNSMDJURFAzRjF5akVMOEhSQU0?oc=5)
+
+---
+
+### [粘り気強い鼻水が…治療難しい好酸球性副鼻腔炎 鼻茸切除とステロイドで症状コントロール](https://news.google.com/rss/articles/CBMijwFBVV95cUxOeXdLOERlR0lQcm9TdkNMQXBLZHlpN1F5eFFhLVA0aWZHbDUybkNpbDhpMXlIcENpQ2x3dHRtOVM1VGlVOHp0VnVNYS1DeVc3bUtzVzM5OV9idkdwX1JMVl9WUXlKUVJXX3I0c0QzYkU5TV9SVW9NRWhkQzRMXzl3ZDBoODhXZ2E1aFRuUjgxMA?oc=5)
+
+2026-12-16
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxOeXdLOERlR0lQcm9TdkNMQXBLZHlpN1F5eFFhLVA0aWZHbDUybkNpbDhpMXlIcENpQ2x3dHRtOVM1VGlVOHp0VnVNYS1DeVc3bUtzVzM5OV9idkdwX1JMVl9WUXlKUVJXX3I0c0QzYkU5TV9SVW9NRWhkQzRMXzl3ZDBoODhXZ2E1aFRuUjgxMA?oc=5)
+
+---
 
 ### [宇徳敬子、副鼻腔炎を報告「色んなこと乗り越えながら今を生きてます」（テレビ朝日系（ANN））](https://news.google.com/rss/articles/CBMif0FVX3lxTE4xWk44b3MyLWx5OFJLdDV4WXFUdFZlY0xYTkFtQVUzaFIxUkdSY2oxZVdGM0F4RlQ3cm4yX0ZLbUpoeF9Wekt2MmJ2ZERrWGtVcnoxOWpmY2xxNU94VW4xYXdBNVpQRnh0NkRQVkVOeDhrcGpEemFGOHQ4Rm44eW8?oc=5)
 
 2026-12-10
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE4xWk44b3MyLWx5OFJLdDV4WXFUdFZlY0xYTkFtQVUzaFIxUkdSY2oxZVdGM0F4RlQ3cm4yX0ZLbUpoeF9Wekt2MmJ2ZERrWGtVcnoxOWpmY2xxNU94VW4xYXdBNVpQRnh0NkRQVkVOeDhrcGpEemFGOHQ4Rm44eW8?oc=5) · [テレ朝NEWS](https://news.google.com/rss/articles/CBMicEFVX3lxTE9xNGFIQTFrSjFxLXE0X29ES1dBeGhoUWszaVJXb1Jka3JxT3kweGZ2WUk0S01PUW9MSFBZQVlpMmNFQzdRWlNQQU1qMDdtQUc0UFoyRGZpUzFPLUd0ajNJN1RpazlEcUdWTlpvRjBsNGc?oc=5)
+
+---
+
+### [副鼻腔炎に抗生物質の使用を正当化する臨床徴候、症状はない｜CareNet.com](https://news.google.com/rss/articles/CBMiXkFVX3lxTE82cXdLeVFLakxwVnctSUtOeUhTaTZaSVBOMUxBa0NwQlprMTFORkd0NlVIMkNTWXJHR0tIUWdsdDFqbFFPa2Y4LWttWkRud1NNWm9EUXJCd0dXYUN4bHc?oc=5)
+
+2026-12-09
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiXkFVX3lxTE82cXdLeVFLakxwVnctSUtOeUhTaTZaSVBOMUxBa0NwQlprMTFORkd0NlVIMkNTWXJHR0tIUWdsdDFqbFFPa2Y4LWttWkRud1NNWm9EUXJCd0dXYUN4bHc?oc=5)
 
 ---
 
@@ -53,14 +93,6 @@ last_modified_at: 2026-12-12
 2026-12-03
 
 出典: [mi-mollet（ミモレ）](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JRjNYdC1lRUFxUGFoYllkR0JxcURNSEx4cV9OczdXTEhMM1BTX2Y3d0JubGhZeUJsSzNhMTgxTlhTZ2pDQ0lET1RmeUhaQW8?oc=5)
-
----
-
-### [粘り気強い鼻水が…治療難しい好酸球性副鼻腔炎 鼻茸切除とステロイドで症状コントロール](https://news.google.com/rss/articles/CBMijwFBVV95cUxOeXdLOERlR0lQcm9TdkNMQXBLZHlpN1F5eFFhLVA0aWZHbDUybkNpbDhpMXlIcENpQ2x3dHRtOVM1VGlVOHp0VnVNYS1DeVc3bUtzVzM5OV9idkdwX1JMVl9WUXlKUVJXX3I0c0QzYkU5TV9SVW9NRWhkQzRMXzl3ZDBoODhXZ2E1aFRuUjgxMA?oc=5)
-
-2026-12-03
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxOeXdLOERlR0lQcm9TdkNMQXBLZHlpN1F5eFFhLVA0aWZHbDUybkNpbDhpMXlIcENpQ2x3dHRtOVM1VGlVOHp0VnVNYS1DeVc3bUtzVzM5OV9idkdwX1JMVl9WUXlKUVJXX3I0c0QzYkU5TV9SVW9NRWhkQzRMXzl3ZDBoODhXZ2E1aFRuUjgxMA?oc=5)
 
 ---
 

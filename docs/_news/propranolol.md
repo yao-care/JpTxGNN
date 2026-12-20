@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "インデラル錠１０ｍｇ（選） に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/propranolol/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # インデラル錠１０ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="インデラル錠１０ｍｇ（選） に関するニュースは？">
-<strong>インデラル錠１０ｍｇ（選）</strong> には現在 <strong>15 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
+<strong>インデラル錠１０ｍｇ（選）</strong> には現在 <strong>18 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/propranolol/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（15 件）
+## 関連ニュース（18 件）
+
+### [【50代の動悸】脈が飛んだら「休む・動く」どっち？専門医が教える30秒リセット習慣(HALMEK up)](https://news.yahoo.co.jp/articles/8c3ab4c8a8470f22e676e1001cbab7507abc9937?source=rss)
+
+2026-12-19 <span class="news-indication-tag">不整脈</span>
+
+<span class="news-basis">対応：「不整脈」→ 既存の適応症</span>
+
+出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/8c3ab4c8a8470f22e676e1001cbab7507abc9937?source=rss)
+
+---
+
+### [日本人の3人に1人が「高血圧」 尽きない「薬」にまつわる悩みの「全て」を医師・専門家にぶつけた](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5wQ3c2TzRwdWpTbktwZ0hIakZ5N1NYWG11ZlpyZC0tRmlSSk5zWUYwSFFDUnZ6UFJ6RnRMMTJ1M2ZEUGJLd2UtYWt0ZjUwakp5?oc=5)
+
+2026-12-14 <span class="news-indication-tag">高血圧</span>
+
+<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
+
+出典: [新潮QUE](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5wQ3c2TzRwdWpTbktwZ0hIakZ5N1NYWG11ZlpyZC0tRmlSSk5zWUYwSFFDUnZ6UFJ6RnRMMTJ1M2ZEUGJLd2UtYWt0ZjUwakp5?oc=5)
+
+---
 
 ### [【医師や薬剤師が警鐘】薬の副作用でさらに薬が増える「処方カスケード」 降圧剤、糖尿病薬、鎮痛薬など注意すべき薬と悪循環を断つ防衛策（介護ポストセブン）](https://news.google.com/rss/articles/CBMif0FVX3lxTE52X0pLUDhTbEgtSFhRYWI5OFI1b1pXYXZpaDhQOUI1MW9PU2xCdzcwZkhfMUFtcHNESjAxYjNWb2NyUC1qWDVoSGltVHFhaVlIYl91eGNrZEw0UHBuUE5tSk5scFZVaE9GLUdaQ0I1V2ZreE43bEhESGZIcnV0STA?oc=5)
 
@@ -45,6 +65,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「不整脈」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE52X0pLUDhTbEgtSFhRYWI5OFI1b1pXYXZpaDhQOUI1MW9PU2xCdzcwZkhfMUFtcHNESjAxYjNWb2NyUC1qWDVoSGltVHFhaVlIYl91eGNrZEw0UHBuUE5tSk5scFZVaE9GLUdaQ0I1V2ZreE43bEhESGZIcnV0STA?oc=5)
+
+---
+
+### [【医師や薬剤師が警鐘】薬の副作用でさらに薬が増える「処方カスケード」 降圧剤、糖尿病薬、鎮痛薬など注意すべき薬と悪循環を断つ防衛策 (1/1)](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5VN3J0UWx1OENJam82U05RVzNaeERnXy1XMlRoLUp1ZWdsN19KazF0cEtOaWpaclJzTjl4Ml8zMVp0ODNkSVpQeVh3?oc=5)
+
+2026-12-13 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">不整脈</span>
+
+<span class="news-basis">対応：「不整脈」→ 既存の適応症</span>
+
+出典: [介護ポストセブン](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5VN3J0UWx1OENJam82U05RVzNaeERnXy1XMlRoLUp1ZWdsN19KazF0cEtOaWpaclJzTjl4Ml8zMVp0ODNkSVpQeVh3?oc=5)
 
 ---
 
@@ -88,6 +118,16 @@ last_modified_at: 2026-12-13
 
 ---
 
+### [健康診断中に、その十代の少年は予期せず高血圧と肺水腫を発症し、人工呼吸器による治療が必要となった。](https://news.google.com/rss/articles/CBMipgFBVV95cUxPbTJIbGQzNVR0Z3pScThtblFRWjhHNm9ETEtHQVB1cXZXYXpJaHB1SnNpam51M256UUxSSWNuaF81X0lBS1lfZjA2RlJVTjZlT19wQnF3YmV1WXZmV1o5TUc2N0lod2dua2NpbzFvaF9fS3A4NTg0RC1zajZnVnZWcS1CdXpodm9TR1F6dHFUTFl0ZGVfTDZsZWEwOV92NzUtLVIwOUV3?oc=5)
+
+2026-12-09 <span class="news-indication-tag">高血圧</span>
+
+<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxPbTJIbGQzNVR0Z3pScThtblFRWjhHNm9ETEtHQVB1cXZXYXpJaHB1SnNpam51M256UUxSSWNuaF81X0lBS1lfZjA2RlJVTjZlT19wQnF3YmV1WXZmV1o5TUc2N0lod2dua2NpbzFvaF9fS3A4NTg0RC1zajZnVnZWcS1CdXpodm9TR1F6dHFUTFl0ZGVfTDZsZWEwOV92NzUtLVIwOUV3?oc=5)
+
+---
+
 ### [遠隔医療のMaven Clinic、不妊支援AIを拡充し妊娠中の高血圧管理を強化 - AT PARTNERS](https://news.google.com/rss/articles/CBMicEFVX3lxTE4tTE9KRUt1X1FqYlpFQWpFU2R0bFBrdGN0TkZ2Nk53X1o0VmdLRkMyeWVoYlBCSXo5UERXZnNOMXVKNWhES3RwVXJ3cC1DQVdOWTZGeE9UaUlIMl9ZVVltMHlVeG5DZVRVMktDVDdLanI?oc=5)
 
 2026-12-09 <span class="news-indication-tag">高血圧</span>
@@ -95,6 +135,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
 
 出典: [AT PARTNERS](https://news.google.com/rss/articles/CBMicEFVX3lxTE4tTE9KRUt1X1FqYlpFQWpFU2R0bFBrdGN0TkZ2Nk53X1o0VmdLRkMyeWVoYlBCSXo5UERXZnNOMXVKNWhES3RwVXJ3cC1DQVdOWTZGeE9UaUlIMl9ZVVltMHlVeG5DZVRVMktDVDdLanI?oc=5)
+
+---
+
+### [15歳の少年が高血圧のため重篤な状態にある。](https://news.google.com/rss/articles/CBMieEFVX3lxTE1LQTIwckZQcXgxUWdraHBFT05Dcjh2YzNVejJjVGNYVnkwY0I2b3RtRG55a3hBNHVWdnZFazFzTzkwN0IydVdTbXlnazJrdWpSSVZGTDBYZnp4M1JNS3VVcTdJRURvRmlCZlgya3VuUnJGQkdiODRnTA?oc=5)
+
+2026-12-08 <span class="news-indication-tag">高血圧</span>
+
+<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTE1LQTIwckZQcXgxUWdraHBFT05Dcjh2YzNVejJjVGNYVnkwY0I2b3RtRG55a3hBNHVWdnZFazFzTzkwN0IydVdTbXlnazJrdWpSSVZGTDBYZnp4M1JNS3VVcTdJRURvRmlCZlgya3VuUnJGQkdiODRnTA?oc=5)
 
 ---
 
@@ -165,26 +215,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeHBEd2tWTGtFbzBSYWFnQy1VdmtsWFRPQlBIX3ZxanNDWVRIaGc0QmZkSVVDSFNfMnN4UzVhN05qMXA5bHV6UjFLMTRKWV94ZDhhUVJMeFhoYTh4eDJPSnZpYlhzakNPa3ZsUW1mdzQwcTJIQUxaTUF2Z3JmdFpZY3BVOF9HZzlP?oc=5)
-
----
-
-### [脳出血で重篤な状態となった38歳の男性：多くの若者が軽視しがちな病気から学ぶ教訓。](https://news.google.com/rss/articles/CBMixgFBVV95cUxNckZIcG9HZHdXT3JYVmlQalJ0Vm1EaTA4Y3BLU1NlSExXYkMyWVJ5clV4VFNHVzFIdU81NkJhbjBsamgwMTR4U3d2blpQdGtzZzRfeVJCMjlFZkdkVHJSemx1NE9sLXRZWDdQSmNKNnpxbGdJeWRfN3RPdTVaOFlPMFktZzdxdkVZTkVhem5PQklxMDlHdlVyUlRGUzVkUmFaa0VWY3lKNzRYeFh6UkcyTWtDSTZmNjEzdlNQbWhRMWtpTVlGdUE?oc=5)
-
-2026-11-19 <span class="news-indication-tag">高血圧</span>
-
-<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMixgFBVV95cUxNckZIcG9HZHdXT3JYVmlQalJ0Vm1EaTA4Y3BLU1NlSExXYkMyWVJ5clV4VFNHVzFIdU81NkJhbjBsamgwMTR4U3d2blpQdGtzZzRfeVJCMjlFZkdkVHJSemx1NE9sLXRZWDdQSmNKNnpxbGdJeWRfN3RPdTVaOFlPMFktZzdxdkVZTkVhem5PQklxMDlHdlVyUlRGUzVkUmFaa0VWY3lKNzRYeFh6UkcyTWtDSTZmNjEzdlNQbWhRMWtpTVlGdUE?oc=5)
-
----
-
-### [「太るのは自己管理が甘いだけ」は誤解―職場で取り組む肥満症対策が目指すものとは(メディカルドック)](https://news.yahoo.co.jp/articles/455f821abb778835d7d18b787e87a7ebd160a5c0?source=rss)
-
-2026-11-17 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/455f821abb778835d7d18b787e87a7ebd160a5c0?source=rss)
 
 ---
 

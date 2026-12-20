@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "モルヒネ硫酸塩水和物徐放細粒分包３０ｍｇ「フジモト」 に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/morphine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-17
 ---
 
 # モルヒネ硫酸塩水和物徐放細粒分包３０ｍｇ「フジモト」 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="モルヒネ硫酸塩水和物徐放細粒分包３０ｍｇ「フジモト」 に関するニュースは？">
-<strong>モルヒネ硫酸塩水和物徐放細粒分包３０ｍｇ「フジモト」</strong> には現在 <strong>1 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>モルヒネ硫酸塩水和物徐放細粒分包３０ｍｇ「フジモト」</strong> には現在 <strong>3 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,15 +42,35 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/morphine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（1 件）
+## 関連ニュース（3 件）
 
-### [画像56 / 104＞【実話】13年間も「抜毛症」に悩み続けた女性!?受験勉強のストレスが原因＆当時の心境を語る【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTE1yY01POUxfdmJOQ3hUZThGTjUwZ3Nuc2dtMGxmQUdmdllCWmdzYkNJWFBsaFFWYnJNRUtERW1uS0tjZVlnT2lKdDc4VWxpNHpaZlNURkRIUV80UnVzUU16alNORGVGcnBPazFwaUhn?oc=5)
+### [画像40 / 104＞【実話】13年間も「抜毛症」に悩み続けた女性!?受験勉強のストレスが原因＆当時の心境を語る【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTE05eURBTm1PNFg1c2NVMVFOQ0Y3TEtwS0RpQ1R6YTl2UnFiOGFudVZwZDJmbUw5WXZUWFJaeEMya010dE1WMnBzRS1NdmwzWElHbTFaRzVZR0g1QjgzZGpDMEdYZVp3RzFPOTdDWFdR?oc=5)
 
-2026-12-05 <span class="news-indication-tag">抜毛症</span>
+2026-12-16 <span class="news-indication-tag">抜毛症</span>
 
 <span class="news-basis">対応：「抜毛症」→ 予測適応症「抜毛症 (trichotillomania)」（L5）</span>
 
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1yY01POUxfdmJOQ3hUZThGTjUwZ3Nuc2dtMGxmQUdmdllCWmdzYkNJWFBsaFFWYnJNRUtERW1uS0tjZVlnT2lKdDc4VWxpNHpaZlNURkRIUV80UnVzUU16alNORGVGcnBPazFwaUhn?oc=5)
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE05eURBTm1PNFg1c2NVMVFOQ0Y3TEtwS0RpQ1R6YTl2UnFiOGFudVZwZDJmbUw5WXZUWFJaeEMya010dE1WMnBzRS1NdmwzWElHbTFaRzVZR0g1QjgzZGpDMEdYZVp3RzFPOTdDWFdR?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1yY01POUxfdmJOQ3hUZThGTjUwZ3Nuc2dtMGxmQUdmdllCWmdzYkNJWFBsaFFWYnJNRUtERW1uS0tjZVlnT2lKdDc4VWxpNHpaZlNURkRIUV80UnVzUU16alNORGVGcnBPazFwaUhn?oc=5)
+
+---
+
+### [画像34 / 104＞【実話】13年間も「抜毛症」に悩み続けた女性!?受験勉強のストレスが原因＆当時の心境を語る【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTE1vM0U5WmtaMjFMUWVTZHZwNExGajZ5MF9STTh2VnlKdV81VXZma1BPTUFZMXlaU09pbWMtZDdKVkZ4a2NUSDJyTnlSRUpKVzJoM1JMTHFoTjBLaFBwdzVOdlB3LWZKXzY2emR0SnB3?oc=5)
+
+2026-12-13 <span class="news-indication-tag">抜毛症</span>
+
+<span class="news-basis">対応：「抜毛症」→ 予測適応症「抜毛症 (trichotillomania)」（L5）</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1vM0U5WmtaMjFMUWVTZHZwNExGajZ5MF9STTh2VnlKdV81VXZma1BPTUFZMXlaU09pbWMtZDdKVkZ4a2NUSDJyTnlSRUpKVzJoM1JMTHFoTjBLaFBwdzVOdlB3LWZKXzY2emR0SnB3?oc=5)
+
+---
+
+### [画像15 / 104＞【実話】13年間も「抜毛症」に悩み続けた女性!?受験勉強のストレスが原因＆当時の心境を語る【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTFBGMVR2eGFlaTFDV2hhNTJ5aWJjUXpPMEdEMldaX05LOGM1OFVTbUdSNGl6bVg2UkxEdEw2UW1CTkxQMzVrbzhNMEpwN0JGWWdRcW9SUXFsZ3B6YkRxTzhDaDY3bzBMam1zdUFYLXBB?oc=5)
+
+2026-12-12 <span class="news-indication-tag">抜毛症</span>
+
+<span class="news-basis">対応：「抜毛症」→ 予測適応症「抜毛症 (trichotillomania)」（L5）</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBGMVR2eGFlaTFDV2hhNTJ5aWJjUXpPMEdEMldaX05LOGM1OFVTbUdSNGl6bVg2UkxEdEw2UW1CTkxQMzVrbzhNMEpwN0JGWWdRcW9SUXFsZ3B6YkRxTzhDaDY3bzBMam1zdUFYLXBB?oc=5)
 
 ---
 

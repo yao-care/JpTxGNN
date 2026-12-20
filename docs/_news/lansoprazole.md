@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ランソプラゾール３０ｍｇ腸溶カプセル に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/lansoprazole/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-19
 ---
 
 # ランソプラゾール３０ｍｇ腸溶カプセル 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="ランソプラゾール３０ｍｇ腸溶カプセル に関するニュースは？">
-<strong>ランソプラゾール３０ｍｇ腸溶カプセル</strong> には現在 <strong>16 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>ランソプラゾール３０ｍｇ腸溶カプセル</strong> には現在 <strong>17 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/lansoprazole/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（16 件）
+## 関連ニュース（17 件）
+
+### [十二指腸潰瘍の症状は？…主な原因はピロリ菌 薬の副作用で発症することも](https://news.google.com/rss/articles/CBMijAFBVV95cUxPRElGQlRXMkF2OVV2YlFLMGRha2tCTXpVclRNSjMwR0F2QkI2cGttdTNJSjJoVHZaOG5ieG5sYjZmZUM4WllBZzRWU3hWV2pheEhxNG5HYUpoWlItMTR6LV85SUxyazJHQVhldWUtcFRPbkM5M2VKYUpndnV1Y2ZXbUdOdlNGOGRBOWx3cw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">十二指腸潰瘍</span>
+
+<span class="news-basis">対応：「十二指腸潰瘍」→ 既存の適応症</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxPRElGQlRXMkF2OVV2YlFLMGRha2tCTXpVclRNSjMwR0F2QkI2cGttdTNJSjJoVHZaOG5ieG5sYjZmZUM4WllBZzRWU3hWV2pheEhxNG5HYUpoWlItMTR6LV85SUxyazJHQVhldWUtcFRPbkM5M2VKYUpndnV1Y2ZXbUdOdlNGOGRBOWx3cw?oc=5)
+
+---
+
+### [猫のカプセル薬による食道炎を防ぐための服用後の重要動作](https://news.google.com/rss/articles/CBMickFVX3lxTE9xcndiR2tJcWpMSDZvTzVUbDhWbVNEYWsxdHVlemU4cmtkOHdqekxfbDhQSExNZE11eGxNMFpqVzhROFp0N2lyN1JTTUUyMGE1OUs2VXk3SHl3VXo1bkN6N3M2RzZMc1dtd0R2SFdEbmdfUQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">食道炎</span>
+
+<span class="news-basis">対応：「食道炎」→ 既存の適応症</span>
+
+出典: [www.famtimes.co.kr](https://news.google.com/rss/articles/CBMickFVX3lxTE9xcndiR2tJcWpMSDZvTzVUbDhWbVNEYWsxdHVlemU4cmtkOHdqekxfbDhQSExNZE11eGxNMFpqVzhROFp0N2lyN1JTTUUyMGE1OUs2VXk3SHl3VXo1bkN6N3M2RzZMc1dtd0R2SFdEbmdfUQ?oc=5)
+
+---
 
 ### [米国イオプラキシア、好酸球性食道炎治療薬のデータが投資家期待に届かず株価58%急落 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE4xNi1Va0gwUGo0QTEtbDVFbkV5Z0RpWUVWWjNqb2QxX2x5Vnp2bDhsNFZ4RmJDV0VUUlJrMmdaaGVLZzBSRmtsSzBrTWRZdkFLSFZDUlNrd2VybGNzSE5ERnhDai01d1haV2M0WEJ6R3A0VlI0?oc=5)
 
@@ -92,16 +112,6 @@ last_modified_at: 2026-12-12
 <span class="news-basis">対応：「食道炎」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iaHBhUzFWMk9rSU8yRS1SbHRzWGhXZ3FDME5RbzdzTXYtSVRFaHlyRGFtalBqYmtDT2ViSzAwUnJjU0JCa1hpVmRiNVN0QW9yY083c3hOd0k5LTJCRmo0?oc=5)
-
----
-
-### [十二指腸潰瘍の症状は？…主な原因はピロリ菌 薬の副作用で発症することも](https://news.google.com/rss/articles/CBMijAFBVV95cUxPRElGQlRXMkF2OVV2YlFLMGRha2tCTXpVclRNSjMwR0F2QkI2cGttdTNJSjJoVHZaOG5ieG5sYjZmZUM4WllBZzRWU3hWV2pheEhxNG5HYUpoWlItMTR6LV85SUxyazJHQVhldWUtcFRPbkM5M2VKYUpndnV1Y2ZXbUdOdlNGOGRBOWx3cw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">十二指腸潰瘍</span>
-
-<span class="news-basis">対応：「十二指腸潰瘍」→ 既存の適応症</span>
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxPRElGQlRXMkF2OVV2YlFLMGRha2tCTXpVclRNSjMwR0F2QkI2cGttdTNJSjJoVHZaOG5ieG5sYjZmZUM4WllBZzRWU3hWV2pheEhxNG5HYUpoWlItMTR6LV85SUxyazJHQVhldWUtcFRPbkM5M2VKYUpndnV1Y2ZXbUdOdlNGOGRBOWx3cw?oc=5)
 
 ---
 

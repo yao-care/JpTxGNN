@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Ceritinib に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/ceritinib/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # Ceritinib 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Ceritinib に関するニュースは？">
-<strong>Ceritinib</strong> には現在 <strong>31 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>Ceritinib</strong> には現在 <strong>50 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,177 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/ceritinib/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（31 件）
+## 関連ニュース（50 件）
+
+### [ジェンキュリクス、肺がん「METエクソン14スキッピング」診断製品で食品医薬品安全処（MFDS）から初承認](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5EdE9na20zMTFvSHlmZWV0TTI2UFA4dmg0S2RoTmlqWEJiX2tPQ0NjemVYZ2hTSF9PRE9jalRSN1NMYUJOWERIaklGWG5NR2s?oc=5)
+
+2026-12-18 <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
+
+出典: [매일경제](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5EdE9na20zMTFvSHlmZWV0TTI2UFA4dmg0S2RoTmlqWEJiX2tPQ0NjemVYZ2hTSF9PRE9jalRSN1NMYUJOWERIaklGWG5NR2s?oc=5)
+
+---
+
+### [米イオバンスのフレッド・ボクト氏：アムタグビは商用患者1,000人を治療、肺がん申請は2027年に予定 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMiWkFVX3lxTE8ySVdrYkdFeG5SY0Z6UmppeHFTODRLWk1YNkY4MkdNQzRObDA4SzNpMXN4UFlQZ04tZGc0TzNUSi1nVjFZLTdBQW1NMEpBUVJOdVVlYl91WkV2Zw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
+
+出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMiWkFVX3lxTE8ySVdrYkdFeG5SY0Z6UmppeHFTODRLWk1YNkY4MkdNQzRObDA4SzNpMXN4UFlQZ04tZGc0TzNUSi1nVjFZLTdBQW1NMEpBUVJOdVVlYl91WkV2Zw?oc=5)
+
+---
+
+### [画像 | ｢おまかせします｣とは言わない…78歳でステージ3Aの｢小細胞肺がん｣と診断された落合恵子さんの"自分で選ぶ"決意](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jOV83WlJCVndzX1NmclBJSzNVaXdFMGNjb1dzUndhcEE2clJ4b3JrUDZjMTR4bURiR1VNcXBWU0ZEVGxpMkhrMTgzSWJ6RUtDOFNGaWhaR2lpdUczS1E?oc=5)
+
+2026-12-17 <span class="news-indication-tag">小細胞肺がん</span>
+
+<span class="news-basis">対応：「小細胞肺がん」→ 既存の適応症</span>
+
+出典: [東洋経済オンライン](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jOV83WlJCVndzX1NmclBJSzNVaXdFMGNjb1dzUndhcEE2clJ4b3JrUDZjMTR4bURiR1VNcXBWU0ZEVGxpMkhrMTgzSWJ6RUtDOFNGaWhaR2lpdUczS1E?oc=5)
+
+---
+
+### [タグリッソと抗がん剤を併用されたことのある肺がん患者さんへインタビュー](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKTVloc2EwdXhQREJPV1pMLWNDUmtpSzhJOFhHTjVxNy1Zck8wbkRTci1WdVBwTGVzSU1zcU04Zmd0a1g3TDBPUE5tZUhjZ28yMjBr?oc=5)
+
+2026-12-16 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKTVloc2EwdXhQREJPV1pMLWNDUmtpSzhJOFhHTjVxNy1Zck8wbkRTci1WdVBwTGVzSU1zcU04Zmd0a1g3TDBPUE5tZUhjZ28yMjBr?oc=5)
+
+---
+
+### [KISEKI試験の結果に基づきタグリッソの添付文書が改訂、T790M変異陰性の進行再発非小細胞肺がんに新たな治療選択肢](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1rQWxLV21jT1pfWHUwaXFRTHdEVU5lNHdLOUxURzMyZXZvMG9KR3NOWGJ0UDE4SmxsZ1hhbGRxUGZnT3hpTkUtVQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">非小細胞肺がん</span>
+
+<span class="news-basis">対応：「非小細胞肺がん」→ 既存の適応症</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1rQWxLV21jT1pfWHUwaXFRTHdEVU5lNHdLOUxURzMyZXZvMG9KR3NOWGJ0UDE4SmxsZ1hhbGRxUGZnT3hpTkUtVQ?oc=5)
+
+---
+
+### [小細胞肺がん…再発後に新薬 効果に期待](https://news.google.com/rss/articles/CBMijwFBVV95cUxPNTczX25SbEVYU0ZhaUU1ZE9pTEhHOGZwYVU3cGlkdGtyWHczOUdHRktrc1p3ZnlFMThiYnpveE9ZQlg1ZktTXzNtTmF1dzQ2TE54Z2J4TXVSNVdKWUl3cW5Wb3BGUHMzbkJ1elhQRlhYTXBsZmRIUExqLVhKbUhSRzk2Z0dYanhmdFlGQnVPOA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">小細胞肺がん</span>
+
+<span class="news-basis">対応：「小細胞肺がん」→ 既存の適応症</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxPNTczX25SbEVYU0ZhaUU1ZE9pTEhHOGZwYVU3cGlkdGtyWHczOUdHRktrc1p3ZnlFMThiYnpveE9ZQlg1ZktTXzNtTmF1dzQ2TE54Z2J4TXVSNVdKWUl3cW5Wb3BGUHMzbkJ1elhQRlhYTXBsZmRIUExqLVhKbUhSRzk2Z0dYanhmdFlGQnVPOA?oc=5)
+
+---
+
+### [非小細胞肺がん治療薬「タグリッソ」 医師主導治験結果でEGFR T790M変異陰性非小細胞肺がん治療に関連する添付文書改訂 アストラゼネカ](https://news.google.com/rss/articles/CBMi2gJBVV95cUxNay1wRjlFRjdDY2JjWXVCaEpKWE1Tak52TFdIQmEtZFFuaS1qcnNma3BBd0JPOTZWNlNOOHpnakI2aEJoTWpadXdZcjgtRUpxLVBaUXpSVmVCQjVTVFIzSUV5a2g1b09NT3lUS0prd2NyWWJ3V25VYWlKSzczNzNfeXBvOHVHT25CN2NhNVJ6QW9VelFFSWVmSkw0eGhPVV9wbnJzUkhhUEJDbVh2ZkluR0gyXzNSMXBOMi16MjJhbTJwcmZlVGVuejlJcHBab0ZmLXl3Wmd5b1JDUURJRXNybm9sNER1c0Q3Y2E1cnUtWUhzRlNwMkZ3ZXFjVEtjMF84ZzluSkRpTDVTS3J0R0hhWXZ4dWdhVER1Zm9RXzl3MFd2OGpTNENqWWZhaTAxQU5Vcjh5a2F0aDdhNUlsYWRGYkU5a2hIYW9Sc1UtWXE5UXJoY196eWl0TlN3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">非小細胞肺がん</span>
+
+<span class="news-basis">対応：「非小細胞肺がん」→ 既存の適応症</span>
+
+出典: [医薬通信社](https://news.google.com/rss/articles/CBMi2gJBVV95cUxNay1wRjlFRjdDY2JjWXVCaEpKWE1Tak52TFdIQmEtZFFuaS1qcnNma3BBd0JPOTZWNlNOOHpnakI2aEJoTWpadXdZcjgtRUpxLVBaUXpSVmVCQjVTVFIzSUV5a2g1b09NT3lUS0prd2NyWWJ3V25VYWlKSzczNzNfeXBvOHVHT25CN2NhNVJ6QW9VelFFSWVmSkw0eGhPVV9wbnJzUkhhUEJDbVh2ZkluR0gyXzNSMXBOMi16MjJhbTJwcmZlVGVuejlJcHBab0ZmLXl3Wmd5b1JDUURJRXNybm9sNER1c0Q3Y2E1cnUtWUhzRlNwMkZ3ZXFjVEtjMF84ZzluSkRpTDVTS3J0R0hhWXZ4dWdhVER1Zm9RXzl3MFd2OGpTNENqWWZhaTAxQU5Vcjh5a2F0aDdhNUlsYWRGYkU5a2hIYW9Sc1UtWXE5UXJoY196eWl0TlN3?oc=5)
+
+---
+
+### [バクマイ病院の腫瘍科部長は、肺がん検診を受けるべき5つのグループの人々を列挙した。](https://news.google.com/rss/articles/CBMirwFBVV95cUxQS2tnOXZvalQ4VG5uOU9tVjQ3bm1rSmJzNm1rME9fWTAyMGhHb0JDRWNFaHUzNTVGLUp0bDJDYXpSdlZ2a2p6UTF6dzUyMFJGU1ZlVlp2WkVNWml0RG5QUXQzRlcyclZEdW94V3NzWnNSZm1SaXZCV05ISWs4S1ROc0pxY3FkUkkyLXJpeG4xR2RsUnQxMGlZd0J2cFYxMkM2UEZDS1hGMjBRQnNLY0s4?oc=5)
+
+2026-12-15 <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxQS2tnOXZvalQ4VG5uOU9tVjQ3bm1rSmJzNm1rME9fWTAyMGhHb0JDRWNFaHUzNTVGLUp0bDJDYXpSdlZ2a2p6UTF6dzUyMFJGU1ZlVlp2WkVNWml0RG5QUXQzRlcyclZEdW94V3NzWnNSZm1SaXZCV05ISWs4S1ROc0pxY3FkUkkyLXJpeG4xR2RsUnQxMGlZd0J2cFYxMkM2UEZDS1hGMjBRQnNLY0s4?oc=5)
+
+---
+
+### [チロシンキナーゼ阻害剤「ゾンゲルチニブ」 進行性非小細胞肺がん治療P1b試験で好結果 ベーリンガーインゲルハイム](https://news.google.com/rss/articles/CBMi2gJBVV95cUxPc1ZxZEk3dGNZQ2dhZDFxS2kzOTRTV1VULWQwZGMyTGVEaXJwRnVBQjYwUlYzRUJPM1cwdVRoNTlheGhQa2RqaWQtMXFLRS1tRXBWdmRvRHduUTJ4MEhickE4LVhaZmJxS3JrTzVaODREbnYyM2JrZXBEa1Vobi1aUjA3eGxDRnR6SnlfczM5Mlk0bGJpYkU5RmdGeVl0MlZ1enhaQm84NzRxOXZxZXBxQ0VHeE9DV1lwczVEV1NXendXSU1pZzFRdTdETzliMTNMaUpDcjlreS0zZFkyQnFRZ0U3cVRDZGpsbjRZbWpOSVVnSnd0ZFBwazFWU2d6elBzRTBhS0RtX2haVjFEVEVnMVBUWGFrOVpYck9CVDBFeHAzTzA1VWx4UndxYm54T2JTdmsyT3hIZ3l4UW11d3UyRUp1dDlHRzlFTkJWUW5uWnFGZ0RfbEdITUZR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">非小細胞肺がん</span>
+
+<span class="news-basis">対応：「非小細胞肺がん」→ 既存の適応症</span>
+
+出典: [医薬通信社](https://news.google.com/rss/articles/CBMi2gJBVV95cUxPc1ZxZEk3dGNZQ2dhZDFxS2kzOTRTV1VULWQwZGMyTGVEaXJwRnVBQjYwUlYzRUJPM1cwdVRoNTlheGhQa2RqaWQtMXFLRS1tRXBWdmRvRHduUTJ4MEhickE4LVhaZmJxS3JrTzVaODREbnYyM2JrZXBEa1Vobi1aUjA3eGxDRnR6SnlfczM5Mlk0bGJpYkU5RmdGeVl0MlZ1enhaQm84NzRxOXZxZXBxQ0VHeE9DV1lwczVEV1NXendXSU1pZzFRdTdETzliMTNMaUpDcjlreS0zZFkyQnFRZ0U3cVRDZGpsbjRZbWpOSVVnSnd0ZFBwazFWU2d6elBzRTBhS0RtX2haVjFEVEVnMVBUWGFrOVpYck9CVDBFeHAzTzA1VWx4UndxYm54T2JTdmsyT3hIZ3l4UW11d3UyRUp1dDlHRzlFTkJWUW5uWnFGZ0RfbEdITUZR?oc=5)
+
+---
+
+### [【岡山大学】大規模データを用いて統合失調症患者さんの肺がん治療の受療率を明らかに～特に](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xbl9OZzByUzFxcWRTTlhpMDZzdEljVFVMUVNHX3plNzUtWEpYbG5ZZzRCZW1MUzdGMlVxWHRVVWd2Qkw0eExyZHpWbmlMSmVQUV81SHdoSEFtSjFDUW8wMF82dzJfV3c?oc=5)
+
+2026-12-15 <span class="news-indication-tag">肺がん</span> <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xbl9OZzByUzFxcWRTTlhpMDZzdEljVFVMUVNHX3plNzUtWEpYbG5ZZzRCZW1MUzdGMlVxWHRVVWd2Qkw0eExyZHpWbmlMSmVQUV81SHdoSEFtSjFDUW8wMF82dzJfV3c?oc=5)
+
+---
+
+### [俳優、小倉一郎さん。4度の結婚。三女に長男。4人の子ども。肺がん、ステージ4からの生き方。俳句が生き甲斐。俳号は「蒼蛙」。](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9WUGQzUi1LbHREdEtvVVF0QTd1MFc4Xy11V1VUemJPRHJZV1RGelFqemtZUmF4V1VpT01J?oc=5)
+
+2026-12-15 <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
+
+出典: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9WUGQzUi1LbHREdEtvVVF0QTd1MFc4Xy11V1VUemJPRHJZV1RGelFqemtZUmF4V1VpT01J?oc=5)
+
+---
+
+### [小細胞肺がん2次治療、lurbinectedin単剤・併用でOS改善せず（LAGOON）／JTO｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqZTNNYlFJTVM4VEwyNlJ5bG1Td290Mkg4RDhuZ0hXUm1mYktUT2RRVVlHOFFzeEhSNGlBY25KU21idmF6WUNrU1E0TzhJblRSOEZSeFVWSGlfMFpUc0tJ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">小細胞肺がん</span>
+
+<span class="news-basis">対応：「小細胞肺がん」→ 既存の適応症</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqZTNNYlFJTVM4VEwyNlJ5bG1Td290Mkg4RDhuZ0hXUm1mYktUT2RRVVlHOFFzeEhSNGlBY25KU21idmF6WUNrU1E0TzhJblRSOEZSeFVWSGlfMFpUc0tJ?oc=5)
+
+---
+
+### [サミット・セラピューティクス（SMMT）の肺がん第III相臨床試験での成功に対し、投資家はどのように反応するか - Simply Wall St](https://news.google.com/rss/articles/CBMisgFBVV95cUxPYW9EN3ZNZi04dXh5bDVpTFMxS1dBX0VITVRjVmpETEExcTJIemlwT3RkSE5Mbm9wczA5TjhKNjhzX01BZ0p1eUM3MlpnZ3pMek1TUWZTbGxFcW5oamdoY1lIWGVKNWVCVGNDQjhINE4yNmxuZlpQcGcxeVJNaC03Y3ozaFN3SEFvQjd2QU5sOUd6b0M3Vl8yU1JldjhDVDY2dmRVbHIyTDV5XzY3MlZKYThB0gG3AUFVX3lxTFBSTnlqYXJVa0QxeUVWRFBJQWhmOWNpM3JTMEx2dTBKcEpmSWpOcnU0MjluS1hyVExsV2Q5ZGlGUjh5TlNvelJVcHpjSHoya09keVVmTUs2Z040X3JNOVZvdVdIRUZ0czBPMzhxM3lNSU9GVG5mdmVRZE5QSnA4bjlaLWRPMklERWhkM0YxRVV2SkFKdERjaEVOeHR4UFdhYkozYTR0UHpKNnpFendOZWpDS056VnBDaw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
+
+出典: [Simply Wall St](https://news.google.com/rss/articles/CBMisgFBVV95cUxPYW9EN3ZNZi04dXh5bDVpTFMxS1dBX0VITVRjVmpETEExcTJIemlwT3RkSE5Mbm9wczA5TjhKNjhzX01BZ0p1eUM3MlpnZ3pMek1TUWZTbGxFcW5oamdoY1lIWGVKNWVCVGNDQjhINE4yNmxuZlpQcGcxeVJNaC03Y3ozaFN3SEFvQjd2QU5sOUd6b0M3Vl8yU1JldjhDVDY2dmRVbHIyTDV5XzY3MlZKYThB0gG3AUFVX3lxTFBSTnlqYXJVa0QxeUVWRFBJQWhmOWNpM3JTMEx2dTBKcEpmSWpOcnU0MjluS1hyVExsV2Q5ZGlGUjh5TlNvelJVcHpjSHoya09keVVmTUs2Z040X3JNOVZvdVdIRUZ0czBPMzhxM3lNSU9GVG5mdmVRZE5QSnA4bjlaLWRPMklERWhkM0YxRVV2SkFKdERjaEVOeHR4UFdhYkozYTR0UHpKNnpFendOZWpDS056VnBDaw?oc=5)
+
+---
+
+### [イ・ヘヨン「ハワイで死のうと思った」5年の肺がん闘病告白](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWklQSFRDcWN5dTd2ajNlaDdqZ2Q0M1dWQzAxSFJCTmJvNEZLb0dDZml3OFQxcVUtR2tSLVczTm1vQnVzUVRldERneWJRY205aDI0TTVIelZQT0FvcGdWbWlJY055ZjhTUU9uWVdSaWFxbEROc2JsdG16aE9MMkI5X2hDcnBnQUU?oc=5)
+
+2026-12-14 <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
+
+出典: [조선일보](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWklQSFRDcWN5dTd2ajNlaDdqZ2Q0M1dWQzAxSFJCTmJvNEZLb0dDZml3OFQxcVUtR2tSLVczTm1vQnVzUVRldERneWJRY205aDI0TTVIelZQT0FvcGdWbWlJY055ZjhTUU9uWVdSaWFxbEROc2JsdG16aE9MMkI5X2hDcnBnQUU?oc=5)
+
+---
+
+### [『残してどうする』イ・ヘヨン、肺がん闘病中の心境を告白【残してどうする】](https://news.google.com/rss/articles/CBMihAFBVV95cUxOa2VSSkVUM3pnOWJiSWZyOFJwdjBCSFJ0Ui13U2h1Uy0tUlFiak9YQmhpS3ZMTHo5WG5IV0c0WXRVS3p3dWd1VmsyRmEtYm9JOHJtQ2dxZGFmUjZfdnVOYUtQaU1ObzZBOVl0TTc5b0xKN2FaSEpqQTlpenB1cWRvcDV6eUU?oc=5)
+
+2026-12-14 <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
+
+出典: [스타뉴스](https://news.google.com/rss/articles/CBMihAFBVV95cUxOa2VSSkVUM3pnOWJiSWZyOFJwdjBCSFJ0Ui13U2h1Uy0tUlFiak9YQmhpS3ZMTHo5WG5IV0c0WXRVS3p3dWd1VmsyRmEtYm9JOHJtQ2dxZGFmUjZfdnVOYUtQaU1ObzZBOVl0TTc5b0xKN2FaSEpqQTlpenB1cWRvcDV6eUU?oc=5)
+
+---
+
+### [イ・ヘヨン「母は1日前に胃がん」肺がん診断当時を回想](https://news.google.com/rss/articles/CBMihwFBVV95cUxPa2w0dHRmTHRfZDU4akhyVjdUM1Z4MFFEaEZGX0ZvdUhoLUptci1fczluT0JUdndLT0lQTXVKbWlUUm5NZWV4cThmWVhtYUo1T0YzWk5lbEF5NUx4cmR1TFVWS25CNUkyQ19uN19lcUJoVzVGU2w3VGxyRmlHeUhzM1ViSXNrVXc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">胃がん</span> <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
+
+出典: [조선일보](https://news.google.com/rss/articles/CBMihwFBVV95cUxPa2w0dHRmTHRfZDU4akhyVjdUM1Z4MFFEaEZGX0ZvdUhoLUptci1fczluT0JUdndLT0lQTXVKbWlUUm5NZWV4cThmWVhtYUo1T0YzWk5lbEF5NUx4cmR1TFVWS25CNUkyQ19uN19lcUJoVzVGU2w3VGxyRmlHeUhzM1ViSXNrVXc?oc=5)
+
+---
+
+### [再発小細胞肺がんに対するルルビネクテジン単剤およびイリノテカン併用、治験医師選択の化学療法と比べて全生存期間を改善せず](https://news.google.com/rss/articles/CBMiSEFVX3lxTE03T216N1pIN0JuWjQ0UENucVlNdzI1SC1nYWVwb2xlZFpNS0RSdGVCTlI3azhyb0NkdWZOSThScXhsTkVJdUlSTw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">小細胞肺がん</span>
+
+<span class="news-basis">対応：「小細胞肺がん」→ 既存の適応症</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiSEFVX3lxTE03T216N1pIN0JuWjQ0UENucVlNdzI1SC1nYWVwb2xlZFpNS0RSdGVCTlI3azhyb0NkdWZOSThScXhsTkVJdUlSTw?oc=5)
+
+---
 
 ### [「バカの壁」がベストセラー、愛猫との別れ、心筋梗塞、肺がんで闘病...89歳・養老孟司さんの近影に「先生お元気そうで安心しました」「笑顔がチャーミング」 (西スポWEB OTTO!)](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVzhPWk05V3Z4OEJ5dDdFNmlUY0ZfaWp0YThpbE93UGNLUmRGWjZrRFROYVhJeHJhbGd5YXN3SHVFNWdPU2JCNDZNb3VuVDFIaGQ2T3BFRW1nZmZ5TUpSVjFIRVo2bTFzOVdid0ZjYllRbThVM0NoZUk3V3ItUjZVRGIzbVlWeEVBU25KNkhR?oc=5)
 
@@ -53,6 +223,26 @@ last_modified_at: 2026-12-13
 
 ---
 
+### [エーザイの経口抗がん剤「タレトレクチニブ」、英国でROS1陽性肺がんに販売承認](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZVlNVbFNGQ2lZd2lETVlxc3ZLa05vQXg5ajI1YTFEWkhHLU1DTlNCb0poVmZJSWx3SHp5VzVQbExpQkZvc3BnZ0Fhd0NRT01DMWhxbm96Rk1vSzh2X19v0gFkQVVfeXFMTWxOMjZxQzRDNE90NER6M2dBczJtbE5oVW8tSm9meWxkSkd3bEwtR2NHWHRxLWZ6UHc1M3o1ekxFanpCbjdLdnpCTlhHUkg1bHFtdTY5T0dzY1pUVU50LTVVeGVYeQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZVlNVbFNGQ2lZd2lETVlxc3ZLa05vQXg5ajI1YTFEWkhHLU1DTlNCb0poVmZJSWx3SHp5VzVQbExpQkZvc3BnZ0Fhd0NRT01DMWhxbm96Rk1vSzh2X19v0gFkQVVfeXFMTWxOMjZxQzRDNE90NER6M2dBczJtbE5oVW8tSm9meWxkSkd3bEwtR2NHWHRxLWZ6UHc1M3o1ekxFanpCbjdLdnpCTlhHUkg1bHFtdTY5T0dzY1pUVU50LTVVeGVYeQ?oc=5)
+
+---
+
+### [エーザイの経口抗がん剤「タレトレクチニブ」、英国でROS1陽性肺がんに販売承認](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1sTjI2cUM0QzRPdDREejNnQXMybWxOaFVvLUpvZnlsZEpHd2xMLUdjR1h0cS1melB3NTN6NXpMRWp6Qm43S3Z6Qk5YR1JINWxxbXU2OU9Hc2NaVFVOdC01VXhlWHnSAWRBVV95cUxNbE4yNnFDNEM0T3Q0RHozZ0FzMm1sTmhVby1Kb2Z5bGRKR3dsTC1HY0dYdHEtZnpQdzUzejV6TEVqekJuN0t2ekJOWEdSSDVscW11NjlPR3NjWlRVTnQtNVV4ZVh5?oc=5)
+
+2026-12-12 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1sTjI2cUM0QzRPdDREejNnQXMybWxOaFVvLUpvZnlsZEpHd2xMLUdjR1h0cS1melB3NTN6NXpMRWp6Qm43S3Z6Qk5YR1JINWxxbXU2OU9Hc2NaVFVOdC01VXhlWHnSAWRBVV95cUxNbE4yNnFDNEM0T3Q0RHozZ0FzMm1sTmhVby1Kb2Z5bGRKR3dsTC1HY0dYdHEtZnpQdzUzejV6TEVqekJuN0t2ekJOWEdSSDVscW11NjlPR3NjWlRVTnQtNVV4ZVh5?oc=5)
+
+---
+
 ### [「バカの壁」がベストセラー、愛猫との別れ、心筋梗塞、肺がんで闘病...89歳・養老孟司さんの近影に「先生お元気そうで安心しました」「笑顔がチャーミング」 - 西スポWEB OTTO!](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wTHBWN3gzMnZiVkFERGlmenpVcDRGOUp2RkRIcjZWZWlaeVZkT2l2U2VmNXp4czhwU1p2ZUJWV0V0ZFZ5bUNXZWlrcGgxSHNhOUk4WUZCQm5CaDdsbGx3?oc=5)
 
 2026-12-12 <span class="news-indication-tag">肺がん</span> <span class="news-indication-tag">心筋梗塞</span>
@@ -60,16 +250,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
 
 出典: [西スポWEB OTTO!](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wTHBWN3gzMnZiVkFERGlmenpVcDRGOUp2RkRIcjZWZWlaeVZkT2l2U2VmNXp4czhwU1p2ZUJWV0V0ZFZ5bUNXZWlrcGgxSHNhOUk4WUZCQm5CaDdsbGx3?oc=5)
-
----
-
-### [エーザイの経口抗がん剤「タレトレクチニブ」、英国でROS1陽性肺がんに販売承認](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VTVZWSFJuRTZrcnZsWXBHX1V5TEZuMndlZW1jSVB1RFFvOHdHQXhCckR1d1Iyb1VESkdfaXlSdENBbFJUeVowdFctMXZlVzdKak1wbExaWFBRY1BSZVdF?oc=5)
-
-2026-12-12 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肺がん</span>
-
-<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VTVZWSFJuRTZrcnZsWXBHX1V5TEZuMndlZW1jSVB1RFFvOHdHQXhCckR1d1Iyb1VESkdfaXlSdENBbFJUeVowdFctMXZlVzdKak1wbExaWFBRY1BSZVdF?oc=5) · [Infoseek](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZVlNVbFNGQ2lZd2lETVlxc3ZLa05vQXg5ajI1YTFEWkhHLU1DTlNCb0poVmZJSWx3SHp5VzVQbExpQkZvc3BnZ0Fhd0NRT01DMWhxbm96Rk1vSzh2X19v0gFkQVVfeXFMTWxOMjZxQzRDNE90NER6M2dBczJtbE5oVW8tSm9meWxkSkd3bEwtR2NHWHRxLWZ6UHc1M3o1ekxFanpCbjdLdnpCTlhHUkg1bHFtdTY5T0dzY1pUVU50LTVVeGVYeQ?oc=5) · [UQライフ](https://news.google.com/rss/articles/CBMigAFBVV95cUxORHlLbmZxMDdFV1FwbnJBbVhvVURHTkFXYWUxRzFvTW9HQTJVUzNTTnRuQlVLNURLbXdDcmxPQWpWS0xKMGFCUE9SZHpSS3hIdDF2NU1VMXNGWk1leFlwN0pER1VONm4wOUZ4YjJtMmNpRDFzd1d3emZUanBaSU5nOA?oc=5)
 
 ---
 
@@ -100,6 +280,46 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「非小細胞肺がん」→ 既存の適応症</span>
 
 出典: [医薬通信社](https://news.google.com/rss/articles/CBMi2gJBVV95cUxNa1ZSUEM3aThYWEFXTFdYOWNzZEVWcnNVVGxnNk83cm5zanBwbzluNW1PdXlST3A2RVlqOWQtVjBvdjJ1dUdydlEtU1VfRklfT0FYV0JxaGxaWV9LYUplbWk5NnZRdXlEbEN4b1hvNkRjT1Jra0VtUUc1a3ltQVVDUnJCSzdVeUVjTEVleWduamJ6bmFydFNlTVBKN25mdXcxMkt0OU5vNjJGM0V4bnRMck1URlZySjB0LVZGdlZfLXczZl9kTC1salc4RTQ2NmlBcFAwaXVvV2lnSkhydVIySG1zN3JDQ2R0V25IRDJrUHF3S181Yy1FcHBhbkJhYVMyc2VkeTh1V1N5QzRWaFdPVW9JU09uSlJNdi16Vlc2SFBVMUR6MldzWktrWHc5TjgtVjFHcVpCdm9pQkd1WHEzQlhFVGZMeE5ReTRvUGQ0RHJITXdwSk00UGJR?oc=5)
+
+---
+
+### [持続的な乾いた咳があり、その後の診察で2種類の肺がんが同時に診断された。](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbHdyWndHVzZEcWVkSnk5NUYzdEYwS29RUlZ6TnhISUEwckFFWmdzUDZmR1FFNkt0X2hCMjdxSEhIdlZyUUphM3Q1eGE2cF9vN0RkNEdkZ3NHdmlQX0xQSFliQmszT2NXNUx6VGRndkp0bXp4aTljd3kwN0t1NE84T0VtVlk5TXI0VHBDbmVjZ3FMN3FfUWpJ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbHdyWndHVzZEcWVkSnk5NUYzdEYwS29RUlZ6TnhISUEwckFFWmdzUDZmR1FFNkt0X2hCMjdxSEhIdlZyUUphM3Q1eGE2cF9vN0RkNEdkZ3NHdmlQX0xQSFliQmszT2NXNUx6VGRndkp0bXp4aTljd3kwN0t1NE84T0VtVlk5TXI0VHBDbmVjZ3FMN3FfUWpJ?oc=5)
+
+---
+
+### [未治療のEGFR L858R変異陽性進行非小細胞肺がん、タルセバ＋サイラムザからタグリッソへの逐次治療はタグリッソ先行治療を上回らず](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9JMXN5b2dqa0g5OEwyTzMtUmVEeTBUUTYweGVSdWFZRTh3MWF5SnlxbXpwUGdBaGNfUFlyVld1bUQwS3lqUUhYRw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">非小細胞肺がん</span>
+
+<span class="news-basis">対応：「非小細胞肺がん」→ 既存の適応症</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9JMXN5b2dqa0g5OEwyTzMtUmVEeTBUUTYweGVSdWFZRTh3MWF5SnlxbXpwUGdBaGNfUFlyVld1bUQwS3lqUUhYRw?oc=5)
+
+---
+
+### [Nuvation BioのTaldroz、英国で進行ROS1陽性非小細胞肺がんの治療薬として承認](https://news.google.com/rss/articles/CBMioAFBVV95cUxPMUltMDhyVmpRbnFoUEFTQlRvMjFzNFZMRnRKVUF5WDZwR1VDTG80aDVBYlRzQ3lVQ1lwTS10TVZXYzJuaV9kVC1xRmpBdE1lTGVCcHk0TlVoOTJDRWpZaUNHV2lXUFQwMUQ1NHh1eDRHTGVieGxhRnkzSjh3OWxmUXd6MDhPSlJSS0VrVUxKcVdJNnc0dVIzTDh2T3Q2aE9t?oc=5)
+
+2026-12-10 <span class="news-indication-tag">非小細胞肺がん</span>
+
+<span class="news-basis">対応：「非小細胞肺がん」→ 既存の適応症</span>
+
+出典: [Securities.io](https://news.google.com/rss/articles/CBMioAFBVV95cUxPMUltMDhyVmpRbnFoUEFTQlRvMjFzNFZMRnRKVUF5WDZwR1VDTG80aDVBYlRzQ3lVQ1lwTS10TVZXYzJuaV9kVC1xRmpBdE1lTGVCcHk0TlVoOTJDRWpZaUNHV2lXUFQwMUQ1NHh1eDRHTGVieGxhRnkzSjh3OWxmUXd6MDhPSlJSS0VrVUxKcVdJNnc0dVIzTDh2T3Q2aE9t?oc=5)
+
+---
+
+### [IO＋Chemoへのベバシズマブ add onの成績（APPLE）／日本肺癌学会｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QV2NudU1mcHQ4VUtVeklVQVFUNnJPWTdDOGs2U3pZU08wbUtha0JFaUVWME1XWnNOb2Zpc0xWRG1Ebk4yS0pQWFU4Q3AzZ2hIRV9Ld25lb29zTUpJbE5V?oc=5)
+
+2026-12-09 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">対応：「肺癌」→ 既存の適応症</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QV2NudU1mcHQ4VUtVeklVQVFUNnJPWTdDOGs2U3pZU08wbUtha0JFaUVWME1XWnNOb2Zpc0xWRG1Ebk4yS0pQWFU4Q3AzZ2hIRV9Ld25lb29zTUpJbE5V?oc=5)
 
 ---
 
@@ -320,36 +540,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/6796b3d9f14e4f4921917085db2772d52960b4c3?source=rss)
-
----
-
-### [小細胞肺癌・非小細胞肺癌に二重特異性抗体や分子標的薬による生存延長の新たな知見](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSWhlMEZyRzBiYVNFWHZ2NEZkSmdVR1h6NjhGaWlRdXBhV0lWRmRnS2U4aHNlUC1OczV1bFVYTEdkOUp4MkxKNERsanc0cXpha0o0aUg4cmxaWldsZlFWYWVTZWp4WXhFVTVidGZHQk80aDZ3dno3M01wSF9BbFVPSElMR2hrYnRuME1n?oc=5)
-
-2026-11-30 <span class="news-indication-tag">小細胞肺癌</span>
-
-<span class="news-basis">対応：「小細胞肺癌」→ 既存の適応症</span>
-
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSWhlMEZyRzBiYVNFWHZ2NEZkSmdVR1h6NjhGaWlRdXBhV0lWRmRnS2U4aHNlUC1OczV1bFVYTEdkOUp4MkxKNERsanc0cXpha0o0aUg4cmxaWldsZlFWYWVTZWp4WXhFVTVidGZHQk80aDZ3dno3M01wSF9BbFVPSElMR2hrYnRuME1n?oc=5)
-
----
-
-### [治療歴のない手術不能のI/II期非小細胞肺がんに対する体幹部定位放射線治療＋キイトルーダ、無イベント生存期間を改善せず](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBFQm1JTmotQUVxSS1RSUFUVUtxa3lQaTFuTXBUQmZlLXRzMkI4UzAyNTlwV2QwQXF3dGdCSlZLenZtME52Z2hjZQ?oc=5)
-
-2026-11-25 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">非小細胞肺がん</span>
-
-<span class="news-basis">対応：「非小細胞肺がん」→ 既存の適応症</span>
-
-出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBFQm1JTmotQUVxSS1RSUFUVUtxa3lQaTFuTXBUQmZlLXRzMkI4UzAyNTlwV2QwQXF3dGdCSlZLenZtME52Z2hjZQ?oc=5)
-
----
-
-### [彼女は18歳の時、インフルエンザA型に感染した後、思いがけず肺がんと診断された。](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQejFYbXFKWXAxdmdkSDdobE1UNHI5QXFoa2s5Uk5LZklUbFVxZVpHa2ZkdmFDbG5kUzBxQUNIcjl1dS1BZXN1cWF4RFRxZ0x6STNHWUhqNjFTV1lNdnhvOTVfNUVacVRweDVhTjREeXZZZFhueVJSNkNmc3dRNENtZU1vUFA5WGUy?oc=5)
-
-2026-11-22 <span class="news-indication-tag">肺がん</span> <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQejFYbXFKWXAxdmdkSDdobE1UNHI5QXFoa2s5Uk5LZklUbFVxZVpHa2ZkdmFDbG5kUzBxQUNIcjl1dS1BZXN1cWF4RFRxZ0x6STNHWUhqNjFTV1lNdnhvOTVfNUVacVRweDVhTjREeXZZZFhueVJSNkNmc3dRNENtZU1vUFA5WGUy?oc=5)
 
 ---
 

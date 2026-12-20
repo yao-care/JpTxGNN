@@ -3,9 +3,9 @@ layout: default
 title: "レビー小体型認知症 (lewy body dementia) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "レビー小体型認知症 (lewy body dementia) に関する健康ニュース。ニュース 1 件、関連医薬品 3 件。"
+description: "レビー小体型認知症 (lewy body dementia) に関する健康ニュース。ニュース 2 件、関連医薬品 3 件。"
 permalink: /news/lewy-body-dementia/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-17
 ---
 
 # レビー小体型認知症 (lewy body dementia) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="レビー小体型認知症 (lewy body dementia) に関するニュースは？">
-<strong>レビー小体型認知症 (lewy body dementia)</strong> には現在 <strong>1 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>レビー小体型認知症 (lewy body dementia)</strong> には現在 <strong>2 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## 関連ニュース（1 件）
+## 関連ニュース（2 件）
+
+### [レビー小体型認知症研究の第一人者が「バリウム検査」を疑問視する理由　「胃がんの有無を調べるなら、より早く確実な胃カメラ検査を受けます」](https://news.google.com/rss/articles/CBMifEFVX3lxTE1QRHBNQ2RWVV9FTFlURUUxU3J1YzRmcmFhTFQ0TG1IMnR0NXdTOG04cmJXOWNOaTNuelBVNFNVdVE2VnlxQ3g0dThSM2pKcF9Mb3BSa0VDX25vSlR0c1dkRWtGUWhDUXJwN1RIQUppdzljTGlMOUotcVdpT0rSAYIBQVVfeXFMT0FaZ01rblNpWlZ3UmdFR0kzYU5BT0t5NkFWUFZmNTBTdVQ1ZzQzbTlfTEc0eC03S3cya1d5Wkd6anRWanA5a1hVYzJkNHloZzVGekpsNGFRQXVGTHNWcGgwMjFDc1pXVXpDUHBRdzFoRDZlZkJKMnVlR1VEUFNCODBHUQ?oc=5)
+
+2026-12-16
+
+出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE1QRHBNQ2RWVV9FTFlURUUxU3J1YzRmcmFhTFQ0TG1IMnR0NXdTOG04cmJXOWNOaTNuelBVNFNVdVE2VnlxQ3g0dThSM2pKcF9Mb3BSa0VDX25vSlR0c1dkRWtGUWhDUXJwN1RIQUppdzljTGlMOUotcVdpT0rSAYIBQVVfeXFMT0FaZ01rblNpWlZ3UmdFR0kzYU5BT0t5NkFWUFZmNTBTdVQ1ZzQzbTlfTEc0eC03S3cya1d5Wkd6anRWanA5a1hVYzJkNHloZzVGekpsNGFRQXVGTHNWcGgwMjFDc1pXVXpDUHBRdzFoRDZlZkJKMnVlR1VEUFNCODBHUQ?oc=5)
+
+---
 
 ### [（写真）86歳で亡くなったパトリック・スチュワートさん、アルツハイマー病とレビー小体型認知症を患っていた](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4ZWczRjEwc0QzVHJKU21NUlZENEVvWW9LQ0NDeWI1TkZiUTNwUzhvSDhpblJtMDBjZkdnU2t3NXV6Y2RRU0xqbFlxcnZhU0M2MkV5RDlDVQ?oc=5)
 

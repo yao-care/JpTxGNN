@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Selegiline に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/selegiline/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # Selegiline 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Selegiline に関するニュースは？">
-<strong>Selegiline</strong> には現在 <strong>22 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
+<strong>Selegiline</strong> には現在 <strong>20 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,67 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/selegiline/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（22 件）
+## 関連ニュース（20 件）
+
+### [画像24 / 32＞「統合失調症患者に起きているかもしれない世界」を追体験できる完全没入型イベントが、2024年10/12～14に東京タワーで開催](https://news.google.com/rss/articles/CBMibkFVX3lxTFBpdlVTQWJnZkdWb0FIUDBFSENGazlWSWtzbXc2d20tRDNENlFOSEpLMUIySlpHMzladnkweU4yTU9RN1dXMmY2cjNYZjBjNjJTVkU2VVJuNWZNUGc3ajFCQTF3Ti1fTXByTjhMdzhn?oc=5)
+
+2026-12-17 <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 予測適応症「統合失調症 (schizophrenia)」（L5）</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBpdlVTQWJnZkdWb0FIUDBFSENGazlWSWtzbXc2d20tRDNENlFOSEpLMUIySlpHMzladnkweU4yTU9RN1dXMmY2cjNYZjBjNjJTVkU2VVJuNWZNUGc3ajFCQTF3Ti1fTXByTjhMdzhn?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFA2bWhhUzdOVzdIR05UOHFyN1JEWkpCV3hEanNFYU5VdW81V1gzZ0tvOFYxQ04xTUV3YVZXUG9SVWtKV2U5NXV4cHZpMVl2Vm9kTWVxY3N0eXduamhYSkdKVUtoRTlwdU1VdG03Mkxn?oc=5)
+
+---
+
+### [画像9 / 53＞「統合失調症患者に起きているかもしれない世界」とは？幻覚と妄想に苦しむ〝患者の部屋〟をイベントで再現](https://news.google.com/rss/articles/CBMibkFVX3lxTE9CNmhUX1Fwdm9MQnRqTHd5dmhIX2xKc2Z3eFhlY3daNThfX2V4ZXFYZG0xTlVPOFUza3pZbEExUG1PUzZLLXp4OHJGZFl0ajRudlFCUndQcWFBQ0ZXLW5vV3lvOUgyUkF0WDNuNFpn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 予測適応症「統合失調症 (schizophrenia)」（L5）</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9CNmhUX1Fwdm9MQnRqTHd5dmhIX2xKc2Z3eFhlY3daNThfX2V4ZXFYZG0xTlVPOFUza3pZbEExUG1PUzZLLXp4OHJGZFl0ajRudlFCUndQcWFBQ0ZXLW5vV3lvOUgyUkF0WDNuNFpn?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1zSDI0dWVZM1dINkFqU0hRMngyczdTdC1ROXptRXprMXM3TEYxVGZrSDFmYUdxN2VEcXQySVcwbksxQWx0OURNNWx0LXNNTGEwcXhnbjFxbFF0N1ZzMHVkaWpHb1NRNUdvWGpQdkF3?oc=5)
+
+---
+
+### [画像48 / 53＞「統合失調症患者に起きているかもしれない世界」とは？幻覚と妄想に苦しむ〝患者の部屋〟をイベントで再現](https://news.google.com/rss/articles/CBMibkFVX3lxTE1yMFhfamZYRjRGcnpZaUpNMGN1ckIxSlA1NDVPTy1EcURYS2hxZHJxWVUzbmhXOHdDc2tZOFlCNGNzYnNXckg3QVgyUWRPbktia2gzaVM0NVMwXzU3NXBpRHJ0RS12WWF6YUpmRjlR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 予測適応症「統合失調症 (schizophrenia)」（L5）</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1yMFhfamZYRjRGcnpZaUpNMGN1ckIxSlA1NDVPTy1EcURYS2hxZHJxWVUzbmhXOHdDc2tZOFlCNGNzYnNXckg3QVgyUWRPbktia2gzaVM0NVMwXzU3NXBpRHJ0RS12WWF6YUpmRjlR?oc=5)
+
+---
+
+### [週に一度歌うことでパーキンソン病患者の顔の柔軟性が改善される可能性、新しい研究が示唆](https://news.google.com/rss/articles/CBMiPEFVX3lxTE9kS1hDclRERExVNEZqS1VHVlk5Y1R0cmNkZmQzRHdOZ0UyTjdualBfRG1IbWJTbGZXd2VQRw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">パーキンソン病</span>
+
+<span class="news-basis">対応：「パーキンソン病」→ 既存の適応症</span>
+
+出典: [amass](https://news.google.com/rss/articles/CBMiPEFVX3lxTE9kS1hDclRERExVNEZqS1VHVlk5Y1R0cmNkZmQzRHdOZ0UyTjdualBfRG1IbWJTbGZXd2VQRw?oc=5)
+
+---
+
+### [画像52 / 55＞統合失調症の〝患者の部屋〟をイベントで再現！無気力、無関心ですさんだ生活を没入体験](https://news.google.com/rss/articles/CBMibkFVX3lxTE9kWVFuWkw5UjFkSDNqREZUU0V4R3BTbWdoWW9WNGhLTWhBaGZXYzRVMDVUc1RFeXZ3Y2VZYWZhZDBhUWtWYjFwdlphVlhyWElQTUNHaU42dERVdmpEMkkzMUZOSEJuQ2did0tWeWF3?oc=5)
+
+2026-12-15 <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 予測適応症「統合失調症 (schizophrenia)」（L5）</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9kWVFuWkw5UjFkSDNqREZUU0V4R3BTbWdoWW9WNGhLTWhBaGZXYzRVMDVUc1RFeXZ3Y2VZYWZhZDBhUWtWYjFwdlphVlhyWElQTUNHaU42dERVdmpEMkkzMUZOSEJuQ2did0tWeWF3?oc=5)
+
+---
+
+### [【岡山大学】大規模データを用いて統合失調症患者さんの肺がん治療の受療率を明らかに～特に](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xbl9OZzByUzFxcWRTTlhpMDZzdEljVFVMUVNHX3plNzUtWEpYbG5ZZzRCZW1MUzdGMlVxWHRVVWd2Qkw0eExyZHpWbmlMSmVQUV81SHdoSEFtSjFDUW8wMF82dzJfV3c?oc=5)
+
+2026-12-15 <span class="news-indication-tag">肺がん</span> <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 予測適応症「統合失調症 (schizophrenia)」（L5）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xbl9OZzByUzFxcWRTTlhpMDZzdEljVFVMUVNHX3plNzUtWEpYbG5ZZzRCZW1MUzdGMlVxWHRVVWd2Qkw0eExyZHpWbmlMSmVQUV81SHdoSEFtSjFDUW8wMF82dzJfV3c?oc=5)
+
+---
 
 ### [画像87 / 92＞統合失調症で60年以上入院している患者が初めて発した言葉に衝撃。「目も耳も体も家族も…私には何もない」／ナース漫画](https://news.google.com/rss/articles/CBMibkFVX3lxTE9sWHhGWE1YOU9qQU9jT29jdXJ5ZXM4d3plTzVzRFFKLVp6dGRMLTJIbFUzbGRoSVRlaGJMeVF5SzJhQnBUTEtGdHBFOW5KSjRXOUtoZGNncVVzd1NlT3BOX0hFVVpYb1hyQ3VpeGZB?oc=5)
 
@@ -48,16 +108,6 @@ last_modified_at: 2026-12-13
 
 ---
 
-### [画像19 / 32＞「統合失調症患者に起きているかもしれない世界」を追体験できる完全没入型イベントが、2024年10/12～14に東京タワーで開催](https://news.google.com/rss/articles/CBMibkFVX3lxTFA2bWhhUzdOVzdIR05UOHFyN1JEWkpCV3hEanNFYU5VdW81V1gzZ0tvOFYxQ04xTUV3YVZXUG9SVWtKV2U5NXV4cHZpMVl2Vm9kTWVxY3N0eXduamhYSkdKVUtoRTlwdU1VdG03Mkxn?oc=5)
-
-2026-12-13 <span class="news-indication-tag">統合失調症</span>
-
-<span class="news-basis">対応：「統合失調症」→ 予測適応症「統合失調症 (schizophrenia)」（L5）</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFA2bWhhUzdOVzdIR05UOHFyN1JEWkpCV3hEanNFYU5VdW81V1gzZ0tvOFYxQ04xTUV3YVZXUG9SVWtKV2U5NXV4cHZpMVl2Vm9kTWVxY3N0eXduamhYSkdKVUtoRTlwdU1VdG03Mkxn?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5GNzctRV9JSS1TWWVrV0gzOUFLZ09xSmJxUTlCY0NJNFAwWnB3RWo4QS1zV1ppWERjcTJfVHJyOVozNkVLRGx0MUM1dHk5T3BCVXRDakg3MkM3eWxtSG1WNUEzTUpHbjQwWXI1cm1n?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBpdlVTQWJnZkdWb0FIUDBFSENGazlWSWtzbXc2d20tRDNENlFOSEpLMUIySlpHMzladnkweU4yTU9RN1dXMmY2cjNYZjBjNjJTVkU2VVJuNWZNUGc3ajFCQTF3Ti1fTXByTjhMdzhn?oc=5)
-
----
-
 ### [画像34 / 53＞「統合失調症患者に起きているかもしれない世界」とは？幻覚と妄想に苦しむ〝患者の部屋〟をイベントで再現](https://news.google.com/rss/articles/CBMibkFVX3lxTE9LempzRVNNM2daQ3FkUWRWYXVYODcteWdqOUg4LTdnUWN2RWtlXzVSQnRMbWN0LVVRLW5IYWlSa1ZtNXRYaExRVWR3dGFVZDRQemdxdHlNTE9IR3JWdngySTJPZDNJVGZoMXhjUVNR?oc=5)
 
 2026-12-13 <span class="news-indication-tag">統合失調症</span>
@@ -65,16 +115,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「統合失調症」→ 予測適応症「統合失調症 (schizophrenia)」（L5）</span>
 
 出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9LempzRVNNM2daQ3FkUWRWYXVYODcteWdqOUg4LTdnUWN2RWtlXzVSQnRMbWN0LVVRLW5IYWlSa1ZtNXRYaExRVWR3dGFVZDRQemdxdHlNTE9IR3JWdngySTJPZDNJVGZoMXhjUVNR?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFAzLTdCUnpBcXhaWDJTeWtwNlpwMDVGUEtHQ1FaTFVuR2taRHg3VnZKZ3BkTldadUxGdGJub3NTS0NxemhMOEdNZ0lQV2QteVd4eXFpaTZEVTNseFRTY0lkVGVyanZOSXZsSUFYaXVn?oc=5)
-
----
-
-### [画像52 / 55＞統合失調症の〝患者の部屋〟をイベントで再現！無気力、無関心ですさんだ生活を没入体験](https://news.google.com/rss/articles/CBMibkFVX3lxTE9kWVFuWkw5UjFkSDNqREZUU0V4R3BTbWdoWW9WNGhLTWhBaGZXYzRVMDVUc1RFeXZ3Y2VZYWZhZDBhUWtWYjFwdlphVlhyWElQTUNHaU42dERVdmpEMkkzMUZOSEJuQ2did0tWeWF3?oc=5)
-
-2026-12-12 <span class="news-indication-tag">統合失調症</span>
-
-<span class="news-basis">対応：「統合失調症」→ 予測適応症「統合失調症 (schizophrenia)」（L5）</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9kWVFuWkw5UjFkSDNqREZUU0V4R3BTbWdoWW9WNGhLTWhBaGZXYzRVMDVUc1RFeXZ3Y2VZYWZhZDBhUWtWYjFwdlphVlhyWElQTUNHaU42dERVdmpEMkkzMUZOSEJuQ2did0tWeWF3?oc=5)
 
 ---
 
@@ -158,16 +198,6 @@ last_modified_at: 2026-12-13
 
 ---
 
-### [画像39 / 53＞「統合失調症患者に起きているかもしれない世界」とは？幻覚と妄想に苦しむ〝患者の部屋〟をイベントで再現](https://news.google.com/rss/articles/CBMibkFVX3lxTE1zSDI0dWVZM1dINkFqU0hRMngyczdTdC1ROXptRXprMXM3TEYxVGZrSDFmYUdxN2VEcXQySVcwbksxQWx0OURNNWx0LXNNTGEwcXhnbjFxbFF0N1ZzMHVkaWpHb1NRNUdvWGpQdkF3?oc=5)
-
-2026-12-08 <span class="news-indication-tag">統合失調症</span>
-
-<span class="news-basis">対応：「統合失調症」→ 予測適応症「統合失調症 (schizophrenia)」（L5）</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1zSDI0dWVZM1dINkFqU0hRMngyczdTdC1ROXptRXprMXM3TEYxVGZrSDFmYUdxN2VEcXQySVcwbksxQWx0OURNNWx0LXNNTGEwcXhnbjFxbFF0N1ZzMHVkaWpHb1NRNUdvWGpQdkF3?oc=5)
-
----
-
 ### [Thought Leaders総説：髄液中のエネルギー代謝酵素と投与2週時点の治療反応を組み合わせ、治療抵抗性統合失調症の早期把握をめざす](https://news.google.com/rss/articles/CBMidEFVX3lxTE9XNjlfeUkzMDA2eElnbnZqN3hldnc3UlpmV09BbWxKZGROTlVnT3JqTWlYQjFZaFRpRWNuZndpVl9na0o1NWxTZFNQamdtYXNBaWR2QkxzZEtmVnFlMkM5NFpqVHpnRzNDVlZOOFp6Y0ZBNGVV?oc=5)
 
 2026-12-08 <span class="news-indication-tag">統合失調症</span>
@@ -205,56 +235,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「統合失調症」→ 予測適応症「統合失調症 (schizophrenia)」（L5）</span>
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/4c9ba7b329f7a4844240ae4a03d51d28bc9bf953?source=rss)
-
----
-
-### [生活習慣と健康・慢性疾患をつなぐ腸内細菌の「対照的な2つの媒介軸」を発見 ― 日本人約6,800人の大規模解析から「腸活」のエビデンスを提示 ｜関連資料・リリース](https://news.google.com/rss/articles/CBMic0FVX3lxTFBtQnZTTWRFc3pWVWJxb3FJdWE0WDhTSVJjM01CaW1TR3FkYjdIWDlmdTlIejBpdmRLWG1fcDVuaU92QVE1VWx2dXBwSXUyc29RMFZhcXhOVEQtWWlPY3JCQ1VBS3JCRGhDT1NLYTUxN1M5RHc?oc=5)
-
-2026-11-19 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">パーキンソン病</span>
-
-<span class="news-basis">対応：「パーキンソン病」→ 既存の適応症</span>
-
-出典: [保健指導リソースガイド](https://news.google.com/rss/articles/CBMic0FVX3lxTFBtQnZTTWRFc3pWVWJxb3FJdWE0WDhTSVJjM01CaW1TR3FkYjdIWDlmdTlIejBpdmRLWG1fcDVuaU92QVE1VWx2dXBwSXUyc29RMFZhcXhOVEQtWWlPY3JCQ1VBS3JCRGhDT1NLYTUxN1M5RHc?oc=5)
-
----
-
-### [ネアンデルタール人から受け継いだ遺伝子が現代人の脳や統合失調症リスクに影響している可能性](https://news.google.com/rss/articles/CBMihwFBVV95cUxPaVQ0dWJCUDVFUVh1bmhXZ1VqVlg4T1psbExTYjFnbnpmeGtNVEZ1YUxPblExSmV5U0pqWVd1NkJnXzF5TDJyNTZ6dkllU09MRjc4UVROUmxLMzJkUDNvUlRXZHBCaEN2V3BuSUdQakZMQzJVNWJtOU5QT0Q0b252dXI4TFZHUms?oc=5)
-
-2026-11-17 <span class="news-indication-tag">統合失調症</span>
-
-<span class="news-basis">対応：「統合失調症」→ 予測適応症「統合失調症 (schizophrenia)」（L5）</span>
-
-出典: [GIGAZINE](https://news.google.com/rss/articles/CBMihwFBVV95cUxPaVQ0dWJCUDVFUVh1bmhXZ1VqVlg4T1psbExTYjFnbnpmeGtNVEZ1YUxPblExSmV5U0pqWVd1NkJnXzF5TDJyNTZ6dkllU09MRjc4UVROUmxLMzJkUDNvUlRXZHBCaEN2V3BuSUdQakZMQzJVNWJtOU5QT0Q0b252dXI4TFZHUms?oc=5)
-
----
-
-### [ネアンデルタール人から受け継いだ遺伝子が現代人の脳や統合失調症リスクに影響している可能性 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5HYkg3LXVWLUR0VVQ0UTlmdjVtb0pHakpwLTJVWE1XcEdyN3hwYzZDc19PR2dJZGFtZGs5dFNZbHJmQTdOSG5veHFPZXZBa29QUVRkWlVSWTIxT01kMlZPamNQd2xyWVYwX0pxS0ln?oc=5)
-
-2026-11-17 <span class="news-indication-tag">統合失調症</span>
-
-<span class="news-basis">対応：「統合失調症」→ 予測適応症「統合失調症 (schizophrenia)」（L5）</span>
-
-出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5HYkg3LXVWLUR0VVQ0UTlmdjVtb0pHakpwLTJVWE1XcEdyN3hwYzZDc19PR2dJZGFtZGs5dFNZbHJmQTdOSG5veHFPZXZBa29QUVRkWlVSWTIxT01kMlZPamNQd2xyWVYwX0pxS0ln?oc=5)
-
----
-
-### [ネアンデルタール由来変異が後頭葉縮小と統合失調症リスク低下示す](https://news.google.com/rss/articles/CBMigAFBVV95cUxOLWdUcUhUS29ZcE1TSnFFS2MtTUgtVFFWN1VUSEJvS3BKcjVneXpXc2FKMVBrY2lNY2IzNkJqaG0yb0hHcWtKZGxnWUszLWxRZi1NcWVIUkJyNmpuT21YcGthUXppcnNZODNuamlmbFhuNGVlZ3lRWnF1QlN2czNJetIBlAFBVV95cUxPQUU3TDlMUXB3OXZiZXlpZTN1QVFyR3Z4NE9qQWNPa3BYQ0V1Z0E3SWo2OXo2RkRxdWhuVkxOWDR6Rk01OW9FYjl6TjRMQmlpX0lmYzlzSFNVc29CM2g0TTlPQlpvSnpLa0Y3bXJrMmZUTEVqdkVjQmNSX0htOHBha0FtWkZmaURxX0dPalBJRDRPaVNr?oc=5)
-
-2026-11-16 <span class="news-indication-tag">統合失調症</span>
-
-<span class="news-basis">対応：「統合失調症」→ 予測適応症「統合失調症 (schizophrenia)」（L5）</span>
-
-出典: [Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxOLWdUcUhUS29ZcE1TSnFFS2MtTUgtVFFWN1VUSEJvS3BKcjVneXpXc2FKMVBrY2lNY2IzNkJqaG0yb0hHcWtKZGxnWUszLWxRZi1NcWVIUkJyNmpuT21YcGthUXppcnNZODNuamlmbFhuNGVlZ3lRWnF1QlN2czNJetIBlAFBVV95cUxPQUU3TDlMUXB3OXZiZXlpZTN1QVFyR3Z4NE9qQWNPa3BYQ0V1Z0E3SWo2OXo2RkRxdWhuVkxOWDR6Rk01OW9FYjl6TjRMQmlpX0lmYzlzSFNVc29CM2g0TTlPQlpvSnpLa0Y3bXJrMmZUTEVqdkVjQmNSX0htOHBha0FtWkZmaURxX0dPalBJRDRPaVNr?oc=5)
-
----
-
-### [ネアンデルタール人の遺伝子、現生人類の脳後頭葉を縮小・統合失調症リスクを10%低下させる - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE5lTV90ejd1N1Vkb3V2RUsxTGFLT21hQk1BT29GVk1Va1RMLVYtOGRGRnNObVprVlpqLU82NEhEdVpHZUJkYUJxNHpLTDdkUHJHd0F6dWdWZEhpcDFmYWFPRmxxNGs4N3FQeFlVUVpQamtSQjJp?oc=5)
-
-2026-11-16 <span class="news-indication-tag">統合失調症</span>
-
-<span class="news-basis">対応：「統合失調症」→ 予測適応症「統合失調症 (schizophrenia)」（L5）</span>
-
-出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE5lTV90ejd1N1Vkb3V2RUsxTGFLT21hQk1BT29GVk1Va1RMLVYtOGRGRnNObVprVlpqLU82NEhEdVpHZUJkYUJxNHpLTDdkUHJHd0F6dWdWZEhpcDFmYWFPRmxxNGs4N3FQeFlVUVpQamtSQjJp?oc=5)
 
 ---
 

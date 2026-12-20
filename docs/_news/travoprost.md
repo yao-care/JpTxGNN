@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Travoprost に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/travoprost/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # Travoprost 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Travoprost に関するニュースは？">
-<strong>Travoprost</strong> には現在 <strong>26 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Travoprost</strong> には現在 <strong>34 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,87 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（26 件）
+## 関連ニュース（34 件）
+
+### [心血管疾患治療における進歩に関する科学会議。](https://news.google.com/rss/articles/CBMihgFBVV95cUxQbDNPLVlCcDVCZjFmclZrNkpWUk1BNjNXS1pBRmNmbTRNQzEzZkgyazlHazZjZWdZYkg0T0ZiekNEZ0JpbUc2NGk2TVpHRk41WHRDWVNvQ2Z2UlAtUnBzazhEcktsU05EZmZDcHRhaDRJRURJSkVwLW96QWJtWVQzV2labnNkdw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">血管疾患</span>
+
+<span class="news-basis">対応：「血管疾患」→ 予測適応症「血管疾患 (vascular disease)」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxQbDNPLVlCcDVCZjFmclZrNkpWUk1BNjNXS1pBRmNmbTRNQzEzZkgyazlHazZjZWdZYkg0T0ZiekNEZ0JpbUc2NGk2TVpHRk41WHRDWVNvQ2Z2UlAtUnBzazhEcktsU05EZmZDcHRhaDRJRURJSkVwLW96QWJtWVQzV2labnNkdw?oc=5)
+
+---
+
+### [野菜やナッツをよく食べる人は緑内障が少ない？ - 大紀元 エポックタイムズ](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sUWRpdXRMdVZvY283NXA2NXprNnZ0dFBSTGpxbWRWV0xSenFXbFVidzZkVGlLblJkbk0xVVpWU1NzdGFIZFFBazZvd0VKR1hfTTRIaUU4UUhrc2p6Q0HSAV5BVV95cUxPbFFkaXV0THVWb2NvNzVwNjV6azZ2dHRQUkxqcW1kVldMUnpxV2xVYnc2ZFRpS25SZG5NMVVaVlNTc3RhSGRRQWs2b3dFSkdYX000SGlFOFFIa3NqekNB?oc=5)
+
+2026-12-17 <span class="news-indication-tag">緑内障</span>
+
+<span class="news-basis">対応：「緑内障」→ 既存の適応症</span>
+
+出典: [大紀元 エポックタイムズ](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sUWRpdXRMdVZvY283NXA2NXprNnZ0dFBSTGpxbWRWV0xSenFXbFVidzZkVGlLblJkbk0xVVpWU1NzdGFIZFFBazZvd0VKR1hfTTRIaUU4UUhrc2p6Q0HSAV5BVV95cUxPbFFkaXV0THVWb2NvNzVwNjV6azZ2dHRQUkxqcW1kVldMUnpxV2xVYnc2ZFRpS25SZG5NMVVaVlNTc3RhSGRRQWs2b3dFSkdYX000SGlFOFFIa3NqekNB?oc=5)
+
+---
+
+### [ものもらいで受診して「緑内障」が見つかることも？ 目の気になる症状は早めに眼科へ](https://news.google.com/rss/articles/CBMiX0FVX3lxTE42eFJUR2pDTFpyZ1hUREs2Vk0xQ2g1MkJOZzg4N0ZoR3hXdWgxQ0xGeXFOM1pXMXA3N2dNZzBBem0tRFZJT20wOWlTbDN1OEhIZHZNalMwY0VCOHpYZWtZ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">緑内障</span>
+
+<span class="news-basis">対応：「緑内障」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE42eFJUR2pDTFpyZ1hUREs2Vk0xQ2g1MkJOZzg4N0ZoR3hXdWgxQ0xGeXFOM1pXMXA3N2dNZzBBem0tRFZJT20wOWlTbDN1OEhIZHZNalMwY0VCOHpYZWtZ?oc=5)
+
+---
+
+### [約2,200人に対し、無料の心血管疾患検診と相談が提供された。](https://news.google.com/rss/articles/CBMikwFBVV95cUxQM2k4Ni1VZHB1YndyUnBtQkFlM1hEaFN3SzNqN20yWXc1RGJzSDdGSG1abUZxaDM1bUJ1WVR0b2hhS3R5dE1NbmY2N1B5Mms5MmhpZVpZQ0Uzb1A3WWd4dXh4Tl9rTFFUMDUwRmRzZXZHTGR4THp0bzFKSkFpb29ZVmoxcEkzLVhqNHJMT0luM1U0MjQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">血管疾患</span>
+
+<span class="news-basis">対応：「血管疾患」→ 予測適応症「血管疾患 (vascular disease)」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQM2k4Ni1VZHB1YndyUnBtQkFlM1hEaFN3SzNqN20yWXc1RGJzSDdGSG1abUZxaDM1bUJ1WVR0b2hhS3R5dE1NbmY2N1B5Mms5MmhpZVpZQ0Uzb1A3WWd4dXh4Tl9rTFFUMDUwRmRzZXZHTGR4THp0bzFKSkFpb29ZVmoxcEkzLVhqNHJMT0luM1U0MjQ?oc=5)
+
+---
+
+### [心血管疾患予防に関する新たなガイドラインから得られる5つの重要なポイント。](https://news.google.com/rss/articles/CBMilgFBVV95cUxPdjFpZi1tbzQ3T2VHdlFhNlVIR0FkTnNHZlVmUDEwXzI4N2ZjbGtXOGJ2Nlg5RnhYd2lnOEV1SG5tOFkwbDcyWXcyY2JrRG8zTFphcFAtU0NBRG0wRHFyc0FRTkF5SkRoVk04QnNDelRqdW1rYkVTeDBBc0dVaXltcGg2cTZYM3NtVF9QU2Nmc2V6ZmU5bVE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">血管疾患</span>
+
+<span class="news-basis">対応：「血管疾患」→ 予測適応症「血管疾患 (vascular disease)」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxPdjFpZi1tbzQ3T2VHdlFhNlVIR0FkTnNHZlVmUDEwXzI4N2ZjbGtXOGJ2Nlg5RnhYd2lnOEV1SG5tOFkwbDcyWXcyY2JrRG8zTFphcFAtU0NBRG0wRHFyc0FRTkF5SkRoVk04QnNDelRqdW1rYkVTeDBBc0dVaXltcGg2cTZYM3NtVF9QU2Nmc2V6ZmU5bVE?oc=5)
+
+---
+
+### [緑内障患者の運転事故、視野障害と水平方向の視線の広がりが独立して関連…筑波大など調査](https://news.google.com/rss/articles/CBMiX0FVX3lxTE05aHFsSjBTVVlYUzBkX3dnU2huYlN2S3djcDFMMzBiQW1hT0drM3hRT3puLTFXSGlZRndUZEYtVDdZUDVuQmdDRzJ1Q1dtdXl1Vl9hVi1ockFZNjdIblZr?oc=5)
+
+2026-12-16 <span class="news-indication-tag">緑内障</span>
+
+<span class="news-basis">対応：「緑内障」→ 既存の適応症</span>
+
+出典: [レスポンス（Response.jp）](https://news.google.com/rss/articles/CBMiX0FVX3lxTE05aHFsSjBTVVlYUzBkX3dnU2huYlN2S3djcDFMMzBiQW1hT0drM3hRT3puLTFXSGlZRndUZEYtVDdZUDVuQmdDRzJ1Q1dtdXl1Vl9hVi1ockFZNjdIblZr?oc=5) · [レスポンス（Response.jp）](https://news.google.com/rss/articles/CBMickFVX3lxTE5iaFI5VFJ5eFdBc0xTZHRfQUMzV3BITUJad2J6OWo5X2VGV09oSVdFSHE0ZVgteWVDd2RaZTFIV2ljOEVwNDRkWEJUREF6eGI5ak1LVERiT1U3b2FvRjBNYkQ0RWZlX2ZLVTQyYjEyRWxpUQ?oc=5) · [レスポンス（Response.jp）](https://news.google.com/rss/articles/CBMijwFBVV95cUxPWTFxVWtTbU1GdGU5a3BwMnNMUHg2ZlROQ3NyTUxSMEkzcVhtU3FKM21RVFUyV0VvYVlNaWkwWDV2cVE1alpyc0ZtTy1qZkpLaVRhQXZzNm83QnUtN0dIREdjRmZtOWsxRUNIUVQxaGVQSllBcHZ0eENxYi1Sc1VyM3FaVTN0c3ZRZ3FaM3lvMA?oc=5)
+
+---
+
+### [レポートオーシャン株式会社プレスリリース : 心血管系薬剤市場、2035年に2432億5000万米ドル到達へ、CAGR 3.55％で拡大する心血管疾患治療薬の需要と次世代医薬品開発の展望](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qRlNqcExjeUNRcHhGX3dIVzBpVjFMM1JTR0lSVENPcXM2c1lEaDVOek5oNWJVSXhGQ0d1Ql9UTHN0ZUpJM01US0xUNm1VM1lBYTlB?oc=5)
+
+2026-12-15 <span class="news-indication-tag">血管疾患</span>
+
+<span class="news-basis">対応：「血管疾患」→ 予測適応症「血管疾患 (vascular disease)」（L5）</span>
+
+出典: [ドリームニュース](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qRlNqcExjeUNRcHhGX3dIVzBpVjFMM1JTR0lSVENPcXM2c1lEaDVOek5oNWJVSXhGQ0d1Ql9UTHN0ZUpJM01US0xUNm1VM1lBYTlB?oc=5)
+
+---
+
+### [緑内障で通院が続く70歳以上、外来の年間上限は21万6000円。高額療養費はどこで効く？70〜74歳は医療費が年108万円を超えたとき（LIMO）](https://news.google.com/rss/articles/CBMif0FVX3lxTE0yeDhnQk1HX3d3ZU9wS1hVLWdXTVBiRkJhRks4QVEtdEVUUDNIMkMtMGRKcUZtWkZZU2k5dGRTYXpVc2Ruck92cW1KMUZkZG56YVVwcVotT0Jnd3lPaVpuczlJamRmRGxDQTEzR1ZHWjJVRXY0eThzbG1EWjZGUmM?oc=5)
+
+2026-12-14 <span class="news-indication-tag">緑内障</span>
+
+<span class="news-basis">対応：「緑内障」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE0yeDhnQk1HX3d3ZU9wS1hVLWdXTVBiRkJhRks4QVEtdEVUUDNIMkMtMGRKcUZtWkZZU2k5dGRTYXpVc2Ruck92cW1KMUZkZG56YVVwcVotT0Jnd3lPaVpuczlJamRmRGxDQTEzR1ZHWjJVRXY0eThzbG1EWjZGUmM?oc=5)
+
+---
 
 ### [Vắc xin phòng bệnh zona có giúp giảm nguy cơ nhồi máu cơ tim, đột quỵ?](https://news.google.com/rss/articles/CBMimgFBVV95cUxOR01USG0tQXBHU3d4a2FOVFRYcVlBYXB0X3VKc0tZZkNkY2trellyNUx3OFdudzh4a25LN0Fsc2Y0Q29LTjI0Mi1UVTJoTng0TzkwVThDTGF3aU5oTlIzc1NpN3VEM2pQNDdWbHFiRVVuNWM4NWRyTDZMQ3dQRDZYYkNHSktiN0lOQjRZYUZnRnByQWVCbXM3eVhn?oc=5)
 
@@ -100,17 +180,7 @@ last_modified_at: 2026-12-13
 
 <span class="news-basis">対応：「緑内障」→ 既存の適応症</span>
 
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SRU1nYzFBZWV4WlNPb0QxaENBVWY0MDhJeEY3WFVvQlg0djhtXzNmNURHZ0tfeHB5UTBORHZLbmhWMi1jdTJsRzUwU2pTUHBrM2FUT2JJOTRCZHNQUHc?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE95aTRJWDZQX1h3cEJIdFcxTGN1aVFMbE1UTEx0SDByS2Q4ZUhnVDNrb1JZMG1MUkctN1Z3TGhmaUJtM2hHYnlaTkdGQXVVajNpQ0tjdWtUTEVWaFRETFdyLTF4ZXNPVVoxbXZGT3Z0QnFoS3VhajJUMDJ2TkE?oc=5)
-
----
-
-### [緑内障で通院が続く70歳以上、外来の年間上限は21万6000円。高額療養費はどこで効く？70〜74歳は医療費が年108万円を超えたとき（LIMO）](https://news.google.com/rss/articles/CBMif0FVX3lxTE0yeDhnQk1HX3d3ZU9wS1hVLWdXTVBiRkJhRks4QVEtdEVUUDNIMkMtMGRKcUZtWkZZU2k5dGRTYXpVc2Ruck92cW1KMUZkZG56YVVwcVotT0Jnd3lPaVpuczlJamRmRGxDQTEzR1ZHWjJVRXY0eThzbG1EWjZGUmM?oc=5)
-
-2026-12-10 <span class="news-indication-tag">緑内障</span>
-
-<span class="news-basis">対応：「緑内障」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE0yeDhnQk1HX3d3ZU9wS1hVLWdXTVBiRkJhRks4QVEtdEVUUDNIMkMtMGRKcUZtWkZZU2k5dGRTYXpVc2Ruck92cW1KMUZkZG56YVVwcVotT0Jnd3lPaVpuczlJamRmRGxDQTEzR1ZHWjJVRXY0eThzbG1EWjZGUmM?oc=5)
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SRU1nYzFBZWV4WlNPb0QxaENBVWY0MDhJeEY3WFVvQlg0djhtXzNmNURHZ0tfeHB5UTBORHZLbmhWMi1jdTJsRzUwU2pTUHBrM2FUT2JJOTRCZHNQUHc?oc=5)
 
 ---
 
@@ -151,6 +221,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「血管疾患」→ 予測適応症「血管疾患 (vascular disease)」（L5）</span>
 
 出典: [福井新聞社](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Xb1UxNDhYT3AwWHNBeUVRN2R1V3hManY0NnROSEptUzJIYmN0Ykh5Zi05dWF4ZFc4Q2gwcktHaTF4MGJ3WlBTRV9HRl9zWGd3bVpUZExnbVR5Q0tadGc?oc=5)
+
+---
+
+### [心血管系薬剤市場は2035年に2,432億5,000万米ドルへ拡大、CAGR 3.55％で進む心血管疾患の増加・高齢化社会に対応した革新的治療薬の需要拡大](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5LSGJPR04zODZCT2RRNXVYUHN4X2YwUTdwaFcwU3VDZTZMajQtTlpKdVhxNVpMa0toMGRZdklkb0VZWmVWLVVjcHVXeGxjbGM?oc=5)
+
+2026-12-08 <span class="news-indication-tag">血管疾患</span>
+
+<span class="news-basis">対応：「血管疾患」→ 予測適応症「血管疾患 (vascular disease)」（L5）</span>
+
+出典: [Newscast.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5LSGJPR04zODZCT2RRNXVYUHN4X2YwUTdwaFcwU3VDZTZMajQtTlpKdVhxNVpMa0toMGRZdklkb0VZWmVWLVVjcHVXeGxjbGM?oc=5)
 
 ---
 

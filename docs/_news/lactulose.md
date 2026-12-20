@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ラグノスＮＦ経口ゼリー分包１２ｇ　５４．１６７％ に関する健康ニュース。予測適応症 8 件。"
 permalink: /news/lactulose/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # ラグノスＮＦ経口ゼリー分包１２ｇ　５４．１６７％ 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="ラグノスＮＦ経口ゼリー分包１２ｇ　５４．１６７％ に関するニュースは？">
-<strong>ラグノスＮＦ経口ゼリー分包１２ｇ　５４．１６７％</strong> には現在 <strong>3 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
+<strong>ラグノスＮＦ経口ゼリー分包１２ｇ　５４．１６７％</strong> には現在 <strong>5 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（3 件）
+## 関連ニュース（5 件）
+
+### [同大学で行われた内視鏡による腎結石除去手術2件がテレビで生中継された。](https://news.google.com/rss/articles/CBMimgFBVV95cUxOYi0zd2FqRGkzMk1DR3lqQzRBOE5EaGl4NmR4d1A0QlVDdlZramN4T2V6UUU2aG1zanhQdVlxZV9ZVXFERnVRRXY1dmF3TlNyazJoa1VidmhKazlSdHBwcWpET191RF8wM0tNUDh1MDF4ODE4cVZndThUUVU0bHJwbHJRaXpQSTd4Q1QtaVFNQV95WTBkbU5VQWFn?oc=5)
+
+2026-12-14 <span class="news-indication-tag">肝臓がん</span> <span class="news-indication-tag">腎結石</span>
+
+<span class="news-basis">対応：「腎結石」→ 予測適応症「nephrolithiasis」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOYi0zd2FqRGkzMk1DR3lqQzRBOE5EaGl4NmR4d1A0QlVDdlZramN4T2V6UUU2aG1zanhQdVlxZV9ZVXFERnVRRXY1dmF3TlNyazJoa1VidmhKazlSdHBwcWpET191RF8wM0tNUDh1MDF4ODE4cVZndThUUVU0bHJwbHJRaXpQSTd4Q1QtaVFNQV95WTBkbU5VQWFn?oc=5)
+
+---
 
 ### [国際科学会議「2026年における消化器・肝胆道疾患の最新情報」](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdlJXbWk1dmhDODBtcm5uVkRjSmNyOHNKRVJ3dl9udG1CWlhaYzFIUERJX3lZM1YtN1FoalprZHZUUUx3a2ktQU5NZjN1dW9MMkxFMUNvNVp3R29RZGZxcnZXbF9maU1KcUNHM3JLbk5yX0M2QWoxWFYybUY1QWU3eVVILXhrcnlTWk9KVE5ISDExeXM?oc=5)
 
@@ -49,6 +59,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「胆道疾患」→ 予測適応症「biliary tract disease」（L5）</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdlJXbWk1dmhDODBtcm5uVkRjSmNyOHNKRVJ3dl9udG1CWlhaYzFIUERJX3lZM1YtN1FoalprZHZUUUx3a2ktQU5NZjN1dW9MMkxFMUNvNVp3R29RZGZxcnZXbF9maU1KcUNHM3JLbk5yX0M2QWoxWFYybUY1QWU3eVVILXhrcnlTWk9KVE5ISDExeXM?oc=5)
+
+---
+
+### [腎結石、6mm以下も除去で再発抑制に有効か／NEJM｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PaFlWejhCenJMNDByMEU1OXBBcEpfTFFuaWI2SndENFB1ZG16Y29RNFBrT2N0NVFCcHVQMkdibDdjT0FLZ2FVZTJmUkpVc2tEd0F5WTZ2OEdsTWd0UlNB?oc=5)
+
+2026-12-09 <span class="news-indication-tag">腎結石</span>
+
+<span class="news-basis">対応：「腎結石」→ 予測適応症「nephrolithiasis」（L5）</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PaFlWejhCenJMNDByMEU1OXBBcEpfTFFuaWI2SndENFB1ZG16Y29RNFBrT2N0NVFCcHVQMkdibDdjT0FLZ2FVZTJmUkpVc2tEd0F5WTZ2OEdsTWd0UlNB?oc=5)
 
 ---
 

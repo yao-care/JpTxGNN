@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "肝がん (liver sarcoma) 関連ニュース"
+title: "肝臓がん (liver sarcoma) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "肝がん (liver sarcoma) に関する健康ニュース。ニュース 16 件、関連医薬品 1 件。"
+description: "肝臓がん (liver sarcoma) に関する健康ニュース。ニュース 23 件、関連医薬品 1 件。"
 permalink: /news/liver-sarcoma/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
-# 肝がん (liver sarcoma) 関連ニュース
+# 肝臓がん (liver sarcoma) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="肝がん (liver sarcoma) に関するニュースは？">
-<strong>肝がん (liver sarcoma)</strong> には現在 <strong>16 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<p class="key-answer" data-question="肝臓がん (liver sarcoma) に関するニュースは？">
+<strong>肝臓がん (liver sarcoma)</strong> には現在 <strong>23 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「肝がん」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「肝臓がん」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -30,21 +30,77 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 関連ニュース（16 件）
+## 関連ニュース（23 件）
+
+### [肝臓がんは肝硬変がなくても発症する可能性があります。B型肝炎ウイルスに感染している場合は、決して油断しないでください。](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZjAxOXhzOU9iT0xuSmd1enFHSjhRMi1zNlphUVUxYjdfRGN0N194bzdaZndQYUhvR2ktMEQ4N1FWVXVxMGdYcUVkMUNBcVNPb2VEWGcyX1BWc0R5eDExYS1mVmptSVcxT0ZSVzA2S09rcXRPNFcyU2t5TXJNck5qY29UbzludjdVMUMtaU5ySHJ3ZWN4WXZSSzgweTNuLVE?oc=5)
+
+2026-12-18
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZjAxOXhzOU9iT0xuSmd1enFHSjhRMi1zNlphUVUxYjdfRGN0N194bzdaZndQYUhvR2ktMEQ4N1FWVXVxMGdYcUVkMUNBcVNPb2VEWGcyX1BWc0R5eDExYS1mVmptSVcxT0ZSVzA2S09rcXRPNFcyU2t5TXJNck5qY29UbzludjdVMUMtaU5ySHJ3ZWN4WXZSSzgweTNuLVE?oc=5)
+
+---
+
+### [CoBiA｜FGF21を介した細胞競合が肝細胞がんの形成を抑制する - 医学情報・医療情報 UMIN](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FSTNyc3hmMVZWeWFfQmxsZEF6WF9fOHB0Z3hIODJYeldTZTZoVXk2VGM2eGYxQ2tLS2lRWmdJVUpXUy1JcFczdzFOb2piNXNSRW9KVnh2MXh3RkV6REpxOGh3?oc=5)
+
+2026-12-17
+
+出典: [医学情報・医療情報 UMIN](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FSTNyc3hmMVZWeWFfQmxsZEF6WF9fOHB0Z3hIODJYeldTZTZoVXk2VGM2eGYxQ2tLS2lRWmdJVUpXUy1JcFczdzFOb2piNXNSRW9KVnh2MXh3RkV6REpxOGh3?oc=5)
+
+---
+
+### [「免疫療法」に「化学療法」をプラス 肝臓がん抑制効果高まる 新たな治療の選択肢期待 岡山大の研究グループ臨床試験で確認](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16ZXFFbHB6Wk1lZlRlYnFaMl9Qb1I3bDVUUWs1cVJIdndFTTVRWXVsd1JPQjhNdlA1Q1VPeF9aQWZhQTcyUk52dnRRMDA2dEVJRmt6a3ZGVzZGSjQzUDNmeGFDWDAyakU?oc=5)
+
+2026-12-14
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16ZXFFbHB6Wk1lZlRlYnFaMl9Qb1I3bDVUUWs1cVJIdndFTTVRWXVsd1JPQjhNdlA1Q1VPeF9aQWZhQTcyUk52dnRRMDA2dEVJRmt6a3ZGVzZGSjQzUDNmeGFDWDAyakU?oc=5)
+
+---
+
+### [同大学で行われた内視鏡による腎結石除去手術2件がテレビで生中継された。](https://news.google.com/rss/articles/CBMimgFBVV95cUxOYi0zd2FqRGkzMk1DR3lqQzRBOE5EaGl4NmR4d1A0QlVDdlZramN4T2V6UUU2aG1zanhQdVlxZV9ZVXFERnVRRXY1dmF3TlNyazJoa1VidmhKazlSdHBwcWpET191RF8wM0tNUDh1MDF4ODE4cVZndThUUVU0bHJwbHJRaXpQSTd4Q1QtaVFNQV95WTBkbU5VQWFn?oc=5)
+
+2026-12-14
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOYi0zd2FqRGkzMk1DR3lqQzRBOE5EaGl4NmR4d1A0QlVDdlZramN4T2V6UUU2aG1zanhQdVlxZV9ZVXFERnVRRXY1dmF3TlNyazJoa1VidmhKazlSdHBwcWpET191RF8wM0tNUDh1MDF4ODE4cVZndThUUVU0bHJwbHJRaXpQSTd4Q1QtaVFNQV95WTBkbU5VQWFn?oc=5)
+
+---
+
+### [ウイルス性肝炎および肝臓がんの診断と治療における進歩に関する最新情報。](https://news.google.com/rss/articles/CBMingFBVV95cUxNRTJuTXlnTms0ZzZSYk5ocE9sUHJqZXR3VHBYRkZzZHlxbXRIek96ajUwNENheXpSZDhMbk9XMWxQM1JEOEhxS1JicW1iZk5fM2NsUjY0OVk0Skt3REhRMFh6NlNIWUlxV2lhVkp0dzYxSHF5STJOMlZtNmVOc1NhT1E1SnNoS1NNSmZ3MXJzOXV3MEhUaFgyb1Mydk5Idw?oc=5)
+
+2026-12-14
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNRTJuTXlnTms0ZzZSYk5ocE9sUHJqZXR3VHBYRkZzZHlxbXRIek96ajUwNENheXpSZDhMbk9XMWxQM1JEOEhxS1JicW1iZk5fM2NsUjY0OVk0Skt3REhRMFh6NlNIWUlxV2lhVkp0dzYxSHF5STJOMlZtNmVOc1NhT1E1SnNoS1NNSmZ3MXJzOXV3MEhUaFgyb1Mydk5Idw?oc=5)
+
+---
+
+### [毎日3〜4杯のコーヒーで肝硬変・肝がんリスク低下 35万人研究が明らかに - VOCO News](https://news.google.com/rss/articles/CBMie0FVX3lxTE1uOVFvVEV1RnZ1UHdyZzVMUUNGTUFqRWQwQWNwSmxTdkxNa0RhQTNuQnVVcFZKYXpOaDVud2xqazlHOXpqd2kyY21pLUFwQnl0dUlRWXJrb0JxUU4zVVRUOExqUnUyZktVMW9LOXJKN3hmZmJzTDZBR0hCVQ?oc=5)
+
+2026-12-13
+
+出典: [VOCO News](https://news.google.com/rss/articles/CBMie0FVX3lxTE1uOVFvVEV1RnZ1UHdyZzVMUUNGTUFqRWQwQWNwSmxTdkxNa0RhQTNuQnVVcFZKYXpOaDVud2xqazlHOXpqd2kyY21pLUFwQnl0dUlRWXJrb0JxUU4zVVRUOExqUnUyZktVMW9LOXJKN3hmZmJzTDZBR0hCVQ?oc=5)
+
+---
+
+### [肝臓がんの主な原因について、医師たちは警告サインを指摘している。](https://news.google.com/rss/articles/CBMilwFBVV95cUxPNFZ0aUtjSHZRRVdnUFM5S1lNVzJWcHlycWh1NUJveFJTcUZTRkctZkpzc3RyRWJIbWdvdlRuTzhYR29FNm9SNVFTRjhfNUJwMmpkOVgyeGhiR0tjMGxKS0puMXd6eW1GX3lDSV8xRXdnaFFJaFdVNk44TGgtZjdGLTdSdWU1SXp4eFNYOEFsUTgyN0xBVi04?oc=5)
+
+2026-12-13
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPNFZ0aUtjSHZRRVdnUFM5S1lNVzJWcHlycWh1NUJveFJTcUZTRkctZkpzc3RyRWJIbWdvdlRuTzhYR29FNm9SNVFTRjhfNUJwMmpkOVgyeGhiR0tjMGxKS0puMXd6eW1GX3lDSV8xRXdnaFFJaFdVNk44TGgtZjdGLTdSdWU1SXp4eFNYOEFsUTgyN0xBVi04?oc=5)
+
+---
+
+### [肝がん、乳がんが多い都道府県は？「がんの県民性」を知る｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Ea3d1VDlKNTgwODlqWlhRb3Rvcm9OcWVGdWVXWk4tdWpCTTBkNTJIQldzbnBoWDZ3UlZnOEFhWmZCU3Nxb0Nvcm5JZ09BbjBUV3hBdEd5dGxpMG93czRV?oc=5)
+
+2026-12-13
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Ea3d1VDlKNTgwODlqWlhRb3Rvcm9OcWVGdWVXWk4tdWpCTTBkNTJIQldzbnBoWDZ3UlZnOEFhWmZCU3Nxb0Nvcm5JZ09BbjBUV3hBdEd5dGxpMG93czRV?oc=5)
+
+---
 
 ### [B型肝炎：治療効果が見られたからといって自己判断で服薬を中止すると、病状が悪化する恐れがあります。](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRHRMRVZwWGtzR0tjZmlMdUVKM2x5SE5mTU1QdUtrVi0wdnpDaDVrVWdzWjVDQ1BVd3lnVXdLbUtjM1RXZ21xOHl1cnNnbTRHamtYREhfaktLQ0lZaVo1VWpadDdYWjBGS0dYZnlNTm5uZ1lTc2o5RmMtOTFUWFJzWUdjZGR1ZlVpTURXU2JpSkNiaVNzNXdNZ0Jn?oc=5)
 
 2026-12-11
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRHRMRVZwWGtzR0tjZmlMdUVKM2x5SE5mTU1QdUtrVi0wdnpDaDVrVWdzWjVDQ1BVd3lnVXdLbUtjM1RXZ21xOHl1cnNnbTRHamtYREhfaktLQ0lZaVo1VWpadDdYWjBGS0dYZnlNTm5uZ1lTc2o5RmMtOTFUWFJzWUdjZGR1ZlVpTURXU2JpSkNiaVNzNXdNZ0Jn?oc=5)
-
----
-
-### [「免疫療法」に「化学療法」をプラス 肝臓がん抑制効果高まる 新たな治療の選択肢期待 岡山大の研究グループ臨床試験で確認](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16ZXFFbHB6Wk1lZlRlYnFaMl9Qb1I3bDVUUWs1cVJIdndFTTVRWXVsd1JPQjhNdlA1Q1VPeF9aQWZhQTcyUk52dnRRMDA2dEVJRmt6a3ZGVzZGSjQzUDNmeGFDWDAyakU?oc=5)
-
-2026-12-10
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16ZXFFbHB6Wk1lZlRlYnFaMl9Qb1I3bDVUUWs1cVJIdndFTTVRWXVsd1JPQjhNdlA1Q1VPeF9aQWZhQTcyUk52dnRRMDA2dEVJRmt6a3ZGVzZGSjQzUDNmeGFDWDAyakU?oc=5)
 
 ---
 

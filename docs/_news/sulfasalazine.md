@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Sulfasalazine に関する健康ニュース。予測適応症 8 件。"
 permalink: /news/sulfasalazine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # Sulfasalazine 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Sulfasalazine に関するニュースは？">
-<strong>Sulfasalazine</strong> には現在 <strong>34 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
+<strong>Sulfasalazine</strong> には現在 <strong>43 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
 </p>
 
 <div class="key-takeaway">
@@ -40,15 +40,95 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/sulfasalazine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（34 件）
+## 関連ニュース（43 件）
 
-### [【闘病】運動会で走れず「ズル休み」と言われた… 幼少期からの不調は『悪性関節リウマチ』](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRbGZ1WXVaeXB0UWYtSFc4ZWVMUEFaSy1meHAxZ2Y4aFc0clJhTHRKYk1ZMklIV2U1ejcyNkZXb0w0WTlxeEhHMjA2U1BOSmdoR3o2dmNzR0c1MndpaU1F?oc=5)
+### [「変形性膝関節症」で薬は効くのか？ 主要な薬の特徴と気をつけたい副作用を「徹底解説」](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wYmJLZXVsTWoxbERfdjI1eWJtRUlkYkZjMlI4TXdHcE1UUW9EV1RrMXQtRm9vbDJYUlV6dzBOQS1yZlFVbnNIUmhTWlFzS0RqTXNCaUxB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">変形性膝関節症</span>
+
+<span class="news-basis">対応：「変形性膝関節症」→ 予測適応症「変形性関節症 (osteoarthritis)」（L5）</span>
+
+出典: [現代ビジネス](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wYmJLZXVsTWoxbERfdjI1eWJtRUlkYkZjMlI4TXdHcE1UUW9EV1RrMXQtRm9vbDJYUlV6dzBOQS1yZlFVbnNIUmhTWlFzS0RqTXNCaUxB?oc=5)
+
+---
+
+### [吉永みち子「60代半ばに椎間板ヘルニアから坐骨神経痛に。さらに変形性膝関節症で、電車の座席から立ち上がれなくなって」](https://news.google.com/rss/articles/CBMijgFBVV95cUxPX1hfbms2MW4zUmQtVWdSWTJOcDgtREczUDJnVktDQWZIQ2ZKRDRxTVhDd0tGTFZVamJJVUI3M1d2SXoxaXdPOFptNHJSNE9ISi1faXgteWUwc2IxWmpPMXNHckh3SHkzV25KSnZfbWtMb3RVZWxXaUlERGkxdUV3anhPS1UzQUFoc2hiUklB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">変形性膝関節症</span>
+
+<span class="news-basis">対応：「変形性膝関節症」→ 予測適応症「変形性関節症 (osteoarthritis)」（L5）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPX1hfbms2MW4zUmQtVWdSWTJOcDgtREczUDJnVktDQWZIQ2ZKRDRxTVhDd0tGTFZVamJJVUI3M1d2SXoxaXdPOFptNHJSNE9ISi1faXgteWUwc2IxWmpPMXNHckh3SHkzV25KSnZfbWtMb3RVZWxXaUlERGkxdUV3anhPS1UzQUFoc2hiUklB?oc=5) · [婦人公論.jp](https://news.google.com/rss/articles/CBMiVEFVX3lxTE44TDljNEZUV05qejBYN3hNUVRlY3l0RFRQWGhVQ0t4aUQtWXRhQ2tYcEt6ZUtnYjZMdDg4VzJEb2k5QzdZSmZBYV9ER2FNSHhDdjh1VQ?oc=5) · [婦人公論.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oTTVaSFVod2dJWHZGRkdfQWlxNTd5Z2VYNVpmYWhOT1ViZDV3UVBfZWtReHdWMzk1SXRMQUhKYWNZZXZNaWs2MmJzaXJMUlk?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtMHZuYVdkbloyY0JDTFlrTDV5ajF5YndHOENWWDAzR1dhVXo2OUUwYnVZeE1ob0JadFM0OEdBTDdQWDBLWkhvWXRuaEFGanlDTzFPVmg1U3pQUVZ5RFRF?oc=5)
+
+---
+
+### [変形性膝関節症に対するPFC-FD™（PRP-FD）の3回注射は「痛み」「日常生活動作」の項目で1回注射より改善割合が高い結果に - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE01QlY4aE96SDM0S1E3Z252dzlVRXpOM0ItUWtCYlZoVWJHdEY2em5MU2E2UU16SVlnWWQ3Z2daQ3llZ2pScWFULUhGcGVPbElkdVlKazZfWVpMSjdraTBiS0JOcVp6eUtldHc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">変形性膝関節症</span>
+
+<span class="news-basis">対応：「変形性膝関節症」→ 予測適応症「変形性関節症 (osteoarthritis)」（L5）</span>
+
+出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE01QlY4aE96SDM0S1E3Z252dzlVRXpOM0ItUWtCYlZoVWJHdEY2em5MU2E2UU16SVlnWWQ3Z2daQ3llZ2pScWFULUhGcGVPbElkdVlKazZfWVpMSjdraTBiS0JOcVp6eUtldHc?oc=5)
+
+---
+
+### [変形性膝関節症の注射回数を比較した研究論文が掲載 - Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1HbWROY3pkSlM5ZnEyV205c2FqRGtpZS02TEthaW5FMy1IdTV1VEdBSVZVMEpjemVETU9fTWN0Ml9hODV0QXpJ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">変形性膝関節症</span>
+
+<span class="news-basis">対応：「変形性膝関節症」→ 予測適応症「変形性関節症 (osteoarthritis)」（L5）</span>
+
+出典: [Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1HbWROY3pkSlM5ZnEyV205c2FqRGtpZS02TEthaW5FMy1IdTV1VEdBSVZVMEpjemVETU9fTWN0Ml9hODV0QXpJ?oc=5)
+
+---
+
+### [天候が寒くなり、変形性関節症の人は痛みが長引く](https://news.google.com/rss/articles/CBMisgFBVV95cUxQNjNZdWxEN294RGkwa0xtaVJEVGFlTno0eGhSX1pTYjRvdzFZT1VKaWhHWExua1VKd1o4STduT1FSaFZEazFYcUZBZUJIc0x5OXFUTV9fRnVUclBKZkhZT1Q2b1AtaVdobWtMWFZWZVFITGs4UnBUZGlWRFh2bVhPRjNkbWZEOGtmMDRTN2cyMTBUYW9tMU80ZjAtaTI1UTJ0bllWcnlTdTZCWWdsZVhKemd3?oc=5)
+
+2026-12-13 <span class="news-indication-tag">変形性関節症</span>
+
+<span class="news-basis">対応：「変形性関節症」→ 予測適応症「変形性関節症 (osteoarthritis)」（L5）</span>
+
+出典: [Laodong.vn](https://news.google.com/rss/articles/CBMisgFBVV95cUxQNjNZdWxEN294RGkwa0xtaVJEVGFlTno0eGhSX1pTYjRvdzFZT1VKaWhHWExua1VKd1o4STduT1FSaFZEazFYcUZBZUJIc0x5OXFUTV9fRnVUclBKZkhZT1Q2b1AtaVdobWtMWFZWZVFITGs4UnBUZGlWRFh2bVhPRjNkbWZEOGtmMDRTN2cyMTBUYW9tMU80ZjAtaTI1UTJ0bllWcnlTdTZCWWdsZVhKemd3?oc=5)
+
+---
+
+### [変形性股関節症に対する運動、期待ほどの効果は得られない？｜CareNet.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WTnhTcWMzOEpWUUtUZFVfWGkyeHIwZEdjbmlVajB5NHBrOHBhMnBYSjFBYWI2Ym5tdmQwQUdxMXVtc2RFZjRQMUxEUUhuakdlb0NRYm9yb21XUQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">変形性股関節症</span>
+
+<span class="news-basis">対応：「変形性股関節症」→ 予測適応症「変形性関節症 (osteoarthritis)」（L5）</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WTnhTcWMzOEpWUUtUZFVfWGkyeHIwZEdjbmlVajB5NHBrOHBhMnBYSjFBYWI2Ym5tdmQwQUdxMXVtc2RFZjRQMUxEUUhuakdlb0NRYm9yb21XUQ?oc=5)
+
+---
+
+### [精神的ストレスで関節炎が再燃する仕組み解明 神経・脂肪組織つなぐ新経路を発見 - Dellows News](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Bc2UxRFg3REJ2b0wwVXBuLTFNMEtjVGg4MUhUaXdZS0sxam1VM1RlcHhnRnQ1UktnR1QzUDZDXzJaSzR0ai1pUV93eUtvemN5S0t4OE9hSk4yMnBuQUlxVQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">関節炎</span>
+
+<span class="news-basis">対応：「関節炎」→ 既存の適応症</span>
+
+出典: [Dellows News](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Bc2UxRFg3REJ2b0wwVXBuLTFNMEtjVGg4MUhUaXdZS0sxam1VM1RlcHhnRnQ1UktnR1QzUDZDXzJaSzR0ai1pUV93eUtvemN5S0t4OE9hSk4yMnBuQUlxVQ?oc=5)
+
+---
+
+### [【闘病】親しい友人にも病気を隠していた… 『悪性関節リウマチ』を公表し「気持ちが楽に」](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGSjd5ek10aThyM08taVA4SVI4TXpGZV84dWxQbm11YkFJdldYTEFwdWNUcS1GMDI5Z3J4WlBwRklmOGJ0NlVwNGdJTUExSEZNbzhwQ3VZVnBaaTBMalFJ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">関節リウマチ</span>
+
+<span class="news-basis">対応：「関節リウマチ」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGSjd5ek10aThyM08taVA4SVI4TXpGZV84dWxQbm11YkFJdldYTEFwdWNUcS1GMDI5Z3J4WlBwRklmOGJ0NlVwNGdJTUExSEZNbzhwQ3VZVnBaaTBMalFJ?oc=5)
+
+---
+
+### [関節リウマチ治療…従来の治療薬では不十分なケースで使われるクスリ【高齢者の正しいクスリとの付き合い方】](https://news.google.com/rss/articles/CBMiX0FVX3lxTE44dHpSMmxEbHFTQUNqeXVOQ0NVRG0tVXg3RmJMMWRHMFpWU0pIWG0zTkJSaGZhNVE0QUhVMEZQTGNSaGhvbXBEVTNSSjZZNk92ekFzaFNCTlFUNXZIVEFz?oc=5)
 
 2026-12-11 <span class="news-indication-tag">関節リウマチ</span>
 
 <span class="news-basis">対応：「関節リウマチ」→ 既存の適応症</span>
 
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRbGZ1WXVaeXB0UWYtSFc4ZWVMUEFaSy1meHAxZ2Y4aFc0clJhTHRKYk1ZMklIV2U1ejcyNkZXb0w0WTlxeEhHMjA2U1BOSmdoR3o2dmNzR0c1MndpaU1F?oc=5)
+出典: [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiX0FVX3lxTE44dHpSMmxEbHFTQUNqeXVOQ0NVRG0tVXg3RmJMMWRHMFpWU0pIWG0zTkJSaGZhNVE0QUhVMEZQTGNSaGhvbXBEVTNSSjZZNk92ekFzaFNCTlFUNXZIVEFz?oc=5) · [日刊ゲンダイDIGITAL](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VMkE2RlJza0dDbHdVUFE1dm56MUxUNnVCUmZDdFFTTFY4UUtjQ3BnYnNKN2UwWUVfa20wR0xPQzhhOGd4Ykp5N0UxVWdlMDdNcHpfTEtkc29FYmE3WWxHcVdvTDFTLVQ2?oc=5)
 
 ---
 
@@ -59,6 +139,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「関節リウマチ」→ 既存の適応症</span>
 
 出典: [日刊ゲンダイDIGITAL](https://news.google.com/rss/articles/CBMia0FVX3lxTE9mLWM3NHRaeUdUTlhIbEFoUHFNWXZnNHJfUy1OSXAtcnJScGdTZ1RIUmFmdU5tZWxrcUZRU2F4NW9WbVpqTEI5RWFrY1FrRWF5RFZDNTR3N1RuY0hNcGgta25CSVVreDl2TUc0?oc=5)
+
+---
+
+### [【闘病】運動会で走れず「ズル休み」と言われた… 幼少期からの不調は『悪性関節リウマチ』](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRbGZ1WXVaeXB0UWYtSFc4ZWVMUEFaSy1meHAxZ2Y4aFc0clJhTHRKYk1ZMklIV2U1ejcyNkZXb0w0WTlxeEhHMjA2U1BOSmdoR3o2dmNzR0c1MndpaU1F?oc=5)
+
+2026-12-11 <span class="news-indication-tag">関節リウマチ</span>
+
+<span class="news-basis">対応：「関節リウマチ」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRbGZ1WXVaeXB0UWYtSFc4ZWVMUEFaSy1meHAxZ2Y4aFc0clJhTHRKYk1ZMklIV2U1ejcyNkZXb0w0WTlxeEhHMjA2U1BOSmdoR3o2dmNzR0c1MndpaU1F?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5mZnhpcllfQ1U0VkZib1d0NS02eXZ1RVY5YXNqTTROS0R1c2tFVUNHRDRVeWx0UmpZMXA4clVTT2ROdDYzNzAwM29GWUpOT3ZIM3lacDlRcmJZUEVNN21CX3dhVnM3REZCU2xpdkhUdkpuMFo2eWEyS2VmNEw?oc=5)
 
 ---
 
@@ -82,13 +172,13 @@ last_modified_at: 2026-12-13
 
 ---
 
-### [志茂田景樹「いいとも」活躍から一変…要介護5＆リウマチで〝手指変形〟86歳の現在に「体だけ縮んだみたい」「オシャレは健在」の声 (西スポWEB OTTO!)](https://news.google.com/rss/articles/CBMijgFBVV95cUxOeFA0SmF4RkNKb19LM0RJMVp4aDVCd01lb3puSGkzamVLVE5MX3Y0QVd1akxYZmR6V2w5SVRsUTAwWFY1VFRkSnUtZGhiSVVFQUhKS3RtYjBwUzBrQkdLWVoxd0tCSEZIRkUxUzRRcGg5OE9KWTd0cVM1YVk5TmlwekxJUGdYM2dlOXJaMC1n?oc=5)
+### [志茂田景樹「いいとも」活躍から一変…要介護5＆リウマチで〝手指変形〟86歳の現在に「体だけ縮んだみたい」「オシャレは健在」の声 - 西スポWEB OTTO!](https://news.google.com/rss/articles/CBMiX0FVX3lxTE54ZHBGMF9mclJGdFZ5VjYyaF9qM1pwZ1pSZTdQQjJlOElvWnFlRzZ6OFowQnhBelpjMXpoWWlpMEkxQTVhNTBYVy1TSUhEQlBIRUVrMTdBYXU2YWJvWTBR?oc=5)
 
 2026-12-11 <span class="news-indication-tag">リウマチ</span>
 
 <span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOeFA0SmF4RkNKb19LM0RJMVp4aDVCd01lb3puSGkzamVLVE5MX3Y0QVd1akxYZmR6V2w5SVRsUTAwWFY1VFRkSnUtZGhiSVVFQUhKS3RtYjBwUzBrQkdLWVoxd0tCSEZIRkUxUzRRcGg5OE9KWTd0cVM1YVk5TmlwekxJUGdYM2dlOXJaMC1n?oc=5) · [西スポWEB OTTO!](https://news.google.com/rss/articles/CBMihwFBVV95cUxPZTJoNXgyWXhrdkxaVWk0bzVqZko5OGFRTTYyNVRUSUhELVUtSmU4YkVrci1MUVFDdzdYUjhjLUQwVnQzZ25ZWG9NaHRfU05RaE4wSzkxQUxqZk5BOFJQdEowQnpCdkhkWU96M0lDMTVLUU1nNWhlUHFZWEExd2NUSFJBYjVvTTg?oc=5) · [Excite エキサイト](https://news.google.com/rss/articles/CBMibkFVX3lxTE1LNVJFN2xWVzVqb1R1c0pRUk4zT2RYSHV1LTg0NEl2UkJxM3hxRTdzTTdKWjZ2cG9sUDFCUmVKX2JUYzlKaURiMGo2dUk1UVNrSG13WGpBSlNhLXUwNEw3cUNoZFJzRndJVGFRc0tB?oc=5) · [西スポWEB OTTO!](https://news.google.com/rss/articles/CBMiX0FVX3lxTE54ZHBGMF9mclJGdFZ5VjYyaF9qM1pwZ1pSZTdQQjJlOElvWnFlRzZ6OFowQnhBelpjMXpoWWlpMEkxQTVhNTBYVy1TSUhEQlBIRUVrMTdBYXU2YWJvWTBR?oc=5)
+出典: [西スポWEB OTTO!](https://news.google.com/rss/articles/CBMiX0FVX3lxTE54ZHBGMF9mclJGdFZ5VjYyaF9qM1pwZ1pSZTdQQjJlOElvWnFlRzZ6OFowQnhBelpjMXpoWWlpMEkxQTVhNTBYVy1TSUhEQlBIRUVrMTdBYXU2YWJvWTBR?oc=5)
 
 ---
 
@@ -109,6 +199,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
 
 出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE5RdWJUTkdsLVZvaUdoXzZEZTVSTnczaEk5SC1pSzI1ZmRTUXVvdV9QNkxzYTZyck1uVkNjcUkxTnZXZHNnVTl6LUZMQW50MWduZXZFd29jREdPRTRYVDdUUHNOU1hLOUhnQ1E?oc=5)
+
+---
+
+### [【画像】「関節リウマチ」で食べてはいけないものはあるの？薬の効き方に影響する食べ物も解説！ 4/6](https://news.google.com/rss/articles/CBMifEFVX3lxTE9WeWdLWkJ5VndBUW1uV3JrMmZhWWc2MWFSZFJ0aXY0V3p4bU44NXo5TGQ1LXc3UjBtRFJHSFRPNVFFQzYxQW4xSlFpdFo5NWl6SDBidk5KLU85TUx3Vk5IcGNSSVhhc3hqWk1GNk1QNERMdG1lWnhqNTJVS1E?oc=5)
+
+2026-12-10 <span class="news-indication-tag">関節リウマチ</span>
+
+<span class="news-basis">対応：「関節リウマチ」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE9WeWdLWkJ5VndBUW1uV3JrMmZhWWc2MWFSZFJ0aXY0V3p4bU44NXo5TGQ1LXc3UjBtRFJHSFRPNVFFQzYxQW4xSlFpdFo5NWl6SDBidk5KLU85TUx3Vk5IcGNSSVhhc3hqWk1GNk1QNERMdG1lWnhqNTJVS1E?oc=5)
 
 ---
 
@@ -369,16 +469,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1BSWtiZHlaUW1UaDRJbE5LSkRCcTdlZEd3blkya2ZxblVqTDRfYnZPQVdUSlgtZGcyZWNKQVRqZ2VmaDBncl9uUDF0b0dHR1dRU1RwRzc3YnZaSHdpT3FicXp0S296RXlPanRLWWNzZHp0djZNR0d2ZjJndmVlVUU?oc=5)
-
----
-
-### [【闘病】コロナ感染から約9カ月の寝たきり生活へ…20代女性を襲った『慢性疲労症候群』(メディカルドック)](https://news.yahoo.co.jp/articles/8aa3c3bf7bf8dcb48de1751161a3a05be59b6f21?source=rss)
-
-2026-11-17 <span class="news-indication-tag">関節リウマチ</span>
-
-<span class="news-basis">対応：「関節リウマチ」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/8aa3c3bf7bf8dcb48de1751161a3a05be59b6f21?source=rss)
 
 ---
 

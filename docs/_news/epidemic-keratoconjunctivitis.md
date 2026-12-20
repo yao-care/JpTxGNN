@@ -3,9 +3,9 @@ layout: default
 title: "流行性角結膜炎 (epidemic keratoconjunctivitis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "流行性角結膜炎 (epidemic keratoconjunctivitis) に関する健康ニュース。ニュース 1 件、関連医薬品 2 件。"
+description: "流行性角結膜炎 (epidemic keratoconjunctivitis) に関する健康ニュース。ニュース 2 件、関連医薬品 2 件。"
 permalink: /news/epidemic-keratoconjunctivitis/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # 流行性角結膜炎 (epidemic keratoconjunctivitis) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="流行性角結膜炎 (epidemic keratoconjunctivitis) に関するニュースは？">
-<strong>流行性角結膜炎 (epidemic keratoconjunctivitis)</strong> には現在 <strong>1 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>流行性角結膜炎 (epidemic keratoconjunctivitis)</strong> には現在 <strong>2 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 関連ニュース（1 件）
+## 関連ニュース（2 件）
+
+### [流行性角結膜炎治療の世界市場（2026年～2032年）、市場規模（外用、内服）・分析レポートを発表](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mNFdQWjcwZWdPa3FPVXJ4YTJsZ2lwMGUxd3YwTlJja1BuYllvbGxfalNvQk1zRFJoc081WngxVnVzTzhwYlpXZ0x4ZUlIRjQ?oc=5)
+
+2026-12-12
+
+出典: [Newscast.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mNFdQWjcwZWdPa3FPVXJ4YTJsZ2lwMGUxd3YwTlJja1BuYllvbGxfalNvQk1zRFJoc081WngxVnVzTzhwYlpXZ0x4ZUlIRjQ?oc=5)
+
+---
 
 ### [流行性角結膜炎治療の世界市場（2026年～2032年）、市場規模（外用、内服）・分析レポートを発表](https://news.google.com/rss/articles/CBMiT0FVX3lxTE94NHhTaVdlM1hMR0xMcmxFMlgtZnllM3BvamtYT08wMW5aVGJtQTBwRXo5Qm5QSVBTdDMyd2FWWlVsYmhjcTRzWlVZVm9kYkk?oc=5)
 

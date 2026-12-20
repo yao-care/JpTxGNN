@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "インフルエンザ (influenza) に関する健康ニュース。ニュース 50 件、関連医薬品 1 件。"
 permalink: /news/influenza/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-20
 ---
 
 # インフルエンザ (influenza) 関連ニュース
@@ -31,6 +31,238 @@ last_modified_at: 2026-12-13
 </div>
 
 ## 関連ニュース（50 件）
+
+### [ワクチン接種 ― インフルエンザ予防のための積極的な対策。](https://news.google.com/rss/articles/CBMifEFVX3lxTE9ZcEw5eDUtWkYwMTZtbWJjNDRoUktXTXk4R0hiMXRSMkdDdnNqODhoek9GVlp2WnpoeVhtWDZhVThRUkROVm80UWxOd01hZnlOQzVQVV82dU9JY2ZrSDI5U2REbTVuY1VvT0VDaDA4TEFxT2NJdFI1cFRiTmE?oc=5)
+
+2026-12-19
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTE9ZcEw5eDUtWkYwMTZtbWJjNDRoUktXTXk4R0hiMXRSMkdDdnNqODhoek9GVlp2WnpoeVhtWDZhVThRUkROVm80UWxOd01hZnlOQzVQVV82dU9JY2ZrSDI5U2REbTVuY1VvT0VDaDA4TEFxT2NJdFI1cFRiTmE?oc=5)
+
+---
+
+### [インフルエンザが気になる季節に！50代から始めたい冷え対策「4つの温活習慣」(HALMEK up)](https://news.yahoo.co.jp/articles/3a967e89431e35584e2af9a09102e10c5a8840c4?source=rss)
+
+2026-12-18
+
+出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/3a967e89431e35584e2af9a09102e10c5a8840c4?source=rss)
+
+---
+
+### [インフルエンザ「重症化しやすい」のはどんな人？ #エキスパートトピ（石田雅彦） - エキスパート](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd3o0ODJDVEYtV01iajllT09VLWpVWXRoQ3VSYUVUeEljbGN5NGp4TTJpVC1UOGIzQm9ZMzBEYmJrNU9rQ21pNmk2cE52ckVYRG1QQ1ZrQmMxTkFGY0tCckptUVMzUzdXdmRFMmlqdzBENFh3NzJMNEVuX2xRZnJiQmV5aGszZ2Rh?oc=5)
+
+2026-12-18
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd3o0ODJDVEYtV01iajllT09VLWpVWXRoQ3VSYUVUeEljbGN5NGp4TTJpVC1UOGIzQm9ZMzBEYmJrNU9rQ21pNmk2cE52ckVYRG1QQ1ZrQmMxTkFGY0tCckptUVMzUzdXdmRFMmlqdzBENFh3NzJMNEVuX2xRZnJiQmV5aGszZ2Rh?oc=5)
+
+---
+
+### [インフルエンザA型は、危険な合併症を引き起こす可能性があります。](https://news.google.com/rss/articles/CBMicEFVX3lxTE43dGFTUmhxcjhSNHA1QUFTWXNza1ZDbWJiUFI1TVZ2VUhuc1UxTHNNd0JpQlBsT01VUVNCN3c4M2x6SEI3TjFkTW1MWmpmMmR6MzdLUmpwZ3JNTlpScjNiVkk1alVsTkwyNXYtb1FVVVI?oc=5)
+
+2026-12-17
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMicEFVX3lxTE43dGFTUmhxcjhSNHA1QUFTWXNza1ZDbWJiUFI1TVZ2VUhuc1UxTHNNd0JpQlBsT01VUVNCN3c4M2x6SEI3TjFkTW1MWmpmMmR6MzdLUmpwZ3JNTlpScjNiVkk1alVsTkwyNXYtb1FVVVI?oc=5)
+
+---
+
+### [タカ科の野鳥・ノスリ死骸から鳥インフルエンザウイルス検出 県内で今シーズン3例目 秋田市](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qU04zQ0tacVgtVTVyZmkzaXA3eFg2amtvV2x2TW9HSGpCcVg5Q214T1hpTlhqSVhJc2JhbHZfLTlYNTEtQVZ6MEdhakltQQ?oc=5)
+
+2026-12-17
+
+出典: [FNNプライムオンライン](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qU04zQ0tacVgtVTVyZmkzaXA3eFg2amtvV2x2TW9HSGpCcVg5Q214T1hpTlhqSVhJc2JhbHZfLTlYNTEtQVZ6MEdhakltQQ?oc=5)
+
+---
+
+### [インフルエンザの感染者数が増加しており、多くの患者が集中治療を必要としている。](https://news.google.com/rss/articles/CBMimwFBVV95cUxQVE41SE0wb0NYSmMzNW5XWDAxV0tUN0QwVmxtcHhmdlpreHZQRVVSWUJ1MUtIUEdESkpPM1kyXzJ1Sy1QMVptSUtRTFV1eXllLUlDbTVyRmFDZGZUU0s1UW90S2lBNGV0ZnpvVFBrSDJqbXVQd21lb1FjSTlFMG05N0lBSG5vckdoUkFETm9fVmhxQ0w3VkRsSHo4RQ?oc=5)
+
+2026-12-17
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQVE41SE0wb0NYSmMzNW5XWDAxV0tUN0QwVmxtcHhmdlpreHZQRVVSWUJ1MUtIUEdESkpPM1kyXzJ1Sy1QMVptSUtRTFV1eXllLUlDbTVyRmFDZGZUU0s1UW90S2lBNGV0ZnpvVFBrSDJqbXVQd21lb1FjSTlFMG05N0lBSG5vckdoUkFETm9fVmhxQ0w3VkRsSHo4RQ?oc=5)
+
+---
+
+### [山形県内のインフルエンザ感染者数は前の週より21人減少 3つの保健所で警報レベルが続く - 日テレNEWS NNN](https://news.google.com/rss/articles/CBMihwFBVV95cUxONHM5T3NlVEtBRW5fVTB1Ykl0S2JHRmRJNTh2NjF0cUdJZm9ETGtXd2RleVZsai1iem9FaU9VUWFUb3FaZ3dCb3g5RHpqVXlEcV92QVRZWlZfMjlXUEhOQ0dtWnE5VnljTF9sYUROS0w1R1VtMTVtdEltRW8wLUFRRktWUDA1aHc?oc=5)
+
+2026-12-17
+
+出典: [日テレNEWS NNN](https://news.google.com/rss/articles/CBMihwFBVV95cUxONHM5T3NlVEtBRW5fVTB1Ykl0S2JHRmRJNTh2NjF0cUdJZm9ETGtXd2RleVZsai1iem9FaU9VUWFUb3FaZ3dCb3g5RHpqVXlEcV92QVRZWlZfMjlXUEhOQ0dtWnE5VnljTF9sYUROS0w1R1VtMTVtdEltRW8wLUFRRktWUDA1aHc?oc=5)
+
+---
+
+### [【感染者数発表】インフルエンザ1552人 徐々に警報レベルに近づく　ほか感染性胃腸炎など（12月7日〜12月13日）　熊本](https://news.google.com/rss/articles/CBMib0FVX3lxTFBEcXN1cnlpSlYzamVzMGZab0NXczdaYy1VRlpaN0hfQnRpWktfUnhpTjY4d0xQN01PbXZ6VUF4c3RseWN1LXViYlRMdEVVRmVZNzJIMThNXzVtYkhBakx6M3BpZGJHcjM5ZDdsbno5Z9IBdEFVX3lxTE5tN3FldDRPZ1dWRm5pR2lNbGhDenprbkRCZmlsNG5ZSHJfelY1WnlvVEpmcEdVcXh3WHlsUEtlZngwRl9ud0ZPb3hsLXB5WHd5SGpuQVF1U2xZZVZuS0RId0ExZDV6YzRwYWhDN09kam1FOXZq?oc=5)
+
+2026-12-17
+
+出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMib0FVX3lxTFBEcXN1cnlpSlYzamVzMGZab0NXczdaYy1VRlpaN0hfQnRpWktfUnhpTjY4d0xQN01PbXZ6VUF4c3RseWN1LXViYlRMdEVVRmVZNzJIMThNXzVtYkhBakx6M3BpZGJHcjM5ZDdsbno5Z9IBdEFVX3lxTE5tN3FldDRPZ1dWRm5pR2lNbGhDenprbkRCZmlsNG5ZSHJfelY1WnlvVEpmcEdVcXh3WHlsUEtlZngwRl9ud0ZPb3hsLXB5WHd5SGpuQVF1U2xZZVZuS0RId0ExZDV6YzRwYWhDN09kam1FOXZq?oc=5)
+
+---
+
+### [インフルエンザ 上越で集団発生9件 患者数も増加](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HdWJqNXE3eTlzMU9GZmdYVVhpcGloaVZzX3hBVTFZcW9hSFdpc19EeDFhSVJHMjhiZ2l4dlJOaFV4akFpUGl1ZmJaRnVjTFdyTUs2YjZ3?oc=5)
+
+2026-12-17
+
+出典: [上越妙高タウン情報](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HdWJqNXE3eTlzMU9GZmdYVVhpcGloaVZzX3hBVTFZcW9hSFdpc19EeDFhSVJHMjhiZ2l4dlJOaFV4akFpUGl1ZmJaRnVjTFdyTUs2YjZ3?oc=5)
+
+---
+
+### [インフルエンザの罹患率に約2倍の差＞かかりやすい人、かかりにくい人の「口の中」の違いとは？ お煎餅が喉に引っかかる人は要注意（婦人公論.jp）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdDVheDFFbXF5Y1QtMi1VY0x5MkFnR19QYlBiV3NJRXVVS2RHZmEzWDJ3VXJCOUxNVkdUV2JUNWF2M2lNYzItWW1sSVdFbGxtTjFXcXk5dU91aW5taDZvQVZFRXhfNV9rZUFLdWpLVGNQX0NZOUZaWHdsbjNlS0NNY1lKU0lXQ1pB?oc=5)
+
+2026-12-17
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdDVheDFFbXF5Y1QtMi1VY0x5MkFnR19QYlBiV3NJRXVVS2RHZmEzWDJ3VXJCOUxNVkdUV2JUNWF2M2lNYzItWW1sSVdFbGxtTjFXcXk5dU91aW5taDZvQVZFRXhfNV9rZUFLdWpLVGNQX0NZOUZaWHdsbjNlS0NNY1lKU0lXQ1pB?oc=5)
+
+---
+
+### [インフルエンザA型は高齢者や幼児を襲う。ある子供は重篤な状態に陥り、38日間ECMO（体外式膜型人工肺）による治療を受けなければならなかった。](https://news.google.com/rss/articles/CBMingFBVV95cUxNcF96bFl0ZVBjejBIYzdTbWtDUVpaNzJNQmQ4bTJNcUphV1kwc0JRcUl5X2k4ZXYzanhNZ1ZJNVlOYVQxMzV4dk41eHM5cldBMHJkZUduQXRTbld0NDE4ZklWeFI3Y2s0RXFDaVktRVlJTWl5U3cxMzdPVGJ5Um50NVFtajA1a2pUS250TThzdFFzU0MtTFFMYmx4WURxdw?oc=5)
+
+2026-12-17
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNcF96bFl0ZVBjejBIYzdTbWtDUVpaNzJNQmQ4bTJNcUphV1kwc0JRcUl5X2k4ZXYzanhNZ1ZJNVlOYVQxMzV4dk41eHM5cldBMHJkZUduQXRTbld0NDE4ZklWeFI3Y2s0RXFDaVktRVlJTWl5U3cxMzdPVGJ5Um50NVFtajA1a2pUS250TThzdFFzU0MtTFFMYmx4WURxdw?oc=5)
+
+---
+
+### [＜インフルエンザの罹患率に約2倍の差＞かかりやすい人、かかりにくい人の「口の中」の違いとは？ お煎餅が喉に引っかかる人は要注意](https://news.google.com/rss/articles/CBMiYEFVX3lxTE85bVBVRHJ1aEIxd0RFUFFkclV4UmFhS1NTV0dmVzFxdzNqem1iUk1uS2ZHdzdpc1JuclQ0bGg2LWwtRUl2aTRKOVRjbzZ4ODZBUklMTkF6SmxXMTA2VGRFNQ?oc=5)
+
+2026-12-17
+
+出典: [婦人公論.jp](https://news.google.com/rss/articles/CBMiYEFVX3lxTE85bVBVRHJ1aEIxd0RFUFFkclV4UmFhS1NTV0dmVzFxdzNqem1iUk1uS2ZHdzdpc1JuclQ0bGg2LWwtRUl2aTRKOVRjbzZ4ODZBUklMTkF6SmxXMTA2VGRFNQ?oc=5)
+
+---
+
+### [6歳の子供がインフルエンザA型による重度の肺損傷で危篤状態にある。](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdWJUZVE2bTRXZ0gtMXVYWEVfVXFWdmpvQnVpTHhmaVU3VzkzWVBwV2NiZnZ4dWNpcTRJazY1SGNtdXNOMkd2VDlJVHRwNF9pM2hCQ2RwLUtuOXZKLW5xVUdLZjhmYmRxVkZYMVZnYTJSVko3SmhwYndEU25YSFAtcw?oc=5)
+
+2026-12-16
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdWJUZVE2bTRXZ0gtMXVYWEVfVXFWdmpvQnVpTHhmaVU3VzkzWVBwV2NiZnZ4dWNpcTRJazY1SGNtdXNOMkd2VDlJVHRwNF9pM2hCQ2RwLUtuOXZKLW5xVUdLZjhmYmRxVkZYMVZnYTJSVko3SmhwYndEU25YSFAtcw?oc=5)
+
+---
+
+### [高齢者の約9割が強化型インフルエンザワクチンを知らず！ 台湾では1月5日から65歳以上への公費接種開始 - VOCO News](https://news.google.com/rss/articles/CBMie0FVX3lxTE42Vlc1SEFCOFVJaGhBRFRrMGpNdG5BUzVpN2JHV3RqRldvbENuUWRxN0JoekFmQkJySWoyOWxaaGZXbm1VWjR6WlNmdkExLU1nNWI5TmhWREdRTmE1REFoRzVEaUowVDMzMktWejdjc2I5QjJDd3oxTFFmUQ?oc=5)
+
+2026-12-16
+
+出典: [VOCO News](https://news.google.com/rss/articles/CBMie0FVX3lxTE42Vlc1SEFCOFVJaGhBRFRrMGpNdG5BUzVpN2JHV3RqRldvbENuUWRxN0JoekFmQkJySWoyOWxaaGZXbm1VWjR6WlNmdkExLU1nNWI5TmhWREdRTmE1REFoRzVEaUowVDMzMktWejdjc2I5QjJDd3oxTFFmUQ?oc=5)
+
+---
+
+### [単なるインフルエンザと思われていた症状が、6歳の男の子にとって38日間にわたるECMO治療へと発展した。](https://news.google.com/rss/articles/CBMimgFBVV95cUxQSGpnajhrWF9oMVQ4WHdnUkNKcXJTNnpSblNGQkhPYXB1VFRJTVF4TFR6YTAzR0c3blRMSS0zVE1rU25MU2I0VFBjSkpyTTNCc3FNN1M0b2JGLXZQS3U0Nkxib3VFYllJSWxFQ2N0YWZHNW00eWdOaTRhcHdnV09xc1otS004RU0xcENDNnpFY1dKbUU5MTVEbm13?oc=5)
+
+2026-12-16
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxQSGpnajhrWF9oMVQ4WHdnUkNKcXJTNnpSblNGQkhPYXB1VFRJTVF4TFR6YTAzR0c3blRMSS0zVE1rU25MU2I0VFBjSkpyTTNCc3FNN1M0b2JGLXZQS3U0Nkxib3VFYllJSWxFQ2N0YWZHNW00eWdOaTRhcHdnV09xc1otS004RU0xcENDNnpFY1dKbUU5MTVEbm13?oc=5)
+
+---
+
+### [【インフルエンザ／山形】患者数996人（前週比-21人）・7週連続で注意報レベル - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTFBuVXNWdzZpSDNLMF82SFpKZTc3dXJMcDVyNUNVVUpQVTh2UlFPOUE1ZDdhbXM4cjRKVDMtMlNLa2tQZEVncDYybU5PUnJidE1PeFcxaG9lWkJPbzVtTGJGZ21DMkRCT2FJMjczcEJ3?oc=5)
+
+2026-12-16
+
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTFBuVXNWdzZpSDNLMF82SFpKZTc3dXJMcDVyNUNVVUpQVTh2UlFPOUE1ZDdhbXM4cjRKVDMtMlNLa2tQZEVncDYybU5PUnJidE1PeFcxaG9lWkJPbzVtTGJGZ21DMkRCT2FJMjczcEJ3?oc=5) · [さくらんぼテレビ](https://news.google.com/rss/articles/CBMic0FVX3lxTE50Qm5DbV80ak94VTdBSnB0SHpxZmNhN2hnUFhvR2R0dWdBQmwwbTh5MzVNSXkyXzdxVXN4ZzRqWG9YenJwdTN3eTBvbDdjVl82SU5PdWxfNHRCdmNLU09obHE5Rk5qWGZHQXVMQmJSdW1jaEU?oc=5)
+
+---
+
+### [インフルエンザにかかった妊婦への注意点](https://news.google.com/rss/articles/CBMimwFBVV95cUxQMTlSbGp1dlh1THVGbXdKcmlwQzJBWFhaSWczRDY0cjlDWHFybzVmLWZILVFwT1pCbTNHUDJBZXFGNlY4TVBaTkphcFFiSmhtYUsxYkpWcTdIMFVPTWtnQ1JaX3hoSGJ0ZkxMNGZWeXRVeTRzckU5VGYycU9lSzlnVUJrSGthbzZNdENCMTZtaWxOTDFPcGp2LXl3TQ?oc=5)
+
+2026-12-16
+
+出典: [Laodong.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQMTlSbGp1dlh1THVGbXdKcmlwQzJBWFhaSWczRDY0cjlDWHFybzVmLWZILVFwT1pCbTNHUDJBZXFGNlY4TVBaTkphcFFiSmhtYUsxYkpWcTdIMFVPTWtnQ1JaX3hoSGJ0ZkxMNGZWeXRVeTRzckU5VGYycU9lSzlnVUJrSGthbzZNdENCMTZtaWxOTDFPcGp2LXl3TQ?oc=5)
+
+---
+
+### [小児におけるA型インフルエンザの重篤な合併症に注意してください。](https://news.google.com/rss/articles/CBMifkFVX3lxTE14R05SNmJqZTcwMjhjaU5BNGM5V3hIb2dPTldnN1RXNktmbkl6VS1qY0RadXQzdGdWb1diSmhhR0pXWEpxd2NNNTA5cmJXdHhWdzZMUzM5aWtVREdkVThteEhzT1FURGxaMDdYVkpsX2lEQ1NDRTBmZlNQTUtaUQ?oc=5)
+
+2026-12-16
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE14R05SNmJqZTcwMjhjaU5BNGM5V3hIb2dPTldnN1RXNktmbkl6VS1qY0RadXQzdGdWb1diSmhhR0pXWEpxd2NNNTA5cmJXdHhWdzZMUzM5aWtVREdkVThteEhzT1FURGxaMDdYVkpsX2lEQ1NDRTBmZlNQTUtaUQ?oc=5)
+
+---
+
+### [感染症に負けないカラダとココロ＝日常ケア編　ノロウイルス、冬季に流行も｜四国新聞WEB朝刊](https://news.google.com/rss/articles/CBMid0FVX3lxTE5YMmVSQXhSaTZSUnVFSzltRElwZjIyMlc5ZWF6WFEtQzd1VmhTeGtVYjFYa2V0MTFFUnA2QjJhejdxcWE2M3E0eWhseS1WeDFJS0pGSFQyRnJZU0RhRTlpUVJ0M1JmeDhYM1NTZnVXSnRVdk9hNlFV0gF8QVVfeXFMTmNaMnNQMWIwOE1CZ0dBTGhRQjVleWpBSUtTVEk1N0lfcndjM3YzekFXVVlnMVppeDhrX2FfQWYwOXNiTkVjT1c1VUVZT3JaM2JuSEVDZkNNanVmMzlrLXVZQ0hZTG5FWU5JNEhENDZMd0o0ZXhkYlNSdk1mMQ?oc=5)
+
+2026-12-15
+
+出典: [四国新聞](https://news.google.com/rss/articles/CBMid0FVX3lxTE5YMmVSQXhSaTZSUnVFSzltRElwZjIyMlc5ZWF6WFEtQzd1VmhTeGtVYjFYa2V0MTFFUnA2QjJhejdxcWE2M3E0eWhseS1WeDFJS0pGSFQyRnJZU0RhRTlpUVJ0M1JmeDhYM1NTZnVXSnRVdk9hNlFV0gF8QVVfeXFMTmNaMnNQMWIwOE1CZ0dBTGhRQjVleWpBSUtTVEk1N0lfcndjM3YzekFXVVlnMVppeDhrX2FfQWYwOXNiTkVjT1c1VUVZT3JaM2JuSEVDZkNNanVmMzlrLXVZQ0hZTG5FWU5JNEhENDZMd0o0ZXhkYlNSdk1mMQ?oc=5)
+
+---
+
+### [冬の感染症対策を動画で解説！インフルエンザ・ノロウイルスの予防法](https://news.google.com/rss/articles/CBMiTkFVX3lxTE95VW1iTFJLVGk0bW42dkV6ZGFNU1RVS092SEtDUzdUZjRKdUQwXzZvckxuLUNCNDQtSENUNGNOTEJfWHJwMGVMY3JiUWw0QQ?oc=5)
+
+2026-12-15
+
+出典: [アットプレス](https://news.google.com/rss/articles/CBMiTkFVX3lxTE95VW1iTFJLVGk0bW42dkV6ZGFNU1RVS092SEtDUzdUZjRKdUQwXzZvckxuLUNCNDQtSENUNGNOTEJfWHJwMGVMY3JiUWw0QQ?oc=5)
+
+---
+
+### [【ヤフコメで話題】「鳥インフルエンザ対策にダチョウ抗体研究への期待」「全数殺処分の現状に疑問や葛藤」 - 鳥インフルエンザと家畜産業の課題](https://news.google.com/rss/articles/CBMif0FVX3lxTFBSSWhnMkgwTG1FTjdIRnkzbXEtY3hHRnBPbmFqSmdVcG1iSTVURVNmUTg2ZVFJeUhoUlZPRFdFbDZSUVI0aFVCczZrb0ZOZUEwNUlHNFphdVctb3kwQ2NmdVNPN1ZFYXJWWF93ZVJXZlJVWXNiUjlWcnVMNEVhUDQ?oc=5)
+
+2026-12-15
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBSSWhnMkgwTG1FTjdIRnkzbXEtY3hHRnBPbmFqSmdVcG1iSTVURVNmUTg2ZVFJeUhoUlZPRFdFbDZSUVI0aFVCczZrb0ZOZUEwNUlHNFphdVctb3kwQ2NmdVNPN1ZFYXJWWF93ZVJXZlJVWXNiUjlWcnVMNEVhUDQ?oc=5)
+
+---
+
+### [インフルエンザ抗体保有状況－2026年度速報第1報](https://news.google.com/rss/articles/CBMijwFBVV95cUxNNE9FUWdsaG9LNkxFeExnWWhtdzZXQko3NnlGaWRXMUNYV1VpX1Z5MzgwTEZKNjJ0aF9WcU0tTkw4RjlvY2ZDckJncVI4ZXRYRjV5S1ozcjE5QWVjRF8wSzk1dEZKekN6YU9BX1A1SE03S1BBclpEYWx3ejV2SXZ4eWNrYWlxbW1pbVRVaXo3Zw?oc=5)
+
+2026-12-15
+
+出典: [国立健康危機管理研究機構](https://news.google.com/rss/articles/CBMijwFBVV95cUxNNE9FUWdsaG9LNkxFeExnWWhtdzZXQko3NnlGaWRXMUNYV1VpX1Z5MzgwTEZKNjJ0aF9WcU0tTkw4RjlvY2ZDckJncVI4ZXRYRjV5S1ozcjE5QWVjRF8wSzk1dEZKekN6YU9BX1A1SE03S1BBclpEYWx3ejV2SXZ4eWNrYWlxbW1pbVRVaXo3Zw?oc=5)
+
+---
+
+### [鳥インフルエンザの“救世主”はダチョウ? 生存率98％の「抗体」が持つ可能性と国内実用化の壁【THE TIME,】【追っかけTIME】](https://news.google.com/rss/articles/CBMif0FVX3lxTE9YMHVrTWV3MW9GVzN3Z2lJcm1wMmdhNWpjdm5CWWFIUWZRNXdlSnFoN1JYN0VSeXZ1VC1XRzdSajRxcThDblJVR09DdjFCWkhtVzBCSERKRGYzRktBOUVqLTNaXzZGWUhycWRITWFuUEVKbTRmRlJLYUd4RUFsZDg?oc=5)
+
+2026-12-14
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9YMHVrTWV3MW9GVzN3Z2lJcm1wMmdhNWpjdm5CWWFIUWZRNXdlSnFoN1JYN0VSeXZ1VC1XRzdSajRxcThDblJVR09DdjFCWkhtVzBCSERKRGYzRktBOUVqLTNaXzZGWUhycWRITWFuUEVKbTRmRlJLYUd4RUFsZDg?oc=5)
+
+---
+
+### [鳥インフルエンザの“救世主”はダチョウ？ 生存率98％の「抗体」が持つ可能性と国内実用化の壁【THE TIME,】【追っかけTIME】 - TBS NEWS DIG](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1COTd4SkdVYzhENTJiSnF4R1JTLXZBRGRkZnhRaFNYN1pKZG5YeU1veWswcTUzbFExLWtwQ1M2RG5EWE5uWnNlcnZrcmNsTkI2QXJYVmxCSQ?oc=5)
+
+2026-12-14
+
+出典: [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1COTd4SkdVYzhENTJiSnF4R1JTLXZBRGRkZnhRaFNYN1pKZG5YeU1veWswcTUzbFExLWtwQ1M2RG5EWE5uWnNlcnZrcmNsTkI2QXJYVmxCSQ?oc=5)
+
+---
+
+### [冬の呼吸器疾患予防：免疫力を高め、危険な兆候を見逃さないようにしましょう。](https://news.google.com/rss/articles/CBMingFBVV95cUxPYmFTLWlYT1pEZGdFVWRXWGNvVHE2RmJHZXhBWU5OT2Z2blZmOWJZRW5qVDg5SGJzUFBwWU5MSU5CeFNqeG1mQzY0dEZoaGx6LVk4ZHc2Qmw4UVBFV19udXprODB5QUk2aHJHVE02emdOTVJqNEM1cm9ZX3NDcjc4X2ZiYVBpVWZvN2VnSnpYY0xqREhJeHZhd3ZsMy03dw?oc=5)
+
+2026-12-14
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPYmFTLWlYT1pEZGdFVWRXWGNvVHE2RmJHZXhBWU5OT2Z2blZmOWJZRW5qVDg5SGJzUFBwWU5MSU5CeFNqeG1mQzY0dEZoaGx6LVk4ZHc2Qmw4UVBFV19udXprODB5QUk2aHJHVE02emdOTVJqNEM1cm9ZX3NDcjc4X2ZiYVBpVWZvN2VnSnpYY0xqREhJeHZhd3ZsMy03dw?oc=5)
+
+---
+
+### [季節性インフルエンザは心臓や脳に合併症を引き起こし、生命を脅かす可能性がある。](https://news.google.com/rss/articles/CBMihwFBVV95cUxNOUhSTkJlSWRwNzJGT1JUUEhuOWdTVXdpLW1qX0JUanBvNXdXbFpobEh2WUwtMGFDNFJGOFNJNWJobmF0OFBsU2JVMXFEbGtUS3ZYWXFOZ1ozZHdKcW5ZaWhtM2h5ZW5JYnRyck9FVFhNTHRvQ0dNNVBvNXJhVUs3QlNhZXFBSmM?oc=5)
+
+2026-12-14
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxNOUhSTkJlSWRwNzJGT1JUUEhuOWdTVXdpLW1qX0JUanBvNXdXbFpobEh2WUwtMGFDNFJGOFNJNWJobmF0OFBsU2JVMXFEbGtUS3ZYWXFOZ1ozZHdKcW5ZaWhtM2h5ZW5JYnRyck9FVFhNTHRvQ0dNNVBvNXJhVUs3QlNhZXFBSmM?oc=5)
+
+---
+
+### [インフルエンザA型およびRSウイルス感染症による小児の入院が増加している。](https://news.google.com/rss/articles/CBMickFVX3lxTE5QR0RuNHhkU1F6cHlibW9zQTFwNmc3V2FuTmhoU1B2cll4VTRCcklOdXNSZ3VtMEZxV2VBeUlLNzBTbFlIOTdYVHQ2Zm52QmRmbWhORERraHNHTVRxWldrbndta3c3VldJcmpabnJKNWlNUQ?oc=5)
+
+2026-12-14
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMickFVX3lxTE5QR0RuNHhkU1F6cHlibW9zQTFwNmc3V2FuTmhoU1B2cll4VTRCcklOdXNSZ3VtMEZxV2VBeUlLNzBTbFlIOTdYVHQ2Zm52QmRmbWhORERraHNHTVRxWldrbndta3c3VldJcmpabnJKNWlNUQ?oc=5)
+
+---
+
+### [季節性インフルエンザは呼吸器疾患を引き起こすだけでなく、心臓や脳の合併症にもつながる可能性がある。](https://news.google.com/rss/articles/CBMinAFBVV95cUxQbzN6cGdmQVpIaWZ4X1RhQ1dIWHQxM202QW9kT0JsUFM0RDRYS1M5WGZDZ294a2tGRS1aUlhkaWJKSDBLV2wwLVZkZHNGYmhyaEl6NTlrTzc4SEp2MlIxTlQ3cUxjUEVsTTFjZUQzY1k4bkI4Q2RvM1dSN1hJeHJMaWJjY1lJcW9aelFWVUdsN3hhOEVLRlN0NkdLYXE?oc=5)
+
+2026-12-13
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQbzN6cGdmQVpIaWZ4X1RhQ1dIWHQxM202QW9kT0JsUFM0RDRYS1M5WGZDZ294a2tGRS1aUlhkaWJKSDBLV2wwLVZkZHNGYmhyaEl6NTlrTzc4SEp2MlIxTlQ3cUxjUEVsTTFjZUQzY1k4bkI4Q2RvM1dSN1hJeHJMaWJjY1lJcW9aelFWVUdsN3hhOEVLRlN0NkdLYXE?oc=5)
+
+---
+
+### [Mrs. GREEN APPLE、18・19日の長野公演を延期 大森元貴がインフルエンザA型と診断](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tbDVCOTRiQzZrVXctSFZSenY1X1JJZk55bERERlhpXy1KaXJrTTZ3cFo3NmN3M3VHYWcxekhLYlh4djlfNmc4QXh1QlBsY2ZKcHhoRTZOaE1CaWVIR2c?oc=5)
+
+2026-12-13
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tbDVCOTRiQzZrVXctSFZSenY1X1JJZk55bERERlhpXy1KaXJrTTZ3cFo3NmN3M3VHYWcxekhLYlh4djlfNmc4QXh1QlBsY2ZKcHhoRTZOaE1CaWVIR2c?oc=5)
+
+---
 
 ### [インフルエンザから早く復活したい。医師の教える「風邪の日に気をつけたい食事と行動」 - Business Insider Japan](https://news.google.com/rss/articles/CBMigwFBVV95cUxORnA3LWJvNXFJQUVrZ2NmQUYzTF9faDRmaFhldEQyc0NCNURCb0pQY3Njcy1KRmxLOEdDMXVDMlNqQWdqcENSQjVyUDBNaDZQNjVxc1pESnAwYkVDeF9zMVVQRV93UjAxbVB2TjRXQXpnbjNUcmF5X05xRDBqbUlEVTQ0RQ?oc=5)
 
@@ -80,11 +312,19 @@ last_modified_at: 2026-12-13
 
 ---
 
-### [「白血病」闘病中のネイボール、今年２度インフルエンザ罹患し「落ちた免疫力を実感」告白 (日刊スポーツ)](https://news.google.com/rss/articles/CBMijgFBVV95cUxORExCaHVXeno2YlZzWDR4TF9RXzVSSlVXajdqd2FLaUt6bDhCNnpsMV9aYmVNam11YzUtYk9wNDB4aDl1SmQ4UWVNOUN5U2JMQW00b2hXWUF5ZkRNeG1mVnJrNko4MTJNNGVRSjl3a19YakthalVTTWQtM3k1T1pjWVJCZm9NNEk5cmZoQ19R?oc=5)
+### [「白血病」闘病中のネイボール、今年２度インフルエンザ罹患し「落ちた免疫力を実感」告白 (2026年12月11日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE43QlphaWJWUk9vX3J2LXRfbnlDekR5cFF4clg5cllzUUpwRG1sbU9YV21YNW5SUWZFSldhREtGdmRQMkF5bWwyVkpPT21hdjhyUmQzeC13Wmg5M1BBdkE?oc=5)
 
 2026-12-11
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxORExCaHVXeno2YlZzWDR4TF9RXzVSSlVXajdqd2FLaUt6bDhCNnpsMV9aYmVNam11YzUtYk9wNDB4aDl1SmQ4UWVNOUN5U2JMQW00b2hXWUF5ZkRNeG1mVnJrNko4MTJNNGVRSjl3a19YakthalVTTWQtM3k1T1pjWVJCZm9NNEk5cmZoQ19R?oc=5) · [日刊スポーツ](https://news.google.com/rss/articles/CBMid0FVX3lxTE53VjRCSDRZeTdKRVJsQUNxY2Vsd2pVQUlrdUV5Z0E2ZEtSelplVDFpbVZsaW5rXzd6NUZCMUJkU0c0WEdwRHZZYmpCU1ExSTZlTUxPakhpdDhHRjYzc0RUbzd4R1UyRGxrenlnVExNclhqeDY4V3Vn0gF_QVVfeXFMTURVQ292QlNxS0NCUkRlV3lkeTIwRzRRQ25OOUh6MXlXVmNMWFN5eE9TOGUzN2VrOUYwX2ViSTVtdzVXUGY0bVZLaDQwVzFLeVl6V1plYkRyQnhwUVlvLURYMzJFckRURlpWc245bE5SbXZIZ2dhOUhtbEtmTjZNcw?oc=5)
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE43QlphaWJWUk9vX3J2LXRfbnlDekR5cFF4clg5cllzUUpwRG1sbU9YV21YNW5SUWZFSldhREtGdmRQMkF5bWwyVkpPT21hdjhyUmQzeC13Wmg5M1BBdkE?oc=5)
+
+---
+
+### [「白血病」闘病中のネイボール、今年２度インフルエンザ罹患し「落ちた免疫力を実感」告白](https://news.google.com/rss/articles/CBMid0FVX3lxTE53VjRCSDRZeTdKRVJsQUNxY2Vsd2pVQUlrdUV5Z0E2ZEtSelplVDFpbVZsaW5rXzd6NUZCMUJkU0c0WEdwRHZZYmpCU1ExSTZlTUxPakhpdDhHRjYzc0RUbzd4R1UyRGxrenlnVExNclhqeDY4V3Vn0gF_QVVfeXFMTURVQ292QlNxS0NCUkRlV3lkeTIwRzRRQ25OOUh6MXlXVmNMWFN5eE9TOGUzN2VrOUYwX2ViSTVtdzVXUGY0bVZLaDQwVzFLeVl6V1plYkRyQnhwUVlvLURYMzJFckRURlpWc245bE5SbXZIZ2dhOUhtbEtmTjZNcw?oc=5)
+
+2026-12-11
+
+出典: [日刊スポーツ](https://news.google.com/rss/articles/CBMid0FVX3lxTE53VjRCSDRZeTdKRVJsQUNxY2Vsd2pVQUlrdUV5Z0E2ZEtSelplVDFpbVZsaW5rXzd6NUZCMUJkU0c0WEdwRHZZYmpCU1ExSTZlTUxPakhpdDhHRjYzc0RUbzd4R1UyRGxrenlnVExNclhqeDY4V3Vn0gF_QVVfeXFMTURVQ292QlNxS0NCUkRlV3lkeTIwRzRRQ25OOUh6MXlXVmNMWFN5eE9TOGUzN2VrOUYwX2ViSTVtdzVXUGY0bVZLaDQwVzFLeVl6V1plYkRyQnhwUVlvLURYMzJFckRURlpWc245bE5SbXZIZ2dhOUhtbEtmTjZNcw?oc=5)
 
 ---
 
@@ -189,246 +429,6 @@ last_modified_at: 2026-12-13
 2026-12-09
 
 出典: [千葉県公式ホームページ](https://news.google.com/rss/articles/CBMifEFVX3lxTFBKY0g2Vi1Dck1ZV1JPcXc0MXBwb3BqcHlRbkVJWjN1WmNIZ01KODFfWEFGeGVEQXBCSUV5bXVrUF8yRFVvU2t1OEJUTGdyQlVvVnVtYTZ4VXhGZnVQcE5MM0wwXzRyZ3Bhdm9XVVRxNnc5Tm52bUJjX1FpeWU?oc=5)
-
----
-
-### [感染症に負けないカラダとココロ＝日常ケア編　インフル予防接種、早めに済ませよう｜四国新聞WEB朝刊](https://news.google.com/rss/articles/CBMid0FVX3lxTE43VzJ5bG1tamtUMklvME9IblczdlctSlllbFhLUXdEdnFyWHVFLTltU09NblNvbDNTYXFzRTJSaW5hM01vWU5GRkVFbWl5TWJZV3FfdkY5LWlEQXRUdV84TmozQ0t0Uk0zU0xkWUFub0diVzVWRG5V0gF8QVVfeXFMUEJvRXVkOExROUV2LTRyOUtwUm9Mb3lXSWZsS0ZSWGJLd0g1TkJWNFB3RXJHSHFpU1NfY1lmbGNSMEhUZEQ1WDVrX2NDN1RzUTQ0eENIMFFJNW5aOHNuY1QweWNJaFpFVnVneDhoTFZaaVVIX09Kb1hWbWFzOA?oc=5)
-
-2026-12-08
-
-出典: [四国新聞](https://news.google.com/rss/articles/CBMid0FVX3lxTE43VzJ5bG1tamtUMklvME9IblczdlctSlllbFhLUXdEdnFyWHVFLTltU09NblNvbDNTYXFzRTJSaW5hM01vWU5GRkVFbWl5TWJZV3FfdkY5LWlEQXRUdV84TmozQ0t0Uk0zU0xkWUFub0diVzVWRG5V0gF8QVVfeXFMUEJvRXVkOExROUV2LTRyOUtwUm9Mb3lXSWZsS0ZSWGJLd0g1TkJWNFB3RXJHSHFpU1NfY1lmbGNSMEhUZEQ1WDVrX2NDN1RzUTQ0eENIMFFJNW5aOHNuY1QweWNJaFpFVnVneDhoTFZaaVVIX09Kb1hWbWFzOA?oc=5)
-
----
-
-### [感染症に負けないカラダとココロ＝日常ケア編　感染症流行続く対策徹底しよう｜四国新聞WEB朝刊](https://news.google.com/rss/articles/CBMid0FVX3lxTE1jYXZuN3ZKal9vbFpVUGJhalZtN0ZqMHZ1VVo2WXlIQUFRbmZPbVZYRksxYTFfZlk4aE1aQTBmVXZnRHNUSXdoeHRPVGJDMzluWDRnVm5CR1l5R3FiNmxvVWdzbldYVTJkcmJMWmdja1cybE5lUGVn0gF8QVVfeXFMTTZLS210cjA1ZGVUaS1tNVY4MUpmcnJ0U1o0WjFxMUtKRV9JcnJvQ2pvVXdIeUl5Umpna19mT04tSFRzRTR1Z0g1VXd2X3dlaTB5Qm0xMjY2NVRBWmtqU0xFNHRDd3pkV0J2Ukt2dXcwQ2NSUF9SYjBiRlZJYw?oc=5)
-
-2026-12-07
-
-出典: [四国新聞](https://news.google.com/rss/articles/CBMid0FVX3lxTE1jYXZuN3ZKal9vbFpVUGJhalZtN0ZqMHZ1VVo2WXlIQUFRbmZPbVZYRksxYTFfZlk4aE1aQTBmVXZnRHNUSXdoeHRPVGJDMzluWDRnVm5CR1l5R3FiNmxvVWdzbldYVTJkcmJMWmdja1cybE5lUGVn0gF8QVVfeXFMTTZLS210cjA1ZGVUaS1tNVY4MUpmcnJ0U1o0WjFxMUtKRV9JcnJvQ2pvVXdIeUl5Umpna19mT04tSFRzRTR1Z0g1VXd2X3dlaTB5Qm0xMjY2NVRBWmtqU0xFNHRDd3pkV0J2Ukt2dXcwQ2NSUF9SYjBiRlZJYw?oc=5)
-
----
-
-### [季節性インフルエンザにかかった際は、肺炎などの合併症のリスクがあることに注意してください。](https://news.google.com/rss/articles/CBMifEFVX3lxTE50ZU5Gci10cnJ3cVQxMUptRnE4TG00YnRUaUtOc2RJVHYyNVhtWTFSU2x0U3hhVVZkQTVtWnJyeTRuUk5vaVVlLXh5T0pBR3pKZl9KVERpNmRORC01aEo2X18yUW1weVBrdDV6dVZUV1FkZDdERXRRWDJUV08?oc=5)
-
-2026-12-07
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTE50ZU5Gci10cnJ3cVQxMUptRnE4TG00YnRUaUtOc2RJVHYyNVhtWTFSU2x0U3hhVVZkQTVtWnJyeTRuUk5vaVVlLXh5T0pBR3pKZl9KVERpNmRORC01aEo2X18yUW1weVBrdDV6dVZUV1FkZDdERXRRWDJUV08?oc=5)
-
----
-
-### [感染症に負けないカラダとココロ＝日常ケア編　マスク着用など感染対策徹底を｜四国新聞WEB朝刊](https://news.google.com/rss/articles/CBMidkFVX3lxTE50dTUtblpFYi1tVHVsOXlNeW1YZjNmTVhRc3VBMVNZSkktT3ZUZEhkNXZydUJHNWNOQUNUOFJZRnNKd0tDblVOUFhzeERUaGFnSEc0YTVPdHNGOGJzbXpVSjE4TmZSekJ3UVd3bFJWSXNfOVYwWkHSAXxBVV95cUxOa1FKeS1Yb1FuMjFBNzFicjN0cGcwbUI1allSWXJfcHhubGlBVHN6dGQ5NlpjMG9qT1k5OFBsakUycVZ5QnJfWDVmRDVTZWVaN3pWV3pWNWcxLVVreE1vZEhIRUhRRTYwLXFVamh0dDBzczJpME1xZHB1ajBB?oc=5)
-
-2026-12-06
-
-出典: [四国新聞](https://news.google.com/rss/articles/CBMidkFVX3lxTE50dTUtblpFYi1tVHVsOXlNeW1YZjNmTVhRc3VBMVNZSkktT3ZUZEhkNXZydUJHNWNOQUNUOFJZRnNKd0tDblVOUFhzeERUaGFnSEc0YTVPdHNGOGJzbXpVSjE4TmZSekJ3UVd3bFJWSXNfOVYwWkHSAXxBVV95cUxOa1FKeS1Yb1FuMjFBNzFicjN0cGcwbUI1allSWXJfcHhubGlBVHN6dGQ5NlpjMG9qT1k5OFBsakUycVZ5QnJfWDVmRDVTZWVaN3pWV3pWNWcxLVVreE1vZEhIRUhRRTYwLXFVamh0dDBzczJpME1xZHB1ajBB?oc=5)
-
----
-
-### [近所の病院は「インフルエンザの予防接種」が“4500円”なのに、ママ友に「ウチの近所は3000円だよ」と聞き驚き！ なぜ“同じワクチン”なのに「1500円も違う」のでしょうか？ 医療機関によって異なる理由](https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwZDBWZFY0WE9ZMTdyREpSQlF1d2kzQ19oTFRpWmlqd19NUVFCYjVZSVpRNklCenFOOVY5b3NRZnd3YUNxRjZGVjBpWDJCZFZERFdBc1pHNW43TzRua2l3?oc=5)
-
-2026-12-06
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwZDBWZFY0WE9ZMTdyREpSQlF1d2kzQ19oTFRpWmlqd19NUVFCYjVZSVpRNklCenFOOVY5b3NRZnd3YUNxRjZGVjBpWDJCZFZERFdBc1pHNW43TzRua2l3?oc=5)
-
----
-
-### [全国の高齢者に対し、約1万5000回分のインフルエンザワクチンが無料で接種された。](https://news.google.com/rss/articles/CBMiowFBVV95cUxPc0tyd3Qxam5PLXp3TWkwNFdpMHJuZzhJTjZaUmpnaG9Qb3B2Z3hnVWllMVRTOXl2OFVlZ1dOSHpIVWVZUkxWTnFDemZxenpKbmdDWGVkVkF1allDRDBZYTVtM3NLSzhwUzEzWXhTY2RpMTBneW12VEhkMVB5Y05KS0pEVzhMVmRIZFEwSVJ6TTJWTk9rNk94S2hfblBSa0lwcERz?oc=5)
-
-2026-12-06
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxPc0tyd3Qxam5PLXp3TWkwNFdpMHJuZzhJTjZaUmpnaG9Qb3B2Z3hnVWllMVRTOXl2OFVlZ1dOSHpIVWVZUkxWTnFDemZxenpKbmdDWGVkVkF1allDRDBZYTVtM3NLSzhwUzEzWXhTY2RpMTBneW12VEhkMVB5Y05KS0pEVzhMVmRIZFEwSVJ6TTJWTk9rNk94S2hfblBSa0lwcERz?oc=5)
-
----
-
-### [近所の病院は「インフルエンザの予防接種」が“4500円”なのに、ママ友に「ウチの近所は3000円だよ」と聞き驚き！ なぜ“同じワクチン”なのに「1500円も違う」のでしょうか？ 医療機関によって異なる理由(ファイナンシャルフィールド)](https://news.yahoo.co.jp/articles/8cddf98b62c0e47c6b50f3000c6476305378a601?source=rss)
-
-2026-12-06
-
-出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/8cddf98b62c0e47c6b50f3000c6476305378a601?source=rss)
-
----
-
-### [高齢者における季節性インフルエンザ合併症のリスク](https://news.google.com/rss/articles/CBMieEFVX3lxTE5UMFpYODg5aUhSUDl1d05MNjVnZGVWR3hOVEdiR3FFNjU0NTFOYWoxeHdpNlpyZ1J0ZnB6b0tQQkRJdVZ0akdlMWNtTnRxYVdPN2d6TzJXSkloQnZjczI4d1QwUzZYYXREZ2s1ZFFHVTZBSkt6dkFQMQ?oc=5)
-
-2026-12-06
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTE5UMFpYODg5aUhSUDl1d05MNjVnZGVWR3hOVEdiR3FFNjU0NTFOYWoxeHdpNlpyZ1J0ZnB6b0tQQkRJdVZ0akdlMWNtTnRxYVdPN2d6TzJXSkloQnZjczI4d1QwUzZYYXREZ2s1ZFFHVTZBSkt6dkFQMQ?oc=5)
-
----
-
-### [自分と大切な誰かを守るインフルエンザ予防接種の3つの理由と江戸川区の子どもへの費用助成](https://news.google.com/rss/articles/CBMiX0FVX3lxTE94Tl9SUHVEdXNnMXdwX3R1TEFlSl9BWjk5YzlZMHp4alNJaU8tU09zWXlfRjFYc3ZLUV8xSW9NZlhtdThvMW9OOVdpNVdrOGYyVENhckk5YW0zNWhRbk53?oc=5)
-
-2026-12-05
-
-出典: [選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTE94Tl9SUHVEdXNnMXdwX3R1TEFlSl9BWjk5YzlZMHp4alNJaU8tU09zWXlfRjFYc3ZLUV8xSW9NZlhtdThvMW9OOVdpNVdrOGYyVENhckk5YW0zNWhRbk53?oc=5)
-
----
-
-### [インフルエンザに負けない「免疫力」で見逃せない3つのこと、こじらせないための基礎知識｜人生100年時代の歩き方](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1La2dVQUFnUGJtem1hbmpGaFEwYzJGS2JuNzRfemtOVDM0M1VWcVRlXzBLWnlNZ04wcDR3dzl4WUl4cWpla3o1VmdSRTlua2VNRnpFay1tbk11QU0tZVhVVi1zV1ZUeUZX?oc=5)
-
-2026-12-05
-
-出典: [日刊ゲンダイDIGITAL](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1La2dVQUFnUGJtem1hbmpGaFEwYzJGS2JuNzRfemtOVDM0M1VWcVRlXzBLWnlNZ04wcDR3dzl4WUl4cWpla3o1VmdSRTlua2VNRnpFay1tbk11QU0tZVhVVi1zV1ZUeUZX?oc=5)
-
----
-
-### [インフルエンザに感染したくない人は食べるべし！医師が薦める免疫ケア食材5選（＠ＤＩＭＥ）](https://news.google.com/rss/articles/CBMif0FVX3lxTFBHM0FoNDRqblVPbVkxd3ZXUDNlQ1VWb0k0WWpSX214Q3YtdkRzck55bXdLdk8wQjUxRGRXQnl1Tk4xcTI5SkxUOXJCTzdMcWQ3eVZMclh3LXRrWF9pTGNuNnhlR2NxNksyS1NWM08tbmlCY1NtOGdSd0ZzbUxWSG8?oc=5)
-
-2026-12-05
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBHM0FoNDRqblVPbVkxd3ZXUDNlQ1VWb0k0WWpSX214Q3YtdkRzck55bXdLdk8wQjUxRGRXQnl1Tk4xcTI5SkxUOXJCTzdMcWQ3eVZMclh3LXRrWF9pTGNuNnhlR2NxNksyS1NWM08tbmlCY1NtOGdSd0ZzbUxWSG8?oc=5)
-
----
-
-### [高齢者向けインフルエンザ予防の機会を拡大する。](https://news.google.com/rss/articles/CBMif0FVX3lxTFB3eHFfeUcwZ3dxVUd5TzZMR1pCUGZYdFhBd2kxblQ5UlhnbUpqTnlJcFpyaEdjbmJob3dISGM0VXBVTjN2OEQyZ2p4SzJ5UmxNdWNMUmlqajFKMXV3WE1VamZ0TWVpTDVSYjB5MnlqNl9SWEQyVTF5RGJnRERQZXc?oc=5)
-
-2026-12-05
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTFB3eHFfeUcwZ3dxVUd5TzZMR1pCUGZYdFhBd2kxblQ5UlhnbUpqTnlJcFpyaEdjbmJob3dISGM0VXBVTjN2OEQyZ2p4SzJ5UmxNdWNMUmlqajFKMXV3WE1VamZ0TWVpTDVSYjB5MnlqNl9SWEQyVTF5RGJnRERQZXc?oc=5)
-
----
-
-### [【２週間、ガムを噛む研究で判明】「よく噛まない」人は不調や免疫低下を起こしやすい！？専門医が教える咀嚼のすごい効果とは](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vcC0tYWF2UVc0cUQ2c0ZsRzl6M2l3WGZhRVNhdkJjT1h4ZjVWMHlSUWFaZ1JLX1lOVVFFYnkxcS1vMXEwUGNManlwZmdwUVhucERHOXR6LVFLX1U3RzFzQ3JtTGI0S00?oc=5)
-
-2026-12-04
-
-出典: [Infoseek](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vcC0tYWF2UVc0cUQ2c0ZsRzl6M2l3WGZhRVNhdkJjT1h4ZjVWMHlSUWFaZ1JLX1lOVVFFYnkxcS1vMXEwUGNManlwZmdwUVhucERHOXR6LVFLX1U3RzFzQ3JtTGI0S00?oc=5)
-
----
-
-### [インフルエンザワクチンで「感染は防げない」。フルミストのメリットは？今こそ知りたい基本知識（ESSE-online）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYUhfaXNfdHBwNGpjSm10ZjctVWR4Mk5tcnNOV1J6ZElNN25NdEpKTk9vQ1YzT3hnd1YyYXdyWEM5cUNRLWxXUkVuazJySlVnY2wxczFHaWtybklmS1UyZU40UlM2ZlJ3UU45S0twTUNXNko3bHoxWjJhY2RoR2tDUHRfSl9xcGJN?oc=5)
-
-2026-12-04
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYUhfaXNfdHBwNGpjSm10ZjctVWR4Mk5tcnNOV1J6ZElNN25NdEpKTk9vQ1YzT3hnd1YyYXdyWEM5cUNRLWxXUkVuazJySlVnY2wxczFHaWtybklmS1UyZU40UlM2ZlJ3UU45S0twTUNXNko3bHoxWjJhY2RoR2tDUHRfSl9xcGJN?oc=5)
-
----
-
-### [インフルエンザワクチンで「感染は防げない」。フルミストのメリットは？今こそ知りたい基本知識（ESSE-online）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1yTHgxUDczbHJnOEU1WnlWdmZSWERLOGdmTWNtdEZMYjNLd2dlMDVSbDFOZWtMVUtnUUpZWWJnS0xsR3dKYVRnNmVyXzlTcmh5cVZvMzltLUhIbWFIdmt3MU5zWXFYa2tPRktsNmotdllrZm4ya3pvaVpIRGlmajQ?oc=5)
-
-2026-12-04
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1yTHgxUDczbHJnOEU1WnlWdmZSWERLOGdmTWNtdEZMYjNLd2dlMDVSbDFOZWtMVUtnUUpZWWJnS0xsR3dKYVRnNmVyXzlTcmh5cVZvMzltLUhIbWFIdmt3MU5zWXFYa2tPRktsNmotdllrZm4ya3pvaVpIRGlmajQ?oc=5)
-
----
-
-### [インフルエンザが熊本県で注意報レベルに “謎かぜ”とは？咳や高熱が長引く場合は注意（熊本ニュース KAB ONLINE）](https://news.google.com/rss/articles/CBMidkFVX3lxTFBrRE5kSjNBNDZqNy1kTjNNTEhkRk1rZTFRQlJZbm55c1F0bllXcXB2Q3gzRFZuak1FcFNQMnRPNFNhTzlpTU9vd3J5T3RJUF80d1lyODJhMHZVcl9EX0c0U1M0ek1vNFg2UVhNT24wM3UtdDNCVkE?oc=5)
-
-2026-12-04
-
-出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMidkFVX3lxTFBrRE5kSjNBNDZqNy1kTjNNTEhkRk1rZTFRQlJZbm55c1F0bllXcXB2Q3gzRFZuak1FcFNQMnRPNFNhTzlpTU9vd3J5T3RJUF80d1lyODJhMHZVcl9EX0c0U1M0ek1vNFg2UVhNT24wM3UtdDNCVkE?oc=5)
-
----
-
-### [約1万5000回分のインフルエンザワクチンが高齢者に無料で接種された。](https://news.google.com/rss/articles/CBMijwFBVV95cUxQLUJGVy1uaDN5TFpyanVmM3lxdzg5Mm52Q250S0JwbWU2ckZYaHljVlA3V0xDeS1Qcnc3b3pIdzN6OFNKWnFSanVQYzh2VmViQUs4YUZEekNCWkxHOFByc1VnbUVTZ3c1Yl9IN2pEQlFLTjhIeGpodzhEeTRaVGxTYzJHdXhjbHFidUNYelhGZw?oc=5)
-
-2026-12-04
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxQLUJGVy1uaDN5TFpyanVmM3lxdzg5Mm52Q250S0JwbWU2ckZYaHljVlA3V0xDeS1Qcnc3b3pIdzN6OFNKWnFSanVQYzh2VmViQUs4YUZEekNCWkxHOFByc1VnbUVTZ3c1Yl9IN2pEQlFLTjhIeGpodzhEeTRaVGxTYzJHdXhjbHFidUNYelhGZw?oc=5)
-
----
-
-### [呼吸器疾患シーズン前にインフルエンザと肺炎球菌ワクチンを積極的に接種する](https://news.google.com/rss/articles/CBMipAFBVV95cUxNNFVfaFgwOG5FRm1jTTNkdWlpc2kxSU1UX1FqUWlRZEo3cGlkMDA3LWltTnZqVGRxVXJaek1ER2xFRW5uTGVENHFMRHg0clhuaW1MaUo4ME1GT0xkWTFlWG1lZ3hGblI1SW42Qm8xZWRwSjEyLWpXWXFvbEZWdVZHb29ZWGlsdE42WnBLNXNHbGxrR0FEZFVaa3BWWnRlaTdTLUxqUQ?oc=5)
-
-2026-12-03
-
-出典: [Laodong.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNNFVfaFgwOG5FRm1jTTNkdWlpc2kxSU1UX1FqUWlRZEo3cGlkMDA3LWltTnZqVGRxVXJaek1ER2xFRW5uTGVENHFMRHg0clhuaW1MaUo4ME1GT0xkWTFlWG1lZ3hGblI1SW42Qm8xZWRwSjEyLWpXWXFvbEZWdVZHb29ZWGlsdE42WnBLNXNHbGxrR0FEZFVaa3BWWnRlaTdTLUxqUQ?oc=5)
-
----
-
-### [【感染者数発表】インフルエンザ883人 再び「注意報レベル」に　ほか感染性胃腸炎など（11月23日〜11月29日）](https://news.google.com/rss/articles/CBMib0FVX3lxTFA5dkM2UzY3NWhyS3o3U0FKUzBBR1JYVGhGMW1KeUpBTk9JNnVpN0lOUzVpWmgteC1HNEIzQ2ctRFM3dHZ3cXYxY1J4anlSaDJhNHVwMjlPelVDWjJocEFfbEdGYXZGMU1VY2ZLWnFYVdIBdEFVX3lxTE9LTHF2ODFkcHJ5UnpRTjF4YWZKOGYxd0liazlLRE91MjgwQWtueTA4c2hOem84b0c1RHJPblk5TFQwN3V3V2FTTHJadnh1LWpVWUFfd2VlZUpYMFlWZW1jcnI5MC1IdklDVUZkZy1uVl9FR3FX?oc=5)
-
-2026-12-03
-
-出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMib0FVX3lxTFA5dkM2UzY3NWhyS3o3U0FKUzBBR1JYVGhGMW1KeUpBTk9JNnVpN0lOUzVpWmgteC1HNEIzQ2ctRFM3dHZ3cXYxY1J4anlSaDJhNHVwMjlPelVDWjJocEFfbEdGYXZGMU1VY2ZLWnFYVdIBdEFVX3lxTE9LTHF2ODFkcHJ5UnpRTjF4YWZKOGYxd0liazlLRE91MjgwQWtueTA4c2hOem84b0c1RHJPblk5TFQwN3V3V2FTTHJadnh1LWpVWUFfd2VlZUpYMFlWZW1jcnI5MC1IdklDVUZkZy1uVl9FR3FX?oc=5)
-
----
-
-### [【感染者数発表】インフルエンザ883人 再び「注意報レベル」に ほか感染性胃腸炎など（11月23日〜11月29日）（RKK熊本放送）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9FeXlZaWpTRWNybG5INHlNbUVGQ1R4WVIxYnc5N19hMEJBMUpTMHRvbnpyOEVrWm9EeEI1ZkJBU0pLYlF4UTVlYXlQcExQWXJrZTRNWUVON0NvWm5oNFRjODMxbnJZalFrZ2J3cFgyLUxrN3pSNEt5WWdMNjA3ZlU?oc=5)
-
-2026-12-03
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9FeXlZaWpTRWNybG5INHlNbUVGQ1R4WVIxYnc5N19hMEJBMUpTMHRvbnpyOEVrWm9EeEI1ZkJBU0pLYlF4UTVlYXlQcExQWXJrZTRNWUVON0NvWm5oNFRjODMxbnJZalFrZ2J3cFgyLUxrN3pSNEt5WWdMNjA3ZlU?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMidEFVX3lxTE9LTHF2ODFkcHJ5UnpRTjF4YWZKOGYxd0liazlLRE91MjgwQWtueTA4c2hOem84b0c1RHJPblk5TFQwN3V3V2FTTHJadnh1LWpVWUFfd2VlZUpYMFlWZW1jcnI5MC1IdklDVUZkZy1uVl9FR3FX0gF0QVVfeXFMT0tMcXY4MWRwcnlSelFOMXhhZko4ZjF3SWJrOUtET3UyODBBa255MDhzaE56bzhvRzVEck9uWTlMVDA3dXdXYVNMclp2eHUtalVZQV93ZWVlSlgwWVZlbWNycjkwLUh2SUNVRmRnLW5WX0VHcVc?oc=5)
-
----
-
-### [インフルエンザ患者数増加 上越の児童福祉施設3件で集団発生](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fWGtsMktMdmxlNm5wWXdWbnA3UUhaQVJ3VmNKT2NoN1E0dW5KWlVaN2FuekxIa3gzdXVjbDNZM2haRGc1OXRfQzVkWHYzbV9ySS1JVEhB?oc=5)
-
-2026-12-03
-
-出典: [上越妙高タウン情報](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fWGtsMktMdmxlNm5wWXdWbnA3UUhaQVJ3VmNKT2NoN1E0dW5KWlVaN2FuekxIa3gzdXVjbDNZM2haRGc1OXRfQzVkWHYzbV9ySS1JVEhB?oc=5)
-
----
-
-### [高用量のインフルエンザワクチンでアルツハイマー病のリスク約55％低下](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaTFRvWHZLUXMwZWxoOV8yWmJBajZMcHJCbW5WZnFESGFZOW9QeHNzOGN6TGhHVnJLYVppamR1VjRRbjRDVzF1UWpTdGJLMW1qQVE?oc=5)
-
-2026-12-03
-
-出典: [m3.com](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaTFRvWHZLUXMwZWxoOV8yWmJBajZMcHJCbW5WZnFESGFZOW9QeHNzOGN6TGhHVnJLYVppamR1VjRRbjRDVzF1UWpTdGJLMW1qQVE?oc=5)
-
----
-
-### [今年のインフルエンザは「偽陰性」 時間差で陽性反応・感染発覚 回復後も合併症や風邪の症状に注意（福島テレビ）](https://news.google.com/rss/articles/CBMif0FVX3lxTFBiTktreGdRM0JENmRiTjNBRnNTQ0UzOHVpczlSMUwxYVkwWk9GR0RER05LQ0NMX29haTZZSDRrYlRkQUdMbnE0N2FsUWY2b0p2R2xpQTRtRW9UemZGbmdxT3hOclNCQXp4SklwYUZSZTdMZnQyYktBVEdHS0RjVDA?oc=5)
-
-2026-12-02
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBiTktreGdRM0JENmRiTjNBRnNTQ0UzOHVpczlSMUwxYVkwWk9GR0RER05LQ0NMX29haTZZSDRrYlRkQUdMbnE0N2FsUWY2b0p2R2xpQTRtRW9UemZGbmdxT3hOclNCQXp4SklwYUZSZTdMZnQyYktBVEdHS0RjVDA?oc=5)
-
----
-
-### [小児における季節性インフルエンザ：病状悪化の兆候。](https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZaUdPTHc0S3BITE8tTU9BOFpKSUtEa3Q4T2hoYmdvdENmM2l4ellOLWFkZzlib0VINE1OejRhQzNlZTlwR3dsSEd2QUNtQ21kMTAwdVJ3XzY0cVBfQm9NdFdlUWYyVGhuaUNpNGFnYWJBdFdidjZoM2gtSW80RzA?oc=5)
-
-2026-12-01
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZaUdPTHc0S3BITE8tTU9BOFpKSUtEa3Q4T2hoYmdvdENmM2l4ellOLWFkZzlib0VINE1OejRhQzNlZTlwR3dsSEd2QUNtQ21kMTAwdVJ3XzY0cVBfQm9NdFdlUWYyVGhuaUNpNGFnYWJBdFdidjZoM2gtSW80RzA?oc=5)
-
----
-
-### [インフルエンザや風邪の症状が4割減？1日30分、一度に2、3個食べるとよいものとは【専門家が解説】（OTONA SALONE）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JME52YWZfWjRIaHhWaUNmdGlTQlQ0T1pzeWJNMkw3NGotM05JdDNzWHFBNGZuT21Va2thVFB4eExKeE1SUFJ0RU9BZ2U4aGNPWUw4c2g3S2ZLazNWd0ZtYmd4S011U2k2MVd1YVZoMzd0Sk45dDFwOWRXOHk5WXc?oc=5)
-
-2026-11-28
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JME52YWZfWjRIaHhWaUNmdGlTQlQ0T1pzeWJNMkw3NGotM05JdDNzWHFBNGZuT21Va2thVFB4eExKeE1SUFJ0RU9BZ2U4aGNPWUw4c2g3S2ZLazNWd0ZtYmd4S011U2k2MVd1YVZoMzd0Sk45dDFwOWRXOHk5WXc?oc=5)
-
----
-
-### [家族同士でうつさない！【風邪・インフルエンザ対策】「一緒に使わない！」医師が教える2つのコツ (2026年11月28日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9CRnRqWHh2T3hTMnFpOV93N0QySlE0NkNNbDh4WlFwQ3dNcm5SR01JUUYzV2ZyOVRsNlEzSnNkZGx0a1dYNDBzeFh2aHFZVDZkMGozUUpYdkVKRU1QSVE?oc=5)
-
-2026-11-27
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9CRnRqWHh2T3hTMnFpOV93N0QySlE0NkNNbDh4WlFwQ3dNcm5SR01JUUYzV2ZyOVRsNlEzSnNkZGx0a1dYNDBzeFh2aHFZVDZkMGozUUpYdkVKRU1QSVE?oc=5)
-
----
-
-### [【医師に聞くインフルエンザ対策】今すぐ始めて！喉のバリア機能の守り方（HALMEK up）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNnpGenBwNkg1ZXVZdnhJMWtZdW1fWHJsSkltNElLQWZnaHh1Um03emNEZHdfd2g5dFdjdDZsbGpTTG5yeFJjWjdkU08taE5WSUUxRWJadUN0T1FscjBaR09SZlp5eHFWeEVNOGRYQmZGVTZYUWVfWGhwZUdvVzNnMTk3aXFIbmVR?oc=5)
-
-2026-11-27
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNnpGenBwNkg1ZXVZdnhJMWtZdW1fWHJsSkltNElLQWZnaHh1Um03emNEZHdfd2g5dFdjdDZsbGpTTG5yeFJjWjdkU08taE5WSUUxRWJadUN0T1FscjBaR09SZlp5eHFWeEVNOGRYQmZGVTZYUWVfWGhwZUdvVzNnMTk3aXFIbmVR?oc=5)
-
----
-
-### [【医師に聞くインフルエンザ対策】今すぐ始めて！喉のバリア機能の守り方](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkUDNhd0NORW5kNDZsRHl3eGRKOXZkMkVXNWNTWkhOZnFPb1dtdjAyQW9RQVlSX0ZjS1djUGROMzNrZW9fUjFtWlNpYWtLS1d4R1ZmY0JiZXVQZmxFemFWZEZWdHBOZzdw?oc=5)
-
-2026-11-27
-
-出典: [Infoseek](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkUDNhd0NORW5kNDZsRHl3eGRKOXZkMkVXNWNTWkhOZnFPb1dtdjAyQW9RQVlSX0ZjS1djUGROMzNrZW9fUjFtWlNpYWtLS1d4R1ZmY0JiZXVQZmxFemFWZEZWdHBOZzdw?oc=5)
-
----
-
-### [オンライン相談：呼吸器疾患ワクチン接種](https://news.google.com/rss/articles/CBMif0FVX3lxTE50LU9BU3NBRGtuWUhpQWtIT3FyaDkydVhJOEdBWTBoWFJsSlZNZFVyWG13S0RlLXRfT09hNGk1eWRNZ3NzeWJvUTBKdWNWZk1wSEpiMFRiY3E5cDhHRTNVT1VUODZ6UmU3cmtRZTVFTy11Nm9zdXZ1Y3RYdWJFQWc?oc=5)
-
-2026-11-27
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE50LU9BU3NBRGtuWUhpQWtIT3FyaDkydVhJOEdBWTBoWFJsSlZNZFVyWG13S0RlLXRfT09hNGk1eWRNZ3NzeWJvUTBKdWNWZk1wSEpiMFRiY3E5cDhHRTNVT1VUODZ6UmU3cmtRZTVFTy11Nm9zdXZ1Y3RYdWJFQWc?oc=5)
-
----
-
-### [米 鳥インフル感染1人亡くなる](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VdUd2NUtZRXh6SFRQN1hjQ0R1ZEN6SFptQlhCRnFTa3FnZld6RzMtd2VjV0RXOFdRaWF0RkQzYUU2Y0hFMXE1QWo2OWllSGlSRXN2VGxwLUJ2LUh4UDRxV2lVN1BxaTBf?oc=5)
-
-2026-11-26
-
-出典: [朝日新聞](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VdUd2NUtZRXh6SFRQN1hjQ0R1ZEN6SFptQlhCRnFTa3FnZld6RzMtd2VjV0RXOFdRaWF0RkQzYUU2Y0hFMXE1QWo2OWllSGlSRXN2VGxwLUJ2LUh4UDRxV2lVN1BxaTBf?oc=5)
 
 ---
 

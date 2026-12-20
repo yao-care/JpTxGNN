@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "子宮頸癌 (cervical cancer) 関連ニュース"
+title: "子宮頸がん (cervical cancer) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "子宮頸癌 (cervical cancer) に関する健康ニュース。ニュース 12 件、関連医薬品 3 件。"
+description: "子宮頸がん (cervical cancer) に関する健康ニュース。ニュース 9 件、関連医薬品 3 件。"
 permalink: /news/cervical-cancer/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
-# 子宮頸癌 (cervical cancer) 関連ニュース
+# 子宮頸がん (cervical cancer) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="子宮頸癌 (cervical cancer) に関するニュースは？">
-<strong>子宮頸癌 (cervical cancer)</strong> には現在 <strong>12 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<p class="key-answer" data-question="子宮頸がん (cervical cancer) に関するニュースは？">
+<strong>子宮頸がん (cervical cancer)</strong> には現在 <strong>9 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「子宮頸癌」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「子宮頸がん」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 関連ニュース（12 件）
+## 関連ニュース（9 件）
+
+### [子宮頸がんワクチンで伸びるセグメント](https://news.google.com/rss/articles/CBMiSkFVX3lxTFBtUHNobUlFVGR6TlZ0cUVfQzVsdW9LSEdMZTdNYlhsNE9TeHdqVDdvczFhSWFCRGZZU1dPTEhva0FtNmRqblVadXV3?oc=5)
+
+2026-12-15
+
+出典: [pando.life](https://news.google.com/rss/articles/CBMiSkFVX3lxTFBtUHNobUlFVGR6TlZ0cUVfQzVsdW9LSEdMZTdNYlhsNE9TeHdqVDdvczFhSWFCRGZZU1dPTEhva0FtNmRqblVadXV3?oc=5)
+
+---
 
 ### [『 12月』の医療連携ニュース（産婦人科） ～子宮頸癌は早期発見・早期治療が良好な予後に ～ - 社会医療法人 製鉄記念室蘭病院](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBhSDk5TnBDZDhUbmJLd3B0T2xvT1NYLWVwclp6QnlIdmthM3RXZ3F3VGp2cXhEcm1UZWpNcEZGMnNsUDNXVHpwbkR1Yjg0UQ?oc=5)
 
@@ -95,38 +103,6 @@ last_modified_at: 2026-12-13
 2026-11-24
 
 出典: [読売新聞](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iLVRMZGEyQllILU1zeE5GNWttS3ZFQ2lGdzVzOV9XdE5fRFJFSEp4ZW8zVGJMMUZtRzdBVk4tWlBBbDFfMUhQMW1SR1pvQkd6M05ObS1iRmxldndDY3pHclU1WWd2VW14?oc=5)
-
----
-
-### [子宮頸がんワクチン業界の予測レポート：2026年から2033年にかけての期待される成長と](https://news.google.com/rss/articles/CBMiSkFVX3lxTFAzYjl6a0xLaHZiaTBEMUhKSURkeUJ6Mlc5UmpoN1Vtakd2RjJsSGl5WHZoMGlTTU54b3pmbzY4QV9XU3RWV2hNenVR?oc=5)
-
-2026-11-18
-
-出典: [pando.life](https://news.google.com/rss/articles/CBMiSkFVX3lxTFAzYjl6a0xLaHZiaTBEMUhKSURkeUJ6Mlc5UmpoN1Vtakd2RjJsSGl5WHZoMGlTTU54b3pmbzY4QV9XU3RWV2hNenVR?oc=5)
-
----
-
-### [【子宮頸がん】旭川市で30～40代の若い方が毎年2～3名亡くなっている](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YUUZwQ1ZfUjZRRnFVdWExN3pmbVJHcVJlME1xWWVCdk5YLWVvTC13T0xUV0pjT2I2dUE4R2hoVUExeF9feENIZV92NFJBMTZwbWQwNHZXTlRKYUZsb2c0?oc=5)
-
-2026-11-18
-
-出典: [選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YUUZwQ1ZfUjZRRnFVdWExN3pmbVJHcVJlME1xWWVCdk5YLWVvTC13T0xUV0pjT2I2dUE4R2hoVUExeF9feENIZV92NFJBMTZwbWQwNHZXTlRKYUZsb2c0?oc=5)
-
----
-
-### [交際1人でも子宮頸がん、子供諦め「同じ悲しみ負わないで」国際目標6年、予防と理解課題](https://news.google.com/rss/articles/CBMijAFBVV95cUxOcWNMU2czbi1maHFGbEprRmpCeEJnYjdkX1dYWGtaUWpJTUQ2UUQwSnZaNzBHOFJPZDhOeXI2cEd1YUxNbmhMTjFiVXB2WnZid3ZLcC1xOW42anhsR1NISThra0NRY1V5Wk1NbDA1UDZTZ0JkdVFvSEFNZERPaFVOYnlUQ2xHQS0xcHFCSg?oc=5)
-
-2026-11-17
-
-出典: [産経ニュース](https://news.google.com/rss/articles/CBMijAFBVV95cUxOcWNMU2czbi1maHFGbEprRmpCeEJnYjdkX1dYWGtaUWpJTUQ2UUQwSnZaNzBHOFJPZDhOeXI2cEd1YUxNbmhMTjFiVXB2WnZid3ZLcC1xOW42anhsR1NISThra0NRY1V5Wk1NbDA1UDZTZ0JkdVFvSEFNZERPaFVOYnlUQ2xHQS0xcHFCSg?oc=5)
-
----
-
-### [子宮頸がん死50年に4割増 米ワシントン大推計、世界の格差深刻](https://news.google.com/rss/articles/CBMibEFVX3lxTE4teWo3TzI3MU9PS3hWMFQtNGhrX1ZkVjdUeHhCaWY4dUlpb2QwU05jUWVGTHRYdWpyVzJFUXpwdHFwOTBiV0xDaUwtUlpKelBodllkLUF2aHFpMDVWaXNGUTJnTGYyQlpOU3JzOA?oc=5)
-
-2026-11-15
-
-出典: [日本経済新聞](https://news.google.com/rss/articles/CBMibEFVX3lxTE4teWo3TzI3MU9PS3hWMFQtNGhrX1ZkVjdUeHhCaWY4dUlpb2QwU05jUWVGTHRYdWpyVzJFUXpwdHFwOTBiV0xDaUwtUlpKelBodllkLUF2aHFpMDVWaXNGUTJnTGYyQlpOU3JzOA?oc=5)
 
 ---
 

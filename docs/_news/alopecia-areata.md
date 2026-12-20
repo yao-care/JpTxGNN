@@ -3,9 +3,9 @@ layout: default
 title: "円形脱毛症 (alopecia areata) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "円形脱毛症 (alopecia areata) に関する健康ニュース。ニュース 7 件、関連医薬品 2 件。"
+description: "円形脱毛症 (alopecia areata) に関する健康ニュース。ニュース 17 件、関連医薬品 2 件。"
 permalink: /news/alopecia-areata/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-19
 ---
 
 # 円形脱毛症 (alopecia areata) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="円形脱毛症 (alopecia areata) に関するニュースは？">
-<strong>円形脱毛症 (alopecia areata)</strong> には現在 <strong>7 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>円形脱毛症 (alopecia areata)</strong> には現在 <strong>17 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,109 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## 関連ニュース（7 件）
+## 関連ニュース（17 件）
+
+### [円形脱毛症治療に革命！治りにくい人にも効く薬、そのしくみとは](https://news.google.com/rss/articles/CBMia0FVX3lxTE84NDlmTHpXeDJMY0hnMkFKdTBRUjhsdGdRZGJsYUdyQ1pKRVliZ2Y0bUxHTzJaRmNZVmlEYWpBeHBaUjlOQnZKX3VBREd4WlNmOHF3SWFWMTZQSWpoWHVCeU5iRGlETDJPZDI4?oc=5)
+
+2026-12-18
+
+出典: [日本経済新聞](https://news.google.com/rss/articles/CBMia0FVX3lxTE84NDlmTHpXeDJMY0hnMkFKdTBRUjhsdGdRZGJsYUdyQ1pKRVliZ2Y0bUxHTzJaRmNZVmlEYWpBeHBaUjlOQnZKX3VBREd4WlNmOHF3SWFWMTZQSWpoWHVCeU5iRGlETDJPZDI4?oc=5)
+
+---
+
+### [57歳♥さゆり、“最大9センチ”円形脱毛症の現状を告白 前向きな姿勢に小田切ヒロも涙「『私は私』っていうのがすごく伝わる」](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMTng2a0s2S0RERnV5QllWblVJZWxmdnFnVmZpM09HN0dTVXg4YktDOHVpeDJEOFA4eUhEcnhRdmRHb1hnNmpZY2w0VW9XcnhQZkxFY2VwaUxaWU9TM2c?oc=5)
+
+2026-12-16
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMTng2a0s2S0RERnV5QllWblVJZWxmdnFnVmZpM09HN0dTVXg4YktDOHVpeDJEOFA4eUhEcnhRdmRHb1hnNmpZY2w0VW9XcnhQZkxFY2VwaUxaWU9TM2c?oc=5)
+
+---
+
+### [円形脱毛症（３）範囲や年齢に合わせ治療](https://news.google.com/rss/articles/CBMilgFBVV95cUxOM3pmanJPUGRIXzRLbzlFN3Bsb0pLWE1INUliTloxNkZqTEw5ZnNyWnZ3WFpVRFhVa1h6dmx6YUg1TFd3c3lOVGk1eVdMN1RIWVMycjRoaTM3RnNyN2hXUWRPenJYVzlZb2pyOHhVZWhQQlZrQnlLcDZfQXVPcUhjNmRlTVhreVZSUU5NTUFSTEJ2NkltX2c?oc=5)
+
+2026-12-16
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxOM3pmanJPUGRIXzRLbzlFN3Bsb0pLWE1INUliTloxNkZqTEw5ZnNyWnZ3WFpVRFhVa1h6dmx6YUg1TFd3c3lOVGk1eVdMN1RIWVMycjRoaTM3RnNyN2hXUWRPenJYVzlZb2pyOHhVZWhQQlZrQnlLcDZfQXVPcUhjNmRlTVhreVZSUU5NTUFSTEJ2NkltX2c?oc=5)
+
+---
+
+### [円形脱毛症 症状は様々…気づいたら すぐ皮膚科](https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3ZGLUcwOU96STFwZURYd09QY19fYmdLOUpHR0VZczRpVktyekZVcTZxOVZhNTM0cHdWR0s0dndjeEF3QTVXcEtHNGs1a1FNMFROX0t1YjVVLUxyZXFxUGk1OUFBX1pwUEFRVXFEbHV1VDF1NUdaU3lrdlkxQzNTN2dHRVgtbGZ1NVZONGNfWnpZWkNXTWc?oc=5)
+
+2026-12-16
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3ZGLUcwOU96STFwZURYd09QY19fYmdLOUpHR0VZczRpVktyekZVcTZxOVZhNTM0cHdWR0s0dndjeEF3QTVXcEtHNGs1a1FNMFROX0t1YjVVLUxyZXFxUGk1OUFBX1pwUEFRVXFEbHV1VDF1NUdaU3lrdlkxQzNTN2dHRVgtbGZ1NVZONGNfWnpZWkNXTWc?oc=5)
+
+---
+
+### [重症の円形脱毛症に新しい飲み薬…抜け毛 国際的な臨床試験で３分の１強の人が改善](https://news.google.com/rss/articles/CBMijwFBVV95cUxOOXVMN1RzTGoyVXVGT2kyZm8xcG9ZUVVOZ3hkTGRZUVE1MldvelpzUnA5SjZWNzh0Q2g3b0RsTG5jQ2tVdFBHTkhmRVNTZ2s1V0NyQWhQUFpmOElYOXdidXA0dUdaS19penUwOVdEU1ZjVzRJY1F4OUViNTR6SzhoU05UMEVIZnBwZnNzUllabw?oc=5)
+
+2026-12-16
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxOOXVMN1RzTGoyVXVGT2kyZm8xcG9ZUVVOZ3hkTGRZUVE1MldvelpzUnA5SjZWNzh0Q2g3b0RsTG5jQ2tVdFBHTkhmRVNTZ2s1V0NyQWhQUFpmOElYOXdidXA0dUdaS19penUwOVdEU1ZjVzRJY1F4OUViNTR6SzhoU05UMEVIZnBwZnNzUllabw?oc=5)
+
+---
+
+### [『円形脱毛症』3年間帽子の母のため、美容師の娘が本領発揮！安価 ウィッグを〝見事な仕上がり〟に反響「すごく人気出そう」](https://news.google.com/rss/articles/CBMijgFBVV95cUxOcDVrZVdzT0F2QVhiM0FkdVhFMWNFTmxQY2xmQ2E4YlR0VUpiRGNXTmNjRi1zbDNqYTJabFM0Rm1wTmxyRU1kVW5idjVVcUlTUnByc2F4SGR5SmJJT3hOVUtLX1ZtWm9EbXdHZEFnZ1JRTEJ4cVdIX0VGTFB2anAyWWNfNHpJa2RhSHBOVFR3?oc=5)
+
+2026-12-15
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOcDVrZVdzT0F2QVhiM0FkdVhFMWNFTmxQY2xmQ2E4YlR0VUpiRGNXTmNjRi1zbDNqYTJabFM0Rm1wTmxyRU1kVW5idjVVcUlTUnByc2F4SGR5SmJJT3hOVUtLX1ZtWm9EbXdHZEFnZ1JRTEJ4cVdIX0VGTFB2anAyWWNfNHpJa2RhSHBOVFR3?oc=5)
+
+---
+
+### [円形脱毛症の母親に贈った、自らカットしたウィッグ（かにみそさんのThreads＠ku78aaより）](https://news.google.com/rss/articles/CBMiV0FVX3lxTE13NkJ3RGJINFpZaEdqck8xdndpU1dwM3RuR19kMG40d2E3VTNkcDlwVGQ2MGgtYVNvVlJBSTBaRzd0MFB3X0dzU3N5T2xTRGZjY19uNmt2Yw?oc=5)
+
+2026-12-15
+
+出典: [西日本新聞me](https://news.google.com/rss/articles/CBMiV0FVX3lxTE13NkJ3RGJINFpZaEdqck8xdndpU1dwM3RuR19kMG40d2E3VTNkcDlwVGQ2MGgtYVNvVlJBSTBaRzd0MFB3X0dzU3N5T2xTRGZjY19uNmt2Yw?oc=5)
+
+---
+
+### [電波少年ヒッチハイク芸人・ドロンズ石本が真相激白、猿岩石の“二番煎じ”でノイローゼ「円形脱毛症に」 (エンタメNEXT)](https://news.google.com/rss/articles/CBMijgFBVV95cUxNTmF4SVVaeFByeFE1endpdF9ZRjNyQ3JZWG5ZYzNWQXhSa0tHcFlDeTRZQnpyY0ZNOG5UZjd1MXJSa0JjU2lyTTVpMWdmajhTTlZTV0pZNUZCLVlSbEQ1NXVYRElqVVN5YjVVc0d6SDA5clc1ZWVGTEQyVHM2elhxX19jbmhJZHBfZU1PVXpB?oc=5)
+
+2026-12-15
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNTmF4SVVaeFByeFE1endpdF9ZRjNyQ3JZWG5ZYzNWQXhSa0tHcFlDeTRZQnpyY0ZNOG5UZjd1MXJSa0JjU2lyTTVpMWdmajhTTlZTV0pZNUZCLVlSbEQ1NXVYRElqVVN5YjVVc0d6SDA5clc1ZWVGTEQyVHM2elhxX19jbmhJZHBfZU1PVXpB?oc=5)
+
+---
+
+### [ドロンズ石本、過酷な大陸縦断旅を達成も…“猿岩石の二番煎じ”に苦悩「本当に大っ嫌いでした」 円形脱毛症も告白](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DVVBtU2tGcDFjQ0QyNjZxYzZXMnlQRkFUMmVoLTQyQVdWUzFDRlRMOGhCelI2WTJHVkhsc2gyejg5aDlhVTFQamNEVndMLUU?oc=5)
+
+2026-12-14
+
+出典: [オリコンニュース](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DVVBtU2tGcDFjQ0QyNjZxYzZXMnlQRkFUMmVoLTQyQVdWUzFDRlRMOGhCelI2WTJHVkhsc2gyejg5aDlhVTFQamNEVndMLUU?oc=5)
+
+---
+
+### [ドロンズ石本、過酷な大陸縦断旅を達成も…“猿岩石の二番煎じ”に苦悩「本当に大っ嫌いでした」 円形脱毛症も告白 - AGARA 紀伊民報](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GTEhwVDdyTW1OenE1UVpjbjd4eEJ2TGw4WjRsaVRPaVp4aWVOdnFBYWFna0psMzhxckY3VG41OXd4U1JkM3p5SEU2UjY3Smwxd1dFcHkySGd0NkdaRUE?oc=5)
+
+2026-12-14
+
+出典: [AGARA 紀伊民報](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GTEhwVDdyTW1OenE1UVpjbjd4eEJ2TGw4WjRsaVRPaVp4aWVOdnFBYWFna0psMzhxckY3VG41OXd4U1JkM3p5SEU2UjY3Smwxd1dFcHkySGd0NkdaRUE?oc=5)
+
+---
+
+### [『電波少年』ヒッチハイク芸人・ドロンズ石本「本当に大っ嫌いでしたね、猿岩石が」円形脱毛症になるほど思い悩んだ過去(3/3)](https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwSUdhTkZpajV2NHNhakFsU0lCb2I3b0FaWDdCTnk1UmhxUVJOZU9rcjVnbUg2WURwU25SdWkyRHFlaVhZNFhlQ3FVYUFKeTBYbUE?oc=5)
+
+2026-12-14
+
+出典: [WEBザテレビジョン](https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwSUdhTkZpajV2NHNhakFsU0lCb2I3b0FaWDdCTnk1UmhxUVJOZU9rcjVnbUg2WURwU25SdWkyRHFlaVhZNFhlQ3FVYUFKeTBYbUE?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5hdjlEUzdwS3NKRFpUZkMzWXhTb3pTVVpxdDMyNVBsTDR1RmNLLVRYa3FvdkZKUnoyQkFmNkxYZWF1T3h2aVY5aGM3NVZXeVpNTUtzTUdDdkZqbGRMbkVtX2g0QThORlFPSlZKR1VPbHdxdTBTMGlNWE0yZHhjR00?oc=5)
+
+---
+
+### [57歳♥さゆり、“最大9センチ”円形脱毛症の現状を告白 前向きな姿勢に小田切ヒロも涙「『私は私』っていうのがすごく伝わる」](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XM0QzSXF5anZpZ0tIcmVzZFVqeWJHaERMNk1YeVNraDZpVHdRQWxZWXNLRlROdTE4RGppRGlnZkYtQ0JwMmZPeklPMWdZc0RZekpiNzNjb3dWREhyZlE?oc=5)
+
+2026-12-12
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XM0QzSXF5anZpZ0tIcmVzZFVqeWJHaERMNk1YeVNraDZpVHdRQWxZWXNLRlROdTE4RGppRGlnZkYtQ0JwMmZPeklPMWdZc0RZekpiNzNjb3dWREhyZlE?oc=5)
+
+---
 
 ### [「猿岩石が大っ嫌いだった」ドロンズ石本（53）、嫉妬と葛藤で円形脱毛症に…有吉弘行との現在の交流も明かす](https://news.google.com/rss/articles/CBMif0FVX3lxTE9SR2Z2aF9GZDYwWjRaWGN0QXJLMVRJWGQtRXlJSS0yWDR1RmhZMjk3cXNTcm9GRmozTnRPbE85WFhPeF92R3owR3c5bFNhM0xCUGpiRHhEdk5qQU9nOHJSd0dCZzVzQnZ0T3lYTEx5VGpWMHh2cmpzVG1tRXFOLVE?oc=5)
 
 2026-12-12
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9SR2Z2aF9GZDYwWjRaWGN0QXJLMVRJWGQtRXlJSS0yWDR1RmhZMjk3cXNTcm9GRmozTnRPbE85WFhPeF92R3owR3c5bFNhM0xCUGpiRHhEdk5qQU9nOHJSd0dCZzVzQnZ0T3lYTEx5VGpWMHh2cmpzVG1tRXFOLVE?oc=5)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9SR2Z2aF9GZDYwWjRaWGN0QXJLMVRJWGQtRXlJSS0yWDR1RmhZMjk3cXNTcm9GRmozTnRPbE85WFhPeF92R3owR3c5bFNhM0xCUGpiRHhEdk5qQU9nOHJSd0dCZzVzQnZ0T3lYTEx5VGpWMHh2cmpzVG1tRXFOLVE?oc=5) · [ABEMA TIMES](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SZUk2SGxaRy1Pb1hWd0EzbC1rbWkxU01NcGpJZzlnZEh3RXdTWm9qN2VleUM0M2NlT1NCZ0c2cmlpVDVFNEo4Q05KNTJBVEdOdlVVNndFUy1iUQ?oc=5)
 
 ---
 
@@ -46,22 +142,6 @@ last_modified_at: 2026-12-12
 2026-12-05
 
 出典: [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiX0FVX3lxTE92RDRkck1CTHVuUFRCaW5HeWkyTTcwLUxjblA3Vy05eVMxYXRWOThQeExjMTE0bUtXd2Z6c2ZHV002VzZyQzM4c0RSRFN2X0g1YWhYRm5xSlVfcHpVa2Nv?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2ZTVwVE13YWFxLU9KVXYyb09LQkhndV9rc3B2eXJhbUxoZXR5LXZUVWV1RlNYVF82TTU0Z000cTV0ZS1DcU5Kekhvaml1WnQtS2VaTUYxU0FMN1hxRk5J?oc=5)
-
----
-
-### [円形脱毛症治療に革命！治りにくい人にも効く薬、そのしくみとは](https://news.google.com/rss/articles/CBMia0FVX3lxTE84NDlmTHpXeDJMY0hnMkFKdTBRUjhsdGdRZGJsYUdyQ1pKRVliZ2Y0bUxHTzJaRmNZVmlEYWpBeHBaUjlOQnZKX3VBREd4WlNmOHF3SWFWMTZQSWpoWHVCeU5iRGlETDJPZDI4?oc=5)
-
-2026-12-05
-
-出典: [日本経済新聞](https://news.google.com/rss/articles/CBMia0FVX3lxTE84NDlmTHpXeDJMY0hnMkFKdTBRUjhsdGdRZGJsYUdyQ1pKRVliZ2Y0bUxHTzJaRmNZVmlEYWpBeHBaUjlOQnZKX3VBREd4WlNmOHF3SWFWMTZQSWpoWHVCeU5iRGlETDJPZDI4?oc=5)
-
----
-
-### [円形脱毛症 症状は様々…気づいたら すぐ皮膚科](https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3ZGLUcwOU96STFwZURYd09QY19fYmdLOUpHR0VZczRpVktyekZVcTZxOVZhNTM0cHdWR0s0dndjeEF3QTVXcEtHNGs1a1FNMFROX0t1YjVVLUxyZXFxUGk1OUFBX1pwUEFRVXFEbHV1VDF1NUdaU3lrdlkxQzNTN2dHRVgtbGZ1NVZONGNfWnpZWkNXTWc?oc=5)
-
-2026-12-03
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3ZGLUcwOU96STFwZURYd09QY19fYmdLOUpHR0VZczRpVktyekZVcTZxOVZhNTM0cHdWR0s0dndjeEF3QTVXcEtHNGs1a1FNMFROX0t1YjVVLUxyZXFxUGk1OUFBX1pwUEFRVXFEbHV1VDF1NUdaU3lrdlkxQzNTN2dHRVgtbGZ1NVZONGNfWnpZWkNXTWc?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "腎結石 (nephrolithiasis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "腎結石 (nephrolithiasis) に関する健康ニュース。ニュース 1 件、関連医薬品 1 件。"
+description: "腎結石 (nephrolithiasis) に関する健康ニュース。ニュース 3 件、関連医薬品 1 件。"
 permalink: /news/nephrolithiasis/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-14
 ---
 
 # 腎結石 (nephrolithiasis) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="腎結石 (nephrolithiasis) に関するニュースは？">
-<strong>腎結石 (nephrolithiasis)</strong> には現在 <strong>1 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>腎結石 (nephrolithiasis)</strong> には現在 <strong>3 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 関連ニュース（1 件）
+## 関連ニュース（3 件）
+
+### [同大学で行われた内視鏡による腎結石除去手術2件がテレビで生中継された。](https://news.google.com/rss/articles/CBMimgFBVV95cUxOYi0zd2FqRGkzMk1DR3lqQzRBOE5EaGl4NmR4d1A0QlVDdlZramN4T2V6UUU2aG1zanhQdVlxZV9ZVXFERnVRRXY1dmF3TlNyazJoa1VidmhKazlSdHBwcWpET191RF8wM0tNUDh1MDF4ODE4cVZndThUUVU0bHJwbHJRaXpQSTd4Q1QtaVFNQV95WTBkbU5VQWFn?oc=5)
+
+2026-12-14
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOYi0zd2FqRGkzMk1DR3lqQzRBOE5EaGl4NmR4d1A0QlVDdlZramN4T2V6UUU2aG1zanhQdVlxZV9ZVXFERnVRRXY1dmF3TlNyazJoa1VidmhKazlSdHBwcWpET191RF8wM0tNUDh1MDF4ODE4cVZndThUUVU0bHJwbHJRaXpQSTd4Q1QtaVFNQV95WTBkbU5VQWFn?oc=5)
+
+---
+
+### [腎結石、6mm以下も除去で再発抑制に有効か／NEJM｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PaFlWejhCenJMNDByMEU1OXBBcEpfTFFuaWI2SndENFB1ZG16Y29RNFBrT2N0NVFCcHVQMkdibDdjT0FLZ2FVZTJmUkpVc2tEd0F5WTZ2OEdsTWd0UlNB?oc=5)
+
+2026-12-09
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PaFlWejhCenJMNDByMEU1OXBBcEpfTFFuaWI2SndENFB1ZG16Y29RNFBrT2N0NVFCcHVQMkdibDdjT0FLZ2FVZTJmUkpVc2tEd0F5WTZ2OEdsTWd0UlNB?oc=5)
+
+---
 
 ### [新たな研究により、腎結石の再発を防ぐことができる簡単な習慣が明らかになった。](https://news.google.com/rss/articles/CBMimwFBVV95cUxNUW5vVFU0VXQ5VU9VZkhiR0N0aHZOQ29YTmhYY2JkZ3cyZU5HbnoyUnFDQUxhcUx0cnRadFlDYmhkS05jZWczSGoxMnBKeGFxMVRvVDlrMEhDMldaOTRvNURjZ3ZLVE44aGJReVNsbmREUzh0MVdsTlRZbnRqdHRJMFdvaUxwU0RjRjV2U0p4Qjg4aWpVbFRpb0tPSQ?oc=5)
 

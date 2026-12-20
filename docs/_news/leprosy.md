@@ -3,9 +3,9 @@ layout: default
 title: "ハンセン病 (leprosy) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "ハンセン病 (leprosy) に関する健康ニュース。ニュース 8 件、関連医薬品 2 件。"
+description: "ハンセン病 (leprosy) に関する健康ニュース。ニュース 9 件、関連医薬品 2 件。"
 permalink: /news/leprosy/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # ハンセン病 (leprosy) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="ハンセン病 (leprosy) に関するニュースは？">
-<strong>ハンセン病 (leprosy)</strong> には現在 <strong>8 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>ハンセン病 (leprosy)</strong> には現在 <strong>9 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 関連ニュース（8 件）
+## 関連ニュース（9 件）
 
 ### [台湾のハンセン病療養所で、強制退去に抗う人々を記録「大風之島」](https://news.google.com/rss/articles/CBMiV0FVX3lxTE40WTRoZE9vYlFqMUlMaEdIS25CUXpwX0NmVWZzak5NVUNXTTFrUWJieTZRejBRNE1TTWpsRzRDTnE3cDh3OFNGUzRHWUdtRWhza1h0anNRaw?oc=5)
 
@@ -62,6 +62,14 @@ last_modified_at: 2026-12-13
 2026-12-10
 
 出典: [毎日新聞](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FV2hKYUtibWo2UWJFQmdGWlNWQ0FfdUhyQWgtNHp2YkJCRFdzcWozWjlCVEcwQndXN2lFWkhkMThNZ2NEVFcwYUJFakk4YVdWdlpZeUQxTE5KbXBCMElLbEg3emViWjhV?oc=5)
+
+---
+
+### [ハンセン病について](https://news.google.com/rss/articles/CBMinAFBVV95cUxNMWdqeXdSaUJ0Rk9RX2p2N292YU1RcGozSGZyc3lBYUZiLVJMQUVtdGVIZENJMTBGX0lLWWwySnFEMTlyX0JmS1dHRzlOT01vSnhyZlBzMjZmaW5aMjE5cWxmMDFMVVVZUnl3aFk2c21UYWpJbzdzQUxKVXA4Z1N1Y0diTXo4b214S1BqMDFNd3ljTU50Znd0SjZ6Yk8?oc=5)
+
+2026-12-10
+
+出典: [堺市](https://news.google.com/rss/articles/CBMinAFBVV95cUxNMWdqeXdSaUJ0Rk9RX2p2N292YU1RcGozSGZyc3lBYUZiLVJMQUVtdGVIZENJMTBGX0lLWWwySnFEMTlyX0JmS1dHRzlOT01vSnhyZlBzMjZmaW5aMjE5cWxmMDFMVVVZUnl3aFk2c21UYWpJbzdzQUxKVXA4Z1N1Y0diTXo4b214S1BqMDFNd3ljTU50Znd0SjZ6Yk8?oc=5)
 
 ---
 

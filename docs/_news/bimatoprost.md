@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Bimatoprost に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/bimatoprost/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # Bimatoprost 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Bimatoprost に関するニュースは？">
-<strong>Bimatoprost</strong> には現在 <strong>17 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Bimatoprost</strong> には現在 <strong>24 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,67 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/bimatoprost/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（17 件）
+## 関連ニュース（24 件）
+
+### [わずか数か月で髪も眉毛もまつ毛も失った……26歳で全身性脱毛症を発症した女性 恋愛も結婚も諦めていた彼女が35歳で気づいた本心 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9sdFUzRHkyQmVLZWhacDdDZFpqdXlSNWRscWpsbkN3dFVzTHlqTVFIZ0xqYzdHeXdreGhMWEJPTURkZDJoX2tqOFBYQ0g5SGdSaFBoQkplZ05BTmtHaFBiR280UjZPam96RWZSVEFB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">脱毛症</span>
+
+<span class="news-basis">対応：「脱毛症」→ 予測適応症「脱毛症 (alopecia)」（L5）</span>
+
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9sdFUzRHkyQmVLZWhacDdDZFpqdXlSNWRscWpsbkN3dFVzTHlqTVFIZ0xqYzdHeXdreGhMWEJPTURkZDJoX2tqOFBYQ0g5SGdSaFBoQkplZ05BTmtHaFBiR280UjZPam96RWZSVEFB?oc=5)
+
+---
+
+### [野菜やナッツをよく食べる人は緑内障が少ない？ - 大紀元 エポックタイムズ](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sUWRpdXRMdVZvY283NXA2NXprNnZ0dFBSTGpxbWRWV0xSenFXbFVidzZkVGlLblJkbk0xVVpWU1NzdGFIZFFBazZvd0VKR1hfTTRIaUU4UUhrc2p6Q0HSAV5BVV95cUxPbFFkaXV0THVWb2NvNzVwNjV6azZ2dHRQUkxqcW1kVldMUnpxV2xVYnc2ZFRpS25SZG5NMVVaVlNTc3RhSGRRQWs2b3dFSkdYX000SGlFOFFIa3NqekNB?oc=5)
+
+2026-12-17 <span class="news-indication-tag">緑内障</span>
+
+<span class="news-basis">対応：「緑内障」→ 既存の適応症</span>
+
+出典: [大紀元 エポックタイムズ](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sUWRpdXRMdVZvY283NXA2NXprNnZ0dFBSTGpxbWRWV0xSenFXbFVidzZkVGlLblJkbk0xVVpWU1NzdGFIZFFBazZvd0VKR1hfTTRIaUU4UUhrc2p6Q0HSAV5BVV95cUxPbFFkaXV0THVWb2NvNzVwNjV6azZ2dHRQUkxqcW1kVldMUnpxV2xVYnc2ZFRpS25SZG5NMVVaVlNTc3RhSGRRQWs2b3dFSkdYX000SGlFOFFIa3NqekNB?oc=5)
+
+---
+
+### [ものもらいで受診して「緑内障」が見つかることも？ 目の気になる症状は早めに眼科へ](https://news.google.com/rss/articles/CBMiX0FVX3lxTE42eFJUR2pDTFpyZ1hUREs2Vk0xQ2g1MkJOZzg4N0ZoR3hXdWgxQ0xGeXFOM1pXMXA3N2dNZzBBem0tRFZJT20wOWlTbDN1OEhIZHZNalMwY0VCOHpYZWtZ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">緑内障</span>
+
+<span class="news-basis">対応：「緑内障」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE42eFJUR2pDTFpyZ1hUREs2Vk0xQ2g1MkJOZzg4N0ZoR3hXdWgxQ0xGeXFOM1pXMXA3N2dNZzBBem0tRFZJT20wOWlTbDN1OEhIZHZNalMwY0VCOHpYZWtZ?oc=5)
+
+---
+
+### [「スポーツウィッグ®だからできる」ー脱毛症当事者の実体験から生まれたスポーツができる医療用ウィッグを手がける株式会社ハリイの想いー](https://news.google.com/rss/articles/CBMiYkFVX3lxTE45UXlJUThIZEw1YWNNZVpvaFR0U3JWS0FEM3ZLcjJOOTBlRWFVU29iZDJQaVdabVpQX3VZYzB3OGZrNFFZelJKM3h4U0FGdGJ1d0ZSVTREcGF4RktOUVhiNE9R?oc=5)
+
+2026-12-16 <span class="news-indication-tag">脱毛症</span>
+
+<span class="news-basis">対応：「脱毛症」→ 予測適応症「脱毛症 (alopecia)」（L5）</span>
+
+出典: [愛媛新聞](https://news.google.com/rss/articles/CBMiYkFVX3lxTE45UXlJUThIZEw1YWNNZVpvaFR0U3JWS0FEM3ZLcjJOOTBlRWFVU29iZDJQaVdabVpQX3VZYzB3OGZrNFFZelJKM3h4U0FGdGJ1d0ZSVTREcGF4RktOUVhiNE9R?oc=5)
+
+---
+
+### [緑内障患者の運転事故、視野障害と水平方向の視線の広がりが独立して関連…筑波大など調査](https://news.google.com/rss/articles/CBMiX0FVX3lxTE05aHFsSjBTVVlYUzBkX3dnU2huYlN2S3djcDFMMzBiQW1hT0drM3hRT3puLTFXSGlZRndUZEYtVDdZUDVuQmdDRzJ1Q1dtdXl1Vl9hVi1ockFZNjdIblZr?oc=5)
+
+2026-12-16 <span class="news-indication-tag">緑内障</span>
+
+<span class="news-basis">対応：「緑内障」→ 既存の適応症</span>
+
+出典: [レスポンス（Response.jp）](https://news.google.com/rss/articles/CBMiX0FVX3lxTE05aHFsSjBTVVlYUzBkX3dnU2huYlN2S3djcDFMMzBiQW1hT0drM3hRT3puLTFXSGlZRndUZEYtVDdZUDVuQmdDRzJ1Q1dtdXl1Vl9hVi1ockFZNjdIblZr?oc=5) · [レスポンス（Response.jp）](https://news.google.com/rss/articles/CBMickFVX3lxTE5iaFI5VFJ5eFdBc0xTZHRfQUMzV3BITUJad2J6OWo5X2VGV09oSVdFSHE0ZVgteWVDd2RaZTFIV2ljOEVwNDRkWEJUREF6eGI5ak1LVERiT1U3b2FvRjBNYkQ0RWZlX2ZLVTQyYjEyRWxpUQ?oc=5) · [レスポンス（Response.jp）](https://news.google.com/rss/articles/CBMijwFBVV95cUxPWTFxVWtTbU1GdGU5a3BwMnNMUHg2ZlROQ3NyTUxSMEkzcVhtU3FKM21RVFUyV0VvYVlNaWkwWDV2cVE1alpyc0ZtTy1qZkpLaVRhQXZzNm83QnUtN0dIREdjRmZtOWsxRUNIUVQxaGVQSllBcHZ0eENxYi1Sc1VyM3FaVTN0c3ZRZ3FaM3lvMA?oc=5)
+
+---
+
+### [緑内障で通院が続く70歳以上、外来の年間上限は21万6000円。高額療養費はどこで効く？70〜74歳は医療費が年108万円を超えたとき（LIMO）](https://news.google.com/rss/articles/CBMif0FVX3lxTE0yeDhnQk1HX3d3ZU9wS1hVLWdXTVBiRkJhRks4QVEtdEVUUDNIMkMtMGRKcUZtWkZZU2k5dGRTYXpVc2Ruck92cW1KMUZkZG56YVVwcVotT0Jnd3lPaVpuczlJamRmRGxDQTEzR1ZHWjJVRXY0eThzbG1EWjZGUmM?oc=5)
+
+2026-12-14 <span class="news-indication-tag">緑内障</span>
+
+<span class="news-basis">対応：「緑内障」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE0yeDhnQk1HX3d3ZU9wS1hVLWdXTVBiRkJhRks4QVEtdEVUUDNIMkMtMGRKcUZtWkZZU2k5dGRTYXpVc2Ruck92cW1KMUZkZG56YVVwcVotT0Jnd3lPaVpuczlJamRmRGxDQTEzR1ZHWjJVRXY0eThzbG1EWjZGUmM?oc=5)
+
+---
 
 ### [コメント | 中村江里子、57歳で「閉塞隅角緑内障」が判明し手術へ 医師から「すぐに手術の日程を決めてください！」](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KOWpqUXYzLVpEY2cwX2JtaWJ4aGRsWnlqOElLaVdrazhqYVpndzZ6VndyV1MwWWRLVVk5cUVmenlFVDNfLUY5MWd6QjE3a0FvVTJvcHNXU19WZw?oc=5)
 
@@ -74,23 +134,23 @@ last_modified_at: 2026-12-13
 
 ---
 
+### [PLAGUES・深沼元昭、脱毛症公表後の経過を報告「焦らず回復を待ちます」 血液検査を受けるも原因は不明（写真・画像 1/1）](https://news.google.com/rss/articles/CBMiogFBVV95cUxQOVlUQjE4TmtjdXFKMUVxd2F2Y2pYTDJYZWx3OUN0VWZxaGk3MmZrSm5VcXU0OW8yQi0yWU1OTVNnUWRGMDJReVlvdUQxc0QzQTdTQVlqTWhEdVVNQ1RybnZWc0F4aWp0Y25lY0p3RERvdUE2NjZsOWM1eXExXzRNRHVyeHJNOFpGZzR5N2x3bkJKVWh5MjE5b1RLOHk4S0dRQ1E?oc=5)
+
+2026-12-11 <span class="news-indication-tag">脱毛症</span>
+
+<span class="news-basis">対応：「脱毛症」→ 予測適応症「脱毛症 (alopecia)」（L5）</span>
+
+出典: [産経ニュース](https://news.google.com/rss/articles/CBMiogFBVV95cUxQOVlUQjE4TmtjdXFKMUVxd2F2Y2pYTDJYZWx3OUN0VWZxaGk3MmZrSm5VcXU0OW8yQi0yWU1OTVNnUWRGMDJReVlvdUQxc0QzQTdTQVlqTWhEdVVNQ1RybnZWc0F4aWp0Y25lY0p3RERvdUE2NjZsOWM1eXExXzRNRHVyeHJNOFpGZzR5N2x3bkJKVWh5MjE5b1RLOHk4S0dRQ1E?oc=5) · [オリコンニュース](https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2eUk3cjVjbUU4S2EtTnAtMG9jOHZCODRqM3VKdU43UHBJUlVyd0hWLUU1M1FkMWQtMHpyeDM3VkZUQzE0UEZjNlpsWU9zSDJKeV8wZS1R?oc=5)
+
+---
+
 ### [「緑内障」の初期症状は気づきにくい？失明を防ぐために知りたい“見え方のサイン” (2026年12月11日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SRU1nYzFBZWV4WlNPb0QxaENBVWY0MDhJeEY3WFVvQlg0djhtXzNmNURHZ0tfeHB5UTBORHZLbmhWMi1jdTJsRzUwU2pTUHBrM2FUT2JJOTRCZHNQUHc?oc=5)
 
 2026-12-10 <span class="news-indication-tag">緑内障</span>
 
 <span class="news-basis">対応：「緑内障」→ 既存の適応症</span>
 
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SRU1nYzFBZWV4WlNPb0QxaENBVWY0MDhJeEY3WFVvQlg0djhtXzNmNURHZ0tfeHB5UTBORHZLbmhWMi1jdTJsRzUwU2pTUHBrM2FUT2JJOTRCZHNQUHc?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE95aTRJWDZQX1h3cEJIdFcxTGN1aVFMbE1UTEx0SDByS2Q4ZUhnVDNrb1JZMG1MUkctN1Z3TGhmaUJtM2hHYnlaTkdGQXVVajNpQ0tjdWtUTEVWaFRETFdyLTF4ZXNPVVoxbXZGT3Z0QnFoS3VhajJUMDJ2TkE?oc=5)
-
----
-
-### [緑内障で通院が続く70歳以上、外来の年間上限は21万6000円。高額療養費はどこで効く？70〜74歳は医療費が年108万円を超えたとき（LIMO）](https://news.google.com/rss/articles/CBMif0FVX3lxTE0yeDhnQk1HX3d3ZU9wS1hVLWdXTVBiRkJhRks4QVEtdEVUUDNIMkMtMGRKcUZtWkZZU2k5dGRTYXpVc2Ruck92cW1KMUZkZG56YVVwcVotT0Jnd3lPaVpuczlJamRmRGxDQTEzR1ZHWjJVRXY0eThzbG1EWjZGUmM?oc=5)
-
-2026-12-10 <span class="news-indication-tag">緑内障</span>
-
-<span class="news-basis">対応：「緑内障」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE0yeDhnQk1HX3d3ZU9wS1hVLWdXTVBiRkJhRks4QVEtdEVUUDNIMkMtMGRKcUZtWkZZU2k5dGRTYXpVc2Ruck92cW1KMUZkZG56YVVwcVotT0Jnd3lPaVpuczlJamRmRGxDQTEzR1ZHWjJVRXY0eThzbG1EWjZGUmM?oc=5)
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SRU1nYzFBZWV4WlNPb0QxaENBVWY0MDhJeEY3WFVvQlg0djhtXzNmNURHZ0tfeHB5UTBORHZLbmhWMi1jdTJsRzUwU2pTUHBrM2FUT2JJOTRCZHNQUHc?oc=5)
 
 ---
 
@@ -101,6 +161,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">対応：「緑内障」→ 既存の適応症</span>
 
 出典: [LIMO | くらしとお金の経済メディア](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9GN1dxcEY2NGdsMkI3UWZOajBHdmsxREFaY3ZiT2FVeHE0bUlfYXd5WGFkUEg4RUZtR0kySmhfLUFEaEF5UHAwa2pnWGU?oc=5)
+
+---
+
+### [脱毛症公表のミュージシャン「毛穴も10分の１になったかのようなつるつるな感じ」現状を説明](https://news.google.com/rss/articles/CBMilgFBVV95cUxPMEs2ZkVZb3ZJTlFpVk1MYXZZVmZ6dlR5Wkp5Q3BZckxCM3VmT0ZVUUpITW0tQ0djeE5meWVUY25IeGRReUZCNHpMd2dTZVFGcUJUZ29DNkxGV3BXSHJfX3pJUGdINkFfdktoNUFtdVdSTHJuYVlDSEZqMTFCbFlMLW5LMUs2UjBQSldqMGlvcW9tOHo4ekE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">脱毛症</span>
+
+<span class="news-basis">対応：「脱毛症」→ 予測適応症「脱毛症 (alopecia)」（L5）</span>
+
+出典: [日刊スポーツ](https://news.google.com/rss/articles/CBMilgFBVV95cUxPMEs2ZkVZb3ZJTlFpVk1MYXZZVmZ6dlR5Wkp5Q3BZckxCM3VmT0ZVUUpITW0tQ0djeE5meWVUY25IeGRReUZCNHpMd2dTZVFGcUJUZ29DNkxGV3BXSHJfX3pJUGdINkFfdktoNUFtdVdSTHJuYVlDSEZqMTFCbFlMLW5LMUs2UjBQSldqMGlvcW9tOHo4ekE?oc=5) · [日刊スポーツ](https://news.google.com/rss/articles/CBMid0FVX3lxTE9oVGlWSWcxNXh1ZHQ5MW5YWE5aSGFPcHVtX29oRTZqczQwQWxrRl9WaTJBSmdickIzUl9NZ040NzFDWEFIV2VsY2hZVFZkYXJTYmZQOU1KdGR4QWZjanRKN0YxNzJFOTNjS2hCR2VaMEhWc184RTVV0gF_QVVfeXFMTTNid2hIMUlJMTF2RHdzdlAzdGJpLU51aVBrbmp2U3cxcnpoYnlUMVFjXzVndWY2UXk3ZG1zZmVZMVRLV2tXSFNhZnh3U0VTMVFMeTlhUVd4WENPcU5TajhQcV9WMHU3blN6QlBGRExOQ2hZVzI3aDBKRmVkN2JXQQ?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOYld2VDlRaXNTd3gwLXJTTUxDeXJwUWZiYmJwekNORlZYSWlsM2JhMUthekZkV2VjeFV4RDJZbFJkdTlCT3U4MUdtSGlmWHFNVUZleWRDcWhRc3dzSFVHVkM1VE10QXdIb3NaODZiMWl0OVQ1X2VNSFNUdXBFZUNoNUk5dV9nbVEzdEJGUmlB?oc=5)
 
 ---
 

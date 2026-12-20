@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Tolvaptan に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/tolvaptan/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # Tolvaptan 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Tolvaptan に関するニュースは？">
-<strong>Tolvaptan</strong> には現在 <strong>3 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>Tolvaptan</strong> には現在 <strong>5 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/tolvaptan/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（3 件）
+## 関連ニュース（5 件）
+
+### [肝臓がんは肝硬変がなくても発症する可能性があります。B型肝炎ウイルスに感染している場合は、決して油断しないでください。](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZjAxOXhzOU9iT0xuSmd1enFHSjhRMi1zNlphUVUxYjdfRGN0N194bzdaZndQYUhvR2ktMEQ4N1FWVXVxMGdYcUVkMUNBcVNPb2VEWGcyX1BWc0R5eDExYS1mVmptSVcxT0ZSVzA2S09rcXRPNFcyU2t5TXJNck5qY29UbzludjdVMUMtaU5ySHJ3ZWN4WXZSSzgweTNuLVE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">肝臓がん</span> <span class="news-indication-tag">B型肝炎</span> <span class="news-indication-tag">肝硬変</span>
+
+<span class="news-basis">対応：「肝硬変」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZjAxOXhzOU9iT0xuSmd1enFHSjhRMi1zNlphUVUxYjdfRGN0N194bzdaZndQYUhvR2ktMEQ4N1FWVXVxMGdYcUVkMUNBcVNPb2VEWGcyX1BWc0R5eDExYS1mVmptSVcxT0ZSVzA2S09rcXRPNFcyU2t5TXJNck5qY29UbzludjdVMUMtaU5ySHJ3ZWN4WXZSSzgweTNuLVE?oc=5)
+
+---
+
+### [毎日3〜4杯のコーヒーで肝硬変・肝がんリスク低下 35万人研究が明らかに - VOCO News](https://news.google.com/rss/articles/CBMie0FVX3lxTE1uOVFvVEV1RnZ1UHdyZzVMUUNGTUFqRWQwQWNwSmxTdkxNa0RhQTNuQnVVcFZKYXpOaDVud2xqazlHOXpqd2kyY21pLUFwQnl0dUlRWXJrb0JxUU4zVVRUOExqUnUyZktVMW9LOXJKN3hmZmJzTDZBR0hCVQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">肝がん</span> <span class="news-indication-tag">肝硬変</span>
+
+<span class="news-basis">対応：「肝硬変」→ 既存の適応症</span>
+
+出典: [VOCO News](https://news.google.com/rss/articles/CBMie0FVX3lxTE1uOVFvVEV1RnZ1UHdyZzVMUUNGTUFqRWQwQWNwSmxTdkxNa0RhQTNuQnVVcFZKYXpOaDVud2xqazlHOXpqd2kyY21pLUFwQnl0dUlRWXJrb0JxUU4zVVRUOExqUnUyZktVMW9LOXJKN3hmZmJzTDZBR0hCVQ?oc=5)
+
+---
 
 ### [コーヒー摂取量が多いほど肝硬変・肝細胞がんリスク低下｜CareNet.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXQ2JmdEJXbFZGQW5fVkVQckxBa0hYakRaSk1QREgxMWFjZzZCaWg4SDJkLVNyb0RmUjlvdU04ZThpb21mQWNJZVJ2SV9QWlNDemhKbzlhTzU2Zw?oc=5)
 

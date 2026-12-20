@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Naratriptan に関する健康ニュース。予測適応症 2 件。"
 permalink: /news/naratriptan/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-19
 ---
 
 # Naratriptan 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Naratriptan に関するニュースは？">
-<strong>Naratriptan</strong> には現在 <strong>7 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
+<strong>Naratriptan</strong> には現在 <strong>10 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,37 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/naratriptan/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（7 件）
+## 関連ニュース（10 件）
+
+### [髄膜炎菌感染症は、発熱や頭痛といった症状が見過ごされやすいため、危険な病気である。](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZnhCZUlNSk1YOUlpbDZQWFRRWlVwWnVlQTFNdjZQR2g2ZWlwNEF3emZZaDZmel8zd09TeDhOWWp3cVZCQWIwUVdKZlNuNDFpWEVmMTNkbWxwVFJGNnNYRFYyYTIzV0xMY2MxMDl0bzJaaW1xNlhwMk93ZDVZMWE1MFNpaW95VVhrd3dFLS11LXJGS1BST2MzYQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">頭痛</span>
+
+<span class="news-basis">対応：「頭痛」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZnhCZUlNSk1YOUlpbDZQWFRRWlVwWnVlQTFNdjZQR2g2ZWlwNEF3emZZaDZmel8zd09TeDhOWWp3cVZCQWIwUVdKZlNuNDFpWEVmMTNkbWxwVFJGNnNYRFYyYTIzV0xMY2MxMDl0bzJaaW1xNlhwMk93ZDVZMWE1MFNpaW95VVhrd3dFLS11LXJGS1BST2MzYQ?oc=5)
+
+---
+
+### [頭痛、長引く発熱、16歳の少女が白血病を発症](https://news.google.com/rss/articles/CBMipgFBVV95cUxPUEhXa29lUjgzTmlrekhESmxHNzlqYWdIaEtJYlhITjktVVlLbFE2TjREUklXYXFrS0tmU3ItUXkxMUEydjg2aV9McDZmNE9pQ2gtUTZLb21fOGRnaWxfdFlnS0Jab01ocnk1UDlYd29hdmZ1bC1FS0dLZGhvaDBIZEVXSXdwUERrak9GLXdDakcwSWJzY0VfUGJYUE5PMnNKeU1raEx3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">頭痛</span> <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「頭痛」→ 既存の適応症</span>
+
+出典: [Laodong.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxPUEhXa29lUjgzTmlrekhESmxHNzlqYWdIaEtJYlhITjktVVlLbFE2TjREUklXYXFrS0tmU3ItUXkxMUEydjg2aV9McDZmNE9pQ2gtUTZLb21fOGRnaWxfdFlnS0Jab01ocnk1UDlYd29hdmZ1bC1FS0dLZGhvaDBIZEVXSXdwUERrak9GLXdDakcwSWJzY0VfUGJYUE5PMnNKeU1raEx3?oc=5)
+
+---
+
+### [｢痛み止めを飲むほど頭痛がひどくなる｣残酷なワナ…"片頭痛持ち"の医師が実体験と医学の知見から明かす､本当に効く薬](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TS3RQZFVHX1R6Yzd5VFBVY1hsZ1IxTTl4LW9YZjZxbGtJWG13ZDExSzd2YzdsYy0wdzJpUmJqU2FxYnhzdE81cDdVQ3lKY0pKejBhSnhlbktTNnM?oc=5)
+
+2026-12-15 <span class="news-indication-tag">片頭痛</span>
+
+<span class="news-basis">対応：「片頭痛」→ 既存の適応症</span>
+
+出典: [東洋経済オンライン](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TS3RQZFVHX1R6Yzd5VFBVY1hsZ1IxTTl4LW9YZjZxbGtJWG13ZDExSzd2YzdsYy0wdzJpUmJqU2FxYnhzdE81cDdVQ3lKY0pKejBhSnhlbktTNnM?oc=5)
+
+---
 
 ### [バクマイ病院の医師らは、危険な頭痛の症状について警告を発している。](https://news.google.com/rss/articles/CBMikAFBVV95cUxOalgwLTVEYnJzWTNVQkx4U3lrWTNPV2F1ZVdRazQ3SFBnYUhUaC1LcXdzNklpNUxMaF8yTzVNLWRCeFk0dEEwaTRqUXpHZUJOZ1hMX2pGZHA5WTRGbS1MY2U3X2ZqWXE4ZUlINzNnYXhfNGgxeDJjdXktV3lyWDlXS2VvNUNrZVNEVi03NTBUNXg?oc=5)
 

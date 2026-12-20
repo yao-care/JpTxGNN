@@ -3,9 +3,9 @@ layout: default
 title: "若年性パーキンソン病 (paralysis agitans, juvenile, of hunt) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "若年性パーキンソン病 (paralysis agitans, juvenile, of hunt) に関する健康ニュース。ニュース 2 件、関連医薬品 3 件。"
+description: "若年性パーキンソン病 (paralysis agitans, juvenile, of hunt) に関する健康ニュース。ニュース 4 件、関連医薬品 3 件。"
 permalink: /news/paralysis-agitans-juvenile-of-hunt/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
 # 若年性パーキンソン病 (paralysis agitans, juvenile, of hunt) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="若年性パーキンソン病 (paralysis agitans, juvenile, of hunt) に関するニュースは？">
-<strong>若年性パーキンソン病 (paralysis agitans, juvenile, of hunt)</strong> には現在 <strong>2 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>若年性パーキンソン病 (paralysis agitans, juvenile, of hunt)</strong> には現在 <strong>4 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -32,13 +32,29 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## 関連ニュース（2 件）
+## 関連ニュース（4 件）
 
 ### [【闘病】突然歩けなくなった原因は『若年性パーキンソン病』 目と鼻の先のコンビニに5分以上…(メディカルドック)](https://news.yahoo.co.jp/articles/53f9f9324d3909f09854c57a69a5d668dee443a1?source=rss)
 
 2026-12-12
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/53f9f9324d3909f09854c57a69a5d668dee443a1?source=rss)
+
+---
+
+### [30代で「若年性パーキンソン病」と診断。症状を公開した動画が400万再生…難病とともに生きるイラストレーターの思い](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BUmRXM0l1ajNYNk9pMWIyUUtNMmJoTUdnTUY3OGNHSWtzcnRtR25MeXdjQTV4WVB4aEFMZnFxNlJFM2Q2QkhNODJ4ZTdZWE0?oc=5)
+
+2026-12-08
+
+出典: [TRILL](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BUmRXM0l1ajNYNk9pMWIyUUtNMmJoTUdnTUY3OGNHSWtzcnRtR25MeXdjQTV4WVB4aEFMZnFxNlJFM2Q2QkhNODJ4ZTdZWE0?oc=5)
+
+---
+
+### [「若年性パーキンソン病」でも支援が受けられず、子どもはヤングケアラーに…30代で難病と診断された母が直面した現実](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBsZTQtOFM0V3ZpM1lqR0VsOWFpV2JySDhCZ09vblY0dE83SHViVFdlU211ZmJlYWN0dXY5djB2Sm1xbTR3ajBzdURFUFQ4YkE?oc=5)
+
+2026-12-08
+
+出典: [TRILL](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBsZTQtOFM0V3ZpM1lqR0VsOWFpV2JySDhCZ09vblY0dE83SHViVFdlU211ZmJlYWN0dXY5djB2Sm1xbTR3ajBzdURFUFQ4YkE?oc=5)
 
 ---
 

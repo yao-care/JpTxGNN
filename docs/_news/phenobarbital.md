@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Phenobarbital に関する健康ニュース。予測適応症 3 件。"
 permalink: /news/phenobarbital/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # Phenobarbital 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Phenobarbital に関するニュースは？">
-<strong>Phenobarbital</strong> には現在 <strong>20 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
+<strong>Phenobarbital</strong> には現在 <strong>29 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,97 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/phenobarbital/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（20 件）
+## 関連ニュース（29 件）
+
+### [「不眠症」の薬レンボレキサント、レビュー投稿者の約7割が副作用を報告　“服用者の7割”ではない理由を医師が解説(メディカルドック)](https://news.yahoo.co.jp/articles/931ef6aaecd30e09274240fa74b01a375ae5ab76?source=rss)
+
+2026-12-17 <span class="news-indication-tag">不眠症</span>
+
+<span class="news-basis">対応：「不眠症」→ 既存の適応症</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/931ef6aaecd30e09274240fa74b01a375ae5ab76?source=rss)
+
+---
+
+### [実は若者にも多い「寝つきの悪さ」、睡眠薬は無効　原因と改善法を専門医が解説(ナショナル ジオグラフィック日本版)](https://news.yahoo.co.jp/articles/5e126ccd16aace5106582452bb44f3ac9b707c21?source=rss)
+
+2026-12-17 <span class="news-indication-tag">不眠症</span>
+
+<span class="news-basis">対応：「不眠症」→ 既存の適応症</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/5e126ccd16aace5106582452bb44f3ac9b707c21?source=rss)
+
+---
+
+### [アルカーメス株が12%上昇、睡眠障害薬の第2相試験で良好な結果 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTE96UUhqY3VRX1AzTmZDZnFLSGdsYXhwLUJCaVFCYi1KOTJnMXBZYmctVUk4VnhHbl9tZTgwUlNLbGhGdnMtdjh3bnlzWTVjRnRmSlJkdXF1Q2RBTHhfamoxai1rbmhwLVBZalVjRnlFSjM?oc=5)
+
+2026-12-16 <span class="news-indication-tag">睡眠障害</span>
+
+<span class="news-basis">対応：「睡眠障害」→ 既存の適応症</span>
+
+出典: [Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTE96UUhqY3VRX1AzTmZDZnFLSGdsYXhwLUJCaVFCYi1KOTJnMXBZYmctVUk4VnhHbl9tZTgwUlNLbGhGdnMtdjh3bnlzWTVjRnRmSlJkdXF1Q2RBTHhfamoxai1rbmhwLVBZalVjRnlFSjM?oc=5)
+
+---
+
+### [アルカーメスの睡眠障害薬、フェーズ2試験で主要評価項目を達成 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTE94X0FvbXkwUUZ2VUpCSEF6RENGbmxkMHBiMm8tYXNPdWlOR2FBNTF5VnVRaVM3X3dkdncxR2tNUG1fZzNsd3VLOEVna0k4S0RVUlEyb1hieU1EYVNWaVN1d3lndU4yd1lFOFpEcDlMUm8?oc=5)
+
+2026-12-16 <span class="news-indication-tag">睡眠障害</span>
+
+<span class="news-basis">対応：「睡眠障害」→ 既存の適応症</span>
+
+出典: [Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTE94X0FvbXkwUUZ2VUpCSEF6RENGbmxkMHBiMm8tYXNPdWlOR2FBNTF5VnVRaVM3X3dkdncxR2tNUG1fZzNsd3VLOEVna0k4S0RVUlEyb1hieU1EYVNWaVN1d3lndU4yd1lFOFpEcDlMUm8?oc=5)
+
+---
+
+### [睡眠障害による健康リスクに関する警告。](https://news.google.com/rss/articles/CBMihAFBVV95cUxPUnpQUHJaQVJnUG9uWVVwTTNlWS1nZUtPblRNTDVvcFg0TFdUY2N6OE9QVmdhOTBac0pXcS05dkNnOWlQUmxnRUpwNnRiVndLOEpKaENlZWQ0c0xia0J0UTZVdW5la21EX2RFamt3ZG5zalU3NldHWVRxNS0teXRYRHY5UnM?oc=5)
+
+2026-12-14 <span class="news-indication-tag">睡眠障害</span>
+
+<span class="news-basis">対応：「睡眠障害」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxPUnpQUHJaQVJnUG9uWVVwTTNlWS1nZUtPblRNTDVvcFg0TFdUY2N6OE9QVmdhOTBac0pXcS05dkNnOWlQUmxnRUpwNnRiVndLOEpKaENlZWQ0c0xia0J0UTZVdW5la21EX2RFamt3ZG5zalU3NldHWVRxNS0teXRYRHY5UnM?oc=5)
+
+---
+
+### [長期間の不眠症に悩まされていたその女性は、繰り返し夢遊病の症状を経験した。](https://news.google.com/rss/articles/CBMihwFBVV95cUxNOHRMWGxHZGV0UlhLUE1nSWIyd1pFOE5XWnRWUkNaOHRZd0RRVDFLelJxd2pwOEhQOUxzNHRMTEJQOUp0VlFVWnBfWEZ0bnV5bkp1NFh5WVJyU01GRUZpVU84MHRFWkF5dVF4MFdXdlkxN3c4cHVZYldNOE95WENYZFJtZm1UUE0?oc=5)
+
+2026-12-14 <span class="news-indication-tag">不眠症</span>
+
+<span class="news-basis">対応：「不眠症」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxNOHRMWGxHZGV0UlhLUE1nSWIyd1pFOE5XWnRWUkNaOHRZd0RRVDFLelJxd2pwOEhQOUxzNHRMTEJQOUp0VlFVWnBfWEZ0bnV5bkp1NFh5WVJyU01GRUZpVU84MHRFWkF5dVF4MFdXdlkxN3c4cHVZYldNOE95WENYZFJtZm1UUE0?oc=5)
+
+---
+
+### [不眠症や長期にわたるストレスは、夢遊病の発作を引き起こす可能性がある。](https://news.google.com/rss/articles/CBMijgFBVV95cUxQWF9qZUtTQUg5SXdEYzdXeTRWWnpNc0pCYkZiZEhoYkVlT3lNSktFcU1EM2xmVWhHRjRvbXZYS3BjWFN1UHhzOFFjblBoX2JCRjVfMmJ0REpucnM4T0xGcnZfVG9tUENCY2M0aGhPRkxoUktYYlhqUEh5MWdodERza3RNNUhRRjh0ekR6LW5B?oc=5)
+
+2026-12-14 <span class="news-indication-tag">不眠症</span>
+
+<span class="news-basis">対応：「不眠症」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxQWF9qZUtTQUg5SXdEYzdXeTRWWnpNc0pCYkZiZEhoYkVlT3lNSktFcU1EM2xmVWhHRjRvbXZYS3BjWFN1UHhzOFFjblBoX2JCRjVfMmJ0REpucnM4T0xGcnZfVG9tUENCY2M0aGhPRkxoUktYYlhqUEh5MWdodERza3RNNUhRRjh0ekR6LW5B?oc=5)
+
+---
+
+### [「不眠症」の薬レンボレキサント、レビュー投稿者の約7割が副作用を報告 “服用者の7割”ではない理由を医師が解説](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1rd0xaRlFwOUhnRXVmNXZfb1FvMWpHcnhxOGc0eC1HWlpkUW5oWmhMWnk5ZDFkRkxkVE9JS1F1WG5nZnpocGRrV0lQZDFYV3JVQV9FcW9pZw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">不眠症</span>
+
+<span class="news-basis">対応：「不眠症」→ 既存の適応症</span>
+
+出典: [メディカルドック](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1rd0xaRlFwOUhnRXVmNXZfb1FvMWpHcnhxOGc0eC1HWlpkUW5oWmhMWnk5ZDFkRkxkVE9JS1F1WG5nZnpocGRrV0lQZDFYV3JVQV9FcW9pZw?oc=5)
+
+---
+
+### [俳優ミン・ジヨン、キャンピングカー生活3年目の不眠症とめまいに苦悩](https://news.google.com/rss/articles/CBMickFVX3lxTE1nRGZHSHNtMmxyX3dfbWJpbFNCbkZVRzlWM1kybUl4cEpQUjNndVRHSTUzakxrWGZvTFdsU0ZIWkZLLVJMakZHYVg3QWdHS3BrNU9PTkxrY0J4SlNTSGhEME1faWRSdm8wUWpwbHBzcE5zdw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">不眠症</span>
+
+<span class="news-basis">対応：「不眠症」→ 既存の適応症</span>
+
+出典: [www.famtimes.co.kr](https://news.google.com/rss/articles/CBMickFVX3lxTE1nRGZHSHNtMmxyX3dfbWJpbFNCbkZVRzlWM1kybUl4cEpQUjNndVRHSTUzakxrWGZvTFdsU0ZIWkZLLVJMakZHYVg3QWdHS3BrNU9PTkxrY0J4SlNTSGhEME1faWRSdm8wUWpwbHBzcE5zdw?oc=5)
+
+---
 
 ### [【薬価収載情報】抗てんかん薬「エキスコプリ」など16製品（11月13日収載）](https://news.google.com/rss/articles/CBMiYEFVX3lxTE40Q0ZrbjBaeGxBcndfdlF1a2RvV1RQRDhVeWc2S0tZSzJreGJZcVY5NHBJUG5KSXQxZDVsVV9rVnR0MnAwUmk4akVQcDhRYTh1S1Etd240QlRuclRJazFyTQ?oc=5)
 

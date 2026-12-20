@@ -3,9 +3,9 @@ layout: default
 title: "皮膚がん (skin cancer) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "皮膚がん (skin cancer) に関する健康ニュース。ニュース 9 件、関連医薬品 3 件。"
+description: "皮膚がん (skin cancer) に関する健康ニュース。ニュース 10 件、関連医薬品 3 件。"
 permalink: /news/skin-cancer/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # 皮膚がん (skin cancer) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="皮膚がん (skin cancer) に関するニュースは？">
-<strong>皮膚がん (skin cancer)</strong> には現在 <strong>9 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>皮膚がん (skin cancer)</strong> には現在 <strong>10 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 関連ニュース（9 件）
+## 関連ニュース（10 件）
+
+### [皮膚がん「メラノーマ」はどこにできやすい？色や形など“5つのチェック項目”も解説 (2026年12月16日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IUTAwblBaUVFzak5NajV2anUyTnlOOElmM1Q5Qk9Nd1VGWWRqX2pKeFVkOXVEN1RDQVFZQXFlclkzQS02TzhOQnBIcnZ6YTVsRVRvMjFyWk1DTFRkZ3c?oc=5)
+
+2026-12-16
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IUTAwblBaUVFzak5NajV2anUyTnlOOElmM1Q5Qk9Nd1VGWWRqX2pKeFVkOXVEN1RDQVFZQXFlclkzQS02TzhOQnBIcnZ6YTVsRVRvMjFyWk1DTFRkZ3c?oc=5)
+
+---
 
 ### [「爪」にどんな変化が現れたら要注意？皮膚がんの手がかりとなる“線の色や幅”とは (2026年12月13日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Qa0NGMkNucTlqaXV5UlljZVBwV2t6WTRySml5TkJfMGdpNUhndkFmMjk0Vl9LbmYyNTdwNnlhLVlzemI5THg0cFhjVUw5UXQ5N1ZGU3k0anJ0N0V3V2c?oc=5)
 
