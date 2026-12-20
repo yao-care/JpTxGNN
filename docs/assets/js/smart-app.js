@@ -26,6 +26,38 @@
   let patientMedications = [];
   let mappingResults = [];
 
+
+  /**
+   * Resolve medicationReference entries (contained or external Medication
+   * resources) into medicationCodeableConcept so that the name and RxCUI can
+   * be extracted the same way as for inline codeable concepts.
+   */
+  async function resolveMedicationReferences(meds) {
+    const cache = new Map();
+    for (const m of meds) {
+      const ref = m && m.medicationReference && m.medicationReference.reference;
+      if (!ref || m.medicationCodeableConcept) continue;
+      if (ref.charAt(0) === '#') {
+        const contained = (m.contained || []).find(function (c) { return c.id === ref.slice(1); });
+        if (contained && contained.code) m.medicationCodeableConcept = contained.code;
+        continue;
+      }
+      if (!cache.has(ref)) {
+        try {
+          cache.set(ref, await fhirClient.request(ref));
+        } catch (e) {
+          console.warn('Could not resolve medication reference:', ref, e);
+          cache.set(ref, null);
+        }
+      }
+      const med = cache.get(ref);
+      if (med && med.code) m.medicationCodeableConcept = med.code;
+      else if (m.medicationReference.display) {
+        m.medicationCodeableConcept = { text: m.medicationReference.display };
+      }
+    }
+  }
+
   /**
    * Initialize the SMART App
    */
@@ -131,8 +163,25 @@
 
     patientMedications = medications;
 
+    await resolveMedicationReferences(medications);
+
     // Map medications to JpTxGNN
     mappingResults = await drugMapper.mapMedications(medications);
+
+    // Collapse duplicate entries: an EHR often holds several prescriptions of
+    // the same medicine, and one row per distinct medicine is what is useful.
+    const seenMeds = new Set();
+    mappingResults = mappingResults.filter(function (r) {
+      const key = [
+        (r.twtxgnnMatch && r.twtxgnnMatch.name) || '',
+        r.displayName || r.ingredientName || ''
+      ].join('|').toLowerCase().replace(/\s+/g, ' ').trim();
+      if (!key) return true;
+      if (seenMeds.has(key)) return false;
+      seenMeds.add(key);
+      return true;
+    });
+
 
     // Render medication list
     renderMedicationList();
