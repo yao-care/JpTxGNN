@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "風邪 (common cold) に関する健康ニュース。ニュース 50 件、関連医薬品 3 件。"
 permalink: /news/common-cold/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # 風邪 (common cold) 関連ニュース
@@ -233,6 +233,14 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [冬の感染症対策を動画で解説！インフルエンザ・ノロウイルスの予防法 - osaka style](https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xckFBeGtUVDkybllmVzBhMmRMM3BFVXh0anBvR1VWMzhrbkc4WER0Z3ZVd25ISDc4bXRQakliamZFdjJ1VXBQWHFyMlQyZXBPakRZcTBuZw?oc=5)
+
+2026-12-15
+
+出典: [osaka style](https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xckFBeGtUVDkybllmVzBhMmRMM3BFVXh0anBvR1VWMzhrbkc4WER0Z3ZVd25ISDc4bXRQakliamZFdjJ1VXBQWHFyMlQyZXBPakRZcTBuZw?oc=5)
+
+---
+
 ### [冬の感染症対策を動画で解説！インフルエンザ・ノロウイルスの予防法](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BQVVwd3JOcXB0alJ0Vy1ZaWFIQXZOX3kxUTNFU0tBU3hZY1ZTN3hVQUlDLTV5QnpFZHlHeWIzQ2FZQ3lXVDAwUm5zM2RWSlk?oc=5)
 
 2026-12-15
@@ -430,14 +438,6 @@ last_modified_at: 2026-12-20
 2026-12-10
 
 出典: [サライ.jp](https://news.google.com/rss/articles/CBMiQEFVX3lxTE80OTdxUDlnODdzbEdBSnRaS21JQnE4bFhuMmc2V1RsZ3d3bWJCVnJqaE5WRjE3N0RUOHRIdm1WSmk?oc=5)
-
----
-
-### [大正製薬が「かぜの初期症状とその対応」について調査、かぜの初期症状を「様子見」した人の約半数が困った経験あり](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kYWNGXzF4cEEtbW5CYXVFZzhhbklrMFhWeDRwR2djR19WU3loVXpNZmg2S3M1a3Q2RzZOM09nQmRHLTJGLS1WZnpLRjNROFFTLUlaWlVQODBJQ3l5cXBz?oc=5)
-
-2026-12-10
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kYWNGXzF4cEEtbW5CYXVFZzhhbklrMFhWeDRwR2djR19WU3loVXpNZmg2S3M1a3Q2RzZOM09nQmRHLTJGLS1WZnpLRjNROFFTLUlaWlVQODBJQ3l5cXBz?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5kZGdMVWM1THdmV1B1ckdCdTBuUl8zZ1FiSFdHejZEb19GZHpQc0ZIb0RnbEp3YW1rWFFsc0gwUFJkNmM5bHNuTmhPemc4VTJ1T2I3OWI3bEtuY2VCT3poVDl6ckZmMi1OSVl2cDN6YkxUUW41MGU0Uzlmc24?oc=5)
 
 ---
 

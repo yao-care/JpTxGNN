@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "大腸がん (colonic neoplasm) に関する健康ニュース。ニュース 50 件、関連医薬品 2 件。"
 permalink: /news/colonic-neoplasm/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # 大腸がん (colonic neoplasm) 関連ニュース
@@ -32,6 +32,14 @@ last_modified_at: 2026-12-20
 </div>
 
 ## 関連ニュース（50 件）
+
+### [大腸がん検診の追加実施のお知らせ【100名限定】](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0TnBreE5uRS1vNmlJZTNxUG5weE5FVW82a1p5YkRtekNHbWdVNVowMWVYdS1PcmJkR0pYZHVWSktvS0RObGQzcW9nellMYlhSM2g3elRhcHlBOUN2Wm81dlJR?oc=5)
+
+2026-12-21
+
+出典: [石垣市](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0TnBreE5uRS1vNmlJZTNxUG5weE5FVW82a1p5YkRtekNHbWdVNVowMWVYdS1PcmJkR0pYZHVWSktvS0RObGQzcW9nellMYlhSM2g3elRhcHlBOUN2Wm81dlJR?oc=5)
+
+---
 
 ### [「初めて見たかも」財津和夫、大腸がん公表から9年〝78歳の激レア姿〟に「確か結構背は高いんだよね」「超超素敵!!」の声](https://news.google.com/rss/articles/CBMijgFBVV95cUxQdDRXdlB1R2FjUW5UcnRtLUwyeVZZNDFIa1d0aG1jTDdvTU05a1NEMks4RXdkWlI0N1B3d3VrU0RsS3hDMEZEWnF3SmgwMlVaYWVBZVJybkNCVjhBMDBlTVlsbHR0SzdJTkw4Z29ZTDBleEZyalVIVEpUczd0ekRHc2g1MzNXbjZuYTc0SWl3?oc=5)
 
@@ -422,14 +430,6 @@ last_modified_at: 2026-12-20
 2026-12-06
 
 出典: [Martin Cid Magazine](https://news.google.com/rss/articles/CBMiuAJBVV95cUxQbURDYWdUYm52TFZ2b3QwQ2NHbXRtVWZBNTlDZ0JZRUV5UlpsSm0zQWpyLThWUG1CbXZuSDJ3ZTlPUGNYX05KLTFiYzZSZkU4eC1NRHBKUS1hd1ZLTkQzaC1hdWtPUktkN0N4eDh6RUh0Rnh4YTBKODd1dW5wQkNZeEVQMVQxX2JFaFdRLXdkeDVXTGVVdjdGcjZ2NWZlc1pZZzZkVmdka2VfX2tYUkhjb0QweUdaQVhWSWIyRk9kaFp0M1l3UHA5dnVVMVE0SjJKUVJfTWU3MjNYYUdRUzJvX2JCRmNWQkQxMUVLcGZXZl9rZHNtclNNb0FtVlcyRU44azZVX2p3dVNJX3ZSZFlyYl9nZjc5WUVndmNrLU91MlFzQWs3U3pOdDJ6SlRMZ0VNa29mNzJDbC0?oc=5)
-
----
-
-### [中村ゆりさん死因の直腸がん、芸能界にも罹患者 年間1万6000人が死去](https://news.google.com/rss/articles/CBMizgFBVV95cUxNRWF5NXNtd3c2ajRIa3dQU0FxZmxLQkYxbGhVS3F2UWpRUXFWV1hiT2pTV1llc0xla1BEa21UU0NSd25yRzExajJockZLdng4X1RfUmVZTWZPd25RVHVVLXhNT2MwbkE2S29KV2o4QmtveHlTbUc3RHJsa1V6a0w0Tmt3NW5DNnJIZEJ0XzlGQ3dyUGN3UU1mVmw4ei1SWThwXzdzVkF2SV9DZmRXMXh6Nzg5eTN5LW9EdDk4YkJrWDViYVNaOUpZMkkzQjR5QQ?oc=5)
-
-2026-12-06
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMizgFBVV95cUxNRWF5NXNtd3c2ajRIa3dQU0FxZmxLQkYxbGhVS3F2UWpRUXFWV1hiT2pTV1llc0xla1BEa21UU0NSd25yRzExajJockZLdng4X1RfUmVZTWZPd25RVHVVLXhNT2MwbkE2S29KV2o4QmtveHlTbUc3RHJsa1V6a0w0Tmt3NW5DNnJIZEJ0XzlGQ3dyUGN3UU1mVmw4ei1SWThwXzdzVkF2SV9DZmRXMXh6Nzg5eTN5LW9EdDk4YkJrWDViYVNaOUpZMkkzQjR5QQ?oc=5)
 
 ---
 

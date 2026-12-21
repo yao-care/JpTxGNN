@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "がん 関連ニュース"
+title: "腫瘍 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "がん に関する健康ニュース。ニュース 50 件、関連医薬品 11 件。"
+description: "腫瘍 に関する健康ニュース。ニュース 50 件、関連医薬品 11 件。"
 permalink: /news/generic-cancer/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
-# がん 関連ニュース
+# 腫瘍 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="がん に関するニュースは？">
-<strong>がん</strong> には現在 <strong>50 件</strong>の関連ニュースと 11 件の関連医薬品があります。
+<p class="key-answer" data-question="腫瘍 に関するニュースは？">
+<strong>腫瘍</strong> には現在 <strong>50 件</strong>の関連ニュースと 11 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「がん」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「腫瘍」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -41,6 +41,38 @@ last_modified_at: 2026-12-20
 </div>
 
 ## 関連ニュース（50 件）
+
+### [若い女性のお腹は妊娠9ヶ月のように見えるほど大きく、外科医は巨大な卵巣腫瘍を摘出した。](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTnh4OXJOblVMMEVTSUVocWNTQXl4SDIya3AwZDE0Z0t0RWR6aWtqSHhDNTB4eE02Y3VjU1MxNlZoc0s3cWhSZURza0RxeXRNelUxZnZjX2ZBU0RZTjlhQXJycFdmWVFoYkZNWkhpVjNKYUFycFFNVDZ1blVkZVBJZHRfYnFBdmRGd1ZuWDdsVlpIZzBhME1NdWJOeDQ1bzd4UWp4RWhhQmxSYlE5TnBURTBCTS11VXpC?oc=5)
+
+2026-12-21
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTnh4OXJOblVMMEVTSUVocWNTQXl4SDIya3AwZDE0Z0t0RWR6aWtqSHhDNTB4eE02Y3VjU1MxNlZoc0s3cWhSZURza0RxeXRNelUxZnZjX2ZBU0RZTjlhQXJycFdmWVFoYkZNWkhpVjNKYUFycFFNVDZ1blVkZVBJZHRfYnFBdmRGd1ZuWDdsVlpIZzBhME1NdWJOeDQ1bzd4UWp4RWhhQmxSYlE5TnBURTBCTS11VXpC?oc=5)
+
+---
+
+### [AIが膵嚢胞患者の将来的な膵癌リスクを予測 - The Medical AI Times](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sTjhpVDFqLVdXeW5tOVBYcDdjbnF4N0FiRGJoRjh1a3FHLXZ0dVN0aE1RVkIweWxTaGtpd3hiVHMwM3VpNnBKY2JyV3BhRmFG?oc=5)
+
+2026-12-21
+
+出典: [The Medical AI Times](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sTjhpVDFqLVdXeW5tOVBYcDdjbnF4N0FiRGJoRjh1a3FHLXZ0dVN0aE1RVkIweWxTaGtpd3hiVHMwM3VpNnBKY2JyV3BhRmFG?oc=5)
+
+---
+
+### [体重が増加したと思い込んだ23歳の少女が巨大な卵巣腫瘍を発見](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdVBPQ2NUaHhlZHNFS1NlV2d1S3g1ZlgtY0I4VG5wVVVnVjI3RFZ3ZmpjN0EzUHZJclp4MENNc3JubUQxaFQ0VlY0OVR1Yy0yZzBvZmFHLTFuWEJYcEE2aFE2aGg5cnlZTEluSDFqWVgxa21EbDdRX053YlNPM1NlandKLVAwdXhpV1FkWW1mbjl5ZzJOM2VhbDZHSXZWdGY0NUhSQ3BUYXU?oc=5)
+
+2026-12-21
+
+出典: [Laodong.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdVBPQ2NUaHhlZHNFS1NlV2d1S3g1ZlgtY0I4VG5wVVVnVjI3RFZ3ZmpjN0EzUHZJclp4MENNc3JubUQxaFQ0VlY0OVR1Yy0yZzBvZmFHLTFuWEJYcEE2aFE2aGg5cnlZTEluSDFqWVgxa21EbDdRX053YlNPM1NlandKLVAwdXhpV1FkWW1mbjl5ZzJOM2VhbDZHSXZWdGY0NUhSQ3BUYXU?oc=5)
+
+---
+
+### [がん闘病中の桐谷さん、体調報告 食事の写真投稿で完食も「小さな字がうまく書けず」](https://news.google.com/rss/articles/CBMigwFBVV95cUxOcFdsQ1dfUllVY0JPOEtQSWxzbkxMM05RMkZMMlhTOGVLNFVJZ2duTWl0SVp6TWJ3Z2N5cVdIM2ZWWVVGRVJKdkIzcktVbFhaMHZKNElEdm13VGs0ZWpLZlBUcHJhTGd3NFhHWW1uT0J4RFp5TGdFT1NGR1ZsVVZ5TmtYRQ?oc=5)
+
+2026-12-20
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMigwFBVV95cUxOcFdsQ1dfUllVY0JPOEtQSWxzbkxMM05RMkZMMlhTOGVLNFVJZ2duTWl0SVp6TWJ3Z2N5cVdIM2ZWWVVGRVJKdkIzcktVbFhaMHZKNElEdm13VGs0ZWpLZlBUcHJhTGd3NFhHWW1uT0J4RFp5TGdFT1NGR1ZsVVZ5TmtYRQ?oc=5)
+
+---
 
 ### [何カ月も腹痛を我慢した中2女子、下された診断は「がん」だった。親が気づきたい10代のSOS【漫画3選】(レタスクラブ)](https://news.yahoo.co.jp/articles/bdb4035733a676a01db2e87bbf2023b143caf857?source=rss)
 
@@ -407,38 +439,6 @@ last_modified_at: 2026-12-20
 2026-12-16
 
 出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ0JYZFA5QWhmeHpYOWV3amlNbE05d1hUMGh2M2J1V3BXUHJnWVZia004ZUkyeFE4V1hDZFhleTdvNXNVVzNOLTlfVlpvSUZpdXBQN0ZrZ3RpVWF3WnFFU2k5S0R5OWMtWVlWYUNaNXdKYzFhVnFEYXRMelp6SmdpbkkyZkE1TzhoYW1jc2o2X2xzTk82ekE?oc=5)
-
----
-
-### [高校生、がん患者支える 帽子作製／ホスピスの装飾／寄付 県立盛岡一高の5人 当事者から感謝の声 ／岩手](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1COXp0cUhtcnA4TVB6bnVHOWhmX0cxVFd1b3lSdWhpZWRwc29PN19YalVYaTV6SGRadE92XzZZRzVjTGx3V0ozY3hJZGFVOEtMa2lNZkppNkYtbVFhVGMxbm9oRmJRaWFH?oc=5)
-
-2026-12-16
-
-出典: [毎日新聞](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1COXp0cUhtcnA4TVB6bnVHOWhmX0cxVFd1b3lSdWhpZWRwc29PN19YalVYaTV6SGRadE92XzZZRzVjTGx3V0ozY3hJZGFVOEtMa2lNZkppNkYtbVFhVGMxbm9oRmJRaWFH?oc=5)
-
----
-
-### [末期がんと闘う「無言館」共同館主が原発事故の被災地に託した希望 「イーゼルの丘」近く完成へ](https://news.google.com/rss/articles/CBMicEFVX3lxTFB0ck12dUU1S3pGV0lLdGtRSmUxalF2RzQ0Nnh5QjUxVHVvS2h0dG5wYTB0ZmxVZ3hPOFFPY1BBRk9BOWRES2RFNTlsdWRRaXdrc0t2dE9TMEQ0aENXWmhhRUJBeVpKeThEaUJsdm1ZSno?oc=5)
-
-2026-12-16
-
-出典: [信濃毎日新聞デジタル](https://news.google.com/rss/articles/CBMicEFVX3lxTFB0ck12dUU1S3pGV0lLdGtRSmUxalF2RzQ0Nnh5QjUxVHVvS2h0dG5wYTB0ZmxVZ3hPOFFPY1BBRk9BOWRES2RFNTlsdWRRaXdrc0t2dE9TMEQ0aENXWmhhRUJBeVpKeThEaUJsdm1ZSno?oc=5)
-
----
-
-### [1/19（火）がんサロン「さんぽ道」免疫チェックポイント阻害薬について](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tM0dXZFVobkpDN3VCbDZoc0FOd3VuX3ZKQV9PY3h2UjU5bjhJbVdGTWtMZGpxWkFWWFFhQ21KaTJwUExsOV9lUzB1aU5KblIxZDdoeHdfR2hCT1k?oc=5)
-
-2026-12-16
-
-出典: [済生会横浜市東部病院](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tM0dXZFVobkpDN3VCbDZoc0FOd3VuX3ZKQV9PY3h2UjU5bjhJbVdGTWtMZGpxWkFWWFFhQ21KaTJwUExsOV9lUzB1aU5KblIxZDdoeHdfR2hCT1k?oc=5)
-
----
-
-### [「４年目の今年も行けることに感謝」がんサバイバー・秋野暢子がひとり旅に「行ってらっしゃーい」「素敵な旅行に」（スポーツ報知）](https://news.google.com/rss/articles/CBMif0FVX3lxTFByeVYyamgzbnNOR1dvNVI2b09qWkdoN2xDZ2tHWmh5dk5MYnI5NlZzTUNrc1VJWkpMNkI1OVhDN3A3WUpGWUgwQTJjbDJEbXI1bFdMY2NXaFJXMy15VjF1YmN1dDN0RDcxT1ZNeXBqRGNfZ0ozZnBBWldZcThrTGM?oc=5)
-
-2026-12-16
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFByeVYyamgzbnNOR1dvNVI2b09qWkdoN2xDZ2tHWmh5dk5MYnI5NlZzTUNrc1VJWkpMNkI1OVhDN3A3WUpGWUgwQTJjbDJEbXI1bFdMY2NXaFJXMy15VjF1YmN1dDN0RDcxT1ZNeXBqRGNfZ0ozZnBBWldZcThrTGM?oc=5)
 
 ---
 

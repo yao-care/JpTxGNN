@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "サインバルタカプセル３０ｍｇ（選） に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/duloxetine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # サインバルタカプセル３０ｍｇ（選） 関連ニュース
@@ -54,13 +54,13 @@ last_modified_at: 2026-12-20
 
 ---
 
-### [画像7 / 71＞「鍵閉めたよね？」何度確認しても不安が消えない!?強迫性障害の原因は家庭環境に？どんな障害があっても「自身を大事に」作者の思い【インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTFBqS25wNzI1aWtOMWF5a1RiYTNlczc5NEVLVHdiOGxveDBhWGxrOXRZVHYyb25GREVVb2x3X2FMRzU2ZEtHUUw1djFfR2psWWptRHJycnNodzc5SU8wN3JBZ1JUaXBGVGNPQVg5R2tn?oc=5)
+### [画像33 / 71＞「鍵閉めたよね？」何度確認しても不安が消えない!?強迫性障害の原因は家庭環境に？どんな障害があっても「自身を大事に」作者の思い【インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTE0yN19MenhnS2U3c2tmTTFTVTFyRjFYTnNXaFl6VVR6b2g3M2xtaWwwQ1VPam1sQnVFQVJobmVla2JKb0F1T284dkI3VTlPajg4NHNkd2J2dk04WVFSQk5CTGVGX0c1dFJ4VDdxMHJn?oc=5)
 
 2026-12-19 <span class="news-indication-tag">強迫性障害</span>
 
 <span class="news-basis">対応：「強迫性障害」→ 予測適応症「obsessive-compulsive disorder」（L5）</span>
 
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBqS25wNzI1aWtOMWF5a1RiYTNlczc5NEVLVHdiOGxveDBhWGxrOXRZVHYyb25GREVVb2x3X2FMRzU2ZEtHUUw1djFfR2psWWptRHJycnNodzc5SU8wN3JBZ1JUaXBGVGNPQVg5R2tn?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFA5a2dhQzRrc25vOVVnR0NJRTY5cEtiWDBvREJiQ180VW5sTGpsSTE4b3VNd0xYMU91QTJQTWVfT3lVV1JtM0swcHpRWEs3ckpWak1UMEhuTjZSc1pveUgwSjhBLUR1UU01SUdoQm1B?oc=5)
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE0yN19MenhnS2U3c2tmTTFTVTFyRjFYTnNXaFl6VVR6b2g3M2xtaWwwQ1VPam1sQnVFQVJobmVla2JKb0F1T284dkI3VTlPajg4NHNkd2J2dk04WVFSQk5CTGVGX0c1dFJ4VDdxMHJn?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBqS25wNzI1aWtOMWF5a1RiYTNlczc5NEVLVHdiOGxveDBhWGxrOXRZVHYyb25GREVVb2x3X2FMRzU2ZEtHUUw1djFfR2psWWptRHJycnNodzc5SU8wN3JBZ1JUaXBGVGNPQVg5R2tn?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFA5a2dhQzRrc25vOVVnR0NJRTY5cEtiWDBvREJiQ180VW5sTGpsSTE4b3VNd0xYMU91QTJQTWVfT3lVV1JtM0swcHpRWEs3ckpWak1UMEhuTjZSc1pveUgwSjhBLUR1UU01SUdoQm1B?oc=5)
 
 ---
 
@@ -151,6 +151,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">対応：「変形性股関節症」→ 既存の適応症</span>
 
 出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxOOHN1WG5qdzdWZF96eGhQbGRiYUNpQUJleFBxRTNWSzZBWGxRRzU5Mnp3dGxtdjZoU29GZGJtcVZ1ako0OXRuX1NRdzJvRGZmUk9ZM0g1X1A2bzFPS01GTXhzSl90bXRpYU9FTnIxeDVnZV83Umtac2VOb2tZRFNJN2RYWlBTWUkxYTBENVpnQnYzRkdjMGc?oc=5)
+
+---
+
+### [第４部 強迫性障害（下）父と母の希薄な関係～娘に幼児返りの症状が](https://news.google.com/rss/articles/CBMilgFBVV95cUxPTGpaWlBWMTlPZzFLU05sQ25nNzJpaU02LTFWT0YtOU9GUHpYc3ZTVS1Xc3lSNDE1MzlDSEc5U2piMkZvczZjck5NcndTLXVIMlRRSnVCbTBNZkxKU1Awa1ZWNjBBdUktWWRXZHlUTzhNNkZpNDgzcDhqWnRxU3BuR2hMUWtEQ0pIOFI2ejRhVTNKSzV0cmc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">強迫性障害</span>
+
+<span class="news-basis">対応：「強迫性障害」→ 予測適応症「obsessive-compulsive disorder」（L5）</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxPTGpaWlBWMTlPZzFLU05sQ25nNzJpaU02LTFWT0YtOU9GUHpYc3ZTVS1Xc3lSNDE1MzlDSEc5U2piMkZvczZjck5NcndTLXVIMlRRSnVCbTBNZkxKU1Awa1ZWNjBBdUktWWRXZHlUTzhNNkZpNDgzcDhqWnRxU3BuR2hMUWtEQ0pIOFI2ejRhVTNKSzV0cmc?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZUs1RHdCQjlyMEM4Um9sR0hGU040R3lvR2thZC1OZ0JpTFdmblhpOUI3elptMndEdDRVMmdRYXQ3ZjB0NThpdzQ0bzMtWUhxNkRJNGtRaXJnb3p6RW03ekRpV0FKb0w4TFR0QWwyOXp6RXJjZFFzdjI5ZkJybmdIVUdOc25hR3p3?oc=5)
-
----
-
-### [カン・ミヨン♥ファン・バウル、パニック障害・うつ病を並んで告白…「不安で目も閉じられない」](https://news.google.com/rss/articles/CBMid0FVX3lxTE1GSW5NVU80ZlhnTmdRZlI0MjZtMzJEY2RvbFFHT2hIclNvTy1GUXJURVVkUTcwcjdKYmpLZ1lzcGRHcUd5c0JqWkhfNjRlX1FNRTNmMHRJOGNKU0xINnpGZkhuSWUwUVUwUEkwdWJkRkpYMjRyZl9Z?oc=5)
-
-2026-12-08 <span class="news-indication-tag">うつ病</span> <span class="news-indication-tag">パニック障害</span>
-
-<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
-
-出典: [스타뉴스](https://news.google.com/rss/articles/CBMid0FVX3lxTE1GSW5NVU80ZlhnTmdRZlI0MjZtMzJEY2RvbFFHT2hIclNvTy1GUXJURVVkUTcwcjdKYmpLZ1lzcGRHcUd5c0JqWkhfNjRlX1FNRTNmMHRJOGNKU0xINnpGZkhuSWUwUVUwUEkwdWJkRkpYMjRyZl9Z?oc=5)
 
 ---
 

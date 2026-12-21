@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Salbutamol に関する健康ニュース。予測適応症 8 件。"
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Salbutamol 関連ニュース
@@ -222,6 +222,16 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [慢性上咽頭炎とは？ １０年以上悩んだ症状の原因はこれだった](https://news.google.com/rss/articles/CBMilgFBVV95cUxPR1VtSkoxT2JwcGNCU2prbXdfMjdDOGNtalJnOE1xZ2tFSzRoMFJMWmFJYld4RXdpU0FCbHZYOVA5Z2p5R2xZTHJPZnlJRmY3MkVlbHF4MTFTYmNsTGpnUlQ1MmtkRGdqU3BJS2g5aHhRTHpaWDFwdm0yeEtTeS1tX0RaWVdkR0d5WVIyeU9IbE8wUElPdlE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">咽頭炎</span>
+
+<span class="news-basis">対応：「咽頭炎」→ 予測適応症「咽頭炎 (pharyngitis)」（L5）</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxPR1VtSkoxT2JwcGNCU2prbXdfMjdDOGNtalJnOE1xZ2tFSzRoMFJMWmFJYld4RXdpU0FCbHZYOVA5Z2p5R2xZTHJPZnlJRmY3MkVlbHF4MTFTYmNsTGpnUlQ1MmtkRGdqU3BJS2g5aHhRTHpaWDFwdm0yeEtTeS1tX0RaWVdkR0d5WVIyeU9IbE8wUElPdlE?oc=5)
+
+---
+
 ### [透け透けハイレグ姿のモデル・黒瀬ひなに反響続々「待ってヤバい」「風邪引かないでね」 - 西スポWEB OTTO!](https://news.google.com/rss/articles/CBMigAFBVV95cUxQU2hicEd3SFJOSjgxTXRlOF9oSkhRVENOckdFU2wwV0lqOTFnVGlPXzlZUWY2ZTZubl9KbkRTSkRPenB5dGJId0NGcTRvOGVpanBvaExsM25RV1Q3aXhHd0NVYXE0NkdtSFRzb2FSMlFWTHkzSEFSUGxxSjJqNVhqNw?oc=5)
 
 2026-12-16 <span class="news-indication-tag">風邪</span>
@@ -329,6 +339,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">対応：「喘息」→ 既存の適応症</span>
 
 出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kSGFPOUJKSXotZXF5c0RfZ1NMSmxhSFVubXZRZkxnajdDXzUyS3BJUEFFaWVmSC1OejJITDhlc0VqRkZ2d3JKc1NDbWZ0bENmUUZkT2lSajFmRVo0Q3BRMmtjNUY2X2FuX3VyWFV3?oc=5)
+
+---
+
+### [冬の感染症対策を動画で解説！インフルエンザ・ノロウイルスの予防法 - osaka style](https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xckFBeGtUVDkybllmVzBhMmRMM3BFVXh0anBvR1VWMzhrbkc4WER0Z3ZVd25ISDc4bXRQakliamZFdjJ1VXBQWHFyMlQyZXBPakRZcTBuZw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
+
+出典: [osaka style](https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xckFBeGtUVDkybllmVzBhMmRMM3BFVXh0anBvR1VWMzhrbkc4WER0Z3ZVd25ISDc4bXRQakliamZFdjJ1VXBQWHFyMlQyZXBPakRZcTBuZw?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">対応：「かぜ」→ 予測適応症「風邪 (common cold)」（L5）</span>
 
 出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lSEh4bWhncjZnSnpXUGUxeFE4MjFZeFlOQ1hhY3hiY0V1MjNPbXlOLVRqVVA5N1A4TXNYSlBwTmFnaFdSal9tR21yMWsyOHIxcVAyMW530gFbQVVfeXFMT0RIaUgtOEVJeEZRd1otUi01am9nb2x4VTR4aklqckJlV0hlSm5Qby1ZR09zdkxMdmtFUGgzRVhnTGFaOUpEWk04SjZpMVMwYk1TbkJMUXI4SThVYw?oc=5)
-
----
-
-### [うみかぜホースファーム (@umikazehf) on X](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9EZldXZFBYQzJ2WUpSNFBibnFDS2Y2cklXZ1JhQVN1a2RlMGY5aGFlZFVCMVo1cTh0VnlJ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">かぜ</span>
-
-<span class="news-basis">対応：「かぜ」→ 予測適応症「風邪 (common cold)」（L5）</span>
-
-出典: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9EZldXZFBYQzJ2WUpSNFBibnFDS2Y2cklXZ1JhQVN1a2RlMGY5aGFlZFVCMVo1cTh0VnlJ?oc=5)
-
----
-
-### [画像8 / 279＞父が倒れた原因は、薬？リウマチの薬と風邪薬しか飲んでいなかったけれど、詳しく調べることに／父が全裸で倒れてた。](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
-
-2026-12-11 <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">リウマチ</span>
-
-<span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
 
 ---
 

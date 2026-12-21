@@ -3,9 +3,9 @@ layout: default
 title: "卵巣がん (ovarian carcinoma) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "卵巣がん (ovarian carcinoma) に関する健康ニュース。ニュース 6 件、関連医薬品 7 件。"
+description: "卵巣がん (ovarian carcinoma) に関する健康ニュース。ニュース 5 件、関連医薬品 7 件。"
 permalink: /news/ovarian-carcinoma/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-21
 ---
 
 # 卵巣がん (ovarian carcinoma) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="卵巣がん (ovarian carcinoma) に関するニュースは？">
-<strong>卵巣がん (ovarian carcinoma)</strong> には現在 <strong>6 件</strong>の関連ニュースと 7 件の関連医薬品があります。
+<strong>卵巣がん (ovarian carcinoma)</strong> には現在 <strong>5 件</strong>の関連ニュースと 7 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## 関連ニュース（6 件）
+## 関連ニュース（5 件）
 
 ### [あす乳がんと卵巣がんを学ぶ公開講座](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JaC13NzlJTjRGTFdmRXN1UUIyOVBLQVBCWXdILW9KcW5ncjdQck5VM2ZURWZib19OczJnckZIX0FTUS1Wc2YxNFBjQjByTDBjcDF0T3BiVUNjUQ?oc=5)
 
@@ -75,14 +75,6 @@ last_modified_at: 2026-12-12
 2026-11-29
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/38d320dce006048f7f2c62ae3df75a9383c497ce?source=rss)
-
----
-
-### [【闘病】婦人科の病気だとは考えもしなかった…胃腸の不調だと思っていた症状は『卵巣がん』(メディカルドック)](https://news.yahoo.co.jp/articles/825c5e5202247f645d2a8fd554907e26f6a0f0df?source=rss)
-
-2026-11-21
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/825c5e5202247f645d2a8fd554907e26f6a0f0df?source=rss)
 
 ---
 

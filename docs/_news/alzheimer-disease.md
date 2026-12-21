@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "アルツハイマー病 (Alzheimer disease) に関する健康ニュース。ニュース 19 件、関連医薬品 1 件。"
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # アルツハイマー病 (Alzheimer disease) 関連ニュース
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-20
 
 ### [［日本イーライリリー］アルツハイマー病は発症前から脳に変化あり。専門医が語る「脳の健康」 のヒント](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zdmY3Wk03cG1RWXY3cUV4N1E3MmRjQkNOQXJvdWhIR012Q1Q3RjEzR1NRbm1OVFRhbFBqamg5X0NuSHZUdEhsVnhrZi1iWlIxZVE?oc=5)
 
-2026-12-20
+2026-12-21
 
 出典: [家庭画報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zdmY3Wk03cG1RWXY3cUV4N1E3MmRjQkNOQXJvdWhIR012Q1Q3RjEzR1NRbm1OVFRhbFBqamg5X0NuSHZUdEhsVnhrZi1iWlIxZVE?oc=5)
 

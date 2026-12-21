@@ -1,8 +1,15 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-20T21:40:20.813457+00:00",
-  "count": 80,
+  "fetched_at": "2026-12-21T05:45:59.800254+00:00",
+  "count": 101,
   "queries": [
+    "原発性遺伝性緑内障",
+    "口角炎",
+    "古典的スティッフパーソン症候群",
+    "呼吸不全",
+    "呼吸器奇形",
+    "咽頭ジフテリア",
+    "咽頭炎",
     "喉頭気管炎",
     "喉頭炎",
     "喉頭蓋炎",
@@ -55,26 +62,162 @@
     "幽門痙攣",
     "広場恐怖症",
     "強直性脊椎炎",
-    "強迫性障害",
-    "強迫症",
-    "後腹膜腫瘍",
-    "心因性運動障害",
-    "心筋虚血",
-    "心臓線維肉腫",
-    "急性伝染性結膜炎",
-    "急性喉頭咽頭炎"
+    "強迫性障害"
   ],
-  "failed": 3,
+  "failed": 7,
   "news": [
     {
-      "id": "5cf8050524ba",
-      "title": "神奈川県ARI情報2026年49週｜神奈川県衛生研究所 - 神奈川県",
-      "published": "2026-12-18T04:24:47+00:00",
-      "summary": "神奈川県ARI情報2026年49週｜神奈川県衛生研究所&nbsp;&nbsp;神奈川県",
+      "id": "a9af06b60e69",
+      "title": "オロパタジン塩酸塩顆粒0.5%「トーワ」の基本情報（薬効分類・副作用・添付文書など）｜日経メディカル処方薬事典 - 日経メディカル",
+      "published": "2026-12-17T23:16:07+00:00",
+      "summary": "オロパタジン塩酸塩顆粒0.5%「トーワ」の基本情報（薬効分類・副作用・添付文書など）｜日経メディカル処方薬事典&nbsp;&nbsp;日経メディカル",
       "sources": [
         {
-          "name": "神奈川県",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU2UtUEVNYTBqRmxZdEx3YW1rS2lNM3d1ckpsNE5LTEJmd3lXQlItRkxkUnRZaW9HVHloVmRxdDBOZFhTY3JSNjRyeHNRbmFCMUdoTjFEdDNKanZnS18zWTBBSDBkNmpHRms3akxJWlkzdzIzbnBFbjQ3T19RUzRTY3hxd3M5X2VkWkJhVENn?oc=5"
+          "name": "日経メディカル",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9DOHlyTWhsS1puTEJyNGZyQkpnLXVQTkppS0lCc0U0NmpvRVVMMTlwdnBwaWl2bkxxSTUxb2dQV0JkNE1abDAwY0tFdGV3OEppUThBMFJ3RGFsVU5MZ1EwYWxWTW56UWJIeVlTck1oMHQteVF0Q3RqVnlYbw?oc=5"
+        }
+      ],
+      "query": "口角炎"
+    },
+    {
+      "id": "37a11d9d37e0",
+      "title": "Juice=Juice江端妃咲、咽頭炎による発熱できょう17日のコンサートも欠席 2日連続の欠席に - 山陽新聞",
+      "published": "2026-12-18T08:02:38+00:00",
+      "summary": "Juice=Juice江端妃咲、咽頭炎による発熱できょう17日のコンサートも欠席 2日連続の欠席に&nbsp;&nbsp;山陽新聞",
+      "sources": [
+        {
+          "name": "山陽新聞",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05SldhYTRtOXFVSTBtTGhlM3hLNTNhcDdPc25CS2YxNUxPU0ROMjRxa0xzbUp5VDU5cUpjRmtVWmljak45VGI5SGlMVllBWWYzUHZOZDlXU0N5Yi1hOW5ZbnVjMnRUUVE?oc=5"
+        }
+      ],
+      "query": "咽頭炎"
+    },
+    {
+      "id": "85e50c6db0e4",
+      "title": "ブリモニジン酒石酸塩点眼液0.1%「NIT」の基本情報（薬効分類・副作用・添付文書など）｜日経メディカル処方薬事典 - 日経メディカル",
+      "published": "2026-12-17T18:10:38+00:00",
+      "summary": "ブリモニジン酒石酸塩点眼液0.1%「NIT」の基本情報（薬効分類・副作用・添付文書など）｜日経メディカル処方薬事典&nbsp;&nbsp;日経メディカル",
+      "sources": [
+        {
+          "name": "日経メディカル",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA3UGNvMnpDbUdmcDZ6UkhpZTA1T21yVDVzMUxLdFotcDFRYnFGZzZUQ3NkZnliR3YyejhPSG4tajl4ekVscy1LUFVzM09IWS1ENTRKQUpPbEktc0JFMFpqSW9UT0JRS1pSdTJtZEN1TDlsbTZTRkNYNTVmOA?oc=5"
+        }
+      ],
+      "query": "咽頭炎"
+    },
+    {
+      "id": "a7b77c7cec90",
+      "title": "宮崎県感染症発生動向調査2026年第48号 -宮崎県衛生環境研究所- - 宮崎県",
+      "published": "2026-12-17T13:06:33+00:00",
+      "summary": "宮崎県感染症発生動向調査2026年第48号 -宮崎県衛生環境研究所-&nbsp;&nbsp;宮崎県",
+      "sources": [
+        {
+          "name": "宮崎県",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUnpwWmpMOVlsOHVwUFIzRk1yaV9famtEVmZMSUc5b25FbURSb0x0R29YMFcwTTB3TjNUYW04bEVnLThlYUNKekRReWZmRk1PNDYtSWw1RGpRNW93WWRFaXl1Q0V5QVVwSWJDV1hwNmNTTUhmZEZvUHZoMU5vZ2hDc0FBOTJEUVpvZkkzSUJKd1BNLUJ4LWc?oc=5"
+        }
+      ],
+      "query": "咽頭炎"
+    },
+    {
+      "id": "b80c0c66b44b",
+      "title": "札幌市における主な感染症の発生動向（総合情報） - 札幌市",
+      "published": "2026-12-17T08:00:00+00:00",
+      "summary": "札幌市における主な感染症の発生動向（総合情報）&nbsp;&nbsp;札幌市",
+      "sources": [
+        {
+          "name": "札幌市",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5qZVVJSEZzWEY2WWhCVEYtaVc1ZnJXNUc3czA5ODlfREotQTJhVWJDVEptSUpucGJESlVVWklacGtKVVRqVXNpSzhXOTVUUkU5cWl1TQ?oc=5"
+        }
+      ],
+      "query": "咽頭炎"
+    },
+    {
+      "id": "c7118871cb49",
+      "title": "【長岡】感染症情報（令和8年第50週：12月7日から12月13日まで） - 新潟県",
+      "published": "2026-12-17T08:00:00+00:00",
+      "summary": "【長岡】感染症情報（令和8年第50週：12月7日から12月13日まで）&nbsp;&nbsp;新潟県",
+      "sources": [
+        {
+          "name": "新潟県",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBZR1RpSi1rNTJIVXd3WnRMMFplaEIzR1A0WGhjb2pnTW8xdVdKaVdRM2tRSzdNdjUzZ3UyUDhtX0JTRmxOcG54WnROQ0RVTjd3dzRCZ0dGSkx2WDJPQkVZZXpXWjN1NklPeFM1ZmlzT0VkZ0kyWktRbA?oc=5"
+        }
+      ],
+      "query": "咽頭炎"
+    },
+    {
+      "id": "1ff80d5d2622",
+      "title": "【感染者数発表】インフルエンザ1552人 徐々に警報レベルに近づく　ほか感染性胃腸炎など（12月7日〜12月13日）　熊本 - ｄメニューニュース",
+      "published": "2026-12-17T06:46:00+00:00",
+      "summary": "【感染者数発表】インフルエンザ1552人 徐々に警報レベルに近づく ほか感染性胃腸炎など（12月7日〜12月13日） 熊本&nbsp;&nbsp;ｄメニューニュース",
+      "sources": [
+        {
+          "name": "ｄメニューニュース",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBEcXN1cnlpSlYzamVzMGZab0NXczdaYy1VRlpaN0hfQnRpWktfUnhpTjY4d0xQN01PbXZ6VUF4c3RseWN1LXViYlRMdEVVRmVZNzJIMThNXzVtYkhBakx6M3BpZGJHcjM5ZDdsbno5Z9IBdEFVX3lxTE5tN3FldDRPZ1dWRm5pR2lNbGhDenprbkRCZmlsNG5ZSHJfelY1WnlvVEpmcEdVcXh3WHlsUEtlZngwRl9ud0ZPb3hsLXB5WHd5SGpuQVF1U2xZZVZuS0RId0ExZDV6YzRwYWhDN09kam1FOXZq?oc=5"
+        }
+      ],
+      "query": "咽頭炎"
+    },
+    {
+      "id": "da4c209fc7ab",
+      "title": "レンサ球菌咽頭炎の患者が増加 直近３週間、過去１０年最多ペース 岡山県内 - 山陽新聞",
+      "published": "2026-12-16T10:37:00+00:00",
+      "summary": "レンサ球菌咽頭炎の患者が増加 直近３週間、過去１０年最多ペース 岡山県内&nbsp;&nbsp;山陽新聞",
+      "sources": [
+        {
+          "name": "山陽新聞",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zYmJkcE9KeUpCTExncmU1UEN2bkh4YmF4elBYcUUxQzFiLUNPdW55N1Blb2hkSHFVRURvVkhkU05oS0pjdHNmVnduOTJzYTNiUXc?oc=5"
+        }
+      ],
+      "query": "咽頭炎"
+    },
+    {
+      "id": "3e5e5de2c2ee",
+      "title": "レンサ球菌咽頭炎の患者が増加 直近３週間、過去１０年最多ペース 岡山県内 - 山陽新聞",
+      "published": "2026-12-16T10:37:00+00:00",
+      "summary": "レンサ球菌咽頭炎の患者が増加 直近３週間、過去１０年最多ペース 岡山県内&nbsp;&nbsp;山陽新聞",
+      "sources": [
+        {
+          "name": "山陽新聞",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IaW16ZUxBM2gtRzlGMGEtQ1UtQ2VGNkEyNjFRczRMUjkwcDlqeU1kZUxXMDVDTTJOSUViQjhhT3I0RUhZM1NKdG1xcWtPbHNZS0xWZXZLWjJ1SHRteGVJLWJUTTU2Z3M?oc=5"
+        }
+      ],
+      "query": "咽頭炎"
+    },
+    {
+      "id": "899f383f9122",
+      "title": "慢性上咽頭炎とは？ １０年以上悩んだ症状の原因はこれだった - 読売新聞",
+      "published": "2026-12-16T08:00:00+00:00",
+      "summary": "慢性上咽頭炎とは？ １０年以上悩んだ症状の原因はこれだった&nbsp;&nbsp;読売新聞",
+      "sources": [
+        {
+          "name": "読売新聞",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR1VtSkoxT2JwcGNCU2prbXdfMjdDOGNtalJnOE1xZ2tFSzRoMFJMWmFJYld4RXdpU0FCbHZYOVA5Z2p5R2xZTHJPZnlJRmY3MkVlbHF4MTFTYmNsTGpnUlQ1MmtkRGdqU3BJS2g5aHhRTHpaWDFwdm0yeEtTeS1tX0RaWVdkR0d5WVIyeU9IbE8wUElPdlE?oc=5"
+        }
+      ],
+      "query": "咽頭炎"
+    },
+    {
+      "id": "4a0331356659",
+      "title": "【写真・画像】Juice=Juice江端妃咲、咽頭炎による発熱できょう17日のコンサートも欠席 2日連続の欠席に | | オリコンニュース - 佐賀新聞",
+      "published": "2026-12-14T21:48:13+00:00",
+      "summary": "【写真・画像】Juice=Juice江端妃咲、咽頭炎による発熱できょう17日のコンサートも欠席 2日連続の欠席に | | オリコンニュース&nbsp;&nbsp;佐賀新聞",
+      "sources": [
+        {
+          "name": "佐賀新聞",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RQ09QTF9HUVdOZTRHSjhJSGFlSHNDYlhZR3JyUHo2YWR5amh5ZEQzWGdhcTcxVVFfODhkSy1JdHVscmdCbHZLWlItX2czd3JCYjBSQi1ncF9sWTQ2NHNYTTdDckw?oc=5"
+        }
+      ],
+      "query": "咽頭炎"
+    },
+    {
+      "id": "bd64251370de",
+      "title": "豊岡健康福祉事務所感染症発生動向調査週報 - 兵庫県",
+      "published": "2026-12-18T08:00:00+00:00",
+      "summary": "豊岡健康福祉事務所感染症発生動向調査週報&nbsp;&nbsp;兵庫県",
+      "sources": [
+        {
+          "name": "兵庫県",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8xNjlUX2ptekVCWjl0WmVrMHQwTTZ4U3RoZGNidmJaUnNHY19qVnlVYUl1b2lwdlRjQzVmbVM0c3FUd1JpMllzQmxscndWMTlQaFA3MF9EQzdoTTFxQVdVTWVHS2YxTjNTMEF2Y010RVVCZnEtMVRZ?oc=5"
         }
       ],
       "query": "喉頭炎"
@@ -106,6 +249,45 @@
       "query": "喉頭炎"
     },
     {
+      "id": "f95b4506f197",
+      "title": "体重が増加したと思い込んだ23歳の少女が巨大な卵巣腫瘍を発見 - Laodong.vn",
+      "published": "2026-12-21T03:00:00+00:00",
+      "summary": "体重が増加したと思い込んだ23歳の少女が巨大な卵巣腫瘍を発見&nbsp;&nbsp;Laodong.vn",
+      "sources": [
+        {
+          "name": "Laodong.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdVBPQ2NUaHhlZHNFS1NlV2d1S3g1ZlgtY0I4VG5wVVVnVjI3RFZ3ZmpjN0EzUHZJclp4MENNc3JubUQxaFQ0VlY0OVR1Yy0yZzBvZmFHLTFuWEJYcEE2aFE2aGg5cnlZTEluSDFqWVgxa21EbDdRX053YlNPM1NlandKLVAwdXhpV1FkWW1mbjl5ZzJOM2VhbDZHSXZWdGY0NUhSQ3BUYXU?oc=5"
+        }
+      ],
+      "query": "嚢胞性腫瘍"
+    },
+    {
+      "id": "de39d76bfab5",
+      "title": "BTSジョングクのThreadsが見られない状態に インスタのプロフィールからリンクも消える 削除と再開を重ねてきたSNSの経緯 - https://mediadogs.jp/",
+      "published": "2026-12-21T03:41:15+00:00",
+      "summary": "BTSジョングクのThreadsが見られない状態に インスタのプロフィールからリンクも消える 削除と再開を重ねてきたSNSの経緯&nbsp;&nbsp;https://mediadogs.jp/",
+      "sources": [
+        {
+          "name": "https://mediadogs.jp/",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ENnhRWEFjajBlU3ZBR3R6NWFQNmFYMHJobHhCUVhOWTJyRlFyRC01X2JzS2FCYnhUcXZkTUtVUnFZa0ZQNGV2N1B2eHY2bVpLS2FyOEtLb3hacnFhWDdVYUFGOXB2Wk5FU3ptckdR?oc=5"
+        }
+      ],
+      "query": "声帯ポリープ"
+    },
+    {
+      "id": "1a81d63a24e8",
+      "title": "5人中4人が手術、ステージ上で大動脈解離も…最年長57歳、FLOWが直面した体の変化：あのちゃんの電電電波 - ｄメニューニュース",
+      "published": "2026-12-20T21:32:13+00:00",
+      "summary": "5人中4人が手術、ステージ上で大動脈解離も…最年長57歳、FLOWが直面した体の変化：あのちゃんの電電電波&nbsp;&nbsp;ｄメニューニュース",
+      "sources": [
+        {
+          "name": "ｄメニューニュース",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa2Y2UFNtUVpVWFNnTmRmOF9RbGR0U3d3WDRrYmV0dU1WT1RZWGNfbGVoMTVNUjRuVUZKbEVqVDZfaF8wbDVwQW5saVNJb2steDhUQktFTXhTMXpQQVhFOTZHMnV1djhoTVZ3Mzk4eWw4c250R1JMdXhEaVI1WG1TMjhSaE5QQXFDdUHSAYYBQVVfeXFMTU5pOXlNSExqRV8tTlpkY3lBcUU3MVhwdVctcElSMFJGRDF0cmpvWkc5cTdmejVrWUhrTHZtbzNDRmxCX2diN0NVM0NVczMzRlJHY0FNOXlUMVJEa1BPR2plNEFJLXZXY0Z3YnJveW5TVEtkdEJGV1oyRUM5eVlOd1VVT3pOZVE?oc=5"
+        }
+      ],
+      "query": "声帯ポリープ"
+    },
+    {
       "id": "10caf24c0452",
       "title": "UVERworld VS シリーズ2024 UVERworld vs Official髭男dism 2024セットリストまとめ - もとりょこblog -",
       "published": "2026-12-19T12:44:35+00:00",
@@ -114,6 +296,19 @@
         {
           "name": "もとりょこblog -",
           "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9JbFBsLTcwSHU1OElCU25VcTZNQXd4WWJrTmpsdnBUaTJRY0p4V1ctSkZJenY3THNDeG55cHc3M2dVN1pucVl2SDV3?oc=5"
+        }
+      ],
+      "query": "声帯ポリープ"
+    },
+    {
+      "id": "b5cbac93c622",
+      "title": "UVERworld VS シリーズ2023 BiSH・髭男小笹大輔@横浜アリーナ セットリストまとめ - もとりょこblog -",
+      "published": "2026-12-19T12:44:30+00:00",
+      "summary": "UVERworld VS シリーズ2023 BiSH・髭男小笹大輔@横浜アリーナ セットリストまとめ&nbsp;&nbsp;もとりょこblog -",
+      "sources": [
+        {
+          "name": "もとりょこblog -",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1QQUNKWFZsdVVQQmNYcnROSWpoLWxhM3Z1WVk3czNRb3NIdEFGTENmSlBmVHVJMm0wMlRKRXdOc2wxM3BxQzJ2NDJ3?oc=5"
         }
       ],
       "query": "声帯ポリープ"
@@ -197,27 +392,14 @@
       "query": "声帯ポリープ"
     },
     {
-      "id": "02f9d89cfcb6",
-      "title": "The Novembersツアー「Your November」振替公演決定、東京で追加公演も実施（コメントあり） - ナタリー",
-      "published": "2026-12-14T01:00:00+00:00",
-      "summary": "The Novembersツアー「Your November」振替公演決定、東京で追加公演も実施（コメントあり）&nbsp;&nbsp;ナタリー",
+      "id": "1a67983c1369",
+      "title": "ランニングで心も体も軽くなる！「俵屋旅館」佐藤春華さん｜人生を巡らせる体づくり - 婦人画報デジタル",
+      "published": "2026-12-18T21:09:04+00:00",
+      "summary": "ランニングで心も体も軽くなる！「俵屋旅館」佐藤春華さん｜人生を巡らせる体づくり&nbsp;&nbsp;婦人画報デジタル",
       "sources": [
         {
-          "name": "ナタリー",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5LUTFHX0Q0YlhNTXlxbXRUZ3NTeWpVbmFtTXdZRkxmcUp2dVJ5M1JfZTZ2WWMwem1hRVhRRmJpMDAtdFJkVzFIMFBFb28?oc=5"
-        }
-      ],
-      "query": "声帯ポリープ"
-    },
-    {
-      "id": "c01c22823f19",
-      "title": "【30日間の見逃し配信付き】体幹・股関節の機能回復のための評価とエクササイズの工夫 - PT-OT-ST.NET",
-      "published": "2026-12-19T13:00:12+00:00",
-      "summary": "【30日間の見逃し配信付き】体幹・股関節の機能回復のための評価とエクササイズの工夫&nbsp;&nbsp;PT-OT-ST.NET",
-      "sources": [
-        {
-          "name": "PT-OT-ST.NET",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1X2VfaDBuVXRuQWstWGRNZ2xXMVlPZ0dEZFpURXAxTlVUbnpkZmk2SjBQdUZ0Z1c5RTQ0WFc1X05SV2FtVk5lcFdFaW5oNE9hQWZZak92Z2xTN1dkWkdOQ3ZJcTRnZms?oc=5"
+          "name": "婦人画報デジタル",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeUkxR2ljSkRCaWM5a1FLNlRXSG9SMjF4WDQ2SzlUZHVrVVZwNU5fYnVNTElQVDd4ZTVFLVdjSWt6SEVKNzh6eGZZeFdLRkRKbjZUdGFsLTVyd3dfR0RnYmhGdHRYZEFhdmJrLVo1dEVVX21FX0JxTkFYNzVyVVZvWWctWkhZWkJyOTNwaE9mWE1jNnoyVGJHVEZLYnA3WWphTi0tbnJyNVdiV242Z1E?oc=5"
         }
       ],
       "query": "変形性股関節症"
@@ -275,14 +457,14 @@
       "query": "変形性股関節症"
     },
     {
-      "id": "3b65dd34bf85",
+      "id": "08865af4f1f2",
       "title": "冬の「股関節の骨折」は雪の日より“寒い日”に注意？ 信州大学の研究と高齢者の転倒を防ぐポイントを医師が解説 - Yahoo!ニュース",
       "published": "2026-12-15T02:00:02+00:00",
       "summary": "冬の「股関節の骨折」は雪の日より“寒い日”に注意？ 信州大学の研究と高齢者の転倒を防ぐポイントを医師が解説&nbsp;&nbsp;Yahoo!ニュース",
       "sources": [
         {
           "name": "Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wdkxTU1dxVENhSTMxLXBsNEsxTkJiOUhISzhaRG9EMWQ3YW1MMmgzLU02ZmV4MWs1b3JzSHVBd0NQWkwzU2lHNWk0VXpScnBiYlFCYkN5UVZuNzJQb0VnN25LbmVvT1VCT0JnN2FMdUM3TTZkNzFwYmVvTnhFR2c?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZElGZ3pVVW1NVmpRcjdoakFYbTNnMFFsSVBFYzJYZ2VuZm9WUHRlb3lNd3Y4cjI0SGRybjNRMEp2S2hfdV9lUnp2OVp1dmJWZ1NhQjFUUHlROWFRZVd0MWI4YTRvTmhqeWpQWnNVNFp1a2hJSHVZQ3BqSnQwS3pDb0NhNWk1a2hT?oc=5"
         }
       ],
       "query": "変形性股関節症"
@@ -296,19 +478,6 @@
         {
           "name": "PR TIMES",
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBISW50ZVJlaHFsTXUtbVJ4N2hCVElZWml6TlBUSjhWLXVJRFI0Vy1qcDVjNlFfbXRnZVNLWDVkdXprZDVieU9UaHl5X2o0S1VlOFYyQ0oyZU5JSnpGZEtwb2gzUXpiWEhRRlE?oc=5"
-        }
-      ],
-      "query": "変形性股関節症"
-    },
-    {
-      "id": "e3193dd2e668",
-      "title": "【中国ドラマファン必携！】話題作はもちろん、日本初上陸の最新作も網羅した『中国ドラマメモリアルBOOK2027』が12月14日発売！ - PR TIMES",
-      "published": "2026-12-14T01:00:02+00:00",
-      "summary": "【中国ドラマファン必携！】話題作はもちろん、日本初上陸の最新作も網羅した『中国ドラマメモリアルBOOK2027』が12月14日発売！&nbsp;&nbsp;PR TIMES",
-      "sources": [
-        {
-          "name": "PR TIMES",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVMEVaOUQxN1M1bU5XTVdsN2Y2V3Vzekw0dGlWSklJVnQzZXdVSGZxNE9qZGN2MVNRVGcwa0Q5VE5LbjdBYzlPbnJoR29FbXVUMXZwd3FHTzdDMjk3Z3pBbGVBYUdJMllib0E?oc=5"
         }
       ],
       "query": "変形性股関節症"
@@ -416,6 +585,19 @@
         }
       ],
       "query": "変形性膝関節症"
+    },
+    {
+      "id": "62da69cb50e3",
+      "title": "正しいサイクリングは関節の保護に役立ちます - Laodong.vn",
+      "published": "2026-12-21T04:30:00+00:00",
+      "summary": "正しいサイクリングは関節の保護に役立ちます&nbsp;&nbsp;Laodong.vn",
+      "sources": [
+        {
+          "name": "Laodong.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUXZjeEFfUXNXdnpNOG5iaU5mVEpjYTI1TzJZQ05qNFBYWWcwM1FEYjFkRkpQWmVhLW5JTlVKQUhzbTlCVE9SdEV2a1hoLTNRS3owM0tQbXY3TUJIR1dRYkZOZktjRzRPaG5jTHA2Mkg1UHRFQkMzVTV0UlNGOTNLUF8zTWtZMHNn?oc=5"
+        }
+      ],
+      "query": "変形性関節症"
     },
     {
       "id": "b04e3d839237",
@@ -704,6 +886,32 @@
       "query": "多発性内分泌腫瘍症"
     },
     {
+      "id": "abdde75bee2b",
+      "title": "大腸がん検診の追加実施のお知らせ【100名限定】 - 石垣市",
+      "published": "2026-12-21T05:00:23+00:00",
+      "summary": "大腸がん検診の追加実施のお知らせ【100名限定】&nbsp;&nbsp;石垣市",
+      "sources": [
+        {
+          "name": "石垣市",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0TnBreE5uRS1vNmlJZTNxUG5weE5FVW82a1p5YkRtekNHbWdVNVowMWVYdS1PcmJkR0pYZHVWSktvS0RObGQzcW9nellMYlhSM2g3elRhcHlBOUN2Wm81dlJR?oc=5"
+        }
+      ],
+      "query": "大腸がん"
+    },
+    {
+      "id": "3768e8436abd",
+      "title": "がん闘病中の桐谷さん、体調報告 食事の写真投稿で完食も「小さな字がうまく書けず」 - 山陽新聞",
+      "published": "2026-12-20T15:29:29+00:00",
+      "summary": "がん闘病中の桐谷さん、体調報告 食事の写真投稿で完食も「小さな字がうまく書けず」&nbsp;&nbsp;山陽新聞",
+      "sources": [
+        {
+          "name": "山陽新聞",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcFdsQ1dfUllVY0JPOEtQSWxzbkxMM05RMkZMMlhTOGVLNFVJZ2duTWl0SVp6TWJ3Z2N5cVdIM2ZWWVVGRVJKdkIzcktVbFhaMHZKNElEdm13VGs0ZWpLZlBUcHJhTGd3NFhHWW1uT0J4RFp5TGdFT1NGR1ZsVVZ5TmtYRQ?oc=5"
+        }
+      ],
+      "query": "大腸がん"
+    },
+    {
       "id": "b8f4b3351ae6",
       "title": "「初めて見たかも」財津和夫、大腸がん公表から9年〝78歳の激レア姿〟に「確か結構背は高いんだよね」「超超素敵!!」の声 - Yahoo!ニュース",
       "published": "2026-12-20T14:10:18+00:00",
@@ -808,32 +1016,6 @@
       "query": "大腸がん"
     },
     {
-      "id": "4e7b1898a62d",
-      "title": "3人の子供が全員大腸がんと診断された。医師たちは共通する習慣を指摘している。 - Vietnam.vn",
-      "published": "2026-12-19T05:59:14+00:00",
-      "summary": "3人の子供が全員大腸がんと診断された。医師たちは共通する習慣を指摘している。&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMHc4bW9BeEFEeDdWN3hQeWkwZXFlbHJlWTFqTE50S3czYkx5LVV2VW9YUTVuY2dONFFwMllwU2RNUzRUUkFiRFVxZDV6QjdNckxTQW1KYzBadEZzZlpPLWhaTG5jR2FxcDJMOEhfSmJ0b2JZbEVkeHpXSjJOa2kyb0Y4cEtKb052VGpZb3NKVEhTVFpPR1cyUjFB?oc=5"
-        }
-      ],
-      "query": "大腸がん"
-    },
-    {
-      "id": "90784ab05736",
-      "title": "米国は、100種類のがんの兆候を特定できる血液検査を承認した。 - Vietnam.vn",
-      "published": "2026-12-19T05:01:54+00:00",
-      "summary": "米国は、100種類のがんの兆候を特定できる血液検査を承認した。&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV0NxdWhxT3VoMWN3RFlTaUtrekJZWm9HZXNCRWdYSEJkbFV0bjNCY3JlNGpYM2wyenl5UmpTVE1aUHh0NnFhSWQxcFRXZkYwQlVsa01NSXRvcTA0VHBFN2NaV1EyZTBlUWxYUVltcnNrT0NHZFZvcy01MGNCa3Rod3ZybXBqS18wdUhORlBuMnFjS0k?oc=5"
-        }
-      ],
-      "query": "大腸がん"
-    },
-    {
       "id": "7aa818f6eded",
       "title": "不妊治療はなぜ健康保険の対象にならないのですか？ - Vietnam.vn",
       "published": "2026-12-15T13:27:40+00:00",
@@ -855,6 +1037,19 @@
         {
           "name": "Yahoo!ニュース",
           "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVXFJWjMybWJGRjlwcUR0azJnX29QazNoNkdTWkJBZllhWi1Qb0kxaEdIeHFldnRydFB6X1RrMVEtR0dnRE53clo4akpoaTJwd0xVTEZIcGw5Vm02NDZNQXVRZng3Tm1CWm12NkFNTGVSSjVQQThWZ0VhM0Y3UWZ0WTNOTzFZN0ZvQVczQVln?oc=5"
+        }
+      ],
+      "query": "寒冷じんましん"
+    },
+    {
+      "id": "1e7fd81d6ce1",
+      "title": "茨城県で最大震度2の地震 茨城県・土浦市、筑西市、坂東市、栃木県・栃木市、下野市(放送局のニュース ) - tenki.jp",
+      "published": "2026-12-15T09:44:00+00:00",
+      "summary": "茨城県で最大震度2の地震 茨城県・土浦市、筑西市、坂東市、栃木県・栃木市、下野市(放送局のニュース )&nbsp;&nbsp;tenki.jp",
+      "sources": [
+        {
+          "name": "tenki.jp",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlZHY1a24wZlowXzZqMFcyTGR3NzRjY3RNVEZJQm5NVDBJeUVzMVdvWWhCZjVzd1NqV2hOSnN0THc4M3p6SkhTVlQ5WUE2RF80LURHdUtnRkEwNHlVNEVRdWtCU2MyM0ptZHdyUXpPZzBRUnJZMEE?oc=5"
         }
       ],
       "query": "寒冷じんましん"
@@ -925,6 +1120,19 @@
       "query": "小細胞肺がん"
     },
     {
+      "id": "d77bbeae856e",
+      "title": "エラサカ、脳移行性PRMT5阻害薬を最大5億2000万ドルで導入 - 더파마뉴스",
+      "published": "2026-12-17T04:02:49+00:00",
+      "summary": "エラサカ、脳移行性PRMT5阻害薬を最大5億2000万ドルで導入&nbsp;&nbsp;더파마뉴스",
+      "sources": [
+        {
+          "name": "더파마뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORHVSYmtsaWJuNHNHLWdiSXZ5TEVici13aUJHMmttOTlUX2JPeXBreTZ5cU92NF94LVhYWEM0Ny1YaENnSEdWSTNsdlVXa25mYnBUeHA1d2ZZTUdGOVdtV1FXMTcyZ0FCZzNJU2wtRGx1S2RZc3ltUF91UGFJZ1B1aVkwYTFEbjJEdTlmdlh1eVh1R3FfcEdCNjdkUE1rZnlmaVE?oc=5"
+        }
+      ],
+      "query": "小細胞肺がん"
+    },
+    {
       "id": "b975a84163f4",
       "title": "タグリッソと抗がん剤を併用されたことのある肺がん患者さんへインタビュー - がん情報サイト「オンコロ」",
       "published": "2026-12-16T08:58:40+00:00",
@@ -977,6 +1185,19 @@
       "query": "小細胞肺がん"
     },
     {
+      "id": "6714f8f23fbc",
+      "title": "再発/難治性骨髄線維症に対するNuvisertib+オムジャラ併用療法、症状・脾臓・貧血のいずれにも有望な効果を示す - がん情報サイト「オンコロ」",
+      "published": "2026-12-15T01:06:09+00:00",
+      "summary": "再発/難治性骨髄線維症に対するNuvisertib+オムジャラ併用療法、症状・脾臓・貧血のいずれにも有望な効果を示す&nbsp;&nbsp;がん情報サイト「オンコロ」",
+      "sources": [
+        {
+          "name": "がん情報サイト「オンコロ」",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5MT3NjQ0Vpc1hxWEZYYVQ2R3laTnRGQXZ2T2VMZHNVN3FyYTU5aVQzbWp2WUM4OExTVkRCdVdDR2Mxa2ZWNFVsUA?oc=5"
+        }
+      ],
+      "query": "小細胞肺がん"
+    },
+    {
       "id": "84ca7e2f2aa1",
       "title": "小細胞肺がん2次治療、lurbinectedin単剤・併用でOS改善せず（LAGOON）／JTO｜CareNet.com - CareNet.com",
       "published": "2026-12-14T19:00:00+00:00",
@@ -985,32 +1206,6 @@
         {
           "name": "CareNet.com",
           "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqZTNNYlFJTVM4VEwyNlJ5bG1Td290Mkg4RDhuZ0hXUm1mYktUT2RRVVlHOFFzeEhSNGlBY25KU21idmF6WUNrU1E0TzhJblRSOEZSeFVWSGlfMFpUc0tJ?oc=5"
-        }
-      ],
-      "query": "小細胞肺がん"
-    },
-    {
-      "id": "e102787ecd45",
-      "title": "HER2遺伝子変異陽性の進行性非小細胞肺がんを対象に、一次治療としてゾンゲルチニブを評価する第1b相Beamion LUNG-1試験の最新の結果において、PFS中央値16.5カ月を報告 - Boehringer Ingelheim",
-      "published": "2026-12-14T14:07:21+00:00",
-      "summary": "HER2遺伝子変異陽性の進行性非小細胞肺がんを対象に、一次治療としてゾンゲルチニブを評価する第1b相Beamion LUNG-1試験の最新の結果において、PFS中央値16.5カ月を報告&nbsp;&nbsp;Boehringer Ingelheim",
-      "sources": [
-        {
-          "name": "Boehringer Ingelheim",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE85U0dsdVhxQll6M2pmMHh2RnRnVTA2VEdvNHZhVGVYT1hMb2hrZ0xMR0QwS1NkeHJnRGxPbXVjUGRwcWlWaTBZRWFFSjVhRFFxT245QzkweGZDaU40aVNNZ2hHWQ?oc=5"
-        }
-      ],
-      "query": "小細胞肺がん"
-    },
-    {
-      "id": "509d0b1fdce6",
-      "title": "再発小細胞肺がんに対するルルビネクテジン単剤およびイリノテカン併用、治験医師選択の化学療法と比べて全生存期間を改善せず - がん情報サイト「オンコロ」",
-      "published": "2026-12-14T01:09:53+00:00",
-      "summary": "再発小細胞肺がんに対するルルビネクテジン単剤およびイリノテカン併用、治験医師選択の化学療法と比べて全生存期間を改善せず&nbsp;&nbsp;がん情報サイト「オンコロ」",
-      "sources": [
-        {
-          "name": "がん情報サイト「オンコロ」",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE03T216N1pIN0JuWjQ0UENucVlNdzI1SC1nYWVwb2xlZFpNS0RSdGVCTlI3azhyb0NkdWZOSThScXhsTkVJdUlSTw?oc=5"
         }
       ],
       "query": "小細胞肺がん"
@@ -1042,17 +1237,95 @@
       "query": "尿細管性アシドーシス"
     },
     {
-      "id": "d451b05af29a",
-      "title": "ビジュ＞鏡を何度も…… 身体醜形症の苦悩とは 「ダウンタイム」で注目（毎日新聞） - Yahoo!ニュース",
-      "published": "2026-12-20T21:02:59+00:00",
-      "summary": "ビジュ＞鏡を何度も…… 身体醜形症の苦悩とは 「ダウンタイム」で注目（毎日新聞）&nbsp;&nbsp;Yahoo!ニュース",
+      "id": "8be5beb54643",
+      "title": "ミック・マーズ、モトリー・クルー裁判で敗訴 モトリー側に4000万円の支払いを命じられる - amass",
+      "published": "2026-12-21T03:09:00+00:00",
+      "summary": "ミック・マーズ、モトリー・クルー裁判で敗訴 モトリー側に4000万円の支払いを命じられる&nbsp;&nbsp;amass",
       "sources": [
         {
-          "name": "Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvX1QtdWtldlVJS1BYU1ZoZlVuVjdycGVvV0xScWJrVndIUmpEaVJ5NU51clhGWVFjTXpRZHExY255SnRmTnE3RC1pTW15SjNRYVhFNy0wV0dTRVFWUF9hdWRRYlJpWFdWZldiNkJDMmVNeUxnUnpOblRoM3RXVDA?oc=5"
+          "name": "amass",
+          "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFBGYV9aNzVGOXNaRWdSS2Qwdno4VzllOWQwcDFWM1dnSk1tRXFEOFp6eHpicEcwOFJzY2E0Yg?oc=5"
         }
       ],
-      "query": "強迫症"
+      "query": "強直性脊椎炎"
+    },
+    {
+      "id": "d6a53e789050",
+      "title": "小松武史 (@je7p9) on X - Howl.link",
+      "published": "2026-12-20T23:56:55+00:00",
+      "summary": "小松武史 (@je7p9) on X&nbsp;&nbsp;Howl.link",
+      "sources": [
+        {
+          "name": "Howl.link",
+          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE44Zi1ENEg2UVNyQkpDU09wYjQxZXBhV1pXT05fRlpNZzQ4dEN5UU04UUMtendDVjhzV1k0?oc=5"
+        }
+      ],
+      "query": "強迫性障害"
+    },
+    {
+      "id": "c251389eb525",
+      "title": "画像33 / 71＞「鍵閉めたよね？」何度確認しても不安が消えない!?強迫性障害の原因は家庭環境に？どんな障害があっても「自身を大事に」作者の思い【インタビュー】 - ウォーカープラス",
+      "published": "2026-12-19T22:13:48+00:00",
+      "summary": "画像33 / 71＞「鍵閉めたよね？」何度確認しても不安が消えない!?強迫性障害の原因は家庭環境に？どんな障害があっても「自身を大事に」作者の思い【インタビュー】&nbsp;&nbsp;ウォーカープラス",
+      "sources": [
+        {
+          "name": "ウォーカープラス",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yN19MenhnS2U3c2tmTTFTVTFyRjFYTnNXaFl6VVR6b2g3M2xtaWwwQ1VPam1sQnVFQVJobmVla2JKb0F1T284dkI3VTlPajg4NHNkd2J2dk04WVFSQk5CTGVGX0c1dFJ4VDdxMHJn?oc=5"
+        }
+      ],
+      "query": "強迫性障害"
+    },
+    {
+      "id": "2bc345646daa",
+      "title": "画像7 / 71＞「鍵閉めたよね？」何度確認しても不安が消えない!?強迫性障害の原因は家庭環境に？どんな障害があっても「自身を大事に」作者の思い【インタビュー】 - ウォーカープラス",
+      "published": "2026-12-19T12:18:44+00:00",
+      "summary": "画像7 / 71＞「鍵閉めたよね？」何度確認しても不安が消えない!?強迫性障害の原因は家庭環境に？どんな障害があっても「自身を大事に」作者の思い【インタビュー】&nbsp;&nbsp;ウォーカープラス",
+      "sources": [
+        {
+          "name": "ウォーカープラス",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqS25wNzI1aWtOMWF5a1RiYTNlczc5NEVLVHdiOGxveDBhWGxrOXRZVHYyb25GREVVb2x3X2FMRzU2ZEtHUUw1djFfR2psWWptRHJycnNodzc5SU8wN3JBZ1JUaXBGVGNPQVg5R2tn?oc=5"
+        }
+      ],
+      "query": "強迫性障害"
+    },
+    {
+      "id": "59b8aeed9010",
+      "title": "＜画像91 / 209＞【SDGs漫画】「強迫性障害を発症した話」著：ゆめの - ウォーカープラス",
+      "published": "2026-12-19T04:59:34+00:00",
+      "summary": "＜画像91 / 209＞【SDGs漫画】「強迫性障害を発症した話」著：ゆめの&nbsp;&nbsp;ウォーカープラス",
+      "sources": [
+        {
+          "name": "ウォーカープラス",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtU3ZOaGpwWEtSRlhiQllyOHlkdmpCR3JYb09UTm5oaWdJQWMwdjFTWnFVaTZSX19Bc1NrcmJUaW12b0JzeFpNaVRLVWcwU3hDWDBHYWIydjk2czBqV3FGMUVzN0VUVHQtci1Jb3B3?oc=5"
+        }
+      ],
+      "query": "強迫性障害"
+    },
+    {
+      "id": "9e34b9348a2c",
+      "title": "＜画像142 / 209＞【SDGs漫画】「強迫性障害を発症した話」著：ゆめの - ウォーカープラス",
+      "published": "2026-12-19T04:53:39+00:00",
+      "summary": "＜画像142 / 209＞【SDGs漫画】「強迫性障害を発症した話」著：ゆめの&nbsp;&nbsp;ウォーカープラス",
+      "sources": [
+        {
+          "name": "ウォーカープラス",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HSUp1VE9iRTl3NW14bThuUUxNX1NqNlZMOE9LUHlpcDFMOE1OdEVkUHFCS2R3LUMtUVptZzZ1eEU2WlFrc3BjeDE2cEM1M1A2TFFpOFphMnE4WEJIVGlLU3BrSFFNN0ZCd2xOa1BR?oc=5"
+        }
+      ],
+      "query": "強迫性障害"
+    },
+    {
+      "id": "8cfbefa9dfd7",
+      "title": "画像1 / 71＞「鍵閉めたよね？」何度確認しても不安が消えない!?強迫性障害の原因は家庭環境に？どんな障害があっても「自身を大事に」作者の思い【インタビュー】 - ウォーカープラス",
+      "published": "2026-12-19T03:16:16+00:00",
+      "summary": "画像1 / 71＞「鍵閉めたよね？」何度確認しても不安が消えない!?強迫性障害の原因は家庭環境に？どんな障害があっても「自身を大事に」作者の思い【インタビュー】&nbsp;&nbsp;ウォーカープラス",
+      "sources": [
+        {
+          "name": "ウォーカープラス",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5a2dhQzRrc25vOVVnR0NJRTY5cEtiWDBvREJiQ180VW5sTGpsSTE4b3VNd0xYMU91QTJQTWVfT3lVV1JtM0swcHpRWEs3ckpWak1UMEhuTjZSc1pveUgwSjhBLUR1UU01SUdoQm1B?oc=5"
+        }
+      ],
+      "query": "強迫性障害"
     },
     {
       "id": "1d9a45232a22",
@@ -1065,46 +1338,46 @@
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xN1Y2VUdZM1JwN3V2TlhGQWVuSTRYTnpqTU9DVTdyQmF6TXdNVng1MVU2SjV2STZxSDV0bWVWN1BUemxOeFlaZC1URGVYVVp0X2twaGNYa3g5ZzdCMXBsZzVEcFdwMXhKRkE?oc=5"
         }
       ],
-      "query": "強迫症"
+      "query": "強迫性障害"
     },
     {
-      "id": "704d39f9ad6a",
-      "title": "『繰り返すことの民俗学 私のフィールドはどこにある？』辻本侑生著（柏書房） - au Webポータル",
-      "published": "2026-12-18T06:20:00+00:00",
-      "summary": "『繰り返すことの民俗学 私のフィールドはどこにある？』辻本侑生著（柏書房）&nbsp;&nbsp;au Webポータル",
+      "id": "32ddf9d2ea15",
+      "title": "画像58 / 71＞「鍵閉めたよね？」何度確認しても不安が消えない!?強迫性障害の原因は家庭環境に？どんな障害があっても「自身を大事に」作者の思い【インタビュー】 - ウォーカープラス",
+      "published": "2026-12-17T16:39:04+00:00",
+      "summary": "画像58 / 71＞「鍵閉めたよね？」何度確認しても不安が消えない!?強迫性障害の原因は家庭環境に？どんな障害があっても「自身を大事に」作者の思い【インタビュー】&nbsp;&nbsp;ウォーカープラス",
       "sources": [
         {
-          "name": "au Webポータル",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PS2lUYVEyWGpoVHhqUllOai1FMmFRcjFwLW4yMS1vNi1CWk16R2JNX2JHZzBJOVprcWt4STdGcUtmTXZ2S1hUQnlGRjFqWTNmWUlLQlhodWZiMEFlZFZ4c0JCbmtwWkYwakNVTk13?oc=5"
+          "name": "ウォーカープラス",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VcUZLLXpvbl9kY0lqVlJRa1J5QnZwTmZuZ2dITVlneTVaWnhpcHJtNmRucHk3b3g3TVdJeXNFejZlOXRUX0xxaUQ2V2xPYXFZREZvSTB2OHhCamYyZTViTFlyTThQTTVlbi1JWV93?oc=5"
         }
       ],
-      "query": "強迫症"
+      "query": "強迫性障害"
     },
     {
-      "id": "20c2b006c992",
-      "title": "イ・セヨン「強迫症、私を縛るもの多い…直そうと努力」 - 조선일보",
-      "published": "2026-12-17T13:51:00+00:00",
-      "summary": "イ・セヨン「強迫症、私を縛るもの多い…直そうと努力」&nbsp;&nbsp;조선일보",
+      "id": "524b4d2a50f8",
+      "title": "第４部 強迫性障害（下）父と母の希薄な関係～娘に幼児返りの症状が - 読売新聞",
+      "published": "2026-12-16T08:00:00+00:00",
+      "summary": "第４部 強迫性障害（下）父と母の希薄な関係～娘に幼児返りの症状が&nbsp;&nbsp;読売新聞",
       "sources": [
         {
-          "name": "조선일보",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPakRQSTVLVERvSmpfS1pTVXFXQ29lN2RaMjd5aDIteXJHakRXdnN4MEozQjVfNF85S196TkQwYmxfUEM1bkk0V1JPeUwtWDlTNzhpOFFoRXM4TktXbmtBanNKajJqRFkxazNITk80RE43NjNvWmR2VUFSVkE0YUFkaGhaaUVJUXc?oc=5"
+          "name": "読売新聞",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTGpaWlBWMTlPZzFLU05sQ25nNzJpaU02LTFWT0YtOU9GUHpYc3ZTVS1Xc3lSNDE1MzlDSEc5U2piMkZvczZjck5NcndTLXVIMlRRSnVCbTBNZkxKU1Awa1ZWNjBBdUktWWRXZHlUTzhNNkZpNDgzcDhqWnRxU3BuR2hMUWtEQ0pIOFI2ejRhVTNKSzV0cmc?oc=5"
         }
       ],
-      "query": "強迫症"
+      "query": "強迫性障害"
     },
     {
-      "id": "3c7168319954",
-      "title": "2神経回路 「習慣」に関わる 京都大のチーム発表 - 沖縄タイムス社",
-      "published": "2026-12-15T18:57:00+00:00",
-      "summary": "2神経回路 「習慣」に関わる 京都大のチーム発表&nbsp;&nbsp;沖縄タイムス社",
+      "id": "4a438132ad19",
+      "title": "ただの握手に見えるけど…？強迫性障害の少年の行動に勇気をもらった看護師／ナース漫画 - ウォーカープラス",
+      "published": "2026-12-15T08:00:00+00:00",
+      "summary": "ただの握手に見えるけど…？強迫性障害の少年の行動に勇気をもらった看護師／ナース漫画&nbsp;&nbsp;ウォーカープラス",
       "sources": [
         {
-          "name": "沖縄タイムス社",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5bEk5WWZMc3R2dnFqaG9OcXk3ZXNGMFZXcm9kVzNQMTlXdzg4OVNjZjdDLW1DOU5NcW9waHhPc3VVTjZmZTgzdjdueDJnNDRnanAzeWprSGY5YjRkNWc?oc=5"
+          "name": "ウォーカープラス",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OdTg1X3VRMzJkRHk0ZWlOYVJiZ1Y5S1F1NkhVdVE0RnczUTg5cjdrQUk3N0pIQ2VCcmVJdi0yMS00WHlzWjEybmFzRTNJOXBCRWt6RTFn0gFbQVVfeXFMTUpvaTV4aHRxem5nS0RvZDdlTGVNUEFfdmdCWUtJdDF5WmdYQjVMWW5tWmJBYVNkbTVTU3NDR24xV3J0RlVJZVpmVXFMUVNSZnZLNXc3cEl4UzctSQ?oc=5"
         }
       ],
-      "query": "強迫症"
+      "query": "強迫性障害"
     }
   ]
 }
