@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ディレグラ配合錠（選） に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/fexofenadine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-21
 ---
 
 # ディレグラ配合錠（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="ディレグラ配合錠（選） に関するニュースは？">
-<strong>ディレグラ配合錠（選）</strong> には現在 <strong>9 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>ディレグラ配合錠（選）</strong> には現在 <strong>11 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/fexofenadine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（9 件）
+## 関連ニュース（11 件）
+
+### [アトピー性皮膚炎治療薬市場、2033年に295億米ドルへ 新規治療薬の開発が切り開く成長機会](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBjaVlXdmlRbG9QMDZyTUFLbE1MaWVwR1QyNHVuYlR0cEVIblBvNm9hUVh2RHlLZXotZEdUMmpnYk5RNVRxNjdYTUY5RHNfNlVHcm5LdA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">アトピー性皮膚炎</span>
+
+<span class="news-basis">対応：「アトピー性皮膚炎」→ 既存の適応症</span>
+
+出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBjaVlXdmlRbG9QMDZyTUFLbE1MaWVwR1QyNHVuYlR0cEVIblBvNm9hUVh2RHlLZXotZEdUMmpnYk5RNVRxNjdYTUY5RHNfNlVHcm5LdA?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBBazREdVJHdmh5SHBidmljczFnY3VDX0cyUDd2alBqMjlid0p2ZEZMc1dsa1VKVkF3akI3WnNoWTNYeVctYk1PbHVyLVc4TGJKZ0ZLOGxSVWh0QmhuemYzRk9oVQ?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMid0FVX3lxTE1fNWZ5Z21OWDlxcUlqck5NZndCYnNtc2p0Qm5yUThOZ1N3R21JTWp3R2FNTjQ4bDdVYTdCdFZzXzNCMzl6NVRscE9RUVBIdFZCMktLZ2x2VlNtMUN3b1l4d0luTkNwdHJlaTRHaXE1cmtiNE9fUEZz?oc=5)
+
+---
+
+### [アッヴィ、ウパダシチニブについて既存治療で効果不十分なアトピー性皮膚 炎に対し、2 歳以上 12 歳未満の小児の用法及び用量を追加承認申請](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5ajNkcXVkRUo5X25xbkZmMngyYVAxMEthUVdnOFBqeXIwYU13Vkxud3ZXYUkwUXBHNkR5bVgtc2xIZTJlNFR6SHRBMVpLMW1fVXVRdHFlWHdaS0lCNlM4?oc=5)
+
+2026-12-18 <span class="news-indication-tag">アトピー</span>
+
+<span class="news-basis">対応：「アトピー」→ 既存の適応症</span>
+
+出典: [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5ajNkcXVkRUo5X25xbkZmMngyYVAxMEthUVdnOFBqeXIwYU13Vkxud3ZXYUkwUXBHNkR5bVgtc2xIZTJlNFR6SHRBMVpLMW1fVXVRdHFlWHdaS0lCNlM4?oc=5) · [福井新聞社](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FWGI3YTJPdk9HbTB5UTl3d0hTZGFHR09CVUJ4NkpkZGk0QmtHY0UxME9EUENWb2tWcE5lMVQ0RXdvWnJQVElEbFZDeHRNa3U2VTA1LVVmejVCWWs3Y2c?oc=5)
+
+---
 
 ### [【診断名はまさかの！？】口元が黒い子猫。皮膚炎を心配して急いで動物病院へ連れて行ったら……（PECO）](https://news.google.com/rss/articles/CBMijgFBVV95cUxPOEZKTnR6c2lnd1kzRWtaa0JBV3VDU2dHdXA1VXBMN2ltbEJXczlpY2pOem1zbnNtVk1HcWJUeUJDb3VDVEV0R3M5WDBNSGNFMGdLa2x2ZVV4c2dReWpjZVdNVjlQbERXV0Z6TUlBMHQ3c2VsY2pLbjFvYWNEb3MyQlBUY0ZWT2x3b2tiMjZB?oc=5)
 

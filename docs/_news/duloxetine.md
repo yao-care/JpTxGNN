@@ -144,6 +144,26 @@ last_modified_at: 2026-12-21
 
 ---
 
+### [［俳優 石倉三郎さん］痛風（３）人間ドックで判明、糖尿病も](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOczZJUUJhSkp6Y1JjMm1GcExMb3pfZnB3VEVJUElzdlJ0UUpZSEFtb1VEeG5YQ3BCNC1ZS2RQckpqWV9pM2tnUHZEOWRVc21GQVcwdEhEVjFETDRRZWtoWk82LTVKdmFpNUg5cExaNVUzaHFLUEx1aGN3bnVKYnhlQmVMSVczXzhU?oc=5)
+
+2026-12-16 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOczZJUUJhSkp6Y1JjMm1GcExMb3pfZnB3VEVJUElzdlJ0UUpZSEFtb1VEeG5YQ3BCNC1ZS2RQckpqWV9pM2tnUHZEOWRVc21GQVcwdEhEVjFETDRRZWtoWk82LTVKdmFpNUg5cExaNVUzaHFLUEx1aGN3bnVKYnhlQmVMSVczXzhU?oc=5)
+
+---
+
+### [睡眠障害…不眠、糖尿病などリスク増 日々の習慣、見直して改善](https://news.google.com/rss/articles/CBMitAFBVV95cUxOdTZiZ0V1UWZ1VjVMMkNmcHBjMU1aaE82anlRRDZnSzFnWWVzUGJDSjhfX0xqNXJ1TmxUR3ZlYXd4WFQwSVI0Y1VqX1dKMzdZYS1FU0poR3QwdG9od0FaZEpxZzI4Y0liX0RaODZtT19uQndkT1Y1dzlkTlV5c0RaYjZZaEdTUFV0UHNPSDhFa0ZyQm9oOTEweUYyUFlNd0pWMlk2bTJrYUU3emsxY3A1ZXYxclo?oc=5)
+
+2026-12-16 <span class="news-indication-tag">睡眠障害</span> <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMitAFBVV95cUxOdTZiZ0V1UWZ1VjVMMkNmcHBjMU1aaE82anlRRDZnSzFnWWVzUGJDSjhfX0xqNXJ1TmxUR3ZlYXd4WFQwSVI0Y1VqX1dKMzdZYS1FU0poR3QwdG9od0FaZEpxZzI4Y0liX0RaODZtT19uQndkT1Y1dzlkTlV5c0RaYjZZaEdTUFV0UHNPSDhFa0ZyQm9oOTEweUYyUFlNd0pWMlk2bTJrYUU3emsxY3A1ZXYxclo?oc=5)
+
+---
+
 ### [変形性股関節症＜１＞運動療法で痛み軽減へ](https://news.google.com/rss/articles/CBMilgFBVV95cUxOOHN1WG5qdzdWZF96eGhQbGRiYUNpQUJleFBxRTNWSzZBWGxRRzU5Mnp3dGxtdjZoU29GZGJtcVZ1ako0OXRuX1NRdzJvRGZmUk9ZM0g1X1A2bzFPS01GTXhzSl90bXRpYU9FTnIxeDVnZV83Umtac2VOb2tZRFNJN2RYWlBTWUkxYTBENVpnQnYzRkdjMGc?oc=5)
 
 2026-12-16 <span class="news-indication-tag">変形性股関節症</span>
@@ -521,26 +541,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxOT0Y3U1VRc1NkUElENXBHYU5SeWhBV2hpRnU0aWJRRGpVWW9VaWlUMmhIa2JBei1kSnkwdWRBb2Z4ejI4Z1pDSjVRajltQXFHdW5JNlZYeW85anNabklVUEtlakhITjdxcWVhRkNpUjBXM0VPbjF1TWZidDVmbi1LVHRWY29ETFBJanJVLQ?oc=5)
-
----
-
-### [急性発症1型糖尿病で部分寛解が長期持続する患者の特徴とは？ 日本人1型糖尿病データベース研究で予測因子が示唆](https://news.google.com/rss/articles/CBMia0FVX3lxTFBUZWRjOW4tVnJ0aWE5OUFIOU16MnlOMndidXp0YkJLY1VDdDYzV1p2eDhXS3VsY01TQmpXeTJFRzlXYS1VZUNaQUsyMnpMcU5LQlRWbFpTaldFaFp6elJiMlZ5bkVCdno0WlhR?oc=5)
-
-2026-12-08 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [糖尿病リソースガイド](https://news.google.com/rss/articles/CBMia0FVX3lxTFBUZWRjOW4tVnJ0aWE5OUFIOU16MnlOMndidXp0YkJLY1VDdDYzV1p2eDhXS3VsY01TQmpXeTJFRzlXYS1VZUNaQUsyMnpMcU5LQlRWbFpTaldFaFp6elJiMlZ5bkVCdno0WlhR?oc=5)
-
----
-
-### [ヘルシーに見えて実は危険？ 冬に食べ過ぎると“糖尿病リスクを高める”意外な食べ物ワースト3【専門医が解説】（オトナンサー）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZUs1RHdCQjlyMEM4Um9sR0hGU040R3lvR2thZC1OZ0JpTFdmblhpOUI3elptMndEdDRVMmdRYXQ3ZjB0NThpdzQ0bzMtWUhxNkRJNGtRaXJnb3p6RW03ekRpV0FKb0w4TFR0QWwyOXp6RXJjZFFzdjI5ZkJybmdIVUdOc25hR3p3?oc=5)
-
-2026-12-08 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZUs1RHdCQjlyMEM4Um9sR0hGU040R3lvR2thZC1OZ0JpTFdmblhpOUI3elptMndEdDRVMmdRYXQ3ZjB0NThpdzQ0bzMtWUhxNkRJNGtRaXJnb3p6RW03ekRpV0FKb0w4TFR0QWwyOXp6RXJjZFFzdjI5ZkJybmdIVUdOc25hR3p3?oc=5)
 
 ---
 

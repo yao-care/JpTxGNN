@@ -3,9 +3,9 @@ layout: default
 title: "喘息 (asthma) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "喘息 (asthma) に関する健康ニュース。ニュース 11 件、関連医薬品 11 件。"
+description: "喘息 (asthma) に関する健康ニュース。ニュース 10 件、関連医薬品 11 件。"
 permalink: /news/asthma/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # 喘息 (asthma) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="喘息 (asthma) に関するニュースは？">
-<strong>喘息 (asthma)</strong> には現在 <strong>11 件</strong>の関連ニュースと 11 件の関連医薬品があります。
+<strong>喘息 (asthma)</strong> には現在 <strong>10 件</strong>の関連ニュースと 11 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## 関連ニュース（11 件）
+## 関連ニュース（10 件）
 
 ### [熱はないのにせきが止まらない 冬に増える「せき喘息」に注意 放置で重症化の恐れも - 日テレNEWS NNN](https://news.google.com/rss/articles/CBMigwFBVV95cUxNRmswNnRGeDdVNENPY2dzdHJXTFkyNlVuemE1VUo2YjJRdV9qQlF2d1ZUYVhiZmI4eVl2Zzg5SGlkRkVpcHVNSVVuZ2E1emtwcHVwWHdFLVJvelpRTFBOV1gxOWpEeDhLUGpnTmsxVUlwMWJRTEJEaUJYd2RLUVlDVGN5SQ?oc=5)
 
@@ -118,14 +118,6 @@ last_modified_at: 2026-12-18
 2026-11-22
 
 出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/ad4816660ace446cb5f1e1bb02c2532f528eec50?source=rss)
-
----
-
-### [重度の喘息発作により、患者は呼吸不全と敗血症を発症した。](https://news.google.com/rss/articles/CBMingFBVV95cUxPcXA1dHh5OTRZeklleE5WMnFBeHFIYTk3WTJoclc4cm1VYmdIWDJsYzVpOEV6dDVqNVhSQTQ4em9MRFgxZnpaNzZEZnhHaXVHaFFORFpkSTlYMElDb0w5eHhTVHd4NXNhLVZMZFBqMzNkY054aDBjQWxEdkVWYlpTUjdxdnJLMmt4aUVpUFRIYmFPcTZWSnRNdngweXoyQQ?oc=5)
-
-2026-11-21
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPcXA1dHh5OTRZeklleE5WMnFBeHFIYTk3WTJoclc4cm1VYmdIWDJsYzVpOEV6dDVqNVhSQTQ4em9MRFgxZnpaNzZEZnhHaXVHaFFORFpkSTlYMElDb0w5eHhTVHd4NXNhLVZMZFBqMzNkY054aDBjQWxEdkVWYlpTUjdxdnJLMmt4aUVpUFRIYmFPcTZWSnRNdngweXoyQQ?oc=5)
 
 ---
 

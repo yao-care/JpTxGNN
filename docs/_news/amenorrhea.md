@@ -3,9 +3,9 @@ layout: default
 title: "無月経 (amenorrhea) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "無月経 (amenorrhea) に関する健康ニュース。ニュース 5 件、関連医薬品 3 件。"
+description: "無月経 (amenorrhea) に関する健康ニュース。ニュース 6 件、関連医薬品 3 件。"
 permalink: /news/amenorrhea/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-21
 ---
 
 # 無月経 (amenorrhea) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="無月経 (amenorrhea) に関するニュースは？">
-<strong>無月経 (amenorrhea)</strong> には現在 <strong>5 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>無月経 (amenorrhea)</strong> には現在 <strong>6 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -32,11 +32,11 @@ last_modified_at: 2026-12-10
 </ul>
 </div>
 
-## 関連ニュース（5 件）
+## 関連ニュース（6 件）
 
 ### [女性アスリートの三主徴…エネルギー不足から無月経](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNnBfQjdYYV9YZHRyWm5JdnBSYmk1NUxIOURLRXZ2RzI5VTRaUEdZTlZmbFA0YVVwQmcxUXdxeFZBTnZ6VDJyS3RUWVRxbVB5ckJNWElBWExmaFMzM0paTjFvUmlueUFGOHhEN290X3RLeXJhTFVJYUdJTGcwZjZDdGZuVkI1YmRq?oc=5)
 
-2026-12-03
+2026-12-16
 
 出典: [読売新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNnBfQjdYYV9YZHRyWm5JdnBSYmk1NUxIOURLRXZ2RzI5VTRaUEdZTlZmbFA0YVVwQmcxUXdxeFZBTnZ6VDJyS3RUWVRxbVB5ckJNWElBWExmaFMzM0paTjFvUmlueUFGOHhEN290X3RLeXJhTFVJYUdJTGcwZjZDdGZuVkI1YmRq?oc=5)
 
@@ -44,7 +44,7 @@ last_modified_at: 2026-12-10
 
 ### [［レスリング金メダリスト 小原日登美さん］運動性無月経（４）女性としての将来も大切に](https://news.google.com/rss/articles/CBMilgFBVV95cUxOeFBLSWNTZWdLSjd6Nk1rSFBuRXdKWlJUWFdDX2RNVDlVWG5uY1FuTWJmbnc3WmphX09kLWVQdnhjSEdvYl8zYVN0TTFhdHREZS1nOHBkTlQxOEU2ODJCcXFTczUwcTNUVXlpNzNFOHFWYU04SUx2bi1IOV9jRHZ6VDU4MFYxeU45Q1lfNjRWN1hBd0hMN3c?oc=5)
 
-2026-12-03
+2026-12-16
 
 出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxOeFBLSWNTZWdLSjd6Nk1rSFBuRXdKWlJUWFdDX2RNVDlVWG5uY1FuTWJmbnc3WmphX09kLWVQdnhjSEdvYl8zYVN0TTFhdHREZS1nOHBkTlQxOEU2ODJCcXFTczUwcTNUVXlpNzNFOHFWYU04SUx2bi1IOV9jRHZ6VDU4MFYxeU45Q1lfNjRWN1hBd0hMN3c?oc=5)
 
@@ -52,9 +52,17 @@ last_modified_at: 2026-12-10
 
 ### [［レスリング金メダリスト 小原日登美さん］運動性無月経（１）過酷な減量との闘い](https://news.google.com/rss/articles/CBMilgFBVV95cUxNMzRKaWxVT0NWdkRPbEl6dlB3Q0hlLVBoWkcweTA5Rjk4VVRhNklkTDRLZXlkUWpGajdDbUdudlRTbm5ZTjlGbjBZNGhqQ3hqOERWaXIzVlpsdkFJc1Q3Z0swUWpXTnh5UVJibGlBQS1HMm1HN1Z1cjRFaHlXY21VemJjMXpYSlRiZ2pDdjVOZmt3THlBTmc?oc=5)
 
-2026-12-03
+2026-12-16
 
 出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxNMzRKaWxVT0NWdkRPbEl6dlB3Q0hlLVBoWkcweTA5Rjk4VVRhNklkTDRLZXlkUWpGajdDbUdudlRTbm5ZTjlGbjBZNGhqQ3hqOERWaXIzVlpsdkFJc1Q3Z0swUWpXTnh5UVJibGlBQS1HMm1HN1Z1cjRFaHlXY21VemJjMXpYSlRiZ2pDdjVOZmt3THlBTmc?oc=5)
+
+---
+
+### [［レスリング金メダリスト 小原日登美さん］運動性無月経（２）いつも寄り添ってくれた夫](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTzB5dWdQMjNhU1VPcFVZSHNULWl4X0dYNHBvVzhsZ1lYTjA0Q0tkTVV3VTNHdU5TNk1JYk9hUHdYam9kQ3dUQkZ4S1hNOEo1NHpRQzU5YUVERkpkYlc2SHl6Unh3cmJUNXJYNEVBWmFJQUlURkd4X2hLdWtoY3haLUUwb3BGd29IRGFtdC1MMEItdnlBanc?oc=5)
+
+2026-12-16
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTzB5dWdQMjNhU1VPcFVZSHNULWl4X0dYNHBvVzhsZ1lYTjA0Q0tkTVV3VTNHdU5TNk1JYk9hUHdYam9kQ3dUQkZ4S1hNOEo1NHpRQzU5YUVERkpkYlc2SHl6Unh3cmJUNXJYNEVBWmFJQUlURkd4X2hLdWtoY3haLUUwb3BGd29IRGFtdC1MMEItdnlBanc?oc=5)
 
 ---
 

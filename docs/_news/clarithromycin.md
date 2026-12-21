@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "クラリス錠５０小児用　５０ｍｇ（選） に関する健康ニュース。予測適応症 5 件。"
 permalink: /news/clarithromycin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # クラリス錠５０小児用　５０ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="クラリス錠５０小児用　５０ｍｇ（選） に関するニュースは？">
-<strong>クラリス錠５０小児用　５０ｍｇ（選）</strong> には現在 <strong>9 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
+<strong>クラリス錠５０小児用　５０ｍｇ（選）</strong> には現在 <strong>10 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/clarithromycin/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（9 件）
+## 関連ニュース（10 件）
 
 ### [結核のスクリーニングを定期健康診断に組み込み、地域社会における結核の蔓延を未然に防ぐ。](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSXZ1TGVta3FmQ2gydnl6RU5wc2pwQkQtQXliUHJfRnY2NXRxSk9ObTM1MjVkM0syTDVtNG91VG9PR293UUU1aUNUNUNOblhrQUhocTFKenJJNzNtMGNNeGVNNmh4UWlvYXZlSW9hZ0RRZXF3el81SS1ubnA5VTJOWjdEWEVtNTJaMjlhV1dHTnZwZWpxU1BBY214OEhta2pIM2s0M0I2S2k?oc=5)
 
@@ -59,6 +59,16 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [GHIT Fund、小児結核薬など製品開発4件に約18.7億円を投資 - Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE82YVVuQjFrQS1LSFlPbDFGSDBnSF9DbW1JbjEta29tZVJVc0NzVGpVYUdZR18zbEowdnQzX1RTYTExdVBTUm00?oc=5)
+
+2026-12-17 <span class="news-indication-tag">結核</span>
+
+<span class="news-basis">対応：「結核」→ 既存の適応症</span>
+
+出典: [Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE82YVVuQjFrQS1LSFlPbDFGSDBnSF9DbW1JbjEta29tZVJVc0NzVGpVYUdZR18zbEowdnQzX1RTYTExdVBTUm00?oc=5)
+
+---
+
 ### [小児結核治療薬およびマラリア、エボラウイルス病の診断薬開発に約18.7億円を投資 - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTFBBWElrelRndmtzWEFnRG1rMzBTTFg4Q1d1anI0dDhmbGYyMnJzM19ybmZiQUFDa29CZ0RXQjBhMV9BZzVLYUN2dzVsZWFDVS1jemRzUG5KOTZER1RscjJieUwtTVphMlBKYlE?oc=5)
 
 2026-12-17 <span class="news-indication-tag">結核</span> <span class="news-indication-tag">マラリア</span>
@@ -69,13 +79,13 @@ last_modified_at: 2026-12-20
 
 ---
 
-### [GHIT Fund、小児結核薬など製品開発4件に約18.7億円を投資 - Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE82YVVuQjFrQS1LSFlPbDFGSDBnSF9DbW1JbjEta29tZVJVc0NzVGpVYUdZR18zbEowdnQzX1RTYTExdVBTUm00?oc=5)
+### [小児結核治療薬およびマラリア、エボラウイルス病の診断薬開発に約18.7億円を投資 - PR TIMES](https://news.google.com/rss/articles/CBMia0FVX3lxTFBldjJ3MVVtaDE2VktSdWU4MjNiN0FVV2FKWTVXcURmclpOMFpPYzFjTUJRSl9vNUIyZVhTUlJqVVo5dmZHbmxwa1Vtbjljb3RUVnZnNzRIeTRnc21oQXVNeVJqZUl5WHpwWklr?oc=5)
 
-2026-12-17 <span class="news-indication-tag">結核</span>
+2026-12-17 <span class="news-indication-tag">結核</span> <span class="news-indication-tag">マラリア</span>
 
 <span class="news-basis">対応：「結核」→ 既存の適応症</span>
 
-出典: [Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE82YVVuQjFrQS1LSFlPbDFGSDBnSF9DbW1JbjEta29tZVJVc0NzVGpVYUdZR18zbEowdnQzX1RTYTExdVBTUm00?oc=5)
+出典: [PR TIMES](https://news.google.com/rss/articles/CBMia0FVX3lxTFBldjJ3MVVtaDE2VktSdWU4MjNiN0FVV2FKWTVXcURmclpOMFpPYzFjTUJRSl9vNUIyZVhTUlJqVVo5dmZHbmxwa1Vtbjljb3RUVnZnNzRIeTRnc21oQXVNeVJqZUl5WHpwWklr?oc=5) · [産経ニュース](https://news.google.com/rss/articles/CBMie0FVX3lxTE1fY1N2U1BnOHFoNUlXWUNDd1gtYUhtTVJPUjhyRzFqbWJIQllpVllzUzdUNHB2cndjSUx2UWllSmpVTkEtaVQ3WFU0Znp5eV9WU0lJbUk3UXV4TWZadTltOG42WnFsakFTUHVIbnBPYmlIQ2NUZ1pLRF9ERQ?oc=5)
 
 ---
 

@@ -249,6 +249,16 @@ last_modified_at: 2026-12-21
 
 ---
 
+### [GHIT Fund、小児結核薬など製品開発4件に約18.7億円を投資 - Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE82YVVuQjFrQS1LSFlPbDFGSDBnSF9DbW1JbjEta29tZVJVc0NzVGpVYUdZR18zbEowdnQzX1RTYTExdVBTUm00?oc=5)
+
+2026-12-17 <span class="news-indication-tag">結核</span>
+
+<span class="news-basis">対応：「結核」→ 既存の適応症</span>
+
+出典: [Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE82YVVuQjFrQS1LSFlPbDFGSDBnSF9DbW1JbjEta29tZVJVc0NzVGpVYUdZR18zbEowdnQzX1RTYTExdVBTUm00?oc=5)
+
+---
+
 ### [小児結核治療薬およびマラリア、エボラウイルス病の診断薬開発に約18.7億円を投資 - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTFBBWElrelRndmtzWEFnRG1rMzBTTFg4Q1d1anI0dDhmbGYyMnJzM19ybmZiQUFDa29CZ0RXQjBhMV9BZzVLYUN2dzVsZWFDVS1jemRzUG5KOTZER1RscjJieUwtTVphMlBKYlE?oc=5)
 
 2026-12-17 <span class="news-indication-tag">結核</span> <span class="news-indication-tag">マラリア</span>
@@ -259,13 +269,13 @@ last_modified_at: 2026-12-21
 
 ---
 
-### [GHIT Fund、小児結核薬など製品開発4件に約18.7億円を投資 - Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE82YVVuQjFrQS1LSFlPbDFGSDBnSF9DbW1JbjEta29tZVJVc0NzVGpVYUdZR18zbEowdnQzX1RTYTExdVBTUm00?oc=5)
+### [小児結核治療薬およびマラリア、エボラウイルス病の診断薬開発に約18.7億円を投資 - PR TIMES](https://news.google.com/rss/articles/CBMia0FVX3lxTFBldjJ3MVVtaDE2VktSdWU4MjNiN0FVV2FKWTVXcURmclpOMFpPYzFjTUJRSl9vNUIyZVhTUlJqVVo5dmZHbmxwa1Vtbjljb3RUVnZnNzRIeTRnc21oQXVNeVJqZUl5WHpwWklr?oc=5)
 
-2026-12-17 <span class="news-indication-tag">結核</span>
+2026-12-17 <span class="news-indication-tag">結核</span> <span class="news-indication-tag">マラリア</span>
 
 <span class="news-basis">対応：「結核」→ 既存の適応症</span>
 
-出典: [Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE82YVVuQjFrQS1LSFlPbDFGSDBnSF9DbW1JbjEta29tZVJVc0NzVGpVYUdZR18zbEowdnQzX1RTYTExdVBTUm00?oc=5)
+出典: [PR TIMES](https://news.google.com/rss/articles/CBMia0FVX3lxTFBldjJ3MVVtaDE2VktSdWU4MjNiN0FVV2FKWTVXcURmclpOMFpPYzFjTUJRSl9vNUIyZVhTUlJqVVo5dmZHbmxwa1Vtbjljb3RUVnZnNzRIeTRnc21oQXVNeVJqZUl5WHpwWklr?oc=5) · [産経ニュース](https://news.google.com/rss/articles/CBMie0FVX3lxTE1fY1N2U1BnOHFoNUlXWUNDd1gtYUhtTVJPUjhyRzFqbWJIQllpVllzUzdUNHB2cndjSUx2UWllSmpVTkEtaVQ3WFU0Znp5eV9WU0lJbUk3UXV4TWZadTltOG42WnFsakFTUHVIbnBPYmlIQ2NUZ1pLRF9ERQ?oc=5)
 
 ---
 
@@ -526,16 +536,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
 
 出典: [日本経済新聞](https://news.google.com/rss/articles/CBMibEFVX3lxTE9mLU5CQVo1dW9maXJpMUttT05GWUZJQTBkbG94SUdjOFRaYUg2by1vN2kzeVdTQ3lPVTZpX01KUVh5THdhYk5hcHE1VjJmWldDX0EzXzFuMDRwbGhGNWdfblNULVpydnB1OW5vaw?oc=5)
-
----
-
-### [おたふくかぜ、定期接種へ 27年度、RS抗体薬も](https://news.google.com/rss/articles/CBMia0FVX3lxTFBNeXRTWld5Z25vZ19Db2hYMmRLV25pWTN4VGN6Qlk4em1NcFFsR2hKV3Njc1ZDSE1rYi1saHM0NnY1c2R0WkgySFRReDd0c1B0aFdIZUQta1VnVG0tS3RvTUhLM3lENEdyWVpv?oc=5)
-
-2026-12-14 <span class="news-indication-tag">かぜ</span>
-
-<span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
-
-出典: [信濃毎日新聞デジタル](https://news.google.com/rss/articles/CBMia0FVX3lxTFBNeXRTWld5Z25vZ19Db2hYMmRLV25pWTN4VGN6Qlk4em1NcFFsR2hKV3Njc1ZDSE1rYi1saHM0NnY1c2R0WkgySFRReDd0c1B0aFdIZUQta1VnVG0tS3RvTUhLM3lENEdyWVpv?oc=5)
 
 ---
 

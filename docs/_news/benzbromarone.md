@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Benzbromarone に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/benzbromarone/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Benzbromarone 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Benzbromarone に関するニュースは？">
-<strong>Benzbromarone</strong> には現在 <strong>39 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>Benzbromarone</strong> には現在 <strong>44 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/benzbromarone/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（39 件）
+## 関連ニュース（44 件）
 
 ### [鎮痛剤乱用による副腎機能不全。](https://news.google.com/rss/articles/CBMif0FVX3lxTE9PNDBkZXpDQ2VTQWRuQjU3a1FlWjFDaEJlelZGSUlWNFZkNy1uSkE1REhJakNOb2thY0pLUG91V0tXa0pOdUNSQlRYX21fOWZjYWdBSjhNUnRvVW11R0pTQWRQNnJPUmhFa2d6ME1qOVRyWWEwaFNZcWttbE5XYXM?oc=5)
 
@@ -42,6 +42,26 @@ last_modified_at: 2026-12-20
 <span class="news-basis">対応：「痛風」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE9PNDBkZXpDQ2VTQWRuQjU3a1FlWjFDaEJlelZGSUlWNFZkNy1uSkE1REhJakNOb2thY0pLUG91V0tXa0pOdUNSQlRYX21fOWZjYWdBSjhNUnRvVW11R0pTQWRQNnJPUmhFa2d6ME1qOVRyWWEwaFNZcWttbE5XYXM?oc=5)
+
+---
+
+### [KENBO-手洗い大事♨️痛風持ち (@ALAIR932) on X](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBiVktoX3VjR1pxc0dHc3RkNjJDZXNmZmo4MXhmNDNaR0RJOEk2bHJSUmFrdlJvcXdHYzhz?oc=5)
+
+2026-12-18 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">対応：「痛風」→ 既存の適応症</span>
+
+出典: [Howl.link](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBiVktoX3VjR1pxc0dHc3RkNjJDZXNmZmo4MXhmNDNaR0RJOEk2bHJSUmFrdlJvcXdHYzhz?oc=5)
+
+---
+
+### [磯村勇斗＆末澤誠也、吉田恵輔監督の痛風対策に大ツッコミ お酒をガンガン飲むと「痛風側が、そのうちビビる」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsWVVuNkxlakZzNUtjUHFoVlJVWlB5THVqbUUzcWxBREZnaFlfc041RzFZc3pFOFJxNk9ZNWRjdURlMURKMHY5RVc2eFc5TlJzaHNwaUFoQ0FMQTJiY01STFpoNXVJTTA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">対応：「痛風」→ 既存の適応症</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsWVVuNkxlakZzNUtjUHFoVlJVWlB5THVqbUUzcWxBREZnaFlfc041RzFZc3pFOFJxNk9ZNWRjdURlMURKMHY5RVc2eFc5TlJzaHNwaUFoQ0FMQTJiY01STFpoNXVJTTA?oc=5)
 
 ---
 
@@ -62,6 +82,46 @@ last_modified_at: 2026-12-20
 <span class="news-basis">対応：「痛風」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQYWZScGpNUzhmd1dYbTU5SjRpVFpfV3JuRjdQZ2U5SFJPbkR2VWNXdHVuYzBSQjVnOEZrcWlwanlnUFJqdE9CTG5zRllEQ2dhMEhRemo0TDdidHFfZWwyNThxQk1oaVlZRVBxNlRmakI1T1g2WXYwMzROSTJXZnJfM2k3eTJRc2lwcjRuWGJxYUhSZlU?oc=5)
+
+---
+
+### [［俳優 石倉三郎さん］痛風（１）劣等感の塊だった頃](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQkIxMDk5MHRMQ0NiS1RLQVhOWnFpUmhoT0szbl81aXBvOFNjbWV3WmhjUTJKS0RhRDJaTHdXTE5aeWVIeGpmV281SmxSSW5Za3IwVFQyZ3Q1ZDBwT1pyRVRZQ3pvWkxWZ3dLdEUyT0JLbi0yanBCaDBPSmpad1ktTGhqTEpOWUpv?oc=5)
+
+2026-12-16 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">対応：「痛風」→ 既存の適応症</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQkIxMDk5MHRMQ0NiS1RLQVhOWnFpUmhoT0szbl81aXBvOFNjbWV3WmhjUTJKS0RhRDJaTHdXTE5aeWVIeGpmV281SmxSSW5Za3IwVFQyZ3Q1ZDBwT1pyRVRZQ3pvWkxWZ3dLdEUyT0JLbi0yanBCaDBPSmpad1ktTGhqTEpOWUpv?oc=5)
+
+---
+
+### [［俳優 石倉三郎さん］痛風（３）人間ドックで判明、糖尿病も](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOczZJUUJhSkp6Y1JjMm1GcExMb3pfZnB3VEVJUElzdlJ0UUpZSEFtb1VEeG5YQ3BCNC1ZS2RQckpqWV9pM2tnUHZEOWRVc21GQVcwdEhEVjFETDRRZWtoWk82LTVKdmFpNUg5cExaNVUzaHFLUEx1aGN3bnVKYnhlQmVMSVczXzhU?oc=5)
+
+2026-12-16 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">対応：「痛風」→ 既存の適応症</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOczZJUUJhSkp6Y1JjMm1GcExMb3pfZnB3VEVJUElzdlJ0UUpZSEFtb1VEeG5YQ3BCNC1ZS2RQckpqWV9pM2tnUHZEOWRVc21GQVcwdEhEVjFETDRRZWtoWk82LTVKdmFpNUg5cExaNVUzaHFLUEx1aGN3bnVKYnhlQmVMSVczXzhU?oc=5)
+
+---
+
+### [［俳優 石倉三郎さん］痛風（４）休肝日と毎日歩行 一気に減量](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV09SSkkybXdZZ2pteXpnemEyTXJkbjNsdEJ0LXVhLWNGYnNDUVdmWEtaN2pJcVR4MVVLSW5JdldlSURualU5cE5qelRSSm9IQW1HQmJWdlJsTDBleXNscTEwSU0yQ3NlcW9EeUx1N0dtUWo1Q0N1ZkdxVGRwWU9jYmFSSGJ3SVBk?oc=5)
+
+2026-12-16 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">対応：「痛風」→ 既存の適応症</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV09SSkkybXdZZ2pteXpnemEyTXJkbjNsdEJ0LXVhLWNGYnNDUVdmWEtaN2pJcVR4MVVLSW5JdldlSURualU5cE5qelRSSm9IQW1HQmJWdlJsTDBleXNscTEwSU0yQ3NlcW9EeUx1N0dtUWo1Q0N1ZkdxVGRwWU9jYmFSSGJ3SVBk?oc=5)
+
+---
+
+### [［元大関 小錦八十吉さん］１５０キロの減量（３）胃の縮小手術で痛風悪化](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQakM0VVduX2dTT0luaElSUmc4YVpOTHotZ0kwcS1WRm1HYjhLeUpoZzl4RFBRcG9OSUwtbGQ0U19Fa0RfczNIYldFMkxfUnNrRHhReFFlcHBhTmhWUWtEeE5uN21lVXk0SkRCdTQtbGIxa1lpYUMxVVludkhLS1FKWG5hUzVlemlJ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">対応：「痛風」→ 既存の適応症</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQakM0VVduX2dTT0luaElSUmc4YVpOTHotZ0kwcS1WRm1HYjhLeUpoZzl4RFBRcG9OSUwtbGQ0U19Fa0RfczNIYldFMkxfUnNrRHhReFFlcHBhTmhWUWtEeE5uN21lVXk0SkRCdTQtbGIxa1lpYUMxVVludkhLS1FKWG5hUzVlemlJ?oc=5)
 
 ---
 
@@ -342,16 +402,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">対応：「痛風」→ 既存の適応症</span>
 
 出典: [Laodong.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUnRPM2pLQ1lsTkRIRldsZUJZb3ViYm10X1NGbVo0V0c1Mzgxa1VUalMtcllGWTdzLUJwTGZYMWs2QV9hY1NpeG05ZWNZaHB4R2h0X0RicTY1Q1Q5Y0lEdGtLVmszU24yanhncTFrdzAtcVpPYkpmUzVTLVMyNTlUNGpaZmdPYTlhdzJvSXd1eEdMOFJoQThySVU3MnEyQTBveHhOUzRLWkl5UjJmNDNUU0Q5bHNoa3pS?oc=5)
-
----
-
-### [［俳優 石倉三郎さん］痛風（１）劣等感の塊だった頃](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQkIxMDk5MHRMQ0NiS1RLQVhOWnFpUmhoT0szbl81aXBvOFNjbWV3WmhjUTJKS0RhRDJaTHdXTE5aeWVIeGpmV281SmxSSW5Za3IwVFQyZ3Q1ZDBwT1pyRVRZQ3pvWkxWZ3dLdEUyT0JLbi0yanBCaDBPSmpad1ktTGhqTEpOWUpv?oc=5)
-
-2026-12-03 <span class="news-indication-tag">痛風</span>
-
-<span class="news-basis">対応：「痛風」→ 既存の適応症</span>
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQkIxMDk5MHRMQ0NiS1RLQVhOWnFpUmhoT0szbl81aXBvOFNjbWV3WmhjUTJKS0RhRDJaTHdXTE5aeWVIeGpmV281SmxSSW5Za3IwVFQyZ3Q1ZDBwT1pyRVRZQ3pvWkxWZ3dLdEUyT0JLbi0yanBCaDBPSmpad1ktTGhqTEpOWUpv?oc=5)
 
 ---
 

@@ -147,6 +147,26 @@ last_modified_at: 2026-12-21
 
 ---
 
+### [アトピー性皮膚炎治療薬市場、2033年に295億米ドルへ 新規治療薬の開発が切り開く成長機会](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBjaVlXdmlRbG9QMDZyTUFLbE1MaWVwR1QyNHVuYlR0cEVIblBvNm9hUVh2RHlLZXotZEdUMmpnYk5RNVRxNjdYTUY5RHNfNlVHcm5LdA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">アトピー性皮膚炎</span>
+
+<span class="news-basis">対応：「アトピー性皮膚炎」→ 既存の適応症</span>
+
+出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBjaVlXdmlRbG9QMDZyTUFLbE1MaWVwR1QyNHVuYlR0cEVIblBvNm9hUVh2RHlLZXotZEdUMmpnYk5RNVRxNjdYTUY5RHNfNlVHcm5LdA?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBBazREdVJHdmh5SHBidmljczFnY3VDX0cyUDd2alBqMjlid0p2ZEZMc1dsa1VKVkF3akI3WnNoWTNYeVctYk1PbHVyLVc4TGJKZ0ZLOGxSVWh0QmhuemYzRk9oVQ?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMid0FVX3lxTE1fNWZ5Z21OWDlxcUlqck5NZndCYnNtc2p0Qm5yUThOZ1N3R21JTWp3R2FNTjQ4bDdVYTdCdFZzXzNCMzl6NVRscE9RUVBIdFZCMktLZ2x2VlNtMUN3b1l4d0luTkNwdHJlaTRHaXE1cmtiNE9fUEZz?oc=5)
+
+---
+
+### [アッヴィ、ウパダシチニブについて既存治療で効果不十分なアトピー性皮膚 炎に対し、2 歳以上 12 歳未満の小児の用法及び用量を追加承認申請](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5ajNkcXVkRUo5X25xbkZmMngyYVAxMEthUVdnOFBqeXIwYU13Vkxud3ZXYUkwUXBHNkR5bVgtc2xIZTJlNFR6SHRBMVpLMW1fVXVRdHFlWHdaS0lCNlM4?oc=5)
+
+2026-12-18 <span class="news-indication-tag">アトピー</span>
+
+<span class="news-basis">対応：「アトピー」→ 既存の適応症</span>
+
+出典: [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5ajNkcXVkRUo5X25xbkZmMngyYVAxMEthUVdnOFBqeXIwYU13Vkxud3ZXYUkwUXBHNkR5bVgtc2xIZTJlNFR6SHRBMVpLMW1fVXVRdHFlWHdaS0lCNlM4?oc=5) · [福井新聞社](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FWGI3YTJPdk9HbTB5UTl3d0hTZGFHR09CVUJ4NkpkZGk0QmtHY0UxME9EUENWb2tWcE5lMVQ0RXdvWnJQVElEbFZDeHRNa3U2VTA1LVVmejVCWWs3Y2c?oc=5)
+
+---
+
 ### [おたふくかぜワクチンなど定期接種化へ 厚労省](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIT1ZDUUZsbWt2VW1CQTE3QUxZZ0ZFelVGcHpYN1JIQjBrUk9xVkdlRlk0by0xeE9LN0tNUzFZZWJPSno3VFlQTWJ4VFhwcFZ2SzNfc2lfQUtlQktTRzVF?oc=5)
 
 2026-12-17 <span class="news-indication-tag">かぜ</span>
@@ -514,26 +534,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
 
 出典: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9CbHBKbExhMjRFRTROZnhJdU5oSU01bmZqNl96R0twY0xId3RfWG1ESDh1QlJwYlJ3X3k4?oc=5)
-
----
-
-### [岡山県内7校で集団風邪 患者は計72人 (山陽新聞デジタル)](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSXRTdUVHbS1PV2Q5d2RWV1h2a1lmMDNxSFlnZHFoR2VNbGMtUlFWTEZleFBSa2k2UzIybHdMX0RYNTlmWXpMMHBSRVVLb2JjMlVQZW9RZWJOUDh3Z2M5b0hORWxJeEhVYzRDTjFHRTI3STBtNHNWU0FZUDRvWlVPYVFpaUNCRjZIQTJhSDh3?oc=5)
-
-2026-12-10 <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSXRTdUVHbS1PV2Q5d2RWV1h2a1lmMDNxSFlnZHFoR2VNbGMtUlFWTEZleFBSa2k2UzIybHdMX0RYNTlmWXpMMHBSRVVLb2JjMlVQZW9RZWJOUDh3Z2M5b0hORWxJeEhVYzRDTjFHRTI3STBtNHNWU0FZUDRvWlVPYVFpaUNCRjZIQTJhSDh3?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE14UXlvOXhwVlZ6U0NUaTVobG8wTnpSWUtRakMtUlVlQm5CTFNhUThoRmoyUUhXbVF4VFpmQlh1a1gyYUx3UHNTWGdiMHgtbG51ODAwM2trZDNHYXNPNEQ0MzJ0Ull1V080aFB5VDFLd2dNVEYxYVREdkcxMzBRZG8?oc=5)
-
----
-
-### [岡山県内７校で集団風邪 患者は計７２人](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPRFVEN04xcjF5aFFyMjhDenFqdE5ZMDR1ZkZjMjFVZV9Uc0xyanp1UHBETDNDYXlXX284RndZMFYyQXJ1TkhSUzJqcw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
-
-出典: [47NEWS](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPRFVEN04xcjF5aFFyMjhDenFqdE5ZMDR1ZkZjMjFVZV9Uc0xyanp1UHBETDNDYXlXX284RndZMFYyQXJ1TkhSUzJqcw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "サンテゾーン点眼液（０．１％）（選） に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/dexamethasone/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-21
 ---
 
 # サンテゾーン点眼液（０．１％）（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="サンテゾーン点眼液（０．１％）（選） に関するニュースは？">
-<strong>サンテゾーン点眼液（０．１％）（選）</strong> には現在 <strong>32 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>サンテゾーン点眼液（０．１％）（選）</strong> には現在 <strong>31 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/dexamethasone/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（32 件）
+## 関連ニュース（31 件）
 
 ### [精神的ストレスで関節炎が再燃する仕組み解明 神経・脂肪組織つなぐ新経路を発見 - Dellows News](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Bc2UxRFg3REJ2b0wwVXBuLTFNMEtjVGg4MUhUaXdZS0sxam1VM1RlcHhnRnQ1UktnR1QzUDZDXzJaSzR0ai1pUV93eUtvemN5S0t4OE9hSk4yMnBuQUlxVQ?oc=5)
 
@@ -190,16 +190,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「関節炎」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOLUYxVkQwbXhQTnl1Nm9mUWxRaE1oeDBpNUFzbnRTODRjUHVYWnU0QVhsOTZjMEd5LWN2dHM5U3c1a3FSYUpuZ080WXl6SW13cENsWDc5OEhxU3pBNlhndUtCWG9yRkh2eVV4em40UWIyNjZqNjAzY1hRbHEzZTJlVG5WZUJENUNhVFNJZVM2SkRLRTRVMGRiQ3hB?oc=5)
-
----
-
-### [デキサメタゾン軟膏0.1%「イワキ」の基本情報（薬効分類・副作用・添付文書など）｜日経メディカル処方薬事典](https://news.google.com/rss/articles/CBMie0FVX3lxTE92S1drVTlpMkJrVGdSdDl2MTM3UTVmaDhGWVdZOFY0RkVSTDkyZGFtUWlYZWpjRS02aDRQOWl6NktaR1gta1JLVy01RVpzVXNmNnBuLVZDcnlXSWFRRWVFMnppZVdSVC0wdVJFa2dLRWFLOGZrWnJFNzNHVQ?oc=5)
-
-2026-12-07 <span class="news-drug-tag">デキサメタゾン０．１％クリーム</span>
-
-<span class="news-basis">対応：「デキサメタゾン」→ ニュースが本剤に言及</span>
-
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMie0FVX3lxTE92S1drVTlpMkJrVGdSdDl2MTM3UTVmaDhGWVdZOFY0RkVSTDkyZGFtUWlYZWpjRS02aDRQOWl6NktaR1gta1JLVy01RVpzVXNmNnBuLVZDcnlXSWFRRWVFMnppZVdSVC0wdVJFa2dLRWFLOGZrWnJFNzNHVQ?oc=5) · [日経メディカル](https://news.google.com/rss/articles/CBMie0FVX3lxTE1rUFpyMF9iMWlObnp1aVVrSDVWeDUwbWI5T0szbkx3YkJMX2FKeE5fWGpNeklrRkl2RkZHMHBLam9HUGdESkVDeE51MFFzUHJSWXlCcGVhU1QzTGlpRXRSSFprMDh6bW1PbHJwSzNFbm0yWDh1YU9hUjlSNA?oc=5)
 
 ---
 

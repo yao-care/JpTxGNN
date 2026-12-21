@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "マイスリー錠１０ｍｇ（選） に関する健康ニュース。予測適応症 2 件。"
 permalink: /news/zolpidem/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-21
 ---
 
 # マイスリー錠１０ｍｇ（選） 関連ニュース
@@ -46,6 +46,16 @@ last_modified_at: 2026-12-17
 
 ---
 
+### [《3人に2人が睡眠障害》原因は？受診の目安は？ 女性医学の専門家が解説《ホルモンを使った最新治療も》](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSXU2U0dFOUh0cExhTUV3SmVWcEJjOExiTG53WGFITkg4Mm1kS3BWaWFYRDY2ck5FRVFqSEV2b1U5T01zd200TzNjNFlPTVdUek1TUjh1dGg5czlWZ1dLa19heWZVbFUwREp2elhBcGUwZHRJVjRaQlNSU3drZkVIUzF6QTQySjlwVE1hUXFOcGZNYTNnWUJsVE9oZjcwakRwLXRhLXFWeHhXcEVqWndFalJxdG5JdkN0U1cxRkZ6Q3BNQQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">睡眠障害</span>
+
+<span class="news-basis">対応：「睡眠障害」→ 既存の適応症</span>
+
+出典: [文春オンライン](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSXU2U0dFOUh0cExhTUV3SmVWcEJjOExiTG53WGFITkg4Mm1kS3BWaWFYRDY2ck5FRVFqSEV2b1U5T01zd200TzNjNFlPTVdUek1TUjh1dGg5czlWZ1dLa19heWZVbFUwREp2elhBcGUwZHRJVjRaQlNSU3drZkVIUzF6QTQySjlwVE1hUXFOcGZNYTNnWUJsVE9oZjcwakRwLXRhLXFWeHhXcEVqWndFalJxdG5JdkN0U1cxRkZ6Q3BNQQ?oc=5)
+
+---
+
 ### [実は若者にも多い「寝つきの悪さ」、睡眠薬は無効　原因と改善法を専門医が解説(ナショナル ジオグラフィック日本版)](https://news.yahoo.co.jp/articles/5e126ccd16aace5106582452bb44f3ac9b707c21?source=rss)
 
 2026-12-17 <span class="news-indication-tag">不眠症</span>
@@ -76,6 +86,16 @@ last_modified_at: 2026-12-17
 
 ---
 
+### [アルケルメス睡眠障害薬で株急騰](https://news.google.com/rss/articles/CBMid0FVX3lxTFBqb19jZWljMmRHWGFYbER1dzZZaXAzWUhsdWxNU2l1T2ZqRlZJWlVHSzhldE52NWU2RXYyVzg3VldJV3dPNktVWnFLa19iWVdnWFZjdWpYQm51VDlfeFZxQzdpS3VjZHpDYlhDeEpQRVl4dlZYSDRN?oc=5)
+
+2026-12-16 <span class="news-indication-tag">睡眠障害</span>
+
+<span class="news-basis">対応：「睡眠障害」→ 既存の適応症</span>
+
+出典: [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTFBqb19jZWljMmRHWGFYbER1dzZZaXAzWUhsdWxNU2l1T2ZqRlZJWlVHSzhldE52NWU2RXYyVzg3VldJV3dPNktVWnFLa19iWVdnWFZjdWpYQm51VDlfeFZxQzdpS3VjZHpDYlhDeEpQRVl4dlZYSDRN?oc=5)
+
+---
+
 ### [アルカーメス株が12%上昇、睡眠障害薬の第2相試験で良好な結果 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTE96UUhqY3VRX1AzTmZDZnFLSGdsYXhwLUJCaVFCYi1KOTJnMXBZYmctVUk4VnhHbl9tZTgwUlNLbGhGdnMtdjh3bnlzWTVjRnRmSlJkdXF1Q2RBTHhfamoxai1rbmhwLVBZalVjRnlFSjM?oc=5)
 
 2026-12-16 <span class="news-indication-tag">睡眠障害</span>
@@ -103,6 +123,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「睡眠障害」→ 既存の適応症</span>
 
 出典: [Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTE94X0FvbXkwUUZ2VUpCSEF6RENGbmxkMHBiMm8tYXNPdWlOR2FBNTF5VnVRaVM3X3dkdncxR2tNUG1fZzNsd3VLOEVna0k4S0RVUlEyb1hieU1EYVNWaVN1d3lndU4yd1lFOFpEcDlMUm8?oc=5)
+
+---
+
+### [睡眠障害…不眠、糖尿病などリスク増 日々の習慣、見直して改善](https://news.google.com/rss/articles/CBMitAFBVV95cUxOdTZiZ0V1UWZ1VjVMMkNmcHBjMU1aaE82anlRRDZnSzFnWWVzUGJDSjhfX0xqNXJ1TmxUR3ZlYXd4WFQwSVI0Y1VqX1dKMzdZYS1FU0poR3QwdG9od0FaZEpxZzI4Y0liX0RaODZtT19uQndkT1Y1dzlkTlV5c0RaYjZZaEdTUFV0UHNPSDhFa0ZyQm9oOTEweUYyUFlNd0pWMlk2bTJrYUU3emsxY3A1ZXYxclo?oc=5)
+
+2026-12-16 <span class="news-indication-tag">睡眠障害</span> <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「睡眠障害」→ 既存の適応症</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMitAFBVV95cUxOdTZiZ0V1UWZ1VjVMMkNmcHBjMU1aaE82anlRRDZnSzFnWWVzUGJDSjhfX0xqNXJ1TmxUR3ZlYXd4WFQwSVI0Y1VqX1dKMzdZYS1FU0poR3QwdG9od0FaZEpxZzI4Y0liX0RaODZtT19uQndkT1Y1dzlkTlV5c0RaYjZZaEdTUFV0UHNPSDhFa0ZyQm9oOTEweUYyUFlNd0pWMlk2bTJrYUU3emsxY3A1ZXYxclo?oc=5)
 
 ---
 
@@ -503,36 +533,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">対応：「不眠症」→ 既存の適応症</span>
 
 出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1seVJwaW5sSWhDdjlmRlZfUWV3Ukk2LUotcWtOOHl5VUxkUFp4MUVqR3dzZzZjY1hrcVJ4cjRJa0N6a2lVSGMxWGNFa0Y5clM3aHJsSNIBW0FVX3lxTE4tRXgyR3c5SUI2SDFBOUJqLW1aSEVnc01IRnN3ckFLcjk2OUVleXp6emlKeTFqWmtuUU5XX3ZRNUtqVjlhTEYzMWdlcU5MMWRCWUE4WUtZM0xLblk?oc=5)
-
----
-
-### [患者はマグネシウムを不眠症の「奇跡の治療法」と考えている。医師は緊急の警告を発した。](https://news.google.com/rss/articles/CBMilwFBVV95cUxPM21WTzR0OF92c1ljbkluSW1faFd3TEhVdllTMnQ1bkVFNUxFeTUxWVh3WW1URmxTX3FxZVdsRG9pTS16UWlVdE5BNVlOSDc1VS1kRUttdGlKZTFrckNsV1RlcENsT21WelFkcjBSSnVGOENWS2Y2Q0dITVRocHp4SDh5UmhscWlJOGlsbVBTNmhwaUJHQndJ?oc=5)
-
-2026-11-29 <span class="news-indication-tag">不眠症</span>
-
-<span class="news-basis">対応：「不眠症」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPM21WTzR0OF92c1ljbkluSW1faFd3TEhVdllTMnQ1bkVFNUxFeTUxWVh3WW1URmxTX3FxZVdsRG9pTS16UWlVdE5BNVlOSDc1VS1kRUttdGlKZTFrckNsV1RlcENsT21WelFkcjBSSnVGOENWS2Y2Q0dITVRocHp4SDh5UmhscWlJOGlsbVBTNmhwaUJHQndJ?oc=5)
-
----
-
-### [重度のうつ病を公表 はらぺこツインズ 姉のかこ（35）「頭が死ぬほど痛い」病気が悪化](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LdDFFVmFOQWdGU1FvQzJmWTItcjFxQTJDckJYQUdWNnhmWkVLeWcxdWpPWk1qNVdsTHZrb2h6dHZ2Ql9qNkRUc2VmRXNfeEZnVmd4Vk1rWWlZOXA1TUwzRUhlVk02RWPSAWxBVV95cUxQdUNuYmJGc3VHT1pQZTlqZ0JteEZ6ZUJvZjhRTVlEbHh6NWs2dF84TnpmcWNmb2ZGdVF1RFFLZGJHX29kdHNRMExuU3Awc2hDQ1hPYVR6QUl1YVBqYUZzUkJ5RFlkanZDRTlxN0s?oc=5)
-
-2026-11-28 <span class="news-indication-tag">うつ病</span>
-
-<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
-
-出典: [Infoseek](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LdDFFVmFOQWdGU1FvQzJmWTItcjFxQTJDckJYQUdWNnhmWkVLeWcxdWpPWk1qNVdsTHZrb2h6dHZ2Ql9qNkRUc2VmRXNfeEZnVmd4Vk1rWWlZOXA1TUwzRUhlVk02RWPSAWxBVV95cUxQdUNuYmJGc3VHT1pQZTlqZ0JteEZ6ZUJvZjhRTVlEbHh6NWs2dF84TnpmcWNmb2ZGdVF1RFFLZGJHX29kdHNRMExuU3Awc2hDQ1hPYVR6QUl1YVBqYUZzUkJ5RFlkanZDRTlxN0s?oc=5)
-
----
-
-### [重度のうつ病を公表 はらぺこツインズ 姉のかこ(35)「頭が死ぬほど痛い」病気が悪化](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RRHowY3Y1ZXRzanJldjIzU2RpRGxMcW1ELXUxazY2d05IMk5YOFdodVVKUTR5RmVYRjhBc3c5ODlTa3lPX1JNcXZTQnJ2U0piR1ZBcjRnZ2xqZUlz?oc=5)
-
-2026-11-27 <span class="news-indication-tag">うつ病</span>
-
-<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
-
-出典: [ABEMA](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RRHowY3Y1ZXRzanJldjIzU2RpRGxMcW1ELXUxazY2d05IMk5YOFdodVVKUTR5RmVYRjhBc3c5ODlTa3lPX1JNcXZTQnJ2U0piR1ZBcjRnZ2xqZUlz?oc=5)
 
 ---
 

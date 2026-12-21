@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Voglibose に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/voglibose/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Voglibose 関連ニュース
@@ -90,6 +90,26 @@ last_modified_at: 2026-12-19
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [下野新聞社](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jX2o2WnBzRDRKbzhKWl9MUC1nUDczVUtZTXNnSDVEb0RvdXNtckdlU01sUkVjbkI3Zk9Yc0EwR1NrSWpTRnc5OWo0UDlLREJrcWFzakFZNEd4Q2s?oc=5)
+
+---
+
+### [［俳優 石倉三郎さん］痛風（３）人間ドックで判明、糖尿病も](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOczZJUUJhSkp6Y1JjMm1GcExMb3pfZnB3VEVJUElzdlJ0UUpZSEFtb1VEeG5YQ3BCNC1ZS2RQckpqWV9pM2tnUHZEOWRVc21GQVcwdEhEVjFETDRRZWtoWk82LTVKdmFpNUg5cExaNVUzaHFLUEx1aGN3bnVKYnhlQmVMSVczXzhU?oc=5)
+
+2026-12-16 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOczZJUUJhSkp6Y1JjMm1GcExMb3pfZnB3VEVJUElzdlJ0UUpZSEFtb1VEeG5YQ3BCNC1ZS2RQckpqWV9pM2tnUHZEOWRVc21GQVcwdEhEVjFETDRRZWtoWk82LTVKdmFpNUg5cExaNVUzaHFLUEx1aGN3bnVKYnhlQmVMSVczXzhU?oc=5)
+
+---
+
+### [睡眠障害…不眠、糖尿病などリスク増 日々の習慣、見直して改善](https://news.google.com/rss/articles/CBMitAFBVV95cUxOdTZiZ0V1UWZ1VjVMMkNmcHBjMU1aaE82anlRRDZnSzFnWWVzUGJDSjhfX0xqNXJ1TmxUR3ZlYXd4WFQwSVI0Y1VqX1dKMzdZYS1FU0poR3QwdG9od0FaZEpxZzI4Y0liX0RaODZtT19uQndkT1Y1dzlkTlV5c0RaYjZZaEdTUFV0UHNPSDhFa0ZyQm9oOTEweUYyUFlNd0pWMlk2bTJrYUU3emsxY3A1ZXYxclo?oc=5)
+
+2026-12-16 <span class="news-indication-tag">睡眠障害</span> <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMitAFBVV95cUxOdTZiZ0V1UWZ1VjVMMkNmcHBjMU1aaE82anlRRDZnSzFnWWVzUGJDSjhfX0xqNXJ1TmxUR3ZlYXd4WFQwSVI0Y1VqX1dKMzdZYS1FU0poR3QwdG9od0FaZEpxZzI4Y0liX0RaODZtT19uQndkT1Y1dzlkTlV5c0RaYjZZaEdTUFV0UHNPSDhFa0ZyQm9oOTEweUYyUFlNd0pWMlk2bTJrYUU3emsxY3A1ZXYxclo?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiggFBVV95cUxOVVhFdU1QYkhveHBsNy03YmFnLUE4bW5Wczc4eW5PdjJsUDZZdE9WREdQdTlxemdlVUpsYWEweWRiWndNRVhLRGUwTi1mbDg5dnNkVVZCcGFOa241LXp1d3RFY195N19PQjBUbmpmMVZIQzlkTTVobTcyeXQ0V2ZzNnZ30gF0QVVfeXFMTjZHQTdtZHo1SlZtVm5lUmRXZF9HaDA3bG5lZXJLNEJMR2NHaExCb2pNYnhIT3FrLXpHcnlfeVh6WFQ4N0N4ZjZaMFM1em04MG82VWh2aGVFcVEzUjlnLVRlWFBWRUVUcjBER19mS2dMdkVzTU0?oc=5)
-
----
-
-### [「楽しく生きることを諦めないで」3度のがん乗り越え 「1型糖尿病」と闘う磯田久美子さん 笑顔で仲間を支え続ける思い - TBS NEWS DIG](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5CbDdOYmYwR21rQVUzN3NObklaVXJDQmFzamJXMGt1b3RIcGtEajBvLVRWVlFaUEl4UnFPblpFbGpnbUpaQkhZOUNaNDRKWEJwRXRLUVhpSQ?oc=5)
-
-2026-11-26 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5CbDdOYmYwR21rQVUzN3NObklaVXJDQmFzamJXMGt1b3RIcGtEajBvLVRWVlFaUEl4UnFPblpFbGpnbUpaQkhZOUNaNDRKWEJwRXRLUVhpSQ?oc=5)
-
----
-
-### [高血圧、高コレステロール、糖尿病：年齢のせいにしてはいけない。](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeHBEd2tWTGtFbzBSYWFnQy1VdmtsWFRPQlBIX3ZxanNDWVRIaGc0QmZkSVVDSFNfMnN4UzVhN05qMXA5bHV6UjFLMTRKWV94ZDhhUVJMeFhoYTh4eDJPSnZpYlhzakNPa3ZsUW1mdzQwcTJIQUxaTUF2Z3JmdFpZY3BVOF9HZzlP?oc=5)
-
-2026-11-22 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeHBEd2tWTGtFbzBSYWFnQy1VdmtsWFRPQlBIX3ZxanNDWVRIaGc0QmZkSVVDSFNfMnN4UzVhN05qMXA5bHV6UjFLMTRKWV94ZDhhUVJMeFhoYTh4eDJPSnZpYlhzakNPa3ZsUW1mdzQwcTJIQUxaTUF2Z3JmdFpZY3BVOF9HZzlP?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "アトピー (eczema) 関連ニュース"
+title: "アトピー性皮膚炎 (eczema) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "アトピー (eczema) に関する健康ニュース。ニュース 7 件、関連医薬品 12 件。"
+description: "アトピー性皮膚炎 (eczema) に関する健康ニュース。ニュース 9 件、関連医薬品 12 件。"
 permalink: /news/eczema/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-21
 ---
 
-# アトピー (eczema) 関連ニュース
+# アトピー性皮膚炎 (eczema) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="アトピー (eczema) に関するニュースは？">
-<strong>アトピー (eczema)</strong> には現在 <strong>7 件</strong>の関連ニュースと 12 件の関連医薬品があります。
+<p class="key-answer" data-question="アトピー性皮膚炎 (eczema) に関するニュースは？">
+<strong>アトピー性皮膚炎 (eczema)</strong> には現在 <strong>9 件</strong>の関連ニュースと 12 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「アトピー」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「アトピー性皮膚炎」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -41,7 +41,23 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 関連ニュース（7 件）
+## 関連ニュース（9 件）
+
+### [アトピー性皮膚炎治療薬市場、2033年に295億米ドルへ 新規治療薬の開発が切り開く成長機会](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBjaVlXdmlRbG9QMDZyTUFLbE1MaWVwR1QyNHVuYlR0cEVIblBvNm9hUVh2RHlLZXotZEdUMmpnYk5RNVRxNjdYTUY5RHNfNlVHcm5LdA?oc=5)
+
+2026-12-18
+
+出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBjaVlXdmlRbG9QMDZyTUFLbE1MaWVwR1QyNHVuYlR0cEVIblBvNm9hUVh2RHlLZXotZEdUMmpnYk5RNVRxNjdYTUY5RHNfNlVHcm5LdA?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBBazREdVJHdmh5SHBidmljczFnY3VDX0cyUDd2alBqMjlid0p2ZEZMc1dsa1VKVkF3akI3WnNoWTNYeVctYk1PbHVyLVc4TGJKZ0ZLOGxSVWh0QmhuemYzRk9oVQ?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMid0FVX3lxTE1fNWZ5Z21OWDlxcUlqck5NZndCYnNtc2p0Qm5yUThOZ1N3R21JTWp3R2FNTjQ4bDdVYTdCdFZzXzNCMzl6NVRscE9RUVBIdFZCMktLZ2x2VlNtMUN3b1l4d0luTkNwdHJlaTRHaXE1cmtiNE9fUEZz?oc=5)
+
+---
+
+### [アッヴィ、ウパダシチニブについて既存治療で効果不十分なアトピー性皮膚 炎に対し、2 歳以上 12 歳未満の小児の用法及び用量を追加承認申請](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5ajNkcXVkRUo5X25xbkZmMngyYVAxMEthUVdnOFBqeXIwYU13Vkxud3ZXYUkwUXBHNkR5bVgtc2xIZTJlNFR6SHRBMVpLMW1fVXVRdHFlWHdaS0lCNlM4?oc=5)
+
+2026-12-18
+
+出典: [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5ajNkcXVkRUo5X25xbkZmMngyYVAxMEthUVdnOFBqeXIwYU13Vkxud3ZXYUkwUXBHNkR5bVgtc2xIZTJlNFR6SHRBMVpLMW1fVXVRdHFlWHdaS0lCNlM4?oc=5) · [福井新聞社](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FWGI3YTJPdk9HbTB5UTl3d0hTZGFHR09CVUJ4NkpkZGk0QmtHY0UxME9EUENWb2tWcE5lMVQ0RXdvWnJQVElEbFZDeHRNa3U2VTA1LVVmejVCWWs3Y2c?oc=5)
+
+---
 
 ### [薬を塗ってもかゆがる子ども…アトピーではなく「この疾患」を疑うべき](https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xVHZfWkJwcjE3ZlNoZjNpUHhHM2h0blY3aDRJemU4RkZhbmxDQWlIVW5FeS1hNHNyVnB1VC1ZRmlGbEJHZHE3V1loNA?oc=5)
 
