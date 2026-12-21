@@ -31,17 +31,23 @@ def check_errors(limit_examples: int = 8) -> list:
     from batch_collect_bundles import preload_predictions
     pre = preload_predictions(min_score=0.99, top_n=10)
     pages = ROOT / "docs" / "_drugs"
+    ex = ROOT / "config" / "dl_coverage_exclusions.json"
+    excluded = json.loads(ex.read_text(encoding="utf-8")).get("exclusions", {}) if ex.exists() else {}
     missed = []
     for d in sorted(bundles.iterdir()):
         f = d / "drug_bundle.json"
         if not f.is_file():
             continue
         page = next((p for p in (pages / f"{d.name}.md", pages / f"{d.name.replace('_', '-')}.md") if p.exists()), None)
-        if page is None:
+        if d.name in excluded:
             continue
-        head = page.read_text(encoding="utf-8", errors="replace")[:3000]
-        if 'http-equiv="refresh"' in head or re.search(r"^layout:\s*id_redirect", head, re.M):
-            continue
+        # 2026-12-19：以前沒有頁面的證據包直接略過，所以「DL 有高分預測、卻連頁面都沒有」的藥
+        # 從來沒被這裡檢查到。改成沒有頁面也照常檢查，只有轉址頁跳過；
+        # resolve_dl_drug 對到別的藥的證據包列在 config/dl_coverage_exclusions.json（每筆附理由）。
+        if page is not None:
+            head = page.read_text(encoding="utf-8", errors="replace")[:3000]
+            if 'http-equiv="refresh"' in head or re.search(r"^layout:\s*id_redirect", head, re.M):
+                continue
         try:
             b = json.loads(f.read_text(encoding="utf-8"))
         except (OSError, json.JSONDecodeError) as e:  # 2026-11-20：以前靜默略過，讀壞的證據包不會被檢查到
