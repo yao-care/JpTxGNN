@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "感冒 (common cold) 関連ニュース"
+title: "風邪 (common cold) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "感冒 (common cold) に関する健康ニュース。ニュース 50 件、関連医薬品 3 件。"
+description: "風邪 (common cold) に関する健康ニュース。ニュース 50 件、関連医薬品 3 件。"
 permalink: /news/common-cold/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
-# 感冒 (common cold) 関連ニュース
+# 風邪 (common cold) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="感冒 (common cold) に関するニュースは？">
-<strong>感冒 (common cold)</strong> には現在 <strong>50 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<p class="key-answer" data-question="風邪 (common cold) に関するニュースは？">
+<strong>風邪 (common cold)</strong> には現在 <strong>50 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「感冒」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「風邪」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -40,6 +40,14 @@ last_modified_at: 2026-12-20
 </div>
 
 ## 関連ニュース（50 件）
+
+### [風邪への抗菌薬削減、高齢者の死亡は増えた？｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pV0hKZjBTaVRNcWtpSGNyLVExOXo0alZHbFZrREFzaWFtOVloVWFKWWY4UWRJZEVaYXk2ZnktdXg1dnhCV3g0UjV2X0QyR0tiTGNVLTJRMVZHZXo5dWlN?oc=5)
+
+2026-12-20
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pV0hKZjBTaVRNcWtpSGNyLVExOXo0alZHbFZrREFzaWFtOVloVWFKWWY4UWRJZEVaYXk2ZnktdXg1dnhCV3g0UjV2X0QyR0tiTGNVLTJRMVZHZXo5dWlN?oc=5)
+
+---
 
 ### [【競輪】斉藤楽、感冒明けの不安一掃する走り！高橋築との連係で連勝だ！～豊橋Ｆ１](https://news.google.com/rss/articles/CBMiYkFVX3lxTE95TlE0X25UTEN5YnE1cjhnOGtVQ3VjSWxwMkRjMU00YmtpQ0R0d2tvT2poZHJPWmRPbGxkMExEVmNrWmx1eGEwQTR5RzdiV0V5N0JieTRHZ09icGNtRVJEZE1n?oc=5)
 
@@ -225,6 +233,22 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [冬の感染症対策を動画で解説！インフルエンザ・ノロウイルスの予防法 - osaka style](https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xckFBeGtUVDkybllmVzBhMmRMM3BFVXh0anBvR1VWMzhrbkc4WER0Z3ZVd25ISDc4bXRQakliamZFdjJ1VXBQWHFyMlQyZXBPakRZcTBuZw?oc=5)
+
+2026-12-15
+
+出典: [osaka style](https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xckFBeGtUVDkybllmVzBhMmRMM3BFVXh0anBvR1VWMzhrbkc4WER0Z3ZVd25ISDc4bXRQakliamZFdjJ1VXBQWHFyMlQyZXBPakRZcTBuZw?oc=5)
+
+---
+
+### [冬の感染症対策を動画で解説！インフルエンザ・ノロウイルスの予防法](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BQVVwd3JOcXB0alJ0Vy1ZaWFIQXZOX3kxUTNFU0tBU3hZY1ZTN3hVQUlDLTV5QnpFZHlHeWIzQ2FZQ3lXVDAwUm5zM2RWSlk?oc=5)
+
+2026-12-15
+
+出典: [アットプレス](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BQVVwd3JOcXB0alJ0Vy1ZaWFIQXZOX3kxUTNFU0tBU3hZY1ZTN3hVQUlDLTV5QnpFZHlHeWIzQ2FZQ3lXVDAwUm5zM2RWSlk?oc=5)
+
+---
+
 ### [おたふくかぜワクチン定期接種化へ、2027年4月開始案（リセマム）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9ncE1lblJrY1hrRHJXdkEwMUNlUE1tSXBoSUlQVEhfM0xTeEF2T2VUdXo2T1otNDVnNjYzSU1MRVJkSGVXMTNVTENNMVFmY016MUJhWnRCZWlHblBiTURNTnFsdkdmVTJFbUktbXBIUmVzOTFZNms0MjRkSGo5dWs?oc=5)
 
 2026-12-15
@@ -273,11 +297,27 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [RSウイルス「抗体製剤」来年4月にも定期接種開始へ 赤ちゃん重症化の恐れ おたふくかぜワクチンも定期接種化の方針 厚労省](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LQXV0MFoyTC1nTXZZallJV2FseDFxYjZrYTAzMjk4ZUpqQlFINEFrNkl3MDktMWFTNDBTNGtsYnU0eWs2NE9nbzNkSW9Tb0s0eTJMdlFQQ2I2UnNy?oc=5)
+
+2026-12-14
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LQXV0MFoyTC1nTXZZallJV2FseDFxYjZrYTAzMjk4ZUpqQlFINEFrNkl3MDktMWFTNDBTNGtsYnU0eWs2NE9nbzNkSW9Tb0s0eTJMdlFQQ2I2UnNy?oc=5)
+
+---
+
 ### [おたふくかぜワクチンを定期接種に、厚労省部会が了承 空白解消へ](https://news.google.com/rss/articles/CBMibEFVX3lxTE9mLU5CQVo1dW9maXJpMUttT05GWUZJQTBkbG94SUdjOFRaYUg2by1vN2kzeVdTQ3lPVTZpX01KUVh5THdhYk5hcHE1VjJmWldDX0EzXzFuMDRwbGhGNWdfblNULVpydnB1OW5vaw?oc=5)
 
 2026-12-14
 
 出典: [日本経済新聞](https://news.google.com/rss/articles/CBMibEFVX3lxTE9mLU5CQVo1dW9maXJpMUttT05GWUZJQTBkbG94SUdjOFRaYUg2by1vN2kzeVdTQ3lPVTZpX01KUVh5THdhYk5hcHE1VjJmWldDX0EzXzFuMDRwbGhGNWdfblNULVpydnB1OW5vaw?oc=5)
+
+---
+
+### [おたふくかぜ、定期接種へ 27年度、RS抗体薬も](https://news.google.com/rss/articles/CBMia0FVX3lxTFBNeXRTWld5Z25vZ19Db2hYMmRLV25pWTN4VGN6Qlk4em1NcFFsR2hKV3Njc1ZDSE1rYi1saHM0NnY1c2R0WkgySFRReDd0c1B0aFdIZUQta1VnVG0tS3RvTUhLM3lENEdyWVpv?oc=5)
+
+2026-12-14
+
+出典: [信濃毎日新聞デジタル](https://news.google.com/rss/articles/CBMia0FVX3lxTFBNeXRTWld5Z25vZ19Db2hYMmRLV25pWTN4VGN6Qlk4em1NcFFsR2hKV3Njc1ZDSE1rYi1saHM0NnY1c2R0WkgySFRReDd0c1B0aFdIZUQta1VnVG0tS3RvTUhLM3lENEdyWVpv?oc=5)
 
 ---
 
@@ -398,46 +438,6 @@ last_modified_at: 2026-12-20
 2026-12-10
 
 出典: [サライ.jp](https://news.google.com/rss/articles/CBMiQEFVX3lxTE80OTdxUDlnODdzbEdBSnRaS21JQnE4bFhuMmc2V1RsZ3d3bWJCVnJqaE5WRjE3N0RUOHRIdm1WSmk?oc=5)
-
----
-
-### [大正製薬が「かぜの初期症状とその対応」について調査、かぜの初期症状を「様子見」した人の約半数が困った経験あり](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kYWNGXzF4cEEtbW5CYXVFZzhhbklrMFhWeDRwR2djR19WU3loVXpNZmg2S3M1a3Q2RzZOM09nQmRHLTJGLS1WZnpLRjNROFFTLUlaWlVQODBJQ3l5cXBz?oc=5)
-
-2026-12-10
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kYWNGXzF4cEEtbW5CYXVFZzhhbklrMFhWeDRwR2djR19WU3loVXpNZmg2S3M1a3Q2RzZOM09nQmRHLTJGLS1WZnpLRjNROFFTLUlaWlVQODBJQ3l5cXBz?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5kZGdMVWM1THdmV1B1ckdCdTBuUl8zZ1FiSFdHejZEb19GZHpQc0ZIb0RnbEp3YW1rWFFsc0gwUFJkNmM5bHNuTmhPemc4VTJ1T2I3OWI3bEtuY2VCT3poVDl6ckZmMi1OSVl2cDN6YkxUUW41MGU0Uzlmc24?oc=5)
-
----
-
-### [【風邪シーズンの小ワザ】「箱、もう捨てていいかも！」「え、かわいい！」巾着袋1つでティッシュをかわいく持ち運びもラクに。「車やベビーカーに便利」「生活感が消えた！」の声 (レタスクラブ)](https://news.google.com/rss/articles/CBMijgFBVV95cUxQTWhRV2s2ZDktZmFtYUJTQVBUTEN6aE9zdENOT2JOLWw5V1ZNVTU2dVRoWkpSQkJQejNJTGhJaFNwWGx2bW0yenlMcU5mMkd4Z0EzWF9VWmdHOFJySnFNVjNkekFuYlFzeV83UVMtSVVFVVBNcTF1c2VTRHdaUkNaNWF3a3M1bkNrYW1aVDFB?oc=5)
-
-2026-12-10
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxQTWhRV2s2ZDktZmFtYUJTQVBUTEN6aE9zdENOT2JOLWw5V1ZNVTU2dVRoWkpSQkJQejNJTGhJaFNwWGx2bW0yenlMcU5mMkd4Z0EzWF9VWmdHOFJySnFNVjNkekFuYlFzeV83UVMtSVVFVVBNcTF1c2VTRHdaUkNaNWF3a3M1bkNrYW1aVDFB?oc=5)
-
----
-
-### [金沢・城南中で集団風邪 1年生11人 学級閉鎖 (北國新聞社)](https://news.google.com/rss/articles/CBMijgFBVV95cUxNQlJ0WFhNbHJqRnN1c21ZQlZSU3dSc0tjZ1NWcmZzaGNPamZISG5NbXl3WjFuY05xcVVvRXJOd1FBR3h3cWZIV1FWNS1SaXdTRWQ4RjQyZG44RG8zMEZhMXNjQWw4MGhXZnJOcnFYNmlfRHYyRFlUcUJONGZHdVVjYU11SGFzLU5Nc2lGRU5R?oc=5)
-
-2026-12-10
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNQlJ0WFhNbHJqRnN1c21ZQlZSU3dSc0tjZ1NWcmZzaGNPamZISG5NbXl3WjFuY05xcVVvRXJOd1FBR3h3cWZIV1FWNS1SaXdTRWQ4RjQyZG44RG8zMEZhMXNjQWw4MGhXZnJOcnFYNmlfRHYyRFlUcUJONGZHdVVjYU11SGFzLU5Nc2lGRU5R?oc=5)
-
----
-
-### [「対魔忍RPG」ゆきかぜの母親・水城不知火がリニューアルされて新装ガチャに登場！DMM15周年記念パッケージも販売開始 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5uZXlIWVQ5aHlMWVlhRU9ocnc4TWN3RTd1bWhwdmZ0X0kxRE1IS2lUMUhNZmFXd0pWWFVhWHpySlhUN3dpZkVKRzlQTmtRUFhnUnA0TFNJbW0zX0FIQUZJNi1RcXB0ZnNDS3ZfLTZn?oc=5)
-
-2026-12-10
-
-出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5uZXlIWVQ5aHlMWVlhRU9ocnc4TWN3RTd1bWhwdmZ0X0kxRE1IS2lUMUhNZmFXd0pWWFVhWHpySlhUN3dpZkVKRzlQTmtRUFhnUnA0TFNJbW0zX0FIQUZJNi1RcXB0ZnNDS3ZfLTZn?oc=5) · [Gamer](https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yMDJvMkJza21Uakp6bHRNX1ptdksxbXhXLVM2UE1kbGJPQkhJaVp1REpUaHVLaHJ5N3NJaGhWdG9WN19kenQxVkI5bWVOeFREMWhWOQ?oc=5)
-
----
-
-### [インフルエンザとRSウイルス感染症は冬に流行しやすい：免疫力を守るために、どのような食事を摂るべきか？](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSUpkT05lcUtpOG9Ib2ttdHh4MlFGQk14Uk1aTjFGbEM1QzlBQVJhcnVzSDlkdEFsbGxaYXVaYWNZeHdfdm9EaGhlRl82V2lGck5HdHBzT2o2R3dTR2hLa0pjOGczWm5uOUxCNS0xZDNKWWV4RGhUUUMtN3lfci1mbm12Wkp5VjdtRXo3eWhWMDdyVHNi?oc=5)
-
-2026-12-10
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSUpkT05lcUtpOG9Ib2ttdHh4MlFGQk14Uk1aTjFGbEM1QzlBQVJhcnVzSDlkdEFsbGxaYXVaYWNZeHdfdm9EaGhlRl82V2lGck5HdHBzT2o2R3dTR2hLa0pjOGczWm5uOUxCNS0xZDNKWWV4RGhUUUMtN3lfci1mbm12Wkp5VjdtRXo3eWhWMDdyVHNi?oc=5)
 
 ---
 

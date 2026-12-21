@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Venetoclax に関する健康ニュース。予測適応症 6 件。"
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Venetoclax 関連ニュース
@@ -40,6 +40,76 @@ last_modified_at: 2026-12-19
 
 ## 関連ニュース（50 件）
 
+### [娘が19年ぶりに白血病を克服。骨髄移植の際に父親が語った言葉を今でも鮮明に覚えている。](https://news.google.com/rss/articles/CBMimgFBVV95cUxPeUx4WDhKMU5KVjlmcklHcGVSZ0dHTEtacnNrT1kta0M5a3VIQXRYZTYyT0phdEdEMjh3VHJCV3Y2MXZqYmhzRk5oSE9QSVFpa3MtaFRiV25FbjhWN3FMdC02X25wN1Q1S3laUkQ3Z05OaHlnckxWWmhNRDNMWS1MVGY1UThVci1YVHFiSnprUUYzcXlVME5OV0pR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPeUx4WDhKMU5KVjlmcklHcGVSZ0dHTEtacnNrT1kta0M5a3VIQXRYZTYyT0phdEdEMjh3VHJCV3Y2MXZqYmhzRk5oSE9QSVFpa3MtaFRiV25FbjhWN3FMdC02X25wN1Q1S3laUkQ3Z05OaHlnckxWWmhNRDNMWS1MVGY1UThVci1YVHFiSnprUUYzcXlVME5OV0pR?oc=5)
+
+---
+
+### [熊本大など、遺伝性疾患に伴う白血病の新たなマウスモデルを開発](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xTXlibzVIZlQzcmRLeUxpS1l6dWR0MWtpb0xrbUZFaFhwNU5PNkdXbG1yMDZCMVZNdEZGMXROYk56SnFtcjVKT3BoRkVKcm5RSlcxTlBza0w1ZVdxVGRF0gFkQVVfeXFMTjEtVU1ZdUNVLUtZTjhqREtab244R285Rk1XWUdITW9tdzRzUUNKZ1F4djNTX2NoZW5YN0N5R19oWXRPOVRpWjZQOW1UVnZpYjU0STZZZEJMalhsLWhJRzZHaFdfYw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xTXlibzVIZlQzcmRLeUxpS1l6dWR0MWtpb0xrbUZFaFhwNU5PNkdXbG1yMDZCMVZNdEZGMXROYk56SnFtcjVKT3BoRkVKcm5RSlcxTlBza0w1ZVdxVGRF0gFkQVVfeXFMTjEtVU1ZdUNVLUtZTjhqREtab244R285Rk1XWUdITW9tdzRzUUNKZ1F4djNTX2NoZW5YN0N5R19oWXRPOVRpWjZQOW1UVnZpYjU0STZZZEJMalhsLWhJRzZHaFdfYw?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DT0RWSi1iT2lKM2JvNGUxdnFYLTNpbG1PZ3RYVWRPcG5rYUNHY3ZqaWl5aFhidmNnSlRPanNIam8tcXJTYVJmOGlnUjB6VTFJMXFjMEhYT1ZrUGpuWVVB?oc=5) · [財経新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE14aVc1aWZmZUw3dTg0bkJuSTlBWTIxMWxZNU1ucFRINzJhY1Z4cWk5ZWRSYzcxYlphYVJvQ2o0NVQ5RDFiU3pqMVVaTmR1ZVV2WDV4TQ?oc=5)
+
+---
+
+### [遺伝が関わる白血病の新たなマウスモデルを開発 ―発症前の薬剤介入で白血病の発症を遅延―](https://news.google.com/rss/articles/CBMidkFVX3lxTFBCWmFqVzkxREdHekpfWUxOeEZ1SkZ4cEs5MW9UQ0tPUXhiTHY3SV9BQ0NBYk0tNVhpVTdvcmR3TmZNQ2ppTjZKbGZKY0ZjYlhOQl95cXhrbXNFMFBFOE1zckZSOHNreU9oMEFVZ2h4d0ZqRVFUamc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMidkFVX3lxTFBCWmFqVzkxREdHekpfWUxOeEZ1SkZ4cEs5MW9UQ0tPUXhiTHY3SV9BQ0NBYk0tNVhpVTdvcmR3TmZNQ2ppTjZKbGZKY0ZjYlhOQl95cXhrbXNFMFBFOE1zckZSOHNreU9oMEFVZ2h4d0ZqRVFUamc?oc=5) · [西日本新聞me](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1heUp0N3BIWjJKZWtua1VIQ1E0MlJZLUc0eno2X0pLa2N1YkVHZ1NJcVZSTmZCWU1Nb3FpMDVtekJxdjl2RmVsMFNNRHR2bS1GWWJmSXdxRQ?oc=5)
+
+---
+
+### [ロシュのLunsumio、濾胞性リンパ腫3相でPFS改善](https://news.google.com/rss/articles/CBMiowFBVV95cUxPOVVFLVJXNzZXNWNKRGczVm5OSEVndTFLbHFSTUVGMVMwZHRhUzFRS2xyQTA2Um5rX3d2TFlqeDJveDMzNGZ6RFJCSUtHN1JqY3BZMi1rSDFpWjZGVTJWTExNNjRyb0RnejNETDEwdUZqR1NSQlIzLVRLVEg5NEliZHhtWW1vbi01ZFZvZE1vMF84SG9xLW9nbk5YWjRVQ1FuSURF?oc=5)
+
+2026-12-21 <span class="news-indication-tag">濾胞性リンパ腫</span>
+
+<span class="news-basis">対応：「濾胞性リンパ腫」→ 予測適応症「follicular lymphoma」（L5）</span>
+
+出典: [더파마뉴스](https://news.google.com/rss/articles/CBMiowFBVV95cUxPOVVFLVJXNzZXNWNKRGczVm5OSEVndTFLbHFSTUVGMVMwZHRhUzFRS2xyQTA2Um5rX3d2TFlqeDJveDMzNGZ6RFJCSUtHN1JqY3BZMi1rSDFpWjZGVTJWTExNNjRyb0RnejNETDEwdUZqR1NSQlIzLVRLVEg5NEliZHhtWW1vbi01ZFZvZE1vMF84SG9xLW9nbk5YWjRVQ1FuSURF?oc=5)
+
+---
+
+### [RUNX1-FPDの白血病発症前介入、マウスで進展遅延 - Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE0yWWhaQ1hyQ3pmNUdDMHBiSkFJYW9YOTdzT2ZnT1ExYVR1Vl9IOTFYMTh4UUpLS2tzWjhqZEFTaVdSWllUSXJj?oc=5)
+
+2026-12-21 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE0yWWhaQ1hyQ3pmNUdDMHBiSkFJYW9YOTdzT2ZnT1ExYVR1Vl9IOTFYMTh4UUpLS2tzWjhqZEFTaVdSWllUSXJj?oc=5)
+
+---
+
+### [最高得点を獲得した医学生は、白血病の子供と出会ったことをきっかけに、小児科を専攻することを選んだ。](https://news.google.com/rss/articles/CBMimAFBVV95cUxPalZrMVhQd04zMWtOZUYzZEIxZ0VpWUJqSVg0NU1jOHJUMFJBdVpWOUVQZFJ0Sk1QQ1VPYkVtcGtyaVZhM2V6UHVzbXM5czNjOWpsTnBKUTNyTllYSGZEOFF0UHI3dFBqTEtqRVRKUG90dmszdVhKWW1BemFPSlk3MGNGaVFCVWJUNFBVU1Z6TjNzb0xYbzJ0OQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPalZrMVhQd04zMWtOZUYzZEIxZ0VpWUJqSVg0NU1jOHJUMFJBdVpWOUVQZFJ0Sk1QQ1VPYkVtcGtyaVZhM2V6UHVzbXM5czNjOWpsTnBKUTNyTllYSGZEOFF0UHI3dFBqTEtqRVRKUG90dmszdVhKWW1BemFPSlk3MGNGaVFCVWJUNFBVU1Z6TjNzb0xYbzJ0OQ?oc=5)
+
+---
+
+### [白血病患者は単に「一日一日を生きている」だけなのでしょうか？](https://news.google.com/rss/articles/CBMifkFVX3lxTFBoVVdiWGk1b3g3eHdrSWdBRDJiMGpyRWdtRkZ0UVozcEZ0MVdBWlhJUGhYc2VhNWdaS0F3am1wbzk2YXo2T21RTzZkd0JPNGxoQ3o4YWkxVVdQc3pqaHJ4UTN0UlhRZWxRSktBbXJzUjZmeHZIM3Bzdkg4TFlCZw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTFBoVVdiWGk1b3g3eHdrSWdBRDJiMGpyRWdtRkZ0UVozcEZ0MVdBWlhJUGhYc2VhNWdaS0F3am1wbzk2YXo2T21RTzZkd0JPNGxoQ3o4YWkxVVdQc3pqaHJ4UTN0UlhRZWxRSktBbXJzUjZmeHZIM3Bzdkg4TFlCZw?oc=5)
+
+---
+
 ### [夜更かし、タピオカティーを飲むこと、夜にシャワーを浴びることなどの習慣は、白血病の原因になるのでしょうか？](https://news.google.com/rss/articles/CBMilwFBVV95cUxPNnBadTd3RUtfVDlfYzBicVktVGNVUjNTeGREbjVyajlqUWF3OTJlNEJwQi1iUzFZc3Jvc1ZybjI3R0pjcFQ2d3ZOY3pRZWdTQW5sVXlxbFZuaE1xWHRucVRraXJMRmNxLTVRaFBzc1dJU0RRaFNMME5MVndRS0J2VkQtdWw4Q2Z2M1FiWXRid0Ria3ZrcW5N?oc=5)
 
 2026-12-19 <span class="news-indication-tag">白血病</span>
@@ -70,16 +140,6 @@ last_modified_at: 2026-12-19
 
 ---
 
-### [Menarini GroupとRyvu Therapeutics、多数の前治療歴を有する再発・難治性アグレッシブB細胞非ホジキンリンパ腫を対象とした第II相JASPIS-01試験の初期データを2026年米国血液学会年次総会（2026 American Society of Hematology (ASH) Annual Meeting）で発表｜I](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8waktUWGtRbGNJcWJyV2NHVTdOYlZLcF9sWFJUZjZlM1ZZR1ZweXhCSGp0Y3J0X2dXR0pfSTZyWEwweGZETUQ1LUhjV3M0elBJN3Zsa1YzbmRIRFJWS3RZdEpjTmJsSUU?oc=5)
-
-2026-12-17 <span class="news-indication-tag">ホジキンリンパ腫</span>
-
-<span class="news-basis">対応：「ホジキンリンパ腫」→ 予測適応症「Hodgkins lymphoma」（L5）</span>
-
-出典: [Infoseek](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8waktUWGtRbGNJcWJyV2NHVTdOYlZLcF9sWFJUZjZlM1ZZR1ZweXhCSGp0Y3J0X2dXR0pfSTZyWEwweGZETUQ1LUhjV3M0elBJN3Zsa1YzbmRIRFJWS3RZdEpjTmJsSUU?oc=5)
-
----
-
 ### [Menarini GroupとRyvu Therapeutics、多数の前治療歴を有する再発・難治性アグレッシブB細胞非ホジキンリンパ腫を対象とした第II相JASPIS-01試験の初期データを2026年米国血液学会年次総会（2026 American Society of Hematology (ASH) Annual Meeting）で発表 M](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mdWRscTMwUTNGVV8tbHJlUllLck1TMmxwUFI4ZUJqUVhkaXRoUWNOLTJBc0ZQcFpSZS11VUpvZXpFY2tHWEk5LTNQOG5MRk45NlVsMlRSZjZ1dw?oc=5)
 
 2026-12-17 <span class="news-indication-tag">ホジキンリンパ腫</span>
@@ -87,6 +147,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">対応：「ホジキンリンパ腫」→ 予測適応症「Hodgkins lymphoma」（L5）</span>
 
 出典: [上毛新聞電子版](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mdWRscTMwUTNGVV8tbHJlUllLck1TMmxwUFI4ZUJqUVhkaXRoUWNOLTJBc0ZQcFpSZS11VUpvZXpFY2tHWEk5LTNQOG5MRk45NlVsMlRSZjZ1dw?oc=5)
+
+---
+
+### [Menarini GroupとRyvu Therapeutics、多数の前治療歴を有する再発・難治性アグレッシブB細胞非ホジキンリンパ腫を対象とした第II相JASPIS-01試験の初期データを2026年米国血液学会年次総会（2026 American Society of Hematology (ASH) Annual Meeting）で発表｜I](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8waktUWGtRbGNJcWJyV2NHVTdOYlZLcF9sWFJUZjZlM1ZZR1ZweXhCSGp0Y3J0X2dXR0pfSTZyWEwweGZETUQ1LUhjV3M0elBJN3Zsa1YzbmRIRFJWS3RZdEpjTmJsSUU?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ホジキンリンパ腫</span>
+
+<span class="news-basis">対応：「ホジキンリンパ腫」→ 予測適応症「Hodgkins lymphoma」（L5）</span>
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8waktUWGtRbGNJcWJyV2NHVTdOYlZLcF9sWFJUZjZlM1ZZR1ZweXhCSGp0Y3J0X2dXR0pfSTZyWEwweGZETUQ1LUhjV3M0elBJN3Zsa1YzbmRIRFJWS3RZdEpjTmJsSUU?oc=5)
 
 ---
 
@@ -467,76 +537,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">対応：「白血病」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPT2MyRXlkU2pxQ0RWWXljemxkVGdRYmwxYUp1RkVuQjNSZEZIblhLUW04YjNoNFIwbFA1ZWpCOEt3cFg3ZEFGeEhwb0pXVUNSSENxTmNoWnE2aEkxalRKN0JEeEU5cE1FdFhKaDRHa2FldWdGTzNWN2ExTDZCWHFYWUxOeDBHMGRyZW9fT1hWQWg?oc=5)
-
----
-
-### [IN8bioがASH 2026でINB-100白血病試験データを発表予定 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTFBPRzh0RE9JUmo3a2plQjlOSXlCVGZqQTBsNFkzYXo1QUQxZjBWYU9hZEJQSmJYSWM0WHFzSnpKYllLUlpZczZwUFUxZ3k3TWM3RkdEb1RQTmVQLXJCTzVabjVERzNKTjZnNGFlR3dFZWc?oc=5)
-
-2026-12-08 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
-
-出典: [Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTFBPRzh0RE9JUmo3a2plQjlOSXlCVGZqQTBsNFkzYXo1QUQxZjBWYU9hZEJQSmJYSWM0WHFzSnpKYllLUlpZczZwUFUxZ3k3TWM3RkdEb1RQTmVQLXJCTzVabjVERzNKTjZnNGFlR3dFZWc?oc=5)
-
----
-
-### [ダン・ティとハウ・ホアンが白血病と診断される：血液検査で病気がわかるのか？](https://news.google.com/rss/articles/CBMijgFBVV95cUxQczQwb1ZMQlhVOWtnOG9iX3ZFS2dxVDMwXzAxQ3NsM1dlSUxqd3NIcFMwT2pUZmpfWkFmcVBEN040QkpzSEtlcjBMOUh5SlBWRFFMS3RZMUg5dUU5ZnhNM2xNWW5FTGo0WmFyb0VRT3cwNTdlUGl2MHpSdHprc0pJRmZtSC0xSk0xVUZzRkx3?oc=5)
-
-2026-12-08 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxQczQwb1ZMQlhVOWtnOG9iX3ZFS2dxVDMwXzAxQ3NsM1dlSUxqd3NIcFMwT2pUZmpfWkFmcVBEN040QkpzSEtlcjBMOUh5SlBWRFFMS3RZMUg5dUU5ZnhNM2xNWW5FTGo0WmFyb0VRT3cwNTdlUGl2MHpSdHprc0pJRmZtSC0xSk0xVUZzRkx3?oc=5)
-
----
-
-### [若年層における血液がん：一般的な病気と間違えやすい症状。](https://news.google.com/rss/articles/CBMingFBVV95cUxQU3c1WEpiWEU4TTA4MjRYSUpKa3ZJTDZIaGxRNy1hUzEyX1UyX09HYkh3RVQ5UFdaMElPY3gyRktWV2VqVVZRSkhDcXJWTHdnNWpaY21WZGtrNnJsWGs1OGh6amZ4RXJHMURJdzZ4WnV4X0lYU2lNYmJNWlUzcFRBMFQyQUdjQ1l2VS1yeXdHUWdqcE00YnNLMkVrU0F6dw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">血液がん</span>
-
-<span class="news-basis">対応：「血液がん」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQU3c1WEpiWEU4TTA4MjRYSUpKa3ZJTDZIaGxRNy1hUzEyX1UyX09HYkh3RVQ5UFdaMElPY3gyRktWV2VqVVZRSkhDcXJWTHdnNWpaY21WZGtrNnJsWGs1OGh6amZ4RXJHMURJdzZ4WnV4X0lYU2lNYmJNWlUzcFRBMFQyQUdjQ1l2VS1yeXdHUWdqcE00YnNLMkVrU0F6dw?oc=5)
-
----
-
-### [古典的ホジキンリンパ腫、リウマチ治療とのジレンマを抱えながら自らの経験をSNSで発信](https://news.google.com/rss/articles/CBMiU0FVX3lxTE56U2xud1ZwbF9YVTRocTVtMlNYYndCSHRLeTFNS1JnVWJwblFaMGZ0SzdPcGo4clp5RzEwbE5HMC1kVExhbVhmLUZhSGt0Qm5Xd0lB?oc=5)
-
-2026-12-08 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">リウマチ</span> <span class="news-indication-tag">ホジキンリンパ腫</span>
-
-<span class="news-basis">対応：「ホジキンリンパ腫」→ 予測適応症「Hodgkins lymphoma」（L5）</span>
-
-出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE56U2xud1ZwbF9YVTRocTVtMlNYYndCSHRLeTFNS1JnVWJwblFaMGZ0SzdPcGo4clp5RzEwbE5HMC1kVExhbVhmLUZhSGt0Qm5Xd0lB?oc=5)
-
----
-
-### [びまん性大細胞型B細胞リンパ腫、子どもが成人するまで父として生き抜く強い覚悟](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rZUR5NC1oM2hKZkNQd2NUMlh1aWRUSXUzY2sxeHczcHp5MThnQ2RtVzFUazNQS1ZDemRxdzY5aTh3UVJzUWl5MVFrel9RMk5CbjN3?oc=5)
-
-2026-12-08 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">B細胞リンパ腫</span>
-
-<span class="news-basis">対応：「B細胞リンパ腫」→ 既存の適応症</span>
-
-出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rZUR5NC1oM2hKZkNQd2NUMlh1aWRUSXUzY2sxeHczcHp5MThnQ2RtVzFUazNQS1ZDemRxdzY5aTh3UVJzUWl5MVFrel9RMk5CbjN3?oc=5)
-
----
-
-### [急性骨髄性白血病、余命2週間の宣告から骨髄移植を経て見つけた新たな生き方](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtald1aVI4MDRXTTBlUHFUREtkb3pZTUJiVXpTQmFzSEhFRlJFdXA0VjRtekxwN04yc2RpUDlsV3dRSk4tVW5KUWFLc2Rpa1k3Q2w4?oc=5)
-
-2026-12-08 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">骨髄性白血病</span>
-
-<span class="news-basis">対応：「骨髄性白血病」→ 既存の適応症</span>
-
-出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtald1aVI4MDRXTTBlUHFUREtkb3pZTUJiVXpTQmFzSEhFRlJFdXA0VjRtekxwN04yc2RpUDlsV3dRSk4tVW5KUWFLc2Rpa1k3Q2w4?oc=5)
-
----
-
-### [【がん治験体験】慢性骨髄性白血病、「いつかは薬を止めたい」という願いを胸に臨床試験に参加](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sZmlETHQ4aWtXbHl1c1BiNjFXOWdRMmFicXc3cUZJOWZ3WWtKQzF0cDRFR1hOOE1tY094YUpydlBKUHZWSmhBZTlPWDR5RDNRTE1vbWt3?oc=5)
-
-2026-12-08 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">慢性骨髄性白血病</span>
-
-<span class="news-basis">対応：「慢性骨髄性白血病」→ 予測適応症「BCR-ABL1 陽性慢性骨髄性白血病 (chronic myelogenous leukemia, BCR-ABL1 positive)」（L5）</span>
-
-出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sZmlETHQ4aWtXbHl1c1BiNjFXOWdRMmFicXc3cUZJOWZ3WWtKQzF0cDRFR1hOOE1tY094YUpydlBKUHZWSmhBZTlPWDR5RDNRTE1vbWt3?oc=5)
 
 ---
 

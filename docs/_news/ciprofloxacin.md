@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Ciprofloxacin に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/ciprofloxacin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Ciprofloxacin 関連ニュース
@@ -42,6 +42,26 @@ last_modified_at: 2026-12-20
 </div>
 
 ## 関連ニュース（22 件）
+
+### [65歳以上は要注意…肺炎の主な原因“肺炎球菌” 入院リスク減へ新ワクチンで予防強化を - 新潟ニュース NST](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ncXBmY2VMeUFzR0Z5cWR3cDN1T0NobTJhU3ZmUUwyRXVqdEMycTdwcHNtVDZ5Rll4S1dReV9TQmQtTkNFMVJVQnRfWXZnRTRZTkYxSVlRZ1FyTG1MUVow?oc=5)
+
+2026-12-20 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [新潟ニュース NST](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ncXBmY2VMeUFzR0Z5cWR3cDN1T0NobTJhU3ZmUUwyRXVqdEMycTdwcHNtVDZ5Rll4S1dReV9TQmQtTkNFMVJVQnRfWXZnRTRZTkYxSVlRZ1FyTG1MUVow?oc=5)
+
+---
+
+### [65歳以上は要注意…肺炎の主な原因“肺炎球菌”　入院リスク減へ新ワクチンで予防強化を](https://news.google.com/rss/articles/CBMihAFBVV95cUxPTkExclR3Ry1kNmZ3UFcxUjgwbUh0RWtXVkRObGlmT3Yxekc5Sm9xN0JiMDNpSzNPbGtJbERKY2NNV0FnX2g5UHp4ZWxfZTc3UnZTM1dobVVMTVA1ZnphTTV0T0V2VjFjUDYzc1VwY29Ib2FqTGwteE9OMDVhNFBxX0dtRzTSAXdBVV95cUxNUkhtclYwaVY3N2JSUmZsVF9tdmxMZ2N3ajRxTFpJYzZMcU4xMXN3UHRWTEVLX1pkSnpFZTViMmVsa2RoYWMycHNJR1BzUUIwMTg2OFFmZ3Y0b2hKc0dPM0dLeF9LODE2MndyVnlDUE5pMFhTSVJhWQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMihAFBVV95cUxPTkExclR3Ry1kNmZ3UFcxUjgwbUh0RWtXVkRObGlmT3Yxekc5Sm9xN0JiMDNpSzNPbGtJbERKY2NNV0FnX2g5UHp4ZWxfZTc3UnZTM1dobVVMTVA1ZnphTTV0T0V2VjFjUDYzc1VwY29Ib2FqTGwteE9OMDVhNFBxX0dtRzTSAXdBVV95cUxNUkhtclYwaVY3N2JSUmZsVF9tdmxMZ2N3ajRxTFpJYzZMcU4xMXN3UHRWTEVLX1pkSnpFZTViMmVsa2RoYWMycHNJR1BzUUIwMTg2OFFmZ3Y0b2hKc0dPM0dLeF9LODE2MndyVnlDUE5pMFhTSVJhWQ?oc=5)
+
+---
 
 ### [警告：RSウイルスは肺炎や重度の呼吸不全を引き起こします。80%以上の子どもが感染する可能性があります。](https://news.google.com/rss/articles/CBMilwFBVV95cUxOb1oyUDh5WS12QzVMZkJjaUFzbWMwYzZjYVdrUDl1S01TT2FIRUl1OENJcmk4NEt4bDZscTRWRU90MzlvRkhnanRXMHBFaW1oWktFQWFaWnRIYzEweTVwTFpGaU1xRV9rbHhmLXdQQmZtclg3emR4UGdoVjZ4TjA5dHNaOWQ0R290akFFdFczbmpWNENnOWFr?oc=5)
 
@@ -240,26 +260,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTUZJaWkxVlluRC1FS0RIa2JmdEdEaXRycjhmUnY2ZHNKOFRWZTBDZ2VXUlg5N01sUktlT2tpcTFQMlJWZG5oTTR1YWlEYklxM09ILVllQms1RmROUlkzRXhhMGpQVnRZMHljWjBraTh0UGp1U3U5eUhWNDkwdExndE5mbTY5VkRaanUw?oc=5)
-
----
-
-### [重度の喘息発作により、患者は呼吸不全と敗血症を発症した。](https://news.google.com/rss/articles/CBMingFBVV95cUxPcXA1dHh5OTRZeklleE5WMnFBeHFIYTk3WTJoclc4cm1VYmdIWDJsYzVpOEV6dDVqNVhSQTQ4em9MRFgxZnpaNzZEZnhHaXVHaFFORFpkSTlYMElDb0w5eHhTVHd4NXNhLVZMZFBqMzNkY054aDBjQWxEdkVWYlpTUjdxdnJLMmt4aUVpUFRIYmFPcTZWSnRNdngweXoyQQ?oc=5)
-
-2026-11-21 <span class="news-indication-tag">喘息</span> <span class="news-indication-tag">敗血症</span> <span class="news-indication-tag">呼吸不全</span>
-
-<span class="news-basis">対応：「敗血症」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPcXA1dHh5OTRZeklleE5WMnFBeHFIYTk3WTJoclc4cm1VYmdIWDJsYzVpOEV6dDVqNVhSQTQ4em9MRFgxZnpaNzZEZnhHaXVHaFFORFpkSTlYMElDb0w5eHhTVHd4NXNhLVZMZFBqMzNkY054aDBjQWxEdkVWYlpTUjdxdnJLMmt4aUVpUFRIYmFPcTZWSnRNdngweXoyQQ?oc=5)
-
----
-
-### [気温が下がるにつれて、非典型的な症状を伴う肺炎に注意してください。](https://news.google.com/rss/articles/CBMimgFBVV95cUxONUFGZkZMUXBHMFRqX0tRRlFxU1A5UE9CX1dsYWt3V2lNV1JqRmF0T2dIeWktdTJVb3dXbkxYOGJQUkVCVEZpUmtuZjdtNEV3RTU1OUJ6NTdvN3E1blF4a21rTFhFWjlhY1U0ZXg1N1ZGNFdzUFpfUVdsNGRBQi1zRFl4RnY0N2k0NElTdm1oeGhrNXdwNFZYM3VR?oc=5)
-
-2026-11-21 <span class="news-indication-tag">肺炎</span>
-
-<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxONUFGZkZMUXBHMFRqX0tRRlFxU1A5UE9CX1dsYWt3V2lNV1JqRmF0T2dIeWktdTJVb3dXbkxYOGJQUkVCVEZpUmtuZjdtNEV3RTU1OUJ6NTdvN3E1blF4a21rTFhFWjlhY1U0ZXg1N1ZGNFdzUFpfUVdsNGRBQi1zRFl4RnY0N2k0NElTdm1oeGhrNXdwNFZYM3VR?oc=5)
 
 ---
 

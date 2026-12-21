@@ -3,9 +3,9 @@ layout: default
 title: "白血病 (myeloid leukemia) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "白血病 (myeloid leukemia) に関する健康ニュース。ニュース 44 件、関連医薬品 11 件。"
+description: "白血病 (myeloid leukemia) に関する健康ニュース。ニュース 50 件、関連医薬品 11 件。"
 permalink: /news/myeloid-leukemia/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # 白血病 (myeloid leukemia) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="白血病 (myeloid leukemia) に関するニュースは？">
-<strong>白血病 (myeloid leukemia)</strong> には現在 <strong>44 件</strong>の関連ニュースと 11 件の関連医薬品があります。
+<strong>白血病 (myeloid leukemia)</strong> には現在 <strong>50 件</strong>の関連ニュースと 11 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -47,7 +47,55 @@ last_modified_at: 2026-12-19
 </ul>
 </div>
 
-## 関連ニュース（44 件）
+## 関連ニュース（50 件）
+
+### [娘が19年ぶりに白血病を克服。骨髄移植の際に父親が語った言葉を今でも鮮明に覚えている。](https://news.google.com/rss/articles/CBMimgFBVV95cUxPeUx4WDhKMU5KVjlmcklHcGVSZ0dHTEtacnNrT1kta0M5a3VIQXRYZTYyT0phdEdEMjh3VHJCV3Y2MXZqYmhzRk5oSE9QSVFpa3MtaFRiV25FbjhWN3FMdC02X25wN1Q1S3laUkQ3Z05OaHlnckxWWmhNRDNMWS1MVGY1UThVci1YVHFiSnprUUYzcXlVME5OV0pR?oc=5)
+
+2026-12-21
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPeUx4WDhKMU5KVjlmcklHcGVSZ0dHTEtacnNrT1kta0M5a3VIQXRYZTYyT0phdEdEMjh3VHJCV3Y2MXZqYmhzRk5oSE9QSVFpa3MtaFRiV25FbjhWN3FMdC02X25wN1Q1S3laUkQ3Z05OaHlnckxWWmhNRDNMWS1MVGY1UThVci1YVHFiSnprUUYzcXlVME5OV0pR?oc=5)
+
+---
+
+### [熊本大など、遺伝性疾患に伴う白血病の新たなマウスモデルを開発](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xTXlibzVIZlQzcmRLeUxpS1l6dWR0MWtpb0xrbUZFaFhwNU5PNkdXbG1yMDZCMVZNdEZGMXROYk56SnFtcjVKT3BoRkVKcm5RSlcxTlBza0w1ZVdxVGRF0gFkQVVfeXFMTjEtVU1ZdUNVLUtZTjhqREtab244R285Rk1XWUdITW9tdzRzUUNKZ1F4djNTX2NoZW5YN0N5R19oWXRPOVRpWjZQOW1UVnZpYjU0STZZZEJMalhsLWhJRzZHaFdfYw?oc=5)
+
+2026-12-21
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xTXlibzVIZlQzcmRLeUxpS1l6dWR0MWtpb0xrbUZFaFhwNU5PNkdXbG1yMDZCMVZNdEZGMXROYk56SnFtcjVKT3BoRkVKcm5RSlcxTlBza0w1ZVdxVGRF0gFkQVVfeXFMTjEtVU1ZdUNVLUtZTjhqREtab244R285Rk1XWUdITW9tdzRzUUNKZ1F4djNTX2NoZW5YN0N5R19oWXRPOVRpWjZQOW1UVnZpYjU0STZZZEJMalhsLWhJRzZHaFdfYw?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DT0RWSi1iT2lKM2JvNGUxdnFYLTNpbG1PZ3RYVWRPcG5rYUNHY3ZqaWl5aFhidmNnSlRPanNIam8tcXJTYVJmOGlnUjB6VTFJMXFjMEhYT1ZrUGpuWVVB?oc=5) · [財経新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE14aVc1aWZmZUw3dTg0bkJuSTlBWTIxMWxZNU1ucFRINzJhY1Z4cWk5ZWRSYzcxYlphYVJvQ2o0NVQ5RDFiU3pqMVVaTmR1ZVV2WDV4TQ?oc=5)
+
+---
+
+### [遺伝が関わる白血病の新たなマウスモデルを開発 ―発症前の薬剤介入で白血病の発症を遅延―](https://news.google.com/rss/articles/CBMidkFVX3lxTFBCWmFqVzkxREdHekpfWUxOeEZ1SkZ4cEs5MW9UQ0tPUXhiTHY3SV9BQ0NBYk0tNVhpVTdvcmR3TmZNQ2ppTjZKbGZKY0ZjYlhOQl95cXhrbXNFMFBFOE1zckZSOHNreU9oMEFVZ2h4d0ZqRVFUamc?oc=5)
+
+2026-12-21
+
+出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMidkFVX3lxTFBCWmFqVzkxREdHekpfWUxOeEZ1SkZ4cEs5MW9UQ0tPUXhiTHY3SV9BQ0NBYk0tNVhpVTdvcmR3TmZNQ2ppTjZKbGZKY0ZjYlhOQl95cXhrbXNFMFBFOE1zckZSOHNreU9oMEFVZ2h4d0ZqRVFUamc?oc=5) · [西日本新聞me](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1heUp0N3BIWjJKZWtua1VIQ1E0MlJZLUc0eno2X0pLa2N1YkVHZ1NJcVZSTmZCWU1Nb3FpMDVtekJxdjl2RmVsMFNNRHR2bS1GWWJmSXdxRQ?oc=5)
+
+---
+
+### [RUNX1-FPDの白血病発症前介入、マウスで進展遅延 - Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE0yWWhaQ1hyQ3pmNUdDMHBiSkFJYW9YOTdzT2ZnT1ExYVR1Vl9IOTFYMTh4UUpLS2tzWjhqZEFTaVdSWllUSXJj?oc=5)
+
+2026-12-21
+
+出典: [Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE0yWWhaQ1hyQ3pmNUdDMHBiSkFJYW9YOTdzT2ZnT1ExYVR1Vl9IOTFYMTh4UUpLS2tzWjhqZEFTaVdSWllUSXJj?oc=5)
+
+---
+
+### [最高得点を獲得した医学生は、白血病の子供と出会ったことをきっかけに、小児科を専攻することを選んだ。](https://news.google.com/rss/articles/CBMimAFBVV95cUxPalZrMVhQd04zMWtOZUYzZEIxZ0VpWUJqSVg0NU1jOHJUMFJBdVpWOUVQZFJ0Sk1QQ1VPYkVtcGtyaVZhM2V6UHVzbXM5czNjOWpsTnBKUTNyTllYSGZEOFF0UHI3dFBqTEtqRVRKUG90dmszdVhKWW1BemFPSlk3MGNGaVFCVWJUNFBVU1Z6TjNzb0xYbzJ0OQ?oc=5)
+
+2026-12-21
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPalZrMVhQd04zMWtOZUYzZEIxZ0VpWUJqSVg0NU1jOHJUMFJBdVpWOUVQZFJ0Sk1QQ1VPYkVtcGtyaVZhM2V6UHVzbXM5czNjOWpsTnBKUTNyTllYSGZEOFF0UHI3dFBqTEtqRVRKUG90dmszdVhKWW1BemFPSlk3MGNGaVFCVWJUNFBVU1Z6TjNzb0xYbzJ0OQ?oc=5)
+
+---
+
+### [白血病患者は単に「一日一日を生きている」だけなのでしょうか？](https://news.google.com/rss/articles/CBMifkFVX3lxTFBoVVdiWGk1b3g3eHdrSWdBRDJiMGpyRWdtRkZ0UVozcEZ0MVdBWlhJUGhYc2VhNWdaS0F3am1wbzk2YXo2T21RTzZkd0JPNGxoQ3o4YWkxVVdQc3pqaHJ4UTN0UlhRZWxRSktBbXJzUjZmeHZIM3Bzdkg4TFlCZw?oc=5)
+
+2026-12-20
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTFBoVVdiWGk1b3g3eHdrSWdBRDJiMGpyRWdtRkZ0UVozcEZ0MVdBWlhJUGhYc2VhNWdaS0F3am1wbzk2YXo2T21RTzZkd0JPNGxoQ3o4YWkxVVdQc3pqaHJ4UTN0UlhRZWxRSktBbXJzUjZmeHZIM3Bzdkg4TFlCZw?oc=5)
+
+---
 
 ### [夜更かし、タピオカティーを飲むこと、夜にシャワーを浴びることなどの習慣は、白血病の原因になるのでしょうか？](https://news.google.com/rss/articles/CBMilwFBVV95cUxPNnBadTd3RUtfVDlfYzBicVktVGNVUjNTeGREbjVyajlqUWF3OTJlNEJwQi1iUzFZc3Jvc1ZybjI3R0pjcFQ2d3ZOY3pRZWdTQW5sVXlxbFZuaE1xWHRucVRraXJMRmNxLTVRaFBzc1dJU0RRaFNMME5MVndRS0J2VkQtdWw4Q2Z2M1FiWXRid0Ria3ZrcW5N?oc=5)
 

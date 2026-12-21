@@ -3,9 +3,9 @@ layout: default
 title: "円形脱毛症 (alopecia areata) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "円形脱毛症 (alopecia areata) に関する健康ニュース。ニュース 17 件、関連医薬品 2 件。"
+description: "円形脱毛症 (alopecia areata) に関する健康ニュース。ニュース 19 件、関連医薬品 2 件。"
 permalink: /news/alopecia-areata/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # 円形脱毛症 (alopecia areata) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="円形脱毛症 (alopecia areata) に関するニュースは？">
-<strong>円形脱毛症 (alopecia areata)</strong> には現在 <strong>17 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>円形脱毛症 (alopecia areata)</strong> には現在 <strong>19 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ last_modified_at: 2026-12-19
 </ul>
 </div>
 
-## 関連ニュース（17 件）
+## 関連ニュース（19 件）
 
 ### [円形脱毛症治療に革命！治りにくい人にも効く薬、そのしくみとは](https://news.google.com/rss/articles/CBMia0FVX3lxTE84NDlmTHpXeDJMY0hnMkFKdTBRUjhsdGdRZGJsYUdyQ1pKRVliZ2Y0bUxHTzJaRmNZVmlEYWpBeHBaUjlOQnZKX3VBREd4WlNmOHF3SWFWMTZQSWpoWHVCeU5iRGlETDJPZDI4?oc=5)
 
@@ -62,6 +62,14 @@ last_modified_at: 2026-12-19
 2026-12-16
 
 出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3ZGLUcwOU96STFwZURYd09QY19fYmdLOUpHR0VZczRpVktyekZVcTZxOVZhNTM0cHdWR0s0dndjeEF3QTVXcEtHNGs1a1FNMFROX0t1YjVVLUxyZXFxUGk1OUFBX1pwUEFRVXFEbHV1VDF1NUdaU3lrdlkxQzNTN2dHRVgtbGZ1NVZONGNfWnpZWkNXTWc?oc=5)
+
+---
+
+### [円形脱毛症…免疫異常で毛根に炎症](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUWZzSkh1eDljTDgxbWg1T0RCV3FjWnJsWEVacTl0dXdpc1ktaEVJMXdtX0hQeTB6c1hyMGxKcXl2WFpVS2RRMzc5ZlBfSHlXdjFoVkZ2d3lIVTB3NGNlRkNRcjZheE9lZjRWT1JQVFJoSFJFVm9HVkxvWDE0cEFETUkwZnNvLXhl?oc=5)
+
+2026-12-16
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUWZzSkh1eDljTDgxbWg1T0RCV3FjWnJsWEVacTl0dXdpc1ktaEVJMXdtX0hQeTB6c1hyMGxKcXl2WFpVS2RRMzc5ZlBfSHlXdjFoVkZ2d3lIVTB3NGNlRkNRcjZheE9lZjRWT1JQVFJoSFJFVm9HVkxvWDE0cEFETUkwZnNvLXhl?oc=5)
 
 ---
 
@@ -97,6 +105,14 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [ドロンズ石本、過酷な大陸縦断旅を達成も…“猿岩石の二番煎じ”に苦悩「本当に大っ嫌いでした」 円形脱毛症も告白](https://news.google.com/rss/articles/CBMiaEFVX3lxTE43UmozaHlIMlZVTS11UDNfc0JtdVRwNERYaGNNT0dUbEkwR3M1eHFtTGdnNDJQRFJrUFpyOFB6cmRXazFlVWZHaFJKYzI4WE9pOTJSclRXc2ZhTUNBc2hTNGFQcExtY09n?oc=5)
+
+2026-12-14
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiaEFVX3lxTE43UmozaHlIMlZVTS11UDNfc0JtdVRwNERYaGNNT0dUbEkwR3M1eHFtTGdnNDJQRFJrUFpyOFB6cmRXazFlVWZHaFJKYzI4WE9pOTJSclRXc2ZhTUNBc2hTNGFQcExtY09n?oc=5)
+
+---
+
 ### [ドロンズ石本、過酷な大陸縦断旅を達成も…“猿岩石の二番煎じ”に苦悩「本当に大っ嫌いでした」 円形脱毛症も告白](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DVVBtU2tGcDFjQ0QyNjZxYzZXMnlQRkFUMmVoLTQyQVdWUzFDRlRMOGhCelI2WTJHVkhsc2gyejg5aDlhVTFQamNEVndMLUU?oc=5)
 
 2026-12-14
@@ -113,11 +129,11 @@ last_modified_at: 2026-12-19
 
 ---
 
-### [『電波少年』ヒッチハイク芸人・ドロンズ石本「本当に大っ嫌いでしたね、猿岩石が」円形脱毛症になるほど思い悩んだ過去(3/3)](https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwSUdhTkZpajV2NHNhakFsU0lCb2I3b0FaWDdCTnk1UmhxUVJOZU9rcjVnbUg2WURwU25SdWkyRHFlaVhZNFhlQ3FVYUFKeTBYbUE?oc=5)
+### [『電波少年』ヒッチハイク芸人・ドロンズ石本「本当に大っ嫌いでしたね、猿岩石が」円形脱毛症になるほど思い悩んだ過去](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNnJTWm9jNnlReDhvYzRVX3pXYWZISWZHSUR5RTkxLUwyRDlWaUt6NUl5UHZHMFphS0dNVG1MYm1NanZjc0oxRnVSOUNiN3NzMWFKZ1VkQWFreFNwd2c5ajRybi1pV1NjYWNkZGp0N0h3Tm1pYkFwTDNLaDVTb1VudGpmeDNqeXNzYnBFNjhB?oc=5)
 
 2026-12-14
 
-出典: [WEBザテレビジョン](https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwSUdhTkZpajV2NHNhakFsU0lCb2I3b0FaWDdCTnk1UmhxUVJOZU9rcjVnbUg2WURwU25SdWkyRHFlaVhZNFhlQ3FVYUFKeTBYbUE?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5hdjlEUzdwS3NKRFpUZkMzWXhTb3pTVVpxdDMyNVBsTDR1RmNLLVRYa3FvdkZKUnoyQkFmNkxYZWF1T3h2aVY5aGM3NVZXeVpNTUtzTUdDdkZqbGRMbkVtX2g0QThORlFPSlZKR1VPbHdxdTBTMGlNWE0yZHhjR00?oc=5)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNnJTWm9jNnlReDhvYzRVX3pXYWZISWZHSUR5RTkxLUwyRDlWaUt6NUl5UHZHMFphS0dNVG1MYm1NanZjc0oxRnVSOUNiN3NzMWFKZ1VkQWFreFNwd2c5ajRybi1pV1NjYWNkZGp0N0h3Tm1pYkFwTDNLaDVTb1VudGpmeDNqeXNzYnBFNjhB?oc=5) · [WEBザテレビジョン](https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwSUdhTkZpajV2NHNhakFsU0lCb2I3b0FaWDdCTnk1UmhxUVJOZU9rcjVnbUg2WURwU25SdWkyRHFlaVhZNFhlQ3FVYUFKeTBYbUE?oc=5)
 
 ---
 

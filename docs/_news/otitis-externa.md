@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "外耳炎 (otitis externa) に関する健康ニュース。ニュース 3 件、関連医薬品 2 件。"
 permalink: /news/otitis-externa/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # 外耳炎 (otitis externa) 関連ニュース
@@ -48,11 +48,11 @@ last_modified_at: 2026-12-19
 
 ---
 
-### [愛犬・愛猫の傷病を調査、犬は「外耳炎」、猫は「嘔吐」が最多：「PS保険」のペットメディカルサポート株式会社調べ](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SU0hpRHg3Mnk0VW1RX0hacGlZMDlLYTdlUzBzOXQxRHlQM041SzhDQUNMWVNxLVUtM0pFX2kyb1FqbC1lNlc5bVFUMDJIWkRtWlFOazBsdDBOZUoxeGotNVBxdjBoVExy?oc=5)
+### [愛犬・愛猫の傷病を調査、犬は「外耳炎」、猫は「嘔吐」が最多：「PS保険」のペットメディカルサポート株式会社調べ - PR TIMES](https://news.google.com/rss/articles/CBMia0FVX3lxTE1XV19HUGMzRm8tZHNzUXpxd0R0US1mZW05bzctT0hIWHdQQUNscU90SmV4d2R5T05IeC1TTVlNVjNoRm05SkdCU0VyUlFvazBPQk9rWmxuQTBrUGltS2NLUldwTnVvdE91X2J3?oc=5)
 
 2026-12-17
 
-出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SU0hpRHg3Mnk0VW1RX0hacGlZMDlLYTdlUzBzOXQxRHlQM041SzhDQUNMWVNxLVUtM0pFX2kyb1FqbC1lNlc5bVFUMDJIWkRtWlFOazBsdDBOZUoxeGotNVBxdjBoVExy?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiYkFVX3lxTE55cUtMT1dXX1VuRFI0NlRJTU1Ia0h3aEttWTRGSG1PRkZUOTNUUTB4ci14ZG1IcVl3WGRBRDBrMnBkZU0xYV9YdWhWeEgtdVFOQzAyTzRmWXF4Qm41cnZfc2R3?oc=5)
+出典: [PR TIMES](https://news.google.com/rss/articles/CBMia0FVX3lxTE1XV19HUGMzRm8tZHNzUXpxd0R0US1mZW05bzctT0hIWHdQQUNscU90SmV4d2R5T05IeC1TTVlNVjNoRm05SkdCU0VyUlFvazBPQk9rWmxuQTBrUGltS2NLUldwTnVvdE91X2J3?oc=5) · [産経ニュース](https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZOGhDdXBOYnAtSFpfbi1fYXVVNmhZX3NnV1pNbW5jc0xyYkpYcGZ2UGVDcG9zaFYzLUJ4NEFzdHF2dFNwMHNqTmZSMXhDR0hCTVh1S1ExOGNwUE9BOUFKTjhhWTJ6djFncVdzbENNWWZYQnBVc0pSbE9faw?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiYkFVX3lxTE55cUtMT1dXX1VuRFI0NlRJTU1Ia0h3aEttWTRGSG1PRkZUOTNUUTB4ci14ZG1IcVl3WGRBRDBrMnBkZU0xYV9YdWhWeEgtdVFOQzAyTzRmWXF4Qm41cnZfc2R3?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMid0FVX3lxTFBVeTF0dDJRZEVINDV1XzlYdWV0SHF0TDRzY0psQXJ0dW1LRFJnVm1CcFlmM0k2YkRkQ0FDWjFTUDNBYVNvNmlZRWFrSFR1TDB4c25PYVhSWnN3Q1E1NDFheW5Bd2R6dE9ueVJTQjVoVkgwbG55MnRJ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Teriparatide に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/teriparatide/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Teriparatide 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Teriparatide に関するニュースは？">
-<strong>Teriparatide</strong> には現在 <strong>13 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>Teriparatide</strong> には現在 <strong>14 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,47 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/teriparatide/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（13 件）
+## 関連ニュース（14 件）
+
+### [女性アスリートの三主徴…エネルギー不足から無月経](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNnBfQjdYYV9YZHRyWm5JdnBSYmk1NUxIOURLRXZ2RzI5VTRaUEdZTlZmbFA0YVVwQmcxUXdxeFZBTnZ6VDJyS3RUWVRxbVB5ckJNWElBWExmaFMzM0paTjFvUmlueUFGOHhEN290X3RLeXJhTFVJYUdJTGcwZjZDdGZuVkI1YmRq?oc=5)
+
+2026-12-16 <span class="news-indication-tag">無月経</span>
+
+<span class="news-basis">対応：「無月経」→ 予測適応症「無月経 (Amenorrhea) (amenorrhea (disease))」（L5）</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNnBfQjdYYV9YZHRyWm5JdnBSYmk1NUxIOURLRXZ2RzI5VTRaUEdZTlZmbFA0YVVwQmcxUXdxeFZBTnZ6VDJyS3RUWVRxbVB5ckJNWElBWExmaFMzM0paTjFvUmlueUFGOHhEN290X3RLeXJhTFVJYUdJTGcwZjZDdGZuVkI1YmRq?oc=5)
+
+---
+
+### [［レスリング金メダリスト 小原日登美さん］運動性無月経（４）女性としての将来も大切に](https://news.google.com/rss/articles/CBMilgFBVV95cUxOeFBLSWNTZWdLSjd6Nk1rSFBuRXdKWlJUWFdDX2RNVDlVWG5uY1FuTWJmbnc3WmphX09kLWVQdnhjSEdvYl8zYVN0TTFhdHREZS1nOHBkTlQxOEU2ODJCcXFTczUwcTNUVXlpNzNFOHFWYU04SUx2bi1IOV9jRHZ6VDU4MFYxeU45Q1lfNjRWN1hBd0hMN3c?oc=5)
+
+2026-12-16 <span class="news-indication-tag">無月経</span>
+
+<span class="news-basis">対応：「無月経」→ 予測適応症「無月経 (Amenorrhea) (amenorrhea (disease))」（L5）</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxOeFBLSWNTZWdLSjd6Nk1rSFBuRXdKWlJUWFdDX2RNVDlVWG5uY1FuTWJmbnc3WmphX09kLWVQdnhjSEdvYl8zYVN0TTFhdHREZS1nOHBkTlQxOEU2ODJCcXFTczUwcTNUVXlpNzNFOHFWYU04SUx2bi1IOV9jRHZ6VDU4MFYxeU45Q1lfNjRWN1hBd0hMN3c?oc=5)
+
+---
+
+### [［レスリング金メダリスト 小原日登美さん］運動性無月経（１）過酷な減量との闘い](https://news.google.com/rss/articles/CBMilgFBVV95cUxNMzRKaWxVT0NWdkRPbEl6dlB3Q0hlLVBoWkcweTA5Rjk4VVRhNklkTDRLZXlkUWpGajdDbUdudlRTbm5ZTjlGbjBZNGhqQ3hqOERWaXIzVlpsdkFJc1Q3Z0swUWpXTnh5UVJibGlBQS1HMm1HN1Z1cjRFaHlXY21VemJjMXpYSlRiZ2pDdjVOZmt3THlBTmc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">無月経</span>
+
+<span class="news-basis">対応：「無月経」→ 予測適応症「無月経 (Amenorrhea) (amenorrhea (disease))」（L5）</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxNMzRKaWxVT0NWdkRPbEl6dlB3Q0hlLVBoWkcweTA5Rjk4VVRhNklkTDRLZXlkUWpGajdDbUdudlRTbm5ZTjlGbjBZNGhqQ3hqOERWaXIzVlpsdkFJc1Q3Z0swUWpXTnh5UVJibGlBQS1HMm1HN1Z1cjRFaHlXY21VemJjMXpYSlRiZ2pDdjVOZmt3THlBTmc?oc=5)
+
+---
+
+### [［レスリング金メダリスト 小原日登美さん］運動性無月経（２）いつも寄り添ってくれた夫](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTzB5dWdQMjNhU1VPcFVZSHNULWl4X0dYNHBvVzhsZ1lYTjA0Q0tkTVV3VTNHdU5TNk1JYk9hUHdYam9kQ3dUQkZ4S1hNOEo1NHpRQzU5YUVERkpkYlc2SHl6Unh3cmJUNXJYNEVBWmFJQUlURkd4X2hLdWtoY3haLUUwb3BGd29IRGFtdC1MMEItdnlBanc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">無月経</span>
+
+<span class="news-basis">対応：「無月経」→ 予測適応症「無月経 (Amenorrhea) (amenorrhea (disease))」（L5）</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTzB5dWdQMjNhU1VPcFVZSHNULWl4X0dYNHBvVzhsZ1lYTjA0Q0tkTVV3VTNHdU5TNk1JYk9hUHdYam9kQ3dUQkZ4S1hNOEo1NHpRQzU5YUVERkpkYlc2SHl6Unh3cmJUNXJYNEVBWmFJQUlURkd4X2hLdWtoY3haLUUwb3BGd29IRGFtdC1MMEItdnlBanc?oc=5)
+
+---
 
 ### [十二指腸潰瘍の症状は？…主な原因はピロリ菌 薬の副作用で発症することも](https://news.google.com/rss/articles/CBMijAFBVV95cUxPRElGQlRXMkF2OVV2YlFLMGRha2tCTXpVclRNSjMwR0F2QkI2cGttdTNJSjJoVHZaOG5ieG5sYjZmZUM4WllBZzRWU3hWV2pheEhxNG5HYUpoWlItMTR6LV85SUxyazJHQVhldWUtcFRPbkM5M2VKYUpndnV1Y2ZXbUdOdlNGOGRBOWx3cw?oc=5)
 
@@ -80,36 +120,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">対応：「十二指腸潰瘍」→ 予測適応症「十二指腸潰瘍 (duodenal ulcer) (duodenal ulcer (disease))」（L5）</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RWmVYeDhpT0g5RXk1dmZCN212dlhxbFMyamhSTHBlUkpZaEVUaEtfalA3YTlZbjNIYV9RbDFYY0Ywc2hMNks5UVVHaGdPQWJrWGJESzJoZEdlVWt1RHc?oc=5)
-
----
-
-### [女性アスリートの三主徴…エネルギー不足から無月経](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNnBfQjdYYV9YZHRyWm5JdnBSYmk1NUxIOURLRXZ2RzI5VTRaUEdZTlZmbFA0YVVwQmcxUXdxeFZBTnZ6VDJyS3RUWVRxbVB5ckJNWElBWExmaFMzM0paTjFvUmlueUFGOHhEN290X3RLeXJhTFVJYUdJTGcwZjZDdGZuVkI1YmRq?oc=5)
-
-2026-12-03 <span class="news-indication-tag">無月経</span>
-
-<span class="news-basis">対応：「無月経」→ 予測適応症「無月経 (Amenorrhea) (amenorrhea (disease))」（L5）</span>
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNnBfQjdYYV9YZHRyWm5JdnBSYmk1NUxIOURLRXZ2RzI5VTRaUEdZTlZmbFA0YVVwQmcxUXdxeFZBTnZ6VDJyS3RUWVRxbVB5ckJNWElBWExmaFMzM0paTjFvUmlueUFGOHhEN290X3RLeXJhTFVJYUdJTGcwZjZDdGZuVkI1YmRq?oc=5)
-
----
-
-### [［レスリング金メダリスト 小原日登美さん］運動性無月経（４）女性としての将来も大切に](https://news.google.com/rss/articles/CBMilgFBVV95cUxOeFBLSWNTZWdLSjd6Nk1rSFBuRXdKWlJUWFdDX2RNVDlVWG5uY1FuTWJmbnc3WmphX09kLWVQdnhjSEdvYl8zYVN0TTFhdHREZS1nOHBkTlQxOEU2ODJCcXFTczUwcTNUVXlpNzNFOHFWYU04SUx2bi1IOV9jRHZ6VDU4MFYxeU45Q1lfNjRWN1hBd0hMN3c?oc=5)
-
-2026-12-03 <span class="news-indication-tag">無月経</span>
-
-<span class="news-basis">対応：「無月経」→ 予測適応症「無月経 (Amenorrhea) (amenorrhea (disease))」（L5）</span>
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxOeFBLSWNTZWdLSjd6Nk1rSFBuRXdKWlJUWFdDX2RNVDlVWG5uY1FuTWJmbnc3WmphX09kLWVQdnhjSEdvYl8zYVN0TTFhdHREZS1nOHBkTlQxOEU2ODJCcXFTczUwcTNUVXlpNzNFOHFWYU04SUx2bi1IOV9jRHZ6VDU4MFYxeU45Q1lfNjRWN1hBd0hMN3c?oc=5)
-
----
-
-### [［レスリング金メダリスト 小原日登美さん］運動性無月経（１）過酷な減量との闘い](https://news.google.com/rss/articles/CBMilgFBVV95cUxNMzRKaWxVT0NWdkRPbEl6dlB3Q0hlLVBoWkcweTA5Rjk4VVRhNklkTDRLZXlkUWpGajdDbUdudlRTbm5ZTjlGbjBZNGhqQ3hqOERWaXIzVlpsdkFJc1Q3Z0swUWpXTnh5UVJibGlBQS1HMm1HN1Z1cjRFaHlXY21VemJjMXpYSlRiZ2pDdjVOZmt3THlBTmc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">無月経</span>
-
-<span class="news-basis">対応：「無月経」→ 予測適応症「無月経 (Amenorrhea) (amenorrhea (disease))」（L5）</span>
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxNMzRKaWxVT0NWdkRPbEl6dlB3Q0hlLVBoWkcweTA5Rjk4VVRhNklkTDRLZXlkUWpGajdDbUdudlRTbm5ZTjlGbjBZNGhqQ3hqOERWaXIzVlpsdkFJc1Q3Z0swUWpXTnh5UVJibGlBQS1HMm1HN1Z1cjRFaHlXY21VemJjMXpYSlRiZ2pDdjVOZmt3THlBTmc?oc=5)
 
 ---
 

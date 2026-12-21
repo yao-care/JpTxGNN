@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ニューロタン錠５０ｍｇ（選） に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/losartan/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # ニューロタン錠５０ｍｇ（選） 関連ニュース
@@ -88,6 +88,26 @@ last_modified_at: 2026-12-19
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [下野新聞社](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jX2o2WnBzRDRKbzhKWl9MUC1nUDczVUtZTXNnSDVEb0RvdXNtckdlU01sUkVjbkI3Zk9Yc0EwR1NrSWpTRnc5OWo0UDlLREJrcWFzakFZNEd4Q2s?oc=5)
+
+---
+
+### [［俳優 石倉三郎さん］痛風（３）人間ドックで判明、糖尿病も](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOczZJUUJhSkp6Y1JjMm1GcExMb3pfZnB3VEVJUElzdlJ0UUpZSEFtb1VEeG5YQ3BCNC1ZS2RQckpqWV9pM2tnUHZEOWRVc21GQVcwdEhEVjFETDRRZWtoWk82LTVKdmFpNUg5cExaNVUzaHFLUEx1aGN3bnVKYnhlQmVMSVczXzhU?oc=5)
+
+2026-12-16 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOczZJUUJhSkp6Y1JjMm1GcExMb3pfZnB3VEVJUElzdlJ0UUpZSEFtb1VEeG5YQ3BCNC1ZS2RQckpqWV9pM2tnUHZEOWRVc21GQVcwdEhEVjFETDRRZWtoWk82LTVKdmFpNUg5cExaNVUzaHFLUEx1aGN3bnVKYnhlQmVMSVczXzhU?oc=5)
+
+---
+
+### [睡眠障害…不眠、糖尿病などリスク増 日々の習慣、見直して改善](https://news.google.com/rss/articles/CBMitAFBVV95cUxOdTZiZ0V1UWZ1VjVMMkNmcHBjMU1aaE82anlRRDZnSzFnWWVzUGJDSjhfX0xqNXJ1TmxUR3ZlYXd4WFQwSVI0Y1VqX1dKMzdZYS1FU0poR3QwdG9od0FaZEpxZzI4Y0liX0RaODZtT19uQndkT1Y1dzlkTlV5c0RaYjZZaEdTUFV0UHNPSDhFa0ZyQm9oOTEweUYyUFlNd0pWMlk2bTJrYUU3emsxY3A1ZXYxclo?oc=5)
+
+2026-12-16 <span class="news-indication-tag">睡眠障害</span> <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMitAFBVV95cUxOdTZiZ0V1UWZ1VjVMMkNmcHBjMU1aaE82anlRRDZnSzFnWWVzUGJDSjhfX0xqNXJ1TmxUR3ZlYXd4WFQwSVI0Y1VqX1dKMzdZYS1FU0poR3QwdG9od0FaZEpxZzI4Y0liX0RaODZtT19uQndkT1Y1dzlkTlV5c0RaYjZZaEdTUFV0UHNPSDhFa0ZyQm9oOTEweUYyUFlNd0pWMlk2bTJrYUU3emsxY3A1ZXYxclo?oc=5)
 
 ---
 
@@ -518,26 +538,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [毎日新聞](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Gd2x0TmdUeTVyUktOMWd1aXF1RWE1enVOLUVBVU9obE0tc3k2TmwyQTFFV0dqTnI2aGRIdHhqWEU0N3cyaUIzWG43UHFMVjA5SjVxRlRqamZCVUF2U0ZWVmFoSFljZEo5?oc=5)
-
----
-
-### [トマトジュース、飲み過ぎると糖尿病になる？管理栄養士が解説](https://news.google.com/rss/articles/CBMicEFVX3lxTE9aS2p3clBuVGl5TllOa1lRX3hpWm02c2lNbDJHc1FzVGFMVXZTWXBHRENpTWltZ1V0S1BBeHFpSjRZMnhIdU5LYjhtZjlQcVNrRHNwVDhfNWxEdUlva010M0VJUTNyRXJoWGVNVUgyUnk?oc=5)
-
-2026-12-02 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [スポーツナビ](https://news.google.com/rss/articles/CBMicEFVX3lxTE9aS2p3clBuVGl5TllOa1lRX3hpWm02c2lNbDJHc1FzVGFMVXZTWXBHRENpTWltZ1V0S1BBeHFpSjRZMnhIdU5LYjhtZjlQcVNrRHNwVDhfNWxEdUlva010M0VJUTNyRXJoWGVNVUgyUnk?oc=5)
-
----
-
-### [「角膜潰瘍」の“4つの原因”と日常リスク！『糖尿病』やドライアイも要注意](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZYlgxOFlaTlNDWjVNVFNfaEkyRUwxZnl2Qkc4ajBCUXotSjh0ckN1dWprSWJJTzh3VDJfdzZnOFYzUmdKYlVUcURPQzNwUG5faTNjeTZkYldVUEZjeGZZ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZYlgxOFlaTlNDWjVNVFNfaEkyRUwxZnl2Qkc4ajBCUXotSjh0ckN1dWprSWJJTzh3VDJfdzZnOFYzUmdKYlVUcURPQzNwUG5faTNjeTZkYldVUEZjeGZZ?oc=5)
 
 ---
 

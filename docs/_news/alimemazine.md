@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Alimemazine に関する健康ニュース。予測適応症 3 件。"
 permalink: /news/alimemazine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Alimemazine 関連ニュース
@@ -36,6 +36,16 @@ last_modified_at: 2026-12-20
 </div>
 
 ## 関連ニュース（50 件）
+
+### [風邪への抗菌薬削減、高齢者の死亡は増えた？｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pV0hKZjBTaVRNcWtpSGNyLVExOXo0alZHbFZrREFzaWFtOVloVWFKWWY4UWRJZEVaYXk2ZnktdXg1dnhCV3g0UjV2X0QyR0tiTGNVLTJRMVZHZXo5dWlN?oc=5)
+
+2026-12-20 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pV0hKZjBTaVRNcWtpSGNyLVExOXo0alZHbFZrREFzaWFtOVloVWFKWWY4UWRJZEVaYXk2ZnktdXg1dnhCV3g0UjV2X0QyR0tiTGNVLTJRMVZHZXo5dWlN?oc=5)
+
+---
 
 ### [【競輪】斉藤楽、感冒明けの不安一掃する走り！高橋築との連係で連勝だ！～豊橋Ｆ１](https://news.google.com/rss/articles/CBMiYkFVX3lxTE95TlE0X25UTEN5YnE1cjhnOGtVQ3VjSWxwMkRjMU00YmtpQ0R0d2tvT2poZHJPWmRPbGxkMExEVmNrWmx1eGEwQTR5RzdiV0V5N0JieTRHZ09icGNtRVJEZE1n?oc=5)
 
@@ -134,6 +144,26 @@ last_modified_at: 2026-12-20
 <span class="news-basis">対応：「風邪」→ 既存の適応症</span>
 
 出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/3a967e89431e35584e2af9a09102e10c5a8840c4?source=rss)
+
+---
+
+### [アトピー性皮膚炎治療薬市場、2033年に295億米ドルへ 新規治療薬の開発が切り開く成長機会](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBjaVlXdmlRbG9QMDZyTUFLbE1MaWVwR1QyNHVuYlR0cEVIblBvNm9hUVh2RHlLZXotZEdUMmpnYk5RNVRxNjdYTUY5RHNfNlVHcm5LdA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">アトピー性皮膚炎</span>
+
+<span class="news-basis">対応：「アトピー性皮膚炎」→ 既存の適応症</span>
+
+出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBjaVlXdmlRbG9QMDZyTUFLbE1MaWVwR1QyNHVuYlR0cEVIblBvNm9hUVh2RHlLZXotZEdUMmpnYk5RNVRxNjdYTUY5RHNfNlVHcm5LdA?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBBazREdVJHdmh5SHBidmljczFnY3VDX0cyUDd2alBqMjlid0p2ZEZMc1dsa1VKVkF3akI3WnNoWTNYeVctYk1PbHVyLVc4TGJKZ0ZLOGxSVWh0QmhuemYzRk9oVQ?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMid0FVX3lxTE1fNWZ5Z21OWDlxcUlqck5NZndCYnNtc2p0Qm5yUThOZ1N3R21JTWp3R2FNTjQ4bDdVYTdCdFZzXzNCMzl6NVRscE9RUVBIdFZCMktLZ2x2VlNtMUN3b1l4d0luTkNwdHJlaTRHaXE1cmtiNE9fUEZz?oc=5)
+
+---
+
+### [アッヴィ、ウパダシチニブについて既存治療で効果不十分なアトピー性皮膚 炎に対し、2 歳以上 12 歳未満の小児の用法及び用量を追加承認申請](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5ajNkcXVkRUo5X25xbkZmMngyYVAxMEthUVdnOFBqeXIwYU13Vkxud3ZXYUkwUXBHNkR5bVgtc2xIZTJlNFR6SHRBMVpLMW1fVXVRdHFlWHdaS0lCNlM4?oc=5)
+
+2026-12-18 <span class="news-indication-tag">アトピー</span>
+
+<span class="news-basis">対応：「アトピー」→ 既存の適応症</span>
+
+出典: [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5ajNkcXVkRUo5X25xbkZmMngyYVAxMEthUVdnOFBqeXIwYU13Vkxud3ZXYUkwUXBHNkR5bVgtc2xIZTJlNFR6SHRBMVpLMW1fVXVRdHFlWHdaS0lCNlM4?oc=5) · [福井新聞社](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FWGI3YTJPdk9HbTB5UTl3d0hTZGFHR09CVUJ4NkpkZGk0QmtHY0UxME9EUENWb2tWcE5lMVQ0RXdvWnJQVElEbFZDeHRNa3U2VTA1LVVmejVCWWs3Y2c?oc=5)
 
 ---
 
@@ -267,6 +297,26 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [冬の感染症対策を動画で解説！インフルエンザ・ノロウイルスの予防法 - osaka style](https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xckFBeGtUVDkybllmVzBhMmRMM3BFVXh0anBvR1VWMzhrbkc4WER0Z3ZVd25ISDc4bXRQakliamZFdjJ1VXBQWHFyMlQyZXBPakRZcTBuZw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
+出典: [osaka style](https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xckFBeGtUVDkybllmVzBhMmRMM3BFVXh0anBvR1VWMzhrbkc4WER0Z3ZVd25ISDc4bXRQakliamZFdjJ1VXBQWHFyMlQyZXBPakRZcTBuZw?oc=5)
+
+---
+
+### [冬の感染症対策を動画で解説！インフルエンザ・ノロウイルスの予防法](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BQVVwd3JOcXB0alJ0Vy1ZaWFIQXZOX3kxUTNFU0tBU3hZY1ZTN3hVQUlDLTV5QnpFZHlHeWIzQ2FZQ3lXVDAwUm5zM2RWSlk?oc=5)
+
+2026-12-15 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
+出典: [アットプレス](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BQVVwd3JOcXB0alJ0Vy1ZaWFIQXZOX3kxUTNFU0tBU3hZY1ZTN3hVQUlDLTV5QnpFZHlHeWIzQ2FZQ3lXVDAwUm5zM2RWSlk?oc=5)
+
+---
+
 ### [おたふくかぜワクチン定期接種化へ、2027年4月開始案（リセマム）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9ncE1lblJrY1hrRHJXdkEwMUNlUE1tSXBoSUlQVEhfM0xTeEF2T2VUdXo2T1otNDVnNjYzSU1MRVJkSGVXMTNVTENNMVFmY016MUJhWnRCZWlHblBiTURNTnFsdkdmVTJFbUktbXBIUmVzOTFZNms0MjRkSGo5dWs?oc=5)
 
 2026-12-15 <span class="news-indication-tag">かぜ</span>
@@ -327,6 +377,16 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [RSウイルス「抗体製剤」来年4月にも定期接種開始へ 赤ちゃん重症化の恐れ おたふくかぜワクチンも定期接種化の方針 厚労省](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LQXV0MFoyTC1nTXZZallJV2FseDFxYjZrYTAzMjk4ZUpqQlFINEFrNkl3MDktMWFTNDBTNGtsYnU0eWs2NE9nbzNkSW9Tb0s0eTJMdlFQQ2I2UnNy?oc=5)
+
+2026-12-14 <span class="news-indication-tag">かぜ</span>
+
+<span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LQXV0MFoyTC1nTXZZallJV2FseDFxYjZrYTAzMjk4ZUpqQlFINEFrNkl3MDktMWFTNDBTNGtsYnU0eWs2NE9nbzNkSW9Tb0s0eTJMdlFQQ2I2UnNy?oc=5)
+
+---
+
 ### [おたふくかぜワクチンを定期接種に、厚労省部会が了承 空白解消へ](https://news.google.com/rss/articles/CBMibEFVX3lxTE9mLU5CQVo1dW9maXJpMUttT05GWUZJQTBkbG94SUdjOFRaYUg2by1vN2kzeVdTQ3lPVTZpX01KUVh5THdhYk5hcHE1VjJmWldDX0EzXzFuMDRwbGhGNWdfblNULVpydnB1OW5vaw?oc=5)
 
 2026-12-14 <span class="news-indication-tag">かぜ</span>
@@ -334,6 +394,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
 
 出典: [日本経済新聞](https://news.google.com/rss/articles/CBMibEFVX3lxTE9mLU5CQVo1dW9maXJpMUttT05GWUZJQTBkbG94SUdjOFRaYUg2by1vN2kzeVdTQ3lPVTZpX01KUVh5THdhYk5hcHE1VjJmWldDX0EzXzFuMDRwbGhGNWdfblNULVpydnB1OW5vaw?oc=5)
+
+---
+
+### [おたふくかぜ、定期接種へ 27年度、RS抗体薬も](https://news.google.com/rss/articles/CBMia0FVX3lxTFBNeXRTWld5Z25vZ19Db2hYMmRLV25pWTN4VGN6Qlk4em1NcFFsR2hKV3Njc1ZDSE1rYi1saHM0NnY1c2R0WkgySFRReDd0c1B0aFdIZUQta1VnVG0tS3RvTUhLM3lENEdyWVpv?oc=5)
+
+2026-12-14 <span class="news-indication-tag">かぜ</span>
+
+<span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
+
+出典: [信濃毎日新聞デジタル](https://news.google.com/rss/articles/CBMia0FVX3lxTFBNeXRTWld5Z25vZ19Db2hYMmRLV25pWTN4VGN6Qlk4em1NcFFsR2hKV3Njc1ZDSE1rYi1saHM0NnY1c2R0WkgySFRReDd0c1B0aFdIZUQta1VnVG0tS3RvTUhLM3lENEdyWVpv?oc=5)
 
 ---
 
@@ -464,76 +534,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
 
 出典: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9CbHBKbExhMjRFRTROZnhJdU5oSU01bmZqNl96R0twY0xId3RfWG1ESDh1QlJwYlJ3X3k4?oc=5)
-
----
-
-### [岡山県内7校で集団風邪 患者は計72人 (山陽新聞デジタル)](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSXRTdUVHbS1PV2Q5d2RWV1h2a1lmMDNxSFlnZHFoR2VNbGMtUlFWTEZleFBSa2k2UzIybHdMX0RYNTlmWXpMMHBSRVVLb2JjMlVQZW9RZWJOUDh3Z2M5b0hORWxJeEhVYzRDTjFHRTI3STBtNHNWU0FZUDRvWlVPYVFpaUNCRjZIQTJhSDh3?oc=5)
-
-2026-12-10 <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSXRTdUVHbS1PV2Q5d2RWV1h2a1lmMDNxSFlnZHFoR2VNbGMtUlFWTEZleFBSa2k2UzIybHdMX0RYNTlmWXpMMHBSRVVLb2JjMlVQZW9RZWJOUDh3Z2M5b0hORWxJeEhVYzRDTjFHRTI3STBtNHNWU0FZUDRvWlVPYVFpaUNCRjZIQTJhSDh3?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE14UXlvOXhwVlZ6U0NUaTVobG8wTnpSWUtRakMtUlVlQm5CTFNhUThoRmoyUUhXbVF4VFpmQlh1a1gyYUx3UHNTWGdiMHgtbG51ODAwM2trZDNHYXNPNEQ0MzJ0Ull1V080aFB5VDFLd2dNVEYxYVREdkcxMzBRZG8?oc=5)
-
----
-
-### [岡山県内７校で集団風邪 患者は計７２人](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPRFVEN04xcjF5aFFyMjhDenFqdE5ZMDR1ZkZjMjFVZV9Uc0xyanp1UHBETDNDYXlXX284RndZMFYyQXJ1TkhSUzJqcw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
-
-出典: [47NEWS](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPRFVEN04xcjF5aFFyMjhDenFqdE5ZMDR1ZkZjMjFVZV9Uc0xyanp1UHBETDNDYXlXX284RndZMFYyQXJ1TkhSUzJqcw?oc=5)
-
----
-
-### [加害生徒に別室指導せず被害者不登校 「適応障害は風邪」は謝罪 品川区立学校いじめ問題](https://news.google.com/rss/articles/CBMidkFVX3lxTE1kVEhFd0hUSDdhRWlEQS1mUmhNRXk3MWk4eFlKQXhsamg2ckwzdkprSjBmTVdVQWxRdmRWUms2YnJfM1lfWmV2NDRTY0JKZ3lNcTBqa1d5bHBFYl9DZ2hmN2hOMEFuTGlnZHRXV05LZjJUbUhiWlE?oc=5)
-
-2026-12-10 <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
-
-出典: [産経ニュース](https://news.google.com/rss/articles/CBMidkFVX3lxTE1kVEhFd0hUSDdhRWlEQS1mUmhNRXk3MWk4eFlKQXhsamg2ckwzdkprSjBmTVdVQWxRdmRWUms2YnJfM1lfWmV2NDRTY0JKZ3lNcTBqa1d5bHBFYl9DZ2hmN2hOMEFuTGlnZHRXV05LZjJUbUhiWlE?oc=5)
-
----
-
-### [大人旅を楽しむには、日頃の健康管理が大事｜風邪、インフルエンザ、50代以降は帯状疱疹にも気をつけて](https://news.google.com/rss/articles/CBMiQEFVX3lxTE80OTdxUDlnODdzbEdBSnRaS21JQnE4bFhuMmc2V1RsZ3d3bWJCVnJqaE5WRjE3N0RUOHRIdm1WSmk?oc=5)
-
-2026-12-10 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
-
-出典: [サライ.jp](https://news.google.com/rss/articles/CBMiQEFVX3lxTE80OTdxUDlnODdzbEdBSnRaS21JQnE4bFhuMmc2V1RsZ3d3bWJCVnJqaE5WRjE3N0RUOHRIdm1WSmk?oc=5)
-
----
-
-### [大正製薬が「かぜの初期症状とその対応」について調査、かぜの初期症状を「様子見」した人の約半数が困った経験あり](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kYWNGXzF4cEEtbW5CYXVFZzhhbklrMFhWeDRwR2djR19WU3loVXpNZmg2S3M1a3Q2RzZOM09nQmRHLTJGLS1WZnpLRjNROFFTLUlaWlVQODBJQ3l5cXBz?oc=5)
-
-2026-12-10 <span class="news-indication-tag">かぜ</span>
-
-<span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kYWNGXzF4cEEtbW5CYXVFZzhhbklrMFhWeDRwR2djR19WU3loVXpNZmg2S3M1a3Q2RzZOM09nQmRHLTJGLS1WZnpLRjNROFFTLUlaWlVQODBJQ3l5cXBz?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5kZGdMVWM1THdmV1B1ckdCdTBuUl8zZ1FiSFdHejZEb19GZHpQc0ZIb0RnbEp3YW1rWFFsc0gwUFJkNmM5bHNuTmhPemc4VTJ1T2I3OWI3bEtuY2VCT3poVDl6ckZmMi1OSVl2cDN6YkxUUW41MGU0Uzlmc24?oc=5)
-
----
-
-### [【風邪シーズンの小ワザ】「箱、もう捨てていいかも！」「え、かわいい！」巾着袋1つでティッシュをかわいく持ち運びもラクに。「車やベビーカーに便利」「生活感が消えた！」の声 (レタスクラブ)](https://news.google.com/rss/articles/CBMijgFBVV95cUxQTWhRV2s2ZDktZmFtYUJTQVBUTEN6aE9zdENOT2JOLWw5V1ZNVTU2dVRoWkpSQkJQejNJTGhJaFNwWGx2bW0yenlMcU5mMkd4Z0EzWF9VWmdHOFJySnFNVjNkekFuYlFzeV83UVMtSVVFVVBNcTF1c2VTRHdaUkNaNWF3a3M1bkNrYW1aVDFB?oc=5)
-
-2026-12-10 <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxQTWhRV2s2ZDktZmFtYUJTQVBUTEN6aE9zdENOT2JOLWw5V1ZNVTU2dVRoWkpSQkJQejNJTGhJaFNwWGx2bW0yenlMcU5mMkd4Z0EzWF9VWmdHOFJySnFNVjNkekFuYlFzeV83UVMtSVVFVVBNcTF1c2VTRHdaUkNaNWF3a3M1bkNrYW1aVDFB?oc=5)
-
----
-
-### [金沢・城南中で集団風邪 1年生11人 学級閉鎖 (北國新聞社)](https://news.google.com/rss/articles/CBMijgFBVV95cUxNQlJ0WFhNbHJqRnN1c21ZQlZSU3dSc0tjZ1NWcmZzaGNPamZISG5NbXl3WjFuY05xcVVvRXJOd1FBR3h3cWZIV1FWNS1SaXdTRWQ4RjQyZG44RG8zMEZhMXNjQWw4MGhXZnJOcnFYNmlfRHYyRFlUcUJONGZHdVVjYU11SGFzLU5Nc2lGRU5R?oc=5)
-
-2026-12-10 <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNQlJ0WFhNbHJqRnN1c21ZQlZSU3dSc0tjZ1NWcmZzaGNPamZISG5NbXl3WjFuY05xcVVvRXJOd1FBR3h3cWZIV1FWNS1SaXdTRWQ4RjQyZG44RG8zMEZhMXNjQWw4MGhXZnJOcnFYNmlfRHYyRFlUcUJONGZHdVVjYU11SGFzLU5Nc2lGRU5R?oc=5)
 
 ---
 

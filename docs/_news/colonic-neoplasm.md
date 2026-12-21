@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "大腸がん (colonic neoplasm) 関連ニュース"
+title: "直腸がん (colonic neoplasm) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "大腸がん (colonic neoplasm) に関する健康ニュース。ニュース 50 件、関連医薬品 2 件。"
+description: "直腸がん (colonic neoplasm) に関する健康ニュース。ニュース 50 件、関連医薬品 2 件。"
 permalink: /news/colonic-neoplasm/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
-# 大腸がん (colonic neoplasm) 関連ニュース
+# 直腸がん (colonic neoplasm) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="大腸がん (colonic neoplasm) に関するニュースは？">
-<strong>大腸がん (colonic neoplasm)</strong> には現在 <strong>50 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<p class="key-answer" data-question="直腸がん (colonic neoplasm) に関するニュースは？">
+<strong>直腸がん (colonic neoplasm)</strong> には現在 <strong>50 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「大腸がん」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「直腸がん」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -32,6 +32,54 @@ last_modified_at: 2026-12-19
 </div>
 
 ## 関連ニュース（50 件）
+
+### [女優・中村ゆりさんが死去 ４４歳 直腸がん 所属事務所が発表【全文あり】 (スポーツ報知)](https://news.google.com/rss/articles/CBMijgFBVV95cUxQRjdvaEJUaWVBWkt6U0F6RnZRS3hVQmViQ2UxckRXNERxNlJkdVhtWjNhNXpFRkFrc3FMbzRfVF9OblcyWThhYklqY2pFMGpYT2VOeUlSUkJfX1RfZ1MyYXpfVHBoWUFjRzVnM3ZPTXlzcTdWUVo0bFRMSjdORzZlSlFOS3hUOFZseE91cFJ3?oc=5)
+
+2026-12-21
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxQRjdvaEJUaWVBWkt6U0F6RnZRS3hVQmViQ2UxckRXNERxNlJkdVhtWjNhNXpFRkFrc3FMbzRfVF9OblcyWThhYklqY2pFMGpYT2VOeUlSUkJfX1RfZ1MyYXpfVHBoWUFjRzVnM3ZPTXlzcTdWUVo0bFRMSjdORzZlSlFOS3hUOFZseE91cFJ3?oc=5)
+
+---
+
+### [92歳の女性は、直腸がんの手術後、順調に回復している。](https://news.google.com/rss/articles/CBMijwFBVV95cUxPVE5ILVlRSWlXLVduVlpiZUtscFZoMnlaN0h6aWdPSUk2M3ctbVp3NktjRkkzd3d3YjZqd2xlbmFxVGJTYXg0c0VYbFNhZVU2Z1dWSXZ5Rmx5RHpxYVB4Y1Eza3pzbkYwWUVNY2Y0SW5TX29FODYwSFdzenNncjNQVTM0d1ZpeFEtdTd4T01BNA?oc=5)
+
+2026-12-21
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxPVE5ILVlRSWlXLVduVlpiZUtscFZoMnlaN0h6aWdPSUk2M3ctbVp3NktjRkkzd3d3YjZqd2xlbmFxVGJTYXg0c0VYbFNhZVU2Z1dWSXZ5Rmx5RHpxYVB4Y1Eza3pzbkYwWUVNY2Y0SW5TX29FODYwSFdzenNncjNQVTM0d1ZpeFEtdTd4T01BNA?oc=5)
+
+---
+
+### [大腸がん検診の追加実施のお知らせ【100名限定】](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0TnBreE5uRS1vNmlJZTNxUG5weE5FVW82a1p5YkRtekNHbWdVNVowMWVYdS1PcmJkR0pYZHVWSktvS0RObGQzcW9nellMYlhSM2g3elRhcHlBOUN2Wm81dlJR?oc=5)
+
+2026-12-21
+
+出典: [石垣市](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0TnBreE5uRS1vNmlJZTNxUG5weE5FVW82a1p5YkRtekNHbWdVNVowMWVYdS1PcmJkR0pYZHVWSktvS0RObGQzcW9nellMYlhSM2g3elRhcHlBOUN2Wm81dlJR?oc=5)
+
+---
+
+### [中村ゆりさん、直腸がんのため死去 44歳 所属事務所が発表 腸閉塞…今年8月に「余命わずかと告知」](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5lMjBxc1hnSXRJVHM5Z1I0SS1qUkJLbWI3ZHlOZmk1cGtJMnR6Si00M3BEVmRXWVBTN2s0djhvbTItUUtLZjVZcWhTNXEyOXh3WUN4M0ZlUEsxSHhIT1E?oc=5)
+
+2026-12-20
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5lMjBxc1hnSXRJVHM5Z1I0SS1qUkJLbWI3ZHlOZmk1cGtJMnR6Si00M3BEVmRXWVBTN2s0djhvbTItUUtLZjVZcWhTNXEyOXh3WUN4M0ZlUEsxSHhIT1E?oc=5)
+
+---
+
+### [「初めて見たかも」財津和夫、大腸がん公表から9年〝78歳の激レア姿〟に「確か結構背は高いんだよね」「超超素敵!!」の声](https://news.google.com/rss/articles/CBMijgFBVV95cUxQdDRXdlB1R2FjUW5UcnRtLUwyeVZZNDFIa1d0aG1jTDdvTU05a1NEMks4RXdkWlI0N1B3d3VrU0RsS3hDMEZEWnF3SmgwMlVaYWVBZVJybkNCVjhBMDBlTVlsbHR0SzdJTkw4Z29ZTDBleEZyalVIVEpUczd0ekRHc2g1MzNXbjZuYTc0SWl3?oc=5)
+
+2026-12-20
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxQdDRXdlB1R2FjUW5UcnRtLUwyeVZZNDFIa1d0aG1jTDdvTU05a1NEMks4RXdkWlI0N1B3d3VrU0RsS3hDMEZEWnF3SmgwMlVaYWVBZVJybkNCVjhBMDBlTVlsbHR0SzdJTkw4Z29ZTDBleEZyalVIVEpUczd0ekRHc2g1MzNXbjZuYTc0SWl3?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOWXNNcWlMWGtmN0FrbHNYNkF0TDlPeDR5LVdLWEZETzJSM0VLMWhCV3RxVnBLdFJuT2F1VWpPNXdCaGtLUkhhSHFZWXR3a3Z2SnhxZ2RMdmQxTVk5YW1nYjlWN0E1cmxMWHQ3SnpneHlBQU5MZlJwTTVGUHlKTHBGbUVaWGVWcGE1SjhkZ0xB?oc=5)
+
+---
+
+### [落語家・立川談四楼、脳梗塞と大腸がんで療養中 今後についても言及](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtT2FVWlh0RjViYXFCRTdvOEo4b0IwZXY0NVBvc3dmTkxjLXpJYlREQk5wbE9QT0dWdjBqTXhDSlpHWGhuU25vMkdzVFJGMFUtNnFNeklIR1daMVQwUFE?oc=5)
+
+2026-12-19
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtT2FVWlh0RjViYXFCRTdvOEo4b0IwZXY0NVBvc3dmTkxjLXpJYlREQk5wbE9QT0dWdjBqTXhDSlpHWGhuU25vMkdzVFJGMFUtNnFNeklIR1daMVQwUFE?oc=5)
+
+---
 
 ### [新しい血液検査により、大腸がん症例の89％を検出できる。](https://news.google.com/rss/articles/CBMinAFBVV95cUxQcWNLQUdQZndNeEJuV3dNRW50SUFCR0dhaEU5MVBzM0w2bkNXc2dtTmZiZFduV2tISzVZdXRmakhPeVoyT3lqd0ltRk5vcF9QdFR0SlotYk10Q05adG1DYlJhbUNZSml2WEVTdUpsdkNieFdTbVhITVQxZHRFR3hjMl9mUlZUSFhfXzkzNGs5WE11bWJXY0VYUC04Yl8?oc=5)
 
@@ -81,14 +129,6 @@ last_modified_at: 2026-12-19
 
 ---
 
-### [落語家・立川談四楼、脳梗塞と大腸がんで療養中 今後についても言及](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtT2FVWlh0RjViYXFCRTdvOEo4b0IwZXY0NVBvc3dmTkxjLXpJYlREQk5wbE9QT0dWdjBqTXhDSlpHWGhuU25vMkdzVFJGMFUtNnFNeklIR1daMVQwUFE?oc=5)
-
-2026-12-18
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtT2FVWlh0RjViYXFCRTdvOEo4b0IwZXY0NVBvc3dmTkxjLXpJYlREQk5wbE9QT0dWdjBqTXhDSlpHWGhuU25vMkdzVFJGMFUtNnFNeklIR1daMVQwUFE?oc=5)
-
----
-
 ### [立川志らく、脳梗塞と大腸がん療養の立川談四楼にエール “政治思想”真逆も「互いに尊重し合っている」](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBFMVpZaG9nNlVEeTdVay1Vd09lbXMtN2V1SjJ2Tll5V1NVeUx0bzlKMklDaEN5RmJvT2dZalJJZDJfYkZUdmFQNzNTZXJzMTVpeWNHdk9xY3g2MUUwdEN4cWEzVQ?oc=5)
 
 2026-12-18
@@ -118,6 +158,14 @@ last_modified_at: 2026-12-19
 2026-12-17
 
 出典: [読売新聞](https://news.google.com/rss/articles/CBMiggFBVV95cUxNem1RXzBPRGpDU2YxYUI0SDBRcXdDNTV2UzVvaXFlUVdjUHZHWFVuVHdVRzVad1VHSUdwUmVQNUo4OVBpMVFxQk03MDRCQ1JSMTZXSFVqWG9STzRvTnFFLXhQNnY3SjAzVmNHbi0yNEpLWkk2SXhwZ2RHa01PMnNOMGFn?oc=5)
+
+---
+
+### [歩りえこ、直腸がん手術を乗り越えてグラビア がんサバイバーとして3児の育児もまい進中「多くの人に知ってもらいたい」](https://news.google.com/rss/articles/CBMib0FVX3lxTE5CTHBMS1R5cUtyTERjc0tWN2UxM3VubjhOU3VBekpRcTdEa2h1SXdxc1lPUE84RkNWM0JTQzFxTl9nbFdpa3hTbGZFZ2NuZ0VwV1g2S0d5QXo0MUVpZTdNbkkyYXhUN3FrVzhaUzl3VQ?oc=5)
+
+2026-12-17
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTE5CTHBMS1R5cUtyTERjc0tWN2UxM3VubjhOU3VBekpRcTdEa2h1SXdxc1lPUE84RkNWM0JTQzFxTl9nbFdpa3hTbGZFZ2NuZ0VwV1g2S0d5QXo0MUVpZTdNbkkyYXhUN3FrVzhaUzl3VQ?oc=5)
 
 ---
 
@@ -158,6 +206,22 @@ last_modified_at: 2026-12-19
 2026-12-16
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNZHlmbXVuRWd0dzl0RUhHTU1tb0lnUDRqZmVNTEFObjJoSnhBelVBUFNFVXlkVVdXZjBkaHItTFlJWGZpa2NhczhLaVhoY1NXbGlLZTl0aXBfYUtIcG5ReTNRVEp0VkFpNkd5RGJTVTk3d1V2TEltLVlmcWVYVTZwQUc4RzUzVnh0RDljMU5n?oc=5) · [デイリースポーツ](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LRnZrbS1DX1RlSFJwdkJYRjVaNEtKYnRjRlNmNERsU3o3M2NCSkJfcjFDdXFJNVItMVBPRjNSVndwVEJ2SnNJM1kySzNaWEtqemJ3Nmw5MGV5WVFYRFJYQ180SUpiX2c?oc=5)
+
+---
+
+### [粉末状癒着防止材で直腸がん術後癒着が半減 国内ＲＣＴ・主成分はコンドロイチン硫酸架橋体](https://news.google.com/rss/articles/CBMijwFBVV95cUxNZy1OX3JIc2x4QnVqRXlTcGpxZS0zOFpqUmhFdXZ3Rnp4eXVrYktLSS1pcU1xQ1YzaE53c25rM3dFdDdYQ2UzTm12ZG9rRXFoUFVGQkEzZWIzSU1xcTMwX1pZWEtCRDFCZnJ2RVVjWm9wa1BoMHcybm1RV2lGUkhYejluREFDaVZGdVNiRTMxQQ?oc=5)
+
+2026-12-16
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxNZy1OX3JIc2x4QnVqRXlTcGpxZS0zOFpqUmhFdXZ3Rnp4eXVrYktLSS1pcU1xQ1YzaE53c25rM3dFdDdYQ2UzTm12ZG9rRXFoUFVGQkEzZWIzSU1xcTMwX1pZWEtCRDFCZnJ2RVVjWm9wa1BoMHcybm1RV2lGUkhYejluREFDaVZGdVNiRTMxQQ?oc=5)
+
+---
+
+### [俳優・入川保則さん（１）沖縄巡業中、直腸がん見つかる](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTUt4RTJvRU1VeTNkelM1UnZneGVIVVhtRWpLQ0M1TFBCNm5KVkRXQW5qLW9IYnZhRXNoa2Vkblh5U0FMYllSd2hiQ0NnMnhtdlNka3ZmY1lIa0lmUGpINGlRRl9PVC1zal9CcElBdWs5MWFoUWtiTzZnUW1HalZtME5tLUQ3Wk8t?oc=5)
+
+2026-12-16
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTUt4RTJvRU1VeTNkelM1UnZneGVIVVhtRWpLQ0M1TFBCNm5KVkRXQW5qLW9IYnZhRXNoa2Vkblh5U0FMYllSd2hiQ0NnMnhtdlNka3ZmY1lIa0lmUGpINGlRRl9PVC1zal9CcElBdWs5MWFoUWtiTzZnUW1HalZtME5tLUQ3Wk8t?oc=5)
 
 ---
 
@@ -366,70 +430,6 @@ last_modified_at: 2026-12-19
 2026-12-07
 
 出典: [下野新聞社](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKX3VEYnFEdnZIWjA5cm5od1lnRmd1bUtkVEYtQ3hpNkgyY0hJRVpkbkxub1A4b290N1JWYm9LQXl5MlhpaTBPNUl5ZFlGcFMwdFRwM3NNMnUzdjg?oc=5)
-
----
-
-### [栄研化学[4549]：その一歩が、いのちと毎日を守る。大腸がん検診の大切さを発信「日経ウーマン」2027 年1月号のイベントレポートとタイアップ記事掲載のお知らせ 2026年12月7日(適時開示) ：日経会社情報DIGITAL](https://news.google.com/rss/articles/CBMiakFVX3lxTE0zNUFHakoyakR0bHczTTdFZFV1ZDQtR2dQXzlYUXBDRm9nQ0hEakFJOXZXQkZZMFppdC1hUVJ6bTJ0ZUE1eW9aWnBlZXBKTmhGTkM5Z0NLRWtyZmI1aWZwbUZHOF9aUVBKRWc?oc=5)
-
-2026-12-07
-
-出典: [日本経済新聞](https://news.google.com/rss/articles/CBMiakFVX3lxTE0zNUFHakoyakR0bHczTTdFZFV1ZDQtR2dQXzlYUXBDRm9nQ0hEakFJOXZXQkZZMFppdC1hUVJ6bTJ0ZUE1eW9aWnBlZXBKTmhGTkM5Z0NLRWtyZmI1aWZwbUZHOF9aUVBKRWc?oc=5)
-
----
-
-### [大腸がんと闘いながら全国巡業 プロレス界の名物リングアナ「前向きに生きる姿」を発信](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pZjl1cUNiYW5pRWtIQy1KTlI1clBSY0F1Wld4MEoyamUwRzdWc1g2b2NtUVZpMFFYRU1aOW1rQW15YVNtdlVYYlpSZ2VhbnBYVXc2WWxBV2RWMTQ?oc=5)
-
-2026-12-07
-
-出典: [下野新聞社](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pZjl1cUNiYW5pRWtIQy1KTlI1clBSY0F1Wld4MEoyamUwRzdWc1g2b2NtUVZpMFFYRU1aOW1rQW15YVNtdlVYYlpSZ2VhbnBYVXc2WWxBV2RWMTQ?oc=5) · [47NEWS](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9nUktVaUw2SEg2UGNGU2ZBbTc4TVFiV3htWGo3TW5tdENHVDBfNV9INU5qUDNjZ2RsWWFiWnIyTTB1WVBOWnUxLXZwSQ?oc=5)
-
----
-
-### [大腸がん遠隔転移の術前後血液検査、再発リスク約13倍の患者群を特定－国がん](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSTY5T2o0UjNZRUx2ajRvTHphTTRsY0hUekN5ZVVVUnJxNjZzV05FUXlVUEVlT0xSYWV3UlVna1lKYllzdVExOUFyUm1ZdUZxYmZwdFVTVXhSWFVWeThTaFZXS0lyYVlFX28wSnFKTWk5WmxBYnFZLW9ya1BjTWU2SEdFVW96TmtpcGV3?oc=5)
-
-2026-12-07
-
-出典: [QLifePro](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSTY5T2o0UjNZRUx2ajRvTHphTTRsY0hUekN5ZVVVUnJxNjZzV05FUXlVUEVlT0xSYWV3UlVna1lKYllzdVExOUFyUm1ZdUZxYmZwdFVTVXhSWFVWeThTaFZXS0lyYVlFX28wSnFKTWk5WmxBYnFZLW9ya1BjTWU2SEdFVW96TmtpcGV3?oc=5)
-
----
-
-### [【健康診断】「便潜血が陰性」でも大腸がんに？ 予防に役立つ食生活＆大腸カメラを受けるべき目安 医師に聞く](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CTlFWVS1Gdm5jMzYzOGN1VXRLakF0dUFub3Q3UTBfWDc2Q3l4Qm5KQUVBWi05R1JUWG9MajhENjB6bU5KYnJQY0tVU1VQX3BocFcxVnhOcU9yaV9hdXZXZDlHbw?oc=5)
-
-2026-12-06
-
-出典: [Infoseek](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CTlFWVS1Gdm5jMzYzOGN1VXRLakF0dUFub3Q3UTBfWDc2Q3l4Qm5KQUVBWi05R1JUWG9MajhENjB6bU5KYnJQY0tVU1VQX3BocFcxVnhOcU9yaV9hdXZXZDlHbw?oc=5)
-
----
-
-### [【健康診断】「便潜血が陰性」でも大腸がんに？ 予防に役立つ食生活＆大腸カメラを受けるべき目安 医師に聞く](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lNWlrcDBjNXdEMWdqQUpvNC1lcjFZT1k1TWV2YXJtYUhaX0V6amZMd29pcjJiTVNXVFE0Z2dXbHYyNEZiY1QtWmtheU5SVnB6MnJGVWNlTDE4YktWVEhB?oc=5)
-
-2026-12-06
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lNWlrcDBjNXdEMWdqQUpvNC1lcjFZT1k1TWV2YXJtYUhaX0V6amZMd29pcjJiTVNXVFE0Z2dXbHYyNEZiY1QtWmtheU5SVnB6MnJGVWNlTDE4YktWVEhB?oc=5) · [オトナンサー](https://news.google.com/rss/articles/CBMiSkFVX3lxTE11bEhIZXoxVk81N093My1SUkFJVnFmY25oQ1lPVFFpbmhRaFJqcFlLS0J0RC1QdGJKMU5VTWx3QWg3NUJ1dHl3NFh3?oc=5)
-
----
-
-### [ダウンタウン松本人志、大腸がん手術から復帰 「笑いの審判」はなぜ有料配信を選んだのか - Martin Cid Magazine](https://news.google.com/rss/articles/CBMiuAJBVV95cUxQbURDYWdUYm52TFZ2b3QwQ2NHbXRtVWZBNTlDZ0JZRUV5UlpsSm0zQWpyLThWUG1CbXZuSDJ3ZTlPUGNYX05KLTFiYzZSZkU4eC1NRHBKUS1hd1ZLTkQzaC1hdWtPUktkN0N4eDh6RUh0Rnh4YTBKODd1dW5wQkNZeEVQMVQxX2JFaFdRLXdkeDVXTGVVdjdGcjZ2NWZlc1pZZzZkVmdka2VfX2tYUkhjb0QweUdaQVhWSWIyRk9kaFp0M1l3UHA5dnVVMVE0SjJKUVJfTWU3MjNYYUdRUzJvX2JCRmNWQkQxMUVLcGZXZl9rZHNtclNNb0FtVlcyRU44azZVX2p3dVNJX3ZSZFlyYl9nZjc5WUVndmNrLU91MlFzQWs3U3pOdDJ6SlRMZ0VNa29mNzJDbC0?oc=5)
-
-2026-12-06
-
-出典: [Martin Cid Magazine](https://news.google.com/rss/articles/CBMiuAJBVV95cUxQbURDYWdUYm52TFZ2b3QwQ2NHbXRtVWZBNTlDZ0JZRUV5UlpsSm0zQWpyLThWUG1CbXZuSDJ3ZTlPUGNYX05KLTFiYzZSZkU4eC1NRHBKUS1hd1ZLTkQzaC1hdWtPUktkN0N4eDh6RUh0Rnh4YTBKODd1dW5wQkNZeEVQMVQxX2JFaFdRLXdkeDVXTGVVdjdGcjZ2NWZlc1pZZzZkVmdka2VfX2tYUkhjb0QweUdaQVhWSWIyRk9kaFp0M1l3UHA5dnVVMVE0SjJKUVJfTWU3MjNYYUdRUzJvX2JCRmNWQkQxMUVLcGZXZl9rZHNtclNNb0FtVlcyRU44azZVX2p3dVNJX3ZSZFlyYl9nZjc5WUVndmNrLU91MlFzQWs3U3pOdDJ6SlRMZ0VNa29mNzJDbC0?oc=5)
-
----
-
-### [中村ゆりさん死因の直腸がん、芸能界にも罹患者 年間1万6000人が死去](https://news.google.com/rss/articles/CBMizgFBVV95cUxNRWF5NXNtd3c2ajRIa3dQU0FxZmxLQkYxbGhVS3F2UWpRUXFWV1hiT2pTV1llc0xla1BEa21UU0NSd25yRzExajJockZLdng4X1RfUmVZTWZPd25RVHVVLXhNT2MwbkE2S29KV2o4QmtveHlTbUc3RHJsa1V6a0w0Tmt3NW5DNnJIZEJ0XzlGQ3dyUGN3UU1mVmw4ei1SWThwXzdzVkF2SV9DZmRXMXh6Nzg5eTN5LW9EdDk4YkJrWDViYVNaOUpZMkkzQjR5QQ?oc=5)
-
-2026-12-06
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMizgFBVV95cUxNRWF5NXNtd3c2ajRIa3dQU0FxZmxLQkYxbGhVS3F2UWpRUXFWV1hiT2pTV1llc0xla1BEa21UU0NSd25yRzExajJockZLdng4X1RfUmVZTWZPd25RVHVVLXhNT2MwbkE2S29KV2o4QmtveHlTbUc3RHJsa1V6a0w0Tmt3NW5DNnJIZEJ0XzlGQ3dyUGN3UU1mVmw4ei1SWThwXzdzVkF2SV9DZmRXMXh6Nzg5eTN5LW9EdDk4YkJrWDViYVNaOUpZMkkzQjR5QQ?oc=5)
-
----
-
-### [BRAHMAN・TOSHI-LOW、S状結腸がんを公表 近日中に切除手術 一定期間療養](https://news.google.com/rss/articles/CBMihgFBVV95cUxQeEt4SW9HR2hkd2hTTE0ySW5TUHRWdXdtUGsyck14clB3ZjlQMGVBcmhTV3JmQzRoMEw0NFlPN09rcHlZTkoxcFJmN2s3azB3WXRWZWV3N0pURlhjSC1xRnZIY1hpMTBuamsxcVBwRTdCNFJoMm1LVnJBdlBBNzhBRGVMTGZoUQ?oc=5)
-
-2026-12-06
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMihgFBVV95cUxQeEt4SW9HR2hkd2hTTE0ySW5TUHRWdXdtUGsyck14clB3ZjlQMGVBcmhTV3JmQzRoMEw0NFlPN09rcHlZTkoxcFJmN2s3azB3WXRWZWV3N0pURlhjSC1xRnZIY1hpMTBuamsxcVBwRTdCNFJoMm1LVnJBdlBBNzhBRGVMTGZoUQ?oc=5)
 
 ---
 

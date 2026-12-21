@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "認知症 (dementia) に関する健康ニュース。ニュース 50 件、関連医薬品 1 件。"
 permalink: /news/dementia/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # 認知症 (dementia) 関連ニュース
@@ -31,6 +31,30 @@ last_modified_at: 2026-12-19
 </div>
 
 ## 関連ニュース（50 件）
+
+### [嗅覚中枢の血流を促す神経の働きを解明、「認知症の早期発見や予防に適した嗅覚刺激法」の開発・確立に期待—都健康長寿医療センター研究所 | GemMed | データが拓く新時代医療](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9uMkl5elVjMXZkWEJLZ3AwejBZZ193Rnk1UTc1Rkg4d3AyQzdJaXhsaTg3OXh6Vm84ZzhncWNfTUh1Y21wcGpNQw?oc=5)
+
+2026-12-21
+
+出典: [GemMed](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9uMkl5elVjMXZkWEJLZ3AwejBZZ193Rnk1UTc1Rkg4d3AyQzdJaXhsaTg3OXh6Vm84ZzhncWNfTUh1Y21wcGpNQw?oc=5)
+
+---
+
+### [歩くことが記憶力にもいい科学的な証拠、脳の好ましい変化とは](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9La2JQUXFMa3pMM2dTVVNWZmJkZ25ySjV1amQ0T1MxQnV2S1hsMHl3QU5raVdYaTd3RFV6T1RyMW8wbi1wQl9BZVNTWno1dkVQVm9QdnVHeVZ4bGU0NVl3dmdsWQ?oc=5)
+
+2026-12-20
+
+出典: [ナショナルジオグラフィック日本版](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9La2JQUXFMa3pMM2dTVVNWZmJkZ25ySjV1amQ0T1MxQnV2S1hsMHl3QU5raVdYaTd3RFV6T1RyMW8wbi1wQl9BZVNTWno1dkVQVm9QdnVHeVZ4bGU0NVl3dmdsWQ?oc=5)
+
+---
+
+### [歩くことが記憶力にもいい科学的な証拠、脳の好ましい変化とは](https://news.google.com/rss/articles/CBMicEFVX3lxTE54ZTRZMk5fWkg4c21hMUtQYmx0c0FlSDdJUmhRS1Y0cUw4V1daMXZPd2V4T25EczNrMnEwN0R3RjNhb3oydzJ6RXJxM2FwTGQzVEM2bElLYk5XLTRfU3I2NmRjVDVhTEItNGVDZ1kxV0s?oc=5)
+
+2026-12-20
+
+出典: [ナショナルジオグラフィック日本版](https://news.google.com/rss/articles/CBMicEFVX3lxTE54ZTRZMk5fWkg4c21hMUtQYmx0c0FlSDdJUmhRS1Y0cUw4V1daMXZPd2V4T25EczNrMnEwN0R3RjNhb3oydzJ6RXJxM2FwTGQzVEM2bElLYk5XLTRfU3I2NmRjVDVhTEItNGVDZ1kxV0s?oc=5)
+
+---
 
 ### [グループホームか特養か？気になる介護施設の入居費用は月額いくらか。義父母ともに入居して約1年(婦人公論.jp)](https://news.yahoo.co.jp/articles/cb3180ba26196806b18970ecf3bf79a59fba9305?source=rss)
 
@@ -405,30 +429,6 @@ last_modified_at: 2026-12-19
 2026-12-01
 
 出典: [47NEWS](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1qQW1GcksyVmxvNzJkTzFWdmhmS2VFM0VacDNBRzhXZmNJUXdpUzhKbHNkNlhBRFZWWTY5NElWNXppbW5rLUNCRzJKZw?oc=5)
-
----
-
-### [認知症など認知障害を患っている65歳以上の高齢者10人のうち3人が記憶力と認知機能に否定的な影響を及ぼしかねない薬物を服用しているという研究結果が出た。 一部の睡眠薬と抗不安薬は、高齢者の脳機能を低下..](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QV1JuMUVOc1ZldVl0RFliR3o3S0FCMGFBTkRRVkxPRWVVdXZwaVVBUmh2Y3Q4UlhGWXIzV1BUVlFPMzNwcVFaaktFMA?oc=5)
-
-2026-11-28
-
-出典: [매일경제](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QV1JuMUVOc1ZldVl0RFliR3o3S0FCMGFBTkRRVkxPRWVVdXZwaVVBUmh2Y3Q4UlhGWXIzV1BUVlFPMzNwcVFaaktFMA?oc=5)
-
----
-
-### [【最新研究】糖尿病の人が血圧を厳しく下げても「認知症」は減らず “脳の小さな傷み”と高血圧のリスクを医師が解説](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4weFRBX3NSUXpqTU5iX1owc0lmd2VEVVhLQlg0Sk9CaE5WMTNPOFZOSm9EWWNMWk94U3pETXZxY2hscUthY3ZRRTJLZ2dJT3Y5Mm9pS2tlVkFKczVWNDZj?oc=5)
-
-2026-11-28
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4weFRBX3NSUXpqTU5iX1owc0lmd2VEVVhLQlg0Sk9CaE5WMTNPOFZOSm9EWWNMWk94U3pETXZxY2hscUthY3ZRRTJLZ2dJT3Y5Mm9pS2tlVkFKczVWNDZj?oc=5)
-
----
-
-### [睡眠不足で脳に老廃物が蓄積…将来の認知症リスクも高まる！（NewsPicks ＋ｄ）](https://news.google.com/rss/articles/CBMif0FVX3lxTE0zQ0JGUUIyM3RWNXpHMURZQmRpYkZuTzhwZ0p4UE9tNWhUbHk1ckN6TnlhRlhkUGt5ejBlM2N0cF9fM1JYa2htcUtIRU5QR2daYjhiRFRjVDJqZVdDdHBoTkhrMWxoS1BVVDNhaXRJektoTTlFLXZLZUZRWXRMZEU?oc=5)
-
-2026-11-28
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE0zQ0JGUUIyM3RWNXpHMURZQmRpYkZuTzhwZ0p4UE9tNWhUbHk1ckN6TnlhRlhkUGt5ejBlM2N0cF9fM1JYa2htcUtIRU5QR2daYjhiRFRjVDJqZVdDdHBoTkhrMWxoS1BVVDNhaXRJektoTTlFLXZLZUZRWXRMZEU?oc=5)
 
 ---
 

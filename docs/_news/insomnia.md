@@ -3,9 +3,9 @@ layout: default
 title: "不眠症 (insomnia) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "不眠症 (insomnia) に関する健康ニュース。ニュース 28 件、関連医薬品 10 件。"
+description: "不眠症 (insomnia) に関する健康ニュース。ニュース 31 件、関連医薬品 10 件。"
 permalink: /news/insomnia/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-21
 ---
 
 # 不眠症 (insomnia) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="不眠症 (insomnia) に関するニュースは？">
-<strong>不眠症 (insomnia)</strong> には現在 <strong>28 件</strong>の関連ニュースと 10 件の関連医薬品があります。
+<strong>不眠症 (insomnia)</strong> には現在 <strong>31 件</strong>の関連ニュースと 10 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -46,7 +46,7 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## 関連ニュース（28 件）
+## 関連ニュース（31 件）
 
 ### [「不眠症」の薬レンボレキサント、レビュー投稿者の約7割が副作用を報告　“服用者の7割”ではない理由を医師が解説(メディカルドック)](https://news.yahoo.co.jp/articles/931ef6aaecd30e09274240fa74b01a375ae5ab76?source=rss)
 
@@ -56,11 +56,27 @@ last_modified_at: 2026-12-17
 
 ---
 
+### [《3人に2人が睡眠障害》原因は？受診の目安は？ 女性医学の専門家が解説《ホルモンを使った最新治療も》](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSXU2U0dFOUh0cExhTUV3SmVWcEJjOExiTG53WGFITkg4Mm1kS3BWaWFYRDY2ck5FRVFqSEV2b1U5T01zd200TzNjNFlPTVdUek1TUjh1dGg5czlWZ1dLa19heWZVbFUwREp2elhBcGUwZHRJVjRaQlNSU3drZkVIUzF6QTQySjlwVE1hUXFOcGZNYTNnWUJsVE9oZjcwakRwLXRhLXFWeHhXcEVqWndFalJxdG5JdkN0U1cxRkZ6Q3BNQQ?oc=5)
+
+2026-12-17
+
+出典: [文春オンライン](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSXU2U0dFOUh0cExhTUV3SmVWcEJjOExiTG53WGFITkg4Mm1kS3BWaWFYRDY2ck5FRVFqSEV2b1U5T01zd200TzNjNFlPTVdUek1TUjh1dGg5czlWZ1dLa19heWZVbFUwREp2elhBcGUwZHRJVjRaQlNSU3drZkVIUzF6QTQySjlwVE1hUXFOcGZNYTNnWUJsVE9oZjcwakRwLXRhLXFWeHhXcEVqWndFalJxdG5JdkN0U1cxRkZ6Q3BNQQ?oc=5)
+
+---
+
 ### [実は若者にも多い「寝つきの悪さ」、睡眠薬は無効　原因と改善法を専門医が解説(ナショナル ジオグラフィック日本版)](https://news.yahoo.co.jp/articles/5e126ccd16aace5106582452bb44f3ac9b707c21?source=rss)
 
 2026-12-17
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/5e126ccd16aace5106582452bb44f3ac9b707c21?source=rss)
+
+---
+
+### [アルケルメス睡眠障害薬で株急騰](https://news.google.com/rss/articles/CBMid0FVX3lxTFBqb19jZWljMmRHWGFYbER1dzZZaXAzWUhsdWxNU2l1T2ZqRlZJWlVHSzhldE52NWU2RXYyVzg3VldJV3dPNktVWnFLa19iWVdnWFZjdWpYQm51VDlfeFZxQzdpS3VjZHpDYlhDeEpQRVl4dlZYSDRN?oc=5)
+
+2026-12-16
+
+出典: [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTFBqb19jZWljMmRHWGFYbER1dzZZaXAzWUhsdWxNU2l1T2ZqRlZJWlVHSzhldE52NWU2RXYyVzg3VldJV3dPNktVWnFLa19iWVdnWFZjdWpYQm51VDlfeFZxQzdpS3VjZHpDYlhDeEpQRVl4dlZYSDRN?oc=5)
 
 ---
 
@@ -77,6 +93,14 @@ last_modified_at: 2026-12-17
 2026-12-16
 
 出典: [Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTE94X0FvbXkwUUZ2VUpCSEF6RENGbmxkMHBiMm8tYXNPdWlOR2FBNTF5VnVRaVM3X3dkdncxR2tNUG1fZzNsd3VLOEVna0k4S0RVUlEyb1hieU1EYVNWaVN1d3lndU4yd1lFOFpEcDlMUm8?oc=5)
+
+---
+
+### [睡眠障害…不眠、糖尿病などリスク増 日々の習慣、見直して改善](https://news.google.com/rss/articles/CBMitAFBVV95cUxOdTZiZ0V1UWZ1VjVMMkNmcHBjMU1aaE82anlRRDZnSzFnWWVzUGJDSjhfX0xqNXJ1TmxUR3ZlYXd4WFQwSVI0Y1VqX1dKMzdZYS1FU0poR3QwdG9od0FaZEpxZzI4Y0liX0RaODZtT19uQndkT1Y1dzlkTlV5c0RaYjZZaEdTUFV0UHNPSDhFa0ZyQm9oOTEweUYyUFlNd0pWMlk2bTJrYUU3emsxY3A1ZXYxclo?oc=5)
+
+2026-12-16
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMitAFBVV95cUxOdTZiZ0V1UWZ1VjVMMkNmcHBjMU1aaE82anlRRDZnSzFnWWVzUGJDSjhfX0xqNXJ1TmxUR3ZlYXd4WFQwSVI0Y1VqX1dKMzdZYS1FU0poR3QwdG9od0FaZEpxZzI4Y0liX0RaODZtT19uQndkT1Y1dzlkTlV5c0RaYjZZaEdTUFV0UHNPSDhFa0ZyQm9oOTEweUYyUFlNd0pWMlk2bTJrYUU3emsxY3A1ZXYxclo?oc=5)
 
 ---
 

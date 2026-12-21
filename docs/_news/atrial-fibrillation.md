@@ -3,9 +3,9 @@ layout: default
 title: "不整脈 (atrial fibrillation) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "不整脈 (atrial fibrillation) に関する健康ニュース。ニュース 3 件、関連医薬品 10 件。"
+description: "不整脈 (atrial fibrillation) に関する健康ニュース。ニュース 4 件、関連医薬品 10 件。"
 permalink: /news/atrial-fibrillation/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # 不整脈 (atrial fibrillation) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="不整脈 (atrial fibrillation) に関するニュースは？">
-<strong>不整脈 (atrial fibrillation)</strong> には現在 <strong>3 件</strong>の関連ニュースと 10 件の関連医薬品があります。
+<strong>不整脈 (atrial fibrillation)</strong> には現在 <strong>4 件</strong>の関連ニュースと 10 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -39,13 +39,21 @@ last_modified_at: 2026-12-19
 </ul>
 </div>
 
-## 関連ニュース（3 件）
+## 関連ニュース（4 件）
 
 ### [【50代の動悸】脈が飛んだら「休む・動く」どっち？専門医が教える30秒リセット習慣(HALMEK up)](https://news.yahoo.co.jp/articles/8c3ab4c8a8470f22e676e1001cbab7507abc9937?source=rss)
 
 2026-12-19
 
 出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/8c3ab4c8a8470f22e676e1001cbab7507abc9937?source=rss)
+
+---
+
+### [年末年始の飲みすぎに注意、「ホリデー・ハート症候群」とは──不整脈や脳卒中のリスクに心臓専門医が警鐘](https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1b2dvWGlqR2IxTEpXOXJrYnVybm9oVTVVcVpjUU1rSEFTbGZYNEVCWFBGcVlFZVVDSXN0YlF4NTN3TmZqdVhYNlRLU0F2N2s?oc=5)
+
+2026-12-14
+
+出典: [TRILL](https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1b2dvWGlqR2IxTEpXOXJrYnVybm9oVTVVcVpjUU1rSEFTbGZYNEVCWFBGcVlFZVVDSXN0YlF4NTN3TmZqdVhYNlRLU0F2N2s?oc=5)
 
 ---
 

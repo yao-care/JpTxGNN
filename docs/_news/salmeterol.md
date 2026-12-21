@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Salmeterol に関する健康ニュース。予測適応症 3 件。"
 permalink: /news/salmeterol/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Salmeterol 関連ニュース
@@ -84,6 +84,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">対応：「慢性閉塞性肺疾患」→ 既存の適応症</span>
 
 出典: [公明党](https://news.google.com/rss/articles/CBMi7wJBVV95cUxPMmNyUWZMMFFpWnNkS2NKb3dmU1hhZDRQUllkQm9UWE9TcHpXd2RLTEwxcHBab1BBalJBT2VoWUZLeHVDV0p5QS1IemZteWE4TEw5YXdSWU45ZDVTckxlSXcxRVpUZENweHIyVXFlVGJXWE1UWUk5MHhRZ3JSeTV0U1JIdWFVV3pKQXZGdmQ0VmZ5eFZNcUlaQmxZWHUtR0h2d3hfQTNUY0M3cllRNXlVaF9jQWlCZ2VmdUk1Y0dDOFpLVXBVc2QzcDd6cFBMZ2RMX2VzYmo0azd1UFB3T09MQ3VOeW5yaHJxM05RWnctYmlRQ2F5UW5DMmRRUWJINFBjTHdSN2dzdlpHbDlnUkpZMkJ0ZHVyaWFGSGNSb0FHUTh5OC11U0g2cDFHano1OEtaMXhtYjNiaWZNeExUM2dEbVMtcWhrUXdjbmRaOHRPRENTU3oyaDZXUm5Wbm9PU05qT25HcUpEX3pNM3lwakRv?oc=5)
+
+---
+
+### [慢性閉塞性肺疾患：医療制度と社会への負担。](https://news.google.com/rss/articles/CBMimAFBVV95cUxQWHlwVzR5UldwdFNlMXMwNk1qU0NBYUdvRERDMW1KNEtGeHZ2VGRRVDItclVBbTRTcVM5WDl2b0ZhcTlCaGF2VHpmMkl4VVRlam5TeG1JdkxCNlZmdnlzLXVheDdGQUUyYktCU01FQk81WDZleTVDZFA4bU1GcENGM1VkYU5oMFNoRjBFaTMxVDhoSFRoY1VTbA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">慢性閉塞性肺疾患</span>
+
+<span class="news-basis">対応：「慢性閉塞性肺疾患」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxQWHlwVzR5UldwdFNlMXMwNk1qU0NBYUdvRERDMW1KNEtGeHZ2VGRRVDItclVBbTRTcVM5WDl2b0ZhcTlCaGF2VHpmMkl4VVRlam5TeG1JdkxCNlZmdnlzLXVheDdGQUUyYktCU01FQk81WDZleTVDZFA4bU1GcENGM1VkYU5oMFNoRjBFaTMxVDhoSFRoY1VTbA?oc=5)
 
 ---
 
@@ -174,16 +184,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">対応：「喘息」→ 既存の適応症</span>
 
 出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/ad4816660ace446cb5f1e1bb02c2532f528eec50?source=rss)
-
----
-
-### [重度の喘息発作により、患者は呼吸不全と敗血症を発症した。](https://news.google.com/rss/articles/CBMingFBVV95cUxPcXA1dHh5OTRZeklleE5WMnFBeHFIYTk3WTJoclc4cm1VYmdIWDJsYzVpOEV6dDVqNVhSQTQ4em9MRFgxZnpaNzZEZnhHaXVHaFFORFpkSTlYMElDb0w5eHhTVHd4NXNhLVZMZFBqMzNkY054aDBjQWxEdkVWYlpTUjdxdnJLMmt4aUVpUFRIYmFPcTZWSnRNdngweXoyQQ?oc=5)
-
-2026-11-21 <span class="news-indication-tag">喘息</span> <span class="news-indication-tag">敗血症</span> <span class="news-indication-tag">呼吸不全</span>
-
-<span class="news-basis">対応：「喘息」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPcXA1dHh5OTRZeklleE5WMnFBeHFIYTk3WTJoclc4cm1VYmdIWDJsYzVpOEV6dDVqNVhSQTQ4em9MRFgxZnpaNzZEZnhHaXVHaFFORFpkSTlYMElDb0w5eHhTVHd4NXNhLVZMZFBqMzNkY054aDBjQWxEdkVWYlpTUjdxdnJLMmt4aUVpUFRIYmFPcTZWSnRNdngweXoyQQ?oc=5)
 
 ---
 

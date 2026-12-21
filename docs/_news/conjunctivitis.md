@@ -3,9 +3,9 @@ layout: default
 title: "結膜炎 (conjunctivitis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "結膜炎 (conjunctivitis) に関する健康ニュース。ニュース 1 件、関連医薬品 7 件。"
+description: "結膜炎 (conjunctivitis) に関する健康ニュース。ニュース 2 件、関連医薬品 7 件。"
 permalink: /news/conjunctivitis/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-21
 ---
 
 # 結膜炎 (conjunctivitis) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="結膜炎 (conjunctivitis) に関するニュースは？">
-<strong>結膜炎 (conjunctivitis)</strong> には現在 <strong>1 件</strong>の関連ニュースと 7 件の関連医薬品があります。
+<strong>結膜炎 (conjunctivitis)</strong> には現在 <strong>2 件</strong>の関連ニュースと 7 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ last_modified_at: 2026-12-09
 </ul>
 </div>
 
-## 関連ニュース（1 件）
+## 関連ニュース（2 件）
+
+### [眼科定点（急性出血性結膜炎・流行性角結膜炎）報告数等](https://news.google.com/rss/articles/CBMiV0FVX3lxTE82R3BZUWY3S0ZPeUVyWWNoZkFTNGxqMDV5WWdWaG1meTY3N1JyTXV3M2pfaTl0Q2cwQlhQVjlrZHZNR1VRN3ZPVU5fbzdfLUxPelJpNFpXRQ?oc=5)
+
+2026-12-17
+
+出典: [札幌市](https://news.google.com/rss/articles/CBMiV0FVX3lxTE82R3BZUWY3S0ZPeUVyWWNoZkFTNGxqMDV5WWdWaG1meTY3N1JyTXV3M2pfaTl0Q2cwQlhQVjlrZHZNR1VRN3ZPVU5fbzdfLUxPelJpNFpXRQ?oc=5)
+
+---
 
 ### [目がかゆくなる結膜炎、ウイルス性は感染の危険性…原因に合わせ対処を](https://news.google.com/rss/articles/CBMilgFBVV95cUxOU1JIUzU4dUhhOE1LaEJYRjRsZnBiWEc1U1lzRDM5UXFLLTdWWHpiRWl0OVlxS3NQQUNzMEN2elRiX1RKVXhoOVREVzZpQ0puY0xNRnhwbFJ5ajV4Tm5ReXpEWldrTHBSOURjWmEzM05YeUwyVzZLc1RIN3poU0xtSWEwcnEta0RxckdJNlhmZDdVRENaTmc?oc=5)
 

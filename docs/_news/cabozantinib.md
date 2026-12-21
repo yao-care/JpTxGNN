@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Cabozantinib に関する健康ニュース。予測適応症 5 件。"
 permalink: /news/cabozantinib/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-21
 ---
 
 # Cabozantinib 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Cabozantinib に関するニュースは？">
-<strong>Cabozantinib</strong> には現在 <strong>2 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
+<strong>Cabozantinib</strong> には現在 <strong>3 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/cabozantinib/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（2 件）
+## 関連ニュース（3 件）
+
+### [パソコンを駆使して、未来の子供のために活動する筋萎縮性側索硬化症（ALS）の患者。前向きな姿に、ナースの価値観が変化](https://news.google.com/rss/articles/CBMie0FVX3lxTE5aaHY4elVLaVBLYV9naFo4MGJjelRmTDU4WlpSbFNXNU1kSXlyYlBGMXpXZTNoeV9NcGtkU004YlhORGNuZzlfekVrZjVETlB3LWxxd2tXR296Mk5HcVhTNllyR1BHUS1oUEphTTd0eDNjZG5OVmUtUHNFYw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">筋萎縮性側索硬化症</span>
+
+<span class="news-basis">対応：「筋萎縮性側索硬化症」→ 予測適応症「筋萎縮性側索硬化症 (amyotrophic lateral sclerosis)」（L5）</span>
+
+出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMie0FVX3lxTE5aaHY4elVLaVBLYV9naFo4MGJjelRmTDU4WlpSbFNXNU1kSXlyYlBGMXpXZTNoeV9NcGtkU004YlhORGNuZzlfekVrZjVETlB3LWxxd2tXR296Mk5HcVhTNllyR1BHUS1oUEphTTd0eDNjZG5OVmUtUHNFYw?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE02T3l6cy1HbUJBNWZfd2ZwSXRVcm1YNmRmN3hCZ3BiY0ZhTXdjVnZBTXZWRE9CUXpQd2J1aVd2aGR0VXZRdUNVVjZDNzBCNHRKZHB1a2FPN2JIdm9CSndua1JIcWUtZXh4WFdPTGJ1T29NYlZsVENadVNNc1c?oc=5)
+
+---
 
 ### [筋萎縮性側索硬化症治療薬「KA-2301」 国内P3試験治験計画届提出 アルフレッサ ファーマ](https://news.google.com/rss/articles/CBMi2gJBVV95cUxPcmdBVVY0SE9ENFBiRXJvcmVLQU9oOXpGQXJKX2NmRjB3dDZSTGEwX2VsLVRVeUJuLWhzaThmSC16YU42S25DbFlYOWhNRWt3dmE4NXZObW8tWEZFOG9udUIxcE5QcnFGekJfWGJmQTlseHFrUUpUSWRwdVNwRmtKOWlHWDZKVlhOZVIwSlB2RTVBelFtcFNmUGdrTGFEekxyazVUVVNKczAyamdZUkdNanpDVE9vc1JpcTVpdWYwS20yeHp4Sno0eXFiSkVUM0pGNHg5VWQwTHExQ3dtQWhRS1FTV2VzOElCVllHbWttdS01U3R5U3A1RmFET2VkT3VFX203Rk1GVFBGWjZDakViVllVdmJmZ3owMDl6MVR4UlE2Z0FrN2ZEQmVaTnoyeS02MVhrcjUwNUk0OU9oNFpWOTUyUVVranNtYV83Rm9QbDh5andDZWVyeWtR?oc=5)
 

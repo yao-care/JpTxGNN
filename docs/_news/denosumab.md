@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Denosumab に関する健康ニュース。予測適応症 2 件。"
 permalink: /news/denosumab/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-21
 ---
 
 # Denosumab 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Denosumab に関するニュースは？">
-<strong>Denosumab</strong> には現在 <strong>1 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
+<strong>Denosumab</strong> には現在 <strong>2 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/denosumab/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（1 件）
+## 関連ニュース（2 件）
+
+### [2026年12月 眼科受診 糖尿病網膜症と診断された方へ「焦るなよ」](https://news.google.com/rss/articles/CBMiO0FVX3lxTE5aQTdGNkpNSlZBSi0xMTlXaGZJWjBXMkUwREdHRDJrX3k2UExfYVNtREtNd3dUVkNvdGJV?oc=5)
+
+2026-12-18 <span class="news-indication-tag">糖尿病網膜症</span>
+
+<span class="news-basis">対応：「糖尿病網膜症」→ 予測適応症「糖尿病網膜症 (diabetic retinopathy)」（L5）</span>
+
+出典: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE5aQTdGNkpNSlZBSi0xMTlXaGZJWjBXMkUwREdHRDJrX3k2UExfYVNtREtNd3dUVkNvdGJV?oc=5)
+
+---
 
 ### [増殖糖尿病網膜症の硝子体手術、都市部と地方の施設間で視力転帰を比較](https://news.google.com/rss/articles/CBMiggFBVV95cUxQU1hlZXBHWlFWMHFBbHMtQ3p1X19jT0tEblpIRUpoT3JGMVhUYmFQVXNBNllGVWZKblkyVEVKcDNOTmphNVNMbThuandKeTM4eVRLbjJWekVmQ0tmRmM5YzlNaURmSUJrb1czU0pkdF9ObVdUNlpiTkdIc1VHbTZScDJ3?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "濾胞性リンパ腫 (follicular lymphoma) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "濾胞性リンパ腫 (follicular lymphoma) に関する健康ニュース。ニュース 4 件、関連医薬品 1 件。"
+description: "濾胞性リンパ腫 (follicular lymphoma) に関する健康ニュース。ニュース 5 件、関連医薬品 1 件。"
 permalink: /news/follicular-lymphoma/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-21
 ---
 
 # 濾胞性リンパ腫 (follicular lymphoma) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="濾胞性リンパ腫 (follicular lymphoma) に関するニュースは？">
-<strong>濾胞性リンパ腫 (follicular lymphoma)</strong> には現在 <strong>4 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>濾胞性リンパ腫 (follicular lymphoma)</strong> には現在 <strong>5 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## 関連ニュース（4 件）
+## 関連ニュース（5 件）
+
+### [ロシュのLunsumio、濾胞性リンパ腫3相でPFS改善](https://news.google.com/rss/articles/CBMiowFBVV95cUxPOVVFLVJXNzZXNWNKRGczVm5OSEVndTFLbHFSTUVGMVMwZHRhUzFRS2xyQTA2Um5rX3d2TFlqeDJveDMzNGZ6RFJCSUtHN1JqY3BZMi1rSDFpWjZGVTJWTExNNjRyb0RnejNETDEwdUZqR1NSQlIzLVRLVEg5NEliZHhtWW1vbi01ZFZvZE1vMF84SG9xLW9nbk5YWjRVQ1FuSURF?oc=5)
+
+2026-12-21
+
+出典: [더파마뉴스](https://news.google.com/rss/articles/CBMiowFBVV95cUxPOVVFLVJXNzZXNWNKRGczVm5OSEVndTFLbHFSTUVGMVMwZHRhUzFRS2xyQTA2Um5rX3d2TFlqeDJveDMzNGZ6RFJCSUtHN1JqY3BZMi1rSDFpWjZGVTJWTExNNjRyb0RnejNETDEwdUZqR1NSQlIzLVRLVEg5NEliZHhtWW1vbi01ZFZvZE1vMF84SG9xLW9nbk5YWjRVQ1FuSURF?oc=5)
+
+---
 
 ### [前治療を受けた再発・難治性の濾胞性リンパ腫にモスネツズマブとレナリドミドの併用はリツキシマブとレナリドミドの併用よりも無増悪生存期間を有意に延長【ASH 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZkw4QmdVNjRsNkZQOUl0Vklza3doZ3BsbFJRajJnYWZIZXhiQXJwZ1ZKb3FfYnE3WmhmWGdHclZ1TC15YVFuVGtHR09CMmFDZjBXYXg1Z1U1cDJwQURzeWEwR2ZWMFdXclYwWFQ0SERMX2hORzhVOUxiYjM5MHFfNmpnRElzTkxy?oc=5)
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ボルタレンサポ５０ｍｇ（選） に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/diclofenac/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # ボルタレンサポ５０ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="ボルタレンサポ５０ｍｇ（選） に関するニュースは？">
-<strong>ボルタレンサポ５０ｍｇ（選）</strong> には現在 <strong>44 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>ボルタレンサポ５０ｍｇ（選）</strong> には現在 <strong>45 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/diclofenac/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（44 件）
+## 関連ニュース（45 件）
 
 ### [「変形性膝関節症」で薬は効くのか？ 主要な薬の特徴と気をつけたい副作用を「徹底解説」](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wYmJLZXVsTWoxbERfdjI1eWJtRUlkYkZjMlI4TXdHcE1UUW9EV1RrMXQtRm9vbDJYUlV6dzBOQS1yZlFVbnNIUmhTWlFzS0RqTXNCaUxB?oc=5)
 
@@ -51,6 +51,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">対応：「変形性膝関節症」→ 既存の適応症</span>
 
 出典: [現代ビジネス](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wYmJLZXVsTWoxbERfdjI1eWJtRUlkYkZjMlI4TXdHcE1UUW9EV1RrMXQtRm9vbDJYUlV6dzBOQS1yZlFVbnNIUmhTWlFzS0RqTXNCaUxB?oc=5)
+
+---
+
+### [変形性股関節症＜１＞運動療法で痛み軽減へ](https://news.google.com/rss/articles/CBMilgFBVV95cUxOOHN1WG5qdzdWZF96eGhQbGRiYUNpQUJleFBxRTNWSzZBWGxRRzU5Mnp3dGxtdjZoU29GZGJtcVZ1ako0OXRuX1NRdzJvRGZmUk9ZM0g1X1A2bzFPS01GTXhzSl90bXRpYU9FTnIxeDVnZV83Umtac2VOb2tZRFNJN2RYWlBTWUkxYTBENVpnQnYzRkdjMGc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">変形性股関節症</span>
+
+<span class="news-basis">対応：「変形性股関節症」→ 既存の適応症</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxOOHN1WG5qdzdWZF96eGhQbGRiYUNpQUJleFBxRTNWSzZBWGxRRzU5Mnp3dGxtdjZoU29GZGJtcVZ1ako0OXRuX1NRdzJvRGZmUk9ZM0g1X1A2bzFPS01GTXhzSl90bXRpYU9FTnIxeDVnZV83Umtac2VOb2tZRFNJN2RYWlBTWUkxYTBENVpnQnYzRkdjMGc?oc=5)
 
 ---
 
