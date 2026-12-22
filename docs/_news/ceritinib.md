@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Ceritinib に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/ceritinib/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Ceritinib 関連ニュース
@@ -42,6 +42,56 @@ last_modified_at: 2026-12-20
 </div>
 
 ## 関連ニュース（50 件）
+
+### [日本肺がん市場、2035年に137億8,063万米ドルへ拡大予測 個別化医療と次世代抗がん剤が変える製薬・医療産業の成長戦略](https://news.google.com/rss/articles/CBMiT0FVX3lxTE42SG9OdjNXa1VCVnhaaFc2cWdaeDZITTJXMUdJclV5ZE1OeWhyRkJvT3BuX3lRQWJpOTEzME5UdFk1YzllNTJkS0ZwQ3pFS0k?oc=5)
+
+2026-12-22 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
+
+出典: [Newscast.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTE42SG9OdjNXa1VCVnhaaFc2cWdaeDZITTJXMUdJclV5ZE1OeWhyRkJvT3BuX3lRQWJpOTEzME5UdFk1YzllNTJkS0ZwQ3pFS0k?oc=5)
+
+---
+
+### [健診で『肺に影あり・要精密検査』と指摘された50代女性→「もしかして肺がんかも」慌てて受診すると…発覚した“驚きの病名”](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3Wk8xSk1vSlFsVld1bk1QUnk1TlVjX25jdVduWFcxWXZ5cXlzVzA3MTFNQlZmb0hxS1pKaTlQdGhPWF8xSG9veEIwWnF2cGc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
+
+出典: [TRILL](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3Wk8xSk1vSlFsVld1bk1QUnk1TlVjX25jdVduWFcxWXZ5cXlzVzA3MTFNQlZmb0hxS1pKaTlQdGhPWF8xSG9veEIwWnF2cGc?oc=5)
+
+---
+
+### [75歳以上のStageIII NSCLC、連日低用量カルボプラチン併用CRTを支持（JCOG1914最終解析）／日本肺癌学会](https://news.google.com/rss/articles/CBMiX0FVX3lxTE90QUlSbGc0SEk3NFp4d2xyMUJhUEpzaUplQUFxbzRjcVBtRlgxZHhnVXh4YktsQnFaMUxiMlV0bzZQWDdYY1BsZktHWGs1YU5wUG5xaVRPTXVnZHRRMEpN?oc=5)
+
+2026-12-21 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">対応：「肺癌」→ 既存の適応症</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE90QUlSbGc0SEk3NFp4d2xyMUJhUEpzaUplQUFxbzRjcVBtRlgxZHhnVXh4YktsQnFaMUxiMlV0bzZQWDdYY1BsZktHWGs1YU5wUG5xaVRPTXVnZHRRMEpN?oc=5)
+
+---
+
+### [日本の腫瘍内科を切り開いた肺がん治療のパイオニア 中川和彦氏を特集 DOCTOR'S MAGAZINE ドクターズマガジン11月号発刊](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mWkp1NWJFaktYSTJ0NjRSTEVzNnNPZWxHdXlRTU82dG53aWRzMDUzOTNpQ0dKcEh6b2VSZkFITTFyMDAzcVBRWG9ac3Jxa1p5S3ZKbTQwbWVSTHM?oc=5)
+
+2026-12-21 <span class="news-indication-tag">腫瘍</span> <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
+
+出典: [朝日新聞](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mWkp1NWJFaktYSTJ0NjRSTEVzNnNPZWxHdXlRTU82dG53aWRzMDUzOTNpQ0dKcEh6b2VSZkFITTFyMDAzcVBRWG9ac3Jxa1p5S3ZKbTQwbWVSTHM?oc=5)
+
+---
+
+### [T-BOLAN、ベーシスト・上野博文が脳梗塞で入院 25年にはステージ4の肺がんを公表していた](https://news.google.com/rss/articles/CBMib0FVX3lxTE5abElEV1RzNGx1TFFwbnhhbll3Q0Jwd0lfSFFlTEtCMy15ZDd6THBrMUpOaWhuNlA0UVhkNGNGVVVrUUFwTTc4NlFRS2Vpa0VsUGQ1LTJOR3lGRTN0a3R3MzR3MGtWdjNROHBpbm5ITQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTE5abElEV1RzNGx1TFFwbnhhbll3Q0Jwd0lfSFFlTEtCMy15ZDd6THBrMUpOaWhuNlA0UVhkNGNGVVVrUUFwTTc4NlFRS2Vpa0VsUGQ1LTJOR3lGRTN0a3R3MzR3MGtWdjNROHBpbm5ITQ?oc=5)
+
+---
 
 ### [ジェンキュリクス、肺がん「METエクソン14スキッピング」診断製品で食品医薬品安全処（MFDS）から初承認](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5EdE9na20zMTFvSHlmZWV0TTI2UFA4dmg0S2RoTmlqWEJiX2tPQ0NjemVYZ2hTSF9PRE9jalRSN1NMYUJOWERIaklGWG5NR2s?oc=5)
 
@@ -490,56 +540,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
 
 出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTFBza20yQ25fdU90LTBBQUdPVU9ZaUV1cC1UeDFUTFRkcWNQRUNpQUhFSmliOWY1NHBCUGN2a0NGTUExdEdnSXpaRjk2NjlXbXh1Tjc2bmxMME02OHUyMXBJQWVVY01aaTM5a0lkN2N3N1R1Qmhh?oc=5)
-
----
-
-### [非小細胞肺がん向けモノクローナル抗体の世界市場（2026年～2032年）、市場規模（5 mg/mL、10 mg/mL、25 mg/mL、50 mg/mL）・分析レポートを...](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1PeUVHX0E0MzBXblRSNHNtZFFpNTZLTERCdHR3WDFsUFJMQXJOR1JFeTFwNkxPaWtCYjRBc2lPQ19hR1NJX2RYSlZEMDNEYkE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">非小細胞肺がん</span>
-
-<span class="news-basis">対応：「非小細胞肺がん」→ 既存の適応症</span>
-
-出典: [アットプレス](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1PeUVHX0E0MzBXblRSNHNtZFFpNTZLTERCdHR3WDFsUFJMQXJOR1JFeTFwNkxPaWtCYjRBc2lPQ19hR1NJX2RYSlZEMDNEYkE?oc=5)
-
----
-
-### [特定の遺伝子変異をもつ肺がんの逐次治療法で初の第3相臨床試験 初回のオシメルチニブ単剤治療と比較して優越性は確認されず - Excite エキサイト](https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xUWtKWlA3dWczTENZRjExZnp0dmZuMkg3cU1rQlRCSkpiMzBLaVY2TWNpem12RWNlekNEQk1SXzRGdm1qSUJVNzJobm1YSURMQ1poSzU0ZjJFaWt4UTdWd1Nn?oc=5)
-
-2026-12-03 <span class="news-indication-tag">肺がん</span>
-
-<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
-
-出典: [Excite エキサイト](https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xUWtKWlA3dWczTENZRjExZnp0dmZuMkg3cU1rQlRCSkpiMzBLaVY2TWNpem12RWNlekNEQk1SXzRGdm1qSUJVNzJobm1YSURMQ1poSzU0ZjJFaWt4UTdWd1Nn?oc=5)
-
----
-
-### [特定の遺伝子変異をもつ肺がんの逐次治療法で初の第3相臨床試験 初回のオシメルチニブ単剤治療と比較して優越性は確認されず](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1wLWN2VC05ajBzX2JkTTctbXlVM3E4VnpIWURoczk1RF9SVWlvaG5naG0tRFkwaVBualQ3SGtncEFUaEh1c21QWUQwNWticW8?oc=5)
-
-2026-12-03 <span class="news-indication-tag">肺がん</span>
-
-<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
-
-出典: [アットプレス](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1wLWN2VC05ajBzX2JkTTctbXlVM3E4VnpIWURoczk1RF9SVWlvaG5naG0tRFkwaVBualQ3SGtncEFUaEh1c21QWUQwNWticW8?oc=5)
-
----
-
-### [二重抗体薬が肺がん治験で効果、韓国勢は三重抗体開発](https://news.google.com/rss/articles/CBMigAFBVV95cUxQbC1aWnZoVHZ1Wm9uYlExMjNnbW1RS0xfQU1CaG9rNjFOTWxqY09ydWxXVW5FSU5XalBZT2Q0QkZ1ajZDbmJVam9FOEVHQndKU3JoU19OYmhTR3g3WGVrRDZONUY2ekR5ZzJBTXdnaDJST0x0REhZQUR0MG4zUDVuUtIBlAFBVV95cUxPV0MzUDVHSHhqbDV1VVdnNnczVGFoeUoxVjY0Y193c2NTQU1pUnVhZXVoVUtiSy12SnRrTm1jd2I3eHU3NjF3cmxDTTllUWlfeFM4YktpMFNReE9CUGxVZ3UtRTRodjkwOTZDQ2liLUhRUmc3NUMyWFRsUVZSSDJiaGNHMzJVTkZYLXhPajh0bXhveVFr?oc=5)
-
-2026-12-03 <span class="news-indication-tag">肺がん</span>
-
-<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
-
-出典: [Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxQbC1aWnZoVHZ1Wm9uYlExMjNnbW1RS0xfQU1CaG9rNjFOTWxqY09ydWxXVW5FSU5XalBZT2Q0QkZ1ajZDbmJVam9FOEVHQndKU3JoU19OYmhTR3g3WGVrRDZONUY2ekR5ZzJBTXdnaDJST0x0REhZQUR0MG4zUDVuUtIBlAFBVV95cUxPV0MzUDVHSHhqbDV1VVdnNnczVGFoeUoxVjY0Y193c2NTQU1pUnVhZXVoVUtiSy12SnRrTm1jd2I3eHU3NjF3cmxDTTllUWlfeFM4YktpMFNReE9CUGxVZ3UtRTRodjkwOTZDQ2liLUhRUmc3NUMyWFRsUVZSSDJiaGNHMzJVTkZYLXhPajh0bXhveVFr?oc=5)
-
----
-
-### [進行扁平上皮非小細胞肺癌の1次治療でivonescimabと化学療法の併用はペムブロリズマブと化学療法併用より無増悪生存期間を有意に延長](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVzRVcXNyWGZ6b3ZCOURpWDRPaEl4LXV0b0lNWGxuQlIxQ2M4bDk4UUIyRVlpcmktcGQzTHRrWi1GT2ppN0tpdDdsaHdhdGZIdnVWTFlncDM1MGxIM05QcEZRWVJtT2dmV1B4RlpUTGdPYzMzTERlbkRvaWlFNlVRSmxqNWlESWwy?oc=5)
-
-2026-12-01 <span class="news-indication-tag">小細胞肺癌</span>
-
-<span class="news-basis">対応：「小細胞肺癌」→ 既存の適応症</span>
-
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVzRVcXNyWGZ6b3ZCOURpWDRPaEl4LXV0b0lNWGxuQlIxQ2M4bDk4UUIyRVlpcmktcGQzTHRrWi1GT2ppN0tpdDdsaHdhdGZIdnVWTFlncDM1MGxIM05QcEZRWVJtT2dmV1B4RlpUTGdPYzMzTERlbkRvaWlFNlVRSmxqNWlESWwy?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "プレドネマ注腸２０ｍｇ に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/prednisolone/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # プレドネマ注腸２０ｍｇ 関連ニュース
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-20
 </div>
 
 ## 関連ニュース（50 件）
+
+### [ドロンズ石本、過酷な大陸縦断旅を達成も…“猿岩石の二番煎じ”に苦悩「本当に大っ嫌いでした」 円形脱毛症も告白](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9IQm02UzNaYWcwSUtJWlhjU0RHS3h2MFFOejc4UDA0ODZEMnN4WG9QRXV0MDJjSGZsbzNRZm9RSlI5UHlkT25UZ1RZRVlYZEFkc1E?oc=5)
+
+2026-12-20 <span class="news-indication-tag">円形脱毛症</span>
+
+<span class="news-basis">対応：「円形脱毛症」→ 予測適応症「円形脱毛症 (alopecia areata)」（L5）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9IQm02UzNaYWcwSUtJWlhjU0RHS3h2MFFOejc4UDA0ODZEMnN4WG9QRXV0MDJjSGZsbzNRZm9RSlI5UHlkT25UZ1RZRVlYZEFkc1E?oc=5)
+
+---
 
 ### [円形脱毛症治療に革命！治りにくい人にも効く薬、そのしくみとは](https://news.google.com/rss/articles/CBMia0FVX3lxTE84NDlmTHpXeDJMY0hnMkFKdTBRUjhsdGdRZGJsYUdyQ1pKRVliZ2Y0bUxHTzJaRmNZVmlEYWpBeHBaUjlOQnZKX3VBREd4WlNmOHF3SWFWMTZQSWpoWHVCeU5iRGlETDJPZDI4?oc=5)
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">対応：「関節炎」→ 既存の適応症；「乾癬」→ 既存の適応症</span>
 
 出典: [Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9rT3pmcnRMUEhOOHM4ZXZkZzZIQmlIeEZVUUhhVnN6MnBTdHMwLWhyZkxhSkgyWS1FNlZwOHhhcERZT3lNNUVj?oc=5)
-
----
-
-### [ヤクルト・中村悠 今季は打球顔面直撃、円形脱毛症と苦悩 目指す「スーパーウルトラカムバック」 現状維持１・５億円でサイン](https://news.google.com/rss/articles/CBMijgFBVV95cUxNRzBINDI0U3dLTWQxS3ZRb2NsWDVWUGJJbDFSYk02bmE2cFVya3A1VExhN0N4cjFqaUk5QzlocWF1bkZPT012dkVoN29NV3FXZ3pTQ0dBSkxJYVF4MV9nUmpRVGtteEtlOHBXYkhsTWY0WDhqTFJRTWVDS3lIb3p0Q1JhTEw2TXQtSFhaMkxB?oc=5)
-
-2026-12-02 <span class="news-indication-tag">円形脱毛症</span>
-
-<span class="news-basis">対応：「円形脱毛症」→ 予測適応症「円形脱毛症 (alopecia areata)」（L5）</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNRzBINDI0U3dLTWQxS3ZRb2NsWDVWUGJJbDFSYk02bmE2cFVya3A1VExhN0N4cjFqaUk5QzlocWF1bkZPT012dkVoN29NV3FXZ3pTQ0dBSkxJYVF4MV9nUmpRVGtteEtlOHBXYkhsTWY0WDhqTFJRTWVDS3lIb3p0Q1JhTEw2TXQtSFhaMkxB?oc=5) · [UQライフ](https://news.google.com/rss/articles/CBMigwFBVV95cUxQc3o2UGdZalc0QUtmc2tqeUEwenNIMnhVcldiMWFIYnk2LS1tOGp5Q1VJMjkwRmZGR1A2ZkhFVjFYR0xqcGtRNFoySG1WUWdvX0VMMGQtTDdaQ1pUVHc3UmlEMFlFZkVVbE5MOTZSd3pyd0lqaGYwZTJNMWxFV3RRdWY3SQ?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFA1WjdNeVRIVVU4dW1rYnRiUmlDU1h3MnhnMmptaWh3VmVJQzh6dURfQ3VYMXRGWlJieXQ5R1ZxdDN3SG1FN0FHSGpIVUxybkZ2Tmc5Z2Noa1ZZUHRLdTJ5UlVZaEFiVU1IaG5hcTRxRXFuUTdSeUpJRkp1OE5uTEU?oc=5)
 
 ---
 

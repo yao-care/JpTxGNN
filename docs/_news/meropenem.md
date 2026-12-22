@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Meropenem に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/meropenem/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Meropenem 関連ニュース
@@ -40,6 +40,36 @@ last_modified_at: 2026-12-20
 </div>
 
 ## 関連ニュース（50 件）
+
+### [高齢者の肺炎予防 新たなワクチン接種を【もっと広がる クスリの世界】](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TbU81bG1wcm1ULUQtX2JfZ3E0N0RrOTZrbHMxMzFpOXFudjdaUTVQQUZoRndxSkNCNDcwdnhvOGM1NmJHdnhOQTRMV21UQQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [静岡新聞DIGITAL](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TbU81bG1wcm1ULUQtX2JfZ3E0N0RrOTZrbHMxMzFpOXFudjdaUTVQQUZoRndxSkNCNDcwdnhvOGM1NmJHdnhOQTRMV21UQQ?oc=5)
+
+---
+
+### [ジアフー村の保健所では、子供たちに肺炎球菌ワクチンを接種している。](https://news.google.com/rss/articles/CBMijwFBVV95cUxNY1dkNXE5aWU0ZGdlN21uZ09DakRtNFVINUIyU3dRVHJ2emIzdjNueTZUVk11WWJpMXNMVE9id2lFd1pXUkpTNDc1ZVNmME5Xc0VPcUoxYUdseFQ3WDVUZUd1S0lNZkhSTWFyaGR2YWY0Mm5tNFhvaEluRHpwTWM5MFFFX1FJRzU4U1c1SlQyNA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxNY1dkNXE5aWU0ZGdlN21uZ09DakRtNFVINUIyU3dRVHJ2emIzdjNueTZUVk11WWJpMXNMVE9id2lFd1pXUkpTNDc1ZVNmME5Xc0VPcUoxYUdseFQ3WDVUZUd1S0lNZkhSTWFyaGR2YWY0Mm5tNFhvaEluRHpwTWM5MFFFX1FJRzU4U1c1SlQyNA?oc=5)
+
+---
+
+### [結腸穿孔手術後の重篤な敗血症性ショック。](https://news.google.com/rss/articles/CBMiigFBVV95cUxNUUF1ZGY2R1c3YkdyTzMxbDJjQ1JIYlVGb0x5dElsUERZQ2tUQXV4ZXlrUGpIV2FJbGtsUXIwcVFiZHJLb08zTDFGa1lWUmV0X25QQ2hJbUd6M0NPMVJNTnh5aDdhV3U2c2stSkM1OTVFRXRJNWZVN09YUlNkZzN2dklIYmRScWlXZFE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">敗血症</span>
+
+<span class="news-basis">対応：「敗血症」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxNUUF1ZGY2R1c3YkdyTzMxbDJjQ1JIYlVGb0x5dElsUERZQ2tUQXV4ZXlrUGpIV2FJbGtsUXIwcVFiZHJLb08zTDFGa1lWUmV0X25QQ2hJbUd6M0NPMVJNTnh5aDdhV3U2c2stSkM1OTVFRXRJNWZVN09YUlNkZzN2dklIYmRScWlXZFE?oc=5)
+
+---
 
 ### [65歳以上は要注意…肺炎の主な原因“肺炎球菌” 入院リスク減へ新ワクチンで予防強化を - 新潟ニュース NST](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ncXBmY2VMeUFzR0Z5cWR3cDN1T0NobTJhU3ZmUUwyRXVqdEMycTdwcHNtVDZ5Rll4S1dReV9TQmQtTkNFMVJVQnRfWXZnRTRZTkYxSVlRZ1FyTG1MUVow?oc=5)
 
@@ -78,6 +108,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">対応：「ライム病」→ 予測適応症「Lyme disease」（L5）</span>
 
 出典: [国立健康危機管理研究機構](https://news.google.com/rss/articles/CBMigAFBVV95cUxPRlJIM2dwaEg5em9CdTJ4REY5ekgwUVNaUks0OS1scnBMckl4LUpvbWZXU2FkNjhNTU9UT0FoNl94QTBDR19VNF9IazdYWi1XV3hqNHlNQmxYUTRkQXMySm1ldkpPUF9PbFZKNG5oSlFSX0w4Q2Ficmsyd0RuQjNEQQ?oc=5)
+
+---
+
+### [高齢者の肺炎球菌ワクチン定期接種が変わった！ - Medical Tribune](https://news.google.com/rss/articles/CBMiekFVX3lxTFBpY241TmpNbEVhMngtWnNOWDluV0thV3o3UWQ0bzRTOXlUOU85WUlwb0ozV0hxZDlGOEwxazVNQjF0ckJvN0tBb29BSGxERFV3U0h3eWZ1ZDJBUUF0RDhmSWI4YWlONEdZcGlMZzZsTTZ6OEZLdVVKd21B?oc=5)
+
+2026-12-18 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [Medical Tribune](https://news.google.com/rss/articles/CBMiekFVX3lxTFBpY241TmpNbEVhMngtWnNOWDluV0thV3o3UWQ0bzRTOXlUOU85WUlwb0ozV0hxZDlGOEwxazVNQjF0ckJvN0tBb29BSGxERFV3U0h3eWZ1ZDJBUUF0RDhmSWI4YWlONEdZcGlMZzZsTTZ6OEZLdVVKd21B?oc=5)
 
 ---
 
@@ -498,46 +538,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">対応：「関節リウマチ」→ 既存の適応症</span>
 
 出典: [日本経済新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE5FX0ZqSlRlc3RGM1RDNDZ2UGU3Z1Z5YzIwd1B0eVFhcDByd2YtMVpVRmZmNFlfTm8zb2dsOU5uLWRlTWFCVnlaeC05WlhETlNldFZvMEo5a253T1NHRXppUG9uYVlma0RSSFpTVUw2RWk?oc=5)
-
----
-
-### [敗血症性ショックによる重篤な呼吸不全に陥った小児の救命。](https://news.google.com/rss/articles/CBMifkFVX3lxTFBiMUs1Y05NZ2twUHYxNFVzQXNFOFRGUlJsbHdlY3VwLU8zdlJKUmNYME1icWpNMVJMSTQzb3RWelVjeGxUcUF0TmdNUTZ1cDItRzBCT3huTkVyMDJqX1dLRTZSbjE0NFdSb3M1bzlubTFKNTJlYjVjVTRMTUNWQQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">敗血症</span> <span class="news-indication-tag">呼吸不全</span>
-
-<span class="news-basis">対応：「敗血症」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTFBiMUs1Y05NZ2twUHYxNFVzQXNFOFRGUlJsbHdlY3VwLU8zdlJKUmNYME1icWpNMVJMSTQzb3RWelVjeGxUcUF0TmdNUTZ1cDItRzBCT3huTkVyMDJqX1dLRTZSbjE0NFdSb3M1bzlubTFKNTJlYjVjVTRMTUNWQQ?oc=5)
-
----
-
-### [関節炎を抑える新たな化合物を発見](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZUtoUTBjS2drUFhyVzNjLTh1bGQ4dWd3c2pjV2RUU3FGYUE4ZEhLcTJ0d3F2bEVHZFRpaUxxWVhhNWwzTW1OYUJGU3J1QlFoMjFsM1VRVjBEOUo0UWllZnNmMmJ4RFhwN01JOFhEYUk0SW92OWhjRlJ0LTlaNkQ5VS1sQnM1Unkw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">関節炎</span>
-
-<span class="news-basis">対応：「関節炎」→ 既存の適応症</span>
-
-出典: [北海道新聞デジタル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZUtoUTBjS2drUFhyVzNjLTh1bGQ4dWd3c2pjV2RUU3FGYUE4ZEhLcTJ0d3F2bEVHZFRpaUxxWVhhNWwzTW1OYUJGU3J1QlFoMjFsM1VRVjBEOUo0UWllZnNmMmJ4RFhwN01JOFhEYUk0SW92OWhjRlJ0LTlaNkQ5VS1sQnM1Unkw?oc=5)
-
----
-
-### [【40代5児ママ】全身の関節痛で体が動かない…リウマチや膠原病を疑い病院で検査した診断結果は？](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UNlB4V1VCSXctWGMwcXBRQXczSGtOWll2X2NNSnB1elZhcTV1bGozcnQ2WXQtaEI1UmNzUGxJeGpoejZ1N0M5ak45dmx5QTlRRmFCeXFOSzNMYXgxdnVJ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">リウマチ</span>
-
-<span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UNlB4V1VCSXctWGMwcXBRQXczSGtOWll2X2NNSnB1elZhcTV1bGozcnQ2WXQtaEI1UmNzUGxJeGpoejZ1N0M5ak45dmx5QTlRRmFCeXFOSzNMYXgxdnVJ?oc=5)
-
----
-
-### [敗血症性ショックと重篤な呼吸不全に苦しむ男児を救うため、約2ヶ月にわたる時間との戦いが繰り広げられた。](https://news.google.com/rss/articles/CBMimwFBVV95cUxOdUZ2VTNRRDRJeDlpV0ZsaHFuSlMwUFNTZmtMZmJSQ0hucXlBZUp6bDBMbEE5UVJ5dUNBeW9UQWtoQmVaakYzRWthMEtYT01JZ2dZem1NbDNkTG1uckFfY09MVFZnYnBGMEdndjhNX2xzTlJiVzhjUFRxVlhYVmJwQXVaMkhvbF8xMnhLUUNCZnFJSVRES3dNV002VQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">敗血症</span> <span class="news-indication-tag">呼吸不全</span>
-
-<span class="news-basis">対応：「敗血症」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxOdUZ2VTNRRDRJeDlpV0ZsaHFuSlMwUFNTZmtMZmJSQ0hucXlBZUp6bDBMbEE5UVJ5dUNBeW9UQWtoQmVaakYzRWthMEtYT01JZ2dZem1NbDNkTG1uckFfY09MVFZnYnBGMEdndjhNX2xzTlJiVzhjUFRxVlhYVmJwQXVaMkhvbF8xMnhLUUNCZnFJSVRES3dNV002VQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Doxycycline に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/doxycycline/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Doxycycline 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Doxycycline に関するニュースは？">
-<strong>Doxycycline</strong> には現在 <strong>38 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Doxycycline</strong> には現在 <strong>41 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/doxycycline/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（38 件）
+## 関連ニュース（41 件）
+
+### [高齢者の肺炎予防 新たなワクチン接種を【もっと広がる クスリの世界】](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TbU81bG1wcm1ULUQtX2JfZ3E0N0RrOTZrbHMxMzFpOXFudjdaUTVQQUZoRndxSkNCNDcwdnhvOGM1NmJHdnhOQTRMV21UQQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [静岡新聞DIGITAL](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TbU81bG1wcm1ULUQtX2JfZ3E0N0RrOTZrbHMxMzFpOXFudjdaUTVQQUZoRndxSkNCNDcwdnhvOGM1NmJHdnhOQTRMV21UQQ?oc=5)
+
+---
+
+### [ジアフー村の保健所では、子供たちに肺炎球菌ワクチンを接種している。](https://news.google.com/rss/articles/CBMijwFBVV95cUxNY1dkNXE5aWU0ZGdlN21uZ09DakRtNFVINUIyU3dRVHJ2emIzdjNueTZUVk11WWJpMXNMVE9id2lFd1pXUkpTNDc1ZVNmME5Xc0VPcUoxYUdseFQ3WDVUZUd1S0lNZkhSTWFyaGR2YWY0Mm5tNFhvaEluRHpwTWM5MFFFX1FJRzU4U1c1SlQyNA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxNY1dkNXE5aWU0ZGdlN21uZ09DakRtNFVINUIyU3dRVHJ2emIzdjNueTZUVk11WWJpMXNMVE9id2lFd1pXUkpTNDc1ZVNmME5Xc0VPcUoxYUdseFQ3WDVUZUd1S0lNZkhSTWFyaGR2YWY0Mm5tNFhvaEluRHpwTWM5MFFFX1FJRzU4U1c1SlQyNA?oc=5)
+
+---
 
 ### [65歳以上は要注意…肺炎の主な原因“肺炎球菌” 入院リスク減へ新ワクチンで予防強化を - 新潟ニュース NST](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ncXBmY2VMeUFzR0Z5cWR3cDN1T0NobTJhU3ZmUUwyRXVqdEMycTdwcHNtVDZ5Rll4S1dReV9TQmQtTkNFMVJVQnRfWXZnRTRZTkYxSVlRZ1FyTG1MUVow?oc=5)
 
@@ -81,6 +101,16 @@ last_modified_at: 2026-12-21
 <span class="news-basis">対応：「咽頭炎」→ 既存の適応症</span>
 
 出典: [山陽新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05SldhYTRtOXFVSTBtTGhlM3hLNTNhcDdPc25CS2YxNUxPU0ROMjRxa0xzbUp5VDU5cUpjRmtVWmljak45VGI5SGlMVllBWWYzUHZOZDlXU0N5Yi1hOW5ZbnVjMnRUUVE?oc=5)
+
+---
+
+### [高齢者の肺炎球菌ワクチン定期接種が変わった！ - Medical Tribune](https://news.google.com/rss/articles/CBMiekFVX3lxTFBpY241TmpNbEVhMngtWnNOWDluV0thV3o3UWQ0bzRTOXlUOU85WUlwb0ozV0hxZDlGOEwxazVNQjF0ckJvN0tBb29BSGxERFV3U0h3eWZ1ZDJBUUF0RDhmSWI4YWlONEdZcGlMZzZsTTZ6OEZLdVVKd21B?oc=5)
+
+2026-12-18 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [Medical Tribune](https://news.google.com/rss/articles/CBMiekFVX3lxTFBpY241TmpNbEVhMngtWnNOWDluV0thV3o3UWQ0bzRTOXlUOU85WUlwb0ozV0hxZDlGOEwxazVNQjF0ckJvN0tBb29BSGxERFV3U0h3eWZ1ZDJBUUF0RDhmSWI4YWlONEdZcGlMZzZsTTZ6OEZLdVVKd21B?oc=5)
 
 ---
 

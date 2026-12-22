@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "デキストロメトルファン臭化水素酸塩細粒１０％「ツルハラ」 に関する健康ニュース。予測適応症 5 件。"
 permalink: /news/dextromethorphan/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # デキストロメトルファン臭化水素酸塩細粒１０％「ツルハラ」 関連ニュース
@@ -38,6 +38,46 @@ last_modified_at: 2026-12-21
 </div>
 
 ## 関連ニュース（50 件）
+
+### [高齢者の肺炎予防 新たなワクチン接種を【もっと広がる クスリの世界】](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TbU81bG1wcm1ULUQtX2JfZ3E0N0RrOTZrbHMxMzFpOXFudjdaUTVQQUZoRndxSkNCNDcwdnhvOGM1NmJHdnhOQTRMV21UQQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [静岡新聞DIGITAL](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TbU81bG1wcm1ULUQtX2JfZ3E0N0RrOTZrbHMxMzFpOXFudjdaUTVQQUZoRndxSkNCNDcwdnhvOGM1NmJHdnhOQTRMV21UQQ?oc=5)
+
+---
+
+### [ジアフー村の保健所では、子供たちに肺炎球菌ワクチンを接種している。](https://news.google.com/rss/articles/CBMijwFBVV95cUxNY1dkNXE5aWU0ZGdlN21uZ09DakRtNFVINUIyU3dRVHJ2emIzdjNueTZUVk11WWJpMXNMVE9id2lFd1pXUkpTNDc1ZVNmME5Xc0VPcUoxYUdseFQ3WDVUZUd1S0lNZkhSTWFyaGR2YWY0Mm5tNFhvaEluRHpwTWM5MFFFX1FJRzU4U1c1SlQyNA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxNY1dkNXE5aWU0ZGdlN21uZ09DakRtNFVINUIyU3dRVHJ2emIzdjNueTZUVk11WWJpMXNMVE9id2lFd1pXUkpTNDc1ZVNmME5Xc0VPcUoxYUdseFQ3WDVUZUd1S0lNZkhSTWFyaGR2YWY0Mm5tNFhvaEluRHpwTWM5MFFFX1FJRzU4U1c1SlQyNA?oc=5)
+
+---
+
+### [結核の予防と対策のための財源は、多くの困難に直面している。](https://news.google.com/rss/articles/CBMiogFBVV95cUxNV3A0bmdLVmllTFB6U0RsSVU2eHRpYU05TDVxcGFLaFBweElmQ19CdFlVWmhUZmdCVmRjV3ZobVlqNUhyTFNQWlhNeU5lSkpaT1JXUGJ3LWRYVjVTNXduY1FUamlWaGFXakdCdlBESmdiZGlaczkzczRhMUczejM4aHdFc2s1NmZ2VUhacXQ2RGNWLUNaR0xzZjJIOGl3VnZGSHc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">結核</span>
+
+<span class="news-basis">対応：「結核」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxNV3A0bmdLVmllTFB6U0RsSVU2eHRpYU05TDVxcGFLaFBweElmQ19CdFlVWmhUZmdCVmRjV3ZobVlqNUhyTFNQWlhNeU5lSkpaT1JXUGJ3LWRYVjVTNXduY1FUamlWaGFXakdCdlBESmdiZGlaczkzczRhMUczejM4aHdFc2s1NmZ2VUhacXQ2RGNWLUNaR0xzZjJIOGl3VnZGSHc?oc=5)
+
+---
+
+### [脳結核、精巣結核、その他4つの疾患により、61歳の男性が重篤な状態に陥っている。](https://news.google.com/rss/articles/CBMioAFBVV95cUxPcXJpVEFmOWo3RkppOTVPNDhGWHZzYlppTFlKaHVSOGpud0EtT0dXd3F2Qmlxd09hQ09SZWVZOElIcGhlQXREUmhod0ZTRUIwVlozdmVBd2tSdDhhN29lV25kdDM0SVdXck9PamJkOEhfZjhJMlVJVzN1cGFIMDlEa0hndHVLZDV6aXB6S0ZwS2RnZVN6cDRuZm5Kc3A4WXpi?oc=5)
+
+2026-12-21 <span class="news-indication-tag">結核</span>
+
+<span class="news-basis">対応：「結核」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxPcXJpVEFmOWo3RkppOTVPNDhGWHZzYlppTFlKaHVSOGpud0EtT0dXd3F2Qmlxd09hQ09SZWVZOElIcGhlQXREUmhod0ZTRUIwVlozdmVBd2tSdDhhN29lV25kdDM0SVdXck9PamJkOEhfZjhJMlVJVzN1cGFIMDlEa0hndHVLZDV6aXB6S0ZwS2RnZVN6cDRuZm5Kc3A4WXpi?oc=5)
+
+---
 
 ### [風邪への抗菌薬削減、高齢者の死亡は増えた？｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pV0hKZjBTaVRNcWtpSGNyLVExOXo0alZHbFZrREFzaWFtOVloVWFKWWY4UWRJZEVaYXk2ZnktdXg1dnhCV3g0UjV2X0QyR0tiTGNVLTJRMVZHZXo5dWlN?oc=5)
 
@@ -159,6 +199,16 @@ last_modified_at: 2026-12-21
 
 ---
 
+### [その発熱、本当にただの風邪？ 国内で再流行の「エムポックス（サル痘）」、症状・潜伏期間・感染経路 - All About（オールアバウト）](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5xcXFmWWtJNi14eWMzQy1IRGdfRzJoU1NwSi1PcWRBR0RMWHZ1U0dURWtNal96bDF2VmdCdzZkd0FfWGl0Y1RvemVMQWg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
+出典: [All About（オールアバウト）](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5xcXFmWWtJNi14eWMzQy1IRGdfRzJoU1NwSi1PcWRBR0RMWHZ1U0dURWtNal96bDF2VmdCdzZkd0FfWGl0Y1RvemVMQWg?oc=5)
+
+---
+
 ### [その発熱、本当にただの風邪？ 国内で再流行の「エムポックス（サル痘）」、症状・潜伏期間・感染経路 - All About（オールアバウト）](https://news.google.com/rss/articles/CBMizgFBVV95cUxPUDF6TWxHUHNkRDRIZWRjZ21LZlBlb1BmYWkyRzVFbVg3M05RU3hHYk91ay01dEVRU0w0SkxUNVdUMDRtSXFaTG1HeFg1UEgyUmp3RU45X0oxVi1uVGcwZE4wUmZqdFJjeEVJUDJua3ZIX0dTdHlGNHBDT1JfX1FLWnhNYTZPQTAwREtla0VYNUhyRHUwUXZUUXNiUEdRM0lhMEhvcDlTMUw3bjF6Rm94U2RNTTBTUkF2anFtQjhzbFZ3UjdxQTBsVUhfZjkxZw?oc=5)
 
 2026-12-18 <span class="news-indication-tag">風邪</span>
@@ -199,6 +249,16 @@ last_modified_at: 2026-12-21
 
 ---
 
+### [高齢者の肺炎球菌ワクチン定期接種が変わった！ - Medical Tribune](https://news.google.com/rss/articles/CBMiekFVX3lxTFBpY241TmpNbEVhMngtWnNOWDluV0thV3o3UWQ0bzRTOXlUOU85WUlwb0ozV0hxZDlGOEwxazVNQjF0ckJvN0tBb29BSGxERFV3U0h3eWZ1ZDJBUUF0RDhmSWI4YWlONEdZcGlMZzZsTTZ6OEZLdVVKd21B?oc=5)
+
+2026-12-18 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [Medical Tribune](https://news.google.com/rss/articles/CBMiekFVX3lxTFBpY241TmpNbEVhMngtWnNOWDluV0thV3o3UWQ0bzRTOXlUOU85WUlwb0ozV0hxZDlGOEwxazVNQjF0ckJvN0tBb29BSGxERFV3U0h3eWZ1ZDJBUUF0RDhmSWI4YWlONEdZcGlMZzZsTTZ6OEZLdVVKd21B?oc=5)
+
+---
+
 ### [おたふくかぜワクチンなど定期接種化へ 厚労省](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIT1ZDUUZsbWt2VW1CQTE3QUxZZ0ZFelVGcHpYN1JIQjBrUk9xVkdlRlk0by0xeE9LN0tNUzFZZWJPSno3VFlQTWJ4VFhwcFZ2SzNfc2lfQUtlQktTRzVF?oc=5)
 
 2026-12-17 <span class="news-indication-tag">かぜ</span>
@@ -216,6 +276,16 @@ last_modified_at: 2026-12-21
 <span class="news-basis">対応：「気管支炎」→ 既存の適応症</span>
 
 出典: [NHK ONE](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XSFBadmpxeVNEWGhQMHdPSi1NM3BZM3QwU1pnZ01PSEZvY1gzSzd3ejNSLWtmbkpQY1VjVmRTNFFfN1pLbWtRRlJfcTlDLV9FN0plRWFfdVJrQ3ktdFZJ?oc=5)
+
+---
+
+### [【闘病】おたふく風邪だと思った頬の腫れ 正体は咬筋に発生した希少がん『滑膜肉腫』](https://news.google.com/rss/articles/CBMiekFVX3lxTE0tOTBVX2ZkeDdjdzFaX2dXZEZMempNc0lkdV9NT1l6Qmg4WW96bUxrckR2bVVLRWJyT19zbmhxaXk0aERzSGEtTjZ4T0w0Wk5KNk1VbGIyUHdzbmFWYTNZZ2pOVjhIaTl1Y0VUWTJXQ2xYNThkM3ZIWVN3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
+出典: [メディカルドック](https://news.google.com/rss/articles/CBMiekFVX3lxTE0tOTBVX2ZkeDdjdzFaX2dXZEZMempNc0lkdV9NT1l6Qmg4WW96bUxrckR2bVVLRWJyT19zbmhxaXk0aERzSGEtTjZ4T0w0Wk5KNk1VbGIyUHdzbmFWYTNZZ2pOVjhIaTl1Y0VUWTJXQ2xYNThkM3ZIWVN3?oc=5)
 
 ---
 
@@ -466,76 +536,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9ncE1lblJrY1hrRHJXdkEwMUNlUE1tSXBoSUlQVEhfM0xTeEF2T2VUdXo2T1otNDVnNjYzSU1MRVJkSGVXMTNVTENNMVFmY016MUJhWnRCZWlHblBiTURNTnFsdkdmVTJFbUktbXBIUmVzOTFZNms0MjRkSGo5dWs?oc=5)
-
----
-
-### [＜画像4 / 4＞Negicco×ヒャダイン！かぜ薬CMの“あるある”を盛り込んだMVが公開！](https://news.google.com/rss/articles/CBMiakFVX3lxTE5uSHg0T296UGV1U1lIYzJOYzNCcXhJTklyeEhmRi1QRVU3Z0ZWeFhIYlQxdTBiUl9pcHVDNmhLbURRZkxDUUNsbFFUTUtGOG92QlozeXFub09ZZF9JTTFFajloWHYzRmRiSkE?oc=5)
-
-2026-12-15 <span class="news-indication-tag">かぜ</span>
-
-<span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMiakFVX3lxTE5uSHg0T296UGV1U1lIYzJOYzNCcXhJTklyeEhmRi1QRVU3Z0ZWeFhIYlQxdTBiUl9pcHVDNmhLbURRZkxDUUNsbFFUTUtGOG92QlozeXFub09ZZF9JTTFFajloWHYzRmRiSkE?oc=5)
-
----
-
-### [金沢・小松・かほくの小学校5校で集団かぜ 「29人中16人が欠席」の学級も (石川テレビ)](https://news.google.com/rss/articles/CBMijgFBVV95cUxOMnAzc3pKVGF1SE52a0NvVklnWTkxNEtvYjhXQVRDOEJVdnZqblJkOU1FS2dUS1FkUkdhd2xnNHFRZ2M3WE5QMEZ6RG5QTmIzUFQ3OWkxdHBXRW15NllmTjZ2OHRONUxkT195OGRUXzhGczQyRnN6anl6VXJhTnBGX0hGQXlLYzV6RVRpMGVn?oc=5)
-
-2026-12-15 <span class="news-indication-tag">かぜ</span>
-
-<span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOMnAzc3pKVGF1SE52a0NvVklnWTkxNEtvYjhXQVRDOEJVdnZqblJkOU1FS2dUS1FkUkdhd2xnNHFRZ2M3WE5QMEZ6RG5QTmIzUFQ3OWkxdHBXRW15NllmTjZ2OHRONUxkT195OGRUXzhGczQyRnN6anl6VXJhTnBGX0hGQXlLYzV6RVRpMGVn?oc=5) · [FNNプライムオンライン](https://news.google.com/rss/articles/CBMiTkFVX3lxTE42Sjl2Ymh0V3JobnFxUWNqZFNaZks0ZnItcHdMT2ZYQWtTdkFSNUpBNk9jV3NTOGllUHR6M2RVRldGYjJUYkhyWFN6MmZEdw?oc=5)
-
----
-
-### [画像2 / 21＞広々豪華シート！カフェ車両！快適空間で電車旅ができる近鉄観光特急「しまかぜ」が3/21（木）運行開始！](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ndEp0LWZSSFNpYWNkQVA5bmVfRW9YclhiM3dqcGJneFNuTTRhbmtkYTN4N2VMdFNIYzV0MUZZWXR4dEJtNGhzLTc2enctbTdya1ZpeUhrU1B5dnpDYjFZRTVHdVV1VHRG?oc=5)
-
-2026-12-15 <span class="news-indication-tag">かぜ</span>
-
-<span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ndEp0LWZSSFNpYWNkQVA5bmVfRW9YclhiM3dqcGJneFNuTTRhbmtkYTN4N2VMdFNIYzV0MUZZWXR4dEJtNGhzLTc2enctbTdya1ZpeUhrU1B5dnpDYjFZRTVHdVV1VHRG?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GZGNHX3Nnc2tLcElVV2hDblhvOXpsUXNvRFlaRG5ydTVNZkxIbDRjZ3ZLejNBQk1ENzlvNjU0NExuT2xLSlhRdE5KUTdFNDBMSS1zZEM2aHBHUE4tWGtRTTZXVGtIdE9a?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ucVNLOFVCTmFnbTZ4MnNMNHlRNHJ3cG4waXFtNVB3U3pqVEtBbU56T3BuLVZhNVRFV3dDVWwxaHFrd3c2RGhTQmI1aWRXRlE5NDBxTGhrNGg2NG9KdG1rajIxOW44bEsw?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9YZ1dMbHdWN3lHWmxlMnhuVzhZVXB6amRhN28tM3BSV3QydFFXeFNLVlRLZWdtSDBrVzB0YnV2WWdPRWVfbFA5Y2JjajQyT3M4Z1o3ZlM1WUtiRFE1dUtyQWdodS0tREhN?oc=5)
-
----
-
-### [おたふくかぜ定期接種へ ２０２７年度、ＲＳ抗体薬も](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaOGhnSlA1WnpQTlNNZkpJeTU2Y0k1TjFLaEhpTGUzb01xSlJiaU5tbTVjOVV4ZWc1S3FET0NsSFNMTHo2clBUTHJFTllNNVk?oc=5)
-
-2026-12-15 <span class="news-indication-tag">かぜ</span>
-
-<span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
-
-出典: [福島民報デジタル](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaOGhnSlA1WnpQTlNNZkpJeTU2Y0k1TjFLaEhpTGUzb01xSlJiaU5tbTVjOVV4ZWc1S3FET0NsSFNMTHo2clBUTHJFTllNNVk?oc=5)
-
----
-
-### [冬の呼吸器疾患予防：免疫力を高め、危険な兆候を見逃さないようにしましょう。](https://news.google.com/rss/articles/CBMingFBVV95cUxPYmFTLWlYT1pEZGdFVWRXWGNvVHE2RmJHZXhBWU5OT2Z2blZmOWJZRW5qVDg5SGJzUFBwWU5MSU5CeFNqeG1mQzY0dEZoaGx6LVk4ZHc2Qmw4UVBFV19udXprODB5QUk2aHJHVE02emdOTVJqNEM1cm9ZX3NDcjc4X2ZiYVBpVWZvN2VnSnpYY0xqREhJeHZhd3ZsMy03dw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPYmFTLWlYT1pEZGdFVWRXWGNvVHE2RmJHZXhBWU5OT2Z2blZmOWJZRW5qVDg5SGJzUFBwWU5MSU5CeFNqeG1mQzY0dEZoaGx6LVk4ZHc2Qmw4UVBFV19udXprODB5QUk2aHJHVE02emdOTVJqNEM1cm9ZX3NDcjc4X2ZiYVBpVWZvN2VnSnpYY0xqREhJeHZhd3ZsMy03dw?oc=5)
-
----
-
-### [RSウイルス「抗体製剤」来年4月にも定期接種開始へ 赤ちゃん重症化の恐れ おたふくかぜワクチンも定期接種化の方針 厚労省](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LQXV0MFoyTC1nTXZZallJV2FseDFxYjZrYTAzMjk4ZUpqQlFINEFrNkl3MDktMWFTNDBTNGtsYnU0eWs2NE9nbzNkSW9Tb0s0eTJMdlFQQ2I2UnNy?oc=5)
-
-2026-12-14 <span class="news-indication-tag">かぜ</span>
-
-<span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
-
-出典: [Infoseek](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LQXV0MFoyTC1nTXZZallJV2FseDFxYjZrYTAzMjk4ZUpqQlFINEFrNkl3MDktMWFTNDBTNGtsYnU0eWs2NE9nbzNkSW9Tb0s0eTJMdlFQQ2I2UnNy?oc=5)
-
----
-
-### [おたふくかぜワクチンを定期接種に、厚労省部会が了承 空白解消へ](https://news.google.com/rss/articles/CBMibEFVX3lxTE9mLU5CQVo1dW9maXJpMUttT05GWUZJQTBkbG94SUdjOFRaYUg2by1vN2kzeVdTQ3lPVTZpX01KUVh5THdhYk5hcHE1VjJmWldDX0EzXzFuMDRwbGhGNWdfblNULVpydnB1OW5vaw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">かぜ</span>
-
-<span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
-
-出典: [日本経済新聞](https://news.google.com/rss/articles/CBMibEFVX3lxTE9mLU5CQVo1dW9maXJpMUttT05GWUZJQTBkbG94SUdjOFRaYUg2by1vN2kzeVdTQ3lPVTZpX01KUVh5THdhYk5hcHE1VjJmWldDX0EzXzFuMDRwbGhGNWdfblNULVpydnB1OW5vaw?oc=5)
 
 ---
 

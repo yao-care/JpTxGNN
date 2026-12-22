@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "肝臓がん (liver sarcoma) 関連ニュース"
+title: "肝がん (liver sarcoma) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "肝臓がん (liver sarcoma) に関する健康ニュース。ニュース 23 件、関連医薬品 1 件。"
+description: "肝がん (liver sarcoma) に関する健康ニュース。ニュース 27 件、関連医薬品 1 件。"
 permalink: /news/liver-sarcoma/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
-# 肝臓がん (liver sarcoma) 関連ニュース
+# 肝がん (liver sarcoma) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="肝臓がん (liver sarcoma) に関するニュースは？">
-<strong>肝臓がん (liver sarcoma)</strong> には現在 <strong>23 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<p class="key-answer" data-question="肝がん (liver sarcoma) に関するニュースは？">
+<strong>肝がん (liver sarcoma)</strong> には現在 <strong>27 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「肝臓がん」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「肝がん」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,31 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## 関連ニュース（23 件）
+## 関連ニュース（27 件）
+
+### [韓国、肝がんNK細胞と慢性腎臓病幹細胞の臨床研究を適合と判断](https://news.google.com/rss/articles/CBMitwFBVV95cUxNMVF5RFFQV3JfTGxSWFJpRVhURkd4aGJ6cnBPckZwMVdBUTVvLWItNGIweWlPdFMtS0NJUFpmQ1p6YXMxdlFhcFlURnRvbFJRcTVuRWFSeDFzLVBZVC1VVk9WbkFUM0dCLTltMkFna1NjMGNIbk02YWZwcmRXZjJfWF9URElNUEhmNHVSdG5nbHhPanB1enV2NzJrd0RtVVZJLTlNSUk4RnEtRkNCYW5UYXBTTlM5Szg?oc=5)
+
+2026-12-20
+
+出典: [더파마뉴스](https://news.google.com/rss/articles/CBMitwFBVV95cUxNMVF5RFFQV3JfTGxSWFJpRVhURkd4aGJ6cnBPckZwMVdBUTVvLWItNGIweWlPdFMtS0NJUFpmQ1p6YXMxdlFhcFlURnRvbFJRcTVuRWFSeDFzLVBZVC1VVk9WbkFUM0dCLTltMkFna1NjMGNIbk02YWZwcmRXZjJfWF9URElNUEhmNHVSdG5nbHhPanB1enV2NzJrd0RtVVZJLTlNSUk4RnEtRkNCYW5UYXBTTlM5Szg?oc=5)
+
+---
+
+### [近大医学部 工藤正俊が「Highly Ranked Scholars」に6年連続選出 過去5年間の研究実績で肝細胞がん・肝がんの2領域で世界1位](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTzYxN0hJRFJ2R3hnbFJXRjdpQThFNFI1cWlobGt3QXFMU1pBVGlLX1Y2RVNNQy01ZG00akN1TjZZZHdQb01leV90UndEY2lhdFdubUthaWg0aTM1Smtjd0h1ZzhzUndFZ3c1NGZZWkVpcW5EWUFQY0NfVHo3cjJOMllRVzZ6SzJt?oc=5)
+
+2026-12-19
+
+出典: [北海道新聞デジタル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTzYxN0hJRFJ2R3hnbFJXRjdpQThFNFI1cWlobGt3QXFMU1pBVGlLX1Y2RVNNQy01ZG00akN1TjZZZHdQb01leV90UndEY2lhdFdubUthaWg0aTM1Smtjd0h1ZzhzUndFZ3c1NGZZWkVpcW5EWUFQY0NfVHo3cjJOMllRVzZ6SzJt?oc=5)
+
+---
+
+### [韓国、肝がんと慢性腎臓病の細胞治療研究を承認](https://news.google.com/rss/articles/CBMigAFBVV95cUxOT1YwMkswX2pJcC0tbUlmYUVnZDdSUHZWc2NrajlBQ1lmUEtkc3BrLXRvX2JJZUZsNDdpNHU2d3NabmtBSENHQTV1MDVRNC1jNHl4MG95clZGZWNKbUMxUTRMaTFVMlZFeF9reUQzVzdqRUcxRExLeHVhZTdxMkxQc9IBlAFBVV95cUxQMVp6WDJ4ZWpXMGlqTlpCUzh3X2x2ajdoeU5QNTBXSzVVMDVXaEcyNnJsdmQ5elM4MGNoX3dkSk93UGk3Y1pFREZfUC1HZjcxVVQxWFZ2M3FXNnVmdWxUcThySmFINEhYZWxGZFJleUhtaUl6YzZkSnRUZHRQMi1NSTlHV25SVVBTSUV2c0ljQS1KYUx3?oc=5)
+
+2026-12-18
+
+出典: [Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxOT1YwMkswX2pJcC0tbUlmYUVnZDdSUHZWc2NrajlBQ1lmUEtkc3BrLXRvX2JJZUZsNDdpNHU2d3NabmtBSENHQTV1MDVRNC1jNHl4MG95clZGZWNKbUMxUTRMaTFVMlZFeF9reUQzVzdqRUcxRExLeHVhZTdxMkxQc9IBlAFBVV95cUxQMVp6WDJ4ZWpXMGlqTlpCUzh3X2x2ajdoeU5QNTBXSzVVMDVXaEcyNnJsdmQ5elM4MGNoX3dkSk93UGk3Y1pFREZfUC1HZjcxVVQxWFZ2M3FXNnVmdWxUcThySmFINEhYZWxGZFJleUhtaUl6YzZkSnRUZHRQMi1NSTlHV25SVVBTSUV2c0ljQS1KYUx3?oc=5)
+
+---
 
 ### [肝臓がんは肝硬変がなくても発症する可能性があります。B型肝炎ウイルスに感染している場合は、決して油断しないでください。](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZjAxOXhzOU9iT0xuSmd1enFHSjhRMi1zNlphUVUxYjdfRGN0N194bzdaZndQYUhvR2ktMEQ4N1FWVXVxMGdYcUVkMUNBcVNPb2VEWGcyX1BWc0R5eDExYS1mVmptSVcxT0ZSVzA2S09rcXRPNFcyU2t5TXJNck5qY29UbzludjdVMUMtaU5ySHJ3ZWN4WXZSSzgweTNuLVE?oc=5)
 
@@ -45,6 +69,14 @@ last_modified_at: 2026-12-18
 2026-12-17
 
 出典: [医学情報・医療情報 UMIN](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FSTNyc3hmMVZWeWFfQmxsZEF6WF9fOHB0Z3hIODJYeldTZTZoVXk2VGM2eGYxQ2tLS2lRWmdJVUpXUy1JcFczdzFOb2piNXNSRW9KVnh2MXh3RkV6REpxOGh3?oc=5)
+
+---
+
+### [肝がん・重度肝硬変医療費助成（肝がん・重度肝硬変治療研究促進事業）について](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BYmFkejFIeHQzb3BoTGE4NklyQ2lwZzI1NW96c2lBX1ZxRlFCRjJlaENIeGtobGEtU0xHRlJsQmNFUEhQMkl4ZnMxWVJ5dURjd2tzWFFLR3IySFl1Y19z?oc=5)
+
+2026-12-17
+
+出典: [兵庫県](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BYmFkejFIeHQzb3BoTGE4NklyQ2lwZzI1NW96c2lBX1ZxRlFCRjJlaENIeGtobGEtU0xHRlJsQmNFUEhQMkl4ZnMxWVJ5dURjd2tzWFFLR3IySFl1Y19z?oc=5)
 
 ---
 

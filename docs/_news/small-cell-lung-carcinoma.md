@@ -3,9 +3,9 @@ layout: default
 title: "肺がん (small cell lung carcinoma) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "肺がん (small cell lung carcinoma) に関する健康ニュース。ニュース 41 件、関連医薬品 16 件。"
+description: "肺がん (small cell lung carcinoma) に関する健康ニュース。ニュース 46 件、関連医薬品 16 件。"
 permalink: /news/small-cell-lung-carcinoma/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # 肺がん (small cell lung carcinoma) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="肺がん (small cell lung carcinoma) に関するニュースは？">
-<strong>肺がん (small cell lung carcinoma)</strong> には現在 <strong>41 件</strong>の関連ニュースと 16 件の関連医薬品があります。
+<strong>肺がん (small cell lung carcinoma)</strong> には現在 <strong>46 件</strong>の関連ニュースと 16 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -52,7 +52,47 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## 関連ニュース（41 件）
+## 関連ニュース（46 件）
+
+### [日本肺がん市場、2035年に137億8,063万米ドルへ拡大予測 個別化医療と次世代抗がん剤が変える製薬・医療産業の成長戦略](https://news.google.com/rss/articles/CBMiT0FVX3lxTE42SG9OdjNXa1VCVnhaaFc2cWdaeDZITTJXMUdJclV5ZE1OeWhyRkJvT3BuX3lRQWJpOTEzME5UdFk1YzllNTJkS0ZwQ3pFS0k?oc=5)
+
+2026-12-22
+
+出典: [Newscast.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTE42SG9OdjNXa1VCVnhaaFc2cWdaeDZITTJXMUdJclV5ZE1OeWhyRkJvT3BuX3lRQWJpOTEzME5UdFk1YzllNTJkS0ZwQ3pFS0k?oc=5)
+
+---
+
+### [健診で『肺に影あり・要精密検査』と指摘された50代女性→「もしかして肺がんかも」慌てて受診すると…発覚した“驚きの病名”](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3Wk8xSk1vSlFsVld1bk1QUnk1TlVjX25jdVduWFcxWXZ5cXlzVzA3MTFNQlZmb0hxS1pKaTlQdGhPWF8xSG9veEIwWnF2cGc?oc=5)
+
+2026-12-22
+
+出典: [TRILL](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3Wk8xSk1vSlFsVld1bk1QUnk1TlVjX25jdVduWFcxWXZ5cXlzVzA3MTFNQlZmb0hxS1pKaTlQdGhPWF8xSG9veEIwWnF2cGc?oc=5)
+
+---
+
+### [75歳以上のStageIII NSCLC、連日低用量カルボプラチン併用CRTを支持（JCOG1914最終解析）／日本肺癌学会](https://news.google.com/rss/articles/CBMiX0FVX3lxTE90QUlSbGc0SEk3NFp4d2xyMUJhUEpzaUplQUFxbzRjcVBtRlgxZHhnVXh4YktsQnFaMUxiMlV0bzZQWDdYY1BsZktHWGs1YU5wUG5xaVRPTXVnZHRRMEpN?oc=5)
+
+2026-12-21
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE90QUlSbGc0SEk3NFp4d2xyMUJhUEpzaUplQUFxbzRjcVBtRlgxZHhnVXh4YktsQnFaMUxiMlV0bzZQWDdYY1BsZktHWGs1YU5wUG5xaVRPTXVnZHRRMEpN?oc=5)
+
+---
+
+### [日本の腫瘍内科を切り開いた肺がん治療のパイオニア 中川和彦氏を特集 DOCTOR'S MAGAZINE ドクターズマガジン11月号発刊](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mWkp1NWJFaktYSTJ0NjRSTEVzNnNPZWxHdXlRTU82dG53aWRzMDUzOTNpQ0dKcEh6b2VSZkFITTFyMDAzcVBRWG9ac3Jxa1p5S3ZKbTQwbWVSTHM?oc=5)
+
+2026-12-21
+
+出典: [朝日新聞](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mWkp1NWJFaktYSTJ0NjRSTEVzNnNPZWxHdXlRTU82dG53aWRzMDUzOTNpQ0dKcEh6b2VSZkFITTFyMDAzcVBRWG9ac3Jxa1p5S3ZKbTQwbWVSTHM?oc=5)
+
+---
+
+### [T-BOLAN、ベーシスト・上野博文が脳梗塞で入院 25年にはステージ4の肺がんを公表していた](https://news.google.com/rss/articles/CBMib0FVX3lxTE5abElEV1RzNGx1TFFwbnhhbll3Q0Jwd0lfSFFlTEtCMy15ZDd6THBrMUpOaWhuNlA0UVhkNGNGVVVrUUFwTTc4NlFRS2Vpa0VsUGQ1LTJOR3lGRTN0a3R3MzR3MGtWdjNROHBpbm5ITQ?oc=5)
+
+2026-12-20
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTE5abElEV1RzNGx1TFFwbnhhbll3Q0Jwd0lfSFFlTEtCMy15ZDd6THBrMUpOaWhuNlA0UVhkNGNGVVVrUUFwTTc4NlFRS2Vpa0VsUGQ1LTJOR3lGRTN0a3R3MzR3MGtWdjNROHBpbm5ITQ?oc=5)
+
+---
 
 ### [ジェンキュリクス、肺がん「METエクソン14スキッピング」診断製品で食品医薬品安全処（MFDS）から初承認](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5EdE9na20zMTFvSHlmZWV0TTI2UFA4dmg0S2RoTmlqWEJiX2tPQ0NjemVYZ2hTSF9PRE9jalRSN1NMYUJOWERIaklGWG5NR2s?oc=5)
 

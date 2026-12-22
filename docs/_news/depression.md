@@ -3,9 +3,9 @@ layout: default
 title: "うつ病 (depression) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "うつ病 (depression) に関する健康ニュース。ニュース 9 件、関連医薬品 11 件。"
+description: "うつ病 (depression) に関する健康ニュース。ニュース 10 件、関連医薬品 11 件。"
 permalink: /news/depression/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-22
 ---
 
 # うつ病 (depression) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="うつ病 (depression) に関するニュースは？">
-<strong>うつ病 (depression)</strong> には現在 <strong>9 件</strong>の関連ニュースと 11 件の関連医薬品があります。
+<strong>うつ病 (depression)</strong> には現在 <strong>10 件</strong>の関連ニュースと 11 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## 関連ニュース（9 件）
+## 関連ニュース（10 件）
+
+### [日本で承認されている用量で、どの抗うつ薬が効果的で安全か？](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iMTZrcmNRUW5jYk5GaG8xVkNwMldBZXg2OEtROVNmR2c5QWN3QXF5eElPcXBNclZYY3hFR09GWWowak1MeGpfX2dqN19Wd01PS0VidlN5b21hdGRiQWc?oc=5)
+
+2026-12-21
+
+出典: [沖縄タイムス社](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iMTZrcmNRUW5jYk5GaG8xVkNwMldBZXg2OEtROVNmR2c5QWN3QXF5eElPcXBNclZYY3hFR09GWWowak1MeGpfX2dqN19Wd01PS0VidlN5b21hdGRiQWc?oc=5)
+
+---
 
 ### [「体の中に時限爆弾が」河本準一が明かす3度め「膵炎」からの復帰…パニック障害、うつ病でも「光は見えている」未来日記を書かなくなった理由とは](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MVG1kYlJjMW9SM3A3TWVTVW4tQ1lCN19JX0RTamU2dWJsQmZCMHdKendvT1o1N28tX29yR1JnZ3czYjdOZzBFSVBVZHpoSE5sX0lZbVQtcDBjQnZhUHlOQ2lPaFQ?oc=5)
 

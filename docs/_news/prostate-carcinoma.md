@@ -3,9 +3,9 @@ layout: default
 title: "前立腺がん (prostate carcinoma) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "前立腺がん (prostate carcinoma) に関する健康ニュース。ニュース 7 件、関連医薬品 3 件。"
+description: "前立腺がん (prostate carcinoma) に関する健康ニュース。ニュース 8 件、関連医薬品 3 件。"
 permalink: /news/prostate-carcinoma/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-22
 ---
 
 # 前立腺がん (prostate carcinoma) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="前立腺がん (prostate carcinoma) に関するニュースは？">
-<strong>前立腺がん (prostate carcinoma)</strong> には現在 <strong>7 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>前立腺がん (prostate carcinoma)</strong> には現在 <strong>8 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-14
 </ul>
 </div>
 
-## 関連ニュース（7 件）
+## 関連ニュース（8 件）
+
+### [初期前立腺がんで監視療法中に、PSA値が上昇した70代男性　手術か放射線療法か　がん電話相談から(産経新聞)](https://news.yahoo.co.jp/articles/751cdfbe19173a9b0cfa8cfec60005846f962001?source=rss)
+
+2026-12-22
+
+出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/751cdfbe19173a9b0cfa8cfec60005846f962001?source=rss)
+
+---
 
 ### [前立腺がんの凍結治療法、京都府立医科大学が確立…体への負担軽く「機能を維持できる」（読売新聞オンライン）](https://news.google.com/rss/articles/CBMif0FVX3lxTFBfSEhIajFnWUIxZmNaamx0WFpOUF8yTmdnZV9xTzBaODA1SDRZSWJzaEZCWXIyQ0Q1X1B3X3c4djRRR3FOUXhILVRDNFliMmFCMHFVN0tYLXpwZGN0WmFaRlJUMFI0WUZsNTQwOUExMXVhOFhNVVloX1RnS0hCT00?oc=5)
 

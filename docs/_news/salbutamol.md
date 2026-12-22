@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Salbutamol に関する健康ニュース。予測適応症 8 件。"
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Salbutamol 関連ニュース
@@ -112,6 +112,16 @@ last_modified_at: 2026-12-21
 
 ---
 
+### [その発熱、本当にただの風邪？ 国内で再流行の「エムポックス（サル痘）」、症状・潜伏期間・感染経路 - All About（オールアバウト）](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5xcXFmWWtJNi14eWMzQy1IRGdfRzJoU1NwSi1PcWRBR0RMWHZ1U0dURWtNal96bDF2VmdCdzZkd0FfWGl0Y1RvemVMQWg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
+
+出典: [All About（オールアバウト）](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5xcXFmWWtJNi14eWMzQy1IRGdfRzJoU1NwSi1PcWRBR0RMWHZ1U0dURWtNal96bDF2VmdCdzZkd0FfWGl0Y1RvemVMQWg?oc=5)
+
+---
+
 ### [その発熱、本当にただの風邪？ 国内で再流行の「エムポックス（サル痘）」、症状・潜伏期間・感染経路 - All About（オールアバウト）](https://news.google.com/rss/articles/CBMizgFBVV95cUxPUDF6TWxHUHNkRDRIZWRjZ21LZlBlb1BmYWkyRzVFbVg3M05RU3hHYk91ay01dEVRU0w0SkxUNVdUMDRtSXFaTG1HeFg1UEgyUmp3RU45X0oxVi1uVGcwZE4wUmZqdFJjeEVJUDJua3ZIX0dTdHlGNHBDT1JfX1FLWnhNYTZPQTAwREtla0VYNUhyRHUwUXZUUXNiUEdRM0lhMEhvcDlTMUw3bjF6Rm94U2RNTTBTUkF2anFtQjhzbFZ3UjdxQTBsVUhfZjkxZw?oc=5)
 
 2026-12-18 <span class="news-indication-tag">風邪</span>
@@ -179,6 +189,16 @@ last_modified_at: 2026-12-21
 <span class="news-basis">対応：「喘息」→ 既存の適応症</span>
 
 出典: [日テレNEWS NNN](https://news.google.com/rss/articles/CBMigwFBVV95cUxNRmswNnRGeDdVNENPY2dzdHJXTFkyNlVuemE1VUo2YjJRdV9qQlF2d1ZUYVhiZmI4eVl2Zzg5SGlkRkVpcHVNSVVuZ2E1emtwcHVwWHdFLVJvelpRTFBOV1gxOWpEeDhLUGpnTmsxVUlwMWJRTEJEaUJYd2RLUVlDVGN5SQ?oc=5)
+
+---
+
+### [【闘病】おたふく風邪だと思った頬の腫れ 正体は咬筋に発生した希少がん『滑膜肉腫』](https://news.google.com/rss/articles/CBMiekFVX3lxTE0tOTBVX2ZkeDdjdzFaX2dXZEZMempNc0lkdV9NT1l6Qmg4WW96bUxrckR2bVVLRWJyT19zbmhxaXk0aERzSGEtTjZ4T0w0Wk5KNk1VbGIyUHdzbmFWYTNZZ2pOVjhIaTl1Y0VUWTJXQ2xYNThkM3ZIWVN3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
+
+出典: [メディカルドック](https://news.google.com/rss/articles/CBMiekFVX3lxTE0tOTBVX2ZkeDdjdzFaX2dXZEZMempNc0lkdV9NT1l6Qmg4WW96bUxrckR2bVVLRWJyT19zbmhxaXk0aERzSGEtTjZ4T0w0Wk5KNk1VbGIyUHdzbmFWYTNZZ2pOVjhIaTl1Y0VUWTJXQ2xYNThkM3ZIWVN3?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">対応：「かぜ」→ 予測適応症「風邪 (common cold)」（L5）</span>
 
 出典: [AppMedia](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBzQlM3UnVqSDNDcll5UGw0ZkZ3WUlPdmcyMVJGZUUwU3BqNmw5LVRKcHUzLUJ3aUZsY0d0ZmZ6ZjZQS3FyRVlGVA?oc=5)
-
----
-
-### [（1）かぜや新型コロナで死ぬのは年寄りだけではない…男性は要注意｜160万人多死社会の意外な死因](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUYm1oWHg0WmpVRTdyVWtnTml3dFBtb2NUZVZONndiejRISWxwbUVwSS11MnNLMlhqbHlXUTdNYzNkbzJ5Qi1zRVprUm5nanNsTFY3QUZlX2ZsV3BKNmI1QWxfcnpqMU9L?oc=5)
-
-2026-12-11 <span class="news-indication-tag">かぜ</span>
-
-<span class="news-basis">対応：「かぜ」→ 予測適応症「風邪 (common cold)」（L5）</span>
-
-出典: [日刊ゲンダイDIGITAL](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUYm1oWHg0WmpVRTdyVWtnTml3dFBtb2NUZVZONndiejRISWxwbUVwSS11MnNLMlhqbHlXUTdNYzNkbzJ5Qi1zRVprUm5nanNsTFY3QUZlX2ZsV3BKNmI1QWxfcnpqMU9L?oc=5)
-
----
-
-### [新幹線レベルでくつろげる「豪華特急車両」に施された工夫とは？「しまかぜ」「青の交響曲(シンフォニー)」を運行する近畿日本鉄道に聞いてみた(1/2)](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lSEh4bWhncjZnSnpXUGUxeFE4MjFZeFlOQ1hhY3hiY0V1MjNPbXlOLVRqVVA5N1A4TXNYSlBwTmFnaFdSal9tR21yMWsyOHIxcVAyMW530gFbQVVfeXFMT0RIaUgtOEVJeEZRd1otUi01am9nb2x4VTR4aklqckJlV0hlSm5Qby1ZR09zdkxMdmtFUGgzRVhnTGFaOUpEWk04SjZpMVMwYk1TbkJMUXI4SThVYw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">かぜ</span>
-
-<span class="news-basis">対応：「かぜ」→ 予測適応症「風邪 (common cold)」（L5）</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lSEh4bWhncjZnSnpXUGUxeFE4MjFZeFlOQ1hhY3hiY0V1MjNPbXlOLVRqVVA5N1A4TXNYSlBwTmFnaFdSal9tR21yMWsyOHIxcVAyMW530gFbQVVfeXFMT0RIaUgtOEVJeEZRd1otUi01am9nb2x4VTR4aklqckJlV0hlSm5Qby1ZR09zdkxMdmtFUGgzRVhnTGFaOUpEWk04SjZpMVMwYk1TbkJMUXI4SThVYw?oc=5)
 
 ---
 

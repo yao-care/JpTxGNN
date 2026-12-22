@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "風邪 (common cold) に関する健康ニュース。ニュース 50 件、関連医薬品 3 件。"
 permalink: /news/common-cold/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # 風邪 (common cold) 関連ニュース
@@ -97,6 +97,14 @@ last_modified_at: 2026-12-21
 
 ---
 
+### [その発熱、本当にただの風邪？ 国内で再流行の「エムポックス（サル痘）」、症状・潜伏期間・感染経路 - All About（オールアバウト）](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5xcXFmWWtJNi14eWMzQy1IRGdfRzJoU1NwSi1PcWRBR0RMWHZ1U0dURWtNal96bDF2VmdCdzZkd0FfWGl0Y1RvemVMQWg?oc=5)
+
+2026-12-18
+
+出典: [All About（オールアバウト）](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5xcXFmWWtJNi14eWMzQy1IRGdfRzJoU1NwSi1PcWRBR0RMWHZ1U0dURWtNal96bDF2VmdCdzZkd0FfWGl0Y1RvemVMQWg?oc=5)
+
+---
+
 ### [その発熱、本当にただの風邪？ 国内で再流行の「エムポックス（サル痘）」、症状・潜伏期間・感染経路 - All About（オールアバウト）](https://news.google.com/rss/articles/CBMizgFBVV95cUxPUDF6TWxHUHNkRDRIZWRjZ21LZlBlb1BmYWkyRzVFbVg3M05RU3hHYk91ay01dEVRU0w0SkxUNVdUMDRtSXFaTG1HeFg1UEgyUmp3RU45X0oxVi1uVGcwZE4wUmZqdFJjeEVJUDJua3ZIX0dTdHlGNHBDT1JfX1FLWnhNYTZPQTAwREtla0VYNUhyRHUwUXZUUXNiUEdRM0lhMEhvcDlTMUw3bjF6Rm94U2RNTTBTUkF2anFtQjhzbFZ3UjdxQTBsVUhfZjkxZw?oc=5)
 
 2026-12-18
@@ -134,6 +142,14 @@ last_modified_at: 2026-12-21
 2026-12-17
 
 出典: [NHKニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIT1ZDUUZsbWt2VW1CQTE3QUxZZ0ZFelVGcHpYN1JIQjBrUk9xVkdlRlk0by0xeE9LN0tNUzFZZWJPSno3VFlQTWJ4VFhwcFZ2SzNfc2lfQUtlQktTRzVF?oc=5)
+
+---
+
+### [【闘病】おたふく風邪だと思った頬の腫れ 正体は咬筋に発生した希少がん『滑膜肉腫』](https://news.google.com/rss/articles/CBMiekFVX3lxTE0tOTBVX2ZkeDdjdzFaX2dXZEZMempNc0lkdV9NT1l6Qmg4WW96bUxrckR2bVVLRWJyT19zbmhxaXk0aERzSGEtTjZ4T0w0Wk5KNk1VbGIyUHdzbmFWYTNZZ2pOVjhIaTl1Y0VUWTJXQ2xYNThkM3ZIWVN3?oc=5)
+
+2026-12-17
+
+出典: [メディカルドック](https://news.google.com/rss/articles/CBMiekFVX3lxTE0tOTBVX2ZkeDdjdzFaX2dXZEZMempNc0lkdV9NT1l6Qmg4WW96bUxrckR2bVVLRWJyT19zbmhxaXk0aERzSGEtTjZ4T0w0Wk5KNk1VbGIyUHdzbmFWYTNZZ2pOVjhIaTl1Y0VUWTJXQ2xYNThkM3ZIWVN3?oc=5)
 
 ---
 
@@ -422,22 +438,6 @@ last_modified_at: 2026-12-21
 2026-12-10
 
 出典: [47NEWS](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPRFVEN04xcjF5aFFyMjhDenFqdE5ZMDR1ZkZjMjFVZV9Uc0xyanp1UHBETDNDYXlXX284RndZMFYyQXJ1TkhSUzJqcw?oc=5)
-
----
-
-### [加害生徒に別室指導せず被害者不登校 「適応障害は風邪」は謝罪 品川区立学校いじめ問題](https://news.google.com/rss/articles/CBMidkFVX3lxTE1kVEhFd0hUSDdhRWlEQS1mUmhNRXk3MWk4eFlKQXhsamg2ckwzdkprSjBmTVdVQWxRdmRWUms2YnJfM1lfWmV2NDRTY0JKZ3lNcTBqa1d5bHBFYl9DZ2hmN2hOMEFuTGlnZHRXV05LZjJUbUhiWlE?oc=5)
-
-2026-12-10
-
-出典: [産経ニュース](https://news.google.com/rss/articles/CBMidkFVX3lxTE1kVEhFd0hUSDdhRWlEQS1mUmhNRXk3MWk4eFlKQXhsamg2ckwzdkprSjBmTVdVQWxRdmRWUms2YnJfM1lfWmV2NDRTY0JKZ3lNcTBqa1d5bHBFYl9DZ2hmN2hOMEFuTGlnZHRXV05LZjJUbUhiWlE?oc=5)
-
----
-
-### [大人旅を楽しむには、日頃の健康管理が大事｜風邪、インフルエンザ、50代以降は帯状疱疹にも気をつけて](https://news.google.com/rss/articles/CBMiQEFVX3lxTE80OTdxUDlnODdzbEdBSnRaS21JQnE4bFhuMmc2V1RsZ3d3bWJCVnJqaE5WRjE3N0RUOHRIdm1WSmk?oc=5)
-
-2026-12-10
-
-出典: [サライ.jp](https://news.google.com/rss/articles/CBMiQEFVX3lxTE80OTdxUDlnODdzbEdBSnRaS21JQnE4bFhuMmc2V1RsZ3d3bWJCVnJqaE5WRjE3N0RUOHRIdm1WSmk?oc=5)
 
 ---
 

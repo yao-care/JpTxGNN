@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ザルティア錠５ｍｇ（選） に関する健康ニュース。予測適応症 8 件。"
 permalink: /news/tadalafil/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # ザルティア錠５ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="ザルティア錠５ｍｇ（選） に関するニュースは？">
-<strong>ザルティア錠５ｍｇ（選）</strong> には現在 <strong>17 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
+<strong>ザルティア錠５ｍｇ（選）</strong> には現在 <strong>19 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/tadalafil/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（17 件）
+## 関連ニュース（19 件）
+
+### [バイアグラの成分、難病「肺高血圧症」の治療薬に 浜松医科大・渡辺裕司学長が語る研究の視点【Web限定】](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBLZWRCbUlYMXlvWXo0Z2N2OXY5U2FzN1NMSG1IT0lpdm5PZWVfZlE1ZVpoZ052ZW5VLWYyMzd5QVB6LUVvQzhoVkx0bUwydw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">肺高血圧症</span>
+
+<span class="news-basis">対応：「肺高血圧症」→ 既存の適応症</span>
+
+出典: [静岡新聞DIGITAL](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBLZWRCbUlYMXlvWXo0Z2N2OXY5U2FzN1NMSG1IT0lpdm5PZWVfZlE1ZVpoZ052ZW5VLWYyMzd5QVB6LUVvQzhoVkx0bUwydw?oc=5)
+
+---
+
+### [肺動脈性肺高血圧症…新薬 細胞の異常増殖防ぐ](https://news.google.com/rss/articles/CBMijwFBVV95cUxPWjkzM1pTWHc3blZCZHdqTU1OdHNDeEVvSnRtMHlJSlBBeGxjS0FHU2ZuMTY4aU9YT3A0TzVKZzJsdEo1SlB5bnpnYnVENW9EYWZKeWN2Vks2b1BEMGp5Tkt1bFJQRzd6Zy1ScDF3N1ZPdDE2Mlp6LVF4R0drV0k5YUhtZFY3M0ptT0ZyNl9jbw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">肺動脈性肺高血圧症</span>
+
+<span class="news-basis">対応：「肺動脈性肺高血圧症」→ 既存の適応症</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxPWjkzM1pTWHc3blZCZHdqTU1OdHNDeEVvSnRtMHlJSlBBeGxjS0FHU2ZuMTY4aU9YT3A0TzVKZzJsdEo1SlB5bnpnYnVENW9EYWZKeWN2Vks2b1BEMGp5Tkt1bFJQRzd6Zy1ScDF3N1ZPdDE2Mlp6LVF4R0drV0k5YUhtZFY3M0ptT0ZyNl9jbw?oc=5)
+
+---
 
 ### [日本人の3人に1人が「高血圧」 尽きない「薬」にまつわる悩みの「全て」を医師・専門家にぶつけた](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5wQ3c2TzRwdWpTbktwZ0hIakZ5N1NYWG11ZlpyZC0tRmlSSk5zWUYwSFFDUnZ6UFJ6RnRMMTJ1M2ZEUGJLd2UtYWt0ZjUwakp5?oc=5)
 

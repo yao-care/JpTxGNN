@@ -3,9 +3,9 @@ layout: default
 title: "肺高血圧症 (pulmonary hypertension) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "肺高血圧症 (pulmonary hypertension) に関する健康ニュース。ニュース 3 件、関連医薬品 6 件。"
+description: "肺高血圧症 (pulmonary hypertension) に関する健康ニュース。ニュース 5 件、関連医薬品 6 件。"
 permalink: /news/pulmonary-hypertension/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-22
 ---
 
 # 肺高血圧症 (pulmonary hypertension) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="肺高血圧症 (pulmonary hypertension) に関するニュースは？">
-<strong>肺高血圧症 (pulmonary hypertension)</strong> には現在 <strong>3 件</strong>の関連ニュースと 6 件の関連医薬品があります。
+<strong>肺高血圧症 (pulmonary hypertension)</strong> には現在 <strong>5 件</strong>の関連ニュースと 6 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,23 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 関連ニュース（3 件）
+## 関連ニュース（5 件）
+
+### [バイアグラの成分、難病「肺高血圧症」の治療薬に 浜松医科大・渡辺裕司学長が語る研究の視点【Web限定】](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBLZWRCbUlYMXlvWXo0Z2N2OXY5U2FzN1NMSG1IT0lpdm5PZWVfZlE1ZVpoZ052ZW5VLWYyMzd5QVB6LUVvQzhoVkx0bUwydw?oc=5)
+
+2026-12-21
+
+出典: [静岡新聞DIGITAL](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBLZWRCbUlYMXlvWXo0Z2N2OXY5U2FzN1NMSG1IT0lpdm5PZWVfZlE1ZVpoZ052ZW5VLWYyMzd5QVB6LUVvQzhoVkx0bUwydw?oc=5)
+
+---
+
+### [肺動脈性肺高血圧症…新薬 細胞の異常増殖防ぐ](https://news.google.com/rss/articles/CBMijwFBVV95cUxPWjkzM1pTWHc3blZCZHdqTU1OdHNDeEVvSnRtMHlJSlBBeGxjS0FHU2ZuMTY4aU9YT3A0TzVKZzJsdEo1SlB5bnpnYnVENW9EYWZKeWN2Vks2b1BEMGp5Tkt1bFJQRzd6Zy1ScDF3N1ZPdDE2Mlp6LVF4R0drV0k5YUhtZFY3M0ptT0ZyNl9jbw?oc=5)
+
+2026-12-16
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxPWjkzM1pTWHc3blZCZHdqTU1OdHNDeEVvSnRtMHlJSlBBeGxjS0FHU2ZuMTY4aU9YT3A0TzVKZzJsdEo1SlB5bnpnYnVENW9EYWZKeWN2Vks2b1BEMGp5Tkt1bFJQRzd6Zy1ScDF3N1ZPdDE2Mlp6LVF4R0drV0k5YUhtZFY3M0ptT0ZyNl9jbw?oc=5)
+
+---
 
 ### [シングルセル解析により、慢性血栓塞栓性肺高血圧症の血栓が器質化し残存する仕組みを明らかに | 神戸大学ニュースサイト - Kobe University](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nWGlrdTNxeEJCaWFqU2pWU0wzZGg5RXJ2NnNJamhJYVAxTFozSUwwSERaS3dhRWRpVUw2TlFIQURlN0pUV2ItdDZIR19Ra0RkZ2lHYkRTWm5nTWs4czJtdzQ3MGNCWnc?oc=5)
 

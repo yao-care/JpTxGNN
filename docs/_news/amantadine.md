@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Amantadine に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/amantadine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Amantadine 関連ニュース
@@ -38,13 +38,13 @@ last_modified_at: 2026-12-21
 
 ## 関連ニュース（50 件）
 
-### [「第3回国際NMOSDサミット」開催レポート――「伝える」ことで広がるNMOSDのつながり(Medical Note)](https://news.yahoo.co.jp/articles/658d90b8d2b8dc411f3fc3b4b3fc829ce409f9f7?source=rss)
+### [インフル対策にミカンだけでは不十分？ 免疫力を下げてしまう“NG食事術”とは【管理栄養士に聞く】（オトナンサー）](https://news.google.com/rss/articles/CBMif0FVX3lxTE52Y0hpR2dZZi0zSVh4TDFyQXdKUTRaMFNvWjM1QlZNeWZnenNoZGtTb1hudnBwdnM0LVNjOG5hTnI0Rk1YRnV5bkhyR19ZUmhiZWh2LTJZZ0FFWUN5UE5qM0h5ODA1Nm00YXE4WXl3RWFidVF3UWp6NzQ5M2FOa28?oc=5)
 
-2026-12-21 <span class="news-indication-tag">脊髄炎</span>
+2026-12-21 <span class="news-indication-tag">インフルエンザ</span>
 
-<span class="news-basis">対応：「脊髄炎」→ 予測適応症「脊髄炎 (myelitis)」（L5）</span>
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
 
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/658d90b8d2b8dc411f3fc3b4b3fc829ce409f9f7?source=rss)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE52Y0hpR2dZZi0zSVh4TDFyQXdKUTRaMFNvWjM1QlZNeWZnenNoZGtTb1hudnBwdnM0LVNjOG5hTnI0Rk1YRnV5bkhyR19ZUmhiZWh2LTJZZ0FFWUN5UE5qM0h5ODA1Nm00YXE4WXl3RWFidVF3UWp6NzQ5M2FOa28?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Candesartan に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/candesartan/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Candesartan 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Candesartan に関するニュースは？">
-<strong>Candesartan</strong> には現在 <strong>21 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>Candesartan</strong> には現在 <strong>28 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,57 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/candesartan/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（21 件）
+## 関連ニュース（28 件）
+
+### [PLAGUES・深沼元昭、脱毛症公表後の経過を報告「焦らず回復を待ちます」 血液検査を受けるも原因は不明](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Uc05MQVNaTmJ5UWtVTzNVbERKa3R6OUxfdm40MUgxVWVKcHZfSU5fQ2dDemQzZVZrZVBBN2VVQlYycW96VmN2ZHhYRy1KbjhqVjFNUW5SUV9GcEluVXdYTU1Ndlg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">脱毛症</span>
+
+<span class="news-basis">対応：「脱毛症」→ 予測適応症「脱毛症 (alopecia)」（L5）</span>
+
+出典: [山形新聞](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Uc05MQVNaTmJ5UWtVTzNVbERKa3R6OUxfdm40MUgxVWVKcHZfSU5fQ2dDemQzZVZrZVBBN2VVQlYycW96VmN2ZHhYRy1KbjhqVjFNUW5SUV9GcEluVXdYTU1Ndlg?oc=5)
+
+---
+
+### [わずか数か月で髪も眉毛もまつ毛も失った……26歳で全身性脱毛症を発症した女性 恋愛も結婚も諦めていた彼女が35歳で気づいた本心（Hint-Pot）](https://news.google.com/rss/articles/CBMif0FVX3lxTFBETmhMWGRNR25DNE1SSTZzMklhRGNENXZ2M1lPM0NzbGZGWmx2dlA2SkZKcWM1aGZLUFFILWF5eUwwSzJ4RTdJa25vc0FyOUszeTcxSjBsTi1lRDVPa0dBVTBDRFYxVFQxRDhiX2M2MTNNZ0Y4R3ptbXFJazNpalE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">脱毛症</span>
+
+<span class="news-basis">対応：「脱毛症」→ 予測適応症「脱毛症 (alopecia)」（L5）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBETmhMWGRNR25DNE1SSTZzMklhRGNENXZ2M1lPM0NzbGZGWmx2dlA2SkZKcWM1aGZLUFFILWF5eUwwSzJ4RTdJa25vc0FyOUszeTcxSjBsTi1lRDVPa0dBVTBDRFYxVFQxRDhiX2M2MTNNZ0Y4R3ptbXFJazNpalE?oc=5)
+
+---
+
+### [26歳で全身性脱毛症を発症 眉毛もまつ毛も失い、写真に写ることを避けていた女性 39歳で妊娠、人生観を変えた我が子の存在](https://news.google.com/rss/articles/CBMijgFBVV95cUxNSlhRYy10akdJc2p6SVBJN0RtMnlVdEQwcFVBMExzRkMzS3dJekp6U19uNmlzYmVoRk9PamlDcVQ4Z2xJUUQ3bVFDLVJqVmVSdzBNVDhSRzZFSElyZFRQZTgzVHRrMkZ0cGY3Z19sV2lKYll1WTZTQTA2bFRvbks2eEJfQzVmZEpqeTZ1WXdR?oc=5)
+
+2026-12-19 <span class="news-indication-tag">脱毛症</span>
+
+<span class="news-basis">対応：「脱毛症」→ 予測適応症「脱毛症 (alopecia)」（L5）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNSlhRYy10akdJc2p6SVBJN0RtMnlVdEQwcFVBMExzRkMzS3dJekp6U19uNmlzYmVoRk9PamlDcVQ4Z2xJUUQ3bVFDLVJqVmVSdzBNVDhSRzZFSElyZFRQZTgzVHRrMkZ0cGY3Z19sV2lKYll1WTZTQTA2bFRvbks2eEJfQzVmZEpqeTZ1WXdR?oc=5)
+
+---
+
+### [39歳で出産、妊娠中に告げられた我が子の病気の可能性 全身性脱毛症と向き合う女性が、母になるまでに見つけた自分らしい生き方（Hint-Pot）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9FR3h2NE5nVmpHVks0eDZnUV9XaXo0Y2JCQ2NtYkVHSmxtTDk3NzVyTEwxUnNJOU9mNVp6TERnYU91MXdBeGRINlpQT1JveHNCUklvdVg3c1Q5d09FV0R4X3JJOW9BTzBQNHJnLTA0TlJNYmJ5ZmtJMTVBQnZsbDg?oc=5)
+
+2026-12-19 <span class="news-indication-tag">脱毛症</span>
+
+<span class="news-basis">対応：「脱毛症」→ 予測適応症「脱毛症 (alopecia)」（L5）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9FR3h2NE5nVmpHVks0eDZnUV9XaXo0Y2JCQ2NtYkVHSmxtTDk3NzVyTEwxUnNJOU9mNVp6TERnYU91MXdBeGRINlpQT1JveHNCUklvdVg3c1Q5d09FV0R4X3JJOW9BTzBQNHJnLTA0TlJNYmJ5ZmtJMTVBQnZsbDg?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMigAFBVV95cUxNMU8tTV9fMFBiNWl1UWRWcm5qejVzQ3luRldWdVFsajFicnYzd1M5bmtybnRXVW13NXBsMHo4V2JBRHBZWVNkbURHUm5vMUF6VGM5VlpGOVdMV2swUElZczl2ZDU5NzEweFBJRm1EWml0VVNRV0FIZU5ncExBZW5ESdIBfEFVX3lxTFBKTUtRUVVGUGpKWWpBTVlHZWRfWjdUM3FTR1pDRzZQV2Q1TGdNeU9yamphOU5PVEQ4NjNkUVVCLUxSMmxCeGZWNVc0MXM1dlZWMnotbVEyQV9lbkplWFJfSlJRTnYxNHlrQ1VONGY3RjlNNl8xNEtfZnV6Z2k?oc=5)
+
+---
+
+### [26歳で全身性脱毛症に 描いた理想](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1HaFgxZ2FCVEowZ1VrUHpVOWQxREt6V3hoYVRycXN3cW9qNThva19ieUFXZ3NHdzJ6Z1FVY2lDLU9uNkpPVGlyT1hlMGVqUmJr?oc=5)
+
+2026-12-19 <span class="news-indication-tag">脱毛症</span>
+
+<span class="news-basis">対応：「脱毛症」→ 予測適応症「脱毛症 (alopecia)」（L5）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1HaFgxZ2FCVEowZ1VrUHpVOWQxREt6V3hoYVRycXN3cW9qNThva19ieUFXZ3NHdzJ6Z1FVY2lDLU9uNkpPVGlyT1hlMGVqUmJr?oc=5)
+
+---
 
 ### [わずか数か月で髪も眉毛もまつ毛も失った……26歳で全身性脱毛症を発症した女性 恋愛も結婚も諦めていた彼女が35歳で気づいた本心 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9sdFUzRHkyQmVLZWhacDdDZFpqdXlSNWRscWpsbkN3dFVzTHlqTVFIZ0xqYzdHeXdreGhMWEJPTURkZDJoX2tqOFBYQ0g5SGdSaFBoQkplZ05BTmtHaFBiR280UjZPam96RWZSVEFB?oc=5)
 
@@ -49,7 +99,17 @@ last_modified_at: 2026-12-19
 
 <span class="news-basis">対応：「脱毛症」→ 予測適応症「脱毛症 (alopecia)」（L5）</span>
 
-出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9sdFUzRHkyQmVLZWhacDdDZFpqdXlSNWRscWpsbkN3dFVzTHlqTVFIZ0xqYzdHeXdreGhMWEJPTURkZDJoX2tqOFBYQ0g5SGdSaFBoQkplZ05BTmtHaFBiR280UjZPam96RWZSVEFB?oc=5)
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9sdFUzRHkyQmVLZWhacDdDZFpqdXlSNWRscWpsbkN3dFVzTHlqTVFIZ0xqYzdHeXdreGhMWEJPTURkZDJoX2tqOFBYQ0g5SGdSaFBoQkplZ05BTmtHaFBiR280UjZPam96RWZSVEFB?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPdjJCeThmRUpkQXJFSG5pZ0xnWlVyNjVaXzAzd2JOOFlIaUZuUlpuakNOaHpfUUNQOEdJRXByX3hRdDFMdFlfT3hrbmlKZTdQN2htd3RMV056RUVheFdzQTdZWjMxVGkxZUtFbVU4ZnRHOEtqbzljdTRiTjJlaU5GeGtlLVdfT0JfVE01TE93?oc=5)
+
+---
+
+### [韓国、2021年に脱毛症で受診した患者の約44％が女性…製薬各社が女性向け市場の開拓に本腰 - AFPBB News](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBLMFcwR05YLVdzOWpUUmFyaVJ6SUVwVmEyWTV0MkVjaHhoc0xnQUQ3c3lVOENpYXhkNDVxMUlaLUdkM0FMa3E1bmFubXpqT1NSWUdKc9IBVEFVX3lxTFBLMFcwR05YLVdzOWpUUmFyaVJ6SUVwVmEyWTV0MkVjaHhoc0xnQUQ3c3lVOENpYXhkNDVxMUlaLUdkM0FMa3E1bmFubXpqT1NSWUdKcw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">脱毛症</span>
+
+<span class="news-basis">対応：「脱毛症」→ 予測適応症「脱毛症 (alopecia)」（L5）</span>
+
+出典: [AFPBB News](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBLMFcwR05YLVdzOWpUUmFyaVJ6SUVwVmEyWTV0MkVjaHhoc0xnQUQ3c3lVOENpYXhkNDVxMUlaLUdkM0FMa3E1bmFubXpqT1NSWUdKc9IBVEFVX3lxTFBLMFcwR05YLVdzOWpUUmFyaVJ6SUVwVmEyWTV0MkVjaHhoc0xnQUQ3c3lVOENpYXhkNDVxMUlaLUdkM0FMa3E1bmFubXpqT1NSWUdKcw?oc=5)
 
 ---
 
@@ -60,6 +120,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">対応：「脱毛症」→ 予測適応症「脱毛症 (alopecia)」（L5）</span>
 
 出典: [愛媛新聞](https://news.google.com/rss/articles/CBMiYkFVX3lxTE45UXlJUThIZEw1YWNNZVpvaFR0U3JWS0FEM3ZLcjJOOTBlRWFVU29iZDJQaVdabVpQX3VZYzB3OGZrNFFZelJKM3h4U0FGdGJ1d0ZSVTREcGF4RktOUVhiNE9R?oc=5)
+
+---
+
+### [肺動脈性肺高血圧症…新薬 細胞の異常増殖防ぐ](https://news.google.com/rss/articles/CBMijwFBVV95cUxPWjkzM1pTWHc3blZCZHdqTU1OdHNDeEVvSnRtMHlJSlBBeGxjS0FHU2ZuMTY4aU9YT3A0TzVKZzJsdEo1SlB5bnpnYnVENW9EYWZKeWN2Vks2b1BEMGp5Tkt1bFJQRzd6Zy1ScDF3N1ZPdDE2Mlp6LVF4R0drV0k5YUhtZFY3M0ptT0ZyNl9jbw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">肺動脈性肺高血圧症</span>
+
+<span class="news-basis">対応：「肺動脈性肺高血圧症」→ 予測適応症「肺高血圧症 (pulmonary hypertension)」（L5）</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxPWjkzM1pTWHc3blZCZHdqTU1OdHNDeEVvSnRtMHlJSlBBeGxjS0FHU2ZuMTY4aU9YT3A0TzVKZzJsdEo1SlB5bnpnYnVENW9EYWZKeWN2Vks2b1BEMGp5Tkt1bFJQRzd6Zy1ScDF3N1ZPdDE2Mlp6LVF4R0drV0k5YUhtZFY3M0ptT0ZyNl9jbw?oc=5)
 
 ---
 

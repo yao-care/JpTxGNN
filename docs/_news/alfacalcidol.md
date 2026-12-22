@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Alfacalcidol に関する健康ニュース。予測適応症 3 件。"
 permalink: /news/alfacalcidol/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-22
 ---
 
 # Alfacalcidol 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Alfacalcidol に関するニュースは？">
-<strong>Alfacalcidol</strong> には現在 <strong>9 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
+<strong>Alfacalcidol</strong> には現在 <strong>11 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,27 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/alfacalcidol/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（9 件）
+## 関連ニュース（11 件）
+
+### [韓国、肝がんNK細胞と慢性腎臓病幹細胞の臨床研究を適合と判断](https://news.google.com/rss/articles/CBMitwFBVV95cUxNMVF5RFFQV3JfTGxSWFJpRVhURkd4aGJ6cnBPckZwMVdBUTVvLWItNGIweWlPdFMtS0NJUFpmQ1p6YXMxdlFhcFlURnRvbFJRcTVuRWFSeDFzLVBZVC1VVk9WbkFUM0dCLTltMkFna1NjMGNIbk02YWZwcmRXZjJfWF9URElNUEhmNHVSdG5nbHhPanB1enV2NzJrd0RtVVZJLTlNSUk4RnEtRkNCYW5UYXBTTlM5Szg?oc=5)
+
+2026-12-20 <span class="news-indication-tag">肝がん</span> <span class="news-indication-tag">慢性腎臓病</span>
+
+<span class="news-basis">対応：「慢性腎臓病」→ 既存の適応症</span>
+
+出典: [더파마뉴스](https://news.google.com/rss/articles/CBMitwFBVV95cUxNMVF5RFFQV3JfTGxSWFJpRVhURkd4aGJ6cnBPckZwMVdBUTVvLWItNGIweWlPdFMtS0NJUFpmQ1p6YXMxdlFhcFlURnRvbFJRcTVuRWFSeDFzLVBZVC1VVk9WbkFUM0dCLTltMkFna1NjMGNIbk02YWZwcmRXZjJfWF9URElNUEhmNHVSdG5nbHhPanB1enV2NzJrd0RtVVZJLTlNSUk4RnEtRkNCYW5UYXBTTlM5Szg?oc=5)
+
+---
+
+### [韓国、肝がんと慢性腎臓病の細胞治療研究を承認](https://news.google.com/rss/articles/CBMigAFBVV95cUxOT1YwMkswX2pJcC0tbUlmYUVnZDdSUHZWc2NrajlBQ1lmUEtkc3BrLXRvX2JJZUZsNDdpNHU2d3NabmtBSENHQTV1MDVRNC1jNHl4MG95clZGZWNKbUMxUTRMaTFVMlZFeF9reUQzVzdqRUcxRExLeHVhZTdxMkxQc9IBlAFBVV95cUxQMVp6WDJ4ZWpXMGlqTlpCUzh3X2x2ajdoeU5QNTBXSzVVMDVXaEcyNnJsdmQ5elM4MGNoX3dkSk93UGk3Y1pFREZfUC1HZjcxVVQxWFZ2M3FXNnVmdWxUcThySmFINEhYZWxGZFJleUhtaUl6YzZkSnRUZHRQMi1NSTlHV25SVVBTSUV2c0ljQS1KYUx3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">肝がん</span> <span class="news-indication-tag">慢性腎臓病</span>
+
+<span class="news-basis">対応：「慢性腎臓病」→ 既存の適応症</span>
+
+出典: [Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxOT1YwMkswX2pJcC0tbUlmYUVnZDdSUHZWc2NrajlBQ1lmUEtkc3BrLXRvX2JJZUZsNDdpNHU2d3NabmtBSENHQTV1MDVRNC1jNHl4MG95clZGZWNKbUMxUTRMaTFVMlZFeF9reUQzVzdqRUcxRExLeHVhZTdxMkxQc9IBlAFBVV95cUxQMVp6WDJ4ZWpXMGlqTlpCUzh3X2x2ajdoeU5QNTBXSzVVMDVXaEcyNnJsdmQ5elM4MGNoX3dkSk93UGk3Y1pFREZfUC1HZjcxVVQxWFZ2M3FXNnVmdWxUcThySmFINEhYZWxGZFJleUhtaUl6YzZkSnRUZHRQMi1NSTlHV25SVVBTSUV2c0ljQS1KYUx3?oc=5)
+
+---
 
 ### [第11回腎臓病・透析学会2026では、慢性腎臓病の治療における多くの進歩について、参加者に最新情報を提供します。](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMHItcjZBa3FVU0J2bTRMLVFJZGNMMDVybEFhcnhLcGRqMHRIdjhkMzk4YnJJaXBTTTNlLVg0SEhJRW1ibXFSRVpFcm9QblRLcjdpZXdWT0lDSWxkVWk0MUI5ZWFGYnJNekF3ZDlfbmsyWGhjanRYRW1zUVZsUWNMTTE2dUdZdU1TVHVxOTdqRDFWbWY2eTNWMXlndlRzQ05YS0hEeFBGZmlYMUtLQks2QjhzRXJ1ZFZBVUlZ?oc=5)
 

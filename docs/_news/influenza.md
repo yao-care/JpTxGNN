@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "インフルエンザ (influenza) に関する健康ニュース。ニュース 50 件、関連医薬品 1 件。"
 permalink: /news/influenza/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # インフルエンザ (influenza) 関連ニュース
@@ -31,6 +31,14 @@ last_modified_at: 2026-12-21
 </div>
 
 ## 関連ニュース（50 件）
+
+### [インフル対策にミカンだけでは不十分？ 免疫力を下げてしまう“NG食事術”とは【管理栄養士に聞く】（オトナンサー）](https://news.google.com/rss/articles/CBMif0FVX3lxTE52Y0hpR2dZZi0zSVh4TDFyQXdKUTRaMFNvWjM1QlZNeWZnenNoZGtTb1hudnBwdnM0LVNjOG5hTnI0Rk1YRnV5bkhyR19ZUmhiZWh2LTJZZ0FFWUN5UE5qM0h5ODA1Nm00YXE4WXl3RWFidVF3UWp6NzQ5M2FOa28?oc=5)
+
+2026-12-21
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE52Y0hpR2dZZi0zSVh4TDFyQXdKUTRaMFNvWjM1QlZNeWZnenNoZGtTb1hudnBwdnM0LVNjOG5hTnI0Rk1YRnV5bkhyR19ZUmhiZWh2LTJZZ0FFWUN5UE5qM0h5ODA1Nm00YXE4WXl3RWFidVF3UWp6NzQ5M2FOa28?oc=5)
+
+---
 
 ### [ワクチン接種 ― インフルエンザ予防のための積極的な対策。](https://news.google.com/rss/articles/CBMifEFVX3lxTE9ZcEw5eDUtWkYwMTZtbWJjNDRoUktXTXk4R0hiMXRSMkdDdnNqODhoek9GVlp2WnpoeVhtWDZhVThRUkROVm80UWxOd01hZnlOQzVQVV82dU9JY2ZrSDI5U2REbTVuY1VvT0VDaDA4TEFxT2NJdFI1cFRiTmE?oc=5)
 
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-21
 2026-12-10
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSUpkT05lcUtpOG9Ib2ttdHh4MlFGQk14Uk1aTjFGbEM1QzlBQVJhcnVzSDlkdEFsbGxaYXVaYWNZeHdfdm9EaGhlRl82V2lGck5HdHBzT2o2R3dTR2hLa0pjOGczWm5uOUxCNS0xZDNKWWV4RGhUUUMtN3lfci1mbm12Wkp5VjdtRXo3eWhWMDdyVHNi?oc=5)
-
----
-
-### [“余命”公表ネイボール「39.2℃」インフルエンザに罹患し「もう死ぬかと思った…」（日刊スポーツ）](https://news.google.com/rss/articles/CBMif0FVX3lxTFBaeGN6TlNFdFR4eEhuZWUxTS1ydzZIUEVyZEJ3SjFNOWZ1VWhvMVBxU0tiSXNETVhfOHY3V3VISXFmbFV2d3d4Uk4xYUJ5QzBkOEphcy1yd0tSWk1tMEhrVUhhSC1ZaVVoYmd0V29tbzBEd2FGT3lqUmRoTFhQM2M?oc=5)
-
-2026-12-09
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBaeGN6TlNFdFR4eEhuZWUxTS1ydzZIUEVyZEJ3SjFNOWZ1VWhvMVBxU0tiSXNETVhfOHY3V3VISXFmbFV2d3d4Uk4xYUJ5QzBkOEphcy1yd0tSWk1tMEhrVUhhSC1ZaVVoYmd0V29tbzBEd2FGT3lqUmRoTFhQM2M?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMipAFBVV95cUxPRFlPU3JYdnFVdmRwT3cwZDY1ZjZBdTl5bGdaeHZLakhiTm42cGkwdldmWFpSYmFNc1pMY0lFRTI5YkZEQ2MzY2dQSzZKcjZyQzJEUEdaWndiRWk5cUxHc3VvdjdLTk1NbmVSQ19XSzR6TEtzZWVSUjVQNWdoaEl4djhscmhoN2tBSGpQblZ0NDMtM3hSaEg0bmFNeHlobzgtdTBBVtIBpAFBVV95cUxPRFlPU3JYdnFVdmRwT3cwZDY1ZjZBdTl5bGdaeHZLakhiTm42cGkwdldmWFpSYmFNc1pMY0lFRTI5YkZEQ2MzY2dQSzZKcjZyQzJEUEdaWndiRWk5cUxHc3VvdjdLTk1NbmVSQ19XSzR6TEtzZWVSUjVQNWdoaEl4djhscmhoN2tBSGpQblZ0NDMtM3hSaEg0bmFNeHlobzgtdTBBVg?oc=5)
 
 ---
 

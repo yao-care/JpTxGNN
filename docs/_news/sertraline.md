@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ジェイゾロフトＯＤ錠１００ｍｇ（選） に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/sertraline/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-22
 ---
 
 # ジェイゾロフトＯＤ錠１００ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="ジェイゾロフトＯＤ錠１００ｍｇ（選） に関するニュースは？">
-<strong>ジェイゾロフトＯＤ錠１００ｍｇ（選）</strong> には現在 <strong>18 件</strong>の関連ニュースがあり、予測適応症は 7 件です。
+<strong>ジェイゾロフトＯＤ錠１００ｍｇ（選）</strong> には現在 <strong>19 件</strong>の関連ニュースがあり、予測適応症は 7 件です。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/sertraline/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（18 件）
+## 関連ニュース（19 件）
+
+### [日本で承認されている用量で、どの抗うつ薬が効果的で安全か？](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iMTZrcmNRUW5jYk5GaG8xVkNwMldBZXg2OEtROVNmR2c5QWN3QXF5eElPcXBNclZYY3hFR09GWWowak1MeGpfX2dqN19Wd01PS0VidlN5b21hdGRiQWc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">うつ病</span>
+
+<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
+
+出典: [沖縄タイムス社](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iMTZrcmNRUW5jYk5GaG8xVkNwMldBZXg2OEtROVNmR2c5QWN3QXF5eElPcXBNclZYY3hFR09GWWowak1MeGpfX2dqN19Wd01PS0VidlN5b21hdGRiQWc?oc=5)
+
+---
 
 ### [精神科外来患者研究「PRADO Study」の研究成果が国際学術誌に掲載 全般不安症（GAD）患者、生活に重い負担がありながら十分に診断されていない可能性 - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTFBzeWtIRkRJSUFiTHUxRk1hd1hnTFlWamEycGstSVNfOVMzVDBLZjhIOHFIbmlyYVNqeC1VcWFwUy10UlhvT2VTQk12dUc2NUNhb3FSX2RSSVF1c0NkNXh2akxLSnY5US0yV0E?oc=5)
 

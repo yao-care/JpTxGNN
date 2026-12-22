@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "直腸がん (colonic neoplasm) に関する健康ニュース。ニュース 50 件、関連医薬品 2 件。"
 permalink: /news/colonic-neoplasm/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # 直腸がん (colonic neoplasm) 関連ニュース
@@ -54,6 +54,14 @@ last_modified_at: 2026-12-21
 2026-12-21
 
 出典: [石垣市](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0TnBreE5uRS1vNmlJZTNxUG5weE5FVW82a1p5YkRtekNHbWdVNVowMWVYdS1PcmJkR0pYZHVWSktvS0RObGQzcW9nellMYlhSM2g3elRhcHlBOUN2Wm81dlJR?oc=5)
+
+---
+
+### [S状結腸がん公表のBRAHMAN・TOSHI-LOW、切除手術が延期に 新たに3公演の出演見合わせを発表](https://news.google.com/rss/articles/CBMic0FVX3lxTE1HSjlJdGZXckFwck9nbXlfUjYzaDI0NkYwX0hlUXdqcTAwMDY1dWZCWGVyYm9RdjM5UWhpNmwwOU5NeW5zUm9NZXBNU3p0WnY5aFFxbElseTFqamZHRk5VSGtLYy1qU1JyWno2ank5bXMzWnc?oc=5)
+
+2026-12-20
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMic0FVX3lxTE1HSjlJdGZXckFwck9nbXlfUjYzaDI0NkYwX0hlUXdqcTAwMDY1dWZCWGVyYm9RdjM5UWhpNmwwOU5NeW5zUm9NZXBNU3p0WnY5aFFxbElseTFqamZHRk5VSGtLYy1qU1JyWno2ank5bXMzWnc?oc=5)
 
 ---
 
@@ -422,14 +430,6 @@ last_modified_at: 2026-12-21
 2026-12-08
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE91ck1oM3JJRzJHR05NZWtGWUdQSWNDRkk1eVpuMWgyc190cHRodU1nYVJTMHNtZlJUUzZmX3AzUVpEMTFwN3BxeUNDa0p3TXdmWnhFNzBGR1NLd09OdnN2VmwxT0NuVW9OZkxyMENQc0dUWTlZaGxCemdTYTNFS0U?oc=5)
-
----
-
-### [大腸がんと闘い 全国巡業](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKX3VEYnFEdnZIWjA5cm5od1lnRmd1bUtkVEYtQ3hpNkgyY0hJRVpkbkxub1A4b290N1JWYm9LQXl5MlhpaTBPNUl5ZFlGcFMwdFRwM3NNMnUzdjg?oc=5)
-
-2026-12-07
-
-出典: [下野新聞社](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKX3VEYnFEdnZIWjA5cm5od1lnRmd1bUtkVEYtQ3hpNkgyY0hJRVpkbkxub1A4b290N1JWYm9LQXl5MlhpaTBPNUl5ZFlGcFMwdFRwM3NNMnUzdjg?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Aprepitant に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/aprepitant/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-22
 ---
 
 # Aprepitant 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Aprepitant に関するニュースは？">
-<strong>Aprepitant</strong> には現在 <strong>10 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Aprepitant</strong> には現在 <strong>11 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/aprepitant/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（10 件）
+## 関連ニュース（11 件）
+
+### [肺動脈性肺高血圧症…新薬 細胞の異常増殖防ぐ](https://news.google.com/rss/articles/CBMijwFBVV95cUxPWjkzM1pTWHc3blZCZHdqTU1OdHNDeEVvSnRtMHlJSlBBeGxjS0FHU2ZuMTY4aU9YT3A0TzVKZzJsdEo1SlB5bnpnYnVENW9EYWZKeWN2Vks2b1BEMGp5Tkt1bFJQRzd6Zy1ScDF3N1ZPdDE2Mlp6LVF4R0drV0k5YUhtZFY3M0ptT0ZyNl9jbw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">肺動脈性肺高血圧症</span>
+
+<span class="news-basis">対応：「肺動脈性肺高血圧症」→ 予測適応症「肺高血圧症 (pulmonary hypertension)」（L5）</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxPWjkzM1pTWHc3blZCZHdqTU1OdHNDeEVvSnRtMHlJSlBBeGxjS0FHU2ZuMTY4aU9YT3A0TzVKZzJsdEo1SlB5bnpnYnVENW9EYWZKeWN2Vks2b1BEMGp5Tkt1bFJQRzd6Zy1ScDF3N1ZPdDE2Mlp6LVF4R0drV0k5YUhtZFY3M0ptT0ZyNl9jbw?oc=5)
+
+---
 
 ### [台湾のハンセン病療養所で、強制退去に抗う人々を記録「大風之島」](https://news.google.com/rss/articles/CBMiV0FVX3lxTE40WTRoZE9vYlFqMUlMaEdIS25CUXpwX0NmVWZzak5NVUNXTTFrUWJieTZRejBRNE1TTWpsRzRDTnE3cDh3OFNGUzRHWUdtRWhza1h0anNRaw?oc=5)
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "クラリス錠５０小児用　５０ｍｇ（選） に関する健康ニュース。予測適応症 5 件。"
 permalink: /news/clarithromycin/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # クラリス錠５０小児用　５０ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="クラリス錠５０小児用　５０ｍｇ（選） に関するニュースは？">
-<strong>クラリス錠５０小児用　５０ｍｇ（選）</strong> には現在 <strong>10 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
+<strong>クラリス錠５０小児用　５０ｍｇ（選）</strong> には現在 <strong>12 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/clarithromycin/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（10 件）
+## 関連ニュース（12 件）
+
+### [結核の予防と対策のための財源は、多くの困難に直面している。](https://news.google.com/rss/articles/CBMiogFBVV95cUxNV3A0bmdLVmllTFB6U0RsSVU2eHRpYU05TDVxcGFLaFBweElmQ19CdFlVWmhUZmdCVmRjV3ZobVlqNUhyTFNQWlhNeU5lSkpaT1JXUGJ3LWRYVjVTNXduY1FUamlWaGFXakdCdlBESmdiZGlaczkzczRhMUczejM4aHdFc2s1NmZ2VUhacXQ2RGNWLUNaR0xzZjJIOGl3VnZGSHc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">結核</span>
+
+<span class="news-basis">対応：「結核」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxNV3A0bmdLVmllTFB6U0RsSVU2eHRpYU05TDVxcGFLaFBweElmQ19CdFlVWmhUZmdCVmRjV3ZobVlqNUhyTFNQWlhNeU5lSkpaT1JXUGJ3LWRYVjVTNXduY1FUamlWaGFXakdCdlBESmdiZGlaczkzczRhMUczejM4aHdFc2s1NmZ2VUhacXQ2RGNWLUNaR0xzZjJIOGl3VnZGSHc?oc=5)
+
+---
+
+### [脳結核、精巣結核、その他4つの疾患により、61歳の男性が重篤な状態に陥っている。](https://news.google.com/rss/articles/CBMioAFBVV95cUxPcXJpVEFmOWo3RkppOTVPNDhGWHZzYlppTFlKaHVSOGpud0EtT0dXd3F2Qmlxd09hQ09SZWVZOElIcGhlQXREUmhod0ZTRUIwVlozdmVBd2tSdDhhN29lV25kdDM0SVdXck9PamJkOEhfZjhJMlVJVzN1cGFIMDlEa0hndHVLZDV6aXB6S0ZwS2RnZVN6cDRuZm5Kc3A4WXpi?oc=5)
+
+2026-12-21 <span class="news-indication-tag">結核</span>
+
+<span class="news-basis">対応：「結核」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxPcXJpVEFmOWo3RkppOTVPNDhGWHZzYlppTFlKaHVSOGpud0EtT0dXd3F2Qmlxd09hQ09SZWVZOElIcGhlQXREUmhod0ZTRUIwVlozdmVBd2tSdDhhN29lV25kdDM0SVdXck9PamJkOEhfZjhJMlVJVzN1cGFIMDlEa0hndHVLZDV6aXB6S0ZwS2RnZVN6cDRuZm5Kc3A4WXpi?oc=5)
+
+---
 
 ### [結核のスクリーニングを定期健康診断に組み込み、地域社会における結核の蔓延を未然に防ぐ。](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSXZ1TGVta3FmQ2gydnl6RU5wc2pwQkQtQXliUHJfRnY2NXRxSk9ObTM1MjVkM0syTDVtNG91VG9PR293UUU1aUNUNUNOblhrQUhocTFKenJJNzNtMGNNeGVNNmh4UWlvYXZlSW9hZ0RRZXF3el81SS1ubnA5VTJOWjdEWEVtNTJaMjlhV1dHTnZwZWpxU1BBY214OEhta2pIM2s0M0I2S2k?oc=5)
 

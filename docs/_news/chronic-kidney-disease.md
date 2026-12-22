@@ -3,9 +3,9 @@ layout: default
 title: "慢性腎臓病 (chronic kidney disease) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "慢性腎臓病 (chronic kidney disease) に関する健康ニュース。ニュース 9 件、関連医薬品 1 件。"
+description: "慢性腎臓病 (chronic kidney disease) に関する健康ニュース。ニュース 11 件、関連医薬品 1 件。"
 permalink: /news/chronic-kidney-disease/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-22
 ---
 
 # 慢性腎臓病 (chronic kidney disease) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="慢性腎臓病 (chronic kidney disease) に関するニュースは？">
-<strong>慢性腎臓病 (chronic kidney disease)</strong> には現在 <strong>9 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>慢性腎臓病 (chronic kidney disease)</strong> には現在 <strong>11 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## 関連ニュース（9 件）
+## 関連ニュース（11 件）
+
+### [韓国、肝がんNK細胞と慢性腎臓病幹細胞の臨床研究を適合と判断](https://news.google.com/rss/articles/CBMitwFBVV95cUxNMVF5RFFQV3JfTGxSWFJpRVhURkd4aGJ6cnBPckZwMVdBUTVvLWItNGIweWlPdFMtS0NJUFpmQ1p6YXMxdlFhcFlURnRvbFJRcTVuRWFSeDFzLVBZVC1VVk9WbkFUM0dCLTltMkFna1NjMGNIbk02YWZwcmRXZjJfWF9URElNUEhmNHVSdG5nbHhPanB1enV2NzJrd0RtVVZJLTlNSUk4RnEtRkNCYW5UYXBTTlM5Szg?oc=5)
+
+2026-12-20
+
+出典: [더파마뉴스](https://news.google.com/rss/articles/CBMitwFBVV95cUxNMVF5RFFQV3JfTGxSWFJpRVhURkd4aGJ6cnBPckZwMVdBUTVvLWItNGIweWlPdFMtS0NJUFpmQ1p6YXMxdlFhcFlURnRvbFJRcTVuRWFSeDFzLVBZVC1VVk9WbkFUM0dCLTltMkFna1NjMGNIbk02YWZwcmRXZjJfWF9URElNUEhmNHVSdG5nbHhPanB1enV2NzJrd0RtVVZJLTlNSUk4RnEtRkNCYW5UYXBTTlM5Szg?oc=5)
+
+---
+
+### [韓国、肝がんと慢性腎臓病の細胞治療研究を承認](https://news.google.com/rss/articles/CBMigAFBVV95cUxOT1YwMkswX2pJcC0tbUlmYUVnZDdSUHZWc2NrajlBQ1lmUEtkc3BrLXRvX2JJZUZsNDdpNHU2d3NabmtBSENHQTV1MDVRNC1jNHl4MG95clZGZWNKbUMxUTRMaTFVMlZFeF9reUQzVzdqRUcxRExLeHVhZTdxMkxQc9IBlAFBVV95cUxQMVp6WDJ4ZWpXMGlqTlpCUzh3X2x2ajdoeU5QNTBXSzVVMDVXaEcyNnJsdmQ5elM4MGNoX3dkSk93UGk3Y1pFREZfUC1HZjcxVVQxWFZ2M3FXNnVmdWxUcThySmFINEhYZWxGZFJleUhtaUl6YzZkSnRUZHRQMi1NSTlHV25SVVBTSUV2c0ljQS1KYUx3?oc=5)
+
+2026-12-18
+
+出典: [Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxOT1YwMkswX2pJcC0tbUlmYUVnZDdSUHZWc2NrajlBQ1lmUEtkc3BrLXRvX2JJZUZsNDdpNHU2d3NabmtBSENHQTV1MDVRNC1jNHl4MG95clZGZWNKbUMxUTRMaTFVMlZFeF9reUQzVzdqRUcxRExLeHVhZTdxMkxQc9IBlAFBVV95cUxQMVp6WDJ4ZWpXMGlqTlpCUzh3X2x2ajdoeU5QNTBXSzVVMDVXaEcyNnJsdmQ5elM4MGNoX3dkSk93UGk3Y1pFREZfUC1HZjcxVVQxWFZ2M3FXNnVmdWxUcThySmFINEhYZWxGZFJleUhtaUl6YzZkSnRUZHRQMi1NSTlHV25SVVBTSUV2c0ljQS1KYUx3?oc=5)
+
+---
 
 ### [第11回腎臓病・透析学会2026では、慢性腎臓病の治療における多くの進歩について、参加者に最新情報を提供します。](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMHItcjZBa3FVU0J2bTRMLVFJZGNMMDVybEFhcnhLcGRqMHRIdjhkMzk4YnJJaXBTTTNlLVg0SEhJRW1ibXFSRVpFcm9QblRLcjdpZXdWT0lDSWxkVWk0MUI5ZWFGYnJNekF3ZDlfbmsyWGhjanRYRW1zUVZsUWNMTTE2dUdZdU1TVHVxOTdqRDFWbWY2eTNWMXlndlRzQ05YS0hEeFBGZmlYMUtLQks2QjhzRXJ1ZFZBVUlZ?oc=5)
 

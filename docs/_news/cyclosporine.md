@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ネオーラル５０ｍｇカプセル（選） に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/cyclosporine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # ネオーラル５０ｍｇカプセル（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="ネオーラル５０ｍｇカプセル（選） に関するニュースは？">
-<strong>ネオーラル５０ｍｇカプセル（選）</strong> には現在 <strong>3 件</strong>の関連ニュースがあり、予測適応症は 7 件です。
+<strong>ネオーラル５０ｍｇカプセル（選）</strong> には現在 <strong>6 件</strong>の関連ニュースがあり、予測適応症は 7 件です。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,37 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/cyclosporine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（3 件）
+## 関連ニュース（6 件）
+
+### [医療ニュース速報（12月21日）：脳動脈瘤治療のためのアルティス法がベトナムで初めて導入されました。](https://news.google.com/rss/articles/CBMixAFBVV95cUxQelRNTF9lenZia3dRMWhjcHNPTFRzenR0aUp5QlRmYjdzZkswT09HbUFWcU5wUm96aE40eVlGSFJoUTJrVE8tSVRESmdYVUNPTGxlTy1QcGJDYXBTVVhsOFBWUGFKWlFlV3FGdXE5ZGNzTVJBaU9yRFBGMy0wMEtiZTFCNmd6Z0pwZVF4S2padjJoUm9mSUxBX2c1NnJuVDhTS01ZRjh3UkJsZy1LUHdXQUVoTWFGQW5CcEVpWEc2Y0xwUVZw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">脳動脈瘤</span>
+
+<span class="news-basis">対応：「脳動脈瘤」→ 予測適応症「brain aneurysm」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMixAFBVV95cUxQelRNTF9lenZia3dRMWhjcHNPTFRzenR0aUp5QlRmYjdzZkswT09HbUFWcU5wUm96aE40eVlGSFJoUTJrVE8tSVRESmdYVUNPTGxlTy1QcGJDYXBTVVhsOFBWUGFKWlFlV3FGdXE5ZGNzTVJBaU9yRFBGMy0wMEtiZTFCNmd6Z0pwZVF4S2padjJoUm9mSUxBX2c1NnJuVDhTS01ZRjh3UkJsZy1LUHdXQUVoTWFGQW5CcEVpWEc2Y0xwUVZw?oc=5)
+
+---
+
+### [脳梗塞と脳動脈瘤のダブル発覚から2年...〝両親と3ショット〟藤崎奈々子の近影に「ステキな家族」「透明感ある」「パパとママかわいい」の声 (西スポWEB OTTO!)](https://news.google.com/rss/articles/CBMijgFBVV95cUxQc3Z2UFhUVlVSdG5IZGtwTUlpNzNtNkcxTHR5R2FQY1RuU0ZFNGN5RmVHdl9Cbk5xbGFFM2RXQ0VsZ2VpZHJYLWhrTEZqNHVDRVlzTDQzSTh2S3FzSTM4c2dPYW95Tm1CdjVZS0RaU0l3UDZuUkhGSW05UzA2YU5mVDVDcU5OZld3M1VjT0J3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">脳動脈瘤</span>
+
+<span class="news-basis">対応：「脳動脈瘤」→ 予測適応症「brain aneurysm」（L5）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxQc3Z2UFhUVlVSdG5IZGtwTUlpNzNtNkcxTHR5R2FQY1RuU0ZFNGN5RmVHdl9Cbk5xbGFFM2RXQ0VsZ2VpZHJYLWhrTEZqNHVDRVlzTDQzSTh2S3FzSTM4c2dPYW95Tm1CdjVZS0RaU0l3UDZuUkhGSW05UzA2YU5mVDVDcU5OZld3M1VjT0J3?oc=5)
+
+---
+
+### [DJ KOO、9年前の脳動脈瘤の大手術からの生還を回顧 家族3人で迎えたクリスマスに「当たり前じゃない」と感謝](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zWWpERU10RFZOckhheGtHNU1oTEtDNkl1bU5EMnpfSF9saGdjZ3VzOFBXXzZrYmJiV2ViVmJXbnhsbWtKRkduc3dKaHkxRUllU1Y2S3ZoT1BCUQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">脳動脈瘤</span>
+
+<span class="news-basis">対応：「脳動脈瘤」→ 予測適応症「brain aneurysm」（L5）</span>
+
+出典: [WEBザテレビジョン](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zWWpERU10RFZOckhheGtHNU1oTEtDNkl1bU5EMnpfSF9saGdjZ3VzOFBXXzZrYmJiV2ViVmJXbnhsbWtKRkduc3dKaHkxRUllU1Y2S3ZoT1BCUQ?oc=5)
+
+---
 
 ### [脳梗塞と脳動脈瘤のダブル発覚から2年...〝両親と3ショット〟藤崎奈々子の近影に「ステキな家族」「透明感ある」「パパとママかわいい」の声 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE56NHRZV2szd1NiZmFEV0czY3NicmVsYU1yZ3ZnRzVJWnB2aEdVbF9VWWp0M0ttWnBfYndmbEFyN1pneGZqak9TVDkyT1VxSFFvQXpqTW03LXBjQUZSbXN6UmZWWGxTTi1NYldkQXJ3?oc=5)
 

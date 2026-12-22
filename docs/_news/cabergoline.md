@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Cabergoline に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/cabergoline/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Cabergoline 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Cabergoline に関するニュースは？">
-<strong>Cabergoline</strong> には現在 <strong>24 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
+<strong>Cabergoline</strong> には現在 <strong>28 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,37 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/cabergoline/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（24 件）
+## 関連ニュース（28 件）
+
+### [［一条ゆかりさん］緑内障（１）目を酷使 初診で切開術](https://news.google.com/rss/articles/CBMibkFVX3lxTE1HOF9jblk2djFXM0ZGb0N6SmtMbXhxSVVuSEJMdTNWUWtfUHR6RDNYNF8tWUY5TnpTRjJTeFVBUllwUThjNVY2QmdKLW9wTnNBdGdEcjhlWGZCRWtjNVI1M2VRR1NuYkJFNTBlYlpB?oc=5)
+
+2026-12-21 <span class="news-indication-tag">緑内障</span>
+
+<span class="news-basis">対応：「緑内障」→ 予測適応症「緑内障 (glaucoma)」（L5）</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMibkFVX3lxTE1HOF9jblk2djFXM0ZGb0N6SmtMbXhxSVVuSEJMdTNWUWtfUHR6RDNYNF8tWUY5TnpTRjJTeFVBUllwUThjNVY2QmdKLW9wTnNBdGdEcjhlWGZCRWtjNVI1M2VRR1NuYkJFNTBlYlpB?oc=5)
+
+---
+
+### [ボシュ・ロム、緑内障治療システム「ELIOS」でFDA承認を取得 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTE1Sd2RvQXVFZmhYMy1uYUQzaVRSUFR3WnRzbDItUmJNWW5nZmxBRmdsd1pTYkpiX0UxWHMyNU5nUWNOYTRDckMzSV9vck9qNUlGUmhvbTBKT2pLc1lXZm9aalJwSElCUW1hNDZfTUxia1c?oc=5)
+
+2026-12-21 <span class="news-indication-tag">緑内障</span>
+
+<span class="news-basis">対応：「緑内障」→ 予測適応症「緑内障 (glaucoma)」（L5）</span>
+
+出典: [Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTE1Sd2RvQXVFZmhYMy1uYUQzaVRSUFR3WnRzbDItUmJNWW5nZmxBRmdsd1pTYkpiX0UxWHMyNU5nUWNOYTRDckMzSV9vck9qNUlGUmhvbTBKT2pLc1lXZm9aalJwSElCUW1hNDZfTUxia1c?oc=5)
+
+---
+
+### [中村江里子、57歳で「閉塞隅角緑内障」が判明し手術へ 医師から「すぐに手術の日程を決めてください！」](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rc3pOYUgzMG1MWTZDQmhDWDZILWRrclhPdlh3QXZ6UWUyS3Y4X2hUZmY5bnREYWF0cFUzQnJaaHFfQ2hYWmpfTUFIN1ZfR1gyelBXTDViVWFkR0NLNEE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">緑内障</span>
+
+<span class="news-basis">対応：「緑内障」→ 予測適応症「緑内障 (glaucoma)」（L5）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rc3pOYUgzMG1MWTZDQmhDWDZILWRrclhPdlh3QXZ6UWUyS3Y4X2hUZmY5bnREYWF0cFUzQnJaaHFfQ2hYWmpfTUFIN1ZfR1gyelBXTDViVWFkR0NLNEE?oc=5)
+
+---
 
 ### [テモゾロミドが適応追加 日本化薬、下垂体がんと難治性下垂体腺腫 | 日刊薬業 - 医薬品産業の総合情報サイト](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5sZUFLZks5NndiV01NTzlwSXBBSXVBRVh2Y3M1ckVnaVUxTDMzTUxBN2pRQnlseGdLbnNURzNZNDRtTzdNaHlLRA?oc=5)
 
@@ -45,6 +75,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">対応：「下垂体がん」→ 予測適応症「下垂体癌 (pituitary cancer)」（L5）</span>
 
 出典: [日刊薬業](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5sZUFLZks5NndiV01NTzlwSXBBSXVBRVh2Y3M1ckVnaVUxTDMzTUxBN2pRQnlseGdLbnNURzNZNDRtTzdNaHlLRA?oc=5)
+
+---
+
+### [【#メーテレ 注目動画】https://youtu.be/l7lVTk3WfTA 元プロボクサーの #織田英嗣 さん（63歳）は、59歳の時に #緑内障 と診断され、手術を受けました。 現在は視野が大きく限られていますが、#視覚障害者 でも取り組める「#ブラインドボクシング」に出会い、再び #ボクシング に](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1lTldsZ3diOWFRdDM0dkdnTjBCWEw5SHlCR2hTd2VtQnZpWXpvNzlMcDlUamVHZC1EZVFZ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">緑内障</span>
+
+<span class="news-basis">対応：「緑内障」→ 予測適応症「緑内障 (glaucoma)」（L5）</span>
+
+出典: [Howl.link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1lTldsZ3diOWFRdDM0dkdnTjBCWEw5SHlCR2hTd2VtQnZpWXpvNzlMcDlUamVHZC1EZVFZ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Amiodarone に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/amiodarone/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Amiodarone 関連ニュース
@@ -90,6 +90,16 @@ last_modified_at: 2026-12-21
 <span class="news-basis">対応：「痛風」→ 予測適応症「痛風 (gout)」（L5）</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOblRJYkpHSF8tZDA5NThWWlAzYXg5dzhTM2dJQUZZZ2huZEdFWm5PM0pkU2RoMVEtWTJKS042eGxGY0F3M19VWXhJbmx6aVhjSF9TRDVfSFBuNUJ2MjZFR0pKdTF5Q0t3dlQ2Q2lvdi1veVk4UkZCNmJxY3hlZ2VyR2pDZExFOFBOMHNvblNPY2tjUmc?oc=5)
+
+---
+
+### [不安感、動悸――これは一体何だろう？](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjQVoySWFMcUpWRlZma0ZBRDZjVmRfSHZQSHQ5OU1XR0J1LUg1WWxSLVpsY2JYLXI2dFZoR3ZXNzlBSTl4eXljd1FRLXFGVjFJTFNkMmtQVEF1VV9VLXlVOUxGdjZjRVg4?oc=5)
+
+2026-12-17 <span class="news-indication-tag">動悸</span>
+
+<span class="news-basis">対応：「動悸」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjQVoySWFMcUpWRlZma0ZBRDZjVmRfSHZQSHQ5OU1XR0J1LUg1WWxSLVpsY2JYLXI2dFZoR3ZXNzlBSTl4eXljd1FRLXFGVjFJTFNkMmtQVEF1VV9VLXlVOUxGdjZjRVg4?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">対応：「痛風」→ 予測適応症「痛風 (gout)」（L5）</span>
 
 出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTFBQdEpxV3BUUDRmWlRzQ3RzaFRMLUp0Z25hNFJoRFdmR0k4ME5fNEpZVWJFOElsSDZHa1pCX2N1Zy1WM3plTmJ3MmNHQ0E1Wkw2Q2ctTjE1eExzZWhFSVZCY25KNFVmZnBxYkFVRkJn?oc=5) · [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiWkFVX3lxTE53bEQ5MnpjaDYzbUpTalM4S3BtMW9XeU1SWEhSSllNejlReUxaYmd2Z3ozREZ3QlhURHl5Y3NvWlVyc2pMUWxJVV9XNnF5SU1FTHJENHdibGl3QQ?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMib0FVX3lxTE0zdTljaDNIOGh2RUZNRnJGN1lpdGR0N1dnaVZKdmpvQU8wc091Zk1lelp3U3RCaWxSTEpFT2dCNGwxZkJPM3ZLaTMwR0gwWGx1dGNwRmFWYWdKamQ2V2c2QzExX2psckdoMG9LMG9ZUdIBdEFVX3lxTE5CU0doblBfMTNISDN4STdyeUQ4V1VlOXJIWm5WVTQzZVd5WWRwbm5LaVZvQnhPeEVTX1c1YXA2Tm0wTFNTSGROUk9veTgxdXQxa0VpeFp5dkR6T1RqUGY3djAtMXVtWE1vYzR3Y05ZOHQzUi1p?oc=5)
-
----
-
-### [痛風患者が尿酸をコントロールするのに役立つ鶏卵の食べ方](https://news.google.com/rss/articles/CBMioAFBVV95cUxOV3dnbHdXaUxlT21zZGZJQk9DQk14emxpWTdGUUhZaXN3SGs2RnphRWVTcm54eEhHWGdhTWRxQmUwU1B1czFpOWxqb213aHpYYk1qS1Zzb01TWkVWaW1PR2E2LTQwMG1qTndrb3B6eDZaRk54TXBZRWgzQldwNm9FbmF5Zkx3LXd1X3FaUjBTdGpQd1d4VUdoeWRuRUdNSnh2?oc=5)
-
-2026-12-08 <span class="news-indication-tag">痛風</span>
-
-<span class="news-basis">対応：「痛風」→ 予測適応症「痛風 (gout)」（L5）</span>
-
-出典: [Laodong.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxOV3dnbHdXaUxlT21zZGZJQk9DQk14emxpWTdGUUhZaXN3SGs2RnphRWVTcm54eEhHWGdhTWRxQmUwU1B1czFpOWxqb213aHpYYk1qS1Zzb01TWkVWaW1PR2E2LTQwMG1qTndrb3B6eDZaRk54TXBZRWgzQldwNm9FbmF5Zkx3LXd1X3FaUjBTdGpQd1d4VUdoeWRuRUdNSnh2?oc=5)
 
 ---
 

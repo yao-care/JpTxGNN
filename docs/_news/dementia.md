@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "認知症 (dementia) に関する健康ニュース。ニュース 50 件、関連医薬品 1 件。"
 permalink: /news/dementia/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # 認知症 (dementia) 関連ニュース
@@ -32,7 +32,7 @@ last_modified_at: 2026-12-21
 
 ## 関連ニュース（50 件）
 
-### [嗅覚中枢の血流を促す神経の働きを解明、「認知症の早期発見や予防に適した嗅覚刺激法」の開発・確立に期待—都健康長寿医療センター研究所 | GemMed | データが拓く新時代医療](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9uMkl5elVjMXZkWEJLZ3AwejBZZ193Rnk1UTc1Rkg4d3AyQzdJaXhsaTg3OXh6Vm84ZzhncWNfTUh1Y21wcGpNQw?oc=5)
+### [嗅覚中枢の血流を促す神経の働きを解明、「認知症の早期発見や予防に適した嗅覚刺激法」の開発・確立に期待—都健康長寿医療センター研究所](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9uMkl5elVjMXZkWEJLZ3AwejBZZ193Rnk1UTc1Rkg4d3AyQzdJaXhsaTg3OXh6Vm84ZzhncWNfTUh1Y21wcGpNQw?oc=5)
 
 2026-12-21
 
@@ -101,6 +101,14 @@ last_modified_at: 2026-12-21
 2026-12-17
 
 出典: [Infoseek](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXZ3VZVWdNWDE1bW94SmZ6WXJ0TUM1b3V3MGlDRVg1cWpmdmtJYXUxcEprN1M3UzZOWC1jSnRxcXFJY1RIOEp4YUtmb2FDM1c2QlZCdmZMYTBsZHBaSEFUaHROcTk0NjA?oc=5)
+
+---
+
+### [世界的医学雑誌が発表した「認知症のおよそ半分は防げる」…エビデンスに基づいた対策を専門家が解説する書 - Book Bang －ブックバン](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9BNl9hbl9ocXFfOWF3M1hMMlZJekRmMEtySFI2a2tiM0hQcWlzMGdvVTBMWDRIVF9EQldJbi01TGlKX2FFLVJGWWJ4M1NOb0t5YjRhZ3I1T2E?oc=5)
+
+2026-12-17
+
+出典: [Book Bang －ブックバン](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9BNl9hbl9ocXFfOWF3M1hMMlZJekRmMEtySFI2a2tiM0hQcWlzMGdvVTBMWDRIVF9EQldJbi01TGlKX2FFLVJGWWJ4M1NOb0t5YjRhZ3I1T2E?oc=5)
 
 ---
 
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-21
 2026-12-03
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/570a9a536cd4df71085a9f4e7773e948cf2cb532?source=rss)
-
----
-
-### [住民集う新“健康拠点” 洞爺湖・認知症カフェ「さかえの杜まるっと」](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1qQW1GcksyVmxvNzJkTzFWdmhmS2VFM0VacDNBRzhXZmNJUXdpUzhKbHNkNlhBRFZWWTY5NElWNXppbW5rLUNCRzJKZw?oc=5)
-
-2026-12-01
-
-出典: [47NEWS](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1qQW1GcksyVmxvNzJkTzFWdmhmS2VFM0VacDNBRzhXZmNJUXdpUzhKbHNkNlhBRFZWWTY5NElWNXppbW5rLUNCRzJKZw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Tolvaptan に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/tolvaptan/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Tolvaptan 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Tolvaptan に関するニュースは？">
-<strong>Tolvaptan</strong> には現在 <strong>5 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>Tolvaptan</strong> には現在 <strong>6 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/tolvaptan/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（5 件）
+## 関連ニュース（6 件）
 
 ### [肝臓がんは肝硬変がなくても発症する可能性があります。B型肝炎ウイルスに感染している場合は、決して油断しないでください。](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZjAxOXhzOU9iT0xuSmd1enFHSjhRMi1zNlphUVUxYjdfRGN0N194bzdaZndQYUhvR2ktMEQ4N1FWVXVxMGdYcUVkMUNBcVNPb2VEWGcyX1BWc0R5eDExYS1mVmptSVcxT0ZSVzA2S09rcXRPNFcyU2t5TXJNck5qY29UbzludjdVMUMtaU5ySHJ3ZWN4WXZSSzgweTNuLVE?oc=5)
 
@@ -50,6 +50,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">対応：「肝硬変」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZjAxOXhzOU9iT0xuSmd1enFHSjhRMi1zNlphUVUxYjdfRGN0N194bzdaZndQYUhvR2ktMEQ4N1FWVXVxMGdYcUVkMUNBcVNPb2VEWGcyX1BWc0R5eDExYS1mVmptSVcxT0ZSVzA2S09rcXRPNFcyU2t5TXJNck5qY29UbzludjdVMUMtaU5ySHJ3ZWN4WXZSSzgweTNuLVE?oc=5)
+
+---
+
+### [肝がん・重度肝硬変医療費助成（肝がん・重度肝硬変治療研究促進事業）について](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BYmFkejFIeHQzb3BoTGE4NklyQ2lwZzI1NW96c2lBX1ZxRlFCRjJlaENIeGtobGEtU0xHRlJsQmNFUEhQMkl4ZnMxWVJ5dURjd2tzWFFLR3IySFl1Y19z?oc=5)
+
+2026-12-17 <span class="news-indication-tag">肝がん</span> <span class="news-indication-tag">肝硬変</span>
+
+<span class="news-basis">対応：「肝硬変」→ 既存の適応症</span>
+
+出典: [兵庫県](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BYmFkejFIeHQzb3BoTGE4NklyQ2lwZzI1NW96c2lBX1ZxRlFCRjJlaENIeGtobGEtU0xHRlJsQmNFUEhQMkl4ZnMxWVJ5dURjd2tzWFFLR3IySFl1Y19z?oc=5)
 
 ---
 

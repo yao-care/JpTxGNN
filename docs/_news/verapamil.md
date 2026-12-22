@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ワソラン錠４０ｍｇ（選） に関する健康ニュース。予測適応症 6 件。"
 permalink: /news/verapamil/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # ワソラン錠４０ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="ワソラン錠４０ｍｇ（選） に関するニュースは？">
-<strong>ワソラン錠４０ｍｇ（選）</strong> には現在 <strong>25 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
+<strong>ワソラン錠４０ｍｇ（選）</strong> には現在 <strong>26 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/verapamil/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（25 件）
+## 関連ニュース（26 件）
 
 ### [【50代の動悸】脈が飛んだら「休む・動く」どっち？専門医が教える30秒リセット習慣(HALMEK up)](https://news.yahoo.co.jp/articles/8c3ab4c8a8470f22e676e1001cbab7507abc9937?source=rss)
 
@@ -57,6 +57,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/6e5829a710bf7d61fd57e9055e888c88737c29ed?source=rss)
+
+---
+
+### [不安感、動悸――これは一体何だろう？](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjQVoySWFMcUpWRlZma0ZBRDZjVmRfSHZQSHQ5OU1XR0J1LUg1WWxSLVpsY2JYLXI2dFZoR3ZXNzlBSTl4eXljd1FRLXFGVjFJTFNkMmtQVEF1VV9VLXlVOUxGdjZjRVg4?oc=5)
+
+2026-12-17 <span class="news-indication-tag">動悸</span>
+
+<span class="news-basis">対応：「動悸」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjQVoySWFMcUpWRlZma0ZBRDZjVmRfSHZQSHQ5OU1XR0J1LUg1WWxSLVpsY2JYLXI2dFZoR3ZXNzlBSTl4eXljd1FRLXFGVjFJTFNkMmtQVEF1VV9VLXlVOUxGdjZjRVg4?oc=5)
 
 ---
 

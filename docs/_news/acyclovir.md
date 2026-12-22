@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ゾビラックス軟膏５％（選） に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # ゾビラックス軟膏５％（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="ゾビラックス軟膏５％（選） に関するニュースは？">
-<strong>ゾビラックス軟膏５％（選）</strong> には現在 <strong>7 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>ゾビラックス軟膏５％（選）</strong> には現在 <strong>8 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（7 件）
+## 関連ニュース（8 件）
+
+### [新型コロナウイルス感染症の罹患後症状（いわゆる後遺症）について](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wTU1lQWpVYVZjMjNDZDdvbkNrbElCUEpfTUZfdUg1U0tiVTRxcVdKVXZvYnc5ampLd0EtV1RDcnVRcURYcUFDTDJ5TVdudDBFN3c?oc=5)
+
+2026-12-18 <span class="news-indication-tag">罹患後症状</span>
+
+<span class="news-basis">対応：「罹患後症状」→ 予測適応症「sequela of COVID-19」（L5）</span>
+
+出典: [群馬県](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wTU1lQWpVYVZjMjNDZDdvbkNrbElCUEpfTUZfdUg1U0tiVTRxcVdKVXZvYnc5ampLd0EtV1RDcnVRcURYcUFDTDJ5TVdudDBFN3c?oc=5)
+
+---
 
 ### [眼科定点（急性出血性結膜炎・流行性角結膜炎）報告数等](https://news.google.com/rss/articles/CBMiV0FVX3lxTE82R3BZUWY3S0ZPeUVyWWNoZkFTNGxqMDV5WWdWaG1meTY3N1JyTXV3M2pfaTl0Q2cwQlhQVjlrZHZNR1VRN3ZPVU5fbzdfLUxPelJpNFpXRQ?oc=5)
 

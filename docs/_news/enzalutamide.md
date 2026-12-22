@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Enzalutamide に関する健康ニュース。予測適応症 5 件。"
 permalink: /news/enzalutamide/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-22
 ---
 
 # Enzalutamide 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Enzalutamide に関するニュースは？">
-<strong>Enzalutamide</strong> には現在 <strong>7 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
+<strong>Enzalutamide</strong> には現在 <strong>8 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/enzalutamide/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（7 件）
+## 関連ニュース（8 件）
+
+### [初期前立腺がんで監視療法中に、PSA値が上昇した70代男性　手術か放射線療法か　がん電話相談から(産経新聞)](https://news.yahoo.co.jp/articles/751cdfbe19173a9b0cfa8cfec60005846f962001?source=rss)
+
+2026-12-22 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">前立腺がん</span>
+
+<span class="news-basis">対応：「前立腺がん」→ 既存の適応症</span>
+
+出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/751cdfbe19173a9b0cfa8cfec60005846f962001?source=rss)
+
+---
 
 ### [前立腺がんの凍結治療法、京都府立医科大学が確立…体への負担軽く「機能を維持できる」（読売新聞オンライン）](https://news.google.com/rss/articles/CBMif0FVX3lxTFBfSEhIajFnWUIxZmNaamx0WFpOUF8yTmdnZV9xTzBaODA1SDRZSWJzaEZCWXIyQ0Q1X1B3X3c4djRRR3FOUXhILVRDNFliMmFCMHFVN0tYLXpwZGN0WmFaRlJUMFI0WUZsNTQwOUExMXVhOFhNVVloX1RnS0hCT00?oc=5)
 
