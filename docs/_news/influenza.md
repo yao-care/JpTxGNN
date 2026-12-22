@@ -32,6 +32,14 @@ last_modified_at: 2026-12-22
 
 ## 関連ニュース（50 件）
 
+### [インフルエンザ発熱時の解熱鎮痛薬、成分選びを知っていますか？](https://news.google.com/rss/articles/CBMickFVX3lxTE1YZk1tUTEwQmtfaW1qVUNlOVVmc2hpR0RaTVRXWndUZ05qU0dCQkpyR1BOcHNqblhIS0FiTDV0Um1ZX3dScFJmbmNtNHhDMzcyS2ZrLVVMaVZYODA3NEtrcl9KaWVzQldZOTA1WkVDX0tyQQ?oc=5)
+
+2026-12-22
+
+出典: [大正製薬](https://news.google.com/rss/articles/CBMickFVX3lxTE1YZk1tUTEwQmtfaW1qVUNlOVVmc2hpR0RaTVRXWndUZ05qU0dCQkpyR1BOcHNqblhIS0FiTDV0Um1ZX3dScFJmbmNtNHhDMzcyS2ZrLVVMaVZYODA3NEtrcl9KaWVzQldZOTA1WkVDX0tyQQ?oc=5)
+
+---
+
 ### [インフル対策にミカンだけでは不十分？ 免疫力を下げてしまう“NG食事術”とは【管理栄養士に聞く】（オトナンサー）](https://news.google.com/rss/articles/CBMif0FVX3lxTE52Y0hpR2dZZi0zSVh4TDFyQXdKUTRaMFNvWjM1QlZNeWZnenNoZGtTb1hudnBwdnM0LVNjOG5hTnI0Rk1YRnV5bkhyR19ZUmhiZWh2LTJZZ0FFWUN5UE5qM0h5ODA1Nm00YXE4WXl3RWFidVF3UWp6NzQ5M2FOa28?oc=5)
 
 2026-12-21
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-22
 2026-12-10
 
 出典: [Excite エキサイト](https://news.google.com/rss/articles/CBMic0FVX3lxTE42RUFrSURrUWt1dFR1eC1RR3hjTGQ1eEZRTDNUN0NYT0FrNzRTVHM3eGNVLWo3LXJTR3pPb09na2hENFdQLVU0eVlwaWljSmxQRTE5b2ttNzR0Wm9Qd190cmlqLTNpMHk1eWxjenVINFB1Qjg?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMieEFVX3lxTE1GMjhlMVRITVBESmRELVN3OGs4cVJUbkFOZ21CeUFFa1MxRXczbnVxTEZpMU5PVzNIRzA1RW1hLWdfWnk5bll5ZFN2QmUzQ3lqZFVjS0FqQXRuWk9mUGVyNGVvWGRlZGRBMkZBdTJ5RDBIZEJjc25oR9IBfkFVX3lxTE5XRVVtRWlHRnczcHVxZFdZajloVWY4MzJMY3BsQXEzRzZfcTBHT0dLWkhFaTVoRVNCNTZtQWxHTi0tYXRfd3gwcklpVGMyemxkM2k1TGdTeFJ3VTVlRHBYenVlS3kxWjVJdzh1cmozdkY3M20tbmxOYUk4NUZvQQ?oc=5)
-
----
-
-### [インフルエンザとRSウイルス感染症は冬に流行しやすい：免疫力を守るために、どのような食事を摂るべきか？](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSUpkT05lcUtpOG9Ib2ttdHh4MlFGQk14Uk1aTjFGbEM1QzlBQVJhcnVzSDlkdEFsbGxaYXVaYWNZeHdfdm9EaGhlRl82V2lGck5HdHBzT2o2R3dTR2hLa0pjOGczWm5uOUxCNS0xZDNKWWV4RGhUUUMtN3lfci1mbm12Wkp5VjdtRXo3eWhWMDdyVHNi?oc=5)
-
-2026-12-10
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSUpkT05lcUtpOG9Ib2ttdHh4MlFGQk14Uk1aTjFGbEM1QzlBQVJhcnVzSDlkdEFsbGxaYXVaYWNZeHdfdm9EaGhlRl82V2lGck5HdHBzT2o2R3dTR2hLa0pjOGczWm5uOUxCNS0xZDNKWWV4RGhUUUMtN3lfci1mbm12Wkp5VjdtRXo3eWhWMDdyVHNi?oc=5)
 
 ---
 

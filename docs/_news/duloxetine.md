@@ -44,6 +44,16 @@ last_modified_at: 2026-12-22
 
 ## 関連ニュース（50 件）
 
+### [画像35 / 92＞ただの握手に見えるけど…？強迫性障害の少年の行動に勇気をもらった看護師／ナース漫画](https://news.google.com/rss/articles/CBMibkFVX3lxTE1VQU1NaDBDM3VsSHBIT3UzaWZvNmJCNUxlUWRFemF4ZkVvdWFMR01JNE5GLXBuUC1mamcwQVVoc1ppNzhEazAwZWNEV2c2dGpOY3k1aVc2Ynl6NzVGQjVFRlA3TnlzTWZfb0N1Y2JB?oc=5)
+
+2026-12-21 <span class="news-indication-tag">強迫性障害</span>
+
+<span class="news-basis">対応：「強迫性障害」→ 予測適応症「obsessive-compulsive disorder」（L5）</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1VQU1NaDBDM3VsSHBIT3UzaWZvNmJCNUxlUWRFemF4ZkVvdWFMR01JNE5GLXBuUC1mamcwQVVoc1ppNzhEazAwZWNEV2c2dGpOY3k1aVc2Ynl6NzVGQjVFRlA3TnlzTWZfb0N1Y2JB?oc=5)
+
+---
+
 ### [日本で承認されている用量で、どの抗うつ薬が効果的で安全か？](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iMTZrcmNRUW5jYk5GaG8xVkNwMldBZXg2OEtROVNmR2c5QWN3QXF5eElPcXBNclZYY3hFR09GWWowak1MeGpfX2dqN19Wd01PS0VidlN5b21hdGRiQWc?oc=5)
 
 2026-12-21 <span class="news-indication-tag">うつ病</span>
@@ -56,7 +66,7 @@ last_modified_at: 2026-12-22
 
 ### [＜画像91 / 209＞【SDGs漫画】「強迫性障害を発症した話」著：ゆめの](https://news.google.com/rss/articles/CBMibkFVX3lxTFBtU3ZOaGpwWEtSRlhiQllyOHlkdmpCR3JYb09UTm5oaWdJQWMwdjFTWnFVaTZSX19Bc1NrcmJUaW12b0JzeFpNaVRLVWcwU3hDWDBHYWIydjk2czBqV3FGMUVzN0VUVHQtci1Jb3B3?oc=5)
 
-2026-12-19 <span class="news-indication-tag">強迫性障害</span>
+2026-12-21 <span class="news-indication-tag">強迫性障害</span>
 
 <span class="news-basis">対応：「強迫性障害」→ 予測適応症「obsessive-compulsive disorder」（L5）</span>
 
@@ -154,6 +164,26 @@ last_modified_at: 2026-12-22
 
 ---
 
+### [第４部 強迫性障害（下）父と母の希薄な関係～娘に幼児返りの症状が](https://news.google.com/rss/articles/CBMilgFBVV95cUxPTGpaWlBWMTlPZzFLU05sQ25nNzJpaU02LTFWT0YtOU9GUHpYc3ZTVS1Xc3lSNDE1MzlDSEc5U2piMkZvczZjck5NcndTLXVIMlRRSnVCbTBNZkxKU1Awa1ZWNjBBdUktWWRXZHlUTzhNNkZpNDgzcDhqWnRxU3BuR2hMUWtEQ0pIOFI2ejRhVTNKSzV0cmc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">強迫性障害</span>
+
+<span class="news-basis">対応：「強迫性障害」→ 予測適応症「obsessive-compulsive disorder」（L5）</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxPTGpaWlBWMTlPZzFLU05sQ25nNzJpaU02LTFWT0YtOU9GUHpYc3ZTVS1Xc3lSNDE1MzlDSEc5U2piMkZvczZjck5NcndTLXVIMlRRSnVCbTBNZkxKU1Awa1ZWNjBBdUktWWRXZHlUTzhNNkZpNDgzcDhqWnRxU3BuR2hMUWtEQ0pIOFI2ejRhVTNKSzV0cmc?oc=5)
+
+---
+
+### [「鍵閉めたよね？」何度確認しても不安が消えない!?強迫性障害の原因は家庭環境に？どんな障害があっても「自身を大事に」作者の思い【インタビュー】](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1udjNnUHVCZURwdnk2OXd4dTVybHFXOVlQRmxHYUlocl9aWDlIT0RxVUxMWmgxQTVab0tLQXJHX0tsSk56c3NfcFZrT2ZQbG52ck5qeThR0gFbQVVfeXFMUGo5aVdjVGR3Tk1BVThDM0N6NjgyZGM0di1uSDBtcDFubWhmQzFSM0kzMTNoVFhVNlV1Q1pWM1BaaTc3UldrSE1PUkY0RmFBZ3dpZmJsRE1NWXBrVQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">強迫性障害</span>
+
+<span class="news-basis">対応：「強迫性障害」→ 予測適応症「obsessive-compulsive disorder」（L5）</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1udjNnUHVCZURwdnk2OXd4dTVybHFXOVlQRmxHYUlocl9aWDlIT0RxVUxMWmgxQTVab0tLQXJHX0tsSk56c3NfcFZrT2ZQbG52ck5qeThR0gFbQVVfeXFMUGo5aVdjVGR3Tk1BVThDM0N6NjgyZGM0di1uSDBtcDFubWhmQzFSM0kzMTNoVFhVNlV1Q1pWM1BaaTc3UldrSE1PUkY0RmFBZ3dpZmJsRE1NWXBrVQ?oc=5)
+
+---
+
 ### [［俳優 石倉三郎さん］痛風（３）人間ドックで判明、糖尿病も](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOczZJUUJhSkp6Y1JjMm1GcExMb3pfZnB3VEVJUElzdlJ0UUpZSEFtb1VEeG5YQ3BCNC1ZS2RQckpqWV9pM2tnUHZEOWRVc21GQVcwdEhEVjFETDRRZWtoWk82LTVKdmFpNUg5cExaNVUzaHFLUEx1aGN3bnVKYnhlQmVMSVczXzhU?oc=5)
 
 2026-12-16 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">痛風</span>
@@ -181,16 +211,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「変形性股関節症」→ 既存の適応症</span>
 
 出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxOOHN1WG5qdzdWZF96eGhQbGRiYUNpQUJleFBxRTNWSzZBWGxRRzU5Mnp3dGxtdjZoU29GZGJtcVZ1ako0OXRuX1NRdzJvRGZmUk9ZM0g1X1A2bzFPS01GTXhzSl90bXRpYU9FTnIxeDVnZV83Umtac2VOb2tZRFNJN2RYWlBTWUkxYTBENVpnQnYzRkdjMGc?oc=5)
-
----
-
-### [第４部 強迫性障害（下）父と母の希薄な関係～娘に幼児返りの症状が](https://news.google.com/rss/articles/CBMilgFBVV95cUxPTGpaWlBWMTlPZzFLU05sQ25nNzJpaU02LTFWT0YtOU9GUHpYc3ZTVS1Xc3lSNDE1MzlDSEc5U2piMkZvczZjck5NcndTLXVIMlRRSnVCbTBNZkxKU1Awa1ZWNjBBdUktWWRXZHlUTzhNNkZpNDgzcDhqWnRxU3BuR2hMUWtEQ0pIOFI2ejRhVTNKSzV0cmc?oc=5)
-
-2026-12-16 <span class="news-indication-tag">強迫性障害</span>
-
-<span class="news-basis">対応：「強迫性障害」→ 予測適応症「obsessive-compulsive disorder」（L5）</span>
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxPTGpaWlBWMTlPZzFLU05sQ25nNzJpaU02LTFWT0YtOU9GUHpYc3ZTVS1Xc3lSNDE1MzlDSEc5U2piMkZvczZjck5NcndTLXVIMlRRSnVCbTBNZkxKU1Awa1ZWNjBBdUktWWRXZHlUTzhNNkZpNDgzcDhqWnRxU3BuR2hMUWtEQ0pIOFI2ejRhVTNKSzV0cmc?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE85SG1WUmcxS0NraFkzU0xaUlNHSGpoRDFQVjBWVVJpUDJhM2huTThDZVhETzdUZlBjanhNVHZGRW9kYUtPOF9MTmdKMktYd3NFR2QxWjRsaWE4LTVRU093?oc=5)
-
----
-
-### [マヨネーズはうつ病のリスク因子か？｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OdVhnOHM4Z2pRTnMzMVhZMzRjYm9scl9RQ3RYbHVDZ1doLWgwQlVrc09QdGhFc3c2WjYzTU5ycHZUOGh6QkhqOXFhS1RpZlk4SzlmOXlVdEI2TXJoMm9r?oc=5)
-
-2026-12-09 <span class="news-indication-tag">うつ病</span>
-
-<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
-
-出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OdVhnOHM4Z2pRTnMzMVhZMzRjYm9scl9RQ3RYbHVDZ1doLWgwQlVrc09QdGhFc3c2WjYzTU5ycHZUOGh6QkhqOXFhS1RpZlk4SzlmOXlVdEI2TXJoMm9r?oc=5)
-
----
-
-### [忙しいライフスタイルの中でも、積極的に血糖値を管理しましょう。](https://news.google.com/rss/articles/CBMihAFBVV95cUxPVnkzWHhMNHRHS215QzZxRUQ5U2V4SUY0RS15Nl9LWEltenppbjlndnpWY0lEQ25TYzIyZmF0NDJZMXJRbkd6SGNnVTJLTE9JbzI2VG9lTThUU2lBWGFKQVJEN2lSSlhjenRYaXVIcEwxV24zbHlMLVZCRWFTMVdJYjBnalI?oc=5)
-
-2026-12-09 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">2型糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxPVnkzWHhMNHRHS215QzZxRUQ5U2V4SUY0RS15Nl9LWEltenppbjlndnpWY0lEQ25TYzIyZmF0NDJZMXJRbkd6SGNnVTJLTE9JbzI2VG9lTThUU2lBWGFKQVJEN2lSSlhjenRYaXVIcEwxV24zbHlMLVZCRWFTMVdJYjBnalI?oc=5)
 
 ---
 

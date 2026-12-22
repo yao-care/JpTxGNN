@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "直腸がん (colonic neoplasm) 関連ニュース"
+title: "大腸がん (colonic neoplasm) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "直腸がん (colonic neoplasm) に関する健康ニュース。ニュース 50 件、関連医薬品 2 件。"
+description: "大腸がん (colonic neoplasm) に関する健康ニュース。ニュース 50 件、関連医薬品 2 件。"
 permalink: /news/colonic-neoplasm/
 last_modified_at: 2026-12-22
 ---
 
-# 直腸がん (colonic neoplasm) 関連ニュース
+# 大腸がん (colonic neoplasm) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="直腸がん (colonic neoplasm) に関するニュースは？">
-<strong>直腸がん (colonic neoplasm)</strong> には現在 <strong>50 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<p class="key-answer" data-question="大腸がん (colonic neoplasm) に関するニュースは？">
+<strong>大腸がん (colonic neoplasm)</strong> には現在 <strong>50 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「直腸がん」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「大腸がん」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -32,6 +32,14 @@ last_modified_at: 2026-12-22
 </div>
 
 ## 関連ニュース（50 件）
+
+### [その「息切れ」「便秘」の原因、大腸がんかも？ 見逃せない『4つのサイン』と、命を守る“40歳からの検査”(メディカルドック)](https://news.yahoo.co.jp/articles/5542fd5fb08ff67cb21c4956e3ab34c509480911?source=rss)
+
+2026-12-22
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/5542fd5fb08ff67cb21c4956e3ab34c509480911?source=rss)
+
+---
 
 ### [女優・中村ゆりさんが死去 ４４歳 直腸がん 所属事務所が発表【全文あり】 (スポーツ報知)](https://news.google.com/rss/articles/CBMijgFBVV95cUxQRjdvaEJUaWVBWkt6U0F6RnZRS3hVQmViQ2UxckRXNERxNlJkdVhtWjNhNXpFRkFrc3FMbzRfVF9OblcyWThhYklqY2pFMGpYT2VOeUlSUkJfX1RfZ1MyYXpfVHBoWUFjRzVnM3ZPTXlzcTdWUVo0bFRMSjdORzZlSlFOS3hUOFZseE91cFJ3?oc=5)
 
@@ -422,14 +430,6 @@ last_modified_at: 2026-12-22
 2026-12-08
 
 出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xWmZQckwxYWRCX3Y5bUNCc0wxR2NqYWcwb3Z3TURDOXpJV3YxY25FbkU2ZjMxbEN3ek4tSG1pZVUxOGs5a25oYU4tUjJYdjI3WXhr?oc=5)
-
----
-
-### [【健康診断】「便潜血が陰性」でも大腸がんに？ 予防に役立つ食生活＆大腸カメラを受けるべき目安 医師に聞く（オトナンサー）](https://news.google.com/rss/articles/CBMif0FVX3lxTE91ck1oM3JJRzJHR05NZWtGWUdQSWNDRkk1eVpuMWgyc190cHRodU1nYVJTMHNtZlJUUzZmX3AzUVpEMTFwN3BxeUNDa0p3TXdmWnhFNzBGR1NLd09OdnN2VmwxT0NuVW9OZkxyMENQc0dUWTlZaGxCemdTYTNFS0U?oc=5)
-
-2026-12-08
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE91ck1oM3JJRzJHR05NZWtGWUdQSWNDRkk1eVpuMWgyc190cHRodU1nYVJTMHNtZlJUUzZmX3AzUVpEMTFwN3BxeUNDa0p3TXdmWnhFNzBGR1NLd09OdnN2VmwxT0NuVW9OZkxyMENQc0dUWTlZaGxCemdTYTNFS0U?oc=5)
 
 ---
 

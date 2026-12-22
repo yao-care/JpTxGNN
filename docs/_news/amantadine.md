@@ -38,6 +38,26 @@ last_modified_at: 2026-12-22
 
 ## 関連ニュース（50 件）
 
+### [インフルエンザ発熱時の解熱鎮痛薬、成分選びを知っていますか？](https://news.google.com/rss/articles/CBMickFVX3lxTE1YZk1tUTEwQmtfaW1qVUNlOVVmc2hpR0RaTVRXWndUZ05qU0dCQkpyR1BOcHNqblhIS0FiTDV0Um1ZX3dScFJmbmNtNHhDMzcyS2ZrLVVMaVZYODA3NEtrcl9KaWVzQldZOTA1WkVDX0tyQQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [大正製薬](https://news.google.com/rss/articles/CBMickFVX3lxTE1YZk1tUTEwQmtfaW1qVUNlOVVmc2hpR0RaTVRXWndUZ05qU0dCQkpyR1BOcHNqblhIS0FiTDV0Um1ZX3dScFJmbmNtNHhDMzcyS2ZrLVVMaVZYODA3NEtrcl9KaWVzQldZOTA1WkVDX0tyQQ?oc=5)
+
+---
+
+### [「第3回国際NMOSDサミット」開催レポート――「伝える」ことで広がるNMOSDのつながり(Medical Note)](https://news.yahoo.co.jp/articles/658d90b8d2b8dc411f3fc3b4b3fc829ce409f9f7?source=rss)
+
+2026-12-21 <span class="news-indication-tag">脊髄炎</span>
+
+<span class="news-basis">対応：「脊髄炎」→ 予測適応症「脊髄炎 (myelitis)」（L5）</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/658d90b8d2b8dc411f3fc3b4b3fc829ce409f9f7?source=rss)
+
+---
+
 ### [インフル対策にミカンだけでは不十分？ 免疫力を下げてしまう“NG食事術”とは【管理栄養士に聞く】（オトナンサー）](https://news.google.com/rss/articles/CBMif0FVX3lxTE52Y0hpR2dZZi0zSVh4TDFyQXdKUTRaMFNvWjM1QlZNeWZnenNoZGtTb1hudnBwdnM0LVNjOG5hTnI0Rk1YRnV5bkhyR19ZUmhiZWh2LTJZZ0FFWUN5UE5qM0h5ODA1Nm00YXE4WXl3RWFidVF3UWp6NzQ5M2FOa28?oc=5)
 
 2026-12-21 <span class="news-indication-tag">インフルエンザ</span>
@@ -515,26 +535,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
 
 出典: [locipo.jp](https://news.google.com/rss/articles/CBMib0FVX3lxTE96LUhPc1gtYkpQc0w1cXl0UGFyVXhSNkhMQ0hOLXJzcjJIUVhMN3p2MXpOYll6YmlTNDdnRkZWcUNXSDliQmFpZVY1LUZKYXdudUxTY1E2NGNGSk5MZFZiNnZfYWlPWDRrSkVQemI1UQ?oc=5)
-
----
-
-### [インフルエンザ「年齢問わず患者増加」今からワクチンを打っても効果はある？医師に聞くこれからの予防方法 - TBS NEWS DIG](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTcHVjRGstakczUjY0Q3RVNmk1YWFQSU84QWExQkZyYW5kWWdER2ZVeEVVOXdIZHRuWG8xeVRhWmU2LVRpOWFyT1dvNG4yVEZOaE5aRkctOHJOQQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTcHVjRGstakczUjY0Q3RVNmk1YWFQSU84QWExQkZyYW5kWWdER2ZVeEVVOXdIZHRuWG8xeVRhWmU2LVRpOWFyT1dvNG4yVEZOaE5aRkctOHJOQQ?oc=5)
-
----
-
-### [大人旅を楽しむには、日頃の健康管理が大事｜風邪、インフルエンザ、50代以降は帯状疱疹にも気をつけて](https://news.google.com/rss/articles/CBMiQEFVX3lxTE80OTdxUDlnODdzbEdBSnRaS21JQnE4bFhuMmc2V1RsZ3d3bWJCVnJqaE5WRjE3N0RUOHRIdm1WSmk?oc=5)
-
-2026-12-10 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [サライ.jp](https://news.google.com/rss/articles/CBMiQEFVX3lxTE80OTdxUDlnODdzbEdBSnRaS21JQnE4bFhuMmc2V1RsZ3d3bWJCVnJqaE5WRjE3N0RUOHRIdm1WSmk?oc=5)
 
 ---
 

@@ -41,6 +41,76 @@ last_modified_at: 2026-12-22
 
 ## 関連ニュース（50 件）
 
+### [女優のキム・ニャは、脳腫瘍と前向きに向き合っている。](https://news.google.com/rss/articles/CBMijgFBVV95cUxNX2RPWVpjNUx3OHE3ODViaWIxNjRjcjVxckFIZzVVTTlkT3lCRVpVMTRFX1IxYVNSSUQ0aHdTQWhxOXowa1pUQVEyU29leGZ3b1djbllkUW1JWDJLc1ptbkdmZ1l2TmhuZmhSN0hwRmFVNUF1TzJUVHRSaGZORktDaTY2XzZ2RlpNQS1GOXpn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">腫瘍</span>
+
+<span class="news-basis">対応：「腫瘍」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxNX2RPWVpjNUx3OHE3ODViaWIxNjRjcjVxckFIZzVVTTlkT3lCRVpVMTRFX1IxYVNSSUQ0aHdTQWhxOXowa1pUQVEyU29leGZ3b1djbllkUW1JWDJLc1ptbkdmZ1l2TmhuZmhSN0hwRmFVNUF1TzJUVHRSaGZORktDaTY2XzZ2RlpNQS1GOXpn?oc=5)
+
+---
+
+### [麻布大学、手術や抗がん剤が難しい高齢猫に、補助療法という選択肢を報告 - Digital PR Platform](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE41VjhjbUtmNVJ2amxjODYxMnBhdFJTYjFHVV9yV2RWY1VQOWxvYTB4V0I4SUE4bDE5UzZMN0l0MTVCXzg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
+
+出典: [Digital PR Platform](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE41VjhjbUtmNVJ2amxjODYxMnBhdFJTYjFHVV9yV2RWY1VQOWxvYTB4V0I4SUE4bDE5UzZMN0l0MTVCXzg?oc=5)
+
+---
+
+### [15歳の少女が癌で亡くなったが、両親は1年間も気づかないうちに、こうした「奇妙な」症状を示していた。](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTk9xMDZLNFh1ZXRRazVYWE9kLUNEc1gxMmp2LW9DUjFnMjZZdHpCbkItRVQ2S1BWalJ5b0tvdkM2MUZlcVBGOXVWWEVMN2J6ZFhJSmZyME5PMmdYdGNiRC1KUmw5UDJ5N3EyZnBhV1FsUmYwVU9jdDZFaGgxMDFzUXMwRkMxRGxQZE9pVldsOXA3RHJEaXZfTVVaUUlIS3lZMVd5cmlXaHRneTNaTUE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">癌</span>
+
+<span class="news-basis">対応：「癌」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTk9xMDZLNFh1ZXRRazVYWE9kLUNEc1gxMmp2LW9DUjFnMjZZdHpCbkItRVQ2S1BWalJ5b0tvdkM2MUZlcVBGOXVWWEVMN2J6ZFhJSmZyME5PMmdYdGNiRC1KUmw5UDJ5N3EyZnBhV1FsUmYwVU9jdDZFaGgxMDFzUXMwRkMxRGxQZE9pVldsOXA3RHJEaXZfTVVaUUlIS3lZMVd5cmlXaHRneTNaTUE?oc=5)
+
+---
+
+### [「もっと食べて」が重荷に―多発性骨髄腫患者さんが抱く“食べられない罪悪感”とは？(メディカルドック)](https://news.yahoo.co.jp/articles/28e116a1117e3983f49ece0aa7532fc4ba947d72?source=rss)
+
+2026-12-22 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/28e116a1117e3983f49ece0aa7532fc4ba947d72?source=rss)
+
+---
+
+### [キム・ニャは脳腫瘍を患っている。](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEeEN1NTludVUzbTNCZzRwNkZOcjBjM3VodkFBcWszVHduRWFWYjd3aUV4dFl2cnNuSW45MXo3T3gzOGNKZU5jM1BjTlk1em90MU5WSHR3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">腫瘍</span>
+
+<span class="news-basis">対応：「腫瘍」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEeEN1NTludVUzbTNCZzRwNkZOcjBjM3VodkFBcWszVHduRWFWYjd3aUV4dFl2cnNuSW45MXo3T3gzOGNKZU5jM1BjTlk1em90MU5WSHR3?oc=5)
+
+---
+
+### [日本婦人科良性腫瘍市場、2035年に60億2,800万米ドルへ拡大、低侵襲治療と女性医療の高度化が切り開く新たな事業機会](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDVzE2LXN6cWpTNWt6VUVCdTdJY2Q1TnlieXFaWFpGNHBNM0MwZUlMN2RjWkZmTGwxd1JFTlNUdGNvVW1IdUY3QnBQTHZQQ1k?oc=5)
+
+2026-12-22 <span class="news-indication-tag">腫瘍</span>
+
+<span class="news-basis">対応：「腫瘍」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
+
+出典: [Newscast.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDVzE2LXN6cWpTNWt6VUVCdTdJY2Q1TnlieXFaWFpGNHBNM0MwZUlMN2RjWkZmTGwxd1JFTlNUdGNvVW1IdUY3QnBQTHZQQ1k?oc=5)
+
+---
+
+### [膵臓がん治療および診断市場、2031年に73億9,000万米ドル規模到達見込み - CNET Japan](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GQ1lUTHFRbjRnNW9LTzVqU3pPSG0zM29Bb2luc2NGRk5fQTJWUUtqWk1EdWIxblBMRXNiQUxseXppblFNT1gtNHhfcFg2VGZxY0E?oc=5)
+
+2026-12-22 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
+
+出典: [CNET Japan](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GQ1lUTHFRbjRnNW9LTzVqU3pPSG0zM29Bb2luc2NGRk5fQTJWUUtqWk1EdWIxblBMRXNiQUxseXppblFNT1gtNHhfcFg2VGZxY0E?oc=5)
+
+---
+
 ### [見た目も見え方も変わる甲状腺眼症――患者さんの負担と早期診断の大切さ(Medical Note)](https://news.yahoo.co.jp/articles/19841c777fe45f9ad483d39834c7290417ee1493?source=rss)
 
 2026-12-22 <span class="news-indication-tag">がん</span>
@@ -58,6 +128,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）；「前立腺がん」→ 既存の適応症</span>
 
 出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/751cdfbe19173a9b0cfa8cfec60005846f962001?source=rss)
+
+---
+
+### [日本肺がん市場、2035年に137億8,063万米ドルへ拡大予測 個別化医療と次世代抗がん剤が変える製薬・医療産業の成長戦略](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqR3l4SGZ3TkZKVThrQXNWamV3WG1nTHh2UFlaa3dTcHNBM1VSd1FNZTN6MWk1cDdMWjV1dm1LZHdGeUlwWkVBdmpzTU1ZT1U?oc=5)
+
+2026-12-22 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）；「肺がん」→ 既存の適応症</span>
+
+出典: [アットプレス](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqR3l4SGZ3TkZKVThrQXNWamV3WG1nTHh2UFlaa3dTcHNBM1VSd1FNZTN6MWk1cDdMWjV1dm1LZHdGeUlwWkVBdmpzTU1ZT1U?oc=5)
 
 ---
 
@@ -88,6 +168,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
 
 出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/7340ea4a9a52d68a50dfea6a906f7f3121847888?source=rss)
+
+---
+
+### [女優のキム・ニャが脳腫瘍を患っていることを公表した。](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WZlk3dW9VUGZpSFozTzd6bl9fTjVzWjh4NFQ5dmE3MUVGU05HSTRwdVB5MmY3WWpMZWVSNXFQM1BzbVdFTEhWOTJ3UHhxMjIwdFhzNUR6c2FHTXNILVNQOVlOcW1BdFU?oc=5)
+
+2026-12-21 <span class="news-indication-tag">腫瘍</span>
+
+<span class="news-basis">対応：「腫瘍」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WZlk3dW9VUGZpSFozTzd6bl9fTjVzWjh4NFQ5dmE3MUVGU05HSTRwdVB5MmY3WWpMZWVSNXFQM1BzbVdFTEhWOTJ3UHhxMjIwdFhzNUR6c2FHTXNILVNQOVlOcW1BdFU?oc=5)
 
 ---
 
@@ -128,6 +218,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「癌」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
 
 出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3SUhTSG5jNV9ILUxCTm54WGk3cXVQQ0g5bW9UMjJya3hla3RPTkpoSDdoTkxILV9GeklHM2F4LXpibXVfZmxXUktMeDFUMG5VZ2hKRDlob2ZiMXE1eFEzNlRnQW9lQXF1?oc=5)
+
+---
+
+### [持続的な胸痛中に発見された稀な縦隔悪性腫瘍。](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSVFuQ1NURnJLdUNKbTJGbnpodjhkc2F6N01PNTZ0SDhub3ZhUGZ6Tjg1eXllcWdkUlgyd0hjYXFyTTc0VHlWZFVwd19LWUVveElyeWhMU2dYYVBOaWdDbUhjMkFMbFc5cUZsOEZMQ3JselVSbFp4d29CVzNOTUVYcnhKNEVmR0ZwSl9ud1FudjV4RkxmbHJxQlFXTQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">悪性腫瘍</span> <span class="news-indication-tag">胸痛</span>
+
+<span class="news-basis">対応：「悪性腫瘍」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSVFuQ1NURnJLdUNKbTJGbnpodjhkc2F6N01PNTZ0SDhub3ZhUGZ6Tjg1eXllcWdkUlgyd0hjYXFyTTc0VHlWZFVwd19LWUVveElyeWhMU2dYYVBOaWdDbUhjMkFMbFc5cUZsOEZMQ3JselVSbFp4d29CVzNOTUVYcnhKNEVmR0ZwSl9ud1FudjV4RkxmbHJxQlFXTQ?oc=5)
 
 ---
 
@@ -321,13 +421,13 @@ last_modified_at: 2026-12-22
 
 ---
 
-### [【闘病】「まさか自分が！」 不正出血を更年期のせいだと思い込み…『子宮体がん』と診断されるまで（メディカルドック）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaWxBQlFTSmdDak5XVGJXdTM5YW8wdVpfSS1MeXR3dmZISUowMDZvUjJIUVlQcldSck1MNF9lMUZsazhHd3JVdldTLXJhNXBSRVluWGpuODBxRmhoZzBxNnBNR0U5VlBQaHplaDV2TzhKQVNCbHJreUdWejZpYUJ3akVQRmNla01x?oc=5)
+### [【闘病】「まさか自分が！」 不正出血を更年期のせいだと思い込み…『子宮体がん』と診断されるまで（メディカルドック）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9RaXdGaHNtSVBUTGJyaHgwLWE2VVlaR2o4VzVpQWxmLTcwWU1WYW50eTZycldIRkNDUjJlRnZIUkE2UzVzM0QxREZMOF9MTENfUnpYbHVCb19GWDBfc0s3Z2Z6TWhSSE5WTC0tUVpCaXQ5aVk5UTJkdkE4TlBRdUk?oc=5)
 
 2026-12-20 <span class="news-indication-tag">がん</span>
 
 <span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaWxBQlFTSmdDak5XVGJXdTM5YW8wdVpfSS1MeXR3dmZISUowMDZvUjJIUVlQcldSck1MNF9lMUZsazhHd3JVdldTLXJhNXBSRVluWGpuODBxRmhoZzBxNnBNR0U5VlBQaHplaDV2TzhKQVNCbHJreUdWejZpYUJ3akVQRmNla01x?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/d8e21a38afe2748ad1f2ed215084cb6dc1951464?source=rss)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9RaXdGaHNtSVBUTGJyaHgwLWE2VVlaR2o4VzVpQWxmLTcwWU1WYW50eTZycldIRkNDUjJlRnZIUkE2UzVzM0QxREZMOF9MTENfUnpYbHVCb19GWDBfc0s3Z2Z6TWhSSE5WTC0tUVpCaXQ5aVk5UTJkdkE4TlBRdUk?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/d8e21a38afe2748ad1f2ed215084cb6dc1951464?source=rss)
 
 ---
 
@@ -438,106 +538,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPV0NxdWhxT3VoMWN3RFlTaUtrekJZWm9HZXNCRWdYSEJkbFV0bjNCY3JlNGpYM2wyenl5UmpTVE1aUHh0NnFhSWQxcFRXZkYwQlVsa01NSXRvcTA0VHBFN2NaV1EyZTBlUWxYUVltcnNrT0NHZFZvcy01MGNCa3Rod3ZybXBqS18wdUhORlBuMnFjS0k?oc=5)
-
----
-
-### [がん患者は厳格な食事療法を行うべきではない。](https://news.google.com/rss/articles/CBMijAFBVV95cUxPQnRuTmg0TkUweVNmZFJrWEtWOEhDUGx3Z3ZobzFzeElBbGhQdXEybHFUVEQyb01OUFFmYk9Td0NHcmtHYU8xMzhIeU85WnRIbHM5eGk2Ql9GQkNfX3doZXNyblVWSVprYmlXUDdobzZBaW90Q21EQjAxUjctVEZ3aDZ5eTJHYVJSY2dRZw?oc=5)
-
-2026-12-19 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxPQnRuTmg0TkUweVNmZFJrWEtWOEhDUGx3Z3ZobzFzeElBbGhQdXEybHFUVEQyb01OUFFmYk9Td0NHcmtHYU8xMzhIeU85WnRIbHM5eGk2Ql9GQkNfX3doZXNyblVWSVprYmlXUDdobzZBaW90Q21EQjAxUjctVEZ3aDZ5eTJHYVJSY2dRZw?oc=5)
-
----
-
-### [わずか数ヶ月で18キロも体重が減ると、がん治療が難しくなる。](https://news.google.com/rss/articles/CBMikAFBVV95cUxPRUtUbHZ5VXlpdWJfWVBiN0dfRWpqQ1YyUWRVMnBDaV9EZFpTbXV0YVlDRVZ3UE9CTlRNNUt0cWRXb1lWTWYwcURmQnFtS1JjU2tpeGdfb3JjUVotMWlnS05pTEkwVnpCUWdYT1IyWlM3dE1nc0dnSjZOYXpiQ2hBeFp4MHhWeWZvN0JXQlhkRk0?oc=5)
-
-2026-12-19 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPRUtUbHZ5VXlpdWJfWVBiN0dfRWpqQ1YyUWRVMnBDaV9EZFpTbXV0YVlDRVZ3UE9CTlRNNUt0cWRXb1lWTWYwcURmQnFtS1JjU2tpeGdfb3JjUVotMWlnS05pTEkwVnpCUWdYT1IyWlM3dE1nc0dnSjZOYXpiQ2hBeFp4MHhWeWZvN0JXQlhkRk0?oc=5)
-
----
-
-### [がん細胞に糖分をより多く摂取させることで、がん細胞を破壊するのに役立つ可能性があるのはなぜでしょうか？](https://news.google.com/rss/articles/CBMiogFBVV95cUxQbl9ZbUJNZFJmOUZ1aUFvdHlYWW1hTmY3SUNGQzBSWEZKRVZBYVFxcFpqX3lVRDI0U1NZY0dyNnVCR3RpQWZfb1V6MmRKSDYzekNqZF8yMVpOQUdNenoxMVZvMXlIT1hiZFJrS1dmM2ZISXNTX3lMU3JpR1FyRE5OMXRvM1pSUnZjVE9reldndjd3elA0c1U5UkU2VVJ4RlFOdGc?oc=5)
-
-2026-12-19 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxQbl9ZbUJNZFJmOUZ1aUFvdHlYWW1hTmY3SUNGQzBSWEZKRVZBYVFxcFpqX3lVRDI0U1NZY0dyNnVCR3RpQWZfb1V6MmRKSDYzekNqZF8yMVpOQUdNenoxMVZvMXlIT1hiZFJrS1dmM2ZISXNTX3lMU3JpR1FyRE5OMXRvM1pSUnZjVE9reldndjd3elA0c1U5UkU2VVJ4RlFOdGc?oc=5)
-
----
-
-### [【漫画】突然の血便に「がん」の文字が頭をよぎる…　病院へ駆け込み、告げられた一言に大焦りしたワケ【作者取材】(オトナンサー)](https://news.yahoo.co.jp/articles/30cad9a602a046ecd076486312e9bd6ce0c2156e?source=rss)
-
-2026-12-18 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/30cad9a602a046ecd076486312e9bd6ce0c2156e?source=rss)
-
----
-
-### [52歳の女性がステージ4の癌を患っている。医師たちは彼女の「誤った貯蓄習慣」について警告している。](https://news.google.com/rss/articles/CBMirgFBVV95cUxNWnVfa2ZHb083djFCVVZxMWc4Q1RhODdJQlhJVzlKUFFoQ012MTE0V09ob0dQV3g0amxDNTRVZjVGTUxvaVZwTVRaa1Q4ckdyaXlKclViaVRFd1VCNnJlTl9SSVRmTk1WdXpzVUZqVGJCaGF4akxOZDRVU3lFQmVXdE9vUzVwOHRuYnR1THZGS1lQanZUSGktcWxZVUFsN19NRmpsc2RiTmFxeXowX1E?oc=5)
-
-2026-12-18 <span class="news-indication-tag">癌</span>
-
-<span class="news-basis">対応：「癌」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNWnVfa2ZHb083djFCVVZxMWc4Q1RhODdJQlhJVzlKUFFoQ012MTE0V09ob0dQV3g0amxDNTRVZjVGTUxvaVZwTVRaa1Q4ckdyaXlKclViaVRFd1VCNnJlTl9SSVRmTk1WdXpzVUZqVGJCaGF4akxOZDRVU3lFQmVXdE9vUzVwOHRuYnR1THZGS1lQanZUSGktcWxZVUFsN19NRmpsc2RiTmFxeXowX1E?oc=5)
-
----
-
-### [【特集】｢がん検診｣受診率上げたい…高校生が中学生に伝えるがんのこと「身近な大人へ検診の大切さ」を【長野・茅野市】](https://news.google.com/rss/articles/CBMif0FVX3lxTE9SRUo0cTg0ZmRiZmNfaHM3NkRTU2tNc2RLdWRXSmxrc0tjM3FieXVPNktSTXVKRW1Fd05obzRhSkJDUWkwZm5uSkE1R1FvTzZNcWtHU0pLTEVZOWxlTGNGWmNkekpVaDdUR1VHOGZaN01tXzlkSmpVRXZYdG5HOG8?oc=5)
-
-2026-12-18 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9SRUo0cTg0ZmRiZmNfaHM3NkRTU2tNc2RLdWRXSmxrc0tjM3FieXVPNktSTXVKRW1Fd05obzRhSkJDUWkwZm5uSkE1R1FvTzZNcWtHU0pLTEVZOWxlTGNGWmNkekpVaDdUR1VHOGZaN01tXzlkSmpVRXZYdG5HOG8?oc=5)
-
----
-
-### [【特集】｢がん検診｣受診率上げたい…高校生が中学生に伝えるがんのこと「身近な大人へ検診の大切さ」を【長野・茅野市】 - 日テレNEWS NNN](https://news.google.com/rss/articles/CBMif0FVX3lxTE8xZndDM2M3VWF6RENXdGljNUtyTk4xSUVjdF9pS0JINmtvUk5WLWswd0hLYk9Zc1ExUzE2OEpyUjZyRktqTXl0eTFCQXN2QU9feEl1eV9fUVptNUNaNE5rWFgtWU9DY3hxWHdIMlNLb3JQT2VIVl8wdE9FUkc5VVE?oc=5)
-
-2026-12-18 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [日テレNEWS NNN](https://news.google.com/rss/articles/CBMif0FVX3lxTE8xZndDM2M3VWF6RENXdGljNUtyTk4xSUVjdF9pS0JINmtvUk5WLWswd0hLYk9Zc1ExUzE2OEpyUjZyRktqTXl0eTFCQXN2QU9feEl1eV9fUVptNUNaNE5rWFgtWU9DY3hxWHdIMlNLb3JQT2VIVl8wdE9FUkc5VVE?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ySVk5TUl2SWlqY2VxclVaRHZjQ1ZSRjlGbHZxZHE5bjVHUlhmSjBMU3d6NlI2VGJ2VUdnLVBfWGpUWjZ6alhTY1Y4TDR5eGxPVnFSekNQT19FZnZyRmRv?oc=5)
-
----
-
-### [抗PD-1抗体/抗悪性腫瘍剤「キイトルーダ®」「キイジェクト®」「パドセブ™」との併用療法について膀胱癌における術前・術後補助療法としての承認を取得](https://news.google.com/rss/articles/CBMiXkFVX3lxTE44QjV2ekk4aTh0WE54NWdCOHIwYWpOZjFtMXRDaTFHWDJPQWZKTlNGUG1PNWZZNTZGZzNDVF95V3VIaUZsUmZqVzlyZkJnOGJicVQwczMwMGRrZFA1SlE?oc=5)
-
-2026-12-18 <span class="news-indication-tag">悪性腫瘍</span> <span class="news-indication-tag">膀胱癌</span>
-
-<span class="news-basis">対応：「悪性腫瘍」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [MSD](https://news.google.com/rss/articles/CBMiXkFVX3lxTE44QjV2ekk4aTh0WE54NWdCOHIwYWpOZjFtMXRDaTFHWDJPQWZKTlNGUG1PNWZZNTZGZzNDVF95V3VIaUZsUmZqVzlyZkJnOGJicVQwczMwMGRrZFA1SlE?oc=5)
-
----
-
-### [ギリアド、免疫療法が適応とならない「ホルモン受容体陰性かつ HER2陰性の手術不能又は再発乳癌」の一次治療として抗体薬物複合体「トロデルビ点滴静注用200mg」に対する適応追加の承認を取得](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vcDlBNXp6QkpIalh6Y2xaQWdXaHZZSWd4cjdlRVRZM1hjVFQ0Sm4xVGVJMVJoXzB5WkVUVzZHbEtHTkZPUlowcjFHQkxXNG1uRnhTVHJrM09tbjg?oc=5)
-
-2026-12-18 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
-
-出典: [共同通信PRワイヤー](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vcDlBNXp6QkpIalh6Y2xaQWdXaHZZSWd4cjdlRVRZM1hjVFQ0Sm4xVGVJMVJoXzB5WkVUVzZHbEtHTkZPUlowcjFHQkxXNG1uRnhTVHJrM09tbjg?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0ZXNuYkh2LWZPRkVGN1dyM01oRl8yeS1xTEVSWk9FRTRZT09RVm5iQVFSVS1EajFQNkNzUVUydF9tY1prQXJlTmxEb3BlMUlTRGhUTzJsLW42M19XbzA5UjVn?oc=5)
-
----
-
-### [凍結するなら“若いうち”って本当？ 社会的卵子凍結、国のモデル事業開始に際して知っておきたいこと(Medical Note)](https://news.yahoo.co.jp/articles/e757c22e839de7e41bd8aa196543ab54234cb123?source=rss)
-
-2026-12-18 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/e757c22e839de7e41bd8aa196543ab54234cb123?source=rss)
 
 ---
 

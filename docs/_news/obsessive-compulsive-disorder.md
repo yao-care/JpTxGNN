@@ -3,9 +3,9 @@ layout: default
 title: "強迫性障害 (obsessive-compulsive disorder) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "強迫性障害 (obsessive-compulsive disorder) に関する健康ニュース。ニュース 7 件、関連医薬品 3 件。"
+description: "強迫性障害 (obsessive-compulsive disorder) に関する健康ニュース。ニュース 9 件、関連医薬品 3 件。"
 permalink: /news/obsessive-compulsive-disorder/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # 強迫性障害 (obsessive-compulsive disorder) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="強迫性障害 (obsessive-compulsive disorder) に関するニュースは？">
-<strong>強迫性障害 (obsessive-compulsive disorder)</strong> には現在 <strong>7 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>強迫性障害 (obsessive-compulsive disorder)</strong> には現在 <strong>9 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -39,11 +39,19 @@ last_modified_at: 2026-12-21
 </ul>
 </div>
 
-## 関連ニュース（7 件）
+## 関連ニュース（9 件）
+
+### [画像35 / 92＞ただの握手に見えるけど…？強迫性障害の少年の行動に勇気をもらった看護師／ナース漫画](https://news.google.com/rss/articles/CBMibkFVX3lxTE1VQU1NaDBDM3VsSHBIT3UzaWZvNmJCNUxlUWRFemF4ZkVvdWFMR01JNE5GLXBuUC1mamcwQVVoc1ppNzhEazAwZWNEV2c2dGpOY3k1aVc2Ynl6NzVGQjVFRlA3TnlzTWZfb0N1Y2JB?oc=5)
+
+2026-12-21
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1VQU1NaDBDM3VsSHBIT3UzaWZvNmJCNUxlUWRFemF4ZkVvdWFMR01JNE5GLXBuUC1mamcwQVVoc1ppNzhEazAwZWNEV2c2dGpOY3k1aVc2Ynl6NzVGQjVFRlA3TnlzTWZfb0N1Y2JB?oc=5)
+
+---
 
 ### [＜画像91 / 209＞【SDGs漫画】「強迫性障害を発症した話」著：ゆめの](https://news.google.com/rss/articles/CBMibkFVX3lxTFBtU3ZOaGpwWEtSRlhiQllyOHlkdmpCR3JYb09UTm5oaWdJQWMwdjFTWnFVaTZSX19Bc1NrcmJUaW12b0JzeFpNaVRLVWcwU3hDWDBHYWIydjk2czBqV3FGMUVzN0VUVHQtci1Jb3B3?oc=5)
 
-2026-12-19
+2026-12-21
 
 出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBtU3ZOaGpwWEtSRlhiQllyOHlkdmpCR3JYb09UTm5oaWdJQWMwdjFTWnFVaTZSX19Bc1NrcmJUaW12b0JzeFpNaVRLVWcwU3hDWDBHYWIydjk2czBqV3FGMUVzN0VUVHQtci1Jb3B3?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5HSUp1VE9iRTl3NW14bThuUUxNX1NqNlZMOE9LUHlpcDFMOE1OdEVkUHFCS2R3LUMtUVptZzZ1eEU2WlFrc3BjeDE2cEM1M1A2TFFpOFphMnE4WEJIVGlLU3BrSFFNN0ZCd2xOa1BR?oc=5)
 
@@ -78,6 +86,14 @@ last_modified_at: 2026-12-21
 2026-12-16
 
 出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxPTGpaWlBWMTlPZzFLU05sQ25nNzJpaU02LTFWT0YtOU9GUHpYc3ZTVS1Xc3lSNDE1MzlDSEc5U2piMkZvczZjck5NcndTLXVIMlRRSnVCbTBNZkxKU1Awa1ZWNjBBdUktWWRXZHlUTzhNNkZpNDgzcDhqWnRxU3BuR2hMUWtEQ0pIOFI2ejRhVTNKSzV0cmc?oc=5)
+
+---
+
+### [「鍵閉めたよね？」何度確認しても不安が消えない!?強迫性障害の原因は家庭環境に？どんな障害があっても「自身を大事に」作者の思い【インタビュー】](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1udjNnUHVCZURwdnk2OXd4dTVybHFXOVlQRmxHYUlocl9aWDlIT0RxVUxMWmgxQTVab0tLQXJHX0tsSk56c3NfcFZrT2ZQbG52ck5qeThR0gFbQVVfeXFMUGo5aVdjVGR3Tk1BVThDM0N6NjgyZGM0di1uSDBtcDFubWhmQzFSM0kzMTNoVFhVNlV1Q1pWM1BaaTc3UldrSE1PUkY0RmFBZ3dpZmJsRE1NWXBrVQ?oc=5)
+
+2026-12-16
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1udjNnUHVCZURwdnk2OXd4dTVybHFXOVlQRmxHYUlocl9aWDlIT0RxVUxMWmgxQTVab0tLQXJHX0tsSk56c3NfcFZrT2ZQbG52ck5qeThR0gFbQVVfeXFMUGo5aVdjVGR3Tk1BVThDM0N6NjgyZGM0di1uSDBtcDFubWhmQzFSM0kzMTNoVFhVNlV1Q1pWM1BaaTc3UldrSE1PUkY0RmFBZ3dpZmJsRE1NWXBrVQ?oc=5)
 
 ---
 

@@ -32,6 +32,22 @@ last_modified_at: 2026-12-22
 
 ## 関連ニュース（50 件）
 
+### [軽度認知障害で日常を維持には 介護支援・生活改善が大切 脳を知る（産経新聞）](https://news.google.com/rss/articles/CBMif0FVX3lxTFBvWmRwSi1IckFiY1lpeWJWaUo3Nk1rR29HZExpaC1iLWF4Zkd4dzJ1cmxhbmdrSnRDUVBOamwwNU1SMnZtUHRKSUxiWjRkWUxzLU1kZXVsMUgzSkpLZkF6MHNaMkZjVWFNSzBOR0dZTEY2U01NYWZ6a1FEOENwR0k?oc=5)
+
+2026-12-21
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBvWmRwSi1IckFiY1lpeWJWaUo3Nk1rR29HZExpaC1iLWF4Zkd4dzJ1cmxhbmdrSnRDUVBOamwwNU1SMnZtUHRKSUxiWjRkWUxzLU1kZXVsMUgzSkpLZkF6MHNaMkZjVWFNSzBOR0dZTEY2U01NYWZ6a1FEOENwR0k?oc=5)
+
+---
+
+### [世界的医学雑誌が発表した「認知症のおよそ半分は防げる」…エビデンスに基づいた対策を専門家が解説する書（Bookレビュー）](https://news.google.com/rss/articles/CBMif0FVX3lxTE14MHFMVmhROEswdXNPbE1BWUwxTm9jMTFnTW5TSkh6NTRPSDgtQXh0WEg1UkhUd09GaW5TbnZLQWFHc2w3LU9SbWlkbzBNUnZ3S1FyZFJCR09TZ3BmVWRHeGVNcFZ2aG1FcFJlSEk0ODRiaDlyd3VTWWpibmdsekk?oc=5)
+
+2026-12-21
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE14MHFMVmhROEswdXNPbE1BWUwxTm9jMTFnTW5TSkh6NTRPSDgtQXh0WEg1UkhUd09GaW5TbnZLQWFHc2w3LU9SbWlkbzBNUnZ3S1FyZFJCR09TZ3BmVWRHeGVNcFZ2aG1FcFJlSEk0ODRiaDlyd3VTWWpibmdsekk?oc=5)
+
+---
+
 ### [嗅覚中枢の血流を促す神経の働きを解明、「認知症の早期発見や予防に適した嗅覚刺激法」の開発・確立に期待—都健康長寿医療センター研究所](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9uMkl5elVjMXZkWEJLZ3AwejBZZ193Rnk1UTc1Rkg4d3AyQzdJaXhsaTg3OXh6Vm84ZzhncWNfTUh1Y21wcGpNQw?oc=5)
 
 2026-12-21
@@ -413,22 +429,6 @@ last_modified_at: 2026-12-22
 2026-12-04
 
 出典: [Infoseek](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWNVZrdVBVakVIcF9BSC1hTUZESUlWTFJCaURNM3QzakZ1RHFMTEMwbVFBRFNiekdlSmVyclRWNlRSb3c2NWVXcVBFLVJ4aTNMSS1lUjFEOVhOSjhqZmItNnBkMjA?oc=5)
-
----
-
-### [認知症の人の約9割にみられる「BPSD」とは？ 家族や介護職はどう向き合うべきか](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RVHRaVXBTdlhscFBlZm1ORGhtaUpiRFN5MnZ2MUp0ZHUxd2tudGd2S3BoaUpwZksxeTRQRVNWSFFUam5fV3FyekpWdmpQMDZKNm4wMVFPTm9OMm5PV1ZTNw?oc=5)
-
-2026-12-04
-
-出典: [Infoseek](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RVHRaVXBTdlhscFBlZm1ORGhtaUpiRFN5MnZ2MUp0ZHUxd2tudGd2S3BoaUpwZksxeTRQRVNWSFFUam5fV3FyekpWdmpQMDZKNm4wMVFPTm9OMm5PV1ZTNw?oc=5)
-
----
-
-### [熱中症歴がアルツハイマー病と関連　重症ほど顕著　京大らが発表(ABCニュース)](https://news.yahoo.co.jp/articles/570a9a536cd4df71085a9f4e7773e948cf2cb532?source=rss)
-
-2026-12-03
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/570a9a536cd4df71085a9f4e7773e948cf2cb532?source=rss)
 
 ---
 

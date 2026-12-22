@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="ミカムロ配合錠ＢＰ（選） に関するニュースは？">
-<strong>ミカムロ配合錠ＢＰ（選）</strong> には現在 <strong>24 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>ミカムロ配合錠ＢＰ（選）</strong> には現在 <strong>23 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/telmisartan/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（24 件）
+## 関連ニュース（23 件）
 
 ### [脳内出血で療養中の清原翔『メンズノンノ』モデル卒業 13年間に感謝…“撮影ショット”添え「生涯の仕事」と「一生の友達」に出会えた場所](https://news.google.com/rss/articles/CBMib0FVX3lxTE1VYjBBOXB3YUdyeVFQbjc0REZuank2TzBDQ0pGeWZ6d0ROQXIweUZreTJvaDZiUkg3c1d2VzVuZEF3eUxEN1R4ZnpiTVhRcURSY0hza0FtN0lFc0haRHpDTEM0SmVzUU95V3JWbFlwOA?oc=5)
 
@@ -270,16 +270,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「冠攣縮性狭心症」→ 予測適応症「異型狭心症 (Prinzmetal angina)」（L5）</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxZTdrV1dBUm5UQUN0el9veE4zMzV2bGJ2Q0NucWwtczljT1NmTkZhQUNBZDlVdVJiZkt6Nkx2Q1BpSUFzdlhFOGt2cnpXaFk2RVRWb0JPYTJsRWJ1VENv?oc=5)
-
----
-
-### [高血圧、高コレステロール、糖尿病：年齢のせいにしてはいけない。](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeHBEd2tWTGtFbzBSYWFnQy1VdmtsWFRPQlBIX3ZxanNDWVRIaGc0QmZkSVVDSFNfMnN4UzVhN05qMXA5bHV6UjFLMTRKWV94ZDhhUVJMeFhoYTh4eDJPSnZpYlhzakNPa3ZsUW1mdzQwcTJIQUxaTUF2Z3JmdFpZY3BVOF9HZzlP?oc=5)
-
-2026-11-22 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeHBEd2tWTGtFbzBSYWFnQy1VdmtsWFRPQlBIX3ZxanNDWVRIaGc0QmZkSVVDSFNfMnN4UzVhN05qMXA5bHV6UjFLMTRKWV94ZDhhUVJMeFhoYTh4eDJPSnZpYlhzakNPa3ZsUW1mdzQwcTJIQUxaTUF2Z3JmdFpZY3BVOF9HZzlP?oc=5)
 
 ---
 

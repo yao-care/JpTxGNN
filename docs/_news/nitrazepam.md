@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Nitrazepam に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/nitrazepam/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Nitrazepam 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Nitrazepam に関するニュースは？">
-<strong>Nitrazepam</strong> には現在 <strong>33 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>Nitrazepam</strong> には現在 <strong>34 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/nitrazepam/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（33 件）
+## 関連ニュース（34 件）
+
+### [有数のてんかん治療センターとして、投薬治療、根治的外科治療を行い、患者の心理・社会的課題にも取り組む](https://news.google.com/rss/articles/CBMiS0FVX3lxTE95OU9GcllCWkE5TGhyRTlxVjQ3aFZDSjFlbl8tR0dZNVZtT3poWURkWFZFRjJJUjhYa0dRSnhXeWpzYVVmMkpFTHFrdw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">てんかん</span>
+
+<span class="news-basis">対応：「てんかん」→ 既存の適応症</span>
+
+出典: [文春オンライン](https://news.google.com/rss/articles/CBMiS0FVX3lxTE95OU9GcllCWkE5TGhyRTlxVjQ3aFZDSjFlbl8tR0dZNVZtT3poWURkWFZFRjJJUjhYa0dRSnhXeWpzYVVmMkpFTHFrdw?oc=5)
+
+---
 
 ### [「不眠症」の薬レンボレキサント、レビュー投稿者の約7割が副作用を報告　“服用者の7割”ではない理由を医師が解説(メディカルドック)](https://news.yahoo.co.jp/articles/931ef6aaecd30e09274240fa74b01a375ae5ab76?source=rss)
 

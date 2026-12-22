@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "エプジコム配合錠（選） に関する健康ニュース。予測適応症 5 件。"
 permalink: /news/lamivudine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # エプジコム配合錠（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="エプジコム配合錠（選） に関するニュースは？">
-<strong>エプジコム配合錠（選）</strong> には現在 <strong>15 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
+<strong>エプジコム配合錠（選）</strong> には現在 <strong>17 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/lamivudine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（15 件）
+## 関連ニュース（17 件）
+
+### [「HIV感染症」の初期症状は風邪に似ている？検査を受ける時期と結果が出るまでの流れ (2026年12月22日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OY255NWJhbm9XZXl4QWo0bW5LX0t0M0RJa3VjRk1NSlZqejRlYlVZMGlkNEpnaFF3S2Z4a3dDVmQ3WG0xZmU5dGpqVTAwM3VsY0YxN0JqNXNtb3VHVFE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">HIV感染症</span>
+
+<span class="news-basis">対応：「HIV感染症」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OY255NWJhbm9XZXl4QWo0bW5LX0t0M0RJa3VjRk1NSlZqejRlYlVZMGlkNEpnaFF3S2Z4a3dDVmQ3WG0xZmU5dGpqVTAwM3VsY0YxN0JqNXNtb3VHVFE?oc=5)
+
+---
+
+### [HIVまたはB型肝炎に感染した母親から生まれた子供を守る。](https://news.google.com/rss/articles/CBMie0FVX3lxTE1vWFVCQUN0bFl6Z1JFdTdHY28xNGRRLUZIc3hOR0xlbDB6QTJrY3BhLUpxZlNaekVocXFFenVqaFZLUWczVUZsYjZvV0FkdENKU0hOa000VmtPY1ZCNkFOaTFrVHhiQUlHUF96b1dEYUtKRlRlQ0x3emNXWQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">B型肝炎</span>
+
+<span class="news-basis">対応：「B型肝炎」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE1vWFVCQUN0bFl6Z1JFdTdHY28xNGRRLUZIc3hOR0xlbDB6QTJrY3BhLUpxZlNaekVocXFFenVqaFZLUWczVUZsYjZvV0FkdENKU0hOa000VmtPY1ZCNkFOaTFrVHhiQUlHUF96b1dEYUtKRlRlQ0x3emNXWQ?oc=5)
+
+---
 
 ### [猫エイズウイルス陽性の保護猫ちゃん✨→わが、高台の自宅にも数にゃん🐱✨います。どの子も愛しいです - クラウドファンディング](https://news.google.com/rss/articles/CBMidEFVX3lxTE9jbVF6THAtZkdDYWdXVG1faUxtdXpPU3diUWlka0RxUUt2VVJJZ21KTEh1b3NudEx6TlZLZ21YcDFTa1dNZ0x1LUNGb3dSZ2IzNzZIeXF0elhvTkpob3ZFcHhZMW9WNldfNENoTjRoeS02T05s?oc=5)
 

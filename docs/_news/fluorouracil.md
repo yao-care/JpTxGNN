@@ -44,6 +44,16 @@ last_modified_at: 2026-12-22
 
 ## 関連ニュース（50 件）
 
+### [日本肺がん市場、2035年に137億8,063万米ドルへ拡大予測 個別化医療と次世代抗がん剤が変える製薬・医療産業の成長戦略](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqR3l4SGZ3TkZKVThrQXNWamV3WG1nTHh2UFlaa3dTcHNBM1VSd1FNZTN6MWk1cDdMWjV1dm1LZHdGeUlwWkVBdmpzTU1ZT1U?oc=5)
+
+2026-12-22 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
+
+出典: [アットプレス](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqR3l4SGZ3TkZKVThrQXNWamV3WG1nTHh2UFlaa3dTcHNBM1VSd1FNZTN6MWk1cDdMWjV1dm1LZHdGeUlwWkVBdmpzTU1ZT1U?oc=5)
+
+---
+
 ### [日本肺がん市場、2035年に137億8,063万米ドルへ拡大予測 個別化医療と次世代抗がん剤が変える製薬・医療産業の成長戦略](https://news.google.com/rss/articles/CBMiT0FVX3lxTE42SG9OdjNXa1VCVnhaaFc2cWdaeDZITTJXMUdJclV5ZE1OeWhyRkJvT3BuX3lRQWJpOTEzME5UdFk1YzllNTJkS0ZwQ3pFS0k?oc=5)
 
 2026-12-22 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肺がん</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [pando.life](https://news.google.com/rss/articles/CBMiSkFVX3lxTE12TGJDUTg1cVNkS2l0eGtZWkpBYTVNZHNYX0tBZDZaUGQ0RXY0WHZVRDlqUl9mZUhjZXFGSWpyRm9YUEt0MHNSNjhB?oc=5)
-
----
-
-### [HER2遺伝子変異陽性の進行性非小細胞肺がんを対象に、一次治療としてゾンゲルチニブを評価する第1b相Beamion LUNG-1試験の最新の結果において、PFS中央値16.5カ月を報告 - Boehringer Ingelheim](https://news.google.com/rss/articles/CBMiY0FVX3lxTE85U0dsdVhxQll6M2pmMHh2RnRnVTA2VEdvNHZhVGVYT1hMb2hrZ0xMR0QwS1NkeHJnRGxPbXVjUGRwcWlWaTBZRWFFSjVhRFFxT245QzkweGZDaU40aVNNZ2hHWQ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">非小細胞肺がん</span>
-
-<span class="news-basis">対応：「非小細胞肺がん」→ 既存の適応症</span>
-
-出典: [Boehringer Ingelheim](https://news.google.com/rss/articles/CBMiY0FVX3lxTE85U0dsdVhxQll6M2pmMHh2RnRnVTA2VEdvNHZhVGVYT1hMb2hrZ0xMR0QwS1NkeHJnRGxPbXVjUGRwcWlWaTBZRWFFSjVhRFFxT245QzkweGZDaU40aVNNZ2hHWQ?oc=5)
 
 ---
 

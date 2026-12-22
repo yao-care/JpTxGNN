@@ -43,6 +43,26 @@ last_modified_at: 2026-12-22
 
 ## 関連ニュース（50 件）
 
+### [その「息切れ」「便秘」の原因、大腸がんかも？ 見逃せない『4つのサイン』と、命を守る“40歳からの検査”(メディカルドック)](https://news.yahoo.co.jp/articles/5542fd5fb08ff67cb21c4956e3ab34c509480911?source=rss)
+
+2026-12-22 <span class="news-indication-tag">大腸がん</span>
+
+<span class="news-basis">対応：「大腸がん」→ 予測適応症「直腸粘液腺癌 (rectum mucinous adenocarcinoma)」（L5）、予測適応症「colon mucinous adenocarcinoma」（L5）</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/5542fd5fb08ff67cb21c4956e3ab34c509480911?source=rss)
+
+---
+
+### [日本肺がん市場、2035年に137億8,063万米ドルへ拡大予測 個別化医療と次世代抗がん剤が変える製薬・医療産業の成長戦略](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqR3l4SGZ3TkZKVThrQXNWamV3WG1nTHh2UFlaa3dTcHNBM1VSd1FNZTN6MWk1cDdMWjV1dm1LZHdGeUlwWkVBdmpzTU1ZT1U?oc=5)
+
+2026-12-22 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
+
+出典: [アットプレス](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqR3l4SGZ3TkZKVThrQXNWamV3WG1nTHh2UFlaa3dTcHNBM1VSd1FNZTN6MWk1cDdMWjV1dm1LZHdGeUlwWkVBdmpzTU1ZT1U?oc=5)
+
+---
+
 ### [日本肺がん市場、2035年に137億8,063万米ドルへ拡大予測 個別化医療と次世代抗がん剤が変える製薬・医療産業の成長戦略](https://news.google.com/rss/articles/CBMiT0FVX3lxTE42SG9OdjNXa1VCVnhaaFc2cWdaeDZITTJXMUdJclV5ZE1OeWhyRkJvT3BuX3lRQWJpOTEzME5UdFk1YzllNTJkS0ZwQ3pFS0k?oc=5)
 
 2026-12-22 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肺がん</span>
@@ -510,26 +530,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「非小細胞肺がん」→ 既存の適応症</span>
 
 出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1rQWxLV21jT1pfWHUwaXFRTHdEVU5lNHdLOUxURzMyZXZvMG9KR3NOWGJ0UDE4SmxsZ1hhbGRxUGZnT3hpTkUtVQ?oc=5)
-
----
-
-### [粉末状癒着防止材で直腸がん術後癒着が半減 国内ＲＣＴ・主成分はコンドロイチン硫酸架橋体](https://news.google.com/rss/articles/CBMijwFBVV95cUxNZy1OX3JIc2x4QnVqRXlTcGpxZS0zOFpqUmhFdXZ3Rnp4eXVrYktLSS1pcU1xQ1YzaE53c25rM3dFdDdYQ2UzTm12ZG9rRXFoUFVGQkEzZWIzSU1xcTMwX1pZWEtCRDFCZnJ2RVVjWm9wa1BoMHcybm1RV2lGUkhYejluREFDaVZGdVNiRTMxQQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">直腸がん</span>
-
-<span class="news-basis">対応：「直腸がん」→ 予測適応症「直腸粘液腺癌 (rectum mucinous adenocarcinoma)」（L5）、予測適応症「colon mucinous adenocarcinoma」（L5）</span>
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxNZy1OX3JIc2x4QnVqRXlTcGpxZS0zOFpqUmhFdXZ3Rnp4eXVrYktLSS1pcU1xQ1YzaE53c25rM3dFdDdYQ2UzTm12ZG9rRXFoUFVGQkEzZWIzSU1xcTMwX1pZWEtCRDFCZnJ2RVVjWm9wa1BoMHcybm1RV2lGUkhYejluREFDaVZGdVNiRTMxQQ?oc=5)
-
----
-
-### [俳優・入川保則さん（１）沖縄巡業中、直腸がん見つかる](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTUt4RTJvRU1VeTNkelM1UnZneGVIVVhtRWpLQ0M1TFBCNm5KVkRXQW5qLW9IYnZhRXNoa2Vkblh5U0FMYllSd2hiQ0NnMnhtdlNka3ZmY1lIa0lmUGpINGlRRl9PVC1zal9CcElBdWs5MWFoUWtiTzZnUW1HalZtME5tLUQ3Wk8t?oc=5)
-
-2026-12-16 <span class="news-indication-tag">直腸がん</span>
-
-<span class="news-basis">対応：「直腸がん」→ 予測適応症「直腸粘液腺癌 (rectum mucinous adenocarcinoma)」（L5）、予測適応症「colon mucinous adenocarcinoma」（L5）</span>
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTUt4RTJvRU1VeTNkelM1UnZneGVIVVhtRWpLQ0M1TFBCNm5KVkRXQW5qLW9IYnZhRXNoa2Vkblh5U0FMYllSd2hiQ0NnMnhtdlNka3ZmY1lIa0lmUGpINGlRRl9PVC1zal9CcElBdWs5MWFoUWtiTzZnUW1HalZtME5tLUQ3Wk8t?oc=5)
 
 ---
 

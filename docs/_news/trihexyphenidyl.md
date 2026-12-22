@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Trihexyphenidyl に関するニュースは？">
-<strong>Trihexyphenidyl</strong> には現在 <strong>5 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Trihexyphenidyl</strong> には現在 <strong>6 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/trihexyphenidyl/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（5 件）
+## 関連ニュース（6 件）
+
+### [「第3回国際NMOSDサミット」開催レポート――「伝える」ことで広がるNMOSDのつながり(Medical Note)](https://news.yahoo.co.jp/articles/658d90b8d2b8dc411f3fc3b4b3fc829ce409f9f7?source=rss)
+
+2026-12-21 <span class="news-indication-tag">脊髄炎</span>
+
+<span class="news-basis">対応：「脊髄炎」→ 予測適応症「脊髄炎 (myelitis)」（L5）</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/658d90b8d2b8dc411f3fc3b4b3fc829ce409f9f7?source=rss)
+
+---
 
 ### [注意欠如多動症（ADHD）「多動には多動を！」、自閉スペクトラム症（ASD）には「失敗の経験と振り返り」を！発達障害とどう付き合っていくか (Wedge（ウェッジ）)](https://news.google.com/rss/articles/CBMijgFBVV95cUxPcGpXa3dNSVdZYjhRd2tFZDd4N3hUcHowUE9lV0hUVWZNZWpFbUJGMXV5bWhiTElicFpjbjA0RlJwWUd0blZ5cjNBV1MtSWh6ZVVZZjFXa3FTanQxa0NuOUZuVGxWQnZBTEowbGRKRDkxZm5ldnhQYWFsTmNsWS1Rb2NqUjlRWEJyZ2s3T2Vn?oc=5)
 

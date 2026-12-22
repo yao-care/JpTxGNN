@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "エイズ (HIV infection) 関連ニュース"
+title: "HIV感染症 (HIV infection) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "エイズ (HIV infection) に関する健康ニュース。ニュース 7 件、関連医薬品 1 件。"
+description: "HIV感染症 (HIV infection) に関する健康ニュース。ニュース 8 件、関連医薬品 1 件。"
 permalink: /news/hiv-infection/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
-# エイズ (HIV infection) 関連ニュース
+# HIV感染症 (HIV infection) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="エイズ (HIV infection) に関するニュースは？">
-<strong>エイズ (HIV infection)</strong> には現在 <strong>7 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<p class="key-answer" data-question="HIV感染症 (HIV infection) に関するニュースは？">
+<strong>HIV感染症 (HIV infection)</strong> には現在 <strong>8 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「エイズ」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「HIV感染症」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## 関連ニュース（7 件）
+## 関連ニュース（8 件）
+
+### [「HIV感染症」の初期症状は風邪に似ている？検査を受ける時期と結果が出るまでの流れ (2026年12月22日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OY255NWJhbm9XZXl4QWo0bW5LX0t0M0RJa3VjRk1NSlZqejRlYlVZMGlkNEpnaFF3S2Z4a3dDVmQ3WG0xZmU5dGpqVTAwM3VsY0YxN0JqNXNtb3VHVFE?oc=5)
+
+2026-12-22
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OY255NWJhbm9XZXl4QWo0bW5LX0t0M0RJa3VjRk1NSlZqejRlYlVZMGlkNEpnaFF3S2Z4a3dDVmQ3WG0xZmU5dGpqVTAwM3VsY0YxN0JqNXNtb3VHVFE?oc=5)
+
+---
 
 ### [「エイズ撲滅は、アクセス確保から始まる。」](https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZNU1LVEhIVHVkbXd1aVpBek5tb1NxM0U4bHNSSlBzNmJBLXB2TmczaE9xcm85ZF9mOFhGU2xmbHhEXzFrelJsaWtKQ08yNkdlNGdnOENKU3BDQTZxR2gtelFJNDRKUlhHUEZoTXkxOXF0bkJsSVdJ?oc=5)
 

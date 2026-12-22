@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Entecavir に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/entecavir/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Entecavir 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Entecavir に関するニュースは？">
-<strong>Entecavir</strong> には現在 <strong>8 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>Entecavir</strong> には現在 <strong>9 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/entecavir/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（8 件）
+## 関連ニュース（9 件）
+
+### [HIVまたはB型肝炎に感染した母親から生まれた子供を守る。](https://news.google.com/rss/articles/CBMie0FVX3lxTE1vWFVCQUN0bFl6Z1JFdTdHY28xNGRRLUZIc3hOR0xlbDB6QTJrY3BhLUpxZlNaekVocXFFenVqaFZLUWczVUZsYjZvV0FkdENKU0hOa000VmtPY1ZCNkFOaTFrVHhiQUlHUF96b1dEYUtKRlRlQ0x3emNXWQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">B型肝炎</span>
+
+<span class="news-basis">対応：「B型肝炎」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE1vWFVCQUN0bFl6Z1JFdTdHY28xNGRRLUZIc3hOR0xlbDB6QTJrY3BhLUpxZlNaekVocXFFenVqaFZLUWczVUZsYjZvV0FkdENKU0hOa000VmtPY1ZCNkFOaTFrVHhiQUlHUF96b1dEYUtKRlRlQ0x3emNXWQ?oc=5)
+
+---
 
 ### [猫エイズウイルス陽性の保護猫ちゃん✨→わが、高台の自宅にも数にゃん🐱✨います。どの子も愛しいです - クラウドファンディング](https://news.google.com/rss/articles/CBMidEFVX3lxTE9jbVF6THAtZkdDYWdXVG1faUxtdXpPU3diUWlka0RxUUt2VVJJZ21KTEh1b3NudEx6TlZLZ21YcDFTa1dNZ0x1LUNGb3dSZ2IzNzZIeXF0elhvTkpob3ZFcHhZMW9WNldfNENoTjRoeS02T05s?oc=5)
 

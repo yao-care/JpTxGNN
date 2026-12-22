@@ -3,7 +3,7 @@ layout: default
 title: "脊髄炎 (myelitis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "脊髄炎 (myelitis) に関する健康ニュース。ニュース 2 件、関連医薬品 6 件。"
+description: "脊髄炎 (myelitis) に関する健康ニュース。ニュース 3 件、関連医薬品 6 件。"
 permalink: /news/myelitis/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="脊髄炎 (myelitis) に関するニュースは？">
-<strong>脊髄炎 (myelitis)</strong> には現在 <strong>2 件</strong>の関連ニュースと 6 件の関連医薬品があります。
+<strong>脊髄炎 (myelitis)</strong> には現在 <strong>3 件</strong>の関連ニュースと 6 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,15 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 関連ニュース（2 件）
+## 関連ニュース（3 件）
+
+### [「第3回国際NMOSDサミット」開催レポート――「伝える」ことで広がるNMOSDのつながり(Medical Note)](https://news.yahoo.co.jp/articles/658d90b8d2b8dc411f3fc3b4b3fc829ce409f9f7?source=rss)
+
+2026-12-21
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/658d90b8d2b8dc411f3fc3b4b3fc829ce409f9f7?source=rss)
+
+---
 
 ### [視神経脊髄炎で出現する脳幹症状とは？｜CareNet.com](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBtU2taZnNrQm1rVVlNaTdWWUFTWjE1TEtsaWM3WDdRYTBReUg2eUptRlh0UVlpZzBJTllON2VvNXFGXzFPQ0ZmclR1RENMUnhXTHpORHhDdjg3RUZvZk5NSlBOMA?oc=5)
 

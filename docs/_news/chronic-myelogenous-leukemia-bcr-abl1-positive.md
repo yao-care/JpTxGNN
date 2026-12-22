@@ -3,9 +3,9 @@ layout: default
 title: "慢性骨髄性白血病 (chronic myelogenous leukemia, bcr-abl1 positive) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "慢性骨髄性白血病 (chronic myelogenous leukemia, bcr-abl1 positive) に関する健康ニュース。ニュース 4 件、関連医薬品 5 件。"
+description: "慢性骨髄性白血病 (chronic myelogenous leukemia, bcr-abl1 positive) に関する健康ニュース。ニュース 5 件、関連医薬品 5 件。"
 permalink: /news/chronic-myelogenous-leukemia-bcr-abl1-positive/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # 慢性骨髄性白血病 (chronic myelogenous leukemia, bcr-abl1 positive) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="慢性骨髄性白血病 (chronic myelogenous leukemia, bcr-abl1 positive) に関するニュースは？">
-<strong>慢性骨髄性白血病 (chronic myelogenous leukemia, bcr-abl1 positive)</strong> には現在 <strong>4 件</strong>の関連ニュースと 5 件の関連医薬品があります。
+<strong>慢性骨髄性白血病 (chronic myelogenous leukemia, bcr-abl1 positive)</strong> には現在 <strong>5 件</strong>の関連ニュースと 5 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,23 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## 関連ニュース（4 件）
+## 関連ニュース（5 件）
+
+### [慢性骨髄性白血病 治療薬が続々と登場し、生存率向上…進行止まれば投薬中止も選択肢に](https://news.google.com/rss/articles/CBMijwFBVV95cUxPTjJFZko1aTVPRVRDcW40M2tNNEZQemdodzhtNW9fVXBTemdmQXVvUGtJZFFGZ0dYaU5BNlluYTQyWGRudjFXMGYyOWFIR25OVE1lREJXd2JUNTdkaFBZNkJ3eldkTktUc2t0dGtuTHJlbkpLYkhrckk4M3Z5Vll0RzFvMjlmVFViWXdPdEY1Zw?oc=5)
+
+2026-12-16
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxPTjJFZko1aTVPRVRDcW40M2tNNEZQemdodzhtNW9fVXBTemdmQXVvUGtJZFFGZ0dYaU5BNlluYTQyWGRudjFXMGYyOWFIR25OVE1lREJXd2JUNTdkaFBZNkJ3eldkTktUc2t0dGtuTHJlbkpLYkhrckk4M3Z5Vll0RzFvMjlmVFViWXdPdEY1Zw?oc=5)
+
+---
+
+### [元ソフトバンクの摂津正さん、慢性骨髄性白血病を公表…「運動や仕事も今まで通り」](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TT1VmZWtwMzFQOFdMeFRRS19WRjZrNTFYTmtHektmcTJhWWxyNEZLVkhTMERENzJrMk1uaHplbGU0UHFLbzlpNGZ1N3d2eE5uWUFUMndtNm5kS1k3bXZuWVR2emM?oc=5)
+
+2026-12-16
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TT1VmZWtwMzFQOFdMeFRRS19WRjZrNTFYTmtHektmcTJhWWxyNEZLVkhTMERENzJrMk1uaHplbGU0UHFLbzlpNGZ1N3d2eE5uWUFUMndtNm5kS1k3bXZuWVR2emM?oc=5)
+
+---
 
 ### [セムブリックスは新規作用機序の慢性骨髄性白血病治療薬／ノバルティス ファーマ｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tdF9nOE4wbUt3bW95YWpWa3J1cFI1TzRZNHVYcnB4b3RxUFRWQTBsdXk2a3I5cGV6R2hSRHQ1Rl94NTFOMk9hSTh2SkxhUjZFTFlmZFNCdmkwSjhjYk9v?oc=5)
 
@@ -64,14 +80,6 @@ last_modified_at: 2026-12-17
 2026-12-05
 
 出典: [日刊スポーツ](https://news.google.com/rss/articles/CBMilgFBVV95cUxNczIzV1draHhIM1BKTFdvX19wMXBwVDJaV3kwc3FkcmRIbTA1TUx2bml0VWRCM1NLZHNXTEVxSHMwRURUZC0yRDRPb2otckI2akliRnRzME9SNGJtd0Y5U2hRRUpqRjhVZ1VYWG15elpucG5tVTlvamlINXBaaEJ2b3VzUHV3aVJkLVdrV1JRMUpnS3JZT1E?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9vU253U054RnRycTFjUkwtdklSRmVBNHpVZ2o4anQ4eXdmbExsbG0xRzlnOXRYQ2lYbEpxWmY5LUcwYUhuVm5JRjJHemNXUGV1VHNNXzZJdkNISTNNU2ZSdnc0elFobU1mbWp4MkpFT2x5eFZUZldDSDVjbnBUcEk?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPaDJvSTlPWkJ3eHAyc0pPQkFULWZFcEhWZVhvR2d2cVN6U3NkaXZhOUpvWDZaVEF4R1hKU2o4SVhNMzRCZ0prN0lsb1Z1ZXBUU29IYjZ3VlZtOEgwRHVLWXN4Z2s2MUdLY3BVMjhoUUg5X3V5YVVTbFhfbEFQZENxYVdEYUM0dWRkREowMUhB?oc=5)
-
----
-
-### [元ソフトバンクの摂津正さん、慢性骨髄性白血病を公表…「運動や仕事も今まで通り」](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TT1VmZWtwMzFQOFdMeFRRS19WRjZrNTFYTmtHektmcTJhWWxyNEZLVkhTMERENzJrMk1uaHplbGU0UHFLbzlpNGZ1N3d2eE5uWUFUMndtNm5kS1k3bXZuWVR2emM?oc=5)
-
-2026-12-03
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TT1VmZWtwMzFQOFdMeFRRS19WRjZrNTFYTmtHektmcTJhWWxyNEZLVkhTMERENzJrMk1uaHplbGU0UHFLbzlpNGZ1N3d2eE5uWUFUMndtNm5kS1k3bXZuWVR2emM?oc=5)
 
 ---
 

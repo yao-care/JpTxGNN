@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Venetoclax に関する健康ニュース。予測適応症 6 件。"
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Venetoclax 関連ニュース
@@ -197,6 +197,26 @@ last_modified_at: 2026-12-21
 <span class="news-basis">対応：「白血病」→ 既存の適応症</span>
 
 出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNLWh6LWsxSUp5bFlrQU1NSTBxWUJrSU1FMHVMNHhmcHpSSVdnRkJfc2pqaXNFUHZnT1Z6ekVDeUtEZXoyZWZnV0FRY1FJdkU0SDc5U2ZtMlBrQlhXcHBCdmh4aUYtZy1VTDlLTUNvNFNfRGVJQU1PMGo2WHY5Y195X3FOX1MyMlNMOC1XRUl30gGKAUFVX3lxTFBmWmpqSGpyU3c1cXE5U213ZVZyc3BPTnlNenlFV3hiaXZLUnJxbWNpNEZZTVF2dE5lNXhPRDhSY05CdE5sZlgxSkhwSG5UaGhMRVpSSmpxMHpBTDBNSzBFMmFMZzhfWHI0Q0x3RmVfSzJWT1ZVOEVJZ042RW5UMjZkNkRfOHB1aDc1Zw?oc=5)
+
+---
+
+### [慢性骨髄性白血病 治療薬が続々と登場し、生存率向上…進行止まれば投薬中止も選択肢に](https://news.google.com/rss/articles/CBMijwFBVV95cUxPTjJFZko1aTVPRVRDcW40M2tNNEZQemdodzhtNW9fVXBTemdmQXVvUGtJZFFGZ0dYaU5BNlluYTQyWGRudjFXMGYyOWFIR25OVE1lREJXd2JUNTdkaFBZNkJ3eldkTktUc2t0dGtuTHJlbkpLYkhrckk4M3Z5Vll0RzFvMjlmVFViWXdPdEY1Zw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">慢性骨髄性白血病</span>
+
+<span class="news-basis">対応：「慢性骨髄性白血病」→ 予測適応症「BCR-ABL1 陽性慢性骨髄性白血病 (chronic myelogenous leukemia, BCR-ABL1 positive)」（L5）</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxPTjJFZko1aTVPRVRDcW40M2tNNEZQemdodzhtNW9fVXBTemdmQXVvUGtJZFFGZ0dYaU5BNlluYTQyWGRudjFXMGYyOWFIR25OVE1lREJXd2JUNTdkaFBZNkJ3eldkTktUc2t0dGtuTHJlbkpLYkhrckk4M3Z5Vll0RzFvMjlmVFViWXdPdEY1Zw?oc=5)
+
+---
+
+### [元ソフトバンクの摂津正さん、慢性骨髄性白血病を公表…「運動や仕事も今まで通り」](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TT1VmZWtwMzFQOFdMeFRRS19WRjZrNTFYTmtHektmcTJhWWxyNEZLVkhTMERENzJrMk1uaHplbGU0UHFLbzlpNGZ1N3d2eE5uWUFUMndtNm5kS1k3bXZuWVR2emM?oc=5)
+
+2026-12-16 <span class="news-indication-tag">慢性骨髄性白血病</span>
+
+<span class="news-basis">対応：「慢性骨髄性白血病」→ 予測適応症「BCR-ABL1 陽性慢性骨髄性白血病 (chronic myelogenous leukemia, BCR-ABL1 positive)」（L5）</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TT1VmZWtwMzFQOFdMeFRRS19WRjZrNTFYTmtHektmcTJhWWxyNEZLVkhTMERENzJrMk1uaHplbGU0UHFLbzlpNGZ1N3d2eE5uWUFUMndtNm5kS1k3bXZuWVR2emM?oc=5)
 
 ---
 
@@ -517,26 +537,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">対応：「B細胞リンパ腫」→ 既存の適応症</span>
 
 出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjUGlwQlBwc1FwdzNjc1Q0RmxZZ0NaYzBWZXRLcm9wdTBoRHpfOWwxVnQ3ZmJMdHN1MDdrWG5sUUJzYWFzVnNyZm5YdjJubEVfZkxvenU2MXpjWE5rZjFn?oc=5)
-
----
-
-### [高腫瘍量濾胞性リンパ腫1次治療に対するモスネツズマブ皮下注の評価（MITHIC-FL1）／ASH2024｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhZnFwVngxSTUybWVHdlV3OW9UN05KQ250WlJuN0NEMENIQmpqOWVzLUhrM1lBTTNVWGVmZnpPeThxNkxmN0FqU2hJR2hDVmlpaFAxb2prQm81SHo1SXQw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">腫瘍</span> <span class="news-indication-tag">濾胞性リンパ腫</span>
-
-<span class="news-basis">対応：「濾胞性リンパ腫」→ 予測適応症「follicular lymphoma」（L5）</span>
-
-出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhZnFwVngxSTUybWVHdlV3OW9UN05KQ250WlJuN0NEMENIQmpqOWVzLUhrM1lBTTNVWGVmZnpPeThxNkxmN0FqU2hJR2hDVmlpaFAxb2prQm81SHo1SXQw?oc=5)
-
----
-
-### [医師たちが、染髪や夜更かしが白血病の原因になるかどうかについての質問に答えます。](https://news.google.com/rss/articles/CBMikAFBVV95cUxPT2MyRXlkU2pxQ0RWWXljemxkVGdRYmwxYUp1RkVuQjNSZEZIblhLUW04YjNoNFIwbFA1ZWpCOEt3cFg3ZEFGeEhwb0pXVUNSSENxTmNoWnE2aEkxalRKN0JEeEU5cE1FdFhKaDRHa2FldWdGTzNWN2ExTDZCWHFYWUxOeDBHMGRyZW9fT1hWQWg?oc=5)
-
-2026-12-09 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPT2MyRXlkU2pxQ0RWWXljemxkVGdRYmwxYUp1RkVuQjNSZEZIblhLUW04YjNoNFIwbFA1ZWpCOEt3cFg3ZEFGeEhwb0pXVUNSSENxTmNoWnE2aEkxalRKN0JEeEU5cE1FdFhKaDRHa2FldWdGTzNWN2ExTDZCWHFYWUxOeDBHMGRyZW9fT1hWQWg?oc=5)
 
 ---
 

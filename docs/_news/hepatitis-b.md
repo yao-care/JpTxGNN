@@ -3,9 +3,9 @@ layout: default
 title: "B型肝炎 (hepatitis B) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "B型肝炎 (hepatitis B) に関する健康ニュース。ニュース 4 件、関連医薬品 2 件。"
+description: "B型肝炎 (hepatitis B) に関する健康ニュース。ニュース 5 件、関連医薬品 2 件。"
 permalink: /news/hepatitis-b/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # B型肝炎 (hepatitis B) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="B型肝炎 (hepatitis B) に関するニュースは？">
-<strong>B型肝炎 (hepatitis B)</strong> には現在 <strong>4 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>B型肝炎 (hepatitis B)</strong> には現在 <strong>5 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## 関連ニュース（4 件）
+## 関連ニュース（5 件）
+
+### [HIVまたはB型肝炎に感染した母親から生まれた子供を守る。](https://news.google.com/rss/articles/CBMie0FVX3lxTE1vWFVCQUN0bFl6Z1JFdTdHY28xNGRRLUZIc3hOR0xlbDB6QTJrY3BhLUpxZlNaekVocXFFenVqaFZLUWczVUZsYjZvV0FkdENKU0hOa000VmtPY1ZCNkFOaTFrVHhiQUlHUF96b1dEYUtKRlRlQ0x3emNXWQ?oc=5)
+
+2026-12-22
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE1vWFVCQUN0bFl6Z1JFdTdHY28xNGRRLUZIc3hOR0xlbDB6QTJrY3BhLUpxZlNaekVocXFFenVqaFZLUWczVUZsYjZvV0FkdENKU0hOa000VmtPY1ZCNkFOaTFrVHhiQUlHUF96b1dEYUtKRlRlQ0x3emNXWQ?oc=5)
+
+---
 
 ### [肝臓がんは肝硬変がなくても発症する可能性があります。B型肝炎ウイルスに感染している場合は、決して油断しないでください。](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZjAxOXhzOU9iT0xuSmd1enFHSjhRMi1zNlphUVUxYjdfRGN0N194bzdaZndQYUhvR2ktMEQ4N1FWVXVxMGdYcUVkMUNBcVNPb2VEWGcyX1BWc0R5eDExYS1mVmptSVcxT0ZSVzA2S09rcXRPNFcyU2t5TXJNck5qY29UbzludjdVMUMtaU5ySHJ3ZWN4WXZSSzgweTNuLVE?oc=5)
 
