@@ -54,6 +54,14 @@ last_modified_at: 2026-12-22
 
 ## 関連ニュース（50 件）
 
+### [【乳がん検診】針を刺さずに乳房の石灰化を見分ける? MRIの新技術を検証へ【岡山大学】(RSK山陽放送)](https://news.yahoo.co.jp/articles/8d8a7ab4beee3694261a3e85fc1b535d2868f70b?source=rss)
+
+2026-12-22
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/8d8a7ab4beee3694261a3e85fc1b535d2868f70b?source=rss)
+
+---
+
 ### [初診から2年後に乳がん発覚…子宮頸がんも経験した45歳“シンママ社長”の壮絶闘病と新たな夢（週刊女性PRIME）](https://news.google.com/rss/articles/CBMif0FVX3lxTE93T2ZsandlOGdMUjdqSDVINkQ2N2E2MjJKRTNMdzByUkZGWmZRT0JRYTdhNF81UmlpVjZsVkp0RDd3a0p5Q0JiSkJjMjc5Rnh6Mndqbm8tRl8zTnhTTWZfUzhVdjg0d3ZqdFZ4N1RubjEzVG5MY1FDVHlEV0dDblU?oc=5)
 
 2026-12-20
@@ -443,14 +451,6 @@ last_modified_at: 2026-12-22
 2026-12-11
 
 出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYUVOdHZna0VIN1RpVnhsT08xdC1kYmVGa0E1TWhLd00yNkFseEstVXJZd0dqQVZTWXpwb29uRUxKRnRKWVJValg0T0VpeGVZMFhjdEdieXhpekd4Z215dnlETE5sX3hYTW92dEd3a1NkMVhXdThPQ2xnWnlIVW5HUTh6NWdOS3Bk?oc=5)
-
----
-
-### [乳がん周術期ICI治療の最新情報／日本臨床腫瘍学会｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aV2hva01xbVo0ZUxETzhUNy11VnQtN1U5Uk5zVnB1ekw4MDg2Y0VpdldLcDNsdHM3RmJIN05EZzBtRHU1SFVpRFJiV1J5TkFadVcxUHVCcGszbHVhbUFz?oc=5)
-
-2026-12-09
-
-出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aV2hva01xbVo0ZUxETzhUNy11VnQtN1U5Uk5zVnB1ekw4MDg2Y0VpdldLcDNsdHM3RmJIN05EZzBtRHU1SFVpRFJiV1J5TkFadVcxUHVCcGszbHVhbUFz?oc=5)
 
 ---
 

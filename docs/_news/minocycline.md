@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Minocycline に関する健康ニュース。予測適応症 2 件。"
 permalink: /news/minocycline/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Minocycline 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Minocycline に関するニュースは？">
-<strong>Minocycline</strong> には現在 <strong>18 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
+<strong>Minocycline</strong> には現在 <strong>19 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/minocycline/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（18 件）
+## 関連ニュース（19 件）
+
+### [ミセス大森元貴、気管支炎で苦しみながらも福井公演完走 SNSにJAM'Sから感謝と心配の声「プロ中のプロ」「まずは休んで」](https://news.google.com/rss/articles/CBMibEFVX3lxTE5qVFRlcnZ3MUZqWjhkZk1kdHVxQVhGT2lzck53OGtxejFmTktGVFBUakVUdjRldERodExGRnVsVVI1R0x6RjVGRkFOeVRpTHhGMjhFcDVaM3VRTTV1MnNrZUpKWUZMVjlLUlFhUg?oc=5)
+
+2026-12-19 <span class="news-indication-tag">気管支炎</span>
+
+<span class="news-basis">対応：「気管支炎」→ 既存の適応症</span>
+
+出典: [福井新聞社](https://news.google.com/rss/articles/CBMibEFVX3lxTE5qVFRlcnZ3MUZqWjhkZk1kdHVxQVhGT2lzck53OGtxejFmTktGVFBUakVUdjRldERodExGRnVsVVI1R0x6RjVGRkFOeVRpTHhGMjhFcDVaM3VRTTV1MnNrZUpKWUZMVjlLUlFhUg?oc=5)
+
+---
 
 ### [Juice=Juice江端妃咲、咽頭炎による発熱できょう17日のコンサートも欠席 2日連続の欠席に](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05SldhYTRtOXFVSTBtTGhlM3hLNTNhcDdPc25CS2YxNUxPU0ROMjRxa0xzbUp5VDU5cUpjRmtVWmljak45VGI5SGlMVllBWWYzUHZOZDlXU0N5Yi1hOW5ZbnVjMnRUUVE?oc=5)
 

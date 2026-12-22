@@ -36,6 +36,26 @@ last_modified_at: 2026-12-22
 
 ## 関連ニュース（50 件）
 
+### [【もう一度読みたい】「子宮頸がん」の初期症状はほぼ“なし”…？ 放置厳禁な“出血のサイン”とは【産婦人科医に聞く】](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1FdVUtaHJ2a2JJam1sVkgzcEkxSTR3cFVLQzFMcktxMG5DS0FTTkRmYVVoZlBGQ0ZnWVJpUi1tVkR3T0otNWJtenVn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">子宮頸がん</span>
+
+<span class="news-basis">対応：「子宮頸がん」→ 既存の適応症</span>
+
+出典: [オトナンサー](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1FdVUtaHJ2a2JJam1sVkgzcEkxSTR3cFVLQzFMcktxMG5DS0FTTkRmYVVoZlBGQ0ZnWVJpUi1tVkR3T0otNWJtenVn?oc=5)
+
+---
+
+### [【乳がん検診】針を刺さずに乳房の石灰化を見分ける? MRIの新技術を検証へ【岡山大学】(RSK山陽放送)](https://news.yahoo.co.jp/articles/8d8a7ab4beee3694261a3e85fc1b535d2868f70b?source=rss)
+
+2026-12-22 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 予測適応症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/8d8a7ab4beee3694261a3e85fc1b535d2868f70b?source=rss)
+
+---
+
 ### [日本肺がん市場、2035年に137億8,063万米ドルへ拡大予測 個別化医療と次世代抗がん剤が変える製薬・医療産業の成長戦略](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqR3l4SGZ3TkZKVThrQXNWamV3WG1nTHh2UFlaa3dTcHNBM1VSd1FNZTN6MWk1cDdMWjV1dm1LZHdGeUlwWkVBdmpzTU1ZT1U?oc=5)
 
 2026-12-22 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肺がん</span>
@@ -513,26 +533,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
 
 出典: [조선일보](https://news.google.com/rss/articles/CBMihwFBVV95cUxPa2w0dHRmTHRfZDU4akhyVjdUM1Z4MFFEaEZGX0ZvdUhoLUptci1fczluT0JUdndLT0lQTXVKbWlUUm5NZWV4cThmWVhtYUo1T0YzWk5lbEF5NUx4cmR1TFVWS25CNUkyQ19uN19lcUJoVzVGU2w3VGxyRmlHeUhzM1ViSXNrVXc?oc=5)
-
----
-
-### [ダナン市は乳がんの予防と対策に関する計画を策定した。](https://news.google.com/rss/articles/CBMif0FVX3lxTE54QjNSTGMyS1oxZzBxNkhTZkNEWGRVSFJqVFI3aXRINk5QbzFCTzU4aTR2NThIdHA4UVIxVVhwTFNUSm12VzdFTHdBT3J1Mm9FZFRhb1lkWlFMQmphVk9uTUw3dktnUHJ4eElzT0lFY3NGZ0NaYlVQR245MDVQcnM?oc=5)
-
-2026-12-14 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 予測適応症「女性乳癌 (female breast carcinoma)」（L5）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE54QjNSTGMyS1oxZzBxNkhTZkNEWGRVSFJqVFI3aXRINk5QbzFCTzU4aTR2NThIdHA4UVIxVVhwTFNUSm12VzdFTHdBT3J1Mm9FZFRhb1lkWlFMQmphVk9uTUw3dktnUHJ4eElzT0lFY3NGZ0NaYlVQR245MDVQcnM?oc=5)
-
----
-
-### [ベトナムでは毎年2万5000件以上の乳がんの新規症例が記録されており、そのうち60%以上が進行期に発見されている。](https://news.google.com/rss/articles/CBMisgFBVV95cUxQTFp3QWRROXllWWZGdWY1ZHl5RF9DemZBTE5XckpBLV9xVlpKajI3LXUxZXo0YWhxQ1hHU1BhRWZiYmJFQUN6c3NVRHBMU3plcHBENmRVZ25mRmYtUV9wcW9wdDRLZEpqVWhtVDJYekxKRjZfbXBubXJJNUFvdkR2U0h1M2lHMXBMYy13T3VzZmFxb1E4SWVOeXZsZDRKdGlNYzVKSjVjUWpjTWo1VF82Yldn?oc=5)
-
-2026-12-14 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 予測適応症「女性乳癌 (female breast carcinoma)」（L5）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMisgFBVV95cUxQTFp3QWRROXllWWZGdWY1ZHl5RF9DemZBTE5XckpBLV9xVlpKajI3LXUxZXo0YWhxQ1hHU1BhRWZiYmJFQUN6c3NVRHBMU3plcHBENmRVZ25mRmYtUV9wcW9wdDRLZEpqVWhtVDJYekxKRjZfbXBubXJJNUFvdkR2U0h1M2lHMXBMYy13T3VzZmFxb1E4SWVOeXZsZDRKdGlNYzVKSjVjUWpjTWo1VF82Yldn?oc=5)
 
 ---
 

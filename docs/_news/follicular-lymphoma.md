@@ -3,9 +3,9 @@ layout: default
 title: "濾胞性リンパ腫 (follicular lymphoma) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "濾胞性リンパ腫 (follicular lymphoma) に関する健康ニュース。ニュース 5 件、関連医薬品 1 件。"
+description: "濾胞性リンパ腫 (follicular lymphoma) に関する健康ニュース。ニュース 6 件、関連医薬品 1 件。"
 permalink: /news/follicular-lymphoma/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # 濾胞性リンパ腫 (follicular lymphoma) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="濾胞性リンパ腫 (follicular lymphoma) に関するニュースは？">
-<strong>濾胞性リンパ腫 (follicular lymphoma)</strong> には現在 <strong>5 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>濾胞性リンパ腫 (follicular lymphoma)</strong> には現在 <strong>6 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-21
 </ul>
 </div>
 
-## 関連ニュース（5 件）
+## 関連ニュース（6 件）
+
+### [【承認申請】ルンスミオ、二次治療以降の再発又は難治性濾胞性リンパ腫に対する適応拡大を申請](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1GVEJrdElrTXY0SmxlaVJnMjVjUVNNbnRsVzUwWk1peG5zSXU1WU1PZUQ2dDlSNUM5N0hsN296N0NEQTZFMHpYdA?oc=5)
+
+2026-12-22
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1GVEJrdElrTXY0SmxlaVJnMjVjUVNNbnRsVzUwWk1peG5zSXU1WU1PZUQ2dDlSNUM5N0hsN296N0NEQTZFMHpYdA?oc=5)
+
+---
 
 ### [ロシュのLunsumio、濾胞性リンパ腫3相でPFS改善](https://news.google.com/rss/articles/CBMiowFBVV95cUxPOVVFLVJXNzZXNWNKRGczVm5OSEVndTFLbHFSTUVGMVMwZHRhUzFRS2xyQTA2Um5rX3d2TFlqeDJveDMzNGZ6RFJCSUtHN1JqY3BZMi1rSDFpWjZGVTJWTExNNjRyb0RnejNETDEwdUZqR1NSQlIzLVRLVEg5NEliZHhtWW1vbi01ZFZvZE1vMF84SG9xLW9nbk5YWjRVQ1FuSURF?oc=5)
 

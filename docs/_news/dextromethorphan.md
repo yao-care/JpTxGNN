@@ -199,6 +199,16 @@ last_modified_at: 2026-12-22
 
 ---
 
+### [ミセス大森元貴、気管支炎で苦しみながらも福井公演完走 SNSにJAM'Sから感謝と心配の声「プロ中のプロ」「まずは休んで」](https://news.google.com/rss/articles/CBMibEFVX3lxTE5qVFRlcnZ3MUZqWjhkZk1kdHVxQVhGT2lzck53OGtxejFmTktGVFBUakVUdjRldERodExGRnVsVVI1R0x6RjVGRkFOeVRpTHhGMjhFcDVaM3VRTTV1MnNrZUpKWUZMVjlLUlFhUg?oc=5)
+
+2026-12-19 <span class="news-indication-tag">気管支炎</span>
+
+<span class="news-basis">対応：「気管支炎」→ 既存の適応症</span>
+
+出典: [福井新聞社](https://news.google.com/rss/articles/CBMibEFVX3lxTE5qVFRlcnZ3MUZqWjhkZk1kdHVxQVhGT2lzck53OGtxejFmTktGVFBUakVUdjRldERodExGRnVsVVI1R0x6RjVGRkFOeVRpTHhGMjhFcDVaM3VRTTV1MnNrZUpKWUZMVjlLUlFhUg?oc=5)
+
+---
+
 ### [結核の早期発見と効果的な治療。](https://news.google.com/rss/articles/CBMieEFVX3lxTE80TUR2YThQN293SkR4T0xSVTh0aHRHT1o2eE9MQjZGMTZtN2NMcTVPWVJFajI4N3VweFNGazZLWHUxMmVPSWthMGFTRFFaU2pLMk9zMzRBNE5TRkZEa1REbVNyRGRrd3ZIOFAyYW5zbURBeFhldjRveg?oc=5)
 
 2026-12-19 <span class="news-indication-tag">結核</span>
@@ -339,6 +349,16 @@ last_modified_at: 2026-12-22
 
 ---
 
+### [小児結核治療薬およびマラリア、エボラウイルス病の診断薬開発に約18.7億円を投資 - PR TIMES](https://news.google.com/rss/articles/CBMia0FVX3lxTFBldjJ3MVVtaDE2VktSdWU4MjNiN0FVV2FKWTVXcURmclpOMFpPYzFjTUJRSl9vNUIyZVhTUlJqVVo5dmZHbmxwa1Vtbjljb3RUVnZnNzRIeTRnc21oQXVNeVJqZUl5WHpwWklr?oc=5)
+
+2026-12-17 <span class="news-indication-tag">結核</span> <span class="news-indication-tag">マラリア</span>
+
+<span class="news-basis">対応：「結核」→ 既存の適応症</span>
+
+出典: [PR TIMES](https://news.google.com/rss/articles/CBMia0FVX3lxTFBldjJ3MVVtaDE2VktSdWU4MjNiN0FVV2FKWTVXcURmclpOMFpPYzFjTUJRSl9vNUIyZVhTUlJqVVo5dmZHbmxwa1Vtbjljb3RUVnZnNzRIeTRnc21oQXVNeVJqZUl5WHpwWklr?oc=5)
+
+---
+
 ### [GHIT Fund、小児結核薬など製品開発4件に約18.7億円を投資 - Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE82YVVuQjFrQS1LSFlPbDFGSDBnSF9DbW1JbjEta29tZVJVc0NzVGpVYUdZR18zbEowdnQzX1RTYTExdVBTUm00?oc=5)
 
 2026-12-17 <span class="news-indication-tag">結核</span>
@@ -356,16 +376,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「結核」→ 既存の適応症</span>
 
 出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTFBBWElrelRndmtzWEFnRG1rMzBTTFg4Q1d1anI0dDhmbGYyMnJzM19ybmZiQUFDa29CZ0RXQjBhMV9BZzVLYUN2dzVsZWFDVS1jemRzUG5KOTZER1RscjJieUwtTVphMlBKYlE?oc=5)
-
----
-
-### [小児結核治療薬およびマラリア、エボラウイルス病の診断薬開発に約18.7億円を投資 - PR TIMES](https://news.google.com/rss/articles/CBMia0FVX3lxTFBldjJ3MVVtaDE2VktSdWU4MjNiN0FVV2FKWTVXcURmclpOMFpPYzFjTUJRSl9vNUIyZVhTUlJqVVo5dmZHbmxwa1Vtbjljb3RUVnZnNzRIeTRnc21oQXVNeVJqZUl5WHpwWklr?oc=5)
-
-2026-12-17 <span class="news-indication-tag">結核</span> <span class="news-indication-tag">マラリア</span>
-
-<span class="news-basis">対応：「結核」→ 既存の適応症</span>
-
-出典: [PR TIMES](https://news.google.com/rss/articles/CBMia0FVX3lxTFBldjJ3MVVtaDE2VktSdWU4MjNiN0FVV2FKWTVXcURmclpOMFpPYzFjTUJRSl9vNUIyZVhTUlJqVVo5dmZHbmxwa1Vtbjljb3RUVnZnNzRIeTRnc21oQXVNeVJqZUl5WHpwWklr?oc=5) · [産経ニュース](https://news.google.com/rss/articles/CBMie0FVX3lxTE1fY1N2U1BnOHFoNUlXWUNDd1gtYUhtTVJPUjhyRzFqbWJIQllpVllzUzdUNHB2cndjSUx2UWllSmpVTkEtaVQ3WFU0Znp5eV9WU0lJbUk3UXV4TWZadTltOG42WnFsakFTUHVIbnBPYmlIQ2NUZ1pLRF9ERQ?oc=5)
 
 ---
 
@@ -526,16 +536,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「結核」→ 既存の適応症</span>
 
 出典: [高知新聞](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaemhFbUlyZ0I1R3UzN0xjUjhfTnZ3LWpvVWw4d3BSRk5YQmRXblAybTdhRVRjcXhyZGRMbEdmYUFqeV9mbXB4eG02ek04eHkxeWE1Y3FOdks5OHh1clUw?oc=5)
-
----
-
-### [冬の感染症対策を動画で解説！インフルエンザ・ノロウイルスの予防法 - osaka style](https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xckFBeGtUVDkybllmVzBhMmRMM3BFVXh0anBvR1VWMzhrbkc4WER0Z3ZVd25ISDc4bXRQakliamZFdjJ1VXBQWHFyMlQyZXBPakRZcTBuZw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
-
-出典: [osaka style](https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xckFBeGtUVDkybllmVzBhMmRMM3BFVXh0anBvR1VWMzhrbkc4WER0Z3ZVd25ISDc4bXRQakliamZFdjJ1VXBQWHFyMlQyZXBPakRZcTBuZw?oc=5)
 
 ---
 

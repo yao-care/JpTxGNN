@@ -42,6 +42,26 @@ last_modified_at: 2026-12-22
 
 ## 関連ニュース（50 件）
 
+### [「酒は百薬の長」を信じていた人に残念な事実。ビール中ジョッキ半分でも上がる“がんのリスク”(All About)](https://news.yahoo.co.jp/articles/8aa2c673f7c5975807007084f9c647c271107ba5?source=rss)
+
+2026-12-22 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L1）、予測適応症「原発性肺リンパ腫 (primary pulmonary lymphoma)」（L4）、予測適応症「肺芽腫 (pulmonary blastoma)」（L3）</span>
+
+出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/8aa2c673f7c5975807007084f9c647c271107ba5?source=rss)
+
+---
+
+### [【乳がん検診】針を刺さずに乳房の石灰化を見分ける? MRIの新技術を検証へ【岡山大学】(RSK山陽放送)](https://news.yahoo.co.jp/articles/8d8a7ab4beee3694261a3e85fc1b535d2868f70b?source=rss)
+
+2026-12-22 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L1）、予測適応症「原発性肺リンパ腫 (primary pulmonary lymphoma)」（L4）、予測適応症「肺芽腫 (pulmonary blastoma)」（L3）；「乳がん」→ 既存の適応症</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/8d8a7ab4beee3694261a3e85fc1b535d2868f70b?source=rss)
+
+---
+
 ### [女優のキム・ニャは、脳腫瘍と前向きに向き合っている。](https://news.google.com/rss/articles/CBMijgFBVV95cUxNX2RPWVpjNUx3OHE3ODViaWIxNjRjcjVxckFIZzVVTTlkT3lCRVpVMTRFX1IxYVNSSUQ0aHdTQWhxOXowa1pUQVEyU29leGZ3b1djbllkUW1JWDJLc1ptbkdmZ1l2TmhuZmhSN0hwRmFVNUF1TzJUVHRSaGZORktDaTY2XzZ2RlpNQS1GOXpn?oc=5)
 
 2026-12-22 <span class="news-indication-tag">腫瘍</span>
@@ -99,6 +119,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「腫瘍」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L1）、予測適応症「原発性肺リンパ腫 (primary pulmonary lymphoma)」（L4）、予測適応症「肺芽腫 (pulmonary blastoma)」（L3）</span>
 
 出典: [Newscast.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDVzE2LXN6cWpTNWt6VUVCdTdJY2Q1TnlieXFaWFpGNHBNM0MwZUlMN2RjWkZmTGwxd1JFTlNUdGNvVW1IdUY3QnBQTHZQQ1k?oc=5)
+
+---
+
+### [【承認申請】ルンスミオ、二次治療以降の再発又は難治性濾胞性リンパ腫に対する適応拡大を申請](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1GVEJrdElrTXY0SmxlaVJnMjVjUVNNbnRsVzUwWk1peG5zSXU1WU1PZUQ2dDlSNUM5N0hsN296N0NEQTZFMHpYdA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">濾胞性リンパ腫</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L1）、予測適応症「原発性肺リンパ腫 (primary pulmonary lymphoma)」（L4）、予測適応症「肺芽腫 (pulmonary blastoma)」（L3）</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1GVEJrdElrTXY0SmxlaVJnMjVjUVNNbnRsVzUwWk1peG5zSXU1WU1PZUQ2dDlSNUM5N0hsN296N0NEQTZFMHpYdA?oc=5)
 
 ---
 
@@ -342,6 +372,16 @@ last_modified_at: 2026-12-22
 
 ---
 
+### [若い頃の「肥満」が将来のがんリスクと関連…600万人超を対象とした大規模研究で判明](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9sMkdHblNoZHVRMGszV1ZtOE5oVlhtSk5GVl9ZLXhzN2h1eGhZcjYxdW54dnVHWGkzSmhla2YyVXNTWG96Z2k2TXVWeEhvZVk?oc=5)
+
+2026-12-21 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L1）、予測適応症「原発性肺リンパ腫 (primary pulmonary lymphoma)」（L4）、予測適応症「肺芽腫 (pulmonary blastoma)」（L3）</span>
+
+出典: [TRILL](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9sMkdHblNoZHVRMGszV1ZtOE5oVlhtSk5GVl9ZLXhzN2h1eGhZcjYxdW54dnVHWGkzSmhla2YyVXNTWG96Z2k2TXVWeEhvZVk?oc=5)
+
+---
+
 ### [最高得点を獲得した医学生は、白血病の子供と出会ったことをきっかけに、小児科を専攻することを選んだ。](https://news.google.com/rss/articles/CBMimAFBVV95cUxPalZrMVhQd04zMWtOZUYzZEIxZ0VpWUJqSVg0NU1jOHJUMFJBdVpWOUVQZFJ0Sk1QQ1VPYkVtcGtyaVZhM2V6UHVzbXM5czNjOWpsTnBKUTNyTllYSGZEOFF0UHI3dFBqTEtqRVRKUG90dmszdVhKWW1BemFPSlk3MGNGaVFCVWJUNFBVU1Z6TjNzb0xYbzJ0OQ?oc=5)
 
 2026-12-21 <span class="news-indication-tag">白血病</span>
@@ -369,6 +409,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
 
 出典: [山陽新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTE5abElEV1RzNGx1TFFwbnhhbll3Q0Jwd0lfSFFlTEtCMy15ZDd6THBrMUpOaWhuNlA0UVhkNGNGVVVrUUFwTTc4NlFRS2Vpa0VsUGQ1LTJOR3lGRTN0a3R3MzR3MGtWdjNROHBpbm5ITQ?oc=5)
+
+---
+
+### [〈医療〉 糖尿病なら膵臓がんに注意](https://news.google.com/rss/articles/CBMieEFVX3lxTFBiRHBYLWdIb1lQeFp0MDA2ZmhUQXJUZG95dDYzX00yVlhuSm1uSENLWDUyWWtCYkx6SDg3S3lpeU5GYlNyazVvLVJsY2JsWEpHRk1SVDRObGJhckEtaWNGRHpDZ19JODdNSU91WEZ0Vld4SVIzYjZDXw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L1）、予測適応症「原発性肺リンパ腫 (primary pulmonary lymphoma)」（L4）、予測適応症「肺芽腫 (pulmonary blastoma)」（L3）</span>
+
+出典: [聖教新聞](https://news.google.com/rss/articles/CBMieEFVX3lxTFBiRHBYLWdIb1lQeFp0MDA2ZmhUQXJUZG95dDYzX00yVlhuSm1uSENLWDUyWWtCYkx6SDg3S3lpeU5GYlNyazVvLVJsY2JsWEpHRk1SVDRObGJhckEtaWNGRHpDZ19JODdNSU91WEZ0Vld4SVIzYjZDXw?oc=5)
 
 ---
 
@@ -489,56 +539,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L1）、予測適応症「原発性肺リンパ腫 (primary pulmonary lymphoma)」（L4）、予測適応症「肺芽腫 (pulmonary blastoma)」（L3）</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9RaXdGaHNtSVBUTGJyaHgwLWE2VVlaR2o4VzVpQWxmLTcwWU1WYW50eTZycldIRkNDUjJlRnZIUkE2UzVzM0QxREZMOF9MTENfUnpYbHVCb19GWDBfc0s3Z2Z6TWhSSE5WTC0tUVpCaXQ5aVk5UTJkdkE4TlBRdUk?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/d8e21a38afe2748ad1f2ed215084cb6dc1951464?source=rss)
-
----
-
-### [札幌の鈴木麻代さん 乳がん治療でお世話になった函館中央病院にプレゼント](https://news.google.com/rss/articles/CBMijwFBVV95cUxNajhHT0ZNdmhYNXFmdFRVZHBlTWhpOEhzOE5WM2liLVRGQ1N3d0tDdlV4WTlTVjNLNGVjNEc0QmVVazJKdG1xUU0xcndXdm9hazNmbFdxbEVCWks3X3lmREVObUdYRTNIMzc5VmRCR21IR1BxNlQxN2VhRmttSUdraHUtckxGb3h0bFlRNUhJTQ?oc=5)
-
-2026-12-20 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [北海道新聞デジタル](https://news.google.com/rss/articles/CBMijwFBVV95cUxNajhHT0ZNdmhYNXFmdFRVZHBlTWhpOEhzOE5WM2liLVRGQ1N3d0tDdlV4WTlTVjNLNGVjNEc0QmVVazJKdG1xUU0xcndXdm9hazNmbFdxbEVCWks3X3lmREVObUdYRTNIMzc5VmRCR21IR1BxNlQxN2VhRmttSUdraHUtckxGb3h0bFlRNUhJTQ?oc=5)
-
----
-
-### [画像・写真 乳がんは"標準治療"で進めたい作者…“強すぎる母”を説得する様子に「うちの母もこれ」と共感の声多数(21/32)](https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xT3hYdFowdnpMRzlnMWdhQkJtdkhjX3l2c2VqWm1RWGtRSkkxWWtsaUxCYm5jWlpIdUNfZFpCZ1hiODBBSXEwcUxNVGxLcE1jZ3N4cWJFNGNKdw?oc=5)
-
-2026-12-19 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [WEBザテレビジョン](https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xT3hYdFowdnpMRzlnMWdhQkJtdkhjX3l2c2VqWm1RWGtRSkkxWWtsaUxCYm5jWlpIdUNfZFpCZ1hiODBBSXEwcUxNVGxLcE1jZ3N4cWJFNGNKdw?oc=5) · [WEBザテレビジョン](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGcEhiTVI4UFNBaTZhRnhSYzlhNURTVVFLelFqRmpkSjFLWUp4QUV0NGs5dDIwaHNXWENXdDc2UGg3aEduZXQ4NlVpclIzcF9LdUNqa0NRd05OZw?oc=5)
-
----
-
-### [祖父は大横綱双葉山 食道がん＆乳がん患った女優 71歳迎えた川中美幸と忘年会「5時間超えの終電間近」](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tYTRsbjc3UVNNaTJlMmlLMFFoek55UXVnMnBDMkhXSlkycTA4SXQ2V3FMekVGOFRfU01iR1hTam5JTk5HdVh4aTNCQkpwQ3RqN1drTHVmLUhZTmFpd3c?oc=5)
-
-2026-12-19 <span class="news-indication-tag">食道がん</span> <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tYTRsbjc3UVNNaTJlMmlLMFFoek55UXVnMnBDMkhXSlkycTA4SXQ2V3FMekVGOFRfU01iR1hTam5JTk5HdVh4aTNCQkpwQ3RqN1drTHVmLUhZTmFpd3c?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ3MwdkxfS2Y5eGtTRm1EN3RJM3N3Z25NSGxNaXROV3VlZngwZVRDcWNYb0xLZUlEMmZjYlRwN0dIVkxxSHE2X21CaXIyWXFQa1dlX2ZFZTZmWERrWnVxSDJWOHNDV0dRWjdsY2ExMDVaUlZKSmdXWEVJRHVxSEhodTdTVzBwLUtSemdfWkNn?oc=5)
-
----
-
-### [米国のがん患者、約半数に喫煙歴…韓国の男性患者を対象にした研究では約8割](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxakxuM3JmS0tEV3NseVFZNi15WC1xXzZvWnpTc2dLN3FKQno4bC0wcm9xUHoxdjFDOXRKU3U5eWdkZ08xeGRlQzZRUWhCanN1X0J6aU94alo4WUtYNzkwSk5OZ2XSAWpBVV95cUxNVmFKV2hRVzAtWVhmWU82MVFGeGI1OXN1RVJ4eVp6b0J0VUdDMk1oeGFveHg2a1ktWDc4cFdYMW9TX0lucExlU0tPVS1DNmNsNmdWOUxXSEZmODhrVGZnRGxhNDNKRW56V0Zn?oc=5)
-
-2026-12-19 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L1）、予測適応症「原発性肺リンパ腫 (primary pulmonary lymphoma)」（L4）、予測適応症「肺芽腫 (pulmonary blastoma)」（L3）</span>
-
-出典: [Infoseek](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxakxuM3JmS0tEV3NseVFZNi15WC1xXzZvWnpTc2dLN3FKQno4bC0wcm9xUHoxdjFDOXRKU3U5eWdkZ08xeGRlQzZRUWhCanN1X0J6aU94alo4WUtYNzkwSk5OZ2XSAWpBVV95cUxNVmFKV2hRVzAtWVhmWU82MVFGeGI1OXN1RVJ4eVp6b0J0VUdDMk1oeGFveHg2a1ktWDc4cFdYMW9TX0lucExlU0tPVS1DNmNsNmdWOUxXSEZmODhrVGZnRGxhNDNKRW56V0Zn?oc=5)
-
----
-
-### [がんサバイバーが自分の治療情報を医療者に伝えることが質の高いケアや支援に繫がる【QOLを高めるがんサポーティブケア】(家庭画報.com)](https://news.yahoo.co.jp/articles/75d272e1f69e3809f79f364f2270866ce1b3e854?source=rss)
-
-2026-12-19 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L1）、予測適応症「原発性肺リンパ腫 (primary pulmonary lymphoma)」（L4）、予測適応症「肺芽腫 (pulmonary blastoma)」（L3）</span>
-
-出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/75d272e1f69e3809f79f364f2270866ce1b3e854?source=rss)
 
 ---
 

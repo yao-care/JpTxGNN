@@ -200,6 +200,14 @@ last_modified_at: 2026-12-22
 
 ---
 
+### [今季初 野生のオオハクチョウから高病原性鳥インフルエンザウイルス検出（2026年12月15日掲載）｜TVI NEWS NNN - 日テレNEWS NNN](https://news.google.com/rss/articles/CBMif0FVX3lxTE94LVI5N2VSZTBEN1NScUtzUm5GTTdpWFc3LWN4Q1I3cGxTaEgtSDdYYy04MXZ3WjhtblBqUVl6ajdrQWdKdENmaVFlZzM4VGFtcDdaRHNZaUdYYWo2VzNNSXNxT2tOdjAzaGw3Yl93ZzNsaFpFNzlmVW1oZjBGdlk?oc=5)
+
+2026-12-16
+
+出典: [日テレNEWS NNN](https://news.google.com/rss/articles/CBMif0FVX3lxTE94LVI5N2VSZTBEN1NScUtzUm5GTTdpWFc3LWN4Q1I3cGxTaEgtSDdYYy04MXZ3WjhtblBqUVl6ajdrQWdKdENmaVFlZzM4VGFtcDdaRHNZaUdYYWo2VzNNSXNxT2tOdjAzaGw3Yl93ZzNsaFpFNzlmVW1oZjBGdlk?oc=5)
+
+---
+
 ### [感染症に負けないカラダとココロ＝日常ケア編　ノロウイルス、冬季に流行も｜四国新聞WEB朝刊](https://news.google.com/rss/articles/CBMid0FVX3lxTE5YMmVSQXhSaTZSUnVFSzltRElwZjIyMlc5ZWF6WFEtQzd1VmhTeGtVYjFYa2V0MTFFUnA2QjJhejdxcWE2M3E0eWhseS1WeDFJS0pGSFQyRnJZU0RhRTlpUVJ0M1JmeDhYM1NTZnVXSnRVdk9hNlFV0gF8QVVfeXFMTmNaMnNQMWIwOE1CZ0dBTGhRQjVleWpBSUtTVEk1N0lfcndjM3YzekFXVVlnMVppeDhrX2FfQWYwOXNiTkVjT1c1VUVZT3JaM2JuSEVDZkNNanVmMzlrLXVZQ0hZTG5FWU5JNEhENDZMd0o0ZXhkYlNSdk1mMQ?oc=5)
 
 2026-12-15
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-22
 2026-12-10
 
 出典: [Laodong.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxPSU9lMlhVdGZPdGg5c3dHY3ZjZkgwYTc4SGlZSExOSDhBTXFwY0FnZVctTG45ZHJXSi1LLVRkRnRrZ0cwdU5jN25mSVp0QzBDd1JWUWlkTVMwRmtXc2E3ZDBCNkFCVEl4LTJvNjI4anAxNFB5WlhESmZNQTJrTzBGZW9GOENPVGxrMlphUjJ4eWNNRnphTEUtZW15S052TTExblE?oc=5)
-
----
-
-### [【 白血病 】ネイボールさん 今年2回目のインフルエンザ感染「熱と全身の倦怠感が本当に凄まじくて、正直『もう死ぬかと思った…』というくらいしんどかったです」 - Excite エキサイト](https://news.google.com/rss/articles/CBMic0FVX3lxTE42RUFrSURrUWt1dFR1eC1RR3hjTGQ1eEZRTDNUN0NYT0FrNzRTVHM3eGNVLWo3LXJTR3pPb09na2hENFdQLVU0eVlwaWljSmxQRTE5b2ttNzR0Wm9Qd190cmlqLTNpMHk1eWxjenVINFB1Qjg?oc=5)
-
-2026-12-10
-
-出典: [Excite エキサイト](https://news.google.com/rss/articles/CBMic0FVX3lxTE42RUFrSURrUWt1dFR1eC1RR3hjTGQ1eEZRTDNUN0NYT0FrNzRTVHM3eGNVLWo3LXJTR3pPb09na2hENFdQLVU0eVlwaWljSmxQRTE5b2ttNzR0Wm9Qd190cmlqLTNpMHk1eWxjenVINFB1Qjg?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMieEFVX3lxTE1GMjhlMVRITVBESmRELVN3OGs4cVJUbkFOZ21CeUFFa1MxRXczbnVxTEZpMU5PVzNIRzA1RW1hLWdfWnk5bll5ZFN2QmUzQ3lqZFVjS0FqQXRuWk9mUGVyNGVvWGRlZGRBMkZBdTJ5RDBIZEJjc25oR9IBfkFVX3lxTE5XRVVtRWlHRnczcHVxZFdZajloVWY4MzJMY3BsQXEzRzZfcTBHT0dLWkhFaTVoRVNCNTZtQWxHTi0tYXRfd3gwcklpVGMyemxkM2k1TGdTeFJ3VTVlRHBYenVlS3kxWjVJdzh1cmozdkY3M20tbmxOYUk4NUZvQQ?oc=5)
 
 ---
 

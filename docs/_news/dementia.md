@@ -40,6 +40,14 @@ last_modified_at: 2026-12-22
 
 ---
 
+### [軽度認知症 冷蔵庫内の様子で気づくことも](https://news.google.com/rss/articles/CBMiogFBVV95cUxNTy1KYnRFYXZBVFdVREZlcVlkTloxWl85RHBfUkJjM3BfNkRiRnJtTVhFcDVSaTVJOUlMUjBCRUJhOG83N0pyZy1JMUh0WkFvbFFiU3ItTVJTdXJqWmI4clVORG9iVVBHaHpMTDRVMUVUdy1tN3BZYXp0ZFBZWEZMRzBDdkR3TWZPbjVtX3o5N05mVjA5WldycTVGZDNWOGtGV2c?oc=5)
+
+2026-12-21
+
+出典: [産経ニュース](https://news.google.com/rss/articles/CBMiogFBVV95cUxNTy1KYnRFYXZBVFdVREZlcVlkTloxWl85RHBfUkJjM3BfNkRiRnJtTVhFcDVSaTVJOUlMUjBCRUJhOG83N0pyZy1JMUh0WkFvbFFiU3ItTVJTdXJqWmI4clVORG9iVVBHaHpMTDRVMUVUdy1tN3BZYXp0ZFBZWEZMRzBDdkR3TWZPbjVtX3o5N05mVjA5WldycTVGZDNWOGtGV2c?oc=5)
+
+---
+
 ### [世界的医学雑誌が発表した「認知症のおよそ半分は防げる」…エビデンスに基づいた対策を専門家が解説する書（Bookレビュー）](https://news.google.com/rss/articles/CBMif0FVX3lxTE14MHFMVmhROEswdXNPbE1BWUwxTm9jMTFnTW5TSkh6NTRPSDgtQXh0WEg1UkhUd09GaW5TbnZLQWFHc2w3LU9SbWlkbzBNUnZ3S1FyZFJCR09TZ3BmVWRHeGVNcFZ2aG1FcFJlSEk0ODRiaDlyd3VTWWpibmdsekk?oc=5)
 
 2026-12-21
@@ -69,6 +77,14 @@ last_modified_at: 2026-12-22
 2026-12-20
 
 出典: [ナショナルジオグラフィック日本版](https://news.google.com/rss/articles/CBMicEFVX3lxTE54ZTRZMk5fWkg4c21hMUtQYmx0c0FlSDdJUmhRS1Y0cUw4V1daMXZPd2V4T25EczNrMnEwN0R3RjNhb3oydzJ6RXJxM2FwTGQzVEM2bElLYk5XLTRfU3I2NmRjVDVhTEItNGVDZ1kxV0s?oc=5)
+
+---
+
+### [ブレクスピプラゾールフマル酸塩水和物2mg/日、アルツハイマー型認知症の興奮でほぼ最大効果を予測](https://news.google.com/rss/articles/CBMiggFBVV95cUxNekxWalRUeVc0cmR5WWU3ajJVWmdZQ0JSYWlxT2Q5YWlpbjhBVldFbVR3UXNiMTBKTGRFSUVMbmFrVUxoRWF5RmlxVlFocDJmR2VnYmdETDdjajNvZExJTUx1OHdGU2lJUEViX3FOdEZaclR4cEJpRmxzaVU1Yl9ScHd3?oc=5)
+
+2026-12-19
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiggFBVV95cUxNekxWalRUeVc0cmR5WWU3ajJVWmdZQ0JSYWlxT2Q5YWlpbjhBVldFbVR3UXNiMTBKTGRFSUVMbmFrVUxoRWF5RmlxVlFocDJmR2VnYmdETDdjajNvZExJTUx1OHdGU2lJUEViX3FOdEZaclR4cEJpRmxzaVU1Yl9ScHd3?oc=5)
 
 ---
 
@@ -413,22 +429,6 @@ last_modified_at: 2026-12-22
 2026-12-06
 
 出典: [西日本新聞me](https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xaHdBQ0VlMWxQS0puYVNCeDRLcmprZFpsYW5rMUZnb2tVeXpIVXZTSWl5d09uZ0g4Q3N2bUVLQTc1NE9UWjRVdUJqRHprRDZJNTNtWE13?oc=5)
-
----
-
-### [「喉から手が出るほど使いたかった」52歳女芸人が明かす、認知症の母の介護で制度を利用できなかったワケ(女子SPA！)](https://news.yahoo.co.jp/articles/b94230e6bb253d1367e458605c5af71e0ba0ae55?source=rss)
-
-2026-12-04
-
-出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/b94230e6bb253d1367e458605c5af71e0ba0ae55?source=rss)
-
----
-
-### [受診したほうがいい物忘れ、加齢による物忘れ…その違いは？【治療方針が一変した若年性認知症】#4](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWNVZrdVBVakVIcF9BSC1hTUZESUlWTFJCaURNM3QzakZ1RHFMTEMwbVFBRFNiekdlSmVyclRWNlRSb3c2NWVXcVBFLVJ4aTNMSS1lUjFEOVhOSjhqZmItNnBkMjA?oc=5)
-
-2026-12-04
-
-出典: [Infoseek](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWNVZrdVBVakVIcF9BSC1hTUZESUlWTFJCaURNM3QzakZ1RHFMTEMwbVFBRFNiekdlSmVyclRWNlRSb3c2NWVXcVBFLVJ4aTNMSS1lUjFEOVhOSjhqZmItNnBkMjA?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="エビリファイ錠１ｍｇ（選） に関するニュースは？">
-<strong>エビリファイ錠１ｍｇ（選）</strong> には現在 <strong>31 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
+<strong>エビリファイ錠１ｍｇ（選）</strong> には現在 <strong>32 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/aripiprazole/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（31 件）
+## 関連ニュース（32 件）
 
 ### [画像9 / 53＞「統合失調症患者に起きているかもしれない世界」とは？幻覚と妄想に苦しむ〝患者の部屋〟をイベントで再現](https://news.google.com/rss/articles/CBMibkFVX3lxTE9CNmhUX1Fwdm9MQnRqTHd5dmhIX2xKc2Z3eFhlY3daNThfX2V4ZXFYZG0xTlVPOFUza3pZbEExUG1PUzZLLXp4OHJGZFl0ajRudlFCUndQcWFBQ0ZXLW5vV3lvOUgyUkF0WDNuNFpn?oc=5)
 
@@ -92,13 +92,23 @@ last_modified_at: 2026-12-22
 
 ---
 
+### [画像56 / 104＞【実話】13年間も「抜毛症」に悩み続けた女性!?受験勉強のストレスが原因＆当時の心境を語る【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTE1yY01POUxfdmJOQ3hUZThGTjUwZ3Nuc2dtMGxmQUdmdllCWmdzYkNJWFBsaFFWYnJNRUtERW1uS0tjZVlnT2lKdDc4VWxpNHpaZlNURkRIUV80UnVzUU16alNORGVGcnBPazFwaUhn?oc=5)
+
+2026-12-20 <span class="news-indication-tag">抜毛症</span>
+
+<span class="news-basis">対応：「抜毛症」→ 予測適応症「抜毛症 (trichotillomania)」（L5）</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1yY01POUxfdmJOQ3hUZThGTjUwZ3Nuc2dtMGxmQUdmdllCWmdzYkNJWFBsaFFWYnJNRUtERW1uS0tjZVlnT2lKdDc4VWxpNHpaZlNURkRIUV80UnVzUU16alNORGVGcnBPazFwaUhn?oc=5)
+
+---
+
 ### [画像40 / 104＞【実話】13年間も「抜毛症」に悩み続けた女性!?受験勉強のストレスが原因＆当時の心境を語る【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTE05eURBTm1PNFg1c2NVMVFOQ0Y3TEtwS0RpQ1R6YTl2UnFiOGFudVZwZDJmbUw5WXZUWFJaeEMya010dE1WMnBzRS1NdmwzWElHbTFaRzVZR0g1QjgzZGpDMEdYZVp3RzFPOTdDWFdR?oc=5)
 
 2026-12-16 <span class="news-indication-tag">抜毛症</span>
 
 <span class="news-basis">対応：「抜毛症」→ 予測適応症「抜毛症 (trichotillomania)」（L5）</span>
 
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE05eURBTm1PNFg1c2NVMVFOQ0Y3TEtwS0RpQ1R6YTl2UnFiOGFudVZwZDJmbUw5WXZUWFJaeEMya010dE1WMnBzRS1NdmwzWElHbTFaRzVZR0g1QjgzZGpDMEdYZVp3RzFPOTdDWFdR?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1yY01POUxfdmJOQ3hUZThGTjUwZ3Nuc2dtMGxmQUdmdllCWmdzYkNJWFBsaFFWYnJNRUtERW1uS0tjZVlnT2lKdDc4VWxpNHpaZlNURkRIUV80UnVzUU16alNORGVGcnBPazFwaUhn?oc=5)
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE05eURBTm1PNFg1c2NVMVFOQ0Y3TEtwS0RpQ1R6YTl2UnFiOGFudVZwZDJmbUw5WXZUWFJaeEMya010dE1WMnBzRS1NdmwzWElHbTFaRzVZR0g1QjgzZGpDMEdYZVp3RzFPOTdDWFdR?oc=5)
 
 ---
 

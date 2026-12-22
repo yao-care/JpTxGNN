@@ -268,6 +268,16 @@ last_modified_at: 2026-12-22
 
 ---
 
+### [今季初 野生のオオハクチョウから高病原性鳥インフルエンザウイルス検出（2026年12月15日掲載）｜TVI NEWS NNN - 日テレNEWS NNN](https://news.google.com/rss/articles/CBMif0FVX3lxTE94LVI5N2VSZTBEN1NScUtzUm5GTTdpWFc3LWN4Q1I3cGxTaEgtSDdYYy04MXZ3WjhtblBqUVl6ajdrQWdKdENmaVFlZzM4VGFtcDdaRHNZaUdYYWo2VzNNSXNxT2tOdjAzaGw3Yl93ZzNsaFpFNzlmVW1oZjBGdlk?oc=5)
+
+2026-12-16 <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [日テレNEWS NNN](https://news.google.com/rss/articles/CBMif0FVX3lxTE94LVI5N2VSZTBEN1NScUtzUm5GTTdpWFc3LWN4Q1I3cGxTaEgtSDdYYy04MXZ3WjhtblBqUVl6ajdrQWdKdENmaVFlZzM4VGFtcDdaRHNZaUdYYWo2VzNNSXNxT2tOdjAzaGw3Yl93ZzNsaFpFNzlmVW1oZjBGdlk?oc=5)
+
+---
+
 ### [感染症に負けないカラダとココロ＝日常ケア編　ノロウイルス、冬季に流行も｜四国新聞WEB朝刊](https://news.google.com/rss/articles/CBMid0FVX3lxTE5YMmVSQXhSaTZSUnVFSzltRElwZjIyMlc5ZWF6WFEtQzd1VmhTeGtVYjFYa2V0MTFFUnA2QjJhejdxcWE2M3E0eWhseS1WeDFJS0pGSFQyRnJZU0RhRTlpUVJ0M1JmeDhYM1NTZnVXSnRVdk9hNlFV0gF8QVVfeXFMTmNaMnNQMWIwOE1CZ0dBTGhRQjVleWpBSUtTVEk1N0lfcndjM3YzekFXVVlnMVppeDhrX2FfQWYwOXNiTkVjT1c1VUVZT3JaM2JuSEVDZkNNanVmMzlrLXVZQ0hZTG5FWU5JNEhENDZMd0o0ZXhkYlNSdk1mMQ?oc=5)
 
 2026-12-15 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
@@ -525,16 +535,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
 
 出典: [Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTFBHVlRGX201Vk1SSGFxaWxTT19CVEF2eXRGRWdaYW1XSzVHVVNEUGxCQ0M2MzhQcmpKOFVtbTc5UWZkZHpxNmctcXo5N3hTUW10RmtTZEdPQ1E2ZHM1UE1nZ2N1Vlk1amlzQ01OOXpVeXk?oc=5)
-
----
-
-### [【岐阜県インフルエンザ週報】今シーズン初の報告数20人超え 飛騨・西濃・可茂で「警報レベル」 恵那は報告数3倍以上に急増＜11月30日～12月6日の感染症情報](https://news.google.com/rss/articles/CBMib0FVX3lxTE96LUhPc1gtYkpQc0w1cXl0UGFyVXhSNkhMQ0hOLXJzcjJIUVhMN3p2MXpOYll6YmlTNDdnRkZWcUNXSDliQmFpZVY1LUZKYXdudUxTY1E2NGNGSk5MZFZiNnZfYWlPWDRrSkVQemI1UQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [locipo.jp](https://news.google.com/rss/articles/CBMib0FVX3lxTE96LUhPc1gtYkpQc0w1cXl0UGFyVXhSNkhMQ0hOLXJzcjJIUVhMN3p2MXpOYll6YmlTNDdnRkZWcUNXSDliQmFpZVY1LUZKYXdudUxTY1E2NGNGSk5MZFZiNnZfYWlPWDRrSkVQemI1UQ?oc=5)
 
 ---
 

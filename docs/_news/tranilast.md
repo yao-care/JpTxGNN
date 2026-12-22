@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Tranilast に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/tranilast/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Tranilast 関連ニュース
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-21
 </div>
 
 ## 関連ニュース（22 件）
+
+### [喘息の症状に使える市販薬のおすすめ人気ランキング【2026年12月】](https://news.google.com/rss/articles/CBMiPkFVX3lxTE0yWnFWNGJ3bVY5R1dLai13Ti1VZXZkcVd4Qy1DaDdDV0xuV1N1YTBkSk9sdEFQd1lJUzBKMTdB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">喘息</span>
+
+<span class="news-basis">対応：「喘息」→ 既存の適応症</span>
+
+出典: [マイベスト](https://news.google.com/rss/articles/CBMiPkFVX3lxTE0yWnFWNGJ3bVY5R1dLai13Ti1VZXZkcVd4Qy1DaDdDV0xuV1N1YTBkSk9sdEFQd1lJUzBKMTdB?oc=5)
+
+---
 
 ### [アトピー性皮膚炎治療薬市場、2033年に295億米ドルへ 新規治療薬の開発が切り開く成長機会](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBjaVlXdmlRbG9QMDZyTUFLbE1MaWVwR1QyNHVuYlR0cEVIblBvNm9hUVh2RHlLZXotZEdUMmpnYk5RNVRxNjdYTUY5RHNfNlVHcm5LdA?oc=5)
 
@@ -251,16 +261,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">対応：「喘息」→ 既存の適応症</span>
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/380e9ea4fccc430f8b3efd5b74ade35a63a190a0?source=rss)
-
----
-
-### [頑張って掃除してもホコリが溜まる。そんな時に見直したい「空気の通り道」(ライフハッカー・ジャパン)](https://news.yahoo.co.jp/articles/ad4816660ace446cb5f1e1bb02c2532f528eec50?source=rss)
-
-2026-11-22 <span class="news-indication-tag">喘息</span>
-
-<span class="news-basis">対応：「喘息」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/ad4816660ace446cb5f1e1bb02c2532f528eec50?source=rss)
 
 ---
 

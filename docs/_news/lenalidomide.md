@@ -38,6 +38,26 @@ last_modified_at: 2026-12-22
 
 ## 関連ニュース（50 件）
 
+### [「酒は百薬の長」を信じていた人に残念な事実。ビール中ジョッキ半分でも上がる“がんのリスク”(All About)](https://news.yahoo.co.jp/articles/8aa2c673f7c5975807007084f9c647c271107ba5?source=rss)
+
+2026-12-22 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/8aa2c673f7c5975807007084f9c647c271107ba5?source=rss)
+
+---
+
+### [【乳がん検診】針を刺さずに乳房の石灰化を見分ける? MRIの新技術を検証へ【岡山大学】(RSK山陽放送)](https://news.yahoo.co.jp/articles/8d8a7ab4beee3694261a3e85fc1b535d2868f70b?source=rss)
+
+2026-12-22 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/8d8a7ab4beee3694261a3e85fc1b535d2868f70b?source=rss)
+
+---
+
 ### [女優のキム・ニャは、脳腫瘍と前向きに向き合っている。](https://news.google.com/rss/articles/CBMijgFBVV95cUxNX2RPWVpjNUx3OHE3ODViaWIxNjRjcjVxckFIZzVVTTlkT3lCRVpVMTRFX1IxYVNSSUQ0aHdTQWhxOXowa1pUQVEyU29leGZ3b1djbllkUW1JWDJLc1ptbkdmZ1l2TmhuZmhSN0hwRmFVNUF1TzJUVHRSaGZORktDaTY2XzZ2RlpNQS1GOXpn?oc=5)
 
 2026-12-22 <span class="news-indication-tag">腫瘍</span>
@@ -95,6 +115,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「腫瘍」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
 
 出典: [Newscast.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDVzE2LXN6cWpTNWt6VUVCdTdJY2Q1TnlieXFaWFpGNHBNM0MwZUlMN2RjWkZmTGwxd1JFTlNUdGNvVW1IdUY3QnBQTHZQQ1k?oc=5)
+
+---
+
+### [【承認申請】ルンスミオ、二次治療以降の再発又は難治性濾胞性リンパ腫に対する適応拡大を申請](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1GVEJrdElrTXY0SmxlaVJnMjVjUVNNbnRsVzUwWk1peG5zSXU1WU1PZUQ2dDlSNUM5N0hsN296N0NEQTZFMHpYdA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">濾胞性リンパ腫</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1GVEJrdElrTXY0SmxlaVJnMjVjUVNNbnRsVzUwWk1peG5zSXU1WU1PZUQ2dDlSNUM5N0hsN296N0NEQTZFMHpYdA?oc=5)
 
 ---
 
@@ -318,6 +348,16 @@ last_modified_at: 2026-12-22
 
 ---
 
+### [若い頃の「肥満」が将来のがんリスクと関連…600万人超を対象とした大規模研究で判明](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9sMkdHblNoZHVRMGszV1ZtOE5oVlhtSk5GVl9ZLXhzN2h1eGhZcjYxdW54dnVHWGkzSmhla2YyVXNTWG96Z2k2TXVWeEhvZVk?oc=5)
+
+2026-12-21 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [TRILL](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9sMkdHblNoZHVRMGszV1ZtOE5oVlhtSk5GVl9ZLXhzN2h1eGhZcjYxdW54dnVHWGkzSmhla2YyVXNTWG96Z2k2TXVWeEhvZVk?oc=5)
+
+---
+
 ### [最高得点を獲得した医学生は、白血病の子供と出会ったことをきっかけに、小児科を専攻することを選んだ。](https://news.google.com/rss/articles/CBMimAFBVV95cUxPalZrMVhQd04zMWtOZUYzZEIxZ0VpWUJqSVg0NU1jOHJUMFJBdVpWOUVQZFJ0Sk1QQ1VPYkVtcGtyaVZhM2V6UHVzbXM5czNjOWpsTnBKUTNyTllYSGZEOFF0UHI3dFBqTEtqRVRKUG90dmszdVhKWW1BemFPSlk3MGNGaVFCVWJUNFBVU1Z6TjNzb0xYbzJ0OQ?oc=5)
 
 2026-12-21 <span class="news-indication-tag">白血病</span>
@@ -335,6 +375,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
 
 出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE9uQk5wVERtVC1MU0lUXzl1UGU5R0NNdzlDQ0UyRlp0SXRJajMwWG5rWlRDbzF0S3dXMFkwOWtOQ0w3dUxWTXkxZTNYS2RGWFJVQ0NJQVlITXZhaUcyZnVWcVAtZXhfS21IRkR5YjB6YnB1SDhC?oc=5)
+
+---
+
+### [〈医療〉 糖尿病なら膵臓がんに注意](https://news.google.com/rss/articles/CBMieEFVX3lxTFBiRHBYLWdIb1lQeFp0MDA2ZmhUQXJUZG95dDYzX00yVlhuSm1uSENLWDUyWWtCYkx6SDg3S3lpeU5GYlNyazVvLVJsY2JsWEpHRk1SVDRObGJhckEtaWNGRHpDZ19JODdNSU91WEZ0Vld4SVIzYjZDXw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [聖教新聞](https://news.google.com/rss/articles/CBMieEFVX3lxTFBiRHBYLWdIb1lQeFp0MDA2ZmhUQXJUZG95dDYzX00yVlhuSm1uSENLWDUyWWtCYkx6SDg3S3lpeU5GYlNyazVvLVJsY2JsWEpHRk1SVDRObGJhckEtaWNGRHpDZ19JODdNSU91WEZ0Vld4SVIzYjZDXw?oc=5)
 
 ---
 
@@ -485,56 +535,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOLVVpek9udTNndm1XS284eE1UdTRrLWh2MkRybi1tRVYzUFJrMG91a1JwQzAxeXoyRVBjRGZnQzdMSTd2TjA2X1hDNkVsZlFqRkRFS0gzQ1A0NThaYXVzaWkwR1ZDbHA2WFBncUI0cDUyY2plRU9remJCdTliZ0NJQ2RPLWtiMV9iMHFsR1pfYURRQTBEVUNwd1p3?oc=5)
-
----
-
-### [元『報ステ』キャスター、顎の腫瘍摘出手術を報告「知覚麻痺は100％出る」宣告も術後に起きた“奇跡”](https://news.google.com/rss/articles/CBMiigFBVV95cUxNXy1nbl9hMDRMSW11cnV1UHloOGhLMFRiSkxtZUxxRGdIUERJcFM4THlJYzNBQU5DSVRjTy1OenRnUjhLWWtOTzU0NHlicFNZamNFRkY0Z01uZXBYVUF5aXFhMG9LZ2FQclNITi0tdHpzaTU1Tm1sYkU1OVY0YjB4TXpmX2tQS0tVY1HSAY8BQVVfeXFMT19NbkprSHBzenVXUjRXVW15XzR6S3E5OVIwWi1ESW1PUGdoZVJQZ3h4akJ0TXpUNmFzMHhYMXRWbC1fTGhNVVZWM2ZZYlNmbldicUFiNVVuWlU0RzU0VGp3X0k4T04yem1PQm9leXRyX056NkF5UjNUb1ZNT244VU5jS18ydnlqaTN3YXJJdzQ?oc=5)
-
-2026-12-19 <span class="news-indication-tag">腫瘍</span>
-
-<span class="news-basis">対応：「腫瘍」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiigFBVV95cUxNXy1nbl9hMDRMSW11cnV1UHloOGhLMFRiSkxtZUxxRGdIUERJcFM4THlJYzNBQU5DSVRjTy1OenRnUjhLWWtOTzU0NHlicFNZamNFRkY0Z01uZXBYVUF5aXFhMG9LZ2FQclNITi0tdHpzaTU1Tm1sYkU1OVY0YjB4TXpmX2tQS0tVY1HSAY8BQVVfeXFMT19NbkprSHBzenVXUjRXVW15XzR6S3E5OVIwWi1ESW1PUGdoZVJQZ3h4akJ0TXpUNmFzMHhYMXRWbC1fTGhNVVZWM2ZZYlNmbldicUFiNVVuWlU0RzU0VGp3X0k4T04yem1PQm9leXRyX056NkF5UjNUb1ZNT244VU5jS18ydnlqaTN3YXJJdzQ?oc=5)
-
----
-
-### [恵まれない女性たちに2,210件以上の癌検診を無償提供した。](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZ3MxY1NWOV9FdFpaNUlsenlxQXNNcDgzVENmWGVYREFHQnMxbXZPLXI2d2kyMXZOSzRhcFdhWHpEWk40czNueTRxYWNKLWZGUFZNalE4TUhHVHF5MzhXTGJBWURFT0xGV2dDcFhYaHhVaTVHOTYzMWVuYmJfVVA3QW1ZMXNJRmRC?oc=5)
-
-2026-12-19 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZ3MxY1NWOV9FdFpaNUlsenlxQXNNcDgzVENmWGVYREFHQnMxbXZPLXI2d2kyMXZOSzRhcFdhWHpEWk40czNueTRxYWNKLWZGUFZNalE4TUhHVHF5MzhXTGJBWURFT0xGV2dDcFhYaHhVaTVHOTYzMWVuYmJfVVA3QW1ZMXNJRmRC?oc=5)
-
----
-
-### [米国は、100種類のがんの兆候を特定できる血液検査を承認した。](https://news.google.com/rss/articles/CBMikwFBVV95cUxPV0NxdWhxT3VoMWN3RFlTaUtrekJZWm9HZXNCRWdYSEJkbFV0bjNCY3JlNGpYM2wyenl5UmpTVE1aUHh0NnFhSWQxcFRXZkYwQlVsa01NSXRvcTA0VHBFN2NaV1EyZTBlUWxYUVltcnNrT0NHZFZvcy01MGNCa3Rod3ZybXBqS18wdUhORlBuMnFjS0k?oc=5)
-
-2026-12-19 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPV0NxdWhxT3VoMWN3RFlTaUtrekJZWm9HZXNCRWdYSEJkbFV0bjNCY3JlNGpYM2wyenl5UmpTVE1aUHh0NnFhSWQxcFRXZkYwQlVsa01NSXRvcTA0VHBFN2NaV1EyZTBlUWxYUVltcnNrT0NHZFZvcy01MGNCa3Rod3ZybXBqS18wdUhORlBuMnFjS0k?oc=5)
-
----
-
-### [がん患者は厳格な食事療法を行うべきではない。](https://news.google.com/rss/articles/CBMijAFBVV95cUxPQnRuTmg0TkUweVNmZFJrWEtWOEhDUGx3Z3ZobzFzeElBbGhQdXEybHFUVEQyb01OUFFmYk9Td0NHcmtHYU8xMzhIeU85WnRIbHM5eGk2Ql9GQkNfX3doZXNyblVWSVprYmlXUDdobzZBaW90Q21EQjAxUjctVEZ3aDZ5eTJHYVJSY2dRZw?oc=5)
-
-2026-12-19 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxPQnRuTmg0TkUweVNmZFJrWEtWOEhDUGx3Z3ZobzFzeElBbGhQdXEybHFUVEQyb01OUFFmYk9Td0NHcmtHYU8xMzhIeU85WnRIbHM5eGk2Ql9GQkNfX3doZXNyblVWSVprYmlXUDdobzZBaW90Q21EQjAxUjctVEZ3aDZ5eTJHYVJSY2dRZw?oc=5)
-
----
-
-### [わずか数ヶ月で18キロも体重が減ると、がん治療が難しくなる。](https://news.google.com/rss/articles/CBMikAFBVV95cUxPRUtUbHZ5VXlpdWJfWVBiN0dfRWpqQ1YyUWRVMnBDaV9EZFpTbXV0YVlDRVZ3UE9CTlRNNUt0cWRXb1lWTWYwcURmQnFtS1JjU2tpeGdfb3JjUVotMWlnS05pTEkwVnpCUWdYT1IyWlM3dE1nc0dnSjZOYXpiQ2hBeFp4MHhWeWZvN0JXQlhkRk0?oc=5)
-
-2026-12-19 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPRUtUbHZ5VXlpdWJfWVBiN0dfRWpqQ1YyUWRVMnBDaV9EZFpTbXV0YVlDRVZ3UE9CTlRNNUt0cWRXb1lWTWYwcURmQnFtS1JjU2tpeGdfb3JjUVotMWlnS05pTEkwVnpCUWdYT1IyWlM3dE1nc0dnSjZOYXpiQ2hBeFp4MHhWeWZvN0JXQlhkRk0?oc=5)
 
 ---
 

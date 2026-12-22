@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "トラムセット配合錠（選） に関する健康ニュース。予測適応症 0 件。"
 permalink: /news/acetaminophen/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-22
 ---
 
 # トラムセット配合錠（選） 関連ニュース
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-13
 
 ### [アセトアミノフェンDS40%「三和」の基本情報（薬効分類・副作用・添付文書など）｜日経メディカル処方薬事典](https://news.google.com/rss/articles/CBMie0FVX3lxTFBrMWY2VWxmUWQ3VnoxTlZtRUY1eE5NM09nM19MSXVqS0xfVWNwZHdJVEZ5SGxqQzY4TmNweThEZlFGSkNvb3RqS1lINzVRWWFDMDAyTnFSQV9fRTNuRUNUV2w3SDlUQzZPNnFpUlFfZHVyU1NtbDktV3phVQ?oc=5)
 
-2026-12-07 <span class="news-drug-tag">アセトアミノフェン５０ｍｇ坐剤</span>
+2026-12-18 <span class="news-drug-tag">アセトアミノフェン５０ｍｇ坐剤</span>
 
 <span class="news-basis">対応：「アセトアミノフェン」→ ニュースが本剤に言及</span>
 

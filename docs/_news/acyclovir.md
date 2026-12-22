@@ -64,6 +64,16 @@ last_modified_at: 2026-12-22
 
 ---
 
+### [新型コロナ後遺症 せきで肋骨骨折も…吸入薬と飲み薬併用 嗅覚障害は「いい匂い」でトレーニング](https://news.google.com/rss/articles/CBMijwFBVV95cUxNUHNhVTQ2TzVTejlmZUh6VXhCQ2plT2l2SnlFejd0aXN3UmJIaENoYmNGLWtrajVOeUpxVk9neWRlMGtDYy1rMXlSbU5EUmxlTjZNMHRzTTRsWWU3aW1MeWp1amVqYTF1TGVOREZSUUVuSHdRMFBUcllwYlNYaUdteVhvWXMxOWs5blpuTUUxOA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">新型コロナ後遺症</span>
+
+<span class="news-basis">対応：「新型コロナ後遺症」→ 予測適応症「sequela of COVID-19」（L5）</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxNUHNhVTQ2TzVTejlmZUh6VXhCQ2plT2l2SnlFejd0aXN3UmJIaENoYmNGLWtrajVOeUpxVk9neWRlMGtDYy1rMXlSbU5EUmxlTjZNMHRzTTRsWWU3aW1MeWp1amVqYTF1TGVOREZSUUVuSHdRMFBUcllwYlNYaUdteVhvWXMxOWs5blpuTUUxOA?oc=5)
+
+---
+
 ### [流行性角結膜炎治療の世界市場（2026年～2032年）、市場規模（外用、内服）・分析レポートを発表](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mNFdQWjcwZWdPa3FPVXJ4YTJsZ2lwMGUxd3YwTlJja1BuYllvbGxfalNvQk1zRFJoc081WngxVnVzTzhwYlpXZ0x4ZUlIRjQ?oc=5)
 
 2026-12-12 <span class="news-indication-tag">流行性角結膜炎</span>
@@ -91,16 +101,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「ロングCOVID」→ 予測適応症「sequela of COVID-19」（L5）</span>
 
 出典: [Moomoo](https://news.google.com/rss/articles/CBMiggNBVV95cUxQc2J5NzY3TGtUMFV1bmF3Q2w2OGFDZjlTcER2eWpLZFpUaXpiTXFqVGxuS3BCenZKQkdYd1gwYVhMdm44U1B1V0YwYzF6V0xZVVBCMmNCWEtmekpILUxRdDdIUXBLODAwdHd2aHFDYUYxcG9ucHJMWnZieXlLMXJLaF9GQkM2WktNTmxwc1M5QVhNMEM1RFdzYlJPMjFXeks0cDRaWV9Xazl3S2czckVrTkFQc2JpejZVY2tTX0RHcm9ETGxBYWJ6MXRkNVprcFk2TGs0NTB0bFI0SXRWOEtwMUlULXF4dkVjTDBiWFhnQXotQ0s1ZTk2SjdNVFk4cnN3aTVkNWVTRVdBazJQZ3ZpYkFpbEdSaW9IcnRDT1pleUlaSkZ2TnlBVWFWc0FLekJ0M1FWdHBVZEtxZV9Md3UtaHZKYng2NHd0aEdManFCY2VvY0s4blNkNFZNaEpjalRnQzZMd3BKZW5jaGctSWM3bnFCNjNRbmF3TWZZTERoRDE1Zw?oc=5)
-
----
-
-### [新型コロナ後遺症 せきで肋骨骨折も…吸入薬と飲み薬併用 嗅覚障害は「いい匂い」でトレーニング](https://news.google.com/rss/articles/CBMijwFBVV95cUxNUHNhVTQ2TzVTejlmZUh6VXhCQ2plT2l2SnlFejd0aXN3UmJIaENoYmNGLWtrajVOeUpxVk9neWRlMGtDYy1rMXlSbU5EUmxlTjZNMHRzTTRsWWU3aW1MeWp1amVqYTF1TGVOREZSUUVuSHdRMFBUcllwYlNYaUdteVhvWXMxOWs5blpuTUUxOA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">新型コロナ後遺症</span>
-
-<span class="news-basis">対応：「新型コロナ後遺症」→ 予測適応症「sequela of COVID-19」（L5）</span>
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxNUHNhVTQ2TzVTejlmZUh6VXhCQ2plT2l2SnlFejd0aXN3UmJIaENoYmNGLWtrajVOeUpxVk9neWRlMGtDYy1rMXlSbU5EUmxlTjZNMHRzTTRsWWU3aW1MeWp1amVqYTF1TGVOREZSUUVuSHdRMFBUcllwYlNYaUdteVhvWXMxOWs5blpuTUUxOA?oc=5)
 
 ---
 

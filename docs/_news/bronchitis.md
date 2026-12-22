@@ -3,9 +3,9 @@ layout: default
 title: "気管支炎 (bronchitis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "気管支炎 (bronchitis) に関する健康ニュース。ニュース 4 件、関連医薬品 13 件。"
+description: "気管支炎 (bronchitis) に関する健康ニュース。ニュース 5 件、関連医薬品 13 件。"
 permalink: /news/bronchitis/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # 気管支炎 (bronchitis) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="気管支炎 (bronchitis) に関するニュースは？">
-<strong>気管支炎 (bronchitis)</strong> には現在 <strong>4 件</strong>の関連ニュースと 13 件の関連医薬品があります。
+<strong>気管支炎 (bronchitis)</strong> には現在 <strong>5 件</strong>の関連ニュースと 13 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -49,7 +49,15 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## 関連ニュース（4 件）
+## 関連ニュース（5 件）
+
+### [ミセス大森元貴、気管支炎で苦しみながらも福井公演完走 SNSにJAM'Sから感謝と心配の声「プロ中のプロ」「まずは休んで」](https://news.google.com/rss/articles/CBMibEFVX3lxTE5qVFRlcnZ3MUZqWjhkZk1kdHVxQVhGT2lzck53OGtxejFmTktGVFBUakVUdjRldERodExGRnVsVVI1R0x6RjVGRkFOeVRpTHhGMjhFcDVaM3VRTTV1MnNrZUpKWUZMVjlLUlFhUg?oc=5)
+
+2026-12-19
+
+出典: [福井新聞社](https://news.google.com/rss/articles/CBMibEFVX3lxTE5qVFRlcnZ3MUZqWjhkZk1kdHVxQVhGT2lzck53OGtxejFmTktGVFBUakVUdjRldERodExGRnVsVVI1R0x6RjVGRkFOeVRpTHhGMjhFcDVaM3VRTTV1MnNrZUpKWUZMVjlLUlFhUg?oc=5)
+
+---
 
 ### [気管支炎 - NHK ONE](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XSFBadmpxeVNEWGhQMHdPSi1NM3BZM3QwU1pnZ01PSEZvY1gzSzd3ejNSLWtmbkpQY1VjVmRTNFFfN1pLbWtRRlJfcTlDLV9FN0plRWFfdVJrQ3ktdFZJ?oc=5)
 
