@@ -167,6 +167,15 @@ def check_errors(limit_examples: int = 8) -> list:
         db_have = {pages[s]["db"] for s in have if pages[s]["db"]}
         miss = [s for s in want if pages[s]["db"] and s not in have
                 and pages[s]["db"] not in mk_ids and pages[s]["db"] not in db_have]
+        # 3. 2026-12-22：沒有 drugbank_id 的公開頁也要有 MK。Kr／My 的母藥頁（front matter 沒有 drugbank_id、
+        #    MK 以 dbNNNNN 命名）在新增同 ID 的鹽類頁後，母藥頁的 MK 被 sync_fhir_levels 當成重複資源刪掉，
+        #    母藥頁從此沒有 FHIR，只有母目錄 check_drug_page 的 P7（要還原證據包才跑得到）看得出來。
+        miss_any = [s for s in want if s not in have and not pages[s]["db"]]
+        if miss_any:
+            errs.append(f"公開藥物頁有預測、卻沒有任何 FHIR MedicationKnowledge 對到 {len(miss_any)} 頁，"
+                        f"例：{'、'.join(miss_any[:limit_examples])}"
+                        f"（多半是同一個藥的鹽類頁搶走了 MK：把重複頁改成轉址，或把 MK 改名成本頁檔名；"
+                        f"說明見 scripts/check_search_index_coverage.py）")
         if miss:
             ex = "、".join(f"{s}（{pages[s]['db'].upper()}）" for s in miss[:limit_examples])
             errs.append(f"公開藥物頁有預測與 drugbank_id、卻沒有 FHIR MedicationKnowledge 對到 {len(miss)} 頁，"

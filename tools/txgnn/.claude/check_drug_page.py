@@ -2588,7 +2588,13 @@ def _data_checks(site, f, cls, fm, body, b, d, preds, kept, keptn, excluded, tbs
                 return p
         return None
     lv_items = []
+    # 2026-12-22：查核紀錄表（<!-- review:begin log -->…）的「根據」欄也符合 LEVEL_ROW，
+    # 來源標題裡的「L1–L5」會被讀成等級（Kr venetoclax 重審後誤報 L1）；這張表不是預測表，跳過。
+    _logm = re.search(r"<!-- review:begin log -->.*?<!-- review:end log -->", body, re.S)
+    log_lines = set(_logm.group(0).split("\n")) if _logm else set()
     for hdr, rows, lines, head in tbs:
+        if lines and lines[0] in log_lines:
+            continue
         li = next((i for i, h in enumerate(hdr) if LEVEL_ROW.search(h)), None)
         if li is None:
             continue
