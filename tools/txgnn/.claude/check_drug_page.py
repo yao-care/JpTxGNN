@@ -993,6 +993,8 @@ def total_x(site, s, fc):
 VALIDX_SITES = {"UsTxGNN", "EuTxGNN", "NZTxGNN", "AuTxGNN", "InTxGNN", "SgTxGNN", "UkTxGNN", "CaTxGNN", "PhTxGNN", "ZaTxGNN"}
 _VX_LIC = re.compile(r"licen[cs]|authori[sz]|registration|approval|application|\b(A?NDA|BLA|DIN)s?\b|\brecords?\b|\bproducts?\b|\blistings?\b|\bentr(y|ies)\b", re.I)
 _VX_ADD = re.compile(r"\b(further|more|other|remaining|additional|another)\b", re.I)
+# 2026-12-22（Ca 批次新頁誤判，另成一組，原條件不動）：只講「表上列出的前 N 張」的句子是顯示筆數，不是有效張數
+_VX_DISPLAY = re.compile(r"\b(only\s+)?the\s+first\s+" + _NUM + r"\b[^.\n]{0,70}\b(listed|shown|displayed)\b", re.I)
 _VX_SUBSET = re.compile(r"^\W*(?:Of|Among)\s+(?:the\s+)?(?:" + _NUM + r"\s+)?[\w\s-]{0,30}?\b(listed|shown|displayed|above|below|in the table)\b", re.I)
 
 
@@ -1001,6 +1003,8 @@ def valid_under(site, s, fc):
     if not fc or fc.get("partial") or fc.get("total") is None:
         return None
     s2 = s.replace("**", "").replace("U.S.", "US")
+    if _VX_DISPLAY.search(s2):
+        return None
     if TOTAL_NOTLIC.search(s2) or _VX_SUBSET.search(s2) or not _VX_LIC.search(s2):
         return None
     v = fc.get("valid") or 0
@@ -1059,6 +1063,10 @@ def combo_x(site, s, fc):
             return f"單方張數說法跟事實不符（寫 {k} 張，事實單方有效 {vs} 張、單方共 {st} 張）：{s[:60]}"
     return None
 
+MS_SINGLE_SUBSET = re.compile(r"tiada[^.\n]{0,60}bahan tunggal[^.\n]{0,40}sah|bahan tunggal[^.\n]{0,20}yang sah[^.\n]{0,20}(tiada|tidak)", re.I)
+MS_NONE_CANCELLED = re.compile(r"tiada\s+(?:\w+\s+){0,3}(lesen|pendaftaran|produk)[^.\n]{0,40}(dibatalkan|tidak dipasarkan)", re.I)
+
+
 def m3_verdict(site, lang, s, fc):
     """正文一句跟事實矛盾時回傳 (子類, 說明)；checker 與刪句程式共用（2026-11-05）"""
     if site in EMPH_STRIP:
@@ -1070,6 +1078,41 @@ def m3_verdict(site, lang, s, fc):
         return None  # 講的是獸用許可（只有獸用許可的頁說它有效、上市是對的）；但有人用許可時「唯一許可是獸用」仍算矛盾
     if v > 0 and site in M3X_SITES and VET_ONLY_CLAIM.search(s):
         return "M3b", f"M3b 事實有人用有效許可 {v} 張，正文寫唯一／全部許可是獸用：{s[:60]}"
+    # 2026-12-22（My 批次新頁誤判，另成一組，原條件不動）：馬來文兩種寫法不是「全部註銷」
+    #   a) 「tiada ... bahan tunggal ... sah」＝沒有有效的單方產品（單方子集說法）：事實單方有效 0 張時成立。
+    #   b) 「Tiada lesen yang dibatalkan atau tidak dipasarkan」＝沒有任何許可被註銷（否定句）：事實註銷 0 張時成立。
+    # 2026-12-22（Us 批次新頁的三個誤判，另成一組，原條件不動）：
+    #   a) 「valid … for both single-ingredient products and … combination products」＝兩者都有，不是「全部單方」；
+    #   b) 句子把有效數拆成單方＋複方（18 valid single-ingredient, 4 valid combination），兩者相加等於事實有效數就不算矛盾；
+    #   c) 「not currently marketed」是否定句，事實未上市時不算「正文說上市中」。
+    if re.search(r"\bboth\b[^.\n]{0,80}single-ingredient[^.\n]{0,80}combination", s, re.I):
+        return None
+    _m = re.search(r"(\d+)\s+valid single-ingredient[^.\n]{0,40}?(\d+)\s+valid combination", s, re.I)
+    if _m and (fc.get("valid") or 0) == int(_m.group(1)) + int(_m.group(2)):
+        return None
+    # 句子把有效張數拆成單方＋複方（各語言）：兩個數字相加等於事實有效數就不算矛盾
+    if re.search(r"單方|複方|single-ingredient|combination|einzelwirkstoff|kombination|monofármaco|combinaci|bahan tunggal|kombinasi", s, re.I):
+        _ns = [int(x) for x in re.findall(r"\d+", s)]
+        _v = fc.get("valid") or 0
+        if _v and any(_ns[i] + _ns[j] == _v for i in range(len(_ns)) for j in range(i + 1, len(_ns))):
+            return None
+    if re.search(r"\bnot (currently |presently )?marketed\b", s, re.I) and (fc.get("valid") or 0) == 0:
+        return None
+    # 2026-12-22（Ca 批次新頁誤判，另成一組，原條件不動）：句子同時寫有效數與未上市／註銷數
+    #   「Five are currently valid and two are not marketed.」「Of the 20 listed, 19 are valid … and 1 not marketed」
+    #   句子裡明講的有效張數（數字或英文數詞）等於事實有效數，就不是「全部註銷」。
+    if (fc.get("valid") or 0) and re.search(r"\bvalid\b", s, re.I):
+        _vn = {int(x) for x in re.findall(r"\d+", s)} | {_num(w) for w in re.findall(_NUM, s, re.I)}
+        if (fc.get("valid") or 0) in _vn:
+            return None
+    if re.search(r"\bnone\s+(are|is)\s+(cancelled|canceled|revoked|withdrawn)\b", s, re.I) \
+            and (fc.get("cancelled") or 0) == 0:
+        return None
+    if lang == "ms":
+        if MS_SINGLE_SUBSET.search(s) and (fc.get("valid_single") or 0) == 0:
+            return None
+        if MS_NONE_CANCELLED.search(s) and (fc.get("cancelled") or 0) == 0 and (fc.get("not_marketed") or 0) == 0:
+            return None
     if v > 0 and (all_cancel(s) or not_mkt_claim(s) or ((NOT_MKT_LOOSE.search(s) or ONLY_CANCEL.search(s)) and not POS_VALID.search(s))) \
             and not (still_valid_ok(s) and not not_mkt_claim(s)):
         return "M3", f"事實有效 {v} 張，正文寫全部註銷：{s[:60]}"
@@ -2341,7 +2384,7 @@ def published_withdrawn(site):
 _DESC_LOCAL = {}
 
 
-def desc_local_stripped(site, stem, desc):
+def desc_local_stripped(site, stem, desc, fc=None):
     """M3 不看 description 的在地化句尾（2026-11-21）：句尾是 drug_meta_description.py 依許可證快照產生的程式文字
     （docs/_data/description_local_log.json 的 pages[頁].tail），數字由各站 gate 的 drug_meta_description --check 對快照把關。
     每週許可證排程在 checker 之後才重算快照與句尾，checker 若照舊比對，張數一變就會把整批擋下。只拿掉跟紀錄一字不差的句尾，其他文字照查。"""
@@ -2352,7 +2395,31 @@ def desc_local_stripped(site, stem, desc):
         except (OSError, ValueError) as e:
             raise SystemExit(f"✗ 讀不到 {p}（{e}）")
     tail = _DESC_LOCAL[site].get(stem)
-    return desc.replace(tail, "") if tail and tail in desc else desc
+    if tail and tail in desc:
+        desc = desc.replace(tail, "")
+    # 2026-12-22：批次新頁的句尾是產線直接寫的、沒進 description_local_log，照樣是程式文字（數字由 gate 的
+    # drug_meta_description --check 對快照把關），所以另外用 drug_meta_description 的同一支產生器算出句尾再拿掉。
+    if fc:
+        try:
+            dmd = _load_dmd()
+            fn = dmd.LOCAL.get(site)
+            exp = fn(fc) if fn else None
+        except Exception:
+            exp = None
+        if exp and exp in desc:
+            desc = desc.replace(exp, "")
+    return desc
+
+
+_DMD = []
+
+
+def _load_dmd():
+    if not _DMD:
+        import importlib.util
+        sp = importlib.util.spec_from_file_location("dmd", BASE / ".claude/drug_meta_description.py")
+        m = importlib.util.module_from_spec(sp); sp.loader.exec_module(m); _DMD.append(m)
+    return _DMD[0]
 
 
 def check_page(site, f, cls, want_noindex):
@@ -2672,6 +2739,8 @@ def _market_checks(site, f, lang, fm, body, tbs, E):
     st = status_row(site, all_rows)
     if not fc:
         E("M1", "沒有 license_facts")
+    elif re.search(r"^noindex:\s*true", fm, re.M) and st is None:
+        pass  # 2026-12-22（另成一組，原條件不動）：noindex 頁沒有快速總覽狀態列（報告產生失敗、不對外發布），沒有可維護的列
     else:
         ms, v, n, partial = fc.get("market_status"), fc.get("valid"), fc.get("total"), fc.get("partial")
         tl = mv2.T.get(lang) or mv2.T["en"]
@@ -2733,7 +2802,7 @@ def _market_checks(site, f, lang, fm, body, tbs, E):
     # M3（pm C1）：正文市場說法與事實矛盾
     if fc:
         ms, v = fc.get("market_status"), fc.get("valid") or 0
-        for line in strip_managed(body).split("\n") + [desc_local_stripped(site, f.stem, desc)]:
+        for line in strip_managed(body).split("\n") + [desc_local_stripped(site, f.stem, desc, fc)]:
             if line.startswith("|") or line.startswith("#"):
                 continue
             for s in sentences(line):
@@ -3038,7 +3107,13 @@ def main(argv):
                 continue
             cls = cl.get((s, f.stem))
             if cls is None:
-                continue  # 轉址頁、原本就 noindex 的頁不在範圍
+                # 2026-12-22：分類表（2026-10-16）之後新增的頁以前整頁跳過，等於沒檢查
+                # （每週排程用的 checker_trend 預設當 keep、會檢查，兩邊結果不一致）。
+                # 改成只跳過轉址頁，其餘照 checker_trend 的預設當 keep。
+                head0 = f.read_text(encoding="utf-8", errors="replace")[:3000]
+                if 'http-equiv="refresh"' in head0 or "layout: id_redirect" in head0:
+                    continue
+                cls = "keep"
             for code, detail in check_page(s, f, cls, want_noindex):
                 rows.append((s, f.stem, code, detail)); per[(s, code)] += 1
         print(s, {c: per[(s, c)] for c in sorted({c for (x, c) in per if x == s})}, flush=True)
