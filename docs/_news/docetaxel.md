@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Docetaxel に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/docetaxel/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Docetaxel 関連ニュース
@@ -41,6 +41,26 @@ last_modified_at: 2026-12-22
 
 ## 関連ニュース（50 件）
 
+### [大阪オンコロジーセミナー Meeting the Cancer Experts 「夜間学校」2027](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1NVEpJMXhYbVJ0QlI1TWp1T1FxOXVoenBxS2MzRWRGdFhmQ3ZYV254NXhHNW5pZU5rNE44VDBmR2dPZmFWRzhrTw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1NVEpJMXhYbVJ0QlI1TWp1T1FxOXVoenBxS2MzRWRGdFhmQ3ZYV254NXhHNW5pZU5rNE44VDBmR2dPZmFWRzhrTw?oc=5)
+
+---
+
+### [がん治療の選択肢を「知る」から「納得して選ぶ」へ―求められる医療体制構築と、医療者との協働意思決定(メディカルドック)](https://news.yahoo.co.jp/articles/607220c6d76241ca6127ce48331b044a9c9b8c35?source=rss)
+
+2026-12-23 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/607220c6d76241ca6127ce48331b044a9c9b8c35?source=rss)
+
+---
+
 ### [「酒は百薬の長」を信じていた人に残念な事実。ビール中ジョッキ半分でも上がる“がんのリスク”(All About)](https://news.yahoo.co.jp/articles/8aa2c673f7c5975807007084f9c647c271107ba5?source=rss)
 
 2026-12-22 <span class="news-indication-tag">がん</span>
@@ -48,6 +68,26 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
 
 出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/8aa2c673f7c5975807007084f9c647c271107ba5?source=rss)
+
+---
+
+### [がん手術から職場復帰、抗がん剤服用を上司に報告した結果→「僕の親も抗がん剤治療終わって半年で再発しちゃったんだ」無神経すぎる一言に激怒した女性](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VNDdWbkZwdjkzSWlZQ1NGbF9XWHhvc2hDRTd5eDJLYnRPcW9ESGczSTR3a2tuQTlLVDh5a3BQOFhYQlk0SEttLWpEN3N6V1pEUm1mLUpQdzlvMERLX2lB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VNDdWbkZwdjkzSWlZQ1NGbF9XWHhvc2hDRTd5eDJLYnRPcW9ESGczSTR3a2tuQTlLVDh5a3BQOFhYQlk0SEttLWpEN3N6V1pEUm1mLUpQdzlvMERLX2lB?oc=5)
+
+---
+
+### [がん闘病中の桐谷さん、飲んでいる薬を説明 写真付きで「緑色のパッケージの薬は抗がん剤」](https://news.google.com/rss/articles/CBMidEFVX3lxTFBabTRGSTI2dzRjUHRzUlh0eDI5OTVtbllKWkxxcVZNeFV4bjJqWHBya1AybUUxczBEcGpCSkxSV3Y4cHV6bEpnTGhqbGxKdXByV2JocF9iRU54THJPWHEyRjVTYzFKX29odzlFTFpsZnA5WmhF?oc=5)
+
+2026-12-22 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMidEFVX3lxTFBabTRGSTI2dzRjUHRzUlh0eDI5OTVtbllKWkxxcVZNeFV4bjJqWHBya1AybUUxczBEcGpCSkxSV3Y4cHV6bEpnTGhqbGxKdXByV2JocF9iRU54THJPWHEyRjVTYzFKX29odzlFTFpsZnA5WmhF?oc=5)
 
 ---
 
@@ -471,13 +511,13 @@ last_modified_at: 2026-12-22
 
 ---
 
-### [【闘病】「まさか自分が！」 不正出血を更年期のせいだと思い込み…『子宮体がん』と診断されるまで（メディカルドック）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9RaXdGaHNtSVBUTGJyaHgwLWE2VVlaR2o4VzVpQWxmLTcwWU1WYW50eTZycldIRkNDUjJlRnZIUkE2UzVzM0QxREZMOF9MTENfUnpYbHVCb19GWDBfc0s3Z2Z6TWhSSE5WTC0tUVpCaXQ5aVk5UTJkdkE4TlBRdUk?oc=5)
+### [【闘病】「まさか自分が！」 不正出血を更年期のせいだと思い込み…『子宮体がん』と診断されるまで(メディカルドック)](https://news.yahoo.co.jp/articles/d8e21a38afe2748ad1f2ed215084cb6dc1951464?source=rss)
 
 2026-12-20 <span class="news-indication-tag">がん</span>
 
 <span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9RaXdGaHNtSVBUTGJyaHgwLWE2VVlaR2o4VzVpQWxmLTcwWU1WYW50eTZycldIRkNDUjJlRnZIUkE2UzVzM0QxREZMOF9MTENfUnpYbHVCb19GWDBfc0s3Z2Z6TWhSSE5WTC0tUVpCaXQ5aVk5UTJkdkE4TlBRdUk?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/d8e21a38afe2748ad1f2ed215084cb6dc1951464?source=rss)
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/d8e21a38afe2748ad1f2ed215084cb6dc1951464?source=rss)
 
 ---
 
@@ -498,46 +538,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [WEBザテレビジョン](https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xT3hYdFowdnpMRzlnMWdhQkJtdkhjX3l2c2VqWm1RWGtRSkkxWWtsaUxCYm5jWlpIdUNfZFpCZ1hiODBBSXEwcUxNVGxLcE1jZ3N4cWJFNGNKdw?oc=5) · [WEBザテレビジョン](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGcEhiTVI4UFNBaTZhRnhSYzlhNURTVVFLelFqRmpkSjFLWUp4QUV0NGs5dDIwaHNXWENXdDc2UGg3aEduZXQ4NlVpclIzcF9LdUNqa0NRd05OZw?oc=5)
-
----
-
-### [祖父は大横綱双葉山 食道がん＆乳がん患った女優 71歳迎えた川中美幸と忘年会「5時間超えの終電間近」](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tYTRsbjc3UVNNaTJlMmlLMFFoek55UXVnMnBDMkhXSlkycTA4SXQ2V3FMekVGOFRfU01iR1hTam5JTk5HdVh4aTNCQkpwQ3RqN1drTHVmLUhZTmFpd3c?oc=5)
-
-2026-12-19 <span class="news-indication-tag">食道がん</span> <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「食道がん」→ 既存の適応症；「乳がん」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tYTRsbjc3UVNNaTJlMmlLMFFoek55UXVnMnBDMkhXSlkycTA4SXQ2V3FMekVGOFRfU01iR1hTam5JTk5HdVh4aTNCQkpwQ3RqN1drTHVmLUhZTmFpd3c?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ3MwdkxfS2Y5eGtTRm1EN3RJM3N3Z25NSGxNaXROV3VlZngwZVRDcWNYb0xLZUlEMmZjYlRwN0dIVkxxSHE2X21CaXIyWXFQa1dlX2ZFZTZmWERrWnVxSDJWOHNDV0dRWjdsY2ExMDVaUlZKSmdXWEVJRHVxSEhodTdTVzBwLUtSemdfWkNn?oc=5)
-
----
-
-### [米国のがん患者、約半数に喫煙歴…韓国の男性患者を対象にした研究では約8割](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxakxuM3JmS0tEV3NseVFZNi15WC1xXzZvWnpTc2dLN3FKQno4bC0wcm9xUHoxdjFDOXRKU3U5eWdkZ08xeGRlQzZRUWhCanN1X0J6aU94alo4WUtYNzkwSk5OZ2XSAWpBVV95cUxNVmFKV2hRVzAtWVhmWU82MVFGeGI1OXN1RVJ4eVp6b0J0VUdDMk1oeGFveHg2a1ktWDc4cFdYMW9TX0lucExlU0tPVS1DNmNsNmdWOUxXSEZmODhrVGZnRGxhNDNKRW56V0Zn?oc=5)
-
-2026-12-19 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [Infoseek](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxakxuM3JmS0tEV3NseVFZNi15WC1xXzZvWnpTc2dLN3FKQno4bC0wcm9xUHoxdjFDOXRKU3U5eWdkZ08xeGRlQzZRUWhCanN1X0J6aU94alo4WUtYNzkwSk5OZ2XSAWpBVV95cUxNVmFKV2hRVzAtWVhmWU82MVFGeGI1OXN1RVJ4eVp6b0J0VUdDMk1oeGFveHg2a1ktWDc4cFdYMW9TX0lucExlU0tPVS1DNmNsNmdWOUxXSEZmODhrVGZnRGxhNDNKRW56V0Zn?oc=5)
-
----
-
-### [がんサバイバーが自分の治療情報を医療者に伝えることが質の高いケアや支援に繫がる【QOLを高めるがんサポーティブケア】(家庭画報.com)](https://news.yahoo.co.jp/articles/75d272e1f69e3809f79f364f2270866ce1b3e854?source=rss)
-
-2026-12-19 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/75d272e1f69e3809f79f364f2270866ce1b3e854?source=rss)
-
----
-
-### [画像20 / 31＞「余命半年」を宣告された夫→誰もが認める「黄色さ」で病院へ行き余命宣告…初診の「胃炎」から末期のすい臓がん判明まで【作者に聞く】](https://news.google.com/rss/articles/CBMibkFVX3lxTE5iZVl1eEdLZlBUM0RDVElZMXJ1a0NVT28xQTd0aFR3ckZoanp1T0xCT3I1RGVtaGM5S1FWUDlJUUNlcks2cXVIMUhkLVVDanNOQ3h6a1Y1NGcwWDhSM01vX3gtYmxFSFdLWVJ4TC13?oc=5)
-
-2026-12-19 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">胃炎</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5iZVl1eEdLZlBUM0RDVElZMXJ1a0NVT28xQTd0aFR3ckZoanp1T0xCT3I1RGVtaGM5S1FWUDlJUUNlcks2cXVIMUhkLVVDanNOQ3h6a1Y1NGcwWDhSM01vX3gtYmxFSFdLWVJ4TC13?oc=5)
 
 ---
 

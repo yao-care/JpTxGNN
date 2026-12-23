@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Doxycycline に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/doxycycline/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Doxycycline 関連ニュース
@@ -184,13 +184,13 @@ last_modified_at: 2026-12-22
 
 ---
 
-### [愛犬・愛猫の傷病を調査、犬は「外耳炎」、猫は「嘔吐」が最多：「PS保険」のペットメディカルサポート株式会社調べ - PR TIMES](https://news.google.com/rss/articles/CBMia0FVX3lxTE1XV19HUGMzRm8tZHNzUXpxd0R0US1mZW05bzctT0hIWHdQQUNscU90SmV4d2R5T05IeC1TTVlNVjNoRm05SkdCU0VyUlFvazBPQk9rWmxuQTBrUGltS2NLUldwTnVvdE91X2J3?oc=5)
+### [愛犬・愛猫の傷病を調査、犬は「外耳炎」、猫は「嘔吐」が最多：「PS保険」のペットメディカルサポート株式会社調べ - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE5FRUdSUXRzYW41alJrMzlJa21GZXV3RWVzUFctbERQYTNuYkNMMlNvZC1LQUdIeGY1QzdUYk5Sdm9FU3FIM3RjZXBpU3ROZDc1d2NxNTgtbEpXTVAtRERvdkYxZmRLdTNOWHc?oc=5)
 
 2026-12-17 <span class="news-indication-tag">外耳炎</span>
 
 <span class="news-basis">対応：「外耳炎」→ 予測適応症「otitis externa」（L5）</span>
 
-出典: [PR TIMES](https://news.google.com/rss/articles/CBMia0FVX3lxTE1XV19HUGMzRm8tZHNzUXpxd0R0US1mZW05bzctT0hIWHdQQUNscU90SmV4d2R5T05IeC1TTVlNVjNoRm05SkdCU0VyUlFvazBPQk9rWmxuQTBrUGltS2NLUldwTnVvdE91X2J3?oc=5) · [産経ニュース](https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZOGhDdXBOYnAtSFpfbi1fYXVVNmhZX3NnV1pNbW5jc0xyYkpYcGZ2UGVDcG9zaFYzLUJ4NEFzdHF2dFNwMHNqTmZSMXhDR0hCTVh1S1ExOGNwUE9BOUFKTjhhWTJ6djFncVdzbENNWWZYQnBVc0pSbE9faw?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiYkFVX3lxTE55cUtMT1dXX1VuRFI0NlRJTU1Ia0h3aEttWTRGSG1PRkZUOTNUUTB4ci14ZG1IcVl3WGRBRDBrMnBkZU0xYV9YdWhWeEgtdVFOQzAyTzRmWXF4Qm41cnZfc2R3?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMid0FVX3lxTFBVeTF0dDJRZEVINDV1XzlYdWV0SHF0TDRzY0psQXJ0dW1LRFJnVm1CcFlmM0k2YkRkQ0FDWjFTUDNBYVNvNmlZRWFrSFR1TDB4c25PYVhSWnN3Q1E1NDFheW5Bd2R6dE9ueVJTQjVoVkgwbG55MnRJ?oc=5)
+出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE5FRUdSUXRzYW41alJrMzlJa21GZXV3RWVzUFctbERQYTNuYkNMMlNvZC1LQUdIeGY1QzdUYk5Sdm9FU3FIM3RjZXBpU3ROZDc1d2NxNTgtbEpXTVAtRERvdkYxZmRLdTNOWHc?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiYkFVX3lxTE55cUtMT1dXX1VuRFI0NlRJTU1Ia0h3aEttWTRGSG1PRkZUOTNUUTB4ci14ZG1IcVl3WGRBRDBrMnBkZU0xYV9YdWhWeEgtdVFOQzAyTzRmWXF4Qm41cnZfc2R3?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMid0FVX3lxTFBVeTF0dDJRZEVINDV1XzlYdWV0SHF0TDRzY0psQXJ0dW1LRFJnVm1CcFlmM0k2YkRkQ0FDWjFTUDNBYVNvNmlZRWFrSFR1TDB4c25PYVhSWnN3Q1E1NDFheW5Bd2R6dE9ueVJTQjVoVkgwbG55MnRJ?oc=5)
 
 ---
 
