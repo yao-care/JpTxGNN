@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ニューロタン錠５０ｍｇ（選） に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/losartan/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # ニューロタン錠５０ｍｇ（選） 関連ニュース
@@ -40,6 +40,16 @@ last_modified_at: 2026-12-22
 </div>
 
 ## 関連ニュース（50 件）
+
+### [脳卒中や心筋梗塞の発症リスクを高める「早朝高血圧」【気候変動がもたらす寒暖差と気象病】#1](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fWVJrM0k4bmpuVzBJMzZJeEk0ZjhqTDR2TXlRTmZ1ZmZtYlpFMGc2dll5TERlN1Zrb0lvOUMzdmdreHQ5YzBIcjFuRVNJS29yNnJ1MGk0XzJGeTZLY19PR29fVk8?oc=5)
+
+2026-12-22 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">心筋梗塞</span>
+
+<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fWVJrM0k4bmpuVzBJMzZJeEk0ZjhqTDR2TXlRTmZ1ZmZtYlpFMGc2dll5TERlN1Zrb0lvOUMzdmdreHQ5YzBIcjFuRVNJS29yNnJ1MGk0XzJGeTZLY19PR29fVk8?oc=5)
+
+---
 
 ### [〈医療〉 糖尿病なら膵臓がんに注意](https://news.google.com/rss/articles/CBMieEFVX3lxTFBiRHBYLWdIb1lQeFp0MDA2ZmhUQXJUZG95dDYzX00yVlhuSm1uSENLWDUyWWtCYkx6SDg3S3lpeU5GYlNyazVvLVJsY2JsWEpHRk1SVDRObGJhckEtaWNGRHpDZ19JODdNSU91WEZ0Vld4SVIzYjZDXw?oc=5)
 
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxQMDd3VXd2SkNYV1MxaFN4SVhQcmVqUE5Hd2tMY0lMU1M5UEZDcmF1Q21XVUpNTm9XSXpTaGhpZTVHenprczktU0pCeGZDRm5NT3NwRjVVbnJqUEtTQ1JTU3BmUDZvZ3JqTi0yOHFmWTlBd0VYZkZLYkdtSmxUQzd4bzlfamhTR0lxcDhXbXJJT2xxNHlSUlVQNTR6a3dJSHBKTnlaSmdMWm1reXZH?oc=5)
-
----
-
-### [日本人2型糖尿病患者における大豆食品の摂取頻度がeGFR低下の有病率と関連 福岡県糖尿病患者データベース研究](https://news.google.com/rss/articles/CBMia0FVX3lxTE84cE9GYTRzX1hwcFpEQnlxVkZqaWxwQ2Uzb19GMUFvWTN2RFpsS1A0bVJMbkFUa3ZDMUVETnJrMEc4WTItV0FqUUFmZ0NCMmVqX0xrSWhpeTgyOThDMUJocWtjaTl4bFB4WjNZ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">2型糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [糖尿病リソースガイド](https://news.google.com/rss/articles/CBMia0FVX3lxTE84cE9GYTRzX1hwcFpEQnlxVkZqaWxwQ2Uzb19GMUFvWTN2RFpsS1A0bVJMbkFUa3ZDMUVETnJrMEc4WTItV0FqUUFmZ0NCMmVqX0xrSWhpeTgyOThDMUJocWtjaTl4bFB4WjNZ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Imipenem に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/imipenem/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Imipenem 関連ニュース
@@ -53,6 +53,16 @@ last_modified_at: 2026-12-22
 
 ---
 
+### [持続性の発熱、糞線虫敗血症による呼吸不全、および多臓器不全。](https://news.google.com/rss/articles/CBMinAFBVV95cUxPOEx2ZDV0d09tZkxsWWU2RTVaM19OaDJDR3hRcV9lcUh4MzRhSWY2dGFZdU5zWUZ5LUoxTnJzcTNBSlQyS0hlOUF3RXpiMlNSOXNzNDJjVzBySFR6aXNuNE54aC16NXBPUDlvVmpDWkxoOG04UFRZT0dSQ29ZT2FfSGVhWFpDOEtTYnpnS2hjYXg5aEhIbVg4SXBWNVE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">敗血症</span> <span class="news-indication-tag">呼吸不全</span>
+
+<span class="news-basis">対応：「敗血症」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPOEx2ZDV0d09tZkxsWWU2RTVaM19OaDJDR3hRcV9lcUh4MzRhSWY2dGFZdU5zWUZ5LUoxTnJzcTNBSlQyS0hlOUF3RXpiMlNSOXNzNDJjVzBySFR6aXNuNE54aC16NXBPUDlvVmpDWkxoOG04UFRZT0dSQ29ZT2FfSGVhWFpDOEtTYnpnS2hjYXg5aEhIbVg4SXBWNVE?oc=5)
+
+---
+
 ### [ミセス大森元貴、気管支炎で苦しみながらも福井公演完走 SNSにJAM'Sから感謝と心配の声「プロ中のプロ」「まずは休んで」](https://news.google.com/rss/articles/CBMibEFVX3lxTE5qVFRlcnZ3MUZqWjhkZk1kdHVxQVhGT2lzck53OGtxejFmTktGVFBUakVUdjRldERodExGRnVsVVI1R0x6RjVGRkFOeVRpTHhGMjhFcDVaM3VRTTV1MnNrZUpKWUZMVjlLUlFhUg?oc=5)
 
 2026-12-19 <span class="news-indication-tag">気管支炎</span>
@@ -70,6 +80,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「副鼻腔炎」→ 予測適応症「副鼻腔炎 (sinusitis)」（L5）</span>
 
 出典: [Laodong.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbmdOTVlfM3puZFZtSUttUk92SXRLNndvRXd1WmZOMDBGMHhjT2VTdXBEUnM1UmlWcl9VeWJCeC1ISWFha0x1dzdKaHBzT3dVT21ETkRJVzY2U0I1Y1JESVNzRGhwQUY1WGg2MUFGdERmN3lDdURpTFdTdGY5T2NWaDRxamRlVGxqZmxQb3F4OC1nU1hCRHoxdFJ1RFp0dkN4Ny1INExfcERqNFpTMmdXU0wzSTg?oc=5)
+
+---
+
+### [【 吉瀬美智子 】初めての “嗅覚障害” 副鼻腔炎からのもの「何を食べても飲んでも分からない」 フォロワーから気遣いの声多数 - TBS NEWS DIG](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qdkd3LTNaSnpra1EzbmhfS1AwNEFUekZVTi1xeG9OalBlQnFXejRvbGp0QkFRZnRBZjVsWTVybVYxcmZ6M1BtcFFhdVVzLVhmUW9uUmV4RUJKVFY2NWFF?oc=5)
+
+2026-12-18 <span class="news-indication-tag">副鼻腔炎</span>
+
+<span class="news-basis">対応：「副鼻腔炎」→ 予測適応症「副鼻腔炎 (sinusitis)」（L5）</span>
+
+出典: [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qdkd3LTNaSnpra1EzbmhfS1AwNEFUekZVTi1xeG9OalBlQnFXejRvbGp0QkFRZnRBZjVsWTVybVYxcmZ6M1BtcFFhdVVzLVhmUW9uUmV4RUJKVFY2NWFF?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「関節リウマチ」→ 既存の適応症</span>
 
 出典: [Securities.io](https://news.google.com/rss/articles/CBMioAFBVV95cUxQMzJFaWw4VXVVZnpzNDN4enQydHRnUkdSUjlkaUdaUkJsc0tGUHRSTGpRZnhuSkxwR3lnMlY2aEEzalA0UFktVUdtYXIzc2NFaXdwMF9UZmJYYkYyNHRDLV9RdnBGMGxHZ1pJV1dHbU5rWnZFMHRlWDlCSkhwUVNiWGFWbUlrcHNhaE5oamtMTkpPOXpqdlJDTzVtRnZGbXpw?oc=5)
-
----
-
-### [家事や仕事がつらいママに関節リウマチの可能性](https://news.google.com/rss/articles/CBMicEFVX3lxTE5FX0ZqSlRlc3RGM1RDNDZ2UGU3Z1Z5YzIwd1B0eVFhcDByd2YtMVpVRmZmNFlfTm8zb2dsOU5uLWRlTWFCVnlaeC05WlhETlNldFZvMEo5a253T1NHRXppUG9uYVlma0RSSFpTVUw2RWk?oc=5)
-
-2026-12-02 <span class="news-indication-tag">関節リウマチ</span>
-
-<span class="news-basis">対応：「関節リウマチ」→ 既存の適応症</span>
-
-出典: [日本経済新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE5FX0ZqSlRlc3RGM1RDNDZ2UGU3Z1Z5YzIwd1B0eVFhcDByd2YtMVpVRmZmNFlfTm8zb2dsOU5uLWRlTWFCVnlaeC05WlhETlNldFZvMEo5a253T1NHRXppUG9uYVlma0RSSFpTVUw2RWk?oc=5)
-
----
-
-### [副鼻腔炎を患う際の一般的な習慣による、抗生物質耐性のリスク。](https://news.google.com/rss/articles/CBMilAFBVV95cUxOeUVUSUhDSVZQcE1uYk1GMEgzS2d0czdtTTlLX0ptMTd4T3ltaE5MUzJTNzVKYkVsS25KQmNqZzQ4dzdpeVpfQ29XclUxcGV0TjZRbFV4bXhPQ1JLSFlISXYwblhkZmhMWE4zMXhaM05VT0ZQaFFUMDh0SzlOSmVrMlkyLUVqbkJ0VHVIOG42cHdMX2tm?oc=5)
-
-2026-12-02 <span class="news-indication-tag">副鼻腔炎</span>
-
-<span class="news-basis">対応：「副鼻腔炎」→ 予測適応症「副鼻腔炎 (sinusitis)」（L5）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOeUVUSUhDSVZQcE1uYk1GMEgzS2d0czdtTTlLX0ptMTd4T3ltaE5MUzJTNzVKYkVsS25KQmNqZzQ4dzdpeVpfQ29XclUxcGV0TjZRbFV4bXhPQ1JLSFlISXYwblhkZmhMWE4zMXhaM05VT0ZQaFFUMDh0SzlOSmVrMlkyLUVqbkJ0VHVIOG42cHdMX2tm?oc=5)
 
 ---
 

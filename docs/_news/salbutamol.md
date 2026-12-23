@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Salbutamol に関する健康ニュース。予測適応症 8 件。"
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Salbutamol 関連ニュース
@@ -42,6 +42,46 @@ last_modified_at: 2026-12-22
 
 ## 関連ニュース（50 件）
 
+### [鳥取県 A群溶血性レンサ球菌咽頭炎の警報発令 流行が拡大するおそれ 水痘警報は引き続き発令中（日本海テレビ）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5sdG9mRDlfeVJLWGlqSGZsdExFaTNNdU5tLXNUNTdEYVVsYUNXM2U2NEREbDdmYmg2UU0xY3h1ejN6REdWNGJla1o3bFFWaWZMcnJCTVh1WWtETTJyT0FYelFVU2FKUHBLdzhVa2pINlZyb0pTSW1uRXFYSTdtWVk?oc=5)
+
+2026-12-23 <span class="news-indication-tag">咽頭炎</span>
+
+<span class="news-basis">対応：「咽頭炎」→ 予測適応症「咽頭炎 (pharyngitis)」（L5）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5sdG9mRDlfeVJLWGlqSGZsdExFaTNNdU5tLXNUNTdEYVVsYUNXM2U2NEREbDdmYmg2UU0xY3h1ejN6REdWNGJla1o3bFFWaWZMcnJCTVh1WWtETTJyT0FYelFVU2FKUHBLdzhVa2pINlZyb0pTSW1uRXFYSTdtWVk?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOVVZFeWt3VlhLUFRVRUNYZmhyY0tGc1ZWSVZYR1JiQjhUM1pxTkQwQXhtbHBFVjRvUjBGQ0VqX0NJMU1wODE2QTRQMS1ZMUo4ZW9UQ2dEMkFvbWpWbURTU2RGM1lENm4tZmoteWdabmoybW9HODAzQ1U0cGFyUEVqeFVBV0xmb0pZTlNTWXZB?oc=5)
+
+---
+
+### [Ａ群溶血性連鎖球菌咽頭炎警報 鳥取県内](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBSUVpLS1lId3ZKSXBhYWhhd2RCTFdvX290UmtrZFJnZnZkeHUxUTZPYUR0eDRsQ2RqVUVJVHRPZnZvbEZKd1V4ZmpHSV9meEYy?oc=5)
+
+2026-12-23 <span class="news-indication-tag">咽頭炎</span>
+
+<span class="news-basis">対応：「咽頭炎」→ 予測適応症「咽頭炎 (pharyngitis)」（L5）</span>
+
+出典: [日本海新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBSUVpLS1lId3ZKSXBhYWhhd2RCTFdvX290UmtrZFJnZnZkeHUxUTZPYUR0eDRsQ2RqVUVJVHRPZnZvbEZKd1V4ZmpHSV9meEYy?oc=5)
+
+---
+
+### [県内におけるA群溶血性レンサ球菌咽頭炎（溶連菌感染症）の警報発令](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jRXZlRnNNVndNdmJtSThNSmZ6aXQ3WFN0Mk1LbHRGX1FGZ3ZvUzgxZGtjdEpIMXhLZWxaeVVTMHRLaW5xM3NpdlZrM25jc1hZ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">咽頭炎</span>
+
+<span class="news-basis">対応：「咽頭炎」→ 予測適応症「咽頭炎 (pharyngitis)」（L5）</span>
+
+出典: [日本海新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jRXZlRnNNVndNdmJtSThNSmZ6aXQ3WFN0Mk1LbHRGX1FGZ3ZvUzgxZGtjdEpIMXhLZWxaeVVTMHRLaW5xM3NpdlZrM25jc1hZ?oc=5)
+
+---
+
+### [Juice=Juice江端妃咲、咽頭炎による発熱できょう17日のコンサートも欠席 2日連続の欠席に](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05SldhYTRtOXFVSTBtTGhlM3hLNTNhcDdPc25CS2YxNUxPU0ROMjRxa0xzbUp5VDU5cUpjRmtVWmljak45VGI5SGlMVllBWWYzUHZOZDlXU0N5Yi1hOW5ZbnVjMnRUUVE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">咽頭炎</span>
+
+<span class="news-basis">対応：「咽頭炎」→ 予測適応症「咽頭炎 (pharyngitis)」（L5）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05SldhYTRtOXFVSTBtTGhlM3hLNTNhcDdPc25CS2YxNUxPU0ROMjRxa0xzbUp5VDU5cUpjRmtVWmljak45VGI5SGlMVllBWWYzUHZOZDlXU0N5Yi1hOW5ZbnVjMnRUUVE?oc=5)
+
+---
+
 ### [「HIV感染症」の初期症状は風邪に似ている？検査を受ける時期と結果が出るまでの流れ (2026年12月22日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OY255NWJhbm9XZXl4QWo0bW5LX0t0M0RJa3VjRk1NSlZqejRlYlVZMGlkNEpnaFF3S2Z4a3dDVmQ3WG0xZmU5dGpqVTAwM3VsY0YxN0JqNXNtb3VHVFE?oc=5)
 
 2026-12-22 <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">HIV感染症</span>
@@ -49,6 +89,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OY255NWJhbm9XZXl4QWo0bW5LX0t0M0RJa3VjRk1NSlZqejRlYlVZMGlkNEpnaFF3S2Z4a3dDVmQ3WG0xZmU5dGpqVTAwM3VsY0YxN0JqNXNtb3VHVFE?oc=5)
+
+---
+
+### [Juice=Juice江端妃咲、咽頭炎による発熱できょう17日のコンサートも欠席 2日連続の欠席に](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vLXB3Zl9SMEJoODlncEZVX0d3X2gwQUhKQW1NVko1LXpNbDFNX0VPS2VvMjkwV01JNXVpY1N4aXM0MXVlOTBmQlNENjdVc0dYdmI3dmE3NWl0eVNSYjFBX01fRks?oc=5)
+
+2026-12-21 <span class="news-indication-tag">咽頭炎</span>
+
+<span class="news-basis">対応：「咽頭炎」→ 予測適応症「咽頭炎 (pharyngitis)」（L5）</span>
+
+出典: [山形新聞](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vLXB3Zl9SMEJoODlncEZVX0d3X2gwQUhKQW1NVko1LXpNbDFNX0VPS2VvMjkwV01JNXVpY1N4aXM0MXVlOTBmQlNENjdVc0dYdmI3dmE3NWl0eVNSYjFBX01fRks?oc=5)
 
 ---
 
@@ -189,16 +239,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
 
 出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/3a967e89431e35584e2af9a09102e10c5a8840c4?source=rss)
-
----
-
-### [Juice=Juice江端妃咲、咽頭炎による発熱できょう17日のコンサートも欠席 2日連続の欠席に](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05SldhYTRtOXFVSTBtTGhlM3hLNTNhcDdPc25CS2YxNUxPU0ROMjRxa0xzbUp5VDU5cUpjRmtVWmljak45VGI5SGlMVllBWWYzUHZOZDlXU0N5Yi1hOW5ZbnVjMnRUUVE?oc=5)
-
-2026-12-18 <span class="news-indication-tag">咽頭炎</span>
-
-<span class="news-basis">対応：「咽頭炎」→ 予測適応症「咽頭炎 (pharyngitis)」（L5）</span>
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05SldhYTRtOXFVSTBtTGhlM3hLNTNhcDdPc25CS2YxNUxPU0ROMjRxa0xzbUp5VDU5cUpjRmtVWmljak45VGI5SGlMVllBWWYzUHZOZDlXU0N5Yi1hOW5ZbnVjMnRUUVE?oc=5)
 
 ---
 
@@ -499,46 +539,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「かぜ」→ 予測適応症「風邪 (common cold)」（L5）</span>
 
 出典: [Infoseek](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LQXV0MFoyTC1nTXZZallJV2FseDFxYjZrYTAzMjk4ZUpqQlFINEFrNkl3MDktMWFTNDBTNGtsYnU0eWs2NE9nbzNkSW9Tb0s0eTJMdlFQQ2I2UnNy?oc=5)
-
----
-
-### [おたふくかぜワクチンを定期接種に、厚労省部会が了承 空白解消へ](https://news.google.com/rss/articles/CBMibEFVX3lxTE9mLU5CQVo1dW9maXJpMUttT05GWUZJQTBkbG94SUdjOFRaYUg2by1vN2kzeVdTQ3lPVTZpX01KUVh5THdhYk5hcHE1VjJmWldDX0EzXzFuMDRwbGhGNWdfblNULVpydnB1OW5vaw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">かぜ</span>
-
-<span class="news-basis">対応：「かぜ」→ 予測適応症「風邪 (common cold)」（L5）</span>
-
-出典: [日本経済新聞](https://news.google.com/rss/articles/CBMibEFVX3lxTE9mLU5CQVo1dW9maXJpMUttT05GWUZJQTBkbG94SUdjOFRaYUg2by1vN2kzeVdTQ3lPVTZpX01KUVh5THdhYk5hcHE1VjJmWldDX0EzXzFuMDRwbGhGNWdfblNULVpydnB1OW5vaw?oc=5)
-
----
-
-### [おたふくかぜ、定期接種へ 27年度、RS抗体薬も](https://news.google.com/rss/articles/CBMia0FVX3lxTFBNeXRTWld5Z25vZ19Db2hYMmRLV25pWTN4VGN6Qlk4em1NcFFsR2hKV3Njc1ZDSE1rYi1saHM0NnY1c2R0WkgySFRReDd0c1B0aFdIZUQta1VnVG0tS3RvTUhLM3lENEdyWVpv?oc=5)
-
-2026-12-14 <span class="news-indication-tag">かぜ</span>
-
-<span class="news-basis">対応：「かぜ」→ 予測適応症「風邪 (common cold)」（L5）</span>
-
-出典: [信濃毎日新聞デジタル](https://news.google.com/rss/articles/CBMia0FVX3lxTFBNeXRTWld5Z25vZ19Db2hYMmRLV25pWTN4VGN6Qlk4em1NcFFsR2hKV3Njc1ZDSE1rYi1saHM0NnY1c2R0WkgySFRReDd0c1B0aFdIZUQta1VnVG0tS3RvTUhLM3lENEdyWVpv?oc=5)
-
----
-
-### [「風邪」への抗菌薬処方、原則算定不可へ／社会保険診療報酬支払基金｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lSXJnT2F5S3BWSTIxbmVveU12Y01QbEh3d285YmVvN2N4TmR2b2FIa0FwSXBCM2VnX2VvdmpJbU43T2ZzbW1hLThyMi15MjlUSEFoWDlPZUdtbk1NemFJ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
-
-出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lSXJnT2F5S3BWSTIxbmVveU12Y01QbEh3d285YmVvN2N4TmR2b2FIa0FwSXBCM2VnX2VvdmpJbU43T2ZzbW1hLThyMi15MjlUSEFoWDlPZUdtbk1NemFJ?oc=5)
-
----
-
-### [インフルエンザから早く復活したい。医師の教える「風邪の日に気をつけたい食事と行動」 - Business Insider Japan](https://news.google.com/rss/articles/CBMigwFBVV95cUxORnA3LWJvNXFJQUVrZ2NmQUYzTF9faDRmaFhldEQyc0NCNURCb0pQY3Njcy1KRmxLOEdDMXVDMlNqQWdqcENSQjVyUDBNaDZQNjVxc1pESnAwYkVDeF9zMVVQRV93UjAxbVB2TjRXQXpnbjNUcmF5X05xRDBqbUlEVTQ0RQ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
-
-出典: [Business Insider Japan](https://news.google.com/rss/articles/CBMigwFBVV95cUxORnA3LWJvNXFJQUVrZ2NmQUYzTF9faDRmaFhldEQyc0NCNURCb0pQY3Njcy1KRmxLOEdDMXVDMlNqQWdqcENSQjVyUDBNaDZQNjVxc1pESnAwYkVDeF9zMVVQRV93UjAxbVB2TjRXQXpnbjNUcmF5X05xRDBqbUlEVTQ0RQ?oc=5)
 
 ---
 

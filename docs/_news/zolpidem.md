@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "マイスリー錠１０ｍｇ（選） に関する健康ニュース。予測適応症 2 件。"
 permalink: /news/zolpidem/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # マイスリー錠１０ｍｇ（選） 関連ニュース
@@ -35,6 +35,26 @@ last_modified_at: 2026-12-22
 </div>
 
 ## 関連ニュース（50 件）
+
+### [「睡眠障害」は放置すると危険？日中の不調を招く“中途覚醒”の原因](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTX1JydTlfVkk4UkF3WGM5YjdOWWF1ckJRczAyZUxPWmZUa2cwTWRROXhJMkVhMm5wdXhTQTF5a1ZhU2JHSVBzeDFjMk83OGJvbnlVejE1M0FDRC1nZHQw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">睡眠障害</span>
+
+<span class="news-basis">対応：「睡眠障害」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTX1JydTlfVkk4UkF3WGM5YjdOWWF1ckJRczAyZUxPWmZUa2cwTWRROXhJMkVhMm5wdXhTQTF5a1ZhU2JHSVBzeDFjMk83OGJvbnlVejE1M0FDRC1nZHQw?oc=5)
+
+---
+
+### [成人のうつ病：間違った方法で「治そう」としないでください。](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSXYyc2VNZUFwSFVnTXJ1UkpsYW1ZRTFUd3NPME5RUjA0eVJyZC02SVl2SExXV3kySlJSQXR5ZTBDR0FIcjhLZ3MyV21DdmVMdFhZOFBhS1laR3VBLWdGcTFtMU05c3FmWWowMGhfV1VTS3lQMTc0b1hwTlBreHh4UmJhUEpsTFdJZGc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">うつ病</span>
+
+<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSXYyc2VNZUFwSFVnTXJ1UkpsYW1ZRTFUd3NPME5RUjA0eVJyZC02SVl2SExXV3kySlJSQXR5ZTBDR0FIcjhLZ3MyV21DdmVMdFhZOFBhS1laR3VBLWdGcTFtMU05c3FmWWowMGhfV1VTS3lQMTc0b1hwTlBreHh4UmJhUEpsTFdJZGc?oc=5)
+
+---
 
 ### [画像9 / 53＞「統合失調症患者に起きているかもしれない世界」とは？幻覚と妄想に苦しむ〝患者の部屋〟をイベントで再現](https://news.google.com/rss/articles/CBMibkFVX3lxTE9CNmhUX1Fwdm9MQnRqTHd5dmhIX2xKc2Z3eFhlY3daNThfX2V4ZXFYZG0xTlVPOFUza3pZbEExUG1PUzZLLXp4OHJGZFl0ajRudlFCUndQcWFBQ0ZXLW5vV3lvOUgyUkF0WDNuNFpn?oc=5)
 
@@ -513,26 +533,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「不眠症」→ 既存の適応症</span>
 
 出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiigFBVV95cUxNTTR5R1VhLXNfc2E5TzFqRHFyT2lVUkd6Z1lBOUNGM2ZGVzJSaDBPcFdkZUxpYWItS2dBSzJDVjdwam56eWZXdG1fV29PSFRnc0pMbGQ0V1FsSGhPUjg4ZXdoNktIZHlaVkd4U2FnSlRpc1FPR2k4RTU5Y2RpYWZDMUVfX0JNOXRVcFHSAYoBQVVfeXFMTU00eUdVYS1zX3NhOU8xakRxck9pVVJHemdZQTlDRjNmRlcyUmgwT3BXZGVMaWFiLUtnQUsyQ1Y3cGpuenlmV3RtX1dvT0hUZ3NKTGxkNFdRbEhoT1I4OGV3aDZLSGR5WlZHeFNhZ0pUaXNRT0dpOEU1OWNkaWFmQzFFX19CTTl0VXBR?oc=5)
-
----
-
-### [「薬を使わずに「睡眠薬並み」の効果を確認…千葉大チームが開発した不眠症の「認知行動療法」の驚きのやり方」](https://news.google.com/rss/articles/CBMiVkFVX3lxTE52WW02d2JZOEtaNEZySDNQTUhNZHplem1HM1Z3TWNTdU1aRVRyaUN1SlIxWGpoZ3QwTVZvWThzUHJxaW1zSHhuU3M1NG5pdWVfQkRicVlR?oc=5)
-
-2026-12-04 <span class="news-indication-tag">不眠症</span>
-
-<span class="news-basis">対応：「不眠症」→ 既存の適応症</span>
-
-出典: [現代ビジネス](https://news.google.com/rss/articles/CBMiVkFVX3lxTE52WW02d2JZOEtaNEZySDNQTUhNZHplem1HM1Z3TWNTdU1aRVRyaUN1SlIxWGpoZ3QwTVZvWThzUHJxaW1zSHhuU3M1NG5pdWVfQkRicVlR?oc=5)
-
----
-
-### [秒単位の睡眠判定で睡眠時無呼吸・不眠症の識別性能が向上 - The Medical AI Times](https://news.google.com/rss/articles/CBMiUEFVX3lxTE84OEVydU5zdTdoZWtoVm1XdjV0bHdhdDdQS0diTnNURDBTdDNRTXFjN2xZNm14UDFUZ05ycmNvSzk0b3Iwd01SMEg5NkFjZEdv?oc=5)
-
-2026-12-04 <span class="news-indication-tag">不眠症</span>
-
-<span class="news-basis">対応：「不眠症」→ 既存の適応症</span>
-
-出典: [The Medical AI Times](https://news.google.com/rss/articles/CBMiUEFVX3lxTE84OEVydU5zdTdoZWtoVm1XdjV0bHdhdDdQS0diTnNURDBTdDNRTXFjN2xZNm14UDFUZ05ycmNvSzk0b3Iwd01SMEg5NkFjZEdv?oc=5)
 
 ---
 

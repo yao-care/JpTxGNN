@@ -44,6 +44,16 @@ last_modified_at: 2026-12-23
 
 ## 関連ニュース（50 件）
 
+### [成人のうつ病：間違った方法で「治そう」としないでください。](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSXYyc2VNZUFwSFVnTXJ1UkpsYW1ZRTFUd3NPME5RUjA0eVJyZC02SVl2SExXV3kySlJSQXR5ZTBDR0FIcjhLZ3MyV21DdmVMdFhZOFBhS1laR3VBLWdGcTFtMU05c3FmWWowMGhfV1VTS3lQMTc0b1hwTlBreHh4UmJhUEpsTFdJZGc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">うつ病</span>
+
+<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSXYyc2VNZUFwSFVnTXJ1UkpsYW1ZRTFUd3NPME5RUjA0eVJyZC02SVl2SExXV3kySlJSQXR5ZTBDR0FIcjhLZ3MyV21DdmVMdFhZOFBhS1laR3VBLWdGcTFtMU05c3FmWWowMGhfV1VTS3lQMTc0b1hwTlBreHh4UmJhUEpsTFdJZGc?oc=5)
+
+---
+
 ### [画像1 / 71＞「鍵閉めたよね？」何度確認しても不安が消えない!?強迫性障害の原因は家庭環境に？どんな障害があっても「自身を大事に」作者の思い【インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTFA5a2dhQzRrc25vOVVnR0NJRTY5cEtiWDBvREJiQ180VW5sTGpsSTE4b3VNd0xYMU91QTJQTWVfT3lVV1JtM0swcHpRWEs3ckpWak1UMEhuTjZSc1pveUgwSjhBLUR1UU01SUdoQm1B?oc=5)
 
 2026-12-21 <span class="news-indication-tag">強迫性障害</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yZTlENnhoLWNMeEFhTXFDYW5hTGhLQlpjeWRQdWtUVVMxc3pLT3JqVkVMRGZSZnI4TFB3N01WN05vcGg4c29QU1NNWFlJd21XYlVzalpFRU5OVWFmQm5N?oc=5)
-
----
-
-### [糖尿病患者は、危険な合併症によって視力を失うことがある。](https://news.google.com/rss/articles/CBMinAFBVV95cUxQNG8xbGZvcjVmdVY4U1h2MmRsTlhORmFQYXRmSy00SVBwMXZqUHM2elR6VUd6VkpoUGJPSThrWTMzX1FpTDBFOVM5VVd0Y2Z1aVVYdTNnRUtBSXNiaklMaXVOdDVyaTZNMTdUNmZvTTJtcE1pS1ZtTjNhZlFXRWNqNmhjbVV6aWJWMjlhSzkyVXpYM2V4dFIxYlFweFk?oc=5)
-
-2026-12-09 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQNG8xbGZvcjVmdVY4U1h2MmRsTlhORmFQYXRmSy00SVBwMXZqUHM2elR6VUd6VkpoUGJPSThrWTMzX1FpTDBFOVM5VVd0Y2Z1aVVYdTNnRUtBSXNiaklMaXVOdDVyaTZNMTdUNmZvTTJtcE1pS1ZtTjNhZlFXRWNqNmhjbVV6aWJWMjlhSzkyVXpYM2V4dFIxYlFweFk?oc=5)
 
 ---
 

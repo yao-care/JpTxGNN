@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "クラビット点眼液１．５％（選） に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/levofloxacin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # クラビット点眼液１．５％（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="クラビット点眼液１．５％（選） に関するニュースは？">
-<strong>クラビット点眼液１．５％（選）</strong> には現在 <strong>25 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>クラビット点眼液１．５％（選）</strong> には現在 <strong>26 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/levofloxacin/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（25 件）
+## 関連ニュース（26 件）
+
+### [幼児を対象とした肺炎球菌ワクチンの無料接種が開始されました。保護者の方は接種資格をご確認ください。](https://news.google.com/rss/articles/CBMipgFBVV95cUxNZi1nR0hUOElCRUw5V1cwMXdpc2dyUk5CcTZQY2t0eVEzN1BHT0F1aVJOYXRkMm85VmROZU56MWNybmJ0ZHg0c1VnWjVtSUZTMWxiVUZkcXhxMHhMeUVaLVVVRHdCWFJJSXJPczg4cEZ2bUZsVkMyUlA4UmNTVXNTbExlQkUzYnV6TGoyNDJ6ME50VUtkOGFLdEtYUlBrbjRnQTJ6RHFB?oc=5)
+
+2026-12-23 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxNZi1nR0hUOElCRUw5V1cwMXdpc2dyUk5CcTZQY2t0eVEzN1BHT0F1aVJOYXRkMm85VmROZU56MWNybmJ0ZHg0c1VnWjVtSUZTMWxiVUZkcXhxMHhMeUVaLVVVRHdCWFJJSXJPczg4cEZ2bUZsVkMyUlA4UmNTVXNTbExlQkUzYnV6TGoyNDJ6ME50VUtkOGFLdEtYUlBrbjRnQTJ6RHFB?oc=5)
+
+---
 
 ### [高齢者の肺炎予防 新たなワクチン接種を【もっと広がる クスリの世界】](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TbU81bG1wcm1ULUQtX2JfZ3E0N0RrOTZrbHMxMzFpOXFudjdaUTVQQUZoRndxSkNCNDcwdnhvOGM1NmJHdnhOQTRMV21UQQ?oc=5)
 

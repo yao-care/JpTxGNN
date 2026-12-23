@@ -3,9 +3,9 @@ layout: default
 title: "心筋梗塞 (myocardial infarction) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "心筋梗塞 (myocardial infarction) に関する健康ニュース。ニュース 16 件、関連医薬品 3 件。"
+description: "心筋梗塞 (myocardial infarction) に関する健康ニュース。ニュース 17 件、関連医薬品 3 件。"
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # 心筋梗塞 (myocardial infarction) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="心筋梗塞 (myocardial infarction) に関するニュースは？">
-<strong>心筋梗塞 (myocardial infarction)</strong> には現在 <strong>16 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>心筋梗塞 (myocardial infarction)</strong> には現在 <strong>17 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -32,13 +32,21 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 関連ニュース（16 件）
+## 関連ニュース（17 件）
 
 ### [「平日は22時、金曜は深夜1時に就寝」。そんな「よくある寝方」に要注意？ 心筋梗塞や脳卒中との関連が米研究で明らかに](https://news.google.com/rss/articles/CBMif0FVX3lxTE04VTZ2d2xWVVFTRFVGaUhxY2hzUkN1azVoS3ZHR3BwcV83UWpEVXhZMk5vblJRdno5NDBmeVRpaHNqbGM3LXp5d3VLSk1QVURKeTM3QnRKOXh0YkR4MDZpelozYkp5ZGR1MEtCMFcybTJaSUx2N0pTd1NtOTNwSlU?oc=5)
 
 2026-12-22
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE04VTZ2d2xWVVFTRFVGaUhxY2hzUkN1azVoS3ZHR3BwcV83UWpEVXhZMk5vblJRdno5NDBmeVRpaHNqbGM3LXp5d3VLSk1QVURKeTM3QnRKOXh0YkR4MDZpelozYkp5ZGR1MEtCMFcybTJaSUx2N0pTd1NtOTNwSlU?oc=5)
+
+---
+
+### [脳卒中や心筋梗塞の発症リスクを高める「早朝高血圧」【気候変動がもたらす寒暖差と気象病】#1](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fWVJrM0k4bmpuVzBJMzZJeEk0ZjhqTDR2TXlRTmZ1ZmZtYlpFMGc2dll5TERlN1Zrb0lvOUMzdmdreHQ5YzBIcjFuRVNJS29yNnJ1MGk0XzJGeTZLY19PR29fVk8?oc=5)
+
+2026-12-22
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fWVJrM0k4bmpuVzBJMzZJeEk0ZjhqTDR2TXlRTmZ1ZmZtYlpFMGc2dll5TERlN1Zrb0lvOUMzdmdreHQ5YzBIcjFuRVNJS29yNnJ1MGk0XzJGeTZLY19PR29fVk8?oc=5)
 
 ---
 

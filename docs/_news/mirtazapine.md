@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "リフレックス錠３０ｍｇ（選） に関する健康ニュース。予測適応症 3 件。"
 permalink: /news/mirtazapine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # リフレックス錠３０ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="リフレックス錠３０ｍｇ（選） に関するニュースは？">
-<strong>リフレックス錠３０ｍｇ（選）</strong> には現在 <strong>10 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
+<strong>リフレックス錠３０ｍｇ（選）</strong> には現在 <strong>11 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/mirtazapine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（10 件）
+## 関連ニュース（11 件）
+
+### [成人のうつ病：間違った方法で「治そう」としないでください。](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSXYyc2VNZUFwSFVnTXJ1UkpsYW1ZRTFUd3NPME5RUjA0eVJyZC02SVl2SExXV3kySlJSQXR5ZTBDR0FIcjhLZ3MyV21DdmVMdFhZOFBhS1laR3VBLWdGcTFtMU05c3FmWWowMGhfV1VTS3lQMTc0b1hwTlBreHh4UmJhUEpsTFdJZGc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">うつ病</span>
+
+<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSXYyc2VNZUFwSFVnTXJ1UkpsYW1ZRTFUd3NPME5RUjA0eVJyZC02SVl2SExXV3kySlJSQXR5ZTBDR0FIcjhLZ3MyV21DdmVMdFhZOFBhS1laR3VBLWdGcTFtMU05c3FmWWowMGhfV1VTS3lQMTc0b1hwTlBreHh4UmJhUEpsTFdJZGc?oc=5)
+
+---
 
 ### [日本で承認されている用量で、どの抗うつ薬が効果的で安全か？](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iMTZrcmNRUW5jYk5GaG8xVkNwMldBZXg2OEtROVNmR2c5QWN3QXF5eElPcXBNclZYY3hFR09GWWowak1MeGpfX2dqN19Wd01PS0VidlN5b21hdGRiQWc?oc=5)
 

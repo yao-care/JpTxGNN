@@ -43,6 +43,16 @@ last_modified_at: 2026-12-23
 
 ## 関連ニュース（50 件）
 
+### [ネクター、重症円形脱毛症対象のレズペガルデスロイキン第3相試験を開始 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTE9LbUdlT1gtdUdfV0pGemYxbjlYZlRHaE5XY2dUT3ZCUjdJNHF3TG1rcm5pd0RjUjVMRUN2elNWSHR0TGhnR05ZT1c2TXVNQmhjXzlKUjk4TXh0dnQySWFtRUllbF9UcGE1ODNrQWFuS3o?oc=5)
+
+2026-12-22 <span class="news-indication-tag">円形脱毛症</span>
+
+<span class="news-basis">対応：「円形脱毛症」→ 予測適応症「円形脱毛症 (alopecia areata)」（L5）</span>
+
+出典: [Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTE9LbUdlT1gtdUdfV0pGemYxbjlYZlRHaE5XY2dUT3ZCUjdJNHF3TG1rcm5pd0RjUjVMRUN2elNWSHR0TGhnR05ZT1c2TXVNQmhjXzlKUjk4TXh0dnQySWFtRUllbF9UcGE1ODNrQWFuS3o?oc=5)
+
+---
+
 ### [ドロンズ石本、過酷な大陸縦断旅を達成も…“猿岩石の二番煎じ”に苦悩「本当に大っ嫌いでした」 円形脱毛症も告白](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9IQm02UzNaYWcwSUtJWlhjU0RHS3h2MFFOejc4UDA0ODZEMnN4WG9QRXV0MDJjSGZsbzNRZm9RSlI5UHlkT25UZ1RZRVlYZEFkc1E?oc=5)
 
 2026-12-20 <span class="news-indication-tag">円形脱毛症</span>
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">対応：「関節炎」→ 既存の適応症</span>
 
 出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxNXzA1MFNwdzF6MkZsekh6U2c2NkwxSVloNHEteEFuYnlxSG83VkdGbzhuS3ZFanNObEdrZUdIN2pMN09KZTAzUEFjMV9xM2V0aUZrN2JtVFZ6cWo0REFza0cyV2wwVmxBLVpMd2cwQlZQTDlOS0Qxa3RLeDBwcGMtall3Z3RkRFZNWHM5VTlESzFpWUNqVkE?oc=5)
-
----
-
-### [経口JAK阻害剤「ジセレカ(R)錠100 mg、同錠200 mg」の関節リウマチに係る適応の 承認条件（全例調査）解除について](https://news.google.com/rss/articles/CBMiX0FVX3lxTE93REFjNlI2MVNqUExtNzc0S1dKdUlyZ3lseS1SYWJpZXRxaGVrM3hBQmxraF9BVjJYUjdMZ1pva25MQV92UG1OYlVjNDZFYWNObWFGYXE0U0tmaTNEME9v?oc=5)
-
-2026-12-03 <span class="news-indication-tag">関節リウマチ</span>
-
-<span class="news-basis">対応：「関節リウマチ」→ 既存の適応症</span>
-
-出典: [千葉テレビ放送](https://news.google.com/rss/articles/CBMiX0FVX3lxTE93REFjNlI2MVNqUExtNzc0S1dKdUlyZ3lseS1SYWJpZXRxaGVrM3hBQmxraF9BVjJYUjdMZ1pva25MQV92UG1OYlVjNDZFYWNObWFGYXE0U0tmaTNEME9v?oc=5) · [共同通信PRワイヤー](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CaFB3aFdkMjR2dHhtaEtaR25abWN5SW5hNnVEYlpxSzdIOGI5SU0tRS1oN1U1MTFHbExJTG4wcGlrQ0RTTUI1Z1NXUDBzSjlhUHJtYjFfNGJLcjg?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXU3pReTZfUlczMGFScXFiNVJscl9HdUJUQ25nWHFDX0tIWjN4QVExRHZuQ01ITDhoQ21UMHFOUE9xR0RKM1dobXVKZkJGcWEyZVRwVnVvSFYxRHFpdW9FeEdR?oc=5)
 
 ---
 

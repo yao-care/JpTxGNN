@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "インフルエンザ (influenza) に関する健康ニュース。ニュース 50 件、関連医薬品 1 件。"
 permalink: /news/influenza/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # インフルエンザ (influenza) 関連ニュース
@@ -31,6 +31,30 @@ last_modified_at: 2026-12-22
 </div>
 
 ## 関連ニュース（50 件）
+
+### [【インフルエンザ／山形】患者数843人（前週比-153人） 置賜・最上・村山は警報レベル｜ニュース](https://news.google.com/rss/articles/CBMic0FVX3lxTFBqWmwzRWg2Z3VFOGNka3lWRC1xMmJiM0dMQkZkZVRBMXpQUzlwWjN2WDVYRS1uZHhDNUg4ZS1XUThRTS1sU2xDTVpUdmM4SjNpMmtYUEV2STg4eGJMcUZ4Y0llVHR0WWlGRU5sTVh4VUl5WEE?oc=5)
+
+2026-12-23
+
+出典: [さくらんぼテレビ](https://news.google.com/rss/articles/CBMic0FVX3lxTFBqWmwzRWg2Z3VFOGNka3lWRC1xMmJiM0dMQkZkZVRBMXpQUzlwWjN2WDVYRS1uZHhDNUg4ZS1XUThRTS1sU2xDTVpUdmM4SjNpMmtYUEV2STg4eGJMcUZ4Y0llVHR0WWlGRU5sTVh4VUl5WEE?oc=5)
+
+---
+
+### [「喉は痛いのに熱が出ない」場合でも「インフルエンザ」に感染している可能性はあるの？](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1sMGo5ZlJ4OUJndVdKUkpDS2t2M29pN0RDUzVQaEpCTEY5OUpWZnQxVWpXc3lEZzdWZTJDVURObVJpME8zUGhWSzZYUXA?oc=5)
+
+2026-12-23
+
+出典: [メディカルドック](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1sMGo5ZlJ4OUJndVdKUkpDS2t2M29pN0RDUzVQaEpCTEY5OUpWZnQxVWpXc3lEZzdWZTJDVURObVJpME8zUGhWSzZYUXA?oc=5)
+
+---
+
+### [保健省は、年末年始の期間における季節性インフルエンザの予防と抑制に向けた取り組みの強化を要請する。](https://news.google.com/rss/articles/CBMijgFBVV95cUxOYktzSTc4d01YZnh1VEFYYU9RX2xOLU5ZYmk5Y3EtZGU5b280aUN4SXV4V1dnbG1nRWp5cTRadkhndzhOV211a01wZWk5Nzg3cl8yeTg0c2xEcm0yWUJabENHVkgtWUdDdnVEdWw2dkxhX1owTF9yZEFtNjRpalIzdUtqSURIemktcWRPRkVn?oc=5)
+
+2026-12-23
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxOYktzSTc4d01YZnh1VEFYYU9RX2xOLU5ZYmk5Y3EtZGU5b280aUN4SXV4V1dnbG1nRWp5cTRadkhndzhOV211a01wZWk5Nzg3cl8yeTg0c2xEcm0yWUJabENHVkgtWUdDdnVEdWw2dkxhX1owTF9yZEFtNjRpalIzdUtqSURIemktcWRPRkVn?oc=5)
+
+---
 
 ### [インフルエンザ発熱時の解熱鎮痛薬、成分選びを知っていますか？](https://news.google.com/rss/articles/CBMickFVX3lxTE1YZk1tUTEwQmtfaW1qVUNlOVVmc2hpR0RaTVRXWndUZ05qU0dCQkpyR1BOcHNqblhIS0FiTDV0Um1ZX3dScFJmbmNtNHhDMzcyS2ZrLVVMaVZYODA3NEtrcl9KaWVzQldZOTA1WkVDX0tyQQ?oc=5)
 
@@ -405,30 +429,6 @@ last_modified_at: 2026-12-22
 2026-12-10
 
 出典: [locipo.jp](https://news.google.com/rss/articles/CBMib0FVX3lxTE96LUhPc1gtYkpQc0w1cXl0UGFyVXhSNkhMQ0hOLXJzcjJIUVhMN3p2MXpOYll6YmlTNDdnRkZWcUNXSDliQmFpZVY1LUZKYXdudUxTY1E2NGNGSk5MZFZiNnZfYWlPWDRrSkVQemI1UQ?oc=5)
-
----
-
-### [インフルエンザ「年齢問わず患者増加」今からワクチンを打っても効果はある？医師に聞くこれからの予防方法 - TBS NEWS DIG](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTcHVjRGstakczUjY0Q3RVNmk1YWFQSU84QWExQkZyYW5kWWdER2ZVeEVVOXdIZHRuWG8xeVRhWmU2LVRpOWFyT1dvNG4yVEZOaE5aRkctOHJOQQ?oc=5)
-
-2026-12-10
-
-出典: [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTcHVjRGstakczUjY0Q3RVNmk1YWFQSU84QWExQkZyYW5kWWdER2ZVeEVVOXdIZHRuWG8xeVRhWmU2LVRpOWFyT1dvNG4yVEZOaE5aRkctOHJOQQ?oc=5)
-
----
-
-### [大人旅を楽しむには、日頃の健康管理が大事｜風邪、インフルエンザ、50代以降は帯状疱疹にも気をつけて](https://news.google.com/rss/articles/CBMiQEFVX3lxTE80OTdxUDlnODdzbEdBSnRaS21JQnE4bFhuMmc2V1RsZ3d3bWJCVnJqaE5WRjE3N0RUOHRIdm1WSmk?oc=5)
-
-2026-12-10
-
-出典: [サライ.jp](https://news.google.com/rss/articles/CBMiQEFVX3lxTE80OTdxUDlnODdzbEdBSnRaS21JQnE4bFhuMmc2V1RsZ3d3bWJCVnJqaE5WRjE3N0RUOHRIdm1WSmk?oc=5)
-
----
-
-### [わずか2日間でA型インフルエンザに感染、女性は重度の呼吸不全、心不全](https://news.google.com/rss/articles/CBMiogFBVV95cUxPSU9lMlhVdGZPdGg5c3dHY3ZjZkgwYTc4SGlZSExOSDhBTXFwY0FnZVctTG45ZHJXSi1LLVRkRnRrZ0cwdU5jN25mSVp0QzBDd1JWUWlkTVMwRmtXc2E3ZDBCNkFCVEl4LTJvNjI4anAxNFB5WlhESmZNQTJrTzBGZW9GOENPVGxrMlphUjJ4eWNNRnphTEUtZW15S052TTExblE?oc=5)
-
-2026-12-10
-
-出典: [Laodong.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxPSU9lMlhVdGZPdGg5c3dHY3ZjZkgwYTc4SGlZSExOSDhBTXFwY0FnZVctTG45ZHJXSi1LLVRkRnRrZ0cwdU5jN25mSVp0QzBDd1JWUWlkTVMwRmtXc2E3ZDBCNkFCVEl4LTJvNjI4anAxNFB5WlhESmZNQTJrTzBGZW9GOENPVGxrMlphUjJ4eWNNRnphTEUtZW15S052TTExblE?oc=5)
 
 ---
 

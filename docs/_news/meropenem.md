@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Meropenem に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/meropenem/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Meropenem 関連ニュース
@@ -41,6 +41,16 @@ last_modified_at: 2026-12-22
 
 ## 関連ニュース（50 件）
 
+### [幼児を対象とした肺炎球菌ワクチンの無料接種が開始されました。保護者の方は接種資格をご確認ください。](https://news.google.com/rss/articles/CBMipgFBVV95cUxNZi1nR0hUOElCRUw5V1cwMXdpc2dyUk5CcTZQY2t0eVEzN1BHT0F1aVJOYXRkMm85VmROZU56MWNybmJ0ZHg0c1VnWjVtSUZTMWxiVUZkcXhxMHhMeUVaLVVVRHdCWFJJSXJPczg4cEZ2bUZsVkMyUlA4UmNTVXNTbExlQkUzYnV6TGoyNDJ6ME50VUtkOGFLdEtYUlBrbjRnQTJ6RHFB?oc=5)
+
+2026-12-23 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxNZi1nR0hUOElCRUw5V1cwMXdpc2dyUk5CcTZQY2t0eVEzN1BHT0F1aVJOYXRkMm85VmROZU56MWNybmJ0ZHg0c1VnWjVtSUZTMWxiVUZkcXhxMHhMeUVaLVVVRHdCWFJJSXJPczg4cEZ2bUZsVkMyUlA4UmNTVXNTbExlQkUzYnV6TGoyNDJ6ME50VUtkOGFLdEtYUlBrbjRnQTJ6RHFB?oc=5)
+
+---
+
 ### [高齢者の肺炎予防 新たなワクチン接種を【もっと広がる クスリの世界】](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TbU81bG1wcm1ULUQtX2JfZ3E0N0RrOTZrbHMxMzFpOXFudjdaUTVQQUZoRndxSkNCNDcwdnhvOGM1NmJHdnhOQTRMV21UQQ?oc=5)
 
 2026-12-21 <span class="news-indication-tag">肺炎</span>
@@ -68,6 +78,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「敗血症」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxNUUF1ZGY2R1c3YkdyTzMxbDJjQ1JIYlVGb0x5dElsUERZQ2tUQXV4ZXlrUGpIV2FJbGtsUXIwcVFiZHJLb08zTDFGa1lWUmV0X25QQ2hJbUd6M0NPMVJNTnh5aDdhV3U2c2stSkM1OTVFRXRJNWZVN09YUlNkZzN2dklIYmRScWlXZFE?oc=5)
+
+---
+
+### [持続性の発熱、糞線虫敗血症による呼吸不全、および多臓器不全。](https://news.google.com/rss/articles/CBMinAFBVV95cUxPOEx2ZDV0d09tZkxsWWU2RTVaM19OaDJDR3hRcV9lcUh4MzRhSWY2dGFZdU5zWUZ5LUoxTnJzcTNBSlQyS0hlOUF3RXpiMlNSOXNzNDJjVzBySFR6aXNuNE54aC16NXBPUDlvVmpDWkxoOG04UFRZT0dSQ29ZT2FfSGVhWFpDOEtTYnpnS2hjYXg5aEhIbVg4SXBWNVE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">敗血症</span> <span class="news-indication-tag">呼吸不全</span>
+
+<span class="news-basis">対応：「敗血症」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPOEx2ZDV0d09tZkxsWWU2RTVaM19OaDJDR3hRcV9lcUh4MzRhSWY2dGFZdU5zWUZ5LUoxTnJzcTNBSlQyS0hlOUF3RXpiMlNSOXNzNDJjVzBySFR6aXNuNE54aC16NXBPUDlvVmpDWkxoOG04UFRZT0dSQ29ZT2FfSGVhWFpDOEtTYnpnS2hjYXg5aEhIbVg4SXBWNVE?oc=5)
 
 ---
 
@@ -518,26 +538,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
 
 出典: [読売新聞](https://news.google.com/rss/articles/CBMibkFVX3lxTFBjSVFNMUx3TFhNY2JJMlFFZXQ0eUoyNU1XZTV6bFgzY2dRMm1qMG43ZFN0X25UOU93SlRWWHdNenIxeWN3ZnB0WFk3N0J3SFNCWGpSOWd0RXdpMnJtVFoxdV9MdXpmQWlTNS1OQ1hn?oc=5)
-
----
-
-### [Highmark、ペンシルベニア州の対象患者にSetPointの関節リウマチ治療システムを適用](https://news.google.com/rss/articles/CBMioAFBVV95cUxQMzJFaWw4VXVVZnpzNDN4enQydHRnUkdSUjlkaUdaUkJsc0tGUHRSTGpRZnhuSkxwR3lnMlY2aEEzalA0UFktVUdtYXIzc2NFaXdwMF9UZmJYYkYyNHRDLV9RdnBGMGxHZ1pJV1dHbU5rWnZFMHRlWDlCSkhwUVNiWGFWbUlrcHNhaE5oamtMTkpPOXpqdlJDTzVtRnZGbXpw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">関節リウマチ</span>
-
-<span class="news-basis">対応：「関節リウマチ」→ 既存の適応症</span>
-
-出典: [Securities.io](https://news.google.com/rss/articles/CBMioAFBVV95cUxQMzJFaWw4VXVVZnpzNDN4enQydHRnUkdSUjlkaUdaUkJsc0tGUHRSTGpRZnhuSkxwR3lnMlY2aEEzalA0UFktVUdtYXIzc2NFaXdwMF9UZmJYYkYyNHRDLV9RdnBGMGxHZ1pJV1dHbU5rWnZFMHRlWDlCSkhwUVNiWGFWbUlrcHNhaE5oamtMTkpPOXpqdlJDTzVtRnZGbXpw?oc=5)
-
----
-
-### [家事や仕事がつらいママに関節リウマチの可能性](https://news.google.com/rss/articles/CBMicEFVX3lxTE5FX0ZqSlRlc3RGM1RDNDZ2UGU3Z1Z5YzIwd1B0eVFhcDByd2YtMVpVRmZmNFlfTm8zb2dsOU5uLWRlTWFCVnlaeC05WlhETlNldFZvMEo5a253T1NHRXppUG9uYVlma0RSSFpTVUw2RWk?oc=5)
-
-2026-12-02 <span class="news-indication-tag">関節リウマチ</span>
-
-<span class="news-basis">対応：「関節リウマチ」→ 既存の適応症</span>
-
-出典: [日本経済新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE5FX0ZqSlRlc3RGM1RDNDZ2UGU3Z1Z5YzIwd1B0eVFhcDByd2YtMVpVRmZmNFlfTm8zb2dsOU5uLWRlTWFCVnlaeC05WlhETlNldFZvMEo5a253T1NHRXppUG9uYVlma0RSSFpTVUw2RWk?oc=5)
 
 ---
 

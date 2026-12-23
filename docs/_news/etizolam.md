@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Etizolam に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/etizolam/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Etizolam 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Etizolam に関するニュースは？">
-<strong>Etizolam</strong> には現在 <strong>31 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>Etizolam</strong> には現在 <strong>32 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/etizolam/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（31 件）
+## 関連ニュース（32 件）
+
+### [「睡眠障害」は放置すると危険？日中の不調を招く“中途覚醒”の原因](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTX1JydTlfVkk4UkF3WGM5YjdOWWF1ckJRczAyZUxPWmZUa2cwTWRROXhJMkVhMm5wdXhTQTF5a1ZhU2JHSVBzeDFjMk83OGJvbnlVejE1M0FDRC1nZHQw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">睡眠障害</span>
+
+<span class="news-basis">対応：「睡眠障害」→ 予測適応症「不眠症 (insomnia (disease))」（L4）</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTX1JydTlfVkk4UkF3WGM5YjdOWWF1ckJRczAyZUxPWmZUa2cwTWRROXhJMkVhMm5wdXhTQTF5a1ZhU2JHSVBzeDFjMk83OGJvbnlVejE1M0FDRC1nZHQw?oc=5)
+
+---
 
 ### [「不眠症」の薬レンボレキサント、レビュー投稿者の約7割が副作用を報告　“服用者の7割”ではない理由を医師が解説(メディカルドック)](https://news.yahoo.co.jp/articles/931ef6aaecd30e09274240fa74b01a375ae5ab76?source=rss)
 

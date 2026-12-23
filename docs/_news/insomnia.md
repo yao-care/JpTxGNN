@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "不眠症 (insomnia) 関連ニュース"
+title: "睡眠障害 (insomnia) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "不眠症 (insomnia) に関する健康ニュース。ニュース 31 件、関連医薬品 10 件。"
+description: "睡眠障害 (insomnia) に関する健康ニュース。ニュース 32 件、関連医薬品 10 件。"
 permalink: /news/insomnia/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
-# 不眠症 (insomnia) 関連ニュース
+# 睡眠障害 (insomnia) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="不眠症 (insomnia) に関するニュースは？">
-<strong>不眠症 (insomnia)</strong> には現在 <strong>31 件</strong>の関連ニュースと 10 件の関連医薬品があります。
+<p class="key-answer" data-question="睡眠障害 (insomnia) に関するニュースは？">
+<strong>睡眠障害 (insomnia)</strong> には現在 <strong>32 件</strong>の関連ニュースと 10 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「不眠症」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「睡眠障害」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -46,7 +46,15 @@ last_modified_at: 2026-12-21
 </ul>
 </div>
 
-## 関連ニュース（31 件）
+## 関連ニュース（32 件）
+
+### [「睡眠障害」は放置すると危険？日中の不調を招く“中途覚醒”の原因](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTX1JydTlfVkk4UkF3WGM5YjdOWWF1ckJRczAyZUxPWmZUa2cwTWRROXhJMkVhMm5wdXhTQTF5a1ZhU2JHSVBzeDFjMk83OGJvbnlVejE1M0FDRC1nZHQw?oc=5)
+
+2026-12-23
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTX1JydTlfVkk4UkF3WGM5YjdOWWF1ckJRczAyZUxPWmZUa2cwTWRROXhJMkVhMm5wdXhTQTF5a1ZhU2JHSVBzeDFjMk83OGJvbnlVejE1M0FDRC1nZHQw?oc=5)
+
+---
 
 ### [「不眠症」の薬レンボレキサント、レビュー投稿者の約7割が副作用を報告　“服用者の7割”ではない理由を医師が解説(メディカルドック)](https://news.yahoo.co.jp/articles/931ef6aaecd30e09274240fa74b01a375ae5ab76?source=rss)
 

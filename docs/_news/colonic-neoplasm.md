@@ -33,19 +33,19 @@ last_modified_at: 2026-12-23
 
 ## 関連ニュース（50 件）
 
+### [5位は肝臓がん､2位は大腸がん…現役医師が解説｢日本人の命を奪うがん｣ワースト5で唯一増え続けている部位](https://news.google.com/rss/articles/CBMiggFBVV95cUxQTzkyd2NsRDNBMVhzby1DNFdhdFJiaWFWT1RwUUhpU2prQ3hNZzBzWWFqVUp2Rmk0aVk4cVZuNE9INXE4TzZtWURKYWpwZTNZdEItS2Z5eXpyM0NPZGlIdm0wVjZXVmNyOUNsZXg2dVBScEJXbng2YTJIVklfOFFRZDFB?oc=5)
+
+2026-12-23
+
+出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiggFBVV95cUxQTzkyd2NsRDNBMVhzby1DNFdhdFJiaWFWT1RwUUhpU2prQ3hNZzBzWWFqVUp2Rmk0aVk4cVZuNE9INXE4TzZtWURKYWpwZTNZdEItS2Z5eXpyM0NPZGlIdm0wVjZXVmNyOUNsZXg2dVBScEJXbng2YTJIVklfOFFRZDFB?oc=5)
+
+---
+
 ### [立川志らく、脳梗塞と大腸がん療養の立川談四楼にエール “政治思想”真逆も「互いに尊重し合っている」](https://news.google.com/rss/articles/CBMi7wJBVV95cUxPcGpVbXQ5NkwySTU3ZW16dHpKTUlxUWhBNDVOUlRQSzhCT05CRk1aYV9Mem9qQUZHWk54YTNRTmQ2MFlhSFJUMXIzLXpRTWJjeThwZ09vamUwbzBIdldYcHdLSzNGTlZnVnQ1OXg1TDN6UFlGSHNCZXhsT0JDVE1iQUZ4Z0t5MDFsX3BGVk5GaGpYMDNLbTVhSzl3X0cxaFNXTmgyY29DRGpkOG1nRnRuQkRRVGFUV0hMUFlhR3k2VGRwQ1JleWl3RldBT0hDM3BHVVg4eE9JX2hiaUFJdnRUS0x5ZjUwRGxZWlFHMl81WjQ0SlYwNjl2YXNjaW1ybWJydy1SOUNkbVRIVVpqc0hWeHZCdmJCOGZxTFJ0blp4Mk9iUTE2b0ppb1J5S1JCdzh0ZFVLM0xRSmJtZ0FteWhQaTVfMWhaVFpOZ2d4VDFrTG1FZk1LSjBPMllWbUhIekZhNEw5ZjU3M0I4UWNCQmVr?oc=5)
 
 2026-12-22
 
 出典: [山陽新聞](https://news.google.com/rss/articles/CBMi7wJBVV95cUxPcGpVbXQ5NkwySTU3ZW16dHpKTUlxUWhBNDVOUlRQSzhCT05CRk1aYV9Mem9qQUZHWk54YTNRTmQ2MFlhSFJUMXIzLXpRTWJjeThwZ09vamUwbzBIdldYcHdLSzNGTlZnVnQ1OXg1TDN6UFlGSHNCZXhsT0JDVE1iQUZ4Z0t5MDFsX3BGVk5GaGpYMDNLbTVhSzl3X0cxaFNXTmgyY29DRGpkOG1nRnRuQkRRVGFUV0hMUFlhR3k2VGRwQ1JleWl3RldBT0hDM3BHVVg4eE9JX2hiaUFJdnRUS0x5ZjUwRGxZWlFHMl81WjQ0SlYwNjl2YXNjaW1ybWJydy1SOUNkbVRIVVpqc0hWeHZCdmJCOGZxTFJ0blp4Mk9iUTE2b0ppb1J5S1JCdzh0ZFVLM0xRSmJtZ0FteWhQaTVfMWhaVFpOZ2d4VDFrTG1FZk1LSjBPMllWbUhIekZhNEw5ZjU3M0I4UWNCQmVr?oc=5)
-
----
-
-### [【もう一度読みたい】直腸がんは「人工肛門」が必要に？ “肉の食べ過ぎ＆便秘”に潜む誤解と本当のリスク【専門医解説】](https://news.google.com/rss/articles/CBMiSkFVX3lxTE8zYnQ2V1Q2ZlRma0N4NkxncUh6TnRYcDN6TlpUdVowb2lFUTNfMHFSS0t0dHJhNjA4dkgzSEFNNjdwc1J6Z0tRMnFn?oc=5)
-
-2026-12-22
-
-出典: [オトナンサー](https://news.google.com/rss/articles/CBMiSkFVX3lxTE8zYnQ2V1Q2ZlRma0N4NkxncUh6TnRYcDN6TlpUdVowb2lFUTNfMHFSS0t0dHJhNjA4dkgzSEFNNjdwc1J6Z0tRMnFn?oc=5)
 
 ---
 
@@ -57,11 +57,19 @@ last_modified_at: 2026-12-23
 
 ---
 
+### [【もう一度読みたい】直腸がんは「人工肛門」が必要に？ “肉の食べ過ぎ＆便秘”に潜む誤解と本当のリスク【専門医解説】](https://news.google.com/rss/articles/CBMiSkFVX3lxTE8zYnQ2V1Q2ZlRma0N4NkxncUh6TnRYcDN6TlpUdVowb2lFUTNfMHFSS0t0dHJhNjA4dkgzSEFNNjdwc1J6Z0tRMnFn?oc=5)
+
+2026-12-22
+
+出典: [オトナンサー](https://news.google.com/rss/articles/CBMiSkFVX3lxTE8zYnQ2V1Q2ZlRma0N4NkxncUh6TnRYcDN6TlpUdVowb2lFUTNfMHFSS0t0dHJhNjA4dkgzSEFNNjdwc1J6Z0tRMnFn?oc=5)
+
+---
+
 ### [その「息切れ」「便秘」の原因、大腸がんかも？ 見逃せない『4つのサイン』と、命を守る“40歳からの検査”(メディカルドック)](https://news.yahoo.co.jp/articles/5542fd5fb08ff67cb21c4956e3ab34c509480911?source=rss)
 
 2026-12-22
 
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/5542fd5fb08ff67cb21c4956e3ab34c509480911?source=rss) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWVcyNWFPbzhvc0g1eHFtX3lUMkJERElXMWoyM1dMSnByYkZZWWlhNnAzcUIyWDJOZ0VJZFA4OFpzbUJhTXAxVmFxc3ViY2VwazFxXzJ2RXJZalc3S0hqY0NOVmZuNlI4ajBUaGhYN0huclNmRzdPX1NMb1EwWk1FTzRWc0FoLThqR1V3MzZR?oc=5)
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/5542fd5fb08ff67cb21c4956e3ab34c509480911?source=rss)
 
 ---
 
@@ -422,14 +430,6 @@ last_modified_at: 2026-12-23
 2026-12-09
 
 出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NMzZDY1Jwa3RjQmZoalpMTEVSdnhUbTlXVEhqLXFWeUxFTGtQVjBaOUFYak4wNVRCTXY5MllpeWVhMERZVWtueTBSNnJ2MzRGRmVXUmJjLUdVSHFLby13?oc=5)
-
----
-
-### [RAS/BRAF野生型HER2陰性pMMR/MSSの転移性大腸がんにおける初回治療の薬剤選択基準、原発巣部位よりも分子学的選択が有用な可能性](https://news.google.com/rss/articles/CBMiSEFVX3lxTE50Q1R1R1did3RMLWgzLS1zVlQzYkxpdEJUbVRBbmM4NjRKVUFUdTZ3ZVFXMDVzQVZCUU5RWlBtVTRsekNyUy1ldA?oc=5)
-
-2026-12-09
-
-出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiSEFVX3lxTE50Q1R1R1did3RMLWgzLS1zVlQzYkxpdEJUbVRBbmM4NjRKVUFUdTZ3ZVFXMDVzQVZCUU5RWlBtVTRsekNyUy1ldA?oc=5)
 
 ---
 

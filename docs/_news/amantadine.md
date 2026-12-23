@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Amantadine に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/amantadine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Amantadine 関連ニュース
@@ -37,6 +37,36 @@ last_modified_at: 2026-12-22
 </div>
 
 ## 関連ニュース（50 件）
+
+### [【インフルエンザ／山形】患者数843人（前週比-153人） 置賜・最上・村山は警報レベル｜ニュース](https://news.google.com/rss/articles/CBMic0FVX3lxTFBqWmwzRWg2Z3VFOGNka3lWRC1xMmJiM0dMQkZkZVRBMXpQUzlwWjN2WDVYRS1uZHhDNUg4ZS1XUThRTS1sU2xDTVpUdmM4SjNpMmtYUEV2STg4eGJMcUZ4Y0llVHR0WWlGRU5sTVh4VUl5WEE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [さくらんぼテレビ](https://news.google.com/rss/articles/CBMic0FVX3lxTFBqWmwzRWg2Z3VFOGNka3lWRC1xMmJiM0dMQkZkZVRBMXpQUzlwWjN2WDVYRS1uZHhDNUg4ZS1XUThRTS1sU2xDTVpUdmM4SjNpMmtYUEV2STg4eGJMcUZ4Y0llVHR0WWlGRU5sTVh4VUl5WEE?oc=5)
+
+---
+
+### [「喉は痛いのに熱が出ない」場合でも「インフルエンザ」に感染している可能性はあるの？](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1sMGo5ZlJ4OUJndVdKUkpDS2t2M29pN0RDUzVQaEpCTEY5OUpWZnQxVWpXc3lEZzdWZTJDVURObVJpME8zUGhWSzZYUXA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [メディカルドック](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1sMGo5ZlJ4OUJndVdKUkpDS2t2M29pN0RDUzVQaEpCTEY5OUpWZnQxVWpXc3lEZzdWZTJDVURObVJpME8zUGhWSzZYUXA?oc=5)
+
+---
+
+### [保健省は、年末年始の期間における季節性インフルエンザの予防と抑制に向けた取り組みの強化を要請する。](https://news.google.com/rss/articles/CBMijgFBVV95cUxOYktzSTc4d01YZnh1VEFYYU9RX2xOLU5ZYmk5Y3EtZGU5b280aUN4SXV4V1dnbG1nRWp5cTRadkhndzhOV211a01wZWk5Nzg3cl8yeTg0c2xEcm0yWUJabENHVkgtWUdDdnVEdWw2dkxhX1owTF9yZEFtNjRpalIzdUtqSURIemktcWRPRkVn?oc=5)
+
+2026-12-23 <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxOYktzSTc4d01YZnh1VEFYYU9RX2xOLU5ZYmk5Y3EtZGU5b280aUN4SXV4V1dnbG1nRWp5cTRadkhndzhOV211a01wZWk5Nzg3cl8yeTg0c2xEcm0yWUJabENHVkgtWUdDdnVEdWw2dkxhX1owTF9yZEFtNjRpalIzdUtqSURIemktcWRPRkVn?oc=5)
+
+---
 
 ### [インフルエンザ発熱時の解熱鎮痛薬、成分選びを知っていますか？](https://news.google.com/rss/articles/CBMickFVX3lxTE1YZk1tUTEwQmtfaW1qVUNlOVVmc2hpR0RaTVRXWndUZ05qU0dCQkpyR1BOcHNqblhIS0FiTDV0Um1ZX3dScFJmbmNtNHhDMzcyS2ZrLVVMaVZYODA3NEtrcl9KaWVzQldZOTA1WkVDX0tyQQ?oc=5)
 
@@ -505,36 +535,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
 
 出典: [日刊スポーツ](https://news.google.com/rss/articles/CBMid0FVX3lxTE53VjRCSDRZeTdKRVJsQUNxY2Vsd2pVQUlrdUV5Z0E2ZEtSelplVDFpbVZsaW5rXzd6NUZCMUJkU0c0WEdwRHZZYmpCU1ExSTZlTUxPakhpdDhHRjYzc0RUbzd4R1UyRGxrenlnVExNclhqeDY4V3Vn0gF_QVVfeXFMTURVQ292QlNxS0NCUkRlV3lkeTIwRzRRQ25OOUh6MXlXVmNMWFN5eE9TOGUzN2VrOUYwX2ViSTVtdzVXUGY0bVZLaDQwVzFLeVl6V1plYkRyQnhwUVlvLURYMzJFckRURlpWc245bE5SbXZIZ2dhOUhtbEtmTjZNcw?oc=5)
-
----
-
-### [脳膜における毒性タンパク質の発見は、パーキンソン病治療への新たな道を開く。](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMFB2NHViU1UzUHp5ZGF0ekkwY0o3VkZZY21xMUlUSWgxcnlYNU5OUmNGUXNwVUZhOHJBLV9IR2V3Mkk2ekh3bkszTmRNaFZRZlRPOElSbFpwODNxT3gtcHNucVNFYjRuUnFVY01YU3d4NEhDb0NtekFRNHlXTHZ5ZnRfOENHeVpqSFQzZHNwcFNrclVsVlRjS0Nn?oc=5)
-
-2026-12-11 <span class="news-indication-tag">パーキンソン病</span>
-
-<span class="news-basis">対応：「パーキンソン病」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMFB2NHViU1UzUHp5ZGF0ekkwY0o3VkZZY21xMUlUSWgxcnlYNU5OUmNGUXNwVUZhOHJBLV9IR2V3Mkk2ekh3bkszTmRNaFZRZlRPOElSbFpwODNxT3gtcHNucVNFYjRuUnFVY01YU3d4NEhDb0NtekFRNHlXTHZ5ZnRfOENHeVpqSFQzZHNwcFNrclVsVlRjS0Nn?oc=5)
-
----
-
-### [冬場に免疫力を高めるには、どのような食事が効果的ですか？](https://news.google.com/rss/articles/CBMigwFBVV95cUxOWHpDeEgxNEdPVS05eUNUUUdYMTV4M1hmdnd3ZXJybl9ZYTVBeEFLMVVZdmhmc0k1dXlwdEVWWXNZbmNjVFRPLXBrZkpJVldiSEM1azF6MVdvRHh1QmJ2MEdVU1lDLXVLdjlUcll5X3h3WFhMWGRzdkxyU1pBMjRybTVmaw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxOWHpDeEgxNEdPVS05eUNUUUdYMTV4M1hmdnd3ZXJybl9ZYTVBeEFLMVVZdmhmc0k1dXlwdEVWWXNZbmNjVFRPLXBrZkpJVldiSEM1azF6MVdvRHh1QmJ2MEdVU1lDLXVLdjlUcll5X3h3WFhMWGRzdkxyU1pBMjRybTVmaw?oc=5)
-
----
-
-### [MGRXの歯磨き粉、実験室試験でインフルエンザウイルスを90%減少 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTFBHVlRGX201Vk1SSGFxaWxTT19CVEF2eXRGRWdaYW1XSzVHVVNEUGxCQ0M2MzhQcmpKOFVtbTc5UWZkZHpxNmctcXo5N3hTUW10RmtTZEdPQ1E2ZHM1UE1nZ2N1Vlk1amlzQ01OOXpVeXk?oc=5)
-
-2026-12-10 <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTFBHVlRGX201Vk1SSGFxaWxTT19CVEF2eXRGRWdaYW1XSzVHVVNEUGxCQ0M2MzhQcmpKOFVtbTc5UWZkZHpxNmctcXo5N3hTUW10RmtTZEdPQ1E2ZHM1UE1nZ2N1Vlk1amlzQ01OOXpVeXk?oc=5)
 
 ---
 

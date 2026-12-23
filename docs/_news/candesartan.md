@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Candesartan に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/candesartan/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Candesartan 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Candesartan に関するニュースは？">
-<strong>Candesartan</strong> には現在 <strong>27 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>Candesartan</strong> には現在 <strong>28 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/candesartan/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（27 件）
+## 関連ニュース（28 件）
+
+### [脳卒中や心筋梗塞の発症リスクを高める「早朝高血圧」【気候変動がもたらす寒暖差と気象病】#1](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fWVJrM0k4bmpuVzBJMzZJeEk0ZjhqTDR2TXlRTmZ1ZmZtYlpFMGc2dll5TERlN1Zrb0lvOUMzdmdreHQ5YzBIcjFuRVNJS29yNnJ1MGk0XzJGeTZLY19PR29fVk8?oc=5)
+
+2026-12-22 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">心筋梗塞</span>
+
+<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fWVJrM0k4bmpuVzBJMzZJeEk0ZjhqTDR2TXlRTmZ1ZmZtYlpFMGc2dll5TERlN1Zrb0lvOUMzdmdreHQ5YzBIcjFuRVNJS29yNnJ1MGk0XzJGeTZLY19PR29fVk8?oc=5)
+
+---
 
 ### [PLAGUES・深沼元昭、脱毛症公表後の経過を報告「焦らず回復を待ちます」 血液検査を受けるも原因は不明](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Uc05MQVNaTmJ5UWtVTzNVbERKa3R6OUxfdm40MUgxVWVKcHZfSU5fQ2dDemQzZVZrZVBBN2VVQlYycW96VmN2ZHhYRy1KbjhqVjFNUW5SUV9GcEluVXdYTU1Ndlg?oc=5)
 
@@ -99,7 +109,7 @@ last_modified_at: 2026-12-22
 
 <span class="news-basis">対応：「脱毛症」→ 予測適応症「脱毛症 (alopecia)」（L5）</span>
 
-出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9sdFUzRHkyQmVLZWhacDdDZFpqdXlSNWRscWpsbkN3dFVzTHlqTVFIZ0xqYzdHeXdreGhMWEJPTURkZDJoX2tqOFBYQ0g5SGdSaFBoQkplZ05BTmtHaFBiR280UjZPam96RWZSVEFB?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPdjJCeThmRUpkQXJFSG5pZ0xnWlVyNjVaXzAzd2JOOFlIaUZuUlpuakNOaHpfUUNQOEdJRXByX3hRdDFMdFlfT3hrbmlKZTdQN2htd3RMV056RUVheFdzQTdZWjMxVGkxZUtFbVU4ZnRHOEtqbzljdTRiTjJlaU5GeGtlLVdfT0JfVE01TE93?oc=5)
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9sdFUzRHkyQmVLZWhacDdDZFpqdXlSNWRscWpsbkN3dFVzTHlqTVFIZ0xqYzdHeXdreGhMWEJPTURkZDJoX2tqOFBYQ0g5SGdSaFBoQkplZ05BTmtHaFBiR280UjZPam96RWZSVEFB?oc=5) · [Hint-Pot | ヒントポット](https://news.google.com/rss/articles/CBMiS0FVX3lxTE80cWFaeWUxR083UURHdjVlZlgtQjVfRzRhOUY0dl9kUkdxZUNEeF9oRGxIZmFLSmNmRFI2Q0IxVHZ5emhjbkdqcDBZRQ?oc=5)
 
 ---
 
