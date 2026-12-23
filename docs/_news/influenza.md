@@ -56,6 +56,14 @@ last_modified_at: 2026-12-23
 
 ---
 
+### [インフルエンザ発熱時の解熱鎮痛薬、成分選びを知っていますか？](https://news.google.com/rss/articles/CBMie0FVX3lxTFBhR3NYTzcwb2czbVJEdzFSQ1o3a3plQ2l5M1kxajFlTUNSazBBVkZzaEVMek9QaGtlQktYTmVDdmU0MHlBN1VUdkRVYy1ibjFLelEyc0pzWWxNS09BYXRnbHNkQV9GTU5jbjhoMGxYenUwZEpqSUh2dWhINA?oc=5)
+
+2026-12-22
+
+出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMie0FVX3lxTFBhR3NYTzcwb2czbVJEdzFSQ1o3a3plQ2l5M1kxajFlTUNSazBBVkZzaEVMek9QaGtlQktYTmVDdmU0MHlBN1VUdkRVYy1ibjFLelEyc0pzWWxNS09BYXRnbHNkQV9GTU5jbjhoMGxYenUwZEpqSUh2dWhINA?oc=5)
+
+---
+
 ### [インフルエンザ発熱時の解熱鎮痛薬、成分選びを知っていますか？](https://news.google.com/rss/articles/CBMickFVX3lxTE1YZk1tUTEwQmtfaW1qVUNlOVVmc2hpR0RaTVRXWndUZ05qU0dCQkpyR1BOcHNqblhIS0FiTDV0Um1ZX3dScFJmbmNtNHhDMzcyS2ZrLVVMaVZYODA3NEtrcl9KaWVzQldZOTA1WkVDX0tyQQ?oc=5)
 
 2026-12-22
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-23
 2026-12-10
 
 出典: [Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTFBHVlRGX201Vk1SSGFxaWxTT19CVEF2eXRGRWdaYW1XSzVHVVNEUGxCQ0M2MzhQcmpKOFVtbTc5UWZkZHpxNmctcXo5N3hTUW10RmtTZEdPQ1E2ZHM1UE1nZ2N1Vlk1amlzQ01OOXpVeXk?oc=5)
-
----
-
-### [【岐阜県インフルエンザ週報】今シーズン初の報告数20人超え 飛騨・西濃・可茂で「警報レベル」 恵那は報告数3倍以上に急増＜11月30日～12月6日の感染症情報](https://news.google.com/rss/articles/CBMib0FVX3lxTE96LUhPc1gtYkpQc0w1cXl0UGFyVXhSNkhMQ0hOLXJzcjJIUVhMN3p2MXpOYll6YmlTNDdnRkZWcUNXSDliQmFpZVY1LUZKYXdudUxTY1E2NGNGSk5MZFZiNnZfYWlPWDRrSkVQemI1UQ?oc=5)
-
-2026-12-10
-
-出典: [locipo.jp](https://news.google.com/rss/articles/CBMib0FVX3lxTE96LUhPc1gtYkpQc0w1cXl0UGFyVXhSNkhMQ0hOLXJzcjJIUVhMN3p2MXpOYll6YmlTNDdnRkZWcUNXSDliQmFpZVY1LUZKYXdudUxTY1E2NGNGSk5MZFZiNnZfYWlPWDRrSkVQemI1UQ?oc=5)
 
 ---
 

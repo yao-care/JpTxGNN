@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Clomipramine に関するニュースは？">
-<strong>Clomipramine</strong> には現在 <strong>24 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
+<strong>Clomipramine</strong> には現在 <strong>25 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/clomipramine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（24 件）
+## 関連ニュース（25 件）
 
 ### [画像1 / 71＞「鍵閉めたよね？」何度確認しても不安が消えない!?強迫性障害の原因は家庭環境に？どんな障害があっても「自身を大事に」作者の思い【インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTFA5a2dhQzRrc25vOVVnR0NJRTY5cEtiWDBvREJiQ180VW5sTGpsSTE4b3VNd0xYMU91QTJQTWVfT3lVV1JtM0swcHpRWEs3ckpWak1UMEhuTjZSc1pveUgwSjhBLUR1UU01SUdoQm1B?oc=5)
 
@@ -69,6 +69,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">対応：「強迫性障害」→ 既存の適応症</span>
 
 出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBtU3ZOaGpwWEtSRlhiQllyOHlkdmpCR3JYb09UTm5oaWdJQWMwdjFTWnFVaTZSX19Bc1NrcmJUaW12b0JzeFpNaVRLVWcwU3hDWDBHYWIydjk2czBqV3FGMUVzN0VUVHQtci1Jb3B3?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5HSUp1VE9iRTl3NW14bThuUUxNX1NqNlZMOE9LUHlpcDFMOE1OdEVkUHFCS2R3LUMtUVptZzZ1eEU2WlFrc3BjeDE2cEM1M1A2TFFpOFphMnE4WEJIVGlLU3BrSFFNN0ZCd2xOa1BR?oc=5)
+
+---
+
+### [注意欠如多動症（ADHD） - 23. 小児の健康上の問題 - MSDマニュアル家庭版 - MSD Manuals](https://news.google.com/rss/articles/CBMimgNBVV95cUxQcW5EYXhRd1ZRMkpSMlNiSFJZWUZLUlZETUlyeTVIUlNuV2F5bkphU2FzaVphazlUVjBOckhlZEFibEJxQzdteVJ2MHphZ3d6WDhHdzZFc0pEdkpIQTh4NDlPXzZTTFhrNTRCZTZYbERYUDAxeUJBSVc4ZXN4LU1EQnl2Tk9xREFQeW5mUjlCN0R1N2xPZ0FjeHhtWmZOZnVhQ19NQ3hmRFJDMG9CWEZ3dDVyTTZFU2t2VFZlY2s0b25Hd0JaNUx5TnI2YUxUN0Z2blkzX3MzSTNIZ0ZhVU1WV0pIV1JrSHhyeDhRaHNXUmpxOWZoMElkSjRPdi1ldHliaFZIVHg5VlRXWlF6OXY5VTROcGk2UjlpdjV3RVB3TFBkRjVxbnBCMktiZUNCa2wzNGUxcGVjdjVPRWFKQVBBNkxJNXNUYS02UlRKaDNvRmVHZXZ4R0prRUxvNXNuanRJMXVwZ1lYY3hfbkVOSVc0aWtoMVVFTm5LcmMzckhadkktQ09EcW03UUVZTnlwVU42MVdacVRiQmNwUQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">注意欠如多動症</span>
+
+<span class="news-basis">対応：「注意欠如多動症」→ 予測適応症「注意欠如・多動症 (attention deficit-hyperactivity disorder)」（L5）</span>
+
+出典: [MSD Manuals](https://news.google.com/rss/articles/CBMimgNBVV95cUxQcW5EYXhRd1ZRMkpSMlNiSFJZWUZLUlZETUlyeTVIUlNuV2F5bkphU2FzaVphazlUVjBOckhlZEFibEJxQzdteVJ2MHphZ3d6WDhHdzZFc0pEdkpIQTh4NDlPXzZTTFhrNTRCZTZYbERYUDAxeUJBSVc4ZXN4LU1EQnl2Tk9xREFQeW5mUjlCN0R1N2xPZ0FjeHhtWmZOZnVhQ19NQ3hmRFJDMG9CWEZ3dDVyTTZFU2t2VFZlY2s0b25Hd0JaNUx5TnI2YUxUN0Z2blkzX3MzSTNIZ0ZhVU1WV0pIV1JrSHhyeDhRaHNXUmpxOWZoMElkSjRPdi1ldHliaFZIVHg5VlRXWlF6OXY5VTROcGk2UjlpdjV3RVB3TFBkRjVxbnBCMktiZUNCa2wzNGUxcGVjdjVPRWFKQVBBNkxJNXNUYS02UlRKaDNvRmVHZXZ4R0prRUxvNXNuanRJMXVwZ1lYY3hfbkVOSVc0aWtoMVVFTm5LcmMzckhadkktQ09EcW03UUVZTnlwVU42MVdacVRiQmNwUQ?oc=5)
 
 ---
 

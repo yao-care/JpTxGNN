@@ -41,6 +41,16 @@ last_modified_at: 2026-12-23
 
 ## 関連ニュース（50 件）
 
+### [【もう一度読みたい】朝食で太りにくいのは「白米」or「食パン」？ 実はカロリーが逆転する“意外な事実”と太らない食べ方【糖尿病専門医に聞く】](https://news.google.com/rss/articles/CBMiSkFVX3lxTE44Y2V0Zy15d3JaS2FkX2VVS1pGY1hfd1kzeHM5QTc4TkdhVVFOWU5PR29WRUFTbktLdXRLcGFNSS00M2MyWjhuRk5n?oc=5)
+
+2026-12-23 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [オトナンサー](https://news.google.com/rss/articles/CBMiSkFVX3lxTE44Y2V0Zy15d3JaS2FkX2VVS1pGY1hfd1kzeHM5QTc4TkdhVVFOWU5PR29WRUFTbktLdXRLcGFNSS00M2MyWjhuRk5n?oc=5)
+
+---
+
 ### [脳卒中や心筋梗塞の発症リスクを高める「早朝高血圧」【気候変動がもたらす寒暖差と気象病】#1](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fWVJrM0k4bmpuVzBJMzZJeEk0ZjhqTDR2TXlRTmZ1ZmZtYlpFMGc2dll5TERlN1Zrb0lvOUMzdmdreHQ5YzBIcjFuRVNJS29yNnJ1MGk0XzJGeTZLY19PR29fVk8?oc=5)
 
 2026-12-22 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">心筋梗塞</span>
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNcE5IS2FkbEtTOVVubGppWTBWd0N6UHRvZG9PMTVydGRoZE5XNjlETWMtd3FsRnZ6VjhVQ0xyMHNrT1F3aEtGLWtrSlFDV1Ruazlrb2ZyNHRIdnpMd0NhTzQ1emZXZU1mQXBmUW10ejJTZUNWSTJPXzBrcHZlOG1IcUdvbk1aZXR3eS1OUXlodVZ4Vzd5dVo1SmJDbUhLYjdDVlZSN3l2OTVBXzNwdnc?oc=5)
-
----
-
-### [健康ニュース速報（12月4日）：糖尿病の負担は増大しており、早期予防が極めて重要です。](https://news.google.com/rss/articles/CBMirAFBVV95cUxQMDd3VXd2SkNYV1MxaFN4SVhQcmVqUE5Hd2tMY0lMU1M5UEZDcmF1Q21XVUpNTm9XSXpTaGhpZTVHenprczktU0pCeGZDRm5NT3NwRjVVbnJqUEtTQ1JTU3BmUDZvZ3JqTi0yOHFmWTlBd0VYZkZLYkdtSmxUQzd4bzlfamhTR0lxcDhXbXJJT2xxNHlSUlVQNTR6a3dJSHBKTnlaSmdMWm1reXZH?oc=5)
-
-2026-12-04 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxQMDd3VXd2SkNYV1MxaFN4SVhQcmVqUE5Hd2tMY0lMU1M5UEZDcmF1Q21XVUpNTm9XSXpTaGhpZTVHenprczktU0pCeGZDRm5NT3NwRjVVbnJqUEtTQ1JTU3BmUDZvZ3JqTi0yOHFmWTlBd0VYZkZLYkdtSmxUQzd4bzlfamhTR0lxcDhXbXJJT2xxNHlSUlVQNTR6a3dJSHBKTnlaSmdMWm1reXZH?oc=5)
 
 ---
 

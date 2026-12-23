@@ -68,6 +68,16 @@ last_modified_at: 2026-12-23
 
 ---
 
+### [インフルエンザ発熱時の解熱鎮痛薬、成分選びを知っていますか？](https://news.google.com/rss/articles/CBMie0FVX3lxTFBhR3NYTzcwb2czbVJEdzFSQ1o3a3plQ2l5M1kxajFlTUNSazBBVkZzaEVMek9QaGtlQktYTmVDdmU0MHlBN1VUdkRVYy1ibjFLelEyc0pzWWxNS09BYXRnbHNkQV9GTU5jbjhoMGxYenUwZEpqSUh2dWhINA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMie0FVX3lxTFBhR3NYTzcwb2czbVJEdzFSQ1o3a3plQ2l5M1kxajFlTUNSazBBVkZzaEVMek9QaGtlQktYTmVDdmU0MHlBN1VUdkRVYy1ibjFLelEyc0pzWWxNS09BYXRnbHNkQV9GTU5jbjhoMGxYenUwZEpqSUh2dWhINA?oc=5)
+
+---
+
 ### [インフルエンザ発熱時の解熱鎮痛薬、成分選びを知っていますか？](https://news.google.com/rss/articles/CBMickFVX3lxTE1YZk1tUTEwQmtfaW1qVUNlOVVmc2hpR0RaTVRXWndUZ05qU0dCQkpyR1BOcHNqblhIS0FiTDV0Um1ZX3dScFJmbmNtNHhDMzcyS2ZrLVVMaVZYODA3NEtrcl9KaWVzQldZOTA1WkVDX0tyQQ?oc=5)
 
 2026-12-22 <span class="news-indication-tag">インフルエンザ</span>
@@ -525,16 +535,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE43QlphaWJWUk9vX3J2LXRfbnlDekR5cFF4clg5cllzUUpwRG1sbU9YV21YNW5SUWZFSldhREtGdmRQMkF5bWwyVkpPT21hdjhyUmQzeC13Wmg5M1BBdkE?oc=5)
-
----
-
-### [「白血病」闘病中のネイボール、今年２度インフルエンザ罹患し「落ちた免疫力を実感」告白](https://news.google.com/rss/articles/CBMid0FVX3lxTE53VjRCSDRZeTdKRVJsQUNxY2Vsd2pVQUlrdUV5Z0E2ZEtSelplVDFpbVZsaW5rXzd6NUZCMUJkU0c0WEdwRHZZYmpCU1ExSTZlTUxPakhpdDhHRjYzc0RUbzd4R1UyRGxrenlnVExNclhqeDY4V3Vn0gF_QVVfeXFMTURVQ292QlNxS0NCUkRlV3lkeTIwRzRRQ25OOUh6MXlXVmNMWFN5eE9TOGUzN2VrOUYwX2ViSTVtdzVXUGY0bVZLaDQwVzFLeVl6V1plYkRyQnhwUVlvLURYMzJFckRURlpWc245bE5SbXZIZ2dhOUhtbEtmTjZNcw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [日刊スポーツ](https://news.google.com/rss/articles/CBMid0FVX3lxTE53VjRCSDRZeTdKRVJsQUNxY2Vsd2pVQUlrdUV5Z0E2ZEtSelplVDFpbVZsaW5rXzd6NUZCMUJkU0c0WEdwRHZZYmpCU1ExSTZlTUxPakhpdDhHRjYzc0RUbzd4R1UyRGxrenlnVExNclhqeDY4V3Vn0gF_QVVfeXFMTURVQ292QlNxS0NCUkRlV3lkeTIwRzRRQ25OOUh6MXlXVmNMWFN5eE9TOGUzN2VrOUYwX2ViSTVtdzVXUGY0bVZLaDQwVzFLeVl6V1plYkRyQnhwUVlvLURYMzJFckRURlpWc245bE5SbXZIZ2dhOUhtbEtmTjZNcw?oc=5)
 
 ---
 

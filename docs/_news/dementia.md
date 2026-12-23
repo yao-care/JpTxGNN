@@ -160,6 +160,14 @@ last_modified_at: 2026-12-23
 
 ---
 
+### [「若年性アルツハイマー」は“65歳未満”で発症する？初期症状と日常生活の変化 (2026年12月17日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFAySHpnbGZsTzA1ZkV0T0wycXJYZzBaeUJzWU1aTXFzeThIRkRiX3ZKQUtFUFlVNElCTmJ4aGZuWXBqaFlLY1Fxd1dSRlBOSGhaZ1pvTVhEZGRRaXRCVlE?oc=5)
+
+2026-12-17
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFAySHpnbGZsTzA1ZkV0T0wycXJYZzBaeUJzWU1aTXFzeThIRkRiX3ZKQUtFUFlVNElCTmJ4aGZuWXBqaFlLY1Fxd1dSRlBOSGhaZ1pvTVhEZGRRaXRCVlE?oc=5)
+
+---
+
 ### [［日本イーライリリー］アルツハイマー病は発症前から脳に変化あり。専門医が語る「脳の健康」 のヒント](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zdmY3Wk03cG1RWXY3cUV4N1E3MmRjQkNOQXJvdWhIR012Q1Q3RjEzR1NRbm1OVFRhbFBqamg5X0NuSHZUdEhsVnhrZi1iWlIxZVE?oc=5)
 
 2026-12-16
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-23
 2026-12-06
 
 出典: [NHKニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4UXBmSENsSUg0QWMwSmpoc0VPWEhIbVhvbXU0LWhDYnppUTR0N000Y3YwZnFFdWJ6UHMtR3NDcDdLS1VMRXNCdHIwQWc1VzBKTVJlcEMwN3RzaHh0bWJR?oc=5)
-
----
-
-### [倒れた認知症の父を約94時間放置…息子に懲役2年6カ月＝韓国（KOREA WAVE）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9uYWxFQUtGMURFdENZemJlY2dScFdVN2ZDc0lHS3BqLVFLX09mLW5iVHdvcGhHQkt3OXIxd0NYdmdtdWppMWpReENGMU9fWE1fQm9EdXU5dFAtVHdDQk9nYTl6WG1YUzdyejNGWTA0TmMtb2NhMXFqbU9XRDBxSE0?oc=5)
-
-2026-12-06
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9uYWxFQUtGMURFdENZemJlY2dScFdVN2ZDc0lHS3BqLVFLX09mLW5iVHdvcGhHQkt3OXIxd0NYdmdtdWppMWpReENGMU9fWE1fQm9EdXU5dFAtVHdDQk9nYTl6WG1YUzdyejNGWTA0TmMtb2NhMXFqbU9XRDBxSE0?oc=5)
 
 ---
 

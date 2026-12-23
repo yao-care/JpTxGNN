@@ -44,6 +44,16 @@ last_modified_at: 2026-12-23
 
 ## 関連ニュース（50 件）
 
+### [【もう一度読みたい】朝食で太りにくいのは「白米」or「食パン」？ 実はカロリーが逆転する“意外な事実”と太らない食べ方【糖尿病専門医に聞く】](https://news.google.com/rss/articles/CBMiSkFVX3lxTE44Y2V0Zy15d3JaS2FkX2VVS1pGY1hfd1kzeHM5QTc4TkdhVVFOWU5PR29WRUFTbktLdXRLcGFNSS00M2MyWjhuRk5n?oc=5)
+
+2026-12-23 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [オトナンサー](https://news.google.com/rss/articles/CBMiSkFVX3lxTE44Y2V0Zy15d3JaS2FkX2VVS1pGY1hfd1kzeHM5QTc4TkdhVVFOWU5PR29WRUFTbktLdXRLcGFNSS00M2MyWjhuRk5n?oc=5)
+
+---
+
 ### [成人のうつ病：間違った方法で「治そう」としないでください。](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSXYyc2VNZUFwSFVnTXJ1UkpsYW1ZRTFUd3NPME5RUjA0eVJyZC02SVl2SExXV3kySlJSQXR5ZTBDR0FIcjhLZ3MyV21DdmVMdFhZOFBhS1laR3VBLWdGcTFtMU05c3FmWWowMGhfV1VTS3lQMTc0b1hwTlBreHh4UmJhUEpsTFdJZGc?oc=5)
 
 2026-12-23 <span class="news-indication-tag">うつ病</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [日本経済新聞](https://news.google.com/rss/articles/CBMimgFBVV95cUxOYjRveXIzd1dJRTJtcUtDU1ptZGhGYkg0b0Rhb3FiRi1PT19xXzJ6V1FQUlhvc085RVNkUDVIYV9VRF9DRUg0Z3psOGJpeDVSeW5IWDZKQnBlZEN3cVFFa1hpNTNMU2Nmd2p5Ri0zTDNCV0pzWkdoLXFvLXNaOWxuZHFsZ0lVSlBuZnR4SnpuSFlDX0ljQ0ZXR013?oc=5)
-
----
-
-### [「狭心症」の初期症状は胸痛だけ？女性や糖尿病のある人が見逃しやすい“サイン”とは](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yZTlENnhoLWNMeEFhTXFDYW5hTGhLQlpjeWRQdWtUVVMxc3pLT3JqVkVMRGZSZnI4TFB3N01WN05vcGg4c29QU1NNWFlJd21XYlVzalpFRU5OVWFmQm5N?oc=5)
-
-2026-12-10 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">狭心症</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yZTlENnhoLWNMeEFhTXFDYW5hTGhLQlpjeWRQdWtUVVMxc3pLT3JqVkVMRGZSZnI4TFB3N01WN05vcGg4c29QU1NNWFlJd21XYlVzalpFRU5OVWFmQm5N?oc=5)
 
 ---
 

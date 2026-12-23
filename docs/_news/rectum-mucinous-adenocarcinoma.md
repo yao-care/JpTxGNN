@@ -3,7 +3,7 @@ layout: default
 title: "直腸がん (rectum mucinous adenocarcinoma) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "直腸がん (rectum mucinous adenocarcinoma) に関する健康ニュース。ニュース 1 件、関連医薬品 2 件。"
+description: "直腸がん (rectum mucinous adenocarcinoma) に関する健康ニュース。ニュース 2 件、関連医薬品 2 件。"
 permalink: /news/rectum-mucinous-adenocarcinoma/
 last_modified_at: 2026-12-23
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="直腸がん (rectum mucinous adenocarcinoma) に関するニュースは？">
-<strong>直腸がん (rectum mucinous adenocarcinoma)</strong> には現在 <strong>1 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>直腸がん (rectum mucinous adenocarcinoma)</strong> には現在 <strong>2 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-23
 </ul>
 </div>
 
-## 関連ニュース（1 件）
+## 関連ニュース（2 件）
+
+### [専門家が若年層における大腸がんの危険性を警告：消化器系の問題と間違えやすい3つの兆候。](https://news.google.com/rss/articles/CBMivAFBVV95cUxNRXh0UVR4UGc2djJPeGlKdDJLakIwTjhXOUFGVDhZbXhYcUN0UG1lM1RiSzZZZWpOSERwSWlsYU1Ib0ZBZFFieWthdXdYQTZ0Qm1iZ1BqR2xFV2ZrNS1YaFlWRDR0UzdNSFhaYTBNRWVrTlhROHluR2MtTGZtRWF5ZFYzWWNTVFdoa2Y1TTAzMnNweHA4d2U1cktCVnBGaHo3bUp0MWMycndMUzY3b1JaYk9vYTg0d0tzM05Obw?oc=5)
+
+2026-12-23
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMivAFBVV95cUxNRXh0UVR4UGc2djJPeGlKdDJLakIwTjhXOUFGVDhZbXhYcUN0UG1lM1RiSzZZZWpOSERwSWlsYU1Ib0ZBZFFieWthdXdYQTZ0Qm1iZ1BqR2xFV2ZrNS1YaFlWRDR0UzdNSFhaYTBNRWVrTlhROHluR2MtTGZtRWF5ZFYzWWNTVFdoa2Y1TTAzMnNweHA4d2U1cktCVnBGaHo3bUp0MWMycndMUzY3b1JaYk9vYTg0d0tzM05Obw?oc=5)
+
+---
 
 ### [【もう一度読みたい】「鮮血だから痔」は誤り？ 「直腸がん」を見落としがちな“便のサイン”とは【消化器病専門医が解説】](https://news.google.com/rss/articles/CBMiSkFVX3lxTE41c0RDam5XU29CeUlMc2NuZndwZHlFd01yaDM5ZERnZENCZ1c4X1hBeklFd01VcE9VZmRwQ0FYNkJ6TjJIRGZtZ3h3?oc=5)
 

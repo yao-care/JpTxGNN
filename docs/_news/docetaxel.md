@@ -61,6 +61,16 @@ last_modified_at: 2026-12-23
 
 ---
 
+### [発見が難しい「卵巣がん」、がんになる前に血液で見つけられる可能性か 前がん病変のある人を検出した新研究に注目](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOExJQWJUS1lxT25iT2V4N2hDZkJuTkRlOE9ncnFidjczN0tGTnAxd0J3LTZxSEExM255RWpLWEZIWThmM1NkdmtmU3BXWWxaT2daNWNQaEFKbXJjZmZrdkRRT2tkaERwaWwzRnQ4VENPX243MHpua2tuZThVeFBOYmx2alFiaEJy?oc=5)
+
+2026-12-23 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">卵巣がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）；「卵巣がん」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOExJQWJUS1lxT25iT2V4N2hDZkJuTkRlOE9ncnFidjczN0tGTnAxd0J3LTZxSEExM255RWpLWEZIWThmM1NkdmtmU3BXWWxaT2daNWNQaEFKbXJjZmZrdkRRT2tkaERwaWwzRnQ4VENPX243MHpua2tuZThVeFBOYmx2alFiaEJy?oc=5)
+
+---
+
 ### [発見が難しい「卵巣がん」、がんになる前に血液で見つけられる可能性か 前がん病変のある人を検出した新研究に注目](https://news.google.com/rss/articles/CBMif0FVX3lxTE5XMEV0X2lXaWt4Zkx0RkphUDZQSWNSdVhrelBrQnM4MFVkRkhDVm4wVC1VYVM2bEUwb1A1R25fNjk2Q2kwa2RRSFpCNG1HYUotNlNpeXB3aC1TVlVndG84NENhZ1A2VW9lbl9FWWp2Z29YMS1yU0V6UGhtaWgwZUU?oc=5)
 
 2026-12-23 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">卵巣がん</span>
@@ -68,6 +78,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）；「卵巣がん」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5XMEV0X2lXaWt4Zkx0RkphUDZQSWNSdVhrelBrQnM4MFVkRkhDVm4wVC1VYVM2bEUwb1A1R25fNjk2Q2kwa2RRSFpCNG1HYUotNlNpeXB3aC1TVlVndG84NENhZ1A2VW9lbl9FWWp2Z29YMS1yU0V6UGhtaWgwZUU?oc=5)
+
+---
+
+### [広島・松井一実市長、来春の市長選に不出馬の意向 頭部腫瘍の治療中 [広島県]](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4QldnbmR1OWw3R285dVhoNF9xOE1vUGVBZXQ1QlpySTRtSFFVZ2h1UWFvX2FWRjc3WDFjQWFfUThkU2lmUk1fMlpwN1dCVkpQVDh3b2ZIV2ZKSHM3TlJrWDJtZ1Q2MTA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">腫瘍</span>
+
+<span class="news-basis">対応：「腫瘍」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
+
+出典: [朝日新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4QldnbmR1OWw3R285dVhoNF9xOE1vUGVBZXQ1QlpySTRtSFFVZ2h1UWFvX2FWRjc3WDFjQWFfUThkU2lmUk1fMlpwN1dCVkpQVDh3b2ZIV2ZKSHM3TlJrWDJtZ1Q2MTA?oc=5)
 
 ---
 
@@ -108,6 +128,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
 
 出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiggFBVV95cUxQTzkyd2NsRDNBMVhzby1DNFdhdFJiaWFWT1RwUUhpU2prQ3hNZzBzWWFqVUp2Rmk0aVk4cVZuNE9INXE4TzZtWURKYWpwZTNZdEItS2Z5eXpyM0NPZGlIdm0wVjZXVmNyOUNsZXg2dVBScEJXbng2YTJIVklfOFFRZDFB?oc=5)
+
+---
+
+### [5位は肝臓がん､2位は大腸がん…現役医師が解説｢日本人の命を奪うがん｣ワースト5で唯一増え続けている部位](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JcW45TnZHWWJUYmhsbXB1b2VyU29QV3R5a1pISGlsejV3cml5Nk40OUdUWVF1Z19PVXBJSm1WOURES09ia2xuOWhPYl9SWDNfUXdYeWJ6dkxodC15bGozakNtNXh6VWtmd0VRYzVnSVF1a3NPVF96STdia1R5RHc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肝臓がん</span> <span class="news-indication-tag">大腸がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JcW45TnZHWWJUYmhsbXB1b2VyU29QV3R5a1pISGlsejV3cml5Nk40OUdUWVF1Z19PVXBJSm1WOURES09ia2xuOWhPYl9SWDNfUXdYeWJ6dkxodC15bGozakNtNXh6VWtmd0VRYzVnSVF1a3NPVF96STdia1R5RHc?oc=5) · [ニコニコニュース](https://news.google.com/rss/articles/CBMidkFVX3lxTE9KQXZOdllPVFNVS21MX1VTc09WamNrRzVIbXptOGIyd2hWblpibnRPTEp1VERhNVRTbno5a0NudVJ4SHZvQnZuaEViUDd3OU16RkZtVDFHNWJ6UUxMU0Y1a3hYY1VLRkZTZVhtaTFXSDNGY3E4SHc?oc=5)
 
 ---
 
@@ -228,6 +258,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
 
 出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE5kM0RPZ1lYVW80MmpQdHdwNnBzeU9rX2xnaS1HeWZkZzlDV0lVbU5EYzZ2RURUM0RSUVVWb0ttbTJ4bEVXaGpyemxndTdVdGNBMlhPeXUwRVhSUTFDbHFFT2ljZ3FDVENDTmgwb3FUQ2pQSnhl?oc=5)
+
+---
+
+### [警告：片耳の持続的な耳鳴りや難聴は、神経腫瘍の兆候である可能性があります。](https://news.google.com/rss/articles/CBMiogFBVV95cUxQWDdadmFUUGpiUE4xWm0xdkRxQ1BCOFBISHMzSV9FZkVLZjYwY1c0Nmxia1FCdzduSEw5eDR2UWRoNWdBNDVONG5wUnBLLUxTVEdqSzA1YnB3T19adTJwUFB4Wmt5bFg0dDBnVXdkX05icEY0cHpNa25Yd0padHZxV2dXUUNBSmx1ZHp4QmZyVVloQXBzemZPdnVEUHhYWWZPbWc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">腫瘍</span>
+
+<span class="news-basis">対応：「腫瘍」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxQWDdadmFUUGpiUE4xWm0xdkRxQ1BCOFBISHMzSV9FZkVLZjYwY1c0Nmxia1FCdzduSEw5eDR2UWRoNWdBNDVONG5wUnBLLUxTVEdqSzA1YnB3T19adTJwUFB4Wmt5bFg0dDBnVXdkX05icEY0cHpNa25Yd0padHZxV2dXUUNBSmx1ZHp4QmZyVVloQXBzemZPdnVEUHhYWWZPbWc?oc=5)
 
 ---
 
@@ -498,46 +538,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">対応：「癌」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
 
 出典: [The Medical AI Times](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sTjhpVDFqLVdXeW5tOVBYcDdjbnF4N0FiRGJoRjh1a3FHLXZ0dVN0aE1RVkIweWxTaGtpd3hiVHMwM3VpNnBKY2JyV3BhRmFG?oc=5)
-
----
-
-### [体重が増加したと思い込んだ23歳の少女が巨大な卵巣腫瘍を発見](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdVBPQ2NUaHhlZHNFS1NlV2d1S3g1ZlgtY0I4VG5wVVVnVjI3RFZ3ZmpjN0EzUHZJclp4MENNc3JubUQxaFQ0VlY0OVR1Yy0yZzBvZmFHLTFuWEJYcEE2aFE2aGg5cnlZTEluSDFqWVgxa21EbDdRX053YlNPM1NlandKLVAwdXhpV1FkWW1mbjl5ZzJOM2VhbDZHSXZWdGY0NUhSQ3BUYXU?oc=5)
-
-2026-12-21 <span class="news-indication-tag">腫瘍</span>
-
-<span class="news-basis">対応：「腫瘍」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [Laodong.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdVBPQ2NUaHhlZHNFS1NlV2d1S3g1ZlgtY0I4VG5wVVVnVjI3RFZ3ZmpjN0EzUHZJclp4MENNc3JubUQxaFQ0VlY0OVR1Yy0yZzBvZmFHLTFuWEJYcEE2aFE2aGg5cnlZTEluSDFqWVgxa21EbDdRX053YlNPM1NlandKLVAwdXhpV1FkWW1mbjl5ZzJOM2VhbDZHSXZWdGY0NUhSQ3BUYXU?oc=5)
-
----
-
-### [さくら🌸乳癌サバイバー🔰 (@sakura8ycy) on X](https://news.google.com/rss/articles/CBMiO0FVX3lxTE5tWmpxdTFlSTliWEp6Z2o2VlFGMmEwSC1sSEtlSVlqQjRzeGpDV3JSbktxVldER2N1emM0?oc=5)
-
-2026-12-21 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
-
-出典: [Howl.link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE5tWmpxdTFlSTliWEp6Z2o2VlFGMmEwSC1sSEtlSVlqQjRzeGpDV3JSbktxVldER2N1emM0?oc=5)
-
----
-
-### [若い頃の「肥満」が将来のがんリスクと関連…600万人超を対象とした大規模研究で判明](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9sMkdHblNoZHVRMGszV1ZtOE5oVlhtSk5GVl9ZLXhzN2h1eGhZcjYxdW54dnVHWGkzSmhla2YyVXNTWG96Z2k2TXVWeEhvZVk?oc=5)
-
-2026-12-21 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [TRILL](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9sMkdHblNoZHVRMGszV1ZtOE5oVlhtSk5GVl9ZLXhzN2h1eGhZcjYxdW54dnVHWGkzSmhla2YyVXNTWG96Z2k2TXVWeEhvZVk?oc=5)
-
----
-
-### [ドイツ研究チーム、PET画像で「ゾンビ細胞」を初めて識別…膵臓がん患者で確認 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE9uQk5wVERtVC1MU0lUXzl1UGU5R0NNdzlDQ0UyRlp0SXRJajMwWG5rWlRDbzF0S3dXMFkwOWtOQ0w3dUxWTXkxZTNYS2RGWFJVQ0NJQVlITXZhaUcyZnVWcVAtZXhfS21IRkR5YjB6YnB1SDhC?oc=5)
-
-2026-12-21 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE9uQk5wVERtVC1MU0lUXzl1UGU5R0NNdzlDQ0UyRlp0SXRJajMwWG5rWlRDbzF0S3dXMFkwOWtOQ0w3dUxWTXkxZTNYS2RGWFJVQ0NJQVlITXZhaUcyZnVWcVAtZXhfS21IRkR5YjB6YnB1SDhC?oc=5)
 
 ---
 

@@ -1,43 +1,151 @@
 {
   "source": "japan_news",
-  "fetched_at": "2026-12-23T13:54:40.995551+00:00",
-  "total_fetched": 162,
-  "unique_count": 162,
-  "health_related_count": 84,
+  "fetched_at": "2026-12-23T23:02:34.879923+00:00",
+  "total_fetched": 170,
+  "unique_count": 170,
+  "health_related_count": 91,
   "news": [
     {
-      "id": "2e6249260018",
-      "title": "使いこなせなくていい。Apple Watchを3カ月使ってわかった「健康意識を変える」心地よい距離感(ライフハッカー・ジャパン)",
-      "published": "2026-12-23T13:21:02+00:00",
-      "summary": "Apple Watchで気になる機能はありながらも、「多機能を求めているわけではない（自分には高額なスマートウォッチは不釣り合い）」と考え、リーズナブルなスマートバンドを購入してきました。【全画像をみ",
+      "id": "c7933cad0667",
+      "title": "ゆっくり入浴後の仕上げが大切／医療ジャーナリスト安達純子(日刊スポーツ)",
+      "published": "2026-12-23T23:00:01+00:00",
+      "summary": "異常気象～暖冬＆大雪の体調不良対策＜14＞ 防寒着を着用しても強い寒気は、体の芯まで冷えをもたらす。体を温めるために、シャワーのみではなく湯船へ。ただし、個人差はあるが、寒い脱衣所で服を脱いで42度以",
       "sources": [
         {
           "name": "Yahoo! Japan Life",
-          "link": "https://news.yahoo.co.jp/articles/d4ce9278a1003168193d4ee8f1671a97121f23ce?source=rss"
+          "link": "https://news.yahoo.co.jp/articles/ebf38c0c2170062fdc18ab0a7cb466958f8e6c98?source=rss"
         }
       ]
     },
     {
-      "id": "e399d7e1ece0",
-      "title": "ディズニーランドで買った新品のマグカップ→内側をよく見ると……　驚きの光景が30万表示「もしかして」(ねとらぼ)",
-      "published": "2026-12-23T13:00:00+00:00",
-      "summary": "香港ディズニーランドで記念に購入したマグカップに、思いもよらぬ発見があったという投稿がThreadsで話題になっています。投稿は記事執筆時点で30万回以上表示され、約350件の“いいね”が寄せられてい",
+      "id": "a5317b449c60",
+      "title": "犬が家の中をうろうろ歩き回るのはなぜ？　落ち着かない理由や対応、注意点を解説(いぬのきもち WEB MAGAZINE)",
+      "published": "2026-12-23T23:00:00+00:00",
+      "summary": "愛犬が家の中をうろうろ歩き回るとき、その落ち着かない様子にどこか体調が悪いのか、大きな病気のサインなのか、年齢的なものなのかなど、心配になってしまうものですよね。【画像】おやつ待ちをしているトイプー！",
       "sources": [
         {
           "name": "Yahoo! Japan Life",
-          "link": "https://news.yahoo.co.jp/articles/20c21becb41c4e2a1f6bd9a965040bfee643c2bf?source=rss"
+          "link": "https://news.yahoo.co.jp/articles/39ea04e4a2b4763a55442f7d91d725fcaaea34e5?source=rss"
         }
       ]
     },
     {
-      "id": "bff819f1dc29",
-      "title": "2027年おひつじ座の運勢・牡羊座の占い(HALMEK up)",
-      "published": "2026-12-23T12:35:03+00:00",
-      "summary": "2027年（令和9年）の牡羊座（おひつじ座）運勢を占い師の章月綾乃さん監修でお届けします。全体運＆総合運や健康＆美容運から、気になる仕事＆金運、恋愛＆愛情運、開運アドバイスをチェックしてみましょう！",
+      "id": "9242402eea3d",
+      "title": "香り、肌触り……心地よい感覚に導かれて使いたくなるコスメ11選(フィガロジャポン)",
+      "published": "2026-12-23T22:40:17+00:00",
+      "summary": "肌への効果はもちろん、心も身体も健やかにする化粧品選びやお手入れこそ、フィガロジャポンが提唱する“フィールグッドビューティ”の核心。2026年、美容賢者たちひとりひとりに“いい気分”をもたらしたコスメ",
       "sources": [
         {
           "name": "Yahoo! Japan Life",
-          "link": "https://news.yahoo.co.jp/articles/c06107999c270bc737dfde20020251d9608e798f?source=rss"
+          "link": "https://news.yahoo.co.jp/articles/81c360b70d9d74c888d41c556110973f09e66836?source=rss"
+        }
+      ]
+    },
+    {
+      "id": "4b71555d84b4",
+      "title": "夜の眠りの質は「朝ごはん」で決まる！ 医師・鎌田實が朝に選ぶ、血管も睡眠も整える最強食材とは(All About)",
+      "published": "2026-12-23T22:40:00+00:00",
+      "summary": "朝はコーヒーを飲むだけで出かけ、昼は手早く済ませる。夜になってようやく、好きなおかずを並べてしっかり食べる。気付けば、1日の食事が夕食に偏っていませんか？【画像】心と脳を弱らせない、人生を楽しむ健康習",
+      "sources": [
+        {
+          "name": "Yahoo! Japan Life",
+          "link": "https://news.yahoo.co.jp/articles/ac8fa68ad931cc273d7a6ee3ec2069134dd847bd?source=rss"
+        }
+      ]
+    },
+    {
+      "id": "769222ffa906",
+      "title": "脳出血で利き手が不自由に　「道具が身体の一部になる」リハビリが目指す不思議な〝感覚〟　脳卒中サバイバー記者(産経新聞)",
+      "published": "2026-12-23T22:30:00+00:00",
+      "summary": "ジングルベルの音を聞くと少し憂鬱な気分になる。ぼくが脳出血で倒れたのは令和元年12月。寒い時期で血圧が高くなったことが影響したとみられる。再発リスクを考えると冬はあまり好きではない。あれから7年。病気",
+      "sources": [
+        {
+          "name": "Yahoo! Japan Life",
+          "link": "https://news.yahoo.co.jp/articles/bc841145067335c3a66069b6012990f1dcb41743?source=rss"
+        }
+      ]
+    },
+    {
+      "id": "d4801991a3ac",
+      "title": "2027年の厄除け・方位除け、関東のおすすめ寺社は？　日本神社仏閣総合研究所がランキングを公開(オーヴォ)",
+      "published": "2026-12-23T22:30:00+00:00",
+      "summary": "新しい年を迎えるにあたり、初詣（はつもうで）の予定を立てている人もいるだろう。せっかく参拝するなら、どんなご利益があるのか、どの寺社を選べばよいのかも気になるところ。神社仏閣の調査・研究などを手がける",
+      "sources": [
+        {
+          "name": "Yahoo! Japan Life",
+          "link": "https://news.yahoo.co.jp/articles/f30a1cf9d6dcc91292e31d857732b9c6046bf345?source=rss"
+        }
+      ]
+    },
+    {
+      "id": "dfb6bf983b3c",
+      "title": "専門家が若年層における大腸がんの危険性を警告：消化器系の問題と間違えやすい3つの兆候。 - Vietnam.vn",
+      "published": "2026-12-23T21:54:32+00:00",
+      "summary": "専門家が若年層における大腸がんの危険性を警告：消化器系の問題と間違えやすい3つの兆候。&nbsp;&nbsp;Vietnam.vn【もう一度読みたい】「鮮血だから痔」は誤り？ 「直腸がん」を見落としがちな“便のサイン”とは【消化器病専門医が解説】&nbsp;&nbsp;Yahoo!ニュース【もう一度読みたい】直腸がんは「人工肛門」が必要に？ “肉の食べ過ぎ＆便秘”に潜む誤解と本当のリスク【専門医解説】&nbsp;&nbsp;オトナンサー",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRXh0UVR4UGc2djJPeGlKdDJLakIwTjhXOUFGVDhZbXhYcUN0UG1lM1RiSzZZZWpOSERwSWlsYU1Ib0ZBZFFieWthdXdYQTZ0Qm1iZ1BqR2xFV2ZrNS1YaFlWRDR0UzdNSFhaYTBNRWVrTlhROHluR2MtTGZtRWF5ZFYzWWNTVFdoa2Y1TTAzMnNweHA4d2U1cktCVnBGaHo3bUp0MWMycndMUzY3b1JaYk9vYTg0d0tzM05Obw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "337a5f5035ed",
+      "title": "「ノリ漁の希望になる」バングラデシュ人教授らの研究に賞賛と期待　特に着目された独自開発の栄養塩(西日本新聞me)",
+      "published": "2026-12-23T21:40:00+00:00",
+      "summary": "肌寒い。木枯らしのような強風が研究室を冷やす。クーラーの設定温度は最低限度の18度。水槽の一つから、黒く細長い物体がピンセットで持ち上げられた。「この2週間で40センチ以上成長しました」。（向井大豪）",
+      "sources": [
+        {
+          "name": "Yahoo! Japan Science",
+          "link": "https://news.yahoo.co.jp/articles/686fc14c0b2cba273ba3d02ecde5f6d5bd3c03e0?source=rss"
+        }
+      ]
+    },
+    {
+      "id": "248a1c3875fb",
+      "title": "【もう一度読みたい】朝食で太りにくいのは「白米」or「食パン」？ 実はカロリーが逆転する“意外な事実”と太らない食べ方【糖尿病専門医に聞く】 - オトナンサー",
+      "published": "2026-12-23T19:13:01+00:00",
+      "summary": "【もう一度読みたい】朝食で太りにくいのは「白米」or「食パン」？ 実はカロリーが逆転する“意外な事実”と太らない食べ方【糖尿病専門医に聞く】&nbsp;&nbsp;オトナンサー",
+      "sources": [
+        {
+          "name": "オトナンサー",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE44Y2V0Zy15d3JaS2FkX2VVS1pGY1hfd1kzeHM5QTc4TkdhVVFOWU5PR29WRUFTbktLdXRLcGFNSS00M2MyWjhuRk5n?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "6c9bba936474",
+      "title": "気管支拡張症の新薬ブレンソカチブで、診療はどう変わる？／インスメッド｜CareNet.com - CareNet.com",
+      "published": "2026-12-23T19:00:00+00:00",
+      "summary": "気管支拡張症の新薬ブレンソカチブで、診療はどう変わる？／インスメッド｜CareNet.com&nbsp;&nbsp;CareNet.com",
+      "sources": [
+        {
+          "name": "CareNet.com",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14c2xocVViNE5wdEpYSlFGNkQxSmJFc3diLWJIUlkyeWZwWlJEUlhpVkotel9EZXVPWTNqNUJmT0IxcmhhZHRBZnAxZWxzVDI3RFlwYXI1aGZ6c0tkMVZJ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "a6d61006539f",
+      "title": "高齢者が毎週卵を食べる：15年間の研究で驚くべき効果が明らかに。 - Vietnam.vn",
+      "published": "2026-12-23T18:21:38+00:00",
+      "summary": "高齢者が毎週卵を食べる：15年間の研究で驚くべき効果が明らかに。&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNmdlZDY5cW5sejFPemxSZnZwdTRORkMzanJpNVRMUDN3Qm1pTUVTVGlzYWtTcEZVVVJlb0ZMYV9XWGJYWUNRaVdVTGdtc2tKdWNvOEFZaS14djY4ZWw5S2lKUEVRWmplZ0pvQmpCaGx2T053blRJclVGVHMyMklNLUd4VlBsSkc4OHNFcktWWkNnZGZDLVB6dXZZeTJiV2s?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "03c4fe310636",
+      "title": "「薄毛対策のセルフケアはある？」「頭皮のかゆみの対処法は？」専門医が回答！ - 日経Gooday",
+      "published": "2026-12-23T15:00:00+00:00",
+      "summary": "「薄毛対策のセルフケアはある？」「頭皮のかゆみの対処法は？」専門医が回答！&nbsp;&nbsp;日経Gooday「AGA治療は何歳まで？」「赤色LEDは薄毛に効く？」専門医が回答！&nbsp;&nbsp;日経Gooday",
+      "sources": [
+        {
+          "name": "日経Gooday",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUWxQMERSUnFjanpSbnBvUVhuRmVCazFteVNUZWZDTW5WUkl1bno5TFFnbUhIUXpsUTZyOXhtQXhNRmJzSEZfTE9yellNZF9LV0RPSHViTXJZWC10ekg5Ujc0V3U5cUR2eERvdHNvVk5lUHJxb1FXVzVUMXB4aUs1VjBCSHV1ZzFjQnFoZHJSVlI3OGtL?oc=5"
         }
       ]
     },
@@ -54,14 +162,14 @@
       ]
     },
     {
-      "id": "63de3dbd565e",
+      "id": "6f75e10de47b",
       "title": "発見が難しい「卵巣がん」、がんになる前に血液で見つけられる可能性か 前がん病変のある人を検出した新研究に注目 - Yahoo!ニュース",
       "published": "2026-12-23T11:03:47+00:00",
       "summary": "発見が難しい「卵巣がん」、がんになる前に血液で見つけられる可能性か 前がん病変のある人を検出した新研究に注目&nbsp;&nbsp;Yahoo!ニュース",
       "sources": [
         {
           "name": "Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XMEV0X2lXaWt4Zkx0RkphUDZQSWNSdVhrelBrQnM4MFVkRkhDVm4wVC1VYVM2bEUwb1A1R25fNjk2Q2kwa2RRSFpCNG1HYUotNlNpeXB3aC1TVlVndG84NENhZ1A2VW9lbl9FWWp2Z29YMS1yU0V6UGhtaWgwZUU?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOExJQWJUS1lxT25iT2V4N2hDZkJuTkRlOE9ncnFidjczN0tGTnAxd0J3LTZxSEExM255RWpLWEZIWThmM1NkdmtmU3BXWWxaT2daNWNQaEFKbXJjZmZrdkRRT2tkaERwaWwzRnQ4VENPX243MHpua2tuZThVeFBOYmx2alFiaEJy?oc=5"
         }
       ]
     },
@@ -129,7 +237,7 @@
       "id": "ba9c584bbcc0",
       "title": "「喉は痛いのに熱が出ない」場合でも「インフルエンザ」に感染している可能性はあるの？ - メディカルドック",
       "published": "2026-12-23T09:33:54+00:00",
-      "summary": "「喉は痛いのに熱が出ない」場合でも「インフルエンザ」に感染している可能性はあるの？&nbsp;&nbsp;メディカルドック「家族がインフル。うつりたくない！」 発症を防ぐ予防投与はいくらでできる？ 対象条件と自費の目安 [インフルエンザ] All About&nbsp;&nbsp;All About（オールアバウト）インフルエンザ「重症化しやすい」のはどんな人？ #エキスパートトピ（石田雅彦） - エキスパート&nbsp;&nbsp;Yahoo!ニュースインフルエンザに「毎年かかる人」「ほとんどかからない人」、その差はどこに? 感染症専門医が解説&nbsp;&nbsp;マイナビニュース",
+      "summary": "「喉は痛いのに熱が出ない」場合でも「インフルエンザ」に感染している可能性はあるの？&nbsp;&nbsp;メディカルドック「家族がインフル。うつりたくない！」 発症を防ぐ予防投与はいくらでできる？ 対象条件と自費の目安 [インフルエンザ] All About&nbsp;&nbsp;All About（オールアバウト）インフルエンザ「重症化しやすい」のはどんな人？ #エキスパートトピ（石田雅彦） - エキスパート&nbsp;&nbsp;Yahoo!ニュース「家族がインフル。うつりたくない！」 発症を防ぐ予防投与はいくらでできる？ 対象条件と自費の目安&nbsp;&nbsp;千葉テレビ放送株式会社",
       "sources": [
         {
           "name": "メディカルドック",
@@ -146,18 +254,6 @@
         {
           "name": "Vietnam.vn",
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZi1nR0hUOElCRUw5V1cwMXdpc2dyUk5CcTZQY2t0eVEzN1BHT0F1aVJOYXRkMm85VmROZU56MWNybmJ0ZHg0c1VnWjVtSUZTMWxiVUZkcXhxMHhMeUVaLVVVRHdCWFJJSXJPczg4cEZ2bUZsVkMyUlA4UmNTVXNTbExlQkUzYnV6TGoyNDJ6ME50VUtkOGFLdEtYUlBrbjRnQTJ6RHFB?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "18515b58a46a",
-      "title": "5位は肝臓がん､2位は大腸がん…現役医師が解説｢日本人の命を奪うがん｣ワースト5で唯一増え続けている部位 - ｄメニューニュース",
-      "published": "2026-12-23T08:25:50+00:00",
-      "summary": "5位は肝臓がん､2位は大腸がん…現役医師が解説｢日本人の命を奪うがん｣ワースト5で唯一増え続けている部位&nbsp;&nbsp;ｄメニューニュース5位は肝臓がん､2位は大腸がん…現役医師が解説｢日本人の命を奪うがん｣ワースト5で唯一増え続けている部位 (4ページ目)&nbsp;&nbsp;PRESIDENT Online（プレジデントオンライン）",
-      "sources": [
-        {
-          "name": "ｄメニューニュース",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTzkyd2NsRDNBMVhzby1DNFdhdFJiaWFWT1RwUUhpU2prQ3hNZzBzWWFqVUp2Rmk0aVk4cVZuNE9INXE4TzZtWURKYWpwZTNZdEItS2Z5eXpyM0NPZGlIdm0wVjZXVmNyOUNsZXg2dVBScEJXbng2YTJIVklfOFFRZDFB?oc=5"
         }
       ]
     },
@@ -246,18 +342,6 @@
       ]
     },
     {
-      "id": "01669bae55c4",
-      "title": "過去35年で最悪のはしか流行、排除国の再認定まで推定3～7年 米国 - CNN.co.jp",
-      "published": "2026-12-23T04:55:00+00:00",
-      "summary": "過去35年で最悪のはしか流行、排除国の再認定まで推定3～7年 米国&nbsp;&nbsp;CNN.co.jpはしか流行で米ＣＤＣが対策発表、ワクチン接種の機会増やすのが柱…感染拡大の背景に接種率の低下・ケネディ厚生長官の言動が拍車との指摘も（読売新聞オンライン）&nbsp;&nbsp;Yahoo!ニュース米疾病対策センター（CDC）が麻疹排除国の再認定を目指す計画を発表した&nbsp;&nbsp;CNN.co.jp米ＣＤＣ、はしかの感染者数削減に向け5項目の計画発表&nbsp;&nbsp;Infoseek過去35年で最悪のはしか流行、排除国の再認定まで推定3～7年 米国（CNN.co.jp）&nbsp;&nbsp;Yahoo!ニュース",
-      "sources": [
-        {
-          "name": "CNN.co.jp",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmclJMNGxHdHViSUNUMldRX0FQNC1zcU1zMy1pTk5TNy1rZHF1NGt5S0xmdGtCNVFMRlp0N3E1Zm9LRTNsYkhPYk9jYl82MkxQ?oc=5"
-        }
-      ]
-    },
-    {
       "id": "3ac6c09d0e2d",
       "title": "院内感染性血流感染症のモニタリングに関する最新の指針。 - Vietnam.vn",
       "published": "2026-12-23T04:36:47+00:00",
@@ -273,23 +357,11 @@
       "id": "b5a1f43bad80",
       "title": "「あれあれ症候群」は認知症の二歩手前。鎌田先生が教える、認知症の発症リスクを減らす予防策は（婦人公論.jp） - Yahoo!ニュース",
       "published": "2026-12-23T03:30:38+00:00",
-      "summary": "「あれあれ症候群」は認知症の二歩手前。鎌田先生が教える、認知症の発症リスクを減らす予防策は（婦人公論.jp）&nbsp;&nbsp;Yahoo!ニュース世界的医学雑誌が発表した「認知症のおよそ半分は防げる」…エビデンスに基づいた対策を専門家が解説する書&nbsp;&nbsp;Book Bang －ブックバン「あれあれ症候群」は認知症の二歩手前。鎌田先生が教える、認知症の発症リスクを減らす予防策は&nbsp;&nbsp;au Webポータル",
+      "summary": "「あれあれ症候群」は認知症の二歩手前。鎌田先生が教える、認知症の発症リスクを減らす予防策は（婦人公論.jp）&nbsp;&nbsp;Yahoo!ニュースGoogle ニュースで見出しと意見をもっと見る",
       "sources": [
         {
           "name": "Yahoo!ニュース",
           "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb3RQQXVXSjJPUjZzLW0zSHhVSXBhYWxLbXp6aGtzNmdwdWVNbnFJSVF0TFpBcGtoZkdhc1RKQm9UV3dpMWVaWnJxR0pVMmdoVUg4VUUySFFDRGVRUGk0NjlKZ2dpRFJLRnpLMFdWVXkzWlV4dkptU2lZSGlDMDZqYTNZX1dScG5f?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "f38ac51b88eb",
-      "title": "代替療法を用いたオピオイド依存症治療に関する新たな規制。 - Vietnam.vn",
-      "published": "2026-12-23T03:12:15+00:00",
-      "summary": "代替療法を用いたオピオイド依存症治療に関する新たな規制。&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcUU5NTI4aF85TTdvZ2pJbVRhS1l5SWtfWDlhQmhyaW8wUE1EQXhfaFl1VU5OZUJralBQQTFGOWN5NENsM05hYWtaS2ZpNkttYjB5MFR0Q2p0YUxHcFBfR0EzZnFocUhBcE1GSkNSdDJmMVpfT19JTmdoVGg0NlhTQzNMNVFuUG5TVzAyWjlJM2FHQzFkSEhXQjUyMmpTRVlKSk1fWk1B?oc=5"
         }
       ]
     },
@@ -306,18 +378,6 @@
       ]
     },
     {
-      "id": "5480cf45dd13",
-      "title": "【岡山大学】岡山県内の感染状況・医療提供体制の分析について（2026年11月30日現在） - 愛媛新聞",
-      "published": "2026-12-23T02:29:54+00:00",
-      "summary": "【岡山大学】岡山県内の感染状況・医療提供体制の分析について（2026年11月30日現在）&nbsp;&nbsp;愛媛新聞",
-      "sources": [
-        {
-          "name": "愛媛新聞",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UcnNDQ1ZFMERtWFVLSHkyaXJHRDh6WUZsMkZxV0h0SEhTWHpjbllXM3RJX1NwbkxBc3ZyX2ZGQVNiMXpqTnJJalNGaHdGT0VZZkdYLVduNXN0b003?oc=5"
-        }
-      ]
-    },
-    {
       "id": "d5978bf27c53",
       "title": "月経前のつらいイライラ――PMS・PMDDの治療に漢方薬の選択肢(Medical Note)",
       "published": "2026-12-23T02:26:34+00:00",
@@ -326,18 +386,6 @@
         {
           "name": "Yahoo! Japan Science",
           "link": "https://news.yahoo.co.jp/articles/8ea547a96151fb0f0a18169ff617d464905fde1d?source=rss"
-        }
-      ]
-    },
-    {
-      "id": "a272c0e1901f",
-      "title": "保健省は、年末年始の期間における季節性インフルエンザの予防と抑制に向けた取り組みの強化を要請する。 - Vietnam.vn",
-      "published": "2026-12-23T02:00:34+00:00",
-      "summary": "保健省は、年末年始の期間における季節性インフルエンザの予防と抑制に向けた取り組みの強化を要請する。&nbsp;&nbsp;Vietnam.vn感染症に負けないカラダとココロ＝メンタル編 日常ケア編 年末年始にも基本対策徹底｜四国新聞WEB朝刊&nbsp;&nbsp;四国新聞",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYktzSTc4d01YZnh1VEFYYU9RX2xOLU5ZYmk5Y3EtZGU5b280aUN4SXV4V1dnbG1nRWp5cTRadkhndzhOV211a01wZWk5Nzg3cl8yeTg0c2xEcm0yWUJabENHVkgtWUdDdnVEdWw2dkxhX1owTF9yZEFtNjRpalIzdUtqSURIemktcWRPRkVn?oc=5"
         }
       ]
     },
@@ -362,18 +410,6 @@
         {
           "name": "Yahoo! Japan Science",
           "link": "https://news.yahoo.co.jp/articles/eec280be5950d7e075764f7ab88c697deab1d0bf?source=rss"
-        }
-      ]
-    },
-    {
-      "id": "565f04cff39f",
-      "title": "梅毒に感染した妊婦は、胎児の健康に脅威を与える。 - Vietnam.vn",
-      "published": "2026-12-23T01:26:03+00:00",
-      "summary": "梅毒に感染した妊婦は、胎児の健康に脅威を与える。&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBYam1uUzlnNURJYWJUVlluaGpmMFE1OXJUTWt5S083ZzdweTNlMlhsT1Q5eUdtQXE4VGxPSVdHSmc1Ykt0YWRac1Q4cTFVd0tPYm5NTnVRc083cy1Lalc2OVNKemNJa3Z0YmdCb1ZaeDhTTzR6VHBsWm1RMlN3dw?oc=5"
         }
       ]
     },
@@ -417,23 +453,11 @@
       "id": "36ef1d544ec2",
       "title": "画像 | 赤いぶつぶつが出る前に､皮膚が焼けるように痛む…｢帯状疱疹｣を発症する中高年が幼少期にかかった病気 - PRESIDENT Online（プレジデントオンライン）",
       "published": "2026-12-22T23:27:32+00:00",
-      "summary": "画像 | 赤いぶつぶつが出る前に､皮膚が焼けるように痛む…｢帯状疱疹｣を発症する中高年が幼少期にかかった病気&nbsp;&nbsp;PRESIDENT Online（プレジデントオンライン）赤いぶつぶつが出る前に､皮膚が焼けるように痛む…｢帯状疱疹｣を発症する中高年が幼少期にかかった病気&nbsp;&nbsp;PRESIDENT Online（プレジデントオンライン）皮膚が焼けるように痛くて､一睡もできない…80歳までに日本人の3人に1人が発症する｢身近な病気｣&nbsp;&nbsp;PRESIDENT Online（プレジデントオンライン）",
+      "summary": "画像 | 赤いぶつぶつが出る前に､皮膚が焼けるように痛む…｢帯状疱疹｣を発症する中高年が幼少期にかかった病気&nbsp;&nbsp;PRESIDENT Online（プレジデントオンライン）Google ニュースで見出しと意見をもっと見る",
       "sources": [
         {
           "name": "PRESIDENT Online（プレジデントオンライン）",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LZFE1WmJrNWZESXFpMmlrdzF3TUdBZHJ1bEJpSE1RRXhsSVNwMmY2d21yZzJ3dXFqM3JIZk9RUjJtV0R6czA2OVVxT2RPMl9helZ3cXl1X0hJYW8?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "acb234c1c61a",
-      "title": "【もう一度読みたい】「鮮血だから痔」は誤り？ 「直腸がん」を見落としがちな“便のサイン”とは【消化器病専門医が解説】 - オトナンサー",
-      "published": "2026-12-22T19:14:59+00:00",
-      "summary": "【もう一度読みたい】「鮮血だから痔」は誤り？ 「直腸がん」を見落としがちな“便のサイン”とは【消化器病専門医が解説】&nbsp;&nbsp;オトナンサー大腸がんの初期症状を見逃さないで！ 英国医師が警告する「5つの危険な兆候」。早期対応が運命を分ける（MEN’S CLUB）&nbsp;&nbsp;Yahoo!ニュース",
-      "sources": [
-        {
-          "name": "オトナンサー",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE41c0RDam5XU29CeUlMc2NuZndwZHlFd01yaDM5ZERnZENCZ1c4X1hBeklFd01VcE9VZmRwQ0FYNkJ6TjJIRGZtZ3h3?oc=5"
         }
       ]
     },
@@ -498,26 +522,14 @@
       ]
     },
     {
-      "id": "cf6bd3bda93c",
-      "title": "「平日は22時、金曜は深夜1時に就寝」。そんな「よくある寝方」に要注意？ 心筋梗塞や脳卒中との関連が米研究で明らかに - Yahoo!ニュース",
-      "published": "2026-12-22T10:02:35+00:00",
-      "summary": "「平日は22時、金曜は深夜1時に就寝」。そんな「よくある寝方」に要注意？ 心筋梗塞や脳卒中との関連が米研究で明らかに&nbsp;&nbsp;Yahoo!ニュース1日6～8時間の睡眠 さまざまな臓器の老化が進みにくい可能性&nbsp;&nbsp;日経ビジネス電子版同じ7時間睡眠でも体内時計が2時間半ずれる…ハーバード大の研究で判明｢何時間寝たか｣より大事な物差し&nbsp;&nbsp;ライブドアニュース",
+      "id": "68cf8b3051b9",
+      "title": "警告：片耳の持続的な耳鳴りや難聴は、神経腫瘍の兆候である可能性があります。 - Vietnam.vn",
+      "published": "2026-12-22T09:29:31+00:00",
+      "summary": "警告：片耳の持続的な耳鳴りや難聴は、神経腫瘍の兆候である可能性があります。&nbsp;&nbsp;Vietnam.vn耳鳴りは加齢によるものだと思っていた49歳の女性は、検査の結果、第8脳神経に腫瘍があることを発見した。&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04VTZ2d2xWVVFTRFVGaUhxY2hzUkN1azVoS3ZHR3BwcV83UWpEVXhZMk5vblJRdno5NDBmeVRpaHNqbGM3LXp5d3VLSk1QVURKeTM3QnRKOXh0YkR4MDZpelozYkp5ZGR1MEtCMFcybTJaSUx2N0pTd1NtOTNwSlU?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "84789818c07c",
-      "title": "脳卒中や心筋梗塞の発症リスクを高める「早朝高血圧」【気候変動がもたらす寒暖差と気象病】#1 - Infoseek",
-      "published": "2026-12-22T09:05:00+00:00",
-      "summary": "脳卒中や心筋梗塞の発症リスクを高める「早朝高血圧」【気候変動がもたらす寒暖差と気象病】#1&nbsp;&nbsp;Infoseek真冬に気を付けることは？50代から始めたい「脳卒中」を遠ざける9つの習慣&nbsp;&nbsp;Infoseek室内の寒暖差が大きいほど5年後に血圧が上がる【気候変動がもたらす寒暖差と気象病】#2&nbsp;&nbsp;千葉テレビ放送株式会社突然死のリスクも……寒い冬の朝「モーニングサージ」どう防ぐ？ すぐに布団から出ると寒暖差で血圧急上昇【#みんなのギモン】&nbsp;&nbsp;ライブドアニュース",
-      "sources": [
-        {
-          "name": "Infoseek",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fWVJrM0k4bmpuVzBJMzZJeEk0ZjhqTDR2TXlRTmZ1ZmZtYlpFMGc2dll5TERlN1Zrb0lvOUMzdmdreHQ5YzBIcjFuRVNJS29yNnJ1MGk0XzJGeTZLY19PR29fVk8?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWDdadmFUUGpiUE4xWm0xdkRxQ1BCOFBISHMzSV9FZkVLZjYwY1c0Nmxia1FCdzduSEw5eDR2UWRoNWdBNDVONG5wUnBLLUxTVEdqSzA1YnB3T19adTJwUFB4Wmt5bFg0dDBnVXdkX05icEY0cHpNa25Yd0padHZxV2dXUUNBSmx1ZHp4QmZyVVloQXBzemZPdnVEUHhYWWZPbWc?oc=5"
         }
       ]
     },
@@ -534,6 +546,18 @@
       ]
     },
     {
+      "id": "8648f4c2fe95",
+      "title": "インフルエンザ発熱時の解熱鎮痛薬、成分選びを知っていますか？ - ニコニコニュース",
+      "published": "2026-12-22T08:30:25+00:00",
+      "summary": "インフルエンザ発熱時の解熱鎮痛薬、成分選びを知っていますか？&nbsp;&nbsp;ニコニコニュース",
+      "sources": [
+        {
+          "name": "ニコニコニュース",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhR3NYTzcwb2czbVJEdzFSQ1o3a3plQ2l5M1kxajFlTUNSazBBVkZzaEVMek9QaGtlQktYTmVDdmU0MHlBN1VUdkRVYy1ibjFLelEyc0pzWWxNS09BYXRnbHNkQV9GTU5jbjhoMGxYenUwZEpqSUh2dWhINA?oc=5"
+        }
+      ]
+    },
+    {
       "id": "2c7de8fed0d9",
       "title": "その「息切れ」「便秘」の原因、大腸がんかも？ 見逃せない『4つのサイン』と、命を守る“40歳からの検査”(メディカルドック)",
       "published": "2026-12-22T08:00:02+00:00",
@@ -542,18 +566,6 @@
         {
           "name": "Yahoo! Japan Science",
           "link": "https://news.yahoo.co.jp/articles/5542fd5fb08ff67cb21c4956e3ab34c509480911?source=rss"
-        }
-      ]
-    },
-    {
-      "id": "c6d52e5aa0d7",
-      "title": "髪の変化が気になる！ 男性・女性の「薄毛治療」の選択肢と病院の選び方（NewsPicks ＋ｄ） - Yahoo!ニュース",
-      "published": "2026-12-22T07:00:02+00:00",
-      "summary": "髪の変化が気になる！ 男性・女性の「薄毛治療」の選択肢と病院の選び方（NewsPicks ＋ｄ）&nbsp;&nbsp;Yahoo!ニュース「AGA治療は何歳まで？」「赤色LEDは薄毛に効く？」専門医が回答！&nbsp;&nbsp;日経Gooday",
-      "sources": [
-        {
-          "name": "Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xcXJZSlk0V3psUmI2S3phRW94Y09ZNWcyN0gzUVllRVc4dC1ORzFGcG95Tm4xd3dFWk5rT05lR3lLS0hrbzBOTnhGZTlQYWNsV205UWFER2R3WGh4SERrNGJsLUlKWmxtOUhGQS1Ga25VeXFSYWk5X01vUVFoaVE?oc=5"
         }
       ]
     },
@@ -594,10 +606,22 @@
       ]
     },
     {
+      "id": "3a09cf523bb6",
+      "title": "高コレステロール、遺伝も 若くして進む動脈硬化 心疾患リスク２０倍に - 静岡新聞DIGITAL",
+      "published": "2026-12-22T03:14:00+00:00",
+      "summary": "高コレステロール、遺伝も 若くして進む動脈硬化 心疾患リスク２０倍に&nbsp;&nbsp;静岡新聞DIGITAL「卵を食べるのは危険？」「黄身は捨てるべき？」 コレステロールが高めな人の悩みに、大学教授が回答（All About）&nbsp;&nbsp;Yahoo!ニュース栄養士が2週間毎日卵を食べてみた結果、感じた体の変化とは&nbsp;&nbsp;ELLE「卵を食べるのは危険？」「黄身は捨てるべき？」 コレステロールが高めな人の悩みに、大学教授が回答&nbsp;&nbsp;ライブドアニュース",
+      "sources": [
+        {
+          "name": "静岡新聞DIGITAL",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE12LUNlcW1fYzlNejhUVUd4eVQzcFBGQkEySUNhT0JFODVGMENITHRZa1djQ1B4a3I1bWEyTjhlVFo5VXItRE5xeGtOSWJ1dw?oc=5"
+        }
+      ]
+    },
+    {
       "id": "a5864d61a9e3",
       "title": "「便秘と下痢」の両方がある人は“慢性腎臓病”のリスクが約1.24倍 なりやすい人の特徴を医師が解説（メディカルドック） - Yahoo!ニュース",
       "published": "2026-12-22T03:05:46+00:00",
-      "summary": "「便秘と下痢」の両方がある人は“慢性腎臓病”のリスクが約1.24倍 なりやすい人の特徴を医師が解説（メディカルドック）&nbsp;&nbsp;Yahoo!ニュース腎臓の働きとは？ 血液の濾過や尿の生成、血圧・骨を守る仕組み【Tarzan】（Tarzan Web）&nbsp;&nbsp;Yahoo!ニュース",
+      "summary": "「便秘と下痢」の両方がある人は“慢性腎臓病”のリスクが約1.24倍 なりやすい人の特徴を医師が解説（メディカルドック）&nbsp;&nbsp;Yahoo!ニュースGoogle ニュースで見出しと意見をもっと見る",
       "sources": [
         {
           "name": "Yahoo!ニュース",
@@ -642,18 +666,6 @@
       ]
     },
     {
-      "id": "40c18183598a",
-      "title": "インフルエンザ発熱時の解熱鎮痛薬、成分選びを知っていますか？ - 大正製薬",
-      "published": "2026-12-22T02:03:56+00:00",
-      "summary": "インフルエンザ発熱時の解熱鎮痛薬、成分選びを知っていますか？&nbsp;&nbsp;大正製薬",
-      "sources": [
-        {
-          "name": "大正製薬",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1YZk1tUTEwQmtfaW1qVUNlOVVmc2hpR0RaTVRXWndUZ05qU0dCQkpyR1BOcHNqblhIS0FiTDV0Um1ZX3dScFJmbmNtNHhDMzcyS2ZrLVVMaVZYODA3NEtrcl9KaWVzQldZOTA1WkVDX0tyQQ?oc=5"
-        }
-      ]
-    },
-    {
       "id": "6ccea07195f0",
       "title": "ミトコンドリアの傷害に対し、細胞死を一時的に抑える仕組みを発見 神経変性疾患の病態解明につながる可能性 - 長崎大学",
       "published": "2026-12-22T01:15:35+00:00",
@@ -690,6 +702,18 @@
       ]
     },
     {
+      "id": "7068f3d376cc",
+      "title": "タバコを吸う人は「睡眠の質」が悪いの？ ──最新研究からみえてきた悪循環とは（石田雅彦） - エキスパート - Yahoo!ニュース",
+      "published": "2026-12-22T00:01:16+00:00",
+      "summary": "タバコを吸う人は「睡眠の質」が悪いの？ ──最新研究からみえてきた悪循環とは（石田雅彦） - エキスパート&nbsp;&nbsp;Yahoo!ニュース",
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQY3lROEVpUmxTQnYyQjlEZWFtZ1ZoZzJvSnVIMlA2YWpPcmtKVEhLMERtM0FHRUZvem01ZXc0dHBQbVdkQ3J2VHVaQjVsaGFTM1hyZEhtTFBHcVpHM3FYM0JmR3J1SXJGQTJvU3RlMmNZSUQ1WnZQM1REUGoxV3hCVWFLYVVpUXRp?oc=5"
+        }
+      ]
+    },
+    {
       "id": "31fae9c4de42",
       "title": "活動銀河「3C 111」のジェットで起きたプラズマの塊どうしの衝突　電波が強まる様子を捉えた(sorae 宇宙へのポータルサイト)",
       "published": "2026-12-22T00:00:47+00:00",
@@ -722,6 +746,18 @@
         {
           "name": "CareNet.com",
           "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lWm5jMjBqVEVzSGVESE9BSnpIY3pwMENya2xZRWNhVDRtMzdWRnc1RkRtRmdfVmc2amlkdjhTOTh1Q1JqcW4yLXVGV3Z0Xzl4Z2trVEJxTTR5M2tXcE1B?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "b1def62c01d3",
+      "title": "スタチン使用は統合失調症患者の陰性症状改善と関連している？｜CareNet.com - CareNet.com",
+      "published": "2026-12-21T19:00:00+00:00",
+      "summary": "スタチン使用は統合失調症患者の陰性症状改善と関連している？｜CareNet.com&nbsp;&nbsp;CareNet.com",
+      "sources": [
+        {
+          "name": "CareNet.com",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwSGVkd3FzeElSU0ptc0FRdmtYRFRGcXozRl93OV8ySDE5TEpEMHB3aTNFR3NaUG16YzR3Q2R2Ql92OFJVTjhUaUg4d0I5QzRRaHYyZUhkNXZFN0xrMm44?oc=5"
         }
       ]
     },
@@ -786,18 +822,6 @@
       ]
     },
     {
-      "id": "598d0112bc1e",
-      "title": "嗅覚中枢の血流を促す神経の働きを解明、「認知症の早期発見や予防に適した嗅覚刺激法」の開発・確立に期待—都健康長寿医療センター研究所 - GemMed",
-      "published": "2026-12-21T04:15:58+00:00",
-      "summary": "嗅覚中枢の血流を促す神経の働きを解明、「認知症の早期発見や予防に適した嗅覚刺激法」の開発・確立に期待—都健康長寿医療センター研究所&nbsp;&nbsp;GemMed",
-      "sources": [
-        {
-          "name": "GemMed",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9uMkl5elVjMXZkWEJLZ3AwejBZZ193Rnk1UTc1Rkg4d3AyQzdJaXhsaTg3OXh6Vm84ZzhncWNfTUh1Y21wcGpNQw?oc=5"
-        }
-      ]
-    },
-    {
       "id": "f435e25f5db4",
       "title": "「第3回国際NMOSDサミット」開催レポート――「伝える」ことで広がるNMOSDのつながり(Medical Note)",
       "published": "2026-12-21T02:15:14+00:00",
@@ -813,7 +837,7 @@
       "id": "b9c79f9beaa2",
       "title": "年末年始に家族で知っておきたい睡眠中のサイン 専門家に聞く、閉塞性睡眠時無呼吸症候群と肥満の関係 - 朝日新聞",
       "published": "2026-12-21T01:59:52+00:00",
-      "summary": "年末年始に家族で知っておきたい睡眠中のサイン 専門家に聞く、閉塞性睡眠時無呼吸症候群と肥満の関係&nbsp;&nbsp;朝日新聞Galaxy Watchの睡眠時無呼吸検知、スタンフォード研究で94%&nbsp;&nbsp;www.diarypoint.com",
+      "summary": "年末年始に家族で知っておきたい睡眠中のサイン 専門家に聞く、閉塞性睡眠時無呼吸症候群と肥満の関係&nbsp;&nbsp;朝日新聞Galaxy Watchの睡眠時無呼吸検知、スタンフォード研究で94%&nbsp;&nbsp;diarypoint.com",
       "sources": [
         {
           "name": "朝日新聞",
@@ -830,6 +854,18 @@
         {
           "name": "TRILL",
           "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9sMkdHblNoZHVRMGszV1ZtOE5oVlhtSk5GVl9ZLXhzN2h1eGhZcjYxdW54dnVHWGkzSmhla2YyVXNTWG96Z2k2TXVWeEhvZVk?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ac54ad50e30a",
+      "title": "インフル対策にミカンだけでは不十分？ 免疫力を下げてしまう“NG食事術”とは【管理栄養士に聞く】 - ニコニコニュース",
+      "published": "2026-12-21T00:24:06+00:00",
+      "summary": "インフル対策にミカンだけでは不十分？ 免疫力を下げてしまう“NG食事術”とは【管理栄養士に聞く】&nbsp;&nbsp;ニコニコニュース【もう一度読みたい】インフルに負けない体へ 免疫機能を維持する“優秀な食材”とは【管理栄養士に聞く】（オトナンサー）&nbsp;&nbsp;Yahoo!ニュース《病気を寄せつけない体をつくる》食事、生活習慣、運動、入浴、睡眠時間…名医12人が本当にやっている「のど」と「腸」を守る最強の免疫力アップ習慣&nbsp;&nbsp;ｄメニューニュース予防医学指導士が教える「免疫力アップ食材5選」＆12月の「九星気学別ラッキーフード」&nbsp;&nbsp;マイナビニュース病気を寄せつけない体をつくる》食事、生活習慣、運動、入浴、睡眠時間…名医12人が本当にやっている「のど」と「腸」を守る最強の免疫力アップ習慣（女性セブンプラス&nbsp;&nbsp;Yahoo!ニュース",
+      "sources": [
+        {
+          "name": "ニコニコニュース",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NQXBJQTNoSUJUSTUzbEctbzZzNC12Y05LZHNZejlId3VWdzNoZ3JSN3ZDU29UVWtQNFFoZm9UTEg3OWV6MnZ1d0l2SUpxSUtMc19neW9IN0ZYei1JaUJoY0NTVHJHcXJLWW92SjlsQjlMS28?oc=5"
         }
       ]
     },
@@ -858,6 +894,18 @@
       ]
     },
     {
+      "id": "422d19b42526",
+      "title": "〈医療〉 糖尿病なら膵臓がんに注意 - 聖教新聞",
+      "published": "2026-12-20T20:30:39+00:00",
+      "summary": "〈医療〉 糖尿病なら膵臓がんに注意&nbsp;&nbsp;聖教新聞〈医療〉 糖尿病を患っている人は、「膵臓がん」を早期発見できる可能性があります&nbsp;&nbsp;聖教新聞早期診断が重要 膵臓がんに関心を地域連携に手応え&nbsp;&nbsp;中国新聞デジタル",
+      "sources": [
+        {
+          "name": "聖教新聞",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBiRHBYLWdIb1lQeFp0MDA2ZmhUQXJUZG95dDYzX00yVlhuSm1uSENLWDUyWWtCYkx6SDg3S3lpeU5GYlNyazVvLVJsY2JsWEpHRk1SVDRObGJhckEtaWNGRHpDZ19JODdNSU91WEZ0Vld4SVIzYjZDXw?oc=5"
+        }
+      ]
+    },
+    {
       "id": "be0571471ffc",
       "title": "めまい・ふらつきは睡眠薬が原因？ 種類別の副作用・依存性と減らし方【精神科医解説】(メディカルドック)",
       "published": "2026-12-20T12:00:50+00:00",
@@ -866,6 +914,18 @@
         {
           "name": "Yahoo! Japan Science",
           "link": "https://news.yahoo.co.jp/articles/cfa3cf2a07454fb8f42d57a3348144e6fb329869?source=rss"
+        }
+      ]
+    },
+    {
+      "id": "b9a531ab6e17",
+      "title": "地域医療を強化し、感染症の流行に積極的に対応する。 - Vietnam.vn",
+      "published": "2026-12-20T06:05:07+00:00",
+      "summary": "地域医療を強化し、感染症の流行に積極的に対応する。&nbsp;&nbsp;Vietnam.vn成人におけるデング熱の感染者数が増加しており、重篤な合併症のリスクに対する懸念が高まっている。&nbsp;&nbsp;Vietnam.vn感染症およびHIV/AIDSの予防と対策を積極的に推進する。&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZMVNDUHhQQjJWSUh2Ukk2b0ZORmZBbmctV01DYVBQNlJJSGNtclVRdzQ1bWNWQjZQSWllYXQ1MC1xZVZNWktQWEo0Q2lxZEc1VUhwaUM0a1hVTFkxc29GYnhYMWFTSTUwWTlYRWtpZE8yRzdRSGhxcUxndw?oc=5"
         }
       ]
     },
@@ -894,22 +954,10 @@
       ]
     },
     {
-      "id": "52925d2826fb",
-      "title": "【闘病】「まさか自分が！」 不正出血を更年期のせいだと思い込み…『子宮体がん』と診断されるまで(メディカルドック)",
-      "published": "2026-12-20T02:01:53+00:00",
-      "summary": "子宮体がんは、子宮の内側を覆う子宮内膜から発生するがんです。代表的な症状として不正出血が知られています。きむあきさん（仮称）が突然の不正出血に気付いたのは、2025年の前半。すぐに止まったため「更年期",
-      "sources": [
-        {
-          "name": "Yahoo! Japan Science",
-          "link": "https://news.yahoo.co.jp/articles/d8e21a38afe2748ad1f2ed215084cb6dc1951464?source=rss"
-        }
-      ]
-    },
-    {
       "id": "eb4ec4e29788",
       "title": "その発熱、本当にただの風邪？ 国内で再流行の「エムポックス（サル痘）」、症状・潜伏期間・感染経路（All About） - Yahoo!ニュース",
       "published": "2026-12-19T11:45:00+00:00",
-      "summary": "その発熱、本当にただの風邪？ 国内で再流行の「エムポックス（サル痘）」、症状・潜伏期間・感染経路（All About）&nbsp;&nbsp;Yahoo!ニュースその発熱、本当にただの風邪？ 国内で再流行の「エムポックス（サル痘）」、症状・潜伏期間・感染経路&nbsp;&nbsp;au Webポータル",
+      "summary": "その発熱、本当にただの風邪？ 国内で再流行の「エムポックス（サル痘）」、症状・潜伏期間・感染経路（All About）&nbsp;&nbsp;Yahoo!ニュースGoogle ニュースで見出しと意見をもっと見る",
       "sources": [
         {
           "name": "Yahoo!ニュース",
@@ -945,7 +993,7 @@
       "id": "350dba3627ba",
       "title": "麻しん（はしか）患者が感染可能期間に村上市や新発田市の8施設を訪問していたことが判明 県が施設を公表《新潟》 - 日テレNEWS NNN",
       "published": "2026-12-18T06:05:00+00:00",
-      "summary": "麻しん（はしか）患者が感染可能期間に村上市や新発田市の8施設を訪問していたことが判明 県が施設を公表《新潟》&nbsp;&nbsp;日テレNEWS NNN【はしか患者が新潟県内を訪問】スーパーや飲食店などを利用、県が施設名と時間帯を公表&nbsp;&nbsp;にいがた経済新聞他県の麻疹（はしか）患者に新潟県の来訪歴…県などが利用施設公表し、注意呼びかけ&nbsp;&nbsp;新潟日報はしか感染者が北杜市の2施設利用 今月12日午後 同時間帯の利用者は注意を 山梨（YBS山梨放送）&nbsp;&nbsp;Yahoo!ニュース他県の麻疹（はしか）患者、発症直前に長岡市を訪問 県が注意喚起&nbsp;&nbsp;47NEWS",
+      "summary": "麻しん（はしか）患者が感染可能期間に村上市や新発田市の8施設を訪問していたことが判明 県が施設を公表《新潟》&nbsp;&nbsp;日テレNEWS NNNGoogle ニュースで見出しと意見をもっと見る",
       "sources": [
         {
           "name": "日テレNEWS NNN",
@@ -954,14 +1002,74 @@
       ]
     },
     {
-      "id": "230952a82ab4",
-      "title": "細菌が自ら死滅してウイルスの感染拡大を防ぐ仕組みを解明 | プレスリリース | JAMSTEC | 海洋研究開発機構 - Japan Agency for Marine-Earth Science and Technology",
-      "published": "2026-12-18T05:15:17+00:00",
-      "summary": "細菌が自ら死滅してウイルスの感染拡大を防ぐ仕組みを解明 | プレスリリース | JAMSTEC | 海洋研究開発機構&nbsp;&nbsp;Japan Agency for Marine-Earth Science and Technology",
+      "id": "fd1a09034d77",
+      "title": "レーザー光でがん兆候を発見する新技術、大腸がん研究で…照射から結果まで「5分」認知症や感染症などに応用も - Yahoo!ニュース",
+      "published": "2026-12-18T03:43:54+00:00",
+      "summary": "レーザー光でがん兆候を発見する新技術、大腸がん研究で…照射から結果まで「5分」認知症や感染症などに応用も&nbsp;&nbsp;Yahoo!ニュース",
       "sources": [
         {
-          "name": "Japan Agency for Marine-Earth Science and Technology",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aLUlueTlYVXd5c0RMNDVFUlN1OEEyZXY3d0hfTzBqUW02aUx3aXFhSEV5OEY0VGN3ZDUxMmVjSjR2RWJFakRBYUk3bVprQnVSSzRROVRST1hZWFhqT3JEd2I3Y3pYWGtP?oc=5"
+          "name": "Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfandzWWZOZlNTREYycE5zaFRUOGFSX3lYMDVBV1hBbVZLSjAxeUlLc3UwNDhuSlktMzRDZV9BS3ZmWFFBeTBBVjJBVDVsQWlOZ2hQV041Z2l2cHNsZHVtdTYybzlxZllQXzRkYTZTd0VIdy1reHduMVhhZUFrblE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "44c94a7cf8dc",
+      "title": "「『半うつ』のサインを見逃さない──頑張りすぎてしまう働き方を考える」 メンタルヘルスラボ主催のウェビナー - 電通報",
+      "published": "2026-12-17T20:56:00+00:00",
+      "summary": "「『半うつ』のサインを見逃さない──頑張りすぎてしまう働き方を考える」 メンタルヘルスラボ主催のウェビナー&nbsp;&nbsp;電通報",
+      "sources": [
+        {
+          "name": "電通報",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1GTG1tS3EwVUpkbHE1NG9nM0dWMnFyZGV3MXk0ZktmblpJc3pESTN2UjE5anczTVVILWRWcjVUVU9kT0JyTDJvX0hEN0E?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "0347a00c8afc",
+      "title": "「地球上で最も恐ろしいウイルス」とは何なのか？ - GIGAZINE",
+      "published": "2026-12-17T11:00:00+00:00",
+      "summary": "「地球上で最も恐ろしいウイルス」とは何なのか？&nbsp;&nbsp;GIGAZINE",
+      "sources": [
+        {
+          "name": "GIGAZINE",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBUMTM2YzI4NWQyM1pnSmFMUGxYTkhlOTcxUWJ0alZEWkhHQnlpS2o3UDd4dFlTdm5tMWpweF9wYkp1RE5NYk1jelZjMllGMElpcWRFSTRtQ2ZWWWNTaG9BaVlDN0lxQzBvUm80WWdrREJXRWUxSk1uLXFR?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "5ca50bedd1a2",
+      "title": "東大、天然物創薬に向けた新たなプラットフォームを開発 - 日本経済新聞",
+      "published": "2026-12-17T07:45:35+00:00",
+      "summary": "東大、天然物創薬に向けた新たなプラットフォームを開発&nbsp;&nbsp;日本経済新聞",
+      "sources": [
+        {
+          "name": "日本経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHSzdfcGFwd2p2ZHpVWUpWSklTMVVITDZldmtqN1ZKVVRYWlFOOHZXLV9aMzhXYXpQZEo5QkxKMGxBZW8yM21JQkFjWjlMaUpuV1VCTTZNTDZ4OGJ4cG5CX090TzVjUFdwRTRybA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ea644b1ca7c8",
+      "title": "免疫学：疾患発症時の食餌は組織炎症記憶を決定する - Nature Asia",
+      "published": "2026-12-17T06:43:31+00:00",
+      "summary": "免疫学：疾患発症時の食餌は組織炎症記憶を決定する&nbsp;&nbsp;Nature Asia",
+      "sources": [
+        {
+          "name": "Nature Asia",
+          "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNTXJNVXFLa3oxa1VBeUtWdVJ3ajdaR0tBSmFuOEFpWXF2Nk1NRGtuOWFqYnJXUUVZZnhmdDZTLTFmb0NSTmxmMDBvdWZrREtUQ3E2WGFVRl8wWHpqWjl3VGxCeWRrRE54WENVSXMzQWY2YWZtcUhuUmZ0eGlZdnB2Q29qUkp4djJNRFhNZTM0Q2tmdmNucVpLWkFGVzhhRXZ4Uk1ZOUx0dVJXMHVTR1hmX0JJYm5yZWZ1cnhkYmp4X0VBeUZmdzZIU0RLakxRbE5jLVlJVWtxdm1VbjJTZ1FaZTZaalY4NW1TOGtDYWdvWXFHUjhuSF9nbEJLSEl3a0ZXT1lKc1JJOW9DclBNbm9ITWdwdU5RNjJCUE0tT2dNbDluLTlTTjhyRDFDUEFQMWpoeFg0NWxtaDc4R08zQ2w3UXhTS0pINU11bHVabXRZY01zeW1ibGdTWHJVLW5ZbTh5bVA2eWZDbw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "4eb26f427405",
+      "title": "「若年性アルツハイマー」は“65歳未満”で発症する？初期症状と日常生活の変化 (2026年12月17日掲載) - ライブドアニュース",
+      "published": "2026-12-17T02:30:10+00:00",
+      "summary": "「若年性アルツハイマー」は“65歳未満”で発症する？初期症状と日常生活の変化 (2026年12月17日掲載)&nbsp;&nbsp;ライブドアニュース軽度認知症 冷蔵庫内の様子で気づくことも&nbsp;&nbsp;産経ニュース軽度認知障害で日常を維持には 介護支援・生活改善が大切 脳を知る（産経新聞）&nbsp;&nbsp;Yahoo!ニュース",
+      "sources": [
+        {
+          "name": "ライブドアニュース",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAySHpnbGZsTzA1ZkV0T0wycXJYZzBaeUJzWU1aTXFzeThIRkRiX3ZKQUtFUFlVNElCTmJ4aGZuWXBqaFlLY1Fxd1dSRlBOSGhaZ1pvTVhEZGRRaXRCVlE?oc=5"
         }
       ]
     },
@@ -981,35 +1089,11 @@
       "id": "efe0b0135ac3",
       "title": "大学生のHPVワクチン接種率、男性は3.2％で女性の約20分の1－中部大 - QLifePro",
       "published": "2026-12-17T00:00:00+00:00",
-      "summary": "大学生のHPVワクチン接種率、男性は3.2％で女性の約20分の1－中部大&nbsp;&nbsp;QLifeProHPVワクチン接種の推進「徹底的にやりたい」 都医・尾﨑会長 | 日刊薬業 - 医薬品産業の総合情報サイト&nbsp;&nbsp;日刊薬業",
+      "summary": "大学生のHPVワクチン接種率、男性は3.2％で女性の約20分の1－中部大&nbsp;&nbsp;QLifePro第13回 NIKKEI感染症会議 不安定化する世界で日本に求められるのは？ Session MSD｜日本経済新聞 電子版特集（PR）&nbsp;&nbsp;ps.nikkei.com",
       "sources": [
         {
           "name": "QLifePro",
           "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE52OTZQenFuRFBxR09FRkU0am9Edm1KaDJkRnJhS0F0MTFuek5LWXh0OEwxYlc4b0lEdGNPajNQSjlBbW9vZ3MxZ2NCSGIwZk81Y2N3aG9aQXFwcHJvRXdRUnBHUUJoNkdFUUNPMnFaNDlydw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "cef4ac2d00a9",
-      "title": "［日本イーライリリー］アルツハイマー病は発症前から脳に変化あり。専門医が語る「脳の健康」 のヒント - 家庭画報",
-      "published": "2026-12-16T22:31:05+00:00",
-      "summary": "［日本イーライリリー］アルツハイマー病は発症前から脳に変化あり。専門医が語る「脳の健康」 のヒント&nbsp;&nbsp;家庭画報軽度認知症 冷蔵庫内の様子で気づくことも&nbsp;&nbsp;産経ニュース軽度認知障害で日常を維持には 介護支援・生活改善が大切 脳を知る（産経新聞）&nbsp;&nbsp;Yahoo!ニュース",
-      "sources": [
-        {
-          "name": "家庭画報",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zdmY3Wk03cG1RWXY3cUV4N1E3MmRjQkNOQXJvdWhIR012Q1Q3RjEzR1NRbm1OVFRhbFBqamg5X0NuSHZUdEhsVnhrZi1iWlIxZVE?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "0b1a133b5afa",
-      "title": "高齢発症てんかんは少量の薬で止められる！ 選択される5剤とは - 日経メディカル",
-      "published": "2026-12-16T14:45:05+00:00",
-      "summary": "高齢発症てんかんは少量の薬で止められる！ 選択される5剤とは&nbsp;&nbsp;日経メディカル",
-      "sources": [
-        {
-          "name": "日経メディカル",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB1VTdVV2tuNF91Z01sTVJKMVJFYVNJWml6LVNBTU5iVXE1bDFlUEpMSlNTeTZlVHFwVmNBWE9pOFhGWWo1ZDF1TkZBbk9XOU9XdFp0T1RKRXVXb1EzZzYtUHVuSGk3bjAwRldnMC1WYTlUdnFRS0gzMw?oc=5"
         }
       ]
     }

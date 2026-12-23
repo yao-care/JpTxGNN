@@ -461,13 +461,13 @@
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳がん (female breast carcinoma) 関連ニュース",
+      "url": "/news/myeloid-leukemia/",
+      "title": "白血病 (myeloid leukemia) 関連ニュース",
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "白血病 (myeloid leukemia) 関連ニュース",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳がん (female breast carcinoma) 関連ニュース",
       "count": 50
     },
     {
@@ -792,7 +792,12 @@
     {
       "url": "/news/biperiden/",
       "title": "Biperiden 関連ニュース",
-      "count": 12
+      "count": 13
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "注意欠如多動症 (attention deficit-hyperactivity disorder) 関連ニュース",
+      "count": 4
     },
     {
       "url": "/news/paralysis-agitans-juvenile-of-hunt/",
@@ -802,11 +807,6 @@
     {
       "url": "/news/myelitis/",
       "title": "脊髄炎 (myelitis) 関連ニュース",
-      "count": 3
-    },
-    {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "注意欠如多動症 (attention deficit-hyperactivity disorder) 関連ニュース",
       "count": 3
     },
     {
@@ -1164,13 +1164,13 @@
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳がん (female breast carcinoma) 関連ニュース",
+      "url": "/news/colonic-neoplasm/",
+      "title": "大腸がん (colonic neoplasm) 関連ニュース",
       "count": 50
     },
     {
-      "url": "/news/colonic-neoplasm/",
-      "title": "大腸がん (colonic neoplasm) 関連ニュース",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳がん (female breast carcinoma) 関連ニュース",
       "count": 50
     },
     {
@@ -1196,12 +1196,12 @@
     {
       "url": "/news/ovarian-carcinoma/",
       "title": "卵巣がん (ovarian carcinoma) 関連ニュース",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/rectum-mucinous-adenocarcinoma/",
       "title": "直腸がん (rectum mucinous adenocarcinoma) 関連ニュース",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/carfilzomib/": [
@@ -1570,7 +1570,7 @@
     {
       "url": "/news/clomipramine/",
       "title": "Clomipramine 関連ニュース",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -1585,7 +1585,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "注意欠如多動症 (attention deficit-hyperactivity disorder) 関連ニュース",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/clonazepam/": [
@@ -1963,52 +1963,52 @@
     {
       "url": "/news/diazepam/",
       "title": "ホリゾン錠５ｍｇ（選） 関連ニュース",
-      "count": 46
+      "count": 47
     },
     {
       "url": "/news/diazepam/",
       "title": "ホリゾン錠５ｍｇ（選） 関連ニュース",
-      "count": 46
+      "count": 47
     },
     {
       "url": "/news/diazepam/",
       "title": "ホリゾン錠５ｍｇ（選） 関連ニュース",
-      "count": 46
+      "count": 47
     },
     {
       "url": "/news/diazepam/",
       "title": "ホリゾン錠５ｍｇ（選） 関連ニュース",
-      "count": 46
+      "count": 47
     },
     {
       "url": "/news/diazepam/",
       "title": "ホリゾン錠５ｍｇ（選） 関連ニュース",
-      "count": 46
+      "count": 47
     },
     {
       "url": "/news/diazepam/",
       "title": "ホリゾン錠５ｍｇ（選） 関連ニュース",
-      "count": 46
+      "count": 47
     },
     {
       "url": "/news/diazepam/",
       "title": "ホリゾン錠５ｍｇ（選） 関連ニュース",
-      "count": 46
+      "count": 47
     },
     {
       "url": "/news/diazepam/",
       "title": "ホリゾン錠５ｍｇ（選） 関連ニュース",
-      "count": 46
+      "count": 47
     },
     {
       "url": "/news/diazepam/",
       "title": "ホリゾン錠５ｍｇ（選） 関連ニュース",
-      "count": 46
+      "count": 47
     },
     {
       "url": "/news/diazepam/",
       "title": "ホリゾン錠５ｍｇ（選） 関連ニュース",
-      "count": 46
+      "count": 47
     }
   ],
   "/drugs/diclofenac/": [
@@ -2084,12 +2084,17 @@
     {
       "url": "/news/disopyramide/",
       "title": "Disopyramide 関連ニュース",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/arrhythmia/",
       "title": "動悸 (arrhythmia) 関連ニュース",
       "count": 6
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "注意欠如多動症 (attention deficit-hyperactivity disorder) 関連ニュース",
+      "count": 4
     },
     {
       "url": "/news/trichotillomania/",
@@ -2100,11 +2105,6 @@
       "url": "/news/atrial-fibrillation/",
       "title": "不整脈 (atrial fibrillation) 関連ニュース",
       "count": 4
-    },
-    {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "注意欠如多動症 (attention deficit-hyperactivity disorder) 関連ニュース",
-      "count": 3
     }
   ],
   "/drugs/docetaxel/": [
@@ -2114,13 +2114,13 @@
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳がん (female breast carcinoma) 関連ニュース",
+      "url": "/news/generic-cancer/",
+      "title": "がん 関連ニュース",
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "がん 関連ニュース",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳がん (female breast carcinoma) 関連ニュース",
       "count": 50
     },
     {
@@ -2146,7 +2146,7 @@
     {
       "url": "/news/ovarian-carcinoma/",
       "title": "卵巣がん (ovarian carcinoma) 関連ニュース",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/esophageal-cancer/",
@@ -2207,11 +2207,6 @@
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳がん (female breast carcinoma) 関連ニュース",
-      "count": 50
-    },
-    {
       "url": "/news/generic-cancer/",
       "title": "がん 関連ニュース",
       "count": 50
@@ -2219,6 +2214,11 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "白血病 (myeloid leukemia) 関連ニュース",
+      "count": 50
+    },
+    {
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳がん (female breast carcinoma) 関連ニュース",
       "count": 50
     },
     {
@@ -2474,13 +2474,13 @@
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳がん (female breast carcinoma) 関連ニュース",
+      "url": "/news/myeloid-leukemia/",
+      "title": "白血病 (myeloid leukemia) 関連ニュース",
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "白血病 (myeloid leukemia) 関連ニュース",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳がん (female breast carcinoma) 関連ニュース",
       "count": 50
     },
     {
@@ -2506,7 +2506,7 @@
     {
       "url": "/news/ovarian-carcinoma/",
       "title": "卵巣がん (ovarian carcinoma) 関連ニュース",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/urinary-bladder-cancer/",
@@ -2943,7 +2943,7 @@
     {
       "url": "/news/liver-sarcoma/",
       "title": "肝臓がん (liver sarcoma) 関連ニュース",
-      "count": 28
+      "count": 29
     },
     {
       "url": "/news/non-small-cell-lung-carcinoma/",
@@ -2963,7 +2963,7 @@
     {
       "url": "/news/ovarian-carcinoma/",
       "title": "卵巣がん (ovarian carcinoma) 関連ニュース",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/esophageal-cancer/",
@@ -3088,13 +3088,13 @@
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳がん (female breast carcinoma) 関連ニュース",
+      "url": "/news/colonic-neoplasm/",
+      "title": "大腸がん (colonic neoplasm) 関連ニュース",
       "count": 50
     },
     {
-      "url": "/news/colonic-neoplasm/",
-      "title": "大腸がん (colonic neoplasm) 関連ニュース",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳がん (female breast carcinoma) 関連ニュース",
       "count": 50
     },
     {
@@ -3110,12 +3110,12 @@
     {
       "url": "/news/ovarian-carcinoma/",
       "title": "卵巣がん (ovarian carcinoma) 関連ニュース",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/rectum-mucinous-adenocarcinoma/",
       "title": "直腸がん (rectum mucinous adenocarcinoma) 関連ニュース",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/glimepiride/": [
@@ -5087,7 +5087,7 @@
     {
       "url": "/news/ovarian-carcinoma/",
       "title": "卵巣がん (ovarian carcinoma) 関連ニュース",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/esophageal-cancer/",
@@ -5334,7 +5334,7 @@
     {
       "url": "/news/pramipexole/",
       "title": "Pramipexole 関連ニュース",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/schizophrenia/",
@@ -5342,14 +5342,14 @@
       "count": 18
     },
     {
-      "url": "/news/parkinson-disease/",
-      "title": "パーキンソン病 (Parkinson disease) 関連ニュース",
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "注意欠如多動症 (attention deficit-hyperactivity disorder) 関連ニュース",
       "count": 4
     },
     {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "注意欠如多動症 (attention deficit-hyperactivity disorder) 関連ニュース",
-      "count": 3
+      "url": "/news/parkinson-disease/",
+      "title": "パーキンソン病 (Parkinson disease) 関連ニュース",
+      "count": 4
     }
   ],
   "/drugs/prasugrel/": [
@@ -5809,7 +5809,7 @@
     {
       "url": "/news/ropinirole/",
       "title": "Ropinirole 関連ニュース",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/schizophrenia/",
@@ -5817,21 +5817,21 @@
       "count": 18
     },
     {
-      "url": "/news/parkinson-disease/",
-      "title": "パーキンソン病 (Parkinson disease) 関連ニュース",
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "注意欠如多動症 (attention deficit-hyperactivity disorder) 関連ニュース",
       "count": 4
     },
     {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "注意欠如多動症 (attention deficit-hyperactivity disorder) 関連ニュース",
-      "count": 3
+      "url": "/news/parkinson-disease/",
+      "title": "パーキンソン病 (Parkinson disease) 関連ニュース",
+      "count": 4
     }
   ],
   "/drugs/rotigotine/": [
     {
       "url": "/news/rotigotine/",
       "title": "Rotigotine 関連ニュース",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/schizophrenia/",
@@ -5839,14 +5839,14 @@
       "count": 18
     },
     {
-      "url": "/news/parkinson-disease/",
-      "title": "パーキンソン病 (Parkinson disease) 関連ニュース",
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "注意欠如多動症 (attention deficit-hyperactivity disorder) 関連ニュース",
       "count": 4
     },
     {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "注意欠如多動症 (attention deficit-hyperactivity disorder) 関連ニュース",
-      "count": 3
+      "url": "/news/parkinson-disease/",
+      "title": "パーキンソン病 (Parkinson disease) 関連ニュース",
+      "count": 4
     }
   ],
   "/drugs/safinamide/": [
@@ -6690,7 +6690,7 @@
     {
       "url": "/news/ovarian-carcinoma/",
       "title": "卵巣がん (ovarian carcinoma) 関連ニュース",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/estrogen-receptor-negative-breast-cancer/",
@@ -6864,16 +6864,16 @@
     {
       "url": "/news/trihexyphenidyl/",
       "title": "Trihexyphenidyl 関連ニュース",
-      "count": 6
-    },
-    {
-      "url": "/news/myelitis/",
-      "title": "脊髄炎 (myelitis) 関連ニュース",
-      "count": 3
+      "count": 7
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "注意欠如多動症 (attention deficit-hyperactivity disorder) 関連ニュース",
+      "count": 4
+    },
+    {
+      "url": "/news/myelitis/",
+      "title": "脊髄炎 (myelitis) 関連ニュース",
       "count": 3
     }
   ],
