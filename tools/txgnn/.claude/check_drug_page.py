@@ -289,6 +289,16 @@ def tables(body):
 _NEW = r"(new|nueva|nova|neue|\bny\b|uusi|nouvelle|nuova|baharu|nieuwe|新|신규|الجديد|ใหม่)"
 _PRD = r"(predict|predich|previst|vorhergesagt|forudsagt|ennustettu|prédite|prevista|diramal|voorspeld|predikert|förutsagd|預測|予測|예측|المتوقع|ทำนาย|คาดการณ์)"
 PCT_SCORE = re.compile(r"[（(]\s*9\d[.,]\d{2}\s?[%％٪]|(?<![\d.,])99[.,]\d{2}\s?[%％٪]")
+# 2026-12-24（NZ 藥物動力學區塊試點，另成一組，原條件不動）：藥動學脈絡的百分比不是模型分數
+#   （美國仿單 12.3 節錄「approximately 99.5 to 99.75%) to human plasma proteins」「99.02%) in vitro」等血漿蛋白結合率、
+#   生體可用率、回收率、變異係數）。只在 PCT_SCORE 命中、而且同一行有這些字樣時豁免。
+NOT_PCT_SCORE = re.compile(r"bound to|protein[- ]bind|plasma protein|albumin|glycoprotein|bioavailab|absorb|excret|"
+                           r"recover|eliminat|clearance|metaboli|urine|f[ae]ces|plasma concentration|%CV|"
+                           r"coefficient of variation|half-?life|volume of distribution", re.I)
+
+
+def pct_score_hit(s):
+    return bool(PCT_SCORE.search(norm_digits(s))) and not NOT_PCT_SCORE.search(s)
 PRED_ROW = re.compile(_NEW + ".*" + _PRD + "|" + _PRD + ".*" + _NEW, re.I)
 # 概覽表「原適應症」列（欄名規則同 drug_meta_description.ORIG_LABEL）
 ORIG_ROW = re.compile(r"Original|originaria|originario|Alkuperäinen|原適應症|既存適応症|Ursprüngliche|origen|d.origine|originale|Opprinnelig|Ursprunglig|Oprindelig|Oorspronkelijke|الأصلي|기존 적응증|asal|เดิม", re.I)
@@ -2515,7 +2525,7 @@ def check_page(site, f, cls, want_noindex):
         for s in (sentences(line) if not line.startswith("|") else [line]):
             if score_ctx(s) and not line.startswith("|"):
                 continue  # 上面已判
-            if PCT_SCORE.search(norm_digits(s)):
+            if pct_score_hit(s):   # 2026-12-24：藥動學脈絡的百分比不算（NOT_PCT_SCORE）
                 E("P6", f"本文分數寫成百分比：{s[:60]}")
 
     if data_ok:
