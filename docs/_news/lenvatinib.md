@@ -39,6 +39,36 @@ last_modified_at: 2026-12-24
 
 ## 関連ニュース（50 件）
 
+### [高い人間ドックを受けたから安心は間違い？ 医師が教える、「がんで死なない」ための検診と暮らし方(All About)](https://news.yahoo.co.jp/articles/ce22c57aad75401c02e478fdc26da3de8a0c1634?source=rss)
+
+2026-12-24 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L3）</span>
+
+出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/ce22c57aad75401c02e478fdc26da3de8a0c1634?source=rss) · [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9mTmp4a01LNG1FU3N0T24tTmFhandwRnRVamJuTWZ6Qm5ZSldYMXRzUEhMbnF1UEVPeWxVUmVzbmhiWkhtX0JpUTgwb0pPM1FLQTNNRDQ4N180SE1WSW5fUG14MThidWI1UkQtTzBn?oc=5)
+
+---
+
+### [遺伝性乳がんで診断申請 - 着床前の受精卵、学会審査【医療と健康ニュース】](https://news.google.com/rss/articles/CBMiX0FVX3lxTE43NzV3cDZWNE81R0dKdDMtSjRKV1d3aXhCNXc4czQ4bUJfbElnXzZSMURkalhYNEpWUlpkN2o1Snh0ajVIT2ZRNnFMTWdZeVlOQnA4bHJ2ZGVmZElLTnNB?oc=5)
+
+2026-12-24 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L3）</span>
+
+出典: [奈良新聞](https://news.google.com/rss/articles/CBMiX0FVX3lxTE43NzV3cDZWNE81R0dKdDMtSjRKV1d3aXhCNXc4czQ4bUJfbElnXzZSMURkalhYNEpWUlpkN2o1Snh0ajVIT2ZRNnFMTWdZeVlOQnA4bHJ2ZGVmZElLTnNB?oc=5)
+
+---
+
+### [がん、脳梗塞…山ほど病気をした93歳僧侶が語る「得たもの」：大人の人生相談：日経Gooday（グッデイ）](https://news.google.com/rss/articles/CBMijAFBVV95cUxPeEdsVjJRalhodmd0dTlCSmExSGs5M3hQMWQ4TEtHVkh3OEZGekRlR2F3V2VwZE1hWUhUWE9kNzJjWmdfUXpXazU3TnZUa0xkSlBXUk5GTTRDbFhWS2VHZTljbHdTTy1ibE1ldkJzdjhIQkpDOU1zYTRpTlJJdU1vc1hXVC1DNmYxaVVuQw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L3）</span>
+
+出典: [日経Gooday](https://news.google.com/rss/articles/CBMijAFBVV95cUxPeEdsVjJRalhodmd0dTlCSmExSGs5M3hQMWQ4TEtHVkh3OEZGekRlR2F3V2VwZE1hWUhUWE9kNzJjWmdfUXpXazU3TnZUa0xkSlBXUk5GTTRDbFhWS2VHZTljbHdTTy1ibE1ldkJzdjhIQkpDOU1zYTRpTlJJdU1vc1hXVC1DNmYxaVVuQw?oc=5)
+
+---
+
 ### [ビタミンDはがん患者の生存率とどのように関係しているのでしょうか？](https://news.google.com/rss/articles/CBMilgFBVV95cUxQbEE2TUZtdjN3Q1RSaVV1OTlVdkRSY0JTTE5VaHl0b0NSc0dENGs1cGJjR1U1LXc3b0pZV3k0ZWFrWEQ4cUFwZHBIQ0xtRU50bU5YWmMyUWxVN0kxanpsWEg4NV9UaGJYYXdZODktdGllUnFKQ0xSTDV6MjF3UU5fQWlvMU5QbEZzNFhqQ016Rk55bXU0U1E?oc=5)
 
 2026-12-24 <span class="news-indication-tag">がん</span>
@@ -89,6 +119,16 @@ last_modified_at: 2026-12-24
 
 ---
 
+### [がん死亡者数で2番目に多い大腸がん…内視鏡検査の受診が増えれば、患者も死亡者も減らせる！米国で実証済み](https://news.google.com/rss/articles/CBMif0FVX3lxTFByRW51SExxY2ZTNGFVRjQwc2xqZHV4aVR0RTEwTzUxUjNqTGh3OVRwUE92T2VUcmdxUjI0WVdDUWdBTzY0bFBpWUZ2emxfS0pKMkQ5dy03WU9iYXNldGxIQzlxRllJZXNaNUY4d3hoRFh1RmhnT3dSY2J1RFBGRWM?oc=5)
+
+2026-12-24 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">大腸がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L3）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFByRW51SExxY2ZTNGFVRjQwc2xqZHV4aVR0RTEwTzUxUjNqTGh3OVRwUE92T2VUcmdxUjI0WVdDUWdBTzY0bFBpWUZ2emxfS0pKMkQ5dy03WU9iYXNldGxIQzlxRllJZXNaNUY4d3hoRFh1RmhnT3dSY2J1RFBGRWM?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNMGstTEdSdHFRclhBa0RJNWVnWnp1Tm9Hd0RaY0hnTlRxSnhJSVZGVXZHVGU2ckI0U1ptSldVOXdtTmt2RElCbnhsV2VpZnhRSlpVNndMVkFQQlZPNHgtaWJOdVNrNnVvT0otQkdFMVQ5U2dpbWk1a21uRDc5TnhOdVNNdlV6Q2hsTGhPdzZ3?oc=5)
+
+---
+
 ### [がん死亡者数で2番目に多い大腸がん…内視鏡検査の受診が増えれば、患者も死亡者も減らせる！米国で実証済み](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMHJjakV1VUhxdVhZT0FGQXR1aGhSN0hfdl9Bbk91ajlWUDU1MUZfcDdhNE9IQ2NqVm40cXJ5UGFVNkUzMFBUT2NGRHpKYjBEdjQtLW9mcGF3YV9KU0NpS053S0dtdWlJZS1QckxVa2ZJZjZOZ0tSSThxZjNsYW9JcVNobmM2bG4t?oc=5)
 
 2026-12-24 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肝臓がん</span> <span class="news-indication-tag">大腸がん</span>
@@ -96,16 +136,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L3）</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMHJjakV1VUhxdVhZT0FGQXR1aGhSN0hfdl9Bbk91ajlWUDU1MUZfcDdhNE9IQ2NqVm40cXJ5UGFVNkUzMFBUT2NGRHpKYjBEdjQtLW9mcGF3YV9KU0NpS053S0dtdWlJZS1QckxVa2ZJZjZOZ0tSSThxZjNsYW9JcVNobmM2bG4t?oc=5)
-
----
-
-### [がん死亡者数で2番目に多い大腸がん…内視鏡検査の受診が増えれば、患者も死亡者も減らせる！米国で実証済み](https://news.google.com/rss/articles/CBMif0FVX3lxTFByRW51SExxY2ZTNGFVRjQwc2xqZHV4aVR0RTEwTzUxUjNqTGh3OVRwUE92T2VUcmdxUjI0WVdDUWdBTzY0bFBpWUZ2emxfS0pKMkQ5dy03WU9iYXNldGxIQzlxRllJZXNaNUY4d3hoRFh1RmhnT3dSY2J1RFBGRWM?oc=5)
-
-2026-12-24 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">大腸がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L3）</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFByRW51SExxY2ZTNGFVRjQwc2xqZHV4aVR0RTEwTzUxUjNqTGh3OVRwUE92T2VUcmdxUjI0WVdDUWdBTzY0bFBpWUZ2emxfS0pKMkQ5dy03WU9iYXNldGxIQzlxRllJZXNaNUY4d3hoRFh1RmhnT3dSY2J1RFBGRWM?oc=5)
 
 ---
 
@@ -159,16 +189,6 @@ last_modified_at: 2026-12-24
 
 ---
 
-### [発見が難しい「卵巣がん」、がんになる前に血液で見つけられる可能性か 前がん病変のある人を検出した新研究に注目](https://news.google.com/rss/articles/CBMif0FVX3lxTE5XMEV0X2lXaWt4Zkx0RkphUDZQSWNSdVhrelBrQnM4MFVkRkhDVm4wVC1VYVM2bEUwb1A1R25fNjk2Q2kwa2RRSFpCNG1HYUotNlNpeXB3aC1TVlVndG84NENhZ1A2VW9lbl9FWWp2Z29YMS1yU0V6UGhtaWgwZUU?oc=5)
-
-2026-12-23 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">卵巣がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L3）</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5XMEV0X2lXaWt4Zkx0RkphUDZQSWNSdVhrelBrQnM4MFVkRkhDVm4wVC1VYVM2bEUwb1A1R25fNjk2Q2kwa2RRSFpCNG1HYUotNlNpeXB3aC1TVlVndG84NENhZ1A2VW9lbl9FWWp2Z29YMS1yU0V6UGhtaWgwZUU?oc=5)
-
----
-
 ### [発見が難しい「卵巣がん」、がんになる前に血液で見つけられる可能性か 前がん病変のある人を検出した新研究に注目](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOExJQWJUS1lxT25iT2V4N2hDZkJuTkRlOE9ncnFidjczN0tGTnAxd0J3LTZxSEExM255RWpLWEZIWThmM1NkdmtmU3BXWWxaT2daNWNQaEFKbXJjZmZrdkRRT2tkaERwaWwzRnQ4VENPX243MHpua2tuZThVeFBOYmx2alFiaEJy?oc=5)
 
 2026-12-23 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">卵巣がん</span>
@@ -176,6 +196,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L3）</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOExJQWJUS1lxT25iT2V4N2hDZkJuTkRlOE9ncnFidjczN0tGTnAxd0J3LTZxSEExM255RWpLWEZIWThmM1NkdmtmU3BXWWxaT2daNWNQaEFKbXJjZmZrdkRRT2tkaERwaWwzRnQ4VENPX243MHpua2tuZThVeFBOYmx2alFiaEJy?oc=5)
+
+---
+
+### [発見が難しい「卵巣がん」、がんになる前に血液で見つけられる可能性か 前がん病変のある人を検出した新研究に注目](https://news.google.com/rss/articles/CBMif0FVX3lxTE5XMEV0X2lXaWt4Zkx0RkphUDZQSWNSdVhrelBrQnM4MFVkRkhDVm4wVC1VYVM2bEUwb1A1R25fNjk2Q2kwa2RRSFpCNG1HYUotNlNpeXB3aC1TVlVndG84NENhZ1A2VW9lbl9FWWp2Z29YMS1yU0V6UGhtaWgwZUU?oc=5)
+
+2026-12-23 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">卵巣がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L3）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5XMEV0X2lXaWt4Zkx0RkphUDZQSWNSdVhrelBrQnM4MFVkRkhDVm4wVC1VYVM2bEUwb1A1R25fNjk2Q2kwa2RRSFpCNG1HYUotNlNpeXB3aC1TVlVndG84NENhZ1A2VW9lbl9FWWp2Z29YMS1yU0V6UGhtaWgwZUU?oc=5)
 
 ---
 
@@ -506,36 +536,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">対応：「悪性腫瘍」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L3）</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSVFuQ1NURnJLdUNKbTJGbnpodjhkc2F6N01PNTZ0SDhub3ZhUGZ6Tjg1eXllcWdkUlgyd0hjYXFyTTc0VHlWZFVwd19LWUVveElyeWhMU2dYYVBOaWdDbUhjMkFMbFc5cUZsOEZMQ3JselVSbFp4d29CVzNOTUVYcnhKNEVmR0ZwSl9ud1FudjV4RkxmbHJxQlFXTQ?oc=5)
-
----
-
-### [日本の腫瘍内科を切り開いた肺がん治療のパイオニア 中川和彦氏を特集 DOCTOR'S MAGAZINE ドクターズマガジン11月号発刊](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mWkp1NWJFaktYSTJ0NjRSTEVzNnNPZWxHdXlRTU82dG53aWRzMDUzOTNpQ0dKcEh6b2VSZkFITTFyMDAzcVBRWG9ac3Jxa1p5S3ZKbTQwbWVSTHM?oc=5)
-
-2026-12-21 <span class="news-indication-tag">腫瘍</span> <span class="news-indication-tag">肺がん</span>
-
-<span class="news-basis">対応：「腫瘍」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L3）</span>
-
-出典: [朝日新聞](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mWkp1NWJFaktYSTJ0NjRSTEVzNnNPZWxHdXlRTU82dG53aWRzMDUzOTNpQ0dKcEh6b2VSZkFITTFyMDAzcVBRWG9ac3Jxa1p5S3ZKbTQwbWVSTHM?oc=5)
-
----
-
-### [頬の腫瘍を取り除くための手術を2回受けたものの失敗に終わり、医師たちは彼女の歯から発生した感染症を発見した。](https://news.google.com/rss/articles/CBMinwFBVV95cUxQUFVQZTJMN0lGb0kxZXZ5eHktV3J4TzRGMVpYZnVvWjJOSUhkd3hWbjVnM0gyRDcyYXB3YXpPYUd3MFpITmNJWURJaEFIZjBvTDZBdEphc0lDeTZDMUU4S1p2cUtCTTRoVlV4cWZuQUg3RTdnbkxfNGN4bWNXby1tTjJRbWQxdWttQWhQZEFaZlpLcEVhdnY3VDIzcU5xaHc?oc=5)
-
-2026-12-21 <span class="news-indication-tag">腫瘍</span>
-
-<span class="news-basis">対応：「腫瘍」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L3）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxQUFVQZTJMN0lGb0kxZXZ5eHktV3J4TzRGMVpYZnVvWjJOSUhkd3hWbjVnM0gyRDcyYXB3YXpPYUd3MFpITmNJWURJaEFIZjBvTDZBdEphc0lDeTZDMUU4S1p2cUtCTTRoVlV4cWZuQUg3RTdnbkxfNGN4bWNXby1tTjJRbWQxdWttQWhQZEFaZlpLcEVhdnY3VDIzcU5xaHc?oc=5)
-
----
-
-### [【杉並区 志村よしあき】がん検診は、お早めの予約を](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Cay1FZWZCTTZUTDY2YVFMOTlHM1p4TkZBYU9ENGxRWjlzQld1dUJpMUpkUEJ6ZXZFeDdEdHpaM0NaYzhzc1BlYnQxcDFpVEM4a2ZzOEhWWnFWOHNlbEpv?oc=5)
-
-2026-12-21 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「脂肪肉腫 (liposarcoma)」（L3）</span>
-
-出典: [選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Cay1FZWZCTTZUTDY2YVFMOTlHM1p4TkZBYU9ENGxRWjlzQld1dUJpMUpkUEJ6ZXZFeDdEdHpaM0NaYzhzc1BlYnQxcDFpVEM4a2ZzOEhWWnFWOHNlbEpv?oc=5)
 
 ---
 

@@ -33,11 +33,27 @@ last_modified_at: 2026-12-24
 
 ## 関連ニュース（50 件）
 
-### [がん死亡者数で2番目に多い大腸がん…内視鏡検査の受診が増えれば、患者も死亡者も減らせる！米国で実証済み](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMHJjakV1VUhxdVhZT0FGQXR1aGhSN0hfdl9Bbk91ajlWUDU1MUZfcDdhNE9IQ2NqVm40cXJ5UGFVNkUzMFBUT2NGRHpKYjBEdjQtLW9mcGF3YV9KU0NpS053S0dtdWlJZS1QckxVa2ZJZjZOZ0tSSThxZjNsYW9JcVNobmM2bG4t?oc=5)
+### [松本人志、大腸がん患い“医師から注意された食べ物” プロテインにも「結構入っていたり…」](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9za05peFA5eHhTVDV3TFhuS2xabnVmUUpKMnRJZkdQQlJDQm5PZWdkeDNvWnBkRzBCT1R2c1N2ZHZTQQ?oc=5)
 
 2026-12-24
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMHJjakV1VUhxdVhZT0FGQXR1aGhSN0hfdl9Bbk91ajlWUDU1MUZfcDdhNE9IQ2NqVm40cXJ5UGFVNkUzMFBUT2NGRHpKYjBEdjQtLW9mcGF3YV9KU0NpS053S0dtdWlJZS1QckxVa2ZJZjZOZ0tSSThxZjNsYW9JcVNobmM2bG4t?oc=5)
+出典: [モデルプレス](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9za05peFA5eHhTVDV3TFhuS2xabnVmUUpKMnRJZkdQQlJDQm5PZWdkeDNvWnBkRzBCT1R2c1N2ZHZTQQ?oc=5)
+
+---
+
+### [「必殺」鍛冶屋の政の現在の姿「花の70代」突入を報告 大腸がん手術から8年「今でもネオショッカー倒せそう」](https://news.google.com/rss/articles/CBMiUEFVX3lxTE95THRLWktGdWRmZksyOHdiSGgwcXhiSjB6ZGdleVhvN0RCdC1xbjhNUXBXbnU1REUzVENHSVdHekhpYy1QckY5SWVRS1pjU2k5?oc=5)
+
+2026-12-24
+
+出典: [よろず〜ニュース](https://news.google.com/rss/articles/CBMiUEFVX3lxTE95THRLWktGdWRmZksyOHdiSGgwcXhiSjB6ZGdleVhvN0RCdC1xbjhNUXBXbnU1REUzVENHSVdHekhpYy1QckY5SWVRS1pjU2k5?oc=5)
+
+---
+
+### [松本人志さん、大腸がん闘病で医師から控えるよう言われた食品明かす - Dosya Haber](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zNFFnckFGemNZOG9VazUzRzJUQVVhZkJ1emZtYW1YbHgyWnljUXFhQW0zSXB3R21LUG9oM1lYVVg5YkVlM1RhMThhSkg3X19Wczc2T2FmTTFsdWNXLXlsZWxaNG0?oc=5)
+
+2026-12-24
+
+出典: [Dosya Haber](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zNFFnckFGemNZOG9VazUzRzJUQVVhZkJ1emZtYW1YbHgyWnljUXFhQW0zSXB3R21LUG9oM1lYVVg5YkVlM1RhMThhSkg3X19Wczc2T2FmTTFsdWNXLXlsZWxaNG0?oc=5)
 
 ---
 
@@ -45,7 +61,15 @@ last_modified_at: 2026-12-24
 
 2026-12-24
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFByRW51SExxY2ZTNGFVRjQwc2xqZHV4aVR0RTEwTzUxUjNqTGh3OVRwUE92T2VUcmdxUjI0WVdDUWdBTzY0bFBpWUZ2emxfS0pKMkQ5dy03WU9iYXNldGxIQzlxRllJZXNaNUY4d3hoRFh1RmhnT3dSY2J1RFBGRWM?oc=5)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFByRW51SExxY2ZTNGFVRjQwc2xqZHV4aVR0RTEwTzUxUjNqTGh3OVRwUE92T2VUcmdxUjI0WVdDUWdBTzY0bFBpWUZ2emxfS0pKMkQ5dy03WU9iYXNldGxIQzlxRllJZXNaNUY4d3hoRFh1RmhnT3dSY2J1RFBGRWM?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNMGstTEdSdHFRclhBa0RJNWVnWnp1Tm9Hd0RaY0hnTlRxSnhJSVZGVXZHVGU2ckI0U1ptSldVOXdtTmt2RElCbnhsV2VpZnhRSlpVNndMVkFQQlZPNHgtaWJOdVNrNnVvT0otQkdFMVQ5U2dpbWk1a21uRDc5TnhOdVNNdlV6Q2hsTGhPdzZ3?oc=5)
+
+---
+
+### [がん死亡者数で2番目に多い大腸がん…内視鏡検査の受診が増えれば、患者も死亡者も減らせる！米国で実証済み](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMHJjakV1VUhxdVhZT0FGQXR1aGhSN0hfdl9Bbk91ajlWUDU1MUZfcDdhNE9IQ2NqVm40cXJ5UGFVNkUzMFBUT2NGRHpKYjBEdjQtLW9mcGF3YV9KU0NpS053S0dtdWlJZS1QckxVa2ZJZjZOZ0tSSThxZjNsYW9JcVNobmM2bG4t?oc=5)
+
+2026-12-24
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMHJjakV1VUhxdVhZT0FGQXR1aGhSN0hfdl9Bbk91ajlWUDU1MUZfcDdhNE9IQ2NqVm40cXJ5UGFVNkUzMFBUT2NGRHpKYjBEdjQtLW9mcGF3YV9KU0NpS053S0dtdWlJZS1QckxVa2ZJZjZOZ0tSSThxZjNsYW9JcVNobmM2bG4t?oc=5)
 
 ---
 
@@ -406,30 +430,6 @@ last_modified_at: 2026-12-24
 2026-12-12
 
 出典: [毎日新聞](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfQ3RQaDlEV2JCYnJNZndkUkxLRWNYa0xPV0RSVE1SOVJwWkJfTWZIU1ZHTnoyX3NXek4wcC1qVC00dExtQThCTVQ3aE5jZW9zX2VyMkpJSnZjM0lsRl9hRlUyYUN4akdr?oc=5)
-
----
-
-### [Cartography CEOケビン・パーカー氏、腫瘍学は標的あたり10薬剤で新規標的が不足——Keytrudaが届かない大腸がんの95%を対象にLY6G6Dから着手 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zMnRmWWlBZGxXVmFaT0J0My1DTVlMSUM5OS1GR0tCV0NfQm4zVVZXb1VBRk1HbHVma0ItWklXQU5vNjNVRG8zekp2M2thOHQ5aTFpWG83Rm9Mdw?oc=5)
-
-2026-12-12
-
-出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zMnRmWWlBZGxXVmFaT0J0My1DTVlMSUM5OS1GR0tCV0NfQm4zVVZXb1VBRk1HbHVma0ItWklXQU5vNjNVRG8zekp2M2thOHQ5aTFpWG83Rm9Mdw?oc=5)
-
----
-
-### [大腸がん：症状が出るまで待たずに検査を受けましょう。](https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ01QenQ4bmRjdlJtR2V4SllkQm4tYjZub0xCVVJ4blBVcnd2eldfQzM0RHpoODl5ZEEtU1VoVS0ydTF4M05rdlZRbW83VndFTDRQZTZEOGRaNTZFOUNBbEx5M3l1ZDFBRV9NZTNwQ2tnZjNoM04yYjROczJ5X3BtTzV5NTRZcUJUSWdMbg?oc=5)
-
-2026-12-11
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ01QenQ4bmRjdlJtR2V4SllkQm4tYjZub0xCVVJ4blBVcnd2eldfQzM0RHpoODl5ZEEtU1VoVS0ydTF4M05rdlZRbW83VndFTDRQZTZEOGRaNTZFOUNBbEx5M3l1ZDFBRV9NZTNwQ2tnZjNoM04yYjROczJ5X3BtTzV5NTRZcUJUSWdMbg?oc=5)
-
----
-
-### [その一歩が、いのちと毎日を守る。大腸がん検診の大切さを発信 - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTFBCLTJKRjB4SDZWb2tkMm40c1k1eXo1bHhYdEtZVVNkd1NFdXBMSTVqYml5YzhHNlcwQmJ4M055cFRxR1V3anhqLUNhSnpESFpkOXZuZnM1aTBkT0FjUVBnbEJTMFBvSXZ3ZHc?oc=5)
-
-2026-12-11
-
-出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTFBCLTJKRjB4SDZWb2tkMm40c1k1eXo1bHhYdEtZVVNkd1NFdXBMSTVqYml5YzhHNlcwQmJ4M055cFRxR1V3anhqLUNhSnpESFpkOXZuZnM1aTBkT0FjUVBnbEJTMFBvSXZ3ZHc?oc=5)
 
 ---
 

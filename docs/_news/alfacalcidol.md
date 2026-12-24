@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Alfacalcidol に関するニュースは？">
-<strong>Alfacalcidol</strong> には現在 <strong>13 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
+<strong>Alfacalcidol</strong> には現在 <strong>14 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/alfacalcidol/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（13 件）
+## 関連ニュース（14 件）
 
 ### [「便秘と下痢」の両方がある人は“慢性腎臓病”のリスクが約1.24倍 なりやすい人の特徴を医師が解説(メディカルドック)](https://news.yahoo.co.jp/articles/5b4660fba28d764935cb461a82d2fe903b2c162a?source=rss)
 
@@ -54,6 +54,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">対応：「慢性腎臓病」→ 既存の適応症</span>
 
 出典: [더파마뉴스](https://news.google.com/rss/articles/CBMitwFBVV95cUxNMVF5RFFQV3JfTGxSWFJpRVhURkd4aGJ6cnBPckZwMVdBUTVvLWItNGIweWlPdFMtS0NJUFpmQ1p6YXMxdlFhcFlURnRvbFJRcTVuRWFSeDFzLVBZVC1VVk9WbkFUM0dCLTltMkFna1NjMGNIbk02YWZwcmRXZjJfWF9URElNUEhmNHVSdG5nbHhPanB1enV2NzJrd0RtVVZJLTlNSUk4RnEtRkNCYW5UYXBTTlM5Szg?oc=5)
+
+---
+
+### [腎臓の働きとは？ 血液の濾過や尿の生成、血圧・骨を守る仕組み【Tarzan】（Tarzan Web）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1VaUY4R0h3akxodnBES3ByMWZpdG1VbHFkdW90ZmkxSHNnbjJCVHJUZE1nVFlGY3RYZkNfbkpDSXlLZEFTYW5RWGl4aFdsSDlGUzdFTnJqZkdXb2VtRWI0elhQXzRZT01nMnVHSXBxZmt5ZlhyaDhsQ3VKNnBrR2M?oc=5)
+
+2026-12-20 <span class="news-indication-tag">慢性腎臓病</span>
+
+<span class="news-basis">対応：「慢性腎臓病」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1VaUY4R0h3akxodnBES3ByMWZpdG1VbHFkdW90ZmkxSHNnbjJCVHJUZE1nVFlGY3RYZkNfbkpDSXlLZEFTYW5RWGl4aFdsSDlGUzdFTnJqZkdXb2VtRWI0elhQXzRZT01nMnVHSXBxZmt5ZlhyaDhsQ3VKNnBrR2M?oc=5)
 
 ---
 

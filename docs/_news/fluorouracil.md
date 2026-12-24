@@ -44,6 +44,16 @@ last_modified_at: 2026-12-24
 
 ## 関連ニュース（50 件）
 
+### [遺伝性乳がんで診断申請 - 着床前の受精卵、学会審査【医療と健康ニュース】](https://news.google.com/rss/articles/CBMiX0FVX3lxTE43NzV3cDZWNE81R0dKdDMtSjRKV1d3aXhCNXc4czQ4bUJfbElnXzZSMURkalhYNEpWUlpkN2o1Snh0ajVIT2ZRNnFMTWdZeVlOQnA4bHJ2ZGVmZElLTnNB?oc=5)
+
+2026-12-24 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [奈良新聞](https://news.google.com/rss/articles/CBMiX0FVX3lxTE43NzV3cDZWNE81R0dKdDMtSjRKV1d3aXhCNXc4czQ4bUJfbElnXzZSMURkalhYNEpWUlpkN2o1Snh0ajVIT2ZRNnFMTWdZeVlOQnA4bHJ2ZGVmZElLTnNB?oc=5)
+
+---
+
 ### [PIK3CA遺伝子変異陽性でHR陽性HER2陰性の手術不能または再発乳癌に経口PI3Kα選択的阻害薬イナボリシブが承認申請](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMFBVd1VRR1JwWG5GZGxsREFiVGplMFlqX0hoX210QlVHVEhJczFZazRFWUY2T2tyLXRkallUdzMxWldicUZNU19tWDdNdW43cmw5VjJYalV0UFN4MkZLZ2FnSWRnNi1XOXlOOWNoTmpxWDVjNGVWUWtsX2tGU2tITmVfWk5vcXVi?oc=5)
 
 2026-12-24 <span class="news-indication-tag">乳癌</span>
@@ -194,16 +204,6 @@ last_modified_at: 2026-12-24
 
 ---
 
-### [発見が難しい「卵巣がん」、がんになる前に血液で見つけられる可能性か 前がん病変のある人を検出した新研究に注目](https://news.google.com/rss/articles/CBMif0FVX3lxTE5XMEV0X2lXaWt4Zkx0RkphUDZQSWNSdVhrelBrQnM4MFVkRkhDVm4wVC1VYVM2bEUwb1A1R25fNjk2Q2kwa2RRSFpCNG1HYUotNlNpeXB3aC1TVlVndG84NENhZ1A2VW9lbl9FWWp2Z29YMS1yU0V6UGhtaWgwZUU?oc=5)
-
-2026-12-23 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">卵巣がん</span>
-
-<span class="news-basis">対応：「卵巣がん」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5XMEV0X2lXaWt4Zkx0RkphUDZQSWNSdVhrelBrQnM4MFVkRkhDVm4wVC1VYVM2bEUwb1A1R25fNjk2Q2kwa2RRSFpCNG1HYUotNlNpeXB3aC1TVlVndG84NENhZ1A2VW9lbl9FWWp2Z29YMS1yU0V6UGhtaWgwZUU?oc=5)
-
----
-
 ### [発見が難しい「卵巣がん」、がんになる前に血液で見つけられる可能性か 前がん病変のある人を検出した新研究に注目](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOExJQWJUS1lxT25iT2V4N2hDZkJuTkRlOE9ncnFidjczN0tGTnAxd0J3LTZxSEExM255RWpLWEZIWThmM1NkdmtmU3BXWWxaT2daNWNQaEFKbXJjZmZrdkRRT2tkaERwaWwzRnQ4VENPX243MHpua2tuZThVeFBOYmx2alFiaEJy?oc=5)
 
 2026-12-23 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">卵巣がん</span>
@@ -211,6 +211,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">対応：「卵巣がん」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOExJQWJUS1lxT25iT2V4N2hDZkJuTkRlOE9ncnFidjczN0tGTnAxd0J3LTZxSEExM255RWpLWEZIWThmM1NkdmtmU3BXWWxaT2daNWNQaEFKbXJjZmZrdkRRT2tkaERwaWwzRnQ4VENPX243MHpua2tuZThVeFBOYmx2alFiaEJy?oc=5)
+
+---
+
+### [発見が難しい「卵巣がん」、がんになる前に血液で見つけられる可能性か 前がん病変のある人を検出した新研究に注目](https://news.google.com/rss/articles/CBMif0FVX3lxTE5XMEV0X2lXaWt4Zkx0RkphUDZQSWNSdVhrelBrQnM4MFVkRkhDVm4wVC1VYVM2bEUwb1A1R25fNjk2Q2kwa2RRSFpCNG1HYUotNlNpeXB3aC1TVlVndG84NENhZ1A2VW9lbl9FWWp2Z29YMS1yU0V6UGhtaWgwZUU?oc=5)
+
+2026-12-23 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">卵巣がん</span>
+
+<span class="news-basis">対応：「卵巣がん」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5XMEV0X2lXaWt4Zkx0RkphUDZQSWNSdVhrelBrQnM4MFVkRkhDVm4wVC1VYVM2bEUwb1A1R25fNjk2Q2kwa2RRSFpCNG1HYUotNlNpeXB3aC1TVlVndG84NENhZ1A2VW9lbl9FWWp2Z29YMS1yU0V6UGhtaWgwZUU?oc=5)
 
 ---
 
@@ -321,6 +331,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [オリコンニュース](https://news.google.com/rss/articles/CBMiWkFVX3lxTE91d3pMa3ZzMG1EMV9mbWZBakswRjVSY2Q3OUdLbXFaMy13RnFiMnBON3dNLVVBUGx4ZnVqTVFkZEZvazVJOGxLV2hPNjhCVmZHT1lmbGdCZUV0QQ?oc=5)
+
+---
+
+### [【もう一度読みたい】「子宮頸がん」の初期症状はほぼ“なし”…？ 放置厳禁な“出血のサイン”とは【産婦人科医に聞く】](https://news.google.com/rss/articles/CBMif0FVX3lxTE01SlZuLVF4d1MtdnNUdkIxUE5VeHYyMUF3elFxNm1SbFpuY0VwNkhqMzA4Z1EtZG14NFFnY2F4T0xqa1c0WTBBSVBIWE1YZHd6MzVnNDVra0lGVXFzQXFKZUtGNTFNdWJCU05pMXZUR3E0WVpLWG85LVVNU0RPblk?oc=5)
+
+2026-12-22 <span class="news-indication-tag">子宮頸がん</span>
+
+<span class="news-basis">対応：「子宮頸がん」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE01SlZuLVF4d1MtdnNUdkIxUE5VeHYyMUF3elFxNm1SbFpuY0VwNkhqMzA4Z1EtZG14NFFnY2F4T0xqa1c0WTBBSVBIWE1YZHd6MzVnNDVra0lGVXFzQXFKZUtGNTFNdWJCU05pMXZUR3E0WVpLWG85LVVNU0RPblk?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">対応：「食道がん」→ 既存の適応症；「乳がん」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tYTRsbjc3UVNNaTJlMmlLMFFoek55UXVnMnBDMkhXSlkycTA4SXQ2V3FMekVGOFRfU01iR1hTam5JTk5HdVh4aTNCQkpwQ3RqN1drTHVmLUhZTmFpd3c?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ3MwdkxfS2Y5eGtTRm1EN3RJM3N3Z25NSGxNaXROV3VlZngwZVRDcWNYb0xLZUlEMmZjYlRwN0dIVkxxSHE2X21CaXIyWXFQa1dlX2ZFZTZmWERrWnVxSDJWOHNDV0dRWjdsY2ExMDVaUlZKSmdXWEVJRHVxSEhodTdTVzBwLUtSemdfWkNn?oc=5)
-
----
-
-### [近大医学部 工藤正俊が「Highly Ranked Scholars」に6年連続選出 過去5年間の研究実績で肝細胞がん・肝がんの2領域で世界1位](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTzYxN0hJRFJ2R3hnbFJXRjdpQThFNFI1cWlobGt3QXFMU1pBVGlLX1Y2RVNNQy01ZG00akN1TjZZZHdQb01leV90UndEY2lhdFdubUthaWg0aTM1Smtjd0h1ZzhzUndFZ3c1NGZZWkVpcW5EWUFQY0NfVHo3cjJOMllRVzZ6SzJt?oc=5)
-
-2026-12-19 <span class="news-indication-tag">肝がん</span>
-
-<span class="news-basis">対応：「肝がん」→ 予測適応症「liver sarcoma」（L5）</span>
-
-出典: [北海道新聞デジタル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTzYxN0hJRFJ2R3hnbFJXRjdpQThFNFI1cWlobGt3QXFMU1pBVGlLX1Y2RVNNQy01ZG00akN1TjZZZHdQb01leV90UndEY2lhdFdubUthaWg0aTM1Smtjd0h1ZzhzUndFZ3c1NGZZWkVpcW5EWUFQY0NfVHo3cjJOMllRVzZ6SzJt?oc=5)
-
----
-
-### [免疫療法が適応とならない「ホルモン受容体陰性かつ HER2陰性の手術不能又は再発乳癌」の一次治療として抗体薬物複合体「トロデルビ点滴静注用200mg」に対する適応追加の承認を取得 ギリアド・サイエンシズ株式会社 | 上毛新聞電子版｜群馬県のニュース・スポーツ情報](https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2akVDQWQtWHdkWVBrYVhxVVRTSFJPczhYNmEwbmt0N0dUYUFlM081VkJtRzVocjVxTVU0WUhjRG5SZXI5NGlkQm5adDdteTczUVZ4N3BjczkzQQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
-
-出典: [上毛新聞電子版](https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2akVDQWQtWHdkWVBrYVhxVVRTSFJPczhYNmEwbmt0N0dUYUFlM081VkJtRzVocjVxTVU0WUhjRG5SZXI5NGlkQm5adDdteTczUVZ4N3BjczkzQQ?oc=5)
 
 ---
 

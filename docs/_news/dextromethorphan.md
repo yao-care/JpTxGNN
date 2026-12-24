@@ -49,6 +49,16 @@ last_modified_at: 2026-12-24
 
 ---
 
+### [季節性インフルエンザの流行が拡大、テト（旧正月）期間中の感染拡大リスク：肺炎や呼吸不全を防ぐための積極的な予防策。](https://news.google.com/rss/articles/CBMivwFBVV95cUxQRFR4Tm5mWG5vUzk1dzV1MG5TTllmXzZBVGlydUtKTnZUWXhuWW1TdGRSY0tOemh4Q1lUVU9QTE9oTWNBa3BDWndsa0dhZk5YMnlBWUMzU0JCT1VtTl9CY0Z2eDFpS2V2MDNOVFgweDlrWlowOEN2MFg3REYyd2JQT284TXA4bzJiS19QMFowRktuUDZXTktqU3FqSlFhWGRkTWFYZzM2dmlUZDB3Sl9ZeHNrYTJ2ZnRnT2JybDBzVQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">呼吸不全</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMivwFBVV95cUxQRFR4Tm5mWG5vUzk1dzV1MG5TTllmXzZBVGlydUtKTnZUWXhuWW1TdGRSY0tOemh4Q1lUVU9QTE9oTWNBa3BDWndsa0dhZk5YMnlBWUMzU0JCT1VtTl9CY0Z2eDFpS2V2MDNOVFgweDlrWlowOEN2MFg3REYyd2JQT284TXA4bzJiS19QMFowRktuUDZXTktqU3FqSlFhWGRkTWFYZzM2dmlUZDB3Sl9ZeHNrYTJ2ZnRnT2JybDBzVQ?oc=5)
+
+---
+
 ### [「急性骨髄性白血病」の初期症状は風邪に似ている？見逃したくない“前兆”](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBndTJqR3B3Zk1oYzM4LVByVklvem1wOVdYQ3FUVl9tNnlfaTF1VjNBWHZfUlJ0V2RpWGhFbThLQXpKblpna19SeUJxbjZSX0tKeDZVbEJzNno2M3g5cEVn?oc=5)
 
 2026-12-24 <span class="news-indication-tag">骨髄性白血病</span> <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">慢性骨髄性白血病</span>
@@ -136,6 +146,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">対応：「結核」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxPcXJpVEFmOWo3RkppOTVPNDhGWHZzYlppTFlKaHVSOGpud0EtT0dXd3F2Qmlxd09hQ09SZWVZOElIcGhlQXREUmhod0ZTRUIwVlozdmVBd2tSdDhhN29lV25kdDM0SVdXck9PamJkOEhfZjhJMlVJVzN1cGFIMDlEa0hndHVLZDV6aXB6S0ZwS2RnZVN6cDRuZm5Kc3A4WXpi?oc=5)
+
+---
+
+### [かぜで抗菌薬を希望する人は約4人に1人 「かぜに効く」という誤解が処方への期待を高めている可能性も 「抗菌薬意識調査レポート 2026」 発表 | 国立健康危機管理研究機構 国立国際医療センター AMR臨床リファレンスセンターのプレスリリース - PR TIMES](https://news.google.com/rss/articles/CBMia0FVX3lxTE1JRWlMa0R5dXVremdrUzByaHhJSzRYdmZ5OWN2N1BnQ2U0WWpMRHZsanpRTEt0TzlRdjRVdmY5RFMxQTRydllpSGpYdFM2aG5HUUtIdUpoZjZIU1d5Z0RodXZGWERtVWJscVZB?oc=5)
+
+2026-12-21 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
+出典: [PR TIMES](https://news.google.com/rss/articles/CBMia0FVX3lxTE1JRWlMa0R5dXVremdrUzByaHhJSzRYdmZ5OWN2N1BnQ2U0WWpMRHZsanpRTEt0TzlRdjRVdmY5RFMxQTRydllpSGpYdFM2aG5HUUtIdUpoZjZIU1d5Z0RodXZGWERtVWJscVZB?oc=5)
 
 ---
 
@@ -516,26 +536,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">対応：「風邪」→ 既存の適応症</span>
 
 出典: [日テレNEWS NNN](https://news.google.com/rss/articles/CBMihgFBVV95cUxNRlpsYnEzUFliLXFFU2RYdEhIT1hjWlZYYVJaM0M2ZzZxNXhGdzN0LU00SWp1Z0RiSnktRzIyU2N1VnZxUVRwUy14ZVZtcTRnblpLakZPVTBzM0JPa0pUSzlnRG0zaWtxMElwS1BJUEVlT2ZIS3RjQUJGTy1NcUhTaG5XUC05Zw?oc=5)
-
----
-
-### [昔の当たり前は令和の非常識？ 「やけどに“すぐ”アロエ」「鼻血は上を向く」「熱が出たらすぐ解熱剤」「風邪の時は入浴NG」はなんと「非常識」 医師が解説 [写真ギャラリー2/4]](https://news.google.com/rss/articles/CBMib0FVX3lxTFB0WUpDZUllWmt2U1puUFRaQ1NmRlIybHNIQmlBWURLTnNENDhBUzVFdy13MElaQUJzazg3WVk5NmlGTkNKZ05COTlWVDRHRVBWWnhid2J1Tk9UNnp4RWRBT2J1aEs2ZlNRUnJPOUJpNA?oc=5)
-
-2026-12-16 <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
-
-出典: [ktv.jp](https://news.google.com/rss/articles/CBMib0FVX3lxTFB0WUpDZUllWmt2U1puUFRaQ1NmRlIybHNIQmlBWURLTnNENDhBUzVFdy13MElaQUJzazg3WVk5NmlGTkNKZ05COTlWVDRHRVBWWnhid2J1Tk9UNnp4RWRBT2J1aEs2ZlNRUnJPOUJpNA?oc=5)
-
----
-
-### [風邪をひいたら「美味しいものを食べて早く寝なさい」というおばあちゃんの話が一番正しい！？](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GYnh6SzA4WWxJMzAzTVhzSTJNeWNMcGxwRVV6enYyMUtMbG91eFJJRkRNak9HLW16YkVfMDVXekxMRjV5Q3N5cnN5WVhHVktJemctSkhHUmpDUldMZ1E?oc=5)
-
-2026-12-16 <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
-
-出典: [リスク対策.com](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GYnh6SzA4WWxJMzAzTVhzSTJNeWNMcGxwRVV6enYyMUtMbG91eFJJRkRNak9HLW16YkVfMDVXekxMRjV5Q3N5cnN5WVhHVktJemctSkhHUmpDUldMZ1E?oc=5)
 
 ---
 

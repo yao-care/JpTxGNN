@@ -35,6 +35,16 @@ last_modified_at: 2026-12-24
 
 ## 関連ニュース（50 件）
 
+### [遺伝性乳がんで診断申請 - 着床前の受精卵、学会審査【医療と健康ニュース】](https://news.google.com/rss/articles/CBMiX0FVX3lxTE43NzV3cDZWNE81R0dKdDMtSjRKV1d3aXhCNXc4czQ4bUJfbElnXzZSMURkalhYNEpWUlpkN2o1Snh0ajVIT2ZRNnFMTWdZeVlOQnA4bHJ2ZGVmZElLTnNB?oc=5)
+
+2026-12-24 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [奈良新聞](https://news.google.com/rss/articles/CBMiX0FVX3lxTE43NzV3cDZWNE81R0dKdDMtSjRKV1d3aXhCNXc4czQ4bUJfbElnXzZSMURkalhYNEpWUlpkN2o1Snh0ajVIT2ZRNnFMTWdZeVlOQnA4bHJ2ZGVmZElLTnNB?oc=5)
+
+---
+
 ### [PIK3CA遺伝子変異陽性でHR陽性HER2陰性の手術不能または再発乳癌に経口PI3Kα選択的阻害薬イナボリシブが承認申請](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMFBVd1VRR1JwWG5GZGxsREFiVGplMFlqX0hoX210QlVHVEhJczFZazRFWUY2T2tyLXRkallUdzMxWldicUZNU19tWDdNdW43cmw5VjJYalV0UFN4MkZLZ2FnSWRnNi1XOXlOOWNoTmpxWDVjNGVWUWtsX2tGU2tITmVfWk5vcXVi?oc=5)
 
 2026-12-24 <span class="news-indication-tag">乳癌</span>
@@ -522,16 +532,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [pando.life](https://news.google.com/rss/articles/CBMiSkFVX3lxTE12TGJDUTg1cVNkS2l0eGtZWkpBYTVNZHNYX0tBZDZaUGQ0RXY0WHZVRDlqUl9mZUhjZXFGSWpyRm9YUEt0MHNSNjhB?oc=5)
-
----
-
-### [市内における乳がん予防・対策に関する経験を共有する。](https://news.google.com/rss/articles/CBMilgFBVV95cUxPWmx6NGJYUExpd1d6YW5pS0kxbUVHZEJfLXNwQjdZWXlrQXFrdGVxbzdKUzdiQ3pIN29ydnFHRXNGRGliNGxhUEtMMDhOLXE1VnhsNHZlVWJHMzRNS1pScmZQaU93OU5LbU5sZ1NkLWgzMnhVamJHWWFLeGlmbE9VcldsdTFfZG1Xb2JjUGotcXFmLUlzTXc?oc=5)
-
-2026-12-14 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxPWmx6NGJYUExpd1d6YW5pS0kxbUVHZEJfLXNwQjdZWXlrQXFrdGVxbzdKUzdiQ3pIN29ydnFHRXNGRGliNGxhUEtMMDhOLXE1VnhsNHZlVWJHMzRNS1pScmZQaU93OU5LbU5sZ1NkLWgzMnhVamJHWWFLeGlmbE9VcldsdTFfZG1Xb2JjUGotcXFmLUlzTXc?oc=5)
 
 ---
 

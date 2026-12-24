@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Vancomycin に関するニュースは？">
-<strong>Vancomycin</strong> には現在 <strong>24 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Vancomycin</strong> には現在 <strong>25 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/vancomycin/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（24 件）
+## 関連ニュース（25 件）
+
+### [季節性インフルエンザの流行が拡大、テト（旧正月）期間中の感染拡大リスク：肺炎や呼吸不全を防ぐための積極的な予防策。](https://news.google.com/rss/articles/CBMivwFBVV95cUxQRFR4Tm5mWG5vUzk1dzV1MG5TTllmXzZBVGlydUtKTnZUWXhuWW1TdGRSY0tOemh4Q1lUVU9QTE9oTWNBa3BDWndsa0dhZk5YMnlBWUMzU0JCT1VtTl9CY0Z2eDFpS2V2MDNOVFgweDlrWlowOEN2MFg3REYyd2JQT284TXA4bzJiS19QMFowRktuUDZXTktqU3FqSlFhWGRkTWFYZzM2dmlUZDB3Sl9ZeHNrYTJ2ZnRnT2JybDBzVQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">呼吸不全</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMivwFBVV95cUxQRFR4Tm5mWG5vUzk1dzV1MG5TTllmXzZBVGlydUtKTnZUWXhuWW1TdGRSY0tOemh4Q1lUVU9QTE9oTWNBa3BDWndsa0dhZk5YMnlBWUMzU0JCT1VtTl9CY0Z2eDFpS2V2MDNOVFgweDlrWlowOEN2MFg3REYyd2JQT284TXA4bzJiS19QMFowRktuUDZXTktqU3FqSlFhWGRkTWFYZzM2dmlUZDB3Sl9ZeHNrYTJ2ZnRnT2JybDBzVQ?oc=5)
+
+---
 
 ### [子どもへの肺炎球菌ワクチンの無料接種を実施する。](https://news.google.com/rss/articles/CBMigwFBVV95cUxNU0RWWE9JWElBNTdGTGNWQW83Yi1yWG0teVpheVcxejdNdnAyS214ajRqeEF1WmlqbHBFZzhGbl9obEJVLVJweVVQZUluSk1OY0FIdFVNa1ExZTJUcVFFaGpVYkRhUU1HX3ZsMHctREhVbXc1Q0ZOVFlWdUQ2RzNYV0ptdw?oc=5)
 

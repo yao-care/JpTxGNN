@@ -41,6 +41,16 @@ last_modified_at: 2026-12-24
 
 ## 関連ニュース（50 件）
 
+### [体に良さそうに見えて要注意？　血糖値が“急上昇”しやすい意外な飲み物ワースト3とは【糖尿病専門医が解説】(オトナンサー)](https://news.yahoo.co.jp/articles/c764f260a257214182f35b87dd89c364a108b37f?source=rss)
+
+2026-12-24 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/c764f260a257214182f35b87dd89c364a108b37f?source=rss)
+
+---
+
 ### [【もう一度読みたい】朝食で太りにくいのは「白米」or「食パン」？ 実はカロリーが逆転する“意外な事実”と太らない食べ方【糖尿病専門医に聞く】](https://news.google.com/rss/articles/CBMiSkFVX3lxTE44Y2V0Zy15d3JaS2FkX2VVS1pGY1hfd1kzeHM5QTc4TkdhVVFOWU5PR29WRUFTbktLdXRLcGFNSS00M2MyWjhuRk5n?oc=5)
 
 2026-12-23 <span class="news-indication-tag">糖尿病</span>
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFA4U1VqOGJiYW4wVV90ZmpRcTJuWHU0UFNWeEhlZTc0RzFkUEw0NDlkQ3NvUWtMSjd5YnVyUFY5Rkp3Zi11MTNXckNYNnF0X25RcVJRaDZvR3EyTE9qdUtzSXJhLWNtWXZ3VGtLZ2hZd2JJMmx2SDdmbXFPeTRYQmc?oc=5)
-
----
-
-### [糖尿病の入院食が「角砂糖18個分」…血糖値478で緊急入院した作家に、病院が“大盛り白米”を出した根深い矛盾](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5fWEE1aHhsejVCMHZ6YjQyU290SUlyUTh1cnBRa3FiS3JuYjdhQUpSRS13QnM3N3VQdVRROXpJWDVOemtzckJZUHVmOA?oc=5)
-
-2026-11-30 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [文春オンライン](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5fWEE1aHhsejVCMHZ6YjQyU290SUlyUTh1cnBRa3FiS3JuYjdhQUpSRS13QnM3N3VQdVRROXpJWDVOemtzckJZUHVmOA?oc=5)
 
 ---
 
