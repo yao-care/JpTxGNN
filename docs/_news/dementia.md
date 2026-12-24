@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "認知症 (dementia) に関する健康ニュース。ニュース 50 件、関連医薬品 1 件。"
 permalink: /news/dementia/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # 認知症 (dementia) 関連ニュース
@@ -32,6 +32,14 @@ last_modified_at: 2026-12-23
 
 ## 関連ニュース（50 件）
 
+### [「鎌田式！一生ボケない脳のつくり方」を3人にプレゼント](https://news.google.com/rss/articles/CBMiakFVX3lxTE5jMHV4d0ZYZWlEQWV4WnJIQXF4dXpYS1ZIVzJtejQ4aG83bVBzcEZqbG9wTnJhekwwanV2cGRYUDdhczJKQkwwcUpzNHdFRkVsNDI3QmZnV3lyQW9LR1BzRDgyVVZFY050Mnc?oc=5)
+
+2026-12-24
+
+出典: [日刊ゲンダイDIGITAL](https://news.google.com/rss/articles/CBMiakFVX3lxTE5jMHV4d0ZYZWlEQWV4WnJIQXF4dXpYS1ZIVzJtejQ4aG83bVBzcEZqbG9wTnJhekwwanV2cGRYUDdhczJKQkwwcUpzNHdFRkVsNDI3QmZnV3lyQW9LR1BzRDgyVVZFY050Mnc?oc=5)
+
+---
+
 ### [認知症研究に貢献 筑波大などが 画像解析ソフト開発 | 社会 | ニュース一覧](https://news.google.com/rss/articles/CBMiVkFVX3lxTE40SnJPc2kzSWRhVWpRektqdG5fZ2EwbG1vMm9JNjA3RUlhNU5tSFVqTEpOVTNReGs1M25lQUg1ekpUdlVHbENZRnl2SVRNMFpNUFVjSU13?oc=5)
 
 2026-12-23
@@ -45,6 +53,22 @@ last_modified_at: 2026-12-23
 2026-12-23
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb3RQQXVXSjJPUjZzLW0zSHhVSXBhYWxLbXp6aGtzNmdwdWVNbnFJSVF0TFpBcGtoZkdhc1RKQm9UV3dpMWVaWnJxR0pVMmdoVUg4VUUySFFDRGVRUGk0NjlKZ2dpRFJLRnpLMFdWVXkzWlV4dkptU2lZSGlDMDZqYTNZX1dScG5f?oc=5)
+
+---
+
+### [「あれあれ症候群」は認知症の二歩手前。鎌田先生が教える、認知症の発症リスクを減らす予防策は - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5xMEtNMVVQcFBVLW45aVdVQm5mY1kzNDlaYlh2enFDU1p6WWNOU2o4QVF1X3FVUThZTWJxR05nWjhfS1JmZmoyNXVCRk5IMUFXSmVYU3VVcDZ4UGdZUmJPY0NpZ0UyWTFQLTA2RVRn?oc=5)
+
+2026-12-23
+
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5xMEtNMVVQcFBVLW45aVdVQm5mY1kzNDlaYlh2enFDU1p6WWNOU2o4QVF1X3FVUThZTWJxR05nWjhfS1JmZmoyNXVCRk5IMUFXSmVYU3VVcDZ4UGdZUmJPY0NpZ0UyWTFQLTA2RVRn?oc=5)
+
+---
+
+### [親の「もの忘れ」は本当に年齢のせい？ 年末年始の帰省で「もしかしたら……」と思ったら読みたい『親が認知症？と思ったら知りたいことが全部のってる本』発売 - PR TIMES](https://news.google.com/rss/articles/CBMia0FVX3lxTE9lVF90dC1jMnMxUlFoMW1QNEJPUVpsMzdoLW1PdVctWFdzaEJwMDJEV2dCSExQUXMybGpXeXk1bHdkQlhjVHBqbDc4ckdleEtJNGZwc3N4dGJFMDk2WTVuaGhrYUNiN09jT0ZB?oc=5)
+
+2026-12-23
+
+出典: [PR TIMES](https://news.google.com/rss/articles/CBMia0FVX3lxTE9lVF90dC1jMnMxUlFoMW1QNEJPUVpsMzdoLW1PdVctWFdzaEJwMDJEV2dCSExQUXMybGpXeXk1bHdkQlhjVHBqbDc4ckdleEtJNGZwc3N4dGJFMDk2WTVuaGhrYUNiN09jT0ZB?oc=5)
 
 ---
 
@@ -405,30 +429,6 @@ last_modified_at: 2026-12-23
 2026-12-06
 
 出典: [日刊工業新聞](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1lc0UtYTItdFM5TWN5NGE0MjFSMVU5dXJGZXdGbEpMZmFydEpxNGZPdGdVX3hPc3ByQkRXTzI4RnJOOFY1SU9lRkpmQUhCYUVzTGd4bnV5RUk?oc=5)
-
----
-
-### [【医療新世紀】年寄り扱いで認知症・介護リスク増加 エイジズムのない社会をと研究者 | | プライムニュース](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlblp6UlV6NnJxdEcwakplcVJXQUhxcGVDV2ZkRHM1MzE4WWluTDNwS2NEblZCMUluV29LYnV1UE9pWm9uTkVLQVdScXRYS2ZzeTgyNnRn?oc=5)
-
-2026-12-06
-
-出典: [佐賀新聞](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlblp6UlV6NnJxdEcwakplcVJXQUhxcGVDV2ZkRHM1MzE4WWluTDNwS2NEblZCMUluV29LYnV1UE9pWm9uTkVLQVdScXRYS2ZzeTgyNnRn?oc=5)
-
----
-
-### [平塚市 福祉、介護、認知症施策一体的に 素案策定し意見募集](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZbTQwaUUwZ2xpWFJNOUN6aVpkaDlHQkVzTS1MN1dMRVVSYnVnVFhZZHdPR0cwelRxaWVlb0MwSW1GcFlJYTB1ZXBSczlDNXo5NTdIX0RMbHR4elVDbXBJU0pkeFk?oc=5)
-
-2026-12-06
-
-出典: [タウンニュース](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZbTQwaUUwZ2xpWFJNOUN6aVpkaDlHQkVzTS1MN1dMRVVSYnVnVFhZZHdPR0cwelRxaWVlb0MwSW1GcFlJYTB1ZXBSczlDNXo5NTdIX0RMbHR4elVDbXBJU0pkeFk?oc=5)
-
----
-
-### [同じ思いの人減らしたい 認知症行方不明者 家族らが新組織発足](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4UXBmSENsSUg0QWMwSmpoc0VPWEhIbVhvbXU0LWhDYnppUTR0N000Y3YwZnFFdWJ6UHMtR3NDcDdLS1VMRXNCdHIwQWc1VzBKTVJlcEMwN3RzaHh0bWJR?oc=5)
-
-2026-12-06
-
-出典: [NHKニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4UXBmSENsSUg0QWMwSmpoc0VPWEhIbVhvbXU0LWhDYnppUTR0N000Y3YwZnFFdWJ6UHMtR3NDcDdLS1VMRXNCdHIwQWc1VzBKTVJlcEMwN3RzaHh0bWJR?oc=5)
 
 ---
 

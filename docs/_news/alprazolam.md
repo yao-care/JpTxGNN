@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ソラナックス０．４ｍｇ錠（選） に関する健康ニュース。予測適応症 2 件。"
 permalink: /news/alprazolam/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # ソラナックス０．４ｍｇ錠（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="ソラナックス０．４ｍｇ錠（選） に関するニュースは？">
-<strong>ソラナックス０．４ｍｇ錠（選）</strong> には現在 <strong>42 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
+<strong>ソラナックス０．４ｍｇ錠（選）</strong> には現在 <strong>46 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/alprazolam/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（42 件）
+## 関連ニュース（46 件）
+
+### [住宅街にエレキギターやラジオの騒音 傷害罪の61歳被告「半分は言いたいことある」起訴内容を一部否認 近隣住民らが不眠症や耳鳴症 京都地裁で初公判 | TBS NEWS DIG - TBS NEWS DIG](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WR1lUT0NXektNeDlpQnlQOGg3dEtUcXFKMjZORW41clYtXzY5YkNNN250aThFWUFKYXRDY05HMVNlR1N2a1BZaE5ibXN1eWVSdnpMczlodG51VlpF?oc=5)
+
+2026-12-24 <span class="news-indication-tag">不眠症</span>
+
+<span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L3）</span>
+
+出典: [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WR1lUT0NXektNeDlpQnlQOGg3dEtUcXFKMjZORW41clYtXzY5YkNNN250aThFWUFKYXRDY05HMVNlR1N2a1BZaE5ibXN1eWVSdnpMczlodG51VlpF?oc=5) · [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WYzlTcElUMGtrREZZU2xHWkNtazBLa3VzOWRXajg2TUt4UmlMNzZpaS1pcGJ1Tk5qRkZuOXNhalRhSERMbXVHT0pzU3BNVm1qWU9nTnJEODd1QQ?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFByMk5YWFFFTXVqREZRRnhnX24wNDdmcHN4SE5rM08yRjlwc1BxbVYzcUI4M1U3R2xzekh2d2JQTVJ2Z0x1MFhNLWQ5SzdmZVN4SV9sYWhPcWpwVUFCakZETTZRQWJHRTgtUGV3SGFVd2hDY0oyd3JKOUtDaG9pclU?oc=5)
+
+---
+
+### [画像3 / 8＞不眠症の人が「コールドスリープ」に挑戦…!!眠れない＆設定温度も間違えられ「ただの寒い空間」という悲劇【作者に訊く】](https://news.google.com/rss/articles/CBMibkFVX3lxTE13VExXVmJxTkxvTHBPMnpOTkFXOGxBelF5Qk85a09IRHpIMEZaaXU4Vk1keG1ZN2xnbHhDU3VzN0RLUEZCeEdpYkRGczRVUmp1cm1WaWh4YVZkdld2c0J4Y290SHR0eW04UkJKMGRn?oc=5)
+
+2026-12-23 <span class="news-indication-tag">不眠症</span>
+
+<span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L3）</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE13VExXVmJxTkxvTHBPMnpOTkFXOGxBelF5Qk85a09IRHpIMEZaaXU4Vk1keG1ZN2xnbHhDU3VzN0RLUEZCeEdpYkRGczRVUmp1cm1WaWh4YVZkdld2c0J4Y290SHR0eW04UkJKMGRn?oc=5)
+
+---
 
 ### [「睡眠障害」は放置すると危険？日中の不調を招く“中途覚醒”の原因](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTX1JydTlfVkk4UkF3WGM5YjdOWWF1ckJRczAyZUxPWmZUa2cwTWRROXhJMkVhMm5wdXhTQTF5a1ZhU2JHSVBzeDFjMk83OGJvbnlVejE1M0FDRC1nZHQw?oc=5)
 
@@ -43,6 +63,36 @@ last_modified_at: 2026-12-23
 <span class="news-basis">対応：「睡眠障害」→ 予測適応症「不眠症 (insomnia (disease))」（L3）</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTX1JydTlfVkk4UkF3WGM5YjdOWWF1ckJRczAyZUxPWmZUa2cwTWRROXhJMkVhMm5wdXhTQTF5a1ZhU2JHSVBzeDFjMk83OGJvbnlVejE1M0FDRC1nZHQw?oc=5)
+
+---
+
+### [不眠症の小説家と血が苦手な吸血鬼、満たされない2人の夢追いグルメコメディ1巻 (コミックナタリー)](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNjVFS0dNT181czJBR1hKc21jRGllLU5SWHFfbGliNUM4d3dxdm9mMmx1MHp5Y3J1UG5BcUR5eE5EZmpleUxjdUE0ZTd1Rnc0Y1pmaXRvVVdtOEVNakluckdqNWk0RjRUZWlEZzVwd0VicWR6am02eXVicE1QYTVVdm1BNVRFRE9RZG9mVXZ3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">不眠症</span>
+
+<span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L3）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNjVFS0dNT181czJBR1hKc21jRGllLU5SWHFfbGliNUM4d3dxdm9mMmx1MHp5Y3J1UG5BcUR5eE5EZmpleUxjdUE0ZTd1Rnc0Y1pmaXRvVVdtOEVNakluckdqNWk0RjRUZWlEZzVwd0VicWR6am02eXVicE1QYTVVdm1BNVRFRE9RZG9mVXZ3?oc=5) · [ナタリー](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9vbzkyN0Fkb1MxeW9aa3JDcktkZnFOX1VuZzRxNC1wQXlyZjJGanNERXJVMUpBbDdUYVE5bnI1YU5zSHRXRW1kREdsOW0?oc=5)
+
+---
+
+### [画像47 / 55＞帰宅すると壁から女子大生が…!!不眠症のサラリーマンと空腹女が足りないものを補いあう奇妙でやさしい物語【作者に聞いた】](https://news.google.com/rss/articles/CBMibkFVX3lxTE1iRHVlbG9ya2l4TWx1Yk5FbE9xY2V5TzBFSDQ2Ynd6c09JSUNFanRhei1XX2ZXUVpSc3hTdnRYQkpyc1hIc3lDQXgwRTlOeFhNc3FPQXFnTWJrZm9BLTlxcHExbTlrcDJkSXZObHF3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">不眠症</span>
+
+<span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L3）</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1iRHVlbG9ya2l4TWx1Yk5FbE9xY2V5TzBFSDQ2Ynd6c09JSUNFanRhei1XX2ZXUVpSc3hTdnRYQkpyc1hIc3lDQXgwRTlOeFhNc3FPQXFnTWJrZm9BLTlxcHExbTlrcDJkSXZObHF3?oc=5)
+
+---
+
+### [4体の聖獣のようなツボ「四神聡」。頭痛やめまい、不眠症や精神症状を緩和します (家庭画報.com)](https://news.google.com/rss/articles/CBMijgFBVV95cUxPOWdOazBZNjZ2LWZZTkd2M21oQm9GbDRhRkgwMFFFWGJiSk9rS1Z5ZFpWVW1NcGpWVkV3alJLT2ZzMlFXa0RmMlBmV0sxOHY1TlJicmhNbDdrcE1NNlJ1TXNjSGN1RlhBcU84ZEZVOFlRdWxLV2hXSFgxWElXWnpHZC1Ua0pzQy1SM09DY1ZR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">頭痛</span> <span class="news-indication-tag">不眠症</span>
+
+<span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L3）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPOWdOazBZNjZ2LWZZTkd2M21oQm9GbDRhRkgwMFFFWGJiSk9rS1Z5ZFpWVW1NcGpWVkV3alJLT2ZzMlFXa0RmMlBmV0sxOHY1TlJicmhNbDdrcE1NNlJ1TXNjSGN1RlhBcU84ZEZVOFlRdWxLV2hXSFgxWElXWnpHZC1Ua0pzQy1SM09DY1ZR?oc=5)
 
 ---
 
@@ -293,16 +343,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">対応：「十二指腸潰瘍」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RWmVYeDhpT0g5RXk1dmZCN212dlhxbFMyamhSTHBlUkpZaEVUaEtfalA3YTlZbjNIYV9RbDFYY0Ywc2hMNks5UVVHaGdPQWJrWGJESzJoZEdlVWt1RHc?oc=5)
-
----
-
-### [画像3 / 8＞不眠症の人が「コールドスリープ」に挑戦…!!眠れない＆設定温度も間違えられ「ただの寒い空間」という悲劇【作者に訊く】](https://news.google.com/rss/articles/CBMibkFVX3lxTE13VExXVmJxTkxvTHBPMnpOTkFXOGxBelF5Qk85a09IRHpIMEZaaXU4Vk1keG1ZN2xnbHhDU3VzN0RLUEZCeEdpYkRGczRVUmp1cm1WaWh4YVZkdld2c0J4Y290SHR0eW04UkJKMGRn?oc=5)
-
-2026-12-05 <span class="news-indication-tag">不眠症</span>
-
-<span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L3）</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE13VExXVmJxTkxvTHBPMnpOTkFXOGxBelF5Qk85a09IRHpIMEZaaXU4Vk1keG1ZN2xnbHhDU3VzN0RLUEZCeEdpYkRGczRVUmp1cm1WaWh4YVZkdld2c0J4Y290SHR0eW04UkJKMGRn?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="セレコックス錠２００ｍｇ（選） に関するニュースは？">
-<strong>セレコックス錠２００ｍｇ（選）</strong> には現在 <strong>48 件</strong>の関連ニュースがあり、予測適応症は 7 件です。
+<strong>セレコックス錠２００ｍｇ（選）</strong> には現在 <strong>50 件</strong>の関連ニュースがあり、予測適応症は 7 件です。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,47 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/celecoxib/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（48 件）
+## 関連ニュース（50 件）
+
+### [承認取り消し発表の「タブネオス」 日本リウマチ学会の理事長「日本人で比較的多いなという副作用は少なくない」](https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yd2dYWkw5SmduUFdWY0ZpeTdqMWtVNWYxbUFnRHZNVnlDd0V4S3Ntd19pellDSl9TQXlUTGJBb0xORDJPdG81VXBUZw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">リウマチ</span>
+
+<span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
+
+出典: [TVer](https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yd2dYWkw5SmduUFdWY0ZpeTdqMWtVNWYxbUFnRHZNVnlDd0V4S3Ntd19pellDSl9TQXlUTGJBb0xORDJPdG81VXBUZw?oc=5) · [日テレNEWS NNN](https://news.google.com/rss/articles/CBMifEFVX3lxTFBJWXJaWlJVRmliMmQtMEZmVzE0dmZpTm5Yb3hUa1FvbDZrRzlpcXdBNm1zbjJGUXZ3MmhDYkJVQU9UVnVLQ09WZ2NHRGVhRVpJeVZhQk5HRlY4WkZlTUx1cC1fNUVjdmNkb256NnhWUEROWjdFVzQ0YnhUVlM?oc=5)
+
+---
+
+### [画像8 / 279＞父が倒れた原因は、薬？リウマチの薬と風邪薬しか飲んでいなかったけれど、詳しく調べることに／父が全裸で倒れてた。](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">リウマチ</span>
+
+<span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
+
+---
+
+### [自己免疫疾患・リウマチ・膠原病とは？ 北とかちみんなのクリニック 清水裕香副院長～ドクターリレー（８３）](https://news.google.com/rss/articles/CBMic0FVX3lxTE5GQUNSQlFQTzBpbUhmMEJ4ek15WDRmNkw5dkdLLWZfajhHZUZyUDMySVJCdTI4SXZGY2Z6elBhQUc2SkNua3IzcDVENDJEVEFmdHpkY1p4M3dsRHcyRDBOTzQtMFA4SnY4R0dBd0VQdXdSRms?oc=5)
+
+2026-12-23 <span class="news-indication-tag">リウマチ</span>
+
+<span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
+
+出典: [十勝毎日新聞](https://news.google.com/rss/articles/CBMic0FVX3lxTE5GQUNSQlFQTzBpbUhmMEJ4ek15WDRmNkw5dkdLLWZfajhHZUZyUDMySVJCdTI4SXZGY2Z6elBhQUc2SkNua3IzcDVENDJEVEFmdHpkY1p4M3dsRHcyRDBOTzQtMFA4SnY4R0dBd0VQdXdSRms?oc=5)
+
+---
+
+### [抗リウマチ薬の過剰投与で７０歳代女性死亡、賠償金などで調停成立…下関総合病院「再発防止策を徹底」](https://news.google.com/rss/articles/CBMif0FVX3lxTE5wZDVVV19qQ0tZbmFORkRYY2ctMnE4Vm9iblJ0YnNSSkVwOWxxbl9vWUNZVDdMZldvclQ3bVdlbEQtdURfcWVELTA5WHNPUW1zQTRKQ1dJakdraW16M2p2OHRhUC1pbTFzZTRUQnZtVlNEcnRVQVVPNFRwTGdPYkk?oc=5)
+
+2026-12-23 <span class="news-indication-tag">リウマチ</span>
+
+<span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5wZDVVV19qQ0tZbmFORkRYY2ctMnE4Vm9iblJ0YnNSSkVwOWxxbl9vWUNZVDdMZldvclQ3bVdlbEQtdURfcWVELTA5WHNPUW1zQTRKQ1dJakdraW16M2p2OHRhUC1pbTFzZTRUQnZtVlNEcnRVQVVPNFRwTGdPYkk?oc=5)
+
+---
 
 ### [ゲアン省伝統医学病院：東洋医学と西洋医学を組み合わせることで、膝の変形性関節症患者の可動性を改善する。](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNzB0amJfQlFFRzM2X0tkSzRFay1PTnJlNDhiSVR6UUpodndBejRsNmJCa3JXa0RjbHNRTU5WVHlKVGxheGNFWmN6c0tUWklZcXF3cURKUV9fNEU3THlxREJlUjhmcVBkSjYzdnduZXJNdktKRmUyQS1Qd0FFMnZETkFvZmRBMVlXREpQRng5Y2dCdmNMbjRBRlI4S0ptOVE2TkpOX1RIVGc2djAxY0hyYzZzeFRId2U4Z1RiVEhFWGptVUxvbzhJYkE3R00?oc=5)
 
@@ -58,6 +98,26 @@ last_modified_at: 2026-12-24
 <span class="news-basis">対応：「変形性膝関節症」→ 既存の適応症</span>
 
 出典: [PT-OT-ST.NET](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLRFQ4V1QzT2ZMaEROY3lDSlFYYUNKQjhneUNZeU9LTlU2MXB0ZUJPU0FoYlQ0dFRhbWZiS1ZrYmhzVHE5U1RocWZNWXJUOVljVjZ0TVpWUlh5ZmFzbzVxeE9sWk5EVlU?oc=5)
+
+---
+
+### [済生会下関総合病院が謝罪 抗リウマチ剤過剰投与で入院患者死亡 - Dosya Haber](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vQ0c3WHZGa1VCM3FtVjJWcWNHSDQyWE8xb1JfN1hWTzhUTXFpMmxlMy1TZ2xrTzVoWHl2TS1yWTA0WjJDTldOUzBQM0tHQlZZZjY3V0tySl9PZFlzRXBnSE0ybFU?oc=5)
+
+2026-12-22 <span class="news-indication-tag">リウマチ</span>
+
+<span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
+
+出典: [Dosya Haber](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vQ0c3WHZGa1VCM3FtVjJWcWNHSDQyWE8xb1JfN1hWTzhUTXFpMmxlMy1TZ2xrTzVoWHl2TS1yWTA0WjJDTldOUzBQM0tHQlZZZjY3V0tySl9PZFlzRXBnSE0ybFU?oc=5)
+
+---
+
+### [「関節リウマチ」を発症すると手指や足にどんな「変形」が見られることがある？【医師監修】](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yUUt1SElQSk5UaUVXLWVlZm9iaG5aQng4OGFmVnI0OUdXQWd2WG44TFVDYjV2ODVaVnRKUXBWQUV0MDIyYVJydVFoUFpaZ3dWbXJYZU1EQkpkaEJRQVFN?oc=5)
+
+2026-12-22 <span class="news-indication-tag">関節リウマチ</span>
+
+<span class="news-basis">対応：「関節リウマチ」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yUUt1SElQSk5UaUVXLWVlZm9iaG5aQng4OGFmVnI0OUdXQWd2WG44TFVDYjV2ODVaVnRKUXBWQUV0MDIyYVJydVFoUFpaZ3dWbXJYZU1EQkpkaEJRQVFN?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTFBjUjhlRzJHbllSb1BCLUxxN3ozS0dLTndjeVZ2QWJBZ1QtMDRYcF9QR3g2anRud2ViZlJSM09jYUw1NWhFcVhSNXpPTHBQeER4RXltX2xhWUtrQWlvYzVxN2FVWS05MVpObFRrNk95dVdUZ1hlVXR5VjFaZFY?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE10UE1tdjF6Z3lBa21KOWhvYVpWTlU1S18tU2gybFExUTBBalRaTm5EWFpveXFSMHVaMVhVNUlQUlZDUFIxYVBTOTd4UmVPdlVaMFVzbU80eldqc0FoeXZWRDNudm1YTmtsQjFwUjVveHZ0UndOczhUb3huWFo?oc=5)
 
 ---
 
@@ -208,16 +268,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">対応：「関節リウマチ」→ 既存の適応症</span>
 
 出典: [医薬通信社](https://news.google.com/rss/articles/CBMi2gJBVV95cUxNREVPQmN0ZGQ1Um5QNGx3TGhXN2VPbWl1YjUtcmE3Q0xOTmdhTXcycHlnY21mYWEtc1FpcDlPUkU5aDQyYUltYlROTjBQVkFKdS1pUVJlMkVMdjRxMTRueDZIbU1sMFJGUHg1QV8yOUtaZzh4M0JiNjVNTkR2eW5ZN3NkcXpsX0FPcjBYc1l5SXZnU0Q1QXFEUnhkaDZLaFhELWRVNkpZbGFSenBoRHZ2SXRaVFlObGF0dEloT19JNUwtV1BVZENhbHpOVWUxYURtVE1uOFlYU1pDaDRqb0ZCOWFSb3lBOTlEY1FhQnZMQ2F3WDBiaEhWQlJUVUxGVEZKdzVkUndpNU4zUEZORDZjZnd0VE9ySk5EU2wzbjFON21EeUN0TGVYcnBJSXdkc0UyUzREX0Y2QkYyVmFac2JQVWl4aHQ1VzNDS1UyQU5qUHNTRmRIMDN1NlB3?oc=5)
-
----
-
-### [画像8 / 279＞父が倒れた原因は、薬？リウマチの薬と風邪薬しか飲んでいなかったけれど、詳しく調べることに／父が全裸で倒れてた。](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
-
-2026-12-11 <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">リウマチ</span>
-
-<span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
 
 ---
 
@@ -488,36 +538,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UNlB4V1VCSXctWGMwcXBRQXczSGtOWll2X2NNSnB1elZhcTV1bGozcnQ2WXQtaEI1UmNzUGxJeGpoejZ1N0M5ak45dmx5QTlRRmFCeXFOSzNMYXgxdnVJ?oc=5)
-
----
-
-### [ごく初期にコラーゲン減少 変形性関節症の軟骨で](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbkVhRzRHQ3BJSmt2cDRZQkJMbm9YNTNfc1FLam94RE5kemtzYmowaFM3dE85NTU2Yi1vbENtV2p4SVhXVmJpaWtzTTJfQ2hXZ1ViNi1VMmh3Z0RLWTVQb2ZuMGxkQk1GLTdyR2JkY1FEbWxadVpCcUJSM2JKTlY1bkhyVUlsdnFU?oc=5)
-
-2026-12-01 <span class="news-indication-tag">変形性関節症</span>
-
-<span class="news-basis">対応：「変形性関節症」→ 既存の適応症</span>
-
-出典: [北海道新聞デジタル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbkVhRzRHQ3BJSmt2cDRZQkJMbm9YNTNfc1FLam94RE5kemtzYmowaFM3dE85NTU2Yi1vbENtV2p4SVhXVmJpaWtzTTJfQ2hXZ1ViNi1VMmh3Z0RLWTVQb2ZuMGxkQk1GLTdyR2JkY1FEbWxadVpCcUJSM2JKTlY1bkhyVUlsdnFU?oc=5)
-
----
-
-### [リウマチ患者向けの握力計開発、メディエリアサポート 指関節の変形や痛みある人も使いやすく](https://news.google.com/rss/articles/CBMibEFVX3lxTE1jZHhGdUdRYWN0ZGxUc19hX0llTWNDejk2dVJIRUstUERQcHd1bjVrTi1HaDJOenk5TklQMm1DOHNrTzE0a0ZqVV9iQUZaYnhVd2xDZTVyMUZ6bG1oUlZSQUF0MFdhdmV0bmRYaQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">リウマチ</span>
-
-<span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMibEFVX3lxTE1jZHhGdUdRYWN0ZGxUc19hX0llTWNDejk2dVJIRUstUERQcHd1bjVrTi1HaDJOenk5TklQMm1DOHNrTzE0a0ZqVV9iQUZaYnhVd2xDZTVyMUZ6bG1oUlZSQUF0MFdhdmV0bmRYaQ?oc=5)
-
----
-
-### [「もう治った」と感じても薬はやめてはいけない？ 『リウマチ』の寛解と減薬の条件を医師が解説（メディカルドック）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1BSWtiZHlaUW1UaDRJbE5LSkRCcTdlZEd3blkya2ZxblVqTDRfYnZPQVdUSlgtZGcyZWNKQVRqZ2VmaDBncl9uUDF0b0dHR1dRU1RwRzc3YnZaSHdpT3FicXp0S296RXlPanRLWWNzZHp0djZNR0d2ZjJndmVlVUU?oc=5)
-
-2026-11-30 <span class="news-indication-tag">リウマチ</span>
-
-<span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1BSWtiZHlaUW1UaDRJbE5LSkRCcTdlZEd3blkya2ZxblVqTDRfYnZPQVdUSlgtZGcyZWNKQVRqZ2VmaDBncl9uUDF0b0dHR1dRU1RwRzc3YnZaSHdpT3FicXp0S296RXlPanRLWWNzZHp0djZNR0d2ZjJndmVlVUU?oc=5)
 
 ---
 

@@ -71,6 +71,16 @@ last_modified_at: 2026-12-24
 
 ---
 
+### [GIP/GLP-1/グルカゴン受容体作動薬retatrutide、チルゼパチドとの直接比較第3相試験で有意に優れた体重減少効果を示す 米イーライリリー](https://news.google.com/rss/articles/CBMia0FVX3lxTE9HS2tOSDU2T3FyeFFtU2FEQzktckVHRHpYSjZMUGEtWFVqa2g3MEs0TE84Q1RrYzA0X0dOLTlYaWtqa19aUDBzMm5vSlFYdHpKYjQ4RTdWelBmYzlCRVJVVGpYR0lsV2ZwNVZz?oc=5)
+
+2026-12-21 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [糖尿病リソースガイド](https://news.google.com/rss/articles/CBMia0FVX3lxTE9HS2tOSDU2T3FyeFFtU2FEQzktckVHRHpYSjZMUGEtWFVqa2g3MEs0TE84Q1RrYzA0X0dOLTlYaWtqa19aUDBzMm5vSlFYdHpKYjQ4RTdWelBmYzlCRVJVVGpYR0lsV2ZwNVZz?oc=5)
+
+---
+
 ### [〈医療〉 糖尿病なら膵臓がんに注意](https://news.google.com/rss/articles/CBMieEFVX3lxTFBiRHBYLWdIb1lQeFp0MDA2ZmhUQXJUZG95dDYzX00yVlhuSm1uSENLWDUyWWtCYkx6SDg3S3lpeU5GYlNyazVvLVJsY2JsWEpHRk1SVDRObGJhckEtaWNGRHpDZ19JODdNSU91WEZ0Vld4SVIzYjZDXw?oc=5)
 
 2026-12-20 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">糖尿病</span>
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiggFBVV95cUxOX191X1NUdHFjVWZWSmxhQUFmeVlkclF3U2FUdVA1RjIzZXJJSWRBTEVOQW8zZjJJaW1KSmJhR3dkWGs2MnJnZkxnNC1wWjh0U2ZnSGZycHZKd2owUWlTYkZXeE83UlEzQVpYSy1JT21iYUMtbzBSdTh3dmRUR1hYTFZn?oc=5)
-
----
-
-### [35歳の男性が、多くの人が見過ごしがちな症状から、糖尿病の合併症を発症していることに気づいた。](https://news.google.com/rss/articles/CBMirwFBVV95cUxQdGk5NUw3UDYzcGNoUzJDRElqQnAwcFlXSFNEcXF1LVh3VEZIeXJSM2pVNHNxZndDMkVNT3RMekwzMUN4RGsxcGRzZU9LWHBsTmx5RjhSNnU2ZEVBRU1EaUM1a19hVWJLcmJtZzRKZHlZM0x2dGpsWF9iazdUb1hONWkxQXh2cEpCaU13SGZiMk5iT2lRSlZUUy1UTnJnRnd3N1NUSzlMT2hwa1F0YVJN?oc=5)
-
-2026-12-06 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxQdGk5NUw3UDYzcGNoUzJDRElqQnAwcFlXSFNEcXF1LVh3VEZIeXJSM2pVNHNxZndDMkVNT3RMekwzMUN4RGsxcGRzZU9LWHBsTmx5RjhSNnU2ZEVBRU1EaUM1a19hVWJLcmJtZzRKZHlZM0x2dGpsWF9iazdUb1hONWkxQXh2cEpCaU13SGZiMk5iT2lRSlZUUy1UTnJnRnd3N1NUSzlMT2hwa1F0YVJN?oc=5)
 
 ---
 

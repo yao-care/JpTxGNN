@@ -62,6 +62,16 @@ last_modified_at: 2026-12-24
 
 ---
 
+### [画像8 / 279＞父が倒れた原因は、薬？リウマチの薬と風邪薬しか飲んでいなかったけれど、詳しく調べることに／父が全裸で倒れてた。](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">リウマチ</span>
+
+<span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
+
+---
+
 ### [鳥取県 A群溶血性レンサ球菌咽頭炎の警報発令 流行が拡大するおそれ 水痘警報は引き続き発令中（日本海テレビ）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5sdG9mRDlfeVJLWGlqSGZsdExFaTNNdU5tLXNUNTdEYVVsYUNXM2U2NEREbDdmYmg2UU0xY3h1ejN6REdWNGJla1o3bFFWaWZMcnJCTVh1WWtETTJyT0FYelFVU2FKUHBLdzhVa2pINlZyb0pTSW1uRXFYSTdtWVk?oc=5)
 
 2026-12-23 <span class="news-indication-tag">咽頭炎</span>
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">対応：「かぜ」→ 予測適応症「風邪 (common cold)」（L5）</span>
 
 出典: [福島民報デジタル](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaOGhnSlA1WnpQTlNNZkpJeTU2Y0k1TjFLaEhpTGUzb01xSlJiaU5tbTVjOVV4ZWc1S3FET0NsSFNMTHo2clBUTHJFTllNNVk?oc=5)
-
----
-
-### [【写真・画像】Juice=Juice江端妃咲、咽頭炎による発熱できょう17日のコンサートも欠席 2日連続の欠席に | | オリコンニュース](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RQ09QTF9HUVdOZTRHSjhJSGFlSHNDYlhZR3JyUHo2YWR5amh5ZEQzWGdhcTcxVVFfODhkSy1JdHVscmdCbHZLWlItX2czd3JCYjBSQi1ncF9sWTQ2NHNYTTdDckw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">咽頭炎</span>
-
-<span class="news-basis">対応：「咽頭炎」→ 予測適応症「咽頭炎 (pharyngitis)」（L5）</span>
-
-出典: [佐賀新聞](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RQ09QTF9HUVdOZTRHSjhJSGFlSHNDYlhZR3JyUHo2YWR5amh5ZEQzWGdhcTcxVVFfODhkSy1JdHVscmdCbHZLWlItX2czd3JCYjBSQi1ncF9sWTQ2NHNYTTdDckw?oc=5)
 
 ---
 

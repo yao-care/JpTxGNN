@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Quinidine に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/quinidine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-24
 ---
 
 # Quinidine 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Quinidine に関するニュースは？">
-<strong>Quinidine</strong> には現在 <strong>4 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>Quinidine</strong> には現在 <strong>5 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/quinidine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（4 件）
+## 関連ニュース（5 件）
 
 ### [【50代の動悸】脈が飛んだら「休む・動く」どっち？専門医が教える30秒リセット習慣(HALMEK up)](https://news.yahoo.co.jp/articles/8c3ab4c8a8470f22e676e1001cbab7507abc9937?source=rss)
 
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">対応：「不整脈」→ 既存の適応症</span>
 
 出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/8c3ab4c8a8470f22e676e1001cbab7507abc9937?source=rss)
+
+---
+
+### [「遺伝性不整脈の診療に関するガイドライン」8年ぶりの全面改訂、非専門医が押さえておきたいポイントは？／日本循環器学会](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDQTJVUVZMOXQ2VXRqWE1OeG9fREJrSjFkekRLV2txMWl1dXFSQmdJWVY5bFhUb1FOaXRMOTVLWmQ2N0VWbkJNd0E4WFJRV2hhUjJnMnlaMVlScGtrM2VB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">不整脈</span>
+
+<span class="news-basis">対応：「不整脈」→ 既存の適応症</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDQTJVUVZMOXQ2VXRqWE1OeG9fREJrSjFkekRLV2txMWl1dXFSQmdJWVY5bFhUb1FOaXRMOTVLWmQ2N0VWbkJNd0E4WFJRV2hhUjJnMnlaMVlScGtrM2VB?oc=5)
 
 ---
 

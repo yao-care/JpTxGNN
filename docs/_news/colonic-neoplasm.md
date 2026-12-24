@@ -33,6 +33,14 @@ last_modified_at: 2026-12-24
 
 ## 関連ニュース（50 件）
 
+### [がん死亡者数で2番目に多い大腸がん…内視鏡検査の受診が増えれば、患者も死亡者も減らせる！米国で実証済み](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMHJjakV1VUhxdVhZT0FGQXR1aGhSN0hfdl9Bbk91ajlWUDU1MUZfcDdhNE9IQ2NqVm40cXJ5UGFVNkUzMFBUT2NGRHpKYjBEdjQtLW9mcGF3YV9KU0NpS053S0dtdWlJZS1QckxVa2ZJZjZOZ0tSSThxZjNsYW9JcVNobmM2bG4t?oc=5)
+
+2026-12-24
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMHJjakV1VUhxdVhZT0FGQXR1aGhSN0hfdl9Bbk91ajlWUDU1MUZfcDdhNE9IQ2NqVm40cXJ5UGFVNkUzMFBUT2NGRHpKYjBEdjQtLW9mcGF3YV9KU0NpS053S0dtdWlJZS1QckxVa2ZJZjZOZ0tSSThxZjNsYW9JcVNobmM2bG4t?oc=5)
+
+---
+
 ### [がん死亡者数で2番目に多い大腸がん…内視鏡検査の受診が増えれば、患者も死亡者も減らせる！米国で実証済み](https://news.google.com/rss/articles/CBMif0FVX3lxTFByRW51SExxY2ZTNGFVRjQwc2xqZHV4aVR0RTEwTzUxUjNqTGh3OVRwUE92T2VUcmdxUjI0WVdDUWdBTzY0bFBpWUZ2emxfS0pKMkQ5dy03WU9iYXNldGxIQzlxRllJZXNaNUY4d3hoRFh1RmhnT3dSY2J1RFBGRWM?oc=5)
 
 2026-12-24
@@ -422,14 +430,6 @@ last_modified_at: 2026-12-24
 2026-12-11
 
 出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTFBCLTJKRjB4SDZWb2tkMm40c1k1eXo1bHhYdEtZVVNkd1NFdXBMSTVqYml5YzhHNlcwQmJ4M055cFRxR1V3anhqLUNhSnpESFpkOXZuZnM1aTBkT0FjUVBnbEJTMFBvSXZ3ZHc?oc=5)
-
----
-
-### [日本人の大腸がんの半数は腸内細菌の感染症！？という驚きの報告、親のリスクが子に伝わるのはこのせいかも…ではどんな対策がある？（読売新聞（ヨミドクター））](https://news.google.com/rss/articles/CBMif0FVX3lxTE5TbDI4aU4tdjl2ajJTajVTelQtTW9mdTFGcjlRdWdvS1lpTDZVSUpydy1tbDdLcUJfMkhTLWc3M2NDdV93MG44ci1zbTYzX0NHTC1IN0JjS1JRbjdtZzlMYzdOM25VNTE2aFM3YjBiTlVkcUUzVmJ3OWRLS1RoY1E?oc=5)
-
-2026-12-11
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5TbDI4aU4tdjl2ajJTajVTelQtTW9mdTFGcjlRdWdvS1lpTDZVSUpydy1tbDdLcUJfMkhTLWc3M2NDdV93MG44ci1zbTYzX0NHTC1IN0JjS1JRbjdtZzlMYzdOM25VNTE2aFM3YjBiTlVkcUUzVmJ3OWRLS1RoY1E?oc=5)
 
 ---
 

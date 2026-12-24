@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Dorzolamide に関するニュースは？">
-<strong>Dorzolamide</strong> には現在 <strong>44 件</strong>の関連ニュースがあり、予測適応症は 7 件です。
+<strong>Dorzolamide</strong> には現在 <strong>45 件</strong>の関連ニュースがあり、予測適応症は 7 件です。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（44 件）
+## 関連ニュース（45 件）
 
 ### [生後2ヶ月の乳児に、チアノーゼ、呼吸不全、気胸、心停止がみられた。](https://news.google.com/rss/articles/CBMilAFBVV95cUxOYW5saEZ6dTRia0QzMFg1YlpHNVEwdXl0enJtQUZvaERVbl9zNWZybUExSXhIcTZtLVNlejR2SHZOMWpVNmItakdGYzRKSGR3WDNXMjY2VjFnUDdsbzdTNkZSdUhZWDBvZUtkNXl5QnhBWEVSM3llQTg2RGREM3Y4UldsU3ExU2tiVFhVdDlHd0xmcC1m?oc=5)
 
@@ -111,6 +111,16 @@ last_modified_at: 2026-12-24
 
 ---
 
+### [わずか数か月で髪も眉毛もまつ毛も失った…26歳で全身性脱毛症を発症した女性 恋愛も結婚も諦めていた彼女が35歳で気づいた本心 - Hint-Pot | ヒントポット](https://news.google.com/rss/articles/CBMiS0FVX3lxTE80cWFaeWUxR083UURHdjVlZlgtQjVfRzRhOUY0dl9kUkdxZUNEeF9oRGxIZmFLSmNmRFI2Q0IxVHZ5emhjbkdqcDBZRQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">脱毛症</span>
+
+<span class="news-basis">対応：「脱毛症」→ 予測適応症「脱毛症 (alopecia)」（L5）</span>
+
+出典: [Hint-Pot | ヒントポット](https://news.google.com/rss/articles/CBMiS0FVX3lxTE80cWFaeWUxR083UURHdjVlZlgtQjVfRzRhOUY0dl9kUkdxZUNEeF9oRGxIZmFLSmNmRFI2Q0IxVHZ5emhjbkdqcDBZRQ?oc=5)
+
+---
+
 ### [警告：RSウイルスは肺炎や重度の呼吸不全を引き起こします。80%以上の子どもが感染する可能性があります。](https://news.google.com/rss/articles/CBMilwFBVV95cUxOb1oyUDh5WS12QzVMZkJjaUFzbWMwYzZjYVdrUDl1S01TT2FIRUl1OENJcmk4NEt4bDZscTRWRU90MzlvRkhnanRXMHBFaW1oWktFQWFaWnRIYzEweTVwTFpGaU1xRV9rbHhmLXdQQmZtclg3emR4UGdoVjZ4TjA5dHNaOWQ0R290akFFdFczbmpWNENnOWFr?oc=5)
 
 2026-12-19 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">呼吸不全</span>
@@ -157,7 +167,7 @@ last_modified_at: 2026-12-24
 
 <span class="news-basis">対応：「脱毛症」→ 予測適応症「脱毛症 (alopecia)」（L5）</span>
 
-出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9sdFUzRHkyQmVLZWhacDdDZFpqdXlSNWRscWpsbkN3dFVzTHlqTVFIZ0xqYzdHeXdreGhMWEJPTURkZDJoX2tqOFBYQ0g5SGdSaFBoQkplZ05BTmtHaFBiR280UjZPam96RWZSVEFB?oc=5) · [Hint-Pot | ヒントポット](https://news.google.com/rss/articles/CBMiS0FVX3lxTE80cWFaeWUxR083UURHdjVlZlgtQjVfRzRhOUY0dl9kUkdxZUNEeF9oRGxIZmFLSmNmRFI2Q0IxVHZ5emhjbkdqcDBZRQ?oc=5)
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9sdFUzRHkyQmVLZWhacDdDZFpqdXlSNWRscWpsbkN3dFVzTHlqTVFIZ0xqYzdHeXdreGhMWEJPTURkZDJoX2tqOFBYQ0g5SGdSaFBoQkplZ05BTmtHaFBiR280UjZPam96RWZSVEFB?oc=5)
 
 ---
 

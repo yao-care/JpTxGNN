@@ -39,6 +39,16 @@ last_modified_at: 2026-12-24
 
 ## 関連ニュース（50 件）
 
+### [結核の予防と対策に関する国民の意識向上。](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeXdhSzJzQl94bnhhYS1seUhXdjlUYUplWUxNcXpsUWFrUXZxV0s5Tk40a1Z4ZFhqMkRjeDFVMnItSXhwVHNJVXJLVnRldlp3WG5EMHJHVWVQcXpoMTZuU3BiRnhyTGMxY1h6OW5oUHNHZFpaQ0ZTQ2l6TV9yS3NEbVFlTHplMFBJ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">結核</span>
+
+<span class="news-basis">対応：「結核」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeXdhSzJzQl94bnhhYS1seUhXdjlUYUplWUxNcXpsUWFrUXZxV0s5Tk40a1Z4ZFhqMkRjeDFVMnItSXhwVHNJVXJLVnRldlp3WG5EMHJHVWVQcXpoMTZuU3BiRnhyTGMxY1h6OW5oUHNHZFpaQ0ZTQ2l6TV9yS3NEbVFlTHplMFBJ?oc=5)
+
+---
+
 ### [「急性骨髄性白血病」の初期症状は風邪に似ている？見逃したくない“前兆”](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBndTJqR3B3Zk1oYzM4LVByVklvem1wOVdYQ3FUVl9tNnlfaTF1VjNBWHZfUlJ0V2RpWGhFbThLQXpKblpna19SeUJxbjZSX0tKeDZVbEJzNno2M3g5cEVn?oc=5)
 
 2026-12-24 <span class="news-indication-tag">骨髄性白血病</span> <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">慢性骨髄性白血病</span>
@@ -56,6 +66,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxNU0RWWE9JWElBNTdGTGNWQW83Yi1yWG0teVpheVcxejdNdnAyS214ajRqeEF1WmlqbHBFZzhGbl9obEJVLVJweVVQZUluSk1OY0FIdFVNa1ExZTJUcVFFaGpVYkRhUU1HX3ZsMHctREhVbXc1Q0ZOVFlWdUQ2RzNYV0ptdw?oc=5)
+
+---
+
+### [画像8 / 279＞父が倒れた原因は、薬？リウマチの薬と風邪薬しか飲んでいなかったけれど、詳しく調べることに／父が全裸で倒れてた。](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">リウマチ</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
 
 ---
 
@@ -516,26 +536,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">対応：「風邪」→ 既存の適応症</span>
 
 出典: [リスク対策.com](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GYnh6SzA4WWxJMzAzTVhzSTJNeWNMcGxwRVV6enYyMUtMbG91eFJJRkRNak9HLW16YkVfMDVXekxMRjV5Q3N5cnN5WVhHVktJemctSkhHUmpDUldMZ1E?oc=5)
-
----
-
-### [「結核は今もある」高知市で２０年ぶり集団感染 全国で今も年約１万人が発病 治る病気でも油断禁物 専門医「せき続けば早期受診を」](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvLVpjZ0pyZ1hmTWcxOW9lbnVBbWI3TW9OZjNBY1RZRzJDdlFWYlRoZE10MnF0Ykg0VGI4MktZWlJ3M1oybm5waGZ6dw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">結核</span>
-
-<span class="news-basis">対応：「結核」→ 既存の適応症</span>
-
-出典: [47NEWS](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvLVpjZ0pyZ1hmTWcxOW9lbnVBbWI3TW9OZjNBY1RZRzJDdlFWYlRoZE10MnF0Ykg0VGI4MktZWlJ3M1oybm5waGZ6dw?oc=5)
-
----
-
-### [感染症に負けないカラダとココロ＝日常ケア編　ノロウイルス、冬季に流行も｜四国新聞WEB朝刊](https://news.google.com/rss/articles/CBMid0FVX3lxTE5YMmVSQXhSaTZSUnVFSzltRElwZjIyMlc5ZWF6WFEtQzd1VmhTeGtVYjFYa2V0MTFFUnA2QjJhejdxcWE2M3E0eWhseS1WeDFJS0pGSFQyRnJZU0RhRTlpUVJ0M1JmeDhYM1NTZnVXSnRVdk9hNlFV0gF8QVVfeXFMTmNaMnNQMWIwOE1CZ0dBTGhRQjVleWpBSUtTVEk1N0lfcndjM3YzekFXVVlnMVppeDhrX2FfQWYwOXNiTkVjT1c1VUVZT3JaM2JuSEVDZkNNanVmMzlrLXVZQ0hZTG5FWU5JNEhENDZMd0o0ZXhkYlNSdk1mMQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
-
-出典: [四国新聞](https://news.google.com/rss/articles/CBMid0FVX3lxTE5YMmVSQXhSaTZSUnVFSzltRElwZjIyMlc5ZWF6WFEtQzd1VmhTeGtVYjFYa2V0MTFFUnA2QjJhejdxcWE2M3E0eWhseS1WeDFJS0pGSFQyRnJZU0RhRTlpUVJ0M1JmeDhYM1NTZnVXSnRVdk9hNlFV0gF8QVVfeXFMTmNaMnNQMWIwOE1CZ0dBTGhRQjVleWpBSUtTVEk1N0lfcndjM3YzekFXVVlnMVppeDhrX2FfQWYwOXNiTkVjT1c1VUVZT3JaM2JuSEVDZkNNanVmMzlrLXVZQ0hZTG5FWU5JNEhENDZMd0o0ZXhkYlNSdk1mMQ?oc=5)
 
 ---
 

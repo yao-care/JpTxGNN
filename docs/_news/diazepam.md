@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ホリゾン錠５ｍｇ（選） に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/diazepam/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # ホリゾン錠５ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="ホリゾン錠５ｍｇ（選） に関するニュースは？">
-<strong>ホリゾン錠５ｍｇ（選）</strong> には現在 <strong>47 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>ホリゾン錠５ｍｇ（選）</strong> には現在 <strong>50 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/diazepam/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（47 件）
+## 関連ニュース（50 件）
+
+### [住宅街にエレキギターやラジオの騒音 傷害罪の61歳被告「半分は言いたいことある」起訴内容を一部否認 近隣住民らが不眠症や耳鳴症 京都地裁で初公判 | TBS NEWS DIG - TBS NEWS DIG](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WR1lUT0NXektNeDlpQnlQOGg3dEtUcXFKMjZORW41clYtXzY5YkNNN250aThFWUFKYXRDY05HMVNlR1N2a1BZaE5ibXN1eWVSdnpMczlodG51VlpF?oc=5)
+
+2026-12-24 <span class="news-indication-tag">不眠症</span>
+
+<span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L2）</span>
+
+出典: [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WR1lUT0NXektNeDlpQnlQOGg3dEtUcXFKMjZORW41clYtXzY5YkNNN250aThFWUFKYXRDY05HMVNlR1N2a1BZaE5ibXN1eWVSdnpMczlodG51VlpF?oc=5) · [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WYzlTcElUMGtrREZZU2xHWkNtazBLa3VzOWRXajg2TUt4UmlMNzZpaS1pcGJ1Tk5qRkZuOXNhalRhSERMbXVHT0pzU3BNVm1qWU9nTnJEODd1QQ?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFByMk5YWFFFTXVqREZRRnhnX24wNDdmcHN4SE5rM08yRjlwc1BxbVYzcUI4M1U3R2xzekh2d2JQTVJ2Z0x1MFhNLWQ5SzdmZVN4SV9sYWhPcWpwVUFCakZETTZRQWJHRTgtUGV3SGFVd2hDY0oyd3JKOUtDaG9pclU?oc=5)
+
+---
+
+### [画像3 / 8＞不眠症の人が「コールドスリープ」に挑戦…!!眠れない＆設定温度も間違えられ「ただの寒い空間」という悲劇【作者に訊く】](https://news.google.com/rss/articles/CBMibkFVX3lxTE13VExXVmJxTkxvTHBPMnpOTkFXOGxBelF5Qk85a09IRHpIMEZaaXU4Vk1keG1ZN2xnbHhDU3VzN0RLUEZCeEdpYkRGczRVUmp1cm1WaWh4YVZkdld2c0J4Y290SHR0eW04UkJKMGRn?oc=5)
+
+2026-12-23 <span class="news-indication-tag">不眠症</span>
+
+<span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L2）</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE13VExXVmJxTkxvTHBPMnpOTkFXOGxBelF5Qk85a09IRHpIMEZaaXU4Vk1keG1ZN2xnbHhDU3VzN0RLUEZCeEdpYkRGczRVUmp1cm1WaWh4YVZkdld2c0J4Y290SHR0eW04UkJKMGRn?oc=5)
+
+---
 
 ### [「睡眠障害」は放置すると危険？日中の不調を招く“中途覚醒”の原因](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTX1JydTlfVkk4UkF3WGM5YjdOWWF1ckJRczAyZUxPWmZUa2cwTWRROXhJMkVhMm5wdXhTQTF5a1ZhU2JHSVBzeDFjMk83OGJvbnlVejE1M0FDRC1nZHQw?oc=5)
 
@@ -51,6 +71,26 @@ last_modified_at: 2026-12-23
 <span class="news-basis">対応：「睡眠障害」→ 予測適応症「不眠症 (insomnia (disease))」（L2）</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTX1JydTlfVkk4UkF3WGM5YjdOWWF1ckJRczAyZUxPWmZUa2cwTWRROXhJMkVhMm5wdXhTQTF5a1ZhU2JHSVBzeDFjMk83OGJvbnlVejE1M0FDRC1nZHQw?oc=5)
+
+---
+
+### [不眠症の小説家と血が苦手な吸血鬼、満たされない2人の夢追いグルメコメディ1巻 (コミックナタリー)](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNjVFS0dNT181czJBR1hKc21jRGllLU5SWHFfbGliNUM4d3dxdm9mMmx1MHp5Y3J1UG5BcUR5eE5EZmpleUxjdUE0ZTd1Rnc0Y1pmaXRvVVdtOEVNakluckdqNWk0RjRUZWlEZzVwd0VicWR6am02eXVicE1QYTVVdm1BNVRFRE9RZG9mVXZ3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">不眠症</span>
+
+<span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L2）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNjVFS0dNT181czJBR1hKc21jRGllLU5SWHFfbGliNUM4d3dxdm9mMmx1MHp5Y3J1UG5BcUR5eE5EZmpleUxjdUE0ZTd1Rnc0Y1pmaXRvVVdtOEVNakluckdqNWk0RjRUZWlEZzVwd0VicWR6am02eXVicE1QYTVVdm1BNVRFRE9RZG9mVXZ3?oc=5) · [ナタリー](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9vbzkyN0Fkb1MxeW9aa3JDcktkZnFOX1VuZzRxNC1wQXlyZjJGanNERXJVMUpBbDdUYVE5bnI1YU5zSHRXRW1kREdsOW0?oc=5)
+
+---
+
+### [画像47 / 55＞帰宅すると壁から女子大生が…!!不眠症のサラリーマンと空腹女が足りないものを補いあう奇妙でやさしい物語【作者に聞いた】](https://news.google.com/rss/articles/CBMibkFVX3lxTE1iRHVlbG9ya2l4TWx1Yk5FbE9xY2V5TzBFSDQ2Ynd6c09JSUNFanRhei1XX2ZXUVpSc3hTdnRYQkpyc1hIc3lDQXgwRTlOeFhNc3FPQXFnTWJrZm9BLTlxcHExbTlrcDJkSXZObHF3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">不眠症</span>
+
+<span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L2）</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1iRHVlbG9ya2l4TWx1Yk5FbE9xY2V5TzBFSDQ2Ynd6c09JSUNFanRhei1XX2ZXUVpSc3hTdnRYQkpyc1hIc3lDQXgwRTlOeFhNc3FPQXFnTWJrZm9BLTlxcHExbTlrcDJkSXZObHF3?oc=5)
 
 ---
 
@@ -64,6 +104,16 @@ last_modified_at: 2026-12-23
 
 ---
 
+### [4体の聖獣のようなツボ「四神聡」。頭痛やめまい、不眠症や精神症状を緩和します (家庭画報.com)](https://news.google.com/rss/articles/CBMijgFBVV95cUxPOWdOazBZNjZ2LWZZTkd2M21oQm9GbDRhRkgwMFFFWGJiSk9rS1Z5ZFpWVW1NcGpWVkV3alJLT2ZzMlFXa0RmMlBmV0sxOHY1TlJicmhNbDdrcE1NNlJ1TXNjSGN1RlhBcU84ZEZVOFlRdWxLV2hXSFgxWElXWnpHZC1Ua0pzQy1SM09DY1ZR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">頭痛</span> <span class="news-indication-tag">不眠症</span>
+
+<span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L2）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPOWdOazBZNjZ2LWZZTkd2M21oQm9GbDRhRkgwMFFFWGJiSk9rS1Z5ZFpWVW1NcGpWVkV3alJLT2ZzMlFXa0RmMlBmV0sxOHY1TlJicmhNbDdrcE1NNlJ1TXNjSGN1RlhBcU84ZEZVOFlRdWxLV2hXSFgxWElXWnpHZC1Ua0pzQy1SM09DY1ZR?oc=5)
+
+---
+
 ### [日本で承認されている用量で、どの抗うつ薬が効果的で安全か？](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iMTZrcmNRUW5jYk5GaG8xVkNwMldBZXg2OEtROVNmR2c5QWN3QXF5eElPcXBNclZYY3hFR09GWWowak1MeGpfX2dqN19Wd01PS0VidlN5b21hdGRiQWc?oc=5)
 
 2026-12-21 <span class="news-indication-tag">うつ病</span>
@@ -71,6 +121,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
 
 出典: [沖縄タイムス社](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iMTZrcmNRUW5jYk5GaG8xVkNwMldBZXg2OEtROVNmR2c5QWN3QXF5eElPcXBNclZYY3hFR09GWWowak1MeGpfX2dqN19Wd01PS0VidlN5b21hdGRiQWc?oc=5)
+
+---
+
+### [元メロン記念日・44歳の大谷雅恵の現在 借金500万円で自己破産、生活保護…うつ病、不安障害、パニック障害と波乱万丈な人生に迫る](https://news.google.com/rss/articles/CBMi-gtBVV95cUxNaWhXcTZUUWJpRGRjVTMyaDBqbnV5V3pxa1U4UjY3MktLa3I2dVFmNXJCTk9XX0VfbHBPcFNKQmVtd2s5azBjQlQxdHc0NkVtcDB1aHREQ1VxT1l5Z2Z1VGNMak5jUzYxbWo2VGpRQkJ4Mm11UmEwUXY1Ry1qN2trY2xnMzNTSnA1aUppMzFOSk1wZERUVVZfeFI3YmMyd3hKcjlKNmxESEZHbU55YXYzWVJUSUY0c1VmWUdnVHhLS2hETVV5Wk5IWGNWYXFZLWFseUZmM05HdzdLV05uSEVRT1BWcUp5c2RzbTRhOTI0ZWFkWWVKNGk3alJ0MU5PbWJsRlQ4LVhMeGM2aWxTWmYwclVMVlZQVndQZTFSeXI3aU1Kc1QwUHRJaWV6N1luZTNoQ0NBOTNmbkowc3VzMWpReDFBV3E2djFUenVnV2tNODlGNVV2dy1OUkI2SVZPYWtsQmlXc0hQaF9NeGNKQWJPRGdFSTlZZ25nVm5VdHN0Qmt0aU5XMlhicnF5ZWdDMVBqS0JtN3pXa2VhS1U4dk1tcDRSdkJrWUtBQWpKekNiRGxVT1VPOUZzTm41M2RCcEJiT0hSeDcxcTlRSndJamFoUFd3M1BXM1EzQTFZaTRvYlNXWVREN1VzV0tCNTE5X3IzQkpqMElrYWlTQWVGbVNaNUNHa0J4NXhiX0Rrejk5UHFoVGJSOGU2N19EUXItSnh0ekRNQ05IUzdRaExjTnZzY1pLTGNyalJEdTRSRzdMS0xMc1BFUFFuMktYTTRZWmV4ZUlab2gwN3hFdE01NHYxOHVMVnlhS1lPWnY0LVhGcGFUX2FlUTcxdW81aVp5VmlmTW1rQzlEV182SkRHMlkxWGFOZndLOGtKZEpHakRlcllZbmZwTGlZZ3dldlVCQ0xtVl9WUkl3Q1JsTWtDZFA4U0hudDFobnpqd2c5U3pBNk9lam9URl9Xam1LeE0zZHpLZEJHbW1aSF9jdjJCclVqU3ZEd1BLYWRmbGl5RU1UTk9TODdpRkNMT1BUOTVJd0s2aTUxb0JUQlpZRldwLVhJWC0wd1pBQVlrWUZzS0hNcVJlWG5NREZnVlluTEFhaEJtNEFXTGVvYXlISEZUSzZ6ZWJaa3gtNzhsM211anpXbkRDRzE0a19GbmhaVUZ1SlNzYWx4Mml4MmoxOVJ5bHVNaW5jOWROUjV5RVBySUxibnR0NkFPel9oQ0VVZ21qZXBKV3B5ZWVLTHF2UHMtQ2F3SnJWZllDTW42WGZITFZWWFB4azZwX2dHWVYtVzdpQzduWDFKQnA4ZDNiVlQweGkybkZHVTFKX2s1Z3pfX2hWOEctRU96bi1iandOSHNqSS1XMmlpNFlnQUdMb09ld2dYQzJoXzllNGZwdC1OS0lheGZkT1FITlAwQzBoS2N6VGVQV2daWlJRd1pJTVoxVmlfTEZmZ3VtVlpvLWdTb3kxS1MtS0RhZ0l0eHlhSngtR2c5cHhNSUhWSnNjYndGSGhwS0IzSXpDZm1rZTJ0eG1BWlJ4c1FqZkZCRkREcmpRZ3ZZS1c2SHY4VVBDVnlnUmNNalE3T05heVlrOWt6Z3QxTzBhMEtIdjBQOHF2WW4xRmxRbHRSR1BFeExNYndpT3p0V203QzNvUkphNkdGZUx4QmQzTzM4Uk1MOEZvQ2JwbFV4SEhRUm4tekg1cEpwUHVmbm9WZmQtWU4weGZ1ejZkTXNiUmRpMFozVWNJVkV0bXBCR3c1dUZQSTlvRlZKZlVnc0pNUzZGR2VaYTVCbU51NDZNLWQ2RGJPWS01T19wUjhWQXR6aWtCNDVzbFdyNGFWSTF0blA4R3NOS3E4S3h3V0UzRGsxSkcxSEhvbGljZldpZGJfdUVpeHJpTk40YXlkR1VlTDRUajA5TmQ4bFBld01oRVFiNWtqQzNXdkI1QllYOXozVm1ZUHRuWk1LS0ROYUNhcXJ1LVBHZ0pZSXprOFRCM2Y0U2xDVmV2a1BXSWd2cVdFdm5wakNWX3JuUUdCd1Qxc05YYUp1Z1E?oc=5)
+
+2026-12-20 <span class="news-indication-tag">うつ病</span> <span class="news-indication-tag">不安障害</span>
+
+<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMi-gtBVV95cUxNaWhXcTZUUWJpRGRjVTMyaDBqbnV5V3pxa1U4UjY3MktLa3I2dVFmNXJCTk9XX0VfbHBPcFNKQmVtd2s5azBjQlQxdHc0NkVtcDB1aHREQ1VxT1l5Z2Z1VGNMak5jUzYxbWo2VGpRQkJ4Mm11UmEwUXY1Ry1qN2trY2xnMzNTSnA1aUppMzFOSk1wZERUVVZfeFI3YmMyd3hKcjlKNmxESEZHbU55YXYzWVJUSUY0c1VmWUdnVHhLS2hETVV5Wk5IWGNWYXFZLWFseUZmM05HdzdLV05uSEVRT1BWcUp5c2RzbTRhOTI0ZWFkWWVKNGk3alJ0MU5PbWJsRlQ4LVhMeGM2aWxTWmYwclVMVlZQVndQZTFSeXI3aU1Kc1QwUHRJaWV6N1luZTNoQ0NBOTNmbkowc3VzMWpReDFBV3E2djFUenVnV2tNODlGNVV2dy1OUkI2SVZPYWtsQmlXc0hQaF9NeGNKQWJPRGdFSTlZZ25nVm5VdHN0Qmt0aU5XMlhicnF5ZWdDMVBqS0JtN3pXa2VhS1U4dk1tcDRSdkJrWUtBQWpKekNiRGxVT1VPOUZzTm41M2RCcEJiT0hSeDcxcTlRSndJamFoUFd3M1BXM1EzQTFZaTRvYlNXWVREN1VzV0tCNTE5X3IzQkpqMElrYWlTQWVGbVNaNUNHa0J4NXhiX0Rrejk5UHFoVGJSOGU2N19EUXItSnh0ekRNQ05IUzdRaExjTnZzY1pLTGNyalJEdTRSRzdMS0xMc1BFUFFuMktYTTRZWmV4ZUlab2gwN3hFdE01NHYxOHVMVnlhS1lPWnY0LVhGcGFUX2FlUTcxdW81aVp5VmlmTW1rQzlEV182SkRHMlkxWGFOZndLOGtKZEpHakRlcllZbmZwTGlZZ3dldlVCQ0xtVl9WUkl3Q1JsTWtDZFA4U0hudDFobnpqd2c5U3pBNk9lam9URl9Xam1LeE0zZHpLZEJHbW1aSF9jdjJCclVqU3ZEd1BLYWRmbGl5RU1UTk9TODdpRkNMT1BUOTVJd0s2aTUxb0JUQlpZRldwLVhJWC0wd1pBQVlrWUZzS0hNcVJlWG5NREZnVlluTEFhaEJtNEFXTGVvYXlISEZUSzZ6ZWJaa3gtNzhsM211anpXbkRDRzE0a19GbmhaVUZ1SlNzYWx4Mml4MmoxOVJ5bHVNaW5jOWROUjV5RVBySUxibnR0NkFPel9oQ0VVZ21qZXBKV3B5ZWVLTHF2UHMtQ2F3SnJWZllDTW42WGZITFZWWFB4azZwX2dHWVYtVzdpQzduWDFKQnA4ZDNiVlQweGkybkZHVTFKX2s1Z3pfX2hWOEctRU96bi1iandOSHNqSS1XMmlpNFlnQUdMb09ld2dYQzJoXzllNGZwdC1OS0lheGZkT1FITlAwQzBoS2N6VGVQV2daWlJRd1pJTVoxVmlfTEZmZ3VtVlpvLWdTb3kxS1MtS0RhZ0l0eHlhSngtR2c5cHhNSUhWSnNjYndGSGhwS0IzSXpDZm1rZTJ0eG1BWlJ4c1FqZkZCRkREcmpRZ3ZZS1c2SHY4VVBDVnlnUmNNalE3T05heVlrOWt6Z3QxTzBhMEtIdjBQOHF2WW4xRmxRbHRSR1BFeExNYndpT3p0V203QzNvUkphNkdGZUx4QmQzTzM4Uk1MOEZvQ2JwbFV4SEhRUm4tekg1cEpwUHVmbm9WZmQtWU4weGZ1ejZkTXNiUmRpMFozVWNJVkV0bXBCR3c1dUZQSTlvRlZKZlVnc0pNUzZGR2VaYTVCbU51NDZNLWQ2RGJPWS01T19wUjhWQXR6aWtCNDVzbFdyNGFWSTF0blA4R3NOS3E4S3h3V0UzRGsxSkcxSEhvbGljZldpZGJfdUVpeHJpTk40YXlkR1VlTDRUajA5TmQ4bFBld01oRVFiNWtqQzNXdkI1QllYOXozVm1ZUHRuWk1LS0ROYUNhcXJ1LVBHZ0pZSXprOFRCM2Y0U2xDVmV2a1BXSWd2cVdFdm5wakNWX3JuUUdCd1Qxc05YYUp1Z1E?oc=5)
 
 ---
 
@@ -374,16 +434,6 @@ last_modified_at: 2026-12-23
 
 ---
 
-### [画像3 / 8＞不眠症の人が「コールドスリープ」に挑戦…!!眠れない＆設定温度も間違えられ「ただの寒い空間」という悲劇【作者に訊く】](https://news.google.com/rss/articles/CBMibkFVX3lxTE13VExXVmJxTkxvTHBPMnpOTkFXOGxBelF5Qk85a09IRHpIMEZaaXU4Vk1keG1ZN2xnbHhDU3VzN0RLUEZCeEdpYkRGczRVUmp1cm1WaWh4YVZkdld2c0J4Y290SHR0eW04UkJKMGRn?oc=5)
-
-2026-12-05 <span class="news-indication-tag">不眠症</span>
-
-<span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L2）</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE13VExXVmJxTkxvTHBPMnpOTkFXOGxBelF5Qk85a09IRHpIMEZaaXU4Vk1keG1ZN2xnbHhDU3VzN0RLUEZCeEdpYkRGczRVUmp1cm1WaWh4YVZkdld2c0J4Y290SHR0eW04UkJKMGRn?oc=5)
-
----
-
 ### [不眠症の原因は脳ではなく呼吸構造の破綻？トラタニが提唱する新理論](https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yRUFsNzc5elRHYkI0X091amY1VnlFZ0E0S25MZGdSNkdXR3N0Z3R1WGdCellpQnFYVkhtNkxBb1pUQVR3VS1tLVV5enhJTzJGVkFKbGJ1aHpRTkE?oc=5)
 
 2026-12-04 <span class="news-indication-tag">不眠症</span>
@@ -491,26 +541,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
 
 出典: [Infoseek](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LdDFFVmFOQWdGU1FvQzJmWTItcjFxQTJDckJYQUdWNnhmWkVLeWcxdWpPWk1qNVdsTHZrb2h6dHZ2Ql9qNkRUc2VmRXNfeEZnVmd4Vk1rWWlZOXA1TUwzRUhlVk02RWPSAWxBVV95cUxQdUNuYmJGc3VHT1pQZTlqZ0JteEZ6ZUJvZjhRTVlEbHh6NWs2dF84TnpmcWNmb2ZGdVF1RFFLZGJHX29kdHNRMExuU3Awc2hDQ1hPYVR6QUl1YVBqYUZzUkJ5RFlkanZDRTlxN0s?oc=5)
-
----
-
-### [重度のうつ病を公表 はらぺこツインズ 姉のかこ(35)「頭が死ぬほど痛い」病気が悪化](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RRHowY3Y1ZXRzanJldjIzU2RpRGxMcW1ELXUxazY2d05IMk5YOFdodVVKUTR5RmVYRjhBc3c5ODlTa3lPX1JNcXZTQnJ2U0piR1ZBcjRnZ2xqZUlz?oc=5)
-
-2026-11-27 <span class="news-indication-tag">うつ病</span>
-
-<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
-
-出典: [ABEMA](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RRHowY3Y1ZXRzanJldjIzU2RpRGxMcW1ELXUxazY2d05IMk5YOFdodVVKUTR5RmVYRjhBc3c5ODlTa3lPX1JNcXZTQnJ2U0piR1ZBcjRnZ2xqZUlz?oc=5)
-
----
-
-### [うつ病公表の姉妹ユーチューバー、２カ月以上続く病気明かす「毎日頭が死ぬほど痛い」（日刊スポーツ）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1fdG5iUUU0WmhVQTl0eHFYTS1ucU83emxpeXNkbzN2ZDEydHVIbVZ2Q08za1JJbGFIZlZwdGlUbmFRRzRqUXUtY2JZNVdiUVFKMG0zblljem9sXzBOWlNOd3ZuWkRiSkM1N01ST2lJT0t2M2NvWlhQRDQxeGtDcDg?oc=5)
-
-2026-11-27 <span class="news-indication-tag">うつ病</span>
-
-<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1fdG5iUUU0WmhVQTl0eHFYTS1ucU83emxpeXNkbzN2ZDEydHVIbVZ2Q08za1JJbGFIZlZwdGlUbmFRRzRqUXUtY2JZNVdiUVFKMG0zblljem9sXzBOWlNOd3ZuWkRiSkM1N01ST2lJT0t2M2NvWlhQRDQxeGtDcDg?oc=5)
 
 ---
 

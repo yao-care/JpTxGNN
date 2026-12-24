@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Entacapone に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/entacapone/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Entacapone 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Entacapone に関するニュースは？">
-<strong>Entacapone</strong> には現在 <strong>12 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Entacapone</strong> には現在 <strong>13 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/entacapone/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（12 件）
+## 関連ニュース（13 件）
 
 ### [「第3回国際NMOSDサミット」開催レポート――「伝える」ことで広がるNMOSDのつながり(Medical Note)](https://news.yahoo.co.jp/articles/658d90b8d2b8dc411f3fc3b4b3fc829ce409f9f7?source=rss)
 
@@ -51,6 +51,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「脊髄炎」→ 予測適応症「脊髄炎 (myelitis)」（L5）</span>
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/658d90b8d2b8dc411f3fc3b4b3fc829ce409f9f7?source=rss)
+
+---
+
+### [「レビー小体型認知症」ではどんなものが見える？幻視など初期に気づきやすい“2つの症状”](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wLVlxSDBYOGtZTTNtU0lxc2F1MVdLRXB1OHpSNmtFQ2tLbXBBUVE5SUdIT0kxVHg3dEhxSHFHTWV5RDd6MTBhcE5TVlBwVzJMMUppdXBDcHpVS2J6S244?oc=5)
+
+2026-12-17 <span class="news-indication-tag">レビー小体型認知症</span>
+
+<span class="news-basis">対応：「レビー小体型認知症」→ 予測適応症「Lewy body dementia」（L5）</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wLVlxSDBYOGtZTTNtU0lxc2F1MVdLRXB1OHpSNmtFQ2tLbXBBUVE5SUdIT0kxVHg3dEhxSHFHTWV5RDd6MTBhcE5TVlBwVzJMMUppdXBDcHpVS2J6S244?oc=5)
 
 ---
 

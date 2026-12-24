@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "罹患後症状 (sequela of covid-19) 関連ニュース"
+title: "ロングCOVID (sequela of covid-19) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "罹患後症状 (sequela of covid-19) に関する健康ニュース。ニュース 5 件、関連医薬品 1 件。"
+description: "ロングCOVID (sequela of covid-19) に関する健康ニュース。ニュース 6 件、関連医薬品 1 件。"
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
-# 罹患後症状 (sequela of covid-19) 関連ニュース
+# ロングCOVID (sequela of covid-19) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="罹患後症状 (sequela of covid-19) に関するニュースは？">
-<strong>罹患後症状 (sequela of covid-19)</strong> には現在 <strong>5 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<p class="key-answer" data-question="ロングCOVID (sequela of covid-19) に関するニュースは？">
+<strong>ロングCOVID (sequela of covid-19)</strong> には現在 <strong>6 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「罹患後症状」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「ロングCOVID」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 関連ニュース（5 件）
+## 関連ニュース（6 件）
+
+### [NIH、子ども・若者のロングCOVIDで低用量ナルトレキソンの大規模試験を発表 効果は未確定](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zSTFjTHlBdlpXNFgtU3NHOUNHSG5TTlNpclQ4aUdQVkhIb1N2YjNISWpTNVFwaG9kS00wMXVRT090UjhpcFhoU0M3MTVmMFg1V0JhQXJaRkFuQWlkSzNV?oc=5)
+
+2026-12-22
+
+出典: [innovaTopia](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zSTFjTHlBdlpXNFgtU3NHOUNHSG5TTlNpclQ4aUdQVkhIb1N2YjNISWpTNVFwaG9kS00wMXVRT090UjhpcFhoU0M3MTVmMFg1V0JhQXJaRkFuQWlkSzNV?oc=5)
+
+---
 
 ### [新型コロナウイルス感染症の罹患後症状（いわゆる後遺症）について](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wTU1lQWpVYVZjMjNDZDdvbkNrbElCUEpfTUZfdUg1U0tiVTRxcVdKVXZvYnc5ampLd0EtV1RDcnVRcURYcUFDTDJ5TVdudDBFN3c?oc=5)
 

@@ -3,7 +3,7 @@ layout: default
 title: "偏頭痛 (migraine) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "偏頭痛 (migraine) に関する健康ニュース。ニュース 12 件、関連医薬品 3 件。"
+description: "偏頭痛 (migraine) に関する健康ニュース。ニュース 13 件、関連医薬品 3 件。"
 permalink: /news/migraine/
 last_modified_at: 2026-12-24
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="偏頭痛 (migraine) に関するニュースは？">
-<strong>偏頭痛 (migraine)</strong> には現在 <strong>12 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>偏頭痛 (migraine)</strong> には現在 <strong>13 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -32,13 +32,21 @@ last_modified_at: 2026-12-24
 </ul>
 </div>
 
-## 関連ニュース（12 件）
+## 関連ニュース（13 件）
 
 ### [「いつもの偏頭痛だろ」ズキッ、ズキッ…いつもと違う頭痛に襲われ顔面蒼白の妻。病院に行きたいから次女を見てほしいと頼んだら、夫の対応に言葉を失った理由](https://news.google.com/rss/articles/CBMickFVX3lxTE5kdjRaR0lFQUxPNF94YTBka0ViTDhlUTkwNW93S29IaUZJODZUWDlmejl0V2h5QXBXa1c4MXJsVXN5OGNiZmtyUjJJYl9VQUN6eFFld3B6MnJic1VqZ1JXRkFQQm9JZjhvRGFTUDRBOE9zZw?oc=5)
 
 2026-12-24
 
 出典: [ウーマンエキサイト](https://news.google.com/rss/articles/CBMickFVX3lxTE5kdjRaR0lFQUxPNF94YTBka0ViTDhlUTkwNW93S29IaUZJODZUWDlmejl0V2h5QXBXa1c4MXJsVXN5OGNiZmtyUjJJYl9VQUN6eFFld3B6MnJic1VqZ1JXRkFQQm9JZjhvRGFTUDRBOE9zZw?oc=5)
+
+---
+
+### [4体の聖獣のようなツボ「四神聡」。頭痛やめまい、不眠症や精神症状を緩和します (家庭画報.com)](https://news.google.com/rss/articles/CBMijgFBVV95cUxPOWdOazBZNjZ2LWZZTkd2M21oQm9GbDRhRkgwMFFFWGJiSk9rS1Z5ZFpWVW1NcGpWVkV3alJLT2ZzMlFXa0RmMlBmV0sxOHY1TlJicmhNbDdrcE1NNlJ1TXNjSGN1RlhBcU84ZEZVOFlRdWxLV2hXSFgxWElXWnpHZC1Ua0pzQy1SM09DY1ZR?oc=5)
+
+2026-12-21
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPOWdOazBZNjZ2LWZZTkd2M21oQm9GbDRhRkgwMFFFWGJiSk9rS1Z5ZFpWVW1NcGpWVkV3alJLT2ZzMlFXa0RmMlBmV0sxOHY1TlJicmhNbDdrcE1NNlJ1TXNjSGN1RlhBcU84ZEZVOFlRdWxLV2hXSFgxWElXWnpHZC1Ua0pzQy1SM09DY1ZR?oc=5)
 
 ---
 

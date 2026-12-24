@@ -3,9 +3,9 @@ layout: default
 title: "結核 (tuberculosis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "結核 (tuberculosis) に関する健康ニュース。ニュース 12 件、関連医薬品 2 件。"
+description: "結核 (tuberculosis) に関する健康ニュース。ニュース 13 件、関連医薬品 2 件。"
 permalink: /news/tuberculosis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # 結核 (tuberculosis) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="結核 (tuberculosis) に関するニュースは？">
-<strong>結核 (tuberculosis)</strong> には現在 <strong>12 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>結核 (tuberculosis)</strong> には現在 <strong>13 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 関連ニュース（12 件）
+## 関連ニュース（13 件）
+
+### [結核の予防と対策に関する国民の意識向上。](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeXdhSzJzQl94bnhhYS1seUhXdjlUYUplWUxNcXpsUWFrUXZxV0s5Tk40a1Z4ZFhqMkRjeDFVMnItSXhwVHNJVXJLVnRldlp3WG5EMHJHVWVQcXpoMTZuU3BiRnhyTGMxY1h6OW5oUHNHZFpaQ0ZTQ2l6TV9yS3NEbVFlTHplMFBJ?oc=5)
+
+2026-12-24
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeXdhSzJzQl94bnhhYS1seUhXdjlUYUplWUxNcXpsUWFrUXZxV0s5Tk40a1Z4ZFhqMkRjeDFVMnItSXhwVHNJVXJLVnRldlp3WG5EMHJHVWVQcXpoMTZuU3BiRnhyTGMxY1h6OW5oUHNHZFpaQ0ZTQ2l6TV9yS3NEbVFlTHplMFBJ?oc=5)
+
+---
 
 ### [結核の予防と対策のための財源は、多くの困難に直面している。](https://news.google.com/rss/articles/CBMiogFBVV95cUxNV3A0bmdLVmllTFB6U0RsSVU2eHRpYU05TDVxcGFLaFBweElmQ19CdFlVWmhUZmdCVmRjV3ZobVlqNUhyTFNQWlhNeU5lSkpaT1JXUGJ3LWRYVjVTNXduY1FUamlWaGFXakdCdlBESmdiZGlaczkzczRhMUczejM4aHdFc2s1NmZ2VUhacXQ2RGNWLUNaR0xzZjJIOGl3VnZGSHc?oc=5)
 
