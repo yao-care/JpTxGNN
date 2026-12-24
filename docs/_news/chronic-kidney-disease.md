@@ -3,9 +3,9 @@ layout: default
 title: "慢性腎臓病 (chronic kidney disease) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "慢性腎臓病 (chronic kidney disease) に関する健康ニュース。ニュース 12 件、関連医薬品 1 件。"
+description: "慢性腎臓病 (chronic kidney disease) に関する健康ニュース。ニュース 13 件、関連医薬品 1 件。"
 permalink: /news/chronic-kidney-disease/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # 慢性腎臓病 (chronic kidney disease) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="慢性腎臓病 (chronic kidney disease) に関するニュースは？">
-<strong>慢性腎臓病 (chronic kidney disease)</strong> には現在 <strong>12 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>慢性腎臓病 (chronic kidney disease)</strong> には現在 <strong>13 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,13 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 関連ニュース（12 件）
+## 関連ニュース（13 件）
 
-### [「便秘と下痢」の両方がある人は“慢性腎臓病”のリスクが約1.24倍 なりやすい人の特徴を医師が解説（メディカルドック）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9xOHVHTXdBR0s3RU0za0M4U2x3SHVxSWdlYkwtVHFyOVBkc3pnUFlUNllpMHN4OTYyZWJNbXlMMDR4ZmhhR05mMGlfbWFQb0pmT2x6YlBJYVd5VUZZd0daaWJFRFpTd1JyZjBISmFXQnYxekJzUU1lZkxtd2VKLWs?oc=5)
+### [「便秘と下痢」の両方がある人は“慢性腎臓病”のリスクが約1.24倍 なりやすい人の特徴を医師が解説(メディカルドック)](https://news.yahoo.co.jp/articles/5b4660fba28d764935cb461a82d2fe903b2c162a?source=rss)
 
 2026-12-22
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9xOHVHTXdBR0s3RU0za0M4U2x3SHVxSWdlYkwtVHFyOVBkc3pnUFlUNllpMHN4OTYyZWJNbXlMMDR4ZmhhR05mMGlfbWFQb0pmT2x6YlBJYVd5VUZZd0daaWJFRFpTd1JyZjBISmFXQnYxekJzUU1lZkxtd2VKLWs?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/5b4660fba28d764935cb461a82d2fe903b2c162a?source=rss)
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/5b4660fba28d764935cb461a82d2fe903b2c162a?source=rss)
 
 ---
 
@@ -45,6 +45,14 @@ last_modified_at: 2026-12-22
 2026-12-20
 
 出典: [더파마뉴스](https://news.google.com/rss/articles/CBMitwFBVV95cUxNMVF5RFFQV3JfTGxSWFJpRVhURkd4aGJ6cnBPckZwMVdBUTVvLWItNGIweWlPdFMtS0NJUFpmQ1p6YXMxdlFhcFlURnRvbFJRcTVuRWFSeDFzLVBZVC1VVk9WbkFUM0dCLTltMkFna1NjMGNIbk02YWZwcmRXZjJfWF9URElNUEhmNHVSdG5nbHhPanB1enV2NzJrd0RtVVZJLTlNSUk4RnEtRkNCYW5UYXBTTlM5Szg?oc=5)
+
+---
+
+### [CKDセミナー 2026 : 読売新聞オンライン](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpQndjSDBzX1AwSU03X3BDYjM0SXJJeTdDNHNVd01lLUJiMk1hOU83NFA1Y1UzdXRfV21RVEh4VG1tcENpOXE4U3lyaTJ1S2puOXlYN2VzM2lTb0laYUxZeA?oc=5)
+
+2026-12-19
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpQndjSDBzX1AwSU03X3BDYjM0SXJJeTdDNHNVd01lLUJiMk1hOU83NFA1Y1UzdXRfV21RVEh4VG1tcENpOXE4U3lyaTJ1S2puOXlYN2VzM2lTb0laYUxZeA?oc=5)
 
 ---
 

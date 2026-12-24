@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ニューロタン錠５０ｍｇ（選） に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/losartan/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # ニューロタン錠５０ｍｇ（選） 関連ニュース
@@ -40,6 +40,56 @@ last_modified_at: 2026-12-21
 </div>
 
 ## 関連ニュース（50 件）
+
+### [冷暖房の我慢をやめたら､翌朝､休めた実感が戻った…疲れが抜けない毎日を変えた3人の習慣 - PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RSEJhZ2xWektnRFBJOENwQ0E4aWxCRTdkNkljLXRGUU9BdW1WYV93bEJjODRTR2xyc1RrUXQxc3gxTW5ZN20tbmNhNFFWdmM?oc=5)
+
+2026-12-23 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">心筋梗塞</span>
+
+<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
+
+出典: [PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RSEJhZ2xWektnRFBJOENwQ0E4aWxCRTdkNkljLXRGUU9BdW1WYV93bEJjODRTR2xyc1RrUXQxc3gxTW5ZN20tbmNhNFFWdmM?oc=5)
+
+---
+
+### [【もう一度読みたい】朝食で太りにくいのは「白米」or「食パン」？ 実はカロリーが逆転する“意外な事実”と太らない食べ方【糖尿病専門医に聞く】](https://news.google.com/rss/articles/CBMiSkFVX3lxTE44Y2V0Zy15d3JaS2FkX2VVS1pGY1hfd1kzeHM5QTc4TkdhVVFOWU5PR29WRUFTbktLdXRLcGFNSS00M2MyWjhuRk5n?oc=5)
+
+2026-12-23 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [オトナンサー](https://news.google.com/rss/articles/CBMiSkFVX3lxTE44Y2V0Zy15d3JaS2FkX2VVS1pGY1hfd1kzeHM5QTc4TkdhVVFOWU5PR29WRUFTbktLdXRLcGFNSS00M2MyWjhuRk5n?oc=5)
+
+---
+
+### [脳卒中や心筋梗塞の発症リスクを高める「早朝高血圧」【気候変動がもたらす寒暖差と気象病】#1](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fWVJrM0k4bmpuVzBJMzZJeEk0ZjhqTDR2TXlRTmZ1ZmZtYlpFMGc2dll5TERlN1Zrb0lvOUMzdmdreHQ5YzBIcjFuRVNJS29yNnJ1MGk0XzJGeTZLY19PR29fVk8?oc=5)
+
+2026-12-22 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">心筋梗塞</span>
+
+<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fWVJrM0k4bmpuVzBJMzZJeEk0ZjhqTDR2TXlRTmZ1ZmZtYlpFMGc2dll5TERlN1Zrb0lvOUMzdmdreHQ5YzBIcjFuRVNJS29yNnJ1MGk0XzJGeTZLY19PR29fVk8?oc=5)
+
+---
+
+### [GIP/GLP-1/グルカゴン受容体作動薬retatrutide、チルゼパチドとの直接比較第3相試験で有意に優れた体重減少効果を示す 米イーライリリー](https://news.google.com/rss/articles/CBMia0FVX3lxTE9HS2tOSDU2T3FyeFFtU2FEQzktckVHRHpYSjZMUGEtWFVqa2g3MEs0TE84Q1RrYzA0X0dOLTlYaWtqa19aUDBzMm5vSlFYdHpKYjQ4RTdWelBmYzlCRVJVVGpYR0lsV2ZwNVZz?oc=5)
+
+2026-12-21 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [糖尿病リソースガイド](https://news.google.com/rss/articles/CBMia0FVX3lxTE9HS2tOSDU2T3FyeFFtU2FEQzktckVHRHpYSjZMUGEtWFVqa2g3MEs0TE84Q1RrYzA0X0dOLTlYaWtqa19aUDBzMm5vSlFYdHpKYjQ4RTdWelBmYzlCRVJVVGpYR0lsV2ZwNVZz?oc=5)
+
+---
+
+### [〈医療〉 糖尿病なら膵臓がんに注意](https://news.google.com/rss/articles/CBMieEFVX3lxTFBiRHBYLWdIb1lQeFp0MDA2ZmhUQXJUZG95dDYzX00yVlhuSm1uSENLWDUyWWtCYkx6SDg3S3lpeU5GYlNyazVvLVJsY2JsWEpHRk1SVDRObGJhckEtaWNGRHpDZ19JODdNSU91WEZ0Vld4SVIzYjZDXw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [聖教新聞](https://news.google.com/rss/articles/CBMieEFVX3lxTFBiRHBYLWdIb1lQeFp0MDA2ZmhUQXJUZG95dDYzX00yVlhuSm1uSENLWDUyWWtCYkx6SDg3S3lpeU5GYlNyazVvLVJsY2JsWEpHRk1SVDRObGJhckEtaWNGRHpDZ19JODdNSU91WEZ0Vld4SVIzYjZDXw?oc=5)
+
+---
 
 ### [座りがちな生活習慣と肥満および糖尿病のリスク。](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSFY3N3RiTWxsQ0FuUVFxMF9nVUZqVXpsem50ZTk1aGJPZFFFeFktZzR6MUNnb0d4TWxhaklHSDN2d0VTX2RLNG5yME5TMExzNy1Qa1UzZlBYLV9EdGxSeVdkbUZjemxNdGs2M0FYM2pWTVc0a3BOVnp0d0JxWURCNFE0OEJMZFFZ?oc=5)
 
@@ -488,56 +538,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiggFBVV95cUxOX191X1NUdHFjVWZWSmxhQUFmeVlkclF3U2FUdVA1RjIzZXJJSWRBTEVOQW8zZjJJaW1KSmJhR3dkWGs2MnJnZkxnNC1wWjh0U2ZnSGZycHZKd2owUWlTYkZXeE83UlEzQVpYSy1JT21iYUMtbzBSdTh3dmRUR1hYTFZn?oc=5)
-
----
-
-### [35歳の男性が、多くの人が見過ごしがちな症状から、糖尿病の合併症を発症していることに気づいた。](https://news.google.com/rss/articles/CBMirwFBVV95cUxQdGk5NUw3UDYzcGNoUzJDRElqQnAwcFlXSFNEcXF1LVh3VEZIeXJSM2pVNHNxZndDMkVNT3RMekwzMUN4RGsxcGRzZU9LWHBsTmx5RjhSNnU2ZEVBRU1EaUM1a19hVWJLcmJtZzRKZHlZM0x2dGpsWF9iazdUb1hONWkxQXh2cEpCaU13SGZiMk5iT2lRSlZUUy1UTnJnRnd3N1NUSzlMT2hwa1F0YVJN?oc=5)
-
-2026-12-06 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxQdGk5NUw3UDYzcGNoUzJDRElqQnAwcFlXSFNEcXF1LVh3VEZIeXJSM2pVNHNxZndDMkVNT3RMekwzMUN4RGsxcGRzZU9LWHBsTmx5RjhSNnU2ZEVBRU1EaUM1a19hVWJLcmJtZzRKZHlZM0x2dGpsWF9iazdUb1hONWkxQXh2cEpCaU13SGZiMk5iT2lRSlZUUy1UTnJnRnd3N1NUSzlMT2hwa1F0YVJN?oc=5)
-
----
-
-### [10年間インスリン注射を続けてきた36歳の女性は、その後、新たなタイプの糖尿病と再診断された。](https://news.google.com/rss/articles/CBMirgFBVV95cUxNcE5IS2FkbEtTOVVubGppWTBWd0N6UHRvZG9PMTVydGRoZE5XNjlETWMtd3FsRnZ6VjhVQ0xyMHNrT1F3aEtGLWtrSlFDV1Ruazlrb2ZyNHRIdnpMd0NhTzQ1emZXZU1mQXBmUW10ejJTZUNWSTJPXzBrcHZlOG1IcUdvbk1aZXR3eS1OUXlodVZ4Vzd5dVo1SmJDbUhLYjdDVlZSN3l2OTVBXzNwdnc?oc=5)
-
-2026-12-05 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNcE5IS2FkbEtTOVVubGppWTBWd0N6UHRvZG9PMTVydGRoZE5XNjlETWMtd3FsRnZ6VjhVQ0xyMHNrT1F3aEtGLWtrSlFDV1Ruazlrb2ZyNHRIdnpMd0NhTzQ1emZXZU1mQXBmUW10ejJTZUNWSTJPXzBrcHZlOG1IcUdvbk1aZXR3eS1OUXlodVZ4Vzd5dVo1SmJDbUhLYjdDVlZSN3l2OTVBXzNwdnc?oc=5)
-
----
-
-### [健康ニュース速報（12月4日）：糖尿病の負担は増大しており、早期予防が極めて重要です。](https://news.google.com/rss/articles/CBMirAFBVV95cUxQMDd3VXd2SkNYV1MxaFN4SVhQcmVqUE5Hd2tMY0lMU1M5UEZDcmF1Q21XVUpNTm9XSXpTaGhpZTVHenprczktU0pCeGZDRm5NT3NwRjVVbnJqUEtTQ1JTU3BmUDZvZ3JqTi0yOHFmWTlBd0VYZkZLYkdtSmxUQzd4bzlfamhTR0lxcDhXbXJJT2xxNHlSUlVQNTR6a3dJSHBKTnlaSmdMWm1reXZH?oc=5)
-
-2026-12-04 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxQMDd3VXd2SkNYV1MxaFN4SVhQcmVqUE5Hd2tMY0lMU1M5UEZDcmF1Q21XVUpNTm9XSXpTaGhpZTVHenprczktU0pCeGZDRm5NT3NwRjVVbnJqUEtTQ1JTU3BmUDZvZ3JqTi0yOHFmWTlBd0VYZkZLYkdtSmxUQzd4bzlfamhTR0lxcDhXbXJJT2xxNHlSUlVQNTR6a3dJSHBKTnlaSmdMWm1reXZH?oc=5)
-
----
-
-### [日本人2型糖尿病患者における大豆食品の摂取頻度がeGFR低下の有病率と関連 福岡県糖尿病患者データベース研究](https://news.google.com/rss/articles/CBMia0FVX3lxTE84cE9GYTRzX1hwcFpEQnlxVkZqaWxwQ2Uzb19GMUFvWTN2RFpsS1A0bVJMbkFUa3ZDMUVETnJrMEc4WTItV0FqUUFmZ0NCMmVqX0xrSWhpeTgyOThDMUJocWtjaTl4bFB4WjNZ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">2型糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [糖尿病リソースガイド](https://news.google.com/rss/articles/CBMia0FVX3lxTE84cE9GYTRzX1hwcFpEQnlxVkZqaWxwQ2Uzb19GMUFvWTN2RFpsS1A0bVJMbkFUa3ZDMUVETnJrMEc4WTItV0FqUUFmZ0NCMmVqX0xrSWhpeTgyOThDMUJocWtjaTl4bFB4WjNZ?oc=5)
-
----
-
-### [プレスリリース：糖尿病眼手帳をスマートフォンアプリ化（PR TIMES）](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Gd2x0TmdUeTVyUktOMWd1aXF1RWE1enVOLUVBVU9obE0tc3k2TmwyQTFFV0dqTnI2aGRIdHhqWEU0N3cyaUIzWG43UHFMVjA5SjVxRlRqamZCVUF2U0ZWVmFoSFljZEo5?oc=5)
-
-2026-12-02 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [毎日新聞](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Gd2x0TmdUeTVyUktOMWd1aXF1RWE1enVOLUVBVU9obE0tc3k2TmwyQTFFV0dqTnI2aGRIdHhqWEU0N3cyaUIzWG43UHFMVjA5SjVxRlRqamZCVUF2U0ZWVmFoSFljZEo5?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "肺炎 (pneumonia) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "肺炎 (pneumonia) に関する健康ニュース。ニュース 20 件、関連医薬品 9 件。"
+description: "肺炎 (pneumonia) に関する健康ニュース。ニュース 21 件、関連医薬品 9 件。"
 permalink: /news/pneumonia/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # 肺炎 (pneumonia) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="肺炎 (pneumonia) に関するニュースは？">
-<strong>肺炎 (pneumonia)</strong> には現在 <strong>20 件</strong>の関連ニュースと 9 件の関連医薬品があります。
+<strong>肺炎 (pneumonia)</strong> には現在 <strong>21 件</strong>の関連ニュースと 9 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,23 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 関連ニュース（20 件）
+## 関連ニュース（21 件）
+
+### [子どもへの肺炎球菌ワクチンの無料接種を実施する。](https://news.google.com/rss/articles/CBMigwFBVV95cUxNU0RWWE9JWElBNTdGTGNWQW83Yi1yWG0teVpheVcxejdNdnAyS214ajRqeEF1WmlqbHBFZzhGbl9obEJVLVJweVVQZUluSk1OY0FIdFVNa1ExZTJUcVFFaGpVYkRhUU1HX3ZsMHctREhVbXc1Q0ZOVFlWdUQ2RzNYV0ptdw?oc=5)
+
+2026-12-24
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxNU0RWWE9JWElBNTdGTGNWQW83Yi1yWG0teVpheVcxejdNdnAyS214ajRqeEF1WmlqbHBFZzhGbl9obEJVLVJweVVQZUluSk1OY0FIdFVNa1ExZTJUcVFFaGpVYkRhUU1HX3ZsMHctREhVbXc1Q0ZOVFlWdUQ2RzNYV0ptdw?oc=5)
+
+---
+
+### [幼児を対象とした肺炎球菌ワクチンの無料接種が開始されました。保護者の方は接種資格をご確認ください。](https://news.google.com/rss/articles/CBMipgFBVV95cUxNZi1nR0hUOElCRUw5V1cwMXdpc2dyUk5CcTZQY2t0eVEzN1BHT0F1aVJOYXRkMm85VmROZU56MWNybmJ0ZHg0c1VnWjVtSUZTMWxiVUZkcXhxMHhMeUVaLVVVRHdCWFJJSXJPczg4cEZ2bUZsVkMyUlA4UmNTVXNTbExlQkUzYnV6TGoyNDJ6ME50VUtkOGFLdEtYUlBrbjRnQTJ6RHFB?oc=5)
+
+2026-12-23
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxNZi1nR0hUOElCRUw5V1cwMXdpc2dyUk5CcTZQY2t0eVEzN1BHT0F1aVJOYXRkMm85VmROZU56MWNybmJ0ZHg0c1VnWjVtSUZTMWxiVUZkcXhxMHhMeUVaLVVVRHdCWFJJSXJPczg4cEZ2bUZsVkMyUlA4UmNTVXNTbExlQkUzYnV6TGoyNDJ6ME50VUtkOGFLdEtYUlBrbjRnQTJ6RHFB?oc=5)
+
+---
 
 ### [高齢者の肺炎予防 新たなワクチン接種を【もっと広がる クスリの世界】](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TbU81bG1wcm1ULUQtX2JfZ3E0N0RrOTZrbHMxMzFpOXFudjdaUTVQQUZoRndxSkNCNDcwdnhvOGM1NmJHdnhOQTRMV21UQQ?oc=5)
 
@@ -189,14 +205,6 @@ last_modified_at: 2026-12-22
 2026-11-30
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQaTByckhBN2ZDYVAtSnRGYWZsbnZCNGJvWlg5OUhvN1ZWRV9UbzJIcEJVdEViblNVamhGZ1c3SW1YWUhHekVkaVdZRi1PN0IxRWhkeWJ3UDZBbnc4cDVsQ3pJLU5kWXRYU2Qxc3prS3RTWmVpLVZEaV9mVE0wWmI0VjNWMzR0bTdfcTdkVXZVMEI?oc=5)
-
----
-
-### [季節性呼吸器合胞体ウイルス：胎児期からお子様を守る。](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTUZJaWkxVlluRC1FS0RIa2JmdEdEaXRycjhmUnY2ZHNKOFRWZTBDZ2VXUlg5N01sUktlT2tpcTFQMlJWZG5oTTR1YWlEYklxM09ILVllQms1RmROUlkzRXhhMGpQVnRZMHljWjBraTh0UGp1U3U5eUhWNDkwdExndE5mbTY5VkRaanUw?oc=5)
-
-2026-11-22
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTUZJaWkxVlluRC1FS0RIa2JmdEdEaXRycjhmUnY2ZHNKOFRWZTBDZ2VXUlg5N01sUktlT2tpcTFQMlJWZG5oTTR1YWlEYklxM09ILVllQms1RmROUlkzRXhhMGpQVnRZMHljWjBraTh0UGp1U3U5eUhWNDkwdExndE5mbTY5VkRaanUw?oc=5)
 
 ---
 

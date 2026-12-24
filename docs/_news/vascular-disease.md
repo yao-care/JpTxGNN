@@ -3,9 +3,9 @@ layout: default
 title: "血管疾患 (vascular disease) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "血管疾患 (vascular disease) に関する健康ニュース。ニュース 16 件、関連医薬品 1 件。"
+description: "血管疾患 (vascular disease) に関する健康ニュース。ニュース 17 件、関連医薬品 1 件。"
 permalink: /news/vascular-disease/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # 血管疾患 (vascular disease) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="血管疾患 (vascular disease) に関するニュースは？">
-<strong>血管疾患 (vascular disease)</strong> には現在 <strong>16 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>血管疾患 (vascular disease)</strong> には現在 <strong>17 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 関連ニュース（16 件）
+## 関連ニュース（17 件）
+
+### [高リスクの40歳未満のスタチン、5年で差は0.52ポイント｜香港の観察研究](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UeFZ1NExEemdONXc2QVFQV1k5MTB1dHRuejZxeDFtSTRvY2xiX1RhUlNHMktzWFM1ZE0wTmdSZFRJbGx1a00zZGkteW9WblZQVS1fQW4zanFCU2lrUXBJ?oc=5)
+
+2026-12-24
+
+出典: [innovaTopia](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UeFZ1NExEemdONXc2QVFQV1k5MTB1dHRuejZxeDFtSTRvY2xiX1RhUlNHMktzWFM1ZE0wTmdSZFRJbGx1a00zZGkteW9WblZQVS1fQW4zanFCU2lrUXBJ?oc=5)
+
+---
 
 ### [健康専門家によると、厳しい寒さや霜は、心血管疾患や呼吸器疾患のリスクを高めるという。](https://news.google.com/rss/articles/CBMimwFBVV95cUxNRnZDNEgxOF9ZX1ladEc5cnBfY0dZQlhtel9vcEpubFVZUVdRQl8zS1RiRXdCN2QzYkx4WEhnVVFlRmVnSFJjUERiT2dwbDVUTGxYeldYWnZ3RTNZWHVENi1lT0hYR2x4NFItbHJuVFRHYVprNV9BTjlvWllzaDd0dmFLY0NvRFNWTzVva2FOa2J6X3lFaTFGaUlaOA?oc=5)
 

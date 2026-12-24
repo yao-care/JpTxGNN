@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "マラリア (malaria) に関する健康ニュース。ニュース 21 件、関連医薬品 2 件。"
 permalink: /news/malaria/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # マラリア (malaria) 関連ニュース
@@ -49,19 +49,19 @@ last_modified_at: 2026-12-21
 
 ---
 
+### [小児結核治療薬およびマラリア、エボラウイルス病の診断薬開発に約18.7億円を投資 - PR TIMES](https://news.google.com/rss/articles/CBMia0FVX3lxTFBldjJ3MVVtaDE2VktSdWU4MjNiN0FVV2FKWTVXcURmclpOMFpPYzFjTUJRSl9vNUIyZVhTUlJqVVo5dmZHbmxwa1Vtbjljb3RUVnZnNzRIeTRnc21oQXVNeVJqZUl5WHpwWklr?oc=5)
+
+2026-12-17
+
+出典: [PR TIMES](https://news.google.com/rss/articles/CBMia0FVX3lxTFBldjJ3MVVtaDE2VktSdWU4MjNiN0FVV2FKWTVXcURmclpOMFpPYzFjTUJRSl9vNUIyZVhTUlJqVVo5dmZHbmxwa1Vtbjljb3RUVnZnNzRIeTRnc21oQXVNeVJqZUl5WHpwWklr?oc=5)
+
+---
+
 ### [小児結核治療薬およびマラリア、エボラウイルス病の診断薬開発に約18.7億円を投資 - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTFBBWElrelRndmtzWEFnRG1rMzBTTFg4Q1d1anI0dDhmbGYyMnJzM19ybmZiQUFDa29CZ0RXQjBhMV9BZzVLYUN2dzVsZWFDVS1jemRzUG5KOTZER1RscjJieUwtTVphMlBKYlE?oc=5)
 
 2026-12-17
 
 出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTFBBWElrelRndmtzWEFnRG1rMzBTTFg4Q1d1anI0dDhmbGYyMnJzM19ybmZiQUFDa29CZ0RXQjBhMV9BZzVLYUN2dzVsZWFDVS1jemRzUG5KOTZER1RscjJieUwtTVphMlBKYlE?oc=5)
-
----
-
-### [小児結核治療薬およびマラリア、エボラウイルス病の診断薬開発に約18.7億円を投資 - PR TIMES](https://news.google.com/rss/articles/CBMia0FVX3lxTFBldjJ3MVVtaDE2VktSdWU4MjNiN0FVV2FKWTVXcURmclpOMFpPYzFjTUJRSl9vNUIyZVhTUlJqVVo5dmZHbmxwa1Vtbjljb3RUVnZnNzRIeTRnc21oQXVNeVJqZUl5WHpwWklr?oc=5)
-
-2026-12-17
-
-出典: [PR TIMES](https://news.google.com/rss/articles/CBMia0FVX3lxTFBldjJ3MVVtaDE2VktSdWU4MjNiN0FVV2FKWTVXcURmclpOMFpPYzFjTUJRSl9vNUIyZVhTUlJqVVo5dmZHbmxwa1Vtbjljb3RUVnZnNzRIeTRnc21oQXVNeVJqZUl5WHpwWklr?oc=5) · [産経ニュース](https://news.google.com/rss/articles/CBMie0FVX3lxTE1fY1N2U1BnOHFoNUlXWUNDd1gtYUhtTVJPUjhyRzFqbWJIQllpVllzUzdUNHB2cndjSUx2UWllSmpVTkEtaVQ3WFU0Znp5eV9WU0lJbUk3UXV4TWZadTltOG42WnFsakFTUHVIbnBPYmlIQ2NUZ1pLRF9ERQ?oc=5)
 
 ---
 

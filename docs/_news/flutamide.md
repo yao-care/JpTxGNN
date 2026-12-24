@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Flutamide に関する健康ニュース。予測適応症 8 件。"
 permalink: /news/flutamide/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Flutamide 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Flutamide に関するニュースは？">
-<strong>Flutamide</strong> には現在 <strong>12 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
+<strong>Flutamide</strong> には現在 <strong>10 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/flutamide/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（12 件）
+## 関連ニュース（10 件）
 
 ### [初期前立腺がんで監視療法中に、PSA値が上昇した70代男性　手術か放射線療法か　がん電話相談から(産経新聞)](https://news.yahoo.co.jp/articles/751cdfbe19173a9b0cfa8cfec60005846f962001?source=rss)
 
@@ -59,6 +59,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「猫エイズ」→ 予測適応症「feline acquired immunodeficiency syndrome」（L5）</span>
 
 出典: [クラウドファンディング - READYFOR](https://news.google.com/rss/articles/CBMidEFVX3lxTE9jbVF6THAtZkdDYWdXVG1faUxtdXpPU3diUWlka0RxUUt2VVJJZ21KTEh1b3NudEx6TlZLZ21YcDFTa1dNZ0x1LUNGb3dSZ2IzNzZIeXF0elhvTkpob3ZFcHhZMW9WNldfNENoTjRoeS02T05s?oc=5)
+
+---
+
+### [前立腺がん治療薬「プルヴィクト」が早期段階へ適応拡大、専門医と患者が語った「期待」と「課題」](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBtMWgza2dVSTdybENTc19lVFFPTjlBNENRenY4SU94VzlfLWZVM2xtTzZiaHJoZFpDUV81NTB3dTZIZG1mYXJZcw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">前立腺がん</span>
+
+<span class="news-basis">対応：「前立腺がん」→ 既存の適応症</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBtMWgza2dVSTdybENTc19lVFFPTjlBNENRenY4SU94VzlfLWZVM2xtTzZiaHJoZFpDUV81NTB3dTZIZG1mYXJZcw?oc=5)
 
 ---
 
@@ -129,36 +139,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「猫エイズ」→ 予測適応症「feline acquired immunodeficiency syndrome」（L5）</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE54dmJ5WE94c0RxWnE2UmZGUFQ4Wl9jdEpZN3hNdnNfZFN5YXVxNF9qUGFhLXJoVmlWdWxWSkZIZmRWTDlEeWlLT3ViUmNWdDdKZFRBa2pZVWVkZXZVZ3F1NWlSQWxDVmJvWk8wN3VZdHpyZUQybGF6eHFlTHAzM3c?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNVDRlV19tUV9CeGJKUkdSQlpiZVd2Q3VNdmRWWGNYdUd1OUdXUW14eTF3TFlpQVNXREg4eXRXcVg3ZTZkZjJLakJrMnEyVnFBdFEwRWRMUzUzSnI2ei11dk52SXk1RXB1WWpLdVRmSllvdFZmNHQ2Mmk1a0QtOXlsczdYSjhBN3Rlb2Jac2tR?oc=5)
-
----
-
-### [【訃報】元横浜FCのシュナイダー潤之介さん 公表していた「前立腺がん」とは？ 症状などを医師が解説(メディカルドック)](https://news.yahoo.co.jp/articles/4ba9d978b603173c6ad86243f1d7e65339d4a067?source=rss)
-
-2026-11-24 <span class="news-indication-tag">前立腺がん</span>
-
-<span class="news-basis">対応：「前立腺がん」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/4ba9d978b603173c6ad86243f1d7e65339d4a067?source=rss)
-
----
-
-### [Ⅱ期前立腺がんの70代男性、抗凝固剤を服用中で放射線療法の合併症が心配 がん電話相談から（産経新聞）](https://news.google.com/rss/articles/CBMif0FVX3lxTE00cWRJcVg0Skh4Q0QyTW5WSl9zZUpEZGZGYTRUX2ZtQk5oM0s3aWZBcjlPc214ejVhZ1ZLZWpfcEs0QTJpc2ZrMGloNFl0T3ZRUnBKblNaVUM1bVFkS05QRlpoN1MwUjJ4dlJac2FwN2hLemFZaWFpZlRMVzdxN00?oc=5)
-
-2026-11-23 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">前立腺がん</span>
-
-<span class="news-basis">対応：「前立腺がん」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE00cWRJcVg0Skh4Q0QyTW5WSl9zZUpEZGZGYTRUX2ZtQk5oM0s3aWZBcjlPc214ejVhZ1ZLZWpfcEs0QTJpc2ZrMGloNFl0T3ZRUnBKblNaVUM1bVFkS05QRlpoN1MwUjJ4dlJac2FwN2hLemFZaWFpZlRMVzdxN00?oc=5)
-
----
-
-### [Ⅱ期前立腺がんの70代男性、抗凝固剤を服用中で放射線療法の合併症が心配 がん電話相談から](https://news.google.com/rss/articles/CBMijAFBVV95cUxQeEhEMXJfUFdFUXFOd3dPamp6bTVwSTNIc2JZYlBNektYZFZ0OTdEay1Ud1ZMN2NkOHNYWTVpY0prczktVFdWX2dwRE96NHpQdUxLUHdDTHdRNzhTY21ySmptSWJkQXUwcmI2U2hSc09lTUNGNkJZRlNoajZYUU4xVkhTRnlMcUZ6VXU0Ug?oc=5)
-
-2026-11-23 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">前立腺がん</span>
-
-<span class="news-basis">対応：「前立腺がん」→ 既存の適応症</span>
-
-出典: [産経ニュース](https://news.google.com/rss/articles/CBMijAFBVV95cUxQeEhEMXJfUFdFUXFOd3dPamp6bTVwSTNIc2JZYlBNektYZFZ0OTdEay1Ud1ZMN2NkOHNYWTVpY0prczktVFdWX2dwRE96NHpQdUxLUHdDTHdRNzhTY21ySmptSWJkQXUwcmI2U2hSc09lTUNGNkJZRlNoajZYUU4xVkhTRnlMcUZ6VXU0Ug?oc=5)
 
 ---
 

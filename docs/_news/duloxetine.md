@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "サインバルタカプセル３０ｍｇ（選） に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/duloxetine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # サインバルタカプセル３０ｍｇ（選） 関連ニュース
@@ -44,13 +44,73 @@ last_modified_at: 2026-12-22
 
 ## 関連ニュース（50 件）
 
-### [画像35 / 92＞ただの握手に見えるけど…？強迫性障害の少年の行動に勇気をもらった看護師／ナース漫画](https://news.google.com/rss/articles/CBMibkFVX3lxTE1VQU1NaDBDM3VsSHBIT3UzaWZvNmJCNUxlUWRFemF4ZkVvdWFMR01JNE5GLXBuUC1mamcwQVVoc1ppNzhEazAwZWNEV2c2dGpOY3k1aVc2Ynl6NzVGQjVFRlA3TnlzTWZfb0N1Y2JB?oc=5)
+### [【もう一度読みたい】朝食で太りにくいのは「白米」or「食パン」？ 実はカロリーが逆転する“意外な事実”と太らない食べ方【糖尿病専門医に聞く】](https://news.google.com/rss/articles/CBMiSkFVX3lxTE44Y2V0Zy15d3JaS2FkX2VVS1pGY1hfd1kzeHM5QTc4TkdhVVFOWU5PR29WRUFTbktLdXRLcGFNSS00M2MyWjhuRk5n?oc=5)
+
+2026-12-23 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [オトナンサー](https://news.google.com/rss/articles/CBMiSkFVX3lxTE44Y2V0Zy15d3JaS2FkX2VVS1pGY1hfd1kzeHM5QTc4TkdhVVFOWU5PR29WRUFTbktLdXRLcGFNSS00M2MyWjhuRk5n?oc=5)
+
+---
+
+### [成人のうつ病：間違った方法で「治そう」としないでください。](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSXYyc2VNZUFwSFVnTXJ1UkpsYW1ZRTFUd3NPME5RUjA0eVJyZC02SVl2SExXV3kySlJSQXR5ZTBDR0FIcjhLZ3MyV21DdmVMdFhZOFBhS1laR3VBLWdGcTFtMU05c3FmWWowMGhfV1VTS3lQMTc0b1hwTlBreHh4UmJhUEpsTFdJZGc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">うつ病</span>
+
+<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSXYyc2VNZUFwSFVnTXJ1UkpsYW1ZRTFUd3NPME5RUjA0eVJyZC02SVl2SExXV3kySlJSQXR5ZTBDR0FIcjhLZ3MyV21DdmVMdFhZOFBhS1laR3VBLWdGcTFtMU05c3FmWWowMGhfV1VTS3lQMTc0b1hwTlBreHh4UmJhUEpsTFdJZGc?oc=5)
+
+---
+
+### [ゲアン省伝統医学病院：東洋医学と西洋医学を組み合わせることで、膝の変形性関節症患者の可動性を改善する。](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNzB0amJfQlFFRzM2X0tkSzRFay1PTnJlNDhiSVR6UUpodndBejRsNmJCa3JXa0RjbHNRTU5WVHlKVGxheGNFWmN6c0tUWklZcXF3cURKUV9fNEU3THlxREJlUjhmcVBkSjYzdnduZXJNdktKRmUyQS1Qd0FFMnZETkFvZmRBMVlXREpQRng5Y2dCdmNMbjRBRlI4S0ptOVE2TkpOX1RIVGc2djAxY0hyYzZzeFRId2U4Z1RiVEhFWGptVUxvbzhJYkE3R00?oc=5)
+
+2026-12-23 <span class="news-indication-tag">変形性関節症</span>
+
+<span class="news-basis">対応：「変形性関節症」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNzB0amJfQlFFRzM2X0tkSzRFay1PTnJlNDhiSVR6UUpodndBejRsNmJCa3JXa0RjbHNRTU5WVHlKVGxheGNFWmN6c0tUWklZcXF3cURKUV9fNEU3THlxREJlUjhmcVBkSjYzdnduZXJNdktKRmUyQS1Qd0FFMnZETkFvZmRBMVlXREpQRng5Y2dCdmNMbjRBRlI4S0ptOVE2TkpOX1RIVGc2djAxY0hyYzZzeFRId2U4Z1RiVEhFWGptVUxvbzhJYkE3R00?oc=5)
+
+---
+
+### [【30日間の見逃し配信付き】変形性膝関節症における疼痛メカニズムと保存療法の実践 ― 評価から運動療法までのリハビリ介入](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLRFQ4V1QzT2ZMaEROY3lDSlFYYUNKQjhneUNZeU9LTlU2MXB0ZUJPU0FoYlQ0dFRhbWZiS1ZrYmhzVHE5U1RocWZNWXJUOVljVjZ0TVpWUlh5ZmFzbzVxeE9sWk5EVlU?oc=5)
+
+2026-12-23 <span class="news-indication-tag">変形性膝関節症</span>
+
+<span class="news-basis">対応：「変形性膝関節症」→ 既存の適応症</span>
+
+出典: [PT-OT-ST.NET](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLRFQ4V1QzT2ZMaEROY3lDSlFYYUNKQjhneUNZeU9LTlU2MXB0ZUJPU0FoYlQ0dFRhbWZiS1ZrYmhzVHE5U1RocWZNWXJUOVljVjZ0TVpWUlh5ZmFzbzVxeE9sWk5EVlU?oc=5)
+
+---
+
+### [画像1 / 71＞「鍵閉めたよね？」何度確認しても不安が消えない!?強迫性障害の原因は家庭環境に？どんな障害があっても「自身を大事に」作者の思い【インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTFA5a2dhQzRrc25vOVVnR0NJRTY5cEtiWDBvREJiQ180VW5sTGpsSTE4b3VNd0xYMU91QTJQTWVfT3lVV1JtM0swcHpRWEs3ckpWak1UMEhuTjZSc1pveUgwSjhBLUR1UU01SUdoQm1B?oc=5)
 
 2026-12-21 <span class="news-indication-tag">強迫性障害</span>
 
 <span class="news-basis">対応：「強迫性障害」→ 予測適応症「obsessive-compulsive disorder」（L5）</span>
 
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1VQU1NaDBDM3VsSHBIT3UzaWZvNmJCNUxlUWRFemF4ZkVvdWFMR01JNE5GLXBuUC1mamcwQVVoc1ppNzhEazAwZWNEV2c2dGpOY3k1aVc2Ynl6NzVGQjVFRlA3TnlzTWZfb0N1Y2JB?oc=5)
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFA5a2dhQzRrc25vOVVnR0NJRTY5cEtiWDBvREJiQ180VW5sTGpsSTE4b3VNd0xYMU91QTJQTWVfT3lVV1JtM0swcHpRWEs3ckpWak1UMEhuTjZSc1pveUgwSjhBLUR1UU01SUdoQm1B?oc=5)
+
+---
+
+### [画像54 / 92＞ただの握手に見えるけど…？強迫性障害の少年の行動に勇気をもらった看護師／ナース漫画](https://news.google.com/rss/articles/CBMibkFVX3lxTFBSR2NJcmdvZTk1M3JpX2NrZ09ua0pFU29zSkJ1UzZjbEl2YWNpSkxmUzNiRzl3Vmk0LVhENXU4NVpZSUJiQzhqZC1weWRvbWsxR1lvNTlrSDlMclVrV0ViLWhCYmVid3NQY0ZQM0lR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">強迫性障害</span>
+
+<span class="news-basis">対応：「強迫性障害」→ 予測適応症「obsessive-compulsive disorder」（L5）</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBSR2NJcmdvZTk1M3JpX2NrZ09ua0pFU29zSkJ1UzZjbEl2YWNpSkxmUzNiRzl3Vmk0LVhENXU4NVpZSUJiQzhqZC1weWRvbWsxR1lvNTlrSDlMclVrV0ViLWhCYmVid3NQY0ZQM0lR?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1VQU1NaDBDM3VsSHBIT3UzaWZvNmJCNUxlUWRFemF4ZkVvdWFMR01JNE5GLXBuUC1mamcwQVVoc1ppNzhEazAwZWNEV2c2dGpOY3k1aVc2Ynl6NzVGQjVFRlA3TnlzTWZfb0N1Y2JB?oc=5)
+
+---
+
+### [GIP/GLP-1/グルカゴン受容体作動薬retatrutide、チルゼパチドとの直接比較第3相試験で有意に優れた体重減少効果を示す 米イーライリリー](https://news.google.com/rss/articles/CBMia0FVX3lxTE9HS2tOSDU2T3FyeFFtU2FEQzktckVHRHpYSjZMUGEtWFVqa2g3MEs0TE84Q1RrYzA0X0dOLTlYaWtqa19aUDBzMm5vSlFYdHpKYjQ4RTdWelBmYzlCRVJVVGpYR0lsV2ZwNVZz?oc=5)
+
+2026-12-21 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [糖尿病リソースガイド](https://news.google.com/rss/articles/CBMia0FVX3lxTE9HS2tOSDU2T3FyeFFtU2FEQzktckVHRHpYSjZMUGEtWFVqa2g3MEs0TE84Q1RrYzA0X0dOLTlYaWtqa19aUDBzMm5vSlFYdHpKYjQ4RTdWelBmYzlCRVJVVGpYR0lsV2ZwNVZz?oc=5)
 
 ---
 
@@ -74,13 +134,43 @@ last_modified_at: 2026-12-22
 
 ---
 
+### [〈医療〉 糖尿病なら膵臓がんに注意](https://news.google.com/rss/articles/CBMieEFVX3lxTFBiRHBYLWdIb1lQeFp0MDA2ZmhUQXJUZG95dDYzX00yVlhuSm1uSENLWDUyWWtCYkx6SDg3S3lpeU5GYlNyazVvLVJsY2JsWEpHRk1SVDRObGJhckEtaWNGRHpDZ19JODdNSU91WEZ0Vld4SVIzYjZDXw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [聖教新聞](https://news.google.com/rss/articles/CBMieEFVX3lxTFBiRHBYLWdIb1lQeFp0MDA2ZmhUQXJUZG95dDYzX00yVlhuSm1uSENLWDUyWWtCYkx6SDg3S3lpeU5GYlNyazVvLVJsY2JsWEpHRk1SVDRObGJhckEtaWNGRHpDZ19JODdNSU91WEZ0Vld4SVIzYjZDXw?oc=5)
+
+---
+
+### [元メロン記念日・44歳の大谷雅恵の現在 借金500万円で自己破産、生活保護…うつ病、不安障害、パニック障害と波乱万丈な人生に迫る](https://news.google.com/rss/articles/CBMi-gtBVV95cUxNaWhXcTZUUWJpRGRjVTMyaDBqbnV5V3pxa1U4UjY3MktLa3I2dVFmNXJCTk9XX0VfbHBPcFNKQmVtd2s5azBjQlQxdHc0NkVtcDB1aHREQ1VxT1l5Z2Z1VGNMak5jUzYxbWo2VGpRQkJ4Mm11UmEwUXY1Ry1qN2trY2xnMzNTSnA1aUppMzFOSk1wZERUVVZfeFI3YmMyd3hKcjlKNmxESEZHbU55YXYzWVJUSUY0c1VmWUdnVHhLS2hETVV5Wk5IWGNWYXFZLWFseUZmM05HdzdLV05uSEVRT1BWcUp5c2RzbTRhOTI0ZWFkWWVKNGk3alJ0MU5PbWJsRlQ4LVhMeGM2aWxTWmYwclVMVlZQVndQZTFSeXI3aU1Kc1QwUHRJaWV6N1luZTNoQ0NBOTNmbkowc3VzMWpReDFBV3E2djFUenVnV2tNODlGNVV2dy1OUkI2SVZPYWtsQmlXc0hQaF9NeGNKQWJPRGdFSTlZZ25nVm5VdHN0Qmt0aU5XMlhicnF5ZWdDMVBqS0JtN3pXa2VhS1U4dk1tcDRSdkJrWUtBQWpKekNiRGxVT1VPOUZzTm41M2RCcEJiT0hSeDcxcTlRSndJamFoUFd3M1BXM1EzQTFZaTRvYlNXWVREN1VzV0tCNTE5X3IzQkpqMElrYWlTQWVGbVNaNUNHa0J4NXhiX0Rrejk5UHFoVGJSOGU2N19EUXItSnh0ekRNQ05IUzdRaExjTnZzY1pLTGNyalJEdTRSRzdMS0xMc1BFUFFuMktYTTRZWmV4ZUlab2gwN3hFdE01NHYxOHVMVnlhS1lPWnY0LVhGcGFUX2FlUTcxdW81aVp5VmlmTW1rQzlEV182SkRHMlkxWGFOZndLOGtKZEpHakRlcllZbmZwTGlZZ3dldlVCQ0xtVl9WUkl3Q1JsTWtDZFA4U0hudDFobnpqd2c5U3pBNk9lam9URl9Xam1LeE0zZHpLZEJHbW1aSF9jdjJCclVqU3ZEd1BLYWRmbGl5RU1UTk9TODdpRkNMT1BUOTVJd0s2aTUxb0JUQlpZRldwLVhJWC0wd1pBQVlrWUZzS0hNcVJlWG5NREZnVlluTEFhaEJtNEFXTGVvYXlISEZUSzZ6ZWJaa3gtNzhsM211anpXbkRDRzE0a19GbmhaVUZ1SlNzYWx4Mml4MmoxOVJ5bHVNaW5jOWROUjV5RVBySUxibnR0NkFPel9oQ0VVZ21qZXBKV3B5ZWVLTHF2UHMtQ2F3SnJWZllDTW42WGZITFZWWFB4azZwX2dHWVYtVzdpQzduWDFKQnA4ZDNiVlQweGkybkZHVTFKX2s1Z3pfX2hWOEctRU96bi1iandOSHNqSS1XMmlpNFlnQUdMb09ld2dYQzJoXzllNGZwdC1OS0lheGZkT1FITlAwQzBoS2N6VGVQV2daWlJRd1pJTVoxVmlfTEZmZ3VtVlpvLWdTb3kxS1MtS0RhZ0l0eHlhSngtR2c5cHhNSUhWSnNjYndGSGhwS0IzSXpDZm1rZTJ0eG1BWlJ4c1FqZkZCRkREcmpRZ3ZZS1c2SHY4VVBDVnlnUmNNalE3T05heVlrOWt6Z3QxTzBhMEtIdjBQOHF2WW4xRmxRbHRSR1BFeExNYndpT3p0V203QzNvUkphNkdGZUx4QmQzTzM4Uk1MOEZvQ2JwbFV4SEhRUm4tekg1cEpwUHVmbm9WZmQtWU4weGZ1ejZkTXNiUmRpMFozVWNJVkV0bXBCR3c1dUZQSTlvRlZKZlVnc0pNUzZGR2VaYTVCbU51NDZNLWQ2RGJPWS01T19wUjhWQXR6aWtCNDVzbFdyNGFWSTF0blA4R3NOS3E4S3h3V0UzRGsxSkcxSEhvbGljZldpZGJfdUVpeHJpTk40YXlkR1VlTDRUajA5TmQ4bFBld01oRVFiNWtqQzNXdkI1QllYOXozVm1ZUHRuWk1LS0ROYUNhcXJ1LVBHZ0pZSXprOFRCM2Y0U2xDVmV2a1BXSWd2cVdFdm5wakNWX3JuUUdCd1Qxc05YYUp1Z1E?oc=5)
+
+2026-12-20 <span class="news-indication-tag">うつ病</span> <span class="news-indication-tag">不安障害</span>
+
+<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMi-gtBVV95cUxNaWhXcTZUUWJpRGRjVTMyaDBqbnV5V3pxa1U4UjY3MktLa3I2dVFmNXJCTk9XX0VfbHBPcFNKQmVtd2s5azBjQlQxdHc0NkVtcDB1aHREQ1VxT1l5Z2Z1VGNMak5jUzYxbWo2VGpRQkJ4Mm11UmEwUXY1Ry1qN2trY2xnMzNTSnA1aUppMzFOSk1wZERUVVZfeFI3YmMyd3hKcjlKNmxESEZHbU55YXYzWVJUSUY0c1VmWUdnVHhLS2hETVV5Wk5IWGNWYXFZLWFseUZmM05HdzdLV05uSEVRT1BWcUp5c2RzbTRhOTI0ZWFkWWVKNGk3alJ0MU5PbWJsRlQ4LVhMeGM2aWxTWmYwclVMVlZQVndQZTFSeXI3aU1Kc1QwUHRJaWV6N1luZTNoQ0NBOTNmbkowc3VzMWpReDFBV3E2djFUenVnV2tNODlGNVV2dy1OUkI2SVZPYWtsQmlXc0hQaF9NeGNKQWJPRGdFSTlZZ25nVm5VdHN0Qmt0aU5XMlhicnF5ZWdDMVBqS0JtN3pXa2VhS1U4dk1tcDRSdkJrWUtBQWpKekNiRGxVT1VPOUZzTm41M2RCcEJiT0hSeDcxcTlRSndJamFoUFd3M1BXM1EzQTFZaTRvYlNXWVREN1VzV0tCNTE5X3IzQkpqMElrYWlTQWVGbVNaNUNHa0J4NXhiX0Rrejk5UHFoVGJSOGU2N19EUXItSnh0ekRNQ05IUzdRaExjTnZzY1pLTGNyalJEdTRSRzdMS0xMc1BFUFFuMktYTTRZWmV4ZUlab2gwN3hFdE01NHYxOHVMVnlhS1lPWnY0LVhGcGFUX2FlUTcxdW81aVp5VmlmTW1rQzlEV182SkRHMlkxWGFOZndLOGtKZEpHakRlcllZbmZwTGlZZ3dldlVCQ0xtVl9WUkl3Q1JsTWtDZFA4U0hudDFobnpqd2c5U3pBNk9lam9URl9Xam1LeE0zZHpLZEJHbW1aSF9jdjJCclVqU3ZEd1BLYWRmbGl5RU1UTk9TODdpRkNMT1BUOTVJd0s2aTUxb0JUQlpZRldwLVhJWC0wd1pBQVlrWUZzS0hNcVJlWG5NREZnVlluTEFhaEJtNEFXTGVvYXlISEZUSzZ6ZWJaa3gtNzhsM211anpXbkRDRzE0a19GbmhaVUZ1SlNzYWx4Mml4MmoxOVJ5bHVNaW5jOWROUjV5RVBySUxibnR0NkFPel9oQ0VVZ21qZXBKV3B5ZWVLTHF2UHMtQ2F3SnJWZllDTW42WGZITFZWWFB4azZwX2dHWVYtVzdpQzduWDFKQnA4ZDNiVlQweGkybkZHVTFKX2s1Z3pfX2hWOEctRU96bi1iandOSHNqSS1XMmlpNFlnQUdMb09ld2dYQzJoXzllNGZwdC1OS0lheGZkT1FITlAwQzBoS2N6VGVQV2daWlJRd1pJTVoxVmlfTEZmZ3VtVlpvLWdTb3kxS1MtS0RhZ0l0eHlhSngtR2c5cHhNSUhWSnNjYndGSGhwS0IzSXpDZm1rZTJ0eG1BWlJ4c1FqZkZCRkREcmpRZ3ZZS1c2SHY4VVBDVnlnUmNNalE3T05heVlrOWt6Z3QxTzBhMEtIdjBQOHF2WW4xRmxRbHRSR1BFeExNYndpT3p0V203QzNvUkphNkdGZUx4QmQzTzM4Uk1MOEZvQ2JwbFV4SEhRUm4tekg1cEpwUHVmbm9WZmQtWU4weGZ1ejZkTXNiUmRpMFozVWNJVkV0bXBCR3c1dUZQSTlvRlZKZlVnc0pNUzZGR2VaYTVCbU51NDZNLWQ2RGJPWS01T19wUjhWQXR6aWtCNDVzbFdyNGFWSTF0blA4R3NOS3E4S3h3V0UzRGsxSkcxSEhvbGljZldpZGJfdUVpeHJpTk40YXlkR1VlTDRUajA5TmQ4bFBld01oRVFiNWtqQzNXdkI1QllYOXozVm1ZUHRuWk1LS0ROYUNhcXJ1LVBHZ0pZSXprOFRCM2Y0U2xDVmV2a1BXSWd2cVdFdm5wakNWX3JuUUdCd1Qxc05YYUp1Z1E?oc=5)
+
+---
+
 ### [画像33 / 71＞「鍵閉めたよね？」何度確認しても不安が消えない!?強迫性障害の原因は家庭環境に？どんな障害があっても「自身を大事に」作者の思い【インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTE0yN19MenhnS2U3c2tmTTFTVTFyRjFYTnNXaFl6VVR6b2g3M2xtaWwwQ1VPam1sQnVFQVJobmVla2JKb0F1T284dkI3VTlPajg4NHNkd2J2dk04WVFSQk5CTGVGX0c1dFJ4VDdxMHJn?oc=5)
 
 2026-12-19 <span class="news-indication-tag">強迫性障害</span>
 
 <span class="news-basis">対応：「強迫性障害」→ 予測適応症「obsessive-compulsive disorder」（L5）</span>
 
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE0yN19MenhnS2U3c2tmTTFTVTFyRjFYTnNXaFl6VVR6b2g3M2xtaWwwQ1VPam1sQnVFQVJobmVla2JKb0F1T284dkI3VTlPajg4NHNkd2J2dk04WVFSQk5CTGVGX0c1dFJ4VDdxMHJn?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBqS25wNzI1aWtOMWF5a1RiYTNlczc5NEVLVHdiOGxveDBhWGxrOXRZVHYyb25GREVVb2x3X2FMRzU2ZEtHUUw1djFfR2psWWptRHJycnNodzc5SU8wN3JBZ1JUaXBGVGNPQVg5R2tn?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFA5a2dhQzRrc25vOVVnR0NJRTY5cEtiWDBvREJiQ180VW5sTGpsSTE4b3VNd0xYMU91QTJQTWVfT3lVV1JtM0swcHpRWEs3ckpWak1UMEhuTjZSc1pveUgwSjhBLUR1UU01SUdoQm1B?oc=5)
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE0yN19MenhnS2U3c2tmTTFTVTFyRjFYTnNXaFl6VVR6b2g3M2xtaWwwQ1VPam1sQnVFQVJobmVla2JKb0F1T284dkI3VTlPajg4NHNkd2J2dk04WVFSQk5CTGVGX0c1dFJ4VDdxMHJn?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBqS25wNzI1aWtOMWF5a1RiYTNlczc5NEVLVHdiOGxveDBhWGxrOXRZVHYyb25GREVVb2x3X2FMRzU2ZEtHUUw1djFfR2psWWptRHJycnNodzc5SU8wN3JBZ1JUaXBGVGNPQVg5R2tn?oc=5)
+
+---
+
+### [変形性膝関節症に対するPFC-FD(TM)（PRP-FD）の3回注射は「痛み」「日常生活動作」の項目で1回注射より改善割合が高い結果に](https://news.google.com/rss/articles/CBMiUkFVX3lxTE02SExWMDJNUkRSZWhtczByd1JGcjdZRmFGVXY4OUI4T0JHUzh2d05iMUFMUVE5YllUWE94WV93MTI4aHprR1AtY2FVNVpJcWtILXc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">変形性膝関節症</span>
+
+<span class="news-basis">対応：「変形性膝関節症」→ 既存の適応症</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE02SExWMDJNUkRSZWhtczByd1JGcjdZRmFGVXY4OUI4T0JHUzh2d05iMUFMUVE5YllUWE94WV93MTI4aHprR1AtY2FVNVpJcWtILXc?oc=5)
 
 ---
 
@@ -451,96 +541,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYTk1Y1J0QTJYcm4tbjlrNHJ2eDJVaEhEZXotYUZBWXRSb09ISVQtUmVrOHhReVVUZ0hXRFQxaG9QdkJfbWtKcURHOHJnc1kxZTlIVFhiRjg2aktockh1cDZNUzJQU2g2RUE1UEhWS2lsVGZFYTBHX19RanV6NF9idGJiT1RGN2pNRVpF?oc=5)
-
----
-
-### [【危ない薬の飲み合わせ】降圧剤、糖尿病治療薬、脂質異常症、解熱鎮痛薬、痛風…主な併用注意の薬51　組み合わせ次第で副作用が増幅、自覚症状が出にくくなるリスクも](https://news.google.com/rss/articles/CBMiggFBVV95cUxQVFhaRVdqV0k5MTRBTUV1X0RWTi1iUm1Db0UyXzVhc3NxSHFLSzRNWlFkaGNpYm44bmRUVTQxRmdiUGFtQ2VjQ3U1aUFMSDFfV0RicThKRXBCbk03VUxzaVJsS1hJZnFQaEVYQndZalRIbDc5RUx4bzEwZHZINWdpNW9R0gGCAUFVX3lxTFBUWFpFV2pXSTkxNEFNRXVfRFZOLWJSbUNvRTJfNWFzc3FIcUtLNE1aUWRoY2libjhuZFRVNDFGZ2JQYW1DZWNDdTVpQUxIMV9XRGJxOEpFcEJuTTdVTHNpUmxLWElmcVBoRVhCd1lqVEhsNzlFTHhvMTBkdkg1Z2k1b1E?oc=5)
-
-2026-12-11 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">痛風</span> <span class="news-indication-tag">脂質異常症</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiggFBVV95cUxQVFhaRVdqV0k5MTRBTUV1X0RWTi1iUm1Db0UyXzVhc3NxSHFLSzRNWlFkaGNpYm44bmRUVTQxRmdiUGFtQ2VjQ3U1aUFMSDFfV0RicThKRXBCbk03VUxzaVJsS1hJZnFQaEVYQndZalRIbDc5RUx4bzEwZHZINWdpNW9R0gGCAUFVX3lxTFBUWFpFV2pXSTkxNEFNRXVfRFZOLWJSbUNvRTJfNWFzc3FIcUtLNE1aUWRoY2libjhuZFRVNDFGZ2JQYW1DZWNDdTVpQUxIMV9XRGJxOEpFcEJuTTdVTHNpUmxLWElmcVBoRVhCd1lqVEhsNzlFTHhvMTBkdkg1Z2k1b1E?oc=5) · [マネーポストWEB](https://news.google.com/rss/articles/CBMiR0FVX3lxTE54eTdJS0pIOVhBNmN1T2lPUHNUUkh1QVZrMnE5YnItZ1p0RUQzRERyTW5JMnJ3SHVWMDY5dWdhcEJ4Y1RNRGVZ?oc=5)
-
----
-
-### [1日4回・1分間の運動、強度を問わず2型糖尿病患者のHbA1c・血圧の目標達成割合が上昇 カナダRCT二次解析](https://news.google.com/rss/articles/CBMia0FVX3lxTFBVd0k1cms2cWJHVUJEa3ZVaUlEWDk1bTBNbl9BSkxhUnUzZXhoTkVJSzc4SGFGUzlsSGgyckJFUGZaa3dhOE1vT09LZmdqVkpoNFRUOVVyUzRhQ1V5d1NXM1FYWXFuVmVBYWVj?oc=5)
-
-2026-12-11 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">2型糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [糖尿病リソースガイド](https://news.google.com/rss/articles/CBMia0FVX3lxTFBVd0k1cms2cWJHVUJEa3ZVaUlEWDk1bTBNbl9BSkxhUnUzZXhoTkVJSzc4SGFGUzlsSGgyckJFUGZaa3dhOE1vT09LZmdqVkpoNFRUOVVyUzRhQ1V5d1NXM1FYWXFuVmVBYWVj?oc=5)
-
----
-
-### [メタボ健診の網から漏れる肥満症 女性では約6割がメタボ“非該当”(メディカルドック)](https://news.yahoo.co.jp/articles/b564b8ba4cc8b7c91944e83a3e3f3ab01843ebf6?source=rss)
-
-2026-12-11 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/b564b8ba4cc8b7c91944e83a3e3f3ab01843ebf6?source=rss)
-
----
-
-### [血糖値の日内変動や日差変動にも注意 糖尿病未満でも必要なチェック （3ページ目）](https://news.google.com/rss/articles/CBMimgFBVV95cUxNMGwxWVBtYXZCbGI3MFJwTHdFQy1yR0g2QXp4QkxNcWRKYUhVWXRpdVFuTnZTS0JDaV9WNm1vbHNyeWJ3VGdpV0p4ajBlSFVvVnJSN0ZWMERjTWlES2pLOXlxZ29scUV5OWVmU0ZwVnRpSG9uenQ2QTFhUkZPNE1XSVpoVHYxT0c4U19rRzNmeUVnNWxKZU1tVkh3?oc=5)
-
-2026-12-10 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [日本経済新聞](https://news.google.com/rss/articles/CBMimgFBVV95cUxNMGwxWVBtYXZCbGI3MFJwTHdFQy1yR0g2QXp4QkxNcWRKYUhVWXRpdVFuTnZTS0JDaV9WNm1vbHNyeWJ3VGdpV0p4ajBlSFVvVnJSN0ZWMERjTWlES2pLOXlxZ29scUV5OWVmU0ZwVnRpSG9uenQ2QTFhUkZPNE1XSVpoVHYxT0c4U19rRzNmeUVnNWxKZU1tVkh3?oc=5)
-
----
-
-### [血糖値の日内変動や日差変動にも注意 糖尿病未満でも必要なチェック （4ページ目）](https://news.google.com/rss/articles/CBMimgFBVV95cUxOYjRveXIzd1dJRTJtcUtDU1ptZGhGYkg0b0Rhb3FiRi1PT19xXzJ6V1FQUlhvc085RVNkUDVIYV9VRF9DRUg0Z3psOGJpeDVSeW5IWDZKQnBlZEN3cVFFa1hpNTNMU2Nmd2p5Ri0zTDNCV0pzWkdoLXFvLXNaOWxuZHFsZ0lVSlBuZnR4SnpuSFlDX0ljQ0ZXR013?oc=5)
-
-2026-12-10 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">2型糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [日本経済新聞](https://news.google.com/rss/articles/CBMimgFBVV95cUxOYjRveXIzd1dJRTJtcUtDU1ptZGhGYkg0b0Rhb3FiRi1PT19xXzJ6V1FQUlhvc085RVNkUDVIYV9VRF9DRUg0Z3psOGJpeDVSeW5IWDZKQnBlZEN3cVFFa1hpNTNMU2Nmd2p5Ri0zTDNCV0pzWkdoLXFvLXNaOWxuZHFsZ0lVSlBuZnR4SnpuSFlDX0ljQ0ZXR013?oc=5)
-
----
-
-### [「狭心症」の初期症状は胸痛だけ？女性や糖尿病のある人が見逃しやすい“サイン”とは](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yZTlENnhoLWNMeEFhTXFDYW5hTGhLQlpjeWRQdWtUVVMxc3pLT3JqVkVMRGZSZnI4TFB3N01WN05vcGg4c29QU1NNWFlJd21XYlVzalpFRU5OVWFmQm5N?oc=5)
-
-2026-12-10 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">狭心症</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yZTlENnhoLWNMeEFhTXFDYW5hTGhLQlpjeWRQdWtUVVMxc3pLT3JqVkVMRGZSZnI4TFB3N01WN05vcGg4c29QU1NNWFlJd21XYlVzalpFRU5OVWFmQm5N?oc=5)
-
----
-
-### [糖尿病患者は、危険な合併症によって視力を失うことがある。](https://news.google.com/rss/articles/CBMinAFBVV95cUxQNG8xbGZvcjVmdVY4U1h2MmRsTlhORmFQYXRmSy00SVBwMXZqUHM2elR6VUd6VkpoUGJPSThrWTMzX1FpTDBFOVM5VVd0Y2Z1aVVYdTNnRUtBSXNiaklMaXVOdDVyaTZNMTdUNmZvTTJtcE1pS1ZtTjNhZlFXRWNqNmhjbVV6aWJWMjlhSzkyVXpYM2V4dFIxYlFweFk?oc=5)
-
-2026-12-09 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQNG8xbGZvcjVmdVY4U1h2MmRsTlhORmFQYXRmSy00SVBwMXZqUHM2elR6VUd6VkpoUGJPSThrWTMzX1FpTDBFOVM5VVd0Y2Z1aVVYdTNnRUtBSXNiaklMaXVOdDVyaTZNMTdUNmZvTTJtcE1pS1ZtTjNhZlFXRWNqNmhjbVV6aWJWMjlhSzkyVXpYM2V4dFIxYlFweFk?oc=5)
-
----
-
-### [ストレスで血糖値が上がるのはなぜ？ 『糖尿病』治療で心の負担にも目を向けたい理由を医師が解説(メディカルドック)](https://news.yahoo.co.jp/articles/139db2f3c7d6dd1cebe20da4920971b552ca28ee?source=rss)
-
-2026-12-09 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/139db2f3c7d6dd1cebe20da4920971b552ca28ee?source=rss)
-
----
-
-### [妊娠糖尿病歴あり、心血管・脳血管疾患リスクが45％増／BMJ｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE85SG1WUmcxS0NraFkzU0xaUlNHSGpoRDFQVjBWVVJpUDJhM2huTThDZVhETzdUZlBjanhNVHZGRW9kYUtPOF9MTmdKMktYd3NFR2QxWjRsaWE4LTVRU093?oc=5)
-
-2026-12-09 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">脳血管疾患</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE85SG1WUmcxS0NraFkzU0xaUlNHSGpoRDFQVjBWVVJpUDJhM2huTThDZVhETzdUZlBjanhNVHZGRW9kYUtPOF9MTmdKMktYd3NFR2QxWjRsaWE4LTVRU093?oc=5)
 
 ---
 

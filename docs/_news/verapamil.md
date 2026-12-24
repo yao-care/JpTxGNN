@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ワソラン錠４０ｍｇ（選） に関する健康ニュース。予測適応症 6 件。"
 permalink: /news/verapamil/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # ワソラン錠４０ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="ワソラン錠４０ｍｇ（選） に関するニュースは？">
-<strong>ワソラン錠４０ｍｇ（選）</strong> には現在 <strong>28 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
+<strong>ワソラン錠４０ｍｇ（選）</strong> には現在 <strong>32 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/verapamil/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（28 件）
+## 関連ニュース（32 件）
+
+### [サッカー元日本代表・三浦淳寛さんが「心筋梗塞」で手術 一般的な初期症状や前兆を医師が解説(メディカルドック)](https://news.yahoo.co.jp/articles/49e6380461ba03cf881e5ec4078330f7aca03e6b?source=rss)
+
+2026-12-24 <span class="news-indication-tag">心筋梗塞</span>
+
+<span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/49e6380461ba03cf881e5ec4078330f7aca03e6b?source=rss)
+
+---
+
+### [冷暖房の我慢をやめたら､翌朝､休めた実感が戻った…疲れが抜けない毎日を変えた3人の習慣 - PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RSEJhZ2xWektnRFBJOENwQ0E4aWxCRTdkNkljLXRGUU9BdW1WYV93bEJjODRTR2xyc1RrUXQxc3gxTW5ZN20tbmNhNFFWdmM?oc=5)
+
+2026-12-23 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">心筋梗塞</span>
+
+<span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
+
+出典: [PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RSEJhZ2xWektnRFBJOENwQ0E4aWxCRTdkNkljLXRGUU9BdW1WYV93bEJjODRTR2xyc1RrUXQxc3gxTW5ZN20tbmNhNFFWdmM?oc=5)
+
+---
 
 ### [「平日は22時、金曜は深夜1時に就寝」。そんな「よくある寝方」に要注意？ 心筋梗塞や脳卒中との関連が米研究で明らかに](https://news.google.com/rss/articles/CBMif0FVX3lxTE04VTZ2d2xWVVFTRFVGaUhxY2hzUkN1azVoS3ZHR3BwcV83UWpEVXhZMk5vblJRdno5NDBmeVRpaHNqbGM3LXp5d3VLSk1QVURKeTM3QnRKOXh0YkR4MDZpelozYkp5ZGR1MEtCMFcybTJaSUx2N0pTd1NtOTNwSlU?oc=5)
 
@@ -47,6 +67,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE04VTZ2d2xWVVFTRFVGaUhxY2hzUkN1azVoS3ZHR3BwcV83UWpEVXhZMk5vblJRdno5NDBmeVRpaHNqbGM3LXp5d3VLSk1QVURKeTM3QnRKOXh0YkR4MDZpelozYkp5ZGR1MEtCMFcybTJaSUx2N0pTd1NtOTNwSlU?oc=5)
+
+---
+
+### [脳卒中や心筋梗塞の発症リスクを高める「早朝高血圧」【気候変動がもたらす寒暖差と気象病】#1](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fWVJrM0k4bmpuVzBJMzZJeEk0ZjhqTDR2TXlRTmZ1ZmZtYlpFMGc2dll5TERlN1Zrb0lvOUMzdmdreHQ5YzBIcjFuRVNJS29yNnJ1MGk0XzJGeTZLY19PR29fVk8?oc=5)
+
+2026-12-22 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">心筋梗塞</span>
+
+<span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fWVJrM0k4bmpuVzBJMzZJeEk0ZjhqTDR2TXlRTmZ1ZmZtYlpFMGc2dll5TERlN1Zrb0lvOUMzdmdreHQ5YzBIcjFuRVNJS29yNnJ1MGk0XzJGeTZLY19PR29fVk8?oc=5)
 
 ---
 
@@ -77,6 +107,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/6e5829a710bf7d61fd57e9055e888c88737c29ed?source=rss)
+
+---
+
+### [「遺伝性不整脈の診療に関するガイドライン」8年ぶりの全面改訂、非専門医が押さえておきたいポイントは？／日本循環器学会](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDQTJVUVZMOXQ2VXRqWE1OeG9fREJrSjFkekRLV2txMWl1dXFSQmdJWVY5bFhUb1FOaXRMOTVLWmQ2N0VWbkJNd0E4WFJRV2hhUjJnMnlaMVlScGtrM2VB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">不整脈</span>
+
+<span class="news-basis">対応：「不整脈」→ 既存の適応症</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDQTJVUVZMOXQ2VXRqWE1OeG9fREJrSjFkekRLV2txMWl1dXFSQmdJWVY5bFhUb1FOaXRMOTVLWmQ2N0VWbkJNd0E4WFJRV2hhUjJnMnlaMVlScGtrM2VB?oc=5)
 
 ---
 

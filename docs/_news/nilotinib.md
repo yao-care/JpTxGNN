@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Nilotinib に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/nilotinib/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Nilotinib 関連ニュース
@@ -34,6 +34,36 @@ last_modified_at: 2026-12-22
 </div>
 
 ## 関連ニュース（50 件）
+
+### [「急性骨髄性白血病」の初期症状は風邪に似ている？見逃したくない“前兆”](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBndTJqR3B3Zk1oYzM4LVByVklvem1wOVdYQ3FUVl9tNnlfaTF1VjNBWHZfUlJ0V2RpWGhFbThLQXpKblpna19SeUJxbjZSX0tKeDZVbEJzNno2M3g5cEVn?oc=5)
+
+2026-12-24 <span class="news-indication-tag">骨髄性白血病</span> <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">慢性骨髄性白血病</span>
+
+<span class="news-basis">対応：「骨髄性白血病」→ 既存の適応症；「慢性骨髄性白血病」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBndTJqR3B3Zk1oYzM4LVByVklvem1wOVdYQ3FUVl9tNnlfaTF1VjNBWHZfUlJ0V2RpWGhFbThLQXpKblpna19SeUJxbjZSX0tKeDZVbEJzNno2M3g5cEVn?oc=5)
+
+---
+
+### [血液がんが骨髄の環境を壊す仕組み解明　「血液の土台」守る新たな治療戦略の手がかりに　阪大など(ABCニュース)](https://news.yahoo.co.jp/articles/df030d904ee3996617335aa1e2d347e7e317d6e9?source=rss)
+
+2026-12-23 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/df030d904ee3996617335aa1e2d347e7e317d6e9?source=rss)
+
+---
+
+### [「急性リンパ性白血病」の初期症状は何に似ている？見逃しやすい“出血のサイン”も解説 (2026年12月22日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5laTlZVjc2THB4RmZzQlNyTk8tajllTXVRNXRRVUJ2Zng5OTkzQ2dINGRYYUVKUUZQSjNCZTBNM3EzNDFTWG5hdzVsUEkwTmpqRXFmLUJINTE1WHFubWc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5laTlZVjc2THB4RmZzQlNyTk8tajllTXVRNXRRVUJ2Zng5OTkzQ2dINGRYYUVKUUZQSjNCZTBNM3EzNDFTWG5hdzVsUEkwTmpqRXFmLUJINTE1WHFubWc?oc=5)
+
+---
 
 ### [娘が19年ぶりに白血病を克服。骨髄移植の際に父親が語った言葉を今でも鮮明に覚えている。](https://news.google.com/rss/articles/CBMimgFBVV95cUxPeUx4WDhKMU5KVjlmcklHcGVSZ0dHTEtacnNrT1kta0M5a3VIQXRYZTYyT0phdEdEMjh3VHJCV3Y2MXZqYmhzRk5oSE9QSVFpa3MtaFRiV25FbjhWN3FMdC02X25wN1Q1S3laUkQ3Z05OaHlnckxWWmhNRDNMWS1MVGY1UThVci1YVHFiSnprUUYzcXlVME5OV0pR?oc=5)
 
@@ -502,36 +532,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「白血病」→ 既存の適応症</span>
 
 出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTE91c19GYmdydGI5eEo3YTk5a1oxRWt3V3ZBZ3dEZFotUnplMmR6dHlCNDhLbU9RVnRMMEg2clNTV3JvSTdTUFQyMDR2OGdWYjJYYXljanM3Z3lXUHRkLVE?oc=5)
-
----
-
-### [TikTokerのダン・タイは白血病で亡くなった。誰がリスクにさらされているのか、そしてどのような兆候に注意すべきなのか？](https://news.google.com/rss/articles/CBMiugFBVV95cUxNd2lUWWZQNDF3X0k4YXlBYXB2cV92RFFZVmFZQUttM05NczNzY0JaT181QnpqQ1BPVnlDdlpPN3RFTVl5T2JQVFN5bnQ1WDhrXzlsa3VGQkFma2VERy1YWUpsMUFRcHVtLWxHSDRkU3A5aHhfc1JsUE52UnVKUW40ODNxcTJPUzJRMzVUVnRkZ0wwLXRVNlVETHlxVEY3TkZVQTBzRmJUQWNGbHEwLUNXb2tTRVlXektvZFE?oc=5)
-
-2026-12-07 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiugFBVV95cUxNd2lUWWZQNDF3X0k4YXlBYXB2cV92RFFZVmFZQUttM05NczNzY0JaT181QnpqQ1BPVnlDdlpPN3RFTVl5T2JQVFN5bnQ1WDhrXzlsa3VGQkFma2VERy1YWUpsMUFRcHVtLWxHSDRkU3A5aHhfc1JsUE52UnVKUW40ODNxcTJPUzJRMzVUVnRkZ0wwLXRVNlVETHlxVEY3TkZVQTBzRmJUQWNGbHEwLUNXb2tTRVlXektvZFE?oc=5)
-
----
-
-### [白血病の治療中に数々の心ない言葉を浴びせられたハウ・ホアンさんが、声を上げた。](https://news.google.com/rss/articles/CBMinAFBVV95cUxOSXhQYWNwS2stSlc0T2lZRTdyUlJvcjd5YnJ2bzE4ZWdTVl9iSTJGNkxmUDRCc1Z0YWlaOThnUzZBc1NmZ09ubllfSWkyem1fM2pObmhudGhjNEdjWWgtZUxLSEJtTkR1d1FyUHlIYmw3MTR1SmloYjBYVG5iczl6dl81Y1FpTlY1WGNmQXljUnRabXBpb25EZXNqZTY?oc=5)
-
-2026-12-07 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxOSXhQYWNwS2stSlc0T2lZRTdyUlJvcjd5YnJ2bzE4ZWdTVl9iSTJGNkxmUDRCc1Z0YWlaOThnUzZBc1NmZ09ubllfSWkyem1fM2pObmhudGhjNEdjWWgtZUxLSEJtTkR1d1FyUHlIYmw3MTR1SmloYjBYVG5iczl6dl81Y1FpTlY1WGNmQXljUnRabXBpb25EZXNqZTY?oc=5)
-
----
-
-### [Pageant Aficionadoの報道によると、TikTokerのダン・タイが白血病との闘病の末、23歳で亡くなった。](https://news.google.com/rss/articles/CBMitAFBVV95cUxOSzIycUZ1d3MteFh0R295cGxBYXZ5cklFUWNpY2h5OFlnY2Y5Y1RCcmJTbHdTdWY4RVotUkZ2cFFPNFA4NWZfNS00YmhlZW1DXzhtVV9KSjdVQ0FXZENOT3lpZmh6ZGZyaVkxNjFGb1dPTFloclRzM2t5M0hoVndaOWtOeDJGZVdNZEJpLURVRU5qZWNNU3JQTjZfNXQ2ejVnVlFmWWgxWnh3SGFfbXp4SVZZV1g?oc=5)
-
-2026-12-07 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxOSzIycUZ1d3MteFh0R295cGxBYXZ5cklFUWNpY2h5OFlnY2Y5Y1RCcmJTbHdTdWY4RVotUkZ2cFFPNFA4NWZfNS00YmhlZW1DXzhtVV9KSjdVQ0FXZENOT3lpZmh6ZGZyaVkxNjFGb1dPTFloclRzM2t5M0hoVndaOWtOeDJGZVdNZEJpLURVRU5qZWNNU3JQTjZfNXQ2ejVnVlFmWWgxWnh3SGFfbXp4SVZZV1g?oc=5)
 
 ---
 

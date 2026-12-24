@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Disopyramide に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/disopyramide/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Disopyramide 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Disopyramide に関するニュースは？">
-<strong>Disopyramide</strong> には現在 <strong>16 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Disopyramide</strong> には現在 <strong>19 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/disopyramide/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（16 件）
+## 関連ニュース（19 件）
+
+### [注意欠如多動症（ADHD） - 23. 小児の健康上の問題 - MSDマニュアル家庭版 - MSD Manuals](https://news.google.com/rss/articles/CBMimgNBVV95cUxQcW5EYXhRd1ZRMkpSMlNiSFJZWUZLUlZETUlyeTVIUlNuV2F5bkphU2FzaVphazlUVjBOckhlZEFibEJxQzdteVJ2MHphZ3d6WDhHdzZFc0pEdkpIQTh4NDlPXzZTTFhrNTRCZTZYbERYUDAxeUJBSVc4ZXN4LU1EQnl2Tk9xREFQeW5mUjlCN0R1N2xPZ0FjeHhtWmZOZnVhQ19NQ3hmRFJDMG9CWEZ3dDVyTTZFU2t2VFZlY2s0b25Hd0JaNUx5TnI2YUxUN0Z2blkzX3MzSTNIZ0ZhVU1WV0pIV1JrSHhyeDhRaHNXUmpxOWZoMElkSjRPdi1ldHliaFZIVHg5VlRXWlF6OXY5VTROcGk2UjlpdjV3RVB3TFBkRjVxbnBCMktiZUNCa2wzNGUxcGVjdjVPRWFKQVBBNkxJNXNUYS02UlRKaDNvRmVHZXZ4R0prRUxvNXNuanRJMXVwZ1lYY3hfbkVOSVc0aWtoMVVFTm5LcmMzckhadkktQ09EcW03UUVZTnlwVU42MVdacVRiQmNwUQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">注意欠如多動症</span>
+
+<span class="news-basis">対応：「注意欠如多動症」→ 予測適応症「注意欠如・多動症 (attention deficit-hyperactivity disorder)」（L5）</span>
+
+出典: [MSD Manuals](https://news.google.com/rss/articles/CBMimgNBVV95cUxQcW5EYXhRd1ZRMkpSMlNiSFJZWUZLUlZETUlyeTVIUlNuV2F5bkphU2FzaVphazlUVjBOckhlZEFibEJxQzdteVJ2MHphZ3d6WDhHdzZFc0pEdkpIQTh4NDlPXzZTTFhrNTRCZTZYbERYUDAxeUJBSVc4ZXN4LU1EQnl2Tk9xREFQeW5mUjlCN0R1N2xPZ0FjeHhtWmZOZnVhQ19NQ3hmRFJDMG9CWEZ3dDVyTTZFU2t2VFZlY2s0b25Hd0JaNUx5TnI2YUxUN0Z2blkzX3MzSTNIZ0ZhVU1WV0pIV1JrSHhyeDhRaHNXUmpxOWZoMElkSjRPdi1ldHliaFZIVHg5VlRXWlF6OXY5VTROcGk2UjlpdjV3RVB3TFBkRjVxbnBCMktiZUNCa2wzNGUxcGVjdjVPRWFKQVBBNkxJNXNUYS02UlRKaDNvRmVHZXZ4R0prRUxvNXNuanRJMXVwZ1lYY3hfbkVOSVc0aWtoMVVFTm5LcmMzckhadkktQ09EcW03UUVZTnlwVU42MVdacVRiQmNwUQ?oc=5)
+
+---
+
+### [画像56 / 104＞【実話】13年間も「抜毛症」に悩み続けた女性!?受験勉強のストレスが原因＆当時の心境を語る【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTE1yY01POUxfdmJOQ3hUZThGTjUwZ3Nuc2dtMGxmQUdmdllCWmdzYkNJWFBsaFFWYnJNRUtERW1uS0tjZVlnT2lKdDc4VWxpNHpaZlNURkRIUV80UnVzUU16alNORGVGcnBPazFwaUhn?oc=5)
+
+2026-12-20 <span class="news-indication-tag">抜毛症</span>
+
+<span class="news-basis">対応：「抜毛症」→ 予測適応症「抜毛症 (trichotillomania)」（L5）</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1yY01POUxfdmJOQ3hUZThGTjUwZ3Nuc2dtMGxmQUdmdllCWmdzYkNJWFBsaFFWYnJNRUtERW1uS0tjZVlnT2lKdDc4VWxpNHpaZlNURkRIUV80UnVzUU16alNORGVGcnBPazFwaUhn?oc=5)
+
+---
 
 ### [【50代の動悸】脈が飛んだら「休む・動く」どっち？専門医が教える30秒リセット習慣(HALMEK up)](https://news.yahoo.co.jp/articles/8c3ab4c8a8470f22e676e1001cbab7507abc9937?source=rss)
 
@@ -51,6 +71,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「不整脈」→ 既存の適応症</span>
 
 出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/8c3ab4c8a8470f22e676e1001cbab7507abc9937?source=rss)
+
+---
+
+### [「遺伝性不整脈の診療に関するガイドライン」8年ぶりの全面改訂、非専門医が押さえておきたいポイントは？／日本循環器学会](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDQTJVUVZMOXQ2VXRqWE1OeG9fREJrSjFkekRLV2txMWl1dXFSQmdJWVY5bFhUb1FOaXRMOTVLWmQ2N0VWbkJNd0E4WFJRV2hhUjJnMnlaMVlScGtrM2VB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">不整脈</span>
+
+<span class="news-basis">対応：「不整脈」→ 既存の適応症</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDQTJVUVZMOXQ2VXRqWE1OeG9fREJrSjFkekRLV2txMWl1dXFSQmdJWVY5bFhUb1FOaXRMOTVLWmQ2N0VWbkJNd0E4WFJRV2hhUjJnMnlaMVlScGtrM2VB?oc=5)
 
 ---
 
@@ -70,7 +100,7 @@ last_modified_at: 2026-12-22
 
 <span class="news-basis">対応：「抜毛症」→ 予測適応症「抜毛症 (trichotillomania)」（L5）</span>
 
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE05eURBTm1PNFg1c2NVMVFOQ0Y3TEtwS0RpQ1R6YTl2UnFiOGFudVZwZDJmbUw5WXZUWFJaeEMya010dE1WMnBzRS1NdmwzWElHbTFaRzVZR0g1QjgzZGpDMEdYZVp3RzFPOTdDWFdR?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1yY01POUxfdmJOQ3hUZThGTjUwZ3Nuc2dtMGxmQUdmdllCWmdzYkNJWFBsaFFWYnJNRUtERW1uS0tjZVlnT2lKdDc4VWxpNHpaZlNURkRIUV80UnVzUU16alNORGVGcnBPazFwaUhn?oc=5)
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE05eURBTm1PNFg1c2NVMVFOQ0Y3TEtwS0RpQ1R6YTl2UnFiOGFudVZwZDJmbUw5WXZUWFJaeEMya010dE1WMnBzRS1NdmwzWElHbTFaRzVZR0g1QjgzZGpDMEdYZVp3RzFPOTdDWFdR?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Venetoclax に関する健康ニュース。予測適応症 6 件。"
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Venetoclax 関連ニュース
@@ -39,6 +39,46 @@ last_modified_at: 2026-12-22
 </div>
 
 ## 関連ニュース（50 件）
+
+### [「急性骨髄性白血病」の初期症状は風邪に似ている？見逃したくない“前兆”](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBndTJqR3B3Zk1oYzM4LVByVklvem1wOVdYQ3FUVl9tNnlfaTF1VjNBWHZfUlJ0V2RpWGhFbThLQXpKblpna19SeUJxbjZSX0tKeDZVbEJzNno2M3g5cEVn?oc=5)
+
+2026-12-24 <span class="news-indication-tag">骨髄性白血病</span> <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">慢性骨髄性白血病</span>
+
+<span class="news-basis">対応：「骨髄性白血病」→ 既存の適応症；「慢性骨髄性白血病」→ 予測適応症「BCR-ABL1 陽性慢性骨髄性白血病 (chronic myelogenous leukemia, BCR-ABL1 positive)」（L5）</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBndTJqR3B3Zk1oYzM4LVByVklvem1wOVdYQ3FUVl9tNnlfaTF1VjNBWHZfUlJ0V2RpWGhFbThLQXpKblpna19SeUJxbjZSX0tKeDZVbEJzNno2M3g5cEVn?oc=5)
+
+---
+
+### [血液がんが骨髄の環境を壊す仕組み解明　「血液の土台」守る新たな治療戦略の手がかりに　阪大など(ABCニュース)](https://news.yahoo.co.jp/articles/df030d904ee3996617335aa1e2d347e7e317d6e9?source=rss)
+
+2026-12-23 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/df030d904ee3996617335aa1e2d347e7e317d6e9?source=rss)
+
+---
+
+### [「急性リンパ性白血病」の初期症状は何に似ている？見逃しやすい“出血のサイン”も解説 (2026年12月22日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5laTlZVjc2THB4RmZzQlNyTk8tajllTXVRNXRRVUJ2Zng5OTkzQ2dINGRYYUVKUUZQSjNCZTBNM3EzNDFTWG5hdzVsUEkwTmpqRXFmLUJINTE1WHFubWc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5laTlZVjc2THB4RmZzQlNyTk8tajllTXVRNXRRVUJ2Zng5OTkzQ2dINGRYYUVKUUZQSjNCZTBNM3EzNDFTWG5hdzVsUEkwTmpqRXFmLUJINTE1WHFubWc?oc=5)
+
+---
+
+### [【承認申請】ルンスミオ、二次治療以降の再発又は難治性濾胞性リンパ腫に対する適応拡大を申請](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1GVEJrdElrTXY0SmxlaVJnMjVjUVNNbnRsVzUwWk1peG5zSXU1WU1PZUQ2dDlSNUM5N0hsN296N0NEQTZFMHpYdA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">濾胞性リンパ腫</span>
+
+<span class="news-basis">対応：「濾胞性リンパ腫」→ 予測適応症「follicular lymphoma」（L5）</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1GVEJrdElrTXY0SmxlaVJnMjVjUVNNbnRsVzUwWk1peG5zSXU1WU1PZUQ2dDlSNUM5N0hsN296N0NEQTZFMHpYdA?oc=5)
+
+---
 
 ### [娘が19年ぶりに白血病を克服。骨髄移植の際に父親が語った言葉を今でも鮮明に覚えている。](https://news.google.com/rss/articles/CBMimgFBVV95cUxPeUx4WDhKMU5KVjlmcklHcGVSZ0dHTEtacnNrT1kta0M5a3VIQXRYZTYyT0phdEdEMjh3VHJCV3Y2MXZqYmhzRk5oSE9QSVFpa3MtaFRiV25FbjhWN3FMdC02X25wN1Q1S3laUkQ3Z05OaHlnckxWWmhNRDNMWS1MVGY1UThVci1YVHFiSnprUUYzcXlVME5OV0pR?oc=5)
 
@@ -497,46 +537,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「白血病」→ 既存の適応症</span>
 
 出典: [Excite エキサイト](https://news.google.com/rss/articles/CBMic0FVX3lxTE42RUFrSURrUWt1dFR1eC1RR3hjTGQ1eEZRTDNUN0NYT0FrNzRTVHM3eGNVLWo3LXJTR3pPb09na2hENFdQLVU0eVlwaWljSmxQRTE5b2ttNzR0Wm9Qd190cmlqLTNpMHk1eWxjenVINFB1Qjg?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMieEFVX3lxTE1GMjhlMVRITVBESmRELVN3OGs4cVJUbkFOZ21CeUFFa1MxRXczbnVxTEZpMU5PVzNIRzA1RW1hLWdfWnk5bll5ZFN2QmUzQ3lqZFVjS0FqQXRuWk9mUGVyNGVvWGRlZGRBMkZBdTJ5RDBIZEJjc25oR9IBfkFVX3lxTE5XRVVtRWlHRnczcHVxZFdZajloVWY4MzJMY3BsQXEzRzZfcTBHT0dLWkhFaTVoRVNCNTZtQWxHTi0tYXRfd3gwcklpVGMyemxkM2k1TGdTeFJ3VTVlRHBYenVlS3kxWjVJdzh1cmozdkY3M20tbmxOYUk4NUZvQQ?oc=5)
-
----
-
-### [カルナバイオが底堅い、慢性リンパ性白血病治療関連で特許査定](https://news.google.com/rss/articles/CBMiYEFVX3lxTE4ybHk2SEM0THoyeFIwVk9sd0FqQXFvTHJkcEhYSi1hS1QwTzZ5QUVmNlE1cUhRSGFqRGt2elVDeTllVDJPc2xhZ3RvUXFreEtEcGFCWjhkN3pZMmdkUzZCag?oc=5)
-
-2026-12-10 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
-
-出典: [株探](https://news.google.com/rss/articles/CBMiYEFVX3lxTE4ybHk2SEM0THoyeFIwVk9sd0FqQXFvTHJkcEhYSi1hS1QwTzZ5QUVmNlE1cUhRSGFqRGt2elVDeTllVDJPc2xhZ3RvUXFreEtEcGFCWjhkN3pZMmdkUzZCag?oc=5)
-
----
-
-### [白血病患う松尾さん（浅口）へエール 俳優阿部寛さんから「ファイト」の色紙](https://news.google.com/rss/articles/CBMiY0FVX3lxTE43RVJvUkdwRVg4amMxenhKZUMyX2NiSmRDNnozRjNtc0x1MkcySnRBVmxqTENxV1hLSGYtRlBDV2dIMGNxLTBSbUJrUmRDdzZ1OHRaY1FtREtWWXZyUVh2Z2FHQQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMiY0FVX3lxTE43RVJvUkdwRVg4amMxenhKZUMyX2NiSmRDNnozRjNtc0x1MkcySnRBVmxqTENxV1hLSGYtRlBDV2dIMGNxLTBSbUJrUmRDdzZ1OHRaY1FtREtWWXZyUVh2Z2FHQQ?oc=5)
-
----
-
-### [31歳で白血病の治療を受けているハウ・ホアンさんの状況：母親のことを感情的に思い出す。](https://news.google.com/rss/articles/CBMinwFBVV95cUxNeXV0Uno4azdiMVNGMDVJVzN3N0h2T1A1V2NtcExfVjlMbEtwOGFBc0ZsM3FQMmJ2Z0dMZ3RJWDZ4S1I0cGdtUjdON0JzZHBfYl93X1ZtMDR6a1lpQnpCVDV5MVZxbEt2ZHI5VnpLTmM1ekdFMzFoeEtmRTZkUVl6WXJmVTFHSmp4ZVB3dExid2ZPX0R1Nko2bVYtaVRLNTQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNeXV0Uno4azdiMVNGMDVJVzN3N0h2T1A1V2NtcExfVjlMbEtwOGFBc0ZsM3FQMmJ2Z0dMZ3RJWDZ4S1I0cGdtUjdON0JzZHBfYl93X1ZtMDR6a1lpQnpCVDV5MVZxbEt2ZHI5VnpLTmM1ekdFMzFoeEtmRTZkUVl6WXJmVTFHSmp4ZVB3dExid2ZPX0R1Nko2bVYtaVRLNTQ?oc=5)
-
----
-
-### [モスネツズマブとポラツズマブ ベドチン併用療法、再発・難治性の大細胞型B細胞リンパ腫の適応追加／中外｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjUGlwQlBwc1FwdzNjc1Q0RmxZZ0NaYzBWZXRLcm9wdTBoRHpfOWwxVnQ3ZmJMdHN1MDdrWG5sUUJzYWFzVnNyZm5YdjJubEVfZkxvenU2MXpjWE5rZjFn?oc=5)
-
-2026-12-09 <span class="news-indication-tag">B細胞リンパ腫</span>
-
-<span class="news-basis">対応：「B細胞リンパ腫」→ 既存の適応症</span>
-
-出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjUGlwQlBwc1FwdzNjc1Q0RmxZZ0NaYzBWZXRLcm9wdTBoRHpfOWwxVnQ3ZmJMdHN1MDdrWG5sUUJzYWFzVnNyZm5YdjJubEVfZkxvenU2MXpjWE5rZjFn?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Bromperidol に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/bromperidol/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Bromperidol 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Bromperidol に関するニュースは？">
-<strong>Bromperidol</strong> には現在 <strong>49 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>Bromperidol</strong> には現在 <strong>50 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,57 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/bromperidol/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（49 件）
+## 関連ニュース（50 件）
+
+### [住宅街にエレキギターやラジオの騒音 傷害罪の61歳被告「半分は言いたいことある」起訴内容を一部否認 近隣住民らが不眠症や耳鳴症 京都地裁で初公判 | TBS NEWS DIG - TBS NEWS DIG](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WR1lUT0NXektNeDlpQnlQOGg3dEtUcXFKMjZORW41clYtXzY5YkNNN250aThFWUFKYXRDY05HMVNlR1N2a1BZaE5ibXN1eWVSdnpMczlodG51VlpF?oc=5)
+
+2026-12-24 <span class="news-indication-tag">不眠症</span>
+
+<span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L5）</span>
+
+出典: [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WR1lUT0NXektNeDlpQnlQOGg3dEtUcXFKMjZORW41clYtXzY5YkNNN250aThFWUFKYXRDY05HMVNlR1N2a1BZaE5ibXN1eWVSdnpMczlodG51VlpF?oc=5) · [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WYzlTcElUMGtrREZZU2xHWkNtazBLa3VzOWRXajg2TUt4UmlMNzZpaS1pcGJ1Tk5qRkZuOXNhalRhSERMbXVHT0pzU3BNVm1qWU9nTnJEODd1QQ?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFByMk5YWFFFTXVqREZRRnhnX24wNDdmcHN4SE5rM08yRjlwc1BxbVYzcUI4M1U3R2xzekh2d2JQTVJ2Z0x1MFhNLWQ5SzdmZVN4SV9sYWhPcWpwVUFCakZETTZRQWJHRTgtUGV3SGFVd2hDY0oyd3JKOUtDaG9pclU?oc=5)
+
+---
+
+### [画像3 / 8＞不眠症の人が「コールドスリープ」に挑戦…!!眠れない＆設定温度も間違えられ「ただの寒い空間」という悲劇【作者に訊く】](https://news.google.com/rss/articles/CBMibkFVX3lxTE13VExXVmJxTkxvTHBPMnpOTkFXOGxBelF5Qk85a09IRHpIMEZaaXU4Vk1keG1ZN2xnbHhDU3VzN0RLUEZCeEdpYkRGczRVUmp1cm1WaWh4YVZkdld2c0J4Y290SHR0eW04UkJKMGRn?oc=5)
+
+2026-12-23 <span class="news-indication-tag">不眠症</span>
+
+<span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L5）</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE13VExXVmJxTkxvTHBPMnpOTkFXOGxBelF5Qk85a09IRHpIMEZaaXU4Vk1keG1ZN2xnbHhDU3VzN0RLUEZCeEdpYkRGczRVUmp1cm1WaWh4YVZkdld2c0J4Y290SHR0eW04UkJKMGRn?oc=5)
+
+---
+
+### [「睡眠障害」は放置すると危険？日中の不調を招く“中途覚醒”の原因](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTX1JydTlfVkk4UkF3WGM5YjdOWWF1ckJRczAyZUxPWmZUa2cwTWRROXhJMkVhMm5wdXhTQTF5a1ZhU2JHSVBzeDFjMk83OGJvbnlVejE1M0FDRC1nZHQw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">睡眠障害</span>
+
+<span class="news-basis">対応：「睡眠障害」→ 予測適応症「不眠症 (insomnia (disease))」（L5）</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTX1JydTlfVkk4UkF3WGM5YjdOWWF1ckJRczAyZUxPWmZUa2cwTWRROXhJMkVhMm5wdXhTQTF5a1ZhU2JHSVBzeDFjMk83OGJvbnlVejE1M0FDRC1nZHQw?oc=5)
+
+---
+
+### [不眠症の小説家と血が苦手な吸血鬼、満たされない2人の夢追いグルメコメディ1巻 (コミックナタリー)](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNjVFS0dNT181czJBR1hKc21jRGllLU5SWHFfbGliNUM4d3dxdm9mMmx1MHp5Y3J1UG5BcUR5eE5EZmpleUxjdUE0ZTd1Rnc0Y1pmaXRvVVdtOEVNakluckdqNWk0RjRUZWlEZzVwd0VicWR6am02eXVicE1QYTVVdm1BNVRFRE9RZG9mVXZ3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">不眠症</span>
+
+<span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L5）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNjVFS0dNT181czJBR1hKc21jRGllLU5SWHFfbGliNUM4d3dxdm9mMmx1MHp5Y3J1UG5BcUR5eE5EZmpleUxjdUE0ZTd1Rnc0Y1pmaXRvVVdtOEVNakluckdqNWk0RjRUZWlEZzVwd0VicWR6am02eXVicE1QYTVVdm1BNVRFRE9RZG9mVXZ3?oc=5) · [ナタリー](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9vbzkyN0Fkb1MxeW9aa3JDcktkZnFOX1VuZzRxNC1wQXlyZjJGanNERXJVMUpBbDdUYVE5bnI1YU5zSHRXRW1kREdsOW0?oc=5)
+
+---
+
+### [画像47 / 55＞帰宅すると壁から女子大生が…!!不眠症のサラリーマンと空腹女が足りないものを補いあう奇妙でやさしい物語【作者に聞いた】](https://news.google.com/rss/articles/CBMibkFVX3lxTE1iRHVlbG9ya2l4TWx1Yk5FbE9xY2V5TzBFSDQ2Ynd6c09JSUNFanRhei1XX2ZXUVpSc3hTdnRYQkpyc1hIc3lDQXgwRTlOeFhNc3FPQXFnTWJrZm9BLTlxcHExbTlrcDJkSXZObHF3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">不眠症</span>
+
+<span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L5）</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1iRHVlbG9ya2l4TWx1Yk5FbE9xY2V5TzBFSDQ2Ynd6c09JSUNFanRhei1XX2ZXUVpSc3hTdnRYQkpyc1hIc3lDQXgwRTlOeFhNc3FPQXFnTWJrZm9BLTlxcHExbTlrcDJkSXZObHF3?oc=5)
+
+---
 
 ### [画像9 / 53＞「統合失調症患者に起きているかもしれない世界」とは？幻覚と妄想に苦しむ〝患者の部屋〟をイベントで再現](https://news.google.com/rss/articles/CBMibkFVX3lxTE9CNmhUX1Fwdm9MQnRqTHd5dmhIX2xKc2Z3eFhlY3daNThfX2V4ZXFYZG0xTlVPOFUza3pZbEExUG1PUzZLLXp4OHJGZFl0ajRudlFCUndQcWFBQ0ZXLW5vV3lvOUgyUkF0WDNuNFpn?oc=5)
 
@@ -52,6 +102,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
 
 出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwSGVkd3FzeElSU0ptc0FRdmtYRFRGcXozRl93OV8ySDE5TEpEMHB3aTNFR3NaUG16YzR3Q2R2Ql92OFJVTjhUaUg4d0I5QzRRaHYyZUhkNXZFN0xrMm44?oc=5)
+
+---
+
+### [4体の聖獣のようなツボ「四神聡」。頭痛やめまい、不眠症や精神症状を緩和します (家庭画報.com)](https://news.google.com/rss/articles/CBMijgFBVV95cUxPOWdOazBZNjZ2LWZZTkd2M21oQm9GbDRhRkgwMFFFWGJiSk9rS1Z5ZFpWVW1NcGpWVkV3alJLT2ZzMlFXa0RmMlBmV0sxOHY1TlJicmhNbDdrcE1NNlJ1TXNjSGN1RlhBcU84ZEZVOFlRdWxLV2hXSFgxWElXWnpHZC1Ua0pzQy1SM09DY1ZR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">頭痛</span> <span class="news-indication-tag">不眠症</span>
+
+<span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L5）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPOWdOazBZNjZ2LWZZTkd2M21oQm9GbDRhRkgwMFFFWGJiSk9rS1Z5ZFpWVW1NcGpWVkV3alJLT2ZzMlFXa0RmMlBmV0sxOHY1TlJicmhNbDdrcE1NNlJ1TXNjSGN1RlhBcU84ZEZVOFlRdWxLV2hXSFgxWElXWnpHZC1Ua0pzQy1SM09DY1ZR?oc=5)
 
 ---
 
@@ -395,16 +455,6 @@ last_modified_at: 2026-12-22
 
 ---
 
-### [画像3 / 8＞不眠症の人が「コールドスリープ」に挑戦…!!眠れない＆設定温度も間違えられ「ただの寒い空間」という悲劇【作者に訊く】](https://news.google.com/rss/articles/CBMibkFVX3lxTE13VExXVmJxTkxvTHBPMnpOTkFXOGxBelF5Qk85a09IRHpIMEZaaXU4Vk1keG1ZN2xnbHhDU3VzN0RLUEZCeEdpYkRGczRVUmp1cm1WaWh4YVZkdld2c0J4Y290SHR0eW04UkJKMGRn?oc=5)
-
-2026-12-05 <span class="news-indication-tag">不眠症</span>
-
-<span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L5）</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE13VExXVmJxTkxvTHBPMnpOTkFXOGxBelF5Qk85a09IRHpIMEZaaXU4Vk1keG1ZN2xnbHhDU3VzN0RLUEZCeEdpYkRGczRVUmp1cm1WaWh4YVZkdld2c0J4Y290SHR0eW04UkJKMGRn?oc=5)
-
----
-
 ### [不眠症の原因は脳ではなく呼吸構造の破綻？トラタニが提唱する新理論](https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yRUFsNzc5elRHYkI0X091amY1VnlFZ0E0S25MZGdSNkdXR3N0Z3R1WGdCellpQnFYVkhtNkxBb1pUQVR3VS1tLVV5enhJTzJGVkFKbGJ1aHpRTkE?oc=5)
 
 2026-12-04 <span class="news-indication-tag">不眠症</span>
@@ -482,46 +532,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「睡眠障害」→ 予測適応症「不眠症 (insomnia (disease))」（L5）</span>
 
 出典: [www.famtimes.co.kr](https://news.google.com/rss/articles/CBMickFVX3lxTFBja05rUXlhSXcyQWtGXzZFS1VxYVdtYXA0UTh6Y1FidkY3YmFtQW5WNmgxaFJnTm9WbDEwVzFoSnJCOUNLWnVDcnk3SXZWSXJxeVpIX014cWdKTzRvalI1WXRXQ3U0TFV5R29KTk5mWXhDUQ?oc=5)
-
----
-
-### [不眠症の人が「コールドスリープ」に挑戦…!!眠れない＆設定温度も間違えられ「ただの寒い空間」という悲劇](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1seVJwaW5sSWhDdjlmRlZfUWV3Ukk2LUotcWtOOHl5VUxkUFp4MUVqR3dzZzZjY1hrcVJ4cjRJa0N6a2lVSGMxWGNFa0Y5clM3aHJsSNIBW0FVX3lxTE4tRXgyR3c5SUI2SDFBOUJqLW1aSEVnc01IRnN3ckFLcjk2OUVleXp6emlKeTFqWmtuUU5XX3ZRNUtqVjlhTEYzMWdlcU5MMWRCWUE4WUtZM0xLblk?oc=5)
-
-2026-11-29 <span class="news-indication-tag">不眠症</span>
-
-<span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L5）</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1seVJwaW5sSWhDdjlmRlZfUWV3Ukk2LUotcWtOOHl5VUxkUFp4MUVqR3dzZzZjY1hrcVJ4cjRJa0N6a2lVSGMxWGNFa0Y5clM3aHJsSNIBW0FVX3lxTE4tRXgyR3c5SUI2SDFBOUJqLW1aSEVnc01IRnN3ckFLcjk2OUVleXp6emlKeTFqWmtuUU5XX3ZRNUtqVjlhTEYzMWdlcU5MMWRCWUE4WUtZM0xLblk?oc=5)
-
----
-
-### [患者はマグネシウムを不眠症の「奇跡の治療法」と考えている。医師は緊急の警告を発した。](https://news.google.com/rss/articles/CBMilwFBVV95cUxPM21WTzR0OF92c1ljbkluSW1faFd3TEhVdllTMnQ1bkVFNUxFeTUxWVh3WW1URmxTX3FxZVdsRG9pTS16UWlVdE5BNVlOSDc1VS1kRUttdGlKZTFrckNsV1RlcENsT21WelFkcjBSSnVGOENWS2Y2Q0dITVRocHp4SDh5UmhscWlJOGlsbVBTNmhwaUJHQndJ?oc=5)
-
-2026-11-29 <span class="news-indication-tag">不眠症</span>
-
-<span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L5）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPM21WTzR0OF92c1ljbkluSW1faFd3TEhVdllTMnQ1bkVFNUxFeTUxWVh3WW1URmxTX3FxZVdsRG9pTS16UWlVdE5BNVlOSDc1VS1kRUttdGlKZTFrckNsV1RlcENsT21WelFkcjBSSnVGOENWS2Y2Q0dITVRocHp4SDh5UmhscWlJOGlsbVBTNmhwaUJHQndJ?oc=5)
-
----
-
-### [ネアンデルタール人のDNAが現代人の脳にもたらす意外なメリット、統合失調症リスクが低下（ナショナル ジオグラフィック日本版）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1ST0pNbm9GbWM4dUhWNVdudWNkeUlSY3kyZGNKM3o1SUNacVc5YXhtWTBEZHpoc2FCbEpiZ0tKUzBvSDB3V05DTXBsRjZlSVlxN0o1VS15YUo1aXpuMWJ6ZzZoRWZmWlA1eXdUMlRnanNzSGVyc0xXaXF3NTNCazg?oc=5)
-
-2026-11-27 <span class="news-indication-tag">統合失調症</span>
-
-<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1ST0pNbm9GbWM4dUhWNVdudWNkeUlSY3kyZGNKM3o1SUNacVc5YXhtWTBEZHpoc2FCbEpiZ0tKUzBvSDB3V05DTXBsRjZlSVlxN0o1VS15YUo1aXpuMWJ6ZzZoRWZmWlA1eXdUMlRnanNzSGVyc0xXaXF3NTNCazg?oc=5)
-
----
-
-### [ネアンデルタール人のDNAが現代人の脳にもたらす意外なメリット、統合失調症リスクが低下(ナショナル ジオグラフィック日本版)](https://news.yahoo.co.jp/articles/4c9ba7b329f7a4844240ae4a03d51d28bc9bf953?source=rss)
-
-2026-11-27 <span class="news-indication-tag">統合失調症</span>
-
-<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/4c9ba7b329f7a4844240ae4a03d51d28bc9bf953?source=rss)
 
 ---
 

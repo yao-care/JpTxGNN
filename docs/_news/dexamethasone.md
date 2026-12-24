@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "サンテゾーン点眼液（０．１％）（選） に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/dexamethasone/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # サンテゾーン点眼液（０．１％）（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="サンテゾーン点眼液（０．１％）（選） に関するニュースは？">
-<strong>サンテゾーン点眼液（０．１％）（選）</strong> には現在 <strong>31 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>サンテゾーン点眼液（０．１％）（選）</strong> には現在 <strong>38 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,87 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/dexamethasone/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（31 件）
+## 関連ニュース（38 件）
+
+### [承認取り消し発表の「タブネオス」 日本リウマチ学会の理事長「日本人で比較的多いなという副作用は少なくない」](https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yd2dYWkw5SmduUFdWY0ZpeTdqMWtVNWYxbUFnRHZNVnlDd0V4S3Ntd19pellDSl9TQXlUTGJBb0xORDJPdG81VXBUZw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">リウマチ</span>
+
+<span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
+
+出典: [TVer](https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yd2dYWkw5SmduUFdWY0ZpeTdqMWtVNWYxbUFnRHZNVnlDd0V4S3Ntd19pellDSl9TQXlUTGJBb0xORDJPdG81VXBUZw?oc=5) · [日テレNEWS NNN](https://news.google.com/rss/articles/CBMifEFVX3lxTFBJWXJaWlJVRmliMmQtMEZmVzE0dmZpTm5Yb3hUa1FvbDZrRzlpcXdBNm1zbjJGUXZ3MmhDYkJVQU9UVnVLQ09WZ2NHRGVhRVpJeVZhQk5HRlY4WkZlTUx1cC1fNUVjdmNkb256NnhWUEROWjdFVzQ0YnhUVlM?oc=5)
+
+---
+
+### [画像8 / 279＞父が倒れた原因は、薬？リウマチの薬と風邪薬しか飲んでいなかったけれど、詳しく調べることに／父が全裸で倒れてた。](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">リウマチ</span>
+
+<span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
+
+---
+
+### [自己免疫疾患・リウマチ・膠原病とは？ 北とかちみんなのクリニック 清水裕香副院長～ドクターリレー（８３）](https://news.google.com/rss/articles/CBMic0FVX3lxTE5GQUNSQlFQTzBpbUhmMEJ4ek15WDRmNkw5dkdLLWZfajhHZUZyUDMySVJCdTI4SXZGY2Z6elBhQUc2SkNua3IzcDVENDJEVEFmdHpkY1p4M3dsRHcyRDBOTzQtMFA4SnY4R0dBd0VQdXdSRms?oc=5)
+
+2026-12-23 <span class="news-indication-tag">リウマチ</span>
+
+<span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
+
+出典: [十勝毎日新聞](https://news.google.com/rss/articles/CBMic0FVX3lxTE5GQUNSQlFQTzBpbUhmMEJ4ek15WDRmNkw5dkdLLWZfajhHZUZyUDMySVJCdTI4SXZGY2Z6elBhQUc2SkNua3IzcDVENDJEVEFmdHpkY1p4M3dsRHcyRDBOTzQtMFA4SnY4R0dBd0VQdXdSRms?oc=5)
+
+---
+
+### [抗リウマチ薬の過剰投与で７０歳代女性死亡、賠償金などで調停成立…下関総合病院「再発防止策を徹底」](https://news.google.com/rss/articles/CBMif0FVX3lxTE5wZDVVV19qQ0tZbmFORkRYY2ctMnE4Vm9iblJ0YnNSSkVwOWxxbl9vWUNZVDdMZldvclQ3bVdlbEQtdURfcWVELTA5WHNPUW1zQTRKQ1dJakdraW16M2p2OHRhUC1pbTFzZTRUQnZtVlNEcnRVQVVPNFRwTGdPYkk?oc=5)
+
+2026-12-23 <span class="news-indication-tag">リウマチ</span>
+
+<span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5wZDVVV19qQ0tZbmFORkRYY2ctMnE4Vm9iblJ0YnNSSkVwOWxxbl9vWUNZVDdMZldvclQ3bVdlbEQtdURfcWVELTA5WHNPUW1zQTRKQ1dJakdraW16M2p2OHRhUC1pbTFzZTRUQnZtVlNEcnRVQVVPNFRwTGdPYkk?oc=5)
+
+---
+
+### [済生会下関総合病院が謝罪 抗リウマチ剤過剰投与で入院患者死亡 - Dosya Haber](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vQ0c3WHZGa1VCM3FtVjJWcWNHSDQyWE8xb1JfN1hWTzhUTXFpMmxlMy1TZ2xrTzVoWHl2TS1yWTA0WjJDTldOUzBQM0tHQlZZZjY3V0tySl9PZFlzRXBnSE0ybFU?oc=5)
+
+2026-12-22 <span class="news-indication-tag">リウマチ</span>
+
+<span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
+
+出典: [Dosya Haber](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vQ0c3WHZGa1VCM3FtVjJWcWNHSDQyWE8xb1JfN1hWTzhUTXFpMmxlMy1TZ2xrTzVoWHl2TS1yWTA0WjJDTldOUzBQM0tHQlZZZjY3V0tySl9PZFlzRXBnSE0ybFU?oc=5)
+
+---
+
+### [「関節リウマチ」を発症すると手指や足にどんな「変形」が見られることがある？【医師監修】](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yUUt1SElQSk5UaUVXLWVlZm9iaG5aQng4OGFmVnI0OUdXQWd2WG44TFVDYjV2ODVaVnRKUXBWQUV0MDIyYVJydVFoUFpaZ3dWbXJYZU1EQkpkaEJRQVFN?oc=5)
+
+2026-12-22 <span class="news-indication-tag">関節リウマチ</span>
+
+<span class="news-basis">対応：「関節リウマチ」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yUUt1SElQSk5UaUVXLWVlZm9iaG5aQng4OGFmVnI0OUdXQWd2WG44TFVDYjV2ODVaVnRKUXBWQUV0MDIyYVJydVFoUFpaZ3dWbXJYZU1EQkpkaEJRQVFN?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTFBjUjhlRzJHbllSb1BCLUxxN3ozS0dLTndjeVZ2QWJBZ1QtMDRYcF9QR3g2anRud2ViZlJSM09jYUw1NWhFcVhSNXpPTHBQeER4RXltX2xhWUtrQWlvYzVxN2FVWS05MVpObFRrNk95dVdUZ1hlVXR5VjFaZFY?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE10UE1tdjF6Z3lBa21KOWhvYVpWTlU1S18tU2gybFExUTBBalRaTm5EWFpveXFSMHVaMVhVNUlQUlZDUFIxYVBTOTd4UmVPdlVaMFVzbU80eldqc0FoeXZWRDNudm1YTmtsQjFwUjVveHZ0UndOczhUb3huWFo?oc=5)
+
+---
+
+### [【TV朝鮮】故チョン・ジュヨン会長も患った関節炎](https://news.google.com/rss/articles/CBMihwFBVV95cUxOVy1Wa0YwWFZBZVRXTVZ4Y3RadHcydm1lbzZLTGlrWE13WnVFd3NwVDFuVF9CbXp4NFZEZ2tLYTY3OHl6RnAxeU9aYnF2eGFkWlRuNjFwYmlQc2k5dFFWdlFhcGRXclp5ZnA1RDJPNGlxMVBRdm9oT3dueWZJbDNqTzE1NTRmQWs?oc=5)
+
+2026-12-21 <span class="news-indication-tag">関節炎</span>
+
+<span class="news-basis">対応：「関節炎」→ 既存の適応症</span>
+
+出典: [조선일보](https://news.google.com/rss/articles/CBMihwFBVV95cUxOVy1Wa0YwWFZBZVRXTVZ4Y3RadHcydm1lbzZLTGlrWE13WnVFd3NwVDFuVF9CbXp4NFZEZ2tLYTY3OHl6RnAxeU9aYnF2eGFkWlRuNjFwYmlQc2k5dFFWdlFhcGRXclp5ZnA1RDJPNGlxMVBRdm9oT3dueWZJbDNqTzE1NTRmQWs?oc=5)
+
+---
+
+### [メサデルムローション0.1%の基本情報（薬効分類・副作用・添付文書など）｜日経メディカル処方薬事典](https://news.google.com/rss/articles/CBMie0FVX3lxTE5BQzBLaWlObEx3R1ViRnRCTHFKalB2R1hVNnlwWjhNMHdtWGM4eDcyZlZrU0NPMHhDeDV3TFVBNjdGN0dDYl9qQXI1ZF9iXy1zeEVZV1hGUGpjNF83ZFc1cG4zV0M2TDR1MFUyOXk5RE4zOGlYTzFGUVB0NA?oc=5)
+
+2026-12-20 <span class="news-drug-tag">メサデルムローション０．１％</span>
+
+<span class="news-basis">対応：「メサデルムローション」→ ニュースが本剤に言及</span>
+
+出典: [日経メディカル](https://news.google.com/rss/articles/CBMie0FVX3lxTE5BQzBLaWlObEx3R1ViRnRCTHFKalB2R1hVNnlwWjhNMHdtWGM4eDcyZlZrU0NPMHhDeDV3TFVBNjdGN0dDYl9qQXI1ZF9iXy1zeEVZV1hGUGpjNF83ZFc1cG4zV0M2TDR1MFUyOXk5RE4zOGlYTzFGUVB0NA?oc=5)
+
+---
 
 ### [精神的ストレスで関節炎が再燃する仕組み解明 神経・脂肪組織つなぐ新経路を発見 - Dellows News](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Bc2UxRFg3REJ2b0wwVXBuLTFNMEtjVGg4MUhUaXdZS0sxam1VM1RlcHhnRnQ1UktnR1QzUDZDXzJaSzR0ai1pUV93eUtvemN5S0t4OE9hSk4yMnBuQUlxVQ?oc=5)
 
@@ -100,16 +180,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">対応：「関節リウマチ」→ 既存の適応症</span>
 
 出典: [医薬通信社](https://news.google.com/rss/articles/CBMi2gJBVV95cUxNREVPQmN0ZGQ1Um5QNGx3TGhXN2VPbWl1YjUtcmE3Q0xOTmdhTXcycHlnY21mYWEtc1FpcDlPUkU5aDQyYUltYlROTjBQVkFKdS1pUVJlMkVMdjRxMTRueDZIbU1sMFJGUHg1QV8yOUtaZzh4M0JiNjVNTkR2eW5ZN3NkcXpsX0FPcjBYc1l5SXZnU0Q1QXFEUnhkaDZLaFhELWRVNkpZbGFSenBoRHZ2SXRaVFlObGF0dEloT19JNUwtV1BVZENhbHpOVWUxYURtVE1uOFlYU1pDaDRqb0ZCOWFSb3lBOTlEY1FhQnZMQ2F3WDBiaEhWQlJUVUxGVEZKdzVkUndpNU4zUEZORDZjZnd0VE9ySk5EU2wzbjFON21EeUN0TGVYcnBJSXdkc0UyUzREX0Y2QkYyVmFac2JQVWl4aHQ1VzNDS1UyQU5qUHNTRmRIMDN1NlB3?oc=5)
-
----
-
-### [画像8 / 279＞父が倒れた原因は、薬？リウマチの薬と風邪薬しか飲んでいなかったけれど、詳しく調べることに／父が全裸で倒れてた。](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
-
-2026-12-11 <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">リウマチ</span>
-
-<span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
 
 ---
 

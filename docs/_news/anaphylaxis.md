@@ -3,9 +3,9 @@ layout: default
 title: "アナフィラキシーショック (anaphylaxis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "アナフィラキシーショック (anaphylaxis) に関する健康ニュース。ニュース 2 件、関連医薬品 1 件。"
+description: "アナフィラキシーショック (anaphylaxis) に関する健康ニュース。ニュース 3 件、関連医薬品 1 件。"
 permalink: /news/anaphylaxis/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-24
 ---
 
 # アナフィラキシーショック (anaphylaxis) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="アナフィラキシーショック (anaphylaxis) に関するニュースは？">
-<strong>アナフィラキシーショック (anaphylaxis)</strong> には現在 <strong>2 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>アナフィラキシーショック (anaphylaxis)</strong> には現在 <strong>3 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## 関連ニュース（2 件）
+## 関連ニュース（3 件）
+
+### [極度の寒さは、四肢の末端壊死や、自己免疫疾患を持つ人におけるアナフィラキシーショックを引き起こす可能性がある。](https://news.google.com/rss/articles/CBMingFBVV95cUxNWFdoREx5MTNiQU5MbjZxMlh4eVlacllXWHMxdFBsZldnUGNtNm1vM3BMNXJwVHZubEEwNldLQmVNTVBjWk1BMHRQS0oxR2xBZ3h4Vk1NWmZYWlpEUXMybllWSU1sbmVSU3lkX1NLN1lGMFhWNk9Ca29rM29NdHN1M1Q3cjV3SE9jOXhVM1ZPN2o4T3dTVnVlOHhRSXg4UQ?oc=5)
+
+2026-12-23
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNWFdoREx5MTNiQU5MbjZxMlh4eVlacllXWHMxdFBsZldnUGNtNm1vM3BMNXJwVHZubEEwNldLQmVNTVBjWk1BMHRQS0oxR2xBZ3h4Vk1NWmZYWlpEUXMybllWSU1sbmVSU3lkX1NLN1lGMFhWNk9Ca29rM29NdHN1M1Q3cjV3SE9jOXhVM1ZPN2o4T3dTVnVlOHhRSXg4UQ?oc=5)
+
+---
 
 ### [日本の北と南で気温差50℃ 都心は真冬の寒さ 受診数が増加「寒冷じんましん」要注意 放置すると「アナフィラキシーショック」も](https://news.google.com/rss/articles/CBMigAFBVV95cUxQUXpCWHFKdmRER2cxY21fVXpWNHhZQmhONnRFMEYyVndxeTdmVzdKY21ORXZlaDUtVlFZeEMwMWxyQ18xX3pFZF9JNWF6ZlhIVHM0OGQ1VTNkVVhtc2NwbFRQUkZCbUlGdFdLQ3ZUSTUzT2Z4Z1JZbXF4YzR4akFEQw?oc=5)
 

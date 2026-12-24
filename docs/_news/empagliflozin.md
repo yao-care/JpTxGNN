@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Empagliflozin に関する健康ニュース。予測適応症 3 件。"
 permalink: /news/empagliflozin/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # Empagliflozin 関連ニュース
@@ -36,6 +36,36 @@ last_modified_at: 2026-12-21
 </div>
 
 ## 関連ニュース（50 件）
+
+### [【もう一度読みたい】朝食で太りにくいのは「白米」or「食パン」？ 実はカロリーが逆転する“意外な事実”と太らない食べ方【糖尿病専門医に聞く】](https://news.google.com/rss/articles/CBMiSkFVX3lxTE44Y2V0Zy15d3JaS2FkX2VVS1pGY1hfd1kzeHM5QTc4TkdhVVFOWU5PR29WRUFTbktLdXRLcGFNSS00M2MyWjhuRk5n?oc=5)
+
+2026-12-23 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [オトナンサー](https://news.google.com/rss/articles/CBMiSkFVX3lxTE44Y2V0Zy15d3JaS2FkX2VVS1pGY1hfd1kzeHM5QTc4TkdhVVFOWU5PR29WRUFTbktLdXRLcGFNSS00M2MyWjhuRk5n?oc=5)
+
+---
+
+### [GIP/GLP-1/グルカゴン受容体作動薬retatrutide、チルゼパチドとの直接比較第3相試験で有意に優れた体重減少効果を示す 米イーライリリー](https://news.google.com/rss/articles/CBMia0FVX3lxTE9HS2tOSDU2T3FyeFFtU2FEQzktckVHRHpYSjZMUGEtWFVqa2g3MEs0TE84Q1RrYzA0X0dOLTlYaWtqa19aUDBzMm5vSlFYdHpKYjQ4RTdWelBmYzlCRVJVVGpYR0lsV2ZwNVZz?oc=5)
+
+2026-12-21 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [糖尿病リソースガイド](https://news.google.com/rss/articles/CBMia0FVX3lxTE9HS2tOSDU2T3FyeFFtU2FEQzktckVHRHpYSjZMUGEtWFVqa2g3MEs0TE84Q1RrYzA0X0dOLTlYaWtqa19aUDBzMm5vSlFYdHpKYjQ4RTdWelBmYzlCRVJVVGpYR0lsV2ZwNVZz?oc=5)
+
+---
+
+### [〈医療〉 糖尿病なら膵臓がんに注意](https://news.google.com/rss/articles/CBMieEFVX3lxTFBiRHBYLWdIb1lQeFp0MDA2ZmhUQXJUZG95dDYzX00yVlhuSm1uSENLWDUyWWtCYkx6SDg3S3lpeU5GYlNyazVvLVJsY2JsWEpHRk1SVDRObGJhckEtaWNGRHpDZ19JODdNSU91WEZ0Vld4SVIzYjZDXw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [聖教新聞](https://news.google.com/rss/articles/CBMieEFVX3lxTFBiRHBYLWdIb1lQeFp0MDA2ZmhUQXJUZG95dDYzX00yVlhuSm1uSENLWDUyWWtCYkx6SDg3S3lpeU5GYlNyazVvLVJsY2JsWEpHRk1SVDRObGJhckEtaWNGRHpDZ19JODdNSU91WEZ0Vld4SVIzYjZDXw?oc=5)
+
+---
 
 ### [座りがちな生活習慣と肥満および糖尿病のリスク。](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSFY3N3RiTWxsQ0FuUVFxMF9nVUZqVXpsem50ZTk1aGJPZFFFeFktZzR6MUNnb0d4TWxhaklHSDN2d0VTX2RLNG5yME5TMExzNy1Qa1UzZlBYLV9EdGxSeVdkbUZjemxNdGs2M0FYM2pWTVc0a3BOVnp0d0JxWURCNFE0OEJMZFFZ?oc=5)
 
@@ -504,36 +534,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [文春オンライン](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5fWEE1aHhsejVCMHZ6YjQyU290SUlyUTh1cnBRa3FiS3JuYjdhQUpSRS13QnM3N3VQdVRROXpJWDVOemtzckJZUHVmOA?oc=5)
-
----
-
-### [【最新研究】糖尿病の人が血圧を厳しく下げても「認知症」は減らず “脳の小さな傷み”と高血圧のリスクを医師が解説](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4weFRBX3NSUXpqTU5iX1owc0lmd2VEVVhLQlg0Sk9CaE5WMTNPOFZOSm9EWWNMWk94U3pETXZxY2hscUthY3ZRRTJLZ2dJT3Y5Mm9pS2tlVkFKczVWNDZj?oc=5)
-
-2026-11-28 <span class="news-indication-tag">認知症</span> <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4weFRBX3NSUXpqTU5iX1owc0lmd2VEVVhLQlg0Sk9CaE5WMTNPOFZOSm9EWWNMWk94U3pETXZxY2hscUthY3ZRRTJLZ2dJT3Y5Mm9pS2tlVkFKczVWNDZj?oc=5)
-
----
-
-### [【最新研究】糖尿病の人が血圧を厳しく下げても「認知症」は減らず “脳の小さな傷み”と高血圧のリスクを医師が解説](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JaTNHQ3FaTzV5Ql8tazlYTkVyMHlXb1gwWlpKQTN1blhGTEJsdUtxbDVZQUJ2bTV0MGxSLVVYUGtZNXlZWUZhMWw1eVU3TjNzbXpiamZqRmJUaWdsNmc?oc=5)
-
-2026-11-28 <span class="news-indication-tag">認知症</span> <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JaTNHQ3FaTzV5Ql8tazlYTkVyMHlXb1gwWlpKQTN1blhGTEJsdUtxbDVZQUJ2bTV0MGxSLVVYUGtZNXlZWUZhMWw1eVU3TjNzbXpiamZqRmJUaWdsNmc?oc=5)
-
----
-
-### [「楽しく生きることを諦めないで」3度のがん乗り越え　「1型糖尿病」と闘う磯田久美子さん　笑顔で仲間を支え続ける思い](https://news.google.com/rss/articles/CBMiggFBVV95cUxOVVhFdU1QYkhveHBsNy03YmFnLUE4bW5Wczc4eW5PdjJsUDZZdE9WREdQdTlxemdlVUpsYWEweWRiWndNRVhLRGUwTi1mbDg5dnNkVVZCcGFOa241LXp1d3RFY195N19PQjBUbmpmMVZIQzlkTTVobTcyeXQ0V2ZzNnZ30gF0QVVfeXFMTjZHQTdtZHo1SlZtVm5lUmRXZF9HaDA3bG5lZXJLNEJMR2NHaExCb2pNYnhIT3FrLXpHcnlfeVh6WFQ4N0N4ZjZaMFM1em04MG82VWh2aGVFcVEzUjlnLVRlWFBWRUVUcjBER19mS2dMdkVzTU0?oc=5)
-
-2026-11-26 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiggFBVV95cUxOVVhFdU1QYkhveHBsNy03YmFnLUE4bW5Wczc4eW5PdjJsUDZZdE9WREdQdTlxemdlVUpsYWEweWRiWndNRVhLRGUwTi1mbDg5dnNkVVZCcGFOa241LXp1d3RFY195N19PQjBUbmpmMVZIQzlkTTVobTcyeXQ0V2ZzNnZ30gF0QVVfeXFMTjZHQTdtZHo1SlZtVm5lUmRXZF9HaDA3bG5lZXJLNEJMR2NHaExCb2pNYnhIT3FrLXpHcnlfeVh6WFQ4N0N4ZjZaMFM1em04MG82VWh2aGVFcVEzUjlnLVRlWFBWRUVUcjBER19mS2dMdkVzTU0?oc=5)
 
 ---
 

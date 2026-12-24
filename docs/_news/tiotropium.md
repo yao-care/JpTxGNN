@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Tiotropium に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/tiotropium/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Tiotropium 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Tiotropium に関するニュースは？">
-<strong>Tiotropium</strong> には現在 <strong>15 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
+<strong>Tiotropium</strong> には現在 <strong>16 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/tiotropium/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（15 件）
+## 関連ニュース（16 件）
+
+### [ミセス大森元貴、気管支炎で苦しみながらも福井公演完走 SNSにJAM'Sから感謝と心配の声「プロ中のプロ」「まずは休んで」](https://news.google.com/rss/articles/CBMibEFVX3lxTE5qVFRlcnZ3MUZqWjhkZk1kdHVxQVhGT2lzck53OGtxejFmTktGVFBUakVUdjRldERodExGRnVsVVI1R0x6RjVGRkFOeVRpTHhGMjhFcDVaM3VRTTV1MnNrZUpKWUZMVjlLUlFhUg?oc=5)
+
+2026-12-19 <span class="news-indication-tag">気管支炎</span>
+
+<span class="news-basis">対応：「気管支炎」→ 既存の適応症</span>
+
+出典: [福井新聞社](https://news.google.com/rss/articles/CBMibEFVX3lxTE5qVFRlcnZ3MUZqWjhkZk1kdHVxQVhGT2lzck53OGtxejFmTktGVFBUakVUdjRldERodExGRnVsVVI1R0x6RjVGRkFOeVRpTHhGMjhFcDVaM3VRTTV1MnNrZUpKWUZMVjlLUlFhUg?oc=5)
+
+---
+
+### [喘息の症状に使える市販薬のおすすめ人気ランキング【2026年12月】](https://news.google.com/rss/articles/CBMiPkFVX3lxTE0yWnFWNGJ3bVY5R1dLai13Ti1VZXZkcVd4Qy1DaDdDV0xuV1N1YTBkSk9sdEFQd1lJUzBKMTdB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">喘息</span>
+
+<span class="news-basis">対応：「喘息」→ 既存の適応症</span>
+
+出典: [マイベスト](https://news.google.com/rss/articles/CBMiPkFVX3lxTE0yWnFWNGJ3bVY5R1dLai13Ti1VZXZkcVd4Qy1DaDdDV0xuV1N1YTBkSk9sdEFQd1lJUzBKMTdB?oc=5)
+
+---
 
 ### [慢性肺疾患患者の治療効果を高め、医療費を削減する。](https://news.google.com/rss/articles/CBMinwFBVV95cUxNRHlKRXRWN3hsMHpDWElVZkNNMkVNVnlSenczR2k3TFhXWl9IVWx6YTFUVXhPd1pZVXB2OEx6Ykx5LUhIeTdzZlBtbFhsZmJRb1ZHUkg0SVN1MjlQVWY4ckNNUklmMVY2WDZtRjZHekZUX0I3NlpfWEpVaGk2M3VqdEtOUUVUYlhsaGppM2FmenVLcGlmLUFPTnpEM3Z0LUU?oc=5)
 
@@ -175,16 +195,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">対応：「喘息」→ 既存の適応症</span>
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/380e9ea4fccc430f8b3efd5b74ade35a63a190a0?source=rss)
-
----
-
-### [頑張って掃除してもホコリが溜まる。そんな時に見直したい「空気の通り道」(ライフハッカー・ジャパン)](https://news.yahoo.co.jp/articles/ad4816660ace446cb5f1e1bb02c2532f528eec50?source=rss)
-
-2026-11-22 <span class="news-indication-tag">喘息</span>
-
-<span class="news-basis">対応：「喘息」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/ad4816660ace446cb5f1e1bb02c2532f528eec50?source=rss)
 
 ---
 

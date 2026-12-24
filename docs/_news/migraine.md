@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "頭痛 (migraine) 関連ニュース"
+title: "偏頭痛 (migraine) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "頭痛 (migraine) に関する健康ニュース。ニュース 11 件、関連医薬品 3 件。"
+description: "偏頭痛 (migraine) に関する健康ニュース。ニュース 13 件、関連医薬品 3 件。"
 permalink: /news/migraine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-24
 ---
 
-# 頭痛 (migraine) 関連ニュース
+# 偏頭痛 (migraine) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="頭痛 (migraine) に関するニュースは？">
-<strong>頭痛 (migraine)</strong> には現在 <strong>11 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<p class="key-answer" data-question="偏頭痛 (migraine) に関するニュースは？">
+<strong>偏頭痛 (migraine)</strong> には現在 <strong>13 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「頭痛」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「偏頭痛」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,23 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## 関連ニュース（11 件）
+## 関連ニュース（13 件）
+
+### [「いつもの偏頭痛だろ」ズキッ、ズキッ…いつもと違う頭痛に襲われ顔面蒼白の妻。病院に行きたいから次女を見てほしいと頼んだら、夫の対応に言葉を失った理由](https://news.google.com/rss/articles/CBMickFVX3lxTE5kdjRaR0lFQUxPNF94YTBka0ViTDhlUTkwNW93S29IaUZJODZUWDlmejl0V2h5QXBXa1c4MXJsVXN5OGNiZmtyUjJJYl9VQUN6eFFld3B6MnJic1VqZ1JXRkFQQm9JZjhvRGFTUDRBOE9zZw?oc=5)
+
+2026-12-24
+
+出典: [ウーマンエキサイト](https://news.google.com/rss/articles/CBMickFVX3lxTE5kdjRaR0lFQUxPNF94YTBka0ViTDhlUTkwNW93S29IaUZJODZUWDlmejl0V2h5QXBXa1c4MXJsVXN5OGNiZmtyUjJJYl9VQUN6eFFld3B6MnJic1VqZ1JXRkFQQm9JZjhvRGFTUDRBOE9zZw?oc=5)
+
+---
+
+### [4体の聖獣のようなツボ「四神聡」。頭痛やめまい、不眠症や精神症状を緩和します (家庭画報.com)](https://news.google.com/rss/articles/CBMijgFBVV95cUxPOWdOazBZNjZ2LWZZTkd2M21oQm9GbDRhRkgwMFFFWGJiSk9rS1Z5ZFpWVW1NcGpWVkV3alJLT2ZzMlFXa0RmMlBmV0sxOHY1TlJicmhNbDdrcE1NNlJ1TXNjSGN1RlhBcU84ZEZVOFlRdWxLV2hXSFgxWElXWnpHZC1Ua0pzQy1SM09DY1ZR?oc=5)
+
+2026-12-21
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPOWdOazBZNjZ2LWZZTkd2M21oQm9GbDRhRkgwMFFFWGJiSk9rS1Z5ZFpWVW1NcGpWVkV3alJLT2ZzMlFXa0RmMlBmV0sxOHY1TlJicmhNbDdrcE1NNlJ1TXNjSGN1RlhBcU84ZEZVOFlRdWxLV2hXSFgxWElXWnpHZC1Ua0pzQy1SM09DY1ZR?oc=5)
+
+---
 
 ### [髄膜炎菌が公衆衛生上の脅威となるのを防ぐ。](https://news.google.com/rss/articles/CBMijgFBVV95cUxPLWxhdGRlNW82M3ZnZ2RVUHJGS29MMUFBeWNCRVhlQTJOSTFCZWFJaUpuMi0xLU5BWl9Rb3NhVTM0N0dRNTNYVS1hVEI0ZFYycUdiMHl2QUZDeVZBc092N25aSE5nTWFQcmRxX0lkNXVWNWtpMGZ3MnF3bjRmWTk2dThyZk5WSkd3U05zNVNR?oc=5)
 

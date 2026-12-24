@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "認知症 (dementia) に関する健康ニュース。ニュース 50 件、関連医薬品 1 件。"
 permalink: /news/dementia/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # 認知症 (dementia) 関連ニュース
@@ -32,11 +32,59 @@ last_modified_at: 2026-12-22
 
 ## 関連ニュース（50 件）
 
+### [「鎌田式！一生ボケない脳のつくり方」を3人にプレゼント](https://news.google.com/rss/articles/CBMiakFVX3lxTE5jMHV4d0ZYZWlEQWV4WnJIQXF4dXpYS1ZIVzJtejQ4aG83bVBzcEZqbG9wTnJhekwwanV2cGRYUDdhczJKQkwwcUpzNHdFRkVsNDI3QmZnV3lyQW9LR1BzRDgyVVZFY050Mnc?oc=5)
+
+2026-12-24
+
+出典: [日刊ゲンダイDIGITAL](https://news.google.com/rss/articles/CBMiakFVX3lxTE5jMHV4d0ZYZWlEQWV4WnJIQXF4dXpYS1ZIVzJtejQ4aG83bVBzcEZqbG9wTnJhekwwanV2cGRYUDdhczJKQkwwcUpzNHdFRkVsNDI3QmZnV3lyQW9LR1BzRDgyVVZFY050Mnc?oc=5)
+
+---
+
+### [認知症研究に貢献 筑波大などが 画像解析ソフト開発 | 社会 | ニュース一覧](https://news.google.com/rss/articles/CBMiVkFVX3lxTE40SnJPc2kzSWRhVWpRektqdG5fZ2EwbG1vMm9JNjA3RUlhNU5tSFVqTEpOVTNReGs1M25lQUg1ekpUdlVHbENZRnl2SVRNMFpNUFVjSU13?oc=5)
+
+2026-12-23
+
+出典: [LuckyFM茨城放送](https://news.google.com/rss/articles/CBMiVkFVX3lxTE40SnJPc2kzSWRhVWpRektqdG5fZ2EwbG1vMm9JNjA3RUlhNU5tSFVqTEpOVTNReGs1M25lQUg1ekpUdlVHbENZRnl2SVRNMFpNUFVjSU13?oc=5)
+
+---
+
+### [「あれあれ症候群」は認知症の二歩手前。鎌田先生が教える、認知症の発症リスクを減らす予防策は（婦人公論.jp）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb3RQQXVXSjJPUjZzLW0zSHhVSXBhYWxLbXp6aGtzNmdwdWVNbnFJSVF0TFpBcGtoZkdhc1RKQm9UV3dpMWVaWnJxR0pVMmdoVUg4VUUySFFDRGVRUGk0NjlKZ2dpRFJLRnpLMFdWVXkzWlV4dkptU2lZSGlDMDZqYTNZX1dScG5f?oc=5)
+
+2026-12-23
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb3RQQXVXSjJPUjZzLW0zSHhVSXBhYWxLbXp6aGtzNmdwdWVNbnFJSVF0TFpBcGtoZkdhc1RKQm9UV3dpMWVaWnJxR0pVMmdoVUg4VUUySFFDRGVRUGk0NjlKZ2dpRFJLRnpLMFdWVXkzWlV4dkptU2lZSGlDMDZqYTNZX1dScG5f?oc=5)
+
+---
+
+### [「あれあれ症候群」は認知症の二歩手前。鎌田先生が教える、認知症の発症リスクを減らす予防策は - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5xMEtNMVVQcFBVLW45aVdVQm5mY1kzNDlaYlh2enFDU1p6WWNOU2o4QVF1X3FVUThZTWJxR05nWjhfS1JmZmoyNXVCRk5IMUFXSmVYU3VVcDZ4UGdZUmJPY0NpZ0UyWTFQLTA2RVRn?oc=5)
+
+2026-12-23
+
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5xMEtNMVVQcFBVLW45aVdVQm5mY1kzNDlaYlh2enFDU1p6WWNOU2o4QVF1X3FVUThZTWJxR05nWjhfS1JmZmoyNXVCRk5IMUFXSmVYU3VVcDZ4UGdZUmJPY0NpZ0UyWTFQLTA2RVRn?oc=5)
+
+---
+
+### [親の「もの忘れ」は本当に年齢のせい？ 年末年始の帰省で「もしかしたら……」と思ったら読みたい『親が認知症？と思ったら知りたいことが全部のってる本』発売 - PR TIMES](https://news.google.com/rss/articles/CBMia0FVX3lxTE9lVF90dC1jMnMxUlFoMW1QNEJPUVpsMzdoLW1PdVctWFdzaEJwMDJEV2dCSExQUXMybGpXeXk1bHdkQlhjVHBqbDc4ckdleEtJNGZwc3N4dGJFMDk2WTVuaGhrYUNiN09jT0ZB?oc=5)
+
+2026-12-23
+
+出典: [PR TIMES](https://news.google.com/rss/articles/CBMia0FVX3lxTE9lVF90dC1jMnMxUlFoMW1QNEJPUVpsMzdoLW1PdVctWFdzaEJwMDJEV2dCSExQUXMybGpXeXk1bHdkQlhjVHBqbDc4ckdleEtJNGZwc3N4dGJFMDk2WTVuaGhrYUNiN09jT0ZB?oc=5)
+
+---
+
 ### [軽度認知障害で日常を維持には 介護支援・生活改善が大切 脳を知る（産経新聞）](https://news.google.com/rss/articles/CBMif0FVX3lxTFBvWmRwSi1IckFiY1lpeWJWaUo3Nk1rR29HZExpaC1iLWF4Zkd4dzJ1cmxhbmdrSnRDUVBOamwwNU1SMnZtUHRKSUxiWjRkWUxzLU1kZXVsMUgzSkpLZkF6MHNaMkZjVWFNSzBOR0dZTEY2U01NYWZ6a1FEOENwR0k?oc=5)
 
 2026-12-21
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBvWmRwSi1IckFiY1lpeWJWaUo3Nk1rR29HZExpaC1iLWF4Zkd4dzJ1cmxhbmdrSnRDUVBOamwwNU1SMnZtUHRKSUxiWjRkWUxzLU1kZXVsMUgzSkpLZkF6MHNaMkZjVWFNSzBOR0dZTEY2U01NYWZ6a1FEOENwR0k?oc=5)
+
+---
+
+### [軽度認知症 冷蔵庫内の様子で気づくことも](https://news.google.com/rss/articles/CBMiogFBVV95cUxNTy1KYnRFYXZBVFdVREZlcVlkTloxWl85RHBfUkJjM3BfNkRiRnJtTVhFcDVSaTVJOUlMUjBCRUJhOG83N0pyZy1JMUh0WkFvbFFiU3ItTVJTdXJqWmI4clVORG9iVVBHaHpMTDRVMUVUdy1tN3BZYXp0ZFBZWEZMRzBDdkR3TWZPbjVtX3o5N05mVjA5WldycTVGZDNWOGtGV2c?oc=5)
+
+2026-12-21
+
+出典: [産経ニュース](https://news.google.com/rss/articles/CBMiogFBVV95cUxNTy1KYnRFYXZBVFdVREZlcVlkTloxWl85RHBfUkJjM3BfNkRiRnJtTVhFcDVSaTVJOUlMUjBCRUJhOG83N0pyZy1JMUh0WkFvbFFiU3ItTVJTdXJqWmI4clVORG9iVVBHaHpMTDRVMUVUdy1tN3BZYXp0ZFBZWEZMRzBDdkR3TWZPbjVtX3o5N05mVjA5WldycTVGZDNWOGtGV2c?oc=5)
 
 ---
 
@@ -69,6 +117,14 @@ last_modified_at: 2026-12-22
 2026-12-20
 
 出典: [ナショナルジオグラフィック日本版](https://news.google.com/rss/articles/CBMicEFVX3lxTE54ZTRZMk5fWkg4c21hMUtQYmx0c0FlSDdJUmhRS1Y0cUw4V1daMXZPd2V4T25EczNrMnEwN0R3RjNhb3oydzJ6RXJxM2FwTGQzVEM2bElLYk5XLTRfU3I2NmRjVDVhTEItNGVDZ1kxV0s?oc=5)
+
+---
+
+### [ブレクスピプラゾールフマル酸塩水和物2mg/日、アルツハイマー型認知症の興奮でほぼ最大効果を予測](https://news.google.com/rss/articles/CBMiggFBVV95cUxNekxWalRUeVc0cmR5WWU3ajJVWmdZQ0JSYWlxT2Q5YWlpbjhBVldFbVR3UXNiMTBKTGRFSUVMbmFrVUxoRWF5RmlxVlFocDJmR2VnYmdETDdjajNvZExJTUx1OHdGU2lJUEViX3FOdEZaclR4cEJpRmxzaVU1Yl9ScHd3?oc=5)
+
+2026-12-19
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiggFBVV95cUxNekxWalRUeVc0cmR5WWU3ajJVWmdZQ0JSYWlxT2Q5YWlpbjhBVldFbVR3UXNiMTBKTGRFSUVMbmFrVUxoRWF5RmlxVlFocDJmR2VnYmdETDdjajNvZExJTUx1OHdGU2lJUEViX3FOdEZaclR4cEJpRmxzaVU1Yl9ScHd3?oc=5)
 
 ---
 
@@ -125,6 +181,22 @@ last_modified_at: 2026-12-22
 2026-12-17
 
 出典: [Book Bang －ブックバン](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9BNl9hbl9ocXFfOWF3M1hMMlZJekRmMEtySFI2a2tiM0hQcWlzMGdvVTBMWDRIVF9EQldJbi01TGlKX2FFLVJGWWJ4M1NOb0t5YjRhZ3I1T2E?oc=5)
+
+---
+
+### [「若年性アルツハイマー」は“65歳未満”で発症する？初期症状と日常生活の変化 (2026年12月17日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFAySHpnbGZsTzA1ZkV0T0wycXJYZzBaeUJzWU1aTXFzeThIRkRiX3ZKQUtFUFlVNElCTmJ4aGZuWXBqaFlLY1Fxd1dSRlBOSGhaZ1pvTVhEZGRRaXRCVlE?oc=5)
+
+2026-12-17
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFAySHpnbGZsTzA1ZkV0T0wycXJYZzBaeUJzWU1aTXFzeThIRkRiX3ZKQUtFUFlVNElCTmJ4aGZuWXBqaFlLY1Fxd1dSRlBOSGhaZ1pvTVhEZGRRaXRCVlE?oc=5)
+
+---
+
+### [［日本イーライリリー］アルツハイマー病は発症前から脳に変化あり。専門医が語る「脳の健康」 のヒント](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zdmY3Wk03cG1RWXY3cUV4N1E3MmRjQkNOQXJvdWhIR012Q1Q3RjEzR1NRbm1OVFRhbFBqamg5X0NuSHZUdEhsVnhrZi1iWlIxZVE?oc=5)
+
+2026-12-16
+
+出典: [家庭画報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zdmY3Wk03cG1RWXY3cUV4N1E3MmRjQkNOQXJvdWhIR012Q1Q3RjEzR1NRbm1OVFRhbFBqamg5X0NuSHZUdEhsVnhrZi1iWlIxZVE?oc=5)
 
 ---
 
@@ -357,78 +429,6 @@ last_modified_at: 2026-12-22
 2026-12-06
 
 出典: [日刊工業新聞](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1lc0UtYTItdFM5TWN5NGE0MjFSMVU5dXJGZXdGbEpMZmFydEpxNGZPdGdVX3hPc3ByQkRXTzI4RnJOOFY1SU9lRkpmQUhCYUVzTGd4bnV5RUk?oc=5)
-
----
-
-### [【医療新世紀】年寄り扱いで認知症・介護リスク増加 エイジズムのない社会をと研究者 | | プライムニュース](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlblp6UlV6NnJxdEcwakplcVJXQUhxcGVDV2ZkRHM1MzE4WWluTDNwS2NEblZCMUluV29LYnV1UE9pWm9uTkVLQVdScXRYS2ZzeTgyNnRn?oc=5)
-
-2026-12-06
-
-出典: [佐賀新聞](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlblp6UlV6NnJxdEcwakplcVJXQUhxcGVDV2ZkRHM1MzE4WWluTDNwS2NEblZCMUluV29LYnV1UE9pWm9uTkVLQVdScXRYS2ZzeTgyNnRn?oc=5)
-
----
-
-### [平塚市 福祉、介護、認知症施策一体的に 素案策定し意見募集](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZbTQwaUUwZ2xpWFJNOUN6aVpkaDlHQkVzTS1MN1dMRVVSYnVnVFhZZHdPR0cwelRxaWVlb0MwSW1GcFlJYTB1ZXBSczlDNXo5NTdIX0RMbHR4elVDbXBJU0pkeFk?oc=5)
-
-2026-12-06
-
-出典: [タウンニュース](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZbTQwaUUwZ2xpWFJNOUN6aVpkaDlHQkVzTS1MN1dMRVVSYnVnVFhZZHdPR0cwelRxaWVlb0MwSW1GcFlJYTB1ZXBSczlDNXo5NTdIX0RMbHR4elVDbXBJU0pkeFk?oc=5)
-
----
-
-### [同じ思いの人減らしたい 認知症行方不明者 家族らが新組織発足](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4UXBmSENsSUg0QWMwSmpoc0VPWEhIbVhvbXU0LWhDYnppUTR0N000Y3YwZnFFdWJ6UHMtR3NDcDdLS1VMRXNCdHIwQWc1VzBKTVJlcEMwN3RzaHh0bWJR?oc=5)
-
-2026-12-06
-
-出典: [NHKニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4UXBmSENsSUg0QWMwSmpoc0VPWEhIbVhvbXU0LWhDYnppUTR0N000Y3YwZnFFdWJ6UHMtR3NDcDdLS1VMRXNCdHIwQWc1VzBKTVJlcEMwN3RzaHh0bWJR?oc=5)
-
----
-
-### [倒れた認知症の父を約94時間放置…息子に懲役2年6カ月＝韓国（KOREA WAVE）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9uYWxFQUtGMURFdENZemJlY2dScFdVN2ZDc0lHS3BqLVFLX09mLW5iVHdvcGhHQkt3OXIxd0NYdmdtdWppMWpReENGMU9fWE1fQm9EdXU5dFAtVHdDQk9nYTl6WG1YUzdyejNGWTA0TmMtb2NhMXFqbU9XRDBxSE0?oc=5)
-
-2026-12-06
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9uYWxFQUtGMURFdENZemJlY2dScFdVN2ZDc0lHS3BqLVFLX09mLW5iVHdvcGhHQkt3OXIxd0NYdmdtdWppMWpReENGMU9fWE1fQm9EdXU5dFAtVHdDQk9nYTl6WG1YUzdyejNGWTA0TmMtb2NhMXFqbU9XRDBxSE0?oc=5)
-
----
-
-### [認知症の人が安心して外出できる社会を考えるフォーラム＝6日午後、東京都港区 - 認知症行方不明ゼロへ全国組織 家族らが連絡会設立 - 写真・画像(1/1)](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ySG9VelE1cHc1YUVQblh3dEx5QThIbjVPUmJrZU5XaGZkcVFFTzczV0hxNjZaUHozWU9CdGdXSjVITVlQOWU0MTFfcmpoN0dlSWZWUzIxMA?oc=5)
-
-2026-12-06
-
-出典: [西日本新聞me](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ySG9VelE1cHc1YUVQblh3dEx5QThIbjVPUmJrZU5XaGZkcVFFTzczV0hxNjZaUHozWU9CdGdXSjVITVlQOWU0MTFfcmpoN0dlSWZWUzIxMA?oc=5)
-
----
-
-### [「認知症は『突然』じゃない。](https://news.google.com/rss/articles/CBMiX0FVX3lxTE52cUZrRW1NdERMRFEzT0ppdGFXa0xkekR1SC1fXzBoTE1iM0ZEWWRKUnJTcFhBNW5DWFU4WDRLRUFSakNKajRuRXhpNEZvRVJMcjBuMTVaUGc2TkRTcGxj?oc=5)
-
-2026-12-06
-
-出典: [選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTE52cUZrRW1NdERMRFEzT0ppdGFXa0xkekR1SC1fXzBoTE1iM0ZEWWRKUnJTcFhBNW5DWFU4WDRLRUFSakNKajRuRXhpNEZvRVJMcjBuMTVaUGc2TkRTcGxj?oc=5)
-
----
-
-### [認知症行方不明ゼロへ全国組織 家族らが連絡会設立](https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xaHdBQ0VlMWxQS0puYVNCeDRLcmprZFpsYW5rMUZnb2tVeXpIVXZTSWl5d09uZ0g4Q3N2bUVLQTc1NE9UWjRVdUJqRHprRDZJNTNtWE13?oc=5)
-
-2026-12-06
-
-出典: [西日本新聞me](https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xaHdBQ0VlMWxQS0puYVNCeDRLcmprZFpsYW5rMUZnb2tVeXpIVXZTSWl5d09uZ0g4Q3N2bUVLQTc1NE9UWjRVdUJqRHprRDZJNTNtWE13?oc=5)
-
----
-
-### [「喉から手が出るほど使いたかった」52歳女芸人が明かす、認知症の母の介護で制度を利用できなかったワケ(女子SPA！)](https://news.yahoo.co.jp/articles/b94230e6bb253d1367e458605c5af71e0ba0ae55?source=rss)
-
-2026-12-04
-
-出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/b94230e6bb253d1367e458605c5af71e0ba0ae55?source=rss)
-
----
-
-### [受診したほうがいい物忘れ、加齢による物忘れ…その違いは？【治療方針が一変した若年性認知症】#4](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWNVZrdVBVakVIcF9BSC1hTUZESUlWTFJCaURNM3QzakZ1RHFMTEMwbVFBRFNiekdlSmVyclRWNlRSb3c2NWVXcVBFLVJ4aTNMSS1lUjFEOVhOSjhqZmItNnBkMjA?oc=5)
-
-2026-12-04
-
-出典: [Infoseek](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWNVZrdVBVakVIcF9BSC1hTUZESUlWTFJCaURNM3QzakZ1RHFMTEMwbVFBRFNiekdlSmVyclRWNlRSb3c2NWVXcVBFLVJ4aTNMSS1lUjFEOVhOSjhqZmItNnBkMjA?oc=5)
 
 ---
 

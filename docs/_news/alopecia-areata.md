@@ -3,9 +3,9 @@ layout: default
 title: "円形脱毛症 (alopecia areata) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "円形脱毛症 (alopecia areata) に関する健康ニュース。ニュース 20 件、関連医薬品 2 件。"
+description: "円形脱毛症 (alopecia areata) に関する健康ニュース。ニュース 22 件、関連医薬品 2 件。"
 permalink: /news/alopecia-areata/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # 円形脱毛症 (alopecia areata) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="円形脱毛症 (alopecia areata) に関するニュースは？">
-<strong>円形脱毛症 (alopecia areata)</strong> には現在 <strong>20 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>円形脱毛症 (alopecia areata)</strong> には現在 <strong>22 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 関連ニュース（20 件）
+## 関連ニュース（22 件）
+
+### [Nektar、円形脱毛症を対象とするRezpegaldesleukinの第3相試験を開始](https://news.google.com/rss/articles/CBMimgFBVV95cUxOUDlEUGxQRUI0TkdEdWhucU52Y25lNVVscG9wMGdNdjZJeHdWQlBkNXFNWUk2S1prdGRJbll1R0NlMlFpZGN0WG1uaE1Fa2dNOWY2WWE0Q01rS0R2TzFWSjNtempYYnlQUzBLR3NoZjdGdUE1MmJoTGZZd1o3VXUzTHdERDVuZVVDdlFiU3V4bk55dFBuUHJCZGdB?oc=5)
+
+2026-12-22
+
+出典: [Securities.io](https://news.google.com/rss/articles/CBMimgFBVV95cUxOUDlEUGxQRUI0TkdEdWhucU52Y25lNVVscG9wMGdNdjZJeHdWQlBkNXFNWUk2S1prdGRJbll1R0NlMlFpZGN0WG1uaE1Fa2dNOWY2WWE0Q01rS0R2TzFWSjNtempYYnlQUzBLR3NoZjdGdUE1MmJoTGZZd1o3VXUzTHdERDVuZVVDdlFiU3V4bk55dFBuUHJCZGdB?oc=5)
+
+---
+
+### [ネクター、重症円形脱毛症対象のレズペガルデスロイキン第3相試験を開始 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTE9LbUdlT1gtdUdfV0pGemYxbjlYZlRHaE5XY2dUT3ZCUjdJNHF3TG1rcm5pd0RjUjVMRUN2elNWSHR0TGhnR05ZT1c2TXVNQmhjXzlKUjk4TXh0dnQySWFtRUllbF9UcGE1ODNrQWFuS3o?oc=5)
+
+2026-12-22
+
+出典: [Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTE9LbUdlT1gtdUdfV0pGemYxbjlYZlRHaE5XY2dUT3ZCUjdJNHF3TG1rcm5pd0RjUjVMRUN2elNWSHR0TGhnR05ZT1c2TXVNQmhjXzlKUjk4TXh0dnQySWFtRUllbF9UcGE1ODNrQWFuS3o?oc=5)
+
+---
 
 ### [ドロンズ石本、過酷な大陸縦断旅を達成も…“猿岩石の二番煎じ”に苦悩「本当に大っ嫌いでした」 円形脱毛症も告白](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9IQm02UzNaYWcwSUtJWlhjU0RHS3h2MFFOejc4UDA0ODZEMnN4WG9QRXV0MDJjSGZsbzNRZm9RSlI5UHlkT25UZ1RZRVlYZEFkc1E?oc=5)
 

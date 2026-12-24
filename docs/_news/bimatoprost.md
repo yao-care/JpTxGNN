@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Bimatoprost に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/bimatoprost/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Bimatoprost 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Bimatoprost に関するニュースは？">
-<strong>Bimatoprost</strong> には現在 <strong>34 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Bimatoprost</strong> には現在 <strong>33 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/bimatoprost/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（34 件）
+## 関連ニュース（33 件）
 
 ### [［一条ゆかりさん］緑内障（１）目を酷使 初診で切開術](https://news.google.com/rss/articles/CBMibkFVX3lxTE1HOF9jblk2djFXM0ZGb0N6SmtMbXhxSVVuSEJMdTNWUWtfUHR6RDNYNF8tWUY5TnpTRjJTeFVBUllwUThjNVY2QmdKLW9wTnNBdGdEcjhlWGZCRWtjNVI1M2VRR1NuYkJFNTBlYlpB?oc=5)
 
@@ -94,6 +94,16 @@ last_modified_at: 2026-12-22
 
 ---
 
+### [わずか数か月で髪も眉毛もまつ毛も失った…26歳で全身性脱毛症を発症した女性 恋愛も結婚も諦めていた彼女が35歳で気づいた本心 - Hint-Pot | ヒントポット](https://news.google.com/rss/articles/CBMiS0FVX3lxTE80cWFaeWUxR083UURHdjVlZlgtQjVfRzRhOUY0dl9kUkdxZUNEeF9oRGxIZmFLSmNmRFI2Q0IxVHZ5emhjbkdqcDBZRQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">脱毛症</span>
+
+<span class="news-basis">対応：「脱毛症」→ 予測適応症「脱毛症 (alopecia)」（L5）</span>
+
+出典: [Hint-Pot | ヒントポット](https://news.google.com/rss/articles/CBMiS0FVX3lxTE80cWFaeWUxR083UURHdjVlZlgtQjVfRzRhOUY0dl9kUkdxZUNEeF9oRGxIZmFLSmNmRFI2Q0IxVHZ5emhjbkdqcDBZRQ?oc=5)
+
+---
+
 ### [26歳で全身性脱毛症を発症 眉毛もまつ毛も失い、写真に写ることを避けていた女性 39歳で妊娠、人生観を変えた我が子の存在](https://news.google.com/rss/articles/CBMijgFBVV95cUxNSlhRYy10akdJc2p6SVBJN0RtMnlVdEQwcFVBMExzRkMzS3dJekp6U19uNmlzYmVoRk9PamlDcVQ4Z2xJUUQ3bVFDLVJqVmVSdzBNVDhSRzZFSElyZFRQZTgzVHRrMkZ0cGY3Z19sV2lKYll1WTZTQTA2bFRvbks2eEJfQzVmZEpqeTZ1WXdR?oc=5)
 
 2026-12-19 <span class="news-indication-tag">脱毛症</span>
@@ -130,7 +140,7 @@ last_modified_at: 2026-12-22
 
 <span class="news-basis">対応：「脱毛症」→ 予測適応症「脱毛症 (alopecia)」（L5）</span>
 
-出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9sdFUzRHkyQmVLZWhacDdDZFpqdXlSNWRscWpsbkN3dFVzTHlqTVFIZ0xqYzdHeXdreGhMWEJPTURkZDJoX2tqOFBYQ0g5SGdSaFBoQkplZ05BTmtHaFBiR280UjZPam96RWZSVEFB?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPdjJCeThmRUpkQXJFSG5pZ0xnWlVyNjVaXzAzd2JOOFlIaUZuUlpuakNOaHpfUUNQOEdJRXByX3hRdDFMdFlfT3hrbmlKZTdQN2htd3RMV056RUVheFdzQTdZWjMxVGkxZUtFbVU4ZnRHOEtqbzljdTRiTjJlaU5GeGtlLVdfT0JfVE01TE93?oc=5)
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9sdFUzRHkyQmVLZWhacDdDZFpqdXlSNWRscWpsbkN3dFVzTHlqTVFIZ0xqYzdHeXdreGhMWEJPTURkZDJoX2tqOFBYQ0g5SGdSaFBoQkplZ05BTmtHaFBiR280UjZPam96RWZSVEFB?oc=5)
 
 ---
 
@@ -361,26 +371,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「緑内障」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1zeTUwZ0wyQThSNEI1WGFoR243TjdoZ1J4OVhRVzliTTZZbUprOHpVcThsREdvLXZTZHpkYTNtbVh4NUtFWklSblJNUnlVYWpiX3owbUFmTGZmUDg3OHFILTN4ZmdCcUdpTktRT3pnTzd0dWRzMEhJd3UyLUF3WlE?oc=5)
-
----
-
-### [視神経細胞をシート化 東北大ｉＰＳ活用 緑内障新治療へ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tam5VNWJwUVprSldhRGNNUHpLb0pWbjFQcnF5WHItUjBBRXFFR2V6UEtQZ2I2dHA5amFKWnd4Q0NxQy1IVk5oZGwxVWMyT0k?oc=5)
-
-2026-11-24 <span class="news-indication-tag">緑内障</span>
-
-<span class="news-basis">対応：「緑内障」→ 既存の適応症</span>
-
-出典: [福島民報デジタル](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tam5VNWJwUVprSldhRGNNUHpLb0pWbjFQcnF5WHItUjBBRXFFR2V6UEtQZ2I2dHA5amFKWnd4Q0NxQy1IVk5oZGwxVWMyT0k?oc=5)
-
----
-
-### [【ヤフコメで話題】「iPS細胞による視神経再生研究に期待」「緑内障患者にとって希望の光」 - 新技術開発に寄せられる切実な声](https://news.google.com/rss/articles/CBMif0FVX3lxTE1zdVpJRjF4UVJKdXF3UTg2aE5wNnNXN1IyM1c2Tk9jUHU4NzBrakZvMmtobV9Za2hYUy1PaGZuRzRTV1dsanl3dElRSnJVb2JLQU81WkZfR0FOem83SXRRYUlmVlhFdllXU0NBTUlPNmFRM0o3UW0xMHhQSUxNLTQ?oc=5)
-
-2026-11-24 <span class="news-indication-tag">緑内障</span>
-
-<span class="news-basis">対応：「緑内障」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1zdVpJRjF4UVJKdXF3UTg2aE5wNnNXN1IyM1c2Tk9jUHU4NzBrakZvMmtobV9Za2hYUy1PaGZuRzRTV1dsanl3dElRSnJVb2JLQU81WkZfR0FOem83SXRRYUlmVlhFdllXU0NBTUlPNmFRM0o3UW0xMHhQSUxNLTQ?oc=5)
 
 ---
 

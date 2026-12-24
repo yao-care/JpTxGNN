@@ -3,9 +3,9 @@ layout: default
 title: "食道炎 (esophagitis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "食道炎 (esophagitis) に関する健康ニュース。ニュース 9 件、関連医薬品 6 件。"
+description: "食道炎 (esophagitis) に関する健康ニュース。ニュース 8 件、関連医薬品 6 件。"
 permalink: /news/esophagitis/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-23
 ---
 
 # 食道炎 (esophagitis) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="食道炎 (esophagitis) に関するニュースは？">
-<strong>食道炎 (esophagitis)</strong> には現在 <strong>9 件</strong>の関連ニュースと 6 件の関連医薬品があります。
+<strong>食道炎 (esophagitis)</strong> には現在 <strong>8 件</strong>の関連ニュースと 6 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## 関連ニュース（9 件）
+## 関連ニュース（8 件）
 
 ### [猫のカプセル薬による食道炎を防ぐための服用後の重要動作](https://news.google.com/rss/articles/CBMickFVX3lxTE9xcndiR2tJcWpMSDZvTzVUbDhWbVNEYWsxdHVlemU4cmtkOHdqekxfbDhQSExNZE11eGxNMFpqVzhROFp0N2lyN1JTTUUyMGE1OUs2VXk3SHl3VXo1bkN6N3M2RzZMc1dtd0R2SFdEbmdfUQ?oc=5)
 
@@ -105,14 +105,6 @@ last_modified_at: 2026-12-16
 2026-11-27
 
 出典: [FNNプライムオンライン](https://news.google.com/rss/articles/CBMiTkFVX3lxTE16UnhocURCT2tyWDZISGlabWlJX1cwVmFCeFdQTXJwekN3cW9ocnVpTzFuU25RM1hNalNHeFFITm95bXU5ZVphSlFsV1lCQQ?oc=5)
-
----
-
-### [がんにつながるリスクも 男性は女性の4倍以上「逆流性食道炎」 年末の食べすぎ・飲み過ぎに注意 胃の痛みや胸やけが継続する時は医療機関へ（福井テレビ）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9vcmpaOFBDOFJGb1FBdFN4NEJpeFNRTUhLNW8ySGhUSG5nOHVWNTdmSkMyODNsOXU2d3JCSXk4Y3VnS1BNNmhSUDl3dmR1TUFJM3Rrdk85ejNBdkZYLVVwbTdJTDZtcWtLTXFhUDg2LUdpdWxUdXhOdTNHb2M0ajg?oc=5)
-
-2026-11-23
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9vcmpaOFBDOFJGb1FBdFN4NEJpeFNRTUhLNW8ySGhUSG5nOHVWNTdmSkMyODNsOXU2d3JCSXk4Y3VnS1BNNmhSUDl3dmR1TUFJM3Rrdk85ejNBdkZYLVVwbTdJTDZtcWtLTXFhUDg2LUdpdWxUdXhOdTNHb2M0ajg?oc=5)
 
 ---
 

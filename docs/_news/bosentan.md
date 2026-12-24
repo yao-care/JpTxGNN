@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Bosentan に関する健康ニュース。予測適応症 8 件。"
 permalink: /news/bosentan/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Bosentan 関連ニュース
@@ -41,6 +41,96 @@ last_modified_at: 2026-12-22
 </div>
 
 ## 関連ニュース（50 件）
+
+### [承認取り消し発表の「タブネオス」 日本リウマチ学会の理事長「日本人で比較的多いなという副作用は少なくない」](https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yd2dYWkw5SmduUFdWY0ZpeTdqMWtVNWYxbUFnRHZNVnlDd0V4S3Ntd19pellDSl9TQXlUTGJBb0xORDJPdG81VXBUZw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">リウマチ</span>
+
+<span class="news-basis">対応：「リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L4）</span>
+
+出典: [TVer](https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yd2dYWkw5SmduUFdWY0ZpeTdqMWtVNWYxbUFnRHZNVnlDd0V4S3Ntd19pellDSl9TQXlUTGJBb0xORDJPdG81VXBUZw?oc=5) · [日テレNEWS NNN](https://news.google.com/rss/articles/CBMifEFVX3lxTFBJWXJaWlJVRmliMmQtMEZmVzE0dmZpTm5Yb3hUa1FvbDZrRzlpcXdBNm1zbjJGUXZ3MmhDYkJVQU9UVnVLQ09WZ2NHRGVhRVpJeVZhQk5HRlY4WkZlTUx1cC1fNUVjdmNkb256NnhWUEROWjdFVzQ0YnhUVlM?oc=5)
+
+---
+
+### [冷暖房の我慢をやめたら､翌朝､休めた実感が戻った…疲れが抜けない毎日を変えた3人の習慣 - PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RSEJhZ2xWektnRFBJOENwQ0E4aWxCRTdkNkljLXRGUU9BdW1WYV93bEJjODRTR2xyc1RrUXQxc3gxTW5ZN20tbmNhNFFWdmM?oc=5)
+
+2026-12-23 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">心筋梗塞</span>
+
+<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
+
+出典: [PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RSEJhZ2xWektnRFBJOENwQ0E4aWxCRTdkNkljLXRGUU9BdW1WYV93bEJjODRTR2xyc1RrUXQxc3gxTW5ZN20tbmNhNFFWdmM?oc=5)
+
+---
+
+### [画像8 / 279＞父が倒れた原因は、薬？リウマチの薬と風邪薬しか飲んでいなかったけれど、詳しく調べることに／父が全裸で倒れてた。](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">リウマチ</span>
+
+<span class="news-basis">対応：「リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L4）</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
+
+---
+
+### [自己免疫疾患・リウマチ・膠原病とは？ 北とかちみんなのクリニック 清水裕香副院長～ドクターリレー（８３）](https://news.google.com/rss/articles/CBMic0FVX3lxTE5GQUNSQlFQTzBpbUhmMEJ4ek15WDRmNkw5dkdLLWZfajhHZUZyUDMySVJCdTI4SXZGY2Z6elBhQUc2SkNua3IzcDVENDJEVEFmdHpkY1p4M3dsRHcyRDBOTzQtMFA4SnY4R0dBd0VQdXdSRms?oc=5)
+
+2026-12-23 <span class="news-indication-tag">リウマチ</span>
+
+<span class="news-basis">対応：「リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L4）</span>
+
+出典: [十勝毎日新聞](https://news.google.com/rss/articles/CBMic0FVX3lxTE5GQUNSQlFQTzBpbUhmMEJ4ek15WDRmNkw5dkdLLWZfajhHZUZyUDMySVJCdTI4SXZGY2Z6elBhQUc2SkNua3IzcDVENDJEVEFmdHpkY1p4M3dsRHcyRDBOTzQtMFA4SnY4R0dBd0VQdXdSRms?oc=5)
+
+---
+
+### [抗リウマチ薬の過剰投与で７０歳代女性死亡、賠償金などで調停成立…下関総合病院「再発防止策を徹底」](https://news.google.com/rss/articles/CBMif0FVX3lxTE5wZDVVV19qQ0tZbmFORkRYY2ctMnE4Vm9iblJ0YnNSSkVwOWxxbl9vWUNZVDdMZldvclQ3bVdlbEQtdURfcWVELTA5WHNPUW1zQTRKQ1dJakdraW16M2p2OHRhUC1pbTFzZTRUQnZtVlNEcnRVQVVPNFRwTGdPYkk?oc=5)
+
+2026-12-23 <span class="news-indication-tag">リウマチ</span>
+
+<span class="news-basis">対応：「リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L4）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5wZDVVV19qQ0tZbmFORkRYY2ctMnE4Vm9iblJ0YnNSSkVwOWxxbl9vWUNZVDdMZldvclQ3bVdlbEQtdURfcWVELTA5WHNPUW1zQTRKQ1dJakdraW16M2p2OHRhUC1pbTFzZTRUQnZtVlNEcnRVQVVPNFRwTGdPYkk?oc=5)
+
+---
+
+### [済生会下関総合病院が謝罪 抗リウマチ剤過剰投与で入院患者死亡 - Dosya Haber](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vQ0c3WHZGa1VCM3FtVjJWcWNHSDQyWE8xb1JfN1hWTzhUTXFpMmxlMy1TZ2xrTzVoWHl2TS1yWTA0WjJDTldOUzBQM0tHQlZZZjY3V0tySl9PZFlzRXBnSE0ybFU?oc=5)
+
+2026-12-22 <span class="news-indication-tag">リウマチ</span>
+
+<span class="news-basis">対応：「リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L4）</span>
+
+出典: [Dosya Haber](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vQ0c3WHZGa1VCM3FtVjJWcWNHSDQyWE8xb1JfN1hWTzhUTXFpMmxlMy1TZ2xrTzVoWHl2TS1yWTA0WjJDTldOUzBQM0tHQlZZZjY3V0tySl9PZFlzRXBnSE0ybFU?oc=5)
+
+---
+
+### [「関節リウマチ」を発症すると手指や足にどんな「変形」が見られることがある？【医師監修】](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yUUt1SElQSk5UaUVXLWVlZm9iaG5aQng4OGFmVnI0OUdXQWd2WG44TFVDYjV2ODVaVnRKUXBWQUV0MDIyYVJydVFoUFpaZ3dWbXJYZU1EQkpkaEJRQVFN?oc=5)
+
+2026-12-22 <span class="news-indication-tag">関節リウマチ</span>
+
+<span class="news-basis">対応：「関節リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L4）</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yUUt1SElQSk5UaUVXLWVlZm9iaG5aQng4OGFmVnI0OUdXQWd2WG44TFVDYjV2ODVaVnRKUXBWQUV0MDIyYVJydVFoUFpaZ3dWbXJYZU1EQkpkaEJRQVFN?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTFBjUjhlRzJHbllSb1BCLUxxN3ozS0dLTndjeVZ2QWJBZ1QtMDRYcF9QR3g2anRud2ViZlJSM09jYUw1NWhFcVhSNXpPTHBQeER4RXltX2xhWUtrQWlvYzVxN2FVWS05MVpObFRrNk95dVdUZ1hlVXR5VjFaZFY?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE10UE1tdjF6Z3lBa21KOWhvYVpWTlU1S18tU2gybFExUTBBalRaTm5EWFpveXFSMHVaMVhVNUlQUlZDUFIxYVBTOTd4UmVPdlVaMFVzbU80eldqc0FoeXZWRDNudm1YTmtsQjFwUjVveHZ0UndOczhUb3huWFo?oc=5)
+
+---
+
+### [脳卒中や心筋梗塞の発症リスクを高める「早朝高血圧」【気候変動がもたらす寒暖差と気象病】#1](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fWVJrM0k4bmpuVzBJMzZJeEk0ZjhqTDR2TXlRTmZ1ZmZtYlpFMGc2dll5TERlN1Zrb0lvOUMzdmdreHQ5YzBIcjFuRVNJS29yNnJ1MGk0XzJGeTZLY19PR29fVk8?oc=5)
+
+2026-12-22 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">心筋梗塞</span>
+
+<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fWVJrM0k4bmpuVzBJMzZJeEk0ZjhqTDR2TXlRTmZ1ZmZtYlpFMGc2dll5TERlN1Zrb0lvOUMzdmdreHQ5YzBIcjFuRVNJS29yNnJ1MGk0XzJGeTZLY19PR29fVk8?oc=5)
+
+---
+
+### [【TV朝鮮】故チョン・ジュヨン会長も患った関節炎](https://news.google.com/rss/articles/CBMihwFBVV95cUxOVy1Wa0YwWFZBZVRXTVZ4Y3RadHcydm1lbzZLTGlrWE13WnVFd3NwVDFuVF9CbXp4NFZEZ2tLYTY3OHl6RnAxeU9aYnF2eGFkWlRuNjFwYmlQc2k5dFFWdlFhcGRXclp5ZnA1RDJPNGlxMVBRdm9oT3dueWZJbDNqTzE1NTRmQWs?oc=5)
+
+2026-12-21 <span class="news-indication-tag">関節炎</span>
+
+<span class="news-basis">対応：「関節炎」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L4）</span>
+
+出典: [조선일보](https://news.google.com/rss/articles/CBMihwFBVV95cUxOVy1Wa0YwWFZBZVRXTVZ4Y3RadHcydm1lbzZLTGlrWE13WnVFd3NwVDFuVF9CbXp4NFZEZ2tLYTY3OHl6RnAxeU9aYnF2eGFkWlRuNjFwYmlQc2k5dFFWdlFhcGRXclp5ZnA1RDJPNGlxMVBRdm9oT3dueWZJbDNqTzE1NTRmQWs?oc=5)
+
+---
 
 ### [バイアグラの成分、難病「肺高血圧症」の治療薬に 浜松医科大・渡辺裕司学長が語る研究の視点【Web限定】](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBLZWRCbUlYMXlvWXo0Z2N2OXY5U2FzN1NMSG1IT0lpdm5PZWVfZlE1ZVpoZ052ZW5VLWYyMzd5QVB6LUVvQzhoVkx0bUwydw?oc=5)
 
@@ -332,16 +422,6 @@ last_modified_at: 2026-12-22
 
 ---
 
-### [画像8 / 279＞父が倒れた原因は、薬？リウマチの薬と風邪薬しか飲んでいなかったけれど、詳しく調べることに／父が全裸で倒れてた。](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
-
-2026-12-11 <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">リウマチ</span>
-
-<span class="news-basis">対応：「リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L4）</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
-
----
-
 ### [志茂田景樹「いいとも」活躍から一変…要介護5＆リウマチで〝手指変形〟86歳の現在に「体だけ縮んだみたい」「オシャレは健在」の声 - 西スポWEB OTTO!](https://news.google.com/rss/articles/CBMiX0FVX3lxTE54ZHBGMF9mclJGdFZ5VjYyaF9qM1pwZ1pSZTdQQjJlOElvWnFlRzZ6OFowQnhBelpjMXpoWWlpMEkxQTVhNTBYVy1TSUhEQlBIRUVrMTdBYXU2YWJvWTBR?oc=5)
 
 2026-12-11 <span class="news-indication-tag">リウマチ</span>
@@ -459,86 +539,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「肺動脈性肺高血圧症」→ 既存の適応症</span>
 
 出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBodTZ0U253aHh1X2FORGs4V3VVOXQ3Q0ZOUC1CZHRWa0dkNS1TV1ZRX3B0WFNkcmM0X09ZeS1LdEJYcWlkYjZ6RTRYZVQwbW1DY0VyaFFiR0JuSElzZVdF?oc=5)
-
----
-
-### [健康診断中に、その十代の少年は予期せず高血圧と肺水腫を発症し、人工呼吸器による治療が必要となった。](https://news.google.com/rss/articles/CBMipgFBVV95cUxPbTJIbGQzNVR0Z3pScThtblFRWjhHNm9ETEtHQVB1cXZXYXpJaHB1SnNpam51M256UUxSSWNuaF81X0lBS1lfZjA2RlJVTjZlT19wQnF3YmV1WXZmV1o5TUc2N0lod2dua2NpbzFvaF9fS3A4NTg0RC1zajZnVnZWcS1CdXpodm9TR1F6dHFUTFl0ZGVfTDZsZWEwOV92NzUtLVIwOUV3?oc=5)
-
-2026-12-09 <span class="news-indication-tag">高血圧</span>
-
-<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxPbTJIbGQzNVR0Z3pScThtblFRWjhHNm9ETEtHQVB1cXZXYXpJaHB1SnNpam51M256UUxSSWNuaF81X0lBS1lfZjA2RlJVTjZlT19wQnF3YmV1WXZmV1o5TUc2N0lod2dua2NpbzFvaF9fS3A4NTg0RC1zajZnVnZWcS1CdXpodm9TR1F6dHFUTFl0ZGVfTDZsZWEwOV92NzUtLVIwOUV3?oc=5)
-
----
-
-### [遠隔医療のMaven Clinic、不妊支援AIを拡充し妊娠中の高血圧管理を強化 - AT PARTNERS](https://news.google.com/rss/articles/CBMicEFVX3lxTE4tTE9KRUt1X1FqYlpFQWpFU2R0bFBrdGN0TkZ2Nk53X1o0VmdLRkMyeWVoYlBCSXo5UERXZnNOMXVKNWhES3RwVXJ3cC1DQVdOWTZGeE9UaUlIMl9ZVVltMHlVeG5DZVRVMktDVDdLanI?oc=5)
-
-2026-12-09 <span class="news-indication-tag">高血圧</span>
-
-<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
-
-出典: [AT PARTNERS](https://news.google.com/rss/articles/CBMicEFVX3lxTE4tTE9KRUt1X1FqYlpFQWpFU2R0bFBrdGN0TkZ2Nk53X1o0VmdLRkMyeWVoYlBCSXo5UERXZnNOMXVKNWhES3RwVXJ3cC1DQVdOWTZGeE9UaUlIMl9ZVVltMHlVeG5DZVRVMktDVDdLanI?oc=5)
-
----
-
-### [【生牡蠣99円・海鮮痛風鍋・土日祝昼飲み可】牡蠣の上にも3年 新潟駅前店(居酒屋)の写真](https://news.google.com/rss/articles/CBMiZkFVX3lxTE50RWZlMzZUSXlOa095ZWoyQjBQVEFVWXdzNm5uWG1LNFpHeHpFSzlSYjhWNnUtWVdPNUYtcWVQWXpNWnhSWEZQbnc1dDFhR0dqQWxDS19DMDlfMjlnc09fdlFGY2lIdw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">痛風</span>
-
-<span class="news-basis">対応：「痛風」→ 予測適応症「痛風 (gout)」（L5）</span>
-
-出典: [ホットペッパーグルメ](https://news.google.com/rss/articles/CBMiZkFVX3lxTE50RWZlMzZUSXlOa095ZWoyQjBQVEFVWXdzNm5uWG1LNFpHeHpFSzlSYjhWNnUtWVdPNUYtcWVQWXpNWnhSWEZQbnc1dDFhR0dqQWxDS19DMDlfMjlnc09fdlFGY2lIdw?oc=5)
-
----
-
-### [間質性肺炎に伴う肺高血圧症、「超エキスパートに任せる時代は終わった」](https://news.google.com/rss/articles/CBMif0FVX3lxTE95bjZsZndxS0RIemhvLWF0QVBmRm9FLXRiUHluSHRTWnJhUWd6elZKYjZFdnNWczRWUUU3UDctRlhzeC1CSWVpazZKMzBQUEp5X0NJZEhYc2xxYm9zUDh1QWcwcWxZZmUwNWVRczBZdWtaVGRKZmhzV2JXVkpkRUk?oc=5)
-
-2026-12-08 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">肺高血圧症</span>
-
-<span class="news-basis">対応：「肺高血圧症」→ 既存の適応症</span>
-
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMif0FVX3lxTE95bjZsZndxS0RIemhvLWF0QVBmRm9FLXRiUHluSHRTWnJhUWd6elZKYjZFdnNWczRWUUU3UDctRlhzeC1CSWVpazZKMzBQUEp5X0NJZEhYc2xxYm9zUDh1QWcwcWxZZmUwNWVRczBZdWtaVGRKZmhzV2JXVkpkRUk?oc=5)
-
----
-
-### [モンテ・ローザ・セラピューティクス、痛風試験の進展でH.C. ウェインライトが支持 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMidEFVX3lxTE05MURmcFUwSUNYZk1uR2RJOXpZM2FRX1YzbUZLQ2tqVUpXMWJCR19TWGlmNkxGRFZmZjY5ZHFnNFU3T3ZZSm9pbnJYdzBJRnBkaUJoTzhNR1J6SUo3Ul9wWmk2NEk0QnRjTmU0emlYbDJwaGJp?oc=5)
-
-2026-12-08 <span class="news-indication-tag">痛風</span>
-
-<span class="news-basis">対応：「痛風」→ 予測適応症「痛風 (gout)」（L5）</span>
-
-出典: [Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMidEFVX3lxTE05MURmcFUwSUNYZk1uR2RJOXpZM2FRX1YzbUZLQ2tqVUpXMWJCR19TWGlmNkxGRFZmZjY5ZHFnNFU3T3ZZSm9pbnJYdzBJRnBkaUJoTzhNR1J6SUo3Ul9wWmk2NEk0QnRjTmU0emlYbDJwaGJp?oc=5)
-
----
-
-### [「去年より安くなった商品は一つもない」年末年始に食べたい"海の幸"高騰収まらず...背徳の人気グルメ"痛風鍋"も影響大＝静岡 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTFBQdEpxV3BUUDRmWlRzQ3RzaFRMLUp0Z25hNFJoRFdmR0k4ME5fNEpZVWJFOElsSDZHa1pCX2N1Zy1WM3plTmJ3MmNHQ0E1Wkw2Q2ctTjE1eExzZWhFSVZCY25KNFVmZnBxYkFVRkJn?oc=5)
-
-2026-12-08 <span class="news-indication-tag">痛風</span>
-
-<span class="news-basis">対応：「痛風」→ 予測適応症「痛風 (gout)」（L5）</span>
-
-出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTFBQdEpxV3BUUDRmWlRzQ3RzaFRMLUp0Z25hNFJoRFdmR0k4ME5fNEpZVWJFOElsSDZHa1pCX2N1Zy1WM3plTmJ3MmNHQ0E1Wkw2Q2ctTjE1eExzZWhFSVZCY25KNFVmZnBxYkFVRkJn?oc=5) · [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiWkFVX3lxTE53bEQ5MnpjaDYzbUpTalM4S3BtMW9XeU1SWEhSSllNejlReUxaYmd2Z3ozREZ3QlhURHl5Y3NvWlVyc2pMUWxJVV9XNnF5SU1FTHJENHdibGl3QQ?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMib0FVX3lxTE0zdTljaDNIOGh2RUZNRnJGN1lpdGR0N1dnaVZKdmpvQU8wc091Zk1lelp3U3RCaWxSTEpFT2dCNGwxZkJPM3ZLaTMwR0gwWGx1dGNwRmFWYWdKamQ2V2c2QzExX2psckdoMG9LMG9ZUdIBdEFVX3lxTE5CU0doblBfMTNISDN4STdyeUQ4V1VlOXJIWm5WVTQzZVd5WWRwbm5LaVZvQnhPeEVTX1c1YXA2Tm0wTFNTSGROUk9veTgxdXQxa0VpeFp5dkR6T1RqUGY3djAtMXVtWE1vYzR3Y05ZOHQzUi1p?oc=5)
-
----
-
-### [痛風患者が尿酸をコントロールするのに役立つ鶏卵の食べ方](https://news.google.com/rss/articles/CBMioAFBVV95cUxOV3dnbHdXaUxlT21zZGZJQk9DQk14emxpWTdGUUhZaXN3SGs2RnphRWVTcm54eEhHWGdhTWRxQmUwU1B1czFpOWxqb213aHpYYk1qS1Zzb01TWkVWaW1PR2E2LTQwMG1qTndrb3B6eDZaRk54TXBZRWgzQldwNm9FbmF5Zkx3LXd1X3FaUjBTdGpQd1d4VUdoeWRuRUdNSnh2?oc=5)
-
-2026-12-08 <span class="news-indication-tag">痛風</span>
-
-<span class="news-basis">対応：「痛風」→ 予測適応症「痛風 (gout)」（L5）</span>
-
-出典: [Laodong.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxOV3dnbHdXaUxlT21zZGZJQk9DQk14emxpWTdGUUhZaXN3SGs2RnphRWVTcm54eEhHWGdhTWRxQmUwU1B1czFpOWxqb213aHpYYk1qS1Zzb01TWkVWaW1PR2E2LTQwMG1qTndrb3B6eDZaRk54TXBZRWgzQldwNm9FbmF5Zkx3LXd1X3FaUjBTdGpQd1d4VUdoeWRuRUdNSnh2?oc=5)
-
----
-
-### [15歳の少年が高血圧のため重篤な状態にある。](https://news.google.com/rss/articles/CBMieEFVX3lxTE1LQTIwckZQcXgxUWdraHBFT05Dcjh2YzNVejJjVGNYVnkwY0I2b3RtRG55a3hBNHVWdnZFazFzTzkwN0IydVdTbXlnazJrdWpSSVZGTDBYZnp4M1JNS3VVcTdJRURvRmlCZlgya3VuUnJGQkdiODRnTA?oc=5)
-
-2026-12-08 <span class="news-indication-tag">高血圧</span>
-
-<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTE1LQTIwckZQcXgxUWdraHBFT05Dcjh2YzNVejJjVGNYVnkwY0I2b3RtRG55a3hBNHVWdnZFazFzTzkwN0IydVdTbXlnazJrdWpSSVZGTDBYZnp4M1JNS3VVcTdJRURvRmlCZlgya3VuUnJGQkdiODRnTA?oc=5)
 
 ---
 

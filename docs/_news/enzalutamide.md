@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Enzalutamide に関する健康ニュース。予測適応症 5 件。"
 permalink: /news/enzalutamide/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Enzalutamide 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Enzalutamide に関するニュースは？">
-<strong>Enzalutamide</strong> には現在 <strong>8 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
+<strong>Enzalutamide</strong> には現在 <strong>6 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/enzalutamide/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（8 件）
+## 関連ニュース（6 件）
 
 ### [初期前立腺がんで監視療法中に、PSA値が上昇した70代男性　手術か放射線療法か　がん電話相談から(産経新聞)](https://news.yahoo.co.jp/articles/751cdfbe19173a9b0cfa8cfec60005846f962001?source=rss)
 
@@ -46,6 +46,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「前立腺がん」→ 既存の適応症</span>
 
 出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/751cdfbe19173a9b0cfa8cfec60005846f962001?source=rss)
+
+---
+
+### [前立腺がん治療薬「プルヴィクト」が早期段階へ適応拡大、専門医と患者が語った「期待」と「課題」](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBtMWgza2dVSTdybENTc19lVFFPTjlBNENRenY4SU94VzlfLWZVM2xtTzZiaHJoZFpDUV81NTB3dTZIZG1mYXJZcw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">前立腺がん</span>
+
+<span class="news-basis">対応：「前立腺がん」→ 既存の適応症</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBtMWgza2dVSTdybENTc19lVFFPTjlBNENRenY4SU94VzlfLWZVM2xtTzZiaHJoZFpDUV81NTB3dTZIZG1mYXJZcw?oc=5)
 
 ---
 
@@ -86,36 +96,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「前立腺がん」→ 既存の適応症</span>
 
 出典: [The Medical AI Times](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xMWJXbDZrNlEwYXZqMkVvUExQX1d5TTFpNGRuQkh0X01sN0NzSE5HZ0hpUlBSLVNMYTJRMGVRXzhIajlLdUFjR1NDUThGWnRz?oc=5)
-
----
-
-### [【訃報】元横浜FCのシュナイダー潤之介さん 公表していた「前立腺がん」とは？ 症状などを医師が解説(メディカルドック)](https://news.yahoo.co.jp/articles/4ba9d978b603173c6ad86243f1d7e65339d4a067?source=rss)
-
-2026-11-24 <span class="news-indication-tag">前立腺がん</span>
-
-<span class="news-basis">対応：「前立腺がん」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/4ba9d978b603173c6ad86243f1d7e65339d4a067?source=rss)
-
----
-
-### [Ⅱ期前立腺がんの70代男性、抗凝固剤を服用中で放射線療法の合併症が心配 がん電話相談から（産経新聞）](https://news.google.com/rss/articles/CBMif0FVX3lxTE00cWRJcVg0Skh4Q0QyTW5WSl9zZUpEZGZGYTRUX2ZtQk5oM0s3aWZBcjlPc214ejVhZ1ZLZWpfcEs0QTJpc2ZrMGloNFl0T3ZRUnBKblNaVUM1bVFkS05QRlpoN1MwUjJ4dlJac2FwN2hLemFZaWFpZlRMVzdxN00?oc=5)
-
-2026-11-23 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">前立腺がん</span>
-
-<span class="news-basis">対応：「前立腺がん」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE00cWRJcVg0Skh4Q0QyTW5WSl9zZUpEZGZGYTRUX2ZtQk5oM0s3aWZBcjlPc214ejVhZ1ZLZWpfcEs0QTJpc2ZrMGloNFl0T3ZRUnBKblNaVUM1bVFkS05QRlpoN1MwUjJ4dlJac2FwN2hLemFZaWFpZlRMVzdxN00?oc=5)
-
----
-
-### [Ⅱ期前立腺がんの70代男性、抗凝固剤を服用中で放射線療法の合併症が心配 がん電話相談から](https://news.google.com/rss/articles/CBMijAFBVV95cUxQeEhEMXJfUFdFUXFOd3dPamp6bTVwSTNIc2JZYlBNektYZFZ0OTdEay1Ud1ZMN2NkOHNYWTVpY0prczktVFdWX2dwRE96NHpQdUxLUHdDTHdRNzhTY21ySmptSWJkQXUwcmI2U2hSc09lTUNGNkJZRlNoajZYUU4xVkhTRnlMcUZ6VXU0Ug?oc=5)
-
-2026-11-23 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">前立腺がん</span>
-
-<span class="news-basis">対応：「前立腺がん」→ 既存の適応症</span>
-
-出典: [産経ニュース](https://news.google.com/rss/articles/CBMijAFBVV95cUxQeEhEMXJfUFdFUXFOd3dPamp6bTVwSTNIc2JZYlBNektYZFZ0OTdEay1Ud1ZMN2NkOHNYWTVpY0prczktVFdWX2dwRE96NHpQdUxLUHdDTHdRNzhTY21ySmptSWJkQXUwcmI2U2hSc09lTUNGNkJZRlNoajZYUU4xVkhTRnlMcUZ6VXU0Ug?oc=5)
 
 ---
 

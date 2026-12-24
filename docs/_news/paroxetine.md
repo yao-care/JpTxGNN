@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "パロキセチン錠２０ｍｇ「ＳＰＫＫ」 に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/paroxetine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # パロキセチン錠２０ｍｇ「ＳＰＫＫ」 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="パロキセチン錠２０ｍｇ「ＳＰＫＫ」 に関するニュースは？">
-<strong>パロキセチン錠２０ｍｇ「ＳＰＫＫ」</strong> には現在 <strong>28 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>パロキセチン錠２０ｍｇ「ＳＰＫＫ」</strong> には現在 <strong>33 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,15 +33,55 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/paroxetine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（28 件）
+## 関連ニュース（33 件）
 
-### [画像35 / 92＞ただの握手に見えるけど…？強迫性障害の少年の行動に勇気をもらった看護師／ナース漫画](https://news.google.com/rss/articles/CBMibkFVX3lxTE1VQU1NaDBDM3VsSHBIT3UzaWZvNmJCNUxlUWRFemF4ZkVvdWFMR01JNE5GLXBuUC1mamcwQVVoc1ppNzhEazAwZWNEV2c2dGpOY3k1aVc2Ynl6NzVGQjVFRlA3TnlzTWZfb0N1Y2JB?oc=5)
+### [成人のうつ病：間違った方法で「治そう」としないでください。](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSXYyc2VNZUFwSFVnTXJ1UkpsYW1ZRTFUd3NPME5RUjA0eVJyZC02SVl2SExXV3kySlJSQXR5ZTBDR0FIcjhLZ3MyV21DdmVMdFhZOFBhS1laR3VBLWdGcTFtMU05c3FmWWowMGhfV1VTS3lQMTc0b1hwTlBreHh4UmJhUEpsTFdJZGc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">うつ病</span>
+
+<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSXYyc2VNZUFwSFVnTXJ1UkpsYW1ZRTFUd3NPME5RUjA0eVJyZC02SVl2SExXV3kySlJSQXR5ZTBDR0FIcjhLZ3MyV21DdmVMdFhZOFBhS1laR3VBLWdGcTFtMU05c3FmWWowMGhfV1VTS3lQMTc0b1hwTlBreHh4UmJhUEpsTFdJZGc?oc=5)
+
+---
+
+### [青少年がん患者、不安障害リスク１．７４倍 診断後１年目が４．０６倍で最高](https://news.google.com/rss/articles/CBMibkFVX3lxTE0zZElaMHNKMXdmX3J6OHNTZVRwNGo0ZVkzLUZhOFM4djNtMnBoQXFjTDZzM2txRjFCUlBHV0Q5M0FkMGtvX0NUeEN6Mm8tb3U4SE1DbkxjdFhfTnF6U2NvRlQwMWhTRVhHN2M2a0R3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">不安障害</span>
+
+<span class="news-basis">対応：「不安障害」→ 既存の適応症</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMibkFVX3lxTE0zZElaMHNKMXdmX3J6OHNTZVRwNGo0ZVkzLUZhOFM4djNtMnBoQXFjTDZzM2txRjFCUlBHV0Q5M0FkMGtvX0NUeEN6Mm8tb3U4SE1DbkxjdFhfTnF6U2NvRlQwMWhTRVhHN2M2a0R3?oc=5)
+
+---
+
+### [画像1 / 71＞「鍵閉めたよね？」何度確認しても不安が消えない!?強迫性障害の原因は家庭環境に？どんな障害があっても「自身を大事に」作者の思い【インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTFA5a2dhQzRrc25vOVVnR0NJRTY5cEtiWDBvREJiQ180VW5sTGpsSTE4b3VNd0xYMU91QTJQTWVfT3lVV1JtM0swcHpRWEs3ckpWak1UMEhuTjZSc1pveUgwSjhBLUR1UU01SUdoQm1B?oc=5)
 
 2026-12-21 <span class="news-indication-tag">強迫性障害</span>
 
 <span class="news-basis">対応：「強迫性障害」→ 既存の適応症</span>
 
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1VQU1NaDBDM3VsSHBIT3UzaWZvNmJCNUxlUWRFemF4ZkVvdWFMR01JNE5GLXBuUC1mamcwQVVoc1ppNzhEazAwZWNEV2c2dGpOY3k1aVc2Ynl6NzVGQjVFRlA3TnlzTWZfb0N1Y2JB?oc=5)
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFA5a2dhQzRrc25vOVVnR0NJRTY5cEtiWDBvREJiQ180VW5sTGpsSTE4b3VNd0xYMU91QTJQTWVfT3lVV1JtM0swcHpRWEs3ckpWak1UMEhuTjZSc1pveUgwSjhBLUR1UU01SUdoQm1B?oc=5)
+
+---
+
+### [【場面緘黙症】学校で声が出ない子どもたち “人見知り”と誤解され続ける不安障害の実態とは【2026年読まれた記事】](https://news.google.com/rss/articles/CBMijgFBVV95cUxNdWtBa3ZsWllfQldlNzZub1RnUDFMSDRLbGdDTEk1dDlwNlRUb0drNXEwUkRRVXlVZDhLdVZqWUhsSTk1QWpDRXhnc3BlbmpuaF9ra0Qxc1BvS29SRzdsbUhBOUdIRV9LbkpISWVXQlRmRmh4UnRVSTNJdlhtMGhVemJSbUxLNzFaWFZEZlF3?oc=5)
+
+2026-12-21 <span class="news-indication-tag">不安障害</span>
+
+<span class="news-basis">対応：「不安障害」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNdWtBa3ZsWllfQldlNzZub1RnUDFMSDRLbGdDTEk1dDlwNlRUb0drNXEwUkRRVXlVZDhLdVZqWUhsSTk1QWpDRXhnc3BlbmpuaF9ra0Qxc1BvS29SRzdsbUhBOUdIRV9LbkpISWVXQlRmRmh4UnRVSTNJdlhtMGhVemJSbUxLNzFaWFZEZlF3?oc=5) · [Excite エキサイト](https://news.google.com/rss/articles/CBMibkFVX3lxTE0xZTZmVjBHbktzZWFSMURIOFV3NFBUM2ZqcS1mQ3FzSTFtZ2tDMkM1NHNHZFhqdXJDUG5nN2RBZy1weVljTzhPUEE4cTlFVUQ0U09fMnpNWU9lV200cV9Wb3BrYk5LT2M5UXJxSS1R?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWk5CSlVKcDY2V0lOS0NlQWZhYVpOZTVxMHFFNjFkUWQ0OWoxTVdlYk0wTXF4aDFBdURQT1J2NUFtMVN5UHVjeEUyVlJjTFZ4S2lrRkhBTHJyWlM2RjFad3J2cWtfU2Y2TkVUbC1GemVlUWlWbWE1SnFuWFJDcWxPbFEwV2ZMMC1j?oc=5) · [FNNプライムオンライン](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBiWHhsUVp6S0hTa1JIaXIxYWExYmdGcENvODgwaG9EY1ppNC1OSTF4UEFZVVdjX1FSeVc5dkRjWjJLOTVMdTJSSW1zRWxkdw?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMieEFVX3lxTE5KVm9OWXhKQko3TmsxOEFMMnFvTEZqWDhtaFE1NUk1aG1UNm1FX2tCbG9QNl8yMzh0NTB6MkpHUnd0RDlFTTVoclo4S3VHUGpIY1Uzd2lzQ2lMWnV1S1dRZV9RWk5xRFpjalJ2aVRRSkZPYW40T3prcQ?oc=5)
+
+---
+
+### [画像54 / 92＞ただの握手に見えるけど…？強迫性障害の少年の行動に勇気をもらった看護師／ナース漫画](https://news.google.com/rss/articles/CBMibkFVX3lxTFBSR2NJcmdvZTk1M3JpX2NrZ09ua0pFU29zSkJ1UzZjbEl2YWNpSkxmUzNiRzl3Vmk0LVhENXU4NVpZSUJiQzhqZC1weWRvbWsxR1lvNTlrSDlMclVrV0ViLWhCYmVid3NQY0ZQM0lR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">強迫性障害</span>
+
+<span class="news-basis">対応：「強迫性障害」→ 既存の適応症</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBSR2NJcmdvZTk1M3JpX2NrZ09ua0pFU29zSkJ1UzZjbEl2YWNpSkxmUzNiRzl3Vmk0LVhENXU4NVpZSUJiQzhqZC1weWRvbWsxR1lvNTlrSDlMclVrV0ViLWhCYmVid3NQY0ZQM0lR?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1VQU1NaDBDM3VsSHBIT3UzaWZvNmJCNUxlUWRFemF4ZkVvdWFMR01JNE5GLXBuUC1mamcwQVVoc1ppNzhEazAwZWNEV2c2dGpOY3k1aVc2Ynl6NzVGQjVFRlA3TnlzTWZfb0N1Y2JB?oc=5)
 
 ---
 
@@ -65,13 +105,23 @@ last_modified_at: 2026-12-22
 
 ---
 
+### [元メロン記念日・44歳の大谷雅恵の現在 借金500万円で自己破産、生活保護…うつ病、不安障害、パニック障害と波乱万丈な人生に迫る](https://news.google.com/rss/articles/CBMi-gtBVV95cUxNaWhXcTZUUWJpRGRjVTMyaDBqbnV5V3pxa1U4UjY3MktLa3I2dVFmNXJCTk9XX0VfbHBPcFNKQmVtd2s5azBjQlQxdHc0NkVtcDB1aHREQ1VxT1l5Z2Z1VGNMak5jUzYxbWo2VGpRQkJ4Mm11UmEwUXY1Ry1qN2trY2xnMzNTSnA1aUppMzFOSk1wZERUVVZfeFI3YmMyd3hKcjlKNmxESEZHbU55YXYzWVJUSUY0c1VmWUdnVHhLS2hETVV5Wk5IWGNWYXFZLWFseUZmM05HdzdLV05uSEVRT1BWcUp5c2RzbTRhOTI0ZWFkWWVKNGk3alJ0MU5PbWJsRlQ4LVhMeGM2aWxTWmYwclVMVlZQVndQZTFSeXI3aU1Kc1QwUHRJaWV6N1luZTNoQ0NBOTNmbkowc3VzMWpReDFBV3E2djFUenVnV2tNODlGNVV2dy1OUkI2SVZPYWtsQmlXc0hQaF9NeGNKQWJPRGdFSTlZZ25nVm5VdHN0Qmt0aU5XMlhicnF5ZWdDMVBqS0JtN3pXa2VhS1U4dk1tcDRSdkJrWUtBQWpKekNiRGxVT1VPOUZzTm41M2RCcEJiT0hSeDcxcTlRSndJamFoUFd3M1BXM1EzQTFZaTRvYlNXWVREN1VzV0tCNTE5X3IzQkpqMElrYWlTQWVGbVNaNUNHa0J4NXhiX0Rrejk5UHFoVGJSOGU2N19EUXItSnh0ekRNQ05IUzdRaExjTnZzY1pLTGNyalJEdTRSRzdMS0xMc1BFUFFuMktYTTRZWmV4ZUlab2gwN3hFdE01NHYxOHVMVnlhS1lPWnY0LVhGcGFUX2FlUTcxdW81aVp5VmlmTW1rQzlEV182SkRHMlkxWGFOZndLOGtKZEpHakRlcllZbmZwTGlZZ3dldlVCQ0xtVl9WUkl3Q1JsTWtDZFA4U0hudDFobnpqd2c5U3pBNk9lam9URl9Xam1LeE0zZHpLZEJHbW1aSF9jdjJCclVqU3ZEd1BLYWRmbGl5RU1UTk9TODdpRkNMT1BUOTVJd0s2aTUxb0JUQlpZRldwLVhJWC0wd1pBQVlrWUZzS0hNcVJlWG5NREZnVlluTEFhaEJtNEFXTGVvYXlISEZUSzZ6ZWJaa3gtNzhsM211anpXbkRDRzE0a19GbmhaVUZ1SlNzYWx4Mml4MmoxOVJ5bHVNaW5jOWROUjV5RVBySUxibnR0NkFPel9oQ0VVZ21qZXBKV3B5ZWVLTHF2UHMtQ2F3SnJWZllDTW42WGZITFZWWFB4azZwX2dHWVYtVzdpQzduWDFKQnA4ZDNiVlQweGkybkZHVTFKX2s1Z3pfX2hWOEctRU96bi1iandOSHNqSS1XMmlpNFlnQUdMb09ld2dYQzJoXzllNGZwdC1OS0lheGZkT1FITlAwQzBoS2N6VGVQV2daWlJRd1pJTVoxVmlfTEZmZ3VtVlpvLWdTb3kxS1MtS0RhZ0l0eHlhSngtR2c5cHhNSUhWSnNjYndGSGhwS0IzSXpDZm1rZTJ0eG1BWlJ4c1FqZkZCRkREcmpRZ3ZZS1c2SHY4VVBDVnlnUmNNalE3T05heVlrOWt6Z3QxTzBhMEtIdjBQOHF2WW4xRmxRbHRSR1BFeExNYndpT3p0V203QzNvUkphNkdGZUx4QmQzTzM4Uk1MOEZvQ2JwbFV4SEhRUm4tekg1cEpwUHVmbm9WZmQtWU4weGZ1ejZkTXNiUmRpMFozVWNJVkV0bXBCR3c1dUZQSTlvRlZKZlVnc0pNUzZGR2VaYTVCbU51NDZNLWQ2RGJPWS01T19wUjhWQXR6aWtCNDVzbFdyNGFWSTF0blA4R3NOS3E4S3h3V0UzRGsxSkcxSEhvbGljZldpZGJfdUVpeHJpTk40YXlkR1VlTDRUajA5TmQ4bFBld01oRVFiNWtqQzNXdkI1QllYOXozVm1ZUHRuWk1LS0ROYUNhcXJ1LVBHZ0pZSXprOFRCM2Y0U2xDVmV2a1BXSWd2cVdFdm5wakNWX3JuUUdCd1Qxc05YYUp1Z1E?oc=5)
+
+2026-12-20 <span class="news-indication-tag">うつ病</span> <span class="news-indication-tag">不安障害</span>
+
+<span class="news-basis">対応：「うつ病」→ 既存の適応症；「不安障害」→ 既存の適応症</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMi-gtBVV95cUxNaWhXcTZUUWJpRGRjVTMyaDBqbnV5V3pxa1U4UjY3MktLa3I2dVFmNXJCTk9XX0VfbHBPcFNKQmVtd2s5azBjQlQxdHc0NkVtcDB1aHREQ1VxT1l5Z2Z1VGNMak5jUzYxbWo2VGpRQkJ4Mm11UmEwUXY1Ry1qN2trY2xnMzNTSnA1aUppMzFOSk1wZERUVVZfeFI3YmMyd3hKcjlKNmxESEZHbU55YXYzWVJUSUY0c1VmWUdnVHhLS2hETVV5Wk5IWGNWYXFZLWFseUZmM05HdzdLV05uSEVRT1BWcUp5c2RzbTRhOTI0ZWFkWWVKNGk3alJ0MU5PbWJsRlQ4LVhMeGM2aWxTWmYwclVMVlZQVndQZTFSeXI3aU1Kc1QwUHRJaWV6N1luZTNoQ0NBOTNmbkowc3VzMWpReDFBV3E2djFUenVnV2tNODlGNVV2dy1OUkI2SVZPYWtsQmlXc0hQaF9NeGNKQWJPRGdFSTlZZ25nVm5VdHN0Qmt0aU5XMlhicnF5ZWdDMVBqS0JtN3pXa2VhS1U4dk1tcDRSdkJrWUtBQWpKekNiRGxVT1VPOUZzTm41M2RCcEJiT0hSeDcxcTlRSndJamFoUFd3M1BXM1EzQTFZaTRvYlNXWVREN1VzV0tCNTE5X3IzQkpqMElrYWlTQWVGbVNaNUNHa0J4NXhiX0Rrejk5UHFoVGJSOGU2N19EUXItSnh0ekRNQ05IUzdRaExjTnZzY1pLTGNyalJEdTRSRzdMS0xMc1BFUFFuMktYTTRZWmV4ZUlab2gwN3hFdE01NHYxOHVMVnlhS1lPWnY0LVhGcGFUX2FlUTcxdW81aVp5VmlmTW1rQzlEV182SkRHMlkxWGFOZndLOGtKZEpHakRlcllZbmZwTGlZZ3dldlVCQ0xtVl9WUkl3Q1JsTWtDZFA4U0hudDFobnpqd2c5U3pBNk9lam9URl9Xam1LeE0zZHpLZEJHbW1aSF9jdjJCclVqU3ZEd1BLYWRmbGl5RU1UTk9TODdpRkNMT1BUOTVJd0s2aTUxb0JUQlpZRldwLVhJWC0wd1pBQVlrWUZzS0hNcVJlWG5NREZnVlluTEFhaEJtNEFXTGVvYXlISEZUSzZ6ZWJaa3gtNzhsM211anpXbkRDRzE0a19GbmhaVUZ1SlNzYWx4Mml4MmoxOVJ5bHVNaW5jOWROUjV5RVBySUxibnR0NkFPel9oQ0VVZ21qZXBKV3B5ZWVLTHF2UHMtQ2F3SnJWZllDTW42WGZITFZWWFB4azZwX2dHWVYtVzdpQzduWDFKQnA4ZDNiVlQweGkybkZHVTFKX2s1Z3pfX2hWOEctRU96bi1iandOSHNqSS1XMmlpNFlnQUdMb09ld2dYQzJoXzllNGZwdC1OS0lheGZkT1FITlAwQzBoS2N6VGVQV2daWlJRd1pJTVoxVmlfTEZmZ3VtVlpvLWdTb3kxS1MtS0RhZ0l0eHlhSngtR2c5cHhNSUhWSnNjYndGSGhwS0IzSXpDZm1rZTJ0eG1BWlJ4c1FqZkZCRkREcmpRZ3ZZS1c2SHY4VVBDVnlnUmNNalE3T05heVlrOWt6Z3QxTzBhMEtIdjBQOHF2WW4xRmxRbHRSR1BFeExNYndpT3p0V203QzNvUkphNkdGZUx4QmQzTzM4Uk1MOEZvQ2JwbFV4SEhRUm4tekg1cEpwUHVmbm9WZmQtWU4weGZ1ejZkTXNiUmRpMFozVWNJVkV0bXBCR3c1dUZQSTlvRlZKZlVnc0pNUzZGR2VaYTVCbU51NDZNLWQ2RGJPWS01T19wUjhWQXR6aWtCNDVzbFdyNGFWSTF0blA4R3NOS3E4S3h3V0UzRGsxSkcxSEhvbGljZldpZGJfdUVpeHJpTk40YXlkR1VlTDRUajA5TmQ4bFBld01oRVFiNWtqQzNXdkI1QllYOXozVm1ZUHRuWk1LS0ROYUNhcXJ1LVBHZ0pZSXprOFRCM2Y0U2xDVmV2a1BXSWd2cVdFdm5wakNWX3JuUUdCd1Qxc05YYUp1Z1E?oc=5)
+
+---
+
 ### [画像33 / 71＞「鍵閉めたよね？」何度確認しても不安が消えない!?強迫性障害の原因は家庭環境に？どんな障害があっても「自身を大事に」作者の思い【インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTE0yN19MenhnS2U3c2tmTTFTVTFyRjFYTnNXaFl6VVR6b2g3M2xtaWwwQ1VPam1sQnVFQVJobmVla2JKb0F1T284dkI3VTlPajg4NHNkd2J2dk04WVFSQk5CTGVGX0c1dFJ4VDdxMHJn?oc=5)
 
 2026-12-19 <span class="news-indication-tag">強迫性障害</span>
 
 <span class="news-basis">対応：「強迫性障害」→ 既存の適応症</span>
 
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE0yN19MenhnS2U3c2tmTTFTVTFyRjFYTnNXaFl6VVR6b2g3M2xtaWwwQ1VPam1sQnVFQVJobmVla2JKb0F1T284dkI3VTlPajg4NHNkd2J2dk04WVFSQk5CTGVGX0c1dFJ4VDdxMHJn?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBqS25wNzI1aWtOMWF5a1RiYTNlczc5NEVLVHdiOGxveDBhWGxrOXRZVHYyb25GREVVb2x3X2FMRzU2ZEtHUUw1djFfR2psWWptRHJycnNodzc5SU8wN3JBZ1JUaXBGVGNPQVg5R2tn?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFA5a2dhQzRrc25vOVVnR0NJRTY5cEtiWDBvREJiQ180VW5sTGpsSTE4b3VNd0xYMU91QTJQTWVfT3lVV1JtM0swcHpRWEs3ckpWak1UMEhuTjZSc1pveUgwSjhBLUR1UU01SUdoQm1B?oc=5)
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE0yN19MenhnS2U3c2tmTTFTVTFyRjFYTnNXaFl6VVR6b2g3M2xtaWwwQ1VPam1sQnVFQVJobmVla2JKb0F1T284dkI3VTlPajg4NHNkd2J2dk04WVFSQk5CTGVGX0c1dFJ4VDdxMHJn?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBqS25wNzI1aWtOMWF5a1RiYTNlczc5NEVLVHdiOGxveDBhWGxrOXRZVHYyb25GREVVb2x3X2FMRzU2ZEtHUUw1djFfR2psWWptRHJycnNodzc5SU8wN3JBZ1JUaXBGVGNPQVg5R2tn?oc=5)
 
 ---
 
