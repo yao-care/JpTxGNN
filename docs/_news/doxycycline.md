@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Doxycycline に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/doxycycline/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Doxycycline 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Doxycycline に関するニュースは？">
-<strong>Doxycycline</strong> には現在 <strong>46 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Doxycycline</strong> には現在 <strong>48 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/doxycycline/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（46 件）
+## 関連ニュース（48 件）
+
+### [子どもへの肺炎球菌ワクチンの無料接種を実施する。](https://news.google.com/rss/articles/CBMigwFBVV95cUxNU0RWWE9JWElBNTdGTGNWQW83Yi1yWG0teVpheVcxejdNdnAyS214ajRqeEF1WmlqbHBFZzhGbl9obEJVLVJweVVQZUluSk1OY0FIdFVNa1ExZTJUcVFFaGpVYkRhUU1HX3ZsMHctREhVbXc1Q0ZOVFlWdUQ2RzNYV0ptdw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxNU0RWWE9JWElBNTdGTGNWQW83Yi1yWG0teVpheVcxejdNdnAyS214ajRqeEF1WmlqbHBFZzhGbl9obEJVLVJweVVQZUluSk1OY0FIdFVNa1ExZTJUcVFFaGpVYkRhUU1HX3ZsMHctREhVbXc1Q0ZOVFlWdUQ2RzNYV0ptdw?oc=5)
+
+---
 
 ### [幼児を対象とした肺炎球菌ワクチンの無料接種が開始されました。保護者の方は接種資格をご確認ください。](https://news.google.com/rss/articles/CBMipgFBVV95cUxNZi1nR0hUOElCRUw5V1cwMXdpc2dyUk5CcTZQY2t0eVEzN1BHT0F1aVJOYXRkMm85VmROZU56MWNybmJ0ZHg0c1VnWjVtSUZTMWxiVUZkcXhxMHhMeUVaLVVVRHdCWFJJSXJPczg4cEZ2bUZsVkMyUlA4UmNTVXNTbExlQkUzYnV6TGoyNDJ6ME50VUtkOGFLdEtYUlBrbjRnQTJ6RHFB?oc=5)
 
@@ -61,6 +71,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">対応：「咽頭炎」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5sdG9mRDlfeVJLWGlqSGZsdExFaTNNdU5tLXNUNTdEYVVsYUNXM2U2NEREbDdmYmg2UU0xY3h1ejN6REdWNGJla1o3bFFWaWZMcnJCTVh1WWtETTJyT0FYelFVU2FKUHBLdzhVa2pINlZyb0pTSW1uRXFYSTdtWVk?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOVVZFeWt3VlhLUFRVRUNYZmhyY0tGc1ZWSVZYR1JiQjhUM1pxTkQwQXhtbHBFVjRvUjBGQ0VqX0NJMU1wODE2QTRQMS1ZMUo4ZW9UQ2dEMkFvbWpWbURTU2RGM1lENm4tZmoteWdabmoybW9HODAzQ1U0cGFyUEVqeFVBV0xmb0pZTlNTWXZB?oc=5)
+
+---
+
+### [レンサ球菌咽頭炎の患者が増加 直近３週間、過去１０年最多ペース 岡山県内](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IaW16ZUxBM2gtRzlGMGEtQ1UtQ2VGNkEyNjFRczRMUjkwcDlqeU1kZUxXMDVDTTJOSUViQjhhT3I0RUhZM1NKdG1xcWtPbHNZS0xWZXZLWjJ1SHRteGVJLWJUTTU2Z3M?oc=5)
+
+2026-12-23 <span class="news-indication-tag">咽頭炎</span>
+
+<span class="news-basis">対応：「咽頭炎」→ 既存の適応症</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IaW16ZUxBM2gtRzlGMGEtQ1UtQ2VGNkEyNjFRczRMUjkwcDlqeU1kZUxXMDVDTTJOSUViQjhhT3I0RUhZM1NKdG1xcWtPbHNZS0xWZXZLWjJ1SHRteGVJLWJUTTU2Z3M?oc=5)
 
 ---
 
@@ -194,6 +214,16 @@ last_modified_at: 2026-12-23
 
 ---
 
+### [愛犬・愛猫の傷病を調査、犬は「外耳炎」、猫は「嘔吐」が最多：「PS保険」のペットメディカルサポート株式会社調べ](https://news.google.com/rss/articles/CBMiZkFVX3lxTE96Unl5WGxkOXg3NVF2bUlLeXNQVE5TZ1BPZmJOekI1SFhnRHNaeU91ZHdDVDZ6Mm04WVJlSEFaTkdsUEFHb1Y1YlJVT2NSN25SbVhiTG4xUlNoV3RPOVQzOUJ3RWpMdw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">外耳炎</span>
+
+<span class="news-basis">対応：「外耳炎」→ 予測適応症「otitis externa」（L5）</span>
+
+出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMiZkFVX3lxTE96Unl5WGxkOXg3NVF2bUlLeXNQVE5TZ1BPZmJOekI1SFhnRHNaeU91ZHdDVDZ6Mm04WVJlSEFaTkdsUEFHb1Y1YlJVT2NSN25SbVhiTG4xUlNoV3RPOVQzOUJ3RWpMdw?oc=5)
+
+---
+
 ### [カントー市は無料の肺炎球菌ワクチン接種プログラムを実施している。](https://news.google.com/rss/articles/CBMif0FVX3lxTFBzVi1LcjEwUlJqZjJ4SkttNE5hRXZOX0luLXd3YTNzd0hpbng4X1N5eEROcXBqUDRCYmIxY2F3LWZlRExzYXZoMTRRVy04UVZjSVFVR1BsRnpoQUktVGFIcVJzclpqclIxbWliNDhuOHgxZ0VKUkRUWm1Td1lrMTg?oc=5)
 
 2026-12-17 <span class="news-indication-tag">肺炎</span>
@@ -241,16 +271,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">対応：「外耳炎」→ 予測適応症「otitis externa」（L5）</span>
 
 出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE5FRUdSUXRzYW41alJrMzlJa21GZXV3RWVzUFctbERQYTNuYkNMMlNvZC1LQUdIeGY1QzdUYk5Sdm9FU3FIM3RjZXBpU3ROZDc1d2NxNTgtbEpXTVAtRERvdkYxZmRLdTNOWHc?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiYkFVX3lxTE55cUtMT1dXX1VuRFI0NlRJTU1Ia0h3aEttWTRGSG1PRkZUOTNUUTB4ci14ZG1IcVl3WGRBRDBrMnBkZU0xYV9YdWhWeEgtdVFOQzAyTzRmWXF4Qm41cnZfc2R3?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMid0FVX3lxTFBVeTF0dDJRZEVINDV1XzlYdWV0SHF0TDRzY0psQXJ0dW1LRFJnVm1CcFlmM0k2YkRkQ0FDWjFTUDNBYVNvNmlZRWFrSFR1TDB4c25PYVhSWnN3Q1E1NDFheW5Bd2R6dE9ueVJTQjVoVkgwbG55MnRJ?oc=5)
-
----
-
-### [レンサ球菌咽頭炎の患者が増加 直近３週間、過去１０年最多ペース 岡山県内](https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zYmJkcE9KeUpCTExncmU1UEN2bkh4YmF4elBYcUUxQzFiLUNPdW55N1Blb2hkSHFVRURvVkhkU05oS0pjdHNmVnduOTJzYTNiUXc?oc=5)
-
-2026-12-16 <span class="news-indication-tag">咽頭炎</span>
-
-<span class="news-basis">対応：「咽頭炎」→ 既存の適応症</span>
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zYmJkcE9KeUpCTExncmU1UEN2bkh4YmF4elBYcUUxQzFiLUNPdW55N1Blb2hkSHFVRURvVkhkU05oS0pjdHNmVnduOTJzYTNiUXc?oc=5) · [山陽新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IaW16ZUxBM2gtRzlGMGEtQ1UtQ2VGNkEyNjFRczRMUjkwcDlqeU1kZUxXMDVDTTJOSUViQjhhT3I0RUhZM1NKdG1xcWtPbHNZS0xWZXZLWjJ1SHRteGVJLWJUTTU2Z3M?oc=5)
 
 ---
 

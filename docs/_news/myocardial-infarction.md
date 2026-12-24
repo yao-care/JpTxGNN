@@ -3,9 +3,9 @@ layout: default
 title: "心筋梗塞 (myocardial infarction) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "心筋梗塞 (myocardial infarction) に関する健康ニュース。ニュース 17 件、関連医薬品 3 件。"
+description: "心筋梗塞 (myocardial infarction) に関する健康ニュース。ニュース 19 件、関連医薬品 3 件。"
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # 心筋梗塞 (myocardial infarction) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="心筋梗塞 (myocardial infarction) に関するニュースは？">
-<strong>心筋梗塞 (myocardial infarction)</strong> には現在 <strong>17 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>心筋梗塞 (myocardial infarction)</strong> には現在 <strong>19 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,23 @@ last_modified_at: 2026-12-23
 </ul>
 </div>
 
-## 関連ニュース（17 件）
+## 関連ニュース（19 件）
+
+### [サッカー元日本代表・三浦淳寛さんが「心筋梗塞」で手術 一般的な初期症状や前兆を医師が解説(メディカルドック)](https://news.yahoo.co.jp/articles/49e6380461ba03cf881e5ec4078330f7aca03e6b?source=rss)
+
+2026-12-24
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/49e6380461ba03cf881e5ec4078330f7aca03e6b?source=rss)
+
+---
+
+### [冷暖房の我慢をやめたら､翌朝､休めた実感が戻った…疲れが抜けない毎日を変えた3人の習慣 - PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RSEJhZ2xWektnRFBJOENwQ0E4aWxCRTdkNkljLXRGUU9BdW1WYV93bEJjODRTR2xyc1RrUXQxc3gxTW5ZN20tbmNhNFFWdmM?oc=5)
+
+2026-12-23
+
+出典: [PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RSEJhZ2xWektnRFBJOENwQ0E4aWxCRTdkNkljLXRGUU9BdW1WYV93bEJjODRTR2xyc1RrUXQxc3gxTW5ZN20tbmNhNFFWdmM?oc=5)
+
+---
 
 ### [「平日は22時、金曜は深夜1時に就寝」。そんな「よくある寝方」に要注意？ 心筋梗塞や脳卒中との関連が米研究で明らかに](https://news.google.com/rss/articles/CBMif0FVX3lxTE04VTZ2d2xWVVFTRFVGaUhxY2hzUkN1azVoS3ZHR3BwcV83UWpEVXhZMk5vblJRdno5NDBmeVRpaHNqbGM3LXp5d3VLSk1QVURKeTM3QnRKOXh0YkR4MDZpelozYkp5ZGR1MEtCMFcybTJaSUx2N0pTd1NtOTNwSlU?oc=5)
 

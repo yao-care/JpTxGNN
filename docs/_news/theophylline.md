@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ユニコン錠１００　１００ｍｇ（選） に関する健康ニュース。予測適応症 6 件。"
 permalink: /news/theophylline/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # ユニコン錠１００　１００ｍｇ（選） 関連ニュース
@@ -47,6 +47,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">対応：「咽頭炎」→ 予測適応症「咽頭炎 (pharyngitis)」（L5）</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5sdG9mRDlfeVJLWGlqSGZsdExFaTNNdU5tLXNUNTdEYVVsYUNXM2U2NEREbDdmYmg2UU0xY3h1ejN6REdWNGJla1o3bFFWaWZMcnJCTVh1WWtETTJyT0FYelFVU2FKUHBLdzhVa2pINlZyb0pTSW1uRXFYSTdtWVk?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOVVZFeWt3VlhLUFRVRUNYZmhyY0tGc1ZWSVZYR1JiQjhUM1pxTkQwQXhtbHBFVjRvUjBGQ0VqX0NJMU1wODE2QTRQMS1ZMUo4ZW9UQ2dEMkFvbWpWbURTU2RGM1lENm4tZmoteWdabmoybW9HODAzQ1U0cGFyUEVqeFVBV0xmb0pZTlNTWXZB?oc=5)
+
+---
+
+### [レンサ球菌咽頭炎の患者が増加 直近３週間、過去１０年最多ペース 岡山県内](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IaW16ZUxBM2gtRzlGMGEtQ1UtQ2VGNkEyNjFRczRMUjkwcDlqeU1kZUxXMDVDTTJOSUViQjhhT3I0RUhZM1NKdG1xcWtPbHNZS0xWZXZLWjJ1SHRteGVJLWJUTTU2Z3M?oc=5)
+
+2026-12-23 <span class="news-indication-tag">咽頭炎</span>
+
+<span class="news-basis">対応：「咽頭炎」→ 予測適応症「咽頭炎 (pharyngitis)」（L5）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IaW16ZUxBM2gtRzlGMGEtQ1UtQ2VGNkEyNjFRczRMUjkwcDlqeU1kZUxXMDVDTTJOSUViQjhhT3I0RUhZM1NKdG1xcWtPbHNZS0xWZXZLWjJ1SHRteGVJLWJUTTU2Z3M?oc=5)
 
 ---
 
@@ -137,16 +147,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">対応：「慢性閉塞性肺疾患」→ 既存の適応症</span>
 
 出典: [公明党](https://news.google.com/rss/articles/CBMi7wJBVV95cUxPMmNyUWZMMFFpWnNkS2NKb3dmU1hhZDRQUllkQm9UWE9TcHpXd2RLTEwxcHBab1BBalJBT2VoWUZLeHVDV0p5QS1IemZteWE4TEw5YXdSWU45ZDVTckxlSXcxRVpUZENweHIyVXFlVGJXWE1UWUk5MHhRZ3JSeTV0U1JIdWFVV3pKQXZGdmQ0VmZ5eFZNcUlaQmxZWHUtR0h2d3hfQTNUY0M3cllRNXlVaF9jQWlCZ2VmdUk1Y0dDOFpLVXBVc2QzcDd6cFBMZ2RMX2VzYmo0azd1UFB3T09MQ3VOeW5yaHJxM05RWnctYmlRQ2F5UW5DMmRRUWJINFBjTHdSN2dzdlpHbDlnUkpZMkJ0ZHVyaWFGSGNSb0FHUTh5OC11U0g2cDFHano1OEtaMXhtYjNiaWZNeExUM2dEbVMtcWhrUXdjbmRaOHRPRENTU3oyaDZXUm5Wbm9PU05qT25HcUpEX3pNM3lwakRv?oc=5)
-
----
-
-### [レンサ球菌咽頭炎の患者が増加 直近３週間、過去１０年最多ペース 岡山県内](https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zYmJkcE9KeUpCTExncmU1UEN2bkh4YmF4elBYcUUxQzFiLUNPdW55N1Blb2hkSHFVRURvVkhkU05oS0pjdHNmVnduOTJzYTNiUXc?oc=5)
-
-2026-12-16 <span class="news-indication-tag">咽頭炎</span>
-
-<span class="news-basis">対応：「咽頭炎」→ 予測適応症「咽頭炎 (pharyngitis)」（L5）</span>
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zYmJkcE9KeUpCTExncmU1UEN2bkh4YmF4elBYcUUxQzFiLUNPdW55N1Blb2hkSHFVRURvVkhkU05oS0pjdHNmVnduOTJzYTNiUXc?oc=5) · [山陽新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IaW16ZUxBM2gtRzlGMGEtQ1UtQ2VGNkEyNjFRczRMUjkwcDlqeU1kZUxXMDVDTTJOSUViQjhhT3I0RUhZM1NKdG1xcWtPbHNZS0xWZXZLWjJ1SHRteGVJLWJUTTU2Z3M?oc=5)
 
 ---
 

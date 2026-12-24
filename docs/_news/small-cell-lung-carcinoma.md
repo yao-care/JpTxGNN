@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "肺がん (small cell lung carcinoma) 関連ニュース"
+title: "小細胞肺癌 (small cell lung carcinoma) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "肺がん (small cell lung carcinoma) に関する健康ニュース。ニュース 46 件、関連医薬品 16 件。"
+description: "小細胞肺癌 (small cell lung carcinoma) に関する健康ニュース。ニュース 47 件、関連医薬品 16 件。"
 permalink: /news/small-cell-lung-carcinoma/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
-# 肺がん (small cell lung carcinoma) 関連ニュース
+# 小細胞肺癌 (small cell lung carcinoma) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="肺がん (small cell lung carcinoma) に関するニュースは？">
-<strong>肺がん (small cell lung carcinoma)</strong> には現在 <strong>46 件</strong>の関連ニュースと 16 件の関連医薬品があります。
+<p class="key-answer" data-question="小細胞肺癌 (small cell lung carcinoma) に関するニュースは？">
+<strong>小細胞肺癌 (small cell lung carcinoma)</strong> には現在 <strong>47 件</strong>の関連ニュースと 16 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「肺がん」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「小細胞肺癌」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -52,7 +52,15 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 関連ニュース（46 件）
+## 関連ニュース（47 件）
+
+### [非小細胞肺癌（ドライバー遺伝子陽性）［私の治療］](https://news.google.com/rss/articles/CBMiYEFVX3lxTE00LWE5dmx4bUhnc0hra3lsUjR2ME1MRXJfekl2QWRobEhuQmRnN0VmMTVlVkxwSEpCa3hSa2xxb0FkX2M4eXhMdEpubk9RNDRlRWp5WkNXdlAwS0hsNWtrQQ?oc=5)
+
+2026-12-24
+
+出典: [日本医事新報社](https://news.google.com/rss/articles/CBMiYEFVX3lxTE00LWE5dmx4bUhnc0hra3lsUjR2ME1MRXJfekl2QWRobEhuQmRnN0VmMTVlVkxwSEpCa3hSa2xxb0FkX2M4eXhMdEpubk9RNDRlRWp5WkNXdlAwS0hsNWtrQQ?oc=5)
+
+---
 
 ### [日本肺がん市場、2035年に137億8,063万米ドルへ拡大予測 個別化医療と次世代抗がん剤が変える製薬・医療産業の成長戦略](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqR3l4SGZ3TkZKVThrQXNWamV3WG1nTHh2UFlaa3dTcHNBM1VSd1FNZTN6MWk1cDdMWjV1dm1LZHdGeUlwWkVBdmpzTU1ZT1U?oc=5)
 

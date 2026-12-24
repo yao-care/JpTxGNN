@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Ustekinumab に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/ustekinumab/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-24
 ---
 
 # Ustekinumab 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Ustekinumab に関するニュースは？">
-<strong>Ustekinumab</strong> には現在 <strong>32 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Ustekinumab</strong> には現在 <strong>33 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/ustekinumab/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（32 件）
+## 関連ニュース（33 件）
+
+### [【TV朝鮮】故チョン・ジュヨン会長も患った関節炎](https://news.google.com/rss/articles/CBMihwFBVV95cUxOVy1Wa0YwWFZBZVRXTVZ4Y3RadHcydm1lbzZLTGlrWE13WnVFd3NwVDFuVF9CbXp4NFZEZ2tLYTY3OHl6RnAxeU9aYnF2eGFkWlRuNjFwYmlQc2k5dFFWdlFhcGRXclp5ZnA1RDJPNGlxMVBRdm9oT3dueWZJbDNqTzE1NTRmQWs?oc=5)
+
+2026-12-21 <span class="news-indication-tag">関節炎</span>
+
+<span class="news-basis">対応：「関節炎」→ 既存の適応症</span>
+
+出典: [조선일보](https://news.google.com/rss/articles/CBMihwFBVV95cUxOVy1Wa0YwWFZBZVRXTVZ4Y3RadHcydm1lbzZLTGlrWE13WnVFd3NwVDFuVF9CbXp4NFZEZ2tLYTY3OHl6RnAxeU9aYnF2eGFkWlRuNjFwYmlQc2k5dFFWdlFhcGRXclp5ZnA1RDJPNGlxMVBRdm9oT3dueWZJbDNqTzE1NTRmQWs?oc=5)
+
+---
 
 ### [日本乾癬性疾患協会が小児向け啓発冊子を制作し世界乾癬デーに無料公開へ - Dellows News](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9WckdEblBldkF4bm52bTJsX2ZOYVR3TnpsaXg0RHFrYUFJRTF2YmVsanM1UUR3ZERtM2M4ekJoRmtNRk8zUDFOT1YxOHNCMV96UHg5M0wwMnlJeGpvVUE?oc=5)
 

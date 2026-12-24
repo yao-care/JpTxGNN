@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Amantadine に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/amantadine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Amantadine 関連ニュース
@@ -38,13 +38,23 @@ last_modified_at: 2026-12-23
 
 ## 関連ニュース（50 件）
 
-### [【インフルエンザ／山形】患者数843人（前週比-153人） 置賜・最上・村山は警報レベル｜ニュース](https://news.google.com/rss/articles/CBMic0FVX3lxTFBqWmwzRWg2Z3VFOGNka3lWRC1xMmJiM0dMQkZkZVRBMXpQUzlwWjN2WDVYRS1uZHhDNUg4ZS1XUThRTS1sU2xDTVpUdmM4SjNpMmtYUEV2STg4eGJMcUZ4Y0llVHR0WWlGRU5sTVh4VUl5WEE?oc=5)
+### [気温が急激に低下するにつれ、インフルエンザを軽視してはいけません。](https://news.google.com/rss/articles/CBMic0FVX3lxTE5VUDA4NlRaVTRRcXY2NU9QTVlGbjA5VnJFS1VELVZxZ25CbXFrQUtMZUE1SWhZSElORlFySGdQbmJkX0U0Q1dlaFBDQ2tHcDQ3b1NmaWh4OG9Ha1FIYnpGZGNUbDJZLU9zVDZVRXVzYWNHX28?oc=5)
+
+2026-12-24 <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMic0FVX3lxTE5VUDA4NlRaVTRRcXY2NU9QTVlGbjA5VnJFS1VELVZxZ25CbXFrQUtMZUE1SWhZSElORlFySGdQbmJkX0U0Q1dlaFBDQ2tHcDQ3b1NmaWh4OG9Ha1FIYnpGZGNUbDJZLU9zVDZVRXVzYWNHX28?oc=5)
+
+---
+
+### [【インフルエンザ／山形】患者数843人（前週比-153人） 置賜・最上・村山は警報レベル - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9WVUJDVHFCRjdOSGNucEFDTWhjcy1PcWhrT08weGt0bDZCSnBCQ1BEQXJZMjZydFNQQ0tSa3QyT0hVbFBQU25yUE5pUkJfNklKOFdNRjBDSUk4VkdIdzc3TEd0VWNGR3ZIOEEyU0lR?oc=5)
 
 2026-12-23 <span class="news-indication-tag">インフルエンザ</span>
 
 <span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
 
-出典: [さくらんぼテレビ](https://news.google.com/rss/articles/CBMic0FVX3lxTFBqWmwzRWg2Z3VFOGNka3lWRC1xMmJiM0dMQkZkZVRBMXpQUzlwWjN2WDVYRS1uZHhDNUg4ZS1XUThRTS1sU2xDTVpUdmM4SjNpMmtYUEV2STg4eGJMcUZ4Y0llVHR0WWlGRU5sTVh4VUl5WEE?oc=5)
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9WVUJDVHFCRjdOSGNucEFDTWhjcy1PcWhrT08weGt0bDZCSnBCQ1BEQXJZMjZydFNQQ0tSa3QyT0hVbFBQU25yUE5pUkJfNklKOFdNRjBDSUk4VkdIdzc3TEd0VWNGR3ZIOEEyU0lR?oc=5) · [さくらんぼテレビ](https://news.google.com/rss/articles/CBMic0FVX3lxTFBqWmwzRWg2Z3VFOGNka3lWRC1xMmJiM0dMQkZkZVRBMXpQUzlwWjN2WDVYRS1uZHhDNUg4ZS1XUThRTS1sU2xDTVpUdmM4SjNpMmtYUEV2STg4eGJMcUZ4Y0llVHR0WWlGRU5sTVh4VUl5WEE?oc=5)
 
 ---
 
@@ -525,16 +535,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
 
 出典: [SODANE](https://news.google.com/rss/articles/CBMiY0FVX3lxTE85UHpUQWRuOUNfWnBsU2FRXzVEUGdBUTFFSEJhaVZiWVhzdEpKbU9EeXh6Q2p5T2hxSXVlVmVjZlNCSk12Z2NrV01UZHhwa2NXQnNfdmp3ZTVYWWNjR0s2bTd4aw?oc=5)
-
----
-
-### [「白血病」闘病中のネイボール、今年２度インフルエンザ罹患し「落ちた免疫力を実感」告白 (2026年12月11日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE43QlphaWJWUk9vX3J2LXRfbnlDekR5cFF4clg5cllzUUpwRG1sbU9YV21YNW5SUWZFSldhREtGdmRQMkF5bWwyVkpPT21hdjhyUmQzeC13Wmg5M1BBdkE?oc=5)
-
-2026-12-11 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE43QlphaWJWUk9vX3J2LXRfbnlDekR5cFF4clg5cllzUUpwRG1sbU9YV21YNW5SUWZFSldhREtGdmRQMkF5bWwyVkpPT21hdjhyUmQzeC13Wmg5M1BBdkE?oc=5)
 
 ---
 

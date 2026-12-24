@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "腎細胞がん (clear cell renal carcinoma) 関連ニュース"
+title: "腎臓がん (clear cell renal carcinoma) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "腎細胞がん (clear cell renal carcinoma) に関する健康ニュース。ニュース 10 件、関連医薬品 1 件。"
+description: "腎臓がん (clear cell renal carcinoma) に関する健康ニュース。ニュース 11 件、関連医薬品 1 件。"
 permalink: /news/clear-cell-renal-carcinoma/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-24
 ---
 
-# 腎細胞がん (clear cell renal carcinoma) 関連ニュース
+# 腎臓がん (clear cell renal carcinoma) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="腎細胞がん (clear cell renal carcinoma) に関するニュースは？">
-<strong>腎細胞がん (clear cell renal carcinoma)</strong> には現在 <strong>10 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<p class="key-answer" data-question="腎臓がん (clear cell renal carcinoma) に関するニュースは？">
+<strong>腎臓がん (clear cell renal carcinoma)</strong> には現在 <strong>11 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「腎細胞がん」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「腎臓がん」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-15
 </ul>
 </div>
 
-## 関連ニュース（10 件）
+## 関連ニュース（11 件）
+
+### [がん：腎臓がんにおける腫瘍–CAF–T細胞クロストークを再現する腫瘍アセンブロイド - Nature Asia](https://news.google.com/rss/articles/CBMimgRBVV95cUxPMXZXNzBPaDRreUQ4UE9KeEtLQ1U5UVBNdTYwcVgwcEVmZ1N4N3FqRlhPZ0NLREdjaEoxei01emQyc05oQklTT3hQakU3UnhjMzBBT0VtWEVBUi05aXRPblZqVU9SMk5ldU9oYTk1RTRaTnQzM1d5a3BmTkpjVVhTaUNCWEYzTEVBNExGLVhFem5xNFdPQm9VbExQQWZrMThXR2lqVmZIMER5WlBTNWMtcHhiT2tBNkVSTXIwWnUwTS03SUg4ZllJZS1LUG12SDNJSEd4SEFiYnBVUmxjUU9xR3hkajlQNHVWZ3NVZjhpeUxMNk13NGxHQ2R3WjhOdkdqbGJudFE4TDlSaE9RZ2tXVFZEb19iazJOeVVsSHBnOFRpSkhoLWNrb0VHNTFpZ01pUFI5RmxneDdwR1dCTEVuUFoxa0EzaGcyVkZBbThXZjJCTTNSa2pBS191X3laVkVCS0FNYzFqZ1VLM1N6T3dINGpFWkRtb0o3LThaWnU3ZnNPaXdlS256dFI0azNKdWgxdWRlRThiTHpuQkFzMzk5ZVpDalZUaC1ycEZnQ1Q5ZE9iTjZlRDM3Yll4UmtwSWw5RHBBVnNaVWRPTkdleXJaMzl6Z05ZMFktR3J1Z1hXYjZoclNqTmEzN2NBcVhTSGVGSW5GSE10Ym5DRllKNFJaVXc0RHVxR2kzT1JzRHVCaERMS3liRkNOamRR?oc=5)
+
+2026-12-24
+
+出典: [Nature Asia](https://news.google.com/rss/articles/CBMimgRBVV95cUxPMXZXNzBPaDRreUQ4UE9KeEtLQ1U5UVBNdTYwcVgwcEVmZ1N4N3FqRlhPZ0NLREdjaEoxei01emQyc05oQklTT3hQakU3UnhjMzBBT0VtWEVBUi05aXRPblZqVU9SMk5ldU9oYTk1RTRaTnQzM1d5a3BmTkpjVVhTaUNCWEYzTEVBNExGLVhFem5xNFdPQm9VbExQQWZrMThXR2lqVmZIMER5WlBTNWMtcHhiT2tBNkVSTXIwWnUwTS03SUg4ZllJZS1LUG12SDNJSEd4SEFiYnBVUmxjUU9xR3hkajlQNHVWZ3NVZjhpeUxMNk13NGxHQ2R3WjhOdkdqbGJudFE4TDlSaE9RZ2tXVFZEb19iazJOeVVsSHBnOFRpSkhoLWNrb0VHNTFpZ01pUFI5RmxneDdwR1dCTEVuUFoxa0EzaGcyVkZBbThXZjJCTTNSa2pBS191X3laVkVCS0FNYzFqZ1VLM1N6T3dINGpFWkRtb0o3LThaWnU3ZnNPaXdlS256dFI0azNKdWgxdWRlRThiTHpuQkFzMzk5ZVpDalZUaC1ycEZnQ1Q5ZE9iTjZlRDM3Yll4UmtwSWw5RHBBVnNaVWRPTkdleXJaMzl6Z05ZMFktR3J1Z1hXYjZoclNqTmEzN2NBcVhTSGVGSW5GSE10Ym5DRllKNFJaVXc0RHVxR2kzT1JzRHVCaERMS3liRkNOamRR?oc=5)
+
+---
 
 ### [腎細胞がんステージ4、闘病を経てたどり着いた無理のない生活](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5EV2hFQ29PRDhDQ0hvSFlKSW13X1N0TDdtaXE5dncyZDRLWVdpRW1qdS10MFE1UGpic0NLRE96YTNaTVdfQ1c3dGFUMVBSZGNWMXVz?oc=5)
 

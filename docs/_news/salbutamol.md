@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Salbutamol に関する健康ニュース。予測適応症 8 件。"
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Salbutamol 関連ニュース
@@ -42,6 +42,26 @@ last_modified_at: 2026-12-23
 
 ## 関連ニュース（50 件）
 
+### [「急性骨髄性白血病」の初期症状は風邪に似ている？見逃したくない“前兆”](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBndTJqR3B3Zk1oYzM4LVByVklvem1wOVdYQ3FUVl9tNnlfaTF1VjNBWHZfUlJ0V2RpWGhFbThLQXpKblpna19SeUJxbjZSX0tKeDZVbEJzNno2M3g5cEVn?oc=5)
+
+2026-12-24 <span class="news-indication-tag">骨髄性白血病</span> <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">慢性骨髄性白血病</span>
+
+<span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBndTJqR3B3Zk1oYzM4LVByVklvem1wOVdYQ3FUVl9tNnlfaTF1VjNBWHZfUlJ0V2RpWGhFbThLQXpKblpna19SeUJxbjZSX0tKeDZVbEJzNno2M3g5cEVn?oc=5)
+
+---
+
+### [極度の寒さは、四肢の末端壊死や、自己免疫疾患を持つ人におけるアナフィラキシーショックを引き起こす可能性がある。](https://news.google.com/rss/articles/CBMingFBVV95cUxNWFdoREx5MTNiQU5MbjZxMlh4eVlacllXWHMxdFBsZldnUGNtNm1vM3BMNXJwVHZubEEwNldLQmVNTVBjWk1BMHRQS0oxR2xBZ3h4Vk1NWmZYWlpEUXMybllWSU1sbmVSU3lkX1NLN1lGMFhWNk9Ca29rM29NdHN1M1Q3cjV3SE9jOXhVM1ZPN2o4T3dTVnVlOHhRSXg4UQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">アナフィラキシーショック</span>
+
+<span class="news-basis">対応：「アナフィラキシーショック」→ 予測適応症「anaphylaxis」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNWFdoREx5MTNiQU5MbjZxMlh4eVlacllXWHMxdFBsZldnUGNtNm1vM3BMNXJwVHZubEEwNldLQmVNTVBjWk1BMHRQS0oxR2xBZ3h4Vk1NWmZYWlpEUXMybllWSU1sbmVSU3lkX1NLN1lGMFhWNk9Ca29rM29NdHN1M1Q3cjV3SE9jOXhVM1ZPN2o4T3dTVnVlOHhRSXg4UQ?oc=5)
+
+---
+
 ### [鳥取県 A群溶血性レンサ球菌咽頭炎の警報発令 流行が拡大するおそれ 水痘警報は引き続き発令中（日本海テレビ）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5sdG9mRDlfeVJLWGlqSGZsdExFaTNNdU5tLXNUNTdEYVVsYUNXM2U2NEREbDdmYmg2UU0xY3h1ejN6REdWNGJla1o3bFFWaWZMcnJCTVh1WWtETTJyT0FYelFVU2FKUHBLdzhVa2pINlZyb0pTSW1uRXFYSTdtWVk?oc=5)
 
 2026-12-23 <span class="news-indication-tag">咽頭炎</span>
@@ -49,6 +69,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">対応：「咽頭炎」→ 予測適応症「咽頭炎 (pharyngitis)」（L5）</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5sdG9mRDlfeVJLWGlqSGZsdExFaTNNdU5tLXNUNTdEYVVsYUNXM2U2NEREbDdmYmg2UU0xY3h1ejN6REdWNGJla1o3bFFWaWZMcnJCTVh1WWtETTJyT0FYelFVU2FKUHBLdzhVa2pINlZyb0pTSW1uRXFYSTdtWVk?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOVVZFeWt3VlhLUFRVRUNYZmhyY0tGc1ZWSVZYR1JiQjhUM1pxTkQwQXhtbHBFVjRvUjBGQ0VqX0NJMU1wODE2QTRQMS1ZMUo4ZW9UQ2dEMkFvbWpWbURTU2RGM1lENm4tZmoteWdabmoybW9HODAzQ1U0cGFyUEVqeFVBV0xmb0pZTlNTWXZB?oc=5)
+
+---
+
+### [レンサ球菌咽頭炎の患者が増加 直近３週間、過去１０年最多ペース 岡山県内](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IaW16ZUxBM2gtRzlGMGEtQ1UtQ2VGNkEyNjFRczRMUjkwcDlqeU1kZUxXMDVDTTJOSUViQjhhT3I0RUhZM1NKdG1xcWtPbHNZS0xWZXZLWjJ1SHRteGVJLWJUTTU2Z3M?oc=5)
+
+2026-12-23 <span class="news-indication-tag">咽頭炎</span>
+
+<span class="news-basis">対応：「咽頭炎」→ 予測適応症「咽頭炎 (pharyngitis)」（L5）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IaW16ZUxBM2gtRzlGMGEtQ1UtQ2VGNkEyNjFRczRMUjkwcDlqeU1kZUxXMDVDTTJOSUViQjhhT3I0RUhZM1NKdG1xcWtPbHNZS0xWZXZLWjJ1SHRteGVJLWJUTTU2Z3M?oc=5)
 
 ---
 
@@ -132,16 +162,6 @@ last_modified_at: 2026-12-23
 
 ---
 
-### [その発熱、本当にただの風邪？ 国内で再流行の「エムポックス（サル痘）」、症状・潜伏期間・感染経路（All About）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5WWVJ6Q2w1ZGFxWlM5aXZrTGhqR0NpcTBWSzJTcndrOXVycmE5SXo0LTNfSXRWcXBYakM3aGtPeFQ2WkYzQTZ1ODR5dm9Hb3NKbU1uMnJqMHE2b3BHTkg0SG80X29hZ2wwOUFjUDU5Rk13MlpibVZyanNmcUdWTGs?oc=5)
-
-2026-12-19 <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5WWVJ6Q2w1ZGFxWlM5aXZrTGhqR0NpcTBWSzJTcndrOXVycmE5SXo0LTNfSXRWcXBYakM3aGtPeFQ2WkYzQTZ1ODR5dm9Hb3NKbU1uMnJqMHE2b3BHTkg0SG80X29hZ2wwOUFjUDU5Rk13MlpibVZyanNmcUdWTGs?oc=5)
-
----
-
 ### [その発熱、本当にただの風邪？ 国内で再流行の「エムポックス（サル痘）」、症状・潜伏期間・感染経路](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1LNTVocHFVUmxLR3VEbmZ1TTd6aEQtb3pOcDFTajl5Qkp0Q3dfZlE1VUxDWHhNRW0wSVVLUmZLVUU0cjdtUWxLWGVkUQ?oc=5)
 
 2026-12-19 <span class="news-indication-tag">風邪</span>
@@ -149,6 +169,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
 
 出典: [モデルプレス](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1LNTVocHFVUmxLR3VEbmZ1TTd6aEQtb3pOcDFTajl5Qkp0Q3dfZlE1VUxDWHhNRW0wSVVLUmZLVUU0cjdtUWxLWGVkUQ?oc=5)
+
+---
+
+### [その発熱、本当にただの風邪？ 国内で再流行の「エムポックス（サル痘）」、症状・潜伏期間・感染経路（All About）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5WWVJ6Q2w1ZGFxWlM5aXZrTGhqR0NpcTBWSzJTcndrOXVycmE5SXo0LTNfSXRWcXBYakM3aGtPeFQ2WkYzQTZ1ODR5dm9Hb3NKbU1uMnJqMHE2b3BHTkg0SG80X29hZ2wwOUFjUDU5Rk13MlpibVZyanNmcUdWTGs?oc=5)
+
+2026-12-19 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5WWVJ6Q2w1ZGFxWlM5aXZrTGhqR0NpcTBWSzJTcndrOXVycmE5SXo0LTNfSXRWcXBYakM3aGtPeFQ2WkYzQTZ1ODR5dm9Hb3NKbU1uMnJqMHE2b3BHTkg0SG80X29hZ2wwOUFjUDU5Rk13MlpibVZyanNmcUdWTGs?oc=5)
 
 ---
 
@@ -289,16 +319,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">対応：「かぜ」→ 予測適応症「風邪 (common cold)」（L5）</span>
 
 出典: [https://momono.info/](https://news.google.com/rss/articles/CBMiSkFVX3lxTFBINlg3LV9xdTIzTTRheGNSUkJwOTB1NnpXOExMLTdCWVVnS2RJX2ZuQW9yZ05Dd2pmWDFkWmJtLURZS2VVVV8xU3dR?oc=5)
-
----
-
-### [レンサ球菌咽頭炎の患者が増加 直近３週間、過去１０年最多ペース 岡山県内](https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zYmJkcE9KeUpCTExncmU1UEN2bkh4YmF4elBYcUUxQzFiLUNPdW55N1Blb2hkSHFVRURvVkhkU05oS0pjdHNmVnduOTJzYTNiUXc?oc=5)
-
-2026-12-16 <span class="news-indication-tag">咽頭炎</span>
-
-<span class="news-basis">対応：「咽頭炎」→ 予測適応症「咽頭炎 (pharyngitis)」（L5）</span>
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zYmJkcE9KeUpCTExncmU1UEN2bkh4YmF4elBYcUUxQzFiLUNPdW55N1Blb2hkSHFVRURvVkhkU05oS0pjdHNmVnduOTJzYTNiUXc?oc=5) · [山陽新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IaW16ZUxBM2gtRzlGMGEtQ1UtQ2VGNkEyNjFRczRMUjkwcDlqeU1kZUxXMDVDTTJOSUViQjhhT3I0RUhZM1NKdG1xcWtPbHNZS0xWZXZLWjJ1SHRteGVJLWJUTTU2Z3M?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">対応：「咽頭炎」→ 予測適応症「咽頭炎 (pharyngitis)」（L5）</span>
 
 出典: [佐賀新聞](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RQ09QTF9HUVdOZTRHSjhJSGFlSHNDYlhZR3JyUHo2YWR5amh5ZEQzWGdhcTcxVVFfODhkSy1JdHVscmdCbHZLWlItX2czd3JCYjBSQi1ncF9sWTQ2NHNYTTdDckw?oc=5)
-
----
-
-### [冬の呼吸器疾患予防：免疫力を高め、危険な兆候を見逃さないようにしましょう。](https://news.google.com/rss/articles/CBMingFBVV95cUxPYmFTLWlYT1pEZGdFVWRXWGNvVHE2RmJHZXhBWU5OT2Z2blZmOWJZRW5qVDg5SGJzUFBwWU5MSU5CeFNqeG1mQzY0dEZoaGx6LVk4ZHc2Qmw4UVBFV19udXprODB5QUk2aHJHVE02emdOTVJqNEM1cm9ZX3NDcjc4X2ZiYVBpVWZvN2VnSnpYY0xqREhJeHZhd3ZsMy03dw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPYmFTLWlYT1pEZGdFVWRXWGNvVHE2RmJHZXhBWU5OT2Z2blZmOWJZRW5qVDg5SGJzUFBwWU5MSU5CeFNqeG1mQzY0dEZoaGx6LVk4ZHc2Qmw4UVBFV19udXprODB5QUk2aHJHVE02emdOTVJqNEM1cm9ZX3NDcjc4X2ZiYVBpVWZvN2VnSnpYY0xqREhJeHZhd3ZsMy03dw?oc=5)
-
----
-
-### [RSウイルス「抗体製剤」来年4月にも定期接種開始へ 赤ちゃん重症化の恐れ おたふくかぜワクチンも定期接種化の方針 厚労省](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LQXV0MFoyTC1nTXZZallJV2FseDFxYjZrYTAzMjk4ZUpqQlFINEFrNkl3MDktMWFTNDBTNGtsYnU0eWs2NE9nbzNkSW9Tb0s0eTJMdlFQQ2I2UnNy?oc=5)
-
-2026-12-14 <span class="news-indication-tag">かぜ</span>
-
-<span class="news-basis">対応：「かぜ」→ 予測適応症「風邪 (common cold)」（L5）</span>
-
-出典: [Infoseek](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LQXV0MFoyTC1nTXZZallJV2FseDFxYjZrYTAzMjk4ZUpqQlFINEFrNkl3MDktMWFTNDBTNGtsYnU0eWs2NE9nbzNkSW9Tb0s0eTJMdlFQQ2I2UnNy?oc=5)
 
 ---
 

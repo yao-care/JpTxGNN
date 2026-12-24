@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ヘモレックス軟膏 に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/hydrocortisone/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # ヘモレックス軟膏 関連ニュース
@@ -50,6 +50,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">対応：「円形脱毛症」→ 予測適応症「円形脱毛症 (alopecia areata)」（L3）</span>
 
 出典: [Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTE9LbUdlT1gtdUdfV0pGemYxbjlYZlRHaE5XY2dUT3ZCUjdJNHF3TG1rcm5pd0RjUjVMRUN2elNWSHR0TGhnR05ZT1c2TXVNQmhjXzlKUjk4TXh0dnQySWFtRUllbF9UcGE1ODNrQWFuS3o?oc=5)
+
+---
+
+### [【TV朝鮮】故チョン・ジュヨン会長も患った関節炎](https://news.google.com/rss/articles/CBMihwFBVV95cUxOVy1Wa0YwWFZBZVRXTVZ4Y3RadHcydm1lbzZLTGlrWE13WnVFd3NwVDFuVF9CbXp4NFZEZ2tLYTY3OHl6RnAxeU9aYnF2eGFkWlRuNjFwYmlQc2k5dFFWdlFhcGRXclp5ZnA1RDJPNGlxMVBRdm9oT3dueWZJbDNqTzE1NTRmQWs?oc=5)
+
+2026-12-21 <span class="news-indication-tag">関節炎</span>
+
+<span class="news-basis">対応：「関節炎」→ 既存の適応症</span>
+
+出典: [조선일보](https://news.google.com/rss/articles/CBMihwFBVV95cUxOVy1Wa0YwWFZBZVRXTVZ4Y3RadHcydm1lbzZLTGlrWE13WnVFd3NwVDFuVF9CbXp4NFZEZ2tLYTY3OHl6RnAxeU9aYnF2eGFkWlRuNjFwYmlQc2k5dFFWdlFhcGRXclp5ZnA1RDJPNGlxMVBRdm9oT3dueWZJbDNqTzE1NTRmQWs?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UNlB4V1VCSXctWGMwcXBRQXczSGtOWll2X2NNSnB1elZhcTV1bGozcnQ2WXQtaEI1UmNzUGxJeGpoejZ1N0M5ak45dmx5QTlRRmFCeXFOSzNMYXgxdnVJ?oc=5)
-
----
-
-### [「髪があってもなくても」円形脱毛症を公表したWWE女子選手、リングで頭を剃る……外見の完璧さを求める風潮に訴え - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTFBnTS05YlhXRllkX0hLNXg4XzdzYktidjBERXRpb0NPcGEwSWlETGU5aU9jN3J6Q2FXaGhLMlQ0Nm9sSzh1QTJHZDNicUFLOXBnalY0NXBnZWFTank2eEVIMjQ3TkdXLUVPU0NvSkFR?oc=5)
-
-2026-12-01 <span class="news-indication-tag">円形脱毛症</span>
-
-<span class="news-basis">対応：「円形脱毛症」→ 予測適応症「円形脱毛症 (alopecia areata)」（L3）</span>
-
-出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTFBnTS05YlhXRllkX0hLNXg4XzdzYktidjBERXRpb0NPcGEwSWlETGU5aU9jN3J6Q2FXaGhLMlQ0Nm9sSzh1QTJHZDNicUFLOXBnalY0NXBnZWFTank2eEVIMjQ3TkdXLUVPU0NvSkFR?oc=5) · [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WZXF6N3M0OGtpbXY1NlpBVTBMSzBiZW1DZF81dFNJaXd3WnVZZUV1SV9laXNaX0ZtTzRoNzBnQmZJWFhRcmJPeDBpUHV2Q016TDRHUEplQzNzNG1IRVczYTlEb3I?oc=5)
 
 ---
 

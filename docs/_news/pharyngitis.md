@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "咽頭炎 (pharyngitis) に関する健康ニュース。ニュース 9 件、関連医薬品 4 件。"
 permalink: /news/pharyngitis/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # 咽頭炎 (pharyngitis) 関連ニュース
@@ -50,6 +50,14 @@ last_modified_at: 2026-12-23
 
 ---
 
+### [レンサ球菌咽頭炎の患者が増加 直近３週間、過去１０年最多ペース 岡山県内](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IaW16ZUxBM2gtRzlGMGEtQ1UtQ2VGNkEyNjFRczRMUjkwcDlqeU1kZUxXMDVDTTJOSUViQjhhT3I0RUhZM1NKdG1xcWtPbHNZS0xWZXZLWjJ1SHRteGVJLWJUTTU2Z3M?oc=5)
+
+2026-12-23
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IaW16ZUxBM2gtRzlGMGEtQ1UtQ2VGNkEyNjFRczRMUjkwcDlqeU1kZUxXMDVDTTJOSUViQjhhT3I0RUhZM1NKdG1xcWtPbHNZS0xWZXZLWjJ1SHRteGVJLWJUTTU2Z3M?oc=5)
+
+---
+
 ### [Ａ群溶血性連鎖球菌咽頭炎警報 鳥取県内](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBSUVpLS1lId3ZKSXBhYWhhd2RCTFdvX290UmtrZFJnZnZkeHUxUTZPYUR0eDRsQ2RqVUVJVHRPZnZvbEZKd1V4ZmpHSV9meEYy?oc=5)
 
 2026-12-23
@@ -79,14 +87,6 @@ last_modified_at: 2026-12-23
 2026-12-21
 
 出典: [山形新聞](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vLXB3Zl9SMEJoODlncEZVX0d3X2gwQUhKQW1NVko1LXpNbDFNX0VPS2VvMjkwV01JNXVpY1N4aXM0MXVlOTBmQlNENjdVc0dYdmI3dmE3NWl0eVNSYjFBX01fRks?oc=5)
-
----
-
-### [レンサ球菌咽頭炎の患者が増加 直近３週間、過去１０年最多ペース 岡山県内](https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zYmJkcE9KeUpCTExncmU1UEN2bkh4YmF4elBYcUUxQzFiLUNPdW55N1Blb2hkSHFVRURvVkhkU05oS0pjdHNmVnduOTJzYTNiUXc?oc=5)
-
-2026-12-16
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zYmJkcE9KeUpCTExncmU1UEN2bkh4YmF4elBYcUUxQzFiLUNPdW55N1Blb2hkSHFVRURvVkhkU05oS0pjdHNmVnduOTJzYTNiUXc?oc=5) · [山陽新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IaW16ZUxBM2gtRzlGMGEtQ1UtQ2VGNkEyNjFRczRMUjkwcDlqeU1kZUxXMDVDTTJOSUViQjhhT3I0RUhZM1NKdG1xcWtPbHNZS0xWZXZLWjJ1SHRteGVJLWJUTTU2Z3M?oc=5)
 
 ---
 

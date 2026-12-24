@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Travoprost に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/travoprost/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Travoprost 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Travoprost に関するニュースは？">
-<strong>Travoprost</strong> には現在 <strong>39 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Travoprost</strong> には現在 <strong>38 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（39 件）
+## 関連ニュース（38 件）
+
+### [高リスクの40歳未満のスタチン、5年で差は0.52ポイント｜香港の観察研究](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UeFZ1NExEemdONXc2QVFQV1k5MTB1dHRuejZxeDFtSTRvY2xiX1RhUlNHMktzWFM1ZE0wTmdSZFRJbGx1a00zZGkteW9WblZQVS1fQW4zanFCU2lrUXBJ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">血管疾患</span>
+
+<span class="news-basis">対応：「血管疾患」→ 予測適応症「血管疾患 (vascular disease)」（L5）</span>
+
+出典: [innovaTopia](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UeFZ1NExEemdONXc2QVFQV1k5MTB1dHRuejZxeDFtSTRvY2xiX1RhUlNHMktzWFM1ZE0wTmdSZFRJbGx1a00zZGkteW9WblZQVS1fQW4zanFCU2lrUXBJ?oc=5)
+
+---
 
 ### [［一条ゆかりさん］緑内障（１）目を酷使 初診で切開術](https://news.google.com/rss/articles/CBMibkFVX3lxTE1HOF9jblk2djFXM0ZGb0N6SmtMbXhxSVVuSEJMdTNWUWtfUHR6RDNYNF8tWUY5TnpTRjJTeFVBUllwUThjNVY2QmdKLW9wTnNBdGdEcjhlWGZCRWtjNVI1M2VRR1NuYkJFNTBlYlpB?oc=5)
 
@@ -411,26 +421,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「血管疾患」→ 予測適応症「血管疾患 (vascular disease)」（L5）</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQdUhkYTU3WlRBMU43SzVHQ0I0TDJIUkNzMElCS0gyRGFmblNVUVNvbFFXWFBJUVU5VHU1aDFaVkNrcWlOeVp0TUlwY0ZibFVZYTFyMVdmMGR3d2tMc1A2Zlk3U1lydmoxcGI5aGlyMDVjTjJpUEl0S0VrSm5obUpXUkFEc0JJRUo2QXFPOWgwbXdEWDRrMTRoM0d2YURMdw?oc=5)
-
----
-
-### [視神経細胞をシート化 東北大ｉＰＳ活用 緑内障新治療へ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tam5VNWJwUVprSldhRGNNUHpLb0pWbjFQcnF5WHItUjBBRXFFR2V6UEtQZ2I2dHA5amFKWnd4Q0NxQy1IVk5oZGwxVWMyT0k?oc=5)
-
-2026-11-24 <span class="news-indication-tag">緑内障</span>
-
-<span class="news-basis">対応：「緑内障」→ 既存の適応症</span>
-
-出典: [福島民報デジタル](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tam5VNWJwUVprSldhRGNNUHpLb0pWbjFQcnF5WHItUjBBRXFFR2V6UEtQZ2I2dHA5amFKWnd4Q0NxQy1IVk5oZGwxVWMyT0k?oc=5)
-
----
-
-### [【ヤフコメで話題】「iPS細胞による視神経再生研究に期待」「緑内障患者にとって希望の光」 - 新技術開発に寄せられる切実な声](https://news.google.com/rss/articles/CBMif0FVX3lxTE1zdVpJRjF4UVJKdXF3UTg2aE5wNnNXN1IyM1c2Tk9jUHU4NzBrakZvMmtobV9Za2hYUy1PaGZuRzRTV1dsanl3dElRSnJVb2JLQU81WkZfR0FOem83SXRRYUlmVlhFdllXU0NBTUlPNmFRM0o3UW0xMHhQSUxNLTQ?oc=5)
-
-2026-11-24 <span class="news-indication-tag">緑内障</span>
-
-<span class="news-basis">対応：「緑内障」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1zdVpJRjF4UVJKdXF3UTg2aE5wNnNXN1IyM1c2Tk9jUHU4NzBrakZvMmtobV9Za2hYUy1PaGZuRzRTV1dsanl3dElRSnJVb2JLQU81WkZfR0FOem83SXRRYUlmVlhFdllXU0NBTUlPNmFRM0o3UW0xMHhQSUxNLTQ?oc=5)
 
 ---
 

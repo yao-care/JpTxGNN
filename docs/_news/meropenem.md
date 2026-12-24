@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Meropenem に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/meropenem/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Meropenem 関連ニュース
@@ -41,6 +41,26 @@ last_modified_at: 2026-12-23
 
 ## 関連ニュース（50 件）
 
+### [子どもへの肺炎球菌ワクチンの無料接種を実施する。](https://news.google.com/rss/articles/CBMigwFBVV95cUxNU0RWWE9JWElBNTdGTGNWQW83Yi1yWG0teVpheVcxejdNdnAyS214ajRqeEF1WmlqbHBFZzhGbl9obEJVLVJweVVQZUluSk1OY0FIdFVNa1ExZTJUcVFFaGpVYkRhUU1HX3ZsMHctREhVbXc1Q0ZOVFlWdUQ2RzNYV0ptdw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxNU0RWWE9JWElBNTdGTGNWQW83Yi1yWG0teVpheVcxejdNdnAyS214ajRqeEF1WmlqbHBFZzhGbl9obEJVLVJweVVQZUluSk1OY0FIdFVNa1ExZTJUcVFFaGpVYkRhUU1HX3ZsMHctREhVbXc1Q0ZOVFlWdUQ2RzNYV0ptdw?oc=5)
+
+---
+
+### [採血前に敗血症リスクを4段階判定、救急トリアージ9項目のスコア - The Medical AI Times](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBHbjc4a1loTWlDYUlEektMaEJ6SGEtTkZvcHdNNU45VG9od0VyMWVkVk8wY3JpMmliRWM5SkRCYV9rMWlQQmQ1dkc3bjIxZDda?oc=5)
+
+2026-12-24 <span class="news-indication-tag">敗血症</span>
+
+<span class="news-basis">対応：「敗血症」→ 既存の適応症</span>
+
+出典: [The Medical AI Times](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBHbjc4a1loTWlDYUlEektMaEJ6SGEtTkZvcHdNNU45VG9od0VyMWVkVk8wY3JpMmliRWM5SkRCYV9rMWlQQmQ1dkc3bjIxZDda?oc=5)
+
+---
+
 ### [幼児を対象とした肺炎球菌ワクチンの無料接種が開始されました。保護者の方は接種資格をご確認ください。](https://news.google.com/rss/articles/CBMipgFBVV95cUxNZi1nR0hUOElCRUw5V1cwMXdpc2dyUk5CcTZQY2t0eVEzN1BHT0F1aVJOYXRkMm85VmROZU56MWNybmJ0ZHg0c1VnWjVtSUZTMWxiVUZkcXhxMHhMeUVaLVVVRHdCWFJJSXJPczg4cEZ2bUZsVkMyUlA4UmNTVXNTbExlQkUzYnV6TGoyNDJ6ME50VUtkOGFLdEtYUlBrbjRnQTJ6RHFB?oc=5)
 
 2026-12-23 <span class="news-indication-tag">肺炎</span>
@@ -58,6 +78,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
 
 出典: [静岡新聞DIGITAL](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TbU81bG1wcm1ULUQtX2JfZ3E0N0RrOTZrbHMxMzFpOXFudjdaUTVQQUZoRndxSkNCNDcwdnhvOGM1NmJHdnhOQTRMV21UQQ?oc=5)
+
+---
+
+### [【TV朝鮮】故チョン・ジュヨン会長も患った関節炎](https://news.google.com/rss/articles/CBMihwFBVV95cUxOVy1Wa0YwWFZBZVRXTVZ4Y3RadHcydm1lbzZLTGlrWE13WnVFd3NwVDFuVF9CbXp4NFZEZ2tLYTY3OHl6RnAxeU9aYnF2eGFkWlRuNjFwYmlQc2k5dFFWdlFhcGRXclp5ZnA1RDJPNGlxMVBRdm9oT3dueWZJbDNqTzE1NTRmQWs?oc=5)
+
+2026-12-21 <span class="news-indication-tag">関節炎</span>
+
+<span class="news-basis">対応：「関節炎」→ 既存の適応症</span>
+
+出典: [조선일보](https://news.google.com/rss/articles/CBMihwFBVV95cUxOVy1Wa0YwWFZBZVRXTVZ4Y3RadHcydm1lbzZLTGlrWE13WnVFd3NwVDFuVF9CbXp4NFZEZ2tLYTY3OHl6RnAxeU9aYnF2eGFkWlRuNjFwYmlQc2k5dFFWdlFhcGRXclp5ZnA1RDJPNGlxMVBRdm9oT3dueWZJbDNqTzE1NTRmQWs?oc=5)
 
 ---
 
@@ -508,36 +538,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">対応：「関節リウマチ」→ 既存の適応症</span>
 
 出典: [千葉テレビ放送](https://news.google.com/rss/articles/CBMiX0FVX3lxTE93REFjNlI2MVNqUExtNzc0S1dKdUlyZ3lseS1SYWJpZXRxaGVrM3hBQmxraF9BVjJYUjdMZ1pva25MQV92UG1OYlVjNDZFYWNObWFGYXE0U0tmaTNEME9v?oc=5) · [共同通信PRワイヤー](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CaFB3aFdkMjR2dHhtaEtaR25abWN5SW5hNnVEYlpxSzdIOGI5SU0tRS1oN1U1MTFHbExJTG4wcGlrQ0RTTUI1Z1NXUDBzSjlhUHJtYjFfNGJLcjg?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXU3pReTZfUlczMGFScXFiNVJscl9HdUJUQ25nWHFDX0tIWjN4QVExRHZuQ01ITDhoQ21UMHFOUE9xR0RKM1dobXVKZkJGcWEyZVRwVnVvSFYxRHFpdW9FeEdR?oc=5)
-
----
-
-### [乾癬性関節炎がテーマ｜患者・家族向け無料オンライン講演会「第2回インスパイアセミナー」を2027年2月27日（土）に開催 - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE5SQ2lkVlFOdld3amxrNnZDd1B5VnJBMkYyYjRYMS13bThONTRsRU42VlJxenFtSGtZdVNMbjNRcEhzWFFkbEl4V1RvdlZUVEtUeWJvOTZ3SVRmeW5tSVcxdzRVUXpqS2dUbUE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">関節炎</span> <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">対応：「関節炎」→ 既存の適応症</span>
-
-出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE5SQ2lkVlFOdld3amxrNnZDd1B5VnJBMkYyYjRYMS13bThONTRsRU42VlJxenFtSGtZdVNMbjNRcEhzWFFkbEl4V1RvdlZUVEtUeWJvOTZ3SVRmeW5tSVcxdzRVUXpqS2dUbUE?oc=5)
-
----
-
-### [乾癬性関節炎がテーマの第2回インスパイアセミナー、2027年2月開催 - Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9rT3pmcnRMUEhOOHM4ZXZkZzZIQmlIeEZVUUhhVnN6MnBTdHMwLWhyZkxhSkgyWS1FNlZwOHhhcERZT3lNNUVj?oc=5)
-
-2026-12-03 <span class="news-indication-tag">関節炎</span> <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">対応：「関節炎」→ 既存の適応症</span>
-
-出典: [Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9rT3pmcnRMUEhOOHM4ZXZkZzZIQmlIeEZVUUhhVnN6MnBTdHMwLWhyZkxhSkgyWS1FNlZwOHhhcERZT3lNNUVj?oc=5)
-
----
-
-### [高齢者の肺炎球菌ワクチンはどうすべきか 定期接種の分類は医学的に間違い 日本では２０価より２１価が合理的](https://news.google.com/rss/articles/CBMibkFVX3lxTFBjSVFNMUx3TFhNY2JJMlFFZXQ0eUoyNU1XZTV6bFgzY2dRMm1qMG43ZFN0X25UOU93SlRWWHdNenIxeWN3ZnB0WFk3N0J3SFNCWGpSOWd0RXdpMnJtVFoxdV9MdXpmQWlTNS1OQ1hn?oc=5)
-
-2026-12-02 <span class="news-indication-tag">肺炎</span>
-
-<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMibkFVX3lxTFBjSVFNMUx3TFhNY2JJMlFFZXQ0eUoyNU1XZTV6bFgzY2dRMm1qMG43ZFN0X25UOU93SlRWWHdNenIxeWN3ZnB0WFk3N0J3SFNCWGpSOWd0RXdpMnJtVFoxdV9MdXpmQWlTNS1OQ1hn?oc=5)
 
 ---
 

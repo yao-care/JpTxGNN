@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "リウマトレックスカプセル２ｍｇ（選） に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/methotrexate/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # リウマトレックスカプセル２ｍｇ（選） 関連ニュース
@@ -40,6 +40,16 @@ last_modified_at: 2026-12-23
 </div>
 
 ## 関連ニュース（50 件）
+
+### [「急性骨髄性白血病」の初期症状は風邪に似ている？見逃したくない“前兆”](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBndTJqR3B3Zk1oYzM4LVByVklvem1wOVdYQ3FUVl9tNnlfaTF1VjNBWHZfUlJ0V2RpWGhFbThLQXpKblpna19SeUJxbjZSX0tKeDZVbEJzNno2M3g5cEVn?oc=5)
+
+2026-12-24 <span class="news-indication-tag">骨髄性白血病</span> <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">慢性骨髄性白血病</span>
+
+<span class="news-basis">対応：「骨髄性白血病」→ 既存の適応症；「慢性骨髄性白血病」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBndTJqR3B3Zk1oYzM4LVByVklvem1wOVdYQ3FUVl9tNnlfaTF1VjNBWHZfUlJ0V2RpWGhFbThLQXpKblpna19SeUJxbjZSX0tKeDZVbEJzNno2M3g5cEVn?oc=5)
+
+---
 
 ### [イナボリシブ 手術不能または再発乳がんで国内承認申請 中外製薬](https://news.google.com/rss/articles/CBMi2gJBVV95cUxQTUdmLVR3cE53X1hpX1N6NVVESm96dVl2RHQ4OWl1YlF2S2M3ZExPWV9XMzA3djRkYWJkRGVYTWx0S0E5bHBNZ19lbmdXU3VuMk0taEJyUWNPbVc5ZFViWFE1cktPNmlOUXVwY0xFY0NVQUtJaTU5Q2JXdjYtd0xJcW9ORGIwcEtPNzdZZld3aWNWSm1FMV9aN0ItVGFoa255dkE3LVoxdWV2WDJKZlRrNFN3Y1Z6eDAxR05WLXgycldXR3pXTTJSYm5BTnBGc1ZIeGZNaHFKc0ZTbGtYaHRIaTJCZ0pvZUhQa015WDBhNS1HaVRuX2xFbTc0Y1BBd25XclNsM0c2bUNRcWdRMnpuN2RZQ0JheEk2Y3RVS1Jnd2FuaVVXaXd6Rm9NeXllSldsLThJZ0VsN01jemQ0ZGgwY1dxelQwWUg0WW90N2tiYVlJWEZTQ3JpRE9R?oc=5)
 
@@ -158,6 +168,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
 
 出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE5kM0RPZ1lYVW80MmpQdHdwNnBzeU9rX2xnaS1HeWZkZzlDV0lVbU5EYzZ2RURUM0RSUVVWb0ttbTJ4bEVXaGpyemxndTdVdGNBMlhPeXUwRVhSUTFDbHFFT2ljZ3FDVENDTmgwb3FUQ2pQSnhl?oc=5)
+
+---
+
+### [【TV朝鮮】故チョン・ジュヨン会長も患った関節炎](https://news.google.com/rss/articles/CBMihwFBVV95cUxOVy1Wa0YwWFZBZVRXTVZ4Y3RadHcydm1lbzZLTGlrWE13WnVFd3NwVDFuVF9CbXp4NFZEZ2tLYTY3OHl6RnAxeU9aYnF2eGFkWlRuNjFwYmlQc2k5dFFWdlFhcGRXclp5ZnA1RDJPNGlxMVBRdm9oT3dueWZJbDNqTzE1NTRmQWs?oc=5)
+
+2026-12-21 <span class="news-indication-tag">関節炎</span>
+
+<span class="news-basis">対応：「関節炎」→ 既存の適応症</span>
+
+出典: [조선일보](https://news.google.com/rss/articles/CBMihwFBVV95cUxOVy1Wa0YwWFZBZVRXTVZ4Y3RadHcydm1lbzZLTGlrWE13WnVFd3NwVDFuVF9CbXp4NFZEZ2tLYTY3OHl6RnAxeU9aYnF2eGFkWlRuNjFwYmlQc2k5dFFWdlFhcGRXclp5ZnA1RDJPNGlxMVBRdm9oT3dueWZJbDNqTzE1NTRmQWs?oc=5)
 
 ---
 
@@ -518,26 +538,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">対応：「胃がん」→ 既存の適応症</span>
 
 出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDSGNvRng1Y2FBai1jZFNOUEJBT1JYTW1LbnRoSHJQMDJWZXZOTjczTUNWSmc3dWRtVHdoNjA3U3Y5cWptMThndjZNSTVCRlpaZFE?oc=5)
-
----
-
-### [発達による関節痛を疑い、診察で白血病と診断](https://news.google.com/rss/articles/CBMisAFBVV95cUxNTjdIM01fU0VZSzJTNjZwTXVZLUE0ZnpRRE5wOEdFR3QzU2R3djJFT0JtTFpXa0l2SVB4bndUdW5jb3pTekR6V0Zscjh0NWpiUFJKSTEtb2tMVVlwWnhWaGNtS1BvQllLbWxUbU8wVy1WNjQ4RF9fbDBhTlpNWWZBZXZqR2NER1NlZHptTmEwQXhoOFlid1E5SnI2a2pNa2JaWWN0TWRnLTczY0NmVFc3ag?oc=5)
-
-2026-12-16 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
-
-出典: [Laodong.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxNTjdIM01fU0VZSzJTNjZwTXVZLUE0ZnpRRE5wOEdFR3QzU2R3djJFT0JtTFpXa0l2SVB4bndUdW5jb3pTekR6V0Zscjh0NWpiUFJKSTEtb2tMVVlwWnhWaGNtS1BvQllLbWxUbU8wVy1WNjQ4RF9fbDBhTlpNWWZBZXZqR2NER1NlZHptTmEwQXhoOFlid1E5SnI2a2pNa2JaWWN0TWRnLTczY0NmVFc3ag?oc=5)
-
----
-
-### [韓美薬品の白血病薬、初期治験で奏効率82%](https://news.google.com/rss/articles/CBMigAFBVV95cUxPeWZVNXQtUVlNQmpNTkRteHVuZ1g0WkRFM0Y4MTdtd3Q4dXVZVWdKeDFBR3VyX1RHVDRaTVBHazRqTjViZlp4M1g4c0pnZ1pCeXlIcDFZVk9DekNfUmd1VndiNm9KamNxOHE0Ul9yLVZsc2x0cHdoVGF5VFp1Y3hmRNIBlAFBVV95cUxPUk44NU1rZjJXaDloeE9OME5LSHc2SllBSDdzMXdQSjk4XzF5U2hiaG1ObVdwd3dpemRfd1RuWjQyT0RvU2U4OUQwd2dtOUpkc0lDc1dpbll1ek4wZW5OZ1BSYk5ZcVVFcFpxZlFsb1JDcjhZWFltcmpNby1Ra2V3RGdMVF84elZsZUp0ZnBKc0lyRl9w?oc=5)
-
-2026-12-16 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
-
-出典: [Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxPeWZVNXQtUVlNQmpNTkRteHVuZ1g0WkRFM0Y4MTdtd3Q4dXVZVWdKeDFBR3VyX1RHVDRaTVBHazRqTjViZlp4M1g4c0pnZ1pCeXlIcDFZVk9DekNfUmd1VndiNm9KamNxOHE0Ul9yLVZsc2x0cHdoVGF5VFp1Y3hmRNIBlAFBVV95cUxPUk44NU1rZjJXaDloeE9OME5LSHc2SllBSDdzMXdQSjk4XzF5U2hiaG1ObVdwd3dpemRfd1RuWjQyT0RvU2U4OUQwd2dtOUpkc0lDc1dpbll1ek4wZW5OZ1BSYk5ZcVVFcFpxZlFsb1JDcjhZWFltcmpNby1Ra2V3RGdMVF84elZsZUp0ZnBKc0lyRl9w?oc=5)
 
 ---
 

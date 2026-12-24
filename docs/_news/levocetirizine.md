@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Levocetirizine に関する健康ニュース。予測適応症 3 件。"
 permalink: /news/levocetirizine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # Levocetirizine 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Levocetirizine に関するニュースは？">
-<strong>Levocetirizine</strong> には現在 <strong>40 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
+<strong>Levocetirizine</strong> には現在 <strong>41 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/levocetirizine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（40 件）
+## 関連ニュース（41 件）
+
+### [【TV朝鮮】故チョン・ジュヨン会長も患った関節炎](https://news.google.com/rss/articles/CBMihwFBVV95cUxOVy1Wa0YwWFZBZVRXTVZ4Y3RadHcydm1lbzZLTGlrWE13WnVFd3NwVDFuVF9CbXp4NFZEZ2tLYTY3OHl6RnAxeU9aYnF2eGFkWlRuNjFwYmlQc2k5dFFWdlFhcGRXclp5ZnA1RDJPNGlxMVBRdm9oT3dueWZJbDNqTzE1NTRmQWs?oc=5)
+
+2026-12-21 <span class="news-indication-tag">関節炎</span>
+
+<span class="news-basis">対応：「関節炎」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
+
+出典: [조선일보](https://news.google.com/rss/articles/CBMihwFBVV95cUxOVy1Wa0YwWFZBZVRXTVZ4Y3RadHcydm1lbzZLTGlrWE13WnVFd3NwVDFuVF9CbXp4NFZEZ2tLYTY3OHl6RnAxeU9aYnF2eGFkWlRuNjFwYmlQc2k5dFFWdlFhcGRXclp5ZnA1RDJPNGlxMVBRdm9oT3dueWZJbDNqTzE1NTRmQWs?oc=5)
+
+---
 
 ### [アトピー性皮膚炎治療薬市場、2033年に295億米ドルへ 新規治療薬の開発が切り開く成長機会](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBjaVlXdmlRbG9QMDZyTUFLbE1MaWVwR1QyNHVuYlR0cEVIblBvNm9hUVh2RHlLZXotZEdUMmpnYk5RNVRxNjdYTUY5RHNfNlVHcm5LdA?oc=5)
 

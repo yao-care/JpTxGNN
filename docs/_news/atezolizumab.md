@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Atezolizumab に関する健康ニュース。予測適応症 6 件。"
 permalink: /news/atezolizumab/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Atezolizumab 関連ニュース
@@ -39,6 +39,16 @@ last_modified_at: 2026-12-22
 </div>
 
 ## 関連ニュース（50 件）
+
+### [非小細胞肺癌（ドライバー遺伝子陽性）［私の治療］](https://news.google.com/rss/articles/CBMiYEFVX3lxTE00LWE5dmx4bUhnc0hra3lsUjR2ME1MRXJfekl2QWRobEhuQmRnN0VmMTVlVkxwSEpCa3hSa2xxb0FkX2M4eXhMdEpubk9RNDRlRWp5WkNXdlAwS0hsNWtrQQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">小細胞肺癌</span>
+
+<span class="news-basis">対応：「小細胞肺癌」→ 既存の適応症</span>
+
+出典: [日本医事新報社](https://news.google.com/rss/articles/CBMiYEFVX3lxTE00LWE5dmx4bUhnc0hra3lsUjR2ME1MRXJfekl2QWRobEhuQmRnN0VmMTVlVkxwSEpCa3hSa2xxb0FkX2M4eXhMdEpubk9RNDRlRWp5WkNXdlAwS0hsNWtrQQ?oc=5)
+
+---
 
 ### [日本肺がん市場、2035年に137億8,063万米ドルへ拡大予測 個別化医療と次世代抗がん剤が変える製薬・医療産業の成長戦略](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqR3l4SGZ3TkZKVThrQXNWamV3WG1nTHh2UFlaa3dTcHNBM1VSd1FNZTN6MWk1cDdMWjV1dm1LZHdGeUlwWkVBdmpzTU1ZT1U?oc=5)
 
@@ -87,6 +97,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
 
 出典: [朝日新聞](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mWkp1NWJFaktYSTJ0NjRSTEVzNnNPZWxHdXlRTU82dG53aWRzMDUzOTNpQ0dKcEh6b2VSZkFITTFyMDAzcVBRWG9ac3Jxa1p5S3ZKbTQwbWVSTHM?oc=5)
+
+---
+
+### [転移性非小細胞肺がんの一次治療、キイトルーダ＋化学療法の8年全生存率は化学療法単独を上回る](https://news.google.com/rss/articles/CBMiSEFVX3lxTE51SnRMWF9zdk5meEFvYXNTT1dJRHZ4NVZnaTBGd3dTLWZoYUlCQmpKY2M1V1g5cGFTcTI2UDBES1hBMjVYMmJQeA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">非小細胞肺がん</span>
+
+<span class="news-basis">対応：「非小細胞肺がん」→ 既存の適応症</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiSEFVX3lxTE51SnRMWF9zdk5meEFvYXNTT1dJRHZ4NVZnaTBGd3dTLWZoYUlCQmpKY2M1V1g5cGFTcTI2UDBES1hBMjVYMmJQeA?oc=5)
 
 ---
 
@@ -517,26 +537,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
 
 出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1seHB1LTJvUjlVUVFqZ0Z6NDBEdGJnbmdLaFM3TG1ocWNYRlctM2hCMWtLemxhZGxka25PODdXUjl5U0FxLXFQR3ZualFWNzBBaldB?oc=5)
-
----
-
-### [肺がんステージ4、「治療をしなければ余命半年」から始まった治療と日本語教師の夢を叶えるまで](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMby05MDVONjVnMzlMY1UzczJQYlVZaFZHd3ZVemkzUHVnenpiSXVPTGp2bnBoeWswV0Y4Q0N5WjdTU3NlejQxMlBvZmotTEo0bVhj?oc=5)
-
-2026-12-04 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肺がん</span>
-
-<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
-
-出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMby05MDVONjVnMzlMY1UzczJQYlVZaFZHd3ZVemkzUHVnenpiSXVPTGp2bnBoeWswV0Y4Q0N5WjdTU3NlejQxMlBvZmotTEo0bVhj?oc=5)
-
----
-
-### [韓国Voronoi、EGFR肺がん新薬「VRN11」の韓国国内第1b/2相試験を承認…脳転移で完全奏効20% - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE1rWG1SWEtRTEpUbnRCS3lsV3NMLThKbWtyU1REQ0xQTGdWekh3SU1HS1V3TmhCOGZtcGVISW9Cc2U4Ym9VdG9JR244NVhQdkRpeUEtTlphUXhPdXdHR1pMa2xka29ieXlwQUJ4aGNjT0VDazFl?oc=5)
-
-2026-12-04 <span class="news-indication-tag">肺がん</span>
-
-<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
-
-出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE1rWG1SWEtRTEpUbnRCS3lsV3NMLThKbWtyU1REQ0xQTGdWekh3SU1HS1V3TmhCOGZtcGVISW9Cc2U4Ym9VdG9JR244NVhQdkRpeUEtTlphUXhPdXdHR1pMa2xka29ieXlwQUJ4aGNjT0VDazFl?oc=5)
 
 ---
 

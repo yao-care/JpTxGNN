@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Topotecan に関する健康ニュース。予測適応症 2 件。"
 permalink: /news/topotecan/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Topotecan 関連ニュース
@@ -35,6 +35,16 @@ last_modified_at: 2026-12-23
 </div>
 
 ## 関連ニュース（50 件）
+
+### [非小細胞肺癌（ドライバー遺伝子陽性）［私の治療］](https://news.google.com/rss/articles/CBMiYEFVX3lxTE00LWE5dmx4bUhnc0hra3lsUjR2ME1MRXJfekl2QWRobEhuQmRnN0VmMTVlVkxwSEpCa3hSa2xxb0FkX2M4eXhMdEpubk9RNDRlRWp5WkNXdlAwS0hsNWtrQQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">小細胞肺癌</span>
+
+<span class="news-basis">対応：「小細胞肺癌」→ 既存の適応症</span>
+
+出典: [日本医事新報社](https://news.google.com/rss/articles/CBMiYEFVX3lxTE00LWE5dmx4bUhnc0hra3lsUjR2ME1MRXJfekl2QWRobEhuQmRnN0VmMTVlVkxwSEpCa3hSa2xxb0FkX2M4eXhMdEpubk9RNDRlRWp5WkNXdlAwS0hsNWtrQQ?oc=5)
+
+---
 
 ### [イナボリシブ 手術不能または再発乳がんで国内承認申請 中外製薬](https://news.google.com/rss/articles/CBMi2gJBVV95cUxQTUdmLVR3cE53X1hpX1N6NVVESm96dVl2RHQ4OWl1YlF2S2M3ZExPWV9XMzA3djRkYWJkRGVYTWx0S0E5bHBNZ19lbmdXU3VuMk0taEJyUWNPbVc5ZFViWFE1cktPNmlOUXVwY0xFY0NVQUtJaTU5Q2JXdjYtd0xJcW9ORGIwcEtPNzdZZld3aWNWSm1FMV9aN0ItVGFoa255dkE3LVoxdWV2WDJKZlRrNFN3Y1Z6eDAxR05WLXgycldXR3pXTTJSYm5BTnBGc1ZIeGZNaHFKc0ZTbGtYaHRIaTJCZ0pvZUhQa015WDBhNS1HaVRuX2xFbTc0Y1BBd25XclNsM0c2bUNRcWdRMnpuN2RZQ0JheEk2Y3RVS1Jnd2FuaVVXaXd6Rm9NeXllSldsLThJZ0VsN01jemQ0ZGgwY1dxelQwWUg0WW90N2tiYVlJWEZTQ3JpRE9R?oc=5)
 
@@ -213,6 +223,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
 
 出典: [朝日新聞](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mWkp1NWJFaktYSTJ0NjRSTEVzNnNPZWxHdXlRTU82dG53aWRzMDUzOTNpQ0dKcEh6b2VSZkFITTFyMDAzcVBRWG9ac3Jxa1p5S3ZKbTQwbWVSTHM?oc=5)
+
+---
+
+### [転移性非小細胞肺がんの一次治療、キイトルーダ＋化学療法の8年全生存率は化学療法単独を上回る](https://news.google.com/rss/articles/CBMiSEFVX3lxTE51SnRMWF9zdk5meEFvYXNTT1dJRHZ4NVZnaTBGd3dTLWZoYUlCQmpKY2M1V1g5cGFTcTI2UDBES1hBMjVYMmJQeA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">非小細胞肺がん</span>
+
+<span class="news-basis">対応：「非小細胞肺がん」→ 既存の適応症</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiSEFVX3lxTE51SnRMWF9zdk5meEFvYXNTT1dJRHZ4NVZnaTBGd3dTLWZoYUlCQmpKY2M1V1g5cGFTcTI2UDBES1hBMjVYMmJQeA?oc=5)
 
 ---
 
@@ -513,26 +533,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxQS2tnOXZvalQ4VG5uOU9tVjQ3bm1rSmJzNm1rME9fWTAyMGhHb0JDRWNFaHUzNTVGLUp0bDJDYXpSdlZ2a2p6UTF6dzUyMFJGU1ZlVlp2WkVNWml0RG5QUXQzRlcyclZEdW94V3NzWnNSZm1SaXZCV05ISWs4S1ROc0pxY3FkUkkyLXJpeG4xR2RsUnQxMGlZd0J2cFYxMkM2UEZDS1hGMjBRQnNLY0s4?oc=5)
-
----
-
-### [チロシンキナーゼ阻害剤「ゾンゲルチニブ」 進行性非小細胞肺がん治療P1b試験で好結果 ベーリンガーインゲルハイム](https://news.google.com/rss/articles/CBMi2gJBVV95cUxPc1ZxZEk3dGNZQ2dhZDFxS2kzOTRTV1VULWQwZGMyTGVEaXJwRnVBQjYwUlYzRUJPM1cwdVRoNTlheGhQa2RqaWQtMXFLRS1tRXBWdmRvRHduUTJ4MEhickE4LVhaZmJxS3JrTzVaODREbnYyM2JrZXBEa1Vobi1aUjA3eGxDRnR6SnlfczM5Mlk0bGJpYkU5RmdGeVl0MlZ1enhaQm84NzRxOXZxZXBxQ0VHeE9DV1lwczVEV1NXendXSU1pZzFRdTdETzliMTNMaUpDcjlreS0zZFkyQnFRZ0U3cVRDZGpsbjRZbWpOSVVnSnd0ZFBwazFWU2d6elBzRTBhS0RtX2haVjFEVEVnMVBUWGFrOVpYck9CVDBFeHAzTzA1VWx4UndxYm54T2JTdmsyT3hIZ3l4UW11d3UyRUp1dDlHRzlFTkJWUW5uWnFGZ0RfbEdITUZR?oc=5)
-
-2026-12-15 <span class="news-indication-tag">非小細胞肺がん</span>
-
-<span class="news-basis">対応：「非小細胞肺がん」→ 既存の適応症</span>
-
-出典: [医薬通信社](https://news.google.com/rss/articles/CBMi2gJBVV95cUxPc1ZxZEk3dGNZQ2dhZDFxS2kzOTRTV1VULWQwZGMyTGVEaXJwRnVBQjYwUlYzRUJPM1cwdVRoNTlheGhQa2RqaWQtMXFLRS1tRXBWdmRvRHduUTJ4MEhickE4LVhaZmJxS3JrTzVaODREbnYyM2JrZXBEa1Vobi1aUjA3eGxDRnR6SnlfczM5Mlk0bGJpYkU5RmdGeVl0MlZ1enhaQm84NzRxOXZxZXBxQ0VHeE9DV1lwczVEV1NXendXSU1pZzFRdTdETzliMTNMaUpDcjlreS0zZFkyQnFRZ0U3cVRDZGpsbjRZbWpOSVVnSnd0ZFBwazFWU2d6elBzRTBhS0RtX2haVjFEVEVnMVBUWGFrOVpYck9CVDBFeHAzTzA1VWx4UndxYm54T2JTdmsyT3hIZ3l4UW11d3UyRUp1dDlHRzlFTkJWUW5uWnFGZ0RfbEdITUZR?oc=5)
-
----
-
-### [子宮頸がんワクチンで伸びるセグメント](https://news.google.com/rss/articles/CBMiSkFVX3lxTFBtUHNobUlFVGR6TlZ0cUVfQzVsdW9LSEdMZTdNYlhsNE9TeHdqVDdvczFhSWFCRGZZU1dPTEhva0FtNmRqblVadXV3?oc=5)
-
-2026-12-15 <span class="news-indication-tag">子宮頸がん</span>
-
-<span class="news-basis">対応：「子宮頸がん」→ 既存の適応症</span>
-
-出典: [pando.life](https://news.google.com/rss/articles/CBMiSkFVX3lxTFBtUHNobUlFVGR6TlZ0cUVfQzVsdW9LSEdMZTdNYlhsNE9TeHdqVDdvczFhSWFCRGZZU1dPTEhva0FtNmRqblVadXV3?oc=5)
 
 ---
 

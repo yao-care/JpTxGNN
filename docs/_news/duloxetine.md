@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "サインバルタカプセル３０ｍｇ（選） に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/duloxetine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # サインバルタカプセル３０ｍｇ（選） 関連ニュース
@@ -61,6 +61,26 @@ last_modified_at: 2026-12-23
 <span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSXYyc2VNZUFwSFVnTXJ1UkpsYW1ZRTFUd3NPME5RUjA0eVJyZC02SVl2SExXV3kySlJSQXR5ZTBDR0FIcjhLZ3MyV21DdmVMdFhZOFBhS1laR3VBLWdGcTFtMU05c3FmWWowMGhfV1VTS3lQMTc0b1hwTlBreHh4UmJhUEpsTFdJZGc?oc=5)
+
+---
+
+### [ゲアン省伝統医学病院：東洋医学と西洋医学を組み合わせることで、膝の変形性関節症患者の可動性を改善する。](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNzB0amJfQlFFRzM2X0tkSzRFay1PTnJlNDhiSVR6UUpodndBejRsNmJCa3JXa0RjbHNRTU5WVHlKVGxheGNFWmN6c0tUWklZcXF3cURKUV9fNEU3THlxREJlUjhmcVBkSjYzdnduZXJNdktKRmUyQS1Qd0FFMnZETkFvZmRBMVlXREpQRng5Y2dCdmNMbjRBRlI4S0ptOVE2TkpOX1RIVGc2djAxY0hyYzZzeFRId2U4Z1RiVEhFWGptVUxvbzhJYkE3R00?oc=5)
+
+2026-12-23 <span class="news-indication-tag">変形性関節症</span>
+
+<span class="news-basis">対応：「変形性関節症」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNzB0amJfQlFFRzM2X0tkSzRFay1PTnJlNDhiSVR6UUpodndBejRsNmJCa3JXa0RjbHNRTU5WVHlKVGxheGNFWmN6c0tUWklZcXF3cURKUV9fNEU3THlxREJlUjhmcVBkSjYzdnduZXJNdktKRmUyQS1Qd0FFMnZETkFvZmRBMVlXREpQRng5Y2dCdmNMbjRBRlI4S0ptOVE2TkpOX1RIVGc2djAxY0hyYzZzeFRId2U4Z1RiVEhFWGptVUxvbzhJYkE3R00?oc=5)
+
+---
+
+### [【30日間の見逃し配信付き】変形性膝関節症における疼痛メカニズムと保存療法の実践 ― 評価から運動療法までのリハビリ介入](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLRFQ4V1QzT2ZMaEROY3lDSlFYYUNKQjhneUNZeU9LTlU2MXB0ZUJPU0FoYlQ0dFRhbWZiS1ZrYmhzVHE5U1RocWZNWXJUOVljVjZ0TVpWUlh5ZmFzbzVxeE9sWk5EVlU?oc=5)
+
+2026-12-23 <span class="news-indication-tag">変形性膝関節症</span>
+
+<span class="news-basis">対応：「変形性膝関節症」→ 既存の適応症</span>
+
+出典: [PT-OT-ST.NET](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLRFQ4V1QzT2ZMaEROY3lDSlFYYUNKQjhneUNZeU9LTlU2MXB0ZUJPU0FoYlQ0dFRhbWZiS1ZrYmhzVHE5U1RocWZNWXJUOVljVjZ0TVpWUlh5ZmFzbzVxeE9sWk5EVlU?oc=5)
 
 ---
 
@@ -121,6 +141,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">対応：「強迫性障害」→ 予測適応症「obsessive-compulsive disorder」（L5）</span>
 
 出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE0yN19MenhnS2U3c2tmTTFTVTFyRjFYTnNXaFl6VVR6b2g3M2xtaWwwQ1VPam1sQnVFQVJobmVla2JKb0F1T284dkI3VTlPajg4NHNkd2J2dk04WVFSQk5CTGVGX0c1dFJ4VDdxMHJn?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBqS25wNzI1aWtOMWF5a1RiYTNlczc5NEVLVHdiOGxveDBhWGxrOXRZVHYyb25GREVVb2x3X2FMRzU2ZEtHUUw1djFfR2psWWptRHJycnNodzc5SU8wN3JBZ1JUaXBGVGNPQVg5R2tn?oc=5)
+
+---
+
+### [変形性膝関節症に対するPFC-FD(TM)（PRP-FD）の3回注射は「痛み」「日常生活動作」の項目で1回注射より改善割合が高い結果に](https://news.google.com/rss/articles/CBMiUkFVX3lxTE02SExWMDJNUkRSZWhtczByd1JGcjdZRmFGVXY4OUI4T0JHUzh2d05iMUFMUVE5YllUWE94WV93MTI4aHprR1AtY2FVNVpJcWtILXc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">変形性膝関節症</span>
+
+<span class="news-basis">対応：「変形性膝関節症」→ 既存の適応症</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE02SExWMDJNUkRSZWhtczByd1JGcjdZRmFGVXY4OUI4T0JHUzh2d05iMUFMUVE5YllUWE94WV93MTI4aHprR1AtY2FVNVpJcWtILXc?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [糖尿病リソースガイド](https://news.google.com/rss/articles/CBMia0FVX3lxTFBVd0k1cms2cWJHVUJEa3ZVaUlEWDk1bTBNbl9BSkxhUnUzZXhoTkVJSzc4SGFGUzlsSGgyckJFUGZaa3dhOE1vT09LZmdqVkpoNFRUOVVyUzRhQ1V5d1NXM1FYWXFuVmVBYWVj?oc=5)
-
----
-
-### [メタボ健診の網から漏れる肥満症 女性では約6割がメタボ“非該当”(メディカルドック)](https://news.yahoo.co.jp/articles/b564b8ba4cc8b7c91944e83a3e3f3ab01843ebf6?source=rss)
-
-2026-12-11 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/b564b8ba4cc8b7c91944e83a3e3f3ab01843ebf6?source=rss)
-
----
-
-### [血糖値の日内変動や日差変動にも注意 糖尿病未満でも必要なチェック （3ページ目）](https://news.google.com/rss/articles/CBMimgFBVV95cUxNMGwxWVBtYXZCbGI3MFJwTHdFQy1yR0g2QXp4QkxNcWRKYUhVWXRpdVFuTnZTS0JDaV9WNm1vbHNyeWJ3VGdpV0p4ajBlSFVvVnJSN0ZWMERjTWlES2pLOXlxZ29scUV5OWVmU0ZwVnRpSG9uenQ2QTFhUkZPNE1XSVpoVHYxT0c4U19rRzNmeUVnNWxKZU1tVkh3?oc=5)
-
-2026-12-10 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [日本経済新聞](https://news.google.com/rss/articles/CBMimgFBVV95cUxNMGwxWVBtYXZCbGI3MFJwTHdFQy1yR0g2QXp4QkxNcWRKYUhVWXRpdVFuTnZTS0JDaV9WNm1vbHNyeWJ3VGdpV0p4ajBlSFVvVnJSN0ZWMERjTWlES2pLOXlxZ29scUV5OWVmU0ZwVnRpSG9uenQ2QTFhUkZPNE1XSVpoVHYxT0c4U19rRzNmeUVnNWxKZU1tVkh3?oc=5)
-
----
-
-### [血糖値の日内変動や日差変動にも注意 糖尿病未満でも必要なチェック （4ページ目）](https://news.google.com/rss/articles/CBMimgFBVV95cUxOYjRveXIzd1dJRTJtcUtDU1ptZGhGYkg0b0Rhb3FiRi1PT19xXzJ6V1FQUlhvc085RVNkUDVIYV9VRF9DRUg0Z3psOGJpeDVSeW5IWDZKQnBlZEN3cVFFa1hpNTNMU2Nmd2p5Ri0zTDNCV0pzWkdoLXFvLXNaOWxuZHFsZ0lVSlBuZnR4SnpuSFlDX0ljQ0ZXR013?oc=5)
-
-2026-12-10 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">2型糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [日本経済新聞](https://news.google.com/rss/articles/CBMimgFBVV95cUxOYjRveXIzd1dJRTJtcUtDU1ptZGhGYkg0b0Rhb3FiRi1PT19xXzJ6V1FQUlhvc085RVNkUDVIYV9VRF9DRUg0Z3psOGJpeDVSeW5IWDZKQnBlZEN3cVFFa1hpNTNMU2Nmd2p5Ri0zTDNCV0pzWkdoLXFvLXNaOWxuZHFsZ0lVSlBuZnR4SnpuSFlDX0ljQ0ZXR013?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Dorzolamide に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Dorzolamide 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Dorzolamide に関するニュースは？">
-<strong>Dorzolamide</strong> には現在 <strong>46 件</strong>の関連ニュースがあり、予測適応症は 7 件です。
+<strong>Dorzolamide</strong> には現在 <strong>44 件</strong>の関連ニュースがあり、予測適応症は 7 件です。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（46 件）
+## 関連ニュース（44 件）
 
 ### [生後2ヶ月の乳児に、チアノーゼ、呼吸不全、気胸、心停止がみられた。](https://news.google.com/rss/articles/CBMilAFBVV95cUxOYW5saEZ6dTRia0QzMFg1YlpHNVEwdXl0enJtQUZvaERVbl9zNWZybUExSXhIcTZtLVNlejR2SHZOMWpVNmItakdGYzRKSGR3WDNXMjY2VjFnUDdsbzdTNkZSdUhZWDBvZUtkNXl5QnhBWEVSM3llQTg2RGREM3Y4UldsU3ExU2tiVFhVdDlHd0xmcC1m?oc=5)
 
@@ -478,26 +478,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">対応：「緑内障」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1zeTUwZ0wyQThSNEI1WGFoR243TjdoZ1J4OVhRVzliTTZZbUprOHpVcThsREdvLXZTZHpkYTNtbVh4NUtFWklSblJNUnlVYWpiX3owbUFmTGZmUDg3OHFILTN4ZmdCcUdpTktRT3pnTzd0dWRzMEhJd3UyLUF3WlE?oc=5)
-
----
-
-### [視神経細胞をシート化 東北大ｉＰＳ活用 緑内障新治療へ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tam5VNWJwUVprSldhRGNNUHpLb0pWbjFQcnF5WHItUjBBRXFFR2V6UEtQZ2I2dHA5amFKWnd4Q0NxQy1IVk5oZGwxVWMyT0k?oc=5)
-
-2026-11-24 <span class="news-indication-tag">緑内障</span>
-
-<span class="news-basis">対応：「緑内障」→ 既存の適応症</span>
-
-出典: [福島民報デジタル](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tam5VNWJwUVprSldhRGNNUHpLb0pWbjFQcnF5WHItUjBBRXFFR2V6UEtQZ2I2dHA5amFKWnd4Q0NxQy1IVk5oZGwxVWMyT0k?oc=5)
-
----
-
-### [【ヤフコメで話題】「iPS細胞による視神経再生研究に期待」「緑内障患者にとって希望の光」 - 新技術開発に寄せられる切実な声](https://news.google.com/rss/articles/CBMif0FVX3lxTE1zdVpJRjF4UVJKdXF3UTg2aE5wNnNXN1IyM1c2Tk9jUHU4NzBrakZvMmtobV9Za2hYUy1PaGZuRzRTV1dsanl3dElRSnJVb2JLQU81WkZfR0FOem83SXRRYUlmVlhFdllXU0NBTUlPNmFRM0o3UW0xMHhQSUxNLTQ?oc=5)
-
-2026-11-24 <span class="news-indication-tag">緑内障</span>
-
-<span class="news-basis">対応：「緑内障」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1zdVpJRjF4UVJKdXF3UTg2aE5wNnNXN1IyM1c2Tk9jUHU4NzBrakZvMmtobV9Za2hYUy1PaGZuRzRTV1dsanl3dElRSnJVb2JLQU81WkZfR0FOem83SXRRYUlmVlhFdllXU0NBTUlPNmFRM0o3UW0xMHhQSUxNLTQ?oc=5)
 
 ---
 

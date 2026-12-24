@@ -3,9 +3,9 @@ layout: default
 title: "外耳炎 (otitis externa) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "外耳炎 (otitis externa) に関する健康ニュース。ニュース 3 件、関連医薬品 2 件。"
+description: "外耳炎 (otitis externa) に関する健康ニュース。ニュース 4 件、関連医薬品 2 件。"
 permalink: /news/otitis-externa/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # 外耳炎 (otitis externa) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="外耳炎 (otitis externa) に関するニュースは？">
-<strong>外耳炎 (otitis externa)</strong> には現在 <strong>3 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>外耳炎 (otitis externa)</strong> には現在 <strong>4 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ last_modified_at: 2026-12-23
 </ul>
 </div>
 
-## 関連ニュース（3 件）
+## 関連ニュース（4 件）
 
 ### [愛犬・愛猫の傷病を調査、犬は「外耳炎」、猫は「嘔吐」が最多：「PS保険」のペットメディカルサポート株式会社調べ - Excite エキサイト](https://news.google.com/rss/articles/CBMidEFVX3lxTE9COG5rc0ZFUUN3TFpjeUZuRW8tWjU1cHpGdlgtQjc0bGQ0TTFUR243OENpM0lVWkRKNDdZc2V6S2p0bkN5Z2FaQVRlMXM4X2prSEpmTEZLQ0U0Q2ZLM3dHUk9XNXNvM2pLSUUwN201RXlwYnRa?oc=5)
 
 2026-12-17
 
 出典: [Excite エキサイト](https://news.google.com/rss/articles/CBMidEFVX3lxTE9COG5rc0ZFUUN3TFpjeUZuRW8tWjU1cHpGdlgtQjc0bGQ0TTFUR243OENpM0lVWkRKNDdZc2V6S2p0bkN5Z2FaQVRlMXM4X2prSEpmTEZLQ0U0Q2ZLM3dHUk9XNXNvM2pLSUUwN201RXlwYnRa?oc=5)
+
+---
+
+### [愛犬・愛猫の傷病を調査、犬は「外耳炎」、猫は「嘔吐」が最多：「PS保険」のペットメディカルサポート株式会社調べ](https://news.google.com/rss/articles/CBMiZkFVX3lxTE96Unl5WGxkOXg3NVF2bUlLeXNQVE5TZ1BPZmJOekI1SFhnRHNaeU91ZHdDVDZ6Mm04WVJlSEFaTkdsUEFHb1Y1YlJVT2NSN25SbVhiTG4xUlNoV3RPOVQzOUJ3RWpMdw?oc=5)
+
+2026-12-17
+
+出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMiZkFVX3lxTE96Unl5WGxkOXg3NVF2bUlLeXNQVE5TZ1BPZmJOekI1SFhnRHNaeU91ZHdDVDZ6Mm04WVJlSEFaTkdsUEFHb1Y1YlJVT2NSN25SbVhiTG4xUlNoV3RPOVQzOUJ3RWpMdw?oc=5)
 
 ---
 

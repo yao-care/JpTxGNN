@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "変形性膝関節症 (osteoarthritis) 関連ニュース"
+title: "変形性関節症 (osteoarthritis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "変形性膝関節症 (osteoarthritis) に関する健康ニュース。ニュース 14 件、関連医薬品 16 件。"
+description: "変形性関節症 (osteoarthritis) に関する健康ニュース。ニュース 17 件、関連医薬品 16 件。"
 permalink: /news/osteoarthritis/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-24
 ---
 
-# 変形性膝関節症 (osteoarthritis) 関連ニュース
+# 変形性関節症 (osteoarthritis) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="変形性膝関節症 (osteoarthritis) に関するニュースは？">
-<strong>変形性膝関節症 (osteoarthritis)</strong> には現在 <strong>14 件</strong>の関連ニュースと 16 件の関連医薬品があります。
+<p class="key-answer" data-question="変形性関節症 (osteoarthritis) に関するニュースは？">
+<strong>変形性関節症 (osteoarthritis)</strong> には現在 <strong>17 件</strong>の関連ニュースと 16 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「変形性膝関節症」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「変形性関節症」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -51,7 +51,31 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## 関連ニュース（14 件）
+## 関連ニュース（17 件）
+
+### [ゲアン省伝統医学病院：東洋医学と西洋医学を組み合わせることで、膝の変形性関節症患者の可動性を改善する。](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNzB0amJfQlFFRzM2X0tkSzRFay1PTnJlNDhiSVR6UUpodndBejRsNmJCa3JXa0RjbHNRTU5WVHlKVGxheGNFWmN6c0tUWklZcXF3cURKUV9fNEU3THlxREJlUjhmcVBkSjYzdnduZXJNdktKRmUyQS1Qd0FFMnZETkFvZmRBMVlXREpQRng5Y2dCdmNMbjRBRlI4S0ptOVE2TkpOX1RIVGc2djAxY0hyYzZzeFRId2U4Z1RiVEhFWGptVUxvbzhJYkE3R00?oc=5)
+
+2026-12-23
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNzB0amJfQlFFRzM2X0tkSzRFay1PTnJlNDhiSVR6UUpodndBejRsNmJCa3JXa0RjbHNRTU5WVHlKVGxheGNFWmN6c0tUWklZcXF3cURKUV9fNEU3THlxREJlUjhmcVBkSjYzdnduZXJNdktKRmUyQS1Qd0FFMnZETkFvZmRBMVlXREpQRng5Y2dCdmNMbjRBRlI4S0ptOVE2TkpOX1RIVGc2djAxY0hyYzZzeFRId2U4Z1RiVEhFWGptVUxvbzhJYkE3R00?oc=5)
+
+---
+
+### [【30日間の見逃し配信付き】変形性膝関節症における疼痛メカニズムと保存療法の実践 ― 評価から運動療法までのリハビリ介入](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLRFQ4V1QzT2ZMaEROY3lDSlFYYUNKQjhneUNZeU9LTlU2MXB0ZUJPU0FoYlQ0dFRhbWZiS1ZrYmhzVHE5U1RocWZNWXJUOVljVjZ0TVpWUlh5ZmFzbzVxeE9sWk5EVlU?oc=5)
+
+2026-12-23
+
+出典: [PT-OT-ST.NET](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLRFQ4V1QzT2ZMaEROY3lDSlFYYUNKQjhneUNZeU9LTlU2MXB0ZUJPU0FoYlQ0dFRhbWZiS1ZrYmhzVHE5U1RocWZNWXJUOVljVjZ0TVpWUlh5ZmFzbzVxeE9sWk5EVlU?oc=5)
+
+---
+
+### [変形性膝関節症に対するPFC-FD(TM)（PRP-FD）の3回注射は「痛み」「日常生活動作」の項目で1回注射より改善割合が高い結果に](https://news.google.com/rss/articles/CBMiUkFVX3lxTE02SExWMDJNUkRSZWhtczByd1JGcjdZRmFGVXY4OUI4T0JHUzh2d05iMUFMUVE5YllUWE94WV93MTI4aHprR1AtY2FVNVpJcWtILXc?oc=5)
+
+2026-12-18
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE02SExWMDJNUkRSZWhtczByd1JGcjdZRmFGVXY4OUI4T0JHUzh2d05iMUFMUVE5YllUWE94WV93MTI4aHprR1AtY2FVNVpJcWtILXc?oc=5)
+
+---
 
 ### [「変形性膝関節症」で薬は効くのか？ 主要な薬の特徴と気をつけたい副作用を「徹底解説」](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wYmJLZXVsTWoxbERfdjI1eWJtRUlkYkZjMlI4TXdHcE1UUW9EV1RrMXQtRm9vbDJYUlV6dzBOQS1yZlFVbnNIUmhTWlFzS0RqTXNCaUxB?oc=5)
 

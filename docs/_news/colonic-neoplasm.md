@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "大腸がん (colonic neoplasm) に関する健康ニュース。ニュース 50 件、関連医薬品 2 件。"
 permalink: /news/colonic-neoplasm/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # 大腸がん (colonic neoplasm) 関連ニュース
@@ -33,11 +33,51 @@ last_modified_at: 2026-12-23
 
 ## 関連ニュース（50 件）
 
+### [がん死亡者数で2番目に多い大腸がん…内視鏡検査の受診が増えれば、患者も死亡者も減らせる！米国で実証済み](https://news.google.com/rss/articles/CBMif0FVX3lxTFByRW51SExxY2ZTNGFVRjQwc2xqZHV4aVR0RTEwTzUxUjNqTGh3OVRwUE92T2VUcmdxUjI0WVdDUWdBTzY0bFBpWUZ2emxfS0pKMkQ5dy03WU9iYXNldGxIQzlxRllJZXNaNUY4d3hoRFh1RmhnT3dSY2J1RFBGRWM?oc=5)
+
+2026-12-24
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFByRW51SExxY2ZTNGFVRjQwc2xqZHV4aVR0RTEwTzUxUjNqTGh3OVRwUE92T2VUcmdxUjI0WVdDUWdBTzY0bFBpWUZ2emxfS0pKMkQ5dy03WU9iYXNldGxIQzlxRllJZXNaNUY4d3hoRFh1RmhnT3dSY2J1RFBGRWM?oc=5)
+
+---
+
+### [口の前がん病変、大腸がん、ピロリ菌のワクチン｜がんの研究3本はどこまで分かったのか](https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3TmdueXl3MDEzU0U1RUpuOUJxUWozS3JUUWg0UU1Yb05VbXduaGZIRHJCSHI3Wm9JX01JSG1LVkc5VzMwOGE4ZmVUSG0tTGg2T25BOUpqMGhBUG1QZjZiOWFQcWVnTGhM?oc=5)
+
+2026-12-24
+
+出典: [innovaTopia](https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3TmdueXl3MDEzU0U1RUpuOUJxUWozS3JUUWg0UU1Yb05VbXduaGZIRHJCSHI3Wm9JX01JSG1LVkc5VzMwOGE4ZmVUSG0tTGg2T25BOUpqMGhBUG1QZjZiOWFQcWVnTGhM?oc=5)
+
+---
+
 ### [専門家が若年層における大腸がんの危険性を警告：消化器系の問題と間違えやすい3つの兆候。](https://news.google.com/rss/articles/CBMivAFBVV95cUxNRXh0UVR4UGc2djJPeGlKdDJLakIwTjhXOUFGVDhZbXhYcUN0UG1lM1RiSzZZZWpOSERwSWlsYU1Ib0ZBZFFieWthdXdYQTZ0Qm1iZ1BqR2xFV2ZrNS1YaFlWRDR0UzdNSFhaYTBNRWVrTlhROHluR2MtTGZtRWF5ZFYzWWNTVFdoa2Y1TTAzMnNweHA4d2U1cktCVnBGaHo3bUp0MWMycndMUzY3b1JaYk9vYTg0d0tzM05Obw?oc=5)
 
 2026-12-23
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMivAFBVV95cUxNRXh0UVR4UGc2djJPeGlKdDJLakIwTjhXOUFGVDhZbXhYcUN0UG1lM1RiSzZZZWpOSERwSWlsYU1Ib0ZBZFFieWthdXdYQTZ0Qm1iZ1BqR2xFV2ZrNS1YaFlWRDR0UzdNSFhaYTBNRWVrTlhROHluR2MtTGZtRWF5ZFYzWWNTVFdoa2Y1TTAzMnNweHA4d2U1cktCVnBGaHo3bUp0MWMycndMUzY3b1JaYk9vYTg0d0tzM05Obw?oc=5)
+
+---
+
+### [松本人志、大腸がん患い“医師から注意された食べ物” プロテインにも「結構入っていたり…」](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MVjJ6a2FuLVd0OG95ajlOWklkUGVBR2l2QXppdklwejdpTXpSbmhqWXg1bUc4bWVPY3hFcGZ3c1pGUXAtczdjWjZyYVQ3d0wwQlczd2dn?oc=5)
+
+2026-12-23
+
+出典: [Sirabee](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MVjJ6a2FuLVd0OG95ajlOWklkUGVBR2l2QXppdklwejdpTXpSbmhqWXg1bUc4bWVPY3hFcGZ3c1pGUXAtczdjWjZyYVQ3d0wwQlczd2dn?oc=5) · [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTFBlOWRPTWVTaDVYQldxV2JlSFBsVWlHalpGR3BxUVdBeEd0d2Y5Mm1MZ2ZnbDFwV0MtcjRrUG5sdk44UmZqT09MbHZWZlpKbndKZTVUbWhxZ2NYTWZLNVRsN1c0RFFyaUxCd1F4WFp3?oc=5)
+
+---
+
+### [名物リングアナ・オッキー沖田、ステージ4大腸がんを公表「治療に邁進して参ります」](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9DcWMtRFVVbXdlLS13UVZ0OXlSZGViZDgtRFNEcmoxZTFreWhyRkxCdks5cG1lZFl4QVM4TGZkVUxYT0dHTEdaenFYb1lsUlZRSGhlcVFnSEZ1VkhMaEE?oc=5)
+
+2026-12-23
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9DcWMtRFVVbXdlLS13UVZ0OXlSZGViZDgtRFNEcmoxZTFreWhyRkxCdks5cG1lZFl4QVM4TGZkVUxYT0dHTEdaenFYb1lsUlZRSGhlcVFnSEZ1VkhMaEE?oc=5)
+
+---
+
+### [画像 | 5位は肝臓がん､2位は大腸がん…現役医師が解説｢日本人の命を奪うがん｣ワースト5で唯一増え続けている部位 - PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DaW9uSlBaV094VXVXZE1xYWk0UlRhNEdkLVZuOEZvbmdhbFZVTlVMSWdTa2QtVldabF9wSzZ2ZzhIU2JjaUdwVFRTYnFieTJRU3JyWg?oc=5)
+
+2026-12-23
+
+出典: [PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DaW9uSlBaV094VXVXZE1xYWk0UlRhNEdkLVZuOEZvbmdhbFZVTlVMSWdTa2QtVldabF9wSzZ2ZzhIU2JjaUdwVFRTYnFieTJRU3JyWg?oc=5)
 
 ---
 
@@ -390,46 +430,6 @@ last_modified_at: 2026-12-23
 2026-12-11
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5TbDI4aU4tdjl2ajJTajVTelQtTW9mdTFGcjlRdWdvS1lpTDZVSUpydy1tbDdLcUJfMkhTLWc3M2NDdV93MG44ci1zbTYzX0NHTC1IN0JjS1JRbjdtZzlMYzdOM25VNTE2aFM3YjBiTlVkcUUzVmJ3OWRLS1RoY1E?oc=5)
-
----
-
-### [【画像】直腸がん経験の歩りえこ 45歳でアイドルユニットに参加](https://news.google.com/rss/articles/CBMifEFVX3lxTFAzaW9uTHNMa1RKU1R4cU9Wd1ZEYjljdTF2REtKVlVFR1BPQmxZVE9ETng3dVkyTV9aNndlSURYdDBHeVRmRTVQRmoxeGlDVG43VVlMQ2pMVDFWbXBpODV3RnBHbHAta0NEdFZIYlhZTU92LUJYM0I1WVZDNng?oc=5)
-
-2026-12-11
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTFAzaW9uTHNMa1RKU1R4cU9Wd1ZEYjljdTF2REtKVlVFR1BPQmxZVE9ETng3dVkyTV9aNndlSURYdDBHeVRmRTVQRmoxeGlDVG43VVlMQ2pMVDFWbXBpODV3RnBHbHAta0NEdFZIYlhZTU92LUJYM0I1WVZDNng?oc=5)
-
----
-
-### [直腸がん経験の歩りえこ 45歳でアイドルユニットに参加 (2026年12月11日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2SXhJQ25SM0lkUTFORkNEUHZtc2k5dzFaamZ1ZXUxYWxjUnhBYnV4cFVFbkNnUnBuYXZ4WHpaNDVWMk1KcnVhLWJPa3JTd2hERVdJM3VzQzc0WlJFbnc?oc=5)
-
-2026-12-10
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2SXhJQ25SM0lkUTFORkNEUHZtc2k5dzFaamZ1ZXUxYWxjUnhBYnV4cFVFbkNnUnBuYXZ4WHpaNDVWMk1KcnVhLWJPa3JTd2hERVdJM3VzQzc0WlJFbnc?oc=5)
-
----
-
-### [消化器がんの発生部位の一つが増加傾向にあり、20代の若者にも発症例が見られる。](https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ1B1X3BEWkxoRzNqZU5EM29ZMkZmbjY0bTZnRFJsbk45MERJLUlDdzRLZ3o2bC1rQ24ydnZwSnZ2YzlyY2Z4WGZaWU1jdzczQlYyY3dpcmp4ZS01bnNsdXNsN3VWYXhzNHl6WE5MYzRsbmh2dnhuaXRBM1NmNE9Uc1JpcExiSFpJcVpubnk3d2JFUDZnWWZXMTV3?oc=5)
-
-2026-12-10
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ1B1X3BEWkxoRzNqZU5EM29ZMkZmbjY0bTZnRFJsbk45MERJLUlDdzRLZ3o2bC1rQ24ydnZwSnZ2YzlyY2Z4WGZaWU1jdzczQlYyY3dpcmp4ZS01bnNsdXNsN3VWYXhzNHl6WE5MYzRsbmh2dnhuaXRBM1NmNE9Uc1JpcExiSFpJcVpubnk3d2JFUDZnWWZXMTV3?oc=5)
-
----
-
-### [S状結腸がん公表の木元ゆうこ 点滴抗がん剤中止を報告「今を大切に生きたい」1人旅で回復アピール (スポニチアネックス)](https://news.google.com/rss/articles/CBMijgFBVV95cUxQTWwzRHFvNTBhZzJ1UHAwSGRSSG1McFRoSWNzYjVRLThCTjIzYUZCd193NVFxakFtdW1WOTdlYzByS0VHVFFUTkwzVkJjWWRyek9pTlV4clFwaUJVeEdxdWp3YUVPblAwWEdqSHNFX0FfaUplV2g4RV9iWUVxUHZfSmJNMzBXdGVuWHRWTFpR?oc=5)
-
-2026-12-10
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxQTWwzRHFvNTBhZzJ1UHAwSGRSSG1McFRoSWNzYjVRLThCTjIzYUZCd193NVFxakFtdW1WOTdlYzByS0VHVFFUTkwzVkJjWWRyek9pTlV4clFwaUJVeEdxdWp3YUVPblAwWEdqSHNFX0FfaUplV2g4RV9iWUVxUHZfSmJNMzBXdGVuWHRWTFpR?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jeV92Qi04NkdlcmtGYlk5U2taLXg1Ujc4R1ExRkVBaEhDUDQyaXlFVXNFM0VEdmVpM2NtRllST3E0WnZLQWlweHN6WG5wMWJHWENmSVN2andBUzFQUzhJ?oc=5)
-
----
-
-### [結腸がんロボット支援手術、3年で約6.5倍に急増も地域差残る－長寿研](https://news.google.com/rss/articles/CBMickFVX3lxTE43bFhBT3VVN3RUWURqaUd1V0NtMktRYXFINExyc2ZKNW1jY0t6aVdMZlltcWE2V0tIdWNSV0w5TmhJOXBCQ05USnlTX3JRcjl3QjVXcHFQVVBSX3RzWVBZWFJTWUttdHdLalR2MnRGb09ydw?oc=5)
-
-2026-12-10
-
-出典: [QLifePro](https://news.google.com/rss/articles/CBMickFVX3lxTE43bFhBT3VVN3RUWURqaUd1V0NtMktRYXFINExyc2ZKNW1jY0t6aVdMZlltcWE2V0tIdWNSV0w5TmhJOXBCQ05USnlTX3JRcjl3QjVXcHFQVVBSX3RzWVBZWFJTWUttdHdLalR2MnRGb09ydw?oc=5)
 
 ---
 
