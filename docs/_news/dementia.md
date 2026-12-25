@@ -56,6 +56,14 @@ last_modified_at: 2026-12-24
 
 ---
 
+### [「あれあれ症候群」は認知症の二歩手前。鎌田先生が教える、認知症の発症リスクを減らす予防策は](https://news.google.com/rss/articles/CBMiggFBVV95cUxQZHZWSlJJa0FfRlotengxN0E3Q3F3NVkzb2lkbDdyaE4xTWtuWjUwaWJBZWxxNjRaS3pmVXJGVjRzd245d2JrcFZpa29IQWZIMWR0TVRCWDAxeTFyLTV0STR3djRJT29ldEpQQlJaSFhaY08xNFBVN01paWJGc2tHRkR30gGCAUFVX3lxTFBkdlZKUklrQV9GWi16eDE3QTdDcXc1WTNvaWRsN3JoTjFNa25aNTBpYkFlbHE2NFpLemZVckZWNHN3bjl3YmtwVmlrb0hBZkgxZHRNVEJYMDF5MXItNXRJNHd2NElPb2V0SlBCUlpIWFpjTzE0UFU3TWlpYkZza0dGRHc?oc=5)
+
+2026-12-23
+
+出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiggFBVV95cUxQZHZWSlJJa0FfRlotengxN0E3Q3F3NVkzb2lkbDdyaE4xTWtuWjUwaWJBZWxxNjRaS3pmVXJGVjRzd245d2JrcFZpa29IQWZIMWR0TVRCWDAxeTFyLTV0STR3djRJT29ldEpQQlJaSFhaY08xNFBVN01paWJGc2tHRkR30gGCAUFVX3lxTFBkdlZKUklrQV9GWi16eDE3QTdDcXc1WTNvaWRsN3JoTjFNa25aNTBpYkFlbHE2NFpLemZVckZWNHN3bjl3YmtwVmlrb0hBZkgxZHRNVEJYMDF5MXItNXRJNHd2NElPb2V0SlBCUlpIWFpjTzE0UFU3TWlpYkZza0dGRHc?oc=5)
+
+---
+
 ### [「あれあれ症候群」は認知症の二歩手前。鎌田先生が教える、認知症の発症リスクを減らす予防策は - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5xMEtNMVVQcFBVLW45aVdVQm5mY1kzNDlaYlh2enFDU1p6WWNOU2o4QVF1X3FVUThZTWJxR05nWjhfS1JmZmoyNXVCRk5IMUFXSmVYU3VVcDZ4UGdZUmJPY0NpZ0UyWTFQLTA2RVRn?oc=5)
 
 2026-12-23
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-24
 2026-12-06
 
 出典: [琉球新報デジタル](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Id2s2TmdTS1YzQ2EybG53cnFOZjRMS1FQcGZBNTlKeUZSanNLWUxPT0c4OXZRazFKM1R5VmQ4N1RvM21tZVhwN0R1dlE3bWwyRktPdFpWOElsd0dBVGxMMA?oc=5)
-
----
-
-### [小野薬品工業、認知症薬3相試験へ](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1lc0UtYTItdFM5TWN5NGE0MjFSMVU5dXJGZXdGbEpMZmFydEpxNGZPdGdVX3hPc3ByQkRXTzI4RnJOOFY1SU9lRkpmQUhCYUVzTGd4bnV5RUk?oc=5)
-
-2026-12-06
-
-出典: [日刊工業新聞](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1lc0UtYTItdFM5TWN5NGE0MjFSMVU5dXJGZXdGbEpMZmFydEpxNGZPdGdVX3hPc3ByQkRXTzI4RnJOOFY1SU9lRkpmQUhCYUVzTGd4bnV5RUk?oc=5)
 
 ---
 

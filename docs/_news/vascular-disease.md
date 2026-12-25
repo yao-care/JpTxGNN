@@ -3,9 +3,9 @@ layout: default
 title: "血管疾患 (vascular disease) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "血管疾患 (vascular disease) に関する健康ニュース。ニュース 17 件、関連医薬品 1 件。"
+description: "血管疾患 (vascular disease) に関する健康ニュース。ニュース 18 件、関連医薬品 1 件。"
 permalink: /news/vascular-disease/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # 血管疾患 (vascular disease) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="血管疾患 (vascular disease) に関するニュースは？">
-<strong>血管疾患 (vascular disease)</strong> には現在 <strong>17 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>血管疾患 (vascular disease)</strong> には現在 <strong>18 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-24
 </ul>
 </div>
 
-## 関連ニュース（17 件）
+## 関連ニュース（18 件）
+
+### [心血管疾患のリスクが低い血液型](https://news.google.com/rss/articles/CBMicEFVX3lxTE5OQ3ZPV2xZTEw4TGVOTTNBQVlLUjRpaDVzeGpIdjFoNEs4MUowOGdrTlNNMXV6OV9pd1h3aUJ6V3RMazA2QXQ4R09wQWhDTTJXMUdId3dmby1VN1dBZUp4UkVnT2xHSl9ZdTZZeUFOZlQ?oc=5)
+
+2026-12-25
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMicEFVX3lxTE5OQ3ZPV2xZTEw4TGVOTTNBQVlLUjRpaDVzeGpIdjFoNEs4MUowOGdrTlNNMXV6OV9pd1h3aUJ6V3RMazA2QXQ4R09wQWhDTTJXMUdId3dmby1VN1dBZUp4UkVnT2xHSl9ZdTZZeUFOZlQ?oc=5)
+
+---
 
 ### [高リスクの40歳未満のスタチン、5年で差は0.52ポイント｜香港の観察研究](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UeFZ1NExEemdONXc2QVFQV1k5MTB1dHRuejZxeDFtSTRvY2xiX1RhUlNHMktzWFM1ZE0wTmdSZFRJbGx1a00zZGkteW9WblZQVS1fQW4zanFCU2lrUXBJ?oc=5)
 

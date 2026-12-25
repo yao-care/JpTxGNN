@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Bimatoprost に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/bimatoprost/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Bimatoprost 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Bimatoprost に関するニュースは？">
-<strong>Bimatoprost</strong> には現在 <strong>33 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Bimatoprost</strong> には現在 <strong>32 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/bimatoprost/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（33 件）
+## 関連ニュース（32 件）
 
 ### [［一条ゆかりさん］緑内障（１）目を酷使 初診で切開術](https://news.google.com/rss/articles/CBMibkFVX3lxTE1HOF9jblk2djFXM0ZGb0N6SmtMbXhxSVVuSEJMdTNWUWtfUHR6RDNYNF8tWUY5TnpTRjJTeFVBUllwUThjNVY2QmdKLW9wTnNBdGdEcjhlWGZCRWtjNVI1M2VRR1NuYkJFNTBlYlpB?oc=5)
 
@@ -81,16 +81,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">対応：「緑内障」→ 既存の適応症</span>
 
 出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rc3pOYUgzMG1MWTZDQmhDWDZILWRrclhPdlh3QXZ6UWUyS3Y4X2hUZmY5bnREYWF0cFUzQnJaaHFfQ2hYWmpfTUFIN1ZfR1gyelBXTDViVWFkR0NLNEE?oc=5)
-
----
-
-### [わずか数か月で髪も眉毛もまつ毛も失った……26歳で全身性脱毛症を発症した女性 恋愛も結婚も諦めていた彼女が35歳で気づいた本心（Hint-Pot）](https://news.google.com/rss/articles/CBMif0FVX3lxTFBETmhMWGRNR25DNE1SSTZzMklhRGNENXZ2M1lPM0NzbGZGWmx2dlA2SkZKcWM1aGZLUFFILWF5eUwwSzJ4RTdJa25vc0FyOUszeTcxSjBsTi1lRDVPa0dBVTBDRFYxVFQxRDhiX2M2MTNNZ0Y4R3ptbXFJazNpalE?oc=5)
-
-2026-12-20 <span class="news-indication-tag">脱毛症</span>
-
-<span class="news-basis">対応：「脱毛症」→ 予測適応症「脱毛症 (alopecia)」（L5）</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBETmhMWGRNR25DNE1SSTZzMklhRGNENXZ2M1lPM0NzbGZGWmx2dlA2SkZKcWM1aGZLUFFILWF5eUwwSzJ4RTdJa25vc0FyOUszeTcxSjBsTi1lRDVPa0dBVTBDRFYxVFQxRDhiX2M2MTNNZ0Y4R3ptbXFJazNpalE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Olmesartan に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/olmesartan/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Olmesartan 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Olmesartan に関するニュースは？">
-<strong>Olmesartan</strong> には現在 <strong>30 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Olmesartan</strong> には現在 <strong>29 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/olmesartan/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（30 件）
+## 関連ニュース（29 件）
 
 ### [冷暖房の我慢をやめたら､翌朝､休めた実感が戻った…疲れが抜けない毎日を変えた3人の習慣 - PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RSEJhZ2xWektnRFBJOENwQ0E4aWxCRTdkNkljLXRGUU9BdW1WYV93bEJjODRTR2xyc1RrUXQxc3gxTW5ZN20tbmNhNFFWdmM?oc=5)
 
@@ -71,16 +71,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">対応：「脱毛症」→ 予測適応症「脱毛症 (alopecia)」（L5）</span>
 
 出典: [山形新聞](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Uc05MQVNaTmJ5UWtVTzNVbERKa3R6OUxfdm40MUgxVWVKcHZfSU5fQ2dDemQzZVZrZVBBN2VVQlYycW96VmN2ZHhYRy1KbjhqVjFNUW5SUV9GcEluVXdYTU1Ndlg?oc=5)
-
----
-
-### [わずか数か月で髪も眉毛もまつ毛も失った……26歳で全身性脱毛症を発症した女性 恋愛も結婚も諦めていた彼女が35歳で気づいた本心（Hint-Pot）](https://news.google.com/rss/articles/CBMif0FVX3lxTFBETmhMWGRNR25DNE1SSTZzMklhRGNENXZ2M1lPM0NzbGZGWmx2dlA2SkZKcWM1aGZLUFFILWF5eUwwSzJ4RTdJa25vc0FyOUszeTcxSjBsTi1lRDVPa0dBVTBDRFYxVFQxRDhiX2M2MTNNZ0Y4R3ptbXFJazNpalE?oc=5)
-
-2026-12-20 <span class="news-indication-tag">脱毛症</span>
-
-<span class="news-basis">対応：「脱毛症」→ 予測適応症「脱毛症 (alopecia)」（L5）</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBETmhMWGRNR25DNE1SSTZzMklhRGNENXZ2M1lPM0NzbGZGWmx2dlA2SkZKcWM1aGZLUFFILWF5eUwwSzJ4RTdJa25vc0FyOUszeTcxSjBsTi1lRDVPa0dBVTBDRFYxVFQxRDhiX2M2MTNNZ0Y4R3ptbXFJazNpalE?oc=5)
 
 ---
 

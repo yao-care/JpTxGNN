@@ -3,7 +3,7 @@ layout: default
 title: "声帯ポリープ (polyp of vocal cord) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "声帯ポリープ (polyp of vocal cord) に関する健康ニュース。ニュース 10 件、関連医薬品 2 件。"
+description: "声帯ポリープ (polyp of vocal cord) に関する健康ニュース。ニュース 11 件、関連医薬品 2 件。"
 permalink: /news/polyp-of-vocal-cord/
 last_modified_at: 2026-12-24
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="声帯ポリープ (polyp of vocal cord) に関するニュースは？">
-<strong>声帯ポリープ (polyp of vocal cord)</strong> には現在 <strong>10 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>声帯ポリープ (polyp of vocal cord)</strong> には現在 <strong>11 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ last_modified_at: 2026-12-24
 </ul>
 </div>
 
-## 関連ニュース（10 件）
+## 関連ニュース（11 件）
 
 ### [中島美嘉、歌唱活動休止を報告 声帯ポリープの診断を受け治療に専念 - RBB TODAY](https://news.google.com/rss/articles/CBMiZkFVX3lxTFA2cDBteGxVU0xkdWpjX29zLVpxekhhVHA2MURCWTczcGN2LTNfVHZnN1FhWWhKSGlOU1hOMWZ2N0dQZTZYZFV2MkRoQ0JKVUJrX1lqakJrTkVOZ0hmUHVCZEFpZy1RQQ?oc=5)
 
@@ -57,19 +57,27 @@ last_modified_at: 2026-12-24
 
 ---
 
-### [中島美嘉、「声帯ポリープ」と診断 歌唱活動を休止「治療に専念」 先月ライブを喉の不調により途中で中止](https://news.google.com/rss/articles/CBMicEFVX3lxTE5EOUVlTzZiNW5CVjdRR2cxdVg2TWdYWTFEY21yVjNmcmNVV1ljSEh3VmhqTDYyWXZKYkdqdWxMSjhuWjV5S1I1WFZhNm5ERkdrVUFTR0YtbWt0Qk51YzY0LXh0OE9oZWZENENiREhxRDc?oc=5)
+### [中島美嘉、「声帯ポリープ」と診断 歌唱活動を休止「治療に専念」 先月ライブを喉の不調により途中で中止（スポーツ報知）](https://news.google.com/rss/articles/CBMif0FVX3lxTFB2MDRjc2U0cnVvQnlDMUlhRWJvbDZ0OTlGcGZfNHZ5NFExM0R0dllrcGVTb3JBRnAwcVpvODhsR3lldG9PMURBcmRMQjNMNEo2MTB3N2pQT1pZei1zRmxLWWxLZE1xcnZOZ05iYno2aDZ5ODIxTHEwcWxuV2pkdmc?oc=5)
 
 2026-12-22
 
-出典: [読売新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE5EOUVlTzZiNW5CVjdRR2cxdVg2TWdYWTFEY21yVjNmcmNVV1ljSEh3VmhqTDYyWXZKYkdqdWxMSjhuWjV5S1I1WFZhNm5ERkdrVUFTR0YtbWt0Qk51YzY0LXh0OE9oZWZENENiREhxRDc?oc=5)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFB2MDRjc2U0cnVvQnlDMUlhRWJvbDZ0OTlGcGZfNHZ5NFExM0R0dllrcGVTb3JBRnAwcVpvODhsR3lldG9PMURBcmRMQjNMNEo2MTB3N2pQT1pZei1zRmxLWWxLZE1xcnZOZ05iYno2aDZ5ODIxTHEwcWxuV2pkdmc?oc=5) · [読売新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE5EOUVlTzZiNW5CVjdRR2cxdVg2TWdYWTFEY21yVjNmcmNVV1ljSEh3VmhqTDYyWXZKYkdqdWxMSjhuWjV5S1I1WFZhNm5ERkdrVUFTR0YtbWt0Qk51YzY0LXh0OE9oZWZENENiREhxRDc?oc=5)
 
 ---
 
-### [中島美嘉 歌唱を伴う活動を一時的に休止、声帯ポリープの診断](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HTnRHdy1Ycm1XY2I1bVdkZE1ubFJoU1JpZDdfVnJhZTRJOExTNjR0UGxpZ2ZhX1o4VWRIOUl1NW5NSG1ZbEpQU2NjVXdid2wzUXZWWXBUMTcyZG5zd1BR?oc=5)
+### [中島美嘉 歌唱を伴う活動を一時的に休止、声帯ポリープの診断 - Excite エキサイト](https://news.google.com/rss/articles/CBMid0FVX3lxTE9IcFc5MjljV1lGN1RocjFReXVJWTl1OTZtaXNhU19TaVYxa3UydTBkY2YyQ2NlVjhaQ3BLU1Y4UnRjSjF6SFpHTU5zcnB0d0lrbVNzcC1objIzd0V6RFdONTYtelgzeWVfT0FxbUdpd2J0OUJnUk5j?oc=5)
 
 2026-12-22
 
-出典: [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HTnRHdy1Ycm1XY2I1bVdkZE1ubFJoU1JpZDdfVnJhZTRJOExTNjR0UGxpZ2ZhX1o4VWRIOUl1NW5NSG1ZbEpQU2NjVXdid2wzUXZWWXBUMTcyZG5zd1BR?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE42aGQ1bDlsdm01c2ZkYTN4ODBsZmlaRU94bGJtRURJNUlfMjAwVVlReWdWYkdCLVpfOWgzN3ZtdDM2NFVfQW5IQjRKbFFncGg3bGJLaG5vSnBVWkJ1endNazVZa2Y1UEc3MzlWaVZiQm1vdVRSUl9LNXN2QjNYX3M?oc=5)
+出典: [Excite エキサイト](https://news.google.com/rss/articles/CBMid0FVX3lxTE9IcFc5MjljV1lGN1RocjFReXVJWTl1OTZtaXNhU19TaVYxa3UydTBkY2YyQ2NlVjhaQ3BLU1Y4UnRjSjF6SFpHTU5zcnB0d0lrbVNzcC1objIzd0V6RFdONTYtelgzeWVfT0FxbUdpd2J0OUJnUk5j?oc=5)
+
+---
+
+### [中島美嘉 歌唱を伴う活動を一時的に休止、声帯ポリープの診断（ABEMA TIMES）](https://news.google.com/rss/articles/CBMif0FVX3lxTE42aGQ1bDlsdm01c2ZkYTN4ODBsZmlaRU94bGJtRURJNUlfMjAwVVlReWdWYkdCLVpfOWgzN3ZtdDM2NFVfQW5IQjRKbFFncGg3bGJLaG5vSnBVWkJ1endNazVZa2Y1UEc3MzlWaVZiQm1vdVRSUl9LNXN2QjNYX3M?oc=5)
+
+2026-12-22
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE42aGQ1bDlsdm01c2ZkYTN4ODBsZmlaRU94bGJtRURJNUlfMjAwVVlReWdWYkdCLVpfOWgzN3ZtdDM2NFVfQW5IQjRKbFFncGg3bGJLaG5vSnBVWkJ1endNazVZa2Y1UEc3MzlWaVZiQm1vdVRSUl9LNXN2QjNYX3M?oc=5)
 
 ---
 

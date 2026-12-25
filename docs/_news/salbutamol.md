@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Salbutamol に関する健康ニュース。予測適応症 8 件。"
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Salbutamol 関連ニュース
@@ -41,6 +41,46 @@ last_modified_at: 2026-12-24
 </div>
 
 ## 関連ニュース（50 件）
+
+### [「ただの風邪」と思えない...コロナ禍が残した健康不安](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rU3BodEhvRllyNGpzeHpEM2lNU3VWOWFILUpRaXltRkhUT0UtU2ltcF9wXzlMQ25iN1hEUXFfRkJ1VWMyVUpzdzFRWFEyNjlHVnRwMG5mX2lOUQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
+
+出典: [ニューズウィーク日本版](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rU3BodEhvRllyNGpzeHpEM2lNU3VWOWFILUpRaXltRkhUT0UtU2ltcF9wXzlMQ25iN1hEUXFfRkJ1VWMyVUpzdzFRWFEyNjlHVnRwMG5mX2lOUQ?oc=5)
+
+---
+
+### [RSウイルス抗体製剤、ベイフォータスは4万8510円に引き下げ](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KMk85U1BPTlNYWVlNR1RORkx2cjlmUng4Yi05UklGYUJWbEs3NlVYdFpDUk9qQlRLSE54bk1pa01DbkI3UGhQdGtWSnFGdnV4LXlz?oc=5)
+
+2026-12-25 <span class="news-indication-tag">かぜ</span>
+
+<span class="news-basis">対応：「かぜ」→ 予測適応症「風邪 (common cold)」（L5）</span>
+
+出典: [m3.com](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KMk85U1BPTlNYWVlNR1RORkx2cjlmUng4Yi05UklGYUJWbEs3NlVYdFpDUk9qQlRLSE54bk1pa01DbkI3UGhQdGtWSnFGdnV4LXlz?oc=5)
+
+---
+
+### [急性副鼻腔炎を早期に認識することは、風邪と混同しないために非常に重要です。](https://news.google.com/rss/articles/CBMimwFBVV95cUxNOWxSUkpLRDBqWWk2dHRqMVpDMUhwaTUyY2tuZEYxNjIzQ2ZCOXo0YjJqRC1ueEZ6aFRMY1BTdmFkSHFIMnBDWmlnNDZFMUc3VV9mSks5cVNJM3pYVUhBaDliRjlKaDhaTGZZWktwZzRQNFlvemxqWWFHQWlPRC1hNEpuYWFaRHlnbzRqUjVuZTRtR1ZBUTR3c3MwVQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">副鼻腔炎</span>
+
+<span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxNOWxSUkpLRDBqWWk2dHRqMVpDMUhwaTUyY2tuZEYxNjIzQ2ZCOXo0YjJqRC1ueEZ6aFRMY1BTdmFkSHFIMnBDWmlnNDZFMUc3VV9mSks5cVNJM3pYVUhBaDliRjlKaDhaTGZZWktwZzRQNFlvemxqWWFHQWlPRC1hNEpuYWFaRHlnbzRqUjVuZTRtR1ZBUTR3c3MwVQ?oc=5)
+
+---
+
+### [“38度台の熱”が続く70代女性→「風邪っぽさはないし…」不思議に思って病院を受診すると…CT検査で判明した“恐ろしい病気”](https://news.google.com/rss/articles/CBMiT0FVX3lxTE82QlRCN2JTeGhfRDdtbW5nTDBRUzRSUXlIWWhOTDJfTzZnMUI5RTdUaVBhUDFXVE0zMUtrbHFXOGtWZDBzVmd4YWxoR1RZWW8?oc=5)
+
+2026-12-24 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
+
+出典: [TRILL](https://news.google.com/rss/articles/CBMiT0FVX3lxTE82QlRCN2JTeGhfRDdtbW5nTDBRUzRSUXlIWWhOTDJfTzZnMUI5RTdUaVBhUDFXVE0zMUtrbHFXOGtWZDBzVmd4YWxoR1RZWW8?oc=5)
+
+---
 
 ### [「急性骨髄性白血病」の初期症状は風邪に似ている？見逃したくない“前兆”](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBndTJqR3B3Zk1oYzM4LVByVklvem1wOVdYQ3FUVl9tNnlfaTF1VjNBWHZfUlJ0V2RpWGhFbThLQXpKblpna19SeUJxbjZSX0tKeDZVbEJzNno2M3g5cEVn?oc=5)
 
@@ -139,6 +179,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">対応：「咽頭炎」→ 予測適応症「咽頭炎 (pharyngitis)」（L5）</span>
 
 出典: [山形新聞](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vLXB3Zl9SMEJoODlncEZVX0d3X2gwQUhKQW1NVko1LXpNbDFNX0VPS2VvMjkwV01JNXVpY1N4aXM0MXVlOTBmQlNENjdVc0dYdmI3dmE3NWl0eVNSYjFBX01fRks?oc=5)
+
+---
+
+### [かぜで抗菌薬を希望する人は約4人に1人 「かぜに効く」という誤解が処方への期待を高めている可能性も 「抗菌薬意識調査レポート 2026」 発表 | 国立健康危機管理研究機構 国立国際医療センター AMR臨床リファレンスセンターのプレスリリース - PR TIMES](https://news.google.com/rss/articles/CBMia0FVX3lxTE1JRWlMa0R5dXVremdrUzByaHhJSzRYdmZ5OWN2N1BnQ2U0WWpMRHZsanpRTEt0TzlRdjRVdmY5RFMxQTRydllpSGpYdFM2aG5HUUtIdUpoZjZIU1d5Z0RodXZGWERtVWJscVZB?oc=5)
+
+2026-12-21 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
+
+出典: [PR TIMES](https://news.google.com/rss/articles/CBMia0FVX3lxTE1JRWlMa0R5dXVremdrUzByaHhJSzRYdmZ5OWN2N1BnQ2U0WWpMRHZsanpRTEt0TzlRdjRVdmY5RFMxQTRydllpSGpYdFM2aG5HUUtIdUpoZjZIU1d5Z0RodXZGWERtVWJscVZB?oc=5)
 
 ---
 
@@ -489,56 +539,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">対応：「アナフィラキシーショック」→ 予測適応症「anaphylaxis」（L5）</span>
 
 出典: [UQライフ](https://news.google.com/rss/articles/CBMigAFBVV95cUxQUXpCWHFKdmRER2cxY21fVXpWNHhZQmhONnRFMEYyVndxeTdmVzdKY21ORXZlaDUtVlFZeEMwMWxyQ18xX3pFZF9JNWF6ZlhIVHM0OGQ1VTNkVVhtc2NwbFRQUkZCbUlGdFdLQ3ZUSTUzT2Z4Z1JZbXF4YzR4akFEQw?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBBU0o3TjVzVGVVaW9hNWhqRHplQk9YNDFRUVI4Ulhlc0tIZVpvTU5aeWN3cURPYWFYRU9lckhDcldFTXBIZmF0SVBjNmY1Zm5LMXBZOVNqYm5BVzlJVUdSdW9iZnRqVzRqWnQ4S21fUmhuaDV0cmVIUjh3RHFKbmc?oc=5)
-
----
-
-### [おたふくかぜワクチン定期接種化へ、2027年4月開始案（リセマム）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9ncE1lblJrY1hrRHJXdkEwMUNlUE1tSXBoSUlQVEhfM0xTeEF2T2VUdXo2T1otNDVnNjYzSU1MRVJkSGVXMTNVTENNMVFmY016MUJhWnRCZWlHblBiTURNTnFsdkdmVTJFbUktbXBIUmVzOTFZNms0MjRkSGo5dWs?oc=5)
-
-2026-12-15 <span class="news-indication-tag">かぜ</span>
-
-<span class="news-basis">対応：「かぜ」→ 予測適応症「風邪 (common cold)」（L5）</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9ncE1lblJrY1hrRHJXdkEwMUNlUE1tSXBoSUlQVEhfM0xTeEF2T2VUdXo2T1otNDVnNjYzSU1MRVJkSGVXMTNVTENNMVFmY016MUJhWnRCZWlHblBiTURNTnFsdkdmVTJFbUktbXBIUmVzOTFZNms0MjRkSGo5dWs?oc=5)
-
----
-
-### [＜画像4 / 4＞Negicco×ヒャダイン！かぜ薬CMの“あるある”を盛り込んだMVが公開！](https://news.google.com/rss/articles/CBMiakFVX3lxTE5uSHg0T296UGV1U1lIYzJOYzNCcXhJTklyeEhmRi1QRVU3Z0ZWeFhIYlQxdTBiUl9pcHVDNmhLbURRZkxDUUNsbFFUTUtGOG92QlozeXFub09ZZF9JTTFFajloWHYzRmRiSkE?oc=5)
-
-2026-12-15 <span class="news-indication-tag">かぜ</span>
-
-<span class="news-basis">対応：「かぜ」→ 予測適応症「風邪 (common cold)」（L5）</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMiakFVX3lxTE5uSHg0T296UGV1U1lIYzJOYzNCcXhJTklyeEhmRi1QRVU3Z0ZWeFhIYlQxdTBiUl9pcHVDNmhLbURRZkxDUUNsbFFUTUtGOG92QlozeXFub09ZZF9JTTFFajloWHYzRmRiSkE?oc=5)
-
----
-
-### [金沢・小松・かほくの小学校5校で集団かぜ 「29人中16人が欠席」の学級も (石川テレビ)](https://news.google.com/rss/articles/CBMijgFBVV95cUxOMnAzc3pKVGF1SE52a0NvVklnWTkxNEtvYjhXQVRDOEJVdnZqblJkOU1FS2dUS1FkUkdhd2xnNHFRZ2M3WE5QMEZ6RG5QTmIzUFQ3OWkxdHBXRW15NllmTjZ2OHRONUxkT195OGRUXzhGczQyRnN6anl6VXJhTnBGX0hGQXlLYzV6RVRpMGVn?oc=5)
-
-2026-12-15 <span class="news-indication-tag">かぜ</span>
-
-<span class="news-basis">対応：「かぜ」→ 予測適応症「風邪 (common cold)」（L5）</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOMnAzc3pKVGF1SE52a0NvVklnWTkxNEtvYjhXQVRDOEJVdnZqblJkOU1FS2dUS1FkUkdhd2xnNHFRZ2M3WE5QMEZ6RG5QTmIzUFQ3OWkxdHBXRW15NllmTjZ2OHRONUxkT195OGRUXzhGczQyRnN6anl6VXJhTnBGX0hGQXlLYzV6RVRpMGVn?oc=5) · [FNNプライムオンライン](https://news.google.com/rss/articles/CBMiTkFVX3lxTE42Sjl2Ymh0V3JobnFxUWNqZFNaZks0ZnItcHdMT2ZYQWtTdkFSNUpBNk9jV3NTOGllUHR6M2RVRldGYjJUYkhyWFN6MmZEdw?oc=5)
-
----
-
-### [画像2 / 21＞広々豪華シート！カフェ車両！快適空間で電車旅ができる近鉄観光特急「しまかぜ」が3/21（木）運行開始！](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ndEp0LWZSSFNpYWNkQVA5bmVfRW9YclhiM3dqcGJneFNuTTRhbmtkYTN4N2VMdFNIYzV0MUZZWXR4dEJtNGhzLTc2enctbTdya1ZpeUhrU1B5dnpDYjFZRTVHdVV1VHRG?oc=5)
-
-2026-12-15 <span class="news-indication-tag">かぜ</span>
-
-<span class="news-basis">対応：「かぜ」→ 予測適応症「風邪 (common cold)」（L5）</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ndEp0LWZSSFNpYWNkQVA5bmVfRW9YclhiM3dqcGJneFNuTTRhbmtkYTN4N2VMdFNIYzV0MUZZWXR4dEJtNGhzLTc2enctbTdya1ZpeUhrU1B5dnpDYjFZRTVHdVV1VHRG?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GZGNHX3Nnc2tLcElVV2hDblhvOXpsUXNvRFlaRG5ydTVNZkxIbDRjZ3ZLejNBQk1ENzlvNjU0NExuT2xLSlhRdE5KUTdFNDBMSS1zZEM2aHBHUE4tWGtRTTZXVGtIdE9a?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ucVNLOFVCTmFnbTZ4MnNMNHlRNHJ3cG4waXFtNVB3U3pqVEtBbU56T3BuLVZhNVRFV3dDVWwxaHFrd3c2RGhTQmI1aWRXRlE5NDBxTGhrNGg2NG9KdG1rajIxOW44bEsw?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9YZ1dMbHdWN3lHWmxlMnhuVzhZVXB6amRhN28tM3BSV3QydFFXeFNLVlRLZWdtSDBrVzB0YnV2WWdPRWVfbFA5Y2JjajQyT3M4Z1o3ZlM1WUtiRFE1dUtyQWdodS0tREhN?oc=5)
-
----
-
-### [おたふくかぜ定期接種へ ２０２７年度、ＲＳ抗体薬も](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaOGhnSlA1WnpQTlNNZkpJeTU2Y0k1TjFLaEhpTGUzb01xSlJiaU5tbTVjOVV4ZWc1S3FET0NsSFNMTHo2clBUTHJFTllNNVk?oc=5)
-
-2026-12-15 <span class="news-indication-tag">かぜ</span>
-
-<span class="news-basis">対応：「かぜ」→ 予測適応症「風邪 (common cold)」（L5）</span>
-
-出典: [福島民報デジタル](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaOGhnSlA1WnpQTlNNZkpJeTU2Y0k1TjFLaEhpTGUzb01xSlJiaU5tbTVjOVV4ZWc1S3FET0NsSFNMTHo2clBUTHJFTllNNVk?oc=5)
 
 ---
 

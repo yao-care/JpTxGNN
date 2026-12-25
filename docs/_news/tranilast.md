@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Tranilast に関するニュースは？">
-<strong>Tranilast</strong> には現在 <strong>31 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Tranilast</strong> には現在 <strong>32 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/tranilast/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（31 件）
+## 関連ニュース（32 件）
 
 ### [中島美嘉、歌唱活動休止を報告 声帯ポリープの診断を受け治療に専念 - RBB TODAY](https://news.google.com/rss/articles/CBMiZkFVX3lxTFA2cDBteGxVU0xkdWpjX29zLVpxekhhVHA2MURCWTczcGN2LTNfVHZnN1FhWWhKSGlOU1hOMWZ2N0dQZTZYZFV2MkRoQ0JKVUJrX1lqakJrTkVOZ0hmUHVCZEFpZy1RQQ?oc=5)
 
@@ -74,23 +74,33 @@ last_modified_at: 2026-12-24
 
 ---
 
-### [中島美嘉、「声帯ポリープ」と診断 歌唱活動を休止「治療に専念」 先月ライブを喉の不調により途中で中止](https://news.google.com/rss/articles/CBMicEFVX3lxTE5EOUVlTzZiNW5CVjdRR2cxdVg2TWdYWTFEY21yVjNmcmNVV1ljSEh3VmhqTDYyWXZKYkdqdWxMSjhuWjV5S1I1WFZhNm5ERkdrVUFTR0YtbWt0Qk51YzY0LXh0OE9oZWZENENiREhxRDc?oc=5)
+### [中島美嘉、「声帯ポリープ」と診断 歌唱活動を休止「治療に専念」 先月ライブを喉の不調により途中で中止（スポーツ報知）](https://news.google.com/rss/articles/CBMif0FVX3lxTFB2MDRjc2U0cnVvQnlDMUlhRWJvbDZ0OTlGcGZfNHZ5NFExM0R0dllrcGVTb3JBRnAwcVpvODhsR3lldG9PMURBcmRMQjNMNEo2MTB3N2pQT1pZei1zRmxLWWxLZE1xcnZOZ05iYno2aDZ5ODIxTHEwcWxuV2pkdmc?oc=5)
 
 2026-12-22 <span class="news-indication-tag">声帯ポリープ</span>
 
 <span class="news-basis">対応：「声帯ポリープ」→ 予測適応症「polyp of vocal cord」（L5）</span>
 
-出典: [読売新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE5EOUVlTzZiNW5CVjdRR2cxdVg2TWdYWTFEY21yVjNmcmNVV1ljSEh3VmhqTDYyWXZKYkdqdWxMSjhuWjV5S1I1WFZhNm5ERkdrVUFTR0YtbWt0Qk51YzY0LXh0OE9oZWZENENiREhxRDc?oc=5)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFB2MDRjc2U0cnVvQnlDMUlhRWJvbDZ0OTlGcGZfNHZ5NFExM0R0dllrcGVTb3JBRnAwcVpvODhsR3lldG9PMURBcmRMQjNMNEo2MTB3N2pQT1pZei1zRmxLWWxLZE1xcnZOZ05iYno2aDZ5ODIxTHEwcWxuV2pkdmc?oc=5) · [読売新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE5EOUVlTzZiNW5CVjdRR2cxdVg2TWdYWTFEY21yVjNmcmNVV1ljSEh3VmhqTDYyWXZKYkdqdWxMSjhuWjV5S1I1WFZhNm5ERkdrVUFTR0YtbWt0Qk51YzY0LXh0OE9oZWZENENiREhxRDc?oc=5)
 
 ---
 
-### [中島美嘉 歌唱を伴う活動を一時的に休止、声帯ポリープの診断](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HTnRHdy1Ycm1XY2I1bVdkZE1ubFJoU1JpZDdfVnJhZTRJOExTNjR0UGxpZ2ZhX1o4VWRIOUl1NW5NSG1ZbEpQU2NjVXdid2wzUXZWWXBUMTcyZG5zd1BR?oc=5)
+### [中島美嘉 歌唱を伴う活動を一時的に休止、声帯ポリープの診断 - Excite エキサイト](https://news.google.com/rss/articles/CBMid0FVX3lxTE9IcFc5MjljV1lGN1RocjFReXVJWTl1OTZtaXNhU19TaVYxa3UydTBkY2YyQ2NlVjhaQ3BLU1Y4UnRjSjF6SFpHTU5zcnB0d0lrbVNzcC1objIzd0V6RFdONTYtelgzeWVfT0FxbUdpd2J0OUJnUk5j?oc=5)
 
 2026-12-22 <span class="news-indication-tag">声帯ポリープ</span>
 
 <span class="news-basis">対応：「声帯ポリープ」→ 予測適応症「polyp of vocal cord」（L5）</span>
 
-出典: [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HTnRHdy1Ycm1XY2I1bVdkZE1ubFJoU1JpZDdfVnJhZTRJOExTNjR0UGxpZ2ZhX1o4VWRIOUl1NW5NSG1ZbEpQU2NjVXdid2wzUXZWWXBUMTcyZG5zd1BR?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE42aGQ1bDlsdm01c2ZkYTN4ODBsZmlaRU94bGJtRURJNUlfMjAwVVlReWdWYkdCLVpfOWgzN3ZtdDM2NFVfQW5IQjRKbFFncGg3bGJLaG5vSnBVWkJ1endNazVZa2Y1UEc3MzlWaVZiQm1vdVRSUl9LNXN2QjNYX3M?oc=5)
+出典: [Excite エキサイト](https://news.google.com/rss/articles/CBMid0FVX3lxTE9IcFc5MjljV1lGN1RocjFReXVJWTl1OTZtaXNhU19TaVYxa3UydTBkY2YyQ2NlVjhaQ3BLU1Y4UnRjSjF6SFpHTU5zcnB0d0lrbVNzcC1objIzd0V6RFdONTYtelgzeWVfT0FxbUdpd2J0OUJnUk5j?oc=5)
+
+---
+
+### [中島美嘉 歌唱を伴う活動を一時的に休止、声帯ポリープの診断（ABEMA TIMES）](https://news.google.com/rss/articles/CBMif0FVX3lxTE42aGQ1bDlsdm01c2ZkYTN4ODBsZmlaRU94bGJtRURJNUlfMjAwVVlReWdWYkdCLVpfOWgzN3ZtdDM2NFVfQW5IQjRKbFFncGg3bGJLaG5vSnBVWkJ1endNazVZa2Y1UEc3MzlWaVZiQm1vdVRSUl9LNXN2QjNYX3M?oc=5)
+
+2026-12-22 <span class="news-indication-tag">声帯ポリープ</span>
+
+<span class="news-basis">対応：「声帯ポリープ」→ 予測適応症「polyp of vocal cord」（L5）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE42aGQ1bDlsdm01c2ZkYTN4ODBsZmlaRU94bGJtRURJNUlfMjAwVVlReWdWYkdCLVpfOWgzN3ZtdDM2NFVfQW5IQjRKbFFncGg3bGJLaG5vSnBVWkJ1endNazVZa2Y1UEc3MzlWaVZiQm1vdVRSUl9LNXN2QjNYX3M?oc=5)
 
 ---
 

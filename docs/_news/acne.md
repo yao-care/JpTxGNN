@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "にきび (acne) 関連ニュース"
+title: "ニキビ (acne) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "にきび (acne) に関する健康ニュース。ニュース 9 件、関連医薬品 9 件。"
+description: "ニキビ (acne) に関する健康ニュース。ニュース 10 件、関連医薬品 9 件。"
 permalink: /news/acne/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-25
 ---
 
-# にきび (acne) 関連ニュース
+# ニキビ (acne) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="にきび (acne) に関するニュースは？">
-<strong>にきび (acne)</strong> には現在 <strong>9 件</strong>の関連ニュースと 9 件の関連医薬品があります。
+<p class="key-answer" data-question="ニキビ (acne) に関するニュースは？">
+<strong>ニキビ (acne)</strong> には現在 <strong>10 件</strong>の関連ニュースと 9 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「にきび」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「ニキビ」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -44,7 +44,15 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## 関連ニュース（9 件）
+## 関連ニュース（10 件）
+
+### [不妊の原因の一つ「PCOS」が「PMOS」に名称変更、なぜ？　当てはまる基準は？(ナショナル ジオグラフィック日本版)](https://news.yahoo.co.jp/articles/be959f1935505459f0cefda67be58b6a16fc86ed?source=rss)
+
+2026-12-25
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/be959f1935505459f0cefda67be58b6a16fc86ed?source=rss)
+
+---
 
 ### [子どもの抗菌薬、６割減 思春期のにきび治療は増](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1hTTYtcnk4UDZydHRvU0tRSnZCWE5abm44YWM0aGJZXy15ZGJTZnlDNU5MZ3JXcjhRN2VNQkNpR1ZqTmpGblEzbHFCbw?oc=5)
 

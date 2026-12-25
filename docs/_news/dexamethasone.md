@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="サンテゾーン点眼液（０．１％）（選） に関するニュースは？">
-<strong>サンテゾーン点眼液（０．１％）（選）</strong> には現在 <strong>38 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>サンテゾーン点眼液（０．１％）（選）</strong> には現在 <strong>39 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/dexamethasone/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（38 件）
+## 関連ニュース（39 件）
 
 ### [承認取り消し発表の「タブネオス」 日本リウマチ学会の理事長「日本人で比較的多いなという副作用は少なくない」](https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yd2dYWkw5SmduUFdWY0ZpeTdqMWtVNWYxbUFnRHZNVnlDd0V4S3Ntd19pellDSl9TQXlUTGJBb0xORDJPdG81VXBUZw?oc=5)
 
@@ -110,6 +110,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">対応：「関節炎」→ 既存の適応症</span>
 
 出典: [조선일보](https://news.google.com/rss/articles/CBMihwFBVV95cUxOVy1Wa0YwWFZBZVRXTVZ4Y3RadHcydm1lbzZLTGlrWE13WnVFd3NwVDFuVF9CbXp4NFZEZ2tLYTY3OHl6RnAxeU9aYnF2eGFkWlRuNjFwYmlQc2k5dFFWdlFhcGRXclp5ZnA1RDJPNGlxMVBRdm9oT3dueWZJbDNqTzE1NTRmQWs?oc=5)
+
+---
+
+### [デキサメタゾンプロピオン酸エステル軟膏0.1%「ラクール」の基本情報](https://news.google.com/rss/articles/CBMie0FVX3lxTFBvX3BlUFdlSE94OWdPX3JDeFBLeHJ2aUhuZ3U1cUxxd0s1TmZQVG9fWHZ2ZnlTX01pZm5YVGNIaFlpZGdkR3EyN1d2UlRCQVFYZDZ1TU1CbEd2OWplekdqUWNzWnoxazhMN1BvMGQ1NEs1a1BKVWlDV0J4VQ?oc=5)
+
+2026-12-21 <span class="news-drug-tag">デキサメタゾン０．１％クリーム</span>
+
+<span class="news-basis">対応：「デキサメタゾン」→ ニュースが本剤に言及</span>
+
+出典: [日経メディカル](https://news.google.com/rss/articles/CBMie0FVX3lxTFBvX3BlUFdlSE94OWdPX3JDeFBLeHJ2aUhuZ3U1cUxxd0s1TmZQVG9fWHZ2ZnlTX01pZm5YVGNIaFlpZGdkR3EyN1d2UlRCQVFYZDZ1TU1CbEd2OWplekdqUWNzWnoxazhMN1BvMGQ1NEs1a1BKVWlDV0J4VQ?oc=5)
 
 ---
 
