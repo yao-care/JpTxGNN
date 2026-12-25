@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "プレドネマ注腸２０ｍｇ に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/prednisolone/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # プレドネマ注腸２０ｍｇ 関連ニュース
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-24
 </div>
 
 ## 関連ニュース（50 件）
+
+### [円形脱毛症は丸く抜けるとは限らない!? 見逃したくない進行のサイン【眠れなくなるほど面白い 図解 髪の話】](https://news.google.com/rss/articles/CBMiX0FVX3lxTE12WGV4RUpfWERzcjhUdlNRSTFxMklIVEwza3A4Rk92MC1kUkFwN3MxQ295VEt0bjBOTjhlWWF3dVRJUjdMYkhEcjlocVN6ZnI2VktiYkxXWUtQdXJraDUw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">円形脱毛症</span>
+
+<span class="news-basis">対応：「円形脱毛症」→ 予測適応症「円形脱毛症 (alopecia areata)」（L5）</span>
+
+出典: [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiX0FVX3lxTE12WGV4RUpfWERzcjhUdlNRSTFxMklIVEwza3A4Rk92MC1kUkFwN3MxQ295VEt0bjBOTjhlWWF3dVRJUjdMYkhEcjlocVN6ZnI2VktiYkxXWUtQdXJraDUw?oc=5)
+
+---
 
 ### [承認取り消し発表の「タブネオス」 日本リウマチ学会の理事長「日本人で比較的多いなという副作用は少なくない」](https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yd2dYWkw5SmduUFdWY0ZpeTdqMWtVNWYxbUFnRHZNVnlDd0V4S3Ntd19pellDSl9TQXlUTGJBb0xORDJPdG81VXBUZw?oc=5)
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">対応：「喘息」→ 既存の適応症</span>
 
 出典: [東洋経済オンライン](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmZkt2SU9uU1JrSzFMdFpjSDV2b19FQlE5Z2NZblB1bF9CdEhuY3pCOUNMY3VmbDJBZmRYMkRuNGV2S1VqUFRkaGJuR1FaOGMyVTZMd0FmWkIzb2c?oc=5)
-
----
-
-### [円形脱毛症の原因はストレスじゃない!? 髪が突然抜ける本当の理由【眠れなくなるほど面白い 図解 髪の話】](https://news.google.com/rss/articles/CBMiX0FVX3lxTE92RDRkck1CTHVuUFRCaW5HeWkyTTcwLUxjblA3Vy05eVMxYXRWOThQeExjMTE0bUtXd2Z6c2ZHV002VzZyQzM4c0RSRFN2X0g1YWhYRm5xSlVfcHpVa2Nv?oc=5)
-
-2026-12-05 <span class="news-indication-tag">円形脱毛症</span>
-
-<span class="news-basis">対応：「円形脱毛症」→ 予測適応症「円形脱毛症 (alopecia areata)」（L5）</span>
-
-出典: [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiX0FVX3lxTE92RDRkck1CTHVuUFRCaW5HeWkyTTcwLUxjblA3Vy05eVMxYXRWOThQeExjMTE0bUtXd2Z6c2ZHV002VzZyQzM4c0RSRFN2X0g1YWhYRm5xSlVfcHpVa2Nv?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2ZTVwVE13YWFxLU9KVXYyb09LQkhndV9rc3B2eXJhbUxoZXR5LXZUVWV1RlNYVF82TTU0Z000cTV0ZS1DcU5Kekhvaml1WnQtS2VaTUYxU0FMN1hxRk5J?oc=5)
 
 ---
 

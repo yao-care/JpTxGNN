@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Travoprost に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/travoprost/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Travoprost 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Travoprost に関するニュースは？">
-<strong>Travoprost</strong> には現在 <strong>38 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Travoprost</strong> には現在 <strong>39 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（38 件）
+## 関連ニュース（39 件）
+
+### [心血管疾患のリスクが低い血液型](https://news.google.com/rss/articles/CBMicEFVX3lxTE5OQ3ZPV2xZTEw4TGVOTTNBQVlLUjRpaDVzeGpIdjFoNEs4MUowOGdrTlNNMXV6OV9pd1h3aUJ6V3RMazA2QXQ4R09wQWhDTTJXMUdId3dmby1VN1dBZUp4UkVnT2xHSl9ZdTZZeUFOZlQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">血管疾患</span>
+
+<span class="news-basis">対応：「血管疾患」→ 予測適応症「血管疾患 (vascular disease)」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMicEFVX3lxTE5OQ3ZPV2xZTEw4TGVOTTNBQVlLUjRpaDVzeGpIdjFoNEs4MUowOGdrTlNNMXV6OV9pd1h3aUJ6V3RMazA2QXQ4R09wQWhDTTJXMUdId3dmby1VN1dBZUp4UkVnT2xHSl9ZdTZZeUFOZlQ?oc=5)
+
+---
 
 ### [高リスクの40歳未満のスタチン、5年で差は0.52ポイント｜香港の観察研究](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UeFZ1NExEemdONXc2QVFQV1k5MTB1dHRuejZxeDFtSTRvY2xiX1RhUlNHMktzWFM1ZE0wTmdSZFRJbGx1a00zZGkteW9WblZQVS1fQW4zanFCU2lrUXBJ?oc=5)
 

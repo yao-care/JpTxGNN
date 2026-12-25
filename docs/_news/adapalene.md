@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Adapalene に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/adapalene/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-25
 ---
 
 # Adapalene 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Adapalene に関するニュースは？">
-<strong>Adapalene</strong> には現在 <strong>9 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>Adapalene</strong> には現在 <strong>10 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/adapalene/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（9 件）
+## 関連ニュース（10 件）
+
+### [不妊の原因の一つ「PCOS」が「PMOS」に名称変更、なぜ？　当てはまる基準は？(ナショナル ジオグラフィック日本版)](https://news.yahoo.co.jp/articles/be959f1935505459f0cefda67be58b6a16fc86ed?source=rss)
+
+2026-12-25 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/be959f1935505459f0cefda67be58b6a16fc86ed?source=rss)
+
+---
 
 ### [子どもの抗菌薬、６割減 思春期のにきび治療は増](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1hTTYtcnk4UDZydHRvU0tRSnZCWE5abm44YWM0aGJZXy15ZGJTZnlDNU5MZ3JXcjhRN2VNQkNpR1ZqTmpGblEzbHFCbw?oc=5)
 

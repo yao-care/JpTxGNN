@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Pembrolizumab に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/pembrolizumab/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Pembrolizumab 関連ニュース
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-24
 </div>
 
 ## 関連ニュース（50 件）
+
+### [【闘病】キャシー中島、顔を24針縫う大手術… “小さなシミ”から二度目の「皮膚がん」発覚【Gallery】](https://news.google.com/rss/articles/CBMibkFVX3lxTFAtSkhTSGFWNEJuUVVuTW5wSERyRDAwU0UtVFdlY0F3Z3VPZlo5LU1FLUtkMmRteXBtM2FDLUR3d2tZQjl1VmVFNEphYVVtbmFKR2hWYVlIWC1RX081b0J4enh3U1Z2RjVRdGhId3FR?oc=5)
+
+2026-12-25 <span class="news-indication-tag">皮膚がん</span>
+
+<span class="news-basis">対応：「皮膚がん」→ 既存の適応症</span>
+
+出典: [メディカルドック](https://news.google.com/rss/articles/CBMibkFVX3lxTFAtSkhTSGFWNEJuUVVuTW5wSERyRDAwU0UtVFdlY0F3Z3VPZlo5LU1FLUtkMmRteXBtM2FDLUR3d2tZQjl1VmVFNEphYVVtbmFKR2hWYVlIWC1RX081b0J4enh3U1Z2RjVRdGhId3FR?oc=5)
+
+---
 
 ### [非小細胞肺癌（ドライバー遺伝子陽性）［私の治療］](https://news.google.com/rss/articles/CBMiYEFVX3lxTE00LWE5dmx4bUhnc0hra3lsUjR2ME1MRXJfekl2QWRobEhuQmRnN0VmMTVlVkxwSEpCa3hSa2xxb0FkX2M4eXhMdEpubk9RNDRlRWp5WkNXdlAwS0hsNWtrQQ?oc=5)
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">対応：「メラノーマ」→ 既存の適応症</span>
 
 出典: [Science Tokyo](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhTXdGVHVEakY4TWlRdXBUVTNkMmhjVU56WVdEQzcyUWxuaDJISG9jMHI2Y3NyMlA0dEtyYjFLOENJSERrcWRXNjBnX09wRXpzMkRwRVdB?oc=5)
-
----
-
-### [IO＋Chemoへのベバシズマブ add onの成績（APPLE）／日本肺癌学会｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QV2NudU1mcHQ4VUtVeklVQVFUNnJPWTdDOGs2U3pZU08wbUtha0JFaUVWME1XWnNOb2Zpc0xWRG1Ebk4yS0pQWFU4Q3AzZ2hIRV9Ld25lb29zTUpJbE5V?oc=5)
-
-2026-12-09 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">対応：「肺癌」→ 既存の適応症</span>
-
-出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QV2NudU1mcHQ4VUtVeklVQVFUNnJPWTdDOGs2U3pZU08wbUtha0JFaUVWME1XWnNOb2Zpc0xWRG1Ebk4yS0pQWFU4Q3AzZ2hIRV9Ld25lb29zTUpJbE5V?oc=5)
 
 ---
 

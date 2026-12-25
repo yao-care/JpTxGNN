@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Lenalidomide に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/lenalidomide/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Lenalidomide 関連ニュース
@@ -38,13 +38,13 @@ last_modified_at: 2026-12-24
 
 ## 関連ニュース（50 件）
 
-### [高い人間ドックを受けたから安心は間違い？ 医師が教える、「がんで死なない」ための検診と暮らし方(All About)](https://news.yahoo.co.jp/articles/ce22c57aad75401c02e478fdc26da3de8a0c1634?source=rss)
+### [高い人間ドックを受けたから安心は間違い？ 医師が教える、「がんで死なない」ための検診と暮らし方 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9mTmp4a01LNG1FU3N0T24tTmFhandwRnRVamJuTWZ6Qm5ZSldYMXRzUEhMbnF1UEVPeWxVUmVzbmhiWkhtX0JpUTgwb0pPM1FLQTNNRDQ4N180SE1WSW5fUG14MThidWI1UkQtTzBn?oc=5)
 
 2026-12-24 <span class="news-indication-tag">がん</span>
 
 <span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
 
-出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/ce22c57aad75401c02e478fdc26da3de8a0c1634?source=rss) · [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9mTmp4a01LNG1FU3N0T24tTmFhandwRnRVamJuTWZ6Qm5ZSldYMXRzUEhMbnF1UEVPeWxVUmVzbmhiWkhtX0JpUTgwb0pPM1FLQTNNRDQ4N180SE1WSW5fUG14MThidWI1UkQtTzBn?oc=5)
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9mTmp4a01LNG1FU3N0T24tTmFhandwRnRVamJuTWZ6Qm5ZSldYMXRzUEhMbnF1UEVPeWxVUmVzbmhiWkhtX0JpUTgwb0pPM1FLQTNNRDQ4N180SE1WSW5fUG14MThidWI1UkQtTzBn?oc=5)
 
 ---
 
@@ -55,6 +55,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
 
 出典: [奈良新聞](https://news.google.com/rss/articles/CBMiX0FVX3lxTE43NzV3cDZWNE81R0dKdDMtSjRKV1d3aXhCNXc4czQ4bUJfbElnXzZSMURkalhYNEpWUlpkN2o1Snh0ajVIT2ZRNnFMTWdZeVlOQnA4bHJ2ZGVmZElLTnNB?oc=5)
+
+---
+
+### [がん、脳梗塞…山ほど病気をした93歳僧侶が語る「得たもの」](https://news.google.com/rss/articles/CBMidkFVX3lxTFB4SDVjbXhsa215YW85RF91QjFLd2k5ZUdJSFVnT2lmOE41VGhNWkphQVRSZzNVNVBHNzJTVUtXazVCeFh4bllsTDBSTnBaeUxiMUpxUDVUYUl3M1R5Y05SUjVsRHRMa1hlelBqS2V5V0djcDk2dXc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [日経Gooday](https://news.google.com/rss/articles/CBMidkFVX3lxTFB4SDVjbXhsa215YW85RF91QjFLd2k5ZUdJSFVnT2lmOE41VGhNWkphQVRSZzNVNVBHNzJTVUtXazVCeFh4bllsTDBSTnBaeUxiMUpxUDVUYUl3M1R5Y05SUjVsRHRMa1hlelBqS2V5V0djcDk2dXc?oc=5)
 
 ---
 
@@ -75,6 +85,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxQbEE2TUZtdjN3Q1RSaVV1OTlVdkRSY0JTTE5VaHl0b0NSc0dENGs1cGJjR1U1LXc3b0pZV3k0ZWFrWEQ4cUFwZHBIQ0xtRU50bU5YWmMyUWxVN0kxanpsWEg4NV9UaGJYYXdZODktdGllUnFKQ0xSTDV6MjF3UU5fQWlvMU5QbEZzNFhqQ016Rk55bXU0U1E?oc=5)
+
+---
+
+### [がん患者の食事療法を一般の食卓へ！大阪大学発ベンチャーが「ケトン食」をフリーズドライにした理由 (＠ＤＩＭＥ)](https://news.google.com/rss/articles/CBMijgFBVV95cUxNNkVCTTNncUFqX216aTR3b1RrbnJMNEYyZ2NEZThLQmhpaFZBQ3hJMjF4NzE1V2lEdFhNa1RXUDdjOWVXRlBvNnBydUlON0NJVS1lRUphcEZ6TWVSa0x3NUZJTWNxN0RReUl3eGliTTFGZ29FNEFpOVhjY0QzMk5aRk1MU2Q1elpETHhoMnd3?oc=5)
+
+2026-12-24 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNNkVCTTNncUFqX216aTR3b1RrbnJMNEYyZ2NEZThLQmhpaFZBQ3hJMjF4NzE1V2lEdFhNa1RXUDdjOWVXRlBvNnBydUlON0NJVS1lRUphcEZ6TWVSa0x3NUZJTWNxN0RReUl3eGliTTFGZ29FNEFpOVhjY0QzMk5aRk1MU2Q1elpETHhoMnd3?oc=5)
 
 ---
 
@@ -134,7 +154,7 @@ last_modified_at: 2026-12-24
 
 <span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFByRW51SExxY2ZTNGFVRjQwc2xqZHV4aVR0RTEwTzUxUjNqTGh3OVRwUE92T2VUcmdxUjI0WVdDUWdBTzY0bFBpWUZ2emxfS0pKMkQ5dy03WU9iYXNldGxIQzlxRllJZXNaNUY4d3hoRFh1RmhnT3dSY2J1RFBGRWM?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNMGstTEdSdHFRclhBa0RJNWVnWnp1Tm9Hd0RaY0hnTlRxSnhJSVZGVXZHVGU2ckI0U1ptSldVOXdtTmt2RElCbnhsV2VpZnhRSlpVNndMVkFQQlZPNHgtaWJOdVNrNnVvT0otQkdFMVQ5U2dpbWk1a21uRDc5TnhOdVNNdlV6Q2hsTGhPdzZ3?oc=5)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFByRW51SExxY2ZTNGFVRjQwc2xqZHV4aVR0RTEwTzUxUjNqTGh3OVRwUE92T2VUcmdxUjI0WVdDUWdBTzY0bFBpWUZ2emxfS0pKMkQ5dy03WU9iYXNldGxIQzlxRllJZXNaNUY4d3hoRFh1RmhnT3dSY2J1RFBGRWM?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxQZVlOTGhCb25JLVRqbVVVSnZVdXR3b0FfcmthZHNELWtlZlhaTWZhMDN4RUhiT1p4bVNUMXl5M0t1ZUZVdHFqVVhqZi03SVhDRzdlMzkydUpLNnVMQ3AwaHhKanJOUDdCNGFfcnB5d05saGRVaF9fX05kcmpsVWdQMkp3SEs1dmxUVGhXeG1R?oc=5)
 
 ---
 
@@ -515,26 +535,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
 
 出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/7340ea4a9a52d68a50dfea6a906f7f3121847888?source=rss)
-
----
-
-### [女優のキム・ニャが脳腫瘍を患っていることを公表した。](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WZlk3dW9VUGZpSFozTzd6bl9fTjVzWjh4NFQ5dmE3MUVGU05HSTRwdVB5MmY3WWpMZWVSNXFQM1BzbVdFTEhWOTJ3UHhxMjIwdFhzNUR6c2FHTXNILVNQOVlOcW1BdFU?oc=5)
-
-2026-12-21 <span class="news-indication-tag">腫瘍</span>
-
-<span class="news-basis">対応：「腫瘍」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WZlk3dW9VUGZpSFozTzd6bl9fTjVzWjh4NFQ5dmE3MUVGU05HSTRwdVB5MmY3WWpMZWVSNXFQM1BzbVdFTEhWOTJ3UHhxMjIwdFhzNUR6c2FHTXNILVNQOVlOcW1BdFU?oc=5)
-
----
-
-### [35歳女性が「がんで余命半年」娘は17歳 「予算の都合で失われる命を何とかしたい」がん予防に挑む社長、従業員の命を守る新事業とは（賢者の選択サクセッション）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1rczY1ZE1mdWhQVUltbFN0QmVvZE5OTV9qbDZkT3poYzV0OXlFNkwzZVpSWmVNemJ4cWtpbVFWQmdUUW9sT1lFSjdORllQaXhCc0dQWkpMYUd1azdydnFFd1FCVTR1MUctLVRSOVNsWURUbWVaMHZtRlFRbjJuQmM?oc=5)
-
-2026-12-21 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1rczY1ZE1mdWhQVUltbFN0QmVvZE5OTV9qbDZkT3poYzV0OXlFNkwzZVpSWmVNemJ4cWtpbVFWQmdUUW9sT1lFSjdORllQaXhCc0dQWkpMYUd1azdydnFFd1FCVTR1MUctLVRSOVNsWURUbWVaMHZtRlFRbjJuQmM?oc=5)
 
 ---
 

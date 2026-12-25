@@ -3,9 +3,9 @@ layout: default
 title: "皮膚がん (skin cancer) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "皮膚がん (skin cancer) に関する健康ニュース。ニュース 10 件、関連医薬品 3 件。"
+description: "皮膚がん (skin cancer) に関する健康ニュース。ニュース 11 件、関連医薬品 3 件。"
 permalink: /news/skin-cancer/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-25
 ---
 
 # 皮膚がん (skin cancer) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="皮膚がん (skin cancer) に関するニュースは？">
-<strong>皮膚がん (skin cancer)</strong> には現在 <strong>10 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>皮膚がん (skin cancer)</strong> には現在 <strong>11 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## 関連ニュース（10 件）
+## 関連ニュース（11 件）
+
+### [【闘病】キャシー中島、顔を24針縫う大手術… “小さなシミ”から二度目の「皮膚がん」発覚【Gallery】](https://news.google.com/rss/articles/CBMibkFVX3lxTFAtSkhTSGFWNEJuUVVuTW5wSERyRDAwU0UtVFdlY0F3Z3VPZlo5LU1FLUtkMmRteXBtM2FDLUR3d2tZQjl1VmVFNEphYVVtbmFKR2hWYVlIWC1RX081b0J4enh3U1Z2RjVRdGhId3FR?oc=5)
+
+2026-12-25
+
+出典: [メディカルドック](https://news.google.com/rss/articles/CBMibkFVX3lxTFAtSkhTSGFWNEJuUVVuTW5wSERyRDAwU0UtVFdlY0F3Z3VPZlo5LU1FLUtkMmRteXBtM2FDLUR3d2tZQjl1VmVFNEphYVVtbmFKR2hWYVlIWC1RX081b0J4enh3U1Z2RjVRdGhId3FR?oc=5)
+
+---
 
 ### [皮膚がん「メラノーマ」はどこにできやすい？色や形など“5つのチェック項目”も解説 (2026年12月16日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IUTAwblBaUVFzak5NajV2anUyTnlOOElmM1Q5Qk9Nd1VGWWRqX2pKeFVkOXVEN1RDQVFZQXFlclkzQS02TzhOQnBIcnZ6YTVsRVRvMjFyWk1DTFRkZ3c?oc=5)
 
