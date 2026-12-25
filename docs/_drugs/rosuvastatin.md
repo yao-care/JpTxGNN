@@ -73,6 +73,31 @@ TxGNN モデルは**コレステロールエステル転送蛋白欠損症 (chol
 
 現在、関連する文献はありません。
 
+<!-- review:begin jp-lt-20261225-rosuvastatin-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Rosuvastatin を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT00329160](https://clinicaltrials.gov/study/NCT00329160) | Rosuvastatin in the Long-term Treatment of Hypercholesterolaemic Subjects With Coronary Heart Disease | Phase 4 | Completed | 214 | Research Site | 2005-10 – 2008-10 |
+| [NCT02984982](https://clinicaltrials.gov/study/NCT02984982) | Evaluation of Effect of Alirocumab on Coronary Atheroma Volume in Japanese Patients Hospitalized for Acute Coronary Syndrome With Hypercholesterolemia | Phase 4 | Completed | 206 | Investigational Site Number 392026 • Investigational Site Number 392022 • Investigational Site Number 392032 ほか 36 施設 | 2016-11-15 – 2018-07-27 |
+| [NCT01325818](https://clinicaltrials.gov/study/NCT01325818) | The Effects of Pravastatin and Rosuvastatin on Coronary Plaques in Patients With Stable Angina Pectoris | Phase 4 | Unknown | 150 | Yokohama City University Medical Center | 2011-03 – 2016-02 |
+| [NCT03657758](https://clinicaltrials.gov/study/NCT03657758) | Lesional Evaluation of High Risk Patients With Neoatherosclerosis Treated With Rosuvastatin and Eicosapentaenoic Acid Using Optical Coherence Tomograp… | Phase 4 | Unknown | 75 | Kobe University Graduate School of Medicine, Department of Cardiology | 2018-09-17 – 2021-08-31 |
+| [NCT03529253](https://clinicaltrials.gov/study/NCT03529253) | Effect of Alirocumab(Proprotein Convertase Subtilisin/Kexin type9 Inhibitor) and Rosuvastatin or Rosuvastatin Alone on Lipid Core Plaques in Coronary… | Phase 4 | Unknown | 30 | Kobe University Graduate School of Medicine, Department of Cardiology | 2018-04-01 – 2020-09-30 |
+| [NCT01173939](https://clinicaltrials.gov/study/NCT01173939) | Primary Prevention of Major Adverse Cardiac Events (MACE) With Standard and Intensive Statin Treatment in Patients With Diabetes: Survival and Cardiov… | N/A | Terminated | 10000 | Hiramitsu Heart Clinic • Medical Dock&Clinic • Matsuno Medical Clinic ほか 306 施設 | 2010-07 |
+| [NCT01544309](https://clinicaltrials.gov/study/NCT01544309) | LIpid Lowering With Highly Potent Statins in Hyperlipidaemia With Type 2 Diabetes patiENts | N/A | Completed | 1049 | Hiramitsu Heart Clinic • Honjo Daiichi Hospital • Iryouhoujin Syadan Yanagisawakai Yanagisawa Iin ほか 130 施設 | 2012-03 |
+| [NCT05614739](https://clinicaltrials.gov/study/NCT05614739) | FORAGER-1: A Study of Vepugratinib (LY3866288; LOXO-435) in Participants With Cancer With a Change in a Gene Called FGFR3 | Phase 1 | Recruiting | 677 | National Cancer Center Hospital East • Aichi Cancer Center Hospital • National Cancer Center Hospital ほか 1 施設 | 2023-01-12 – 2027-06 |
+| [NCT04481789](https://clinicaltrials.gov/study/NCT04481789) | Clinical Pharmacology Study of Oral Edaravone in Healthy Adult Males (Drug Interaction Study and Preliminary Regimen-Finding Study) | Phase 1 | Completed | 84 | Investigational site | 2018-10-17 – 2019-01-08 |
+| [NCT02341794](https://clinicaltrials.gov/study/NCT02341794) | Rosuvastatin Treatment for Intracranial Arterial Stenosis Based on Magnetic Resonance Angiography | N/A | Unknown | 60 | Tokyo Medical University | 2015-01 – 2018-07 |
+| [NCT06594159](https://clinicaltrials.gov/study/NCT06594159) | A Study of LY4065967 in Healthy Japanese Participants | Phase 1 | Completed | 59 | Souseikai Fukuoka Mirai Hospital | 2024-10-22 – 2025-03-11 |
+| [NCT03970798](https://clinicaltrials.gov/study/NCT03970798) | A Drug Interaction Study of KW-6356 With Midazolam, Caffeine, or Rosuvastatin | Phase 1 | Completed | 50 | Fukuoka Mirai Hospital Clinical Research Center | 2019-05-22 – 2019-07-31 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 12 件のうち 12 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-rosuvastatin-1 -->
+
 ## 日本市販情報
 
 件数と状態はクイック概要と下表のとおりです。
@@ -96,6 +121,30 @@ TxGNN モデルは**コレステロールエステル転送蛋白欠損症 (chol
 データには承認の一部のみが含まれています。上表はそのうち 5 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-rosuvastatin-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Rosuvastatin のデータには医薬品コードが 22 件あり、うち有効が 20 件、薬価基準から削除済みが 2 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠２．５ｍｇ「ＫＭＰ」 | 2 |
+| 規格・剤形 | 錠 | 2 |
+| 規格・剤形 | 錠１０ｍｇ「トーワ」 | 1 |
+| 規格・剤形 | 錠２．５ｍｇ「サワイ」 | 1 |
+| 規格・剤形 | 錠５ｍｇ「ツルハラ」 | 1 |
+| 規格・剤形 | 錠２．５ｍｇ「日新」 | 1 |
+| 規格・剤形 | 錠５ｍｇ「サワイ」 | 1 |
+| 規格・剤形 | 錠５ｍｇ「日医工」 | 1 |
+| 規格・剤形 | ほか 10 種類 | 10 |
+| 単剤／配合剤 | 単剤 | 17 |
+| 単剤／配合剤 | 配合剤 | 3 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 20 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-rosuvastatin-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -140,6 +189,8 @@ TxGNN モデルは**コレステロールエステル転送蛋白欠損症 (chol
 | 2026-12-01 | 「収載されている承認 20 件はいずれも有効で、日本で販売されています。」→件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | 「- 日本での現在の販売状況の再確認（収載された承認 20 件は有効）」→- 日本での現在の販売状況の再確認（件数と状態はクイック概要と日本市販情報の表を参照） | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→高コレステロール血症／家族性高コレステロール血症… | 訂正 | [添付文書（効能又は効果）：ロスバスタチン錠2.5mg「YD」 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00067092、2026年4月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00067092)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 20 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 12 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

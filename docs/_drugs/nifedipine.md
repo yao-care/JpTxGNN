@@ -73,6 +73,25 @@ TxGNN モデルは、ニフェジピン（Nifedipine）についてスコア 0.9
 | 高血圧性障害 (hypertensive disorder) |
 | 異型狭心症 (prinzmetal angina) |
 
+<!-- review:begin jp-lt-20261225-nifedipine-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Nifedipine を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT01518855](https://clinicaltrials.gov/study/NCT01518855) | Controlled Release Nifedipine and Valsartan Combination Therapy in Patients With Essential Hypertension | Phase 4 | Completed | 514 | Hiroshima • Sapporo • Setagaya-ku ほか 1 施設 | 2004-03 – 2005-04 |
+| [NCT01287260](https://clinicaltrials.gov/study/NCT01287260) | High Dose BAYA1040_Nifedipine: a Dose-comparative Study | Phase 3 | Completed | 352 | Hirosaki • Kamagaya • Asahikawa ほか 10 施設 | 2011-01 – 2011-08 |
+| [NCT01355367](https://clinicaltrials.gov/study/NCT01355367) | High Dose BAYA1040 CR: a Long Term Extension Study | Phase 3 | Completed | 120 | Hirosaki • Kamagaya • Asahikawa ほか 10 施設 | 2011-01 – 2012-04 |
+| [NCT01294215](https://clinicaltrials.gov/study/NCT01294215) | High Dose BAYA1040_Nifedipine: a Long Term Combination Study | Phase 3 | Completed | 72 | Ebina • Sagamihara • Kawaguchi ほか 1 施設 | 2011-02 – 2012-06 |
+| [NCT00768560](https://clinicaltrials.gov/study/NCT00768560) | Nifedipine (Adalat CR, BAY A1040) High Dose PK/PD Study | Phase 2 | Completed | 35 | Sendai • Suita • Koshigaya | 2008-01 – 2008-05 |
+| [NCT01157481](https://clinicaltrials.gov/study/NCT01157481) | Diastolic Heart Failure Management by Nifedipine | N/A | Unknown | 226 | Hokkaido Univestity Hospital | 2010-07 – 2016-12 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 6 件のうち 6 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-nifedipine-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -104,6 +123,29 @@ TxGNN モデルは、ニフェジピン（Nifedipine）についてスコア 0.9
 
 <!-- licenses:end -->
 
+<!-- review:begin jp-lf-20261225-nifedipine-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Nifedipine のデータには医薬品コードが 21 件あり、うち有効が 21 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠１０ｍｇ「ＺＥ」 | 2 |
+| 規格・剤形 | 錠１０ｍｇ「日医工」 | 2 |
+| 規格・剤形 | 錠 | 2 |
+| 規格・剤形 | カプセル１０ｍｇ「サワイ」 | 1 |
+| 規格・剤形 | 錠２０ｍｇ「杏林」 | 1 |
+| 規格・剤形 | 錠２０ｍｇ「ＺＥ」 | 1 |
+| 規格・剤形 | 錠１０ｍｇ「ＮＰ」 | 1 |
+| 規格・剤形 | 細粒１％ | 1 |
+| 規格・剤形 | ほか 10 種類 | 10 |
+| 単剤／配合剤 | 単剤 | 21 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 21 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-nifedipine-1 -->
+
 ## 安全性に関する考慮事項
 
 - **禁忌（疾患関連の参考情報）**：知識グラフ上では、次の疾患との禁忌関係が示されています（添付文書の記載ではありません）。
@@ -118,6 +160,19 @@ TxGNN モデルは、ニフェジピン（Nifedipine）についてスコア 0.9
   - 中等度 (Moderate)：アプレピタント、アスピリン、ベタメタゾン、ブデソニド、ブプロピオン、各種カルシウム製剤、カナグリフロジン、シメチジン、クラリスロマイシン
   - 軽微 (Minor)：ラニチジン
 - 臨床研究では、ニフェジピン群で副作用が多く（紅痛症様症状を含む）、中止例が目立ちました。
+
+<!-- review:begin log -->
+
+## 確認記録
+
+以下はこのページの確認記録です。内容は医薬品マスター（薬価基準収載品目）の収載情報と照合しました。訂正は基本的な事実の記載に限り、モデルの予測、エビデンスレベル、結論は書き換えていません。
+
+| 確認日 | 項目 | 対応 | 出典 |
+|------|------|------|------|
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 21 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 6 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+
+<!-- review:end log -->
 
 ## 免責事項
 

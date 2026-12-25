@@ -92,6 +92,31 @@ TxGNN モデルは**脳幹梗塞 (Brain Stem Infarction)** に有効である可
 | 脳動脈閉塞 (Cerebral Artery Occlusion) | 0.9989 | L4 | 動物の虚血モデルで梗塞サイズ縮小の報告あり。臨床試験は少数例で中止 |
 | 肺高血圧症（低酸素・肺疾患に伴うもの） | 0.9991 | L5 | 前臨床研究のみ。換気血流比を悪化させる懸念あり |
 
+<!-- review:begin jp-lt-20261225-amlodipine-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Amlodipine を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT00454662](https://clinicaltrials.gov/study/NCT00454662) | Combination of OLMesartan and CCB or Low Dose Diuretics in High Risk Elderly Hypertensive Patients Study (COLM-Study) | Phase 4 | Completed | 5141 | COLM-Study Data Center | 2007-04 – 2011-09 |
+| [NCT01198496](https://clinicaltrials.gov/study/NCT01198496) | Recurrent Stroke Prevention Clinical Outcome Study | Phase 4 | Unknown | 5000 | Jichi Medical Univercity | 2010-10 – 2019-12 |
+| [NCT00198562](https://clinicaltrials.gov/study/NCT00198562) | Hypertension Control Based on Home Blood Pressure | Phase 4 | Unknown | 2600 | National Cardiovascular Center | 2000-04 – 2012-03 |
+| [NCT00129233](https://clinicaltrials.gov/study/NCT00129233) | Comparison of Valsartan With Amlodipine in Hypertensive Patients With Glucose Intolerance | Phase 4 | Completed | 1150 | Department of Cardiology, Nagoya University Graduate School of Medicine | 2004-10 – 2013-04 |
+| [NCT00134160](https://clinicaltrials.gov/study/NCT00134160) | OlmeSartan and Calcium Antagonists Randomized (OSCAR) Study | Phase 4 | Completed | 1000 | Department of Cardiovascular Medicine Graduate School of Medical Science Kumamoto University • OSCAR-Study Data Center | 2005-08 – 2010-05 |
+| [NCT01518855](https://clinicaltrials.gov/study/NCT01518855) | Controlled Release Nifedipine and Valsartan Combination Therapy in Patients With Essential Hypertension | Phase 4 | Completed | 514 | Hiroshima • Sapporo • Setagaya-ku ほか 1 施設 | 2004-03 – 2005-04 |
+| [NCT00294567](https://clinicaltrials.gov/study/NCT00294567) | Azelnidipine Anti-Coronary Atherosclerotic Trial in Hypertensive Patients by Serial Volumetric IVUS Analysis(ALPS-J) | Phase 4 | Completed | 199 | Department of Cardiology, Juntendo University School of Medicine | 2005-12 – 2011-01 |
+| [NCT00492128](https://clinicaltrials.gov/study/NCT00492128) | Kanagawa Combination Anti-hypertensive Therapy (K-CAT) | Phase 4 | Completed | 196 | Yokohama City University Graduate School of Medicine | 2007-09 – 2010-08 |
+| [NCT00202618](https://clinicaltrials.gov/study/NCT00202618) | Rationale and Design for Shiga Microalbuminuria Reduction Trial | Phase 4 | Unknown | 160 | Shiga University of Medical Science | 2003-12 – 2006-06 |
+| [NCT02996916](https://clinicaltrials.gov/study/NCT02996916) | Efficacy of Olmesartan on Cerebral Glucose Metabolism, Vascular Inflammation and Adipose Tissue | Phase 4 | Unknown | 100 | Kurume University Hospital | 2015-12 – 2020-12 |
+| [NCT00509470](https://clinicaltrials.gov/study/NCT00509470) | Evaluation of Effect of Combination With Telmisartan and Hydrochlorothiazide in Hypertensives Uncontrolled on Amlodipine | Phase 4 | Completed | 75 | Department of Nephrology and Endocrinology, University of Tokyo Graduate School of Medicine | 2007-07 – 2012-10 |
+| [NCT00425373](https://clinicaltrials.gov/study/NCT00425373) | Efficacy and Safety of Valsartan and Amlodipine in Patients With Essential Hypertension | Phase 2/3 | Completed | 1474 | Novartis Pharmaceuticals | 2006-11 – 2008-03 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 31 件のうち 12 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-amlodipine-1 -->
+
 ## 日本市販情報
 
 件数と状態はクイック概要と下表のとおりです。主な承認は次のとおりです。
@@ -115,6 +140,30 @@ TxGNN モデルは**脳幹梗塞 (Brain Stem Infarction)** に有効である可
 データには承認の一部のみが含まれています。上表はそのうち 5 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-amlodipine-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Amlodipine のデータには医薬品コードが 23 件あり、うち有効が 18 件、薬価基準から削除済みが 5 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠ＨＤ「ＥＥ」 | 1 |
+| 規格・剤形 | 錠２．５ｍｇ「科研」 | 1 |
+| 規格・剤形 | 錠１０ｍｇ「トーワ」 | 1 |
+| 規格・剤形 | 錠２．５ｍｇ「明治」 | 1 |
+| 規格・剤形 | 錠５ｍｇ「あすか」 | 1 |
+| 規格・剤形 | 錠５ｍｇ「ＤＳＥＰ」 | 1 |
+| 規格・剤形 | 錠ＬＤ「ツルハラ」 | 1 |
+| 規格・剤形 | 錠２．５ｍｇ「ＹＤ」 | 1 |
+| 規格・剤形 | ほか 10 種類 | 10 |
+| 単剤／配合剤 | 単剤 | 11 |
+| 単剤／配合剤 | 配合剤 | 7 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 18 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-amlodipine-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -171,6 +220,8 @@ TxGNN モデルは**脳幹梗塞 (Brain Stem Infarction)** に有効である可
 | 2026-12-01 | 「承認されていました」→承認されています（件数と状態はクイック概要と表） | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | クイック概要「既存適応症」：血圧降下薬、血管拡張薬、カルシウムチャネル遮断薬→高血圧症、狭心症 | 訂正 | [添付文書（効能または効果）：アムロジピン錠2.5mg「杏林」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00072131）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00072131)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | ページ説明（description）の既存適応症：血圧降下薬、血管拡張薬、カルシウムチャネル遮断薬→高血圧症、狭心症 | 訂正 | [添付文書（効能または効果）：アムロジピン錠2.5mg「杏林」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00072131）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00072131)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 18 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 12 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -86,6 +86,31 @@ CMM7 に関する文献はありません。以下は、予測第 5 位のメラ
 | [31540997](https://pubmed.ncbi.nlm.nih.gov/31540997/) | 2019 | In vitro | Mol Cancer Res | ZFAND2A（AIRAP）がメラノーマの細胞生存を調節し、E3 リガーゼ cIAP2 が関与 |
 | [27016342](https://pubmed.ncbi.nlm.nih.gov/27016342/) | 2016 | In vitro | Matrix Biol | ボルテゾミブやカルフィルゾミブが NF-κB 経路を介してヘパラナーゼ発現を誘導し、腫瘍の悪性化に関与する可能性 |
 
+<!-- review:begin jp-lt-20261225-carfilzomib-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Carfilzomib を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT03416374](https://clinicaltrials.gov/study/NCT03416374) | A Study to Evaluate the Efficacy and Safety of Ixazomib in Combination With Lenalidomide and Dexamethasone in Patients With Relapsed and/or Refractory… | Phase 4 | Completed | 45 | Kameda Medical Center • The Jikei University Kashiwa Hospital • Ogaki Municipal Hospital ほか 20 施設 | 2018-02-18 – 2021-05-28 |
+| [NCT01818752](https://clinicaltrials.gov/study/NCT01818752) | Phase 3 Study of Carfilzomib, Melphalan, Prednisone vs Bortezomib, Melphalan, Prednisone in Newly Diagnosed Multiple Myeloma | Phase 3 | Completed | 955 | Nagoya City University Hospital • Toyohashi Municipal Hospital • Kyushu University Hospital ほか 13 施設 | 2013-07-08 – 2016-11-04 |
+| [NCT01568866](https://clinicaltrials.gov/study/NCT01568866) | Phase 3 Study With Carfilzomib and Dexamethasone Versus Bortezomib and Dexamethasone for Relapsed Multiple Myeloma Patients | Phase 3 | Completed | 929 | Nagoya City University Hospital • Toyohashi Municipal Hospital • National Hospital Organization Kyushu Cancer Center ほか 21 施設 | 2012-06-20 – 2018-02-05 |
+| [NCT07222761](https://clinicaltrials.gov/study/NCT07222761) | A Study to Compare Linvoseltamab Monotherapy and Linvoseltamab + Carfilzomib Combination Therapy With Standard-of-Care Combination Regimens in Adult P… | Phase 3 | Recruiting | 915 | Nagoya City University Hospital • Gunma University Hospital • Sapporo City General Hospital ほか 4 施設 | 2026-01-02 – 2034-08-23 |
+| [NCT05572515](https://clinicaltrials.gov/study/NCT05572515) | A Study Comparing Teclistamab Monotherapy Versus Pomalidomide, Bortezomib, Dexamethasone (PVd) or Carfilzomib, Dexamethasone (Kd) in Participants With… | Phase 3 | Active Not Recruiting | 614 | Institute of Science Tokyo Hospital • Chiba Cancer Center • Ogaki Municipal Hospital ほか 18 施設 | 2023-03-29 – 2031-08-31 |
+| [NCT05552976](https://clinicaltrials.gov/study/NCT05552976) | A Study to Evaluate Mezigdomide in Combination With Carfilzomib and Dexamethasone (MeziKD) Versus Carfilzomib and Dexamethasone (Kd) in Participants W… | Phase 3 | Active Not Recruiting | 606 | Local Institution - 0269 • Local Institution - 0214 • Local Institution - 0210 ほか 19 施設 | 2023-01-10 – 2029-07-25 |
+| [NCT06152575](https://clinicaltrials.gov/study/NCT06152575) | MagnetisMM-32: A Study to Learn About the Study Medicine Called Elranatamab in People With Multiple Myeloma (MM) That Has Come Back After Taking Other… | Phase 3 | Recruiting | 542 | Toyohashi Municipal Hospital • Ehime Prefectural Central Hospital • Gunma University Hospital ほか 11 施設 | 2024-02-08 – 2027-12-30 |
+| [NCT07728188](https://clinicaltrials.gov/study/NCT07728188) | A Study to Evaluate Adverse Events and Change in Disease Activity With Injected Etentamig Plus Oral Pomalidomide Versus Standard Therapies in Adults W… | Phase 3 | Recruiting | 520 | University Hospital Kyoto Prefectural University of Medicine /ID# 283236 • Miyagi Cancer Center /ID# 283367 • Tokyo Metropolitan Komagome Hospital /ID# 283370 ほか 1 施設 | 2026-10-20 – 2033-02 |
+| [NCT07391657](https://clinicaltrials.gov/study/NCT07391657) | A Study Comparing AZD0120, a Dual-targeted CAR-T Against B-cell Maturation Antigen (BCMA) and CD19, Versus Standard Regimens in Participants With Rela… | Phase 3 | Recruiting | 508 | Research Site | 2026-02-23 – 2030-07-29 |
+| [NCT02412878](https://clinicaltrials.gov/study/NCT02412878) | Once-weekly Versus Twice-weekly Carfilzomib in Combination With Dexamethasone in Adults With Relapsed and Refractory Multiple Myeloma | Phase 3 | Completed | 478 | Research Site | 2015-09-09 – 2019-01-07 |
+| [NCT03158688](https://clinicaltrials.gov/study/NCT03158688) | Study of Carfilzomib, Daratumumab and Dexamethasone for Patients With Relapsed and/or Refractory Multiple Myeloma. | Phase 3 | Completed | 466 | Nagoya City University Hospital • Toyohashi Municipal Hospital • Tesshokai Kameda General Hospital ほか 14 施設 | 2017-06-13 – 2022-04-15 |
+| [NCT03859427](https://clinicaltrials.gov/study/NCT03859427) | A Study Comparing Once-weekly vs Twice-weekly Carfilzomib in Combination With Lenalidomide and Dexamethasone in Subjects With Relapsed or Refractory M… | Phase 3 | Completed | 454 | Nagoya City University Hospital • Toyohashi Municipal Hospital • Tesshokai Kameda General Hospital ほか 18 施設 | 2019-05-08 – 2023-03-31 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 26 件のうち 12 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-carfilzomib-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -104,6 +129,22 @@ CMM7 に関する文献はありません。以下は、予測第 5 位のメラ
 | 細胞毒性分類 | 分子標的薬（プロテアソーム阻害薬） |
 
 骨髄抑制リスク、催吐性、モニタリング項目、取り扱い防護については、添付文書の警告および注意事項を参照してください。
+
+<!-- review:begin jp-lf-20261225-carfilzomib-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Carfilzomib のデータには医薬品コードが 2 件あり、うち有効が 2 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 注用４０ｍｇ | 1 |
+| 規格・剤形 | 注用１０ｍｇ | 1 |
+| 単剤／配合剤 | 単剤 | 2 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 2 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-carfilzomib-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -149,6 +190,8 @@ CMM7 に関する文献はありません。以下は、予測第 5 位のメラ
 | 2026-11-06 | 削除：「さらに、日本の販売承認はすでに取り消されており、添付文書の安全性情報も確認できていません」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-06 | 削除：「日本での販売承認取り消しの経緯の確認（他剤形・他社での提供状況を含む」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Kyprolis (carfilzomib) prescribing information, Onyx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ea66eb30-e665-4693-99a1-a9d3b4bbe2d6) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 2 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 12 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

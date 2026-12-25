@@ -77,6 +77,20 @@ TxGNN モデルは**原因不明の多因子性肺高血圧症 (pulmonary hypert
 | [14751848](https://pubmed.ncbi.nlm.nih.gov/14751848/) | 2004 | 基礎研究 | Am J Physiol Lung Cell Mol Physiol | ラット肺小動脈での 5-HT 誘発カルシウム流入の機序を検討（肺高血圧症との関連） |
 | [2693295](https://pubmed.ncbi.nlm.nih.gov/2693295/) | 1989 | Review | Fundamental & Clinical Pharmacology | カルシウム拮抗薬の中枢神経系への作用（脳虚血・低酸素での使用）を概説 |
 
+<!-- review:begin jp-lt-20261225-nicardipine-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Nicardipine を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT01176565](https://clinicaltrials.gov/study/NCT01176565) | Antihypertensive Treatment of Acute Cerebral Hemorrhage-II | Phase 3 | Terminated | 1000 | Nagoya Medical Center • Nakamura Memorial Hospital • Saiseikai Yokohamashi Tobu Hospital ほか 13 施設 | 2011-05-15 – 2016-03-08 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 1 件のうち 1 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-nicardipine-1 -->
+
 ## 日本市販情報
 
 件数と状態はクイック概要と下表のとおりです。以下は主な承認です。
@@ -100,6 +114,29 @@ TxGNN モデルは**原因不明の多因子性肺高血圧症 (pulmonary hypert
 上表はデータ上の 20 件のうち 5 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-nicardipine-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Nicardipine のデータには医薬品コードが 20 件あり、うち有効が 19 件、薬価基準から削除済みが 1 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 注射液 | 3 |
+| 規格・剤形 | 注射液１０ｍｇ「日医工」 １０ｍＬ | 1 |
+| 規格・剤形 | 注射液２ｍｇ「日医工」 ２ｍＬ | 1 |
+| 規格・剤形 | 注射液１０ｍｇ「サワイ」 １０ｍＬ | 1 |
+| 規格・剤形 | 錠２０ｍｇ | 1 |
+| 規格・剤形 | 錠２０ｍｇ「ツルハラ」 | 1 |
+| 規格・剤形 | 注射液２ｍｇ「サワイ」 ２ｍＬ | 1 |
+| 規格・剤形 | 注射液２５ｍｇ「サワイ」 ２５ｍＬ | 1 |
+| 規格・剤形 | ほか 9 種類 | 9 |
+| 単剤／配合剤 | 単剤 | 19 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 19 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-nicardipine-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -147,6 +184,8 @@ TxGNN モデルは**原因不明の多因子性肺高血圧症 (pulmonary hypert
 | 2026-11-17 | 訂正：承認の件数・状態を医薬品マスターの最新収載状況に合わせました | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Nicardipine Hydrochloride In Sodium Chloride (nicardipine hydrochloride) prescribing information, WG Critical Care, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9ffe6b6f-b8bc-413f-9bec-7639e9d71d3d) |
 | 2026-12-01 | 「承認20件のうち19件が現在有効です。」→件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 19 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 1 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

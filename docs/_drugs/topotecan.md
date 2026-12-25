@@ -88,6 +88,31 @@ TxGNN モデルは**女性乳癌 (female breast carcinoma)** に有効である�
 | [10930538](https://pubmed.ncbi.nlm.nih.gov/10930538/) | 2000 | 前臨床 | Biochem Pharmacol | トポテカン耐性乳癌細胞で BCRP の発現を確認 |
 | [15836850](https://pubmed.ncbi.nlm.nih.gov/15836850/) | 2005 | 前臨床 | J Surg Res | MCF-7 と MDA-MB-231 乳癌細胞でのトポテカンとケルセチンの併用による細胞毒性 |
 
+<!-- review:begin jp-lt-20261225-topotecan-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Topotecan を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT07213804](https://clinicaltrials.gov/study/NCT07213804) | A Three-Part Phase 3 Study of Sofetabart Mipitecan in Participants With Platinum-Resistant (Part A) and Platinum-Sensitive (Parts B and C) Ovarian Can… | Phase 3 | Recruiting | 1630 | Hyogo Cancer Center • National Cancer Center Hospital • National Hospital Organization Kyushu Cancer Center ほか 13 施設 | 2025-10-22 – 2031-08 |
+| [NCT07218809](https://clinicaltrials.gov/study/NCT07218809) | AZD5335 vs. Mirvetuximab Soravtansine in FRα-high and AZD5335 vs. Chemotherapy in FRα-low Platinum-resistant Ovarian Cancer | Phase 3 | Recruiting | 1100 | Research Site | 2025-12-29 – 2029-12-27 |
+| [NCT06161025](https://clinicaltrials.gov/study/NCT06161025) | A Study of Raludotatug Deruxtecan (R-DXd) in Subjects With Platinum-resistant, High-grade Ovarian, Primary Peritoneal, or Fallopian Tube Cancer | Phase 2/3 | Recruiting | 920 | Hyogo Cancer Center • National Cancer Center Hospital • NHO Kyushu Cancer Center ほか 11 施設 | 2024-02-27 – 2030-04-30 |
+| [NCT05153239](https://clinicaltrials.gov/study/NCT05153239) | Clinical Trial of Lurbinectedin as Single-agent or in Combination With Irinotecan Versus Topotecan or Irinotecan in Patients With Relapsed Small-cell… | Phase 3 | Completed | 705 | Hirosaki University Hospital • Kyushu University Hospital • Kobe City Medical Center General Hospital ほか 11 施設 | 2022-07-22 – 2026-04-10 |
+| [NCT06801834](https://clinicaltrials.gov/study/NCT06801834) | Study of Sacituzumab Govitecan Versus Standard of Care in Participants With Previously Treated Extensive Stage Small Cell Lung Cancer | Phase 3 | Recruiting | 695 | Nagoya University Hospital • National Cancer Center Hospital East • Shikoku Cancer Center ほか 17 施設 | 2025-04-04 – 2029-10 |
+| [NCT06459180](https://clinicaltrials.gov/study/NCT06459180) | A Study to Compare Sacituzumab Tirumotecan (MK-2870) Monotherapy Versus Treatment of Physician's Choice as Second-line Treatment for Participants With… | Phase 3 | Active Not Recruiting | 686 | Aichi Cancer Center ( Site 5110) • National Cancer Center Hospital East ( Site 5113) • National Hospital Organization Shikoku Cancer Center ( Site 5109) ほか 16 施設 | 2024-07-24 – 2028-06-15 |
+| [NCT06619236](https://clinicaltrials.gov/study/NCT06619236) | Study to Assess the Efficacy of Rina-S Compared to Treatment of Investigator's Choice in Participants With Platinum Resistant Ovarian Cancer | Phase 3 | Active Not Recruiting | 584 | Aichi Cancer Center • Kurume University Hospital • Hokkaido Cancer Center ほか 11 施設 | 2025-02-07 – 2027-10 |
+| [NCT02502266](https://clinicaltrials.gov/study/NCT02502266) | Testing the Combination of Cediranib and Olaparib in Comparison to Each Drug Alone or Other Chemotherapy in Recurrent Platinum-Resistant Ovarian Cance… | Phase 2/3 | Active Not Recruiting | 582 | Ehime University Hospital • Hokkaido University Hospital • Kagoshima City Hospital ほか 4 施設 | 2016-05-03 – 2027-03-04 |
+| [NCT02481830](https://clinicaltrials.gov/study/NCT02481830) | Effectiveness Study of Nivolumab Compared to Chemotherapy in Patients With Relapsed Small-cell Lung Cancer | Phase 3 | Completed | 569 | Local Institution - 0169 • Local Institution - 0159 • Local Institution - 0196 ほか 17 施設 | 2015-09-14 – 2022-08-30 |
+| [NCT06203210](https://clinicaltrials.gov/study/NCT06203210) | A Study of Ifinatamab Deruxtecan Versus Treatment of Physician's Choice in Subjects With Relapsed Small Cell Lung Cancer | Phase 3 | Recruiting | 540 | National Cancer Center Hospital • Kyushu University Hospital • Kansai Medical University Hospital ほか 10 施設 | 2024-05-21 – 2029-12-01 |
+| [NCT07365241](https://clinicaltrials.gov/study/NCT07365241) | A Study to Evaluate Adverse Events and Change in Disease Activity of Intravenous ABBV-706 Versus Standard of Care in Adult Participants With Relapsed/… | Phase 3 | Recruiting | 531 | Fujita Health University Hospital /ID# 279969 • Hirosaki University Hospital /ID# 279926 • Ehime University Hospital /ID# 280105 ほか 15 施設 | 2026-07-02 – 2030-09 |
+| [NCT05740566](https://clinicaltrials.gov/study/NCT05740566) | Study Comparing Tarlatamab With Standard of Care Chemotherapy in Relapsed Small Cell Lung Cancer | Phase 3 | Active Not Recruiting | 509 | National Hospital Organization Nagoya Medical Center • Aichi Cancer Center • National Cancer Center Hospital East ほか 17 施設 | 2023-05-31 – 2028-11-30 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 21 件のうち 12 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-topotecan-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -108,6 +133,22 @@ TxGNN モデルは**女性乳癌 (female breast carcinoma)** に有効である�
 | 催吐性分類 | 中等度 |
 | モニタリング項目 | CBC（分画含む）、肝腎機能 |
 | 取り扱い防護 | 細胞毒性薬取り扱い規程に従う必要あり |
+
+<!-- review:begin jp-lf-20261225-topotecan-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Topotecan のデータには医薬品コードが 2 件あり、うち有効が 2 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 注射用１．１ｍｇ | 1 |
+| 規格・剤形 | 注液１ｍｇ／１ｍＬ | 1 |
+| 単剤／配合剤 | 単剤 | 2 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 2 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-topotecan-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -141,6 +182,8 @@ TxGNN モデルは**女性乳癌 (female breast carcinoma)** に有効である�
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Hycamtin (topotecan) prescribing information, Sandoz Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b23b46f5-c276-47f5-8bbd-940680b3f579) |
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→小細胞肺癌／がん化学療法後に増悪した卵巣癌／小児悪性固形腫瘍／進行又は再発の子宮頸癌… | 訂正 | [添付文書（効能又は効果）：ハイカムチン注射用1.1mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00053055、2023年5月 改訂（第1版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00053055)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 2 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 12 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

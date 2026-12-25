@@ -89,6 +89,31 @@ TxGNN モデルは**呼吸器奇形 (respiratory malformation)** に有効であ
 
 いずれも呼吸器奇形そのものを対象とした研究ではありません。
 
+<!-- review:begin jp-lt-20261225-salmeterol-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Salmeterol を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT01762800](https://clinicaltrials.gov/study/NCT01762800) | Evaluating the Control of COPD Symptoms in Patients Treated With Tiotropium Bromide 18mcg Once Daily Alone, ADOAIR 50/250mcg Twice Daily Alone or ADOA… | Phase 4 | Completed | 407 | GSK Investigational Site | 2013-02 – 2015-09 |
+| [NCT01751113](https://clinicaltrials.gov/study/NCT01751113) | A 3 Way Cross-over Study Evaluating the Effects of ADOAIR Twice Daily Plus Tiotropium Bromide Once Daily Compared With the Individual Treatments of Ja… | Phase 4 | Completed | 53 | GSK Investigational Site | 2013-02 – 2013-11 |
+| [NCT02571777](https://clinicaltrials.gov/study/NCT02571777) | Study to Compare the Efficacy and Safety of QVM149 With QMF149 in Patients With Asthma | Phase 3 | Completed | 3092 | Novartis Investigative Site | 2015-12-08 – 2019-06-14 |
+| [NCT02924688](https://clinicaltrials.gov/study/NCT02924688) | A Phase III Parallel Group Study, Comparing the Efficacy, Safety and Tolerability of the Fixed Dose Combination (FDC) of Fluticasone Furoate+Umeclidin… | Phase 3 | Completed | 2436 | GSK Investigational Site | 2016-10-13 – 2019-02-22 |
+| [NCT02554786](https://clinicaltrials.gov/study/NCT02554786) | A Multicenter Randomized 52 Week Treatment Double-blind, Triple Dummy Parallel Group Study to Assess the Efficacy and Safety of QMF149 Compared to Mom… | Phase 3 | Completed | 2216 | Novartis Investigative Site | 2015-12-29 – 2019-06-28 |
+| [NCT01172808](https://clinicaltrials.gov/study/NCT01172808) | Evaluation of Tiotropium 2.5 and 5 mcg Once Daily Delivered Via the Respimat® Inhaler Compared to Placebo and Salmeterol HydroFluoroAlkane (HFA) Meter… | Phase 3 | Completed | 1071 | 205.418.81018 Boehringer Ingelheim Investigational Site • 205.418.81030 Boehringer Ingelheim Investigational Site • 205.418.81001 Boehringer Ingelheim Investigational Site ほか 27 施設 | 2010-08 – 2012-11 |
+| [NCT01172821](https://clinicaltrials.gov/study/NCT01172821) | Evaluation of Tiotropium 2.5 and 5 mcg Once Daily Delivered Via the Respimat® Inhaler Compared to Placebo and Salmeterol HydroFluoroAlkane (HFA) Meter… | Phase 3 | Completed | 1032 | 205.419.81085 Boehringer Ingelheim Investigational Site • 205.419.81062 Boehringer Ingelheim Investigational Site • 205.419.81073 Boehringer Ingelheim Investigational Site ほか 32 施設 | 2010-08 – 2012-11 |
+| [NCT00876694](https://clinicaltrials.gov/study/NCT00876694) | Confirmatory Study of Indacaterol in Patients With Chronic Obstructive Pulmonary Disease (COPD) | Phase 3 | Completed | 186 | Novartis Investigator Site | 2009-03 – 2010-10 |
+| [NCT00269126](https://clinicaltrials.gov/study/NCT00269126) | Clinical Evaluation Of GW815SF For Chronic Obstructive Pulmonary Disease (Chronic Bronchitis, Emphysema) | Phase 3 | Completed | 150 | GSK Investigational Site | 2005-02 – 2005-08 |
+| [NCT00269087](https://clinicaltrials.gov/study/NCT00269087) | GW815SF For Chronic Obstructive Pulmonary Disease (Chronic Bronchitis, Emphysema) | Phase 3 | Completed | 122 | GSK Investigational Site | 2005-01-28 – 2006-10-25 |
+| [NCT00448435](https://clinicaltrials.gov/study/NCT00448435) | Clinical Assessment Of GW815SF HFA MDI In Pediatric Patients With Bronchial Asthma | Phase 3 | Completed | 51 | GSK Investigational Site | 2007-04 – 2008-01 |
+| [NCT00449046](https://clinicaltrials.gov/study/NCT00449046) | Clinical Assessment Of GW815SF Salmeterol/Fluticasone Propionate(HFA MDI) In Pediatric Patients With Bronchial Asthma -A Long Term (24-week) Study- | Phase 3 | Completed | 40 | GSK Clinical Trials Call Center | 2007-03 – 2007-11 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 14 件のうち 12 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-salmeterol-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -98,6 +123,20 @@ TxGNN モデルは**呼吸器奇形 (respiratory malformation)** に有効であ
 | 620001944 | セレベント５０ディスカス ５０μｇ６０ブリスター | 有効 |
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-salmeterol-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Salmeterol のデータには医薬品コードが 1 件あり、うち有効が 1 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 単剤／配合剤 | 単剤 | 1 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 1 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-salmeterol-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -133,6 +172,8 @@ TxGNN モデルは**呼吸器奇形 (respiratory malformation)** に有効であ
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Serevent Diskus (salmeterol xinafoate) prescribing information, GlaxoSmithKline LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=12d9728e-6b5c-4aee-bfb0-745e542ed2e4) |
 | 2026-12-01 | 「サルメテロールは長時間作用型β2刺激薬 (LABA) で、日本で市販されてい…」→サルメテロールは長時間作用型β2刺激薬 (LABA) です（日本での件数と状態はクイック概要と日… | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→気管支喘息、慢性閉塞性肺疾患（慢性気管支炎、肺気腫）の気道閉塞性障害に基づく諸症状の緩解… | 訂正 | [添付文書（効能又は効果）：セレベント50ディスカス（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00070811、2025年12月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00070811)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 1 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 12 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -72,6 +72,25 @@ TxGNNモデルでは、Timolol（チモロール）についてスコア0.99以�
 | 高血圧症 (hypertension) |
 | 高血圧性疾患 (hypertensive disorder) |
 
+<!-- review:begin jp-lt-20261225-timolol-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Timolol を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT02325518](https://clinicaltrials.gov/study/NCT02325518) | Comparison of Intraocular Pressure (IOP)-Lowering Efficacy and Safety of AZORGA® Ophthalmic Suspension and COSOPT® Ophthalmic Solution | Phase 4 | Completed | 218 | Contact Alcon Japan Ltd. for Trial Locations | 2014-12 – 2015-12 |
+| [NCT01342081](https://clinicaltrials.gov/study/NCT01342081) | DE-111 Against Tafluprost Ophthalmic Solution 0.0015% Alone and Concomitant Use of Tafluprost Ophthalmic Solution 0.0015% Plus Timolol Ophthalmic Solu… | Phase 3 | Completed | 489 | Santen study sites | 2011-05 |
+| [NCT01342094](https://clinicaltrials.gov/study/NCT01342094) | DE-111 Against Timolol Ophthalmic Solution 0.5% | Phase 3 | Completed | 166 | Santen study sites | 2011-05 |
+| [NCT05503901](https://clinicaltrials.gov/study/NCT05503901) | A Long Term Study of STN1012600 in Subjects With Open Angle Glaucoma or Ocular Hypertension | Phase 3 | Completed | 131 | Kitanagoya Eye Clinic • Miyake Eye Hospital • Nagasaka Eye Clinic ほか 15 施設 | 2022-08-08 – 2024-01-30 |
+| [NCT02822729](https://clinicaltrials.gov/study/NCT02822729) | A Long-term Study of DE-117 Ophthalmic Solution Monotherapy and Concomitant Use of DE-117 Ophthalmic Solution With Timolol Ophthalmic Solution in Pati… | Phase 3 | Completed | 125 | Tokyo | 2016-07-01 – 2017-11-09 |
+| [NCT00760539](https://clinicaltrials.gov/study/NCT00760539) | Safety and Efficacy of Travoprost/Timolol BAC-free | Phase 3 | Completed | 87 | Manabe Clinic | 2008-06 – 2008-12 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 6 件のうち 6 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-timolol-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -103,6 +122,30 @@ TxGNNモデルでは、Timolol（チモロール）についてスコア0.99以�
 
 <!-- licenses:end -->
 
+<!-- review:begin jp-lf-20261225-timolol-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Timolol のデータには医薬品コードが 21 件あり、うち有効が 21 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 液 | 3 |
+| 規格・剤形 | 液０．２５％ | 2 |
+| 規格・剤形 | 液０．５％ | 2 |
+| 規格・剤形 | 液「ＴＳ」 | 1 |
+| 規格・剤形 | 液０．２５％「センジュ」 | 1 |
+| 規格・剤形 | 液０．２５％「ニットー」 | 1 |
+| 規格・剤形 | 液０．５％「ＴＳ」 | 1 |
+| 規格・剤形 | 液０．２５％「ＴＳ」 | 1 |
+| 規格・剤形 | ほか 9 種類 | 9 |
+| 単剤／配合剤 | 単剤 | 16 |
+| 単剤／配合剤 | 配合剤 | 5 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 21 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-timolol-1 -->
+
 ## 安全性に関する考慮事項
 
 - **禁忌（疾患ネットワーク上の情報）**：TxGNN の知識グラフには、重症筋無力症、起立性低血圧、糖尿病、糖尿病性ケトアシドーシス、肝疾患、腎疾患、膵炎、全身性エリテマトーデスなど約 30 疾患との禁忌関係が登録されています。これは添付文書の記載ではないため、確認が必要です。
@@ -110,6 +153,19 @@ TxGNNモデルでは、Timolol（チモロール）についてスコア0.99以�
 - **文献上の注意**：全身性のβ遮断薬の禁忌（喘息、徐脈、心ブロック）への配慮が必要です。点眼後に間質性肺疾患が生じた症例報告（PMID 26236595）があります。
 
 添付文書の警告・禁忌については、添付文書を参照してください。
+
+<!-- review:begin log -->
+
+## 確認記録
+
+以下はこのページの確認記録です。内容は医薬品マスター（薬価基準収載品目）の収載情報と照合しました。訂正は基本的な事実の記載に限り、モデルの予測、エビデンスレベル、結論は書き換えていません。
+
+| 確認日 | 項目 | 対応 | 出典 |
+|------|------|------|------|
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 21 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 6 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+
+<!-- review:end log -->
 
 ## 免責事項
 

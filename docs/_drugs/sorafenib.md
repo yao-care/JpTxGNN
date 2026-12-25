@@ -84,6 +84,31 @@ TxGNN モデルは**脂肪肉腫 (liposarcoma)** に有効である可能性を�
 | [22987955](https://pubmed.ncbi.nlm.nih.gov/22987955/) | 2012 | Review | Ann Oncol | 組織型別の軟部肉腫治療を概説。脂肪肉腫ではトラベクテジンの活性が示されています。 |
 | [18413802](https://pubmed.ncbi.nlm.nih.gov/18413802/) | 2008 | 前臨床（in vitro） | Mol Cancer Ther | 悪性末梢神経鞘腫瘍と脱分化型脂肪肉腫の細胞株を用い、ソラフェニブによる増殖と MAPK シグナルへの影響を検討。 |
 
+<!-- review:begin jp-lt-20261225-sorafenib-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Sorafenib を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT00858871](https://clinicaltrials.gov/study/NCT00858871) | First Line Hepato Cellular Carcinoma (HCC) | Phase 3 | Completed | 1714 | Local Institution | 2009-05 – 2013-09 |
+| [NCT03298451](https://clinicaltrials.gov/study/NCT03298451) | Study of Durvalumab and Tremelimumab as First-line Treatment in Patients With Advanced Hepatocellular Carcinoma | Phase 3 | Active Not Recruiting | 1324 | Research Site | 2017-10-11 – 2027-12-31 |
+| [NCT00692770](https://clinicaltrials.gov/study/NCT00692770) | Sorafenib as Adjuvant Treatment in the Prevention Of Recurrence of Hepatocellular Carcinoma (STORM) | Phase 3 | Completed | 1114 | Kashiwa-shi • Kanazawa • Yokohama ほか 14 施設 | 2008-08-15 – 2014-11-28 |
+| [NCT00699374](https://clinicaltrials.gov/study/NCT00699374) | Study Of Sunitinib Malate Versus Sorafenib In Patients With Inoperable Liver Cancer | Phase 3 | Terminated | 1075 | Pfizer Investigational Site | 2008-07 – 2011-12 |
+| [NCT01009593](https://clinicaltrials.gov/study/NCT01009593) | Efficacy and Tolerability of ABT-869 Versus Sorafenib in Advanced Hepatocellular Carcinoma (HCC) | Phase 3 | Terminated | 1035 | Site Reference ID/Investigator# 26506 • Site Reference ID/Investigator# 36308 • Site Reference ID/Investigator# 37602 ほか 17 施設 | 2010-01 – 2012-07 |
+| [NCT01761266](https://clinicaltrials.gov/study/NCT01761266) | A Multicenter, Open-Label, Phase 3 Trial to Compare the Efficacy and Safety of Lenvatinib (E7080) Versus Sorafenib in First-line Treatment of Particip… | Phase 3 | Completed | 954 | Facility # 1 • Facility # 2 | 2013-03-01 – 2021-03-10 |
+| [NCT02576509](https://clinicaltrials.gov/study/NCT02576509) | An Investigational Immuno-therapy Study of Nivolumab Compared to Sorafenib as a First Treatment in Patients With Advanced Hepatocellular Carcinoma | Phase 3 | Completed | 743 | Local Institution - 0100 • Local Institution - 0103 • Local Institution - 0107 ほか 16 施設 | 2015-12-07 – 2024-02-07 |
+| [NCT04039607](https://clinicaltrials.gov/study/NCT04039607) | A Study of Nivolumab in Combination With Ipilimumab in Participants With Advanced Hepatocellular Carcinoma | Phase 3 | Completed | 732 | Local Institution - 0193 • Local Institution - 0203 • Local Institution - 0176 ほか 17 施設 | 2019-09-30 – 2026-07-09 |
+| [NCT00678392](https://clinicaltrials.gov/study/NCT00678392) | Axitinib (AG 013736) As Second Line Therapy For Metastatic Renal Cell Cancer | Phase 3 | Completed | 723 | Hokkaido University Hospital • Sapporo Medical University School of Medicine • University of Tsukuba, Graduate School of Comprehensive Human Sciences, Department of Urology ほか 15 施設 | 2008-09-03 – 2016-02-25 |
+| [NCT00863746](https://clinicaltrials.gov/study/NCT00863746) | A 3rd/4th Line Placebo-controlled Trial of Sorafenib in Patients With Predominantly Non Squamous Non-Small Cell Lung Cancer (NSCLC). | Phase 3 | Completed | 703 | Nagoya • Kashiwa • Fukuoka ほか 5 施設 | 2009-04 – 2013-04 |
+| [NCT03412773](https://clinicaltrials.gov/study/NCT03412773) | A Study of Tislelizumab Versus Sorafenib in Participants With Unresectable Hepatocellular Carcinoma (HCC) | Phase 3 | Completed | 684 | Fujita Health University Hospital • Ehime Prefectural Central Hospital Gastroenterologic Medicine • National Hospital Organization Kyushu Medical Center ほか 23 施設 | 2017-12-18 – 2023-12-14 |
+| [NCT01223027](https://clinicaltrials.gov/study/NCT01223027) | Study of Dovitinib Versus Sorafenib in Patients With Metastatic Renal Cell Carcinoma | Phase 3 | Completed | 564 | Novartis Investigative Site | 2011-03 – 2014-06 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 36 件のうち 12 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-sorafenib-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -101,6 +126,21 @@ TxGNN モデルは**脂肪肉腫 (liposarcoma)** に有効である可能性を�
 | 細胞毒性分類 | 分子標的薬（マルチキナーゼ阻害薬） |
 
 骨髄抑制リスク、催吐性、モニタリング項目、取り扱い防護については、添付文書の警告および注意事項を参照してください。
+
+<!-- review:begin jp-lf-20261225-sorafenib-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Sorafenib のデータには医薬品コードが 1 件あり、うち有効が 1 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠２００ｍｇ | 1 |
+| 単剤／配合剤 | 単剤 | 1 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 1 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-sorafenib-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -134,6 +174,8 @@ TxGNN モデルは**脂肪肉腫 (liposarcoma)** に有効である可能性を�
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Nexavar (sorafenib) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b50667e4-5ebc-4968-a646-d605058dbef0) |
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→根治切除不能又は転移性の腎細胞癌／切除不能な肝細胞癌／根治切除不能な甲状腺癌… | 訂正 | [添付文書（効能又は効果）：ネクサバール錠200mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00054545、2026年4月 改訂（第8版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054545)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 1 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 12 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -73,6 +73,24 @@ ChEMBL（EMBL-EBI）に登録されている Azathioprine の作用機序（非�
 
 <!-- review:end jp-lic-20261106-azathioprine-1 -->
 
+<!-- review:begin jp-lt-20261225-azathioprine-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Azathioprine を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT02994927](https://clinicaltrials.gov/study/NCT02994927) | A Phase 3 Clinical Trial of CCX168 (Avacopan) in Patients With ANCA-Associated Vasculitis | Phase 3 | Completed | 331 | Clinical Trial Site | 2017-03-15 – 2019-11-01 |
+| [NCT01697267](https://clinicaltrials.gov/study/NCT01697267) | Rituximab Vasculitis Maintenance Study | Phase 3 | Completed | 188 | Okayama University • Chiba University • Kitano Hospital ほか 4 施設 | 2013-04 – 2019-11-21 |
+| [NCT04660539](https://clinicaltrials.gov/study/NCT04660539) | A Study to Evaluate the Safety and Efficacy of Satralizumab in Participants With Neuromyelitis Optica Spectrum Disorder (NMOSD) | Phase 3 | Completed | 119 | Kyushu University Hospital • Tohoku University Hospital • Niigata University Medical & Dental Hospital ほか 4 施設 | 2021-03-02 – 2024-05-28 |
+| [NCT02332356](https://clinicaltrials.gov/study/NCT02332356) | Therapeutic Optimization Study Based on MR Enterocolonography in Patients With Crohn's Disease | Phase 3 | Unknown | 100 | Gastroenterology and Hepatology, Tokyo Medical and Dental UNIV | 2014-09 – 2024-03 |
+| [NCT02939573](https://clinicaltrials.gov/study/NCT02939573) | A Randomized Multicenter Study for Isolated Skin Vasculitis | Phase 2 | Recruiting | 90 | Tohoku Medical and Pharmaceutical University Hospital | 2017-01-01 – 2028-12-31 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 5 件のうち 5 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-azathioprine-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -84,6 +102,22 @@ ChEMBL（EMBL-EBI）に登録されている Azathioprine の作用機序（非�
 | 620004279 | アザニン錠５０ｍｇ | 有効 |
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-azathioprine-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Azathioprine のデータには医薬品コードが 3 件あり、うち有効が 3 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠５０ｍｇ | 2 |
+| 規格・剤形 | 錠 ５０ｍｇ | 1 |
+| 単剤／配合剤 | 単剤 | 3 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 3 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-azathioprine-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -124,6 +158,8 @@ ChEMBL（EMBL-EBI）に登録されている Azathioprine の作用機序（非�
 | 2026-11-06 | 削除：「3 件の承認はいずれも失効しており、現在有効な単剤・配合剤の承認はありません」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-06 | 削除：「日本での承認が全て失効している点の確認」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を ChEMBL データベースの抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え（2026-11-20 改訂、旧版は記録に保存） | [ChEMBL CHEMBL1542 (azathioprine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1542) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 3 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 5 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

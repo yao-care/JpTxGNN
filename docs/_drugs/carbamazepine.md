@@ -83,6 +83,22 @@ TxGNN モデルは**三叉神経腫瘍 (trigeminal nerve neoplasm)** に有効�
 | [32454201](https://pubmed.ncbi.nlm.nih.gov/32454201/) | 2020 | Case series | World Neurosurg | 翼口蓋窩の三叉神経鞘腫を内視鏡下で切除 |
 | [3181365](https://pubmed.ncbi.nlm.nih.gov/3181365/) | 1988 | 動物実験 | Exp Neurol | ラットの実験的神経腫で、カルバマゼピンが自発放電を抑制 |
 
+<!-- review:begin jp-lt-20261225-carbamazepine-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Carbamazepine を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT01243177](https://clinicaltrials.gov/study/NCT01243177) | Trial Comparing the Efficacy and Safety of Lacosamide (LCM) to Carbamazepine Controlled-Release (CBZ-CR); Initial Monotherapy in Epilepsy; Subjects Ag… | Phase 3 | Completed | 888 | 831 • 833 • 834 ほか 11 施設 | 2011-04 – 2015-08 |
+| [NCT01465997](https://clinicaltrials.gov/study/NCT01465997) | Evaluating Long Term Safety of Lacosamide (LCM) to Carbamazepine Controlled-release (CBZ-CR); Initial Monotherapy in Epilepsy Subjects 16 Years and Ol… | Phase 3 | Completed | 551 | 831 • 833 • 834 ほか 7 施設 | 2012-05 – 2017-01 |
+| [NCT00266630](https://clinicaltrials.gov/study/NCT00266630) | Efficacy and Safety of Olanzapine in the Extended Treatment for Manic or Mixed Episode of Bipolar I Disorder | Phase 3 | Completed | 139 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2005-11 – 2009-05 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 3 件のうち 3 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-carbamazepine-1 -->
+
 ## 日本市販情報
 
 日本で承認されたカルバマゼピン製剤は販売されており、承認には有効なものと薬価基準から削除済みのものがあります（件数はクイック概要を参照）。主な承認は以下のとおりです。
@@ -106,6 +122,29 @@ TxGNN モデルは**三叉神経腫瘍 (trigeminal nerve neoplasm)** に有効�
 上表はデータ上の 12 件のうち 5 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-carbamazepine-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Carbamazepine のデータには医薬品コードが 12 件あり、うち有効が 11 件、薬価基準から削除済みが 1 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠 | 2 |
+| 規格・剤形 | 錠１００ｍｇ「アメル」 | 1 |
+| 規格・剤形 | 錠２００ｍｇ「フジナガ」 | 1 |
+| 規格・剤形 | 細粒５０％「フジナガ」 | 1 |
+| 規格・剤形 | 錠１００ｍｇ | 1 |
+| 規格・剤形 | 細粒５０％ | 1 |
+| 規格・剤形 | 細粒５０％「アメル」 | 1 |
+| 規格・剤形 | 錠２００ｍｇ「アメル」 | 1 |
+| 規格・剤形 | ほか 2 種類 | 2 |
+| 単剤／配合剤 | 単剤 | 11 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 11 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-carbamazepine-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -149,6 +188,8 @@ TxGNN モデルは**三叉神経腫瘍 (trigeminal nerve neoplasm)** に有効�
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Tegretol (carbamazepine) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8d409411-aa9f-4f3a-a52c-fbcb0c3ec053) |
 | 2026-12-01 | クイック概要「既存適応症」：躁病、躁うつ病の躁状態、統合失調症、三叉神経痛（鎮痛薬・抗てんかん薬）→精神運動発作、てんかん性格及びてんかんに伴う精神障害、てんかんの痙攣発作（強直間… | 訂正 | [添付文書（効能または効果）：テグレトール錠100mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00050240）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050240)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | ページ説明（description）の既存適応症：躁病、躁うつ病の躁状態、統合失調症、三叉神経痛（鎮痛薬・抗てんかん薬）→てんかん（精神運動発作、強直間代発作等）、躁病・躁うつ病の躁状態・統合失調症の興… | 訂正 | [添付文書（効能または効果）：テグレトール錠100mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00050240）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050240)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 11 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 3 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

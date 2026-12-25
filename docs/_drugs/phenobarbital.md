@@ -102,6 +102,24 @@ TxGNN モデルは**三叉神経腫瘍 (Trigeminal Nerve Neoplasm)** に有効�
 
 <!-- licenses:end -->
 
+<!-- review:begin jp-lf-20261225-phenobarbital-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Phenobarbital のデータには医薬品コードが 9 件あり、うち有効が 9 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 散１０％ | 2 |
+| 規格・剤形 | 錠３０ｍｇ | 1 |
+| 規格・剤形 | 散１０％「ホエイ」 | 1 |
+| 規格・剤形 | 注射液１００ｍｇ １０％１ｍＬ | 1 |
+| 単剤／配合剤 | 単剤 | 9 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 9 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-phenobarbital-1 -->
+
 ## 安全性に関する考慮事項
 
 - **禁忌（ナレッジグラフ上の関連疾患）**：以下は添付文書の記載ではなく、知識グラフに基づく情報です。
@@ -154,6 +172,7 @@ TxGNN モデルは**三叉神経腫瘍 (Trigeminal Nerve Neoplasm)** に有効�
 | 2026-12-01 | 「- 日本では9件の承認すべてが有効で、販売されています。」→- 日本での件数と状態はクイック概要と日本市販情報の表にあります。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | クイック概要「既存適応症」：不眠症（抗不安薬、抗けいれん薬、催眠鎮静薬）→不眠症、不安緊張状態の鎮静、てんかんのけいれん発作（強直間代発作、焦点発作）、自… | 訂正 | [添付文書（効能または効果）：フェノバール原末（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057293）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057293)；[添付文書（効能または効果）：フェノバール注射液100mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051566）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051566)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | ページ説明（description）の既存適応症：不眠症（抗不安薬、抗けいれん薬、催眠鎮静薬）→不眠症、不安緊張状態の鎮静、てんかんのけいれん発作（強直間代発作、焦点発作）、自… | 訂正 | [添付文書（効能または効果）：フェノバール原末（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057293）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057293)；[添付文書（効能または効果）：フェノバール注射液100mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051566）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051566)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 9 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
 
 <!-- review:end log -->
 

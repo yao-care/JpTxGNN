@@ -76,6 +76,29 @@ ADHD ではドパミン系の調節異常が関与すると考えられており
 | [34182128](https://pubmed.ncbi.nlm.nih.gov/34182128/) | 2021 | In vitro | Pharmacol Res | α2A アドレナリン受容体とドパミン D4 受容体多型のヘテロマー形成。ADHD など衝動制御障害との関連を示唆 |
 | [38649244](https://pubmed.ncbi.nlm.nih.gov/38649244/) | 2024 | Case series | BMJ Case Reports | コーラ飲料の過剰摂取による低カリウム血症の症例。ADHD は併存症で、薬効とは無関係 |
 
+<!-- review:begin jp-lt-20261225-pramipexole-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Pramipexole を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT00321854](https://clinicaltrials.gov/study/NCT00321854) | Study of (Mirapex) Pramipexole for the Early Treatment of Parkinsons Disease (PD) | Phase 4 | Completed | 535 | 248.595.81001 Juntendo University Hospital • 248.595.81002 Kagawa Prefectural Central Hospital | 2006-05 |
+| [NCT05763121](https://clinicaltrials.gov/study/NCT05763121) | A Study to Assess the Effect of Dexpramipexole in Adolescents and Adults With Severe Eosinophilic Asthma. | Phase 3 | Terminated | 1061 | Research Site 20081-080 • Research Site 20081-046 • Research Site 20081-003 ほか 47 施設 | 2023-01-30 – 2025-12-08 |
+| [NCT05813288](https://clinicaltrials.gov/study/NCT05813288) | A Study to Assess the Effect of Dexpramipexole in Adolescents and Adults With Severe Eosinophilic Asthma (EXHALE-3) | Phase 3 | Terminated | 654 | Research Site 20081-010 | 2023-03-27 – 2025-12-08 |
+| [NCT00479401](https://clinicaltrials.gov/study/NCT00479401) | Efficacy, Safety, Tolerability of Pramipexol ER Versus Pramipexol IR Versus Placebo in Early PD Patients | Phase 3 | Completed | 539 | 248.524.81010 Boehringer Ingelheim Investigational Site • 248.524.81001 Boehringer Ingelheim Investigational Site • 248.524.81005 Boehringer Ingelheim Investigational Site ほか 12 施設 | 2007-05 |
+| [NCT00601523](https://clinicaltrials.gov/study/NCT00601523) | Long-term Safety Study of Open-label Pramipexole Extended Release (ER) in Patients With Early Parkinson´s Disease (PD). | Phase 3 | Completed | 511 | 248.633.81010 Boehringer Ingelheim Investigational Site • 248.633.81001 Boehringer Ingelheim Investigational Site • 248.633.81005 Boehringer Ingelheim Investigational Site ほか 12 施設 | 2008-01 |
+| [NCT06388889](https://clinicaltrials.gov/study/NCT06388889) | Phase III Long-Term Extension Study With Dexpramipexole | Phase 3 | Terminated | 509 | Research Site 20081-023 | 2024-06-12 – 2025-12-08 |
+| [NCT00390689](https://clinicaltrials.gov/study/NCT00390689) | A Randomised, Comparing Fixed Doses of Pramipexole to Investigate the Efficacy and Safety in Patients With RLS. | Phase 3 | Completed | 154 | 248.627.037 Boehringer Ingelheim Investigational Site • 248.627.014 Boehringer Ingelheim Investigational Site • 248.627.029 Boehringer Ingelheim Investigational Site ほか 31 施設 | 2006-10 |
+| [NCT00560508](https://clinicaltrials.gov/study/NCT00560508) | A 12-week Study of Pramipexole Extended Release (ER) in Patients With Parkinson's Disease (PD), Followed by a 52-week Long-term Treatment Period | Phase 2/3 | Completed | 112 | 248.610.019 Boehringer Ingelheim Investigational Site • 248.610.020 Boehringer Ingelheim Investigational Site • 248.610.006 Boehringer Ingelheim Investigational Site ほか 16 施設 | 2007-11 |
+| [NCT03845387](https://clinicaltrials.gov/study/NCT03845387) | A Clinical Study of KDT-3594 in Patients With Early Parkinson's Disease. | Phase 2 | Completed | 74 | Research Site | 2019-02-26 – 2020-02-21 |
+| [NCT00152997](https://clinicaltrials.gov/study/NCT00152997) | Pramipexole (BI-Sifrol®) Orally Once Daily for 6 Weeks in Patients With Primary Restless Legs Syndrome | Phase 2 | Completed | 41 | Boehringer Ingelheim Investigational Site | 2004-08 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 10 件のうち 10 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-pramipexole-1 -->
+
 ## 日本市販情報
 
 件数と状態はクイック概要と下表のとおりです。代表的な承認は以下のとおりです。
@@ -99,6 +122,29 @@ ADHD ではドパミン系の調節異常が関与すると考えられており
 データには承認の一部のみが含まれています。上表はそのうち 5 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-pramipexole-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Pramipexole のデータには医薬品コードが 20 件あり、うち有効が 18 件、薬価基準から削除済みが 2 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠０．５ｍｇ「ＪＧ」 | 1 |
+| 規格・剤形 | 錠０．５ｍｇ「ＤＳＥＰ」 | 1 |
+| 規格・剤形 | 錠０．１２５ｍｇ | 1 |
+| 規格・剤形 | 錠０．５ｍｇ「日新」 | 1 |
+| 規格・剤形 | 錠０．１２５ｍｇ「ＪＧ」 | 1 |
+| 規格・剤形 | 錠０．１２５ｍｇ「ＹＤ」 | 1 |
+| 規格・剤形 | 錠０．３７５ｍｇＭＩ「ＤＳＥＰ」 | 1 |
+| 規格・剤形 | 錠０．３７５ｍｇＭＩ「トーワ」 | 1 |
+| 規格・剤形 | ほか 10 種類 | 10 |
+| 単剤／配合剤 | 単剤 | 18 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 18 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-pramipexole-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -141,6 +187,8 @@ ADHD の予測スコアは非常に高いものの、直接の臨床試験はな
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: pramipexole dihydrochloride prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=29b639e3-25a5-4c2f-b4ea-a119db79fe0c) |
 | 2026-12-01 | 「日本では販売されており、有効な承認が 20 件あります。」→件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | 「安全性評価に進めません。日本では有効な承認が 20 件あります。」→安全性評価に進めません。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 18 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 10 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

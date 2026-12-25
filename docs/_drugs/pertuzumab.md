@@ -88,6 +88,31 @@ description: "Pertuzumab：予測新適応症はEctomesenchymoma（エビデン�
 | [40076535](https://pubmed.ncbi.nlm.nih.gov/40076535/) | 2025 | Review | Int J Mol Sci | ペルツズマブ＋トラスツズマブ＋ドセタキセルによる術後補助療法のシステマティックレビュー。 |
 | [38582875](https://pubmed.ncbi.nlm.nih.gov/38582875/) | 2024 | 後ろ向き研究 | World J Surg Oncol | 中国における術前二重 HER2 阻害＋化学療法の実臨床での有効性と安全性。 |
 
+<!-- review:begin jp-lt-20261225-pertuzumab-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Pertuzumab を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT01358877](https://clinicaltrials.gov/study/NCT01358877) | A Study of Pertuzumab in Addition to Chemotherapy and Trastuzumab as Adjuvant Therapy in Participants With Human Epidermal Growth Receptor 2 (HER2)-Po… | Phase 3 | Completed | 4804 | Aichi Cancer Center Hospital, Breast Oncology • Chiba Cancer Center • National Cancer Center Hospital East ほか 22 施設 | 2011-11-08 – 2024-11-28 |
+| [NCT01966471](https://clinicaltrials.gov/study/NCT01966471) | A Study of Trastuzumab Emtansine (Kadcyla) Plus Pertuzumab (Perjeta) Following Anthracyclines in Comparison With Trastuzumab (Herceptin) Plus Pertuzum… | Phase 3 | Completed | 1846 | Aichi Cancer Center Hospital, Breast Oncology • Nagoya City University Hospital; Breast Surgery • Natl Hosp Org Shikoku; Cancer Ctr, Surgery ほか 29 施設 | 2014-01-31 – 2021-06-04 |
+| [NCT04784715](https://clinicaltrials.gov/study/NCT04784715) | Trastuzumab Deruxtecan (T-DXd) With or Without Pertuzumab Versus Taxane, Trastuzumab and Pertuzumab in HER2-positive Metastatic Breast Cancer (DESTINY… | Phase 3 | Active Not Recruiting | 1157 | Research Site | 2021-04-26 – 2029-12-31 |
+| [NCT01120184](https://clinicaltrials.gov/study/NCT01120184) | A Study of Trastuzumab Emtansine (T-DM1) Plus Pertuzumab/Pertuzumab Placebo Versus Trastuzumab [Herceptin] Plus a Taxane in Participants With Metastat… | Phase 3 | Completed | 1095 | Aichi Cancer Center Hospital, Breast Oncology • Natl Hosp Org Shikoku; Cancer Ctr, Surgery • National Hospital Organization Kyushu Cancer Center;Breast Oncology ほか 25 施設 | 2010-07-31 – 2016-09-16 |
+| [NCT05113251](https://clinicaltrials.gov/study/NCT05113251) | Trastuzumab Deruxtecan (T-DXd) Alone or in Sequence With THP, Versus Standard Treatment (ddAC-THP), in HER2-positive Early Breast Cancer | Phase 3 | Active Not Recruiting | 927 | Research Site | 2021-10-25 – 2027-04-30 |
+| [NCT00567190](https://clinicaltrials.gov/study/NCT00567190) | A Study to Evaluate Pertuzumab + Trastuzumab + Docetaxel vs. Placebo + Trastuzumab + Docetaxel in Previously Untreated HER2-Positive Metastatic Breast… | Phase 3 | Completed | 808 | Aichi Cancer Center Hospital, Breast Oncology • Chiba Cancer Center; Breast Surgical Oncology • National Cancer Center Hospital East; Breast and Medical Oncology ほか 25 施設 | 2008-02-12 – 2018-11-23 |
+| [NCT01774786](https://clinicaltrials.gov/study/NCT01774786) | A Study of Pertuzumab in Combination With Trastuzumab and Chemotherapy in Participants With Human Epidermal Growth Factor Receptor 2 (HER2)-Positive M… | Phase 3 | Completed | 780 | Aichi Cancer Center Hospital; Clinical Oncology • Nagoya university Hospital; Gastroenterological Surgery 2 • National Cancer Center Hospital East; Gastroenterology ほか 12 施設 | 2013-06-10 – 2019-12-31 |
+| [NCT05132582](https://clinicaltrials.gov/study/NCT05132582) | A Study of Tucatinib or Placebo With Trastuzumab and Pertuzumab for Metastatic HER2+ Breast Cancer | Phase 3 | Active Not Recruiting | 654 | Tesshokai Kameda General Hospital • National Cancer Center Hospital East • NHO Shikoku Cancer Center ほか 12 施設 | 2022-03-07 – 2027-09-28 |
+| [NCT03493854](https://clinicaltrials.gov/study/NCT03493854) | A Study to Evaluate the Pharmacokinetics, Efficacy, and Safety of Subcutaneous Administration of the Fixed-Dose Combination of Pertuzumab and Trastuzu… | Phase 3 | Completed | 500 | National Hospital Organization Kyushu Cancer Center • Gifu University Hospital • Hiroshima City Hiroshima Citizens Hospital ほか 13 施設 | 2018-06-14 – 2023-06-02 |
+| [NCT03726879](https://clinicaltrials.gov/study/NCT03726879) | A Study To Evaluate the Efficacy and Safety Of Atezolizumab or Placebo in Combination With Neoadjuvant Doxorubicin + Cyclophosphamide Followed By Pacl… | Phase 3 | Completed | 454 | National Hospital Organization Shikoku Cancer Center • Hiroshima City Hiroshima Citizens Hospital • Hiroshima University Hospital ほか 10 施設 | 2019-01-11 – 2023-08-24 |
+| [NCT03264547](https://clinicaltrials.gov/study/NCT03264547) | A Study to Compare Eribulin Mesylate + Pertuzumab + Trastuzumab With Paclitaxel or Docetaxel + Pertuzumab + Trastuzumab | Phase 3 | Completed | 446 | Kanagawa Cancer Center • National Hospital Organization Osaka National Hospital | 2017-08-28 – 2024-12-31 |
+| [NCT02514681](https://clinicaltrials.gov/study/NCT02514681) | A Phase III Trial of Pertuzumab Retreatment in Previously Pertuzumab Treated Her2-Positive Advanced Breast Cancer | Phase 3 | Completed | 226 | Aichi Cancer Center • Kumamoto University Hospital • Japan Breast Cancer Research Group | 2015-08-01 – 2022-08-10 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 17 件のうち 12 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-pertuzumab-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -107,6 +132,21 @@ description: "Pertuzumab：予測新適応症はEctomesenchymoma（エビデン�
 | 催吐性分類 | 低 |
 | モニタリング項目 | 心機能（左室駆出率）、CBC、肝腎機能。心毒性の評価は、試験文献（TRYPHAENA、BERENICE）でも重視されています。 |
 | 取り扱い防護 | 添付文書の警告および注意事項を参照してください |
+
+<!-- review:begin jp-lf-20261225-pertuzumab-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Pertuzumab のデータには医薬品コードが 1 件あり、うち有効が 1 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 注４２０ｍｇ／１４ｍＬ | 1 |
+| 単剤／配合剤 | 単剤 | 1 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 1 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-pertuzumab-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -145,6 +185,8 @@ HR 陽性/HER2 陽性の乳癌では、完了した第 3 相 RCT を含む複数
 | 2026-11-06 | 削除：「日本での販売承認が整理済みであるため、現在の供給状況と再承認の要否の確認」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Perjeta (pertuzumab) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=17f85d17-ab71-4f5b-9fe3-0b8c822f69ff) |
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→HER2陽性の乳癌／がん化学療法後に増悪したHER2陽性の治癒切除不能な進行・再発の結腸・… | 訂正 | [添付文書（効能又は効果）：パージェタ点滴静注420mg／14mL（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00061975、2026年9月 改訂（第5版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00061975)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 1 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 12 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

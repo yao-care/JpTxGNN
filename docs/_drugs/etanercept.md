@@ -74,6 +74,26 @@ TxGNN モデルは**尾骨過可動性 (hypermobility of coccyx)** に有効で�
 
 現在、関連する文献はありません。
 
+<!-- review:begin jp-lt-20261225-etanercept-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Etanercept を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT02115750](https://clinicaltrials.gov/study/NCT02115750) | Comparison of CHS-0214 to Enbrel (Etanercept) in Patients With Rheumatoid Arthritis (RA) | Phase 3 | Completed | 647 | Nagoya University Hospital • Inoue Hospital • Hiroshima Clinic ほか 37 施設 | 2014-05 – 2016-05 |
+| [NCT00445770](https://clinicaltrials.gov/study/NCT00445770) | Study Evaluating the Efficacy and Safety of Etanercept and Methotrexate in Japanese Subjects With Rheumatoid Arthritis | Phase 3 | Completed | 550 | Pfizer Investigational Site | 2006-07 – 2010-07 |
+| [NCT02308163](https://clinicaltrials.gov/study/NCT02308163) | A Study to Evaluate Safety and Efficacy of ASP015K in Patients With Rheumatoid Arthritis (RA) Who Had an Inadequate Response to DMARDs | Phase 3 | Completed | 509 | JP00037 • JP00109 • JP00130 ほか 129 施設 | 2014-08-08 – 2017-11-22 |
+| [NCT02471144](https://clinicaltrials.gov/study/NCT02471144) | Pediatric Study in Children and Adolescents With Severe Plaque Psoriasis | Phase 3 | Completed | 162 | Novartis Investigative Site | 2015-09-29 – 2023-03-30 |
+| [NCT00484237](https://clinicaltrials.gov/study/NCT00484237) | A Study Evaluating 10 mg and 25 mg Doses of Etanercept in Patients With Rheumatoid Arthritis | Phase 3 | Completed | 80 | Goshogawara • Choseigun • Yotsukaidō ほか 10 施設 | 2007-04 – 2007-12 |
+| [NCT00418717](https://clinicaltrials.gov/study/NCT00418717) | Open Label, Dose-Regimen Study Evaluating Etanercept 50 mg Once-Weekly In Japanese Subjects With RA | Phase 3 | Completed | 42 | Nunoya-cho Goshogawara • Kokubu, Kurume • Inomachi Takasaki ほか 9 施設 | 2007-02 – 2007-12 |
+| [NCT03792841](https://clinicaltrials.gov/study/NCT03792841) | Safety, Tolerability, Pharmacokinetics, and Efficacy of Acapatamab in Subjects With mCRPC | Phase 1 | Terminated | 212 | National Cancer Center Hospital East • Yokohama City University Medical Center | 2019-02-05 – 2023-06-29 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 7 件のうち 7 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-etanercept-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -103,6 +123,29 @@ TxGNN モデルは**尾骨過可動性 (hypermobility of coccyx)** に有効で�
 > **確認による訂正（2026-12-01）**：元の記載は「このレポートの元データには、各製品の承認適応症の記載がありません。」でした。訂正：本薬の添付文書には効能又は効果があり、クイック概要の既存適応症に記載しました（jp-lic-20261201n-etanercept-1）。「このレポートの元データには、各製品の承認適応症の記載がありません。」は本サイトのデータに適応症の欄がないことを前提にした記述でした（2026-12-01 確認）。出典：[添付文書（効能又は効果）：エンブレル皮下注用10mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00056972、2026年4月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00056972)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
 
 <!-- review:end jp-lic-20261201n-etanercept-3 -->
+
+<!-- review:begin jp-lf-20261225-etanercept-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Etanercept のデータには医薬品コードが 20 件あり、うち有効が 20 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 注２５ｍｇシリンジ０．５ｍＬ「日医工」 | 1 |
+| 規格・剤形 | 注用１０ｍｇ | 1 |
+| 規格・剤形 | 注５０ｍｇペン１．０ｍＬ １ｍＬ | 1 |
+| 規格・剤形 | 注５０ｍｇシリンジ１．０ｍＬＭＡ １ｍＬ | 1 |
+| 規格・剤形 | 注２５ｍｇペン０．５ｍＬ「ＭＡ」 | 1 |
+| 規格・剤形 | 注２５ｍｇシリンジ０．５ｍＬ「ＴＹ」 | 1 |
+| 規格・剤形 | 注２５ｍｇシリンジ０．５ｍＬ「ＭＡ」 | 1 |
+| 規格・剤形 | 注５０ｍｇペン１．０ｍＬ「日医工」 １ｍＬ | 1 |
+| 規格・剤形 | ほか 12 種類 | 12 |
+| 単剤／配合剤 | 単剤 | 20 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 20 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-etanercept-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -138,6 +181,8 @@ TxGNN モデルは**尾骨過可動性 (hypermobility of coccyx)** に有効で�
 | 2026-11-24 | 訂正：品目一覧は「別途提示」ではなく本ページの表に掲載 | 訂正 | [医薬品マスター（全件ファイル y_ALL20261112.zip）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→既存治療で効果不十分な関節リウマチ（関節の構造的損傷の防止を含む）／多関節に活動性を有する… | 訂正 | [添付文書（効能又は効果）：エンブレル皮下注用10mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00056972、2026年4月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00056972)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | 正文：「このレポートの元データには、各製品の承認適応症の記載がありま」→「各製品の承認適応症（添付文書の効能又は効果）はクイック概要に」 | 訂正 | [添付文書（効能又は効果）：エンブレル皮下注用10mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00056972、2026年4月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00056972)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 20 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 7 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

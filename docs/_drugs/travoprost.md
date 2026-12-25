@@ -101,6 +101,21 @@ TxGNN モデルは**血管疾患 (Vascular Disease)** に有効である可能�
 | [18497524](https://pubmed.ncbi.nlm.nih.gov/18497524/) | 2008 | Cohort | Ophthalmologica | トラボプロストとビマトプロストの眼表面副作用の比較 |
 | [19107053](https://pubmed.ncbi.nlm.nih.gov/19107053/) | 2008 | Case report | J Fr Ophtalmol | Sturge-Weber-Krabbe 症候群患者でのトラボプロスト誘発ぶどう膜滲出（安全性シグナル） |
 
+<!-- review:begin jp-lt-20261225-travoprost-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Travoprost を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT01995136](https://clinicaltrials.gov/study/NCT01995136) | Investigation of Intraocular Pressure (IOP) Reduction Efficacy of Travoprost Ophthalmic Solution in Patients With Normal Tension Glaucoma | Phase 4 | Completed | 32 | Alcon Japan, Ltd. | 2013-09 – 2014-06 |
+| [NCT00760539](https://clinicaltrials.gov/study/NCT00760539) | Safety and Efficacy of Travoprost/Timolol BAC-free | Phase 3 | Completed | 87 | Manabe Clinic | 2008-06 – 2008-12 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 2 件のうち 2 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-travoprost-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -112,6 +127,23 @@ TxGNN モデルは**血管疾患 (Vascular Disease)** に有効である可能�
 | 622640001 | トラボプロスト点眼液０．００４％「ニットー」 | 有効 |
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-travoprost-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Travoprost のデータには医薬品コードが 3 件あり、うち有効が 3 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 液０．００４％ | 1 |
+| 規格・剤形 | 液０．００４％（選） | 1 |
+| 規格・剤形 | 液０．００４％「ニットー」 | 1 |
+| 単剤／配合剤 | 単剤 | 3 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 3 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-travoprost-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -145,6 +177,8 @@ TxGNN モデルは**血管疾患 (Vascular Disease)** に有効である可能�
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Travoprost Ophthalmic Soluton (travoprost) prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=498a376e-a74e-48d8-a022-ad15a1ecadb5) |
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→緑内障、高眼圧症… | 訂正 | [添付文書（効能又は効果）：トラバタンズ点眼液0.004％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00053617、2021年7月 改訂（第1版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00053617)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 3 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 2 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -74,6 +74,20 @@ TxGNN モデルの予測スコア第 1 位は**肥満細胞腫（extracutaneous 
 | [29702057](https://pubmed.ncbi.nlm.nih.gov/29702057/) | 2018 | 症例報告 | Perm J | ピルフェニドン使用後に未分化多形肉腫が発生した症例（安全性上の注意） |
 | [32572469](https://pubmed.ncbi.nlm.nih.gov/32572469/) | 2020 | 症例報告 | Rheumatology (Oxford) | 全身性強皮症患者で、ミコフェノール酸モフェチルとピルフェニドンにより多発性皮膚線維腫が悪化 |
 
+<!-- review:begin jp-lt-20261225-pirfenidone-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Pirfenidone を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT01872689](https://clinicaltrials.gov/study/NCT01872689) | A Study of Lebrikizumab in Participants With Idiopathic Pulmonary Fibrosis (IPF) | Phase 2 | Completed | 505 | Kanagawa Cardiovascular and Respiratory Center; Respiratory Medicine • Kinki-Chuo Chest Medical Center • Tosei General Hospital | 2013-10-13 – 2017-11-06 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 1 件のうち 1 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-pirfenidone-1 -->
+
 ## 日本市販情報
 
 件数と状態はクイック概要と下表のとおりです。
@@ -93,6 +107,23 @@ TxGNN モデルの予測スコア第 1 位は**肥満細胞腫（extracutaneous 
 | 622788201 | ピルフェニドン錠２００ｍｇ「日医工」 | 有効 |
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-pirfenidone-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Pirfenidone のデータには医薬品コードが 3 件あり、うち有効が 3 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠２００ｍｇ | 1 |
+| 規格・剤形 | 錠２００ｍｇ（選） | 1 |
+| 規格・剤形 | 錠２００ｍｇ「日医工」 | 1 |
+| 単剤／配合剤 | 単剤 | 3 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 3 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-pirfenidone-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -137,6 +168,8 @@ TxGNN モデルの予測スコア第 1 位は**肥満細胞腫（extracutaneous 
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Esbriet (pirfenidone) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2e8c3537-36d7-4de5-9b5c-7a624b9a9e6e) |
 | 2026-12-01 | 「3 件の承認はすべて有効で、日本で販売されています。」→件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | 「- 日本では販売されており、3 件の承認すべてが有効です。」→- 日本での件数と状態はクイック概要と日本市販情報の表にあります。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 3 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 1 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

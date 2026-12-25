@@ -87,6 +87,31 @@ TxGNN モデルの予測スコア最上位は**異型狭心症 (Prinzmetal angin
 
 その他の疾患（肺高血圧症）では、ラットやマウスの前臨床研究（PMID: 18209564、16336959、17089097）で、オルメサルタンが肺血管のリモデリングや炎症シグナルを抑える結果が示されています。人での検証はありません。
 
+<!-- review:begin jp-lt-20261225-olmesartan-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Olmesartan を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT00454662](https://clinicaltrials.gov/study/NCT00454662) | Combination of OLMesartan and CCB or Low Dose Diuretics in High Risk Elderly Hypertensive Patients Study (COLM-Study) | Phase 4 | Completed | 5141 | COLM-Study Data Center | 2007-04 – 2011-09 |
+| [NCT00134160](https://clinicaltrials.gov/study/NCT00134160) | OlmeSartan and Calcium Antagonists Randomized (OSCAR) Study | Phase 4 | Completed | 1000 | Department of Cardiovascular Medicine Graduate School of Medical Science Kumamoto University • OSCAR-Study Data Center | 2005-08 – 2010-05 |
+| [NCT00607035](https://clinicaltrials.gov/study/NCT00607035) | The Japan-Combined Treatment With Olmesartan and a Calcium Channel Blocker Versus Olmesartan and Diuretics Randomized Efficacy Study (J-CORE) | Phase 4 | Completed | 220 | Jichi Medical University School of Medicine | 2006-05 – 2008-05 |
+| [NCT00858702](https://clinicaltrials.gov/study/NCT00858702) | Calcium Channel Blockers (CCBs) or Diuretics as an Add-on to Olmesartan Medoxomil in Hypertension | Phase 4 | Completed | 105 | Tokyo | 2005-02 – 2005-11 |
+| [NCT02996916](https://clinicaltrials.gov/study/NCT02996916) | Efficacy of Olmesartan on Cerebral Glucose Metabolism, Vascular Inflammation and Adipose Tissue | Phase 4 | Unknown | 100 | Kurume University Hospital | 2015-12 – 2020-12 |
+| [NCT01599104](https://clinicaltrials.gov/study/NCT01599104) | Efficacy and Safety of LCZ696 in Comparison to Olmesartan in Japanese Patients With Essential Hypertension | Phase 3 | Completed | 1161 | Novartis Investigative Site | 2012-06 – 2013-04 |
+| [NCT00417222](https://clinicaltrials.gov/study/NCT00417222) | Supplemental Benefit of Angiotensin Receptor Blocker in Hypertensive Patients With Stable Heart Failure Using Olmesartan | Phase 3 | Completed | 1145 | Department of Cardiovascular Medicine, Tohoku University Graduate School of Medicine | 2006-11 – 2013-12 |
+| [NCT01615198](https://clinicaltrials.gov/study/NCT01615198) | Efficacy and Safety of LCZ696 in Comparison to Olmesartan in Elderly Patients With Essential Hypertension | Phase 3 | Completed | 588 | Novartis Investigative Site | 2012-08 – 2013-07 |
+| [NCT00141453](https://clinicaltrials.gov/study/NCT00141453) | ORIENT: Olmesartan Reducing Incidence of End Stage Renal Disease in Diabetic Nephropathy Trial | Phase 3 | Completed | 577 | Tokyo | 2003-04 – 2009-01 |
+| [NCT01692301](https://clinicaltrials.gov/study/NCT01692301) | Study of the Safety and Efficacy of LCZ696 on Arterial Stiffness in Elderly Patients With Hypertension | Phase 2 | Completed | 454 | Novartis Investigative Site | 2012-12 – 2015-04 |
+| [NCT00914524](https://clinicaltrials.gov/study/NCT00914524) | Study of Olmesartan Medoxomil (CS-866) in Patients With Chronic Glomerulonephritis or Diabetic Nephropathy | Phase 2 | Completed | 49 | Tokyo | 2005-01 – 2006-10 |
+| [NCT01028534](https://clinicaltrials.gov/study/NCT01028534) | Effects of Antihypertensive Drugs in Patients With Hypertension and Obstructive Sleep Apnea (OSA) | N/A | Completed | 150 | Kirigaoka Tsuda Hospital • Kyoto University Hospital | 2010-07 – 2013-12 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 13 件のうち 12 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-olmesartan-1 -->
+
 ## 日本市販情報
 
 主な例を示します。
@@ -110,6 +135,29 @@ TxGNN モデルの予測スコア最上位は**異型狭心症 (Prinzmetal angin
 データには承認の一部のみが含まれています。上表はそのうち 5 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-olmesartan-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Olmesartan のデータには医薬品コードが 20 件あり、うち有効が 19 件、薬価基準から削除済みが 1 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠４０ｍｇ「ＪＧ」 | 2 |
+| 規格・剤形 | 錠４０ｍｇ（選） | 1 |
+| 規格・剤形 | 錠５ｍｇ「日医工」 | 1 |
+| 規格・剤形 | 錠２０ｍｇ「ＹＤ」 | 1 |
+| 規格・剤形 | 錠５ｍｇ「ケミファ」 | 1 |
+| 規格・剤形 | 錠４０ｍｇ「日新」 | 1 |
+| 規格・剤形 | 錠２０ｍｇ「ＪＧ」 | 1 |
+| 規格・剤形 | 錠４０ｍｇ「日医工」 | 1 |
+| 規格・剤形 | ほか 10 種類 | 10 |
+| 単剤／配合剤 | 単剤 | 19 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 19 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-olmesartan-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -161,6 +209,8 @@ TxGNN モデルの予測スコア最上位は**異型狭心症 (Prinzmetal angin
 | 2026-12-01 | クイック概要「既存適応症」：血圧降下薬、アンジオテンシンII受容体拮抗薬（高血圧）→高血圧症 | 訂正 | [添付文書（効能または効果）：オルメテックOD錠5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00066720）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00066720)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | ページ説明（description）の既存適応症：血圧降下薬、アンジオテンシンII受容体拮抗薬（高血圧）→高血圧症 | 訂正 | [添付文書（効能または効果）：オルメテックOD錠5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00066720）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00066720)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Benicar (olmesartan medoxomil) prescribing information, Cosette Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dc3f1fd4-5578-4c5d-be7b-12e3f8f3e7df) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 19 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 12 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

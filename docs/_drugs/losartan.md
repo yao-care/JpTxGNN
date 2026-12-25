@@ -71,6 +71,24 @@ TxGNN モデルは**悪性高血圧性腎疾患 (Malignant Hypertensive Renal Di
 |------|-----|------|------|---------|
 | [30809002](https://pubmed.ncbi.nlm.nih.gov/30809002/) | 2019 | 動物実験 | Hypertension Research | 悪性高血圧性腎硬化症のラットモデルで、アンジオテンシンII と NF-κB 系が病態に関与することを検討 |
 
+<!-- review:begin jp-lt-20261225-losartan-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Losartan を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT01198496](https://clinicaltrials.gov/study/NCT01198496) | Recurrent Stroke Prevention Clinical Outcome Study | Phase 4 | Unknown | 5000 | Jichi Medical Univercity | 2010-10 – 2019-12 |
+| [NCT00198562](https://clinicaltrials.gov/study/NCT00198562) | Hypertension Control Based on Home Blood Pressure | Phase 4 | Unknown | 2600 | National Cardiovascular Center | 2000-04 – 2012-03 |
+| [NCT00795847](https://clinicaltrials.gov/study/NCT00795847) | Morning Hypertension and Preminent Therapy Study | Phase 4 | Completed | 216 | Cardio-vascular Medicine, Kurume University | 2008-11 – 2010-11 |
+| [NCT00492128](https://clinicaltrials.gov/study/NCT00492128) | Kanagawa Combination Anti-hypertensive Therapy (K-CAT) | Phase 4 | Completed | 196 | Yokohama City University Graduate School of Medicine | 2007-09 – 2010-08 |
+| [NCT00670787](https://clinicaltrials.gov/study/NCT00670787) | Combination Pill of Losartan Potassium and Hydrochlorothiazide for Improvement of Medication Compliance Trial | Phase 3 | Completed | 207 | Department of Medicine and Clinical Science, Kyushu University | 2008-06 – 2011-02 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 5 件のうち 5 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-losartan-1 -->
+
 ## 日本市販情報
 
 主な承認を以下に示します。
@@ -94,6 +112,29 @@ TxGNN モデルは**悪性高血圧性腎疾患 (Malignant Hypertensive Renal Di
 データには承認の一部のみが含まれています。上表はそのうち 5 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-losartan-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Losartan のデータには医薬品コードが 20 件あり、うち有効が 19 件、薬価基準から削除済みが 1 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠５０ｍｇ「ＺＥ」 | 1 |
+| 規格・剤形 | 錠５０ｍｇ「サワイ」 | 1 |
+| 規格・剤形 | 錠５０ｍｇ「ＤＫ」 | 1 |
+| 規格・剤形 | 錠１００ｍｇ「ＤＫ」 | 1 |
+| 規格・剤形 | 錠２５ｍｇ「アメル」 | 1 |
+| 規格・剤形 | 錠２５ｍｇ「ＹＤ」 | 1 |
+| 規格・剤形 | 錠 | 1 |
+| 規格・剤形 | 錠５０ｍｇ「サンド」 | 1 |
+| 規格・剤形 | ほか 11 種類 | 11 |
+| 単剤／配合剤 | 単剤 | 19 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 19 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-losartan-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -137,6 +178,8 @@ TxGNN モデルは**悪性高血圧性腎疾患 (Malignant Hypertensive Renal Di
 | 2026-11-06 | 削除：「日本では、ロサルタンの承認 20 件はすべて承認整理済みで、現在販売中のものはありません」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-06 | 削除：「日本では現在販売中の承認がないため、再利用を進める場合の薬事上の位置づけの確認」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Losartan Potassium 50 Mg (losartan potassium) prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=498f26a1-5030-4f9b-9599-07d50e912d41) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 19 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 5 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -76,6 +76,21 @@ TxGNN モデルは**悪性高血圧性腎疾患 (malignant hypertensive renal di
 
 現在、関連する文献はありません。
 
+<!-- review:begin jp-lt-20261225-bisoprolol-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Bisoprolol を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT01243827](https://clinicaltrials.gov/study/NCT01243827) | Comparison of Effect of cARvedilol Compared To bISoprolol on cenTral Pulse Pressure in Hypertension (ARTIST) Study | Phase 4 | Unknown | 200 | Iwakuni City Medical Center | 2010-11 – 2013-04 |
+| [NCT02137733](https://clinicaltrials.gov/study/NCT02137733) | The Cardiac Insufficiency BIsoprolol Study in Japanese Patients With Chronic Heart Failure (CIBIS-J) | N/A | Unknown | 220 | Banbuntane Hotokukai Hospital • Chukyo Hospital • Nagoya City University Hospital ほか 107 施設 | 2013-06 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 2 件のうち 2 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-bisoprolol-1 -->
+
 ## 日本市販情報
 
 日本では単剤の承認が複数あり、市販中です。主な承認は以下のとおりです。
@@ -101,6 +116,29 @@ TxGNN モデルは**悪性高血圧性腎疾患 (malignant hypertensive renal di
 > **確認による訂正（2026-11-24）**：元の記載は「剤形はすべて経口錠です。」でした。訂正：医薬品マスター（薬価基準収載品目）には、経口錠のほか、ビソプロロールの貼付剤（ビソノテープ２ｍｇ・４ｍｇ・８ｍｇ）も収載されています。上表の品目はいずれも経口錠です。出典：[医薬品マスター（全件ファイル y_ALL20261112.zip）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
 
 <!-- review:end jp-lic-20261124b-bisoprolol-1 -->
+
+<!-- review:begin jp-lf-20261225-bisoprolol-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Bisoprolol のデータには医薬品コードが 28 件あり、うち有効が 26 件、薬価基準から削除済みが 2 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠 | 3 |
+| 規格・剤形 | 錠０．６２５ｍｇ「トーワ」 | 1 |
+| 規格・剤形 | 錠２．５ｍｇ「ＪＧ」 | 1 |
+| 規格・剤形 | 錠５ｍｇ「ＤＳＥＰ」 | 1 |
+| 規格・剤形 | 錠５ｍｇ「日新」 | 1 |
+| 規格・剤形 | 錠５ｍｇ「日医工」 | 1 |
+| 規格・剤形 | 錠５ｍｇ「トーワ」 | 1 |
+| 規格・剤形 | 錠５ｍｇ「サワイ」 | 1 |
+| 規格・剤形 | ほか 16 種類 | 16 |
+| 単剤／配合剤 | 単剤 | 26 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 26 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-bisoprolol-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -134,6 +172,8 @@ TxGNN モデルは**悪性高血圧性腎疾患 (malignant hypertensive renal di
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: bisoprolol fumarate prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6517d564-ea55-4084-a8ab-34fea548c24e) |
 | 2026-11-24 | 訂正：ビソプロロールの剤形は経口錠だけではない（貼付剤もある） | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→内服：本態性高血圧症（軽症〜中等症）、狭心症、心室性期外収縮、虚血性心疾患又は拡張型心筋症… | 訂正 | [添付文書（効能又は効果）：メインテート錠0.625mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00060634、2026年9月 改訂（第4版 D14））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00060634)；[添付文書（効能又は効果）：ビソノテープ2mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00067882、2025年8月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00067882)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 26 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 2 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

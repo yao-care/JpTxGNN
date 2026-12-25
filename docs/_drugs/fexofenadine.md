@@ -71,6 +71,24 @@ ChEMBL（EMBL-EBI）に登録されている Fexofenadine の作用機序（非�
 | 順位 | 予測疾患 | スコア | 妥当性のコメント |
 |------|---------|--------|----------------|
 
+<!-- review:begin jp-lt-20261225-fexofenadine-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Fexofenadine を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT02175485](https://clinicaltrials.gov/study/NCT02175485) | Evaluation of Efficacy of Dellegra in Exposure Unit | Phase 4 | Completed | 24 | Investigational Site Number 392-001 | 2014-06 – 2014-06 |
+| [NCT01306721](https://clinicaltrials.gov/study/NCT01306721) | Fexofenadine HCL - Pseudoephedrine HCL Combination Versus Allegra in Patients With Seasonal Allergic Rhinitis | Phase 3 | Completed | 520 | Investigational Site Number 392002 • Investigational Site Number 392003 • Investigational Site Number 392001 | 2011-02 – 2011-04 |
+| [NCT05263206](https://clinicaltrials.gov/study/NCT05263206) | Efficacy and Safety of Subcutaneous Dupilumab for the Treatment of Adult Participants With Chronic Pruritus of Unknown Origin (CPUO) (LIBERTY-CPUO-CHI… | Phase 3 | Recruiting | 284 | Investigational Site Number : 3920009 • Investigational Site Number : 3920007 • Investigational Site Number : 3920006 ほか 5 施設 | 2022-02-15 – 2027-08-25 |
+| [NCT01244217](https://clinicaltrials.gov/study/NCT01244217) | Safety, Efficacy and Pharmacokinetic Study of Allegra in Pediatric Patients With Perennial Allergic Rhinitis (PAR) | Phase 2/3 | Completed | 100 | Sanofi-Aventis Investigational Site Number 392015 • Sanofi-Aventis Investigational Site Number 392012 • Sanofi-Aventis Investigational Site Number 392001 ほか 12 施設 | 2010-10 – 2011-08 |
+| [NCT01244230](https://clinicaltrials.gov/study/NCT01244230) | Safety, Efficacy and Pharmacokinetic Study of Allegra in Pediatric Patients With Atopic Dermatitis (AD) | Phase 2/3 | Completed | 100 | Investigational Site Number 392012 • Investigational Site Number 392001 • Investigational Site Number 392010 ほか 10 施設 | 2010-11 – 2011-08 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 5 件のうち 5 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-fexofenadine-1 -->
+
 ## 日本市販情報
 
 件数と状態はクイック概要と下表のとおりです。主な記録は以下のとおりです。
@@ -94,6 +112,30 @@ ChEMBL（EMBL-EBI）に登録されている Fexofenadine の作用機序（非�
 データには承認の一部のみが含まれています。上表はそのうち 5 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-fexofenadine-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Fexofenadine のデータには医薬品コードが 63 件あり、うち有効が 61 件、薬価基準から削除済みが 2 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠（類） | 3 |
+| 規格・剤形 | 錠３０ｍｇ「トーワ」 | 2 |
+| 規格・剤形 | 錠６０ｍｇ「ＹＤ」（類） | 2 |
+| 規格・剤形 | 錠３０ｍｇ「トーワ」（類） | 2 |
+| 規格・剤形 | 錠６０ｍｇ「トーワ」（類） | 2 |
+| 規格・剤形 | 錠６０ｍｇ「ＹＤ」 | 1 |
+| 規格・剤形 | 錠３０ｍｇ | 1 |
+| 規格・剤形 | 錠３０ｍｇ「タカタ」 | 1 |
+| 規格・剤形 | ほか 45 種類 | 45 |
+| 単剤／配合剤 | 単剤 | 56 |
+| 単剤／配合剤 | 配合剤 | 5 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 61 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-fexofenadine-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -138,6 +180,8 @@ ChEMBL（EMBL-EBI）に登録されている Fexofenadine の作用機序（非�
 | 2026-12-01 | クイック概要「既存適応症」：アレルギー性鼻炎、アトピー性皮膚炎（抗アレルギー薬、H1 受容体拮抗薬）→アレルギー性鼻炎、蕁麻疹、皮膚疾患（湿疹・皮膚炎、皮膚そう痒症、アトピー性皮膚炎… | 訂正 | [添付文書（効能または効果）：アレグラ錠30mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00070823）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00070823)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | ページ説明（description）の既存適応症：アレルギー性鼻炎、アトピー性皮膚炎（抗アレルギー薬、H1 受容体拮抗薬）→アレルギー性鼻炎、蕁麻疹、皮膚疾患（湿疹・皮膚炎、皮膚そう痒症、アトピー性皮膚炎… | 訂正 | [添付文書（効能または効果）：アレグラ錠30mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00070823）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00070823)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | 「作用機序データはありません」の記述を ChEMBL データベースの抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 61 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 5 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

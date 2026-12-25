@@ -87,6 +87,24 @@ SIV はヒト免疫不全ウイルス (HIV) の動物モデルとして用いら
 | [15040537](https://pubmed.ncbi.nlm.nih.gov/15040537/) | 2004 | 記載なし | Antiviral Therapy | HIV-2、SIV、SHIV の各種抗 HIV-1 薬への感受性を評価 |
 | [12163615](https://pubmed.ncbi.nlm.nih.gov/12163615/) | 2002 | 記載なし | Journal of Virology | M184V 変異が弱毒化 SIV の復帰を遅らせる |
 
+<!-- review:begin jp-lt-20261225-lamivudine-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Lamivudine を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT00544128](https://clinicaltrials.gov/study/NCT00544128) | Comparison of Epzicom and Truvada for the Initial Once Daily HIV Treatment | Phase 4 | Completed | 109 | International Medical Center of Japan | 2007-10 – 2012-02 |
+| [NCT00337922](https://clinicaltrials.gov/study/NCT00337922) | Pharmacokinetic Study Of EPZICOM Tablet | Phase 4 | Completed | 8 | GSK Investigational Site | 2006-07 |
+| [NCT03446573](https://clinicaltrials.gov/study/NCT03446573) | Switch Study to Evaluate Dolutegravir Plus Lamivudine in Virologically Suppressed Human Immunodeficiency Virus Type 1 Positive Adults (TANGO) | Phase 3 | Completed | 743 | GSK Investigational Site | 2018-01-18 – 2022-05-03 |
+| [NCT05979311](https://clinicaltrials.gov/study/NCT05979311) | A Study to Evaluate the Efficacy, Safety, and Tolerability of Using an Oral Once-daily 2 Drug Regimen Compared to an Oral Once-daily 3 Drug Regimen fo… | Phase 3 | Active Not Recruiting | 463 | GSK Investigational Site | 2024-02-21 – 2027-03-26 |
+| [NCT07202546](https://clinicaltrials.gov/study/NCT07202546) | A Phase 2b Study Evaluating Oral VH4524184 Regimens in Treatment Naïve Persons With HIV-1 (INNOVATE Study) | Phase 2 | Recruiting | 186 | GSK Investigational Site | 2026-02-11 – 2032-07-09 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 5 件のうち 5 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-lamivudine-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -100,6 +118,23 @@ SIV はヒト免疫不全ウイルス (HIV) の動物モデルとして用いら
 <!-- licenses:end -->
 
 上記はいずれも配合錠の承認です。ラミブジン単剤の承認状況を示すものではありません。
+
+<!-- review:begin jp-lf-20261225-lamivudine-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Lamivudine のデータには医薬品コードが 3 件あり、うち有効が 3 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠「アメル」 | 1 |
+| 規格・剤形 | 錠（選） | 1 |
+| 規格・剤形 | 錠 | 1 |
+| 単剤／配合剤 | 配合剤 | 3 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 3 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-lamivudine-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -130,6 +165,8 @@ SIV は動物のウイルスであり、ヒトの疾患に対する再利用と�
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Epivir (lamivudine) prescribing information, ViiV Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=89226149-47fa-4f7d-bb1f-1aa7034486b8) |
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→HIV感染症における他の抗HIV薬との併用療法（エピビル）／B型肝炎ウイルスの増殖を伴い肝… | 訂正 | [添付文書（効能又は効果）：エピビル錠150 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00049786、2024年8月 改訂（第5版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00049786)；[添付文書（効能又は効果）：ゼフィックス錠100（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00046338、2026年2月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00046338)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 3 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 5 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

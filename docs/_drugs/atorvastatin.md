@@ -98,6 +98,31 @@ HIV 感染症では、抗レトロウイルス療法（特にプロテアーゼ�
 | [22770622](https://pubmed.ncbi.nlm.nih.gov/22770622/) | 2012 | Review | Expert Opinion on Pharmacotherapy | HIV に伴う脂質異常症に対するスタチンの安全性と有効性 |
 | [41774493](https://pubmed.ncbi.nlm.nih.gov/41774493/) | 2026 | 動物実験 | JCI Insight | HIV／抗レトロウイルス薬で誘発されるマウスの心臓線維化・機能障害を、アトルバスタチンが血小板 TGF-β1 シグナルの遮断により抑制 |
 
+<!-- review:begin jp-lt-20261225-atorvastatin-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Atorvastatin を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT00242944](https://clinicaltrials.gov/study/NCT00242944) | Japan Assessment of Pitavastatin and Atorvastatin in Acute Coronary Syndrome (JAPAN-ACS) | Phase 4 | Completed | 307 | Juntendo University School of Medicine • Yamaguchi University Graduate School of Medicine • Kyoto University Graduate School of Medicine | 2005-11 – 2008-03 |
+| [NCT01043380](https://clinicaltrials.gov/study/NCT01043380) | Plaque REgression With Cholesterol Absorption Inhibitor or Synthesis Inhibitor Evaluated by IntraVascular UltraSound | Phase 4 | Completed | 245 | Kumamoto University | 2010-01 – 2014-09 |
+| [NCT02984982](https://clinicaltrials.gov/study/NCT02984982) | Evaluation of Effect of Alirocumab on Coronary Atheroma Volume in Japanese Patients Hospitalized for Acute Coronary Syndrome With Hypercholesterolemia | Phase 4 | Completed | 206 | Investigational Site Number 392026 • Investigational Site Number 392022 • Investigational Site Number 392032 ほか 36 施設 | 2016-11-15 – 2018-07-27 |
+| [NCT00549926](https://clinicaltrials.gov/study/NCT00549926) | Yokohama Assessment of Fluvastatin, Pravastatin, Pitavastatin and Atorvastatin in Acute Coronary Syndrome (Yokohama-ACS) | Phase 4 | Completed | 200 | Yokohama City University Medical Center | 2007-10 – 2010-02 |
+| [NCT00861861](https://clinicaltrials.gov/study/NCT00861861) | Comparison of Pitavastatin With Atorvastatin in Increasing High Density Lipoprotein - Cholesterol (HDL-C) and Adiponectin in Patients With Dyslipidemi… | Phase 4 | Completed | 129 | Kumamoto University Graduate School of Medical Sciences Department of Cardiocascular Medicine | 2008-09 – 2013-10 |
+| [NCT00700037](https://clinicaltrials.gov/study/NCT00700037) | Change in Plaque Characteristics With Atorvastatin | Phase 4 | Completed | 70 | Wakayama Medical University | 2009-08 – 2012-02 |
+| [NCT00408382](https://clinicaltrials.gov/study/NCT00408382) | Lipitor Phase 4 Clinical Trial in Hypercholesteremia Patients With Yellow Coronary Plaque | Phase 4 | Completed | 50 | Osaka • Tokyo | – |
+| [NCT00920101](https://clinicaltrials.gov/study/NCT00920101) | Anti-inflammatory Effect of Atorvastatin in Atherosclerotic Plaques Assessed by FDG-PET Imaging | Phase 4 | Unknown | 30 | National Defense medical College | 2009-06 – 2013-12 |
+| [NCT00276133](https://clinicaltrials.gov/study/NCT00276133) | Effects of Atorvastatin Versus Probucol on Small Dense LDL | Phase 4 | Completed | 24 | Yokohama City University Center Hospital | 2004-01 – 2007-05 |
+| [NCT01953328](https://clinicaltrials.gov/study/NCT01953328) | Study of Low-Density Lipoprotein Cholesterol (LDL-C) Reduction Using Evolocumab (AMG 145) in Japanese Patients With Advanced Cardiovascular Risk | Phase 3 | Completed | 409 | Research Site | 2013-10 – 2014-06 |
+| [NCT00530946](https://clinicaltrials.gov/study/NCT00530946) | A Randomized Study To Evaluate Efficacy And Safety Of A Fixed Combination Therapy Of Amlodipine And Atorvastatin | Phase 3 | Completed | 165 | Pfizer Investigational Site | 2007-09 – 2008-04 |
+| [NCT02584504](https://clinicaltrials.gov/study/NCT02584504) | Efficacy and Safety of Alirocumab in Patients With Hypercholesterolemia Not Adequately Controlled With Non-statin Lipid Modifying Therapy or the Lowes… | Phase 3 | Completed | 163 | Investigational Site Number 392028 • Investigational Site Number 392007 • Investigational Site Number 392029 ほか 27 施設 | 2015-11-30 – 2018-01-09 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 18 件のうち 12 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-atorvastatin-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -115,6 +140,30 @@ HIV 感染症では、抗レトロウイルス療法（特にプロテアーゼ�
 <!-- licenses:end -->
 
 日本では複数のアトルバスタチン製剤が市販されており、経口の錠剤が中心です。
+
+<!-- review:begin jp-lf-20261225-atorvastatin-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Atorvastatin のデータには医薬品コードが 20 件あり、うち有効が 19 件、薬価基準から削除済みが 1 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠３番「ＤＳＥＰ」 | 1 |
+| 規格・剤形 | 錠１０ｍｇ「ＺＥ」 | 1 |
+| 規格・剤形 | 錠１番「日医工」 | 1 |
+| 規格・剤形 | 錠ＨＤ「ＪＧ」 | 1 |
+| 規格・剤形 | 錠１０ｍｇ「トーワ」 | 1 |
+| 規格・剤形 | 錠４番「ＤＳＥＰ」 | 1 |
+| 規格・剤形 | 錠２番 | 1 |
+| 規格・剤形 | 錠１番「サンド」 | 1 |
+| 規格・剤形 | ほか 11 種類 | 11 |
+| 単剤／配合剤 | 配合剤 | 13 |
+| 単剤／配合剤 | 単剤 | 6 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 19 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-atorvastatin-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -146,6 +195,8 @@ HIV 陽性者を対象に、完了した Phase 3 RCT と Phase 2 のプラセボ
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Lipitor (atorvastatin calcium) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a60cc18b-0631-4cf0-b021-9f52224ece65) |
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→高コレステロール血症／家族性高コレステロール血症… | 訂正 | [添付文書（効能又は効果）：アトルバスタチン錠5mg「トーワ」 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00070955、2025年8月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00070955)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 19 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 12 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -81,6 +81,21 @@ TxGNN モデルは**不眠症 (insomnia (disease))** に有効である可能性
 | [15341891](https://pubmed.ncbi.nlm.nih.gov/15341891/) | 2004 | 処方実態調査 | Sleep Med | 大規模マネージドケア集団における不眠症治療薬の処方パターンを解析 |
 | [37801512](https://pubmed.ncbi.nlm.nih.gov/37801512/) | 2023 | 基礎研究（マウス） | Aging | アルプラゾラムの反復投与がミトコンドリア機能障害を介して海馬依存性記憶を低下させることを示した |
 
+<!-- review:begin jp-lt-20261225-alprazolam-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Alprazolam を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT05077904](https://clinicaltrials.gov/study/NCT05077904) | A Study to Test the Efficacy and Safety of Staccato Alprazolam in Study Participants 12 Years of Age and Older With Stereotypical Prolonged Seizures | Phase 3 | Recruiting | 350 | Ep0162 20248 • Ep0162 20070 • Ep0162 20237 ほか 18 施設 | 2021-12-07 – 2027-03-29 |
+| [NCT05076617](https://clinicaltrials.gov/study/NCT05076617) | A Study to Test the Safety and Tolerability of Staccato Alprazolam in Study Participants 12 Years of Age and Older With Stereotypical Prolonged Seizur… | Phase 3 | Enrolling By Invitation | 300 | Ep0165 20248 • Ep0165 20070 • Ep0165 20249 ほか 15 施設 | 2022-02-03 – 2028-11-30 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 2 件のうち 2 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-alprazolam-1 -->
+
 ## 日本市販情報
 
 承認には有効なものと薬価基準から削除済みのものがあり（件数はクイック概要を参照）、いずれも単剤製剤です。主なものを示します。
@@ -104,6 +119,27 @@ TxGNN モデルは**不眠症 (insomnia (disease))** に有効である可能性
 上表はデータ上の 14 件のうち 5 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-alprazolam-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Alprazolam のデータには医薬品コードが 14 件あり、うち有効が 12 件、薬価基準から削除済みが 2 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠 | 6 |
+| 規格・剤形 | 錠０．８ｍｇ「トーワ」 | 1 |
+| 規格・剤形 | 錠０．４ｍｇ「アメル」 | 1 |
+| 規格・剤形 | 錠０．４ｍｇ「トーワ」 | 1 |
+| 規格・剤形 | 錠０．８ｍｇ「サワイ」 | 1 |
+| 規格・剤形 | 錠０．４ｍｇ「サワイ」 | 1 |
+| 規格・剤形 | 錠０．８ｍｇ「アメル」 | 1 |
+| 単剤／配合剤 | 単剤 | 12 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 12 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-alprazolam-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -139,6 +175,8 @@ TxGNN モデルは**不眠症 (insomnia (disease))** に有効である可能性
 | 2026-11-17 | 訂正：承認の件数・状態を医薬品マスターの最新収載状況に合わせました | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Alprazolam Xr (alprazolam) prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1338d1c9-7c75-42ed-95f3-9eb1b6fc51d3) |
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→心身症（胃・十二指腸潰瘍、過敏性腸症候群、自律神経失調症）における身体症候並びに不安・緊張… | 訂正 | [添付文書（効能又は効果）：コンスタン0.4mg錠 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00003152、2025年9月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00003152)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 12 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 2 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -71,6 +71,31 @@ TxGNN モデルは**悪性高血圧性腎疾患 (malignant hypertensive renal di
 |------|-----|------|------|---------|
 | [24368192](https://pubmed.ncbi.nlm.nih.gov/24368192/) | 2014 | 動物試験 | Pharmacological Research | ヒトレニン・アンジオテンシノーゲン遺伝子導入ラットで、アボセンタン（エンドセリン拮抗薬）が水分貯留を起こさない用量で高血圧性腎症に保護効果を示した（バルサルタンではなく間接的な根拠） |
 
+<!-- review:begin jp-lt-20261225-valsartan-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Valsartan を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT00149227](https://clinicaltrials.gov/study/NCT00149227) | Add-on Effects of Valsartan on Morbi- Mortality (KYOTO HEART Study) | Phase 4 | Completed | 3031 | Kyoto Prefectural University of Medicine | 2004-01 – 2009-01 |
+| [NCT00133328](https://clinicaltrials.gov/study/NCT00133328) | A Morbidity-Mortality and Remodeling Study With Valsartan | Phase 4 | Unknown | 3000 | The Jikei University School of Medicine | 2002-01 – 2005-11 |
+| [NCT00129233](https://clinicaltrials.gov/study/NCT00129233) | Comparison of Valsartan With Amlodipine in Hypertensive Patients With Glucose Intolerance | Phase 4 | Completed | 1150 | Department of Cardiology, Nagoya University Graduate School of Medicine | 2004-10 – 2013-04 |
+| [NCT00140790](https://clinicaltrials.gov/study/NCT00140790) | Valsartan in Cardiovascular Disease With Renal Dysfunction (The V-CARD) Study | Phase 4 | Terminated | 1000 | Department of Cardiovascular Medicine, Kumamoto University Hospital • Department of Cardiovascular Medicine, Graduate School of Medical Sciences, Kumamoto University | 2006-08 – 2015-03 |
+| [NCT01518855](https://clinicaltrials.gov/study/NCT01518855) | Controlled Release Nifedipine and Valsartan Combination Therapy in Patients With Essential Hypertension | Phase 4 | Completed | 514 | Hiroshima • Sapporo • Setagaya-ku ほか 1 施設 | 2004-03 – 2005-04 |
+| [NCT05164653](https://clinicaltrials.gov/study/NCT05164653) | Program of Angiotensin-Neprilysin Inhibition in Admitted Patients With Worsening Heart Failure (PREMIER) | Phase 4 | Active Not Recruiting | 400 | Saga University Hospital | 2021-12-27 – 2027-11 |
+| [NCT00190580](https://clinicaltrials.gov/study/NCT00190580) | Kanagawa Valsartan Trial (KVT): Effects of Valsartan on Renal and Cardiovascular Disease | Phase 4 | Completed | 312 | St. Marianna University School of Medicine | 2003-02 – 2008-04 |
+| [NCT00790946](https://clinicaltrials.gov/study/NCT00790946) | Kagoshima Collaborate Trial in Metabolic Syndrome (KACT Study) | Phase 4 | Unknown | 250 | Chuwa Tei,MD,FACC,FAHA | 2006-06 – 2009-12 |
+| [NCT00202618](https://clinicaltrials.gov/study/NCT00202618) | Rationale and Design for Shiga Microalbuminuria Reduction Trial | Phase 4 | Unknown | 160 | Shiga University of Medical Science | 2003-12 – 2006-06 |
+| [NCT00162955](https://clinicaltrials.gov/study/NCT00162955) | Prevention of CHOP-induced Chronic Cardiotoxicity | Phase 4 | Completed | 150 | Graduate School of Medicine, Osaka City University | 2004-05 – 2010-09 |
+| [NCT00460213](https://clinicaltrials.gov/study/NCT00460213) | Valsartan Optimal Therapy Against Elevated Home Blood Pressure Research（VOYAGER）Study | Phase 4 | Completed | 103 | Koshiro Fukiyama | 2006-07 – 2013-11 |
+| [NCT00407680](https://clinicaltrials.gov/study/NCT00407680) | Intensive Medical Treatment for Nephropathy Caused by Type 2 Diabetes With Hypertension | Phase 4 | Unknown | 80 | Kitasato University | 2006-10 – 2009-03 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 23 件のうち 12 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-valsartan-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -92,6 +117,29 @@ TxGNN モデルは**悪性高血圧性腎疾患 (malignant hypertensive renal di
 > **確認による訂正（2026-12-01）**：元の記載は「上記を含む 20 件の承認が現在有効です。」でした。訂正：承認の件数や状態を書き込んだ記載は、医薬品マスター（薬価基準収載品目）の毎週の更新で変わるため、件数・状態を書かない形に改めました（2026-12-01 確認）。最新の件数と状態はクイック概要と日本市販情報の表にあります。出典：[医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
 
 <!-- review:end jp-lic-20261201s-valsartan-1 -->
+
+<!-- review:begin jp-lf-20261225-valsartan-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Valsartan のデータには医薬品コードが 20 件あり、うち有効が 19 件、薬価基準から削除済みが 1 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠２０ｍｇ | 2 |
+| 規格・剤形 | 錠８０ｍｇ「ＪＧ」 | 1 |
+| 規格・剤形 | 錠８０ｍｇ「ＦＦＰ」 | 1 |
+| 規格・剤形 | 錠４０ｍｇ「サワイ」 | 1 |
+| 規格・剤形 | 錠４０ｍｇ「ＦＦＰ」 | 1 |
+| 規格・剤形 | 錠２０ｍｇ「サンド」 | 1 |
+| 規格・剤形 | 錠８０ｍｇ（選） | 1 |
+| 規格・剤形 | 錠１６０ｍｇ | 1 |
+| 規格・剤形 | ほか 10 種類 | 10 |
+| 単剤／配合剤 | 単剤 | 19 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 19 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-valsartan-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -133,6 +181,8 @@ TxGNN モデルは**悪性高血圧性腎疾患 (malignant hypertensive renal di
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Diovan (valsartan) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5ddba454-f3e6-43c2-a7a6-58365d297213) |
 | 2026-12-01 | 「上記を含む 20 件の承認が現在有効です。」→（削除） | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | 「なお日本では販売されており、有効な承認が 20 件あります。」→なお、日本での件数と状態はクイック概要と日本市販情報の表にあります。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 19 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 12 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

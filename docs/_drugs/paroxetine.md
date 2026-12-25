@@ -96,6 +96,28 @@ TxGNN モデルは最上位の予測として **Ohdo 症候群および類縁疾
 | [11110016](https://pubmed.ncbi.nlm.nih.gov/11110016/) | 2000 | レビュー | Int Clin Psychopharmacol | 広場恐怖症 | SSRI（パロキセチンを含む）はパニック障害・広場恐怖症でプラセボより優れる |
 | [9595892](https://pubmed.ncbi.nlm.nih.gov/9595892/) | 1998 | 症例報告 | J Psychiatry Neurosci | 失調型パーソナリティ障害 | 強迫性障害・神経性やせ症を合併する患者での使用例 |
 
+<!-- review:begin jp-lt-20261225-paroxetine-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Paroxetine を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT00677352](https://clinicaltrials.gov/study/NCT00677352) | A Study Of Sertraline Compared With Paroxetine In The Treatment Of Panic Disorder | Phase 4 | Completed | 321 | Pfizer Investigational Site | 2008-05 – 2010-02 |
+| [NCT00519012](https://clinicaltrials.gov/study/NCT00519012) | Benefits of Switching Antidepressants Following Early Nonresponse | Phase 4 | Unknown | 200 | Oizumi Hospital | 2007-08 – 2010-12 |
+| [NCT00812812](https://clinicaltrials.gov/study/NCT00812812) | Paxil Japanese Post Marketing Paediatric Study in Depression (Double-blind, Placebo Controlled Study) | Phase 4 | Terminated | 56 | GSK Investigational Site | 2009-03 – 2011-02 |
+| [NCT00866294](https://clinicaltrials.gov/study/NCT00866294) | Controlled-release Paroxetine in Major Depressive Disorder (Double-blind, Placebo-controlled Study) | Phase 3 | Completed | 416 | GSK Investigational Site | 2009-04 – 2010-02 |
+| [NCT00318669](https://clinicaltrials.gov/study/NCT00318669) | Social Anxiety Disorder Study Of Paroxetine | Phase 3 | Completed | 390 | GSK Investigational Site | 2005-12 – 2006-11 |
+| [NCT00264654](https://clinicaltrials.gov/study/NCT00264654) | Long-term Study Of Paroxetine in Women and Men | Phase 3 | Completed | 50 | GSK Investigational Site | 2005-10 – 2005-11 |
+| [NCT00557622](https://clinicaltrials.gov/study/NCT00557622) | Clinical Evaluation of BRL29060A (Paroxetine Hydrochloride Hydrate) in Posttraumatic Stress Disorder (PTSD) | Phase 2 | Terminated | 5 | GSK Investigational Site | 2008-01-25 – 2008-12-11 |
+| [NCT01000857](https://clinicaltrials.gov/study/NCT01000857) | Repeat Dose Study of Controlled-Release Paroxetine Tablets and Immediate-Release Paroxetine Tablets in Healthy Japanese Male Subjects | Phase 1 | Completed | 26 | GSK Investigational Site | 2009-11-05 – 2010-02-25 |
+| [NCT00938184](https://clinicaltrials.gov/study/NCT00938184) | Single Dose Study of Controlled-Release Paroxetine Tablets in Healthy Japanese Male Subjects | Phase 1 | Completed | 18 | GSK Investigational Site | 2009-07-14 – 2009-09-02 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 9 件のうち 9 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-paroxetine-1 -->
+
 ## 日本市販情報
 
 承認の例を示します。
@@ -119,6 +141,29 @@ TxGNN モデルは最上位の予測として **Ohdo 症候群および類縁疾
 データには承認の一部のみが含まれています。上表はそのうち 5 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-paroxetine-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Paroxetine のデータには医薬品コードが 22 件あり、うち有効が 20 件、薬価基準から削除済みが 2 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠 | 3 |
+| 規格・剤形 | 錠２０ｍｇ「明治」 | 1 |
+| 規格・剤形 | 錠１０ｍｇ「トーワ」 | 1 |
+| 規格・剤形 | 錠２０ｍｇ「タカタ」 | 1 |
+| 規格・剤形 | 錠２０ｍｇ「トーワ」 | 1 |
+| 規格・剤形 | 錠５ｍｇ「日新」 | 1 |
+| 規格・剤形 | 錠２０ｍｇ「ニプロ」 | 1 |
+| 規格・剤形 | 錠２０ｍｇ「オーハラ」 | 1 |
+| 規格・剤形 | ほか 10 種類 | 10 |
+| 単剤／配合剤 | 単剤 | 20 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 20 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-paroxetine-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -159,6 +204,8 @@ TxGNN モデルは最上位の予測として **Ohdo 症候群および類縁疾
 | 2026-11-06 | 削除：「取り消し理由と」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Paxil Cr (paroxetine hydrochloride) prescribing information, Apotex Corp](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=483bd97f-c4d0-4e23-aaa8-6334f4471e0c) |
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→うつ病・うつ状態／パニック障害／強迫性障害／社会不安障害／外傷後ストレス障害（製剤により異… | 訂正 | [添付文書（効能又は効果）：パキシルCR錠6.25mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00067871、2025年12月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00067871)；[添付文書（効能又は効果）：パロキセチン錠5mg「明治」 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00060582、2025年7月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00060582)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 20 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 9 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

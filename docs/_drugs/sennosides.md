@@ -92,6 +92,29 @@ TxGNN モデルは**頭皮の単純性乏毛症 (hypotrichosis simplex of the sc
 
 <!-- review:end jp-lic-20261117-sennosides-1 -->
 
+<!-- review:begin jp-lf-20261225-sennosides-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Sennosides のデータには医薬品コードが 15 件あり、うち有効が 14 件、薬価基準から削除済みが 1 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠１２ｍｇ「ＮＩＧ」 | 1 |
+| 規格・剤形 | 錠１２ｍｇ「ＹＤ」 | 1 |
+| 規格・剤形 | 錠１２ｍｇ「セイコー」 | 1 |
+| 規格・剤形 | 錠１２ｍｇ「ＶＴＲＳ」 | 1 |
+| 規格・剤形 | 錠１２ｍｇ「トーワ」 | 1 |
+| 規格・剤形 | 錠 | 1 |
+| 規格・剤形 | 錠１２ｍｇ（選） | 1 |
+| 規格・剤形 | 錠１２ｍｇ | 1 |
+| 規格・剤形 | ほか 6 種類 | 6 |
+| 単剤／配合剤 | 単剤 | 14 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 14 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-sennosides-1 -->
+
 ## 安全性に関する考慮事項
 
 安全性情報については添付文書を参照してください。
@@ -128,6 +151,7 @@ TxGNN モデルは**頭皮の単純性乏毛症 (hypotrichosis simplex of the sc
 | 2026-12-01 | 「エビデンスは L5（モデル予測のみ）です。日本では有効な承認も残っていません。」→エビデンスは L5（モデル予測のみ）です。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | クイック概要「既存適応症」：下剤→便秘症 | 訂正 | [添付文書（効能または効果）：プルゼニド錠12mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057083）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057083)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | ページ説明（description）の既存適応症：下剤→便秘症 | 訂正 | [添付文書（効能または効果）：プルゼニド錠12mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057083）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057083)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 14 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
 
 <!-- review:end log -->
 

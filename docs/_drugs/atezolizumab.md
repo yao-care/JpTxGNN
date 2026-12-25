@@ -80,6 +80,31 @@ TxGNN モデルは**子宮靭帯腺癌 (uterine ligament adenocarcinoma)** に�
 
 現在、関連する文献はありません。
 
+<!-- review:begin jp-lt-20261225-atezolizumab-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Atezolizumab を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT03498716](https://clinicaltrials.gov/study/NCT03498716) | A Study Comparing Atezolizumab (Anti PD-L1 Antibody) In Combination With Adjuvant Anthracycline/Taxane-Based Chemotherapy Versus Chemotherapy Alone In… | Phase 3 | Terminated | 2199 | Aichi Cancer Center Hospital • Chiba Cancer Center • Shikoku Cancer Center ほか 19 施設 | 2018-08-02 – 2023-08-14 |
+| [NCT03038100](https://clinicaltrials.gov/study/NCT03038100) | A Study of Atezolizumab Versus Placebo in Combination With Paclitaxel, Carboplatin, and Bevacizumab in Participants With Newly-Diagnosed Stage III or… | Phase 3 | Completed | 1301 | Nagoya University Hospital • National Hospital Organization Shikoku Cancer Center • Ehime University Hospital ほか 19 施設 | 2017-03-08 – 2022-08-12 |
+| [NCT02486718](https://clinicaltrials.gov/study/NCT02486718) | Study to Assess Safety and Efficacy of Atezolizumab (MPDL3280A) Compared to Best Supportive Care Following Chemotherapy in Patients With Lung Cancer [… | Phase 3 | Completed | 1280 | Sendai Kousei Hospital • Aichi Cancer Center Hospital • Hyogo Cancer Center ほか 21 施設 | 2015-10-31 – 2026-08-26 |
+| [NCT02008227](https://clinicaltrials.gov/study/NCT02008227) | A Study of Atezolizumab Compared With Docetaxel in Participants With Locally Advanced or Metastatic Non-Small Cell Lung Cancer Who Have Failed Platinu… | Phase 3 | Completed | 1225 | Aichi Cancer Center Hospital; Respiratory Medicine • National Cancer Center Hospital East; Thoracic Oncology • National Hospital Organization Shikoku Cancer Center; Internal Medicine ほか 13 施設 | 2014-03-11 – 2019-01-09 |
+| [NCT06921785](https://clinicaltrials.gov/study/NCT06921785) | Phase III Study of Rilvegostomig in Combination With Bevacizumab With or Without Tremelimumab as First-line Treatment of Hepatocellular Carcinoma | Phase 3 | Recruiting | 1220 | Research Site | 2025-05-06 – 2030-09-30 |
+| [NCT02807636](https://clinicaltrials.gov/study/NCT02807636) | Study of Atezolizumab as Monotherapy and in Combination With Platinum-Based Chemotherapy in Participants With Untreated Locally Advanced or Metastatic… | Phase 3 | Completed | 1213 | Nagoya University Hospital • Hirosaki University Hospital • National Hospital Organization Shikoku Cancer Center ほか 11 施設 | 2016-06-30 – 2024-02-12 |
+| [NCT02366143](https://clinicaltrials.gov/study/NCT02366143) | A Study of Atezolizumab in Combination With Carboplatin Plus (+) Paclitaxel With or Without Bevacizumab Compared With Carboplatin+Paclitaxel+Bevacizum… | Phase 3 | Completed | 1202 | National Hospital Organization Shikoku Cancer Center • National Hospital Organization Kyushu Medical Center • NHO Kyushu Cancer Center ほか 12 施設 | 2015-03-31 – 2020-12-07 |
+| [NCT02367794](https://clinicaltrials.gov/study/NCT02367794) | A Study of Atezolizumab in Combination With Carboplatin + Paclitaxel or Carboplatin + Nab-Paclitaxel Compared With Carboplatin + Nab-Paclitaxel in Par… | Phase 3 | Completed | 1021 | Aichi Cancer Center Hospital; Respiratory Medicine • Nagoya University Hospital; Respiratory Medicine • National Cancer Center Hospital East; Thoracic Oncology ほか 21 施設 | 2015-06-11 – 2021-02-17 |
+| [NCT03178552](https://clinicaltrials.gov/study/NCT03178552) | A Study to Evaluate the Efficacy and Safety of Multiple Targeted Therapies as Treatments for Participants With Non-Small Cell Lung Cancer (NSCLC) | Phase 2/3 | Active Not Recruiting | 1000 | Tokyo Metropolitan Cancer and Infectious diseases Center Komagome Hospital • National Hospital Organization Kyushu Medical Center • National Hospital Organization Kyushu Cancer Center ほか 19 施設 | 2017-09-22 – 2027-06-30 |
+| [NCT03768063](https://clinicaltrials.gov/study/NCT03768063) | A Study in Patients Previously Enrolled in a Genentech and/or F. Hoffmann-La Roche Ltd Sponsored Atezolizumab Study | Phase 3 | Active Not Recruiting | 1000 | Nagoya University Hospital • National Hospital Organization Shikoku Cancer Center • National Hospital Organization Kyushu Medical Center ほか 8 施設 | 2019-02-28 – 2028-07-05 |
+| [NCT02302807](https://clinicaltrials.gov/study/NCT02302807) | A Study of Atezolizumab Compared With Chemotherapy in Participants With Locally Advanced or Metastatic Urothelial Bladder Cancer [IMvigor211] | Phase 3 | Completed | 931 | Nagoya University Hospital; Urology • Hirosaki University School of Medicine & Hospital; Urology • Chiba Cancer Center; Urology ほか 22 施設 | 2015-01-13 – 2018-11-08 |
+| [NCT02420821](https://clinicaltrials.gov/study/NCT02420821) | A Study of Atezolizumab in Combination With Bevacizumab Versus Sunitinib in Participants With Untreated Advanced Renal Cell Carcinoma (RCC) | Phase 3 | Completed | 915 | Nagoya University Hospital; Urology • Chiba Cancer Center • Kyushu University Hospital ほか 20 施設 | 2015-05-20 – 2021-12-13 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 72 件のうち 12 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-atezolizumab-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -112,6 +137,22 @@ TxGNN モデルは**子宮靭帯腺癌 (uterine ligament adenocarcinoma)** に�
 | 細胞毒性分類 | 免疫療法（免疫チェックポイント阻害薬、抗 PD-L1 抗体） |
 
 骨髄抑制リスク、催吐性、モニタリング項目、取り扱い防護については、添付文書の警告および注意事項を参照してください。
+
+<!-- review:begin jp-lf-20261225-atezolizumab-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Atezolizumab のデータには医薬品コードが 2 件あり、うち有効が 2 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 注１２００ｍｇ １，２００ｍｇ２０ｍＬ | 1 |
+| 規格・剤形 | 注８４０ｍｇ １４ｍＬ | 1 |
+| 単剤／配合剤 | 単剤 | 2 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 2 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-atezolizumab-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -148,6 +189,8 @@ TxGNN モデルは**子宮靭帯腺癌 (uterine ligament adenocarcinoma)** に�
 | 2026-12-01 | クイック概要「既存適応症」：ナレッジグラフ上で記録されている関係：移行上皮癌（承認適応症→切除不能な進行・再発の非小細胞肺癌、PD-L1陽性の非小細胞肺癌における術後補助療法、進展… | 訂正 | [添付文書（効能又は効果）：テセントリク点滴静注840mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068280、2026年9月 改訂（第15版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068280)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | ページ説明（description）の既存適応症：ナレッジグラフ上で記録されている関係：移行上皮癌（承認適応症→非小細胞肺癌、小細胞肺癌、肝細胞癌、乳癌などの悪性腫瘍 | 訂正 | [添付文書（効能又は効果）：テセントリク点滴静注840mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068280、2026年9月 改訂（第15版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068280)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | 正文：「承認適応症の文言は、今回の情報では確認できていません。」→「承認適応症（添付文書の効能又は効果）はクイック概要に記載して」 | 訂正 | [添付文書（効能又は効果）：テセントリク点滴静注840mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068280、2026年9月 改訂（第15版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068280)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 2 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 12 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

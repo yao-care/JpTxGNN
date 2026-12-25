@@ -89,6 +89,25 @@ TxGNN モデルは**三叉神経腫瘍 (Trigeminal Nerve Neoplasm)** に有効�
 | [17997704](https://pubmed.ncbi.nlm.nih.gov/17997704/) | 2007 | Review | Expert Rev Neurother | 三叉神経痛の内科的・外科的治療の総説。腫瘍に対するラモトリギンの検証ではない |
 | [30650431](https://pubmed.ncbi.nlm.nih.gov/30650431/) | 2018 | Case report | Stereotact Funct Neurosurg | 海綿状血管奇形による三叉神経痛へのガンマナイフ治療の症例報告。ラモトリギンの検証ではない |
 
+<!-- review:begin jp-lt-20261225-lamotrigine-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Lamotrigine を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT02100644](https://clinicaltrials.gov/study/NCT02100644) | Valproate Dose Reduction and Its Clinical Evaluation by Introducing Lamotrigine in Japanese Women With Epilepsy - Single Arm, Multicenter, and Open-la… | Phase 4 | Completed | 33 | GSK Investigational Site | 2014-04-12 – 2015-05-11 |
+| [NCT06929273](https://clinicaltrials.gov/study/NCT06929273) | A Study to Assess the Long-term Safety of KarXT for the Treatment of Manic Episodes in Bipolar-I Disorder (BALSAM-3) | Phase 3 | Recruiting | 450 | Local Institution - 0008 • Okehazama Hospital • National Kohnodai Medical Center. ほか 21 施設 | 2025-07-18 – 2028-06-13 |
+| [NCT00550407](https://clinicaltrials.gov/study/NCT00550407) | An Evaluation Of BW430C (Lamotrigine) Versus Placebo In The Prevention Of Mood Episodes In Bipolar I Disorder Patients | Phase 3 | Completed | 215 | GSK Investigational Site | 2007-11 – 2009-10 |
+| [NCT00566020](https://clinicaltrials.gov/study/NCT00566020) | A Clinical Evaluation Of BW430C (Lamotrigine) In Bipolar I Disorder- Long-term Extension Of Study SCA104779 (NCT00550407) - | Phase 3 | Completed | 92 | GSK Investigational Site | 2008-05 – 2010-10 |
+| [NCT01431963](https://clinicaltrials.gov/study/NCT01431963) | Clinical Study of Lamotrigine to Treat Newly Diagnosed Epilepsy | Phase 3 | Completed | 70 | GSK Investigational Site | 2011-09 – 2014-10 |
+| [NCT01431976](https://clinicaltrials.gov/study/NCT01431976) | Clinical Study of Lamotrigine to Treat Newly Diagnosed Typical Absence Seizure in Children and Adolescents | Phase 3 | Completed | 20 | GSK Investigational Site | 2011-09 – 2015-11 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 6 件のうち 6 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-lamotrigine-1 -->
+
 ## 日本市販情報
 
 件数と状態はクイック概要と下表のとおりです。主な承認は次のとおりです。
@@ -112,6 +131,29 @@ TxGNN モデルは**三叉神経腫瘍 (Trigeminal Nerve Neoplasm)** に有効�
 データには承認の一部のみが含まれています。上表はそのうち 5 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-lamotrigine-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Lamotrigine のデータには医薬品コードが 21 件あり、うち有効が 20 件、薬価基準から削除済みが 1 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠 | 3 |
+| 規格・剤形 | 錠２５ｍｇ「アメル」 | 1 |
+| 規格・剤形 | 錠小児用２ｍｇ「トーワ」 | 1 |
+| 規格・剤形 | 錠小児用５ｍｇ「日医工」 | 1 |
+| 規格・剤形 | 錠小児用２ｍｇ「サワイ」 | 1 |
+| 規格・剤形 | 錠１００ｍｇ「トーワ」 | 1 |
+| 規格・剤形 | 錠１００ｍｇ | 1 |
+| 規格・剤形 | 錠２５ｍｇ「サワイ」 | 1 |
+| 規格・剤形 | ほか 10 種類 | 10 |
+| 単剤／配合剤 | 単剤 | 20 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 20 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-lamotrigine-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -165,6 +207,8 @@ TxGNN モデルは**三叉神経腫瘍 (Trigeminal Nerve Neoplasm)** に有効�
 | 2026-12-01 | 「- 現在日本で販売中の製剤の確認（有効な承認は 20 件）」→- 日本での製剤と収載状況の確認（件数と状態はクイック概要と日本市販情報の表を参照） | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | クイック概要「既存適応症」：双極性障害における気分エピソードの再発・再燃抑制、Lennox-Gastaut …→てんかん（部分発作、強直間代発作、定型欠神発作の単剤療法、Lennox-Gast… | 訂正 | [添付文書（効能または効果）：ラモトリギン錠25mg「JG」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00069279）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00069279)；[添付文書（効能または効果）：ラミクタール錠小児用2mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00056026）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00056026)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | ページ説明（description）の既存適応症：双極性障害における気分エピソードの再発・再燃抑制、Lennox-Gastaut …→てんかん（部分発作、強直間代発作、定型欠神発作、Lennox-Gastaut症候… | 訂正 | [添付文書（効能または効果）：ラモトリギン錠25mg「JG」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00069279）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00069279)；[添付文書（効能または効果）：ラミクタール錠小児用2mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00056026）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00056026)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 20 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 6 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

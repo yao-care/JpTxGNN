@@ -79,6 +79,23 @@ HCV は NS5B RNA 依存性 RNA ポリメラーゼで複製する RNA ウイル�
 | [32173307](https://pubmed.ncbi.nlm.nih.gov/32173307/) | 2020 | Review | Clin Res Hepatol Gastroenterol | 小児のB型・C型ウイルス性肝炎の現在と今後の管理 |
 | [35327336](https://pubmed.ncbi.nlm.nih.gov/35327336/) | 2022 | Review | Biomedicines | 慢性ウイルス性肝炎の治療を概説 |
 
+<!-- review:begin jp-lt-20261225-entecavir-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Entecavir を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT01037062](https://clinicaltrials.gov/study/NCT01037062) | An Open-Label Rollover Study of Entecavir (BMS-200475) in Adults With Chronic Hepatitis B Infection | Phase 2 | Completed | 282 | Local Institution | 2003-12 – 2006-12 |
+| [NCT01037166](https://clinicaltrials.gov/study/NCT01037166) | Study in Japan of the Safety And Antiviral Activity in Adults With Chronic Hepatitis B Current Lamivudine Therapy | Phase 2 | Completed | 84 | Local Institution | 2002-12 – 2005-02 |
+| [NCT04535544](https://clinicaltrials.gov/study/NCT04535544) | A Study of JNJ-73763989 + Nucleos(t)Ide Analog in Participants Co-Infected With Hepatitis B and Hepatitis D Virus | Phase 2 | Completed | 52 | Tokyo Medical and Dental University Hospital • Hiroshima Red Cross Hospital & Atomic-bomb Survivors Hospital • National Hospital Organization Shikoku Cancer Center ほか 10 施設 | 2020-09-17 – 2025-03-05 |
+| [NCT04667104](https://clinicaltrials.gov/study/NCT04667104) | A Study of JNJ-73763989, JNJ-56136379, Nucleos(t)Ide Analogs, and Pegylated Interferon Alpha-2a in Virologically Suppressed Participants With Chronic… | Phase 2 | Completed | 48 | Tokyo Medical and Dental University Hospital • Osaka University Hospital | 2021-02-01 – 2023-04-17 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 4 件のうち 4 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-entecavir-1 -->
+
 ## 日本市販情報
 
 承認には現在有効なものと薬価基準から削除済みのものがあります（件数はクイック概要を参照）。
@@ -102,6 +119,29 @@ HCV は NS5B RNA 依存性 RNA ポリメラーゼで複製する RNA ウイル�
 上表はデータ上の 14 件のうち 5 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-entecavir-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Entecavir のデータには医薬品コードが 14 件あり、うち有効が 11 件、薬価基準から削除済みが 3 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠０．５ｍｇ「ＹＤ」 | 1 |
+| 規格・剤形 | 錠０．５ｍｇ「ＮＩＧ」 | 1 |
+| 規格・剤形 | 錠０．５ｍｇ「ＪＧ」 | 1 |
+| 規格・剤形 | 錠０．５ｍｇ「ＣＭＸ」 | 1 |
+| 規格・剤形 | 錠０．５ｍｇ「ＥＥ」 | 1 |
+| 規格・剤形 | 錠０．５ｍｇ | 1 |
+| 規格・剤形 | 錠０．５ｍｇ「サンド」 | 1 |
+| 規格・剤形 | 錠 | 1 |
+| 規格・剤形 | ほか 3 種類 | 3 |
+| 単剤／配合剤 | 単剤 | 11 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 11 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-entecavir-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -139,6 +179,8 @@ HCV は NS5B RNA 依存性 RNA ポリメラーゼで複製する RNA ウイル�
 |------|------|------|------|
 | 2026-11-17 | 訂正：承認の件数・状態を医薬品マスターの最新収載状況に合わせました | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Baraclude (entecavir) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=046e61c9-9298-4b2e-b76e-b26b81fecd20) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 11 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 4 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

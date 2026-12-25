@@ -97,6 +97,29 @@ TxGNN モデルは**頭皮の単純性乏毛症 (hypotrichosis simplex of the sc
 
 <!-- licenses:end -->
 
+<!-- review:begin jp-lf-20261225-diclofenac-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Diclofenac のデータには医薬品コードが 55 件あり、うち有効が 51 件、薬価基準から削除済みが 4 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | ゲル１％（類） | 2 |
+| 規格・剤形 | テープ１５ｍｇ ７ｃｍ×１０ｃｍ（類） | 2 |
+| 規格・剤形 | クリーム | 1 |
+| 規格・剤形 | ゲル１％ | 1 |
+| 規格・剤形 | パップ７０ｍｇ ７ｃｍ×１０ｃｍ | 1 |
+| 規格・剤形 | 坐剤５０ｍｇ「ＪＧ」 | 1 |
+| 規格・剤形 | 坐剤 | 1 |
+| 規格・剤形 | 坐剤５０ｍｇ「日新」 | 1 |
+| 規格・剤形 | ほか 37 種類 | 37 |
+| 単剤／配合剤 | 単剤 | 51 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 51 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-diclofenac-1 -->
+
 ## 安全性に関する考慮事項
 
 - **知識グラフ上の禁忌関連疾患**（添付文書の記載ではなく、TxGNN の知識グラフに基づく）：
@@ -154,6 +177,7 @@ TxGNN モデルは**頭皮の単純性乏毛症 (hypotrichosis simplex of the sc
 | 2026-12-01 | 「- 日本で販売されており、有効な承認が 20 件あります。」→- 日本での件数と状態はクイック概要と日本市販情報の表にあります。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | クイック概要「既存適応症」：鎮痛薬、抗炎症薬、解熱薬、シクロオキシゲナーゼ阻害薬→内服・坐剤：関節リウマチ、変形性関節症、腰痛症などの鎮痛・消炎、手術後の鎮痛・消… | 訂正 | [添付文書（効能または効果）：ボルタレン錠25mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055113）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055113)；[添付文書（効能または効果）：ボルタレンサポ12.5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00003840）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00003840)；[添付文書（効能または効果）：ボルタレンゲル1％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055125）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055125)；[添付文書（効能または効果）：ジクロード点眼液0.1％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00052683）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052683)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | ページ説明（description）の既存適応症：鎮痛薬、抗炎症薬、解熱薬、シクロオキシゲナーゼ阻害薬→関節リウマチ、変形性関節症、腰痛症、手術後などの鎮痛・消炎、急性上気道炎の解熱・… | 訂正 | [添付文書（効能または効果）：ボルタレン錠25mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055113）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055113)；[添付文書（効能または効果）：ボルタレンサポ12.5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00003840）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00003840)；[添付文書（効能または効果）：ボルタレンゲル1％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055125）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055125)；[添付文書（効能または効果）：ジクロード点眼液0.1％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00052683）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052683)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 51 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
 
 <!-- review:end log -->
 

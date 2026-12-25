@@ -89,6 +89,21 @@ HIV 感染症そのものを対象に有効性を評価した研究は確認で�
 | [19215577](https://pubmed.ncbi.nlm.nih.gov/19215577/) | 2009 | Cohort | J Viral Hepat | HIV/HCV 重複感染患者で、フルバスタチンが HCV 複製に与える影響を探る予備的研究 |
 | [19188342](https://pubmed.ncbi.nlm.nih.gov/19188342/) | 2009 | Animal | Nephrol Dial Transplant | HIV 関連腎症のマウスモデルで、フルバスタチンが足細胞障害を抑制 |
 
+<!-- review:begin jp-lt-20261225-fluvastatin-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Fluvastatin を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT00549926](https://clinicaltrials.gov/study/NCT00549926) | Yokohama Assessment of Fluvastatin, Pravastatin, Pitavastatin and Atorvastatin in Acute Coronary Syndrome (Yokohama-ACS) | Phase 4 | Completed | 200 | Yokohama City University Medical Center | 2007-10 – 2010-02 |
+| [NCT00407680](https://clinicaltrials.gov/study/NCT00407680) | Intensive Medical Treatment for Nephropathy Caused by Type 2 Diabetes With Hypertension | Phase 4 | Unknown | 80 | Kitasato University | 2006-10 – 2009-03 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 2 件のうち 2 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-fluvastatin-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -112,6 +127,29 @@ HIV 感染症そのものを対象に有効性を評価した研究は確認で�
 > **確認による訂正（2026-11-17）**：元の記載は「18 件すべてが有効で、すべて経口の錠剤です。」でした。訂正：医薬品マスター（薬価基準収載品目）の 2026-11-12 全件ファイルでは、次の承認が経過措置期間満了などにより薬価基準から削除されています（622015301（廃止年月日 2026-03-31）、622015201（廃止年月日 2026-03-31）、622015101（廃止年月日 2026-03-31）、622892700（廃止年月日 2026-03-31）、622892600（廃止年月日 2026-03-31）、622892800（廃止年月日 2026-03-31））。薬価基準からの削除は承認の取消しを意味するものではなく、承認状況はこのデータでは確認できません。出典：[医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx)。
 
 <!-- review:end jp-lic-20261117-fluvastatin-1 -->
+
+<!-- review:begin jp-lf-20261225-fluvastatin-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Fluvastatin のデータには医薬品コードが 18 件あり、うち有効が 12 件、薬価基準から削除済みが 6 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠３０ｍｇ「サワイ」 | 1 |
+| 規格・剤形 | 錠１０ｍｇ | 1 |
+| 規格・剤形 | 錠３０ｍｇ | 1 |
+| 規格・剤形 | 錠１０ｍｇ「サワイ」 | 1 |
+| 規格・剤形 | 錠１０ｍｇ（選） | 1 |
+| 規格・剤形 | 錠３０ｍｇ（選） | 1 |
+| 規格・剤形 | 錠２０ｍｇ | 1 |
+| 規格・剤形 | 錠３０ｍｇ「ＮＩＧ」 | 1 |
+| 規格・剤形 | ほか 4 種類 | 4 |
+| 単剤／配合剤 | 単剤 | 12 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 12 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-fluvastatin-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -143,6 +181,8 @@ HIV 感染症そのものを直接の対象とした臨床試験や文献が確�
 | 2026-11-17 | 訂正：承認の件数・状態を医薬品マスターの最新収載状況に合わせました | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Fluvastatin Sodium Er (fluvastatin sodium) prescribing information, Sandoz Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5ab4296c-87c2-4c64-b218-d620eef51310) |
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→高コレステロール血症／家族性高コレステロール血症… | 訂正 | [添付文書（効能又は効果）：ローコール錠10mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00049373、2024年7月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00049373)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 12 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 2 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

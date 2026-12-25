@@ -109,6 +109,22 @@ TxGNN モデルは **三叉神経腫瘍 (trigeminal nerve neoplasm)** に有効�
 
 <!-- licenses:end -->
 
+<!-- review:begin jp-lf-20261225-primidone-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Primidone のデータには医薬品コードが 2 件あり、うち有効が 2 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 細粒９９．５％「日医工」 | 1 |
+| 規格・剤形 | 錠２５０ｍｇ「日医工」 | 1 |
+| 単剤／配合剤 | 単剤 | 2 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 2 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-primidone-1 -->
+
 ## 安全性に関する考慮事項
 
 - **知識グラフ上の禁忌関連疾患**（添付文書の記載ではなく、TxGNN の知識グラフに基づく）：
@@ -159,6 +175,7 @@ TxGNN モデルは **三叉神経腫瘍 (trigeminal nerve neoplasm)** に有効�
 | 2026-12-01 | 「点頭てんかんを適応として承認」→てんかんのけいれん発作・精神運動発作・小型（運動）発作（点頭てんかんを含む） | 訂正 | [添付文書（効能または効果）：プリミドン錠250mg「日医工」、プリミドン細粒99.5％「日医工」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00059325）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059325)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | クイック概要「既存適応症」：点頭てんかん→添付文書の効能・効果 | 訂正 | [添付文書（効能または効果）：プリミドン錠250mg「日医工」、プリミドン細粒99.5％「日医工」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00059325）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059325)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | ページ説明（description）の既存適応症：点頭てんかん→添付文書の効能・効果 | 訂正 | [添付文書（効能または効果）：プリミドン錠250mg「日医工」、プリミドン細粒99.5％「日医工」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00059325）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059325)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 2 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
 
 <!-- review:end log -->
 

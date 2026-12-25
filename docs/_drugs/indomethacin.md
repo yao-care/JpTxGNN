@@ -99,6 +99,29 @@ TxGNN モデルは、先天性の肢形成異常である**短指症候群 (Brac
 
 <!-- licenses:end -->
 
+<!-- review:begin jp-lf-20261225-indomethacin-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Indomethacin のデータには医薬品コードが 48 件あり、うち有効が 46 件、薬価基準から削除済みが 2 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | パップ７０ｍｇ １０ｃｍ×１４ｃｍ | 7 |
+| 規格・剤形 | パップ７０ｍｇ １０ｃｍ×１４ｃｍ（類） | 7 |
+| 規格・剤形 | クリーム１％ | 2 |
+| 規格・剤形 | クリーム１％（類） | 2 |
+| 規格・剤形 | 坐剤５０「ＮＰ」 ５０ｍｇ | 1 |
+| 規格・剤形 | パップ７０ｍｇ「ＹＤ」 １０ｃｍ×１４ｃｍ | 1 |
+| 規格・剤形 | 坐剤２５ｍｇ「ＪＧ」 | 1 |
+| 規格・剤形 | 坐剤 ５０ｍｇ | 1 |
+| 規格・剤形 | ほか 18 種類 | 18 |
+| 単剤／配合剤 | 単剤 | 46 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 46 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-indomethacin-1 -->
+
 ## 安全性に関する考慮事項
 
 - **薬物相互作用**：100 件の相互作用が報告されています。中等度の主なものは次のとおりです。
@@ -165,6 +188,7 @@ TxGNN モデルは、先天性の肢形成異常である**短指症候群 (Brac
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Indocin (indomethacin) prescribing information, Zyla Life Sciences US LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=73878376-1d24-423b-9f37-3666e83c95da) |
 | 2026-12-01 | クイック概要「既存適応症」：関節リウマチ、痛風発作（鎮痛薬・抗炎症薬・解熱薬）→坐剤：関節リウマチ、変形性関節症の消炎・鎮痛、手術後の炎症及び腫脹の緩解／パップ… | 訂正（2026-12-01 改訂、旧版は記録に保存） | [添付文書（効能または効果）：インテバン坐剤25（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00006660）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00006660)；[添付文書（効能または効果）：アコニップパップ70mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055606）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055606)；[添付文書（効能または効果）：インダシン静注用1mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00050597）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050597)；[PMDA 医療用医薬品 情報検索（一般名・販売名「インドメタシン」、17 件：坐剤・外用剤・パップ剤・静注用・インドメタシン ファルネシルのみで、インドメタシンカプセルの添付文書なし）](https://www.pmda.go.jp/PmdaSearch/iyakuSearch/)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | ページ説明（description）の既存適応症：関節リウマチ、痛風発作（鎮痛薬・抗炎症薬・解熱薬）→関節リウマチ、変形性関節症などの消炎・鎮痛、手術後の炎症及び腫脹の緩解、未熟児の… | 訂正（2026-12-01 改訂、旧版は記録に保存） | [添付文書（効能または効果）：インテバン坐剤25（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00006660）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00006660)；[添付文書（効能または効果）：アコニップパップ70mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055606）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055606)；[添付文書（効能または効果）：インダシン静注用1mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00050597）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050597)；[PMDA 医療用医薬品 情報検索（一般名・販売名「インドメタシン」、17 件：坐剤・外用剤・パップ剤・静注用・インドメタシン ファルネシルのみで、インドメタシンカプセルの添付文書なし）](https://www.pmda.go.jp/PmdaSearch/iyakuSearch/)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 46 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
 
 <!-- review:end log -->
 

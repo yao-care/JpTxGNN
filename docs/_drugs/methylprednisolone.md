@@ -69,6 +69,28 @@ TxGNN モデルは**ムチン沈着性脱毛症 (alopecia mucinosa)** に有効�
 
 本予測疾患について、現在、関連する臨床試験の登録および関連する文献はありません。そのため、エビデンスレベルは L5 と判定しました。
 
+<!-- review:begin jp-lt-20261225-methylprednisolone-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Methylprednisolone を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT03817853](https://clinicaltrials.gov/study/NCT03817853) | An Open-Label, Single Arm Study of Obinutuzumab Short Duration Infusion in Patients With Previously Untreated Advanced Follicular Lymphoma | Phase 4 | Completed | 114 | Chiba Cancer Center • Hokkaido University Hospital • Kobe City Medical Center General Hospital ほか 3 施設 | 2019-02-26 – 2023-01-25 |
+| [NCT00627731](https://clinicaltrials.gov/study/NCT00627731) | Oral Glucocorticosteroid in the Treatment of Severe Asthma Exacerbation in Hospitalized Patients | Phase 4 | Completed | 50 | Hamamatsu University School of Medicine | 2007-06 – 2009-10 |
+| [NCT06717347](https://clinicaltrials.gov/study/NCT06717347) | A Study to Evaluate Zilovertamab Vedotin (MK-2140) Combination With Rituximab Plus Cyclophosphamide, Doxorubicin, and Prednisone (R-CHP) Versus Rituxi… | Phase 3 | Recruiting | 1046 | Nagoya University Hospital ( Site 3309) • National Cancer Center Hospital East ( Site 3303) • National Hospital Organization Shikoku Cancer Center ( Site 3321) ほか 17 施設 | 2025-01-27 – 2032-03-29 |
+| [NCT05405166](https://clinicaltrials.gov/study/NCT05405166) | SC Versus IV Isatuximab in Combination With Pomalidomide and Dexamethasone in RRMM | Phase 3 | Active Not Recruiting | 531 | Investigational Site Number : 3920001 • Investigational Site Number : 3920007 • Investigational Site Number : 3920005 ほか 7 施設 | 2022-06-23 – 2027-10-22 |
+| [NCT04270409](https://clinicaltrials.gov/study/NCT04270409) | Isatuximab in Combination With Lenalidomide and Dexamethasone in High-risk Smoldering Multiple Myeloma | Phase 3 | Active Not Recruiting | 337 | Investigational Site Number :3920002 • Investigational Site Number :3920006 • Investigational Site Number :3920008 ほか 4 施設 | 2020-06-16 – 2033-10-21 |
+| [NCT05627557](https://clinicaltrials.gov/study/NCT05627557) | A Study to Evaluate the Efficacy and Safety of Obinutuzumab Versus MMF in Participants With Childhood Onset Idiopathic Nephrotic Syndrome | Phase 3 | Completed | 85 | Tokyo Metropolitan Children's Medical Center • Kobe University Hospital • Shiga University Of Medical Science Hospital ほか 4 施設 | 2023-03-29 – 2026-08-27 |
+| [NCT04074187](https://clinicaltrials.gov/study/NCT04074187) | A Trial of Caplacizumab in Japanese Patients With Acquired Thrombotic Thrombocytopenic Purpura (aTTP) | Phase 2/3 | Completed | 21 | Investigational Site Number 3920009 • Investigational Site Number 3920014 • Investigational Site Number 3920007 ほか 9 施設 | 2019-10-21 – 2021-05-19 |
+| [NCT05704049](https://clinicaltrials.gov/study/NCT05704049) | A Study to Investigate Subcutaneous Isatuximab in Combination With Carfilzomib and Dexamethasone in Adult Participants With Relapsed and/or Refractory… | Phase 2 | Active Not Recruiting | 118 | Investigational Site Number : 3920001 • Investigational Site Number : 3920002 | 2023-04-05 – 2028-05-12 |
+| [NCT00367497](https://clinicaltrials.gov/study/NCT00367497) | Safety and Efficacy Study of Salvage Chemotherapy (R-ESHAP) to Treat Relapsed and Refractory Aggressive Non-Hodgkin's Lymphoma | Phase 2 | Terminated | 5 | Keio University School of Medicine | 2005-08 – 2007-11 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 9 件のうち 9 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-methylprednisolone-1 -->
+
 ## 日本市販情報
 
 件数と状態はクイック概要と下表のとおりです。主な製品は次のとおりです。
@@ -94,6 +116,29 @@ TxGNN モデルは**ムチン沈着性脱毛症 (alopecia mucinosa)** に有効�
 <!-- licenses:end -->
 
 局所投与が想定される疾患のため、軟膏や局所注射剤などの剤形が既に存在する点は、今後の検討で有利になり得ます。ただし、投与経路の適合性はまだ評価されていません。
+
+<!-- review:begin jp-lf-20261225-methylprednisolone-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Methylprednisolone のデータには医薬品コードが 9 件あり、うち有効が 9 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 注用５００ｍｇ （溶解液付） | 1 |
+| 規格・剤形 | 注用４０ｍｇ （溶解液付） | 1 |
+| 規格・剤形 | 錠２ｍｇ | 1 |
+| 規格・剤形 | 注４０ｍｇ １ｍＬ | 1 |
+| 規格・剤形 | 軟膏 | 1 |
+| 規格・剤形 | 注用１２５ｍｇ （溶解液付） | 1 |
+| 規格・剤形 | 注用１０００ｍｇ １ｇ（溶解液付） | 1 |
+| 規格・剤形 | 注２０ｍｇ １ｍＬ | 1 |
+| 規格・剤形 | ほか 1 種類 | 1 |
+| 単剤／配合剤 | 単剤 | 9 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 9 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-methylprednisolone-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -131,6 +176,8 @@ TxGNN モデルは**ムチン沈着性脱毛症 (alopecia mucinosa)** に有効�
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: methylprednisolone prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=97256c7e-5694-4148-926f-594b9d5c34f4) |
 | 2026-12-01 | 「日本では 9 件の承認がすべて有効で、市販中です。」→件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→内服：内分泌疾患、膠原病、アレルギー性疾患、血液疾患などの副腎皮質ホルモン適応疾患／注射（… | 訂正 | [添付文書（効能又は効果）：メドロール錠2mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00053639、2026年3月 改訂（第5版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00053639)；[添付文書（効能又は効果）：ソル・メドロール静注用40mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055581、2026年3月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055581)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 9 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 9 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

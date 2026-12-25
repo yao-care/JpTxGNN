@@ -95,6 +95,31 @@ TxGNN モデルは**ユーイング肉腫 (Ewing sarcoma)** に有効である�
 | [26154614](https://pubmed.ncbi.nlm.nih.gov/26154614/) | 2015 | 前臨床 | Pediatr Blood Cancer | 小児前臨床試験プログラムでのカバジタキセルとドセタキセルの初期評価 |
 | [32386107](https://pubmed.ncbi.nlm.nih.gov/32386107/) | 2020 | Cohort | Pediatr Blood Cancer | 再発ユーイング肉腫に対するゲムシタビン＋ナブパクリタキセルの第 II 相試験 |
 
+<!-- review:begin jp-lt-20261225-docetaxel-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Docetaxel を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT01358877](https://clinicaltrials.gov/study/NCT01358877) | A Study of Pertuzumab in Addition to Chemotherapy and Trastuzumab as Adjuvant Therapy in Participants With Human Epidermal Growth Receptor 2 (HER2)-Po… | Phase 3 | Completed | 4804 | Aichi Cancer Center Hospital, Breast Oncology • Chiba Cancer Center • National Cancer Center Hospital East ほか 22 施設 | 2011-11-08 – 2024-11-28 |
+| [NCT01966471](https://clinicaltrials.gov/study/NCT01966471) | A Study of Trastuzumab Emtansine (Kadcyla) Plus Pertuzumab (Perjeta) Following Anthracyclines in Comparison With Trastuzumab (Herceptin) Plus Pertuzum… | Phase 3 | Completed | 1846 | Aichi Cancer Center Hospital, Breast Oncology • Nagoya City University Hospital; Breast Surgery • Natl Hosp Org Shikoku; Cancer Ctr, Surgery ほか 29 施設 | 2014-01-31 – 2021-06-04 |
+| [NCT00312377](https://clinicaltrials.gov/study/NCT00312377) | ZACTIMA (an Anti-EGFR / Anti-VEGF Agent) Combined With Docetaxel Compared to Docetaxel in Non-small Cell Lung Cancer | Phase 3 | Completed | 1690 | Research Site | 2006-05 – 2014-03 |
+| [NCT06925737](https://clinicaltrials.gov/study/NCT06925737) | A Clinical Study of Ifinatamab Deruxtecan (I-DXd) in People With Metastatic Prostate Cancer (MK-2400-001) | Phase 3 | Recruiting | 1440 | Nagoya University Hospital ( Site 1508) • Toho University Sakura Medical Center ( Site 1503) • Ehime University Hospital ( Site 1514) ほか 28 施設 | 2025-05-13 – 2031-01-06 |
+| [NCT03740165](https://clinicaltrials.gov/study/NCT03740165) | Study of Chemotherapy With Pembrolizumab (MK-3475) Followed by Maintenance With Olaparib (MK-7339) for the First-Line Treatment of Women With BRCA Non… | Phase 3 | Completed | 1367 | National Cancer Center Hospital East ( Site 2602) • National Hospital Organization Shikoku Cancer Center ( Site 2601) • Ehime University Hospital ( Site 2600) ほか 13 施設 | 2018-12-18 – 2026-06-16 |
+| [NCT02799602](https://clinicaltrials.gov/study/NCT02799602) | Darolutamide in Addition to Standard Androgen Deprivation Therapy and Docetaxel in Metastatic Hormone-Sensitive Prostate Cancer | Phase 3 | Completed | 1306 | Nagoya • Hirosaki • Asahi ほか 35 施設 | 2016-11-30 – 2023-04-11 |
+| [NCT02486718](https://clinicaltrials.gov/study/NCT02486718) | Study to Assess Safety and Efficacy of Atezolizumab (MPDL3280A) Compared to Best Supportive Care Following Chemotherapy in Patients With Lung Cancer [… | Phase 3 | Completed | 1280 | Sendai Kousei Hospital • Aichi Cancer Center Hospital • Hyogo Cancer Center ほか 21 施設 | 2015-10-31 – 2026-08-26 |
+| [NCT02008227](https://clinicaltrials.gov/study/NCT02008227) | A Study of Atezolizumab Compared With Docetaxel in Participants With Locally Advanced or Metastatic Non-Small Cell Lung Cancer Who Have Failed Platinu… | Phase 3 | Completed | 1225 | Aichi Cancer Center Hospital; Respiratory Medicine • National Cancer Center Hospital East; Thoracic Oncology • National Hospital Organization Shikoku Cancer Center; Internal Medicine ほか 13 施設 | 2014-03-11 – 2019-01-09 |
+| [NCT01308567](https://clinicaltrials.gov/study/NCT01308567) | Cabazitaxel Versus Docetaxel Both With Prednisone in Patients With Metastatic Castration Resistant Prostate Cancer | Phase 3 | Completed | 1168 | Investigational Site Number 392001 • Investigational Site Number 392003 • Investigational Site Number 392006 ほか 3 施設 | 2011-05-05 – 2018-05 |
+| [NCT06952504](https://clinicaltrials.gov/study/NCT06952504) | A Study to Compare Sacituzumab Tirumotecan (MK-2870) in Combination With Pembrolizumab (MK-3475) Versus Pembrolizumab Alone as Treatment in Participan… | Phase 3 | Recruiting | 1123 | Aichi Cancer Center ( Site 2217) • National Hospital Organization Shikoku Cancer Center ( Site 2206) • Ehime University Hospital ( Site 2213) ほか 15 施設 | 2025-05-22 – 2032-05-24 |
+| [NCT01120184](https://clinicaltrials.gov/study/NCT01120184) | A Study of Trastuzumab Emtansine (T-DM1) Plus Pertuzumab/Pertuzumab Placebo Versus Trastuzumab [Herceptin] Plus a Taxane in Participants With Metastat… | Phase 3 | Completed | 1095 | Aichi Cancer Center Hospital, Breast Oncology • Natl Hosp Org Shikoku; Cancer Ctr, Surgery • National Hospital Organization Kyushu Cancer Center;Breast Oncology ほか 25 施設 | 2010-07-31 – 2016-09-16 |
+| [NCT00565851](https://clinicaltrials.gov/study/NCT00565851) | Carboplatin, Paclitaxel and Gemcitabine Hydrochloride With or Without Bevacizumab After Surgery in Treating Patients With Recurrent Ovarian, Epithelia… | Phase 3 | Active Not Recruiting | 1052 | Tohoku University School of Medicine • Kure Medical Center and Chugoku Cancer Center • Hokkaido University Hospital ほか 13 施設 | 2007-12-06 – 2028-01-01 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 117 件のうち 12 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-docetaxel-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -122,6 +147,29 @@ TxGNN モデルは**ユーイング肉腫 (Ewing sarcoma)** に有効である�
 | 催吐性分類 | 低〜中等度 |
 | モニタリング項目 | CBC（分画含む）、肝機能（ビリルビン等）、末梢神経症状、体液貯留 |
 | 取り扱い防護 | 細胞毒性薬取り扱い規程に従った防護措置が必要 |
+
+<!-- review:begin jp-lf-20261225-docetaxel-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Docetaxel のデータには医薬品コードが 20 件あり、うち有効が 12 件、薬価基準から削除済みが 8 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 注液２０ｍｇ／２ｍＬ「ホスピーラ」 | 1 |
+| 規格・剤形 | 注液８０ｍｇ／８ｍＬ「サンド」 | 1 |
+| 規格・剤形 | 注２０ｍｇ／１ｍＬ「ニプロ」 | 1 |
+| 規格・剤形 | 注８０ｍｇ／４ｍＬ「ニプロ」 | 1 |
+| 規格・剤形 | 注２０ｍｇ／１ｍＬ（選） | 1 |
+| 規格・剤形 | 注２０ｍｇ／１ｍＬ | 1 |
+| 規格・剤形 | 注８０ｍｇ／４ｍＬ（選） | 1 |
+| 規格・剤形 | 注用２０ｍｇ ０．５ｍＬ（溶解液付） | 1 |
+| 規格・剤形 | ほか 4 種類 | 4 |
+| 単剤／配合剤 | 単剤 | 12 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 12 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-docetaxel-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -152,6 +200,8 @@ TxGNN モデルは**ユーイング肉腫 (Ewing sarcoma)** に有効である�
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Beizray (docetaxel) prescribing information, Zydus Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8fb7d980-d6c7-468b-a9f0-adff16101a4b) |
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→乳癌、非小細胞肺癌、胃癌、頭頸部癌、卵巣癌、食道癌、子宮体癌、前立腺癌… | 訂正 | [添付文書（効能又は効果）：ワンタキソテール点滴静注20mg／1mL 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00059662、2026年10月 改訂（第6版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059662)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 12 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 12 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

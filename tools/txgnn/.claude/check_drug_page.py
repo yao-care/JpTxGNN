@@ -299,6 +299,20 @@ NOT_PCT_SCORE = re.compile(r"bound to|protein[- ]bind|plasma protein|albumin|gly
 
 def pct_score_hit(s):
     return bool(PCT_SCORE.search(norm_digits(s))) and not NOT_PCT_SCORE.search(s)
+# 2026-12-25（LOCAL_TABLE_PCT）：在地事實表與在地試驗表（scripts/build_local_facts_table.py、
+# scripts/build_local_trials.py 產生的 <!-- review:begin <站碼>-lf|lt-<日期>-<藥>-N --> 區塊）整塊都是程式
+# 從主管機關資料與 ClinicalTrials.gov 登錄原文數出來、照原文列出的，不是模型分數。欄位原文裡的百分比
+# （例 InTxGNN「Sevoflurane (99.97%)」是資料集記的含量）不該判成 P6「分數寫成百分比」。
+# 原本的 P6 條件一個字都不動，只在這兩種程式區塊的行上跳過那一條。
+LOCAL_TABLE_BLOCK = re.compile(r"<!-- review:begin [a-z]{2}-l[ft]-\d{8}-\S+ -->.*?<!-- review:end [a-z]{2}-l[ft]-\d{8}-\S+ -->", re.S)
+
+
+def _local_table_lines(body):
+    """在地事實表／在地試驗表區塊佔到的行號（0 起算）。"""
+    out = set()
+    for m in LOCAL_TABLE_BLOCK.finditer(body):
+        out |= set(range(body.count("\n", 0, m.start()), body.count("\n", 0, m.end()) + 1))
+    return out
 PRED_ROW = re.compile(_NEW + ".*" + _PRD + "|" + _PRD + ".*" + _NEW, re.I)
 # 概覽表「原適應症」列（欄名規則同 drug_meta_description.ORIG_LABEL）
 ORIG_ROW = re.compile(r"Original|originaria|originario|Alkuperäinen|原適應症|既存適応症|Ursprüngliche|origen|d.origine|originale|Opprinnelig|Ursprunglig|Oprindelig|Oorspronkelijke|الأصلي|기존 적응증|asal|เดิม", re.I)
@@ -2521,7 +2535,10 @@ def check_page(site, f, cls, want_noindex):
                 E("P6", f"本文分數寫成信心：{s[:60]}")
     # P6（2026-10-28 pm）：沒有分數字樣也算——括號裡的 9x.xx%（「Agoraphobia (99.84%, L3)」）或任何 99.xx%（兩位小數）
     #     都是分數寫成百分比；臨床數據（95.9% 治癒率、一位小數）不算。表格列（快速總覽以外）也查。
-    for line in body.split("\n"):
+    _skip_pct = _local_table_lines(body)   # 2026-12-25：在地事實表／在地試驗表區塊另成一組排除，原條件不動
+    for _i, line in enumerate(body.split("\n")):
+        if _i in _skip_pct:
+            continue
         for s in (sentences(line) if not line.startswith("|") else [line]):
             if score_ctx(s) and not line.startswith("|"):
                 continue  # 上面已判

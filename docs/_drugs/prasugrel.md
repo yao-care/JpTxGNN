@@ -96,6 +96,21 @@ TxGNN モデルは**肺高血圧症 (Pulmonary Hypertension)** に有効であ�
 | [30478066](https://pubmed.ncbi.nlm.nih.gov/30478066/) | 2018 | Cohort（後ろ向き） | Neurology | PFO を伴う片頭痛患者へのチエノピリジン系薬剤のオフラベル使用の後ろ向きレビュー |
 | [42722054](https://pubmed.ncbi.nlm.nih.gov/42722054/) | 2026 | Animal | Eur J Pharmacol | マウスのペンチレンテトラゾール誘発キンドリングモデルでプラスグレルの神経保護作用を示唆。てんかんモデルであり片頭痛ではない |
 
+<!-- review:begin jp-lt-20261225-prasugrel-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Prasugrel を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT02642419](https://clinicaltrials.gov/study/NCT02642419) | Atrial Fibrillation and Ischemic Events With Rivaroxaban in Patients With Stable Coronary Artery Disease Study | Phase 4 | Unknown | 2200 | Japan Cardiovascular Research Foundation | 2015-01 – 2017-12 |
+| [NCT05117866](https://clinicaltrials.gov/study/NCT05117866) | Acetyl Salicylic Elimination Trial JAPAN: The ASET JAPAN Pilot Study | N/A | Unknown | 307 | Fujita Health University, Okazaki Medical Centre • Fujita Health University • Sapporo Higashi Tokushukai Hospital ほか 9 施設 | 2020-09-15 – 2025-12-31 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 2 件のうち 2 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-prasugrel-1 -->
+
 ## 日本市販情報
 
 件数と状態はクイック概要と下表のとおりです。主な承認：
@@ -119,6 +134,29 @@ TxGNN モデルは**肺高血圧症 (Pulmonary Hypertension)** に有効であ�
 上表はデータ上の 15 件のうち 5 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-prasugrel-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Prasugrel のデータには医薬品コードが 15 件あり、うち有効が 15 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠２０ｍｇ | 1 |
+| 規格・剤形 | 錠２．５ｍｇ「ＤＳＥＰ」 | 1 |
+| 規格・剤形 | 錠３．７５ｍｇ「トーワ」 | 1 |
+| 規格・剤形 | 錠５ｍｇ | 1 |
+| 規格・剤形 | 錠２．５ｍｇ | 1 |
+| 規格・剤形 | 錠３．７５ｍｇ「ＤＳＥＰ」 | 1 |
+| 規格・剤形 | 錠２．５ｍｇ「トーワ」 | 1 |
+| 規格・剤形 | 錠５ｍｇ「ＤＳＥＰ」 | 1 |
+| 規格・剤形 | ほか 7 種類 | 7 |
+| 単剤／配合剤 | 単剤 | 15 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 15 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-prasugrel-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -163,6 +201,8 @@ TxGNN モデルは**肺高血圧症 (Pulmonary Hypertension)** に有効であ�
 | 2026-12-01 | 「販売承認は 15 件すべてが有効です。」→件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | クイック概要「既存適応症」：狭心症、心筋梗塞（血小板凝集抑制薬、P2Y12 阻害薬）→経皮的冠動脈形成術（PCI）が適用される虚血性心疾患（急性冠症候群、安定狭心症、… | 訂正 | [添付文書（効能または効果）：エフィエント錠2.5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068335）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068335)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | ページ説明（description）の既存適応症：狭心症、心筋梗塞（血小板凝集抑制薬、P2Y12 阻害薬）→PCIが適用される虚血性心疾患（急性冠症候群、安定狭心症、陳旧性心筋梗塞）、虚血… | 訂正 | [添付文書（効能または効果）：エフィエント錠2.5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068335）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068335)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 15 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 2 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

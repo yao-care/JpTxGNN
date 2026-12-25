@@ -101,6 +101,31 @@ TxGNN モデルの最上位予測は乳房パジェット病 (Mammary Paget Dise
 | [20071685](https://pubmed.ncbi.nlm.nih.gov/20071685/) | 2010 | メタ解析 | J Natl Cancer Inst | DCIS の発生率・治療・転帰に関するシステマティックレビュー |
 | [17145343](https://pubmed.ncbi.nlm.nih.gov/17145343/) | 2006 | Review | Semin Oncol | DCIS におけるタモキシフェンの位置づけ |
 
+<!-- review:begin jp-lt-20261225-tamoxifen-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Tamoxifen を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT05161195](https://clinicaltrials.gov/study/NCT05161195) | Roll-over Study to Allow Continued Access to Ribociclib | Phase 4 | Active Not Recruiting | 134 | Novartis Investigative Site | 2022-07-07 – 2030-08-14 |
+| [NCT05514054](https://clinicaltrials.gov/study/NCT05514054) | A Study of Imlunestrant Versus Standard Endocrine Therapy in Participants With Early Breast Cancer | Phase 3 | Active Not Recruiting | 8000 | Juntendo University Hospital • Chiba University Hospital • Chiba cancer center ほか 47 施設 | 2022-10-04 – 2032-03 |
+| [NCT05952557](https://clinicaltrials.gov/study/NCT05952557) | An Adjuvant Endocrine-based Therapy Study of Camizestrant (AZD9833) in ER+/HER2- Early Breast Cancer (CAMBRIA-2) | Phase 3 | Active Not Recruiting | 5511 | Research Site | 2023-10-05 – 2037-05-06 |
+| [NCT05774951](https://clinicaltrials.gov/study/NCT05774951) | A Study of Camizestrant in ER+/HER2- Early Breast Cancer After at Least 2 Years of Standard Adjuvant Endocrine Therapy | Phase 3 | Recruiting | 4300 | Research Site | 2023-03-31 – 2036-05-29 |
+| [NCT04852887](https://clinicaltrials.gov/study/NCT04852887) | De-Escalation of Breast Radiation Trial for Hormone Sensitive, HER-2 Negative, Oncotype Recurrence Score Less Than or Equal to 18 Breast Cancer (DEBRA… | Phase 3 | Recruiting | 1670 | Ehime University Hospital • Hokkaido University Hospital • Hyogo Cancer Center ほか 9 施設 | 2021-06-23 – 2041-07 |
+| [NCT00152178](https://clinicaltrials.gov/study/NCT00152178) | The Comparative Trial of UFT + TAM With CMF + TAM in Adjuvant Therapy for Breast Cancer (CUBC) | Phase 3 | Completed | 680 | Osaka Medical Center for Cancer and Cardiovascular Diseases | 1996-07 – 2008-08 |
+| [NCT00232661](https://clinicaltrials.gov/study/NCT00232661) | PROACT - Pre-Operative Arimidex Compared To Tamoxifen | Phase 3 | Completed | 452 | Research Site | 2000-08 – 2007-12 |
+| [NCT05306340](https://clinicaltrials.gov/study/NCT05306340) | A Study Evaluating the Efficacy and Safety of Giredestrant Plus Everolimus Compared With the Physician's Choice of Endocrine Therapy Plus Everolimus i… | Phase 3 | Active Not Recruiting | 373 | Aichi Cancer Center • Nagoya University Hospital • Chiba Cancer Center ほか 14 施設 | 2022-08-03 – 2027-06-15 |
+| [NCT07190443](https://clinicaltrials.gov/study/NCT07190443) | Adjuvant Abemaciclib for Locoregional Recurrence of HR-positive, HER2-negative Breast Cancer (JCOG2313, AURA) | Phase 3 | Recruiting | 290 | Cancer Institute Hospital of JFCR | 2025-02-07 – 2035-02-06 |
+| [NCT00605267](https://clinicaltrials.gov/study/NCT00605267) | Arimidex/Tamoxifen Neo Adjuvant Study in Premenopausal Patients With Breast Cancer Under Anti Hormonal Treatment | Phase 3 | Completed | 197 | Research Site | 2007-10 – 2010-12 |
+| [NCT03423199](https://clinicaltrials.gov/study/NCT03423199) | PAlbociclib Plus Tamoxifen for the Treatment of Hormone Receptor-positive, HER2-negative Advanced Breast Cancer Women - Asian studY | Phase 3 | Unknown | 180 | Aichi Cancer Center Hospital • National Cancer Center Hospital East • National Hospital Organization Shikoku Cancer Center ほか 9 施設 | 2018-02-09 – 2025-09 |
+| [NCT00241449](https://clinicaltrials.gov/study/NCT00241449) | A Trial Comparing the Efficacy and Tolerability of Faslodex With Nolvadex in Postmenopausal Women With Advanced Breast Cancer | Phase 3 | Completed | 51 | Research Site | 1998-11 – 2012-01 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 16 件のうち 12 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-tamoxifen-1 -->
+
 ## 日本市販情報
 
 主なものは以下のとおりです。
@@ -127,6 +152,29 @@ TxGNN モデルの最上位予測は乳房パジェット病 (Mammary Paget Dise
 | モニタリング項目 | 血小板・白血球数（ナレッジグラフ上、血小板減少・白血球減少が禁忌関連疾患に含まれる）、肝機能、血栓症の徴候、子宮内膜の状態 |
 
 骨髄抑制リスク、催吐性、取り扱い防護については、添付文書の警告および注意事項を参照してください。
+
+<!-- review:begin jp-lf-20261225-tamoxifen-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Tamoxifen のデータには医薬品コードが 13 件あり、うち有効が 13 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠 | 2 |
+| 規格・剤形 | 錠２０ｍｇ（選） | 1 |
+| 規格・剤形 | 錠１０ｍｇ「ＤＳＥＰ」 | 1 |
+| 規格・剤形 | 錠２０ｍｇ「明治」 | 1 |
+| 規格・剤形 | 錠１０ｍｇ「ＭＹＬ」 | 1 |
+| 規格・剤形 | 錠２０ｍｇ「ＭＹＬ」 | 1 |
+| 規格・剤形 | 錠２０ｍｇ「サワイ」 | 1 |
+| 規格・剤形 | 錠１０ｍｇ | 1 |
+| 規格・剤形 | ほか 4 種類 | 4 |
+| 単剤／配合剤 | 単剤 | 13 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 13 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-tamoxifen-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -181,6 +229,8 @@ TxGNN モデルの最上位予測は乳房パジェット病 (Mammary Paget Dise
 | 2026-11-06 | 削除：「現在は承認が整理済み」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Soltamox (tamoxifen citrate) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e6ff055-590c-41e6-9530-1fdf04cdbd02) |
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→乳癌… | 訂正 | [添付文書（効能又は効果）：ノルバデックス錠10mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051598、2026年3月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051598)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 13 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 12 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

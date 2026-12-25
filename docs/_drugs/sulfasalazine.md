@@ -76,6 +76,20 @@ TxGNN モデルは、先天性の発生異常である**合指（趾）症を伴
 
 現在、関連する文献はありません。
 
+<!-- review:begin jp-lt-20261225-sulfasalazine-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Sulfasalazine を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT02373202](https://clinicaltrials.gov/study/NCT02373202) | A Study Assessing the Safety and Efficacy of Sarilumab Added to Non-MTX DMARDs or as Monotherapy in Japanese Patients With Active Rheumatoid Arthritis… | Phase 3 | Completed | 91 | Investigational Site Number 392010 • Investigational Site Number 392001 • Investigational Site Number 392070 ほか 37 施設 | 2015-02 – 2016-11 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 1 件のうち 1 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-sulfasalazine-1 -->
+
 ## 日本市販情報
 
 日本では販売されており、承認には有効なものと薬価基準から削除済みのものがあります（件数はクイック概要を参照）。主な承認は以下のとおりです。承認適応症（添付文書の効能又は効果）はクイック概要に記載しています。
@@ -105,6 +119,26 @@ TxGNN モデルは、先天性の発生異常である**合指（趾）症を伴
 上表はデータ上の 12 件のうち 5 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-sulfasalazine-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Sulfasalazine のデータには医薬品コードが 12 件あり、うち有効が 7 件、薬価基準から削除済みが 5 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠５００ｍｇ | 2 |
+| 規格・剤形 | 錠２５０ｍｇ | 1 |
+| 規格・剤形 | 錠２５０ｍｇ「ＣＨ」 | 1 |
+| 規格・剤形 | 錠５００ｍｇ「ＮＩＧ」 | 1 |
+| 規格・剤形 | 錠５００ｍｇ「ＣＨ」 | 1 |
+| 規格・剤形 | 錠２５０ｍｇ「ＮＩＧ」 | 1 |
+| 単剤／配合剤 | 単剤 | 7 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 7 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-sulfasalazine-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -148,6 +182,8 @@ TxGNN モデルは、先天性の発生異常である**合指（趾）症を伴
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Azulfidine En-Tabs (sulfasalazine) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b9ef541a-93c8-4428-ba45-398aa0b327d1) |
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→関節リウマチ（腸溶錠）／潰瘍性大腸炎、限局性腸炎、非特異性大腸炎（錠500mg）… | 訂正 | [添付文書（効能又は効果）：アザルフィジンEN錠250mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00053109、2025年9月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00053109)；[添付文書（効能又は効果）：サラゾピリン錠500mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00056356、2025年9月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00056356)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | 正文：「承認適応症の記載はデータにありませんでした。」→「承認適応症（添付文書の効能又は効果）はクイック概要に記載して」 | 訂正 | [添付文書（効能又は効果）：アザルフィジンEN錠250mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00053109、2025年9月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00053109)；[添付文書（効能又は効果）：サラゾピリン錠500mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00056356、2025年9月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00056356)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 7 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 1 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -92,6 +92,27 @@ description: "Perampanel：予測新適応症はBeta-ketothiolase deficiency（�
 | [36150304](https://pubmed.ncbi.nlm.nih.gov/36150304/) | 2022 | Review | Epilepsy Behav | ペランパネル単剤療法の臨床試験と実臨床データ |
 | [29953584](https://pubmed.ncbi.nlm.nih.gov/29953584/) | 2019 | Review | Epilepsia | 広域スペクトラム抗てんかん薬としての可能性を検討 |
 
+<!-- review:begin jp-lt-20261225-perampanel-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Perampanel を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT01618695](https://clinicaltrials.gov/study/NCT01618695) | A Study With an Open-label Extension Phase to Evaluate the Efficacy and Safety of Perampanel (E2007) Administered as an Adjunctive Therapy in Subjects… | Phase 3 | Completed | 940 | Eisai Trial Site #1 • Eisai Trial Site #2 • Eisai Trial Site #3 | 2012-05-15 – 2020-05-28 |
+| [NCT02849626](https://clinicaltrials.gov/study/NCT02849626) | Perampanel as Adjunctive Therapy in Pediatrics With Partial Onset Seizures or Primary Generalized Tonic Clonic Seizures | Phase 3 | Completed | 180 | Eisai Trial Site #1 | 2016-11-16 – 2021-12-06 |
+| [NCT02834793](https://clinicaltrials.gov/study/NCT02834793) | Study of Perampanel as Adjunctive Treatment for Inadequately Controlled Seizures Associated With Lennox-Gastaut Syndrome | Phase 3 | Terminated | 101 | Eisai Trial Site #1 • Eisai Trial Site #3 • Eisai Trial Site #7 ほか 5 施設 | 2016-12-13 – 2021-07-19 |
+| [NCT02427607](https://clinicaltrials.gov/study/NCT02427607) | An Open-label Extension Study to Evaluate the Safety and Tolerability of Perampanel (E2007) Administered as an Adjunctive Therapy in Epilepsy Subjects | Phase 3 | Completed | 7 | Matsuyama • Sapporo • Inashiki-gun ほか 5 施設 | 2015-05-12 – 2016-11-09 |
+| [NCT03019419](https://clinicaltrials.gov/study/NCT03019419) | Perampanel for Sporadic Amyotrophic Lateral Sclerosis (ALS) | Phase 2 | Completed | 66 | Kitasato University East Hospital • Kumamoto Saishunso National Hospital • Nagoya University Hospital ほか 9 施設 | 2017-04-24 – 2020-12-23 |
+| [NCT00903786](https://clinicaltrials.gov/study/NCT00903786) | A Long-term Extension Study of E2007 in Patients With Refractory Partial Seizures Uncontrolled With Other Anti-Epileptic Drugs (AEDs) | Phase 2 | Completed | 21 | Kitakyushu • Kobe • Sendai ほか 6 施設 | 2009-06-17 – 2016-10-31 |
+| [NCT03754582](https://clinicaltrials.gov/study/NCT03754582) | A Study of Intravenous Perampanel in Japanese Participants With Epilepsy | Phase 2 | Completed | 21 | Eisai trial site 5 • Eisai trial site 12 • Eisai trial site 9 ほか 10 施設 | 2018-11-27 – 2019-12-10 |
+| [NCT03399734](https://clinicaltrials.gov/study/NCT03399734) | Bioequivalence Study Between a 4-mg Dose of Fine Granules of Perampanel and a 4-mg Tablet of Perampanel in Healthy Japanese Subjects | Phase 1 | Completed | 24 | Eisai Trial Site | 2017-12-18 – 2018-03-09 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 8 件のうち 8 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-perampanel-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -106,6 +127,29 @@ description: "Perampanel：予測新適応症はBeta-ketothiolase deficiency（�
 上表はデータ上の 16 件のうち 4 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-perampanel-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Perampanel のデータには医薬品コードが 16 件あり、うち有効が 16 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠４ｍｇ | 1 |
+| 規格・剤形 | 注用２ｍｇ | 1 |
+| 規格・剤形 | 錠２ｍｇ | 1 |
+| 規格・剤形 | 細粒１％ | 1 |
+| 規格・剤形 | 錠２ｍｇ「タカタ」 | 1 |
+| 規格・剤形 | 錠４ｍｇ「タカタ」 | 1 |
+| 規格・剤形 | 細粒１％「タカタ」 | 1 |
+| 規格・剤形 | 錠２ｍｇ「アメル」 | 1 |
+| 規格・剤形 | ほか 7 種類 | 7 |
+| 単剤／配合剤 | 単剤 | 16 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 16 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-perampanel-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -144,6 +188,8 @@ description: "Perampanel：予測新適応症はBeta-ketothiolase deficiency（�
 |------|------|------|------|
 | 2026-11-06 | 削除：「日本での承認状況の再確認（取り消しの経緯を含む」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→てんかん患者の部分発作（二次性全般化発作を含む）／他の抗てんかん薬で十分な効果が認められな… | 訂正 | [添付文書（効能又は効果）：フィコンパ錠2mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068471、2025年10月 改訂（第6版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068471)；[添付文書（効能又は効果）：フィコンパ点滴静注用2mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00071219、2025年10月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00071219)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 16 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 8 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

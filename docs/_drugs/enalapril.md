@@ -69,6 +69,23 @@ TxGNN 深層学習モデル（スコア 0.99 以上）が Enalapril（エナラ�
 |------|
 | なし |
 
+<!-- review:begin jp-lt-20261225-enalapril-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Enalapril を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT00853658](https://clinicaltrials.gov/study/NCT00853658) | Efficacy and Safety of Aliskiren and Aliskiren/Enalapril Combination on Morbidity-mortality in Patients With Chronic Heart Failure | Phase 3 | Completed | 7064 | Novartis Investigative Site | 2009-03 – 2015-10 |
+| [NCT02678312](https://clinicaltrials.gov/study/NCT02678312) | Study to Evaluate Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of LCZ696 Followed by a 52-week, Double-blind Study of LCZ696 Compared W… | Phase 2/3 | Completed | 393 | Novartis Investigative Site | 2016-11-03 – 2022-01-03 |
+| [NCT02468232](https://clinicaltrials.gov/study/NCT02468232) | Study of Efficacy and Safety of LCZ696 in Japanese Patients With Chronic Heart Failure and Reduced Ejection Fraction | Phase 3 | Completed | 225 | Novartis Investigative Site | 2015-06-15 – 2021-02-18 |
+| [NCT01115946](https://clinicaltrials.gov/study/NCT01115946) | A Study to Assess the Effect of ASP1585 on Pharmacokinetics of Enalapril in Healthy Volunteers | Phase 1 | Completed | 24 | Tokyo | 2010-03 – 2010-04 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 4 件のうち 4 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-enalapril-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -100,6 +117,29 @@ TxGNN 深層学習モデル（スコア 0.99 以上）が Enalapril（エナラ�
 
 <!-- licenses:end -->
 
+<!-- review:begin jp-lf-20261225-enalapril-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Enalapril のデータには医薬品コードが 20 件あり、うち有効が 18 件、薬価基準から削除済みが 2 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠１０ｍｇ「ケミファ」 | 1 |
+| 規格・剤形 | 錠１０ｍｇ「トーワ」 | 1 |
+| 規格・剤形 | 錠２．５ｍｇ「ケミファ」 | 1 |
+| 規格・剤形 | 錠 | 1 |
+| 規格・剤形 | 錠５ｍｇ「日新」 | 1 |
+| 規格・剤形 | 錠５ｍｇ「杏林」 | 1 |
+| 規格・剤形 | 細粒１％「アメル」 | 1 |
+| 規格・剤形 | 錠５ｍｇ「ＶＴＲＳ」 | 1 |
+| 規格・剤形 | ほか 10 種類 | 10 |
+| 単剤／配合剤 | 単剤 | 18 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 18 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-enalapril-1 -->
+
 ## 安全性に関する考慮事項
 
 - **禁忌（知識グラフ上の情報）**：血管性浮腫（後天性、遺伝性、RAA 系阻害薬誘発性など）。これは添付文書ではなく知識グラフに基づく情報です。
@@ -107,6 +147,19 @@ TxGNN 深層学習モデル（スコア 0.99 以上）が Enalapril（エナラ�
 - **腎機能**：腎動脈狭窄を伴う症例では、ACE 阻害薬による急性腎不全が報告されています。腎機能のモニタリングが重要です。
 
 添付文書の警告・禁忌の全文は、今回のデータには含まれていません。
+
+<!-- review:begin log -->
+
+## 確認記録
+
+以下はこのページの確認記録です。内容は医薬品マスター（薬価基準収載品目）の収載情報と照合しました。訂正は基本的な事実の記載に限り、モデルの予測、エビデンスレベル、結論は書き換えていません。
+
+| 確認日 | 項目 | 対応 | 出典 |
+|------|------|------|------|
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 18 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 4 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+
+<!-- review:end log -->
 
 ## 免責事項
 

@@ -73,6 +73,30 @@ TxGNN モデルは**乳児良性発作性斜頸 (Benign Paroxysmal Torticollis o
 
 現在、関連する文献はありません。
 
+<!-- review:begin jp-lt-20261225-duloxetine-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Duloxetine を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT01855919](https://clinicaltrials.gov/study/NCT01855919) | A Study of Duloxetine (LY248686) in Participants With Chronic Low Back Pain | Phase 3 | Completed | 458 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2013-05 – 2014-07 |
+| [NCT01552057](https://clinicaltrials.gov/study/NCT01552057) | A Study of Duloxetine in Fibromyalgia | Phase 3 | Completed | 393 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2012-03 – 2013-12 |
+| [NCT02248480](https://clinicaltrials.gov/study/NCT02248480) | A Study of Duloxetine (LY248686) in Participants With Chronic Osteoarthritis and Knee Pain in Japan | Phase 3 | Completed | 354 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2014-10 – 2015-06 |
+| [NCT00552175](https://clinicaltrials.gov/study/NCT00552175) | A Study for the Treatment of Diabetic Peripheral Neuropathic Pain | Phase 3 | Completed | 339 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. • For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT -5 hours, ETS), or speak with your personal physician | 2007-11 – 2009-03 |
+| [NCT00641719](https://clinicaltrials.gov/study/NCT00641719) | A Long-term Study for the Treatment of Painful Diabetic Neuropathy | Phase 3 | Completed | 258 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2008-03 – 2010-03 |
+| [NCT01914666](https://clinicaltrials.gov/study/NCT01914666) | An Open Label Extension Study of Duloxetine (LY248686) in Participants With Chronic Low Back Pain | Phase 3 | Completed | 151 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2013-09 – 2014-12 |
+| [NCT03395353](https://clinicaltrials.gov/study/NCT03395353) | A Study of Duloxetine (LY248686) in the Treatment of Japanese Children and Adolescents With Depressive Disorder | Phase 3 | Terminated | 151 | Shionogi | 2018-01-29 – 2020-07-04 |
+| [NCT01621191](https://clinicaltrials.gov/study/NCT01621191) | An Extension Study of Duloxetine in Fibromyalgia (Extension of F1J-JE-HMGZ, NCT01552057) | Phase 3 | Completed | 149 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2012-06 – 2014-02 |
+| [NCT03315793](https://clinicaltrials.gov/study/NCT03315793) | A Study of Duloxetine (LY248686) in Japanese Children and Adolescents With Depressive Disorder | Phase 3 | Completed | 149 | Shionogi | 2017-12-04 – 2019-11-08 |
+| [NCT02335346](https://clinicaltrials.gov/study/NCT02335346) | An Extension Study of Duloxetine in Osteoarthritis and Knee Pain (Extension of F1J-JE-HMGX, NCT02248480) | Phase 3 | Completed | 93 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2015-01 – 2016-03 |
+| [NCT01288079](https://clinicaltrials.gov/study/NCT01288079) | A Study to Assess the Safety and Effect of TC-5214 in Patients With Major Depressive Disorder. | Phase 2 | Terminated | 145 | Research Site | 2011-02 – 2012-08 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 11 件のうち 11 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-duloxetine-1 -->
+
 ## 日本市販情報
 
 件数と状態はクイック概要と下表のとおりです。主なものは以下のとおりです。
@@ -96,6 +120,29 @@ TxGNN モデルは**乳児良性発作性斜頸 (Benign Paroxysmal Torticollis o
 データには承認の一部のみが含まれています。上表はそのうち 5 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-duloxetine-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Duloxetine のデータには医薬品コードが 20 件あり、うち有効が 20 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | カプセル | 2 |
+| 規格・剤形 | 錠２０ｍｇ「ニプロ」 | 1 |
+| 規格・剤形 | カプセル２０ｍｇ「ＫＭＰ」 | 1 |
+| 規格・剤形 | カプセル３０ｍｇ「三笠」 | 1 |
+| 規格・剤形 | カプセル２０ｍｇ「トーワ」 | 1 |
+| 規格・剤形 | 錠２０ｍｇ「明治」 | 1 |
+| 規格・剤形 | カプセル３０ｍｇ「杏林」 | 1 |
+| 規格・剤形 | カプセル３０ｍｇ「サワイ」 | 1 |
+| 規格・剤形 | ほか 11 種類 | 11 |
+| 単剤／配合剤 | 単剤 | 20 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 20 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-duloxetine-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -154,6 +201,8 @@ TxGNN モデルは**乳児良性発作性斜頸 (Benign Paroxysmal Torticollis o
 | 2026-12-01 | 「日本では販売されており、有効な承認が 20 件あります。」→件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | クイック概要「既存適応症」：抗うつ薬、セロトニン・ノルアドレナリン再取り込み阻害薬→うつ病・うつ状態、糖尿病性神経障害・線維筋痛症・慢性腰痛症・変形性関節症に伴う疼… | 訂正 | [添付文書（効能または効果）：サインバルタカプセル20mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00058451）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00058451)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | ページ説明（description）の既存適応症：抗うつ薬、セロトニン・ノルアドレナリン再取り込み阻害薬→うつ病・うつ状態、糖尿病性神経障害・線維筋痛症・慢性腰痛症・変形性関節症に伴う疼… | 訂正 | [添付文書（効能または効果）：サインバルタカプセル20mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00058451）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00058451)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 20 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 11 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

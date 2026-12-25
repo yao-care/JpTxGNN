@@ -74,6 +74,25 @@ TxGNN モデルは**腎性低尿酸血症 (hypouricemia, renal)** に有効で�
 | [36754409](https://pubmed.ncbi.nlm.nih.gov/36754409/) | 2023 | 症例報告（分類上は Review） | Internal Medicine | URAT1 変異を伴う家族性腎性低尿酸血症のサッカー選手で、再発する運動後急性腎障害の予防にフェブキソスタットの使用を検討 |
 | [31650389](https://pubmed.ncbi.nlm.nih.gov/31650389/) | 2020 | Review | Clinical Rheumatology | 低尿酸血症（血清尿酸 2 mg/dL 未満）の病因と臨床対応をまとめた総説 |
 
+<!-- review:begin jp-lt-20261225-febuxostat-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Febuxostat を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT06834230](https://clinicaltrials.gov/study/NCT06834230) | Effect of Dotinurad in Hyperuricemia With Hypertension | Phase 4 | Recruiting | 360 | Saga University | 2025-03-28 – 2030-03-31 |
+| [NCT02279342](https://clinicaltrials.gov/study/NCT02279342) | the Effect of Febuxostat on Coronary Plaque Volume in Patients With Chronic Stable Angina and Hyperuricemia | Phase 4 | Terminated | 1 | Yokohama City University Medical Center | 2014-10 – 2017-03-31 |
+| [NCT03372200](https://clinicaltrials.gov/study/NCT03372200) | Febuxostat-Controlled, Double-Blind, Comparative Study of FYU-981 in Hyperuricemia With or Without Gout | Phase 3 | Completed | 203 | Mochida Investigational sites | 2018-01-09 – 2018-07-05 |
+| [NCT02317861](https://clinicaltrials.gov/study/NCT02317861) | A PD/Safety Study of RDEA3170 in Combination With Febuxostat for Treating Gout or Asymptomatic Hyperuricemia Patients | Phase 1/2 | Completed | 110 | Research Site | 2014-12 – 2015-06 |
+| [NCT01984749](https://clinicaltrials.gov/study/NCT01984749) | Febuxostat for Cerebral and caRdiorenovascular Events prEvEntion stuDy | N/A | Unknown | 1000 | Hiramitsu Heart Clinic • Ogawa-naika Clinic • Shakaiiryohoｊin Koｊunkai Daido Hospital ほか 136 施設 | 2013-11 |
+| [NCT07170475](https://clinicaltrials.gov/study/NCT07170475) | A Phase Ib Trial of Combined Febuxostat and Inosine Therapy in Patients With Parkinson's Disease | Phase 1 | Recruiting | 24 | Fujita Health University | 2025-06-27 – 2026-07-31 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 6 件のうち 6 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-febuxostat-1 -->
+
 ## 日本市販情報
 
 件数と状態はクイック概要と下表のとおりです。
@@ -97,6 +116,29 @@ TxGNN モデルは**腎性低尿酸血症 (hypouricemia, renal)** に有効で�
 データには承認の一部のみが含まれています。上表はそのうち 5 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-febuxostat-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Febuxostat のデータには医薬品コードが 20 件あり、うち有効が 20 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠 | 2 |
+| 規格・剤形 | 錠２０ｍｇ「ＤＳＥＰ」 | 1 |
+| 規格・剤形 | 錠４０ｍｇ「杏林」 | 1 |
+| 規格・剤形 | 錠４０ｍｇ「ニプロ」 | 1 |
+| 規格・剤形 | 錠１０ｍｇ（選） | 1 |
+| 規格・剤形 | 錠１０ｍｇ「トーワ」 | 1 |
+| 規格・剤形 | 錠４０ｍｇ「ＮＰＩ」 | 1 |
+| 規格・剤形 | 錠２０ｍｇ「ＡＦＰ」 | 1 |
+| 規格・剤形 | ほか 11 種類 | 11 |
+| 単剤／配合剤 | 単剤 | 20 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 20 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-febuxostat-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -135,6 +177,8 @@ TxGNN モデルは**腎性低尿酸血症 (hypouricemia, renal)** に有効で�
 | 2026-11-06 | 削除：「日本では現在有効な承認がなく、添付文書の警告・禁忌情報も未取得のため、安全性評価を進められません」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Uloric (febuxostat) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=54de10ef-fe5f-4930-b91d-6bbb04c664bd) |
 | 2026-12-01 | 「現在、日本国内で有効な承認が20件あり、販売されています。」→件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 20 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 6 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

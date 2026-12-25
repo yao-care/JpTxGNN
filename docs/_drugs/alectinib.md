@@ -106,6 +106,26 @@ TxGNN モデルは**歯肉線維腫症 (Fibromatosis, Gingival)** に有効で�
 | [32054410](https://pubmed.ncbi.nlm.nih.gov/32054410/) | 2020 | Case report | J Oncol Pharm Pract | アレクチニブ関連の重症高トリグリセリド血症性膵炎（第 4 位の肺門部癌に関連） |
 | [29151522](https://pubmed.ncbi.nlm.nih.gov/29151522/) | 2018 | Case report | Intern Med | ALK 再構成を伴う大細胞神経内分泌癌でアレクチニブが奏効（第 6 位に関連） |
 
+<!-- review:begin jp-lt-20261225-alectinib-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Alectinib を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT03178552](https://clinicaltrials.gov/study/NCT03178552) | A Study to Evaluate the Efficacy and Safety of Multiple Targeted Therapies as Treatments for Participants With Non-Small Cell Lung Cancer (NSCLC) | Phase 2/3 | Active Not Recruiting | 1000 | Tokyo Metropolitan Cancer and Infectious diseases Center Komagome Hospital • National Hospital Organization Kyushu Medical Center • National Hospital Organization Kyushu Cancer Center ほか 19 施設 | 2017-09-22 – 2027-06-30 |
+| [NCT03768063](https://clinicaltrials.gov/study/NCT03768063) | A Study in Patients Previously Enrolled in a Genentech and/or F. Hoffmann-La Roche Ltd Sponsored Atezolizumab Study | Phase 3 | Active Not Recruiting | 1000 | Nagoya University Hospital • National Hospital Organization Shikoku Cancer Center • National Hospital Organization Kyushu Medical Center ほか 8 施設 | 2019-02-28 – 2028-07-05 |
+| [NCT06765109](https://clinicaltrials.gov/study/NCT06765109) | Neladalkib (NVL-655) for TKI-naive Patients With Advanced ALK-Positive NSCLC | Phase 3 | Recruiting | 450 | Kyushu University Hospital • National Cancer Center East • Aichi Cancer Center ほか 8 施設 | 2025-07-17 – 2029-12 |
+| [NCT05170204](https://clinicaltrials.gov/study/NCT05170204) | A Study Evaluating the Efficacy and Safety of Multiple Therapies in Cohorts of Participants With Locally Advanced, Unresectable, Stage III Non-Small C… | Phase 3 | Active Not Recruiting | 68 | NHO Kyushu Cancer Center • Kurume University Hospital • Kobe City Medical Center General Hospital ほか 5 施設 | 2022-11-01 – 2030-06-16 |
+| [NCT04589845](https://clinicaltrials.gov/study/NCT04589845) | Tumor-agnostic Precision Immuno-oncology and Somatic Targeting Rational for You (TAPISTRY) Platform Study | Phase 2 | Active Not Recruiting | 920 | Kindai University Hospital • National Cancer Center Hospital | 2021-01-18 – 2032-09-25 |
+| [NCT03498521](https://clinicaltrials.gov/study/NCT03498521) | A Phase II Randomized Study Comparing the Efficacy and Safety of Targeted Therapy or Cancer Immunotherapy Versus Platinum-Based Chemotherapy in Patien… | Phase 2 | Completed | 529 | Aichi Cancer Center • National Cancer Center Hospital East • National Hospital Organization Kyushu Cancer Center | 2018-07-10 – 2024-11-07 |
+| [NCT03944772](https://clinicaltrials.gov/study/NCT03944772) | Phase 2 Platform Study in Patients With Advanced Non-Small Lung Cancer Who Progressed on First-Line Osimertinib Therapy (ORCHARD) | Phase 2 | Active Not Recruiting | 247 | Research Site | 2019-06-25 – 2025-05-06 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 7 件のうち 7 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-alectinib-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -125,6 +145,21 @@ TxGNN モデルは**歯肉線維腫症 (Fibromatosis, Gingival)** に有効で�
 | 催吐性分類 | 低 |
 | モニタリング項目 | CBC、肝機能、血中脂質、CK、体重、心拍数・ECG |
 | 取り扱い防護 | 添付文書の警告および注意事項を参照してください |
+
+<!-- review:begin jp-lf-20261225-alectinib-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Alectinib のデータには医薬品コードが 1 件あり、うち有効が 1 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | カプセル１５０ｍｇ | 1 |
+| 単剤／配合剤 | 単剤 | 1 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 1 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-alectinib-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -165,6 +200,8 @@ TxGNN モデルは**歯肉線維腫症 (Fibromatosis, Gingival)** に有効で�
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Alecensa (alectinib hydrochloride) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=42c49deb-713b-427a-9670-08af08adcffb) |
 | 2026-12-01 | クイック概要「既存適応症」：非小細胞肺癌、肺癌（承認文書の適応症テキストは、今回のデータ→ALK融合遺伝子陽性の進行・再発の固形癌／ALK融合遺伝子陽性の非小細胞肺癌における術後補… | 訂正 | [添付文書（効能又は効果）：アレセンサカプセル150mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00065914、2026年9月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00065914)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | ページ説明（description）の既存適応症：非小細胞肺癌、肺癌（承認文書の適応症テキストは、今回のデータ→ALK融合遺伝子陽性の進行・再発の固形癌、ALK融合遺伝子陽性の非小細胞肺癌にお | 訂正 | [添付文書（効能又は効果）：アレセンサカプセル150mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00065914、2026年9月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00065914)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 1 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 7 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

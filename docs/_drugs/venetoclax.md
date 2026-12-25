@@ -76,6 +76,31 @@ description: "Venetoclax：予測新適応症はHodgkins lymphoma（エビデン
 |------|-----|------|------|---------|
 | [35158929](https://pubmed.ncbi.nlm.nih.gov/35158929/) | 2022 | In vitro（基礎研究） | Cancers | CLL の腫瘍 B 細胞受容体 (BCR) の構造と機能の解析。未変異 IGHV（胚中心前由来、予後不良）と変異 IGHV（胚中心後由来、予後良好）の 2 つの主要サブセットを整理している。ベネトクラクスは検証対象外で、間接的な背景情報にとどまる |
 
+<!-- review:begin jp-lt-20261225-venetoclax-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Venetoclax を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT03768063](https://clinicaltrials.gov/study/NCT03768063) | A Study in Patients Previously Enrolled in a Genentech and/or F. Hoffmann-La Roche Ltd Sponsored Atezolizumab Study | Phase 3 | Active Not Recruiting | 1000 | Nagoya University Hospital • National Hospital Organization Shikoku Cancer Center • National Hospital Organization Kyushu Medical Center ほか 8 施設 | 2019-02-28 – 2028-07-05 |
+| [NCT05947851](https://clinicaltrials.gov/study/NCT05947851) | A Study of Nemtabrutinib Plus Venetoclax vs Venetoclax + Rituximab (VR) in Second-line (2L) + Relapsed/Refractory (R/R) Chronic Lymphocytic Leukemia/S… | Phase 3 | Recruiting | 735 | Hokkaido University Hospital ( Site 3000) • Kochi Medical School Hospital ( Site 3007) • Kindai University Hospital ( Site 3005) ほか 6 施設 | 2023-08-08 – 2035-07-01 |
+| [NCT06073821](https://clinicaltrials.gov/study/NCT06073821) | Study of Sonrotoclax (BGB-11417) Plus Zanubrutinib (BGB-3111) Compared With Venetoclax Plus Obinutuzumab in Participants With Chronic Lymphocytic Leuk… | Phase 3 | Active Not Recruiting | 652 | Aichi Cancer Center Hospital Clinical Oncology • Chiba Cancer Center • Nho Shikoku Cancer Center ほか 16 施設 | 2023-11-11 – 2032-12 |
+| [NCT04965493](https://clinicaltrials.gov/study/NCT04965493) | A Trial of Pirtobrutinib (LOXO-305) Plus Venetoclax and Rituximab (PVR) Versus Venetoclax and Rituximab (VR) in Previously Treated Chronic Lymphocytic… | Phase 3 | Active Not Recruiting | 600 | Tokyo Medical and Dental University Hospital • National Cancer Center Hospital East • University of Yamanashi Hospital ほか 7 施設 | 2021-09-20 – 2027-10 |
+| [NCT06852222](https://clinicaltrials.gov/study/NCT06852222) | A Study of Bleximenib, Venetoclax and Azacitidine For Treatment of Participants With Newly Diagnosed Acute Myeloid Leukemia (AML) | Phase 3 | Recruiting | 600 | Tokyo Metropolitan Cancer and Infectious Diseases Center Komagome Hospital • Kyushu University Hospital • Fukushima Medical University Hospital ほか 14 施設 | 2025-06-04 – 2029-08-15 |
+| [NCT04401748](https://clinicaltrials.gov/study/NCT04401748) | Study Of Venetoclax Tablet With Intravenous or Subcutaneous Azacitidine to Assess Change in Disease Activity In Adult Participants With Newly Diagnose… | Phase 3 | Active Not Recruiting | 531 | Nagoya University Hospital /ID# 221566 • University of Fukui Hospital /ID# 221568 • Kyushu University Hospital /ID# 223473 ほか 13 施設 | 2020-09-10 – 2027-07 |
+| [NCT04161885](https://clinicaltrials.gov/study/NCT04161885) | A Study Evaluating Safety and Efficacy of Venetoclax in Combination With Azacitidine Versus Standard of Care After Allogeneic Stem Cell Transplantatio… | Phase 3 | Terminated | 465 | Anjou Kousei Hospital /ID# 215857 • Japanese Red Cross Aichi Medical Center Nagoya Daiichi Hospital /ID# 215679 • University of Fukui Hospital /ID# 253383 ほか 23 施設 | 2020-02-26 – 2025-09-23 |
+| [NCT02993523](https://clinicaltrials.gov/study/NCT02993523) | A Study of Venetoclax in Combination With Azacitidine Versus Azacitidine in Treatment Naïve Participants With Acute Myeloid Leukemia Who Are Ineligibl… | Phase 3 | Active Not Recruiting | 443 | Aichi Cancer Center Hospital /ID# 200824 • University of Fukui Hospital /ID# 167432 • National Hospital Organization Kyushu Cancer Center /ID# 201111 ほか 16 施設 | 2017-02-02 – 2026-06-15 |
+| [NCT02755597](https://clinicaltrials.gov/study/NCT02755597) | A Study Evaluating Venetoclax (ABT-199) in Multiple Myeloma Subjects Who Are Receiving Bortezomib and Dexamethasone as Standard Therapy | Phase 3 | Completed | 291 | Nagoya City University Hospital /ID# 150943 • Kyushu University Hospital /ID# 150896 • Ogaki Municipal Hospital /ID# 150783 ほか 16 施設 | 2016-07-11 – 2022-08-15 |
+| [NCT03539744](https://clinicaltrials.gov/study/NCT03539744) | A Study Designed to Evaluate the Safety and Efficacy of Venetoclax Plus Dexamethasone (VenDex) Compared With Pomalidomide Plus Dexamethasone (PomDex)… | Phase 3 | Active Not Recruiting | 265 | Nagoya City University Hospital /ID# 170880 • The Jikei University Kashiwa Hospital /ID# 223031 • Kyushu University Hospital /ID# 171117 ほか 15 施設 | 2018-10-22 – 2027-11 |
+| [NCT04778397](https://clinicaltrials.gov/study/NCT04778397) | Study of Magrolimab in Combination With Azacitidine Versus Physician's Choice of Venetoclax in Combination With Azacitidine or Intensive Chemotherapy… | Phase 3 | Terminated | 258 | Hyogo Prefectural Amagasaki General Medical Center • Chiba Aoba Municipal Hospital • University of Yamanashi Hospital ほか 20 施設 | 2021-07-01 – 2024-03-25 |
+| [NCT06846671](https://clinicaltrials.gov/study/NCT06846671) | A Study of Tacabrutideg (BGB-16673) Compared to Investigator's Choice in Participants With Chronic Lymphocytic Leukemia or Small Lymphocytic Lymphoma… | Phase 3 | Recruiting | 250 | Aichi Cancer Center Hospital Clinical Oncology • Chiba Cancer Center • Nho Shikoku Cancer Center ほか 16 施設 | 2025-04-10 – 2030-02-14 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 33 件のうち 12 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-venetoclax-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -97,6 +122,23 @@ description: "Venetoclax：予測新適応症はHodgkins lymphoma（エビデン
 | 催吐性分類 | 低〜中等度（薬剤分類に基づく目安。添付文書で要確認） |
 | モニタリング項目 | CBC（好中球・血小板を含む）、腎機能、電解質、尿酸・LDH（腫瘍崩壊症候群の監視） |
 | 取り扱い防護 | 細胞毒性薬の取り扱い規程に準じた対応の要否を、添付文書および施設の規程で確認してください |
+
+<!-- review:begin jp-lf-20261225-venetoclax-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Venetoclax のデータには医薬品コードが 3 件あり、うち有効が 3 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠５０ｍｇ | 1 |
+| 規格・剤形 | 錠１０ｍｇ | 1 |
+| 規格・剤形 | 錠１００ｍｇ | 1 |
+| 単剤／配合剤 | 単剤 | 3 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 3 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-venetoclax-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -151,6 +193,8 @@ description: "Venetoclax：予測新適応症はHodgkins lymphoma（エビデン
 |------|------|------|------|
 | 2026-11-06 | 削除：「日本での承認整理の経緯と現在の供給・承認状況の確認」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→慢性リンパ性白血病（小リンパ球性リンパ腫を含む）／再発又は難治性のマントル細胞リンパ腫／急… | 訂正 | [添付文書（効能又は効果）：ベネクレクスタ錠10mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068275、2026年7月 改訂（第11版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068275)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 3 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 12 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -91,6 +91,25 @@ TxGNN モデルは**悪性高血圧性腎疾患 (malignant hypertensive renal di
 | [26291659](https://pubmed.ncbi.nlm.nih.gov/26291659/) | 2015 | Animal | Eur J Pharmacol | 慢性間欠的低酸素で誘発したラットの高血圧をカルベジロールが改善 |
 | [10950380](https://pubmed.ncbi.nlm.nih.gov/10950380/) | 2000 | Animal | J Cereb Blood Flow Metab | 一過性局所脳虚血モデルでカルベジロールが神経保護作用を示した |
 
+<!-- review:begin jp-lt-20261225-carvedilol-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Carvedilol を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT01155635](https://clinicaltrials.gov/study/NCT01155635) | Carvedilol Post-intervention Long-term Administration in Large-scale Trial | Phase 4 | Completed | 801 | Division of Cardiology, Kyoto University Hospital | 2010-07 – 2017-03 |
+| [NCT01243827](https://clinicaltrials.gov/study/NCT01243827) | Comparison of Effect of cARvedilol Compared To bISoprolol on cenTral Pulse Pressure in Hypertension (ARTIST) Study | Phase 4 | Unknown | 200 | Iwakuni City Medical Center | 2010-11 – 2013-04 |
+| [NCT00606775](https://clinicaltrials.gov/study/NCT00606775) | The Preventive Efficacy of Carvedilol on Cardiac Dysfunction in Duchenne Muscular Dystrophy | Phase 4 | Unknown | 60 | Suzuka Hospial | 2007-12 – 2012-12 |
+| [NCT00198614](https://clinicaltrials.gov/study/NCT00198614) | Carvedilol Versus Metoprolol for the Prevention of Atrial Fibrillation After Off-Pump Coronary Bypass Surgery | N/A | Completed | 650 | National Cardiovascular Center | 2005-01 |
+| [NCT02137733](https://clinicaltrials.gov/study/NCT02137733) | The Cardiac Insufficiency BIsoprolol Study in Japanese Patients With Chronic Heart Failure (CIBIS-J) | N/A | Unknown | 220 | Banbuntane Hotokukai Hospital • Chukyo Hospital • Nagoya City University Hospital ほか 107 施設 | 2013-06 |
+| [NCT00742508](https://clinicaltrials.gov/study/NCT00742508) | A Phase I/II Clinical Study of SK&F-105517-D in Japanese Patients With Chronic Heart Failure | Phase 1 | Completed | 41 | GSK Investigational Site | 2008-08-28 – 2009-08-21 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 6 件のうち 6 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-carvedilol-1 -->
+
 ## 日本市販情報
 
 件数と状態はクイック概要と下表のとおりです。以下は主な承認です。
@@ -114,6 +133,29 @@ TxGNN モデルは**悪性高血圧性腎疾患 (malignant hypertensive renal di
 データには承認の一部のみが含まれています。上表はそのうち 5 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-carvedilol-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Carvedilol のデータには医薬品コードが 21 件あり、うち有効が 20 件、薬価基準から削除済みが 1 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠２０ｍｇ「ニプロ」 | 1 |
+| 規格・剤形 | 錠２．５ｍｇ「Ｍｅ」 | 1 |
+| 規格・剤形 | 錠１０ｍｇ「トーワ」 | 1 |
+| 規格・剤形 | 錠１．２５ｍｇ「トーワ」 | 1 |
+| 規格・剤形 | 錠２．５ｍｇ「トーワ」 | 1 |
+| 規格・剤形 | 錠２．５ｍｇ「ＤＳＥＰ」 | 1 |
+| 規格・剤形 | 錠１０ｍｇ「ニプロ」 | 1 |
+| 規格・剤形 | 錠１０ｍｇ「ＮＩＧ」 | 1 |
+| 規格・剤形 | ほか 12 種類 | 12 |
+| 単剤／配合剤 | 単剤 | 20 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 20 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-carvedilol-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -159,6 +201,8 @@ TxGNN モデルは**悪性高血圧性腎疾患 (malignant hypertensive renal di
 | 2026-12-01 | 「日本ではカルベジロールの有効な承認が 20 件あり、販売されています。」→件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | クイック概要「既存適応症」：本態性高血圧症、狭心症、拡張型心筋症、頻脈性心房細動（血圧降下薬、α1β遮断薬）→本態性高血圧症（軽症〜中等症）、腎実質性高血圧症、狭心症、虚血性心疾患又は拡張型… | 訂正 | [添付文書（効能または効果）：アーチスト錠1.25mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00049146）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00049146)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | ページ説明（description）の既存適応症：本態性高血圧症、狭心症、拡張型心筋症、頻脈性心房細動（血圧降下薬、α1β遮断薬）→本態性高血圧症（軽症〜中等症）、腎実質性高血圧症、狭心症、虚血性心疾患又は拡張型… | 訂正 | [添付文書（効能または効果）：アーチスト錠1.25mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00049146）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00049146)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 20 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 6 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

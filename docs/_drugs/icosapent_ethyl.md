@@ -61,6 +61,22 @@ TxGNN モデルは**ヘモグロビン異常症 (hemoglobinopathy)** に有効�
 
 ただし、この関連性は TxGNN の予測（スコア 0.9909）と機序からの推論に基づくものです。臨床・文献による裏付けはまだありません。
 
+<!-- review:begin jp-lt-20261225-icosapent_ethyl-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Icosapent Ethyl を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT00231738](https://clinicaltrials.gov/study/NCT00231738) | Protective Effect of EPA on Cardiovascular Events | Phase 4 | Completed | 18000 | Kobe University Graduate School of Medicine Cardiovascular and Respiratory Medicine Division, Department of Internal Medicine | 1996-11 – 2004-11 |
+| [NCT00839449](https://clinicaltrials.gov/study/NCT00839449) | Eicosapentaenoic Acid Cerebral Vasospasm Therapy Study | Phase 4 | Completed | 200 | Ootemachi Hospital • Nakamura Memorial Hospital • Iwate Medical University ほか 2 施設 | 2004-12 – 2008-12 |
+| [NCT03693131](https://clinicaltrials.gov/study/NCT03693131) | Efficacy of MND-2119 in Participants With Hypertriglyceridemia | Phase 3 | Completed | 580 | Mochida Investigational sites | 2018-10-27 – 2019-06-29 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 3 件のうち 3 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-icosapent_ethyl-1 -->
+
 ## 日本市販情報
 
 件数と状態はクイック概要と下表のとおりです。代表的なものを示します。
@@ -84,6 +100,29 @@ TxGNN モデルは**ヘモグロビン異常症 (hemoglobinopathy)** に有効�
 データには承認の一部のみが含まれています。上表はそのうち 5 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-icosapent_ethyl-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Icosapent Ethyl のデータには医薬品コードが 20 件あり、うち有効が 19 件、薬価基準から削除済みが 1 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | カプセル | 2 |
+| 規格・剤形 | カプセル３００ｍｇ「モチダ」 | 1 |
+| 規格・剤形 | カプセル３００ｍｇ「日医工」 | 1 |
+| 規格・剤形 | カプセル９００ｍｇ「日医工」 | 1 |
+| 規格・剤形 | カプセル３００ｍｇ「ＴＣ」 | 1 |
+| 規格・剤形 | カプセル９００ｍｇ「ＴＣ」 | 1 |
+| 規格・剤形 | カプセル６００ｍｇ「モチダ」 | 1 |
+| 規格・剤形 | カプセル９００ｍｇ「サワイ」 | 1 |
+| 規格・剤形 | ほか 6 種類 | 6 |
+| 単剤／配合剤 | 単剤 | 19 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 19 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-icosapent_ethyl-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -127,6 +166,8 @@ TxGNN モデルは**ヘモグロビン異常症 (hemoglobinopathy)** に有効�
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Icosapent (icosapent ethyl) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cc28828d-beab-45cc-a3b6-151c5fee3924) |
 | 2026-12-01 | 「日本で現在有効な承認は 20 件あります。」→件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | 「日本では有効な承認が 20 件ありますが、添付文書ベースの安全性情報は未取得…」→添付文書ベースの安全性情報は未取得のため、現時点では先に進められません。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 19 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 3 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

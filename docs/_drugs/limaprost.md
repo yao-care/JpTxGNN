@@ -94,6 +94,25 @@ TxGNN モデルは**遺伝性フォンヴィレブランド病 (hereditary von W
 
 <!-- review:end jp-lic-20261117-limaprost-1 -->
 
+<!-- review:begin jp-lf-20261225-limaprost-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Limaprost のデータには医薬品コードが 9 件あり、うち有効が 8 件、薬価基準から削除済みが 1 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠５μｇ「日医工」 | 2 |
+| 規格・剤形 | 錠５μｇ「サワイ」 | 2 |
+| 規格・剤形 | 錠５μｇ「ＳＮ」 | 2 |
+| 規格・剤形 | 錠 | 1 |
+| 規格・剤形 | 錠５μｇ | 1 |
+| 単剤／配合剤 | 単剤 | 8 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 8 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-limaprost-1 -->
+
 ## 安全性に関する考慮事項
 
 - **出血リスク（薬理作用に基づく懸念）**：リマプロストは血小板凝集を抑制するため、フォンヴィレブランド病のような出血性疾患では出血を悪化させる可能性があります。
@@ -138,6 +157,7 @@ TxGNN モデルは**遺伝性フォンヴィレブランド病 (hereditary von W
 | 2026-11-06 | 削除：「日本での承認取消の経緯の確認」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-17 | 訂正：承認の件数・状態を医薬品マスターの最新収載状況に合わせました | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-11-17 | 訂正：承認の件数・状態を医薬品マスターの最新収載状況に合わせました | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 8 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
 
 <!-- review:end log -->
 

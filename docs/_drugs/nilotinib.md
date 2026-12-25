@@ -68,6 +68,31 @@ TxGNN モデルは**隆起性皮膚線維肉腫 (Dermatofibrosarcoma protuberans
 |------|-----|------|------|---------|
 | [29408302](https://pubmed.ncbi.nlm.nih.gov/29408302/) | 2018 | Review | Pharmacological research | 低分子 PDGFR 阻害薬の腫瘍性疾患への役割を整理した総説。PDGF/PDGFR シグナルが腫瘍増殖に関わることを解説 |
 
+<!-- review:begin jp-lt-20261225-nilotinib-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Nilotinib を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT04877522](https://clinicaltrials.gov/study/NCT04877522) | Asciminib Roll-over Study | Phase 4 | Recruiting | 347 | Novartis Investigative Site | 2022-08-30 – 2030-08-30 |
+| [NCT01043874](https://clinicaltrials.gov/study/NCT01043874) | Study to Evaluate Nilotinib in Chronic Myelogenous Leukemia (CML) Patients With SubOptimal Response | Phase 4 | Completed | 45 | Novartis Investigative Site | 2009-12 – 2014-01 |
+| [NCT00471497](https://clinicaltrials.gov/study/NCT00471497) | A Study of Imatinib Versus Nilotinib in Adult Patients With Newly Diagnosed Philadelphia Chromosome Positive (Ph+) Chronic Myelogenous Leukemia in Chr… | Phase 3 | Completed | 846 | Novartis Investigative Site | 2007-07-31 – 2019-08-21 |
+| [NCT00785785](https://clinicaltrials.gov/study/NCT00785785) | A Study of Nilotinib Versus Imatinib in GIST Patients | Phase 3 | Completed | 644 | Novartis Investigative Site | 2009-03 – 2014-10 |
+| [NCT04971226](https://clinicaltrials.gov/study/NCT04971226) | A Study of Oral Asciminib Versus Other TKIs in Adult Patients With Newly Diagnosed Ph+ CML-CP | Phase 3 | Active Not Recruiting | 405 | Novartis Investigative Site | 2021-10-06 – 2031-01-18 |
+| [NCT00519090](https://clinicaltrials.gov/study/NCT00519090) | Nilotinib vs Imatinib in Adult Patients With Philadelphia (Ph+) Chronic Myelogenous Leukemia in Chronic Phase (CML-CP) | Phase 3 | Terminated | 6 | Novartis Investigative Site | 2007-10 – 2008-10 |
+| [NCT01784068](https://clinicaltrials.gov/study/NCT01784068) | Nilotinib Treatment-free Remission Study in CML (Chronic Myeloid Leukemia) Patients | Phase 2 | Completed | 215 | Novartis Investigative Site | 2013-03-19 – 2025-01-23 |
+| [NCT01698905](https://clinicaltrials.gov/study/NCT01698905) | Treatment-free Remission After Achieving Sustained MR4.5 on Nilotinib (ENESTop) | Phase 2 | Completed | 163 | Novartis Investigative Site | 2012-12-20 – 2025-01-29 |
+| [NCT01844765](https://clinicaltrials.gov/study/NCT01844765) | Open Label, Phase II Study to Evaluate Efficacy and Safety of Oral Nilotinib in Philadelphia Positive (Ph+) Chronic Myelogenous Leukemia (CML) Pediatr… | Phase 2 | Completed | 59 | Novartis Investigative Site | 2013-08-20 – 2020-08-28 |
+| [NCT00384228](https://clinicaltrials.gov/study/NCT00384228) | A Phase l/ll Study of AMN107 in Adult Patients With Glivec-intolerant CML or Relapsed-refractory Ph+ALL | Phase 1/2 | Completed | 42 | Novartis Investigative Site | 2005-05 |
+| [NCT01279473](https://clinicaltrials.gov/study/NCT01279473) | Study to Evaluate Nilotinib in Adult Patients With Imatinib-resistant or Imatinib-intolerant Chronic Myelogenous Leukemia (CML), or Relapse/Refractory… | Phase 1/2 | Completed | 42 | Novartis Investigative Site | 2005-08 |
+| [NCT01863745](https://clinicaltrials.gov/study/NCT01863745) | Nilotinib Roll-over Protocol for Patients in Novartis-sponsored Nilotinib Study and Benefiting From Nilotinib Treatment | Phase 2 | Completed | 15 | Novartis Investigative Site | 2013-06-25 – 2023-10-02 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 13 件のうち 12 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-nilotinib-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -89,6 +114,25 @@ TxGNN モデルは**隆起性皮膚線維肉腫 (Dermatofibrosarcoma protuberans
 | 催吐性分類 | 添付文書の警告および注意事項を参照してください |
 | モニタリング項目 | CBC、肝機能、血糖、電解質（カリウム、カルシウム、リン）、心電図（QT 間隔） |
 | 取り扱い防護 | 添付文書の警告および注意事項を参照してください |
+
+<!-- review:begin jp-lf-20261225-nilotinib-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Nilotinib のデータには医薬品コードが 5 件あり、うち有効が 5 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | カプセル５０ｍｇ | 1 |
+| 規格・剤形 | カプセル２００ｍｇ | 1 |
+| 規格・剤形 | カプセル１５０ｍｇ | 1 |
+| 規格・剤形 | カプセル１５０ｍｇ「サワイ」 | 1 |
+| 規格・剤形 | カプセル２００ｍｇ「サワイ」 | 1 |
+| 単剤／配合剤 | 単剤 | 5 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 5 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-nilotinib-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -140,6 +184,8 @@ TxGNN の予測スコアは高いものの、裏付けは PDGFR 阻害薬に関�
 | 2026-11-06 | 削除：「また、日本での承認は取り消されており、添付文書ベースの安全性情報も確認できていません」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-06 | 削除：「日本での承認取り消しの経緯の確認と、再導入の可能性の検討」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Cavhanza (nilotinib) prescribing information, Cycle Pharmaceuticals Ltd](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=98b197ea-bca4-427e-8737-97f70a3262bc) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 5 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 12 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

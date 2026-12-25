@@ -76,6 +76,26 @@ TxGNN モデルは**内臓カルシフィラキシス (visceral calciphylaxis)**
 
 現在、関連する文献はありません。
 
+<!-- review:begin jp-lt-20261225-latanoprost-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Latanoprost を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT05495061](https://clinicaltrials.gov/study/NCT05495061) | A Comparative Confirmatory Study of STN1012600 in Subjects With Primary Open Angle Glaucoma or Ocular Hypertension | Phase 3 | Completed | 325 | Eyecare Nagoya • Kitanagoya Eye Clinic • Takahashi Eye Clinic ほか 41 施設 | 2022-08-09 – 2023-04-18 |
+| [NCT02623738](https://clinicaltrials.gov/study/NCT02623738) | A Study Assessing the Efficacy and Safety of DE-117 Ophthalmic Solution in Subjects With Primary Open Angle Glaucoma or Ocular Hypertension -AYAME Stu… | Phase 2/3 | Completed | 253 | Tokyo, Osaka | 2015-12-06 – 2017-02-10 |
+| [NCT02105272](https://clinicaltrials.gov/study/NCT02105272) | Efficacy and Safety Study of OPC-1085EL Ophthalmic Solution in Subjects With Glaucoma or Ocular Hypertension | Phase 3 | Completed | 237 | Kansai Region | 2014-04 – 2015-03 |
+| [NCT02822742](https://clinicaltrials.gov/study/NCT02822742) | A Study Assessing the Safety and Efficacy of DE-117 in Subjects With POAG or OH Who Are Non-/Low-responders to Latanoprost: FUJI Study | Phase 3 | Completed | 26 | Tokyo | 2016-07-02 – 2017-04-28 |
+| [NCT03216902](https://clinicaltrials.gov/study/NCT03216902) | A Phase IIb Safety and Efficacy Study of DE-126 Ophthalmic Solution in Primary Open-Angle Glaucoma or Ocular Hypertension- Angel Study | Phase 2 | Completed | 241 | Murakami Karindoh Hospital • Nagasaka Eye Clinic • Sugiura Eye Clinic ほか 2 施設 | 2017-07-25 – 2018-02-27 |
+| [NCT00595101](https://clinicaltrials.gov/study/NCT00595101) | A Phase 2, Dose Finding Study of PF-03187207 in Patients With Primary Open Angle Glaucoma or Ocular Hypertension. | Phase 2 | Completed | 117 | Pfizer Investigational Site | 2007-12 – 2008-06 |
+| [NCT02108288](https://clinicaltrials.gov/study/NCT02108288) | Pharmacokinetic Study of OPC-1085EL Ophthalmic Solution in Healthy Male Adult Volunteers | Phase 1 | Completed | 30 | Kansai Region | 2014-04 – 2014-08 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 7 件のうち 7 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-latanoprost-1 -->
+
 ## 日本市販情報
 
 日本では単一成分製剤として多数の製品が承認されています。主なものは以下のとおりです。
@@ -93,6 +113,30 @@ TxGNN モデルは**内臓カルシフィラキシス (visceral calciphylaxis)**
 データには承認の一部のみが含まれています。上表はそのうち 5 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-latanoprost-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Latanoprost のデータには医薬品コードが 20 件あり、うち有効が 19 件、薬価基準から削除済みが 1 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 液 | 1 |
+| 規格・剤形 | 液０．００５％「ニットー」 | 1 |
+| 規格・剤形 | 液０．００５％「ＮＰ」 | 1 |
+| 規格・剤形 | 液０．００５％「ケミファ」 | 1 |
+| 規格・剤形 | 液０．００５％「センジュ」 | 1 |
+| 規格・剤形 | 液０．００５％「ＴＯＡ」 | 1 |
+| 規格・剤形 | 液０．００５％「科研」 | 1 |
+| 規格・剤形 | 液０．００５％「日点」 | 1 |
+| 規格・剤形 | ほか 11 種類 | 11 |
+| 単剤／配合剤 | 単剤 | 15 |
+| 単剤／配合剤 | 配合剤 | 4 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 19 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-latanoprost-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -124,6 +168,8 @@ TxGNN モデルは**内臓カルシフィラキシス (visceral calciphylaxis)**
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Xelpros (latanoprost) prescribing information, Sun Pharmaceutical Industries, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=34ad5cf6-4df0-4104-bddd-4c7631133ded) |
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→緑内障、高眼圧症… | 訂正 | [添付文書（効能又は効果）：ラタノプロスト点眼液0.005％「ケミファ」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00058610、2024年3月 改訂（第1版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00058610)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 19 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 7 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

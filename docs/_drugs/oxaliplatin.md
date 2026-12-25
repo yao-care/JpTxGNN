@@ -93,6 +93,31 @@ TxGNN モデルは**悪性胸膜中皮腫 (Malignant Pleural Mesothelioma)** に
 | [31455014](https://pubmed.ncbi.nlm.nih.gov/31455014/) | 2019 | 基礎研究 | Int J Mol Sci | オキサリプラチンなどが免疫チェックポイント発現に与える影響を検討 |
 | [10936465](https://pubmed.ncbi.nlm.nih.gov/10936465/) | 2000 | Review | Crit Rev Oncol Hematol | オキサリプラチンの臨床活性のレビュー |
 
+<!-- review:begin jp-lt-20261225-oxaliplatin-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Oxaliplatin を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT07431281](https://clinicaltrials.gov/study/NCT07431281) | Sonesitatug Vedotin in Combination With Capecitabine With or Without Rilvegostomig in Participants With Advanced or Metastatic Gastric, Gastroesophage… | Phase 3 | Recruiting | 2130 | Research Site | 2026-02-03 – 2031-10-27 |
+| [NCT02872116](https://clinicaltrials.gov/study/NCT02872116) | Efficacy Study of Nivolumab Plus Ipilimumab or Nivolumab Plus Chemotherapy Against Chemotherapy in Stomach Cancer or Stomach/Esophagus Junction Cancer | Phase 3 | Completed | 2031 | Local Institution - 0130 • Local Institution - 0128 • Local Institution - 0125 ほか 7 施設 | 2016-10-12 – 2024-06-06 |
+| [NCT03675737](https://clinicaltrials.gov/study/NCT03675737) | Pembrolizumab (MK-3475) Plus Chemotherapy Versus Placebo Plus Chemotherapy in Participants Gastric or Gastroesophageal Junction (GEJ) Adenocarcinoma (… | Phase 3 | Completed | 1579 | Aichi Cancer Center Hospital ( Site 2619) • National Cancer Center Hospital East ( Site 2617) • Hyogo Cancer Center ( Site 2604) ほか 17 施設 | 2018-11-08 – 2025-03-03 |
+| [NCT05568095](https://clinicaltrials.gov/study/NCT05568095) | A Clinical Trial of a New Combination Treatment, Domvanalimab and Zimberelimab, Plus Chemotherapy, for People With an Upper Gastrointestinal Tract Can… | Phase 3 | Completed | 1040 | Research Site | 2022-11-21 – 2026-08-28 |
+| [NCT03221426](https://clinicaltrials.gov/study/NCT03221426) | Study of Pembrolizumab (MK-3475) Plus Chemotherapy Versus Placebo Plus Chemotherapy in Participants With Gastric or Gastroesophageal Junction (GEJ) Ad… | Phase 3 | Completed | 1007 | Aichi Cancer Center Hospital ( Site 0165) • National Cancer Center Hospital East ( Site 0178) • National Hospital Organization Shikoku Cancer Center ( Site 0186) ほか 27 施設 | 2017-10-09 – 2025-04-23 |
+| [NCT06662786](https://clinicaltrials.gov/study/NCT06662786) | A Study of Amivantamab and mFOLFOX6 or FOLFIRI Versus Cetuximab and mFOLFOX6 or FOLFIRI as First-line Treatment in Participants With KRAS/NRAS and BRA… | Phase 3 | Recruiting | 1000 | Chiba Cancer Center • National Cancer Center Hospital • National Cancer Center Hospital East ほか 6 施設 | 2024-10-18 – 2032-01-20 |
+| [NCT03777657](https://clinicaltrials.gov/study/NCT03777657) | Tislelizumab in Combination With Chemotherapy as First-Line Treatment in Adults With Inoperable, Locally Advanced or Metastatic Gastric, or Gastroesop… | Phase 3 | Completed | 997 | Chiba Cancer Center • Tesshokai Kameda General Hospital • Nho Shikoku Cancer Center ほか 20 施設 | 2018-12-13 – 2024-08-27 |
+| [NCT05152147](https://clinicaltrials.gov/study/NCT05152147) | A Study of Zanidatamab in Combination With Chemotherapy Plus or Minus Tislelizumab in Patients With HER2-positive Advanced or Metastatic Gastric and E… | Phase 3 | Active Not Recruiting | 920 | Chiba Cancer Center • National Cancer Center Hospital East • Gifu University Hospital ほか 19 施設 | 2021-12-02 – 2027-09-30 |
+| [NCT07490301](https://clinicaltrials.gov/study/NCT07490301) | A Study to Assess Intravenous (IV) Telisotuzumab Adizutecan in Combination With Fluorouracil, Folinic Acid, and Oxaliplatin (FOLFOX) Compared to Stand… | Phase 2/3 | Recruiting | 900 | The Cancer Institute Hospital Of Japanese Foundation for Cancer Research /ID# 280140 | 2026-04-30 – 2031-06 |
+| [NCT04662710](https://clinicaltrials.gov/study/NCT04662710) | Efficacy and Safety of Lenvatinib (E7080/MK-7902) Plus Pembrolizumab (MK-3475) Plus Chemotherapy in Participants With Advanced/Metastatic Gastroesopha… | Phase 3 | Completed | 895 | Aichi Cancer Center Hospital ( Site 2603) • National Cancer Center Hospital East ( Site 2601) • National Hospital Organization Shikoku Cancer Center ( Site 2610) ほか 13 施設 | 2020-12-30 – 2026-03-30 |
+| [NCT04949256](https://clinicaltrials.gov/study/NCT04949256) | Efficacy and Safety of Pembrolizumab (MK-3475) Plus Lenvatinib (E7080/MK-7902) Plus Chemotherapy in Participants With Metastatic Esophageal Carcinoma… | Phase 3 | Terminated | 863 | Aichi Cancer Center Hospital ( Site 9006) • Chiba Cancer Center ( Site 9023) • National Cancer Center Hospital East ( Site 9002) ほか 24 施設 | 2021-07-28 – 2026-05-20 |
+| [NCT04607421](https://clinicaltrials.gov/study/NCT04607421) | A Study of Encorafenib Plus Cetuximab With or Without Chemotherapy in People With Previously Untreated Metastatic Colorectal Cancer | Phase 3 | Active Not Recruiting | 841 | Chiba cancer center • National Cancer Center Hospital East • Hokkaido University Hospital ほか 16 施設 | 2020-12-21 – 2027-07-29 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 94 件のうち 12 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-oxaliplatin-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -120,6 +145,29 @@ TxGNN モデルは**悪性胸膜中皮腫 (Malignant Pleural Mesothelioma)** に
 | 取り扱い防護 | 細胞毒性薬取り扱い規程に従う必要あり |
 
 詳細は添付文書の警告および注意事項を参照してください。
+
+<!-- review:begin jp-lf-20261225-oxaliplatin-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Oxaliplatin のデータには医薬品コードが 26 件あり、うち有効が 24 件、薬価基準から削除済みが 2 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 注射液 | 2 |
+| 規格・剤形 | 注液１００ｍｇ ２０ｍＬ | 1 |
+| 規格・剤形 | 注液２００ｍｇ ４０ｍＬ（選） | 1 |
+| 規格・剤形 | 注液５０ｍｇ １０ｍＬ | 1 |
+| 規格・剤形 | 注液２００ｍｇ ４０ｍＬ | 1 |
+| 規格・剤形 | 注液５０ｍｇ「ＤＳＥＰ」 １０ｍＬ | 1 |
+| 規格・剤形 | 注液１００ｍｇ「ＤＳＥＰ」 ２０ｍＬ | 1 |
+| 規格・剤形 | 注５０ｍｇ「トーワ」 １０ｍＬ | 1 |
+| 規格・剤形 | ほか 15 種類 | 15 |
+| 単剤／配合剤 | 単剤 | 24 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 24 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-oxaliplatin-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -164,6 +212,8 @@ TxGNN モデルは**悪性胸膜中皮腫 (Malignant Pleural Mesothelioma)** に
 | 2026-11-17 | 表：671932301 は有効ではなく薬価基準から削除済み | プログラム生成の承認情報表に置き換え（元の対応：訂正） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: oxaliplatin prescribing information, Gland Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6f89dc3-a594-4b5b-8728-272e20c1ecb5) |
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→治癒切除不能な進行・再発の結腸・直腸癌／結腸癌における術後補助療法／治癒切除不能な膵癌／胃… | 訂正 | [添付文書（効能又は効果）：エルプラット点滴静注液50mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00061271、2025年9月 改訂（第6版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00061271)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 24 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 12 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

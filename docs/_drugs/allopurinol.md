@@ -81,6 +81,20 @@ TxGNN モデルは**肝性ポルフィリン症 (Hepatic Porphyria)** に有効�
 | [31443750](https://pubmed.ncbi.nlm.nih.gov/31443750/) | 2019 | Review | Medical Hypotheses | トリプトファンやトリプトファン 2,3-ジオキシゲナーゼ阻害による ALAS1 の代謝的制御を、急性肝性ポルフィリン症の治療仮説として提案（アロプリノールを直接検討したものではない） |
 | [1567472](https://pubmed.ncbi.nlm.nih.gov/1567472/) | 1992 | 動物研究 | Biochemical Pharmacology | カルバマゼピンがラット肝のヘム代謝に影響し、肝性ポルフィリン症を悪化させうることを検討 |
 
+<!-- review:begin jp-lt-20261225-allopurinol-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Allopurinol を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT02078219](https://clinicaltrials.gov/study/NCT02078219) | Phase II Dose Finding Study of RDEA3170 Versus Placebo in Japanese Patients With Gout or Asymptomatic Hyperuricemia | Phase 2 | Completed | 204 | Research Site | 2014-01-05 – 2015-03-13 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 1 件のうち 1 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-allopurinol-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -98,6 +112,29 @@ TxGNN モデルは**肝性ポルフィリン症 (Hepatic Porphyria)** に有効�
 <!-- licenses:end -->
 
 承認は少なくとも 20 件で、上の表は一部です。すべて単剤の経口錠剤です。
+
+<!-- review:begin jp-lf-20261225-allopurinol-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Allopurinol のデータには医薬品コードが 20 件あり、うち有効が 18 件、薬価基準から削除済みが 2 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠１００ｍｇ「ＴＣＫ」 | 1 |
+| 規格・剤形 | 錠５０ｍｇ「アメル」 | 1 |
+| 規格・剤形 | 錠１００ｍｇ「タカタ」 | 1 |
+| 規格・剤形 | 錠５０ｍｇ「ＮＩＧ」 | 1 |
+| 規格・剤形 | 錠５０ｍｇ「ＤＳＰ」 | 1 |
+| 規格・剤形 | 錠１００ｍｇ「サワイ」 | 1 |
+| 規格・剤形 | 錠５０ｍｇ「杏林」 | 1 |
+| 規格・剤形 | 錠１００ｍｇ「ツルハラ」 | 1 |
+| 規格・剤形 | ほか 10 種類 | 10 |
+| 単剤／配合剤 | 単剤 | 18 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 18 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-allopurinol-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -136,6 +173,8 @@ TxGNN モデルは**肝性ポルフィリン症 (Hepatic Porphyria)** に有効�
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Aloprim (allopurinol) prescribing information, Mylan Institutional LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10cc918f-aa44-415b-932d-2404695ac449) |
 | 2026-12-01 | クイック概要「既存適応症」：痛風（尿酸生合成抑制薬、キサンチンオキシダーゼ阻害薬）→痛風、高尿酸血症を伴う高血圧症における高尿酸血症の是正 | 訂正 | [添付文書（効能または効果）：アロプリノール錠50mg「アメル」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00072103）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00072103)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | ページ説明（description）の既存適応症：痛風（尿酸生合成抑制薬、キサンチンオキシダーゼ阻害薬）→痛風、高尿酸血症を伴う高血圧症における高尿酸血症の是正 | 訂正 | [添付文書（効能または効果）：アロプリノール錠50mg「アメル」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00072103）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00072103)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 18 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 1 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

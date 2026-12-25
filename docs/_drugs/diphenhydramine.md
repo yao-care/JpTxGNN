@@ -66,6 +66,26 @@ TxGNN モデルは**酒さ性結膜炎 (Rosacea Conjunctivitis)** に有効で�
 
 ただし、酒さ性結膜炎（眼型酒さ）の主な原因は、マイボーム腺機能不全、自然免疫の活性化、炎症です。ヒスタミン経路との関連は間接的にとどまります。今回の予測は TxGNN のスコア（0.992）に基づくもので、臨床的・文献的な裏付けはありません。
 
+<!-- review:begin jp-lt-20261225-diphenhydramine-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Diphenhydramine を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT02441894](https://clinicaltrials.gov/study/NCT02441894) | Combination of Cabazitaxel With Prednisolone With Primary Prophylaxis With PEG-G-CSF in Treatment of Patients With Prostate Cancer | Phase 4 | Completed | 21 | Investigational Site Number 392004 • Investigational Site Number 392008 • Investigational Site Number 392007 ほか 5 施設 | 2015-04 – 2016-11 |
+| [NCT05405166](https://clinicaltrials.gov/study/NCT05405166) | SC Versus IV Isatuximab in Combination With Pomalidomide and Dexamethasone in RRMM | Phase 3 | Active Not Recruiting | 531 | Investigational Site Number : 3920001 • Investigational Site Number : 3920007 • Investigational Site Number : 3920005 ほか 7 施設 | 2022-06-23 – 2027-10-22 |
+| [NCT07570173](https://clinicaltrials.gov/study/NCT07570173) | A Clinical Trial of MK-1045 in People With B-cell Acute Lymphoblastic Leukemia (MK-1045-005) | Phase 2/3 | Recruiting | 340 | Tokyo Metropolitan Komagome Hospital ( Site 2106) • Toranomon Hospital ( Site 2101) | 2026-05-18 – 2033-10-18 |
+| [NCT04270409](https://clinicaltrials.gov/study/NCT04270409) | Isatuximab in Combination With Lenalidomide and Dexamethasone in High-risk Smoldering Multiple Myeloma | Phase 3 | Active Not Recruiting | 337 | Investigational Site Number :3920002 • Investigational Site Number :3920006 • Investigational Site Number :3920008 ほか 4 施設 | 2020-06-16 – 2033-10-21 |
+| [NCT05627557](https://clinicaltrials.gov/study/NCT05627557) | A Study to Evaluate the Efficacy and Safety of Obinutuzumab Versus MMF in Participants With Childhood Onset Idiopathic Nephrotic Syndrome | Phase 3 | Completed | 85 | Tokyo Metropolitan Children's Medical Center • Kobe University Hospital • Shiga University Of Medical Science Hospital ほか 4 施設 | 2023-03-29 – 2026-08-27 |
+| [NCT05704049](https://clinicaltrials.gov/study/NCT05704049) | A Study to Investigate Subcutaneous Isatuximab in Combination With Carfilzomib and Dexamethasone in Adult Participants With Relapsed and/or Refractory… | Phase 2 | Active Not Recruiting | 118 | Investigational Site Number : 3920001 • Investigational Site Number : 3920002 | 2023-04-05 – 2028-05-12 |
+| [NCT03324113](https://clinicaltrials.gov/study/NCT03324113) | Evaluation of SAR408701 in Japanese Patients With Advanced Malignant Solid Tumors | Phase 1 | Completed | 34 | Investigational Site Number : 3920002 • Investigational Site Number : 3920003 • Investigational Site Number : 3920001 | 2017-10-17 – 2022-12-26 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 7 件のうち 7 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-diphenhydramine-1 -->
+
 ## 日本市販情報
 
 現在、有効な承認と薬価基準から削除済みの承認があり（件数はクイック概要を参照）、国内で販売されています。
@@ -89,6 +109,27 @@ TxGNN モデルは**酒さ性結膜炎 (Rosacea Conjunctivitis)** に有効で�
 上表はデータ上の 8 件のうち 5 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-diphenhydramine-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Diphenhydramine のデータには医薬品コードが 8 件あり、うち有効が 7 件、薬価基準から削除済みが 1 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 注３０ｍｇ「日新」 １．５％２ｍＬ | 1 |
+| 規格・剤形 | クリーム１％ | 1 |
+| 規格・剤形 | 注１０ｍｇ「日新」 １％１ｍＬ | 1 |
+| 規格・剤形 | シロップ | 1 |
+| 規格・剤形 | 軟膏 | 1 |
+| 規格・剤形 | 錠１０ｍｇ | 1 |
+| 単剤／配合剤 | 単剤 | 6 |
+| 単剤／配合剤 | 配合剤 | 1 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 7 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-diphenhydramine-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -139,6 +180,8 @@ TxGNN モデルは**酒さ性結膜炎 (Rosacea Conjunctivitis)** に有効で�
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: diphenhydramine hydrochloride prescribing information, Henry Schein, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=af972e71-62ab-40c6-925a-cbcb4d6720a4) |
 | 2026-12-01 | クイック概要「既存適応症」：アレルギー性鼻炎（抗アレルギー薬、H1 受容体拮抗薬）→じん麻疹、皮膚疾患に伴うそう痒（湿疹・皮膚炎）、枯草熱、アレルギー性鼻炎、血管運… | 訂正 | [添付文書（効能または効果）：レスタミンコーワ錠10mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00056340）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00056340)；[添付文書（効能または効果）：ジフェンヒドラミン塩酸塩注10mg「日新」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00065651）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00065651)；[添付文書（効能または効果）：レスタミンコーワクリーム1％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055011）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055011)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | ページ説明（description）の既存適応症：アレルギー性鼻炎（抗アレルギー薬、H1 受容体拮抗薬）→じん麻疹、皮膚疾患に伴うそう痒、枯草熱、アレルギー性鼻炎、血管運動性鼻炎など | 訂正 | [添付文書（効能または効果）：レスタミンコーワ錠10mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00056340）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00056340)；[添付文書（効能または効果）：ジフェンヒドラミン塩酸塩注10mg「日新」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00065651）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00065651)；[添付文書（効能または効果）：レスタミンコーワクリーム1％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055011）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055011)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 7 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 7 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

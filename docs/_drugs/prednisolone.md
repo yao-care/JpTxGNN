@@ -76,6 +76,31 @@ TxGNN モデルは**円形脱毛症 (alopecia areata)** に有効である可能
 | [32779249](https://pubmed.ncbi.nlm.nih.gov/32779249/) | 2020 | 後ろ向き研究 | J Eur Acad Dermatol Venereol | 慢性円形脱毛症におけるステロイド節約薬の継続率（138 例） |
 | [30294905](https://pubmed.ncbi.nlm.nih.gov/30294905/) | 2019 | 機序研究 | J Cosmet Dermatol | 経口パルスステロイドの作用機序として TNF-α 値の変化を検討 |
 
+<!-- review:begin jp-lt-20261225-prednisolone-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Prednisolone を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT06611696](https://clinicaltrials.gov/study/NCT06611696) | Avacopan vs Reduced-dose Glucocorticoids in ANCA-associated Vasculitis | Phase 4 | Recruiting | 160 | Fujita Health University Hospital • Asahi General Hospital • Chiba Aoba Municipal Hospital ほか 19 施設 | 2024-11-15 – 2028-09-30 |
+| [NCT03817853](https://clinicaltrials.gov/study/NCT03817853) | An Open-Label, Single Arm Study of Obinutuzumab Short Duration Infusion in Patients With Previously Untreated Advanced Follicular Lymphoma | Phase 4 | Completed | 114 | Chiba Cancer Center • Hokkaido University Hospital • Kobe City Medical Center General Hospital ほか 3 施設 | 2019-02-26 – 2023-01-25 |
+| [NCT07221838](https://clinicaltrials.gov/study/NCT07221838) | A Study to Investigate OCS Tapering in Adult Participants With Generalized Myasthenia Gravis Treated With Ravulizumab | Phase 4 | Recruiting | 75 | Research Site | 2026-03-04 – 2027-08-27 |
+| [NCT02405858](https://clinicaltrials.gov/study/NCT02405858) | A Study of Abiraterone Acetate in Metastatic Castration-Resistant Prostate Cancer Participants Who Responded Poorly to the First-line Combined Androge… | Phase 4 | Completed | 51 | Asahi • Higashi-Ibaraki • Kanazawa ほか 11 施設 | 2015-04-10 – 2017-12-31 |
+| [NCT00627731](https://clinicaltrials.gov/study/NCT00627731) | Oral Glucocorticosteroid in the Treatment of Severe Asthma Exacerbation in Hospitalized Patients | Phase 4 | Completed | 50 | Hamamatsu University School of Medicine | 2007-06 – 2009-10 |
+| [NCT00632554](https://clinicaltrials.gov/study/NCT00632554) | The Efficacy of Three Months-prednisolone Therapy for Chronic Eosinophilic Pneumonia | Phase 4 | Completed | 50 | Hamamatsu University School of Medicine | 2008-06 – 2010-03 |
+| [NCT02441894](https://clinicaltrials.gov/study/NCT02441894) | Combination of Cabazitaxel With Prednisolone With Primary Prophylaxis With PEG-G-CSF in Treatment of Patients With Prostate Cancer | Phase 4 | Completed | 21 | Investigational Site Number 392004 • Investigational Site Number 392008 • Investigational Site Number 392007 ほか 5 施設 | 2015-04 – 2016-11 |
+| [NCT03072238](https://clinicaltrials.gov/study/NCT03072238) | Ipatasertib Plus Abiraterone Plus Prednisone/Prednisolone, Relative to Placebo Plus Abiraterone Plus Prednisone/Prednisolone in Adult Male Patients Wi… | Phase 3 | Completed | 1101 | Nagoya University Hospital • Hirosaki University Hospital • National Cancer Center East ほか 16 施設 | 2017-06-30 – 2024-04-24 |
+| [NCT06717347](https://clinicaltrials.gov/study/NCT06717347) | A Study to Evaluate Zilovertamab Vedotin (MK-2140) Combination With Rituximab Plus Cyclophosphamide, Doxorubicin, and Prednisone (R-CHP) Versus Rituxi… | Phase 3 | Recruiting | 1046 | Nagoya University Hospital ( Site 3309) • National Cancer Center Hospital East ( Site 3303) • National Hospital Organization Shikoku Cancer Center ( Site 3321) ほか 17 施設 | 2025-01-27 – 2032-03-29 |
+| [NCT05288166](https://clinicaltrials.gov/study/NCT05288166) | A Study of Abemaciclib (LY2835219) With Abiraterone in Men With Prostate Cancer That Has Spread to Other Parts of the Body and is Expected to Respond… | Phase 3 | Active Not Recruiting | 925 | Japanese Red Cross Aichi Medical Center Nagoya Daini Hospital • National Cancer Center Hospital East • Kimitsu Chuo Hospital ほか 12 施設 | 2022-04-14 – 2027-10 |
+| [NCT06091865](https://clinicaltrials.gov/study/NCT06091865) | A Study to Compare How Well Odronextamab Combined With Chemotherapy Works and How Safe it is Against Rituximab Combined With Chemotherapy, in Adult Pa… | Phase 3 | Recruiting | 904 | University Hospital Kyoto Prefectural Univ of Medicine | 2023-12-13 – 2029-09-12 |
+| [NCT06091254](https://clinicaltrials.gov/study/NCT06091254) | A Trial to Learn if Odronextamab is Safe and Well-Tolerated and How Well it Works Compared to Rituximab Combined With Different Types of Chemotherapy… | Phase 3 | Recruiting | 822 | University Hospital Kyoto Prefectural University of Medicine | 2023-12-12 – 2029-11-30 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 45 件のうち 12 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-prednisolone-1 -->
+
 ## 日本市販情報
 
 主な承認は以下のとおりです。
@@ -99,6 +124,29 @@ TxGNN モデルは**円形脱毛症 (alopecia areata)** に有効である可能
 データには承認の一部のみが含まれています。上表はそのうち 5 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-prednisolone-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Prednisolone のデータには医薬品コードが 39 件あり、うち有効が 38 件、薬価基準から削除済みが 1 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 軟膏０．３％ | 2 |
+| 規格・剤形 | ローション０．３％ | 2 |
+| 規格・剤形 | クリーム０．３％（類） | 2 |
+| 規格・剤形 | 軟膏０．３％（類） | 2 |
+| 規格・剤形 | ローション０．３％（類） | 2 |
+| 規格・剤形 | 軟膏０．３％「ＹＤ」 | 1 |
+| 規格・剤形 | 軟膏 ０．２５％ | 1 |
+| 規格・剤形 | クリーム０．３％「ＹＤ」 | 1 |
+| 規格・剤形 | ほか 21 種類 | 21 |
+| 単剤／配合剤 | 単剤 | 38 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 38 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-prednisolone-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -152,6 +200,8 @@ TxGNN モデルは**円形脱毛症 (alopecia areata)** に有効である可能
 | 2026-11-06 | 削除：「現在、市販中の承認はなく、20 件すべてが取り消し済みです」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-06 | 削除：「日本では現在市販中の承認がないため」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Orapred Odt (prednisolone sodium phosphate) prescribing information, Advanz Pharma (US) Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e379543-c4cf-4e72-953b-db15b7f0c2a1) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 38 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 12 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

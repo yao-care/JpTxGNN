@@ -98,6 +98,31 @@ TxGNN モデルは **Prinzmetal 狭心症 (Prinzmetal angina)** に有効であ�
 
 こちらは動物実験が中心で、ヒトでの直接的な裏付けはありません。
 
+<!-- review:begin jp-lt-20261225-telmisartan-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Telmisartan を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT01075698](https://clinicaltrials.gov/study/NCT01075698) | A Trial of Telmisartan Prevention of Cardiovascular Disease | Phase 4 | Completed | 1228 | Department of Cardiovascular Clinical and Translational Research, Kumamoto University Hospital | 2009-07 – 2016-03 |
+| [NCT00153088](https://clinicaltrials.gov/study/NCT00153088) | INNOVATION Study - Telmisartan (Micardis) in Incipient Diabetic Nephropathy | Phase 4 | Completed | 527 | Boehringer Ingelheim Investigational Site | 2003-01 – 2005-11 |
+| [NCT00509470](https://clinicaltrials.gov/study/NCT00509470) | Evaluation of Effect of Combination With Telmisartan and Hydrochlorothiazide in Hypertensives Uncontrolled on Amlodipine | Phase 4 | Completed | 75 | Department of Nephrology and Endocrinology, University of Tokyo Graduate School of Medicine | 2007-07 – 2012-10 |
+| [NCT02079805](https://clinicaltrials.gov/study/NCT02079805) | A Study to Explore the Effects of Azilsartan Compared to Telmisartan on Insulin Resistance of Patients With Essential Hypertension on Type 2 Diabetes… | Phase 4 | Completed | 33 | Kyoto | 2014-06 – 2016-04 |
+| [NCT00558064](https://clinicaltrials.gov/study/NCT00558064) | Filtered Trial for Amlodipine Non-responder | Phase 3 | Completed | 531 | 1235.13.037 Boehringer Ingelheim Investigational Site • 1235.13.023 Boehringer Ingelheim Investigational Site • 1235.13.021 Boehringer Ingelheim Investigational Site ほか 38 施設 | 2007-10 |
+| [NCT00550953](https://clinicaltrials.gov/study/NCT00550953) | Filtered Trial for Telmisartan 40mg Non-responder | Phase 3 | Completed | 314 | 1235.14.002 Boehringer Ingelheim Investigational Site • 1235.14.003 Boehringer Ingelheim Investigational Site • 1235.14.005 Boehringer Ingelheim Investigational Site ほか 2 施設 | 2007-10 |
+| [NCT01975246](https://clinicaltrials.gov/study/NCT01975246) | Add-on to Micamlo BP Trial | Phase 3 | Completed | 309 | 1348.1.015 Boehringer Ingelheim Investigational Site • 1348.1.006 Boehringer Ingelheim Investigational Site • 1348.1.002 Boehringer Ingelheim Investigational Site ほか 27 施設 | 2013-11 – 2014-07 |
+| [NCT01286558](https://clinicaltrials.gov/study/NCT01286558) | Comparison in Japan T80/A5 (Telmisartan 80 mg and Amlodipine 5 mg) and T40/A5 (Telmisartan 40 mg and Amlodipine 5 mg) | Phase 3 | Completed | 225 | 1235.37.01 Boehringer Ingelheim Investigational Site • 1235.37.07 Boehringer Ingelheim Investigational Site • 1235.37.08 Boehringer Ingelheim Investigational Site ほか 5 施設 | 2011-01 |
+| [NCT00144222](https://clinicaltrials.gov/study/NCT00144222) | Combination of Telmisartan 40 mg Plus Hydrochlorothiazide (HCTZ) 12.5 mg vs. Telmisartan 40 mg Alone in Patients With Essential Hypertension Who Fail… | Phase 3 | Completed | 218 | Boehringer Ingelheim Investigational Site | 2005-01 – 2005-08 |
+| [NCT00326768](https://clinicaltrials.gov/study/NCT00326768) | Trial of Telmisartan 80 mg/HCTZ 12.5 mg and Telmisartan 40 mg/HCTZ 12.5 mg in Patients With Hypertension | Phase 3 | Completed | 184 | Boehringer Ingelheim Investigational Site | 2006-05 – 2007-08 |
+| [NCT01222520](https://clinicaltrials.gov/study/NCT01222520) | Telmisartan 80mg Non-responder Trial | Phase 3 | Completed | 174 | 1235.36.01 Boehringer Ingelheim Investigational Site • 1235.36.04 Boehringer Ingelheim Investigational Site • 1235.36.02 Boehringer Ingelheim Investigational Site ほか 1 施設 | 2010-10 |
+| [NCT01911780](https://clinicaltrials.gov/study/NCT01911780) | Compare Efficacy and Safety of Telmisartan/Hydrochlorothiazide With Telmisartan/Hydrochlorothiazide Plus Amlodipine | Phase 3 | Completed | 132 | 1348.2.020 Boehringer Ingelheim Investigational Site • 1348.2.008 Boehringer Ingelheim Investigational Site • 1348.2.018 Boehringer Ingelheim Investigational Site ほか 14 施設 | 2013-07 – 2015-01 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 18 件のうち 12 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-telmisartan-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -119,6 +144,30 @@ TxGNN モデルは **Prinzmetal 狭心症 (Prinzmetal angina)** に有効であ�
 > **確認による訂正（2026-12-01）**：元の記載は「20 件の承認が有効で、現在販売されています。」でした。訂正：承認の件数や状態を書き込んだ記載は、医薬品マスター（薬価基準収載品目）の毎週の更新で変わるため、件数・状態を書かない形に改めました（2026-12-01 確認）。最新の件数と状態はクイック概要と日本市販情報の表にあります。出典：[医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
 
 <!-- review:end jp-lic-20261201s-telmisartan-1 -->
+
+<!-- review:begin jp-lf-20261225-telmisartan-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Telmisartan のデータには医薬品コードが 20 件あり、うち有効が 18 件、薬価基準から削除済みが 2 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠２０ｍｇ「ニプロ」 | 1 |
+| 規格・剤形 | 錠ＡＰ「ＮＩＧ」 | 1 |
+| 規格・剤形 | 錠８０ｍｇ「ＹＤ」 | 1 |
+| 規格・剤形 | 錠ＢＰ「ＤＳＥＰ」 | 1 |
+| 規格・剤形 | 錠８０ｍｇ | 1 |
+| 規格・剤形 | 錠２０ｍｇ「ＤＳＥＰ」 | 1 |
+| 規格・剤形 | 錠４０ｍｇ「サワイ」 | 1 |
+| 規格・剤形 | 錠８０ｍｇ「ＦＦＰ」 | 1 |
+| 規格・剤形 | ほか 10 種類 | 10 |
+| 単剤／配合剤 | 単剤 | 16 |
+| 単剤／配合剤 | 配合剤 | 2 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 18 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-telmisartan-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -165,6 +214,8 @@ TxGNN モデルは **Prinzmetal 狭心症 (Prinzmetal angina)** に有効であ�
 | 2026-11-06 | 削除：「日本での承認整理済みの状況を踏まえた」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: telmisartan prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=56a72ddf-c2a2-45ce-91b1-1fcfbff52c10) |
 | 2026-12-01 | 「20 件の承認が有効で、現在販売されています。」→（削除） | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 18 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 12 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -73,6 +73,20 @@ TxGNN モデルは**脱毛性粘液症 (Alopecia Mucinosa)** に有効である�
 | [23968145](https://pubmed.ncbi.nlm.nih.gov/23968145/) | 2014 | 症例報告 | International Journal of Dermatology | 特発性毛包性ムチン沈着症に対するベキサロテンゲル外用の成功例。確立した治療法はないとされ、トリアムシノロンは検証されていない |
 | [14170262](https://pubmed.ncbi.nlm.nih.gov/14170262/) | 1964 | 症例報告 | Hifuka Kiyo (Acta Dermatologica) | 脱毛性粘液症（Pinkus 型、毛包性ムチン沈着症）の症例報告。抄録なし |
 
+<!-- review:begin jp-lt-20261225-triamcinolone-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Triamcinolone を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT02576938](https://clinicaltrials.gov/study/NCT02576938) | A Study of Baricitinib (LY3009104) in Participants With Moderate-to-Severe Atopic Dermatitis | Phase 2 | Completed | 124 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. • For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician | 2016-02 – 2017-03 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 1 件のうち 1 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-triamcinolone-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -96,6 +110,29 @@ TxGNN モデルは**脱毛性粘液症 (Alopecia Mucinosa)** に有効である�
 > **確認による訂正（2026-11-17）**：元の記載は「12 件すべてが有効な承認です。」でした。訂正：医薬品マスター（薬価基準収載品目）の 2026-11-12 全件ファイルでは、次の承認が経過措置期間満了などにより薬価基準から削除されています（620610201（廃止年月日 2026-03-31）、620609601（廃止年月日 2026-03-31）、672640430（廃止年月日 2026-03-31））。薬価基準からの削除は承認の取消しを意味するものではなく、承認状況はこのデータでは確認できません。出典：[医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx)。
 
 <!-- review:end jp-lic-20261117-triamcinolone-1 -->
+
+<!-- review:begin jp-lf-20261225-triamcinolone-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Triamcinolone のデータには医薬品コードが 18 件あり、うち有効が 15 件、薬価基準から削除済みが 3 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 軟膏０．１％ | 3 |
+| 規格・剤形 | クリーム０．１％ | 1 |
+| 規格・剤形 | 軟膏 | 1 |
+| 規格・剤形 | 軟膏０．１％（選） | 1 |
+| 規格・剤形 | 注用関節腔内用水懸注４０ｍｇ／１ｍＬ | 1 |
+| 規格・剤形 | 注５０ｍｇ／５ｍＬ １０ｍｇ | 1 |
+| 規格・剤形 | 錠４ｍｇ | 1 |
+| 規格・剤形 | 軟膏０．１％（類） | 1 |
+| 規格・剤形 | ほか 1 種類 | 1 |
+| 単剤／配合剤 | 単剤 | 15 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 15 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-triamcinolone-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -158,6 +195,8 @@ TxGNN は他にも予測しています。ただし、エビデンスは限定�
 | 2026-11-17 | 表：620610201 は有効ではなく薬価基準から削除済み | プログラム生成の承認情報表に置き換え（元の対応：訂正） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-11-17 | 表：620609601 は有効ではなく薬価基準から削除済み | プログラム生成の承認情報表に置き換え（元の対応：訂正） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Kenalog-40 (triamcinolone acetonide) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4ce116aa-b330-4da9-9cdd-ba8e6be0c4ad) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 15 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 1 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

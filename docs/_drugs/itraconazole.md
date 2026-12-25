@@ -87,6 +87,31 @@ TxGNN モデルは**ニューモシスチス症 (pneumocystosis)** に有効で�
 
 上記文献は主に一般的な予防・移植感染症のレビューで、イトラコナゾールがニューモシスチス症に有効であることを直接示すものはありません。
 
+<!-- review:begin jp-lt-20261225-itraconazole-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Itraconazole を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT05579366](https://clinicaltrials.gov/study/NCT05579366) | Rinatabart Sesutecan (Rina-S, PRO1184, GEN1184) for Advanced Solid Tumors (GCT1184-01/ PRO1184-001) | Phase 1/2 | Recruiting | 952 | Fukushima Medical University Hospital • Gunma Prefectural Cancer Center • Sapporo Medical University Hospital ほか 6 施設 | 2022-12-07 – 2029-03 |
+| [NCT05384626](https://clinicaltrials.gov/study/NCT05384626) | A Study of Neladalkib (NVL-655) in Patients With Advanced NSCLC and Other Solid Tumors Harboring ALK Rearrangement or Activating ALK Mutation (ALKOVE-… | Phase 1/2 | Recruiting | 840 | Kanagawa Cancer Center • Okayama University Hospital • Kindai University Hospital ほか 4 施設 | 2022-06-09 – 2028-01 |
+| [NCT00585195](https://clinicaltrials.gov/study/NCT00585195) | A Study Of Oral PF-02341066, A C-Met/Hepatocyte Growth Factor Tyrosine Kinase Inhibitor, In Patients With Advanced Cancer | Phase 1 | Completed | 596 | Aichi cancer center central hospital • Hyogo Cancer Center • Kindai University Hospital | 2006-04-19 – 2022-01-19 |
+| [NCT06400472](https://clinicaltrials.gov/study/NCT06400472) | A Study of Sofe-M in Participants With Selected Advanced Solid Tumors | Phase 1 | Recruiting | 575 | Shizuoka Cancer Center • National Cancer Center Hospital • Cancer Institute Hospital of JFCR | 2024-05-20 – 2029-06 |
+| [NCT03460977](https://clinicaltrials.gov/study/NCT03460977) | A Study of Mevrometostat for Treatment of Relapsed/Refractory SCLC, Castration Resistant Prostate Cancer, and Follicular Lymphoma | Phase 1 | Recruiting | 453 | National Cancer Center Hospital East | 2018-04-17 – 2029-07-07 |
+| [NCT06084481](https://clinicaltrials.gov/study/NCT06084481) | Study to Assess Adverse Events and Change in Disease Activity in Adult Participants With Select Advanced Solid Tumor Indications Receiving Intravenous… | Phase 1 | Recruiting | 325 | NHO Nagoya Medical Center /ID# 261001 • Aichi Cancer Center Hospital /ID# 256679 • National Cancer Center Hospital East /ID# 258934 ほか 4 施設 | 2023-11-09 – 2027-09 |
+| [NCT02675452](https://clinicaltrials.gov/study/NCT02675452) | AMG 176 First in Human Trial in Participants With Relapsed or Refractory Multiple Myeloma and Participants With Relapsed or Refractory Acute Myeloid L… | Phase 1 | Terminated | 141 | National Hospital Organization Nagoya Medical Center • National Cancer Center Hospital East • National Hospital Organization Kyushu Cancer Center ほか 2 施設 | 2016-06-13 – 2024-05-27 |
+| [NCT02875223](https://clinicaltrials.gov/study/NCT02875223) | A Safety and Efficacy Study of CC-90011 in Participants With Relapsed and/or Refractory Solid Tumors and Non-Hodgkin's Lymphomas | Phase 1 | Terminated | 75 | Local Institution - 501 • Local Institution - 502 • Local Institution - 500 | 2016-08-31 – 2024-03-25 |
+| [NCT04619251](https://clinicaltrials.gov/study/NCT04619251) | A Study in Healthy Japanese Men to Test How Different Doses of BI 1323495 Are Tolerated and How Itraconazole Influences the Amount of BI 1323495 in th… | Phase 1 | Completed | 74 | SOUSEIKAI Sumida Hospital | 2020-11-13 – 2021-08-03 |
+| [NCT03383692](https://clinicaltrials.gov/study/NCT03383692) | Study of DS-8201a for Participants With Advanced Solid Malignant Tumors | Phase 1 | Completed | 40 | Hokkaido Cancer Center • Hokkaido University Hospital • Kobe University Hospital ほか 4 施設 | 2018-01-12 – 2023-09-11 |
+| [NCT02370615](https://clinicaltrials.gov/study/NCT02370615) | Drug-Drug Interaction Study Between TAK-272 and Itraconazole, Digoxin or Midazolam | Phase 1 | Completed | 34 | Osaka | 2015-02 – 2015-04 |
+| [NCT06837142](https://clinicaltrials.gov/study/NCT06837142) | A Drug-drug Interaction Study With TS-172 in Healthy Adult Male Subjects | Phase 1 | Completed | 30 | Taisho Pharmaceutical Co., Ltd selected site | 2025-03-11 – 2025-04-30 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 13 件のうち 12 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-itraconazole-1 -->
+
 ## 日本市販情報
 
 現在、日本の承認には有効なものと薬価基準から削除済みのものがあります（件数はクイック概要を参照）。
@@ -110,6 +135,27 @@ TxGNN モデルは**ニューモシスチス症 (pneumocystosis)** に有効で�
 上表はデータ上の 9 件のうち 5 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-itraconazole-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Itraconazole のデータには医薬品コードが 9 件あり、うち有効が 7 件、薬価基準から削除済みが 2 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠１００ｍｇ「日医工」 | 1 |
+| 規格・剤形 | 液１％「ＶＴＲＳ」 | 1 |
+| 規格・剤形 | カプセル５０ ５０ｍｇ | 1 |
+| 規格・剤形 | カプセル５０ ５０ｍｇ（選） | 1 |
+| 規格・剤形 | 錠５０ｍｇ「科研」 | 1 |
+| 規格・剤形 | カプセル５０ｍｇ「ＳＷ」 | 1 |
+| 規格・剤形 | 錠５０ｍｇ「日医工」 | 1 |
+| 単剤／配合剤 | 単剤 | 7 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 7 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-itraconazole-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -156,6 +202,8 @@ TxGNN モデルは**ニューモシスチス症 (pneumocystosis)** に有効で�
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Sporanox (itraconazole) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a4d555fa-787c-40fb-bb7d-b0d4f7318fd0) |
 | 2026-12-01 | クイック概要「既存適応症」：抗真菌薬（エルゴステロール合成阻害薬）：スポロトリコーシス、クロモミコーシス、白…→内臓真菌症（真菌血症、呼吸器・消化器・尿路真菌症、真菌髄膜炎）、深在性皮膚真菌症… | 訂正 | [添付文書（効能または効果）：イトリゾールカプセル50（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00001445）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00001445)；[添付文書（効能または効果）：イトラコナゾール錠50mg「日医工」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00061237）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00061237)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | ページ説明（description）の既存適応症：抗真菌薬（エルゴステロール合成阻害薬）：スポロトリコーシス、クロモミコーシス、白…→内臓真菌症、深在性皮膚真菌症、表在性皮膚真菌症（白癬、カンジダ症、癜風など）、爪… | 訂正 | [添付文書（効能または効果）：イトリゾールカプセル50（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00001445）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00001445)；[添付文書（効能または効果）：イトラコナゾール錠50mg「日医工」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00061237）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00061237)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 7 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 12 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -78,6 +78,23 @@ TxGNN の予測が唯一の根拠であり、臨床試験も文献も存在し�
 
 現在、関連する文献はありません。
 
+<!-- review:begin jp-lt-20261225-levocetirizine-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Levocetirizine を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT01563081](https://clinicaltrials.gov/study/NCT01563081) | Safety Study of Levocetirizine Oral Solution for Japanese Pediatrics | Phase 3 | Completed | 60 | GSK Investigational Site | 2012-04 – 2012-08 |
+| [NCT03555890](https://clinicaltrials.gov/study/NCT03555890) | Bioequivalence Study Between Levocetirizine Oral Disintegrating Tablet (ODT) and Levocetirizine Immediate Release Tablet (IRT) | Phase 1 | Completed | 72 | GSK Investigational Site | 2018-05-18 – 2018-09-17 |
+| [NCT01622283](https://clinicaltrials.gov/study/NCT01622283) | Pharmacokinetic Study of Levocetirizine Oral Solution | Phase 1 | Completed | 20 | GSK Investigational Site | 2012-05-02 – 2012-06-10 |
+| [NCT02447393](https://clinicaltrials.gov/study/NCT02447393) | Phase 1 Study of Levocetirizine | Phase 1 | Completed | 20 | GSK Investigational Site | 2008-03-18 – 2008-04-30 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 4 件のうち 4 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-levocetirizine-1 -->
+
 ## 日本市販情報
 
 主な承認は以下のとおりです。
@@ -101,6 +118,29 @@ TxGNN の予測が唯一の根拠であり、臨床試験も文献も存在し�
 データには承認の一部のみが含まれています。上表はそのうち 5 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-levocetirizine-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Levocetirizine のデータには医薬品コードが 21 件あり、うち有効が 19 件、薬価基準から削除済みが 2 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠５ｍｇ「サワイ」 | 2 |
+| 規格・剤形 | 錠５ｍｇ「ＫＭＰ」 | 1 |
+| 規格・剤形 | 錠５ｍｇ「フェルゼン」 | 1 |
+| 規格・剤形 | シロップ０．５％「日本臓器」 | 1 |
+| 規格・剤形 | 錠５ｍｇ「明治」 | 1 |
+| 規格・剤形 | 錠５ｍｇ「ＹＤ」 | 1 |
+| 規格・剤形 | 錠５ｍｇ「タカタ」 | 1 |
+| 規格・剤形 | 錠２．５ｍｇ「杏林」 | 1 |
+| 規格・剤形 | ほか 9 種類 | 9 |
+| 単剤／配合剤 | 単剤 | 19 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 19 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-levocetirizine-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -151,6 +191,8 @@ TxGNN の予測が唯一の根拠であり、臨床試験も文献も存在し�
 | 2026-12-01 | 「また、日本では有効な承認が残っていません。現時点で」→現時点で | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | クイック概要「既存適応症」：アレルギー性鼻炎（抗アレルギー薬、H1 受容体拮抗薬）→アレルギー性鼻炎、蕁麻疹、湿疹・皮膚炎、痒疹、皮膚そう痒症（小児は皮膚疾患に伴う… | 訂正 | [添付文書（効能または効果）：ザイザルシロップ0.05％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00062678）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00062678)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | ページ説明（description）の既存適応症：アレルギー性鼻炎（抗アレルギー薬、H1 受容体拮抗薬）→アレルギー性鼻炎、蕁麻疹、湿疹・皮膚炎、痒疹、皮膚そう痒症（小児は皮膚疾患に伴う… | 訂正 | [添付文書（効能または効果）：ザイザルシロップ0.05％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00062678）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00062678)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 19 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 4 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

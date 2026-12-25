@@ -100,6 +100,26 @@ TxGNN モデルは**脂肪肉腫 (liposarcoma)** に有効である可能性を�
 | [24555529](https://pubmed.ncbi.nlm.nih.gov/24555529/) | 2014 | Review | Expert Rev Anticancer Ther | 成人軟部肉腫の新規治療を概説 |
 | [30060824](https://pubmed.ncbi.nlm.nih.gov/30060824/) | 2018 | 前臨床 | Tissue Cell | ドキソルビシン抵抗性の多形型脂肪肉腫を移植したマウスモデルで、パゾパニブにより腫瘍が縮小 |
 
+<!-- review:begin jp-lt-20261225-pazopanib-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Pazopanib を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT01235962](https://clinicaltrials.gov/study/NCT01235962) | A Study to Evaluate Pazopanib as an Adjuvant Treatment for Localized Renal Cell Carcinoma (RCC) | Phase 3 | Completed | 1538 | Novartis Investigative Site | 2010-11-30 – 2019-04-15 |
+| [NCT00720941](https://clinicaltrials.gov/study/NCT00720941) | Pazopanib Versus Sunitinib in the Treatment of Locally Advanced and/or Metastatic Renal Cell Carcinoma | Phase 3 | Completed | 1110 | Novartis Investigative Site | 2008-08-14 – 2021-03-24 |
+| [NCT00866697](https://clinicaltrials.gov/study/NCT00866697) | Efficacy and Safety of Pazopanib Monotherapy After First Line Chemotherapy in Ovarian, Fallopian Tube, or Primary Peritoneal Cancer | Phase 3 | Completed | 940 | Novartis Investigative Site | 2009-05-26 – 2017-08-24 |
+| [NCT00753688](https://clinicaltrials.gov/study/NCT00753688) | Pazopanib Versus Placebo in Patients With Soft Tissue Sarcoma Whose Disease Has Progressed During or Following Prior Therapy | Phase 3 | Completed | 369 | GSK Investigational Site | 2008-10 – 2012-12 |
+| [NCT03260894](https://clinicaltrials.gov/study/NCT03260894) | Pembrolizumab (MK-3475) Plus Epacadostat vs Standard of Care in mRCC (KEYNOTE-679/ECHO-302) | Phase 3 | Completed | 129 | Nagoya University Hospital • National Cancer Center Hospital East • Sapporo Medical University Hospital ほか 11 施設 | 2017-12-07 – 2025-06-04 |
+| [NCT01134055](https://clinicaltrials.gov/study/NCT01134055) | Dose Ranging Study of Pazopanib to Treat Neovascular Age-Related Macular Degeneration | Phase 2 | Completed | 510 | GSK Investigational Site | 2010-06-01 – 2012-10-01 |
+| [NCT00516672](https://clinicaltrials.gov/study/NCT00516672) | Phase I Study of Pazopanib Alone and In Combination With Lapatinib in Japanese Patients With Solid Tumors | Phase 1 | Completed | 30 | GSK Investigational Site | 2007-09-10 – 2015-10-14 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 7 件のうち 7 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-pazopanib-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -119,6 +139,21 @@ TxGNN モデルは**脂肪肉腫 (liposarcoma)** に有効である可能性を�
 | 催吐性分類 | 添付文書の警告および注意事項を参照してください |
 | モニタリング項目 | 添付文書の警告および注意事項を参照してください |
 | 取り扱い防護 | 添付文書の警告および注意事項を参照してください |
+
+<!-- review:begin jp-lf-20261225-pazopanib-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Pazopanib のデータには医薬品コードが 1 件あり、うち有効が 1 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠２００ｍｇ | 1 |
+| 単剤／配合剤 | 単剤 | 1 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 1 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-pazopanib-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -154,6 +189,8 @@ TxGNN モデルは**脂肪肉腫 (liposarcoma)** に有効である可能性を�
 |------|------|------|------|
 | 2026-12-01 | 「で、日本では「ヴォトリエント錠200mg」として市販されています。」→で、日本の品目は「ヴォトリエント錠200mg」です（状態はクイック概要と日本市販情報の表にありま… | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→悪性軟部腫瘍／根治切除不能又は転移性の腎細胞癌… | 訂正 | [添付文書（効能又は効果）：ヴォトリエント錠200mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00060782、2024年2月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00060782)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 1 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 7 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

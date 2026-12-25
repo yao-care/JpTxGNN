@@ -105,6 +105,28 @@ TxGNN モデルは**関節リウマチ (Rheumatoid Arthritis)** に有効であ�
 
 <!-- review:end jp-lic-20261106-bosentan-1 -->
 
+<!-- review:begin jp-lf-20261225-bosentan-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Bosentan のデータには医薬品コードが 10 件あり、うち有効が 9 件、薬価基準から削除済みが 1 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠６２．５ｍｇ「ＶＴＲＳ」 | 1 |
+| 規格・剤形 | 錠６２．５ｍｇ | 1 |
+| 規格・剤形 | 錠６２．５ｍｇ「ＪＧ」 | 1 |
+| 規格・剤形 | 錠６２．５ｍｇ（選） | 1 |
+| 規格・剤形 | 錠６２．５ｍｇ「サワイ」 | 1 |
+| 規格・剤形 | 錠 | 1 |
+| 規格・剤形 | 錠６２．５ｍｇ「ＤＳＥＰ」 | 1 |
+| 規格・剤形 | 錠３２ｍｇ | 1 |
+| 単剤／配合剤 | 単剤 | 9 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 9 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-bosentan-1 -->
+
 ## 安全性に関する考慮事項
 
 - **禁忌に関連する疾患（知識グラフ上の情報、添付文書の記載ではありません）**：肝不全、肝疾患、胆嚢疾患、血小板減少症、うっ血性心不全、貧血、高ビリルビン血症（ジルベール症候群を含む）、薬剤性肝障害、肺水腫、肺静脈閉塞症
@@ -158,6 +180,7 @@ TxGNN モデルは**関節リウマチ (Rheumatoid Arthritis)** に有効であ�
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Tracleer (bosentan) prescribing information, Actelion Pharmaceuticals US, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=749e42fb-2fe0-45dd-9268-b43bb3f4081c) |
 | 2026-12-01 | クイック概要「既存適応症」：肺動脈性肺高血圧症、全身性強皮症（血圧降下薬、エンドセリン受容体拮抗薬）→肺動脈性肺高血圧症、全身性強皮症における手指潰瘍の発症抑制（手指潰瘍を現在有して… | 訂正 | [添付文書（効能または効果）：トラクリア錠62.5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00050615）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050615)；[添付文書（効能または効果）：トラクリア小児用分散錠32mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00066052）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00066052)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | ページ説明（description）の既存適応症：肺動脈性肺高血圧症、全身性強皮症（血圧降下薬、エンドセリン受容体拮抗薬）→肺動脈性肺高血圧症、全身性強皮症における手指潰瘍の発症抑制 | 訂正 | [添付文書（効能または効果）：トラクリア錠62.5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00050615）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050615)；[添付文書（効能または効果）：トラクリア小児用分散錠32mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00066052）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00066052)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 9 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
 
 <!-- review:end log -->
 

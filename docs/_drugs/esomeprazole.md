@@ -74,6 +74,31 @@ TxGNN モデルは**十二指腸閉塞 (duodenal obstruction)** に有効であ�
 
 現在、関連する文献はありません。
 
+<!-- review:begin jp-lt-20261225-esomeprazole-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Esomeprazole を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT01669811](https://clinicaltrials.gov/study/NCT01669811) | Compare D961H 20 mg Bid and 20 mg qd in Patients With Refractory Reflux Esophagitis (Inflammation of Lower Esophagus) | Phase 3 | Completed | 1398 | Research Site | 2012-08 – 2014-05 |
+| [NCT00633932](https://clinicaltrials.gov/study/NCT00633932) | Reflux Esophagitis Phase III Study (Initial Treatment) | Phase 3 | Completed | 602 | Research Site | 2007-12 – 2008-12 |
+| [NCT00634114](https://clinicaltrials.gov/study/NCT00634114) | Reflux Esophagitis Phase III Study (Maintenance Treatment) | Phase 3 | Completed | 540 | Research Site | 2008-01 – 2009-05 |
+| [NCT01069939](https://clinicaltrials.gov/study/NCT01069939) | Comparative Efficacy & Safety Study of D961H Versus Placebo for the Prevention of Gastric and Duodenal Ulcers With Low-dose Aspirin | Phase 3 | Completed | 427 | Research Site | 2010-02 – 2011-11 |
+| [NCT00595517](https://clinicaltrials.gov/study/NCT00595517) | Long Term Study to Investigate the Efficacy & Safety of D961H (Esomeprazole) for the Prevention of NSAIDs-induced Ulcer | Phase 3 | Completed | 395 | Research Site | 2007-10 – 2009-09 |
+| [NCT00542789](https://clinicaltrials.gov/study/NCT00542789) | Comparative Efficacy & Safety Study of Esomeprazole Versus Placebo for the Prevention of Gastric and Duodenal Ulcers With NSAID | Phase 3 | Completed | 343 | Research Site | 2007-08 – 2009-02 |
+| [NCT02767479](https://clinicaltrials.gov/study/NCT02767479) | Comparison of Rabeprazole and Esomperazole for the Eradication of H. Pylori | Phase 3 | Completed | 200 | Hamamatsu University School of Medicine | 2012-07 – 2016-04 |
+| [NCT02037477](https://clinicaltrials.gov/study/NCT02037477) | Phase 3 Study to Evaluate the Acid-Inhibitory Effect of Multiple Oral Doses of Vonoprazan (TAK-438) | Phase 3 | Completed | 20 | Fukuoka | 2014-01 – 2014-03 |
+| [NCT03315676](https://clinicaltrials.gov/study/NCT03315676) | Efficacy of Proton Pump Inhibitors in Gastrointestinal Erosions and/or Ulcers | Phase 2 | Unknown | 124 | Yukio Nakamura | 2017-11-01 – 2025-09-04 |
+| [NCT04720781](https://clinicaltrials.gov/study/NCT04720781) | The Need of Revisiting to an Outpatient Clinic After the Prescription of Vonoprazan or Esomeprazole | N/A | Completed | 300 | Showa Inan General hospital | 2021-01-21 – 2024-12-31 |
+| [NCT01494402](https://clinicaltrials.gov/study/NCT01494402) | Study to Assess the Bioequivalence Between D961S and Esomeprazole/Buffered Acetylsalicylic Acid (ASA) in Japanese Healthy Male Subjects | Phase 1 | Completed | 77 | Study site | 2012-01 – 2012-03 |
+| [NCT00676117](https://clinicaltrials.gov/study/NCT00676117) | Drug-Drug Interaction Study of Esomeprazole (D961H) Capsule and Loxoprofen Tablet After Repeated Oral Administration in Japanese Males | Phase 1 | Completed | 30 | Research Site | 2008-04 – 2008-07 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 12 件のうち 12 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-esomeprazole-1 -->
+
 ## 日本市販情報
 
 日本のデータには単一成分製剤の承認記録があります（最新の件数と状態はクイック概要と日本市販情報の表にあります）。この一覧は一部の記録のみの可能性があります。主なものは次のとおりです。
@@ -97,6 +122,29 @@ TxGNN モデルは**十二指腸閉塞 (duodenal obstruction)** に有効であ�
 データには承認の一部のみが含まれています。上表はそのうち 5 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-esomeprazole-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Esomeprazole のデータには医薬品コードが 22 件あり、うち有効が 22 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 顆粒分包２０ｍｇ | 1 |
+| 規格・剤形 | カプセル１０ｍｇ「ニプロ」 | 1 |
+| 規格・剤形 | カプセル１０ｍｇ「トーワ」 | 1 |
+| 規格・剤形 | カプセル１０ｍｇ「ＤＳＥＰ」 | 1 |
+| 規格・剤形 | 顆粒分包１０ｍｇ | 1 |
+| 規格・剤形 | カプセル２０ｍｇ「ケミファ」 | 1 |
+| 規格・剤形 | カプセル２０ｍｇ「日新」 | 1 |
+| 規格・剤形 | カプセル２０ｍｇ（選） | 1 |
+| 規格・剤形 | ほか 14 種類 | 14 |
+| 単剤／配合剤 | 単剤 | 22 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 22 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-esomeprazole-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -132,6 +180,8 @@ TxGNN モデルは**十二指腸閉塞 (duodenal obstruction)** に有効であ�
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Nexium (esomeprazole magnesium) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f4853677-1622-4037-688b-fdf533a11d96) |
 | 2026-12-01 | 「20 件の承認記録があり、すべて単一成分製剤」→件数を書かず、単一成分製剤の承認記録があると記載 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→胃潰瘍、十二指腸潰瘍、吻合部潰瘍、逆流性食道炎、非びらん性胃食道逆流症（10mg）、Zol… | 訂正 | [添付文書（効能又は効果）：ネキシウムカプセル10mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00059751、2026年7月 改訂（第6版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059751)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 22 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 12 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

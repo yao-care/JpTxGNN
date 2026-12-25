@@ -95,6 +95,31 @@ TxGNN モデルは、上位予測の一つである**片頭痛 (Migraine Disorde
 | [24770421](https://pubmed.ncbi.nlm.nih.gov/24770421/) | 2014 | 後ろ向き研究 | Cephalalgia | 右左シャントを伴う片頭痛患者における第一選択療法としてのクロピドグレルの後ろ向きレビュー |
 | [16103551](https://pubmed.ncbi.nlm.nih.gov/16103551/) | 2005 | 症例集積 | Heart | 心房中隔閉鎖術後にクロピドグレルが前兆を伴う片頭痛を軽減した事例 |
 
+<!-- review:begin jp-lt-20261225-clopidogrel-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Clopidogrel を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT00153062](https://clinicaltrials.gov/study/NCT00153062) | PRoFESS - Prevention Regimen For Effectively Avoiding Second Strokes | Phase 4 | Completed | 20332 | 9.159.2964 Boehringer Ingelheim Investigational Site • 9.159.2958 Boehringer Ingelheim Investigational Site • 9.159.2970 Boehringer Ingelheim Investigational Site ほか 37 施設 | 2003-08 |
+| [NCT00661206](https://clinicaltrials.gov/study/NCT00661206) | Safety and Efficacy of Six Months Dual Antiplatelet Therapy After Drug-Eluting Stenting | Phase 4 | Unknown | 4005 | Tokai University School of Medicine • Kyoto University Hospital | 2008-09 – 2014-11 |
+| [NCT02642419](https://clinicaltrials.gov/study/NCT02642419) | Atrial Fibrillation and Ischemic Events With Rivaroxaban in Patients With Stable Coronary Artery Disease Study | Phase 4 | Unknown | 2200 | Japan Cardiovascular Research Foundation | 2015-01 – 2017-12 |
+| [NCT01995370](https://clinicaltrials.gov/study/NCT01995370) | Cilostazol Stroke Prevention Study for Antiplatelet Combination | Phase 4 | Completed | 1884 | Japan Cardiovascular Research Foundation | 2013-12-13 – 2018-12-07 |
+| [NCT01325935](https://clinicaltrials.gov/study/NCT01325935) | Optimal Duration of DAPT Following Treatment With Endeavor (Zotarolimus-eluting Stent) in Real-world Japanese Patients | Phase 4 | Completed | 1187 | Asahi General Hospital • Kimitsu Chuo Hospital • Fukui Cardiovascular Center ほか 109 施設 | 2011-04 – 2013-12 |
+| [NCT00386191](https://clinicaltrials.gov/study/NCT00386191) | Safety and Efficacy of Clopidogrel for Cerebral Infarction Treatment | Phase 4 | Completed | 1110 | Sanofi-Aventis Administrative Office | 2006-09 – 2008-12 |
+| [NCT01069302](https://clinicaltrials.gov/study/NCT01069302) | Clopidogrel High Dose Evaluation for the Patient With Coronary Artery Disease in Japan | Phase 4 | Completed | 106 | Division of Cardiology, Kyoto University Hospital | 2010-02 – 2011-12 |
+| [NCT01732822](https://clinicaltrials.gov/study/NCT01732822) | A Study Comparing Cardiovascular Effects of Ticagrelor and Clopidogrel in Patients With Peripheral Artery Disease | Phase 3 | Completed | 13885 | Research Site | 2012-12-04 – 2016-09-26 |
+| [NCT02164864](https://clinicaltrials.gov/study/NCT02164864) | Evaluation of Dual Therapy With Dabigatran vs. Triple Therapy With Warfarin in Patients With AF That Undergo a PCI With Stenting (REDUAL-PCI) | Phase 3 | Completed | 2725 | Japanese Red Cross Nagoya Daini Hospital • Hirosaki University Hospital • Chiba University Hospital ほか 35 施設 | 2014-07-22 – 2017-06-05 |
+| [NCT00821834](https://clinicaltrials.gov/study/NCT00821834) | Safety Evaluation of Clopidogrel Sulfate in Patients With Stable Angina/Old Myocardial Infarction to Whom Percutaneous Coronary Intervention is Being… | Phase 3 | Completed | 1003 | Sanofi-Aventis Administrative Office | 2008-12 – 2010-08 |
+| [NCT01294462](https://clinicaltrials.gov/study/NCT01294462) | Study to Assess Safety and Efficacy of Ticagrelor (AZD6140) Versus Clopidogrel in Asian/Japanese Patients With Non-ST or ST Elevation Acute Coronary S… | Phase 3 | Completed | 801 | Research Site | 2011-02 – 2012-07 |
+| [NCT00325390](https://clinicaltrials.gov/study/NCT00325390) | Efficacy and Safety in Patients With Acute Coronary Syndrome Without ST-Segment Elevation | Phase 3 | Completed | 800 | Sanofi-Aventis | 2004-07 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 16 件のうち 12 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-clopidogrel-1 -->
+
 ## 日本市販情報
 
 件数と状態はクイック概要と下表のとおりです。
@@ -118,6 +143,29 @@ TxGNN モデルは、上位予測の一つである**片頭痛 (Migraine Disorde
 データには承認の一部のみが含まれています。上表はそのうち 5 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-clopidogrel-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Clopidogrel のデータには医薬品コードが 20 件あり、うち有効が 19 件、薬価基準から削除済みが 1 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠２５ｍｇ「科研」 | 1 |
+| 規格・剤形 | 錠７５ｍｇ「フェルゼン」 | 1 |
+| 規格・剤形 | 錠２５ｍｇ「ケミファ」 | 1 |
+| 規格・剤形 | 錠７５ｍｇ「科研」 | 1 |
+| 規格・剤形 | 錠２５ｍｇ「サンド」 | 1 |
+| 規格・剤形 | 錠７５ｍｇ「日新」 | 1 |
+| 規格・剤形 | 錠 | 1 |
+| 規格・剤形 | 錠２５ｍｇ「トーワ」 | 1 |
+| 規格・剤形 | ほか 11 種類 | 11 |
+| 単剤／配合剤 | 単剤 | 19 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 19 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-clopidogrel-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -164,6 +212,8 @@ TxGNN モデルは、上位予測の一つである**片頭痛 (Migraine Disorde
 | 2026-12-01 | 「日本ではクロピドグレルは市販されており、有効な承認が20件あります。」→件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | クイック概要「既存適応症」：抗凝固薬、血小板凝集抑制薬、P2Y12阻害薬→虚血性脳血管障害（心原性脳塞栓症を除く）後の再発抑制、経皮的冠動脈形成術（PCI… | 訂正 | [添付文書（効能または効果）：プラビックス錠25mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051398）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051398)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | ページ説明（description）の既存適応症：抗凝固薬、血小板凝集抑制薬、P2Y12阻害薬→虚血性脳血管障害後の再発抑制、PCIが適用される虚血性心疾患、末梢動脈疾患におけ… | 訂正 | [添付文書（効能または効果）：プラビックス錠25mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051398）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051398)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 19 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 12 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

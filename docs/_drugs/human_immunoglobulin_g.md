@@ -68,6 +68,37 @@ Human Immunoglobulin G(ヒト免疫グロブリンG)について、TxGNNモデ�
 |------|
 | なし |
 
+<!-- review:begin jp-lt-20261225-human_immunoglobulin_g-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Human Immunoglobulin G を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT01524887](https://clinicaltrials.gov/study/NCT01524887) | Phase 3 IGIV, 10% in Alzheimer´s Disease | Phase 3 | Terminated | 508 | Akashi • Akita • Azumino ほか 8 施設 | 2012-01-23 – 2013-07-16 |
+| [NCT04044690](https://clinicaltrials.gov/study/NCT04044690) | A Study to Evaluate the Efficacy, Safety, and Pharmacokinetics of IgPro20 in Adults With Dermatomyositis (DM) | Phase 3 | Terminated | 134 | 3920096 - Chukyo Hospital • 3920090 - University Of Fukui Hospital • 3920088 - Gunma University Hospital ほか 7 施設 | 2019-10-21 – 2024-12-02 |
+| [NCT01199705](https://clinicaltrials.gov/study/NCT01199705) | Study of Subcutaneous Immune Globulin in Patients Requiring IgG Replacement Therapy (Japan Study) | Phase 3 | Completed | 25 | Study site | 2010-09 – 2011-11 |
+| [NCT01458171](https://clinicaltrials.gov/study/NCT01458171) | Follow-up Study of Subcutaneous Immune Globulin in Patients Requiring IgG Replacement Therapy (Japan Study) | Phase 3 | Completed | 23 | Study site | 2011-04 – 2012-04 |
+| [NCT01461018](https://clinicaltrials.gov/study/NCT01461018) | Multicenter Study of Long-Term Clinical Outcomes of Subcutaneous Immune Globulin IgPro20 in Subjects With Primary Immunodeficiency (Japan Study) | Phase 3 | Completed | 22 | Study site | 2011-10 – 2014-07 |
+| [NCT04346108](https://clinicaltrials.gov/study/NCT04346108) | A Study of Immune Globulin Subcutaneous (Human), 20% Solution (IGSC, 20%) in Japanese Participants With Primary Immunodeficiency Diseases (PID) | Phase 3 | Completed | 17 | Nagoya University Hospital • Kyushu University Hospital • Kurume University Hospital ほか 5 施設 | 2020-08-11 – 2021-12-22 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 6 件のうち 6 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-human_immunoglobulin_g-1 -->
+
+<!-- review:begin log -->
+
+## 確認記録
+
+以下はこのページの確認記録です。内容は医薬品マスター（薬価基準収載品目）の収載情報と照合しました。訂正は基本的な事実の記載に限り、モデルの予測、エビデンスレベル、結論は書き換えていません。
+
+| 確認日 | 項目 | 対応 | 出典 |
+|------|------|------|------|
+| 2026-12-25 | 日本で登録されている臨床試験 6 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+
+<!-- review:end log -->
+
 ## 免責事項
 
 本コンテンツは研究目的のみであり、医療アドバイスを構成するものではありません。

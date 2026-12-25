@@ -76,6 +76,31 @@ TxGNN モデルは**関節リウマチ (Rheumatoid Arthritis)** に有効であ�
 
 いずれも関節リウマチに対するリバーロキサバンの有効性を直接示すものではありません。なお、関連する臨床試験の登録は現在ありません。
 
+<!-- review:begin jp-lt-20261225-rivaroxaban-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Rivaroxaban を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT02642419](https://clinicaltrials.gov/study/NCT02642419) | Atrial Fibrillation and Ischemic Events With Rivaroxaban in Patients With Stable Coronary Artery Disease Study | Phase 4 | Unknown | 2200 | Japan Cardiovascular Research Foundation | 2015-01 – 2017-12 |
+| [NCT02024230](https://clinicaltrials.gov/study/NCT02024230) | Rivaroxaban Estimation With Warfarin in Atrial Fibrillation Patients With Coronary Stent Implantation Study (REWRAPS) | Phase 4 | Completed | 500 | Yukio Ozaki | 2014-01 – 2022-12 |
+| [NCT02331602](https://clinicaltrials.gov/study/NCT02331602) | Anti-inflammatory Effects of Rivaroxaban Versus Dabigatran | Phase 4 | Unknown | 200 | Ashigara Kami Hospital • Chigasaki Municipal Hospital • Fujisawa City Hospital ほか 13 施設 | 2013-07 – 2015-12 |
+| [NCT01776424](https://clinicaltrials.gov/study/NCT01776424) | Rivaroxaban for the Prevention of Major Cardiovascular Events in Coronary or Peripheral Artery Disease | Phase 3 | Completed | 27395 | Nagoya • Toyoake • Kisarazu ほか 33 施設 | 2013-02-28 – 2021-06-15 |
+| [NCT00809965](https://clinicaltrials.gov/study/NCT00809965) | An Efficacy and Safety Study for Rivaroxaban in Patients With Acute Coronary Syndrome | Phase 3 | Completed | 15526 | Anan • Fukui • Fukuoka ほか 35 施設 | 2008-11 – 2011-09 |
+| [NCT00571649](https://clinicaltrials.gov/study/NCT00571649) | Venous Thromboembolic Event (VTE) Prophylaxis in Medically Ill Patients | Phase 3 | Completed | 8101 | Ichinomiya • Kasugai • Ōbu ほか 30 施設 | 2007-12 – 2010-11 |
+| [NCT02313909](https://clinicaltrials.gov/study/NCT02313909) | Rivaroxaban Versus Aspirin in Secondary Prevention of Stroke and Prevention of Systemic Embolism in Patients With Recent Embolic Stroke of Undetermine… | Phase 3 | Terminated | 7213 | Nagoya • Okazaki • Seto ほか 32 施設 | 2014-12-23 – 2018-02-15 |
+| [NCT07318610](https://clinicaltrials.gov/study/NCT07318610) | Reducing Adverse Vascular Outcomes With Factor XI Inhibition in Adult Participants With Peripheral Artery Disease | Phase 3 | Recruiting | 7050 | Kita Harima Medical Center • The Sakakibara Heart Institute of Okayama • Osaka Keisatsu Hospital | 2026-07-10 – 2029-11-16 |
+| [NCT02504216](https://clinicaltrials.gov/study/NCT02504216) | Efficacy and Safety of Rivaroxaban in Reducing the Risk of Major Thrombotic Vascular Events in Subjects With Symptomatic Peripheral Artery Disease Und… | Phase 3 | Completed | 6564 | Nagakute • Matsuyama • Kitakyushu ほか 37 施設 | 2015-08-18 – 2020-01-09 |
+| [NCT01877915](https://clinicaltrials.gov/study/NCT01877915) | A Study to Assess the Effectiveness and Safety of Rivaroxaban in Reducing the Risk of Death, Myocardial Infarction or Stroke in Participants With Hear… | Phase 3 | Completed | 5081 | Aichi • Chiba • Chikushino-shi ほか 48 施設 | 2013-09-10 – 2018-04-19 |
+| [NCT00494871](https://clinicaltrials.gov/study/NCT00494871) | Efficacy and Safety of Rivaroxaban for the Prevention of Stroke in Subjects With Non-Valvular Atrial Fibrillation | Phase 3 | Completed | 1280 | Kasugai • Nagoya • Okazaki ほか 113 施設 | 2007-06 – 2010-01 |
+| [NCT02234843](https://clinicaltrials.gov/study/NCT02234843) | EINSTEIN Junior: Oral Rivaroxaban in Children With Venous Thrombosis | Phase 3 | Completed | 500 | Ōbu • Azumino • Bunkyo-ku | 2014-11-13 – 2019-01-30 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 27 件のうち 12 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-rivaroxaban-1 -->
+
 ## 日本市販情報
 
 主なものは以下のとおりです。
@@ -99,6 +124,29 @@ TxGNN モデルは**関節リウマチ (Rheumatoid Arthritis)** に有効であ�
 データには承認の一部のみが含まれています。上表はそのうち 5 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-rivaroxaban-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Rivaroxaban のデータには医薬品コードが 29 件あり、うち有効が 29 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠１５ｍｇ「サワイ」 | 2 |
+| 規格・剤形 | 錠１５ｍｇ | 2 |
+| 規格・剤形 | 錠１０ｍｇ「バイエル」 | 2 |
+| 規格・剤形 | 錠１５ｍｇ「バイエル」 | 2 |
+| 規格・剤形 | 錠１０ｍｇ「サワイ」 | 2 |
+| 規格・剤形 | 錠１０ｍｇ（選） | 2 |
+| 規格・剤形 | 錠１５ｍｇ（選） | 2 |
+| 規格・剤形 | 錠１０ｍｇ「トーワ」 | 1 |
+| 規格・剤形 | ほか 14 種類 | 14 |
+| 単剤／配合剤 | 単剤 | 29 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 29 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-rivaroxaban-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -149,6 +197,8 @@ TxGNN モデルは**関節リウマチ (Rheumatoid Arthritis)** に有効であ�
 | 2026-12-01 | 「- 日本で販売されており、有効な承認が20件あることの確認」→- 日本での承認状況（件数と状態はクイック概要と日本市販情報の表を参照）の確認 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | クイック概要「既存適応症」：抗血栓薬、第Xa因子阻害薬→非弁膜症性心房細動患者における虚血性脳卒中及び全身性塞栓症の発症抑制、静脈血栓塞… | 訂正 | [添付文書（効能または効果）：イグザレルト錠10mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00060251）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00060251)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | ページ説明（description）の既存適応症：抗血栓薬、第Xa因子阻害薬→非弁膜症性心房細動患者における虚血性脳卒中及び全身性塞栓症の発症抑制、静脈血栓塞… | 訂正 | [添付文書（効能または効果）：イグザレルト錠10mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00060251）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00060251)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 29 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 12 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -83,6 +83,31 @@ TxGNN モデルは**脂肪肉腫 (Liposarcoma)** に有効である可能性を�
 | [22987955](https://pubmed.ncbi.nlm.nih.gov/22987955/) | 2012 | Review | Annals of Oncology | 軟部肉腫の組織型別治療。脂肪肉腫ではトラベクテジンが有効 |
 | [24712007](https://pubmed.ncbi.nlm.nih.gov/24712007/) | 2014 | Review | Magyar Onkologia | 組織型に基づく軟部肉腫の薬物治療 |
 
+<!-- review:begin jp-lt-20261225-sunitinib-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Sunitinib を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT01525550](https://clinicaltrials.gov/study/NCT01525550) | A Study Of The Efficacy And Safety Of Sunitinib In Patients With Advanced Well-Differentiated Pancreatic Neuroendocrine Tumors | Phase 4 | Completed | 106 | Kyushu University Hospital • National Cancer Center Hospital | 2012-06-06 – 2018-07-26 |
+| [NCT00720941](https://clinicaltrials.gov/study/NCT00720941) | Pazopanib Versus Sunitinib in the Treatment of Locally Advanced and/or Metastatic Renal Cell Carcinoma | Phase 3 | Completed | 1110 | Novartis Investigative Site | 2008-08-14 – 2021-03-24 |
+| [NCT02231749](https://clinicaltrials.gov/study/NCT02231749) | Nivolumab Combined With Ipilimumab Versus Sunitinib in Previously Untreated Advanced or Metastatic Renal Cell Carcinoma (CheckMate 214) | Phase 3 | Completed | 1096 | Local Institution - 0192 • Local Institution - 0209 • Local Institution - 0187 ほか 23 施設 | 2014-10-16 – 2025-03-21 |
+| [NCT00699374](https://clinicaltrials.gov/study/NCT00699374) | Study Of Sunitinib Malate Versus Sorafenib In Patients With Inoperable Liver Cancer | Phase 3 | Terminated | 1075 | Pfizer Investigational Site | 2008-07 – 2011-12 |
+| [NCT02811861](https://clinicaltrials.gov/study/NCT02811861) | Lenvatinib/Everolimus or Lenvatinib/Pembrolizumab Versus Sunitinib Alone as Treatment of Advanced Renal Cell Carcinoma | Phase 3 | Active Not Recruiting | 1069 | Facility #1 • Facility #2 • Facility #3 ほか 3 施設 | 2016-10-13 – 2027-03-31 |
+| [NCT03768063](https://clinicaltrials.gov/study/NCT03768063) | A Study in Patients Previously Enrolled in a Genentech and/or F. Hoffmann-La Roche Ltd Sponsored Atezolizumab Study | Phase 3 | Active Not Recruiting | 1000 | Nagoya University Hospital • National Hospital Organization Shikoku Cancer Center • National Hospital Organization Kyushu Medical Center ほか 8 施設 | 2019-02-28 – 2028-07-05 |
+| [NCT02420821](https://clinicaltrials.gov/study/NCT02420821) | A Study of Atezolizumab in Combination With Bevacizumab Versus Sunitinib in Participants With Untreated Advanced Renal Cell Carcinoma (RCC) | Phase 3 | Completed | 915 | Nagoya University Hospital; Urology • Chiba Cancer Center • Kyushu University Hospital ほか 20 施設 | 2015-05-20 – 2021-12-13 |
+| [NCT02684006](https://clinicaltrials.gov/study/NCT02684006) | A Study of Avelumab With Axitinib Versus Sunitinib In Advanced Renal Cell Cancer (JAVELIN Renal 101) | Phase 3 | Completed | 886 | Nagoya University Hospital • Hirosaki University School of Medicine & Hospital • Hokkaido University Hospital ほか 13 施設 | 2016-03-23 – 2024-06-26 |
+| [NCT03141177](https://clinicaltrials.gov/study/NCT03141177) | A Study of Nivolumab Combined With Cabozantinib Compared to Sunitinib in Previously Untreated Advanced or Metastatic Renal Cell Carcinoma | Phase 3 | Completed | 701 | Local Institution - 0148 • Local Institution - 0156 • Local Institution - 0164 ほか 22 施設 | 2017-07-23 – 2026-04-01 |
+| [NCT00373113](https://clinicaltrials.gov/study/NCT00373113) | A Clinical Trial Comparing Efficacy And Safety Of Sunitinib And Capecitabine | Phase 3 | Terminated | 482 | Pfizer Investigational Site | 2006-11 – 2011-06 |
+| [NCT07218926](https://clinicaltrials.gov/study/NCT07218926) | A Study of IDRX-42 (GSK6042981) Versus (vs) Sunitinib in Participants With Gastrointestinal Stromal Tumors After Imatinib Therapy | Phase 3 | Recruiting | 450 | GSK Investigational Site | 2025-12-03 – 2030-11-29 |
+| [NCT03260894](https://clinicaltrials.gov/study/NCT03260894) | Pembrolizumab (MK-3475) Plus Epacadostat vs Standard of Care in mRCC (KEYNOTE-679/ECHO-302) | Phase 3 | Completed | 129 | Nagoya University Hospital • National Cancer Center Hospital East • Sapporo Medical University Hospital ほか 11 施設 | 2017-12-07 – 2025-06-04 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 24 件のうち 12 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-sunitinib-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -103,6 +128,22 @@ TxGNN モデルは**脂肪肉腫 (Liposarcoma)** に有効である可能性を�
 | 催吐性分類 | 添付文書の警告および注意事項を参照してください |
 | モニタリング項目 | 添付文書の警告および注意事項を参照してください（一般に CBC、肝機能、甲状腺機能、心機能などの確認が想定されます） |
 | 取り扱い防護 | 添付文書の警告および注意事項を参照してください |
+
+<!-- review:begin jp-lf-20261225-sunitinib-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Sunitinib のデータには医薬品コードが 2 件あり、うち有効が 2 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠１２．５ｍｇ「ＮＫ」 | 1 |
+| 規格・剤形 | カプセル１２．５ｍｇ | 1 |
+| 単剤／配合剤 | 単剤 | 2 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 2 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-sunitinib-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -146,6 +187,8 @@ TxGNN モデルは**脂肪肉腫 (Liposarcoma)** に有効である可能性を�
 | 2026-12-01 | 「- 日本では販売されており、販売承認2件のうち2件が有効ですが、添付文書の警…」→- 添付文書の警告・禁忌のデータが得られていないため、安全性評価に進めません。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | クイック概要「既存適応症」：抗悪性腫瘍薬、血管新生阻害薬、受容体型チロシンキナーゼ阻害薬→イマチニブ抵抗性の消化管間質腫瘍、根治切除不能又は転移性の腎細胞癌、膵神経内分泌… | 訂正 | [添付文書（効能または効果）：スーテントカプセル12.5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00054613）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054613)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | ページ説明（description）の既存適応症：抗悪性腫瘍薬、血管新生阻害薬、受容体型チロシンキナーゼ阻害薬→イマチニブ抵抗性の消化管間質腫瘍、根治切除不能又は転移性の腎細胞癌、膵神経内分泌… | 訂正 | [添付文書（効能または効果）：スーテントカプセル12.5mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00054613）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054613)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 2 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 12 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -73,6 +73,25 @@ TxGNN モデルは**多クローン性高粘稠度症候群 (polyclonal hypervis
 
 予測新規適応症（多クローン性高粘稠度症候群）に関する文献は、現在ありません。
 
+<!-- review:begin jp-lt-20261225-clarithromycin-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Clarithromycin を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT01505127](https://clinicaltrials.gov/study/NCT01505127) | Efficacy of TAK-438, Amoxicillin and Clarithromycin in the First Line Eradication of H. Pylori | Phase 3 | Completed | 650 | Abiko-shi • Kashiwa-shi • Fukui-shi ほか 32 施設 | 2012-01 – 2013-06 |
+| [NCT00149084](https://clinicaltrials.gov/study/NCT00149084) | Tailored Treatment of H. Pylori Infection Based Polymorphisms of CYP2C19 and 23S rRNA of H. Pylori | Phase 3 | Unknown | 296 | Hamamatsu University School of Medicine | 2003-04 |
+| [NCT04630145](https://clinicaltrials.gov/study/NCT04630145) | A Study of Bedaquiline Administered as Part of a Treatment Regimen With Clarithromycin and Ethambutol in Adult Patients With Treatment-refractory Myco… | Phase 2/3 | Completed | 129 | Fukuoka University Chikushi Hospital • St. Luke's International Hospital • Fukui Prefectural Hospital ほか 44 施設 | 2021-01-08 – 2025-11-14 |
+| [NCT02827942](https://clinicaltrials.gov/study/NCT02827942) | Comparison of Vonoprazan-based Dual and Triple Therapies for H. Pylori Eradication | Phase 3 | Completed | 112 | Hamamatsu University School of Medicine | 2016-07-01 – 2019-03-31 |
+| [NCT00197418](https://clinicaltrials.gov/study/NCT00197418) | Second Line Therapy for the Cure of Helicobacter Pylori (H. Pylori) Infection | Phase 2/3 | Unknown | – | Hamamatsu University School of Medicine | 2003-08 |
+| [NCT04070495](https://clinicaltrials.gov/study/NCT04070495) | A Drug Interaction Study of KW-6356 and Clarithromycin or Rifampicin | Phase 1 | Completed | 20 | Medical Co. LTA Sumida Hospital | 2019-08-27 – 2019-11-19 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 6 件のうち 6 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-clarithromycin-1 -->
+
 ## 日本市販情報
 
 承認は少なくとも 20 件あり、下表の品目はいずれも単剤製剤です。このほか、ボノプラザン・アモキシシリンとの組合せ製剤（ボノサップパック４００・８００）も薬価基準に収載されています。主な承認は以下のとおりです（一覧は一部のみの可能性があります）。
@@ -96,6 +115,29 @@ TxGNN モデルは**多クローン性高粘稠度症候群 (polyclonal hypervis
 データには承認の一部のみが含まれています。上表はそのうち 5 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-clarithromycin-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Clarithromycin のデータには医薬品コードが 21 件あり、うち有効が 18 件、薬価基準から削除済みが 3 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠 | 2 |
+| 規格・剤形 | 錠２００ ２００ｍｇ | 1 |
+| 規格・剤形 | 錠２００ｍｇ「ＣＨ」 | 1 |
+| 規格・剤形 | シロップ１０％小児用「大正」 １００ｍｇ | 1 |
+| 規格・剤形 | 錠５０ｍｇ小児用「ＮＰＩ」 | 1 |
+| 規格・剤形 | 錠２００ｍｇ「トーワ」 | 1 |
+| 規格・剤形 | 錠５０ｍｇ小児用「大正」 | 1 |
+| 規格・剤形 | シロップ１０％小児用 １００ｍｇ | 1 |
+| 規格・剤形 | ほか 6 種類 | 6 |
+| 単剤／配合剤 | 単剤 | 18 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 18 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-clarithromycin-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -129,6 +171,8 @@ TxGNN モデルは**多クローン性高粘稠度症候群 (polyclonal hypervis
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: clarithromycin prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ba216276-b0bd-420a-9e0d-090bdfcc2460) |
 | 2026-12-01 | 「承認は少なくとも 20 件あり、いずれも単剤製剤です。」→承認は少なくとも 20 件あり、下表の品目はいずれも単剤製剤です。このほか、ボノプラザン・アモキシシ | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 18 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 6 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

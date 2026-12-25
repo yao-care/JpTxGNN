@@ -75,6 +75,27 @@ TxGNN モデルは**腎性抗利尿ホルモン不適切分泌症候群 (Nephrog
 
 現在、関連する文献はありません。
 
+<!-- review:begin jp-lt-20261225-fentanyl-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Fentanyl を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT01008553](https://clinicaltrials.gov/study/NCT01008553) | A Confirmatory Study of Fentanyl in Participants With Post-herpetic Neuralgia, Complex Regional Pain Syndrome or Postoperative Pain Syndrome | Phase 3 | Completed | 258 | Aichi • Amagasaki • Asahikawa ほか 76 施設 | 2008-12 – 2010-03 |
+| [NCT01008618](https://clinicaltrials.gov/study/NCT01008618) | A Confirmatory Study of Fentanyl in Participants With Osteoarthritis or Low Back Pain | Phase 3 | Completed | 218 | Aki • Akō • Amagasaki ほか 56 施設 | 2009-01 – 2010-02 |
+| [NCT00644787](https://clinicaltrials.gov/study/NCT00644787) | A Dose-Finding Study of Fentanyl (JNS020 QD) 1-Day Transdermal Patch in Participants With Cancer Pain | Phase 2/3 | Completed | 156 | Asahi • Asahikawa • Bunkyō City ほか 40 施設 | 2007-12 – 2008-10 |
+| [NCT00788372](https://clinicaltrials.gov/study/NCT00788372) | An Efficacy and Safety Study of Fentanyl in Participants With Chronic Pain | Phase 3 | Completed | 142 | Amagasaki • Chūō • Fukuoka ほか 20 施設 | 2008-11 – 2010-11 |
+| [NCT00641667](https://clinicaltrials.gov/study/NCT00641667) | An Efficacy and Safety Study of Fentanyl (JNS020QD) in Participants With Cancer Pain | Phase 3 | Completed | 66 | Kitakyushu | 2008-01 – 2008-06 |
+| [NCT00684632](https://clinicaltrials.gov/study/NCT00684632) | A Phase III Clinical Study of KW-2246 for Breakthrough Pain in Cancer Patients | Phase 3 | Completed | 51 | Nagoya • Katori-shi • Matsuyama ほか 17 施設 | 2008-03 – 2009-04 |
+| [NCT00683995](https://clinicaltrials.gov/study/NCT00683995) | A Phase III Clinical Study of KW-2246 | Phase 3 | Completed | 43 | Nagoya • Katori-shi • Matsuyama ほか 17 施設 | 2008-03 – 2011-10 |
+| [NCT00355628](https://clinicaltrials.gov/study/NCT00355628) | Clinical Study of KW-2246 in Patients With Cancer Pain | Phase 2 | Completed | 40 | Nagoya Medical Center | 2006-07 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 8 件のうち 8 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-fentanyl-1 -->
+
 ## 日本市販情報
 
 件数と状態はクイック概要と下表のとおりです。主な承認は以下のとおりです。
@@ -98,6 +119,29 @@ TxGNN モデルは**腎性抗利尿ホルモン不適切分泌症候群 (Nephrog
 データには承認の一部のみが含まれています。上表はそのうち 5 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-fentanyl-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Fentanyl のデータには医薬品コードが 36 件あり、うち有効が 35 件、薬価基準から削除済みが 1 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | テープ１６．８ｍｇ「トーワ」 | 1 |
+| 規格・剤形 | テープ４．２ｍｇ「ＨＭＴ」 | 1 |
+| 規格・剤形 | テープ１６．８ｍｇ「ＨＭＴ」 | 1 |
+| 規格・剤形 | テープ２ｍｇ | 1 |
+| 規格・剤形 | テープ８．４ｍｇ「トーワ」 | 1 |
+| 規格・剤形 | テープ８ｍｇ | 1 |
+| 規格・剤形 | テープ１ｍｇ「テイコク」 | 1 |
+| 規格・剤形 | テープ１２．６ｍｇ「ユートク」 | 1 |
+| 規格・剤形 | ほか 10 種類 | 10 |
+| 単剤／配合剤 | 単剤 | 35 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 35 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-fentanyl-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -144,6 +188,8 @@ TxGNN モデルは**腎性抗利尿ホルモン不適切分泌症候群 (Nephrog
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: fentanyl citrate prescribing information, Phlow Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=58dcd3f7-e3d8-4929-a186-8f680a51ff11) |
 | 2026-12-01 | 「日本では販売されており、有効な承認が 20 件あります。」→件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→非オピオイド鎮痛剤及び弱オピオイド鎮痛剤で治療困難な、中等度から高度の疼痛を伴う各種癌及び… | 訂正 | [添付文書（効能又は効果）：デュロテップMTパッチ2.1mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055312、2024年12月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055312)；[添付文書（効能又は効果）：フェントステープ0.5mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00067617、2025年1月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00067617)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 35 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 8 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

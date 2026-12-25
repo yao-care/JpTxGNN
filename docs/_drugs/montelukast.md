@@ -97,6 +97,25 @@ TxGNN モデルは**気管支炎 (Bronchitis)** に有効である可能性を�
 | [28545478](https://pubmed.ncbi.nlm.nih.gov/28545478/) | 2017 | 動物実験 | J Cardiothorac Surg | ラットの移植関連閉塞性細気管支炎における LTB4 とモンテルカストの役割を検討 |
 | [14766663](https://pubmed.ncbi.nlm.nih.gov/14766663/) | 2004 | コメンタリー | Am J Respir Crit Care Med | RSV 細気管支炎におけるモンテルカストについての論評 |
 
+<!-- review:begin jp-lt-20261225-montelukast-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Montelukast を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT05405166](https://clinicaltrials.gov/study/NCT05405166) | SC Versus IV Isatuximab in Combination With Pomalidomide and Dexamethasone in RRMM | Phase 3 | Active Not Recruiting | 531 | Investigational Site Number : 3920001 • Investigational Site Number : 3920007 • Investigational Site Number : 3920005 ほか 7 施設 | 2022-06-23 – 2027-10-22 |
+| [NCT04270409](https://clinicaltrials.gov/study/NCT04270409) | Isatuximab in Combination With Lenalidomide and Dexamethasone in High-risk Smoldering Multiple Myeloma | Phase 3 | Active Not Recruiting | 337 | Investigational Site Number :3920002 • Investigational Site Number :3920006 • Investigational Site Number :3920008 ほか 4 施設 | 2020-06-16 – 2033-10-21 |
+| [NCT01951898](https://clinicaltrials.gov/study/NCT01951898) | Effects of Montelukast on Airway Regulatory T Cells in Asthma | Phase 2/3 | Unknown | 15 | Kurume University School of Medicine | 2012-06 – 2015-05 |
+| [NCT01437735](https://clinicaltrials.gov/study/NCT01437735) | Dose Finding Study for QAW039 in Asthma | Phase 2 | Completed | 1043 | Novartis Investigative Site | 2011-08 – 2013-11 |
+| [NCT01147744](https://clinicaltrials.gov/study/NCT01147744) | Dose Ranging Study Evaluating the Efficacy and Safety of GSK2190915 Administered Once Daily | Phase 2 | Completed | 700 | GSK Investigational Site | 2010-06-28 – 2011-10-06 |
+| [NCT05704049](https://clinicaltrials.gov/study/NCT05704049) | A Study to Investigate Subcutaneous Isatuximab in Combination With Carfilzomib and Dexamethasone in Adult Participants With Relapsed and/or Refractory… | Phase 2 | Active Not Recruiting | 118 | Investigational Site Number : 3920001 • Investigational Site Number : 3920002 | 2023-04-05 – 2028-05-12 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 6 件のうち 6 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-montelukast-1 -->
+
 ## 日本市販情報
 
 件数と状態はクイック概要と下表のとおりです。以下は主な承認です。
@@ -120,6 +139,29 @@ TxGNN モデルは**気管支炎 (Bronchitis)** に有効である可能性を�
 データには承認の一部のみが含まれています。上表はそのうち 5 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-montelukast-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Montelukast のデータには医薬品コードが 21 件あり、うち有効が 16 件、薬価基準から削除済みが 5 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠１０ｍｇ「トーワ」 | 2 |
+| 規格・剤形 | 錠 | 2 |
+| 規格・剤形 | 錠１０ｍｇ「ＳＮ」 | 1 |
+| 規格・剤形 | 細粒４ｍｇ「タカタ」 | 1 |
+| 規格・剤形 | 錠５ｍｇ「ＳＮ」 | 1 |
+| 規格・剤形 | 錠１０ｍｇ「ＪＧ」 | 1 |
+| 規格・剤形 | 細粒４ｍｇ「サワイ」 | 1 |
+| 規格・剤形 | 錠５ｍｇ「トーワ」 | 1 |
+| 規格・剤形 | ほか 6 種類 | 6 |
+| 単剤／配合剤 | 単剤 | 16 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 16 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-montelukast-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -161,6 +203,8 @@ TxGNN モデルは**気管支炎 (Bronchitis)** に有効である可能性を�
 | 2026-12-01 | 「日本のモンテルカストの承認 20 件は、いずれも有効です。」→件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | 「- 日本では有効な承認が 20 件あり、添付文書の警告・禁忌も確認できていま…」→- 添付文書の警告・禁忌が確認できていません。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→気管支喘息／アレルギー性鼻炎（錠剤）… | 訂正 | [添付文書（効能又は効果）：シングレア細粒4mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00053562、2023年4月 改訂（第1版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00053562)；[添付文書（効能又は効果）：モンテルカスト錠5mg「KM」 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00066329、2024年5月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00066329)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 16 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 6 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

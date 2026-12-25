@@ -82,6 +82,31 @@ TxGNN モデルは**歯肉線維腫症 (fibromatosis, gingival)** に有効で�
 | 9 | 肺溝腫瘍 | L4 | 文献は stage III NSCLC の概説など |
 | 10 | 接合部型表皮水疱症 | L5 | 試験・文献なし。皮膚毒性から利益は考えにくい |
 
+<!-- review:begin jp-lt-20261225-gefitinib-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Gefitinib を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT00322452](https://clinicaltrials.gov/study/NCT00322452) | First Line IRESSA™ Versus Carboplatin/Paclitaxel in Asia | Phase 3 | Completed | 1329 | Research Site | 2006-03 – 2010-06 |
+| [NCT02296125](https://clinicaltrials.gov/study/NCT02296125) | AZD9291 Versus Gefitinib or Erlotinib in Patients With Locally Advanced or Metastatic Non-small Cell Lung Cancer | Phase 3 | Completed | 674 | Research Site | 2014-12-03 – 2025-11-20 |
+| [NCT02411448](https://clinicaltrials.gov/study/NCT02411448) | A Study of Ramucirumab (LY3009806) in Combination With Erlotinib in Previously Untreated Participants With EGFR Mutation-Positive Metastatic NSCLC (RE… | Phase 3 | Active Not Recruiting | 545 | Aichi Cancer Center Hospital • National Cancer Center Hospital East • Ehime University Hospital ほか 38 施設 | 2015-05-06 – 2026-12 |
+| [NCT02588261](https://clinicaltrials.gov/study/NCT02588261) | A Study of ASP8273 vs. Erlotinib or Gefitinib in First-line Treatment of Patients With Stage IIIB/IV Non-small Cell Lung Cancer Tumors With EGFR Activ… | Phase 3 | Terminated | 530 | Site JP81018 • Site JP81013 • Site JP81014 ほか 18 施設 | 2016-02-11 – 2017-12-21 |
+| [NCT00252707](https://clinicaltrials.gov/study/NCT00252707) | Iressa 2nd Line Phase III Study in Japan | Phase 3 | Completed | 484 | Research Site | 2003-09 – 2006-11 |
+| [NCT01774721](https://clinicaltrials.gov/study/NCT01774721) | ARCHER1050: A Study of Dacomitinib vs. Gefitinib in 1st-Line Treatment Of Advanced NSCLC. | Phase 3 | Completed | 452 | Hokkaido • Kashiwa • Matsuyama ほか 6 施設 | 2013-05-09 – 2022-01-27 |
+| [NCT01544179](https://clinicaltrials.gov/study/NCT01544179) | A Study of IRESSA Treatment Beyond Progression in Addition to Chemotherapy Versus Chemotherapy Alone | Phase 3 | Completed | 265 | Research Site | 2012-03-15 – 2019-11-20 |
+| [NCT03944772](https://clinicaltrials.gov/study/NCT03944772) | Phase 2 Platform Study in Patients With Advanced Non-Small Lung Cancer Who Progressed on First-Line Osimertinib Therapy (ORCHARD) | Phase 2 | Active Not Recruiting | 247 | Research Site | 2019-06-25 – 2025-05-06 |
+| [NCT01469000](https://clinicaltrials.gov/study/NCT01469000) | A Study of Pemetrexed and Gefitinib Versus Gefitinib in Non-Small Cell Lung Cancer (NSCLC) | Phase 2 | Completed | 195 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2012-02 – 2017-11 |
+| [NCT01610336](https://clinicaltrials.gov/study/NCT01610336) | A Safety and Efficacy Study of INC280 and Gefitinib in Patients With EGFR Mutated, c-MET-amplified NSCLC Who Have Progressed After EGFRi Treatment | Phase 2 | Completed | 161 | Novartis Investigative Site | 2012-04-05 – 2020-05-27 |
+| [NCT02088112](https://clinicaltrials.gov/study/NCT02088112) | MEDI4736 (Anti PD-L1) Combined With Gefitinib in Subjects With Non-Small Cell Lung Cancer(NSCLC). | Phase 1 | Completed | 56 | Research Site | 2014-03-24 – 2021-03-09 |
+| [NCT03599518](https://clinicaltrials.gov/study/NCT03599518) | DS-1205c With Gefitinib for Metastatic or Unresectable Epidermal Growth Factor Receptor (EGFR)-Mutant Non-Small Cell Lung Cancer | Phase 1 | Terminated | 20 | Aichi Cancer Center • National Cancer Center Hospital East • Kindai University Hospital ほか 5 施設 | 2018-09-21 – 2020-06-29 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 14 件のうち 12 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-gefitinib-1 -->
+
 ## 日本市販情報
 
 日本では販売されており、承認には有効なものと薬価基準から削除済みのものがあります（件数はクイック概要を参照）。
@@ -115,6 +140,27 @@ TxGNN モデルは**歯肉線維腫症 (fibromatosis, gingival)** に有効で�
 | 催吐性分類 | 添付文書の警告および注意事項を参照してください |
 | モニタリング項目 | 肝機能、呼吸器症状（間質性肺疾患の兆候）、皮膚症状。QT 延長に関する報告もあります |
 | 取り扱い防護 | 添付文書および施設の抗悪性腫瘍薬取り扱い規程に従ってください |
+
+<!-- review:begin jp-lf-20261225-gefitinib-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Gefitinib のデータには医薬品コードが 9 件あり、うち有効が 7 件、薬価基準から削除済みが 2 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠２５０ｍｇ「サワイ」 | 1 |
+| 規格・剤形 | 錠２５０ ２５０ｍｇ | 1 |
+| 規格・剤形 | 錠２５０ｍｇ「ＪＧ」 | 1 |
+| 規格・剤形 | 錠２５０ ２５０ｍｇ（選） | 1 |
+| 規格・剤形 | 錠２５０ｍｇ「ＤＳＥＰ」 | 1 |
+| 規格・剤形 | 錠２５０ｍｇ「サンド」 | 1 |
+| 規格・剤形 | 錠２５０ｍｇ「日医工」 | 1 |
+| 単剤／配合剤 | 単剤 | 7 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 7 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-gefitinib-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -165,6 +211,8 @@ TxGNN モデルは**歯肉線維腫症 (fibromatosis, gingival)** に有効で�
 | 2026-11-06 | 削除：「承認が全て取り消し済みのため」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-17 | 訂正：承認の件数・状態を医薬品マスターの最新収載状況に合わせました | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Iressa (gefitinib) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=827d60e8-7e07-41b7-c28b-49ef1c4a5a41) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 7 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 12 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

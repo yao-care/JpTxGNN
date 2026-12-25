@@ -99,6 +99,27 @@ COPD や喘息はいずれも気流閉塞を特徴とする疾患で、「閉塞
 | [24259654](https://pubmed.ncbi.nlm.nih.gov/24259654/) | 2014 | Review | Ann Pharmacother | COPD の維持療法における FF/VI の有効性と安全性を他の ICS/LABA と比較 |
 | [23232038](https://pubmed.ncbi.nlm.nih.gov/23232038/) | 2013 | Cohort | Pulm Pharmacol Ther | 健康被験者で忍容性が良好で、喘息・COPD 患者で持続的な気管支拡張を確認 |
 
+<!-- review:begin jp-lt-20261225-vilanterol-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Vilanterol を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT06372496](https://clinicaltrials.gov/study/NCT06372496) | Pragmatic Open - Label Randomized Clinical Trial of FF/UMEC/VI vs Non-ellipta Usual Care ICS-LABA for Adult Participants With Uncontrolled Asthma | Phase 4 | Active Not Recruiting | 1358 | GSK Investigational Site | 2024-04-16 – 2027-06-14 |
+| [NCT01313676](https://clinicaltrials.gov/study/NCT01313676) | Study to Evaluate the Effect of Fluticasone Furoate/Vilanterol on Survival in Subjects With Chronic Obstructive Pulmonary Disease | Phase 3 | Completed | 16568 | GSK Investigational Site | 2011-01-25 – 2015-07-15 |
+| [NCT02164513](https://clinicaltrials.gov/study/NCT02164513) | A Study Comparing the Efficacy, Safety and Tolerability of Fixed Dose Combination (FDC) of FF/UMEC/VI With the FDC of FF/VI and UMEC/VI; Administered… | Phase 3 | Completed | 10355 | GSK Investigational Site | 2014-06-30 – 2017-07-17 |
+| [NCT02105974](https://clinicaltrials.gov/study/NCT02105974) | Study Evaluating the Efficacy and Safety of Fluticasone Furoate/Vilanterol Inhalation Powder (FF/VI) Compared With Vilanterol Inhalation Powder (VI) i… | Phase 3 | Completed | 1621 | GSK Investigational Site | 2014-04-07 – 2015-07-08 |
+| [NCT01165138](https://clinicaltrials.gov/study/NCT01165138) | Study HZA106827: Efficacy/Safety Study of Fluticasone Furoate/Vilanterol (GW642444) in Adult and Adolescent Asthmatics | Phase 3 | Completed | 612 | GSK Investigational Site | 2010-08-20 – 2011-10-19 |
+| [NCT01134042](https://clinicaltrials.gov/study/NCT01134042) | Study HZA106829: Efficacy/Safety Study of Fluticasone Furoate/Vilanterol (GW642444) in Adult and Adolescent Asthmatics | Phase 3 | Completed | 587 | GSK Investigational Site | 2010-06 – 2011-10 |
+| [NCT02094937](https://clinicaltrials.gov/study/NCT02094937) | A Study to Compare the Efficacy and Safety of Fluticasone Furoate (FF) 100 mcg Once Daily With Fluticasone Propionate (FP) 250 mcg Twice Daily (BD) an… | Phase 3 | Completed | 430 | GSK Investigational Site | 2014-03-27 – 2015-08-28 |
+| [NCT01573767](https://clinicaltrials.gov/study/NCT01573767) | Dose-ranging Study of Vilanterol (VI) Inhalation Powder in Children | Phase 2 | Completed | 463 | GSK Investigational Site | 2012-04 – 2014-04 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 8 件のうち 8 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-vilanterol-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -116,6 +137,21 @@ COPD や喘息はいずれも気流閉塞を特徴とする疾患で、「閉塞
 <!-- licenses:end -->
 
 上表のほかに、小児用レルベア５０エリプタ３０吸入用（622970401）があります。
+
+<!-- review:begin jp-lf-20261225-vilanterol-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Vilanterol のデータには医薬品コードが 6 件あり、うち有効が 6 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 吸入用 | 6 |
+| 単剤／配合剤 | 単剤 | 6 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 6 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-vilanterol-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -160,6 +196,8 @@ COPD や喘息はいずれも気流閉塞を特徴とする疾患で、「閉塞
 | 2026-12-01 | 「- 日本での販売状況（承認取消の経緯）と、再承認や代替製剤の可能性の確認」→- 日本での販売状況と、代替製剤の可能性の確認 | 訂正（2026-12-01 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: fluticasone furoate and vilanterol prescribing information, Prasco Laboratories](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3a761487-c300-451a-8537-3196c00c11b5) |
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→ビランテロール単剤の収載品目はなく、配合剤のみ。フルチカゾンフランカルボン酸エステル・ビラ… | 訂正 | [添付文書（効能又は効果）：レルベア100エリプタ14吸入用 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00071462、2024年6月 改訂（用法及び用量変更）（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00071462)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 6 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 8 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

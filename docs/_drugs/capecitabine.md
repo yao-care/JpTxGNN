@@ -76,6 +76,31 @@ TxGNN モデルは**胃腺癌・胃近位部ポリポーシス (gastric adenocar
 
 現在、関連する文献はありません。
 
+<!-- review:begin jp-lt-20261225-capecitabine-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Capecitabine を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT06966700](https://clinicaltrials.gov/study/NCT06966700) | A Clinical Study of Sacituzumab Tirumotecan (Sac-TMT, MK-2870) in People With Breast Cancer (MK-2870-032) | Phase 3 | Recruiting | 2400 | Nagoya City University Hospital ( Site 2310) • National Hospital Organization Shikoku Cancer Center ( Site 2319) • National Hospital Organization Hokkaido Cancer Center ( Site 2300) ほか 19 施設 | 2025-06-30 – 2034-12-29 |
+| [NCT07431281](https://clinicaltrials.gov/study/NCT07431281) | Sonesitatug Vedotin in Combination With Capecitabine With or Without Rilvegostomig in Participants With Advanced or Metastatic Gastric, Gastroesophage… | Phase 3 | Recruiting | 2130 | Research Site | 2026-02-03 – 2031-10-27 |
+| [NCT02872116](https://clinicaltrials.gov/study/NCT02872116) | Efficacy Study of Nivolumab Plus Ipilimumab or Nivolumab Plus Chemotherapy Against Chemotherapy in Stomach Cancer or Stomach/Esophagus Junction Cancer | Phase 3 | Completed | 2031 | Local Institution - 0130 • Local Institution - 0128 • Local Institution - 0125 ほか 7 施設 | 2016-10-12 – 2024-06-06 |
+| [NCT06112379](https://clinicaltrials.gov/study/NCT06112379) | A Phase III Randomised Study to Evaluate Dato-DXd and Durvalumab for Neoadjuvant/Adjuvant Treatment of Triple-Negative or Hormone Receptor-low/HER2-ne… | Phase 3 | Active Not Recruiting | 1902 | Research Site | 2023-11-14 – 2032-09-23 |
+| [NCT03675737](https://clinicaltrials.gov/study/NCT03675737) | Pembrolizumab (MK-3475) Plus Chemotherapy Versus Placebo Plus Chemotherapy in Participants Gastric or Gastroesophageal Junction (GEJ) Adenocarcinoma (… | Phase 3 | Completed | 1579 | Aichi Cancer Center Hospital ( Site 2619) • National Cancer Center Hospital East ( Site 2617) • Hyogo Cancer Center ( Site 2604) ほか 17 施設 | 2018-11-08 – 2025-03-03 |
+| [NCT06393374](https://clinicaltrials.gov/study/NCT06393374) | Sacituzumab Tirumotecan (MK-2870) Plus Pembrolizumab Versus TPC in TNBC Who Did Not Achieve pCR (MK-2870-012) | Phase 3 | Recruiting | 1530 | Nagoya City University Hospital ( Site 3414) • National Cancer Center Hospital East ( Site 3403) • Gunma Prefectural Cancer Center ( Site 3428) ほか 23 施設 | 2024-06-24 – 2037-12-14 |
+| [NCT05633654](https://clinicaltrials.gov/study/NCT05633654) | Study of Sacituzumab Govitecan-hziy and Pembrolizumab Versus Treatment of Physician's Choice in Patients With Triple Negative Breast Cancer Who Have R… | Phase 3 | Recruiting | 1514 | Aichi Cancer Center • Juntendo University Hospital • Chiba Cancer Center ほか 5 施設 | 2022-12-12 – 2031-08 |
+| [NCT06312176](https://clinicaltrials.gov/study/NCT06312176) | A Study of Sacituzumab Tirumotecan (MK-2870) as a Single Agent and in Combination With Pembrolizumab (MK-3475) Versus Treatment of Physician's Choice… | Phase 3 | Active Not Recruiting | 1320 | Nagoya City University Hospital ( Site 2474) • National Cancer Center Hospital East ( Site 2463) • Hokkaido University Hospital ( Site 2460) ほか 21 施設 | 2024-04-14 – 2032-06-11 |
+| [NCT05629585](https://clinicaltrials.gov/study/NCT05629585) | A Study of Dato-DXd With or Without Durvalumab Versus Investigator's Choice of Therapy in Patients With Stage I-III Triple-negative Breast Cancer With… | Phase 3 | Active Not Recruiting | 1174 | Research Site | 2022-11-28 – 2030-02-28 |
+| [NCT05568095](https://clinicaltrials.gov/study/NCT05568095) | A Clinical Trial of a New Combination Treatment, Domvanalimab and Zimberelimab, Plus Chemotherapy, for People With an Upper Gastrointestinal Tract Can… | Phase 3 | Completed | 1040 | Research Site | 2022-11-21 – 2026-08-28 |
+| [NCT03221426](https://clinicaltrials.gov/study/NCT03221426) | Study of Pembrolizumab (MK-3475) Plus Chemotherapy Versus Placebo Plus Chemotherapy in Participants With Gastric or Gastroesophageal Junction (GEJ) Ad… | Phase 3 | Completed | 1007 | Aichi Cancer Center Hospital ( Site 0165) • National Cancer Center Hospital East ( Site 0178) • National Hospital Organization Shikoku Cancer Center ( Site 0186) ほか 27 施設 | 2017-10-09 – 2025-04-23 |
+| [NCT07060807](https://clinicaltrials.gov/study/NCT07060807) | A Clinical Study of Patritumab Deruxtecan to Treat Breast Cancer (MK-1022-016) | Phase 3 | Recruiting | 1000 | Aichi Cancer Center ( Site 3200) • Nagoya City University Hospital ( Site 3210) • National Hospital Organization Shikoku Cancer Center ( Site 3218) ほか 17 施設 | 2025-07-21 – 2033-07-14 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 86 件のうち 12 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-capecitabine-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -101,6 +126,29 @@ TxGNN モデルは**胃腺癌・胃近位部ポリポーシス (gastric adenocar
 | 催吐性分類 | 添付文書の警告および注意事項を参照してください |
 | モニタリング項目 | CBC（分画を含む）、肝機能、腎機能 |
 | 取り扱い防護 | 細胞毒性薬の取り扱い規程に従う必要があります |
+
+<!-- review:begin jp-lf-20261225-capecitabine-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Capecitabine のデータには医薬品コードが 9 件あり、うち有効が 9 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠３００ｍｇ「ＪＧ」 | 1 |
+| 規格・剤形 | 錠３００ｍｇ「タカタ」 | 1 |
+| 規格・剤形 | 錠３００ｍｇ「日医工」 | 1 |
+| 規格・剤形 | 錠３００ｍｇ「ＮＫ」 | 1 |
+| 規格・剤形 | 錠３００ｍｇ「ヤクルト」 | 1 |
+| 規格・剤形 | 錠３００ ３００ｍｇ | 1 |
+| 規格・剤形 | 錠３００ｍｇ「サワイ」 | 1 |
+| 規格・剤形 | 錠３００ ３００ｍｇ（選） | 1 |
+| 規格・剤形 | ほか 1 種類 | 1 |
+| 単剤／配合剤 | 単剤 | 9 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 9 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-capecitabine-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -132,6 +180,8 @@ TxGNN モデルは**胃腺癌・胃近位部ポリポーシス (gastric adenocar
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Xeloda (capecitabine) prescribing information, H2-Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e702d84d-7162-4751-bf37-d724cc7e45a5) |
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→手術不能又は再発乳癌／結腸・直腸癌／胃癌… | 訂正 | [添付文書（効能又は効果）：ゼローダ錠300（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00049412、2026年2月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00049412)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 9 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 12 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -106,6 +106,25 @@ description: "Rizatriptan：予測新適応症はAtrophoderma vermiculata（エ�
 
 <!-- licenses:end -->
 
+<!-- review:begin jp-lf-20261225-rizatriptan-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Rizatriptan のデータには医薬品コードが 7 件あり、うち有効が 6 件、薬価基準から削除済みが 1 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠１０ｍｇ | 2 |
+| 規格・剤形 | 錠１０ｍｇ「ＶＴＲＳ」 | 1 |
+| 規格・剤形 | 錠１０ｍｇ「トーワ」 | 1 |
+| 規格・剤形 | 錠１０ｍｇ（選） | 1 |
+| 規格・剤形 | 錠１０ｍｇ「ＴＣＫ」 | 1 |
+| 単剤／配合剤 | 単剤 | 6 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 6 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-rizatriptan-1 -->
+
 ## 安全性に関する考慮事項
 
 - **禁忌に関連する疾患（知識グラフ上の情報）**：添付文書の記載ではなく、TxGNN の知識グラフにある薬物と疾患の禁忌関係です。
@@ -157,6 +176,7 @@ description: "Rizatriptan：予測新適応症はAtrophoderma vermiculata（エ�
 | 2026-11-06 | 削除：「現在有効な日本の承認がないため、再承認または供給体制の確認」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: rizatriptan prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f000d96c-42a0-4aac-96ca-8cef289979ce) |
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→片頭痛… | 訂正 | [添付文書（効能又は効果）：マクサルト錠10mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00049747、2024年7月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00049747)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 6 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
 
 <!-- review:end log -->
 

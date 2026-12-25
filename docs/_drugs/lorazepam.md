@@ -85,6 +85,21 @@ TxGNN モデルの第 1 位予測は**三叉神経腫瘍 (trigeminal nerve neopl
 | [23330992](https://pubmed.ncbi.nlm.nih.gov/23330992/) | 2013 | Review | Expert Opin Drug Metab Toxicol | 抗不安薬の薬物動態 |
 | [36340306](https://pubmed.ncbi.nlm.nih.gov/36340306/) | 2022 | Review | J Clin Exp Hepatol | アルコール性肝疾患患者の離脱症候群の管理 |
 
+<!-- review:begin jp-lt-20261225-lorazepam-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Lorazepam を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT02239380](https://clinicaltrials.gov/study/NCT02239380) | Lorazepam for the Treatment of Status Epilepticus or Repetitive Status Epilepticus in Japan | Phase 3 | Completed | 26 | Aichi Children's Health and Medical Center • National Hospital Organization Fukuoka-Higashi Medical Center • Hokkaido Medical Center for Child Health and Rehabilitation ほか 17 施設 | 2014-11 – 2016-08 |
+| [NCT01994668](https://clinicaltrials.gov/study/NCT01994668) | Phase 1 Study to Characterize the Safety and Pharmacokinetics of Single Intravenous Dose of Lorazepam in Healthy Japanese Adult Subjects | Phase 1 | Completed | 8 | Pfizer Investigational Site | 2014-01 – 2014-02 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 2 件のうち 2 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-lorazepam-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -108,6 +123,25 @@ TxGNN モデルの第 1 位予測は**三叉神経腫瘍 (trigeminal nerve neopl
 > **確認による訂正（2026-11-17）**：元の記載は「他に 2 件の承認があり、合計 7 件はすべて有効です。」でした。訂正：医薬品マスター（薬価基準収載品目）の 2026-11-12 全件ファイルでは、次の承認が経過措置期間満了などにより薬価基準から削除されています（671170471（廃止年月日 2026-03-31）、622707100（廃止年月日 2026-03-31）、671170470（廃止年月日 2026-03-31））。薬価基準からの削除は承認の取消しを意味するものではなく、承認状況はこのデータでは確認できません。出典：[医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx)。
 
 <!-- review:end jp-lic-20261117-lorazepam-1 -->
+
+<!-- review:begin jp-lf-20261225-lorazepam-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Lorazepam のデータには医薬品コードが 8 件あり、うち有効が 5 件、薬価基準から削除済みが 3 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠０．５ｍｇ「サワイ」 | 1 |
+| 規格・剤形 | 錠１．０ １ｍｇ | 1 |
+| 規格・剤形 | 錠１ｍｇ「サワイ」 | 1 |
+| 規格・剤形 | 錠０．５ ０．５ｍｇ | 1 |
+| 規格・剤形 | 注２ｍｇ １ｍＬ | 1 |
+| 単剤／配合剤 | 単剤 | 5 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 5 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-lorazepam-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -159,6 +193,8 @@ TxGNN モデルの第 1 位予測は**三叉神経腫瘍 (trigeminal nerve neopl
 | 2026-11-17 | 表：671170471 は有効ではなく薬価基準から削除済み | プログラム生成の承認情報表に置き換え（元の対応：訂正） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-12-01 | クイック概要「既存適応症」：神経症における不安（抗不安薬、抗けいれん薬、マイナートランキライザー）→神経症における不安・緊張・抑うつ、心身症（自律神経失調症、心臓神経症）における身… | 訂正 | [添付文書（効能または効果）：ワイパックス錠0.5（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00004628）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00004628)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | ページ説明（description）の既存適応症：神経症における不安（抗不安薬、抗けいれん薬、マイナートランキライザー）→神経症における不安・緊張・抑うつ、心身症（自律神経失調症、心臓神経症）における身… | 訂正 | [添付文書（効能または効果）：ワイパックス錠0.5（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00004628）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00004628)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 5 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 2 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

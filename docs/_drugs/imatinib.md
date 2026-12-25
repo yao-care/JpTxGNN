@@ -87,6 +87,31 @@ TxGNN モデルは**心臓線維肉腫 (heart fibrosarcoma)** に有効である
 | [15794712](https://pubmed.ncbi.nlm.nih.gov/15794712/) | 2005 | Review | Expert Opinion on Drug Safety | イマチニブの開発と臨床応用の概説 |
 | [40558511](https://pubmed.ncbi.nlm.nih.gov/40558511/) | 2025 | 基礎研究 | Cells | 患者由来細胞株を用いて、隆起性皮膚線維肉腫におけるイマチニブ感受性を予測。耐性は 10〜50% で発現 |
 
+<!-- review:begin jp-lt-20261225-imatinib-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Imatinib を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT04877522](https://clinicaltrials.gov/study/NCT04877522) | Asciminib Roll-over Study | Phase 4 | Recruiting | 347 | Novartis Investigative Site | 2022-08-30 – 2030-08-30 |
+| [NCT00171977](https://clinicaltrials.gov/study/NCT00171977) | Post-Marketing Clinical Study of Postoperative Adjuvant Therapy With Imatinib Mesylate in Patients With Gastrointestinal Stromal Tumors (GIST) | Phase 4 | Completed | 64 | Novartis Investigative Site | 2004-07 |
+| [NCT02735707](https://clinicaltrials.gov/study/NCT02735707) | Randomized, Embedded, Multifactorial Adaptive Platform Trial for Community- Acquired Pneumonia | Phase 3 | Recruiting | 20000 | St Marianna University School of Medicine • Yokohama City University Hospital • St. Marianna University Yokohama City Seibu Hospital ほか 7 施設 | 2016-04-11 – 2029-02 |
+| [NCT00471497](https://clinicaltrials.gov/study/NCT00471497) | A Study of Imatinib Versus Nilotinib in Adult Patients With Newly Diagnosed Philadelphia Chromosome Positive (Ph+) Chronic Myelogenous Leukemia in Chr… | Phase 3 | Completed | 846 | Novartis Investigative Site | 2007-07-31 – 2019-08-21 |
+| [NCT07585266](https://clinicaltrials.gov/study/NCT07585266) | A Study to Investigate Velzatinib Compared With Imatinib in Adult Participants With Previously Untreated Metastatic and/or Unresectable Gastrointestin… | Phase 3 | Recruiting | 800 | GSK Investigational Site | 2026-07-27 – 2032-09-28 |
+| [NCT00785785](https://clinicaltrials.gov/study/NCT00785785) | A Study of Nilotinib Versus Imatinib in GIST Patients | Phase 3 | Completed | 644 | Novartis Investigative Site | 2009-03 – 2014-10 |
+| [NCT00481247](https://clinicaltrials.gov/study/NCT00481247) | A Phase III Study of Dasatinib vs Imatinib in Patients With Newly Diagnosed Chronic Phase Chronic Myeloid Leukemia | Phase 3 | Completed | 547 | Local Institution | 2007-09 – 2015-12 |
+| [NCT00574873](https://clinicaltrials.gov/study/NCT00574873) | Compare Bosutinib To Imatinib In Subjects With Newly Diagnosed Chronic Phase Philadelphia Chromosome Positive CML | Phase 3 | Completed | 502 | Toyohashi Municipal Hospital • Akita University Hospital • National Hospital Organization Kyushu Cancer Center ほか 13 施設 | 2008-02-05 – 2015-05-27 |
+| [NCT04971226](https://clinicaltrials.gov/study/NCT04971226) | A Study of Oral Asciminib Versus Other TKIs in Adult Patients With Newly Diagnosed Ph+ CML-CP | Phase 3 | Active Not Recruiting | 405 | Novartis Investigative Site | 2021-10-06 – 2031-01-18 |
+| [NCT03112603](https://clinicaltrials.gov/study/NCT03112603) | A Study of Ruxolitinib vs Best Available Therapy (BAT) in Patients With Steroid-refractory Chronic Graft vs. Host Disease (GvHD) After Bone Marrow Tra… | Phase 3 | Completed | 330 | Novartis Investigative Site | 2017-06-29 – 2022-12-15 |
+| [NCT03589326](https://clinicaltrials.gov/study/NCT03589326) | A Study of Ponatinib Versus Imatinib in Adults With Acute Lymphoblastic Leukemia | Phase 3 | Active Not Recruiting | 245 | Chiba Aoba Municipal Hospital • National Cancer Center Hospital East • Fukushima Medical University Hospital ほか 3 施設 | 2018-10-04 – 2030-06-30 |
+| [NCT00902174](https://clinicaltrials.gov/study/NCT00902174) | Imatinib (QTI571) in Pulmonary Arterial Hypertension | Phase 3 | Completed | 202 | Novartis Investigative Site | 2009-09 – 2011-05 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 20 件のうち 12 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-imatinib-1 -->
+
 ## 日本市販情報
 
 件数と状態はクイック概要と下表のとおりです。主な承認は次のとおりです。
@@ -120,6 +145,29 @@ TxGNN モデルは**心臓線維肉腫 (heart fibrosarcoma)** に有効である
 | 催吐性分類 | 添付文書の警告および注意事項を参照してください |
 | モニタリング項目 | CBC、肝機能、腎機能、体液貯留・心機能（知識グラフ上の禁忌関連疾患に基づく） |
 | 取り扱い防護 | 添付文書の警告および注意事項を参照してください |
+
+<!-- review:begin jp-lf-20261225-imatinib-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Imatinib のデータには医薬品コードが 21 件あり、うち有効が 19 件、薬価基準から削除済みが 2 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠 | 2 |
+| 規格・剤形 | 錠１００ｍｇ「ＮＩＧ」 | 1 |
+| 規格・剤形 | 錠１００ｍｇ「ケミファ」 | 1 |
+| 規格・剤形 | 錠１００ｍｇ「タカタ」 | 1 |
+| 規格・剤形 | 錠１００ｍｇ「ニプロ」 | 1 |
+| 規格・剤形 | 錠１００ｍｇ「ＪＧ」 | 1 |
+| 規格・剤形 | 錠２００ｍｇ「ニプロ」 | 1 |
+| 規格・剤形 | 錠２００ｍｇ「ヤクルト」 | 1 |
+| 規格・剤形 | ほか 10 種類 | 10 |
+| 単剤／配合剤 | 単剤 | 19 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 19 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-imatinib-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -171,6 +219,8 @@ TxGNN モデルは**心臓線維肉腫 (heart fibrosarcoma)** に有効である
 | 2026-12-01 | 「イマチニブは日本で販売されており、現在有効な承認が20件あります。」→件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | 「加えて、日本では販売されており（有効な承認20件）、添付文書の警告・禁忌も確…」→加えて、添付文書の警告・禁忌も確認できていません。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | 「- 日本での承認状況の再確認（現在、有効な承認が20件あります）」→- 日本での承認状況の再確認（現在の件数と状態はクイック概要と日本市販情報の表を参照） | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 19 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 12 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

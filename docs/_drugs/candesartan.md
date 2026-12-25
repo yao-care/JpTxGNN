@@ -99,6 +99,25 @@ TxGNN モデルは**片頭痛 (migraine disorder)** に有効である可能性�
 | [18759728](https://pubmed.ncbi.nlm.nih.gov/18759728/) | 2008 | Review | Med J Aust | カンデサルタンの有効性は「比較的良好だが限定的」と評価 |
 | [30600979](https://pubmed.ncbi.nlm.nih.gov/30600979/) | 2019 | Review | Am Fam Physician | 片頭痛予防療法の適応と選択肢の概説 |
 
+<!-- review:begin jp-lt-20261225-candesartan-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Candesartan を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT00139386](https://clinicaltrials.gov/study/NCT00139386) | Candesartan for Prevention of Cardiovascular Events After Cypher or Taxus Coronary Stenting (4C) Trial | Phase 4 | Completed | 1119 | Department of Cardiovascular Medicine, Graduate School of Medical Sciences, Kumamoto University | 2005-10 – 2012-04 |
+| [NCT00541853](https://clinicaltrials.gov/study/NCT00541853) | CCB Safety Study in Treatment of Hypertension of ADPKD | Phase 4 | Unknown | 150 | Kyorin University School of Medicine • Department of Urology, National Hospital Organaization Chiba-East Hospital • Toranomon Hospital Kajigaya, Kidney center ほか 3 施設 | 2007-12 – 2012-11 |
+| [NCT00125463](https://clinicaltrials.gov/study/NCT00125463) | Candesartan Antihypertensive Survival Evaluation in Japan (CASE-J) Trial of Cardiovascular Events in High-Risk Hypertensive Patients | Phase 3 | Unknown | 3200 | Kyoto University | 2001-09 – 2005-12 |
+| [NCT02332824](https://clinicaltrials.gov/study/NCT02332824) | A Phase 2 Dose-finding Study of TAK-272 in Participants With Type 2 Diabetes Mellitus and Microalbuminuria | Phase 2 | Completed | 415 | Nagoya • Chiba • Kisarazu-shi ほか 65 施設 | 2014-10-16 – 2016-08-18 |
+| [NCT00863980](https://clinicaltrials.gov/study/NCT00863980) | Effects of Telmisartan on Ischemic Cardiovascular Events in High-risk Hypertensive Patients | N/A | Terminated | 1500 | Shakaihoken Kobe Central Hospital • Akashi Municipal Hospital • Kouseikai Takeda Hospital ほか 29 施設 | 2009-04 – 2013-07 |
+| [NCT00288717](https://clinicaltrials.gov/study/NCT00288717) | Effectiveness of Candesartan and Telmisartan on Morning Hypertension in Japanese Obese Patients | N/A | Unknown | 300 | Saitama Medical School Department of Renal Medicine | 2006-02 – 2007-09 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 6 件のうち 6 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-candesartan-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -114,6 +133,30 @@ TxGNN モデルは**片頭痛 (migraine disorder)** に有効である可能性�
 データには承認の一部のみが含まれています。上表はそのうち 5 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-candesartan-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Candesartan のデータには医薬品コードが 25 件あり、うち有効が 24 件、薬価基準から削除済みが 1 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠 | 3 |
+| 規格・剤形 | 錠２ｍｇ「サワイ」 | 2 |
+| 規格・剤形 | 錠ＨＤ「サンド」 | 1 |
+| 規格・剤形 | 錠４ｍｇ「武田テバ」 | 1 |
+| 規格・剤形 | 錠１２ｍｇ「ＴＣＫ」 | 1 |
+| 規格・剤形 | 錠２ ２ｍｇ（選） | 1 |
+| 規格・剤形 | 錠８ｍｇ「ＪＧ」 | 1 |
+| 規格・剤形 | 錠１２ｍｇ「ツルハラ」 | 1 |
+| 規格・剤形 | ほか 13 種類 | 13 |
+| 単剤／配合剤 | 単剤 | 20 |
+| 単剤／配合剤 | 配合剤 | 4 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 24 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-candesartan-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -157,6 +200,8 @@ TxGNN モデルは**片頭痛 (migraine disorder)** に有効である可能性�
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: candesartan prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7eb297cb-ef1b-44e0-a49d-03727100579e) |
 | 2026-12-01 | クイック概要「既存適応症」：血圧降下薬、アンジオテンシンII受容体拮抗薬→高血圧症、腎実質性高血圧症、慢性心不全（軽症〜中等症、アンジオテンシン変換酵素阻… | 訂正 | [添付文書（効能または効果）：ブロプレス錠2（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00045318）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00045318)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | ページ説明（description）の既存適応症：血圧降下薬、アンジオテンシンII受容体拮抗薬→高血圧症、腎実質性高血圧症、慢性心不全（軽症〜中等症） | 訂正 | [添付文書（効能または効果）：ブロプレス錠2（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00045318）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00045318)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 24 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 6 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

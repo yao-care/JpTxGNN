@@ -73,6 +73,24 @@ TxGNN モデルは**ビタミン B12・葉酸非依存性体質性巨赤芽球�
 
 現在、関連する文献はありません。
 
+<!-- review:begin jp-lt-20261225-iron-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Iron を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT00298441](https://clinicaltrials.gov/study/NCT00298441) | Efficacy of Intravenous Iron Administration in Hemodialysis Patients | Phase 4 | Completed | 50 | Midorigaoka Clinic • Kumamoto University Hospital | 2005-06 – 2007-03 |
+| [NCT03645863](https://clinicaltrials.gov/study/NCT03645863) | Effects of Iron Supplements on the Pharmacokinetics of MT-6548 | Phase 3 | Completed | 61 | Research site | 2018-08-27 – 2018-09-30 |
+| [NCT02829320](https://clinicaltrials.gov/study/NCT02829320) | Efficacy and Safety Study of GSK1278863 in Japanese Hemodialysis Subjects With Anemia Associated With Chronic Kidney Disease Who Are Not Taking Erythr… | Phase 3 | Completed | 28 | GSK Investigational Site | 2016-08-08 – 2017-10-17 |
+| [NCT01380548](https://clinicaltrials.gov/study/NCT01380548) | Effects of 5-Aminolevulinic Acid on Iron Deficiency Anemia | N/A | Completed | 135 | Hiroshima University | 2011-06 – 2012-12 |
+| [NCT03013439](https://clinicaltrials.gov/study/NCT03013439) | Dose-escalation Trial of the Safety, Pharmacokinetics, and Pharmacodynamics of Iron Isomaltoside (Monofer®) | Phase 1 | Completed | 24 | Ikebukuro | 2017-01-06 – 2017-06-04 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 5 件のうち 5 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-iron-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -88,6 +106,27 @@ TxGNN モデルは**ビタミン B12・葉酸非依存性体質性巨赤芽球�
 上表はデータ上の 7 件のうち 5 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-iron-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Iron のデータには医薬品コードが 7 件あり、うち有効が 7 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠５０ｍｇ「ＮＩＧ」 鉄５０ｍｇ | 1 |
+| 規格・剤形 | 錠５０ｍｇ「サワイ」 鉄５０ｍｇ | 1 |
+| 規格・剤形 | 錠５０ｍｇ「ＪＧ」 鉄５０ｍｇ | 1 |
+| 規格・剤形 | シロップ５％ | 1 |
+| 規格・剤形 | 錠 | 1 |
+| 規格・剤形 | 錠５０ｍｇ「ツルハラ」 鉄５０ｍｇ | 1 |
+| 規格・剤形 | 錠５０ｍｇ 鉄５０ｍｇ | 1 |
+| 単剤／配合剤 | 単剤 | 7 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 7 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-iron-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -118,6 +157,8 @@ TxGNN モデルは**ビタミン B12・葉酸非依存性体質性巨赤芽球�
 | 確認日 | 項目 | 対応 | 出典 |
 |------|------|------|------|
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→鉄欠乏性貧血… | 訂正 | [添付文書（効能又は効果）：フェロミア錠50mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00054284、2025年2月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054284)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 7 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 5 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

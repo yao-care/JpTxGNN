@@ -60,6 +60,22 @@ TxGNN モデルは**オプシスモ異形成症 (Opsismodysplasia)** に有効�
 
 オプシスモ異形成症は、INPPL1 遺伝子の変異によって生じる骨系統疾患です。INPPL1 がコードする SHIP2 は、PI3K／インスリンシグナルに関わっています。このため、インスリンシグナルという点では接点が考えられます。ただし、ミチグリニドとの直接的な関連を示す根拠は確認されておらず、あくまで推測の域を出ません。この予測は TxGNN のスコアだけに基づいています。
 
+<!-- review:begin jp-lt-20261225-mitiglinide-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Mitiglinide を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT00369148](https://clinicaltrials.gov/study/NCT00369148) | Combination of Glinides With Premixed Insulin | Phase 4 | Completed | 60 | Nippon Kokan Hospital • Hamamatsu Red Cross Hospital • Saiseikai Central Hospital ほか 3 施設 | 2004-07 – 2006-03 |
+| [NCT01403818](https://clinicaltrials.gov/study/NCT01403818) | A Study to Assess the Effect of ASP1941 and Mitiglinide on Their Plasma Concentration | Phase 1 | Completed | 60 | Kantou | 2011-06 – 2011-08 |
+| [NCT07444424](https://clinicaltrials.gov/study/NCT07444424) | A Study to Investigate the Effect of AZD5004 on Mitiglinide and Pioglitazone in Healthy Participants | Phase 1 | Completed | 32 | Research Site | 2026-03-13 – 2026-07-02 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 3 件のうち 3 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-mitiglinide-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -81,6 +97,29 @@ TxGNN モデルは**オプシスモ異形成症 (Opsismodysplasia)** に有効�
 > **確認による訂正（2026-12-01）**：元の記載は「承認は合計 17 件で、いずれも有効です（有効な承認 17 件 / 全 17 件）。」でした。訂正：承認の件数や状態を書き込んだ記載は、医薬品マスター（薬価基準収載品目）の毎週の更新で変わるため、件数・状態を書かない形に改めました（2026-12-01 確認）。最新の件数と状態はクイック概要と日本市販情報の表にあります。出典：[医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
 
 <!-- review:end jp-lic-20261201s-mitiglinide-1 -->
+
+<!-- review:begin jp-lf-20261225-mitiglinide-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Mitiglinide のデータには医薬品コードが 17 件あり、うち有効が 17 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠１０ｍｇ | 2 |
+| 規格・剤形 | 錠５ｍｇ | 2 |
+| 規格・剤形 | 錠１０ｍｇ「ＳＮ」 | 1 |
+| 規格・剤形 | 錠５ｍｇ（選） | 1 |
+| 規格・剤形 | 錠１０ｍｇ（選） | 1 |
+| 規格・剤形 | 錠１０ｍｇ「ＪＧ」 | 1 |
+| 規格・剤形 | 錠５ｍｇ「ＴＣＫ」 | 1 |
+| 規格・剤形 | 錠１０ｍｇ「ＴＣＫ」 | 1 |
+| 規格・剤形 | ほか 7 種類 | 7 |
+| 単剤／配合剤 | 単剤 | 17 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 17 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-mitiglinide-1 -->
 
 ## 結論と次のステップ
 
@@ -112,6 +151,8 @@ TxGNN モデルは**オプシスモ異形成症 (Opsismodysplasia)** に有効�
 |------|------|------|------|
 | 2026-12-01 | 「承認は合計 17 件で、いずれも有効です（有効な承認 17 件 / 全 17…」→（削除） | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | 「また、日本では有効な承認がすべて失われており、安全性情報（警告・禁忌）も未確…」→また、安全性情報（警告・禁忌）も未確認です。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 17 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 3 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

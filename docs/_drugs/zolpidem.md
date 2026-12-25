@@ -94,6 +94,26 @@ TxGNN は他にも候補を予測していますが、いずれも直接の支�
 | [41187937](https://pubmed.ncbi.nlm.nih.gov/41187937/) | 2025 | ガイドライン | Arq Neuropsiquiatr | Z 薬の乱用・依存の診断と管理。使用は原則 4 週間以内とされる |
 | [39923608](https://pubmed.ncbi.nlm.nih.gov/39923608/) | 2025 | ガイドライン | Sleep Med | 慢性不眠症における睡眠薬の切り替え・減薬のコンセンサス |
 
+<!-- review:begin jp-lt-20261225-zolpidem-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Zolpidem を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT00432198](https://clinicaltrials.gov/study/NCT00432198) | Zolpidem Postmarketing Study in Adolescent Patients With Insomnia | Phase 4 | Completed | 122 | Chubu Region • Chugoku Region • Hokkaido Region ほか 4 施設 | 2007-02 – 2010-01 |
+| [NCT00653562](https://clinicaltrials.gov/study/NCT00653562) | Zolpidem (Myslee) Post Marketing Study in Adolescent Patients With Insomnia - Evaluation With Polysomnography | Phase 4 | Completed | 11 | Kansai • Kantou • Kyusyu ほか 1 施設 | 2006-11 – 2010-03 |
+| [NCT00283946](https://clinicaltrials.gov/study/NCT00283946) | A Double-blind, Group-comparison Study Using Zolpidem (Myslee) as a Comparative Drug in Patients With Insomnia | Phase 3 | Completed | 876 | Chubu Region • Chugoku Region • Hokkaido Region ほか 5 施設 | 2006-02 – 2007-11 |
+| [NCT00374777](https://clinicaltrials.gov/study/NCT00374777) | A Double-blind, Group-comparison P-III Study With Zolpidem MR Using Placebo and Nitrazepam in Insomnia Patients | Phase 3 | Completed | 450 | Chubu Region • Hokkaido Region • Kansai Region ほか 3 施設 | 2006-08 – 2008-06 |
+| [NCT00770510](https://clinicaltrials.gov/study/NCT00770510) | A Phase II/III Study of SEP-190 (Eszopiclone) in Patients With Primary Insomnia (Study 190-126) | Phase 2/3 | Completed | 192 | Toyohashi • Akita • Fukuoka ほか 17 施設 | 2008-09 – 2010-05 |
+| [NCT00999219](https://clinicaltrials.gov/study/NCT00999219) | A Study of FK199B to Compare Efficacy With Zolpidem by Polysomnography in Patients With Insomnia | Phase 3 | Completed | 55 | Chūbu • Hokkaido • Kansai ほか 4 施設 | 2006-03 – 2007-07 |
+| [NCT03375203](https://clinicaltrials.gov/study/NCT03375203) | A Study to Evaluate the Efficacy, Safety, and Tolerability of JNJ-42847922 in Participants With Insomnia Disorder | Phase 2 | Completed | 365 | SOUSEIKAI PS Clinic • You Ariyoshi Sleep Clinic • Takedakai Kochi Kagamigawa Hospital ほか 9 施設 | 2017-11-23 – 2019-04-03 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 7 件のうち 7 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-zolpidem-1 -->
+
 ## 日本市販情報
 
 以下はその一部です。
@@ -111,6 +131,29 @@ TxGNN は他にも候補を予測していますが、いずれも直接の支�
 データには承認の一部のみが含まれています。上表はそのうち 5 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-zolpidem-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Zolpidem のデータには医薬品コードが 20 件あり、うち有効が 19 件、薬価基準から削除済みが 1 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠 | 2 |
+| 規格・剤形 | 錠５ｍｇ「アメル」 | 1 |
+| 規格・剤形 | 錠５ｍｇ「ケミファ」 | 1 |
+| 規格・剤形 | 錠５ｍｇ「トーワ」 | 1 |
+| 規格・剤形 | 錠１０ｍｇ「アメル」 | 1 |
+| 規格・剤形 | 錠１０ｍｇ「ＹＤ」 | 1 |
+| 規格・剤形 | 錠１０ｍｇ「ＮＰ」 | 1 |
+| 規格・剤形 | 錠１０ｍｇ「杏林」 | 1 |
+| 規格・剤形 | ほか 9 種類 | 9 |
+| 単剤／配合剤 | 単剤 | 19 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 19 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-zolpidem-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -158,6 +201,8 @@ TxGNN は他にも候補を予測していますが、いずれも直接の支�
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Ambien (zolpidem tartrate) prescribing information, Cosette Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=747949c5-2c91-4909-8a07-71b6826f8e97) |
 | 2026-12-01 | 「ただし、直接の臨床試験登録はなく、日本では有効な承認がありません。」→ただし、直接の臨床試験登録はありません。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→不眠症（統合失調症及び躁うつ病に伴う不眠症は除く）… | 訂正 | [添付文書（効能又は効果）：ゾルピデム酒石酸塩内用液5mg「タカタ」 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00060488、2023年12月 改訂（第1版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00060488)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 19 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 7 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -89,6 +89,23 @@ TxGNN モデルは**頭蓋顔面円錐異形成 (craniofacial conodysplasia)** �
 
 これらは症例報告が中心で、アルファカルシドール単独の効果を示すものではありません。
 
+<!-- review:begin jp-lt-20261225-alfacalcidol-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Alfacalcidol を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT03183557](https://clinicaltrials.gov/study/NCT03183557) | Efficacy of Zoledronic Acid in Osteoporosis | Phase 2 | Unknown | 100 | Yukio Nakamura | 2017-10-12 – 2025-06-08 |
+| [NCT01974167](https://clinicaltrials.gov/study/NCT01974167) | Eldecalcitol for GLucocorticoid Induced OsteopoRosIs Versus Alfacalcidol | N/A | Unknown | 400 | Nara Hospital Kinki University Faculty of Medicine | 2013-12 |
+| [NCT01020253](https://clinicaltrials.gov/study/NCT01020253) | The Effectiveness of Two Osteoporosis Drugs on Prosthetic Bone Mineral Density (BMD) Loss After Total Hip Arthroplasty(THA) | N/A | Unknown | 60 | Department of orthopaedic surgery, Yokohama City University | 2006-01 |
+| [NCT00828347](https://clinicaltrials.gov/study/NCT00828347) | Maintenance Vitamin D Therapy for Secondary Hyperparathyroidism (2HPT) | N/A | Completed | 35 | Kumamoto University Hospital | 2008-01 – 2009-07 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 4 件のうち 4 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-alfacalcidol-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -101,6 +118,29 @@ TxGNN モデルは**頭蓋顔面円錐異形成 (craniofacial conodysplasia)** �
 上表はデータ上の 36 件のうち 2 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-alfacalcidol-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Alfacalcidol のデータには医薬品コードが 36 件あり、うち有効が 36 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | カプセル | 3 |
+| 規格・剤形 | 液０．５μｇ／ｍＬ | 1 |
+| 規格・剤形 | 散１μｇ／ｇ | 1 |
+| 規格・剤形 | カプセル０．２５μｇ | 1 |
+| 規格・剤形 | カプセル０．５μｇ | 1 |
+| 規格・剤形 | カプセル１μｇ | 1 |
+| 規格・剤形 | カプセル３μｇ | 1 |
+| 規格・剤形 | 錠０．２５μｇ | 1 |
+| 規格・剤形 | ほか 26 種類 | 26 |
+| 単剤／配合剤 | 単剤 | 36 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 36 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-alfacalcidol-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -130,6 +170,8 @@ TxGNN モデルは**頭蓋顔面円錐異形成 (craniofacial conodysplasia)** �
 | 2026-11-19 | 「作用機序データはありません」の記述を ChEMBL データベースの抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え（2026-11-20 改訂、旧版は記録に保存） | [ChEMBL CHEMBL1601669 (alfacalcidol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1601669) |
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載がなく、確認できません。ナレッジ→慢性腎不全、副甲状腺機能低下症、ビタミンD抵抗性クル病・骨軟化症（内用液は未熟児を含む）に… | 訂正 | [添付文書（効能又は効果）：ワンアルファ錠0.25μg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057673、2024年2月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057673)；[添付文書（効能又は効果）：アルファロール内用液0.5μg／mL（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051577、2024年2月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051577)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | ページ説明（description）の既存適応症：日本の承認情報に適応症の記載がなく、確認できません。→慢性腎不全等におけるビタミンD代謝異常に伴う諸症状の改善、骨粗鬆症 | 訂正 | [添付文書（効能又は効果）：ワンアルファ錠0.25μg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057673、2024年2月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057673)；[添付文書（効能又は効果）：アルファロール内用液0.5μg／mL（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051577、2024年2月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051577)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 36 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 4 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

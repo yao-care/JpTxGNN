@@ -88,6 +88,24 @@ description: "Vonoprazan：予測新適応症はPeptic ulcer perforation（エ�
 - [39294424](https://pubmed.ncbi.nlm.nih.gov/39294424/)（2024、メタアナリシス）：胃・十二指腸潰瘍の治療と予防でボノプラザンと PPI を比較。ただし潰瘍に対する有効性は議論が残るとされています。
 - [27891632](https://pubmed.ncbi.nlm.nih.gov/27891632/)（2017、RCT）：胃・十二指腸潰瘍でボノプラザンとランソプラゾールを比較した 2 件の第 3 相非劣性試験。
 
+<!-- review:begin jp-lt-20261225-vonoprazan-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Vonoprazan を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT02679508](https://clinicaltrials.gov/study/NCT02679508) | Vonoprazan Study in Patients With Erosive Esophagitis to Evaluate Long-term Safety | Phase 4 | Completed | 208 | Tokatsu Tsujinaka Hospital • Hohnodai Hospital National Center For Global Health and Medicine • Red Cross Matsuyama Hospital ほか 33 施設 | 2016-03-20 – 2022-03-05 |
+| [NCT03116841](https://clinicaltrials.gov/study/NCT03116841) | Vonoprazan Study of Investigating the Effect on Sleep Disturbance Associated With Reflux Esophagitis- Exploratory Evaluation | Phase 4 | Completed | 3 | Tokatsu Tsujinaka Hospital • Amada Clinic • Aoyama Clinic ほか 3 施設 | 2017-08-02 – 2017-12-20 |
+| [NCT02827942](https://clinicaltrials.gov/study/NCT02827942) | Comparison of Vonoprazan-based Dual and Triple Therapies for H. Pylori Eradication | Phase 3 | Completed | 112 | Hamamatsu University School of Medicine | 2016-07-01 – 2019-03-31 |
+| [NCT02037477](https://clinicaltrials.gov/study/NCT02037477) | Phase 3 Study to Evaluate the Acid-Inhibitory Effect of Multiple Oral Doses of Vonoprazan (TAK-438) | Phase 3 | Completed | 20 | Fukuoka | 2014-01 – 2014-03 |
+| [NCT04720781](https://clinicaltrials.gov/study/NCT04720781) | The Need of Revisiting to an Outpatient Clinic After the Prescription of Vonoprazan or Esomeprazole | N/A | Completed | 300 | Showa Inan General hospital | 2021-01-21 – 2024-12-31 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 5 件のうち 5 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-vonoprazan-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -106,6 +124,22 @@ description: "Vonoprazan：予測新適応症はPeptic ulcer perforation（エ�
 > **確認による訂正（2026-12-01）**：元の記載は「有効な承認は確認できていません。」でした。訂正：承認の件数や状態を書き込んだ記載は、医薬品マスター（薬価基準収載品目）の毎週の更新で変わるため、件数・状態を書かない形に改めました（2026-12-01 確認）。最新の件数と状態はクイック概要と日本市販情報の表にあります。出典：[医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
 
 <!-- review:end jp-lic-20261201s-vonoprazan-1 -->
+
+<!-- review:begin jp-lf-20261225-vonoprazan-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Vonoprazan のデータには医薬品コードが 4 件あり、うち有効が 4 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠１０ｍｇ | 2 |
+| 規格・剤形 | 錠２０ｍｇ | 2 |
+| 単剤／配合剤 | 単剤 | 4 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 4 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-vonoprazan-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -154,6 +188,8 @@ description: "Vonoprazan：予測新適応症はPeptic ulcer perforation（エ�
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Voquezna (vonoprazan fumarate) prescribing information, Phathom Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0cc52ac5-77ec-4d66-a770-762a1a960914) |
 | 2026-12-01 | 「有効な承認は確認できていません。」→（削除） | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→胃潰瘍、十二指腸潰瘍、逆流性食道炎、低用量アスピリン又は非ステロイド性抗炎症薬投与時におけ… | 訂正 | [添付文書（効能又は効果）：タケキャブ錠10mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00065139、2026年7月 改訂（第7版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00065139)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 4 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 5 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

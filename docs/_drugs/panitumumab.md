@@ -72,6 +72,31 @@ EGFR シグナルは骨芽細胞の分化や骨リモデリングに関与する
 
 現在、関連する文献はありません。
 
+<!-- review:begin jp-lt-20261225-panitumumab-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Panitumumab を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT02394795](https://clinicaltrials.gov/study/NCT02394795) | Panitumumab and RAS, Diagnostically-useful Gene Mutation for mCRC | Phase 3 | Completed | 823 | Ichinomiya • Komaki • Kōnan ほか 151 施設 | 2015-05-29 – 2022-01-14 |
+| [NCT06252649](https://clinicaltrials.gov/study/NCT06252649) | Study of Sotorasib, Panitumumab and FOLFIRI Versus FOLFIRI With or Without Bevacizumab-awwb in Treatment-naïve Participants With Metastatic Colorectal… | Phase 3 | Recruiting | 450 | Aichi Cancer Center • Chiba Cancer Center • National Cancer Center Hospital East ほか 18 施設 | 2024-07-17 – 2032-04-25 |
+| [NCT05198934](https://clinicaltrials.gov/study/NCT05198934) | Sotorasib and Panitumumab Versus Investigator's Choice for Participants With Kirsten Rat Sarcoma (KRAS) p.G12C Mutation | Phase 3 | Completed | 160 | Aichi Medical University Hospital • Chiba Cancer Center • National Cancer Center Hospital East ほか 12 施設 | 2022-04-19 – 2026-04-14 |
+| [NCT05786924](https://clinicaltrials.gov/study/NCT05786924) | Phase 1/2 Trial of S241656 in Selected RAS/MAPK Mutation- Positive Malignancies | Phase 1/2 | Recruiting | 623 | Kindai University Hospital • National Cancer Center Hospital East • Kanagawa Cancer Center ほか 2 施設 | 2023-04-18 – 2028-06 |
+| [NCT06820463](https://clinicaltrials.gov/study/NCT06820463) | A Study to Evaluate the Adverse Events, and Efficacy of Intravenous (IV) of Telisotuzumab Adizutecan in Combination With IV Oxaliplatin, Fluorouracil,… | Phase 2 | Recruiting | 390 | Aichi Cancer Center /ID# 270113 • National Cancer Center Hospital East /ID# 270114 • St Marianna University School Of Medicine /ID# 270111 ほか 2 施設 | 2025-04-24 – 2028-04 |
+| [NCT01750918](https://clinicaltrials.gov/study/NCT01750918) | BRAF/MEK/EGFR Inhibitor Combination Study in Colorectal Cancer (CRC) | Phase 1/2 | Completed | 166 | Novartis Investigative Site | 2012-12-19 – 2020-06-18 |
+| [NCT02337946](https://clinicaltrials.gov/study/NCT02337946) | Safety and Efficacy Study of mFOLFOX6 + Panitumumab Combination Therapy and 5-FU/LV + Panitumumab Combination Therapy in Participants With Chemotherap… | Phase 2 | Completed | 164 | Nagakute • Nagoya • Okazaki ほか 46 施設 | 2014-10-16 – 2017-08-31 |
+| [NCT02613221](https://clinicaltrials.gov/study/NCT02613221) | A Phase I/II Study for the Safety and Efficacy of Panitumumab in Combination With TAS-102 for Patients With Colorectal Cancer | Phase 1/2 | Completed | 56 | Nagoya • Kashiwa • Matsuyama ほか 29 施設 | 2015-12-07 – 2018-03-30 |
+| [NCT07172919](https://clinicaltrials.gov/study/NCT07172919) | A Rollover Study Evaluating Sotorasib With or Without Panitumumab in Participants With KRAS p.G12C Mutation | Phase 2 | Recruiting | 14 | Aichi Cancer Center • National Hospital Organization Hokkaido Cancer Center | 2026-01-02 – 2028-07-01 |
+| [NCT04185883](https://clinicaltrials.gov/study/NCT04185883) | Sotorasib Activity in Subjects With Advanced Solid Tumors With KRAS p.G12C Mutation (CodeBreak 101) | Phase 1 | Active Not Recruiting | 610 | Aichi Cancer Center • National Cancer Center Hospital East • The Cancer Institute Hospital of Japanese Foundation for Cancer Research | 2019-12-17 – 2028-12-05 |
+| [NCT07094113](https://clinicaltrials.gov/study/NCT07094113) | AMG 410 Alone and in Combination With Other Agents in Participants With KRAS Altered Advanced or Metastatic Solid Tumors | Phase 1 | Recruiting | 434 | Aichi Cancer Center • National Cancer Center Hospital East • National Cancer Center Hospital | 2025-07-31 – 2031-04-20 |
+| [NCT07094204](https://clinicaltrials.gov/study/NCT07094204) | A Study to Find a Suitable Dose of ASP5834 in Adults With Solid Tumors | Phase 1 | Recruiting | 404 | Kansai Medical University Hospital • Cancer Institute Hospital of JFCR | 2025-07-25 – 2029-04-30 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 12 件のうち 12 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-panitumumab-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -92,6 +117,22 @@ EGFR シグナルは骨芽細胞の分化や骨リモデリングに関与する
 | 催吐性分類 | 添付文書の警告および注意事項を参照してください |
 | モニタリング項目 | 電解質（特にマグネシウム、カルシウム）、皮膚・眼症状の観察 |
 | 取り扱い防護 | 添付文書の警告および注意事項を参照してください |
+
+<!-- review:begin jp-lf-20261225-panitumumab-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Panitumumab のデータには医薬品コードが 2 件あり、うち有効が 2 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 注４００ｍｇ ２０ｍＬ | 1 |
+| 規格・剤形 | 注１００ｍｇ ５ｍＬ | 1 |
+| 単剤／配合剤 | 単剤 | 2 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 2 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-panitumumab-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -131,6 +172,8 @@ EGFR シグナルは骨芽細胞の分化や骨リモデリングに関与する
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Vectibix (panitumumab) prescribing information, Amgen, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e0fa4bca-f245-4d92-ae29-b0c630a315c2) |
 | 2026-12-01 | 「なお、日本では販売されており、2件の承認のうち2件が有効です。」→なお、日本での件数と状態はクイック概要と日本市販情報の表にあります。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 2 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 12 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -74,6 +74,31 @@ TxGNN モデルは **前立腺平滑筋腫 (prostate leiomyoma)** に有効で�
 
 現在、関連する文献はありません。
 
+<!-- review:begin jp-lt-20261225-enzalutamide-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Enzalutamide を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT02918968](https://clinicaltrials.gov/study/NCT02918968) | Study on Enzalutamide and Flutamide in Patients With Castration Resistant Prostate Cancer | Phase 4 | Completed | 206 | Site JP00024 • Site JP00025 • Site JP00038 ほか 44 施設 | 2016-11-02 – 2020-03-27 |
+| [NCT06120491](https://clinicaltrials.gov/study/NCT06120491) | Saruparib (AZD5305) vs Placebo in Men With Metastatic Castration-Sensitive Prostate Cancer Receiving Physician's Choice New Hormonal Agents | Phase 3 | Active Not Recruiting | 1898 | Research Site | 2023-11-21 – 2031-04-30 |
+| [NCT01212991](https://clinicaltrials.gov/study/NCT01212991) | A Safety and Efficacy Study of Oral MDV3100 in Chemotherapy-Naive Patients With Progressive Metastatic Prostate Cancer | Phase 3 | Completed | 1717 | Kyushu University Hospital • Yokohama City University Hospital • Tohoku University Hospital ほか 18 施設 | 2010-09-16 – 2019-02-14 |
+| [NCT07711002](https://clinicaltrials.gov/study/NCT07711002) | Saruparib in Combination With Physician's Choice of ARPI in Patients With mHSPC Previously Treated With Docetaxel or 177Lu-PSMA Therapy Without Diseas… | Phase 3 | Recruiting | 1330 | Research Site | 2026-09-15 – 2033-05-27 |
+| [NCT06136650](https://clinicaltrials.gov/study/NCT06136650) | A Study of Opevesostat (MK-5684) Versus Alternative Next-generation Hormonal Agent (NHA) in Metastatic Castration-resistant Prostate Cancer (mCRPC) Po… | Phase 3 | Recruiting | 1314 | Toho University Sakura Medical Center ( Site 0730) • University of Fukui Hospital ( Site 0735) • Hospital of the University of Occupational and Environmental Health, Japan ( Site 0746) ほか 27 施設 | 2023-12-18 – 2030-12-02 |
+| [NCT06136624](https://clinicaltrials.gov/study/NCT06136624) | Study of Opevesostat (MK-5684) Versus Alternative NHA in mCRPC (MK-5684-003) | Phase 3 | Recruiting | 1310 | Toho University Sakura Medical Center ( Site 0906) • Ehime University Hospital ( Site 0918) • Hospital of the University of Occupational and Environmental Health, Japan ( Site 0921) ほか 27 施設 | 2023-12-31 – 2030-03-29 |
+| [NCT04191096](https://clinicaltrials.gov/study/NCT04191096) | Efficacy and Safety of Pembrolizumab (MK-3475) Plus Enzalutamide Plus Androgen Deprivation Therapy (ADT) Versus Placebo Plus Enzalutamide Plus ADT in… | Phase 3 | Terminated | 1251 | Toho University Sakura Medical Center ( Site 0732) • Ehime University Hospital ( Site 0745) • Sapporo Medical University Hospital ( Site 0730) ほか 16 施設 | 2020-02-12 – 2026-04-08 |
+| [NCT03834493](https://clinicaltrials.gov/study/NCT03834493) | Study of Pembrolizumab (MK-3475) Plus Enzalutamide Versus Placebo Plus Enzalutamide in Participants With Metastatic Castration-resistant Prostate Canc… | Phase 3 | Terminated | 1244 | National Cancer Center Hospital East ( Site 0702) • Toho University Sakura Medical Center ( Site 0703) • National Hospital Organization Shikoku Cancer Center ( Site 0716) ほか 22 施設 | 2019-07-28 – 2026-06-08 |
+| [NCT02677896](https://clinicaltrials.gov/study/NCT02677896) | A Study of Enzalutamide Plus Androgen Deprivation Therapy (ADT) Versus Placebo Plus ADT in Patients With Metastatic Hormone Sensitive Prostate Cancer… | Phase 3 | Completed | 1150 | Site JP81003 • Site JP81001 • Site JP81013 ほか 16 施設 | 2016-03-09 – 2024-07-31 |
+| [NCT03395197](https://clinicaltrials.gov/study/NCT03395197) | Talazoparib + Enzalutamide vs. Enzalutamide Monotherapy in mCRPC | Phase 3 | Active Not Recruiting | 1054 | Nagoya University Hospital • Hirosaki University School of Medicine & Hospital • National Cancer Center Hospital East ほか 20 施設 | 2017-12-18 – 2027-06-30 |
+| [NCT03768063](https://clinicaltrials.gov/study/NCT03768063) | A Study in Patients Previously Enrolled in a Genentech and/or F. Hoffmann-La Roche Ltd Sponsored Atezolizumab Study | Phase 3 | Active Not Recruiting | 1000 | Nagoya University Hospital • National Hospital Organization Shikoku Cancer Center • National Hospital Organization Kyushu Medical Center ほか 8 施設 | 2019-02-28 – 2028-07-05 |
+| [NCT07028853](https://clinicaltrials.gov/study/NCT07028853) | This Study Will Explore Whether a Combination of the Investigational Drug Mevrometostat (PF-06821497) and Enzalutamide Will Work Better Than Taking En… | Phase 3 | Recruiting | 1000 | Chiba cancer center • National Hospital Organization Shikoku Cancer Center • National Hospital Organization Hokkaido Cancer Center ほか 11 施設 | 2025-09-28 – 2034-12-08 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 32 件のうち 12 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-enzalutamide-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -88,6 +113,22 @@ TxGNN モデルは **前立腺平滑筋腫 (prostate leiomyoma)** に有効で�
 ## 細胞毒性
 
 本剤は従来型の細胞毒性薬ではなく、AR を標的とするホルモン療法薬です。骨髄抑制・催吐性・取り扱い防護に関する具体的なデータはありません。添付文書の警告および注意事項を参照してください。
+
+<!-- review:begin jp-lf-20261225-enzalutamide-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Enzalutamide のデータには医薬品コードが 2 件あり、うち有効が 2 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠４０ｍｇ | 1 |
+| 規格・剤形 | 錠８０ｍｇ | 1 |
+| 単剤／配合剤 | 単剤 | 2 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 2 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-enzalutamide-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -122,6 +163,8 @@ TxGNN モデルは **前立腺平滑筋腫 (prostate leiomyoma)** に有効で�
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Xtandi (enzalutamide) prescribing information, Astellas Pharma US, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b129fdc9-1d8e-425c-a5a9-8a2ed36dfbdf) |
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→去勢抵抗性前立腺癌／遠隔転移を有する前立腺癌… | 訂正 | [添付文書（効能又は効果）：イクスタンジ錠40mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00067392、2026年6月 改訂（第6版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00067392)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 2 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 12 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

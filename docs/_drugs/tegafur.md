@@ -96,6 +96,31 @@ ChEMBL（EMBL-EBI）に登録されている Tegafur の作用機序（非公式
 | [16111469](https://pubmed.ncbi.nlm.nih.gov/16111469/) | 2005 | Review | Expert Rev Anticancer Ther | 結腸癌の病期別化学療法の選択肢 |
 | [11320674](https://pubmed.ncbi.nlm.nih.gov/11320674/) | 2001 | Case report | Cancer Chemother Pharmacol | 転移性結腸癌の UFT 治療中に生じた溶血性貧血の報告 |
 
+<!-- review:begin jp-lt-20261225-tegafur-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Tegafur を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT00660894](https://clinicaltrials.gov/study/NCT00660894) | Tegafur-Uracil and Leucovorin or S-1 in Treating Patients With Stage III Colon Cancer That Has Been Completely Removed by Surgery | Phase 3 | Completed | 1535 | Tokyo Medical and Dental University | 2008-04 – 2015-07 |
+| [NCT00152191](https://clinicaltrials.gov/study/NCT00152191) | A Randomized Controlled Study of Postoperative Adjuvant Therapy of Uracil-tegafur (UFT) Compared With Cyclophosphamide/Methotrexate/5-fluorouracil (CM… | Phase 3 | Completed | 1300 | National Cancer Center | 1996-10 – 2008-01 |
+| [NCT00152230](https://clinicaltrials.gov/study/NCT00152230) | A Randomized Controlled Study of Postoperative Adjuvant Chemotherapy of Uracil- Tegafur (UFT) Compared With Surgery Alone (NSAS-CC) | Phase 3 | Completed | 900 | National Cancer Center Hospital East | 1996-10 – 2008-02 |
+| [NCT03006705](https://clinicaltrials.gov/study/NCT03006705) | Study of Adjuvant ONO-4538 With Resected Gastric Cancer | Phase 3 | Completed | 800 | Aichi Clinical Site1 • Aichi Clinical Site2 • Chiba Clinical Site ほか 36 施設 | 2017-01-31 – 2023-03-31 |
+| [NCT06109779](https://clinicaltrials.gov/study/NCT06109779) | Rilvegostomig + Chemotherapy as Adjuvant Therapy for Biliary Tract Cancer After Resection (ARTEMIDE-Biliary01) | Phase 3 | Active Not Recruiting | 760 | Research Site | 2023-12-04 – 2030-05-03 |
+| [NCT00152178](https://clinicaltrials.gov/study/NCT00152178) | The Comparative Trial of UFT + TAM With CMF + TAM in Adjuvant Therapy for Breast Cancer (CUBC) | Phase 3 | Completed | 680 | Osaka Medical Center for Cancer and Cardiovascular Diseases | 1996-07 – 2008-08 |
+| [NCT02746796](https://clinicaltrials.gov/study/NCT02746796) | Study of ONO-4538 in Gastric Cancer | Phase 2/3 | Completed | 680 | Aichi Clinical Site • Aomori Clinical Site • Chiba Clinical Site ほか 61 施設 | 2016-03 – 2022-11-17 |
+| [NCT00152243](https://clinicaltrials.gov/study/NCT00152243) | A Randomized Controlled Study of Postoperative Adjuvant Chemotherapy of Uracil- Tegafur (UFT) Compared With Surgery Alone (NSAS-GC) | Phase 3 | Completed | 500 | Cancer Institute Hospital, Japanese Foundation for Cancer Research | 1997-06 – 2007-08 |
+| [NCT00336947](https://clinicaltrials.gov/study/NCT00336947) | S-1 or Tegafur-Uracil in Treating Patients With Previously Treated Stage III or Stage IV Head and Neck Cancer | Phase 3 | Unknown | 500 | Aichi Cancer Center • Fujita Health University • Akita University Hospital ほか 45 施設 | 2006-04 |
+| [NCT00687843](https://clinicaltrials.gov/study/NCT00687843) | Study of TS-1 or TS-1 + PSK for Gastric Cancer Patients | Phase 3 | Unknown | 480 | Tokyo Metropolitan Cancer and Infectious Disease Center Komagome Hospital | 2008-06 – 2016-03 |
+| [NCT00385970](https://clinicaltrials.gov/study/NCT00385970) | A Phase III Trial Comparing UFT+PSK to UFT+LV in Stage IIB, III Colorectal Cancer | Phase 3 | Unknown | 380 | Osaka University Hospital | 2006-03 – 2015-04 |
+| [NCT01082510](https://clinicaltrials.gov/study/NCT01082510) | Study of the Efficacy of Maintenance Therapy Using Uracil-tegafur (UFT) or Bacille Calmette-Guerin (BCG) for the Prevention of Recurrences of Superfic… | Phase 3 | Unknown | 288 | Department of Urology, Teikyo University Hospital | 2010-01 – 2019-12 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 19 件のうち 12 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-tegafur-1 -->
+
 ## 日本市販情報
 
 件数と状態はクイック概要と下表のとおりです。承認適応症（配合剤の添付文書の効能又は効果）はクイック概要に記載しています。
@@ -137,6 +162,26 @@ ChEMBL（EMBL-EBI）に登録されている Tegafur の作用機序（非公式
 | 取り扱い防護 | 細胞毒性薬取り扱い規程に従う必要あり |
 
 詳細は添付文書の警告および注意事項を参照してください。
+
+<!-- review:begin jp-lf-20261225-tegafur-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Tegafur のデータには医薬品コードが 6 件あり、うち有効が 6 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 顆粒Ｔ２０ ２０ｍｇ（テガフール相当量） | 1 |
+| 規格・剤形 | 顆粒Ｔ２５ ２５ｍｇ（テガフール相当量） | 1 |
+| 規格・剤形 | 顆粒Ｔ１００ １００ｍｇ（テガフール相当量） | 1 |
+| 規格・剤形 | カプセルＴ１００ １００ｍｇ（テガフール相当量） | 1 |
+| 規格・剤形 | 顆粒Ｔ１５０ １５０ｍｇ（テガフール相当量） | 1 |
+| 規格・剤形 | 顆粒Ｔ２００ ２００ｍｇ（テガフール相当量） | 1 |
+| 単剤／配合剤 | 配合剤 | 6 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 6 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-tegafur-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -182,6 +227,8 @@ ChEMBL（EMBL-EBI）に登録されている Tegafur の作用機序（非公式
 | 2026-12-01 | 「日本国内で販売されており、6件の承認すべてが有効です。」→件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→テガフール単剤の収載品目はなく、配合剤のみ。テガフール・ギメラシル・オテラシルカリウム配合… | 訂正 | [添付文書（効能又は効果）：ティーエスワン配合カプセルT20 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057369、2025年1月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057369)；[添付文書（効能又は効果）：ユーエフティ配合カプセルT100 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057368、2025年1月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057368)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | 正文：「承認適応症のテキストデータもありません。」→「承認適応症（配合剤の添付文書の効能又は効果）はクイック概要に」 | 訂正 | [添付文書（効能又は効果）：ティーエスワン配合カプセルT20 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057369、2025年1月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057369)；[添付文書（効能又は効果）：ユーエフティ配合カプセルT100 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00057368、2025年1月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057368)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 6 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 12 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

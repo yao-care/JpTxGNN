@@ -91,6 +91,31 @@ TxGNN モデルは複数の血栓性疾患、とくに**血栓性素因 (Thrombo
 | [11711685](https://pubmed.ncbi.nlm.nih.gov/11711685/) | 2001 | Review | J Thromb Thrombolysis | 妊娠中の血栓性素因と治療 |
 | [20008203](https://pubmed.ncbi.nlm.nih.gov/20008203/) | 2009 | Review | Hematology ASH Educ Program | 抗リン脂質抗体症候群では抗血栓療法が治療の中心 |
 
+<!-- review:begin jp-lt-20261225-warfarin-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Warfarin を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT07431762](https://clinicaltrials.gov/study/NCT07431762) | Comparison of Anti-Thrombotic Treatments Between Aspirin and Warfarin During Initial Six Months After Bioprosthetic Heart Valve Replacement | Phase 4 | Recruiting | 1058 | National Cerebral and Cardiovascular Center Hospital • Osaka University Hospital | 2026-06-05 – 2031-03-31 |
+| [NCT02348723](https://clinicaltrials.gov/study/NCT02348723) | Uninterrupted Dabigatran Etexilate in Comparison to Uninterrupted Warfarin in Pulmonary Vein Ablation (RE-CIRCUIT) | Phase 4 | Completed | 678 | Anjo-kosei Hospital • Nagoya City East Medical Center • Nagoya University Hospital ほか 7 施設 | 2015-04-28 – 2016-11-14 |
+| [NCT02024230](https://clinicaltrials.gov/study/NCT02024230) | Rivaroxaban Estimation With Warfarin in Atrial Fibrillation Patients With Coronary Stent Implantation Study (REWRAPS) | Phase 4 | Completed | 500 | Yukio Ozaki | 2014-01 – 2022-12 |
+| [NCT00781391](https://clinicaltrials.gov/study/NCT00781391) | Global Study to Assess the Safety and Effectiveness of Edoxaban (DU-176b) vs Standard Practice of Dosing With Warfarin in Patients With Atrial Fibrill… | Phase 3 | Completed | 21105 | Kyoto • Lida-shi • Ueda-shi ほか 36 施設 | 2008-11 – 2013-05 |
+| [NCT00412984](https://clinicaltrials.gov/study/NCT00412984) | Apixaban for the Prevention of Stroke in Subjects With Atrial Fibrillation | Phase 3 | Completed | 20976 | Local Institution | 2006-12-31 – 2011-05-25 |
+| [NCT00262600](https://clinicaltrials.gov/study/NCT00262600) | Randomized Evaluation of Long Term Anticoagulant Therapy (RE-LY) With Dabigatran Etexilate | Phase 3 | Completed | 18113 | 1160.26.1204 Boehringer Ingelheim Investigational Site • 1160.26.1209 Boehringer Ingelheim Investigational Site • 1160.26.1193 Boehringer Ingelheim Investigational Site ほか 46 施設 | 2005-12 |
+| [NCT00986154](https://clinicaltrials.gov/study/NCT00986154) | Comparative Investigation of Low Molecular Weight (LMW) Heparin/Edoxaban Tosylate (DU176b) Versus (LMW) Heparin/Warfarin in the Treatment of Symptomat… | Phase 3 | Completed | 8292 | Investigational Site 6137 • Investigational Site 6104 • Investigational Site 6117 ほか 29 施設 | 2009-10 – 2013-04 |
+| [NCT02164864](https://clinicaltrials.gov/study/NCT02164864) | Evaluation of Dual Therapy With Dabigatran vs. Triple Therapy With Warfarin in Patients With AF That Undergo a PCI With Stenting (REDUAL-PCI) | Phase 3 | Completed | 2725 | Japanese Red Cross Nagoya Daini Hospital • Hirosaki University Hospital • Chiba University Hospital ほか 35 施設 | 2014-07-22 – 2017-06-05 |
+| [NCT00494871](https://clinicaltrials.gov/study/NCT00494871) | Efficacy and Safety of Rivaroxaban for the Prevention of Stroke in Subjects With Non-Valvular Atrial Fibrillation | Phase 3 | Completed | 1280 | Kasugai • Nagoya • Okazaki ほか 113 施設 | 2007-06 – 2010-01 |
+| [NCT01780987](https://clinicaltrials.gov/study/NCT01780987) | AStudy To Evaluate Safety And Eficacy Of Apixaban In Japanese Acute Deep Vein Thrombosis (DVT) And Pulmonary Embolism (PE) Patients | Phase 3 | Completed | 80 | Aichi Medical University Hospital • Toho University Sakura Medical Center • Kokura Memorial Hospital ほか 17 施設 | 2013-01 – 2014-09 |
+| [NCT04730037](https://clinicaltrials.gov/study/NCT04730037) | Clinical Trial to Investigate Safety and Efficacy of Edoxaban in Patients With CTEPH (KABUKI) | Phase 3 | Completed | 74 | Kyushu University Hospital | 2021-03-23 – 2023-06-27 |
+| [NCT01516840](https://clinicaltrials.gov/study/NCT01516840) | Venous Thromboembolism (VTE) Treatment Study in Japanese Deep Vein Thrombosis (DVT) Patients | Phase 3 | Completed | 60 | Toyoake • Aomori • Sakura ほか 25 施設 | 2012-03 – 2014-01 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 20 件のうち 12 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-warfarin-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -106,6 +131,29 @@ TxGNN モデルは複数の血栓性疾患、とくに**血栓性素因 (Thrombo
 上表はデータ上の 18 件のうち 5 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-warfarin-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Warfarin のデータには医薬品コードが 18 件あり、うち有効が 17 件、薬価基準から削除済みが 1 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠 ２ｍｇ | 1 |
+| 規格・剤形 | 錠 ０．５ｍｇ | 1 |
+| 規格・剤形 | 錠５ｍｇ | 1 |
+| 規格・剤形 | 細粒０．２％「ＮＳ」 | 1 |
+| 規格・剤形 | 顆粒０．２％ | 1 |
+| 規格・剤形 | 錠０．５ｍｇ「ＮＰ」 | 1 |
+| 規格・剤形 | 錠１ｍｇ | 1 |
+| 規格・剤形 | 錠１ｍｇ「トーワ」 | 1 |
+| 規格・剤形 | ほか 9 種類 | 9 |
+| 単剤／配合剤 | 単剤 | 17 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 17 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-warfarin-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -144,6 +192,8 @@ TxGNN モデルは複数の血栓性疾患、とくに**血栓性素因 (Thrombo
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Jantoven (warfarin sodium) prescribing information, Upsher-Smith Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=19a69a72-ac5d-45d5-a94d-a5aaecbe4730) |
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→血栓塞栓症（静脈血栓症、心筋梗塞症、肺塞栓症、脳塞栓症、緩徐に進行する脳血栓症等）の治療及… | 訂正 | [添付文書（効能又は効果）：ワーファリン錠0.5mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068210、2026年4月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068210)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 17 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 12 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

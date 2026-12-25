@@ -92,6 +92,21 @@ TxGNN モデルは**躁病性双極性感情障害 (manic bipolar affective diso
 | 9 | 寒冷蕁麻疹 | 0.9910 | 肥満細胞の脱顆粒との関連は弱い理論的link |
 | 10 | 結膜炎 | 0.9909 | 機序的根拠は見当たらない |
 
+<!-- review:begin jp-lt-20261225-granisetron-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Granisetron を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT02441894](https://clinicaltrials.gov/study/NCT02441894) | Combination of Cabazitaxel With Prednisolone With Primary Prophylaxis With PEG-G-CSF in Treatment of Patients With Prostate Cancer | Phase 4 | Completed | 21 | Investigational Site Number 392004 • Investigational Site Number 392008 • Investigational Site Number 392007 ほか 5 施設 | 2015-04 – 2016-11 |
+| [NCT00359567](https://clinicaltrials.gov/study/NCT00359567) | Comparative Study of Palonosetron With Granisetron as a Control in Patients Receiving Highly Emetogenic Chemotherapy | Phase 3 | Completed | 1140 | National Cancer Center | 2006-07 – 2007-08 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 2 件のうち 2 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-granisetron-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -107,6 +122,29 @@ TxGNN モデルは**躁病性双極性感情障害 (manic bipolar affective diso
 データには承認の一部のみが含まれています。上表はそのうち 5 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-granisetron-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Granisetron のデータには医薬品コードが 24 件あり、うち有効が 21 件、薬価基準から削除済みが 3 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 注液３ｍｇ「Ｆ」 ３ｍＬ | 1 |
+| 規格・剤形 | 注バッグ３ｍｇ／５０ｍＬ「ＨＫ」 | 1 |
+| 規格・剤形 | 注液３ｍｇ「サワイ」 ３ｍＬ | 1 |
+| 規格・剤形 | 注液３ｍｇ「明治」 ３ｍＬ | 1 |
+| 規格・剤形 | 注バッグ３ｍｇ／５０ｍＬ「ＮＩＧ」 | 1 |
+| 規格・剤形 | 注バッグ３ｍｇ／１００ｍＬ「ＨＫ」 | 1 |
+| 規格・剤形 | 注バッグ１ｍｇ／５０ｍＬ「ＨＫ」 | 1 |
+| 規格・剤形 | 注液１ｍｇ「明治」 １ｍＬ | 1 |
+| 規格・剤形 | ほか 7 種類 | 7 |
+| 単剤／配合剤 | 単剤 | 21 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 21 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-granisetron-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -151,6 +189,8 @@ QT 延長リスクに関わる薬剤（アミオダロン、アミスルプリ�
 | 2026-12-01 | クイック概要「既存適応症」：承認書のデータに記載なし→抗悪性腫瘍剤（シスプラチン等）投与及び放射線照射に伴う消化器症状（悪心、嘔吐）／術後の消化… | 訂正 | [添付文書（効能又は効果）：カイトリル錠1mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051575、2023年4月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051575)；[添付文書（効能又は効果）：カイトリル注1mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00071687、2025年4月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00071687)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | ページ説明（description）の既存適応症：承認書のデータに記載なし→抗悪性腫瘍剤投与、放射線照射及び術後に伴う悪心・嘔吐 | 訂正 | [添付文書（効能又は効果）：カイトリル錠1mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051575、2023年4月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051575)；[添付文書（効能又は効果）：カイトリル注1mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00071687、2025年4月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00071687)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | 見出し：「既存適応症（記載なし）から」→「制吐（悪心・嘔吐）から」 | 訂正 | [添付文書（効能又は効果）：カイトリル錠1mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051575、2023年4月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051575)；[添付文書（効能又は効果）：カイトリル注1mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00071687、2025年4月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00071687)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 21 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 2 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

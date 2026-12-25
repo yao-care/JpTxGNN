@@ -78,6 +78,22 @@ Malan 過成長症候群について、関連する文献は現在ありませ�
 
 現在、関連する臨床試験の登録はありません。
 
+<!-- review:begin jp-lt-20261225-lithium_citrate-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Lithium Citrate を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT02287259](https://clinicaltrials.gov/study/NCT02287259) | Olanzapine Versus Lithium in the Treatment of Acute Depression in Patients With Bipolar II or Bipolar Not Otherwise Specified(OL Study) | Phase 4 | Completed | 50 | Chiba University Hospital | 2014-11 – 2019-03-31 |
+| [NCT06929273](https://clinicaltrials.gov/study/NCT06929273) | A Study to Assess the Long-term Safety of KarXT for the Treatment of Manic Episodes in Bipolar-I Disorder (BALSAM-3) | Phase 3 | Recruiting | 450 | Local Institution - 0008 • Okehazama Hospital • National Kohnodai Medical Center. ほか 21 施設 | 2025-07-18 – 2028-06-13 |
+| [NCT00266630](https://clinicaltrials.gov/study/NCT00266630) | Efficacy and Safety of Olanzapine in the Extended Treatment for Manic or Mixed Episode of Bipolar I Disorder | Phase 3 | Completed | 139 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2005-11 – 2009-05 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 3 件のうち 3 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-lithium_citrate-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -134,6 +150,7 @@ Malan 過成長症候群について、関連する文献は現在ありませ�
 | 2026-11-24 | 訂正：承認の件数・状態を医薬品マスターの最新収載状況に合わせました | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip・改定分ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[経過措置年月日又は商品名医薬品コード使用期限一覧（令和8年度分）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.files/keikasoti_R08_20261112.xlsx) |
 | 2026-12-01 | 「作用機序データはありません」の記述を ChEMBL データベースの抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え（2026-12-01 改訂、旧版は記録に保存） | [ChEMBL CHEMBL2103738 (lithium citrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2103738) |
 | 2026-11-24 | 訂正：上表の品目は炭酸リチウム製剤（「含めていません」ではない） | 確認を撤回（2026-11-24：本ページのデータから炭酸リチウム製剤（炭酸リチウムは別成分）を除いたため、元の記載「炭酸リチウム製剤は別成分のため含めていません」が正しくなりました；元の対応：訂正（2026-11-24 改訂、旧版は記録に保存）） | [医薬品マスター（全件ファイル y_ALL20261112.zip）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本で登録されている臨床試験 3 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

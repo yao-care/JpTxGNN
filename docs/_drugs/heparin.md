@@ -76,6 +76,27 @@ TxGNN モデルは**常染色体劣性プロテインC欠損による血栓性�
 
 現在、関連する文献はありません。
 
+<!-- review:begin jp-lt-20261225-heparin-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Heparin を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT02100228](https://clinicaltrials.gov/study/NCT02100228) | Study Of The Blood Thinner, Apixaban, For Patients Who Have An Abnormal Heart Rhythm (Atrial Fibrillation) And Expected To Have Treatment To Put Them… | Phase 4 | Completed | 1500 | Tosei General Hospital • Toho University Ohashi Medical Center • Osaka General Medical Center ほか 1 施設 | 2014-07-14 – 2017-02-08 |
+| [NCT00986154](https://clinicaltrials.gov/study/NCT00986154) | Comparative Investigation of Low Molecular Weight (LMW) Heparin/Edoxaban Tosylate (DU176b) Versus (LMW) Heparin/Warfarin in the Treatment of Symptomat… | Phase 3 | Completed | 8292 | Investigational Site 6137 • Investigational Site 6104 • Investigational Site 6117 ほか 29 施設 | 2009-10 – 2013-04 |
+| [NCT01780987](https://clinicaltrials.gov/study/NCT01780987) | AStudy To Evaluate Safety And Eficacy Of Apixaban In Japanese Acute Deep Vein Thrombosis (DVT) And Pulmonary Embolism (PE) Patients | Phase 3 | Completed | 80 | Aichi Medical University Hospital • Toho University Sakura Medical Center • Kokura Memorial Hospital ほか 17 施設 | 2013-01 – 2014-09 |
+| [NCT01516840](https://clinicaltrials.gov/study/NCT01516840) | Venous Thromboembolism (VTE) Treatment Study in Japanese Deep Vein Thrombosis (DVT) Patients | Phase 3 | Completed | 60 | Toyoake • Aomori • Sakura ほか 25 施設 | 2012-03 – 2014-01 |
+| [NCT00981409](https://clinicaltrials.gov/study/NCT00981409) | The Treatment of Acute Pulmonary Thromboembolism (PE) of GSK576428 (Fondaparinux Sodium) in Japanese Patients | Phase 3 | Completed | 41 | GSK Investigational Site | 2007-07 – 2008-12 |
+| [NCT01516814](https://clinicaltrials.gov/study/NCT01516814) | Venous Thromboembolism (VTE) Treatment Study in Japanese Pulmonary Embolism (PE) Patients | Phase 3 | Completed | 40 | Nagoya • Toyoake • Aomori ほか 25 施設 | 2012-02 – 2013-11 |
+| [NCT00911157](https://clinicaltrials.gov/study/NCT00911157) | The Treatment of Acute Deep Vein Thrombosis (DVT) of GSK576428 (Fondaparinux Sodium) in Japanese Patients | Phase 3 | Completed | 39 | GSK Investigational Site | 2008-06 – 2009-11 |
+| [NCT05498428](https://clinicaltrials.gov/study/NCT05498428) | A Study of Amivantamab in Participants With Advanced or Metastatic Solid Tumors Including Epidermal Growth Factor Receptor (EGFR)-Mutated Non-Small Ce… | Phase 2 | Recruiting | 520 | National Hospital Organization Himeji Medical Center • Saiseikai Matsusaka Municipal Hospital • Niigata Cancer Center Hospital ほか 3 施設 | 2022-11-11 – 2028-08-18 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 8 件のうち 8 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-heparin-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -93,6 +114,29 @@ TxGNN モデルは**常染色体劣性プロテインC欠損による血栓性�
 <!-- licenses:end -->
 
 ほかにも承認記録があり、一覧は一部のみの可能性があります。
+
+<!-- review:begin jp-lf-20261225-heparin-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Heparin のデータには医薬品コードが 18 件あり、うち有効が 18 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 注射液 ５，０００単位５ｍＬ | 2 |
+| 規格・剤形 | 注射液 ５０，０００単位５０ｍＬ | 1 |
+| 規格・剤形 | 注１０万単位／１００ｍＬ「ＡＹ」 １０万単位 | 1 |
+| 規格・剤形 | 注射液１０万単位／１００ｍＬ「サワイ」 １０万単位 | 1 |
+| 規格・剤形 | 注射液 | 1 |
+| 規格・剤形 | 注Ｎ１万単位／１０ｍＬ「ＹＤ」 １万単位 | 1 |
+| 規格・剤形 | 注１万単位／１０ｍＬ「ＹＤ」 １０，０００単位 | 1 |
+| 規格・剤形 | 注５万単位／５０ｍＬ「ＹＤ」 ５０，０００単位 | 1 |
+| 規格・剤形 | ほか 2 種類 | 2 |
+| 単剤／配合剤 | 単剤 | 18 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 18 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-heparin-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -124,6 +168,8 @@ TxGNN モデルは**常染色体劣性プロテインC欠損による血栓性�
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Heparin Sodium And Dextrose (heparin sodium) prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eede8a0c-5ae6-4166-84b3-12081405f08e) |
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→血液体外循環時における灌流血液の凝固防止、汎発性血管内血液凝固症候群の治療、血管カテーテル… | 訂正 | [添付文書（効能又は効果）：ヘパリンCa注射液2万単位／20mL「サワイ」 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00062392、2024年7月 改訂（第3版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00062392)；[添付文書（効能又は効果）：ヘパフィルド透析用150単位／mLシリンジ20mL 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00060135、2024年7月 改訂（第5版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00060135)；[添付文書（効能又は効果）：ヘパフラッシュ10単位／mLシリンジ5mL 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00050298、2024年7月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050298)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 18 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 8 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

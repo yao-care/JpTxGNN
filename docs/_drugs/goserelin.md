@@ -82,6 +82,30 @@ TxGNN モデルは**無月経 (Amenorrhea)** に有効である可能性を予�
 | [25187267](https://pubmed.ncbi.nlm.nih.gov/25187267/) | 2015 | Cohort | Cancer Res Treat | 化学療法による無月経がない II/III 期乳癌で、ゴセレリンによる卵巣機能抑制が生存を改善 |
 | [26951320](https://pubmed.ncbi.nlm.nih.gov/26951320/) | 2016 | Cohort | J Clin Oncol | 乳癌の卵巣抑制療法中にエストラジオールのモニタリングが必要かを検討 |
 
+<!-- review:begin jp-lt-20261225-goserelin-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Goserelin を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT05161195](https://clinicaltrials.gov/study/NCT05161195) | Roll-over Study to Allow Continued Access to Ribociclib | Phase 4 | Active Not Recruiting | 134 | Novartis Investigative Site | 2022-07-07 – 2030-08-14 |
+| [NCT04478266](https://clinicaltrials.gov/study/NCT04478266) | Amcenestrant (SAR439859) Plus Palbociclib as First Line Therapy for Patients With ER (+) HER2(-) Advanced Breast Cancer | Phase 3 | Terminated | 1068 | Investigational Site Number :3920016 • Investigational Site Number :3920007 • Investigational Site Number :3920002 ほか 17 施設 | 2020-10-14 – 2023-05-26 |
+| [NCT01964170](https://clinicaltrials.gov/study/NCT01964170) | A Study to Compare the Effect of ASP3550 With Goserelin in Patients With Prostate Cancer | Phase 3 | Completed | 234 | Chugoku • Chūbu • Hokkaido ほか 5 施設 | 2013-08-13 – 2016-08-08 |
+| [NCT00605267](https://clinicaltrials.gov/study/NCT00605267) | Arimidex/Tamoxifen Neo Adjuvant Study in Premenopausal Patients With Breast Cancer Under Anti Hormonal Treatment | Phase 3 | Completed | 197 | Research Site | 2007-10 – 2010-12 |
+| [NCT03423199](https://clinicaltrials.gov/study/NCT03423199) | PAlbociclib Plus Tamoxifen for the Treatment of Hormone Receptor-positive, HER2-negative Advanced Breast Cancer Women - Asian studY | Phase 3 | Unknown | 180 | Aichi Cancer Center Hospital • National Cancer Center Hospital East • National Hospital Organization Shikoku Cancer Center ほか 9 施設 | 2018-02-09 – 2025-09 |
+| [NCT00429403](https://clinicaltrials.gov/study/NCT00429403) | Goserelin Acetate Study for Ovarian Function in Patients With Primary Breast Cancer | Phase 3 | Terminated | 1 | St. Luke's International Hospital | 2006-08 – 2010-07 |
+| [NCT03056755](https://clinicaltrials.gov/study/NCT03056755) | Study Assessing the Efficacy and Safety of Alpelisib Plus Fulvestrant or Letrozole, Based on Prior Endocrine Therapy, in Patients With PIK3CA Mutant,… | Phase 2 | Completed | 383 | Novartis Investigative Site | 2017-08-29 – 2024-11-12 |
+| [NCT00303524](https://clinicaltrials.gov/study/NCT00303524) | Comparative Study of Oestradiol Suppression: Zoladex 10.8mg/3 Month vs. 3.6mg/Month in ER +ve EBC Pre-menopausal Patients | Phase 2 | Completed | 170 | Research Site | 2006-02 – 2009-02 |
+| [NCT01989780](https://clinicaltrials.gov/study/NCT01989780) | Bevacizumab Plus Paclitaxel Optimization Study With Interventional Aintenance Endocrine Therapy in Breast Cancer | Phase 2 | Completed | 160 | Japan Breast Cancer Research Group | 2014-01 – 2019-06 |
+| [NCT05694819](https://clinicaltrials.gov/study/NCT05694819) | Darolutamide in Patients With Androgen Receptor-Positive Salivary Gland Carcinoma (DISCOVARY) | Phase 2 | Completed | 57 | Nagoya University Hospital • Chiba University Hospital • National Cancer Center Hospital East ほか 9 施設 | 2020-04-17 – 2026-03-23 |
+| [NCT02333370](https://clinicaltrials.gov/study/NCT02333370) | A Phase Ib Dose Escalation Study of the Combination of LEE011 With Letrozole and Dose Expansion of LEE011 With Hormonal Therapy for the Treatment of P… | Phase 1 | Completed | 88 | Novartis Investigative Site | 2015-02-04 – 2022-09-29 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 11 件のうち 11 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-goserelin-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -93,6 +117,20 @@ TxGNN モデルは**無月経 (Amenorrhea)** に有効である可能性を予�
 | 640462004 | ゾラデックスＬＡ１０．８ｍｇデポ （ゴセレリンとして） | 有効 |
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-goserelin-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Goserelin のデータには医薬品コードが 3 件あり、うち有効が 3 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 単剤／配合剤 | 単剤 | 3 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 3 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-goserelin-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -141,6 +179,8 @@ TxGNN モデルは**無月経 (Amenorrhea)** に有効である可能性を予�
 | 2026-11-06 | 削除：「日本での販売・承認状況（取消の経緯）の確認」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Zoladex (goserelin) prescribing information, TerSera Therapeutics LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=294b168b-6e5f-4db9-bf70-d599271458b3) |
 | 2026-12-01 | 「- 日本では3件の承認のうち3件が有効で、販売されています。」→- 日本での件数と状態はクイック概要と日本市販情報の表にあります。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 3 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 11 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

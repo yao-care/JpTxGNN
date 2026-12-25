@@ -107,6 +107,28 @@ TxGNN モデルの予測順位 1 位は**腱炎 (Tendinitis)** ですが、実�
 | [34052386](https://pubmed.ncbi.nlm.nih.gov/34052386/) | 2022 | RCT | Arthroscopy | 腱板修復術後に、経口プレガバリンが斜角筋間ブロックと同等の疼痛スコアを示した（腱炎に関連する周術期データ） |
 | [32839073](https://pubmed.ncbi.nlm.nih.gov/32839073/) | 2021 | 後ろ向きコホート | J Orthop Sci | 腱板修復術後のプレガバリンの鎮痛効果とオピオイド節減効果（腱炎に関連する周術期データ） |
 
+<!-- review:begin jp-lt-20261225-pregabalin-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Pregabalin を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT00830167](https://clinicaltrials.gov/study/NCT00830167) | Randomized, Double-Blind, Placebo-Controlled Study Of Pregabalin In Patients With Fibromyalgia | Phase 3 | Completed | 498 | Pfizer Investigational Site | 2009-03 – 2011-05 |
+| [NCT00394901](https://clinicaltrials.gov/study/NCT00394901) | A 13-Week, Randomized, Double-Blind, Multicenter, Placebo-Controlled Study Of Pregabalin For Postherpetic Neuralgia | Phase 3 | Completed | 372 | Pfizer Investigational Site | 2006-09 – 2007-11 |
+| [NCT00553475](https://clinicaltrials.gov/study/NCT00553475) | Randomized, Double-Blind, Multicenter, Placebo-Controlled Study Of Pregabalin For Pain Associated With Diabetic Peripheral Neuropathy | Phase 3 | Completed | 314 | Pfizer Investigational Site | 2007-10 – 2009-03 |
+| [NCT00407745](https://clinicaltrials.gov/study/NCT00407745) | A 17-Week Trial To Assess Pregabalin For The Treatment Of Nerve Pain Due To Spinal Cord Injury | Phase 3 | Completed | 220 | Pfizer Investigational Site | 2007-01 – 2011-02 |
+| [NCT00424372](https://clinicaltrials.gov/study/NCT00424372) | A Long-Term Study To Evaluate Safety And Efficacy Of Pregabalin For Postherpetic Neuralgia | Phase 3 | Completed | 126 | National Hospital Organization Nagoya Medical Center • Kobayashi Clinic • Okabe Hospital ほか 30 施設 | 2007-01-12 – 2008-08-19 |
+| [NCT00553280](https://clinicaltrials.gov/study/NCT00553280) | A Long-Term Study To Evaluate Safety And Efficacy Of Pregabalin For Pain Associated With Diabetic Peripheral Neuropathy | Phase 3 | Completed | 123 | Pfizer Investigational Site | 2008-02 – 2010-01 |
+| [NCT00830128](https://clinicaltrials.gov/study/NCT00830128) | A Long-Term Study To Evaluate Safety And Efficacy Of Pregabalin In Patients With Fibromyalgia | Phase 3 | Completed | 106 | Pfizer Investigational Site | 2009-07 – 2011-02 |
+| [NCT01202227](https://clinicaltrials.gov/study/NCT01202227) | An Open-Label Long-Term Study Of Pregabalin For The Treatment Of Central Neuropathic Pain | Phase 3 | Completed | 104 | Chubu Rosai Hospital • Kimura Clinic • Nagoya Kyoritsu Clinic ほか 23 施設 | 2010-09 – 2012-03 |
+| [NCT01504412](https://clinicaltrials.gov/study/NCT01504412) | Asian Phase 2 Study for Treatment of Pain Associated With Diabetic Peripheral Neuropathy | Phase 2 | Completed | 450 | Tokyo | 2012-01 – 2013-06 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 9 件のうち 9 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-pregabalin-1 -->
+
 ## 日本市販情報
 
 主な承認は以下のとおりです。
@@ -124,6 +146,29 @@ TxGNN モデルの予測順位 1 位は**腱炎 (Tendinitis)** ですが、実�
 データには承認の一部のみが含まれています。上表はそのうち 5 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-pregabalin-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Pregabalin のデータには医薬品コードが 23 件あり、うち有効が 23 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠２５ｍｇ「ＹＤ」 | 1 |
+| 規格・剤形 | 錠１５０ｍｇ「オーハラ」 | 1 |
+| 規格・剤形 | カプセル７５ｍｇ「サワイ」 | 1 |
+| 規格・剤形 | 錠２５ｍｇ「ＶＴＲＳ」 | 1 |
+| 規格・剤形 | 錠７５ｍｇ（選） | 1 |
+| 規格・剤形 | 錠７５ｍｇ | 1 |
+| 規格・剤形 | 錠２５ｍｇ「ニプロ」 | 1 |
+| 規格・剤形 | 錠７５ｍｇ「ＶＴＲＳ」 | 1 |
+| 規格・剤形 | ほか 15 種類 | 15 |
+| 単剤／配合剤 | 単剤 | 23 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 23 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-pregabalin-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -156,6 +201,8 @@ TxGNN モデルの予測順位 1 位は**腱炎 (Tendinitis)** ですが、実�
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Lyrica Cr (pregabalin) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f280bbd8-2af2-444a-bd96-e409337ca6dd) |
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→神経障害性疼痛／線維筋痛症に伴う疼痛… | 訂正 | [添付文書（効能又は効果）：リリカカプセル25mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00066754、2026年10月 改訂（第9版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00066754)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 23 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 9 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

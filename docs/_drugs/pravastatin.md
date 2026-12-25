@@ -98,6 +98,24 @@ TxGNN モデルは **HIV感染症 (HIV infectious disease)** に有効である�
 | [23703578](https://pubmed.ncbi.nlm.nih.gov/23703578/) | 2013 | Review | Clin Pharmacokinet | スタチンと抗ウイルス用プロテアーゼ阻害薬の薬物相互作用を整理 |
 | [32240298](https://pubmed.ncbi.nlm.nih.gov/32240298/) | 2020 | 実臨床の報告 | J Antimicrob Chemother | 抗レトロウイルス薬とスタチンの薬物相互作用を実臨床でどう管理しているか |
 
+<!-- review:begin jp-lt-20261225-pravastatin-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Pravastatin を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT00688922](https://clinicaltrials.gov/study/NCT00688922) | Pravastatin for Acute Myocardial Infarction With Minimally to Mildly Increased Levels of Serum Cholesterol Study | Phase 4 | Unknown | 400 | Kansai Rosai Hospital • Higashi-Osaka City General Hospital • Kawachi General Hospital ほか 6 施設 | 2008-07 – 2011-06 |
+| [NCT00549926](https://clinicaltrials.gov/study/NCT00549926) | Yokohama Assessment of Fluvastatin, Pravastatin, Pitavastatin and Atorvastatin in Acute Coronary Syndrome (Yokohama-ACS) | Phase 4 | Completed | 200 | Yokohama City University Medical Center | 2007-10 – 2010-02 |
+| [NCT01325818](https://clinicaltrials.gov/study/NCT01325818) | The Effects of Pravastatin and Rosuvastatin on Coronary Plaques in Patients With Stable Angina Pectoris | Phase 4 | Unknown | 150 | Yokohama City University Medical Center | 2011-03 – 2016-02 |
+| [NCT00221104](https://clinicaltrials.gov/study/NCT00221104) | Japan Statin Treatment Against Recurrent Stroke (J-STARS) | Phase 3 | Completed | 1578 | Hiroshima University | 2004-03-01 |
+| [NCT01173939](https://clinicaltrials.gov/study/NCT01173939) | Primary Prevention of Major Adverse Cardiac Events (MACE) With Standard and Intensive Statin Treatment in Patients With Diabetes: Survival and Cardiov… | N/A | Terminated | 10000 | Hiramitsu Heart Clinic • Medical Dock&Clinic • Matsuno Medical Clinic ほか 306 施設 | 2010-07 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 5 件のうち 5 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-pravastatin-1 -->
+
 ## 日本市販情報
 
 件数と状態はクイック概要と下表のとおりです。主な承認は次のとおりです。
@@ -121,6 +139,29 @@ TxGNN モデルは **HIV感染症 (HIV infectious disease)** に有効である�
 データには承認の一部のみが含まれています。上表はそのうち 5 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-pravastatin-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Pravastatin のデータには医薬品コードが 20 件あり、うち有効が 18 件、薬価基準から削除済みが 2 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠５ｍｇ「ＮＳ」 | 1 |
+| 規格・剤形 | 錠１０ｍｇ「ＹＤ」 | 1 |
+| 規格・剤形 | 錠１０ １０ｍｇ | 1 |
+| 規格・剤形 | 錠５ｍｇ「ツルハラ」 | 1 |
+| 規格・剤形 | 錠１０ｍｇ「ケミファ」 | 1 |
+| 規格・剤形 | 錠１０ｍｇ「Ｍｅ」 | 1 |
+| 規格・剤形 | 錠５ｍｇ「Ｍｅ」 | 1 |
+| 規格・剤形 | 錠１０ｍｇ「ツルハラ」 | 1 |
+| 規格・剤形 | ほか 10 種類 | 10 |
+| 単剤／配合剤 | 単剤 | 18 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 18 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-pravastatin-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -156,6 +197,8 @@ TxGNN モデルは **HIV感染症 (HIV infectious disease)** に有効である�
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: pravastatin sodium prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=be592e98-8a17-4c18-99b8-0f3a67000e2d) |
 | 2026-12-01 | 「日本では現在、有効な承認が 20 件あり、市販中です。」→件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→高脂血症／家族性高コレステロール血症… | 訂正 | [添付文書（効能又は効果）：メバロチン細粒0.5％ 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00047960、2023年7月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00047960)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 18 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 5 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

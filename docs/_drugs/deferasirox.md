@@ -79,6 +79,20 @@ HIV-1 の複製は、感染者の鉄の状態に影響されることが知ら�
 | [34550543](https://pubmed.ncbi.nlm.nih.gov/34550543/) | 2021 | In vitro | Journal of neurovirology | エンドリソソーム内の鉄の制限が、Tat による HIV-1 LTR 転写活性化を抑える可能性を示した（デフェラシロクス自体の検証ではない） |
 | [16529348](https://pubmed.ncbi.nlm.nih.gov/16529348/) | 2006 | Review | Journal of the American Pharmacists Association | ラメルテオン、チプラナビル、ネパフェナク、デフェラシロクスの新薬紹介（HIV への効果に関する記載はなし） |
 
+<!-- review:begin jp-lt-20261225-deferasirox-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Deferasirox を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT00631163](https://clinicaltrials.gov/study/NCT00631163) | Efficacy and Safety of Deferasirox in Patients With Chronic Anemia and Transfusional Hemosiderosis | Phase 2 | Completed | 102 | Novartis Investigative Site | 2007-10 – 2012-02 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 1 件のうち 1 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-deferasirox-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -94,6 +108,27 @@ HIV-1 の複製は、感染者の鉄の状態に影響されることが知ら�
 上表はデータ上の 8 件のうち 5 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-deferasirox-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Deferasirox のデータには医薬品コードが 8 件あり、うち有効が 7 件、薬価基準から削除済みが 1 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 顆粒分包３６０ｍｇ「サワイ」 | 1 |
+| 規格・剤形 | 顆粒分包９０ｍｇ | 1 |
+| 規格・剤形 | 顆粒分包３６０ｍｇ「サンド」 | 1 |
+| 規格・剤形 | 顆粒分包９０ｍｇ「サワイ」 | 1 |
+| 規格・剤形 | 顆粒分包３６０ｍｇ | 1 |
+| 規格・剤形 | 顆粒分包３６０ｍｇ（選） | 1 |
+| 規格・剤形 | 顆粒分包９０ｍｇ「サンド」 | 1 |
+| 単剤／配合剤 | 単剤 | 7 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 7 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-deferasirox-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -124,6 +159,8 @@ HIV を直接検討した臨床試験や文献がなく、根拠は間接的な 
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Exjade (deferasirox) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3495a70c-870c-4968-940e-8baea152cf85) |
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→輸血による慢性鉄過剰症（注射用鉄キレート剤治療が不適当な場合）… | 訂正 | [添付文書（効能又は効果）：ジャドニュ顆粒分包90mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00066986、2021年9月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00066986)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 7 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 1 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

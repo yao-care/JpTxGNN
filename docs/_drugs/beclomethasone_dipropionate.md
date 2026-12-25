@@ -99,6 +99,23 @@ TxGNN モデルは**アトピー性皮膚炎 (atopic eczema)** に有効であ�
 
 <!-- licenses:end -->
 
+<!-- review:begin jp-lf-20261225-beclomethasone_dipropionate-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Beclomethasone Dipropionate のデータには医薬品コードが 4 件あり、うち有効が 4 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 液５０μｇ「ＣＥＯ」 ８．５ｍｇ８．５ｇ | 1 |
+| 規格・剤形 | 液５０μｇ「ＤＳＰ」 ８．５ｍｇ８．５ｇ | 1 |
+| 規格・剤形 | 液５０μｇ「サワイ」 ８．５ｍｇ８．５ｇ | 1 |
+| 単剤／配合剤 | 単剤 | 4 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 4 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-beclomethasone_dipropionate-1 -->
+
 ## 安全性に関する考慮事項
 
 - **禁忌に関わる疾患（参考情報）**：肝疾患、胆嚢疾患、麻疹、単純ヘルペスウイルス角膜炎、副腎皮質機能不全、アジソン病、水痘・帯状疱疹感染、真菌感染症、皮膚糸状菌症、高眼圧症、緑内障、寄生虫感染、感染症全般、下気道疾患、副鼻腔疾患、鼻腔疾患、上気道疾患、抗酸菌感染症、ハンセン病などが挙げられています。これは添付文書の記載ではないため、確認が必要です。
@@ -139,6 +156,7 @@ TxGNN モデルは**アトピー性皮膚炎 (atopic eczema)** に有効であ�
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Qnasl (beclomethasone dipropionate) prescribing information, Teva Respiratory, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4b8d8e84-b5d2-4e56-97ec-4f72971465c5) |
 | 2026-11-24 | 訂正：国内製剤は「点鼻液と吸入パウダーのみ」ではない | 訂正 | [医薬品マスター（全件ファイル y_ALL20261112.zip）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→アレルギー性鼻炎、血管運動性鼻炎… | 訂正 | [添付文書（効能又は効果）：ベクロメタゾン鼻用パウダー25μg「トーワ」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00055186、2022年10月 改訂（第1版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055186)；[添付文書（効能又は効果）：ベクロメタゾン点鼻液50μg「CEO」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068830、2024年7月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068830)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 4 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
 
 <!-- review:end log -->
 

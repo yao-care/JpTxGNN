@@ -87,6 +87,22 @@ TxGNN モデルは**細菌性関節炎 (bacterial arthritis)** に有効であ�
 | [33857030](https://pubmed.ncbi.nlm.nih.gov/33857030/) | 2021 | 前臨床 | J Bone Joint Surg Am | メロペネムなどの骨セメント（PMMA）中での熱安定性と溶出動態を評価 |
 | [36678359](https://pubmed.ncbi.nlm.nih.gov/36678359/) | 2022 | レビュー | Pathogens | 類鼻疽に対する抗菌薬とファージ療法の比較 |
 
+<!-- review:begin jp-lt-20261225-meropenem-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Meropenem を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT02735707](https://clinicaltrials.gov/study/NCT02735707) | Randomized, Embedded, Multifactorial Adaptive Platform Trial for Community- Acquired Pneumonia | Phase 3 | Recruiting | 20000 | St Marianna University School of Medicine • Yokohama City University Hospital • St. Marianna University Yokohama City Seibu Hospital ほか 7 施設 | 2016-04-11 – 2029-02 |
+| [NCT01808092](https://clinicaltrials.gov/study/NCT01808092) | A Study Comparing Ceftazidime-Avibactam Versus Meropenem in Hospitalized Adults With Nosocomial Pneumonia | Phase 3 | Completed | 969 | Research Site | 2013-04 – 2016-01 |
+| [NCT03032380](https://clinicaltrials.gov/study/NCT03032380) | Clinical Study of Cefiderocol (S-649266) for the Treatment of Nosocomial Pneumonia Caused by Gram-negative Pathogens | Phase 3 | Completed | 300 | Shionogi Research Site | 2017-10-24 – 2019-04-01 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 3 件のうち 3 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-meropenem-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -100,6 +116,29 @@ TxGNN モデルは**細菌性関節炎 (bacterial arthritis)** に有効であ�
 上表はデータ上の 19 件のうち 3 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-meropenem-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Meropenem のデータには医薬品コードが 19 件あり、うち有効が 19 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 液１００ｍＬ付 | 1 |
+| 規格・剤形 | 注用０．２５ｇ「日医工」 ２５０ｍｇ | 1 |
+| 規格・剤形 | 注用０．５ｇ「日医工」 ５００ｍｇ | 1 |
+| 規格・剤形 | 注バッグ０．５ｇ明治 ５００ｍｇ生食１００ｍＬ付 | 1 |
+| 規格・剤形 | 注用０．２５ｇ「トーワ」 ２５０ｍｇ | 1 |
+| 規格・剤形 | 注用０．５ｇ「トーワ」 ５００ｍｇ | 1 |
+| 規格・剤形 | 注用０．２５ｇ「明治」 ２５０ｍｇ | 1 |
+| 規格・剤形 | 注用０．５ｇ「明治」 ５００ｍｇ | 1 |
+| 規格・剤形 | ほか 9 種類 | 9 |
+| 単剤／配合剤 | 単剤 | 19 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 19 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-meropenem-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -133,6 +172,8 @@ TxGNN モデルは**細菌性関節炎 (bacterial arthritis)** に有効であ�
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: meropenem prescribing information, Civica, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0075b72-c3cc-f844-e053-2a95a90a417f) |
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→感性菌による敗血症、皮膚感染症、骨髄炎、関節炎、扁桃炎、肺炎、肺膿瘍、膿胸、慢性呼吸器病変… | 訂正 | [添付文書（効能又は効果）：メロペン点滴用バイアル0.25g 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00054716、2026年4月 改訂（第4版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054716)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 19 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 3 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

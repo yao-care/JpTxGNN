@@ -75,6 +75,21 @@ CETP 欠損症は HDL コレステロールが高値となる稀な遺伝性疾�
 | [11342537](https://pubmed.ncbi.nlm.nih.gov/11342537/) | 2001 | 動物研究 | J Biol Chem | フェノフィブラート投与マウスで PLTP 遺伝子の誘導により HDL が大型化 |
 | [30271349](https://pubmed.ncbi.nlm.nih.gov/30271349/) | 2018 | 動物研究 | Front Physiol | HDL 値と糞中コレステロール排泄・コレステロール引き抜き能の相関がなく、HDL の機能性が重要であることを示唆 |
 
+<!-- review:begin jp-lt-20261225-fenofibrate-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Fenofibrate を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT02984982](https://clinicaltrials.gov/study/NCT02984982) | Evaluation of Effect of Alirocumab on Coronary Atheroma Volume in Japanese Patients Hospitalized for Acute Coronary Syndrome With Hypercholesterolemia | Phase 4 | Completed | 206 | Investigational Site Number 392026 • Investigational Site Number 392022 • Investigational Site Number 392032 ほか 36 施設 | 2016-11-15 – 2018-07-27 |
+| [NCT06623539](https://clinicaltrials.gov/study/NCT06623539) | Efficacy and Safety of Pemafibrate for Nonalcoholic Fatty Liver Disease | Phase 2 | Unknown | 360 | Yokohama city university | 2020-12-23 – 2026-03 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 2 件のうち 2 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-fenofibrate-1 -->
+
 ## 日本市販情報
 
 フェノフィブラート単剤の品目があります。件数と状態はクイック概要と下表のとおりです。
@@ -98,6 +113,28 @@ CETP 欠損症は HDL コレステロールが高値となる稀な遺伝性疾�
 上表はデータ上の 14 件のうち 5 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-fenofibrate-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Fenofibrate のデータには医薬品コードが 14 件あり、うち有効が 12 件、薬価基準から削除済みが 2 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠５３．３ｍｇ | 2 |
+| 規格・剤形 | 錠８０ｍｇ（選） | 2 |
+| 規格・剤形 | 錠８０ｍｇ | 2 |
+| 規格・剤形 | 錠５３．３ｍｇ（選） | 2 |
+| 規格・剤形 | 錠８０ｍｇ「武田テバ」 | 1 |
+| 規格・剤形 | 錠５３．３ｍｇ「武田テバ」 | 1 |
+| 規格・剤形 | 錠５３．３ｍｇ「ＴＳＰ」 | 1 |
+| 規格・剤形 | 錠８０ｍｇ「ＴＳＰ」 | 1 |
+| 単剤／配合剤 | 単剤 | 12 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 12 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-fenofibrate-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -129,6 +166,8 @@ CETP 欠損症は HDL コレステロールが高値となる稀な遺伝性疾�
 |------|------|------|------|
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Antara (fenofibrate) prescribing information, Lupin Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=24790a18-0291-4b88-a724-acac43b616ce) |
 | 2026-12-01 | 「フェノフィブラート単剤の承認が 12 件あります。」→フェノフィブラート単剤の品目があります。件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 12 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 2 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

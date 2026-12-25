@@ -32,6 +32,13 @@ from jptxgnn.regulatory import site as C  # noqa: E402
 OUT = ROOT / "snapshots" / f"{C.CODE}_licenses.json.gz"
 
 
+# 2026-12-25：在地事實表（scripts/build_local_facts_table.py）要用的分布也存進快照的 drugs[<頁>].local，
+# 這樣建表與 gate 都不需要 data/。要數哪些欄、怎麼算「現行有効」都在那支薄殼。
+_lfs = importlib.util.spec_from_file_location("jp_blft", ROOT / "scripts" / "build_local_facts_table.py")
+BLFT = importlib.util.module_from_spec(_lfs)
+_lfs.loader.exec_module(BLFT)
+
+
 def bundle_for(stem):
     for key in dict.fromkeys((stem, stem.replace("-", "_"), stem.replace("_", "-"))):
         f = ROOT / "data/bundles" / key / "drug_bundle.json"
@@ -76,7 +83,8 @@ def build(ws, tag=""):
         tf = b.get("pmda") or {}
         rows, _ = S.program_rows(tf, fc, S.pins_for(page.stem))
         drugs[page.stem] = {"bundle": key, "facts": fc, "own": own_ids(b), "rows": rows,
-                             "nrows": len(S.table_rows(tf.get("records") or [])), "tpart": S.is_partial(tf), "mix": S.mix(tf.get("records") or [])}
+                             "nrows": len(S.table_rows(tf.get("records") or [])), "tpart": S.is_partial(tf), "mix": S.mix(tf.get("records") or []),
+                             "local": BLFT.local(tf.get("records") or [])}
     meta = {"built": dt.date.today().isoformat(), "release_tag": tag, "pages": len(drugs),
             "rule": "own：證據包含 records 的區塊的 license_id；facts：tools/txgnn/.claude/dump_license_facts_20261021.py；"
                     "rows、nrows、tpart、mix：scripts/sync_license_tables.py"}
@@ -115,3 +123,5 @@ if __name__ == "__main__":
         import subprocess
         subprocess.run([sys.executable, str(ROOT / "scripts" / "sync_license_tables.py")], check=True)
         subprocess.run([sys.executable, str(ROOT / "scripts" / "rewrite_license_counts.py")], check=True)
+        # 2026-12-25：快照的 local 區塊一變，在地事實表要跟著重算（之後由排程的 apply_drug_reviews.py 套回頁面）
+        subprocess.run([sys.executable, str(ROOT / "scripts" / "build_local_facts_table.py"), "--refresh"], check=True)

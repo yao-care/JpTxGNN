@@ -67,6 +67,26 @@ TxGNN モデルは**高アミラーゼ血症 (Hyperamylasemia)** に有効であ
 
 現在、関連する文献はありません。
 
+<!-- review:begin jp-lt-20261225-azithromycin-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Azithromycin を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT04677569](https://clinicaltrials.gov/study/NCT04677569) | Study to Evaluate ALIS (Amikacin Liposome Inhalation Suspension) in Participants With Nontuberculous Mycobacterial Lung Infection Caused by Mycobacter… | Phase 3 | Completed | 425 | JPN011 • JPN020 • JPN022 ほか 18 施設 | 2021-04-01 – 2026-01-15 |
+| [NCT06082037](https://clinicaltrials.gov/study/NCT06082037) | A Study to Test How Effective Belumosudil Tablets Are for Treating Adult Participants With Chronic Lung Allograft Dysfunction | Phase 3 | Recruiting | 180 | Investigational Site Number : 3920003 • Investigational Site Number : 3920001 | 2023-10-10 – 2030-10-01 |
+| [NCT00360295](https://clinicaltrials.gov/study/NCT00360295) | A Trial Of Azithromycin SR For The Treatment Of Mild To Moderate Community Acquired Pneumonia In Japanese Adults | Phase 3 | Completed | 153 | Pfizer Investigational Site | 2006-09 – 2007-05 |
+| [NCT00809328](https://clinicaltrials.gov/study/NCT00809328) | The Study Of Azithromycin Switch Therapy For Treatment Of Community Acquired Pneumonia (CAP) | Phase 3 | Completed | 102 | Pfizer Investigational Site | 2009-02 – 2010-03 |
+| [NCT00393835](https://clinicaltrials.gov/study/NCT00393835) | A Trial Of Azithromycin SR For The Treatment Of Laryngopharyngitis or Tonsillitis or Acute Bacterial Rhinosinusitis | Phase 3 | Completed | 99 | Pfizer Investigational Site | 2006-11 – 2007-05 |
+| [NCT00871494](https://clinicaltrials.gov/study/NCT00871494) | Study Of Azithromycin Intravenous Formulation Against Pelvic Inflammatory Disease (PID) In Japan | Phase 3 | Completed | 76 | Pfizer Investigational Site | 2009-05 – 2010-11 |
+| [NCT00360464](https://clinicaltrials.gov/study/NCT00360464) | A Trial Of Azithromycin SR For The Treatment Of Acute Bronchitis And Secondary Infection Of Chronic Respiratory Diseases | Phase 3 | Completed | 64 | Pfizer Investigational Site | 2006-10 – 2007-06 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 7 件のうち 7 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-azithromycin-1 -->
+
 ## 日本市販情報
 
 件数と状態はクイック概要と下表のとおりです。
@@ -90,6 +110,29 @@ TxGNN モデルは**高アミラーゼ血症 (Hyperamylasemia)** に有効であ
 上表はデータ上の 16 件のうち 5 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-azithromycin-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Azithromycin のデータには医薬品コードが 16 件あり、うち有効が 16 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 細粒１０％「タカタ」 １００ｍｇ | 1 |
+| 規格・剤形 | 錠１００ｍｇ「タカタ」 | 1 |
+| 規格・剤形 | 細粒小児用１０％「トーワ」 １００ｍｇ | 1 |
+| 規格・剤形 | 錠２５０ｍｇ（選） | 1 |
+| 規格・剤形 | 錠２５０ｍｇ「サワイ」 | 1 |
+| 規格・剤形 | 錠２５０ｍｇ「タカタ」 | 1 |
+| 規格・剤形 | 細粒小児用１０％ １００ｍｇ（選） | 1 |
+| 規格・剤形 | 錠２５０ｍｇ「トーワ」 | 1 |
+| 規格・剤形 | ほか 8 種類 | 8 |
+| 単剤／配合剤 | 単剤 | 16 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 16 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-azithromycin-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -139,6 +182,8 @@ TxGNN モデルは**高アミラーゼ血症 (Hyperamylasemia)** に有効であ
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Zithromax (azithromycin dihydrate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8d24bacb-feff-4c6a-b8df-625e1435387a) |
 | 2026-12-01 | 「データ上、承認 16 件はすべて有効です。」→件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | 「- 日本では承認 16 件すべてが有効で、販売されています。」→- 日本での件数と状態はクイック概要と日本市販情報の表にあります。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 16 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 7 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

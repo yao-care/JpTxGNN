@@ -92,6 +92,31 @@ TxGNN モデルは**骨髄性白血病 (Myeloid Leukemia)** に有効である�
 | [24656536](https://pubmed.ncbi.nlm.nih.gov/24656536/) | 2014 | Review | Lancet | MDS の病態と治療の概説 |
 | [17488990](https://pubmed.ncbi.nlm.nih.gov/17488990/) | 2007 | Review | J Clin Oncol | 高齢者の AML・MDS では治験的治療が望ましい |
 
+<!-- review:begin jp-lt-20261225-lenalidomide-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Lenalidomide を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT03416374](https://clinicaltrials.gov/study/NCT03416374) | A Study to Evaluate the Efficacy and Safety of Ixazomib in Combination With Lenalidomide and Dexamethasone in Patients With Relapsed and/or Refractory… | Phase 4 | Completed | 45 | Kameda Medical Center • The Jikei University Kashiwa Hospital • Ogaki Municipal Hospital ほか 20 施設 | 2018-02-18 – 2021-05-28 |
+| [NCT05552222](https://clinicaltrials.gov/study/NCT05552222) | A Study of Teclistamab in Combination With Daratumumab and Lenalidomide (Tec-DR) and Talquetamab in Combination With Daratumumab and Lenalidomide (Tal… | Phase 3 | Recruiting | 1590 | Juntendo University Hospital • Chiba Cancer Center • Kameda Medical Center ほか 18 施設 | 2022-10-25 – 2033-10-28 |
+| [NCT05827016](https://clinicaltrials.gov/study/NCT05827016) | A Study to Compare Iberdomide Maintenance Versus Lenalidomide Maintenance Therapy Following Autologous Stem Cell Transplant in Participants With Newly… | Phase 3 | Active Not Recruiting | 1230 | Local Institution - 0106 • Local Institution - 0197 • Local Institution - 0198 ほか 19 施設 | 2023-06-22 – 2036-01-01 |
+| [NCT06191744](https://clinicaltrials.gov/study/NCT06191744) | Study of Subcutaneous Epcoritamab in Combination With Intravenous Rituximab and Oral Lenalidomide (R2) to Assess Adverse Events and Change in Disease… | Phase 3 | Active Not Recruiting | 1095 | Fujita Health University Hospital /ID# 264679 • Matsuyama Red Cross Hospital /ID# 266426 • University of Fukui Hospital /ID# 265680 ほか 18 施設 | 2024-02-05 – 2037-11 |
+| [NCT05623020](https://clinicaltrials.gov/study/NCT05623020) | A Study to Learn About the Effects of the Combination of Elranatamab, Daratumumab and Lenalidomide Compared With Daratumumab, Bortezomib, Lenalidomide… | Phase 3 | Recruiting | 1060 | University of Fukui Hospital • Gunma University Hospital • Iwate Medical University Hospital ほか 7 施設 | 2022-11-10 – 2033-10-03 |
+| [NCT01476787](https://clinicaltrials.gov/study/NCT01476787) | Combined Rituximab and Lenalidomide Treatment for Untreated Patients With Follicular Lymphoma | Phase 3 | Completed | 1030 | Local Institution - 40722 • Local Institution - 40222 • Local Institution - 41122 ほか 7 施設 | 2011-12-29 – 2024-04-30 |
+| [NCT07665450](https://clinicaltrials.gov/study/NCT07665450) | A Study of Ramantamig Plus Daratumumab Versus Daratumumab, Bortezomib, Lenalidomide, and Dexamethasone (DVRd) or Daratumumab, Lenalidomide, and Dexame… | Phase 3 | Recruiting | 1000 | Chiba Cancer Center • Kameda Medical Center • National Hospital Organization Mito Medical Center ほか 3 施設 | 2026-09-09 – 2035-02-02 |
+| [NCT07903272](https://clinicaltrials.gov/study/NCT07903272) | A Trial Comparing Ramantamig and Daratumumab (Ramantamig-D) Versus Daratumumab, Bortezomib, Lenalidomide, and Dexamethasone in Participants With Newly… | Phase 3 | Recruiting | 1000 | University Hospital Kyoto Prefectural University of Medicine • Japanese Red Cross Medical Center • The Cancer Institute Hospital of JFCR ほか 2 施設 | 2026-12-21 – 2037-01-11 |
+| [NCT04824092](https://clinicaltrials.gov/study/NCT04824092) | Tafasitamab + Lenalidomide + R-CHOP Versus R-CHOP in Newly Diagnosed High-intermediate and High Risk DLBCL Patients | Phase 3 | Active Not Recruiting | 899 | MorphoSys Research Site | 2021-05-11 – 2027-11-01 |
+| [NCT05317416](https://clinicaltrials.gov/study/NCT05317416) | Study With Elranatamab Versus Lenalidomide in Patients With Newly Diagnosed Multiple Myeloma After Transplant | Phase 3 | Active Not Recruiting | 854 | Nagoya City University Hospital • Gunma University Hospital • Kobe City Medical Center General Hospital ほか 11 施設 | 2022-03-25 – 2029-10-31 |
+| [NCT05100862](https://clinicaltrials.gov/study/NCT05100862) | A Study of Zanubrutinib Plus Anti-CD20 Versus Lenalidomide Plus Rituximab in Participants With Relapsed/Refractory Follicular or Marginal Zone Lymphom… | Phase 3 | Active Not Recruiting | 799 | Matsuyama Red Cross Hospital • Hiroshima Red Cross Hospital and Atomic Bomb Survivors Hospital • National Hospital Organization Hokkaido Cancer Center ほか 10 施設 | 2022-03-10 – 2030-06 |
+| [NCT05257083](https://clinicaltrials.gov/study/NCT05257083) | A Study of Daratumumab, Bortezomib, Lenalidomide and Dexamethasone (DVRd) Followed by Ciltacabtagene Autoleucel Versus Daratumumab, Bortezomib, Lenali… | Phase 3 | Active Not Recruiting | 759 | Juntendo University Hospital • Kyushu University Hospital - Hematology/Oncology • Hokkaido University Hospital-Department of Hematology ほか 8 施設 | 2023-10-10 – 2040-08 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 56 件のうち 12 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-lenalidomide-1 -->
+
 ## 日本市販情報
 
 日本の承認にはジェネリックも含まれ（件数と状態はクイック概要と下表を参照）、現在販売されています。主なものを示します。
@@ -124,6 +149,29 @@ TxGNN モデルは**骨髄性白血病 (Myeloid Leukemia)** に有効である�
 | 骨髄抑制リスク | 高（知識グラフ上の禁忌関連として血小板減少、好中球減少、無顆粒球症が挙げられている） |
 | モニタリング項目 | CBC（分画含む）、腎機能、血栓塞栓症の徴候 |
 | 取り扱い防護 | 添付文書の警告および注意事項を参照してください |
+
+<!-- review:begin jp-lf-20261225-lenalidomide-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Lenalidomide のデータには医薬品コードが 14 件あり、うち有効が 14 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | カプセル２．５ｍｇ「トーワ」 | 1 |
+| 規格・剤形 | カプセル５ｍｇ「ＦＮＫ」 | 1 |
+| 規格・剤形 | カプセル２．５ｍｇ「サワイ」 | 1 |
+| 規格・剤形 | カプセル５ｍｇ「Ｆ」 | 1 |
+| 規格・剤形 | カプセル５ｍｇ「ＢＭＳＨ」 | 1 |
+| 規格・剤形 | カプセル２．５ｍｇ「Ｆ」 | 1 |
+| 規格・剤形 | カプセル５ｍｇ | 1 |
+| 規格・剤形 | カプセル２．５ｍｇ | 1 |
+| 規格・剤形 | ほか 6 種類 | 6 |
+| 単剤／配合剤 | 単剤 | 14 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 14 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-lenalidomide-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -179,6 +227,8 @@ TxGNN モデルは**骨髄性白血病 (Myeloid Leukemia)** に有効である�
 | 2026-11-06 | 削除：「日本での承認取消の経緯の確認と、供給体制の確認」 | 訂正（2026-11-24 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Revlimid (lenalidomide) prescribing information, Celgene Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5fa97bf5-28a2-48f1-8955-f56012d296be) |
 | 2026-12-01 | 訂正：承認の件数を医薬品マスターの収載状況に合わせました | 訂正（2026-12-01 改訂、旧版は記録に保存） | [医薬品マスター（全件ファイル y_ALL20261112.zip）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 14 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 12 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

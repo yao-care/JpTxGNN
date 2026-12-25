@@ -231,3 +231,36 @@ python3 scripts/check_seo_docs.py              # 必須 exit 0
 - 量測（2026-12-02 本機：搜尋跑一輪 60 詞＋既有來源）：新聞 405 則、對到 291 則；新聞頁 藥物 187、適應症 45；關鍵字 633 個（有預測藥物 595、有原適應症藥物 80；太寬的詞 20 個）。新聞頁由每小時排程產生，本機產生的頁沒有提交。gate exit 0。
 - 異常追蹤（2026-12-03 用戶決定「每個 repo 固定一個 issue」）：news-monitor.yml 最後一步 `scripts/news_health.py`（`if: always()`，不論前面成敗都跑）。異常＝本次有步驟失敗，或某個新聞來源（data/news/*.json 裡有 fetched_at 與筆數的檔，例如 google_rss、google_search、本站 *_news）連續 3 次排程收 0 則或沒更新（google_search 全部查詢失敗也算 0 則；單次 0 則可能剛好沒新聞，不算）。異常時重開本 repo 唯一的 `news-health` issue（標題「新聞排程異常追蹤（自動）」）並留言，同樣的異常不重複留言；恢復時留言並關閉。issue 不另開，歷次重開與留言就是反覆發生的紀錄；各來源連續次數存在 issue 內文的隱藏註解，不寫進 repo。google_search.py 連線失敗或回錯誤頁（feedparser 不丟例外）改算查詢失敗。
 - 來源修正（2026-12-03，用戶要求檢查 CH、FR 的 google_rss 0 則與 Tw 的慈濟嘉義來源）：`scripts/process_news.py`（30 站同一份）以前只讀來源檔的 `news` 欄，存在 `articles`／`items`（Ca／Hk／Sg 是 `{"articles": {"all": [...]}}`）的來源（多站的 google_rss.json、Ca／Hk／Sg／Eu／Th 的在地新聞）一直沒被讀到；改由 `source_items()` 轉成統一格式（日期解析不了用來源檔 fetched_at），已是統一格式的不動。`scripts/news_health.py` 來源檔從 repo 移除後不再追蹤。
+
+## 在地試驗表と、プログラムが生成する在地事実表（2026-12-25、ThTxGNN 試點に倣う）
+
+用戶 2026-12-25 決定：在地仿單全文庫が無いサイト群（量測は母 repo `.claude/LOCAL_SOURCES_20261225.md`）は藥物頁の差異化として二つを行う。
+**共用程式は母 repo**（`.claude/local_trials_lib.py`、`.claude/local_facts_table_lib.py`、sync_site_tools.py で `tools/txgnn/.claude/` へ同期）、
+本站は薄殼のみ（国別コード、日本語の字樣、快照の欄位、挿入位置）。両方とも既存の查核紀錄機制（`docs/_data/drug_reviews.json` の `action: section`、
+`scripts/apply_drug_reviews.py` が套用）を通し、`docs/_drugs/*.md` は直接書き換えない。
+
+### A. 在地試驗表「## 日本で登録されている臨床試験」（`scripts/build_local_trials.py`）
+
+- 來源：ClinicalTrials.gov API v2、`AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL AND AREA[InterventionName]"<藥>"`、薬ごとに照会
+  （国全体を一括取得して手元で突合する方式は CTG サーバ側のあいまい一致を再現できない。2026-12-25 に Th で回帰確認済み、変更しないこと）。
+- 本藥が確かに介入であり、かつ**試験実施施設が一つ以上日本国内**のものだけを収録。**「国内の試験実施施設」欄は 30 站で同じにならない在地の文字**。
+  試験名称と施設名は登録原文のまま、翻訳しない。1 頁最大 12 行、相別と目標症例数で並べる。施設名自体に「 · 」を含むため区切りは「 • 」。
+- 索引 `docs/_data/local_trials_index.json`（頁ごとに照会薬名、NCT 一覧、照会日）は git に入れ、gate は非接続でも検証できる。
+  空リスト＝日本に登録試験なし。その頁には区塊を追加せず、待查にも載せない。
+- 既存の「臨床試験エビデンス」と**両方残す**：あちらは「本藥 × 本頁の予測適応症」（国別を問わない）、こちらは「本藥に日本での登録試験があるか」。
+- 2026-12-25 全量：公開頁 385 ＝ 在地試驗表 255 頁（表 1,705 行）＋ 日本に登録試験なし 130 頁。
+
+### B. 在地事実表「## 日本の収載品目の事実サマリー」（`scripts/build_local_facts_table.py`）
+
+- **新しい來源は不要**：`snapshots/jp_licenses.json.gz` の `drugs[<頁>].local`（`scripts/build_license_snapshot.py` が快照を作るときに
+  証拠パックの医薬品マスター紀錄から数えた剤形・単剤／配合剤の分布、現に収載中のものだけ）。快照が変われば排程が `--refresh` で再計算する。
+- 口徑は本站のまま：**医薬品マスター（薬価基準収載品目）**であって承認番号ではない。頁面には承認取消とは書かない。
+- 2026-12-25 全量：公開頁 385 ＝ 事実表 356 頁 ＋ 列べられる在地事実が無い頁 29（現に収載中 0 件、概覽表の状態列に明記済み）。
+
+### gate（`scripts/check_seo_docs.py` 最後の 2 項）
+
+試驗表：各行の country が本站国別で国内施設があること、表＝紀錄から再計算、索引と表の整合（試験ありなのに表が無い／その逆）、同一頁に同名見出し二つは不可。
+事実表：表＝紀錄から再計算、紀錄の local＝快照から再計算、快照に事実があるのに表が無い、同名見出し二つは不可。索引／快照が無い場合は頁面と紀錄のみ比較。
+
+資料更新後：`python3 scripts/build_local_trials.py`（CTG 再照会、`--resume` で中断再開、`--check-online` は索引の再確認のみ）、
+`python3 scripts/build_local_facts_table.py --refresh`、最後に必ず `python3 scripts/apply_drug_reviews.py`。

@@ -103,6 +103,29 @@ TxGNN モデルは**急性伝染性結膜炎 (Acute Contagious Conjunctivitis)**
 
 <!-- licenses:end -->
 
+<!-- review:begin jp-lf-20261225-loperamide-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Loperamide のデータには医薬品コードが 10 件あり、うち有効が 9 件、薬価基準から削除済みが 1 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 細粒小児用０．０５％「ＮＩＧ」 | 1 |
+| 規格・剤形 | カプセル１ｍｇ（選） | 1 |
+| 規格・剤形 | カプセル | 1 |
+| 規格・剤形 | カプセル１ｍｇ「ＮＩＧ」 | 1 |
+| 規格・剤形 | カプセル１ｍｇ | 1 |
+| 規格・剤形 | カプセル１ｍｇ「サワイ」 | 1 |
+| 規格・剤形 | 錠１ｍｇ「あすか」 | 1 |
+| 規格・剤形 | 細粒０．１％ | 1 |
+| 規格・剤形 | ほか 1 種類 | 1 |
+| 単剤／配合剤 | 単剤 | 9 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 9 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-loperamide-1 -->
+
 ## 安全性に関する考慮事項
 
 - **知識グラフ上の禁忌関連疾患**（添付文書の記載ではありません）：肝疾患、胆嚢疾患、麻痺性イレウス、腸閉塞、家族性内臓ミオパチー、赤痢、下痢性疾患、感染性下痢症、腸管感染症
@@ -144,6 +167,7 @@ TxGNN モデルは**急性伝染性結膜炎 (Acute Contagious Conjunctivitis)**
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: loperamide hydrochloride prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74b9893a-18c3-4117-85c2-edab8e7b3b3b) |
 | 2026-12-01 | クイック概要「既存適応症」：止瀉薬、蠕動抑制薬、オピオイド受容体作動薬→下痢症（小児用細粒は急性下痢症） | 訂正 | [添付文書（効能または効果）：ロペミンカプセル1mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051670）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051670)；[添付文書（効能または効果）：ロペミン小児用細粒0.05％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051669）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051669)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | ページ説明（description）の既存適応症：止瀉薬、蠕動抑制薬、オピオイド受容体作動薬→下痢症（小児用細粒は急性下痢症） | 訂正 | [添付文書（効能または効果）：ロペミンカプセル1mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051670）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051670)；[添付文書（効能または効果）：ロペミン小児用細粒0.05％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00051669）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051669)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 9 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
 
 <!-- review:end log -->
 

@@ -75,6 +75,31 @@ TxGNN モデルは**片頭痛 (Migraine Disorder)** に有効である可能性�
 |------|-----|------|------|---------|
 | [18681087](https://pubmed.ncbi.nlm.nih.gov/18681087/) | 2008 | Review | Annals of Allergy, Asthma & Immunology | WHO 国際医薬品モニタリング計画の報告を用いた、点鼻ステロイド使用中の神経精神系障害のレビュー。有効性を支持する内容ではない |
 
+<!-- review:begin jp-lt-20261225-fluticasone-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Fluticasone を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT06372496](https://clinicaltrials.gov/study/NCT06372496) | Pragmatic Open - Label Randomized Clinical Trial of FF/UMEC/VI vs Non-ellipta Usual Care ICS-LABA for Adult Participants With Uncontrolled Asthma | Phase 4 | Active Not Recruiting | 1358 | GSK Investigational Site | 2024-04-16 – 2027-06-14 |
+| [NCT01762800](https://clinicaltrials.gov/study/NCT01762800) | Evaluating the Control of COPD Symptoms in Patients Treated With Tiotropium Bromide 18mcg Once Daily Alone, ADOAIR 50/250mcg Twice Daily Alone or ADOA… | Phase 4 | Completed | 407 | GSK Investigational Site | 2013-02 – 2015-09 |
+| [NCT01751113](https://clinicaltrials.gov/study/NCT01751113) | A 3 Way Cross-over Study Evaluating the Effects of ADOAIR Twice Daily Plus Tiotropium Bromide Once Daily Compared With the Individual Treatments of Ja… | Phase 4 | Completed | 53 | GSK Investigational Site | 2013-02 – 2013-11 |
+| [NCT01313676](https://clinicaltrials.gov/study/NCT01313676) | Study to Evaluate the Effect of Fluticasone Furoate/Vilanterol on Survival in Subjects With Chronic Obstructive Pulmonary Disease | Phase 3 | Completed | 16568 | GSK Investigational Site | 2011-01-25 – 2015-07-15 |
+| [NCT02164513](https://clinicaltrials.gov/study/NCT02164513) | A Study Comparing the Efficacy, Safety and Tolerability of Fixed Dose Combination (FDC) of FF/UMEC/VI With the FDC of FF/VI and UMEC/VI; Administered… | Phase 3 | Completed | 10355 | GSK Investigational Site | 2014-06-30 – 2017-07-17 |
+| [NCT02571777](https://clinicaltrials.gov/study/NCT02571777) | Study to Compare the Efficacy and Safety of QVM149 With QMF149 in Patients With Asthma | Phase 3 | Completed | 3092 | Novartis Investigative Site | 2015-12-08 – 2019-06-14 |
+| [NCT02924688](https://clinicaltrials.gov/study/NCT02924688) | A Phase III Parallel Group Study, Comparing the Efficacy, Safety and Tolerability of the Fixed Dose Combination (FDC) of Fluticasone Furoate+Umeclidin… | Phase 3 | Completed | 2436 | GSK Investigational Site | 2016-10-13 – 2019-02-22 |
+| [NCT02554786](https://clinicaltrials.gov/study/NCT02554786) | A Multicenter Randomized 52 Week Treatment Double-blind, Triple Dummy Parallel Group Study to Assess the Efficacy and Safety of QMF149 Compared to Mom… | Phase 3 | Completed | 2216 | Novartis Investigative Site | 2015-12-29 – 2019-06-28 |
+| [NCT01086384](https://clinicaltrials.gov/study/NCT01086384) | Asthma Exacerbation Study | Phase 3 | Completed | 2020 | GSK Investigational Site | 2010-02-22 – 2011-09-15 |
+| [NCT02105974](https://clinicaltrials.gov/study/NCT02105974) | Study Evaluating the Efficacy and Safety of Fluticasone Furoate/Vilanterol Inhalation Powder (FF/VI) Compared With Vilanterol Inhalation Powder (VI) i… | Phase 3 | Completed | 1621 | GSK Investigational Site | 2014-04-07 – 2015-07-08 |
+| [NCT01165138](https://clinicaltrials.gov/study/NCT01165138) | Study HZA106827: Efficacy/Safety Study of Fluticasone Furoate/Vilanterol (GW642444) in Adult and Adolescent Asthmatics | Phase 3 | Completed | 612 | GSK Investigational Site | 2010-08-20 – 2011-10-19 |
+| [NCT01134042](https://clinicaltrials.gov/study/NCT01134042) | Study HZA106829: Efficacy/Safety Study of Fluticasone Furoate/Vilanterol (GW642444) in Adult and Adolescent Asthmatics | Phase 3 | Completed | 587 | GSK Investigational Site | 2010-06 – 2011-10 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 26 件のうち 12 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-fluticasone-1 -->
+
 ## 日本市販情報
 
 件数と状態はクイック概要と下表のとおりです。主な承認は次のとおりです（承認適応症の文言は未取得）。
@@ -98,6 +123,29 @@ TxGNN モデルは**片頭痛 (Migraine Disorder)** に有効である可能性�
 データには承認の一部のみが含まれています。上表はそのうち 5 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-fluticasone-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Fluticasone のデータには医薬品コードが 35 件あり、うち有効が 34 件、薬価基準から削除済みが 1 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 噴霧 ４．０８ｍｇ８ｍＬ | 2 |
+| 規格・剤形 | 吸入用 ６０ブリスター | 2 |
+| 規格・剤形 | 噴霧 ２．０４ｍｇ４ｍＬ | 2 |
+| 規格・剤形 | 吸入用 ２８ブリスター | 2 |
+| 規格・剤形 | 吸入用 １２．０ｇ | 2 |
+| 規格・剤形 | 噴霧 ４．０８ｍｇ８ｍＬ（類） | 2 |
+| 規格・剤形 | 液２７．５μｇ１２０噴霧用 ５ｍｇ１０ｇ（選） | 1 |
+| 規格・剤形 | 液２７．５μｇ１２０噴霧用 ５ｍｇ１０ｇ | 1 |
+| 規格・剤形 | ほか 5 種類 | 5 |
+| 単剤／配合剤 | 単剤 | 34 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 34 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-fluticasone-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -138,6 +186,8 @@ TxGNN モデルは**片頭痛 (Migraine Disorder)** に有効である可能性�
 | 2026-12-01 | 「- 日本で販売されており有効な承認が 20 件ある点を踏まえた、製剤・投与経…」→- 日本で薬価基準に収載されている製剤（クイック概要と日本市販情報の表を参照）を踏まえた、製剤・… | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | クイック概要「既存適応症」：承認適応症の文言は未取得（製品は点鼻液・吸入剤）→アレルギー性鼻炎（プロピオン酸エステル点鼻液は血管運動性鼻炎も） | 訂正 | [添付文書（効能または効果）：アラミスト点鼻液27.5μg56噴霧用（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00067923）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00067923)；[添付文書（効能または効果）：フルチカゾン点鼻液50μg「イセイ」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068704）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068704)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | ページ説明（description）の既存適応症：承認適応症の文言は未取得（製品は点鼻液・吸入剤）→アレルギー性鼻炎（プロピオン酸エステル点鼻液は血管運動性鼻炎も） | 訂正 | [添付文書（効能または効果）：アラミスト点鼻液27.5μg56噴霧用（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00067923）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00067923)；[添付文書（効能または効果）：フルチカゾン点鼻液50μg「イセイ」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00068704）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068704)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 34 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 12 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

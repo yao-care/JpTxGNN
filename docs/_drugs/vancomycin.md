@@ -72,6 +72,22 @@ TxGNN のスコアは高い（0.9992）ものの、これは TxGNN モデル（�
 
 臨床試験については、現在、関連する臨床試験の登録はありません。
 
+<!-- review:begin jp-lt-20261225-vancomycin-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Vancomycin を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT02179658](https://clinicaltrials.gov/study/NCT02179658) | A Study to Compare Safety and Efficacy of OPT-80(Fidaxomicin) With Vancomycin in Subjects With Clostridium Difficile-associated Diarrhea (CDAD) | Phase 3 | Completed | 210 | Chugoku • Chūbu • Hokkaido ほか 4 施設 | 2014-06-23 – 2016-09-08 |
+| [NCT07913347](https://clinicaltrials.gov/study/NCT07913347) | Safety, Dosage, and Microbiome Engraftment Study of MGT-006 for Ulcerative Colitis (ROOT Study) | Phase 1/2 | Recruiting | 54 | Fukuoka University Hospital • Sapporo Medical University Hospital • Kawasaki Medical School Hospital ほか 6 施設 | 2026-07-09 – 2028-09-30 |
+| [NCT01918813](https://clinicaltrials.gov/study/NCT01918813) | Risk of Methicillin-resistant S.Aureus (MRSA) Infections in MRSA Carrier Under Introduction of Rapid MRSA Screening | N/A | Completed | 662 | Hyogo College of Medicine | 2009-11 – 2012-02 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 3 件のうち 3 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-vancomycin-1 -->
+
 ## 日本市販情報
 
 件数と状態はクイック概要と下表のとおりです。主な承認は以下のとおりです。
@@ -95,6 +111,29 @@ TxGNN のスコアは高い（0.9992）ものの、これは TxGNN モデル（�
 上表はデータ上の 15 件のうち 5 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-vancomycin-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Vancomycin のデータには医薬品コードが 15 件あり、うち有効が 15 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 注用０．５ｇ「明治」 | 1 |
+| 規格・剤形 | 散０．５ｇ「ＮＩＧ」 ５００ｍｇ | 1 |
+| 規格・剤形 | 散０．５ｇ「明治」 ５００ｍｇ | 1 |
+| 規格・剤形 | 注用０．５ｇ「ＶＴＲＳ」 | 1 |
+| 規格・剤形 | 散０．５ｇ「ＶＴＲＳ」 ５００ｍｇ | 1 |
+| 規格・剤形 | 注用０．５ｇ「ＮＩＧ」 | 1 |
+| 規格・剤形 | 軟膏１％ | 1 |
+| 規格・剤形 | 注用１ｇ「明治」 | 1 |
+| 規格・剤形 | ほか 7 種類 | 7 |
+| 単剤／配合剤 | 単剤 | 15 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 15 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-vancomycin-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -136,6 +175,8 @@ TxGNN のスコアは高い（0.9992）ものの、これは TxGNN モデル（�
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Tyzavan (vancomycin) prescribing information, Hikma Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=72e9c5e2-07cc-4a8b-ba64-b2e7619ea560) |
 | 2026-12-01 | 「日本の承認 15 件はすべて有効で、現在市販されています。」→件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | 「- 日本では有効な承認 15 件があり、市販されています。」→- 日本での件数と状態はクイック概要と日本市販情報の表にあります。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 15 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 3 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

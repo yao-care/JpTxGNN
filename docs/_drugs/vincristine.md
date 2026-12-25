@@ -75,6 +75,31 @@ TxGNN モデルは **椎骨異常を伴う内分泌・T細胞機能異常症候�
 
 現在、関連する文献はありません。
 
+<!-- review:begin jp-lt-20261225-vincristine-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Vincristine を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT03817853](https://clinicaltrials.gov/study/NCT03817853) | An Open-Label, Single Arm Study of Obinutuzumab Short Duration Infusion in Patients With Previously Untreated Advanced Follicular Lymphoma | Phase 4 | Completed | 114 | Chiba Cancer Center • Hokkaido University Hospital • Kobe City Medical Center General Hospital ほか 3 施設 | 2019-02-26 – 2023-01-25 |
+| [NCT01287741](https://clinicaltrials.gov/study/NCT01287741) | A Study of Obinutuzumab in Combination With CHOP Chemotherapy Versus Rituximab With CHOP in Participants With CD20-Positive Diffuse Large B-Cell Lymph… | Phase 3 | Terminated | 1418 | Nagoya Daini Red Cross Hospital; Hematology & Oncology • Chiba University Hospital; Hematology • Kyushu University Hospital; Hematology, Oncology & Cardiovascular medicine ほか 18 施設 | 2011-07-26 – 2018-01-31 |
+| [NCT01332968](https://clinicaltrials.gov/study/NCT01332968) | A Study of Obinutuzumab (RO5072759) Plus Chemotherapy in Comparison With Rituximab Plus Chemotherapy Followed by Obinutuzumab or Rituximab Maintenance… | Phase 3 | Completed | 1401 | Aichi Cancer Center Hospital; Hematology and Cell Therapy • Japanese Red Cross Aichi Medical Center Nagoya Daini Hospital; Hematology & Oncology • Nagoya City University Hospital; Hematology and Oncology ほか 21 施設 | 2011-07-06 – 2021-07-30 |
+| [NCT06191744](https://clinicaltrials.gov/study/NCT06191744) | Study of Subcutaneous Epcoritamab in Combination With Intravenous Rituximab and Oral Lenalidomide (R2) to Assess Adverse Events and Change in Disease… | Phase 3 | Active Not Recruiting | 1095 | Fujita Health University Hospital /ID# 264679 • Matsuyama Red Cross Hospital /ID# 266426 • University of Fukui Hospital /ID# 265680 ほか 18 施設 | 2024-02-05 – 2037-11 |
+| [NCT06717347](https://clinicaltrials.gov/study/NCT06717347) | A Study to Evaluate Zilovertamab Vedotin (MK-2140) Combination With Rituximab Plus Cyclophosphamide, Doxorubicin, and Prednisone (R-CHP) Versus Rituxi… | Phase 3 | Recruiting | 1046 | Nagoya University Hospital ( Site 3309) • National Cancer Center Hospital East ( Site 3303) • National Hospital Organization Shikoku Cancer Center ( Site 3321) ほか 17 施設 | 2025-01-27 – 2032-03-29 |
+| [NCT03274492](https://clinicaltrials.gov/study/NCT03274492) | A Study Comparing the Efficacy and Safety of Polatuzumab Vedotin With Rituximab-Cyclophosphamide, Doxorubicin, and Prednisone (R-CHP) Versus Rituximab… | Phase 3 | Completed | 1000 | Aichi Cancer Center • Chiba Cancer Center • National Cancer Center Hospital East ほか 16 施設 | 2017-11-16 – 2026-04-30 |
+| [NCT06091865](https://clinicaltrials.gov/study/NCT06091865) | A Study to Compare How Well Odronextamab Combined With Chemotherapy Works and How Safe it is Against Rituximab Combined With Chemotherapy, in Adult Pa… | Phase 3 | Recruiting | 904 | University Hospital Kyoto Prefectural Univ of Medicine | 2023-12-13 – 2029-09-12 |
+| [NCT05578976](https://clinicaltrials.gov/study/NCT05578976) | A Study to Evaluate Change in Disease Activity of Subcutaneous (SC) Epcoritamab Combined With Intravenous and Oral Rituximab, Cyclophosphamide, Doxoru… | Phase 3 | Active Not Recruiting | 900 | NHO Nagoya Medical Center /ID# 230677 • Aichi Cancer Center Hospital /ID# 226090 • National Cancer Center Hospital East /ID# 250151 ほか 17 施設 | 2023-02-08 – 2029-12 |
+| [NCT04824092](https://clinicaltrials.gov/study/NCT04824092) | Tafasitamab + Lenalidomide + R-CHOP Versus R-CHOP in Newly Diagnosed High-intermediate and High Risk DLBCL Patients | Phase 3 | Active Not Recruiting | 899 | MorphoSys Research Site | 2021-05-11 – 2027-11-01 |
+| [NCT06356129](https://clinicaltrials.gov/study/NCT06356129) | Study to Compare the Effectiveness and Safety of Golcadomide Plus R-CHOP vs Placebo Plus R-CHOP in Participants With Previously Untreated High-risk La… | Phase 3 | Active Not Recruiting | 850 | Local Institution - 0371 • Local Institution - 0168 • Local Institution - 0475 ほか 26 施設 | 2024-06-19 – 2029-06-26 |
+| [NCT01855750](https://clinicaltrials.gov/study/NCT01855750) | A Study of the Bruton's Tyrosine Kinase Inhibitor, PCI-32765 (Ibrutinib), in Combination With Rituximab, Cyclophosphamide, Doxorubicin, Vincristine, a… | Phase 3 | Completed | 838 | Fukuoka • Hiroshima • Isehara ほか 14 施設 | 2013-09-03 – 2019-04-05 |
+| [NCT06091254](https://clinicaltrials.gov/study/NCT06091254) | A Trial to Learn if Odronextamab is Safe and Well-Tolerated and How Well it Works Compared to Rituximab Combined With Different Types of Chemotherapy… | Phase 3 | Recruiting | 822 | University Hospital Kyoto Prefectural University of Medicine | 2023-12-12 – 2029-11-30 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 33 件のうち 12 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-vincristine-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -102,6 +127,21 @@ TxGNN モデルは **椎骨異常を伴う内分泌・T細胞機能異常症候�
 | 催吐性分類 | 低 |
 | モニタリング項目 | CBC（白血球分画を含む）、肝機能、神経学的所見（末梢神経障害） |
 | 取り扱い防護 | 細胞毒性薬取り扱い規程に従った防護が必要 |
+
+<!-- review:begin jp-lf-20261225-vincristine-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Vincristine のデータには医薬品コードが 1 件あり、うち有効が 1 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 注射用１ｍｇ | 1 |
+| 単剤／配合剤 | 単剤 | 1 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 1 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-vincristine-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -149,6 +189,8 @@ TxGNN モデルは **椎骨異常を伴う内分泌・T細胞機能異常症候�
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載はありません。ナレッジグラフ上で→白血病（急性白血病、慢性白血病の急性転化時を含む）／悪性リンパ腫（細網肉腫、リンパ肉腫、ホ… | 訂正 | [添付文書（効能又は効果）：オンコビン注射用1mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00047968、2023年4月 改訂（第1版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00047968)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | ページ説明（description）の既存適応症：日本の承認情報に適応症の記載はありません。→白血病、悪性リンパ腫、小児腫瘍、多発性骨髄腫などの悪性腫瘍 | 訂正 | [添付文書（効能又は効果）：オンコビン注射用1mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00047968、2023年4月 改訂（第1版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00047968)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | 正文：「この承認の適応症テキストは、今回まとめたデータには含まれてい」→「承認適応症（添付文書の効能又は効果）はクイック概要に記載して」 | 訂正 | [添付文書（効能又は効果）：オンコビン注射用1mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00047968、2023年4月 改訂（第1版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00047968)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 1 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 12 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

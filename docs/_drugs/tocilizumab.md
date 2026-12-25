@@ -83,6 +83,31 @@ TxGNN モデルは**強直性脊椎炎 (Ankylosing Spondylitis)** に有効で�
 | [31852268](https://pubmed.ncbi.nlm.nih.gov/31852268/) | 2020 | Review | Expert Review of Clinical Immunology | 炎症性関節炎における生物学的製剤と非生物学的製剤の感染リスク比較 |
 | [39963138](https://pubmed.ncbi.nlm.nih.gov/39963138/) | 2025 | Review | Frontiers in Immunology | 生物学的製剤使用中の自己免疫性関節炎患者における結核リスク管理 |
 
+<!-- review:begin jp-lt-20261225-tocilizumab-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Tocilizumab を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT01120366](https://clinicaltrials.gov/study/NCT01120366) | Success of Tocilizumab in RA Patients With Remission Induction and Sustained Efficacy After Discontinuation | Phase 4 | Completed | 233 | Hokkaido Medical Center for Rheumatic Diseases Hospital • Utazu Hama Clinic • Graduate School of Medical and Dental Sciences, Tokyo Medical and Dental University ほか 27 施設 | 2009-10 – 2014-12 |
+| [NCT02735707](https://clinicaltrials.gov/study/NCT02735707) | Randomized, Embedded, Multifactorial Adaptive Platform Trial for Community- Acquired Pneumonia | Phase 3 | Recruiting | 20000 | St Marianna University School of Medicine • Yokohama City University Hospital • St. Marianna University Yokohama City Seibu Hospital ほか 7 施設 | 2016-04-11 – 2029-02 |
+| [NCT05090410](https://clinicaltrials.gov/study/NCT05090410) | Efficacy and Safety of Selective JAK 1 Inhibitor Filgotinib in Active Rheumatoid Arthritis Patients With Inadequate Response to Methotrexate | Phase 3 | Unknown | 400 | Nagasaki University Hospital | 2021-03-03 – 2023-12-31 |
+| [NCT07570173](https://clinicaltrials.gov/study/NCT07570173) | A Clinical Trial of MK-1045 in People With B-cell Acute Lymphoblastic Leukemia (MK-1045-005) | Phase 2/3 | Recruiting | 340 | Tokyo Metropolitan Komagome Hospital ( Site 2106) • Toranomon Hospital ( Site 2101) | 2026-05-18 – 2033-10-18 |
+| [NCT02453256](https://clinicaltrials.gov/study/NCT02453256) | A Study of the Efficacy and Safety of Tocilizumab in Participants With Systemic Sclerosis (SSc) | Phase 3 | Completed | 212 | Gunma University Hospital • Sapporo Medical University Hospital • Hokkaido University Hospital ほか 8 施設 | 2015-11-20 – 2019-02-04 |
+| [NCT05171647](https://clinicaltrials.gov/study/NCT05171647) | A Study Evaluating Efficacy and Safety of Mosunetuzumab in Combination With Polatuzumab Vedotin Compared to Rituximab in Combination With Gemcitabine… | Phase 3 | Active Not Recruiting | 208 | Kyushu University Hospital • Hokkaido University Hospital • Tohoku University Hospital ほか 3 施設 | 2022-04-25 – 2027-02-28 |
+| [NCT07335562](https://clinicaltrials.gov/study/NCT07335562) | A Study to Compare the Efficacy and Safety of BMS-986353 (Zolacabtagene- Autoleucel / Zola-cel), CD19-CAR T Cells, Versus Standard of Care in Particip… | Phase 3 | Not Yet Recruiting | 92 | Local Institution - 0026 • Local Institution - 0132 • Local Institution - 0137 ほか 4 施設 | 2027-02-03 – 2030-11-11 |
+| [NCT05609630](https://clinicaltrials.gov/study/NCT05609630) | Study of Oral Upadacitinib and Subcutaneous/Intravenous Tocilizumab to Evaluate Change in Disease Activity, Adverse Events and How Drug Moves Through… | Phase 3 | Recruiting | 90 | Hyogo Prefectural Kobe Children'S Hospital - Minatojima /ID# 251649 • St Marianna University School Of Medicine /ID# 251623 • Niigata University Medical and Dental Hospital /ID# 251538 ほか 2 施設 | 2023-10-02 – 2029-06 |
+| [NCT04088396](https://clinicaltrials.gov/study/NCT04088396) | A Study of Baricitinib (LY3009104) in Participants From 1 Year to Less Than 18 Years Old With Systemic Juvenile Idiopathic Arthritis (sJIA) | Phase 3 | Completed | 75 | Institute of Science Tokyo Hospital • Chiba Children's Hospital • Kagoshima University Hospital ほか 4 施設 | 2020-02-12 – 2026-10-27 |
+| [NCT07929051](https://clinicaltrials.gov/study/NCT07929051) | A Study to Test Obrixtamig Treatment in People With Different Types of Advanced Cancer Who Took Part in a Previous Study With Obrixtamig | Phase 3 | Not Yet Recruiting | 68 | Saitama Medical University International Medical Center • National Cancer Center Hospital | 2027-04-04 – 2028-07-03 |
+| [NCT00380601](https://clinicaltrials.gov/study/NCT00380601) | PhaseⅢOpen-label Study of MRA for Rheumatoid Arthritis(RA) | Phase 3 | Completed | 20 | Chugoku region • Chukyo region • Hokkaido region ほか 7 施設 | 2006-05 – 2009-02 |
+| [NCT03193190](https://clinicaltrials.gov/study/NCT03193190) | A Study of Multiple Immunotherapy-Based Treatment Combinations in Participants With Metastatic Pancreatic Ductal Adenocarcinoma (Morpheus-Pancreatic C… | Phase 1/2 | Completed | 341 | National Cancer Center Hospital East • Kanagawa Cancer Center • National Cancer Center Hospital | 2017-07-05 – 2025-02-27 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 15 件のうち 12 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-tocilizumab-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -106,6 +131,29 @@ TxGNN モデルは**強直性脊椎炎 (Ankylosing Spondylitis)** に有効で�
 > **確認による訂正（2026-12-01）**：元の記載は「同８０ｍｇ「ＣＴ」（629936601）も取消済みです。」でした。訂正：医薬品マスター（薬価基準収載品目）では、アクテムラ点滴静注用８０ｍｇ（620006804）、トシリズマブＢＳ点滴静注４００ｍｇ「ＣＴ」（629936801）、同８０ｍｇ「ＣＴ」（629936601）は有効です（2026-11-05 のデータ）。 2026-12-01 更新：件数・状態を書き込んだ記載を除き、最新の件数と状態はクイック概要と日本市販情報の表に記載しています。出典：[医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/)。
 
 <!-- review:end jp-lic-20261112-tocilizumab-1 -->
+
+<!-- review:begin jp-lf-20261225-tocilizumab-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Tocilizumab のデータには医薬品コードが 13 件あり、うち有効が 13 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 注１６２ｍｇシリンジ ０．９ｍＬ | 1 |
+| 規格・剤形 | 注２００ｍｇ「ＣＴ」 １０ｍＬ | 1 |
+| 規格・剤形 | 注４００ｍｇ「ＣＴ」 ２０ｍＬ | 1 |
+| 規格・剤形 | 注用８０ｍｇ ４ｍＬ | 1 |
+| 規格・剤形 | 注用４００ｍｇ ２０ｍＬ | 1 |
+| 規格・剤形 | 注用２００ｍｇ １０ｍＬ | 1 |
+| 規格・剤形 | 注１６２ｍｇオートインジェクター ０．９ｍＬ | 1 |
+| 規格・剤形 | 注８０ｍｇ「ＣＴ」 ４ｍＬ | 1 |
+| 規格・剤形 | ほか 5 種類 | 5 |
+| 単剤／配合剤 | 単剤 | 13 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 13 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-tocilizumab-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -167,6 +215,8 @@ TxGNN モデルは**強直性脊椎炎 (Ankylosing Spondylitis)** に有効で�
 | 2026-12-01 | 訂正：620006804・629936801・629936601 は「取消済み」ではなく有効 | 訂正（2026-12-01 改訂、旧版は記録に保存） | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Avtozma (tocilizumab) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=581c288f-8015-40ef-a4c3-683c96db193d) |
 | 2026-12-01 | 「日本では販売中で、有効な販売承認は13件中13件です。」→日本での件数と状態はクイック概要と日本市販情報の表にあります。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 13 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 12 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

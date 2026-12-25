@@ -91,6 +91,29 @@ TxGNN モデルは**肢端中間異形成症 Hunter-Thompson 型 (acromesomelic 
 
 <!-- licenses:end -->
 
+<!-- review:begin jp-lf-20261225-ketoprofen-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Ketoprofen のデータには医薬品コードが 25 件あり、うち有効が 22 件、薬価基準から削除済みが 3 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | テープ２０ｍｇ ７ｃｍ×１０ｃｍ（選） | 1 |
+| 規格・剤形 | パップ３０ｍｇ「三和」 １０ｃｍ×１４ｃｍ | 1 |
+| 規格・剤形 | テープＬ４０ｍｇ １０ｃｍ×１４ｃｍ | 1 |
+| 規格・剤形 | テープ４０ｍｇ「三和」 １０ｃｍ×１４ｃｍ | 1 |
+| 規格・剤形 | パップ３０ｍｇ「ラクール」 １０ｃｍ×１４ｃｍ | 1 |
+| 規格・剤形 | テープ４０ｍｇ「トーワ」 １０ｃｍ×１４ｃｍ | 1 |
+| 規格・剤形 | テープ４０ｍｇ「パテル」 １０ｃｍ×１４ｃｍ | 1 |
+| 規格・剤形 | 坐剤 | 1 |
+| 規格・剤形 | ほか 12 種類 | 12 |
+| 単剤／配合剤 | 単剤 | 22 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 22 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-ketoprofen-1 -->
+
 ## 安全性に関する考慮事項
 
 - **知識グラフ上の禁忌関連疾患**（添付文書ではなくモデルの知識グラフに基づく）：高血圧、肝不全、腎疾患、消化性潰瘍（活動性を含む）、血液凝固障害、心筋梗塞、冠動脈血栓症、ヘモグロビン異常症、心血管疾患・心疾患など。
@@ -133,6 +156,7 @@ TxGNN モデルは**肢端中間異形成症 Hunter-Thompson 型 (acromesomelic 
 | 2026-12-01 | 「- 日本ではケトプロフェンが販売されており、20 件の承認が有効です。」→- 日本での件数と状態はクイック概要と日本市販情報の表にあります。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | クイック概要「既存適応症」：鎮痛薬・抗炎症薬・解熱薬（痛風発作、関節リウマチ）→外用剤：変形性関節症、肩関節周囲炎、腱・腱鞘炎、筋肉痛、外傷後の腫脹・疼痛、腰痛… | 訂正 | [添付文書（効能または効果）：モーラスパップXR240mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00066556）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00066556)；[添付文書（効能または効果）：セクターローション3％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00054304）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054304)；[添付文書（効能または効果）：ケトプロフェン坐剤50mg「日新」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00063382）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00063382)；[添付文書（効能または効果）：ケトプロフェン筋注50mg「日新」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00065618）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00065618)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | ページ説明（description）の既存適応症：鎮痛薬・抗炎症薬・解熱薬（痛風発作、関節リウマチ）→変形性関節症、腰痛症、関節リウマチ、外傷・手術後などの鎮痛・消炎、痛風発作の鎮痛… | 訂正 | [添付文書（効能または効果）：モーラスパップXR240mg（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00066556）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00066556)；[添付文書（効能または効果）：セクターローション3％（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00054304）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054304)；[添付文書（効能または効果）：ケトプロフェン坐剤50mg「日新」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00063382）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00063382)；[添付文書（効能または効果）：ケトプロフェン筋注50mg「日新」（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00065618）](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00065618)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 22 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
 
 <!-- review:end log -->
 

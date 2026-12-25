@@ -93,6 +93,29 @@ TxGNN モデルは **オプシスモ異形成症 (Opsismodysplasia)** に有効�
 | [15892654](https://pubmed.ncbi.nlm.nih.gov/15892654/) | 2005 | Review | Curr Mol Med | PPARγ 作動薬の臨床的意義、インスリン抵抗性と β 細胞機能への作用 |
 | [22068250](https://pubmed.ncbi.nlm.nih.gov/22068250/) | 2012 | Review | Endocr Pract | 前糖尿病におけるインスリン抵抗性と β 細胞機能障害を標的とした治療 |
 
+<!-- review:begin jp-lt-20261225-pioglitazone-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Pioglitazone を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT00212004](https://clinicaltrials.gov/study/NCT00212004) | Pioglitazone Protects Diabetes Mellitus (DM) Patients Against Re-Infarction (PPAR Study) | Phase 4 | Terminated | 630 | National Cardiovascular Center | 2005-04 – 2018-04 |
+| [NCT01472497](https://clinicaltrials.gov/study/NCT01472497) | Effects of Pioglitazone in Hypertensive Patients | Phase 4 | Completed | 16 | Tottori University Hospital | 2007-04 – 2012-03 |
+| [NCT00736099](https://clinicaltrials.gov/study/NCT00736099) | Safety and Efficacy of Linagliptin (BI 1356) as Monotherapy or in Combination in Type 2 DM | Phase 3 | Completed | 2122 | 1218.40.81001 Boehringer Ingelheim Investigational Site • 1218.40.81005 Boehringer Ingelheim Investigational Site • 1218.40.81002 Boehringer Ingelheim Investigational Site ほか 2 施設 | 2008-08 |
+| [NCT00641043](https://clinicaltrials.gov/study/NCT00641043) | Efficacy vs Placebo as Initial Combination Therapy With Pioglitazone | Phase 3 | Completed | 389 | 1218.15.81001 Boehringer Ingelheim Investigational Site • 1218.15.81005 Boehringer Ingelheim Investigational Site • 1218.15.81002 Boehringer Ingelheim Investigational Site ほか 2 施設 | 2008-03 |
+| [NCT01026194](https://clinicaltrials.gov/study/NCT01026194) | Efficacy and Safety Study of MP-513 in Combination With Thiazolidinedione in Patients With Type 2 Diabetes | Phase 3 | Completed | 204 | Shinjukuku | 2009-12 – 2011-06 |
+| [NCT01225081](https://clinicaltrials.gov/study/NCT01225081) | A Study to Assess the Efficacy and Safety of ASP1941 in Combination With Pioglitazone in Type 2 Diabetic Patients | Phase 3 | Completed | 152 | Chugoku • Chūbu • Hokkaido ほか 4 施設 | 2010-09-15 – 2012-04-28 |
+| [NCT00846716](https://clinicaltrials.gov/study/NCT00846716) | Shiga Progression of Diabetes, Nephropathy and Retinopathy | N/A | Unknown | 400 | Shiga University of Medical Science | 2008-03 – 2011-11 |
+| [NCT00722631](https://clinicaltrials.gov/study/NCT00722631) | Anti-Inflammatory Effects of Pioglitazone | N/A | Completed | 70 | Kurume University Hospital | 2007-05 – 2012-04 |
+| [NCT01819402](https://clinicaltrials.gov/study/NCT01819402) | Pioglitazone Decreases Visceral Fat Metabolism | N/A | Unknown | 60 | Kurume University | 2012-03 |
+| [NCT07444424](https://clinicaltrials.gov/study/NCT07444424) | A Study to Investigate the Effect of AZD5004 on Mitiglinide and Pioglitazone in Healthy Participants | Phase 1 | Completed | 32 | Research Site | 2026-03-13 – 2026-07-02 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 10 件のうち 10 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-pioglitazone-1 -->
+
 ## 日本市販情報
 
 件数と状態はクイック概要と下表のとおりです。主な承認は以下のとおりです。
@@ -116,6 +139,29 @@ TxGNN モデルは **オプシスモ異形成症 (Opsismodysplasia)** に有効�
 データには承認の一部のみが含まれています。上表はそのうち 5 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-pioglitazone-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Pioglitazone のデータには医薬品コードが 22 件あり、うち有効が 21 件、薬価基準から削除済みが 1 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠３０ ３０ｍｇ | 2 |
+| 規格・剤形 | 錠１５ｍｇ「トーワ」 | 2 |
+| 規格・剤形 | 錠１５ｍｇ「ＤＳＥＰ」 | 2 |
+| 規格・剤形 | 錠１５ｍｇ「日医工」 | 1 |
+| 規格・剤形 | 錠１５ １５ｍｇ | 1 |
+| 規格・剤形 | 錠１５ｍｇ「ＦＦＰ」 | 1 |
+| 規格・剤形 | 錠１５ｍｇ「サワイ」 | 1 |
+| 規格・剤形 | 錠１５ｍｇ「ＴＳＵ」 | 1 |
+| 規格・剤形 | ほか 10 種類 | 10 |
+| 単剤／配合剤 | 単剤 | 21 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 21 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-pioglitazone-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -158,6 +204,8 @@ TxGNN モデルは **オプシスモ異形成症 (Opsismodysplasia)** に有効�
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Actos (pioglitazone) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d2ddc491-88a9-4063-9150-443b4fa4330c) |
 | 2026-12-01 | 「日本の承認 20 件はすべて有効で、現在販売されています。」→件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | 「また、日本では販売されており有効な承認が 20 件ありますが、安全性の主要デ…」→また、安全性の主要データ（添付文書の警告・禁忌）は未入手のため、現時点では先に進められません。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 21 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 10 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -99,6 +99,31 @@ description: "Aripiprazole：予測新適応症はGaze palsy, familial horizonta
 
 なお、PMID 38669232（アリピプラゾールまたはブプロピオンの増強・切替に関するメタ解析）は撤回済みのため、評価から除外しています。
 
+<!-- review:begin jp-lt-20261225-aripiprazole-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Aripiprazole を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT00392197](https://clinicaltrials.gov/study/NCT00392197) | Study of Aripiprazole in Patients With Schizophrenia- Effects on Glucose Metabolism- | Phase 4 | Completed | 111 | Hokkaido Region • Kanto Region • Kinki Region ほか 2 施設 | 2006-11 – 2010-03 |
+| [NCT01710709](https://clinicaltrials.gov/study/NCT01710709) | Open-label Study to Evaluate the Effectiveness of an Intramuscular Formulation of Aripiprazole (OPC-14597) as Maintenance Treatment in Patients With B… | Phase 3 | Completed | 748 | Fukuoka • Fukushima • Gunma ほか 16 施設 | 2012-11 – 2016-12 |
+| [NCT01567527](https://clinicaltrials.gov/study/NCT01567527) | Efficacy, Safety, and Tolerability of an Intramuscular Formulation of Aripiprazole (OPC-14597) as Maintenance Treatment in Bipolar I Patients | Phase 3 | Completed | 731 | Aizu-Wakamatsu • Sapporo • Morioka ほか 15 施設 | 2012-08 – 2016-04 |
+| [NCT00876343](https://clinicaltrials.gov/study/NCT00876343) | Study of Aripiprazole as an Adjunctive Therapy in Patients With Major Depressive Disorder | Phase 3 | Completed | 586 | Chubu Region • Chugoku Region • Hokkaido Region ほか 5 施設 | 2009-03 – 2012-07 |
+| [NCT01129674](https://clinicaltrials.gov/study/NCT01129674) | A Long-Term, Open-Label, Study on Schizophrenia | Phase 2/3 | Terminated | 560 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2010-06 – 2012-10 |
+| [NCT00606281](https://clinicaltrials.gov/study/NCT00606281) | A Multicenter, Randomized, Double-blind, Placebo-controlled, Parallel Group-comparison Trial of Aripiprazole in the Treatment of Patients With Bipolar… | Phase 3 | Completed | 258 | Chubu Region • Chugoku Region • Hokkaido Region ほか 6 施設 | 2008-01 – 2010-11 |
+| [NCT00882362](https://clinicaltrials.gov/study/NCT00882362) | Long-Term Administration Study of Aripiprazole as an Adjunctive Therapy in Patients With Major Depressive Disorder | Phase 3 | Completed | 155 | Chubu Region • Chugoku Region • Hokkaido Region ほか 5 施設 | 2009-03 – 2012-07 |
+| [NCT01942161](https://clinicaltrials.gov/study/NCT01942161) | A Short Treatment Study of Aripiprazole in Pediatric Patients With Schizophrenia | Phase 2/3 | Completed | 106 | Chubu Region • Chugoku Region • Hokkaido Region ほか 5 施設 | 2010-08 – 2014-11 |
+| [NCT00606177](https://clinicaltrials.gov/study/NCT00606177) | A Multicenter, Placebo-controlled, Double-blind Investigative Extension Trial of the Safety and Efficacy of Aripiprazole in the Treatment of Patients… | Phase 3 | Completed | 99 | Chubu Region • Chugoku Region • Hokkaido Region ほか 6 施設 | 2008-01 – 2010-11 |
+| [NCT01617447](https://clinicaltrials.gov/study/NCT01617447) | A Short Treatment Study of Aripiprazole in Pediatric Patients With Autistic Disorder | Phase 3 | Completed | 92 | Chubu Region • Chugoku Region • Kanto Region ほか 2 施設 | 2012-07 – 2015-06 |
+| [NCT01617460](https://clinicaltrials.gov/study/NCT01617460) | A Long-term, Extended Treatment Study of Aripiprazole in Pediatric Patients With Autistic Disorder | Phase 3 | Completed | 86 | Chubu Region • Chugoku Region • Kanto Region ほか 2 施設 | 2012-09 – 2016-10 |
+| [NCT01942148](https://clinicaltrials.gov/study/NCT01942148) | A Long-term, Extended Treatment Study of Aripiprazole in Pediatric Patients With Schizophrenia | Phase 3 | Completed | 68 | Chubu Region • Chugoku Region • Hokkaido Region ほか 5 施設 | 2010-08 – 2015-11 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 16 件のうち 12 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-aripiprazole-1 -->
+
 ## 日本市販情報
 
 件数と状態はクイック概要と下表のとおりです。主な承認は以下のとおりです。
@@ -122,6 +147,29 @@ description: "Aripiprazole：予測新適応症はGaze palsy, familial horizonta
 データには承認の一部のみが含まれています。上表はそのうち 5 件です。
 
 <!-- licenses:end -->
+
+<!-- review:begin jp-lf-20261225-aripiprazole-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Aripiprazole のデータには医薬品コードが 23 件あり、うち有効が 22 件、薬価基準から削除済みが 1 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 錠６ｍｇ「ニプロ」 | 2 |
+| 規格・剤形 | 錠６ｍｇ「日医工」 | 2 |
+| 規格・剤形 | 錠２４ｍｇ「サワイ」 | 1 |
+| 規格・剤形 | 錠 | 1 |
+| 規格・剤形 | 錠２４ｍｇ「ＪＧ」 | 1 |
+| 規格・剤形 | 錠６ｍｇ「アメル」 | 1 |
+| 規格・剤形 | 散１％「アメル」 | 1 |
+| 規格・剤形 | 錠１２ｍｇ「サワイ」 | 1 |
+| 規格・剤形 | ほか 12 種類 | 12 |
+| 単剤／配合剤 | 単剤 | 22 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 22 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-aripiprazole-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -166,6 +214,8 @@ description: "Aripiprazole：予測新適応症はGaze palsy, familial horizonta
 | 2026-11-06 | 削除：「現在有効な日本の承認がないため、販売状況と承認の現状を確認すること」 | 訂正 | [医薬品マスター ダウンロードページ](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)；[医薬品医療機器総合機構（PMDA）](https://www.pmda.go.jp/) |
 | 2026-12-01 | 「日本では販売されており、有効な承認が 20 件あります。」→件数と状態はクイック概要と下表のとおりです。 | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→統合失調症／双極性障害における躁症状の改善／うつ病・うつ状態（既存治療で十分な効果が認めら… | 訂正 | [添付文書（効能又は効果）：エビリファイ錠1mg 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00066520、2025年12月 改訂（第6版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00066520)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 22 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 12 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

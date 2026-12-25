@@ -99,6 +99,31 @@ description: "Tiotropium：予測新適応症はRespiratory malformation（エ�
 | [21672999](https://pubmed.ncbi.nlm.nih.gov/21672999/) | 2011 | Meta-analysis | BMJ | COPD でチオトロピウムのミスト吸入器長期使用と死亡リスクの関連を検討 |
 | [32274526](https://pubmed.ncbi.nlm.nih.gov/32274526/) | 2020 | Meta-analysis | Eur J Clin Pharmacol | COPD でチオトロピウム使用と心血管系有害事象リスクの関連を RCT のメタ解析で検討 |
 
+<!-- review:begin jp-lt-20261225-tiotropium-1 -->
+
+## 日本で登録されている臨床試験
+
+この表は、ClinicalTrials.gov に登録された介入試験（interventional）のうち、Tiotropium を介入として用い、かつ実施医療機関が少なくとも 1 施設日本にある試験を示しています。本ページの「臨床試験エビデンス」の節とは別のものです。あちらはモデルが予測した適応症の試験を国を限定せずに扱いますが、この表は「この薬は日本で登録された試験があるか」に答えるものです。試験名と実施医療機関名は登録原文のままで、翻訳していません。試験が登録されていることは有効性の証拠ではなく、本ページのエビデンスレベルや推奨は変わりません。
+
+| 登録番号 | 試験名 | 試験相 | ステータス | 目標症例数 | 日本の実施医療機関 | 期間 |
+|------|------|------|------|------|------|------|
+| [NCT01762800](https://clinicaltrials.gov/study/NCT01762800) | Evaluating the Control of COPD Symptoms in Patients Treated With Tiotropium Bromide 18mcg Once Daily Alone, ADOAIR 50/250mcg Twice Daily Alone or ADOA… | Phase 4 | Completed | 407 | GSK Investigational Site | 2013-02 – 2015-09 |
+| [NCT01751113](https://clinicaltrials.gov/study/NCT01751113) | A 3 Way Cross-over Study Evaluating the Effects of ADOAIR Twice Daily Plus Tiotropium Bromide Once Daily Compared With the Individual Treatments of Ja… | Phase 4 | Completed | 53 | GSK Investigational Site | 2013-02 – 2013-11 |
+| [NCT02296138](https://clinicaltrials.gov/study/NCT02296138) | Comparing the Efficacy of Tiotropium + Olodaterol (5/5 µg) Fixed Dose Combination (FDC) Over Tiotropium 5µg in Reducing Moderate to Severe Exacerbatio… | Phase 3 | Completed | 7903 | 1237.19.81072 Boehringer Ingelheim Investigational Site • 1237.19.81070 Boehringer Ingelheim Investigational Site • 1237.19.81073 Boehringer Ingelheim Investigational Site ほか 121 施設 | 2015-01-13 – 2017-03-29 |
+| [NCT00144339](https://clinicaltrials.gov/study/NCT00144339) | Evaluation of the Long- Term Effects of Spiriva on Lung Function in COPD Patients | Phase 3 | Completed | 5993 | 205.235.1706 Juntendo University Hospital • 205.235.1705 Kameda Medical Center • 205.235.1713 Komaki City Hospital ほか 9 施設 | 2002-12 |
+| [NCT01431274](https://clinicaltrials.gov/study/NCT01431274) | Tiotropium+Olodaterol Fixed Dose Combination (FDC) Versus Tiotropium and Olodaterol in Chronic Obstructive Pulmonary Disease (COPD) | Phase 3 | Completed | 2624 | 1237.5.81003 Boehringer Ingelheim Investigational Site • 1237.5.81001 Boehringer Ingelheim Investigational Site • 1237.5.81006 Boehringer Ingelheim Investigational Site ほか 42 施設 | 2011-09 – 2013-09 |
+| [NCT01431287](https://clinicaltrials.gov/study/NCT01431287) | Tiotropium +Olodaterol Fixed Dose Combination (FDC) Versus Tiotropium and Olodaterol in Chronic Obstructive Pulmonary Disease (COPD) | Phase 3 | Completed | 2539 | 1237.6.81127 Boehringer Ingelheim Investigational Site • 1237.6.81123 Boehringer Ingelheim Investigational Site • 1237.6.81132 Boehringer Ingelheim Investigational Site ほか 40 施設 | 2011-09 – 2013-11 |
+| [NCT01202188](https://clinicaltrials.gov/study/NCT01202188) | A Study to Assess the Efficacy, Safety and Tolerability of Once-daily (q.d.) QVA149 in Patients With Moderate to Severe Chronic Obstructive Pulmonary… | Phase 3 | Completed | 2144 | Novartis Investigative Site • Novartis Inverstigative Site | 2010-09 – 2012-03 |
+| [NCT01172808](https://clinicaltrials.gov/study/NCT01172808) | Evaluation of Tiotropium 2.5 and 5 mcg Once Daily Delivered Via the Respimat® Inhaler Compared to Placebo and Salmeterol HydroFluoroAlkane (HFA) Meter… | Phase 3 | Completed | 1071 | 205.418.81018 Boehringer Ingelheim Investigational Site • 205.418.81030 Boehringer Ingelheim Investigational Site • 205.418.81001 Boehringer Ingelheim Investigational Site ほか 27 施設 | 2010-08 – 2012-11 |
+| [NCT01172821](https://clinicaltrials.gov/study/NCT01172821) | Evaluation of Tiotropium 2.5 and 5 mcg Once Daily Delivered Via the Respimat® Inhaler Compared to Placebo and Salmeterol HydroFluoroAlkane (HFA) Meter… | Phase 3 | Completed | 1032 | 205.419.81085 Boehringer Ingelheim Investigational Site • 205.419.81062 Boehringer Ingelheim Investigational Site • 205.419.81073 Boehringer Ingelheim Investigational Site ほか 32 施設 | 2010-08 – 2012-11 |
+| [NCT00772538](https://clinicaltrials.gov/study/NCT00772538) | Evaluation of Tiotropium 5 µg/Day Delivered Via the Respimat® Inhaler Over 48 Weeks in Patients With Severe Persistent Asthma on Top of Usual Care (St… | Phase 3 | Completed | 459 | 205.416.81007 Boehringer Ingelheim Investigational Site • 205.416.81004 Boehringer Ingelheim Investigational Site • 205.416.81006 Boehringer Ingelheim Investigational Site ほか 12 施設 | 2008-10 |
+| [NCT00776984](https://clinicaltrials.gov/study/NCT00776984) | Evaluation of Tiotropium 5 µg/Day Delivered Via the Respimat® Inhaler Over 48 Weeks in Patients With Severe Persistent Asthma on Top of Usual Care (St… | Phase 3 | Completed | 453 | 205.417.81063 Boehringer Ingelheim Investigational Site • 205.417.81056 Boehringer Ingelheim Investigational Site • 205.417.81051 Boehringer Ingelheim Investigational Site ほか 13 施設 | 2008-10 |
+| [NCT01340209](https://clinicaltrials.gov/study/NCT01340209) | Evaluation of Tiotropium 2.5 and 5 µg Once Daily Delivered Via the Respimat Inhaler Compared to Placebo in Patient With Moderate to Severe Persistent… | Phase 3 | Completed | 285 | 205.464.81020 Boehringer Ingelheim Investigational Site • 205.464.81031 Boehringer Ingelheim Investigational Site • 205.464.81029 Boehringer Ingelheim Investigational Site ほか 52 施設 | 2011-04 – 2013-04 |
+
+出典：ClinicalTrials.gov（絞り込み条件 AREA[LocationCountry]Japan AND AREA[StudyType]INTERVENTIONAL）。該当 19 件のうち 12 件を試験相と目標症例数の順に表示。参照日：2026-12-25
+
+<!-- review:end jp-lt-20261225-tiotropium-1 -->
+
 ## 日本市販情報
 
 <!-- licenses:begin -->
@@ -116,6 +141,23 @@ description: "Tiotropium：予測新適応症はRespiratory malformation（エ�
 > **確認による訂正（2026-12-01）**：元の記載は「3 件の承認のうち 3 件が現在有効で、日本で販売されています。」でした。訂正：承認の件数や状態を書き込んだ記載は、医薬品マスター（薬価基準収載品目）の毎週の更新で変わるため、件数・状態を書かない形に改めました（2026-12-01 確認）。最新の件数と状態はクイック概要と日本市販情報の表にあります。出典：[医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html)。
 
 <!-- review:end jp-lic-20261201s-tiotropium-1 -->
+
+<!-- review:begin jp-lf-20261225-tiotropium-1 -->
+
+## 日本の収載品目の事実サマリー
+
+この表は、本レポートで使用している医薬品マスター（薬価基準収載品目）のデータからプログラムが集計したものです。Tiotropium のデータには医薬品コードが 3 件あり、うち有効が 3 件、薬価基準から削除済みが 0 件です。表の件数は有効な収載品目のみを数えています。「項目」欄の文字は医薬品マスターの原文のままで、書き換えていません。
+
+| 区分 | 項目（医薬品マスターの原文） | 収載品目数（有効） |
+|------|------|------|
+| 規格・剤形 | 吸入 ７５μｇ | 1 |
+| 規格・剤形 | 吸入 １５０μｇ | 1 |
+| 規格・剤形 | カプセル１８μｇ | 1 |
+| 単剤／配合剤 | 単剤 | 3 |
+
+出典：医薬品マスター（薬価基準収載品目）。本レポートで使用しているデータの有効な収載品目 3 件を集計。データが更新されるたびにプログラムが集計し直します。参照日：2026-12-25
+
+<!-- review:end jp-lf-20261225-tiotropium-1 -->
 
 ## 安全性に関する考慮事項
 
@@ -176,6 +218,8 @@ TxGNN のスコアはいずれも ≥ 0.99 ですが、以下は実質的な根�
 | 2026-11-19 | 「作用機序データはありません」の記述を米国添付文書の抜粋に置き換え | 作用機序データがないとする記述を、出典付きの抜粋に置き換え | [DailyMed: Spiriva Handihaler (tiotropium bromide) prescribing information, Boehringer Ingelheim Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=820839ef-e53d-47e8-a3b9-d911ff92e6a9) |
 | 2026-12-01 | 「3 件の承認のうち 3 件が現在有効で、日本で販売されています。」→（削除） | 訂正 | [医薬品マスター（薬価基準収載品目、全件ファイル）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
 | 2026-12-01 | クイック概要「既存適応症」：日本の承認情報に適応症の記載なし→慢性閉塞性肺疾患（慢性気管支炎、肺気腫）、気管支喘息の気道閉塞性障害に基づく諸症状の緩解（… | 訂正 | [添付文書（効能又は効果）：スピリーバ1.25μgレスピマット60吸入 他（KEGG MEDICUS 医療用医薬品情報、JAPIC 添付文書 00066476、2026年10月 改訂（第2版））](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00066476)；[医薬品マスター（薬価基準収載品目、全件ファイル 2026-11-12）](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html) |
+| 2026-12-25 | 日本の収載品目の事実サマリー（有効な収載品目 3 件を集計） | 出典付きの節を追加 | [医薬品マスター（薬価基準収載品目）](https://www.iryohoken.go.jp/shinryohoshu/downloadMenu/) |
+| 2026-12-25 | 日本で登録されている臨床試験 12 件（ClinicalTrials.gov を実施医療機関の国で絞り込み） | 出典付きの節を追加 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 
