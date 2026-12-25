@@ -39,6 +39,26 @@ last_modified_at: 2026-12-25
 
 ## 関連ニュース（50 件）
 
+### [サボりだと思っていた夫の朝寝坊。風邪と診断されるもなかなかよくならず、血液検査をしてみたらバセドウ病が発覚して…【著者インタビュー】(ダ・ヴィンチWeb)](https://news.yahoo.co.jp/articles/820d67d06bc5835f94d705c43ca21de557421da3?source=rss)
+
+2026-12-25 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
+出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/820d67d06bc5835f94d705c43ca21de557421da3?source=rss)
+
+---
+
+### [白血病の治療機会が増えている今、若者は初期症状に注意を払う必要がある。](https://news.google.com/rss/articles/CBMilgFBVV95cUxObmQyaWdPZWVmMUF2MlNKSWd0N0JHN1l6VzI3b1BHcGZOSl93ckRUeDVseXJTcjFBNUYxV1dPMjlteEVVX3VWbUlaNTJycjFSWUxpdk4yZ1BHOGUzRWs3c2g4NVFPY2Rkck5kT1pxaGFTMHZaeF9QNHQwTGJRcWFtTnVmVXpqdW9ZWFBneUs3UFB0VDNJcmc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">慢性骨髄性白血病</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxObmQyaWdPZWVmMUF2MlNKSWd0N0JHN1l6VzI3b1BHcGZOSl93ckRUeDVseXJTcjFBNUYxV1dPMjlteEVVX3VWbUlaNTJycjFSWUxpdk4yZ1BHOGUzRWs3c2g4NVFPY2Rkck5kT1pxaGFTMHZaeF9QNHQwTGJRcWFtTnVmVXpqdW9ZWFBneUs3UFB0VDNJcmc?oc=5)
+
+---
+
 ### [「ただの風邪」と思えない...コロナ禍が残した健康不安](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rU3BodEhvRllyNGpzeHpEM2lNU3VWOWFILUpRaXltRkhUT0UtU2ltcF9wXzlMQ25iN1hEUXFfRkJ1VWMyVUpzdzFRWFEyNjlHVnRwMG5mX2lOUQ?oc=5)
 
 2026-12-25 <span class="news-indication-tag">風邪</span>
@@ -46,6 +66,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「風邪」→ 既存の適応症</span>
 
 出典: [ニューズウィーク日本版](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rU3BodEhvRllyNGpzeHpEM2lNU3VWOWFILUpRaXltRkhUT0UtU2ltcF9wXzlMQ25iN1hEUXFfRkJ1VWMyVUpzdzFRWFEyNjlHVnRwMG5mX2lOUQ?oc=5)
+
+---
+
+### [おたふく風邪の予防接種を積極的に受けましょう。](https://news.google.com/rss/articles/CBMidEFVX3lxTFBvTUV1TGZwMTRqZGo5aE1jVlg5aklqbDB6MldkZWVRSGN3T29Ma3R6d1dtckZQVUlwSXEyTWZFOWEtQ2hfRDQ2THBFbW1yWS1FY0htNEpXeW1lNm5hTFYxLU5jZFpfYXZ4cVVUYmJXOXdyMmoz?oc=5)
+
+2026-12-25 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMidEFVX3lxTFBvTUV1TGZwMTRqZGo5aE1jVlg5aklqbDB6MldkZWVRSGN3T29Ma3R6d1dtckZQVUlwSXEyTWZFOWEtQ2hfRDQ2THBFbW1yWS1FY0htNEpXeW1lNm5hTFYxLU5jZFpfYXZ4cVVUYmJXOXdyMmoz?oc=5)
 
 ---
 
@@ -506,36 +536,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「結核」→ 既存の適応症</span>
 
 出典: [Informat.ro](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTmM3RzRzTndDMUJoQXJXd0xEY1ljQ2UxLVNEUWt0T3FmZC01YURSaUVNa3hSX3dXeTREbVNCaEdHd0xpVGlST3pCUnJFc25Pa0YySUtpRUp5VEFwTTNWNlIyTlJWZ3ZHcjZPWUxYV09hZ2lFR0VxVzdNTVBJLS13TlZ4R0pWWFVTR2VrZUFFeG5vYkdNUWFSQllMMF9fZFpJcjh3?oc=5)
-
----
-
-### [おたふくかぜワクチン、定期接種に。やった！](https://news.google.com/rss/articles/CBMiSkFVX3lxTFBINlg3LV9xdTIzTTRheGNSUkJwOTB1NnpXOExMLTdCWVVnS2RJX2ZuQW9yZ05Dd2pmWDFkWmJtLURZS2VVVV8xU3dR?oc=5)
-
-2026-12-16 <span class="news-indication-tag">かぜ</span>
-
-<span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
-
-出典: [https://momono.info/](https://news.google.com/rss/articles/CBMiSkFVX3lxTFBINlg3LV9xdTIzTTRheGNSUkJwOTB1NnpXOExMLTdCWVVnS2RJX2ZuQW9yZ05Dd2pmWDFkWmJtLURZS2VVVV8xU3dR?oc=5)
-
----
-
-### [久保純子の「骨折で220万円」だけじゃない！渡辺直美は風邪で10万円、野沢直子は歯の治療が年またぎ…在米タレントを襲う“医療費地獄”（女性自身）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1LT2pucGRqYjFqZy15SEo1SjRSak81b2d4V3JuZU9SZG1xVkRQSTVNQXk2cVRPTkhRYWRpSDBQSVVTbFItSWRQYm8zSTF6Z0hPdWNXbkRhTVhva1RjbzFjV21ja3F1aFV6a3JpSmlGYWJTRVd1MGhiSTFQZnU1YjA?oc=5)
-
-2026-12-16 <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1LT2pucGRqYjFqZy15SEo1SjRSak81b2d4V3JuZU9SZG1xVkRQSTVNQXk2cVRPTkhRYWRpSDBQSVVTbFItSWRQYm8zSTF6Z0hPdWNXbkRhTVhva1RjbzFjV21ja3F1aFV6a3JpSmlGYWJTRVd1MGhiSTFQZnU1YjA?oc=5)
-
----
-
-### [透け透けハイレグ姿のモデル・黒瀬ひなに反響続々「待ってヤバい」「風邪引かないでね」 - 西スポWEB OTTO!](https://news.google.com/rss/articles/CBMigAFBVV95cUxQU2hicEd3SFJOSjgxTXRlOF9oSkhRVENOckdFU2wwV0lqOTFnVGlPXzlZUWY2ZTZubl9KbkRTSkRPenB5dGJId0NGcTRvOGVpanBvaExsM25RV1Q3aXhHd0NVYXE0NkdtSFRzb2FSMlFWTHkzSEFSUGxxSjJqNVhqNw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
-
-出典: [西スポWEB OTTO!](https://news.google.com/rss/articles/CBMigAFBVV95cUxQU2hicEd3SFJOSjgxTXRlOF9oSkhRVENOckdFU2wwV0lqOTFnVGlPXzlZUWY2ZTZubl9KbkRTSkRPenB5dGJId0NGcTRvOGVpanBvaExsM25RV1Q3aXhHd0NVYXE0NkdtSFRzb2FSMlFWTHkzSEFSUGxxSjJqNVhqNw?oc=5)
 
 ---
 

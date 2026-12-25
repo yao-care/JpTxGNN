@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Epirubicin に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/epirubicin/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Epirubicin 関連ニュース
@@ -40,6 +40,26 @@ last_modified_at: 2026-12-24
 </div>
 
 ## 関連ニュース（50 件）
+
+### [白血病の治療機会が増えている今、若者は初期症状に注意を払う必要がある。](https://news.google.com/rss/articles/CBMilgFBVV95cUxObmQyaWdPZWVmMUF2MlNKSWd0N0JHN1l6VzI3b1BHcGZOSl93ckRUeDVseXJTcjFBNUYxV1dPMjlteEVVX3VWbUlaNTJycjFSWUxpdk4yZ1BHOGUzRWs3c2g4NVFPY2Rkck5kT1pxaGFTMHZaeF9QNHQwTGJRcWFtTnVmVXpqdW9ZWFBneUs3UFB0VDNJcmc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">慢性骨髄性白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxObmQyaWdPZWVmMUF2MlNKSWd0N0JHN1l6VzI3b1BHcGZOSl93ckRUeDVseXJTcjFBNUYxV1dPMjlteEVVX3VWbUlaNTJycjFSWUxpdk4yZ1BHOGUzRWs3c2g4NVFPY2Rkck5kT1pxaGFTMHZaeF9QNHQwTGJRcWFtTnVmVXpqdW9ZWFBneUs3UFB0VDNJcmc?oc=5)
+
+---
+
+### [子どもの白血病、毒性の強い抗がん剤に「免疫療法」が安全に取って代わる](https://news.google.com/rss/articles/CBMiekFVX3lxTE1scFRmRnQtbjlEOU1obkotQXJiTFlGZlpxVXljRzJJREc2WURvOS1RUE1QWDRZeEtzQ25zRFlJTkpxejhHVWdWWFV6VWJVN1hRT3VQU3dfQzZJSzl6MGtvcWo5WmdkUnRDVi1GMlBiZjYwNXd1Y184Z0Z30gF_QVVfeXFMTXZuRDFkSFAwYWRYNXo4YTNNLV9JcnJUMlRNQnR6RDNYMkJBWlhnZVNKenhXbW1CUTM1YkpqZmhkZXBmMXBzRXFIcllmZTd1UDJYSXBqRHBmWjcyWFlidXR2T21ReFVPWVBxVGwzRk03cURveUdyTDBHcGc0WjhCaw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L5）</span>
+
+出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiekFVX3lxTE1scFRmRnQtbjlEOU1obkotQXJiTFlGZlpxVXljRzJJREc2WURvOS1RUE1QWDRZeEtzQ25zRFlJTkpxejhHVWdWWFV6VWJVN1hRT3VQU3dfQzZJSzl6MGtvcWo5WmdkUnRDVi1GMlBiZjYwNXd1Y184Z0Z30gF_QVVfeXFMTXZuRDFkSFAwYWRYNXo4YTNNLV9JcnJUMlRNQnR6RDNYMkJBWlhnZVNKenhXbW1CUTM1YkpqZmhkZXBmMXBzRXFIcllmZTd1UDJYSXBqRHBmWjcyWFlidXR2T21ReFVPWVBxVGwzRk03cURveUdyTDBHcGc0WjhCaw?oc=5)
+
+---
 
 ### [遺伝性乳がんで診断申請 - 着床前の受精卵、学会審査【医療と健康ニュース】](https://news.google.com/rss/articles/CBMiX0FVX3lxTE43NzV3cDZWNE81R0dKdDMtSjRKV1d3aXhCNXc4czQ4bUJfbElnXzZSMURkalhYNEpWUlpkN2o1Snh0ajVIT2ZRNnFMTWdZeVlOQnA4bHJ2ZGVmZElLTnNB?oc=5)
 
@@ -411,6 +431,16 @@ last_modified_at: 2026-12-24
 
 ---
 
+### [【第36回】血液がん知っとかナイト「ホジキンリンパ腫」開催のご案内](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fSkpOV2R5ckg3Ul8xTkhwMERqMUZVaVRzVmg5eDNFUVdkcnFjcEgwb0VwbEFsODF6cVZ3M2lldW82ZUxRVkJxMHlzdE01ZjM2WnRNbHlPM1BlZw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">血液がん</span> <span class="news-indication-tag">ホジキンリンパ腫</span>
+
+<span class="news-basis">対応：「血液がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L5）</span>
+
+出典: [オリコンニュース](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fSkpOV2R5ckg3Ul8xTkhwMERqMUZVaVRzVmg5eDNFUVdkcnFjcEgwb0VwbEFsODF6cVZ3M2lldW82ZUxRVkJxMHlzdE01ZjM2WnRNbHlPM1BlZw?oc=5)
+
+---
+
 ### [遺伝が関わる白血病の新たなマウスモデルを開発 ―発症前の薬剤介入で白血病の発症を遅延―](https://news.google.com/rss/articles/CBMidkFVX3lxTFBCWmFqVzkxREdHekpfWUxOeEZ1SkZ4cEs5MW9UQ0tPUXhiTHY3SV9BQ0NBYk0tNVhpVTdvcmR3TmZNQ2ppTjZKbGZKY0ZjYlhOQl95cXhrbXNFMFBFOE1zckZSOHNreU9oMEFVZ2h4d0ZqRVFUamc?oc=5)
 
 2026-12-21 <span class="news-indication-tag">白血病</span>
@@ -508,36 +538,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFB5VDBETVQ0M2VTWnotc3pmWS1hZFhURnRGQW9udl83OWZYc2JwUWx4bXRvaEdCT19ac1JBSVRvbmhDeXlrdFN4RHJKSFNUSVM2cmcxVW1rUWFmcVh1UXc?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMieEFVX3lxTE56NTlydnprb2N6UUpBeFpVNHI2RmcxNDRrcVkyLTltRVIwR3ZOSlNKWUxJYnA2VlhjMjlqeDMxYmdndFBfUERBQTVBS1c1c3NVbkVoTElqWVNPUms4cXNXSTY0V0NKaGozNWoweXcxSXNCT19YNXBRVg?oc=5)
-
----
-
-### [札幌の鈴木麻代さん 乳がん治療でお世話になった函館中央病院にプレゼント](https://news.google.com/rss/articles/CBMijwFBVV95cUxNajhHT0ZNdmhYNXFmdFRVZHBlTWhpOEhzOE5WM2liLVRGQ1N3d0tDdlV4WTlTVjNLNGVjNEc0QmVVazJKdG1xUU0xcndXdm9hazNmbFdxbEVCWks3X3lmREVObUdYRTNIMzc5VmRCR21IR1BxNlQxN2VhRmttSUdraHUtckxGb3h0bFlRNUhJTQ?oc=5)
-
-2026-12-20 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [北海道新聞デジタル](https://news.google.com/rss/articles/CBMijwFBVV95cUxNajhHT0ZNdmhYNXFmdFRVZHBlTWhpOEhzOE5WM2liLVRGQ1N3d0tDdlV4WTlTVjNLNGVjNEc0QmVVazJKdG1xUU0xcndXdm9hazNmbFdxbEVCWks3X3lmREVObUdYRTNIMzc5VmRCR21IR1BxNlQxN2VhRmttSUdraHUtckxGb3h0bFlRNUhJTQ?oc=5)
-
----
-
-### [画像・写真 乳がんは"標準治療"で進めたい作者…“強すぎる母”を説得する様子に「うちの母もこれ」と共感の声多数(21/32)](https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xT3hYdFowdnpMRzlnMWdhQkJtdkhjX3l2c2VqWm1RWGtRSkkxWWtsaUxCYm5jWlpIdUNfZFpCZ1hiODBBSXEwcUxNVGxLcE1jZ3N4cWJFNGNKdw?oc=5)
-
-2026-12-19 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [WEBザテレビジョン](https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xT3hYdFowdnpMRzlnMWdhQkJtdkhjX3l2c2VqWm1RWGtRSkkxWWtsaUxCYm5jWlpIdUNfZFpCZ1hiODBBSXEwcUxNVGxLcE1jZ3N4cWJFNGNKdw?oc=5) · [WEBザテレビジョン](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGcEhiTVI4UFNBaTZhRnhSYzlhNURTVVFLelFqRmpkSjFLWUp4QUV0NGs5dDIwaHNXWENXdDc2UGg3aEduZXQ4NlVpclIzcF9LdUNqa0NRd05OZw?oc=5)
-
----
-
-### [祖父は大横綱双葉山 食道がん＆乳がん患った女優 71歳迎えた川中美幸と忘年会「5時間超えの終電間近」](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tYTRsbjc3UVNNaTJlMmlLMFFoek55UXVnMnBDMkhXSlkycTA4SXQ2V3FMekVGOFRfU01iR1hTam5JTk5HdVh4aTNCQkpwQ3RqN1drTHVmLUhZTmFpd3c?oc=5)
-
-2026-12-19 <span class="news-indication-tag">食道がん</span> <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tYTRsbjc3UVNNaTJlMmlLMFFoek55UXVnMnBDMkhXSlkycTA4SXQ2V3FMekVGOFRfU01iR1hTam5JTk5HdVh4aTNCQkpwQ3RqN1drTHVmLUhZTmFpd3c?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ3MwdkxfS2Y5eGtTRm1EN3RJM3N3Z25NSGxNaXROV3VlZngwZVRDcWNYb0xLZUlEMmZjYlRwN0dIVkxxSHE2X21CaXIyWXFQa1dlX2ZFZTZmWERrWnVxSDJWOHNDV0dRWjdsY2ExMDVaUlZKSmdXWEVJRHVxSEhodTdTVzBwLUtSemdfWkNn?oc=5)
 
 ---
 

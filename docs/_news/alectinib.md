@@ -43,6 +43,46 @@ last_modified_at: 2026-12-25
 
 ## 関連ニュース（50 件）
 
+### [美しい！ キャサリン皇太子妃の2026年「BESTファッション」を振り返り(25ans（ヴァンサンカン）)](https://news.yahoo.co.jp/articles/7bff134e1733848ee8060e0fa2b4ff2e6130c597?source=rss)
+
+2026-12-25 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
+
+出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/7bff134e1733848ee8060e0fa2b4ff2e6130c597?source=rss)
+
+---
+
+### [50代からは認知症リスクに要注意！「脳のゴミ」をきれいに掃除するための睡眠新常識とは（HALMEK up）](https://news.google.com/rss/articles/CBMif0FVX3lxTFB3b0pHYTdtVmpYbmJWaE5uUW9feHlieGtWZ3hFb1A3c3RhbmxoeWtCVk9KWG5xZDBoUDhMSERIRzkwQjVXdnZPem5XU3BORjhyWHhDZVBRekdEYlp4Sm9RVHY1ODgzZnlwNm53a1ZyX2EzVDRJWGcyeVQ4QlNVeHc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">認知症</span>
+
+<span class="news-basis">対応：「認知症」→ 予測適応症「inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia」（L4）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFB3b0pHYTdtVmpYbmJWaE5uUW9feHlieGtWZ3hFb1A3c3RhbmxoeWtCVk9KWG5xZDBoUDhMSERIRzkwQjVXdnZPem5XU3BORjhyWHhDZVBRekdEYlp4Sm9RVHY1ODgzZnlwNm53a1ZyX2EzVDRJWGcyeVQ4QlNVeHc?oc=5)
+
+---
+
+### [子どもの白血病、毒性の強い抗がん剤に「免疫療法」が安全に取って代わる](https://news.google.com/rss/articles/CBMiekFVX3lxTE1scFRmRnQtbjlEOU1obkotQXJiTFlGZlpxVXljRzJJREc2WURvOS1RUE1QWDRZeEtzQ25zRFlJTkpxejhHVWdWWFV6VWJVN1hRT3VQU3dfQzZJSzl6MGtvcWo5WmdkUnRDVi1GMlBiZjYwNXd1Y184Z0Z30gF_QVVfeXFMTXZuRDFkSFAwYWRYNXo4YTNNLV9JcnJUMlRNQnR6RDNYMkJBWlhnZVNKenhXbW1CUTM1YkpqZmhkZXBmMXBzRXFIcllmZTd1UDJYSXBqRHBmWjcyWFlidXR2T21ReFVPWVBxVGwzRk03cURveUdyTDBHcGc0WjhCaw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
+
+出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiekFVX3lxTE1scFRmRnQtbjlEOU1obkotQXJiTFlGZlpxVXljRzJJREc2WURvOS1RUE1QWDRZeEtzQ25zRFlJTkpxejhHVWdWWFV6VWJVN1hRT3VQU3dfQzZJSzl6MGtvcWo5WmdkUnRDVi1GMlBiZjYwNXd1Y184Z0Z30gF_QVVfeXFMTXZuRDFkSFAwYWRYNXo4YTNNLV9JcnJUMlRNQnR6RDNYMkJBWlhnZVNKenhXbW1CUTM1YkpqZmhkZXBmMXBzRXFIcllmZTd1UDJYSXBqRHBmWjcyWFlidXR2T21ReFVPWVBxVGwzRk03cURveUdyTDBHcGc0WjhCaw?oc=5)
+
+---
+
+### [スピード感を大切に、脳転移の不安に寄り添う――NTT東日本関東病院 ガンマナイフセンターの取り組み](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5BOVB6Z2tFYkp4ZHNXRm1KZklqbHltdzZGeDdWcjdQUmlub3h2TXdHZmNGeWtOamJXN0dsX2c1REx1dGVhNjB6MXNwcWxGRktSOFE?oc=5)
+
+2026-12-25 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5BOVB6Z2tFYkp4ZHNXRm1KZklqbHltdzZGeDdWcjdQUmlub3h2TXdHZmNGeWtOamJXN0dsX2c1REx1dGVhNjB6MXNwcWxGRktSOFE?oc=5)
+
+---
+
 ### [高い人間ドックを受けたから安心は間違い？ 医師が教える、「がんで死なない」ための検診と暮らし方 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9mTmp4a01LNG1FU3N0T24tTmFhandwRnRVamJuTWZ6Qm5ZSldYMXRzUEhMbnF1UEVPeWxVUmVzbmhiWkhtX0JpUTgwb0pPM1FLQTNNRDQ4N180SE1WSW5fUG14MThidWI1UkQtTzBn?oc=5)
 
 2026-12-24 <span class="news-indication-tag">がん</span>
@@ -159,7 +199,7 @@ last_modified_at: 2026-12-25
 
 <span class="news-basis">対応：「がん」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFByRW51SExxY2ZTNGFVRjQwc2xqZHV4aVR0RTEwTzUxUjNqTGh3OVRwUE92T2VUcmdxUjI0WVdDUWdBTzY0bFBpWUZ2emxfS0pKMkQ5dy03WU9iYXNldGxIQzlxRllJZXNaNUY4d3hoRFh1RmhnT3dSY2J1RFBGRWM?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxQZVlOTGhCb25JLVRqbVVVSnZVdXR3b0FfcmthZHNELWtlZlhaTWZhMDN4RUhiT1p4bVNUMXl5M0t1ZUZVdHFqVVhqZi03SVhDRzdlMzkydUpLNnVMQ3AwaHhKanJOUDdCNGFfcnB5d05saGRVaF9fX05kcmpsVWdQMkp3SEs1dmxUVGhXeG1R?oc=5)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFByRW51SExxY2ZTNGFVRjQwc2xqZHV4aVR0RTEwTzUxUjNqTGh3OVRwUE92T2VUcmdxUjI0WVdDUWdBTzY0bFBpWUZ2emxfS0pKMkQ5dy03WU9iYXNldGxIQzlxRllJZXNaNUY4d3hoRFh1RmhnT3dSY2J1RFBGRWM?oc=5)
 
 ---
 
@@ -210,6 +250,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「がん」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
 
 出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE56QUxXeDlZaGJLMzQ3NThINF85bXZ5eWYzbHJiN2lUN2xnR2JKZGFkOUpuZUd4SU1yeXMzVEdYNU4wXzJnRzdHRmFPbThBSzViT2FYYUtYbEZRd05lOGNOWlllcElSU3FqeVhuR0tQaHR2M1pVSnhLcHFHY3RYVHPSAX9BVV95cUxOekFMV3g5WWhiSzM0NzU4SDRfOW12eXlmM2xyYjdpVDdsZ0diSmRhZDlKbmVHeElNcnlzM1RHWDVOMF8yZ0c3R0ZhT204QUs1Yk9hWGFLWGxGUXdOZThjTlpZZXBJUlNxanlYbkdLUGh0djNaVUp4S3BxR2N0WFRz?oc=5)
+
+---
+
+### [筋トレ vs. 有酸素運動、認知症改善に効くのは？ 最新研究で判明 | 「脳を健康に保つ」トレーニング方法を紹介](https://news.google.com/rss/articles/CBMiU0FVX3lxTE81WC1VNHBWaUxfaG5vZDJZOU1pUUNzMDh0R1VXVDdUaEsyam5qSDc5UVVneDlCWmJrbVVBTm1OdTlUU0VqNFYtTTZhUXhqZHRrdW1R?oc=5)
+
+2026-12-23 <span class="news-indication-tag">認知症</span>
+
+<span class="news-basis">対応：「認知症」→ 予測適応症「inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia」（L4）</span>
+
+出典: [クーリエ・ジャポン](https://news.google.com/rss/articles/CBMiU0FVX3lxTE81WC1VNHBWaUxfaG5vZDJZOU1pUUNzMDh0R1VXVDdUaEsyam5qSDc5UVVneDlCWmJrbVVBTm1OdTlUU0VqNFYtTTZhUXhqZHRrdW1R?oc=5)
 
 ---
 
@@ -373,6 +423,16 @@ last_modified_at: 2026-12-25
 
 ---
 
+### [バリキャリ女医がパニック障害を乗り越えた実体験『キャリア・結婚・子育て・お金 がんばりすぎてパニックになったバリキャリ女医が自分をゆるめて人生を変えた方法』発売 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE92MFc1MmJlRGhTSmNpdW9vakZaRF9XakdhTy1haUJlcXJyaWN5T2RRdVRhLVlfSFByOW1GLXk0aUI3WHZIZlAwLWdrWDg1QmVTUXl4OEliYk5kSGxJWVBpZjJZdC1TLXNBYUhPcl93?oc=5)
+
+2026-12-23 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">パニック障害</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
+
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE92MFc1MmJlRGhTSmNpdW9vakZaRF9XakdhTy1haUJlcXJyaWN5T2RRdVRhLVlfSFByOW1GLXk0aUI3WHZIZlAwLWdrWDg1QmVTUXl4OEliYk5kSGxJWVBpZjJZdC1TLXNBYUhPcl93?oc=5)
+
+---
+
 ### [親の「もの忘れ」は本当に年齢のせい？ 年末年始の帰省で「もしかしたら……」と思ったら読みたい『親が認知症？と思ったら知りたいことが全部のってる本』発売 - PR TIMES](https://news.google.com/rss/articles/CBMia0FVX3lxTE9lVF90dC1jMnMxUlFoMW1QNEJPUVpsMzdoLW1PdVctWFdzaEJwMDJEV2dCSExQUXMybGpXeXk1bHdkQlhjVHBqbDc4ckdleEtJNGZwc3N4dGJFMDk2WTVuaGhrYUNiN09jT0ZB?oc=5)
 
 2026-12-23 <span class="news-indication-tag">認知症</span>
@@ -480,66 +540,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「がん」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/28e116a1117e3983f49ece0aa7532fc4ba947d72?source=rss)
-
----
-
-### [厚労省・GeMJ、がん・難病の全ゲノム解析データの「プレ検索」を開始 本格解析は2027年4月の見込み](https://news.google.com/rss/articles/CBMiY0FVX3lxTE50c3Q0R0o3eHNYSkJsX3JwSFY1bXkxWDRBVlMtZ0t5YjNCUU5SQTBtSFpqb1hzRm9yVjhBNE5CZXYxbHhCNXJjaEtPVmlJR09qRjg0b09Vc2loUXBWV0NyOHVXMA?oc=5)
-
-2026-12-22 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
-
-出典: [innovaTopia](https://news.google.com/rss/articles/CBMiY0FVX3lxTE50c3Q0R0o3eHNYSkJsX3JwSFY1bXkxWDRBVlMtZ0t5YjNCUU5SQTBtSFpqb1hzRm9yVjhBNE5CZXYxbHhCNXJjaEtPVmlJR09qRjg0b09Vc2loUXBWV0NyOHVXMA?oc=5)
-
----
-
-### [キム・ニャは脳腫瘍を患っている。](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEeEN1NTludVUzbTNCZzRwNkZOcjBjM3VodkFBcWszVHduRWFWYjd3aUV4dFl2cnNuSW45MXo3T3gzOGNKZU5jM1BjTlk1em90MU5WSHR3?oc=5)
-
-2026-12-22 <span class="news-indication-tag">腫瘍</span>
-
-<span class="news-basis">対応：「腫瘍」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEeEN1NTludVUzbTNCZzRwNkZOcjBjM3VodkFBcWszVHduRWFWYjd3aUV4dFl2cnNuSW45MXo3T3gzOGNKZU5jM1BjTlk1em90MU5WSHR3?oc=5)
-
----
-
-### [日本婦人科良性腫瘍市場、2035年に60億2,800万米ドルへ拡大、低侵襲治療と女性医療の高度化が切り開く新たな事業機会](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDVzE2LXN6cWpTNWt6VUVCdTdJY2Q1TnlieXFaWFpGNHBNM0MwZUlMN2RjWkZmTGwxd1JFTlNUdGNvVW1IdUY3QnBQTHZQQ1k?oc=5)
-
-2026-12-22 <span class="news-indication-tag">腫瘍</span>
-
-<span class="news-basis">対応：「腫瘍」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
-
-出典: [Newscast.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDVzE2LXN6cWpTNWt6VUVCdTdJY2Q1TnlieXFaWFpGNHBNM0MwZUlMN2RjWkZmTGwxd1JFTlNUdGNvVW1IdUY3QnBQTHZQQ1k?oc=5)
-
----
-
-### [【承認申請】ルンスミオ、二次治療以降の再発又は難治性濾胞性リンパ腫に対する適応拡大を申請](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1GVEJrdElrTXY0SmxlaVJnMjVjUVNNbnRsVzUwWk1peG5zSXU1WU1PZUQ2dDlSNUM5N0hsN296N0NEQTZFMHpYdA?oc=5)
-
-2026-12-22 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">濾胞性リンパ腫</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
-
-出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1GVEJrdElrTXY0SmxlaVJnMjVjUVNNbnRsVzUwWk1peG5zSXU1WU1PZUQ2dDlSNUM5N0hsN296N0NEQTZFMHpYdA?oc=5)
-
----
-
-### [膵臓がん治療および診断市場、2031年に73億9,000万米ドル規模到達見込み - CNET Japan](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GQ1lUTHFRbjRnNW9LTzVqU3pPSG0zM29Bb2luc2NGRk5fQTJWUUtqWk1EdWIxblBMRXNiQUxseXppblFNT1gtNHhfcFg2VGZxY0E?oc=5)
-
-2026-12-22 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
-
-出典: [CNET Japan](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GQ1lUTHFRbjRnNW9LTzVqU3pPSG0zM29Bb2luc2NGRk5fQTJWUUtqWk1EdWIxblBMRXNiQUxseXppblFNT1gtNHhfcFg2VGZxY0E?oc=5)
-
----
-
-### [見た目も見え方も変わる甲状腺眼症――患者さんの負担と早期診断の大切さ(Medical Note)](https://news.yahoo.co.jp/articles/19841c777fe45f9ad483d39834c7290417ee1493?source=rss)
-
-2026-12-22 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/19841c777fe45f9ad483d39834c7290417ee1493?source=rss)
 
 ---
 

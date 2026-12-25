@@ -3,9 +3,9 @@ layout: default
 title: "ホジキンリンパ腫 (hodgkins lymphoma) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "ホジキンリンパ腫 (hodgkins lymphoma) に関する健康ニュース。ニュース 3 件、関連医薬品 4 件。"
+description: "ホジキンリンパ腫 (hodgkins lymphoma) に関する健康ニュース。ニュース 5 件、関連医薬品 4 件。"
 permalink: /news/hodgkins-lymphoma/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-25
 ---
 
 # ホジキンリンパ腫 (hodgkins lymphoma) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="ホジキンリンパ腫 (hodgkins lymphoma) に関するニュースは？">
-<strong>ホジキンリンパ腫 (hodgkins lymphoma)</strong> には現在 <strong>3 件</strong>の関連ニュースと 4 件の関連医薬品があります。
+<strong>ホジキンリンパ腫 (hodgkins lymphoma)</strong> には現在 <strong>5 件</strong>の関連ニュースと 4 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,23 @@ last_modified_at: 2026-12-21
 </ul>
 </div>
 
-## 関連ニュース（3 件）
+## 関連ニュース（5 件）
+
+### [2月26日にホジキンリンパ腫のオンラインセミナー - Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBmVEFtVklocnE0Z01qeWR6Nm52STlBODBldTJ4SUR3M3IySDUxVXM2T1RwMW1GZ181dGloaUt6S1RKeDZWNUhR?oc=5)
+
+2026-12-25
+
+出典: [Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBmVEFtVklocnE0Z01qeWR6Nm52STlBODBldTJ4SUR3M3IySDUxVXM2T1RwMW1GZ181dGloaUt6S1RKeDZWNUhR?oc=5)
+
+---
+
+### [【第36回】血液がん知っとかナイト「ホジキンリンパ腫」開催のご案内](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fSkpOV2R5ckg3Ul8xTkhwMERqMUZVaVRzVmg5eDNFUVdkcnFjcEgwb0VwbEFsODF6cVZ3M2lldW82ZUxRVkJxMHlzdE01ZjM2WnRNbHlPM1BlZw?oc=5)
+
+2026-12-21
+
+出典: [オリコンニュース](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fSkpOV2R5ckg3Ul8xTkhwMERqMUZVaVRzVmg5eDNFUVdkcnFjcEgwb0VwbEFsODF6cVZ3M2lldW82ZUxRVkJxMHlzdE01ZjM2WnRNbHlPM1BlZw?oc=5)
+
+---
 
 ### [Menarini GroupとRyvu Therapeutics、多数の前治療歴を有する再発・難治性アグレッシブB細胞非ホジキンリンパ腫を対象とした第II相JASPIS-01試験の初期データを2026年米国血液学会年次総会（2026 American Society of Hematology (ASH) Annual Meeting）で発表 M](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mdWRscTMwUTNGVV8tbHJlUllLck1TMmxwUFI4ZUJqUVhkaXRoUWNOLTJBc0ZQcFpSZS11VUpvZXpFY2tHWEk5LTNQOG5MRk45NlVsMlRSZjZ1dw?oc=5)
 

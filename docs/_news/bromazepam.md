@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Bromazepam に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/bromazepam/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Bromazepam 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Bromazepam に関するニュースは？">
-<strong>Bromazepam</strong> には現在 <strong>27 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>Bromazepam</strong> には現在 <strong>28 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/bromazepam/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（27 件）
+## 関連ニュース（28 件）
 
 ### [冷暖房の我慢をやめたら､翌朝､休めた実感が戻った…疲れが抜けない毎日を変えた3人の習慣 - PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RSEJhZ2xWektnRFBJOENwQ0E4aWxCRTdkNkljLXRGUU9BdW1WYV93bEJjODRTR2xyc1RrUXQxc3gxTW5ZN20tbmNhNFFWdmM?oc=5)
 
@@ -52,6 +52,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSXYyc2VNZUFwSFVnTXJ1UkpsYW1ZRTFUd3NPME5RUjA0eVJyZC02SVl2SExXV3kySlJSQXR5ZTBDR0FIcjhLZ3MyV21DdmVMdFhZOFBhS1laR3VBLWdGcTFtMU05c3FmWWowMGhfV1VTS3lQMTc0b1hwTlBreHh4UmJhUEpsTFdJZGc?oc=5)
+
+---
+
+### [美勇士、うつ病とパニック障害を公表 ラジオ局のトイレに約6時間…追い詰められ下した決断に母アン・ルイス「泣いて喜んでました」](https://news.google.com/rss/articles/CBMidEFVX3lxTE1zQnBDX1pEWnVjLWExYzQxVU1iNlo0dnNCR1FXamVKeUVJd2FFQnV4YU1pNDVGbnRLTHMtRWFYSXlLdTFTMnlaMU9mck1BSThUNm04NVQxZTFrSFpoVmZuT0hscHZxYWluZS10R0t0Zms3Z09X?oc=5)
+
+2026-12-22 <span class="news-indication-tag">うつ病</span> <span class="news-indication-tag">パニック障害</span>
+
+<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMidEFVX3lxTE1zQnBDX1pEWnVjLWExYzQxVU1iNlo0dnNCR1FXamVKeUVJd2FFQnV4YU1pNDVGbnRLTHMtRWFYSXlLdTFTMnlaMU9mck1BSThUNm04NVQxZTFrSFpoVmZuT0hscHZxYWluZS10R0t0Zms3Z09X?oc=5)
 
 ---
 

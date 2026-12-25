@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "骨髄性白血病 (myeloid leukemia) 関連ニュース"
+title: "白血病 (myeloid leukemia) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "骨髄性白血病 (myeloid leukemia) に関する健康ニュース。ニュース 50 件、関連医薬品 11 件。"
+description: "白血病 (myeloid leukemia) に関する健康ニュース。ニュース 50 件、関連医薬品 11 件。"
 permalink: /news/myeloid-leukemia/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
-# 骨髄性白血病 (myeloid leukemia) 関連ニュース
+# 白血病 (myeloid leukemia) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="骨髄性白血病 (myeloid leukemia) に関するニュースは？">
-<strong>骨髄性白血病 (myeloid leukemia)</strong> には現在 <strong>50 件</strong>の関連ニュースと 11 件の関連医薬品があります。
+<p class="key-answer" data-question="白血病 (myeloid leukemia) に関するニュースは？">
+<strong>白血病 (myeloid leukemia)</strong> には現在 <strong>50 件</strong>の関連ニュースと 11 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「骨髄性白血病」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「白血病」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -48,6 +48,22 @@ last_modified_at: 2026-12-24
 </div>
 
 ## 関連ニュース（50 件）
+
+### [白血病の治療機会が増えている今、若者は初期症状に注意を払う必要がある。](https://news.google.com/rss/articles/CBMilgFBVV95cUxObmQyaWdPZWVmMUF2MlNKSWd0N0JHN1l6VzI3b1BHcGZOSl93ckRUeDVseXJTcjFBNUYxV1dPMjlteEVVX3VWbUlaNTJycjFSWUxpdk4yZ1BHOGUzRWs3c2g4NVFPY2Rkck5kT1pxaGFTMHZaeF9QNHQwTGJRcWFtTnVmVXpqdW9ZWFBneUs3UFB0VDNJcmc?oc=5)
+
+2026-12-25
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxObmQyaWdPZWVmMUF2MlNKSWd0N0JHN1l6VzI3b1BHcGZOSl93ckRUeDVseXJTcjFBNUYxV1dPMjlteEVVX3VWbUlaNTJycjFSWUxpdk4yZ1BHOGUzRWs3c2g4NVFPY2Rkck5kT1pxaGFTMHZaeF9QNHQwTGJRcWFtTnVmVXpqdW9ZWFBneUs3UFB0VDNJcmc?oc=5)
+
+---
+
+### [子どもの白血病、毒性の強い抗がん剤に「免疫療法」が安全に取って代わる](https://news.google.com/rss/articles/CBMiekFVX3lxTE1scFRmRnQtbjlEOU1obkotQXJiTFlGZlpxVXljRzJJREc2WURvOS1RUE1QWDRZeEtzQ25zRFlJTkpxejhHVWdWWFV6VWJVN1hRT3VQU3dfQzZJSzl6MGtvcWo5WmdkUnRDVi1GMlBiZjYwNXd1Y184Z0Z30gF_QVVfeXFMTXZuRDFkSFAwYWRYNXo4YTNNLV9JcnJUMlRNQnR6RDNYMkJBWlhnZVNKenhXbW1CUTM1YkpqZmhkZXBmMXBzRXFIcllmZTd1UDJYSXBqRHBmWjcyWFlidXR2T21ReFVPWVBxVGwzRk03cURveUdyTDBHcGc0WjhCaw?oc=5)
+
+2026-12-25
+
+出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiekFVX3lxTE1scFRmRnQtbjlEOU1obkotQXJiTFlGZlpxVXljRzJJREc2WURvOS1RUE1QWDRZeEtzQ25zRFlJTkpxejhHVWdWWFV6VWJVN1hRT3VQU3dfQzZJSzl6MGtvcWo5WmdkUnRDVi1GMlBiZjYwNXd1Y184Z0Z30gF_QVVfeXFMTXZuRDFkSFAwYWRYNXo4YTNNLV9JcnJUMlRNQnR6RDNYMkJBWlhnZVNKenhXbW1CUTM1YkpqZmhkZXBmMXBzRXFIcllmZTd1UDJYSXBqRHBmWjcyWFlidXR2T21ReFVPWVBxVGwzRk03cURveUdyTDBHcGc0WjhCaw?oc=5)
+
+---
 
 ### [「急性骨髄性白血病」の初期症状は風邪に似ている？見逃したくない“前兆”](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBndTJqR3B3Zk1oYzM4LVByVklvem1wOVdYQ3FUVl9tNnlfaTF1VjNBWHZfUlJ0V2RpWGhFbThLQXpKblpna19SeUJxbjZSX0tKeDZVbEJzNno2M3g5cEVn?oc=5)
 
@@ -86,6 +102,14 @@ last_modified_at: 2026-12-24
 2026-12-21
 
 出典: [Infoseek](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xTXlibzVIZlQzcmRLeUxpS1l6dWR0MWtpb0xrbUZFaFhwNU5PNkdXbG1yMDZCMVZNdEZGMXROYk56SnFtcjVKT3BoRkVKcm5RSlcxTlBza0w1ZVdxVGRF0gFkQVVfeXFMTjEtVU1ZdUNVLUtZTjhqREtab244R285Rk1XWUdITW9tdzRzUUNKZ1F4djNTX2NoZW5YN0N5R19oWXRPOVRpWjZQOW1UVnZpYjU0STZZZEJMalhsLWhJRzZHaFdfYw?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DT0RWSi1iT2lKM2JvNGUxdnFYLTNpbG1PZ3RYVWRPcG5rYUNHY3ZqaWl5aFhidmNnSlRPanNIam8tcXJTYVJmOGlnUjB6VTFJMXFjMEhYT1ZrUGpuWVVB?oc=5) · [財経新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE14aVc1aWZmZUw3dTg0bkJuSTlBWTIxMWxZNU1ucFRINzJhY1Z4cWk5ZWRSYzcxYlphYVJvQ2o0NVQ5RDFiU3pqMVVaTmR1ZVV2WDV4TQ?oc=5)
+
+---
+
+### [【第36回】血液がん知っとかナイト「ホジキンリンパ腫」開催のご案内](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fSkpOV2R5ckg3Ul8xTkhwMERqMUZVaVRzVmg5eDNFUVdkcnFjcEgwb0VwbEFsODF6cVZ3M2lldW82ZUxRVkJxMHlzdE01ZjM2WnRNbHlPM1BlZw?oc=5)
+
+2026-12-21
+
+出典: [オリコンニュース](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fSkpOV2R5ckg3Ul8xTkhwMERqMUZVaVRzVmg5eDNFUVdkcnFjcEgwb0VwbEFsODF6cVZ3M2lldW82ZUxRVkJxMHlzdE01ZjM2WnRNbHlPM1BlZw?oc=5)
 
 ---
 
@@ -422,30 +446,6 @@ last_modified_at: 2026-12-24
 2026-12-07
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiugFBVV95cUxNd2lUWWZQNDF3X0k4YXlBYXB2cV92RFFZVmFZQUttM05NczNzY0JaT181QnpqQ1BPVnlDdlpPN3RFTVl5T2JQVFN5bnQ1WDhrXzlsa3VGQkFma2VERy1YWUpsMUFRcHVtLWxHSDRkU3A5aHhfc1JsUE52UnVKUW40ODNxcTJPUzJRMzVUVnRkZ0wwLXRVNlVETHlxVEY3TkZVQTBzRmJUQWNGbHEwLUNXb2tTRVlXektvZFE?oc=5)
-
----
-
-### [白血病の治療中に数々の心ない言葉を浴びせられたハウ・ホアンさんが、声を上げた。](https://news.google.com/rss/articles/CBMinAFBVV95cUxOSXhQYWNwS2stSlc0T2lZRTdyUlJvcjd5YnJ2bzE4ZWdTVl9iSTJGNkxmUDRCc1Z0YWlaOThnUzZBc1NmZ09ubllfSWkyem1fM2pObmhudGhjNEdjWWgtZUxLSEJtTkR1d1FyUHlIYmw3MTR1SmloYjBYVG5iczl6dl81Y1FpTlY1WGNmQXljUnRabXBpb25EZXNqZTY?oc=5)
-
-2026-12-07
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxOSXhQYWNwS2stSlc0T2lZRTdyUlJvcjd5YnJ2bzE4ZWdTVl9iSTJGNkxmUDRCc1Z0YWlaOThnUzZBc1NmZ09ubllfSWkyem1fM2pObmhudGhjNEdjWWgtZUxLSEJtTkR1d1FyUHlIYmw3MTR1SmloYjBYVG5iczl6dl81Y1FpTlY1WGNmQXljUnRabXBpb25EZXNqZTY?oc=5)
-
----
-
-### [Pageant Aficionadoの報道によると、TikTokerのダン・タイが白血病との闘病の末、23歳で亡くなった。](https://news.google.com/rss/articles/CBMitAFBVV95cUxOSzIycUZ1d3MteFh0R295cGxBYXZ5cklFUWNpY2h5OFlnY2Y5Y1RCcmJTbHdTdWY4RVotUkZ2cFFPNFA4NWZfNS00YmhlZW1DXzhtVV9KSjdVQ0FXZENOT3lpZmh6ZGZyaVkxNjFGb1dPTFloclRzM2t5M0hoVndaOWtOeDJGZVdNZEJpLURVRU5qZWNNU3JQTjZfNXQ2ejVnVlFmWWgxWnh3SGFfbXp4SVZZV1g?oc=5)
-
-2026-12-07
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxOSzIycUZ1d3MteFh0R295cGxBYXZ5cklFUWNpY2h5OFlnY2Y5Y1RCcmJTbHdTdWY4RVotUkZ2cFFPNFA4NWZfNS00YmhlZW1DXzhtVV9KSjdVQ0FXZENOT3lpZmh6ZGZyaVkxNjFGb1dPTFloclRzM2t5M0hoVndaOWtOeDJGZVdNZEJpLURVRU5qZWNNU3JQTjZfNXQ2ejVnVlFmWWgxWnh3SGFfbXp4SVZZV1g?oc=5)
-
----
-
-### [TikTokerのダン・タイが白血病のため23歳で死去：皮膚に現れる見落としやすい兆候。](https://news.google.com/rss/articles/CBMinwFBVV95cUxNX0Z0QTFzdW9jVWZyRDlZeDQzRVp1cG02SlRFR3R4V0ROczB0ZTdLdUFIa2lkdjZDOE9SY0NMMDNXazQzZzJicEpNU2tYMFlhT001bU50QVpTRzdORkpoZmJLZmZXZGEtRHplQVVYOFlCRGxEWVlWa2xlWHRpbFFFMXVtaEpkTTV4MmZSa1BvQS1pUjAxSTVJU00yWWx0Mkk?oc=5)
-
-2026-12-07
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNX0Z0QTFzdW9jVWZyRDlZeDQzRVp1cG02SlRFR3R4V0ROczB0ZTdLdUFIa2lkdjZDOE9SY0NMMDNXazQzZzJicEpNU2tYMFlhT001bU50QVpTRzdORkpoZmJLZmZXZGEtRHplQVVYOFlCRGxEWVlWa2xlWHRpbFFFMXVtaEpkTTV4MmZSa1BvQS1pUjAxSTVJU00yWWx0Mkk?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Ozenoxacin に関するニュースは？">
-<strong>Ozenoxacin</strong> には現在 <strong>31 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>Ozenoxacin</strong> には現在 <strong>35 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-25
 <p><a href="{{ '/drugs/ozenoxacin/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（31 件）
+## 関連ニュース（35 件）
+
+### [中央地域および中央高地地域で、過去50年間で最低のマラリア感染者数を記録した。](https://news.google.com/rss/articles/CBMikAFBVV95cUxQTmViYUVfbVNoV0JabHlMcndMcWNENTZqMGtiNjljZzRJUks4NFFWZXE1eWx0UDJudUZrWGhKdUtURTgwYXIzWDdva2xMaFFUU1hnNlJBcUZ3VlM4d2NBaEhMZWtKM3VLT0JWcXZkeExLWElDQ2Fqdm5xWkVuZ1g0eDJFV1I4bUpiMmszb3JlOWc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">マラリア</span>
+
+<span class="news-basis">対応：「マラリア」→ 予測適応症「マラリア (malaria)」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQTmViYUVfbVNoV0JabHlMcndMcWNENTZqMGtiNjljZzRJUks4NFFWZXE1eWx0UDJudUZrWGhKdUtURTgwYXIzWDdva2xMaFFUU1hnNlJBcUZ3VlM4d2NBaEhMZWtKM3VLT0JWcXZkeExLWElDQ2Fqdm5xWkVuZ1g0eDJFV1I4bUpiMmszb3JlOWc?oc=5)
+
+---
 
 ### [不妊の原因の一つ「PCOS」が「PMOS」に名称変更、なぜ？　当てはまる基準は？(ナショナル ジオグラフィック日本版)](https://news.yahoo.co.jp/articles/be959f1935505459f0cefda67be58b6a16fc86ed?source=rss)
 
@@ -42,6 +52,36 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/be959f1935505459f0cefda67be58b6a16fc86ed?source=rss)
+
+---
+
+### [Malaria cases and deaths rose in 2025 as funding gaps persisted, WHO says - The Japan Times Alpha Online](https://news.google.com/rss/articles/CBMiekFVX3lxTE1JWWE3dGpobUF4T0xzeXA4LUl3SDhjYTE2LUQwZm93dERBRnlHMkxJQ24tU2ZWUl90Z21qUWZxbENpWWVTcEJfb05yd2VNdG5xWWVxZ3A2YmdaQno4b0pYQVpxcHFOMVFOQjRTa09ERG9DWWxQWElMMWZ3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">対応：「malaria」→ 予測適応症「マラリア (malaria)」（L5）</span>
+
+出典: [The Japan Times Alpha Online](https://news.google.com/rss/articles/CBMiekFVX3lxTE1JWWE3dGpobUF4T0xzeXA4LUl3SDhjYTE2LUQwZm93dERBRnlHMkxJQ24tU2ZWUl90Z21qUWZxbENpWWVTcEJfb05yd2VNdG5xWWVxZ3A2YmdaQno4b0pYQVpxcHFOMVFOQjRTa09ERG9DWWxQWElMMWZ3?oc=5)
+
+---
+
+### [【マラリア推計死者63万4,000人へ再増加】――世界保健機関が鳴らす「資金60億ドル不足」と「薬剤耐性」の静かな危機](https://news.google.com/rss/articles/CBMiO0FVX3lxTE16UGl0OVBpU1FHX19hbWlzakkyR1pBbEk3VzZ3NkluZmdhXzhORzAzRi00eE9OeFNQY2Iw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">マラリア</span>
+
+<span class="news-basis">対応：「マラリア」→ 予測適応症「マラリア (malaria)」（L5）</span>
+
+出典: [Howl.link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE16UGl0OVBpU1FHX19hbWlzakkyR1pBbEk3VzZ3NkluZmdhXzhORzAzRi00eE9OeFNQY2Iw?oc=5)
+
+---
+
+### [【独自】精神疾患の日本兵に感染人体実験 蚊用意、マラリア発症](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb1VlY0pDdkJsOXh5WUJVRDhiME9ZUkNTcHF4UjdlQmpBdHpvdlRXeEYxME5IVUFIekZ3MW5TWjliMFc1MmZZc1ItQ1pTczl4UWV0X2szVGxHN09PZGNHaTUwd1ZKMHpDVGJPVjRsRlU0OHhpYmpzMjdJZExITXdxUVNHNXZvb3h5?oc=5)
+
+2026-12-20 <span class="news-indication-tag">マラリア</span>
+
+<span class="news-basis">対応：「マラリア」→ 予測適応症「マラリア (malaria)」（L5）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb1VlY0pDdkJsOXh5WUJVRDhiME9ZUkNTcHF4UjdlQmpBdHpvdlRXeEYxME5IVUFIekZ3MW5TWjliMFc1MmZZc1ItQ1pTczl4UWV0X2szVGxHN09PZGNHaTUwd1ZKMHpDVGJPVjRsRlU0OHhpYmpzMjdJZExITXdxUVNHNXZvb3h5?oc=5)
 
 ---
 

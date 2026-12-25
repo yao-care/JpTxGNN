@@ -38,6 +38,46 @@ last_modified_at: 2026-12-25
 
 ## 関連ニュース（50 件）
 
+### [美しい！ キャサリン皇太子妃の2026年「BESTファッション」を振り返り(25ans（ヴァンサンカン）)](https://news.yahoo.co.jp/articles/7bff134e1733848ee8060e0fa2b4ff2e6130c597?source=rss)
+
+2026-12-25 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/7bff134e1733848ee8060e0fa2b4ff2e6130c597?source=rss)
+
+---
+
+### [白血病の治療機会が増えている今、若者は初期症状に注意を払う必要がある。](https://news.google.com/rss/articles/CBMilgFBVV95cUxObmQyaWdPZWVmMUF2MlNKSWd0N0JHN1l6VzI3b1BHcGZOSl93ckRUeDVseXJTcjFBNUYxV1dPMjlteEVVX3VWbUlaNTJycjFSWUxpdk4yZ1BHOGUzRWs3c2g4NVFPY2Rkck5kT1pxaGFTMHZaeF9QNHQwTGJRcWFtTnVmVXpqdW9ZWFBneUs3UFB0VDNJcmc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">慢性骨髄性白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxObmQyaWdPZWVmMUF2MlNKSWd0N0JHN1l6VzI3b1BHcGZOSl93ckRUeDVseXJTcjFBNUYxV1dPMjlteEVVX3VWbUlaNTJycjFSWUxpdk4yZ1BHOGUzRWs3c2g4NVFPY2Rkck5kT1pxaGFTMHZaeF9QNHQwTGJRcWFtTnVmVXpqdW9ZWFBneUs3UFB0VDNJcmc?oc=5)
+
+---
+
+### [子どもの白血病、毒性の強い抗がん剤に「免疫療法」が安全に取って代わる](https://news.google.com/rss/articles/CBMiekFVX3lxTE1scFRmRnQtbjlEOU1obkotQXJiTFlGZlpxVXljRzJJREc2WURvOS1RUE1QWDRZeEtzQ25zRFlJTkpxejhHVWdWWFV6VWJVN1hRT3VQU3dfQzZJSzl6MGtvcWo5WmdkUnRDVi1GMlBiZjYwNXd1Y184Z0Z30gF_QVVfeXFMTXZuRDFkSFAwYWRYNXo4YTNNLV9JcnJUMlRNQnR6RDNYMkJBWlhnZVNKenhXbW1CUTM1YkpqZmhkZXBmMXBzRXFIcllmZTd1UDJYSXBqRHBmWjcyWFlidXR2T21ReFVPWVBxVGwzRk03cURveUdyTDBHcGc0WjhCaw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）；「白血病」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiekFVX3lxTE1scFRmRnQtbjlEOU1obkotQXJiTFlGZlpxVXljRzJJREc2WURvOS1RUE1QWDRZeEtzQ25zRFlJTkpxejhHVWdWWFV6VWJVN1hRT3VQU3dfQzZJSzl6MGtvcWo5WmdkUnRDVi1GMlBiZjYwNXd1Y184Z0Z30gF_QVVfeXFMTXZuRDFkSFAwYWRYNXo4YTNNLV9JcnJUMlRNQnR6RDNYMkJBWlhnZVNKenhXbW1CUTM1YkpqZmhkZXBmMXBzRXFIcllmZTd1UDJYSXBqRHBmWjcyWFlidXR2T21ReFVPWVBxVGwzRk03cURveUdyTDBHcGc0WjhCaw?oc=5)
+
+---
+
+### [スピード感を大切に、脳転移の不安に寄り添う――NTT東日本関東病院 ガンマナイフセンターの取り組み](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5BOVB6Z2tFYkp4ZHNXRm1KZklqbHltdzZGeDdWcjdQUmlub3h2TXdHZmNGeWtOamJXN0dsX2c1REx1dGVhNjB6MXNwcWxGRktSOFE?oc=5)
+
+2026-12-25 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5BOVB6Z2tFYkp4ZHNXRm1KZklqbHltdzZGeDdWcjdQUmlub3h2TXdHZmNGeWtOamJXN0dsX2c1REx1dGVhNjB6MXNwcWxGRktSOFE?oc=5)
+
+---
+
 ### [高い人間ドックを受けたから安心は間違い？ 医師が教える、「がんで死なない」ための検診と暮らし方 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9mTmp4a01LNG1FU3N0T24tTmFhandwRnRVamJuTWZ6Qm5ZSldYMXRzUEhMbnF1UEVPeWxVUmVzbmhiWkhtX0JpUTgwb0pPM1FLQTNNRDQ4N180SE1WSW5fUG14MThidWI1UkQtTzBn?oc=5)
 
 2026-12-24 <span class="news-indication-tag">がん</span>
@@ -154,7 +194,7 @@ last_modified_at: 2026-12-25
 
 <span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFByRW51SExxY2ZTNGFVRjQwc2xqZHV4aVR0RTEwTzUxUjNqTGh3OVRwUE92T2VUcmdxUjI0WVdDUWdBTzY0bFBpWUZ2emxfS0pKMkQ5dy03WU9iYXNldGxIQzlxRllJZXNaNUY4d3hoRFh1RmhnT3dSY2J1RFBGRWM?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxQZVlOTGhCb25JLVRqbVVVSnZVdXR3b0FfcmthZHNELWtlZlhaTWZhMDN4RUhiT1p4bVNUMXl5M0t1ZUZVdHFqVVhqZi03SVhDRzdlMzkydUpLNnVMQ3AwaHhKanJOUDdCNGFfcnB5d05saGRVaF9fX05kcmpsVWdQMkp3SEs1dmxUVGhXeG1R?oc=5)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFByRW51SExxY2ZTNGFVRjQwc2xqZHV4aVR0RTEwTzUxUjNqTGh3OVRwUE92T2VUcmdxUjI0WVdDUWdBTzY0bFBpWUZ2emxfS0pKMkQ5dy03WU9iYXNldGxIQzlxRllJZXNaNUY4d3hoRFh1RmhnT3dSY2J1RFBGRWM?oc=5)
 
 ---
 
@@ -328,6 +368,16 @@ last_modified_at: 2026-12-25
 
 ---
 
+### [バリキャリ女医がパニック障害を乗り越えた実体験『キャリア・結婚・子育て・お金 がんばりすぎてパニックになったバリキャリ女医が自分をゆるめて人生を変えた方法』発売 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE92MFc1MmJlRGhTSmNpdW9vakZaRF9XakdhTy1haUJlcXJyaWN5T2RRdVRhLVlfSFByOW1GLXk0aUI3WHZIZlAwLWdrWDg1QmVTUXl4OEliYk5kSGxJWVBpZjJZdC1TLXNBYUhPcl93?oc=5)
+
+2026-12-23 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">パニック障害</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE92MFc1MmJlRGhTSmNpdW9vakZaRF9XakdhTy1haUJlcXJyaWN5T2RRdVRhLVlfSFByOW1GLXk0aUI3WHZIZlAwLWdrWDg1QmVTUXl4OEliYk5kSGxJWVBpZjJZdC1TLXNBYUhPcl93?oc=5)
+
+---
+
 ### [「酒は百薬の長」を信じていた人に残念な事実。ビール中ジョッキ半分でも上がる“がんのリスク”(All About)](https://news.yahoo.co.jp/articles/8aa2c673f7c5975807007084f9c647c271107ba5?source=rss)
 
 2026-12-22 <span class="news-indication-tag">がん</span>
@@ -485,56 +535,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
 
 出典: [CNET Japan](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GQ1lUTHFRbjRnNW9LTzVqU3pPSG0zM29Bb2luc2NGRk5fQTJWUUtqWk1EdWIxblBMRXNiQUxseXppblFNT1gtNHhfcFg2VGZxY0E?oc=5)
-
----
-
-### [見た目も見え方も変わる甲状腺眼症――患者さんの負担と早期診断の大切さ(Medical Note)](https://news.yahoo.co.jp/articles/19841c777fe45f9ad483d39834c7290417ee1493?source=rss)
-
-2026-12-22 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/19841c777fe45f9ad483d39834c7290417ee1493?source=rss)
-
----
-
-### [初期前立腺がんで監視療法中に、PSA値が上昇した70代男性　手術か放射線療法か　がん電話相談から(産経新聞)](https://news.yahoo.co.jp/articles/751cdfbe19173a9b0cfa8cfec60005846f962001?source=rss)
-
-2026-12-22 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">前立腺がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/751cdfbe19173a9b0cfa8cfec60005846f962001?source=rss)
-
----
-
-### [日本肺がん市場、2035年に137億8,063万米ドルへ拡大予測 個別化医療と次世代抗がん剤が変える製薬・医療産業の成長戦略](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqR3l4SGZ3TkZKVThrQXNWamV3WG1nTHh2UFlaa3dTcHNBM1VSd1FNZTN6MWk1cDdMWjV1dm1LZHdGeUlwWkVBdmpzTU1ZT1U?oc=5)
-
-2026-12-22 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肺がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [アットプレス](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqR3l4SGZ3TkZKVThrQXNWamV3WG1nTHh2UFlaa3dTcHNBM1VSd1FNZTN6MWk1cDdMWjV1dm1LZHdGeUlwWkVBdmpzTU1ZT1U?oc=5)
-
----
-
-### [日本肺がん市場、2035年に137億8,063万米ドルへ拡大予測 個別化医療と次世代抗がん剤が変える製薬・医療産業の成長戦略](https://news.google.com/rss/articles/CBMiT0FVX3lxTE42SG9OdjNXa1VCVnhaaFc2cWdaeDZITTJXMUdJclV5ZE1OeWhyRkJvT3BuX3lRQWJpOTEzME5UdFk1YzllNTJkS0ZwQ3pFS0k?oc=5)
-
-2026-12-22 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肺がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [Newscast.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTE42SG9OdjNXa1VCVnhaaFc2cWdaeDZITTJXMUdJclV5ZE1OeWhyRkJvT3BuX3lRQWJpOTEzME5UdFk1YzllNTJkS0ZwQ3pFS0k?oc=5)
-
----
-
-### [抗がん剤治療中の15歳のねこ　自分もつらいはずなのに……飼い主が「私はもう咳をしない」と心に誓った理由に涙(Hint](https://news.yahoo.co.jp/articles/7340ea4a9a52d68a50dfea6a906f7f3121847888?source=rss)
-
-2026-12-22 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/7340ea4a9a52d68a50dfea6a906f7f3121847888?source=rss)
 
 ---
 

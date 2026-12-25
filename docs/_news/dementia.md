@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "認知症 (dementia) に関する健康ニュース。ニュース 50 件、関連医薬品 1 件。"
 permalink: /news/dementia/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # 認知症 (dementia) 関連ニュース
@@ -32,11 +32,27 @@ last_modified_at: 2026-12-24
 
 ## 関連ニュース（50 件）
 
+### [50代からは認知症リスクに要注意！「脳のゴミ」をきれいに掃除するための睡眠新常識とは（HALMEK up）](https://news.google.com/rss/articles/CBMif0FVX3lxTFB3b0pHYTdtVmpYbmJWaE5uUW9feHlieGtWZ3hFb1A3c3RhbmxoeWtCVk9KWG5xZDBoUDhMSERIRzkwQjVXdnZPem5XU3BORjhyWHhDZVBRekdEYlp4Sm9RVHY1ODgzZnlwNm53a1ZyX2EzVDRJWGcyeVQ4QlNVeHc?oc=5)
+
+2026-12-25
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFB3b0pHYTdtVmpYbmJWaE5uUW9feHlieGtWZ3hFb1A3c3RhbmxoeWtCVk9KWG5xZDBoUDhMSERIRzkwQjVXdnZPem5XU3BORjhyWHhDZVBRekdEYlp4Sm9RVHY1ODgzZnlwNm53a1ZyX2EzVDRJWGcyeVQ4QlNVeHc?oc=5)
+
+---
+
 ### [「鎌田式！一生ボケない脳のつくり方」を3人にプレゼント](https://news.google.com/rss/articles/CBMiakFVX3lxTE5jMHV4d0ZYZWlEQWV4WnJIQXF4dXpYS1ZIVzJtejQ4aG83bVBzcEZqbG9wTnJhekwwanV2cGRYUDdhczJKQkwwcUpzNHdFRkVsNDI3QmZnV3lyQW9LR1BzRDgyVVZFY050Mnc?oc=5)
 
 2026-12-24
 
 出典: [日刊ゲンダイDIGITAL](https://news.google.com/rss/articles/CBMiakFVX3lxTE5jMHV4d0ZYZWlEQWV4WnJIQXF4dXpYS1ZIVzJtejQ4aG83bVBzcEZqbG9wTnJhekwwanV2cGRYUDdhczJKQkwwcUpzNHdFRkVsNDI3QmZnV3lyQW9LR1BzRDgyVVZFY050Mnc?oc=5)
+
+---
+
+### [筋トレ vs. 有酸素運動、認知症改善に効くのは？ 最新研究で判明 | 「脳を健康に保つ」トレーニング方法を紹介](https://news.google.com/rss/articles/CBMiU0FVX3lxTE81WC1VNHBWaUxfaG5vZDJZOU1pUUNzMDh0R1VXVDdUaEsyam5qSDc5UVVneDlCWmJrbVVBTm1OdTlUU0VqNFYtTTZhUXhqZHRrdW1R?oc=5)
+
+2026-12-23
+
+出典: [クーリエ・ジャポン](https://news.google.com/rss/articles/CBMiU0FVX3lxTE81WC1VNHBWaUxfaG5vZDJZOU1pUUNzMDh0R1VXVDdUaEsyam5qSDc5UVVneDlCWmJrbVVBTm1OdTlUU0VqNFYtTTZhUXhqZHRrdW1R?oc=5)
 
 ---
 
@@ -413,22 +429,6 @@ last_modified_at: 2026-12-24
 2026-12-06
 
 出典: [山陰中央新報デジタル](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KdVhRUVo4cFNRc0JRU1VXN0k4YTBaQU5PUTA4MnlrMFRabDdVTGRkcDZRT0xTTTNzcnBybzNYUVBDMkQ5NFJDZnJPem9PVUZ5QzZKUS04cDRMWFE?oc=5)
-
----
-
-### [［医療ルネサンス］認知症への対応＜２＞母の妄想 服薬で改善](https://news.google.com/rss/articles/CBMijwFBVV95cUxOT2w2d1gySzFMRGZkczFTNXVlS0s2Ny1iWTVEM015emplV1dtNnMyNnd6eEl5LXpDMGJubW9BZGdUSDF6N1BxWF9jUjB2ejNrV0x3Y202U0xkUEYwcmlFS055enlIbGdjTXpWVnVzZWlEREJjd0VRaHNtdkkydjBHb2c0TDUyWlVEUDRoRjVYcw?oc=5)
-
-2026-12-06
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxOT2w2d1gySzFMRGZkczFTNXVlS0s2Ny1iWTVEM015emplV1dtNnMyNnd6eEl5LXpDMGJubW9BZGdUSDF6N1BxWF9jUjB2ejNrV0x3Y202U0xkUEYwcmlFS055enlIbGdjTXpWVnVzZWlEREJjd0VRaHNtdkkydjBHb2c0TDUyWlVEUDRoRjVYcw?oc=5)
-
----
-
-### [認知症不明ゼロへ連携 家族ら全国組織、沖縄からも](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Id2s2TmdTS1YzQ2EybG53cnFOZjRMS1FQcGZBNTlKeUZSanNLWUxPT0c4OXZRazFKM1R5VmQ4N1RvM21tZVhwN0R1dlE3bWwyRktPdFpWOElsd0dBVGxMMA?oc=5)
-
-2026-12-06
-
-出典: [琉球新報デジタル](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Id2s2TmdTS1YzQ2EybG53cnFOZjRMS1FQcGZBNTlKeUZSanNLWUxPT0c4OXZRazFKM1R5VmQ4N1RvM21tZVhwN0R1dlE3bWwyRktPdFpWOElsd0dBVGxMMA?oc=5)
 
 ---
 

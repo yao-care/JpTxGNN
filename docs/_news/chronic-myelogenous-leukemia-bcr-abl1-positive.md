@@ -3,9 +3,9 @@ layout: default
 title: "慢性骨髄性白血病 (chronic myelogenous leukemia, bcr-abl1 positive) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "慢性骨髄性白血病 (chronic myelogenous leukemia, bcr-abl1 positive) に関する健康ニュース。ニュース 6 件、関連医薬品 5 件。"
+description: "慢性骨髄性白血病 (chronic myelogenous leukemia, bcr-abl1 positive) に関する健康ニュース。ニュース 7 件、関連医薬品 5 件。"
 permalink: /news/chronic-myelogenous-leukemia-bcr-abl1-positive/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # 慢性骨髄性白血病 (chronic myelogenous leukemia, bcr-abl1 positive) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="慢性骨髄性白血病 (chronic myelogenous leukemia, bcr-abl1 positive) に関するニュースは？">
-<strong>慢性骨髄性白血病 (chronic myelogenous leukemia, bcr-abl1 positive)</strong> には現在 <strong>6 件</strong>の関連ニュースと 5 件の関連医薬品があります。
+<strong>慢性骨髄性白血病 (chronic myelogenous leukemia, bcr-abl1 positive)</strong> には現在 <strong>7 件</strong>の関連ニュースと 5 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,15 @@ last_modified_at: 2026-12-24
 </ul>
 </div>
 
-## 関連ニュース（6 件）
+## 関連ニュース（7 件）
+
+### [白血病の治療機会が増えている今、若者は初期症状に注意を払う必要がある。](https://news.google.com/rss/articles/CBMilgFBVV95cUxObmQyaWdPZWVmMUF2MlNKSWd0N0JHN1l6VzI3b1BHcGZOSl93ckRUeDVseXJTcjFBNUYxV1dPMjlteEVVX3VWbUlaNTJycjFSWUxpdk4yZ1BHOGUzRWs3c2g4NVFPY2Rkck5kT1pxaGFTMHZaeF9QNHQwTGJRcWFtTnVmVXpqdW9ZWFBneUs3UFB0VDNJcmc?oc=5)
+
+2026-12-25
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxObmQyaWdPZWVmMUF2MlNKSWd0N0JHN1l6VzI3b1BHcGZOSl93ckRUeDVseXJTcjFBNUYxV1dPMjlteEVVX3VWbUlaNTJycjFSWUxpdk4yZ1BHOGUzRWs3c2g4NVFPY2Rkck5kT1pxaGFTMHZaeF9QNHQwTGJRcWFtTnVmVXpqdW9ZWFBneUs3UFB0VDNJcmc?oc=5)
+
+---
 
 ### [「急性骨髄性白血病」の初期症状は風邪に似ている？見逃したくない“前兆”](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBndTJqR3B3Zk1oYzM4LVByVklvem1wOVdYQ3FUVl9tNnlfaTF1VjNBWHZfUlJ0V2RpWGhFbThLQXpKblpna19SeUJxbjZSX0tKeDZVbEJzNno2M3g5cEVn?oc=5)
 

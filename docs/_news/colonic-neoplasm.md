@@ -33,6 +33,14 @@ last_modified_at: 2026-12-25
 
 ## 関連ニュース（50 件）
 
+### [17歳の患者の症例に基づき、医師たちは大腸がんの心配は中年になるまで待つべきではないと警告している。](https://news.google.com/rss/articles/CBMirwFBVV95cUxNZlU3dTNIMXRJNkJsZzNJTEtFOTlscEp0TVhlbzhaaWhWdnZYSkRTTHFKVjZNM3ZrSmdKeG01U2h2RURzbkhxRURNd2hmTXNJdUxGSVl6end2ZGptRkZNYXdJT2R5Mkd4NHVrTzUtc3RRNlhtWktUdHg4VVpjczdiQlBBUHZDdDZwbkhXc0VNcUx6UmhyMHFjc1ZId3FNb0d5THlpV05NNU1rc0NQaFlJ?oc=5)
+
+2026-12-25
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxNZlU3dTNIMXRJNkJsZzNJTEtFOTlscEp0TVhlbzhaaWhWdnZYSkRTTHFKVjZNM3ZrSmdKeG01U2h2RURzbkhxRURNd2hmTXNJdUxGSVl6end2ZGptRkZNYXdJT2R5Mkd4NHVrTzUtc3RRNlhtWktUdHg4VVpjczdiQlBBUHZDdDZwbkhXc0VNcUx6UmhyMHFjc1ZId3FNb0d5THlpV05NNU1rc0NQaFlJ?oc=5)
+
+---
+
 ### [17歳で大腸がんと診断された。](https://news.google.com/rss/articles/CBMibEFVX3lxTE56TDEwM0hRQXI0TWROcWo4RzdydWVENUtBdGV4cXo0dFlTM1dVeXdHZG85N1IzSHJ6M0tPZVRxcE44b2g2ZXJFMC1YR2xVWW15RHVhSkt6YUlPQXNrdzhQbmJhUU93SGF4M3ExVA?oc=5)
 
 2026-12-25
@@ -69,7 +77,7 @@ last_modified_at: 2026-12-25
 
 2026-12-24
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFByRW51SExxY2ZTNGFVRjQwc2xqZHV4aVR0RTEwTzUxUjNqTGh3OVRwUE92T2VUcmdxUjI0WVdDUWdBTzY0bFBpWUZ2emxfS0pKMkQ5dy03WU9iYXNldGxIQzlxRllJZXNaNUY4d3hoRFh1RmhnT3dSY2J1RFBGRWM?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxQZVlOTGhCb25JLVRqbVVVSnZVdXR3b0FfcmthZHNELWtlZlhaTWZhMDN4RUhiT1p4bVNUMXl5M0t1ZUZVdHFqVVhqZi03SVhDRzdlMzkydUpLNnVMQ3AwaHhKanJOUDdCNGFfcnB5d05saGRVaF9fX05kcmpsVWdQMkp3SEs1dmxUVGhXeG1R?oc=5)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFByRW51SExxY2ZTNGFVRjQwc2xqZHV4aVR0RTEwTzUxUjNqTGh3OVRwUE92T2VUcmdxUjI0WVdDUWdBTzY0bFBpWUZ2emxfS0pKMkQ5dy03WU9iYXNldGxIQzlxRllJZXNaNUY4d3hoRFh1RmhnT3dSY2J1RFBGRWM?oc=5)
 
 ---
 
@@ -422,14 +430,6 @@ last_modified_at: 2026-12-25
 2026-12-12
 
 出典: [山陽新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTE96MkRqeEVBMzdsLURfWTVhZzR0bFN3Qlk2aFVrTU5RTTBuX0k3RW5VUTJxbVg2ZUJQMjdHNTgyNi1vdHpXb3pzVEF2R3MzZG5nbVdqLXVBdG4tOW1YN09kTFJXS2w4cWNtbFY0ano2dw?oc=5)
-
----
-
-### [その一歩が、いのちと毎日を守る。大腸がん検診の大切さを発信](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ucl8wSFdoRUNWcWRsX0R0LWdYSE5xRmRlbU9ZUlZVeDN6amtzYUFnY1N2ckpBTHJRRlRpN1hiYnJjUHNuaGlyZFRfVmoxZmFRWUxaNE9hSXo?oc=5)
-
-2026-12-12
-
-出典: [CLASSY.[クラッシィ]](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ucl8wSFdoRUNWcWRsX0R0LWdYSE5xRmRlbU9ZUlZVeDN6amtzYUFnY1N2ckpBTHJRRlRpN1hiYnJjUHNuaGlyZFRfVmoxZmFRWUxaNE9hSXo?oc=5)
 
 ---
 

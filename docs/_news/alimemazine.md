@@ -37,6 +37,26 @@ last_modified_at: 2026-12-25
 
 ## 関連ニュース（50 件）
 
+### [サボりだと思っていた夫の朝寝坊。風邪と診断されるもなかなかよくならず、血液検査をしてみたらバセドウ病が発覚して…【著者インタビュー】(ダ・ヴィンチWeb)](https://news.yahoo.co.jp/articles/820d67d06bc5835f94d705c43ca21de557421da3?source=rss)
+
+2026-12-25 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
+出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/820d67d06bc5835f94d705c43ca21de557421da3?source=rss)
+
+---
+
+### [白血病の治療機会が増えている今、若者は初期症状に注意を払う必要がある。](https://news.google.com/rss/articles/CBMilgFBVV95cUxObmQyaWdPZWVmMUF2MlNKSWd0N0JHN1l6VzI3b1BHcGZOSl93ckRUeDVseXJTcjFBNUYxV1dPMjlteEVVX3VWbUlaNTJycjFSWUxpdk4yZ1BHOGUzRWs3c2g4NVFPY2Rkck5kT1pxaGFTMHZaeF9QNHQwTGJRcWFtTnVmVXpqdW9ZWFBneUs3UFB0VDNJcmc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">慢性骨髄性白血病</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxObmQyaWdPZWVmMUF2MlNKSWd0N0JHN1l6VzI3b1BHcGZOSl93ckRUeDVseXJTcjFBNUYxV1dPMjlteEVVX3VWbUlaNTJycjFSWUxpdk4yZ1BHOGUzRWs3c2g4NVFPY2Rkck5kT1pxaGFTMHZaeF9QNHQwTGJRcWFtTnVmVXpqdW9ZWFBneUs3UFB0VDNJcmc?oc=5)
+
+---
+
 ### [「ただの風邪」と思えない...コロナ禍が残した健康不安](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rU3BodEhvRllyNGpzeHpEM2lNU3VWOWFILUpRaXltRkhUT0UtU2ltcF9wXzlMQ25iN1hEUXFfRkJ1VWMyVUpzdzFRWFEyNjlHVnRwMG5mX2lOUQ?oc=5)
 
 2026-12-25 <span class="news-indication-tag">風邪</span>
@@ -44,6 +64,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「風邪」→ 既存の適応症</span>
 
 出典: [ニューズウィーク日本版](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rU3BodEhvRllyNGpzeHpEM2lNU3VWOWFILUpRaXltRkhUT0UtU2ltcF9wXzlMQ25iN1hEUXFfRkJ1VWMyVUpzdzFRWFEyNjlHVnRwMG5mX2lOUQ?oc=5)
+
+---
+
+### [おたふく風邪の予防接種を積極的に受けましょう。](https://news.google.com/rss/articles/CBMidEFVX3lxTFBvTUV1TGZwMTRqZGo5aE1jVlg5aklqbDB6MldkZWVRSGN3T29Ma3R6d1dtckZQVUlwSXEyTWZFOWEtQ2hfRDQ2THBFbW1yWS1FY0htNEpXeW1lNm5hTFYxLU5jZFpfYXZ4cVVUYmJXOXdyMmoz?oc=5)
+
+2026-12-25 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMidEFVX3lxTFBvTUV1TGZwMTRqZGo5aE1jVlg5aklqbDB6MldkZWVRSGN3T29Ma3R6d1dtckZQVUlwSXEyTWZFOWEtQ2hfRDQ2THBFbW1yWS1FY0htNEpXeW1lNm5hTFYxLU5jZFpfYXZ4cVVUYmJXOXdyMmoz?oc=5)
 
 ---
 
@@ -504,36 +534,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
 
 出典: [日本経済新聞](https://news.google.com/rss/articles/CBMibEFVX3lxTE9mLU5CQVo1dW9maXJpMUttT05GWUZJQTBkbG94SUdjOFRaYUg2by1vN2kzeVdTQ3lPVTZpX01KUVh5THdhYk5hcHE1VjJmWldDX0EzXzFuMDRwbGhGNWdfblNULVpydnB1OW5vaw?oc=5)
-
----
-
-### [おたふくかぜ、定期接種へ 27年度、RS抗体薬も](https://news.google.com/rss/articles/CBMia0FVX3lxTFBNeXRTWld5Z25vZ19Db2hYMmRLV25pWTN4VGN6Qlk4em1NcFFsR2hKV3Njc1ZDSE1rYi1saHM0NnY1c2R0WkgySFRReDd0c1B0aFdIZUQta1VnVG0tS3RvTUhLM3lENEdyWVpv?oc=5)
-
-2026-12-14 <span class="news-indication-tag">かぜ</span>
-
-<span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
-
-出典: [信濃毎日新聞デジタル](https://news.google.com/rss/articles/CBMia0FVX3lxTFBNeXRTWld5Z25vZ19Db2hYMmRLV25pWTN4VGN6Qlk4em1NcFFsR2hKV3Njc1ZDSE1rYi1saHM0NnY1c2R0WkgySFRReDd0c1B0aFdIZUQta1VnVG0tS3RvTUhLM3lENEdyWVpv?oc=5)
-
----
-
-### [「風邪」への抗菌薬処方、原則算定不可へ／社会保険診療報酬支払基金｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lSXJnT2F5S3BWSTIxbmVveU12Y01QbEh3d285YmVvN2N4TmR2b2FIa0FwSXBCM2VnX2VvdmpJbU43T2ZzbW1hLThyMi15MjlUSEFoWDlPZUdtbk1NemFJ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
-
-出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lSXJnT2F5S3BWSTIxbmVveU12Y01QbEh3d285YmVvN2N4TmR2b2FIa0FwSXBCM2VnX2VvdmpJbU43T2ZzbW1hLThyMi15MjlUSEFoWDlPZUdtbk1NemFJ?oc=5)
-
----
-
-### [インフルエンザから早く復活したい。医師の教える「風邪の日に気をつけたい食事と行動」 - Business Insider Japan](https://news.google.com/rss/articles/CBMigwFBVV95cUxORnA3LWJvNXFJQUVrZ2NmQUYzTF9faDRmaFhldEQyc0NCNURCb0pQY3Njcy1KRmxLOEdDMXVDMlNqQWdqcENSQjVyUDBNaDZQNjVxc1pESnAwYkVDeF9zMVVQRV93UjAxbVB2TjRXQXpnbjNUcmF5X05xRDBqbUlEVTQ0RQ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
-
-出典: [Business Insider Japan](https://news.google.com/rss/articles/CBMigwFBVV95cUxORnA3LWJvNXFJQUVrZ2NmQUYzTF9faDRmaFhldEQyc0NCNURCb0pQY3Njcy1KRmxLOEdDMXVDMlNqQWdqcENSQjVyUDBNaDZQNjVxc1pESnAwYkVDeF9zMVVQRV93UjAxbVB2TjRXQXpnbjNUcmF5X05xRDBqbUlEVTQ0RQ?oc=5)
 
 ---
 

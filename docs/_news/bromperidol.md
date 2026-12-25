@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Bromperidol に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/bromperidol/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Bromperidol 関連ニュース
@@ -35,13 +35,23 @@ last_modified_at: 2026-12-24
 
 ## 関連ニュース（50 件）
 
+### [睡眠障害治療市場―2026年～2034年の世界市場規模、シェア、動向および成長に関するレポート](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwSzFXMEI5UWlmbUlHUWRMdGZvY2lBd1lQZ1hJdEZsdTU0U1Z1NDVSbm1QRW1DWU9jWDBnUnFUVEt6eEQzemxGRDAxZEdPZw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">睡眠障害</span>
+
+<span class="news-basis">対応：「睡眠障害」→ 予測適応症「不眠症 (insomnia (disease))」（L5）</span>
+
+出典: [アットプレス](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwSzFXMEI5UWlmbUlHUWRMdGZvY2lBd1lQZ1hJdEZsdTU0U1Z1NDVSbm1QRW1DWU9jWDBnUnFUVEt6eEQzemxGRDAxZEdPZw?oc=5)
+
+---
+
 ### [住宅街にエレキギターやラジオの騒音 傷害罪の61歳被告「半分は言いたいことある」起訴内容を一部否認 近隣住民らが不眠症や耳鳴症 京都地裁で初公判 | TBS NEWS DIG - TBS NEWS DIG](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WR1lUT0NXektNeDlpQnlQOGg3dEtUcXFKMjZORW41clYtXzY5YkNNN250aThFWUFKYXRDY05HMVNlR1N2a1BZaE5ibXN1eWVSdnpMczlodG51VlpF?oc=5)
 
 2026-12-24 <span class="news-indication-tag">不眠症</span>
 
 <span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L5）</span>
 
-出典: [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WR1lUT0NXektNeDlpQnlQOGg3dEtUcXFKMjZORW41clYtXzY5YkNNN250aThFWUFKYXRDY05HMVNlR1N2a1BZaE5ibXN1eWVSdnpMczlodG51VlpF?oc=5) · [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WYzlTcElUMGtrREZZU2xHWkNtazBLa3VzOWRXajg2TUt4UmlMNzZpaS1pcGJ1Tk5qRkZuOXNhalRhSERMbXVHT0pzU3BNVm1qWU9nTnJEODd1QQ?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFByMk5YWFFFTXVqREZRRnhnX24wNDdmcHN4SE5rM08yRjlwc1BxbVYzcUI4M1U3R2xzekh2d2JQTVJ2Z0x1MFhNLWQ5SzdmZVN4SV9sYWhPcWpwVUFCakZETTZRQWJHRTgtUGV3SGFVd2hDY0oyd3JKOUtDaG9pclU?oc=5)
+出典: [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WR1lUT0NXektNeDlpQnlQOGg3dEtUcXFKMjZORW41clYtXzY5YkNNN250aThFWUFKYXRDY05HMVNlR1N2a1BZaE5ibXN1eWVSdnpMczlodG51VlpF?oc=5)
 
 ---
 
@@ -522,16 +532,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L5）</span>
 
 出典: [Laodong.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNalFzYUxYM242bmtTTENoNGR5VmRmTi14V1JWdHVIcWVyYkE5cXY5Ym1vLWlCeUNfVXM4Z1o3YnNaaXJzbTlYVU92OE9lWnMzRi1GVGstSzczaUZEcnBqb0xDN3BTamtLQmdxQnBrVFBlS19uQVF1VjA3a2VSNzF3VjVJQXpWVllmSm9xYWJoUWVyT2JqSDlGZFNKajYtRUJaS0M5Wg?oc=5)
-
----
-
-### [イ・ユンジン、離婚後の睡眠障害と不安症を告白](https://news.google.com/rss/articles/CBMickFVX3lxTFBja05rUXlhSXcyQWtGXzZFS1VxYVdtYXA0UTh6Y1FidkY3YmFtQW5WNmgxaFJnTm9WbDEwVzFoSnJCOUNLWnVDcnk3SXZWSXJxeVpIX014cWdKTzRvalI1WXRXQ3U0TFV5R29KTk5mWXhDUQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">睡眠障害</span> <span class="news-indication-tag">不安症</span>
-
-<span class="news-basis">対応：「睡眠障害」→ 予測適応症「不眠症 (insomnia (disease))」（L5）</span>
-
-出典: [www.famtimes.co.kr](https://news.google.com/rss/articles/CBMickFVX3lxTFBja05rUXlhSXcyQWtGXzZFS1VxYVdtYXA0UTh6Y1FidkY3YmFtQW5WNmgxaFJnTm9WbDEwVzFoSnJCOUNLWnVDcnk3SXZWSXJxeVpIX014cWdKTzRvalI1WXRXQ3U0TFV5R29KTk5mWXhDUQ?oc=5)
 
 ---
 

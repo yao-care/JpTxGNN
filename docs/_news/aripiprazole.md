@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "エビリファイ錠１ｍｇ（選） に関する健康ニュース。予測適応症 8 件。"
 permalink: /news/aripiprazole/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # エビリファイ錠１ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="エビリファイ錠１ｍｇ（選） に関するニュースは？">
-<strong>エビリファイ錠１ｍｇ（選）</strong> には現在 <strong>34 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
+<strong>エビリファイ錠１ｍｇ（選）</strong> には現在 <strong>35 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/aripiprazole/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（34 件）
+## 関連ニュース（35 件）
 
 ### [成人のうつ病：間違った方法で「治そう」としないでください。](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSXYyc2VNZUFwSFVnTXJ1UkpsYW1ZRTFUd3NPME5RUjA0eVJyZC02SVl2SExXV3kySlJSQXR5ZTBDR0FIcjhLZ3MyV21DdmVMdFhZOFBhS1laR3VBLWdGcTFtMU05c3FmWWowMGhfV1VTS3lQMTc0b1hwTlBreHh4UmJhUEpsTFdJZGc?oc=5)
 
@@ -49,6 +49,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSXYyc2VNZUFwSFVnTXJ1UkpsYW1ZRTFUd3NPME5RUjA0eVJyZC02SVl2SExXV3kySlJSQXR5ZTBDR0FIcjhLZ3MyV21DdmVMdFhZOFBhS1laR3VBLWdGcTFtMU05c3FmWWowMGhfV1VTS3lQMTc0b1hwTlBreHh4UmJhUEpsTFdJZGc?oc=5)
+
+---
+
+### [美勇士、うつ病とパニック障害を公表 ラジオ局のトイレに約6時間…追い詰められ下した決断に母アン・ルイス「泣いて喜んでました」](https://news.google.com/rss/articles/CBMidEFVX3lxTE1zQnBDX1pEWnVjLWExYzQxVU1iNlo0dnNCR1FXamVKeUVJd2FFQnV4YU1pNDVGbnRLTHMtRWFYSXlLdTFTMnlaMU9mck1BSThUNm04NVQxZTFrSFpoVmZuT0hscHZxYWluZS10R0t0Zms3Z09X?oc=5)
+
+2026-12-22 <span class="news-indication-tag">うつ病</span> <span class="news-indication-tag">パニック障害</span>
+
+<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMidEFVX3lxTE1zQnBDX1pEWnVjLWExYzQxVU1iNlo0dnNCR1FXamVKeUVJd2FFQnV4YU1pNDVGbnRLTHMtRWFYSXlLdTFTMnlaMU9mck1BSThUNm04NVQxZTFrSFpoVmZuT0hscHZxYWluZS10R0t0Zms3Z09X?oc=5)
 
 ---
 

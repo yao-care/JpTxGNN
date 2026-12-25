@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Empagliflozin に関する健康ニュース。予測適応症 3 件。"
 permalink: /news/empagliflozin/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Empagliflozin 関連ニュース
@@ -36,6 +36,16 @@ last_modified_at: 2026-12-24
 </div>
 
 ## 関連ニュース（50 件）
+
+### [「強化版」地中海食に運動とサポートを足すと糖尿病リスクが31%も減る](https://news.google.com/rss/articles/CBMizwFBVV95cUxNMFhYYnotcTR6aDZzb1dSc0NieDlnMy1qdEpGcFlnRE5SNzE0TEd4emlXX012TVhhaVZRS1loeVhUY2dpNUxKbzNhX1UtWUZNNmVvQ2czRllGTTRlVUJQUHdiSTNvaFJhdjJVMW10c00zU09zZERZLXZUYnFKdFdpNnl0bUNCQnhSNGdaV2k1NGV5TUNKbjhObnZWaDRDX1hmckY5N3pSdUJpMVRGRFYtdS11Qm5wOW9uS2ExWHFLMWxsd0NPVEJNMmZMdnpLWk3SAX9BVV95cUxPTmo4ZFFLU2FfREdUVU9FQ0p0b1ZGNzN0aWFlTzFVdkFSMVZISVdxMGFIMkh2bU8yN09iZXhHV2trZ2RhME1aR211WjZfMDFMZnpoQ0xxa0c3ZzVxZVRYSVN6dWxsZGhUUEhOaU5MRHFDVk42YnRQSGpwMGdxM0Nz?oc=5)
+
+2026-12-24 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMizwFBVV95cUxNMFhYYnotcTR6aDZzb1dSc0NieDlnMy1qdEpGcFlnRE5SNzE0TEd4emlXX012TVhhaVZRS1loeVhUY2dpNUxKbzNhX1UtWUZNNmVvQ2czRllGTTRlVUJQUHdiSTNvaFJhdjJVMW10c00zU09zZERZLXZUYnFKdFdpNnl0bUNCQnhSNGdaV2k1NGV5TUNKbjhObnZWaDRDX1hmckY5N3pSdUJpMVRGRFYtdS11Qm5wOW9uS2ExWHFLMWxsd0NPVEJNMmZMdnpLWk3SAX9BVV95cUxPTmo4ZFFLU2FfREdUVU9FQ0p0b1ZGNzN0aWFlTzFVdkFSMVZISVdxMGFIMkh2bU8yN09iZXhHV2trZ2RhME1aR211WjZfMDFMZnpoQ0xxa0c3ZzVxZVRYSVN6dWxsZGhUUEhOaU5MRHFDVk42YnRQSGpwMGdxM0Nz?oc=5)
+
+---
 
 ### [体に良さそうに見えて要注意？　血糖値が“急上昇”しやすい意外な飲み物ワースト3とは【糖尿病専門医が解説】(オトナンサー)](https://news.yahoo.co.jp/articles/c764f260a257214182f35b87dd89c364a108b37f?source=rss)
 
@@ -524,16 +534,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZYlgxOFlaTlNDWjVNVFNfaEkyRUwxZnl2Qkc4ajBCUXotSjh0ckN1dWprSWJJTzh3VDJfdzZnOFYzUmdKYlVUcURPQzNwUG5faTNjeTZkYldVUEZjeGZZ?oc=5)
-
----
-
-### [糖尿病の入院食が「角砂糖18個分」…血糖値478で緊急入院した作家に、病院が“大盛り白米”を出した根深い矛盾](https://news.google.com/rss/articles/CBMif0FVX3lxTFA4U1VqOGJiYW4wVV90ZmpRcTJuWHU0UFNWeEhlZTc0RzFkUEw0NDlkQ3NvUWtMSjd5YnVyUFY5Rkp3Zi11MTNXckNYNnF0X25RcVJRaDZvR3EyTE9qdUtzSXJhLWNtWXZ3VGtLZ2hZd2JJMmx2SDdmbXFPeTRYQmc?oc=5)
-
-2026-11-30 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFA4U1VqOGJiYW4wVV90ZmpRcTJuWHU0UFNWeEhlZTc0RzFkUEw0NDlkQ3NvUWtMSjd5YnVyUFY5Rkp3Zi11MTNXckNYNnF0X25RcVJRaDZvR3EyTE9qdUtzSXJhLWNtWXZ3VGtLZ2hZd2JJMmx2SDdmbXFPeTRYQmc?oc=5)
 
 ---
 

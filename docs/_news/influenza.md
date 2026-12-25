@@ -112,6 +112,14 @@ last_modified_at: 2026-12-25
 
 ---
 
+### [20代男性3人「はしか」感染 海外からの帰国後に発症 不特定多数と接触の可能性【長野】（abn長野朝日放送）](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVW1QdG1wT3FyNTlFRlBsYWhHVDJleTAzZUpCT2JTRkdKMmZTa1RxY2poRlJiN2h2QlFSQlpTX2lENktlcVdoTGd1eFRzUXNqdHFzbzE2cFB3UnFFSHVORi1qOHFINWpGRXN2NkNSUDgtUERfRmNFTkRLTjc5TjBEN21NWnpReDU3VUN1WkV3?oc=5)
+
+2026-12-19
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVW1QdG1wT3FyNTlFRlBsYWhHVDJleTAzZUpCT2JTRkdKMmZTa1RxY2poRlJiN2h2QlFSQlpTX2lENktlcVdoTGd1eFRzUXNqdHFzbzE2cFB3UnFFSHVORi1qOHFINWpGRXN2NkNSUDgtUERfRmNFTkRLTjc5TjBEN21NWnpReDU3VUN1WkV3?oc=5)
+
+---
+
 ### [ワクチン接種 ― インフルエンザ予防のための積極的な対策。](https://news.google.com/rss/articles/CBMifEFVX3lxTE9ZcEw5eDUtWkYwMTZtbWJjNDRoUktXTXk4R0hiMXRSMkdDdnNqODhoek9GVlp2WnpoeVhtWDZhVThRUkROVm80UWxOd01hZnlOQzVQVV82dU9JY2ZrSDI5U2REbTVuY1VvT0VDaDA4TEFxT2NJdFI1cFRiTmE?oc=5)
 
 2026-12-19
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-25
 2026-12-11
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMibkFVX3lxTE13eTFPRW1VMjZJb01ib1pYVmN0NllBazdncU42WFNRLVFZMUcxeHNUenBxM2VCQk10S2szWVNMZFMtWWNMN1E5czZMcVRQOEtLRHBpdDhhcmZ5SllaTDBXOWJONWhRUV9QaU9tZTlB?oc=5)
-
----
-
-### [歯みがきで感染症予防も!? お口のケアで「インフルエンザ」を防ぐ秘訣を専門医が解説！](https://news.google.com/rss/articles/CBMiY0FVX3lxTE85UHpUQWRuOUNfWnBsU2FRXzVEUGdBUTFFSEJhaVZiWVhzdEpKbU9EeXh6Q2p5T2hxSXVlVmVjZlNCSk12Z2NrV01UZHhwa2NXQnNfdmp3ZTVYWWNjR0s2bTd4aw?oc=5)
-
-2026-12-11
-
-出典: [SODANE](https://news.google.com/rss/articles/CBMiY0FVX3lxTE85UHpUQWRuOUNfWnBsU2FRXzVEUGdBUTFFSEJhaVZiWVhzdEpKbU9EeXh6Q2p5T2hxSXVlVmVjZlNCSk12Z2NrV01UZHhwa2NXQnNfdmp3ZTVYWWNjR0s2bTd4aw?oc=5)
 
 ---
 

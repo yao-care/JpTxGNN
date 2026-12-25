@@ -148,6 +148,16 @@ last_modified_at: 2026-12-25
 
 ---
 
+### [20代男性3人「はしか」感染 海外からの帰国後に発症 不特定多数と接触の可能性【長野】（abn長野朝日放送）](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVW1QdG1wT3FyNTlFRlBsYWhHVDJleTAzZUpCT2JTRkdKMmZTa1RxY2poRlJiN2h2QlFSQlpTX2lENktlcVdoTGd1eFRzUXNqdHFzbzE2cFB3UnFFSHVORi1qOHFINWpGRXN2NkNSUDgtUERfRmNFTkRLTjc5TjBEN21NWnpReDU3VUN1WkV3?oc=5)
+
+2026-12-19 <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVW1QdG1wT3FyNTlFRlBsYWhHVDJleTAzZUpCT2JTRkdKMmZTa1RxY2poRlJiN2h2QlFSQlpTX2lENktlcVdoTGd1eFRzUXNqdHFzbzE2cFB3UnFFSHVORi1qOHFINWpGRXN2NkNSUDgtUERfRmNFTkRLTjc5TjBEN21NWnpReDU3VUN1WkV3?oc=5)
+
+---
+
 ### [ワクチン接種 ― インフルエンザ予防のための積極的な対策。](https://news.google.com/rss/articles/CBMifEFVX3lxTE9ZcEw5eDUtWkYwMTZtbWJjNDRoUktXTXk4R0hiMXRSMkdDdnNqODhoek9GVlp2WnpoeVhtWDZhVThRUkROVm80UWxOd01hZnlOQzVQVV82dU9JY2ZrSDI5U2REbTVuY1VvT0VDaDA4TEFxT2NJdFI1cFRiTmE?oc=5)
 
 2026-12-19 <span class="news-indication-tag">インフルエンザ</span>
@@ -525,16 +535,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdW9PdmU0bWRFV19iamF3WU5kWk9ldnZLTFlGRVdwMWg3ejFGUFNNYVRRYkZyX01KYzZ0RUhTcmZwRzRGZWU4VHlQbFkwaElndDRTdS1iVEl0TVVFUnlYeE0zd2NRS2VhbjJkNUo5YjAyZlVLYW9JV2pVWG5UYnlFYmdYYmhXSTJO?oc=5)
-
----
-
-### [【闘病】突然歩けなくなった原因は『若年性パーキンソン病』 目と鼻の先のコンビニに5分以上…(メディカルドック)](https://news.yahoo.co.jp/articles/53f9f9324d3909f09854c57a69a5d668dee443a1?source=rss)
-
-2026-12-12 <span class="news-indication-tag">パーキンソン病</span> <span class="news-indication-tag">若年性パーキンソン病</span>
-
-<span class="news-basis">対応：「パーキンソン病」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/53f9f9324d3909f09854c57a69a5d668dee443a1?source=rss)
 
 ---
 

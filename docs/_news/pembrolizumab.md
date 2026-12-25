@@ -53,6 +53,16 @@ last_modified_at: 2026-12-25
 
 ---
 
+### [2月26日にホジキンリンパ腫のオンラインセミナー - Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBmVEFtVklocnE0Z01qeWR6Nm52STlBODBldTJ4SUR3M3IySDUxVXM2T1RwMW1GZ181dGloaUt6S1RKeDZWNUhR?oc=5)
+
+2026-12-25 <span class="news-indication-tag">ホジキンリンパ腫</span>
+
+<span class="news-basis">対応：「ホジキンリンパ腫」→ 既存の適応症</span>
+
+出典: [Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBmVEFtVklocnE0Z01qeWR6Nm52STlBODBldTJ4SUR3M3IySDUxVXM2T1RwMW1GZ181dGloaUt6S1RKeDZWNUhR?oc=5)
+
+---
+
 ### [非小細胞肺癌（ドライバー遺伝子陽性）［私の治療］](https://news.google.com/rss/articles/CBMiYEFVX3lxTE00LWE5dmx4bUhnc0hra3lsUjR2ME1MRXJfekl2QWRobEhuQmRnN0VmMTVlVkxwSEpCa3hSa2xxb0FkX2M4eXhMdEpubk9RNDRlRWp5WkNXdlAwS0hsNWtrQQ?oc=5)
 
 2026-12-24 <span class="news-indication-tag">小細胞肺癌</span>
@@ -120,6 +130,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「非小細胞肺がん」→ 既存の適応症</span>
 
 出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiSEFVX3lxTE51SnRMWF9zdk5meEFvYXNTT1dJRHZ4NVZnaTBGd3dTLWZoYUlCQmpKY2M1V1g5cGFTcTI2UDBES1hBMjVYMmJQeA?oc=5)
+
+---
+
+### [【第36回】血液がん知っとかナイト「ホジキンリンパ腫」開催のご案内](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fSkpOV2R5ckg3Ul8xTkhwMERqMUZVaVRzVmg5eDNFUVdkcnFjcEgwb0VwbEFsODF6cVZ3M2lldW82ZUxRVkJxMHlzdE01ZjM2WnRNbHlPM1BlZw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">血液がん</span> <span class="news-indication-tag">ホジキンリンパ腫</span>
+
+<span class="news-basis">対応：「ホジキンリンパ腫」→ 既存の適応症</span>
+
+出典: [オリコンニュース](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fSkpOV2R5ckg3Ul8xTkhwMERqMUZVaVRzVmg5eDNFUVdkcnFjcEgwb0VwbEFsODF6cVZ3M2lldW82ZUxRVkJxMHlzdE01ZjM2WnRNbHlPM1BlZw?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「非小細胞肺がん」→ 既存の適応症</span>
 
 出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9JMXN5b2dqa0g5OEwyTzMtUmVEeTBUUTYweGVSdWFZRTh3MWF5SnlxbXpwUGdBaGNfUFlyVld1bUQwS3lqUUhYRw?oc=5)
-
----
-
-### [Nuvation BioのTaldroz、英国で進行ROS1陽性非小細胞肺がんの治療薬として承認](https://news.google.com/rss/articles/CBMioAFBVV95cUxPMUltMDhyVmpRbnFoUEFTQlRvMjFzNFZMRnRKVUF5WDZwR1VDTG80aDVBYlRzQ3lVQ1lwTS10TVZXYzJuaV9kVC1xRmpBdE1lTGVCcHk0TlVoOTJDRWpZaUNHV2lXUFQwMUQ1NHh1eDRHTGVieGxhRnkzSjh3OWxmUXd6MDhPSlJSS0VrVUxKcVdJNnc0dVIzTDh2T3Q2aE9t?oc=5)
-
-2026-12-10 <span class="news-indication-tag">非小細胞肺がん</span>
-
-<span class="news-basis">対応：「非小細胞肺がん」→ 既存の適応症</span>
-
-出典: [Securities.io](https://news.google.com/rss/articles/CBMioAFBVV95cUxPMUltMDhyVmpRbnFoUEFTQlRvMjFzNFZMRnRKVUF5WDZwR1VDTG80aDVBYlRzQ3lVQ1lwTS10TVZXYzJuaV9kVC1xRmpBdE1lTGVCcHk0TlVoOTJDRWpZaUNHV2lXUFQwMUQ1NHh1eDRHTGVieGxhRnkzSjh3OWxmUXd6MDhPSlJSS0VrVUxKcVdJNnc0dVIzTDh2T3Q2aE9t?oc=5)
-
----
-
-### [メラノーマの浸潤・転移に伴うがん防御機構の不活性化を解明 - Science Tokyo](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhTXdGVHVEakY4TWlRdXBUVTNkMmhjVU56WVdEQzcyUWxuaDJISG9jMHI2Y3NyMlA0dEtyYjFLOENJSERrcWRXNjBnX09wRXpzMkRwRVdB?oc=5)
-
-2026-12-09 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">メラノーマ</span>
-
-<span class="news-basis">対応：「メラノーマ」→ 既存の適応症</span>
-
-出典: [Science Tokyo](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhTXdGVHVEakY4TWlRdXBUVTNkMmhjVU56WVdEQzcyUWxuaDJISG9jMHI2Y3NyMlA0dEtyYjFLOENJSERrcWRXNjBnX09wRXpzMkRwRVdB?oc=5)
 
 ---
 

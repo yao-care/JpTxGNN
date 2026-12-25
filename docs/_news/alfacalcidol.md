@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Alfacalcidol に関する健康ニュース。予測適応症 3 件。"
 permalink: /news/alfacalcidol/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Alfacalcidol 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Alfacalcidol に関するニュースは？">
-<strong>Alfacalcidol</strong> には現在 <strong>14 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
+<strong>Alfacalcidol</strong> には現在 <strong>13 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/alfacalcidol/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（14 件）
+## 関連ニュース（13 件）
 
 ### [「便秘と下痢」の両方がある人は“慢性腎臓病”のリスクが約1.24倍 なりやすい人の特徴を医師が解説(メディカルドック)](https://news.yahoo.co.jp/articles/5b4660fba28d764935cb461a82d2fe903b2c162a?source=rss)
 
@@ -164,16 +164,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">対応：「腎不全」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPR040TFQxTlBVZU9xekJwa2EzODY5NnNPOU5BSjFGZkhNVDZFd1M0VEF2ekdMWndvVi1ZMkFsMnhrRXl0NHNvbGRLWFdiUGRCbVJ3N0dGYlF2dTl6VzZJa2hWczVkczF6YXJQRFliU0s5dGJjVlRJQ2FQc3lBYjJoYURob0lldGMtQVZacTlYbHlUeVNSOUNj?oc=5)
-
----
-
-### [慢性腎臓病治療の効果を高めるため、腹膜透析技術を最新のものに更新する。](https://news.google.com/rss/articles/CBMingFBVV95cUxNZHppTXZoN0ZIRkkwUGl4c184SHpRVFNOcmhoa1lXd1RIZ2k1NWZhQ2ZYNjRQTmJJMHVCU2hTajFwVFNzZnFOZFJEd2M3WHByUUt6Y0g3Ukt6WE1yd2d3TWhxZ1VodXlnLXEyb3djUDFGX0NCMG92MUNNekdwMkpVZGRvNkJIWnpkVDk3ckxqdFRub0NkQW1oN1pvQjlsUQ?oc=5)
-
-2026-11-25 <span class="news-indication-tag">慢性腎臓病</span>
-
-<span class="news-basis">対応：「慢性腎臓病」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNZHppTXZoN0ZIRkkwUGl4c184SHpRVFNOcmhoa1lXd1RIZ2k1NWZhQ2ZYNjRQTmJJMHVCU2hTajFwVFNzZnFOZFJEd2M3WHByUUt6Y0g3Ukt6WE1yd2d3TWhxZ1VodXlnLXEyb3djUDFGX0NCMG92MUNNekdwMkpVZGRvNkJIWnpkVDk3ckxqdFRub0NkQW1oN1pvQjlsUQ?oc=5)
 
 ---
 

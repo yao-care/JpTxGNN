@@ -3,9 +3,9 @@ layout: default
 title: "マラリア (malaria) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "マラリア (malaria) に関する健康ニュース。ニュース 21 件、関連医薬品 2 件。"
+description: "マラリア (malaria) に関する健康ニュース。ニュース 25 件、関連医薬品 2 件。"
 permalink: /news/malaria/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # マラリア (malaria) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="マラリア (malaria) に関するニュースは？">
-<strong>マラリア (malaria)</strong> には現在 <strong>21 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>マラリア (malaria)</strong> には現在 <strong>25 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,39 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 関連ニュース（21 件）
+## 関連ニュース（25 件）
+
+### [中央地域および中央高地地域で、過去50年間で最低のマラリア感染者数を記録した。](https://news.google.com/rss/articles/CBMikAFBVV95cUxQTmViYUVfbVNoV0JabHlMcndMcWNENTZqMGtiNjljZzRJUks4NFFWZXE1eWx0UDJudUZrWGhKdUtURTgwYXIzWDdva2xMaFFUU1hnNlJBcUZ3VlM4d2NBaEhMZWtKM3VLT0JWcXZkeExLWElDQ2Fqdm5xWkVuZ1g0eDJFV1I4bUpiMmszb3JlOWc?oc=5)
+
+2026-12-25
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQTmViYUVfbVNoV0JabHlMcndMcWNENTZqMGtiNjljZzRJUks4NFFWZXE1eWx0UDJudUZrWGhKdUtURTgwYXIzWDdva2xMaFFUU1hnNlJBcUZ3VlM4d2NBaEhMZWtKM3VLT0JWcXZkeExLWElDQ2Fqdm5xWkVuZ1g0eDJFV1I4bUpiMmszb3JlOWc?oc=5)
+
+---
+
+### [Malaria cases and deaths rose in 2025 as funding gaps persisted, WHO says - The Japan Times Alpha Online](https://news.google.com/rss/articles/CBMiekFVX3lxTE1JWWE3dGpobUF4T0xzeXA4LUl3SDhjYTE2LUQwZm93dERBRnlHMkxJQ24tU2ZWUl90Z21qUWZxbENpWWVTcEJfb05yd2VNdG5xWWVxZ3A2YmdaQno4b0pYQVpxcHFOMVFOQjRTa09ERG9DWWxQWElMMWZ3?oc=5)
+
+2026-12-23
+
+出典: [The Japan Times Alpha Online](https://news.google.com/rss/articles/CBMiekFVX3lxTE1JWWE3dGpobUF4T0xzeXA4LUl3SDhjYTE2LUQwZm93dERBRnlHMkxJQ24tU2ZWUl90Z21qUWZxbENpWWVTcEJfb05yd2VNdG5xWWVxZ3A2YmdaQno4b0pYQVpxcHFOMVFOQjRTa09ERG9DWWxQWElMMWZ3?oc=5)
+
+---
+
+### [【マラリア推計死者63万4,000人へ再増加】――世界保健機関が鳴らす「資金60億ドル不足」と「薬剤耐性」の静かな危機](https://news.google.com/rss/articles/CBMiO0FVX3lxTE16UGl0OVBpU1FHX19hbWlzakkyR1pBbEk3VzZ3NkluZmdhXzhORzAzRi00eE9OeFNQY2Iw?oc=5)
+
+2026-12-23
+
+出典: [Howl.link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE16UGl0OVBpU1FHX19hbWlzakkyR1pBbEk3VzZ3NkluZmdhXzhORzAzRi00eE9OeFNQY2Iw?oc=5)
+
+---
+
+### [【独自】精神疾患の日本兵に感染人体実験 蚊用意、マラリア発症](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb1VlY0pDdkJsOXh5WUJVRDhiME9ZUkNTcHF4UjdlQmpBdHpvdlRXeEYxME5IVUFIekZ3MW5TWjliMFc1MmZZc1ItQ1pTczl4UWV0X2szVGxHN09PZGNHaTUwd1ZKMHpDVGJPVjRsRlU0OHhpYmpzMjdJZExITXdxUVNHNXZvb3h5?oc=5)
+
+2026-12-20
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb1VlY0pDdkJsOXh5WUJVRDhiME9ZUkNTcHF4UjdlQmpBdHpvdlRXeEYxME5IVUFIekZ3MW5TWjliMFc1MmZZc1ItQ1pTczl4UWV0X2szVGxHN09PZGNHaTUwd1ZKMHpDVGJPVjRsRlU0OHhpYmpzMjdJZExITXdxUVNHNXZvb3h5?oc=5)
+
+---
 
 ### [多くの感染症は、複雑な病態へと発展する可能性がある。](https://news.google.com/rss/articles/CBMijAFBVV95cUxPakh2MGJBZFZVNlR2MVVNYjhsVEgxM3VIVkRSbGl6OG51alVsZUxmVXJFWW41ZXpzUV9CSVdfLXYwYmluTk9ZYTctTFRmOTNEYTVSUDdrZ0YwU01fZlJsRGx6b1dPcWhVcUlGZ2tsb21XT28wanBkbW8wTGQzUnViaURlQnJRMlJRNUNrUw?oc=5)
 
