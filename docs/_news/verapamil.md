@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ワソラン錠４０ｍｇ（選） に関する健康ニュース。予測適応症 6 件。"
 permalink: /news/verapamil/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # ワソラン錠４０ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="ワソラン錠４０ｍｇ（選） に関するニュースは？">
-<strong>ワソラン錠４０ｍｇ（選）</strong> には現在 <strong>32 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
+<strong>ワソラン錠４０ｍｇ（選）</strong> には現在 <strong>33 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/verapamil/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（32 件）
+## 関連ニュース（33 件）
+
+### [厳しい寒さが続く中、注意すべき5つの危険な神経疾患について警告が出されています。](https://news.google.com/rss/articles/CBMikAFBVV95cUxOaS1JSjQxVWNsZmZHRVgyemRydHVHR2tEaTJ3N2ltSUZJc0dmNUZzMmtlSE5fNVBYR1l6YXd0Z1FnYkd5Um80UlFudXN3WkVROU9yeGJmcGJaOEgtR21leVJnajYzVTViWmNORy1leEFkcTYxOUdPU3dtUThGemdXSmtaVnQ4MEJDLTVsSVdUd2w?oc=5)
+
+2026-12-25 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">心筋梗塞</span>
+
+<span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxOaS1JSjQxVWNsZmZHRVgyemRydHVHR2tEaTJ3N2ltSUZJc0dmNUZzMmtlSE5fNVBYR1l6YXd0Z1FnYkd5Um80UlFudXN3WkVROU9yeGJmcGJaOEgtR21leVJnajYzVTViWmNORy1leEFkcTYxOUdPU3dtUThGemdXSmtaVnQ4MEJDLTVsSVdUd2w?oc=5)
+
+---
 
 ### [サッカー元日本代表・三浦淳寛さんが「心筋梗塞」で手術 一般的な初期症状や前兆を医師が解説(メディカルドック)](https://news.yahoo.co.jp/articles/49e6380461ba03cf881e5ec4078330f7aca03e6b?source=rss)
 

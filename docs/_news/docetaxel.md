@@ -51,6 +51,16 @@ last_modified_at: 2026-12-25
 
 ---
 
+### [子どもの白血病、毒性の強い抗がん剤に「免疫療法」が安全に取って代わる](https://news.google.com/rss/articles/CBMie0FVX3lxTE5oT3k5dG5nM0VkenhNVnF6anBuaGJpREhRQzBsYzdZQnZ3R2dWTGgzMTZqVWZKSXV6bEEtU1FpX1NyZEViVnFiM2ctMWo2dlhQb1ZxYTNreHRlZUpvZlZ1d2RjM01melB3THA2MDJfWmhwbmpoMVhYc1pqMA?oc=5)
+
+2026-12-25 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
+
+出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMie0FVX3lxTE5oT3k5dG5nM0VkenhNVnF6anBuaGJpREhRQzBsYzdZQnZ3R2dWTGgzMTZqVWZKSXV6bEEtU1FpX1NyZEViVnFiM2ctMWo2dlhQb1ZxYTNreHRlZUpvZlZ1d2RjM01melB3THA2MDJfWmhwbmpoMVhYc1pqMA?oc=5)
+
+---
+
 ### [子どもの白血病、毒性の強い抗がん剤に「免疫療法」が安全に取って代わる](https://news.google.com/rss/articles/CBMiekFVX3lxTE1scFRmRnQtbjlEOU1obkotQXJiTFlGZlpxVXljRzJJREc2WURvOS1RUE1QWDRZeEtzQ25zRFlJTkpxejhHVWdWWFV6VWJVN1hRT3VQU3dfQzZJSzl6MGtvcWo5WmdkUnRDVi1GMlBiZjYwNXd1Y184Z0Z30gF_QVVfeXFMTXZuRDFkSFAwYWRYNXo4YTNNLV9JcnJUMlRNQnR6RDNYMkJBWlhnZVNKenhXbW1CUTM1YkpqZmhkZXBmMXBzRXFIcllmZTd1UDJYSXBqRHBmWjcyWFlidXR2T21ReFVPWVBxVGwzRk03cURveUdyTDBHcGc0WjhCaw?oc=5)
 
 2026-12-25 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">白血病</span>
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/607220c6d76241ca6127ce48331b044a9c9b8c35?source=rss)
-
----
-
-### [バリキャリ女医がパニック障害を乗り越えた実体験『キャリア・結婚・子育て・お金 がんばりすぎてパニックになったバリキャリ女医が自分をゆるめて人生を変えた方法』発売 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE92MFc1MmJlRGhTSmNpdW9vakZaRF9XakdhTy1haUJlcXJyaWN5T2RRdVRhLVlfSFByOW1GLXk0aUI3WHZIZlAwLWdrWDg1QmVTUXl4OEliYk5kSGxJWVBpZjJZdC1TLXNBYUhPcl93?oc=5)
-
-2026-12-23 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">パニック障害</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE92MFc1MmJlRGhTSmNpdW9vakZaRF9XakdhTy1haUJlcXJyaWN5T2RRdVRhLVlfSFByOW1GLXk0aUI3WHZIZlAwLWdrWDg1QmVTUXl4OEliYk5kSGxJWVBpZjJZdC1TLXNBYUhPcl93?oc=5)
 
 ---
 

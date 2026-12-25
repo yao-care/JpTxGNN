@@ -42,6 +42,16 @@ last_modified_at: 2026-12-25
 
 ## 関連ニュース（50 件）
 
+### [(主張)おたふくかぜワクチン 定期接種の円滑開始に万全期せ 2026.12.26付](https://news.google.com/rss/articles/CBMibkFVX3lxTFBfaXNnMjBfRUdiYXhtYlc2ajhCbHlsZGE4S0d1YmJMQ09MeWZBVno4aThkckZkYzZtaHNIWUpDa2YxUlZ0cmtGZWNHU2FmcFo0X0VzajhRRkRCOGdPWklRWVV0TmhyXzg2Y28zdkZn?oc=5)
+
+2026-12-25 <span class="news-indication-tag">かぜ</span>
+
+<span class="news-basis">対応：「かぜ」→ 予測適応症「風邪 (common cold)」（L5）</span>
+
+出典: [公明新聞電子版プラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBfaXNnMjBfRUdiYXhtYlc2ajhCbHlsZGE4S0d1YmJMQ09MeWZBVno4aThkckZkYzZtaHNIWUpDa2YxUlZ0cmtGZWNHU2FmcFo0X0VzajhRRkRCOGdPWklRWVV0TmhyXzg2Y28zdkZn?oc=5)
+
+---
+
 ### [サボりだと思っていた夫の朝寝坊。風邪と診断されるもなかなかよくならず、血液検査をしてみたらバセドウ病が発覚して…【著者インタビュー】(ダ・ヴィンチWeb)](https://news.yahoo.co.jp/articles/820d67d06bc5835f94d705c43ca21de557421da3?source=rss)
 
 2026-12-25 <span class="news-indication-tag">風邪</span>
@@ -148,7 +158,7 @@ last_modified_at: 2026-12-25
 
 <span class="news-basis">対応：「咽頭炎」→ 予測適応症「咽頭炎 (pharyngitis)」（L5）</span>
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5sdG9mRDlfeVJLWGlqSGZsdExFaTNNdU5tLXNUNTdEYVVsYUNXM2U2NEREbDdmYmg2UU0xY3h1ejN6REdWNGJla1o3bFFWaWZMcnJCTVh1WWtETTJyT0FYelFVU2FKUHBLdzhVa2pINlZyb0pTSW1uRXFYSTdtWVk?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOVVZFeWt3VlhLUFRVRUNYZmhyY0tGc1ZWSVZYR1JiQjhUM1pxTkQwQXhtbHBFVjRvUjBGQ0VqX0NJMU1wODE2QTRQMS1ZMUo4ZW9UQ2dEMkFvbWpWbURTU2RGM1lENm4tZmoteWdabmoybW9HODAzQ1U0cGFyUEVqeFVBV0xmb0pZTlNTWXZB?oc=5)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5sdG9mRDlfeVJLWGlqSGZsdExFaTNNdU5tLXNUNTdEYVVsYUNXM2U2NEREbDdmYmg2UU0xY3h1ejN6REdWNGJla1o3bFFWaWZMcnJCTVh1WWtETTJyT0FYelFVU2FKUHBLdzhVa2pINlZyb0pTSW1uRXFYSTdtWVk?oc=5)
 
 ---
 
@@ -209,6 +219,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「咽頭炎」→ 予測適応症「咽頭炎 (pharyngitis)」（L5）</span>
 
 出典: [山形新聞](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vLXB3Zl9SMEJoODlncEZVX0d3X2gwQUhKQW1NVko1LXpNbDFNX0VPS2VvMjkwV01JNXVpY1N4aXM0MXVlOTBmQlNENjdVc0dYdmI3dmE3NWl0eVNSYjFBX01fRks?oc=5)
+
+---
+
+### [かぜで抗菌薬を希望する人は約4人に1人 「かぜに効く」という誤解が処方への期待を高めている可能性も 「抗菌薬意識調査レポート 2026」 発表](https://news.google.com/rss/articles/CBMia0FVX3lxTE9TSzQ3RXRTMWJXUTMtOXBONDVrZkc3WW54MGw3NlpNQ0lxc3ltVFdGQndDZ19tRWJiN3lyTGRXdjBVMlRuTjR3M2p3QjFKWFBuRVRqcnVMQ2JTS1RsazFvbXdjbWhETHJaZ0pj?oc=5)
+
+2026-12-21 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
+
+出典: [時事ドットコム](https://news.google.com/rss/articles/CBMia0FVX3lxTE9TSzQ3RXRTMWJXUTMtOXBONDVrZkc3WW54MGw3NlpNQ0lxc3ltVFdGQndDZ19tRWJiN3lyTGRXdjBVMlRuTjR3M2p3QjFKWFBuRVRqcnVMQ2JTS1RsazFvbXdjbWhETHJaZ0pj?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
 
 出典: [四国新聞](https://news.google.com/rss/articles/CBMid0FVX3lxTE5YMmVSQXhSaTZSUnVFSzltRElwZjIyMlc5ZWF6WFEtQzd1VmhTeGtVYjFYa2V0MTFFUnA2QjJhejdxcWE2M3E0eWhseS1WeDFJS0pGSFQyRnJZU0RhRTlpUVJ0M1JmeDhYM1NTZnVXSnRVdk9hNlFV0gF8QVVfeXFMTmNaMnNQMWIwOE1CZ0dBTGhRQjVleWpBSUtTVEk1N0lfcndjM3YzekFXVVlnMVppeDhrX2FfQWYwOXNiTkVjT1c1VUVZT3JaM2JuSEVDZkNNanVmMzlrLXVZQ0hZTG5FWU5JNEhENDZMd0o0ZXhkYlNSdk1mMQ?oc=5)
-
----
-
-### [19日に「クリスマスコンサート」 玉城町原の「摘み草かふぇ陽光桜のかぜ」（伊勢新聞）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9Pdng2ZHZ0bTV1ZXEtR3M5YUNuWlFDX1ZGeGxTZW1iV3lENWdsakxBTENMZGlGb05XU05Md3drYkxwQ01ZbmwyQTVWQWFrdmUwVHJ3VHNuSnVnX09NQmtCUFlfUHlEVjR3amhaWnJJYUNFUVAtTFFYNEJjWGRydXM?oc=5)
-
-2026-12-15 <span class="news-indication-tag">かぜ</span>
-
-<span class="news-basis">対応：「かぜ」→ 予測適応症「風邪 (common cold)」（L5）</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9Pdng2ZHZ0bTV1ZXEtR3M5YUNuWlFDX1ZGeGxTZW1iV3lENWdsakxBTENMZGlGb05XU05Md3drYkxwQ01ZbmwyQTVWQWFrdmUwVHJ3VHNuSnVnX09NQmtCUFlfUHlEVjR3amhaWnJJYUNFUVAtTFFYNEJjWGRydXM?oc=5)
-
----
-
-### [画像2 / 130＞【実話】1歳の娘が喘息性気管支炎で入院!?母は仕事を休めず親子のリアルな入院生活を描く【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kSGFPOUJKSXotZXF5c0RfZ1NMSmxhSFVubXZRZkxnajdDXzUyS3BJUEFFaWVmSC1OejJITDhlc0VqRkZ2d3JKc1NDbWZ0bENmUUZkT2lSajFmRVo0Q3BRMmtjNUY2X2FuX3VyWFV3?oc=5)
-
-2026-12-15 <span class="news-indication-tag">喘息</span> <span class="news-indication-tag">気管支炎</span>
-
-<span class="news-basis">対応：「喘息」→ 既存の適応症</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kSGFPOUJKSXotZXF5c0RfZ1NMSmxhSFVubXZRZkxnajdDXzUyS3BJUEFFaWVmSC1OejJITDhlc0VqRkZ2d3JKc1NDbWZ0bENmUUZkT2lSajFmRVo0Q3BRMmtjNUY2X2FuX3VyWFV3?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "アーチスト錠２０ｍｇ（選） に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/carvedilol/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # アーチスト錠２０ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="アーチスト錠２０ｍｇ（選） に関するニュースは？">
-<strong>アーチスト錠２０ｍｇ（選）</strong> には現在 <strong>17 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
+<strong>アーチスト錠２０ｍｇ（選）</strong> には現在 <strong>18 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/carvedilol/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（17 件）
+## 関連ニュース（18 件）
+
+### [厳しい寒さが続く中、注意すべき5つの危険な神経疾患について警告が出されています。](https://news.google.com/rss/articles/CBMikAFBVV95cUxOaS1JSjQxVWNsZmZHRVgyemRydHVHR2tEaTJ3N2ltSUZJc0dmNUZzMmtlSE5fNVBYR1l6YXd0Z1FnYkd5Um80UlFudXN3WkVROU9yeGJmcGJaOEgtR21leVJnajYzVTViWmNORy1leEFkcTYxOUdPU3dtUThGemdXSmtaVnQ4MEJDLTVsSVdUd2w?oc=5)
+
+2026-12-25 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">心筋梗塞</span>
+
+<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxOaS1JSjQxVWNsZmZHRVgyemRydHVHR2tEaTJ3N2ltSUZJc0dmNUZzMmtlSE5fNVBYR1l6YXd0Z1FnYkd5Um80UlFudXN3WkVROU9yeGJmcGJaOEgtR21leVJnajYzVTViWmNORy1leEFkcTYxOUdPU3dtUThGemdXSmtaVnQ4MEJDLTVsSVdUd2w?oc=5)
+
+---
 
 ### [冷暖房の我慢をやめたら､翌朝､休めた実感が戻った…疲れが抜けない毎日を変えた3人の習慣 - PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RSEJhZ2xWektnRFBJOENwQ0E4aWxCRTdkNkljLXRGUU9BdW1WYV93bEJjODRTR2xyc1RrUXQxc3gxTW5ZN20tbmNhNFFWdmM?oc=5)
 

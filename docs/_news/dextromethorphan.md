@@ -39,6 +39,16 @@ last_modified_at: 2026-12-25
 
 ## 関連ニュース（50 件）
 
+### [(主張)おたふくかぜワクチン 定期接種の円滑開始に万全期せ 2026.12.26付](https://news.google.com/rss/articles/CBMibkFVX3lxTFBfaXNnMjBfRUdiYXhtYlc2ajhCbHlsZGE4S0d1YmJMQ09MeWZBVno4aThkckZkYzZtaHNIWUpDa2YxUlZ0cmtGZWNHU2FmcFo0X0VzajhRRkRCOGdPWklRWVV0TmhyXzg2Y28zdkZn?oc=5)
+
+2026-12-25 <span class="news-indication-tag">かぜ</span>
+
+<span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
+
+出典: [公明新聞電子版プラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBfaXNnMjBfRUdiYXhtYlc2ajhCbHlsZGE4S0d1YmJMQ09MeWZBVno4aThkckZkYzZtaHNIWUpDa2YxUlZ0cmtGZWNHU2FmcFo0X0VzajhRRkRCOGdPWklRWVV0TmhyXzg2Y28zdkZn?oc=5)
+
+---
+
 ### [サボりだと思っていた夫の朝寝坊。風邪と診断されるもなかなかよくならず、血液検査をしてみたらバセドウ病が発覚して…【著者インタビュー】(ダ・ヴィンチWeb)](https://news.yahoo.co.jp/articles/820d67d06bc5835f94d705c43ca21de557421da3?source=rss)
 
 2026-12-25 <span class="news-indication-tag">風邪</span>
@@ -216,6 +226,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「結核」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxNV3A0bmdLVmllTFB6U0RsSVU2eHRpYU05TDVxcGFLaFBweElmQ19CdFlVWmhUZmdCVmRjV3ZobVlqNUhyTFNQWlhNeU5lSkpaT1JXUGJ3LWRYVjVTNXduY1FUamlWaGFXakdCdlBESmdiZGlaczkzczRhMUczejM4aHdFc2s1NmZ2VUhacXQ2RGNWLUNaR0xzZjJIOGl3VnZGSHc?oc=5)
+
+---
+
+### [かぜで抗菌薬を希望する人は約4人に1人 「かぜに効く」という誤解が処方への期待を高めている可能性も 「抗菌薬意識調査レポート 2026」 発表](https://news.google.com/rss/articles/CBMia0FVX3lxTE9TSzQ3RXRTMWJXUTMtOXBONDVrZkc3WW54MGw3NlpNQ0lxc3ltVFdGQndDZ19tRWJiN3lyTGRXdjBVMlRuTjR3M2p3QjFKWFBuRVRqcnVMQ2JTS1RsazFvbXdjbWhETHJaZ0pj?oc=5)
+
+2026-12-21 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
+出典: [時事ドットコム](https://news.google.com/rss/articles/CBMia0FVX3lxTE9TSzQ3RXRTMWJXUTMtOXBONDVrZkc3WW54MGw3NlpNQ0lxc3ltVFdGQndDZ19tRWJiN3lyTGRXdjBVMlRuTjR3M2p3QjFKWFBuRVRqcnVMQ2JTS1RsazFvbXdjbWhETHJaZ0pj?oc=5)
 
 ---
 
@@ -516,26 +536,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「結核」→ 既存の適応症</span>
 
 出典: [Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE82YVVuQjFrQS1LSFlPbDFGSDBnSF9DbW1JbjEta29tZVJVc0NzVGpVYUdZR18zbEowdnQzX1RTYTExdVBTUm00?oc=5)
-
----
-
-### [小児結核治療薬およびマラリア、エボラウイルス病の診断薬開発に約18.7億円を投資 - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTFBBWElrelRndmtzWEFnRG1rMzBTTFg4Q1d1anI0dDhmbGYyMnJzM19ybmZiQUFDa29CZ0RXQjBhMV9BZzVLYUN2dzVsZWFDVS1jemRzUG5KOTZER1RscjJieUwtTVphMlBKYlE?oc=5)
-
-2026-12-17 <span class="news-indication-tag">結核</span> <span class="news-indication-tag">マラリア</span>
-
-<span class="news-basis">対応：「結核」→ 既存の適応症</span>
-
-出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTFBBWElrelRndmtzWEFnRG1rMzBTTFg4Q1d1anI0dDhmbGYyMnJzM19ybmZiQUFDa29CZ0RXQjBhMV9BZzVLYUN2dzVsZWFDVS1jemRzUG5KOTZER1RscjJieUwtTVphMlBKYlE?oc=5)
-
----
-
-### [カナダの研究者らは、結核および一部の薬剤耐性菌に対して有望な抗生物質、サスケミシンを発見した](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTmM3RzRzTndDMUJoQXJXd0xEY1ljQ2UxLVNEUWt0T3FmZC01YURSaUVNa3hSX3dXeTREbVNCaEdHd0xpVGlST3pCUnJFc25Pa0YySUtpRUp5VEFwTTNWNlIyTlJWZ3ZHcjZPWUxYV09hZ2lFR0VxVzdNTVBJLS13TlZ4R0pWWFVTR2VrZUFFeG5vYkdNUWFSQllMMF9fZFpJcjh3?oc=5)
-
-2026-12-16 <span class="news-indication-tag">結核</span>
-
-<span class="news-basis">対応：「結核」→ 既存の適応症</span>
-
-出典: [Informat.ro](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTmM3RzRzTndDMUJoQXJXd0xEY1ljQ2UxLVNEUWt0T3FmZC01YURSaUVNa3hSX3dXeTREbVNCaEdHd0xpVGlST3pCUnJFc25Pa0YySUtpRUp5VEFwTTNWNlIyTlJWZ3ZHcjZPWUxYV09hZ2lFR0VxVzdNTVBJLS13TlZ4R0pWWFVTR2VrZUFFeG5vYkdNUWFSQllMMF9fZFpJcjh3?oc=5)
 
 ---
 

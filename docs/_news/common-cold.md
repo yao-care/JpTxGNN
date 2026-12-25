@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "風邪 (common cold) 関連ニュース"
+title: "かぜ (common cold) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "風邪 (common cold) に関する健康ニュース。ニュース 50 件、関連医薬品 3 件。"
+description: "かぜ (common cold) に関する健康ニュース。ニュース 50 件、関連医薬品 3 件。"
 permalink: /news/common-cold/
 last_modified_at: 2026-12-25
 ---
 
-# 風邪 (common cold) 関連ニュース
+# かぜ (common cold) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="風邪 (common cold) に関するニュースは？">
-<strong>風邪 (common cold)</strong> には現在 <strong>50 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<p class="key-answer" data-question="かぜ (common cold) に関するニュースは？">
+<strong>かぜ (common cold)</strong> には現在 <strong>50 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「風邪」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「かぜ」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -40,6 +40,14 @@ last_modified_at: 2026-12-25
 </div>
 
 ## 関連ニュース（50 件）
+
+### [(主張)おたふくかぜワクチン 定期接種の円滑開始に万全期せ 2026.12.26付](https://news.google.com/rss/articles/CBMibkFVX3lxTFBfaXNnMjBfRUdiYXhtYlc2ajhCbHlsZGE4S0d1YmJMQ09MeWZBVno4aThkckZkYzZtaHNIWUpDa2YxUlZ0cmtGZWNHU2FmcFo0X0VzajhRRkRCOGdPWklRWVV0TmhyXzg2Y28zdkZn?oc=5)
+
+2026-12-25
+
+出典: [公明新聞電子版プラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBfaXNnMjBfRUdiYXhtYlc2ajhCbHlsZGE4S0d1YmJMQ09MeWZBVno4aThkckZkYzZtaHNIWUpDa2YxUlZ0cmtGZWNHU2FmcFo0X0VzajhRRkRCOGdPWklRWVV0TmhyXzg2Y28zdkZn?oc=5)
+
+---
 
 ### [サボりだと思っていた夫の朝寝坊。風邪と診断されるもなかなかよくならず、血液検査をしてみたらバセドウ病が発覚して…【著者インタビュー】(ダ・ヴィンチWeb)](https://news.yahoo.co.jp/articles/820d67d06bc5835f94d705c43ca21de557421da3?source=rss)
 
@@ -118,6 +126,14 @@ last_modified_at: 2026-12-25
 2026-12-22
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OY255NWJhbm9XZXl4QWo0bW5LX0t0M0RJa3VjRk1NSlZqejRlYlVZMGlkNEpnaFF3S2Z4a3dDVmQ3WG0xZmU5dGpqVTAwM3VsY0YxN0JqNXNtb3VHVFE?oc=5)
+
+---
+
+### [かぜで抗菌薬を希望する人は約4人に1人 「かぜに効く」という誤解が処方への期待を高めている可能性も 「抗菌薬意識調査レポート 2026」 発表](https://news.google.com/rss/articles/CBMia0FVX3lxTE9TSzQ3RXRTMWJXUTMtOXBONDVrZkc3WW54MGw3NlpNQ0lxc3ltVFdGQndDZ19tRWJiN3lyTGRXdjBVMlRuTjR3M2p3QjFKWFBuRVRqcnVMQ2JTS1RsazFvbXdjbWhETHJaZ0pj?oc=5)
+
+2026-12-21
+
+出典: [時事ドットコム](https://news.google.com/rss/articles/CBMia0FVX3lxTE9TSzQ3RXRTMWJXUTMtOXBONDVrZkc3WW54MGw3NlpNQ0lxc3ltVFdGQndDZ19tRWJiN3lyTGRXdjBVMlRuTjR3M2p3QjFKWFBuRVRqcnVMQ2JTS1RsazFvbXdjbWhETHJaZ0pj?oc=5)
 
 ---
 
@@ -422,22 +438,6 @@ last_modified_at: 2026-12-25
 2026-12-14
 
 出典: [日本経済新聞](https://news.google.com/rss/articles/CBMibEFVX3lxTE9mLU5CQVo1dW9maXJpMUttT05GWUZJQTBkbG94SUdjOFRaYUg2by1vN2kzeVdTQ3lPVTZpX01KUVh5THdhYk5hcHE1VjJmWldDX0EzXzFuMDRwbGhGNWdfblNULVpydnB1OW5vaw?oc=5)
-
----
-
-### [おたふくかぜ、定期接種へ 27年度、RS抗体薬も](https://news.google.com/rss/articles/CBMia0FVX3lxTFBNeXRTWld5Z25vZ19Db2hYMmRLV25pWTN4VGN6Qlk4em1NcFFsR2hKV3Njc1ZDSE1rYi1saHM0NnY1c2R0WkgySFRReDd0c1B0aFdIZUQta1VnVG0tS3RvTUhLM3lENEdyWVpv?oc=5)
-
-2026-12-14
-
-出典: [信濃毎日新聞デジタル](https://news.google.com/rss/articles/CBMia0FVX3lxTFBNeXRTWld5Z25vZ19Db2hYMmRLV25pWTN4VGN6Qlk4em1NcFFsR2hKV3Njc1ZDSE1rYi1saHM0NnY1c2R0WkgySFRReDd0c1B0aFdIZUQta1VnVG0tS3RvTUhLM3lENEdyWVpv?oc=5)
-
----
-
-### [「風邪」への抗菌薬処方、原則算定不可へ／社会保険診療報酬支払基金｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lSXJnT2F5S3BWSTIxbmVveU12Y01QbEh3d285YmVvN2N4TmR2b2FIa0FwSXBCM2VnX2VvdmpJbU43T2ZzbW1hLThyMi15MjlUSEFoWDlPZUdtbk1NemFJ?oc=5)
-
-2026-12-13
-
-出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lSXJnT2F5S3BWSTIxbmVveU12Y01QbEh3d285YmVvN2N4TmR2b2FIa0FwSXBCM2VnX2VvdmpJbU43T2ZzbW1hLThyMi15MjlUSEFoWDlPZUdtbk1NemFJ?oc=5)
 
 ---
 

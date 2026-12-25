@@ -3,9 +3,9 @@ layout: default
 title: "HIV感染症 (HIV infection) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "HIV感染症 (HIV infection) に関する健康ニュース。ニュース 8 件、関連医薬品 1 件。"
+description: "HIV感染症 (HIV infection) に関する健康ニュース。ニュース 7 件、関連医薬品 1 件。"
 permalink: /news/hiv-infection/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # HIV感染症 (HIV infection) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="HIV感染症 (HIV infection) に関するニュースは？">
-<strong>HIV感染症 (HIV infection)</strong> には現在 <strong>8 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>HIV感染症 (HIV infection)</strong> には現在 <strong>7 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 関連ニュース（8 件）
+## 関連ニュース（7 件）
 
 ### [「HIV感染症」の初期症状は風邪に似ている？検査を受ける時期と結果が出るまでの流れ (2026年12月22日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OY255NWJhbm9XZXl4QWo0bW5LX0t0M0RJa3VjRk1NSlZqejRlYlVZMGlkNEpnaFF3S2Z4a3dDVmQ3WG0xZmU5dGpqVTAwM3VsY0YxN0JqNXNtb3VHVFE?oc=5)
 
@@ -85,14 +85,6 @@ last_modified_at: 2026-12-22
 2026-11-27
 
 出典: [大分合同新聞](https://news.google.com/rss/articles/CBMidkFVX3lxTE9MRFlvNnJidVF2ZEdwYi02SldzSmZRRVl3UW91S3RpOFpJZTI1c1JVc2pBazdQOUl0ZXZ5TU90SlFna2F6Tk44VllXR2NJWkcwNV91UU9FWk5iRWVQaVpfRXJhVXl4Y3RZMGZhc2o4ZjZsTExXZ1E?oc=5)
-
----
-
-### [エイズ防止 大学祭で啓発 国際ソロプチミスト焼津](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9fcTV5cjY3S2JFQTRiUi1jZnFBaVZHQlR5ODNNQ1c3Qlp5TG9kUUpzVHg2b0xhNEFhNXdnYncyTlpRWkFqNTRCd3djRDBtUQ?oc=5)
-
-2026-11-25
-
-出典: [静岡新聞DIGITAL](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9fcTV5cjY3S2JFQTRiUi1jZnFBaVZHQlR5ODNNQ1c3Qlp5TG9kUUpzVHg2b0xhNEFhNXdnYncyTlpRWkFqNTRCd3djRDBtUQ?oc=5)
 
 ---
 

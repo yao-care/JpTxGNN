@@ -42,6 +42,16 @@ last_modified_at: 2026-12-25
 
 ## 関連ニュース（50 件）
 
+### [厳しい寒さが続く中、注意すべき5つの危険な神経疾患について警告が出されています。](https://news.google.com/rss/articles/CBMikAFBVV95cUxOaS1JSjQxVWNsZmZHRVgyemRydHVHR2tEaTJ3N2ltSUZJc0dmNUZzMmtlSE5fNVBYR1l6YXd0Z1FnYkd5Um80UlFudXN3WkVROU9yeGJmcGJaOEgtR21leVJnajYzVTViWmNORy1leEFkcTYxOUdPU3dtUThGemdXSmtaVnQ4MEJDLTVsSVdUd2w?oc=5)
+
+2026-12-25 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">心筋梗塞</span>
+
+<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxOaS1JSjQxVWNsZmZHRVgyemRydHVHR2tEaTJ3N2ltSUZJc0dmNUZzMmtlSE5fNVBYR1l6YXd0Z1FnYkd5Um80UlFudXN3WkVROU9yeGJmcGJaOEgtR21leVJnajYzVTViWmNORy1leEFkcTYxOUdPU3dtUThGemdXSmtaVnQ4MEJDLTVsSVdUd2w?oc=5)
+
+---
+
 ### [承認取り消し発表の「タブネオス」 日本リウマチ学会の理事長「日本人で比較的多いなという副作用は少なくない」](https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yd2dYWkw5SmduUFdWY0ZpeTdqMWtVNWYxbUFnRHZNVnlDd0V4S3Ntd19pellDSl9TQXlUTGJBb0xORDJPdG81VXBUZw?oc=5)
 
 2026-12-24 <span class="news-indication-tag">リウマチ</span>
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L4）</span>
 
 出典: [大阪大学](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HTlRPN3FGVDBJd2lDYjBYdmoxMWlWcFg1bUJ0UzhGRG8wMUFtWks1WW50UFNGN2tnM0FrWkFhc3RoZHJ6SlkzLVdQMGhtTGlmRVJZYmFvX3paV0d2UlBHOUMwTE0wQQ?oc=5)
-
----
-
-### [肺動脈性肺高血圧症、ralinepagが臨床的悪化リスクを半減／Lancet｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBodTZ0U253aHh1X2FORGs4V3VVOXQ3Q0ZOUC1CZHRWa0dkNS1TV1ZRX3B0WFNkcmM0X09ZeS1LdEJYcWlkYjZ6RTRYZVQwbW1DY0VyaFFiR0JuSElzZVdF?oc=5)
-
-2026-12-09 <span class="news-indication-tag">肺動脈性肺高血圧症</span>
-
-<span class="news-basis">対応：「肺動脈性肺高血圧症」→ 既存の適応症</span>
-
-出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBodTZ0U253aHh1X2FORGs4V3VVOXQ3Q0ZOUC1CZHRWa0dkNS1TV1ZRX3B0WFNkcmM0X09ZeS1LdEJYcWlkYjZ6RTRYZVQwbW1DY0VyaFFiR0JuSElzZVdF?oc=5)
 
 ---
 

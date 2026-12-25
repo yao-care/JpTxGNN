@@ -3,9 +3,9 @@ layout: default
 title: "高血圧 (hypertension) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "高血圧 (hypertension) に関する健康ニュース。ニュース 15 件、関連医薬品 21 件。"
+description: "高血圧 (hypertension) に関する健康ニュース。ニュース 16 件、関連医薬品 21 件。"
 permalink: /news/hypertension/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # 高血圧 (hypertension) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="高血圧 (hypertension) に関するニュースは？">
-<strong>高血圧 (hypertension)</strong> には現在 <strong>15 件</strong>の関連ニュースと 21 件の関連医薬品があります。
+<strong>高血圧 (hypertension)</strong> には現在 <strong>16 件</strong>の関連ニュースと 21 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -50,7 +50,15 @@ last_modified_at: 2026-12-24
 </ul>
 </div>
 
-## 関連ニュース（15 件）
+## 関連ニュース（16 件）
+
+### [厳しい寒さが続く中、注意すべき5つの危険な神経疾患について警告が出されています。](https://news.google.com/rss/articles/CBMikAFBVV95cUxOaS1JSjQxVWNsZmZHRVgyemRydHVHR2tEaTJ3N2ltSUZJc0dmNUZzMmtlSE5fNVBYR1l6YXd0Z1FnYkd5Um80UlFudXN3WkVROU9yeGJmcGJaOEgtR21leVJnajYzVTViWmNORy1leEFkcTYxOUdPU3dtUThGemdXSmtaVnQ4MEJDLTVsSVdUd2w?oc=5)
+
+2026-12-25
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxOaS1JSjQxVWNsZmZHRVgyemRydHVHR2tEaTJ3N2ltSUZJc0dmNUZzMmtlSE5fNVBYR1l6YXd0Z1FnYkd5Um80UlFudXN3WkVROU9yeGJmcGJaOEgtR21leVJnajYzVTViWmNORy1leEFkcTYxOUdPU3dtUThGemdXSmtaVnQ4MEJDLTVsSVdUd2w?oc=5)
+
+---
 
 ### [冷暖房の我慢をやめたら､翌朝､休めた実感が戻った…疲れが抜けない毎日を変えた3人の習慣 - PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RSEJhZ2xWektnRFBJOENwQ0E4aWxCRTdkNkljLXRGUU9BdW1WYV93bEJjODRTR2xyc1RrUXQxc3gxTW5ZN20tbmNhNFFWdmM?oc=5)
 

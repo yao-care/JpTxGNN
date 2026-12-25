@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Azathioprine に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/azathioprine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Azathioprine 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Azathioprine に関するニュースは？">
-<strong>Azathioprine</strong> には現在 <strong>17 件</strong>の関連ニュースがあり、予測適応症は 7 件です。
+<strong>Azathioprine</strong> には現在 <strong>18 件</strong>の関連ニュースがあり、予測適応症は 7 件です。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/azathioprine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（17 件）
+## 関連ニュース（18 件）
+
+### [【大見頼一先生】変形性膝関節症に対する術後の理学療法 様々な膝周囲骨切り術に対する理学療法のポイント解説（リピート配信）](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11LUg1RldlZzNDTlpsV2hTZ2pRT0VxU2FkMGQyaU5JZV9vZVVuaGljQ2luellDMFNwT01YVGNjUGJUWmVxOVp2Y0d4ME84LUpGYi1VWHBVQkVySTdycV9aWV93Qm0wMDg?oc=5)
+
+2026-12-25 <span class="news-indication-tag">変形性膝関節症</span>
+
+<span class="news-basis">対応：「変形性膝関節症」→ 予測適応症「変形性関節症 (osteoarthritis)」（L5）</span>
+
+出典: [PT-OT-ST.NET](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11LUg1RldlZzNDTlpsV2hTZ2pRT0VxU2FkMGQyaU5JZV9vZVVuaGljQ2luellDMFNwT01YVGNjUGJUWmVxOVp2Y0d4ME84LUpGYi1VWHBVQkVySTdycV9aWV93Qm0wMDg?oc=5)
+
+---
 
 ### [ゲアン省伝統医学病院：東洋医学と西洋医学を組み合わせることで、膝の変形性関節症患者の可動性を改善する。](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNzB0amJfQlFFRzM2X0tkSzRFay1PTnJlNDhiSVR6UUpodndBejRsNmJCa3JXa0RjbHNRTU5WVHlKVGxheGNFWmN6c0tUWklZcXF3cURKUV9fNEU3THlxREJlUjhmcVBkSjYzdnduZXJNdktKRmUyQS1Qd0FFMnZETkFvZmRBMVlXREpQRng5Y2dCdmNMbjRBRlI4S0ptOVE2TkpOX1RIVGc2djAxY0hyYzZzeFRId2U4Z1RiVEhFWGptVUxvbzhJYkE3R00?oc=5)
 

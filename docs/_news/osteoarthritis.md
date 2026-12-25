@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "変形性関節症 (osteoarthritis) 関連ニュース"
+title: "変形性膝関節症 (osteoarthritis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "変形性関節症 (osteoarthritis) に関する健康ニュース。ニュース 17 件、関連医薬品 16 件。"
+description: "変形性膝関節症 (osteoarthritis) に関する健康ニュース。ニュース 18 件、関連医薬品 16 件。"
 permalink: /news/osteoarthritis/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
-# 変形性関節症 (osteoarthritis) 関連ニュース
+# 変形性膝関節症 (osteoarthritis) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="変形性関節症 (osteoarthritis) に関するニュースは？">
-<strong>変形性関節症 (osteoarthritis)</strong> には現在 <strong>17 件</strong>の関連ニュースと 16 件の関連医薬品があります。
+<p class="key-answer" data-question="変形性膝関節症 (osteoarthritis) に関するニュースは？">
+<strong>変形性膝関節症 (osteoarthritis)</strong> には現在 <strong>18 件</strong>の関連ニュースと 16 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「変形性関節症」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「変形性膝関節症」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -51,7 +51,15 @@ last_modified_at: 2026-12-24
 </ul>
 </div>
 
-## 関連ニュース（17 件）
+## 関連ニュース（18 件）
+
+### [【大見頼一先生】変形性膝関節症に対する術後の理学療法 様々な膝周囲骨切り術に対する理学療法のポイント解説（リピート配信）](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11LUg1RldlZzNDTlpsV2hTZ2pRT0VxU2FkMGQyaU5JZV9vZVVuaGljQ2luellDMFNwT01YVGNjUGJUWmVxOVp2Y0d4ME84LUpGYi1VWHBVQkVySTdycV9aWV93Qm0wMDg?oc=5)
+
+2026-12-25
+
+出典: [PT-OT-ST.NET](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11LUg1RldlZzNDTlpsV2hTZ2pRT0VxU2FkMGQyaU5JZV9vZVVuaGljQ2luellDMFNwT01YVGNjUGJUWmVxOVp2Y0d4ME84LUpGYi1VWHBVQkVySTdycV9aWV93Qm0wMDg?oc=5)
+
+---
 
 ### [ゲアン省伝統医学病院：東洋医学と西洋医学を組み合わせることで、膝の変形性関節症患者の可動性を改善する。](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNzB0amJfQlFFRzM2X0tkSzRFay1PTnJlNDhiSVR6UUpodndBejRsNmJCa3JXa0RjbHNRTU5WVHlKVGxheGNFWmN6c0tUWklZcXF3cURKUV9fNEU3THlxREJlUjhmcVBkSjYzdnduZXJNdktKRmUyQS1Qd0FFMnZETkFvZmRBMVlXREpQRng5Y2dCdmNMbjRBRlI4S0ptOVE2TkpOX1RIVGc2djAxY0hyYzZzeFRId2U4Z1RiVEhFWGptVUxvbzhJYkE3R00?oc=5)
 

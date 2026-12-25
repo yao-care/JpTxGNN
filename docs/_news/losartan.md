@@ -41,6 +41,16 @@ last_modified_at: 2026-12-25
 
 ## 関連ニュース（50 件）
 
+### [厳しい寒さが続く中、注意すべき5つの危険な神経疾患について警告が出されています。](https://news.google.com/rss/articles/CBMikAFBVV95cUxOaS1JSjQxVWNsZmZHRVgyemRydHVHR2tEaTJ3N2ltSUZJc0dmNUZzMmtlSE5fNVBYR1l6YXd0Z1FnYkd5Um80UlFudXN3WkVROU9yeGJmcGJaOEgtR21leVJnajYzVTViWmNORy1leEFkcTYxOUdPU3dtUThGemdXSmtaVnQ4MEJDLTVsSVdUd2w?oc=5)
+
+2026-12-25 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">心筋梗塞</span>
+
+<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxOaS1JSjQxVWNsZmZHRVgyemRydHVHR2tEaTJ3N2ltSUZJc0dmNUZzMmtlSE5fNVBYR1l6YXd0Z1FnYkd5Um80UlFudXN3WkVROU9yeGJmcGJaOEgtR21leVJnajYzVTViWmNORy1leEFkcTYxOUdPU3dtUThGemdXSmtaVnQ4MEJDLTVsSVdUd2w?oc=5)
+
+---
+
 ### [「強化版」地中海食に運動とサポートを足すと糖尿病リスクが31%も減る](https://news.google.com/rss/articles/CBMizwFBVV95cUxNMFhYYnotcTR6aDZzb1dSc0NieDlnMy1qdEpGcFlnRE5SNzE0TEd4emlXX012TVhhaVZRS1loeVhUY2dpNUxKbzNhX1UtWUZNNmVvQ2czRllGTTRlVUJQUHdiSTNvaFJhdjJVMW10c00zU09zZERZLXZUYnFKdFdpNnl0bUNCQnhSNGdaV2k1NGV5TUNKbjhObnZWaDRDX1hmckY5N3pSdUJpMVRGRFYtdS11Qm5wOW9uS2ExWHFLMWxsd0NPVEJNMmZMdnpLWk3SAX9BVV95cUxPTmo4ZFFLU2FfREdUVU9FQ0p0b1ZGNzN0aWFlTzFVdkFSMVZISVdxMGFIMkh2bU8yN09iZXhHV2trZ2RhME1aR211WjZfMDFMZnpoQ0xxa0c3ZzVxZVRYSVN6dWxsZGhUUEhOaU5MRHFDVk42YnRQSGpwMGdxM0Nz?oc=5)
 
 2026-12-24 <span class="news-indication-tag">糖尿病</span>
@@ -58,6 +68,26 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/c764f260a257214182f35b87dd89c364a108b37f?source=rss)
+
+---
+
+### [「強化版」地中海食に運動とサポートを足すと糖尿病リスクが31%も減る](https://news.google.com/rss/articles/CBMic0FVX3lxTE82aXhJUEF4b3plTHMzSTlZNkhoc1A0N0xPdjlPN0lFakRablFsTVAzNERZVVIzVUFVXzB4eFZ6OU1La0dSQ3BvR2dySGZDWnFfRk5IdGhCZThGNXZ6WVNHMW5YYU9mc01PMHFWa0cyaE9FR1k?oc=5)
+
+2026-12-24 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMic0FVX3lxTE82aXhJUEF4b3plTHMzSTlZNkhoc1A0N0xPdjlPN0lFakRablFsTVAzNERZVVIzVUFVXzB4eFZ6OU1La0dSQ3BvR2dySGZDWnFfRk5IdGhCZThGNXZ6WVNHMW5YYU9mc01PMHFWa0cyaE9FR1k?oc=5)
+
+---
+
+### [「筋肉は分解」「脂肪は蓄積」“たった一晩の徹夜” で代謝が変化 健康的な食事でも糖尿病やメタボのリスク上昇【医師が警鐘】 - TBS NEWS DIG](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBETEQzUFlsZUYzN3g2VkFCdmJTbnNqeVNTZWNFbGdROE9wYy1wX2JQd3NuOUM0ZEFEUFRXaTF5SmhnV0V3VFpmZzZrS3Fwb1dXY1pmanNTVQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBETEQzUFlsZUYzN3g2VkFCdmJTbnNqeVNTZWNFbGdROE9wYy1wX2JQd3NuOUM0ZEFEUFRXaTF5SmhnV0V3VFpmZzZrS3Fwb1dXY1pmanNTVQ?oc=5)
 
 ---
 
@@ -508,36 +538,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZUs1RHdCQjlyMEM4Um9sR0hGU040R3lvR2thZC1OZ0JpTFdmblhpOUI3elptMndEdDRVMmdRYXQ3ZjB0NThpdzQ0bzMtWUhxNkRJNGtRaXJnb3p6RW03ekRpV0FKb0w4TFR0QWwyOXp6RXJjZFFzdjI5ZkJybmdIVUdOc25hR3p3?oc=5)
-
----
-
-### [15歳の少年が高血圧のため重篤な状態にある。](https://news.google.com/rss/articles/CBMieEFVX3lxTE1LQTIwckZQcXgxUWdraHBFT05Dcjh2YzNVejJjVGNYVnkwY0I2b3RtRG55a3hBNHVWdnZFazFzTzkwN0IydVdTbXlnazJrdWpSSVZGTDBYZnp4M1JNS3VVcTdJRURvRmlCZlgya3VuUnJGQkdiODRnTA?oc=5)
-
-2026-12-08 <span class="news-indication-tag">高血圧</span>
-
-<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTE1LQTIwckZQcXgxUWdraHBFT05Dcjh2YzNVejJjVGNYVnkwY0I2b3RtRG55a3hBNHVWdnZFazFzTzkwN0IydVdTbXlnazJrdWpSSVZGTDBYZnp4M1JNS3VVcTdJRURvRmlCZlgya3VuUnJGQkdiODRnTA?oc=5)
-
----
-
-### [2型糖尿病がアルツハイマー病のリスク増大と関連](https://news.google.com/rss/articles/CBMia0FVX3lxTE9KUGRSbDRkWW9acUdCd25Kd3NyLXZRRGVGOXliUW5UdVM1bF9lVzh5bUZOZEJCdEtuM0EzM0RsSjRnY0FmVVVCUWVHa3czdkNDam1qUlZLVjVJR2ZvX0JweTFNQXozQ0xsY09n?oc=5)
-
-2026-12-07 <span class="news-indication-tag">アルツハイマー病</span> <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">2型糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [糖尿病リソースガイド](https://news.google.com/rss/articles/CBMia0FVX3lxTE9KUGRSbDRkWW9acUdCd25Kd3NyLXZRRGVGOXliUW5UdVM1bF9lVzh5bUZOZEJCdEtuM0EzM0RsSjRnY0FmVVVCUWVHa3czdkNDam1qUlZLVjVJR2ZvX0JweTFNQXozQ0xsY09n?oc=5)
-
----
-
-### [「緩徐進行1型糖尿病」で注意すべき“3大合併症”！『症状』と予防のポイント【医師監修】](https://news.google.com/rss/articles/CBMiX0FVX3lxTE02b1dySXpSaXRBZzZ3dUx0MWFLQ3lnVmM5LTdLTUhZRHFOaVRlaWdtYjZNUnJJMjhGSDhCdmhkMU9CcmNaMjV3V1FFbWV6a2pPZ3ltQ3hEeWNEbkxpaV9N?oc=5)
-
-2026-12-07 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE02b1dySXpSaXRBZzZ3dUx0MWFLQ3lnVmM5LTdLTUhZRHFOaVRlaWdtYjZNUnJJMjhGSDhCdmhkMU9CcmNaMjV3V1FFbWV6a2pPZ3ltQ3hEeWNEbkxpaV9N?oc=5)
 
 ---
 

@@ -44,6 +44,16 @@ last_modified_at: 2026-12-25
 
 ## 関連ニュース（50 件）
 
+### [【大見頼一先生】変形性膝関節症に対する術後の理学療法 様々な膝周囲骨切り術に対する理学療法のポイント解説（リピート配信）](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11LUg1RldlZzNDTlpsV2hTZ2pRT0VxU2FkMGQyaU5JZV9vZVVuaGljQ2luellDMFNwT01YVGNjUGJUWmVxOVp2Y0d4ME84LUpGYi1VWHBVQkVySTdycV9aWV93Qm0wMDg?oc=5)
+
+2026-12-25 <span class="news-indication-tag">変形性膝関節症</span>
+
+<span class="news-basis">対応：「変形性膝関節症」→ 既存の適応症</span>
+
+出典: [PT-OT-ST.NET](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11LUg1RldlZzNDTlpsV2hTZ2pRT0VxU2FkMGQyaU5JZV9vZVVuaGljQ2luellDMFNwT01YVGNjUGJUWmVxOVp2Y0d4ME84LUpGYi1VWHBVQkVySTdycV9aWV93Qm0wMDg?oc=5)
+
+---
+
 ### [「強化版」地中海食に運動とサポートを足すと糖尿病リスクが31%も減る](https://news.google.com/rss/articles/CBMizwFBVV95cUxNMFhYYnotcTR6aDZzb1dSc0NieDlnMy1qdEpGcFlnRE5SNzE0TEd4emlXX012TVhhaVZRS1loeVhUY2dpNUxKbzNhX1UtWUZNNmVvQ2czRllGTTRlVUJQUHdiSTNvaFJhdjJVMW10c00zU09zZERZLXZUYnFKdFdpNnl0bUNCQnhSNGdaV2k1NGV5TUNKbjhObnZWaDRDX1hmckY5N3pSdUJpMVRGRFYtdS11Qm5wOW9uS2ExWHFLMWxsd0NPVEJNMmZMdnpLWk3SAX9BVV95cUxPTmo4ZFFLU2FfREdUVU9FQ0p0b1ZGNzN0aWFlTzFVdkFSMVZISVdxMGFIMkh2bU8yN09iZXhHV2trZ2RhME1aR211WjZfMDFMZnpoQ0xxa0c3ZzVxZVRYSVN6dWxsZGhUUEhOaU5MRHFDVk42YnRQSGpwMGdxM0Nz?oc=5)
 
 2026-12-24 <span class="news-indication-tag">糖尿病</span>
@@ -61,6 +71,26 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/c764f260a257214182f35b87dd89c364a108b37f?source=rss)
+
+---
+
+### [「強化版」地中海食に運動とサポートを足すと糖尿病リスクが31%も減る](https://news.google.com/rss/articles/CBMic0FVX3lxTE82aXhJUEF4b3plTHMzSTlZNkhoc1A0N0xPdjlPN0lFakRablFsTVAzNERZVVIzVUFVXzB4eFZ6OU1La0dSQ3BvR2dySGZDWnFfRk5IdGhCZThGNXZ6WVNHMW5YYU9mc01PMHFWa0cyaE9FR1k?oc=5)
+
+2026-12-24 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMic0FVX3lxTE82aXhJUEF4b3plTHMzSTlZNkhoc1A0N0xPdjlPN0lFakRablFsTVAzNERZVVIzVUFVXzB4eFZ6OU1La0dSQ3BvR2dySGZDWnFfRk5IdGhCZThGNXZ6WVNHMW5YYU9mc01PMHFWa0cyaE9FR1k?oc=5)
+
+---
+
+### [「筋肉は分解」「脂肪は蓄積」“たった一晩の徹夜” で代謝が変化 健康的な食事でも糖尿病やメタボのリスク上昇【医師が警鐘】 - TBS NEWS DIG](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBETEQzUFlsZUYzN3g2VkFCdmJTbnNqeVNTZWNFbGdROE9wYy1wX2JQd3NuOUM0ZEFEUFRXaTF5SmhnV0V3VFpmZzZrS3Fwb1dXY1pmanNTVQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBETEQzUFlsZUYzN3g2VkFCdmJTbnNqeVNTZWNFbGdROE9wYy1wX2JQd3NuOUM0ZEFEUFRXaTF5SmhnV0V3VFpmZzZrS3Fwb1dXY1pmanNTVQ?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUVVieFlseWFHbTZJMlNaOVdCcXBka2VfOFZWd05OWTlYVHNLZ2dWT0dRYUplVGQwOWxWUEdoWmNLeDBLWERHeWF3empVdEZVaVVfQ3E2aXhTU19oc0hBNXI0ek16aDNHcmRzSEFYVTAtZ2FfdFRYNUc5a0Y4RzZvTm9uVWYzSkJq?oc=5)
-
----
-
-### [週末の「寝だめ」で血糖値が急上昇？ 休日にやりがちな“朝のNG習慣”と正しい過ごし方【糖尿病専門医が解説】 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5YTXBHYjFQdHVpaHVJbjV2Q1VldUpkdVpyWVJjU2pMS0xzcHMxT1ZOWVRwNkdGYVEtUUI2V1FuRnE2T0Ftc2FkQjBOVkkzX2pDMDdpazRnSUxqQl9tanlDbU9FNzlDZFluX0JYbHNR?oc=5)
-
-2026-12-12 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5YTXBHYjFQdHVpaHVJbjV2Q1VldUpkdVpyWVJjU2pMS0xzcHMxT1ZOWVRwNkdGYVEtUUI2V1FuRnE2T0Ftc2FkQjBOVkkzX2pDMDdpazRnSUxqQl9tanlDbU9FNzlDZFluX0JYbHNR?oc=5)
-
----
-
-### [この順番で食事をすると、血糖値のコントロールに役立つ可能性があります。](https://news.google.com/rss/articles/CBMijwFBVV95cUxNMnpUTWVfQUxIUkxqZjg4TERXOHhZcnpqeUFUeW5NU0NPNDdVbjFfSjY3VUI4MmJaUDFRbG9icnNZVHhSblk2Vkpud3JyQ1pVdUhBVjhMbXd4cWlfblpIT05seVZ4Y1ZvQjNZZ1gwc0h1YkZIV19QTjR4UnpZU2lpb0JuLW9xN1c2M1BHcFI2SQ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxNMnpUTWVfQUxIUkxqZjg4TERXOHhZcnpqeUFUeW5NU0NPNDdVbjFfSjY3VUI4MmJaUDFRbG9icnNZVHhSblk2Vkpud3JyQ1pVdUhBVjhMbXd4cWlfblpIT05seVZ4Y1ZvQjNZZ1gwc0h1YkZIV19QTjR4UnpZU2lpb0JuLW9xN1c2M1BHcFI2SQ?oc=5)
-
----
-
-### [なぜ血糖値は冬に悪化しがちなのか？ 知っておきたい糖尿病治療の現在地](https://news.google.com/rss/articles/CBMiggFBVV95cUxNcF9DbVg2WFBzbjVuRnctNFFvT0NWMDRWVk1iOUhxbTZZZVJTNnFQc3phRDh1b2ZNOW5MZ2Z4OU85X3c3NkxiOGRWZVpiQ3poWGMyanRiZFFGWnlrenBoX3phQ1RnLVhZU2VsOWpEdnhDd2VhejRlcTY1dTg3SHZjNGFB0gGHAUFVX3lxTE1RWlF3dHV3X2tpQmU3UXBsOE1aRUxLQjh0bEstOFJka0JYbkRLWjFkVFRZdW1ZbnNyY3BJdXRFcS11MmY2dTRoNjNxLTMtV2FsVkdWalVtZmdZZjZOSnk5ZG5hSHRuUU5tZVR3MFNsbnBjZGVaSjdaNi1WOFlYcWFnejZoR08xOA?oc=5)
-
-2026-12-12 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiggFBVV95cUxNcF9DbVg2WFBzbjVuRnctNFFvT0NWMDRWVk1iOUhxbTZZZVJTNnFQc3phRDh1b2ZNOW5MZ2Z4OU85X3c3NkxiOGRWZVpiQ3poWGMyanRiZFFGWnlrenBoX3phQ1RnLVhZU2VsOWpEdnhDd2VhejRlcTY1dTg3SHZjNGFB0gGHAUFVX3lxTE1RWlF3dHV3X2tpQmU3UXBsOE1aRUxLQjh0bEstOFJka0JYbkRLWjFkVFRZdW1ZbnNyY3BJdXRFcS11MmY2dTRoNjNxLTMtV2FsVkdWalVtZmdZZjZOSnk5ZG5hSHRuUU5tZVR3MFNsbnBjZGVaSjdaNi1WOFlYcWFnejZoR08xOA?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "シムビコートタービュヘイラー６０吸入（選） に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/budesonide/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # シムビコートタービュヘイラー６０吸入（選） 関連ニュース
@@ -94,13 +94,13 @@ last_modified_at: 2026-12-24
 
 ---
 
-### [中島美嘉 歌唱を伴う活動を一時的に休止、声帯ポリープの診断（ABEMA TIMES）](https://news.google.com/rss/articles/CBMif0FVX3lxTE42aGQ1bDlsdm01c2ZkYTN4ODBsZmlaRU94bGJtRURJNUlfMjAwVVlReWdWYkdCLVpfOWgzN3ZtdDM2NFVfQW5IQjRKbFFncGg3bGJLaG5vSnBVWkJ1endNazVZa2Y1UEc3MzlWaVZiQm1vdVRSUl9LNXN2QjNYX3M?oc=5)
+### [中島美嘉 歌唱を伴う活動を一時的に休止、声帯ポリープの診断](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HTnRHdy1Ycm1XY2I1bVdkZE1ubFJoU1JpZDdfVnJhZTRJOExTNjR0UGxpZ2ZhX1o4VWRIOUl1NW5NSG1ZbEpQU2NjVXdid2wzUXZWWXBUMTcyZG5zd1BR?oc=5)
 
 2026-12-22 <span class="news-indication-tag">声帯ポリープ</span>
 
 <span class="news-basis">対応：「声帯ポリープ」→ 予測適応症「polyp of vocal cord」（L5）</span>
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE42aGQ1bDlsdm01c2ZkYTN4ODBsZmlaRU94bGJtRURJNUlfMjAwVVlReWdWYkdCLVpfOWgzN3ZtdDM2NFVfQW5IQjRKbFFncGg3bGJLaG5vSnBVWkJ1endNazVZa2Y1UEc3MzlWaVZiQm1vdVRSUl9LNXN2QjNYX3M?oc=5)
+出典: [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HTnRHdy1Ycm1XY2I1bVdkZE1ubFJoU1JpZDdfVnJhZTRJOExTNjR0UGxpZ2ZhX1o4VWRIOUl1NW5NSG1ZbEpQU2NjVXdid2wzUXZWWXBUMTcyZG5zd1BR?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE42aGQ1bDlsdm01c2ZkYTN4ODBsZmlaRU94bGJtRURJNUlfMjAwVVlReWdWYkdCLVpfOWgzN3ZtdDM2NFVfQW5IQjRKbFFncGg3bGJLaG5vSnBVWkJ1endNazVZa2Y1UEc3MzlWaVZiQm1vdVRSUl9LNXN2QjNYX3M?oc=5) · [ABEMA TIMES](https://news.google.com/rss/articles/CBMiVEFVX3lxTE85OFpYWFhSdmxxVVZxZTFlakJULUFWdFlSaVVnOVBLVmpybV9kUzFVeVdoQThtVHdVX0xKamV2RFlDMkJCM2hsYWttZXZHY3FVMzIxOQ?oc=5)
 
 ---
 

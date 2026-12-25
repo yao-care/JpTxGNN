@@ -32,11 +32,27 @@ last_modified_at: 2026-12-25
 
 ## 関連ニュース（50 件）
 
+### [260万年前の巨大ゾウに解体の痕跡 エチオピアで見つかった石器が語ること](https://news.google.com/rss/articles/CBMitwFBVV95cUxNSUF3ajNCV0d1TEVlWHJDSmtRZDFmMGlmRnJRZ2pwTEx3a05kRmhSNngtcHktbmRkVWkyWHhESm5Od0xJTUs3eWpkX0FpeHBtZE5qX0pOamd2ZDZzRG9ndE9BTTlfOVVCbzYtZHZkc19ncnI0WjctU0t4Q0ExeklsZmwwc3UxelBORURSSWVreDdURWFTNnYxT0FCSThCcHBqZE9Yb2FXN0dTQmxQdXYzU1lxeEg5eWM?oc=5)
+
+2026-12-25
+
+出典: [クーリエ・ジャポン](https://news.google.com/rss/articles/CBMitwFBVV95cUxNSUF3ajNCV0d1TEVlWHJDSmtRZDFmMGlmRnJRZ2pwTEx3a05kRmhSNngtcHktbmRkVWkyWHhESm5Od0xJTUs3eWpkX0FpeHBtZE5qX0pOamd2ZDZzRG9ndE9BTTlfOVVCbzYtZHZkc19ncnI0WjctU0t4Q0ExeklsZmwwc3UxelBORURSSWVreDdURWFTNnYxT0FCSThCcHBqZE9Yb2FXN0dTQmxQdXYzU1lxeEg5eWM?oc=5)
+
+---
+
 ### [50代からは認知症リスクに要注意！「脳のゴミ」をきれいに掃除するための睡眠新常識とは（HALMEK up）](https://news.google.com/rss/articles/CBMif0FVX3lxTFB3b0pHYTdtVmpYbmJWaE5uUW9feHlieGtWZ3hFb1A3c3RhbmxoeWtCVk9KWG5xZDBoUDhMSERIRzkwQjVXdnZPem5XU3BORjhyWHhDZVBRekdEYlp4Sm9RVHY1ODgzZnlwNm53a1ZyX2EzVDRJWGcyeVQ4QlNVeHc?oc=5)
 
 2026-12-25
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFB3b0pHYTdtVmpYbmJWaE5uUW9feHlieGtWZ3hFb1A3c3RhbmxoeWtCVk9KWG5xZDBoUDhMSERIRzkwQjVXdnZPem5XU3BORjhyWHhDZVBRekdEYlp4Sm9RVHY1ODgzZnlwNm53a1ZyX2EzVDRJWGcyeVQ4QlNVeHc?oc=5)
+
+---
+
+### [50代からは認知症リスクに要注意！「脳のゴミ」をきれいに掃除するための睡眠新常識とは](https://news.google.com/rss/articles/CBMiWkFVX3lxTE51dVVtZlZmSVVPY3dOdDYzZ2ZTWHBTeUVUMXBDMklnRTZuOW9jQnR3T053NEV1OGNETlB6NGVmdWpGYlZYcXVLYXlwRlVMc182VjBXQ3VBTHRrZw?oc=5)
+
+2026-12-25
+
+出典: [スポーツ報知](https://news.google.com/rss/articles/CBMiWkFVX3lxTE51dVVtZlZmSVVPY3dOdDYzZ2ZTWHBTeUVUMXBDMklnRTZuOW9jQnR3T053NEV1OGNETlB6NGVmdWpGYlZYcXVLYXlwRlVMc182VjBXQ3VBTHRrZw?oc=5)
 
 ---
 
@@ -413,22 +429,6 @@ last_modified_at: 2026-12-25
 2026-12-07
 
 出典: [Yahoo!ファイナンス](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQjlLdEZfdmFydkpQNnpXNkdhcXdWTzNobUJrMmY4N2hTYXZQZklvckNkcUtEZkJ2NlN1UTJULVpERzdOLTBmbE9XMTNRaDE4ZnZySkFpdDh6dVR5ZTNQQklTMm9jejlHUlptWVZWT0RCTjRWSHJKQ3dpVVBwcWhoM1QzdE4zTW8?oc=5)
-
----
-
-### [認知症の4割はリスクを下げられる？ 1万人を診た医師が語る、脳の未来を変える「4つの新習慣」(メディカルドック)](https://news.yahoo.co.jp/articles/ea7bd64d1140f43fe5bbf819d669b26cdcdaa7b1?source=rss)
-
-2026-12-07
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/ea7bd64d1140f43fe5bbf819d669b26cdcdaa7b1?source=rss)
-
----
-
-### [【医療新世紀】年寄り扱いで認知症・介護リスク増加](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KdVhRUVo4cFNRc0JRU1VXN0k4YTBaQU5PUTA4MnlrMFRabDdVTGRkcDZRT0xTTTNzcnBybzNYUVBDMkQ5NFJDZnJPem9PVUZ5QzZKUS04cDRMWFE?oc=5)
-
-2026-12-06
-
-出典: [山陰中央新報デジタル](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KdVhRUVo4cFNRc0JRU1VXN0k4YTBaQU5PUTA4MnlrMFRabDdVTGRkcDZRT0xTTTNzcnBybzNYUVBDMkQ5NFJDZnJPem9PVUZ5QzZKUS04cDRMWFE?oc=5)
 
 ---
 
