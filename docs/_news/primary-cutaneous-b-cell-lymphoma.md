@@ -3,9 +3,9 @@ layout: default
 title: "B細胞リンパ腫 (primary cutaneous B-cell lymphoma) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "B細胞リンパ腫 (primary cutaneous B-cell lymphoma) に関する健康ニュース。ニュース 10 件、関連医薬品 7 件。"
+description: "B細胞リンパ腫 (primary cutaneous B-cell lymphoma) に関する健康ニュース。ニュース 11 件、関連医薬品 7 件。"
 permalink: /news/primary-cutaneous-b-cell-lymphoma/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-26
 ---
 
 # B細胞リンパ腫 (primary cutaneous B-cell lymphoma) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="B細胞リンパ腫 (primary cutaneous B-cell lymphoma) に関するニュースは？">
-<strong>B細胞リンパ腫 (primary cutaneous B-cell lymphoma)</strong> には現在 <strong>10 件</strong>の関連ニュースと 7 件の関連医薬品があります。
+<strong>B細胞リンパ腫 (primary cutaneous B-cell lymphoma)</strong> には現在 <strong>11 件</strong>の関連ニュースと 7 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,15 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## 関連ニュース（10 件）
+## 関連ニュース（11 件）
+
+### [B細胞リンパ腫市場―2026年～2034年の世界市場規模、シェア、動向および成長に関するレポート](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5sSFQ4MVJYRGMzeV90a2dNY0s5OFpxZkRLZ2NhYlpSMkhYRkRaWEE4SWtybTRYbzBsLWRwSHZLVFRNUGNja1NSaFRrWEVUNHM?oc=5)
+
+2026-12-25
+
+出典: [Newscast.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5sSFQ4MVJYRGMzeV90a2dNY0s5OFpxZkRLZ2NhYlpSMkhYRkRaWEE4SWtybTRYbzBsLWRwSHZLVFRNUGNja1NSaFRrWEVUNHM?oc=5)
+
+---
 
 ### [治療歴の多い再発・難治性大細胞型B細胞リンパ腫に対しglofitamab単剤の固定期間投与で持続的な奏効、5年の結果【ASH 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZDNDUGN0ZWItLXJBY1llZkFGS2tlUEttRDhhbGVWRXBLODhacmJRT1NWSTVjaGFUeEdfbTkxRGtXYzVtNUdUYUhpMXF5bDc5S2V5RDdfck9VcUl6dnZfS0NyRzZ5c3BaZFhzZHJSN29NdlBWVmZRTTdBdjQ0REY1NFhjYXFieXVl?oc=5)
 

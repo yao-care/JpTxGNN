@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Carboplatin に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/carboplatin/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Carboplatin 関連ニュース
@@ -53,6 +53,16 @@ last_modified_at: 2026-12-25
 
 ---
 
+### [B細胞リンパ腫市場―2026年～2034年の世界市場規模、シェア、動向および成長に関するレポート](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5sSFQ4MVJYRGMzeV90a2dNY0s5OFpxZkRLZ2NhYlpSMkhYRkRaWEE4SWtybTRYbzBsLWRwSHZLVFRNUGNja1NSaFRrWEVUNHM?oc=5)
+
+2026-12-25 <span class="news-indication-tag">B細胞リンパ腫</span>
+
+<span class="news-basis">対応：「B細胞リンパ腫」→ 既存の適応症</span>
+
+出典: [Newscast.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5sSFQ4MVJYRGMzeV90a2dNY0s5OFpxZkRLZ2NhYlpSMkhYRkRaWEE4SWtybTRYbzBsLWRwSHZLVFRNUGNja1NSaFRrWEVUNHM?oc=5)
+
+---
+
 ### [17歳で大腸がんと診断された。](https://news.google.com/rss/articles/CBMibEFVX3lxTE56TDEwM0hRQXI0TWROcWo4RzdydWVENUtBdGV4cXo0dFlTM1dVeXdHZG85N1IzSHJ6M0tPZVRxcE44b2g2ZXJFMC1YR2xVWW15RHVhSkt6YUlPQXNrdzhQbmJhUU93SGF4M3ExVA?oc=5)
 
 2026-12-25 <span class="news-indication-tag">大腸がん</span>
@@ -90,6 +100,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [奈良新聞](https://news.google.com/rss/articles/CBMiX0FVX3lxTE43NzV3cDZWNE81R0dKdDMtSjRKV1d3aXhCNXc4czQ4bUJfbElnXzZSMURkalhYNEpWUlpkN2o1Snh0ajVIT2ZRNnFMTWdZeVlOQnA4bHJ2ZGVmZElLTnNB?oc=5)
+
+---
+
+### [白金製剤抵抗性の再発卵巣癌にFRα標的の抗体薬物複合体](https://news.google.com/rss/articles/CBMigwFBVV95cUxOZWR1Zkczejk0ZEVUOTZWMURLNVhYVzRUOFFsc1BRdm9JY0ZpNFktZVFSZmEtV0xSNlFpaU5lZ3hNc0ZUbTg2dkxUam5YUE53Vi1MaUowYk4tLXVMNzhNSlh3RjU2b3BTUGtkaWItMDBmY3o4a2R2T2RrVEVKWDBhc2lxTQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">卵巣癌</span>
+
+<span class="news-basis">対応：「卵巣癌」→ 既存の適応症</span>
+
+出典: [日経メディカル](https://news.google.com/rss/articles/CBMigwFBVV95cUxOZWR1Zkczejk0ZEVUOTZWMURLNVhYVzRUOFFsc1BRdm9JY0ZpNFktZVFSZmEtV0xSNlFpaU5lZ3hNc0ZUbTg2dkxUam5YUE53Vi1MaUowYk4tLXVMNzhNSlh3RjU2b3BTUGtkaWItMDBmY3o4a2R2T2RrVEVKWDBhc2lxTQ?oc=5)
 
 ---
 
@@ -223,6 +243,16 @@ last_modified_at: 2026-12-25
 
 ---
 
+### [γ-アミノ酪酸(GABA)が乳がん細胞の増殖と乳腺組織の異形成を抑制](https://news.google.com/rss/articles/CBMickFVX3lxTE42NVNVa2pFTkxyTUhUZm80NHFxY2VzM0JqLWpFcWxNb3ptelQ0RUdOYWo5SXUyWVM2azJORlE4OVRIbVlNOXA2aUxWN0ViOVpDRkJIbzhINVNDZFpleXhNcWNLb213Rmtzc0JhUlA0Tnp1dw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMickFVX3lxTE42NVNVa2pFTkxyTUhUZm80NHFxY2VzM0JqLWpFcWxNb3ptelQ0RUdOYWo5SXUyWVM2azJORlE4OVRIbVlNOXA2aUxWN0ViOVpDRkJIbzhINVNDZFpleXhNcWNLb213Rmtzc0JhUlA0Tnp1dw?oc=5)
+
+---
+
 ### [専門家が若年層における大腸がんの危険性を警告：消化器系の問題と間違えやすい3つの兆候。](https://news.google.com/rss/articles/CBMivAFBVV95cUxNRXh0UVR4UGc2djJPeGlKdDJLakIwTjhXOUFGVDhZbXhYcUN0UG1lM1RiSzZZZWpOSERwSWlsYU1Ib0ZBZFFieWthdXdYQTZ0Qm1iZ1BqR2xFV2ZrNS1YaFlWRDR0UzdNSFhaYTBNRWVrTlhROHluR2MtTGZtRWF5ZFYzWWNTVFdoa2Y1TTAzMnNweHA4d2U1cktCVnBGaHo3bUp0MWMycndMUzY3b1JaYk9vYTg0d0tzM05Obw?oc=5)
 
 2026-12-23 <span class="news-indication-tag">大腸がん</span>
@@ -250,16 +280,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「大腸がん」→ 予測適応症「直腸粘液腺癌 (rectum mucinous adenocarcinoma)」（L5）、予測適応症「colon mucinous adenocarcinoma」（L5）</span>
 
 出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9DcWMtRFVVbXdlLS13UVZ0OXlSZGViZDgtRFNEcmoxZTFreWhyRkxCdks5cG1lZFl4QVM4TGZkVUxYT0dHTEdaenFYb1lsUlZRSGhlcVFnSEZ1VkhMaEE?oc=5)
-
----
-
-### [γ-アミノ酪酸(GABA)が乳がん細胞の増殖と乳腺組織の異形成を抑制](https://news.google.com/rss/articles/CBMickFVX3lxTE42NVNVa2pFTkxyTUhUZm80NHFxY2VzM0JqLWpFcWxNb3ptelQ0RUdOYWo5SXUyWVM2azJORlE4OVRIbVlNOXA2aUxWN0ViOVpDRkJIbzhINVNDZFpleXhNcWNLb213Rmtzc0JhUlA0Tnp1dw?oc=5)
-
-2026-12-23 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [Infoseek](https://news.google.com/rss/articles/CBMickFVX3lxTE42NVNVa2pFTkxyTUhUZm80NHFxY2VzM0JqLWpFcWxNb3ptelQ0RUdOYWo5SXUyWVM2azJORlE4OVRIbVlNOXA2aUxWN0ViOVpDRkJIbzhINVNDZFpleXhNcWNLb213Rmtzc0JhUlA0Tnp1dw?oc=5)
 
 ---
 
@@ -293,16 +313,6 @@ last_modified_at: 2026-12-25
 
 ---
 
-### [発見が難しい「卵巣がん」、がんになる前に血液で見つけられる可能性か 前がん病変のある人を検出した新研究に注目](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOExJQWJUS1lxT25iT2V4N2hDZkJuTkRlOE9ncnFidjczN0tGTnAxd0J3LTZxSEExM255RWpLWEZIWThmM1NkdmtmU3BXWWxaT2daNWNQaEFKbXJjZmZrdkRRT2tkaERwaWwzRnQ4VENPX243MHpua2tuZThVeFBOYmx2alFiaEJy?oc=5)
-
-2026-12-23 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">卵巣がん</span>
-
-<span class="news-basis">対応：「卵巣がん」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOExJQWJUS1lxT25iT2V4N2hDZkJuTkRlOE9ncnFidjczN0tGTnAxd0J3LTZxSEExM255RWpLWEZIWThmM1NkdmtmU3BXWWxaT2daNWNQaEFKbXJjZmZrdkRRT2tkaERwaWwzRnQ4VENPX243MHpua2tuZThVeFBOYmx2alFiaEJy?oc=5)
-
----
-
 ### [発見が難しい「卵巣がん」、がんになる前に血液で見つけられる可能性か 前がん病変のある人を検出した新研究に注目](https://news.google.com/rss/articles/CBMif0FVX3lxTE5XMEV0X2lXaWt4Zkx0RkphUDZQSWNSdVhrelBrQnM4MFVkRkhDVm4wVC1VYVM2bEUwb1A1R25fNjk2Q2kwa2RRSFpCNG1HYUotNlNpeXB3aC1TVlVndG84NENhZ1A2VW9lbl9FWWp2Z29YMS1yU0V6UGhtaWgwZUU?oc=5)
 
 2026-12-23 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">卵巣がん</span>
@@ -310,6 +320,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「卵巣がん」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5XMEV0X2lXaWt4Zkx0RkphUDZQSWNSdVhrelBrQnM4MFVkRkhDVm4wVC1VYVM2bEUwb1A1R25fNjk2Q2kwa2RRSFpCNG1HYUotNlNpeXB3aC1TVlVndG84NENhZ1A2VW9lbl9FWWp2Z29YMS1yU0V6UGhtaWgwZUU?oc=5)
+
+---
+
+### [発見が難しい「卵巣がん」、がんになる前に血液で見つけられる可能性か 前がん病変のある人を検出した新研究に注目](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOExJQWJUS1lxT25iT2V4N2hDZkJuTkRlOE9ncnFidjczN0tGTnAxd0J3LTZxSEExM255RWpLWEZIWThmM1NkdmtmU3BXWWxaT2daNWNQaEFKbXJjZmZrdkRRT2tkaERwaWwzRnQ4VENPX243MHpua2tuZThVeFBOYmx2alFiaEJy?oc=5)
+
+2026-12-23 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">卵巣がん</span>
+
+<span class="news-basis">対応：「卵巣がん」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOExJQWJUS1lxT25iT2V4N2hDZkJuTkRlOE9ncnFidjczN0tGTnAxd0J3LTZxSEExM255RWpLWEZIWThmM1NkdmtmU3BXWWxaT2daNWNQaEFKbXJjZmZrdkRRT2tkaERwaWwzRnQ4VENPX243MHpua2tuZThVeFBOYmx2alFiaEJy?oc=5)
 
 ---
 
@@ -350,6 +370,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「大腸がん」→ 予測適応症「直腸粘液腺癌 (rectum mucinous adenocarcinoma)」（L5）、予測適応症「colon mucinous adenocarcinoma」（L5）</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JcW45TnZHWWJUYmhsbXB1b2VyU29QV3R5a1pISGlsejV3cml5Nk40OUdUWVF1Z19PVXBJSm1WOURES09ia2xuOWhPYl9SWDNfUXdYeWJ6dkxodC15bGozakNtNXh6VWtmd0VRYzVnSVF1a3NPVF96STdia1R5RHc?oc=5) · [ニコニコニュース](https://news.google.com/rss/articles/CBMidkFVX3lxTE9KQXZOdllPVFNVS21MX1VTc09WamNrRzVIbXptOGIyd2hWblpibnRPTEp1VERhNVRTbno5a0NudVJ4SHZvQnZuaEViUDd3OU16RkZtVDFHNWJ6UUxMU0Y1a3hYY1VLRkZTZVhtaTFXSDNGY3E4SHc?oc=5)
+
+---
+
+### [5位は肝臓がん､2位は大腸がん…現役医師が解説｢日本人の命を奪うがん｣ワースト5で唯一増え続けている部位 - PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KWUY0ekpEWkwtT0Z4VGZ1bVQwOXktQXNSd2swaC1zbnBITnBGUUxBdEFBRDdkM0I4Vk5FeFA2STBxUFAzSG5KLUIwVDJzdU1LUUdmbDViWkw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肝臓がん</span> <span class="news-indication-tag">大腸がん</span>
+
+<span class="news-basis">対応：「大腸がん」→ 予測適応症「直腸粘液腺癌 (rectum mucinous adenocarcinoma)」（L5）、予測適応症「colon mucinous adenocarcinoma」（L5）</span>
+
+出典: [PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KWUY0ekpEWkwtT0Z4VGZ1bVQwOXktQXNSd2swaC1zbnBITnBGUUxBdEFBRDdkM0I4Vk5FeFA2STBxUFAzSG5KLUIwVDJzdU1LUUdmbDViWkw?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
 
 出典: [Newscast.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTE42SG9OdjNXa1VCVnhaaFc2cWdaeDZITTJXMUdJclV5ZE1OeWhyRkJvT3BuX3lRQWJpOTEzME5UdFk1YzllNTJkS0ZwQ3pFS0k?oc=5)
-
----
-
-### [健診で『肺に影あり・要精密検査』と指摘された50代女性→「もしかして肺がんかも」慌てて受診すると…発覚した“驚きの病名”](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3Wk8xSk1vSlFsVld1bk1QUnk1TlVjX25jdVduWFcxWXZ5cXlzVzA3MTFNQlZmb0hxS1pKaTlQdGhPWF8xSG9veEIwWnF2cGc?oc=5)
-
-2026-12-22 <span class="news-indication-tag">肺がん</span>
-
-<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
-
-出典: [TRILL](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3Wk8xSk1vSlFsVld1bk1QUnk1TlVjX25jdVduWFcxWXZ5cXlzVzA3MTFNQlZmb0hxS1pKaTlQdGhPWF8xSG9veEIwWnF2cGc?oc=5)
-
----
-
-### [75歳以上のStageIII NSCLC、連日低用量カルボプラチン併用CRTを支持（JCOG1914最終解析）／日本肺癌学会](https://news.google.com/rss/articles/CBMiX0FVX3lxTE90QUlSbGc0SEk3NFp4d2xyMUJhUEpzaUplQUFxbzRjcVBtRlgxZHhnVXh4YktsQnFaMUxiMlV0bzZQWDdYY1BsZktHWGs1YU5wUG5xaVRPTXVnZHRRMEpN?oc=5)
-
-2026-12-21 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">対応：「肺癌」→ 既存の適応症</span>
-
-出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE90QUlSbGc0SEk3NFp4d2xyMUJhUEpzaUplQUFxbzRjcVBtRlgxZHhnVXh4YktsQnFaMUxiMlV0bzZQWDdYY1BsZktHWGs1YU5wUG5xaVRPTXVnZHRRMEpN?oc=5)
-
----
-
-### [日本の腫瘍内科を切り開いた肺がん治療のパイオニア 中川和彦氏を特集 DOCTOR'S MAGAZINE ドクターズマガジン11月号発刊](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mWkp1NWJFaktYSTJ0NjRSTEVzNnNPZWxHdXlRTU82dG53aWRzMDUzOTNpQ0dKcEh6b2VSZkFITTFyMDAzcVBRWG9ac3Jxa1p5S3ZKbTQwbWVSTHM?oc=5)
-
-2026-12-21 <span class="news-indication-tag">腫瘍</span> <span class="news-indication-tag">肺がん</span>
-
-<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
-
-出典: [朝日新聞](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mWkp1NWJFaktYSTJ0NjRSTEVzNnNPZWxHdXlRTU82dG53aWRzMDUzOTNpQ0dKcEh6b2VSZkFITTFyMDAzcVBRWG9ac3Jxa1p5S3ZKbTQwbWVSTHM?oc=5)
 
 ---
 

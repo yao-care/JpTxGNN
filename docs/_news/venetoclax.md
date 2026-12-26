@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Venetoclax に関する健康ニュース。予測適応症 6 件。"
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Venetoclax 関連ニュース
@@ -60,6 +60,16 @@ last_modified_at: 2026-12-25
 
 ---
 
+### [子どもの白血病、毒性の強い抗がん剤に「免疫療法」が安全に取って代わる](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XR3R5QTNiVjI2LTFPaC1sTG9hNE9SQTVlNkpZU2prTlVGVGNpUFFfZnpSUU9hSUdNN0xxcDBPaGF1QW5qZmRucGNwN2l3VDRDZ3JhY005MlZTY2M?oc=5)
+
+2026-12-25 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [ナゾロジー](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XR3R5QTNiVjI2LTFPaC1sTG9hNE9SQTVlNkpZU2prTlVGVGNpUFFfZnpSUU9hSUdNN0xxcDBPaGF1QW5qZmRucGNwN2l3VDRDZ3JhY005MlZTY2M?oc=5)
+
+---
+
 ### [子どもの白血病、毒性の強い抗がん剤に「免疫療法」が安全に取って代わる](https://news.google.com/rss/articles/CBMiekFVX3lxTE1scFRmRnQtbjlEOU1obkotQXJiTFlGZlpxVXljRzJJREc2WURvOS1RUE1QWDRZeEtzQ25zRFlJTkpxejhHVWdWWFV6VWJVN1hRT3VQU3dfQzZJSzl6MGtvcWo5WmdkUnRDVi1GMlBiZjYwNXd1Y184Z0Z30gF_QVVfeXFMTXZuRDFkSFAwYWRYNXo4YTNNLV9JcnJUMlRNQnR6RDNYMkJBWlhnZVNKenhXbW1CUTM1YkpqZmhkZXBmMXBzRXFIcllmZTd1UDJYSXBqRHBmWjcyWFlidXR2T21ReFVPWVBxVGwzRk03cURveUdyTDBHcGc0WjhCaw?oc=5)
 
 2026-12-25 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">白血病</span>
@@ -67,6 +77,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「白血病」→ 既存の適応症</span>
 
 出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiekFVX3lxTE1scFRmRnQtbjlEOU1obkotQXJiTFlGZlpxVXljRzJJREc2WURvOS1RUE1QWDRZeEtzQ25zRFlJTkpxejhHVWdWWFV6VWJVN1hRT3VQU3dfQzZJSzl6MGtvcWo5WmdkUnRDVi1GMlBiZjYwNXd1Y184Z0Z30gF_QVVfeXFMTXZuRDFkSFAwYWRYNXo4YTNNLV9JcnJUMlRNQnR6RDNYMkJBWlhnZVNKenhXbW1CUTM1YkpqZmhkZXBmMXBzRXFIcllmZTd1UDJYSXBqRHBmWjcyWFlidXR2T21ReFVPWVBxVGwzRk03cURveUdyTDBHcGc0WjhCaw?oc=5)
+
+---
+
+### [B細胞リンパ腫市場―2026年～2034年の世界市場規模、シェア、動向および成長に関するレポート](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5sSFQ4MVJYRGMzeV90a2dNY0s5OFpxZkRLZ2NhYlpSMkhYRkRaWEE4SWtybTRYbzBsLWRwSHZLVFRNUGNja1NSaFRrWEVUNHM?oc=5)
+
+2026-12-25 <span class="news-indication-tag">B細胞リンパ腫</span>
+
+<span class="news-basis">対応：「B細胞リンパ腫」→ 既存の適応症</span>
+
+出典: [Newscast.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5sSFQ4MVJYRGMzeV90a2dNY0s5OFpxZkRLZ2NhYlpSMkhYRkRaWEE4SWtybTRYbzBsLWRwSHZLVFRNUGNja1NSaFRrWEVUNHM?oc=5)
 
 ---
 
@@ -207,6 +227,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「白血病」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTFBoVVdiWGk1b3g3eHdrSWdBRDJiMGpyRWdtRkZ0UVozcEZ0MVdBWlhJUGhYc2VhNWdaS0F3am1wbzk2YXo2T21RTzZkd0JPNGxoQ3o4YWkxVVdQc3pqaHJ4UTN0UlhRZWxRSktBbXJzUjZmeHZIM3Bzdkg4TFlCZw?oc=5)
+
+---
+
+### [【闘病】風邪だと思った2週間の発熱、歯ぐきの出血とアザ 23歳で『急性白血病』](https://news.google.com/rss/articles/CBMif0FVX3lxTE8tQ2ZrVjBDeGFMY2JSUjg0aGl4YWtuVXBnc3FyWFlEODVhNDBvTUFfVGl5VEZvc0ZtOGEya18yajhvV1dGcWN2d1Bsc1NDNzZBSF94MXJSNVhKdWFxdTc3Qk1wNkJxOC1YMzJzM1gxSHNmb0pCekotN2x0alJzYlk?oc=5)
+
+2026-12-20 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">慢性骨髄性白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症；「慢性骨髄性白血病」→ 予測適応症「BCR-ABL1 陽性慢性骨髄性白血病 (chronic myelogenous leukemia, BCR-ABL1 positive)」（L5）</span>
+
+出典: [メディカルドック](https://news.google.com/rss/articles/CBMif0FVX3lxTE8tQ2ZrVjBDeGFMY2JSUjg0aGl4YWtuVXBnc3FyWFlEODVhNDBvTUFfVGl5VEZvc0ZtOGEya18yajhvV1dGcWN2d1Bsc1NDNzZBSF94MXJSNVhKdWFxdTc3Qk1wNkJxOC1YMzJzM1gxSHNmb0pCekotN2x0alJzYlk?oc=5)
 
 ---
 
@@ -507,36 +537,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「慢性骨髄性白血病」→ 予測適応症「BCR-ABL1 陽性慢性骨髄性白血病 (chronic myelogenous leukemia, BCR-ABL1 positive)」（L5）</span>
 
 出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tdF9nOE4wbUt3bW95YWpWa3J1cFI1TzRZNHVYcnB4b3RxUFRWQTBsdXk2a3I5cGV6R2hSRHQ1Rl94NTFOMk9hSTh2SkxhUjZFTFlmZFNCdmkwSjhjYk9v?oc=5)
-
----
-
-### [ハウ・ホアンの白血病治療：カン・ヴァンと1000人のスターファンからの「特効薬」。](https://news.google.com/rss/articles/CBMiowFBVV95cUxQWlh0cDhRcmJLSDR5WTdkX3ctUC1YZmg3OGk1Y2l4UlRVbzJYeE1RbVB2S2N2aUdQc0tWbUZfWFFrc2ZqQ1lpOWRMdDgtY1p3Y2FMdnBTN1NJaGlfUW5fdHoyTDdqNncxVUtSUThyaUVmV3FWaU5nb1lkOVVoTUd6U3hTMHJvYjhvdlRMZ24wVGlVQ2x0Ynl2bExaQkltSWtZOEww?oc=5)
-
-2026-12-13 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQWlh0cDhRcmJLSDR5WTdkX3ctUC1YZmg3OGk1Y2l4UlRVbzJYeE1RbVB2S2N2aUdQc0tWbUZfWFFrc2ZqQ1lpOWRMdDgtY1p3Y2FMdnBTN1NJaGlfUW5fdHoyTDdqNncxVUtSUThyaUVmV3FWaU5nb1lkOVVoTUd6U3hTMHJvYjhvdlRMZ24wVGlVQ2x0Ynl2bExaQkltSWtZOEww?oc=5)
-
----
-
-### [【闘病】人間ドックで白血球が低いと言われて2カ月 出血で判明した『急性前骨髄球性白血病』](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fTndkMmFiQ1lfU3FEZlg0ZGx4a0dsVUVwTGxCNFF5aXBhTzI4Wl9CcWxDd1pYLVlRX1h1aUhTeDlBZ2JSdHlXOTNwbG92TzVod0d3Rl8xSkJjSV9UQTVz?oc=5)
-
-2026-12-13 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fTndkMmFiQ1lfU3FEZlg0ZGx4a0dsVUVwTGxCNFF5aXBhTzI4Wl9CcWxDd1pYLVlRX1h1aUhTeDlBZ2JSdHlXOTNwbG92TzVod0d3Rl8xSkJjSV9UQTVz?oc=5) · [メディカルドック](https://news.google.com/rss/articles/CBMif0FVX3lxTFBQekhPM2JrTHY1UWFRSkRObDZtLVdkVThDYnhTQ0l0cmdndE5kcTV1ajBWTmhGTmczTHF5ZXVmV0lnQjljY0VSTDF2MS1uWFhDc016YmthcE11czV6TDNNZl9FUVE0Q2RCdWIxZ1NYSUx3eXR1X0JQX1QtWnBXN3M?oc=5)
-
----
-
-### [VironexisのTim Cripe氏、肝臓への1回投与遺伝子治療で白血病患者3人が1年間寛解維持と発表 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vN2Z6SFpXTGhOai1IdXlSUHczcFcxRXdISU9lVnVYUGh6ZjZBWDNqUklkdXhHQ1RaQjZqcFo3MXNEakd1OTVJRjRkVEFwLVo3NTZlRW9QVmNQZw?oc=5)
-
-2026-12-13 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
-
-出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vN2Z6SFpXTGhOai1IdXlSUHczcFcxRXdISU9lVnVYUGh6ZjZBWDNqUklkdXhHQ1RaQjZqcFo3MXNEakd1OTVJRjRkVEFwLVo3NTZlRW9QVmNQZw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Nilotinib に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/nilotinib/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Nilotinib 関連ニュース
@@ -52,6 +52,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「白血病」→ 既存の適応症</span>
 
 出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMie0FVX3lxTE5oT3k5dG5nM0VkenhNVnF6anBuaGJpREhRQzBsYzdZQnZ3R2dWTGgzMTZqVWZKSXV6bEEtU1FpX1NyZEViVnFiM2ctMWo2dlhQb1ZxYTNreHRlZUpvZlZ1d2RjM01melB3THA2MDJfWmhwbmpoMVhYc1pqMA?oc=5)
+
+---
+
+### [子どもの白血病、毒性の強い抗がん剤に「免疫療法」が安全に取って代わる](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XR3R5QTNiVjI2LTFPaC1sTG9hNE9SQTVlNkpZU2prTlVGVGNpUFFfZnpSUU9hSUdNN0xxcDBPaGF1QW5qZmRucGNwN2l3VDRDZ3JhY005MlZTY2M?oc=5)
+
+2026-12-25 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [ナゾロジー](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XR3R5QTNiVjI2LTFPaC1sTG9hNE9SQTVlNkpZU2prTlVGVGNpUFFfZnpSUU9hSUdNN0xxcDBPaGF1QW5qZmRucGNwN2l3VDRDZ3JhY005MlZTY2M?oc=5)
 
 ---
 
@@ -162,6 +172,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「白血病」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTFBoVVdiWGk1b3g3eHdrSWdBRDJiMGpyRWdtRkZ0UVozcEZ0MVdBWlhJUGhYc2VhNWdaS0F3am1wbzk2YXo2T21RTzZkd0JPNGxoQ3o4YWkxVVdQc3pqaHJ4UTN0UlhRZWxRSktBbXJzUjZmeHZIM3Bzdkg4TFlCZw?oc=5)
+
+---
+
+### [【闘病】風邪だと思った2週間の発熱、歯ぐきの出血とアザ 23歳で『急性白血病』](https://news.google.com/rss/articles/CBMif0FVX3lxTE8tQ2ZrVjBDeGFMY2JSUjg0aGl4YWtuVXBnc3FyWFlEODVhNDBvTUFfVGl5VEZvc0ZtOGEya18yajhvV1dGcWN2d1Bsc1NDNzZBSF94MXJSNVhKdWFxdTc3Qk1wNkJxOC1YMzJzM1gxSHNmb0pCekotN2x0alJzYlk?oc=5)
+
+2026-12-20 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">慢性骨髄性白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症；「慢性骨髄性白血病」→ 既存の適応症</span>
+
+出典: [メディカルドック](https://news.google.com/rss/articles/CBMif0FVX3lxTE8tQ2ZrVjBDeGFMY2JSUjg0aGl4YWtuVXBnc3FyWFlEODVhNDBvTUFfVGl5VEZvc0ZtOGEya18yajhvV1dGcWN2d1Bsc1NDNzZBSF94MXJSNVhKdWFxdTc3Qk1wNkJxOC1YMzJzM1gxSHNmb0pCekotN2x0alJzYlk?oc=5)
 
 ---
 
@@ -512,26 +532,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「血液がん」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQU3c1WEpiWEU4TTA4MjRYSUpKa3ZJTDZIaGxRNy1hUzEyX1UyX09HYkh3RVQ5UFdaMElPY3gyRktWV2VqVVZRSkhDcXJWTHdnNWpaY21WZGtrNnJsWGs1OGh6amZ4RXJHMURJdzZ4WnV4X0lYU2lNYmJNWlUzcFRBMFQyQUdjQ1l2VS1yeXdHUWdqcE00YnNLMkVrU0F6dw?oc=5)
-
----
-
-### [急性骨髄性白血病、余命2週間の宣告から骨髄移植を経て見つけた新たな生き方](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtald1aVI4MDRXTTBlUHFUREtkb3pZTUJiVXpTQmFzSEhFRlJFdXA0VjRtekxwN04yc2RpUDlsV3dRSk4tVW5KUWFLc2Rpa1k3Q2w4?oc=5)
-
-2026-12-08 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">骨髄性白血病</span>
-
-<span class="news-basis">対応：「骨髄性白血病」→ 既存の適応症</span>
-
-出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtald1aVI4MDRXTTBlUHFUREtkb3pZTUJiVXpTQmFzSEhFRlJFdXA0VjRtekxwN04yc2RpUDlsV3dRSk4tVW5KUWFLc2Rpa1k3Q2w4?oc=5)
-
----
-
-### [【がん治験体験】慢性骨髄性白血病、「いつかは薬を止めたい」という願いを胸に臨床試験に参加](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sZmlETHQ4aWtXbHl1c1BiNjFXOWdRMmFicXc3cUZJOWZ3WWtKQzF0cDRFR1hOOE1tY094YUpydlBKUHZWSmhBZTlPWDR5RDNRTE1vbWt3?oc=5)
-
-2026-12-08 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">慢性骨髄性白血病</span>
-
-<span class="news-basis">対応：「慢性骨髄性白血病」→ 既存の適応症</span>
-
-出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sZmlETHQ4aWtXbHl1c1BiNjFXOWdRMmFicXc3cUZJOWZ3WWtKQzF0cDRFR1hOOE1tY094YUpydlBKUHZWSmhBZTlPWDR5RDNRTE1vbWt3?oc=5)
 
 ---
 

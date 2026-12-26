@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "白血病 (myeloid leukemia) に関する健康ニュース。ニュース 50 件、関連医薬品 11 件。"
 permalink: /news/myeloid-leukemia/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # 白血病 (myeloid leukemia) 関連ニュース
@@ -62,6 +62,14 @@ last_modified_at: 2026-12-25
 2026-12-25
 
 出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMie0FVX3lxTE5oT3k5dG5nM0VkenhNVnF6anBuaGJpREhRQzBsYzdZQnZ3R2dWTGgzMTZqVWZKSXV6bEEtU1FpX1NyZEViVnFiM2ctMWo2dlhQb1ZxYTNreHRlZUpvZlZ1d2RjM01melB3THA2MDJfWmhwbmpoMVhYc1pqMA?oc=5)
+
+---
+
+### [子どもの白血病、毒性の強い抗がん剤に「免疫療法」が安全に取って代わる](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XR3R5QTNiVjI2LTFPaC1sTG9hNE9SQTVlNkpZU2prTlVGVGNpUFFfZnpSUU9hSUdNN0xxcDBPaGF1QW5qZmRucGNwN2l3VDRDZ3JhY005MlZTY2M?oc=5)
+
+2026-12-25
+
+出典: [ナゾロジー](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XR3R5QTNiVjI2LTFPaC1sTG9hNE9SQTVlNkpZU2prTlVGVGNpUFFfZnpSUU9hSUdNN0xxcDBPaGF1QW5qZmRucGNwN2l3VDRDZ3JhY005MlZTY2M?oc=5)
 
 ---
 
@@ -150,6 +158,14 @@ last_modified_at: 2026-12-25
 2026-12-20
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTFBoVVdiWGk1b3g3eHdrSWdBRDJiMGpyRWdtRkZ0UVozcEZ0MVdBWlhJUGhYc2VhNWdaS0F3am1wbzk2YXo2T21RTzZkd0JPNGxoQ3o4YWkxVVdQc3pqaHJ4UTN0UlhRZWxRSktBbXJzUjZmeHZIM3Bzdkg4TFlCZw?oc=5)
+
+---
+
+### [【闘病】風邪だと思った2週間の発熱、歯ぐきの出血とアザ 23歳で『急性白血病』](https://news.google.com/rss/articles/CBMif0FVX3lxTE8tQ2ZrVjBDeGFMY2JSUjg0aGl4YWtuVXBnc3FyWFlEODVhNDBvTUFfVGl5VEZvc0ZtOGEya18yajhvV1dGcWN2d1Bsc1NDNzZBSF94MXJSNVhKdWFxdTc3Qk1wNkJxOC1YMzJzM1gxSHNmb0pCekotN2x0alJzYlk?oc=5)
+
+2026-12-20
+
+出典: [メディカルドック](https://news.google.com/rss/articles/CBMif0FVX3lxTE8tQ2ZrVjBDeGFMY2JSUjg0aGl4YWtuVXBnc3FyWFlEODVhNDBvTUFfVGl5VEZvc0ZtOGEya18yajhvV1dGcWN2d1Bsc1NDNzZBSF94MXJSNVhKdWFxdTc3Qk1wNkJxOC1YMzJzM1gxSHNmb0pCekotN2x0alJzYlk?oc=5)
 
 ---
 
@@ -430,22 +446,6 @@ last_modified_at: 2026-12-25
 2026-12-07
 
 出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTE81MzNLbjV4VUFtMXYtQVlZMF8zTXNOOU52SGxpYTE2SVJLUHNJb0NMaldpNFUyUFl0OXMxY2pzc2tWTVpGMkdtX2pCLWZmQldpeXRLSEIwaUt5MnB5cmc?oc=5)
-
----
-
-### [バンコクの有名ホテルのシェフ（38歳）が、ラマ3世橋付近で転落死。白血病の治療薬も発見。](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KOHdBUnJUTEg0dHJ6dDdZWlRPeG9TS0JqQVd1WEo2c0ktX3Nrb3dlRkZOSm1qVE10bm1JTTVSN3VkVDJMWW0xLUNtUm5CVHgxcGZQdg?oc=5)
-
-2026-12-07
-
-出典: [タイニュース・クロスボンバー](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KOHdBUnJUTEg0dHJ6dDdZWlRPeG9TS0JqQVd1WEo2c0ktX3Nrb3dlRkZOSm1qVE10bm1JTTVSN3VkVDJMWW0xLUNtUm5CVHgxcGZQdg?oc=5)
-
----
-
-### [加賀美早紀、活動休止を発表 血液の病気のため 過去に白血病で“余命3ヶ月”「お仕事は当分の間お休みさせていただきます」](https://news.google.com/rss/articles/CBMiXkFVX3lxTE91c19GYmdydGI5eEo3YTk5a1oxRWt3V3ZBZ3dEZFotUnplMmR6dHlCNDhLbU9RVnRMMEg2clNTV3JvSTdTUFQyMDR2OGdWYjJYYXljanM3Z3lXUHRkLVE?oc=5)
-
-2026-12-07
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTE91c19GYmdydGI5eEo3YTk5a1oxRWt3V3ZBZ3dEZFotUnplMmR6dHlCNDhLbU9RVnRMMEg2clNTV3JvSTdTUFQyMDR2OGdWYjJYYXljanM3Z3lXUHRkLVE?oc=5)
 
 ---
 

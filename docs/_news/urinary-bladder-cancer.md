@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "膀胱癌 (urinary bladder cancer) 関連ニュース"
+title: "膀胱がん (urinary bladder cancer) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "膀胱癌 (urinary bladder cancer) に関する健康ニュース。ニュース 3 件、関連医薬品 2 件。"
+description: "膀胱がん (urinary bladder cancer) に関する健康ニュース。ニュース 4 件、関連医薬品 2 件。"
 permalink: /news/urinary-bladder-cancer/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
-# 膀胱癌 (urinary bladder cancer) 関連ニュース
+# 膀胱がん (urinary bladder cancer) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="膀胱癌 (urinary bladder cancer) に関するニュースは？">
-<strong>膀胱癌 (urinary bladder cancer)</strong> には現在 <strong>3 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<p class="key-answer" data-question="膀胱がん (urinary bladder cancer) に関するニュースは？">
+<strong>膀胱がん (urinary bladder cancer)</strong> には現在 <strong>4 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「膀胱癌」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「膀胱がん」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-25
 </ul>
 </div>
 
-## 関連ニュース（3 件）
+## 関連ニュース（4 件）
+
+### [MSD、膀胱がんの術前・術後補助療法でパドセブ併用の国内承認取得](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqc1ZTVS13T2c0UFIwSk10NmtWeVVhdnNVWjFCS01GZGdub3ZDRUtBN2gxcVA5Si01ckFfeW9EYldLaF85bTN1SFJWWnV1TzRpXzJQcFZHU2VtZmxzWURj0gFkQVVfeXFMTjRneHdUUXoyUVEtQTg3T3BmdlNFc0FSY2pHSHBQVkNxMDFPdUdUdklyeFd1cmxyMzZqVkY2OXV6b0ZLc25tdnl2SlJsNTQ4Y2gxMUhZWHVadHZ5Y1p1VHM1MGF6ZA?oc=5)
+
+2026-12-19
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqc1ZTVS13T2c0UFIwSk10NmtWeVVhdnNVWjFCS01GZGdub3ZDRUtBN2gxcVA5Si01ckFfeW9EYldLaF85bTN1SFJWWnV1TzRpXzJQcFZHU2VtZmxzWURj0gFkQVVfeXFMTjRneHdUUXoyUVEtQTg3T3BmdlNFc0FSY2pHSHBQVkNxMDFPdUdUdklyeFd1cmxyMzZqVkY2OXV6b0ZLc25tdnl2SlJsNTQ4Y2gxMUhZWHVadHZ5Y1p1VHM1MGF6ZA?oc=5)
+
+---
 
 ### [抗PD-1抗体/抗悪性腫瘍剤「キイトルーダ®」「キイジェクト®」「パドセブ™」との併用療法について膀胱癌における術前・術後補助療法としての承認を取得](https://news.google.com/rss/articles/CBMiXkFVX3lxTE44QjV2ekk4aTh0WE54NWdCOHIwYWpOZjFtMXRDaTFHWDJPQWZKTlNGUG1PNWZZNTZGZzNDVF95V3VIaUZsUmZqVzlyZkJnOGJicVQwczMwMGRrZFA1SlE?oc=5)
 

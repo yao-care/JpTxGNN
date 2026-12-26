@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ニューロタン錠５０ｍｇ（選） に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/losartan/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # ニューロタン錠５０ｍｇ（選） 関連ニュース
@@ -40,6 +40,16 @@ last_modified_at: 2026-12-25
 </div>
 
 ## 関連ニュース（50 件）
+
+### [「冬の朝」は血管の大敵》「朝食にトマトジュース」「朝の水・朝風呂のリスク」冬の「早朝高血圧（モーニングサージ）」を避ける血管防衛術（女性セブンプラス](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQm1nOHN4MnZ1Q0stdEFQZ1NtT3RUZkZRYkNGUFRKX1FFNnhaS3R2bjFicnRjd3lMTnFXY3htRFIycF9HYS0wRGJ5UFdrRXQ0ZVZLQkRGVDFydFlUc0lNX0tDUGpxaG5RSzlUYU9OOUpvWWctcFlGd0ZmZVlDWm82MnBnd0w4cGdL?oc=5)
+
+2026-12-26 <span class="news-indication-tag">高血圧</span>
+
+<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQm1nOHN4MnZ1Q0stdEFQZ1NtT3RUZkZRYkNGUFRKX1FFNnhaS3R2bjFicnRjd3lMTnFXY3htRFIycF9HYS0wRGJ5UFdrRXQ0ZVZLQkRGVDFydFlUc0lNX0tDUGpxaG5RSzlUYU9OOUpvWWctcFlGd0ZmZVlDWm82MnBnd0w4cGdL?oc=5)
+
+---
 
 ### [厳しい寒さが続く中、注意すべき5つの危険な神経疾患について警告が出されています。](https://news.google.com/rss/articles/CBMikAFBVV95cUxOaS1JSjQxVWNsZmZHRVgyemRydHVHR2tEaTJ3N2ltSUZJc0dmNUZzMmtlSE5fNVBYR1l6YXd0Z1FnYkd5Um80UlFudXN3WkVROU9yeGJmcGJaOEgtR21leVJnajYzVTViWmNORy1leEFkcTYxOUdPU3dtUThGemdXSmtaVnQ4MEJDLTVsSVdUd2w?oc=5)
 
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [糖尿病リソースガイド](https://news.google.com/rss/articles/CBMia0FVX3lxTFBUZWRjOW4tVnJ0aWE5OUFIOU16MnlOMndidXp0YkJLY1VDdDYzV1p2eDhXS3VsY01TQmpXeTJFRzlXYS1VZUNaQUsyMnpMcU5LQlRWbFpTaldFaFp6elJiMlZ5bkVCdno0WlhR?oc=5)
-
----
-
-### [ヘルシーに見えて実は危険？ 冬に食べ過ぎると“糖尿病リスクを高める”意外な食べ物ワースト3【専門医が解説】（オトナンサー）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZUs1RHdCQjlyMEM4Um9sR0hGU040R3lvR2thZC1OZ0JpTFdmblhpOUI3elptMndEdDRVMmdRYXQ3ZjB0NThpdzQ0bzMtWUhxNkRJNGtRaXJnb3p6RW03ekRpV0FKb0w4TFR0QWwyOXp6RXJjZFFzdjI5ZkJybmdIVUdOc25hR3p3?oc=5)
-
-2026-12-08 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZUs1RHdCQjlyMEM4Um9sR0hGU040R3lvR2thZC1OZ0JpTFdmblhpOUI3elptMndEdDRVMmdRYXQ3ZjB0NThpdzQ0bzMtWUhxNkRJNGtRaXJnb3p6RW03ekRpV0FKb0w4TFR0QWwyOXp6RXJjZFFzdjI5ZkJybmdIVUdOc25hR3p3?oc=5)
 
 ---
 

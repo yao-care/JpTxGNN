@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "インフルエンザ (influenza) に関する健康ニュース。ニュース 50 件、関連医薬品 1 件。"
 permalink: /news/influenza/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # インフルエンザ (influenza) 関連ニュース
@@ -31,6 +31,14 @@ last_modified_at: 2026-12-25
 </div>
 
 ## 関連ニュース（50 件）
+
+### [【くすり】 重症インフルエンザにタミフルは 「死亡率増加で、99.5％無益！」という衝撃的な研究結果](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1SW9QaUpJV2lmUF9RVkZENkIzUWRYMnl2U3E1UWJfVUp0b1QyTjQyUVU2S3lpQkNaQjBSVXFGUEtkTTFYcGNwVm0wU1JFNkdEZDZJb3NpMEJiYVlJQnFr?oc=5)
+
+2026-12-25
+
+出典: [選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1SW9QaUpJV2lmUF9RVkZENkIzUWRYMnl2U3E1UWJfVUp0b1QyTjQyUVU2S3lpQkNaQjBSVXFGUEtkTTFYcGNwVm0wU1JFNkdEZDZJb3NpMEJiYVlJQnFr?oc=5)
+
+---
 
 ### [妊娠29週の女性が、インフルエンザA型による合併症（重度の肺炎を含む）のため、危篤状態に陥っている。](https://news.google.com/rss/articles/CBMinAFBVV95cUxQSFFaZXVhY3NvT01LVENiMl9QcEpkX045MWdDanRsVXJlTXE1SEFBbWM1bjNPOGlUcXVMWXhlbGp2bHVDZ3lub2w1MXFvLVlGVjhfZElBOUVpOUZ4RVdKeFBBVEVmZGNSTmg1dVN0dFhYOF9FdlBSSU5IYmpYaU40Z2psUE0zTTU1OXQ2NGlQNndRcW1IV0RNV0dmeG4?oc=5)
 
@@ -101,6 +109,14 @@ last_modified_at: 2026-12-25
 2026-12-22
 
 出典: [大正製薬](https://news.google.com/rss/articles/CBMickFVX3lxTE1YZk1tUTEwQmtfaW1qVUNlOVVmc2hpR0RaTVRXWndUZ05qU0dCQkpyR1BOcHNqblhIS0FiTDV0Um1ZX3dScFJmbmNtNHhDMzcyS2ZrLVVMaVZYODA3NEtrcl9KaWVzQldZOTA1WkVDX0tyQQ?oc=5)
+
+---
+
+### [インフルエンザ発熱時の解熱鎮痛薬、成分選びを知っていますか？ - PR TIMES](https://news.google.com/rss/articles/CBMia0FVX3lxTFBsbXp0d1JCNnl0bUZ5WDVtUmI5bHZMLVl4OXFvZXNXZ0ZJQVhHQTItV2FQaUp0SmVYOTNVdHBOOWZNVkI0M0YyeGlJb2tDVUNMSy1lMFA1OHVMM0lyMHJUOFRzcVJvOUZFaXpR?oc=5)
+
+2026-12-22
+
+出典: [PR TIMES](https://news.google.com/rss/articles/CBMia0FVX3lxTFBsbXp0d1JCNnl0bUZ5WDVtUmI5bHZMLVl4OXFvZXNXZ0ZJQVhHQTItV2FQaUp0SmVYOTNVdHBOOWZNVkI0M0YyeGlJb2tDVUNMSy1lMFA1OHVMM0lyMHJUOFRzcVJvOUZFaXpR?oc=5)
 
 ---
 
@@ -413,22 +429,6 @@ last_modified_at: 2026-12-25
 2026-12-12
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdW9PdmU0bWRFV19iamF3WU5kWk9ldnZLTFlGRVdwMWg3ejFGUFNNYVRRYkZyX01KYzZ0RUhTcmZwRzRGZWU4VHlQbFkwaElndDRTdS1iVEl0TVVFUnlYeE0zd2NRS2VhbjJkNUo5YjAyZlVLYW9JV2pVWG5UYnlFYmdYYmhXSTJO?oc=5)
-
----
-
-### [慣れっこになっていないか「インフルエンザ」の流行──対策は今のままでいいの？ #エキスパートトピ（石田雅彦） - エキスパート](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaVVvTm5mTXhabTk2LUVFSFNJaWRNUUVPdjJvWXZUT201VmpyYkNKUzlZNWdKN2hhR09WQjhPQy1lbExNTHg1a3pNNnkwaGRYLU5MeEVGUDFEUV9iSElsT3ZlVE5ZRW5obXQ3X1JoX3NPbGEzTjY1WU1TTU1VbVZYbTIzV0tkenNK?oc=5)
-
-2026-12-11
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaVVvTm5mTXhabTk2LUVFSFNJaWRNUUVPdjJvWXZUT201VmpyYkNKUzlZNWdKN2hhR09WQjhPQy1lbExNTHg1a3pNNnkwaGRYLU5MeEVGUDFEUV9iSElsT3ZlVE5ZRW5obXQ3X1JoX3NPbGEzTjY1WU1TTU1VbVZYbTIzV0tkenNK?oc=5)
-
----
-
-### [インフルエンザA型感染後2日目に急性呼吸不全を発症。](https://news.google.com/rss/articles/CBMibkFVX3lxTE13eTFPRW1VMjZJb01ib1pYVmN0NllBazdncU42WFNRLVFZMUcxeHNUenBxM2VCQk10S2szWVNMZFMtWWNMN1E5czZMcVRQOEtLRHBpdDhhcmZ5SllaTDBXOWJONWhRUV9QaU9tZTlB?oc=5)
-
-2026-12-11
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMibkFVX3lxTE13eTFPRW1VMjZJb01ib1pYVmN0NllBazdncU42WFNRLVFZMUcxeHNUenBxM2VCQk10S2szWVNMZFMtWWNMN1E5czZMcVRQOEtLRHBpdDhhcmZ5SllaTDBXOWJONWhRUV9QaU9tZTlB?oc=5)
 
 ---
 

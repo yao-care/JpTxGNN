@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Rivaroxaban に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/rivaroxaban/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Rivaroxaban 関連ニュース
@@ -37,6 +37,26 @@ last_modified_at: 2026-12-25
 </div>
 
 ## 関連ニュース（50 件）
+
+### [動悸が気になる50代は何を食べる？心臓専門医がすすめる「身近な食材」と食べるタイミング(HALMEK up)](https://news.yahoo.co.jp/articles/857c3bef99bc92836671e7b6b668188cebefc89f?source=rss)
+
+2026-12-26 <span class="news-indication-tag">不整脈</span>
+
+<span class="news-basis">対応：「不整脈」→ 既存の適応症</span>
+
+出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/857c3bef99bc92836671e7b6b668188cebefc89f?source=rss)
+
+---
+
+### [【イチ推し2026】「面影が全然無い」9年前にリウマチを発症、要介護5で車椅子生活…直木賞作家・志茂田景樹〝86歳の姿〟に衝撃「凄い変化」「今でもおしゃれ！」「元気そうで良かった」【#OTTOプレーバック】 (西スポWEB OTTO!)](https://news.google.com/rss/articles/CBMijgFBVV95cUxNM1pzZVR3TlowaURPX1I1NEV2T0Y2Z1NQOHY0QzZsc3hFT3VxRGlWWGRTNm5ocGRVekhuRzFycjk5TXhsUjJlQUx2SmhRS1VxZWYzZ25YbjhXNzFkTklsVVNmaXBmcjIxRU1IbmZqNUloZTE4dm9TUXNoWU5BQWNHU3BIdmJRZzhiU3k1YVFB?oc=5)
+
+2026-12-26 <span class="news-indication-tag">リウマチ</span>
+
+<span class="news-basis">対応：「リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNM1pzZVR3TlowaURPX1I1NEV2T0Y2Z1NQOHY0QzZsc3hFT3VxRGlWWGRTNm5ocGRVekhuRzFycjk5TXhsUjJlQUx2SmhRS1VxZWYzZ25YbjhXNzFkTklsVVNmaXBmcjIxRU1IbmZqNUloZTE4dm9TUXNoWU5BQWNHU3BIdmJRZzhiU3k1YVFB?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE54cGRWRFZOMDhfUHJ3a0NKRGtkeHdwVEtWUGoyOUhQSUV2LUJJODFVbVVmNHBwNEN3TzNBRExwQldvbU51NWZFV0g3b0FHOTZWVFVKOW02ZW9GVTF2NXhuNWFDWGRHWHdiVmNkUy1rNWJRX2RBRTNjXzh5MEVvVFk?oc=5)
+
+---
 
 ### [承認取り消し発表の「タブネオス」 日本リウマチ学会の理事長「日本人で比較的多いなという副作用は少なくない」](https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yd2dYWkw5SmduUFdWY0ZpeTdqMWtVNWYxbUFnRHZNVnlDd0V4S3Ntd19pellDSl9TQXlUTGJBb0xORDJPdG81VXBUZw?oc=5)
 
@@ -515,26 +535,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「痛風」→ 予測適応症「痛風 (gout)」（L5）</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MR1BRNm5yb1dJdnd4RDhKdm5FNVkwQ0o4Q0xxSGJWbV9xQUhLUkJtWGp0UkZ5emctVTM2VWFGQldZZjhnb19nY2ZDdnFQQmNudm1Cb1JTR0hPTHA4M1E?oc=5)
-
----
-
-### [COVID-19感染後、積極的な治療を要する自己免疫性炎症性リウマチ性疾患の発症が約2倍に](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HTlRPN3FGVDBJd2lDYjBYdmoxMWlWcFg1bUJ0UzhGRG8wMUFtWks1WW50UFNGN2tnM0FrWkFhc3RoZHJ6SlkzLVdQMGhtTGlmRVJZYmFvX3paV0d2UlBHOUMwTE0wQQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">リウマチ</span>
-
-<span class="news-basis">対応：「リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
-
-出典: [大阪大学](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HTlRPN3FGVDBJd2lDYjBYdmoxMWlWcFg1bUJ0UzhGRG8wMUFtWks1WW50UFNGN2tnM0FrWkFhc3RoZHJ6SlkzLVdQMGhtTGlmRVJZYmFvX3paV0d2UlBHOUMwTE0wQQ?oc=5)
-
----
-
-### [【生牡蠣99円・海鮮痛風鍋・土日祝昼飲み可】牡蠣の上にも3年 新潟駅前店(居酒屋)の写真](https://news.google.com/rss/articles/CBMiZkFVX3lxTE50RWZlMzZUSXlOa095ZWoyQjBQVEFVWXdzNm5uWG1LNFpHeHpFSzlSYjhWNnUtWVdPNUYtcWVQWXpNWnhSWEZQbnc1dDFhR0dqQWxDS19DMDlfMjlnc09fdlFGY2lIdw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">痛風</span>
-
-<span class="news-basis">対応：「痛風」→ 予測適応症「痛風 (gout)」（L5）</span>
-
-出典: [ホットペッパーグルメ](https://news.google.com/rss/articles/CBMiZkFVX3lxTE50RWZlMzZUSXlOa095ZWoyQjBQVEFVWXdzNm5uWG1LNFpHeHpFSzlSYjhWNnUtWVdPNUYtcWVQWXpNWnhSWEZQbnc1dDFhR0dqQWxDS19DMDlfMjlnc09fdlFGY2lIdw?oc=5)
 
 ---
 

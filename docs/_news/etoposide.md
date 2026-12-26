@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Etoposide に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/etoposide/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Etoposide 関連ニュース
@@ -64,6 +64,16 @@ last_modified_at: 2026-12-25
 
 ---
 
+### [子どもの白血病、毒性の強い抗がん剤に「免疫療法」が安全に取って代わる](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XR3R5QTNiVjI2LTFPaC1sTG9hNE9SQTVlNkpZU2prTlVGVGNpUFFfZnpSUU9hSUdNN0xxcDBPaGF1QW5qZmRucGNwN2l3VDRDZ3JhY005MlZTY2M?oc=5)
+
+2026-12-25 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [ナゾロジー](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XR3R5QTNiVjI2LTFPaC1sTG9hNE9SQTVlNkpZU2prTlVGVGNpUFFfZnpSUU9hSUdNN0xxcDBPaGF1QW5qZmRucGNwN2l3VDRDZ3JhY005MlZTY2M?oc=5)
+
+---
+
 ### [子どもの白血病、毒性の強い抗がん剤に「免疫療法」が安全に取って代わる](https://news.google.com/rss/articles/CBMiekFVX3lxTE1scFRmRnQtbjlEOU1obkotQXJiTFlGZlpxVXljRzJJREc2WURvOS1RUE1QWDRZeEtzQ25zRFlJTkpxejhHVWdWWFV6VWJVN1hRT3VQU3dfQzZJSzl6MGtvcWo5WmdkUnRDVi1GMlBiZjYwNXd1Y184Z0Z30gF_QVVfeXFMTXZuRDFkSFAwYWRYNXo4YTNNLV9JcnJUMlRNQnR6RDNYMkJBWlhnZVNKenhXbW1CUTM1YkpqZmhkZXBmMXBzRXFIcllmZTd1UDJYSXBqRHBmWjcyWFlidXR2T21ReFVPWVBxVGwzRk03cURveUdyTDBHcGc0WjhCaw?oc=5)
 
 2026-12-25 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">白血病</span>
@@ -71,6 +81,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「白血病」→ 既存の適応症</span>
 
 出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiekFVX3lxTE1scFRmRnQtbjlEOU1obkotQXJiTFlGZlpxVXljRzJJREc2WURvOS1RUE1QWDRZeEtzQ25zRFlJTkpxejhHVWdWWFV6VWJVN1hRT3VQU3dfQzZJSzl6MGtvcWo5WmdkUnRDVi1GMlBiZjYwNXd1Y184Z0Z30gF_QVVfeXFMTXZuRDFkSFAwYWRYNXo4YTNNLV9JcnJUMlRNQnR6RDNYMkJBWlhnZVNKenhXbW1CUTM1YkpqZmhkZXBmMXBzRXFIcllmZTd1UDJYSXBqRHBmWjcyWFlidXR2T21ReFVPWVBxVGwzRk03cURveUdyTDBHcGc0WjhCaw?oc=5)
+
+---
+
+### [B細胞リンパ腫市場―2026年～2034年の世界市場規模、シェア、動向および成長に関するレポート](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5sSFQ4MVJYRGMzeV90a2dNY0s5OFpxZkRLZ2NhYlpSMkhYRkRaWEE4SWtybTRYbzBsLWRwSHZLVFRNUGNja1NSaFRrWEVUNHM?oc=5)
+
+2026-12-25 <span class="news-indication-tag">B細胞リンパ腫</span>
+
+<span class="news-basis">対応：「B細胞リンパ腫」→ 既存の適応症</span>
+
+出典: [Newscast.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5sSFQ4MVJYRGMzeV90a2dNY0s5OFpxZkRLZ2NhYlpSMkhYRkRaWEE4SWtybTRYbzBsLWRwSHZLVFRNUGNja1NSaFRrWEVUNHM?oc=5)
 
 ---
 
@@ -181,6 +201,26 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「白血病」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTFBoVVdiWGk1b3g3eHdrSWdBRDJiMGpyRWdtRkZ0UVozcEZ0MVdBWlhJUGhYc2VhNWdaS0F3am1wbzk2YXo2T21RTzZkd0JPNGxoQ3o4YWkxVVdQc3pqaHJ4UTN0UlhRZWxRSktBbXJzUjZmeHZIM3Bzdkg4TFlCZw?oc=5)
+
+---
+
+### [【闘病】風邪だと思った2週間の発熱、歯ぐきの出血とアザ 23歳で『急性白血病』](https://news.google.com/rss/articles/CBMif0FVX3lxTE8tQ2ZrVjBDeGFMY2JSUjg0aGl4YWtuVXBnc3FyWFlEODVhNDBvTUFfVGl5VEZvc0ZtOGEya18yajhvV1dGcWN2d1Bsc1NDNzZBSF94MXJSNVhKdWFxdTc3Qk1wNkJxOC1YMzJzM1gxSHNmb0pCekotN2x0alJzYlk?oc=5)
+
+2026-12-20 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">慢性骨髄性白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [メディカルドック](https://news.google.com/rss/articles/CBMif0FVX3lxTE8tQ2ZrVjBDeGFMY2JSUjg0aGl4YWtuVXBnc3FyWFlEODVhNDBvTUFfVGl5VEZvc0ZtOGEya18yajhvV1dGcWN2d1Bsc1NDNzZBSF94MXJSNVhKdWFxdTc3Qk1wNkJxOC1YMzJzM1gxSHNmb0pCekotN2x0alJzYlk?oc=5)
+
+---
+
+### [MSD、膀胱がんの術前・術後補助療法でパドセブ併用の国内承認取得](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqc1ZTVS13T2c0UFIwSk10NmtWeVVhdnNVWjFCS01GZGdub3ZDRUtBN2gxcVA5Si01ckFfeW9EYldLaF85bTN1SFJWWnV1TzRpXzJQcFZHU2VtZmxzWURj0gFkQVVfeXFMTjRneHdUUXoyUVEtQTg3T3BmdlNFc0FSY2pHSHBQVkNxMDFPdUdUdklyeFd1cmxyMzZqVkY2OXV6b0ZLc25tdnl2SlJsNTQ4Y2gxMUhZWHVadHZ5Y1p1VHM1MGF6ZA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">膀胱がん</span>
+
+<span class="news-basis">対応：「膀胱がん」→ 既存の適応症</span>
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqc1ZTVS13T2c0UFIwSk10NmtWeVVhdnNVWjFCS01GZGdub3ZDRUtBN2gxcVA5Si01ckFfeW9EYldLaF85bTN1SFJWWnV1TzRpXzJQcFZHU2VtZmxzWURj0gFkQVVfeXFMTjRneHdUUXoyUVEtQTg3T3BmdlNFc0FSY2pHSHBQVkNxMDFPdUdUdklyeFd1cmxyMzZqVkY2OXV6b0ZLc25tdnl2SlJsNTQ4Y2gxMUhZWHVadHZ5Y1p1VHM1MGF6ZA?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「白血病」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jcDJQRVhfX1RQajBVNXhCODQ0ZG5kQ0MtNklGUEpobnhfNzVKQ014QWpNdGdSbkJfVnk4OEppQWFXcUozUFE1dWQ0VWhMbWlwcXpuNmFhZi1SemRtYjVN?oc=5)
-
----
-
-### [デルタフライ開発治療薬が白血病に効果を確認 国際特許を出願](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VeG9xdlo5VTRPcG1EeFRDbkJQbmk0RTl2WmdrTTFPaURlSkVzZDU3b3RESmNjc080TVNwWUxZVXFDcGpER1ZkbGZKZE5tcjJKNUxiOVl3?oc=5)
-
-2026-12-10 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
-
-出典: [徳島新聞デジタル](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VeG9xdlo5VTRPcG1EeFRDbkJQbmk0RTl2WmdrTTFPaURlSkVzZDU3b3RESmNjc080TVNwWUxZVXFDcGpER1ZkbGZKZE5tcjJKNUxiOVl3?oc=5)
-
----
-
-### [【 白血病 】ネイボールさん 今年2回目のインフルエンザ感染「熱と全身の倦怠感が本当に凄まじくて、正直『もう死ぬかと思った…』というくらいしんどかったです」 - Excite エキサイト](https://news.google.com/rss/articles/CBMic0FVX3lxTE42RUFrSURrUWt1dFR1eC1RR3hjTGQ1eEZRTDNUN0NYT0FrNzRTVHM3eGNVLWo3LXJTR3pPb09na2hENFdQLVU0eVlwaWljSmxQRTE5b2ttNzR0Wm9Qd190cmlqLTNpMHk1eWxjenVINFB1Qjg?oc=5)
-
-2026-12-10 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
-
-出典: [Excite エキサイト](https://news.google.com/rss/articles/CBMic0FVX3lxTE42RUFrSURrUWt1dFR1eC1RR3hjTGQ1eEZRTDNUN0NYT0FrNzRTVHM3eGNVLWo3LXJTR3pPb09na2hENFdQLVU0eVlwaWljSmxQRTE5b2ttNzR0Wm9Qd190cmlqLTNpMHk1eWxjenVINFB1Qjg?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMieEFVX3lxTE1GMjhlMVRITVBESmRELVN3OGs4cVJUbkFOZ21CeUFFa1MxRXczbnVxTEZpMU5PVzNIRzA1RW1hLWdfWnk5bll5ZFN2QmUzQ3lqZFVjS0FqQXRuWk9mUGVyNGVvWGRlZGRBMkZBdTJ5RDBIZEJjc25oR9IBfkFVX3lxTE5XRVVtRWlHRnczcHVxZFdZajloVWY4MzJMY3BsQXEzRzZfcTBHT0dLWkhFaTVoRVNCNTZtQWxHTi0tYXRfd3gwcklpVGMyemxkM2k1TGdTeFJ3VTVlRHBYenVlS3kxWjVJdzh1cmozdkY3M20tbmxOYUk4NUZvQQ?oc=5)
-
----
-
-### [カルナバイオが底堅い、慢性リンパ性白血病治療関連で特許査定](https://news.google.com/rss/articles/CBMiYEFVX3lxTE4ybHk2SEM0THoyeFIwVk9sd0FqQXFvTHJkcEhYSi1hS1QwTzZ5QUVmNlE1cUhRSGFqRGt2elVDeTllVDJPc2xhZ3RvUXFreEtEcGFCWjhkN3pZMmdkUzZCag?oc=5)
-
-2026-12-10 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
-
-出典: [株探](https://news.google.com/rss/articles/CBMiYEFVX3lxTE4ybHk2SEM0THoyeFIwVk9sd0FqQXFvTHJkcEhYSi1hS1QwTzZ5QUVmNlE1cUhRSGFqRGt2elVDeTllVDJPc2xhZ3RvUXFreEtEcGFCWjhkN3pZMmdkUzZCag?oc=5)
-
----
-
-### [白血病患う松尾さん（浅口）へエール 俳優阿部寛さんから「ファイト」の色紙](https://news.google.com/rss/articles/CBMiY0FVX3lxTE43RVJvUkdwRVg4amMxenhKZUMyX2NiSmRDNnozRjNtc0x1MkcySnRBVmxqTENxV1hLSGYtRlBDV2dIMGNxLTBSbUJrUmRDdzZ1OHRaY1FtREtWWXZyUVh2Z2FHQQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMiY0FVX3lxTE43RVJvUkdwRVg4amMxenhKZUMyX2NiSmRDNnozRjNtc0x1MkcySnRBVmxqTENxV1hLSGYtRlBDV2dIMGNxLTBSbUJrUmRDdzZ1OHRaY1FtREtWWXZyUVh2Z2FHQQ?oc=5)
 
 ---
 

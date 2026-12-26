@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Doxycycline に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/doxycycline/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Doxycycline 関連ニュース
@@ -43,6 +43,56 @@ last_modified_at: 2026-12-25
 </div>
 
 ## 関連ニュース（50 件）
+
+### [先手のニキビケアも叶える！シュウ ウエムラ「クリア クレンジング オイル」2/3発売](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iaU5UbU5CaVBTTlMwdE1weDhrdkkyMUZoMF8tcUdVTTlLUGFVdDU5M1ZPeFhMSFdOTlZhakJQVzdhZWVQNThiakg5U0JFS1k?oc=5)
+
+2026-12-26 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
+
+出典: [TRILL](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iaU5UbU5CaVBTTlMwdE1weDhrdkkyMUZoMF8tcUdVTTlLUGFVdDU5M1ZPeFhMSFdOTlZhakJQVzdhZWVQNThiakg5U0JFS1k?oc=5)
+
+---
+
+### [まゆりなclinic名古屋栄がニキビ・ニキビ跡治療のパーソナルプランニングを開始 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9nN053dHN2VWlLckV4YXlnM3FEQlZuQkF5OFh5TTlhemVTOTJXblVseVA5cDZ6WXZ0ZFBiMWVFQ19BaFVZY0RTNFFzSnYxd19qTEQ2amJIMk81N0pYallLYXZmNEh4dDk3aWJWSDZB?oc=5)
+
+2026-12-25 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
+
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9nN053dHN2VWlLckV4YXlnM3FEQlZuQkF5OFh5TTlhemVTOTJXblVseVA5cDZ6WXZ0ZFBiMWVFQ19BaFVZY0RTNFFzSnYxd19qTEQ2amJIMk81N0pYallLYXZmNEh4dDk3aWJWSDZB?oc=5)
+
+---
+
+### [ニキビ治療用薬剤の世界市場（2026年～2032年）、市場規模（OTC、処方薬）・分析レポートを発表](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ia1RoR1F0OWhWeGFpODF0VTFXb0NMYWZEYjVNbGxwV3ZlUEU0MW0tNG9XTlVZY18xOVdjV0dFT3RZQVRKM05EZE5qTjVDaVU?oc=5)
+
+2026-12-25 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
+
+出典: [アットプレス](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ia1RoR1F0OWhWeGFpODF0VTFXb0NMYWZEYjVNbGxwV3ZlUEU0MW0tNG9XTlVZY18xOVdjV0dFT3RZQVRKM05EZE5qTjVDaVU?oc=5)
+
+---
+
+### [冬のあごニキビ、原因はマフラーかも？皮膚科専門医が対策を解説](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBCMGg2YXpaaWt4azhOZTI3aTlxQUJYbHF2ZU95TXhNLUVjRW43R0lIN2lrRkZSUG1XdEhrRFF0ZVRuZDZzSFpV?oc=5)
+
+2026-12-25 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
+
+出典: [フロントロウ](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBCMGg2YXpaaWt4azhOZTI3aTlxQUJYbHF2ZU95TXhNLUVjRW43R0lIN2lrRkZSUG1XdEhrRFF0ZVRuZDZzSFpV?oc=5)
+
+---
+
+### [名古屋・栄の美容皮膚科が 「まゆりな式 ニキビ・ニキビ跡治療パーソナルプランニング」を 12月16日より開始](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5mZ0JmeV91RjlpdlRDY1dYYjl6NjhEd0pQbUlpVTVCd2xrajFMOGQwdnFjMEJvOWtCYU5OZHNrc0t1bDBSY2luLWpoSHE2UQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
+
+出典: [アットプレス](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5mZ0JmeV91RjlpdlRDY1dYYjl6NjhEd0pQbUlpVTVCd2xrajFMOGQwdnFjMEJvOWtCYU5OZHNrc0t1bDBSY2luLWpoSHE2UQ?oc=5) · [Excite エキサイト](https://news.google.com/rss/articles/CBMibkFVX3lxTE1oUlhESmxZN2xDcTlFczl3MExfTEt5QnNPbkc2QVFyRE43S1UwR1hnQlRYYm5HT1FMNzFJbFY5SS1aSVA3R2xrZS1KbjRkUVlIRnBOZlJlX0hZOEY2Q0NEYzFzSTkyekU1LWtfQll3?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA3Nk9PaWNweWxMSW8xTkhEY2l0ckhOTWk4bEpBV3Q1RnhudHVxWmxFRVNlU3VRaHcxTUdpVGZ0TlJVX09QenAzRGlSWUdBcG84d2REQjlaTXNUY2ROMWF1QmJB?oc=5)
+
+---
 
 ### [妊娠29週の女性が、インフルエンザA型による合併症（重度の肺炎を含む）のため、危篤状態に陥っている。](https://news.google.com/rss/articles/CBMinAFBVV95cUxQSFFaZXVhY3NvT01LVENiMl9QcEpkX045MWdDanRsVXJlTXE1SEFBbWM1bjNPOGlUcXVMWXhlbGp2bHVDZ3lub2w1MXFvLVlGVjhfZElBOUVpOUZ4RVdKeFBBVEVmZGNSTmg1dVN0dFhYOF9FdlBSSU5IYmpYaU40Z2psUE0zTTU1OXQ2NGlQNndRcW1IV0RNV0dmeG4?oc=5)
 
@@ -491,56 +541,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9OTmJmZTk3UENtTVlzdFdzczZSWVo0d1pCTjBSUUNmeVQ2RjdkdFZoelpONHVYNmgtSUFOYVVJeXRUVGhZcjkwNGthQlFWeHoxNkxJdERDNVFBUzhhUVZ4YWNobmRWdXBQQzBabWRaSVpIcDMzbENGd2ktMVFkNzg?oc=5)
-
----
-
-### [肺炎の主な原因“肺炎球菌” 65歳以上は要注意…入院リスク減へ新ワクチンで予防強化を](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1wTW1rMmlEbnBxdVh0RGFVanYwZnFRVURqa0ZfTklYcHFxbWZiVnFZeVd6bVFYckZGaXJFUWVpdkk1NTJScDg1UWpkQU9fZw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">肺炎</span>
-
-<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
-
-出典: [FNNプライムオンライン](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1wTW1rMmlEbnBxdVh0RGFVanYwZnFRVURqa0ZfTklYcHFxbWZiVnFZeVd6bVFYckZGaXJFUWVpdkk1NTJScDg1UWpkQU9fZw?oc=5)
-
----
-
-### [呼吸器疾患シーズン前にインフルエンザと肺炎球菌ワクチンを積極的に接種する](https://news.google.com/rss/articles/CBMipAFBVV95cUxNNFVfaFgwOG5FRm1jTTNkdWlpc2kxSU1UX1FqUWlRZEo3cGlkMDA3LWltTnZqVGRxVXJaek1ER2xFRW5uTGVENHFMRHg0clhuaW1MaUo4ME1GT0xkWTFlWG1lZ3hGblI1SW42Qm8xZWRwSjEyLWpXWXFvbEZWdVZHb29ZWGlsdE42WnBLNXNHbGxrR0FEZFVaa3BWWnRlaTdTLUxqUQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
-
-出典: [Laodong.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNNFVfaFgwOG5FRm1jTTNkdWlpc2kxSU1UX1FqUWlRZEo3cGlkMDA3LWltTnZqVGRxVXJaek1ER2xFRW5uTGVENHFMRHg0clhuaW1MaUo4ME1GT0xkWTFlWG1lZ3hGblI1SW42Qm8xZWRwSjEyLWpXWXFvbEZWdVZHb29ZWGlsdE42WnBLNXNHbGxrR0FEZFVaa3BWWnRlaTdTLUxqUQ?oc=5)
-
----
-
-### [コロナ後遺症と筋痛性脳脊髄炎、慢性上咽頭炎の関係は？](https://news.google.com/rss/articles/CBMilgFBVV95cUxQQzEtd2FXS1BlSGtzRlZ0VzlmWUlkNGVwZDItckxnMXBhNXdTREhZZ0hBczJMN2tmUl9XSE9uN2h0V3Q4d1hOTG1YMXYxNU9seldVZ2lqMUtNTHcydGp0S1A5Y3pVa3k5aUVGWTBlRll0TmsyLXUtU3JqWXI2MEtJb3h3ZzE5ZWdBTENWakpCdEFUbWhxT0E?oc=5)
-
-2026-12-03 <span class="news-indication-tag">脊髄炎</span> <span class="news-indication-tag">咽頭炎</span>
-
-<span class="news-basis">対応：「咽頭炎」→ 既存の適応症</span>
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxQQzEtd2FXS1BlSGtzRlZ0VzlmWUlkNGVwZDItckxnMXBhNXdTREhZZ0hBczJMN2tmUl9XSE9uN2h0V3Q4d1hOTG1YMXYxNU9seldVZ2lqMUtNTHcydGp0S1A5Y3pVa3k5aUVGWTBlRll0TmsyLXUtU3JqWXI2MEtJb3h3ZzE5ZWdBTENWakpCdEFUbWhxT0E?oc=5)
-
----
-
-### [高齢者の肺炎球菌ワクチンはどうすべきか 定期接種の分類は医学的に間違い 日本では２０価より２１価が合理的](https://news.google.com/rss/articles/CBMibkFVX3lxTFBjSVFNMUx3TFhNY2JJMlFFZXQ0eUoyNU1XZTV6bFgzY2dRMm1qMG43ZFN0X25UOU93SlRWWHdNenIxeWN3ZnB0WFk3N0J3SFNCWGpSOWd0RXdpMnJtVFoxdV9MdXpmQWlTNS1OQ1hn?oc=5)
-
-2026-12-02 <span class="news-indication-tag">肺炎</span>
-
-<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMibkFVX3lxTFBjSVFNMUx3TFhNY2JJMlFFZXQ0eUoyNU1XZTV6bFgzY2dRMm1qMG43ZFN0X25UOU93SlRWWHdNenIxeWN3ZnB0WFk3N0J3SFNCWGpSOWd0RXdpMnJtVFoxdV9MdXpmQWlTNS1OQ1hn?oc=5)
-
----
-
-### [蒼井そらが海外で夜間救急に駆け込んだと告白「急性気管支炎になって」 (2026年12月1日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mR3E1eVhmRGplc2lyejlRWXF4REYyblpzLUpsUG11Qm4wR3pmUjA0dWZtRWdPVUE0WWN4dmIwM3YxcnAtVWczUDhVRnA0SlBtTExYZjRPX295VnZuOGc?oc=5)
-
-2026-12-01 <span class="news-indication-tag">気管支炎</span>
-
-<span class="news-basis">対応：「気管支炎」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mR3E1eVhmRGplc2lyejlRWXF4REYyblpzLUpsUG11Qm4wR3pmUjA0dWZtRWdPVUE0WWN4dmIwM3YxcnAtVWczUDhVRnA0SlBtTExYZjRPX295VnZuOGc?oc=5)
 
 ---
 

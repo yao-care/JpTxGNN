@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Amantadine に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/amantadine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Amantadine 関連ニュース
@@ -37,6 +37,16 @@ last_modified_at: 2026-12-25
 </div>
 
 ## 関連ニュース（50 件）
+
+### [【くすり】 重症インフルエンザにタミフルは 「死亡率増加で、99.5％無益！」という衝撃的な研究結果](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1SW9QaUpJV2lmUF9RVkZENkIzUWRYMnl2U3E1UWJfVUp0b1QyTjQyUVU2S3lpQkNaQjBSVXFGUEtkTTFYcGNwVm0wU1JFNkdEZDZJb3NpMEJiYVlJQnFr?oc=5)
+
+2026-12-25 <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1SW9QaUpJV2lmUF9RVkZENkIzUWRYMnl2U3E1UWJfVUp0b1QyTjQyUVU2S3lpQkNaQjBSVXFGUEtkTTFYcGNwVm0wU1JFNkdEZDZJb3NpMEJiYVlJQnFr?oc=5)
+
+---
 
 ### [妊娠29週の女性が、インフルエンザA型による合併症（重度の肺炎を含む）のため、危篤状態に陥っている。](https://news.google.com/rss/articles/CBMinAFBVV95cUxQSFFaZXVhY3NvT01LVENiMl9QcEpkX045MWdDanRsVXJlTXE1SEFBbWM1bjNPOGlUcXVMWXhlbGp2bHVDZ3lub2w1MXFvLVlGVjhfZElBOUVpOUZ4RVdKeFBBVEVmZGNSTmg1dVN0dFhYOF9FdlBSSU5IYmpYaU40Z2psUE0zTTU1OXQ2NGlQNndRcW1IV0RNV0dmeG4?oc=5)
 
@@ -125,6 +135,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
 
 出典: [大正製薬](https://news.google.com/rss/articles/CBMickFVX3lxTE1YZk1tUTEwQmtfaW1qVUNlOVVmc2hpR0RaTVRXWndUZ05qU0dCQkpyR1BOcHNqblhIS0FiTDV0Um1ZX3dScFJmbmNtNHhDMzcyS2ZrLVVMaVZYODA3NEtrcl9KaWVzQldZOTA1WkVDX0tyQQ?oc=5)
+
+---
+
+### [インフルエンザ発熱時の解熱鎮痛薬、成分選びを知っていますか？ - PR TIMES](https://news.google.com/rss/articles/CBMia0FVX3lxTFBsbXp0d1JCNnl0bUZ5WDVtUmI5bHZMLVl4OXFvZXNXZ0ZJQVhHQTItV2FQaUp0SmVYOTNVdHBOOWZNVkI0M0YyeGlJb2tDVUNMSy1lMFA1OHVMM0lyMHJUOFRzcVJvOUZFaXpR?oc=5)
+
+2026-12-22 <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [PR TIMES](https://news.google.com/rss/articles/CBMia0FVX3lxTFBsbXp0d1JCNnl0bUZ5WDVtUmI5bHZMLVl4OXFvZXNXZ0ZJQVhHQTItV2FQaUp0SmVYOTNVdHBOOWZNVkI0M0YyeGlJb2tDVUNMSy1lMFA1OHVMM0lyMHJUOFRzcVJvOUZFaXpR?oc=5)
 
 ---
 
@@ -515,26 +535,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
 
 出典: [Business Insider Japan](https://news.google.com/rss/articles/CBMigwFBVV95cUxORnA3LWJvNXFJQUVrZ2NmQUYzTF9faDRmaFhldEQyc0NCNURCb0pQY3Njcy1KRmxLOEdDMXVDMlNqQWdqcENSQjVyUDBNaDZQNjVxc1pESnAwYkVDeF9zMVVQRV93UjAxbVB2TjRXQXpnbjNUcmF5X05xRDBqbUlEVTQ0RQ?oc=5)
-
----
-
-### [63歳の女性が、A型インフルエンザに感染した孫と接触した後、呼吸不全を起こし重篤な状態にある。](https://news.google.com/rss/articles/CBMinwFBVV95cUxOVDVrclo5MjI1NEpjenAwall5UEJ4U1p5OUNpdFE1d2hkeG5Hc3NEa2tTQmRnMHQ2Rk04V0dOdUh3YXk5X1JRdFpNTFJKNnZXX3I3LW9qNkpoaXFhdnNBUTl5TWxhOHgxT0Y3c1hiTmtfRVlnbkJUOHltWnFZRGZ0NGFLZUROZHBnemZCZk5oSE5kVHJ2S1BjRzY5ZTFtRjg?oc=5)
-
-2026-12-13 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">呼吸不全</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOVDVrclo5MjI1NEpjenAwall5UEJ4U1p5OUNpdFE1d2hkeG5Hc3NEa2tTQmRnMHQ2Rk04V0dOdUh3YXk5X1JRdFpNTFJKNnZXX3I3LW9qNkpoaXFhdnNBUTl5TWxhOHgxT0Y3c1hiTmtfRVlnbkJUOHltWnFZRGZ0NGFLZUROZHBnemZCZk5oSE5kVHJ2S1BjRzY5ZTFtRjg?oc=5)
-
----
-
-### [冬に免疫力を高め、感染症を予防する方法。](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdW9PdmU0bWRFV19iamF3WU5kWk9ldnZLTFlGRVdwMWg3ejFGUFNNYVRRYkZyX01KYzZ0RUhTcmZwRzRGZWU4VHlQbFkwaElndDRTdS1iVEl0TVVFUnlYeE0zd2NRS2VhbjJkNUo5YjAyZlVLYW9JV2pVWG5UYnlFYmdYYmhXSTJO?oc=5)
-
-2026-12-12 <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdW9PdmU0bWRFV19iamF3WU5kWk9ldnZLTFlGRVdwMWg3ejFGUFNNYVRRYkZyX01KYzZ0RUhTcmZwRzRGZWU4VHlQbFkwaElndDRTdS1iVEl0TVVFUnlYeE0zd2NRS2VhbjJkNUo5YjAyZlVLYW9JV2pVWG5UYnlFYmdYYmhXSTJO?oc=5)
 
 ---
 

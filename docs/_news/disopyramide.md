@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Disopyramide に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/disopyramide/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Disopyramide 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Disopyramide に関するニュースは？">
-<strong>Disopyramide</strong> には現在 <strong>19 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Disopyramide</strong> には現在 <strong>21 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/disopyramide/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（19 件）
+## 関連ニュース（21 件）
+
+### [動悸が気になる50代は何を食べる？心臓専門医がすすめる「身近な食材」と食べるタイミング(HALMEK up)](https://news.yahoo.co.jp/articles/857c3bef99bc92836671e7b6b668188cebefc89f?source=rss)
+
+2026-12-26 <span class="news-indication-tag">不整脈</span>
+
+<span class="news-basis">対応：「不整脈」→ 既存の適応症</span>
+
+出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/857c3bef99bc92836671e7b6b668188cebefc89f?source=rss)
+
+---
+
+### [15歳の冬、“癖”に病名が付いて……「症状を隠さず、働いています」トゥレット症候群の経営者が考える“働きやすさ”](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5YaW5SbU1RWUtqV1dYbF94VC0zanhzQzhPY2FoQ3h4ckwyZl92akRWZ0NEWFVBVjJXbUowc0R4bDhpREZ2aExGTDBoUm81UjFNWVVFYg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">トゥレット症候群</span>
+
+<span class="news-basis">対応：「トゥレット症候群」→ 予測適応症「トゥレット症候群 (Tourette syndrome)」（L5）</span>
+
+出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5YaW5SbU1RWUtqV1dYbF94VC0zanhzQzhPY2FoQ3h4ckwyZl92akRWZ0NEWFVBVjJXbUowc0R4bDhpREZ2aExGTDBoUm81UjFNWVVFYg?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5QVkI1bk5OOE9HNUxNYV9DeEVVRG9QVHp6UzlYQlBTbnRKX3ZpaDNlMWJONldMdXlmRHlZVkM4dW9ISkxrZkc2UGFxRVFhcElmOFF5cWJFVjVmRWIyUEJMdC1TTXFaUXpJVTNhSlJHR0F1MllSTm5sbGhJY2E?oc=5)
+
+---
 
 ### [注意欠如多動症（ADHD） - 23. 小児の健康上の問題 - MSDマニュアル家庭版 - MSD Manuals](https://news.google.com/rss/articles/CBMimgNBVV95cUxQcW5EYXhRd1ZRMkpSMlNiSFJZWUZLUlZETUlyeTVIUlNuV2F5bkphU2FzaVphazlUVjBOckhlZEFibEJxQzdteVJ2MHphZ3d6WDhHdzZFc0pEdkpIQTh4NDlPXzZTTFhrNTRCZTZYbERYUDAxeUJBSVc4ZXN4LU1EQnl2Tk9xREFQeW5mUjlCN0R1N2xPZ0FjeHhtWmZOZnVhQ19NQ3hmRFJDMG9CWEZ3dDVyTTZFU2t2VFZlY2s0b25Hd0JaNUx5TnI2YUxUN0Z2blkzX3MzSTNIZ0ZhVU1WV0pIV1JrSHhyeDhRaHNXUmpxOWZoMElkSjRPdi1ldHliaFZIVHg5VlRXWlF6OXY5VTROcGk2UjlpdjV3RVB3TFBkRjVxbnBCMktiZUNCa2wzNGUxcGVjdjVPRWFKQVBBNkxJNXNUYS02UlRKaDNvRmVHZXZ4R0prRUxvNXNuanRJMXVwZ1lYY3hfbkVOSVc0aWtoMVVFTm5LcmMzckhadkktQ09EcW03UUVZTnlwVU42MVdacVRiQmNwUQ?oc=5)
 

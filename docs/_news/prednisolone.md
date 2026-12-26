@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "プレドネマ注腸２０ｍｇ に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/prednisolone/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # プレドネマ注腸２０ｍｇ 関連ニュース
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-25
 </div>
 
 ## 関連ニュース（50 件）
+
+### [【イチ推し2026】「面影が全然無い」9年前にリウマチを発症、要介護5で車椅子生活…直木賞作家・志茂田景樹〝86歳の姿〟に衝撃「凄い変化」「今でもおしゃれ！」「元気そうで良かった」【#OTTOプレーバック】 (西スポWEB OTTO!)](https://news.google.com/rss/articles/CBMijgFBVV95cUxNM1pzZVR3TlowaURPX1I1NEV2T0Y2Z1NQOHY0QzZsc3hFT3VxRGlWWGRTNm5ocGRVekhuRzFycjk5TXhsUjJlQUx2SmhRS1VxZWYzZ25YbjhXNzFkTklsVVNmaXBmcjIxRU1IbmZqNUloZTE4dm9TUXNoWU5BQWNHU3BIdmJRZzhiU3k1YVFB?oc=5)
+
+2026-12-26 <span class="news-indication-tag">リウマチ</span>
+
+<span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNM1pzZVR3TlowaURPX1I1NEV2T0Y2Z1NQOHY0QzZsc3hFT3VxRGlWWGRTNm5ocGRVekhuRzFycjk5TXhsUjJlQUx2SmhRS1VxZWYzZ25YbjhXNzFkTklsVVNmaXBmcjIxRU1IbmZqNUloZTE4dm9TUXNoWU5BQWNHU3BIdmJRZzhiU3k1YVFB?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE54cGRWRFZOMDhfUHJ3a0NKRGtkeHdwVEtWUGoyOUhQSUV2LUJJODFVbVVmNHBwNEN3TzNBRExwQldvbU51NWZFV0g3b0FHOTZWVFVKOW02ZW9GVTF2NXhuNWFDWGRHWHdiVmNkUy1rNWJRX2RBRTNjXzh5MEVvVFk?oc=5)
+
+---
 
 ### [『電波少年』ヒッチハイク芸人・ドロンズ石本「本当に大っ嫌いでしたね、猿岩石が」円形脱毛症になるほど思い悩んだ過去](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5laG1nY29IX0Q5MEJFMkF2VWdhZjJpS2JOblVMSlJpZjEzX1VmYnNZRTY1UkRzelVZSmxDNUFsOGF2NzhoT2J1d0hoQjczZTdSRHlOYk1iWHA?oc=5)
 
@@ -100,16 +110,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5wZDVVV19qQ0tZbmFORkRYY2ctMnE4Vm9iblJ0YnNSSkVwOWxxbl9vWUNZVDdMZldvclQ3bVdlbEQtdURfcWVELTA5WHNPUW1zQTRKQ1dJakdraW16M2p2OHRhUC1pbTFzZTRUQnZtVlNEcnRVQVVPNFRwTGdPYkk?oc=5)
-
----
-
-### [スピラゾンクリーム0.3%の基本情報（薬効分類・副作用・添付文書など）｜日経メディカル処方薬事典](https://news.google.com/rss/articles/CBMie0FVX3lxTE1EcklOOXpBVjRqalpxYl9DNFNRXzRZWlktSk14UVpOQXZrZVNEbDZpdFdDQ0JyTkdCODZfb25jMG5ZVU1sTWNfNGpkNTQyUDB5NUs2MG5xUm5FZGtYSEFKUTN1RU1IdG1BZHhhVVNwNE5XX0N4S2ZWbkJBWQ?oc=5)
-
-2026-12-22 <span class="news-drug-tag">スピラゾンクリーム０．３％</span>
-
-<span class="news-basis">対応：「スピラゾンクリーム」→ ニュースが本剤に言及</span>
-
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMie0FVX3lxTE1EcklOOXpBVjRqalpxYl9DNFNRXzRZWlktSk14UVpOQXZrZVNEbDZpdFdDQ0JyTkdCODZfb25jMG5ZVU1sTWNfNGpkNTQyUDB5NUs2MG5xUm5FZGtYSEFKUTN1RU1IdG1BZHhhVVNwNE5XX0N4S2ZWbkJBWQ?oc=5) · [日経メディカル](https://news.google.com/rss/articles/CBMie0FVX3lxTE00clZOUUJBSHNtSHBla19pTkF0bGdRVzUyeUstLVBKTC05NDhuMlhqbDFRX1Y4MDdUUlo3QXF5SlAzYkdmVUU3UlVudV9xMHlITjdhSi1peGtoZTFCMFROMk9ROU5qQk5PV2pTdnpvb3FTSFFUTG9yRzNOdw?oc=5) · [日経メディカル](https://news.google.com/rss/articles/CBMie0FVX3lxTE9wTENwT0VwdmJDd1A5SENxTWdzWC1FYllmbjFSQ0pjb1NZUTJSWS1VV05KeVJkbFRkU2F2QnZhVEhlaHFOUVhBR3NFY1kzaVlNbVBfbV9wWXBLWkpFU2tia1AzOEtRcTVObktqdEFtSHVYQU1LWXFOekNtSQ?oc=5) · [日経メディカル](https://news.google.com/rss/articles/CBMie0FVX3lxTE1GWlhPSjZlaDFwTllxOWxOYThtREg0bmhwWGpDaWxCX0ZxcGtmUVd1enFvM3FvYjhnWnJ2Qm9UeFBrSTVZSXA5Z1F3Q2g4enVOUUhGbUo0Z1IyWGoxN1hnTXBpR0FNOS13ZjBEMkRGekZaaFVlb2N3T3FfNA?oc=5)
 
 ---
 

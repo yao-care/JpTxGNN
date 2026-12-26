@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Dorzolamide に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Dorzolamide 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Dorzolamide に関するニュースは？">
-<strong>Dorzolamide</strong> には現在 <strong>46 件</strong>の関連ニュースがあり、予測適応症は 7 件です。
+<strong>Dorzolamide</strong> には現在 <strong>43 件</strong>の関連ニュースがあり、予測適応症は 7 件です。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-25
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（46 件）
+## 関連ニュース（43 件）
 
 ### [ホーチミン市の4階建て住宅火災、被害者1人が重度の呼吸不全の合併症を発症](https://news.google.com/rss/articles/CBMisgFBVV95cUxPamFHd0M2Z2Z2c05oRkJXeXV4NVZGY2NtZTJJRjl2Nm40ODB5Vzc4X0VJRFJqWl9zMU4yLWFHb2t3T085YVdZaTk1d2RHN1B5dlFYOW8tT3lYQ0h1MV9DbGZMSXlwb2phdENtRUEzdllUSFlLRllETlFJWkJOeXNKQXFRaGJCdndNMDJOdlVVYTVnRVJFeHFpRGRPeE1XVXdCREZWdWN3WHFfaUdRa3A2U3hR?oc=5)
 
@@ -468,36 +468,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「呼吸不全」→ 予測適応症「respiratory failure」（L5）</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxOb19zSHlEaW5tVmRwVDJrZDdkMDdCc2huUmg0ZmlZMTlIcVAwMFNJVXJTSmdLV3l0bnFyZVJValBjU1huSmxFMU5fWGYyY1M2dFhqUnZJRWFHN0dJb0laNDB5dFR3MkhUN0pjSU84TEUta2FlOVg3VFZmQUFZUUgtZGgwT1ZOR0hESXZoX1dUZXJIaUREeGtlVEJSZw?oc=5)
-
----
-
-### [50代女性が《心配している病気》ランキング 5位「更年期障害」4位「白内障・緑内障」…TOP3は？](https://news.google.com/rss/articles/CBMic0FVX3lxTE9fTnBUZk5JRi1raUI2TzY2LWJURy1ENzMxRC1pM2pzbklDZ3duNDlyeGV5MlZSYWFWZEdYdEZUSmdGSjBtakVGWi0xRmlGWXd4bnpISUg1X0xvcDk1NDhFdmVFdXYwQ01nMGo5MDRlSThRYWc?oc=5)
-
-2026-11-26 <span class="news-indication-tag">緑内障</span>
-
-<span class="news-basis">対応：「緑内障」→ 既存の適応症</span>
-
-出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMic0FVX3lxTE9fTnBUZk5JRi1raUI2TzY2LWJURy1ENzMxRC1pM2pzbklDZ3duNDlyeGV5MlZSYWFWZEdYdEZUSmdGSjBtakVGWi0xRmlGWXd4bnpISUg1X0xvcDk1NDhFdmVFdXYwQ01nMGo5MDRlSThRYWc?oc=5)
-
----
-
-### [50代女性が《心配している病気》ランキング 5位「更年期障害」4位「白内障・緑内障」…TOP3は？ - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9tVDhqQ212ZmJOanpJdkRIZ2l2c1RwMDZwUmEzWWxqQXdWZk4yb1l1T2xqYmI2TjJCSFR1bzh1OWlSVllaT2hrLTZaNk84Q0xyVzZxRlFoZ1ZGTXJ5bnlHMG5mUFBWR1J4bmhqdzFB?oc=5)
-
-2026-11-26 <span class="news-indication-tag">緑内障</span>
-
-<span class="news-basis">対応：「緑内障」→ 既存の適応症</span>
-
-出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9tVDhqQ212ZmJOanpJdkRIZ2l2c1RwMDZwUmEzWWxqQXdWZk4yb1l1T2xqYmI2TjJCSFR1bzh1OWlSVllaT2hrLTZaNk84Q0xyVzZxRlFoZ1ZGTXJ5bnlHMG5mUFBWR1J4bmhqdzFB?oc=5)
-
----
-
-### [50代女性が《心配している病気》ランキング 5位「更年期障害」4位「白内障・緑内障」…TOP3は？（オトナンサー）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1zeTUwZ0wyQThSNEI1WGFoR243TjdoZ1J4OVhRVzliTTZZbUprOHpVcThsREdvLXZTZHpkYTNtbVh4NUtFWklSblJNUnlVYWpiX3owbUFmTGZmUDg3OHFILTN4ZmdCcUdpTktRT3pnTzd0dWRzMEhJd3UyLUF3WlE?oc=5)
-
-2026-11-26 <span class="news-indication-tag">緑内障</span>
-
-<span class="news-basis">対応：「緑内障」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1zeTUwZ0wyQThSNEI1WGFoR243TjdoZ1J4OVhRVzliTTZZbUprOHpVcThsREdvLXZTZHpkYTNtbVh4NUtFWklSblJNUnlVYWpiX3owbUFmTGZmUDg3OHFILTN4ZmdCcUdpTktRT3pnTzd0dWRzMEhJd3UyLUF3WlE?oc=5)
 
 ---
 

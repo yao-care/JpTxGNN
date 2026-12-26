@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "大腸がん (colonic neoplasm) に関する健康ニュース。ニュース 50 件、関連医薬品 2 件。"
 permalink: /news/colonic-neoplasm/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # 大腸がん (colonic neoplasm) 関連ニュース
@@ -142,6 +142,14 @@ last_modified_at: 2026-12-25
 2026-12-23
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JcW45TnZHWWJUYmhsbXB1b2VyU29QV3R5a1pISGlsejV3cml5Nk40OUdUWVF1Z19PVXBJSm1WOURES09ia2xuOWhPYl9SWDNfUXdYeWJ6dkxodC15bGozakNtNXh6VWtmd0VRYzVnSVF1a3NPVF96STdia1R5RHc?oc=5) · [ニコニコニュース](https://news.google.com/rss/articles/CBMidkFVX3lxTE9KQXZOdllPVFNVS21MX1VTc09WamNrRzVIbXptOGIyd2hWblpibnRPTEp1VERhNVRTbno5a0NudVJ4SHZvQnZuaEViUDd3OU16RkZtVDFHNWJ6UUxMU0Y1a3hYY1VLRkZTZVhtaTFXSDNGY3E4SHc?oc=5)
+
+---
+
+### [5位は肝臓がん､2位は大腸がん…現役医師が解説｢日本人の命を奪うがん｣ワースト5で唯一増え続けている部位 - PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KWUY0ekpEWkwtT0Z4VGZ1bVQwOXktQXNSd2swaC1zbnBITnBGUUxBdEFBRDdkM0I4Vk5FeFA2STBxUFAzSG5KLUIwVDJzdU1LUUdmbDViWkw?oc=5)
+
+2026-12-23
+
+出典: [PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KWUY0ekpEWkwtT0Z4VGZ1bVQwOXktQXNSd2swaC1zbnBITnBGUUxBdEFBRDdkM0I4Vk5FeFA2STBxUFAzSG5KLUIwVDJzdU1LUUdmbDViWkw?oc=5)
 
 ---
 
@@ -422,14 +430,6 @@ last_modified_at: 2026-12-25
 2026-12-13
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMidEFVX3lxTE41aU1tZks0UHdJc2J1VjV1TC1fR3dpaUxhd1RFWmE2T0NVN3dtTE01M0ZmWFZ2NkJpdEtoUmFkdVVyVDg3WTd4NGQ0Zzc4dGtDOHRTLXlDTTczWWpFaWUwRDJtT3ZSSlpWdjBFSmdvYzJfb2pR?oc=5)
-
----
-
-### [犯罪ジャーナリスト・小川泰平氏、ステージ3の直腸がん公表「ジタバタしてもしょうがない」 来月手術へ](https://news.google.com/rss/articles/CBMib0FVX3lxTE96MkRqeEVBMzdsLURfWTVhZzR0bFN3Qlk2aFVrTU5RTTBuX0k3RW5VUTJxbVg2ZUJQMjdHNTgyNi1vdHpXb3pzVEF2R3MzZG5nbVdqLXVBdG4tOW1YN09kTFJXS2w4cWNtbFY0ano2dw?oc=5)
-
-2026-12-12
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTE96MkRqeEVBMzdsLURfWTVhZzR0bFN3Qlk2aFVrTU5RTTBuX0k3RW5VUTJxbVg2ZUJQMjdHNTgyNi1vdHpXb3pzVEF2R3MzZG5nbVdqLXVBdG4tOW1YN09kTFJXS2w4cWNtbFY0ano2dw?oc=5)
 
 ---
 

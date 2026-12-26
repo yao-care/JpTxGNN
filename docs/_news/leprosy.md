@@ -3,9 +3,9 @@ layout: default
 title: "ハンセン病 (leprosy) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "ハンセン病 (leprosy) に関する健康ニュース。ニュース 9 件、関連医薬品 2 件。"
+description: "ハンセン病 (leprosy) に関する健康ニュース。ニュース 16 件、関連医薬品 2 件。"
 permalink: /news/leprosy/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-26
 ---
 
 # ハンセン病 (leprosy) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="ハンセン病 (leprosy) に関するニュースは？">
-<strong>ハンセン病 (leprosy)</strong> には現在 <strong>9 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>ハンセン病 (leprosy)</strong> には現在 <strong>16 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,63 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## 関連ニュース（9 件）
+## 関連ニュース（16 件）
+
+### [10歳で療養所へ「親にほかされた」ハンセン病の強制隔離で家族と離れ…60年ぶりに兄と再会 「らい予防法」廃止から30年 元患者たちが抱え続ける消えない傷 - Excite エキサイト](https://news.google.com/rss/articles/CBMibkFVX3lxTE5uVl9NSXBTeFZ6ZE1wb0VaaWxxbE1kNk40cGhTcEFnVVg4YzFPX3F6SFlwc3hkU25aVXBkRHN2Q2NLS3pqVWdUX3hXOHZEdE80Z3NMOWZZVHZVQkFSVlNtcFBJQ3VqaWhSSDdheHp3?oc=5)
+
+2026-12-26
+
+出典: [Excite エキサイト](https://news.google.com/rss/articles/CBMibkFVX3lxTE5uVl9NSXBTeFZ6ZE1wb0VaaWxxbE1kNk40cGhTcEFnVVg4YzFPX3F6SFlwc3hkU25aVXBkRHN2Q2NLS3pqVWdUX3hXOHZEdE80Z3NMOWZZVHZVQkFSVlNtcFBJQ3VqaWhSSDdheHp3?oc=5) · [FNNプライムオンライン](https://news.google.com/rss/articles/CBMiTkFVX3lxTFA3VnJackVJTVNHcG9oTXpQOGV5N3RtQ2s2VGxaWHVzQVZGYmhBVEVPNUZpNWhKQjVHR0s1N2VOQWxEYWt6TklYbm9pNm9Hdw?oc=5)
+
+---
+
+### [【岡山県瀬戸内市】ハンセン病療養所の世界遺産登録に向け、医療法人社団岡山純心会から200万円の寄附](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pWlo4NVRfYWxSczFQQzZpZnYwb3NyZWFTbDZJd0JLUHg3UU51cFhwY0NPN3pnVWl5VFhIeXN0MHpEclA2VXJtWWpfZVg2elV2OUxLUkZ5Z1dVMW1kR3VjdnBfUVdJMHM?oc=5)
+
+2026-12-26
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pWlo4NVRfYWxSczFQQzZpZnYwb3NyZWFTbDZJd0JLUHg3UU51cFhwY0NPN3pnVWl5VFhIeXN0MHpEclA2VXJtWWpfZVg2elV2OUxLUkZ5Z1dVMW1kR3VjdnBfUVdJMHM?oc=5)
+
+---
+
+### [ハンセン病療養所・邑久光明園に入所していた女性…自画像に描いた眼差しの強さに込められた思い【岡山】（OHK岡山放送）](https://news.google.com/rss/articles/CBMijgFBVV95cUxPUWdYVEM3di1xeHU2UHB2RC1RTi1iTDhoNHNCbXhERGlYMHBOZE9YN0pzclhtY2s3WndJX0F2d1hQMWJoMnJqcUVVZ1hTZTNXTzU1RFhMUFh3Zy1LNmtVMnN3RnphZDlZeHF4WXEwM1NKM1dwdEJ2clB1RVdrYWRUU1NtZll3NEFzcUhsekRB?oc=5)
+
+2026-12-25
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPUWdYVEM3di1xeHU2UHB2RC1RTi1iTDhoNHNCbXhERGlYMHBOZE9YN0pzclhtY2s3WndJX0F2d1hQMWJoMnJqcUVVZ1hTZTNXTzU1RFhMUFh3Zy1LNmtVMnN3RnphZDlZeHF4WXEwM1NKM1dwdEJ2clB1RVdrYWRUU1NtZll3NEFzcUhsekRB?oc=5)
+
+---
+
+### [ポッドキャスト：ハンセン病問題の今、伝え続ける理由](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nZUloUENvbUpUUnJUZnhVWWRod2xrb3lwQjdZQkU0a2x0dG13QVFDTGlmWGhWU3ZGX21mVjVGVnhrUlRaNG9DT2J6QWZfTG00MEl6dlM0dDV3Z0hIeTZUQ1ZPSzlMeTFM?oc=5)
+
+2026-12-25
+
+出典: [毎日新聞](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nZUloUENvbUpUUnJUZnhVWWRod2xrb3lwQjdZQkU0a2x0dG13QVFDTGlmWGhWU3ZGX21mVjVGVnhrUlRaNG9DT2J6QWZfTG00MEl6dlM0dDV3Z0hIeTZUQ1ZPSzlMeTFM?oc=5)
+
+---
+
+### [ハンセン病施設の存続を](https://news.google.com/rss/articles/CBMiVEFVX3lxTFA5R2VYck9qd1pSVTQ1alQyNmFkY2ZCbUhWUUhJM2FZU2szZ2hBbk1wTU9XRnV3TTlIcUpLNVlMMUd3ak1xbl81QmtDZzFtMzZ6YUVZUg?oc=5)
+
+2026-12-25
+
+出典: [公明党](https://news.google.com/rss/articles/CBMiVEFVX3lxTFA5R2VYck9qd1pSVTQ1alQyNmFkY2ZCbUhWUUhJM2FZU2szZ2hBbk1wTU9XRnV3TTlIcUpLNVlMMUd3ak1xbl81QmtDZzFtMzZ6YUVZUg?oc=5)
+
+---
+
+### [ハンセン病患者の家族が受けた差別や偏見 家族訴訟の原告団副団長が講演 三重・津市（三重テレビ放送）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5kUnduTU1qai1zWEh1NnlIVW9zUUJ1d2cycUVycHNfNDgtZ1NSMm5sN1puM1RzZzlUY2c3VjNlOFpQa3h4TjNGay1MWnJTUmF5eFhtRFRPYnVWb1E0MkpCWnc1YlYxdEtQX0RuRGZKbFVWNXRjMTZSZXFRbmJYSUE?oc=5)
+
+2026-12-25
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5kUnduTU1qai1zWEh1NnlIVW9zUUJ1d2cycUVycHNfNDgtZ1NSMm5sN1puM1RzZzlUY2c3VjNlOFpQa3h4TjNGay1MWnJTUmF5eFhtRFRPYnVWb1E0MkpCWnc1YlYxdEtQX0RuRGZKbFVWNXRjMTZSZXFRbmJYSUE?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxQV2xaOXpnd2xQQWc2OFNMRTBTYVdkay05WHZtSTVuaUNjNXlMSmZjQjR4bGNpY1FJemhrRG1zZ0VPQk5nSnE4Ui1ac2o3X1FvWFF4c1VHWVMzNm4wdDJSeDh0VEZEZnlXX3o4dFNrMVgyWnl1RHJMVkNfSTJtSTJtcjFtYnlqMjhWanZWaU9n?oc=5)
+
+---
+
+### [ハンセン病患者の家族が受けた差別や偏見 家族訴訟の原告団副団長が講演 (2026年12月25日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wSnFnWmtMRkUtUjJMVG1CTExpX21lbGNhbTFVUW1aVU9odHpJT0lodXNHMFhOdk9WWEtMWU1MZTU3WTJLUmZpRjdyOFVTSHVKWkZwcEN0M1NYSWNxYnc?oc=5)
+
+2026-12-25
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wSnFnWmtMRkUtUjJMVG1CTExpX21lbGNhbTFVUW1aVU9odHpJT0lodXNHMFhOdk9WWEtMWU1MZTU3WTJLUmZpRjdyOFVTSHVKWkZwcEN0M1NYSWNxYnc?oc=5)
+
+---
 
 ### [台湾のハンセン病療養所で、強制退去に抗う人々を記録「大風之島」](https://news.google.com/rss/articles/CBMiV0FVX3lxTE40WTRoZE9vYlFqMUlMaEdIS25CUXpwX0NmVWZzak5NVUNXTTFrUWJieTZRejBRNE1TTWpsRzRDTnE3cDh3OFNGUzRHWUdtRWhza1h0anNRaw?oc=5)
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ガスター錠１０ｍｇ（選） に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/famotidine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # ガスター錠１０ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="ガスター錠１０ｍｇ（選） に関するニュースは？">
-<strong>ガスター錠１０ｍｇ（選）</strong> には現在 <strong>26 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
+<strong>ガスター錠１０ｍｇ（選）</strong> には現在 <strong>31 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,57 @@ last_modified_at: 2026-12-25
 <p><a href="{{ '/drugs/famotidine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（26 件）
+## 関連ニュース（31 件）
+
+### [先手のニキビケアも叶える！シュウ ウエムラ「クリア クレンジング オイル」2/3発売](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iaU5UbU5CaVBTTlMwdE1weDhrdkkyMUZoMF8tcUdVTTlLUGFVdDU5M1ZPeFhMSFdOTlZhakJQVzdhZWVQNThiakg5U0JFS1k?oc=5)
+
+2026-12-26 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 予測適応症「ニキビ (acne) (acne (disease))」（L5）</span>
+
+出典: [TRILL](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iaU5UbU5CaVBTTlMwdE1weDhrdkkyMUZoMF8tcUdVTTlLUGFVdDU5M1ZPeFhMSFdOTlZhakJQVzdhZWVQNThiakg5U0JFS1k?oc=5)
+
+---
+
+### [まゆりなclinic名古屋栄がニキビ・ニキビ跡治療のパーソナルプランニングを開始 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9nN053dHN2VWlLckV4YXlnM3FEQlZuQkF5OFh5TTlhemVTOTJXblVseVA5cDZ6WXZ0ZFBiMWVFQ19BaFVZY0RTNFFzSnYxd19qTEQ2amJIMk81N0pYallLYXZmNEh4dDk3aWJWSDZB?oc=5)
+
+2026-12-25 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 予測適応症「ニキビ (acne) (acne (disease))」（L5）</span>
+
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9nN053dHN2VWlLckV4YXlnM3FEQlZuQkF5OFh5TTlhemVTOTJXblVseVA5cDZ6WXZ0ZFBiMWVFQ19BaFVZY0RTNFFzSnYxd19qTEQ2amJIMk81N0pYallLYXZmNEh4dDk3aWJWSDZB?oc=5)
+
+---
+
+### [ニキビ治療用薬剤の世界市場（2026年～2032年）、市場規模（OTC、処方薬）・分析レポートを発表](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ia1RoR1F0OWhWeGFpODF0VTFXb0NMYWZEYjVNbGxwV3ZlUEU0MW0tNG9XTlVZY18xOVdjV0dFT3RZQVRKM05EZE5qTjVDaVU?oc=5)
+
+2026-12-25 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 予測適応症「ニキビ (acne) (acne (disease))」（L5）</span>
+
+出典: [アットプレス](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ia1RoR1F0OWhWeGFpODF0VTFXb0NMYWZEYjVNbGxwV3ZlUEU0MW0tNG9XTlVZY18xOVdjV0dFT3RZQVRKM05EZE5qTjVDaVU?oc=5)
+
+---
+
+### [冬のあごニキビ、原因はマフラーかも？皮膚科専門医が対策を解説](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBCMGg2YXpaaWt4azhOZTI3aTlxQUJYbHF2ZU95TXhNLUVjRW43R0lIN2lrRkZSUG1XdEhrRFF0ZVRuZDZzSFpV?oc=5)
+
+2026-12-25 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 予測適応症「ニキビ (acne) (acne (disease))」（L5）</span>
+
+出典: [フロントロウ](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBCMGg2YXpaaWt4azhOZTI3aTlxQUJYbHF2ZU95TXhNLUVjRW43R0lIN2lrRkZSUG1XdEhrRFF0ZVRuZDZzSFpV?oc=5)
+
+---
+
+### [名古屋・栄の美容皮膚科が 「まゆりな式 ニキビ・ニキビ跡治療パーソナルプランニング」を 12月16日より開始](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5mZ0JmeV91RjlpdlRDY1dYYjl6NjhEd0pQbUlpVTVCd2xrajFMOGQwdnFjMEJvOWtCYU5OZHNrc0t1bDBSY2luLWpoSHE2UQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 予測適応症「ニキビ (acne) (acne (disease))」（L5）</span>
+
+出典: [アットプレス](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5mZ0JmeV91RjlpdlRDY1dYYjl6NjhEd0pQbUlpVTVCd2xrajFMOGQwdnFjMEJvOWtCYU5OZHNrc0t1bDBSY2luLWpoSHE2UQ?oc=5) · [Excite エキサイト](https://news.google.com/rss/articles/CBMibkFVX3lxTE1oUlhESmxZN2xDcTlFczl3MExfTEt5QnNPbkc2QVFyRE43S1UwR1hnQlRYYm5HT1FMNzFJbFY5SS1aSVA3R2xrZS1KbjRkUVlIRnBOZlJlX0hZOEY2Q0NEYzFzSTkyekU1LWtfQll3?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA3Nk9PaWNweWxMSW8xTkhEY2l0ckhOTWk4bEpBV3Q1RnhudHVxWmxFRVNlU3VRaHcxTUdpVGZ0TlJVX09QenAzRGlSWUdBcG84d2REQjlaTXNUY2ROMWF1QmJB?oc=5)
+
+---
 
 ### [不妊の原因の一つ「PCOS」が「PMOS」に名称変更、なぜ？　当てはまる基準は？(ナショナル ジオグラフィック日本版)](https://news.yahoo.co.jp/articles/be959f1935505459f0cefda67be58b6a16fc86ed?source=rss)
 

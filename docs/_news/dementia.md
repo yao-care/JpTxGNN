@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "認知症 (dementia) に関する健康ニュース。ニュース 50 件、関連医薬品 1 件。"
 permalink: /news/dementia/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # 認知症 (dementia) 関連ニュース
@@ -31,6 +31,14 @@ last_modified_at: 2026-12-25
 </div>
 
 ## 関連ニュース（50 件）
+
+### [「毒舌が聞けないの寂しい」認知症公表の蛭子能収、11年前の〝懐かし姿〟に「勇姿、見るか」「ボクはいまだ蛭子ロス…」の声](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNjNXUkJmNHk5QkY3b1RsVTA4TDEzT0ZSam12bm1aZUZRYVltdU5IVHZKN01sRzVJTUloNzJZc2Q2RnBTYmd0X2FXY2Z1UHUyTVd4YmpGWXF4NXZxSDdmWVU1UGQ3Wk1qcE40dnVybEFnQW1XenphaWJwRHd2anRwaXJNdkE3UkVCSTlz0gGLAUFVX3lxTFA2M1dSQmY0eTlCRjdvVGxVMDhMMTNPRlJqbXZubVplRlFhWW11TkhUdko3TWxHNUlNSWg3MllzZDZGcFNiZ3RfYVdjZnVQdTJNV3hiakZZcXg1dnFIN2ZZVTVQZDdaTWpwTjR2dXJsQWdBbVd6emFpYnBEd3ZqdHBpck12QTdSRUJJOXM?oc=5)
+
+2026-12-26
+
+出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNjNXUkJmNHk5QkY3b1RsVTA4TDEzT0ZSam12bm1aZUZRYVltdU5IVHZKN01sRzVJTUloNzJZc2Q2RnBTYmd0X2FXY2Z1UHUyTVd4YmpGWXF4NXZxSDdmWVU1UGQ3Wk1qcE40dnVybEFnQW1XenphaWJwRHd2anRwaXJNdkE3UkVCSTlz0gGLAUFVX3lxTFA2M1dSQmY0eTlCRjdvVGxVMDhMMTNPRlJqbXZubVplRlFhWW11TkhUdko3TWxHNUlNSWg3MllzZDZGcFNiZ3RfYVdjZnVQdTJNV3hiakZZcXg1dnFIN2ZZVTVQZDdaTWpwTjR2dXJsQWdBbVd6emFpYnBEd3ZqdHBpck12QTdSRUJJOXM?oc=5)
+
+---
 
 ### [260万年前の巨大ゾウに解体の痕跡 エチオピアで見つかった石器が語ること](https://news.google.com/rss/articles/CBMitwFBVV95cUxNSUF3ajNCV0d1TEVlWHJDSmtRZDFmMGlmRnJRZ2pwTEx3a05kRmhSNngtcHktbmRkVWkyWHhESm5Od0xJTUs3eWpkX0FpeHBtZE5qX0pOamd2ZDZzRG9ndE9BTTlfOVVCbzYtZHZkc19ncnI0WjctU0t4Q0ExeklsZmwwc3UxelBORURSSWVreDdURWFTNnYxT0FCSThCcHBqZE9Yb2FXN0dTQmxQdXYzU1lxeEg5eWM?oc=5)
 
@@ -92,15 +100,7 @@ last_modified_at: 2026-12-25
 
 2026-12-23
 
-出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiggFBVV95cUxQZHZWSlJJa0FfRlotengxN0E3Q3F3NVkzb2lkbDdyaE4xTWtuWjUwaWJBZWxxNjRaS3pmVXJGVjRzd245d2JrcFZpa29IQWZIMWR0TVRCWDAxeTFyLTV0STR3djRJT29ldEpQQlJaSFhaY08xNFBVN01paWJGc2tHRkR30gGCAUFVX3lxTFBkdlZKUklrQV9GWi16eDE3QTdDcXc1WTNvaWRsN3JoTjFNa25aNTBpYkFlbHE2NFpLemZVckZWNHN3bjl3YmtwVmlrb0hBZkgxZHRNVEJYMDF5MXItNXRJNHd2NElPb2V0SlBCUlpIWFpjTzE0UFU3TWlpYkZza0dGRHc?oc=5)
-
----
-
-### [「あれあれ症候群」は認知症の二歩手前。鎌田先生が教える、認知症の発症リスクを減らす予防策は - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5xMEtNMVVQcFBVLW45aVdVQm5mY1kzNDlaYlh2enFDU1p6WWNOU2o4QVF1X3FVUThZTWJxR05nWjhfS1JmZmoyNXVCRk5IMUFXSmVYU3VVcDZ4UGdZUmJPY0NpZ0UyWTFQLTA2RVRn?oc=5)
-
-2026-12-23
-
-出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5xMEtNMVVQcFBVLW45aVdVQm5mY1kzNDlaYlh2enFDU1p6WWNOU2o4QVF1X3FVUThZTWJxR05nWjhfS1JmZmoyNXVCRk5IMUFXSmVYU3VVcDZ4UGdZUmJPY0NpZ0UyWTFQLTA2RVRn?oc=5)
+出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiggFBVV95cUxQZHZWSlJJa0FfRlotengxN0E3Q3F3NVkzb2lkbDdyaE4xTWtuWjUwaWJBZWxxNjRaS3pmVXJGVjRzd245d2JrcFZpa29IQWZIMWR0TVRCWDAxeTFyLTV0STR3djRJT29ldEpQQlJaSFhaY08xNFBVN01paWJGc2tHRkR30gGCAUFVX3lxTFBkdlZKUklrQV9GWi16eDE3QTdDcXc1WTNvaWRsN3JoTjFNa25aNTBpYkFlbHE2NFpLemZVckZWNHN3bjl3YmtwVmlrb0hBZkgxZHRNVEJYMDF5MXItNXRJNHd2NElPb2V0SlBCUlpIWFpjTzE0UFU3TWlpYkZza0dGRHc?oc=5) · [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5xMEtNMVVQcFBVLW45aVdVQm5mY1kzNDlaYlh2enFDU1p6WWNOU2o4QVF1X3FVUThZTWJxR05nWjhfS1JmZmoyNXVCRk5IMUFXSmVYU3VVcDZ4UGdZUmJPY0NpZ0UyWTFQLTA2RVRn?oc=5) · [婦人公論.jp](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9XNFNMMU9qSklqNndSWVJxWS02YU5HX2NfYnNuSWFCaFFqSWxPUTg2ZkhmQnZRV3NHb1hEVWN4UGNiSjFoQy15NEJQSWhqN09mek9CekpJRkw?oc=5)
 
 ---
 
@@ -157,6 +157,14 @@ last_modified_at: 2026-12-25
 2026-12-20
 
 出典: [ナショナルジオグラフィック日本版](https://news.google.com/rss/articles/CBMicEFVX3lxTE54ZTRZMk5fWkg4c21hMUtQYmx0c0FlSDdJUmhRS1Y0cUw4V1daMXZPd2V4T25EczNrMnEwN0R3RjNhb3oydzJ6RXJxM2FwTGQzVEM2bElLYk5XLTRfU3I2NmRjVDVhTEItNGVDZ1kxV0s?oc=5)
+
+---
+
+### [認知症を公表した有名人を徹底整理橋幸夫・蛭子能収らの病型と現在](https://news.google.com/rss/articles/CBMiakFVX3lxTE50Sloza3hxY3lSU3FMeUhIYmdqbWZlZ0hLZ3lOc2g0RzBNcDA5Z3N2WXlvSlI2dnl4R0VzV0xWX1Y2aFJkTjl1ZUI5UmllUXZtTmxReG4zWldYVnNpNVhkSHVlNFg3QVY0ZXc?oc=5)
+
+2026-12-19
+
+出典: [abvmucet25.co.in](https://news.google.com/rss/articles/CBMiakFVX3lxTE50Sloza3hxY3lSU3FMeUhIYmdqbWZlZ0hLZ3lOc2g0RzBNcDA5Z3N2WXlvSlI2dnl4R0VzV0xWX1Y2aFJkTjl1ZUI5UmllUXZtTmxReG4zWldYVnNpNVhkSHVlNFg3QVY0ZXc?oc=5)
 
 ---
 
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-25
 2026-12-08
 
 出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xZWUtZ0VpMWxzT3JjMWkyZnhPOFljbmdhMlRMdW1qbkdCUHB6RzFJUnkyZlFEVlA4QVV1VVdmSHpJc3Btekg5VW1jbTJoRHNOQ09oalhB0gFbQVVfeXFMTXdkXy0yQTlFS1RhcFVlVFlaNzI0UmotN0IyT0VXemtkTk1NbEpUTU9BWkFVY052Y09NU19ZazBkdkp2bGpNSmUwQXo1eDZzOTlVVjlmZFVmaTRSNA?oc=5)
-
----
-
-### [早期発見・治療で技術革新続々、有望株宝庫の「認知症」関連6銘柄 ＜株探トップ特集＞(株探ニュース)](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQjlLdEZfdmFydkpQNnpXNkdhcXdWTzNobUJrMmY4N2hTYXZQZklvckNkcUtEZkJ2NlN1UTJULVpERzdOLTBmbE9XMTNRaDE4ZnZySkFpdDh6dVR5ZTNQQklTMm9jejlHUlptWVZWT0RCTjRWSHJKQ3dpVVBwcWhoM1QzdE4zTW8?oc=5)
-
-2026-12-07
-
-出典: [Yahoo!ファイナンス](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQjlLdEZfdmFydkpQNnpXNkdhcXdWTzNobUJrMmY4N2hTYXZQZklvckNkcUtEZkJ2NlN1UTJULVpERzdOLTBmbE9XMTNRaDE4ZnZySkFpdDh6dVR5ZTNQQklTMm9jejlHUlptWVZWT0RCTjRWSHJKQ3dpVVBwcWhoM1QzdE4zTW8?oc=5)
 
 ---
 

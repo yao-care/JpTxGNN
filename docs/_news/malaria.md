@@ -3,9 +3,9 @@ layout: default
 title: "マラリア (malaria) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "マラリア (malaria) に関する健康ニュース。ニュース 25 件、関連医薬品 2 件。"
+description: "マラリア (malaria) に関する健康ニュース。ニュース 26 件、関連医薬品 2 件。"
 permalink: /news/malaria/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # マラリア (malaria) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="マラリア (malaria) に関するニュースは？">
-<strong>マラリア (malaria)</strong> には現在 <strong>25 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>マラリア (malaria)</strong> には現在 <strong>26 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-25
 </ul>
 </div>
 
-## 関連ニュース（25 件）
+## 関連ニュース（26 件）
+
+### [【独自】精神疾患の日本兵に感染人体実験 蚊用意、マラリア発症](https://news.google.com/rss/articles/CBMiekFVX3lxTFBfekg0VG1HWUR1TDJxZ1RTUWlTN1hlSjZEUHB2ZTVzdkdnSjRRMWV0VFhNSUF6RS1hTV9sR3Ricm9yMWlwRVF3UWdtWkZKNEVyTFVoYUk4WVlPdjBNR20tNnp4Vk9BLXBUeVlNeTZxT0hzQ3VSeUJEUElR?oc=5)
+
+2026-12-26
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiekFVX3lxTFBfekg0VG1HWUR1TDJxZ1RTUWlTN1hlSjZEUHB2ZTVzdkdnSjRRMWV0VFhNSUF6RS1hTV9sR3Ricm9yMWlwRVF3UWdtWkZKNEVyTFVoYUk4WVlPdjBNR20tNnp4Vk9BLXBUeVlNeTZxT0hzQ3VSeUJEUElR?oc=5)
+
+---
 
 ### [中央地域および中央高地地域で、過去50年間で最低のマラリア感染者数を記録した。](https://news.google.com/rss/articles/CBMikAFBVV95cUxQTmViYUVfbVNoV0JabHlMcndMcWNENTZqMGtiNjljZzRJUks4NFFWZXE1eWx0UDJudUZrWGhKdUtURTgwYXIzWDdva2xMaFFUU1hnNlJBcUZ3VlM4d2NBaEhMZWtKM3VLT0JWcXZkeExLWElDQ2Fqdm5xWkVuZ1g0eDJFV1I4bUpiMmszb3JlOWc?oc=5)
 

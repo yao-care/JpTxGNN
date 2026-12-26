@@ -3,9 +3,9 @@ layout: default
 title: "不整脈 (atrial fibrillation) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "不整脈 (atrial fibrillation) に関する健康ニュース。ニュース 5 件、関連医薬品 10 件。"
+description: "不整脈 (atrial fibrillation) に関する健康ニュース。ニュース 6 件、関連医薬品 10 件。"
 permalink: /news/atrial-fibrillation/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # 不整脈 (atrial fibrillation) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="不整脈 (atrial fibrillation) に関するニュースは？">
-<strong>不整脈 (atrial fibrillation)</strong> には現在 <strong>5 件</strong>の関連ニュースと 10 件の関連医薬品があります。
+<strong>不整脈 (atrial fibrillation)</strong> には現在 <strong>6 件</strong>の関連ニュースと 10 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ last_modified_at: 2026-12-24
 </ul>
 </div>
 
-## 関連ニュース（5 件）
+## 関連ニュース（6 件）
+
+### [動悸が気になる50代は何を食べる？心臓専門医がすすめる「身近な食材」と食べるタイミング(HALMEK up)](https://news.yahoo.co.jp/articles/857c3bef99bc92836671e7b6b668188cebefc89f?source=rss)
+
+2026-12-26
+
+出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/857c3bef99bc92836671e7b6b668188cebefc89f?source=rss)
+
+---
 
 ### [【50代の動悸】脈が飛んだら「休む・動く」どっち？専門医が教える30秒リセット習慣(HALMEK up)](https://news.yahoo.co.jp/articles/8c3ab4c8a8470f22e676e1001cbab7507abc9937?source=rss)
 
