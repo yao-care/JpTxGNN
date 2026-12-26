@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ジェイゾロフトＯＤ錠１００ｍｇ（選） に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/sertraline/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # ジェイゾロフトＯＤ錠１００ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="ジェイゾロフトＯＤ錠１００ｍｇ（選） に関するニュースは？">
-<strong>ジェイゾロフトＯＤ錠１００ｍｇ（選）</strong> には現在 <strong>27 件</strong>の関連ニュースがあり、予測適応症は 7 件です。
+<strong>ジェイゾロフトＯＤ錠１００ｍｇ（選）</strong> には現在 <strong>26 件</strong>の関連ニュースがあり、予測適応症は 7 件です。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-25
 <p><a href="{{ '/drugs/sertraline/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（27 件）
+## 関連ニュース（26 件）
 
 ### [＜画像6 / 95＞【漫画】『パニック障害ですが、何か？』](https://news.google.com/rss/articles/CBMibkFVX3lxTE1ENXg4U3BqUGJTM19rem5zd2I3dXdhdkdmbnNaMDZ4X21pbGRsN0RZdTA2Vm8tS0VzbU5sbnY3RGxQS0JuTFRyVjBhSGJQVXdnRWh5NUJBd0V3U1k5eUlqekF3WGMyY29tRkVZMjZB?oc=5)
 
@@ -118,16 +118,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「不安障害」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNdWtBa3ZsWllfQldlNzZub1RnUDFMSDRLbGdDTEk1dDlwNlRUb0drNXEwUkRRVXlVZDhLdVZqWUhsSTk1QWpDRXhnc3BlbmpuaF9ra0Qxc1BvS29SRzdsbUhBOUdIRV9LbkpISWVXQlRmRmh4UnRVSTNJdlhtMGhVemJSbUxLNzFaWFZEZlF3?oc=5) · [Excite エキサイト](https://news.google.com/rss/articles/CBMibkFVX3lxTE0xZTZmVjBHbktzZWFSMURIOFV3NFBUM2ZqcS1mQ3FzSTFtZ2tDMkM1NHNHZFhqdXJDUG5nN2RBZy1weVljTzhPUEE4cTlFVUQ0U09fMnpNWU9lV200cV9Wb3BrYk5LT2M5UXJxSS1R?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWk5CSlVKcDY2V0lOS0NlQWZhYVpOZTVxMHFFNjFkUWQ0OWoxTVdlYk0wTXF4aDFBdURQT1J2NUFtMVN5UHVjeEUyVlJjTFZ4S2lrRkhBTHJyWlM2RjFad3J2cWtfU2Y2TkVUbC1GemVlUWlWbWE1SnFuWFJDcWxPbFEwV2ZMMC1j?oc=5) · [FNNプライムオンライン](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBiWHhsUVp6S0hTa1JIaXIxYWExYmdGcENvODgwaG9EY1ppNC1OSTF4UEFZVVdjX1FSeVc5dkRjWjJLOTVMdTJSSW1zRWxkdw?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMieEFVX3lxTE5KVm9OWXhKQko3TmsxOEFMMnFvTEZqWDhtaFE1NUk1aG1UNm1FX2tCbG9QNl8yMzh0NTB6MkpHUnd0RDlFTTVoclo4S3VHUGpIY1Uzd2lzQ2lMWnV1S1dRZV9RWk5xRFpjalJ2aVRRSkZPYW40T3prcQ?oc=5)
-
----
-
-### [日本で承認されている用量で、どの抗うつ薬が効果的で安全か？](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iMTZrcmNRUW5jYk5GaG8xVkNwMldBZXg2OEtROVNmR2c5QWN3QXF5eElPcXBNclZYY3hFR09GWWowak1MeGpfX2dqN19Wd01PS0VidlN5b21hdGRiQWc?oc=5)
-
-2026-12-21 <span class="news-indication-tag">うつ病</span>
-
-<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
-
-出典: [沖縄タイムス社](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iMTZrcmNRUW5jYk5GaG8xVkNwMldBZXg2OEtROVNmR2c5QWN3QXF5eElPcXBNclZYY3hFR09GWWowak1MeGpfX2dqN19Wd01PS0VidlN5b21hdGRiQWc?oc=5)
 
 ---
 

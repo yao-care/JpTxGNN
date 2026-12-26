@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Lenalidomide に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/lenalidomide/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Lenalidomide 関連ニュース
@@ -37,6 +37,16 @@ last_modified_at: 2026-12-25
 </div>
 
 ## 関連ニュース（50 件）
+
+### [【闘病】おたふく風邪だと思った頬の腫れ 正体は咬筋に発生した希少がん『滑膜肉腫』(メディカルドック)](https://news.yahoo.co.jp/articles/9f252d05fe45771c99b522aba6e68e6d5d86fa0c?source=rss)
+
+2026-12-26 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/9f252d05fe45771c99b522aba6e68e6d5d86fa0c?source=rss)
+
+---
 
 ### [美しい！ キャサリン皇太子妃の2026年「BESTファッション」を振り返り(25ans（ヴァンサンカン）)](https://news.yahoo.co.jp/articles/7bff134e1733848ee8060e0fa2b4ff2e6130c597?source=rss)
 
@@ -525,16 +535,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「腫瘍」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
 
 出典: [Newscast.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDVzE2LXN6cWpTNWt6VUVCdTdJY2Q1TnlieXFaWFpGNHBNM0MwZUlMN2RjWkZmTGwxd1JFTlNUdGNvVW1IdUY3QnBQTHZQQ1k?oc=5)
-
----
-
-### [【承認申請】ルンスミオ、二次治療以降の再発又は難治性濾胞性リンパ腫に対する適応拡大を申請](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1GVEJrdElrTXY0SmxlaVJnMjVjUVNNbnRsVzUwWk1peG5zSXU1WU1PZUQ2dDlSNUM5N0hsN296N0NEQTZFMHpYdA?oc=5)
-
-2026-12-22 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">濾胞性リンパ腫</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1GVEJrdElrTXY0SmxlaVJnMjVjUVNNbnRsVzUwWk1peG5zSXU1WU1PZUQ2dDlSNUM5N0hsN296N0NEQTZFMHpYdA?oc=5)
 
 ---
 

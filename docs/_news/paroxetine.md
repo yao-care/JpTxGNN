@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "パロキセチン錠２０ｍｇ「ＳＰＫＫ」 に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/paroxetine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # パロキセチン錠２０ｍｇ「ＳＰＫＫ」 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="パロキセチン錠２０ｍｇ「ＳＰＫＫ」 に関するニュースは？">
-<strong>パロキセチン錠２０ｍｇ「ＳＰＫＫ」</strong> には現在 <strong>37 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>パロキセチン錠２０ｍｇ「ＳＰＫＫ」</strong> には現在 <strong>36 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-25
 <p><a href="{{ '/drugs/paroxetine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（37 件）
+## 関連ニュース（36 件）
 
 ### [＜画像6 / 95＞【漫画】『パニック障害ですが、何か？』](https://news.google.com/rss/articles/CBMibkFVX3lxTE1ENXg4U3BqUGJTM19rem5zd2I3dXdhdkdmbnNaMDZ4X21pbGRsN0RZdTA2Vm8tS0VzbU5sbnY3RGxQS0JuTFRyVjBhSGJQVXdnRWh5NUJBd0V3U1k5eUlqekF3WGMyY29tRkVZMjZB?oc=5)
 
@@ -132,16 +132,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「強迫性障害」→ 既存の適応症</span>
 
 出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBSR2NJcmdvZTk1M3JpX2NrZ09ua0pFU29zSkJ1UzZjbEl2YWNpSkxmUzNiRzl3Vmk0LVhENXU4NVpZSUJiQzhqZC1weWRvbWsxR1lvNTlrSDlMclVrV0ViLWhCYmVid3NQY0ZQM0lR?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1VQU1NaDBDM3VsSHBIT3UzaWZvNmJCNUxlUWRFemF4ZkVvdWFMR01JNE5GLXBuUC1mamcwQVVoc1ppNzhEazAwZWNEV2c2dGpOY3k1aVc2Ynl6NzVGQjVFRlA3TnlzTWZfb0N1Y2JB?oc=5)
-
----
-
-### [日本で承認されている用量で、どの抗うつ薬が効果的で安全か？](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iMTZrcmNRUW5jYk5GaG8xVkNwMldBZXg2OEtROVNmR2c5QWN3QXF5eElPcXBNclZYY3hFR09GWWowak1MeGpfX2dqN19Wd01PS0VidlN5b21hdGRiQWc?oc=5)
-
-2026-12-21 <span class="news-indication-tag">うつ病</span>
-
-<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
-
-出典: [沖縄タイムス社](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iMTZrcmNRUW5jYk5GaG8xVkNwMldBZXg2OEtROVNmR2c5QWN3QXF5eElPcXBNclZYY3hFR09GWWowak1MeGpfX2dqN19Wd01PS0VidlN5b21hdGRiQWc?oc=5)
 
 ---
 

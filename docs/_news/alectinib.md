@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Alectinib に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/alectinib/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Alectinib 関連ニュース
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-25
 </div>
 
 ## 関連ニュース（50 件）
+
+### [【闘病】おたふく風邪だと思った頬の腫れ 正体は咬筋に発生した希少がん『滑膜肉腫』(メディカルドック)](https://news.yahoo.co.jp/articles/9f252d05fe45771c99b522aba6e68e6d5d86fa0c?source=rss)
+
+2026-12-26 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/9f252d05fe45771c99b522aba6e68e6d5d86fa0c?source=rss)
+
+---
 
 ### [260万年前の巨大ゾウに解体の痕跡 エチオピアで見つかった石器が語ること](https://news.google.com/rss/articles/CBMitwFBVV95cUxNSUF3ajNCV0d1TEVlWHJDSmtRZDFmMGlmRnJRZ2pwTEx3a05kRmhSNngtcHktbmRkVWkyWHhESm5Od0xJTUs3eWpkX0FpeHBtZE5qX0pOamd2ZDZzRG9ndE9BTTlfOVVCbzYtZHZkc19ncnI0WjctU0t4Q0ExeklsZmwwc3UxelBORURSSWVreDdURWFTNnYxT0FCSThCcHBqZE9Yb2FXN0dTQmxQdXYzU1lxeEg5eWM?oc=5)
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「腫瘍」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxQWDdadmFUUGpiUE4xWm0xdkRxQ1BCOFBISHMzSV9FZkVLZjYwY1c0Nmxia1FCdzduSEw5eDR2UWRoNWdBNDVONG5wUnBLLUxTVEdqSzA1YnB3T19adTJwUFB4Wmt5bFg0dDBnVXdkX05icEY0cHpNa25Yd0padHZxV2dXUUNBSmx1ZHp4QmZyVVloQXBzemZPdnVEUHhYWWZPbWc?oc=5)
-
----
-
-### [女優のキム・ニャは、脳腫瘍と前向きに向き合っている。](https://news.google.com/rss/articles/CBMijgFBVV95cUxNX2RPWVpjNUx3OHE3ODViaWIxNjRjcjVxckFIZzVVTTlkT3lCRVpVMTRFX1IxYVNSSUQ0aHdTQWhxOXowa1pUQVEyU29leGZ3b1djbllkUW1JWDJLc1ptbkdmZ1l2TmhuZmhSN0hwRmFVNUF1TzJUVHRSaGZORktDaTY2XzZ2RlpNQS1GOXpn?oc=5)
-
-2026-12-22 <span class="news-indication-tag">腫瘍</span>
-
-<span class="news-basis">対応：「腫瘍」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxNX2RPWVpjNUx3OHE3ODViaWIxNjRjcjVxckFIZzVVTTlkT3lCRVpVMTRFX1IxYVNSSUQ0aHdTQWhxOXowa1pUQVEyU29leGZ3b1djbllkUW1JWDJLc1ptbkdmZ1l2TmhuZmhSN0hwRmFVNUF1TzJUVHRSaGZORktDaTY2XzZ2RlpNQS1GOXpn?oc=5)
 
 ---
 

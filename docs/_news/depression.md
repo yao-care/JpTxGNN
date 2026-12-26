@@ -3,9 +3,9 @@ layout: default
 title: "うつ病 (depression) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "うつ病 (depression) に関する健康ニュース。ニュース 13 件、関連医薬品 11 件。"
+description: "うつ病 (depression) に関する健康ニュース。ニュース 12 件、関連医薬品 11 件。"
 permalink: /news/depression/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # うつ病 (depression) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="うつ病 (depression) に関するニュースは？">
-<strong>うつ病 (depression)</strong> には現在 <strong>13 件</strong>の関連ニュースと 11 件の関連医薬品があります。
+<strong>うつ病 (depression)</strong> には現在 <strong>12 件</strong>の関連ニュースと 11 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-25
 </ul>
 </div>
 
-## 関連ニュース（13 件）
+## 関連ニュース（12 件）
 
 ### [成人のうつ病：間違った方法で「治そう」としないでください。](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSXYyc2VNZUFwSFVnTXJ1UkpsYW1ZRTFUd3NPME5RUjA0eVJyZC02SVl2SExXV3kySlJSQXR5ZTBDR0FIcjhLZ3MyV21DdmVMdFhZOFBhS1laR3VBLWdGcTFtMU05c3FmWWowMGhfV1VTS3lQMTc0b1hwTlBreHh4UmJhUEpsTFdJZGc?oc=5)
 
@@ -53,14 +53,6 @@ last_modified_at: 2026-12-25
 2026-12-22
 
 出典: [山陽新聞](https://news.google.com/rss/articles/CBMidEFVX3lxTE1zQnBDX1pEWnVjLWExYzQxVU1iNlo0dnNCR1FXamVKeUVJd2FFQnV4YU1pNDVGbnRLTHMtRWFYSXlLdTFTMnlaMU9mck1BSThUNm04NVQxZTFrSFpoVmZuT0hscHZxYWluZS10R0t0Zms3Z09X?oc=5)
-
----
-
-### [日本で承認されている用量で、どの抗うつ薬が効果的で安全か？](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iMTZrcmNRUW5jYk5GaG8xVkNwMldBZXg2OEtROVNmR2c5QWN3QXF5eElPcXBNclZYY3hFR09GWWowak1MeGpfX2dqN19Wd01PS0VidlN5b21hdGRiQWc?oc=5)
-
-2026-12-21
-
-出典: [沖縄タイムス社](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iMTZrcmNRUW5jYk5GaG8xVkNwMldBZXg2OEtROVNmR2c5QWN3QXF5eElPcXBNclZYY3hFR09GWWowak1MeGpfX2dqN19Wd01PS0VidlN5b21hdGRiQWc?oc=5)
 
 ---
 

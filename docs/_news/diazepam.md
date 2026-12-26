@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ホリゾン錠５ｍｇ（選） に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/diazepam/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # ホリゾン錠５ｍｇ（選） 関連ニュース
@@ -131,16 +131,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L2）</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPOWdOazBZNjZ2LWZZTkd2M21oQm9GbDRhRkgwMFFFWGJiSk9rS1Z5ZFpWVW1NcGpWVkV3alJLT2ZzMlFXa0RmMlBmV0sxOHY1TlJicmhNbDdrcE1NNlJ1TXNjSGN1RlhBcU84ZEZVOFlRdWxLV2hXSFgxWElXWnpHZC1Ua0pzQy1SM09DY1ZR?oc=5)
-
----
-
-### [日本で承認されている用量で、どの抗うつ薬が効果的で安全か？](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iMTZrcmNRUW5jYk5GaG8xVkNwMldBZXg2OEtROVNmR2c5QWN3QXF5eElPcXBNclZYY3hFR09GWWowak1MeGpfX2dqN19Wd01PS0VidlN5b21hdGRiQWc?oc=5)
-
-2026-12-21 <span class="news-indication-tag">うつ病</span>
-
-<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
-
-出典: [沖縄タイムス社](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iMTZrcmNRUW5jYk5GaG8xVkNwMldBZXg2OEtROVNmR2c5QWN3QXF5eElPcXBNclZYY3hFR09GWWowak1MeGpfX2dqN19Wd01PS0VidlN5b21hdGRiQWc?oc=5)
 
 ---
 
@@ -541,6 +531,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L2）</span>
 
 出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1seVJwaW5sSWhDdjlmRlZfUWV3Ukk2LUotcWtOOHl5VUxkUFp4MUVqR3dzZzZjY1hrcVJ4cjRJa0N6a2lVSGMxWGNFa0Y5clM3aHJsSNIBW0FVX3lxTE4tRXgyR3c5SUI2SDFBOUJqLW1aSEVnc01IRnN3ckFLcjk2OUVleXp6emlKeTFqWmtuUU5XX3ZRNUtqVjlhTEYzMWdlcU5MMWRCWUE4WUtZM0xLblk?oc=5)
+
+---
+
+### [患者はマグネシウムを不眠症の「奇跡の治療法」と考えている。医師は緊急の警告を発した。](https://news.google.com/rss/articles/CBMilwFBVV95cUxPM21WTzR0OF92c1ljbkluSW1faFd3TEhVdllTMnQ1bkVFNUxFeTUxWVh3WW1URmxTX3FxZVdsRG9pTS16UWlVdE5BNVlOSDc1VS1kRUttdGlKZTFrckNsV1RlcENsT21WelFkcjBSSnVGOENWS2Y2Q0dITVRocHp4SDh5UmhscWlJOGlsbVBTNmhwaUJHQndJ?oc=5)
+
+2026-11-29 <span class="news-indication-tag">不眠症</span>
+
+<span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L2）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPM21WTzR0OF92c1ljbkluSW1faFd3TEhVdllTMnQ1bkVFNUxFeTUxWVh3WW1URmxTX3FxZVdsRG9pTS16UWlVdE5BNVlOSDc1VS1kRUttdGlKZTFrckNsV1RlcENsT21WelFkcjBSSnVGOENWS2Y2Q0dITVRocHp4SDh5UmhscWlJOGlsbVBTNmhwaUJHQndJ?oc=5)
 
 ---
 

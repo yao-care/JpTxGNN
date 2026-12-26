@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "マイスリー錠１０ｍｇ（選） に関する健康ニュース。予測適応症 2 件。"
 permalink: /news/zolpidem/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # マイスリー錠１０ｍｇ（選） 関連ニュース
@@ -143,16 +143,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「不眠症」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPOWdOazBZNjZ2LWZZTkd2M21oQm9GbDRhRkgwMFFFWGJiSk9rS1Z5ZFpWVW1NcGpWVkV3alJLT2ZzMlFXa0RmMlBmV0sxOHY1TlJicmhNbDdrcE1NNlJ1TXNjSGN1RlhBcU84ZEZVOFlRdWxLV2hXSFgxWElXWnpHZC1Ua0pzQy1SM09DY1ZR?oc=5)
-
----
-
-### [日本で承認されている用量で、どの抗うつ薬が効果的で安全か？](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iMTZrcmNRUW5jYk5GaG8xVkNwMldBZXg2OEtROVNmR2c5QWN3QXF5eElPcXBNclZYY3hFR09GWWowak1MeGpfX2dqN19Wd01PS0VidlN5b21hdGRiQWc?oc=5)
-
-2026-12-21 <span class="news-indication-tag">うつ病</span>
-
-<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
-
-出典: [沖縄タイムス社](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iMTZrcmNRUW5jYk5GaG8xVkNwMldBZXg2OEtROVNmR2c5QWN3QXF5eElPcXBNclZYY3hFR09GWWowak1MeGpfX2dqN19Wd01PS0VidlN5b21hdGRiQWc?oc=5)
 
 ---
 
@@ -533,6 +523,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「睡眠障害」→ 既存の適応症</span>
 
 出典: [日経メディカル](https://news.google.com/rss/articles/CBMif0FVX3lxTFBISUQxR2JZY0dpdURDdEhZNzQ5cWxUZ01FQ3kzUHpHMnk1SGpza3JKUVI3b2tSbTBKYnJDX3Bjb2dxWkNqekZYQjg1SG9qREVZdVlQeVRuSUFWUTNnbklMTlZQd2EtSG9Kdm9yZXhhOGdtTXNMamNBUGFrc3liVGc?oc=5)
+
+---
+
+### [音声によるうつ病スクリーニング、質問票次第で性能が変わる？ - The Medical AI Times](https://news.google.com/rss/articles/CBMiUEFVX3lxTE51dldaNWswSmlmUkJlSmZRWDYydXQ5U1k0VnRnYUhYRmQ5VG93Nm9yektLNjFMYjZqUzM4dHEyYnFUcEllN0lvTU5JaE94SVhP?oc=5)
+
+2026-12-07 <span class="news-indication-tag">うつ病</span>
+
+<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
+
+出典: [The Medical AI Times](https://news.google.com/rss/articles/CBMiUEFVX3lxTE51dldaNWswSmlmUkJlSmZRWDYydXQ5U1k0VnRnYUhYRmQ5VG93Nm9yektLNjFMYjZqUzM4dHEyYnFUcEllN0lvTU5JaE94SVhP?oc=5)
 
 ---
 
