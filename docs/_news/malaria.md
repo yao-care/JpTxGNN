@@ -3,7 +3,7 @@ layout: default
 title: "マラリア (malaria) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "マラリア (malaria) に関する健康ニュース。ニュース 26 件、関連医薬品 2 件。"
+description: "マラリア (malaria) に関する健康ニュース。ニュース 27 件、関連医薬品 2 件。"
 permalink: /news/malaria/
 last_modified_at: 2026-12-26
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="マラリア (malaria) に関するニュースは？">
-<strong>マラリア (malaria)</strong> には現在 <strong>26 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>マラリア (malaria)</strong> には現在 <strong>27 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 関連ニュース（26 件）
+## 関連ニュース（27 件）
+
+### [【独自】精神疾患の日本兵に感染人体実験 蚊用意、マラリア発症](https://news.google.com/rss/articles/CBMic0FVX3lxTE1JTjlaTHJzMkxnNE9zZE9CX0tXTjBZQzJtZ19yU0YtZTU0Ukc1UWhJeFBDemJ6TGFrbVhib1hBOW5JNTI4RVV2REkyQ3RUYWV0RlZqWWl5QjVRN19jMkhleWRULXBTdFVaQTNxaGdPa0RiRk0?oc=5)
+
+2026-12-26
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMic0FVX3lxTE1JTjlaTHJzMkxnNE9zZE9CX0tXTjBZQzJtZ19yU0YtZTU0Ukc1UWhJeFBDemJ6TGFrbVhib1hBOW5JNTI4RVV2REkyQ3RUYWV0RlZqWWl5QjVRN19jMkhleWRULXBTdFVaQTNxaGdPa0RiRk0?oc=5)
+
+---
 
 ### [【独自】精神疾患の日本兵に感染人体実験 蚊用意、マラリア発症](https://news.google.com/rss/articles/CBMiekFVX3lxTFBfekg0VG1HWUR1TDJxZ1RTUWlTN1hlSjZEUHB2ZTVzdkdnSjRRMWV0VFhNSUF6RS1hTV9sR3Ricm9yMWlwRVF3UWdtWkZKNEVyTFVoYUk4WVlPdjBNR20tNnp4Vk9BLXBUeVlNeTZxT0hzQ3VSeUJEUElR?oc=5)
 

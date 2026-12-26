@@ -39,6 +39,16 @@ last_modified_at: 2026-12-26
 
 ## 関連ニュース（50 件）
 
+### [不妊治療で乳がんになりやすい？閉経が早まる？医師が疑問に回答（Hanasone）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1MZzY0M2VlSjFCbm9SMjZtc2R2MnhNbnJ1ZnlXdE5mM2RsMXBBNWZIQjZ0OG51ZlJSajMwQlpGVFlxNDN2QzFocm1qejVuOFljMWtmTVdsMWRrdnVFbXZpZjJKemhqTFFCZTV6bFVIQkF4T21Cd1FyeTlRNU56UHM?oc=5)
+
+2026-12-26 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1MZzY0M2VlSjFCbm9SMjZtc2R2MnhNbnJ1ZnlXdE5mM2RsMXBBNWZIQjZ0OG51ZlJSajMwQlpGVFlxNDN2QzFocm1qejVuOFljMWtmTVdsMWRrdnVFbXZpZjJKemhqTFFCZTV6bFVIQkF4T21Cd1FyeTlRNU56UHM?oc=5)
+
+---
+
 ### [白血病の治療機会が増えている今、若者は初期症状に注意を払う必要がある。](https://news.google.com/rss/articles/CBMilgFBVV95cUxObmQyaWdPZWVmMUF2MlNKSWd0N0JHN1l6VzI3b1BHcGZOSl93ckRUeDVseXJTcjFBNUYxV1dPMjlteEVVX3VWbUlaNTJycjFSWUxpdk4yZ1BHOGUzRWs3c2g4NVFPY2Rkck5kT1pxaGFTMHZaeF9QNHQwTGJRcWFtTnVmVXpqdW9ZWFBneUs3UFB0VDNJcmc?oc=5)
 
 2026-12-25 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">慢性骨髄性白血病</span>
@@ -299,6 +309,16 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [24歳で白血病と診断されたこの青年は、12年経った現在、健康を取り戻している。](https://news.google.com/rss/articles/CBMijgFBVV95cUxOUTVWbl9VaDZKS1N3QkZQNXRTQW1HU3hsZTVtR2pEYnJQSkphUUZZTE5JSnNGQmJoc1V0bmRPZEk5aFZvTXhWQnMzeVZPVVg0OTlwRVI0RVVpOXpwSnhreVIxTjNjRzJhQVBSQnNOSVJWZkw1eDdsVXEwQVZ3UVROell3MmtIVlVMc3U3MEhB?oc=5)
+
+2026-12-23 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 予測適応症「monocytic leukemia」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxOUTVWbl9VaDZKS1N3QkZQNXRTQW1HU3hsZTVtR2pEYnJQSkphUUZZTE5JSnNGQmJoc1V0bmRPZEk5aFZvTXhWQnMzeVZPVVg0OTlwRVI0RVVpOXpwSnhreVIxTjNjRzJhQVBSQnNOSVJWZkw1eDdsVXEwQVZ3UVROell3MmtIVlVMc3U3MEhB?oc=5)
+
+---
+
 ### [【乳がん検診】針を刺さずに乳房の石灰化を見分ける? MRIの新技術を検証へ【岡山大学】(RSK山陽放送)](https://news.yahoo.co.jp/articles/8d8a7ab4beee3694261a3e85fc1b535d2868f70b?source=rss)
 
 2026-12-22 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
@@ -326,6 +346,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
 
 出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE5kM0RPZ1lYVW80MmpQdHdwNnBzeU9rX2xnaS1HeWZkZzlDV0lVbU5EYzZ2RURUM0RSUVVWb0ttbTJ4bEVXaGpyemxndTdVdGNBMlhPeXUwRVhSUTFDbHFFT2ljZ3FDVENDTmgwb3FUQ2pQSnhl?oc=5)
+
+---
+
+### [遺伝性がん、出産への選択 着床前診断を考える患者も 情報提供の在り方課題](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlc2FtVXVPR3hBYjZLbnFoMkdTOG40aUlVa3Z0cEdNQTlzeVFfdkVMSmhpRlotNXVQbHl6YzJxMFV6R1FvYm5Zd0x1VQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
+
+出典: [47NEWS](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlc2FtVXVPR3hBYjZLbnFoMkdTOG40aUlVa3Z0cEdNQTlzeVFfdkVMSmhpRlotNXVQbHl6YzJxMFV6R1FvYm5Zd0x1VQ?oc=5)
 
 ---
 
@@ -506,36 +536,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">対応：「白血病」→ 予測適応症「monocytic leukemia」（L5）</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPNnBadTd3RUtfVDlfYzBicVktVGNVUjNTeGREbjVyajlqUWF3OTJlNEJwQi1iUzFZc3Jvc1ZybjI3R0pjcFQ2d3ZOY3pRZWdTQW5sVXlxbFZuaE1xWHRucVRraXJMRmNxLTVRaFBzc1dJU0RRaFNMME5MVndRS0J2VkQtdWw4Q2Z2M1FiWXRid0Ria3ZrcW5N?oc=5)
-
----
-
-### [信大病院が小児疾患の新治療 高リスク神経芽腫 中部地方で２施設目](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aVm93b0lWWEI5MGdsWmxZUmcxLXRISXZnYmZsbVR4aEpZZVZWZU9mX1Excm9sNkVmU3hrZzQ0ZUNnU0hZUnpvenZ4eUE1MmVrZUtmVjN6R2ZJemtPTHg5QUY0bGo?oc=5)
-
-2026-12-18 <span class="news-indication-tag">神経芽腫</span>
-
-<span class="news-basis">対応：「神経芽腫」→ 予測適応症「神経芽腫 (neuroblastoma)」（L5）</span>
-
-出典: [市民タイムス](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aVm93b0lWWEI5MGdsWmxZUmcxLXRISXZnYmZsbVR4aEpZZVZWZU9mX1Excm9sNkVmU3hrZzQ0ZUNnU0hZUnpvenZ4eUE1MmVrZUtmVjN6R2ZJemtPTHg5QUY0bGo?oc=5)
-
----
-
-### [免疫療法が適応とならない「ホルモン受容体陰性かつ HER2陰性の手術不能又は再発乳癌」の一次治療として抗体薬物複合体「トロデルビ点滴静注用200mg」に対する適応追加の承認を取得 ギリアド・サイエンシズ株式会社 | 上毛新聞電子版｜群馬県のニュース・スポーツ情報](https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2akVDQWQtWHdkWVBrYVhxVVRTSFJPczhYNmEwbmt0N0dUYUFlM081VkJtRzVocjVxTVU0WUhjRG5SZXI5NGlkQm5adDdteTczUVZ4N3BjczkzQQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
-
-出典: [上毛新聞電子版](https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2akVDQWQtWHdkWVBrYVhxVVRTSFJPczhYNmEwbmt0N0dUYUFlM081VkJtRzVocjVxTVU0WUhjRG5SZXI5NGlkQm5adDdteTczUVZ4N3BjczkzQQ?oc=5)
-
----
-
-### [ギリアド、免疫療法が適応とならない「ホルモン受容体陰性かつ HER2陰性の手術不能又は再発乳癌」の一次治療として抗体薬物複合体「トロデルビ点滴静注用200mg」に対する適応追加の承認を取得 (2026年12月18日掲載)](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0ZXNuYkh2LWZPRkVGN1dyM01oRl8yeS1xTEVSWk9FRTRZT09RVm5iQVFSVS1EajFQNkNzUVUydF9tY1prQXJlTmxEb3BlMUlTRGhUTzJsLW42M19XbzA5UjVn?oc=5)
-
-2026-12-18 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0ZXNuYkh2LWZPRkVGN1dyM01oRl8yeS1xTEVSWk9FRTRZT09RVm5iQVFSVS1EajFQNkNzUVUydF9tY1prQXJlTmxEb3BlMUlTRGhUTzJsLW42M19XbzA5UjVn?oc=5)
 
 ---
 

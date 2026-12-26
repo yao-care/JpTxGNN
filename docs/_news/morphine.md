@@ -50,7 +50,7 @@ last_modified_at: 2026-12-26
 
 <span class="news-basis">対応：「トゥレット症候群」→ 予測適応症「トゥレット症候群 (Tourette syndrome)」（L5）</span>
 
-出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5YaW5SbU1RWUtqV1dYbF94VC0zanhzQzhPY2FoQ3h4ckwyZl92akRWZ0NEWFVBVjJXbUowc0R4bDhpREZ2aExGTDBoUm81UjFNWVVFYg?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5QVkI1bk5OOE9HNUxNYV9DeEVVRG9QVHp6UzlYQlBTbnRKX3ZpaDNlMWJONldMdXlmRHlZVkM4dW9ISkxrZkc2UGFxRVFhcElmOFF5cWJFVjVmRWIyUEJMdC1TTXFaUXpJVTNhSlJHR0F1MllSTm5sbGhJY2E?oc=5)
+出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5YaW5SbU1RWUtqV1dYbF94VC0zanhzQzhPY2FoQ3h4ckwyZl92akRWZ0NEWFVBVjJXbUowc0R4bDhpREZ2aExGTDBoUm81UjFNWVVFYg?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE52b1U2Sl92ZF9Pc3BjWjBfX3NfVWZIZVZVUXhOYXBKZzFSRDR0RU02NUJpVmJsZE5wMm1Jdm9CVXd1b0FHcW5HaG1sTHBPRE5oV2ltSVJJZWptZkFoNHBJUkdJVmlUM29RV2hFcEM3Y1JvZUR6dVhidDI5NG4?oc=5)
 
 ---
 

@@ -38,6 +38,36 @@ last_modified_at: 2026-12-26
 
 ## 関連ニュース（50 件）
 
+### [がんによくある誤解と迷信：インフォデミック／上 重要情報、得にくく＝勝俣範之](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSSFBjOGZJd3ZkR1FYenRaekp4RFZWcXYwWGNxTEJwX1RSQ1pCSTdfS0tNeE5LVzRYcXpZdkJqVGx1OUFsRXFidXlQc1JlT1BsM29vdmp5RTVnZjZGNjVReXh6WkM2MXow?oc=5)
+
+2026-12-26 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [毎日新聞](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSSFBjOGZJd3ZkR1FYenRaekp4RFZWcXYwWGNxTEJwX1RSQ1pCSTdfS0tNeE5LVzRYcXpZdkJqVGx1OUFsRXFidXlQc1JlT1BsM29vdmp5RTVnZjZGNjVReXh6WkM2MXow?oc=5)
+
+---
+
+### [漫画家の日野日出志さん死去　独特のタッチのホラー、80歳(共同通信)](https://news.yahoo.co.jp/articles/c842b96d333584e0151b95425d6ca3502b513803?source=rss)
+
+2026-12-26 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/c842b96d333584e0151b95425d6ca3502b513803?source=rss)
+
+---
+
+### [漫画家の日野日出志さん死去(共同通信)](https://news.yahoo.co.jp/articles/03e5d3ae2604e51c4c19c3d872621e0c11753615?source=rss)
+
+2026-12-26 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/03e5d3ae2604e51c4c19c3d872621e0c11753615?source=rss)
+
+---
+
 ### [名古屋大学、がんワクチン用ｍRNAで新技術(ニュースイッチ)](https://news.yahoo.co.jp/articles/e8dd0e9e58f0095b01e884d5b6c5d70ba6e21492?source=rss)
 
 2026-12-26 <span class="news-indication-tag">がん</span>
@@ -438,6 +468,16 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [24歳で白血病と診断されたこの青年は、12年経った現在、健康を取り戻している。](https://news.google.com/rss/articles/CBMijgFBVV95cUxOUTVWbl9VaDZKS1N3QkZQNXRTQW1HU3hsZTVtR2pEYnJQSkphUUZZTE5JSnNGQmJoc1V0bmRPZEk5aFZvTXhWQnMzeVZPVVg0OTlwRVI0RVVpOXpwSnhreVIxTjNjRzJhQVBSQnNOSVJWZkw1eDdsVXEwQVZ3UVROell3MmtIVlVMc3U3MEhB?oc=5)
+
+2026-12-23 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxOUTVWbl9VaDZKS1N3QkZQNXRTQW1HU3hsZTVtR2pEYnJQSkphUUZZTE5JSnNGQmJoc1V0bmRPZEk5aFZvTXhWQnMzeVZPVVg0OTlwRVI0RVVpOXpwSnhreVIxTjNjRzJhQVBSQnNOSVJWZkw1eDdsVXEwQVZ3UVROell3MmtIVlVMc3U3MEhB?oc=5)
+
+---
+
 ### [がん治療の選択肢を「知る」から「納得して選ぶ」へ―求められる医療体制構築と、医療者との協働意思決定(メディカルドック)](https://news.yahoo.co.jp/articles/607220c6d76241ca6127ce48331b044a9c9b8c35?source=rss)
 
 2026-12-23 <span class="news-indication-tag">がん</span>
@@ -495,46 +535,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
 
 出典: [山陽新聞](https://news.google.com/rss/articles/CBMidEFVX3lxTFBabTRGSTI2dzRjUHRzUlh0eDI5OTVtbllKWkxxcVZNeFV4bjJqWHBya1AybUUxczBEcGpCSkxSV3Y4cHV6bEpnTGhqbGxKdXByV2JocF9iRU54THJPWHEyRjVTYzFKX29odzlFTFpsZnA5WmhF?oc=5)
-
----
-
-### [【乳がん検診】針を刺さずに乳房の石灰化を見分ける? MRIの新技術を検証へ【岡山大学】(RSK山陽放送)](https://news.yahoo.co.jp/articles/8d8a7ab4beee3694261a3e85fc1b535d2868f70b?source=rss)
-
-2026-12-22 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/8d8a7ab4beee3694261a3e85fc1b535d2868f70b?source=rss)
-
----
-
-### [「急性リンパ性白血病」の初期症状は何に似ている？見逃しやすい“出血のサイン”も解説 (2026年12月22日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5laTlZVjc2THB4RmZzQlNyTk8tajllTXVRNXRRVUJ2Zng5OTkzQ2dINGRYYUVKUUZQSjNCZTBNM3EzNDFTWG5hdzVsUEkwTmpqRXFmLUJINTE1WHFubWc?oc=5)
-
-2026-12-22 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5laTlZVjc2THB4RmZzQlNyTk8tajllTXVRNXRRVUJ2Zng5OTkzQ2dINGRYYUVKUUZQSjNCZTBNM3EzNDFTWG5hdzVsUEkwTmpqRXFmLUJINTE1WHFubWc?oc=5)
-
----
-
-### [警告：片耳の持続的な耳鳴りや難聴は、神経腫瘍の兆候である可能性があります。](https://news.google.com/rss/articles/CBMiogFBVV95cUxQWDdadmFUUGpiUE4xWm0xdkRxQ1BCOFBISHMzSV9FZkVLZjYwY1c0Nmxia1FCdzduSEw5eDR2UWRoNWdBNDVONG5wUnBLLUxTVEdqSzA1YnB3T19adTJwUFB4Wmt5bFg0dDBnVXdkX05icEY0cHpNa25Yd0padHZxV2dXUUNBSmx1ZHp4QmZyVVloQXBzemZPdnVEUHhYWWZPbWc?oc=5)
-
-2026-12-22 <span class="news-indication-tag">腫瘍</span>
-
-<span class="news-basis">対応：「腫瘍」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxQWDdadmFUUGpiUE4xWm0xdkRxQ1BCOFBISHMzSV9FZkVLZjYwY1c0Nmxia1FCdzduSEw5eDR2UWRoNWdBNDVONG5wUnBLLUxTVEdqSzA1YnB3T19adTJwUFB4Wmt5bFg0dDBnVXdkX05icEY0cHpNa25Yd0padHZxV2dXUUNBSmx1ZHp4QmZyVVloQXBzemZPdnVEUHhYWWZPbWc?oc=5)
-
----
-
-### [女優のキム・ニャは、脳腫瘍と前向きに向き合っている。](https://news.google.com/rss/articles/CBMijgFBVV95cUxNX2RPWVpjNUx3OHE3ODViaWIxNjRjcjVxckFIZzVVTTlkT3lCRVpVMTRFX1IxYVNSSUQ0aHdTQWhxOXowa1pUQVEyU29leGZ3b1djbllkUW1JWDJLc1ptbkdmZ1l2TmhuZmhSN0hwRmFVNUF1TzJUVHRSaGZORktDaTY2XzZ2RlpNQS1GOXpn?oc=5)
-
-2026-12-22 <span class="news-indication-tag">腫瘍</span>
-
-<span class="news-basis">対応：「腫瘍」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxNX2RPWVpjNUx3OHE3ODViaWIxNjRjcjVxckFIZzVVTTlkT3lCRVpVMTRFX1IxYVNSSUQ0aHdTQWhxOXowa1pUQVEyU29leGZ3b1djbllkUW1JWDJLc1ptbkdmZ1l2TmhuZmhSN0hwRmFVNUF1TzJUVHRSaGZORktDaTY2XzZ2RlpNQS1GOXpn?oc=5)
 
 ---
 

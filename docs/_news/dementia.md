@@ -32,6 +32,14 @@ last_modified_at: 2026-12-26
 
 ## 関連ニュース（50 件）
 
+### [「大切な人を嫌いにならないためにも」若年性認知症の父を見送るまでの23年間…介護を続ける人へ贈る「適切な距離を保つ」という選択(ウォーカープラス)](https://news.yahoo.co.jp/articles/c74130361f0be4d720915817a1e6daee7fc15786?source=rss)
+
+2026-12-26
+
+出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/c74130361f0be4d720915817a1e6daee7fc15786?source=rss)
+
+---
+
 ### [「毒舌が聞けないの寂しい」認知症公表の蛭子能収、11年前の〝懐かし姿〟に「勇姿、見るか」「ボクはいまだ蛭子ロス…」の声](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNjNXUkJmNHk5QkY3b1RsVTA4TDEzT0ZSam12bm1aZUZRYVltdU5IVHZKN01sRzVJTUloNzJZc2Q2RnBTYmd0X2FXY2Z1UHUyTVd4YmpGWXF4NXZxSDdmWVU1UGQ3Wk1qcE40dnVybEFnQW1XenphaWJwRHd2anRwaXJNdkE3UkVCSTlz0gGLAUFVX3lxTFA2M1dSQmY0eTlCRjdvVGxVMDhMMTNPRlJqbXZubVplRlFhWW11TkhUdko3TWxHNUlNSWg3MllzZDZGcFNiZ3RfYVdjZnVQdTJNV3hiakZZcXg1dnFIN2ZZVTVQZDdaTWpwTjR2dXJsQWdBbVd6emFpYnBEd3ZqdHBpck12QTdSRUJJOXM?oc=5)
 
 2026-12-26
@@ -100,7 +108,7 @@ last_modified_at: 2026-12-26
 
 2026-12-23
 
-出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiggFBVV95cUxQZHZWSlJJa0FfRlotengxN0E3Q3F3NVkzb2lkbDdyaE4xTWtuWjUwaWJBZWxxNjRaS3pmVXJGVjRzd245d2JrcFZpa29IQWZIMWR0TVRCWDAxeTFyLTV0STR3djRJT29ldEpQQlJaSFhaY08xNFBVN01paWJGc2tHRkR30gGCAUFVX3lxTFBkdlZKUklrQV9GWi16eDE3QTdDcXc1WTNvaWRsN3JoTjFNa25aNTBpYkFlbHE2NFpLemZVckZWNHN3bjl3YmtwVmlrb0hBZkgxZHRNVEJYMDF5MXItNXRJNHd2NElPb2V0SlBCUlpIWFpjTzE0UFU3TWlpYkZza0dGRHc?oc=5) · [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5xMEtNMVVQcFBVLW45aVdVQm5mY1kzNDlaYlh2enFDU1p6WWNOU2o4QVF1X3FVUThZTWJxR05nWjhfS1JmZmoyNXVCRk5IMUFXSmVYU3VVcDZ4UGdZUmJPY0NpZ0UyWTFQLTA2RVRn?oc=5) · [婦人公論.jp](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9XNFNMMU9qSklqNndSWVJxWS02YU5HX2NfYnNuSWFCaFFqSWxPUTg2ZkhmQnZRV3NHb1hEVWN4UGNiSjFoQy15NEJQSWhqN09mek9CekpJRkw?oc=5)
+出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiggFBVV95cUxQZHZWSlJJa0FfRlotengxN0E3Q3F3NVkzb2lkbDdyaE4xTWtuWjUwaWJBZWxxNjRaS3pmVXJGVjRzd245d2JrcFZpa29IQWZIMWR0TVRCWDAxeTFyLTV0STR3djRJT29ldEpQQlJaSFhaY08xNFBVN01paWJGc2tHRkR30gGCAUFVX3lxTFBkdlZKUklrQV9GWi16eDE3QTdDcXc1WTNvaWRsN3JoTjFNa25aNTBpYkFlbHE2NFpLemZVckZWNHN3bjl3YmtwVmlrb0hBZkgxZHRNVEJYMDF5MXItNXRJNHd2NElPb2V0SlBCUlpIWFpjTzE0UFU3TWlpYkZza0dGRHc?oc=5)
 
 ---
 
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-26
 2026-12-08
 
 出典: [読売新聞](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmZGFsUW9zQk5SNEF2cUxFcFRZOTNDYzktVXhzZmVON3JDSlFsR2UxN2Q4QnRhVjE0WEs4ekZITUNRTnNQeWxaTDBibl8wN1JiSVN4bTk1SmhGdVZJbEczM1Y0ck1NRWVIQzZHdk1n?oc=5)
-
----
-
-### [アルツハイマーが“音”で改善する？「ガンマ波サウンド」の認知症患者への効果検証を日本初実施](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xZWUtZ0VpMWxzT3JjMWkyZnhPOFljbmdhMlRMdW1qbkdCUHB6RzFJUnkyZlFEVlA4QVV1VVdmSHpJc3Btekg5VW1jbTJoRHNOQ09oalhB0gFbQVVfeXFMTXdkXy0yQTlFS1RhcFVlVFlaNzI0UmotN0IyT0VXemtkTk1NbEpUTU9BWkFVY052Y09NU19ZazBkdkp2bGpNSmUwQXo1eDZzOTlVVjlmZFVmaTRSNA?oc=5)
-
-2026-12-08
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xZWUtZ0VpMWxzT3JjMWkyZnhPOFljbmdhMlRMdW1qbkdCUHB6RzFJUnkyZlFEVlA4QVV1VVdmSHpJc3Btekg5VW1jbTJoRHNOQ09oalhB0gFbQVVfeXFMTXdkXy0yQTlFS1RhcFVlVFlaNzI0UmotN0IyT0VXemtkTk1NbEpUTU9BWkFVY052Y09NU19ZazBkdkp2bGpNSmUwQXo1eDZzOTlVVjlmZFVmaTRSNA?oc=5)
 
 ---
 

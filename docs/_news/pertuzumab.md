@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Pertuzumab に関する健康ニュース。予測適応症 6 件。"
 permalink: /news/pertuzumab/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Pertuzumab 関連ニュース
@@ -39,6 +39,16 @@ last_modified_at: 2026-12-24
 </div>
 
 ## 関連ニュース（50 件）
+
+### [不妊治療で乳がんになりやすい？閉経が早まる？医師が疑問に回答（Hanasone）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1MZzY0M2VlSjFCbm9SMjZtc2R2MnhNbnJ1ZnlXdE5mM2RsMXBBNWZIQjZ0OG51ZlJSajMwQlpGVFlxNDN2QzFocm1qejVuOFljMWtmTVdsMWRrdnVFbXZpZjJKemhqTFFCZTV6bFVIQkF4T21Cd1FyeTlRNU56UHM?oc=5)
+
+2026-12-26 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1MZzY0M2VlSjFCbm9SMjZtc2R2MnhNbnJ1ZnlXdE5mM2RsMXBBNWZIQjZ0OG51ZlJSajMwQlpGVFlxNDN2QzFocm1qejVuOFljMWtmTVdsMWRrdnVFbXZpZjJKemhqTFFCZTV6bFVIQkF4T21Cd1FyeTlRNU56UHM?oc=5)
+
+---
 
 ### [遺伝性乳がんで診断申請 - 着床前の受精卵、学会審査【医療と健康ニュース】](https://news.google.com/rss/articles/CBMiX0FVX3lxTE43NzV3cDZWNE81R0dKdDMtSjRKV1d3aXhCNXc4czQ4bUJfbElnXzZSMURkalhYNEpWUlpkN2o1Snh0ajVIT2ZRNnFMTWdZeVlOQnA4bHJ2ZGVmZElLTnNB?oc=5)
 
@@ -257,6 +267,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
 
 出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE5kM0RPZ1lYVW80MmpQdHdwNnBzeU9rX2xnaS1HeWZkZzlDV0lVbU5EYzZ2RURUM0RSUVVWb0ttbTJ4bEVXaGpyemxndTdVdGNBMlhPeXUwRVhSUTFDbHFFT2ljZ3FDVENDTmgwb3FUQ2pQSnhl?oc=5)
+
+---
+
+### [遺伝性がん、出産への選択 着床前診断を考える患者も 情報提供の在り方課題](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlc2FtVXVPR3hBYjZLbnFoMkdTOG40aUlVa3Z0cEdNQTlzeVFfdkVMSmhpRlotNXVQbHl6YzJxMFV6R1FvYm5Zd0x1VQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
+
+出典: [47NEWS](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlc2FtVXVPR3hBYjZLbnFoMkdTOG40aUlVa3Z0cEdNQTlzeVFfdkVMSmhpRlotNXVQbHl6YzJxMFV6R1FvYm5Zd0x1VQ?oc=5)
 
 ---
 
@@ -517,26 +537,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxPWmx6NGJYUExpd1d6YW5pS0kxbUVHZEJfLXNwQjdZWXlrQXFrdGVxbzdKUzdiQ3pIN29ydnFHRXNGRGliNGxhUEtMMDhOLXE1VnhsNHZlVWJHMzRNS1pScmZQaU93OU5LbU5sZ1NkLWgzMnhVamJHWWFLeGlmbE9VcldsdTFfZG1Xb2JjUGotcXFmLUlzTXc?oc=5)
-
----
-
-### [ダナン市は乳がんの予防と対策に関する計画を策定した。](https://news.google.com/rss/articles/CBMif0FVX3lxTE54QjNSTGMyS1oxZzBxNkhTZkNEWGRVSFJqVFI3aXRINk5QbzFCTzU4aTR2NThIdHA4UVIxVVhwTFNUSm12VzdFTHdBT3J1Mm9FZFRhb1lkWlFMQmphVk9uTUw3dktnUHJ4eElzT0lFY3NGZ0NaYlVQR245MDVQcnM?oc=5)
-
-2026-12-14 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE54QjNSTGMyS1oxZzBxNkhTZkNEWGRVSFJqVFI3aXRINk5QbzFCTzU4aTR2NThIdHA4UVIxVVhwTFNUSm12VzdFTHdBT3J1Mm9FZFRhb1lkWlFMQmphVk9uTUw3dktnUHJ4eElzT0lFY3NGZ0NaYlVQR245MDVQcnM?oc=5)
-
----
-
-### [ベトナムでは毎年2万5000件以上の乳がんの新規症例が記録されており、そのうち60%以上が進行期に発見されている。](https://news.google.com/rss/articles/CBMisgFBVV95cUxQTFp3QWRROXllWWZGdWY1ZHl5RF9DemZBTE5XckpBLV9xVlpKajI3LXUxZXo0YWhxQ1hHU1BhRWZiYmJFQUN6c3NVRHBMU3plcHBENmRVZ25mRmYtUV9wcW9wdDRLZEpqVWhtVDJYekxKRjZfbXBubXJJNUFvdkR2U0h1M2lHMXBMYy13T3VzZmFxb1E4SWVOeXZsZDRKdGlNYzVKSjVjUWpjTWo1VF82Yldn?oc=5)
-
-2026-12-14 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMisgFBVV95cUxQTFp3QWRROXllWWZGdWY1ZHl5RF9DemZBTE5XckpBLV9xVlpKajI3LXUxZXo0YWhxQ1hHU1BhRWZiYmJFQUN6c3NVRHBMU3plcHBENmRVZ25mRmYtUV9wcW9wdDRLZEpqVWhtVDJYekxKRjZfbXBubXJJNUFvdkR2U0h1M2lHMXBMYy13T3VzZmFxb1E4SWVOeXZsZDRKdGlNYzVKSjVjUWpjTWo1VF82Yldn?oc=5)
 
 ---
 

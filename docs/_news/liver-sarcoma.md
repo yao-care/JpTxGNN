@@ -3,7 +3,7 @@ layout: default
 title: "肝臓がん (liver sarcoma) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "肝臓がん (liver sarcoma) に関する健康ニュース。ニュース 33 件、関連医薬品 1 件。"
+description: "肝臓がん (liver sarcoma) に関する健康ニュース。ニュース 32 件、関連医薬品 1 件。"
 permalink: /news/liver-sarcoma/
 last_modified_at: 2026-12-26
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="肝臓がん (liver sarcoma) に関するニュースは？">
-<strong>肝臓がん (liver sarcoma)</strong> には現在 <strong>33 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>肝臓がん (liver sarcoma)</strong> には現在 <strong>32 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 関連ニュース（33 件）
+## 関連ニュース（32 件）
 
 ### [がん死亡者数で2番目に多い大腸がん…内視鏡検査の受診が増えれば、患者も死亡者も減らせる！米国で実証済み](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMHJjakV1VUhxdVhZT0FGQXR1aGhSN0hfdl9Bbk91ajlWUDU1MUZfcDdhNE9IQ2NqVm40cXJ5UGFVNkUzMFBUT2NGRHpKYjBEdjQtLW9mcGF3YV9KU0NpS053S0dtdWlJZS1QckxVa2ZJZjZOZ0tSSThxZjNsYW9JcVNobmM2bG4t?oc=5)
 
@@ -285,14 +285,6 @@ last_modified_at: 2026-12-26
 2026-11-27
 
 出典: [四国新聞](https://news.google.com/rss/articles/CBMid0FVX3lxTE5LOGlfSlBLYUdrb0NwQkJoUGVsaTI0X0RTQlIwWkdBSGNId2NjTDZWUUdnV19iSmEzRE1pNEx0UnhueHNJT0kya1pWWm42TE5HNHFzVEdYRWFDTzI3UGRfYVlXV3h0em43YWNySGpxMzV0WGZOQkdV0gF8QVVfeXFMT1BYc3M1NW5aM3p0NHZOWmlZUjNuZDNOazRHbFlJSVEzYUo5N2pkZjFYLUZXSW1aVWl2TExFazJ2R200TjlPYlNpZ0N3b09NMWE2b0x5TkNSelRyVl9pZ0VhbHA5TTljSWY3aWNfQzBQSTNvY25GMi1kTThYbQ?oc=5)
-
----
-
-### [腹痛や黄疸の症状が全くなかった47歳の男性が、よくある間違いが原因で肝臓がんであることが判明した。](https://news.google.com/rss/articles/CBMiygFBVV95cUxNazlteDVJMjVGTEZYQUhsX21haF85U2pJOGFuMzZrak5WcEpNMkhpQ2JxMFNScmI4VlIwd0poR2IwaUJKRnFUMTV1dUVtVVp0aDRmekd1RnY0RldDRUNTQi1DSi1wQjJzY0xQMzVnX3NTZVZjV0tfeW1ObWhidl8wUzYtYUlJRF94QjFTd3VCbVRaZUZOaWJRekFTMFlnWS1EUUo1QXZ0QXdrNnBTNzQxZVlJWFBPeEJra1BrNk5wdjBhbXJfN3FFV05n?oc=5)
-
-2026-11-26
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiygFBVV95cUxNazlteDVJMjVGTEZYQUhsX21haF85U2pJOGFuMzZrak5WcEpNMkhpQ2JxMFNScmI4VlIwd0poR2IwaUJKRnFUMTV1dUVtVVp0aDRmekd1RnY0RldDRUNTQi1DSi1wQjJzY0xQMzVnX3NTZVZjV0tfeW1ObWhidl8wUzYtYUlJRF94QjFTd3VCbVRaZUZOaWJRekFTMFlnWS1EUUo1QXZ0QXdrNnBTNzQxZVlJWFBPeEJra1BrNk5wdjBhbXJfN3FFV05n?oc=5)
 
 ---
 

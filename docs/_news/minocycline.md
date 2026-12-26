@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Minocycline に関するニュースは？">
-<strong>Minocycline</strong> には現在 <strong>29 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
+<strong>Minocycline</strong> には現在 <strong>31 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/minocycline/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（29 件）
+## 関連ニュース（31 件）
+
+### [ニキビなどの肌荒れに悩む人必見！ゆらぎ肌に使いたい、読者のリアル愛用品TOP3【読者ベスコス】 (VOCE)](https://news.google.com/rss/articles/CBMijgFBVV95cUxOb0FrTzM4ZHNBVzhTQUJMMkJOWnRocEdVNlhzMGdVV2NmTEJHZlpteWxjS29lT2JCUWRwVm5wZUs1TVd2VVY5NV9lTENyZDVSNXFnaDJ0RVZqZGZqTEM1M3pSVFNsZDJTT0R5OUVRLUUzUTBFM0ZIaXl1N1ByNlVzTFRrNmNFeEhXVXhSVklB?oc=5)
+
+2026-12-26 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOb0FrTzM4ZHNBVzhTQUJMMkJOWnRocEdVNlhzMGdVV2NmTEJHZlpteWxjS29lT2JCUWRwVm5wZUs1TVd2VVY5NV9lTENyZDVSNXFnaDJ0RVZqZGZqTEM1M3pSVFNsZDJTT0R5OUVRLUUzUTBFM0ZIaXl1N1ByNlVzTFRrNmNFeEhXVXhSVklB?oc=5)
+
+---
 
 ### [先手のニキビケアも叶える！シュウ ウエムラ「クリア クレンジング オイル」2/3発売](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iaU5UbU5CaVBTTlMwdE1weDhrdkkyMUZoMF8tcUdVTTlLUGFVdDU5M1ZPeFhMSFdOTlZhakJQVzdhZWVQNThiakg5U0JFS1k?oc=5)
 
@@ -53,6 +63,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
 
 出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9nN053dHN2VWlLckV4YXlnM3FEQlZuQkF5OFh5TTlhemVTOTJXblVseVA5cDZ6WXZ0ZFBiMWVFQ19BaFVZY0RTNFFzSnYxd19qTEQ2amJIMk81N0pYallLYXZmNEh4dDk3aWJWSDZB?oc=5)
+
+---
+
+### [ニキビ治療用薬剤の世界市場（2026年～2032年）、市場規模（OTC、処方薬）・分析レポートを発表](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UeGxZWkFIeGdTZGRheUNacjdPNjUzRkJyRjlTZXhPcjVwREttSjVSSWF4eTVuT3haMzFPZ2lvSDd3LUhJWkx5cFgybVJWcEU?oc=5)
+
+2026-12-25 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
+
+出典: [Newscast.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UeGxZWkFIeGdTZGRheUNacjdPNjUzRkJyRjlTZXhPcjVwREttSjVSSWF4eTVuT3haMzFPZ2lvSDd3LUhJWkx5cFgybVJWcEU?oc=5)
 
 ---
 

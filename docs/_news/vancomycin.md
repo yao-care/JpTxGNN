@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Vancomycin に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/vancomycin/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Vancomycin 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Vancomycin に関するニュースは？">
-<strong>Vancomycin</strong> には現在 <strong>26 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Vancomycin</strong> には現在 <strong>27 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-25
 <p><a href="{{ '/drugs/vancomycin/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（26 件）
+## 関連ニュース（27 件）
 
 ### [妊娠29週の女性が、インフルエンザA型による合併症（重度の肺炎を含む）のため、危篤状態に陥っている。](https://news.google.com/rss/articles/CBMinAFBVV95cUxQSFFaZXVhY3NvT01LVENiMl9QcEpkX045MWdDanRsVXJlTXE1SEFBbWM1bjNPOGlUcXVMWXhlbGp2bHVDZ3lub2w1MXFvLVlGVjhfZElBOUVpOUZ4RVdKeFBBVEVmZGNSTmg1dVN0dFhYOF9FdlBSSU5IYmpYaU40Z2psUE0zTTU1OXQ2NGlQNndRcW1IV0RNV0dmeG4?oc=5)
 
@@ -81,6 +81,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxNZi1nR0hUOElCRUw5V1cwMXdpc2dyUk5CcTZQY2t0eVEzN1BHT0F1aVJOYXRkMm85VmROZU56MWNybmJ0ZHg0c1VnWjVtSUZTMWxiVUZkcXhxMHhMeUVaLVVVRHdCWFJJSXJPczg4cEZ2bUZsVkMyUlA4UmNTVXNTbExlQkUzYnV6TGoyNDJ6ME50VUtkOGFLdEtYUlBrbjRnQTJ6RHFB?oc=5)
+
+---
+
+### [北海道の牛サルモネラ症、近年にない少なさ](https://news.google.com/rss/articles/CBMiTEFVX3lxTE0xVzhNOGZjVkoyTVNRc2dYUmtRZU5najhNTTUzUEVXMnpmOUdmZEVDcHVUb0hkVFN5UE1wQ0RSMlptN2dUUEV0bzVzWnE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">サルモネラ症</span>
+
+<span class="news-basis">対応：「サルモネラ症」→ 予測適応症「salmonellosis」（L5）</span>
+
+出典: [酪農乳業速報](https://news.google.com/rss/articles/CBMiTEFVX3lxTE0xVzhNOGZjVkoyTVNRc2dYUmtRZU5najhNTTUzUEVXMnpmOUdmZEVDcHVUb0hkVFN5UE1wQ0RSMlptN2dUUEV0bzVzWnE?oc=5)
 
 ---
 

@@ -41,6 +41,16 @@ last_modified_at: 2026-12-26
 
 ## 関連ニュース（50 件）
 
+### [不妊治療で乳がんになりやすい？閉経が早まる？医師が疑問に回答（Hanasone）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1MZzY0M2VlSjFCbm9SMjZtc2R2MnhNbnJ1ZnlXdE5mM2RsMXBBNWZIQjZ0OG51ZlJSajMwQlpGVFlxNDN2QzFocm1qejVuOFljMWtmTVdsMWRrdnVFbXZpZjJKemhqTFFCZTV6bFVIQkF4T21Cd1FyeTlRNU56UHM?oc=5)
+
+2026-12-26 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1MZzY0M2VlSjFCbm9SMjZtc2R2MnhNbnJ1ZnlXdE5mM2RsMXBBNWZIQjZ0OG51ZlJSajMwQlpGVFlxNDN2QzFocm1qejVuOFljMWtmTVdsMWRrdnVFbXZpZjJKemhqTFFCZTV6bFVIQkF4T21Cd1FyeTlRNU56UHM?oc=5)
+
+---
+
 ### [【イチ推し2026】「面影が全然無い」9年前にリウマチを発症、要介護5で車椅子生活…直木賞作家・志茂田景樹〝86歳の姿〟に衝撃「凄い変化」「今でもおしゃれ！」「元気そうで良かった」【#OTTOプレーバック】 (西スポWEB OTTO!)](https://news.google.com/rss/articles/CBMijgFBVV95cUxNM1pzZVR3TlowaURPX1I1NEV2T0Y2Z1NQOHY0QzZsc3hFT3VxRGlWWGRTNm5ocGRVekhuRzFycjk5TXhsUjJlQUx2SmhRS1VxZWYzZ25YbjhXNzFkTklsVVNmaXBmcjIxRU1IbmZqNUloZTE4dm9TUXNoWU5BQWNHU3BIdmJRZzhiU3k1YVFB?oc=5)
 
 2026-12-26 <span class="news-indication-tag">リウマチ</span>
@@ -167,7 +177,7 @@ last_modified_at: 2026-12-26
 
 <span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
 
-出典: [TVer](https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yd2dYWkw5SmduUFdWY0ZpeTdqMWtVNWYxbUFnRHZNVnlDd0V4S3Ntd19pellDSl9TQXlUTGJBb0xORDJPdG81VXBUZw?oc=5) · [日テレNEWS NNN](https://news.google.com/rss/articles/CBMifEFVX3lxTFBJWXJaWlJVRmliMmQtMEZmVzE0dmZpTm5Yb3hUa1FvbDZrRzlpcXdBNm1zbjJGUXZ3MmhDYkJVQU9UVnVLQ09WZ2NHRGVhRVpJeVZhQk5HRlY4WkZlTUx1cC1fNUVjdmNkb256NnhWUEROWjdFVzQ0YnhUVlM?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5aQzBIVlNoeGxkSmZpR0JmRk03OTc1TVJPWmxpYzc3eTZmNW84Tjljb1dqM1dSZHVlT0hwTmE2ZlNyYmMwdEJRRzVLLWlEb0c5Nm9DZ2VoeFVrVjVsV1NjcXg2cDhlV3VjYkhhX0VWblFNRHlkcURXVHNPTG4?oc=5)
+出典: [TVer](https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yd2dYWkw5SmduUFdWY0ZpeTdqMWtVNWYxbUFnRHZNVnlDd0V4S3Ntd19pellDSl9TQXlUTGJBb0xORDJPdG81VXBUZw?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5PMndBVF9MemExV1AzZ3RQU2hvV0J4Q1dyREhoUm5HdnFpaWpKN2k4TUowRzllazBaV1NkTHBLMFFxRGlueWc3dmhnRFg2czl2X2tCeVBaaXhIMUtjOTdUZURHUXZ2RmlCY1JBY3picEgzbzVDM1JUMGdYdlRhdlE?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5aQzBIVlNoeGxkSmZpR0JmRk03OTc1TVJPWmxpYzc3eTZmNW84Tjljb1dqM1dSZHVlT0hwTmE2ZlNyYmMwdEJRRzVLLWlEb0c5Nm9DZ2VoeFVrVjVsV1NjcXg2cDhlV3VjYkhhX0VWblFNRHlkcURXVHNPTG4?oc=5)
 
 ---
 
@@ -351,6 +361,16 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [24歳で白血病と診断されたこの青年は、12年経った現在、健康を取り戻している。](https://news.google.com/rss/articles/CBMijgFBVV95cUxOUTVWbl9VaDZKS1N3QkZQNXRTQW1HU3hsZTVtR2pEYnJQSkphUUZZTE5JSnNGQmJoc1V0bmRPZEk5aFZvTXhWQnMzeVZPVVg0OTlwRVI0RVVpOXpwSnhreVIxTjNjRzJhQVBSQnNOSVJWZkw1eDdsVXEwQVZ3UVROell3MmtIVlVMc3U3MEhB?oc=5)
+
+2026-12-23 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxOUTVWbl9VaDZKS1N3QkZQNXRTQW1HU3hsZTVtR2pEYnJQSkphUUZZTE5JSnNGQmJoc1V0bmRPZEk5aFZvTXhWQnMzeVZPVVg0OTlwRVI0RVVpOXpwSnhreVIxTjNjRzJhQVBSQnNOSVJWZkw1eDdsVXEwQVZ3UVROell3MmtIVlVMc3U3MEhB?oc=5)
+
+---
+
 ### [抗リウマチ薬の過剰投与で７０歳代女性死亡、賠償金などで調停成立…下関総合病院「再発防止策を徹底」](https://news.google.com/rss/articles/CBMif0FVX3lxTE5wZDVVV19qQ0tZbmFORkRYY2ctMnE4Vm9iblJ0YnNSSkVwOWxxbl9vWUNZVDdMZldvclQ3bVdlbEQtdURfcWVELTA5WHNPUW1zQTRKQ1dJakdraW16M2p2OHRhUC1pbTFzZTRUQnZtVlNEcnRVQVVPNFRwTGdPYkk?oc=5)
 
 2026-12-23 <span class="news-indication-tag">リウマチ</span>
@@ -418,6 +438,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">対応：「関節炎」→ 既存の適応症</span>
 
 出典: [조선일보](https://news.google.com/rss/articles/CBMihwFBVV95cUxOVy1Wa0YwWFZBZVRXTVZ4Y3RadHcydm1lbzZLTGlrWE13WnVFd3NwVDFuVF9CbXp4NFZEZ2tLYTY3OHl6RnAxeU9aYnF2eGFkWlRuNjFwYmlQc2k5dFFWdlFhcGRXclp5ZnA1RDJPNGlxMVBRdm9oT3dueWZJbDNqTzE1NTRmQWs?oc=5)
+
+---
+
+### [遺伝性がん、出産への選択 着床前診断を考える患者も 情報提供の在り方課題](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlc2FtVXVPR3hBYjZLbnFoMkdTOG40aUlVa3Z0cEdNQTlzeVFfdkVMSmhpRlotNXVQbHl6YzJxMFV6R1FvYm5Zd0x1VQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
+
+出典: [47NEWS](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlc2FtVXVPR3hBYjZLbnFoMkdTOG40aUlVa3Z0cEdNQTlzeVFfdkVMSmhpRlotNXVQbHl6YzJxMFV6R1FvYm5Zd0x1VQ?oc=5)
 
 ---
 
@@ -508,36 +538,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
 
 出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Vc0dMUV9WSHZYSWs1a1hzS2hjU3U3X0h6ckt1eXk0WHdIVkVFWnZHWG0yZURPUzgyYldDc2tLY0UtbDNDdnpjXzhmd01hSGE3WTJCTmozMG9INktPSHlB?oc=5)
-
----
-
-### [白血病患者は単に「一日一日を生きている」だけなのでしょうか？](https://news.google.com/rss/articles/CBMifkFVX3lxTFBoVVdiWGk1b3g3eHdrSWdBRDJiMGpyRWdtRkZ0UVozcEZ0MVdBWlhJUGhYc2VhNWdaS0F3am1wbzk2YXo2T21RTzZkd0JPNGxoQ3o4YWkxVVdQc3pqaHJ4UTN0UlhRZWxRSktBbXJzUjZmeHZIM3Bzdkg4TFlCZw?oc=5)
-
-2026-12-20 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTFBoVVdiWGk1b3g3eHdrSWdBRDJiMGpyRWdtRkZ0UVozcEZ0MVdBWlhJUGhYc2VhNWdaS0F3am1wbzk2YXo2T21RTzZkd0JPNGxoQ3o4YWkxVVdQc3pqaHJ4UTN0UlhRZWxRSktBbXJzUjZmeHZIM3Bzdkg4TFlCZw?oc=5)
-
----
-
-### [初診から2年後に乳がん発覚…子宮頸がんも経験した45歳“シンママ社長”の壮絶闘病と新たな夢（週刊女性PRIME）](https://news.google.com/rss/articles/CBMif0FVX3lxTE93T2ZsandlOGdMUjdqSDVINkQ2N2E2MjJKRTNMdzByUkZGWmZRT0JRYTdhNF81UmlpVjZsVkp0RDd3a0p5Q0JiSkJjMjc5Rnh6Mndqbm8tRl8zTnhTTWZfUzhVdjg0d3ZqdFZ4N1RubjEzVG5MY1FDVHlEV0dDblU?oc=5)
-
-2026-12-20 <span class="news-indication-tag">子宮頸がん</span> <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE93T2ZsandlOGdMUjdqSDVINkQ2N2E2MjJKRTNMdzByUkZGWmZRT0JRYTdhNF81UmlpVjZsVkp0RDd3a0p5Q0JiSkJjMjc5Rnh6Mndqbm8tRl8zTnhTTWZfUzhVdjg0d3ZqdFZ4N1RubjEzVG5MY1FDVHlEV0dDblU?oc=5) · [週刊女性PRIME](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsZXBfODlDbHdJQnF1VGtpaTlMSDBxakRHZ2RXMmRjbTdnN1lOTmpNQXY3MlhPbnJERms0QVpxTjMzQjlTQTBmN3BMdkxIMFFZbVVqcg?oc=5)
-
----
-
-### [子宮頸がんと乳がんを経験した45歳シンママ社長 次の夢 (2026年12月20日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9obnd5SnMxQkdGYk9vV2NKMDlWbDd6U0FpamI4WndYZ2dPZlRsc0QzbVlGWjdEUk5RVmEtVVV6MVNaSDNUcTRyZEJFMGMzNDNRUHpjdXM2UTJ3ejkyanc?oc=5)
-
-2026-12-20 <span class="news-indication-tag">子宮頸がん</span> <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9obnd5SnMxQkdGYk9vV2NKMDlWbDd6U0FpamI4WndYZ2dPZlRsc0QzbVlGWjdEUk5RVmEtVVV6MVNaSDNUcTRyZEJFMGMzNDNRUHpjdXM2UTJ3ejkyanc?oc=5)
 
 ---
 

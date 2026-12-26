@@ -37,6 +37,36 @@ last_modified_at: 2026-12-26
 
 ## 関連ニュース（50 件）
 
+### [がんによくある誤解と迷信：インフォデミック／上 重要情報、得にくく＝勝俣範之](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSSFBjOGZJd3ZkR1FYenRaekp4RFZWcXYwWGNxTEJwX1RSQ1pCSTdfS0tNeE5LVzRYcXpZdkJqVGx1OUFsRXFidXlQc1JlT1BsM29vdmp5RTVnZjZGNjVReXh6WkM2MXow?oc=5)
+
+2026-12-26 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「三叉神経腫瘍 (trigeminal nerve neoplasm)」（L4）</span>
+
+出典: [毎日新聞](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSSFBjOGZJd3ZkR1FYenRaekp4RFZWcXYwWGNxTEJwX1RSQ1pCSTdfS0tNeE5LVzRYcXpZdkJqVGx1OUFsRXFidXlQc1JlT1BsM29vdmp5RTVnZjZGNjVReXh6WkM2MXow?oc=5)
+
+---
+
+### [漫画家の日野日出志さん死去　独特のタッチのホラー、80歳(共同通信)](https://news.yahoo.co.jp/articles/c842b96d333584e0151b95425d6ca3502b513803?source=rss)
+
+2026-12-26 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「三叉神経腫瘍 (trigeminal nerve neoplasm)」（L4）</span>
+
+出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/c842b96d333584e0151b95425d6ca3502b513803?source=rss)
+
+---
+
+### [漫画家の日野日出志さん死去(共同通信)](https://news.yahoo.co.jp/articles/03e5d3ae2604e51c4c19c3d872621e0c11753615?source=rss)
+
+2026-12-26 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「三叉神経腫瘍 (trigeminal nerve neoplasm)」（L4）</span>
+
+出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/03e5d3ae2604e51c4c19c3d872621e0c11753615?source=rss)
+
+---
+
 ### [名古屋大学、がんワクチン用ｍRNAで新技術(ニュースイッチ)](https://news.yahoo.co.jp/articles/e8dd0e9e58f0095b01e884d5b6c5d70ba6e21492?source=rss)
 
 2026-12-26 <span class="news-indication-tag">がん</span>
@@ -504,36 +534,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">対応：「がん」→ 予測適応症「三叉神経腫瘍 (trigeminal nerve neoplasm)」（L4）</span>
 
 出典: [Digital PR Platform](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE41VjhjbUtmNVJ2amxjODYxMnBhdFJTYjFHVV9yV2RWY1VQOWxvYTB4V0I4SUE4bDE5UzZMN0l0MTVCXzg?oc=5)
-
----
-
-### [15歳の少女が癌で亡くなったが、両親は1年間も気づかないうちに、こうした「奇妙な」症状を示していた。](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTk9xMDZLNFh1ZXRRazVYWE9kLUNEc1gxMmp2LW9DUjFnMjZZdHpCbkItRVQ2S1BWalJ5b0tvdkM2MUZlcVBGOXVWWEVMN2J6ZFhJSmZyME5PMmdYdGNiRC1KUmw5UDJ5N3EyZnBhV1FsUmYwVU9jdDZFaGgxMDFzUXMwRkMxRGxQZE9pVldsOXA3RHJEaXZfTVVaUUlIS3lZMVd5cmlXaHRneTNaTUE?oc=5)
-
-2026-12-22 <span class="news-indication-tag">癌</span>
-
-<span class="news-basis">対応：「癌」→ 予測適応症「三叉神経腫瘍 (trigeminal nerve neoplasm)」（L4）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTk9xMDZLNFh1ZXRRazVYWE9kLUNEc1gxMmp2LW9DUjFnMjZZdHpCbkItRVQ2S1BWalJ5b0tvdkM2MUZlcVBGOXVWWEVMN2J6ZFhJSmZyME5PMmdYdGNiRC1KUmw5UDJ5N3EyZnBhV1FsUmYwVU9jdDZFaGgxMDFzUXMwRkMxRGxQZE9pVldsOXA3RHJEaXZfTVVaUUlIS3lZMVd5cmlXaHRneTNaTUE?oc=5)
-
----
-
-### [「もっと食べて」が重荷に―多発性骨髄腫患者さんが抱く“食べられない罪悪感”とは？(メディカルドック)](https://news.yahoo.co.jp/articles/28e116a1117e3983f49ece0aa7532fc4ba947d72?source=rss)
-
-2026-12-22 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「三叉神経腫瘍 (trigeminal nerve neoplasm)」（L4）</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/28e116a1117e3983f49ece0aa7532fc4ba947d72?source=rss)
-
----
-
-### [厚労省・GeMJ、がん・難病の全ゲノム解析データの「プレ検索」を開始 本格解析は2027年4月の見込み](https://news.google.com/rss/articles/CBMiY0FVX3lxTE50c3Q0R0o3eHNYSkJsX3JwSFY1bXkxWDRBVlMtZ0t5YjNCUU5SQTBtSFpqb1hzRm9yVjhBNE5CZXYxbHhCNXJjaEtPVmlJR09qRjg0b09Vc2loUXBWV0NyOHVXMA?oc=5)
-
-2026-12-22 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「三叉神経腫瘍 (trigeminal nerve neoplasm)」（L4）</span>
-
-出典: [innovaTopia](https://news.google.com/rss/articles/CBMiY0FVX3lxTE50c3Q0R0o3eHNYSkJsX3JwSFY1bXkxWDRBVlMtZ0t5YjNCUU5SQTBtSFpqb1hzRm9yVjhBNE5CZXYxbHhCNXJjaEtPVmlJR09qRjg0b09Vc2loUXBWV0NyOHVXMA?oc=5)
 
 ---
 

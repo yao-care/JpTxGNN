@@ -120,6 +120,16 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [24歳で白血病と診断されたこの青年は、12年経った現在、健康を取り戻している。](https://news.google.com/rss/articles/CBMijgFBVV95cUxOUTVWbl9VaDZKS1N3QkZQNXRTQW1HU3hsZTVtR2pEYnJQSkphUUZZTE5JSnNGQmJoc1V0bmRPZEk5aFZvTXhWQnMzeVZPVVg0OTlwRVI0RVVpOXpwSnhreVIxTjNjRzJhQVBSQnNOSVJWZkw1eDdsVXEwQVZ3UVROell3MmtIVlVMc3U3MEhB?oc=5)
+
+2026-12-23 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxOUTVWbl9VaDZKS1N3QkZQNXRTQW1HU3hsZTVtR2pEYnJQSkphUUZZTE5JSnNGQmJoc1V0bmRPZEk5aFZvTXhWQnMzeVZPVVg0OTlwRVI0RVVpOXpwSnhreVIxTjNjRzJhQVBSQnNOSVJWZkw1eDdsVXEwQVZ3UVROell3MmtIVlVMc3U3MEhB?oc=5)
+
+---
+
 ### [「急性リンパ性白血病」の初期症状は何に似ている？見逃しやすい“出血のサイン”も解説 (2026年12月22日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5laTlZVjc2THB4RmZzQlNyTk8tajllTXVRNXRRVUJ2Zng5OTkzQ2dINGRYYUVKUUZQSjNCZTBNM3EzNDFTWG5hdzVsUEkwTmpqRXFmLUJINTE1WHFubWc?oc=5)
 
 2026-12-22 <span class="news-indication-tag">白血病</span>
@@ -527,16 +537,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">対応：「白血病」→ 既存の適応症</span>
 
 出典: [Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxNeHlhNDB3cjJ5SEZkNnVjNDlObTdOcVd3WmVCblVvUS1ZeGdXQ1hZSzIyMDdsd3oxajdLQ2ZGdmJWdjVqd1VMSTlrZVgtYW84MkppZW9WaTVvaWh4QTEybGdJX29ZT3BHVlpVUDZfdlY4Ym84N1N6VElDeXFBZ2M3V9IBlAFBVV95cUxPdGlVZE1ZajV3QWpfMUZBSURmc3d5UkNCUGlQcXZlUG1qNEZqS05RNnAxN0hmMEpzMkFuSy15MXVVVm1kVnVJd3pJbUI0YzdlOFZuZ3JFV1l4ZmpMY0xQRXh0WXVsdl9QVjlzNk1WVmhiLS0tbXZsa3hqeVFfNng3UzR3dENFVll1alZFTUlwYmI5UFdz?oc=5)
-
----
-
-### [セムブリックスは新規作用機序の慢性骨髄性白血病治療薬／ノバルティス ファーマ｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tdF9nOE4wbUt3bW95YWpWa3J1cFI1TzRZNHVYcnB4b3RxUFRWQTBsdXk2a3I5cGV6R2hSRHQ1Rl94NTFOMk9hSTh2SkxhUjZFTFlmZFNCdmkwSjhjYk9v?oc=5)
-
-2026-12-13 <span class="news-indication-tag">慢性骨髄性白血病</span>
-
-<span class="news-basis">対応：「慢性骨髄性白血病」→ 予測適応症「BCR-ABL1 陽性慢性骨髄性白血病 (chronic myelogenous leukemia, BCR-ABL1 positive)」（L5）</span>
-
-出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tdF9nOE4wbUt3bW95YWpWa3J1cFI1TzRZNHVYcnB4b3RxUFRWQTBsdXk2a3I5cGV6R2hSRHQ1Rl94NTFOMk9hSTh2SkxhUjZFTFlmZFNCdmkwSjhjYk9v?oc=5)
 
 ---
 

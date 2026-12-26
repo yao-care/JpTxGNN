@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "クラビット点眼液１．５％（選） に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/levofloxacin/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # クラビット点眼液１．５％（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="クラビット点眼液１．５％（選） に関するニュースは？">
-<strong>クラビット点眼液１．５％（選）</strong> には現在 <strong>29 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>クラビット点眼液１．５％（選）</strong> には現在 <strong>31 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-25
 <p><a href="{{ '/drugs/levofloxacin/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（29 件）
+## 関連ニュース（31 件）
 
 ### [妊娠29週の女性が、インフルエンザA型による合併症（重度の肺炎を含む）のため、危篤状態に陥っている。](https://news.google.com/rss/articles/CBMinAFBVV95cUxQSFFaZXVhY3NvT01LVENiMl9QcEpkX045MWdDanRsVXJlTXE1SEFBbWM1bjNPOGlUcXVMWXhlbGp2bHVDZ3lub2w1MXFvLVlGVjhfZElBOUVpOUZ4RVdKeFBBVEVmZGNSTmg1dVN0dFhYOF9FdlBSSU5IYmpYaU40Z2psUE0zTTU1OXQ2NGlQNndRcW1IV0RNV0dmeG4?oc=5)
 
@@ -50,6 +50,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQSFFaZXVhY3NvT01LVENiMl9QcEpkX045MWdDanRsVXJlTXE1SEFBbWM1bjNPOGlUcXVMWXhlbGp2bHVDZ3lub2w1MXFvLVlGVjhfZElBOUVpOUZ4RVdKeFBBVEVmZGNSTmg1dVN0dFhYOF9FdlBSSU5IYmpYaU40Z2psUE0zTTU1OXQ2NGlQNndRcW1IV0RNV0dmeG4?oc=5)
+
+---
+
+### [レボフロキサシン点眼液1.5%「TOA」の基本情報（薬効分類・副作用・添付文書など）｜日経メディカル処方薬事典](https://news.google.com/rss/articles/CBMie0FVX3lxTFBEbHEwS192NlMyTzZNaFYxb1ZYRWZ2X1U4cGJ2NzV0VWZpZDgyd2NMQ0xncllfWlpIQlhNRzN6QzBDeWdGaGR3dTFHNGlBT0dReHpacEliNWp4aDREWk9VRnAwV1Y3Yi1ZakljaHZkcEVjb25MRmZMZ19zSQ?oc=5)
+
+2026-12-24 <span class="news-drug-tag">レボフロキサシン点眼液０．５％「ニットー」</span>
+
+<span class="news-basis">対応：「レボフロキサシン点眼液」→ ニュースが本剤に言及</span>
+
+出典: [日経メディカル](https://news.google.com/rss/articles/CBMie0FVX3lxTFBEbHEwS192NlMyTzZNaFYxb1ZYRWZ2X1U4cGJ2NzV0VWZpZDgyd2NMQ0xncllfWlpIQlhNRzN6QzBDeWdGaGR3dTFHNGlBT0dReHpacEliNWp4aDREWk9VRnAwV1Y3Yi1ZakljaHZkcEVjb25MRmZMZ19zSQ?oc=5)
 
 ---
 
@@ -80,6 +90,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxNZi1nR0hUOElCRUw5V1cwMXdpc2dyUk5CcTZQY2t0eVEzN1BHT0F1aVJOYXRkMm85VmROZU56MWNybmJ0ZHg0c1VnWjVtSUZTMWxiVUZkcXhxMHhMeUVaLVVVRHdCWFJJSXJPczg4cEZ2bUZsVkMyUlA4UmNTVXNTbExlQkUzYnV6TGoyNDJ6ME50VUtkOGFLdEtYUlBrbjRnQTJ6RHFB?oc=5)
+
+---
+
+### [レボフロキサシン点眼液0.5%「VTRS」の基本情報（薬効分類・副作用・添付文書など）｜日経メディカル処方薬事典](https://news.google.com/rss/articles/CBMie0FVX3lxTE1LN0V5eDVNZTlnTzliRDh6QmFBYlV0bWJod2t3WFE4d0NLWVpES084S1BobTFBTjdVbDFsRDdvMlM0enZXa29BcVV6VTJJYU1GSE5zd1FmLWMySVJ1SW5rcXpFLXNmdnZNam9nY1dxbUJnc013bVFabXhSUQ?oc=5)
+
+2026-12-23 <span class="news-drug-tag">レボフロキサシン点眼液０．５％「ニットー」</span>
+
+<span class="news-basis">対応：「レボフロキサシン点眼液」→ ニュースが本剤に言及</span>
+
+出典: [日経メディカル](https://news.google.com/rss/articles/CBMie0FVX3lxTE1LN0V5eDVNZTlnTzliRDh6QmFBYlV0bWJod2t3WFE4d0NLWVpES084S1BobTFBTjdVbDFsRDdvMlM0enZXa29BcVV6VTJJYU1GSE5zd1FmLWMySVJ1SW5rcXpFLXNmdnZNam9nY1dxbUJnc013bVFabXhSUQ?oc=5)
 
 ---
 

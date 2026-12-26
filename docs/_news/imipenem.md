@@ -79,7 +79,7 @@ last_modified_at: 2026-12-26
 
 <span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
 
-出典: [TVer](https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yd2dYWkw5SmduUFdWY0ZpeTdqMWtVNWYxbUFnRHZNVnlDd0V4S3Ntd19pellDSl9TQXlUTGJBb0xORDJPdG81VXBUZw?oc=5) · [日テレNEWS NNN](https://news.google.com/rss/articles/CBMifEFVX3lxTFBJWXJaWlJVRmliMmQtMEZmVzE0dmZpTm5Yb3hUa1FvbDZrRzlpcXdBNm1zbjJGUXZ3MmhDYkJVQU9UVnVLQ09WZ2NHRGVhRVpJeVZhQk5HRlY4WkZlTUx1cC1fNUVjdmNkb256NnhWUEROWjdFVzQ0YnhUVlM?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5aQzBIVlNoeGxkSmZpR0JmRk03OTc1TVJPWmxpYzc3eTZmNW84Tjljb1dqM1dSZHVlT0hwTmE2ZlNyYmMwdEJRRzVLLWlEb0c5Nm9DZ2VoeFVrVjVsV1NjcXg2cDhlV3VjYkhhX0VWblFNRHlkcURXVHNPTG4?oc=5)
+出典: [TVer](https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yd2dYWkw5SmduUFdWY0ZpeTdqMWtVNWYxbUFnRHZNVnlDd0V4S3Ntd19pellDSl9TQXlUTGJBb0xORDJPdG81VXBUZw?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5PMndBVF9MemExV1AzZ3RQU2hvV0J4Q1dyREhoUm5HdnFpaWpKN2k4TUowRzllazBaV1NkTHBLMFFxRGlueWc3dmhnRFg2czl2X2tCeVBaaXhIMUtjOTdUZURHUXZ2RmlCY1JBY3picEgzbzVDM1JUMGdYdlRhdlE?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5aQzBIVlNoeGxkSmZpR0JmRk03OTc1TVJPWmxpYzc3eTZmNW84Tjljb1dqM1dSZHVlT0hwTmE2ZlNyYmMwdEJRRzVLLWlEb0c5Nm9DZ2VoeFVrVjVsV1NjcXg2cDhlV3VjYkhhX0VWblFNRHlkcURXVHNPTG4?oc=5)
 
 ---
 
@@ -110,6 +110,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
 
 出典: [十勝毎日新聞](https://news.google.com/rss/articles/CBMic0FVX3lxTE5GQUNSQlFQTzBpbUhmMEJ4ek15WDRmNkw5dkdLLWZfajhHZUZyUDMySVJCdTI4SXZGY2Z6elBhQUc2SkNua3IzcDVENDJEVEFmdHpkY1p4M3dsRHcyRDBOTzQtMFA4SnY4R0dBd0VQdXdSRms?oc=5)
+
+---
+
+### [北海道の牛サルモネラ症、近年にない少なさ](https://news.google.com/rss/articles/CBMiTEFVX3lxTE0xVzhNOGZjVkoyTVNRc2dYUmtRZU5najhNTTUzUEVXMnpmOUdmZEVDcHVUb0hkVFN5UE1wQ0RSMlptN2dUUEV0bzVzWnE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">サルモネラ症</span>
+
+<span class="news-basis">対応：「サルモネラ症」→ 予測適応症「salmonellosis」（L5）</span>
+
+出典: [酪農乳業速報](https://news.google.com/rss/articles/CBMiTEFVX3lxTE0xVzhNOGZjVkoyTVNRc2dYUmtRZU5najhNTTUzUEVXMnpmOUdmZEVDcHVUb0hkVFN5UE1wQ0RSMlptN2dUUEV0bzVzWnE?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
 
 出典: [日刊ゲンダイDIGITAL](https://news.google.com/rss/articles/CBMia0FVX3lxTE1YaFlqNHZUTFBNZUFVa29JZ0FwcTFjR1hRY3pIeGRTOEJqUHNNM1I5RThySjEtcER2d2I3SUVNeGhMb3lIUlNaY0dPUjV0UVkxMjVLZ1NtZzhpbG1uaWlNNENQckNJaUswVEln?oc=5)
-
----
-
-### [抗リウマチ薬の副作用…咳、息切れ、発熱といった風邪症状に注意する｜高齢者の正しいクスリとの付き合い方](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zT0RfR0NaS0tDbFlOcUE3enY1aVpWZGlpYVZ2bko5MzRTS3drVHBsbWpOR2pCOEo4WmtZRzVTcEcxcXViSGsxcWpEMmRQZWxPVUh4SjgxdThyRWRuY3c1d2dUS3Rickhi?oc=5)
-
-2026-12-04 <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">リウマチ</span>
-
-<span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
-
-出典: [日刊ゲンダイDIGITAL](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zT0RfR0NaS0tDbFlOcUE3enY1aVpWZGlpYVZ2bko5MzRTS3drVHBsbWpOR2pCOEo4WmtZRzVTcEcxcXViSGsxcWpEMmRQZWxPVUh4SjgxdThyRWRuY3c1d2dUS3Rickhi?oc=5)
 
 ---
 

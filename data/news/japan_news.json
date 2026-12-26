@@ -1,103 +1,175 @@
 {
   "source": "japan_news",
-  "fetched_at": "2026-12-26T13:14:02.103964+00:00",
-  "total_fetched": 155,
-  "unique_count": 155,
-  "health_related_count": 73,
+  "fetched_at": "2026-12-26T21:55:28.702464+00:00",
+  "total_fetched": 161,
+  "unique_count": 161,
+  "health_related_count": 76,
   "news": [
     {
-      "id": "932de1a0b9ec",
-      "title": "51歳の女性が「カモフラージュコンシーラーチーク」4色を顔に塗り比べてみると……「私は01番が自然で好きです」(LIMO)",
-      "published": "2026-12-26T13:06:00+00:00",
-      "summary": "YouTubeでシミをカバーするメイクを研究し、発信する51歳の@spotscoverclubさんが、コンシーラーチーク4色を塗り比べた動画が、注目を集めています。◆【写真】コンシーラーチーク4色を顔",
+      "id": "ddbc2225809d",
+      "title": "連休中に「筋トレする人」と「ただ休む人」に生じる人生の意外な大差(ダイヤモンド・オンライン)",
+      "published": "2026-12-26T21:21:19+00:00",
+      "summary": "筋トレは、健康維持や体型管理のためだけにするものではない。身体を鍛える習慣は、仕事や日常生活にも影響を及ぼす。医師で老年医学の専門家であるガブリエル・ライオン博士の著書『筋肉が全て━━健康・不老・メン",
       "sources": [
         {
           "name": "Yahoo! Japan Life",
-          "link": "https://news.yahoo.co.jp/articles/e8dd40d8e421e95f10f88cc9a6ce095a58a626d2?source=rss"
+          "link": "https://news.yahoo.co.jp/articles/adea3044aa8e577e30d01addb9004dfd21d12aa1?source=rss"
         }
       ]
     },
     {
-      "id": "cb1628f6f550",
-      "title": "お年玉は貯金より投資が正解？2027年1月から始まる「こどもNISA」で月1万円を18年間積み立てたらいくらになる？(＠ＤＩＭＥ)",
-      "published": "2026-12-26T12:40:09+00:00",
-      "summary": "お正月に、お年玉をもらった子どもとのやり取りで「使わない分は貯金しておこうか」と話す家庭は少なくないようだ。【一覧】こどもNISAのポイントと注意点をわかりやすく表にまとめました！学研教育総合研究所の",
+      "id": "45ef2e933416",
+      "title": "【漫画】口が開き、体がよじれたままの亡き父の姿…　娘が「あのとき聞けばよかった」と今も悔やむこと【作者取材】(オトナンサー)",
+      "published": "2026-12-26T21:15:00+00:00",
+      "summary": "イラストレーターのちち子さんの漫画がインスタグラムで1万以上の「いいね」を集めて話題となっています。病院に到着し、亡くなった父と対面した作者。【漫画】本編を読む 口が開き、体がよじれたままの状態で横た",
       "sources": [
         {
           "name": "Yahoo! Japan Life",
-          "link": "https://news.yahoo.co.jp/articles/c1b0c192894bf1b825a8f91d3670d8f828427e1a?source=rss"
+          "link": "https://news.yahoo.co.jp/articles/a5a16ddfa008bb42101ed1aaf406ab802b544c4f?source=rss"
         }
       ]
     },
     {
-      "id": "b452a0a125c7",
-      "title": "「フツーじゃない」体調不良の夫が病院へ行ったらバセドウ病と診断された。そのとき、妻は…【著者インタビュー】(ダ・ヴィンチWeb)",
-      "published": "2026-12-26T12:30:00+00:00",
-      "summary": "※『夫がバセドウ病にかかったら』のエピソードをもとにインタビューを行っています。病気の進行や症状は個人差がありますので、詳細は医療機関などにご確認ください。【漫画】本編を読む普段とは違う体調の変化が現",
+      "id": "23527c3a45b6",
+      "title": "不妊治療で乳がんになりやすい？閉経が早まる？医師が疑問に回答（Hanasone） - Yahoo!ニュース",
+      "published": "2026-12-26T21:02:00+00:00",
+      "summary": "不妊治療で乳がんになりやすい？閉経が早まる？医師が疑問に回答（Hanasone）&nbsp;&nbsp;Yahoo!ニュース",
       "sources": [
         {
-          "name": "Yahoo! Japan Life",
-          "link": "https://news.yahoo.co.jp/articles/8b83e076a111146a7bb4821c2699f7983bff66da?source=rss"
+          "name": "Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MZzY0M2VlSjFCbm9SMjZtc2R2MnhNbnJ1ZnlXdE5mM2RsMXBBNWZIQjZ0OG51ZlJSajMwQlpGVFlxNDN2QzFocm1qejVuOFljMWtmTVdsMWRrdnVFbXZpZjJKemhqTFFCZTV6bFVIQkF4T21Cd1FyeTlRNU56UHM?oc=5"
         }
       ]
     },
     {
-      "id": "def90c291577",
-      "title": "動悸が気になる50代は何を食べる？心臓専門医がすすめる「身近な食材」と食べるタイミング(HALMEK up)",
-      "published": "2026-12-26T12:15:01+00:00",
-      "summary": "不整脈や動悸が気になる人は、何を食べたらいい？約1万人の心臓の治療に携わった循環器専門医が注目するのは、ある1つの栄養素。毎日の食事に取り入れやすい身近な食材から、朝と夜の食べ方の工夫まで紹介します。",
+      "id": "e30f79962bd3",
+      "title": "「帯状疱疹ワクチン」で心臓病を予防できるのか…不活化ワクチンの心血管疾患予防効果を検証｜医者も知らない医学の新常識 - 日刊ゲンダイDIGITAL",
+      "published": "2026-12-26T21:00:00+00:00",
+      "summary": "「帯状疱疹ワクチン」で心臓病を予防できるのか…不活化ワクチンの心血管疾患予防効果を検証｜医者も知らない医学の新常識&nbsp;&nbsp;日刊ゲンダイDIGITAL赤いぶつぶつが出る前に､皮膚が焼けるように痛む…｢帯状疱疹｣を発症する中高年が幼少期にかかった病気&nbsp;&nbsp;PRESIDENT Online（プレジデントオンライン）",
       "sources": [
         {
-          "name": "Yahoo! Japan Life",
-          "link": "https://news.yahoo.co.jp/articles/857c3bef99bc92836671e7b6b668188cebefc89f?source=rss"
+          "name": "日刊ゲンダイDIGITAL",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RanNmRnZWNHUzVXpRWkRVUlNJWHdUclMyVzRtaUliekl6NnJwdERtQlh5ZC1nQ0JzUU9FTU14RVVpUEkzdlk0NGZNSDRWMWQtR3pjSG1kSU5aeGdSbTdmTkhxMjFYelUz?oc=5"
         }
       ]
     },
     {
-      "id": "a34e042378f9",
-      "title": "外ではしっかり者、家ではゲーム三昧…娘の発達検査で母が気づいた「見落としていた本音」(ウォーカープラス)",
-      "published": "2026-12-26T12:14:53+00:00",
-      "summary": "早乃あかり(@akari238ffm)さんはブログで『娘のADHD疑惑・検査診断していない理由』を連載中自身の子育て体験をもとに、娘の特性から「ADHDなのでは？」と疑い始めた経緯を描いている。今回は",
+      "id": "7391931ab8fe",
+      "title": "「大切な人を嫌いにならないためにも」若年性認知症の父を見送るまでの23年間…介護を続ける人へ贈る「適切な距離を保つ」という選択(ウォーカープラス)",
+      "published": "2026-12-26T20:30:00+00:00",
+      "summary": "SNSやブログで「若年性認知症の父親と私」を投稿して注目を集めている吉田いらこ(@irakoir)さん。高校生のころに父が発症した際の苦悩や体験をリアルに描いた本作について、制作の背景や当時の心境を聞",
       "sources": [
         {
           "name": "Yahoo! Japan Life",
-          "link": "https://news.yahoo.co.jp/articles/7257205907f9329f24b40e8c9269dcece1886a8c?source=rss"
+          "link": "https://news.yahoo.co.jp/articles/c74130361f0be4d720915817a1e6daee7fc15786?source=rss"
         }
       ]
     },
     {
-      "id": "f7f26f7131ec",
-      "title": "Suica誕生から25年！1枚のペンギンのカードが変えた「移動」と「決済」の日本経済史(＠ＤＩＭＥ)",
-      "published": "2026-12-26T12:11:01+00:00",
-      "summary": "改札でピッ、レジでピッ。交通インフラだけでなく、日本のキャッシュレス決済の礎となったSuicaが誕生から25年を機に、生活のデバイスへと進化する。本特集では経済効果や最新の「teppay」、ウォークス",
+      "id": "ce8700d35ab3",
+      "title": "二つの標的、つかみ・つなぐ治療薬 「二重特異性抗体」を応用、続々承認 - 朝日新聞",
+      "published": "2026-12-26T20:00:00+00:00",
+      "summary": "二つの標的、つかみ・つなぐ治療薬 「二重特異性抗体」を応用、続々承認&nbsp;&nbsp;朝日新聞血友病の治療を一変させる新薬が続々、「1回きり」も視野 血が止まりにくい遺伝性疾患（ナショナル ジオグラフィック日本版）&nbsp;&nbsp;Yahoo!ニュース",
       "sources": [
         {
-          "name": "Yahoo! Japan Life",
-          "link": "https://news.yahoo.co.jp/articles/e0f69c0fceebb07d6f4456ef41715f3ad93ce1d0?source=rss"
+          "name": "朝日新聞",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16cDNyRjN3Wl9QTjhxX2V5RUZiZ0tGMnk4b3JsRjUtU0c4STIzNGlmcWI4X0xfQlRMWEk2SXRpRkFJaDZBanh6eUR4cE1oOFZGQkdfeHFhbklTV0hH?oc=5"
         }
       ]
     },
     {
-      "id": "86dbed67f087",
-      "title": "「ママを助けて」と泣く3歳の息子の手を振りほどき、出ていった夫。39度の高熱を出した私に「うつると困るから実家に帰る」と言い放ち…(OTONA SALONE)",
-      "published": "2026-12-26T12:10:10+00:00",
-      "summary": "モラハラ・夫婦問題カウンセラーの麻野祐香です。経済的に自立していれば、モラハラやDVをするパートナーから簡単に逃げられるのでしょうか。いいえ、そんなことはありません。さまざまな事情から、支配的な配偶者",
+      "id": "ad1b7b680ffd",
+      "title": "がんによくある誤解と迷信：インフォデミック／上 重要情報、得にくく＝勝俣範之 - 毎日新聞",
+      "published": "2026-12-26T17:01:35+00:00",
+      "summary": "がんによくある誤解と迷信：インフォデミック／上 重要情報、得にくく＝勝俣範之&nbsp;&nbsp;毎日新聞",
       "sources": [
         {
-          "name": "Yahoo! Japan Life",
-          "link": "https://news.yahoo.co.jp/articles/f6e65cfdfb2c1647577831f8e1b6f1758d66abcf?source=rss"
+          "name": "毎日新聞",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSSFBjOGZJd3ZkR1FYenRaekp4RFZWcXYwWGNxTEJwX1RSQ1pCSTdfS0tNeE5LVzRYcXpZdkJqVGx1OUFsRXFidXlQc1JlT1BsM29vdmp5RTVnZjZGNjVReXh6WkM2MXow?oc=5"
         }
       ]
     },
     {
-      "id": "ced62bdef423",
-      "title": "エビを食べた後にじんましんが出た子供は、必ずしもアレルギー体質とは限らない。 - Vietnam.vn",
-      "published": "2026-12-26T11:43:39+00:00",
-      "summary": "エビを食べた後にじんましんが出た子供は、必ずしもアレルギー体質とは限らない。&nbsp;&nbsp;Vietnam.vn",
+      "id": "5b3b7c5c0ff3",
+      "title": "「おなかが張って苦しい」“便”が出なくなった40代女性→1週間後、病院を受診すると…発覚した“驚きの原因”に「知りませんでした」 - TRILL",
+      "published": "2026-12-26T15:20:00+00:00",
+      "summary": "「おなかが張って苦しい」“便”が出なくなった40代女性→1週間後、病院を受診すると…発覚した“驚きの原因”に「知りませんでした」&nbsp;&nbsp;TRILL",
+      "sources": [
+        {
+          "name": "TRILL",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1XRDBhQTNkUWl6cjVKRnlHMnlmQm5VclBVVFh0RExnX0VPMXQ2Uno0T3hxM0VKMV84QVRHVTNQQnFEVDNDMGhvX3hyaWMwZU0?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "dd57433039fe",
+      "title": "漫画家の日野日出志さん死去　独特のタッチのホラー、80歳(共同通信)",
+      "published": "2026-12-26T14:20:42+00:00",
+      "summary": "ホラー作品を多数生み出した漫画家の日野日出志（ひの・ひでし、本名星野安司＝ほしの・やすし）さんが21日午前6時8分、がんのため死去した。80歳。旧満州（中国東北部）生まれ。家族葬を行った。喪主は長女星",
+      "sources": [
+        {
+          "name": "Yahoo! Japan Life",
+          "link": "https://news.yahoo.co.jp/articles/c842b96d333584e0151b95425d6ca3502b513803?source=rss"
+        }
+      ]
+    },
+    {
+      "id": "e459ae52495e",
+      "title": "「裏面見た？」セブンの『金のチョコがけバウム』⇒ 書いてあったのは…意外な原材料と製造元に「さすがユーハイム」(西日本新聞me)",
+      "published": "2026-12-26T14:10:00+00:00",
+      "summary": "セブン-イレブンの「金のチョコがけバウムクーヘン」。そのパッケージの裏面に注目した投稿が、Threadsで関心を集めている。原材料や製造元を確認したところ、意外な発見があったという。（me話題班）▶「",
+      "sources": [
+        {
+          "name": "Yahoo! Japan Life",
+          "link": "https://news.yahoo.co.jp/articles/0505aca609a36ba75517ed56a422c186894584a6?source=rss"
+        }
+      ]
+    },
+    {
+      "id": "d3a7239c87cc",
+      "title": "漫画家の日野日出志さん死去(共同通信)",
+      "published": "2026-12-26T13:51:10+00:00",
+      "summary": "ホラー作品を多数生み出した漫画家の日野日出志さんが21日午前6時8分、がんのため死去した。80歳。旧満州（中国東北部）生まれ。",
+      "sources": [
+        {
+          "name": "Yahoo! Japan Life",
+          "link": "https://news.yahoo.co.jp/articles/03e5d3ae2604e51c4c19c3d872621e0c11753615?source=rss"
+        }
+      ]
+    },
+    {
+      "id": "51391186e35b",
+      "title": "新しい技術は、複雑な病状を抱える人々にとって、新たな治療機会を切り開く。 - Vietnam.vn",
+      "published": "2026-12-26T13:45:48+00:00",
+      "summary": "新しい技術は、複雑な病状を抱える人々にとって、新たな治療機会を切り開く。&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFVmxlX05ZRXRzVVN2QUQxcWRoMzBqdmtUdXpVX1Z5WHVCenlILXZXU2JpYXk3ZlR5VDVoVmVTT1h3V2s5V0htazNUdkNnSm1UM3B6NEZkYUFnMXV3Q3c4Tm1FdHQwTlBBdmZ1RlNBZFFzUmR0N3JYb1NIdktCcVU?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZ0NpVGNoemxqS2FxUkFuNnk1aWZCR0dlMEJiRHRkekNjcE9vdGdWQlc5b3VFQTVuSEt0OGk3eGZ3MXlXdktRMzROb3UxZzhXOUdwanlzUmZGUW9FaU1NUmE3YzRobWV0OWlralYxazB2Q0trSjBMaHh3VUpEMGE3T2ZOUE1BRnV0VUhvZzEwaWZjdw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "f6b5d67df1c9",
+      "title": "【イオン】めくった後も手帳に貼れる！スヌーピーの2398円「ミニミニ日めくり」ほか毎日使える可愛いカレンダーが充実(LIMO)",
+      "published": "2026-12-26T13:45:00+00:00",
+      "summary": "いよいよ新年の準備が本格化するこの季節。イオンでは、2027年を楽しく彩ってくれるスヌーピーデザインのカレンダーがずらりとラインナップしています。◆【写真6枚】来年の相棒はイオンで発見！スヌーピーの箱",
+      "sources": [
+        {
+          "name": "Yahoo! Japan Life",
+          "link": "https://news.yahoo.co.jp/articles/d67508e69b0c9372d9dd21a16ccbfb5a16d6b5e5?source=rss"
+        }
+      ]
+    },
+    {
+      "id": "feddf13d5ff0",
+      "title": "高齢患者2名が、開胸手術を伴わない僧帽弁修復術を受けた。 - Vietnam.vn",
+      "published": "2026-12-26T13:44:55+00:00",
+      "summary": "高齢患者2名が、開胸手術を伴わない僧帽弁修復術を受けた。&nbsp;&nbsp;Vietnam.vn非開胸手術による心臓弁修復術：重篤な患者に新たな希望をもたらす。&nbsp;&nbsp;Vietnam.vn僧帽弁クリップを用いた僧帽弁修復術は、高齢者が大手術を回避するのに役立つ。&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdGJiSEUwZEJEOGlFR20xdkh4TzQ5Snc1UFhGY25GbE14UjdjaGNsaDVrYjR2TFQwcUVKbTlEUDc4bmdpYUZ6S2ZOdXlBSzRvRWRLYzVHSXY4RHkyU2d2M25wNkp6M3NRZnFnSjdJdnI0ZWpvbTNFb3dUODIyV3lia0tjZk9pZlc0aWJNYXVmRG1pNkZ4bERPLU0yb2M?oc=5"
         }
       ]
     },
@@ -114,14 +186,26 @@
       ]
     },
     {
-      "id": "797b83e5e692",
+      "id": "bb157a1f37f9",
+      "title": "インフォグラフィック：小児におけるRSウイルス感染症予防のための推奨事項 - Vietnam.vn",
+      "published": "2026-12-26T07:02:48+00:00",
+      "summary": "インフォグラフィック：小児におけるRSウイルス感染症予防のための推奨事項&nbsp;&nbsp;Vietnam.vn２０２１年以降の１２月時期に最多 乳幼児中心の「ＲＳウイルス感染症」東予中心に感染広がる【愛媛】（テレビ愛媛）&nbsp;&nbsp;Yahoo!ニュース２０２１年以降の１２月時期に最多 乳幼児中心の「ＲＳウイルス感染症」東予中心に感染広がる【愛媛】&nbsp;&nbsp;FNNプライムオンライン",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZ3RlM0ZlZHh4VXFrQ1hXbC02NTlPdUZWakJpZ1VfS0lDQzB2cmtlQ0c5ZXRJbnJpbFJKS1hFUV9WbEdUcXN1dzJzel9xeDNNc3JWUkNfT2Z4azNsc0hsUzNFYUhFVVRib0hyVnZQUlRlYllOd1ktTGFsZHBLYnN0eHJ1NWQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "90f62a9eb2a6",
       "title": "「冬の朝」は血管の大敵》「朝食にトマトジュース」「朝の水・朝風呂のリスク」冬の「早朝高血圧（モーニングサージ）」を避ける血管防衛術（女性セブンプラス - Yahoo!ニュース",
       "published": "2026-12-26T07:00:00+00:00",
       "summary": "「冬の朝」は血管の大敵》「朝食にトマトジュース」「朝の水・朝風呂のリスク」冬の「早朝高血圧（モーニングサージ）」を避ける血管防衛術（女性セブンプラス&nbsp;&nbsp;Yahoo!ニュースGoogle ニュースで見出しと意見をもっと見る",
       "sources": [
         {
           "name": "Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQm1nOHN4MnZ1Q0stdEFQZ1NtT3RUZkZRYkNGUFRKX1FFNnhaS3R2bjFicnRjd3lMTnFXY3htRFIycF9HYS0wRGJ5UFdrRXQ0ZVZLQkRGVDFydFlUc0lNX0tDUGpxaG5RSzlUYU9OOUpvWWctcFlGd0ZmZVlDWm82MnBnd0w4cGdL?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRjhXM09BQVZPVHgtWjVBTjJKeDdGYVhJeDkzYW1raUttTF9vamR3OHRXdE1mTER4ekxDWUVBVEk0RzFKdXJPbWZma0pia285R1l0Y3ZEdmhQM1ZTWDVmbG9kdWhybF9RalFWaU90Wm9IR09lLTF1d2JKNHFXal9qWnAzY3N0a3ox?oc=5"
         }
       ]
     },
@@ -174,6 +258,18 @@
       ]
     },
     {
+      "id": "62d310a1f8b2",
+      "title": "研究によると、これら3つの習慣を組み合わせることで、2型糖尿病のリスクを31%削減できることが示されている。 - Vietnam.vn",
+      "published": "2026-12-26T03:37:48+00:00",
+      "summary": "研究によると、これら3つの習慣を組み合わせることで、2型糖尿病のリスクを31%削減できることが示されている。&nbsp;&nbsp;Vietnam.vnGoogle ニュースで見出しと意見をもっと見る",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcFZodTU3Qm1raE9RSndpcWJmS1ZZRnFIZV9Gb1NzWlZQWkstNHFGMWVEZ2x6Zzl4bk5hTlRuTFI5YXhtQUpMZ2ktYzFmWFV2T0hjNWRjX1dqY05RQ1Z1Ym1XUEwxN3lNakpGNzl1YW5ZRmFmc21sUVlIZGxxb2hXRnpfdmpCSWswUUJMWUFqVTFEZktLc2R1bmtfTlZhY00?oc=5"
+        }
+      ]
+    },
+    {
       "id": "6b8534c37bf5",
       "title": "なぜ小さな感染症が、体内の様々な臓器の機能不全を引き起こす可能性があるのでしょうか？ - Vietnam.vn",
       "published": "2026-12-26T02:56:12+00:00",
@@ -182,6 +278,18 @@
         {
           "name": "Vietnam.vn",
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS2x0QW5tQUEyNUR2ZzRuUkVkRm9GbVdXaGg5TVktd1BNLTB2Y1JDRHlSSmFsYXBtLTV0djc1MWM5YW51UV9PZW9kdmFkOFNuSXJnMjRZT3JOSGVheTNiRGZOaVRheXY5aVlTcG03REV1TlNXU19LMW9UZ203X1BvWUVDOHdUaFloQkFDYzJzWkk5VUpQZHJSR3l5c19ISE1xQUU5S3ZpWGdhdw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "01cda8d56b7d",
+      "title": "カルディで『ワンカップ』を発見！　飲み終わった後の「空き瓶活用法」3選 - ｄメニューニュース",
+      "published": "2026-12-26T02:03:00+00:00",
+      "summary": "カルディで『ワンカップ』を発見！ 飲み終わった後の「空き瓶活用法」3選&nbsp;&nbsp;ｄメニューニュース",
+      "sources": [
+        {
+          "name": "ｄメニューニュース",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpTURHbjhETmIwQ0FTd1R3NkpoampJRzZtUjlQWWdITnU5Rm43ZU5fVEF6S0lDczQxTDB2SFAtVFZIWWJGYkJvbGt4WlZaVE0wLUgwT0RoZ1EybmZqTVR3S3ZJUEFYTWpaaWJTd3VlVE9wVVVkU2fSAXtBVV95cUxQN0hVMnNEVm1XS3BqT1VLbWxudVZ6dU92NWl6YVl1elBfaTV5SG5yXzk1Y01zMmJjNVk3RzNnTHBFcVBleDRrQWVnbWx1eFRFZFFjZ1V6Rl9BejlOdWFiZEJFYkdDeXVqUXBubFFtVnI0VGFXWlktdjN3WWs?oc=5"
         }
       ]
     },
@@ -282,18 +390,6 @@
       ]
     },
     {
-      "id": "ee68dd4214ea",
-      "title": "50代後半で出産した女性の手術が成功した。 - Vietnam.vn",
-      "published": "2026-12-25T12:20:12+00:00",
-      "summary": "50代後半で出産した女性の手術が成功した。&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcWloZllBRUVqSnZJam5tWFdTdWpIYURjWk5nLUl0WG82bml5MjJ5M1lUQUdqc3VUekotQjc3Q2cyRFZRSUQxYzh0eGlfRDZIT01iZEtWNW5yQTRGRlNhRXIxMTNSSHhYRXlicE82MzNtX3ZpbVhBZFN3dzFuQlZZblZLVVlmdw?oc=5"
-        }
-      ]
-    },
-    {
       "id": "6ce361ca4cee",
       "title": "17歳の患者の症例に基づき、医師たちは大腸がんの心配は中年になるまで待つべきではないと警告している。 - Vietnam.vn",
       "published": "2026-12-25T12:20:04+00:00",
@@ -306,18 +402,6 @@
       ]
     },
     {
-      "id": "9353b0a8d200",
-      "title": "50代からは認知症リスクに要注意！「脳のゴミ」をきれいに掃除するための睡眠新常識とは - スポーツ報知",
-      "published": "2026-12-25T12:00:00+00:00",
-      "summary": "50代からは認知症リスクに要注意！「脳のゴミ」をきれいに掃除するための睡眠新常識とは&nbsp;&nbsp;スポーツ報知",
-      "sources": [
-        {
-          "name": "スポーツ報知",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51dVVtZlZmSVVPY3dOdDYzZ2ZTWHBTeUVUMXBDMklnRTZuOW9jQnR3T053NEV1OGNETlB6NGVmdWpGYlZYcXVLYXlwRlVMc182VjBXQ3VBTHRrZw?oc=5"
-        }
-      ]
-    },
-    {
       "id": "0dbd905a0e2d",
       "title": "水は何度で飲むのが正解？　お湯を飲む健康法が流行も、科学的な根拠は…(CNN.co.jp)",
       "published": "2026-12-25T09:12:00+00:00",
@@ -326,30 +410,6 @@
         {
           "name": "Yahoo! Japan Science",
           "link": "https://news.yahoo.co.jp/articles/da61216a869c68e5a2c70334e8ac6a3ba3ba3ad1?source=rss"
-        }
-      ]
-    },
-    {
-      "id": "144a233f85cd",
-      "title": "子どもの白血病、毒性の強い抗がん剤に「免疫療法」が安全に取って代わる - ナゾロジー",
-      "published": "2026-12-25T09:00:00+00:00",
-      "summary": "子どもの白血病、毒性の強い抗がん剤に「免疫療法」が安全に取って代わる&nbsp;&nbsp;ナゾロジー",
-      "sources": [
-        {
-          "name": "ナゾロジー",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XR3R5QTNiVjI2LTFPaC1sTG9hNE9SQTVlNkpZU2prTlVGVGNpUFFfZnpSUU9hSUdNN0xxcDBPaGF1QW5qZmRucGNwN2l3VDRDZ3JhY005MlZTY2M?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "8744f6eaaa19",
-      "title": "２０２１年以降の１２月時期に最多 乳幼児中心の「ＲＳウイルス感染症」東予中心に感染広がる【愛媛】 - FNNプライムオンライン",
-      "published": "2026-12-25T08:16:00+00:00",
-      "summary": "２０２１年以降の１２月時期に最多 乳幼児中心の「ＲＳウイルス感染症」東予中心に感染広がる【愛媛】&nbsp;&nbsp;FNNプライムオンライン２０２１年以降の１２月時期に最多 乳幼児中心の「ＲＳウイルス感染症」東予中心に感染広がる【愛媛】（テレビ愛媛）&nbsp;&nbsp;Yahoo!ニュース",
-      "sources": [
-        {
-          "name": "FNNプライムオンライン",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBCWWhYZHlzYVdlNkhvVlJaamk3U0hjcFVGS0lSc0ljaTFlcV9vRll0d0RjWXZmVXMyZ0FCVExaNm52SkFUSHMzYVE0OG1ZQQ?oc=5"
         }
       ]
     },
@@ -402,18 +462,6 @@
       ]
     },
     {
-      "id": "bc994b453aed",
-      "title": "「睡眠薬は怖い」は昔の話？ 不眠と薬の付き合い方、疑問に医師が回答（メディカルドック） - Yahoo!ニュース",
-      "published": "2026-12-25T03:01:04+00:00",
-      "summary": "「睡眠薬は怖い」は昔の話？ 不眠と薬の付き合い方、疑問に医師が回答（メディカルドック）&nbsp;&nbsp;Yahoo!ニュース夜眠れないときはどうする？ 寝つきが悪くなる原因と対策を専門家が解説（写真・画像 1/1）&nbsp;&nbsp;産経ニュース",
-      "sources": [
-        {
-          "name": "Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FUGczeUlDTUZ2Zy02YTlYT0VQeWJOS2JsVjR2bFhXTmtMRm5RS1ZFd3NyYW5qSHFyOUNGNEYydTdCSHN0dXdFazhsOUxwUHJTSkQ5VXhhUUJlWXVvWnVENk1QSTVBQnJvTXdqTnJRWmQyaU5SNDV0Y0YtMVk1a1U?oc=5"
-        }
-      ]
-    },
-    {
       "id": "d6aba28dad64",
       "title": "「睡眠薬は怖い」は昔の話？ 不眠と薬の付き合い方、疑問に医師が回答(メディカルドック)",
       "published": "2026-12-25T03:01:04+00:00",
@@ -462,30 +510,6 @@
       ]
     },
     {
-      "id": "e73f1836f6db",
-      "title": "【闘病】キャシー中島、顔を24針縫う大手術… “小さなシミ”から二度目の「皮膚がん」発覚【Gallery】 - メディカルドック",
-      "published": "2026-12-25T01:18:24+00:00",
-      "summary": "【闘病】キャシー中島、顔を24針縫う大手術… “小さなシミ”から二度目の「皮膚がん」発覚【Gallery】&nbsp;&nbsp;メディカルドック",
-      "sources": [
-        {
-          "name": "メディカルドック",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAtSkhTSGFWNEJuUVVuTW5wSERyRDAwU0UtVFdlY0F3Z3VPZlo5LU1FLUtkMmRteXBtM2FDLUR3d2tZQjl1VmVFNEphYVVtbmFKR2hWYVlIWC1RX081b0J4enh3U1Z2RjVRdGhId3FR?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "1330a2f673a2",
-      "title": "「強化版」地中海食に運動とサポートを足すと糖尿病リスクが31%も減る - ｄメニューニュース",
-      "published": "2026-12-24T22:15:22+00:00",
-      "summary": "「強化版」地中海食に運動とサポートを足すと糖尿病リスクが31%も減る&nbsp;&nbsp;ｄメニューニュースGoogle ニュースで見出しと意見をもっと見る",
-      "sources": [
-        {
-          "name": "ｄメニューニュース",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMFhYYnotcTR6aDZzb1dSc0NieDlnMy1qdEpGcFlnRE5SNzE0TEd4emlXX012TVhhaVZRS1loeVhUY2dpNUxKbzNhX1UtWUZNNmVvQ2czRllGTTRlVUJQUHdiSTNvaFJhdjJVMW10c00zU09zZERZLXZUYnFKdFdpNnl0bUNCQnhSNGdaV2k1NGV5TUNKbjhObnZWaDRDX1hmckY5N3pSdUJpMVRGRFYtdS11Qm5wOW9uS2ExWHFLMWxsd0NPVEJNMmZMdnpLWk3SAX9BVV95cUxPTmo4ZFFLU2FfREdUVU9FQ0p0b1ZGNzN0aWFlTzFVdkFSMVZISVdxMGFIMkh2bU8yN09iZXhHV2trZ2RhME1aR211WjZfMDFMZnpoQ0xxa0c3ZzVxZVRYSVN6dWxsZGhUUEhOaU5MRHFDVk42YnRQSGpwMGdxM0Nz?oc=5"
-        }
-      ]
-    },
-    {
       "id": "c7e52dd477c2",
       "title": "蜂窩織炎への抗菌薬処方で症状悪化し近医から説教、48.2％の医師「たまにある」 - m3.com",
       "published": "2026-12-24T21:43:35+00:00",
@@ -498,30 +522,6 @@
       ]
     },
     {
-      "id": "cd15cf989281",
-      "title": "遺伝性乳がんで診断申請 - 着床前の受精卵、学会審査【医療と健康ニュース】 - 奈良新聞",
-      "published": "2026-12-24T21:00:00+00:00",
-      "summary": "遺伝性乳がんで診断申請 - 着床前の受精卵、学会審査【医療と健康ニュース】&nbsp;&nbsp;奈良新聞県民公開講座「若い人に知ってほしいがんの話―未来・妊よう性を守る選択―」&nbsp;&nbsp;千葉市予後と生殖医療の葛藤をどう乗り越えるか～乳癌患者の妊娠・出産と生殖医療に関する診療GLの改訂の背景と実践&nbsp;&nbsp;CareNet.com",
-      "sources": [
-        {
-          "name": "奈良新聞",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43NzV3cDZWNE81R0dKdDMtSjRKV1d3aXhCNXc4czQ4bUJfbElnXzZSMURkalhYNEpWUlpkN2o1Snh0ajVIT2ZRNnFMTWdZeVlOQnA4bHJ2ZGVmZElLTnNB?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "19402e041c10",
-      "title": "感染症に負けないカラダとココロ＝食事編　塩分取り過ぎ注意、調味料うまく使って｜四国新聞WEB朝刊 - 四国新聞",
-      "published": "2026-12-24T19:02:22+00:00",
-      "summary": "感染症に負けないカラダとココロ＝食事編 塩分取り過ぎ注意、調味料うまく使って｜四国新聞WEB朝刊&nbsp;&nbsp;四国新聞「腎臓病」でも野菜や果物に多いカリウムは一律に制限せず、日本腎臓学会が基準を改訂 注意が必要な人を医師が解説&nbsp;&nbsp;ライブドアニュース忘年会にお正月、年末年始は塩分の取りすぎに注意！ 泌尿器科専門医が教える腎臓にやさしい食べ方&nbsp;&nbsp;Yahoo!ニュース腎機能が強くなり、健康への不安が解消する！『名医が太鼓判！腎臓が強くなる食習慣』（12/21発売）&nbsp;&nbsp;福島民報デジタル",
-      "sources": [
-        {
-          "name": "四国新聞",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE45bFpCT0NOcld4UGNOZkZxNGN4T3pwODRaWkFPak5oTXljc19oMmY2VWIySlFFR01GNV9XTUsxcC05VmZzZm1lWDlxaUNJQWhmSUdZRVF3djJQcjkyUEtESVctWnJRT0lHdV85bmx6bFFWUEttb0NZ0gF8QVVfeXFMTW0xbnJVeHQ5YndSTEZFWjIzaHBKWWVPVU5ZV0ZRdUp1YWtJRHIyeENNd0tNeUI4dm9qd0JKQUh4eDZpQWFRbFVOMGF6VE5vMGxURE16X3FlVmJvdHQ0dkkxa0JXTHJfalVfRUNHTnAxRGZXc19jZnE4RG5TVA?oc=5"
-        }
-      ]
-    },
-    {
       "id": "69afd87eb80f",
       "title": "がん、脳梗塞…山ほど病気をした93歳僧侶が語る「得たもの」 - 日経Gooday",
       "published": "2026-12-24T15:00:00+00:00",
@@ -530,6 +530,18 @@
         {
           "name": "日経Gooday",
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4SDVjbXhsa215YW85RF91QjFLd2k5ZUdJSFVnT2lmOE41VGhNWkphQVRSZzNVNVBHNzJTVUtXazVCeFh4bllsTDBSTnBaeUxiMUpxUDVUYUl3M1R5Y05SUjVsRHRMa1hlelBqS2V5V0djcDk2dXc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "9bbd689d973a",
+      "title": "「腎臓病」でも野菜や果物に多いカリウムは一律に制限せず、日本腎臓学会が基準を改訂 注意が必要な人を医師が解説 - ライブドアニュース",
+      "published": "2026-12-24T14:37:27+00:00",
+      "summary": "「腎臓病」でも野菜や果物に多いカリウムは一律に制限せず、日本腎臓学会が基準を改訂 注意が必要な人を医師が解説&nbsp;&nbsp;ライブドアニュースGoogle ニュースで見出しと意見をもっと見る",
+      "sources": [
+        {
+          "name": "ライブドアニュース",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLS2JibnVKa3UzU05IVTdudzA5c191c0VBSmNPdVVwNUowUWUtdUhhdEZmdFpPakRVckJIc3hnakFrakdhMWFSV1BfbGM1bUN5cUJKVzZ4ZVZPT1c2TUE?oc=5"
         }
       ]
     },
@@ -630,6 +642,18 @@
       ]
     },
     {
+      "id": "0f792eee00ae",
+      "title": "微生物学：組織工学で作製した正常な免疫能を持つヒト腸組織における宿主–微生物相互作用 - Nature Asia",
+      "published": "2026-12-24T01:16:23+00:00",
+      "summary": "微生物学：組織工学で作製した正常な免疫能を持つヒト腸組織における宿主–微生物相互作用&nbsp;&nbsp;Nature Asia",
+      "sources": [
+        {
+          "name": "Nature Asia",
+          "link": "https://news.google.com/rss/articles/CBMitgRBVV95cUxOR0pfLWdNeC1fRmVIZjVKZnpFbGl0VkZidzZLOUd1NUpCeEhBclRMQkp5ZDFTRUVidzhEelg0QktaQ3FOc0tjS0VBa0NxZ3lybEZ2NzUwaHRiM3RmU0F3TmpWNWh2eXpOUEtScm9SNzlTSEVnMURXeGZCUXVjcmpNTHY5Z3BqM2ZJNElvdElFU01rUFYzZlU0WTVqYTF1ZFJvclY2UUFVbnVHS0ZaT1RlNk5memN5dkdWQ1NId05uaElfR0JiTGZKaDNYd0R4QVJaLXNPSDl5cVJlSWlHbHVqcXhNYm5MOXUzY1FmeUJYWTUxTTlDSlBLcG1ENW1fZjVhUXNFclljT2h6OGlBMW4xcGZIYmtmSEpEM2JTOW54cVdBQmY2UXlYNG5fNWItQW9iTmJheklnSlp3UUNlejVlWVNVQ09TZ29mV3dfMVkyNUw2dkN2RU9tQWhCU1FlRlAzVWlwamVlVVBHcUlFWlJXZjRFSEZxZExsTVVtRENmaTNjTTVVRnpqY2pvTDNsTnhDUWIwTHBkTTZqUG9YMGUwT3p6SVY4NnJQTnNTNU12MWFaVGZnd3ZHNnZLdFFjZkp0V0d0eVRydXB6RmtZRVlCWE5HZ19RWmpaMXRPYi1XZ2xNRDk4cFp4WU9ZY2U5NXNXR21lczdaMGxhbWZpTjlJZGtkM3Ftc0dhbGJnTHlhLXlzVjZNMTZ6X1hQdjI3Y3ExckJHci0zNTV0ZmRVQ0RuYUQ4SkRaUQ?oc=5"
+        }
+      ]
+    },
+    {
       "id": "5df65e2b9647",
       "title": "日本人女性約260万例解析、低用量ピルで肝がんリスク上昇認めず－東大病院 - QLifePro",
       "published": "2026-12-24T00:30:00+00:00",
@@ -702,6 +726,18 @@
       ]
     },
     {
+      "id": "ba9c584bbcc0",
+      "title": "「喉は痛いのに熱が出ない」場合でも「インフルエンザ」に感染している可能性はあるの？ - メディカルドック",
+      "published": "2026-12-23T09:33:54+00:00",
+      "summary": "「喉は痛いのに熱が出ない」場合でも「インフルエンザ」に感染している可能性はあるの？&nbsp;&nbsp;メディカルドックインフルエンザ 2026–2027と血液検査の値&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer「喉は痛いのに熱が出ない」場合でも「インフルエンザ」に感染している可能性はあるの？ (2026年12月23日掲載)&nbsp;&nbsp;ライブドアニュース",
+      "sources": [
+        {
+          "name": "メディカルドック",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1sMGo5ZlJ4OUJndVdKUkpDS2t2M29pN0RDUzVQaEpCTEY5OUpWZnQxVWpXc3lEZzdWZTJDVURObVJpME8zUGhWSzZYUXA?oc=5"
+        }
+      ]
+    },
+    {
       "id": "eb6708199f3b",
       "title": "5位は肝臓がん､2位は大腸がん…現役医師が解説｢日本人の命を奪うがん｣ワースト5で唯一増え続けている部位 - PRESIDENT Online（プレジデントオンライン）",
       "published": "2026-12-23T08:00:00+00:00",
@@ -762,30 +798,6 @@
       ]
     },
     {
-      "id": "36ef1d544ec2",
-      "title": "画像 | 赤いぶつぶつが出る前に､皮膚が焼けるように痛む…｢帯状疱疹｣を発症する中高年が幼少期にかかった病気 - PRESIDENT Online（プレジデントオンライン）",
-      "published": "2026-12-22T23:27:32+00:00",
-      "summary": "画像 | 赤いぶつぶつが出る前に､皮膚が焼けるように痛む…｢帯状疱疹｣を発症する中高年が幼少期にかかった病気&nbsp;&nbsp;PRESIDENT Online（プレジデントオンライン）Google ニュースで見出しと意見をもっと見る",
-      "sources": [
-        {
-          "name": "PRESIDENT Online（プレジデントオンライン）",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LZFE1WmJrNWZESXFpMmlrdzF3TUdBZHJ1bEJpSE1RRXhsSVNwMmY2d21yZzJ3dXFqM3JIZk9RUjJtV0R6czA2OVVxT2RPMl9helZ3cXl1X0hJYW8?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "b80dc75b03a9",
-      "title": "長寿の鍵を握るのはあの部分！ 健康に歳を取りたいなら、この筋肉を鍛えよ - クーリエ・ジャポン",
-      "published": "2026-12-22T21:20:46+00:00",
-      "summary": "長寿の鍵を握るのはあの部分！ 健康に歳を取りたいなら、この筋肉を鍛えよ&nbsp;&nbsp;クーリエ・ジャポン",
-      "sources": [
-        {
-          "name": "クーリエ・ジャポン",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5aRFlib0N2d1V3X2tIZHFKaFRnTUh4WTdkUnZCV0lTT2hJUXVzVUg5ZHVhNEtrcDlkbkpzNkp0aTcwYnpyU0twamxPNHVhMFk?oc=5"
-        }
-      ]
-    },
-    {
       "id": "8a7f6c024e1e",
       "title": "【もう一度読みたい】「子宮頸がん」の初期症状はほぼ“なし”…？ 放置厳禁な“出血のサイン”とは【産婦人科医に聞く】 - オトナンサー",
       "published": "2026-12-22T19:05:01+00:00",
@@ -834,6 +846,42 @@
       ]
     },
     {
+      "id": "37755d43e3b9",
+      "title": "抗がん剤治療中の15歳のねこ　自分もつらいはずなのに……飼い主が「私はもう咳をしない」と心に誓った理由に涙 - ｄメニューニュース",
+      "published": "2026-12-21T21:10:00+00:00",
+      "summary": "抗がん剤治療中の15歳のねこ 自分もつらいはずなのに……飼い主が「私はもう咳をしない」と心に誓った理由に涙&nbsp;&nbsp;ｄメニューニュース",
+      "sources": [
+        {
+          "name": "ｄメニューニュース",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Rb3dlODJYUU10YnRsQVhOMWhpOTRjZG5ZRWltTkZoZHpzV0ZzcGRKWjhSS191SWY1NGpTc3FVc3RfajFuTW5teUw2Z3V1VkpfblAxU1d5WVJkTzdGS0xEU2ZBbTNDZ3U2MUc1UU9uMElVQmc3WHlJ0gF8QVVfeXFMT2pLWlVsRTZKTFJjUDkzTnNBSE9YLTl1d0hGUlM1dWZtNGo0ZUlHcTE0SUZSMlRKRnQwdklLT1lLUHFSR3p0Qi0temx0R0EySm1JdnY0aXJBQUFMTHctZGxNSHFUeTZnUUROWUx4dEx6aG1WWVNoRHoxWEVlSQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "43d0bc5a8879",
+      "title": "遺伝性がん、出産への選択 着床前診断を考える患者も 情報提供の在り方課題 - 47NEWS",
+      "published": "2026-12-21T15:00:00+00:00",
+      "summary": "遺伝性がん、出産への選択 着床前診断を考える患者も 情報提供の在り方課題&nbsp;&nbsp;47NEWS県民公開講座「若い人に知ってほしいがんの話―未来・妊よう性を守る選択―」&nbsp;&nbsp;千葉市予後と生殖医療の葛藤をどう乗り越えるか～乳癌患者の妊娠・出産と生殖医療に関する診療GLの改訂の背景と実践&nbsp;&nbsp;CareNet.com",
+      "sources": [
+        {
+          "name": "47NEWS",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlc2FtVXVPR3hBYjZLbnFoMkdTOG40aUlVa3Z0cEdNQTlzeVFfdkVMSmhpRlotNXVQbHl6YzJxMFV6R1FvYm5Zd0x1VQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "6ae404d46988",
+      "title": "同じ7時間睡眠でも体内時計が2時間半ずれる…ハーバード大の研究で判明｢何時間寝たか｣より大事な物差し - Yahoo!ファイナンス",
+      "published": "2026-12-21T10:15:42+00:00",
+      "summary": "同じ7時間睡眠でも体内時計が2時間半ずれる…ハーバード大の研究で判明｢何時間寝たか｣より大事な物差し&nbsp;&nbsp;Yahoo!ファイナンス",
+      "sources": [
+        {
+          "name": "Yahoo!ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcngxbENDSmNXa1p6SGpzTV9wdnV0S3ZmYXVjdGhaalp0ODg0R3Ryd2dtY29mQWxRcnlQMnJMNV9pcjRCb2t6bmZLREhmYUZNUHJucElvVjE4QWNqUE91dHJEX2t5aEdpUkVqUmxORE10V2QxOEZvdHFnbXZ6OXV5ZnBrRkp6ajQ?oc=5"
+        }
+      ]
+    },
+    {
       "id": "833b3cd0c0a3",
       "title": "日本で承認されている用量で、どの抗うつ薬が効果的で安全か？ - 河北新報オンライン",
       "published": "2026-12-21T06:03:58+00:00",
@@ -842,18 +890,6 @@
         {
           "name": "河北新報オンライン",
           "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4zUi1XNmtmYllYaHdWTkZORXJGWmY1TkMtdEQ0MWx5VzdSckJaOFF2SmN6OF9fUHBtSVYtaG5ES0VBX2NHckk4SnZ2aE1hZDFRNjJHWA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "36e800f14e30",
-      "title": "二つの腕で「つなぐ」新たな抗体医薬 創薬は「アイデア勝負の時代」 - 朝日新聞",
-      "published": "2026-12-20T22:01:00+00:00",
-      "summary": "二つの腕で「つなぐ」新たな抗体医薬 創薬は「アイデア勝負の時代」&nbsp;&nbsp;朝日新聞奈良県立医科大学、中外製薬の元研究者を特別栄誉教授に 血友病薬「ヘムライブラ」を開発&nbsp;&nbsp;日本経済新聞血友病の治療を一変させる新薬が続々、「1回きり」も視野 血が止まりにくい遺伝性疾患（ナショナル ジオグラフィック日本版）&nbsp;&nbsp;Yahoo!ニュース",
-      "sources": [
-        {
-          "name": "朝日新聞",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiNHU2TzFsanVtYThXemRPUUhLQmFCUGFPb0hDVDc3b0w0M3dxYWc0cnFvdW1qRE05OWQ0M1FpU3FEM0VVUnpMNFo4dE9PWDhVb2VnTTdRcWQzRjFJRF9BajRab1hweWs?oc=5"
         }
       ]
     },

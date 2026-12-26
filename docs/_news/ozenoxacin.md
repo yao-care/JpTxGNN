@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Ozenoxacin に関するニュースは？">
-<strong>Ozenoxacin</strong> には現在 <strong>41 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>Ozenoxacin</strong> には現在 <strong>44 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/ozenoxacin/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（41 件）
+## 関連ニュース（44 件）
+
+### [ニキビなどの肌荒れに悩む人必見！ゆらぎ肌に使いたい、読者のリアル愛用品TOP3【読者ベスコス】 (VOCE)](https://news.google.com/rss/articles/CBMijgFBVV95cUxOb0FrTzM4ZHNBVzhTQUJMMkJOWnRocEdVNlhzMGdVV2NmTEJHZlpteWxjS29lT2JCUWRwVm5wZUs1TVd2VVY5NV9lTENyZDVSNXFnaDJ0RVZqZGZqTEM1M3pSVFNsZDJTT0R5OUVRLUUzUTBFM0ZIaXl1N1ByNlVzTFRrNmNFeEhXVXhSVklB?oc=5)
+
+2026-12-26 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOb0FrTzM4ZHNBVzhTQUJMMkJOWnRocEdVNlhzMGdVV2NmTEJHZlpteWxjS29lT2JCUWRwVm5wZUs1TVd2VVY5NV9lTENyZDVSNXFnaDJ0RVZqZGZqTEM1M3pSVFNsZDJTT0R5OUVRLUUzUTBFM0ZIaXl1N1ByNlVzTFRrNmNFeEhXVXhSVklB?oc=5)
+
+---
+
+### [【独自】精神疾患の日本兵に感染人体実験 蚊用意、マラリア発症](https://news.google.com/rss/articles/CBMic0FVX3lxTE1JTjlaTHJzMkxnNE9zZE9CX0tXTjBZQzJtZ19yU0YtZTU0Ukc1UWhJeFBDemJ6TGFrbVhib1hBOW5JNTI4RVV2REkyQ3RUYWV0RlZqWWl5QjVRN19jMkhleWRULXBTdFVaQTNxaGdPa0RiRk0?oc=5)
+
+2026-12-26 <span class="news-indication-tag">マラリア</span>
+
+<span class="news-basis">対応：「マラリア」→ 予測適応症「マラリア (malaria)」（L5）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMic0FVX3lxTE1JTjlaTHJzMkxnNE9zZE9CX0tXTjBZQzJtZ19yU0YtZTU0Ukc1UWhJeFBDemJ6TGFrbVhib1hBOW5JNTI4RVV2REkyQ3RUYWV0RlZqWWl5QjVRN19jMkhleWRULXBTdFVaQTNxaGdPa0RiRk0?oc=5)
+
+---
 
 ### [先手のニキビケアも叶える！シュウ ウエムラ「クリア クレンジング オイル」2/3発売](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iaU5UbU5CaVBTTlMwdE1weDhrdkkyMUZoMF8tcUdVTTlLUGFVdDU5M1ZPeFhMSFdOTlZhakJQVzdhZWVQNThiakg5U0JFS1k?oc=5)
 
@@ -72,6 +92,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">対応：「マラリア」→ 予測適応症「マラリア (malaria)」（L5）</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQTmViYUVfbVNoV0JabHlMcndMcWNENTZqMGtiNjljZzRJUks4NFFWZXE1eWx0UDJudUZrWGhKdUtURTgwYXIzWDdva2xMaFFUU1hnNlJBcUZ3VlM4d2NBaEhMZWtKM3VLT0JWcXZkeExLWElDQ2Fqdm5xWkVuZ1g0eDJFV1I4bUpiMmszb3JlOWc?oc=5)
+
+---
+
+### [ニキビ治療用薬剤の世界市場（2026年～2032年）、市場規模（OTC、処方薬）・分析レポートを発表](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UeGxZWkFIeGdTZGRheUNacjdPNjUzRkJyRjlTZXhPcjVwREttSjVSSWF4eTVuT3haMzFPZ2lvSDd3LUhJWkx5cFgybVJWcEU?oc=5)
+
+2026-12-25 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
+
+出典: [Newscast.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UeGxZWkFIeGdTZGRheUNacjdPNjUzRkJyRjlTZXhPcjVwREttSjVSSWF4eTVuT3haMzFPZ2lvSDd3LUhJWkx5cFgybVJWcEU?oc=5)
 
 ---
 

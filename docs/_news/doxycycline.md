@@ -44,6 +44,16 @@ last_modified_at: 2026-12-26
 
 ## 関連ニュース（50 件）
 
+### [ニキビなどの肌荒れに悩む人必見！ゆらぎ肌に使いたい、読者のリアル愛用品TOP3【読者ベスコス】 (VOCE)](https://news.google.com/rss/articles/CBMijgFBVV95cUxOb0FrTzM4ZHNBVzhTQUJMMkJOWnRocEdVNlhzMGdVV2NmTEJHZlpteWxjS29lT2JCUWRwVm5wZUs1TVd2VVY5NV9lTENyZDVSNXFnaDJ0RVZqZGZqTEM1M3pSVFNsZDJTT0R5OUVRLUUzUTBFM0ZIaXl1N1ByNlVzTFRrNmNFeEhXVXhSVklB?oc=5)
+
+2026-12-26 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOb0FrTzM4ZHNBVzhTQUJMMkJOWnRocEdVNlhzMGdVV2NmTEJHZlpteWxjS29lT2JCUWRwVm5wZUs1TVd2VVY5NV9lTENyZDVSNXFnaDJ0RVZqZGZqTEM1M3pSVFNsZDJTT0R5OUVRLUUzUTBFM0ZIaXl1N1ByNlVzTFRrNmNFeEhXVXhSVklB?oc=5)
+
+---
+
 ### [先手のニキビケアも叶える！シュウ ウエムラ「クリア クレンジング オイル」2/3発売](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iaU5UbU5CaVBTTlMwdE1weDhrdkkyMUZoMF8tcUdVTTlLUGFVdDU5M1ZPeFhMSFdOTlZhakJQVzdhZWVQNThiakg5U0JFS1k?oc=5)
 
 2026-12-26 <span class="news-indication-tag">ニキビ</span>
@@ -61,6 +71,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
 
 出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9nN053dHN2VWlLckV4YXlnM3FEQlZuQkF5OFh5TTlhemVTOTJXblVseVA5cDZ6WXZ0ZFBiMWVFQ19BaFVZY0RTNFFzSnYxd19qTEQ2amJIMk81N0pYallLYXZmNEh4dDk3aWJWSDZB?oc=5)
+
+---
+
+### [ニキビ治療用薬剤の世界市場（2026年～2032年）、市場規模（OTC、処方薬）・分析レポートを発表](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UeGxZWkFIeGdTZGRheUNacjdPNjUzRkJyRjlTZXhPcjVwREttSjVSSWF4eTVuT3haMzFPZ2lvSDd3LUhJWkx5cFgybVJWcEU?oc=5)
+
+2026-12-25 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
+
+出典: [Newscast.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UeGxZWkFIeGdTZGRheUNacjdPNjUzRkJyRjlTZXhPcjVwREttSjVSSWF4eTVuT3haMzFPZ2lvSDd3LUhJWkx5cFgybVJWcEU?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
 
 出典: [マイベスト](https://news.google.com/rss/articles/CBMiPkFVX3lxTE9BTzRLOUR1cWoxb0N1X3AtaVBnd3RfRm40REFqOHZILXRFRml3Mm1hMjBfTkVkQW5OYTZ6b09R?oc=5)
-
----
-
-### [季節性インフルエンザにかかった際は、肺炎などの合併症のリスクがあることに注意してください。](https://news.google.com/rss/articles/CBMifEFVX3lxTE50ZU5Gci10cnJ3cVQxMUptRnE4TG00YnRUaUtOc2RJVHYyNVhtWTFSU2x0U3hhVVZkQTVtWnJyeTRuUk5vaVVlLXh5T0pBR3pKZl9KVERpNmRORC01aEo2X18yUW1weVBrdDV6dVZUV1FkZDdERXRRWDJUV08?oc=5)
-
-2026-12-07 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTE50ZU5Gci10cnJ3cVQxMUptRnE4TG00YnRUaUtOc2RJVHYyNVhtWTFSU2x0U3hhVVZkQTVtWnJyeTRuUk5vaVVlLXh5T0pBR3pKZl9KVERpNmRORC01aEo2X18yUW1weVBrdDV6dVZUV1FkZDdERXRRWDJUV08?oc=5)
-
----
-
-### [肺炎の主な原因“肺炎球菌” 65歳以上は要注意…入院リスク減へ新ワクチンで予防強化を（FNNプライムオンライン）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9OTmJmZTk3UENtTVlzdFdzczZSWVo0d1pCTjBSUUNmeVQ2RjdkdFZoelpONHVYNmgtSUFOYVVJeXRUVGhZcjkwNGthQlFWeHoxNkxJdERDNVFBUzhhUVZ4YWNobmRWdXBQQzBabWRaSVpIcDMzbENGd2ktMVFkNzg?oc=5)
-
-2026-12-05 <span class="news-indication-tag">肺炎</span>
-
-<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9OTmJmZTk3UENtTVlzdFdzczZSWVo0d1pCTjBSUUNmeVQ2RjdkdFZoelpONHVYNmgtSUFOYVVJeXRUVGhZcjkwNGthQlFWeHoxNkxJdERDNVFBUzhhUVZ4YWNobmRWdXBQQzBabWRaSVpIcDMzbENGd2ktMVFkNzg?oc=5)
 
 ---
 

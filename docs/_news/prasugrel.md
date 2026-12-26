@@ -43,6 +43,16 @@ last_modified_at: 2026-12-26
 
 ## 関連ニュース（50 件）
 
+### [京都・東本願寺に流れた賛歌が秘めた「過ちの歴史」 ハンセン病巡る差別に加担「歌さえも隔離した」](https://news.google.com/rss/articles/CBMiWEFVX3lxTE12VGhiZlkzNVdQeWk4QkJjczA1TjBJLVNyVkV4NUNETzJCdEpEdDFHSVlHZWRNYm16Y2FrQ0dOQUV4elRXMENGRXU5ZE9DSlQ1ZE4yTGN6RnA?oc=5)
+
+2026-12-26 <span class="news-indication-tag">ハンセン病</span>
+
+<span class="news-basis">対応：「ハンセン病」→ 予測適応症「leprosy」（L5）</span>
+
+出典: [京都新聞デジタル](https://news.google.com/rss/articles/CBMiWEFVX3lxTE12VGhiZlkzNVdQeWk4QkJjczA1TjBJLVNyVkV4NUNETzJCdEpEdDFHSVlHZWRNYm16Y2FrQ0dOQUV4elRXMENGRXU5ZE9DSlQ1ZE4yTGN6RnA?oc=5)
+
+---
+
 ### [【イチ推し2026】「面影が全然無い」9年前にリウマチを発症、要介護5で車椅子生活…直木賞作家・志茂田景樹〝86歳の姿〟に衝撃「凄い変化」「今でもおしゃれ！」「元気そうで良かった」【#OTTOプレーバック】 (西スポWEB OTTO!)](https://news.google.com/rss/articles/CBMijgFBVV95cUxNM1pzZVR3TlowaURPX1I1NEV2T0Y2Z1NQOHY0QzZsc3hFT3VxRGlWWGRTNm5ocGRVekhuRzFycjk5TXhsUjJlQUx2SmhRS1VxZWYzZ25YbjhXNzFkTklsVVNmaXBmcjIxRU1IbmZqNUloZTE4dm9TUXNoWU5BQWNHU3BIdmJRZzhiU3k1YVFB?oc=5)
 
 2026-12-26 <span class="news-indication-tag">リウマチ</span>
@@ -59,7 +69,7 @@ last_modified_at: 2026-12-26
 
 <span class="news-basis">対応：「ハンセン病」→ 予測適応症「leprosy」（L5）</span>
 
-出典: [Excite エキサイト](https://news.google.com/rss/articles/CBMibkFVX3lxTE5uVl9NSXBTeFZ6ZE1wb0VaaWxxbE1kNk40cGhTcEFnVVg4YzFPX3F6SFlwc3hkU25aVXBkRHN2Q2NLS3pqVWdUX3hXOHZEdE80Z3NMOWZZVHZVQkFSVlNtcFBJQ3VqaWhSSDdheHp3?oc=5) · [FNNプライムオンライン](https://news.google.com/rss/articles/CBMiTkFVX3lxTFA3VnJackVJTVNHcG9oTXpQOGV5N3RtQ2s2VGxaWHVzQVZGYmhBVEVPNUZpNWhKQjVHR0s1N2VOQWxEYWt6TklYbm9pNm9Hdw?oc=5)
+出典: [Excite エキサイト](https://news.google.com/rss/articles/CBMibkFVX3lxTE5uVl9NSXBTeFZ6ZE1wb0VaaWxxbE1kNk40cGhTcEFnVVg4YzFPX3F6SFlwc3hkU25aVXBkRHN2Q2NLS3pqVWdUX3hXOHZEdE80Z3NMOWZZVHZVQkFSVlNtcFBJQ3VqaWhSSDdheHp3?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNy1vWERJbW5YNldkZU9Ndk5kUTA3WDdoYi1waFExSTlOQXR4VXV0NHBiaUdjZVRNUmhrdk9pZ25HNFFfbnpRMm02MjZELWZqUHhQYWY5TmtfWnYxVjhCYWtGRTlCU1lJakVaUWQtU0FSNHVDbV91Vi1fZzhtSlhJNFhLOVp3ZWFM?oc=5)
 
 ---
 
@@ -139,7 +149,7 @@ last_modified_at: 2026-12-26
 
 <span class="news-basis">対応：「リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
 
-出典: [TVer](https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yd2dYWkw5SmduUFdWY0ZpeTdqMWtVNWYxbUFnRHZNVnlDd0V4S3Ntd19pellDSl9TQXlUTGJBb0xORDJPdG81VXBUZw?oc=5) · [日テレNEWS NNN](https://news.google.com/rss/articles/CBMifEFVX3lxTFBJWXJaWlJVRmliMmQtMEZmVzE0dmZpTm5Yb3hUa1FvbDZrRzlpcXdBNm1zbjJGUXZ3MmhDYkJVQU9UVnVLQ09WZ2NHRGVhRVpJeVZhQk5HRlY4WkZlTUx1cC1fNUVjdmNkb256NnhWUEROWjdFVzQ0YnhUVlM?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5aQzBIVlNoeGxkSmZpR0JmRk03OTc1TVJPWmxpYzc3eTZmNW84Tjljb1dqM1dSZHVlT0hwTmE2ZlNyYmMwdEJRRzVLLWlEb0c5Nm9DZ2VoeFVrVjVsV1NjcXg2cDhlV3VjYkhhX0VWblFNRHlkcURXVHNPTG4?oc=5)
+出典: [TVer](https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yd2dYWkw5SmduUFdWY0ZpeTdqMWtVNWYxbUFnRHZNVnlDd0V4S3Ntd19pellDSl9TQXlUTGJBb0xORDJPdG81VXBUZw?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5PMndBVF9MemExV1AzZ3RQU2hvV0J4Q1dyREhoUm5HdnFpaWpKN2k4TUowRzllazBaV1NkTHBLMFFxRGlueWc3dmhnRFg2czl2X2tCeVBaaXhIMUtjOTdUZURHUXZ2RmlCY1JBY3picEgzbzVDM1JUMGdYdlRhdlE?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5aQzBIVlNoeGxkSmZpR0JmRk03OTc1TVJPWmxpYzc3eTZmNW84Tjljb1dqM1dSZHVlT0hwTmE2ZlNyYmMwdEJRRzVLLWlEb0c5Nm9DZ2VoeFVrVjVsV1NjcXg2cDhlV3VjYkhhX0VWblFNRHlkcURXVHNPTG4?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">対応：「ハンセン病」→ 予測適応症「leprosy」（L5）</span>
 
 出典: [山陽新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTFA5QUczQ3hRMnI5VmRkeXdTZEw3MlFPLW9kTUh3VzRKVkh0aTZ5OS14T19KZkg0YlF6eWt5T2xxaEVla2FUVm1GT2t3N1BBTWk3OGw2TGFKcGF0eDdWU0VpV2FaWHBROGdMcGRSX2lvdw?oc=5)
-
----
-
-### [ハンセン病体験者の生き抜いた姿を書籍にして多くの人に伝えたい - クラウドファンディング](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XVVItTm9sSEJNdzE2VVI3WFVRN1ZKSFBxZzBUelBFVVBFOUczRHIwSUlNejFteFJ4bFpVN3FCb3lhS2lEODZjUTFFVQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">ハンセン病</span>
-
-<span class="news-basis">対応：「ハンセン病」→ 予測適応症「leprosy」（L5）</span>
-
-出典: [クラウドファンディング - READYFOR](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XVVItTm9sSEJNdzE2VVI3WFVRN1ZKSFBxZzBUelBFVVBFOUczRHIwSUlNejFteFJ4bFpVN3FCb3lhS2lEODZjUTFFVQ?oc=5)
 
 ---
 
