@@ -44,6 +44,36 @@ last_modified_at: 2026-12-27
 
 ## 関連ニュース（50 件）
 
+### [ニトリのマットレスで長年の不眠症が解決](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2MlNQTGpLYkJpZmt0RE50TWZwalVSLW9hcnBvYUxNZ3BDSlJLQWdfUkduUk9McHNDRjdrWnRNN3RxU0thVjZBVGtQOF96RHBmUl8zSThnUlo4N2JJcS1j?oc=5)
+
+2026-12-27 <span class="news-indication-tag">不眠症</span>
+
+<span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L2）</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2MlNQTGpLYkJpZmt0RE50TWZwalVSLW9hcnBvYUxNZ3BDSlJLQWdfUkduUk9McHNDRjdrWnRNN3RxU0thVjZBVGtQOF96RHBmUl8zSThnUlo4N2JJcS1j?oc=5)
+
+---
+
+### [ニトリのマットレスで長年の不眠症が解決 (2026年12月27日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE16cy1HVm5Dazg1YmZ0NTQyS1lUcDZzVjJFeXQzVmJZWXR6UnUtblRiVzd0MExscXRFTmJNeDd3YXlZQTB3OE10RU9tSElVNlZKb0hYcGNZTXBjM2pqNnc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">不眠症</span>
+
+<span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L2）</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE16cy1HVm5Dazg1YmZ0NTQyS1lUcDZzVjJFeXQzVmJZWXR6UnUtblRiVzd0MExscXRFTmJNeDd3YXlZQTB3OE10RU9tSElVNlZKb0hYcGNZTXBjM2pqNnc?oc=5)
+
+---
+
+### [画像3 / 8＞不眠症の人が「コールドスリープ」に挑戦…!!眠れない＆設定温度も間違えられ「ただの寒い空間」という悲劇【作者に訊く】](https://news.google.com/rss/articles/CBMibkFVX3lxTE13VExXVmJxTkxvTHBPMnpOTkFXOGxBelF5Qk85a09IRHpIMEZaaXU4Vk1keG1ZN2xnbHhDU3VzN0RLUEZCeEdpYkRGczRVUmp1cm1WaWh4YVZkdld2c0J4Y290SHR0eW04UkJKMGRn?oc=5)
+
+2026-12-27 <span class="news-indication-tag">不眠症</span>
+
+<span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L2）</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE13VExXVmJxTkxvTHBPMnpOTkFXOGxBelF5Qk85a09IRHpIMEZaaXU4Vk1keG1ZN2xnbHhDU3VzN0RLUEZCeEdpYkRGczRVUmp1cm1WaWh4YVZkdld2c0J4Y290SHR0eW04UkJKMGRn?oc=5)
+
+---
+
 ### [美勇士、うつ病とパニック障害を公表 ラジオ局のトイレに約6時間…追い詰められ下した決断に母アン・ルイス「泣いて喜んでました」](https://news.google.com/rss/articles/CBMibEFVX3lxTE42Y2NkMl9LTVNmQzcxUmRaODhxQXJXZlJ4VEdlbzlEVWtXZF9xQVN2MVYzODRMRWNhQmdyWXI1Tm9WbmtwZElGM3pQdGpka3g3bzBnVUVXc05xcF9aZmZuN0NqU1E3QnFGa2Ridw?oc=5)
 
 2026-12-26 <span class="news-indication-tag">うつ病</span> <span class="news-indication-tag">パニック障害</span>
@@ -51,6 +81,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
 
 出典: [山陽新聞](https://news.google.com/rss/articles/CBMibEFVX3lxTE42Y2NkMl9LTVNmQzcxUmRaODhxQXJXZlJ4VEdlbzlEVWtXZF9xQVN2MVYzODRMRWNhQmdyWXI1Tm9WbmtwZElGM3pQdGpka3g3bzBnVUVXc05xcF9aZmZuN0NqU1E3QnFGa2Ridw?oc=5)
+
+---
+
+### [画像47 / 55＞帰宅すると壁から女子大生が…!!不眠症のサラリーマンと空腹女が足りないものを補いあう奇妙でやさしい物語【作者に聞いた】](https://news.google.com/rss/articles/CBMibkFVX3lxTE1iRHVlbG9ya2l4TWx1Yk5FbE9xY2V5TzBFSDQ2Ynd6c09JSUNFanRhei1XX2ZXUVpSc3hTdnRYQkpyc1hIc3lDQXgwRTlOeFhNc3FPQXFnTWJrZm9BLTlxcHExbTlrcDJkSXZObHF3?oc=5)
+
+2026-12-26 <span class="news-indication-tag">不眠症</span>
+
+<span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L2）</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1iRHVlbG9ya2l4TWx1Yk5FbE9xY2V5TzBFSDQ2Ynd6c09JSUNFanRhei1XX2ZXUVpSc3hTdnRYQkpyc1hIc3lDQXgwRTlOeFhNc3FPQXFnTWJrZm9BLTlxcHExbTlrcDJkSXZObHF3?oc=5)
 
 ---
 
@@ -74,16 +114,6 @@ last_modified_at: 2026-12-27
 
 ---
 
-### [画像3 / 8＞不眠症の人が「コールドスリープ」に挑戦…!!眠れない＆設定温度も間違えられ「ただの寒い空間」という悲劇【作者に訊く】](https://news.google.com/rss/articles/CBMibkFVX3lxTE13VExXVmJxTkxvTHBPMnpOTkFXOGxBelF5Qk85a09IRHpIMEZaaXU4Vk1keG1ZN2xnbHhDU3VzN0RLUEZCeEdpYkRGczRVUmp1cm1WaWh4YVZkdld2c0J4Y290SHR0eW04UkJKMGRn?oc=5)
-
-2026-12-23 <span class="news-indication-tag">不眠症</span>
-
-<span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L2）</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE13VExXVmJxTkxvTHBPMnpOTkFXOGxBelF5Qk85a09IRHpIMEZaaXU4Vk1keG1ZN2xnbHhDU3VzN0RLUEZCeEdpYkRGczRVUmp1cm1WaWh4YVZkdld2c0J4Y290SHR0eW04UkJKMGRn?oc=5)
-
----
-
 ### [「睡眠障害」は放置すると危険？日中の不調を招く“中途覚醒”の原因](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTX1JydTlfVkk4UkF3WGM5YjdOWWF1ckJRczAyZUxPWmZUa2cwTWRROXhJMkVhMm5wdXhTQTF5a1ZhU2JHSVBzeDFjMk83OGJvbnlVejE1M0FDRC1nZHQw?oc=5)
 
 2026-12-23 <span class="news-indication-tag">睡眠障害</span>
@@ -101,16 +131,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L2）</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNjVFS0dNT181czJBR1hKc21jRGllLU5SWHFfbGliNUM4d3dxdm9mMmx1MHp5Y3J1UG5BcUR5eE5EZmpleUxjdUE0ZTd1Rnc0Y1pmaXRvVVdtOEVNakluckdqNWk0RjRUZWlEZzVwd0VicWR6am02eXVicE1QYTVVdm1BNVRFRE9RZG9mVXZ3?oc=5) · [ナタリー](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9vbzkyN0Fkb1MxeW9aa3JDcktkZnFOX1VuZzRxNC1wQXlyZjJGanNERXJVMUpBbDdUYVE5bnI1YU5zSHRXRW1kREdsOW0?oc=5)
-
----
-
-### [画像47 / 55＞帰宅すると壁から女子大生が…!!不眠症のサラリーマンと空腹女が足りないものを補いあう奇妙でやさしい物語【作者に聞いた】](https://news.google.com/rss/articles/CBMibkFVX3lxTE1iRHVlbG9ya2l4TWx1Yk5FbE9xY2V5TzBFSDQ2Ynd6c09JSUNFanRhei1XX2ZXUVpSc3hTdnRYQkpyc1hIc3lDQXgwRTlOeFhNc3FPQXFnTWJrZm9BLTlxcHExbTlrcDJkSXZObHF3?oc=5)
-
-2026-12-23 <span class="news-indication-tag">不眠症</span>
-
-<span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L2）</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1iRHVlbG9ya2l4TWx1Yk5FbE9xY2V5TzBFSDQ2Ynd6c09JSUNFanRhei1XX2ZXUVpSc3hTdnRYQkpyc1hIc3lDQXgwRTlOeFhNc3FPQXFnTWJrZm9BLTlxcHExbTlrcDJkSXZObHF3?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L2）</span>
 
 出典: [Laodong.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNalFzYUxYM242bmtTTENoNGR5VmRmTi14V1JWdHVIcWVyYkE5cXY5Ym1vLWlCeUNfVXM4Z1o3YnNaaXJzbTlYVU92OE9lWnMzRi1GVGstSzczaUZEcnBqb0xDN3BTamtLQmdxQnBrVFBlS19uQVF1VjA3a2VSNzF3VjVJQXpWVllmSm9xYWJoUWVyT2JqSDlGZFNKajYtRUJaS0M5Wg?oc=5)
-
----
-
-### [イ・ユンジン、離婚後の睡眠障害と不安症を告白](https://news.google.com/rss/articles/CBMickFVX3lxTFBja05rUXlhSXcyQWtGXzZFS1VxYVdtYXA0UTh6Y1FidkY3YmFtQW5WNmgxaFJnTm9WbDEwVzFoSnJCOUNLWnVDcnk3SXZWSXJxeVpIX014cWdKTzRvalI1WXRXQ3U0TFV5R29KTk5mWXhDUQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">睡眠障害</span> <span class="news-indication-tag">不安症</span>
-
-<span class="news-basis">対応：「睡眠障害」→ 予測適応症「不眠症 (insomnia (disease))」（L2）</span>
-
-出典: [www.famtimes.co.kr](https://news.google.com/rss/articles/CBMickFVX3lxTFBja05rUXlhSXcyQWtGXzZFS1VxYVdtYXA0UTh6Y1FidkY3YmFtQW5WNmgxaFJnTm9WbDEwVzFoSnJCOUNLWnVDcnk3SXZWSXJxeVpIX014cWdKTzRvalI1WXRXQ3U0TFV5R29KTk5mWXhDUQ?oc=5)
-
----
-
-### [不眠症の人が「コールドスリープ」に挑戦…!!眠れない＆設定温度も間違えられ「ただの寒い空間」という悲劇](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1seVJwaW5sSWhDdjlmRlZfUWV3Ukk2LUotcWtOOHl5VUxkUFp4MUVqR3dzZzZjY1hrcVJ4cjRJa0N6a2lVSGMxWGNFa0Y5clM3aHJsSNIBW0FVX3lxTE4tRXgyR3c5SUI2SDFBOUJqLW1aSEVnc01IRnN3ckFLcjk2OUVleXp6emlKeTFqWmtuUU5XX3ZRNUtqVjlhTEYzMWdlcU5MMWRCWUE4WUtZM0xLblk?oc=5)
-
-2026-11-29 <span class="news-indication-tag">不眠症</span>
-
-<span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L2）</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1seVJwaW5sSWhDdjlmRlZfUWV3Ukk2LUotcWtOOHl5VUxkUFp4MUVqR3dzZzZjY1hrcVJ4cjRJa0N6a2lVSGMxWGNFa0Y5clM3aHJsSNIBW0FVX3lxTE4tRXgyR3c5SUI2SDFBOUJqLW1aSEVnc01IRnN3ckFLcjk2OUVleXp6emlKeTFqWmtuUU5XX3ZRNUtqVjlhTEYzMWdlcU5MMWRCWUE4WUtZM0xLblk?oc=5)
 
 ---
 

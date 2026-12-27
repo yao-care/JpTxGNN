@@ -81,6 +81,16 @@ last_modified_at: 2026-12-27
 
 ---
 
+### [寒さは、緊急治療を必要とする5つの危険な神経疾患を引き起こします。](https://news.google.com/rss/articles/CBMigwFBVV95cUxNaDY1S1RWbWNPMEU0cnBoN1laS1dVMmZuWDh3alpaZFdpekVGZ1cwX1pFUlpGMXBTRkkxamFFTGtpSlp3TDJWQjNCc2VJQWdBaWdBOWdwTUJja2VDRFNnT3lUVVRTX2tQT3drVFlaMHdYSzJrWFVrRzdkX2JPcUlNN0FEYw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">高血圧</span>
+
+<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxNaDY1S1RWbWNPMEU0cnBoN1laS1dVMmZuWDh3alpaZFdpekVGZ1cwX1pFUlpGMXBTRkkxamFFTGtpSlp3TDJWQjNCc2VJQWdBaWdBOWdwTUJja2VDRFNnT3lUVVRTX2tQT3drVFlaMHdYSzJrWFVrRzdkX2JPcUlNN0FEYw?oc=5)
+
+---
+
 ### [厳しい寒さが続く中、注意すべき5つの危険な神経疾患について警告が出されています。](https://news.google.com/rss/articles/CBMikAFBVV95cUxOaS1JSjQxVWNsZmZHRVgyemRydHVHR2tEaTJ3N2ltSUZJc0dmNUZzMmtlSE5fNVBYR1l6YXd0Z1FnYkd5Um80UlFudXN3WkVROU9yeGJmcGJaOEgtR21leVJnajYzVTViWmNORy1leEFkcTYxOUdPU3dtUThGemdXSmtaVnQ4MEJDLTVsSVdUd2w?oc=5)
 
 2026-12-25 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">心筋梗塞</span>
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE85SG1WUmcxS0NraFkzU0xaUlNHSGpoRDFQVjBWVVJpUDJhM2huTThDZVhETzdUZlBjanhNVHZGRW9kYUtPOF9MTmdKMktYd3NFR2QxWjRsaWE4LTVRU093?oc=5)
-
----
-
-### [健康診断中に、その十代の少年は予期せず高血圧と肺水腫を発症し、人工呼吸器による治療が必要となった。](https://news.google.com/rss/articles/CBMipgFBVV95cUxPbTJIbGQzNVR0Z3pScThtblFRWjhHNm9ETEtHQVB1cXZXYXpJaHB1SnNpam51M256UUxSSWNuaF81X0lBS1lfZjA2RlJVTjZlT19wQnF3YmV1WXZmV1o5TUc2N0lod2dua2NpbzFvaF9fS3A4NTg0RC1zajZnVnZWcS1CdXpodm9TR1F6dHFUTFl0ZGVfTDZsZWEwOV92NzUtLVIwOUV3?oc=5)
-
-2026-12-09 <span class="news-indication-tag">高血圧</span>
-
-<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxPbTJIbGQzNVR0Z3pScThtblFRWjhHNm9ETEtHQVB1cXZXYXpJaHB1SnNpam51M256UUxSSWNuaF81X0lBS1lfZjA2RlJVTjZlT19wQnF3YmV1WXZmV1o5TUc2N0lod2dua2NpbzFvaF9fS3A4NTg0RC1zajZnVnZWcS1CdXpodm9TR1F6dHFUTFl0ZGVfTDZsZWEwOV92NzUtLVIwOUV3?oc=5)
 
 ---
 

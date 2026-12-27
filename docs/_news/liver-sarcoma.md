@@ -32,6 +32,14 @@ last_modified_at: 2026-12-27
 
 ## 関連ニュース（33 件）
 
+### [進行した大腸がんで闘病したり、亡くなったりするのを避けるには、毎年の便潜血検査に内視鏡検査…利用できる医療体制はあるのだから](https://news.google.com/rss/articles/CBMibkFVX3lxTE12MXI3MkNhMHdMbE94dEV2cUFjZklVdkNEUGFuVnVXT0pOWDZQTmpCSDJ6cFRhaHpRT1dnRURUZmV1NWUzb3dOQTM2MngxVmlwaGw1NmRDaHJEN09oZW95V2FiMXBNN1dtXzFoT0hB?oc=5)
+
+2026-12-27
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMibkFVX3lxTE12MXI3MkNhMHdMbE94dEV2cUFjZklVdkNEUGFuVnVXT0pOWDZQTmpCSDJ6cFRhaHpRT1dnRURUZmV1NWUzb3dOQTM2MngxVmlwaGw1NmRDaHJEN09oZW95V2FiMXBNN1dtXzFoT0hB?oc=5)
+
+---
+
 ### [がん死亡者数で2番目に多い大腸がん…内視鏡検査の受診が増えれば、患者も死亡者も減らせる！米国で実証済み](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMHJjakV1VUhxdVhZT0FGQXR1aGhSN0hfdl9Bbk91ajlWUDU1MUZfcDdhNE9IQ2NqVm40cXJ5UGFVNkUzMFBUT2NGRHpKYjBEdjQtLW9mcGF3YV9KU0NpS053S0dtdWlJZS1QckxVa2ZJZjZOZ0tSSThxZjNsYW9JcVNobmM2bG4t?oc=5)
 
 2026-12-24
@@ -285,14 +293,6 @@ last_modified_at: 2026-12-27
 2026-11-30
 
 出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/cf97921ea0a0a298959e3c019b69360abe54c581?source=rss)
-
----
-
-### [メディカル＝脂肪肝、放置で進行リスク　数年かけ肝硬変、肝がんに｜四国新聞WEB朝刊](https://news.google.com/rss/articles/CBMid0FVX3lxTE5LOGlfSlBLYUdrb0NwQkJoUGVsaTI0X0RTQlIwWkdBSGNId2NjTDZWUUdnV19iSmEzRE1pNEx0UnhueHNJT0kya1pWWm42TE5HNHFzVEdYRWFDTzI3UGRfYVlXV3h0em43YWNySGpxMzV0WGZOQkdV0gF8QVVfeXFMT1BYc3M1NW5aM3p0NHZOWmlZUjNuZDNOazRHbFlJSVEzYUo5N2pkZjFYLUZXSW1aVWl2TExFazJ2R200TjlPYlNpZ0N3b09NMWE2b0x5TkNSelRyVl9pZ0VhbHA5TTljSWY3aWNfQzBQSTNvY25GMi1kTThYbQ?oc=5)
-
-2026-11-27
-
-出典: [四国新聞](https://news.google.com/rss/articles/CBMid0FVX3lxTE5LOGlfSlBLYUdrb0NwQkJoUGVsaTI0X0RTQlIwWkdBSGNId2NjTDZWUUdnV19iSmEzRE1pNEx0UnhueHNJT0kya1pWWm42TE5HNHFzVEdYRWFDTzI3UGRfYVlXV3h0em43YWNySGpxMzV0WGZOQkdV0gF8QVVfeXFMT1BYc3M1NW5aM3p0NHZOWmlZUjNuZDNOazRHbFlJSVEzYUo5N2pkZjFYLUZXSW1aVWl2TExFazJ2R200TjlPYlNpZ0N3b09NMWE2b0x5TkNSelRyVl9pZ0VhbHA5TTljSWY3aWNfQzBQSTNvY25GMi1kTThYbQ?oc=5)
 
 ---
 

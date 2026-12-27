@@ -85,6 +85,16 @@ last_modified_at: 2026-12-27
 
 ---
 
+### [寒さは、緊急治療を必要とする5つの危険な神経疾患を引き起こします。](https://news.google.com/rss/articles/CBMigwFBVV95cUxNaDY1S1RWbWNPMEU0cnBoN1laS1dVMmZuWDh3alpaZFdpekVGZ1cwX1pFUlpGMXBTRkkxamFFTGtpSlp3TDJWQjNCc2VJQWdBaWdBOWdwTUJja2VDRFNnT3lUVVRTX2tQT3drVFlaMHdYSzJrWFVrRzdkX2JPcUlNN0FEYw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">高血圧</span>
+
+<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxNaDY1S1RWbWNPMEU0cnBoN1laS1dVMmZuWDh3alpaZFdpekVGZ1cwX1pFUlpGMXBTRkkxamFFTGtpSlp3TDJWQjNCc2VJQWdBaWdBOWdwTUJja2VDRFNnT3lUVVRTX2tQT3drVFlaMHdYSzJrWFVrRzdkX2JPcUlNN0FEYw?oc=5)
+
+---
+
 ### [厳しい寒さが続く中、注意すべき5つの危険な神経疾患について警告が出されています。](https://news.google.com/rss/articles/CBMikAFBVV95cUxOaS1JSjQxVWNsZmZHRVgyemRydHVHR2tEaTJ3N2ltSUZJc0dmNUZzMmtlSE5fNVBYR1l6YXd0Z1FnYkd5Um80UlFudXN3WkVROU9yeGJmcGJaOEgtR21leVJnajYzVTViWmNORy1leEFkcTYxOUdPU3dtUThGemdXSmtaVnQ4MEJDLTVsSVdUd2w?oc=5)
 
 2026-12-25 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">心筋梗塞</span>
@@ -342,16 +352,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JaTNHQ3FaTzV5Ql8tazlYTkVyMHlXb1gwWlpKQTN1blhGTEJsdUtxbDVZQUJ2bTV0MGxSLVVYUGtZNXlZWUZhMWw1eVU3TjNzbXpiamZqRmJUaWdsNmc?oc=5)
-
----
-
-### [重度のうつ病を公表 はらぺこツインズ 姉のかこ(35)「頭が死ぬほど痛い」病気が悪化](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RRHowY3Y1ZXRzanJldjIzU2RpRGxMcW1ELXUxazY2d05IMk5YOFdodVVKUTR5RmVYRjhBc3c5ODlTa3lPX1JNcXZTQnJ2U0piR1ZBcjRnZ2xqZUlz?oc=5)
-
-2026-11-27 <span class="news-indication-tag">うつ病</span>
-
-<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
-
-出典: [ABEMA](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RRHowY3Y1ZXRzanJldjIzU2RpRGxMcW1ELXUxazY2d05IMk5YOFdodVVKUTR5RmVYRjhBc3c5ODlTa3lPX1JNcXZTQnJ2U0piR1ZBcjRnZ2xqZUlz?oc=5)
 
 ---
 

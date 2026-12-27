@@ -3,7 +3,7 @@ layout: default
 title: "慢性腎臓病 (chronic kidney disease) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "慢性腎臓病 (chronic kidney disease) に関する健康ニュース。ニュース 13 件、関連医薬品 1 件。"
+description: "慢性腎臓病 (chronic kidney disease) に関する健康ニュース。ニュース 14 件、関連医薬品 1 件。"
 permalink: /news/chronic-kidney-disease/
 last_modified_at: 2026-12-27
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="慢性腎臓病 (chronic kidney disease) に関するニュースは？">
-<strong>慢性腎臓病 (chronic kidney disease)</strong> には現在 <strong>13 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>慢性腎臓病 (chronic kidney disease)</strong> には現在 <strong>14 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## 関連ニュース（13 件）
+## 関連ニュース（14 件）
+
+### [「便秘と下痢」の両方がある人は“慢性腎臓病”のリスクが約1.24倍 なりやすい人の特徴を医師が解説（メディカルドック）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9xOHVHTXdBR0s3RU0za0M4U2x3SHVxSWdlYkwtVHFyOVBkc3pnUFlUNllpMHN4OTYyZWJNbXlMMDR4ZmhhR05mMGlfbWFQb0pmT2x6YlBJYVd5VUZZd0daaWJFRFpTd1JyZjBISmFXQnYxekJzUU1lZkxtd2VKLWs?oc=5)
+
+2026-12-22
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9xOHVHTXdBR0s3RU0za0M4U2x3SHVxSWdlYkwtVHFyOVBkc3pnUFlUNllpMHN4OTYyZWJNbXlMMDR4ZmhhR05mMGlfbWFQb0pmT2x6YlBJYVd5VUZZd0daaWJFRFpTd1JyZjBISmFXQnYxekJzUU1lZkxtd2VKLWs?oc=5)
+
+---
 
 ### [「便秘と下痢」の両方がある人は“慢性腎臓病”のリスクが約1.24倍 なりやすい人の特徴を医師が解説（メディカルドック）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZUpDd3JzSDFKc3JpMjJLWVRIeS1sWVJ1SDBQRkV4WkhweHZQbDAycThKMWZkNmhkUTdPMmhoUW5OWTZhSHhsSDNoUUdKdW1xWXhHOUl4SGZLLWg0a3Fka25nR2ZiUnVlek9lSDlwRlFUZHdFMGY4SjNEQ0dpczlwYVp6OEJZcmxx?oc=5)
 

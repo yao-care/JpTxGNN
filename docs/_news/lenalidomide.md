@@ -38,6 +38,16 @@ last_modified_at: 2026-12-27
 
 ## 関連ニュース（50 件）
 
+### [進行した大腸がんで闘病したり、亡くなったりするのを避けるには、毎年の便潜血検査に内視鏡検査…利用できる医療体制はあるのだから](https://news.google.com/rss/articles/CBMibkFVX3lxTE12MXI3MkNhMHdMbE94dEV2cUFjZklVdkNEUGFuVnVXT0pOWDZQTmpCSDJ6cFRhaHpRT1dnRURUZmV1NWUzb3dOQTM2MngxVmlwaGw1NmRDaHJEN09oZW95V2FiMXBNN1dtXzFoT0hB?oc=5)
+
+2026-12-27 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肝臓がん</span> <span class="news-indication-tag">大腸がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMibkFVX3lxTE12MXI3MkNhMHdMbE94dEV2cUFjZklVdkNEUGFuVnVXT0pOWDZQTmpCSDJ6cFRhaHpRT1dnRURUZmV1NWUzb3dOQTM2MngxVmlwaGw1NmRDaHJEN09oZW95V2FiMXBNN1dtXzFoT0hB?oc=5)
+
+---
+
 ### [ゲアン省における無傷甲状腺​​がん手術技術の適用。](https://news.google.com/rss/articles/CBMingFBVV95cUxNd2JCYVBKeVhNX19xUVpnaWIxcjlXTm1Gcnp2azhhSUljYXlzZ0RUUGRzS3dSaEFael9OLWZ1V0NtbFlMd1dYZkZCTlh0Ulk1UFpOUXplZ2ZjYUNEWktMaDIxaUhaTk1waWdtbmFPdjlVOGc2Y3JDOGFFTlV3aUx4SG95aUVDWUZWeGRHRUdVajNHVjR5TklXN2FrbGtOdw?oc=5)
 
 2026-12-27 <span class="news-indication-tag">がん</span>
@@ -150,7 +160,7 @@ last_modified_at: 2026-12-27
 
 ### [白血病の治療機会が増えている今、若者は初期症状に注意を払う必要がある。](https://news.google.com/rss/articles/CBMilgFBVV95cUxObmQyaWdPZWVmMUF2MlNKSWd0N0JHN1l6VzI3b1BHcGZOSl93ckRUeDVseXJTcjFBNUYxV1dPMjlteEVVX3VWbUlaNTJycjFSWUxpdk4yZ1BHOGUzRWs3c2g4NVFPY2Rkck5kT1pxaGFTMHZaeF9QNHQwTGJRcWFtTnVmVXpqdW9ZWFBneUs3UFB0VDNJcmc?oc=5)
 
-2026-12-25 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">貧血</span> <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">慢性骨髄性白血病</span>
+2026-12-25 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">貧血</span>
 
 <span class="news-basis">対応：「白血病」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
 
@@ -525,16 +535,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">対応：「白血病」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxOUTVWbl9VaDZKS1N3QkZQNXRTQW1HU3hsZTVtR2pEYnJQSkphUUZZTE5JSnNGQmJoc1V0bmRPZEk5aFZvTXhWQnMzeVZPVVg0OTlwRVI0RVVpOXpwSnhreVIxTjNjRzJhQVBSQnNOSVJWZkw1eDdsVXEwQVZ3UVROell3MmtIVlVMc3U3MEhB?oc=5)
-
----
-
-### [がん治療の選択肢を「知る」から「納得して選ぶ」へ―求められる医療体制構築と、医療者との協働意思決定(メディカルドック)](https://news.yahoo.co.jp/articles/607220c6d76241ca6127ce48331b044a9c9b8c35?source=rss)
-
-2026-12-23 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/607220c6d76241ca6127ce48331b044a9c9b8c35?source=rss)
 
 ---
 

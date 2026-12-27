@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ゼローダ錠３００　３００ｍｇ（選） に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/capecitabine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # ゼローダ錠３００　３００ｍｇ（選） 関連ニュース
@@ -35,13 +35,93 @@ last_modified_at: 2026-12-26
 
 ## 関連ニュース（50 件）
 
-### [不妊治療で乳がんになりやすい？閉経が早まる？医師が疑問に回答（Hanasone）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1MZzY0M2VlSjFCbm9SMjZtc2R2MnhNbnJ1ZnlXdE5mM2RsMXBBNWZIQjZ0OG51ZlJSajMwQlpGVFlxNDN2QzFocm1qejVuOFljMWtmTVdsMWRrdnVFbXZpZjJKemhqTFFCZTV6bFVIQkF4T21Cd1FyeTlRNU56UHM?oc=5)
+### [急増する乳がん、精密検査「どこで受けても同じ」ではありません！人生を左右する「医療機関選びの落とし穴」とは](https://news.google.com/rss/articles/CBMijgFBVV95cUxPc3d4RDhkamhETVRqdEZYS205NzFPdWlreWlMZzVOTVNNellMN1lJYklOMTNfNmFjaGlQamFQMDFtMlRwRXVzM2VxV0ZoY2tPLVk4MjRYMnNEeWJCTDAtdXNrcjAxYUwtZmQ1S2E5RnFvX2h2Q2tBa3AxUk1MenZ3bTJBRkl5M3JELU5JMDNn?oc=5)
+
+2026-12-27 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPc3d4RDhkamhETVRqdEZYS205NzFPdWlreWlMZzVOTVNNellMN1lJYklOMTNfNmFjaGlQamFQMDFtMlRwRXVzM2VxV0ZoY2tPLVk4MjRYMnNEeWJCTDAtdXNrcjAxYUwtZmQ1S2E5RnFvX2h2Q2tBa3AxUk1MenZ3bTJBRkl5M3JELU5JMDNn?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFByOXZXVmVEOWRSenFzV1BNTWtBWk52V05BN0RwTlhiT20yZ2JlNG9CZ0dqMDM5bEcwMXd2WlQ2V1RsWHoxOUVlUFRhQ0FfQkNzSzEwWllZR0Jtbkw5MjNVdEEydkltb1RVUTM0WmZJS3ROOFpLdnFrVU1KZmpTM0E?oc=5)
+
+---
+
+### [上島竜兵さん妻・広川ひかる、乳がん手術から4年…定期健診の結果を報告「昨日は、乳腺外来へ行って来ました」](https://news.google.com/rss/articles/CBMib0FVX3lxTE9Uc0VxYnlqejllTGtKRTZEb3gtcWxqUFFpeTQwZzdfSGd5WmlhV3UyNGc1aWJwcTdJOGNvRFIxRG13Q2tTMVVBLTFBRmlSZ2V5MjRfZ0tFNUZkOWFVZHpZT1QteG96RjI4OWRkTlVfYw?oc=5)
 
 2026-12-26 <span class="news-indication-tag">乳がん</span>
 
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1MZzY0M2VlSjFCbm9SMjZtc2R2MnhNbnJ1ZnlXdE5mM2RsMXBBNWZIQjZ0OG51ZlJSajMwQlpGVFlxNDN2QzFocm1qejVuOFljMWtmTVdsMWRrdnVFbXZpZjJKemhqTFFCZTV6bFVIQkF4T21Cd1FyeTlRNU56UHM?oc=5)
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTE9Uc0VxYnlqejllTGtKRTZEb3gtcWxqUFFpeTQwZzdfSGd5WmlhV3UyNGc1aWJwcTdJOGNvRFIxRG13Q2tTMVVBLTFBRmlSZ2V5MjRfZ0tFNUZkOWFVZHpZT1QteG96RjI4OWRkTlVfYw?oc=5)
+
+---
+
+### [不妊治療で乳がんになりやすい？閉経が早まる？医師が疑問に回答 (Hanasone)](https://news.google.com/rss/articles/CBMijgFBVV95cUxONFpsZm0wYk0xZjJhWlBPRmVKcXYweVNtbFY2dnc5WU9lWl84aEhmeGRsa2hYUVVFOVBITldRWENkUkFXMS1FUDlMSUFwUTNkV2lHaVJpcmI2SkVWQmYxV2N3dExzaVQ2ajJ3T0JmLVRmVjZFYnFSWG82N3NwWFVhU2JMWFBzY0dpaWpJbWln?oc=5)
+
+2026-12-26 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxONFpsZm0wYk0xZjJhWlBPRmVKcXYweVNtbFY2dnc5WU9lWl84aEhmeGRsa2hYUVVFOVBITldRWENkUkFXMS1FUDlMSUFwUTNkV2lHaVJpcmI2SkVWQmYxV2N3dExzaVQ2ajJ3T0JmLVRmVjZFYnFSWG82N3NwWFVhU2JMWFBzY0dpaWpJbWln?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1MZzY0M2VlSjFCbm9SMjZtc2R2MnhNbnJ1ZnlXdE5mM2RsMXBBNWZIQjZ0OG51ZlJSajMwQlpGVFlxNDN2QzFocm1qejVuOFljMWtmTVdsMWRrdnVFbXZpZjJKemhqTFFCZTV6bFVIQkF4T21Cd1FyeTlRNU56UHM?oc=5)
+
+---
+
+### [吉本新喜劇・浅香あき恵、乳がん公表 6年前に発覚も「墓場まで持っていこうって」…告白決断の理由を説明](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5md0JHN3hpSFFLenl2d0l4M2QtdnE2TjFocmxEOHlXX3RhelNUc0duVURHZ0tHc3BNVWxqa1NOYkRKcjNXTU9VMURMRWZYTFZjSXFwQno4NE1xM2dBaTI5Qmd1dW4tQ1k?oc=5)
+
+2026-12-26 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5md0JHN3hpSFFLenl2d0l4M2QtdnE2TjFocmxEOHlXX3RhelNUc0duVURHZ0tHc3BNVWxqa1NOYkRKcjNXTU9VMURMRWZYTFZjSXFwQno4NE1xM2dBaTI5Qmd1dW4tQ1k?oc=5)
+
+---
+
+### [画像 | 30代乳がん女性が母に言えなかった本音とは…《調査で判明》患者と家族"最期の希望"が3分の1で食い違い【医師に取材】](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WMDFvWnVkVlI3MGQ2MWtHNEJ4NnRsdktqLTdZUWZNX2NSYkplbkdUSnhzQVNIc0ViQTdsTC1GdDlsWkQzODlWdnBvTGZ2NUJEc2M2V2Izbw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [東洋経済オンライン](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WMDFvWnVkVlI3MGQ2MWtHNEJ4NnRsdktqLTdZUWZNX2NSYkplbkdUSnhzQVNIc0ViQTdsTC1GdDlsWkQzODlWdnBvTGZ2NUJEc2M2V2Izbw?oc=5)
+
+---
+
+### [画像・写真 乳がんは"標準治療"で進めたい作者…“強すぎる母”を説得する様子に「うちの母もこれ」と共感の声多数(29/32)](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PSm1KU1pGVkptZmhtbENSb1J4Q2s5YzBWU24zaDRIN3FncFZQbThkbXA5MnZXNktEci1KcElYdDVWV0ZWV0NWN19Tc3c1YkhPM3hQZVlJZVVJdw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [WEBザテレビジョン](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PSm1KU1pGVkptZmhtbENSb1J4Q2s5YzBWU24zaDRIN3FncFZQbThkbXA5MnZXNktEci1KcElYdDVWV0ZWV0NWN19Tc3c1YkhPM3hQZVlJZVVJdw?oc=5) · [WEBザテレビジョン](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NNm1hOS1LaFRZanhZaVEycVZRS1BJdWNLeUthdzFHVENzYV9rUWtNTG1UWUhjM1EydnQyeVFyaTF3cmNiS2FzSW1hSERXcklRaFZ0UE1jY2l0QQ?oc=5)
+
+---
+
+### [太田裕美さん死去、同い年で同じ乳がん経験者のアグネス・チャンが追悼 生前のやり取り明かす「『頑張ろうね！』と話し合って…」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FOTFER1NYSWJPVnM5VW43MW5LLUJ0cV9IbTJ0Y2YtWVVfS01DVzNNcXFpS1E0VnJrRHhpM1BtWXZWWUpLcW8yWXJ4bjVXM1NPYlhtbXpHYWtjS0NaTVhMeVEzVWsxYUE?oc=5)
+
+2026-12-26 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FOTFER1NYSWJPVnM5VW43MW5LLUJ0cV9IbTJ0Y2YtWVVfS01DVzNNcXFpS1E0VnJrRHhpM1BtWXZWWUpLcW8yWXJ4bjVXM1NPYlhtbXpHYWtjS0NaTVhMeVEzVWsxYUE?oc=5) · [山陽新聞](https://news.google.com/rss/articles/CBMidEFVX3lxTE1OQjVVVTZmeE41RHJqc0NrM3RZVGZwVUdKZVp2dUVMSTB1N3lCWjNiT2xuVXd5U2tzZWR0UXJTYm10MU9KZXN5b3NfaDBwUXNJb1ZaenNfZkhLeFRKZDJsWmxGUlptY3FnemZEN05HVVZQWEhE?oc=5)
+
+---
+
+### [3年間「良性」と言われ続けたのに「乳がんステージ５」！？年間300件以上の手術を手掛ける医師が指摘する「早期発見できなかった理由」｜6ページ目 - OTONA SALONE](https://news.google.com/rss/articles/CBMiSEFVX3lxTE8zamlOMVQwRklvTWd5ZVpVb3NPRjdsa2N0YjJMeFIxV0FTeUNqdG44UDdwcUZlRHBlT1UyeVU3YUxjZUdNRXRHeg?oc=5)
+
+2026-12-26 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [OTONA SALONE](https://news.google.com/rss/articles/CBMiSEFVX3lxTE8zamlOMVQwRklvTWd5ZVpVb3NPRjdsa2N0YjJMeFIxV0FTeUNqdG44UDdwcUZlRHBlT1UyeVU3YUxjZUdNRXRHeg?oc=5)
+
+---
+
+### [199病院は乳がんのスクリーニングとインターベンションに最新技術を応用](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQenJ0a2hqX1pMU0tMV2dfYS1sTVZ6SzBBTlZxdDJ0a3ZoYVdlazk2azhOc3A2bHVGd2VoU2tTQmJ6V0NjNWdFU1BSaDUzR2ZSWm5adHRGYlZrOFpWNzg4TUdxYlhQRWVoeC00cFdmNm1MdTBEZ3ZVWTZPdkpDemxNMGNndzI5MDBpUklBY1d5MnVvQ2JaeUM5NHphMkhTQkxYd1ZheHZvLVFrRnVsZExqY0N0NXNVUTBVN2lzdGludko?oc=5)
+
+2026-12-25 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [Laodong.vn](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQenJ0a2hqX1pMU0tMV2dfYS1sTVZ6SzBBTlZxdDJ0a3ZoYVdlazk2azhOc3A2bHVGd2VoU2tTQmJ6V0NjNWdFU1BSaDUzR2ZSWm5adHRGYlZrOFpWNzg4TUdxYlhQRWVoeC00cFdmNm1MdTBEZ3ZVWTZPdkpDemxNMGNndzI5MDBpUklBY1d5MnVvQ2JaeUM5NHphMkhTQkxYd1ZheHZvLVFrRnVsZExqY0N0NXNVUTBVN2lzdGludko?oc=5)
 
 ---
 
@@ -452,86 +532,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [日経Gooday](https://news.google.com/rss/articles/CBMihwFBVV95cUxOMmZWVVFBNklkRnM1NUp1VVg2NVZxdFN4ZG9vd195SWszQjJjYndDMXo0VGNXbGtyal9TUS1jSnBLbFQyUmFEMUpCeDBidGRYS05Hb2szYmRZUzZfM2t1NXhoNG1COTJEX2F3VDhfLUpnNFlUSTExbWFGVk1mcDd6Yk5HNkhPRDg?oc=5)
-
----
-
-### [＜終了：事前調査＞胃がん患者さんへ アンケート内容の事前確認にご協力ください](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDSGNvRng1Y2FBai1jZFNOUEJBT1JYTW1LbnRoSHJQMDJWZXZOTjczTUNWSmc3dWRtVHdoNjA3U3Y5cWptMThndjZNSTVCRlpaZFE?oc=5)
-
-2026-12-16 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">胃がん</span>
-
-<span class="news-basis">対応：「胃がん」→ 既存の適応症</span>
-
-出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDSGNvRng1Y2FBai1jZFNOUEJBT1JYTW1LbnRoSHJQMDJWZXZOTjczTUNWSmc3dWRtVHdoNjA3U3Y5cWptMThndjZNSTVCRlpaZFE?oc=5)
-
----
-
-### [レビー小体型認知症研究の第一人者が「バリウム検査」を疑問視する理由　「胃がんの有無を調べるなら、より早く確実な胃カメラ検査を受けます」](https://news.google.com/rss/articles/CBMifEFVX3lxTE1QRHBNQ2RWVV9FTFlURUUxU3J1YzRmcmFhTFQ0TG1IMnR0NXdTOG04cmJXOWNOaTNuelBVNFNVdVE2VnlxQ3g0dThSM2pKcF9Mb3BSa0VDX25vSlR0c1dkRWtGUWhDUXJwN1RIQUppdzljTGlMOUotcVdpT0rSAYIBQVVfeXFMT0FaZ01rblNpWlZ3UmdFR0kzYU5BT0t5NkFWUFZmNTBTdVQ1ZzQzbTlfTEc0eC03S3cya1d5Wkd6anRWanA5a1hVYzJkNHloZzVGekpsNGFRQXVGTHNWcGgwMjFDc1pXVXpDUHBRdzFoRDZlZkJKMnVlR1VEUFNCODBHUQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">胃がん</span> <span class="news-indication-tag">レビー小体型認知症</span>
-
-<span class="news-basis">対応：「胃がん」→ 既存の適応症</span>
-
-出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE1QRHBNQ2RWVV9FTFlURUUxU3J1YzRmcmFhTFQ0TG1IMnR0NXdTOG04cmJXOWNOaTNuelBVNFNVdVE2VnlxQ3g0dThSM2pKcF9Mb3BSa0VDX25vSlR0c1dkRWtGUWhDUXJwN1RIQUppdzljTGlMOUotcVdpT0rSAYIBQVVfeXFMT0FaZ01rblNpWlZ3UmdFR0kzYU5BT0t5NkFWUFZmNTBTdVQ1ZzQzbTlfTEc0eC03S3cya1d5Wkd6anRWanA5a1hVYzJkNHloZzVGekpsNGFRQXVGTHNWcGgwMjFDc1pXVXpDUHBRdzFoRDZlZkJKMnVlR1VEUFNCODBHUQ?oc=5)
-
----
-
-### [「乳がん」の手術と同時に乳房を再建できる？再建の“2つのタイミング”と選び方 (2026年12月16日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5WkZJNUx0UU50R0J1SEV2aWloeXFPQVVQMW8yLTFZbE5NNTFCbmRmZXV3bHRTM05lLWFYMm1nSThKd1U5eVctNmFVbDhIcG9LbWdXZy1MMlZ5VmR3cEE?oc=5)
-
-2026-12-16 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5WkZJNUx0UU50R0J1SEV2aWloeXFPQVVQMW8yLTFZbE5NNTFCbmRmZXV3bHRTM05lLWFYMm1nSThKd1U5eVctNmFVbDhIcG9LbWdXZy1MMlZ5VmR3cEE?oc=5)
-
----
-
-### [“切らない乳がん治療”開始から1年 体への負担少も…保険適用外「選択肢の一つに」（TOKYO MX）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5oYktSU0ViWkVKQ0ljM2N1MXNQMGlwSUpMbEY2cFpHY2txcmVIZ0Zic0xsYUlRY3BRQkkxTy1pS1o4OFZGSzhPc0c1NWVOcDR4OVFFaW8zZGtYcklBc1Q0ejBfb2paZVRobDhUS3E1YWhHckRjcVlUNVR4UFlCT2M?oc=5)
-
-2026-12-16 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5oYktSU0ViWkVKQ0ljM2N1MXNQMGlwSUpMbEY2cFpHY2txcmVIZ0Zic0xsYUlRY3BRQkkxTy1pS1o4OFZGSzhPc0c1NWVOcDR4OVFFaW8zZGtYcklBc1Q0ejBfb2paZVRobDhUS3E1YWhHckRjcVlUNVR4UFlCT2M?oc=5)
-
----
-
-### [『慢性胃炎』の主な原因は“ピロリ菌”？ 進行すると胃がんリスクが高まる理由と受診の目安を医師が解説 (メディカルドック)](https://news.google.com/rss/articles/CBMijgFBVV95cUxQN084VXZ0Ri1nTE0wTFhuRWRyYlFXZXcyWnV6bE5lblFrN3pWaEkzemxrZ2UwcVd6QTJYYTRPSkRwN29PS3UzMFdiUlEtODNTNlVySEdnWEdPdzUyMGhYTVRBbHd2ckY5VkhWUll0SGpRTUh3eTd0YndaWHEtOWFaUmRPLWR2Tm1lY1VHY1NR?oc=5)
-
-2026-12-15 <span class="news-indication-tag">胃がん</span> <span class="news-indication-tag">胃炎</span>
-
-<span class="news-basis">対応：「胃がん」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxQN084VXZ0Ri1nTE0wTFhuRWRyYlFXZXcyWnV6bE5lblFrN3pWaEkzemxrZ2UwcVd6QTJYYTRPSkRwN29PS3UzMFdiUlEtODNTNlVySEdnWEdPdzUyMGhYTVRBbHd2ckY5VkhWUll0SGpRTUh3eTd0YndaWHEtOWFaUmRPLWR2Tm1lY1VHY1NR?oc=5)
-
----
-
-### [60歳の患者に対する乳がん手術と同時乳房再建手術。](https://news.google.com/rss/articles/CBMioAFBVV95cUxOcHh6S2VlR0Qyc1hMcllXaVlIUGQ5Xy1ITlloZ0FjYTZwYU5ZQnd4UmxQb3U4UXNuY29BbHFmNFdNRmwwdVB5YVNrTXhDSHVPRHlnOEt2Vi02M3l6emlTbHdRV25KTGhfXzlfN3M4eWxsTGpWQjdyMlRtUks3cnhCWUhrVEM0ZV9nTzNXOVVmSF9vRjJlcGRCUWItUDE1Q2U5?oc=5)
-
-2026-12-15 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxOcHh6S2VlR0Qyc1hMcllXaVlIUGQ5Xy1ITlloZ0FjYTZwYU5ZQnd4UmxQb3U4UXNuY29BbHFmNFdNRmwwdVB5YVNrTXhDSHVPRHlnOEt2Vi02M3l6emlTbHdRV25KTGhfXzlfN3M4eWxsTGpWQjdyMlRtUks3cnhCWUhrVEM0ZV9nTzNXOVVmSF9vRjJlcGRCUWItUDE1Q2U5?oc=5)
-
----
-
-### [乳房温存手術を予定する乳癌患者に対する術前MRI追加はOSやRFSの有意な延長を認めず、ブラジルのRCTより【SABCS 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUmZZMkF6TXVmRVRTYzM5N1JZWGFZOVdPWWg3dVRLZGRhNDhqWExuYWZKZWxuS1JkYi1SN0lnenRVaDZYZTZmc3N0UWFBSHN3bXVmZ1g2SUNqZXNNeDd4QnhEenA4Z0tCWUhiWUc4NWpFckg2bTRscTA5MUp0YUp0QmdaclpLZ0Yz?oc=5)
-
-2026-12-15 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
-
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUmZZMkF6TXVmRVRTYzM5N1JZWGFZOVdPWWg3dVRLZGRhNDhqWExuYWZKZWxuS1JkYi1SN0lnenRVaDZYZTZmc3N0UWFBSHN3bXVmZ1g2SUNqZXNNeDd4QnhEenA4Z0tCWUhiWUc4NWpFckg2bTRscTA5MUp0YUp0QmdaclpLZ0Yz?oc=5)
-
----
-
-### [平均的な乳腺密度でマンモグラフィー陰性の女性に対する追加MRI検査が乳癌検出に有用な可能性【SABCS 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLU9JVUs3NUVUdUhFWEFkWExUR2Ntd3lCNjJaTU5hNHo0Y2FydEFycG9EU1Z2SEMybm5WcEFnNktuNzVrQ0FkQXZkT19UNXhfQzUyRjU2OG5EMzFRQ0VESjRuTEdlV1JHVU1vMmFTR1hYeGFxdkp0UnU4R2Z6anV2dlZIaVN6MjZp?oc=5)
-
-2026-12-15 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
-
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLU9JVUs3NUVUdUhFWEFkWExUR2Ntd3lCNjJaTU5hNHo0Y2FydEFycG9EU1Z2SEMybm5WcEFnNktuNzVrQ0FkQXZkT19UNXhfQzUyRjU2OG5EMzFRQ0VESjRuTEdlV1JHVU1vMmFTR1hYeGFxdkp0UnU4R2Z6anV2dlZIaVN6MjZp?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="エプジコム配合錠（選） に関するニュースは？">
-<strong>エプジコム配合錠（選）</strong> には現在 <strong>15 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
+<strong>エプジコム配合錠（選）</strong> には現在 <strong>14 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/lamivudine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（15 件）
+## 関連ニュース（14 件）
 
 ### [「HIV感染症」の初期症状は風邪に似ている？検査を受ける時期と結果が出るまでの流れ (2026年12月22日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OY255NWJhbm9XZXl4QWo0bW5LX0t0M0RJa3VjRk1NSlZqejRlYlVZMGlkNEpnaFF3S2Z4a3dDVmQ3WG0xZmU5dGpqVTAwM3VsY0YxN0JqNXNtb3VHVFE?oc=5)
 
@@ -176,16 +176,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">対応：「エイズ」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBvT3JDc3ZjWW1kRnlXQkVMWXlWVURfT2UzUUttNDNhdWtlQXk1NVg3VlpqMVJxajZjQzhlOFVkb3ByQXJLNzEyOUM2U29BNE12YUN2Nk4yTUpVTHBQVUN3aE0wd0FUaTE4Zy04T0VWWHlicFlLcHhGel9qTnliVVk?oc=5)
-
----
-
-### [HIV・梅毒検査500円で 12月1日 世界エイズデー 来月25日まで、沖縄県内6カ所](https://news.google.com/rss/articles/CBMiYEFVX3lxTE4taUZFTVhMRVh2SUwwcy1uYkc4d0llemVmSHJBZVR2aXpCY0JxOWNNTS1qNEw1MktaZWZhNTZxUTMwUlRPd2tUV0JDSkRWVEw4OG0wbi01X19Tczd0S3BOaw?oc=5)
-
-2026-11-27 <span class="news-indication-tag">エイズ</span>
-
-<span class="news-basis">対応：「エイズ」→ 既存の適応症</span>
-
-出典: [琉球新報デジタル](https://news.google.com/rss/articles/CBMiYEFVX3lxTE4taUZFTVhMRVh2SUwwcy1uYkc4d0llemVmSHJBZVR2aXpCY0JxOWNNTS1qNEw1MktaZWZhNTZxUTMwUlRPd2tUV0JDSkRWVEw4OG0wbi01X19Tczd0S3BOaw?oc=5)
 
 ---
 

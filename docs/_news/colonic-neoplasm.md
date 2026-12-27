@@ -33,6 +33,14 @@ last_modified_at: 2026-12-27
 
 ## 関連ニュース（50 件）
 
+### [進行した大腸がんで闘病したり、亡くなったりするのを避けるには、毎年の便潜血検査に内視鏡検査…利用できる医療体制はあるのだから](https://news.google.com/rss/articles/CBMibkFVX3lxTE12MXI3MkNhMHdMbE94dEV2cUFjZklVdkNEUGFuVnVXT0pOWDZQTmpCSDJ6cFRhaHpRT1dnRURUZmV1NWUzb3dOQTM2MngxVmlwaGw1NmRDaHJEN09oZW95V2FiMXBNN1dtXzFoT0hB?oc=5)
+
+2026-12-27
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMibkFVX3lxTE12MXI3MkNhMHdMbE94dEV2cUFjZklVdkNEUGFuVnVXT0pOWDZQTmpCSDJ6cFRhaHpRT1dnRURUZmV1NWUzb3dOQTM2MngxVmlwaGw1NmRDaHJEN09oZW95V2FiMXBNN1dtXzFoT0hB?oc=5)
+
+---
+
 ### [17歳の患者の症例に基づき、医師たちは大腸がんの心配は中年になるまで待つべきではないと警告している。](https://news.google.com/rss/articles/CBMirwFBVV95cUxNZlU3dTNIMXRJNkJsZzNJTEtFOTlscEp0TVhlbzhaaWhWdnZYSkRTTHFKVjZNM3ZrSmdKeG01U2h2RURzbkhxRURNd2hmTXNJdUxGSVl6end2ZGptRkZNYXdJT2R5Mkd4NHVrTzUtc3RRNlhtWktUdHg4VVpjczdiQlBBUHZDdDZwbkhXc0VNcUx6UmhyMHFjc1ZId3FNb0d5THlpV05NNU1rc0NQaFlJ?oc=5)
 
 2026-12-25
@@ -422,14 +430,6 @@ last_modified_at: 2026-12-27
 2026-12-14
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oMFlPWDdwb0pKWmpiSklDMDRFUkN4QVZiTVRRYnNvZzlPNk5sUUpsUHRTcTJhWUZ5cFM2TTZuNHNCMFB0TTFHNHU3V1NLMUJfZ1FLdVpMNjcyWXg2LWc?oc=5)
-
----
-
-### [結腸がん再発率、死亡率を下げる ナッツは「最強の健康食」 (1/2)](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5xS2d3RnR1UGRTa253bFd5bDU1U19Wd3VwN05ha3NWRzZBRVoxRzFneTRvb2NDRURkOFhoTUpRZExDV3BRNkY0?oc=5)
-
-2026-12-14
-
-出典: [介護ポストセブン](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5xS2d3RnR1UGRTa253bFd5bDU1U19Wd3VwN05ha3NWRzZBRVoxRzFneTRvb2NDRURkOFhoTUpRZExDV3BRNkY0?oc=5)
 
 ---
 

@@ -43,6 +43,16 @@ last_modified_at: 2026-12-27
 
 ## 関連ニュース（50 件）
 
+### [進行した大腸がんで闘病したり、亡くなったりするのを避けるには、毎年の便潜血検査に内視鏡検査…利用できる医療体制はあるのだから](https://news.google.com/rss/articles/CBMibkFVX3lxTE12MXI3MkNhMHdMbE94dEV2cUFjZklVdkNEUGFuVnVXT0pOWDZQTmpCSDJ6cFRhaHpRT1dnRURUZmV1NWUzb3dOQTM2MngxVmlwaGw1NmRDaHJEN09oZW95V2FiMXBNN1dtXzFoT0hB?oc=5)
+
+2026-12-27 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肝臓がん</span> <span class="news-indication-tag">大腸がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMibkFVX3lxTE12MXI3MkNhMHdMbE94dEV2cUFjZklVdkNEUGFuVnVXT0pOWDZQTmpCSDJ6cFRhaHpRT1dnRURUZmV1NWUzb3dOQTM2MngxVmlwaGw1NmRDaHJEN09oZW95V2FiMXBNN1dtXzFoT0hB?oc=5)
+
+---
+
 ### [ゲアン省における無傷甲状腺​​がん手術技術の適用。](https://news.google.com/rss/articles/CBMingFBVV95cUxNd2JCYVBKeVhNX19xUVpnaWIxcjlXTm1Gcnp2azhhSUljYXlzZ0RUUGRzS3dSaEFael9OLWZ1V0NtbFlMd1dYZkZCTlh0Ulk1UFpOUXplZ2ZjYUNEWktMaDIxaUhaTk1waWdtbmFPdjlVOGc2Y3JDOGFFTlV3aUx4SG95aUVDWUZWeGRHRUdVajNHVjR5TklXN2FrbGtOdw?oc=5)
 
 2026-12-27 <span class="news-indication-tag">がん</span>
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">対応：「がん」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
 
 出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiggFBVV95cUxQTzkyd2NsRDNBMVhzby1DNFdhdFJiaWFWT1RwUUhpU2prQ3hNZzBzWWFqVUp2Rmk0aVk4cVZuNE9INXE4TzZtWURKYWpwZTNZdEItS2Z5eXpyM0NPZGlIdm0wVjZXVmNyOUNsZXg2dVBScEJXbng2YTJIVklfOFFRZDFB?oc=5)
-
----
-
-### [5位は肝臓がん､2位は大腸がん…現役医師が解説｢日本人の命を奪うがん｣ワースト5で唯一増え続けている部位](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JcW45TnZHWWJUYmhsbXB1b2VyU29QV3R5a1pISGlsejV3cml5Nk40OUdUWVF1Z19PVXBJSm1WOURES09ia2xuOWhPYl9SWDNfUXdYeWJ6dkxodC15bGozakNtNXh6VWtmd0VRYzVnSVF1a3NPVF96STdia1R5RHc?oc=5)
-
-2026-12-23 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肝臓がん</span> <span class="news-indication-tag">大腸がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JcW45TnZHWWJUYmhsbXB1b2VyU29QV3R5a1pISGlsejV3cml5Nk40OUdUWVF1Z19PVXBJSm1WOURES09ia2xuOWhPYl9SWDNfUXdYeWJ6dkxodC15bGozakNtNXh6VWtmd0VRYzVnSVF1a3NPVF96STdia1R5RHc?oc=5) · [ニコニコニュース](https://news.google.com/rss/articles/CBMidkFVX3lxTE9KQXZOdllPVFNVS21MX1VTc09WamNrRzVIbXptOGIyd2hWblpibnRPTEp1VERhNVRTbno5a0NudVJ4SHZvQnZuaEViUDd3OU16RkZtVDFHNWJ6UUxMU0Y1a3hYY1VLRkZTZVhtaTFXSDNGY3E4SHc?oc=5)
 
 ---
 

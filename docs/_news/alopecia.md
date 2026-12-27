@@ -3,9 +3,9 @@ layout: default
 title: "脱毛症 (alopecia) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "脱毛症 (alopecia) に関する健康ニュース。ニュース 11 件、関連医薬品 6 件。"
+description: "脱毛症 (alopecia) に関する健康ニュース。ニュース 12 件、関連医薬品 6 件。"
 permalink: /news/alopecia/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # 脱毛症 (alopecia) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="脱毛症 (alopecia) に関するニュースは？">
-<strong>脱毛症 (alopecia)</strong> には現在 <strong>11 件</strong>の関連ニュースと 6 件の関連医薬品があります。
+<strong>脱毛症 (alopecia)</strong> には現在 <strong>12 件</strong>の関連ニュースと 6 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,15 @@ last_modified_at: 2026-12-25
 </ul>
 </div>
 
-## 関連ニュース（11 件）
+## 関連ニュース（12 件）
+
+### [アンドロゲン脱毛症は男性ホルモンや代謝の健康が主な原因に](https://news.google.com/rss/articles/CBMickFVX3lxTE92VGhmMXRTcnpPSzRBdUFLNkRjdlhZUTItVVlQc0Fod2hCQ2pNN3ZCZFhMamstTjN6YkNnbUxwd2RjSlNKQ1RmYVR2bUpXSnk3WXF3Wm9fX2FfbGtRUE1oSEotRUlqbnJRQ1JYeFBWTXEzQQ?oc=5)
+
+2026-12-26
+
+出典: [www.famtimes.co.kr](https://news.google.com/rss/articles/CBMickFVX3lxTE92VGhmMXRTcnpPSzRBdUFLNkRjdlhZUTItVVlQc0Fod2hCQ2pNN3ZCZFhMamstTjN6YkNnbUxwd2RjSlNKQ1RmYVR2bUpXSnk3WXF3Wm9fX2FfbGtRUE1oSEotRUlqbnJRQ1JYeFBWTXEzQQ?oc=5)
+
+---
 
 ### [PLAGUES・深沼元昭、脱毛症公表後の経過を報告「焦らず回復を待ちます」 血液検査を受けるも原因は不明](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Uc05MQVNaTmJ5UWtVTzNVbERKa3R6OUxfdm40MUgxVWVKcHZfSU5fQ2dDemQzZVZrZVBBN2VVQlYycW96VmN2ZHhYRy1KbjhqVjFNUW5SUV9GcEluVXdYTU1Ndlg?oc=5)
 

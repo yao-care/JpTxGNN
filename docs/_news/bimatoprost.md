@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Bimatoprost に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/bimatoprost/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Bimatoprost 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Bimatoprost に関するニュースは？">
-<strong>Bimatoprost</strong> には現在 <strong>29 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Bimatoprost</strong> には現在 <strong>30 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/bimatoprost/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（29 件）
+## 関連ニュース（30 件）
+
+### [アンドロゲン脱毛症は男性ホルモンや代謝の健康が主な原因に](https://news.google.com/rss/articles/CBMickFVX3lxTE92VGhmMXRTcnpPSzRBdUFLNkRjdlhZUTItVVlQc0Fod2hCQ2pNN3ZCZFhMamstTjN6YkNnbUxwd2RjSlNKQ1RmYVR2bUpXSnk3WXF3Wm9fX2FfbGtRUE1oSEotRUlqbnJRQ1JYeFBWTXEzQQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">脱毛症</span>
+
+<span class="news-basis">対応：「脱毛症」→ 予測適応症「脱毛症 (alopecia)」（L5）</span>
+
+出典: [www.famtimes.co.kr](https://news.google.com/rss/articles/CBMickFVX3lxTE92VGhmMXRTcnpPSzRBdUFLNkRjdlhZUTItVVlQc0Fod2hCQ2pNN3ZCZFhMamstTjN6YkNnbUxwd2RjSlNKQ1RmYVR2bUpXSnk3WXF3Wm9fX2FfbGtRUE1oSEotRUlqbnJRQ1JYeFBWTXEzQQ?oc=5)
+
+---
 
 ### [［一条ゆかりさん］緑内障（１）目を酷使 初診で切開術](https://news.google.com/rss/articles/CBMibkFVX3lxTE1HOF9jblk2djFXM0ZGb0N6SmtMbXhxSVVuSEJMdTNWUWtfUHR6RDNYNF8tWUY5TnpTRjJTeFVBUllwUThjNVY2QmdKLW9wTnNBdGdEcjhlWGZCRWtjNVI1M2VRR1NuYkJFNTBlYlpB?oc=5)
 

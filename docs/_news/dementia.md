@@ -108,7 +108,7 @@ last_modified_at: 2026-12-27
 
 2026-12-23
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb3RQQXVXSjJPUjZzLW0zSHhVSXBhYWxLbXp6aGtzNmdwdWVNbnFJSVF0TFpBcGtoZkdhc1RKQm9UV3dpMWVaWnJxR0pVMmdoVUg4VUUySFFDRGVRUGk0NjlKZ2dpRFJLRnpLMFdWVXkzWlV4dkptU2lZSGlDMDZqYTNZX1dScG5f?oc=5)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb3RQQXVXSjJPUjZzLW0zSHhVSXBhYWxLbXp6aGtzNmdwdWVNbnFJSVF0TFpBcGtoZkdhc1RKQm9UV3dpMWVaWnJxR0pVMmdoVUg4VUUySFFDRGVRUGk0NjlKZ2dpRFJLRnpLMFdWVXkzWlV4dkptU2lZSGlDMDZqYTNZX1dScG5f?oc=5) · [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5xMEtNMVVQcFBVLW45aVdVQm5mY1kzNDlaYlh2enFDU1p6WWNOU2o4QVF1X3FVUThZTWJxR05nWjhfS1JmZmoyNXVCRk5IMUFXSmVYU3VVcDZ4UGdZUmJPY0NpZ0UyWTFQLTA2RVRn?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMihgFBVV95cUxPbG4tYjZJN3VHeTc5MXpGc2tjaXlfWWdITjI5Tzc5YkYtN0NiZmlxOVdSbUFoYXk1dlF6MWJLRjRQX2lMR1R6X296VFBCa1ZKQTY1ZUlXbHZFdXBoNHQzNmpXa2IxU1hzVEZuYXRLalVZOXNlSHc1dFNralRtUTdXN0E0dm1HUdIBggFBVV95cUxQZHZWSlJJa0FfRlotengxN0E3Q3F3NVkzb2lkbDdyaE4xTWtuWjUwaWJBZWxxNjRaS3pmVXJGVjRzd245d2JrcFZpa29IQWZIMWR0TVRCWDAxeTFyLTV0STR3djRJT29ldEpQQlJaSFhaY08xNFBVN01paWJGc2tHRkR3?oc=5)
 
 ---
 
@@ -125,6 +125,14 @@ last_modified_at: 2026-12-27
 2026-12-23
 
 出典: [PR TIMES](https://news.google.com/rss/articles/CBMia0FVX3lxTE9lVF90dC1jMnMxUlFoMW1QNEJPUVpsMzdoLW1PdVctWFdzaEJwMDJEV2dCSExQUXMybGpXeXk1bHdkQlhjVHBqbDc4ckdleEtJNGZwc3N4dGJFMDk2WTVuaGhrYUNiN09jT0ZB?oc=5)
+
+---
+
+### [【介護福祉士国家試験】「認知症の理解」の基本情報と勉強法](https://news.google.com/rss/articles/CBMibEFVX3lxTE5EaUdOcVJSZlQ1RTVUTUx4QXFkdUgzWVg3d3hpcTRRVXBLRmFEdHFMeUhVdFg5dG5ldUUwTy1zXzhIWXctMWhkS0F5blROdjY2WnZuM3hPVWVMWXJHRTVIUXJlVVM5U0t1UDYwWA?oc=5)
+
+2026-12-22
+
+出典: [アガルートアカデミー](https://news.google.com/rss/articles/CBMibEFVX3lxTE5EaUdOcVJSZlQ1RTVUTUx4QXFkdUgzWVg3d3hpcTRRVXBLRmFEdHFMeUhVdFg5dG5ldUUwTy1zXzhIWXctMWhkS0F5blROdjY2WnZuM3hPVWVMWXJHRTVIUXJlVVM5U0t1UDYwWA?oc=5)
 
 ---
 
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-27
 2026-12-09
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWb0t4ZkN4dFJSa290Z3FLMzlvdkZKcEktTGFOMF9lZkVuWHVWS3RxdlExZnBWRFgzYmdGRTNnaTBLUndMTVRLdjZERmxJSXVfQl9NaWRLUmM2d01ROWRJ?oc=5)
-
----
-
-### [認知症ご本人・丹野智文さんの日常に密着したドキュメンタリー映画『オレンジ・デイズ』が完成、全国1,000回の上映会を目指す - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTFA3Tmtacy1UNXBPS3VIdFJiZ0tOdGFpRExxNXpEaFA2cWZPWG1vNjFBRmIzNzR2MjJXVW5VWkRINXFEQTBmelMtZWxlWHNOTURfSkJQU1llcWR6blRnWUhaeW0zY2lUamZrVkE?oc=5)
-
-2026-12-09
-
-出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTFA3Tmtacy1UNXBPS3VIdFJiZ0tOdGFpRExxNXpEaFA2cWZPWG1vNjFBRmIzNzR2MjJXVW5VWkRINXFEQTBmelMtZWxlWHNOTURfSkJQU1llcWR6blRnWUhaeW0zY2lUamZrVkE?oc=5)
 
 ---
 

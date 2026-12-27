@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Estazolam に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/estazolam/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Estazolam 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Estazolam に関するニュースは？">
-<strong>Estazolam</strong> には現在 <strong>37 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>Estazolam</strong> には現在 <strong>39 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,47 @@ last_modified_at: 2026-12-25
 <p><a href="{{ '/drugs/estazolam/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（37 件）
+## 関連ニュース（39 件）
+
+### [ニトリのマットレスで長年の不眠症が解決](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2MlNQTGpLYkJpZmt0RE50TWZwalVSLW9hcnBvYUxNZ3BDSlJLQWdfUkduUk9McHNDRjdrWnRNN3RxU0thVjZBVGtQOF96RHBmUl8zSThnUlo4N2JJcS1j?oc=5)
+
+2026-12-27 <span class="news-indication-tag">不眠症</span>
+
+<span class="news-basis">対応：「不眠症」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2MlNQTGpLYkJpZmt0RE50TWZwalVSLW9hcnBvYUxNZ3BDSlJLQWdfUkduUk9McHNDRjdrWnRNN3RxU0thVjZBVGtQOF96RHBmUl8zSThnUlo4N2JJcS1j?oc=5)
+
+---
+
+### [ニトリのマットレスで長年の不眠症が解決 (2026年12月27日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE16cy1HVm5Dazg1YmZ0NTQyS1lUcDZzVjJFeXQzVmJZWXR6UnUtblRiVzd0MExscXRFTmJNeDd3YXlZQTB3OE10RU9tSElVNlZKb0hYcGNZTXBjM2pqNnc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">不眠症</span>
+
+<span class="news-basis">対応：「不眠症」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE16cy1HVm5Dazg1YmZ0NTQyS1lUcDZzVjJFeXQzVmJZWXR6UnUtblRiVzd0MExscXRFTmJNeDd3YXlZQTB3OE10RU9tSElVNlZKb0hYcGNZTXBjM2pqNnc?oc=5)
+
+---
+
+### [画像3 / 8＞不眠症の人が「コールドスリープ」に挑戦…!!眠れない＆設定温度も間違えられ「ただの寒い空間」という悲劇【作者に訊く】](https://news.google.com/rss/articles/CBMibkFVX3lxTE13VExXVmJxTkxvTHBPMnpOTkFXOGxBelF5Qk85a09IRHpIMEZaaXU4Vk1keG1ZN2xnbHhDU3VzN0RLUEZCeEdpYkRGczRVUmp1cm1WaWh4YVZkdld2c0J4Y290SHR0eW04UkJKMGRn?oc=5)
+
+2026-12-27 <span class="news-indication-tag">不眠症</span>
+
+<span class="news-basis">対応：「不眠症」→ 既存の適応症</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE13VExXVmJxTkxvTHBPMnpOTkFXOGxBelF5Qk85a09IRHpIMEZaaXU4Vk1keG1ZN2xnbHhDU3VzN0RLUEZCeEdpYkRGczRVUmp1cm1WaWh4YVZkdld2c0J4Y290SHR0eW04UkJKMGRn?oc=5)
+
+---
+
+### [画像47 / 55＞帰宅すると壁から女子大生が…!!不眠症のサラリーマンと空腹女が足りないものを補いあう奇妙でやさしい物語【作者に聞いた】](https://news.google.com/rss/articles/CBMibkFVX3lxTE1iRHVlbG9ya2l4TWx1Yk5FbE9xY2V5TzBFSDQ2Ynd6c09JSUNFanRhei1XX2ZXUVpSc3hTdnRYQkpyc1hIc3lDQXgwRTlOeFhNc3FPQXFnTWJrZm9BLTlxcHExbTlrcDJkSXZObHF3?oc=5)
+
+2026-12-26 <span class="news-indication-tag">不眠症</span>
+
+<span class="news-basis">対応：「不眠症」→ 既存の適応症</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1iRHVlbG9ya2l4TWx1Yk5FbE9xY2V5TzBFSDQ2Ynd6c09JSUNFanRhei1XX2ZXUVpSc3hTdnRYQkpyc1hIc3lDQXgwRTlOeFhNc3FPQXFnTWJrZm9BLTlxcHExbTlrcDJkSXZObHF3?oc=5)
+
+---
 
 ### [睡眠障害治療市場―2026年～2034年の世界市場規模、シェア、動向および成長に関するレポート](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwSzFXMEI5UWlmbUlHUWRMdGZvY2lBd1lQZ1hJdEZsdTU0U1Z1NDVSbm1QRW1DWU9jWDBnUnFUVEt6eEQzemxGRDAxZEdPZw?oc=5)
 
@@ -63,16 +103,6 @@ last_modified_at: 2026-12-25
 
 ---
 
-### [画像3 / 8＞不眠症の人が「コールドスリープ」に挑戦…!!眠れない＆設定温度も間違えられ「ただの寒い空間」という悲劇【作者に訊く】](https://news.google.com/rss/articles/CBMibkFVX3lxTE13VExXVmJxTkxvTHBPMnpOTkFXOGxBelF5Qk85a09IRHpIMEZaaXU4Vk1keG1ZN2xnbHhDU3VzN0RLUEZCeEdpYkRGczRVUmp1cm1WaWh4YVZkdld2c0J4Y290SHR0eW04UkJKMGRn?oc=5)
-
-2026-12-23 <span class="news-indication-tag">不眠症</span>
-
-<span class="news-basis">対応：「不眠症」→ 既存の適応症</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE13VExXVmJxTkxvTHBPMnpOTkFXOGxBelF5Qk85a09IRHpIMEZaaXU4Vk1keG1ZN2xnbHhDU3VzN0RLUEZCeEdpYkRGczRVUmp1cm1WaWh4YVZkdld2c0J4Y290SHR0eW04UkJKMGRn?oc=5)
-
----
-
 ### [「睡眠障害」は放置すると危険？日中の不調を招く“中途覚醒”の原因](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTX1JydTlfVkk4UkF3WGM5YjdOWWF1ckJRczAyZUxPWmZUa2cwTWRROXhJMkVhMm5wdXhTQTF5a1ZhU2JHSVBzeDFjMk83OGJvbnlVejE1M0FDRC1nZHQw?oc=5)
 
 2026-12-23 <span class="news-indication-tag">睡眠障害</span>
@@ -90,16 +120,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「不眠症」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNjVFS0dNT181czJBR1hKc21jRGllLU5SWHFfbGliNUM4d3dxdm9mMmx1MHp5Y3J1UG5BcUR5eE5EZmpleUxjdUE0ZTd1Rnc0Y1pmaXRvVVdtOEVNakluckdqNWk0RjRUZWlEZzVwd0VicWR6am02eXVicE1QYTVVdm1BNVRFRE9RZG9mVXZ3?oc=5) · [ナタリー](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9vbzkyN0Fkb1MxeW9aa3JDcktkZnFOX1VuZzRxNC1wQXlyZjJGanNERXJVMUpBbDdUYVE5bnI1YU5zSHRXRW1kREdsOW0?oc=5)
-
----
-
-### [画像47 / 55＞帰宅すると壁から女子大生が…!!不眠症のサラリーマンと空腹女が足りないものを補いあう奇妙でやさしい物語【作者に聞いた】](https://news.google.com/rss/articles/CBMibkFVX3lxTE1iRHVlbG9ya2l4TWx1Yk5FbE9xY2V5TzBFSDQ2Ynd6c09JSUNFanRhei1XX2ZXUVpSc3hTdnRYQkpyc1hIc3lDQXgwRTlOeFhNc3FPQXFnTWJrZm9BLTlxcHExbTlrcDJkSXZObHF3?oc=5)
-
-2026-12-23 <span class="news-indication-tag">不眠症</span>
-
-<span class="news-basis">対応：「不眠症」→ 既存の適応症</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1iRHVlbG9ya2l4TWx1Yk5FbE9xY2V5TzBFSDQ2Ynd6c09JSUNFanRhei1XX2ZXUVpSc3hTdnRYQkpyc1hIc3lDQXgwRTlOeFhNc3FPQXFnTWJrZm9BLTlxcHExbTlrcDJkSXZObHF3?oc=5)
 
 ---
 

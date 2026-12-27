@@ -97,14 +97,6 @@ last_modified_at: 2026-12-27
 
 ---
 
-### [白血病の治療機会が増えている今、若者は初期症状に注意を払う必要がある。](https://news.google.com/rss/articles/CBMilgFBVV95cUxObmQyaWdPZWVmMUF2MlNKSWd0N0JHN1l6VzI3b1BHcGZOSl93ckRUeDVseXJTcjFBNUYxV1dPMjlteEVVX3VWbUlaNTJycjFSWUxpdk4yZ1BHOGUzRWs3c2g4NVFPY2Rkck5kT1pxaGFTMHZaeF9QNHQwTGJRcWFtTnVmVXpqdW9ZWFBneUs3UFB0VDNJcmc?oc=5)
-
-2026-12-25
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxObmQyaWdPZWVmMUF2MlNKSWd0N0JHN1l6VzI3b1BHcGZOSl93ckRUeDVseXJTcjFBNUYxV1dPMjlteEVVX3VWbUlaNTJycjFSWUxpdk4yZ1BHOGUzRWs3c2g4NVFPY2Rkck5kT1pxaGFTMHZaeF9QNHQwTGJRcWFtTnVmVXpqdW9ZWFBneUs3UFB0VDNJcmc?oc=5)
-
----
-
 ### [「ただの風邪」と思えない...コロナ禍が残した健康不安](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rU3BodEhvRllyNGpzeHpEM2lNU3VWOWFILUpRaXltRkhUT0UtU2ltcF9wXzlMQ25iN1hEUXFfRkJ1VWMyVUpzdzFRWFEyNjlHVnRwMG5mX2lOUQ?oc=5)
 
 2026-12-25
@@ -158,6 +150,14 @@ last_modified_at: 2026-12-27
 2026-12-22
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OY255NWJhbm9XZXl4QWo0bW5LX0t0M0RJa3VjRk1NSlZqejRlYlVZMGlkNEpnaFF3S2Z4a3dDVmQ3WG0xZmU5dGpqVTAwM3VsY0YxN0JqNXNtb3VHVFE?oc=5)
+
+---
+
+### [2026年の風邪流行に潜む複数感染症の同時流行！ピーク予測と受診基準を公開](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kY2I3dUk4SnFzNHNnQldrbzFiMFgtclRsaFlGUk16bVRBMUl1d1JKcnlOckE3SndWZkZ6Szk4VGdvV0JDZkxRbWdFSVFWbHdZSU5WLWZ1MWFfRno0ZHc?oc=5)
+
+2026-12-21
+
+出典: [abvmucet25.co.in](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kY2I3dUk4SnFzNHNnQldrbzFiMFgtclRsaFlGUk16bVRBMUl1d1JKcnlOckE3SndWZkZ6Szk4VGdvV0JDZkxRbWdFSVFWbHdZSU5WLWZ1MWFfRno0ZHc?oc=5)
 
 ---
 
