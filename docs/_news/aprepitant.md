@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Aprepitant に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/aprepitant/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Aprepitant 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Aprepitant に関するニュースは？">
-<strong>Aprepitant</strong> には現在 <strong>19 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Aprepitant</strong> には現在 <strong>20 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/aprepitant/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（19 件）
+## 関連ニュース（20 件）
 
 ### [京都・東本願寺に流れた賛歌が秘めた「過ちの歴史」 ハンセン病巡る差別に加担「歌さえも隔離した」](https://news.google.com/rss/articles/CBMiWEFVX3lxTE12VGhiZlkzNVdQeWk4QkJjczA1TjBJLVNyVkV4NUNETzJCdEpEdDFHSVlHZWRNYm16Y2FrQ0dOQUV4elRXMENGRXU5ZE9DSlQ1ZE4yTGN6RnA?oc=5)
 
@@ -94,6 +94,16 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [【新・地域考】ハンセン病の教訓 どう継承 減少続く療養所の入所者](https://news.google.com/rss/articles/CBMijgFBVV95cUxNRnQ2cmdNcmhla2lZTzl2ZVZ1SGZFMTBJM3AtcXdNUFZwWmtsUjYzdE8zV3VkZjJPUy1ZM3kxZXJRM2dQNTJZTFhhS2pMd181NUxjcnlSS3ZEd3ZnbDJxcnk4Q25tRTh0NE1fNG9uTXpkckhRVEIzSjVrY0JHRmloRUYzN3V6OGdHbEUxdUxn?oc=5)
+
+2026-12-25 <span class="news-indication-tag">ハンセン病</span>
+
+<span class="news-basis">対応：「ハンセン病」→ 予測適応症「leprosy」（L5）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMijgFBVV95cUxNRnQ2cmdNcmhla2lZTzl2ZVZ1SGZFMTBJM3AtcXdNUFZwWmtsUjYzdE8zV3VkZjJPUy1ZM3kxZXJRM2dQNTJZTFhhS2pMd181NUxjcnlSS3ZEd3ZnbDJxcnk4Q25tRTh0NE1fNG9uTXpkckhRVEIzSjVrY0JHRmloRUYzN3V6OGdHbEUxdUxn?oc=5)
+
+---
+
 ### [ハンセン病施設の存続を](https://news.google.com/rss/articles/CBMiVEFVX3lxTFA5R2VYck9qd1pSVTQ1alQyNmFkY2ZCbUhWUUhJM2FZU2szZ2hBbk1wTU9XRnV3TTlIcUpLNVlMMUd3ak1xbl81QmtDZzFtMzZ6YUVZUg?oc=5)
 
 2026-12-25 <span class="news-indication-tag">ハンセン病</span>
@@ -110,7 +120,7 @@ last_modified_at: 2026-12-26
 
 <span class="news-basis">対応：「ハンセン病」→ 予測適応症「leprosy」（L5）</span>
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5kUnduTU1qai1zWEh1NnlIVW9zUUJ1d2cycUVycHNfNDgtZ1NSMm5sN1puM1RzZzlUY2c3VjNlOFpQa3h4TjNGay1MWnJTUmF5eFhtRFRPYnVWb1E0MkpCWnc1YlYxdEtQX0RuRGZKbFVWNXRjMTZSZXFRbmJYSUE?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxQV2xaOXpnd2xQQWc2OFNMRTBTYVdkay05WHZtSTVuaUNjNXlMSmZjQjR4bGNpY1FJemhrRG1zZ0VPQk5nSnE4Ui1ac2o3X1FvWFF4c1VHWVMzNm4wdDJSeDh0VEZEZnlXX3o4dFNrMVgyWnl1RHJMVkNfSTJtSTJtcjFtYnlqMjhWanZWaU9n?oc=5)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5kUnduTU1qai1zWEh1NnlIVW9zUUJ1d2cycUVycHNfNDgtZ1NSMm5sN1puM1RzZzlUY2c3VjNlOFpQa3h4TjNGay1MWnJTUmF5eFhtRFRPYnVWb1E0MkpCWnc1YlYxdEtQX0RuRGZKbFVWNXRjMTZSZXFRbmJYSUE?oc=5)
 
 ---
 

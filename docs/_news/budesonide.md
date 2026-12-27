@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "シムビコートタービュヘイラー６０吸入（選） に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/budesonide/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # シムビコートタービュヘイラー６０吸入（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="シムビコートタービュヘイラー６０吸入（選） に関するニュースは？">
-<strong>シムビコートタービュヘイラー６０吸入（選）</strong> には現在 <strong>24 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>シムビコートタービュヘイラー６０吸入（選）</strong> には現在 <strong>23 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-25
 <p><a href="{{ '/drugs/budesonide/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（24 件）
+## 関連ニュース（23 件）
 
 ### [中島美嘉、歌唱活動休止を報告 声帯ポリープの診断を受け治療に専念 - RBB TODAY](https://news.google.com/rss/articles/CBMiZkFVX3lxTFA2cDBteGxVU0xkdWpjX29zLVpxekhhVHA2MURCWTczcGN2LTNfVHZnN1FhWWhKSGlOU1hOMWZ2N0dQZTZYZFV2MkRoQ0JKVUJrX1lqakJrTkVOZ0hmUHVCZEFpZy1RQQ?oc=5)
 
@@ -271,16 +271,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「喘息」→ 既存の適応症</span>
 
 出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/c61ba053d0e7f4592ea18465bac56d652da0f9f9?source=rss)
-
----
-
-### [なぜ女性のぜんそくは重くなりやすく、薬が効きにくいのか　成人患者は男性の2倍(ナショナル ジオグラフィック日本版)](https://news.yahoo.co.jp/articles/380e9ea4fccc430f8b3efd5b74ade35a63a190a0?source=rss)
-
-2026-11-27 <span class="news-indication-tag">喘息</span>
-
-<span class="news-basis">対応：「喘息」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/380e9ea4fccc430f8b3efd5b74ade35a63a190a0?source=rss)
 
 ---
 

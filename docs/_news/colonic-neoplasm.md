@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "大腸がん (colonic neoplasm) に関する健康ニュース。ニュース 50 件、関連医薬品 2 件。"
 permalink: /news/colonic-neoplasm/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # 大腸がん (colonic neoplasm) 関連ニュース
@@ -145,6 +145,14 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [5位は肝臓がん､2位は大腸がん…現役医師が解説｢日本人の命を奪うがん｣ワースト5で唯一増え続けている部位 (4ページ目) - PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiWEFVX3lxTFA2VWE2UzVHYTRsTTVibVNEa2pOSGx3QXREQUlLUWhlZWVDNms0UnlFdm5sMXRBNHI2YXlKNDVYVkRNeGRtRGZuNC1JdnlmNi02bWF6VUNvcmk?oc=5)
+
+2026-12-23
+
+出典: [PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiWEFVX3lxTFA2VWE2UzVHYTRsTTVibVNEa2pOSGx3QXREQUlLUWhlZWVDNms0UnlFdm5sMXRBNHI2YXlKNDVYVkRNeGRtRGZuNC1JdnlmNi02bWF6VUNvcmk?oc=5)
+
+---
+
 ### [5位は肝臓がん､2位は大腸がん…現役医師が解説｢日本人の命を奪うがん｣ワースト5で唯一増え続けている部位 - PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KWUY0ekpEWkwtT0Z4VGZ1bVQwOXktQXNSd2swaC1zbnBITnBGUUxBdEFBRDdkM0I4Vk5FeFA2STBxUFAzSG5KLUIwVDJzdU1LUUdmbDViWkw?oc=5)
 
 2026-12-23
@@ -158,6 +166,14 @@ last_modified_at: 2026-12-26
 2026-12-22
 
 出典: [山陽新聞](https://news.google.com/rss/articles/CBMi7wJBVV95cUxPcGpVbXQ5NkwySTU3ZW16dHpKTUlxUWhBNDVOUlRQSzhCT05CRk1aYV9Mem9qQUZHWk54YTNRTmQ2MFlhSFJUMXIzLXpRTWJjeThwZ09vamUwbzBIdldYcHdLSzNGTlZnVnQ1OXg1TDN6UFlGSHNCZXhsT0JDVE1iQUZ4Z0t5MDFsX3BGVk5GaGpYMDNLbTVhSzl3X0cxaFNXTmgyY29DRGpkOG1nRnRuQkRRVGFUV0hMUFlhR3k2VGRwQ1JleWl3RldBT0hDM3BHVVg4eE9JX2hiaUFJdnRUS0x5ZjUwRGxZWlFHMl81WjQ0SlYwNjl2YXNjaW1ybWJydy1SOUNkbVRIVVpqc0hWeHZCdmJCOGZxTFJ0blp4Mk9iUTE2b0ppb1J5S1JCdzh0ZFVLM0xRSmJtZ0FteWhQaTVfMWhaVFpOZ2d4VDFrTG1FZk1LSjBPMllWbUhIekZhNEw5ZjU3M0I4UWNCQmVr?oc=5)
+
+---
+
+### [【もう一度読みたい】「鮮血だから痔」は誤り？ 「直腸がん」を見落としがちな“便のサイン”とは【消化器病専門医が解説】](https://news.google.com/rss/articles/CBMif0FVX3lxTE1iRUhMTWlEaWpGa3JzbWNVcUZMZEk2WHBEdDdzQVFxLXNvckx3a0dOV1NLaFZvN1A4bUxITjJEOTlLeVN5akhsT3k2Z01ZSTJJakFBRHNzWWp5cmpIZlRaZVdnV3l4YjRJT29TSXdBZTB4VEpxLVluMVhWQUFlUjA?oc=5)
+
+2026-12-22
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1iRUhMTWlEaWpGa3JzbWNVcUZMZEk2WHBEdDdzQVFxLXNvckx3a0dOV1NLaFZvN1A4bUxITjJEOTlLeVN5akhsT3k2Z01ZSTJJakFBRHNzWWp5cmpIZlRaZVdnV3l4YjRJT29TSXdBZTB4VEpxLVluMVhWQUFlUjA?oc=5)
 
 ---
 
@@ -414,22 +430,6 @@ last_modified_at: 2026-12-26
 2026-12-14
 
 出典: [介護ポストセブン](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5xS2d3RnR1UGRTa253bFd5bDU1U19Wd3VwN05ha3NWRzZBRVoxRzFneTRvb2NDRURkOFhoTUpRZExDV3BRNkY0?oc=5)
-
----
-
-### [「毎日ヨーグルトを食べているから安心」は危険？　実は「大腸がん」リスクを高める5つの“落とし穴”【医師解説】](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0ZHp1Y2t6RXJhZEhhNTE5RUJKbUIwRXQzRWJCSG1UTTZlUGhIOUZUbEZQTW9WRHVwR3p3NzZESlBPYnBySmxoTjlHTUJsa2JPTjRYMElxNnEwdWI5aExFRkliZ3PSAWpBVV95cUxNZzhDX1RoeThWRzRkd1dtdWluUk1sY3BVVGd1aTZVbklSdHZOQVRtSHd2c1JOTHBzMlFrRUNjZmprVmNOY19DU3hsT3VRc3pwZHNWemozQ0xlQ2ZXa29PdGxOLWRweldJdE1n?oc=5)
-
-2026-12-13
-
-出典: [Infoseek](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0ZHp1Y2t6RXJhZEhhNTE5RUJKbUIwRXQzRWJCSG1UTTZlUGhIOUZUbEZQTW9WRHVwR3p3NzZESlBPYnBySmxoTjlHTUJsa2JPTjRYMElxNnEwdWI5aExFRkliZ3PSAWpBVV95cUxNZzhDX1RoeThWRzRkd1dtdWluUk1sY3BVVGd1aTZVbklSdHZOQVRtSHd2c1JOTHBzMlFrRUNjZmprVmNOY19DU3hsT3VRc3pwZHNWemozQ0xlQ2ZXa29PdGxOLWRweldJdE1n?oc=5)
-
----
-
-### [夫婦は二人とも大腸がんを患っている。](https://news.google.com/rss/articles/CBMidEFVX3lxTE41aU1tZks0UHdJc2J1VjV1TC1fR3dpaUxhd1RFWmE2T0NVN3dtTE01M0ZmWFZ2NkJpdEtoUmFkdVVyVDg3WTd4NGQ0Zzc4dGtDOHRTLXlDTTczWWpFaWUwRDJtT3ZSSlpWdjBFSmdvYzJfb2pR?oc=5)
-
-2026-12-13
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMidEFVX3lxTE41aU1tZks0UHdJc2J1VjV1TC1fR3dpaUxhd1RFWmE2T0NVN3dtTE01M0ZmWFZ2NkJpdEtoUmFkdVVyVDg3WTd4NGQ0Zzc4dGtDOHRTLXlDTTczWWpFaWUwRDJtT3ZSSlpWdjBFSmdvYzJfb2pR?oc=5)
 
 ---
 

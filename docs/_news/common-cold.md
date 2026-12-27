@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "風邪 (common cold) に関する健康ニュース。ニュース 50 件、関連医薬品 3 件。"
 permalink: /news/common-cold/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # 風邪 (common cold) 関連ニュース
@@ -40,6 +40,30 @@ last_modified_at: 2026-12-26
 </div>
 
 ## 関連ニュース（50 件）
+
+### [風邪の季節には、耳鼻咽喉科系の疾患に注意してください。](https://news.google.com/rss/articles/CBMiekFVX3lxTE1iT3dOOUtBLTJaazlfbThNSkZDa0pZU205XzNraC1laWhIRFRhck5uMkhGN2VoR3Q0em8wSG4xZkhMLVhHaTFrcTlqR2J1TWZBTFFhNWV1R2hqc2t6T1lNenBnV0NHN3dqR3dyeWsyWmpVQ3NhWVRRbnhR?oc=5)
+
+2026-12-27
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiekFVX3lxTE1iT3dOOUtBLTJaazlfbThNSkZDa0pZU205XzNraC1laWhIRFRhck5uMkhGN2VoR3Q0em8wSG4xZkhMLVhHaTFrcTlqR2J1TWZBTFFhNWV1R2hqc2t6T1lNenBnV0NHN3dqR3dyeWsyWmpVQ3NhWVRRbnhR?oc=5)
+
+---
+
+### [【闘病】半年以上続いた微熱と倦怠感の正体は『急性リンパ性白血病』…骨髄移植を経た現在（メディカルドック）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5hMW5sTEp0dnRMZU1XZXp0d0lFV3JBUG1uendZUzV5MWtKdFRadUNfSVI5dXVfNUgyZDV6RC1BMXA5a3h4UUduWHRQbDNKSEFuc1A5RFZIdGhtMFNqWWlSMzQwOVFVbURzX1BQbWJxYVJaV1FHdGFEczJFTWFhQlE?oc=5)
+
+2026-12-27
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5hMW5sTEp0dnRMZU1XZXp0d0lFV3JBUG1uendZUzV5MWtKdFRadUNfSVI5dXVfNUgyZDV6RC1BMXA5a3h4UUduWHRQbDNKSEFuc1A5RFZIdGhtMFNqWWlSMzQwOVFVbURzX1BQbWJxYVJaV1FHdGFEczJFTWFhQlE?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/9b5a523199143d72ec97bdcad16ca05b6217bb8c?source=rss)
+
+---
+
+### [画像8 / 279＞父が倒れた原因は、薬？リウマチの薬と風邪薬しか飲んでいなかったけれど、詳しく調べることに／父が全裸で倒れてた。](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
+
+2026-12-26
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
+
+---
 
 ### [【闘病】おたふく風邪だと思った頬の腫れ 正体は咬筋に発生した希少がん『滑膜肉腫』（メディカルドック）](https://news.google.com/rss/articles/CBMif0FVX3lxTFA2Q2JzcjJiY3N4blNUQXFSQ1hKX3VhZnhTZ1NfNlNRa2VES3MyLVJRVUtHMHB1RTJ5STJicFlDUjlQSU9hMmM1MzF3cW52S0JReklGNmNSajVYRDA5NlQtbEpyNUpTQmFHeThJN2lacGZVakdaNVVSVWU5dWs4UFU?oc=5)
 
@@ -118,14 +142,6 @@ last_modified_at: 2026-12-26
 2026-12-24
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBndTJqR3B3Zk1oYzM4LVByVklvem1wOVdYQ3FUVl9tNnlfaTF1VjNBWHZfUlJ0V2RpWGhFbThLQXpKblpna19SeUJxbjZSX0tKeDZVbEJzNno2M3g5cEVn?oc=5)
-
----
-
-### [画像8 / 279＞父が倒れた原因は、薬？リウマチの薬と風邪薬しか飲んでいなかったけれど、詳しく調べることに／父が全裸で倒れてた。](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
-
-2026-12-23
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
 
 ---
 
@@ -422,22 +438,6 @@ last_modified_at: 2026-12-26
 2026-12-15
 
 出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ndEp0LWZSSFNpYWNkQVA5bmVfRW9YclhiM3dqcGJneFNuTTRhbmtkYTN4N2VMdFNIYzV0MUZZWXR4dEJtNGhzLTc2enctbTdya1ZpeUhrU1B5dnpDYjFZRTVHdVV1VHRG?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GZGNHX3Nnc2tLcElVV2hDblhvOXpsUXNvRFlaRG5ydTVNZkxIbDRjZ3ZLejNBQk1ENzlvNjU0NExuT2xLSlhRdE5KUTdFNDBMSS1zZEM2aHBHUE4tWGtRTTZXVGtIdE9a?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ucVNLOFVCTmFnbTZ4MnNMNHlRNHJ3cG4waXFtNVB3U3pqVEtBbU56T3BuLVZhNVRFV3dDVWwxaHFrd3c2RGhTQmI1aWRXRlE5NDBxTGhrNGg2NG9KdG1rajIxOW44bEsw?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9YZ1dMbHdWN3lHWmxlMnhuVzhZVXB6amRhN28tM3BSV3QydFFXeFNLVlRLZWdtSDBrVzB0YnV2WWdPRWVfbFA5Y2JjajQyT3M4Z1o3ZlM1WUtiRFE1dUtyQWdodS0tREhN?oc=5)
-
----
-
-### [おたふくかぜ定期接種へ ２０２７年度、ＲＳ抗体薬も](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaOGhnSlA1WnpQTlNNZkpJeTU2Y0k1TjFLaEhpTGUzb01xSlJiaU5tbTVjOVV4ZWc1S3FET0NsSFNMTHo2clBUTHJFTllNNVk?oc=5)
-
-2026-12-15
-
-出典: [福島民報デジタル](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaOGhnSlA1WnpQTlNNZkpJeTU2Y0k1TjFLaEhpTGUzb01xSlJiaU5tbTVjOVV4ZWc1S3FET0NsSFNMTHo2clBUTHJFTllNNVk?oc=5)
-
----
-
-### [冬の呼吸器疾患予防：免疫力を高め、危険な兆候を見逃さないようにしましょう。](https://news.google.com/rss/articles/CBMingFBVV95cUxPYmFTLWlYT1pEZGdFVWRXWGNvVHE2RmJHZXhBWU5OT2Z2blZmOWJZRW5qVDg5SGJzUFBwWU5MSU5CeFNqeG1mQzY0dEZoaGx6LVk4ZHc2Qmw4UVBFV19udXprODB5QUk2aHJHVE02emdOTVJqNEM1cm9ZX3NDcjc4X2ZiYVBpVWZvN2VnSnpYY0xqREhJeHZhd3ZsMy03dw?oc=5)
-
-2026-12-14
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPYmFTLWlYT1pEZGdFVWRXWGNvVHE2RmJHZXhBWU5OT2Z2blZmOWJZRW5qVDg5SGJzUFBwWU5MSU5CeFNqeG1mQzY0dEZoaGx6LVk4ZHc2Qmw4UVBFV19udXprODB5QUk2aHJHVE02emdOTVJqNEM1cm9ZX3NDcjc4X2ZiYVBpVWZvN2VnSnpYY0xqREhJeHZhd3ZsMy03dw?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "ニキビ (acne) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "ニキビ (acne) に関する健康ニュース。ニュース 17 件、関連医薬品 9 件。"
+description: "ニキビ (acne) に関する健康ニュース。ニュース 19 件、関連医薬品 9 件。"
 permalink: /news/acne/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # ニキビ (acne) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="ニキビ (acne) に関するニュースは？">
-<strong>ニキビ (acne)</strong> には現在 <strong>17 件</strong>の関連ニュースと 9 件の関連医薬品があります。
+<strong>ニキビ (acne)</strong> には現在 <strong>19 件</strong>の関連ニュースと 9 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,23 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 関連ニュース（17 件）
+## 関連ニュース（19 件）
+
+### [頭皮ニキビは洗いすぎると悪化する！？炎症を抑えるための対策と生活習慣【眠れなくなるほど面白い 図解 髪の話】](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DZlNqejdXQm9ZTXRhQm5POXo4NVJnaWNyZGNuOVJKaDRkc1JKaHF2MFNubFkwUGwzWE5wVUpDcFh5czdNN1BtMDVCSW5yZlpjdE9zU2c2TGZOU2RrOUtz?oc=5)
+
+2026-12-26
+
+出典: [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DZlNqejdXQm9ZTXRhQm5POXo4NVJnaWNyZGNuOVJKaDRkc1JKaHF2MFNubFkwUGwzWE5wVUpDcFh5czdNN1BtMDVCSW5yZlpjdE9zU2c2TGZOU2RrOUtz?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tRDg3bm5DTUd4cDRYQ1B4ZklBZFJUSWJaWXBDbXI5NXc3SjVKc3dVdGxBamlkRGR0bzBXZGsteEdIX1ZuejdmNVZMbC02ZXN3dGJvNk54d0g0RVJnWU9Z?oc=5)
+
+---
+
+### [【画像】まゆりなclinic名古屋栄「まゆりな式 ニキビ・ニキビ跡治療パーソナルプランニング」｜予防から赤み・凹凸まで肌に合わせて計画 2/7 - ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5Sb2szYktUYk5DNlNfajd6dXZja1JXUFA4VXJDbWtKN0VoT2pRT2RuWGRrTUxBLTZmZWhMX3l0TnhrV3pVVzZveHpuQ0ZrTWhlUng4Z2VtaGIycUpVQTNxay14SnFYVzdacFNpMnlnY1NsQjNKVEgtRU9nVE8?oc=5)
+
+2026-12-26
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5Sb2szYktUYk5DNlNfajd6dXZja1JXUFA4VXJDbWtKN0VoT2pRT2RuWGRrTUxBLTZmZWhMX3l0TnhrV3pVVzZveHpuQ0ZrTWhlUng4Z2VtaGIycUpVQTNxay14SnFYVzdacFNpMnlnY1NsQjNKVEgtRU9nVE8?oc=5)
+
+---
 
 ### [ニキビなどの肌荒れに悩む人必見！ゆらぎ肌に使いたい、読者のリアル愛用品TOP3【読者ベスコス】 (VOCE)](https://news.google.com/rss/articles/CBMijgFBVV95cUxOb0FrTzM4ZHNBVzhTQUJMMkJOWnRocEdVNlhzMGdVV2NmTEJHZlpteWxjS29lT2JCUWRwVm5wZUs1TVd2VVY5NV9lTENyZDVSNXFnaDJ0RVZqZGZqTEM1M3pSVFNsZDJTT0R5OUVRLUUzUTBFM0ZIaXl1N1ByNlVzTFRrNmNFeEhXVXhSVklB?oc=5)
 
@@ -98,7 +114,7 @@ last_modified_at: 2026-12-26
 
 2026-12-25
 
-出典: [アットプレス](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5mZ0JmeV91RjlpdlRDY1dYYjl6NjhEd0pQbUlpVTVCd2xrajFMOGQwdnFjMEJvOWtCYU5OZHNrc0t1bDBSY2luLWpoSHE2UQ?oc=5) · [Excite エキサイト](https://news.google.com/rss/articles/CBMibkFVX3lxTE1oUlhESmxZN2xDcTlFczl3MExfTEt5QnNPbkc2QVFyRE43S1UwR1hnQlRYYm5HT1FMNzFJbFY5SS1aSVA3R2xrZS1KbjRkUVlIRnBOZlJlX0hZOEY2Q0NEYzFzSTkyekU1LWtfQll3?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA3Nk9PaWNweWxMSW8xTkhEY2l0ckhOTWk4bEpBV3Q1RnhudHVxWmxFRVNlU3VRaHcxTUdpVGZ0TlJVX09QenAzRGlSWUdBcG84d2REQjlaTXNUY2ROMWF1QmJB?oc=5)
+出典: [アットプレス](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5mZ0JmeV91RjlpdlRDY1dYYjl6NjhEd0pQbUlpVTVCd2xrajFMOGQwdnFjMEJvOWtCYU5OZHNrc0t1bDBSY2luLWpoSHE2UQ?oc=5)
 
 ---
 

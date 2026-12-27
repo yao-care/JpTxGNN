@@ -3,9 +3,9 @@ layout: default
 title: "クインケ浮腫 (angioedema) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "クインケ浮腫 (angioedema) に関する健康ニュース。ニュース 2 件、関連医薬品 1 件。"
+description: "クインケ浮腫 (angioedema) に関する健康ニュース。ニュース 3 件、関連医薬品 1 件。"
 permalink: /news/angioedema/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-27
 ---
 
 # クインケ浮腫 (angioedema) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="クインケ浮腫 (angioedema) に関するニュースは？">
-<strong>クインケ浮腫 (angioedema)</strong> には現在 <strong>2 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>クインケ浮腫 (angioedema)</strong> には現在 <strong>3 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 関連ニュース（2 件）
+## 関連ニュース（3 件）
+
+### [中川翔子、“クインケ浮腫”に悩まされていた 腫れ上がった患部公開「体調悪いとなる…」](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBTUVhcjFRQmNlM1hFSWZvOWZyWWo2VzFnVkluR0xlc2lIU2VFR1EzMENxQURncm5HNUhZcE5WSEJHVlJucDBvUF9Qd2Jnb1M2VFZZdmhrMWtxczhKTHc?oc=5)
+
+2026-12-22
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBTUVhcjFRQmNlM1hFSWZvOWZyWWo2VzFnVkluR0xlc2lIU2VFR1EzMENxQURncm5HNUhZcE5WSEJHVlJucDBvUF9Qd2Jnb1M2VFZZdmhrMWtxczhKTHc?oc=5)
+
+---
 
 ### [顔が別人のように腫れる「クインケ浮腫」とは？ 熊切あさ美・しなこも苦しんだ症状の特徴と、絶対に見逃してはいけない危険なサイン（4ページ目）](https://news.google.com/rss/articles/CBMiWEFVX3lxTFAxM0xCWUk1V2tRUzlBV1g4Sm5oV1hlRGtwa0hwZnh6VFhPXzctaWVQcEE4dG9UcnAzMW1SeGxfT2NHOE9XSU9yN3lvYmo2ODI4cGlXU1FiMlc?oc=5)
 

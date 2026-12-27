@@ -3,9 +3,9 @@ layout: default
 title: "血管疾患 (vascular disease) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "血管疾患 (vascular disease) に関する健康ニュース。ニュース 18 件、関連医薬品 1 件。"
+description: "血管疾患 (vascular disease) に関する健康ニュース。ニュース 17 件、関連医薬品 1 件。"
 permalink: /news/vascular-disease/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # 血管疾患 (vascular disease) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="血管疾患 (vascular disease) に関するニュースは？">
-<strong>血管疾患 (vascular disease)</strong> には現在 <strong>18 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>血管疾患 (vascular disease)</strong> には現在 <strong>17 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 関連ニュース（18 件）
+## 関連ニュース（17 件）
 
 ### [「帯状疱疹ワクチン」で心臓病を予防できるのか…不活化ワクチンの心血管疾患予防効果を検証｜医者も知らない医学の新常識](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RanNmRnZWNHUzVXpRWkRVUlNJWHdUclMyVzRtaUliekl6NnJwdERtQlh5ZC1nQ0JzUU9FTU14RVVpUEkzdlk0NGZNSDRWMWQtR3pjSG1kSU5aeGdSbTdmTkhxMjFYelUz?oc=5)
 
@@ -165,14 +165,6 @@ last_modified_at: 2026-12-26
 2026-12-03
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxNV2JuOTBPeEM3V2J4VFViQ1k2cDkzNmJraFVTOU9iY1NaNkQzRHRJVTZUbkY2WFRROXpXaTV2ZHdxeXVtTjFGcUluVEplQ0ZocExSVkpmV09Oc0JicEIzOUVzVDY4RUZnU0FjQUozcGduTmtSMWhsMUMwcFpSUGJfeTg2TjNvTUNDM1pjZTZWZTdVQ3loQXA3T1BZMDBOQzdoT3ZsVWVR?oc=5)
-
----
-
-### [オンライン相談：呼吸器疾患ワクチン接種](https://news.google.com/rss/articles/CBMif0FVX3lxTE50LU9BU3NBRGtuWUhpQWtIT3FyaDkydVhJOEdBWTBoWFJsSlZNZFVyWG13S0RlLXRfT09hNGk1eWRNZ3NzeWJvUTBKdWNWZk1wSEpiMFRiY3E5cDhHRTNVT1VUODZ6UmU3cmtRZTVFTy11Nm9zdXZ1Y3RYdWJFQWc?oc=5)
-
-2026-11-27
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE50LU9BU3NBRGtuWUhpQWtIT3FyaDkydVhJOEdBWTBoWFJsSlZNZFVyWG13S0RlLXRfT09hNGk1eWRNZ3NzeWJvUTBKdWNWZk1wSEpiMFRiY3E5cDhHRTNVT1VUODZ6UmU3cmtRZTVFTy11Nm9zdXZ1Y3RYdWJFQWc?oc=5)
 
 ---
 

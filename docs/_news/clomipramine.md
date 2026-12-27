@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Clomipramine に関する健康ニュース。予測適応症 8 件。"
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Clomipramine 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Clomipramine に関するニュースは？">
-<strong>Clomipramine</strong> には現在 <strong>35 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
+<strong>Clomipramine</strong> には現在 <strong>36 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/clomipramine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（35 件）
+## 関連ニュース（36 件）
+
+### [画像13 / 15＞【新刊】突然の強烈な吐き気と呼吸困難、その原因は…闘病体験コミック「パニック障害ですが、何か？」が3/13発売](https://news.google.com/rss/articles/CBMibkFVX3lxTFBrQVZuQ2lnTTl6VzJhYS1veEFEa2g5ZlB5ZURlZmtEZXlIbzhqcmpzQkw4aGFNNS1MZzBXQ1ROaElFVFFzSVhJU2dwdGdQcU9TbldGOFliVkNGZ1h0TUVjRmxyV09pMnVmQkRCUzNR?oc=5)
+
+2026-12-26 <span class="news-indication-tag">パニック障害</span>
+
+<span class="news-basis">対応：「パニック障害」→ 予測適応症「不安障害 (anxiety disorder)」（L2）</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBrQVZuQ2lnTTl6VzJhYS1veEFEa2g5ZlB5ZURlZmtEZXlIbzhqcmpzQkw4aGFNNS1MZzBXQ1ROaElFVFFzSVhJU2dwdGdQcU9TbldGOFliVkNGZ1h0TUVjRmxyV09pMnVmQkRCUzNR?oc=5)
+
+---
 
 ### [高岡の小幡さん、パニック障害と向き合い歌手活動 元気届けることに喜び、地元で２７日ライブ](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBsNHRhaUxQQXJ6dUUwMUNSQXRNc2RJS2taWTc2Njl3LU0wQlpSVTl3d3doMENwWUg3YXZlSngzRGNNTHljRnJFUlBzcw?oc=5)
 
@@ -62,23 +72,23 @@ last_modified_at: 2026-12-26
 
 ---
 
-### [＜画像89 / 95＞【漫画】『パニック障害ですが、何か？』](https://news.google.com/rss/articles/CBMibkFVX3lxTE12aW8yNXFwWUJwRHR3VlVJNC1MS2pMZDFSanRneFpYQTBKRmhEUURSaUF0NV9QSUJ5LU9neFFTdkQ4RmszZmlPOFlRTG94ejJwT2trYkREWmZmWlVTWlNUYW9LSDBKQ0ZSN0o3UXJB?oc=5)
+### [＜画像64 / 95＞【漫画】『パニック障害ですが、何か？』](https://news.google.com/rss/articles/CBMibkFVX3lxTE5pX2tsN0xwQ3RQLTVPRzExZVVmR0ZydmZQR2R3Uk4yYktDak5GRlFLNFh3WTJjYW0zOFdxUkQ4dzhiWlNXTmJqZ3pNWVJuYzFRYUszVEZZdWRnbVgyeDdwSnpqeHA5el9vd1dfZlVR?oc=5)
 
 2026-12-25 <span class="news-indication-tag">パニック障害</span>
 
 <span class="news-basis">対応：「パニック障害」→ 予測適応症「不安障害 (anxiety disorder)」（L2）</span>
 
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE12aW8yNXFwWUJwRHR3VlVJNC1MS2pMZDFSanRneFpYQTBKRmhEUURSaUF0NV9QSUJ5LU9neFFTdkQ4RmszZmlPOFlRTG94ejJwT2trYkREWmZmWlVTWlNUYW9LSDBKQ0ZSN0o3UXJB?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1DQ0FMd0I3b0VDSTk3cS0ydTU1M3NvNmNjUmxxTjNETWpQaDg5bklaZ0ZHMWlZZlJkaFVSYVp1b3BFelBqWElnY09sbG5BSUd0Z1V6MnRycXRQS0pkZ0FXczF3dEY2TElpSlNzVXpR?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFB5ZGdlWmZ2ZUIyZExLQ0VtaExVeXFUcTlfQkYwVDdORmxWVU1fTUR3WUpnbWhudlZiZDE3a3VGblpRS1MzbWRDUFUzeldJWGNSWXgtOFZTU3dKbXA0SjRocklxTXZGbldtMzZsWnpB?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFB1dkRmRXpIb1pTTVNaOGlDZjFmUXFjRFIxcmlFbV9wRU9qNFRmd0hHQnFxWnIyOHZJLUVDejZDMm9wZ29yYmdxT25wTGlHbHBmc0ktV0RFU2RVUUtxSVdGb3RYQVYwYktCM250dWZn?oc=5)
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5pX2tsN0xwQ3RQLTVPRzExZVVmR0ZydmZQR2R3Uk4yYktDak5GRlFLNFh3WTJjYW0zOFdxUkQ4dzhiWlNXTmJqZ3pNWVJuYzFRYUszVEZZdWRnbVgyeDdwSnpqeHA5el9vd1dfZlVR?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9PRlNZWHV1SWhDcERfTXVORmcyTWN3WHRBcVVTcVJnU21EVWE1d1ZDNUZUTzRtNnpUWWJlMldwY0VWOS1Xb1NNY01NQjB0b2FWSUNGZkQ5amZqbmZyMDRVSHl3alB4b3NrTm1GcVFB?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1DQ0FMd0I3b0VDSTk3cS0ydTU1M3NvNmNjUmxxTjNETWpQaDg5bklaZ0ZHMWlZZlJkaFVSYVp1b3BFelBqWElnY09sbG5BSUd0Z1V6MnRycXRQS0pkZ0FXczF3dEY2TElpSlNzVXpR?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFB5ZGdlWmZ2ZUIyZExLQ0VtaExVeXFUcTlfQkYwVDdORmxWVU1fTUR3WUpnbWhudlZiZDE3a3VGblpRS1MzbWRDUFUzeldJWGNSWXgtOFZTU3dKbXA0SjRocklxTXZGbldtMzZsWnpB?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5UY25JQXFCVllGNE1BSWdNdWhkMGZGcjlCTWYyY2cyTjNfOU5Mc3pnUFhHeFFNTkhQOEc2NDloOW1mOGhkZ0p4MkNER2JhSHltM1hlVlRkSnZYakxNc3QwV29RUUZSOXRHYm9mNzZ3?oc=5)
 
 ---
 
-### [＜画像57 / 95＞【漫画】『パニック障害ですが、何か？』](https://news.google.com/rss/articles/CBMibkFVX3lxTE9YQi1CWTZJNThEbm1zU1haRnVvVlI0XzcyRklRc0ptbUFMLW56NGhHSHgzOVhDM1MzYWpRb3lpdzQzM29Yckx0VGpIMzBPSThlVXRSaUUtM19oTzJrM3NCakNxajdwVDBkQnRGNlhB?oc=5)
+### [＜画像6 / 95＞【漫画】『パニック障害ですが、何か？』](https://news.google.com/rss/articles/CBMibkFVX3lxTE1ENXg4U3BqUGJTM19rem5zd2I3dXdhdkdmbnNaMDZ4X21pbGRsN0RZdTA2Vm8tS0VzbU5sbnY3RGxQS0JuTFRyVjBhSGJQVXdnRWh5NUJBd0V3U1k5eUlqekF3WGMyY29tRkVZMjZB?oc=5)
 
 2026-12-25 <span class="news-indication-tag">パニック障害</span>
 
 <span class="news-basis">対応：「パニック障害」→ 予測適応症「不安障害 (anxiety disorder)」（L2）</span>
 
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9YQi1CWTZJNThEbm1zU1haRnVvVlI0XzcyRklRc0ptbUFMLW56NGhHSHgzOVhDM1MzYWpRb3lpdzQzM29Yckx0VGpIMzBPSThlVXRSaUUtM19oTzJrM3NCakNxajdwVDBkQnRGNlhB?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5UY25JQXFCVllGNE1BSWdNdWhkMGZGcjlCTWYyY2cyTjNfOU5Mc3pnUFhHeFFNTkhQOEc2NDloOW1mOGhkZ0p4MkNER2JhSHltM1hlVlRkSnZYakxNc3QwV29RUUZSOXRHYm9mNzZ3?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1ENXg4U3BqUGJTM19rem5zd2I3dXdhdkdmbnNaMDZ4X21pbGRsN0RZdTA2Vm8tS0VzbU5sbnY3RGxQS0JuTFRyVjBhSGJQVXdnRWh5NUJBd0V3U1k5eUlqekF3WGMyY29tRkVZMjZB?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9VQjRtUWpkMk05VnkxVWRoRlU5dEJROE5LV3dfZklKdXZIYktJTkRLNlRDZGpGdVNoY21OSzR0djFBRHdvMVRDd3otLVBvY0MzNFo1WkZxUjRJQjh1Nmxna0trNENmWXVyUGNWX1pn?oc=5)
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1ENXg4U3BqUGJTM19rem5zd2I3dXdhdkdmbnNaMDZ4X21pbGRsN0RZdTA2Vm8tS0VzbU5sbnY3RGxQS0JuTFRyVjBhSGJQVXdnRWh5NUJBd0V3U1k5eUlqekF3WGMyY29tRkVZMjZB?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9VQjRtUWpkMk05VnkxVWRoRlU5dEJROE5LV3dfZklKdXZIYktJTkRLNlRDZGpGdVNoY21OSzR0djFBRHdvMVRDd3otLVBvY0MzNFo1WkZxUjRJQjh1Nmxna0trNENmWXVyUGNWX1pn?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Amiodarone に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/amiodarone/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Amiodarone 関連ニュース
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-26
 
 ## 関連ニュース（50 件）
 
+### [画像8 / 279＞父が倒れた原因は、薬？リウマチの薬と風邪薬しか飲んでいなかったけれど、詳しく調べることに／父が全裸で倒れてた。](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
+
+2026-12-26 <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">リウマチ</span>
+
+<span class="news-basis">対応：「リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
+
+---
+
 ### [動悸が気になる50代は何を食べる？心臓専門医がすすめる「身近な食材」と食べるタイミング(HALMEK up)](https://news.yahoo.co.jp/articles/857c3bef99bc92836671e7b6b668188cebefc89f?source=rss)
 
 2026-12-26 <span class="news-indication-tag">不整脈</span>
@@ -69,17 +79,7 @@ last_modified_at: 2026-12-26
 
 <span class="news-basis">対応：「リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
 
-出典: [TVer](https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yd2dYWkw5SmduUFdWY0ZpeTdqMWtVNWYxbUFnRHZNVnlDd0V4S3Ntd19pellDSl9TQXlUTGJBb0xORDJPdG81VXBUZw?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5PMndBVF9MemExV1AzZ3RQU2hvV0J4Q1dyREhoUm5HdnFpaWpKN2k4TUowRzllazBaV1NkTHBLMFFxRGlueWc3dmhnRFg2czl2X2tCeVBaaXhIMUtjOTdUZURHUXZ2RmlCY1JBY3picEgzbzVDM1JUMGdYdlRhdlE?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5aQzBIVlNoeGxkSmZpR0JmRk03OTc1TVJPWmxpYzc3eTZmNW84Tjljb1dqM1dSZHVlT0hwTmE2ZlNyYmMwdEJRRzVLLWlEb0c5Nm9DZ2VoeFVrVjVsV1NjcXg2cDhlV3VjYkhhX0VWblFNRHlkcURXVHNPTG4?oc=5)
-
----
-
-### [画像8 / 279＞父が倒れた原因は、薬？リウマチの薬と風邪薬しか飲んでいなかったけれど、詳しく調べることに／父が全裸で倒れてた。](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
-
-2026-12-23 <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">リウマチ</span>
-
-<span class="news-basis">対応：「リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
+出典: [TVer](https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yd2dYWkw5SmduUFdWY0ZpeTdqMWtVNWYxbUFnRHZNVnlDd0V4S3Ntd19pellDSl9TQXlUTGJBb0xORDJPdG81VXBUZw?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1dzQtVVR3RkdmSXMwWVhKeThWZW5WdHBNajJEMERwVzAzRExQU3JDUEZZTC1aX2w5WkVuazJ5cjFuLU85UXdxb3FOYm41bTExUFdvM1JiaFdISkxYSXc?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5aQzBIVlNoeGxkSmZpR0JmRk03OTc1TVJPWmxpYzc3eTZmNW84Tjljb1dqM1dSZHVlT0hwTmE2ZlNyYmMwdEJRRzVLLWlEb0c5Nm9DZ2VoeFVrVjVsV1NjcXg2cDhlV3VjYkhhX0VWblFNRHlkcURXVHNPTG4?oc=5)
 
 ---
 

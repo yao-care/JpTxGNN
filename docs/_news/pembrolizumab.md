@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Pembrolizumab に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/pembrolizumab/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Pembrolizumab 関連ニュース
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-26
 </div>
 
 ## 関連ニュース（50 件）
+
+### [肺がんは、心臓を圧迫する危険な合併症を静かに引き起こすことがある。](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTUszY0ZKNVM5MFc0ZlZRSnFHZkJCYkNxOGtIdUVNZEN1Y2V4V3BmSjVjdUd5ZUtNM1c5MUZvcHZSS1RQSHpIMGl6T1ZEaUN1R0JHT2lyOExpTGZSS1FuTElZTGM3UC00VzFFS0FndENVMERMN0c1NTdXV093VTVIU2tvcjRiVGJXbWRn?oc=5)
+
+2026-12-27 <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTUszY0ZKNVM5MFc0ZlZRSnFHZkJCYkNxOGtIdUVNZEN1Y2V4V3BmSjVjdUd5ZUtNM1c5MUZvcHZSS1RQSHpIMGl6T1ZEaUN1R0JHT2lyOExpTGZSS1FuTElZTGM3UC00VzFFS0FndENVMERMN0c1NTdXV093VTVIU2tvcjRiVGJXbWRn?oc=5)
+
+---
 
 ### [B細胞リンパ腫市場―2026年～2034年の世界市場規模、シェア、動向および成長に関するレポート](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5sSFQ4MVJYRGMzeV90a2dNY0s5OFpxZkRLZ2NhYlpSMkhYRkRaWEE4SWtybTRYbzBsLWRwSHZLVFRNUGNja1NSaFRrWEVUNHM?oc=5)
 
@@ -80,6 +90,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">対応：「小細胞肺癌」→ 既存の適応症</span>
 
 出典: [日本医事新報社](https://news.google.com/rss/articles/CBMiYEFVX3lxTE00LWE5dmx4bUhnc0hra3lsUjR2ME1MRXJfekl2QWRobEhuQmRnN0VmMTVlVkxwSEpCa3hSa2xxb0FkX2M4eXhMdEpubk9RNDRlRWp5WkNXdlAwS0hsNWtrQQ?oc=5)
+
+---
+
+### [【承認申請】グローフィタマブ、再発又は難治性の大細胞型B細胞リンパ腫に対する承認を申請](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBWa3Q5cGVlZGxhNGJIaGRGTVJUMWxnZUtndzRYdmMzaXB2ZXFjZkx6akJZaGc3a0ZacHRVazZkRXEzOTlrRHEzYQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">B細胞リンパ腫</span>
+
+<span class="news-basis">対応：「B細胞リンパ腫」→ 既存の適応症</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBWa3Q5cGVlZGxhNGJIaGRGTVJUMWxnZUtndzRYdmMzaXB2ZXFjZkx6akJZaGc3a0ZacHRVazZkRXEzOTlrRHEzYQ?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
 
 出典: [Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTE5MZ2ZpMF83TzZySnlXazR4djk4RGpXMnlpdXZqVjNzcmZfc3V0RWF4V2xuT1JhczZDODlVWC1vZ3ZEVm1jbWNDRHBRTmxtRDRzaU02enhxeGpWOG5aVlk4TUJHcGk0N2lJOF9va21kQ2s?oc=5)
-
----
-
-### [抗がん剤「タレトレクチニブ」 英国で非小細胞肺がんに対する単剤療法での販売承認取得 エーザイ](https://news.google.com/rss/articles/CBMi2gJBVV95cUxNa1ZSUEM3aThYWEFXTFdYOWNzZEVWcnNVVGxnNk83cm5zanBwbzluNW1PdXlST3A2RVlqOWQtVjBvdjJ1dUdydlEtU1VfRklfT0FYV0JxaGxaWV9LYUplbWk5NnZRdXlEbEN4b1hvNkRjT1Jra0VtUUc1a3ltQVVDUnJCSzdVeUVjTEVleWduamJ6bmFydFNlTVBKN25mdXcxMkt0OU5vNjJGM0V4bnRMck1URlZySjB0LVZGdlZfLXczZl9kTC1salc4RTQ2NmlBcFAwaXVvV2lnSkhydVIySG1zN3JDQ2R0V25IRDJrUHF3S181Yy1FcHBhbkJhYVMyc2VkeTh1V1N5QzRWaFdPVW9JU09uSlJNdi16Vlc2SFBVMUR6MldzWktrWHc5TjgtVjFHcVpCdm9pQkd1WHEzQlhFVGZMeE5ReTRvUGQ0RHJITXdwSk00UGJR?oc=5)
-
-2026-12-11 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">非小細胞肺がん</span>
-
-<span class="news-basis">対応：「非小細胞肺がん」→ 既存の適応症</span>
-
-出典: [医薬通信社](https://news.google.com/rss/articles/CBMi2gJBVV95cUxNa1ZSUEM3aThYWEFXTFdYOWNzZEVWcnNVVGxnNk83cm5zanBwbzluNW1PdXlST3A2RVlqOWQtVjBvdjJ1dUdydlEtU1VfRklfT0FYV0JxaGxaWV9LYUplbWk5NnZRdXlEbEN4b1hvNkRjT1Jra0VtUUc1a3ltQVVDUnJCSzdVeUVjTEVleWduamJ6bmFydFNlTVBKN25mdXcxMkt0OU5vNjJGM0V4bnRMck1URlZySjB0LVZGdlZfLXczZl9kTC1salc4RTQ2NmlBcFAwaXVvV2lnSkhydVIySG1zN3JDQ2R0V25IRDJrUHF3S181Yy1FcHBhbkJhYVMyc2VkeTh1V1N5QzRWaFdPVW9JU09uSlJNdi16Vlc2SFBVMUR6MldzWktrWHc5TjgtVjFHcVpCdm9pQkd1WHEzQlhFVGZMeE5ReTRvUGQ0RHJITXdwSk00UGJR?oc=5)
-
----
-
-### [持続的な乾いた咳があり、その後の診察で2種類の肺がんが同時に診断された。](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbHdyWndHVzZEcWVkSnk5NUYzdEYwS29RUlZ6TnhISUEwckFFWmdzUDZmR1FFNkt0X2hCMjdxSEhIdlZyUUphM3Q1eGE2cF9vN0RkNEdkZ3NHdmlQX0xQSFliQmszT2NXNUx6VGRndkp0bXp4aTljd3kwN0t1NE84T0VtVlk5TXI0VHBDbmVjZ3FMN3FfUWpJ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">肺がん</span>
-
-<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbHdyWndHVzZEcWVkSnk5NUYzdEYwS29RUlZ6TnhISUEwckFFWmdzUDZmR1FFNkt0X2hCMjdxSEhIdlZyUUphM3Q1eGE2cF9vN0RkNEdkZ3NHdmlQX0xQSFliQmszT2NXNUx6VGRndkp0bXp4aTljd3kwN0t1NE84T0VtVlk5TXI0VHBDbmVjZ3FMN3FfUWpJ?oc=5)
 
 ---
 

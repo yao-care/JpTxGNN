@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Epirubicin に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/epirubicin/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Epirubicin 関連ニュース
@@ -40,6 +40,26 @@ last_modified_at: 2026-12-26
 </div>
 
 ## 関連ニュース（50 件）
+
+### [肺がんは、心臓を圧迫する危険な合併症を静かに引き起こすことがある。](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTUszY0ZKNVM5MFc0ZlZRSnFHZkJCYkNxOGtIdUVNZEN1Y2V4V3BmSjVjdUd5ZUtNM1c5MUZvcHZSS1RQSHpIMGl6T1ZEaUN1R0JHT2lyOExpTGZSS1FuTElZTGM3UC00VzFFS0FndENVMERMN0c1NTdXV093VTVIU2tvcjRiVGJXbWRn?oc=5)
+
+2026-12-27 <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「肺がん」→ 予測適応症「small cell lung carcinoma」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTUszY0ZKNVM5MFc0ZlZRSnFHZkJCYkNxOGtIdUVNZEN1Y2V4V3BmSjVjdUd5ZUtNM1c5MUZvcHZSS1RQSHpIMGl6T1ZEaUN1R0JHT2lyOExpTGZSS1FuTElZTGM3UC00VzFFS0FndENVMERMN0c1NTdXV093VTVIU2tvcjRiVGJXbWRn?oc=5)
+
+---
+
+### [【闘病】半年以上続いた微熱と倦怠感の正体は『急性リンパ性白血病』…骨髄移植を経た現在（メディカルドック）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5hMW5sTEp0dnRMZU1XZXp0d0lFV3JBUG1uendZUzV5MWtKdFRadUNfSVI5dXVfNUgyZDV6RC1BMXA5a3h4UUduWHRQbDNKSEFuc1A5RFZIdGhtMFNqWWlSMzQwOVFVbURzX1BQbWJxYVJaV1FHdGFEczJFTWFhQlE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「白血病」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L5）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5hMW5sTEp0dnRMZU1XZXp0d0lFV3JBUG1uendZUzV5MWtKdFRadUNfSVI5dXVfNUgyZDV6RC1BMXA5a3h4UUduWHRQbDNKSEFuc1A5RFZIdGhtMFNqWWlSMzQwOVFVbURzX1BQbWJxYVJaV1FHdGFEczJFTWFhQlE?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/9b5a523199143d72ec97bdcad16ca05b6217bb8c?source=rss)
+
+---
 
 ### [不妊治療で乳がんになりやすい？閉経が早まる？医師が疑問に回答（Hanasone）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1MZzY0M2VlSjFCbm9SMjZtc2R2MnhNbnJ1ZnlXdE5mM2RsMXBBNWZIQjZ0OG51ZlJSajMwQlpGVFlxNDN2QzFocm1qejVuOFljMWtmTVdsMWRrdnVFbXZpZjJKemhqTFFCZTV6bFVIQkF4T21Cd1FyeTlRNU56UHM?oc=5)
 
@@ -371,6 +391,16 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [【承認申請】グローフィタマブ、再発又は難治性の大細胞型B細胞リンパ腫に対する承認を申請](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBWa3Q5cGVlZGxhNGJIaGRGTVJUMWxnZUtndzRYdmMzaXB2ZXFjZkx6akJZaGc3a0ZacHRVazZkRXEzOTlrRHEzYQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">B細胞リンパ腫</span>
+
+<span class="news-basis">対応：「B細胞リンパ腫」→ 既存の適応症</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBWa3Q5cGVlZGxhNGJIaGRGTVJUMWxnZUtndzRYdmMzaXB2ZXFjZkx6akJZaGc3a0ZacHRVazZkRXEzOTlrRHEzYQ?oc=5)
+
+---
+
 ### [【乳がん検診】針を刺さずに乳房の石灰化を見分ける? MRIの新技術を検証へ【岡山大学】(RSK山陽放送)](https://news.yahoo.co.jp/articles/8d8a7ab4beee3694261a3e85fc1b535d2868f70b?source=rss)
 
 2026-12-22 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
@@ -508,36 +538,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">対応：「血液がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L5）</span>
 
 出典: [オリコンニュース](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fSkpOV2R5ckg3Ul8xTkhwMERqMUZVaVRzVmg5eDNFUVdkcnFjcEgwb0VwbEFsODF6cVZ3M2lldW82ZUxRVkJxMHlzdE01ZjM2WnRNbHlPM1BlZw?oc=5)
-
----
-
-### [遺伝が関わる白血病の新たなマウスモデルを開発 ―発症前の薬剤介入で白血病の発症を遅延―](https://news.google.com/rss/articles/CBMidkFVX3lxTFBCWmFqVzkxREdHekpfWUxOeEZ1SkZ4cEs5MW9UQ0tPUXhiTHY3SV9BQ0NBYk0tNVhpVTdvcmR3TmZNQ2ppTjZKbGZKY0ZjYlhOQl95cXhrbXNFMFBFOE1zckZSOHNreU9oMEFVZ2h4d0ZqRVFUamc?oc=5)
-
-2026-12-21 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L5）</span>
-
-出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMidkFVX3lxTFBCWmFqVzkxREdHekpfWUxOeEZ1SkZ4cEs5MW9UQ0tPUXhiTHY3SV9BQ0NBYk0tNVhpVTdvcmR3TmZNQ2ppTjZKbGZKY0ZjYlhOQl95cXhrbXNFMFBFOE1zckZSOHNreU9oMEFVZ2h4d0ZqRVFUamc?oc=5) · [西日本新聞me](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1heUp0N3BIWjJKZWtua1VIQ1E0MlJZLUc0eno2X0pLa2N1YkVHZ1NJcVZSTmZCWU1Nb3FpMDVtekJxdjl2RmVsMFNNRHR2bS1GWWJmSXdxRQ?oc=5)
-
----
-
-### [RUNX1-FPDの白血病発症前介入、マウスで進展遅延 - Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE0yWWhaQ1hyQ3pmNUdDMHBiSkFJYW9YOTdzT2ZnT1ExYVR1Vl9IOTFYMTh4UUpLS2tzWjhqZEFTaVdSWllUSXJj?oc=5)
-
-2026-12-21 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L5）</span>
-
-出典: [Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE0yWWhaQ1hyQ3pmNUdDMHBiSkFJYW9YOTdzT2ZnT1ExYVR1Vl9IOTFYMTh4UUpLS2tzWjhqZEFTaVdSWllUSXJj?oc=5)
-
----
-
-### [さくら🌸乳癌サバイバー🔰 (@sakura8ycy) on X](https://news.google.com/rss/articles/CBMiO0FVX3lxTE5tWmpxdTFlSTliWEp6Z2o2VlFGMmEwSC1sSEtlSVlqQjRzeGpDV3JSbktxVldER2N1emM0?oc=5)
-
-2026-12-21 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
-
-出典: [Howl.link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE5tWmpxdTFlSTliWEp6Z2o2VlFGMmEwSC1sSEtlSVlqQjRzeGpDV3JSbktxVldER2N1emM0?oc=5)
 
 ---
 

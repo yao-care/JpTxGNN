@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "アクトスＯＤ錠３０　３０ｍｇ（選） に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/pioglitazone/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # アクトスＯＤ錠３０　３０ｍｇ（選） 関連ニュース
@@ -50,6 +50,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">対応：「2型糖尿病」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPcFZodTU3Qm1raE9RSndpcWJmS1ZZRnFIZV9Gb1NzWlZQWkstNHFGMWVEZ2x6Zzl4bk5hTlRuTFI5YXhtQUpMZ2ktYzFmWFV2T0hjNWRjX1dqY05RQ1Z1Ym1XUEwxN3lNakpGNzl1YW5ZRmFmc21sUVlIZGxxb2hXRnpfdmpCSWswUUJMWUFqVTFEZktLc2R1bmtfTlZhY00?oc=5)
+
+---
+
+### [糖尿病患者における積極的降圧治療は認知機能低下を抑制するのか？（解説：石川 讓治 氏）－2211｜CareNet.com](https://news.google.com/rss/articles/CBMiXEFVX3lxTE10c3Q5dWtPZUxwdFN1VnFDdTNpNGVrRTVwY0pheWJ3T294TDQ1SnNjSjFoblBGZFR2c2k4RWREalJKd29XS2ZUWFRpYTk1UjFGYTJQQW5wczFQX3Nu?oc=5)
+
+2026-12-25 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiXEFVX3lxTE10c3Q5dWtPZUxwdFN1VnFDdTNpNGVrRTVwY0pheWJ3T294TDQ1SnNjSjFoblBGZFR2c2k4RWREalJKd29XS2ZUWFRpYTk1UjFGYTJQQW5wczFQX3Nu?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxQdGk5NUw3UDYzcGNoUzJDRElqQnAwcFlXSFNEcXF1LVh3VEZIeXJSM2pVNHNxZndDMkVNT3RMekwzMUN4RGsxcGRzZU9LWHBsTmx5RjhSNnU2ZEVBRU1EaUM1a19hVWJLcmJtZzRKZHlZM0x2dGpsWF9iazdUb1hONWkxQXh2cEpCaU13SGZiMk5iT2lRSlZUUy1UTnJnRnd3N1NUSzlMT2hwa1F0YVJN?oc=5)
-
----
-
-### [10年間インスリン注射を続けてきた36歳の女性は、その後、新たなタイプの糖尿病と再診断された。](https://news.google.com/rss/articles/CBMirgFBVV95cUxNcE5IS2FkbEtTOVVubGppWTBWd0N6UHRvZG9PMTVydGRoZE5XNjlETWMtd3FsRnZ6VjhVQ0xyMHNrT1F3aEtGLWtrSlFDV1Ruazlrb2ZyNHRIdnpMd0NhTzQ1emZXZU1mQXBmUW10ejJTZUNWSTJPXzBrcHZlOG1IcUdvbk1aZXR3eS1OUXlodVZ4Vzd5dVo1SmJDbUhLYjdDVlZSN3l2OTVBXzNwdnc?oc=5)
-
-2026-12-05 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNcE5IS2FkbEtTOVVubGppWTBWd0N6UHRvZG9PMTVydGRoZE5XNjlETWMtd3FsRnZ6VjhVQ0xyMHNrT1F3aEtGLWtrSlFDV1Ruazlrb2ZyNHRIdnpMd0NhTzQ1emZXZU1mQXBmUW10ejJTZUNWSTJPXzBrcHZlOG1IcUdvbk1aZXR3eS1OUXlodVZ4Vzd5dVo1SmJDbUhLYjdDVlZSN3l2OTVBXzNwdnc?oc=5)
 
 ---
 

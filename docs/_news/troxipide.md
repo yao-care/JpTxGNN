@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Troxipide に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/troxipide/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
 # Troxipide 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Troxipide に関するニュースは？">
-<strong>Troxipide</strong> には現在 <strong>12 件</strong>の関連ニュースがあり、予測適応症は 7 件です。
+<strong>Troxipide</strong> には現在 <strong>11 件</strong>の関連ニュースがあり、予測適応症は 7 件です。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/troxipide/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（12 件）
+## 関連ニュース（11 件）
 
 ### [画像20 / 31＞「余命半年」を宣告された夫→誰もが認める「黄色さ」で病院へ行き余命宣告…初診の「胃炎」から末期のすい臓がん判明まで【作者に聞く】](https://news.google.com/rss/articles/CBMibkFVX3lxTE5iZVl1eEdLZlBUM0RDVElZMXJ1a0NVT28xQTd0aFR3ckZoanp1T0xCT3I1RGVtaGM5S1FWUDlJUUNlcks2cXVIMUhkLVVDanNOQ3h6a1Y1NGcwWDhSM01vX3gtYmxFSFdLWVJ4TC13?oc=5)
 
@@ -148,16 +148,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">対応：「食道炎」→ 予測適応症「食道炎 (Esophagitis) (esophagitis (disease))」（L5）</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9iRE1HaWFKa3VEcGF0NFFGQzRSQkxjOW5TNWtrMXFKVG9Nak42clB6cjFfYlFDT2pXWjF1SmNFdk5FeDlKQm5qRnAxWkluLTh6Q2VBcjRUaE1VMVJYcGc?oc=5)
-
----
-
-### [成人の5人に1人が患う逆流性食道炎 放置すると“耐酸性”の「バレット食道」になりがん発症 胸やけ、胃もたれ…受診の目安を医師に聞いた](https://news.google.com/rss/articles/CBMiTkFVX3lxTE16UnhocURCT2tyWDZISGlabWlJX1cwVmFCeFdQTXJwekN3cW9ocnVpTzFuU25RM1hNalNHeFFITm95bXU5ZVphSlFsV1lCQQ?oc=5)
-
-2026-11-27 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">食道炎</span>
-
-<span class="news-basis">対応：「食道炎」→ 予測適応症「食道炎 (Esophagitis) (esophagitis (disease))」（L5）</span>
-
-出典: [FNNプライムオンライン](https://news.google.com/rss/articles/CBMiTkFVX3lxTE16UnhocURCT2tyWDZISGlabWlJX1cwVmFCeFdQTXJwekN3cW9ocnVpTzFuU25RM1hNalNHeFFITm95bXU5ZVphSlFsV1lCQQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ニューロタン錠５０ｍｇ（選） に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/losartan/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # ニューロタン錠５０ｍｇ（選） 関連ニュース
@@ -41,6 +41,16 @@ last_modified_at: 2026-12-26
 
 ## 関連ニュース（50 件）
 
+### [自宅で毎朝、血圧測定を 目標は１３０未満キープ｜全国のニュース｜Web東奥](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBMaHZHdlQ1WEg5aUlvYnBXcjFpX2ZuSDZ0ckRhNk9JdXRpQ3k0YTE5ZDFtdkVzRm5BRGpLbkRhU1VydXFzckQ5a1l6V09CU3dNWlRoM0Q5STY?oc=5)
+
+2026-12-26 <span class="news-indication-tag">高血圧</span>
+
+<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
+
+出典: [東奥日報社](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBMaHZHdlQ1WEg5aUlvYnBXcjFpX2ZuSDZ0ckRhNk9JdXRpQ3k0YTE5ZDFtdkVzRm5BRGpLbkRhU1VydXFzckQ5a1l6V09CU3dNWlRoM0Q5STY?oc=5)
+
+---
+
 ### [「冬の朝」は血管の大敵》「朝食にトマトジュース」「朝の水・朝風呂のリスク」冬の「早朝高血圧（モーニングサージ）」を避ける血管防衛術（女性セブンプラス](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRjhXM09BQVZPVHgtWjVBTjJKeDdGYVhJeDkzYW1raUttTF9vamR3OHRXdE1mTER4ekxDWUVBVEk0RzFKdXJPbWZma0pia285R1l0Y3ZEdmhQM1ZTWDVmbG9kdWhybF9RalFWaU90Wm9IR09lLTF1d2JKNHFXal9qWnAzY3N0a3ox?oc=5)
 
 2026-12-26 <span class="news-indication-tag">高血圧</span>
@@ -68,6 +78,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxOaS1JSjQxVWNsZmZHRVgyemRydHVHR2tEaTJ3N2ltSUZJc0dmNUZzMmtlSE5fNVBYR1l6YXd0Z1FnYkd5Um80UlFudXN3WkVROU9yeGJmcGJaOEgtR21leVJnajYzVTViWmNORy1leEFkcTYxOUdPU3dtUThGemdXSmtaVnQ4MEJDLTVsSVdUd2w?oc=5)
+
+---
+
+### [糖尿病患者における積極的降圧治療は認知機能低下を抑制するのか？（解説：石川 讓治 氏）－2211｜CareNet.com](https://news.google.com/rss/articles/CBMiXEFVX3lxTE10c3Q5dWtPZUxwdFN1VnFDdTNpNGVrRTVwY0pheWJ3T294TDQ1SnNjSjFoblBGZFR2c2k4RWREalJKd29XS2ZUWFRpYTk1UjFGYTJQQW5wczFQX3Nu?oc=5)
+
+2026-12-25 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiXEFVX3lxTE10c3Q5dWtPZUxwdFN1VnFDdTNpNGVrRTVwY0pheWJ3T294TDQ1SnNjSjFoblBGZFR2c2k4RWREalJKd29XS2ZUWFRpYTk1UjFGYTJQQW5wczFQX3Nu?oc=5)
 
 ---
 
@@ -518,26 +538,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxPVnkzWHhMNHRHS215QzZxRUQ5U2V4SUY0RS15Nl9LWEltenppbjlndnpWY0lEQ25TYzIyZmF0NDJZMXJRbkd6SGNnVTJLTE9JbzI2VG9lTThUU2lBWGFKQVJEN2lSSlhjenRYaXVIcEwxV24zbHlMLVZCRWFTMVdJYjBnalI?oc=5)
-
----
-
-### [内分泌疾患および糖尿病の治療能力を向上させる。](https://news.google.com/rss/articles/CBMijAFBVV95cUxOT0Y3U1VRc1NkUElENXBHYU5SeWhBV2hpRnU0aWJRRGpVWW9VaWlUMmhIa2JBei1kSnkwdWRBb2Z4ejI4Z1pDSjVRajltQXFHdW5JNlZYeW85anNabklVUEtlakhITjdxcWVhRkNpUjBXM0VPbjF1TWZidDVmbi1LVHRWY29ETFBJanJVLQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxOT0Y3U1VRc1NkUElENXBHYU5SeWhBV2hpRnU0aWJRRGpVWW9VaWlUMmhIa2JBei1kSnkwdWRBb2Z4ejI4Z1pDSjVRajltQXFHdW5JNlZYeW85anNabklVUEtlakhITjdxcWVhRkNpUjBXM0VPbjF1TWZidDVmbi1LVHRWY29ETFBJanJVLQ?oc=5)
-
----
-
-### [遠隔医療のMaven Clinic、不妊支援AIを拡充し妊娠中の高血圧管理を強化 - AT PARTNERS](https://news.google.com/rss/articles/CBMicEFVX3lxTE4tTE9KRUt1X1FqYlpFQWpFU2R0bFBrdGN0TkZ2Nk53X1o0VmdLRkMyeWVoYlBCSXo5UERXZnNOMXVKNWhES3RwVXJ3cC1DQVdOWTZGeE9UaUlIMl9ZVVltMHlVeG5DZVRVMktDVDdLanI?oc=5)
-
-2026-12-09 <span class="news-indication-tag">高血圧</span>
-
-<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
-
-出典: [AT PARTNERS](https://news.google.com/rss/articles/CBMicEFVX3lxTE4tTE9KRUt1X1FqYlpFQWpFU2R0bFBrdGN0TkZ2Nk53X1o0VmdLRkMyeWVoYlBCSXo5UERXZnNOMXVKNWhES3RwVXJ3cC1DQVdOWTZGeE9UaUlIMl9ZVVltMHlVeG5DZVRVMktDVDdLanI?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "結膜炎 (conjunctivitis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "結膜炎 (conjunctivitis) に関する健康ニュース。ニュース 2 件、関連医薬品 7 件。"
+description: "結膜炎 (conjunctivitis) に関する健康ニュース。ニュース 3 件、関連医薬品 7 件。"
 permalink: /news/conjunctivitis/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-27
 ---
 
 # 結膜炎 (conjunctivitis) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="結膜炎 (conjunctivitis) に関するニュースは？">
-<strong>結膜炎 (conjunctivitis)</strong> には現在 <strong>2 件</strong>の関連ニュースと 7 件の関連医薬品があります。
+<strong>結膜炎 (conjunctivitis)</strong> には現在 <strong>3 件</strong>の関連ニュースと 7 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ last_modified_at: 2026-12-21
 </ul>
 </div>
 
-## 関連ニュース（2 件）
+## 関連ニュース（3 件）
+
+### [医師はそれを一般的な結膜炎と誤診し、角膜潰瘍のリスクについて警告した。](https://news.google.com/rss/articles/CBMimAFBVV95cUxNZUVxSkY3R3lyOFVSVkNPU2U1UEIyTTNnMW1kd2l3Ylg4cDZFMWNBOVU5SDZkSHl4RzRJZHk5VFM1S0tEVThrVmhQeFUyMTV6ckxtSzNrUkhMZ1pzTzJjZDFOa2hFVmdoMzlmV0NMN3JER2ZVWmZVaV9TSXNIdnVZME1OaUM1MHlOSnViZGg4aF9vRnd0a0FCUg?oc=5)
+
+2026-12-27
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxNZUVxSkY3R3lyOFVSVkNPU2U1UEIyTTNnMW1kd2l3Ylg4cDZFMWNBOVU5SDZkSHl4RzRJZHk5VFM1S0tEVThrVmhQeFUyMTV6ckxtSzNrUkhMZ1pzTzJjZDFOa2hFVmdoMzlmV0NMN3JER2ZVWmZVaV9TSXNIdnVZME1OaUM1MHlOSnViZGg4aF9vRnd0a0FCUg?oc=5)
+
+---
 
 ### [眼科定点（急性出血性結膜炎・流行性角結膜炎）報告数等](https://news.google.com/rss/articles/CBMiV0FVX3lxTE82R3BZUWY3S0ZPeUVyWWNoZkFTNGxqMDV5WWdWaG1meTY3N1JyTXV3M2pfaTl0Q2cwQlhQVjlrZHZNR1VRN3ZPVU5fbzdfLUxPelJpNFpXRQ?oc=5)
 

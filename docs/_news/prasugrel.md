@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "プラスグレル錠５ｍｇ「ＤＳＥＰ」 に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/prasugrel/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # プラスグレル錠５ｍｇ「ＤＳＥＰ」 関連ニュース
@@ -50,6 +50,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">対応：「ハンセン病」→ 予測適応症「leprosy」（L5）</span>
 
 出典: [京都新聞デジタル](https://news.google.com/rss/articles/CBMiWEFVX3lxTE12VGhiZlkzNVdQeWk4QkJjczA1TjBJLVNyVkV4NUNETzJCdEpEdDFHSVlHZWRNYm16Y2FrQ0dOQUV4elRXMENGRXU5ZE9DSlQ1ZE4yTGN6RnA?oc=5)
+
+---
+
+### [画像8 / 279＞父が倒れた原因は、薬？リウマチの薬と風邪薬しか飲んでいなかったけれど、詳しく調べることに／父が全裸で倒れてた。](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
+
+2026-12-26 <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">リウマチ</span>
+
+<span class="news-basis">対応：「リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
 
 ---
 
@@ -113,6 +123,16 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [【新・地域考】ハンセン病の教訓 どう継承 減少続く療養所の入所者](https://news.google.com/rss/articles/CBMijgFBVV95cUxNRnQ2cmdNcmhla2lZTzl2ZVZ1SGZFMTBJM3AtcXdNUFZwWmtsUjYzdE8zV3VkZjJPUy1ZM3kxZXJRM2dQNTJZTFhhS2pMd181NUxjcnlSS3ZEd3ZnbDJxcnk4Q25tRTh0NE1fNG9uTXpkckhRVEIzSjVrY0JHRmloRUYzN3V6OGdHbEUxdUxn?oc=5)
+
+2026-12-25 <span class="news-indication-tag">ハンセン病</span>
+
+<span class="news-basis">対応：「ハンセン病」→ 予測適応症「leprosy」（L5）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMijgFBVV95cUxNRnQ2cmdNcmhla2lZTzl2ZVZ1SGZFMTBJM3AtcXdNUFZwWmtsUjYzdE8zV3VkZjJPUy1ZM3kxZXJRM2dQNTJZTFhhS2pMd181NUxjcnlSS3ZEd3ZnbDJxcnk4Q25tRTh0NE1fNG9uTXpkckhRVEIzSjVrY0JHRmloRUYzN3V6OGdHbEUxdUxn?oc=5)
+
+---
+
 ### [ハンセン病施設の存続を](https://news.google.com/rss/articles/CBMiVEFVX3lxTFA5R2VYck9qd1pSVTQ1alQyNmFkY2ZCbUhWUUhJM2FZU2szZ2hBbk1wTU9XRnV3TTlIcUpLNVlMMUd3ak1xbl81QmtDZzFtMzZ6YUVZUg?oc=5)
 
 2026-12-25 <span class="news-indication-tag">ハンセン病</span>
@@ -129,7 +149,7 @@ last_modified_at: 2026-12-26
 
 <span class="news-basis">対応：「ハンセン病」→ 予測適応症「leprosy」（L5）</span>
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5kUnduTU1qai1zWEh1NnlIVW9zUUJ1d2cycUVycHNfNDgtZ1NSMm5sN1puM1RzZzlUY2c3VjNlOFpQa3h4TjNGay1MWnJTUmF5eFhtRFRPYnVWb1E0MkpCWnc1YlYxdEtQX0RuRGZKbFVWNXRjMTZSZXFRbmJYSUE?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxQV2xaOXpnd2xQQWc2OFNMRTBTYVdkay05WHZtSTVuaUNjNXlMSmZjQjR4bGNpY1FJemhrRG1zZ0VPQk5nSnE4Ui1ac2o3X1FvWFF4c1VHWVMzNm4wdDJSeDh0VEZEZnlXX3o4dFNrMVgyWnl1RHJMVkNfSTJtSTJtcjFtYnlqMjhWanZWaU9n?oc=5)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5kUnduTU1qai1zWEh1NnlIVW9zUUJ1d2cycUVycHNfNDgtZ1NSMm5sN1puM1RzZzlUY2c3VjNlOFpQa3h4TjNGay1MWnJTUmF5eFhtRFRPYnVWb1E0MkpCWnc1YlYxdEtQX0RuRGZKbFVWNXRjMTZSZXFRbmJYSUE?oc=5)
 
 ---
 
@@ -149,7 +169,7 @@ last_modified_at: 2026-12-26
 
 <span class="news-basis">対応：「リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
 
-出典: [TVer](https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yd2dYWkw5SmduUFdWY0ZpeTdqMWtVNWYxbUFnRHZNVnlDd0V4S3Ntd19pellDSl9TQXlUTGJBb0xORDJPdG81VXBUZw?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5PMndBVF9MemExV1AzZ3RQU2hvV0J4Q1dyREhoUm5HdnFpaWpKN2k4TUowRzllazBaV1NkTHBLMFFxRGlueWc3dmhnRFg2czl2X2tCeVBaaXhIMUtjOTdUZURHUXZ2RmlCY1JBY3picEgzbzVDM1JUMGdYdlRhdlE?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5aQzBIVlNoeGxkSmZpR0JmRk03OTc1TVJPWmxpYzc3eTZmNW84Tjljb1dqM1dSZHVlT0hwTmE2ZlNyYmMwdEJRRzVLLWlEb0c5Nm9DZ2VoeFVrVjVsV1NjcXg2cDhlV3VjYkhhX0VWblFNRHlkcURXVHNPTG4?oc=5)
+出典: [TVer](https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yd2dYWkw5SmduUFdWY0ZpeTdqMWtVNWYxbUFnRHZNVnlDd0V4S3Ntd19pellDSl9TQXlUTGJBb0xORDJPdG81VXBUZw?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1dzQtVVR3RkdmSXMwWVhKeThWZW5WdHBNajJEMERwVzAzRExQU3JDUEZZTC1aX2w5WkVuazJ5cjFuLU85UXdxb3FOYm41bTExUFdvM1JiaFdISkxYSXc?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5aQzBIVlNoeGxkSmZpR0JmRk03OTc1TVJPWmxpYzc3eTZmNW84Tjljb1dqM1dSZHVlT0hwTmE2ZlNyYmMwdEJRRzVLLWlEb0c5Nm9DZ2VoeFVrVjVsV1NjcXg2cDhlV3VjYkhhX0VWblFNRHlkcURXVHNPTG4?oc=5)
 
 ---
 
@@ -170,16 +190,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
 
 出典: [PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RSEJhZ2xWektnRFBJOENwQ0E4aWxCRTdkNkljLXRGUU9BdW1WYV93bEJjODRTR2xyc1RrUXQxc3gxTW5ZN20tbmNhNFFWdmM?oc=5)
-
----
-
-### [画像8 / 279＞父が倒れた原因は、薬？リウマチの薬と風邪薬しか飲んでいなかったけれど、詳しく調べることに／父が全裸で倒れてた。](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
-
-2026-12-23 <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">リウマチ</span>
-
-<span class="news-basis">対応：「リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">対応：「狭心症」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yZTlENnhoLWNMeEFhTXFDYW5hTGhLQlpjeWRQdWtUVVMxc3pLT3JqVkVMRGZSZnI4TFB3N01WN05vcGg4c29QU1NNWFlJd21XYlVzalpFRU5OVWFmQm5N?oc=5)
-
----
-
-### [ハンセン病家族補償認めず 養子縁組で熊本・沖縄２組](https://news.google.com/rss/articles/CBMib0FVX3lxTFA5QUczQ3hRMnI5VmRkeXdTZEw3MlFPLW9kTUh3VzRKVkh0aTZ5OS14T19KZkg0YlF6eWt5T2xxaEVla2FUVm1GT2t3N1BBTWk3OGw2TGFKcGF0eDdWU0VpV2FaWHBROGdMcGRSX2lvdw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">ハンセン病</span>
-
-<span class="news-basis">対応：「ハンセン病」→ 予測適応症「leprosy」（L5）</span>
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTFA5QUczQ3hRMnI5VmRkeXdTZEw3MlFPLW9kTUh3VzRKVkh0aTZ5OS14T19KZkg0YlF6eWt5T2xxaEVla2FUVm1GT2t3N1BBTWk3OGw2TGFKcGF0eDdWU0VpV2FaWHBROGdMcGRSX2lvdw?oc=5)
 
 ---
 

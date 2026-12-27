@@ -3,9 +3,9 @@ layout: default
 title: "マラリア (malaria) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "マラリア (malaria) に関する健康ニュース。ニュース 27 件、関連医薬品 2 件。"
+description: "マラリア (malaria) に関する健康ニュース。ニュース 28 件、関連医薬品 2 件。"
 permalink: /news/malaria/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # マラリア (malaria) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="マラリア (malaria) に関するニュースは？">
-<strong>マラリア (malaria)</strong> には現在 <strong>27 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>マラリア (malaria)</strong> には現在 <strong>28 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 関連ニュース（27 件）
+## 関連ニュース（28 件）
 
 ### [【独自】精神疾患の日本兵に感染人体実験 蚊用意、マラリア発症](https://news.google.com/rss/articles/CBMic0FVX3lxTE1JTjlaTHJzMkxnNE9zZE9CX0tXTjBZQzJtZ19yU0YtZTU0Ukc1UWhJeFBDemJ6TGFrbVhib1hBOW5JNTI4RVV2REkyQ3RUYWV0RlZqWWl5QjVRN19jMkhleWRULXBTdFVaQTNxaGdPa0RiRk0?oc=5)
 
@@ -70,6 +70,14 @@ last_modified_at: 2026-12-26
 2026-12-23
 
 出典: [Howl.link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE16UGl0OVBpU1FHX19hbWlzakkyR1pBbEk3VzZ3NkluZmdhXzhORzAzRi00eE9OeFNQY2Iw?oc=5)
+
+---
+
+### [血液分析技術で挑む、 マラリア撲滅への道のり - シスメックス](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aMDVBU2xiZldZSWo2ejhhUTRETXIxSVhLRG5BQTY1VlhXczR3dnh1cWoxNzNOYjZpSTlOblVzVFNaazNPdmZmbGROQWNweXBiYjhBc3dKV1RZS0hnTHRja3RaSGI?oc=5)
+
+2026-12-23
+
+出典: [シスメックス - Sysmex](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aMDVBU2xiZldZSWo2ejhhUTRETXIxSVhLRG5BQTY1VlhXczR3dnh1cWoxNzNOYjZpSTlOblVzVFNaazNPdmZmbGROQWNweXBiYjhBc3dKV1RZS0hnTHRja3RaSGI?oc=5)
 
 ---
 

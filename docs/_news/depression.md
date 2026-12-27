@@ -3,9 +3,9 @@ layout: default
 title: "うつ病 (depression) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "うつ病 (depression) に関する健康ニュース。ニュース 12 件、関連医薬品 11 件。"
+description: "うつ病 (depression) に関する健康ニュース。ニュース 11 件、関連医薬品 11 件。"
 permalink: /news/depression/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # うつ病 (depression) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="うつ病 (depression) に関するニュースは？">
-<strong>うつ病 (depression)</strong> には現在 <strong>12 件</strong>の関連ニュースと 11 件の関連医薬品があります。
+<strong>うつ病 (depression)</strong> には現在 <strong>11 件</strong>の関連ニュースと 11 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 関連ニュース（12 件）
+## 関連ニュース（11 件）
 
 ### [成人のうつ病：間違った方法で「治そう」としないでください。](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSXYyc2VNZUFwSFVnTXJ1UkpsYW1ZRTFUd3NPME5RUjA0eVJyZC02SVl2SExXV3kySlJSQXR5ZTBDR0FIcjhLZ3MyV21DdmVMdFhZOFBhS1laR3VBLWdGcTFtMU05c3FmWWowMGhfV1VTS3lQMTc0b1hwTlBreHh4UmJhUEpsTFdJZGc?oc=5)
 
@@ -125,14 +125,6 @@ last_modified_at: 2026-12-26
 2026-11-27
 
 出典: [ABEMA](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RRHowY3Y1ZXRzanJldjIzU2RpRGxMcW1ELXUxazY2d05IMk5YOFdodVVKUTR5RmVYRjhBc3c5ODlTa3lPX1JNcXZTQnJ2U0piR1ZBcjRnZ2xqZUlz?oc=5)
-
----
-
-### [うつ病公表の姉妹ユーチューバー、２カ月以上続く病気明かす「毎日頭が死ぬほど痛い」（日刊スポーツ）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1fdG5iUUU0WmhVQTl0eHFYTS1ucU83emxpeXNkbzN2ZDEydHVIbVZ2Q08za1JJbGFIZlZwdGlUbmFRRzRqUXUtY2JZNVdiUVFKMG0zblljem9sXzBOWlNOd3ZuWkRiSkM1N01ST2lJT0t2M2NvWlhQRDQxeGtDcDg?oc=5)
-
-2026-11-27
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1fdG5iUUU0WmhVQTl0eHFYTS1ucU83emxpeXNkbzN2ZDEydHVIbVZ2Q08za1JJbGFIZlZwdGlUbmFRRzRqUXUtY2JZNVdiUVFKMG0zblljem9sXzBOWlNOd3ZuWkRiSkM1N01ST2lJT0t2M2NvWlhQRDQxeGtDcDg?oc=5)
 
 ---
 

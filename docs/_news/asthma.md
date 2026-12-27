@@ -3,9 +3,9 @@ layout: default
 title: "喘息 (asthma) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "喘息 (asthma) に関する健康ニュース。ニュース 10 件、関連医薬品 11 件。"
+description: "喘息 (asthma) に関する健康ニュース。ニュース 9 件、関連医薬品 11 件。"
 permalink: /news/asthma/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # 喘息 (asthma) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="喘息 (asthma) に関するニュースは？">
-<strong>喘息 (asthma)</strong> には現在 <strong>10 件</strong>の関連ニュースと 11 件の関連医薬品があります。
+<strong>喘息 (asthma)</strong> には現在 <strong>9 件</strong>の関連ニュースと 11 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 関連ニュース（10 件）
+## 関連ニュース（9 件）
 
 ### [喘息の症状に使える市販薬のおすすめ人気ランキング【2026年12月】](https://news.google.com/rss/articles/CBMiPkFVX3lxTE0yWnFWNGJ3bVY5R1dLai13Ti1VZXZkcVd4Qy1DaDdDV0xuV1N1YTBkSk9sdEFQd1lJUzBKMTdB?oc=5)
 
@@ -110,14 +110,6 @@ last_modified_at: 2026-12-22
 2026-11-29
 
 出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/c61ba053d0e7f4592ea18465bac56d652da0f9f9?source=rss)
-
----
-
-### [なぜ女性のぜんそくは重くなりやすく、薬が効きにくいのか　成人患者は男性の2倍(ナショナル ジオグラフィック日本版)](https://news.yahoo.co.jp/articles/380e9ea4fccc430f8b3efd5b74ade35a63a190a0?source=rss)
-
-2026-11-27
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/380e9ea4fccc430f8b3efd5b74ade35a63a190a0?source=rss)
 
 ---
 

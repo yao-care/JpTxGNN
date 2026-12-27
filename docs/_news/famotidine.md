@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ガスター錠１０ｍｇ（選） に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/famotidine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # ガスター錠１０ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="ガスター錠１０ｍｇ（選） に関するニュースは？">
-<strong>ガスター錠１０ｍｇ（選）</strong> には現在 <strong>33 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
+<strong>ガスター錠１０ｍｇ（選）</strong> には現在 <strong>34 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/famotidine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（33 件）
+## 関連ニュース（34 件）
+
+### [頭皮ニキビは洗いすぎると悪化する！？炎症を抑えるための対策と生活習慣【眠れなくなるほど面白い 図解 髪の話】](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DZlNqejdXQm9ZTXRhQm5POXo4NVJnaWNyZGNuOVJKaDRkc1JKaHF2MFNubFkwUGwzWE5wVUpDcFh5czdNN1BtMDVCSW5yZlpjdE9zU2c2TGZOU2RrOUtz?oc=5)
+
+2026-12-26 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 予測適応症「ニキビ (acne) (acne (disease))」（L5）</span>
+
+出典: [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DZlNqejdXQm9ZTXRhQm5POXo4NVJnaWNyZGNuOVJKaDRkc1JKaHF2MFNubFkwUGwzWE5wVUpDcFh5czdNN1BtMDVCSW5yZlpjdE9zU2c2TGZOU2RrOUtz?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tRDg3bm5DTUd4cDRYQ1B4ZklBZFJUSWJaWXBDbXI5NXc3SjVKc3dVdGxBamlkRGR0bzBXZGsteEdIX1ZuejdmNVZMbC02ZXN3dGJvNk54d0g0RVJnWU9Z?oc=5)
+
+---
+
+### [【画像】まゆりなclinic名古屋栄「まゆりな式 ニキビ・ニキビ跡治療パーソナルプランニング」｜予防から赤み・凹凸まで肌に合わせて計画 2/7 - ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5Sb2szYktUYk5DNlNfajd6dXZja1JXUFA4VXJDbWtKN0VoT2pRT2RuWGRrTUxBLTZmZWhMX3l0TnhrV3pVVzZveHpuQ0ZrTWhlUng4Z2VtaGIycUpVQTNxay14SnFYVzdacFNpMnlnY1NsQjNKVEgtRU9nVE8?oc=5)
+
+2026-12-26 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 予測適応症「ニキビ (acne) (acne (disease))」（L5）</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5Sb2szYktUYk5DNlNfajd6dXZja1JXUFA4VXJDbWtKN0VoT2pRT2RuWGRrTUxBLTZmZWhMX3l0TnhrV3pVVzZveHpuQ0ZrTWhlUng4Z2VtaGIycUpVQTNxay14SnFYVzdacFNpMnlnY1NsQjNKVEgtRU9nVE8?oc=5)
+
+---
 
 ### [ニキビなどの肌荒れに悩む人必見！ゆらぎ肌に使いたい、読者のリアル愛用品TOP3【読者ベスコス】 (VOCE)](https://news.google.com/rss/articles/CBMijgFBVV95cUxOb0FrTzM4ZHNBVzhTQUJMMkJOWnRocEdVNlhzMGdVV2NmTEJHZlpteWxjS29lT2JCUWRwVm5wZUs1TVd2VVY5NV9lTENyZDVSNXFnaDJ0RVZqZGZqTEM1M3pSVFNsZDJTT0R5OUVRLUUzUTBFM0ZIaXl1N1ByNlVzTFRrNmNFeEhXVXhSVklB?oc=5)
 
@@ -104,7 +124,7 @@ last_modified_at: 2026-12-26
 
 <span class="news-basis">対応：「ニキビ」→ 予測適応症「ニキビ (acne) (acne (disease))」（L5）</span>
 
-出典: [アットプレス](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5mZ0JmeV91RjlpdlRDY1dYYjl6NjhEd0pQbUlpVTVCd2xrajFMOGQwdnFjMEJvOWtCYU5OZHNrc0t1bDBSY2luLWpoSHE2UQ?oc=5) · [Excite エキサイト](https://news.google.com/rss/articles/CBMibkFVX3lxTE1oUlhESmxZN2xDcTlFczl3MExfTEt5QnNPbkc2QVFyRE43S1UwR1hnQlRYYm5HT1FMNzFJbFY5SS1aSVA3R2xrZS1KbjRkUVlIRnBOZlJlX0hZOEY2Q0NEYzFzSTkyekU1LWtfQll3?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA3Nk9PaWNweWxMSW8xTkhEY2l0ckhOTWk4bEpBV3Q1RnhudHVxWmxFRVNlU3VRaHcxTUdpVGZ0TlJVX09QenAzRGlSWUdBcG84d2REQjlaTXNUY2ROMWF1QmJB?oc=5)
+出典: [アットプレス](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5mZ0JmeV91RjlpdlRDY1dYYjl6NjhEd0pQbUlpVTVCd2xrajFMOGQwdnFjMEJvOWtCYU5OZHNrc0t1bDBSY2luLWpoSHE2UQ?oc=5)
 
 ---
 
@@ -355,16 +375,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">対応：「食道炎」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9iRE1HaWFKa3VEcGF0NFFGQzRSQkxjOW5TNWtrMXFKVG9Nak42clB6cjFfYlFDT2pXWjF1SmNFdk5FeDlKQm5qRnAxWkluLTh6Q2VBcjRUaE1VMVJYcGc?oc=5)
-
----
-
-### [成人の5人に1人が患う逆流性食道炎 放置すると“耐酸性”の「バレット食道」になりがん発症 胸やけ、胃もたれ…受診の目安を医師に聞いた](https://news.google.com/rss/articles/CBMiTkFVX3lxTE16UnhocURCT2tyWDZISGlabWlJX1cwVmFCeFdQTXJwekN3cW9ocnVpTzFuU25RM1hNalNHeFFITm95bXU5ZVphSlFsV1lCQQ?oc=5)
-
-2026-11-27 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">食道炎</span>
-
-<span class="news-basis">対応：「食道炎」→ 既存の適応症</span>
-
-出典: [FNNプライムオンライン](https://news.google.com/rss/articles/CBMiTkFVX3lxTE16UnhocURCT2tyWDZISGlabWlJX1cwVmFCeFdQTXJwekN3cW9ocnVpTzFuU25RM1hNalNHeFFITm95bXU5ZVphSlFsV1lCQQ?oc=5)
 
 ---
 

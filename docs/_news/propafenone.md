@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Propafenone に関する健康ニュース。予測適応症 6 件。"
 permalink: /news/propafenone/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Propafenone 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Propafenone に関するニュースは？">
-<strong>Propafenone</strong> には現在 <strong>17 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
+<strong>Propafenone</strong> には現在 <strong>16 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/propafenone/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（17 件）
+## 関連ニュース（16 件）
 
 ### [動悸が気になる50代は何を食べる？心臓専門医がすすめる「身近な食材」と食べるタイミング(HALMEK up)](https://news.yahoo.co.jp/articles/857c3bef99bc92836671e7b6b668188cebefc89f?source=rss)
 
@@ -197,16 +197,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">対応：「抜毛症」→ 予測適応症「抜毛症 (trichotillomania)」（L5）</span>
 
 出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBGMVR2eGFlaTFDV2hhNTJ5aWJjUXpPMEdEMldaX05LOGM1OFVTbUdSNGl6bVg2UkxEdEw2UW1CTkxQMzVrbzhNMEpwN0JGWWdRcW9SUXFsZ3B6YkRxTzhDaDY3bzBMam1zdUFYLXBB?oc=5)
-
----
-
-### [女性の「冠攣縮性狭心症」は“更年期”と見分けにくい？夜間・早朝に現れる症状を医師が解説](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxZTdrV1dBUm5UQUN0el9veE4zMzV2bGJ2Q0NucWwtczljT1NmTkZhQUNBZDlVdVJiZkt6Nkx2Q1BpSUFzdlhFOGt2cnpXaFk2RVRWb0JPYTJsRWJ1VENv?oc=5)
-
-2026-11-27 <span class="news-indication-tag">冠攣縮性狭心症</span>
-
-<span class="news-basis">対応：「冠攣縮性狭心症」→ 予測適応症「異型狭心症 (Prinzmetal angina)」（L5）</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxZTdrV1dBUm5UQUN0el9veE4zMzV2bGJ2Q0NucWwtczljT1NmTkZhQUNBZDlVdVJiZkt6Nkx2Q1BpSUFzdlhFOGt2cnpXaFk2RVRWb0JPYTJsRWJ1VENv?oc=5)
 
 ---
 

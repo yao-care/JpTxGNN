@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "サインバルタカプセル３０ｍｇ（選） に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/duloxetine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # サインバルタカプセル３０ｍｇ（選） 関連ニュース
@@ -51,6 +51,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">対応：「変形性膝関節症」→ 既存の適応症</span>
 
 出典: [PT-OT-ST.NET](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11LUg1RldlZzNDTlpsV2hTZ2pRT0VxU2FkMGQyaU5JZV9vZVVuaGljQ2luellDMFNwT01YVGNjUGJUWmVxOVp2Y0d4ME84LUpGYi1VWHBVQkVySTdycV9aWV93Qm0wMDg?oc=5)
+
+---
+
+### [糖尿病患者における積極的降圧治療は認知機能低下を抑制するのか？（解説：石川 讓治 氏）－2211｜CareNet.com](https://news.google.com/rss/articles/CBMiXEFVX3lxTE10c3Q5dWtPZUxwdFN1VnFDdTNpNGVrRTVwY0pheWJ3T294TDQ1SnNjSjFoblBGZFR2c2k4RWREalJKd29XS2ZUWFRpYTk1UjFGYTJQQW5wczFQX3Nu?oc=5)
+
+2026-12-25 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiXEFVX3lxTE10c3Q5dWtPZUxwdFN1VnFDdTNpNGVrRTVwY0pheWJ3T294TDQ1SnNjSjFoblBGZFR2c2k4RWREalJKd29XS2ZUWFRpYTk1UjFGYTJQQW5wczFQX3Nu?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUVVieFlseWFHbTZJMlNaOVdCcXBka2VfOFZWd05OWTlYVHNLZ2dWT0dRYUplVGQwOWxWUEdoWmNLeDBLWERHeWF3empVdEZVaVVfQ3E2aXhTU19oc0hBNXI0ek16aDNHcmRzSEFYVTAtZ2FfdFRYNUc5a0Y4RzZvTm9uVWYzSkJq?oc=5)
-
----
-
-### [週末の「寝だめ」で血糖値が急上昇？ 休日にやりがちな“朝のNG習慣”と正しい過ごし方【糖尿病専門医が解説】 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5YTXBHYjFQdHVpaHVJbjV2Q1VldUpkdVpyWVJjU2pMS0xzcHMxT1ZOWVRwNkdGYVEtUUI2V1FuRnE2T0Ftc2FkQjBOVkkzX2pDMDdpazRnSUxqQl9tanlDbU9FNzlDZFluX0JYbHNR?oc=5)
-
-2026-12-12 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5YTXBHYjFQdHVpaHVJbjV2Q1VldUpkdVpyWVJjU2pMS0xzcHMxT1ZOWVRwNkdGYVEtUUI2V1FuRnE2T0Ftc2FkQjBOVkkzX2pDMDdpazRnSUxqQl9tanlDbU9FNzlDZFluX0JYbHNR?oc=5)
 
 ---
 
