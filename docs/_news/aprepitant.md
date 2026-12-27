@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Aprepitant に関するニュースは？">
-<strong>Aprepitant</strong> には現在 <strong>20 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Aprepitant</strong> には現在 <strong>21 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/aprepitant/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（20 件）
+## 関連ニュース（21 件）
+
+### [（１９０）ハンセン病療養所・栗生楽泉園 重監房跡の展示に学ぶ](https://news.google.com/rss/articles/CBMibEFVX3lxTE9rYVYzNDdoMmdfTkdjU3NIaHhwMUdpZUVDYjAtZ0s3am14SUdGYXFlTVE5dVZYSXRoZU5qV3l5b2hLZHVDbWR2cDhkZHAxdkk1b25sWnFsMEZ3ckFnR2xXUkF5WXBIRnRYWWU1RA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">ハンセン病</span>
+
+<span class="news-basis">対応：「ハンセン病」→ 予測適応症「leprosy」（L5）</span>
+
+出典: [四国新聞](https://news.google.com/rss/articles/CBMibEFVX3lxTE9rYVYzNDdoMmdfTkdjU3NIaHhwMUdpZUVDYjAtZ0s3am14SUdGYXFlTVE5dVZYSXRoZU5qV3l5b2hLZHVDbWR2cDhkZHAxdkk1b25sWnFsMEZ3ckFnR2xXUkF5WXBIRnRYWWU1RA?oc=5)
+
+---
 
 ### [京都・東本願寺に流れた賛歌が秘めた「過ちの歴史」 ハンセン病巡る差別に加担「歌さえも隔離した」](https://news.google.com/rss/articles/CBMiWEFVX3lxTE12VGhiZlkzNVdQeWk4QkJjczA1TjBJLVNyVkV4NUNETzJCdEpEdDFHSVlHZWRNYm16Y2FrQ0dOQUV4elRXMENGRXU5ZE9DSlQ1ZE4yTGN6RnA?oc=5)
 

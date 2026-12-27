@@ -44,6 +44,16 @@ last_modified_at: 2026-12-27
 
 ## 関連ニュース（50 件）
 
+### [美勇士、うつ病とパニック障害を公表 ラジオ局のトイレに約6時間…追い詰められ下した決断に母アン・ルイス「泣いて喜んでました」](https://news.google.com/rss/articles/CBMibEFVX3lxTE42Y2NkMl9LTVNmQzcxUmRaODhxQXJXZlJ4VEdlbzlEVWtXZF9xQVN2MVYzODRMRWNhQmdyWXI1Tm9WbmtwZElGM3pQdGpka3g3bzBnVUVXc05xcF9aZmZuN0NqU1E3QnFGa2Ridw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">うつ病</span> <span class="news-indication-tag">パニック障害</span>
+
+<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMibEFVX3lxTE42Y2NkMl9LTVNmQzcxUmRaODhxQXJXZlJ4VEdlbzlEVWtXZF9xQVN2MVYzODRMRWNhQmdyWXI1Tm9WbmtwZElGM3pQdGpka3g3bzBnVUVXc05xcF9aZmZuN0NqU1E3QnFGa2Ridw?oc=5)
+
+---
+
 ### [【大見頼一先生】変形性膝関節症に対する術後の理学療法 様々な膝周囲骨切り術に対する理学療法のポイント解説（リピート配信）](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11LUg1RldlZzNDTlpsV2hTZ2pRT0VxU2FkMGQyaU5JZV9vZVVuaGljQ2luellDMFNwT01YVGNjUGJUWmVxOVp2Y0d4ME84LUpGYi1VWHBVQkVySTdycV9aWV93Qm0wMDg?oc=5)
 
 2026-12-25 <span class="news-indication-tag">変形性膝関節症</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBWZVFvN01jT1V6Snl0ai03VFdjQ2E4Ny13bFBnY1pUcUZzak8yVlpocW5KUmNCNy1WT0tXWkxpdmVSNDFrNEJ6cmtLa3dMMzFnNklicUZ0NkxudFBHclJFZE1HNmFrYzJjZFB1c0NMRTl1NUlneXQxYVlQOGJPT2c?oc=5)
-
----
-
-### [なぜ血糖値は冬に悪化しがちなのか？ 知っておきたい糖尿病治療の現在地（THE21オンライン）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUVVieFlseWFHbTZJMlNaOVdCcXBka2VfOFZWd05OWTlYVHNLZ2dWT0dRYUplVGQwOWxWUEdoWmNLeDBLWERHeWF3empVdEZVaVVfQ3E2aXhTU19oc0hBNXI0ek16aDNHcmRzSEFYVTAtZ2FfdFRYNUc5a0Y4RzZvTm9uVWYzSkJq?oc=5)
-
-2026-12-13 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUVVieFlseWFHbTZJMlNaOVdCcXBka2VfOFZWd05OWTlYVHNLZ2dWT0dRYUplVGQwOWxWUEdoWmNLeDBLWERHeWF3empVdEZVaVVfQ3E2aXhTU19oc0hBNXI0ek16aDNHcmRzSEFYVTAtZ2FfdFRYNUc5a0Y4RzZvTm9uVWYzSkJq?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="ジェイゾロフトＯＤ錠１００ｍｇ（選） に関するニュースは？">
-<strong>ジェイゾロフトＯＤ錠１００ｍｇ（選）</strong> には現在 <strong>29 件</strong>の関連ニュースがあり、予測適応症は 7 件です。
+<strong>ジェイゾロフトＯＤ錠１００ｍｇ（選）</strong> には現在 <strong>31 件</strong>の関連ニュースがあり、予測適応症は 7 件です。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/sertraline/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（29 件）
+## 関連ニュース（31 件）
 
 ### [画像13 / 15＞【新刊】突然の強烈な吐き気と呼吸困難、その原因は…闘病体験コミック「パニック障害ですが、何か？」が3/13発売](https://news.google.com/rss/articles/CBMibkFVX3lxTFBrQVZuQ2lnTTl6VzJhYS1veEFEa2g5ZlB5ZURlZmtEZXlIbzhqcmpzQkw4aGFNNS1MZzBXQ1ROaElFVFFzSVhJU2dwdGdQcU9TbldGOFliVkNGZ1h0TUVjRmxyV09pMnVmQkRCUzNR?oc=5)
 
@@ -48,6 +48,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">対応：「パニック障害」→ 既存の適応症</span>
 
 出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBrQVZuQ2lnTTl6VzJhYS1veEFEa2g5ZlB5ZURlZmtEZXlIbzhqcmpzQkw4aGFNNS1MZzBXQ1ROaElFVFFzSVhJU2dwdGdQcU9TbldGOFliVkNGZ1h0TUVjRmxyV09pMnVmQkRCUzNR?oc=5)
+
+---
+
+### [美勇士、うつ病とパニック障害を公表 ラジオ局のトイレに約6時間…追い詰められ下した決断に母アン・ルイス「泣いて喜んでました」](https://news.google.com/rss/articles/CBMibEFVX3lxTE42Y2NkMl9LTVNmQzcxUmRaODhxQXJXZlJ4VEdlbzlEVWtXZF9xQVN2MVYzODRMRWNhQmdyWXI1Tm9WbmtwZElGM3pQdGpka3g3bzBnVUVXc05xcF9aZmZuN0NqU1E3QnFGa2Ridw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">うつ病</span> <span class="news-indication-tag">パニック障害</span>
+
+<span class="news-basis">対応：「うつ病」→ 既存の適応症；「パニック障害」→ 既存の適応症</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMibEFVX3lxTE42Y2NkMl9LTVNmQzcxUmRaODhxQXJXZlJ4VEdlbzlEVWtXZF9xQVN2MVYzODRMRWNhQmdyWXI1Tm9WbmtwZElGM3pQdGpka3g3bzBnVUVXc05xcF9aZmZuN0NqU1E3QnFGa2Ridw?oc=5)
 
 ---
 
@@ -61,6 +71,16 @@ last_modified_at: 2026-12-27
 
 ---
 
+### [＜画像37 / 95＞【漫画】『パニック障害ですが、何か？』](https://news.google.com/rss/articles/CBMibkFVX3lxTE5UVDJrMDVoRHc1R2dETGdOVjhzeGJXVDVuNlJpakNJS2RtRlJtUUw4bzE4UGl5dG4yRTVNSG45Y1RtakFpY0oyRFFob21FTjNJZmI1OFpWRTU1SjFPTnVjY3FabVJ0LTNwVjZGSjJn?oc=5)
+
+2026-12-26 <span class="news-indication-tag">パニック障害</span>
+
+<span class="news-basis">対応：「パニック障害」→ 既存の適応症</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5UVDJrMDVoRHc1R2dETGdOVjhzeGJXVDVuNlJpakNJS2RtRlJtUUw4bzE4UGl5dG4yRTVNSG45Y1RtakFpY0oyRFFob21FTjNJZmI1OFpWRTU1SjFPTnVjY3FabVJ0LTNwVjZGSjJn?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE51VU4zdUM5Q0dOWGJRV2RhOVByc1o1YmVoQk1QWHVzQWZWV3k1OXM4VXRCVS1PN3NFb1hCSU5QZlBEVmtraGJaM2NLbmpRSXcta3h2LW9WTndHOVd4RURFelVTU2EtMWw3TGZWVm1R?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5pX2tsN0xwQ3RQLTVPRzExZVVmR0ZydmZQR2R3Uk4yYktDak5GRlFLNFh3WTJjYW0zOFdxUkQ4dzhiWlNXTmJqZ3pNWVJuYzFRYUszVEZZdWRnbVgyeDdwSnpqeHA5el9vd1dfZlVR?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9PRlNZWHV1SWhDcERfTXVORmcyTWN3WHRBcVVTcVJnU21EVWE1d1ZDNUZUTzRtNnpUWWJlMldwY0VWOS1Xb1NNY01NQjB0b2FWSUNGZkQ5amZqbmZyMDRVSHl3alB4b3NrTm1GcVFB?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1DQ0FMd0I3b0VDSTk3cS0ydTU1M3NvNmNjUmxxTjNETWpQaDg5bklaZ0ZHMWlZZlJkaFVSYVp1b3BFelBqWElnY09sbG5BSUd0Z1V6MnRycXRQS0pkZ0FXczF3dEY2TElpSlNzVXpR?oc=5)
+
+---
+
 ### [「今思うとあの時のストレス…」突然のめまいと過去の記憶が明かした体調不良の正体【まさか、私がパニック障害!? #８】 - OTONA SALONE](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5wVUUzLW5lVlV0VS04TDBfcDhQQTNkTXd2UG5mdHZhLVlhXzFpTlF0aXVXbEh3Yk80bHBwNFJMRjNwWE5DNmc3WA?oc=5)
 
 2026-12-26 <span class="news-indication-tag">パニック障害</span>
@@ -71,13 +91,13 @@ last_modified_at: 2026-12-27
 
 ---
 
-### [＜画像64 / 95＞【漫画】『パニック障害ですが、何か？』](https://news.google.com/rss/articles/CBMibkFVX3lxTE5pX2tsN0xwQ3RQLTVPRzExZVVmR0ZydmZQR2R3Uk4yYktDak5GRlFLNFh3WTJjYW0zOFdxUkQ4dzhiWlNXTmJqZ3pNWVJuYzFRYUszVEZZdWRnbVgyeDdwSnpqeHA5el9vd1dfZlVR?oc=5)
+### [＜画像88 / 95＞【漫画】『パニック障害ですが、何か？』](https://news.google.com/rss/articles/CBMibkFVX3lxTFB5ZGdlWmZ2ZUIyZExLQ0VtaExVeXFUcTlfQkYwVDdORmxWVU1fTUR3WUpnbWhudlZiZDE3a3VGblpRS1MzbWRDUFUzeldJWGNSWXgtOFZTU3dKbXA0SjRocklxTXZGbldtMzZsWnpB?oc=5)
 
 2026-12-25 <span class="news-indication-tag">パニック障害</span>
 
 <span class="news-basis">対応：「パニック障害」→ 既存の適応症</span>
 
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5pX2tsN0xwQ3RQLTVPRzExZVVmR0ZydmZQR2R3Uk4yYktDak5GRlFLNFh3WTJjYW0zOFdxUkQ4dzhiWlNXTmJqZ3pNWVJuYzFRYUszVEZZdWRnbVgyeDdwSnpqeHA5el9vd1dfZlVR?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9PRlNZWHV1SWhDcERfTXVORmcyTWN3WHRBcVVTcVJnU21EVWE1d1ZDNUZUTzRtNnpUWWJlMldwY0VWOS1Xb1NNY01NQjB0b2FWSUNGZkQ5amZqbmZyMDRVSHl3alB4b3NrTm1GcVFB?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1DQ0FMd0I3b0VDSTk3cS0ydTU1M3NvNmNjUmxxTjNETWpQaDg5bklaZ0ZHMWlZZlJkaFVSYVp1b3BFelBqWElnY09sbG5BSUd0Z1V6MnRycXRQS0pkZ0FXczF3dEY2TElpSlNzVXpR?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFB5ZGdlWmZ2ZUIyZExLQ0VtaExVeXFUcTlfQkYwVDdORmxWVU1fTUR3WUpnbWhudlZiZDE3a3VGblpRS1MzbWRDUFUzeldJWGNSWXgtOFZTU3dKbXA0SjRocklxTXZGbldtMzZsWnpB?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5UY25JQXFCVllGNE1BSWdNdWhkMGZGcjlCTWYyY2cyTjNfOU5Mc3pnUFhHeFFNTkhQOEc2NDloOW1mOGhkZ0p4MkNER2JhSHltM1hlVlRkSnZYakxNc3QwV29RUUZSOXRHYm9mNzZ3?oc=5)
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFB5ZGdlWmZ2ZUIyZExLQ0VtaExVeXFUcTlfQkYwVDdORmxWVU1fTUR3WUpnbWhudlZiZDE3a3VGblpRS1MzbWRDUFUzeldJWGNSWXgtOFZTU3dKbXA0SjRocklxTXZGbldtMzZsWnpB?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5UY25JQXFCVllGNE1BSWdNdWhkMGZGcjlCTWYyY2cyTjNfOU5Mc3pnUFhHeFFNTkhQOEc2NDloOW1mOGhkZ0p4MkNER2JhSHltM1hlVlRkSnZYakxNc3QwV29RUUZSOXRHYm9mNzZ3?oc=5)
 
 ---
 

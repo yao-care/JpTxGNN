@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "癌 関連ニュース"
+title: "がん 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "癌 に関する健康ニュース。ニュース 50 件、関連医薬品 11 件。"
+description: "がん に関する健康ニュース。ニュース 50 件、関連医薬品 11 件。"
 permalink: /news/generic-cancer/
 last_modified_at: 2026-12-27
 ---
 
-# 癌 関連ニュース
+# がん 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="癌 に関するニュースは？">
-<strong>癌</strong> には現在 <strong>50 件</strong>の関連ニュースと 11 件の関連医薬品があります。
+<p class="key-answer" data-question="がん に関するニュースは？">
+<strong>がん</strong> には現在 <strong>50 件</strong>の関連ニュースと 11 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「癌」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「がん」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -41,6 +41,22 @@ last_modified_at: 2026-12-27
 </div>
 
 ## 関連ニュース（50 件）
+
+### [ゲアン省における無傷甲状腺​​がん手術技術の適用。](https://news.google.com/rss/articles/CBMingFBVV95cUxNd2JCYVBKeVhNX19xUVpnaWIxcjlXTm1Gcnp2azhhSUljYXlzZ0RUUGRzS3dSaEFael9OLWZ1V0NtbFlMd1dYZkZCTlh0Ulk1UFpOUXplZ2ZjYUNEWktMaDIxaUhaTk1waWdtbmFPdjlVOGc2Y3JDOGFFTlV3aUx4SG95aUVDWUZWeGRHRUdVajNHVjR5TklXN2FrbGtOdw?oc=5)
+
+2026-12-27
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNd2JCYVBKeVhNX19xUVpnaWIxcjlXTm1Gcnp2azhhSUljYXlzZ0RUUGRzS3dSaEFael9OLWZ1V0NtbFlMd1dYZkZCTlh0Ulk1UFpOUXplZ2ZjYUNEWktMaDIxaUhaTk1waWdtbmFPdjlVOGc2Y3JDOGFFTlV3aUx4SG95aUVDWUZWeGRHRUdVajNHVjR5TklXN2FrbGtOdw?oc=5)
+
+---
+
+### [【闘病】半年以上続いた微熱と倦怠感の正体は『急性リンパ性白血病』…骨髄移植を経た現在(メディカルドック)](https://news.yahoo.co.jp/articles/9b5a523199143d72ec97bdcad16ca05b6217bb8c?source=rss)
+
+2026-12-27
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/9b5a523199143d72ec97bdcad16ca05b6217bb8c?source=rss)
+
+---
 
 ### [男性が足の指の黒い斑点から癌を発見](https://news.google.com/rss/articles/CBMihwFBVV95cUxPMkVmTGEtcTFianNyRG5lVEVRbG5GYUs5X0wtZkMzcHYxbm83Wl9TdU9DVWpBMkhtWW9Fb1cwRWRfRDlRYlB3TFFORnlHbGlPOWVpM2VpTTZoalNCV01FbTZGbkk1b01EWEhFUVVBcGlYZmtDU1FmMnFlNGNMYzF4QUpYRjBjUUU?oc=5)
 
@@ -82,11 +98,11 @@ last_modified_at: 2026-12-27
 
 ---
 
-### [【闘病】おたふく風邪だと思った頬の腫れ 正体は咬筋に発生した希少がん『滑膜肉腫』（メディカルドック）](https://news.google.com/rss/articles/CBMif0FVX3lxTFA2Q2JzcjJiY3N4blNUQXFSQ1hKX3VhZnhTZ1NfNlNRa2VES3MyLVJRVUtHMHB1RTJ5STJicFlDUjlQSU9hMmM1MzF3cW52S0JReklGNmNSajVYRDA5NlQtbEpyNUpTQmFHeThJN2lacGZVakdaNVVSVWU5dWs4UFU?oc=5)
+### [【闘病】おたふく風邪だと思った頬の腫れ 正体は咬筋に発生した希少がん『滑膜肉腫』（メディカルドック）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNFVGcURmMEstVGJ6NHVReEZMLXRXTFpwUXVYUUZmU0o4U0Frdi1mZTJVbFNTV0ExTFo0bktycWo1dk9EMHk4QVZ5Nml0ZmVnVVZ5WlB2a1h1TU9hTm9pS1hSUk1pbFBaSW5GcS1KSzE0TTBHQXNIUXV1amstNTE0U3dRcWt1MFRO?oc=5)
 
 2026-12-26
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFA2Q2JzcjJiY3N4blNUQXFSQ1hKX3VhZnhTZ1NfNlNRa2VES3MyLVJRVUtHMHB1RTJ5STJicFlDUjlQSU9hMmM1MzF3cW52S0JReklGNmNSajVYRDA5NlQtbEpyNUpTQmFHeThJN2lacGZVakdaNVVSVWU5dWs4UFU?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/9f252d05fe45771c99b522aba6e68e6d5d86fa0c?source=rss)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNFVGcURmMEstVGJ6NHVReEZMLXRXTFpwUXVYUUZmU0o4U0Frdi1mZTJVbFNTV0ExTFo0bktycWo1dk9EMHk4QVZ5Nml0ZmVnVVZ5WlB2a1h1TU9hTm9pS1hSUk1pbFBaSW5GcS1KSzE0TTBHQXNIUXV1amstNTE0U3dRcWt1MFRO?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/9f252d05fe45771c99b522aba6e68e6d5d86fa0c?source=rss)
 
 ---
 
@@ -378,6 +394,14 @@ last_modified_at: 2026-12-27
 
 ---
 
+### [がん医療のエキスパートによる最新のがん医療情報を提供。2027年、年間36回に及ぶがん医療情報オンライン配信セミナーを共同開催](https://news.google.com/rss/articles/CBMickFVX3lxTE56MTZaTjlCT3pTaUlLR2xZaTl5N1dJQ2ZzM012WTE3Z0N6Wk9tOW9iS0Ytd3JtU2pfcUdrYmpfYUZlaEJ0bm5aWXE3RlExT0g4WXVrZkRNNlo0VGdmZ3BrWlg5Yzk0eF9LOFRsZ0QzaWRudw?oc=5)
+
+2026-12-23
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMickFVX3lxTE56MTZaTjlCT3pTaUlLR2xZaTl5N1dJQ2ZzM012WTE3Z0N6Wk9tOW9iS0Ytd3JtU2pfcUdrYmpfYUZlaEJ0bm5aWXE3RlExT0g4WXVrZkRNNlo0VGdmZ3BrWlg5Yzk0eF9LOFRsZ0QzaWRudw?oc=5)
+
+---
+
 ### [がん治療の選択肢を「知る」から「納得して選ぶ」へ―求められる医療体制構築と、医療者との協働意思決定(メディカルドック)](https://news.yahoo.co.jp/articles/607220c6d76241ca6127ce48331b044a9c9b8c35?source=rss)
 
 2026-12-23
@@ -415,30 +439,6 @@ last_modified_at: 2026-12-27
 2026-12-22
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VNDdWbkZwdjkzSWlZQ1NGbF9XWHhvc2hDRTd5eDJLYnRPcW9ESGczSTR3a2tuQTlLVDh5a3BQOFhYQlk0SEttLWpEN3N6V1pEUm1mLUpQdzlvMERLX2lB?oc=5)
-
----
-
-### [青少年がん患者、不安障害リスク１．７４倍 診断後１年目が４．０６倍で最高](https://news.google.com/rss/articles/CBMibkFVX3lxTE0zZElaMHNKMXdmX3J6OHNTZVRwNGo0ZVkzLUZhOFM4djNtMnBoQXFjTDZzM2txRjFCUlBHV0Q5M0FkMGtvX0NUeEN6Mm8tb3U4SE1DbkxjdFhfTnF6U2NvRlQwMWhTRVhHN2M2a0R3?oc=5)
-
-2026-12-22
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMibkFVX3lxTE0zZElaMHNKMXdmX3J6OHNTZVRwNGo0ZVkzLUZhOFM4djNtMnBoQXFjTDZzM2txRjFCUlBHV0Q5M0FkMGtvX0NUeEN6Mm8tb3U4SE1DbkxjdFhfTnF6U2NvRlQwMWhTRVhHN2M2a0R3?oc=5)
-
----
-
-### [がん闘病中の桐谷さん、飲んでいる薬を説明 写真付きで「緑色のパッケージの薬は抗がん剤」](https://news.google.com/rss/articles/CBMidEFVX3lxTFBabTRGSTI2dzRjUHRzUlh0eDI5OTVtbllKWkxxcVZNeFV4bjJqWHBya1AybUUxczBEcGpCSkxSV3Y4cHV6bEpnTGhqbGxKdXByV2JocF9iRU54THJPWHEyRjVTYzFKX29odzlFTFpsZnA5WmhF?oc=5)
-
-2026-12-22
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMidEFVX3lxTFBabTRGSTI2dzRjUHRzUlh0eDI5OTVtbllKWkxxcVZNeFV4bjJqWHBya1AybUUxczBEcGpCSkxSV3Y4cHV6bEpnTGhqbGxKdXByV2JocF9iRU54THJPWHEyRjVTYzFKX29odzlFTFpsZnA5WmhF?oc=5)
-
----
-
-### [【乳がん検診】針を刺さずに乳房の石灰化を見分ける? MRIの新技術を検証へ【岡山大学】(RSK山陽放送)](https://news.yahoo.co.jp/articles/8d8a7ab4beee3694261a3e85fc1b535d2868f70b?source=rss)
-
-2026-12-22
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/8d8a7ab4beee3694261a3e85fc1b535d2868f70b?source=rss)
 
 ---
 

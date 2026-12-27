@@ -39,6 +39,16 @@ last_modified_at: 2026-12-27
 
 ## 関連ニュース（50 件）
 
+### [風邪だと思っていたら… 38歳でバセドウ病と診断された夫へ、妻はどう対応した？【著者インタビュー】(ダ・ヴィンチWeb)](https://news.yahoo.co.jp/articles/39889a8a9acbc4f42e252ccbac4dd045c8f658b2?source=rss)
+
+2026-12-27 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
+出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/39889a8a9acbc4f42e252ccbac4dd045c8f658b2?source=rss)
+
+---
+
 ### [風邪の季節には、耳鼻咽喉科系の疾患に注意してください。](https://news.google.com/rss/articles/CBMiekFVX3lxTE1iT3dOOUtBLTJaazlfbThNSkZDa0pZU205XzNraC1laWhIRFRhck5uMkhGN2VoR3Q0em8wSG4xZkhMLVhHaTFrcTlqR2J1TWZBTFFhNWV1R2hqc2t6T1lNenBnV0NHN3dqR3dyeWsyWmpVQ3NhWVRRbnhR?oc=5)
 
 2026-12-27 <span class="news-indication-tag">風邪</span>
@@ -46,16 +56,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">対応：「風邪」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiekFVX3lxTE1iT3dOOUtBLTJaazlfbThNSkZDa0pZU205XzNraC1laWhIRFRhck5uMkhGN2VoR3Q0em8wSG4xZkhMLVhHaTFrcTlqR2J1TWZBTFFhNWV1R2hqc2t6T1lNenBnV0NHN3dqR3dyeWsyWmpVQ3NhWVRRbnhR?oc=5)
-
----
-
-### [【闘病】半年以上続いた微熱と倦怠感の正体は『急性リンパ性白血病』…骨髄移植を経た現在（メディカルドック）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5hMW5sTEp0dnRMZU1XZXp0d0lFV3JBUG1uendZUzV5MWtKdFRadUNfSVI5dXVfNUgyZDV6RC1BMXA5a3h4UUduWHRQbDNKSEFuc1A5RFZIdGhtMFNqWWlSMzQwOVFVbURzX1BQbWJxYVJaV1FHdGFEczJFTWFhQlE?oc=5)
-
-2026-12-27 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5hMW5sTEp0dnRMZU1XZXp0d0lFV3JBUG1uendZUzV5MWtKdFRadUNfSVI5dXVfNUgyZDV6RC1BMXA5a3h4UUduWHRQbDNKSEFuc1A5RFZIdGhtMFNqWWlSMzQwOVFVbURzX1BQbWJxYVJaV1FHdGFEczJFTWFhQlE?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/9b5a523199143d72ec97bdcad16ca05b6217bb8c?source=rss)
 
 ---
 
@@ -79,13 +79,23 @@ last_modified_at: 2026-12-27
 
 ---
 
-### [【闘病】おたふく風邪だと思った頬の腫れ 正体は咬筋に発生した希少がん『滑膜肉腫』（メディカルドック）](https://news.google.com/rss/articles/CBMif0FVX3lxTFA2Q2JzcjJiY3N4blNUQXFSQ1hKX3VhZnhTZ1NfNlNRa2VES3MyLVJRVUtHMHB1RTJ5STJicFlDUjlQSU9hMmM1MzF3cW52S0JReklGNmNSajVYRDA5NlQtbEpyNUpTQmFHeThJN2lacGZVakdaNVVSVWU5dWs4UFU?oc=5)
+### [【おたふくかぜワクチン 来年4月から定期接種へ】 : ブログ : 一宮市議会議員 河村弘保（かわむら弘保）](https://news.google.com/rss/articles/CBMi6gJBVV95cUxPenFyRVpDZWM1UnRUNFc4dkpid3dhdHVxX25fMm1VbE54anNXNGpwOTNNSzdUM0duSXFJakFzM0pubUVIWjd0b2hOc0ZlSHMtaDFrajd2TnhLbmJRT0NzWHBqSnYyZ2pVZDRYV1FnVmpjSUZMLUhVOHRrSGFqUlVObzYzRnhJNmNtQUg2TGNjVk55dWxlbC1TT3c5RVhOYmpLYWtnOURHUldSMV9Hbkk1M0Q5NTBvcXctbXBIUHZqSVJvRmJ5YjdFVlZEaVhNWFd5U0VBeHFwbC1ISXB6S21fbmszeUpFNEpiOUpzNWdIWDV3U2plQU9aSDJXb0FPclFqRnJaaEZlUXB5Rkw2SnctR2NSTVBzM1p4eVJMMXZITlh0ejhwM2d0aTRyYjFyRGlFVS03TnNaNFlkZF9pb2IwNGdCWDdwaXNPWVRFenYtSml2ZXZrWU9tN0tfWE5sR09idk5wNTVoUEZxZw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">かぜ</span>
+
+<span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
+
+出典: [公明党](https://news.google.com/rss/articles/CBMi6gJBVV95cUxPenFyRVpDZWM1UnRUNFc4dkpid3dhdHVxX25fMm1VbE54anNXNGpwOTNNSzdUM0duSXFJakFzM0pubUVIWjd0b2hOc0ZlSHMtaDFrajd2TnhLbmJRT0NzWHBqSnYyZ2pVZDRYV1FnVmpjSUZMLUhVOHRrSGFqUlVObzYzRnhJNmNtQUg2TGNjVk55dWxlbC1TT3c5RVhOYmpLYWtnOURHUldSMV9Hbkk1M0Q5NTBvcXctbXBIUHZqSVJvRmJ5YjdFVlZEaVhNWFd5U0VBeHFwbC1ISXB6S21fbmszeUpFNEpiOUpzNWdIWDV3U2plQU9aSDJXb0FPclFqRnJaaEZlUXB5Rkw2SnctR2NSTVBzM1p4eVJMMXZITlh0ejhwM2d0aTRyYjFyRGlFVS03TnNaNFlkZF9pb2IwNGdCWDdwaXNPWVRFenYtSml2ZXZrWU9tN0tfWE5sR09idk5wNTVoUEZxZw?oc=5)
+
+---
+
+### [【闘病】おたふく風邪だと思った頬の腫れ 正体は咬筋に発生した希少がん『滑膜肉腫』（メディカルドック）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNFVGcURmMEstVGJ6NHVReEZMLXRXTFpwUXVYUUZmU0o4U0Frdi1mZTJVbFNTV0ExTFo0bktycWo1dk9EMHk4QVZ5Nml0ZmVnVVZ5WlB2a1h1TU9hTm9pS1hSUk1pbFBaSW5GcS1KSzE0TTBHQXNIUXV1amstNTE0U3dRcWt1MFRO?oc=5)
 
 2026-12-26 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">風邪</span>
 
 <span class="news-basis">対応：「風邪」→ 既存の適応症</span>
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFA2Q2JzcjJiY3N4blNUQXFSQ1hKX3VhZnhTZ1NfNlNRa2VES3MyLVJRVUtHMHB1RTJ5STJicFlDUjlQSU9hMmM1MzF3cW52S0JReklGNmNSajVYRDA5NlQtbEpyNUpTQmFHeThJN2lacGZVakdaNVVSVWU5dWs4UFU?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/9f252d05fe45771c99b522aba6e68e6d5d86fa0c?source=rss)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNFVGcURmMEstVGJ6NHVReEZMLXRXTFpwUXVYUUZmU0o4U0Frdi1mZTJVbFNTV0ExTFo0bktycWo1dk9EMHk4QVZ5Nml0ZmVnVVZ5WlB2a1h1TU9hTm9pS1hSUk1pbFBaSW5GcS1KSzE0TTBHQXNIUXV1amstNTE0U3dRcWt1MFRO?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/9f252d05fe45771c99b522aba6e68e6d5d86fa0c?source=rss)
 
 ---
 
@@ -111,7 +121,7 @@ last_modified_at: 2026-12-27
 
 ### [白血病の治療機会が増えている今、若者は初期症状に注意を払う必要がある。](https://news.google.com/rss/articles/CBMilgFBVV95cUxObmQyaWdPZWVmMUF2MlNKSWd0N0JHN1l6VzI3b1BHcGZOSl93ckRUeDVseXJTcjFBNUYxV1dPMjlteEVVX3VWbUlaNTJycjFSWUxpdk4yZ1BHOGUzRWs3c2g4NVFPY2Rkck5kT1pxaGFTMHZaeF9QNHQwTGJRcWFtTnVmVXpqdW9ZWFBneUs3UFB0VDNJcmc?oc=5)
 
-2026-12-25 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">慢性骨髄性白血病</span>
+2026-12-25 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">貧血</span> <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">慢性骨髄性白血病</span>
 
 <span class="news-basis">対応：「風邪」→ 既存の適応症</span>
 
@@ -526,16 +536,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
 
 出典: [NHKニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIT1ZDUUZsbWt2VW1CQTE3QUxZZ0ZFelVGcHpYN1JIQjBrUk9xVkdlRlk0by0xeE9LN0tNUzFZZWJPSno3VFlQTWJ4VFhwcFZ2SzNfc2lfQUtlQktTRzVF?oc=5)
-
----
-
-### [気管支炎 - NHK ONE](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XSFBadmpxeVNEWGhQMHdPSi1NM3BZM3QwU1pnZ01PSEZvY1gzSzd3ejNSLWtmbkpQY1VjVmRTNFFfN1pLbWtRRlJfcTlDLV9FN0plRWFfdVJrQ3ktdFZJ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">気管支炎</span>
-
-<span class="news-basis">対応：「気管支炎」→ 既存の適応症</span>
-
-出典: [NHK ONE](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XSFBadmpxeVNEWGhQMHdPSi1NM3BZM3QwU1pnZ01PSEZvY1gzSzd3ejNSLWtmbkpQY1VjVmRTNFFfN1pLbWtRRlJfcTlDLV9FN0plRWFfdVJrQ3ktdFZJ?oc=5)
 
 ---
 

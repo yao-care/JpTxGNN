@@ -3,7 +3,7 @@ layout: default
 title: "高血圧 (hypertension) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "高血圧 (hypertension) に関する健康ニュース。ニュース 19 件、関連医薬品 21 件。"
+description: "高血圧 (hypertension) に関する健康ニュース。ニュース 20 件、関連医薬品 21 件。"
 permalink: /news/hypertension/
 last_modified_at: 2026-12-27
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="高血圧 (hypertension) に関するニュースは？">
-<strong>高血圧 (hypertension)</strong> には現在 <strong>19 件</strong>の関連ニュースと 21 件の関連医薬品があります。
+<strong>高血圧 (hypertension)</strong> には現在 <strong>20 件</strong>の関連ニュースと 21 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -50,13 +50,21 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## 関連ニュース（19 件）
+## 関連ニュース（20 件）
 
 ### [自宅で毎朝、血圧測定を 目標は１３０未満キープ｜全国のニュース｜Web東奥](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBMaHZHdlQ1WEg5aUlvYnBXcjFpX2ZuSDZ0ckRhNk9JdXRpQ3k0YTE5ZDFtdkVzRm5BRGpLbkRhU1VydXFzckQ5a1l6V09CU3dNWlRoM0Q5STY?oc=5)
 
 2026-12-26
 
 出典: [東奥日報社](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBMaHZHdlQ1WEg5aUlvYnBXcjFpX2ZuSDZ0ckRhNk9JdXRpQ3k0YTE5ZDFtdkVzRm5BRGpLbkRhU1VydXFzckQ5a1l6V09CU3dNWlRoM0Q5STY?oc=5)
+
+---
+
+### [「冬の朝」は血管の大敵》「朝食にトマトジュース」「朝の水・朝風呂のリスク」冬の「早朝高血圧（モーニングサージ）」を避ける血管防衛術（女性セブンプラス](https://news.google.com/rss/articles/CBMif0FVX3lxTE45Q2Z2WFB3V3p6OTZuZWdZX1p1T2lpSHdhdEs0RjVCS1BlNnhHZGVOVE5ud1NkZFpxVDl1X3NzT3pBRm9uXzhGMWJ2M25hcGoyRDN4SzFLRU85Y3Q3Zkg0N3QxZ3hqT1ZHRmg2VHhpWjd1b0RiS201X0tWOUVKamM?oc=5)
+
+2026-12-26
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE45Q2Z2WFB3V3p6OTZuZWdZX1p1T2lpSHdhdEs0RjVCS1BlNnhHZGVOVE5ud1NkZFpxVDl1X3NzT3pBRm9uXzhGMWJ2M25hcGoyRDN4SzFLRU85Y3Q3Zkg0N3QxZ3hqT1ZHRmg2VHhpWjd1b0RiS201X0tWOUVKamM?oc=5)
 
 ---
 

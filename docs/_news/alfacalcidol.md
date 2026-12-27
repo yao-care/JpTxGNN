@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Alfacalcidol に関する健康ニュース。予測適応症 3 件。"
 permalink: /news/alfacalcidol/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Alfacalcidol 関連ニュース
@@ -36,6 +36,16 @@ last_modified_at: 2026-12-25
 </div>
 
 ## 関連ニュース（13 件）
+
+### [「便秘と下痢」の両方がある人は“慢性腎臓病”のリスクが約1.24倍 なりやすい人の特徴を医師が解説（メディカルドック）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZUpDd3JzSDFKc3JpMjJLWVRIeS1sWVJ1SDBQRkV4WkhweHZQbDAycThKMWZkNmhkUTdPMmhoUW5OWTZhSHhsSDNoUUdKdW1xWXhHOUl4SGZLLWg0a3Fka25nR2ZiUnVlek9lSDlwRlFUZHdFMGY4SjNEQ0dpczlwYVp6OEJZcmxx?oc=5)
+
+2026-12-22 <span class="news-indication-tag">慢性腎臓病</span>
+
+<span class="news-basis">対応：「慢性腎臓病」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZUpDd3JzSDFKc3JpMjJLWVRIeS1sWVJ1SDBQRkV4WkhweHZQbDAycThKMWZkNmhkUTdPMmhoUW5OWTZhSHhsSDNoUUdKdW1xWXhHOUl4SGZLLWg0a3Fka25nR2ZiUnVlek9lSDlwRlFUZHdFMGY4SjNEQ0dpczlwYVp6OEJZcmxx?oc=5)
+
+---
 
 ### [「便秘と下痢」の両方がある人は“慢性腎臓病”のリスクが約1.24倍 なりやすい人の特徴を医師が解説(メディカルドック)](https://news.yahoo.co.jp/articles/5b4660fba28d764935cb461a82d2fe903b2c162a?source=rss)
 
@@ -154,16 +164,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">対応：「慢性腎臓病」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSlZzOXBQeEU5OW15N2RBYjZjN1hobUtiTllibWV2eEdrMnBBZGFyaVpCMFJhU01fcFlsMEF5NE5DQjhYcGthSGI1NHNaUnA3UGtNU0U4T0hmcXZMUEVTYUZaUUxodWhrN2t6ekxXT2ZlUUg2Wml2VUJMeUJzNF8tcE1EYkthbk9V?oc=5)
-
----
-
-### [プロジェクト1816：腎不全患者のための在宅治療機会の拡大](https://news.google.com/rss/articles/CBMilwFBVV95cUxPR040TFQxTlBVZU9xekJwa2EzODY5NnNPOU5BSjFGZkhNVDZFd1M0VEF2ekdMWndvVi1ZMkFsMnhrRXl0NHNvbGRLWFdiUGRCbVJ3N0dGYlF2dTl6VzZJa2hWczVkczF6YXJQRFliU0s5dGJjVlRJQ2FQc3lBYjJoYURob0lldGMtQVZacTlYbHlUeVNSOUNj?oc=5)
-
-2026-11-27 <span class="news-indication-tag">腎不全</span>
-
-<span class="news-basis">対応：「腎不全」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPR040TFQxTlBVZU9xekJwa2EzODY5NnNPOU5BSjFGZkhNVDZFd1M0VEF2ekdMWndvVi1ZMkFsMnhrRXl0NHNvbGRLWFdiUGRCbVJ3N0dGYlF2dTl6VzZJa2hWczVkczF6YXJQRFliU0s5dGJjVlRJQ2FQc3lBYjJoYURob0lldGMtQVZacTlYbHlUeVNSOUNj?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "ハンセン病 (leprosy) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "ハンセン病 (leprosy) に関する健康ニュース。ニュース 18 件、関連医薬品 2 件。"
+description: "ハンセン病 (leprosy) に関する健康ニュース。ニュース 19 件、関連医薬品 2 件。"
 permalink: /news/leprosy/
 last_modified_at: 2026-12-27
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="ハンセン病 (leprosy) に関するニュースは？">
-<strong>ハンセン病 (leprosy)</strong> には現在 <strong>18 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>ハンセン病 (leprosy)</strong> には現在 <strong>19 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## 関連ニュース（18 件）
+## 関連ニュース（19 件）
+
+### [（１９０）ハンセン病療養所・栗生楽泉園 重監房跡の展示に学ぶ](https://news.google.com/rss/articles/CBMibEFVX3lxTE9rYVYzNDdoMmdfTkdjU3NIaHhwMUdpZUVDYjAtZ0s3am14SUdGYXFlTVE5dVZYSXRoZU5qV3l5b2hLZHVDbWR2cDhkZHAxdkk1b25sWnFsMEZ3ckFnR2xXUkF5WXBIRnRYWWU1RA?oc=5)
+
+2026-12-27
+
+出典: [四国新聞](https://news.google.com/rss/articles/CBMibEFVX3lxTE9rYVYzNDdoMmdfTkdjU3NIaHhwMUdpZUVDYjAtZ0s3am14SUdGYXFlTVE5dVZYSXRoZU5qV3l5b2hLZHVDbWR2cDhkZHAxdkk1b25sWnFsMEZ3ckFnR2xXUkF5WXBIRnRYWWU1RA?oc=5)
+
+---
 
 ### [京都・東本願寺に流れた賛歌が秘めた「過ちの歴史」 ハンセン病巡る差別に加担「歌さえも隔離した」](https://news.google.com/rss/articles/CBMiWEFVX3lxTE12VGhiZlkzNVdQeWk4QkJjczA1TjBJLVNyVkV4NUNETzJCdEpEdDFHSVlHZWRNYm16Y2FrQ0dOQUV4elRXMENGRXU5ZE9DSlQ1ZE4yTGN6RnA?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "呼吸不全 (respiratory failure) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "呼吸不全 (respiratory failure) に関する健康ニュース。ニュース 14 件、関連医薬品 1 件。"
+description: "呼吸不全 (respiratory failure) に関する健康ニュース。ニュース 15 件、関連医薬品 1 件。"
 permalink: /news/respiratory-failure/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # 呼吸不全 (respiratory failure) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="呼吸不全 (respiratory failure) に関するニュースは？">
-<strong>呼吸不全 (respiratory failure)</strong> には現在 <strong>14 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>呼吸不全 (respiratory failure)</strong> には現在 <strong>15 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-25
 </ul>
 </div>
 
-## 関連ニュース（14 件）
+## 関連ニュース（15 件）
+
+### [RSV感染症と呼吸不全を併発し、酸素吸入を必要とする未熟児の救命に成功した。](https://news.google.com/rss/articles/CBMigwFBVV95cUxNczZwd0NvcWdqT1NvWWh6bGNxLWlVVUdPNE41RWNlYWJWYUp6M1QzWHhiTEwwRHBnUXNpQWlCVmRTb0F3bEhxRnZPZXRvd1lQZEt6clZ3NlVLamRabGpoN0hhcGdIcUhoSE12dEJWOEpUbkhxdDd5RW85RTZ5YTNPVWJjOA?oc=5)
+
+2026-12-26
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxNczZwd0NvcWdqT1NvWWh6bGNxLWlVVUdPNE41RWNlYWJWYUp6M1QzWHhiTEwwRHBnUXNpQWlCVmRTb0F3bEhxRnZPZXRvd1lQZEt6clZ3NlVLamRabGpoN0hhcGdIcUhoSE12dEJWOEpUbkhxdDd5RW85RTZ5YTNPVWJjOA?oc=5)
+
+---
 
 ### [ホーチミン市の4階建て住宅火災、被害者1人が重度の呼吸不全の合併症を発症](https://news.google.com/rss/articles/CBMisgFBVV95cUxPamFHd0M2Z2Z2c05oRkJXeXV4NVZGY2NtZTJJRjl2Nm40ODB5Vzc4X0VJRFJqWl9zMU4yLWFHb2t3T085YVdZaTk1d2RHN1B5dlFYOW8tT3lYQ0h1MV9DbGZMSXlwb2phdENtRUEzdllUSFlLRllETlFJWkJOeXNKQXFRaGJCdndNMDJOdlVVYTVnRVJFeHFpRGRPeE1XVXdCREZWdWN3WHFfaUdRa3A2U3hR?oc=5)
 

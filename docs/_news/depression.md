@@ -3,7 +3,7 @@ layout: default
 title: "うつ病 (depression) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "うつ病 (depression) に関する健康ニュース。ニュース 11 件、関連医薬品 11 件。"
+description: "うつ病 (depression) に関する健康ニュース。ニュース 12 件、関連医薬品 11 件。"
 permalink: /news/depression/
 last_modified_at: 2026-12-27
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="うつ病 (depression) に関するニュースは？">
-<strong>うつ病 (depression)</strong> には現在 <strong>11 件</strong>の関連ニュースと 11 件の関連医薬品があります。
+<strong>うつ病 (depression)</strong> には現在 <strong>12 件</strong>の関連ニュースと 11 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## 関連ニュース（11 件）
+## 関連ニュース（12 件）
+
+### [美勇士、うつ病とパニック障害を公表 ラジオ局のトイレに約6時間…追い詰められ下した決断に母アン・ルイス「泣いて喜んでました」](https://news.google.com/rss/articles/CBMibEFVX3lxTE42Y2NkMl9LTVNmQzcxUmRaODhxQXJXZlJ4VEdlbzlEVWtXZF9xQVN2MVYzODRMRWNhQmdyWXI1Tm9WbmtwZElGM3pQdGpka3g3bzBnVUVXc05xcF9aZmZuN0NqU1E3QnFGa2Ridw?oc=5)
+
+2026-12-26
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMibEFVX3lxTE42Y2NkMl9LTVNmQzcxUmRaODhxQXJXZlJ4VEdlbzlEVWtXZF9xQVN2MVYzODRMRWNhQmdyWXI1Tm9WbmtwZElGM3pQdGpka3g3bzBnVUVXc05xcF9aZmZuN0NqU1E3QnFGa2Ridw?oc=5)
+
+---
 
 ### [成人のうつ病：間違った方法で「治そう」としないでください。](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSXYyc2VNZUFwSFVnTXJ1UkpsYW1ZRTFUd3NPME5RUjA0eVJyZC02SVl2SExXV3kySlJSQXR5ZTBDR0FIcjhLZ3MyV21DdmVMdFhZOFBhS1laR3VBLWdGcTFtMU05c3FmWWowMGhfV1VTS3lQMTc0b1hwTlBreHh4UmJhUEpsTFdJZGc?oc=5)
 

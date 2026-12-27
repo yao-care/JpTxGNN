@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="エンペシドクリーム１％（選） に関するニュースは？">
-<strong>エンペシドクリーム１％（選）</strong> には現在 <strong>19 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
+<strong>エンペシドクリーム１％（選）</strong> には現在 <strong>20 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/clotrimazole/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（19 件）
+## 関連ニュース（20 件）
 
 ### [頭皮ニキビは洗いすぎると悪化する！？炎症を抑えるための対策と生活習慣【眠れなくなるほど面白い 図解 髪の話】](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DZlNqejdXQm9ZTXRhQm5POXo4NVJnaWNyZGNuOVJKaDRkc1JKaHF2MFNubFkwUGwzWE5wVUpDcFh5czdNN1BtMDVCSW5yZlpjdE9zU2c2TGZOU2RrOUtz?oc=5)
 
@@ -46,13 +46,23 @@ last_modified_at: 2026-12-27
 
 ---
 
-### [【画像】まゆりなclinic名古屋栄「まゆりな式 ニキビ・ニキビ跡治療パーソナルプランニング」｜予防から赤み・凹凸まで肌に合わせて計画 2/7 - ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5Sb2szYktUYk5DNlNfajd6dXZja1JXUFA4VXJDbWtKN0VoT2pRT2RuWGRrTUxBLTZmZWhMX3l0TnhrV3pVVzZveHpuQ0ZrTWhlUng4Z2VtaGIycUpVQTNxay14SnFYVzdacFNpMnlnY1NsQjNKVEgtRU9nVE8?oc=5)
+### [【画像】まゆりなclinic名古屋栄「まゆりな式 ニキビ・ニキビ跡治療パーソナルプランニング」｜予防から赤み・凹凸まで肌に合わせて計画 7/7](https://news.google.com/rss/articles/CBMifEFVX3lxTE1VQlBtLVk2RHdRbG5aa3h3TDBTZnFJZkIxTkh4Z3h2aFRUTjBxbDNEWjF0ZHBJaDVYbllxRXNuMVJoTHgzeGM5OGwtbkNTMGJ5dERla3pzTU5peFkxNmtBcUVqX0xQTTh3UTRRcVpBdlNQbUtQWGk1X1UyY2U?oc=5)
 
 2026-12-26 <span class="news-indication-tag">ニキビ</span>
 
 <span class="news-basis">対応：「ニキビ」→ 予測適応症「尋常性ざ瘡 (acne (disease))」（L5）</span>
 
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5Sb2szYktUYk5DNlNfajd6dXZja1JXUFA4VXJDbWtKN0VoT2pRT2RuWGRrTUxBLTZmZWhMX3l0TnhrV3pVVzZveHpuQ0ZrTWhlUng4Z2VtaGIycUpVQTNxay14SnFYVzdacFNpMnlnY1NsQjNKVEgtRU9nVE8?oc=5)
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE1VQlBtLVk2RHdRbG5aa3h3TDBTZnFJZkIxTkh4Z3h2aFRUTjBxbDNEWjF0ZHBJaDVYbllxRXNuMVJoTHgzeGM5OGwtbkNTMGJ5dERla3pzTU5peFkxNmtBcUVqX0xQTTh3UTRRcVpBdlNQbUtQWGk1X1UyY2U?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5Sb2szYktUYk5DNlNfajd6dXZja1JXUFA4VXJDbWtKN0VoT2pRT2RuWGRrTUxBLTZmZWhMX3l0TnhrV3pVVzZveHpuQ0ZrTWhlUng4Z2VtaGIycUpVQTNxay14SnFYVzdacFNpMnlnY1NsQjNKVEgtRU9nVE8?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5OWFAxMVhUM2g1VXI4aGFoUzFWYjgzdWdUSVlVTWlBYWhZX0tXeXVIVlFVeWROUWNZeG0xalNBTEpIUWwwekVocTNwUkNuLURBNm1OTmptMmhnR1hscXUzM2l1MC1zalJrSXljMG1LTHI5OVNTWC1mM2xRZzA?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE40dUYteXNIN0xUNVh2Tk13Tk4zNWJNcTlrc1ZTTmllSWdlUXlWYUVpU3FZUVVidm1CeDB0eklOOG9rMGlFbkJMbGNMRk5zdjhjZ1dxOThINmhLSnlJMDVza0gxRDZQT1pJS0tkV2NDaUZBLWlYcl96UWVyUk0?oc=5)
+
+---
+
+### [ニキビなどの肌荒れに悩む人必見！ゆらぎ肌に使いたい、読者のリアル愛用品TOP3【読者ベスコス】 (VOCE)](https://news.google.com/rss/articles/CBMijgFBVV95cUxOMkFHU3MzY1MydUhkU01sTjhYQWw2cjhoM3hYeUFKMWVGM1NoNkNXYUVfWW1XNGpvQ3V0ODRleVRUbmVhd0s5dHZmVmpLeThjcmVBaWFYZDBpYlBoN00wWmtOdVFGLWhiVWJXaE9BVlV2ZnBSek1XaFhjY0ZXY0dYcXVzNmR0MjBuQkt3STV3?oc=5)
+
+2026-12-26 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 予測適応症「尋常性ざ瘡 (acne (disease))」（L5）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOMkFHU3MzY1MydUhkU01sTjhYQWw2cjhoM3hYeUFKMWVGM1NoNkNXYUVfWW1XNGpvQ3V0ODRleVRUbmVhd0s5dHZmVmpLeThjcmVBaWFYZDBpYlBoN00wWmtOdVFGLWhiVWJXaE9BVlV2ZnBSek1XaFhjY0ZXY0dYcXVzNmR0MjBuQkt3STV3?oc=5)
 
 ---
 
