@@ -3,9 +3,9 @@ layout: default
 title: "心筋梗塞 (myocardial infarction) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "心筋梗塞 (myocardial infarction) に関する健康ニュース。ニュース 20 件、関連医薬品 3 件。"
+description: "心筋梗塞 (myocardial infarction) に関する健康ニュース。ニュース 22 件、関連医薬品 3 件。"
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-28
 ---
 
 # 心筋梗塞 (myocardial infarction) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="心筋梗塞 (myocardial infarction) に関するニュースは？">
-<strong>心筋梗塞 (myocardial infarction)</strong> には現在 <strong>20 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>心筋梗塞 (myocardial infarction)</strong> には現在 <strong>22 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,23 @@ last_modified_at: 2026-12-25
 </ul>
 </div>
 
-## 関連ニュース（20 件）
+## 関連ニュース（22 件）
+
+### [冬こそ注意、脳卒中の予防（1） - 寄り添う看護の現場【奈良県総合リハビリテーションセンター】](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RMEN4cmlLUHR1TFFyY2hXcHdRUEd1TC1rWThYem1WdGNoeDNFV08xcUN5d1NyYlBOaUZBX0Zla1NvLWp3V3VBSUpXTE1TNkR4NV9DdG9lbFBndERkQ3d3?oc=5)
+
+2026-12-27
+
+出典: [奈良新聞](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RMEN4cmlLUHR1TFFyY2hXcHdRUEd1TC1rWThYem1WdGNoeDNFV08xcUN5d1NyYlBOaUZBX0Zla1NvLWp3V3VBSUpXTE1TNkR4NV9DdG9lbFBndERkQ3d3?oc=5)
+
+---
+
+### [特定の疾患群は、厳しい寒さの時期にリスクが高まることに注意してください。](https://news.google.com/rss/articles/CBMipgFBVV95cUxNd3Fta3ppaEdfQkMzdWt1MUlMSHdXQnNjZi1MaWJpcUktc3VrWmpVZHgtVDljM3JjaHVMdG5qNXdaRGlfb1hsbmdEazBuamJ6dTNmMW5TYmpOMGk1bkREMzU1cVNCY0dQNjVuSW1WWml1dWh3ZENxTmFkS1VqRl9SZG9leDEtZUpkUzlDSm00SUFwemZ5SUoxWm1KTTNNazlER21zQ0xB?oc=5)
+
+2026-12-26
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxNd3Fta3ppaEdfQkMzdWt1MUlMSHdXQnNjZi1MaWJpcUktc3VrWmpVZHgtVDljM3JjaHVMdG5qNXdaRGlfb1hsbmdEazBuamJ6dTNmMW5TYmpOMGk1bkREMzU1cVNCY0dQNjVuSW1WWml1dWh3ZENxTmFkS1VqRl9SZG9leDEtZUpkUzlDSm00SUFwemZ5SUoxWm1KTTNNazlER21zQ0xB?oc=5)
+
+---
 
 ### [厳しい寒さが続く中、注意すべき5つの危険な神経疾患について警告が出されています。](https://news.google.com/rss/articles/CBMikAFBVV95cUxOaS1JSjQxVWNsZmZHRVgyemRydHVHR2tEaTJ3N2ltSUZJc0dmNUZzMmtlSE5fNVBYR1l6YXd0Z1FnYkd5Um80UlFudXN3WkVROU9yeGJmcGJaOEgtR21leVJnajYzVTViWmNORy1leEFkcTYxOUdPU3dtUThGemdXSmtaVnQ4MEJDLTVsSVdUd2w?oc=5)
 

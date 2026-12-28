@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Bosentan に関する健康ニュース。予測適応症 8 件。"
 permalink: /news/bosentan/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Bosentan 関連ニュース
@@ -41,6 +41,26 @@ last_modified_at: 2026-12-27
 </div>
 
 ## 関連ニュース（50 件）
+
+### [「血糖値」だけ見ていませんか？ 糖尿病の人が『高血圧』を放置すると高まる合併症のリスクを医師が解説](https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xWGQxYTRleXFvZ0NIbFZxMW9mYnlHaWFJRU9NVWRhVElybFN4TWZIVFcyZjZMRm93TldDMk1BbHVodVZ2ZldOTFRaeWhoeHNXWkE1bjVFRjZ0OGpv?oc=5)
+
+2026-12-28 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
+
+出典: [メディカルドック](https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xWGQxYTRleXFvZ0NIbFZxMW9mYnlHaWFJRU9NVWRhVElybFN4TWZIVFcyZjZMRm93TldDMk1BbHVodVZ2ZldOTFRaeWhoeHNXWkE1bjVFRjZ0OGpv?oc=5)
+
+---
+
+### [冬こそ注意、脳卒中の予防（1） - 寄り添う看護の現場【奈良県総合リハビリテーションセンター】](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RMEN4cmlLUHR1TFFyY2hXcHdRUEd1TC1rWThYem1WdGNoeDNFV08xcUN5d1NyYlBOaUZBX0Zla1NvLWp3V3VBSUpXTE1TNkR4NV9DdG9lbFBndERkQ3d3?oc=5)
+
+2026-12-27 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">心筋梗塞</span>
+
+<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
+
+出典: [奈良新聞](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RMEN4cmlLUHR1TFFyY2hXcHdRUEd1TC1rWThYem1WdGNoeDNFV08xcUN5d1NyYlBOaUZBX0Zla1NvLWp3V3VBSUpXTE1TNkR4NV9DdG9lbFBndERkQ3d3?oc=5)
+
+---
 
 ### [画像8 / 279＞父が倒れた原因は、薬？リウマチの薬と風邪薬しか飲んでいなかったけれど、詳しく調べることに／父が全裸で倒れてた。](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
 
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">対応：「リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L4）</span>
 
 出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE11SnY2eWZoZmc3NDNEbHRaZ0RXLU1URTQ3LUVKdFk1eWxobnNXaHFmOGhpTjFYc2lPR05SNndwRklRc29uUkV1cUh2YXg2d2g5UjM3Z0RaR2RiaWxGb0pSeU14RzAtRGFWbUt4WkFqZ3ZjYk1y?oc=5)
-
----
-
-### [健康ニュース速報（12月11日）：寒い季節には高血圧による脳卒中のリスクが高まるので注意しましょう。](https://news.google.com/rss/articles/CBMisAFBVV95cUxPbFhLUFBaUzNMTjNJM21sbkNaVjhRYW96WWJQb3oxNlpISjhaSVhzNGpSMDhPX1dwcWdyTUlULUNuUmlaaml4dGNIUF8tUXdlcXF6ZG5nNlk1VndBUm9pNlE0Q05xb3Y3SkdrQ2t2UUZYVXlEYmFwZ29TLVozeV9LVE9KUVQ4WnhLYTNnSEJIdThNM2N3Yk90R192emxpajFrVDlXM2ViOHRGYzU3SGRfcA?oc=5)
-
-2026-12-11 <span class="news-indication-tag">高血圧</span>
-
-<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxPbFhLUFBaUzNMTjNJM21sbkNaVjhRYW96WWJQb3oxNlpISjhaSVhzNGpSMDhPX1dwcWdyTUlULUNuUmlaaml4dGNIUF8tUXdlcXF6ZG5nNlk1VndBUm9pNlE0Q05xb3Y3SkdrQ2t2UUZYVXlEYmFwZ29TLVozeV9LVE9KUVQ4WnhLYTNnSEJIdThNM2N3Yk90R192emxpajFrVDlXM2ViOHRGYzU3SGRfcA?oc=5)
-
----
-
-### [メタボ健診の網から漏れる肥満症 女性では約6割がメタボ“非該当”(メディカルドック)](https://news.yahoo.co.jp/articles/b564b8ba4cc8b7c91944e83a3e3f3ab01843ebf6?source=rss)
-
-2026-12-11 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/b564b8ba4cc8b7c91944e83a3e3f3ab01843ebf6?source=rss)
 
 ---
 

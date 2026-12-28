@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ワルファリンＫ細粒０．２％「ＮＳ」 に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/warfarin/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # ワルファリンＫ細粒０．２％「ＮＳ」 関連ニュース
@@ -41,6 +41,16 @@ last_modified_at: 2026-12-27
 
 ## 関連ニュース（50 件）
 
+### [冬こそ注意、脳卒中の予防（1） - 寄り添う看護の現場【奈良県総合リハビリテーションセンター】](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RMEN4cmlLUHR1TFFyY2hXcHdRUEd1TC1rWThYem1WdGNoeDNFV08xcUN5d1NyYlBOaUZBX0Zla1NvLWp3V3VBSUpXTE1TNkR4NV9DdG9lbFBndERkQ3d3?oc=5)
+
+2026-12-27 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">心筋梗塞</span>
+
+<span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
+
+出典: [奈良新聞](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RMEN4cmlLUHR1TFFyY2hXcHdRUEd1TC1rWThYem1WdGNoeDNFV08xcUN5d1NyYlBOaUZBX0Zla1NvLWp3V3VBSUpXTE1TNkR4NV9DdG9lbFBndERkQ3d3?oc=5)
+
+---
+
 ### [画像8 / 279＞父が倒れた原因は、薬？リウマチの薬と風邪薬しか飲んでいなかったけれど、詳しく調べることに／父が全裸で倒れてた。](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
 
 2026-12-26 <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">リウマチ</span>
@@ -58,6 +68,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">対応：「リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNM1pzZVR3TlowaURPX1I1NEV2T0Y2Z1NQOHY0QzZsc3hFT3VxRGlWWGRTNm5ocGRVekhuRzFycjk5TXhsUjJlQUx2SmhRS1VxZWYzZ25YbjhXNzFkTklsVVNmaXBmcjIxRU1IbmZqNUloZTE4dm9TUXNoWU5BQWNHU3BIdmJRZzhiU3k1YVFB?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE54cGRWRFZOMDhfUHJ3a0NKRGtkeHdwVEtWUGoyOUhQSUV2LUJJODFVbVVmNHBwNEN3TzNBRExwQldvbU51NWZFV0g3b0FHOTZWVFVKOW02ZW9GVTF2NXhuNWFDWGRHWHdiVmNkUy1rNWJRX2RBRTNjXzh5MEVvVFk?oc=5)
+
+---
+
+### [特定の疾患群は、厳しい寒さの時期にリスクが高まることに注意してください。](https://news.google.com/rss/articles/CBMipgFBVV95cUxNd3Fta3ppaEdfQkMzdWt1MUlMSHdXQnNjZi1MaWJpcUktc3VrWmpVZHgtVDljM3JjaHVMdG5qNXdaRGlfb1hsbmdEazBuamJ6dTNmMW5TYmpOMGk1bkREMzU1cVNCY0dQNjVuSW1WWml1dWh3ZENxTmFkS1VqRl9SZG9leDEtZUpkUzlDSm00SUFwemZ5SUoxWm1KTTNNazlER21zQ0xB?oc=5)
+
+2026-12-26 <span class="news-indication-tag">心臓発作</span> <span class="news-indication-tag">呼吸不全</span>
+
+<span class="news-basis">対応：「心臓発作」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxNd3Fta3ppaEdfQkMzdWt1MUlMSHdXQnNjZi1MaWJpcUktc3VrWmpVZHgtVDljM3JjaHVMdG5qNXdaRGlfb1hsbmdEazBuamJ6dTNmMW5TYmpOMGk1bkREMzU1cVNCY0dQNjVuSW1WWml1dWh3ZENxTmFkS1VqRl9SZG9leDEtZUpkUzlDSm00SUFwemZ5SUoxWm1KTTNNazlER21zQ0xB?oc=5)
 
 ---
 
@@ -518,26 +538,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">対応：「関節リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EaXZ1Y2Y1X2dzeUpPREpXRWkzTGlCckpySXYxeHRfUl9QOVdaQ0RMaGVnUFNBQjYxRzctRHRHRUpoSXJKQlBTc3pQX3o0ZTNhS3RTN25VQkJVYlFTQ1Jz?oc=5)
-
----
-
-### [［女優 叶和貴子さん］関節リウマチ（３）舞台の合間 痛み止めの点滴](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdThjclpYSVJFZTVpN2RaUFoycm44YU9jdldNcElpclNSQVNQRTBVT2lmT0JuQTZQVmpiV2NMNmlBNEtaMUlKSGdKWVhOZ3B0RExCZWN5TzN1TWRqNEpLNVMxWUpWY1M2dXd5R09fU04wb0dDODNfQ1htbGZLTDBQZlVuSnJIRXBG?oc=5)
-
-2026-12-03 <span class="news-indication-tag">関節リウマチ</span>
-
-<span class="news-basis">対応：「関節リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdThjclpYSVJFZTVpN2RaUFoycm44YU9jdldNcElpclNSQVNQRTBVT2lmT0JuQTZQVmpiV2NMNmlBNEtaMUlKSGdKWVhOZ3B0RExCZWN5TzN1TWRqNEpLNVMxWUpWY1M2dXd5R09fU04wb0dDODNfQ1htbGZLTDBQZlVuSnJIRXBG?oc=5)
-
----
-
-### [［女優 叶和貴子さん］関節リウマチ（４）「声の仕事なら…」将来に光](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVEdkeF9ua0hZN3dSbU42cjdqSlNoMUlfS3NWcEpLcnREV3k4X0J1RWVRRUMtX1dvbng2ODFKaHNMZlZCSm5KcDFYTFZ3MWw1dThBN183TzZSVmtxYWkwNnZkSWx3Y0xoSjlKd3Y4anpsRzYzOElFWlgtX1BWYW1GM1ZqTnI3UEw2?oc=5)
-
-2026-12-03 <span class="news-indication-tag">関節リウマチ</span>
-
-<span class="news-basis">対応：「関節リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVEdkeF9ua0hZN3dSbU42cjdqSlNoMUlfS3NWcEpLcnREV3k4X0J1RWVRRUMtX1dvbng2ODFKaHNMZlZCSm5KcDFYTFZ3MWw1dThBN183TzZSVmtxYWkwNnZkSWx3Y0xoSjlKd3Y4anpsRzYzOElFWlgtX1BWYW1GM1ZqTnI3UEw2?oc=5)
 
 ---
 

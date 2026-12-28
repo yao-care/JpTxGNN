@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "白血病 (myeloid leukemia) 関連ニュース"
+title: "血液がん (myeloid leukemia) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "白血病 (myeloid leukemia) に関する健康ニュース。ニュース 50 件、関連医薬品 11 件。"
+description: "血液がん (myeloid leukemia) に関する健康ニュース。ニュース 50 件、関連医薬品 11 件。"
 permalink: /news/myeloid-leukemia/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
-# 白血病 (myeloid leukemia) 関連ニュース
+# 血液がん (myeloid leukemia) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="白血病 (myeloid leukemia) に関するニュースは？">
-<strong>白血病 (myeloid leukemia)</strong> には現在 <strong>50 件</strong>の関連ニュースと 11 件の関連医薬品があります。
+<p class="key-answer" data-question="血液がん (myeloid leukemia) に関するニュースは？">
+<strong>血液がん (myeloid leukemia)</strong> には現在 <strong>50 件</strong>の関連ニュースと 11 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「白血病」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「血液がん」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -48,6 +48,22 @@ last_modified_at: 2026-12-27
 </div>
 
 ## 関連ニュース（50 件）
+
+### [セルトリオン、「トルキシマ」の日本製造販売承認を取得…固形がんを超え血液がんまで製品ラインナップを拡充](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1yaHEwOGltTS1obmszOGtVSUI4Q0RWOTQ3dTVzaXZqM0M1Tzd4dEpQSGtXMFVHNXN3MlMxbXZyX3ctLWUxVnhxMUxHczN1dFUxU0UwZDh4Zk5WQjRG?oc=5)
+
+2026-12-28
+
+出典: [亜州日報](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1yaHEwOGltTS1obmszOGtVSUI4Q0RWOTQ3dTVzaXZqM0M1Tzd4dEpQSGtXMFVHNXN3MlMxbXZyX3ctLWUxVnhxMUxHczN1dFUxU0UwZDh4Zk5WQjRG?oc=5)
+
+---
+
+### [Celltrion、日本の血液がん抗がん剤「Truxima」承認…固形がんに続きポートフォリオ完成 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTFBmQm0ySHlUYTluNVd1OEdrYWxETmd4UDRoMHhRXzhEUTJjWEVGaENLYnFkNVFMWWlwVloxemRSOHBFNGVPN1NtYTVuR3hBYVlWaGRnallpMEtWWTh0NldpZlh0dnB4anRRa1J0WkduTE8zNEVD?oc=5)
+
+2026-12-28
+
+出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTFBmQm0ySHlUYTluNVd1OEdrYWxETmd4UDRoMHhRXzhEUTJjWEVGaENLYnFkNVFMWWlwVloxemRSOHBFNGVPN1NtYTVuR3hBYVlWaGRnallpMEtWWTh0NldpZlh0dnB4anRRa1J0WkduTE8zNEVD?oc=5)
+
+---
 
 ### [【闘病】半年以上続いた微熱と倦怠感の正体は『急性リンパ性白血病』…骨髄移植を経た現在(メディカルドック)](https://news.yahoo.co.jp/articles/9b5a523199143d72ec97bdcad16ca05b6217bb8c?source=rss)
 
@@ -430,22 +446,6 @@ last_modified_at: 2026-12-27
 2026-12-08
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxQczQwb1ZMQlhVOWtnOG9iX3ZFS2dxVDMwXzAxQ3NsM1dlSUxqd3NIcFMwT2pUZmpfWkFmcVBEN040QkpzSEtlcjBMOUh5SlBWRFFMS3RZMUg5dUU5ZnhNM2xNWW5FTGo0WmFyb0VRT3cwNTdlUGl2MHpSdHprc0pJRmZtSC0xSk0xVUZzRkx3?oc=5)
-
----
-
-### [若年層における血液がん：一般的な病気と間違えやすい症状。](https://news.google.com/rss/articles/CBMingFBVV95cUxQU3c1WEpiWEU4TTA4MjRYSUpKa3ZJTDZIaGxRNy1hUzEyX1UyX09HYkh3RVQ5UFdaMElPY3gyRktWV2VqVVZRSkhDcXJWTHdnNWpaY21WZGtrNnJsWGs1OGh6amZ4RXJHMURJdzZ4WnV4X0lYU2lNYmJNWlUzcFRBMFQyQUdjQ1l2VS1yeXdHUWdqcE00YnNLMkVrU0F6dw?oc=5)
-
-2026-12-08
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQU3c1WEpiWEU4TTA4MjRYSUpKa3ZJTDZIaGxRNy1hUzEyX1UyX09HYkh3RVQ5UFdaMElPY3gyRktWV2VqVVZRSkhDcXJWTHdnNWpaY21WZGtrNnJsWGs1OGh6amZ4RXJHMURJdzZ4WnV4X0lYU2lNYmJNWlUzcFRBMFQyQUdjQ1l2VS1yeXdHUWdqcE00YnNLMkVrU0F6dw?oc=5)
-
----
-
-### [急性骨髄性白血病、余命2週間の宣告から骨髄移植を経て見つけた新たな生き方](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtald1aVI4MDRXTTBlUHFUREtkb3pZTUJiVXpTQmFzSEhFRlJFdXA0VjRtekxwN04yc2RpUDlsV3dRSk4tVW5KUWFLc2Rpa1k3Q2w4?oc=5)
-
-2026-12-08
-
-出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtald1aVI4MDRXTTBlUHFUREtkb3pZTUJiVXpTQmFzSEhFRlJFdXA0VjRtekxwN04yc2RpUDlsV3dRSk4tVW5KUWFLc2Rpa1k3Q2w4?oc=5)
 
 ---
 

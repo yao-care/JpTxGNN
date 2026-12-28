@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "インフルエンザ (influenza) に関する健康ニュース。ニュース 50 件、関連医薬品 1 件。"
 permalink: /news/influenza/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # インフルエンザ (influenza) 関連ニュース
@@ -31,6 +31,22 @@ last_modified_at: 2026-12-26
 </div>
 
 ## 関連ニュース（50 件）
+
+### [インフルエンザ流行、喉の痛みには蜂蜜を｜嗣江建栄](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aN1NqMGtMUzdjVXctenFwbmlPWmJhdm5SQ1Flc0x4WU1UMWg1MEhod2haZnA3Z1hYeURpQ2hTMFNWVndPMGp0ZllLMFlwZTNzVHFqTjdvSnE2azdKMzgxdUtPdFlTLTg?oc=5)
+
+2026-12-28
+
+出典: [JIJICO](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aN1NqMGtMUzdjVXctenFwbmlPWmJhdm5SQ1Flc0x4WU1UMWg1MEhod2haZnA3Z1hYeURpQ2hTMFNWVndPMGp0ZllLMFlwZTNzVHFqTjdvSnE2azdKMzgxdUtPdFlTLTg?oc=5)
+
+---
+
+### [集中治療室で帝王切開手術が行われ、インフルエンザA型による重篤な状態の妊婦が救われた。](https://news.google.com/rss/articles/CBMilwFBVV95cUxNWnBnMlRrZjgzd2JxYm9rZ2tGc05uOThHTk0tekhMOUYtV0FtUUxuVlZKamdveTFWV1ZwV3ZuN0N5aExZSlAtR0VuVmZYZGtKUmpnUmkyQmpHVDE5STJrVW1TbXItdVY5NFJSRGpMZXVLYnljU0Z6NjFYY2NIalZoQlVLX0x0UnR1OVliTlVmWDN3MzdWVHN3?oc=5)
+
+2026-12-28
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNWnBnMlRrZjgzd2JxYm9rZ2tGc05uOThHTk0tekhMOUYtV0FtUUxuVlZKamdveTFWV1ZwV3ZuN0N5aExZSlAtR0VuVmZYZGtKUmpnUmkyQmpHVDE5STJrVW1TbXItdVY5NFJSRGpMZXVLYnljU0Z6NjFYY2NIalZoQlVLX0x0UnR1OVliTlVmWDN3MzdWVHN3?oc=5)
+
+---
 
 ### [【くすり】 重症インフルエンザにタミフルは 「死亡率増加で、99.5％無益！」という衝撃的な研究結果](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1SW9QaUpJV2lmUF9RVkZENkIzUWRYMnl2U3E1UWJfVUp0b1QyTjQyUVU2S3lpQkNaQjBSVXFGUEtkTTFYcGNwVm0wU1JFNkdEZDZJb3NpMEJiYVlJQnFr?oc=5)
 
@@ -413,22 +429,6 @@ last_modified_at: 2026-12-26
 2026-12-13
 
 出典: [Business Insider Japan](https://news.google.com/rss/articles/CBMigwFBVV95cUxORnA3LWJvNXFJQUVrZ2NmQUYzTF9faDRmaFhldEQyc0NCNURCb0pQY3Njcy1KRmxLOEdDMXVDMlNqQWdqcENSQjVyUDBNaDZQNjVxc1pESnAwYkVDeF9zMVVQRV93UjAxbVB2TjRXQXpnbjNUcmF5X05xRDBqbUlEVTQ0RQ?oc=5)
-
----
-
-### [63歳の女性が、A型インフルエンザに感染した孫と接触した後、呼吸不全を起こし重篤な状態にある。](https://news.google.com/rss/articles/CBMinwFBVV95cUxOVDVrclo5MjI1NEpjenAwall5UEJ4U1p5OUNpdFE1d2hkeG5Hc3NEa2tTQmRnMHQ2Rk04V0dOdUh3YXk5X1JRdFpNTFJKNnZXX3I3LW9qNkpoaXFhdnNBUTl5TWxhOHgxT0Y3c1hiTmtfRVlnbkJUOHltWnFZRGZ0NGFLZUROZHBnemZCZk5oSE5kVHJ2S1BjRzY5ZTFtRjg?oc=5)
-
-2026-12-13
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOVDVrclo5MjI1NEpjenAwall5UEJ4U1p5OUNpdFE1d2hkeG5Hc3NEa2tTQmRnMHQ2Rk04V0dOdUh3YXk5X1JRdFpNTFJKNnZXX3I3LW9qNkpoaXFhdnNBUTl5TWxhOHgxT0Y3c1hiTmtfRVlnbkJUOHltWnFZRGZ0NGFLZUROZHBnemZCZk5oSE5kVHJ2S1BjRzY5ZTFtRjg?oc=5)
-
----
-
-### [冬に免疫力を高め、感染症を予防する方法。](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdW9PdmU0bWRFV19iamF3WU5kWk9ldnZLTFlGRVdwMWg3ejFGUFNNYVRRYkZyX01KYzZ0RUhTcmZwRzRGZWU4VHlQbFkwaElndDRTdS1iVEl0TVVFUnlYeE0zd2NRS2VhbjJkNUo5YjAyZlVLYW9JV2pVWG5UYnlFYmdYYmhXSTJO?oc=5)
-
-2026-12-12
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdW9PdmU0bWRFV19iamF3WU5kWk9ldnZLTFlGRVdwMWg3ejFGUFNNYVRRYkZyX01KYzZ0RUhTcmZwRzRGZWU4VHlQbFkwaElndDRTdS1iVEl0TVVFUnlYeE0zd2NRS2VhbjJkNUo5YjAyZlVLYW9JV2pVWG5UYnlFYmdYYmhXSTJO?oc=5)
 
 ---
 

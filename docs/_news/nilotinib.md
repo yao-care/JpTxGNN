@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Nilotinib に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/nilotinib/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Nilotinib 関連ニュース
@@ -34,6 +34,26 @@ last_modified_at: 2026-12-27
 </div>
 
 ## 関連ニュース（50 件）
+
+### [セルトリオン、「トルキシマ」の日本製造販売承認を取得…固形がんを超え血液がんまで製品ラインナップを拡充](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1yaHEwOGltTS1obmszOGtVSUI4Q0RWOTQ3dTVzaXZqM0M1Tzd4dEpQSGtXMFVHNXN3MlMxbXZyX3ctLWUxVnhxMUxHczN1dFUxU0UwZDh4Zk5WQjRG?oc=5)
+
+2026-12-28 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">血液がん</span>
+
+<span class="news-basis">対応：「血液がん」→ 既存の適応症</span>
+
+出典: [亜州日報](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1yaHEwOGltTS1obmszOGtVSUI4Q0RWOTQ3dTVzaXZqM0M1Tzd4dEpQSGtXMFVHNXN3MlMxbXZyX3ctLWUxVnhxMUxHczN1dFUxU0UwZDh4Zk5WQjRG?oc=5)
+
+---
+
+### [Celltrion、日本の血液がん抗がん剤「Truxima」承認…固形がんに続きポートフォリオ完成 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTFBmQm0ySHlUYTluNVd1OEdrYWxETmd4UDRoMHhRXzhEUTJjWEVGaENLYnFkNVFMWWlwVloxemRSOHBFNGVPN1NtYTVuR3hBYVlWaGRnallpMEtWWTh0NldpZlh0dnB4anRRa1J0WkduTE8zNEVD?oc=5)
+
+2026-12-28 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">血液がん</span>
+
+<span class="news-basis">対応：「血液がん」→ 既存の適応症</span>
+
+出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTFBmQm0ySHlUYTluNVd1OEdrYWxETmd4UDRoMHhRXzhEUTJjWEVGaENLYnFkNVFMWWlwVloxemRSOHBFNGVPN1NtYTVuR3hBYVlWaGRnallpMEtWWTh0NldpZlh0dnB4anRRa1J0WkduTE8zNEVD?oc=5)
+
+---
 
 ### [【闘病】半年以上続いた微熱と倦怠感の正体は『急性リンパ性白血病』…骨髄移植を経た現在(メディカルドック)](https://news.yahoo.co.jp/articles/9b5a523199143d72ec97bdcad16ca05b6217bb8c?source=rss)
 
@@ -512,26 +532,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">対応：「白血病」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNeXV0Uno4azdiMVNGMDVJVzN3N0h2T1A1V2NtcExfVjlMbEtwOGFBc0ZsM3FQMmJ2Z0dMZ3RJWDZ4S1I0cGdtUjdON0JzZHBfYl93X1ZtMDR6a1lpQnpCVDV5MVZxbEt2ZHI5VnpLTmM1ekdFMzFoeEtmRTZkUVl6WXJmVTFHSmp4ZVB3dExid2ZPX0R1Nko2bVYtaVRLNTQ?oc=5)
-
----
-
-### [医師たちが、染髪や夜更かしが白血病の原因になるかどうかについての質問に答えます。](https://news.google.com/rss/articles/CBMikAFBVV95cUxPT2MyRXlkU2pxQ0RWWXljemxkVGdRYmwxYUp1RkVuQjNSZEZIblhLUW04YjNoNFIwbFA1ZWpCOEt3cFg3ZEFGeEhwb0pXVUNSSENxTmNoWnE2aEkxalRKN0JEeEU5cE1FdFhKaDRHa2FldWdGTzNWN2ExTDZCWHFYWUxOeDBHMGRyZW9fT1hWQWg?oc=5)
-
-2026-12-09 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPT2MyRXlkU2pxQ0RWWXljemxkVGdRYmwxYUp1RkVuQjNSZEZIblhLUW04YjNoNFIwbFA1ZWpCOEt3cFg3ZEFGeEhwb0pXVUNSSENxTmNoWnE2aEkxalRKN0JEeEU5cE1FdFhKaDRHa2FldWdGTzNWN2ExTDZCWHFYWUxOeDBHMGRyZW9fT1hWQWg?oc=5)
-
----
-
-### [IN8bioがASH 2026でINB-100白血病試験データを発表予定 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTFBPRzh0RE9JUmo3a2plQjlOSXlCVGZqQTBsNFkzYXo1QUQxZjBWYU9hZEJQSmJYSWM0WHFzSnpKYllLUlpZczZwUFUxZ3k3TWM3RkdEb1RQTmVQLXJCTzVabjVERzNKTjZnNGFlR3dFZWc?oc=5)
-
-2026-12-08 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
-
-出典: [Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTFBPRzh0RE9JUmo3a2plQjlOSXlCVGZqQTBsNFkzYXo1QUQxZjBWYU9hZEJQSmJYSWM0WHFzSnpKYllLUlpZczZwUFUxZ3k3TWM3RkdEb1RQTmVQLXJCTzVabjVERzNKTjZnNGFlR3dFZWc?oc=5)
 
 ---
 

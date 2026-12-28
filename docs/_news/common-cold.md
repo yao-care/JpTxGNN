@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "風邪 (common cold) に関する健康ニュース。ニュース 50 件、関連医薬品 3 件。"
 permalink: /news/common-cold/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # 風邪 (common cold) 関連ニュース
@@ -62,6 +62,14 @@ last_modified_at: 2026-12-27
 2026-12-26
 
 出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
+
+---
+
+### [【主張】おたふくかぜワクチン 定期接種の円滑開始に万全期せ](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wUjBpUThJWVAzVVlFX2QyTlpDeUhPT3FYei1KakxfMnVUd0xZSGdRUlY5RGc1Y05OZzExVUloN2RXajRteHJfdXB5VXJ4RzcyaFFqeg?oc=5)
+
+2026-12-26
+
+出典: [公明党](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wUjBpUThJWVAzVVlFX2QyTlpDeUhPT3FYei1KakxfMnVUd0xZSGdRUlY5RGc1Y05OZzExVUloN2RXajRteHJfdXB5VXJ4RzcyaFFqeg?oc=5)
 
 ---
 
@@ -430,14 +438,6 @@ last_modified_at: 2026-12-27
 2026-12-15
 
 出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMiakFVX3lxTE5uSHg0T296UGV1U1lIYzJOYzNCcXhJTklyeEhmRi1QRVU3Z0ZWeFhIYlQxdTBiUl9pcHVDNmhLbURRZkxDUUNsbFFUTUtGOG92QlozeXFub09ZZF9JTTFFajloWHYzRmRiSkE?oc=5)
-
----
-
-### [金沢・小松・かほくの小学校5校で集団かぜ 「29人中16人が欠席」の学級も (石川テレビ)](https://news.google.com/rss/articles/CBMijgFBVV95cUxOMnAzc3pKVGF1SE52a0NvVklnWTkxNEtvYjhXQVRDOEJVdnZqblJkOU1FS2dUS1FkUkdhd2xnNHFRZ2M3WE5QMEZ6RG5QTmIzUFQ3OWkxdHBXRW15NllmTjZ2OHRONUxkT195OGRUXzhGczQyRnN6anl6VXJhTnBGX0hGQXlLYzV6RVRpMGVn?oc=5)
-
-2026-12-15
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOMnAzc3pKVGF1SE52a0NvVklnWTkxNEtvYjhXQVRDOEJVdnZqblJkOU1FS2dUS1FkUkdhd2xnNHFRZ2M3WE5QMEZ6RG5QTmIzUFQ3OWkxdHBXRW15NllmTjZ2OHRONUxkT195OGRUXzhGczQyRnN6anl6VXJhTnBGX0hGQXlLYzV6RVRpMGVn?oc=5) · [FNNプライムオンライン](https://news.google.com/rss/articles/CBMiTkFVX3lxTE42Sjl2Ymh0V3JobnFxUWNqZFNaZks0ZnItcHdMT2ZYQWtTdkFSNUpBNk9jV3NTOGllUHR6M2RVRldGYjJUYkhyWFN6MmZEdw?oc=5)
 
 ---
 

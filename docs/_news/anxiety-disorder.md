@@ -3,9 +3,9 @@ layout: default
 title: "パニック障害 (anxiety disorder) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "パニック障害 (anxiety disorder) に関する健康ニュース。ニュース 24 件、関連医薬品 3 件。"
+description: "パニック障害 (anxiety disorder) に関する健康ニュース。ニュース 23 件、関連医薬品 3 件。"
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # パニック障害 (anxiety disorder) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="パニック障害 (anxiety disorder) に関するニュースは？">
-<strong>パニック障害 (anxiety disorder)</strong> には現在 <strong>24 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>パニック障害 (anxiety disorder)</strong> には現在 <strong>23 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## 関連ニュース（24 件）
+## 関連ニュース（23 件）
 
 ### [画像13 / 15＞【新刊】突然の強烈な吐き気と呼吸困難、その原因は…闘病体験コミック「パニック障害ですが、何か？」が3/13発売](https://news.google.com/rss/articles/CBMibkFVX3lxTFBrQVZuQ2lnTTl6VzJhYS1veEFEa2g5ZlB5ZURlZmtEZXlIbzhqcmpzQkw4aGFNNS1MZzBXQ1ROaElFVFFzSVhJU2dwdGdQcU9TbldGOFliVkNGZ1h0TUVjRmxyV09pMnVmQkRCUzNR?oc=5)
 
@@ -133,7 +133,7 @@ last_modified_at: 2026-12-27
 
 2026-12-21
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNdWtBa3ZsWllfQldlNzZub1RnUDFMSDRLbGdDTEk1dDlwNlRUb0drNXEwUkRRVXlVZDhLdVZqWUhsSTk1QWpDRXhnc3BlbmpuaF9ra0Qxc1BvS29SRzdsbUhBOUdIRV9LbkpISWVXQlRmRmh4UnRVSTNJdlhtMGhVemJSbUxLNzFaWFZEZlF3?oc=5) · [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiX0FVX3lxTE42cVdMTE9CeFZzRi1IaVRLUGh0d0hndlRpVHoyemNIbTJfLThfU2d2SHR5a1hlcEZrSDAzZmhiTWEwV1ZrVlBoOTJGaDdCNnpXS3dNUHlHUk5NaXc4bHd3?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWk5CSlVKcDY2V0lOS0NlQWZhYVpOZTVxMHFFNjFkUWQ0OWoxTVdlYk0wTXF4aDFBdURQT1J2NUFtMVN5UHVjeEUyVlJjTFZ4S2lrRkhBTHJyWlM2RjFad3J2cWtfU2Y2TkVUbC1GemVlUWlWbWE1SnFuWFJDcWxPbFEwV2ZMMC1j?oc=5) · [FNNプライムオンライン](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBiWHhsUVp6S0hTa1JIaXIxYWExYmdGcENvODgwaG9EY1ppNC1OSTF4UEFZVVdjX1FSeVc5dkRjWjJLOTVMdTJSSW1zRWxkdw?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMieEFVX3lxTE5KVm9OWXhKQko3TmsxOEFMMnFvTEZqWDhtaFE1NUk1aG1UNm1FX2tCbG9QNl8yMzh0NTB6MkpHUnd0RDlFTTVoclo4S3VHUGpIY1Uzd2lzQ2lMWnV1S1dRZV9RWk5xRFpjalJ2aVRRSkZPYW40T3prcQ?oc=5)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNdWtBa3ZsWllfQldlNzZub1RnUDFMSDRLbGdDTEk1dDlwNlRUb0drNXEwUkRRVXlVZDhLdVZqWUhsSTk1QWpDRXhnc3BlbmpuaF9ra0Qxc1BvS29SRzdsbUhBOUdIRV9LbkpISWVXQlRmRmh4UnRVSTNJdlhtMGhVemJSbUxLNzFaWFZEZlF3?oc=5) · [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiX0FVX3lxTE42cVdMTE9CeFZzRi1IaVRLUGh0d0hndlRpVHoyemNIbTJfLThfU2d2SHR5a1hlcEZrSDAzZmhiTWEwV1ZrVlBoOTJGaDdCNnpXS3dNUHlHUk5NaXc4bHd3?oc=5) · [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTFBiV0pUaE9ZVlVhNkliS1FLTXU1ZkhSclctdnlpVVNtTnFhRFMyV1V6T1VQZVdHeDRUMVFRci0zbnZveENmUUZzdXNPOUx2OUgxS0JNWXgycUgzNHZDYXZSdlRIeGlWS1Bkcmw3OEV3?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBPZ2E3N05hLVpZQXhsZVg3QjFzbkpWTUYyOUNVMFhnMlZpWDRlbWZWbWdpMmtjSGs3amRSanpOWm9DMGxuOEhsRVdCbzg2YkxTV2tWRy1YMjlrXzRadXNGR0dEdFlsUnl4XzdCby0yNlZKRVV0dXVHUWhPbEJwT3c?oc=5) · [FNNプライムオンライン](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBiWHhsUVp6S0hTa1JIaXIxYWExYmdGcENvODgwaG9EY1ppNC1OSTF4UEFZVVdjX1FSeVc5dkRjWjJLOTVMdTJSSW1zRWxkdw?oc=5)
 
 ---
 
@@ -222,14 +222,6 @@ last_modified_at: 2026-12-27
 2026-11-28
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JN3JIdG9TRkhkenBUSjJiYW5tVUJySFBVMGdramVHT2RvQlNEdXVHQkljYnZZaFNyd0xKcjZnQlo4OTFoWmZpNWZRZnQ1ZFZiTGFhWGVTZG1ZeXl4aGtn?oc=5)
-
----
-
-### [十代の若者が不安障害を克服できるよう支援する。](https://news.google.com/rss/articles/CBMif0FVX3lxTFA0VkxYZ2FuTlpvelFVLXhmQkZjUnNWNXJwOEpfN1hxcWRsNXlUalJaeU83YXhMS2lRbjRSdmFWYlRxenp1WXA0QmxYd21JUVdqRVBCcGpCMWtMQTFyaFQzREhhMV9NMjJUWDZqTlQ5QkljRHdFSUVfSVBvZnJidTA?oc=5)
-
-2026-11-28
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTFA0VkxYZ2FuTlpvelFVLXhmQkZjUnNWNXJwOEpfN1hxcWRsNXlUalJaeU83YXhMS2lRbjRSdmFWYlRxenp1WXA0QmxYd21JUVdqRVBCcGpCMWtMQTFyaFQzREhhMV9NMjJUWDZqTlQ5QkljRHdFSUVfSVBvZnJidTA?oc=5)
 
 ---
 

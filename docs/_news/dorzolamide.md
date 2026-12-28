@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Dorzolamide に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Dorzolamide 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Dorzolamide に関するニュースは？">
-<strong>Dorzolamide</strong> には現在 <strong>45 件</strong>の関連ニュースがあり、予測適応症は 7 件です。
+<strong>Dorzolamide</strong> には現在 <strong>46 件</strong>の関連ニュースがあり、予測適応症は 7 件です。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（45 件）
+## 関連ニュース（46 件）
+
+### [特定の疾患群は、厳しい寒さの時期にリスクが高まることに注意してください。](https://news.google.com/rss/articles/CBMipgFBVV95cUxNd3Fta3ppaEdfQkMzdWt1MUlMSHdXQnNjZi1MaWJpcUktc3VrWmpVZHgtVDljM3JjaHVMdG5qNXdaRGlfb1hsbmdEazBuamJ6dTNmMW5TYmpOMGk1bkREMzU1cVNCY0dQNjVuSW1WWml1dWh3ZENxTmFkS1VqRl9SZG9leDEtZUpkUzlDSm00SUFwemZ5SUoxWm1KTTNNazlER21zQ0xB?oc=5)
+
+2026-12-26 <span class="news-indication-tag">心臓発作</span> <span class="news-indication-tag">呼吸不全</span>
+
+<span class="news-basis">対応：「呼吸不全」→ 予測適応症「respiratory failure」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxNd3Fta3ppaEdfQkMzdWt1MUlMSHdXQnNjZi1MaWJpcUktc3VrWmpVZHgtVDljM3JjaHVMdG5qNXdaRGlfb1hsbmdEazBuamJ6dTNmMW5TYmpOMGk1bkREMzU1cVNCY0dQNjVuSW1WWml1dWh3ZENxTmFkS1VqRl9SZG9leDEtZUpkUzlDSm00SUFwemZ5SUoxWm1KTTNNazlER21zQ0xB?oc=5)
+
+---
 
 ### [アンドロゲン脱毛症は男性ホルモンや代謝の健康が主な原因に](https://news.google.com/rss/articles/CBMickFVX3lxTE92VGhmMXRTcnpPSzRBdUFLNkRjdlhZUTItVVlQc0Fod2hCQ2pNN3ZCZFhMamstTjN6YkNnbUxwd2RjSlNKQ1RmYVR2bUpXSnk3WXF3Wm9fX2FfbGtRUE1oSEotRUlqbnJRQ1JYeFBWTXEzQQ?oc=5)
 

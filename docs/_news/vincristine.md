@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Vincristine に関する健康ニュース。予測適応症 2 件。"
 permalink: /news/vincristine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Vincristine 関連ニュース
@@ -35,6 +35,26 @@ last_modified_at: 2026-12-27
 </div>
 
 ## 関連ニュース（50 件）
+
+### [セルトリオン、「トルキシマ」の日本製造販売承認を取得…固形がんを超え血液がんまで製品ラインナップを拡充](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1yaHEwOGltTS1obmszOGtVSUI4Q0RWOTQ3dTVzaXZqM0M1Tzd4dEpQSGtXMFVHNXN3MlMxbXZyX3ctLWUxVnhxMUxHczN1dFUxU0UwZDh4Zk5WQjRG?oc=5)
+
+2026-12-28 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">血液がん</span>
+
+<span class="news-basis">対応：「血液がん」→ 既存の適応症</span>
+
+出典: [亜州日報](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1yaHEwOGltTS1obmszOGtVSUI4Q0RWOTQ3dTVzaXZqM0M1Tzd4dEpQSGtXMFVHNXN3MlMxbXZyX3ctLWUxVnhxMUxHczN1dFUxU0UwZDh4Zk5WQjRG?oc=5)
+
+---
+
+### [Celltrion、日本の血液がん抗がん剤「Truxima」承認…固形がんに続きポートフォリオ完成 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTFBmQm0ySHlUYTluNVd1OEdrYWxETmd4UDRoMHhRXzhEUTJjWEVGaENLYnFkNVFMWWlwVloxemRSOHBFNGVPN1NtYTVuR3hBYVlWaGRnallpMEtWWTh0NldpZlh0dnB4anRRa1J0WkduTE8zNEVD?oc=5)
+
+2026-12-28 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">血液がん</span>
+
+<span class="news-basis">対応：「血液がん」→ 既存の適応症</span>
+
+出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTFBmQm0ySHlUYTluNVd1OEdrYWxETmd4UDRoMHhRXzhEUTJjWEVGaENLYnFkNVFMWWlwVloxemRSOHBFNGVPN1NtYTVuR3hBYVlWaGRnallpMEtWWTh0NldpZlh0dnB4anRRa1J0WkduTE8zNEVD?oc=5)
+
+---
 
 ### [【闘病】半年以上続いた微熱と倦怠感の正体は『急性リンパ性白血病』…骨髄移植を経た現在(メディカルドック)](https://news.yahoo.co.jp/articles/9b5a523199143d72ec97bdcad16ca05b6217bb8c?source=rss)
 
@@ -513,26 +533,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">対応：「白血病」→ 既存の適応症</span>
 
 出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vN2Z6SFpXTGhOai1IdXlSUHczcFcxRXdISU9lVnVYUGh6ZjZBWDNqUklkdXhHQ1RaQjZqcFo3MXNEakd1OTVJRjRkVEFwLVo3NTZlRW9QVmNQZw?oc=5)
-
----
-
-### [BeOneのオイラーCEO、化学療法不要のマントル細胞リンパ腫レジメンは初の試みと主張、ただしBTK分解薬をBrukinsaの上位に位置づけず - BigGo ファイナンス](https://news.google.com/rss/articles/CBMiWkFVX3lxTE96cXBucV9XOXppMXhvQ1VzTTEyVzN1ZUE1TEItRWZRLWExYjJIT1BoLUR1cTNsNXRabzcwUmJaYmQ3YkJqQkNpcUJpTkxHRGFBQVFsTTJXMnotdw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">リンパ腫</span>
-
-<span class="news-basis">対応：「リンパ腫」→ 既存の適応症</span>
-
-出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMiWkFVX3lxTE96cXBucV9XOXppMXhvQ1VzTTEyVzN1ZUE1TEItRWZRLWExYjJIT1BoLUR1cTNsNXRabzcwUmJaYmQ3YkJqQkNpcUJpTkxHRGFBQVFsTTJXMnotdw?oc=5)
-
----
-
-### [「白血病」闘病中のネイボール、今年２度インフルエンザ罹患し「落ちた免疫力を実感」告白 (2026年12月11日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE43QlphaWJWUk9vX3J2LXRfbnlDekR5cFF4clg5cllzUUpwRG1sbU9YV21YNW5SUWZFSldhREtGdmRQMkF5bWwyVkpPT21hdjhyUmQzeC13Wmg5M1BBdkE?oc=5)
-
-2026-12-11 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE43QlphaWJWUk9vX3J2LXRfbnlDekR5cFF4clg5cllzUUpwRG1sbU9YV21YNW5SUWZFSldhREtGdmRQMkF5bWwyVkpPT21hdjhyUmQzeC13Wmg5M1BBdkE?oc=5)
 
 ---
 

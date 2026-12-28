@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "デキストロメトルファン臭化水素酸塩細粒１０％「ツルハラ」 に関する健康ニュース。予測適応症 5 件。"
 permalink: /news/dextromethorphan/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # デキストロメトルファン臭化水素酸塩細粒１０％「ツルハラ」 関連ニュース
@@ -76,6 +76,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">対応：「風邪」→ 既存の適応症</span>
 
 出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
+
+---
+
+### [【主張】おたふくかぜワクチン 定期接種の円滑開始に万全期せ](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wUjBpUThJWVAzVVlFX2QyTlpDeUhPT3FYei1KakxfMnVUd0xZSGdRUlY5RGc1Y05OZzExVUloN2RXajRteHJfdXB5VXJ4RzcyaFFqeg?oc=5)
+
+2026-12-26 <span class="news-indication-tag">かぜ</span>
+
+<span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
+
+出典: [公明党](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wUjBpUThJWVAzVVlFX2QyTlpDeUhPT3FYei1KakxfMnVUd0xZSGdRUlY5RGc1Y05OZzExVUloN2RXajRteHJfdXB5VXJ4RzcyaFFqeg?oc=5)
 
 ---
 
@@ -526,16 +536,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
 
 出典: [Medical Tribune](https://news.google.com/rss/articles/CBMiekFVX3lxTFBpY241TmpNbEVhMngtWnNOWDluV0thV3o3UWQ0bzRTOXlUOU85WUlwb0ozV0hxZDlGOEwxazVNQjF0ckJvN0tBb29BSGxERFV3U0h3eWZ1ZDJBUUF0RDhmSWI4YWlONEdZcGlMZzZsTTZ6OEZLdVVKd21B?oc=5)
-
----
-
-### [おたふくかぜワクチンなど定期接種化へ 厚労省](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIT1ZDUUZsbWt2VW1CQTE3QUxZZ0ZFelVGcHpYN1JIQjBrUk9xVkdlRlk0by0xeE9LN0tNUzFZZWJPSno3VFlQTWJ4VFhwcFZ2SzNfc2lfQUtlQktTRzVF?oc=5)
-
-2026-12-17 <span class="news-indication-tag">かぜ</span>
-
-<span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
-
-出典: [NHKニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIT1ZDUUZsbWt2VW1CQTE3QUxZZ0ZFelVGcHpYN1JIQjBrUk9xVkdlRlk0by0xeE9LN0tNUzFZZWJPSno3VFlQTWJ4VFhwcFZ2SzNfc2lfQUtlQktTRzVF?oc=5)
 
 ---
 

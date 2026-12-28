@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "認知症 (dementia) に関する健康ニュース。ニュース 50 件、関連医薬品 1 件。"
 permalink: /news/dementia/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # 認知症 (dementia) 関連ニュース
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-27
 
 2026-12-27
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNM0xuVHhFZVNUZGNSLWxfaVRpZU9ZNl9FbnRSZy1zenpCUkpCY1J3WEJUNEZYWFUxclJnQlF5UllMQ2hQZ200ZGJEUy1fNEJKbk1ZUTl2aFE0b3pWRDZuMmJubXhURklwcTZHMmR3ZThrNnRHbER6NElFczlEdHJGRExVRC00UFBT?oc=5)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNM0xuVHhFZVNUZGNSLWxfaVRpZU9ZNl9FbnRSZy1zenpCUkpCY1J3WEJUNEZYWFUxclJnQlF5UllMQ2hQZ200ZGJEUy1fNEJKbk1ZUTl2aFE0b3pWRDZuMmJubXhURklwcTZHMmR3ZThrNnRHbER6NElFczlEdHJGRExVRC00UFBT?oc=5) · [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5RdFhLNUt2ZTlhRUl1LTc4MWlHbGJDUVd4R3FlMkc2Qm9WUUx4UjJXcURYNHFuNTlPOXkzekNJTHJ0VU1MZ0VVMzVyR0x1ZkU3bXI0NThoYk9QRUxRSks1WUVqaHFKTGFlemFNa3hn?oc=5)
 
 ---
 

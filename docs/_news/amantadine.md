@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Amantadine に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/amantadine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Amantadine 関連ニュース
@@ -37,6 +37,26 @@ last_modified_at: 2026-12-26
 </div>
 
 ## 関連ニュース（50 件）
+
+### [インフルエンザ流行、喉の痛みには蜂蜜を｜嗣江建栄](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aN1NqMGtMUzdjVXctenFwbmlPWmJhdm5SQ1Flc0x4WU1UMWg1MEhod2haZnA3Z1hYeURpQ2hTMFNWVndPMGp0ZllLMFlwZTNzVHFqTjdvSnE2azdKMzgxdUtPdFlTLTg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [JIJICO](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aN1NqMGtMUzdjVXctenFwbmlPWmJhdm5SQ1Flc0x4WU1UMWg1MEhod2haZnA3Z1hYeURpQ2hTMFNWVndPMGp0ZllLMFlwZTNzVHFqTjdvSnE2azdKMzgxdUtPdFlTLTg?oc=5)
+
+---
+
+### [集中治療室で帝王切開手術が行われ、インフルエンザA型による重篤な状態の妊婦が救われた。](https://news.google.com/rss/articles/CBMilwFBVV95cUxNWnBnMlRrZjgzd2JxYm9rZ2tGc05uOThHTk0tekhMOUYtV0FtUUxuVlZKamdveTFWV1ZwV3ZuN0N5aExZSlAtR0VuVmZYZGtKUmpnUmkyQmpHVDE5STJrVW1TbXItdVY5NFJSRGpMZXVLYnljU0Z6NjFYY2NIalZoQlVLX0x0UnR1OVliTlVmWDN3MzdWVHN3?oc=5)
+
+2026-12-28 <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNWnBnMlRrZjgzd2JxYm9rZ2tGc05uOThHTk0tekhMOUYtV0FtUUxuVlZKamdveTFWV1ZwV3ZuN0N5aExZSlAtR0VuVmZYZGtKUmpnUmkyQmpHVDE5STJrVW1TbXItdVY5NFJSRGpMZXVLYnljU0Z6NjFYY2NIalZoQlVLX0x0UnR1OVliTlVmWDN3MzdWVHN3?oc=5)
+
+---
 
 ### [【くすり】 重症インフルエンザにタミフルは 「死亡率増加で、99.5％無益！」という衝撃的な研究結果](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1SW9QaUpJV2lmUF9RVkZENkIzUWRYMnl2U3E1UWJfVUp0b1QyTjQyUVU2S3lpQkNaQjBSVXFGUEtkTTFYcGNwVm0wU1JFNkdEZDZJb3NpMEJiYVlJQnFr?oc=5)
 
@@ -515,26 +535,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQbzN6cGdmQVpIaWZ4X1RhQ1dIWHQxM202QW9kT0JsUFM0RDRYS1M5WGZDZ294a2tGRS1aUlhkaWJKSDBLV2wwLVZkZHNGYmhyaEl6NTlrTzc4SEp2MlIxTlQ3cUxjUEVsTTFjZUQzY1k4bkI4Q2RvM1dSN1hJeHJMaWJjY1lJcW9aelFWVUdsN3hhOEVLRlN0NkdLYXE?oc=5)
-
----
-
-### [Mrs. GREEN APPLE、18・19日の長野公演を延期 大森元貴がインフルエンザA型と診断](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tbDVCOTRiQzZrVXctSFZSenY1X1JJZk55bERERlhpXy1KaXJrTTZ3cFo3NmN3M3VHYWcxekhLYlh4djlfNmc4QXh1QlBsY2ZKcHhoRTZOaE1CaWVIR2c?oc=5)
-
-2026-12-13 <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tbDVCOTRiQzZrVXctSFZSenY1X1JJZk55bERERlhpXy1KaXJrTTZ3cFo3NmN3M3VHYWcxekhLYlh4djlfNmc4QXh1QlBsY2ZKcHhoRTZOaE1CaWVIR2c?oc=5)
-
----
-
-### [インフルエンザから早く復活したい。医師の教える「風邪の日に気をつけたい食事と行動」 - Business Insider Japan](https://news.google.com/rss/articles/CBMigwFBVV95cUxORnA3LWJvNXFJQUVrZ2NmQUYzTF9faDRmaFhldEQyc0NCNURCb0pQY3Njcy1KRmxLOEdDMXVDMlNqQWdqcENSQjVyUDBNaDZQNjVxc1pESnAwYkVDeF9zMVVQRV93UjAxbVB2TjRXQXpnbjNUcmF5X05xRDBqbUlEVTQ0RQ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [Business Insider Japan](https://news.google.com/rss/articles/CBMigwFBVV95cUxORnA3LWJvNXFJQUVrZ2NmQUYzTF9faDRmaFhldEQyc0NCNURCb0pQY3Njcy1KRmxLOEdDMXVDMlNqQWdqcENSQjVyUDBNaDZQNjVxc1pESnAwYkVDeF9zMVVQRV93UjAxbVB2TjRXQXpnbjNUcmF5X05xRDBqbUlEVTQ0RQ?oc=5)
 
 ---
 

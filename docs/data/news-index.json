@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-27T22:24:54.261223+00:00",
-  "count": 1616,
+  "generated": "2026-12-28T06:47:40.014384+00:00",
+  "count": 1635,
   "news": [
     {
-      "id": "612818234dc8",
-      "title": "進行した大腸がんで闘病したり、亡くなったりするのを避けるには、毎年の便潜血検査に内視鏡検査…利用できる医療体制はあるのだから",
-      "published": "2026-12-27T20:00:00+00:00",
+      "id": "a20d1f0a0845",
+      "title": "セルトリオン、「トルキシマ」の日本製造販売承認を取得…固形がんを超え血液がんまで製品ラインナップを拡充",
+      "published": "2026-12-28T06:33:31+00:00",
       "sources": [
         {
-          "name": "読売新聞",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12MXI3MkNhMHdMbE94dEV2cUFjZklVdkNEUGFuVnVXT0pOWDZQTmpCSDJ6cFRhaHpRT1dnRURUZmV1NWUzb3dOQTM2MngxVmlwaGw1NmRDaHJEN09oZW95V2FiMXBNN1dtXzFoT0hB?oc=5"
+          "name": "亜州日報",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1yaHEwOGltTS1obmszOGtVSUI4Q0RWOTQ3dTVzaXZqM0M1Tzd4dEpQSGtXMFVHNXN3MlMxbXZyX3ctLWUxVnhxMUxHczN1dFUxU0UwZDh4Zk5WQjRG?oc=5"
         }
       ],
       "keywords": [
@@ -77,16 +77,876 @@
         },
         {
           "type": "indication",
-          "name": "liver sarcoma",
-          "keyword": "肝臓がん",
+          "name": "myeloid leukemia",
+          "keyword": "血液がん",
           "related_drugs": [
             {
-              "slug": "fluorouracil",
-              "name": "Fluorouracil",
-              "url": "/drugs/fluorouracil/"
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3e9922c0be92",
+      "title": "インフルエンザ流行、喉の痛みには蜂蜜を｜嗣江建栄",
+      "published": "2026-12-28T06:33:26+00:00",
+      "sources": [
+        {
+          "name": "JIJICO",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aN1NqMGtMUzdjVXctenFwbmlPWmJhdm5SQ1Flc0x4WU1UMWg1MEhod2haZnA3Z1hYeURpQ2hTMFNWVndPMGp0ZllLMFlwZTNzVHFqTjdvSnE2azdKMzgxdUtPdFlTLTg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "influenza",
+          "keyword": "インフルエンザ",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "f46b4025ba5c",
+      "title": "常陸宮さまがご退院　脳梗塞で12日からご入院　手足の力弱まるもリハビリでご改善(産経新聞)",
+      "published": "2026-12-28T06:30:07+00:00",
+      "sources": [
+        {
+          "name": "Yahoo! Japan Life",
+          "link": "https://news.yahoo.co.jp/articles/583310cac5ad01388ac494998c224cd89879629d?source=rss"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "がん",
+          "related_drugs": [
+            {
+              "slug": "alectinib",
+              "name": "Alectinib",
+              "url": "/drugs/alectinib/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "テグレトール錠１００ｍｇ（選）",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6bc87f8ae423",
+      "title": "「血糖値」だけ見ていませんか？ 糖尿病の人が『高血圧』を放置すると高まる合併症のリスクを医師が解説",
+      "published": "2026-12-28T06:02:34+00:00",
+      "sources": [
+        {
+          "name": "メディカルドック",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xWGQxYTRleXFvZ0NIbFZxMW9mYnlHaWFJRU9NVWRhVElybFN4TWZIVFcyZjZMRm93TldDMk1BbHVodVZ2ZldOTFRaeWhoeHNXWkE1bjVFRjZ0OGpv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "高血圧",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "糖尿病",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "0d8ee85a7dfb",
+      "title": "2026年に国内で承認・適応追加・申請されたがんの薬まとめ",
+      "published": "2026-12-28T04:11:46+00:00",
+      "sources": [
+        {
+          "name": "がん情報サイト「オンコロ」",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBZNEJNVEhwdVdFbXdheGtNaTNpa1NYLTMtM2lxMDBscW5seXpXM1ozcnJVcEl6MEo2eWx6OGJxUjZjZkM5NUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "がん",
+          "related_drugs": [
+            {
+              "slug": "alectinib",
+              "name": "Alectinib",
+              "url": "/drugs/alectinib/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "テグレトール錠１００ｍｇ（選）",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bb64f06accea",
+      "title": "2月の日曜日の乳がん検診 予約開始",
+      "published": "2026-12-28T04:02:02+00:00",
+      "sources": [
+        {
+          "name": "TMGあさか医療センター",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IRDd4M2J1UXVQUl9WRkJKOVVDZTRGYVlFRWdLUEIyNVJXdUxBOG16aklMZXdoVTh5Z2N2RHc4blZ6X3hudWtpemJaTWtlTTVHdGgzWEdrQV9LdGhMUHNJWXJudDBGZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "乳がん",
+          "related_drugs": [
+            {
+              "slug": "sorafenib",
+              "name": "Sorafenib",
+              "url": "/drugs/sorafenib/"
+            },
+            {
+              "slug": "topotecan",
+              "name": "Topotecan",
+              "url": "/drugs/topotecan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3342db7a42da",
+      "title": "韓国で乳がん急増、女性のがん罹患率増加（朝鮮日報日本語版）",
+      "published": "2026-12-28T02:13:00+00:00",
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XRjBadk1ZS2JYT3ZHSmZDN09RMXlRRVp4bzQ0Ui12T05uM3ZUY1NUY181MFl5TUJyVHd0MWFUZWhqa0I3eUR0Sm9wSU9ud3dfRER5SVVXMWhxVXJlQnVtNnhMWXN0UjI2NW5kOExUdlgyU2tUV25WVDhzc0pweHM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "がん",
+          "related_drugs": [
+            {
+              "slug": "alectinib",
+              "name": "Alectinib",
+              "url": "/drugs/alectinib/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "テグレトール錠１００ｍｇ（選）",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
             }
           ]
         },
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "乳がん",
+          "related_drugs": [
+            {
+              "slug": "sorafenib",
+              "name": "Sorafenib",
+              "url": "/drugs/sorafenib/"
+            },
+            {
+              "slug": "topotecan",
+              "name": "Topotecan",
+              "url": "/drugs/topotecan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8c75e335a81c",
+      "title": "集中治療室で帝王切開手術が行われ、インフルエンザA型による重篤な状態の妊婦が救われた。",
+      "published": "2026-12-28T02:12:35+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWnBnMlRrZjgzd2JxYm9rZ2tGc05uOThHTk0tekhMOUYtV0FtUUxuVlZKamdveTFWV1ZwV3ZuN0N5aExZSlAtR0VuVmZYZGtKUmpnUmkyQmpHVDE5STJrVW1TbXItdVY5NFJSRGpMZXVLYnljU0Z6NjFYY2NIalZoQlVLX0x0UnR1OVliTlVmWDN3MzdWVHN3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "influenza",
+          "keyword": "インフルエンザ",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "448c1f4f07cc",
+      "title": "急性ウイルス性鼻副鼻腔炎の治療市場―2026年～2034年の世界市場規模、シェア、動向および成長に関するレポート",
+      "published": "2026-12-28T02:05:00+00:00",
+      "sources": [
+        {
+          "name": "アットプレス",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3LWxEbkdBTEFSWXQyR2paekwyLXFCMFU3LTFudFpqNDA5YWVpSXhiVG1pSkozT0N1WVBMUmhuaEFiRVZwQmdUaUlfRXVZalE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sinusitis",
+          "keyword": "副鼻腔炎",
+          "related_drugs": [
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1e728756532e",
+      "title": "【闘病】1カ月続いた胃痛と5kgの体重減少…『膵臓がん』ステージ3、手術3年後に再発(メディカルドック)",
+      "published": "2026-12-28T02:00:37+00:00",
+      "sources": [
+        {
+          "name": "Yahoo! Japan Science",
+          "link": "https://news.yahoo.co.jp/articles/dee817d77cf92fd7311183e5d09aa7fc3842eea3?source=rss"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "がん",
+          "related_drugs": [
+            {
+              "slug": "alectinib",
+              "name": "Alectinib",
+              "url": "/drugs/alectinib/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "テグレトール錠１００ｍｇ（選）",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ad8cfc31631f",
+      "title": "ワクチン普及の一方で増えるマラリア 予防と治療はなぜ届かないのか",
+      "published": "2026-12-28T01:43:34+00:00",
+      "sources": [
+        {
+          "name": "www.razonysaber.com",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOFIxYXdDa0haZ05FV1JmbWdmMmVxVElHSFBzRUZUSm5TcTVuYXN0cU80NWpZVFM1M09paTN1RFNuckFDdjdrYnRvMFBVU1NvS2hOMU5Ic3NTczFPa3NRcHdTMDNSU1BlS29TV1B6alIzcTNWSkwxdEszZWN6SUlyaEYya1NTRU92bWpV?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "マラリア",
+          "related_drugs": [
+            {
+              "slug": "nadifloxacin",
+              "name": "Nadifloxacin",
+              "url": "/drugs/nadifloxacin/"
+            },
+            {
+              "slug": "ozenoxacin",
+              "name": "Ozenoxacin",
+              "url": "/drugs/ozenoxacin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f8c38a91dba1",
+      "title": "「広島県呉市で、乳房を圧迫しないMRI乳がん検診がスタート」",
+      "published": "2026-12-28T01:23:08+00:00",
+      "sources": [
+        {
+          "name": "山陽新聞",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tSmt4NENNcmFlS3dvT05hZzh2cWxRTlZQd3BXTzdZY0U0ZXNBZEJOMk0yX2Ftc0NLdkNHa2VteVNQNzh6UmNfVHIxd3FfaDh2SzUyN0lZajRMS0RlQ1k2ZHVlYmZiYkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "乳がん",
+          "related_drugs": [
+            {
+              "slug": "sorafenib",
+              "name": "Sorafenib",
+              "url": "/drugs/sorafenib/"
+            },
+            {
+              "slug": "topotecan",
+              "name": "Topotecan",
+              "url": "/drugs/topotecan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f315ddb592be",
+      "title": "Lunit、エジプトの国家乳がん検診にAI供給",
+      "published": "2026-12-28T01:07:00+00:00",
+      "sources": [
+        {
+          "name": "Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRXAwUThYdTBoamdYcVB3MTlHT0ViQXo0R1hWd1F0b2pGZEJ4S1pWQXFlUG9rZlN0bXdnM29sSGJZb3c0bFU5Zk9EZFZfdXJDSG4yMDVjZU54azFBZ0Zxc3BnS3dDSzI1aFdBZGNpVjhJRG02TXlZNlRIQVdTQlh5a9IBlAFBVV95cUxNUkNhcTFPQUVjVE50NGExS29jVl93emtycFdPbHJnaktMMDh6RnFVd29VbTF1MGZsMzJub0VwTFBTR0dwaEo1NDBxTWU0Y3hWME5QbHdhN1JWcDJfZTBMVGVpNmticzY3WG5SbmV4SWhwcTZ6bG1OQ0ZjLWVVdVBGal9iNnhHUG1Ud3Y0U1Y1dGtOQ2pu?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "乳がん",
+          "related_drugs": [
+            {
+              "slug": "sorafenib",
+              "name": "Sorafenib",
+              "url": "/drugs/sorafenib/"
+            },
+            {
+              "slug": "topotecan",
+              "name": "Topotecan",
+              "url": "/drugs/topotecan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9d439fbe96fa",
+      "title": "Celltrion、日本の血液がん抗がん剤「Truxima」承認…固形がんに続きポートフォリオ完成 - BigGo ファイナンス",
+      "published": "2026-12-28T00:55:00+00:00",
+      "sources": [
+        {
+          "name": "BigGo ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBmQm0ySHlUYTluNVd1OEdrYWxETmd4UDRoMHhRXzhEUTJjWEVGaENLYnFkNVFMWWlwVloxemRSOHBFNGVPN1NtYTVuR3hBYVlWaGRnallpMEtWWTh0NldpZlh0dnB4anRRa1J0WkduTE8zNEVD?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "がん",
+          "related_drugs": [
+            {
+              "slug": "alectinib",
+              "name": "Alectinib",
+              "url": "/drugs/alectinib/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "テグレトール錠１００ｍｇ（選）",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "血液がん",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dc7f1a911efe",
+      "title": "ルニット、エジプトの乳がん検診AI供給企業に選定",
+      "published": "2026-12-28T00:10:41+00:00",
+      "sources": [
+        {
+          "name": "더파마뉴스",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FNUxTV3ozemFOaU00NXd2U1hQWUZlMFRuUDh4MTFRTjd6Q29IWGFpR1lKV1RsS1EyNzlLQ2lLM0ZoSTNjeDRRQjRxOTlDTXFiMTlWeXhsVzNPN1lEUWNkbFl0cGExQjVvOUQ0NW5aSEU2WlhjWHVXSlMwSzhBZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "乳がん",
+          "related_drugs": [
+            {
+              "slug": "sorafenib",
+              "name": "Sorafenib",
+              "url": "/drugs/sorafenib/"
+            },
+            {
+              "slug": "topotecan",
+              "name": "Topotecan",
+              "url": "/drugs/topotecan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ed475fed8125",
+      "title": "異常な症状が3ヶ月間続き、その結果、男性は癌であることが判明した。",
+      "published": "2026-12-28T00:09:39+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeFlVLWNnTnVmLTEyc3ZJdENaYTV1bHd1a3NKdThHcG82Uks1eGNHTmhVTnozOFR5NXV3TlhOVDdPU0d1bHBhN1MzdDhVRGh6MTM3V0l6UjVrakhyak8yc2JzM3pfZFFLT3NWODNyNGhQSEJpN1NIb2lnMWltTTZHcTl0TWJLWWJpOWFIcFBQMG1IMF83dHRvclFn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "癌",
+          "related_drugs": [
+            {
+              "slug": "alectinib",
+              "name": "Alectinib",
+              "url": "/drugs/alectinib/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "テグレトール錠１００ｍｇ（選）",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "66d7b6853d59",
+      "title": "小細胞がん615例の遺伝子異常を解析、12.2％に治療標的候補を確認－京都府立医大",
+      "published": "2026-12-28T00:00:00+00:00",
+      "sources": [
+        {
+          "name": "QLifePro",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zWk5HZzRoVjBHOHVLVzNwaTdvcTZMbDVHUVdvcWdlZ0JxX3dYRV93VmlaWnhsWGoyQklPd3lnV1FIUERFMkxoUjN5YmRRMWJ1a3h1RThNekdPSDlnU0JSLVNJQ3Y5dUlNN2dmMDNn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "がん",
+          "related_drugs": [
+            {
+              "slug": "alectinib",
+              "name": "Alectinib",
+              "url": "/drugs/alectinib/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "テグレトール錠１００ｍｇ（選）",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "53cc196102e6",
+      "title": "冬こそ注意、脳卒中の予防（1） - 寄り添う看護の現場【奈良県総合リハビリテーションセンター】",
+      "published": "2026-12-27T21:00:00+00:00",
+      "sources": [
+        {
+          "name": "奈良新聞",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RMEN4cmlLUHR1TFFyY2hXcHdRUEd1TC1rWThYem1WdGNoeDNFV08xcUN5d1NyYlBOaUZBX0Zla1NvLWp3V3VBSUpXTE1TNkR4NV9DdG9lbFBndERkQ3d3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "高血圧",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "myocardial infarction",
+          "keyword": "心筋梗塞",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "612818234dc8",
+      "title": "進行した大腸がんで闘病したり、亡くなったりするのを避けるには、毎年の便潜血検査に内視鏡検査…利用できる医療体制はあるのだから",
+      "published": "2026-12-27T20:00:00+00:00",
+      "sources": [
+        {
+          "name": "読売新聞",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12MXI3MkNhMHdMbE94dEV2cUFjZklVdkNEUGFuVnVXT0pOWDZQTmpCSDJ6cFRhaHpRT1dnRURUZmV1NWUzb3dOQTM2MngxVmlwaGw1NmRDaHJEN09oZW95V2FiMXBNN1dtXzFoT0hB?oc=5"
+        }
+      ],
+      "keywords": [
         {
           "type": "indication",
           "name": "colonic neoplasm",
@@ -101,6 +961,78 @@
               "slug": "gemcitabine",
               "name": "Gemcitabine",
               "url": "/drugs/gemcitabine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "liver sarcoma",
+          "keyword": "肝臓がん",
+          "related_drugs": [
+            {
+              "slug": "fluorouracil",
+              "name": "Fluorouracil",
+              "url": "/drugs/fluorouracil/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "24d6bd62d36a",
+      "title": "上島竜兵さんを失った直後に乳がんに 妻・広川ひかるの日々に迫る",
+      "published": "2026-12-27T17:39:18+00:00",
+      "sources": [
+        {
+          "name": "山陽新聞",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzME1xNlZLbmxTblhzTGVWM0s4VzdwaWt5clFhX1gybU16dUtuU0dvbEhKc0JWc2lvMEw2R3FNdGRjaEc1ak44WS1PMUF3MzRNdzJjQ2xHclAxUHpWYkVybmJlQnEtM3l1TnRxOUxyVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "乳がん",
+          "related_drugs": [
+            {
+              "slug": "sorafenib",
+              "name": "Sorafenib",
+              "url": "/drugs/sorafenib/"
+            },
+            {
+              "slug": "topotecan",
+              "name": "Topotecan",
+              "url": "/drugs/topotecan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f5c272c8d7e9",
+      "title": "だいたひかる、長男の七五三ショット公開「袴姿かっこいい」「大きくなりましたねー!!」 乳がん闘病、不妊治療経て2022年に第1子を出産",
+      "published": "2026-12-27T15:31:44+00:00",
+      "sources": [
+        {
+          "name": "山陽新聞",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvZzFiN3B2eUt1akRmaHZieFI1TGRMN3pNMTRFaUhkZFRrdy1jRDRWRHJOdEFsQW9LWm84ZHhHeFF1aTA1VUxYV2gwQ19wRm15XzZHNzBnN1o3NWd4V21VYjNMTUJ0VGhRV2o0bEd1ZC1iSllm?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "乳がん",
+          "related_drugs": [
+            {
+              "slug": "sorafenib",
+              "name": "Sorafenib",
+              "url": "/drugs/sorafenib/"
+            },
+            {
+              "slug": "topotecan",
+              "name": "Topotecan",
+              "url": "/drugs/topotecan/"
             }
           ]
         }
@@ -316,6 +1248,31 @@
       ]
     },
     {
+      "id": "292c107f8121",
+      "title": "「帯状疱疹ワクチン」で心臓病を予防できるのか…不活化ワクチンの心血管疾患予防効果を検証",
+      "published": "2026-12-27T09:05:00+00:00",
+      "sources": [
+        {
+          "name": "ｄメニューニュース",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTFNNbjdPeHhOMHJfajY3WkktdzdDWVlpZkZheFgyeVZ0M3NkeEF1eDVBZGprTktSdnM5WW8wUV9KM2drdVhpOVdMWmpiZXlkcVRFQmptdTV4TjFDSU1ERHVLNFM4aVZSTHFzZ1RDdkNJX2ZtMWlZaFkwSGozdUotNl8xQ0NZSU8yaktFMGNRYnJhR1NadjlF0gGKAUFVX3lxTE51UDJRRHI2WHBESzFlaXpJcEowcW9ZNEY1LVYtdTdyUHl1NkhWd0E4TlVqRDJfRzIwRVNvdVNqNUFfdGM5QVp2bXo3dmRDNFlKbnJXZVZKV044MGhISHFWNU1GUHF3ampPTVNTa1pGY0VZXzFWSFFhVko2MUJDU0ZLd01ZaERhVTl0QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "vascular disease",
+          "keyword": "血管疾患",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "5f6cbcea084c",
       "title": "画像3 / 8＞不眠症の人が「コールドスリープ」に挑戦…!!眠れない＆設定温度も間違えられ「ただの寒い空間」という悲劇【作者に訊く】",
       "published": "2026-12-27T08:40:14+00:00",
@@ -368,15 +1325,11 @@
     {
       "id": "5d533179fa08",
       "title": "画像・写真 乳がんは\"標準治療\"で進めたい作者…“強すぎる母”を説得する様子に「うちの母もこれ」と共感の声多数(29/32)",
-      "published": "2026-12-26T19:17:31+00:00",
+      "published": "2026-12-27T05:32:36+00:00",
       "sources": [
         {
           "name": "WEBザテレビジョン",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PSm1KU1pGVkptZmhtbENSb1J4Q2s5YzBWU24zaDRIN3FncFZQbThkbXA5MnZXNktEci1KcElYdDVWV0ZWV0NWN19Tc3c1YkhPM3hQZVlJZVVJdw?oc=5"
-        },
-        {
-          "name": "WEBザテレビジョン",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NNm1hOS1LaFRZanhZaVEycVZRS1BJdWNLeUthdzFHVENzYV9rUWtNTG1UWUhjM1EydnQyeVFyaTF3cmNiS2FzSW1hSERXcklRaFZ0UE1jY2l0QQ?oc=5"
         }
       ],
       "keywords": [
@@ -400,25 +1353,29 @@
       ]
     },
     {
-      "id": "0b8a51e11476",
-      "title": "肺がんは、心臓を圧迫する危険な合併症を静かに引き起こすことがある。",
-      "published": "2026-12-27T04:24:23+00:00",
+      "id": "c418ca80fb86",
+      "title": "「殺してやろうか」から互いに「笑顔」へ─ 認知症ケアを変える魔法の技法「ユマニチュード」がもたらした“驚きの変化”",
+      "published": "2026-12-27T04:00:00+00:00",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTUszY0ZKNVM5MFc0ZlZRSnFHZkJCYkNxOGtIdUVNZEN1Y2V4V3BmSjVjdUd5ZUtNM1c5MUZvcHZSS1RQSHpIMGl6T1ZEaUN1R0JHT2lyOExpTGZSS1FuTElZTGM3UC00VzFFS0FndENVMERMN0c1NTdXV093VTVIU2tvcjRiVGJXbWRn?oc=5"
+          "name": "Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNM0xuVHhFZVNUZGNSLWxfaVRpZU9ZNl9FbnRSZy1zenpCUkpCY1J3WEJUNEZYWFUxclJnQlF5UllMQ2hQZ200ZGJEUy1fNEJKbk1ZUTl2aFE0b3pWRDZuMmJubXhURklwcTZHMmR3ZThrNnRHbER6NElFczlEdHJGRExVRC00UFBT?oc=5"
+        },
+        {
+          "name": "au Webポータル",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RdFhLNUt2ZTlhRUl1LTc4MWlHbGJDUVd4R3FlMkc2Qm9WUUx4UjJXcURYNHFuNTlPOXkzekNJTHJ0VU1MZ0VVMzVyR0x1ZkU3bXI0NThoYk9QRUxRSks1WUVqaHFKTGFlemFNa3hn?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "small cell lung carcinoma",
-          "keyword": "肺がん",
+          "name": "dementia",
+          "keyword": "認知症",
           "related_drugs": [
             {
-              "slug": "epirubicin",
-              "name": "Epirubicin",
-              "url": "/drugs/epirubicin/"
+              "slug": "alectinib",
+              "name": "Alectinib",
+              "url": "/drugs/alectinib/"
             }
           ]
         }
@@ -581,36 +1538,6 @@
       ]
     },
     {
-      "id": "e473df15e8a2",
-      "title": "上島竜兵さん妻・広川ひかる、乳がん手術から4年…定期健診の結果を報告「昨日は、乳腺外来へ行って来ました」",
-      "published": "2026-12-26T21:55:25+00:00",
-      "sources": [
-        {
-          "name": "山陽新聞",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Uc0VxYnlqejllTGtKRTZEb3gtcWxqUFFpeTQwZzdfSGd5WmlhV3UyNGc1aWJwcTdJOGNvRFIxRG13Q2tTMVVBLTFBRmlSZ2V5MjRfZ0tFNUZkOWFVZHpZT1QteG96RjI4OWRkTlVfYw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "female breast carcinoma",
-          "keyword": "乳がん",
-          "related_drugs": [
-            {
-              "slug": "sorafenib",
-              "name": "Sorafenib",
-              "url": "/drugs/sorafenib/"
-            },
-            {
-              "slug": "topotecan",
-              "name": "Topotecan",
-              "url": "/drugs/topotecan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "367f407f6d25",
       "title": "画像47 / 55＞帰宅すると壁から女子大生が…!!不眠症のサラリーマンと空腹女が足りないものを補いあう奇妙でやさしい物語【作者に聞いた】",
       "published": "2026-12-26T21:30:50+00:00",
@@ -661,102 +1588,13 @@
       ]
     },
     {
-      "id": "0a5ac2eedbe4",
-      "title": "不妊治療で乳がんになりやすい？閉経が早まる？医師が疑問に回答 (Hanasone)",
+      "id": "23527c3a45b6",
+      "title": "不妊治療で乳がんになりやすい？閉経が早まる？医師が疑問に回答（Hanasone）",
       "published": "2026-12-26T21:00:41+00:00",
       "sources": [
         {
           "name": "Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONFpsZm0wYk0xZjJhWlBPRmVKcXYweVNtbFY2dnc5WU9lWl84aEhmeGRsa2hYUVVFOVBITldRWENkUkFXMS1FUDlMSUFwUTNkV2lHaVJpcmI2SkVWQmYxV2N3dExzaVQ2ajJ3T0JmLVRmVjZFYnFSWG82N3NwWFVhU2JMWFBzY0dpaWpJbWln?oc=5"
-        },
-        {
-          "name": "Yahoo!ニュース",
           "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MZzY0M2VlSjFCbm9SMjZtc2R2MnhNbnJ1ZnlXdE5mM2RsMXBBNWZIQjZ0OG51ZlJSajMwQlpGVFlxNDN2QzFocm1qejVuOFljMWtmTVdsMWRrdnVFbXZpZjJKemhqTFFCZTV6bFVIQkF4T21Cd1FyeTlRNU56UHM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "female breast carcinoma",
-          "keyword": "乳がん",
-          "related_drugs": [
-            {
-              "slug": "sorafenib",
-              "name": "Sorafenib",
-              "url": "/drugs/sorafenib/"
-            },
-            {
-              "slug": "topotecan",
-              "name": "Topotecan",
-              "url": "/drugs/topotecan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e30f79962bd3",
-      "title": "「帯状疱疹ワクチン」で心臓病を予防できるのか…不活化ワクチンの心血管疾患予防効果を検証｜医者も知らない医学の新常識",
-      "published": "2026-12-26T21:00:00+00:00",
-      "sources": [
-        {
-          "name": "日刊ゲンダイDIGITAL",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RanNmRnZWNHUzVXpRWkRVUlNJWHdUclMyVzRtaUliekl6NnJwdERtQlh5ZC1nQ0JzUU9FTU14RVVpUEkzdlk0NGZNSDRWMWQtR3pjSG1kSU5aeGdSbTdmTkhxMjFYelUz?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "vascular disease",
-          "keyword": "血管疾患",
-          "related_drugs": [
-            {
-              "slug": "travoprost",
-              "name": "Travoprost",
-              "url": "/drugs/travoprost/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b0d4e9860ceb",
-      "title": "吉本新喜劇・浅香あき恵、乳がん公表 6年前に発覚も「墓場まで持っていこうって」…告白決断の理由を説明",
-      "published": "2026-12-26T20:30:58+00:00",
-      "sources": [
-        {
-          "name": "山陽新聞",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5md0JHN3hpSFFLenl2d0l4M2QtdnE2TjFocmxEOHlXX3RhelNUc0duVURHZ0tHc3BNVWxqa1NOYkRKcjNXTU9VMURMRWZYTFZjSXFwQno4NE1xM2dBaTI5Qmd1dW4tQ1k?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "female breast carcinoma",
-          "keyword": "乳がん",
-          "related_drugs": [
-            {
-              "slug": "sorafenib",
-              "name": "Sorafenib",
-              "url": "/drugs/sorafenib/"
-            },
-            {
-              "slug": "topotecan",
-              "name": "Topotecan",
-              "url": "/drugs/topotecan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "45282dc26098",
-      "title": "画像 | 30代乳がん女性が母に言えなかった本音とは…《調査で判明》患者と家族\"最期の希望\"が3分の1で食い違い【医師に取材】",
-      "published": "2026-12-26T20:15:00+00:00",
-      "sources": [
-        {
-          "name": "東洋経済オンライン",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WMDFvWnVkVlI3MGQ2MWtHNEJ4NnRsdktqLTdZUWZNX2NSYkplbkdUSnhzQVNIc0ViQTdsTC1GdDlsWkQzODlWdnBvTGZ2NUJEc2M2V2Izbw?oc=5"
         }
       ],
       "keywords": [
@@ -846,115 +1684,6 @@
               "slug": "warfarin",
               "name": "ワルファリンＫ細粒０．２％「ＮＳ」",
               "url": "/drugs/warfarin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ad1b7b680ffd",
-      "title": "がんによくある誤解と迷信：インフォデミック／上 重要情報、得にくく＝勝俣範之",
-      "published": "2026-12-26T17:01:35+00:00",
-      "sources": [
-        {
-          "name": "毎日新聞",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSSFBjOGZJd3ZkR1FYenRaekp4RFZWcXYwWGNxTEJwX1RSQ1pCSTdfS0tNeE5LVzRYcXpZdkJqVGx1OUFsRXFidXlQc1JlT1BsM29vdmp5RTVnZjZGNjVReXh6WkM2MXow?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "がん",
-          "related_drugs": [
-            {
-              "slug": "alectinib",
-              "name": "Alectinib",
-              "url": "/drugs/alectinib/"
-            },
-            {
-              "slug": "carbamazepine",
-              "name": "テグレトール錠１００ｍｇ（選）",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "carfilzomib",
-              "name": "Carfilzomib",
-              "url": "/drugs/carfilzomib/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4d53e62bc562",
-      "title": "太田裕美さん死去、同い年で同じ乳がん経験者のアグネス・チャンが追悼 生前のやり取り明かす「『頑張ろうね！』と話し合って…」",
-      "published": "2026-12-26T15:14:58+00:00",
-      "sources": [
-        {
-          "name": "山陽新聞",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FOTFER1NYSWJPVnM5VW43MW5LLUJ0cV9IbTJ0Y2YtWVVfS01DVzNNcXFpS1E0VnJrRHhpM1BtWXZWWUpLcW8yWXJ4bjVXM1NPYlhtbXpHYWtjS0NaTVhMeVEzVWsxYUE?oc=5"
-        },
-        {
-          "name": "山陽新聞",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OQjVVVTZmeE41RHJqc0NrM3RZVGZwVUdKZVp2dUVMSTB1N3lCWjNiT2xuVXd5U2tzZWR0UXJTYm10MU9KZXN5b3NfaDBwUXNJb1ZaenNfZkhLeFRKZDJsWmxGUlptY3FnemZEN05HVVZQWEhE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "female breast carcinoma",
-          "keyword": "乳がん",
-          "related_drugs": [
-            {
-              "slug": "sorafenib",
-              "name": "Sorafenib",
-              "url": "/drugs/sorafenib/"
-            },
-            {
-              "slug": "topotecan",
-              "name": "Topotecan",
-              "url": "/drugs/topotecan/"
             }
           ]
         }
@@ -1080,6 +1809,62 @@
       ]
     },
     {
+      "id": "c2ce97db62e6",
+      "title": "【主張】おたふくかぜワクチン 定期接種の円滑開始に万全期せ",
+      "published": "2026-12-26T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "公明党",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wUjBpUThJWVAzVVlFX2QyTlpDeUhPT3FYei1KakxfMnVUd0xZSGdRUlY5RGc1Y05OZzExVUloN2RXajRteHJfdXB5VXJ4RzcyaFFqeg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "かぜ",
+          "related_drugs": [
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f179cf2cf063",
+      "title": "特定の疾患群は、厳しい寒さの時期にリスクが高まることに注意してください。",
+      "published": "2026-12-26T06:53:21+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNd3Fta3ppaEdfQkMzdWt1MUlMSHdXQnNjZi1MaWJpcUktc3VrWmpVZHgtVDljM3JjaHVMdG5qNXdaRGlfb1hsbmdEazBuamJ6dTNmMW5TYmpOMGk1bkREMzU1cVNCY0dQNjVuSW1WWml1dWh3ZENxTmFkS1VqRl9SZG9leDEtZUpkUzlDSm00SUFwemZ5SUoxWm1KTTNNazlER21zQ0xB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myocardial infarction",
+          "keyword": "心臓発作",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "呼吸不全",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "61aae737791e",
       "title": "名古屋大学、がんワクチン用ｍRNAで新技術(ニュースイッチ)",
       "published": "2026-12-26T06:19:00+00:00",
@@ -1149,31 +1934,6 @@
               "slug": "sunitinib",
               "name": "Sunitinib",
               "url": "/drugs/sunitinib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "fd46d04ced7d",
-      "title": "【おたふくかぜワクチン 来年4月から定期接種へ】 : ブログ : 一宮市議会議員 河村弘保（かわむら弘保）",
-      "published": "2026-12-26T06:11:27+00:00",
-      "sources": [
-        {
-          "name": "公明党",
-          "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPenFyRVpDZWM1UnRUNFc4dkpid3dhdHVxX25fMm1VbE54anNXNGpwOTNNSzdUM0duSXFJakFzM0pubUVIWjd0b2hOc0ZlSHMtaDFrajd2TnhLbmJRT0NzWHBqSnYyZ2pVZDRYV1FnVmpjSUZMLUhVOHRrSGFqUlVObzYzRnhJNmNtQUg2TGNjVk55dWxlbC1TT3c5RVhOYmpLYWtnOURHUldSMV9Hbkk1M0Q5NTBvcXctbXBIUHZqSVJvRmJ5YjdFVlZEaVhNWFd5U0VBeHFwbC1ISXB6S21fbmszeUpFNEpiOUpzNWdIWDV3U2plQU9aSDJXb0FPclFqRnJaaEZlUXB5Rkw2SnctR2NSTVBzM1p4eVJMMXZITlh0ejhwM2d0aTRyYjFyRGlFVS03TnNaNFlkZF9pb2IwNGdCWDdwaXNPWVRFenYtSml2ZXZrWU9tN0tfWE5sR09idk5wNTVoUEZxZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "かぜ",
-          "related_drugs": [
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
             }
           ]
         }
@@ -1256,25 +2016,6 @@
               "url": "/drugs/tamsulosin/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "3eb1ff9d332d",
-      "title": "寒さは、緊急治療を必要とする5つの危険な神経疾患を引き起こします。",
-      "published": "2026-12-26T03:36:11+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaDY1S1RWbWNPMEU0cnBoN1laS1dVMmZuWDh3alpaZFdpekVGZ1cwX1pFUlpGMXBTRkkxamFFTGtpSlp3TDJWQjNCc2VJQWdBaWdBOWdwTUJja2VDRFNnT3lUVVRTX2tQT3drVFlaMHdYSzJrWFVrRzdkX2JPcUlNN0FEYw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "高血圧",
-          "related_drugs": []
         }
       ]
     },
@@ -1505,67 +2246,32 @@
       ]
     },
     {
-      "id": "423bef41f7a6",
-      "title": "不妊の原因の一つ「PCOS」が「PMOS」に名称変更、なぜ？　当てはまる基準は？(ナショナル ジオグラフィック日本版)",
-      "published": "2026-12-25T02:01:33+00:00",
+      "id": "5d9918ad1ef7",
+      "title": "B細胞リンパ腫市場―2026年～2034年の世界市場規模、シェア、動向および成長に関するレポート",
+      "published": "2026-12-25T04:25:00+00:00",
       "sources": [
         {
-          "name": "Yahoo! Japan Science",
-          "link": "https://news.yahoo.co.jp/articles/be959f1935505459f0cefda67be58b6a16fc86ed?source=rss"
+          "name": "Newscast.jp",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5sSFQ4MVJYRGMzeV90a2dNY0s5OFpxZkRLZ2NhYlpSMkhYRkRaWEE4SWtybTRYbzBsLWRwSHZLVFRNUGNja1NSaFRrWEVUNHM?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "acne",
-          "keyword": "ニキビ",
-          "related_drugs": [
-            {
-              "slug": "clotrimazole",
-              "name": "エンペシドクリーム１％（選）",
-              "url": "/drugs/clotrimazole/"
-            },
-            {
-              "slug": "famotidine",
-              "name": "ガスター錠１０ｍｇ（選）",
-              "url": "/drugs/famotidine/"
-            },
-            {
-              "slug": "ketoconazole",
-              "name": "Ketoconazole",
-              "url": "/drugs/ketoconazole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d729f2fe072e",
-      "title": "「強化版」地中海食に運動とサポートを足すと糖尿病リスクが31%も減る",
-      "published": "2026-12-24T22:00:24+00:00",
-      "sources": [
-        {
-          "name": "ニコニコニュース",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE82aXhJUEF4b3plTHMzSTlZNkhoc1A0N0xPdjlPN0lFakRablFsTVAzNERZVVIzVUFVXzB4eFZ6OU1La0dSQ3BvR2dySGZDWnFfRk5IdGhCZThGNXZ6WVNHMW5YYU9mc01PMHFWa0cyaE9FR1k?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "糖尿病",
+          "name": "primary cutaneous B-cell lymphoma",
+          "keyword": "B細胞リンパ腫",
           "related_drugs": []
         }
       ]
     },
     {
-      "id": "69afd87eb80f",
-      "title": "がん、脳梗塞…山ほど病気をした93歳僧侶が語る「得たもの」",
-      "published": "2026-12-24T15:00:00+00:00",
+      "id": "4a56b9b9c67b",
+      "title": "小児がんと闘うスノーボーダーが【高さ3m】の壁に挑む！ASD、HSC、SMA、戦火からの避難―夢を追う“5人のキッズ”が起こした奇跡",
+      "published": "2026-12-25T02:58:00+00:00",
       "sources": [
         {
-          "name": "日経Gooday",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4SDVjbXhsa215YW85RF91QjFLd2k5ZUdJSFVnT2lmOE41VGhNWkphQVRSZzNVNVBHNzJTVUtXazVCeFh4bllsTDBSTnBaeUxiMUpxUDVUYUl3M1R5Y05SUjVsRHRMa1hlelBqS2V5V0djcDk2dXc?oc=5"
+          "name": "ｄメニューニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56T1RkRzU3Tjdpd0MwcHJVaVlOeFZHcl9sbUFlSEJpejdMMHZkSFlRVGZYUHdoY3ZEcE5vNWJoZExGY2VTcnNXTVI3S1ZPaVpEWWd1ZkhrNVpxRVkxMmZmS2xXV2Roa0Uxa3o4Q3F2QzQ5Q0dVRlJuTmZvMWIxRzTSAX9BVV95cUxOek9UZEc1N043aXdDMHByVWlZTnhWR3JfbG1BZUhCaXo3TDB2ZEhZUVRmWFB3aGN2RHBObzViaGRMRmNlU3JzV01SN0tWT2laRFlndWZIazVacUVZMTJmZktsV1dkaGtFMWt6OENxdkM0OUNHVUZSbk5mbzFiMUc0?oc=5"
         }
       ],
       "keywords": [
@@ -1630,6 +2336,135 @@
               "url": "/drugs/sunitinib/"
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "423bef41f7a6",
+      "title": "不妊の原因の一つ「PCOS」が「PMOS」に名称変更、なぜ？　当てはまる基準は？(ナショナル ジオグラフィック日本版)",
+      "published": "2026-12-25T02:01:33+00:00",
+      "sources": [
+        {
+          "name": "Yahoo! Japan Science",
+          "link": "https://news.yahoo.co.jp/articles/be959f1935505459f0cefda67be58b6a16fc86ed?source=rss"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acne",
+          "keyword": "ニキビ",
+          "related_drugs": [
+            {
+              "slug": "clotrimazole",
+              "name": "エンペシドクリーム１％（選）",
+              "url": "/drugs/clotrimazole/"
+            },
+            {
+              "slug": "famotidine",
+              "name": "ガスター錠１０ｍｇ（選）",
+              "url": "/drugs/famotidine/"
+            },
+            {
+              "slug": "ketoconazole",
+              "name": "Ketoconazole",
+              "url": "/drugs/ketoconazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bee93161b19e",
+      "title": "がん、脳梗塞…山ほど病気をした93歳僧侶が語る「得たもの」",
+      "published": "2026-12-24T15:00:00+00:00",
+      "sources": [
+        {
+          "name": "日経Gooday",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNW41UGJCX01OcF9IRG9YclJkY0RleDM4VnFoZTAyTk9fV09pQ0V2UlhVV0c2ZTF5ajdVOVNBTm12RzVoODlzdlREU3p2MmJJTWN2QVM2NTBSVjM2dy1JcFoxSmJjMVQ2cWtfZ3JoVnZCQWp5UmVSeEhXeEFNUVJHbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "がん",
+          "related_drugs": [
+            {
+              "slug": "alectinib",
+              "name": "Alectinib",
+              "url": "/drugs/alectinib/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "テグレトール錠１００ｍｇ（選）",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "414ff097b2b4",
+      "title": "白金製剤抵抗性の再発卵巣癌にFRα標的の抗体薬物複合体",
+      "published": "2026-12-24T14:45:07+00:00",
+      "sources": [
+        {
+          "name": "日経メディカル",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZWR1Zkczejk0ZEVUOTZWMURLNVhYVzRUOFFsc1BRdm9JY0ZpNFktZVFSZmEtV0xSNlFpaU5lZ3hNc0ZUbTg2dkxUam5YUE53Vi1MaUowYk4tLXVMNzhNSlh3RjU2b3BTUGtkaWItMDBmY3o4a2R2T2RrVEVKWDBhc2lxTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "ovarian carcinoma",
+          "keyword": "卵巣癌",
+          "related_drugs": []
         }
       ]
     },
@@ -1732,21 +2567,77 @@
       ]
     },
     {
-      "id": "d07898411087",
-      "title": "サッカー元日本代表・三浦淳寛さんが「心筋梗塞」で手術 一般的な初期症状や前兆を医師が解説(メディカルドック)",
-      "published": "2026-12-24T01:51:00+00:00",
+      "id": "f66efdc44407",
+      "title": "音楽の力で、がん啓発と支援の輪を未来へ ― 第11回「Remember Girl’s Power!!（オンコロライブ）2026」開催結果を発表",
+      "published": "2026-12-24T04:00:00+00:00",
       "sources": [
         {
-          "name": "Yahoo! Japan Science",
-          "link": "https://news.yahoo.co.jp/articles/49e6380461ba03cf881e5ec4078330f7aca03e6b?source=rss"
+          "name": "Infoseek",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0yd0xOX3FmWjR5UDdFbXhDSEJLcUd2ME9XdTdTVnM1ZVVMclBoQS1aeVhYYTdZaGJwS053eUN4XzNiNjgtdU5meXotNmt1aGU5Y3pJVjYxbVAwUktyR0o5OXUzQUhqajhEZDRqcTlKcy1rZw?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "myocardial infarction",
-          "keyword": "心筋梗塞",
-          "related_drugs": []
+          "name": "generic_cancer",
+          "keyword": "がん",
+          "related_drugs": [
+            {
+              "slug": "alectinib",
+              "name": "Alectinib",
+              "url": "/drugs/alectinib/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "テグレトール錠１００ｍｇ（選）",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            }
+          ]
         }
       ]
     },
@@ -1972,6 +2863,81 @@
       ]
     },
     {
+      "id": "8cfb18914997",
+      "title": "がん医療のエキスパートによる最新のがん医療情報を提供。2027年、年間36回に及ぶがん医療情報オンライン配信セミナーを共同開催",
+      "published": "2026-12-23T04:00:00+00:00",
+      "sources": [
+        {
+          "name": "Infoseek",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE56MTZaTjlCT3pTaUlLR2xZaTl5N1dJQ2ZzM012WTE3Z0N6Wk9tOW9iS0Ytd3JtU2pfcUdrYmpfYUZlaEJ0bm5aWXE3RlExT0g4WXVrZkRNNlo0VGdmZ3BrWlg5Yzk0eF9LOFRsZ0QzaWRudw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "がん",
+          "related_drugs": [
+            {
+              "slug": "alectinib",
+              "name": "Alectinib",
+              "url": "/drugs/alectinib/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "テグレトール錠１００ｍｇ（選）",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "b5a1f43bad80",
       "title": "「あれあれ症候群」は認知症の二歩手前。鎌田先生が教える、認知症の発症リスクを減らす予防策は（婦人公論.jp）",
       "published": "2026-12-23T03:30:00+00:00",
@@ -2061,6 +3027,87 @@
               "url": "/drugs/warfarin/"
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "88bc8e878bb9",
+      "title": "【承認申請】グローフィタマブ、再発又は難治性の大細胞型B細胞リンパ腫に対する承認を申請",
+      "published": "2026-12-23T01:17:12+00:00",
+      "sources": [
+        {
+          "name": "がん情報サイト「オンコロ」",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBWa3Q5cGVlZGxhNGJIaGRGTVJUMWxnZUtndzRYdmMzaXB2ZXFjZkx6akJZaGc3a0ZacHRVazZkRXEzOTlrRHEzYQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "がん",
+          "related_drugs": [
+            {
+              "slug": "alectinib",
+              "name": "Alectinib",
+              "url": "/drugs/alectinib/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "テグレトール錠１００ｍｇ（選）",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "primary cutaneous B-cell lymphoma",
+          "keyword": "B細胞リンパ腫",
+          "related_drugs": []
         }
       ]
     },
@@ -2177,6 +3224,639 @@
       ]
     },
     {
+      "id": "eabd1b14bb42",
+      "title": "台湾の華上生医、来年1月下旬に上櫃へ 仮条件30台湾ドル 乳癌新薬の売上高は前年比10倍超 - BigGo ファイナンス",
+      "published": "2026-12-22T10:05:00+00:00",
+      "sources": [
+        {
+          "name": "BigGo ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5kM0RPZ1lYVW80MmpQdHdwNnBzeU9rX2xnaS1HeWZkZzlDV0lVbU5EYzZ2RURUM0RSUVVWb0ttbTJ4bEVXaGpyemxndTdVdGNBMlhPeXUwRVhSUTFDbHFFT2ljZ3FDVENDTmgwb3FUQ2pQSnhl?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "乳癌",
+          "related_drugs": [
+            {
+              "slug": "sorafenib",
+              "name": "Sorafenib",
+              "url": "/drugs/sorafenib/"
+            },
+            {
+              "slug": "topotecan",
+              "name": "Topotecan",
+              "url": "/drugs/topotecan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "40c18183598a",
+      "title": "インフルエンザ発熱時の解熱鎮痛薬、成分選びを知っていますか？",
+      "published": "2026-12-22T02:03:56+00:00",
+      "sources": [
+        {
+          "name": "大正製薬",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1YZk1tUTEwQmtfaW1qVUNlOVVmc2hpR0RaTVRXWndUZ05qU0dCQkpyR1BOcHNqblhIS0FiTDV0Um1ZX3dScFJmbmNtNHhDMzcyS2ZrLVVMaVZYODA3NEtrcl9KaWVzQldZOTA1WkVDX0tyQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "influenza",
+          "keyword": "インフルエンザ",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "9e5a103b2447",
+      "title": "【介護福祉士国家試験】「認知症の理解」の基本情報と勉強法",
+      "published": "2026-12-22T01:29:23+00:00",
+      "sources": [
+        {
+          "name": "アガルートアカデミー",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EaUdOcVJSZlQ1RTVUTUx4QXFkdUgzWVg3d3hpcTRRVXBLRmFEdHFMeUhVdFg5dG5ldUUwTy1zXzhIWXctMWhkS0F5blROdjY2WnZuM3hPVWVMWXJHRTVIUXJlVVM5U0t1UDYwWA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dementia",
+          "keyword": "認知症",
+          "related_drugs": [
+            {
+              "slug": "alectinib",
+              "name": "Alectinib",
+              "url": "/drugs/alectinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "88efb8d90c95",
+      "title": "【承認申請】ルンスミオ、二次治療以降の再発又は難治性濾胞性リンパ腫に対する適応拡大を申請",
+      "published": "2026-12-22T01:19:05+00:00",
+      "sources": [
+        {
+          "name": "がん情報サイト「オンコロ」",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1GVEJrdElrTXY0SmxlaVJnMjVjUVNNbnRsVzUwWk1peG5zSXU1WU1PZUQ2dDlSNUM5N0hsN296N0NEQTZFMHpYdA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "がん",
+          "related_drugs": [
+            {
+              "slug": "alectinib",
+              "name": "Alectinib",
+              "url": "/drugs/alectinib/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "テグレトール錠１００ｍｇ（選）",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "follicular lymphoma",
+          "keyword": "濾胞性リンパ腫",
+          "related_drugs": [
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "33daedd50333",
+      "title": "【場面緘黙症】学校で声が出ない子どもたち “人見知り”と誤解され続ける不安障害の実態とは【2026年読まれた記事】",
+      "published": "2026-12-21T22:30:00+00:00",
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdWtBa3ZsWllfQldlNzZub1RnUDFMSDRLbGdDTEk1dDlwNlRUb0drNXEwUkRRVXlVZDhLdVZqWUhsSTk1QWpDRXhnc3BlbmpuaF9ra0Qxc1BvS29SRzdsbUhBOUdIRV9LbkpISWVXQlRmRmh4UnRVSTNJdlhtMGhVemJSbUxLNzFaWFZEZlF3?oc=5"
+        },
+        {
+          "name": "千葉テレビ放送株式会社",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42cVdMTE9CeFZzRi1IaVRLUGh0d0hndlRpVHoyemNIbTJfLThfU2d2SHR5a1hlcEZrSDAzZmhiTWEwV1ZrVlBoOTJGaDdCNnpXS3dNUHlHUk5NaXc4bHd3?oc=5"
+        },
+        {
+          "name": "au Webポータル",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBiV0pUaE9ZVlVhNkliS1FLTXU1ZkhSclctdnlpVVNtTnFhRFMyV1V6T1VQZVdHeDRUMVFRci0zbnZveENmUUZzdXNPOUx2OUgxS0JNWXgycUgzNHZDYXZSdlRIeGlWS1Bkcmw3OEV3?oc=5"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPZ2E3N05hLVpZQXhsZVg3QjFzbkpWTUYyOUNVMFhnMlZpWDRlbWZWbWdpMmtjSGs3amRSanpOWm9DMGxuOEhsRVdCbzg2YkxTV2tWRy1YMjlrXzRadXNGR0dEdFlsUnl4XzdCby0yNlZKRVV0dXVHUWhPbEJwT3c?oc=5"
+        },
+        {
+          "name": "FNNプライムオンライン",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBiWHhsUVp6S0hTa1JIaXIxYWExYmdGcENvODgwaG9EY1ppNC1OSTF4UEFZVVdjX1FSeVc5dkRjWjJLOTVMdTJSSW1zRWxkdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "不安障害",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dccebd703bde",
+      "title": "かぜで抗菌薬を希望する人は約4人に1人 「かぜに効く」という誤解が処方への期待を高めている可能性も 「抗菌薬意識調査レポート 2026」 発表 | 国立健康危機管理研究機構 国立国際医療センター AMR臨床リファレンスセンターのプレスリリース - PR TIMES",
+      "published": "2026-12-21T06:00:02+00:00",
+      "sources": [
+        {
+          "name": "PR TIMES",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JRWlMa0R5dXVremdrUzByaHhJSzRYdmZ5OWN2N1BnQ2U0WWpMRHZsanpRTEt0TzlRdjRVdmY5RFMxQTRydllpSGpYdFM2aG5HUUtIdUpoZjZIU1d5Z0RodXZGWERtVWJscVZB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "かぜ",
+          "related_drugs": [
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0b8a51e11476",
+      "title": "肺がんは、心臓を圧迫する危険な合併症を静かに引き起こすことがある。",
+      "published": "2026-12-27T04:24:23+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTUszY0ZKNVM5MFc0ZlZRSnFHZkJCYkNxOGtIdUVNZEN1Y2V4V3BmSjVjdUd5ZUtNM1c5MUZvcHZSS1RQSHpIMGl6T1ZEaUN1R0JHT2lyOExpTGZSS1FuTElZTGM3UC00VzFFS0FndENVMERMN0c1NTdXV093VTVIU2tvcjRiVGJXbWRn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "肺がん",
+          "related_drugs": [
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e473df15e8a2",
+      "title": "上島竜兵さん妻・広川ひかる、乳がん手術から4年…定期健診の結果を報告「昨日は、乳腺外来へ行って来ました」",
+      "published": "2026-12-26T21:55:25+00:00",
+      "sources": [
+        {
+          "name": "山陽新聞",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Uc0VxYnlqejllTGtKRTZEb3gtcWxqUFFpeTQwZzdfSGd5WmlhV3UyNGc1aWJwcTdJOGNvRFIxRG13Q2tTMVVBLTFBRmlSZ2V5MjRfZ0tFNUZkOWFVZHpZT1QteG96RjI4OWRkTlVfYw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "乳がん",
+          "related_drugs": [
+            {
+              "slug": "sorafenib",
+              "name": "Sorafenib",
+              "url": "/drugs/sorafenib/"
+            },
+            {
+              "slug": "topotecan",
+              "name": "Topotecan",
+              "url": "/drugs/topotecan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e30f79962bd3",
+      "title": "「帯状疱疹ワクチン」で心臓病を予防できるのか…不活化ワクチンの心血管疾患予防効果を検証｜医者も知らない医学の新常識",
+      "published": "2026-12-26T21:00:00+00:00",
+      "sources": [
+        {
+          "name": "日刊ゲンダイDIGITAL",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RanNmRnZWNHUzVXpRWkRVUlNJWHdUclMyVzRtaUliekl6NnJwdERtQlh5ZC1nQ0JzUU9FTU14RVVpUEkzdlk0NGZNSDRWMWQtR3pjSG1kSU5aeGdSbTdmTkhxMjFYelUz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "vascular disease",
+          "keyword": "血管疾患",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b0d4e9860ceb",
+      "title": "吉本新喜劇・浅香あき恵、乳がん公表 6年前に発覚も「墓場まで持っていこうって」…告白決断の理由を説明",
+      "published": "2026-12-26T20:30:58+00:00",
+      "sources": [
+        {
+          "name": "山陽新聞",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5md0JHN3hpSFFLenl2d0l4M2QtdnE2TjFocmxEOHlXX3RhelNUc0duVURHZ0tHc3BNVWxqa1NOYkRKcjNXTU9VMURMRWZYTFZjSXFwQno4NE1xM2dBaTI5Qmd1dW4tQ1k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "乳がん",
+          "related_drugs": [
+            {
+              "slug": "sorafenib",
+              "name": "Sorafenib",
+              "url": "/drugs/sorafenib/"
+            },
+            {
+              "slug": "topotecan",
+              "name": "Topotecan",
+              "url": "/drugs/topotecan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "45282dc26098",
+      "title": "画像 | 30代乳がん女性が母に言えなかった本音とは…《調査で判明》患者と家族\"最期の希望\"が3分の1で食い違い【医師に取材】",
+      "published": "2026-12-26T20:15:00+00:00",
+      "sources": [
+        {
+          "name": "東洋経済オンライン",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WMDFvWnVkVlI3MGQ2MWtHNEJ4NnRsdktqLTdZUWZNX2NSYkplbkdUSnhzQVNIc0ViQTdsTC1GdDlsWkQzODlWdnBvTGZ2NUJEc2M2V2Izbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "乳がん",
+          "related_drugs": [
+            {
+              "slug": "sorafenib",
+              "name": "Sorafenib",
+              "url": "/drugs/sorafenib/"
+            },
+            {
+              "slug": "topotecan",
+              "name": "Topotecan",
+              "url": "/drugs/topotecan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ad1b7b680ffd",
+      "title": "がんによくある誤解と迷信：インフォデミック／上 重要情報、得にくく＝勝俣範之",
+      "published": "2026-12-26T17:01:35+00:00",
+      "sources": [
+        {
+          "name": "毎日新聞",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSSFBjOGZJd3ZkR1FYenRaekp4RFZWcXYwWGNxTEJwX1RSQ1pCSTdfS0tNeE5LVzRYcXpZdkJqVGx1OUFsRXFidXlQc1JlT1BsM29vdmp5RTVnZjZGNjVReXh6WkM2MXow?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "がん",
+          "related_drugs": [
+            {
+              "slug": "alectinib",
+              "name": "Alectinib",
+              "url": "/drugs/alectinib/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "テグレトール錠１００ｍｇ（選）",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4d53e62bc562",
+      "title": "太田裕美さん死去、同い年で同じ乳がん経験者のアグネス・チャンが追悼 生前のやり取り明かす「『頑張ろうね！』と話し合って…」",
+      "published": "2026-12-26T15:14:58+00:00",
+      "sources": [
+        {
+          "name": "山陽新聞",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FOTFER1NYSWJPVnM5VW43MW5LLUJ0cV9IbTJ0Y2YtWVVfS01DVzNNcXFpS1E0VnJrRHhpM1BtWXZWWUpLcW8yWXJ4bjVXM1NPYlhtbXpHYWtjS0NaTVhMeVEzVWsxYUE?oc=5"
+        },
+        {
+          "name": "山陽新聞",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OQjVVVTZmeE41RHJqc0NrM3RZVGZwVUdKZVp2dUVMSTB1N3lCWjNiT2xuVXd5U2tzZWR0UXJTYm10MU9KZXN5b3NfaDBwUXNJb1ZaenNfZkhLeFRKZDJsWmxGUlptY3FnemZEN05HVVZQWEhE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "乳がん",
+          "related_drugs": [
+            {
+              "slug": "sorafenib",
+              "name": "Sorafenib",
+              "url": "/drugs/sorafenib/"
+            },
+            {
+              "slug": "topotecan",
+              "name": "Topotecan",
+              "url": "/drugs/topotecan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fd46d04ced7d",
+      "title": "【おたふくかぜワクチン 来年4月から定期接種へ】 : ブログ : 一宮市議会議員 河村弘保（かわむら弘保）",
+      "published": "2026-12-26T06:11:27+00:00",
+      "sources": [
+        {
+          "name": "公明党",
+          "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPenFyRVpDZWM1UnRUNFc4dkpid3dhdHVxX25fMm1VbE54anNXNGpwOTNNSzdUM0duSXFJakFzM0pubUVIWjd0b2hOc0ZlSHMtaDFrajd2TnhLbmJRT0NzWHBqSnYyZ2pVZDRYV1FnVmpjSUZMLUhVOHRrSGFqUlVObzYzRnhJNmNtQUg2TGNjVk55dWxlbC1TT3c5RVhOYmpLYWtnOURHUldSMV9Hbkk1M0Q5NTBvcXctbXBIUHZqSVJvRmJ5YjdFVlZEaVhNWFd5U0VBeHFwbC1ISXB6S21fbmszeUpFNEpiOUpzNWdIWDV3U2plQU9aSDJXb0FPclFqRnJaaEZlUXB5Rkw2SnctR2NSTVBzM1p4eVJMMXZITlh0ejhwM2d0aTRyYjFyRGlFVS03TnNaNFlkZF9pb2IwNGdCWDdwaXNPWVRFenYtSml2ZXZrWU9tN0tfWE5sR09idk5wNTVoUEZxZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "かぜ",
+          "related_drugs": [
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3eb1ff9d332d",
+      "title": "寒さは、緊急治療を必要とする5つの危険な神経疾患を引き起こします。",
+      "published": "2026-12-26T03:36:11+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaDY1S1RWbWNPMEU0cnBoN1laS1dVMmZuWDh3alpaZFdpekVGZ1cwX1pFUlpGMXBTRkkxamFFTGtpSlp3TDJWQjNCc2VJQWdBaWdBOWdwTUJja2VDRFNnT3lUVVRTX2tQT3drVFlaMHdYSzJrWFVrRzdkX2JPcUlNN0FEYw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "高血圧",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "d729f2fe072e",
+      "title": "「強化版」地中海食に運動とサポートを足すと糖尿病リスクが31%も減る",
+      "published": "2026-12-24T22:00:24+00:00",
+      "sources": [
+        {
+          "name": "ニコニコニュース",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE82aXhJUEF4b3plTHMzSTlZNkhoc1A0N0xPdjlPN0lFakRablFsTVAzNERZVVIzVUFVXzB4eFZ6OU1La0dSQ3BvR2dySGZDWnFfRk5IdGhCZThGNXZ6WVNHMW5YYU9mc01PMHFWa0cyaE9FR1k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "糖尿病",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "69afd87eb80f",
+      "title": "がん、脳梗塞…山ほど病気をした93歳僧侶が語る「得たもの」",
+      "published": "2026-12-24T15:00:00+00:00",
+      "sources": [
+        {
+          "name": "日経Gooday",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4SDVjbXhsa215YW85RF91QjFLd2k5ZUdJSFVnT2lmOE41VGhNWkphQVRSZzNVNVBHNzJTVUtXazVCeFh4bllsTDBSTnBaeUxiMUpxUDVUYUl3M1R5Y05SUjVsRHRMa1hlelBqS2V5V0djcDk2dXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "がん",
+          "related_drugs": [
+            {
+              "slug": "alectinib",
+              "name": "Alectinib",
+              "url": "/drugs/alectinib/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "テグレトール錠１００ｍｇ（選）",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d07898411087",
+      "title": "サッカー元日本代表・三浦淳寛さんが「心筋梗塞」で手術 一般的な初期症状や前兆を医師が解説(メディカルドック)",
+      "published": "2026-12-24T01:51:00+00:00",
+      "sources": [
+        {
+          "name": "Yahoo! Japan Science",
+          "link": "https://news.yahoo.co.jp/articles/49e6380461ba03cf881e5ec4078330f7aca03e6b?source=rss"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myocardial infarction",
+          "keyword": "心筋梗塞",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
       "id": "50062fd4da82",
       "title": "【もう一度読みたい】「子宮頸がん」の初期症状はほぼ“なし”…？ 放置厳禁な“出血のサイン”とは【産婦人科医に聞く】",
       "published": "2026-12-22T19:18:00+00:00",
@@ -2226,36 +3906,6 @@
       ]
     },
     {
-      "id": "eabd1b14bb42",
-      "title": "台湾の華上生医、来年1月下旬に上櫃へ 仮条件30台湾ドル 乳癌新薬の売上高は前年比10倍超 - BigGo ファイナンス",
-      "published": "2026-12-22T10:05:00+00:00",
-      "sources": [
-        {
-          "name": "BigGo ファイナンス",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5kM0RPZ1lYVW80MmpQdHdwNnBzeU9rX2xnaS1HeWZkZzlDV0lVbU5EYzZ2RURUM0RSUVVWb0ttbTJ4bEVXaGpyemxndTdVdGNBMlhPeXUwRVhSUTFDbHFFT2ljZ3FDVENDTmgwb3FUQ2pQSnhl?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "female breast carcinoma",
-          "keyword": "乳癌",
-          "related_drugs": [
-            {
-              "slug": "sorafenib",
-              "name": "Sorafenib",
-              "url": "/drugs/sorafenib/"
-            },
-            {
-              "slug": "topotecan",
-              "name": "Topotecan",
-              "url": "/drugs/topotecan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "3775abfc3e8f",
       "title": "「便秘と下痢」の両方がある人は“慢性腎臓病”のリスクが約1.24倍 なりやすい人の特徴を医師が解説（メディカルドック）",
       "published": "2026-12-22T03:05:46+00:00",
@@ -2271,91 +3921,6 @@
           "name": "chronic kidney disease",
           "keyword": "慢性腎臓病",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "40c18183598a",
-      "title": "インフルエンザ発熱時の解熱鎮痛薬、成分選びを知っていますか？",
-      "published": "2026-12-22T02:03:56+00:00",
-      "sources": [
-        {
-          "name": "大正製薬",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1YZk1tUTEwQmtfaW1qVUNlOVVmc2hpR0RaTVRXWndUZ05qU0dCQkpyR1BOcHNqblhIS0FiTDV0Um1ZX3dScFJmbmNtNHhDMzcyS2ZrLVVMaVZYODA3NEtrcl9KaWVzQldZOTA1WkVDX0tyQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "influenza",
-          "keyword": "インフルエンザ",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "9e5a103b2447",
-      "title": "【介護福祉士国家試験】「認知症の理解」の基本情報と勉強法",
-      "published": "2026-12-22T01:29:23+00:00",
-      "sources": [
-        {
-          "name": "アガルートアカデミー",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EaUdOcVJSZlQ1RTVUTUx4QXFkdUgzWVg3d3hpcTRRVXBLRmFEdHFMeUhVdFg5dG5ldUUwTy1zXzhIWXctMWhkS0F5blROdjY2WnZuM3hPVWVMWXJHRTVIUXJlVVM5U0t1UDYwWA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dementia",
-          "keyword": "認知症",
-          "related_drugs": [
-            {
-              "slug": "alectinib",
-              "name": "Alectinib",
-              "url": "/drugs/alectinib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "33daedd50333",
-      "title": "【場面緘黙症】学校で声が出ない子どもたち “人見知り”と誤解され続ける不安障害の実態とは【2026年読まれた記事】",
-      "published": "2026-12-21T22:30:00+00:00",
-      "sources": [
-        {
-          "name": "Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdWtBa3ZsWllfQldlNzZub1RnUDFMSDRLbGdDTEk1dDlwNlRUb0drNXEwUkRRVXlVZDhLdVZqWUhsSTk1QWpDRXhnc3BlbmpuaF9ra0Qxc1BvS29SRzdsbUhBOUdIRV9LbkpISWVXQlRmRmh4UnRVSTNJdlhtMGhVemJSbUxLNzFaWFZEZlF3?oc=5"
-        },
-        {
-          "name": "千葉テレビ放送株式会社",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42cVdMTE9CeFZzRi1IaVRLUGh0d0hndlRpVHoyemNIbTJfLThfU2d2SHR5a1hlcEZrSDAzZmhiTWEwV1ZrVlBoOTJGaDdCNnpXS3dNUHlHUk5NaXc4bHd3?oc=5"
-        },
-        {
-          "name": "Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWk5CSlVKcDY2V0lOS0NlQWZhYVpOZTVxMHFFNjFkUWQ0OWoxTVdlYk0wTXF4aDFBdURQT1J2NUFtMVN5UHVjeEUyVlJjTFZ4S2lrRkhBTHJyWlM2RjFad3J2cWtfU2Y2TkVUbC1GemVlUWlWbWE1SnFuWFJDcWxPbFEwV2ZMMC1j?oc=5"
-        },
-        {
-          "name": "FNNプライムオンライン",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBiWHhsUVp6S0hTa1JIaXIxYWExYmdGcENvODgwaG9EY1ppNC1OSTF4UEFZVVdjX1FSeVc5dkRjWjJLOTVMdTJSSW1zRWxkdw?oc=5"
-        },
-        {
-          "name": "ｄメニューニュース",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5KVm9OWXhKQko3TmsxOEFMMnFvTEZqWDhtaFE1NUk1aG1UNm1FX2tCbG9QNl8yMzh0NTB6MkpHUnd0RDlFTTVoclo4S3VHUGpIY1Uzd2lzQ2lMWnV1S1dRZV9RWk5xRFpjalJ2aVRRSkZPYW40T3prcQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety disorder",
-          "keyword": "不安障害",
-          "related_drugs": [
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            }
-          ]
         }
       ]
     },
@@ -2479,31 +4044,6 @@
               "slug": "clomipramine",
               "name": "Clomipramine",
               "url": "/drugs/clomipramine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "dccebd703bde",
-      "title": "かぜで抗菌薬を希望する人は約4人に1人 「かぜに効く」という誤解が処方への期待を高めている可能性も 「抗菌薬意識調査レポート 2026」 発表 | 国立健康危機管理研究機構 国立国際医療センター AMR臨床リファレンスセンターのプレスリリース - PR TIMES",
-      "published": "2026-12-21T06:00:02+00:00",
-      "sources": [
-        {
-          "name": "PR TIMES",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JRWlMa0R5dXVremdrUzByaHhJSzRYdmZ5OWN2N1BnQ2U0WWpMRHZsanpRTEt0TzlRdjRVdmY5RFMxQTRydllpSGpYdFM2aG5HUUtIdUpoZjZIU1d5Z0RodXZGWERtVWJscVZB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "かぜ",
-          "related_drugs": [
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
             }
           ]
         }
@@ -2634,31 +4174,6 @@
               "slug": "prasugrel",
               "name": "プラスグレル錠５ｍｇ「ＤＳＥＰ」",
               "url": "/drugs/prasugrel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c418ca80fb86",
-      "title": "「殺してやろうか」から互いに「笑顔」へ─ 認知症ケアを変える魔法の技法「ユマニチュード」がもたらした“驚きの変化”",
-      "published": "2026-12-27T04:00:37+00:00",
-      "sources": [
-        {
-          "name": "Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNM0xuVHhFZVNUZGNSLWxfaVRpZU9ZNl9FbnRSZy1zenpCUkpCY1J3WEJUNEZYWFUxclJnQlF5UllMQ2hQZ200ZGJEUy1fNEJKbk1ZUTl2aFE0b3pWRDZuMmJubXhURklwcTZHMmR3ZThrNnRHbER6NElFczlEdHJGRExVRC00UFBT?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dementia",
-          "keyword": "認知症",
-          "related_drugs": [
-            {
-              "slug": "alectinib",
-              "name": "Alectinib",
-              "url": "/drugs/alectinib/"
             }
           ]
         }
@@ -3350,25 +4865,6 @@
       ]
     },
     {
-      "id": "5d9918ad1ef7",
-      "title": "B細胞リンパ腫市場―2026年～2034年の世界市場規模、シェア、動向および成長に関するレポート",
-      "published": "2026-12-25T04:25:00+00:00",
-      "sources": [
-        {
-          "name": "Newscast.jp",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5sSFQ4MVJYRGMzeV90a2dNY0s5OFpxZkRLZ2NhYlpSMkhYRkRaWEE4SWtybTRYbzBsLWRwSHZLVFRNUGNja1NSaFRrWEVUNHM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "primary cutaneous B-cell lymphoma",
-          "keyword": "B細胞リンパ腫",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "e277a590c346",
       "title": "ハンセン病施設の存続を",
       "published": "2026-12-25T03:26:14+00:00",
@@ -3395,25 +4891,6 @@
               "url": "/drugs/prasugrel/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "414ff097b2b4",
-      "title": "白金製剤抵抗性の再発卵巣癌にFRα標的の抗体薬物複合体",
-      "published": "2026-12-24T14:45:07+00:00",
-      "sources": [
-        {
-          "name": "日経メディカル",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZWR1Zkczejk0ZEVUOTZWMURLNVhYVzRUOFFsc1BRdm9JY0ZpNFktZVFSZmEtV0xSNlFpaU5lZ3hNc0ZUbTg2dkxUam5YUE53Vi1MaUowYk4tLXVMNzhNSlh3RjU2b3BTUGtkaWItMDBmY3o4a2R2T2RrVEVKWDBhc2lxTQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "ovarian carcinoma",
-          "keyword": "卵巣癌",
-          "related_drugs": []
         }
       ]
     },
@@ -3697,81 +5174,6 @@
       ]
     },
     {
-      "id": "8cfb18914997",
-      "title": "がん医療のエキスパートによる最新のがん医療情報を提供。2027年、年間36回に及ぶがん医療情報オンライン配信セミナーを共同開催",
-      "published": "2026-12-23T04:00:00+00:00",
-      "sources": [
-        {
-          "name": "Infoseek",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE56MTZaTjlCT3pTaUlLR2xZaTl5N1dJQ2ZzM012WTE3Z0N6Wk9tOW9iS0Ytd3JtU2pfcUdrYmpfYUZlaEJ0bm5aWXE3RlExT0g4WXVrZkRNNlo0VGdmZ3BrWlg5Yzk0eF9LOFRsZ0QzaWRudw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "がん",
-          "related_drugs": [
-            {
-              "slug": "alectinib",
-              "name": "Alectinib",
-              "url": "/drugs/alectinib/"
-            },
-            {
-              "slug": "carbamazepine",
-              "name": "テグレトール錠１００ｍｇ（選）",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "carfilzomib",
-              "name": "Carfilzomib",
-              "url": "/drugs/carfilzomib/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "82c031154a0b",
       "title": "「あれあれ症候群」は認知症の二歩手前。鎌田先生が教える、認知症の発症リスクを減らす予防策は",
       "published": "2026-12-23T03:30:00+00:00",
@@ -3833,87 +5235,6 @@
               "url": "/drugs/lenalidomide/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "88bc8e878bb9",
-      "title": "【承認申請】グローフィタマブ、再発又は難治性の大細胞型B細胞リンパ腫に対する承認を申請",
-      "published": "2026-12-23T01:17:12+00:00",
-      "sources": [
-        {
-          "name": "がん情報サイト「オンコロ」",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBWa3Q5cGVlZGxhNGJIaGRGTVJUMWxnZUtndzRYdmMzaXB2ZXFjZkx6akJZaGc3a0ZacHRVazZkRXEzOTlrRHEzYQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "がん",
-          "related_drugs": [
-            {
-              "slug": "alectinib",
-              "name": "Alectinib",
-              "url": "/drugs/alectinib/"
-            },
-            {
-              "slug": "carbamazepine",
-              "name": "テグレトール錠１００ｍｇ（選）",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "carfilzomib",
-              "name": "Carfilzomib",
-              "url": "/drugs/carfilzomib/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "primary cutaneous B-cell lymphoma",
-          "keyword": "B細胞リンパ腫",
-          "related_drugs": []
         }
       ]
     },
@@ -4101,93 +5422,6 @@
           "name": "chronic kidney disease",
           "keyword": "慢性腎臓病",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "88efb8d90c95",
-      "title": "【承認申請】ルンスミオ、二次治療以降の再発又は難治性濾胞性リンパ腫に対する適応拡大を申請",
-      "published": "2026-12-22T01:19:05+00:00",
-      "sources": [
-        {
-          "name": "がん情報サイト「オンコロ」",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1GVEJrdElrTXY0SmxlaVJnMjVjUVNNbnRsVzUwWk1peG5zSXU1WU1PZUQ2dDlSNUM5N0hsN296N0NEQTZFMHpYdA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "がん",
-          "related_drugs": [
-            {
-              "slug": "alectinib",
-              "name": "Alectinib",
-              "url": "/drugs/alectinib/"
-            },
-            {
-              "slug": "carbamazepine",
-              "name": "テグレトール錠１００ｍｇ（選）",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "carfilzomib",
-              "name": "Carfilzomib",
-              "url": "/drugs/carfilzomib/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "follicular lymphoma",
-          "keyword": "濾胞性リンパ腫",
-          "related_drugs": [
-            {
-              "slug": "venetoclax",
-              "name": "Venetoclax",
-              "url": "/drugs/venetoclax/"
-            }
-          ]
         }
       ]
     },
@@ -65509,115 +66743,6 @@
       ]
     },
     {
-      "id": "ff604b923890",
-      "title": "家族3人全員が大腸がんを発症する理由。",
-      "published": "2026-11-28T04:40:42+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc3FfTGRBYzIwYUtHZk5ONlJZV28yQm1FOFJJb0w3RnhnNEFYdjQ0Q21OS3pZSnRqMnY5Mjh2U3dDMUZyT0lxbVpQcGg3OHgzOEdBYm9yZzZaTkVOVVlqaXU5cWtEV0xxWFdVMk1aa0dZS0NMOTg2SWtqRFRtTzN2VE9FVzBxeTVnb3A5Q3AtV2lLNm5z?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "がん",
-          "related_drugs": [
-            {
-              "slug": "alectinib",
-              "name": "Alectinib",
-              "url": "/drugs/alectinib/"
-            },
-            {
-              "slug": "carbamazepine",
-              "name": "テグレトール錠１００ｍｇ（選）",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "carfilzomib",
-              "name": "Carfilzomib",
-              "url": "/drugs/carfilzomib/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "female breast carcinoma",
-          "keyword": "乳がん",
-          "related_drugs": [
-            {
-              "slug": "sorafenib",
-              "name": "Sorafenib",
-              "url": "/drugs/sorafenib/"
-            },
-            {
-              "slug": "topotecan",
-              "name": "Topotecan",
-              "url": "/drugs/topotecan/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "colonic neoplasm",
-          "keyword": "大腸がん",
-          "related_drugs": [
-            {
-              "slug": "carboplatin",
-              "name": "Carboplatin",
-              "url": "/drugs/carboplatin/"
-            },
-            {
-              "slug": "gemcitabine",
-              "name": "Gemcitabine",
-              "url": "/drugs/gemcitabine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "1be4b8f3608d",
       "title": "昨年乳がん発覚…闘病中の石原詢子に「つらい1年だったと思います」「焦らずしっかり治して」「無理されませんように」の声",
       "published": "2026-12-03T13:10:35+00:00",
@@ -66341,56 +67466,6 @@
           "name": "depression",
           "keyword": "うつ病",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "6a76ef7df684",
-      "title": "十代の若者が不安障害を克服できるよう支援する。",
-      "published": "2026-11-28T04:40:42+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0VkxYZ2FuTlpvelFVLXhmQkZjUnNWNXJwOEpfN1hxcWRsNXlUalJaeU83YXhMS2lRbjRSdmFWYlRxenp1WXA0QmxYd21JUVdqRVBCcGpCMWtMQTFyaFQzREhhMV9NMjJUWDZqTlQ5QkljRHdFSUVfSVBvZnJidTA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety disorder",
-          "keyword": "不安障害",
-          "related_drugs": [
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f020c5d293af",
-      "title": "睡眠不足で脳に老廃物が蓄積…将来の認知症リスクも高まる！（NewsPicks ＋ｄ）",
-      "published": "2026-11-28T02:04:29+00:00",
-      "sources": [
-        {
-          "name": "Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zQ0JGUUIyM3RWNXpHMURZQmRpYkZuTzhwZ0p4UE9tNWhUbHk1ckN6TnlhRlhkUGt5ejBlM2N0cF9fM1JYa2htcUtIRU5QR2daYjhiRFRjVDJqZVdDdHBoTkhrMWxoS1BVVDNhaXRJektoTTlFLXZLZUZRWXRMZEU?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dementia",
-          "keyword": "認知症",
-          "related_drugs": [
-            {
-              "slug": "alectinib",
-              "name": "Alectinib",
-              "url": "/drugs/alectinib/"
-            }
-          ]
         }
       ]
     },
@@ -67539,43 +68614,6 @@
       ]
     },
     {
-      "id": "c309704f3a8d",
-      "title": "【最新研究】糖尿病の人が血圧を厳しく下げても「認知症」は減らず “脳の小さな傷み”と高血圧のリスクを医師が解説",
-      "published": "2026-11-28T01:00:29+00:00",
-      "sources": [
-        {
-          "name": "ライブドアニュース",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JaTNHQ3FaTzV5Ql8tazlYTkVyMHlXb1gwWlpKQTN1blhGTEJsdUtxbDVZQUJ2bTV0MGxSLVVYUGtZNXlZWUZhMWw1eVU3TjNzbXpiamZqRmJUaWdsNmc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dementia",
-          "keyword": "認知症",
-          "related_drugs": [
-            {
-              "slug": "alectinib",
-              "name": "Alectinib",
-              "url": "/drugs/alectinib/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "高血圧",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "糖尿病",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "8da4ffe04ba8",
       "title": "腰痛と高血圧症が最多 症状と通院で基礎調査",
       "published": "2026-11-30T15:00:00+00:00",
@@ -68230,56 +69268,6 @@
       ]
     },
     {
-      "id": "eaac0fdda013",
-      "title": "2型糖尿病患者は、アルツハイマー病を発症するリスクが高い。",
-      "published": "2026-11-28T06:45:40+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVkhuMl96LWVubXhrQXNtUTRLY3lzekRnblBSVDc0ckZLUVhSN2xrdGQ4cGRxZUhTOW41WFo2cTVKUnVwYkhXNU5FWkRHM0hqMWVZM3hpSGk1VmttNldUOXpyWHA5QTktQTBxVVYwc2gwS2JnZTFiX1NHN1BKV0FvX0hEVlFqblI5MWxSUkpR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "Alzheimer disease",
-          "keyword": "アルツハイマー病",
-          "related_drugs": [
-            {
-              "slug": "alectinib",
-              "name": "Alectinib",
-              "url": "/drugs/alectinib/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "type 2 diabetes mellitus",
-          "keyword": "2型糖尿病",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "1df1f5ba1166",
-      "title": "HIV・梅毒検査500円で 12月1日 世界エイズデー 来月25日まで、沖縄県内6カ所（琉球新報）",
-      "published": "2026-11-28T01:51:25+00:00",
-      "sources": [
-        {
-          "name": "Yahoo!ニュース",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvT3JDc3ZjWW1kRnlXQkVMWXlWVURfT2UzUUttNDNhdWtlQXk1NVg3VlpqMVJxajZjQzhlOFVkb3ByQXJLNzEyOUM2U29BNE12YUN2Nk4yTUpVTHBQVUN3aE0wd0FUaTE4Zy04T0VWWHlicFlLcHhGel9qTnliVVk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "HIV infection",
-          "keyword": "エイズ",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "6fae0e6cf60d",
       "title": "インフルエンザや風邪の症状が4割減？1日30分、一度に2、3個食べるとよいものとは【専門家が解説】（OTONA SALONE）",
       "published": "2026-11-28T11:01:07+00:00",
@@ -68305,31 +69293,6 @@
               "slug": "salbutamol",
               "name": "Salbutamol",
               "url": "/drugs/salbutamol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f216f3706321",
-      "title": "親の終の棲家をどう選ぶ？｜デイサービスはどう選ぶ？(サライ.jp)",
-      "published": "2026-11-28T00:00:13+00:00",
-      "sources": [
-        {
-          "name": "Yahoo! Japan Life",
-          "link": "https://news.yahoo.co.jp/articles/a45933c3e3efe512df989bc046e6dcb1914e7600?source=rss"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dementia",
-          "keyword": "認知症",
-          "related_drugs": [
-            {
-              "slug": "alectinib",
-              "name": "Alectinib",
-              "url": "/drugs/alectinib/"
             }
           ]
         }

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Salbutamol に関する健康ニュース。予測適応症 8 件。"
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Salbutamol 関連ニュース
@@ -69,6 +69,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
 
 出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
+
+---
+
+### [【主張】おたふくかぜワクチン 定期接種の円滑開始に万全期せ](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wUjBpUThJWVAzVVlFX2QyTlpDeUhPT3FYei1KakxfMnVUd0xZSGdRUlY5RGc1Y05OZzExVUloN2RXajRteHJfdXB5VXJ4RzcyaFFqeg?oc=5)
+
+2026-12-26 <span class="news-indication-tag">かぜ</span>
+
+<span class="news-basis">対応：「かぜ」→ 予測適応症「風邪 (common cold)」（L5）</span>
+
+出典: [公明党](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wUjBpUThJWVAzVVlFX2QyTlpDeUhPT3FYei1KakxfMnVUd0xZSGdRUlY5RGc1Y05OZzExVUloN2RXajRteHJfdXB5VXJ4RzcyaFFqeg?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
 
 出典: [北國新聞](https://news.google.com/rss/articles/CBMiV0FVX3lxTE14OXE4Tk9iOTJwbnlOZTZyQXowT3J4RnkwZ1doWURTcWZLZTVmZ1AxOEZxb0FJcTdsQmV6aElJWGhDTU9LaTFBbTBKWkxlWVdZX1Q2alZnSQ?oc=5)
-
----
-
-### [近鉄電車と「鳥獣戯画」が夢の共演！特急「ひのとり」や観光特急「しまかぜ」と沿線の魅力を描いたキーホルダー・エコバッグ・がまぐちなど全10種類のオリジナルグッズを12月20日（日）から発売！ - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE8yUTdnX1hXMUZPMEpObzVqWkRNSFZuWDVUM2hpWTdLbXduSzB4eGJKcEtjQ096bWhkV3hSTHN4YnhpV2x5cmE4bTVBZ0szOENlNktuNXE1Tk0yUDZ2NENSU0xiN3NfYjZLMEE?oc=5)
-
-2026-12-16 <span class="news-indication-tag">かぜ</span>
-
-<span class="news-basis">対応：「かぜ」→ 予測適応症「風邪 (common cold)」（L5）</span>
-
-出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE8yUTdnX1hXMUZPMEpObzVqWkRNSFZuWDVUM2hpWTdLbXduSzB4eGJKcEtjQ096bWhkV3hSTHN4YnhpV2x5cmE4bTVBZ0szOENlNktuNXE1Tk0yUDZ2NENSU0xiN3NfYjZLMEE?oc=5)
 
 ---
 
