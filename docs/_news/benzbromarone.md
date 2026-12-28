@@ -95,16 +95,6 @@ last_modified_at: 2026-12-28
 
 ---
 
-### [寒さは、緊急治療を必要とする5つの危険な神経疾患を引き起こします。](https://news.google.com/rss/articles/CBMigwFBVV95cUxNaDY1S1RWbWNPMEU0cnBoN1laS1dVMmZuWDh3alpaZFdpekVGZ1cwX1pFUlpGMXBTRkkxamFFTGtpSlp3TDJWQjNCc2VJQWdBaWdBOWdwTUJja2VDRFNnT3lUVVRTX2tQT3drVFlaMHdYSzJrWFVrRzdkX2JPcUlNN0FEYw?oc=5)
-
-2026-12-26 <span class="news-indication-tag">高血圧</span>
-
-<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxNaDY1S1RWbWNPMEU0cnBoN1laS1dVMmZuWDh3alpaZFdpekVGZ1cwX1pFUlpGMXBTRkkxamFFTGtpSlp3TDJWQjNCc2VJQWdBaWdBOWdwTUJja2VDRFNnT3lUVVRTX2tQT3drVFlaMHdYSzJrWFVrRzdkX2JPcUlNN0FEYw?oc=5)
-
----
-
 ### [厳しい寒さが続く中、注意すべき5つの危険な神経疾患について警告が出されています。](https://news.google.com/rss/articles/CBMikAFBVV95cUxOaS1JSjQxVWNsZmZHRVgyemRydHVHR2tEaTJ3N2ltSUZJc0dmNUZzMmtlSE5fNVBYR1l6YXd0Z1FnYkd5Um80UlFudXN3WkVROU9yeGJmcGJaOEgtR21leVJnajYzVTViWmNORy1leEFkcTYxOUdPU3dtUThGemdXSmtaVnQ4MEJDLTVsSVdUd2w?oc=5)
 
 2026-12-25 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">心筋梗塞</span>
@@ -122,6 +112,26 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
 
 出典: [PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RSEJhZ2xWektnRFBJOENwQ0E4aWxCRTdkNkljLXRGUU9BdW1WYV93bEJjODRTR2xyc1RrUXQxc3gxTW5ZN20tbmNhNFFWdmM?oc=5)
+
+---
+
+### [20－30代の痛風患者、腎臓がん・膀胱がんリスク高く](https://news.google.com/rss/articles/CBMigAFBVV95cUxOWG1jalU4WU1GYmJaLU9fRmRuRXZZNmt5UHBod0wyZGpoWEMzRXNlQ0FoQXJCSHhWR0N6bU1IWUp2bENNOVVGNzhrUnpNbHU3Z2ZnWkN5cDI2YURWeWpHRUtKVzRNdF9vUklRak05MEhwZHg0TGpQSGNPTjhwZjNpbA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">腎臓がん</span> <span class="news-indication-tag">膀胱がん</span> <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">対応：「痛風」→ 既存の適応症</span>
+
+出典: [조선일보](https://news.google.com/rss/articles/CBMigAFBVV95cUxOWG1jalU4WU1GYmJaLU9fRmRuRXZZNmt5UHBod0wyZGpoWEMzRXNlQ0FoQXJCSHhWR0N6bU1IWUp2bENNOVVGNzhrUnpNbHU3Z2ZnWkN5cDI2YURWeWpHRUtKVzRNdF9vUklRak05MEhwZHg0TGpQSGNPTjhwZjNpbA?oc=5)
+
+---
+
+### [寒冷時に痛風発作を引き起こす5つの間違い。](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY3VnZjZ4a2tqVEdNa2NzNG1OSkNHdm1tclliV3JUYjZNQ21iYnBKNDYzVEJLc3JJdjhHdV9RVnozMk0yVnhISC03WUp4ZFZQSFE1akh3UFhmYVk5ZFRjOXRxdW1taklkVnFFLWliNTBaQThQN0hIeE5DcHlybFhWUnZoM2ZLdkJmbkY0?oc=5)
+
+2026-12-22 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">対応：「痛風」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY3VnZjZ4a2tqVEdNa2NzNG1OSkNHdm1tclliV3JUYjZNQ21iYnBKNDYzVEJLc3JJdjhHdV9RVnozMk0yVnhISC03WUp4ZFZQSFE1akh3UFhmYVk5ZFRjOXRxdW1taklkVnFFLWliNTBaQThQN0hIeE5DcHlybFhWUnZoM2ZLdkJmbkY0?oc=5)
 
 ---
 
@@ -522,16 +532,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxOZkJLVENFdXlEUTdwT2drbmFvdExzR0ZQdURfUUZEcWhTMi1oaGVjdU42R2QzM1pxOGhrQXd3WVoycTN4Y05fb2VLRGt1cjZUZDRQc051YnZxVEdqVHAwV3hraGZaS1BpZmNqTm5jMlpLUWlfaFg3UVhFWTZ1c3JpdUVubmdNU2QwSlU3blQ5OGdvZE51UXZ0UjhVNWdIR2tD?oc=5)
-
----
-
-### [【最新研究】糖尿病の人が血圧を厳しく下げても「認知症」は減らず “脳の小さな傷み”と高血圧のリスクを医師が解説](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4weFRBX3NSUXpqTU5iX1owc0lmd2VEVVhLQlg0Sk9CaE5WMTNPOFZOSm9EWWNMWk94U3pETXZxY2hscUthY3ZRRTJLZ2dJT3Y5Mm9pS2tlVkFKczVWNDZj?oc=5)
-
-2026-11-28 <span class="news-indication-tag">認知症</span> <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4weFRBX3NSUXpqTU5iX1owc0lmd2VEVVhLQlg0Sk9CaE5WMTNPOFZOSm9EWWNMWk94U3pETXZxY2hscUthY3ZRRTJLZ2dJT3Y5Mm9pS2tlVkFKczVWNDZj?oc=5)
 
 ---
 

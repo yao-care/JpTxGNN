@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="パロキセチン錠２０ｍｇ「ＳＰＫＫ」 に関するニュースは？">
-<strong>パロキセチン錠２０ｍｇ「ＳＰＫＫ」</strong> には現在 <strong>39 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>パロキセチン錠２０ｍｇ「ＳＰＫＫ」</strong> には現在 <strong>38 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/paroxetine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（39 件）
+## 関連ニュース（38 件）
 
 ### [画像13 / 15＞【新刊】突然の強烈な吐き気と呼吸困難、その原因は…闘病体験コミック「パニック障害ですが、何か？」が3/13発売](https://news.google.com/rss/articles/CBMibkFVX3lxTFBrQVZuQ2lnTTl6VzJhYS1veEFEa2g5ZlB5ZURlZmtEZXlIbzhqcmpzQkw4aGFNNS1MZzBXQ1ROaElFVFFzSVhJU2dwdGdQcU9TbldGOFliVkNGZ1h0TUVjRmxyV09pMnVmQkRCUzNR?oc=5)
 
@@ -412,16 +412,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
 
 出典: [Infoseek](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LdDFFVmFOQWdGU1FvQzJmWTItcjFxQTJDckJYQUdWNnhmWkVLeWcxdWpPWk1qNVdsTHZrb2h6dHZ2Ql9qNkRUc2VmRXNfeEZnVmd4Vk1rWWlZOXA1TUwzRUhlVk02RWPSAWxBVV95cUxQdUNuYmJGc3VHT1pQZTlqZ0JteEZ6ZUJvZjhRTVlEbHh6NWs2dF84TnpmcWNmb2ZGdVF1RFFLZGJHX29kdHNRMExuU3Awc2hDQ1hPYVR6QUl1YVBqYUZzUkJ5RFlkanZDRTlxN0s?oc=5)
-
----
-
-### [脳の検査では異常なし。でも「不安が止まらない」…“通知社会”がつくる『SNS不安障害』とは｜医師が解説](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JN3JIdG9TRkhkenBUSjJiYW5tVUJySFBVMGdramVHT2RvQlNEdXVHQkljYnZZaFNyd0xKcjZnQlo4OTFoWmZpNWZRZnQ1ZFZiTGFhWGVTZG1ZeXl4aGtn?oc=5)
-
-2026-11-28 <span class="news-indication-tag">不安障害</span>
-
-<span class="news-basis">対応：「不安障害」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JN3JIdG9TRkhkenBUSjJiYW5tVUJySFBVMGdramVHT2RvQlNEdXVHQkljYnZZaFNyd0xKcjZnQlo4OTFoWmZpNWZRZnQ1ZFZiTGFhWGVTZG1ZeXl4aGtn?oc=5)
 
 ---
 

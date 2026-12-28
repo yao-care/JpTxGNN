@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Travoprost に関するニュースは？">
-<strong>Travoprost</strong> には現在 <strong>36 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Travoprost</strong> には現在 <strong>37 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（36 件）
+## 関連ニュース（37 件）
+
+### [「帯状疱疹ワクチン」で心臓病を予防できるのか…不活化ワクチンの心血管疾患予防効果を検証](https://news.google.com/rss/articles/CBMiZEFVX3lxTE92elNBZ2tlbERMd01TeV9KZmJjN0RTMDdJRVhuQ29NRXlnOXJ4bEExWUljTkVRWDVaeVBBRGFpWjBIWnpXeTJuZkNNcDhEakgtMnBZYUt6MzJFWHFXU2dzaG9PeUE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">血管疾患</span>
+
+<span class="news-basis">対応：「血管疾患」→ 予測適応症「血管疾患 (vascular disease)」（L5）</span>
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMiZEFVX3lxTE92elNBZ2tlbERMd01TeV9KZmJjN0RTMDdJRVhuQ29NRXlnOXJ4bEExWUljTkVRWDVaeVBBRGFpWjBIWnpXeTJuZkNNcDhEakgtMnBZYUt6MzJFWHFXU2dzaG9PeUE?oc=5)
+
+---
 
 ### [「帯状疱疹ワクチン」で心臓病を予防できるのか…不活化ワクチンの心血管疾患予防効果を検証](https://news.google.com/rss/articles/CBMilwFBVV95cUxQTFNNbjdPeHhOMHJfajY3WkktdzdDWVlpZkZheFgyeVZ0M3NkeEF1eDVBZGprTktSdnM5WW8wUV9KM2drdVhpOVdMWmpiZXlkcVRFQmptdTV4TjFDSU1ERHVLNFM4aVZSTHFzZ1RDdkNJX2ZtMWlZaFkwSGozdUotNl8xQ0NZSU8yaktFMGNRYnJhR1NadjlF0gGKAUFVX3lxTE51UDJRRHI2WHBESzFlaXpJcEowcW9ZNEY1LVYtdTdyUHl1NkhWd0E4TlVqRDJfRzIwRVNvdVNqNUFfdGM5QVp2bXo3dmRDNFlKbnJXZVZKV044MGhISHFWNU1GUHF3ampPTVNTa1pGY0VZXzFWSFFhVko2MUJDU0ZLd01ZaERhVTl0QQ?oc=5)
 

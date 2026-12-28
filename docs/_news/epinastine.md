@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Epinastine に関する健康ニュース。予測適応症 2 件。"
 permalink: /news/epinastine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Epinastine 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Epinastine に関するニュースは？">
-<strong>Epinastine</strong> には現在 <strong>12 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
+<strong>Epinastine</strong> には現在 <strong>13 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/epinastine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（12 件）
+## 関連ニュース（13 件）
+
+### [鈴木おさむ、約20年妻に髪を切ってもらった理由を告白 - 頭皮の乾癬と向き合った経験語る - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9CdVRtbTM0WDdDT2thZ2did1kwb01hY3dFQTJ6LUpzaWczLVRDU0ZaSEZ3U0FLQ21BeVZ6ZjAxVmFDN3ZBWXdtSF91WllGZXFCVW5RalVwcURYTzdnZ1VUX245Wmc5MDZVZVRKNGtn?oc=5)
+
+2026-12-24 <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">対応：「乾癬」→ 既存の適応症</span>
+
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9CdVRtbTM0WDdDT2thZ2did1kwb01hY3dFQTJ6LUpzaWczLVRDU0ZaSEZ3U0FLQ21BeVZ6ZjAxVmFDN3ZBWXdtSF91WllGZXFCVW5RalVwcURYTzdnZ1VUX245Wmc5MDZVZVRKNGtn?oc=5)
+
+---
 
 ### [喘息の症状に使える市販薬のおすすめ人気ランキング【2026年12月】](https://news.google.com/rss/articles/CBMiPkFVX3lxTE0yWnFWNGJ3bVY5R1dLai13Ti1VZXZkcVd4Qy1DaDdDV0xuV1N1YTBkSk9sdEFQd1lJUzBKMTdB?oc=5)
 

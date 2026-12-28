@@ -3,9 +3,9 @@ layout: default
 title: "食道炎 (esophagitis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "食道炎 (esophagitis) に関する健康ニュース。ニュース 7 件、関連医薬品 6 件。"
+description: "食道炎 (esophagitis) に関する健康ニュース。ニュース 6 件、関連医薬品 6 件。"
 permalink: /news/esophagitis/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # 食道炎 (esophagitis) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="食道炎 (esophagitis) に関するニュースは？">
-<strong>食道炎 (esophagitis)</strong> には現在 <strong>7 件</strong>の関連ニュースと 6 件の関連医薬品があります。
+<strong>食道炎 (esophagitis)</strong> には現在 <strong>6 件</strong>の関連ニュースと 6 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## 関連ニュース（7 件）
+## 関連ニュース（6 件）
 
 ### [猫のカプセル薬による食道炎を防ぐための服用後の重要動作](https://news.google.com/rss/articles/CBMickFVX3lxTE9xcndiR2tJcWpMSDZvTzVUbDhWbVNEYWsxdHVlemU4cmtkOHdqekxfbDhQSExNZE11eGxNMFpqVzhROFp0N2lyN1JTTUUyMGE1OUs2VXk3SHl3VXo1bkN6N3M2RzZMc1dtd0R2SFdEbmdfUQ?oc=5)
 
@@ -89,14 +89,6 @@ last_modified_at: 2026-12-27
 2026-11-30
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFAtd2pGclRJdGIyb1dwdEhtdC1salVQLWFhUjJNcTkwZDYwWkU5MmRIZEFUZ3Nkb2U1NkFXOFFRZkVuSVhnc2V0eUJYMXZtUW1Ba3FDVmxSNzdZS3Zzay1GcXFOTGNJUEFuU1lfS2FQMVdZWk0yVWJ5bm02Q3dsZGM?oc=5)
-
----
-
-### [「好酸球性食道炎」の人が注意すべき“6つの食品群”とは？再発リスクも医師が解説！ (2026年11月28日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9iRE1HaWFKa3VEcGF0NFFGQzRSQkxjOW5TNWtrMXFKVG9Nak42clB6cjFfYlFDT2pXWjF1SmNFdk5FeDlKQm5qRnAxWkluLTh6Q2VBcjRUaE1VMVJYcGc?oc=5)
-
-2026-11-28
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9iRE1HaWFKa3VEcGF0NFFGQzRSQkxjOW5TNWtrMXFKVG9Nak42clB6cjFfYlFDT2pXWjF1SmNFdk5FeDlKQm5qRnAxWkluLTh6Q2VBcjRUaE1VMVJYcGc?oc=5)
 
 ---
 

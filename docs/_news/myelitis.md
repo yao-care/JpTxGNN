@@ -3,9 +3,9 @@ layout: default
 title: "脊髄炎 (myelitis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "脊髄炎 (myelitis) に関する健康ニュース。ニュース 3 件、関連医薬品 6 件。"
+description: "脊髄炎 (myelitis) に関する健康ニュース。ニュース 5 件、関連医薬品 6 件。"
 permalink: /news/myelitis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-28
 ---
 
 # 脊髄炎 (myelitis) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="脊髄炎 (myelitis) に関するニュースは？">
-<strong>脊髄炎 (myelitis)</strong> には現在 <strong>3 件</strong>の関連ニュースと 6 件の関連医薬品があります。
+<strong>脊髄炎 (myelitis)</strong> には現在 <strong>5 件</strong>の関連ニュースと 6 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,23 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 関連ニュース（3 件）
+## 関連ニュース（5 件）
+
+### [Beth Dobbin、1日22時間寝たきりで「人生を壊された」 東京五輪出場の元スプリンターが筋痛性脳脊髄炎を告白](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5PQmVjNVpHMHRab01KSmRTRGtON2NCanNhSzNESk1URzNnai1ZcWhlbVUtMUxDYkxmMmE1MjBHODQ4NzdTcE0wcWNzdXVSRGs?oc=5)
+
+2026-12-27
+
+出典: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5PQmVjNVpHMHRab01KSmRTRGtON2NCanNhSzNESk1URzNnai1ZcWhlbVUtMUxDYkxmMmE1MjBHODQ4NzdTcE0wcWNzdXVSRGs?oc=5)
+
+---
+
+### [中枢神経に炎症が起こる病気『視神経脊髄炎スペクトラム障害・NMOSD』を解説「原因不明の視力低下や手足のしびれが続いたらすぐに受診を」 - ニッポン放送 NEWS ONLINE](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QNERsTWd2dXhpeHUwMDd5NVQwSXRmWXhmSE9BWDg5NzVIajFXZTdXSGJ6VmppZ0hONHdxSGJ2MnptWXdTNWhkbXFIMFg?oc=5)
+
+2026-12-24
+
+出典: [ニッポン放送 NEWS ONLINE](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QNERsTWd2dXhpeHUwMDd5NVQwSXRmWXhmSE9BWDg5NzVIajFXZTdXSGJ6VmppZ0hONHdxSGJ2MnptWXdTNWhkbXFIMFg?oc=5)
+
+---
 
 ### [「第3回国際NMOSDサミット」開催レポート――「伝える」ことで広がるNMOSDのつながり(Medical Note)](https://news.yahoo.co.jp/articles/658d90b8d2b8dc411f3fc3b4b3fc829ce409f9f7?source=rss)
 

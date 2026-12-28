@@ -101,16 +101,6 @@ last_modified_at: 2026-12-28
 
 ---
 
-### [寒さは、緊急治療を必要とする5つの危険な神経疾患を引き起こします。](https://news.google.com/rss/articles/CBMigwFBVV95cUxNaDY1S1RWbWNPMEU0cnBoN1laS1dVMmZuWDh3alpaZFdpekVGZ1cwX1pFUlpGMXBTRkkxamFFTGtpSlp3TDJWQjNCc2VJQWdBaWdBOWdwTUJja2VDRFNnT3lUVVRTX2tQT3drVFlaMHdYSzJrWFVrRzdkX2JPcUlNN0FEYw?oc=5)
-
-2026-12-26 <span class="news-indication-tag">高血圧</span>
-
-<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxNaDY1S1RWbWNPMEU0cnBoN1laS1dVMmZuWDh3alpaZFdpekVGZ1cwX1pFUlpGMXBTRkkxamFFTGtpSlp3TDJWQjNCc2VJQWdBaWdBOWdwTUJja2VDRFNnT3lUVVRTX2tQT3drVFlaMHdYSzJrWFVrRzdkX2JPcUlNN0FEYw?oc=5)
-
----
-
 ### [厳しい寒さが続く中、注意すべき5つの危険な神経疾患について警告が出されています。](https://news.google.com/rss/articles/CBMikAFBVV95cUxOaS1JSjQxVWNsZmZHRVgyemRydHVHR2tEaTJ3N2ltSUZJc0dmNUZzMmtlSE5fNVBYR1l6YXd0Z1FnYkd5Um80UlFudXN3WkVROU9yeGJmcGJaOEgtR21leVJnajYzVTViWmNORy1leEFkcTYxOUdPU3dtUThGemdXSmtaVnQ4MEJDLTVsSVdUd2w?oc=5)
 
 2026-12-25 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">心筋梗塞</span>
@@ -538,6 +528,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQNG8xbGZvcjVmdVY4U1h2MmRsTlhORmFQYXRmSy00SVBwMXZqUHM2elR6VUd6VkpoUGJPSThrWTMzX1FpTDBFOVM5VVd0Y2Z1aVVYdTNnRUtBSXNiaklMaXVOdDVyaTZNMTdUNmZvTTJtcE1pS1ZtTjNhZlFXRWNqNmhjbVV6aWJWMjlhSzkyVXpYM2V4dFIxYlFweFk?oc=5)
+
+---
+
+### [ストレスで血糖値が上がるのはなぜ？ 『糖尿病』治療で心の負担にも目を向けたい理由を医師が解説(メディカルドック)](https://news.yahoo.co.jp/articles/139db2f3c7d6dd1cebe20da4920971b552ca28ee?source=rss)
+
+2026-12-09 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/139db2f3c7d6dd1cebe20da4920971b552ca28ee?source=rss)
 
 ---
 

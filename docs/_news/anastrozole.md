@@ -39,6 +39,16 @@ last_modified_at: 2026-12-28
 
 ## 関連ニュース（50 件）
 
+### [ブロードウェイのベテランたち、血液がん研究のためにブレット・ハンナ＝シャフォードを追悼するハーフマラソンに参加](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOTFaYmtoYUkwdmNHR2ZObTNtMVJZalozYS1CNk16ai0xczRNTFNpYzUzdm9GaGpTYlBDRXNEREpsUTA1V1g4eE81bmxZVmZGSmpramNoUGVubXJMdjdIMkJ3QlVhakxpQ2d2QVJaZWk3NEswdWhzOC11c29mZkN3eXZEMnlmZlY1em03NThVT0JBYjVxeFhETWNDYTlUenpMWFJneTN1MkF5LThZbnUyRVgyMnl0aER1MWx6YXhicjZzTkNkR3l6TnpES1FJUkk2dlQ2ZmNqaFFhblgySEJYUU1zXzE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">血液がん</span>
+
+<span class="news-basis">対応：「血液がん」→ 予測適応症「monocytic leukemia」（L5）</span>
+
+出典: [BroadwayWorld](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOTFaYmtoYUkwdmNHR2ZObTNtMVJZalozYS1CNk16ai0xczRNTFNpYzUzdm9GaGpTYlBDRXNEREpsUTA1V1g4eE81bmxZVmZGSmpramNoUGVubXJMdjdIMkJ3QlVhakxpQ2d2QVJaZWk3NEswdWhzOC11c29mZkN3eXZEMnlmZlY1em03NThVT0JBYjVxeFhETWNDYTlUenpMWFJneTN1MkF5LThZbnUyRVgyMnl0aER1MWx6YXhicjZzTkNkR3l6TnpES1FJUkk2dlQ2ZmNqaFFhblgySEJYUU1zXzE?oc=5)
+
+---
+
 ### [セルトリオン、「トルキシマ」の日本製造販売承認を取得…固形がんを超え血液がんまで製品ラインナップを拡充](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1yaHEwOGltTS1obmszOGtVSUI4Q0RWOTQ3dTVzaXZqM0M1Tzd4dEpQSGtXMFVHNXN3MlMxbXZyX3ctLWUxVnhxMUxHczN1dFUxU0UwZDh4Zk5WQjRG?oc=5)
 
 2026-12-28 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">血液がん</span>
@@ -159,6 +169,16 @@ last_modified_at: 2026-12-28
 
 ---
 
+### [血液がん治療薬の世界市場（2026年～2032年）、市場規模（標的療法、化学療法、免疫療法、その他）・分析レポートを発表](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9BYlFncU5oSmFkd3dvbXhTV2ZKcTlVRWI5QVV2VGVUYUw1TTB2c1RERFR2MlFCbjhMSlNXOGVZX1A3QmZtUU1v?oc=5)
+
+2026-12-27 <span class="news-indication-tag">血液がん</span>
+
+<span class="news-basis">対応：「血液がん」→ 予測適応症「monocytic leukemia」（L5）</span>
+
+出典: [Newscast.jp](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9BYlFncU5oSmFkd3dvbXhTV2ZKcTlVRWI5QVV2VGVUYUw1TTB2c1RERFR2MlFCbjhMSlNXOGVZX1A3QmZtUU1v?oc=5)
+
+---
+
 ### [上島竜兵さん妻・広川ひかる、乳がん手術から4年…定期健診の結果を報告「昨日は、乳腺外来へ行って来ました」](https://news.google.com/rss/articles/CBMib0FVX3lxTE9Uc0VxYnlqejllTGtKRTZEb3gtcWxqUFFpeTQwZzdfSGd5WmlhV3UyNGc1aWJwcTdJOGNvRFIxRG13Q2tTMVVBLTFBRmlSZ2V5MjRfZ0tFNUZkOWFVZHpZT1QteG96RjI4OWRkTlVfYw?oc=5)
 
 2026-12-26 <span class="news-indication-tag">乳がん</span>
@@ -256,6 +276,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「白血病」→ 予測適応症「monocytic leukemia」（L5）</span>
 
 出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiekFVX3lxTE1scFRmRnQtbjlEOU1obkotQXJiTFlGZlpxVXljRzJJREc2WURvOS1RUE1QWDRZeEtzQ25zRFlJTkpxejhHVWdWWFV6VWJVN1hRT3VQU3dfQzZJSzl6MGtvcWo5WmdkUnRDVi1GMlBiZjYwNXd1Y184Z0Z30gF_QVVfeXFMTXZuRDFkSFAwYWRYNXo4YTNNLV9JcnJUMlRNQnR6RDNYMkJBWlhnZVNKenhXbW1CUTM1YkpqZmhkZXBmMXBzRXFIcllmZTd1UDJYSXBqRHBmWjcyWFlidXR2T21ReFVPWVBxVGwzRk03cURveUdyTDBHcGc0WjhCaw?oc=5)
+
+---
+
+### [金曜5時台 ニュース・気象情報/たより神奈川/きょうは何の日/血液がん - マイあさ!](https://news.google.com/rss/articles/CBMickFVX3lxTFBOcnA0U2o2LW9GeUdlVkFzc185RFMzcTdjT09iRTJCdkM4Q3cwU3E1RE53WFluODNvQmpKSmtBcGlqSTZzWVNadXB2blg1bFdYQXJlbzIzazNQR0ltOFJ6MWhmTUJJd3llak1kdTBvc0R3Zw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">血液がん</span>
+
+<span class="news-basis">対応：「血液がん」→ 予測適応症「monocytic leukemia」（L5）</span>
+
+出典: [NHK](https://news.google.com/rss/articles/CBMickFVX3lxTFBOcnA0U2o2LW9GeUdlVkFzc185RFMzcTdjT09iRTJCdkM4Q3cwU3E1RE53WFluODNvQmpKSmtBcGlqSTZzWVNadXB2blg1bFdYQXJlbzIzazNQR0ltOFJ6MWhmTUJJd3llak1kdTBvc0R3Zw?oc=5)
 
 ---
 
@@ -506,36 +536,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/8d8a7ab4beee3694261a3e85fc1b535d2868f70b?source=rss)
-
----
-
-### [「急性リンパ性白血病」の初期症状は何に似ている？見逃しやすい“出血のサイン”も解説 (2026年12月22日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5laTlZVjc2THB4RmZzQlNyTk8tajllTXVRNXRRVUJ2Zng5OTkzQ2dINGRYYUVKUUZQSjNCZTBNM3EzNDFTWG5hdzVsUEkwTmpqRXFmLUJINTE1WHFubWc?oc=5)
-
-2026-12-22 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 予測適応症「monocytic leukemia」（L5）</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5laTlZVjc2THB4RmZzQlNyTk8tajllTXVRNXRRVUJ2Zng5OTkzQ2dINGRYYUVKUUZQSjNCZTBNM3EzNDFTWG5hdzVsUEkwTmpqRXFmLUJINTE1WHFubWc?oc=5)
-
----
-
-### [台湾の華上生医、来年1月下旬に上櫃へ 仮条件30台湾ドル 乳癌新薬の売上高は前年比10倍超 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE5kM0RPZ1lYVW80MmpQdHdwNnBzeU9rX2xnaS1HeWZkZzlDV0lVbU5EYzZ2RURUM0RSUVVWb0ttbTJ4bEVXaGpyemxndTdVdGNBMlhPeXUwRVhSUTFDbHFFT2ljZ3FDVENDTmgwb3FUQ2pQSnhl?oc=5)
-
-2026-12-22 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
-
-出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE5kM0RPZ1lYVW80MmpQdHdwNnBzeU9rX2xnaS1HeWZkZzlDV0lVbU5EYzZ2RURUM0RSUVVWb0ttbTJ4bEVXaGpyemxndTdVdGNBMlhPeXUwRVhSUTFDbHFFT2ljZ3FDVENDTmgwb3FUQ2pQSnhl?oc=5)
-
----
-
-### [遺伝性がん、出産への選択 着床前診断を考える患者も 情報提供の在り方課題](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlc2FtVXVPR3hBYjZLbnFoMkdTOG40aUlVa3Z0cEdNQTlzeVFfdkVMSmhpRlotNXVQbHl6YzJxMFV6R1FvYm5Zd0x1VQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
-
-出典: [47NEWS](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlc2FtVXVPR3hBYjZLbnFoMkdTOG40aUlVa3Z0cEdNQTlzeVFfdkVMSmhpRlotNXVQbHl6YzJxMFV6R1FvYm5Zd0x1VQ?oc=5)
 
 ---
 

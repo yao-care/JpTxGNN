@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "偏頭痛 (migraine) 関連ニュース"
+title: "片頭痛 (migraine) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "偏頭痛 (migraine) に関する健康ニュース。ニュース 13 件、関連医薬品 3 件。"
+description: "片頭痛 (migraine) に関する健康ニュース。ニュース 16 件、関連医薬品 3 件。"
 permalink: /news/migraine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-28
 ---
 
-# 偏頭痛 (migraine) 関連ニュース
+# 片頭痛 (migraine) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="偏頭痛 (migraine) に関するニュースは？">
-<strong>偏頭痛 (migraine)</strong> には現在 <strong>13 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<p class="key-answer" data-question="片頭痛 (migraine) に関するニュースは？">
+<strong>片頭痛 (migraine)</strong> には現在 <strong>16 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「偏頭痛」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「片頭痛」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -32,13 +32,37 @@ last_modified_at: 2026-12-24
 </ul>
 </div>
 
-## 関連ニュース（13 件）
+## 関連ニュース（16 件）
+
+### [「健康ジャーナル」Vol.13 片頭痛 福島赤十字病院脳神経内科部 主任部長 中村耕一郎先生](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mYVlJTlp5VGN1T2ZKenlCczgxVi16ZXVycUMzSDk0SEJpMFNlMzJHazR1RVZaYTdYTVJxS1g1MEZSTW11UXlKU3hDRzhfSDBaV1FoVk10dXFRcjdMYkRvcXU0OHFXdnVP?oc=5)
+
+2026-12-26
+
+出典: [福島民友新聞社](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mYVlJTlp5VGN1T2ZKenlCczgxVi16ZXVycUMzSDk0SEJpMFNlMzJHazR1RVZaYTdYTVJxS1g1MEZSTW11UXlKU3hDRzhfSDBaV1FoVk10dXFRcjdMYkRvcXU0OHFXdnVP?oc=5)
+
+---
 
 ### [「いつもの偏頭痛だろ」ズキッ、ズキッ…いつもと違う頭痛に襲われ顔面蒼白の妻。病院に行きたいから次女を見てほしいと頼んだら、夫の対応に言葉を失った理由](https://news.google.com/rss/articles/CBMickFVX3lxTE5kdjRaR0lFQUxPNF94YTBka0ViTDhlUTkwNW93S29IaUZJODZUWDlmejl0V2h5QXBXa1c4MXJsVXN5OGNiZmtyUjJJYl9VQUN6eFFld3B6MnJic1VqZ1JXRkFQQm9JZjhvRGFTUDRBOE9zZw?oc=5)
 
 2026-12-24
 
 出典: [ウーマンエキサイト](https://news.google.com/rss/articles/CBMickFVX3lxTE5kdjRaR0lFQUxPNF94YTBka0ViTDhlUTkwNW93S29IaUZJODZUWDlmejl0V2h5QXBXa1c4MXJsVXN5OGNiZmtyUjJJYl9VQUN6eFFld3B6MnJic1VqZ1JXRkFQQm9JZjhvRGFTUDRBOE9zZw?oc=5)
+
+---
+
+### [【闘病】いつもの頭痛だと思ったら意識を失い救急搬送 『くも膜下出血』で開頭手術](https://news.google.com/rss/articles/CBMifkFVX3lxTE9UbFJTVXFFcjV5TGtxazlPb0pneUtkMHFUY1VNdjdyaEdVXzJCUFB6SVp4RnJzM3JVZ053bWcxRS1OSkczQThVMWM5d1dXWjlJQ21nS081bWthM3B2dlJNR3I3U1dIVFpZQ0I2MHNSWC1QQVN1c0pOdXY5NEU0UQ?oc=5)
+
+2026-12-23
+
+出典: [メディカルドック](https://news.google.com/rss/articles/CBMifkFVX3lxTE9UbFJTVXFFcjV5TGtxazlPb0pneUtkMHFUY1VNdjdyaEdVXzJCUFB6SVp4RnJzM3JVZ053bWcxRS1OSkczQThVMWM5d1dXWjlJQ21nS081bWthM3B2dlJNR3I3U1dIVFpZQ0I2MHNSWC1QQVN1c0pOdXY5NEU0UQ?oc=5)
+
+---
+
+### [女性の片頭痛に潜む脳血管リスク - Medical Tribune](https://news.google.com/rss/articles/CBMidkFVX3lxTFB2cVdKZlpwc01hbDRmcW9SZ1Izb2w1eU9wb0lIYTJVN2FYTXdGY01YQVhxSk5HZTIwRmRqNExuSjZGSUJzSFotME9xQVJTajBkNlhzMGc3V3dLNy05MnJ0SzdaV2oybEJ6RWJOenF1UENtZ21STVE?oc=5)
+
+2026-12-22
+
+出典: [Medical Tribune](https://news.google.com/rss/articles/CBMidkFVX3lxTFB2cVdKZlpwc01hbDRmcW9SZ1Izb2w1eU9wb0lIYTJVN2FYTXdGY01YQVhxSk5HZTIwRmRqNExuSjZGSUJzSFotME9xQVJTajBkNlhzMGc3V3dLNy05MnJ0SzdaV2oybEJ6RWJOenF1UENtZ21STVE?oc=5)
 
 ---
 

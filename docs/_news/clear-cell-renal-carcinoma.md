@@ -3,9 +3,9 @@ layout: default
 title: "腎臓がん (clear cell renal carcinoma) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "腎臓がん (clear cell renal carcinoma) に関する健康ニュース。ニュース 11 件、関連医薬品 1 件。"
+description: "腎臓がん (clear cell renal carcinoma) に関する健康ニュース。ニュース 14 件、関連医薬品 1 件。"
 permalink: /news/clear-cell-renal-carcinoma/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-28
 ---
 
 # 腎臓がん (clear cell renal carcinoma) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="腎臓がん (clear cell renal carcinoma) に関するニュースは？">
-<strong>腎臓がん (clear cell renal carcinoma)</strong> には現在 <strong>11 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>腎臓がん (clear cell renal carcinoma)</strong> には現在 <strong>14 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,37 @@ last_modified_at: 2026-12-24
 </ul>
 </div>
 
-## 関連ニュース（11 件）
+## 関連ニュース（14 件）
+
+### [三原綱木さん死去、80歳 腎臓がんのため 「ジャッキー吉川とブルーコメッツ」でギタリスト NHK紅白歌合戦で指揮](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0yQlZUS1pmVUtsYzZRakNFOVdma3Qxd1hSNk93WWp6bllaMERQVmNuRURhUG9mUWZBaFp5XzVkbGJPdk9nT2pOZFdWVTh4UExJNWRnOXRETnVILXdJNGc?oc=5)
+
+2026-12-25
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0yQlZUS1pmVUtsYzZRakNFOVdma3Qxd1hSNk93WWp6bllaMERQVmNuRURhUG9mUWZBaFp5XzVkbGJPdk9nT2pOZFdWVTh4UExJNWRnOXRETnVILXdJNGc?oc=5)
+
+---
 
 ### [がん：腎臓がんにおける腫瘍–CAF–T細胞クロストークを再現する腫瘍アセンブロイド - Nature Asia](https://news.google.com/rss/articles/CBMimgRBVV95cUxPMXZXNzBPaDRreUQ4UE9KeEtLQ1U5UVBNdTYwcVgwcEVmZ1N4N3FqRlhPZ0NLREdjaEoxei01emQyc05oQklTT3hQakU3UnhjMzBBT0VtWEVBUi05aXRPblZqVU9SMk5ldU9oYTk1RTRaTnQzM1d5a3BmTkpjVVhTaUNCWEYzTEVBNExGLVhFem5xNFdPQm9VbExQQWZrMThXR2lqVmZIMER5WlBTNWMtcHhiT2tBNkVSTXIwWnUwTS03SUg4ZllJZS1LUG12SDNJSEd4SEFiYnBVUmxjUU9xR3hkajlQNHVWZ3NVZjhpeUxMNk13NGxHQ2R3WjhOdkdqbGJudFE4TDlSaE9RZ2tXVFZEb19iazJOeVVsSHBnOFRpSkhoLWNrb0VHNTFpZ01pUFI5RmxneDdwR1dCTEVuUFoxa0EzaGcyVkZBbThXZjJCTTNSa2pBS191X3laVkVCS0FNYzFqZ1VLM1N6T3dINGpFWkRtb0o3LThaWnU3ZnNPaXdlS256dFI0azNKdWgxdWRlRThiTHpuQkFzMzk5ZVpDalZUaC1ycEZnQ1Q5ZE9iTjZlRDM3Yll4UmtwSWw5RHBBVnNaVWRPTkdleXJaMzl6Z05ZMFktR3J1Z1hXYjZoclNqTmEzN2NBcVhTSGVGSW5GSE10Ym5DRllKNFJaVXc0RHVxR2kzT1JzRHVCaERMS3liRkNOamRR?oc=5)
 
 2026-12-24
 
 出典: [Nature Asia](https://news.google.com/rss/articles/CBMimgRBVV95cUxPMXZXNzBPaDRreUQ4UE9KeEtLQ1U5UVBNdTYwcVgwcEVmZ1N4N3FqRlhPZ0NLREdjaEoxei01emQyc05oQklTT3hQakU3UnhjMzBBT0VtWEVBUi05aXRPblZqVU9SMk5ldU9oYTk1RTRaTnQzM1d5a3BmTkpjVVhTaUNCWEYzTEVBNExGLVhFem5xNFdPQm9VbExQQWZrMThXR2lqVmZIMER5WlBTNWMtcHhiT2tBNkVSTXIwWnUwTS03SUg4ZllJZS1LUG12SDNJSEd4SEFiYnBVUmxjUU9xR3hkajlQNHVWZ3NVZjhpeUxMNk13NGxHQ2R3WjhOdkdqbGJudFE4TDlSaE9RZ2tXVFZEb19iazJOeVVsSHBnOFRpSkhoLWNrb0VHNTFpZ01pUFI5RmxneDdwR1dCTEVuUFoxa0EzaGcyVkZBbThXZjJCTTNSa2pBS191X3laVkVCS0FNYzFqZ1VLM1N6T3dINGpFWkRtb0o3LThaWnU3ZnNPaXdlS256dFI0azNKdWgxdWRlRThiTHpuQkFzMzk5ZVpDalZUaC1ycEZnQ1Q5ZE9iTjZlRDM3Yll4UmtwSWw5RHBBVnNaVWRPTkdleXJaMzl6Z05ZMFktR3J1Z1hXYjZoclNqTmEzN2NBcVhTSGVGSW5GSE10Ym5DRllKNFJaVXc0RHVxR2kzT1JzRHVCaERMS3liRkNOamRR?oc=5)
+
+---
+
+### [20－30代の痛風患者、腎臓がん・膀胱がんリスク高く](https://news.google.com/rss/articles/CBMigAFBVV95cUxOWG1jalU4WU1GYmJaLU9fRmRuRXZZNmt5UHBod0wyZGpoWEMzRXNlQ0FoQXJCSHhWR0N6bU1IWUp2bENNOVVGNzhrUnpNbHU3Z2ZnWkN5cDI2YURWeWpHRUtKVzRNdF9vUklRak05MEhwZHg0TGpQSGNPTjhwZjNpbA?oc=5)
+
+2026-12-23
+
+出典: [조선일보](https://news.google.com/rss/articles/CBMigAFBVV95cUxOWG1jalU4WU1GYmJaLU9fRmRuRXZZNmt5UHBod0wyZGpoWEMzRXNlQ0FoQXJCSHhWR0N6bU1IWUp2bENNOVVGNzhrUnpNbHU3Z2ZnWkN5cDI2YURWeWpHRUtKVzRNdF9vUklRak05MEhwZHg0TGpQSGNPTjhwZjNpbA?oc=5)
+
+---
+
+### [【名医の系譜VI】（７）世界初の発見 岡田茂 岡山大第一病理学講座教授（上） 鉄が腎臓がん引き起こす](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jb2piT0JsU01LSUZuQTRBYkRvMzgwMmRDTTFrdXpZSXlVY3cwdmZSb2Rsbnh6TTZNM2l1b3pHNjFfVDNQak1mYXVIMUplU2pwVXc?oc=5)
+
+2026-12-22
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jb2piT0JsU01LSUZuQTRBYkRvMzgwMmRDTTFrdXpZSXlVY3cwdmZSb2Rsbnh6TTZNM2l1b3pHNjFfVDNQak1mYXVIMUplU2pwVXc?oc=5)
 
 ---
 

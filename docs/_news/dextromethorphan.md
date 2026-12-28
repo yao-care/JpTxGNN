@@ -39,6 +39,16 @@ last_modified_at: 2026-12-28
 
 ## 関連ニュース（50 件）
 
+### [乳幼児における肺炎球菌感染症による危険な合併症に関する警告。](https://news.google.com/rss/articles/CBMiigFBVV95cUxQOC1ISUdUbFVsMVNVYWY3TENUNnpWWDhQOGt1QUxmUHk4R2RkOHhFU1VqeDU0YlpERHBFV3E4UUlFX1FPRUVBNTNrR3Q3ZS02M0ZUMnVlVzZiMWpCdzkyUUxhcVBHUENWZ1RtOG52dXpzeVRZcDMzMnRmalNDMHczWGNwZk8yRGRtQ2c?oc=5)
+
+2026-12-28 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxQOC1ISUdUbFVsMVNVYWY3TENUNnpWWDhQOGt1QUxmUHk4R2RkOHhFU1VqeDU0YlpERHBFV3E4UUlFX1FPRUVBNTNrR3Q3ZS02M0ZUMnVlVzZiMWpCdzkyUUxhcVBHUENWZ1RtOG52dXpzeVRZcDMzMnRmalNDMHczWGNwZk8yRGRtQ2c?oc=5)
+
+---
+
 ### [風邪だと思っていたら… 38歳でバセドウ病と診断された夫へ、妻はどう対応した？【著者インタビュー】(ダ・ヴィンチWeb)](https://news.yahoo.co.jp/articles/39889a8a9acbc4f42e252ccbac4dd045c8f658b2?source=rss)
 
 2026-12-27 <span class="news-indication-tag">風邪</span>
@@ -66,6 +76,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
 
 出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE15MjRlQVktT0Y4UUswanFXWmpsMTNwS0RWVUl2TTd5SktuSERNeGVFc3hIeUI0TGVXV1dJUGhlUWlZVTFoRmZoZUY5T21zMi1EdGNtOHlNVDJGalFySGFPejc2eER6bTZSeG9KMERB?oc=5)
+
+---
+
+### [【女医のお部屋】マイコプラズマ肺炎・前編 高齢の方が感染するイメージですが圧倒的に多い世代は…](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uNVhSczhrLWV6NWV2SW1LRUE5VzVicFZyTWMtUzI4a0pNeU5FR0lRM1hqMjZrQmhGOV8tMUc5bEJKLXNNZ3pMMjFqMFZYTXpzekowZWlmaDhrMHJr?oc=5)
+
+2026-12-27 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [東スポWEB](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uNVhSczhrLWV6NWV2SW1LRUE5VzVicFZyTWMtUzI4a0pNeU5FR0lRM1hqMjZrQmhGOV8tMUc5bEJKLXNNZ3pMMjFqMFZYTXpzekowZWlmaDhrMHJr?oc=5)
 
 ---
 
@@ -516,26 +536,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBiZ3M1akhSSjV1WVVuVEtjOFdBdE5iTjJWUnJ6YWFXcVJpd1ZENkI3cmg0eXpkMEx4U1BjZVo1bVA1N3NDY2Y0Yko0SHhROXhYdEZIdW1nRFBvLWVRVkc3WlZKRUJCQkJ1WU1mS29IWWZScWptVlJXMUhGN1o1eVU?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0tTThBd3J3ZEc2akhyV1libVdKeTF4ZGZYQUc2eTllbnBXT3BJblNEbXJGR1JTMVFKOVRGYS1lT1huamwyeVcyZ2FQWl9oUWxIbnNkU0dYRzcxMjVES0JZ?oc=5)
-
----
-
-### [インフルエンザが気になる季節に！50代から始めたい冷え対策「4つの温活習慣」(HALMEK up)](https://news.yahoo.co.jp/articles/3a967e89431e35584e2af9a09102e10c5a8840c4?source=rss)
-
-2026-12-18 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/3a967e89431e35584e2af9a09102e10c5a8840c4?source=rss)
-
----
-
-### [高齢者の肺炎球菌ワクチン定期接種が変わった！ - Medical Tribune](https://news.google.com/rss/articles/CBMiekFVX3lxTFBpY241TmpNbEVhMngtWnNOWDluV0thV3o3UWQ0bzRTOXlUOU85WUlwb0ozV0hxZDlGOEwxazVNQjF0ckJvN0tBb29BSGxERFV3U0h3eWZ1ZDJBUUF0RDhmSWI4YWlONEdZcGlMZzZsTTZ6OEZLdVVKd21B?oc=5)
-
-2026-12-18 <span class="news-indication-tag">肺炎</span>
-
-<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
-
-出典: [Medical Tribune](https://news.google.com/rss/articles/CBMiekFVX3lxTFBpY241TmpNbEVhMngtWnNOWDluV0thV3o3UWQ0bzRTOXlUOU85WUlwb0ozV0hxZDlGOEwxazVNQjF0ckJvN0tBb29BSGxERFV3U0h3eWZ1ZDJBUUF0RDhmSWI4YWlONEdZcGlMZzZsTTZ6OEZLdVVKd21B?oc=5)
 
 ---
 

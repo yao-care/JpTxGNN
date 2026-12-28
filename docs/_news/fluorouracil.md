@@ -94,16 +94,6 @@ last_modified_at: 2026-12-28
 
 ---
 
-### [進行した大腸がんで闘病したり、亡くなったりするのを避けるには、毎年の便潜血検査に内視鏡検査…利用できる医療体制はあるのだから](https://news.google.com/rss/articles/CBMibkFVX3lxTE12MXI3MkNhMHdMbE94dEV2cUFjZklVdkNEUGFuVnVXT0pOWDZQTmpCSDJ6cFRhaHpRT1dnRURUZmV1NWUzb3dOQTM2MngxVmlwaGw1NmRDaHJEN09oZW95V2FiMXBNN1dtXzFoT0hB?oc=5)
-
-2026-12-27 <span class="news-indication-tag">大腸がん</span> <span class="news-indication-tag">肝臓がん</span>
-
-<span class="news-basis">対応：「肝臓がん」→ 予測適応症「liver sarcoma」（L5）</span>
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMibkFVX3lxTE12MXI3MkNhMHdMbE94dEV2cUFjZklVdkNEUGFuVnVXT0pOWDZQTmpCSDJ6cFRhaHpRT1dnRURUZmV1NWUzb3dOQTM2MngxVmlwaGw1NmRDaHJEN09oZW95V2FiMXBNN1dtXzFoT0hB?oc=5)
-
----
-
 ### [上島竜兵さんを失った直後に乳がんに 妻・広川ひかるの日々に迫る](https://news.google.com/rss/articles/CBMib0FVX3lxTFBzME1xNlZLbmxTblhzTGVWM0s4VzdwaWt5clFhX1gybU16dUtuU0dvbEhKc0JWc2lvMEw2R3FNdGRjaEc1ak44WS1PMUF3MzRNdzJjQ2xHclAxUHpWYkVybmJlQnEtM3l1TnRxOUxyVQ?oc=5)
 
 2026-12-27 <span class="news-indication-tag">乳がん</span>
@@ -454,6 +444,16 @@ last_modified_at: 2026-12-28
 
 ---
 
+### [5位は肝臓がん､2位は大腸がん…現役医師が解説｢日本人の命を奪うがん｣ワースト5で唯一増え続けている部位](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9meVAxOXktM2lYRlNHb0FfTU96SE8yS3NZREEwYzVJcW9kZDhzeW83VlVfXy1JY1AzbWQ0bUZDSXlfX1M2TUFFUlVta25jSFNhcklMVw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肝臓がん</span> <span class="news-indication-tag">大腸がん</span>
+
+<span class="news-basis">対応：「肝臓がん」→ 予測適応症「liver sarcoma」（L5）</span>
+
+出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9meVAxOXktM2lYRlNHb0FfTU96SE8yS3NZREEwYzVJcW9kZDhzeW83VlVfXy1JY1AzbWQ0bUZDSXlfX1M2TUFFUlVta25jSFNhcklMVw?oc=5)
+
+---
+
 ### [5位は肝臓がん､2位は大腸がん…現役医師が解説｢日本人の命を奪うがん｣ワースト5で唯一増え続けている部位](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JcW45TnZHWWJUYmhsbXB1b2VyU29QV3R5a1pISGlsejV3cml5Nk40OUdUWVF1Z19PVXBJSm1WOURES09ia2xuOWhPYl9SWDNfUXdYeWJ6dkxodC15bGozakNtNXh6VWtmd0VRYzVnSVF1a3NPVF96STdia1R5RHc?oc=5)
 
 2026-12-23 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肝臓がん</span> <span class="news-indication-tag">大腸がん</span>
@@ -504,6 +504,16 @@ last_modified_at: 2026-12-28
 
 ---
 
+### [喫煙も飲酒もしない若い男性が、食道がんの初期段階の病変を5つ同時に発見した。](https://news.google.com/rss/articles/CBMixAFBVV95cUxNUXNpMHV1azFxdF9pZDdXcGlSVmdOcnNSSE9YeTJ0emxIZkpGRjRzOXdkLVNNWmFZdVlPbUNiaHVMdGtwT0owdmFVZTJQaXZ6dHE2VWFaNWwzX0lrR1BUWWg3ZEVGcHVMRW5XQmpjRkdFYV9wcDJkWmNLS3VHTVZOSTlLbTBUa3NqRlZpd01lLXh5eDFoZmJvM0xVYzA0MndBSlZFbDlyWGNNU3lyREdHSmYzX1NPT2d6SUJNdHVNXy1UV1RT?oc=5)
+
+2026-12-23 <span class="news-indication-tag">食道がん</span>
+
+<span class="news-basis">対応：「食道がん」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMixAFBVV95cUxNUXNpMHV1azFxdF9pZDdXcGlSVmdOcnNSSE9YeTJ0emxIZkpGRjRzOXdkLVNNWmFZdVlPbUNiaHVMdGtwT0owdmFVZTJQaXZ6dHE2VWFaNWwzX0lrR1BUWWg3ZEVGcHVMRW5XQmpjRkdFYV9wcDJkWmNLS3VHTVZOSTlLbTBUa3NqRlZpd01lLXh5eDFoZmJvM0xVYzA0MndBSlZFbDlyWGNNU3lyREdHSmYzX1NPT2d6SUJNdHVNXy1UV1RT?oc=5)
+
+---
+
 ### [乳がん経験者が始めた患者支援の取り組みが、学会の優秀演題を受賞！「患者コミュニティ×病院」で取り組む乳房再建ピアサポートプログラムが表彰](https://news.google.com/rss/articles/CBMidkFVX3lxTE5MeWZqRGVWdzlxRjduZFh5STQxUXFZWUV4SnhtMXNwSjJfTjJhMzVNNWtTMDN6cVdXeWZRT0MzUHdaZUdReEVUQ2ZCYWdLeUd5ZkpLNmZENmZvWUJRZTEwMEMwaEIyaFlmNGkxcFJuZ3NvWnZ6d2c?oc=5)
 
 2026-12-23 <span class="news-indication-tag">乳がん</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [WEBザテレビジョン](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PSkwxVndrMGRocjhxMUVybko2cFAwUzBveGtidV9lZE5KaXJaZHR2X0RxWVQtaXlBaWQ5TlpoTzUyVmhwNDdXMzFXLU5sVU83NVN0OWpILWRzUQ?oc=5) · [WEBザテレビジョン](https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yYXN1SldHZjJxekQzanVyemR3UF84X3pTdHRMWlVYZ0xhMHBJb1h3Q3I2YWFtT2YxaTVQdm05RVJfWlJtSDFvRElCc0ctR3lBcmZyMjc5RTY1UQ?oc=5) · [WEBザテレビジョン](https://news.google.com/rss/articles/CBMiWkFVX3lxTE11OXQ3X254S1RuMnNnMWxnOTd6RFlBWTZfb1BxTUdVRUI3elVtSW5YOEdVdkZodkFyN2FQLWxUb0NXR2Y1N043QnJwMkY1c0Y1T2hQTHVLd0R1Zw?oc=5)
-
----
-
-### [乳がん経験者が始めた患者支援の取り組みが、学会の優秀演題を受賞！「患者コミュニティ×病院」で取り組む乳房再建ピアサポートプログラムが表彰](https://news.google.com/rss/articles/CBMiWkFVX3lxTE91d3pMa3ZzMG1EMV9mbWZBakswRjVSY2Q3OUdLbXFaMy13RnFiMnBON3dNLVVBUGx4ZnVqTVFkZEZvazVJOGxLV2hPNjhCVmZHT1lmbGdCZUV0QQ?oc=5)
-
-2026-12-23 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [オリコンニュース](https://news.google.com/rss/articles/CBMiWkFVX3lxTE91d3pMa3ZzMG1EMV9mbWZBakswRjVSY2Q3OUdLbXFaMy13RnFiMnBON3dNLVVBUGx4ZnVqTVFkZEZvazVJOGxLV2hPNjhCVmZHT1lmbGdCZUV0QQ?oc=5)
 
 ---
 

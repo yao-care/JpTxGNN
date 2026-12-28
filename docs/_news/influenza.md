@@ -56,6 +56,14 @@ last_modified_at: 2026-12-28
 
 ---
 
+### [抗インフルエンザ薬耐性株サーベイランス 2026年12月25日](https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG9yTUlEMTFHTHM3Nk01Y1ZDaTRaY3J0UEFJY0FwMlN1SGZuUzVpMk1CV3B2ZThfWG1rbUsyLWdySExmYkROSjJmc2JDNTdKUGhRMF9YbUQycGxidHB4QmxlbU02NWpZQXZyYkJNNTlzT3JUQWU5NDRrWjhLS19KcHBWUVZfTE1FQ1BxRG1nVXpMSWJycExualhaWVJLRHVtd2lKalRnaGUtQ0NyMWdQZDRxNm1fbkRE?oc=5)
+
+2026-12-25
+
+出典: [国立健康危機管理研究機構](https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG9yTUlEMTFHTHM3Nk01Y1ZDaTRaY3J0UEFJY0FwMlN1SGZuUzVpMk1CV3B2ZThfWG1rbUsyLWdySExmYkROSjJmc2JDNTdKUGhRMF9YbUQycGxidHB4QmxlbU02NWpZQXZyYkJNNTlzT3JUQWU5NDRrWjhLS19KcHBWUVZfTE1FQ1BxRG1nVXpMSWJycExualhaWVJLRHVtd2lKalRnaGUtQ0NyMWdQZDRxNm1fbkRE?oc=5)
+
+---
+
 ### [妊娠29週の女性が、インフルエンザA型による合併症（重度の肺炎を含む）のため、危篤状態に陥っている。](https://news.google.com/rss/articles/CBMinAFBVV95cUxQSFFaZXVhY3NvT01LVENiMl9QcEpkX045MWdDanRsVXJlTXE1SEFBbWM1bjNPOGlUcXVMWXhlbGp2bHVDZ3lub2w1MXFvLVlGVjhfZElBOUVpOUZ4RVdKeFBBVEVmZGNSTmg1dVN0dFhYOF9FdlBSSU5IYmpYaU40Z2psUE0zTTU1OXQ2NGlQNndRcW1IV0RNV0dmeG4?oc=5)
 
 2026-12-25
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-28
 2026-12-13
 
 出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tbDVCOTRiQzZrVXctSFZSenY1X1JJZk55bERERlhpXy1KaXJrTTZ3cFo3NmN3M3VHYWcxekhLYlh4djlfNmc4QXh1QlBsY2ZKcHhoRTZOaE1CaWVIR2c?oc=5)
-
----
-
-### [インフルエンザから早く復活したい。医師の教える「風邪の日に気をつけたい食事と行動」 - Business Insider Japan](https://news.google.com/rss/articles/CBMigwFBVV95cUxORnA3LWJvNXFJQUVrZ2NmQUYzTF9faDRmaFhldEQyc0NCNURCb0pQY3Njcy1KRmxLOEdDMXVDMlNqQWdqcENSQjVyUDBNaDZQNjVxc1pESnAwYkVDeF9zMVVQRV93UjAxbVB2TjRXQXpnbjNUcmF5X05xRDBqbUlEVTQ0RQ?oc=5)
-
-2026-12-13
-
-出典: [Business Insider Japan](https://news.google.com/rss/articles/CBMigwFBVV95cUxORnA3LWJvNXFJQUVrZ2NmQUYzTF9faDRmaFhldEQyc0NCNURCb0pQY3Njcy1KRmxLOEdDMXVDMlNqQWdqcENSQjVyUDBNaDZQNjVxc1pESnAwYkVDeF9zMVVQRV93UjAxbVB2TjRXQXpnbjNUcmF5X05xRDBqbUlEVTQ0RQ?oc=5)
 
 ---
 

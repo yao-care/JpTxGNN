@@ -3,7 +3,7 @@ layout: default
 title: "高血圧 (hypertension) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "高血圧 (hypertension) に関する健康ニュース。ニュース 22 件、関連医薬品 21 件。"
+description: "高血圧 (hypertension) に関する健康ニュース。ニュース 19 件、関連医薬品 21 件。"
 permalink: /news/hypertension/
 last_modified_at: 2026-12-28
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="高血圧 (hypertension) に関するニュースは？">
-<strong>高血圧 (hypertension)</strong> には現在 <strong>22 件</strong>の関連ニュースと 21 件の関連医薬品があります。
+<strong>高血圧 (hypertension)</strong> には現在 <strong>19 件</strong>の関連ニュースと 21 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -50,7 +50,7 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## 関連ニュース（22 件）
+## 関連ニュース（19 件）
 
 ### [「血糖値」だけ見ていませんか？ 糖尿病の人が『高血圧』を放置すると高まる合併症のリスクを医師が解説](https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xWGQxYTRleXFvZ0NIbFZxMW9mYnlHaWFJRU9NVWRhVElybFN4TWZIVFcyZjZMRm93TldDMk1BbHVodVZ2ZldOTFRaeWhoeHNXWkE1bjVFRjZ0OGpv?oc=5)
 
@@ -97,14 +97,6 @@ last_modified_at: 2026-12-28
 2026-12-26
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQm1nOHN4MnZ1Q0stdEFQZ1NtT3RUZkZRYkNGUFRKX1FFNnhaS3R2bjFicnRjd3lMTnFXY3htRFIycF9HYS0wRGJ5UFdrRXQ0ZVZLQkRGVDFydFlUc0lNX0tDUGpxaG5RSzlUYU9OOUpvWWctcFlGd0ZmZVlDWm82MnBnd0w4cGdL?oc=5)
-
----
-
-### [寒さは、緊急治療を必要とする5つの危険な神経疾患を引き起こします。](https://news.google.com/rss/articles/CBMigwFBVV95cUxNaDY1S1RWbWNPMEU0cnBoN1laS1dVMmZuWDh3alpaZFdpekVGZ1cwX1pFUlpGMXBTRkkxamFFTGtpSlp3TDJWQjNCc2VJQWdBaWdBOWdwTUJja2VDRFNnT3lUVVRTX2tQT3drVFlaMHdYSzJrWFVrRzdkX2JPcUlNN0FEYw?oc=5)
-
-2026-12-26
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxNaDY1S1RWbWNPMEU0cnBoN1laS1dVMmZuWDh3alpaZFdpekVGZ1cwX1pFUlpGMXBTRkkxamFFTGtpSlp3TDJWQjNCc2VJQWdBaWdBOWdwTUJja2VDRFNnT3lUVVRTX2tQT3drVFlaMHdYSzJrWFVrRzdkX2JPcUlNN0FEYw?oc=5)
 
 ---
 
@@ -209,22 +201,6 @@ last_modified_at: 2026-12-28
 2026-11-29
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxOZkJLVENFdXlEUTdwT2drbmFvdExzR0ZQdURfUUZEcWhTMi1oaGVjdU42R2QzM1pxOGhrQXd3WVoycTN4Y05fb2VLRGt1cjZUZDRQc051YnZxVEdqVHAwV3hraGZaS1BpZmNqTm5jMlpLUWlfaFg3UVhFWTZ1c3JpdUVubmdNU2QwSlU3blQ5OGdvZE51UXZ0UjhVNWdIR2tD?oc=5)
-
----
-
-### [【最新研究】糖尿病の人が血圧を厳しく下げても「認知症」は減らず “脳の小さな傷み”と高血圧のリスクを医師が解説](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4weFRBX3NSUXpqTU5iX1owc0lmd2VEVVhLQlg0Sk9CaE5WMTNPOFZOSm9EWWNMWk94U3pETXZxY2hscUthY3ZRRTJLZ2dJT3Y5Mm9pS2tlVkFKczVWNDZj?oc=5)
-
-2026-11-28
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4weFRBX3NSUXpqTU5iX1owc0lmd2VEVVhLQlg0Sk9CaE5WMTNPOFZOSm9EWWNMWk94U3pETXZxY2hscUthY3ZRRTJLZ2dJT3Y5Mm9pS2tlVkFKczVWNDZj?oc=5)
-
----
-
-### [女性は閉経でリスク上昇》自覚症状ゼロで進む「慢性腎臓病」の恐怖 見逃してはいけない初期サインと、透析を回避する食事・運動・最新治療（介護ポストセブン](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSlZzOXBQeEU5OW15N2RBYjZjN1hobUtiTllibWV2eEdrMnBBZGFyaVpCMFJhU01fcFlsMEF5NE5DQjhYcGthSGI1NHNaUnA3UGtNU0U4T0hmcXZMUEVTYUZaUUxodWhrN2t6ekxXT2ZlUUg2Wml2VUJMeUJzNF8tcE1EYkthbk9V?oc=5)
-
-2026-11-28
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSlZzOXBQeEU5OW15N2RBYjZjN1hobUtiTllibWV2eEdrMnBBZGFyaVpCMFJhU01fcFlsMEF5NE5DQjhYcGthSGI1NHNaUnA3UGtNU0U4T0hmcXZMUEVTYUZaUUxodWhrN2t6ekxXT2ZlUUg2Wml2VUJMeUJzNF8tcE1EYkthbk9V?oc=5)
 
 ---
 

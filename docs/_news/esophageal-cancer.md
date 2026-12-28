@@ -3,9 +3,9 @@ layout: default
 title: "食道がん (esophageal cancer) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "食道がん (esophageal cancer) に関する健康ニュース。ニュース 4 件、関連医薬品 3 件。"
+description: "食道がん (esophageal cancer) に関する健康ニュース。ニュース 5 件、関連医薬品 3 件。"
 permalink: /news/esophageal-cancer/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-28
 ---
 
 # 食道がん (esophageal cancer) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="食道がん (esophageal cancer) に関するニュースは？">
-<strong>食道がん (esophageal cancer)</strong> には現在 <strong>4 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>食道がん (esophageal cancer)</strong> には現在 <strong>5 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## 関連ニュース（4 件）
+## 関連ニュース（5 件）
+
+### [喫煙も飲酒もしない若い男性が、食道がんの初期段階の病変を5つ同時に発見した。](https://news.google.com/rss/articles/CBMixAFBVV95cUxNUXNpMHV1azFxdF9pZDdXcGlSVmdOcnNSSE9YeTJ0emxIZkpGRjRzOXdkLVNNWmFZdVlPbUNiaHVMdGtwT0owdmFVZTJQaXZ6dHE2VWFaNWwzX0lrR1BUWWg3ZEVGcHVMRW5XQmpjRkdFYV9wcDJkWmNLS3VHTVZOSTlLbTBUa3NqRlZpd01lLXh5eDFoZmJvM0xVYzA0MndBSlZFbDlyWGNNU3lyREdHSmYzX1NPT2d6SUJNdHVNXy1UV1RT?oc=5)
+
+2026-12-23
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMixAFBVV95cUxNUXNpMHV1azFxdF9pZDdXcGlSVmdOcnNSSE9YeTJ0emxIZkpGRjRzOXdkLVNNWmFZdVlPbUNiaHVMdGtwT0owdmFVZTJQaXZ6dHE2VWFaNWwzX0lrR1BUWWg3ZEVGcHVMRW5XQmpjRkdFYV9wcDJkWmNLS3VHTVZOSTlLbTBUa3NqRlZpd01lLXh5eDFoZmJvM0xVYzA0MndBSlZFbDlyWGNNU3lyREdHSmYzX1NPT2d6SUJNdHVNXy1UV1RT?oc=5)
+
+---
 
 ### [祖父は大横綱双葉山 食道がん＆乳がん患った女優 71歳迎えた川中美幸と忘年会「5時間超えの終電間近」](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tYTRsbjc3UVNNaTJlMmlLMFFoek55UXVnMnBDMkhXSlkycTA4SXQ2V3FMekVGOFRfU01iR1hTam5JTk5HdVh4aTNCQkpwQ3RqN1drTHVmLUhZTmFpd3c?oc=5)
 

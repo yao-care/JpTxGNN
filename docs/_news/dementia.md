@@ -32,6 +32,14 @@ last_modified_at: 2026-12-28
 
 ## 関連ニュース（50 件）
 
+### [話し方から年齢を推定する「スピーチクロック」とは｜認知症との関連と、診断にまだ使えない理由](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pbXl0Zm5zUy1fNkN3cjFnMU95eTljS3VIbWtNYklHNEZXd3BFV0RmZWZGSFBDc3JNb1dfU05VYzE4WVJDTHV4OWxfUkdZUjNiVElUZkxWZlpIRU45QmhjcjFwa0JwSWpi?oc=5)
+
+2026-12-28
+
+出典: [innovaTopia](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pbXl0Zm5zUy1fNkN3cjFnMU95eTljS3VIbWtNYklHNEZXd3BFV0RmZWZGSFBDc3JNb1dfU05VYzE4WVJDTHV4OWxfUkdZUjNiVElUZkxWZlpIRU45QmhjcjFwa0JwSWpi?oc=5)
+
+---
+
 ### [「殺してやろうか」から互いに「笑顔」へ─ 認知症ケアを変える魔法の技法「ユマニチュード」がもたらした“驚きの変化”](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNM0xuVHhFZVNUZGNSLWxfaVRpZU9ZNl9FbnRSZy1zenpCUkpCY1J3WEJUNEZYWFUxclJnQlF5UllMQ2hQZ200ZGJEUy1fNEJKbk1ZUTl2aFE0b3pWRDZuMmJubXhURklwcTZHMmR3ZThrNnRHbER6NElFczlEdHJGRExVRC00UFBT?oc=5)
 
 2026-12-27
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-28
 2026-12-09
 
 出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iM0YtZzM2blpGVndBU3RWT1RZZmtPZV9PSFpDMHl2R3FNbTEtbVJ6eUNPc0xPaWN6YldlcVRZV3FoUmZibUxRWkdLOWhucDVQeVJmcTZZYTVadlRzZGVn?oc=5)
-
----
-
-### [「アルツハイマー型認知症」の初期症状は？変化に気づく“3つの場面”を解説！](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWb0t4ZkN4dFJSa290Z3FLMzlvdkZKcEktTGFOMF9lZkVuWHVWS3RxdlExZnBWRFgzYmdGRTNnaTBLUndMTVRLdjZERmxJSXVfQl9NaWRLUmM2d01ROWRJ?oc=5)
-
-2026-12-09
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWb0t4ZkN4dFJSa290Z3FLMzlvdkZKcEktTGFOMF9lZkVuWHVWS3RxdlExZnBWRFgzYmdGRTNnaTBLUndMTVRLdjZERmxJSXVfQl9NaWRLUmM2d01ROWRJ?oc=5)
 
 ---
 

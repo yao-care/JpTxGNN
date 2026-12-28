@@ -3,7 +3,7 @@ layout: default
 title: "呼吸不全 (respiratory failure) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "呼吸不全 (respiratory failure) に関する健康ニュース。ニュース 16 件、関連医薬品 1 件。"
+description: "呼吸不全 (respiratory failure) に関する健康ニュース。ニュース 17 件、関連医薬品 1 件。"
 permalink: /news/respiratory-failure/
 last_modified_at: 2026-12-28
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="呼吸不全 (respiratory failure) に関するニュースは？">
-<strong>呼吸不全 (respiratory failure)</strong> には現在 <strong>16 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>呼吸不全 (respiratory failure)</strong> には現在 <strong>17 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## 関連ニュース（16 件）
+## 関連ニュース（17 件）
+
+### [バクマイ病院のヒーターの下で過ごす、心温まるひととき。](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdFBZd0VVazdQU2hKYmJnUGRhdGpYb3FtVGNUODNiN0dMRGVMS2FITV85VzRqS0VLOTZVMW5wVExDODg3RzVtbGFic2V5MGNBNEt3SFhSdnNqdXo0ZkpweVlkTno1RGFLM2QtdWcxclZCTFZfVkJubERLMTRWU01abA?oc=5)
+
+2026-12-28
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdFBZd0VVazdQU2hKYmJnUGRhdGpYb3FtVGNUODNiN0dMRGVMS2FITV85VzRqS0VLOTZVMW5wVExDODg3RzVtbGFic2V5MGNBNEt3SFhSdnNqdXo0ZkpweVlkTno1RGFLM2QtdWcxclZCTFZfVkJubERLMTRWU01abA?oc=5)
+
+---
 
 ### [特定の疾患群は、厳しい寒さの時期にリスクが高まることに注意してください。](https://news.google.com/rss/articles/CBMipgFBVV95cUxNd3Fta3ppaEdfQkMzdWt1MUlMSHdXQnNjZi1MaWJpcUktc3VrWmpVZHgtVDljM3JjaHVMdG5qNXdaRGlfb1hsbmdEazBuamJ6dTNmMW5TYmpOMGk1bkREMzU1cVNCY0dQNjVuSW1WWml1dWh3ZENxTmFkS1VqRl9SZG9leDEtZUpkUzlDSm00SUFwemZ5SUoxWm1KTTNNazlER21zQ0xB?oc=5)
 

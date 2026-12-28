@@ -3,9 +3,9 @@ layout: default
 title: "乾癬 (psoriasis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "乾癬 (psoriasis) に関する健康ニュース。ニュース 3 件、関連医薬品 5 件。"
+description: "乾癬 (psoriasis) に関する健康ニュース。ニュース 4 件、関連医薬品 5 件。"
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-28
 ---
 
 # 乾癬 (psoriasis) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="乾癬 (psoriasis) に関するニュースは？">
-<strong>乾癬 (psoriasis)</strong> には現在 <strong>3 件</strong>の関連ニュースと 5 件の関連医薬品があります。
+<strong>乾癬 (psoriasis)</strong> には現在 <strong>4 件</strong>の関連ニュースと 5 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## 関連ニュース（3 件）
+## 関連ニュース（4 件）
+
+### [鈴木おさむ、約20年妻に髪を切ってもらった理由を告白 - 頭皮の乾癬と向き合った経験語る - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9CdVRtbTM0WDdDT2thZ2did1kwb01hY3dFQTJ6LUpzaWczLVRDU0ZaSEZ3U0FLQ21BeVZ6ZjAxVmFDN3ZBWXdtSF91WllGZXFCVW5RalVwcURYTzdnZ1VUX245Wmc5MDZVZVRKNGtn?oc=5)
+
+2026-12-24
+
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9CdVRtbTM0WDdDT2thZ2did1kwb01hY3dFQTJ6LUpzaWczLVRDU0ZaSEZ3U0FLQ21BeVZ6ZjAxVmFDN3ZBWXdtSF91WllGZXFCVW5RalVwcURYTzdnZ1VUX245Wmc5MDZVZVRKNGtn?oc=5)
+
+---
 
 ### [日本乾癬性疾患協会が小児向け啓発冊子を制作し世界乾癬デーに無料公開へ - Dellows News](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9WckdEblBldkF4bm52bTJsX2ZOYVR3TnpsaXg0RHFrYUFJRTF2YmVsanM1UUR3ZERtM2M4ekJoRmtNRk8zUDFOT1YxOHNCMV96UHg5M0wwMnlJeGpvVUE?oc=5)
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "B細胞リンパ腫 (primary cutaneous B-cell lymphoma) に関する健康ニュース。ニュース 12 件、関連医薬品 7 件。"
 permalink: /news/primary-cutaneous-b-cell-lymphoma/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # B細胞リンパ腫 (primary cutaneous B-cell lymphoma) 関連ニュース
@@ -43,6 +43,14 @@ last_modified_at: 2026-12-27
 2026-12-25
 
 出典: [Newscast.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5sSFQ4MVJYRGMzeV90a2dNY0s5OFpxZkRLZ2NhYlpSMkhYRkRaWEE4SWtybTRYbzBsLWRwSHZLVFRNUGNja1NSaFRrWEVUNHM?oc=5)
+
+---
+
+### [＜募集終了＞悪性リンパ腫（濾胞性リンパ腫：FL）患者さん・ご家族対象のインタビュー](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9QZXYwbTBNTzdfSkxINjNpQWJ2dll6VW9wLTFwalVYQ2kwbHpoa0p1T2NETlVlcE80WVdKVlloMVRGczZUSEpfWm53aWtoVDg?oc=5)
+
+2026-12-24
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9QZXYwbTBNTzdfSkxINjNpQWJ2dll6VW9wLTFwalVYQ2kwbHpoa0p1T2NETlVlcE80WVdKVlloMVRGczZUSEpfWm53aWtoVDg?oc=5)
 
 ---
 
@@ -123,14 +131,6 @@ last_modified_at: 2026-12-27
 2026-12-08
 
 出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rZUR5NC1oM2hKZkNQd2NUMlh1aWRUSXUzY2sxeHczcHp5MThnQ2RtVzFUazNQS1ZDemRxdzY5aTh3UVJzUWl5MVFrel9RMk5CbjN3?oc=5)
-
----
-
-### [悪性リンパ腫（濾胞性リンパ腫：FL）患者さん・ご家族対象のインタビュー](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9QZXYwbTBNTzdfSkxINjNpQWJ2dll6VW9wLTFwalVYQ2kwbHpoa0p1T2NETlVlcE80WVdKVlloMVRGczZUSEpfWm53aWtoVDg?oc=5)
-
-2026-12-01
-
-出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9QZXYwbTBNTzdfSkxINjNpQWJ2dll6VW9wLTFwalVYQ2kwbHpoa0p1T2NETlVlcE80WVdKVlloMVRGczZUSEpfWm53aWtoVDg?oc=5)
 
 ---
 

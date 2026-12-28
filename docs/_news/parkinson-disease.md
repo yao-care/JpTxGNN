@@ -3,9 +3,9 @@ layout: default
 title: "パーキンソン病 (Parkinson disease) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "パーキンソン病 (Parkinson disease) に関する健康ニュース。ニュース 4 件、関連医薬品 13 件。"
+description: "パーキンソン病 (Parkinson disease) に関する健康ニュース。ニュース 5 件、関連医薬品 13 件。"
 permalink: /news/parkinson-disease/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-28
 ---
 
 # パーキンソン病 (Parkinson disease) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="パーキンソン病 (Parkinson disease) に関するニュースは？">
-<strong>パーキンソン病 (Parkinson disease)</strong> には現在 <strong>4 件</strong>の関連ニュースと 13 件の関連医薬品があります。
+<strong>パーキンソン病 (Parkinson disease)</strong> には現在 <strong>5 件</strong>の関連ニュースと 13 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ last_modified_at: 2026-12-19
 </ul>
 </div>
 
-## 関連ニュース（4 件）
+## 関連ニュース（5 件）
+
+### [立体的な「自画像」で心と症状表現　パーキンソン病患者の孤立防ぐアートセラピー広がる](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNUdBMGVEamxhZG15RktXYzBKcGhTQmxueGdYSmJyazJ1RlBWRklwZGIzUDF2Z1RpVjhldTdOekZrNmktQmFic0JSY2tjT3ZWUEtpMkZ0emlXQkk5bWRERjFKWUNRaW0zaG96WTBaMW9jNHNXZTl5NkpaX1lhMERxRlpGcnlBaXdtN1h30gGQAUFVX3lxTE1VRnVRMDB1X2xTSjdWNGxFOW5WUlZ1ZWxYazFXNTVuZG1yUFdQalViYXVWZ3hHdHV2UllKS19GU09DVHVRd0R6X2I4WjBXOEZ6VWRLd2ZjUGlNODh4TFhOTXo4VEdKMy1BbGJaaS04X3B0WlpVM0dyS2VOYUNLSXV6RWY5anJoaVBNUWtKUnIxeg?oc=5)
+
+2026-12-24
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNUdBMGVEamxhZG15RktXYzBKcGhTQmxueGdYSmJyazJ1RlBWRklwZGIzUDF2Z1RpVjhldTdOekZrNmktQmFic0JSY2tjT3ZWUEtpMkZ0emlXQkk5bWRERjFKWUNRaW0zaG96WTBaMW9jNHNXZTl5NkpaX1lhMERxRlpGcnlBaXdtN1h30gGQAUFVX3lxTE1VRnVRMDB1X2xTSjdWNGxFOW5WUlZ1ZWxYazFXNTVuZG1yUFdQalViYXVWZ3hHdHV2UllKS19GU09DVHVRd0R6X2I4WjBXOEZ6VWRLd2ZjUGlNODh4TFhOTXo4VEdKMy1BbGJaaS04X3B0WlpVM0dyS2VOYUNLSXV6RWY5anJoaVBNUWtKUnIxeg?oc=5)
+
+---
 
 ### [週に一度歌うことでパーキンソン病患者の顔の柔軟性が改善される可能性、新しい研究が示唆](https://news.google.com/rss/articles/CBMiPEFVX3lxTE9kS1hDclRERExVNEZqS1VHVlk5Y1R0cmNkZmQzRHdOZ0UyTjdualBfRG1IbWJTbGZXd2VQRw?oc=5)
 

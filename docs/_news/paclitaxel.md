@@ -406,6 +406,16 @@ last_modified_at: 2026-12-28
 
 ---
 
+### [喫煙も飲酒もしない若い男性が、食道がんの初期段階の病変を5つ同時に発見した。](https://news.google.com/rss/articles/CBMixAFBVV95cUxNUXNpMHV1azFxdF9pZDdXcGlSVmdOcnNSSE9YeTJ0emxIZkpGRjRzOXdkLVNNWmFZdVlPbUNiaHVMdGtwT0owdmFVZTJQaXZ6dHE2VWFaNWwzX0lrR1BUWWg3ZEVGcHVMRW5XQmpjRkdFYV9wcDJkWmNLS3VHTVZOSTlLbTBUa3NqRlZpd01lLXh5eDFoZmJvM0xVYzA0MndBSlZFbDlyWGNNU3lyREdHSmYzX1NPT2d6SUJNdHVNXy1UV1RT?oc=5)
+
+2026-12-23 <span class="news-indication-tag">食道がん</span>
+
+<span class="news-basis">対応：「食道がん」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMixAFBVV95cUxNUXNpMHV1azFxdF9pZDdXcGlSVmdOcnNSSE9YeTJ0emxIZkpGRjRzOXdkLVNNWmFZdVlPbUNiaHVMdGtwT0owdmFVZTJQaXZ6dHE2VWFaNWwzX0lrR1BUWWg3ZEVGcHVMRW5XQmpjRkdFYV9wcDJkWmNLS3VHTVZOSTlLbTBUa3NqRlZpd01lLXh5eDFoZmJvM0xVYzA0MndBSlZFbDlyWGNNU3lyREdHSmYzX1NPT2d6SUJNdHVNXy1UV1RT?oc=5)
+
+---
+
 ### [乳がん経験者が始めた患者支援の取り組みが、学会の優秀演題を受賞！「患者コミュニティ×病院」で取り組む乳房再建ピアサポートプログラムが表彰](https://news.google.com/rss/articles/CBMidkFVX3lxTE5MeWZqRGVWdzlxRjduZFh5STQxUXFZWUV4SnhtMXNwSjJfTjJhMzVNNWtTMDN6cVdXeWZRT0MzUHdaZUdReEVUQ2ZCYWdLeUd5ZkpLNmZENmZvWUJRZTEwMEMwaEIyaFlmNGkxcFJuZ3NvWnZ6d2c?oc=5)
 
 2026-12-23 <span class="news-indication-tag">乳がん</span>
@@ -523,16 +533,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
 
 出典: [朝日新聞](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mWkp1NWJFaktYSTJ0NjRSTEVzNnNPZWxHdXlRTU82dG53aWRzMDUzOTNpQ0dKcEh6b2VSZkFITTFyMDAzcVBRWG9ac3Jxa1p5S3ZKbTQwbWVSTHM?oc=5)
-
----
-
-### [転移性非小細胞肺がんの一次治療、キイトルーダ＋化学療法の8年全生存率は化学療法単独を上回る](https://news.google.com/rss/articles/CBMiSEFVX3lxTE51SnRMWF9zdk5meEFvYXNTT1dJRHZ4NVZnaTBGd3dTLWZoYUlCQmpKY2M1V1g5cGFTcTI2UDBES1hBMjVYMmJQeA?oc=5)
-
-2026-12-21 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">非小細胞肺がん</span>
-
-<span class="news-basis">対応：「非小細胞肺がん」→ 既存の適応症</span>
-
-出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiSEFVX3lxTE51SnRMWF9zdk5meEFvYXNTT1dJRHZ4NVZnaTBGd3dTLWZoYUlCQmpKY2M1V1g5cGFTcTI2UDBES1hBMjVYMmJQeA?oc=5)
 
 ---
 

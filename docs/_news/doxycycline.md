@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Doxycycline に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/doxycycline/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Doxycycline 関連ニュース
@@ -44,6 +44,16 @@ last_modified_at: 2026-12-27
 
 ## 関連ニュース（50 件）
 
+### [乳幼児における肺炎球菌感染症による危険な合併症に関する警告。](https://news.google.com/rss/articles/CBMiigFBVV95cUxQOC1ISUdUbFVsMVNVYWY3TENUNnpWWDhQOGt1QUxmUHk4R2RkOHhFU1VqeDU0YlpERHBFV3E4UUlFX1FPRUVBNTNrR3Q3ZS02M0ZUMnVlVzZiMWpCdzkyUUxhcVBHUENWZ1RtOG52dXpzeVRZcDMzMnRmalNDMHczWGNwZk8yRGRtQ2c?oc=5)
+
+2026-12-28 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxQOC1ISUdUbFVsMVNVYWY3TENUNnpWWDhQOGt1QUxmUHk4R2RkOHhFU1VqeDU0YlpERHBFV3E4UUlFX1FPRUVBNTNrR3Q3ZS02M0ZUMnVlVzZiMWpCdzkyUUxhcVBHUENWZ1RtOG52dXpzeVRZcDMzMnRmalNDMHczWGNwZk8yRGRtQ2c?oc=5)
+
+---
+
 ### [【女医のお部屋】マイコプラズマ肺炎・前編 高齢の方が感染するイメージですが圧倒的に多い世代は… - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE15MjRlQVktT0Y4UUswanFXWmpsMTNwS0RWVUl2TTd5SktuSERNeGVFc3hIeUI0TGVXV1dJUGhlUWlZVTFoRmZoZUY5T21zMi1EdGNtOHlNVDJGalFySGFPejc2eER6bTZSeG9KMERB?oc=5)
 
 2026-12-27 <span class="news-indication-tag">肺炎</span>
@@ -51,6 +61,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
 
 出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE15MjRlQVktT0Y4UUswanFXWmpsMTNwS0RWVUl2TTd5SktuSERNeGVFc3hIeUI0TGVXV1dJUGhlUWlZVTFoRmZoZUY5T21zMi1EdGNtOHlNVDJGalFySGFPejc2eER6bTZSeG9KMERB?oc=5)
+
+---
+
+### [【女医のお部屋】マイコプラズマ肺炎・前編 高齢の方が感染するイメージですが圧倒的に多い世代は…](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uNVhSczhrLWV6NWV2SW1LRUE5VzVicFZyTWMtUzI4a0pNeU5FR0lRM1hqMjZrQmhGOV8tMUc5bEJKLXNNZ3pMMjFqMFZYTXpzekowZWlmaDhrMHJr?oc=5)
+
+2026-12-27 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [東スポWEB](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uNVhSczhrLWV6NWV2SW1LRUE5VzVicFZyTWMtUzI4a0pNeU5FR0lRM1hqMjZrQmhGOV8tMUc5bEJKLXNNZ3pMMjFqMFZYTXpzekowZWlmaDhrMHJr?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPODNUVC1WWEZLeUZqbm4tdkVnRVhCeU5aMEVhVXlMZGVsaE9HWGFISUV2cTg5WTYzYm9fRHpST1k3NkVUN29iRkNmeklQX2JTcV80MFF3WVAwbnpoODczZTNPdWpfZ00yR3hTMFp4Q3NPY1FLUDdDVXhmY19RZnZsY2FmOFZIdHlPZjJzU2ZPb2lNUU5lZVRjWmtiblQ?oc=5)
-
----
-
-### [「イタイイタイ？」ニキビパッチを“なでなで”してくれた我が子が尊すぎて、母の胸が苦しくなった日](https://news.google.com/rss/articles/CBMiS0FVX3lxTE83RmJpWVRXeWZFSEhaZ1U1c0NYT0tmUVpXX3dQOS1QQnVjQWdhNDlLV0R3RTgzT0NrTEJBd255TnBscXI0Q3Z2aF91Yw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">ニキビ</span>
-
-<span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
-
-出典: [文春オンライン](https://news.google.com/rss/articles/CBMiS0FVX3lxTE83RmJpWVRXeWZFSEhaZ1U1c0NYT0tmUVpXX3dQOS1QQnVjQWdhNDlLV0R3RTgzT0NrTEJBd255TnBscXI0Q3Z2aF91Yw?oc=5) · [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9kelRPTUx5bnJfR1I2ZU5FUmVCdE12LUFWMF9Ed0djU1F1cm51WUFqVmVlYTZFeUdYa1FJ?oc=5)
-
----
-
-### [高齢者の肺炎球菌ワクチンはどうすべきか 「日本では20価より21価が合理的」だけど…（読売新聞（ヨミドクター））](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUnQ5cHJ3cWZCSm1MWk9IMUwyNS1faU9SS3MwLXZ0RnBuOE5lS2JtWnk3M0s1cHJIVmh4WWdreERKbWlLS1hVM2JENGJuNVVmYVQ5RjItVllnc0pBTE93bFZaaHpUM2ppeFFEZzlMUGVTUnZIVkRjN2Y1MVIwUEV0RmNhdnJyRWE1?oc=5)
-
-2026-12-10 <span class="news-indication-tag">肺炎</span>
-
-<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUnQ5cHJ3cWZCSm1MWk9IMUwyNS1faU9SS3MwLXZ0RnBuOE5lS2JtWnk3M0s1cHJIVmh4WWdreERKbWlLS1hVM2JENGJuNVVmYVQ5RjItVllnc0pBTE93bFZaaHpUM2ppeFFEZzlMUGVTUnZIVkRjN2Y1MVIwUEV0RmNhdnJyRWE1?oc=5)
 
 ---
 

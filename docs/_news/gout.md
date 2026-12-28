@@ -3,9 +3,9 @@ layout: default
 title: "痛風 (gout) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "痛風 (gout) に関する健康ニュース。ニュース 29 件、関連医薬品 8 件。"
+description: "痛風 (gout) に関する健康ニュース。ニュース 31 件、関連医薬品 8 件。"
 permalink: /news/gout/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # 痛風 (gout) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="痛風 (gout) に関するニュースは？">
-<strong>痛風 (gout)</strong> には現在 <strong>29 件</strong>の関連ニュースと 8 件の関連医薬品があります。
+<strong>痛風 (gout)</strong> には現在 <strong>31 件</strong>の関連ニュースと 8 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,23 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## 関連ニュース（29 件）
+## 関連ニュース（31 件）
+
+### [20－30代の痛風患者、腎臓がん・膀胱がんリスク高く](https://news.google.com/rss/articles/CBMigAFBVV95cUxOWG1jalU4WU1GYmJaLU9fRmRuRXZZNmt5UHBod0wyZGpoWEMzRXNlQ0FoQXJCSHhWR0N6bU1IWUp2bENNOVVGNzhrUnpNbHU3Z2ZnWkN5cDI2YURWeWpHRUtKVzRNdF9vUklRak05MEhwZHg0TGpQSGNPTjhwZjNpbA?oc=5)
+
+2026-12-23
+
+出典: [조선일보](https://news.google.com/rss/articles/CBMigAFBVV95cUxOWG1jalU4WU1GYmJaLU9fRmRuRXZZNmt5UHBod0wyZGpoWEMzRXNlQ0FoQXJCSHhWR0N6bU1IWUp2bENNOVVGNzhrUnpNbHU3Z2ZnWkN5cDI2YURWeWpHRUtKVzRNdF9vUklRak05MEhwZHg0TGpQSGNPTjhwZjNpbA?oc=5)
+
+---
+
+### [寒冷時に痛風発作を引き起こす5つの間違い。](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY3VnZjZ4a2tqVEdNa2NzNG1OSkNHdm1tclliV3JUYjZNQ21iYnBKNDYzVEJLc3JJdjhHdV9RVnozMk0yVnhISC03WUp4ZFZQSFE1akh3UFhmYVk5ZFRjOXRxdW1taklkVnFFLWliNTBaQThQN0hIeE5DcHlybFhWUnZoM2ZLdkJmbkY0?oc=5)
+
+2026-12-22
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY3VnZjZ4a2tqVEdNa2NzNG1OSkNHdm1tclliV3JUYjZNQ21iYnBKNDYzVEJLc3JJdjhHdV9RVnozMk0yVnhISC03WUp4ZFZQSFE1akh3UFhmYVk5ZFRjOXRxdW1taklkVnFFLWliNTBaQThQN0hIeE5DcHlybFhWUnZoM2ZLdkJmbkY0?oc=5)
+
+---
 
 ### [鎮痛剤乱用による副腎機能不全。](https://news.google.com/rss/articles/CBMif0FVX3lxTE9PNDBkZXpDQ2VTQWRuQjU3a1FlWjFDaEJlelZGSUlWNFZkNy1uSkE1REhJakNOb2thY0pLUG91V0tXa0pOdUNSQlRYX21fOWZjYWdBSjhNUnRvVW11R0pTQWRQNnJPUmhFa2d6ME1qOVRyWWEwaFNZcWttbE5XYXM?oc=5)
 

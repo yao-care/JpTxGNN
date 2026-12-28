@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ガスター錠１０ｍｇ（選） に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/famotidine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # ガスター錠１０ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="ガスター錠１０ｍｇ（選） に関するニュースは？">
-<strong>ガスター錠１０ｍｇ（選）</strong> には現在 <strong>35 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
+<strong>ガスター錠１０ｍｇ（選）</strong> には現在 <strong>34 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/famotidine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（35 件）
+## 関連ニュース（34 件）
 
 ### [頭皮ニキビは洗いすぎると悪化する！？炎症を抑えるための対策と生活習慣【眠れなくなるほど面白い 図解 髪の話】](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DZlNqejdXQm9ZTXRhQm5POXo4NVJnaWNyZGNuOVJKaDRkc1JKaHF2MFNubFkwUGwzWE5wVUpDcFh5czdNN1BtMDVCSW5yZlpjdE9zU2c2TGZOU2RrOUtz?oc=5)
 
@@ -375,16 +375,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">対応：「十二指腸潰瘍」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZkk1c0l3a2F1RXZzaVpDWGVmQ2J5UlF6WGt3eFdUQTZiSkJKbU9ET0VJZzFOQlRXVTJkZTFIU0t5VVhTNDRENlN2cFdocnZ1LXZPbTRiajI0N0VPcFJrQ25KZ1FHdm84T0p6LV8yNTlhUnJMZmFGbFdhOEotcnMxZERFTjZBdzU2ZHZXQWUzUTJleG0xYVdXczl2TzhjVmpxVG1odm9NQjdJYk15dlJZ?oc=5)
-
----
-
-### [「好酸球性食道炎」の人が注意すべき“6つの食品群”とは？再発リスクも医師が解説！ (2026年11月28日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9iRE1HaWFKa3VEcGF0NFFGQzRSQkxjOW5TNWtrMXFKVG9Nak42clB6cjFfYlFDT2pXWjF1SmNFdk5FeDlKQm5qRnAxWkluLTh6Q2VBcjRUaE1VMVJYcGc?oc=5)
-
-2026-11-28 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">食道炎</span>
-
-<span class="news-basis">対応：「食道炎」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9iRE1HaWFKa3VEcGF0NFFGQzRSQkxjOW5TNWtrMXFKVG9Nak42clB6cjFfYlFDT2pXWjF1SmNFdk5FeDlKQm5qRnAxWkluLTh6Q2VBcjRUaE1VMVJYcGc?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "子宮頸がん (cervical cancer) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "子宮頸がん (cervical cancer) に関する健康ニュース。ニュース 9 件、関連医薬品 3 件。"
+description: "子宮頸がん (cervical cancer) に関する健康ニュース。ニュース 8 件、関連医薬品 3 件。"
 permalink: /news/cervical-cancer/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-28
 ---
 
 # 子宮頸がん (cervical cancer) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="子宮頸がん (cervical cancer) に関するニュースは？">
-<strong>子宮頸がん (cervical cancer)</strong> には現在 <strong>9 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>子宮頸がん (cervical cancer)</strong> には現在 <strong>8 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ last_modified_at: 2026-12-25
 </ul>
 </div>
 
-## 関連ニュース（9 件）
+## 関連ニュース（8 件）
 
 ### [【もう一度読みたい】「子宮頸がん」の初期症状はほぼ“なし”…？ 放置厳禁な“出血のサイン”とは【産婦人科医に聞く】](https://news.google.com/rss/articles/CBMif0FVX3lxTE01SlZuLVF4d1MtdnNUdkIxUE5VeHYyMUF3elFxNm1SbFpuY0VwNkhqMzA4Z1EtZG14NFFnY2F4T0xqa1c0WTBBSVBIWE1YZHd6MzVnNDVra0lGVXFzQXFKZUtGNTFNdWJCU05pMXZUR3E0WVpLWG85LVVNU0RPblk?oc=5)
 
@@ -95,14 +95,6 @@ last_modified_at: 2026-12-25
 2026-12-01
 
 出典: [CareNet.com](https://news.google.com/rss/articles/CBMiggFBVV95cUxON2RwdWJ6dFdyXy1ZajRuUThDUWZOdTRQVTZsMnE2SnY4ZGhpLTk3eDNZWnRaa21HUEd6V3ZUYTdkQThKdWFTV2VBXzA3Y05QdEluc1JKbjdXUW43WUIxS2VjVURZcXd3dHhrVGwxcXBpV2ZxaF85VUltTlFlREZWZHpn?oc=5)
-
----
-
-### [ハローキティと子宮頸がんについて学ぶ（ＯＡＢ大分朝日放送）](https://news.google.com/rss/articles/CBMif0FVX3lxTFAteEpCYXpUTFdVeUJhN3N5a244RDBESm1yeG54cndBVXl6MkxtRHYwUVdwTmpQMW1tYm5ER1R4WEpmQW16WkFRa1d0SGNwVXBzamRidENMVFhWc1prX3JjM25fMGtidXJyYkxPd1k4OEVaQjBndjN4X3ZaNXRDS3M?oc=5)
-
-2026-11-28
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFAteEpCYXpUTFdVeUJhN3N5a244RDBESm1yeG54cndBVXl6MkxtRHYwUVdwTmpQMW1tYm5ER1R4WEpmQW16WkFRa1d0SGNwVXBzamRidENMVFhWc1prX3JjM25fMGtidXJyYkxPd1k4OEVaQjBndjN4X3ZaNXRDS3M?oc=5)
 
 ---
 

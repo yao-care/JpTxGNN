@@ -3,7 +3,7 @@ layout: default
 title: "パニック障害 (anxiety disorder) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "パニック障害 (anxiety disorder) に関する健康ニュース。ニュース 23 件、関連医薬品 3 件。"
+description: "パニック障害 (anxiety disorder) に関する健康ニュース。ニュース 22 件、関連医薬品 3 件。"
 permalink: /news/anxiety-disorder/
 last_modified_at: 2026-12-28
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="パニック障害 (anxiety disorder) に関するニュースは？">
-<strong>パニック障害 (anxiety disorder)</strong> には現在 <strong>23 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>パニック障害 (anxiety disorder)</strong> には現在 <strong>22 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## 関連ニュース（23 件）
+## 関連ニュース（22 件）
 
 ### [画像13 / 15＞【新刊】突然の強烈な吐き気と呼吸困難、その原因は…闘病体験コミック「パニック障害ですが、何か？」が3/13発売](https://news.google.com/rss/articles/CBMibkFVX3lxTFBrQVZuQ2lnTTl6VzJhYS1veEFEa2g5ZlB5ZURlZmtEZXlIbzhqcmpzQkw4aGFNNS1MZzBXQ1ROaElFVFFzSVhJU2dwdGdQcU9TbldGOFliVkNGZ1h0TUVjRmxyV09pMnVmQkRCUzNR?oc=5)
 
@@ -214,14 +214,6 @@ last_modified_at: 2026-12-28
 2026-11-29
 
 出典: [朝日新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBydTl1am5BZHMzc3Jld2RhWFNMdGpwNG1BeERocTdkOTR0S1h1TEY5akFMNFVlc1NEbHcwZWZiRElqdlFDbDN3YmpoNVhmbVRfdEN1SDE4RDFkNFIzSFBjOVRNRi1WZDg?oc=5)
-
----
-
-### [脳の検査では異常なし。でも「不安が止まらない」…“通知社会”がつくる『SNS不安障害』とは｜医師が解説](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JN3JIdG9TRkhkenBUSjJiYW5tVUJySFBVMGdramVHT2RvQlNEdXVHQkljYnZZaFNyd0xKcjZnQlo4OTFoWmZpNWZRZnQ1ZFZiTGFhWGVTZG1ZeXl4aGtn?oc=5)
-
-2026-11-28
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JN3JIdG9TRkhkenBUSjJiYW5tVUJySFBVMGdramVHT2RvQlNEdXVHQkljYnZZaFNyd0xKcjZnQlo4OTFoWmZpNWZRZnQ1ZFZiTGFhWGVTZG1ZeXl4aGtn?oc=5)
 
 ---
 

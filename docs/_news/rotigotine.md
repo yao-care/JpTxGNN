@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Rotigotine に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Rotigotine 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Rotigotine に関するニュースは？">
-<strong>Rotigotine</strong> には現在 <strong>24 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Rotigotine</strong> には現在 <strong>25 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/rotigotine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（24 件）
+## 関連ニュース（25 件）
+
+### [立体的な「自画像」で心と症状表現　パーキンソン病患者の孤立防ぐアートセラピー広がる](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNUdBMGVEamxhZG15RktXYzBKcGhTQmxueGdYSmJyazJ1RlBWRklwZGIzUDF2Z1RpVjhldTdOekZrNmktQmFic0JSY2tjT3ZWUEtpMkZ0emlXQkk5bWRERjFKWUNRaW0zaG96WTBaMW9jNHNXZTl5NkpaX1lhMERxRlpGcnlBaXdtN1h30gGQAUFVX3lxTE1VRnVRMDB1X2xTSjdWNGxFOW5WUlZ1ZWxYazFXNTVuZG1yUFdQalViYXVWZ3hHdHV2UllKS19GU09DVHVRd0R6X2I4WjBXOEZ6VWRLd2ZjUGlNODh4TFhOTXo4VEdKMy1BbGJaaS04X3B0WlpVM0dyS2VOYUNLSXV6RWY5anJoaVBNUWtKUnIxeg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">パーキンソン病</span>
+
+<span class="news-basis">対応：「パーキンソン病」→ 既存の適応症</span>
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNUdBMGVEamxhZG15RktXYzBKcGhTQmxueGdYSmJyazJ1RlBWRklwZGIzUDF2Z1RpVjhldTdOekZrNmktQmFic0JSY2tjT3ZWUEtpMkZ0emlXQkk5bWRERjFKWUNRaW0zaG96WTBaMW9jNHNXZTl5NkpaX1lhMERxRlpGcnlBaXdtN1h30gGQAUFVX3lxTE1VRnVRMDB1X2xTSjdWNGxFOW5WUlZ1ZWxYazFXNTVuZG1yUFdQalViYXVWZ3hHdHV2UllKS19GU09DVHVRd0R6X2I4WjBXOEZ6VWRLd2ZjUGlNODh4TFhOTXo4VEdKMy1BbGJaaS04X3B0WlpVM0dyS2VOYUNLSXV6RWY5anJoaVBNUWtKUnIxeg?oc=5)
+
+---
 
 ### [画像9 / 53＞「統合失調症患者に起きているかもしれない世界」とは？幻覚と妄想に苦しむ〝患者の部屋〟をイベントで再現](https://news.google.com/rss/articles/CBMibkFVX3lxTE9CNmhUX1Fwdm9MQnRqTHd5dmhIX2xKc2Z3eFhlY3daNThfX2V4ZXFYZG0xTlVPOFUza3pZbEExUG1PUzZLLXp4OHJGZFl0ajRudlFCUndQcWFBQ0ZXLW5vV3lvOUgyUkF0WDNuNFpn?oc=5)
 

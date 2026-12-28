@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Pembrolizumab に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/pembrolizumab/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Pembrolizumab 関連ニュース
@@ -80,6 +80,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">対応：「ホジキンリンパ腫」→ 既存の適応症</span>
 
 出典: [Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBmVEFtVklocnE0Z01qeWR6Nm52STlBODBldTJ4SUR3M3IySDUxVXM2T1RwMW1GZ181dGloaUt6S1RKeDZWNUhR?oc=5)
+
+---
+
+### [＜募集終了＞悪性リンパ腫（濾胞性リンパ腫：FL）患者さん・ご家族対象のインタビュー](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9QZXYwbTBNTzdfSkxINjNpQWJ2dll6VW9wLTFwalVYQ2kwbHpoa0p1T2NETlVlcE80WVdKVlloMVRGczZUSEpfWm53aWtoVDg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">悪性リンパ腫</span> <span class="news-indication-tag">濾胞性リンパ腫</span>
+
+<span class="news-basis">対応：「悪性リンパ腫」→ 既存の適応症</span>
+
+出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9QZXYwbTBNTzdfSkxINjNpQWJ2dll6VW9wLTFwalVYQ2kwbHpoa0p1T2NETlVlcE80WVdKVlloMVRGczZUSEpfWm53aWtoVDg?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
 
 出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE5uU0p3eDVaY0I1eWVORV9GNXQ4ZF9VMThXLVVJLThwdUt5OWp0aUg5YTY4NGdGeFQ5VW1XRjY0Mi0tZ2pTRjZZTEt5LXBuZnhVc080Q0JQXzh4NlpXVlpyRzN6UHA1WFB4eV9wMTFNS200N0xS?oc=5)
-
----
-
-### [NuvationBioの株価が約5%上昇、EUパネルが肺がん治療薬を支持 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTE5MZ2ZpMF83TzZySnlXazR4djk4RGpXMnlpdXZqVjNzcmZfc3V0RWF4V2xuT1JhczZDODlVWC1vZ3ZEVm1jbWNDRHBRTmxtRDRzaU02enhxeGpWOG5aVlk4TUJHcGk0N2lJOF9va21kQ2s?oc=5)
-
-2026-12-11 <span class="news-indication-tag">肺がん</span>
-
-<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
-
-出典: [Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTE5MZ2ZpMF83TzZySnlXazR4djk4RGpXMnlpdXZqVjNzcmZfc3V0RWF4V2xuT1JhczZDODlVWC1vZ3ZEVm1jbWNDRHBRTmxtRDRzaU02enhxeGpWOG5aVlk4TUJHcGk0N2lJOF9va21kQ2s?oc=5)
 
 ---
 

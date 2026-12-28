@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="ミカムロ配合錠ＢＰ（選） に関するニュースは？">
-<strong>ミカムロ配合錠ＢＰ（選）</strong> には現在 <strong>31 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>ミカムロ配合錠ＢＰ（選）</strong> には現在 <strong>33 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/telmisartan/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（31 件）
+## 関連ニュース（33 件）
 
 ### [「血糖値」だけ見ていませんか？ 糖尿病の人が『高血圧』を放置すると高まる合併症のリスクを医師が解説](https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xWGQxYTRleXFvZ0NIbFZxMW9mYnlHaWFJRU9NVWRhVElybFN4TWZIVFcyZjZMRm93TldDMk1BbHVodVZ2ZldOTFRaeWhoeHNXWkE1bjVFRjZ0OGpv?oc=5)
 
@@ -60,6 +60,46 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
 
 出典: [奈良新聞](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RMEN4cmlLUHR1TFFyY2hXcHdRUEd1TC1rWThYem1WdGNoeDNFV08xcUN5d1NyYlBOaUZBX0Zla1NvLWp3V3VBSUpXTE1TNkR4NV9DdG9lbFBndERkQ3d3?oc=5)
+
+---
+
+### [脳内出血で療養中の清原翔、近影ショット公開 海辺で見せた笑顔にファン歓喜「元気なお顔にうれしいです」](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xaVdrMG1XamotbEtJVmFNMmI2dnp6MzRDYUxvXzRHNjFuWkFQenNkVmpYemZ2ZXZUUE5lVUwwcTJkbE5RNzBmQ2tTcU12SEQ0emZYZ3JsUzhwQ09OUUE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">脳内出血</span>
+
+<span class="news-basis">対応：「脳内出血」→ 予測適応症「脳内出血 (intracerebral hemorrhage)」（L5）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xaVdrMG1XamotbEtJVmFNMmI2dnp6MzRDYUxvXzRHNjFuWkFQenNkVmpYemZ2ZXZUUE5lVUwwcTJkbE5RNzBmQ2tTcU12SEQ0emZYZ3JsUzhwQ09OUUE?oc=5)
+
+---
+
+### [脳内出血で療養中の清原翔、仲間との“年内ラスト集結”ショットで笑顔 ファン歓喜「絆ほんと尊い」「パワーもらってます！」](https://news.google.com/rss/articles/CBMib0FVX3lxTFA0Q3VnUF83N0JOQ2JralFZMzM4b0l5Znc2eHBRWXlBVFgwTVZFaWZUMFJ2NVBRLW1qb1Ryd3hZT2VmVzczVnNTMk1HVzJleWdmSGF3THdpU1d4dG81VmlVTklNWFliQ0IzOVgydlR1QQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">脳内出血</span>
+
+<span class="news-basis">対応：「脳内出血」→ 予測適応症「脳内出血 (intracerebral hemorrhage)」（L5）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTFA0Q3VnUF83N0JOQ2JralFZMzM4b0l5Znc2eHBRWXlBVFgwTVZFaWZUMFJ2NVBRLW1qb1Ryd3hZT2VmVzczVnNTMk1HVzJleWdmSGF3THdpU1d4dG81VmlVTklNWFliQ0IzOVgydlR1QQ?oc=5)
+
+---
+
+### [脳内出血で療養中の清原翔、リハビリの近況報告「1日1食は口から摂取してるぞ！」「グミ食べれるようになってたー！」 エール続々と届く「努力家で尊敬しかないです」](https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtT0FqVzBjSzhtek90bTBhVlI0T015VDVwX2NfRVh0MHNRNFQ5Qi1MT285aDNtUy1yRUxOTlRqemRnY0xtWVU3UGN2a2FtNngzcDlsUzVKRktNZTZheHc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">脳内出血</span>
+
+<span class="news-basis">対応：「脳内出血」→ 予測適応症「脳内出血 (intracerebral hemorrhage)」（L5）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtT0FqVzBjSzhtek90bTBhVlI0T015VDVwX2NfRVh0MHNRNFQ5Qi1MT285aDNtUy1yRUxOTlRqemRnY0xtWVU3UGN2a2FtNngzcDlsUzVKRktNZTZheHc?oc=5)
+
+---
+
+### [声優の伊藤健太郎、脳内出血で休養 緊急手術の経過は良好「リハビリテーション治療に専念」](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1vQ2dyWkNvMDFEb3NwSW5BZ19IZVRDN2t0dlhMTDdpbE02a0c5NndyU2JYSkYwTlYzY1RBQ2YxcEZ2cWJXWjAwM2hkVG1JY19CVVJUcXpFYkxzdkRWQkE?oc=5)
+
+2026-12-26 <span class="news-indication-tag">脳内出血</span>
+
+<span class="news-basis">対応：「脳内出血」→ 予測適応症「脳内出血 (intracerebral hemorrhage)」（L5）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1vQ2dyWkNvMDFEb3NwSW5BZ19IZVRDN2t0dlhMTDdpbE02a0c5NndyU2JYSkYwTlYzY1RBQ2YxcEZ2cWJXWjAwM2hkVG1JY19CVVJUcXpFYkxzdkRWQkE?oc=5)
 
 ---
 
@@ -103,16 +143,6 @@ last_modified_at: 2026-12-28
 
 ---
 
-### [寒さは、緊急治療を必要とする5つの危険な神経疾患を引き起こします。](https://news.google.com/rss/articles/CBMigwFBVV95cUxNaDY1S1RWbWNPMEU0cnBoN1laS1dVMmZuWDh3alpaZFdpekVGZ1cwX1pFUlpGMXBTRkkxamFFTGtpSlp3TDJWQjNCc2VJQWdBaWdBOWdwTUJja2VDRFNnT3lUVVRTX2tQT3drVFlaMHdYSzJrWFVrRzdkX2JPcUlNN0FEYw?oc=5)
-
-2026-12-26 <span class="news-indication-tag">高血圧</span>
-
-<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxNaDY1S1RWbWNPMEU0cnBoN1laS1dVMmZuWDh3alpaZFdpekVGZ1cwX1pFUlpGMXBTRkkxamFFTGtpSlp3TDJWQjNCc2VJQWdBaWdBOWdwTUJja2VDRFNnT3lUVVRTX2tQT3drVFlaMHdYSzJrWFVrRzdkX2JPcUlNN0FEYw?oc=5)
-
----
-
 ### [厳しい寒さが続く中、注意すべき5つの危険な神経疾患について警告が出されています。](https://news.google.com/rss/articles/CBMikAFBVV95cUxOaS1JSjQxVWNsZmZHRVgyemRydHVHR2tEaTJ3N2ltSUZJc0dmNUZzMmtlSE5fNVBYR1l6YXd0Z1FnYkd5Um80UlFudXN3WkVROU9yeGJmcGJaOEgtR21leVJnajYzVTViWmNORy1leEFkcTYxOUdPU3dtUThGemdXSmtaVnQ4MEJDLTVsSVdUd2w?oc=5)
 
 2026-12-25 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">心筋梗塞</span>
@@ -120,6 +150,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxOaS1JSjQxVWNsZmZHRVgyemRydHVHR2tEaTJ3N2ltSUZJc0dmNUZzMmtlSE5fNVBYR1l6YXd0Z1FnYkd5Um80UlFudXN3WkVROU9yeGJmcGJaOEgtR21leVJnajYzVTViWmNORy1leEFkcTYxOUdPU3dtUThGemdXSmtaVnQ4MEJDLTVsSVdUd2w?oc=5)
+
+---
+
+### [脳内出血で療養中の清原翔、新たな挑戦 “メンノン同期”との縁でコラボ ファンも応援「スゴすぎるー！」「楽しみ！」](https://news.google.com/rss/articles/CBMidEFVX3lxTE1TbUFsZ2ZfY3R2c3ZRZjh4YnQ2bGlHdnRrMlVQdDJleXVObHNYLUFKcjdBYmkyeUxxNkFyQmhzcFlTVUJ1c25RSjN6bUhZRFlUQzVoSXdLcEhmU1lEUkRsaFAzdF9nemFIT0QtVnFGNGsxcy1J?oc=5)
+
+2026-12-24 <span class="news-indication-tag">脳内出血</span>
+
+<span class="news-basis">対応：「脳内出血」→ 予測適応症「脳内出血 (intracerebral hemorrhage)」（L5）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMidEFVX3lxTE1TbUFsZ2ZfY3R2c3ZRZjh4YnQ2bGlHdnRrMlVQdDJleXVObHNYLUFKcjdBYmkyeUxxNkFyQmhzcFlTVUJ1c25RSjN6bUhZRFlUQzVoSXdLcEhmU1lEUkRsaFAzdF9nemFIT0QtVnFGNGsxcy1J?oc=5)
 
 ---
 
@@ -330,26 +370,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxOZkJLVENFdXlEUTdwT2drbmFvdExzR0ZQdURfUUZEcWhTMi1oaGVjdU42R2QzM1pxOGhrQXd3WVoycTN4Y05fb2VLRGt1cjZUZDRQc051YnZxVEdqVHAwV3hraGZaS1BpZmNqTm5jMlpLUWlfaFg3UVhFWTZ1c3JpdUVubmdNU2QwSlU3blQ5OGdvZE51UXZ0UjhVNWdIR2tD?oc=5)
-
----
-
-### [【最新研究】糖尿病の人が血圧を厳しく下げても「認知症」は減らず “脳の小さな傷み”と高血圧のリスクを医師が解説](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4weFRBX3NSUXpqTU5iX1owc0lmd2VEVVhLQlg0Sk9CaE5WMTNPOFZOSm9EWWNMWk94U3pETXZxY2hscUthY3ZRRTJLZ2dJT3Y5Mm9pS2tlVkFKczVWNDZj?oc=5)
-
-2026-11-28 <span class="news-indication-tag">認知症</span> <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4weFRBX3NSUXpqTU5iX1owc0lmd2VEVVhLQlg0Sk9CaE5WMTNPOFZOSm9EWWNMWk94U3pETXZxY2hscUthY3ZRRTJLZ2dJT3Y5Mm9pS2tlVkFKczVWNDZj?oc=5)
-
----
-
-### [女性は閉経でリスク上昇》自覚症状ゼロで進む「慢性腎臓病」の恐怖 見逃してはいけない初期サインと、透析を回避する食事・運動・最新治療（介護ポストセブン](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSlZzOXBQeEU5OW15N2RBYjZjN1hobUtiTllibWV2eEdrMnBBZGFyaVpCMFJhU01fcFlsMEF5NE5DQjhYcGthSGI1NHNaUnA3UGtNU0U4T0hmcXZMUEVTYUZaUUxodWhrN2t6ekxXT2ZlUUg2Wml2VUJMeUJzNF8tcE1EYkthbk9V?oc=5)
-
-2026-11-28 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">慢性腎臓病</span>
-
-<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSlZzOXBQeEU5OW15N2RBYjZjN1hobUtiTllibWV2eEdrMnBBZGFyaVpCMFJhU01fcFlsMEF5NE5DQjhYcGthSGI1NHNaUnA3UGtNU0U4T0hmcXZMUEVTYUZaUUxodWhrN2t6ekxXT2ZlUUg2Wml2VUJMeUJzNF8tcE1EYkthbk9V?oc=5)
 
 ---
 

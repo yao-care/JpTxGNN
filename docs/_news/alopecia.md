@@ -3,9 +3,9 @@ layout: default
 title: "脱毛症 (alopecia) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "脱毛症 (alopecia) に関する健康ニュース。ニュース 12 件、関連医薬品 6 件。"
+description: "脱毛症 (alopecia) に関する健康ニュース。ニュース 16 件、関連医薬品 6 件。"
 permalink: /news/alopecia/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # 脱毛症 (alopecia) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="脱毛症 (alopecia) に関するニュースは？">
-<strong>脱毛症 (alopecia)</strong> には現在 <strong>12 件</strong>の関連ニュースと 6 件の関連医薬品があります。
+<strong>脱毛症 (alopecia)</strong> には現在 <strong>16 件</strong>の関連ニュースと 6 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -35,13 +35,45 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## 関連ニュース（12 件）
+## 関連ニュース（16 件）
+
+### [医療アートメイク 広めて 脱毛症を経験した看護師の小澤さん 平塚市・大磯町・二宮町・中井町 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE1OUldPM2c2YmN5TnhDTzUtTnVXWFE3dXJ4ZjBFV256Sl9pRnRFaVVkS2VLRlZudnV6V0hQN19peXVfcmtLZ09DbktCRTI4cmFWUk52cTJBc1VLUHd4dHdjWmZIT2h5LTZvZWlaOUdn?oc=5)
+
+2026-12-27
+
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE1OUldPM2c2YmN5TnhDTzUtTnVXWFE3dXJ4ZjBFV256Sl9pRnRFaVVkS2VLRlZudnV6V0hQN19peXVfcmtLZ09DbktCRTI4cmFWUk52cTJBc1VLUHd4dHdjWmZIT2h5LTZvZWlaOUdn?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMie0FVX3lxTE1qM0lBOWVkZElVakVrUllDRk54bFpOaFlnVmQwQXB3X0ttbmpVb3ZDalZEdHN1cDhPREdHLVdnR3ZvWDY3RENLR0Y4dnVESjF3WmpYUDQ5Q0l4YTFiV1kxUGp2QWVOZ2QzUm9Ha2RGQlpESC03MzhsWlNqSdIBgAFBVV95cUxNak41YklnN2dIeWN0YUU3aGdzdHJSWHVRWEkzR1hQZW9aMENSMWF1LV9hQ0QxLUxmVGhVdHBobjNGN1hfUDFPV3BRSjZpVDBEWDBpWkkxZ1V4UVoxVGJkNlZaN0dHZEZza0d0WTgzODltRHBqRjhFbm95emhxaDRZUw?oc=5)
+
+---
 
 ### [アンドロゲン脱毛症は男性ホルモンや代謝の健康が主な原因に](https://news.google.com/rss/articles/CBMickFVX3lxTE92VGhmMXRTcnpPSzRBdUFLNkRjdlhZUTItVVlQc0Fod2hCQ2pNN3ZCZFhMamstTjN6YkNnbUxwd2RjSlNKQ1RmYVR2bUpXSnk3WXF3Wm9fX2FfbGtRUE1oSEotRUlqbnJRQ1JYeFBWTXEzQQ?oc=5)
 
 2026-12-26
 
 出典: [www.famtimes.co.kr](https://news.google.com/rss/articles/CBMickFVX3lxTE92VGhmMXRTcnpPSzRBdUFLNkRjdlhZUTItVVlQc0Fod2hCQ2pNN3ZCZFhMamstTjN6YkNnbUxwd2RjSlNKQ1RmYVR2bUpXSnk3WXF3Wm9fX2FfbGtRUE1oSEotRUlqbnJRQ1JYeFBWTXEzQQ?oc=5)
+
+---
+
+### [リゾ、長年悩んできた脱毛症で植毛手術を受ける。「髪を愛することが、自分を愛するうえで最後の課題だった」【SPURセレブ通信】](https://news.google.com/rss/articles/CBMijgFBVV95cUxOaDFpWEJER1ZUdmZEQWI3U0hTQkVUSy1LS2lqMkNUNi1UU1Z6YnFuRHBsWEN3bkN6bXprdUNqU240OHdBM1prSG9uMDhMcVVpNzdzbFcyejJuTngySXdFd3BzVnF3YjJCZzQ2am1FblRzeUJ2RnN3bEM1STVaUjV0SC1sOG5va19Wb0ZjWVRR?oc=5)
+
+2026-12-25
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOaDFpWEJER1ZUdmZEQWI3U0hTQkVUSy1LS2lqMkNUNi1UU1Z6YnFuRHBsWEN3bkN6bXprdUNqU240OHdBM1prSG9uMDhMcVVpNzdzbFcyejJuTngySXdFd3BzVnF3YjJCZzQ2am1FblRzeUJ2RnN3bEM1STVaUjV0SC1sOG5va19Wb0ZjWVRR?oc=5) · [SPUR（シュプール）](https://news.google.com/rss/articles/CBMic0FVX3lxTE54M2hlME5WQjBCRm1jRF82ZjA1VWlfblZPb1BwTHRIQXNNSGR3NzZsTlhmVlVDUjFmZFlrU1RkSW5lUUNTLWRWQWRqV0JnUDVQNWJCSUVFSWhVd0dDVVpwTGNlUmdEWjRlLWViWGYtLUZMTE0?oc=5)
+
+---
+
+### [脱毛症に悩んでいた歌手リゾ、植毛手術を受けたことを告白 施術の過程も公開 (ELLEgirl)](https://news.google.com/rss/articles/CBMijgFBVV95cUxPMVpNaG93dGVlajljcXpaZlU2dEhyMkIyOWpsSXZzRnpORXloeEJ5V3BySldfSW9TM0s2T0RxeDhrQmx0bG9wSHhRc3I1TDR3cGRmVnhmSl9UczlEeFZrMG5acW41R192UkQ3SmlTRVM1d21TYXEtME9odXZmcnlMc050VVUzQkxpWThlZTRB?oc=5)
+
+2026-12-25
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPMVpNaG93dGVlajljcXpaZlU2dEhyMkIyOWpsSXZzRnpORXloeEJ5V3BySldfSW9TM0s2T0RxeDhrQmx0bG9wSHhRc3I1TDR3cGRmVnhmSl9UczlEeFZrMG5acW41R192UkQ3SmlTRVM1d21TYXEtME9odXZmcnlMc050VVUzQkxpWThlZTRB?oc=5)
+
+---
+
+### [Lizzo（リゾ）、牽引性脱毛症で植毛手術を受けたことを告白、施術の様子も公開](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBPS083d2hKcHUtaHJ3VHdwRG5OUTFZM2tVLWpsOHYyNnRMdHRTSDYxc1pUeTdPUmc5RERxYnpJakRKeFktZUNZ?oc=5)
+
+2026-12-25
+
+出典: [フロントロウ](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBPS083d2hKcHUtaHJ3VHdwRG5OUTFZM2tVLWpsOHYyNnRMdHRTSDYxc1pUeTdPUmc5RERxYnpJakRKeFktZUNZ?oc=5)
 
 ---
 

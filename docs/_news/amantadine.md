@@ -58,6 +58,16 @@ last_modified_at: 2026-12-28
 
 ---
 
+### [Beth Dobbin、1日22時間寝たきりで「人生を壊された」 東京五輪出場の元スプリンターが筋痛性脳脊髄炎を告白](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5PQmVjNVpHMHRab01KSmRTRGtON2NCanNhSzNESk1URzNnai1ZcWhlbVUtMUxDYkxmMmE1MjBHODQ4NzdTcE0wcWNzdXVSRGs?oc=5)
+
+2026-12-27 <span class="news-indication-tag">脊髄炎</span>
+
+<span class="news-basis">対応：「脊髄炎」→ 予測適応症「脊髄炎 (myelitis)」（L5）</span>
+
+出典: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5PQmVjNVpHMHRab01KSmRTRGtON2NCanNhSzNESk1URzNnai1ZcWhlbVUtMUxDYkxmMmE1MjBHODQ4NzdTcE0wcWNzdXVSRGs?oc=5)
+
+---
+
 ### [【くすり】 重症インフルエンザにタミフルは 「死亡率増加で、99.5％無益！」という衝撃的な研究結果](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1SW9QaUpJV2lmUF9RVkZENkIzUWRYMnl2U3E1UWJfVUp0b1QyTjQyUVU2S3lpQkNaQjBSVXFGUEtkTTFYcGNwVm0wU1JFNkdEZDZJb3NpMEJiYVlJQnFr?oc=5)
 
 2026-12-25 <span class="news-indication-tag">インフルエンザ</span>
@@ -65,6 +75,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
 
 出典: [選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1SW9QaUpJV2lmUF9RVkZENkIzUWRYMnl2U3E1UWJfVUp0b1QyTjQyUVU2S3lpQkNaQjBSVXFGUEtkTTFYcGNwVm0wU1JFNkdEZDZJb3NpMEJiYVlJQnFr?oc=5)
+
+---
+
+### [抗インフルエンザ薬耐性株サーベイランス 2026年12月25日](https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG9yTUlEMTFHTHM3Nk01Y1ZDaTRaY3J0UEFJY0FwMlN1SGZuUzVpMk1CV3B2ZThfWG1rbUsyLWdySExmYkROSjJmc2JDNTdKUGhRMF9YbUQycGxidHB4QmxlbU02NWpZQXZyYkJNNTlzT3JUQWU5NDRrWjhLS19KcHBWUVZfTE1FQ1BxRG1nVXpMSWJycExualhaWVJLRHVtd2lKalRnaGUtQ0NyMWdQZDRxNm1fbkRE?oc=5)
+
+2026-12-25 <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [国立健康危機管理研究機構](https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG9yTUlEMTFHTHM3Nk01Y1ZDaTRaY3J0UEFJY0FwMlN1SGZuUzVpMk1CV3B2ZThfWG1rbUsyLWdySExmYkROSjJmc2JDNTdKUGhRMF9YbUQycGxidHB4QmxlbU02NWpZQXZyYkJNNTlzT3JUQWU5NDRrWjhLS19KcHBWUVZfTE1FQ1BxRG1nVXpMSWJycExualhaWVJLRHVtd2lKalRnaGUtQ0NyMWdQZDRxNm1fbkRE?oc=5)
 
 ---
 
@@ -78,6 +98,16 @@ last_modified_at: 2026-12-28
 
 ---
 
+### [中枢神経に炎症が起こる病気『視神経脊髄炎スペクトラム障害・NMOSD』を解説「原因不明の視力低下や手足のしびれが続いたらすぐに受診を」 - ニッポン放送 NEWS ONLINE](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QNERsTWd2dXhpeHUwMDd5NVQwSXRmWXhmSE9BWDg5NzVIajFXZTdXSGJ6VmppZ0hONHdxSGJ2MnptWXdTNWhkbXFIMFg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">脊髄炎</span>
+
+<span class="news-basis">対応：「脊髄炎」→ 予測適応症「脊髄炎 (myelitis)」（L5）</span>
+
+出典: [ニッポン放送 NEWS ONLINE](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QNERsTWd2dXhpeHUwMDd5NVQwSXRmWXhmSE9BWDg5NzVIajFXZTdXSGJ6VmppZ0hONHdxSGJ2MnptWXdTNWhkbXFIMFg?oc=5)
+
+---
+
 ### [季節性インフルエンザの流行が拡大、テト（旧正月）期間中の感染拡大リスク：肺炎や呼吸不全を防ぐための積極的な予防策。](https://news.google.com/rss/articles/CBMivwFBVV95cUxQRFR4Tm5mWG5vUzk1dzV1MG5TTllmXzZBVGlydUtKTnZUWXhuWW1TdGRSY0tOemh4Q1lUVU9QTE9oTWNBa3BDWndsa0dhZk5YMnlBWUMzU0JCT1VtTl9CY0Z2eDFpS2V2MDNOVFgweDlrWlowOEN2MFg3REYyd2JQT284TXA4bzJiS19QMFowRktuUDZXTktqU3FqSlFhWGRkTWFYZzM2dmlUZDB3Sl9ZeHNrYTJ2ZnRnT2JybDBzVQ?oc=5)
 
 2026-12-24 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">呼吸不全</span>
@@ -85,6 +115,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMivwFBVV95cUxQRFR4Tm5mWG5vUzk1dzV1MG5TTllmXzZBVGlydUtKTnZUWXhuWW1TdGRSY0tOemh4Q1lUVU9QTE9oTWNBa3BDWndsa0dhZk5YMnlBWUMzU0JCT1VtTl9CY0Z2eDFpS2V2MDNOVFgweDlrWlowOEN2MFg3REYyd2JQT284TXA4bzJiS19QMFowRktuUDZXTktqU3FqSlFhWGRkTWFYZzM2dmlUZDB3Sl9ZeHNrYTJ2ZnRnT2JybDBzVQ?oc=5)
+
+---
+
+### [立体的な「自画像」で心と症状表現　パーキンソン病患者の孤立防ぐアートセラピー広がる](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNUdBMGVEamxhZG15RktXYzBKcGhTQmxueGdYSmJyazJ1RlBWRklwZGIzUDF2Z1RpVjhldTdOekZrNmktQmFic0JSY2tjT3ZWUEtpMkZ0emlXQkk5bWRERjFKWUNRaW0zaG96WTBaMW9jNHNXZTl5NkpaX1lhMERxRlpGcnlBaXdtN1h30gGQAUFVX3lxTE1VRnVRMDB1X2xTSjdWNGxFOW5WUlZ1ZWxYazFXNTVuZG1yUFdQalViYXVWZ3hHdHV2UllKS19GU09DVHVRd0R6X2I4WjBXOEZ6VWRLd2ZjUGlNODh4TFhOTXo4VEdKMy1BbGJaaS04X3B0WlpVM0dyS2VOYUNLSXV6RWY5anJoaVBNUWtKUnIxeg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">パーキンソン病</span>
+
+<span class="news-basis">対応：「パーキンソン病」→ 既存の適応症</span>
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNUdBMGVEamxhZG15RktXYzBKcGhTQmxueGdYSmJyazJ1RlBWRklwZGIzUDF2Z1RpVjhldTdOekZrNmktQmFic0JSY2tjT3ZWUEtpMkZ0emlXQkk5bWRERjFKWUNRaW0zaG96WTBaMW9jNHNXZTl5NkpaX1lhMERxRlpGcnlBaXdtN1h30gGQAUFVX3lxTE1VRnVRMDB1X2xTSjdWNGxFOW5WUlZ1ZWxYazFXNTVuZG1yUFdQalViYXVWZ3hHdHV2UllKS19GU09DVHVRd0R6X2I4WjBXOEZ6VWRLd2ZjUGlNODh4TFhOTXo4VEdKMy1BbGJaaS04X3B0WlpVM0dyS2VOYUNLSXV6RWY5anJoaVBNUWtKUnIxeg?oc=5)
 
 ---
 
@@ -495,46 +535,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
 
 出典: [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1COTd4SkdVYzhENTJiSnF4R1JTLXZBRGRkZnhRaFNYN1pKZG5YeU1veWswcTUzbFExLWtwQ1M2RG5EWE5uWnNlcnZrcmNsTkI2QXJYVmxCSQ?oc=5)
-
----
-
-### [冬の呼吸器疾患予防：免疫力を高め、危険な兆候を見逃さないようにしましょう。](https://news.google.com/rss/articles/CBMingFBVV95cUxPYmFTLWlYT1pEZGdFVWRXWGNvVHE2RmJHZXhBWU5OT2Z2blZmOWJZRW5qVDg5SGJzUFBwWU5MSU5CeFNqeG1mQzY0dEZoaGx6LVk4ZHc2Qmw4UVBFV19udXprODB5QUk2aHJHVE02emdOTVJqNEM1cm9ZX3NDcjc4X2ZiYVBpVWZvN2VnSnpYY0xqREhJeHZhd3ZsMy03dw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPYmFTLWlYT1pEZGdFVWRXWGNvVHE2RmJHZXhBWU5OT2Z2blZmOWJZRW5qVDg5SGJzUFBwWU5MSU5CeFNqeG1mQzY0dEZoaGx6LVk4ZHc2Qmw4UVBFV19udXprODB5QUk2aHJHVE02emdOTVJqNEM1cm9ZX3NDcjc4X2ZiYVBpVWZvN2VnSnpYY0xqREhJeHZhd3ZsMy03dw?oc=5)
-
----
-
-### [季節性インフルエンザは心臓や脳に合併症を引き起こし、生命を脅かす可能性がある。](https://news.google.com/rss/articles/CBMihwFBVV95cUxNOUhSTkJlSWRwNzJGT1JUUEhuOWdTVXdpLW1qX0JUanBvNXdXbFpobEh2WUwtMGFDNFJGOFNJNWJobmF0OFBsU2JVMXFEbGtUS3ZYWXFOZ1ozZHdKcW5ZaWhtM2h5ZW5JYnRyck9FVFhNTHRvQ0dNNVBvNXJhVUs3QlNhZXFBSmM?oc=5)
-
-2026-12-14 <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxNOUhSTkJlSWRwNzJGT1JUUEhuOWdTVXdpLW1qX0JUanBvNXdXbFpobEh2WUwtMGFDNFJGOFNJNWJobmF0OFBsU2JVMXFEbGtUS3ZYWXFOZ1ozZHdKcW5ZaWhtM2h5ZW5JYnRyck9FVFhNTHRvQ0dNNVBvNXJhVUs3QlNhZXFBSmM?oc=5)
-
----
-
-### [インフルエンザA型およびRSウイルス感染症による小児の入院が増加している。](https://news.google.com/rss/articles/CBMickFVX3lxTE5QR0RuNHhkU1F6cHlibW9zQTFwNmc3V2FuTmhoU1B2cll4VTRCcklOdXNSZ3VtMEZxV2VBeUlLNzBTbFlIOTdYVHQ2Zm52QmRmbWhORERraHNHTVRxWldrbndta3c3VldJcmpabnJKNWlNUQ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMickFVX3lxTE5QR0RuNHhkU1F6cHlibW9zQTFwNmc3V2FuTmhoU1B2cll4VTRCcklOdXNSZ3VtMEZxV2VBeUlLNzBTbFlIOTdYVHQ2Zm52QmRmbWhORERraHNHTVRxWldrbndta3c3VldJcmpabnJKNWlNUQ?oc=5)
-
----
-
-### [季節性インフルエンザは呼吸器疾患を引き起こすだけでなく、心臓や脳の合併症にもつながる可能性がある。](https://news.google.com/rss/articles/CBMinAFBVV95cUxQbzN6cGdmQVpIaWZ4X1RhQ1dIWHQxM202QW9kT0JsUFM0RDRYS1M5WGZDZ294a2tGRS1aUlhkaWJKSDBLV2wwLVZkZHNGYmhyaEl6NTlrTzc4SEp2MlIxTlQ3cUxjUEVsTTFjZUQzY1k4bkI4Q2RvM1dSN1hJeHJMaWJjY1lJcW9aelFWVUdsN3hhOEVLRlN0NkdLYXE?oc=5)
-
-2026-12-13 <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQbzN6cGdmQVpIaWZ4X1RhQ1dIWHQxM202QW9kT0JsUFM0RDRYS1M5WGZDZ294a2tGRS1aUlhkaWJKSDBLV2wwLVZkZHNGYmhyaEl6NTlrTzc4SEp2MlIxTlQ3cUxjUEVsTTFjZUQzY1k4bkI4Q2RvM1dSN1hJeHJMaWJjY1lJcW9aelFWVUdsN3hhOEVLRlN0NkdLYXE?oc=5)
 
 ---
 

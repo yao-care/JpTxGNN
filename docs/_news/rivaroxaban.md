@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Rivaroxaban に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/rivaroxaban/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Rivaroxaban 関連ニュース
@@ -78,6 +78,36 @@ last_modified_at: 2026-12-27
 
 ---
 
+### [20－30代の痛風患者、腎臓がん・膀胱がんリスク高く](https://news.google.com/rss/articles/CBMigAFBVV95cUxOWG1jalU4WU1GYmJaLU9fRmRuRXZZNmt5UHBod0wyZGpoWEMzRXNlQ0FoQXJCSHhWR0N6bU1IWUp2bENNOVVGNzhrUnpNbHU3Z2ZnWkN5cDI2YURWeWpHRUtKVzRNdF9vUklRak05MEhwZHg0TGpQSGNPTjhwZjNpbA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">腎臓がん</span> <span class="news-indication-tag">膀胱がん</span> <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">対応：「痛風」→ 予測適応症「痛風 (gout)」（L5）</span>
+
+出典: [조선일보](https://news.google.com/rss/articles/CBMigAFBVV95cUxOWG1jalU4WU1GYmJaLU9fRmRuRXZZNmt5UHBod0wyZGpoWEMzRXNlQ0FoQXJCSHhWR0N6bU1IWUp2bENNOVVGNzhrUnpNbHU3Z2ZnWkN5cDI2YURWeWpHRUtKVzRNdF9vUklRak05MEhwZHg0TGpQSGNPTjhwZjNpbA?oc=5)
+
+---
+
+### [ヴィンロン総合病院が、初の脳血栓除去手術を成功裏に実施した。](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZE5FWmp3VnhXTEpCRWxSS0I4TTdVTkVicjU2ZDNuczlFbDdCemVUSzZPejRKX0dSMC1nVWMtUFo3ZkRpZ1ZTYzRCOC1WT29HLU10UFJKQmI5VTJLTWdEMlJnTjc5WWpjQVN5enQ2Q3FtLVFiNml5MWo2NHBlM3FJWTBrN1JoWl82R2x3OEkxLW4yOHhfTGZDWjNNS0VfUm9pcEUwclZrRlJPdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">血栓</span>
+
+<span class="news-basis">対応：「血栓」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZE5FWmp3VnhXTEpCRWxSS0I4TTdVTkVicjU2ZDNuczlFbDdCemVUSzZPejRKX0dSMC1nVWMtUFo3ZkRpZ1ZTYzRCOC1WT29HLU10UFJKQmI5VTJLTWdEMlJnTjc5WWpjQVN5enQ2Q3FtLVFiNml5MWo2NHBlM3FJWTBrN1JoWl82R2x3OEkxLW4yOHhfTGZDWjNNS0VfUm9pcEUwclZrRlJPdw?oc=5)
+
+---
+
+### [ヴィンロン総合病院で初めて脳血栓除去手術が成功しました。](https://news.google.com/rss/articles/CBMiogFBVV95cUxNZUQzVGoyVUl3Nm1aemgxR0lMcTBnZGhZZTFaYi1WUXJhR0UtQ0xqTDRpQWRnSHNKMHRUX1NmRUF0RGRIUVptQlV2WmVrOUpCYkc3ZHhfSkR6Yzg1TEdqaDdLZ1VvWmhQTUZCNnV4bDZ5RTdGN3RZT2p2aWUxV3JhaTdWUG9JbEtOVmprbVZBYU90SHpiOE90ekR2SWFTOFhROHc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">血栓</span>
+
+<span class="news-basis">対応：「血栓」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxNZUQzVGoyVUl3Nm1aemgxR0lMcTBnZGhZZTFaYi1WUXJhR0UtQ0xqTDRpQWRnSHNKMHRUX1NmRUF0RGRIUVptQlV2WmVrOUpCYkc3ZHhfSkR6Yzg1TEdqaDdLZ1VvWmhQTUZCNnV4bDZ5RTdGN3RZT2p2aWUxV3JhaTdWUG9JbEtOVmprbVZBYU90SHpiOE90ekR2SWFTOFhROHc?oc=5)
+
+---
+
 ### [自己免疫疾患・リウマチ・膠原病とは？ 北とかちみんなのクリニック 清水裕香副院長～ドクターリレー（８３）](https://news.google.com/rss/articles/CBMic0FVX3lxTE5GQUNSQlFQTzBpbUhmMEJ4ek15WDRmNkw5dkdLLWZfajhHZUZyUDMySVJCdTI4SXZGY2Z6elBhQUc2SkNua3IzcDVENDJEVEFmdHpkY1p4M3dsRHcyRDBOTzQtMFA4SnY4R0dBd0VQdXdSRms?oc=5)
 
 2026-12-23 <span class="news-indication-tag">リウマチ</span>
@@ -95,6 +125,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">対応：「リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5wZDVVV19qQ0tZbmFORkRYY2ctMnE4Vm9iblJ0YnNSSkVwOWxxbl9vWUNZVDdMZldvclQ3bVdlbEQtdURfcWVELTA5WHNPUW1zQTRKQ1dJakdraW16M2p2OHRhUC1pbTFzZTRUQnZtVlNEcnRVQVVPNFRwTGdPYkk?oc=5)
+
+---
+
+### [寒冷時に痛風発作を引き起こす5つの間違い。](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY3VnZjZ4a2tqVEdNa2NzNG1OSkNHdm1tclliV3JUYjZNQ21iYnBKNDYzVEJLc3JJdjhHdV9RVnozMk0yVnhISC03WUp4ZFZQSFE1akh3UFhmYVk5ZFRjOXRxdW1taklkVnFFLWliNTBaQThQN0hIeE5DcHlybFhWUnZoM2ZLdkJmbkY0?oc=5)
+
+2026-12-22 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">対応：「痛風」→ 予測適応症「痛風 (gout)」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY3VnZjZ4a2tqVEdNa2NzNG1OSkNHdm1tclliV3JUYjZNQ21iYnBKNDYzVEJLc3JJdjhHdV9RVnozMk0yVnhISC03WUp4ZFZQSFE1akh3UFhmYVk5ZFRjOXRxdW1taklkVnFFLWliNTBaQThQN0hIeE5DcHlybFhWUnZoM2ZLdkJmbkY0?oc=5)
 
 ---
 
@@ -495,46 +535,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">対応：「血栓」→ 既存の適応症</span>
 
 出典: [CareNet.com](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LeFFPSnBleWZ3SXlLTHBhcjFNSmFhMnpfMHRWb0hhNDBJUDJ6eVhrTUJOajUyd0Q3b085cndyWVpXMC1mYUhMWEc5Z0Fwd2Q2by1mR3F0MDdJRWxB?oc=5)
-
----
-
-### [【静岡県静岡市】わずか6mLの採血でがん・認知（MCI：軽度認知障害）リスクを評価する「メタロ・バランス検査」、草薙整形外科リウマチクリニックにて2027年1月からの予約受付を開始 - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE5RdWJUTkdsLVZvaUdoXzZEZTVSTnczaEk5SC1pSzI1ZmRTUXVvdV9QNkxzYTZyck1uVkNjcUkxTnZXZHNnVTl6LUZMQW50MWduZXZFd29jREdPRTRYVDdUUHNOU1hLOUhnQ1E?oc=5)
-
-2026-12-11 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">リウマチ</span>
-
-<span class="news-basis">対応：「リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
-
-出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE5RdWJUTkdsLVZvaUdoXzZEZTVSTnczaEk5SC1pSzI1ZmRTUXVvdV9QNkxzYTZyck1uVkNjcUkxTnZXZHNnVTl6LUZMQW50MWduZXZFd29jREdPRTRYVDdUUHNOU1hLOUhnQ1E?oc=5)
-
----
-
-### [【画像】「関節リウマチ」で食べてはいけないものはあるの？薬の効き方に影響する食べ物も解説！ 4/6](https://news.google.com/rss/articles/CBMifEFVX3lxTE9WeWdLWkJ5VndBUW1uV3JrMmZhWWc2MWFSZFJ0aXY0V3p4bU44NXo5TGQ1LXc3UjBtRFJHSFRPNVFFQzYxQW4xSlFpdFo5NWl6SDBidk5KLU85TUx3Vk5IcGNSSVhhc3hqWk1GNk1QNERMdG1lWnhqNTJVS1E?oc=5)
-
-2026-12-10 <span class="news-indication-tag">関節リウマチ</span>
-
-<span class="news-basis">対応：「関節リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE9WeWdLWkJ5VndBUW1uV3JrMmZhWWc2MWFSZFJ0aXY0V3p4bU44NXo5TGQ1LXc3UjBtRFJHSFRPNVFFQzYxQW4xSlFpdFo5NWl6SDBidk5KLU85TUx3Vk5IcGNSSVhhc3hqWk1GNk1QNERMdG1lWnhqNTJVS1E?oc=5)
-
----
-
-### [「関節リウマチ」で食べてはいけないものはあるの？薬の効き方に影響する食べ物も解説！ (2026年12月10日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuTDFIX0dFamRGb0I4dTZaZ2JmQ095LURoZkhhb3lJS3NpSHpBTEp5U3dPWEl2UUtHYml1WmZaR2RzNFo0SzZVTWJ0bDVJTXRhZFcwdlAyV0VvQjlqS0E?oc=5)
-
-2026-12-10 <span class="news-indication-tag">関節リウマチ</span>
-
-<span class="news-basis">対応：「関節リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuTDFIX0dFamRGb0I4dTZaZ2JmQ095LURoZkhhb3lJS3NpSHpBTEp5U3dPWEl2UUtHYml1WmZaR2RzNFo0SzZVTWJ0bDVJTXRhZFcwdlAyV0VvQjlqS0E?oc=5)
-
----
-
-### [「痛風」はお酒や食事に気をつけるだけでは不十分？尿酸値を上げる“意外な原因”とは (2026年12月9日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MR1BRNm5yb1dJdnd4RDhKdm5FNVkwQ0o4Q0xxSGJWbV9xQUhLUkJtWGp0UkZ5emctVTM2VWFGQldZZjhnb19nY2ZDdnFQQmNudm1Cb1JTR0hPTHA4M1E?oc=5)
-
-2026-12-09 <span class="news-indication-tag">痛風</span>
-
-<span class="news-basis">対応：「痛風」→ 予測適応症「痛風 (gout)」（L5）</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MR1BRNm5yb1dJdnd4RDhKdm5FNVkwQ0o4Q0xxSGJWbV9xQUhLUkJtWGp0UkZ5emctVTM2VWFGQldZZjhnb19nY2ZDdnFQQmNudm1Cb1JTR0hPTHA4M1E?oc=5)
 
 ---
 

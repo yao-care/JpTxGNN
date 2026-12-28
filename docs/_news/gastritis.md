@@ -3,9 +3,9 @@ layout: default
 title: "胃炎 (gastritis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "胃炎 (gastritis) に関する健康ニュース。ニュース 4 件、関連医薬品 6 件。"
+description: "胃炎 (gastritis) に関する健康ニュース。ニュース 6 件、関連医薬品 6 件。"
 permalink: /news/gastritis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-28
 ---
 
 # 胃炎 (gastritis) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="胃炎 (gastritis) に関するニュースは？">
-<strong>胃炎 (gastritis)</strong> には現在 <strong>4 件</strong>の関連ニュースと 6 件の関連医薬品があります。
+<strong>胃炎 (gastritis)</strong> には現在 <strong>6 件</strong>の関連ニュースと 6 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,23 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 関連ニュース（4 件）
+## 関連ニュース（6 件）
+
+### [小林尊とジャイアント白田が語った現役時代の胃炎と今の食欲 ホットドッグ店の準備には「コケてほしくない」](https://news.google.com/rss/articles/CBMid0FVX3lxTFBvSFhvb1o5WUpMQ3ZYeEhpZmZfSG1PVl9ubmZoVXZGOTVObkprQlE4Qk9FT2NtcUc3ZHZKYXBKcUxzN09EZ2xaVGVUUHZEcjk2eVVkWm9MSVJRcFhlRkh0ZGQ1U3ZpNThRSVhhcWoyTWd5cVRpMzF3?oc=5)
+
+2026-12-27
+
+出典: [mediadogs.jp](https://news.google.com/rss/articles/CBMid0FVX3lxTFBvSFhvb1o5WUpMQ3ZYeEhpZmZfSG1PVl9ubmZoVXZGOTVObkprQlE4Qk9FT2NtcUc3ZHZKYXBKcUxzN09EZ2xaVGVUUHZEcjk2eVVkWm9MSVJRcFhlRkh0ZGQ1U3ZpNThRSVhhcWoyTWd5cVRpMzF3?oc=5)
+
+---
+
+### [画像27 / 31＞「余命半年」を宣告された夫→誰もが認める「黄色さ」で病院へ行き余命宣告…初診の「胃炎」から末期のすい臓がん判明まで【作者に聞く】](https://news.google.com/rss/articles/CBMibkFVX3lxTE96WEthR1RmYWRqSVNzR1ZxYXJSX3kxNUdGLVV2Z05oeWw0NXRvQ1RfREpvUDRGaTBJTjRxZEhPdTNKN3RhTkdDS19IV0paNXZIUHlfTmJaMmpwQzhuQjJjQWRpQlNXMGp1MjRPM05B?oc=5)
+
+2026-12-25
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE96WEthR1RmYWRqSVNzR1ZxYXJSX3kxNUdGLVV2Z05oeWw0NXRvQ1RfREpvUDRGaTBJTjRxZEhPdTNKN3RhTkdDS19IV0paNXZIUHlfTmJaMmpwQzhuQjJjQWRpQlNXMGp1MjRPM05B?oc=5)
+
+---
 
 ### [画像20 / 31＞「余命半年」を宣告された夫→誰もが認める「黄色さ」で病院へ行き余命宣告…初診の「胃炎」から末期のすい臓がん判明まで【作者に聞く】](https://news.google.com/rss/articles/CBMibkFVX3lxTE5iZVl1eEdLZlBUM0RDVElZMXJ1a0NVT28xQTd0aFR3ckZoanp1T0xCT3I1RGVtaGM5S1FWUDlJUUNlcks2cXVIMUhkLVVDanNOQ3h6a1Y1NGcwWDhSM01vX3gtYmxFSFdLWVJ4TC13?oc=5)
 

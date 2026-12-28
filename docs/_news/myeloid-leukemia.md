@@ -49,6 +49,14 @@ last_modified_at: 2026-12-28
 
 ## 関連ニュース（50 件）
 
+### [ブロードウェイのベテランたち、血液がん研究のためにブレット・ハンナ＝シャフォードを追悼するハーフマラソンに参加](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOTFaYmtoYUkwdmNHR2ZObTNtMVJZalozYS1CNk16ai0xczRNTFNpYzUzdm9GaGpTYlBDRXNEREpsUTA1V1g4eE81bmxZVmZGSmpramNoUGVubXJMdjdIMkJ3QlVhakxpQ2d2QVJaZWk3NEswdWhzOC11c29mZkN3eXZEMnlmZlY1em03NThVT0JBYjVxeFhETWNDYTlUenpMWFJneTN1MkF5LThZbnUyRVgyMnl0aER1MWx6YXhicjZzTkNkR3l6TnpES1FJUkk2dlQ2ZmNqaFFhblgySEJYUU1zXzE?oc=5)
+
+2026-12-28
+
+出典: [BroadwayWorld](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOTFaYmtoYUkwdmNHR2ZObTNtMVJZalozYS1CNk16ai0xczRNTFNpYzUzdm9GaGpTYlBDRXNEREpsUTA1V1g4eE81bmxZVmZGSmpramNoUGVubXJMdjdIMkJ3QlVhakxpQ2d2QVJaZWk3NEswdWhzOC11c29mZkN3eXZEMnlmZlY1em03NThVT0JBYjVxeFhETWNDYTlUenpMWFJneTN1MkF5LThZbnUyRVgyMnl0aER1MWx6YXhicjZzTkNkR3l6TnpES1FJUkk2dlQ2ZmNqaFFhblgySEJYUU1zXzE?oc=5)
+
+---
+
 ### [セルトリオン、「トルキシマ」の日本製造販売承認を取得…固形がんを超え血液がんまで製品ラインナップを拡充](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1yaHEwOGltTS1obmszOGtVSUI4Q0RWOTQ3dTVzaXZqM0M1Tzd4dEpQSGtXMFVHNXN3MlMxbXZyX3ctLWUxVnhxMUxHczN1dFUxU0UwZDh4Zk5WQjRG?oc=5)
 
 2026-12-28
@@ -70,6 +78,14 @@ last_modified_at: 2026-12-28
 2026-12-27
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/9b5a523199143d72ec97bdcad16ca05b6217bb8c?source=rss)
+
+---
+
+### [血液がん治療薬の世界市場（2026年～2032年）、市場規模（標的療法、化学療法、免疫療法、その他）・分析レポートを発表](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9BYlFncU5oSmFkd3dvbXhTV2ZKcTlVRWI5QVV2VGVUYUw1TTB2c1RERFR2MlFCbjhMSlNXOGVZX1A3QmZtUU1v?oc=5)
+
+2026-12-27
+
+出典: [Newscast.jp](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9BYlFncU5oSmFkd3dvbXhTV2ZKcTlVRWI5QVV2VGVUYUw1TTB2c1RERFR2MlFCbjhMSlNXOGVZX1A3QmZtUU1v?oc=5)
 
 ---
 
@@ -102,6 +118,14 @@ last_modified_at: 2026-12-28
 2026-12-25
 
 出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiekFVX3lxTE1scFRmRnQtbjlEOU1obkotQXJiTFlGZlpxVXljRzJJREc2WURvOS1RUE1QWDRZeEtzQ25zRFlJTkpxejhHVWdWWFV6VWJVN1hRT3VQU3dfQzZJSzl6MGtvcWo5WmdkUnRDVi1GMlBiZjYwNXd1Y184Z0Z30gF_QVVfeXFMTXZuRDFkSFAwYWRYNXo4YTNNLV9JcnJUMlRNQnR6RDNYMkJBWlhnZVNKenhXbW1CUTM1YkpqZmhkZXBmMXBzRXFIcllmZTd1UDJYSXBqRHBmWjcyWFlidXR2T21ReFVPWVBxVGwzRk03cURveUdyTDBHcGc0WjhCaw?oc=5)
+
+---
+
+### [金曜5時台 ニュース・気象情報/たより神奈川/きょうは何の日/血液がん - マイあさ!](https://news.google.com/rss/articles/CBMickFVX3lxTFBOcnA0U2o2LW9GeUdlVkFzc185RFMzcTdjT09iRTJCdkM4Q3cwU3E1RE53WFluODNvQmpKSmtBcGlqSTZzWVNadXB2blg1bFdYQXJlbzIzazNQR0ltOFJ6MWhmTUJJd3llak1kdTBvc0R3Zw?oc=5)
+
+2026-12-25
+
+出典: [NHK](https://news.google.com/rss/articles/CBMickFVX3lxTFBOcnA0U2o2LW9GeUdlVkFzc185RFMzcTdjT09iRTJCdkM4Q3cwU3E1RE53WFluODNvQmpKSmtBcGlqSTZzWVNadXB2blg1bFdYQXJlbzIzazNQR0ltOFJ6MWhmTUJJd3llak1kdTBvc0R3Zw?oc=5)
 
 ---
 
@@ -422,30 +446,6 @@ last_modified_at: 2026-12-28
 2026-12-10
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNeXV0Uno4azdiMVNGMDVJVzN3N0h2T1A1V2NtcExfVjlMbEtwOGFBc0ZsM3FQMmJ2Z0dMZ3RJWDZ4S1I0cGdtUjdON0JzZHBfYl93X1ZtMDR6a1lpQnpCVDV5MVZxbEt2ZHI5VnpLTmM1ekdFMzFoeEtmRTZkUVl6WXJmVTFHSmp4ZVB3dExid2ZPX0R1Nko2bVYtaVRLNTQ?oc=5)
-
----
-
-### [医師たちが、染髪や夜更かしが白血病の原因になるかどうかについての質問に答えます。](https://news.google.com/rss/articles/CBMikAFBVV95cUxPT2MyRXlkU2pxQ0RWWXljemxkVGdRYmwxYUp1RkVuQjNSZEZIblhLUW04YjNoNFIwbFA1ZWpCOEt3cFg3ZEFGeEhwb0pXVUNSSENxTmNoWnE2aEkxalRKN0JEeEU5cE1FdFhKaDRHa2FldWdGTzNWN2ExTDZCWHFYWUxOeDBHMGRyZW9fT1hWQWg?oc=5)
-
-2026-12-09
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPT2MyRXlkU2pxQ0RWWXljemxkVGdRYmwxYUp1RkVuQjNSZEZIblhLUW04YjNoNFIwbFA1ZWpCOEt3cFg3ZEFGeEhwb0pXVUNSSENxTmNoWnE2aEkxalRKN0JEeEU5cE1FdFhKaDRHa2FldWdGTzNWN2ExTDZCWHFYWUxOeDBHMGRyZW9fT1hWQWg?oc=5)
-
----
-
-### [IN8bioがASH 2026でINB-100白血病試験データを発表予定 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTFBPRzh0RE9JUmo3a2plQjlOSXlCVGZqQTBsNFkzYXo1QUQxZjBWYU9hZEJQSmJYSWM0WHFzSnpKYllLUlpZczZwUFUxZ3k3TWM3RkdEb1RQTmVQLXJCTzVabjVERzNKTjZnNGFlR3dFZWc?oc=5)
-
-2026-12-08
-
-出典: [Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTFBPRzh0RE9JUmo3a2plQjlOSXlCVGZqQTBsNFkzYXo1QUQxZjBWYU9hZEJQSmJYSWM0WHFzSnpKYllLUlpZczZwUFUxZ3k3TWM3RkdEb1RQTmVQLXJCTzVabjVERzNKTjZnNGFlR3dFZWc?oc=5)
-
----
-
-### [ダン・ティとハウ・ホアンが白血病と診断される：血液検査で病気がわかるのか？](https://news.google.com/rss/articles/CBMijgFBVV95cUxQczQwb1ZMQlhVOWtnOG9iX3ZFS2dxVDMwXzAxQ3NsM1dlSUxqd3NIcFMwT2pUZmpfWkFmcVBEN040QkpzSEtlcjBMOUh5SlBWRFFMS3RZMUg5dUU5ZnhNM2xNWW5FTGo0WmFyb0VRT3cwNTdlUGl2MHpSdHprc0pJRmZtSC0xSk0xVUZzRkx3?oc=5)
-
-2026-12-08
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxQczQwb1ZMQlhVOWtnOG9iX3ZFS2dxVDMwXzAxQ3NsM1dlSUxqd3NIcFMwT2pUZmpfWkFmcVBEN040QkpzSEtlcjBMOUh5SlBWRFFMS3RZMUg5dUU5ZnhNM2xNWW5FTGo0WmFyb0VRT3cwNTdlUGl2MHpSdHprc0pJRmZtSC0xSk0xVUZzRkx3?oc=5)
 
 ---
 

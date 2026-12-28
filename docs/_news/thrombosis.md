@@ -3,9 +3,9 @@ layout: default
 title: "血栓 (thrombosis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "血栓 (thrombosis) に関する健康ニュース。ニュース 4 件、関連医薬品 3 件。"
+description: "血栓 (thrombosis) に関する健康ニュース。ニュース 6 件、関連医薬品 3 件。"
 permalink: /news/thrombosis/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-28
 ---
 
 # 血栓 (thrombosis) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="血栓 (thrombosis) に関するニュースは？">
-<strong>血栓 (thrombosis)</strong> には現在 <strong>4 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>血栓 (thrombosis)</strong> には現在 <strong>6 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,23 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## 関連ニュース（4 件）
+## 関連ニュース（6 件）
+
+### [ヴィンロン総合病院が、初の脳血栓除去手術を成功裏に実施した。](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZE5FWmp3VnhXTEpCRWxSS0I4TTdVTkVicjU2ZDNuczlFbDdCemVUSzZPejRKX0dSMC1nVWMtUFo3ZkRpZ1ZTYzRCOC1WT29HLU10UFJKQmI5VTJLTWdEMlJnTjc5WWpjQVN5enQ2Q3FtLVFiNml5MWo2NHBlM3FJWTBrN1JoWl82R2x3OEkxLW4yOHhfTGZDWjNNS0VfUm9pcEUwclZrRlJPdw?oc=5)
+
+2026-12-23
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZE5FWmp3VnhXTEpCRWxSS0I4TTdVTkVicjU2ZDNuczlFbDdCemVUSzZPejRKX0dSMC1nVWMtUFo3ZkRpZ1ZTYzRCOC1WT29HLU10UFJKQmI5VTJLTWdEMlJnTjc5WWpjQVN5enQ2Q3FtLVFiNml5MWo2NHBlM3FJWTBrN1JoWl82R2x3OEkxLW4yOHhfTGZDWjNNS0VfUm9pcEUwclZrRlJPdw?oc=5)
+
+---
+
+### [ヴィンロン総合病院で初めて脳血栓除去手術が成功しました。](https://news.google.com/rss/articles/CBMiogFBVV95cUxNZUQzVGoyVUl3Nm1aemgxR0lMcTBnZGhZZTFaYi1WUXJhR0UtQ0xqTDRpQWRnSHNKMHRUX1NmRUF0RGRIUVptQlV2WmVrOUpCYkc3ZHhfSkR6Yzg1TEdqaDdLZ1VvWmhQTUZCNnV4bDZ5RTdGN3RZT2p2aWUxV3JhaTdWUG9JbEtOVmprbVZBYU90SHpiOE90ekR2SWFTOFhROHc?oc=5)
+
+2026-12-23
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxNZUQzVGoyVUl3Nm1aemgxR0lMcTBnZGhZZTFaYi1WUXJhR0UtQ0xqTDRpQWRnSHNKMHRUX1NmRUF0RGRIUVptQlV2WmVrOUpCYkc3ZHhfSkR6Yzg1TEdqaDdLZ1VvWmhQTUZCNnV4bDZ5RTdGN3RZT2p2aWUxV3JhaTdWUG9JbEtOVmprbVZBYU90SHpiOE90ekR2SWFTOFhROHc?oc=5)
+
+---
 
 ### [整形外科の股関節・膝関節手術のときの予防的抗血栓薬はどうする？（解説：後藤 信哉 氏）－2203｜CareNet.com](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1qSzhVNUZzVDc3dmlDVG5Pa01NWG5aWGItRGxkUmVmN2FqZ1VEMDAzQkNWejZqYUNtMVdCWW04dzhTYm9CTGw0ZkM1eGM0TW9nMTAyc2dzT2E2TFNQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Trihexyphenidyl に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/trihexyphenidyl/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-28
 ---
 
 # Trihexyphenidyl 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Trihexyphenidyl に関するニュースは？">
-<strong>Trihexyphenidyl</strong> には現在 <strong>7 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Trihexyphenidyl</strong> には現在 <strong>9 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/trihexyphenidyl/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（7 件）
+## 関連ニュース（9 件）
+
+### [Beth Dobbin、1日22時間寝たきりで「人生を壊された」 東京五輪出場の元スプリンターが筋痛性脳脊髄炎を告白](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5PQmVjNVpHMHRab01KSmRTRGtON2NCanNhSzNESk1URzNnai1ZcWhlbVUtMUxDYkxmMmE1MjBHODQ4NzdTcE0wcWNzdXVSRGs?oc=5)
+
+2026-12-27 <span class="news-indication-tag">脊髄炎</span>
+
+<span class="news-basis">対応：「脊髄炎」→ 予測適応症「脊髄炎 (myelitis)」（L5）</span>
+
+出典: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5PQmVjNVpHMHRab01KSmRTRGtON2NCanNhSzNESk1URzNnai1ZcWhlbVUtMUxDYkxmMmE1MjBHODQ4NzdTcE0wcWNzdXVSRGs?oc=5)
+
+---
+
+### [中枢神経に炎症が起こる病気『視神経脊髄炎スペクトラム障害・NMOSD』を解説「原因不明の視力低下や手足のしびれが続いたらすぐに受診を」 - ニッポン放送 NEWS ONLINE](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QNERsTWd2dXhpeHUwMDd5NVQwSXRmWXhmSE9BWDg5NzVIajFXZTdXSGJ6VmppZ0hONHdxSGJ2MnptWXdTNWhkbXFIMFg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">脊髄炎</span>
+
+<span class="news-basis">対応：「脊髄炎」→ 予測適応症「脊髄炎 (myelitis)」（L5）</span>
+
+出典: [ニッポン放送 NEWS ONLINE](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QNERsTWd2dXhpeHUwMDd5NVQwSXRmWXhmSE9BWDg5NzVIajFXZTdXSGJ6VmppZ0hONHdxSGJ2MnptWXdTNWhkbXFIMFg?oc=5)
+
+---
 
 ### [「第3回国際NMOSDサミット」開催レポート――「伝える」ことで広がるNMOSDのつながり(Medical Note)](https://news.yahoo.co.jp/articles/658d90b8d2b8dc411f3fc3b4b3fc829ce409f9f7?source=rss)
 

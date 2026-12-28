@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Flecainide に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/flecainide/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Flecainide 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Flecainide に関するニュースは？">
-<strong>Flecainide</strong> には現在 <strong>13 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>Flecainide</strong> には現在 <strong>14 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/flecainide/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（13 件）
+## 関連ニュース（14 件）
+
+### [脳血管疾患および脳卒中の診断と治療に関する科学ワークショップ「花咲く石の国」。](https://news.google.com/rss/articles/CBMisgFBVV95cUxPc0J1NVdVQUREX1JHdnhxOHd4QWZWcUFfd2ZiS3JsQ0dpbjdKRUFadlFwY3R6c0VZNUZ4b1Q0QkpVZW9tdko1bTRkZlpXY1pjeXh2aDZtZ2RyVDRHQ3A1cE9hOHpPZ2hDR0xRVEtzMkYyaTl4dUgweVp1MXRtR3haaGhkaERsaHpIWFhQbGdHOWJZZkpBRmlVRWRsRzIxbW52Q0NRYjZiYWtuSFVUX2pJeFZ3?oc=5)
+
+2026-12-26 <span class="news-indication-tag">脳血管疾患</span>
+
+<span class="news-basis">対応：「脳血管疾患」→ 予測適応症「cerebrovascular disorder」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMisgFBVV95cUxPc0J1NVdVQUREX1JHdnhxOHd4QWZWcUFfd2ZiS3JsQ0dpbjdKRUFadlFwY3R6c0VZNUZ4b1Q0QkpVZW9tdko1bTRkZlpXY1pjeXh2aDZtZ2RyVDRHQ3A1cE9hOHpPZ2hDR0xRVEtzMkYyaTl4dUgweVp1MXRtR3haaGhkaERsaHpIWFhQbGdHOWJZZkpBRmlVRWRsRzIxbW52Q0NRYjZiYWtuSFVUX2pJeFZ3?oc=5)
+
+---
 
 ### [動悸が気になる50代は何を食べる？心臓専門医がすすめる「身近な食材」と食べるタイミング(HALMEK up)](https://news.yahoo.co.jp/articles/857c3bef99bc92836671e7b6b668188cebefc89f?source=rss)
 

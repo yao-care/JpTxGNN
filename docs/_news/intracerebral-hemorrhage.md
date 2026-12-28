@@ -3,9 +3,9 @@ layout: default
 title: "脳内出血 (intracerebral hemorrhage) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "脳内出血 (intracerebral hemorrhage) に関する健康ニュース。ニュース 9 件、関連医薬品 2 件。"
+description: "脳内出血 (intracerebral hemorrhage) に関する健康ニュース。ニュース 14 件、関連医薬品 2 件。"
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-28
 ---
 
 # 脳内出血 (intracerebral hemorrhage) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="脳内出血 (intracerebral hemorrhage) に関するニュースは？">
-<strong>脳内出血 (intracerebral hemorrhage)</strong> には現在 <strong>9 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>脳内出血 (intracerebral hemorrhage)</strong> には現在 <strong>14 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,47 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 関連ニュース（9 件）
+## 関連ニュース（14 件）
+
+### [脳内出血で療養中の清原翔、近影ショット公開 海辺で見せた笑顔にファン歓喜「元気なお顔にうれしいです」](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xaVdrMG1XamotbEtJVmFNMmI2dnp6MzRDYUxvXzRHNjFuWkFQenNkVmpYemZ2ZXZUUE5lVUwwcTJkbE5RNzBmQ2tTcU12SEQ0emZYZ3JsUzhwQ09OUUE?oc=5)
+
+2026-12-27
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xaVdrMG1XamotbEtJVmFNMmI2dnp6MzRDYUxvXzRHNjFuWkFQenNkVmpYemZ2ZXZUUE5lVUwwcTJkbE5RNzBmQ2tTcU12SEQ0emZYZ3JsUzhwQ09OUUE?oc=5)
+
+---
+
+### [脳内出血で療養中の清原翔、仲間との“年内ラスト集結”ショットで笑顔 ファン歓喜「絆ほんと尊い」「パワーもらってます！」](https://news.google.com/rss/articles/CBMib0FVX3lxTFA0Q3VnUF83N0JOQ2JralFZMzM4b0l5Znc2eHBRWXlBVFgwTVZFaWZUMFJ2NVBRLW1qb1Ryd3hZT2VmVzczVnNTMk1HVzJleWdmSGF3THdpU1d4dG81VmlVTklNWFliQ0IzOVgydlR1QQ?oc=5)
+
+2026-12-26
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTFA0Q3VnUF83N0JOQ2JralFZMzM4b0l5Znc2eHBRWXlBVFgwTVZFaWZUMFJ2NVBRLW1qb1Ryd3hZT2VmVzczVnNTMk1HVzJleWdmSGF3THdpU1d4dG81VmlVTklNWFliQ0IzOVgydlR1QQ?oc=5)
+
+---
+
+### [脳内出血で療養中の清原翔、リハビリの近況報告「1日1食は口から摂取してるぞ！」「グミ食べれるようになってたー！」 エール続々と届く「努力家で尊敬しかないです」](https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtT0FqVzBjSzhtek90bTBhVlI0T015VDVwX2NfRVh0MHNRNFQ5Qi1MT285aDNtUy1yRUxOTlRqemRnY0xtWVU3UGN2a2FtNngzcDlsUzVKRktNZTZheHc?oc=5)
+
+2026-12-26
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtT0FqVzBjSzhtek90bTBhVlI0T015VDVwX2NfRVh0MHNRNFQ5Qi1MT285aDNtUy1yRUxOTlRqemRnY0xtWVU3UGN2a2FtNngzcDlsUzVKRktNZTZheHc?oc=5)
+
+---
+
+### [声優の伊藤健太郎、脳内出血で休養 緊急手術の経過は良好「リハビリテーション治療に専念」](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1vQ2dyWkNvMDFEb3NwSW5BZ19IZVRDN2t0dlhMTDdpbE02a0c5NndyU2JYSkYwTlYzY1RBQ2YxcEZ2cWJXWjAwM2hkVG1JY19CVVJUcXpFYkxzdkRWQkE?oc=5)
+
+2026-12-26
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1vQ2dyWkNvMDFEb3NwSW5BZ19IZVRDN2t0dlhMTDdpbE02a0c5NndyU2JYSkYwTlYzY1RBQ2YxcEZ2cWJXWjAwM2hkVG1JY19CVVJUcXpFYkxzdkRWQkE?oc=5)
+
+---
+
+### [脳内出血で療養中の清原翔、新たな挑戦 “メンノン同期”との縁でコラボ ファンも応援「スゴすぎるー！」「楽しみ！」](https://news.google.com/rss/articles/CBMidEFVX3lxTE1TbUFsZ2ZfY3R2c3ZRZjh4YnQ2bGlHdnRrMlVQdDJleXVObHNYLUFKcjdBYmkyeUxxNkFyQmhzcFlTVUJ1c25RSjN6bUhZRFlUQzVoSXdLcEhmU1lEUkRsaFAzdF9nemFIT0QtVnFGNGsxcy1J?oc=5)
+
+2026-12-24
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMidEFVX3lxTE1TbUFsZ2ZfY3R2c3ZRZjh4YnQ2bGlHdnRrMlVQdDJleXVObHNYLUFKcjdBYmkyeUxxNkFyQmhzcFlTVUJ1c25RSjN6bUhZRFlUQzVoSXdLcEhmU1lEUkRsaFAzdF9nemFIT0QtVnFGNGsxcy1J?oc=5)
+
+---
 
 ### [脳内出血で療養中の清原翔『メンズノンノ』モデル卒業 13年間に感謝…“撮影ショット”添え「生涯の仕事」と「一生の友達」に出会えた場所](https://news.google.com/rss/articles/CBMib0FVX3lxTE1VYjBBOXB3YUdyeVFQbjc0REZuank2TzBDQ0pGeWZ6d0ROQXIweUZreTJvaDZiUkg3c1d2VzVuZEF3eUxEN1R4ZnpiTVhRcURSY0hza0FtN0lFc0haRHpDTEM0SmVzUU95V3JWbFlwOA?oc=5)
 

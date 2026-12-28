@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "肝臓がん (liver sarcoma) に関する健康ニュース。ニュース 33 件、関連医薬品 1 件。"
 permalink: /news/liver-sarcoma/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # 肝臓がん (liver sarcoma) 関連ニュース
@@ -31,14 +31,6 @@ last_modified_at: 2026-12-27
 </div>
 
 ## 関連ニュース（33 件）
-
-### [進行した大腸がんで闘病したり、亡くなったりするのを避けるには、毎年の便潜血検査に内視鏡検査…利用できる医療体制はあるのだから](https://news.google.com/rss/articles/CBMibkFVX3lxTE12MXI3MkNhMHdMbE94dEV2cUFjZklVdkNEUGFuVnVXT0pOWDZQTmpCSDJ6cFRhaHpRT1dnRURUZmV1NWUzb3dOQTM2MngxVmlwaGw1NmRDaHJEN09oZW95V2FiMXBNN1dtXzFoT0hB?oc=5)
-
-2026-12-27
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMibkFVX3lxTE12MXI3MkNhMHdMbE94dEV2cUFjZklVdkNEUGFuVnVXT0pOWDZQTmpCSDJ6cFRhaHpRT1dnRURUZmV1NWUzb3dOQTM2MngxVmlwaGw1NmRDaHJEN09oZW95V2FiMXBNN1dtXzFoT0hB?oc=5)
-
----
 
 ### [がん死亡者数で2番目に多い大腸がん…内視鏡検査の受診が増えれば、患者も死亡者も減らせる！米国で実証済み](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMHJjakV1VUhxdVhZT0FGQXR1aGhSN0hfdl9Bbk91ajlWUDU1MUZfcDdhNE9IQ2NqVm40cXJ5UGFVNkUzMFBUT2NGRHpKYjBEdjQtLW9mcGF3YV9KU0NpS053S0dtdWlJZS1QckxVa2ZJZjZOZ0tSSThxZjNsYW9JcVNobmM2bG4t?oc=5)
 
@@ -77,6 +69,14 @@ last_modified_at: 2026-12-27
 2026-12-23
 
 出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiggFBVV95cUxQTzkyd2NsRDNBMVhzby1DNFdhdFJiaWFWT1RwUUhpU2prQ3hNZzBzWWFqVUp2Rmk0aVk4cVZuNE9INXE4TzZtWURKYWpwZTNZdEItS2Z5eXpyM0NPZGlIdm0wVjZXVmNyOUNsZXg2dVBScEJXbng2YTJIVklfOFFRZDFB?oc=5)
+
+---
+
+### [5位は肝臓がん､2位は大腸がん…現役医師が解説｢日本人の命を奪うがん｣ワースト5で唯一増え続けている部位](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9meVAxOXktM2lYRlNHb0FfTU96SE8yS3NZREEwYzVJcW9kZDhzeW83VlVfXy1JY1AzbWQ0bUZDSXlfX1M2TUFFUlVta25jSFNhcklMVw?oc=5)
+
+2026-12-23
+
+出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9meVAxOXktM2lYRlNHb0FfTU96SE8yS3NZREEwYzVJcW9kZDhzeW83VlVfXy1JY1AzbWQ0bUZDSXlfX1M2TUFFUlVta25jSFNhcklMVw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Limaprost に関する健康ニュース。予測適応症 5 件。"
 permalink: /news/limaprost/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-28
 ---
 
 # Limaprost 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Limaprost に関するニュースは？">
-<strong>Limaprost</strong> には現在 <strong>8 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
+<strong>Limaprost</strong> には現在 <strong>12 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,47 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/limaprost/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（8 件）
+## 関連ニュース（12 件）
+
+### [小林尊とジャイアント白田が語った現役時代の胃炎と今の食欲 ホットドッグ店の準備には「コケてほしくない」](https://news.google.com/rss/articles/CBMid0FVX3lxTFBvSFhvb1o5WUpMQ3ZYeEhpZmZfSG1PVl9ubmZoVXZGOTVObkprQlE4Qk9FT2NtcUc3ZHZKYXBKcUxzN09EZ2xaVGVUUHZEcjk2eVVkWm9MSVJRcFhlRkh0ZGQ1U3ZpNThRSVhhcWoyTWd5cVRpMzF3?oc=5)
+
+2026-12-27 <span class="news-indication-tag">胃炎</span>
+
+<span class="news-basis">対応：「胃炎」→ 予測適応症「胃炎 (gastritis)」（L5）</span>
+
+出典: [mediadogs.jp](https://news.google.com/rss/articles/CBMid0FVX3lxTFBvSFhvb1o5WUpMQ3ZYeEhpZmZfSG1PVl9ubmZoVXZGOTVObkprQlE4Qk9FT2NtcUc3ZHZKYXBKcUxzN09EZ2xaVGVUUHZEcjk2eVVkWm9MSVJRcFhlRkh0ZGQ1U3ZpNThRSVhhcWoyTWd5cVRpMzF3?oc=5)
+
+---
+
+### [画像27 / 31＞「余命半年」を宣告された夫→誰もが認める「黄色さ」で病院へ行き余命宣告…初診の「胃炎」から末期のすい臓がん判明まで【作者に聞く】](https://news.google.com/rss/articles/CBMibkFVX3lxTE96WEthR1RmYWRqSVNzR1ZxYXJSX3kxNUdGLVV2Z05oeWw0NXRvQ1RfREpvUDRGaTBJTjRxZEhPdTNKN3RhTkdDS19IV0paNXZIUHlfTmJaMmpwQzhuQjJjQWRpQlNXMGp1MjRPM05B?oc=5)
+
+2026-12-25 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">胃炎</span>
+
+<span class="news-basis">対応：「胃炎」→ 予測適応症「胃炎 (gastritis)」（L5）</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE96WEthR1RmYWRqSVNzR1ZxYXJSX3kxNUdGLVV2Z05oeWw0NXRvQ1RfREpvUDRGaTBJTjRxZEhPdTNKN3RhTkdDS19IV0paNXZIUHlfTmJaMmpwQzhuQjJjQWRpQlNXMGp1MjRPM05B?oc=5)
+
+---
+
+### [ヴィンロン総合病院が、初の脳血栓除去手術を成功裏に実施した。](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZE5FWmp3VnhXTEpCRWxSS0I4TTdVTkVicjU2ZDNuczlFbDdCemVUSzZPejRKX0dSMC1nVWMtUFo3ZkRpZ1ZTYzRCOC1WT29HLU10UFJKQmI5VTJLTWdEMlJnTjc5WWpjQVN5enQ2Q3FtLVFiNml5MWo2NHBlM3FJWTBrN1JoWl82R2x3OEkxLW4yOHhfTGZDWjNNS0VfUm9pcEUwclZrRlJPdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">血栓</span>
+
+<span class="news-basis">対応：「血栓」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZE5FWmp3VnhXTEpCRWxSS0I4TTdVTkVicjU2ZDNuczlFbDdCemVUSzZPejRKX0dSMC1nVWMtUFo3ZkRpZ1ZTYzRCOC1WT29HLU10UFJKQmI5VTJLTWdEMlJnTjc5WWpjQVN5enQ2Q3FtLVFiNml5MWo2NHBlM3FJWTBrN1JoWl82R2x3OEkxLW4yOHhfTGZDWjNNS0VfUm9pcEUwclZrRlJPdw?oc=5)
+
+---
+
+### [ヴィンロン総合病院で初めて脳血栓除去手術が成功しました。](https://news.google.com/rss/articles/CBMiogFBVV95cUxNZUQzVGoyVUl3Nm1aemgxR0lMcTBnZGhZZTFaYi1WUXJhR0UtQ0xqTDRpQWRnSHNKMHRUX1NmRUF0RGRIUVptQlV2WmVrOUpCYkc3ZHhfSkR6Yzg1TEdqaDdLZ1VvWmhQTUZCNnV4bDZ5RTdGN3RZT2p2aWUxV3JhaTdWUG9JbEtOVmprbVZBYU90SHpiOE90ekR2SWFTOFhROHc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">血栓</span>
+
+<span class="news-basis">対応：「血栓」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxNZUQzVGoyVUl3Nm1aemgxR0lMcTBnZGhZZTFaYi1WUXJhR0UtQ0xqTDRpQWRnSHNKMHRUX1NmRUF0RGRIUVptQlV2WmVrOUpCYkc3ZHhfSkR6Yzg1TEdqaDdLZ1VvWmhQTUZCNnV4bDZ5RTdGN3RZT2p2aWUxV3JhaTdWUG9JbEtOVmprbVZBYU90SHpiOE90ekR2SWFTOFhROHc?oc=5)
+
+---
 
 ### [画像20 / 31＞「余命半年」を宣告された夫→誰もが認める「黄色さ」で病院へ行き余命宣告…初診の「胃炎」から末期のすい臓がん判明まで【作者に聞く】](https://news.google.com/rss/articles/CBMibkFVX3lxTE5iZVl1eEdLZlBUM0RDVElZMXJ1a0NVT28xQTd0aFR3ckZoanp1T0xCT3I1RGVtaGM5S1FWUDlJUUNlcks2cXVIMUhkLVVDanNOQ3h6a1Y1NGcwWDhSM01vX3gtYmxFSFdLWVJ4TC13?oc=5)
 

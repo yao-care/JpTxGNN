@@ -3,9 +3,9 @@ layout: default
 title: "膀胱がん (urinary bladder cancer) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "膀胱がん (urinary bladder cancer) に関する健康ニュース。ニュース 4 件、関連医薬品 2 件。"
+description: "膀胱がん (urinary bladder cancer) に関する健康ニュース。ニュース 5 件、関連医薬品 2 件。"
 permalink: /news/urinary-bladder-cancer/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # 膀胱がん (urinary bladder cancer) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="膀胱がん (urinary bladder cancer) に関するニュースは？">
-<strong>膀胱がん (urinary bladder cancer)</strong> には現在 <strong>4 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>膀胱がん (urinary bladder cancer)</strong> には現在 <strong>5 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 関連ニュース（4 件）
+## 関連ニュース（5 件）
+
+### [20－30代の痛風患者、腎臓がん・膀胱がんリスク高く](https://news.google.com/rss/articles/CBMigAFBVV95cUxOWG1jalU4WU1GYmJaLU9fRmRuRXZZNmt5UHBod0wyZGpoWEMzRXNlQ0FoQXJCSHhWR0N6bU1IWUp2bENNOVVGNzhrUnpNbHU3Z2ZnWkN5cDI2YURWeWpHRUtKVzRNdF9vUklRak05MEhwZHg0TGpQSGNPTjhwZjNpbA?oc=5)
+
+2026-12-23
+
+出典: [조선일보](https://news.google.com/rss/articles/CBMigAFBVV95cUxOWG1jalU4WU1GYmJaLU9fRmRuRXZZNmt5UHBod0wyZGpoWEMzRXNlQ0FoQXJCSHhWR0N6bU1IWUp2bENNOVVGNzhrUnpNbHU3Z2ZnWkN5cDI2YURWeWpHRUtKVzRNdF9vUklRak05MEhwZHg0TGpQSGNPTjhwZjNpbA?oc=5)
+
+---
 
 ### [MSD、膀胱がんの術前・術後補助療法でパドセブ併用の国内承認取得](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqc1ZTVS13T2c0UFIwSk10NmtWeVVhdnNVWjFCS01GZGdub3ZDRUtBN2gxcVA5Si01ckFfeW9EYldLaF85bTN1SFJWWnV1TzRpXzJQcFZHU2VtZmxzWURj0gFkQVVfeXFMTjRneHdUUXoyUVEtQTg3T3BmdlNFc0FSY2pHSHBQVkNxMDFPdUdUdklyeFd1cmxyMzZqVkY2OXV6b0ZLc25tdnl2SlJsNTQ4Y2gxMUhZWHVadHZ5Y1p1VHM1MGF6ZA?oc=5)
 
