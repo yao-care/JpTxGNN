@@ -36,6 +36,56 @@ last_modified_at: 2026-12-28
 
 ## 関連ニュース（50 件）
 
+### [乳がん検診の痛みと恥ずかしさを解消「痛くない」「見られない」無痛MRIが県内初導入 特徴と仕組みを佐々木アナが体験取材](https://news.google.com/rss/articles/CBMif0FVX3lxTE9OOTNWYU00WWNjNzdCY0ZzUVhDRDdTdUo1MTZGQ1VJN2paVlBQd1ZHQ3UxMU5WVW5FQ1c1a1lsOXZoNHN6M0VubEF5bE5XcHdfVF9NcnJYNmZpdUdtTG44Y0JOUUtPN3RRc2NsamMxNzh1MDlUTE5GQkxUdWxGUDQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9OOTNWYU00WWNjNzdCY0ZzUVhDRDdTdUo1MTZGQ1VJN2paVlBQd1ZHQ3UxMU5WVW5FQ1c1a1lsOXZoNHN6M0VubEF5bE5XcHdfVF9NcnJYNmZpdUdtTG44Y0JOUUtPN3RRc2NsamMxNzh1MDlUTE5GQkxUdWxGUDQ?oc=5) · [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/7b86c3afce3945d65b6b216631444b6c4866c235?source=rss) · [FNNプライムオンライン](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qS0JDUm9tVF9FeHhTVkdiU2xpUFZyYUotVEVpQ2FOeUZKcXBWRTdtUmpZNEFONEJvNl84TEQta0dORU9mVmQ5MkNxaWFNQQ?oc=5)
+
+---
+
+### [上島竜兵さん妻・広川ひかる、乳がん手術から4年…定期健診の結果を報告「昨日は、乳腺外来へ行って来ました」](https://news.google.com/rss/articles/CBMidEFVX3lxTE9PMGpBRm5ybFY3dkszZFQwUldNalpEWjFOcTRaYkc3cTNNMWdlazl5cGFTck5jZG9HcElQeVJobzFIclp3Qk5ZbW5HY3FnVDdmR1ZxYlR2T2x2ZlpNSTFJalQ3VnFJNzJMOVpubzFxNVp5dkdS?oc=5)
+
+2026-12-28 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMidEFVX3lxTE9PMGpBRm5ybFY3dkszZFQwUldNalpEWjFOcTRaYkc3cTNNMWdlazl5cGFTck5jZG9HcElQeVJobzFIclp3Qk5ZbW5HY3FnVDdmR1ZxYlR2T2x2ZlpNSTFJalQ3VnFJNzJMOVpubzFxNVp5dkdS?oc=5)
+
+---
+
+### [【闘病】動くしこりは良性だと思っていた… 『乳がん』はリンパ節転移の可能性も](https://news.google.com/rss/articles/CBMiekFVX3lxTE1qVi1fQTFuLWZENlhuVm1CRE9qdm9UeTUwbkVPUkNDa0tnUHo2MjNtb1MyLWhKR3JNZkF3Y05wMUwycnRLMEZhSFRwRUd1RUVoc25hbk82N3ViNG1JZkNpM29DQ0hzTXlUbVBwa1RwRExHQmNWYXBKSGhn?oc=5)
+
+2026-12-28 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [メディカルドック](https://news.google.com/rss/articles/CBMiekFVX3lxTE1qVi1fQTFuLWZENlhuVm1CRE9qdm9UeTUwbkVPUkNDa0tnUHo2MjNtb1MyLWhKR3JNZkF3Y05wMUwycnRLMEZhSFRwRUd1RUVoc25hbk82N3ViNG1JZkNpM29DQ0hzTXlUbVBwa1RwRExHQmNWYXBKSGhn?oc=5)
+
+---
+
+### [乳がんから生まれたタオルを、もっと多くの人へ - CAMPFIRE (キャンプファイヤー)](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9QVnRHc3RXM2ZmQTB4aGZJRkZiM2xXR3pZTDlQSjdENTlvV05weXE4eko1UG1xLTRRTWdaZjV1MDdVWWFGNHBSdEZKcTRhd0FaMUZn?oc=5)
+
+2026-12-28 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [CAMPFIRE (キャンプファイヤー)](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9QVnRHc3RXM2ZmQTB4aGZJRkZiM2xXR3pZTDlQSjdENTlvV05weXE4eko1UG1xLTRRTWdaZjV1MDdVWWFGNHBSdEZKcTRhd0FaMUZn?oc=5)
+
+---
+
+### [『増えている乳がん～女性の8人に1人がかかる病気、早期発見が大切です～』 - TSB マイチャン。テレビ信州](https://news.google.com/rss/articles/CBMiYEFVX3lxTE4zcVhMUmZJMlBmajllNlMway1PZEZGRHdrLUF1cXVPTlFNYVl3V3ZHa3E5bzhGeTJrQUtaVEJSek4wTWtQOHBCbHJPWTdid1hQRHMtQU5mVDcyanNYOW1CdQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [TSB マイチャン。テレビ信州](https://news.google.com/rss/articles/CBMiYEFVX3lxTE4zcVhMUmZJMlBmajllNlMway1PZEZGRHdrLUF1cXVPTlFNYVl3V3ZHa3E5bzhGeTJrQUtaVEJSek4wTWtQOHBCbHJPWTdid1hQRHMtQU5mVDcyanNYOW1CdQ?oc=5)
+
+---
+
 ### [2月の日曜日の乳がん検診 予約開始](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IRDd4M2J1UXVQUl9WRkJKOVVDZTRGYVlFRWdLUEIyNVJXdUxBOG16aklMZXdoVTh5Z2N2RHc4blZ6X3hudWtpemJaTWtlTTVHdGgzWEdrQV9LdGhMUHNJWXJudDBGZw?oc=5)
 
 2026-12-28 <span class="news-indication-tag">乳がん</span>
@@ -43,6 +93,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [TMGあさか医療センター](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IRDd4M2J1UXVQUl9WRkJKOVVDZTRGYVlFRWdLUEIyNVJXdUxBOG16aklMZXdoVTh5Z2N2RHc4blZ6X3hudWtpemJaTWtlTTVHdGgzWEdrQV9LdGhMUHNJWXJudDBGZw?oc=5)
+
+---
+
+### [韓国で乳がん急増、女性のがん罹患率増加 (朝鮮日報日本語版)](https://news.google.com/rss/articles/CBMijgFBVV95cUxPSlgwVnMwMUkzQ1BxS25xaUpITnZ2NEU3bUlkcUdLMjk2VmxPQUlVY2tJZlFsYzU1UVlmYmZoZjdONUxLODRKLTY5SVpJeW1FdjhfYUk1WE5ZMG9wamI3alowZ0VJcjBUZWlvVDBFa2RLdHVJVnBWUVlWUW5pQk5Xb2tVbERrUDJGLUxTZThR?oc=5)
+
+2026-12-28 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPSlgwVnMwMUkzQ1BxS25xaUpITnZ2NEU3bUlkcUdLMjk2VmxPQUlVY2tJZlFsYzU1UVlmYmZoZjdONUxLODRKLTY5SVpJeW1FdjhfYUk1WE5ZMG9wamI3alowZ0VJcjBUZWlvVDBFa2RLdHVJVnBWUVlWUW5pQk5Xb2tVbERrUDJGLUxTZThR?oc=5)
 
 ---
 
@@ -473,66 +533,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
 
 出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE5kM0RPZ1lYVW80MmpQdHdwNnBzeU9rX2xnaS1HeWZkZzlDV0lVbU5EYzZ2RURUM0RSUVVWb0ttbTJ4bEVXaGpyemxndTdVdGNBMlhPeXUwRVhSUTFDbHFFT2ljZ3FDVENDTmgwb3FUQ2pQSnhl?oc=5)
-
----
-
-### [日本肺がん市場、2035年に137億8,063万米ドルへ拡大予測 個別化医療と次世代抗がん剤が変える製薬・医療産業の成長戦略](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqR3l4SGZ3TkZKVThrQXNWamV3WG1nTHh2UFlaa3dTcHNBM1VSd1FNZTN6MWk1cDdMWjV1dm1LZHdGeUlwWkVBdmpzTU1ZT1U?oc=5)
-
-2026-12-22 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肺がん</span>
-
-<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
-
-出典: [アットプレス](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqR3l4SGZ3TkZKVThrQXNWamV3WG1nTHh2UFlaa3dTcHNBM1VSd1FNZTN6MWk1cDdMWjV1dm1LZHdGeUlwWkVBdmpzTU1ZT1U?oc=5)
-
----
-
-### [日本肺がん市場、2035年に137億8,063万米ドルへ拡大予測 個別化医療と次世代抗がん剤が変える製薬・医療産業の成長戦略](https://news.google.com/rss/articles/CBMiT0FVX3lxTE42SG9OdjNXa1VCVnhaaFc2cWdaeDZITTJXMUdJclV5ZE1OeWhyRkJvT3BuX3lRQWJpOTEzME5UdFk1YzllNTJkS0ZwQ3pFS0k?oc=5)
-
-2026-12-22 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肺がん</span>
-
-<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
-
-出典: [Newscast.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTE42SG9OdjNXa1VCVnhaaFc2cWdaeDZITTJXMUdJclV5ZE1OeWhyRkJvT3BuX3lRQWJpOTEzME5UdFk1YzllNTJkS0ZwQ3pFS0k?oc=5)
-
----
-
-### [健診で『肺に影あり・要精密検査』と指摘された50代女性→「もしかして肺がんかも」慌てて受診すると…発覚した“驚きの病名”](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3Wk8xSk1vSlFsVld1bk1QUnk1TlVjX25jdVduWFcxWXZ5cXlzVzA3MTFNQlZmb0hxS1pKaTlQdGhPWF8xSG9veEIwWnF2cGc?oc=5)
-
-2026-12-22 <span class="news-indication-tag">肺がん</span>
-
-<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
-
-出典: [TRILL](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3Wk8xSk1vSlFsVld1bk1QUnk1TlVjX25jdVduWFcxWXZ5cXlzVzA3MTFNQlZmb0hxS1pKaTlQdGhPWF8xSG9veEIwWnF2cGc?oc=5)
-
----
-
-### [75歳以上のStageIII NSCLC、連日低用量カルボプラチン併用CRTを支持（JCOG1914最終解析）／日本肺癌学会](https://news.google.com/rss/articles/CBMiX0FVX3lxTE90QUlSbGc0SEk3NFp4d2xyMUJhUEpzaUplQUFxbzRjcVBtRlgxZHhnVXh4YktsQnFaMUxiMlV0bzZQWDdYY1BsZktHWGs1YU5wUG5xaVRPTXVnZHRRMEpN?oc=5)
-
-2026-12-21 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">対応：「肺癌」→ 既存の適応症</span>
-
-出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE90QUlSbGc0SEk3NFp4d2xyMUJhUEpzaUplQUFxbzRjcVBtRlgxZHhnVXh4YktsQnFaMUxiMlV0bzZQWDdYY1BsZktHWGs1YU5wUG5xaVRPTXVnZHRRMEpN?oc=5)
-
----
-
-### [遺伝性がん、出産への選択 着床前診断を考える患者も 情報提供の在り方課題](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlc2FtVXVPR3hBYjZLbnFoMkdTOG40aUlVa3Z0cEdNQTlzeVFfdkVMSmhpRlotNXVQbHl6YzJxMFV6R1FvYm5Zd0x1VQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
-
-出典: [47NEWS](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlc2FtVXVPR3hBYjZLbnFoMkdTOG40aUlVa3Z0cEdNQTlzeVFfdkVMSmhpRlotNXVQbHl6YzJxMFV6R1FvYm5Zd0x1VQ?oc=5)
-
----
-
-### [日本の腫瘍内科を切り開いた肺がん治療のパイオニア 中川和彦氏を特集 DOCTOR'S MAGAZINE ドクターズマガジン11月号発刊](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mWkp1NWJFaktYSTJ0NjRSTEVzNnNPZWxHdXlRTU82dG53aWRzMDUzOTNpQ0dKcEh6b2VSZkFITTFyMDAzcVBRWG9ac3Jxa1p5S3ZKbTQwbWVSTHM?oc=5)
-
-2026-12-21 <span class="news-indication-tag">腫瘍</span> <span class="news-indication-tag">肺がん</span>
-
-<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
-
-出典: [朝日新聞](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mWkp1NWJFaktYSTJ0NjRSTEVzNnNPZWxHdXlRTU82dG53aWRzMDUzOTNpQ0dKcEh6b2VSZkFITTFyMDAzcVBRWG9ac3Jxa1p5S3ZKbTQwbWVSTHM?oc=5)
 
 ---
 

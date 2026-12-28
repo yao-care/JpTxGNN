@@ -41,6 +41,26 @@ last_modified_at: 2026-12-28
 
 ## 関連ニュース（50 件）
 
+### [乳がん検診の痛みと恥ずかしさを解消「痛くない」「見られない」無痛MRIが県内初導入 特徴と仕組みを佐々木アナが体験取材](https://news.google.com/rss/articles/CBMif0FVX3lxTE9OOTNWYU00WWNjNzdCY0ZzUVhDRDdTdUo1MTZGQ1VJN2paVlBQd1ZHQ3UxMU5WVW5FQ1c1a1lsOXZoNHN6M0VubEF5bE5XcHdfVF9NcnJYNmZpdUdtTG44Y0JOUUtPN3RRc2NsamMxNzh1MDlUTE5GQkxUdWxGUDQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9OOTNWYU00WWNjNzdCY0ZzUVhDRDdTdUo1MTZGQ1VJN2paVlBQd1ZHQ3UxMU5WVW5FQ1c1a1lsOXZoNHN6M0VubEF5bE5XcHdfVF9NcnJYNmZpdUdtTG44Y0JOUUtPN3RRc2NsamMxNzh1MDlUTE5GQkxUdWxGUDQ?oc=5) · [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/7b86c3afce3945d65b6b216631444b6c4866c235?source=rss) · [FNNプライムオンライン](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qS0JDUm9tVF9FeHhTVkdiU2xpUFZyYUotVEVpQ2FOeUZKcXBWRTdtUmpZNEFONEJvNl84TEQta0dORU9mVmQ5MkNxaWFNQQ?oc=5)
+
+---
+
+### [上島竜兵さん妻・広川ひかる、乳がん手術から4年…定期健診の結果を報告「昨日は、乳腺外来へ行って来ました」](https://news.google.com/rss/articles/CBMidEFVX3lxTE9PMGpBRm5ybFY3dkszZFQwUldNalpEWjFOcTRaYkc3cTNNMWdlazl5cGFTck5jZG9HcElQeVJobzFIclp3Qk5ZbW5HY3FnVDdmR1ZxYlR2T2x2ZlpNSTFJalQ3VnFJNzJMOVpubzFxNVp5dkdS?oc=5)
+
+2026-12-28 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMidEFVX3lxTE9PMGpBRm5ybFY3dkszZFQwUldNalpEWjFOcTRaYkc3cTNNMWdlazl5cGFTck5jZG9HcElQeVJobzFIclp3Qk5ZbW5HY3FnVDdmR1ZxYlR2T2x2ZlpNSTFJalQ3VnFJNzJMOVpubzFxNVp5dkdS?oc=5)
+
+---
+
 ### [ブロードウェイのベテランたち、血液がん研究のためにブレット・ハンナ＝シャフォードを追悼するハーフマラソンに参加](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOTFaYmtoYUkwdmNHR2ZObTNtMVJZalozYS1CNk16ai0xczRNTFNpYzUzdm9GaGpTYlBDRXNEREpsUTA1V1g4eE81bmxZVmZGSmpramNoUGVubXJMdjdIMkJ3QlVhakxpQ2d2QVJaZWk3NEswdWhzOC11c29mZkN3eXZEMnlmZlY1em03NThVT0JBYjVxeFhETWNDYTlUenpMWFJneTN1MkF5LThZbnUyRVgyMnl0aER1MWx6YXhicjZzTkNkR3l6TnpES1FJUkk2dlQ2ZmNqaFFhblgySEJYUU1zXzE?oc=5)
 
 2026-12-28 <span class="news-indication-tag">血液がん</span>
@@ -48,6 +68,36 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「血液がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L5）</span>
 
 出典: [BroadwayWorld](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOTFaYmtoYUkwdmNHR2ZObTNtMVJZalozYS1CNk16ai0xczRNTFNpYzUzdm9GaGpTYlBDRXNEREpsUTA1V1g4eE81bmxZVmZGSmpramNoUGVubXJMdjdIMkJ3QlVhakxpQ2d2QVJaZWk3NEswdWhzOC11c29mZkN3eXZEMnlmZlY1em03NThVT0JBYjVxeFhETWNDYTlUenpMWFJneTN1MkF5LThZbnUyRVgyMnl0aER1MWx6YXhicjZzTkNkR3l6TnpES1FJUkk2dlQ2ZmNqaFFhblgySEJYUU1zXzE?oc=5)
+
+---
+
+### [【闘病】動くしこりは良性だと思っていた… 『乳がん』はリンパ節転移の可能性も](https://news.google.com/rss/articles/CBMiekFVX3lxTE1qVi1fQTFuLWZENlhuVm1CRE9qdm9UeTUwbkVPUkNDa0tnUHo2MjNtb1MyLWhKR3JNZkF3Y05wMUwycnRLMEZhSFRwRUd1RUVoc25hbk82N3ViNG1JZkNpM29DQ0hzTXlUbVBwa1RwRExHQmNWYXBKSGhn?oc=5)
+
+2026-12-28 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [メディカルドック](https://news.google.com/rss/articles/CBMiekFVX3lxTE1qVi1fQTFuLWZENlhuVm1CRE9qdm9UeTUwbkVPUkNDa0tnUHo2MjNtb1MyLWhKR3JNZkF3Y05wMUwycnRLMEZhSFRwRUd1RUVoc25hbk82N3ViNG1JZkNpM29DQ0hzTXlUbVBwa1RwRExHQmNWYXBKSGhn?oc=5)
+
+---
+
+### [乳がんから生まれたタオルを、もっと多くの人へ - CAMPFIRE (キャンプファイヤー)](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9QVnRHc3RXM2ZmQTB4aGZJRkZiM2xXR3pZTDlQSjdENTlvV05weXE4eko1UG1xLTRRTWdaZjV1MDdVWWFGNHBSdEZKcTRhd0FaMUZn?oc=5)
+
+2026-12-28 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [CAMPFIRE (キャンプファイヤー)](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9QVnRHc3RXM2ZmQTB4aGZJRkZiM2xXR3pZTDlQSjdENTlvV05weXE4eko1UG1xLTRRTWdaZjV1MDdVWWFGNHBSdEZKcTRhd0FaMUZn?oc=5)
+
+---
+
+### [『増えている乳がん～女性の8人に1人がかかる病気、早期発見が大切です～』 - TSB マイチャン。テレビ信州](https://news.google.com/rss/articles/CBMiYEFVX3lxTE4zcVhMUmZJMlBmajllNlMway1PZEZGRHdrLUF1cXVPTlFNYVl3V3ZHa3E5bzhGeTJrQUtaVEJSek4wTWtQOHBCbHJPWTdid1hQRHMtQU5mVDcyanNYOW1CdQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [TSB マイチャン。テレビ信州](https://news.google.com/rss/articles/CBMiYEFVX3lxTE4zcVhMUmZJMlBmajllNlMway1PZEZGRHdrLUF1cXVPTlFNYVl3V3ZHa3E5bzhGeTJrQUtaVEJSek4wTWtQOHBCbHJPWTdid1hQRHMtQU5mVDcyanNYOW1CdQ?oc=5)
 
 ---
 
@@ -68,6 +118,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [TMGあさか医療センター](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IRDd4M2J1UXVQUl9WRkJKOVVDZTRGYVlFRWdLUEIyNVJXdUxBOG16aklMZXdoVTh5Z2N2RHc4blZ6X3hudWtpemJaTWtlTTVHdGgzWEdrQV9LdGhMUHNJWXJudDBGZw?oc=5)
+
+---
+
+### [韓国で乳がん急増、女性のがん罹患率増加 (朝鮮日報日本語版)](https://news.google.com/rss/articles/CBMijgFBVV95cUxPSlgwVnMwMUkzQ1BxS25xaUpITnZ2NEU3bUlkcUdLMjk2VmxPQUlVY2tJZlFsYzU1UVlmYmZoZjdONUxLODRKLTY5SVpJeW1FdjhfYUk1WE5ZMG9wamI3alowZ0VJcjBUZWlvVDBFa2RLdHVJVnBWUVlWUW5pQk5Xb2tVbERrUDJGLUxTZThR?oc=5)
+
+2026-12-28 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPSlgwVnMwMUkzQ1BxS25xaUpITnZ2NEU3bUlkcUdLMjk2VmxPQUlVY2tJZlFsYzU1UVlmYmZoZjdONUxLODRKLTY5SVpJeW1FdjhfYUk1WE5ZMG9wamI3alowZ0VJcjBUZWlvVDBFa2RLdHVJVnBWUVlWUW5pQk5Xb2tVbERrUDJGLUxTZThR?oc=5)
 
 ---
 
@@ -253,7 +313,7 @@ last_modified_at: 2026-12-28
 
 ### [白血病の治療機会が増えている今、若者は初期症状に注意を払う必要がある。](https://news.google.com/rss/articles/CBMilgFBVV95cUxObmQyaWdPZWVmMUF2MlNKSWd0N0JHN1l6VzI3b1BHcGZOSl93ckRUeDVseXJTcjFBNUYxV1dPMjlteEVVX3VWbUlaNTJycjFSWUxpdk4yZ1BHOGUzRWs3c2g4NVFPY2Rkck5kT1pxaGFTMHZaeF9QNHQwTGJRcWFtTnVmVXpqdW9ZWFBneUs3UFB0VDNJcmc?oc=5)
 
-2026-12-25 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">貧血</span>
+2026-12-25 <span class="news-indication-tag">白血病</span>
 
 <span class="news-basis">対応：「白血病」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L5）</span>
 
@@ -478,66 +538,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTE9DbUdTNmVhN3pkRmxDRXViemNlVVJhLUpoSkxRMkxTdldBRXh0Y1F0ZTcyN1RNNjVkYzhlVWYyS1BubFNaUE9CQk5xSWJGY3RydVhQejZtR1g4Y1lUWnV1M1JldXB1MjFMS1p6aHhVLUY?oc=5)
-
----
-
-### [イナボリシブ 手術不能または再発乳がんで国内承認申請 中外製薬](https://news.google.com/rss/articles/CBMi2gJBVV95cUxQTUdmLVR3cE53X1hpX1N6NVVESm96dVl2RHQ4OWl1YlF2S2M3ZExPWV9XMzA3djRkYWJkRGVYTWx0S0E5bHBNZ19lbmdXU3VuMk0taEJyUWNPbVc5ZFViWFE1cktPNmlOUXVwY0xFY0NVQUtJaTU5Q2JXdjYtd0xJcW9ORGIwcEtPNzdZZld3aWNWSm1FMV9aN0ItVGFoa255dkE3LVoxdWV2WDJKZlRrNFN3Y1Z6eDAxR05WLXgycldXR3pXTTJSYm5BTnBGc1ZIeGZNaHFKc0ZTbGtYaHRIaTJCZ0pvZUhQa015WDBhNS1HaVRuX2xFbTc0Y1BBd25XclNsM0c2bUNRcWdRMnpuN2RZQ0JheEk2Y3RVS1Jnd2FuaVVXaXd6Rm9NeXllSldsLThJZ0VsN01jemQ0ZGgwY1dxelQwWUg0WW90N2tiYVlJWEZTQ3JpRE9R?oc=5)
-
-2026-12-23 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [医薬通信社](https://news.google.com/rss/articles/CBMi2gJBVV95cUxQTUdmLVR3cE53X1hpX1N6NVVESm96dVl2RHQ4OWl1YlF2S2M3ZExPWV9XMzA3djRkYWJkRGVYTWx0S0E5bHBNZ19lbmdXU3VuMk0taEJyUWNPbVc5ZFViWFE1cktPNmlOUXVwY0xFY0NVQUtJaTU5Q2JXdjYtd0xJcW9ORGIwcEtPNzdZZld3aWNWSm1FMV9aN0ItVGFoa255dkE3LVoxdWV2WDJKZlRrNFN3Y1Z6eDAxR05WLXgycldXR3pXTTJSYm5BTnBGc1ZIeGZNaHFKc0ZTbGtYaHRIaTJCZ0pvZUhQa015WDBhNS1HaVRuX2xFbTc0Y1BBd25XclNsM0c2bUNRcWdRMnpuN2RZQ0JheEk2Y3RVS1Jnd2FuaVVXaXd6Rm9NeXllSldsLThJZ0VsN01jemQ0ZGgwY1dxelQwWUg0WW90N2tiYVlJWEZTQ3JpRE9R?oc=5)
-
----
-
-### [「努力しなくても…」複雑だった実母の愛に、術後初めて気づいた日｜乳がんになりまして【ママリ】 (2026年12月23日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrOU9pU3F4SFlIcGxfYmc3TXdzNnRzTjlYOTF2a0o4SmpJc1ZDYm1EbFQ5R09YR0ZhODdta1M4clFscFdDd2dQLXlQbjJ4UmN3TmhlaVlubFZJVXVkNVE?oc=5)
-
-2026-12-23 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrOU9pU3F4SFlIcGxfYmc3TXdzNnRzTjlYOTF2a0o4SmpJc1ZDYm1EbFQ5R09YR0ZhODdta1M4clFscFdDd2dQLXlQbjJ4UmN3TmhlaVlubFZJVXVkNVE?oc=5)
-
----
-
-### [発見が難しい「卵巣がん」、がんになる前に血液で見つけられる可能性か 前がん病変のある人を検出した新研究に注目](https://news.google.com/rss/articles/CBMif0FVX3lxTE5XMEV0X2lXaWt4Zkx0RkphUDZQSWNSdVhrelBrQnM4MFVkRkhDVm4wVC1VYVM2bEUwb1A1R25fNjk2Q2kwa2RRSFpCNG1HYUotNlNpeXB3aC1TVlVndG84NENhZ1A2VW9lbl9FWWp2Z29YMS1yU0V6UGhtaWgwZUU?oc=5)
-
-2026-12-23 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">卵巣がん</span>
-
-<span class="news-basis">対応：「卵巣がん」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5XMEV0X2lXaWt4Zkx0RkphUDZQSWNSdVhrelBrQnM4MFVkRkhDVm4wVC1VYVM2bEUwb1A1R25fNjk2Q2kwa2RRSFpCNG1HYUotNlNpeXB3aC1TVlVndG84NENhZ1A2VW9lbl9FWWp2Z29YMS1yU0V6UGhtaWgwZUU?oc=5)
-
----
-
-### [発見が難しい「卵巣がん」、がんになる前に血液で見つけられる可能性か 前がん病変のある人を検出した新研究に注目](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOExJQWJUS1lxT25iT2V4N2hDZkJuTkRlOE9ncnFidjczN0tGTnAxd0J3LTZxSEExM255RWpLWEZIWThmM1NkdmtmU3BXWWxaT2daNWNQaEFKbXJjZmZrdkRRT2tkaERwaWwzRnQ4VENPX243MHpua2tuZThVeFBOYmx2alFiaEJy?oc=5)
-
-2026-12-23 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">卵巣がん</span>
-
-<span class="news-basis">対応：「卵巣がん」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOExJQWJUS1lxT25iT2V4N2hDZkJuTkRlOE9ncnFidjczN0tGTnAxd0J3LTZxSEExM255RWpLWEZIWThmM1NkdmtmU3BXWWxaT2daNWNQaEFKbXJjZmZrdkRRT2tkaERwaWwzRnQ4VENPX243MHpua2tuZThVeFBOYmx2alFiaEJy?oc=5)
-
----
-
-### [【無印良品】「発売するたび即完売も納得」「驚くほどお手頃」乳がんで右胸全摘したスタイリストが愛用する幻の名品とは？](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PUmVrNWNqam5tUWV1a2tpN3Y1OTRpdk1RQUdVSXJ2OWoySTNNR2EyT0ZKN3hZRjhfRWQ3ekFnaDRiOUs2MEhWVl8wNFpYaHBSeFlBQ2ctbHhsMENFTkhBQnpfR0tTMEU?oc=5)
-
-2026-12-23 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [Infoseek](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PUmVrNWNqam5tUWV1a2tpN3Y1OTRpdk1RQUdVSXJ2OWoySTNNR2EyT0ZKN3hZRjhfRWQ3ekFnaDRiOUs2MEhWVl8wNFpYaHBSeFlBQ2ctbHhsMENFTkhBQnpfR0tTMEU?oc=5)
-
----
-
-### [血液がんが骨髄の環境を壊す仕組み解明　「血液の土台」守る新たな治療戦略の手がかりに　阪大など(ABCニュース)](https://news.yahoo.co.jp/articles/df030d904ee3996617335aa1e2d347e7e317d6e9?source=rss)
-
-2026-12-23 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L5）</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/df030d904ee3996617335aa1e2d347e7e317d6e9?source=rss)
 
 ---
 

@@ -1,10 +1,118 @@
 {
   "source": "japan_news",
-  "fetched_at": "2026-12-28T19:27:55.613935+00:00",
+  "fetched_at": "2026-12-28T22:33:05.977507+00:00",
   "total_fetched": 170,
   "unique_count": 170,
-  "health_related_count": 75,
+  "health_related_count": 78,
   "news": [
+    {
+      "id": "d9a1efed11d6",
+      "title": "「加熱用カキ」を誤って生のまま食べた…どんなリスクがある？　症状が出た際の応急手当とは【消化器病専門医に聞く】(オトナンサー)",
+      "published": "2026-12-28T22:15:00+00:00",
+      "summary": "冬によく食べられる魚介類の一つが「カキ」です。カキフライにしたり、鍋料理に加えたりしている人は多いのではないでしょうか。スーパーなどでは「生食用」と「加熱用」が販売されていますが、SNS上では「生食O",
+      "sources": [
+        {
+          "name": "Yahoo! Japan Life",
+          "link": "https://news.yahoo.co.jp/articles/8787f2bdc99862ac63a7ccf341cc06dcabd4ec59?source=rss"
+        }
+      ]
+    },
+    {
+      "id": "a8b0bf403a1e",
+      "title": "1カ月続くプライドの祭典 代々木と渋谷・原宿が舞台(FINDERS)",
+      "published": "2026-12-28T22:04:21+00:00",
+      "summary": "LGBTQ+という言葉は広く知られるようになった。2027年のTokyo Prideが向き合うのは、その認知を暮らしの中の具体的な変化へどうつなげるかという問いであり、答えとして掲げたのが「一歩」とい",
+      "sources": [
+        {
+          "name": "Yahoo! Japan Life",
+          "link": "https://news.yahoo.co.jp/articles/9893190294e63e341415d488cc3d22c3f1e1e7c9?source=rss"
+        }
+      ]
+    },
+    {
+      "id": "305e66b7b5a5",
+      "title": "歩くことが“体幹トレ”になるスニーカーで健康的なカラダに！(Safari Online)",
+      "published": "2026-12-28T22:03:59+00:00",
+      "summary": "サーフィンがうまくなりたいと思うと、よくすすめられるのが体幹を鍛えること。波乗りにおける体幹は、波の上でのブレを防ぐバランス力やスムースなテイクオフを支える土台になるからだが、実はこの体幹、日常生活に",
+      "sources": [
+        {
+          "name": "Yahoo! Japan Life",
+          "link": "https://news.yahoo.co.jp/articles/6861eab045dbbe7c3bece1b1f04e6bab8901dc80?source=rss"
+        }
+      ]
+    },
+    {
+      "id": "7edba11c0136",
+      "title": "乳がん検診の痛みと恥ずかしさを解消「痛くない」「見られない」無痛MRIが県内初導入　特徴と仕組みを佐々木アナが体験取材(FNNプライムオンライン)",
+      "published": "2026-12-28T22:00:44+00:00",
+      "summary": "女性の8人に1人がかかると言われる「乳がん」。早期発見が大切と分かっていても、「マンモグラフィの強い痛みが苦手」「胸を見られるのが恥ずかしい」と受診をためらってしまう。そんな心理的・身体的負担を大きく",
+      "sources": [
+        {
+          "name": "Yahoo! Japan Life",
+          "link": "https://news.yahoo.co.jp/articles/7b86c3afce3945d65b6b216631444b6c4866c235?source=rss"
+        }
+      ]
+    },
+    {
+      "id": "65b3f84f40c3",
+      "title": "55歳の男性は毎晩片足の痛みに悩まされており、医師から危険な病気だと告げられた時は大きな衝撃を受けた。 - Vietnam.vn",
+      "published": "2026-12-28T21:58:42+00:00",
+      "summary": "55歳の男性は毎晩片足の痛みに悩まされており、医師から危険な病気だと告げられた時は大きな衝撃を受けた。&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMEVMOERrcFNkaXBmM3VjeUhoeHdrSHZMUVh0RVNLQVc4OEN6TXZoYVB2Q28tSktJUFZKazVtSmx2aE82MGN3TVNraEVrZ0psOFpvZzEyNUw1bHJfVFNnUWFSUmh6RVhZU1VrTUVtQnQ1djhJYjI4YllUMEsxNzBUWGhxU3p5OWNJM3J3a2QyMExBZDh6bEVqSkdSZXUxMU12eTJFWWJJaE42Z0h1Q2hqRUNCX0IzRmRUcEhXSjZxMA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "a9d89c1342f9",
+      "title": "冬の「麺だけランチ」に要注意！免疫力を落とさないための簡単リセット術 - TBS NEWS DIG",
+      "published": "2026-12-28T21:05:00+00:00",
+      "summary": "冬の「麺だけランチ」に要注意！免疫力を落とさないための簡単リセット術&nbsp;&nbsp;TBS NEWS DIGよじごじＤａｙｓ【病気に負けない体へ！名医の免疫力アップ術】ＭＣ:薬丸裕英(テレ東、2027/1/4 16:00 OA)の番組情報ページ&nbsp;&nbsp;www.tv-tokyo.co.jp【もう一度読みたい】インフルに負けない体へ 免疫機能を維持する“優秀な食材”とは【管理栄養士に聞く】（オトナンサー）&nbsp;&nbsp;Yahoo!ニュース",
+      "sources": [
+        {
+          "name": "TBS NEWS DIG",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lTmZCRW5YWUZjVVZXSm5PcVNNSXJTNGxyaUxEanlHZ015RDJ4WThjTEtGSXFVNWtRZFNwYTVFeV9hazBZaVctR0Nsa21kUGJydjJia2JhV1F4Zw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "0e3eb344fceb",
+      "title": "「死骸は粉状?バラバラ?食べられた跡は?」死んだ虫の状況から効果的な掃除法を…【大掃除】(RSK山陽放送)",
+      "published": "2026-12-28T21:00:35+00:00",
+      "summary": "年末の大掃除の時期。普段掃除しない家具の裏や部屋の隅から、いつの間にか死んでいる虫が出てくることが。【画像閲覧注意】死んだ虫の状況を見てみると…死んだふりをした虫との違いは?嫌だなぁ、と思いつつ、さっ",
+      "sources": [
+        {
+          "name": "Yahoo! Japan Science",
+          "link": "https://news.yahoo.co.jp/articles/80a8d43a8fcdd9164e72d387bf2ca8b567a43710?source=rss"
+        }
+      ]
+    },
+    {
+      "id": "9524276c7587",
+      "title": "階段の上り下りはさまざまな病気の早期発見と介護予防に役立つ｜上皇の執刀医「心臓病はここまで治せる」 - 日刊ゲンダイDIGITAL",
+      "published": "2026-12-28T21:00:00+00:00",
+      "summary": "階段の上り下りはさまざまな病気の早期発見と介護予防に役立つ｜上皇の執刀医「心臓病はここまで治せる」&nbsp;&nbsp;日刊ゲンダイDIGITAL",
+      "sources": [
+        {
+          "name": "日刊ゲンダイDIGITAL",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xYl80RUxQT1ZqYTFQMDlqNVNZdjhaZm5fLTdBSHVnLUVqbmVqZ3AyWmdaYkdERmdCWmdXRWk5OUhIcnV1SFRWSzB5VExlVkdKYTZmallsRDIxVHlKSDZWWDJ5VDNHSExp?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "3893757d5b58",
+      "title": "再編・統合、一気に加速 医療分野の一年振り返る - 47NEWS",
+      "published": "2026-12-28T20:00:00+00:00",
+      "summary": "再編・統合、一気に加速 医療分野の一年振り返る&nbsp;&nbsp;47NEWSスシジャロ、麻疹、ショートスリーパー…あの話題はどうなった2026&nbsp;&nbsp;日経メディカル第326回 井上 雅博氏が選ぶ2026年 医療界重大ニュース｜連載企画｜CareNet.com&nbsp;&nbsp;CareNet.com「医療・介護」の今年のニュース関心ワードは“地域” - 26年に読まれた記事トップ10 県立病院再編など（医療介護ＣＢニュース）&nbsp;&nbsp;Yahoo!ニュース年表で振り返る2026年&nbsp;&nbsp;Medical Tribune",
+      "sources": [
+        {
+          "name": "47NEWS",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1wam1kVlZhdVRiZGwtOWpfVmNMTWVSWG5YeTA0TDhLVENwdnQyMkl2MzR4QXVZZzJxUlVQYTlLTm9iZ1MzeHlrWllXNA?oc=5"
+        }
+      ]
+    },
     {
       "id": "d39d58ea25ba",
       "title": "口腔がん患者、術前の骨格筋量低値が予後不良と関連 - CareNet.com",
@@ -30,6 +138,18 @@
       ]
     },
     {
+      "id": "b22f0ee64083",
+      "title": "スペインでの臨床試験で、2型糖尿病に対するフェノール類を豊富に含むオリーブオイルの効果が検証される - Olive Oil Times",
+      "published": "2026-12-28T18:49:26+00:00",
+      "summary": "スペインでの臨床試験で、2型糖尿病に対するフェノール類を豊富に含むオリーブオイルの効果が検証される&nbsp;&nbsp;Olive Oil Times",
+      "sources": [
+        {
+          "name": "Olive Oil Times",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN1h1MnJ6aVlaRVNSck5tWXg2OGZwT2d1NUpYeFVMR2l5ZW9RbTYzZ20wa2tlcHo3NU5FRWtFVEpzT0ptMHplR1g1dXRONVVxYU5Ib1FqSE9nTkVXQWRsXzkxbktSLVIzbjZpaEQtV1c3bHJLOGx0cGdodlpJa1hCN0NnZ3gwVDd4VmlOMU9Id0lrMm81Q2p1Z09YUDBySmhYZ05qb0FvOTl6YW82TmxSV240aw?oc=5"
+        }
+      ]
+    },
+    {
       "id": "7595541f9902",
       "title": "バクマイ病院のヒーターの下で過ごす、心温まるひととき。 - Vietnam.vn",
       "published": "2026-12-28T16:05:43+00:00",
@@ -38,42 +158,6 @@
         {
           "name": "Vietnam.vn",
           "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdFBZd0VVazdQU2hKYmJnUGRhdGpYb3FtVGNUODNiN0dMRGVMS2FITV85VzRqS0VLOTZVMW5wVExDODg3RzVtbGFic2V5MGNBNEt3SFhSdnNqdXo0ZkpweVlkTno1RGFLM2QtdWcxclZCTFZfVkJubERLMTRWU01abA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2800ba9338a2",
-      "title": "2027年やぎ座の運勢・山羊座の占い(HALMEK up)",
-      "published": "2026-12-28T13:35:07+00:00",
-      "summary": "2027年（令和9年）の山羊座（やぎ座）運勢を占い師の章月綾乃さん監修でお届けします。全体運＆総合運や健康＆美容運から、気になる仕事＆金運、恋愛＆愛情運、開運アドバイスをチェックしてみましょう！",
-      "sources": [
-        {
-          "name": "Yahoo! Japan Life",
-          "link": "https://news.yahoo.co.jp/articles/9accf772a35a18fef81633857fde91d3b12de5e9?source=rss"
-        }
-      ]
-    },
-    {
-      "id": "78737db37626",
-      "title": "2027年みずがめ座の運勢・水瓶座の占い(HALMEK up)",
-      "published": "2026-12-28T13:35:07+00:00",
-      "summary": "2027年（令和9年）の水瓶座（みずがめ座）運勢を占い師の章月綾乃さん監修でお届けします。全体運＆総合運や健康＆美容運から、気になる仕事＆金運、恋愛＆愛情運、開運アドバイスをチェックしてみましょう！",
-      "sources": [
-        {
-          "name": "Yahoo! Japan Life",
-          "link": "https://news.yahoo.co.jp/articles/70ddcc6249da701bbe954fbfde0d16fcb8608168?source=rss"
-        }
-      ]
-    },
-    {
-      "id": "b50d25de9a8a",
-      "title": "2027年うお座の運勢・魚座の占い(HALMEK up)",
-      "published": "2026-12-28T13:35:06+00:00",
-      "summary": "2027年（令和9年）の魚座（うお座）運勢を占い師の章月綾乃さん監修でお届けします。全体運＆総合運や健康＆美容運から、気になる仕事＆金運、恋愛＆愛情運、開運アドバイスをチェックしてみましょう！",
-      "sources": [
-        {
-          "name": "Yahoo! Japan Life",
-          "link": "https://news.yahoo.co.jp/articles/18e5eadcc58807c702d1e29fbfac917418b99ccc?source=rss"
         }
       ]
     },
@@ -158,18 +242,6 @@
         {
           "name": "innovaTopia",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pbXl0Zm5zUy1fNkN3cjFnMU95eTljS3VIbWtNYklHNEZXd3BFV0RmZWZGSFBDc3JNb1dfU05VYzE4WVJDTHV4OWxfUkdZUjNiVElUZkxWZlpIRU45QmhjcjFwa0JwSWpi?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "466f49202d97",
-      "title": "17歳の癌患者が、ベトナム人の食習慣について医師から警告を受けた。 - Vietnam.vn",
-      "published": "2026-12-28T09:37:10+00:00",
-      "summary": "17歳の癌患者が、ベトナム人の食習慣について医師から警告を受けた。&nbsp;&nbsp;Vietnam.vnGoogle ニュースで見出しと意見をもっと見る",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPa1V4RS1xNjZDdF9tODVVTE1vOEFKWDNRaWNaLWZ1Yy1zaTVMMWRpYm9ncllMekJYM2dOMTZxRk12NGFlQTRadXJuSU1EUzg3eGdzck5ZTl8xQ1F2dExUbS1hTXY5NW5OWkVWaFF4dkczZFBqdDFyV0ltaTktS1dKX3pBZnA4em5NWjNHZFZmakpsNTZ0ZlFCMHhWd3M?oc=5"
         }
       ]
     },
@@ -294,30 +366,6 @@
       ]
     },
     {
-      "id": "ad8cfc31631f",
-      "title": "ワクチン普及の一方で増えるマラリア 予防と治療はなぜ届かないのか - www.razonysaber.com",
-      "published": "2026-12-28T01:43:34+00:00",
-      "summary": "ワクチン普及の一方で増えるマラリア 予防と治療はなぜ届かないのか&nbsp;&nbsp;www.razonysaber.com",
-      "sources": [
-        {
-          "name": "www.razonysaber.com",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOFIxYXdDa0haZ05FV1JmbWdmMmVxVElHSFBzRUZUSm5TcTVuYXN0cU80NWpZVFM1M09paTN1RFNuckFDdjdrYnRvMFBVU1NvS2hOMU5Ic3NTczFPa3NRcHdTMDNSU1BlS29TV1B6alIzcTNWSkwxdEszZWN6SUlyaEYya1NTRU92bWpV?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "3b41286fd627",
-      "title": "第326回 井上 雅博氏が選ぶ2026年 医療界重大ニュース｜連載企画｜CareNet.com - CareNet.com",
-      "published": "2026-12-28T00:30:00+00:00",
-      "summary": "第326回 井上 雅博氏が選ぶ2026年 医療界重大ニュース｜連載企画｜CareNet.com&nbsp;&nbsp;CareNet.com",
-      "sources": [
-        {
-          "name": "CareNet.com",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBibHVscGZ3ZG01Z3BlX1NTUHN3N0ZHWnlMaDVJNzczM2hjd0lhaE9GaVlkelM1eGJpMG96WDJjWFpSLWpnVldYSFR0QXl0M2xUSEFV?oc=5"
-        }
-      ]
-    },
-    {
       "id": "a7f3cb6ba815",
       "title": "大晦日のカウントダウンイベントに行く際、人混みの中で感染症にかからないためにはどうすれば良いでしょうか？ - Vietnam.vn",
       "published": "2026-12-28T00:09:39+00:00",
@@ -326,42 +374,6 @@
         {
           "name": "Vietnam.vn",
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZlJZR2JCa0hTZk1DWmk5RzhJWDNOd21maFNNR1NSMHlmbHNLVjhpRmdXck9xSWNDT05JWTNIaUxXNU02UVctN2x6XzdBenExcXFTYmtURFAxMUNzZ3hVWGlkSEVLa1FUU2RXa0FEaDJmNGh3bkxqLVFuNVBTSjV1NjRBWlpjdmRIR01jZXdxX1hQM2gtOVpQd2JB?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ed475fed8125",
-      "title": "異常な症状が3ヶ月間続き、その結果、男性は癌であることが判明した。 - Vietnam.vn",
-      "published": "2026-12-28T00:09:39+00:00",
-      "summary": "異常な症状が3ヶ月間続き、その結果、男性は癌であることが判明した。&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeFlVLWNnTnVmLTEyc3ZJdENaYTV1bHd1a3NKdThHcG82Uks1eGNHTmhVTnozOFR5NXV3TlhOVDdPU0d1bHBhN1MzdDhVRGh6MTM3V0l6UjVrakhyak8yc2JzM3pfZFFLT3NWODNyNGhQSEJpN1NIb2lnMWltTTZHcTl0TWJLWWJpOWFIcFBQMG1IMF83dHRvclFn?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "66d7b6853d59",
-      "title": "小細胞がん615例の遺伝子異常を解析、12.2％に治療標的候補を確認－京都府立医大 - QLifePro",
-      "published": "2026-12-28T00:00:00+00:00",
-      "summary": "小細胞がん615例の遺伝子異常を解析、12.2％に治療標的候補を確認－京都府立医大&nbsp;&nbsp;QLifePro",
-      "sources": [
-        {
-          "name": "QLifePro",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zWk5HZzRoVjBHOHVLVzNwaTdvcTZMbDVHUVdvcWdlZ0JxX3dYRV93VmlaWnhsWGoyQklPd3lnV1FIUERFMkxoUjN5YmRRMWJ1a3h1RThNekdPSDlnU0JSLVNJQ3Y5dUlNN2dmMDNn?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "d29c75a891a1",
-      "title": "よじごじＤａｙｓ【病気に負けない体へ！名医の免疫力アップ術】ＭＣ:薬丸裕英(テレ東、2027/1/4 16:00 OA)の番組情報ページ - www.tv-tokyo.co.jp",
-      "published": "2026-12-27T23:15:43+00:00",
-      "summary": "よじごじＤａｙｓ【病気に負けない体へ！名医の免疫力アップ術】ＭＣ:薬丸裕英(テレ東、2027/1/4 16:00 OA)の番組情報ページ&nbsp;&nbsp;www.tv-tokyo.co.jp【もう一度読みたい】インフルに負けない体へ 免疫機能を維持する“優秀な食材”とは【管理栄養士に聞く】（オトナンサー）&nbsp;&nbsp;Yahoo!ニュース",
-      "sources": [
-        {
-          "name": "www.tv-tokyo.co.jp",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPU05ZRUFHWk5SUkVFVENnblJKN01TRWswVnRRWXR3NkVzaHhhM2xsQzFyVVhGekU2RXJLZkplYzljejVRWjdlUnVDZGVFc0Y0QmJZMmFlWklOLUFidkwyUkpjOG12QU41RXBRdHpnMXNpNG1yZ19DRzBlMEprQUVUZjBfbmd1ci1CUjE4NGNycw?oc=5"
         }
       ]
     },
@@ -438,18 +450,6 @@
       ]
     },
     {
-      "id": "eb22b5f40294",
-      "title": "「帯状疱疹ワクチン」で心臓病を予防できるのか…不活化ワクチンの心血管疾患予防効果を検証 - Infoseek",
-      "published": "2026-12-27T09:05:00+00:00",
-      "summary": "「帯状疱疹ワクチン」で心臓病を予防できるのか…不活化ワクチンの心血管疾患予防効果を検証&nbsp;&nbsp;Infoseek赤いぶつぶつが出る前に､皮膚が焼けるように痛む…｢帯状疱疹｣を発症する中高年が幼少期にかかった病気&nbsp;&nbsp;Yahoo!ニュース画像 | 赤いぶつぶつが出る前に､皮膚が焼けるように痛む…｢帯状疱疹｣を発症する中高年が幼少期にかかった病気&nbsp;&nbsp;PRESIDENT Online（プレジデントオンライン）",
-      "sources": [
-        {
-          "name": "Infoseek",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE92elNBZ2tlbERMd01TeV9KZmJjN0RTMDdJRVhuQ29NRXlnOXJ4bEExWUljTkVRWDVaeVBBRGFpWjBIWnpXeTJuZkNNcDhEakgtMnBZYUt6MzJFWHFXU2dzaG9PeUE?oc=5"
-        }
-      ]
-    },
-    {
       "id": "2a51a9821bf8",
       "title": "学術誌『ネイチャー』などの閲覧や論文投稿に支障、科学研究分野の大手出版社がサイバー攻撃でシステム停止(Forbes JAPAN)",
       "published": "2026-12-27T03:30:00+00:00",
@@ -482,18 +482,6 @@
         {
           "name": "Yahoo! Japan Science",
           "link": "https://news.yahoo.co.jp/articles/9b5a523199143d72ec97bdcad16ca05b6217bb8c?source=rss"
-        }
-      ]
-    },
-    {
-      "id": "a06712f4f45d",
-      "title": "【女医のお部屋】マイコプラズマ肺炎・前編 高齢の方が感染するイメージですが圧倒的に多い世代は… - 東スポWEB",
-      "published": "2026-12-27T01:00:00+00:00",
-      "summary": "【女医のお部屋】マイコプラズマ肺炎・前編 高齢の方が感染するイメージですが圧倒的に多い世代は…&nbsp;&nbsp;東スポWEB",
-      "sources": [
-        {
-          "name": "東スポWEB",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uNVhSczhrLWV6NWV2SW1LRUE5VzVicFZyTWMtUzI4a0pNeU5FR0lRM1hqMjZrQmhGOV8tMUc5bEJKLXNNZ3pMMjFqMFZYTXpzekowZWlmaDhrMHJr?oc=5"
         }
       ]
     },
@@ -534,6 +522,18 @@
       ]
     },
     {
+      "id": "9d3f32a2fbfd",
+      "title": "19-8病院におけるインターベンショナル心臓病学の新たなマイルストーン。 - Vietnam.vn",
+      "published": "2026-12-26T12:06:22+00:00",
+      "summary": "19-8病院におけるインターベンショナル心臓病学の新たなマイルストーン。&nbsp;&nbsp;Vietnam.vn歩くだけでも疲れてしまうほどだった2人の患者は、開胸手術を受けずに心臓弁の修復手術を受けた。&nbsp;&nbsp;Vietnam.vn非開胸手術による心臓弁修復術：重篤な患者に新たな希望をもたらす。&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRFJhU3V4eUpPcGk1WTNTdjAycHVnWmdYMVprX3JqbWwwSUEzWHdlYzUzaklBQU1xeEd1MzNzZmU1UDYzanF1OUw3ajVDOWFNempINEhMZ0RSSFJ2RGFzeWZvR2JZRERXbm53blE2bjdvVUtSYVNBWTEtX0UwOFIzdXVUUHFNUjhQ?oc=5"
+        }
+      ]
+    },
+    {
       "id": "61aae737791e",
       "title": "名古屋大学、がんワクチン用ｍRNAで新技術(ニュースイッチ)",
       "published": "2026-12-26T06:19:00+00:00",
@@ -566,6 +566,18 @@
         {
           "name": "Yahoo! Japan Science",
           "link": "https://news.yahoo.co.jp/articles/607ae8ec6c4e92494baa5a829b5b25be16bb041a?source=rss"
+        }
+      ]
+    },
+    {
+      "id": "62d310a1f8b2",
+      "title": "研究によると、これら3つの習慣を組み合わせることで、2型糖尿病のリスクを31%削減できることが示されている。 - Vietnam.vn",
+      "published": "2026-12-26T03:37:48+00:00",
+      "summary": "研究によると、これら3つの習慣を組み合わせることで、2型糖尿病のリスクを31%削減できることが示されている。&nbsp;&nbsp;Vietnam.vnGoogle ニュースで見出しと意見をもっと見る",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcFZodTU3Qm1raE9RSndpcWJmS1ZZRnFIZV9Gb1NzWlZQWkstNHFGMWVEZ2x6Zzl4bk5hTlRuTFI5YXhtQUpMZ2ktYzFmWFV2T0hjNWRjX1dqY05RQ1Z1Ym1XUEwxN3lNakpGNzl1YW5ZRmFmc21sUVlIZGxxb2hXRnpfdmpCSWswUUJMWUFqVTFEZktLc2R1bmtfTlZhY00?oc=5"
         }
       ]
     },
@@ -798,18 +810,6 @@
       ]
     },
     {
-      "id": "6352bcbf3f17",
-      "title": "血友病の治療を一変させる新薬が続々、「1回きり」も視野　血が止まりにくい遺伝性疾患(ナショナル ジオグラフィック日本版)",
-      "published": "2026-12-24T02:10:03+00:00",
-      "summary": "息子2人が生後間もなく血友病と診断されたとき、サラ・パバオさんは、この病気のせいで、息子たちがやりたいことができなくなったり、関節内の出血を繰り返して体が変形したりしてしまうのではないかと恐れた。血友",
-      "sources": [
-        {
-          "name": "Yahoo! Japan Science",
-          "link": "https://news.yahoo.co.jp/articles/c4ffd20f5e65a0526314bec8f100c55523df5280?source=rss"
-        }
-      ]
-    },
-    {
       "id": "5df65e2b9647",
       "title": "日本人女性約260万例解析、低用量ピルで肝がんリスク上昇認めず－東大病院 - QLifePro",
       "published": "2026-12-24T00:30:00+00:00",
@@ -846,6 +846,18 @@
       ]
     },
     {
+      "id": "2102eb3477ec",
+      "title": "米疾病対策センター（CDC）が麻疹排除国の再認定を目指す計画を発表した - CNN.co.jp",
+      "published": "2026-12-23T04:59:10+00:00",
+      "summary": "米疾病対策センター（CDC）が麻疹排除国の再認定を目指す計画を発表した&nbsp;&nbsp;CNN.co.jp〈社説〉米ではしか猛威 日本でも油断できない&nbsp;&nbsp;東京新聞過去35年で最悪のはしか流行、排除国の再認定まで推定3～7年 米国&nbsp;&nbsp;CNN.co.jp米ではしか猛威日本でも油断できない&nbsp;&nbsp;47NEWSはしか流行で米ＣＤＣが対策発表、ワクチン接種の機会増やすのが柱…感染拡大の背景に接種率の低下・ケネディ厚生長官の言動が拍車との指摘も&nbsp;&nbsp;読売新聞",
+      "sources": [
+        {
+          "name": "CNN.co.jp",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qbGpGYVAtU2JTWEN1QVpIMi1kS01Bak5La3RkLUF2T1JiVFhLdGEtS0w1WnBBRGJ5cWY0SXBBWlZiV0dTb04yVHZ6U1JJMmNCVzI0SQ?oc=5"
+        }
+      ]
+    },
+    {
       "id": "b80dc75b03a9",
       "title": "長寿の鍵を握るのはあの部分！ 健康に歳を取りたいなら、この筋肉を鍛えよ - クーリエ・ジャポン",
       "published": "2026-12-22T21:20:46+00:00",
@@ -858,14 +870,14 @@
       ]
     },
     {
-      "id": "b7432364ea3e",
-      "title": "はしか流行で米ＣＤＣが対策発表、ワクチン接種の機会増やすのが柱…感染拡大の背景に接種率の低下・ケネディ厚生長官の言動が拍車との指摘も - 読売新聞",
-      "published": "2026-12-22T20:32:00+00:00",
-      "summary": "はしか流行で米ＣＤＣが対策発表、ワクチン接種の機会増やすのが柱…感染拡大の背景に接種率の低下・ケネディ厚生長官の言動が拍車との指摘も&nbsp;&nbsp;読売新聞〈社説〉米ではしか猛威 日本でも油断できない&nbsp;&nbsp;東京新聞過去35年で最悪のはしか流行、排除国の再認定まで推定3～7年 米国&nbsp;&nbsp;CNN.co.jp米ではしか猛威日本でも油断できない&nbsp;&nbsp;47NEWSはしか流行で米ＣＤＣが対策発表、ワクチン接種の機会増やすのが柱…感染拡大の背景に接種率の低下・ケネディ厚生長官の言動が拍車との指摘も（読売新聞オンライン）&nbsp;&nbsp;Yahoo!ニュース",
+      "id": "c74172fd418d",
+      "title": "【もう一度読みたい】「鮮血だから痔」は誤り？ 「直腸がん」を見落としがちな“便のサイン”とは【消化器病専門医が解説】 - Yahoo!ニュース",
+      "published": "2026-12-22T19:17:00+00:00",
+      "summary": "【もう一度読みたい】「鮮血だから痔」は誤り？ 「直腸がん」を見落としがちな“便のサイン”とは【消化器病専門医が解説】&nbsp;&nbsp;Yahoo!ニュース",
       "sources": [
         {
-          "name": "読売新聞",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9pZVVsM1FmYmJrV2JvSTFVWTdhZzBjbjlPeE80M3BtSTUzZVdXaDRuZUFlck1HYXQ5RUMzNzhZWGJtVHB3bF83b3RRMlFFNmR0cTV4N1ExWHI4Zk5SRGUzYTJfMWk?oc=5"
+          "name": "Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iRUhMTWlEaWpGa3JzbWNVcUZMZEk2WHBEdDdzQVFxLXNvckx3a0dOV1NLaFZvN1A4bUxITjJEOTlLeVN5akhsT3k2Z01ZSTJJakFBRHNzWWp5cmpIZlRaZVdnV3l4YjRJT29TSXdBZTB4VEpxLVluMVhWQUFlUjA?oc=5"
         }
       ]
     },
@@ -882,6 +894,18 @@
       ]
     },
     {
+      "id": "fc0985f30167",
+      "title": "赤いぶつぶつが出る前に､皮膚が焼けるように痛む…｢帯状疱疹｣を発症する中高年が幼少期にかかった病気 - Yahoo!ニュース",
+      "published": "2026-12-22T08:15:45+00:00",
+      "summary": "赤いぶつぶつが出る前に､皮膚が焼けるように痛む…｢帯状疱疹｣を発症する中高年が幼少期にかかった病気&nbsp;&nbsp;Yahoo!ニュース画像 | 赤いぶつぶつが出る前に､皮膚が焼けるように痛む…｢帯状疱疹｣を発症する中高年が幼少期にかかった病気&nbsp;&nbsp;PRESIDENT Online（プレジデントオンライン）",
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOdGhHMmNDN1BqdmhTQll5dDVsSlliRGZuOW1UX3pkV2dFVmJVdXZGS2dOWmNyNTg3VVc0dFRKaHpaOXB4eVlKZXB2QnNQOTdQZ3dkX1A0SHVTRFhQajdFUmFSeDVjZzBUWm80ckpERWNyVFBZQkVGWHFYRjVMLUE?oc=5"
+        }
+      ]
+    },
+    {
       "id": "7adc721032dd",
       "title": "脳の神経細胞で抗体とT細胞受容体の遺伝子が共発現することを発見 - 理化学研究所",
       "published": "2026-12-22T02:46:46+00:00",
@@ -890,6 +914,18 @@
         {
           "name": "理化学研究所",
           "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5QU1d1MjE2ZDMtOVlMVmphX3BZNlN3dUdnT0NnVExLcXVIcVFhc21iSGR4VjhKMjk3RGc4Z3VubUE4am5uNHc0bUNmVUFmbWZBODQwQ1FHN2pmWHk1c0xIWHRzMA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d01362ac6ec5",
+      "title": "抗がん剤治療中の15歳のねこ 自分もつらいはずなのに……飼い主が「私はもう咳をしない」と心に誓った理由に涙（Hint-Pot） - Yahoo!ニュース",
+      "published": "2026-12-22T00:06:00+00:00",
+      "summary": "抗がん剤治療中の15歳のねこ 自分もつらいはずなのに……飼い主が「私はもう咳をしない」と心に誓った理由に涙（Hint-Pot）&nbsp;&nbsp;Yahoo!ニュース",
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54RnRnVjNXVnhQX1FPNm1TSDBEdGpmeXVrUlJ5d0k5cHRiSUxyckN0S2hOdXNrb1VTR2ItSHdGWDZhM0dlOS1mMWl6RkdOcVI0UnRVU3B5ZDJ0aUpWOTRkWlR2NlJ0V3VVdS00N3l1WDhOZTNWUi1IX011TGVLLW8?oc=5"
         }
       ]
     },

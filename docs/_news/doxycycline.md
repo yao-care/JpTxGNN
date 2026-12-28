@@ -44,6 +44,26 @@ last_modified_at: 2026-12-28
 
 ## 関連ニュース（50 件）
 
+### [アモーレパシフィック、ニキビ後の色素沈着改善に関する研究成果を発表 - Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5xRFhXWkVSUTFhQWhINkRQMXRjNGRPejc3Y0dUN2V6am1CSGU0T3Vxek9tZ0lEbmVFYXNOdWxzRW5kUU0wTmxN?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
+
+出典: [Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5xRFhXWkVSUTFhQWhINkRQMXRjNGRPejc3Y0dUN2V6am1CSGU0T3Vxek9tZ0lEbmVFYXNOdWxzRW5kUU0wTmxN?oc=5)
+
+---
+
+### [【画像】『思春期ニキビ』は何歳で治る？ 放置で痕が残る前に知りたい受診の目安を医師が解説 1/7](https://news.google.com/rss/articles/CBMifEFVX3lxTE5zM25oSU1MZ2NXcEc4aFM3LXhsSk5xVnRjOFJtUW9Ya2xfeERCUU5iTkJ3aE5vSnozbkRSQWJDWjFNeW1XS1RKRllNTHVTb0Z4ZDh3YVpQUHBjSDM1M01NRHFIbG9iVDdHZWRzcDkwcElFanRVZFV1SE9LTTI?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5zM25oSU1MZ2NXcEc4aFM3LXhsSk5xVnRjOFJtUW9Ya2xfeERCUU5iTkJ3aE5vSnozbkRSQWJDWjFNeW1XS1RKRllNTHVTb0Z4ZDh3YVpQUHBjSDM1M01NRHFIbG9iVDdHZWRzcDkwcElFanRVZFV1SE9LTTI?oc=5)
+
+---
+
 ### [乳幼児における肺炎球菌感染症による危険な合併症に関する警告。](https://news.google.com/rss/articles/CBMiigFBVV95cUxQOC1ISUdUbFVsMVNVYWY3TENUNnpWWDhQOGt1QUxmUHk4R2RkOHhFU1VqeDU0YlpERHBFV3E4UUlFX1FPRUVBNTNrR3Q3ZS02M0ZUMnVlVzZiMWpCdzkyUUxhcVBHUENWZ1RtOG52dXpzeVRZcDMzMnRmalNDMHczWGNwZk8yRGRtQ2c?oc=5)
 
 2026-12-28 <span class="news-indication-tag">肺炎</span>
@@ -51,6 +71,36 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxQOC1ISUdUbFVsMVNVYWY3TENUNnpWWDhQOGt1QUxmUHk4R2RkOHhFU1VqeDU0YlpERHBFV3E4UUlFX1FPRUVBNTNrR3Q3ZS02M0ZUMnVlVzZiMWpCdzkyUUxhcVBHUENWZ1RtOG52dXpzeVRZcDMzMnRmalNDMHczWGNwZk8yRGRtQ2c?oc=5)
+
+---
+
+### [アモーレパシフィックがニキビ跡の色素沈着に向けたマイクロバイオーム研究を発表](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsaXVJVWhqVUE3TmxjNzZCdmdPRFNXZDVSQzFjNXJwM0FTcG5YMmhzT1I4UXd4VTJSRDhuOUZlYWtvNzhzcDlXV2o0VUl0MXNsaEZrUW5qa01rQkwxM1Vn?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsaXVJVWhqVUE3TmxjNzZCdmdPRFNXZDVSQzFjNXJwM0FTcG5YMmhzT1I4UXd4VTJSRDhuOUZlYWtvNzhzcDlXV2o0VUl0MXNsaEZrUW5qa01rQkwxM1Vn?oc=5) · [Fashionsnap.com](https://news.google.com/rss/articles/CBMif0FVX3lxTE5BSU9RUFpQSmFHRGhibmYzTDdGNkJpN0tEbmZWODgzUmhVMHROcEZCajkydjNyWVNyOVVnY3VNQkVCTjBjQUxxTjVWTjdrX2RGcjJ5RTd3SHlXR2tua1lycFFqVzNqV3dSTms2U1k2SHFNMXk1VG5jcy1Jc29WZm8?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPYXhvSXVtSnBKbWpEUnVicFp6Snp1OGpFRm5OZ3A2eFZwOFlSMGJxa3ozRFg5b05SLURMYXJwb00zQnU0dmVBS1hza09zQnBIVFFoLU01Wnc0d01CN1RMd2Zhdk1PaDZoT242NzZpajhXYjdvUS1Cbzl3QjUyMmJWeUVSaFZTX0U3MkRJakRR?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTFBpbjhoNFVZdmlYMFNWWEVsbWtYNkV1dF85MDNGSzg1aWZTM1Y4cW5zWFNoaG5NcmM4VHdaRXB4SnJMbVdidWFqOFJBa1NFSzVwbVRVdW5hc2xqWmw3dUU3TzdwY2J0MUJNZHlpNmlBSy1oNHdpWEZJcVlRY1U?oc=5)
+
+---
+
+### [ニキビの治療でオンライン診療を利用したきっかけ、最多は「セルフケアで変化を感じられなかった」47.7% 相談前に82.7%が市販薬やスキンケア用品でケア【ANS.利用者調査】 - PR TIMES](https://news.google.com/rss/articles/CBMia0FVX3lxTE15UEFsazJXS2s1Nko3NHNIekl0VktMcGV1TzJlMHBWWDVOMHJGeUdIemhNQldPSVVjOUh6Y0hyYTlfYlVoN3lIaXZjNGx0QzVjNzNSZzdFRFlabWhBbHRzN0JPUlItSDQ2MFJR?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
+
+出典: [PR TIMES](https://news.google.com/rss/articles/CBMia0FVX3lxTE15UEFsazJXS2s1Nko3NHNIekl0VktMcGV1TzJlMHBWWDVOMHJGeUdIemhNQldPSVVjOUh6Y0hyYTlfYlVoN3lIaXZjNGx0QzVjNzNSZzdFRFlabWhBbHRzN0JPUlItSDQ2MFJR?oc=5)
+
+---
+
+### [ニキビ治療利用者の82.7%が相談前に市販薬などを使用 - Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1xNHFqX2p6MHpZQm5TTDkxMnNkdUxoZi12QnZGd2xGTHA0RUtubmFYSHJic2dINHJQNWUwZXc0Mi0zcVNoRkY0?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
+
+出典: [Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1xNHFqX2p6MHpZQm5TTDkxMnNkdUxoZi12QnZGd2xGTHA0RUtubmFYSHJic2dINHJQNWUwZXc0Mi0zcVNoRkY0?oc=5)
 
 ---
 
@@ -491,56 +541,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
 
 出典: [Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxQWXFqcW5oWTFJNldyR01XTmRHVjQ3R1R4TldnZXF2VnJWUzI4dXl6RTNJaHBQWXlHemVRekpjbEpqelFVaFdBT055T2kxVjRua2hObEpSYlNkOUJkeEw3bU9ENEw3SFVObXRHUXFLQjRPSHpIenlZQTdGVmRJOGNZQdIBlAFBVV95cUxPMVQ1RzZxbEJmRkNISnF2NzhGc3dDM2l1YTFrQklBN2h6UWNZVmZNckhaNnl2aEN5cHVBM2xURS14M3p1bk9qdks2OXNzeE92em9xci1kWThydU5DWlpMa19tODhtUXV1bGlmWXlGODZUTE1vOFVndGNFb1NXWWQ2ZGV0X3NfTjVxRjNEQjFoUlNWb0Nn?oc=5)
-
----
-
-### [【30代前半の肌悩み】毛穴・ニキビケアの正解を皮膚科医が解説！](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1UTlBHYl91cm5ZYkFmcFY4cVlxSzI2dmFXSDF4WkdvU3N4V1J6cWF5YkVlM0ZzZ3RMMUpBa1BpYk13T29UTGgtTGxlVDFURzQ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">ニキビ</span>
-
-<span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
-
-出典: [TRILL](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1UTlBHYl91cm5ZYkFmcFY4cVlxSzI2dmFXSDF4WkdvU3N4V1J6cWF5YkVlM0ZzZ3RMMUpBa1BpYk13T29UTGgtTGxlVDFURzQ?oc=5)
-
----
-
-### [慣れっこになっていないか「インフルエンザ」の流行──対策は今のままでいいの？ #エキスパートトピ（石田雅彦） - エキスパート](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaVVvTm5mTXhabTk2LUVFSFNJaWRNUUVPdjJvWXZUT201VmpyYkNKUzlZNWdKN2hhR09WQjhPQy1lbExNTHg1a3pNNnkwaGRYLU5MeEVGUDFEUV9iSElsT3ZlVE5ZRW5obXQ3X1JoX3NPbGEzTjY1WU1TTU1VbVZYbTIzV0tkenNK?oc=5)
-
-2026-12-11 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaVVvTm5mTXhabTk2LUVFSFNJaWRNUUVPdjJvWXZUT201VmpyYkNKUzlZNWdKN2hhR09WQjhPQy1lbExNTHg1a3pNNnkwaGRYLU5MeEVGUDFEUV9iSElsT3ZlVE5ZRW5obXQ3X1JoX3NPbGEzTjY1WU1TTU1VbVZYbTIzV0tkenNK?oc=5)
-
----
-
-### [【30代前半の肌悩み】毛穴・ニキビケアの正解を皮膚科医が解説！](https://news.google.com/rss/articles/CBMiekFVX3lxTE1fb2NpNG9FTmt1d1ZpbVRIUDU2LS1LNWZ0d3RfZU5YdUFKUl9kdU9RbGEyeGRXejRXUXJtaFdfWE1DTEpPYnd4TFFlMnBIMmh1SEN6aEJEX3R6YjdNcmpxS19ncjgxSTN1amZuUnk0YnV0azJZTng3dHNn0gF_QVVfeXFMTUwwNFBuNVZ3WUc0Z2c4cjZTQThmc1d1R2RoakRGd1dDbi1fVmhYQXRyX1IwM29GbjRvUTNicWhkUWlsV2pjVmFESzhlbTZBeWQ3cEF0RElVWUZCaC1lekRobm5OLTdMclptRW9RWkY1Yk1iRk1ETm0wbk9OUzRWdw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">ニキビ</span>
-
-<span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
-
-出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiekFVX3lxTE1fb2NpNG9FTmt1d1ZpbVRIUDU2LS1LNWZ0d3RfZU5YdUFKUl9kdU9RbGEyeGRXejRXUXJtaFdfWE1DTEpPYnd4TFFlMnBIMmh1SEN6aEJEX3R6YjdNcmpxS19ncjgxSTN1amZuUnk0YnV0azJZTng3dHNn0gF_QVVfeXFMTUwwNFBuNVZ3WUc0Z2c4cjZTQThmc1d1R2RoakRGd1dDbi1fVmhYQXRyX1IwM29GbjRvUTNicWhkUWlsV2pjVmFESzhlbTZBeWQ3cEF0RElVWUZCaC1lekRobm5OLTdMclptRW9RWkY1Yk1iRk1ETm0wbk9OUzRWdw?oc=5)
-
----
-
-### [めちゃくちゃでかいニキビできて激萎え / ‐ςera➹ Cas-](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9jUnZfSi1XZHZhMGpnSGNqX3dPZUpCVy1wSXpYYjFDTGZGWFVtR3RxcTJ5NF93TVBrOENR?oc=5)
-
-2026-12-11 <span class="news-indication-tag">ニキビ</span>
-
-<span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
-
-出典: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9jUnZfSi1XZHZhMGpnSGNqX3dPZUpCVy1wSXpYYjFDTGZGWFVtR3RxcTJ5NF93TVBrOENR?oc=5)
-
----
-
-### [警告：肌の状態を悪化させたくない場合は、冬にニキビを夏と同じように治療しないでください。](https://news.google.com/rss/articles/CBMinAFBVV95cUxPODNUVC1WWEZLeUZqbm4tdkVnRVhCeU5aMEVhVXlMZGVsaE9HWGFISUV2cTg5WTYzYm9fRHpST1k3NkVUN29iRkNmeklQX2JTcV80MFF3WVAwbnpoODczZTNPdWpfZ00yR3hTMFp4Q3NPY1FLUDdDVXhmY19RZnZsY2FmOFZIdHlPZjJzU2ZPb2lNUU5lZVRjWmtiblQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">ニキビ</span>
-
-<span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPODNUVC1WWEZLeUZqbm4tdkVnRVhCeU5aMEVhVXlMZGVsaE9HWGFISUV2cTg5WTYzYm9fRHpST1k3NkVUN29iRkNmeklQX2JTcV80MFF3WVAwbnpoODczZTNPdWpfZ00yR3hTMFp4Q3NPY1FLUDdDVXhmY19RZnZsY2FmOFZIdHlPZjJzU2ZPb2lNUU5lZVRjWmtiblQ?oc=5)
 
 ---
 

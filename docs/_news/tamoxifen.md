@@ -37,6 +37,56 @@ last_modified_at: 2026-12-28
 
 ## 関連ニュース（50 件）
 
+### [乳がん検診の痛みと恥ずかしさを解消「痛くない」「見られない」無痛MRIが県内初導入 特徴と仕組みを佐々木アナが体験取材](https://news.google.com/rss/articles/CBMif0FVX3lxTE9OOTNWYU00WWNjNzdCY0ZzUVhDRDdTdUo1MTZGQ1VJN2paVlBQd1ZHQ3UxMU5WVW5FQ1c1a1lsOXZoNHN6M0VubEF5bE5XcHdfVF9NcnJYNmZpdUdtTG44Y0JOUUtPN3RRc2NsamMxNzh1MDlUTE5GQkxUdWxGUDQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9OOTNWYU00WWNjNzdCY0ZzUVhDRDdTdUo1MTZGQ1VJN2paVlBQd1ZHQ3UxMU5WVW5FQ1c1a1lsOXZoNHN6M0VubEF5bE5XcHdfVF9NcnJYNmZpdUdtTG44Y0JOUUtPN3RRc2NsamMxNzh1MDlUTE5GQkxUdWxGUDQ?oc=5) · [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/7b86c3afce3945d65b6b216631444b6c4866c235?source=rss) · [FNNプライムオンライン](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qS0JDUm9tVF9FeHhTVkdiU2xpUFZyYUotVEVpQ2FOeUZKcXBWRTdtUmpZNEFONEJvNl84TEQta0dORU9mVmQ5MkNxaWFNQQ?oc=5)
+
+---
+
+### [上島竜兵さん妻・広川ひかる、乳がん手術から4年…定期健診の結果を報告「昨日は、乳腺外来へ行って来ました」](https://news.google.com/rss/articles/CBMidEFVX3lxTE9PMGpBRm5ybFY3dkszZFQwUldNalpEWjFOcTRaYkc3cTNNMWdlazl5cGFTck5jZG9HcElQeVJobzFIclp3Qk5ZbW5HY3FnVDdmR1ZxYlR2T2x2ZlpNSTFJalQ3VnFJNzJMOVpubzFxNVp5dkdS?oc=5)
+
+2026-12-28 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMidEFVX3lxTE9PMGpBRm5ybFY3dkszZFQwUldNalpEWjFOcTRaYkc3cTNNMWdlazl5cGFTck5jZG9HcElQeVJobzFIclp3Qk5ZbW5HY3FnVDdmR1ZxYlR2T2x2ZlpNSTFJalQ3VnFJNzJMOVpubzFxNVp5dkdS?oc=5)
+
+---
+
+### [【闘病】動くしこりは良性だと思っていた… 『乳がん』はリンパ節転移の可能性も](https://news.google.com/rss/articles/CBMiekFVX3lxTE1qVi1fQTFuLWZENlhuVm1CRE9qdm9UeTUwbkVPUkNDa0tnUHo2MjNtb1MyLWhKR3JNZkF3Y05wMUwycnRLMEZhSFRwRUd1RUVoc25hbk82N3ViNG1JZkNpM29DQ0hzTXlUbVBwa1RwRExHQmNWYXBKSGhn?oc=5)
+
+2026-12-28 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [メディカルドック](https://news.google.com/rss/articles/CBMiekFVX3lxTE1qVi1fQTFuLWZENlhuVm1CRE9qdm9UeTUwbkVPUkNDa0tnUHo2MjNtb1MyLWhKR3JNZkF3Y05wMUwycnRLMEZhSFRwRUd1RUVoc25hbk82N3ViNG1JZkNpM29DQ0hzTXlUbVBwa1RwRExHQmNWYXBKSGhn?oc=5)
+
+---
+
+### [乳がんから生まれたタオルを、もっと多くの人へ - CAMPFIRE (キャンプファイヤー)](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9QVnRHc3RXM2ZmQTB4aGZJRkZiM2xXR3pZTDlQSjdENTlvV05weXE4eko1UG1xLTRRTWdaZjV1MDdVWWFGNHBSdEZKcTRhd0FaMUZn?oc=5)
+
+2026-12-28 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [CAMPFIRE (キャンプファイヤー)](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9QVnRHc3RXM2ZmQTB4aGZJRkZiM2xXR3pZTDlQSjdENTlvV05weXE4eko1UG1xLTRRTWdaZjV1MDdVWWFGNHBSdEZKcTRhd0FaMUZn?oc=5)
+
+---
+
+### [『増えている乳がん～女性の8人に1人がかかる病気、早期発見が大切です～』 - TSB マイチャン。テレビ信州](https://news.google.com/rss/articles/CBMiYEFVX3lxTE4zcVhMUmZJMlBmajllNlMway1PZEZGRHdrLUF1cXVPTlFNYVl3V3ZHa3E5bzhGeTJrQUtaVEJSek4wTWtQOHBCbHJPWTdid1hQRHMtQU5mVDcyanNYOW1CdQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [TSB マイチャン。テレビ信州](https://news.google.com/rss/articles/CBMiYEFVX3lxTE4zcVhMUmZJMlBmajllNlMway1PZEZGRHdrLUF1cXVPTlFNYVl3V3ZHa3E5bzhGeTJrQUtaVEJSek4wTWtQOHBCbHJPWTdid1hQRHMtQU5mVDcyanNYOW1CdQ?oc=5)
+
+---
+
 ### [2月の日曜日の乳がん検診 予約開始](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IRDd4M2J1UXVQUl9WRkJKOVVDZTRGYVlFRWdLUEIyNVJXdUxBOG16aklMZXdoVTh5Z2N2RHc4blZ6X3hudWtpemJaTWtlTTVHdGgzWEdrQV9LdGhMUHNJWXJudDBGZw?oc=5)
 
 2026-12-28 <span class="news-indication-tag">乳がん</span>
@@ -44,6 +94,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [TMGあさか医療センター](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IRDd4M2J1UXVQUl9WRkJKOVVDZTRGYVlFRWdLUEIyNVJXdUxBOG16aklMZXdoVTh5Z2N2RHc4blZ6X3hudWtpemJaTWtlTTVHdGgzWEdrQV9LdGhMUHNJWXJudDBGZw?oc=5)
+
+---
+
+### [韓国で乳がん急増、女性のがん罹患率増加 (朝鮮日報日本語版)](https://news.google.com/rss/articles/CBMijgFBVV95cUxPSlgwVnMwMUkzQ1BxS25xaUpITnZ2NEU3bUlkcUdLMjk2VmxPQUlVY2tJZlFsYzU1UVlmYmZoZjdONUxLODRKLTY5SVpJeW1FdjhfYUk1WE5ZMG9wamI3alowZ0VJcjBUZWlvVDBFa2RLdHVJVnBWUVlWUW5pQk5Xb2tVbERrUDJGLUxTZThR?oc=5)
+
+2026-12-28 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPSlgwVnMwMUkzQ1BxS25xaUpITnZ2NEU3bUlkcUdLMjk2VmxPQUlVY2tJZlFsYzU1UVlmYmZoZjdONUxLODRKLTY5SVpJeW1FdjhfYUk1WE5ZMG9wamI3alowZ0VJcjBUZWlvVDBFa2RLdHVJVnBWUVlWUW5pQk5Xb2tVbERrUDJGLUxTZThR?oc=5)
 
 ---
 
@@ -474,66 +534,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9obnd5SnMxQkdGYk9vV2NKMDlWbDd6U0FpamI4WndYZ2dPZlRsc0QzbVlGWjdEUk5RVmEtVVV6MVNaSDNUcTRyZEJFMGMzNDNRUHpjdXM2UTJ3ejkyanc?oc=5)
-
----
-
-### [【闘病】リンパ節転移が多数… 『乳がん』で全摘・抗がん剤・放射線を経験した50代女性 (2026年12月20日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFB5VDBETVQ0M2VTWnotc3pmWS1hZFhURnRGQW9udl83OWZYc2JwUWx4bXRvaEdCT19ac1JBSVRvbmhDeXlrdFN4RHJKSFNUSVM2cmcxVW1rUWFmcVh1UXc?oc=5)
-
-2026-12-20 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFB5VDBETVQ0M2VTWnotc3pmWS1hZFhURnRGQW9udl83OWZYc2JwUWx4bXRvaEdCT19ac1JBSVRvbmhDeXlrdFN4RHJKSFNUSVM2cmcxVW1rUWFmcVh1UXc?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMieEFVX3lxTE56NTlydnprb2N6UUpBeFpVNHI2RmcxNDRrcVkyLTltRVIwR3ZOSlNKWUxJYnA2VlhjMjlqeDMxYmdndFBfUERBQTVBS1c1c3NVbkVoTElqWVNPUms4cXNXSTY0V0NKaGozNWoweXcxSXNCT19YNXBRVg?oc=5)
-
----
-
-### [札幌の鈴木麻代さん 乳がん治療でお世話になった函館中央病院にプレゼント](https://news.google.com/rss/articles/CBMijwFBVV95cUxNajhHT0ZNdmhYNXFmdFRVZHBlTWhpOEhzOE5WM2liLVRGQ1N3d0tDdlV4WTlTVjNLNGVjNEc0QmVVazJKdG1xUU0xcndXdm9hazNmbFdxbEVCWks3X3lmREVObUdYRTNIMzc5VmRCR21IR1BxNlQxN2VhRmttSUdraHUtckxGb3h0bFlRNUhJTQ?oc=5)
-
-2026-12-20 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [北海道新聞デジタル](https://news.google.com/rss/articles/CBMijwFBVV95cUxNajhHT0ZNdmhYNXFmdFRVZHBlTWhpOEhzOE5WM2liLVRGQ1N3d0tDdlV4WTlTVjNLNGVjNEc0QmVVazJKdG1xUU0xcndXdm9hazNmbFdxbEVCWks3X3lmREVObUdYRTNIMzc5VmRCR21IR1BxNlQxN2VhRmttSUdraHUtckxGb3h0bFlRNUhJTQ?oc=5)
-
----
-
-### [画像・写真 乳がんは"標準治療"で進めたい作者…“強すぎる母”を説得する様子に「うちの母もこれ」と共感の声多数(21/32)](https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xT3hYdFowdnpMRzlnMWdhQkJtdkhjX3l2c2VqWm1RWGtRSkkxWWtsaUxCYm5jWlpIdUNfZFpCZ1hiODBBSXEwcUxNVGxLcE1jZ3N4cWJFNGNKdw?oc=5)
-
-2026-12-19 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [WEBザテレビジョン](https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xT3hYdFowdnpMRzlnMWdhQkJtdkhjX3l2c2VqWm1RWGtRSkkxWWtsaUxCYm5jWlpIdUNfZFpCZ1hiODBBSXEwcUxNVGxLcE1jZ3N4cWJFNGNKdw?oc=5) · [WEBザテレビジョン](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGcEhiTVI4UFNBaTZhRnhSYzlhNURTVVFLelFqRmpkSjFLWUp4QUV0NGs5dDIwaHNXWENXdDc2UGg3aEduZXQ4NlVpclIzcF9LdUNqa0NRd05OZw?oc=5)
-
----
-
-### [祖父は大横綱双葉山 食道がん＆乳がん患った女優 71歳迎えた川中美幸と忘年会「5時間超えの終電間近」](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tYTRsbjc3UVNNaTJlMmlLMFFoek55UXVnMnBDMkhXSlkycTA4SXQ2V3FMekVGOFRfU01iR1hTam5JTk5HdVh4aTNCQkpwQ3RqN1drTHVmLUhZTmFpd3c?oc=5)
-
-2026-12-19 <span class="news-indication-tag">食道がん</span> <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tYTRsbjc3UVNNaTJlMmlLMFFoek55UXVnMnBDMkhXSlkycTA4SXQ2V3FMekVGOFRfU01iR1hTam5JTk5HdVh4aTNCQkpwQ3RqN1drTHVmLUhZTmFpd3c?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ3MwdkxfS2Y5eGtTRm1EN3RJM3N3Z25NSGxNaXROV3VlZngwZVRDcWNYb0xLZUlEMmZjYlRwN0dIVkxxSHE2X21CaXIyWXFQa1dlX2ZFZTZmWERrWnVxSDJWOHNDV0dRWjdsY2ExMDVaUlZKSmdXWEVJRHVxSEhodTdTVzBwLUtSemdfWkNn?oc=5)
-
----
-
-### [免疫療法が適応とならない「ホルモン受容体陰性かつ HER2陰性の手術不能又は再発乳癌」の一次治療として抗体薬物複合体「トロデルビ点滴静注用200mg」に対する適応追加の承認を取得 ギリアド・サイエンシズ株式会社 | 上毛新聞電子版｜群馬県のニュース・スポーツ情報](https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2akVDQWQtWHdkWVBrYVhxVVRTSFJPczhYNmEwbmt0N0dUYUFlM081VkJtRzVocjVxTVU0WUhjRG5SZXI5NGlkQm5adDdteTczUVZ4N3BjczkzQQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
-
-出典: [上毛新聞電子版](https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2akVDQWQtWHdkWVBrYVhxVVRTSFJPczhYNmEwbmt0N0dUYUFlM081VkJtRzVocjVxTVU0WUhjRG5SZXI5NGlkQm5adDdteTczUVZ4N3BjczkzQQ?oc=5)
-
----
-
-### [ギリアド、免疫療法が適応とならない「ホルモン受容体陰性かつ HER2陰性の手術不能又は再発乳癌」の一次治療として抗体薬物複合体「トロデルビ点滴静注用200mg」に対する適応追加の承認を取得 (2026年12月18日掲載)](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0ZXNuYkh2LWZPRkVGN1dyM01oRl8yeS1xTEVSWk9FRTRZT09RVm5iQVFSVS1EajFQNkNzUVUydF9tY1prQXJlTmxEb3BlMUlTRGhUTzJsLW42M19XbzA5UjVn?oc=5)
-
-2026-12-18 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0ZXNuYkh2LWZPRkVGN1dyM01oRl8yeS1xTEVSWk9FRTRZT09RVm5iQVFSVS1EajFQNkNzUVUydF9tY1prQXJlTmxEb3BlMUlTRGhUTzJsLW42M19XbzA5UjVn?oc=5)
 
 ---
 

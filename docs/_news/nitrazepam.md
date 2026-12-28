@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Nitrazepam に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/nitrazepam/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Nitrazepam 関連ニュース
@@ -35,16 +35,6 @@ last_modified_at: 2026-12-27
 
 ## 関連ニュース（42 件）
 
-### [ニトリのマットレスで長年の不眠症が解決](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2MlNQTGpLYkJpZmt0RE50TWZwalVSLW9hcnBvYUxNZ3BDSlJLQWdfUkduUk9McHNDRjdrWnRNN3RxU0thVjZBVGtQOF96RHBmUl8zSThnUlo4N2JJcS1j?oc=5)
-
-2026-12-27 <span class="news-indication-tag">不眠症</span>
-
-<span class="news-basis">対応：「不眠症」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2MlNQTGpLYkJpZmt0RE50TWZwalVSLW9hcnBvYUxNZ3BDSlJLQWdfUkduUk9McHNDRjdrWnRNN3RxU0thVjZBVGtQOF96RHBmUl8zSThnUlo4N2JJcS1j?oc=5)
-
----
-
 ### [ニトリのマットレスで長年の不眠症が解決 (2026年12月27日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE16cy1HVm5Dazg1YmZ0NTQyS1lUcDZzVjJFeXQzVmJZWXR6UnUtblRiVzd0MExscXRFTmJNeDd3YXlZQTB3OE10RU9tSElVNlZKb0hYcGNZTXBjM2pqNnc?oc=5)
 
 2026-12-27 <span class="news-indication-tag">不眠症</span>
@@ -52,6 +42,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">対応：「不眠症」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE16cy1HVm5Dazg1YmZ0NTQyS1lUcDZzVjJFeXQzVmJZWXR6UnUtblRiVzd0MExscXRFTmJNeDd3YXlZQTB3OE10RU9tSElVNlZKb0hYcGNZTXBjM2pqNnc?oc=5)
+
+---
+
+### [ニトリのマットレスで長年の不眠症が解決](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2MlNQTGpLYkJpZmt0RE50TWZwalVSLW9hcnBvYUxNZ3BDSlJLQWdfUkduUk9McHNDRjdrWnRNN3RxU0thVjZBVGtQOF96RHBmUl8zSThnUlo4N2JJcS1j?oc=5)
+
+2026-12-27 <span class="news-indication-tag">不眠症</span>
+
+<span class="news-basis">対応：「不眠症」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2MlNQTGpLYkJpZmt0RE50TWZwalVSLW9hcnBvYUxNZ3BDSlJLQWdfUkduUk9McHNDRjdrWnRNN3RxU0thVjZBVGtQOF96RHBmUl8zSThnUlo4N2JJcS1j?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE9Lb1hzWklRX1loVDMxSHJkbzZ3d3RsZUhLeHNQYkw4TmhyVGRIWEUyLWE4SGdOZGUyRzBhdEs1WW83ekRGeGRXRWpTUjYxdnR4SXc3UnRWdlJLMmUxaVJ3OHczQmMxdE1qd256OXhXaWxYTzNKVDVoa04wX3Y?oc=5)
 
 ---
 

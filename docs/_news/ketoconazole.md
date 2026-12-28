@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Ketoconazole に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/ketoconazole/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Ketoconazole 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Ketoconazole に関するニュースは？">
-<strong>Ketoconazole</strong> には現在 <strong>22 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>Ketoconazole</strong> には現在 <strong>27 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,57 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/ketoconazole/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（22 件）
+## 関連ニュース（27 件）
+
+### [アモーレパシフィック、ニキビ後の色素沈着改善に関する研究成果を発表 - Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5xRFhXWkVSUTFhQWhINkRQMXRjNGRPejc3Y0dUN2V6am1CSGU0T3Vxek9tZ0lEbmVFYXNOdWxzRW5kUU0wTmxN?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 予測適応症「ニキビ (acne) (acne (disease))」（L4）</span>
+
+出典: [Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5xRFhXWkVSUTFhQWhINkRQMXRjNGRPejc3Y0dUN2V6am1CSGU0T3Vxek9tZ0lEbmVFYXNOdWxzRW5kUU0wTmxN?oc=5)
+
+---
+
+### [【画像】『思春期ニキビ』は何歳で治る？ 放置で痕が残る前に知りたい受診の目安を医師が解説 1/7](https://news.google.com/rss/articles/CBMifEFVX3lxTE5zM25oSU1MZ2NXcEc4aFM3LXhsSk5xVnRjOFJtUW9Ya2xfeERCUU5iTkJ3aE5vSnozbkRSQWJDWjFNeW1XS1RKRllNTHVTb0Z4ZDh3YVpQUHBjSDM1M01NRHFIbG9iVDdHZWRzcDkwcElFanRVZFV1SE9LTTI?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 予測適応症「ニキビ (acne) (acne (disease))」（L4）</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5zM25oSU1MZ2NXcEc4aFM3LXhsSk5xVnRjOFJtUW9Ya2xfeERCUU5iTkJ3aE5vSnozbkRSQWJDWjFNeW1XS1RKRllNTHVTb0Z4ZDh3YVpQUHBjSDM1M01NRHFIbG9iVDdHZWRzcDkwcElFanRVZFV1SE9LTTI?oc=5)
+
+---
+
+### [アモーレパシフィックがニキビ跡の色素沈着に向けたマイクロバイオーム研究を発表](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsaXVJVWhqVUE3TmxjNzZCdmdPRFNXZDVSQzFjNXJwM0FTcG5YMmhzT1I4UXd4VTJSRDhuOUZlYWtvNzhzcDlXV2o0VUl0MXNsaEZrUW5qa01rQkwxM1Vn?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 予測適応症「ニキビ (acne) (acne (disease))」（L4）</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsaXVJVWhqVUE3TmxjNzZCdmdPRFNXZDVSQzFjNXJwM0FTcG5YMmhzT1I4UXd4VTJSRDhuOUZlYWtvNzhzcDlXV2o0VUl0MXNsaEZrUW5qa01rQkwxM1Vn?oc=5) · [Fashionsnap.com](https://news.google.com/rss/articles/CBMif0FVX3lxTE5BSU9RUFpQSmFHRGhibmYzTDdGNkJpN0tEbmZWODgzUmhVMHROcEZCajkydjNyWVNyOVVnY3VNQkVCTjBjQUxxTjVWTjdrX2RGcjJ5RTd3SHlXR2tua1lycFFqVzNqV3dSTms2U1k2SHFNMXk1VG5jcy1Jc29WZm8?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPYXhvSXVtSnBKbWpEUnVicFp6Snp1OGpFRm5OZ3A2eFZwOFlSMGJxa3ozRFg5b05SLURMYXJwb00zQnU0dmVBS1hza09zQnBIVFFoLU01Wnc0d01CN1RMd2Zhdk1PaDZoT242NzZpajhXYjdvUS1Cbzl3QjUyMmJWeUVSaFZTX0U3MkRJakRR?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTFBpbjhoNFVZdmlYMFNWWEVsbWtYNkV1dF85MDNGSzg1aWZTM1Y4cW5zWFNoaG5NcmM4VHdaRXB4SnJMbVdidWFqOFJBa1NFSzVwbVRVdW5hc2xqWmw3dUU3TzdwY2J0MUJNZHlpNmlBSy1oNHdpWEZJcVlRY1U?oc=5)
+
+---
+
+### [ニキビの治療でオンライン診療を利用したきっかけ、最多は「セルフケアで変化を感じられなかった」47.7% 相談前に82.7%が市販薬やスキンケア用品でケア【ANS.利用者調査】 - PR TIMES](https://news.google.com/rss/articles/CBMia0FVX3lxTE15UEFsazJXS2s1Nko3NHNIekl0VktMcGV1TzJlMHBWWDVOMHJGeUdIemhNQldPSVVjOUh6Y0hyYTlfYlVoN3lIaXZjNGx0QzVjNzNSZzdFRFlabWhBbHRzN0JPUlItSDQ2MFJR?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 予測適応症「ニキビ (acne) (acne (disease))」（L4）</span>
+
+出典: [PR TIMES](https://news.google.com/rss/articles/CBMia0FVX3lxTE15UEFsazJXS2s1Nko3NHNIekl0VktMcGV1TzJlMHBWWDVOMHJGeUdIemhNQldPSVVjOUh6Y0hyYTlfYlVoN3lIaXZjNGx0QzVjNzNSZzdFRFlabWhBbHRzN0JPUlItSDQ2MFJR?oc=5)
+
+---
+
+### [ニキビ治療利用者の82.7%が相談前に市販薬などを使用 - Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1xNHFqX2p6MHpZQm5TTDkxMnNkdUxoZi12QnZGd2xGTHA0RUtubmFYSHJic2dINHJQNWUwZXc0Mi0zcVNoRkY0?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 予測適応症「ニキビ (acne) (acne (disease))」（L4）</span>
+
+出典: [Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1xNHFqX2p6MHpZQm5TTDkxMnNkdUxoZi12QnZGd2xGTHA0RUtubmFYSHJic2dINHJQNWUwZXc0Mi0zcVNoRkY0?oc=5)
+
+---
 
 ### [頭皮ニキビは洗いすぎると悪化する！？炎症を抑えるための対策と生活習慣【眠れなくなるほど面白い 図解 髪の話】](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DZlNqejdXQm9ZTXRhQm5POXo4NVJnaWNyZGNuOVJKaDRkc1JKaHF2MFNubFkwUGwzWE5wVUpDcFh5czdNN1BtMDVCSW5yZlpjdE9zU2c2TGZOU2RrOUtz?oc=5)
 

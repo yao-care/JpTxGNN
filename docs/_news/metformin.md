@@ -39,6 +39,16 @@ last_modified_at: 2026-12-28
 
 ## 関連ニュース（50 件）
 
+### [スペインでの臨床試験で、2型糖尿病に対するフェノール類を豊富に含むオリーブオイルの効果が検証される - Olive Oil Times](https://news.google.com/rss/articles/CBMiswFBVV95cUxNN1h1MnJ6aVlaRVNSck5tWXg2OGZwT2d1NUpYeFVMR2l5ZW9RbTYzZ20wa2tlcHo3NU5FRWtFVEpzT0ptMHplR1g1dXRONVVxYU5Ib1FqSE9nTkVXQWRsXzkxbktSLVIzbjZpaEQtV1c3bHJLOGx0cGdodlpJa1hCN0NnZ3gwVDd4VmlOMU9Id0lrMm81Q2p1Z09YUDBySmhYZ05qb0FvOTl6YW82TmxSV240aw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">2型糖尿病</span>
+
+<span class="news-basis">対応：「2型糖尿病」→ 既存の適応症</span>
+
+出典: [Olive Oil Times](https://news.google.com/rss/articles/CBMiswFBVV95cUxNN1h1MnJ6aVlaRVNSck5tWXg2OGZwT2d1NUpYeFVMR2l5ZW9RbTYzZ20wa2tlcHo3NU5FRWtFVEpzT0ptMHplR1g1dXRONVVxYU5Ib1FqSE9nTkVXQWRsXzkxbktSLVIzbjZpaEQtV1c3bHJLOGx0cGdodlpJa1hCN0NnZ3gwVDd4VmlOMU9Id0lrMm81Q2p1Z09YUDBySmhYZ05qb0FvOTl6YW82TmxSV240aw?oc=5)
+
+---
+
 ### [「血糖値」だけ見ていませんか？ 糖尿病の人が『高血圧』を放置すると高まる合併症のリスクを医師が解説](https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xWGQxYTRleXFvZ0NIbFZxMW9mYnlHaWFJRU9NVWRhVElybFN4TWZIVFcyZjZMRm93TldDMk1BbHVodVZ2ZldOTFRaeWhoeHNXWkE1bjVFRjZ0OGpv?oc=5)
 
 2026-12-28 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">糖尿病</span>
@@ -526,16 +536,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE02b1dySXpSaXRBZzZ3dUx0MWFLQ3lnVmM5LTdLTUhZRHFOaVRlaWdtYjZNUnJJMjhGSDhCdmhkMU9CcmNaMjV3V1FFbWV6a2pPZ3ltQ3hEeWNEbkxpaV9N?oc=5)
-
----
-
-### [血糖値の日内変動や日差変動にも注意！ 糖尿病になる前のチェックが大切](https://news.google.com/rss/articles/CBMilAFBVV95cUxOU2w3My11Q2gxR2VCVFh2bC1FY0hjZlhDcUhhZ09RWGVPbWxXRXhKWnYxME5YZmZ6ampDRjN0X0s2RFRhQU4xS09VSFJaNDRpaG8yZDZwaE9DRFdRZFNCcE0yX0UzU2pKZ0ZJbTcwdGJNNGpmQnE0VHBnQ3RrOGw4dGQ1U0hONGtSUWpSdFJXT2ZkZk1z?oc=5)
-
-2026-12-07 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [日経Gooday](https://news.google.com/rss/articles/CBMilAFBVV95cUxOU2w3My11Q2gxR2VCVFh2bC1FY0hjZlhDcUhhZ09RWGVPbWxXRXhKWnYxME5YZmZ6ampDRjN0X0s2RFRhQU4xS09VSFJaNDRpaG8yZDZwaE9DRFdRZFNCcE0yX0UzU2pKZ0ZJbTcwdGJNNGpmQnE0VHBnQ3RrOGw4dGQ1U0hONGtSUWpSdFJXT2ZkZk1z?oc=5)
 
 ---
 

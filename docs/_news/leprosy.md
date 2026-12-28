@@ -3,9 +3,9 @@ layout: default
 title: "ハンセン病 (leprosy) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "ハンセン病 (leprosy) に関する健康ニュース。ニュース 19 件、関連医薬品 2 件。"
+description: "ハンセン病 (leprosy) に関する健康ニュース。ニュース 23 件、関連医薬品 2 件。"
 permalink: /news/leprosy/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # ハンセン病 (leprosy) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="ハンセン病 (leprosy) に関するニュースは？">
-<strong>ハンセン病 (leprosy)</strong> には現在 <strong>19 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>ハンセン病 (leprosy)</strong> には現在 <strong>23 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,39 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## 関連ニュース（19 件）
+## 関連ニュース（23 件）
+
+### [第26回ハンセン病問題に関するシンポジウム～人権フォーラム2027～｜レッツエンジョイ東京](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DZkVReTZBR1AtYm9kaS1XOUE1WEJnZXV5YTN1cnhFbmFtRFpfUG4wdm8wSmQ0VnByTXJIRk1DNTloSlR5OVVSWDI4cEd5enRoeXc?oc=5)
+
+2026-12-28
+
+出典: [レッツエンジョイ東京](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DZkVReTZBR1AtYm9kaS1XOUE1WEJnZXV5YTN1cnhFbmFtRFpfUG4wdm8wSmQ0VnByTXJIRk1DNTloSlR5OVVSWDI4cEd5enRoeXc?oc=5)
+
+---
+
+### [「ハンセン病患者がどんな思いで生きてきたかを残す責任が国にある」元患者ら療養所の永久保存を求めて署名活動](https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1X1FTY1pwazdWVEFjUmczeloteFpGRFpsZGNqOTcyT3U2dTctZzZEY1ItLU5fRHVNWUdJcldMT1FFZjBRajc2M1RYb2wtZ1BYODk0RlJwb0NnOVE?oc=5)
+
+2026-12-27
+
+出典: [河北新報オンライン](https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1X1FTY1pwazdWVEFjUmczeloteFpGRFpsZGNqOTcyT3U2dTctZzZEY1ItLU5fRHVNWUdJcldMT1FFZjBRajc2M1RYb2wtZ1BYODk0RlJwb0NnOVE?oc=5)
+
+---
+
+### [差別、偏見…「正しく知ることで理解は進む」 熊本北高1年の德満さん ハンセン病の歴史と自身の境遇重ねた弁論、全国高文祭で発表へ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9hYUJzV0xoSlZrTVhQUUNXNUdjOFpxOVZkS25wRC1YVTBkUUsyRTdtRjhMa0ZLQXBYUXB2cGpwaGpCa0twYXpQeVZUUE5PWDA?oc=5)
+
+2026-12-27
+
+出典: [熊本日日新聞社](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9hYUJzV0xoSlZrTVhQUUNXNUdjOFpxOVZkS25wRC1YVTBkUUsyRTdtRjhMa0ZLQXBYUXB2cGpwaGpCa0twYXpQeVZUUE5PWDA?oc=5)
+
+---
+
+### [高松のハンセン病療養所で夏祭り 阿波おどり、よさこいを披露](https://news.google.com/rss/articles/CBMiWkFVX3lxTE54VVB5RnpkSUhaeU9wdFpfYzB4blZsUUotak9NMGY2UVBzdFdpS1R4MnpxN0M4NHNXU3g5VkE4dlM0WEprQXQ1endvYmd1TlNBYVUwQ3J4VW1ydw?oc=5)
+
+2026-12-27
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiWkFVX3lxTE54VVB5RnpkSUhaeU9wdFpfYzB4blZsUUotak9NMGY2UVBzdFdpS1R4MnpxN0M4NHNXU3g5VkE4dlM0WEprQXQ1endvYmd1TlNBYVUwQ3J4VW1ydw?oc=5)
+
+---
 
 ### [（１９０）ハンセン病療養所・栗生楽泉園 重監房跡の展示に学ぶ](https://news.google.com/rss/articles/CBMibEFVX3lxTE9rYVYzNDdoMmdfTkdjU3NIaHhwMUdpZUVDYjAtZ0s3am14SUdGYXFlTVE5dVZYSXRoZU5qV3l5b2hLZHVDbWR2cDhkZHAxdkk1b25sWnFsMEZ3ckFnR2xXUkF5WXBIRnRYWWU1RA?oc=5)
 
@@ -49,11 +81,11 @@ last_modified_at: 2026-12-27
 
 ---
 
-### [10歳で療養所へ「親にほかされた」ハンセン病の強制隔離で家族と離れ…60年ぶりに兄と再会 「らい予防法」廃止から30年 元患者たちが抱え続ける消えない傷 - Excite エキサイト](https://news.google.com/rss/articles/CBMibkFVX3lxTE5uVl9NSXBTeFZ6ZE1wb0VaaWxxbE1kNk40cGhTcEFnVVg4YzFPX3F6SFlwc3hkU25aVXBkRHN2Q2NLS3pqVWdUX3hXOHZEdE80Z3NMOWZZVHZVQkFSVlNtcFBJQ3VqaWhSSDdheHp3?oc=5)
+### [10歳で療養所へ「親にほかされた」ハンセン病の強制隔離で家族と離れ…60年ぶりに兄と再会 「らい予防法」廃止から30年 元患者たちが抱え続ける消えない傷（関西テレビ）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNy1vWERJbW5YNldkZU9Ndk5kUTA3WDdoYi1waFExSTlOQXR4VXV0NHBiaUdjZVRNUmhrdk9pZ25HNFFfbnpRMm02MjZELWZqUHhQYWY5TmtfWnYxVjhCYWtGRTlCU1lJakVaUWQtU0FSNHVDbV91Vi1fZzhtSlhJNFhLOVp3ZWFM?oc=5)
 
 2026-12-26
 
-出典: [Excite エキサイト](https://news.google.com/rss/articles/CBMibkFVX3lxTE5uVl9NSXBTeFZ6ZE1wb0VaaWxxbE1kNk40cGhTcEFnVVg4YzFPX3F6SFlwc3hkU25aVXBkRHN2Q2NLS3pqVWdUX3hXOHZEdE80Z3NMOWZZVHZVQkFSVlNtcFBJQ3VqaWhSSDdheHp3?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNy1vWERJbW5YNldkZU9Ndk5kUTA3WDdoYi1waFExSTlOQXR4VXV0NHBiaUdjZVRNUmhrdk9pZ25HNFFfbnpRMm02MjZELWZqUHhQYWY5TmtfWnYxVjhCYWtGRTlCU1lJakVaUWQtU0FSNHVDbV91Vi1fZzhtSlhJNFhLOVp3ZWFM?oc=5)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNy1vWERJbW5YNldkZU9Ndk5kUTA3WDdoYi1waFExSTlOQXR4VXV0NHBiaUdjZVRNUmhrdk9pZ25HNFFfbnpRMm02MjZELWZqUHhQYWY5TmtfWnYxVjhCYWtGRTlCU1lJakVaUWQtU0FSNHVDbV91Vi1fZzhtSlhJNFhLOVp3ZWFM?oc=5)
 
 ---
 

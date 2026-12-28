@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ホリゾン錠５ｍｇ（選） に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/diazepam/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # ホリゾン錠５ｍｇ（選） 関連ニュース
@@ -44,13 +44,13 @@ last_modified_at: 2026-12-27
 
 ## 関連ニュース（50 件）
 
-### [ニトリのマットレスで長年の不眠症が解決](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2MlNQTGpLYkJpZmt0RE50TWZwalVSLW9hcnBvYUxNZ3BDSlJLQWdfUkduUk9McHNDRjdrWnRNN3RxU0thVjZBVGtQOF96RHBmUl8zSThnUlo4N2JJcS1j?oc=5)
+### [作曲家チュ・ヨンフン、悪質コメントでパニック障害とうつ病を告白](https://news.google.com/rss/articles/CBMid0FVX3lxTE5EMG5UYjFDX3hUTjQtZ2JUV0NCZG9KZ3NwNFhqS3VoTklZXzNPbjlaUXVpVFB4Z0k2M1pNSUhUTmxHTlZWM1Q1WnZtLTFvcWZKdHE2NnF3eDJQbVdtaTdHTkRCUUlKQVg3OTFnaWpjcGFZOVJHcGVB?oc=5)
 
-2026-12-27 <span class="news-indication-tag">不眠症</span>
+2026-12-28 <span class="news-indication-tag">うつ病</span> <span class="news-indication-tag">パニック障害</span>
 
-<span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L2）</span>
+<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
 
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2MlNQTGpLYkJpZmt0RE50TWZwalVSLW9hcnBvYUxNZ3BDSlJLQWdfUkduUk9McHNDRjdrWnRNN3RxU0thVjZBVGtQOF96RHBmUl8zSThnUlo4N2JJcS1j?oc=5)
+出典: [스타뉴스](https://news.google.com/rss/articles/CBMid0FVX3lxTE5EMG5UYjFDX3hUTjQtZ2JUV0NCZG9KZ3NwNFhqS3VoTklZXzNPbjlaUXVpVFB4Z0k2M1pNSUhUTmxHTlZWM1Q1WnZtLTFvcWZKdHE2NnF3eDJQbVdtaTdHTkRCUUlKQVg3OTFnaWpjcGFZOVJHcGVB?oc=5)
 
 ---
 
@@ -61,6 +61,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L2）</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE16cy1HVm5Dazg1YmZ0NTQyS1lUcDZzVjJFeXQzVmJZWXR6UnUtblRiVzd0MExscXRFTmJNeDd3YXlZQTB3OE10RU9tSElVNlZKb0hYcGNZTXBjM2pqNnc?oc=5)
+
+---
+
+### [ニトリのマットレスで長年の不眠症が解決](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2MlNQTGpLYkJpZmt0RE50TWZwalVSLW9hcnBvYUxNZ3BDSlJLQWdfUkduUk9McHNDRjdrWnRNN3RxU0thVjZBVGtQOF96RHBmUl8zSThnUlo4N2JJcS1j?oc=5)
+
+2026-12-27 <span class="news-indication-tag">不眠症</span>
+
+<span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L2）</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2MlNQTGpLYkJpZmt0RE50TWZwalVSLW9hcnBvYUxNZ3BDSlJLQWdfUkduUk9McHNDRjdrWnRNN3RxU0thVjZBVGtQOF96RHBmUl8zSThnUlo4N2JJcS1j?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE9Lb1hzWklRX1loVDMxSHJkbzZ3d3RsZUhLeHNQYkw4TmhyVGRIWEUyLWE4SGdOZGUyRzBhdEs1WW83ekRGeGRXRWpTUjYxdnR4SXc3UnRWdlJLMmUxaVJ3OHczQmMxdE1qd256OXhXaWxYTzNKVDVoa04wX3Y?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L2）</span>
 
 出典: [The Medical AI Times](https://news.google.com/rss/articles/CBMiUEFVX3lxTE84OEVydU5zdTdoZWtoVm1XdjV0bHdhdDdQS0diTnNURDBTdDNRTXFjN2xZNm14UDFUZ05ycmNvSzk0b3Iwd01SMEg5NkFjZEdv?oc=5)
-
----
-
-### [高齢者がぐっすり眠り、不眠症を軽減するのに役立つ習慣](https://news.google.com/rss/articles/CBMipAFBVV95cUxNalFzYUxYM242bmtTTENoNGR5VmRmTi14V1JWdHVIcWVyYkE5cXY5Ym1vLWlCeUNfVXM4Z1o3YnNaaXJzbTlYVU92OE9lWnMzRi1GVGstSzczaUZEcnBqb0xDN3BTamtLQmdxQnBrVFBlS19uQVF1VjA3a2VSNzF3VjVJQXpWVllmSm9xYWJoUWVyT2JqSDlGZFNKajYtRUJaS0M5Wg?oc=5)
-
-2026-12-03 <span class="news-indication-tag">不眠症</span>
-
-<span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L2）</span>
-
-出典: [Laodong.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNalFzYUxYM242bmtTTENoNGR5VmRmTi14V1JWdHVIcWVyYkE5cXY5Ym1vLWlCeUNfVXM4Z1o3YnNaaXJzbTlYVU92OE9lWnMzRi1GVGstSzczaUZEcnBqb0xDN3BTamtLQmdxQnBrVFBlS19uQVF1VjA3a2VSNzF3VjVJQXpWVllmSm9xYWJoUWVyT2JqSDlGZFNKajYtRUJaS0M5Wg?oc=5)
 
 ---
 

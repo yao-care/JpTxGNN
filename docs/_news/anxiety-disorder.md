@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "パニック障害 (anxiety disorder) 関連ニュース"
+title: "不安障害 (anxiety disorder) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "パニック障害 (anxiety disorder) に関する健康ニュース。ニュース 22 件、関連医薬品 3 件。"
+description: "不安障害 (anxiety disorder) に関する健康ニュース。ニュース 26 件、関連医薬品 3 件。"
 permalink: /news/anxiety-disorder/
 last_modified_at: 2026-12-28
 ---
 
-# パニック障害 (anxiety disorder) 関連ニュース
+# 不安障害 (anxiety disorder) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="パニック障害 (anxiety disorder) に関するニュースは？">
-<strong>パニック障害 (anxiety disorder)</strong> には現在 <strong>22 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<p class="key-answer" data-question="不安障害 (anxiety disorder) に関するニュースは？">
+<strong>不安障害 (anxiety disorder)</strong> には現在 <strong>26 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「パニック障害」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「不安障害」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -39,7 +39,47 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## 関連ニュース（22 件）
+## 関連ニュース（26 件）
+
+### [『結婚地獄』オ・ウンヨン、夫を探し続ける妻に分離不安障害の可能性指摘【スター別TV】](https://news.google.com/rss/articles/CBMihAFBVV95cUxNUC1pWWJ6ZjNVMFU0ZmdrVnUwVjNfWDdXd3UxcDdMc1Y4NmJwczJidzE3MjJyMENFS1NEYnJ0d1NMRGpSb0ZaZDRJYmlFTml1WHhNcGpoWUpyT1lvUWlTWnBuUDhzREp1UzJjM0dpbWQxNWlUN2RmSUkxQVVTSDJzZTc0aTE?oc=5)
+
+2026-12-28
+
+出典: [스타뉴스](https://news.google.com/rss/articles/CBMihAFBVV95cUxNUC1pWWJ6ZjNVMFU0ZmdrVnUwVjNfWDdXd3UxcDdMc1Y4NmJwczJidzE3MjJyMENFS1NEYnJ0d1NMRGpSb0ZaZDRJYmlFTml1WHhNcGpoWUpyT1lvUWlTWnBuUDhzREp1UzJjM0dpbWQxNWlUN2RmSUkxQVVTSDJzZTc0aTE?oc=5)
+
+---
+
+### [作曲家チュ・ヨンフン、悪質コメントでパニック障害とうつ病を告白](https://news.google.com/rss/articles/CBMid0FVX3lxTE5EMG5UYjFDX3hUTjQtZ2JUV0NCZG9KZ3NwNFhqS3VoTklZXzNPbjlaUXVpVFB4Z0k2M1pNSUhUTmxHTlZWM1Q1WnZtLTFvcWZKdHE2NnF3eDJQbVdtaTdHTkRCUUlKQVg3OTFnaWpjcGFZOVJHcGVB?oc=5)
+
+2026-12-28
+
+出典: [스타뉴스](https://news.google.com/rss/articles/CBMid0FVX3lxTE5EMG5UYjFDX3hUTjQtZ2JUV0NCZG9KZ3NwNFhqS3VoTklZXzNPbjlaUXVpVFB4Z0k2M1pNSUhUTmxHTlZWM1Q1WnZtLTFvcWZKdHE2NnF3eDJQbVdtaTdHTkRCUUlKQVg3OTFnaWpjcGFZOVJHcGVB?oc=5)
+
+---
+
+### [「トイレに行く前に先輩に報告しろ」新卒で入った会社で受けた異常な監視→パニック障害・適応障害を発症し3年間ニートになった実録 (ウォーカープラス)](https://news.google.com/rss/articles/CBMijgFBVV95cUxPeEtCNERiNTRoaUFFT05jZXR3NmkzT2tyQWpWTF9TdWhISmZPWTVXNE1JZUV2RUF6WWY0SjZJRDdrRV9ZNlZ1UU10SUczMWc2N2dpNE1WNllvMWtEazBGZXVsbmVIWFdScmViQUg5R1NFZ2xwQzZoRTMzZGVVRHZUWi1yd3ZsZEdrcW9OY2d3?oc=5)
+
+2026-12-28
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPeEtCNERiNTRoaUFFT05jZXR3NmkzT2tyQWpWTF9TdWhISmZPWTVXNE1JZUV2RUF6WWY0SjZJRDdrRV9ZNlZ1UU10SUczMWc2N2dpNE1WNllvMWtEazBGZXVsbmVIWFdScmViQUg5R1NFZ2xwQzZoRTMzZGVVRHZUWi1yd3ZsZEdrcW9OY2d3?oc=5) · [TRILL](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xWXctR2pSZFZoN0pfQUhYWjh5dlRqdGZQamh2R09FeURMdldFRno0TTVDSEpCanlGSXJDM082TnVQUS1mN1kyZWsybjhPa1U?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ETFJkaEw0YjU1eFpJbDFibEE2SGlDcFhDanJ2akxaTERiZWNDaFE4RkVWTlphR0VLclpkd0lWbTk5aFFLdHNHWExQaFc0Y2lEbjZkT3JPQ1YzRkRhamc?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTDR6Zm55MGpPREdjS1g4cWhORk5xLUtaeFo0SVFGSEdSQzk0OU5CX1hYdjNKZjh6Q3Z1QTNEM0xvbmRNOWVqSHprdmxEQzVJS2huWlkyNWh4bzlmQVNwbW9qaU5hVDRtQ1AwYnY2SmphMUNLMS1HZG56WUItdmFPS0Fhd1YtRlVn0gGEAUFVX3lxTE4ybDVLVmwtVnBwdG8yWTRzTllGUGdJb1REMDZSeWFrZHlOZzRYWEJvaEJBMVZZYkJ6T0Z0OEdPTEo4VndvOFc0YkRPYk55R1ZWYUpEUEdDVmhIV2FRcmhtdlRYcDdHZU5jeEFkQ1VBUS1ESmpTV1JzSjhVaEhydzY4dnAtNA?oc=5)
+
+---
+
+### [＜画像85 / 95＞【漫画】『パニック障害ですが、何か？』](https://news.google.com/rss/articles/CBMibkFVX3lxTE1DQ0FMd0I3b0VDSTk3cS0ydTU1M3NvNmNjUmxxTjNETWpQaDg5bklaZ0ZHMWlZZlJkaFVSYVp1b3BFelBqWElnY09sbG5BSUd0Z1V6MnRycXRQS0pkZ0FXczF3dEY2TElpSlNzVXpR?oc=5)
+
+2026-12-28
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1DQ0FMd0I3b0VDSTk3cS0ydTU1M3NvNmNjUmxxTjNETWpQaDg5bklaZ0ZHMWlZZlJkaFVSYVp1b3BFelBqWElnY09sbG5BSUd0Z1V6MnRycXRQS0pkZ0FXczF3dEY2TElpSlNzVXpR?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9PRlNZWHV1SWhDcERfTXVORmcyTWN3WHRBcVVTcVJnU21EVWE1d1ZDNUZUTzRtNnpUWWJlMldwY0VWOS1Xb1NNY01NQjB0b2FWSUNGZkQ5amZqbmZyMDRVSHl3alB4b3NrTm1GcVFB?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFB1dkRmRXpIb1pTTVNaOGlDZjFmUXFjRFIxcmlFbV9wRU9qNFRmd0hHQnFxWnIyOHZJLUVDejZDMm9wZ29yYmdxT25wTGlHbHBmc0ktV0RFU2RVUUtxSVdGb3RYQVYwYktCM250dWZn?oc=5)
+
+---
+
+### [会社を辞めれば治ると医師に告げられ…タレントの小久保春菜さん「パニック障害」との闘いを振り返る](https://news.google.com/rss/articles/CBMiigFBVV95cUxPaVV4TWs4bmNkTnl4enJjcnpFV3lITHhEeHQ5cDlwbGE2dFZBdVlmaWhxbmVCZkNMNWZmdkdKSTlIMFJPaGUtQmY5WkxoZFJMZWRuRGxoNG5fejZ5YVFweFQxcG5QWWlRcVpDSFZGRE5CQ2k2LVJLWXdXaHZDU3FBYW1GZWJSUk1GSFHSAYoBQVVfeXFMT2lVeE1rOG5jZE55eHpyY3J6RVd5SEx4RHh0OXA5cGxhNnRWQXVZZmlocW5lQmZDTDVmZnZHSkk5SDBST2hlLUJmOVpMaGRSTGVkbkRsaDRuX3o2eWFRcHhUMXBuUFlpUXFaQ0hWRkROQkNpNi1SS1l3V2h2Q1NxQWFtRmViUlJNRkhR?oc=5)
+
+2026-12-28
+
+出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiigFBVV95cUxPaVV4TWs4bmNkTnl4enJjcnpFV3lITHhEeHQ5cDlwbGE2dFZBdVlmaWhxbmVCZkNMNWZmdkdKSTlIMFJPaGUtQmY5WkxoZFJMZWRuRGxoNG5fejZ5YVFweFQxcG5QWWlRcVpDSFZGRE5CQ2k2LVJLWXdXaHZDU3FBYW1GZWJSUk1GSFHSAYoBQVVfeXFMT2lVeE1rOG5jZE55eHpyY3J6RVd5SEx4RHh0OXA5cGxhNnRWQXVZZmlocW5lQmZDTDVmZnZHSkk5SDBST2hlLUJmOVpMaGRSTGVkbkRsaDRuX3o2eWFRcHhUMXBuUFlpUXFaQ0hWRkROQkNpNi1SS1l3V2h2Q1NxQWFtRmViUlJNRkhR?oc=5)
+
+---
 
 ### [画像13 / 15＞【新刊】突然の強烈な吐き気と呼吸困難、その原因は…闘病体験コミック「パニック障害ですが、何か？」が3/13発売](https://news.google.com/rss/articles/CBMibkFVX3lxTFBrQVZuQ2lnTTl6VzJhYS1veEFEa2g5ZlB5ZURlZmtEZXlIbzhqcmpzQkw4aGFNNS1MZzBXQ1ROaElFVFFzSVhJU2dwdGdQcU9TbldGOFliVkNGZ1h0TUVjRmxyV09pMnVmQkRCUzNR?oc=5)
 
@@ -62,14 +102,6 @@ last_modified_at: 2026-12-28
 2026-12-26
 
 出典: [北日本新聞webunプラス](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBsNHRhaUxQQXJ6dUUwMUNSQXRNc2RJS2taWTc2Njl3LU0wQlpSVTl3d3doMENwWUg3YXZlSngzRGNNTHljRnJFUlBzcw?oc=5)
-
----
-
-### [＜画像37 / 95＞【漫画】『パニック障害ですが、何か？』](https://news.google.com/rss/articles/CBMibkFVX3lxTE5UVDJrMDVoRHc1R2dETGdOVjhzeGJXVDVuNlJpakNJS2RtRlJtUUw4bzE4UGl5dG4yRTVNSG45Y1RtakFpY0oyRFFob21FTjNJZmI1OFpWRTU1SjFPTnVjY3FabVJ0LTNwVjZGSjJn?oc=5)
-
-2026-12-26
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5UVDJrMDVoRHc1R2dETGdOVjhzeGJXVDVuNlJpakNJS2RtRlJtUUw4bzE4UGl5dG4yRTVNSG45Y1RtakFpY0oyRFFob21FTjNJZmI1OFpWRTU1SjFPTnVjY3FabVJ0LTNwVjZGSjJn?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE51VU4zdUM5Q0dOWGJRV2RhOVByc1o1YmVoQk1QWHVzQWZWV3k1OXM4VXRCVS1PN3NFb1hCSU5QZlBEVmtraGJaM2NLbmpRSXcta3h2LW9WTndHOVd4RURFelVTU2EtMWw3TGZWVm1R?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5pX2tsN0xwQ3RQLTVPRzExZVVmR0ZydmZQR2R3Uk4yYktDak5GRlFLNFh3WTJjYW0zOFdxUkQ4dzhiWlNXTmJqZ3pNWVJuYzFRYUszVEZZdWRnbVgyeDdwSnpqeHA5el9vd1dfZlVR?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9PRlNZWHV1SWhDcERfTXVORmcyTWN3WHRBcVVTcVJnU21EVWE1d1ZDNUZUTzRtNnpUWWJlMldwY0VWOS1Xb1NNY01NQjB0b2FWSUNGZkQ5amZqbmZyMDRVSHl3alB4b3NrTm1GcVFB?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1DQ0FMd0I3b0VDSTk3cS0ydTU1M3NvNmNjUmxxTjNETWpQaDg5bklaZ0ZHMWlZZlJkaFVSYVp1b3BFelBqWElnY09sbG5BSUd0Z1V6MnRycXRQS0pkZ0FXczF3dEY2TElpSlNzVXpR?oc=5)
 
 ---
 
@@ -129,11 +161,11 @@ last_modified_at: 2026-12-28
 
 ---
 
-### [【場面緘黙症】学校で声が出ない子どもたち “人見知り”と誤解され続ける不安障害の実態とは【2026年読まれた記事】](https://news.google.com/rss/articles/CBMijgFBVV95cUxNdWtBa3ZsWllfQldlNzZub1RnUDFMSDRLbGdDTEk1dDlwNlRUb0drNXEwUkRRVXlVZDhLdVZqWUhsSTk1QWpDRXhnc3BlbmpuaF9ra0Qxc1BvS29SRzdsbUhBOUdIRV9LbkpISWVXQlRmRmh4UnRVSTNJdlhtMGhVemJSbUxLNzFaWFZEZlF3?oc=5)
+### [【場面緘黙症】学校で声が出ない子どもたち “人見知り”と誤解され続ける不安障害の実態とは【2026年読まれた記事】](https://news.google.com/rss/articles/CBMiX0FVX3lxTE42cVdMTE9CeFZzRi1IaVRLUGh0d0hndlRpVHoyemNIbTJfLThfU2d2SHR5a1hlcEZrSDAzZmhiTWEwV1ZrVlBoOTJGaDdCNnpXS3dNUHlHUk5NaXc4bHd3?oc=5)
 
 2026-12-21
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNdWtBa3ZsWllfQldlNzZub1RnUDFMSDRLbGdDTEk1dDlwNlRUb0drNXEwUkRRVXlVZDhLdVZqWUhsSTk1QWpDRXhnc3BlbmpuaF9ra0Qxc1BvS29SRzdsbUhBOUdIRV9LbkpISWVXQlRmRmh4UnRVSTNJdlhtMGhVemJSbUxLNzFaWFZEZlF3?oc=5) · [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiX0FVX3lxTE42cVdMTE9CeFZzRi1IaVRLUGh0d0hndlRpVHoyemNIbTJfLThfU2d2SHR5a1hlcEZrSDAzZmhiTWEwV1ZrVlBoOTJGaDdCNnpXS3dNUHlHUk5NaXc4bHd3?oc=5) · [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTFBiV0pUaE9ZVlVhNkliS1FLTXU1ZkhSclctdnlpVVNtTnFhRFMyV1V6T1VQZVdHeDRUMVFRci0zbnZveENmUUZzdXNPOUx2OUgxS0JNWXgycUgzNHZDYXZSdlRIeGlWS1Bkcmw3OEV3?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBPZ2E3N05hLVpZQXhsZVg3QjFzbkpWTUYyOUNVMFhnMlZpWDRlbWZWbWdpMmtjSGs3amRSanpOWm9DMGxuOEhsRVdCbzg2YkxTV2tWRy1YMjlrXzRadXNGR0dEdFlsUnl4XzdCby0yNlZKRVV0dXVHUWhPbEJwT3c?oc=5) · [FNNプライムオンライン](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBiWHhsUVp6S0hTa1JIaXIxYWExYmdGcENvODgwaG9EY1ppNC1OSTF4UEFZVVdjX1FSeVc5dkRjWjJLOTVMdTJSSW1zRWxkdw?oc=5)
+出典: [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiX0FVX3lxTE42cVdMTE9CeFZzRi1IaVRLUGh0d0hndlRpVHoyemNIbTJfLThfU2d2SHR5a1hlcEZrSDAzZmhiTWEwV1ZrVlBoOTJGaDdCNnpXS3dNUHlHUk5NaXc4bHd3?oc=5)
 
 ---
 
