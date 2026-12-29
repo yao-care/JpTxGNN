@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "プラスグレル錠５ｍｇ「ＤＳＥＰ」 に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/prasugrel/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # プラスグレル錠５ｍｇ「ＤＳＥＰ」 関連ニュース
@@ -170,6 +170,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「ハンセン病」→ 予測適応症「leprosy」（L5）</span>
 
 出典: [山陽新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pWlo4NVRfYWxSczFQQzZpZnYwb3NyZWFTbDZJd0JLUHg3UU51cFhwY0NPN3pnVWl5VFhIeXN0MHpEclA2VXJtWWpfZVg2elV2OUxLUkZ5Z1dVMW1kR3VjdnBfUVdJMHM?oc=5)
+
+---
+
+### [極寒の日が続くと、脳卒中、心臓発作、呼吸不全のリスクが高まるため、ご注意ください。](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZVhJRU5UMWxvV2pTZzZzRUpxcm1zUHJTUmNnYUJ5eGZDSFFvbEJHNi1VMXFVR1d6dk5fc3hZQ0c1WmN1MU9OYlczVEkyenZrWGw1RGQtVDlscVlUSFlKcjY0TlN1QkF5dzFHdXBFN3M5c2ZiVkpCMXZNSFlEMmhwclI0VVpPQ0ZZOVFmeDN3YVFqc2Y5QUFUUlhRYU9qNnBmMktReENiRmJYNnRQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">心臓発作</span> <span class="news-indication-tag">呼吸不全</span>
+
+<span class="news-basis">対応：「心臓発作」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZVhJRU5UMWxvV2pTZzZzRUpxcm1zUHJTUmNnYUJ5eGZDSFFvbEJHNi1VMXFVR1d6dk5fc3hZQ0c1WmN1MU9OYlczVEkyenZrWGw1RGQtVDlscVlUSFlKcjY0TlN1QkF5dzFHdXBFN3M5c2ZiVkpCMXZNSFlEMmhwclI0VVpPQ0ZZOVFmeDN3YVFqc2Y5QUFUUlhRYU9qNnBmMktReENiRmJYNnRQ?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
 
 出典: [メディカルドック](https://news.google.com/rss/articles/CBMiXEFVX3lxTE81OHQ4VW5keEdBMWpEVzdtbVpnZmh5Y1N2dVk0Ml9jWVk4d09jQnlIOU41VThITE5OMXRwbjlPeWRndVkyU1VMdGV2YjFoYlozbjF2Q3hYdFpFX2Vm?oc=5)
-
----
-
-### [韓国のPenitrium Bio、リウマチ事業権を返還し抗がん剤に集中…CnPharmから30億ウォン（約3.6億円）で技術導入 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE11SnY2eWZoZmc3NDNEbHRaZ0RXLU1URTQ3LUVKdFk1eWxobnNXaHFmOGhpTjFYc2lPR05SNndwRklRc29uUkV1cUh2YXg2d2g5UjM3Z0RaR2RiaWxGb0pSeU14RzAtRGFWbUt4WkFqZ3ZjYk1y?oc=5)
-
-2026-12-11 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">リウマチ</span>
-
-<span class="news-basis">対応：「リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
-
-出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE11SnY2eWZoZmc3NDNEbHRaZ0RXLU1URTQ3LUVKdFk1eWxobnNXaHFmOGhpTjFYc2lPR05SNndwRklRc29uUkV1cUh2YXg2d2g5UjM3Z0RaR2RiaWxGb0pSeU14RzAtRGFWbUt4WkFqZ3ZjYk1y?oc=5)
 
 ---
 

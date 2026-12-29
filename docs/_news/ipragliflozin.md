@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Ipragliflozin に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/ipragliflozin/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Ipragliflozin 関連ニュース
@@ -40,6 +40,16 @@ last_modified_at: 2026-12-28
 </div>
 
 ## 関連ニュース（50 件）
+
+### [糖尿病を患う高齢者におけるデング熱：注意すべき4つのリスク。](https://news.google.com/rss/articles/CBMilwFBVV95cUxQV2duUkZubFZuRWJBbDRDLURnUUszWjNSZ25ueW5WVjdJWm5zbWhmMDJfaVdsa1lxQkhmMDlSRXhiSVpueG5TQThVeEZNazZfZVFzQjdGWF9lMDZVeHpiU0JSMDlSOWp1NFd4R2NDOW83STVITlM1Y2lWNXIyRmNaNTN5bE1lVWJlVXVldHVBMnUwaFA2eUdr?oc=5)
+
+2026-12-29 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQV2duUkZubFZuRWJBbDRDLURnUUszWjNSZ25ueW5WVjdJWm5zbWhmMDJfaVdsa1lxQkhmMDlSRXhiSVpueG5TQThVeEZNazZfZVFzQjdGWF9lMDZVeHpiU0JSMDlSOWp1NFd4R2NDOW83STVITlM1Y2lWNXIyRmNaNTN5bE1lVWJlVXVldHVBMnUwaFA2eUdr?oc=5)
+
+---
 
 ### [「血糖値」だけ見ていませんか？ 糖尿病の人が『高血圧』を放置すると高まる合併症のリスクを医師が解説](https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xWGQxYTRleXFvZ0NIbFZxMW9mYnlHaWFJRU9NVWRhVElybFN4TWZIVFcyZjZMRm93TldDMk1BbHVodVZ2ZldOTFRaeWhoeHNXWkE1bjVFRjZ0OGpv?oc=5)
 
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNcE5IS2FkbEtTOVVubGppWTBWd0N6UHRvZG9PMTVydGRoZE5XNjlETWMtd3FsRnZ6VjhVQ0xyMHNrT1F3aEtGLWtrSlFDV1Ruazlrb2ZyNHRIdnpMd0NhTzQ1emZXZU1mQXBmUW10ejJTZUNWSTJPXzBrcHZlOG1IcUdvbk1aZXR3eS1OUXlodVZ4Vzd5dVo1SmJDbUhLYjdDVlZSN3l2OTVBXzNwdnc?oc=5)
-
----
-
-### [健康ニュース速報（12月4日）：糖尿病の負担は増大しており、早期予防が極めて重要です。](https://news.google.com/rss/articles/CBMirAFBVV95cUxQMDd3VXd2SkNYV1MxaFN4SVhQcmVqUE5Hd2tMY0lMU1M5UEZDcmF1Q21XVUpNTm9XSXpTaGhpZTVHenprczktU0pCeGZDRm5NT3NwRjVVbnJqUEtTQ1JTU3BmUDZvZ3JqTi0yOHFmWTlBd0VYZkZLYkdtSmxUQzd4bzlfamhTR0lxcDhXbXJJT2xxNHlSUlVQNTR6a3dJSHBKTnlaSmdMWm1reXZH?oc=5)
-
-2026-12-04 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxQMDd3VXd2SkNYV1MxaFN4SVhQcmVqUE5Hd2tMY0lMU1M5UEZDcmF1Q21XVUpNTm9XSXpTaGhpZTVHenprczktU0pCeGZDRm5NT3NwRjVVbnJqUEtTQ1JTU3BmUDZvZ3JqTi0yOHFmWTlBd0VYZkZLYkdtSmxUQzd4bzlfamhTR0lxcDhXbXJJT2xxNHlSUlVQNTR6a3dJSHBKTnlaSmdMWm1reXZH?oc=5)
 
 ---
 

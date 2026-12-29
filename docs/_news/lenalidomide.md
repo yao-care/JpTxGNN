@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Lenalidomide に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/lenalidomide/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Lenalidomide 関連ニュース
@@ -37,6 +37,26 @@ last_modified_at: 2026-12-28
 </div>
 
 ## 関連ニュース（50 件）
+
+### [「聴神経腫瘍」大きくなると顔にしびれ、歩行困難も…大きさ、症状に応じ治療法選択（読売新聞（ヨミドクター））](https://news.google.com/rss/articles/CBMif0FVX3lxTE1XdGl5RGpGOHFfVjZ2WDAwUllRa1hhdWd0UUpELVhlWHRCOXMyeDVlQ2VfMGtPbWRnLWRIaG1yaWV1NnN0OW40dUJobGJHRnR1TlVMeERpMUd6Rm9TeVVzU18zRGJNWjFVckt1OV9DYkhpVmx2ZEhKb01xa0toMFU?oc=5)
+
+2026-12-29 <span class="news-indication-tag">腫瘍</span>
+
+<span class="news-basis">対応：「腫瘍」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1XdGl5RGpGOHFfVjZ2WDAwUllRa1hhdWd0UUpELVhlWHRCOXMyeDVlQ2VfMGtPbWRnLWRIaG1yaWV1NnN0OW40dUJobGJHRnR1TlVMeERpMUd6Rm9TeVVzU18zRGJNWjFVckt1OV9DYkhpVmx2ZEhKb01xa0toMFU?oc=5)
+
+---
+
+### [【闘病】「ステージ0だから大丈夫だね」が寂しかった…右乳房を全摘した『非浸潤性乳管がん』(メディカルドック)](https://news.yahoo.co.jp/articles/bc3d2e37eca9b8a77409be2717fb51ace221404b?source=rss)
+
+2026-12-29 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/bc3d2e37eca9b8a77409be2717fb51ace221404b?source=rss) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFAwWEJaUTVPNGdGWnNGcDUtNlFmNjE5Q2tvNTZXbXR4WGlhRllUNVNKak5VYk9PZW1XcFM4aGxBWWhScU5jVkhybHNacUhPYmh4Wk80bUpiTXlsVnpMVnZaZC1fYzZsR0RtaWhvR280ZmxqRUU3UXU3cklxRUdUTDg?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOS01LaHhBYVFvRGZRWkx5ZFVnUkhKUVM2Q0VRUWpUeklHbG8zN2lZNzM4Y1h3TVp0ZDVVZUZmZXZMRDVJUU12Wnk5ZkxHeVg5d0hrZG5xOVoxWmczcmxvOTByeGVNUndDeDBPS3lrTzl1ZDZDOGFweDJsbExFMzhHVS1BLV85djRRRkx0WU5n?oc=5)
+
+---
 
 ### [走れるのは1キロまで、修学旅行の大浴場には行けず、「左胸は小学生、右胸は成人女性のサイズで」…小児がんサバイバーを苦しめる“治療の後遺症”が残ったカラダとは――2026年読まれた記事 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9yNWdxUkxxMTgyWE4zNnFsVjMyMzhDM0wtUHZxQk9ia0pEbHY4TFQxX3ozR2FuTUR3SWVLdHhUcldZTXRHSmNMVElRcXhPQ2NTTHB0NHIyS3k1bExWLUNIUkpOclVHbU45QWQweFV3?oc=5)
 
@@ -238,6 +258,16 @@ last_modified_at: 2026-12-28
 
 ---
 
+### [痛風が再発したと思っていた男性は、白血病だと知って衝撃を受けた。](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQm1yckhXeEdXT0NsaVRsMFNZcWxXSlJ2Y2hHck9vSzQtbTkwQkx3SzVsQ29FQTJINnNDVm5scUlsVnR4aDRJaHpNNkNTaEw0dk5ISkp5em4xSWltZ1RiS3JsS1NidF9rYnM0Smpqb3FlSjBlUVZaSmZkLXJqa1J1NHgxellIOWtxeDJLZ2NQN1lRRW1YdWlDUkFWb3BTOGc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">対応：「白血病」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQm1yckhXeEdXT0NsaVRsMFNZcWxXSlJ2Y2hHck9vSzQtbTkwQkx3SzVsQ29FQTJINnNDVm5scUlsVnR4aDRJaHpNNkNTaEw0dk5ISkp5em4xSWltZ1RiS3JsS1NidF9rYnM0Smpqb3FlSjBlUVZaSmZkLXJqa1J1NHgxellIOWtxeDJLZ2NQN1lRRW1YdWlDUkFWb3BTOGc?oc=5)
+
+---
+
 ### [ゲアン省における無傷甲状腺​​がん手術技術の適用。](https://news.google.com/rss/articles/CBMingFBVV95cUxNd2JCYVBKeVhNX19xUVpnaWIxcjlXTm1Gcnp2azhhSUljYXlzZ0RUUGRzS3dSaEFael9OLWZ1V0NtbFlMd1dYZkZCTlh0Ulk1UFpOUXplZ2ZjYUNEWktMaDIxaUhaTk1waWdtbmFPdjlVOGc2Y3JDOGFFTlV3aUx4SG95aUVDWUZWeGRHRUdVajNHVjR5TklXN2FrbGtOdw?oc=5)
 
 2026-12-27 <span class="news-indication-tag">がん</span>
@@ -328,13 +358,13 @@ last_modified_at: 2026-12-28
 
 ---
 
-### [【闘病】おたふく風邪だと思った頬の腫れ 正体は咬筋に発生した希少がん『滑膜肉腫』（メディカルドック）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNFVGcURmMEstVGJ6NHVReEZMLXRXTFpwUXVYUUZmU0o4U0Frdi1mZTJVbFNTV0ExTFo0bktycWo1dk9EMHk4QVZ5Nml0ZmVnVVZ5WlB2a1h1TU9hTm9pS1hSUk1pbFBaSW5GcS1KSzE0TTBHQXNIUXV1amstNTE0U3dRcWt1MFRO?oc=5)
+### [【闘病】おたふく風邪だと思った頬の腫れ 正体は咬筋に発生した希少がん『滑膜肉腫』（メディカルドック）](https://news.google.com/rss/articles/CBMif0FVX3lxTFA2Q2JzcjJiY3N4blNUQXFSQ1hKX3VhZnhTZ1NfNlNRa2VES3MyLVJRVUtHMHB1RTJ5STJicFlDUjlQSU9hMmM1MzF3cW52S0JReklGNmNSajVYRDA5NlQtbEpyNUpTQmFHeThJN2lacGZVakdaNVVSVWU5dWs4UFU?oc=5)
 
 2026-12-26 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">風邪</span>
 
 <span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNFVGcURmMEstVGJ6NHVReEZMLXRXTFpwUXVYUUZmU0o4U0Frdi1mZTJVbFNTV0ExTFo0bktycWo1dk9EMHk4QVZ5Nml0ZmVnVVZ5WlB2a1h1TU9hTm9pS1hSUk1pbFBaSW5GcS1KSzE0TTBHQXNIUXV1amstNTE0U3dRcWt1MFRO?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/9f252d05fe45771c99b522aba6e68e6d5d86fa0c?source=rss)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFA2Q2JzcjJiY3N4blNUQXFSQ1hKX3VhZnhTZ1NfNlNRa2VES3MyLVJRVUtHMHB1RTJ5STJicFlDUjlQSU9hMmM1MzF3cW52S0JReklGNmNSajVYRDA5NlQtbEpyNUpTQmFHeThJN2lacGZVakdaNVVSVWU5dWs4UFU?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/9f252d05fe45771c99b522aba6e68e6d5d86fa0c?source=rss)
 
 ---
 
@@ -505,36 +535,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
 
 出典: [日経Gooday](https://news.google.com/rss/articles/CBMijAFBVV95cUxPeEdsVjJRalhodmd0dTlCSmExSGs5M3hQMWQ4TEtHVkh3OEZGekRlR2F3V2VwZE1hWUhUWE9kNzJjWmdfUXpXazU3TnZUa0xkSlBXUk5GTTRDbFhWS2VHZTljbHdTTy1ibE1ldkJzdjhIQkpDOU1zYTRpTlJJdU1vc1hXVC1DNmYxaVVuQw?oc=5)
-
----
-
-### [ビタミンDはがん患者の生存率とどのように関係しているのでしょうか？](https://news.google.com/rss/articles/CBMilgFBVV95cUxQbEE2TUZtdjN3Q1RSaVV1OTlVdkRSY0JTTE5VaHl0b0NSc0dENGs1cGJjR1U1LXc3b0pZV3k0ZWFrWEQ4cUFwZHBIQ0xtRU50bU5YWmMyUWxVN0kxanpsWEg4NV9UaGJYYXdZODktdGllUnFKQ0xSTDV6MjF3UU5fQWlvMU5QbEZzNFhqQ016Rk55bXU0U1E?oc=5)
-
-2026-12-24 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxQbEE2TUZtdjN3Q1RSaVV1OTlVdkRSY0JTTE5VaHl0b0NSc0dENGs1cGJjR1U1LXc3b0pZV3k0ZWFrWEQ4cUFwZHBIQ0xtRU50bU5YWmMyUWxVN0kxanpsWEg4NV9UaGJYYXdZODktdGllUnFKQ0xSTDV6MjF3UU5fQWlvMU5QbEZzNFhqQ016Rk55bXU0U1E?oc=5)
-
----
-
-### [モデルナとメルク、mRNA個別化がんワクチンが第3相試験で主要評価項目達成 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE5hR0ZGYlF1dWU4Q1pBUXpOb2RKNFlzXzRXRTlOMFJLVHdmV0ZYTlpENnQwM0JHNUl4MU5EZ2ctamRFSG9wOHdIN0VOUHRhdW5LMWJxSnBFVjRmMHlHWG1QTE92V2N3U1lsNGg0QnJFSC1FLTNv?oc=5)
-
-2026-12-24 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE5hR0ZGYlF1dWU4Q1pBUXpOb2RKNFlzXzRXRTlOMFJLVHdmV0ZYTlpENnQwM0JHNUl4MU5EZ2ctamRFSG9wOHdIN0VOUHRhdW5LMWJxSnBFVjRmMHlHWG1QTE92V2N3U1lsNGg0QnJFSC1FLTNv?oc=5)
-
----
-
-### [がん患者の食事療法を一般の食卓へ！大阪大学発ベンチャーが「ケトン食」をフリーズドライにした理由 (＠ＤＩＭＥ)](https://news.google.com/rss/articles/CBMijgFBVV95cUxNNkVCTTNncUFqX216aTR3b1RrbnJMNEYyZ2NEZThLQmhpaFZBQ3hJMjF4NzE1V2lEdFhNa1RXUDdjOWVXRlBvNnBydUlON0NJVS1lRUphcEZ6TWVSa0x3NUZJTWNxN0RReUl3eGliTTFGZ29FNEFpOVhjY0QzMk5aRk1MU2Q1elpETHhoMnd3?oc=5)
-
-2026-12-24 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNNkVCTTNncUFqX216aTR3b1RrbnJMNEYyZ2NEZThLQmhpaFZBQ3hJMjF4NzE1V2lEdFhNa1RXUDdjOWVXRlBvNnBydUlON0NJVS1lRUphcEZ6TWVSa0x3NUZJTWNxN0RReUl3eGliTTFGZ29FNEFpOVhjY0QzMk5aRk1MU2Q1elpETHhoMnd3?oc=5)
 
 ---
 

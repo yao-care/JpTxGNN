@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Venetoclax に関する健康ニュース。予測適応症 6 件。"
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Venetoclax 関連ニュース
@@ -67,6 +67,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「血液がん」→ 既存の適応症</span>
 
 出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTFBmQm0ySHlUYTluNVd1OEdrYWxETmd4UDRoMHhRXzhEUTJjWEVGaENLYnFkNVFMWWlwVloxemRSOHBFNGVPN1NtYTVuR3hBYVlWaGRnallpMEtWWTh0NldpZlh0dnB4anRRa1J0WkduTE8zNEVD?oc=5)
+
+---
+
+### [痛風が再発したと思っていた男性は、白血病だと知って衝撃を受けた。](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQm1yckhXeEdXT0NsaVRsMFNZcWxXSlJ2Y2hHck9vSzQtbTkwQkx3SzVsQ29FQTJINnNDVm5scUlsVnR4aDRJaHpNNkNTaEw0dk5ISkp5em4xSWltZ1RiS3JsS1NidF9rYnM0Smpqb3FlSjBlUVZaSmZkLXJqa1J1NHgxellIOWtxeDJLZ2NQN1lRRW1YdWlDUkFWb3BTOGc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQm1yckhXeEdXT0NsaVRsMFNZcWxXSlJ2Y2hHck9vSzQtbTkwQkx3SzVsQ29FQTJINnNDVm5scUlsVnR4aDRJaHpNNkNTaEw0dk5ISkp5em4xSWltZ1RiS3JsS1NidF9rYnM0Smpqb3FlSjBlUVZaSmZkLXJqa1J1NHgxellIOWtxeDJLZ2NQN1lRRW1YdWlDUkFWb3BTOGc?oc=5)
 
 ---
 
@@ -527,16 +537,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「白血病」→ 既存の適応症</span>
 
 出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxONTJRSjJpa1BxbmpmNjBEVE1KaFU0b21XT3dsNF8zUUExejNkLWZabmo2VkNvM3BBM1poanhkdkdIak9HRVJlMDJ3bEtHQWZBZmVlVXVfalZLVWo1ZFY2TjRZbm10djNGSmxoTlkwMDJOWWFFOWJxbVpKVTl3d21QdEl6SW9aTldtRWFLUmRB0gGKAUFVX3lxTFBtWWgtVXhKdW8tUHgtN044TkQ5YmFSTGY2SVpLXzB2azV0Ty1TWkw1UzlwMG5meV9VTHVsV3ByWkxIUEYzNUw4ZUh2RW56NHBjal9WV1QweUlPNUhtZzhtSG9jRHNlZFcwVW1TV0J4a3l3SnNBTWJUUHgyX2d4aVgydHlFY2hjNnlFUQ?oc=5)
-
----
-
-### [米SELLASの白血病併用療法、TP53変異型AMLで奏効率89%も株価は下落 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE9LdUtXLUNqdTlaTzZBaGUtWkpNamcyMnlPRF9XRGx4LTRwcW9xeDFEcmNqN2MtQjJ4enFJS1RKbDhMa3JVU1lDd29pcHJUc0ZBWmxMQWFZMFpXYVItenQ1bi1POE5vQXRJWjFMQUoydGVyX3lC?oc=5)
-
-2026-12-14 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
-
-出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE9LdUtXLUNqdTlaTzZBaGUtWkpNamcyMnlPRF9XRGx4LTRwcW9xeDFEcmNqN2MtQjJ4enFJS1RKbDhMa3JVU1lDd29pcHJUc0ZBWmxMQWFZMFpXYVItenQ1bi1POE5vQXRJWjFMQUoydGVyX3lC?oc=5)
 
 ---
 

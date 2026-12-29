@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Meropenem に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/meropenem/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Meropenem 関連ニュース
@@ -41,6 +41,16 @@ last_modified_at: 2026-12-28
 
 ## 関連ニュース（50 件）
 
+### [【府中市】65歳の方へ 肺炎球菌ワクチンの助成は一生に一度です](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCWHJGZ0xUR2RuZ0hvelZsVEJPMXJMQ21MQ3FwV2hOLV9qTmRPUzJaRC1wZ29wODdDdlNtMkxYX21uWXgzSVQtMEEwT1lNdjJTVENvX1h4RzBfRFlKNDY4?oc=5)
+
+2026-12-29 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCWHJGZ0xUR2RuZ0hvelZsVEJPMXJMQ21MQ3FwV2hOLV9qTmRPUzJaRC1wZ29wODdDdlNtMkxYX21uWXgzSVQtMEEwT1lNdjJTVENvX1h4RzBfRFlKNDY4?oc=5)
+
+---
+
 ### [乳幼児における肺炎球菌感染症による危険な合併症に関する警告。](https://news.google.com/rss/articles/CBMiigFBVV95cUxQOC1ISUdUbFVsMVNVYWY3TENUNnpWWDhQOGt1QUxmUHk4R2RkOHhFU1VqeDU0YlpERHBFV3E4UUlFX1FPRUVBNTNrR3Q3ZS02M0ZUMnVlVzZiMWpCdzkyUUxhcVBHUENWZ1RtOG52dXpzeVRZcDMzMnRmalNDMHczWGNwZk8yRGRtQ2c?oc=5)
 
 2026-12-28 <span class="news-indication-tag">肺炎</span>
@@ -58,6 +68,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
 
 出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE15MjRlQVktT0Y4UUswanFXWmpsMTNwS0RWVUl2TTd5SktuSERNeGVFc3hIeUI0TGVXV1dJUGhlUWlZVTFoRmZoZUY5T21zMi1EdGNtOHlNVDJGalFySGFPejc2eER6bTZSeG9KMERB?oc=5)
+
+---
+
+### [【女医のお部屋】マイコプラズマ肺炎・前編 高齢の方が感染するイメージですが圧倒的に多い世代は… (2026年12月27日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yN0JQdFN2LThoUXNfanBQTVlCQ3FyUDlha3hhNE1ObllVcDhtWncwNGNGYklNN2ZlLVJSbWxYMFI1QnNQd2c4Qi1FMTVoWEJkeWw4TTNXYkhMeENRN1E?oc=5)
+
+2026-12-27 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yN0JQdFN2LThoUXNfanBQTVlCQ3FyUDlha3hhNE1ObllVcDhtWncwNGNGYklNN2ZlLVJSbWxYMFI1QnNQd2c4Qi1FMTVoWEJkeWw4TTNXYkhMeENRN1E?oc=5)
 
 ---
 
@@ -518,26 +538,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
 
 出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE56U2xud1ZwbF9YVTRocTVtMlNYYndCSHRLeTFNS1JnVWJwblFaMGZ0SzdPcGo4clp5RzEwbE5HMC1kVExhbVhmLUZhSGt0Qm5Xd0lB?oc=5)
-
----
-
-### [慢性関節炎：多くの人が毎日食べている食品に注意しましょう。](https://news.google.com/rss/articles/CBMimgFBVV95cUxOLUYxVkQwbXhQTnl1Nm9mUWxRaE1oeDBpNUFzbnRTODRjUHVYWnU0QVhsOTZjMEd5LWN2dHM5U3c1a3FSYUpuZ080WXl6SW13cENsWDc5OEhxU3pBNlhndUtCWG9yRkh2eVV4em40UWIyNjZqNjAzY1hRbHEzZTJlVG5WZUJENUNhVFNJZVM2SkRLRTRVMGRiQ3hB?oc=5)
-
-2026-12-08 <span class="news-indication-tag">関節炎</span>
-
-<span class="news-basis">対応：「関節炎」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOLUYxVkQwbXhQTnl1Nm9mUWxRaE1oeDBpNUFzbnRTODRjUHVYWnU0QVhsOTZjMEd5LWN2dHM5U3c1a3FSYUpuZ080WXl6SW13cENsWDc5OEhxU3pBNlhndUtCWG9yRkh2eVV4em40UWIyNjZqNjAzY1hRbHEzZTJlVG5WZUJENUNhVFNJZVM2SkRLRTRVMGRiQ3hB?oc=5)
-
----
-
-### [季節性インフルエンザにかかった際は、肺炎などの合併症のリスクがあることに注意してください。](https://news.google.com/rss/articles/CBMifEFVX3lxTE50ZU5Gci10cnJ3cVQxMUptRnE4TG00YnRUaUtOc2RJVHYyNVhtWTFSU2x0U3hhVVZkQTVtWnJyeTRuUk5vaVVlLXh5T0pBR3pKZl9KVERpNmRORC01aEo2X18yUW1weVBrdDV6dVZUV1FkZDdERXRRWDJUV08?oc=5)
-
-2026-12-07 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTE50ZU5Gci10cnJ3cVQxMUptRnE4TG00YnRUaUtOc2RJVHYyNVhtWTFSU2x0U3hhVVZkQTVtWnJyeTRuUk5vaVVlLXh5T0pBR3pKZl9KVERpNmRORC01aEo2X18yUW1weVBrdDV6dVZUV1FkZDdERXRRWDJUV08?oc=5)
 
 ---
 

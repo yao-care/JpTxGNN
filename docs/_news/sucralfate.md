@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "アルサルミン内用液１０％（選） に関する健康ニュース。予測適応症 2 件。"
 permalink: /news/sucralfate/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # アルサルミン内用液１０％（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="アルサルミン内用液１０％（選） に関するニュースは？">
-<strong>アルサルミン内用液１０％（選）</strong> には現在 <strong>14 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
+<strong>アルサルミン内用液１０％（選）</strong> には現在 <strong>13 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/sucralfate/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（14 件）
+## 関連ニュース（13 件）
 
 ### [小林尊とジャイアント白田が語った現役時代の胃炎と今の食欲 ホットドッグ店の準備には「コケてほしくない」](https://news.google.com/rss/articles/CBMid0FVX3lxTFBvSFhvb1o5WUpMQ3ZYeEhpZmZfSG1PVl9ubmZoVXZGOTVObkprQlE4Qk9FT2NtcUc3ZHZKYXBKcUxzN09EZ2xaVGVUUHZEcjk2eVVkWm9MSVJRcFhlRkh0ZGQ1U3ZpNThRSVhhcWoyTWd5cVRpMzF3?oc=5)
 
@@ -163,16 +163,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「十二指腸潰瘍」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE90dXY2eWk0elUyYlRBZXpOZVZHYm41NWtTVVFrWDRsdVpyVnJfY1VtVWFVemZGU2hZa1VmXzhKTFFtSmJjRVd0ekx2bjQtUmxNSEQ4RGhsZzJNMUdSekRn?oc=5)
-
----
-
-### [18歳の男性は、黒い便が出た後、十二指腸潰瘍からの出血を発見し、驚いた。](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZkk1c0l3a2F1RXZzaVpDWGVmQ2J5UlF6WGt3eFdUQTZiSkJKbU9ET0VJZzFOQlRXVTJkZTFIU0t5VVhTNDRENlN2cFdocnZ1LXZPbTRiajI0N0VPcFJrQ25KZ1FHdm84T0p6LV8yNTlhUnJMZmFGbFdhOEotcnMxZERFTjZBdzU2ZHZXQWUzUTJleG0xYVdXczl2TzhjVmpxVG1odm9NQjdJYk15dlJZ?oc=5)
-
-2026-11-29 <span class="news-indication-tag">十二指腸潰瘍</span>
-
-<span class="news-basis">対応：「十二指腸潰瘍」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZkk1c0l3a2F1RXZzaVpDWGVmQ2J5UlF6WGt3eFdUQTZiSkJKbU9ET0VJZzFOQlRXVTJkZTFIU0t5VVhTNDRENlN2cFdocnZ1LXZPbTRiajI0N0VPcFJrQ25KZ1FHdm84T0p6LV8yNTlhUnJMZmFGbFdhOEotcnMxZERFTjZBdzU2ZHZXQWUzUTJleG0xYVdXczl2TzhjVmpxVG1odm9NQjdJYk15dlJZ?oc=5)
 
 ---
 

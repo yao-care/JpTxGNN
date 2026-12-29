@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Erythromycin に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/erythromycin/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Erythromycin 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Erythromycin に関するニュースは？">
-<strong>Erythromycin</strong> には現在 <strong>27 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
+<strong>Erythromycin</strong> には現在 <strong>29 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/erythromycin/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（27 件）
+## 関連ニュース（29 件）
+
+### [【府中市】65歳の方へ 肺炎球菌ワクチンの助成は一生に一度です](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCWHJGZ0xUR2RuZ0hvelZsVEJPMXJMQ21MQ3FwV2hOLV9qTmRPUzJaRC1wZ29wODdDdlNtMkxYX21uWXgzSVQtMEEwT1lNdjJTVENvX1h4RzBfRFlKNDY4?oc=5)
+
+2026-12-29 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCWHJGZ0xUR2RuZ0hvelZsVEJPMXJMQ21MQ3FwV2hOLV9qTmRPUzJaRC1wZ29wODdDdlNtMkxYX21uWXgzSVQtMEEwT1lNdjJTVENvX1h4RzBfRFlKNDY4?oc=5)
+
+---
 
 ### [乳幼児における肺炎球菌感染症による危険な合併症に関する警告。](https://news.google.com/rss/articles/CBMiigFBVV95cUxQOC1ISUdUbFVsMVNVYWY3TENUNnpWWDhQOGt1QUxmUHk4R2RkOHhFU1VqeDU0YlpERHBFV3E4UUlFX1FPRUVBNTNrR3Q3ZS02M0ZUMnVlVzZiMWpCdzkyUUxhcVBHUENWZ1RtOG52dXpzeVRZcDMzMnRmalNDMHczWGNwZk8yRGRtQ2c?oc=5)
 
@@ -55,6 +65,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
 
 出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE15MjRlQVktT0Y4UUswanFXWmpsMTNwS0RWVUl2TTd5SktuSERNeGVFc3hIeUI0TGVXV1dJUGhlUWlZVTFoRmZoZUY5T21zMi1EdGNtOHlNVDJGalFySGFPejc2eER6bTZSeG9KMERB?oc=5)
+
+---
+
+### [【女医のお部屋】マイコプラズマ肺炎・前編 高齢の方が感染するイメージですが圧倒的に多い世代は… (2026年12月27日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yN0JQdFN2LThoUXNfanBQTVlCQ3FyUDlha3hhNE1ObllVcDhtWncwNGNGYklNN2ZlLVJSbWxYMFI1QnNQd2c4Qi1FMTVoWEJkeWw4TTNXYkhMeENRN1E?oc=5)
+
+2026-12-27 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yN0JQdFN2LThoUXNfanBQTVlCQ3FyUDlha3hhNE1ObllVcDhtWncwNGNGYklNN2ZlLVJSbWxYMFI1QnNQd2c4Qi1FMTVoWEJkeWw4TTNXYkhMeENRN1E?oc=5)
 
 ---
 

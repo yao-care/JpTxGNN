@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Etoposide に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/etoposide/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Etoposide 関連ニュース
@@ -71,6 +71,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「血液がん」→ 既存の適応症</span>
 
 出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTFBmQm0ySHlUYTluNVd1OEdrYWxETmd4UDRoMHhRXzhEUTJjWEVGaENLYnFkNVFMWWlwVloxemRSOHBFNGVPN1NtYTVuR3hBYVlWaGRnallpMEtWWTh0NldpZlh0dnB4anRRa1J0WkduTE8zNEVD?oc=5)
+
+---
+
+### [痛風が再発したと思っていた男性は、白血病だと知って衝撃を受けた。](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQm1yckhXeEdXT0NsaVRsMFNZcWxXSlJ2Y2hHck9vSzQtbTkwQkx3SzVsQ29FQTJINnNDVm5scUlsVnR4aDRJaHpNNkNTaEw0dk5ISkp5em4xSWltZ1RiS3JsS1NidF9rYnM0Smpqb3FlSjBlUVZaSmZkLXJqa1J1NHgxellIOWtxeDJLZ2NQN1lRRW1YdWlDUkFWb3BTOGc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQm1yckhXeEdXT0NsaVRsMFNZcWxXSlJ2Y2hHck9vSzQtbTkwQkx3SzVsQ29FQTJINnNDVm5scUlsVnR4aDRJaHpNNkNTaEw0dk5ISkp5em4xSWltZ1RiS3JsS1NidF9rYnM0Smpqb3FlSjBlUVZaSmZkLXJqa1J1NHgxellIOWtxeDJLZ2NQN1lRRW1YdWlDUkFWb3BTOGc?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「悪性リンパ腫」→ 既存の適応症</span>
 
 出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTFBFQTFva1k3VU4xSkNLS2NqdHAwc0dhdHNMNW1uOUk2ZkRsWW1ub2FnRW52QWpHYnAxM25oRWkwMXhVLTJFTklJX1RGdndHY01yUHU2NHcyQUNzWUVHaFRoSTQzb0o5aWdiUHMxeGtR?oc=5) · [Infoseek](https://news.google.com/rss/articles/CBMidEFVX3lxTE9VV0xPUW5qSExKYkxUT3BhbXlaRFpBVHNPNlhHZ1hOMl8xMXhQdkhMbFRMNjVLRTdFeFFxalk2dkdGbWYyd3kyUWtpS19rcHV5d0NLaFNsVTU0S2NLbUtsZDNFcE9BOVFfamhEQjR4a1JJbno00gF0QVVfeXFMT1VXTE9RbmpITEpiTFRPcGFteVpEWkFUc082WEdnWE4yXzExeFB2SExsVEw2NUtFN0V4UXFqWTZ2R0ZtZjJ3eTJRa2lLX2twdXl3Q0toU2xVNTRLY0ttS2xkM0VwT0E5UV9qaERCNHhrUkluejQ?oc=5)
-
----
-
-### [募集終了＞筋層非浸潤性膀胱がん（NMIBC）の治療に関する患者さんの考え方をお伺いするインタビュー](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HY3daMW16OFgyYlN6cHJrS1BSWExHLVlmcjE1YWZ0VzhtRjNQRFlJbDByTjJoaG50ak9yNER0RWQ2TXVRdWNIaWItV0NiSTRZQkhV?oc=5)
-
-2026-12-14 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">膀胱がん</span>
-
-<span class="news-basis">対応：「膀胱がん」→ 既存の適応症</span>
-
-出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HY3daMW16OFgyYlN6cHJrS1BSWExHLVlmcjE1YWZ0VzhtRjNQRFlJbDByTjJoaG50ak9yNER0RWQ2TXVRdWNIaWItV0NiSTRZQkhV?oc=5)
 
 ---
 

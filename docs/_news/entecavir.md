@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Entecavir に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/entecavir/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-29
 ---
 
 # Entecavir 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Entecavir に関するニュースは？">
-<strong>Entecavir</strong> には現在 <strong>9 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>Entecavir</strong> には現在 <strong>8 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/entecavir/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（9 件）
+## 関連ニュース（8 件）
 
 ### [HIVまたはB型肝炎に感染した母親から生まれた子供を守る。](https://news.google.com/rss/articles/CBMie0FVX3lxTE1vWFVCQUN0bFl6Z1JFdTdHY28xNGRRLUZIc3hOR0xlbDB6QTJrY3BhLUpxZlNaekVocXFFenVqaFZLUWczVUZsYjZvV0FkdENKU0hOa000VmtPY1ZCNkFOaTFrVHhiQUlHUF96b1dEYUtKRlRlQ0x3emNXWQ?oc=5)
 
@@ -120,16 +120,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">対応：「B型肝炎」→ 既存の適応症；「A型肝炎」→ 予測適応症「hepatitis A virus infection」（L5）</span>
 
 出典: [MSD Manuals](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNGQ0eVd4anBOT0ZZUUlTUUR2alZIZzlYaUNzMHZScVJ2S2daLTRZbE9QaWR5THhlUzhpanR6ZWVKRFhwRWF3OTdSdEVMWHZjcDRNYTBBbG4zeEViRGY4RFR1c09rb0FRRzloWWs4dFJQTm5ZcW1LMzFnV0o0akV4cVg3Z2NsN0VUc193cjh1MjRCV3JhRlo5RC1fS2hEMzFRY1BHSkEtZF9NYUt0YWhKX0tMQzBEVGdhUlgtZlRXWVU?oc=5)
-
----
-
-### [「猫エイズ」と呼ばないで 釜石保健所の獣医師、保護猫譲渡会で提唱（朝日新聞）](https://news.google.com/rss/articles/CBMif0FVX3lxTE54dmJ5WE94c0RxWnE2UmZGUFQ4Wl9jdEpZN3hNdnNfZFN5YXVxNF9qUGFhLXJoVmlWdWxWSkZIZmRWTDlEeWlLT3ViUmNWdDdKZFRBa2pZVWVkZXZVZ3F1NWlSQWxDVmJvWk8wN3VZdHpyZUQybGF6eHFlTHAzM3c?oc=5)
-
-2026-11-29 <span class="news-indication-tag">猫エイズ</span>
-
-<span class="news-basis">対応：「猫エイズ」→ 予測適応症「feline acquired immunodeficiency syndrome」（L5）</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE54dmJ5WE94c0RxWnE2UmZGUFQ4Wl9jdEpZN3hNdnNfZFN5YXVxNF9qUGFhLXJoVmlWdWxWSkZIZmRWTDlEeWlLT3ViUmNWdDdKZFRBa2pZVWVkZXZVZ3F1NWlSQWxDVmJvWk8wN3VZdHpyZUQybGF6eHFlTHAzM3c?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNVDRlV19tUV9CeGJKUkdSQlpiZVd2Q3VNdmRWWGNYdUd1OUdXUW14eTF3TFlpQVNXREg4eXRXcVg3ZTZkZjJLakJrMnEyVnFBdFEwRWRMUzUzSnI2ei11dk52SXk1RXB1WWpLdVRmSllvdFZmNHQ2Mmk1a0QtOXlsczdYSjhBN3Rlb2Jac2tR?oc=5)
 
 ---
 

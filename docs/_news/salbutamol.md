@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Salbutamol に関する健康ニュース。予測適応症 8 件。"
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Salbutamol 関連ニュース
@@ -62,6 +62,16 @@ last_modified_at: 2026-12-28
 
 ---
 
+### [Juice=Juice江端妃咲、咽頭炎による発熱できょう17日のコンサートも欠席 2日連続の欠席に](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OeEtBSDdXMnZ0RkxNc3Y2WlJZa3FxOUduTVN2bF9oLXA4b2k2YWVXb01vT2o3Z2hxUXB0OHpTbEFaV20yMTdtelAtUUN2Rmp6R214M2JSWXZuckJwQl9VYXNHQmRTZHRi?oc=5)
+
+2026-12-26 <span class="news-indication-tag">咽頭炎</span>
+
+<span class="news-basis">対応：「咽頭炎」→ 予測適応症「咽頭炎 (pharyngitis)」（L5）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OeEtBSDdXMnZ0RkxNc3Y2WlJZa3FxOUduTVN2bF9oLXA4b2k2YWVXb01vT2o3Z2hxUXB0OHpTbEFaV20yMTdtelAtUUN2Rmp6R214M2JSWXZuckJwQl9VYXNHQmRTZHRi?oc=5)
+
+---
+
 ### [画像8 / 279＞父が倒れた原因は、薬？リウマチの薬と風邪薬しか飲んでいなかったけれど、詳しく調べることに／父が全裸で倒れてた。](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
 
 2026-12-26 <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">リウマチ</span>
@@ -92,13 +102,13 @@ last_modified_at: 2026-12-28
 
 ---
 
-### [【闘病】おたふく風邪だと思った頬の腫れ 正体は咬筋に発生した希少がん『滑膜肉腫』（メディカルドック）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNFVGcURmMEstVGJ6NHVReEZMLXRXTFpwUXVYUUZmU0o4U0Frdi1mZTJVbFNTV0ExTFo0bktycWo1dk9EMHk4QVZ5Nml0ZmVnVVZ5WlB2a1h1TU9hTm9pS1hSUk1pbFBaSW5GcS1KSzE0TTBHQXNIUXV1amstNTE0U3dRcWt1MFRO?oc=5)
+### [【闘病】おたふく風邪だと思った頬の腫れ 正体は咬筋に発生した希少がん『滑膜肉腫』（メディカルドック）](https://news.google.com/rss/articles/CBMif0FVX3lxTFA2Q2JzcjJiY3N4blNUQXFSQ1hKX3VhZnhTZ1NfNlNRa2VES3MyLVJRVUtHMHB1RTJ5STJicFlDUjlQSU9hMmM1MzF3cW52S0JReklGNmNSajVYRDA5NlQtbEpyNUpTQmFHeThJN2lacGZVakdaNVVSVWU5dWs4UFU?oc=5)
 
 2026-12-26 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">風邪</span>
 
 <span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNFVGcURmMEstVGJ6NHVReEZMLXRXTFpwUXVYUUZmU0o4U0Frdi1mZTJVbFNTV0ExTFo0bktycWo1dk9EMHk4QVZ5Nml0ZmVnVVZ5WlB2a1h1TU9hTm9pS1hSUk1pbFBaSW5GcS1KSzE0TTBHQXNIUXV1amstNTE0U3dRcWt1MFRO?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/9f252d05fe45771c99b522aba6e68e6d5d86fa0c?source=rss)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFA2Q2JzcjJiY3N4blNUQXFSQ1hKX3VhZnhTZ1NfNlNRa2VES3MyLVJRVUtHMHB1RTJ5STJicFlDUjlQSU9hMmM1MzF3cW52S0JReklGNmNSajVYRDA5NlQtbEpyNUpTQmFHeThJN2lacGZVakdaNVVSVWU5dWs4UFU?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/9f252d05fe45771c99b522aba6e68e6d5d86fa0c?source=rss)
 
 ---
 
@@ -198,7 +208,7 @@ last_modified_at: 2026-12-28
 
 <span class="news-basis">対応：「咽頭炎」→ 予測適応症「咽頭炎 (pharyngitis)」（L5）</span>
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5sdG9mRDlfeVJLWGlqSGZsdExFaTNNdU5tLXNUNTdEYVVsYUNXM2U2NEREbDdmYmg2UU0xY3h1ejN6REdWNGJla1o3bFFWaWZMcnJCTVh1WWtETTJyT0FYelFVU2FKUHBLdzhVa2pINlZyb0pTSW1uRXFYSTdtWVk?oc=5)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5sdG9mRDlfeVJLWGlqSGZsdExFaTNNdU5tLXNUNTdEYVVsYUNXM2U2NEREbDdmYmg2UU0xY3h1ejN6REdWNGJla1o3bFFWaWZMcnJCTVh1WWtETTJyT0FYelFVU2FKUHBLdzhVa2pINlZyb0pTSW1uRXFYSTdtWVk?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOVVZFeWt3VlhLUFRVRUNYZmhyY0tGc1ZWSVZYR1JiQjhUM1pxTkQwQXhtbHBFVjRvUjBGQ0VqX0NJMU1wODE2QTRQMS1ZMUo4ZW9UQ2dEMkFvbWpWbURTU2RGM1lENm4tZmoteWdabmoybW9HODAzQ1U0cGFyUEVqeFVBV0xmb0pZTlNTWXZB?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOd2YtdlRCUmdWMWJyQ3JEOWd4MnczQTh4d2NwU2s2UFZCMTZwNkRPVEc1SVN1QUxmMnMxQ3g2enFKbDk5S29feGZBR2NSWkxsbWxmYmlrYmN1VGR3Rnd2eDB3V05JZUNta1oyZmlNemt1M2RabVQ3YTNaVVBsNVhfM2dFeC12NTB2WUNySWtn?oc=5) · [47NEWS](https://news.google.com/rss/articles/CBMiS0FVX3lxTE13X2IyZy00dDdYQmJPZDVVQnJMTndUd0RCQmRYQ3N6RlY1TjRDUURzLTNueVhYbUNjQ2FZN3VWcDVZaUNNQ0Z0bHdzOA?oc=5)
-
----
-
-### [金沢・西南部小で集団風邪 6年生10人、学級閉鎖｜社会｜石川のニュース](https://news.google.com/rss/articles/CBMiV0FVX3lxTE14OXE4Tk9iOTJwbnlOZTZyQXowT3J4RnkwZ1doWURTcWZLZTVmZ1AxOEZxb0FJcTdsQmV6aElJWGhDTU9LaTFBbTBKWkxlWVdZX1Q2alZnSQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
-
-出典: [北國新聞](https://news.google.com/rss/articles/CBMiV0FVX3lxTE14OXE4Tk9iOTJwbnlOZTZyQXowT3J4RnkwZ1doWURTcWZLZTVmZ1AxOEZxb0FJcTdsQmV6aElJWGhDTU9LaTFBbTBKWkxlWVdZX1Q2alZnSQ?oc=5)
 
 ---
 

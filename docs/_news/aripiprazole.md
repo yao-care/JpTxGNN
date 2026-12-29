@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "エビリファイ錠１ｍｇ（選） に関する健康ニュース。予測適応症 8 件。"
 permalink: /news/aripiprazole/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # エビリファイ錠１ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="エビリファイ錠１ｍｇ（選） に関するニュースは？">
-<strong>エビリファイ錠１ｍｇ（選）</strong> には現在 <strong>32 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
+<strong>エビリファイ錠１ｍｇ（選）</strong> には現在 <strong>31 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/aripiprazole/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（32 件）
+## 関連ニュース（31 件）
 
 ### [作曲家チュ・ヨンフン、悪質コメントでパニック障害とうつ病を告白](https://news.google.com/rss/articles/CBMid0FVX3lxTE5EMG5UYjFDX3hUTjQtZ2JUV0NCZG9KZ3NwNFhqS3VoTklZXzNPbjlaUXVpVFB4Z0k2M1pNSUhUTmxHTlZWM1Q1WnZtLTFvcWZKdHE2NnF3eDJQbVdtaTdHTkRCUUlKQVg3OTFnaWpjcGFZOVJHcGVB?oc=5)
 
@@ -349,16 +349,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
 
 出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/7701c5b6ab93dd476eead34e664832b741a34b67?source=rss) · [オトナンサー](https://news.google.com/rss/articles/CBMiSkFVX3lxTE81YTdFbjlpRTE3Q2ozUnZCbGJaTUowemNVN1hPaFBkdU9OUFNNSDNSMWJGTG9mU2cwNFV4TThQTFl3QkxRWTZleFdB?oc=5)
-
----
-
-### [重度のうつ病を公表 はらぺこツインズ 姉のかこ（35）「頭が死ぬほど痛い」病気が悪化](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LdDFFVmFOQWdGU1FvQzJmWTItcjFxQTJDckJYQUdWNnhmWkVLeWcxdWpPWk1qNVdsTHZrb2h6dHZ2Ql9qNkRUc2VmRXNfeEZnVmd4Vk1rWWlZOXA1TUwzRUhlVk02RWPSAWxBVV95cUxQdUNuYmJGc3VHT1pQZTlqZ0JteEZ6ZUJvZjhRTVlEbHh6NWs2dF84TnpmcWNmb2ZGdVF1RFFLZGJHX29kdHNRMExuU3Awc2hDQ1hPYVR6QUl1YVBqYUZzUkJ5RFlkanZDRTlxN0s?oc=5)
-
-2026-11-28 <span class="news-indication-tag">うつ病</span>
-
-<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
-
-出典: [Infoseek](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LdDFFVmFOQWdGU1FvQzJmWTItcjFxQTJDckJYQUdWNnhmWkVLeWcxdWpPWk1qNVdsTHZrb2h6dHZ2Ql9qNkRUc2VmRXNfeEZnVmd4Vk1rWWlZOXA1TUwzRUhlVk02RWPSAWxBVV95cUxQdUNuYmJGc3VHT1pQZTlqZ0JteEZ6ZUJvZjhRTVlEbHh6NWs2dF84TnpmcWNmb2ZGdVF1RFFLZGJHX29kdHNRMExuU3Awc2hDQ1hPYVR6QUl1YVBqYUZzUkJ5RFlkanZDRTlxN0s?oc=5)
 
 ---
 

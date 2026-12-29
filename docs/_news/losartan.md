@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ニューロタン錠５０ｍｇ（選） に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/losartan/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # ニューロタン錠５０ｍｇ（選） 関連ニュース
@@ -40,6 +40,16 @@ last_modified_at: 2026-12-28
 </div>
 
 ## 関連ニュース（50 件）
+
+### [糖尿病を患う高齢者におけるデング熱：注意すべき4つのリスク。](https://news.google.com/rss/articles/CBMilwFBVV95cUxQV2duUkZubFZuRWJBbDRDLURnUUszWjNSZ25ueW5WVjdJWm5zbWhmMDJfaVdsa1lxQkhmMDlSRXhiSVpueG5TQThVeEZNazZfZVFzQjdGWF9lMDZVeHpiU0JSMDlSOWp1NFd4R2NDOW83STVITlM1Y2lWNXIyRmNaNTN5bE1lVWJlVXVldHVBMnUwaFA2eUdr?oc=5)
+
+2026-12-29 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQV2duUkZubFZuRWJBbDRDLURnUUszWjNSZ25ueW5WVjdJWm5zbWhmMDJfaVdsa1lxQkhmMDlSRXhiSVpueG5TQThVeEZNazZfZVFzQjdGWF9lMDZVeHpiU0JSMDlSOWp1NFd4R2NDOW83STVITlM1Y2lWNXIyRmNaNTN5bE1lVWJlVXVldHVBMnUwaFA2eUdr?oc=5)
+
+---
 
 ### [「血糖値」だけ見ていませんか？ 糖尿病の人が『高血圧』を放置すると高まる合併症のリスクを医師が解説](https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xWGQxYTRleXFvZ0NIbFZxMW9mYnlHaWFJRU9NVWRhVElybFN4TWZIVFcyZjZMRm93TldDMk1BbHVodVZ2ZldOTFRaeWhoeHNXWkE1bjVFRjZ0OGpv?oc=5)
 
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQNG8xbGZvcjVmdVY4U1h2MmRsTlhORmFQYXRmSy00SVBwMXZqUHM2elR6VUd6VkpoUGJPSThrWTMzX1FpTDBFOVM5VVd0Y2Z1aVVYdTNnRUtBSXNiaklMaXVOdDVyaTZNMTdUNmZvTTJtcE1pS1ZtTjNhZlFXRWNqNmhjbVV6aWJWMjlhSzkyVXpYM2V4dFIxYlFweFk?oc=5)
-
----
-
-### [ストレスで血糖値が上がるのはなぜ？ 『糖尿病』治療で心の負担にも目を向けたい理由を医師が解説(メディカルドック)](https://news.yahoo.co.jp/articles/139db2f3c7d6dd1cebe20da4920971b552ca28ee?source=rss)
-
-2026-12-09 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/139db2f3c7d6dd1cebe20da4920971b552ca28ee?source=rss)
 
 ---
 

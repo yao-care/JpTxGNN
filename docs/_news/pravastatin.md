@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "メバロチン錠５　５ｍｇ（選） に関する健康ニュース。予測適応症 6 件。"
 permalink: /news/pravastatin/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-29
 ---
 
 # メバロチン錠５　５ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="メバロチン錠５　５ｍｇ（選） に関するニュースは？">
-<strong>メバロチン錠５　５ｍｇ（選）</strong> には現在 <strong>5 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
+<strong>メバロチン錠５　５ｍｇ（選）</strong> には現在 <strong>4 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/pravastatin/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（5 件）
+## 関連ニュース（4 件）
 
 ### [猫エイズウイルス陽性の保護猫ちゃん✨→わが、高台の自宅にも数にゃん🐱✨います。どの子も愛しいです - クラウドファンディング](https://news.google.com/rss/articles/CBMidEFVX3lxTE9jbVF6THAtZkdDYWdXVG1faUxtdXpPU3diUWlka0RxUUt2VVJJZ21KTEh1b3NudEx6TlZLZ21YcDFTa1dNZ0x1LUNGb3dSZ2IzNzZIeXF0elhvTkpob3ZFcHhZMW9WNldfNENoTjRoeS02T05s?oc=5)
 
@@ -77,16 +77,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">対応：「猫エイズ」→ 予測適応症「feline acquired immunodeficiency syndrome」（L5）</span>
 
 出典: [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rS1dSSmRSYTBQbGhQU280TTZpbmpNR3BxSGpZeElmUkZ2bzVXenVLY09wUTBNYXJIU09wRUJVTi1zeDNHNm9NMGhiU3EwZTBLeVNUM1RtWTBWMHJGRE5r?oc=5)
-
----
-
-### [「猫エイズ」と呼ばないで 釜石保健所の獣医師、保護猫譲渡会で提唱（朝日新聞）](https://news.google.com/rss/articles/CBMif0FVX3lxTE54dmJ5WE94c0RxWnE2UmZGUFQ4Wl9jdEpZN3hNdnNfZFN5YXVxNF9qUGFhLXJoVmlWdWxWSkZIZmRWTDlEeWlLT3ViUmNWdDdKZFRBa2pZVWVkZXZVZ3F1NWlSQWxDVmJvWk8wN3VZdHpyZUQybGF6eHFlTHAzM3c?oc=5)
-
-2026-11-29 <span class="news-indication-tag">猫エイズ</span>
-
-<span class="news-basis">対応：「猫エイズ」→ 予測適応症「feline acquired immunodeficiency syndrome」（L5）</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE54dmJ5WE94c0RxWnE2UmZGUFQ4Wl9jdEpZN3hNdnNfZFN5YXVxNF9qUGFhLXJoVmlWdWxWSkZIZmRWTDlEeWlLT3ViUmNWdDdKZFRBa2pZVWVkZXZVZ3F1NWlSQWxDVmJvWk8wN3VZdHpyZUQybGF6eHFlTHAzM3c?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNVDRlV19tUV9CeGJKUkdSQlpiZVd2Q3VNdmRWWGNYdUd1OUdXUW14eTF3TFlpQVNXREg4eXRXcVg3ZTZkZjJLakJrMnEyVnFBdFEwRWRMUzUzSnI2ei11dk52SXk1RXB1WWpLdVRmSllvdFZmNHQ2Mmk1a0QtOXlsczdYSjhBN3Rlb2Jac2tR?oc=5)
 
 ---
 

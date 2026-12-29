@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Teriparatide に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/teriparatide/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-29
 ---
 
 # Teriparatide 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Teriparatide に関するニュースは？">
-<strong>Teriparatide</strong> には現在 <strong>14 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>Teriparatide</strong> には現在 <strong>13 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/teriparatide/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（14 件）
+## 関連ニュース（13 件）
 
 ### [女性アスリートの三主徴…エネルギー不足から無月経](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNnBfQjdYYV9YZHRyWm5JdnBSYmk1NUxIOURLRXZ2RzI5VTRaUEdZTlZmbFA0YVVwQmcxUXdxeFZBTnZ6VDJyS3RUWVRxbVB5ckJNWElBWExmaFMzM0paTjFvUmlueUFGOHhEN290X3RLeXJhTFVJYUdJTGcwZjZDdGZuVkI1YmRq?oc=5)
 
@@ -170,16 +170,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">対応：「十二指腸潰瘍」→ 予測適応症「十二指腸潰瘍 (duodenal ulcer) (duodenal ulcer (disease))」（L5）</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE90dXY2eWk0elUyYlRBZXpOZVZHYm41NWtTVVFrWDRsdVpyVnJfY1VtVWFVemZGU2hZa1VmXzhKTFFtSmJjRVd0ekx2bjQtUmxNSEQ4RGhsZzJNMUdSekRn?oc=5)
-
----
-
-### [18歳の男性は、黒い便が出た後、十二指腸潰瘍からの出血を発見し、驚いた。](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZkk1c0l3a2F1RXZzaVpDWGVmQ2J5UlF6WGt3eFdUQTZiSkJKbU9ET0VJZzFOQlRXVTJkZTFIU0t5VVhTNDRENlN2cFdocnZ1LXZPbTRiajI0N0VPcFJrQ25KZ1FHdm84T0p6LV8yNTlhUnJMZmFGbFdhOEotcnMxZERFTjZBdzU2ZHZXQWUzUTJleG0xYVdXczl2TzhjVmpxVG1odm9NQjdJYk15dlJZ?oc=5)
-
-2026-11-29 <span class="news-indication-tag">十二指腸潰瘍</span>
-
-<span class="news-basis">対応：「十二指腸潰瘍」→ 予測適応症「十二指腸潰瘍 (duodenal ulcer) (duodenal ulcer (disease))」（L5）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZkk1c0l3a2F1RXZzaVpDWGVmQ2J5UlF6WGt3eFdUQTZiSkJKbU9ET0VJZzFOQlRXVTJkZTFIU0t5VVhTNDRENlN2cFdocnZ1LXZPbTRiajI0N0VPcFJrQ25KZ1FHdm84T0p6LV8yNTlhUnJMZmFGbFdhOEotcnMxZERFTjZBdzU2ZHZXQWUzUTJleG0xYVdXczl2TzhjVmpxVG1odm9NQjdJYk15dlJZ?oc=5)
 
 ---
 

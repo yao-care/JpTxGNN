@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "パロキセチン錠２０ｍｇ「ＳＰＫＫ」 に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/paroxetine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # パロキセチン錠２０ｍｇ「ＳＰＫＫ」 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="パロキセチン錠２０ｍｇ「ＳＰＫＫ」 に関するニュースは？">
-<strong>パロキセチン錠２０ｍｇ「ＳＰＫＫ」</strong> には現在 <strong>42 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>パロキセチン錠２０ｍｇ「ＳＰＫＫ」</strong> には現在 <strong>40 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/paroxetine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（42 件）
+## 関連ニュース（40 件）
 
 ### [『結婚地獄』オ・ウンヨン、夫を探し続ける妻に分離不安障害の可能性指摘【スター別TV】](https://news.google.com/rss/articles/CBMihAFBVV95cUxNUC1pWWJ6ZjNVMFU0ZmdrVnUwVjNfWDdXd3UxcDdMc1Y4NmJwczJidzE3MjJyMENFS1NEYnJ0d1NMRGpSb0ZaZDRJYmlFTml1WHhNcGpoWUpyT1lvUWlTWnBuUDhzREp1UzJjM0dpbWQxNWlUN2RmSUkxQVVTSDJzZTc0aTE?oc=5)
 
@@ -432,26 +432,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「パニック障害」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFA3ZUZLZTVSSC1UcmRfUmRIV29zMTlHZDNGSzMxVmN0OEt6YVY3NGRjczdwbHdqREJ1VkFIT0ZRajlJTTlNaV9xVDk5WVp3Tml5QmpQMW03SGdqQTl2VXZsYlhRUHo4ZVM0X2lGMjhuQjRvNmNWOGl4ckk2RlJEczQ?oc=5)
-
----
-
-### [現場監督の約半数「うつ・不安障害」疑い 長時間労働にAI革命？ [AIの時代]](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBydTl1am5BZHMzc3Jld2RhWFNMdGpwNG1BeERocTdkOTR0S1h1TEY5akFMNFVlc1NEbHcwZWZiRElqdlFDbDN3YmpoNVhmbVRfdEN1SDE4RDFkNFIzSFBjOVRNRi1WZDg?oc=5)
-
-2026-11-29 <span class="news-indication-tag">不安障害</span>
-
-<span class="news-basis">対応：「不安障害」→ 既存の適応症</span>
-
-出典: [朝日新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBydTl1am5BZHMzc3Jld2RhWFNMdGpwNG1BeERocTdkOTR0S1h1TEY5akFMNFVlc1NEbHcwZWZiRElqdlFDbDN3YmpoNVhmbVRfdEN1SDE4RDFkNFIzSFBjOVRNRi1WZDg?oc=5)
-
----
-
-### [重度のうつ病を公表 はらぺこツインズ 姉のかこ（35）「頭が死ぬほど痛い」病気が悪化](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LdDFFVmFOQWdGU1FvQzJmWTItcjFxQTJDckJYQUdWNnhmWkVLeWcxdWpPWk1qNVdsTHZrb2h6dHZ2Ql9qNkRUc2VmRXNfeEZnVmd4Vk1rWWlZOXA1TUwzRUhlVk02RWPSAWxBVV95cUxQdUNuYmJGc3VHT1pQZTlqZ0JteEZ6ZUJvZjhRTVlEbHh6NWs2dF84TnpmcWNmb2ZGdVF1RFFLZGJHX29kdHNRMExuU3Awc2hDQ1hPYVR6QUl1YVBqYUZzUkJ5RFlkanZDRTlxN0s?oc=5)
-
-2026-11-28 <span class="news-indication-tag">うつ病</span>
-
-<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
-
-出典: [Infoseek](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LdDFFVmFOQWdGU1FvQzJmWTItcjFxQTJDckJYQUdWNnhmWkVLeWcxdWpPWk1qNVdsTHZrb2h6dHZ2Ql9qNkRUc2VmRXNfeEZnVmd4Vk1rWWlZOXA1TUwzRUhlVk02RWPSAWxBVV95cUxQdUNuYmJGc3VHT1pQZTlqZ0JteEZ6ZUJvZjhRTVlEbHh6NWs2dF84TnpmcWNmb2ZGdVF1RFFLZGJHX29kdHNRMExuU3Awc2hDQ1hPYVR6QUl1YVBqYUZzUkJ5RFlkanZDRTlxN0s?oc=5)
 
 ---
 

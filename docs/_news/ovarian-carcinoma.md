@@ -3,9 +3,9 @@ layout: default
 title: "卵巣癌 (ovarian carcinoma) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "卵巣癌 (ovarian carcinoma) に関する健康ニュース。ニュース 8 件、関連医薬品 7 件。"
+description: "卵巣癌 (ovarian carcinoma) に関する健康ニュース。ニュース 7 件、関連医薬品 7 件。"
 permalink: /news/ovarian-carcinoma/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # 卵巣癌 (ovarian carcinoma) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="卵巣癌 (ovarian carcinoma) に関するニュースは？">
-<strong>卵巣癌 (ovarian carcinoma)</strong> には現在 <strong>8 件</strong>の関連ニュースと 7 件の関連医薬品があります。
+<strong>卵巣癌 (ovarian carcinoma)</strong> には現在 <strong>7 件</strong>の関連ニュースと 7 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 関連ニュース（8 件）
+## 関連ニュース（7 件）
 
 ### [白金製剤抵抗性の再発卵巣癌にFRα標的の抗体薬物複合体](https://news.google.com/rss/articles/CBMigwFBVV95cUxOZWR1Zkczejk0ZEVUOTZWMURLNVhYVzRUOFFsc1BRdm9JY0ZpNFktZVFSZmEtV0xSNlFpaU5lZ3hNc0ZUbTg2dkxUam5YUE53Vi1MaUowYk4tLXVMNzhNSlh3RjU2b3BTUGtkaWItMDBmY3o4a2R2T2RrVEVKWDBhc2lxTQ?oc=5)
 
@@ -91,14 +91,6 @@ last_modified_at: 2026-12-26
 2026-12-02
 
 出典: [現代ビジネス](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iUXF0LUk1ZDFUaXVTcUM2NkRraXNYamZxTG9SRFBYZlUwdjRKa0lpUkZCZndUcXZvU2R5N1pqaGJuVlZVamcxcDBrM3lEeE0?oc=5)
-
----
-
-### [【闘病】結婚式まで2カ月、告げられた『卵巣がん』ステージ3 幸せの絶頂から一転(メディカルドック)](https://news.yahoo.co.jp/articles/38d320dce006048f7f2c62ae3df75a9383c497ce?source=rss)
-
-2026-11-29
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/38d320dce006048f7f2c62ae3df75a9383c497ce?source=rss)
 
 ---
 

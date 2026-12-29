@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Amiodarone に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/amiodarone/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Amiodarone 関連ニュース
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-28
 </div>
 
 ## 関連ニュース（50 件）
+
+### [痛風が再発したと思っていた男性は、白血病だと知って衝撃を受けた。](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQm1yckhXeEdXT0NsaVRsMFNZcWxXSlJ2Y2hHck9vSzQtbTkwQkx3SzVsQ29FQTJINnNDVm5scUlsVnR4aDRJaHpNNkNTaEw0dk5ISkp5em4xSWltZ1RiS3JsS1NidF9rYnM0Smpqb3FlSjBlUVZaSmZkLXJqa1J1NHgxellIOWtxeDJLZ2NQN1lRRW1YdWlDUkFWb3BTOGc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">対応：「痛風」→ 予測適応症「痛風 (gout)」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQm1yckhXeEdXT0NsaVRsMFNZcWxXSlJ2Y2hHck9vSzQtbTkwQkx3SzVsQ29FQTJINnNDVm5scUlsVnR4aDRJaHpNNkNTaEw0dk5ISkp5em4xSWltZ1RiS3JsS1NidF9rYnM0Smpqb3FlSjBlUVZaSmZkLXJqa1J1NHgxellIOWtxeDJLZ2NQN1lRRW1YdWlDUkFWb3BTOGc?oc=5)
+
+---
 
 ### [画像8 / 279＞父が倒れた原因は、薬？リウマチの薬と風邪薬しか飲んでいなかったけれど、詳しく調べることに／父が全裸で倒れてた。](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「関節リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRbGZ1WXVaeXB0UWYtSFc4ZWVMUEFaSy1meHAxZ2Y4aFc0clJhTHRKYk1ZMklIV2U1ejcyNkZXb0w0WTlxeEhHMjA2U1BOSmdoR3o2dmNzR0c1MndpaU1F?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5mZnhpcllfQ1U0VkZib1d0NS02eXZ1RVY5YXNqTTROS0R1c2tFVUNHRDRVeWx0UmpZMXA4clVTT2ROdDYzNzAwM29GWUpOT3ZIM3lacDlRcmJZUEVNN21CX3dhVnM3REZCU2xpdkhUdkpuMFo2eWEyS2VmNEw?oc=5)
-
----
-
-### [医師らが警告：痛風の自己治療薬を服用した男性が関節変形を患う。](https://news.google.com/rss/articles/CBMinAFBVV95cUxNY2RtTWZqRFdIa05oaVVYeFl1TU5KMnBsbUx4eExCWlFRZGlzenpQNkdwVlc4VDFkbVJJUVhLUzFud1hGLXZSaE1sVHlnSElWRk1CTHNfUkEyVzlMaDhSM043VGltTUJ3UWhzaVRMd2JzUmFmQjVRd2hrMWpJWlhtRTR2bnc3WW9sSlA0RFhDMDFLWHQ4QzFxd2ZBV3Q?oc=5)
-
-2026-12-11 <span class="news-indication-tag">痛風</span>
-
-<span class="news-basis">対応：「痛風」→ 予測適応症「痛風 (gout)」（L5）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxNY2RtTWZqRFdIa05oaVVYeFl1TU5KMnBsbUx4eExCWlFRZGlzenpQNkdwVlc4VDFkbVJJUVhLUzFud1hGLXZSaE1sVHlnSElWRk1CTHNfUkEyVzlMaDhSM043VGltTUJ3UWhzaVRMd2JzUmFmQjVRd2hrMWpJWlhtRTR2bnc3WW9sSlA0RFhDMDFLWHQ4QzFxd2ZBV3Q?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Vincristine に関する健康ニュース。予測適応症 2 件。"
 permalink: /news/vincristine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Vincristine 関連ニュース
@@ -63,6 +63,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「血液がん」→ 既存の適応症</span>
 
 出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTFBmQm0ySHlUYTluNVd1OEdrYWxETmd4UDRoMHhRXzhEUTJjWEVGaENLYnFkNVFMWWlwVloxemRSOHBFNGVPN1NtYTVuR3hBYVlWaGRnallpMEtWWTh0NldpZlh0dnB4anRRa1J0WkduTE8zNEVD?oc=5)
+
+---
+
+### [痛風が再発したと思っていた男性は、白血病だと知って衝撃を受けた。](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQm1yckhXeEdXT0NsaVRsMFNZcWxXSlJ2Y2hHck9vSzQtbTkwQkx3SzVsQ29FQTJINnNDVm5scUlsVnR4aDRJaHpNNkNTaEw0dk5ISkp5em4xSWltZ1RiS3JsS1NidF9rYnM0Smpqb3FlSjBlUVZaSmZkLXJqa1J1NHgxellIOWtxeDJLZ2NQN1lRRW1YdWlDUkFWb3BTOGc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQm1yckhXeEdXT0NsaVRsMFNZcWxXSlJ2Y2hHck9vSzQtbTkwQkx3SzVsQ29FQTJINnNDVm5scUlsVnR4aDRJaHpNNkNTaEw0dk5ISkp5em4xSWltZ1RiS3JsS1NidF9rYnM0Smpqb3FlSjBlUVZaSmZkLXJqa1J1NHgxellIOWtxeDJLZ2NQN1lRRW1YdWlDUkFWb3BTOGc?oc=5)
 
 ---
 
@@ -523,16 +533,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「骨髄性白血病」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zb0k5ZXF1TnFVYVBOczVfMmlMMWNvZ1NQOXZ3WjdBZ3FWRldPckEyeVk4aHVjbXFPbVZzWW0yVHE3TGFsczVWUVRlZVBDTklPTW5uZDhJNmFka3ctdHc?oc=5) · [株探](https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xcGoyOXp0eGlKX0M4eVhwM215QTNfLUtXMFIza3ZhTlFOdEJrdDdLeW50SmpkYlhjU2pCS2taWTBIX1JKMk1VbkZzRmpPM2lNbFE?oc=5)
-
----
-
-### [LigaChem Biosciences、Pfizer「Mylotarg」の毒性限界を超える次世代白血病ADCの前臨床結果を初公開 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE93Q0pPQV9sY0E0blp0dHpyekxPNE9EX2xuZ1haT2lGc3l0WlFXblItbnB2dlUzOHNBRkNnOEFkem1xejFiOExYQ2Vpc0FJU3hGaGl6QUQ3UURxTG9yendaaHpIcWhnUndPMTdlOUVQRVotdUVl?oc=5)
-
-2026-12-14 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
-
-出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE93Q0pPQV9sY0E0blp0dHpyekxPNE9EX2xuZ1haT2lGc3l0WlFXblItbnB2dlUzOHNBRkNnOEFkem1xejFiOExYQ2Vpc0FJU3hGaGl6QUQ3UURxTG9yendaaHpIcWhnUndPMTdlOUVQRVotdUVl?oc=5)
 
 ---
 

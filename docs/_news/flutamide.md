@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Flutamide に関する健康ニュース。予測適応症 8 件。"
 permalink: /news/flutamide/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-29
 ---
 
 # Flutamide 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Flutamide に関するニュースは？">
-<strong>Flutamide</strong> には現在 <strong>10 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
+<strong>Flutamide</strong> には現在 <strong>9 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/flutamide/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（10 件）
+## 関連ニュース（9 件）
 
 ### [初期前立腺がんで監視療法中に、PSA値が上昇した70代男性　手術か放射線療法か　がん電話相談から(産経新聞)](https://news.yahoo.co.jp/articles/751cdfbe19173a9b0cfa8cfec60005846f962001?source=rss)
 
@@ -129,16 +129,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">対応：「前立腺がん」→ 既存の適応症</span>
 
 出典: [The Medical AI Times](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xMWJXbDZrNlEwYXZqMkVvUExQX1d5TTFpNGRuQkh0X01sN0NzSE5HZ0hpUlBSLVNMYTJRMGVRXzhIajlLdUFjR1NDUThGWnRz?oc=5)
-
----
-
-### [「猫エイズ」と呼ばないで 釜石保健所の獣医師、保護猫譲渡会で提唱（朝日新聞）](https://news.google.com/rss/articles/CBMif0FVX3lxTE54dmJ5WE94c0RxWnE2UmZGUFQ4Wl9jdEpZN3hNdnNfZFN5YXVxNF9qUGFhLXJoVmlWdWxWSkZIZmRWTDlEeWlLT3ViUmNWdDdKZFRBa2pZVWVkZXZVZ3F1NWlSQWxDVmJvWk8wN3VZdHpyZUQybGF6eHFlTHAzM3c?oc=5)
-
-2026-11-29 <span class="news-indication-tag">猫エイズ</span>
-
-<span class="news-basis">対応：「猫エイズ」→ 予測適応症「feline acquired immunodeficiency syndrome」（L5）</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE54dmJ5WE94c0RxWnE2UmZGUFQ4Wl9jdEpZN3hNdnNfZFN5YXVxNF9qUGFhLXJoVmlWdWxWSkZIZmRWTDlEeWlLT3ViUmNWdDdKZFRBa2pZVWVkZXZVZ3F1NWlSQWxDVmJvWk8wN3VZdHpyZUQybGF6eHFlTHAzM3c?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNVDRlV19tUV9CeGJKUkdSQlpiZVd2Q3VNdmRWWGNYdUd1OUdXUW14eTF3TFlpQVNXREg4eXRXcVg3ZTZkZjJLakJrMnEyVnFBdFEwRWRMUzUzSnI2ei11dk52SXk1RXB1WWpLdVRmSllvdFZmNHQ2Mmk1a0QtOXlsczdYSjhBN3Rlb2Jac2tR?oc=5)
 
 ---
 

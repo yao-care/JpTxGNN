@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ワソラン錠４０ｍｇ（選） に関する健康ニュース。予測適応症 6 件。"
 permalink: /news/verapamil/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # ワソラン錠４０ｍｇ（選） 関連ニュース
@@ -77,6 +77,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「心臓発作」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxNd3Fta3ppaEdfQkMzdWt1MUlMSHdXQnNjZi1MaWJpcUktc3VrWmpVZHgtVDljM3JjaHVMdG5qNXdaRGlfb1hsbmdEazBuamJ6dTNmMW5TYmpOMGk1bkREMzU1cVNCY0dQNjVuSW1WWml1dWh3ZENxTmFkS1VqRl9SZG9leDEtZUpkUzlDSm00SUFwemZ5SUoxWm1KTTNNazlER21zQ0xB?oc=5)
+
+---
+
+### [極寒の日が続くと、脳卒中、心臓発作、呼吸不全のリスクが高まるため、ご注意ください。](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZVhJRU5UMWxvV2pTZzZzRUpxcm1zUHJTUmNnYUJ5eGZDSFFvbEJHNi1VMXFVR1d6dk5fc3hZQ0c1WmN1MU9OYlczVEkyenZrWGw1RGQtVDlscVlUSFlKcjY0TlN1QkF5dzFHdXBFN3M5c2ZiVkpCMXZNSFlEMmhwclI0VVpPQ0ZZOVFmeDN3YVFqc2Y5QUFUUlhRYU9qNnBmMktReENiRmJYNnRQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">心臓発作</span> <span class="news-indication-tag">呼吸不全</span>
+
+<span class="news-basis">対応：「心臓発作」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZVhJRU5UMWxvV2pTZzZzRUpxcm1zUHJTUmNnYUJ5eGZDSFFvbEJHNi1VMXFVR1d6dk5fc3hZQ0c1WmN1MU9OYlczVEkyenZrWGw1RGQtVDlscVlUSFlKcjY0TlN1QkF5dzFHdXBFN3M5c2ZiVkpCMXZNSFlEMmhwclI0VVpPQ0ZZOVFmeDN3YVFqc2Y5QUFUUlhRYU9qNnBmMktReENiRmJYNnRQ?oc=5)
 
 ---
 
@@ -397,16 +407,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「心臓発作」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxQTG04LXhwRHpqX0VuT2NnVHBpTDlDTXVLVnJuUjBOeXVpODJnb0pubGliQ2wzdV9ObEloMGVXQlBvek8zdEtmQTNYZTJkTnBOTzZhcEd1LVZiWk1xTU9nSXNPMVhVaGluLXJfbWZVdUZvb214SVhfb0VNanRzVEZxMGVubHdPaE0?oc=5)
-
----
-
-### [心筋梗塞や脳卒中の予兆、発症30年前から出現　英エディンバラ大など研究](https://news.google.com/rss/articles/CBMic0FVX3lxTE9TT0lVdXpaY1NVYk9TcF9KX2dPNDR6LU1pOXpGeHhITkpabGtjWlVpVFhVWlgxZXhreEc3cnBnaTRET0JFSWJwb3JkcVRzdlF1Y3lyWW51cnR3U3U4RnEwckU2ZWp4OWI2dGVsTWctWGd5dWvSAXhBVV95cUxOSUZwZFRHQXBCaV80dFl0aWhyY3ZPNjJhSEZ5amJhZTU5dDVqUkozSEp3aFZEWEh1aDhVX1NMSkJaWTRyY3lXcC1DcjlYeEYtQ3ljT3RqX1c5eGdaRTFCdXdXc21BZEdEd3Jnc1FNMy1UVmJiejVlNFM?oc=5)
-
-2026-11-29 <span class="news-indication-tag">心筋梗塞</span>
-
-<span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
-
-出典: [Infoseek](https://news.google.com/rss/articles/CBMic0FVX3lxTE9TT0lVdXpaY1NVYk9TcF9KX2dPNDR6LU1pOXpGeHhITkpabGtjWlVpVFhVWlgxZXhreEc3cnBnaTRET0JFSWJwb3JkcVRzdlF1Y3lyWW51cnR3U3U4RnEwckU2ZWp4OWI2dGVsTWctWGd5dWvSAXhBVV95cUxOSUZwZFRHQXBCaV80dFl0aWhyY3ZPNjJhSEZ5amJhZTU5dDVqUkozSEp3aFZEWEh1aDhVX1NMSkJaWTRyY3lXcC1DcjlYeEYtQ3ljT3RqX1c5eGdaRTFCdXdXc21BZEdEd3Jnc1FNMy1UVmJiejVlNFM?oc=5)
 
 ---
 

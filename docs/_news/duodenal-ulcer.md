@@ -3,9 +3,9 @@ layout: default
 title: "十二指腸潰瘍 (duodenal ulcer) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "十二指腸潰瘍 (duodenal ulcer) に関する健康ニュース。ニュース 8 件、関連医薬品 10 件。"
+description: "十二指腸潰瘍 (duodenal ulcer) に関する健康ニュース。ニュース 7 件、関連医薬品 10 件。"
 permalink: /news/duodenal-ulcer/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-29
 ---
 
 # 十二指腸潰瘍 (duodenal ulcer) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="十二指腸潰瘍 (duodenal ulcer) に関するニュースは？">
-<strong>十二指腸潰瘍 (duodenal ulcer)</strong> には現在 <strong>8 件</strong>の関連ニュースと 10 件の関連医薬品があります。
+<strong>十二指腸潰瘍 (duodenal ulcer)</strong> には現在 <strong>7 件</strong>の関連ニュースと 10 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -46,7 +46,7 @@ last_modified_at: 2026-12-19
 </ul>
 </div>
 
-## 関連ニュース（8 件）
+## 関連ニュース（7 件）
 
 ### [十二指腸潰瘍の症状は？…主な原因はピロリ菌 薬の副作用で発症することも](https://news.google.com/rss/articles/CBMijAFBVV95cUxPRElGQlRXMkF2OVV2YlFLMGRha2tCTXpVclRNSjMwR0F2QkI2cGttdTNJSjJoVHZaOG5ieG5sYjZmZUM4WllBZzRWU3hWV2pheEhxNG5HYUpoWlItMTR6LV85SUxyazJHQVhldWUtcFRPbkM5M2VKYUpndnV1Y2ZXbUdOdlNGOGRBOWx3cw?oc=5)
 
@@ -101,14 +101,6 @@ last_modified_at: 2026-12-19
 2026-12-01
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE90dXY2eWk0elUyYlRBZXpOZVZHYm41NWtTVVFrWDRsdVpyVnJfY1VtVWFVemZGU2hZa1VmXzhKTFFtSmJjRVd0ekx2bjQtUmxNSEQ4RGhsZzJNMUdSekRn?oc=5)
-
----
-
-### [18歳の男性は、黒い便が出た後、十二指腸潰瘍からの出血を発見し、驚いた。](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZkk1c0l3a2F1RXZzaVpDWGVmQ2J5UlF6WGt3eFdUQTZiSkJKbU9ET0VJZzFOQlRXVTJkZTFIU0t5VVhTNDRENlN2cFdocnZ1LXZPbTRiajI0N0VPcFJrQ25KZ1FHdm84T0p6LV8yNTlhUnJMZmFGbFdhOEotcnMxZERFTjZBdzU2ZHZXQWUzUTJleG0xYVdXczl2TzhjVmpxVG1odm9NQjdJYk15dlJZ?oc=5)
-
-2026-11-29
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZkk1c0l3a2F1RXZzaVpDWGVmQ2J5UlF6WGt3eFdUQTZiSkJKbU9ET0VJZzFOQlRXVTJkZTFIU0t5VVhTNDRENlN2cFdocnZ1LXZPbTRiajI0N0VPcFJrQ25KZ1FHdm84T0p6LV8yNTlhUnJMZmFGbFdhOEotcnMxZERFTjZBdzU2ZHZXQWUzUTJleG0xYVdXczl2TzhjVmpxVG1odm9NQjdJYk15dlJZ?oc=5)
 
 ---
 

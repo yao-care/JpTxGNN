@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Minocycline に関する健康ニュース。予測適応症 2 件。"
 permalink: /news/minocycline/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Minocycline 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Minocycline に関するニュースは？">
-<strong>Minocycline</strong> には現在 <strong>39 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
+<strong>Minocycline</strong> には現在 <strong>40 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/minocycline/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（39 件）
+## 関連ニュース（40 件）
 
 ### [アモーレパシフィック、ニキビ後の色素沈着改善に関する研究成果を発表 - Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5xRFhXWkVSUTFhQWhINkRQMXRjNGRPejc3Y0dUN2V6am1CSGU0T3Vxek9tZ0lEbmVFYXNOdWxzRW5kUU0wTmxN?oc=5)
 
@@ -93,6 +93,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
 
 出典: [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DZlNqejdXQm9ZTXRhQm5POXo4NVJnaWNyZGNuOVJKaDRkc1JKaHF2MFNubFkwUGwzWE5wVUpDcFh5czdNN1BtMDVCSW5yZlpjdE9zU2c2TGZOU2RrOUtz?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tRDg3bm5DTUd4cDRYQ1B4ZklBZFJUSWJaWXBDbXI5NXc3SjVKc3dVdGxBamlkRGR0bzBXZGsteEdIX1ZuejdmNVZMbC02ZXN3dGJvNk54d0g0RVJnWU9Z?oc=5)
+
+---
+
+### [Juice=Juice江端妃咲、咽頭炎による発熱できょう17日のコンサートも欠席 2日連続の欠席に](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OeEtBSDdXMnZ0RkxNc3Y2WlJZa3FxOUduTVN2bF9oLXA4b2k2YWVXb01vT2o3Z2hxUXB0OHpTbEFaV20yMTdtelAtUUN2Rmp6R214M2JSWXZuckJwQl9VYXNHQmRTZHRi?oc=5)
+
+2026-12-26 <span class="news-indication-tag">咽頭炎</span>
+
+<span class="news-basis">対応：「咽頭炎」→ 既存の適応症</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OeEtBSDdXMnZ0RkxNc3Y2WlJZa3FxOUduTVN2bF9oLXA4b2k2YWVXb01vT2o3Z2hxUXB0OHpTbEFaV20yMTdtelAtUUN2Rmp6R214M2JSWXZuckJwQl9VYXNHQmRTZHRi?oc=5)
 
 ---
 
@@ -202,7 +212,7 @@ last_modified_at: 2026-12-28
 
 <span class="news-basis">対応：「咽頭炎」→ 既存の適応症</span>
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5sdG9mRDlfeVJLWGlqSGZsdExFaTNNdU5tLXNUNTdEYVVsYUNXM2U2NEREbDdmYmg2UU0xY3h1ejN6REdWNGJla1o3bFFWaWZMcnJCTVh1WWtETTJyT0FYelFVU2FKUHBLdzhVa2pINlZyb0pTSW1uRXFYSTdtWVk?oc=5)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5sdG9mRDlfeVJLWGlqSGZsdExFaTNNdU5tLXNUNTdEYVVsYUNXM2U2NEREbDdmYmg2UU0xY3h1ejN6REdWNGJla1o3bFFWaWZMcnJCTVh1WWtETTJyT0FYelFVU2FKUHBLdzhVa2pINlZyb0pTSW1uRXFYSTdtWVk?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOVVZFeWt3VlhLUFRVRUNYZmhyY0tGc1ZWSVZYR1JiQjhUM1pxTkQwQXhtbHBFVjRvUjBGQ0VqX0NJMU1wODE2QTRQMS1ZMUo4ZW9UQ2dEMkFvbWpWbURTU2RGM1lENm4tZmoteWdabmoybW9HODAzQ1U0cGFyUEVqeFVBV0xmb0pZTlNTWXZB?oc=5)
 
 ---
 

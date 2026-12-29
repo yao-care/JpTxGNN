@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Estazolam に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/estazolam/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Estazolam 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Estazolam に関するニュースは？">
-<strong>Estazolam</strong> には現在 <strong>39 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>Estazolam</strong> には現在 <strong>38 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/estazolam/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（39 件）
+## 関連ニュース（38 件）
 
 ### [ニトリのマットレスで長年の不眠症が解決 (2026年12月27日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE16cy1HVm5Dazg1YmZ0NTQyS1lUcDZzVjJFeXQzVmJZWXR6UnUtblRiVzd0MExscXRFTmJNeDd3YXlZQTB3OE10RU9tSElVNlZKb0hYcGNZTXBjM2pqNnc?oc=5)
 
@@ -420,16 +420,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「不眠症」→ 既存の適応症</span>
 
 出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1seVJwaW5sSWhDdjlmRlZfUWV3Ukk2LUotcWtOOHl5VUxkUFp4MUVqR3dzZzZjY1hrcVJ4cjRJa0N6a2lVSGMxWGNFa0Y5clM3aHJsSNIBW0FVX3lxTE4tRXgyR3c5SUI2SDFBOUJqLW1aSEVnc01IRnN3ckFLcjk2OUVleXp6emlKeTFqWmtuUU5XX3ZRNUtqVjlhTEYzMWdlcU5MMWRCWUE4WUtZM0xLblk?oc=5)
-
----
-
-### [患者はマグネシウムを不眠症の「奇跡の治療法」と考えている。医師は緊急の警告を発した。](https://news.google.com/rss/articles/CBMilwFBVV95cUxPM21WTzR0OF92c1ljbkluSW1faFd3TEhVdllTMnQ1bkVFNUxFeTUxWVh3WW1URmxTX3FxZVdsRG9pTS16UWlVdE5BNVlOSDc1VS1kRUttdGlKZTFrckNsV1RlcENsT21WelFkcjBSSnVGOENWS2Y2Q0dITVRocHp4SDh5UmhscWlJOGlsbVBTNmhwaUJHQndJ?oc=5)
-
-2026-11-29 <span class="news-indication-tag">不眠症</span>
-
-<span class="news-basis">対応：「不眠症」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPM21WTzR0OF92c1ljbkluSW1faFd3TEhVdllTMnQ1bkVFNUxFeTUxWVh3WW1URmxTX3FxZVdsRG9pTS16UWlVdE5BNVlOSDc1VS1kRUttdGlKZTFrckNsV1RlcENsT21WelFkcjBSSnVGOENWS2Y2Q0dITVRocHp4SDh5UmhscWlJOGlsbVBTNmhwaUJHQndJ?oc=5)
 
 ---
 

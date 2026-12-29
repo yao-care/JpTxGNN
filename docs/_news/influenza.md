@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "インフルエンザ (influenza) に関する健康ニュース。ニュース 50 件、関連医薬品 1 件。"
 permalink: /news/influenza/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # インフルエンザ (influenza) 関連ニュース
@@ -85,6 +85,14 @@ last_modified_at: 2026-12-28
 2026-12-24
 
 出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMib0FVX3lxTE9kUDRKakxYOUhtZDRqSmJoYkJxTG1jQXo1UTZPUjE0bVIzTS1ZUVhVMC1iRU9XT3pGeUREMU5OVUhzLVRpSEtVeWNfaFBqa0tFYTI2ZThxQmctSmZQcEFzR0o1eDJDWVBydlhYZFRjUdIBdEFVX3lxTE1GYV9mZ2RUQ01pV0Q4VHV4Q2VQQzlLWWZwVl9NYTVIOGNBOURSM2VtTVdUa2E0LUlUNTQ3bzRKRUVoZ2Zhc1RYalNKdklzblV0STNtdGlwLUUzWTZoR19sMEttLVhSMVVDU2FBbnJDQ3BqQjZh?oc=5)
+
+---
+
+### [【感染者数発表】インフルエンザ1227人で「注意報レベル」継続 年末年始は休日当番医などの混雑注意 ほか感染性胃腸炎など（12月14日～20日） 熊本 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE1oWTRQWm43aWc3VmdtQnc5ejhMVDVMLTh1YkIxNWZEZTNUV2xkaFBKYXVQd29vb3pEckptbVkzRVByZ2xNaGZQY0Y2Q3hmbmdqM2xlbUdqdkFtRzRUWURuWUdQX3lqV2hpM2huOTlB?oc=5)
+
+2026-12-24
+
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE1oWTRQWm43aWc3VmdtQnc5ejhMVDVMLTh1YkIxNWZEZTNUV2xkaFBKYXVQd29vb3pEckptbVkzRVByZ2xNaGZQY0Y2Q3hmbmdqM2xlbUdqdkFtRzRUWURuWUdQX3lqV2hpM2huOTlB?oc=5)
 
 ---
 
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-28
 2026-12-13
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQbzN6cGdmQVpIaWZ4X1RhQ1dIWHQxM202QW9kT0JsUFM0RDRYS1M5WGZDZ294a2tGRS1aUlhkaWJKSDBLV2wwLVZkZHNGYmhyaEl6NTlrTzc4SEp2MlIxTlQ3cUxjUEVsTTFjZUQzY1k4bkI4Q2RvM1dSN1hJeHJMaWJjY1lJcW9aelFWVUdsN3hhOEVLRlN0NkdLYXE?oc=5)
-
----
-
-### [Mrs. GREEN APPLE、18・19日の長野公演を延期 大森元貴がインフルエンザA型と診断](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tbDVCOTRiQzZrVXctSFZSenY1X1JJZk55bERERlhpXy1KaXJrTTZ3cFo3NmN3M3VHYWcxekhLYlh4djlfNmc4QXh1QlBsY2ZKcHhoRTZOaE1CaWVIR2c?oc=5)
-
-2026-12-13
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tbDVCOTRiQzZrVXctSFZSenY1X1JJZk55bERERlhpXy1KaXJrTTZ3cFo3NmN3M3VHYWcxekhLYlh4djlfNmc4QXh1QlBsY2ZKcHhoRTZOaE1CaWVIR2c?oc=5)
 
 ---
 
