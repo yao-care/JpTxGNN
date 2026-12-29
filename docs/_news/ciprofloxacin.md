@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Ciprofloxacin に関するニュースは？">
-<strong>Ciprofloxacin</strong> には現在 <strong>37 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>Ciprofloxacin</strong> には現在 <strong>38 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/ciprofloxacin/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（37 件）
+## 関連ニュース（38 件）
+
+### [重症外傷患者の人工呼吸器関連肺炎、抗菌薬で予防できるか？｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzQzgybC1HazdtRHI0NExsclV1eVUtSTNOREllVEtPSzJfRFVJdkd3OVZadlp0T2tYeG1MYmJ1MS1weVJBYVc2V0xwR1BrTXp3YW5VMFN3bDFxNURsRDFv?oc=5)
+
+2026-12-29 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzQzgybC1HazdtRHI0NExsclV1eVUtSTNOREllVEtPSzJfRFVJdkd3OVZadlp0T2tYeG1MYmJ1MS1weVJBYVc2V0xwR1BrTXp3YW5VMFN3bDFxNURsRDFv?oc=5)
+
+---
 
 ### [【府中市】65歳の方へ 肺炎球菌ワクチンの助成は一生に一度です](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCWHJGZ0xUR2RuZ0hvelZsVEJPMXJMQ21MQ3FwV2hOLV9qTmRPUzJaRC1wZ29wODdDdlNtMkxYX21uWXgzSVQtMEEwT1lNdjJTVENvX1h4RzBfRFlKNDY4?oc=5)
 

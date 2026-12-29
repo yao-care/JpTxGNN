@@ -38,6 +38,26 @@ last_modified_at: 2026-12-29
 
 ## 関連ニュース（50 件）
 
+### [タミフル、インフルエンザ重症患者の生存率改善効果は確認されず――投与群の死亡率は約20％](https://news.google.com/rss/articles/CBMiR0FVX3lxTE11VUw0cnk5Z3IzNUR2MDRhN2RCMzZiTk50TTRZLUtYczdhb29DUFVxM1ozc1ZKODNPNzVCNm9FNWNxWWhyM29V?oc=5)
+
+2026-12-29 <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [フロントロウ](https://news.google.com/rss/articles/CBMiR0FVX3lxTE11VUw0cnk5Z3IzNUR2MDRhN2RCMzZiTk50TTRZLUtYczdhb29DUFVxM1ozc1ZKODNPNzVCNm9FNWNxWWhyM29V?oc=5)
+
+---
+
+### [アレクサンドル・ロゴベテ氏は責任と連帯を呼びかけ、インフルエンザや風邪の症状がある人に対し、感染しやすい人々との濃厚接触を避けるよう勧めました](https://news.google.com/rss/articles/CBMivAFBVV95cUxQazV0b1F6dVdIeFNtQTV2dENVb2RHZkdXOUZQVW1lX01URm9qanNMQzR6Unc2ZlpiSnVVemg0Zy1CNTJybVg3aGZEdkZkbTB4SUxVNjdOM0hUbVdZNF9pRW4tc042UnV1SE9mZDZpb3g5U2ZRTGRTSXVmR2l3VjJtMjVXMXdWWDJ5bnhnZ25nVHItOF85RTVmdHpYWE1vSWd4cUVndnkycENLMzdCZC1BRkVIN2pJSUNlbEdUZA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [Informat.ro](https://news.google.com/rss/articles/CBMivAFBVV95cUxQazV0b1F6dVdIeFNtQTV2dENVb2RHZkdXOUZQVW1lX01URm9qanNMQzR6Unc2ZlpiSnVVemg0Zy1CNTJybVg3aGZEdkZkbTB4SUxVNjdOM0hUbVdZNF9pRW4tc042UnV1SE9mZDZpb3g5U2ZRTGRTSXVmR2l3VjJtMjVXMXdWWDJ5bnhnZ25nVHItOF85RTVmdHpYWE1vSWd4cUVndnkycENLMzdCZC1BRkVIN2pJSUNlbEdUZA?oc=5)
+
+---
+
 ### [インフルエンザ流行、喉の痛みには蜂蜜を｜嗣江建栄](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aN1NqMGtMUzdjVXctenFwbmlPWmJhdm5SQ1Flc0x4WU1UMWg1MEhod2haZnA3Z1hYeURpQ2hTMFNWVndPMGp0ZllLMFlwZTNzVHFqTjdvSnE2azdKMzgxdUtPdFlTLTg?oc=5)
 
 2026-12-28 <span class="news-indication-tag">インフルエンザ</span>
@@ -55,6 +75,16 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNWnBnMlRrZjgzd2JxYm9rZ2tGc05uOThHTk0tekhMOUYtV0FtUUxuVlZKamdveTFWV1ZwV3ZuN0N5aExZSlAtR0VuVmZYZGtKUmpnUmkyQmpHVDE5STJrVW1TbXItdVY5NFJSRGpMZXVLYnljU0Z6NjFYY2NIalZoQlVLX0x0UnR1OVliTlVmWDN3MzdWVHN3?oc=5)
+
+---
+
+### [オンライン相談：高齢者や基礎疾患のある方を対象とした、特別なインフルエンザワクチン。](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWEYyQk80VWQzZnVxdkhxbklQYXhiMTkxWDdHRVEyR0dITzFYN1EyeTdQX0tIQWlsZmRORFJQRlhiN294TjVBMkNxR1F0RlZPbTdvd3hUYVFjcGU4N2xCa1d0ckpYTjlhQWtCcXBUb1h6R2pnQ2Uta2R1cV9GOUpqXzAwVUxKUFRFSjY4OW5paGhkVXM0c3JTaloxcWptUDg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWEYyQk80VWQzZnVxdkhxbklQYXhiMTkxWDdHRVEyR0dITzFYN1EyeTdQX0tIQWlsZmRORFJQRlhiN294TjVBMkNxR1F0RlZPbTdvd3hUYVFjcGU4N2xCa1d0ckpYTjlhQWtCcXBUb1h6R2pnQ2Uta2R1cV9GOUpqXzAwVUxKUFRFSjY4OW5paGhkVXM0c3JTaloxcWptUDg?oc=5)
 
 ---
 
@@ -505,36 +535,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
 
 出典: [アットプレス](https://news.google.com/rss/articles/CBMiTkFVX3lxTE95VW1iTFJLVGk0bW42dkV6ZGFNU1RVS092SEtDUzdUZjRKdUQwXzZvckxuLUNCNDQtSENUNGNOTEJfWHJwMGVMY3JiUWw0QQ?oc=5)
-
----
-
-### [【ヤフコメで話題】「鳥インフルエンザ対策にダチョウ抗体研究への期待」「全数殺処分の現状に疑問や葛藤」 - 鳥インフルエンザと家畜産業の課題](https://news.google.com/rss/articles/CBMif0FVX3lxTFBSSWhnMkgwTG1FTjdIRnkzbXEtY3hHRnBPbmFqSmdVcG1iSTVURVNmUTg2ZVFJeUhoUlZPRFdFbDZSUVI0aFVCczZrb0ZOZUEwNUlHNFphdVctb3kwQ2NmdVNPN1ZFYXJWWF93ZVJXZlJVWXNiUjlWcnVMNEVhUDQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBSSWhnMkgwTG1FTjdIRnkzbXEtY3hHRnBPbmFqSmdVcG1iSTVURVNmUTg2ZVFJeUhoUlZPRFdFbDZSUVI0aFVCczZrb0ZOZUEwNUlHNFphdVctb3kwQ2NmdVNPN1ZFYXJWWF93ZVJXZlJVWXNiUjlWcnVMNEVhUDQ?oc=5)
-
----
-
-### [インフルエンザ抗体保有状況－2026年度速報第1報](https://news.google.com/rss/articles/CBMijwFBVV95cUxNNE9FUWdsaG9LNkxFeExnWWhtdzZXQko3NnlGaWRXMUNYV1VpX1Z5MzgwTEZKNjJ0aF9WcU0tTkw4RjlvY2ZDckJncVI4ZXRYRjV5S1ozcjE5QWVjRF8wSzk1dEZKekN6YU9BX1A1SE03S1BBclpEYWx3ejV2SXZ4eWNrYWlxbW1pbVRVaXo3Zw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [国立健康危機管理研究機構](https://news.google.com/rss/articles/CBMijwFBVV95cUxNNE9FUWdsaG9LNkxFeExnWWhtdzZXQko3NnlGaWRXMUNYV1VpX1Z5MzgwTEZKNjJ0aF9WcU0tTkw4RjlvY2ZDckJncVI4ZXRYRjV5S1ozcjE5QWVjRF8wSzk1dEZKekN6YU9BX1A1SE03S1BBclpEYWx3ejV2SXZ4eWNrYWlxbW1pbVRVaXo3Zw?oc=5)
-
----
-
-### [鳥インフルエンザの“救世主”はダチョウ? 生存率98％の「抗体」が持つ可能性と国内実用化の壁【THE TIME,】【追っかけTIME】](https://news.google.com/rss/articles/CBMif0FVX3lxTE9YMHVrTWV3MW9GVzN3Z2lJcm1wMmdhNWpjdm5CWWFIUWZRNXdlSnFoN1JYN0VSeXZ1VC1XRzdSajRxcThDblJVR09DdjFCWkhtVzBCSERKRGYzRktBOUVqLTNaXzZGWUhycWRITWFuUEVKbTRmRlJLYUd4RUFsZDg?oc=5)
-
-2026-12-14 <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9YMHVrTWV3MW9GVzN3Z2lJcm1wMmdhNWpjdm5CWWFIUWZRNXdlSnFoN1JYN0VSeXZ1VC1XRzdSajRxcThDblJVR09DdjFCWkhtVzBCSERKRGYzRktBOUVqLTNaXzZGWUhycWRITWFuUEVKbTRmRlJLYUd4RUFsZDg?oc=5)
 
 ---
 

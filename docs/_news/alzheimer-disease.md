@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "アルツハイマー病 (Alzheimer disease) に関する健康ニュース。ニュース 17 件、関連医薬品 1 件。"
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # アルツハイマー病 (Alzheimer disease) 関連ニュース
@@ -31,6 +31,14 @@ last_modified_at: 2026-12-28
 </div>
 
 ## 関連ニュース（17 件）
+
+### [アルツハイマー病に伴う認知症市場―2026年～2034年の世界市場規模、シェア、動向および成長に関するレポート](https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1RjIwalcyX0JMWkRWNDhQVGZVQk5fLXBBbktqaVhmRGhZRUVKYVFBaTBZZy1JanA1dFBiTzNBYmNTV1Z3Z3Npa2toTTZsTWs?oc=5)
+
+2026-12-28
+
+出典: [Newscast.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1RjIwalcyX0JMWkRWNDhQVGZVQk5fLXBBbktqaVhmRGhZRUVKYVFBaTBZZy1JanA1dFBiTzNBYmNTV1Z3Z3Npa2toTTZsTWs?oc=5)
+
+---
 
 ### [［日本イーライリリー］アルツハイマー病は発症前から脳に変化あり。専門医が語る「脳の健康」 のヒント](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zdmY3Wk03cG1RWXY3cUV4N1E3MmRjQkNOQXJvdWhIR012Q1Q3RjEzR1NRbm1OVFRhbFBqamg5X0NuSHZUdEhsVnhrZi1iWlIxZVE?oc=5)
 
@@ -157,14 +165,6 @@ last_modified_at: 2026-12-28
 2026-12-03
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/570a9a536cd4df71085a9f4e7773e948cf2cb532?source=rss)
-
----
-
-### [オーストラリアの研究によると、2型糖尿病患者はアルツハイマー病を発症するリスクが高いことが分かった。](https://news.google.com/rss/articles/CBMipAFBVV95cUxPRkRiRWtJZU5nTm11cTdiMHlaYmlwdmttbUZzc3FVZTFnM2JWTTcxTG1HdS1ya3Y5WGxaNV9TN0lIQ2dtdHVHV2ZROXJxOXg0WWZROF9Ia2lQaU03MHREOFpVMXBwbGRUOWl2OGJFOTVTR2F3OHJqbGRDQXFkTXhsWGFjaWk5bmpvVGMtQk03VDBaVWtzNmp0a1MzYkNENWhfWFB0Rg?oc=5)
-
-2026-11-29
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxPRkRiRWtJZU5nTm11cTdiMHlaYmlwdmttbUZzc3FVZTFnM2JWTTcxTG1HdS1ya3Y5WGxaNV9TN0lIQ2dtdHVHV2ZROXJxOXg0WWZROF9Ia2lQaU03MHREOFpVMXBwbGRUOWl2OGJFOTVTR2F3OHJqbGRDQXFkTXhsWGFjaWk5bmpvVGMtQk03VDBaVWtzNmp0a1MzYkNENWhfWFB0Rg?oc=5)
 
 ---
 

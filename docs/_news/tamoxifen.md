@@ -43,7 +43,7 @@ last_modified_at: 2026-12-29
 
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/bc3d2e37eca9b8a77409be2717fb51ace221404b?source=rss) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFAwWEJaUTVPNGdGWnNGcDUtNlFmNjE5Q2tvNTZXbXR4WGlhRllUNVNKak5VYk9PZW1XcFM4aGxBWWhScU5jVkhybHNacUhPYmh4Wk80bUpiTXlsVnpMVnZaZC1fYzZsR0RtaWhvR280ZmxqRUU3UXU3cklxRUdUTDg?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOS01LaHhBYVFvRGZRWkx5ZFVnUkhKUVM2Q0VRUWpUeklHbG8zN2lZNzM4Y1h3TVp0ZDVVZUZmZXZMRDVJUU12Wnk5ZkxHeVg5d0hrZG5xOVoxWmczcmxvOTByeGVNUndDeDBPS3lrTzl1ZDZDOGFweDJsbExFMzhHVS1BLV85djRRRkx0WU5n?oc=5)
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/bc3d2e37eca9b8a77409be2717fb51ace221404b?source=rss)
 
 ---
 

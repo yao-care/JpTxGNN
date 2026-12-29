@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Tiotropium に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/tiotropium/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Tiotropium 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Tiotropium に関するニュースは？">
-<strong>Tiotropium</strong> には現在 <strong>15 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
+<strong>Tiotropium</strong> には現在 <strong>14 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/tiotropium/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（15 件）
+## 関連ニュース（14 件）
 
 ### [ミセス大森元貴、気管支炎で苦しみながらも福井公演完走 SNSにJAM'Sから感謝と心配の声「プロ中のプロ」「まずは休んで」](https://news.google.com/rss/articles/CBMibEFVX3lxTE5qVFRlcnZ3MUZqWjhkZk1kdHVxQVhGT2lzck53OGtxejFmTktGVFBUakVUdjRldERodExGRnVsVVI1R0x6RjVGRkFOeVRpTHhGMjhFcDVaM3VRTTV1MnNrZUpKWUZMVjlLUlFhUg?oc=5)
 
@@ -175,16 +175,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">対応：「気管支炎」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mR3E1eVhmRGplc2lyejlRWXF4REYyblpzLUpsUG11Qm4wR3pmUjA0dWZtRWdPVUE0WWN4dmIwM3YxcnAtVWczUDhVRnA0SlBtTExYZjRPX295VnZuOGc?oc=5)
-
----
-
-### [鼻血を止めやすくする「天府」のツボ。せきや喘息、肩や腕の痛みもラクにします(家庭画報.com)](https://news.yahoo.co.jp/articles/c61ba053d0e7f4592ea18465bac56d652da0f9f9?source=rss)
-
-2026-11-29 <span class="news-indication-tag">喘息</span>
-
-<span class="news-basis">対応：「喘息」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/c61ba053d0e7f4592ea18465bac56d652da0f9f9?source=rss)
 
 ---
 

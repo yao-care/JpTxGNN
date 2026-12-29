@@ -133,13 +133,13 @@ last_modified_at: 2026-12-29
 
 ---
 
-### [【イチ推し2026】「面影が全然無い」9年前にリウマチを発症、要介護5で車椅子生活…直木賞作家・志茂田景樹〝86歳の姿〟に衝撃「凄い変化」「今でもおしゃれ！」「元気そうで良かった」【#OTTOプレーバック】 (西スポWEB OTTO!)](https://news.google.com/rss/articles/CBMijgFBVV95cUxNM1pzZVR3TlowaURPX1I1NEV2T0Y2Z1NQOHY0QzZsc3hFT3VxRGlWWGRTNm5ocGRVekhuRzFycjk5TXhsUjJlQUx2SmhRS1VxZWYzZ25YbjhXNzFkTklsVVNmaXBmcjIxRU1IbmZqNUloZTE4dm9TUXNoWU5BQWNHU3BIdmJRZzhiU3k1YVFB?oc=5)
+### [【イチ推し2026】「面影が全然無い」9年前にリウマチを発症、要介護5で車椅子生活…直木賞作家・志茂田景樹〝86歳の姿〟に衝撃「凄い変化」「今でもおしゃれ！」「元気そうで良かった」【#OTTOプレーバック】（西スポWEB OTTO!）](https://news.google.com/rss/articles/CBMif0FVX3lxTE54cGRWRFZOMDhfUHJ3a0NKRGtkeHdwVEtWUGoyOUhQSUV2LUJJODFVbVVmNHBwNEN3TzNBRExwQldvbU51NWZFV0g3b0FHOTZWVFVKOW02ZW9GVTF2NXhuNWFDWGRHWHdiVmNkUy1rNWJRX2RBRTNjXzh5MEVvVFk?oc=5)
 
 2026-12-26 <span class="news-indication-tag">リウマチ</span>
 
 <span class="news-basis">対応：「リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNM1pzZVR3TlowaURPX1I1NEV2T0Y2Z1NQOHY0QzZsc3hFT3VxRGlWWGRTNm5ocGRVekhuRzFycjk5TXhsUjJlQUx2SmhRS1VxZWYzZ25YbjhXNzFkTklsVVNmaXBmcjIxRU1IbmZqNUloZTE4dm9TUXNoWU5BQWNHU3BIdmJRZzhiU3k1YVFB?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE54cGRWRFZOMDhfUHJ3a0NKRGtkeHdwVEtWUGoyOUhQSUV2LUJJODFVbVVmNHBwNEN3TzNBRExwQldvbU51NWZFV0g3b0FHOTZWVFVKOW02ZW9GVTF2NXhuNWFDWGRHWHdiVmNkUy1rNWJRX2RBRTNjXzh5MEVvVFk?oc=5)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE54cGRWRFZOMDhfUHJ3a0NKRGtkeHdwVEtWUGoyOUhQSUV2LUJJODFVbVVmNHBwNEN3TzNBRExwQldvbU51NWZFV0g3b0FHOTZWVFVKOW02ZW9GVTF2NXhuNWFDWGRHWHdiVmNkUy1rNWJRX2RBRTNjXzh5MEVvVFk?oc=5)
 
 ---
 
@@ -280,6 +280,16 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
 
 出典: [PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RSEJhZ2xWektnRFBJOENwQ0E4aWxCRTdkNkljLXRGUU9BdW1WYV93bEJjODRTR2xyc1RrUXQxc3gxTW5ZN20tbmNhNFFWdmM?oc=5)
+
+---
+
+### [いまからサイエンス【痛みがなくなる？】世界初の技術で関節炎などの痛みが消える？](https://news.google.com/rss/articles/CBMikwFBVV95cUxObDRoeG9IX0N4ZjBYc2dHMWN6RHhiZWpVbjNrOTJrUURTeTJYWF9JZHlOeG1QR1BkbzZvNkMtZmZqSkkxUWFKbmZ3X0c5STFuc3paeHFESTRoVzgyVkxhWVRWTllUaVIzbTd2ZDRUNDRHRDNsWlBKM3lzTEhCNEVoWFZqWEZ4QkZQLUZUU3lGb1NtNlU?oc=5)
+
+2026-12-23 <span class="news-indication-tag">関節炎</span>
+
+<span class="news-basis">対応：「関節炎」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
+
+出典: [www.tv-tokyo.co.jp](https://news.google.com/rss/articles/CBMikwFBVV95cUxObDRoeG9IX0N4ZjBYc2dHMWN6RHhiZWpVbjNrOTJrUURTeTJYWF9JZHlOeG1QR1BkbzZvNkMtZmZqSkkxUWFKbmZ3X0c5STFuc3paeHFESTRoVzgyVkxhWVRWTllUaVIzbTd2ZDRUNDRHRDNsWlBKM3lzTEhCNEVoWFZqWEZ4QkZQLUZUU3lGb1NtNlU?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
 
 出典: [西スポWEB OTTO!](https://news.google.com/rss/articles/CBMiX0FVX3lxTE54ZHBGMF9mclJGdFZ5VjYyaF9qM1pwZ1pSZTdQQjJlOElvWnFlRzZ6OFowQnhBelpjMXpoWWlpMEkxQTVhNTBYVy1TSUhEQlBIRUVrMTdBYXU2YWJvWTBR?oc=5)
-
----
-
-### [放置すると「心筋梗塞」「脳卒中」のリスクも 睡眠時無呼吸症候群と体重管理の関係を解説](https://news.google.com/rss/articles/CBMiXEFVX3lxTE81OHQ4VW5keEdBMWpEVzdtbVpnZmh5Y1N2dVk0Ml9jWVk4d09jQnlIOU41VThITE5OMXRwbjlPeWRndVkyU1VMdGV2YjFoYlozbjF2Q3hYdFpFX2Vm?oc=5)
-
-2026-12-11 <span class="news-indication-tag">心筋梗塞</span>
-
-<span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
-
-出典: [メディカルドック](https://news.google.com/rss/articles/CBMiXEFVX3lxTE81OHQ4VW5keEdBMWpEVzdtbVpnZmh5Y1N2dVk0Ml9jWVk4d09jQnlIOU41VThITE5OMXRwbjlPeWRndVkyU1VMdGV2YjFoYlozbjF2Q3hYdFpFX2Vm?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ザイザルシロップ０．０５％（選） に関する健康ニュース。予測適応症 3 件。"
 permalink: /news/cetirizine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-29
 ---
 
 # ザイザルシロップ０．０５％（選） 関連ニュース
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-21
 
 ### [レボセチリジン塩酸塩シロップ0.05%「サワイ」の基本情報（薬効分類・副作用・添付文書など）｜日経メディカル処方薬事典](https://news.google.com/rss/articles/CBMie0FVX3lxTE5XN3lzOGtueWg2TWlaVk0ycC1yc2JEbU1NZW5ycklNbzNNeTYtNnZ4dDRnMThKUmYyS0VrR0ozajh2RG96N3ROaG04WjFUdFh0NHc3ZERyQzM3M1VoQU1mTVlRcVE1OFhheGxQSllxbHZOZWliV0xBZTJhMA?oc=5)
 
-2026-12-18 <span class="news-drug-tag">セチリジン塩酸塩１０ｍｇ錠</span>
+2026-12-23 <span class="news-drug-tag">セチリジン塩酸塩１０ｍｇ錠</span>
 
 <span class="news-basis">対応：「セチリジン塩酸塩」→ ニュースが本剤に言及</span>
 

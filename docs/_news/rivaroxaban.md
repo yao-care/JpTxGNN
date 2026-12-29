@@ -68,13 +68,13 @@ last_modified_at: 2026-12-29
 
 ---
 
-### [【イチ推し2026】「面影が全然無い」9年前にリウマチを発症、要介護5で車椅子生活…直木賞作家・志茂田景樹〝86歳の姿〟に衝撃「凄い変化」「今でもおしゃれ！」「元気そうで良かった」【#OTTOプレーバック】 (西スポWEB OTTO!)](https://news.google.com/rss/articles/CBMijgFBVV95cUxNM1pzZVR3TlowaURPX1I1NEV2T0Y2Z1NQOHY0QzZsc3hFT3VxRGlWWGRTNm5ocGRVekhuRzFycjk5TXhsUjJlQUx2SmhRS1VxZWYzZ25YbjhXNzFkTklsVVNmaXBmcjIxRU1IbmZqNUloZTE4dm9TUXNoWU5BQWNHU3BIdmJRZzhiU3k1YVFB?oc=5)
+### [【イチ推し2026】「面影が全然無い」9年前にリウマチを発症、要介護5で車椅子生活…直木賞作家・志茂田景樹〝86歳の姿〟に衝撃「凄い変化」「今でもおしゃれ！」「元気そうで良かった」【#OTTOプレーバック】（西スポWEB OTTO!）](https://news.google.com/rss/articles/CBMif0FVX3lxTE54cGRWRFZOMDhfUHJ3a0NKRGtkeHdwVEtWUGoyOUhQSUV2LUJJODFVbVVmNHBwNEN3TzNBRExwQldvbU51NWZFV0g3b0FHOTZWVFVKOW02ZW9GVTF2NXhuNWFDWGRHWHdiVmNkUy1rNWJRX2RBRTNjXzh5MEVvVFk?oc=5)
 
 2026-12-26 <span class="news-indication-tag">リウマチ</span>
 
 <span class="news-basis">対応：「リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNM1pzZVR3TlowaURPX1I1NEV2T0Y2Z1NQOHY0QzZsc3hFT3VxRGlWWGRTNm5ocGRVekhuRzFycjk5TXhsUjJlQUx2SmhRS1VxZWYzZ25YbjhXNzFkTklsVVNmaXBmcjIxRU1IbmZqNUloZTE4dm9TUXNoWU5BQWNHU3BIdmJRZzhiU3k1YVFB?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE54cGRWRFZOMDhfUHJ3a0NKRGtkeHdwVEtWUGoyOUhQSUV2LUJJODFVbVVmNHBwNEN3TzNBRExwQldvbU51NWZFV0g3b0FHOTZWVFVKOW02ZW9GVTF2NXhuNWFDWGRHWHdiVmNkUy1rNWJRX2RBRTNjXzh5MEVvVFk?oc=5)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE54cGRWRFZOMDhfUHJ3a0NKRGtkeHdwVEtWUGoyOUhQSUV2LUJJODFVbVVmNHBwNEN3TzNBRExwQldvbU51NWZFV0g3b0FHOTZWVFVKOW02ZW9GVTF2NXhuNWFDWGRHWHdiVmNkUy1rNWJRX2RBRTNjXzh5MEVvVFk?oc=5)
 
 ---
 
@@ -85,6 +85,16 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
 
 出典: [TVer](https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yd2dYWkw5SmduUFdWY0ZpeTdqMWtVNWYxbUFnRHZNVnlDd0V4S3Ntd19pellDSl9TQXlUTGJBb0xORDJPdG81VXBUZw?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1dzQtVVR3RkdmSXMwWVhKeThWZW5WdHBNajJEMERwVzAzRExQU3JDUEZZTC1aX2w5WkVuazJ5cjFuLU85UXdxb3FOYm41bTExUFdvM1JiaFdISkxYSXc?oc=5)
+
+---
+
+### [いまからサイエンス【痛みがなくなる？】世界初の技術で関節炎などの痛みが消える？](https://news.google.com/rss/articles/CBMikwFBVV95cUxObDRoeG9IX0N4ZjBYc2dHMWN6RHhiZWpVbjNrOTJrUURTeTJYWF9JZHlOeG1QR1BkbzZvNkMtZmZqSkkxUWFKbmZ3X0c5STFuc3paeHFESTRoVzgyVkxhWVRWTllUaVIzbTd2ZDRUNDRHRDNsWlBKM3lzTEhCNEVoWFZqWEZ4QkZQLUZUU3lGb1NtNlU?oc=5)
+
+2026-12-23 <span class="news-indication-tag">関節炎</span>
+
+<span class="news-basis">対応：「関節炎」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
+
+出典: [www.tv-tokyo.co.jp](https://news.google.com/rss/articles/CBMikwFBVV95cUxObDRoeG9IX0N4ZjBYc2dHMWN6RHhiZWpVbjNrOTJrUURTeTJYWF9JZHlOeG1QR1BkbzZvNkMtZmZqSkkxUWFKbmZ3X0c5STFuc3paeHFESTRoVzgyVkxhWVRWTllUaVIzbTd2ZDRUNDRHRDNsWlBKM3lzTEhCNEVoWFZqWEZ4QkZQLUZUU3lGb1NtNlU?oc=5)
 
 ---
 
@@ -525,16 +535,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「痛風」→ 予測適応症「痛風 (gout)」（L5）</span>
 
 出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiggFBVV95cUxQVFhaRVdqV0k5MTRBTUV1X0RWTi1iUm1Db0UyXzVhc3NxSHFLSzRNWlFkaGNpYm44bmRUVTQxRmdiUGFtQ2VjQ3U1aUFMSDFfV0RicThKRXBCbk03VUxzaVJsS1hJZnFQaEVYQndZalRIbDc5RUx4bzEwZHZINWdpNW9R0gGCAUFVX3lxTFBUWFpFV2pXSTkxNEFNRXVfRFZOLWJSbUNvRTJfNWFzc3FIcUtLNE1aUWRoY2libjhuZFRVNDFGZ2JQYW1DZWNDdTVpQUxIMV9XRGJxOEpFcEJuTTdVTHNpUmxLWElmcVBoRVhCd1lqVEhsNzlFTHhvMTBkdkg1Z2k1b1E?oc=5) · [マネーポストWEB](https://news.google.com/rss/articles/CBMiR0FVX3lxTE54eTdJS0pIOVhBNmN1T2lPUHNUUkh1QVZrMnE5YnItZ1p0RUQzRERyTW5JMnJ3SHVWMDY5dWdhcEJ4Y1RNRGVZ?oc=5)
-
----
-
-### [韓国のPenitrium Bio、リウマチ事業権を返還し抗がん剤に集中…CnPharmから30億ウォン（約3.6億円）で技術導入 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE11SnY2eWZoZmc3NDNEbHRaZ0RXLU1URTQ3LUVKdFk1eWxobnNXaHFmOGhpTjFYc2lPR05SNndwRklRc29uUkV1cUh2YXg2d2g5UjM3Z0RaR2RiaWxGb0pSeU14RzAtRGFWbUt4WkFqZ3ZjYk1y?oc=5)
-
-2026-12-11 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">リウマチ</span>
-
-<span class="news-basis">対応：「リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
-
-出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE11SnY2eWZoZmc3NDNEbHRaZ0RXLU1URTQ3LUVKdFk1eWxobnNXaHFmOGhpTjFYc2lPR05SNndwRklRc29uUkV1cUh2YXg2d2g5UjM3Z0RaR2RiaWxGb0pSeU14RzAtRGFWbUt4WkFqZ3ZjYk1y?oc=5)
 
 ---
 

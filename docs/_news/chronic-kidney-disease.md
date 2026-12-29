@@ -3,9 +3,9 @@ layout: default
 title: "慢性腎臓病 (chronic kidney disease) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "慢性腎臓病 (chronic kidney disease) に関する健康ニュース。ニュース 12 件、関連医薬品 1 件。"
+description: "慢性腎臓病 (chronic kidney disease) に関する健康ニュース。ニュース 13 件、関連医薬品 1 件。"
 permalink: /news/chronic-kidney-disease/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # 慢性腎臓病 (chronic kidney disease) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="慢性腎臓病 (chronic kidney disease) に関するニュースは？">
-<strong>慢性腎臓病 (chronic kidney disease)</strong> には現在 <strong>12 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>慢性腎臓病 (chronic kidney disease)</strong> には現在 <strong>13 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## 関連ニュース（12 件）
+## 関連ニュース（13 件）
+
+### [新しい技術は、慢性腎臓病患者にとってより多くの機会をもたらす。](https://news.google.com/rss/articles/CBMikAFBVV95cUxOU1ZQZ3hrVjkzNklPTkx2X09lTnFieTFyVkRnUVBfVDhrU3d0Y3RUSmE0dllMb3FpeW45TjlEdk1RRFpXaTVqdU9RVU5xbmswRWFLeGdNZ0pudE83b0tfMzVEOUZBMEM1dTFCQ3ZZWFY0b1lob28yOWdfVnNIVzY0eEd1bnpyZ21NSWlrQ01rSGY?oc=5)
+
+2026-12-29
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxOU1ZQZ3hrVjkzNklPTkx2X09lTnFieTFyVkRnUVBfVDhrU3d0Y3RUSmE0dllMb3FpeW45TjlEdk1RRFpXaTVqdU9RVU5xbmswRWFLeGdNZ0pudE83b0tfMzVEOUZBMEM1dTFCQ3ZZWFY0b1lob28yOWdfVnNIVzY0eEd1bnpyZ21NSWlrQ01rSGY?oc=5)
+
+---
+
+### [ファーマシティは、国際的に標準化されたソリューションをベトナムにもたらし、2型糖尿病に関連する慢性腎臓病患者の心臓と腎臓の機能を同時に保護することを支援します。](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNXZJRzhaZFNrVHdKNGZIM3ZrZ21TcER1cDNWTWN1V3JITnFzS3pyTURDcXpGcV9ITE95X1F1Z1Zjd0lScDBlblBHXzhQaVFDNGFtMHV3SkNkc21NeXRyQmtBREV3LXF0RTBPenRscFVlOHpZZC1ZZndxUmYtcXVqSU5KbDNaek9fNTJsTThRd0lYeTBLSU5peTYtX29zTWNGNGg2RGxaaHFud0JORGxlTWowU2J6M2NOZ1hDY3JFdTZWaVd4OHlocFh6RWtJTW85WERnOGtYMjZ5SmNGdmJhNjJXRTNCdXRsN2FsMWNscGF2VVROSUxoUg?oc=5)
+
+2026-12-28
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNXZJRzhaZFNrVHdKNGZIM3ZrZ21TcER1cDNWTWN1V3JITnFzS3pyTURDcXpGcV9ITE95X1F1Z1Zjd0lScDBlblBHXzhQaVFDNGFtMHV3SkNkc21NeXRyQmtBREV3LXF0RTBPenRscFVlOHpZZC1ZZndxUmYtcXVqSU5KbDNaek9fNTJsTThRd0lYeTBLSU5peTYtX29zTWNGNGg2RGxaaHFud0JORGxlTWowU2J6M2NOZ1hDY3JFdTZWaVd4OHlocFh6RWtJTW85WERnOGtYMjZ5SmNGdmJhNjJXRTNCdXRsN2FsMWNscGF2VVROSUxoUg?oc=5)
+
+---
 
 ### [「便秘と下痢」の両方がある人は“慢性腎臓病”のリスクが約1.24倍 なりやすい人の特徴を医師が解説（メディカルドック）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9xOHVHTXdBR0s3RU0za0M4U2x3SHVxSWdlYkwtVHFyOVBkc3pnUFlUNllpMHN4OTYyZWJNbXlMMDR4ZmhhR05mMGlfbWFQb0pmT2x6YlBJYVd5VUZZd0daaWJFRFpTd1JyZjBISmFXQnYxekJzUU1lZkxtd2VKLWs?oc=5)
 
@@ -117,14 +133,6 @@ last_modified_at: 2026-12-28
 2026-12-01
 
 出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE5oNTR1X2VnZ2t0aGdoT09zZXdtMVVHQ3M2WlllTHNhS1ctN1hVSjFCN2tWOVh3N1BqWU5xdmJlaElzTVo3bHh4bUQ1V3BLeW1qM2Y3MmY0TkhSSm44X2VHdGc4RnJ1cXpnVUE?oc=5)
-
----
-
-### [慢性腎臓病を患う35歳の男性が、医師から食生活について注意を受けた。](https://news.google.com/rss/articles/CBMioAFBVV95cUxOZkJLVENFdXlEUTdwT2drbmFvdExzR0ZQdURfUUZEcWhTMi1oaGVjdU42R2QzM1pxOGhrQXd3WVoycTN4Y05fb2VLRGt1cjZUZDRQc051YnZxVEdqVHAwV3hraGZaS1BpZmNqTm5jMlpLUWlfaFg3UVhFWTZ1c3JpdUVubmdNU2QwSlU3blQ5OGdvZE51UXZ0UjhVNWdIR2tD?oc=5)
-
-2026-11-29
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxOZkJLVENFdXlEUTdwT2drbmFvdExzR0ZQdURfUUZEcWhTMi1oaGVjdU42R2QzM1pxOGhrQXd3WVoycTN4Y05fb2VLRGt1cjZUZDRQc051YnZxVEdqVHAwV3hraGZaS1BpZmNqTm5jMlpLUWlfaFg3UVhFWTZ1c3JpdUVubmdNU2QwSlU3blQ5OGdvZE51UXZ0UjhVNWdIR2tD?oc=5)
 
 ---
 

@@ -42,6 +42,16 @@ last_modified_at: 2026-12-29
 
 ## 関連ニュース（50 件）
 
+### [小さくて痛みのないしこりから、男性は陰茎癌であることが判明した。](https://news.google.com/rss/articles/CBMilwFBVV95cUxQTWQ0TGpuMjFycm44N2RldVV5OFZBVTZJRWVZcDVwQlhaaV9iQTN3clY2eElJUFplWTZmNVVPTzNCR0FPMDJwVV9GV0JVN2NVSS1icmZXcy1GT2ZfdmFmWmU2QmVQaWJlLTNiSjBtYXhKRnhqWVVxQ2ZjWS1yWlRWSVBEQ0dsbXpqcVhua0JpMUdlUU1LUzRv?oc=5)
+
+2026-12-29 <span class="news-indication-tag">癌</span>
+
+<span class="news-basis">対応：「癌」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L1）、予測適応症「原発性肺リンパ腫 (primary pulmonary lymphoma)」（L4）、予測適応症「肺芽腫 (pulmonary blastoma)」（L3）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQTWQ0TGpuMjFycm44N2RldVV5OFZBVTZJRWVZcDVwQlhaaV9iQTN3clY2eElJUFplWTZmNVVPTzNCR0FPMDJwVV9GV0JVN2NVSS1icmZXcy1GT2ZfdmFmWmU2QmVQaWJlLTNiSjBtYXhKRnhqWVVxQ2ZjWS1yWlRWSVBEQ0dsbXpqcVhua0JpMUdlUU1LUzRv?oc=5)
+
+---
+
 ### [「聴神経腫瘍」大きくなると顔にしびれ、歩行困難も…大きさ、症状に応じ治療法選択（読売新聞（ヨミドクター））](https://news.google.com/rss/articles/CBMif0FVX3lxTE1XdGl5RGpGOHFfVjZ2WDAwUllRa1hhdWd0UUpELVhlWHRCOXMyeDVlQ2VfMGtPbWRnLWRIaG1yaWV1NnN0OW40dUJobGJHRnR1TlVMeERpMUd6Rm9TeVVzU18zRGJNWjFVckt1OV9DYkhpVmx2ZEhKb01xa0toMFU?oc=5)
 
 2026-12-29 <span class="news-indication-tag">腫瘍</span>
@@ -58,7 +68,7 @@ last_modified_at: 2026-12-29
 
 <span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L1）、予測適応症「原発性肺リンパ腫 (primary pulmonary lymphoma)」（L4）、予測適応症「肺芽腫 (pulmonary blastoma)」（L3）；「乳がん」→ 既存の適応症</span>
 
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/bc3d2e37eca9b8a77409be2717fb51ace221404b?source=rss) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFAwWEJaUTVPNGdGWnNGcDUtNlFmNjE5Q2tvNTZXbXR4WGlhRllUNVNKak5VYk9PZW1XcFM4aGxBWWhScU5jVkhybHNacUhPYmh4Wk80bUpiTXlsVnpMVnZaZC1fYzZsR0RtaWhvR280ZmxqRUU3UXU3cklxRUdUTDg?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOS01LaHhBYVFvRGZRWkx5ZFVnUkhKUVM2Q0VRUWpUeklHbG8zN2lZNzM4Y1h3TVp0ZDVVZUZmZXZMRDVJUU12Wnk5ZkxHeVg5d0hrZG5xOVoxWmczcmxvOTByeGVNUndDeDBPS3lrTzl1ZDZDOGFweDJsbExFMzhHVS1BLV85djRRRkx0WU5n?oc=5)
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/bc3d2e37eca9b8a77409be2717fb51ace221404b?source=rss)
 
 ---
 
@@ -219,6 +229,16 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L1）、予測適応症「原発性肺リンパ腫 (primary pulmonary lymphoma)」（L4）、予測適応症「肺芽腫 (pulmonary blastoma)」（L3）</span>
 
 出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/583310cac5ad01388ac494998c224cd89879629d?source=rss)
+
+---
+
+### [癌と診断された19歳の少年が、家族全員を涙させるような言葉を口にした。](https://news.google.com/rss/articles/CBMimgFBVV95cUxPUjBmV2pPZUttejNGRGtuem1Qdy1QeWZHd3JPOWRiVDhxYXBQMFRZWjRnTThmZUhyWndjWHk2QkI2UEI2U2c0ZU5uX29BdUN2Y2xlNllaZUFXY1hWcTB6ZG1MZVR5VC1haU4wN2RTY2RhMHo4Vm12WnBTOV9QNFZ5RlVBSWdPdGFuN0NmQTRyV2RQejBZd19XUmdn?oc=5)
+
+2026-12-28 <span class="news-indication-tag">癌</span>
+
+<span class="news-basis">対応：「癌」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L1）、予測適応症「原発性肺リンパ腫 (primary pulmonary lymphoma)」（L4）、予測適応症「肺芽腫 (pulmonary blastoma)」（L3）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPUjBmV2pPZUttejNGRGtuem1Qdy1QeWZHd3JPOWRiVDhxYXBQMFRZWjRnTThmZUhyWndjWHk2QkI2UEI2U2c0ZU5uX29BdUN2Y2xlNllaZUFXY1hWcTB6ZG1MZVR5VC1haU4wN2RTY2RhMHo4Vm12WnBTOV9QNFZ5RlVBSWdPdGFuN0NmQTRyV2RQejBZd19XUmdn?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [東洋経済オンライン](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WMDFvWnVkVlI3MGQ2MWtHNEJ4NnRsdktqLTdZUWZNX2NSYkplbkdUSnhzQVNIc0ViQTdsTC1GdDlsWkQzODlWdnBvTGZ2NUJEc2M2V2Izbw?oc=5)
-
----
-
-### [松本人志、「やっぱ笑いはええなあ」“大腸の腫瘍“発見で気付き「自分にも…」](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9pb0FnVjhVTFBHeWdGZGNCWXB3eEo5enBkQjBtelF0UkNjVWFneU5iOEpGWFRrUk1OYlM1R0VGbm01aDk3alJsVFkydkJFZklZUjg3NFBXWWdGaVYyZVZnNWhhdw?oc=5)
-
-2026-12-26 <span class="news-indication-tag">腫瘍</span>
-
-<span class="news-basis">対応：「腫瘍」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L1）、予測適応症「原発性肺リンパ腫 (primary pulmonary lymphoma)」（L4）、予測適応症「肺芽腫 (pulmonary blastoma)」（L3）</span>
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9pb0FnVjhVTFBHeWdGZGNCWXB3eEo5enBkQjBtelF0UkNjVWFneU5iOEpGWFRrUk1OYlM1R0VGbm01aDk3alJsVFkydkJFZklZUjg3NFBXWWdGaVYyZVZnNWhhdw?oc=5)
-
----
-
-### [がんによくある誤解と迷信：インフォデミック／上 重要情報、得にくく＝勝俣範之](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSSFBjOGZJd3ZkR1FYenRaekp4RFZWcXYwWGNxTEJwX1RSQ1pCSTdfS0tNeE5LVzRYcXpZdkJqVGx1OUFsRXFidXlQc1JlT1BsM29vdmp5RTVnZjZGNjVReXh6WkM2MXow?oc=5)
-
-2026-12-26 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L1）、予測適応症「原発性肺リンパ腫 (primary pulmonary lymphoma)」（L4）、予測適応症「肺芽腫 (pulmonary blastoma)」（L3）</span>
-
-出典: [毎日新聞](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSSFBjOGZJd3ZkR1FYenRaekp4RFZWcXYwWGNxTEJwX1RSQ1pCSTdfS0tNeE5LVzRYcXpZdkJqVGx1OUFsRXFidXlQc1JlT1BsM29vdmp5RTVnZjZGNjVReXh6WkM2MXow?oc=5)
 
 ---
 

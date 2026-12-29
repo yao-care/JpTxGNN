@@ -43,6 +43,16 @@ last_modified_at: 2026-12-29
 
 ## 関連ニュース（50 件）
 
+### [特定の症状がない人については、糖尿病スクリーニングの対象年齢を35歳に引き下げる。](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZGktSlFNQ1dWX2JWRmpPdmcwRkdnb0lXOTJWRnVMRHlIS19Mc3FXcW5IRENQZWFmSHNqYkVQQS0ycS12R2Z4cHpkVVphZGtXU3FFMUtEbFFoQ09MZWp4WWM1dmdPT2JwZ0QwMXlWWkMzbWJydk1xOE9TRVc1R2lHNUZEVzN0bEtuc1dONS1wNEZiYVN3c0pDWklQLWdfWXVSaENoWXlDODY4UQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZGktSlFNQ1dWX2JWRmpPdmcwRkdnb0lXOTJWRnVMRHlIS19Mc3FXcW5IRENQZWFmSHNqYkVQQS0ycS12R2Z4cHpkVVphZGtXU3FFMUtEbFFoQ09MZWp4WWM1dmdPT2JwZ0QwMXlWWkMzbWJydk1xOE9TRVc1R2lHNUZEVzN0bEtuc1dONS1wNEZiYVN3c0pDWklQLWdfWXVSaENoWXlDODY4UQ?oc=5)
+
+---
+
 ### [糖尿病を患う高齢者におけるデング熱：注意すべき4つのリスク。](https://news.google.com/rss/articles/CBMilwFBVV95cUxQV2duUkZubFZuRWJBbDRDLURnUUszWjNSZ25ueW5WVjdJWm5zbWhmMDJfaVdsa1lxQkhmMDlSRXhiSVpueG5TQThVeEZNazZfZVFzQjdGWF9lMDZVeHpiU0JSMDlSOWp1NFd4R2NDOW83STVITlM1Y2lWNXIyRmNaNTN5bE1lVWJlVXVldHVBMnUwaFA2eUdr?oc=5)
 
 2026-12-29 <span class="news-indication-tag">糖尿病</span>
@@ -60,6 +70,16 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「2型糖尿病」→ 既存の適応症</span>
 
 出典: [Olive Oil Times](https://news.google.com/rss/articles/CBMiswFBVV95cUxNN1h1MnJ6aVlaRVNSck5tWXg2OGZwT2d1NUpYeFVMR2l5ZW9RbTYzZ20wa2tlcHo3NU5FRWtFVEpzT0ptMHplR1g1dXRONVVxYU5Ib1FqSE9nTkVXQWRsXzkxbktSLVIzbjZpaEQtV1c3bHJLOGx0cGdodlpJa1hCN0NnZ3gwVDd4VmlOMU9Id0lrMm81Q2p1Z09YUDBySmhYZ05qb0FvOTl6YW82TmxSV240aw?oc=5)
+
+---
+
+### [ファーマシティは、国際的に標準化されたソリューションをベトナムにもたらし、2型糖尿病に関連する慢性腎臓病患者の心臓と腎臓の機能を同時に保護することを支援します。](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNXZJRzhaZFNrVHdKNGZIM3ZrZ21TcER1cDNWTWN1V3JITnFzS3pyTURDcXpGcV9ITE95X1F1Z1Zjd0lScDBlblBHXzhQaVFDNGFtMHV3SkNkc21NeXRyQmtBREV3LXF0RTBPenRscFVlOHpZZC1ZZndxUmYtcXVqSU5KbDNaek9fNTJsTThRd0lYeTBLSU5peTYtX29zTWNGNGg2RGxaaHFud0JORGxlTWowU2J6M2NOZ1hDY3JFdTZWaVd4OHlocFh6RWtJTW85WERnOGtYMjZ5SmNGdmJhNjJXRTNCdXRsN2FsMWNscGF2VVROSUxoUg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">2型糖尿病</span> <span class="news-indication-tag">慢性腎臓病</span>
+
+<span class="news-basis">対応：「2型糖尿病」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNXZJRzhaZFNrVHdKNGZIM3ZrZ21TcER1cDNWTWN1V3JITnFzS3pyTURDcXpGcV9ITE95X1F1Z1Zjd0lScDBlblBHXzhQaVFDNGFtMHV3SkNkc21NeXRyQmtBREV3LXF0RTBPenRscFVlOHpZZC1ZZndxUmYtcXVqSU5KbDNaek9fNTJsTThRd0lYeTBLSU5peTYtX29zTWNGNGg2RGxaaHFud0JORGxlTWowU2J6M2NOZ1hDY3JFdTZWaVd4OHlocFh6RWtJTW85WERnOGtYMjZ5SmNGdmJhNjJXRTNCdXRsN2FsMWNscGF2VVROSUxoUg?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [糖尿病リソースガイド](https://news.google.com/rss/articles/CBMia0FVX3lxTFBUZWRjOW4tVnJ0aWE5OUFIOU16MnlOMndidXp0YkJLY1VDdDYzV1p2eDhXS3VsY01TQmpXeTJFRzlXYS1VZUNaQUsyMnpMcU5LQlRWbFpTaldFaFp6elJiMlZ5bkVCdno0WlhR?oc=5)
-
----
-
-### [ヘルシーに見えて実は危険？ 冬に食べ過ぎると“糖尿病リスクを高める”意外な食べ物ワースト3【専門医が解説】（オトナンサー）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZUs1RHdCQjlyMEM4Um9sR0hGU040R3lvR2thZC1OZ0JpTFdmblhpOUI3elptMndEdDRVMmdRYXQ3ZjB0NThpdzQ0bzMtWUhxNkRJNGtRaXJnb3p6RW03ekRpV0FKb0w4TFR0QWwyOXp6RXJjZFFzdjI5ZkJybmdIVUdOc25hR3p3?oc=5)
-
-2026-12-08 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZUs1RHdCQjlyMEM4Um9sR0hGU040R3lvR2thZC1OZ0JpTFdmblhpOUI3elptMndEdDRVMmdRYXQ3ZjB0NThpdzQ0bzMtWUhxNkRJNGtRaXJnb3p6RW03ekRpV0FKb0w4TFR0QWwyOXp6RXJjZFFzdjI5ZkJybmdIVUdOc25hR3p3?oc=5)
-
----
-
-### [2型糖尿病がアルツハイマー病のリスク増大と関連](https://news.google.com/rss/articles/CBMia0FVX3lxTE9KUGRSbDRkWW9acUdCd25Kd3NyLXZRRGVGOXliUW5UdVM1bF9lVzh5bUZOZEJCdEtuM0EzM0RsSjRnY0FmVVVCUWVHa3czdkNDam1qUlZLVjVJR2ZvX0JweTFNQXozQ0xsY09n?oc=5)
-
-2026-12-07 <span class="news-indication-tag">アルツハイマー病</span> <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">2型糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症；「2型糖尿病」→ 既存の適応症</span>
-
-出典: [糖尿病リソースガイド](https://news.google.com/rss/articles/CBMia0FVX3lxTE9KUGRSbDRkWW9acUdCd25Kd3NyLXZRRGVGOXliUW5UdVM1bF9lVzh5bUZOZEJCdEtuM0EzM0RsSjRnY0FmVVVCUWVHa3czdkNDam1qUlZLVjVJR2ZvX0JweTFNQXozQ0xsY09n?oc=5)
 
 ---
 

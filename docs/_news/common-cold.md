@@ -41,6 +41,14 @@ last_modified_at: 2026-12-29
 
 ## 関連ニュース（50 件）
 
+### [アレクサンドル・ロゴベテ氏は責任と連帯を呼びかけ、インフルエンザや風邪の症状がある人に対し、感染しやすい人々との濃厚接触を避けるよう勧めました](https://news.google.com/rss/articles/CBMivAFBVV95cUxQazV0b1F6dVdIeFNtQTV2dENVb2RHZkdXOUZQVW1lX01URm9qanNMQzR6Unc2ZlpiSnVVemg0Zy1CNTJybVg3aGZEdkZkbTB4SUxVNjdOM0hUbVdZNF9pRW4tc042UnV1SE9mZDZpb3g5U2ZRTGRTSXVmR2l3VjJtMjVXMXdWWDJ5bnhnZ25nVHItOF85RTVmdHpYWE1vSWd4cUVndnkycENLMzdCZC1BRkVIN2pJSUNlbEdUZA?oc=5)
+
+2026-12-28
+
+出典: [Informat.ro](https://news.google.com/rss/articles/CBMivAFBVV95cUxQazV0b1F6dVdIeFNtQTV2dENVb2RHZkdXOUZQVW1lX01URm9qanNMQzR6Unc2ZlpiSnVVemg0Zy1CNTJybVg3aGZEdkZkbTB4SUxVNjdOM0hUbVdZNF9pRW4tc042UnV1SE9mZDZpb3g5U2ZRTGRTSXVmR2l3VjJtMjVXMXdWWDJ5bnhnZ25nVHItOF85RTVmdHpYWE1vSWd4cUVndnkycENLMzdCZC1BRkVIN2pJSUNlbEdUZA?oc=5)
+
+---
+
 ### [風邪だと思っていたら… 38歳でバセドウ病と診断された夫へ、妻はどう対応した？【著者インタビュー】(ダ・ヴィンチWeb)](https://news.yahoo.co.jp/articles/39889a8a9acbc4f42e252ccbac4dd045c8f658b2?source=rss)
 
 2026-12-27
@@ -81,11 +89,11 @@ last_modified_at: 2026-12-29
 
 ---
 
-### [【闘病】おたふく風邪だと思った頬の腫れ 正体は咬筋に発生した希少がん『滑膜肉腫』（メディカルドック）](https://news.google.com/rss/articles/CBMif0FVX3lxTFA2Q2JzcjJiY3N4blNUQXFSQ1hKX3VhZnhTZ1NfNlNRa2VES3MyLVJRVUtHMHB1RTJ5STJicFlDUjlQSU9hMmM1MzF3cW52S0JReklGNmNSajVYRDA5NlQtbEpyNUpTQmFHeThJN2lacGZVakdaNVVSVWU5dWs4UFU?oc=5)
+### [【闘病】おたふく風邪だと思った頬の腫れ 正体は咬筋に発生した希少がん『滑膜肉腫』（メディカルドック）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSkdkWWtsc3dtVENGaGtGMkFEZkNQOUx1TFVGT1MtS0o2aFJHNHpMMGdST1kwNlJkUHdEWEoyTlNLYzB3ZmNDMXl0dHZuYzltemlnc3MyOXgwd1lmMVgzMUxIellZbF9qcUR0Q2t5Mi1UVlJTU2JfaURRSnZjeVdlaENhQ05oRzZZ?oc=5)
 
 2026-12-26
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFA2Q2JzcjJiY3N4blNUQXFSQ1hKX3VhZnhTZ1NfNlNRa2VES3MyLVJRVUtHMHB1RTJ5STJicFlDUjlQSU9hMmM1MzF3cW52S0JReklGNmNSajVYRDA5NlQtbEpyNUpTQmFHeThJN2lacGZVakdaNVVSVWU5dWs4UFU?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/9f252d05fe45771c99b522aba6e68e6d5d86fa0c?source=rss)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSkdkWWtsc3dtVENGaGtGMkFEZkNQOUx1TFVGT1MtS0o2aFJHNHpMMGdST1kwNlJkUHdEWEoyTlNLYzB3ZmNDMXl0dHZuYzltemlnc3MyOXgwd1lmMVgzMUxIellZbF9qcUR0Q2t5Mi1UVlJTU2JfaURRSnZjeVdlaENhQ05oRzZZ?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/9f252d05fe45771c99b522aba6e68e6d5d86fa0c?source=rss)
 
 ---
 
@@ -430,14 +438,6 @@ last_modified_at: 2026-12-29
 2026-12-15
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9ncE1lblJrY1hrRHJXdkEwMUNlUE1tSXBoSUlQVEhfM0xTeEF2T2VUdXo2T1otNDVnNjYzSU1MRVJkSGVXMTNVTENNMVFmY016MUJhWnRCZWlHblBiTURNTnFsdkdmVTJFbUktbXBIUmVzOTFZNms0MjRkSGo5dWs?oc=5)
-
----
-
-### [＜画像4 / 4＞Negicco×ヒャダイン！かぜ薬CMの“あるある”を盛り込んだMVが公開！](https://news.google.com/rss/articles/CBMiakFVX3lxTE5uSHg0T296UGV1U1lIYzJOYzNCcXhJTklyeEhmRi1QRVU3Z0ZWeFhIYlQxdTBiUl9pcHVDNmhLbURRZkxDUUNsbFFUTUtGOG92QlozeXFub09ZZF9JTTFFajloWHYzRmRiSkE?oc=5)
-
-2026-12-15
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMiakFVX3lxTE5uSHg0T296UGV1U1lIYzJOYzNCcXhJTklyeEhmRi1QRVU3Z0ZWeFhIYlQxdTBiUl9pcHVDNmhLbURRZkxDUUNsbFFUTUtGOG92QlozeXFub09ZZF9JTTFFajloWHYzRmRiSkE?oc=5)
 
 ---
 

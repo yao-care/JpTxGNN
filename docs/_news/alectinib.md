@@ -43,6 +43,56 @@ last_modified_at: 2026-12-29
 
 ## 関連ニュース（50 件）
 
+### [歯の喪失は認知症の重要なリスク因子か――日本の高齢者約4万7,000人を追跡｜CareNet.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zcUtERk0ydkJRRkdmVUlseWhaNVdMTUxrNTgwdUZZR3NtSmlaZVZvYWN5VGVrYUk0Q0ZWV0I5Q0Z1TEQybGZ4ZTZVQ3F1RE55LTc4V2dXd2RLNjg?oc=5)
+
+2026-12-29 <span class="news-indication-tag">認知症</span>
+
+<span class="news-basis">対応：「認知症」→ 予測適応症「inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia」（L4）</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zcUtERk0ydkJRRkdmVUlseWhaNVdMTUxrNTgwdUZZR3NtSmlaZVZvYWN5VGVrYUk0Q0ZWV0I5Q0Z1TEQybGZ4ZTZVQ3F1RE55LTc4V2dXd2RLNjg?oc=5)
+
+---
+
+### [実践！認知症ケア研修会2027【福岡会場】](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vODVyWm9IdTg0cmVES3NHakRSc3RTVHlLOUZ6QlBiQkFRZ2M5ZVhFLTh1TkRmUHU0QzYyZXA5dEw0cjBtSWMtNGd4Znp1MWdqSXpsWFVucGY3enVKRy03VERQSjl1NlU?oc=5)
+
+2026-12-29 <span class="news-indication-tag">認知症</span>
+
+<span class="news-basis">対応：「認知症」→ 予測適応症「inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia」（L4）</span>
+
+出典: [PT-OT-ST.NET](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vODVyWm9IdTg0cmVES3NHakRSc3RTVHlLOUZ6QlBiQkFRZ2M5ZVhFLTh1TkRmUHU0QzYyZXA5dEw0cjBtSWMtNGd4Znp1MWdqSXpsWFVucGY3enVKRy03VERQSjl1NlU?oc=5)
+
+---
+
+### [小さくて痛みのないしこりから、男性は陰茎癌であることが判明した。](https://news.google.com/rss/articles/CBMilwFBVV95cUxQTWQ0TGpuMjFycm44N2RldVV5OFZBVTZJRWVZcDVwQlhaaV9iQTN3clY2eElJUFplWTZmNVVPTzNCR0FPMDJwVV9GV0JVN2NVSS1icmZXcy1GT2ZfdmFmWmU2QmVQaWJlLTNiSjBtYXhKRnhqWVVxQ2ZjWS1yWlRWSVBEQ0dsbXpqcVhua0JpMUdlUU1LUzRv?oc=5)
+
+2026-12-29 <span class="news-indication-tag">癌</span>
+
+<span class="news-basis">対応：「癌」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQTWQ0TGpuMjFycm44N2RldVV5OFZBVTZJRWVZcDVwQlhaaV9iQTN3clY2eElJUFplWTZmNVVPTzNCR0FPMDJwVV9GV0JVN2NVSS1icmZXcy1GT2ZfdmFmWmU2QmVQaWJlLTNiSjBtYXhKRnhqWVVxQ2ZjWS1yWlRWSVBEQ0dsbXpqcVhua0JpMUdlUU1LUzRv?oc=5)
+
+---
+
+### [認知症注射、年２８２万円 レカネマブ、自宅投与可に](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4NFhvb2ppX3h6ZUlSNEtzU1JaX0xTQkt1ekdXNXRYNjRLdTU2YURUenZqLUtCRHJsdVhXbzNTSnZ5aG45VmVERW1MemlkZUJkUm5IdkYycnNrM0FIaVllMjRsbTU?oc=5)
+
+2026-12-29 <span class="news-indication-tag">認知症</span>
+
+<span class="news-basis">対応：「認知症」→ 予測適応症「inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia」（L4）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4NFhvb2ppX3h6ZUlSNEtzU1JaX0xTQkt1ekdXNXRYNjRLdTU2YURUenZqLUtCRHJsdVhXbzNTSnZ5aG45VmVERW1MemlkZUJkUm5IdkYycnNrM0FIaVllMjRsbTU?oc=5)
+
+---
+
+### [「9×9は42」と自慢げに答え…認知症を疑っていた紅白歌手を襲った病、緊急手術で痛感した「転倒の怖さ」（CHANTO WEB）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9xRVRoa3h1MTlyQWtIemlVeVBWeFVRQzZBdXhmeTVQOGtoNkQ3eWxNUUw5aDNTc0pZNm5RWkZWVC13eVNrM1Q0ZjVJbUJhVE81bHdBSVByR1RTRFhNZnpXQUlUb2pRX3lpakxScmZBVTFIdHRfV2Y3TU9IUi1JVlk?oc=5)
+
+2026-12-29 <span class="news-indication-tag">認知症</span>
+
+<span class="news-basis">対応：「認知症」→ 予測適応症「inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia」（L4）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9xRVRoa3h1MTlyQWtIemlVeVBWeFVRQzZBdXhmeTVQOGtoNkQ3eWxNUUw5aDNTc0pZNm5RWkZWVC13eVNrM1Q0ZjVJbUJhVE81bHdBSVByR1RTRFhNZnpXQUlUb2pRX3lpakxScmZBVTFIdHRfV2Y3TU9IUi1JVlk?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNV09ZX0ItcEJlcndwVXFMNzBWd2t6dVRFazBfN3RrMGFsZ2lXYUhGT0x0TGJ3c2tGa2J6ZW9CSnZSSjVXVlhkZEhWeWtkMndiODA2OFpNNE9pQWM4UXhoSml1NGp4YmVJcGNHMmw5bHA0VFRCb255QWgtT0dKdTRVQjVNYWFoU2l1WWlETXNR?oc=5)
+
+---
+
 ### [「聴神経腫瘍」大きくなると顔にしびれ、歩行困難も…大きさ、症状に応じ治療法選択（読売新聞（ヨミドクター））](https://news.google.com/rss/articles/CBMif0FVX3lxTE1XdGl5RGpGOHFfVjZ2WDAwUllRa1hhdWd0UUpELVhlWHRCOXMyeDVlQ2VfMGtPbWRnLWRIaG1yaWV1NnN0OW40dUJobGJHRnR1TlVMeERpMUd6Rm9TeVVzU18zRGJNWjFVckt1OV9DYkhpVmx2ZEhKb01xa0toMFU?oc=5)
 
 2026-12-29 <span class="news-indication-tag">腫瘍</span>
@@ -59,7 +109,7 @@ last_modified_at: 2026-12-29
 
 <span class="news-basis">対応：「がん」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
 
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/bc3d2e37eca9b8a77409be2717fb51ace221404b?source=rss) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFAwWEJaUTVPNGdGWnNGcDUtNlFmNjE5Q2tvNTZXbXR4WGlhRllUNVNKak5VYk9PZW1XcFM4aGxBWWhScU5jVkhybHNacUhPYmh4Wk80bUpiTXlsVnpMVnZaZC1fYzZsR0RtaWhvR280ZmxqRUU3UXU3cklxRUdUTDg?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOS01LaHhBYVFvRGZRWkx5ZFVnUkhKUVM2Q0VRUWpUeklHbG8zN2lZNzM4Y1h3TVp0ZDVVZUZmZXZMRDVJUU12Wnk5ZkxHeVg5d0hrZG5xOVoxWmczcmxvOTByeGVNUndDeDBPS3lrTzl1ZDZDOGFweDJsbExFMzhHVS1BLV85djRRRkx0WU5n?oc=5)
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/bc3d2e37eca9b8a77409be2717fb51ace221404b?source=rss)
 
 ---
 
@@ -83,6 +133,16 @@ last_modified_at: 2026-12-29
 
 ---
 
+### [愛犬を飼えなくなったら? 24時間 手厚くケア 認知症や介護が必要な犬たちが穏やかな余生を過ごす ＜老犬ホーム物語＞前編 2026年注目の記事（RKK熊本放送）](https://news.google.com/rss/articles/CBMif0FVX3lxTE94eGtKdmJaRDJFZ25PUDktR3lYVFZWdUZOMkN4ZUFOcWYzaXZMeS1mRkhzRnBUcUJYdC1JWWdsalNkMHZ2OXFuVy1CQzBMT05lcDZndlJhQmZPYkk0MnE1ZzkyODlySGRJQVgwM1ZRbXdNdEU3MHUtUjVrVlM2Zkk?oc=5)
+
+2026-12-28 <span class="news-indication-tag">認知症</span>
+
+<span class="news-basis">対応：「認知症」→ 予測適応症「inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia」（L4）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE94eGtKdmJaRDJFZ25PUDktR3lYVFZWdUZOMkN4ZUFOcWYzaXZMeS1mRkhzRnBUcUJYdC1JWWdsalNkMHZ2OXFuVy1CQzBMT05lcDZndlJhQmZPYkk0MnE1ZzkyODlySGRJQVgwM1ZRbXdNdEU3MHUtUjVrVlM2Zkk?oc=5) · [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3TVBhdUJ2QlZaZjNUSFRpTmtZSldYUkFDLXBvM29qMFZkQXVTdzNla3kweDFDamxFQmxLR3RocVFOZVRYSTVKbWpRNHQ4ZTU5SmU2THRsUGhDdw?oc=5)
+
+---
+
 ### [口腔がん患者、術前の骨格筋量低値が予後不良と関連](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zbmR2TUZuWFo5UllEamFVdGc4SUlhVnIzeTA2Zml1RndJLUNkMUZDclR4dUp3cnhHRVAzcm0xQnBmZVFiRGJJMklrOHhlZF90UEdscktKS3l3dFU?oc=5)
 
 2026-12-28 <span class="news-indication-tag">がん</span>
@@ -100,6 +160,16 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「がん」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxPSlI5UU5TUThqLWNEd1JEbEVYdFRtSl9XQWlQdWJMSVVsYTl3VGFvVkthV1F6cURndGdndmtDdldYVGdlVzU1eXBlc0pPeG5vRGpCLVBmWjJ4NVFHUThocmQ4V2tBcTFPaWRWNC10OENKZzJHT3cwM3lGSVRMdTlWZ1kwZlE?oc=5)
+
+---
+
+### [【40代からできる認知症予防】 | 下畑 享良 | 文藝春秋PLUS](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ocjh4azZWazJLT21aTDVsQXVPemZCU1kyZ0JVLVdQM0NnNTUtVHhEaWJ4U0YtQW1zd0xDZXlpUkROWmNleEFrYlFUeEs5MTR5SktDNWgxUEkzNWs?oc=5)
+
+2026-12-28 <span class="news-indication-tag">認知症</span>
+
+<span class="news-basis">対応：「認知症」→ 予測適応症「inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia」（L4）</span>
+
+出典: [文春オンライン](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ocjh4azZWazJLT21aTDVsQXVPemZCU1kyZ0JVLVdQM0NnNTUtVHhEaWJ4U0YtQW1zd0xDZXlpUkROWmNleEFrYlFUeEs5MTR5SktDNWgxUEkzNWs?oc=5)
 
 ---
 
@@ -123,6 +193,26 @@ last_modified_at: 2026-12-29
 
 ---
 
+### [アルツハイマー病に伴う認知症市場―2026年～2034年の世界市場規模、シェア、動向および成長に関するレポート](https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1RjIwalcyX0JMWkRWNDhQVGZVQk5fLXBBbktqaVhmRGhZRUVKYVFBaTBZZy1JanA1dFBiTzNBYmNTV1Z3Z3Npa2toTTZsTWs?oc=5)
+
+2026-12-28 <span class="news-indication-tag">認知症</span> <span class="news-indication-tag">アルツハイマー病</span>
+
+<span class="news-basis">対応：「認知症」→ 予測適応症「inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia」（L4）；「アルツハイマー病」→ 予測適応症「inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia」（L4）</span>
+
+出典: [Newscast.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1RjIwalcyX0JMWkRWNDhQVGZVQk5fLXBBbktqaVhmRGhZRUVKYVFBaTBZZy1JanA1dFBiTzNBYmNTV1Z3Z3Npa2toTTZsTWs?oc=5)
+
+---
+
+### [「人の名前出てこない」タモリ 認知症の兆候は「全部ある」と吐露…『Mステ』卒業前から見せてきた“体調の異変”（女性自身）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1PZm0tZDFFTkpHQlNVOTZHZFVZTVZxbWFtSTZkTWY0eTBZcThFRWpKU2lCbnY2bkplUGRxU3loQXdLbFZvODBkQms2LWNrZ28xYkJzQ21BbGhfNkg5TE5xcjBOemdqZjVmN3lNWVdBWXdMb1lYbFFtWTNlVnMwOVE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">認知症</span>
+
+<span class="news-basis">対応：「認知症」→ 予測適応症「inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia」（L4）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1PZm0tZDFFTkpHQlNVOTZHZFVZTVZxbWFtSTZkTWY0eTBZcThFRWpKU2lCbnY2bkplUGRxU3loQXdLbFZvODBkQms2LWNrZ28xYkJzQ21BbGhfNkg5TE5xcjBOemdqZjVmN3lNWVdBWXdMb1lYbFFtWTNlVnMwOVE?oc=5)
+
+---
+
 ### [セルトリオン、「トルキシマ」の日本製造販売承認を取得…固形がんを超え血液がんまで製品ラインナップを拡充](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1yaHEwOGltTS1obmszOGtVSUI4Q0RWOTQ3dTVzaXZqM0M1Tzd4dEpQSGtXMFVHNXN3MlMxbXZyX3ctLWUxVnhxMUxHczN1dFUxU0UwZDh4Zk5WQjRG?oc=5)
 
 2026-12-28 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">血液がん</span>
@@ -140,6 +230,16 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「がん」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
 
 出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/583310cac5ad01388ac494998c224cd89879629d?source=rss)
+
+---
+
+### [癌と診断された19歳の少年が、家族全員を涙させるような言葉を口にした。](https://news.google.com/rss/articles/CBMimgFBVV95cUxPUjBmV2pPZUttejNGRGtuem1Qdy1QeWZHd3JPOWRiVDhxYXBQMFRZWjRnTThmZUhyWndjWHk2QkI2UEI2U2c0ZU5uX29BdUN2Y2xlNllaZUFXY1hWcTB6ZG1MZVR5VC1haU4wN2RTY2RhMHo4Vm12WnBTOV9QNFZ5RlVBSWdPdGFuN0NmQTRyV2RQejBZd19XUmdn?oc=5)
+
+2026-12-28 <span class="news-indication-tag">癌</span>
+
+<span class="news-basis">対応：「癌」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPUjBmV2pPZUttejNGRGtuem1Qdy1QeWZHd3JPOWRiVDhxYXBQMFRZWjRnTThmZUhyWndjWHk2QkI2UEI2U2c0ZU5uX29BdUN2Y2xlNllaZUFXY1hWcTB6ZG1MZVR5VC1haU4wN2RTY2RhMHo4Vm12WnBTOV9QNFZ5RlVBSWdPdGFuN0NmQTRyV2RQejBZd19XUmdn?oc=5)
 
 ---
 
@@ -393,13 +493,13 @@ last_modified_at: 2026-12-29
 
 ---
 
-### [【闘病】おたふく風邪だと思った頬の腫れ 正体は咬筋に発生した希少がん『滑膜肉腫』（メディカルドック）](https://news.google.com/rss/articles/CBMif0FVX3lxTFA2Q2JzcjJiY3N4blNUQXFSQ1hKX3VhZnhTZ1NfNlNRa2VES3MyLVJRVUtHMHB1RTJ5STJicFlDUjlQSU9hMmM1MzF3cW52S0JReklGNmNSajVYRDA5NlQtbEpyNUpTQmFHeThJN2lacGZVakdaNVVSVWU5dWs4UFU?oc=5)
+### [【闘病】おたふく風邪だと思った頬の腫れ 正体は咬筋に発生した希少がん『滑膜肉腫』（メディカルドック）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSkdkWWtsc3dtVENGaGtGMkFEZkNQOUx1TFVGT1MtS0o2aFJHNHpMMGdST1kwNlJkUHdEWEoyTlNLYzB3ZmNDMXl0dHZuYzltemlnc3MyOXgwd1lmMVgzMUxIellZbF9qcUR0Q2t5Mi1UVlJTU2JfaURRSnZjeVdlaENhQ05oRzZZ?oc=5)
 
 2026-12-26 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">風邪</span>
 
 <span class="news-basis">対応：「がん」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFA2Q2JzcjJiY3N4blNUQXFSQ1hKX3VhZnhTZ1NfNlNRa2VES3MyLVJRVUtHMHB1RTJ5STJicFlDUjlQSU9hMmM1MzF3cW52S0JReklGNmNSajVYRDA5NlQtbEpyNUpTQmFHeThJN2lacGZVakdaNVVSVWU5dWs4UFU?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/9f252d05fe45771c99b522aba6e68e6d5d86fa0c?source=rss)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSkdkWWtsc3dtVENGaGtGMkFEZkNQOUx1TFVGT1MtS0o2aFJHNHpMMGdST1kwNlJkUHdEWEoyTlNLYzB3ZmNDMXl0dHZuYzltemlnc3MyOXgwd1lmMVgzMUxIellZbF9qcUR0Q2t5Mi1UVlJTU2JfaURRSnZjeVdlaENhQ05oRzZZ?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/9f252d05fe45771c99b522aba6e68e6d5d86fa0c?source=rss)
 
 ---
 
@@ -440,106 +540,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「認知症」→ 予測適応症「inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia」（L4）</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFB3b0pHYTdtVmpYbmJWaE5uUW9feHlieGtWZ3hFb1A3c3RhbmxoeWtCVk9KWG5xZDBoUDhMSERIRzkwQjVXdnZPem5XU3BORjhyWHhDZVBRekdEYlp4Sm9RVHY1ODgzZnlwNm53a1ZyX2EzVDRJWGcyeVQ4QlNVeHc?oc=5)
-
----
-
-### [50代からは認知症リスクに要注意！「脳のゴミ」をきれいに掃除するための睡眠新常識とは](https://news.google.com/rss/articles/CBMiWkFVX3lxTE51dVVtZlZmSVVPY3dOdDYzZ2ZTWHBTeUVUMXBDMklnRTZuOW9jQnR3T053NEV1OGNETlB6NGVmdWpGYlZYcXVLYXlwRlVMc182VjBXQ3VBTHRrZw?oc=5)
-
-2026-12-25 <span class="news-indication-tag">認知症</span>
-
-<span class="news-basis">対応：「認知症」→ 予測適応症「inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia」（L4）</span>
-
-出典: [スポーツ報知](https://news.google.com/rss/articles/CBMiWkFVX3lxTE51dVVtZlZmSVVPY3dOdDYzZ2ZTWHBTeUVUMXBDMklnRTZuOW9jQnR3T053NEV1OGNETlB6NGVmdWpGYlZYcXVLYXlwRlVMc182VjBXQ3VBTHRrZw?oc=5)
-
----
-
-### [画像27 / 31＞「余命半年」を宣告された夫→誰もが認める「黄色さ」で病院へ行き余命宣告…初診の「胃炎」から末期のすい臓がん判明まで【作者に聞く】](https://news.google.com/rss/articles/CBMibkFVX3lxTE96WEthR1RmYWRqSVNzR1ZxYXJSX3kxNUdGLVV2Z05oeWw0NXRvQ1RfREpvUDRGaTBJTjRxZEhPdTNKN3RhTkdDS19IV0paNXZIUHlfTmJaMmpwQzhuQjJjQWRpQlNXMGp1MjRPM05B?oc=5)
-
-2026-12-25 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">胃炎</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE96WEthR1RmYWRqSVNzR1ZxYXJSX3kxNUdGLVV2Z05oeWw0NXRvQ1RfREpvUDRGaTBJTjRxZEhPdTNKN3RhTkdDS19IV0paNXZIUHlfTmJaMmpwQzhuQjJjQWRpQlNXMGp1MjRPM05B?oc=5)
-
----
-
-### [スピード感を大切に、脳転移の不安に寄り添う――NTT東日本関東病院 ガンマナイフセンターの取り組み](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxT0xRek0tdjZfRUc3SUpTSFRHYk9SZW9zU2NUS3lqdVduV2JoQldhQ1dPbzRUc2ROMFV6X1ZqZEVjbUdQMURXTTBfaXpNdE8taU5BNkVIbUtZWUdTcGdJ?oc=5)
-
-2026-12-25 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
-
-出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxT0xRek0tdjZfRUc3SUpTSFRHYk9SZW9zU2NUS3lqdVduV2JoQldhQ1dPbzRUc2ROMFV6X1ZqZEVjbUdQMURXTTBfaXpNdE8taU5BNkVIbUtZWUdTcGdJ?oc=5)
-
----
-
-### [子どもの白血病、毒性の強い抗がん剤に「免疫療法」が安全に取って代わる](https://news.google.com/rss/articles/CBMie0FVX3lxTE5oT3k5dG5nM0VkenhNVnF6anBuaGJpREhRQzBsYzdZQnZ3R2dWTGgzMTZqVWZKSXV6bEEtU1FpX1NyZEViVnFiM2ctMWo2dlhQb1ZxYTNreHRlZUpvZlZ1d2RjM01melB3THA2MDJfWmhwbmpoMVhYc1pqMA?oc=5)
-
-2026-12-25 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
-
-出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMie0FVX3lxTE5oT3k5dG5nM0VkenhNVnF6anBuaGJpREhRQzBsYzdZQnZ3R2dWTGgzMTZqVWZKSXV6bEEtU1FpX1NyZEViVnFiM2ctMWo2dlhQb1ZxYTNreHRlZUpvZlZ1d2RjM01melB3THA2MDJfWmhwbmpoMVhYc1pqMA?oc=5)
-
----
-
-### [子どもの白血病、毒性の強い抗がん剤に「免疫療法」が安全に取って代わる](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XR3R5QTNiVjI2LTFPaC1sTG9hNE9SQTVlNkpZU2prTlVGVGNpUFFfZnpSUU9hSUdNN0xxcDBPaGF1QW5qZmRucGNwN2l3VDRDZ3JhY005MlZTY2M?oc=5)
-
-2026-12-25 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
-
-出典: [ナゾロジー](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XR3R5QTNiVjI2LTFPaC1sTG9hNE9SQTVlNkpZU2prTlVGVGNpUFFfZnpSUU9hSUdNN0xxcDBPaGF1QW5qZmRucGNwN2l3VDRDZ3JhY005MlZTY2M?oc=5)
-
----
-
-### [子どもの白血病、毒性の強い抗がん剤に「免疫療法」が安全に取って代わる](https://news.google.com/rss/articles/CBMiekFVX3lxTE1scFRmRnQtbjlEOU1obkotQXJiTFlGZlpxVXljRzJJREc2WURvOS1RUE1QWDRZeEtzQ25zRFlJTkpxejhHVWdWWFV6VWJVN1hRT3VQU3dfQzZJSzl6MGtvcWo5WmdkUnRDVi1GMlBiZjYwNXd1Y184Z0Z30gF_QVVfeXFMTXZuRDFkSFAwYWRYNXo4YTNNLV9JcnJUMlRNQnR6RDNYMkJBWlhnZVNKenhXbW1CUTM1YkpqZmhkZXBmMXBzRXFIcllmZTd1UDJYSXBqRHBmWjcyWFlidXR2T21ReFVPWVBxVGwzRk03cURveUdyTDBHcGc0WjhCaw?oc=5)
-
-2026-12-25 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
-
-出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiekFVX3lxTE1scFRmRnQtbjlEOU1obkotQXJiTFlGZlpxVXljRzJJREc2WURvOS1RUE1QWDRZeEtzQ25zRFlJTkpxejhHVWdWWFV6VWJVN1hRT3VQU3dfQzZJSzl6MGtvcWo5WmdkUnRDVi1GMlBiZjYwNXd1Y184Z0Z30gF_QVVfeXFMTXZuRDFkSFAwYWRYNXo4YTNNLV9JcnJUMlRNQnR6RDNYMkJBWlhnZVNKenhXbW1CUTM1YkpqZmhkZXBmMXBzRXFIcllmZTd1UDJYSXBqRHBmWjcyWFlidXR2T21ReFVPWVBxVGwzRk03cURveUdyTDBHcGc0WjhCaw?oc=5)
-
----
-
-### [小児がんと闘うスノーボーダーが【高さ3m】の壁に挑む！ASD、HSC、SMA、戦火からの避難―夢を追う“5人のキッズ”が起こした奇跡](https://news.google.com/rss/articles/CBMif0FVX3lxTE56T1RkRzU3Tjdpd0MwcHJVaVlOeFZHcl9sbUFlSEJpejdMMHZkSFlRVGZYUHdoY3ZEcE5vNWJoZExGY2VTcnNXTVI3S1ZPaVpEWWd1ZkhrNVpxRVkxMmZmS2xXV2Roa0Uxa3o4Q3F2QzQ5Q0dVRlJuTmZvMWIxRzTSAX9BVV95cUxOek9UZEc1N043aXdDMHByVWlZTnhWR3JfbG1BZUhCaXo3TDB2ZEhZUVRmWFB3aGN2RHBObzViaGRMRmNlU3JzV01SN0tWT2laRFlndWZIazVacUVZMTJmZktsV1dkaGtFMWt6OENxdkM0OUNHVUZSbk5mbzFiMUc0?oc=5)
-
-2026-12-25 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
-
-出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE56T1RkRzU3Tjdpd0MwcHJVaVlOeFZHcl9sbUFlSEJpejdMMHZkSFlRVGZYUHdoY3ZEcE5vNWJoZExGY2VTcnNXTVI3S1ZPaVpEWWd1ZkhrNVpxRVkxMmZmS2xXV2Roa0Uxa3o4Q3F2QzQ5Q0dVRlJuTmZvMWIxRzTSAX9BVV95cUxOek9UZEc1N043aXdDMHByVWlZTnhWR3JfbG1BZUhCaXo3TDB2ZEhZUVRmWFB3aGN2RHBObzViaGRMRmNlU3JzV01SN0tWT2laRFlndWZIazVacUVZMTJmZktsV1dkaGtFMWt6OENxdkM0OUNHVUZSbk5mbzFiMUc0?oc=5)
-
----
-
-### [モデルナ株、今年745%の爆騰でS&P500上昇率1位に がんワクチン承認なら最短で来年6月提供へ - VOCO News](https://news.google.com/rss/articles/CBMie0FVX3lxTFBpQTl5b1pWbmlteC1hekpnaktUeHk4SXN6N3FfaVhHWEdwdXZaMU9lYVVYQnFTSmpXWElFYUZ5MjBHUG9JS1hCeEdEUlFvYnQ4cGQ3c0JfWTdxQ09fVWJtQXlmZXJBSTBEQjVqMkdPUlpWTmdENFZWWHdIOA?oc=5)
-
-2026-12-25 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
-
-出典: [VOCO News](https://news.google.com/rss/articles/CBMie0FVX3lxTFBpQTl5b1pWbmlteC1hekpnaktUeHk4SXN6N3FfaVhHWEdwdXZaMU9lYVVYQnFTSmpXWElFYUZ5MjBHUG9JS1hCeEdEUlFvYnQ4cGQ3c0JfWTdxQ09fVWJtQXlmZXJBSTBEQjVqMkdPUlpWTmdENFZWWHdIOA?oc=5)
-
----
-
-### [スピード感を大切に、脳転移の不安に寄り添う――NTT東日本関東病院 ガンマナイフセンターの取り組み](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5BOVB6Z2tFYkp4ZHNXRm1KZklqbHltdzZGeDdWcjdQUmlub3h2TXdHZmNGeWtOamJXN0dsX2c1REx1dGVhNjB6MXNwcWxGRktSOFE?oc=5)
-
-2026-12-25 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
-
-出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5BOVB6Z2tFYkp4ZHNXRm1KZklqbHltdzZGeDdWcjdQUmlub3h2TXdHZmNGeWtOamJXN0dsX2c1REx1dGVhNjB6MXNwcWxGRktSOFE?oc=5)
-
----
-
-### [高い人間ドックを受けたから安心は間違い？ 医師が教える、「がんで死なない」ための検診と暮らし方 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9mTmp4a01LNG1FU3N0T24tTmFhandwRnRVamJuTWZ6Qm5ZSldYMXRzUEhMbnF1UEVPeWxVUmVzbmhiWkhtX0JpUTgwb0pPM1FLQTNNRDQ4N180SE1WSW5fUG14MThidWI1UkQtTzBn?oc=5)
-
-2026-12-24 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
-
-出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9mTmp4a01LNG1FU3N0T24tTmFhandwRnRVamJuTWZ6Qm5ZSldYMXRzUEhMbnF1UEVPeWxVUmVzbmhiWkhtX0JpUTgwb0pPM1FLQTNNRDQ4N180SE1WSW5fUG14MThidWI1UkQtTzBn?oc=5)
 
 ---
 

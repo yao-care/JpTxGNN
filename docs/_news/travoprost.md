@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Travoprost に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/travoprost/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Travoprost 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Travoprost に関するニュースは？">
-<strong>Travoprost</strong> には現在 <strong>37 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Travoprost</strong> には現在 <strong>38 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（37 件）
+## 関連ニュース（38 件）
+
+### [寒さが和らぎ、心血管疾患を抱える人々はついに心配事を抱えるようになるのだろうか？](https://news.google.com/rss/articles/CBMid0FVX3lxTE9BWDl0bGkwbndBNTlZOXk4bWJjNzUwdVJxa2hubFlyZ0ItckxWTllfc09GeFBHbGFqX0diTVBpV3FiZWJaWjZ0bUM4OTBQZkRETjNITThUQTBMS195VDdndllhVzAwOGcxWV9DT3VuR2VOUjVoWTVr?oc=5)
+
+2026-12-29 <span class="news-indication-tag">血管疾患</span>
+
+<span class="news-basis">対応：「血管疾患」→ 予測適応症「血管疾患 (vascular disease)」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE9BWDl0bGkwbndBNTlZOXk4bWJjNzUwdVJxa2hubFlyZ0ItckxWTllfc09GeFBHbGFqX0diTVBpV3FiZWJaWjZ0bUM4OTBQZkRETjNITThUQTBMS195VDdndllhVzAwOGcxWV9DT3VuR2VOUjVoWTVr?oc=5)
+
+---
 
 ### [「帯状疱疹ワクチン」で心臓病を予防できるのか…不活化ワクチンの心血管疾患予防効果を検証](https://news.google.com/rss/articles/CBMiZEFVX3lxTE92elNBZ2tlbERMd01TeV9KZmJjN0RTMDdJRVhuQ29NRXlnOXJ4bEExWUljTkVRWDVaeVBBRGFpWjBIWnpXeTJuZkNNcDhEakgtMnBZYUt6MzJFWHFXU2dzaG9PeUE?oc=5)
 

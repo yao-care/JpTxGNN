@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Bromazepam に関するニュースは？">
-<strong>Bromazepam</strong> には現在 <strong>30 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>Bromazepam</strong> には現在 <strong>29 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/bromazepam/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（30 件）
+## 関連ニュース（29 件）
 
 ### [作曲家チュ・ヨンフン、悪質コメントでパニック障害とうつ病を告白](https://news.google.com/rss/articles/CBMid0FVX3lxTE5EMG5UYjFDX3hUTjQtZ2JUV0NCZG9KZ3NwNFhqS3VoTklZXzNPbjlaUXVpVFB4Z0k2M1pNSUhUTmxHTlZWM1Q1WnZtLTFvcWZKdHE2NnF3eDJQbVdtaTdHTkRCUUlKQVg3OTFnaWpjcGFZOVJHcGVB?oc=5)
 
@@ -322,16 +322,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「高血圧症」→ 既存の適応症</span>
 
 出典: [47NEWS](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rWm1BU1RMbzhDTW9pc294SU9ub1prOWNlOU1sai03S25KY1pnQk9xd0N5emh4c29NeGR0Yy04UnliaFp2UGowVEY1bw?oc=5)
-
----
-
-### [慢性腎臓病を患う35歳の男性が、医師から食生活について注意を受けた。](https://news.google.com/rss/articles/CBMioAFBVV95cUxOZkJLVENFdXlEUTdwT2drbmFvdExzR0ZQdURfUUZEcWhTMi1oaGVjdU42R2QzM1pxOGhrQXd3WVoycTN4Y05fb2VLRGt1cjZUZDRQc051YnZxVEdqVHAwV3hraGZaS1BpZmNqTm5jMlpLUWlfaFg3UVhFWTZ1c3JpdUVubmdNU2QwSlU3blQ5OGdvZE51UXZ0UjhVNWdIR2tD?oc=5)
-
-2026-11-29 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">慢性腎臓病</span>
-
-<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxOZkJLVENFdXlEUTdwT2drbmFvdExzR0ZQdURfUUZEcWhTMi1oaGVjdU42R2QzM1pxOGhrQXd3WVoycTN4Y05fb2VLRGt1cjZUZDRQc051YnZxVEdqVHAwV3hraGZaS1BpZmNqTm5jMlpLUWlfaFg3UVhFWTZ1c3JpdUVubmdNU2QwSlU3blQ5OGdvZE51UXZ0UjhVNWdIR2tD?oc=5)
 
 ---
 

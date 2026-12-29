@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "変形性膝関節症 (osteoarthritis) 関連ニュース"
+title: "変形性関節症 (osteoarthritis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "変形性膝関節症 (osteoarthritis) に関する健康ニュース。ニュース 18 件、関連医薬品 16 件。"
+description: "変形性関節症 (osteoarthritis) に関する健康ニュース。ニュース 19 件、関連医薬品 16 件。"
 permalink: /news/osteoarthritis/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-29
 ---
 
-# 変形性膝関節症 (osteoarthritis) 関連ニュース
+# 変形性関節症 (osteoarthritis) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="変形性膝関節症 (osteoarthritis) に関するニュースは？">
-<strong>変形性膝関節症 (osteoarthritis)</strong> には現在 <strong>18 件</strong>の関連ニュースと 16 件の関連医薬品があります。
+<p class="key-answer" data-question="変形性関節症 (osteoarthritis) に関するニュースは？">
+<strong>変形性関節症 (osteoarthritis)</strong> には現在 <strong>19 件</strong>の関連ニュースと 16 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「変形性膝関節症」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「変形性関節症」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -51,7 +51,15 @@ last_modified_at: 2026-12-25
 </ul>
 </div>
 
-## 関連ニュース（18 件）
+## 関連ニュース（19 件）
+
+### [【MBN】変形性関節症の警告…膝をどう守るか](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9memxlRXFNMW5TVHMxQ2Q2WHZMNERjSi1DMzMxb01HUHZMdXppZVY5TGR0SE1TcEg2QVNweS1WclB5ZnZ4dmF5RDRaQklNYTZ1Snc?oc=5)
+
+2026-12-29
+
+出典: [매일경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9memxlRXFNMW5TVHMxQ2Q2WHZMNERjSi1DMzMxb01HUHZMdXppZVY5TGR0SE1TcEg2QVNweS1WclB5ZnZ4dmF5RDRaQklNYTZ1Snc?oc=5)
+
+---
 
 ### [【大見頼一先生】変形性膝関節症に対する術後の理学療法 様々な膝周囲骨切り術に対する理学療法のポイント解説（リピート配信）](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11LUg1RldlZzNDTlpsV2hTZ2pRT0VxU2FkMGQyaU5JZV9vZVVuaGljQ2luellDMFNwT01YVGNjUGJUWmVxOVp2Y0d4ME84LUpGYi1VWHBVQkVySTdycV9aWV93Qm0wMDg?oc=5)
 

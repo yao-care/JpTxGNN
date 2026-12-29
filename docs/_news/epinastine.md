@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Epinastine に関する健康ニュース。予測適応症 2 件。"
 permalink: /news/epinastine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Epinastine 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Epinastine に関するニュースは？">
-<strong>Epinastine</strong> には現在 <strong>13 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
+<strong>Epinastine</strong> には現在 <strong>12 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/epinastine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（13 件）
+## 関連ニュース（12 件）
 
 ### [鈴木おさむ、約20年妻に髪を切ってもらった理由を告白 - 頭皮の乾癬と向き合った経験語る - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9CdVRtbTM0WDdDT2thZ2did1kwb01hY3dFQTJ6LUpzaWczLVRDU0ZaSEZ3U0FLQ21BeVZ6ZjAxVmFDN3ZBWXdtSF91WllGZXFCVW5RalVwcURYTzdnZ1VUX245Wmc5MDZVZVRKNGtn?oc=5)
 
@@ -153,16 +153,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「乾癬」→ 既存の適応症</span>
 
 出典: [Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9rT3pmcnRMUEhOOHM4ZXZkZzZIQmlIeEZVUUhhVnN6MnBTdHMwLWhyZkxhSkgyWS1FNlZwOHhhcERZT3lNNUVj?oc=5)
-
----
-
-### [鼻血を止めやすくする「天府」のツボ。せきや喘息、肩や腕の痛みもラクにします(家庭画報.com)](https://news.yahoo.co.jp/articles/c61ba053d0e7f4592ea18465bac56d652da0f9f9?source=rss)
-
-2026-11-29 <span class="news-indication-tag">喘息</span>
-
-<span class="news-basis">対応：「喘息」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/c61ba053d0e7f4592ea18465bac56d652da0f9f9?source=rss)
 
 ---
 

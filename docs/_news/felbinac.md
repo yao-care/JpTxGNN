@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Felbinac に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/felbinac/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-29
 ---
 
 # Felbinac 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Felbinac に関するニュースは？">
-<strong>Felbinac</strong> には現在 <strong>19 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>Felbinac</strong> には現在 <strong>20 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-25
 <p><a href="{{ '/drugs/felbinac/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（19 件）
+## 関連ニュース（20 件）
+
+### [【MBN】変形性関節症の警告…膝をどう守るか](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9memxlRXFNMW5TVHMxQ2Q2WHZMNERjSi1DMzMxb01HUHZMdXppZVY5TGR0SE1TcEg2QVNweS1WclB5ZnZ4dmF5RDRaQklNYTZ1Snc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">変形性関節症</span>
+
+<span class="news-basis">対応：「変形性関節症」→ 既存の適応症</span>
+
+出典: [매일경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9memxlRXFNMW5TVHMxQ2Q2WHZMNERjSi1DMzMxb01HUHZMdXppZVY5TGR0SE1TcEg2QVNweS1WclB5ZnZ4dmF5RDRaQklNYTZ1Snc?oc=5)
+
+---
 
 ### [【大見頼一先生】変形性膝関節症に対する術後の理学療法 様々な膝周囲骨切り術に対する理学療法のポイント解説（リピート配信）](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11LUg1RldlZzNDTlpsV2hTZ2pRT0VxU2FkMGQyaU5JZV9vZVVuaGljQ2luellDMFNwT01YVGNjUGJUWmVxOVp2Y0d4ME84LUpGYi1VWHBVQkVySTdycV9aWV93Qm0wMDg?oc=5)
 

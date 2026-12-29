@@ -32,6 +32,22 @@ last_modified_at: 2026-12-29
 
 ## 関連ニュース（50 件）
 
+### [タミフル、インフルエンザ重症患者の生存率改善効果は確認されず――投与群の死亡率は約20％](https://news.google.com/rss/articles/CBMiR0FVX3lxTE11VUw0cnk5Z3IzNUR2MDRhN2RCMzZiTk50TTRZLUtYczdhb29DUFVxM1ozc1ZKODNPNzVCNm9FNWNxWWhyM29V?oc=5)
+
+2026-12-29
+
+出典: [フロントロウ](https://news.google.com/rss/articles/CBMiR0FVX3lxTE11VUw0cnk5Z3IzNUR2MDRhN2RCMzZiTk50TTRZLUtYczdhb29DUFVxM1ozc1ZKODNPNzVCNm9FNWNxWWhyM29V?oc=5)
+
+---
+
+### [アレクサンドル・ロゴベテ氏は責任と連帯を呼びかけ、インフルエンザや風邪の症状がある人に対し、感染しやすい人々との濃厚接触を避けるよう勧めました](https://news.google.com/rss/articles/CBMivAFBVV95cUxQazV0b1F6dVdIeFNtQTV2dENVb2RHZkdXOUZQVW1lX01URm9qanNMQzR6Unc2ZlpiSnVVemg0Zy1CNTJybVg3aGZEdkZkbTB4SUxVNjdOM0hUbVdZNF9pRW4tc042UnV1SE9mZDZpb3g5U2ZRTGRTSXVmR2l3VjJtMjVXMXdWWDJ5bnhnZ25nVHItOF85RTVmdHpYWE1vSWd4cUVndnkycENLMzdCZC1BRkVIN2pJSUNlbEdUZA?oc=5)
+
+2026-12-28
+
+出典: [Informat.ro](https://news.google.com/rss/articles/CBMivAFBVV95cUxQazV0b1F6dVdIeFNtQTV2dENVb2RHZkdXOUZQVW1lX01URm9qanNMQzR6Unc2ZlpiSnVVemg0Zy1CNTJybVg3aGZEdkZkbTB4SUxVNjdOM0hUbVdZNF9pRW4tc042UnV1SE9mZDZpb3g5U2ZRTGRTSXVmR2l3VjJtMjVXMXdWWDJ5bnhnZ25nVHItOF85RTVmdHpYWE1vSWd4cUVndnkycENLMzdCZC1BRkVIN2pJSUNlbEdUZA?oc=5)
+
+---
+
 ### [インフルエンザ流行、喉の痛みには蜂蜜を｜嗣江建栄](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aN1NqMGtMUzdjVXctenFwbmlPWmJhdm5SQ1Flc0x4WU1UMWg1MEhod2haZnA3Z1hYeURpQ2hTMFNWVndPMGp0ZllLMFlwZTNzVHFqTjdvSnE2azdKMzgxdUtPdFlTLTg?oc=5)
 
 2026-12-28
@@ -45,6 +61,14 @@ last_modified_at: 2026-12-29
 2026-12-28
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNWnBnMlRrZjgzd2JxYm9rZ2tGc05uOThHTk0tekhMOUYtV0FtUUxuVlZKamdveTFWV1ZwV3ZuN0N5aExZSlAtR0VuVmZYZGtKUmpnUmkyQmpHVDE5STJrVW1TbXItdVY5NFJSRGpMZXVLYnljU0Z6NjFYY2NIalZoQlVLX0x0UnR1OVliTlVmWDN3MzdWVHN3?oc=5)
+
+---
+
+### [オンライン相談：高齢者や基礎疾患のある方を対象とした、特別なインフルエンザワクチン。](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWEYyQk80VWQzZnVxdkhxbklQYXhiMTkxWDdHRVEyR0dITzFYN1EyeTdQX0tIQWlsZmRORFJQRlhiN294TjVBMkNxR1F0RlZPbTdvd3hUYVFjcGU4N2xCa1d0ckpYTjlhQWtCcXBUb1h6R2pnQ2Uta2R1cV9GOUpqXzAwVUxKUFRFSjY4OW5paGhkVXM0c3JTaloxcWptUDg?oc=5)
+
+2026-12-28
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWEYyQk80VWQzZnVxdkhxbklQYXhiMTkxWDdHRVEyR0dITzFYN1EyeTdQX0tIQWlsZmRORFJQRlhiN294TjVBMkNxR1F0RlZPbTdvd3hUYVFjcGU4N2xCa1d0ckpYTjlhQWtCcXBUb1h6R2pnQ2Uta2R1cV9GOUpqXzAwVUxKUFRFSjY4OW5paGhkVXM0c3JTaloxcWptUDg?oc=5)
 
 ---
 
@@ -405,30 +429,6 @@ last_modified_at: 2026-12-29
 2026-12-14
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPYmFTLWlYT1pEZGdFVWRXWGNvVHE2RmJHZXhBWU5OT2Z2blZmOWJZRW5qVDg5SGJzUFBwWU5MSU5CeFNqeG1mQzY0dEZoaGx6LVk4ZHc2Qmw4UVBFV19udXprODB5QUk2aHJHVE02emdOTVJqNEM1cm9ZX3NDcjc4X2ZiYVBpVWZvN2VnSnpYY0xqREhJeHZhd3ZsMy03dw?oc=5)
-
----
-
-### [季節性インフルエンザは心臓や脳に合併症を引き起こし、生命を脅かす可能性がある。](https://news.google.com/rss/articles/CBMihwFBVV95cUxNOUhSTkJlSWRwNzJGT1JUUEhuOWdTVXdpLW1qX0JUanBvNXdXbFpobEh2WUwtMGFDNFJGOFNJNWJobmF0OFBsU2JVMXFEbGtUS3ZYWXFOZ1ozZHdKcW5ZaWhtM2h5ZW5JYnRyck9FVFhNTHRvQ0dNNVBvNXJhVUs3QlNhZXFBSmM?oc=5)
-
-2026-12-14
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxNOUhSTkJlSWRwNzJGT1JUUEhuOWdTVXdpLW1qX0JUanBvNXdXbFpobEh2WUwtMGFDNFJGOFNJNWJobmF0OFBsU2JVMXFEbGtUS3ZYWXFOZ1ozZHdKcW5ZaWhtM2h5ZW5JYnRyck9FVFhNTHRvQ0dNNVBvNXJhVUs3QlNhZXFBSmM?oc=5)
-
----
-
-### [インフルエンザA型およびRSウイルス感染症による小児の入院が増加している。](https://news.google.com/rss/articles/CBMickFVX3lxTE5QR0RuNHhkU1F6cHlibW9zQTFwNmc3V2FuTmhoU1B2cll4VTRCcklOdXNSZ3VtMEZxV2VBeUlLNzBTbFlIOTdYVHQ2Zm52QmRmbWhORERraHNHTVRxWldrbndta3c3VldJcmpabnJKNWlNUQ?oc=5)
-
-2026-12-14
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMickFVX3lxTE5QR0RuNHhkU1F6cHlibW9zQTFwNmc3V2FuTmhoU1B2cll4VTRCcklOdXNSZ3VtMEZxV2VBeUlLNzBTbFlIOTdYVHQ2Zm52QmRmbWhORERraHNHTVRxWldrbndta3c3VldJcmpabnJKNWlNUQ?oc=5)
-
----
-
-### [季節性インフルエンザは呼吸器疾患を引き起こすだけでなく、心臓や脳の合併症にもつながる可能性がある。](https://news.google.com/rss/articles/CBMinAFBVV95cUxQbzN6cGdmQVpIaWZ4X1RhQ1dIWHQxM202QW9kT0JsUFM0RDRYS1M5WGZDZ294a2tGRS1aUlhkaWJKSDBLV2wwLVZkZHNGYmhyaEl6NTlrTzc4SEp2MlIxTlQ3cUxjUEVsTTFjZUQzY1k4bkI4Q2RvM1dSN1hJeHJMaWJjY1lJcW9aelFWVUdsN3hhOEVLRlN0NkdLYXE?oc=5)
-
-2026-12-13
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQbzN6cGdmQVpIaWZ4X1RhQ1dIWHQxM202QW9kT0JsUFM0RDRYS1M5WGZDZ294a2tGRS1aUlhkaWJKSDBLV2wwLVZkZHNGYmhyaEl6NTlrTzc4SEp2MlIxTlQ3cUxjUEVsTTFjZUQzY1k4bkI4Q2RvM1dSN1hJeHJMaWJjY1lJcW9aelFWVUdsN3hhOEVLRlN0NkdLYXE?oc=5)
 
 ---
 

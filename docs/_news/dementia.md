@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "認知症 (dementia) に関する健康ニュース。ニュース 50 件、関連医薬品 1 件。"
 permalink: /news/dementia/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # 認知症 (dementia) 関連ニュース
@@ -32,11 +32,75 @@ last_modified_at: 2026-12-28
 
 ## 関連ニュース（50 件）
 
+### [歯の喪失は認知症の重要なリスク因子か――日本の高齢者約4万7,000人を追跡｜CareNet.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zcUtERk0ydkJRRkdmVUlseWhaNVdMTUxrNTgwdUZZR3NtSmlaZVZvYWN5VGVrYUk0Q0ZWV0I5Q0Z1TEQybGZ4ZTZVQ3F1RE55LTc4V2dXd2RLNjg?oc=5)
+
+2026-12-29
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zcUtERk0ydkJRRkdmVUlseWhaNVdMTUxrNTgwdUZZR3NtSmlaZVZvYWN5VGVrYUk0Q0ZWV0I5Q0Z1TEQybGZ4ZTZVQ3F1RE55LTc4V2dXd2RLNjg?oc=5)
+
+---
+
+### [実践！認知症ケア研修会2027【福岡会場】](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vODVyWm9IdTg0cmVES3NHakRSc3RTVHlLOUZ6QlBiQkFRZ2M5ZVhFLTh1TkRmUHU0QzYyZXA5dEw0cjBtSWMtNGd4Znp1MWdqSXpsWFVucGY3enVKRy03VERQSjl1NlU?oc=5)
+
+2026-12-29
+
+出典: [PT-OT-ST.NET](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vODVyWm9IdTg0cmVES3NHakRSc3RTVHlLOUZ6QlBiQkFRZ2M5ZVhFLTh1TkRmUHU0QzYyZXA5dEw0cjBtSWMtNGd4Znp1MWdqSXpsWFVucGY3enVKRy03VERQSjl1NlU?oc=5)
+
+---
+
+### [認知症注射、年２８２万円 レカネマブ、自宅投与可に](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4NFhvb2ppX3h6ZUlSNEtzU1JaX0xTQkt1ekdXNXRYNjRLdTU2YURUenZqLUtCRHJsdVhXbzNTSnZ5aG45VmVERW1MemlkZUJkUm5IdkYycnNrM0FIaVllMjRsbTU?oc=5)
+
+2026-12-29
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4NFhvb2ppX3h6ZUlSNEtzU1JaX0xTQkt1ekdXNXRYNjRLdTU2YURUenZqLUtCRHJsdVhXbzNTSnZ5aG45VmVERW1MemlkZUJkUm5IdkYycnNrM0FIaVllMjRsbTU?oc=5)
+
+---
+
+### [「9×9は42」と自慢げに答え…認知症を疑っていた紅白歌手を襲った病、緊急手術で痛感した「転倒の怖さ」（CHANTO WEB）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9xRVRoa3h1MTlyQWtIemlVeVBWeFVRQzZBdXhmeTVQOGtoNkQ3eWxNUUw5aDNTc0pZNm5RWkZWVC13eVNrM1Q0ZjVJbUJhVE81bHdBSVByR1RTRFhNZnpXQUlUb2pRX3lpakxScmZBVTFIdHRfV2Y3TU9IUi1JVlk?oc=5)
+
+2026-12-29
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9xRVRoa3h1MTlyQWtIemlVeVBWeFVRQzZBdXhmeTVQOGtoNkQ3eWxNUUw5aDNTc0pZNm5RWkZWVC13eVNrM1Q0ZjVJbUJhVE81bHdBSVByR1RTRFhNZnpXQUlUb2pRX3lpakxScmZBVTFIdHRfV2Y3TU9IUi1JVlk?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNV09ZX0ItcEJlcndwVXFMNzBWd2t6dVRFazBfN3RrMGFsZ2lXYUhGT0x0TGJ3c2tGa2J6ZW9CSnZSSjVXVlhkZEhWeWtkMndiODA2OFpNNE9pQWM4UXhoSml1NGp4YmVJcGNHMmw5bHA0VFRCb255QWgtT0dKdTRVQjVNYWFoU2l1WWlETXNR?oc=5)
+
+---
+
+### [愛犬を飼えなくなったら? 24時間 手厚くケア 認知症や介護が必要な犬たちが穏やかな余生を過ごす ＜老犬ホーム物語＞前編 2026年注目の記事（RKK熊本放送）](https://news.google.com/rss/articles/CBMif0FVX3lxTE94eGtKdmJaRDJFZ25PUDktR3lYVFZWdUZOMkN4ZUFOcWYzaXZMeS1mRkhzRnBUcUJYdC1JWWdsalNkMHZ2OXFuVy1CQzBMT05lcDZndlJhQmZPYkk0MnE1ZzkyODlySGRJQVgwM1ZRbXdNdEU3MHUtUjVrVlM2Zkk?oc=5)
+
+2026-12-28
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE94eGtKdmJaRDJFZ25PUDktR3lYVFZWdUZOMkN4ZUFOcWYzaXZMeS1mRkhzRnBUcUJYdC1JWWdsalNkMHZ2OXFuVy1CQzBMT05lcDZndlJhQmZPYkk0MnE1ZzkyODlySGRJQVgwM1ZRbXdNdEU3MHUtUjVrVlM2Zkk?oc=5) · [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3TVBhdUJ2QlZaZjNUSFRpTmtZSldYUkFDLXBvM29qMFZkQXVTdzNla3kweDFDamxFQmxLR3RocVFOZVRYSTVKbWpRNHQ4ZTU5SmU2THRsUGhDdw?oc=5)
+
+---
+
+### [【40代からできる認知症予防】 | 下畑 享良 | 文藝春秋PLUS](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ocjh4azZWazJLT21aTDVsQXVPemZCU1kyZ0JVLVdQM0NnNTUtVHhEaWJ4U0YtQW1zd0xDZXlpUkROWmNleEFrYlFUeEs5MTR5SktDNWgxUEkzNWs?oc=5)
+
+2026-12-28
+
+出典: [文春オンライン](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ocjh4azZWazJLT21aTDVsQXVPemZCU1kyZ0JVLVdQM0NnNTUtVHhEaWJ4U0YtQW1zd0xDZXlpUkROWmNleEFrYlFUeEs5MTR5SktDNWgxUEkzNWs?oc=5)
+
+---
+
 ### [話し方から年齢を推定する「スピーチクロック」とは｜認知症との関連と、診断にまだ使えない理由](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pbXl0Zm5zUy1fNkN3cjFnMU95eTljS3VIbWtNYklHNEZXd3BFV0RmZWZGSFBDc3JNb1dfU05VYzE4WVJDTHV4OWxfUkdZUjNiVElUZkxWZlpIRU45QmhjcjFwa0JwSWpi?oc=5)
 
 2026-12-28
 
 出典: [innovaTopia](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pbXl0Zm5zUy1fNkN3cjFnMU95eTljS3VIbWtNYklHNEZXd3BFV0RmZWZGSFBDc3JNb1dfU05VYzE4WVJDTHV4OWxfUkdZUjNiVElUZkxWZlpIRU45QmhjcjFwa0JwSWpi?oc=5)
+
+---
+
+### [アルツハイマー病に伴う認知症市場―2026年～2034年の世界市場規模、シェア、動向および成長に関するレポート](https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1RjIwalcyX0JMWkRWNDhQVGZVQk5fLXBBbktqaVhmRGhZRUVKYVFBaTBZZy1JanA1dFBiTzNBYmNTV1Z3Z3Npa2toTTZsTWs?oc=5)
+
+2026-12-28
+
+出典: [Newscast.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1RjIwalcyX0JMWkRWNDhQVGZVQk5fLXBBbktqaVhmRGhZRUVKYVFBaTBZZy1JanA1dFBiTzNBYmNTV1Z3Z3Npa2toTTZsTWs?oc=5)
+
+---
+
+### [「人の名前出てこない」タモリ 認知症の兆候は「全部ある」と吐露…『Mステ』卒業前から見せてきた“体調の異変”（女性自身）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1PZm0tZDFFTkpHQlNVOTZHZFVZTVZxbWFtSTZkTWY0eTBZcThFRWpKU2lCbnY2bkplUGRxU3loQXdLbFZvODBkQms2LWNrZ28xYkJzQ21BbGhfNkg5TE5xcjBOemdqZjVmN3lNWVdBWXdMb1lYbFFtWTNlVnMwOVE?oc=5)
+
+2026-12-28
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1PZm0tZDFFTkpHQlNVOTZHZFVZTVZxbWFtSTZkTWY0eTBZcThFRWpKU2lCbnY2bkplUGRxU3loQXdLbFZvODBkQms2LWNrZ28xYkJzQ21BbGhfNkg5TE5xcjBOemdqZjVmN3lNWVdBWXdMb1lYbFFtWTNlVnMwOVE?oc=5)
 
 ---
 
@@ -365,70 +429,6 @@ last_modified_at: 2026-12-28
 2026-12-12
 
 出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/0ddebeedc472aa2d0e9ff8d88a742403132f45ed?source=rss)
-
----
-
-### [いつもの食事に一品足すだけ…内科医が｢30代からの認知症予防｣に常備を勧める｢コンビニで買える3つの食材｣ - PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBab3FDeUw3b3BRWnI3eEtNRU1KNUpIUmhKU3NwVlhRRWNTWFJDVDVSZ2xaNjJNay1KdFhZOERab243U0xiai1SRHJoYzlzcVdnODB2MkpfZ0E?oc=5)
-
-2026-12-12
-
-出典: [PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBab3FDeUw3b3BRWnI3eEtNRU1KNUpIUmhKU3NwVlhRRWNTWFJDVDVSZ2xaNjJNay1KdFhZOERab243U0xiai1SRHJoYzlzcVdnODB2MkpfZ0E?oc=5)
-
----
-
-### [認知症は食事で予防できるもの？ 魚はやっぱりいいの？ 鍵は「地中海食」？](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kU3J5Q0w4ZkJiLVdrd2VsZXNfeDVVQndDQUN1UUJkaWk3M0VHOXFfbTc3WnpTMnlnYVFoWUlha0ZVSHlBV2swV0xxZEtMTjg?oc=5)
-
-2026-12-11
-
-出典: [TRILL](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kU3J5Q0w4ZkJiLVdrd2VsZXNfeDVVQndDQUN1UUJkaWk3M0VHOXFfbTc3WnpTMnlnYVFoWUlha0ZVSHlBV2swV0xxZEtMTjg?oc=5)
-
----
-
-### [『難聴』は“認知症”の危険信号？ 見逃したくない聞こえの変化3つを医師が解説(メディカルドック)](https://news.yahoo.co.jp/articles/e2da41f95453f598a47b1210d2e9d6f47dec9490?source=rss)
-
-2026-12-11
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/e2da41f95453f598a47b1210d2e9d6f47dec9490?source=rss)
-
----
-
-### [認知症は食事で予防できるもの？ 魚はやっぱりいいの？ 鍵は「地中海食」？（dancyu）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9BbWVQMk5JRDZrM0w4SnNUNEQxMWN1RnYtZmRNVmE0UzlJeEVMYWpKVFVXT0hMa1BqNUtXYUNtd3hfaGF3b3I2MmZoTGJOS3gzZzFTU2w5NEJibmJZaC02Y3FIcWhpWG5DdlZkQlktTlEtQ2pXLXo1Y293RTBiMEE?oc=5)
-
-2026-12-11
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9BbWVQMk5JRDZrM0w4SnNUNEQxMWN1RnYtZmRNVmE0UzlJeEVMYWpKVFVXT0hMa1BqNUtXYUNtd3hfaGF3b3I2MmZoTGJOS3gzZzFTU2w5NEJibmJZaC02Y3FIcWhpWG5DdlZkQlktTlEtQ2pXLXo1Y293RTBiMEE?oc=5)
-
----
-
-### [認知症リスクを50%低減 「脳の健康」を守るための「1日5分」の動きとは（クーリエ・ジャポン）](https://news.google.com/rss/articles/CBMif0FVX3lxTE0wX1U3TlphMGpyTzVkY3cwbjhyYTkyS2ducFExN1pVNVNMaW0zY2stSUQ0Q2J4WW5OQlBlWVV1VzZxZWFDMlhtNVJBQi1fcmNfaFJydHpUeUhSTjBZMzdxNUhobmVjR2hfMENqdWdnWXhBaGRhNTBiTDRCOVdLdU0?oc=5)
-
-2026-12-10
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE0wX1U3TlphMGpyTzVkY3cwbjhyYTkyS2ducFExN1pVNVNMaW0zY2stSUQ0Q2J4WW5OQlBlWVV1VzZxZWFDMlhtNVJBQi1fcmNfaFJydHpUeUhSTjBZMzdxNUhobmVjR2hfMENqdWdnWXhBaGRhNTBiTDRCOVdLdU0?oc=5)
-
----
-
-### [「あそこは私の家じゃない。家に帰りたい…」と繰り返す〈老人ホーム入居中・要介護3〉の82歳妻。家に帰してあげられないかと話し合う夫と長女に、長男が投げかけた〈素朴な疑問〉【FPが解説】(THE GOLD ONLINE（ゴールドオンライン）)](https://news.yahoo.co.jp/articles/7a6a0491811d6ebba56e099a89c007e11822bc07?source=rss)
-
-2026-12-10
-
-出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/7a6a0491811d6ebba56e099a89c007e11822bc07?source=rss)
-
----
-
-### [認知症の母と13年綴ったエンディングノート、14年目にした決断と達成感の正体(介護ポストセブン)](https://news.yahoo.co.jp/articles/dbd28dc050be7ed44bace96cff203c2e1a342122?source=rss)
-
-2026-12-10
-
-出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/dbd28dc050be7ed44bace96cff203c2e1a342122?source=rss)
-
----
-
-### [【最新研究】1日5分の「息の上がる動き」が認知症リスクを半減させる | 長時間のまとまった運動はできなくても](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRcDB1WlliajI1Nnd6aVNkeHNZQ1dEMTZ3aVNVMTRldGZwVV9mOGxpUWF1X3J1R2JLYWU4Z0U3M2doVC1oclJDUTBWT201VUdRa1ZV?oc=5)
-
-2026-12-10
-
-出典: [クーリエ・ジャポン](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRcDB1WlliajI1Nnd6aVNkeHNZQ1dEMTZ3aVNVMTRldGZwVV9mOGxpUWF1X3J1R2JLYWU4Z0U3M2doVC1oclJDUTBWT201VUdRa1ZV?oc=5)
 
 ---
 

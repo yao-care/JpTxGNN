@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="ソラナックス０．４ｍｇ錠（選） に関するニュースは？">
-<strong>ソラナックス０．４ｍｇ錠（選）</strong> には現在 <strong>47 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
+<strong>ソラナックス０．４ｍｇ錠（選）</strong> には現在 <strong>48 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/alprazolam/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（47 件）
+## 関連ニュース（48 件）
 
 ### [ニトリのマットレスで長年の不眠症が解決 (2026年12月27日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE16cy1HVm5Dazg1YmZ0NTQyS1lUcDZzVjJFeXQzVmJZWXR6UnUtblRiVzd0MExscXRFTmJNeDd3YXlZQTB3OE10RU9tSElVNlZKb0hYcGNZTXBjM2pqNnc?oc=5)
 
@@ -73,6 +73,16 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L3）</span>
 
 出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1iRHVlbG9ya2l4TWx1Yk5FbE9xY2V5TzBFSDQ2Ynd6c09JSUNFanRhei1XX2ZXUVpSc3hTdnRYQkpyc1hIc3lDQXgwRTlOeFhNc3FPQXFnTWJrZm9BLTlxcHExbTlrcDJkSXZObHF3?oc=5)
+
+---
+
+### [「緊張でおなかを下す」のはなぜ？ 『過敏性腸症候群』になりやすい人と本番前の備えを医師が解説 (2026年12月25日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE11ZnB0aFpSeWNCQ0lUYUhWMHlVWjk5LVlOY2txc3dIWW9UN0Z1ejRPQjRIT1Q4Rzc4Z2x6b2hSb3dmcmtvY0dXZWdxZUZ0VV9lSnFaUkZoTEpYNEtxU2c?oc=5)
+
+2026-12-25 <span class="news-indication-tag">過敏性腸症候群</span>
+
+<span class="news-basis">対応：「過敏性腸症候群」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE11ZnB0aFpSeWNCQ0lUYUhWMHlVWjk5LVlOY2txc3dIWW9UN0Z1ejRPQjRIT1Q4Rzc4Z2x6b2hSb3dmcmtvY0dXZWdxZUZ0VV9lSnFaUkZoTEpYNEtxU2c?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5xOTNEMXNiS0Jtbk9mS1VpdnQzRUxtb3Z5TzlxZ0hzX0ZoalFwVEdSMjFTV3J4UUZkZXVvckMyblNWVEc1dHNrdHU4NHlXbjVoVnJOYVBZR0sxNVlXYjE3dmE0eFJQUl9pWUlhYmN5ZmIwWlhGX05YQkU0d1I?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE10ZzVUamNLOEpZZGtobnBYQ1BLMWtMb1pfLWQ5VG9HT1ZuampjeEZONmlINDh3Qks0NnFVVU9DQW15QmwwRzRFVzFiSk1zTEEzWnN2REFEWTBKaDdvU2Q2UHhhNThQREVXclFualNXbG1md1RXNDlBZWNvRXQ?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTFBCbXZ3QnJrazdnVkx1UnJrSFZreG93WnJ1SlA2NTJSelB2YXJaODBJNFE3aU5DN0pTdFBPZjg3RkxST1d4bkZtTnlGOE0zZk94VF9mWU9sTFRoejloN0stOTJHemFBME1rTFBGZmpDcHdWS216d2tzYno1Z1c?oc=5)
 
 ---
 

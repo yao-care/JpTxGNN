@@ -44,6 +44,26 @@ last_modified_at: 2026-12-29
 
 ## 関連ニュース（50 件）
 
+### [特定の症状がない人については、糖尿病スクリーニングの対象年齢を35歳に引き下げる。](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZGktSlFNQ1dWX2JWRmpPdmcwRkdnb0lXOTJWRnVMRHlIS19Mc3FXcW5IRENQZWFmSHNqYkVQQS0ycS12R2Z4cHpkVVphZGtXU3FFMUtEbFFoQ09MZWp4WWM1dmdPT2JwZ0QwMXlWWkMzbWJydk1xOE9TRVc1R2lHNUZEVzN0bEtuc1dONS1wNEZiYVN3c0pDWklQLWdfWXVSaENoWXlDODY4UQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZGktSlFNQ1dWX2JWRmpPdmcwRkdnb0lXOTJWRnVMRHlIS19Mc3FXcW5IRENQZWFmSHNqYkVQQS0ycS12R2Z4cHpkVVphZGtXU3FFMUtEbFFoQ09MZWp4WWM1dmdPT2JwZ0QwMXlWWkMzbWJydk1xOE9TRVc1R2lHNUZEVzN0bEtuc1dONS1wNEZiYVN3c0pDWklQLWdfWXVSaENoWXlDODY4UQ?oc=5)
+
+---
+
+### [【MBN】変形性関節症の警告…膝をどう守るか](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9memxlRXFNMW5TVHMxQ2Q2WHZMNERjSi1DMzMxb01HUHZMdXppZVY5TGR0SE1TcEg2QVNweS1WclB5ZnZ4dmF5RDRaQklNYTZ1Snc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">変形性関節症</span>
+
+<span class="news-basis">対応：「変形性関節症」→ 既存の適応症</span>
+
+出典: [매일경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9memxlRXFNMW5TVHMxQ2Q2WHZMNERjSi1DMzMxb01HUHZMdXppZVY5TGR0SE1TcEg2QVNweS1WclB5ZnZ4dmF5RDRaQklNYTZ1Snc?oc=5)
+
+---
+
 ### [糖尿病を患う高齢者におけるデング熱：注意すべき4つのリスク。](https://news.google.com/rss/articles/CBMilwFBVV95cUxQV2duUkZubFZuRWJBbDRDLURnUUszWjNSZ25ueW5WVjdJWm5zbWhmMDJfaVdsa1lxQkhmMDlSRXhiSVpueG5TQThVeEZNazZfZVFzQjdGWF9lMDZVeHpiU0JSMDlSOWp1NFd4R2NDOW83STVITlM1Y2lWNXIyRmNaNTN5bE1lVWJlVXVldHVBMnUwaFA2eUdr?oc=5)
 
 2026-12-29 <span class="news-indication-tag">糖尿病</span>
@@ -521,26 +541,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nempGWU9BSzJpMmZwbFJvMXZUVE5NVnJHWllLSFdFN29Ibm9udGRRVDUtSGFXclc0ZVVQaG9GVmU2bUVFYzZieWtNRGxBWUhEV213cEs1Z3NzSGxTM0E?oc=5)
-
----
-
-### [天候が寒くなり、変形性関節症の人は痛みが長引く](https://news.google.com/rss/articles/CBMisgFBVV95cUxQNjNZdWxEN294RGkwa0xtaVJEVGFlTno0eGhSX1pTYjRvdzFZT1VKaWhHWExua1VKd1o4STduT1FSaFZEazFYcUZBZUJIc0x5OXFUTV9fRnVUclBKZkhZT1Q2b1AtaVdobWtMWFZWZVFITGs4UnBUZGlWRFh2bVhPRjNkbWZEOGtmMDRTN2cyMTBUYW9tMU80ZjAtaTI1UTJ0bllWcnlTdTZCWWdsZVhKemd3?oc=5)
-
-2026-12-13 <span class="news-indication-tag">変形性関節症</span>
-
-<span class="news-basis">対応：「変形性関節症」→ 既存の適応症</span>
-
-出典: [Laodong.vn](https://news.google.com/rss/articles/CBMisgFBVV95cUxQNjNZdWxEN294RGkwa0xtaVJEVGFlTno0eGhSX1pTYjRvdzFZT1VKaWhHWExua1VKd1o4STduT1FSaFZEazFYcUZBZUJIc0x5OXFUTV9fRnVUclBKZkhZT1Q2b1AtaVdobWtMWFZWZVFITGs4UnBUZGlWRFh2bVhPRjNkbWZEOGtmMDRTN2cyMTBUYW9tMU80ZjAtaTI1UTJ0bllWcnlTdTZCWWdsZVhKemd3?oc=5)
-
----
-
-### [変形性股関節症に対する運動、期待ほどの効果は得られない？｜CareNet.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WTnhTcWMzOEpWUUtUZFVfWGkyeHIwZEdjbmlVajB5NHBrOHBhMnBYSjFBYWI2Ym5tdmQwQUdxMXVtc2RFZjRQMUxEUUhuakdlb0NRYm9yb21XUQ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">変形性股関節症</span>
-
-<span class="news-basis">対応：「変形性股関節症」→ 既存の適応症</span>
-
-出典: [CareNet.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WTnhTcWMzOEpWUUtUZFVfWGkyeHIwZEdjbmlVajB5NHBrOHBhMnBYSjFBYWI2Ym5tdmQwQUdxMXVtc2RFZjRQMUxEUUhuakdlb0NRYm9yb21XUQ?oc=5)
 
 ---
 

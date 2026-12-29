@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="パロキセチン錠２０ｍｇ「ＳＰＫＫ」 に関するニュースは？">
-<strong>パロキセチン錠２０ｍｇ「ＳＰＫＫ」</strong> には現在 <strong>40 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>パロキセチン錠２０ｍｇ「ＳＰＫＫ」</strong> には現在 <strong>39 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/paroxetine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（40 件）
+## 関連ニュース（39 件）
 
 ### [『結婚地獄』オ・ウンヨン、夫を探し続ける妻に分離不安障害の可能性指摘【スター別TV】](https://news.google.com/rss/articles/CBMihAFBVV95cUxNUC1pWWJ6ZjNVMFU0ZmdrVnUwVjNfWDdXd3UxcDdMc1Y4NmJwczJidzE3MjJyMENFS1NEYnJ0d1NMRGpSb0ZaZDRJYmlFTml1WHhNcGpoWUpyT1lvUWlTWnBuUDhzREp1UzJjM0dpbWQxNWlUN2RmSUkxQVVTSDJzZTc0aTE?oc=5)
 
@@ -422,16 +422,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「不安症」→ 既存の適応症</span>
 
 出典: [www.famtimes.co.kr](https://news.google.com/rss/articles/CBMickFVX3lxTFBja05rUXlhSXcyQWtGXzZFS1VxYVdtYXA0UTh6Y1FidkY3YmFtQW5WNmgxaFJnTm9WbDEwVzFoSnJCOUNLWnVDcnk3SXZWSXJxeVpIX014cWdKTzRvalI1WXRXQ3U0TFV5R29KTk5mWXhDUQ?oc=5)
-
----
-
-### [「満員電車で突然、呼吸ができなくなった」28歳人気トレーナー田辺莉咲子さんが明かした、パニック障害と向き合った7年【前編】](https://news.google.com/rss/articles/CBMif0FVX3lxTFA3ZUZLZTVSSC1UcmRfUmRIV29zMTlHZDNGSzMxVmN0OEt6YVY3NGRjczdwbHdqREJ1VkFIT0ZRajlJTTlNaV9xVDk5WVp3Tml5QmpQMW03SGdqQTl2VXZsYlhRUHo4ZVM0X2lGMjhuQjRvNmNWOGl4ckk2RlJEczQ?oc=5)
-
-2026-11-29 <span class="news-indication-tag">パニック障害</span>
-
-<span class="news-basis">対応：「パニック障害」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFA3ZUZLZTVSSC1UcmRfUmRIV29zMTlHZDNGSzMxVmN0OEt6YVY3NGRjczdwbHdqREJ1VkFIT0ZRajlJTTlNaV9xVDk5WVp3Tml5QmpQMW03SGdqQTl2VXZsYlhRUHo4ZVM0X2lGMjhuQjRvNmNWOGl4ckk2RlJEczQ?oc=5)
 
 ---
 

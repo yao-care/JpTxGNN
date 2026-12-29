@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Cabozantinib に関する健康ニュース。予測適応症 5 件。"
 permalink: /news/cabozantinib/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-29
 ---
 
 # Cabozantinib 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Cabozantinib に関するニュースは？">
-<strong>Cabozantinib</strong> には現在 <strong>3 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
+<strong>Cabozantinib</strong> には現在 <strong>4 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/cabozantinib/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（3 件）
+## 関連ニュース（4 件）
+
+### [美時、初の505(b)(2)米国薬事承認を取得 Cabozantinibで年間販売20億ドル市場に挑む - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE5GV3R5UlN3Q1YwdC1SakhSOXdOLVZ2eERTTDdYTy1wOXl5OV9IQ2VYaTVQWGFpRnp2Z1Vibnc4dVpzUkFfVmZJdm83LU85XzNpY0lqZlNBSlZlN2pTV2hPMGIzMG5oMUtYYWNCTFF1WW5WWDhX?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Cabozantinib</span>
+
+<span class="news-basis">対応：「cabozantinib」→ ニュースが本剤に言及</span>
+
+出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE5GV3R5UlN3Q1YwdC1SakhSOXdOLVZ2eERTTDdYTy1wOXl5OV9IQ2VYaTVQWGFpRnp2Z1Vibnc4dVpzUkFfVmZJdm83LU85XzNpY0lqZlNBSlZlN2pTV2hPMGIzMG5oMUtYYWNCTFF1WW5WWDhX?oc=5)
+
+---
 
 ### [パソコンを駆使して、未来の子供のために活動する筋萎縮性側索硬化症（ALS）の患者。前向きな姿に、ナースの価値観が変化](https://news.google.com/rss/articles/CBMie0FVX3lxTE5aaHY4elVLaVBLYV9naFo4MGJjelRmTDU4WlpSbFNXNU1kSXlyYlBGMXpXZTNoeV9NcGtkU004YlhORGNuZzlfekVrZjVETlB3LWxxd2tXR296Mk5HcVhTNllyR1BHUS1oUEphTTd0eDNjZG5OVmUtUHNFYw?oc=5)
 
