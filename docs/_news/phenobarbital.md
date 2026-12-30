@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Phenobarbital に関する健康ニュース。予測適応症 3 件。"
 permalink: /news/phenobarbital/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Phenobarbital 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Phenobarbital に関するニュースは？">
-<strong>Phenobarbital</strong> には現在 <strong>41 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
+<strong>Phenobarbital</strong> には現在 <strong>40 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/phenobarbital/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（41 件）
+## 関連ニュース（40 件）
 
 ### [ニトリのマットレスで長年の不眠症が解決 (2026年12月27日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE16cy1HVm5Dazg1YmZ0NTQyS1lUcDZzVjJFeXQzVmJZWXR6UnUtblRiVzd0MExscXRFTmJNeDd3YXlZQTB3OE10RU9tSElVNlZKb0hYcGNZTXBjM2pqNnc?oc=5)
 
@@ -434,16 +434,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「睡眠障害」→ 既存の適応症</span>
 
 出典: [www.famtimes.co.kr](https://news.google.com/rss/articles/CBMickFVX3lxTFBja05rUXlhSXcyQWtGXzZFS1VxYVdtYXA0UTh6Y1FidkY3YmFtQW5WNmgxaFJnTm9WbDEwVzFoSnJCOUNLWnVDcnk3SXZWSXJxeVpIX014cWdKTzRvalI1WXRXQ3U0TFV5R29KTk5mWXhDUQ?oc=5)
-
----
-
-### [不眠症の人が「コールドスリープ」に挑戦…!!眠れない＆設定温度も間違えられ「ただの寒い空間」という悲劇](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1seVJwaW5sSWhDdjlmRlZfUWV3Ukk2LUotcWtOOHl5VUxkUFp4MUVqR3dzZzZjY1hrcVJ4cjRJa0N6a2lVSGMxWGNFa0Y5clM3aHJsSNIBW0FVX3lxTE4tRXgyR3c5SUI2SDFBOUJqLW1aSEVnc01IRnN3ckFLcjk2OUVleXp6emlKeTFqWmtuUU5XX3ZRNUtqVjlhTEYzMWdlcU5MMWRCWUE4WUtZM0xLblk?oc=5)
-
-2026-11-29 <span class="news-indication-tag">不眠症</span>
-
-<span class="news-basis">対応：「不眠症」→ 既存の適応症</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1seVJwaW5sSWhDdjlmRlZfUWV3Ukk2LUotcWtOOHl5VUxkUFp4MUVqR3dzZzZjY1hrcVJ4cjRJa0N6a2lVSGMxWGNFa0Y5clM3aHJsSNIBW0FVX3lxTE4tRXgyR3c5SUI2SDFBOUJqLW1aSEVnc01IRnN3ckFLcjk2OUVleXp6emlKeTFqWmtuUU5XX3ZRNUtqVjlhTEYzMWdlcU5MMWRCWUE4WUtZM0xLblk?oc=5)
 
 ---
 

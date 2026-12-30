@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Tofogliflozin に関する健康ニュース。予測適応症 8 件。"
 permalink: /news/tofogliflozin/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Tofogliflozin 関連ニュース
@@ -41,6 +41,26 @@ last_modified_at: 2026-12-29
 </div>
 
 ## 関連ニュース（50 件）
+
+### [糖尿病検診の対象年齢を35歳に引き下げる。](https://news.google.com/rss/articles/CBMidEFVX3lxTFBQazRqVzBES3ZqNGZKTVlnTlNiVXFCUEcyTDQwNVVKY0xPQ3hPb1VaRWRIbnRyYVNwNGl5Qm16dVZOR1l2UC13Mkx1ejVTUUdrQXlrU1RkVVV4S1ByMU1USlE2MnMwbXRhVjQ1Y1VYUHlMdVdv?oc=5)
+
+2026-12-30 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">2型糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症；「2型糖尿病」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMidEFVX3lxTFBQazRqVzBES3ZqNGZKTVlnTlNiVXFCUEcyTDQwNVVKY0xPQ3hPb1VaRWRIbnRyYVNwNGl5Qm16dVZOR1l2UC13Mkx1ejVTUUdrQXlrU1RkVVV4S1ByMU1USlE2MnMwbXRhVjQ1Y1VYUHlMdVdv?oc=5)
+
+---
+
+### [糖尿病だと歯の治療後に治りにくいのはなぜ？ 新潟大学がラットと細胞で研究](https://news.google.com/rss/articles/CBMiREFVX3lxTE5VT1BmbXJUOGR5QjJnalJZTmltMWoxN0lNYmhYUlZ1UW5VVTFCSXJLMUJFcUtNczAwMWZzRV9Ja3VRS2hH?oc=5)
+
+2026-12-29 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [にいがた経済新聞](https://news.google.com/rss/articles/CBMiREFVX3lxTE5VT1BmbXJUOGR5QjJnalJZTmltMWoxN0lNYmhYUlZ1UW5VVTFCSXJLMUJFcUtNczAwMWZzRV9Ja3VRS2hH?oc=5)
+
+---
 
 ### [特定の症状がない人については、糖尿病スクリーニングの対象年齢を35歳に引き下げる。](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZGktSlFNQ1dWX2JWRmpPdmcwRkdnb0lXOTJWRnVMRHlIS19Mc3FXcW5IRENQZWFmSHNqYkVQQS0ycS12R2Z4cHpkVVphZGtXU3FFMUtEbFFoQ09MZWp4WWM1dmdPT2JwZ0QwMXlWWkMzbWJydk1xOE9TRVc1R2lHNUZEVzN0bEtuc1dONS1wNEZiYVN3c0pDWklQLWdfWXVSaENoWXlDODY4UQ?oc=5)
 
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症；「2型糖尿病」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxPVnkzWHhMNHRHS215QzZxRUQ5U2V4SUY0RS15Nl9LWEltenppbjlndnpWY0lEQ25TYzIyZmF0NDJZMXJRbkd6SGNnVTJLTE9JbzI2VG9lTThUU2lBWGFKQVJEN2lSSlhjenRYaXVIcEwxV24zbHlMLVZCRWFTMVdJYjBnalI?oc=5)
-
----
-
-### [内分泌疾患および糖尿病の治療能力を向上させる。](https://news.google.com/rss/articles/CBMijAFBVV95cUxOT0Y3U1VRc1NkUElENXBHYU5SeWhBV2hpRnU0aWJRRGpVWW9VaWlUMmhIa2JBei1kSnkwdWRBb2Z4ejI4Z1pDSjVRajltQXFHdW5JNlZYeW85anNabklVUEtlakhITjdxcWVhRkNpUjBXM0VPbjF1TWZidDVmbi1LVHRWY29ETFBJanJVLQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxOT0Y3U1VRc1NkUElENXBHYU5SeWhBV2hpRnU0aWJRRGpVWW9VaWlUMmhIa2JBei1kSnkwdWRBb2Z4ejI4Z1pDSjVRajltQXFHdW5JNlZYeW85anNabklVUEtlakhITjdxcWVhRkNpUjBXM0VPbjF1TWZidDVmbi1LVHRWY29ETFBJanJVLQ?oc=5)
-
----
-
-### [急性発症1型糖尿病で部分寛解が長期持続する患者の特徴とは？ 日本人1型糖尿病データベース研究で予測因子が示唆](https://news.google.com/rss/articles/CBMia0FVX3lxTFBUZWRjOW4tVnJ0aWE5OUFIOU16MnlOMndidXp0YkJLY1VDdDYzV1p2eDhXS3VsY01TQmpXeTJFRzlXYS1VZUNaQUsyMnpMcU5LQlRWbFpTaldFaFp6elJiMlZ5bkVCdno0WlhR?oc=5)
-
-2026-12-08 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [糖尿病リソースガイド](https://news.google.com/rss/articles/CBMia0FVX3lxTFBUZWRjOW4tVnJ0aWE5OUFIOU16MnlOMndidXp0YkJLY1VDdDYzV1p2eDhXS3VsY01TQmpXeTJFRzlXYS1VZUNaQUsyMnpMcU5LQlRWbFpTaldFaFp6elJiMlZ5bkVCdno0WlhR?oc=5)
 
 ---
 

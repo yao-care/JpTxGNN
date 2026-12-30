@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Paclitaxel に関する健康ニュース。予測適応症 2 件。"
 permalink: /news/paclitaxel/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Paclitaxel 関連ニュース
@@ -35,6 +35,26 @@ last_modified_at: 2026-12-29
 </div>
 
 ## 関連ニュース（50 件）
+
+### [凍結療法は早期乳がんの新たな治療選択肢に？](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uR1MwY01CV1NqRzREX21WaGUzZmEtQ0l3LWJZaVZtR0x0SGs2RnA5d0Jvb25RTXBxWFRVTjdjWHRkczZmVlRQSXd2WXVpTm8tRktGM3o0S2dLZw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uR1MwY01CV1NqRzREX21WaGUzZmEtQ0l3LWJZaVZtR0x0SGs2RnA5d0Jvb25RTXBxWFRVTjdjWHRkczZmVlRQSXd2WXVpTm8tRktGM3o0S2dLZw?oc=5)
+
+---
+
+### [XtalPi、AI設計のSIGX1094で卵巣がんの初期シグナルを報告](https://news.google.com/rss/articles/CBMilwFBVV95cUxPS0xlUHEtTUJQcVZacHVQQzF1QjB5ZXBqdmpoamR0NzBMUVBleUxISXVYRXdzZmlsd3NBZ2xlUnMzQ1ZGS1BVcWF1SFJ4MnZIS3VOVXU2TnJXMzFoVE9LWm9KanF2RFdFUkMzOUhZakJaaWh4N3FnMGJJOWNvV0JkMHY1UVZYaUxWRG51RG5iYmpQWWliTVlB?oc=5)
+
+2026-12-29 <span class="news-indication-tag">卵巣がん</span>
+
+<span class="news-basis">対応：「卵巣がん」→ 既存の適応症</span>
+
+出典: [Unite.AI](https://news.google.com/rss/articles/CBMilwFBVV95cUxPS0xlUHEtTUJQcVZacHVQQzF1QjB5ZXBqdmpoamR0NzBMUVBleUxISXVYRXdzZmlsd3NBZ2xlUnMzQ1ZGS1BVcWF1SFJ4MnZIS3VOVXU2TnJXMzFoVE9LWm9KanF2RFdFUkMzOUhZakJaaWh4N3FnMGJJOWNvV0JkMHY1UVZYaUxWRG51RG5iYmpQWWliTVlB?oc=5)
+
+---
 
 ### [【闘病】「ステージ0だから大丈夫だね」が寂しかった…右乳房を全摘した『非浸潤性乳管がん』(メディカルドック)](https://news.yahoo.co.jp/articles/bc3d2e37eca9b8a77409be2717fb51ace221404b?source=rss)
 
@@ -513,26 +533,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [日本赤十字社](https://news.google.com/rss/articles/CBMiekFVX3lxTE8xZTk1dk5HdjRLdV9UZ3UwdkNQZEdXd3ZjWlhtcTI3Qm0ybjRwb2ZIcWJPSmdpTXAxNHBmcmJyS091RG5kV1FUUTJfbTV1NHUxa0pvRUpSRGxzMDdVNHNhRERTX1htWExHVDF0a0hoemlDYUdQSWx3b0FB?oc=5)
-
----
-
-### [喫煙も飲酒もしない若い男性が、食道がんの初期段階の病変を5つ同時に発見した。](https://news.google.com/rss/articles/CBMixAFBVV95cUxNUXNpMHV1azFxdF9pZDdXcGlSVmdOcnNSSE9YeTJ0emxIZkpGRjRzOXdkLVNNWmFZdVlPbUNiaHVMdGtwT0owdmFVZTJQaXZ6dHE2VWFaNWwzX0lrR1BUWWg3ZEVGcHVMRW5XQmpjRkdFYV9wcDJkWmNLS3VHTVZOSTlLbTBUa3NqRlZpd01lLXh5eDFoZmJvM0xVYzA0MndBSlZFbDlyWGNNU3lyREdHSmYzX1NPT2d6SUJNdHVNXy1UV1RT?oc=5)
-
-2026-12-23 <span class="news-indication-tag">食道がん</span>
-
-<span class="news-basis">対応：「食道がん」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMixAFBVV95cUxNUXNpMHV1azFxdF9pZDdXcGlSVmdOcnNSSE9YeTJ0emxIZkpGRjRzOXdkLVNNWmFZdVlPbUNiaHVMdGtwT0owdmFVZTJQaXZ6dHE2VWFaNWwzX0lrR1BUWWg3ZEVGcHVMRW5XQmpjRkdFYV9wcDJkWmNLS3VHTVZOSTlLbTBUa3NqRlZpd01lLXh5eDFoZmJvM0xVYzA0MndBSlZFbDlyWGNNU3lyREdHSmYzX1NPT2d6SUJNdHVNXy1UV1RT?oc=5)
-
----
-
-### [乳がん経験者が始めた患者支援の取り組みが、学会の優秀演題を受賞！「患者コミュニティ×病院」で取り組む乳房再建ピアサポートプログラムが表彰](https://news.google.com/rss/articles/CBMidkFVX3lxTE5MeWZqRGVWdzlxRjduZFh5STQxUXFZWUV4SnhtMXNwSjJfTjJhMzVNNWtTMDN6cVdXeWZRT0MzUHdaZUdReEVUQ2ZCYWdLeUd5ZkpLNmZENmZvWUJRZTEwMEMwaEIyaFlmNGkxcFJuZ3NvWnZ6d2c?oc=5)
-
-2026-12-23 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMidkFVX3lxTE5MeWZqRGVWdzlxRjduZFh5STQxUXFZWUV4SnhtMXNwSjJfTjJhMzVNNWtTMDN6cVdXeWZRT0MzUHdaZUdReEVUQ2ZCYWdLeUd5ZkpLNmZENmZvWUJRZTEwMEMwaEIyaFlmNGkxcFJuZ3NvWnZ6d2c?oc=5)
 
 ---
 

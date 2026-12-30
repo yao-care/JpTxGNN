@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ニューロタン錠５０ｍｇ（選） に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/losartan/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # ニューロタン錠５０ｍｇ（選） 関連ニュース
@@ -41,6 +41,36 @@ last_modified_at: 2026-12-29
 
 ## 関連ニュース（50 件）
 
+### [糖尿病検診の対象年齢を35歳に引き下げる。](https://news.google.com/rss/articles/CBMidEFVX3lxTFBQazRqVzBES3ZqNGZKTVlnTlNiVXFCUEcyTDQwNVVKY0xPQ3hPb1VaRWRIbnRyYVNwNGl5Qm16dVZOR1l2UC13Mkx1ejVTUUdrQXlrU1RkVVV4S1ByMU1USlE2MnMwbXRhVjQ1Y1VYUHlMdVdv?oc=5)
+
+2026-12-30 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">2型糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMidEFVX3lxTFBQazRqVzBES3ZqNGZKTVlnTlNiVXFCUEcyTDQwNVVKY0xPQ3hPb1VaRWRIbnRyYVNwNGl5Qm16dVZOR1l2UC13Mkx1ejVTUUdrQXlrU1RkVVV4S1ByMU1USlE2MnMwbXRhVjQ1Y1VYUHlMdVdv?oc=5)
+
+---
+
+### [糖尿病だと歯の治療後に治りにくいのはなぜ？ 新潟大学がラットと細胞で研究](https://news.google.com/rss/articles/CBMiREFVX3lxTE5VT1BmbXJUOGR5QjJnalJZTmltMWoxN0lNYmhYUlZ1UW5VVTFCSXJLMUJFcUtNczAwMWZzRV9Ja3VRS2hH?oc=5)
+
+2026-12-29 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [にいがた経済新聞](https://news.google.com/rss/articles/CBMiREFVX3lxTE5VT1BmbXJUOGR5QjJnalJZTmltMWoxN0lNYmhYUlZ1UW5VVTFCSXJLMUJFcUtNczAwMWZzRV9Ja3VRS2hH?oc=5)
+
+---
+
+### [世界の高血圧、約３分の２が未治療・管理不良 ７０カ国・６７万人超の血圧調査](https://news.google.com/rss/articles/CBMibkFVX3lxTFBMMDBWQ3JILXZTUm11UF9LT29QSHFzQXhWakIzdnUwOUNhRk1SVjlZb2toYmIzSlNzcUh0c25tUmViTGlMd2JMUGNNcDJPZUNnRVVoTXh5RkNmNnl6aWROb2U2MVhMc1l6NWxJcVh3?oc=5)
+
+2026-12-29 <span class="news-indication-tag">高血圧</span>
+
+<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMibkFVX3lxTFBMMDBWQ3JILXZTUm11UF9LT29QSHFzQXhWakIzdnUwOUNhRk1SVjlZb2toYmIzSlNzcUh0c25tUmViTGlMd2JMUGNNcDJPZUNnRVVoTXh5RkNmNnl6aWROb2U2MVhMc1l6NWxJcVh3?oc=5)
+
+---
+
 ### [特定の症状がない人については、糖尿病スクリーニングの対象年齢を35歳に引き下げる。](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZGktSlFNQ1dWX2JWRmpPdmcwRkdnb0lXOTJWRnVMRHlIS19Mc3FXcW5IRENQZWFmSHNqYkVQQS0ycS12R2Z4cHpkVVphZGtXU3FFMUtEbFFoQ09MZWp4WWM1dmdPT2JwZ0QwMXlWWkMzbWJydk1xOE9TRVc1R2lHNUZEVzN0bEtuc1dONS1wNEZiYVN3c0pDWklQLWdfWXVSaENoWXlDODY4UQ?oc=5)
 
 2026-12-29 <span class="news-indication-tag">糖尿病</span>
@@ -58,6 +88,16 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQV2duUkZubFZuRWJBbDRDLURnUUszWjNSZ25ueW5WVjdJWm5zbWhmMDJfaVdsa1lxQkhmMDlSRXhiSVpueG5TQThVeEZNazZfZVFzQjdGWF9lMDZVeHpiU0JSMDlSOWp1NFd4R2NDOW83STVITlM1Y2lWNXIyRmNaNTN5bE1lVWJlVXVldHVBMnUwaFA2eUdr?oc=5)
+
+---
+
+### [寒くなると、神経疾患や脳卒中の緊急事態に対応する絶好の機会が訪れます。この機会を逃さないようにしましょう。](https://news.google.com/rss/articles/CBMitAFBVV95cUxPemNwdG92cVF4MUF5Wm13U2VOV2FiQ1MxNHpvX3poQW9Ma05jOTFGQUhaOXJKU0NmWU9GWkJfRHVRQmNDczJtN2dnWmtlWWFYMWVScXJhaGJlUlNNRW8ycG5RSFVzZzdJMG0tY1FTc2ZzVFM0V2RyaUU2aGY4MGZoVHd2eE1mcDJGajZqMHdTdmNqVkJ2Nm5UT2xGeGlMaVJzUjRmdnh4OHhHSk52TFRkcDNGV2s?oc=5)
+
+2026-12-29 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">心筋梗塞</span>
+
+<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxPemNwdG92cVF4MUF5Wm13U2VOV2FiQ1MxNHpvX3poQW9Ma05jOTFGQUhaOXJKU0NmWU9GWkJfRHVRQmNDczJtN2dnWmtlWWFYMWVScXJhaGJlUlNNRW8ycG5RSFVzZzdJMG0tY1FTc2ZzVFM0V2RyaUU2aGY4MGZoVHd2eE1mcDJGajZqMHdTdmNqVkJ2Nm5UT2xGeGlMaVJzUjRmdnh4OHhHSk52TFRkcDNGV2s?oc=5)
 
 ---
 
@@ -498,46 +538,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「高血圧」→ 既存の適応症；「糖尿病」→ 既存の適応症</span>
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/b564b8ba4cc8b7c91944e83a3e3f3ab01843ebf6?source=rss)
-
----
-
-### [血糖値の日内変動や日差変動にも注意 糖尿病未満でも必要なチェック （3ページ目）](https://news.google.com/rss/articles/CBMimgFBVV95cUxNMGwxWVBtYXZCbGI3MFJwTHdFQy1yR0g2QXp4QkxNcWRKYUhVWXRpdVFuTnZTS0JDaV9WNm1vbHNyeWJ3VGdpV0p4ajBlSFVvVnJSN0ZWMERjTWlES2pLOXlxZ29scUV5OWVmU0ZwVnRpSG9uenQ2QTFhUkZPNE1XSVpoVHYxT0c4U19rRzNmeUVnNWxKZU1tVkh3?oc=5)
-
-2026-12-10 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [日本経済新聞](https://news.google.com/rss/articles/CBMimgFBVV95cUxNMGwxWVBtYXZCbGI3MFJwTHdFQy1yR0g2QXp4QkxNcWRKYUhVWXRpdVFuTnZTS0JDaV9WNm1vbHNyeWJ3VGdpV0p4ajBlSFVvVnJSN0ZWMERjTWlES2pLOXlxZ29scUV5OWVmU0ZwVnRpSG9uenQ2QTFhUkZPNE1XSVpoVHYxT0c4U19rRzNmeUVnNWxKZU1tVkh3?oc=5)
-
----
-
-### [血糖値の日内変動や日差変動にも注意 糖尿病未満でも必要なチェック （4ページ目）](https://news.google.com/rss/articles/CBMimgFBVV95cUxOYjRveXIzd1dJRTJtcUtDU1ptZGhGYkg0b0Rhb3FiRi1PT19xXzJ6V1FQUlhvc085RVNkUDVIYV9VRF9DRUg0Z3psOGJpeDVSeW5IWDZKQnBlZEN3cVFFa1hpNTNMU2Nmd2p5Ri0zTDNCV0pzWkdoLXFvLXNaOWxuZHFsZ0lVSlBuZnR4SnpuSFlDX0ljQ0ZXR013?oc=5)
-
-2026-12-10 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">2型糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [日本経済新聞](https://news.google.com/rss/articles/CBMimgFBVV95cUxOYjRveXIzd1dJRTJtcUtDU1ptZGhGYkg0b0Rhb3FiRi1PT19xXzJ6V1FQUlhvc085RVNkUDVIYV9VRF9DRUg0Z3psOGJpeDVSeW5IWDZKQnBlZEN3cVFFa1hpNTNMU2Nmd2p5Ri0zTDNCV0pzWkdoLXFvLXNaOWxuZHFsZ0lVSlBuZnR4SnpuSFlDX0ljQ0ZXR013?oc=5)
-
----
-
-### [「狭心症」の初期症状は胸痛だけ？女性や糖尿病のある人が見逃しやすい“サイン”とは](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yZTlENnhoLWNMeEFhTXFDYW5hTGhLQlpjeWRQdWtUVVMxc3pLT3JqVkVMRGZSZnI4TFB3N01WN05vcGg4c29QU1NNWFlJd21XYlVzalpFRU5OVWFmQm5N?oc=5)
-
-2026-12-10 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">狭心症</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yZTlENnhoLWNMeEFhTXFDYW5hTGhLQlpjeWRQdWtUVVMxc3pLT3JqVkVMRGZSZnI4TFB3N01WN05vcGg4c29QU1NNWFlJd21XYlVzalpFRU5OVWFmQm5N?oc=5)
-
----
-
-### [「天然」の食品着色料であっても高血圧リスクが大幅上昇、心疾患の要因にも　新研究(CNN.co.jp)](https://news.yahoo.co.jp/articles/15b12e926a16d9e11364dd2a6c74e9a1bf36e270?source=rss)
-
-2026-12-10 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">血管疾患</span>
-
-<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/15b12e926a16d9e11364dd2a6c74e9a1bf36e270?source=rss)
 
 ---
 

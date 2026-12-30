@@ -3,9 +3,9 @@ layout: default
 title: "肝臓がん (liver sarcoma) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "肝臓がん (liver sarcoma) に関する健康ニュース。ニュース 33 件、関連医薬品 1 件。"
+description: "肝臓がん (liver sarcoma) に関する健康ニュース。ニュース 32 件、関連医薬品 1 件。"
 permalink: /news/liver-sarcoma/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # 肝臓がん (liver sarcoma) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="肝臓がん (liver sarcoma) に関するニュースは？">
-<strong>肝臓がん (liver sarcoma)</strong> には現在 <strong>33 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>肝臓がん (liver sarcoma)</strong> には現在 <strong>32 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## 関連ニュース（33 件）
+## 関連ニュース（32 件）
 
 ### [がん死亡者数で2番目に多い大腸がん…内視鏡検査の受診が増えれば、患者も死亡者も減らせる！米国で実証済み](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMHJjakV1VUhxdVhZT0FGQXR1aGhSN0hfdl9Bbk91ajlWUDU1MUZfcDdhNE9IQ2NqVm40cXJ5UGFVNkUzMFBUT2NGRHpKYjBEdjQtLW9mcGF3YV9KU0NpS053S0dtdWlJZS1QckxVa2ZJZjZOZ0tSSThxZjNsYW9JcVNobmM2bG4t?oc=5)
 
@@ -285,14 +285,6 @@ last_modified_at: 2026-12-28
 2026-12-01
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBONHNBQ1Q4a0ctSjdnZEY0d0laWmpWcVozTnZsbGpRWi1wY1Z0WlQzbURTNl9PSUNzS0tuZjd4OXZzeG9zREpoVENWXzZEaWhSWEZfenZmOVNXWkpmQU1OUXdRMUVOX0pmNnlEbW1QMXhRR28xd3QzeXFEcEhCRUU?oc=5)
-
----
-
-### [肝臓がんの治療を続けていた玉村豊男。痛みもダメージも少ない＜優れた治療＞のはずが、1000件に1例あるかないかの医療事故に遭ってしまい…(婦人公論.jp)](https://news.yahoo.co.jp/articles/cf97921ea0a0a298959e3c019b69360abe54c581?source=rss)
-
-2026-11-30
-
-出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/cf97921ea0a0a298959e3c019b69360abe54c581?source=rss)
 
 ---
 

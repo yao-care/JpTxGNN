@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Anastrozole に関する健康ニュース。予測適応症 5 件。"
 permalink: /news/anastrozole/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Anastrozole 関連ニュース
@@ -38,6 +38,16 @@ last_modified_at: 2026-12-29
 </div>
 
 ## 関連ニュース（50 件）
+
+### [凍結療法は早期乳がんの新たな治療選択肢に？](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uR1MwY01CV1NqRzREX21WaGUzZmEtQ0l3LWJZaVZtR0x0SGs2RnA5d0Jvb25RTXBxWFRVTjdjWHRkczZmVlRQSXd2WXVpTm8tRktGM3o0S2dLZw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uR1MwY01CV1NqRzREX21WaGUzZmEtQ0l3LWJZaVZtR0x0SGs2RnA5d0Jvb25RTXBxWFRVTjdjWHRkczZmVlRQSXd2WXVpTm8tRktGM3o0S2dLZw?oc=5)
+
+---
 
 ### [【闘病】「ステージ0だから大丈夫だね」が寂しかった…右乳房を全摘した『非浸潤性乳管がん』(メディカルドック)](https://news.yahoo.co.jp/articles/bc3d2e37eca9b8a77409be2717fb51ace221404b?source=rss)
 
@@ -526,16 +536,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [Infoseek](https://news.google.com/rss/articles/CBMickFVX3lxTE42NVNVa2pFTkxyTUhUZm80NHFxY2VzM0JqLWpFcWxNb3ptelQ0RUdOYWo5SXUyWVM2azJORlE4OVRIbVlNOXA2aUxWN0ViOVpDRkJIbzhINVNDZFpleXhNcWNLb213Rmtzc0JhUlA0Tnp1dw?oc=5)
-
----
-
-### [アルプスグループ、乳がん研究でオルガノイド形成率90%を報告 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTE9DbUdTNmVhN3pkRmxDRXViemNlVVJhLUpoSkxRMkxTdldBRXh0Y1F0ZTcyN1RNNjVkYzhlVWYyS1BubFNaUE9CQk5xSWJGY3RydVhQejZtR1g4Y1lUWnV1M1JldXB1MjFMS1p6aHhVLUY?oc=5)
-
-2026-12-23 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTE9DbUdTNmVhN3pkRmxDRXViemNlVVJhLUpoSkxRMkxTdldBRXh0Y1F0ZTcyN1RNNjVkYzhlVWYyS1BubFNaUE9CQk5xSWJGY3RydVhQejZtR1g4Y1lUWnV1M1JldXB1MjFMS1p6aHhVLUY?oc=5)
 
 ---
 

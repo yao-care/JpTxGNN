@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ディオバンＯＤ錠１６０ｍｇ（選） に関する健康ニュース。予測適応症 6 件。"
 permalink: /news/valsartan/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # ディオバンＯＤ錠１６０ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="ディオバンＯＤ錠１６０ｍｇ（選） に関するニュースは？">
-<strong>ディオバンＯＤ錠１６０ｍｇ（選）</strong> には現在 <strong>18 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
+<strong>ディオバンＯＤ錠１６０ｍｇ（選）</strong> には現在 <strong>20 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/valsartan/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（18 件）
+## 関連ニュース（20 件）
+
+### [世界の高血圧、約３分の２が未治療・管理不良 ７０カ国・６７万人超の血圧調査](https://news.google.com/rss/articles/CBMibkFVX3lxTFBMMDBWQ3JILXZTUm11UF9LT29QSHFzQXhWakIzdnUwOUNhRk1SVjlZb2toYmIzSlNzcUh0c25tUmViTGlMd2JMUGNNcDJPZUNnRVVoTXh5RkNmNnl6aWROb2U2MVhMc1l6NWxJcVh3?oc=5)
+
+2026-12-29 <span class="news-indication-tag">高血圧</span>
+
+<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMibkFVX3lxTFBMMDBWQ3JILXZTUm11UF9LT29QSHFzQXhWakIzdnUwOUNhRk1SVjlZb2toYmIzSlNzcUh0c25tUmViTGlMd2JMUGNNcDJPZUNnRVVoTXh5RkNmNnl6aWROb2U2MVhMc1l6NWxJcVh3?oc=5)
+
+---
+
+### [寒くなると、神経疾患や脳卒中の緊急事態に対応する絶好の機会が訪れます。この機会を逃さないようにしましょう。](https://news.google.com/rss/articles/CBMitAFBVV95cUxPemNwdG92cVF4MUF5Wm13U2VOV2FiQ1MxNHpvX3poQW9Ma05jOTFGQUhaOXJKU0NmWU9GWkJfRHVRQmNDczJtN2dnWmtlWWFYMWVScXJhaGJlUlNNRW8ycG5RSFVzZzdJMG0tY1FTc2ZzVFM0V2RyaUU2aGY4MGZoVHd2eE1mcDJGajZqMHdTdmNqVkJ2Nm5UT2xGeGlMaVJzUjRmdnh4OHhHSk52TFRkcDNGV2s?oc=5)
+
+2026-12-29 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">心筋梗塞</span>
+
+<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxPemNwdG92cVF4MUF5Wm13U2VOV2FiQ1MxNHpvX3poQW9Ma05jOTFGQUhaOXJKU0NmWU9GWkJfRHVRQmNDczJtN2dnWmtlWWFYMWVScXJhaGJlUlNNRW8ycG5RSFVzZzdJMG0tY1FTc2ZzVFM0V2RyaUU2aGY4MGZoVHd2eE1mcDJGajZqMHdTdmNqVkJ2Nm5UT2xGeGlMaVJzUjRmdnh4OHhHSk52TFRkcDNGV2s?oc=5)
+
+---
 
 ### [「血糖値」だけ見ていませんか？ 糖尿病の人が『高血圧』を放置すると高まる合併症のリスクを医師が解説](https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xWGQxYTRleXFvZ0NIbFZxMW9mYnlHaWFJRU9NVWRhVElybFN4TWZIVFcyZjZMRm93TldDMk1BbHVodVZ2ZldOTFRaeWhoeHNXWkE1bjVFRjZ0OGpv?oc=5)
 

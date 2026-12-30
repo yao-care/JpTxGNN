@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "サインバルタカプセル３０ｍｇ（選） に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/duloxetine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # サインバルタカプセル３０ｍｇ（選） 関連ニュース
@@ -43,6 +43,46 @@ last_modified_at: 2026-12-29
 </div>
 
 ## 関連ニュース（50 件）
+
+### [糖尿病検診の対象年齢を35歳に引き下げる。](https://news.google.com/rss/articles/CBMidEFVX3lxTFBQazRqVzBES3ZqNGZKTVlnTlNiVXFCUEcyTDQwNVVKY0xPQ3hPb1VaRWRIbnRyYVNwNGl5Qm16dVZOR1l2UC13Mkx1ejVTUUdrQXlrU1RkVVV4S1ByMU1USlE2MnMwbXRhVjQ1Y1VYUHlMdVdv?oc=5)
+
+2026-12-30 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">2型糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMidEFVX3lxTFBQazRqVzBES3ZqNGZKTVlnTlNiVXFCUEcyTDQwNVVKY0xPQ3hPb1VaRWRIbnRyYVNwNGl5Qm16dVZOR1l2UC13Mkx1ejVTUUdrQXlrU1RkVVV4S1ByMU1USlE2MnMwbXRhVjQ1Y1VYUHlMdVdv?oc=5)
+
+---
+
+### [糖尿病だと歯の治療後に治りにくいのはなぜ？ 新潟大学がラットと細胞で研究](https://news.google.com/rss/articles/CBMiREFVX3lxTE5VT1BmbXJUOGR5QjJnalJZTmltMWoxN0lNYmhYUlZ1UW5VVTFCSXJLMUJFcUtNczAwMWZzRV9Ja3VRS2hH?oc=5)
+
+2026-12-29 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [にいがた経済新聞](https://news.google.com/rss/articles/CBMiREFVX3lxTE5VT1BmbXJUOGR5QjJnalJZTmltMWoxN0lNYmhYUlZ1UW5VVTFCSXJLMUJFcUtNczAwMWZzRV9Ja3VRS2hH?oc=5)
+
+---
+
+### [美勇士、障がい者施設入所を告白「手を差し伸べて頂き…」 地元・大阪に戻り「ゆっくり療養出来たら」 うつ病とパニック障害を公表](https://news.google.com/rss/articles/CBMihgFBVV95cUxPeXdyR0RjQTRjT211N0kxUEV5Q1dhdjR5UFRNQVFPWlpxdEQ2eUxfZ0NpSkdobjhDY0FqdE9VbE9JbUxtSWUyY04xdW9FVHpqc2R0M3NMSWlLZXVRalRmVUxPR3hSU25RcDVKaTNiQU4tdW8yYkJmVHh1U1FCM3AzWDdlMGtfUQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">うつ病</span> <span class="news-indication-tag">パニック障害</span>
+
+<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMihgFBVV95cUxPeXdyR0RjQTRjT211N0kxUEV5Q1dhdjR5UFRNQVFPWlpxdEQ2eUxfZ0NpSkdobjhDY0FqdE9VbE9JbUxtSWUyY04xdW9FVHpqc2R0M3NMSWlLZXVRalRmVUxPR3hSU25RcDVKaTNiQU4tdW8yYkJmVHh1U1FCM3AzWDdlMGtfUQ?oc=5)
+
+---
+
+### [美勇士、うつ病とパニック障害を公表 ラジオ局のトイレに約6時間…追い詰められ下した決断に母アン・ルイス「泣いて喜んでました」](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OUGtZNHI0UU9RZnltdkJqSXJiMzM0a0YzV2M5M05vLWRHS0hJS2xIRFhtRGk5dWF0VWJrcHdXS0l1ZVM0MkVfYkJBaXFfQ2FZM29jd3ZyQVBYRjhTOEE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">うつ病</span> <span class="news-indication-tag">パニック障害</span>
+
+<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OUGtZNHI0UU9RZnltdkJqSXJiMzM0a0YzV2M5M05vLWRHS0hJS2xIRFhtRGk5dWF0VWJrcHdXS0l1ZVM0MkVfYkJBaXFfQ2FZM29jd3ZyQVBYRjhTOEE?oc=5)
+
+---
 
 ### [特定の症状がない人については、糖尿病スクリーニングの対象年齢を35歳に引き下げる。](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZGktSlFNQ1dWX2JWRmpPdmcwRkdnb0lXOTJWRnVMRHlIS19Mc3FXcW5IRENQZWFmSHNqYkVQQS0ycS12R2Z4cHpkVVphZGtXU3FFMUtEbFFoQ09MZWp4WWM1dmdPT2JwZ0QwMXlWWkMzbWJydk1xOE9TRVc1R2lHNUZEVzN0bEtuc1dONS1wNEZiYVN3c0pDWklQLWdfWXVSaENoWXlDODY4UQ?oc=5)
 
@@ -501,46 +541,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [糖尿病ネットワーク](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wcUQyckk5aGk4aDZNTEtnSXJXRlNGUXVuQkhTQ2hWcE9pVEtRMVk5RjU2SG5pS1VONXJ6aV84SjNQVjJzYjJreUpVcndQWmFKbnBIdjlIWTI?oc=5)
-
----
-
-### [糖尿病のサインは「手」に表れる!? 見逃してはいけない『4つのサイン』と、初期段階で発見する“裏ワザ”(メディカルドック)](https://news.yahoo.co.jp/articles/0d648b864de15525ac84e369262a1caa97d73c69?source=rss)
-
-2026-12-14 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/0d648b864de15525ac84e369262a1caa97d73c69?source=rss)
-
----
-
-### [食べるものとは無関係のある習慣に血糖値を下げる可能性、研究結果を解説](https://news.google.com/rss/articles/CBMirgFBVV95cUxQT1paWmg1cFBmY2JINnVUbkVDcHRxcms1dmNxdGZTa1IzTmRGQXRXQUVBbVBiSWktVVZubHBhTGJRTVNvMldISF95azFfTHBETFZuUDVWX3RFQlFyNkhDLW5MTHptNldnVWNHU3k5UW5NQ0pDbTkyVDZlY24ybjZyallhVy1nVWVXOWxqd1A2VDVTdjB6UVNSZ1NNZ293a25LcGp3dFptdXlVNGl6RUE?oc=5)
-
-2026-12-14 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [ELLE](https://news.google.com/rss/articles/CBMirgFBVV95cUxQT1paWmg1cFBmY2JINnVUbkVDcHRxcms1dmNxdGZTa1IzTmRGQXRXQUVBbVBiSWktVVZubHBhTGJRTVNvMldISF95azFfTHBETFZuUDVWX3RFQlFyNkhDLW5MTHptNldnVWNHU3k5UW5NQ0pDbTkyVDZlY24ybjZyallhVy1nVWVXOWxqd1A2VDVTdjB6UVNSZ1NNZ293a25LcGp3dFptdXlVNGl6RUE?oc=5)
-
----
-
-### [1型糖尿病、いま知っておきたいこと｜松田友和](https://news.google.com/rss/articles/CBMia0FVX3lxTFBqQlhpUzNEVC1RVk9MQ3hyVjhMbHhlV3IxTUMyc2NjclhEMzV2SjhYTVdwdjVOS2plTFhOeFhLbUZTRkotbF93bWctVklqSFJBMHg2cEVKSklza3EwS1lPRTZiMWFBeUp6VkEw?oc=5)
-
-2026-12-13 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [JIJICO](https://news.google.com/rss/articles/CBMia0FVX3lxTFBqQlhpUzNEVC1RVk9MQ3hyVjhMbHhlV3IxTUMyc2NjclhEMzV2SjhYTVdwdjVOS2plTFhOeFhLbUZTRkotbF93bWctVklqSFJBMHg2cEVKSklza3EwS1lPRTZiMWFBeUp6VkEw?oc=5)
-
----
-
-### [「運動習慣」は速歩きだけでいい？2型糖尿病の人が組み合わせたい“もう一つの運動” (2026年12月13日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nempGWU9BSzJpMmZwbFJvMXZUVE5NVnJHWllLSFdFN29Ibm9udGRRVDUtSGFXclc0ZVVQaG9GVmU2bUVFYzZieWtNRGxBWUhEV213cEs1Z3NzSGxTM0E?oc=5)
-
-2026-12-13 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">2型糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nempGWU9BSzJpMmZwbFJvMXZUVE5NVnJHWllLSFdFN29Ibm9udGRRVDUtSGFXclc0ZVVQaG9GVmU2bUVFYzZieWtNRGxBWUhEV213cEs1Z3NzSGxTM0E?oc=5)
 
 ---
 

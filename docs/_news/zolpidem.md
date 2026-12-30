@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "マイスリー錠１０ｍｇ（選） に関する健康ニュース。予測適応症 2 件。"
 permalink: /news/zolpidem/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # マイスリー錠１０ｍｇ（選） 関連ニュース
@@ -35,6 +35,26 @@ last_modified_at: 2026-12-28
 </div>
 
 ## 関連ニュース（50 件）
+
+### [美勇士、障がい者施設入所を告白「手を差し伸べて頂き…」 地元・大阪に戻り「ゆっくり療養出来たら」 うつ病とパニック障害を公表](https://news.google.com/rss/articles/CBMihgFBVV95cUxPeXdyR0RjQTRjT211N0kxUEV5Q1dhdjR5UFRNQVFPWlpxdEQ2eUxfZ0NpSkdobjhDY0FqdE9VbE9JbUxtSWUyY04xdW9FVHpqc2R0M3NMSWlLZXVRalRmVUxPR3hSU25RcDVKaTNiQU4tdW8yYkJmVHh1U1FCM3AzWDdlMGtfUQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">うつ病</span> <span class="news-indication-tag">パニック障害</span>
+
+<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMihgFBVV95cUxPeXdyR0RjQTRjT211N0kxUEV5Q1dhdjR5UFRNQVFPWlpxdEQ2eUxfZ0NpSkdobjhDY0FqdE9VbE9JbUxtSWUyY04xdW9FVHpqc2R0M3NMSWlLZXVRalRmVUxPR3hSU25RcDVKaTNiQU4tdW8yYkJmVHh1U1FCM3AzWDdlMGtfUQ?oc=5)
+
+---
+
+### [美勇士、うつ病とパニック障害を公表 ラジオ局のトイレに約6時間…追い詰められ下した決断に母アン・ルイス「泣いて喜んでました」](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OUGtZNHI0UU9RZnltdkJqSXJiMzM0a0YzV2M5M05vLWRHS0hJS2xIRFhtRGk5dWF0VWJrcHdXS0l1ZVM0MkVfYkJBaXFfQ2FZM29jd3ZyQVBYRjhTOEE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">うつ病</span> <span class="news-indication-tag">パニック障害</span>
+
+<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OUGtZNHI0UU9RZnltdkJqSXJiMzM0a0YzV2M5M05vLWRHS0hJS2xIRFhtRGk5dWF0VWJrcHdXS0l1ZVM0MkVfYkJBaXFfQ2FZM29jd3ZyQVBYRjhTOEE?oc=5)
+
+---
 
 ### [作曲家チュ・ヨンフン、悪質コメントでパニック障害とうつ病を告白](https://news.google.com/rss/articles/CBMid0FVX3lxTE5EMG5UYjFDX3hUTjQtZ2JUV0NCZG9KZ3NwNFhqS3VoTklZXzNPbjlaUXVpVFB4Z0k2M1pNSUhUTmxHTlZWM1Q1WnZtLTFvcWZKdHE2NnF3eDJQbVdtaTdHTkRCUUlKQVg3OTFnaWpjcGFZOVJHcGVB?oc=5)
 
@@ -513,26 +533,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「不眠症」→ 既存の適応症</span>
 
 出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMidkFVX3lxTFBZZXN3aDhMby1fUlF4TGUzYkc3dUF4aTFrdmR5WGdhSmxwOFhxOV9FR3hRc3lVYXc4V3NBa2U5cVNieEVwSjBPVVhTM3JPcFVzWXZCb1I3aXlld243MXpxcE9BV3F3dHFnbDQzN3VxNVQwa2tBWlE?oc=5)
-
----
-
-### [【岡山大学】大規模データを用いて統合失調症患者さんの肺がん治療の受療率を明らかに～特に、抗がん剤治療を受ける人が少ないことを確認～ - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE55V2p3Um9SaWRsdE1vbW9zb0Y2LTRLUGJhT0VxbXZjNDlnaDBtal9yNWM3TjU3MTBnX0lWQnpmdUxXbnVFbkEtLTNGaDBDRXRCWUxtX1lVS0RDNlB1SEFZT2dCZnk4d084bmc?oc=5)
-
-2026-12-09 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肺がん</span> <span class="news-indication-tag">統合失調症</span>
-
-<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
-
-出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE55V2p3Um9SaWRsdE1vbW9zb0Y2LTRLUGJhT0VxbXZjNDlnaDBtal9yNWM3TjU3MTBnX0lWQnpmdUxXbnVFbkEtLTNGaDBDRXRCWUxtX1lVS0RDNlB1SEFZT2dCZnk4d084bmc?oc=5)
-
----
-
-### [カン・ミヨン♥ファン・バウル、パニック障害・うつ病を並んで告白…「不安で目も閉じられない」](https://news.google.com/rss/articles/CBMid0FVX3lxTE1GSW5NVU80ZlhnTmdRZlI0MjZtMzJEY2RvbFFHT2hIclNvTy1GUXJURVVkUTcwcjdKYmpLZ1lzcGRHcUd5c0JqWkhfNjRlX1FNRTNmMHRJOGNKU0xINnpGZkhuSWUwUVUwUEkwdWJkRkpYMjRyZl9Z?oc=5)
-
-2026-12-08 <span class="news-indication-tag">うつ病</span> <span class="news-indication-tag">パニック障害</span>
-
-<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
-
-出典: [스타뉴스](https://news.google.com/rss/articles/CBMid0FVX3lxTE1GSW5NVU80ZlhnTmdRZlI0MjZtMzJEY2RvbFFHT2hIclNvTy1GUXJURVVkUTcwcjdKYmpLZ1lzcGRHcUd5c0JqWkhfNjRlX1FNRTNmMHRJOGNKU0xINnpGZkhuSWUwUVUwUEkwdWJkRkpYMjRyZl9Z?oc=5)
 
 ---
 

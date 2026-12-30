@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Vincristine に関する健康ニュース。予測適応症 2 件。"
 permalink: /news/vincristine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Vincristine 関連ニュース
@@ -35,6 +35,16 @@ last_modified_at: 2026-12-29
 </div>
 
 ## 関連ニュース（50 件）
+
+### [【闘病】残業の疲れだと思っていた咳とかゆみは『悪性リンパ腫』 寛解から7カ月後に再発](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JT3o5eWUxY1pTeE03NzhySHI5NU5NdEFybnRvLWEyQUNRanVOZlprel92RWpnR1ZJckUxaWJ2Q1JoNkFjaVpycWp1TktWSUp1WHJSY2c3a1JlLW44OUx3ZXN3dnppVmxraHZJLTBjVFRIN3dJc0pkSmJsYXdPa3M?oc=5)
+
+2026-12-29 <span class="news-indication-tag">悪性リンパ腫</span>
+
+<span class="news-basis">対応：「悪性リンパ腫」→ 既存の適応症</span>
+
+出典: [メディカルドック](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JT3o5eWUxY1pTeE03NzhySHI5NU5NdEFybnRvLWEyQUNRanVOZlprel92RWpnR1ZJckUxaWJ2Q1JoNkFjaVpycWp1TktWSUp1WHJSY2c3a1JlLW44OUx3ZXN3dnppVmxraHZJLTBjVFRIN3dJc0pkSmJsYXdPa3M?oc=5)
+
+---
 
 ### [ブロードウェイのベテランたち、血液がん研究のためにブレット・ハンナ＝シャフォードを追悼するハーフマラソンに参加](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOTFaYmtoYUkwdmNHR2ZObTNtMVJZalozYS1CNk16ai0xczRNTFNpYzUzdm9GaGpTYlBDRXNEREpsUTA1V1g4eE81bmxZVmZGSmpramNoUGVubXJMdjdIMkJ3QlVhakxpQ2d2QVJaZWk3NEswdWhzOC11c29mZkN3eXZEMnlmZlY1em03NThVT0JBYjVxeFhETWNDYTlUenpMWFJneTN1MkF5LThZbnUyRVgyMnl0aER1MWx6YXhicjZzTkNkR3l6TnpES1FJUkk2dlQ2ZmNqaFFhblgySEJYUU1zXzE?oc=5)
 
@@ -523,16 +533,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「悪性リンパ腫」→ 既存の適応症</span>
 
 出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTFBFQTFva1k3VU4xSkNLS2NqdHAwc0dhdHNMNW1uOUk2ZkRsWW1ub2FnRW52QWpHYnAxM25oRWkwMXhVLTJFTklJX1RGdndHY01yUHU2NHcyQUNzWUVHaFRoSTQzb0o5aWdiUHMxeGtR?oc=5) · [Infoseek](https://news.google.com/rss/articles/CBMidEFVX3lxTE9VV0xPUW5qSExKYkxUT3BhbXlaRFpBVHNPNlhHZ1hOMl8xMXhQdkhMbFRMNjVLRTdFeFFxalk2dkdGbWYyd3kyUWtpS19rcHV5d0NLaFNsVTU0S2NLbUtsZDNFcE9BOVFfamhEQjR4a1JJbno00gF0QVVfeXFMT1VXTE9RbmpITEpiTFRPcGFteVpEWkFUc082WEdnWE4yXzExeFB2SExsVEw2NUtFN0V4UXFqWTZ2R0ZtZjJ3eTJRa2lLX2twdXl3Q0toU2xVNTRLY0ttS2xkM0VwT0E5UV9qaERCNHhrUkluejQ?oc=5)
-
----
-
-### [カルナバイオが切り返し急、急性骨髄性白血病対象の新薬治験で投与開始と発表 (2026年12月14日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zb0k5ZXF1TnFVYVBOczVfMmlMMWNvZ1NQOXZ3WjdBZ3FWRldPckEyeVk4aHVjbXFPbVZzWW0yVHE3TGFsczVWUVRlZVBDTklPTW5uZDhJNmFka3ctdHc?oc=5)
-
-2026-12-14 <span class="news-indication-tag">骨髄性白血病</span>
-
-<span class="news-basis">対応：「骨髄性白血病」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zb0k5ZXF1TnFVYVBOczVfMmlMMWNvZ1NQOXZ3WjdBZ3FWRldPckEyeVk4aHVjbXFPbVZzWW0yVHE3TGFsczVWUVRlZVBDTklPTW5uZDhJNmFka3ctdHc?oc=5) · [株探](https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xcGoyOXp0eGlKX0M4eVhwM215QTNfLUtXMFIza3ZhTlFOdEJrdDdLeW50SmpkYlhjU2pCS2taWTBIX1JKMk1VbkZzRmpPM2lNbFE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ネキシウムカプセル２０ｍｇ（選） に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/esomeprazole/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # ネキシウムカプセル２０ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="ネキシウムカプセル２０ｍｇ（選） に関するニュースは？">
-<strong>ネキシウムカプセル２０ｍｇ（選）</strong> には現在 <strong>13 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>ネキシウムカプセル２０ｍｇ（選）</strong> には現在 <strong>11 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/esomeprazole/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（13 件）
+## 関連ニュース（11 件）
 
 ### [十二指腸潰瘍の症状は？…主な原因はピロリ菌 薬の副作用で発症することも](https://news.google.com/rss/articles/CBMijAFBVV95cUxPRElGQlRXMkF2OVV2YlFLMGRha2tCTXpVclRNSjMwR0F2QkI2cGttdTNJSjJoVHZaOG5ieG5sYjZmZUM4WllBZzRWU3hWV2pheEhxNG5HYUpoWlItMTR6LV85SUxyazJHQVhldWUtcFRPbkM5M2VKYUpndnV1Y2ZXbUdOdlNGOGRBOWx3cw?oc=5)
 
@@ -142,26 +142,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「十二指腸潰瘍」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE90dXY2eWk0elUyYlRBZXpOZVZHYm41NWtTVVFrWDRsdVpyVnJfY1VtVWFVemZGU2hZa1VmXzhKTFFtSmJjRVd0ekx2bjQtUmxNSEQ4RGhsZzJNMUdSekRn?oc=5)
-
----
-
-### [オンコニックの逆流性食道炎薬、中国で販売承認](https://news.google.com/rss/articles/CBMigAFBVV95cUxOZE5weE1iamhhd3hfWUh6emsxaUo3c0NWenhTT1pPYVp0aEZiUHhFZVd6a2FZNUtlcTZEbExEVEppT3BqZENaOF9xNXpmQk9xRDdTY2F0UlJtRnNPdGFoTTd3RmlyREdLc0lEMHRCVnBkQW14YUlBNlBDRWUwWDc1dNIBlAFBVV95cUxPclljUU1HTVhVWTFGTnpwQlNTb1JZcGkxcmdDMGJ5aUpfeEtQWDAwR3dFbFhLeG5BR0szQzN0SXRtWFQ5LXNKdkF1clZyYXFPdXJXZG51TG5va1RZbFFZNmQtVUNXLUlCVElBd0xmTVRDR1hUUlRROUZaUUhvTnU1WW5zVVVYdXk1YXdSaVhCWXNWUE5P?oc=5)
-
-2026-11-30 <span class="news-indication-tag">食道炎</span>
-
-<span class="news-basis">対応：「食道炎」→ 既存の適応症</span>
-
-出典: [Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxOZE5weE1iamhhd3hfWUh6emsxaUo3c0NWenhTT1pPYVp0aEZiUHhFZVd6a2FZNUtlcTZEbExEVEppT3BqZENaOF9xNXpmQk9xRDdTY2F0UlJtRnNPdGFoTTd3RmlyREdLc0lEMHRCVnBkQW14YUlBNlBDRWUwWDc1dNIBlAFBVV95cUxPclljUU1HTVhVWTFGTnpwQlNTb1JZcGkxcmdDMGJ5aUpfeEtQWDAwR3dFbFhLeG5BR0szQzN0SXRtWFQ5LXNKdkF1clZyYXFPdXJXZG51TG5va1RZbFFZNmQtVUNXLUlCVElBd0xmTVRDR1hUUlRROUZaUUhvTnU1WW5zVVVYdXk1YXdSaVhCWXNWUE5P?oc=5)
-
----
-
-### [成人の5人に1人が患う逆流性食道炎 放置すると“耐酸性”の「バレット食道」になりがん発症 胸やけ、胃もたれ…受診の目安を医師に聞いた（FNNプライムオンライン）](https://news.google.com/rss/articles/CBMif0FVX3lxTFAtd2pGclRJdGIyb1dwdEhtdC1salVQLWFhUjJNcTkwZDYwWkU5MmRIZEFUZ3Nkb2U1NkFXOFFRZkVuSVhnc2V0eUJYMXZtUW1Ba3FDVmxSNzdZS3Zzay1GcXFOTGNJUEFuU1lfS2FQMVdZWk0yVWJ5bm02Q3dsZGM?oc=5)
-
-2026-11-30 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">食道炎</span>
-
-<span class="news-basis">対応：「食道炎」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFAtd2pGclRJdGIyb1dwdEhtdC1salVQLWFhUjJNcTkwZDYwWkU5MmRIZEFUZ3Nkb2U1NkFXOFFRZkVuSVhnc2V0eUJYMXZtUW1Ba3FDVmxSNzdZS3Zzay1GcXFOTGNJUEFuU1lfS2FQMVdZWk0yVWJ5bm02Q3dsZGM?oc=5)
 
 ---
 

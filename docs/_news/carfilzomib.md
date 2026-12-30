@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Carfilzomib に関する健康ニュース。予測適応症 5 件。"
 permalink: /news/carfilzomib/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Carfilzomib 関連ニュース
@@ -39,6 +39,36 @@ last_modified_at: 2026-12-29
 
 ## 関連ニュース（50 件）
 
+### [ホアンミービン病院にて、腹腔鏡下S状結腸腫瘍切除術が成功裏に実施されました。](https://news.google.com/rss/articles/CBMipwFBVV95cUxPc2NjTURjeWQ3VS1mVjFGQnk2TlpUY194X1ZzdXpOLWgtd1RwTUJSazBEOF9nQXFsWldHVDdfMDE1UzJhcXdrVmRiU2ZMdzNWLU9jWGdWc0d6dEotWHAtbFpHRHFFTjlkdi1XUjRPTzg2UFk5RFAyQmZIUndybkZwNEJsUmlzcW1PUHZoVXkxZW5vc2hqMEpPcWFjV29mUElyVm03ZnpxMA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">腫瘍</span>
+
+<span class="news-basis">対応：「腫瘍」→ 予測適応症「melanoma」（L4）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxPc2NjTURjeWQ3VS1mVjFGQnk2TlpUY194X1ZzdXpOLWgtd1RwTUJSazBEOF9nQXFsWldHVDdfMDE1UzJhcXdrVmRiU2ZMdzNWLU9jWGdWc0d6dEotWHAtbFpHRHFFTjlkdi1XUjRPTzg2UFk5RFAyQmZIUndybkZwNEJsUmlzcW1PUHZoVXkxZW5vc2hqMEpPcWFjV29mUElyVm03ZnpxMA?oc=5)
+
+---
+
+### [末期がんで昏睡した女性の30時間と、5週間で消えた腫瘍… 「死後の世界」で亡き父に会い、戻ることを選ぶ](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1iUEZnSnhjblN1WHotdFFZbUNOTTdHdUk2c0duSlBYc2NMX2w2N3VvTG4wUXRSazlUN290RnBaMkk0RjV2SHJfckt4THNldjdXMEdseXhqZ1B5eU9X?oc=5)
+
+2026-12-30 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「melanoma」（L4）</span>
+
+出典: [TOCANA](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1iUEZnSnhjblN1WHotdFFZbUNOTTdHdUk2c0duSlBYc2NMX2w2N3VvTG4wUXRSazlUN290RnBaMkk0RjV2SHJfckt4THNldjdXMEdseXhqZ1B5eU9X?oc=5)
+
+---
+
+### [バクマイ病院の腫瘍科部長は、甲状腺がんが若い世代にもますます多く見られるようになっていると警告している。](https://news.google.com/rss/articles/CBMiowFBVV95cUxQYVVDajNiS01DOU9Md0xlRHozSTVoR0M1TUVjM1p2ZGVMbThfTGc5cm1FdkY3ME9XZENhMDlCWnA4RWowcGZBZ0hRRXNBajRzWnFoMHZUbG1tMjZtUmNEMm5hLXpVczBUSmNaQ0ZwZHVzSGx1dlU3bE9uM1NKQkdfMlpvTVIxM0JGNDRsdVVSQjc0bkFWVVlZZGVsSUlsY3dRR25F?oc=5)
+
+2026-12-29 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「melanoma」（L4）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQYVVDajNiS01DOU9Md0xlRHozSTVoR0M1TUVjM1p2ZGVMbThfTGc5cm1FdkY3ME9XZENhMDlCWnA4RWowcGZBZ0hRRXNBajRzWnFoMHZUbG1tMjZtUmNEMm5hLXpVczBUSmNaQ0ZwZHVzSGx1dlU3bE9uM1NKQkdfMlpvTVIxM0JGNDRsdVVSQjc0bkFWVVlZZGVsSUlsY3dRR25F?oc=5)
+
+---
+
 ### [小さくて痛みのないしこりから、男性は陰茎癌であることが判明した。](https://news.google.com/rss/articles/CBMilwFBVV95cUxQTWQ0TGpuMjFycm44N2RldVV5OFZBVTZJRWVZcDVwQlhaaV9iQTN3clY2eElJUFplWTZmNVVPTzNCR0FPMDJwVV9GV0JVN2NVSS1icmZXcy1GT2ZfdmFmWmU2QmVQaWJlLTNiSjBtYXhKRnhqWVVxQ2ZjWS1yWlRWSVBEQ0dsbXpqcVhua0JpMUdlUU1LUzRv?oc=5)
 
 2026-12-29 <span class="news-indication-tag">癌</span>
@@ -46,6 +76,26 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「癌」→ 予測適応症「melanoma」（L4）</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQTWQ0TGpuMjFycm44N2RldVV5OFZBVTZJRWVZcDVwQlhaaV9iQTN3clY2eElJUFplWTZmNVVPTzNCR0FPMDJwVV9GV0JVN2NVSS1icmZXcy1GT2ZfdmFmWmU2QmVQaWJlLTNiSjBtYXhKRnhqWVVxQ2ZjWS1yWlRWSVBEQ0dsbXpqcVhua0JpMUdlUU1LUzRv?oc=5)
+
+---
+
+### [走れるのは1キロまで、修学旅行の大浴場には行けず、「左胸は小学生、右胸は成人女性のサイズで」…小児がんサバイバーを苦しめる“治療の後遺症”が残ったカラダとは――2026年読まれた記事](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5nRUNoWV9KNV8wX2ttclpqdGZkcEMwd21Hbk5yTHZCakMtWTFqekhzTENyS216SWUxTF9vbEw1N3c0dUZ3ZnFaX1hzWXp5bXp5c29rNQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「melanoma」（L4）</span>
+
+出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5nRUNoWV9KNV8wX2ttclpqdGZkcEMwd21Hbk5yTHZCakMtWTFqekhzTENyS216SWUxTF9vbEw1N3c0dUZ3ZnFaX1hzWXp5bXp5c29rNQ?oc=5)
+
+---
+
+### [抗がん剤に耐えた巨大がん細胞、抵抗性の高い子孫を生み出し再発を促進 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE05OTg5YV9nb0R4YlI5Mi1qVmhkQ0N6bm12Vi0yMDJoNXA0S01VcXQwamQxcS1XMUx2dHIySmRoTFVQVzFNczc0MjhNX2pfd1g4bVpQUkJ5dmxRMWo4R1Vfc1pmZkItTHVyTU1FaDhGREJwYWEx?oc=5)
+
+2026-12-29 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「melanoma」（L4）</span>
+
+出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE05OTg5YV9nb0R4YlI5Mi1qVmhkQ0N6bm12Vi0yMDJoNXA0S01VcXQwamQxcS1XMUx2dHIySmRoTFVQVzFNczc0MjhNX2pfd1g4bVpQUkJ5dmxRMWo4R1Vfc1pmZkItTHVyTU1FaDhGREJwYWEx?oc=5)
 
 ---
 
@@ -199,6 +249,16 @@ last_modified_at: 2026-12-29
 
 ---
 
+### [セルトリオン、日で血液癌治療薬『トルクシマ』の承認を取得…抗癌剤市場での地位を確立](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1RY1pNNTFVU1M1SGVCWGg4U09pMnJiOTlhQ21faUVtckpxbUE1YzZlNE55WGxUSW5HTlFBb1JpT2lOQnVEUzhpR0tNRnFlQ0JUR19FYTA5Y0JpSENf?oc=5)
+
+2026-12-28 <span class="news-indication-tag">癌</span>
+
+<span class="news-basis">対応：「癌」→ 予測適応症「melanoma」（L4）</span>
+
+出典: [亜州日報](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1RY1pNNTFVU1M1SGVCWGg4U09pMnJiOTlhQ21faUVtckpxbUE1YzZlNE55WGxUSW5HTlFBb1JpT2lOQnVEUzhpR0tNRnFlQ0JUR19FYTA5Y0JpSENf?oc=5)
+
+---
+
 ### [進行がん免疫療法、分子適合度が高い例で転帰良好 - Medical Tribune](https://news.google.com/rss/articles/CBMid0FVX3lxTE03Yi1aTE9TYjYxN1FkNzhNODlIRnZWT0tnMWxvX3EtOG02OHo4bXhJVHRpY0hRZEFHZDlISnVhQno3Z3RsTk96aWIybXRQSTgtWXg1QUdtSDFpZjZQMWNBWk5kZVJ5TjhWWmdJX0pFR0F0eXpiQjhN?oc=5)
 
 2026-12-28 <span class="news-indication-tag">がん</span>
@@ -349,13 +409,13 @@ last_modified_at: 2026-12-29
 
 ---
 
-### [【闘病】おたふく風邪だと思った頬の腫れ 正体は咬筋に発生した希少がん『滑膜肉腫』（メディカルドック）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSkdkWWtsc3dtVENGaGtGMkFEZkNQOUx1TFVGT1MtS0o2aFJHNHpMMGdST1kwNlJkUHdEWEoyTlNLYzB3ZmNDMXl0dHZuYzltemlnc3MyOXgwd1lmMVgzMUxIellZbF9qcUR0Q2t5Mi1UVlJTU2JfaURRSnZjeVdlaENhQ05oRzZZ?oc=5)
+### [【闘病】おたふく風邪だと思った頬の腫れ 正体は咬筋に発生した希少がん『滑膜肉腫』（メディカルドック）](https://news.google.com/rss/articles/CBMif0FVX3lxTFA2Q2JzcjJiY3N4blNUQXFSQ1hKX3VhZnhTZ1NfNlNRa2VES3MyLVJRVUtHMHB1RTJ5STJicFlDUjlQSU9hMmM1MzF3cW52S0JReklGNmNSajVYRDA5NlQtbEpyNUpTQmFHeThJN2lacGZVakdaNVVSVWU5dWs4UFU?oc=5)
 
 2026-12-26 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">風邪</span>
 
 <span class="news-basis">対応：「がん」→ 予測適応症「melanoma」（L4）</span>
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSkdkWWtsc3dtVENGaGtGMkFEZkNQOUx1TFVGT1MtS0o2aFJHNHpMMGdST1kwNlJkUHdEWEoyTlNLYzB3ZmNDMXl0dHZuYzltemlnc3MyOXgwd1lmMVgzMUxIellZbF9qcUR0Q2t5Mi1UVlJTU2JfaURRSnZjeVdlaENhQ05oRzZZ?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/9f252d05fe45771c99b522aba6e68e6d5d86fa0c?source=rss)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFA2Q2JzcjJiY3N4blNUQXFSQ1hKX3VhZnhTZ1NfNlNRa2VES3MyLVJRVUtHMHB1RTJ5STJicFlDUjlQSU9hMmM1MzF3cW52S0JReklGNmNSajVYRDA5NlQtbEpyNUpTQmFHeThJN2lacGZVakdaNVVSVWU5dWs4UFU?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/9f252d05fe45771c99b522aba6e68e6d5d86fa0c?source=rss)
 
 ---
 
@@ -476,66 +536,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「がん」→ 予測適応症「melanoma」（L4）</span>
 
 出典: [奈良新聞](https://news.google.com/rss/articles/CBMiX0FVX3lxTE43NzV3cDZWNE81R0dKdDMtSjRKV1d3aXhCNXc4czQ4bUJfbElnXzZSMURkalhYNEpWUlpkN2o1Snh0ajVIT2ZRNnFMTWdZeVlOQnA4bHJ2ZGVmZElLTnNB?oc=5)
-
----
-
-### [がん、脳梗塞…山ほど病気をした93歳僧侶が語る「得たもの」](https://news.google.com/rss/articles/CBMigAFBVV95cUxNNW41UGJCX01OcF9IRG9YclJkY0RleDM4VnFoZTAyTk9fV09pQ0V2UlhVV0c2ZTF5ajdVOVNBTm12RzVoODlzdlREU3p2MmJJTWN2QVM2NTBSVjM2dy1JcFoxSmJjMVQ2cWtfZ3JoVnZCQWp5UmVSeEhXeEFNUVJHbw?oc=5)
-
-2026-12-24 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「melanoma」（L4）</span>
-
-出典: [日経Gooday](https://news.google.com/rss/articles/CBMigAFBVV95cUxNNW41UGJCX01OcF9IRG9YclJkY0RleDM4VnFoZTAyTk9fV09pQ0V2UlhVV0c2ZTF5ajdVOVNBTm12RzVoODlzdlREU3p2MmJJTWN2QVM2NTBSVjM2dy1JcFoxSmJjMVQ2cWtfZ3JoVnZCQWp5UmVSeEhXeEFNUVJHbw?oc=5)
-
----
-
-### [がん、脳梗塞…山ほど病気をした93歳僧侶が語る「得たもの」](https://news.google.com/rss/articles/CBMidkFVX3lxTFB4SDVjbXhsa215YW85RF91QjFLd2k5ZUdJSFVnT2lmOE41VGhNWkphQVRSZzNVNVBHNzJTVUtXazVCeFh4bllsTDBSTnBaeUxiMUpxUDVUYUl3M1R5Y05SUjVsRHRMa1hlelBqS2V5V0djcDk2dXc?oc=5)
-
-2026-12-24 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「melanoma」（L4）</span>
-
-出典: [日経Gooday](https://news.google.com/rss/articles/CBMidkFVX3lxTFB4SDVjbXhsa215YW85RF91QjFLd2k5ZUdJSFVnT2lmOE41VGhNWkphQVRSZzNVNVBHNzJTVUtXazVCeFh4bllsTDBSTnBaeUxiMUpxUDVUYUl3M1R5Y05SUjVsRHRMa1hlelBqS2V5V0djcDk2dXc?oc=5)
-
----
-
-### [がん、脳梗塞…山ほど病気をした93歳僧侶が語る「得たもの」：大人の人生相談：日経Gooday（グッデイ）](https://news.google.com/rss/articles/CBMijAFBVV95cUxPeEdsVjJRalhodmd0dTlCSmExSGs5M3hQMWQ4TEtHVkh3OEZGekRlR2F3V2VwZE1hWUhUWE9kNzJjWmdfUXpXazU3TnZUa0xkSlBXUk5GTTRDbFhWS2VHZTljbHdTTy1ibE1ldkJzdjhIQkpDOU1zYTRpTlJJdU1vc1hXVC1DNmYxaVVuQw?oc=5)
-
-2026-12-24 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「melanoma」（L4）</span>
-
-出典: [日経Gooday](https://news.google.com/rss/articles/CBMijAFBVV95cUxPeEdsVjJRalhodmd0dTlCSmExSGs5M3hQMWQ4TEtHVkh3OEZGekRlR2F3V2VwZE1hWUhUWE9kNzJjWmdfUXpXazU3TnZUa0xkSlBXUk5GTTRDbFhWS2VHZTljbHdTTy1ibE1ldkJzdjhIQkpDOU1zYTRpTlJJdU1vc1hXVC1DNmYxaVVuQw?oc=5)
-
----
-
-### [ビタミンDはがん患者の生存率とどのように関係しているのでしょうか？](https://news.google.com/rss/articles/CBMilgFBVV95cUxQbEE2TUZtdjN3Q1RSaVV1OTlVdkRSY0JTTE5VaHl0b0NSc0dENGs1cGJjR1U1LXc3b0pZV3k0ZWFrWEQ4cUFwZHBIQ0xtRU50bU5YWmMyUWxVN0kxanpsWEg4NV9UaGJYYXdZODktdGllUnFKQ0xSTDV6MjF3UU5fQWlvMU5QbEZzNFhqQ016Rk55bXU0U1E?oc=5)
-
-2026-12-24 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「melanoma」（L4）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxQbEE2TUZtdjN3Q1RSaVV1OTlVdkRSY0JTTE5VaHl0b0NSc0dENGs1cGJjR1U1LXc3b0pZV3k0ZWFrWEQ4cUFwZHBIQ0xtRU50bU5YWmMyUWxVN0kxanpsWEg4NV9UaGJYYXdZODktdGllUnFKQ0xSTDV6MjF3UU5fQWlvMU5QbEZzNFhqQ016Rk55bXU0U1E?oc=5)
-
----
-
-### [モデルナとメルク、mRNA個別化がんワクチンが第3相試験で主要評価項目達成 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE5hR0ZGYlF1dWU4Q1pBUXpOb2RKNFlzXzRXRTlOMFJLVHdmV0ZYTlpENnQwM0JHNUl4MU5EZ2ctamRFSG9wOHdIN0VOUHRhdW5LMWJxSnBFVjRmMHlHWG1QTE92V2N3U1lsNGg0QnJFSC1FLTNv?oc=5)
-
-2026-12-24 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「melanoma」（L4）</span>
-
-出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE5hR0ZGYlF1dWU4Q1pBUXpOb2RKNFlzXzRXRTlOMFJLVHdmV0ZYTlpENnQwM0JHNUl4MU5EZ2ctamRFSG9wOHdIN0VOUHRhdW5LMWJxSnBFVjRmMHlHWG1QTE92V2N3U1lsNGg0QnJFSC1FLTNv?oc=5)
-
----
-
-### [がん患者の食事療法を一般の食卓へ！大阪大学発ベンチャーが「ケトン食」をフリーズドライにした理由 (＠ＤＩＭＥ)](https://news.google.com/rss/articles/CBMijgFBVV95cUxNNkVCTTNncUFqX216aTR3b1RrbnJMNEYyZ2NEZThLQmhpaFZBQ3hJMjF4NzE1V2lEdFhNa1RXUDdjOWVXRlBvNnBydUlON0NJVS1lRUphcEZ6TWVSa0x3NUZJTWNxN0RReUl3eGliTTFGZ29FNEFpOVhjY0QzMk5aRk1MU2Q1elpETHhoMnd3?oc=5)
-
-2026-12-24 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「melanoma」（L4）</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNNkVCTTNncUFqX216aTR3b1RrbnJMNEYyZ2NEZThLQmhpaFZBQ3hJMjF4NzE1V2lEdFhNa1RXUDdjOWVXRlBvNnBydUlON0NJVS1lRUphcEZ6TWVSa0x3NUZJTWNxN0RReUl3eGliTTFGZ29FNEFpOVhjY0QzMk5aRk1MU2Q1elpETHhoMnd3?oc=5)
 
 ---
 

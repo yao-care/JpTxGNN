@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "リウマトレックスカプセル２ｍｇ（選） に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/methotrexate/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # リウマトレックスカプセル２ｍｇ（選） 関連ニュース
@@ -40,6 +40,16 @@ last_modified_at: 2026-12-29
 </div>
 
 ## 関連ニュース（50 件）
+
+### [凍結療法は早期乳がんの新たな治療選択肢に？](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uR1MwY01CV1NqRzREX21WaGUzZmEtQ0l3LWJZaVZtR0x0SGs2RnA5d0Jvb25RTXBxWFRVTjdjWHRkczZmVlRQSXd2WXVpTm8tRktGM3o0S2dLZw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uR1MwY01CV1NqRzREX21WaGUzZmEtQ0l3LWJZaVZtR0x0SGs2RnA5d0Jvb25RTXBxWFRVTjdjWHRkczZmVlRQSXd2WXVpTm8tRktGM3o0S2dLZw?oc=5)
+
+---
 
 ### [【闘病】「ステージ0だから大丈夫だね」が寂しかった…右乳房を全摘した『非浸潤性乳管がん』(メディカルドック)](https://news.yahoo.co.jp/articles/bc3d2e37eca9b8a77409be2717fb51ace221404b?source=rss)
 
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「骨髄性白血病」→ 既存の適応症；「慢性骨髄性白血病」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBndTJqR3B3Zk1oYzM4LVByVklvem1wOVdYQ3FUVl9tNnlfaTF1VjNBWHZfUlJ0V2RpWGhFbThLQXpKblpna19SeUJxbjZSX0tKeDZVbEJzNno2M3g5cEVn?oc=5)
-
----
-
-### [乳がん対策プログラムへの物資・機材の寄贈に対する感謝状 - Ministerio de Relaciones Exteriores de Cuba](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOXoxQXJpREc5MVQwRWFfcmZXOGdCS051T25lTng2ZERkeEE1ZVViNFgtOWtKdnZEclZuVmVHVGVpN3dSOUlwZ1VuM1pib3JuZ2NnVm5XSFZSaEFwOHNNdTJSa3Buai1XLXh0b1lBNHRUX2hjS3ZCMHc4OWk0dE9pVm1LbWxSdzZtQzljLThHZUFzNG1LVkYzd3U4M2VWT21mejY2a1lma2NGODBYUEdvQ1FORXAyakUt?oc=5)
-
-2026-12-24 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [Ministerio de Relaciones Exteriores de Cuba](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOXoxQXJpREc5MVQwRWFfcmZXOGdCS051T25lTng2ZERkeEE1ZVViNFgtOWtKdnZEclZuVmVHVGVpN3dSOUlwZ1VuM1pib3JuZ2NnVm5XSFZSaEFwOHNNdTJSa3Buai1XLXh0b1lBNHRUX2hjS3ZCMHc4OWk0dE9pVm1LbWxSdzZtQzljLThHZUFzNG1LVkYzd3U4M2VWT21mejY2a1lma2NGODBYUEdvQ1FORXAyakUt?oc=5)
 
 ---
 

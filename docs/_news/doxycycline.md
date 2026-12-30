@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Doxycycline に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/doxycycline/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Doxycycline 関連ニュース
@@ -54,6 +54,16 @@ last_modified_at: 2026-12-29
 
 ---
 
+### [【石井美保さん冬のお悩み相談室】正しく“落とす”“与える”ことで冬ニキビを解決](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1tRWg5M0NfMGk4RzNmaUNzS1V4Y1pPeUV2cDM2WGM2Mm4xQXB0VGY2bzNpMGJfZ0FTUzdyZ0UtSFpOYWxUQ2c?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
+
+出典: [VOCE](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1tRWg5M0NfMGk4RzNmaUNzS1V4Y1pPeUV2cDM2WGM2Mm4xQXB0VGY2bzNpMGJfZ0FTUzdyZ0UtSFpOYWxUQ2c?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMieEFVX3lxTFB2bk9iRFdsbEgwbjhuYVpBTDE2a3dfSmNZbnJCWDczaGlVdkoxSFFMS1lqa2xmQUNiQXN4Wk1ONDdUWjAyLU1fUXNxYlZ1RzRLbGUyMUxObzdqVzNnU09VR3lYSDBJTUo3ZEpVbjM0UGd6alBIWmN0MdIBdEFVX3lxTE9lc1NIVl9jTlZ5a1N0NjdlbVBxQ1FneHdUMnduc2U1V1ZScGtrTFU3anRpQTEtemFpTFlwVDgxYW0xaTlURUpNQlRFN0kxcFRvV1VoM0pQMmdMUjkwaXljS3hGWkhJS2RXX2dPc2ZaTXdJTFI3?oc=5)
+
+---
+
 ### [【府中市】65歳の方へ 肺炎球菌ワクチンの助成は一生に一度です](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCWHJGZ0xUR2RuZ0hvelZsVEJPMXJMQ21MQ3FwV2hOLV9qTmRPUzJaRC1wZ29wODdDdlNtMkxYX21uWXgzSVQtMEEwT1lNdjJTVENvX1h4RzBfRFlKNDY4?oc=5)
 
 2026-12-29 <span class="news-indication-tag">肺炎</span>
@@ -61,6 +71,26 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
 
 出典: [選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCWHJGZ0xUR2RuZ0hvelZsVEJPMXJMQ21MQ3FwV2hOLV9qTmRPUzJaRC1wZ29wODdDdlNtMkxYX21uWXgzSVQtMEEwT1lNdjJTVENvX1h4RzBfRFlKNDY4?oc=5)
+
+---
+
+### [【学術論文発表済】肌の乾燥・くすみ・フェイスラインのたるみと長年のニキビに悩む50歳前後の女性の症例報告｜群馬県太田市のサロンで月1回のバザルト®フェイシャルとシェービング、肌トラブルに変化](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HamllbFktRjlrMlVoM0tHbkh2UnlkVkk1N0hGdDVNVHdvd0N5WUl3Q3d0S2c2UDZabjNHemVIbE41OEdYVHBFNU9EeWxVWkxfMVU0?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
+
+出典: [ドリームニュース](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HamllbFktRjlrMlVoM0tHbkh2UnlkVkk1N0hGdDVNVHdvd0N5WUl3Q3d0S2c2UDZabjNHemVIbE41OEdYVHBFNU9EeWxVWkxfMVU0?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1XRTJ5MXFia2drTHUyRmYyNTVaVnFTV2djaWloc0tGMm9XS2wwQkFBem50NXhIc1ZUZ2VSV3RYUDZmQ2hEdWpKQjZVUGI3c1FNU25hdXAxXzVmV2toU2M4RTdR?oc=5)
+
+---
+
+### [【画像】『思春期ニキビ』は何歳で治る？ 放置で痕が残る前に知りたい受診の目安を医師が解説 7/7](https://news.google.com/rss/articles/CBMifEFVX3lxTE5nUGZvZ29hdXNwaTJKVUdSVVI0bThEblpQRGptLXJLcjlrV2RXcWRBRlNqcFRfVGFiYVV1R2k2Mjh5MUtVQWhxdV9iSEszMWl1U0RMUklENnhCYWRqUldtaHE3c1puOGhvWm9COHFBZnR4S2s4UTZIRFY5LTA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5nUGZvZ29hdXNwaTJKVUdSVVI0bThEblpQRGptLXJLcjlrV2RXcWRBRlNqcFRfVGFiYVV1R2k2Mjh5MUtVQWhxdV9iSEszMWl1U0RMUklENnhCYWRqUldtaHE3c1puOGhvWm9COHFBZnR4S2s4UTZIRFY5LTA?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTFBsTlQ2aGdkSldGaThlSEIydkpibmMySzhLZERpOEhuYjdhUTl3S3VBdUo2SHk0dzlyNmZXUDBVVENaazlYeDJvOTVJZ05HcHpJVWwxb3NDOWJHZFpGb1AzdXYzM0VfQlhTUEEwWnRsdUlHOVFrUmpQdUp5RTE?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTFA3VWNXd1VpdGNtSk5OdWVDU2pySVlCTE9nM3NZVWlySHUxNnJEUDRfUXhLTXN6QnZjRHRad281VVJKUnE3YlYySUQ3alFlQnlVS1ZtLVRnMGR1UWd3U180enBhYVpfYlpaWkM2RmRZcWlrRXFsX3otbzZHNFk?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTFBxWS1wM2dBQV9uSGJ6SEg3dmtSX3lXYXJ1bS1aaVJUaVA3d1dVeThyVlFOWXRCclY0S0tFX3ctNDFwakUxLXpSN001eEtRSVJSVVpNd19IX3kySHBKZUs5elNDbHB5YXc3aUY5XzkydG04UkRpdEVXWUNYRHE?oc=5)
 
 ---
 
@@ -94,13 +124,13 @@ last_modified_at: 2026-12-29
 
 ---
 
-### [アモーレパシフィックがニキビ跡の色素沈着に向けたマイクロバイオーム研究を発表](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsaXVJVWhqVUE3TmxjNzZCdmdPRFNXZDVSQzFjNXJwM0FTcG5YMmhzT1I4UXd4VTJSRDhuOUZlYWtvNzhzcDlXV2o0VUl0MXNsaEZrUW5qa01rQkwxM1Vn?oc=5)
+### [アモーレパシフィックがニキビ跡の色素沈着に向けたマイクロバイオーム研究を発表](https://news.google.com/rss/articles/CBMif0FVX3lxTE5BSU9RUFpQSmFHRGhibmYzTDdGNkJpN0tEbmZWODgzUmhVMHROcEZCajkydjNyWVNyOVVnY3VNQkVCTjBjQUxxTjVWTjdrX2RGcjJ5RTd3SHlXR2tua1lycFFqVzNqV3dSTms2U1k2SHFNMXk1VG5jcy1Jc29WZm8?oc=5)
 
 2026-12-28 <span class="news-indication-tag">ニキビ</span>
 
 <span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
 
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsaXVJVWhqVUE3TmxjNzZCdmdPRFNXZDVSQzFjNXJwM0FTcG5YMmhzT1I4UXd4VTJSRDhuOUZlYWtvNzhzcDlXV2o0VUl0MXNsaEZrUW5qa01rQkwxM1Vn?oc=5) · [Fashionsnap.com](https://news.google.com/rss/articles/CBMif0FVX3lxTE5BSU9RUFpQSmFHRGhibmYzTDdGNkJpN0tEbmZWODgzUmhVMHROcEZCajkydjNyWVNyOVVnY3VNQkVCTjBjQUxxTjVWTjdrX2RGcjJ5RTd3SHlXR2tua1lycFFqVzNqV3dSTms2U1k2SHFNMXk1VG5jcy1Jc29WZm8?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPYXhvSXVtSnBKbWpEUnVicFp6Snp1OGpFRm5OZ3A2eFZwOFlSMGJxa3ozRFg5b05SLURMYXJwb00zQnU0dmVBS1hza09zQnBIVFFoLU01Wnc0d01CN1RMd2Zhdk1PaDZoT242NzZpajhXYjdvUS1Cbzl3QjUyMmJWeUVSaFZTX0U3MkRJakRR?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTFBpbjhoNFVZdmlYMFNWWEVsbWtYNkV1dF85MDNGSzg1aWZTM1Y4cW5zWFNoaG5NcmM4VHdaRXB4SnJMbVdidWFqOFJBa1NFSzVwbVRVdW5hc2xqWmw3dUU3TzdwY2J0MUJNZHlpNmlBSy1oNHdpWEZJcVlRY1U?oc=5)
+出典: [Fashionsnap.com](https://news.google.com/rss/articles/CBMif0FVX3lxTE5BSU9RUFpQSmFHRGhibmYzTDdGNkJpN0tEbmZWODgzUmhVMHROcEZCajkydjNyWVNyOVVnY3VNQkVCTjBjQUxxTjVWTjdrX2RGcjJ5RTd3SHlXR2tua1lycFFqVzNqV3dSTms2U1k2SHFNMXk1VG5jcy1Jc29WZm8?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNU2lJZ0Z2eUZPUGsxMU9pQ2ZzbG1QQ2sxLUdCc2ZuWHd1N2drYUkteVlqWVN6TTdKeWdPQW1RRWxtV2ltZTNBbGRaSGVUdlBlMmFXVlNBX2txcGVieGl2Y2xIcklhRkxkOEs2Y1NZWlRMX1JreWFXQkJkcGc1Z1c1QmxYcnBPV19JRklWN2poSXpSSTV6cS1kMXdYUHJNZk5JbkVpLQ?oc=5)
-
----
-
-### [犬は外耳炎、猫は嘔吐が最多 PS保険の請求172,293件を集計 - Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9WYW1qdVBTX05nNC1zeWZrZy1aR0RJNHBtY2hLLWF0dTJOdkZtWTNESG1pT3VqSFJKVzRZWGlkcU9NN21MTDJN?oc=5)
-
-2026-12-17 <span class="news-indication-tag">外耳炎</span>
-
-<span class="news-basis">対応：「外耳炎」→ 予測適応症「otitis externa」（L5）</span>
-
-出典: [Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9WYW1qdVBTX05nNC1zeWZrZy1aR0RJNHBtY2hLLWF0dTJOdkZtWTNESG1pT3VqSFJKVzRZWGlkcU9NN21MTDJN?oc=5)
-
----
-
-### [愛犬・愛猫の傷病を調査、犬は「外耳炎」、猫は「嘔吐」が最多：「PS保険」のペットメディカルサポート株式会社調べ - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE5FRUdSUXRzYW41alJrMzlJa21GZXV3RWVzUFctbERQYTNuYkNMMlNvZC1LQUdIeGY1QzdUYk5Sdm9FU3FIM3RjZXBpU3ROZDc1d2NxNTgtbEpXTVAtRERvdkYxZmRLdTNOWHc?oc=5)
-
-2026-12-17 <span class="news-indication-tag">外耳炎</span>
-
-<span class="news-basis">対応：「外耳炎」→ 予測適応症「otitis externa」（L5）</span>
-
-出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE5FRUdSUXRzYW41alJrMzlJa21GZXV3RWVzUFctbERQYTNuYkNMMlNvZC1LQUdIeGY1QzdUYk5Sdm9FU3FIM3RjZXBpU3ROZDc1d2NxNTgtbEpXTVAtRERvdkYxZmRLdTNOWHc?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiYkFVX3lxTE55cUtMT1dXX1VuRFI0NlRJTU1Ia0h3aEttWTRGSG1PRkZUOTNUUTB4ci14ZG1IcVl3WGRBRDBrMnBkZU0xYV9YdWhWeEgtdVFOQzAyTzRmWXF4Qm41cnZfc2R3?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMid0FVX3lxTFBVeTF0dDJRZEVINDV1XzlYdWV0SHF0TDRzY0psQXJ0dW1LRFJnVm1CcFlmM0k2YkRkQ0FDWjFTUDNBYVNvNmlZRWFrSFR1TDB4c25PYVhSWnN3Q1E1NDFheW5Bd2R6dE9ueVJTQjVoVkgwbG55MnRJ?oc=5)
-
----
-
-### [慢性上咽頭炎とは？ １０年以上悩んだ症状の原因はこれだった](https://news.google.com/rss/articles/CBMilgFBVV95cUxPR1VtSkoxT2JwcGNCU2prbXdfMjdDOGNtalJnOE1xZ2tFSzRoMFJMWmFJYld4RXdpU0FCbHZYOVA5Z2p5R2xZTHJPZnlJRmY3MkVlbHF4MTFTYmNsTGpnUlQ1MmtkRGdqU3BJS2g5aHhRTHpaWDFwdm0yeEtTeS1tX0RaWVdkR0d5WVIyeU9IbE8wUElPdlE?oc=5)
-
-2026-12-16 <span class="news-indication-tag">咽頭炎</span>
-
-<span class="news-basis">対応：「咽頭炎」→ 既存の適応症</span>
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxPR1VtSkoxT2JwcGNCU2prbXdfMjdDOGNtalJnOE1xZ2tFSzRoMFJMWmFJYld4RXdpU0FCbHZYOVA5Z2p5R2xZTHJPZnlJRmY3MkVlbHF4MTFTYmNsTGpnUlQ1MmtkRGdqU3BJS2g5aHhRTHpaWDFwdm0yeEtTeS1tX0RaWVdkR0d5WVIyeU9IbE8wUElPdlE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "プラスグレル錠５ｍｇ「ＤＳＥＰ」 に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/prasugrel/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # プラスグレル錠５ｍｇ「ＤＳＥＰ」 関連ニュース
@@ -43,6 +43,66 @@ last_modified_at: 2026-12-29
 
 ## 関連ニュース（50 件）
 
+### [「人として生きる権利を失った…」自分の体験を伝え続ける ハンセン病の元患者の現在の暮らし・思い そして入所者にとっては「第二のふるさと」でもある保養園のいまは…「私たちの命が伝わって、桜が生きてもらえれば…」【後編】 | TBS NEWS DIG フォトギャラリー - TBS NEWS DIG](https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwVmhpN0VzYXVodDRLVFFTaTJSZkxVTmNxblBkZ3FDSE9JeVRhOG8xZzJRekJJQ1FaLVc1YmpQRmZ3ZGhJWHdMdlZxMHVpZlRTbkNaRG1SbV90dndZLUl3?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ハンセン病</span>
+
+<span class="news-basis">対応：「ハンセン病」→ 予測適応症「leprosy」（L5）</span>
+
+出典: [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwVmhpN0VzYXVodDRLVFFTaTJSZkxVTmNxblBkZ3FDSE9JeVRhOG8xZzJRekJJQ1FaLVc1YmpQRmZ3ZGhJWHdMdlZxMHVpZlRTbkNaRG1SbV90dndZLUl3?oc=5) · [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1qV1ZnQ21XRlotUlE4WFRhMFdLNVlSTVI5S2ctbDdGRDRzLVNJRFcyZFliMmtrdERWQnBiY0VPSXBCZlppbmdhOEk5WnAtbWNHYUZzN2docw?oc=5)
+
+---
+
+### [「お前の病気、父ちゃんと同じだよ」母からの一言 今もはっきりと覚えている『病気』と診断された日 ハンセン病の元患者が語る差別に苦しんだ経験 笑顔で学校に通う仲間たちを「私は節穴からのぞいていました」【前編】（ＡＴＶ青森テレビ）](https://news.google.com/rss/articles/CBMif0FVX3lxTFAyLUJWa0F5a0FaZkxUZHAzMHVxNXNacFNFUHV3S3hKQWlZRnlBY3Vsak5IREUyTkc5S1h1UzZLbkd3VHlDdV9jTXV4MEtDMkNpYmVLVFRtYldNelRzSjktVkN2bHFHTDFURnFIeFpVZzRDQTF6NEZ6R19LOHljX0E?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ハンセン病</span>
+
+<span class="news-basis">対応：「ハンセン病」→ 予測適応症「leprosy」（L5）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFAyLUJWa0F5a0FaZkxUZHAzMHVxNXNacFNFUHV3S3hKQWlZRnlBY3Vsak5IREUyTkc5S1h1UzZLbkd3VHlDdV9jTXV4MEtDMkNpYmVLVFRtYldNelRzSjktVkN2bHFHTDFURnFIeFpVZzRDQTF6NEZ6R19LOHljX0E?oc=5) · [TBS NEWS DIG](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWFdxZ2Mtal9udzBhTWZVbEQ4d19jV0FsOWl6cHQxSldjdFJWS0k4MWRtclZldGE5SllLZ1FGM2FHanZkZWk1dWFuemRjeGZuRE5GSW5teGpGYlZ3TkV1bl9qd0h5eTNQM09McllOclV6YWdMaTk3UW5ETHM5YzAzVEtpWFhpNXl1TUMwbUZDbDBxOC1EcnkyYlpoUkxDejhzSi15V19sY3BsbWN6cUVEVkttRUlxalowc1pZSU95WkZnTGlxWDFnQmFaVF9IcGZLYlFHemVJUXR0TjlMd2ZlelZ6ZTNTdEo2WmhxRWFUNjZhRGtOanc?oc=5) · [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBCbVpBdk5wZ1FUT0QxWnFmSVhLQkx4X1pud2EyQ0JSc0lLcnRwTVBHTm81WUU2VGFROUlKRG9fVThZNVBPZVhVaWF3eXpxM3NSVThNM3k1cw?oc=5)
+
+---
+
+### [研修医3年目、ハンセン病患者が集まる病院へ…36年後「医師としての夢をかなえた」](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkUHZBVnhIT2RmNHVDOWRHT2dUNUFJeWtkSk1fN3gzaG5JeG1OcGw3ZkVPbWZtYXNJSVhPSS00d0FCX0lOeHhhZlY1ZlpaVXFxd2c?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ハンセン病</span>
+
+<span class="news-basis">対応：「ハンセン病」→ 予測適応症「leprosy」（L5）</span>
+
+出典: [매일경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkUHZBVnhIT2RmNHVDOWRHT2dUNUFJeWtkSk1fN3gzaG5JeG1OcGw3ZkVPbWZtYXNJSVhPSS00d0FCX0lOeHhhZlY1ZlpaVXFxd2c?oc=5)
+
+---
+
+### [寒くなると、神経疾患や脳卒中の緊急事態に対応する絶好の機会が訪れます。この機会を逃さないようにしましょう。](https://news.google.com/rss/articles/CBMitAFBVV95cUxPemNwdG92cVF4MUF5Wm13U2VOV2FiQ1MxNHpvX3poQW9Ma05jOTFGQUhaOXJKU0NmWU9GWkJfRHVRQmNDczJtN2dnWmtlWWFYMWVScXJhaGJlUlNNRW8ycG5RSFVzZzdJMG0tY1FTc2ZzVFM0V2RyaUU2aGY4MGZoVHd2eE1mcDJGajZqMHdTdmNqVkJ2Nm5UT2xGeGlMaVJzUjRmdnh4OHhHSk52TFRkcDNGV2s?oc=5)
+
+2026-12-29 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">心筋梗塞</span>
+
+<span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxPemNwdG92cVF4MUF5Wm13U2VOV2FiQ1MxNHpvX3poQW9Ma05jOTFGQUhaOXJKU0NmWU9GWkJfRHVRQmNDczJtN2dnWmtlWWFYMWVScXJhaGJlUlNNRW8ycG5RSFVzZzdJMG0tY1FTc2ZzVFM0V2RyaUU2aGY4MGZoVHd2eE1mcDJGajZqMHdTdmNqVkJ2Nm5UT2xGeGlMaVJzUjRmdnh4OHhHSk52TFRkcDNGV2s?oc=5)
+
+---
+
+### [【岡山県瀬戸内市】ハンセン病療養所の世界遺産登録に向け、医療法人社団岡山純心会から200万円の寄附](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pWlo4NVRfYWxSczFQQzZpZnYwb3NyZWFTbDZJd0JLUHg3UU51cFhwY0NPN3pnVWl5VFhIeXN0MHpEclA2VXJtWWpfZVg2elV2OUxLUkZ5Z1dVMW1kR3VjdnBfUVdJMHM?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ハンセン病</span>
+
+<span class="news-basis">対応：「ハンセン病」→ 予測適応症「leprosy」（L5）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pWlo4NVRfYWxSczFQQzZpZnYwb3NyZWFTbDZJd0JLUHg3UU51cFhwY0NPN3pnVWl5VFhIeXN0MHpEclA2VXJtWWpfZVg2elV2OUxLUkZ5Z1dVMW1kR3VjdnBfUVdJMHM?oc=5)
+
+---
+
+### [ハンセン病回復者が堺市で講演 社会復帰「支えのおかげ」](https://news.google.com/rss/articles/CBMiigFBVV95cUxQWThXSFFtMDBRaFRDS2R2b0VRbTFXNkoxdlNsVjVLNGh0UW50TFd4alpOSEZHdFp1M19GWk9YSk5Za1ltc3ZrVzBIRnNXN2tncWE2TUtqblh4dVMtdDNuODU3aHFxaGcyRklzWWkxZjdNbFk1VEw1TndoaEVlNVJwbXBzcmljcW1ZWEE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ハンセン病</span>
+
+<span class="news-basis">対応：「ハンセン病」→ 予測適応症「leprosy」（L5）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiigFBVV95cUxQWThXSFFtMDBRaFRDS2R2b0VRbTFXNkoxdlNsVjVLNGh0UW50TFd4alpOSEZHdFp1M19GWk9YSk5Za1ltc3ZrVzBIRnNXN2tncWE2TUtqblh4dVMtdDNuODU3aHFxaGcyRklzWWkxZjdNbFk1VEw1TndoaEVlNVJwbXBzcmljcW1ZWEE?oc=5)
+
+---
+
 ### [第26回ハンセン病問題に関するシンポジウム～人権フォーラム2027～｜レッツエンジョイ東京](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DZkVReTZBR1AtYm9kaS1XOUE1WEJnZXV5YTN1cnhFbmFtRFpfUG4wdm8wSmQ0VnByTXJIRk1DNTloSlR5OVVSWDI4cEd5enRoeXc?oc=5)
 
 2026-12-28 <span class="news-indication-tag">ハンセン病</span>
@@ -60,6 +120,16 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「心臓発作」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdFBZd0VVazdQU2hKYmJnUGRhdGpYb3FtVGNUODNiN0dMRGVMS2FITV85VzRqS0VLOTZVMW5wVExDODg3RzVtbGFic2V5MGNBNEt3SFhSdnNqdXo0ZkpweVlkTno1RGFLM2QtdWcxclZCTFZfVkJubERLMTRWU01abA?oc=5)
+
+---
+
+### [東条英機が「２万円」を渡したのは、ハンセン病患者らを対象にした秘密研究を主導した医師だった 「大学を追放されるかも」リスク把握も、陸軍の高額予算で「面白かった」：山陽新聞デジタル｜さんデジ](https://news.google.com/rss/articles/CBMid0FVX3lxTE5qRFJSaUdybzlwWHFrNjROQy1rUkkxQ3oxWU5qUmFFbEJFVE1yRkVFY0E2eEdTaU55VjdXeTE5dFJ5UGw3ZVZMOXROOTJ5UE9xOVVpU2R2UklKQm5OU21sdE1JZGtwMjZ0MDJDbi1peF9URENuUUZZ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ハンセン病</span>
+
+<span class="news-basis">対応：「ハンセン病」→ 予測適応症「leprosy」（L5）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMid0FVX3lxTE5qRFJSaUdybzlwWHFrNjROQy1rUkkxQ3oxWU5qUmFFbEJFVE1yRkVFY0E2eEdTaU55VjdXeTE5dFJ5UGw3ZVZMOXROOTJ5UE9xOVVpU2R2UklKQm5OU21sdE1JZGtwMjZ0MDJDbi1peF9URENuUUZZ?oc=5)
 
 ---
 
@@ -160,16 +230,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「心臓発作」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxNd3Fta3ppaEdfQkMzdWt1MUlMSHdXQnNjZi1MaWJpcUktc3VrWmpVZHgtVDljM3JjaHVMdG5qNXdaRGlfb1hsbmdEazBuamJ6dTNmMW5TYmpOMGk1bkREMzU1cVNCY0dQNjVuSW1WWml1dWh3ZENxTmFkS1VqRl9SZG9leDEtZUpkUzlDSm00SUFwemZ5SUoxWm1KTTNNazlER21zQ0xB?oc=5)
-
----
-
-### [【岡山県瀬戸内市】ハンセン病療養所の世界遺産登録に向け、医療法人社団岡山純心会から200万円の寄附](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pWlo4NVRfYWxSczFQQzZpZnYwb3NyZWFTbDZJd0JLUHg3UU51cFhwY0NPN3pnVWl5VFhIeXN0MHpEclA2VXJtWWpfZVg2elV2OUxLUkZ5Z1dVMW1kR3VjdnBfUVdJMHM?oc=5)
-
-2026-12-26 <span class="news-indication-tag">ハンセン病</span>
-
-<span class="news-basis">対応：「ハンセン病」→ 予測適応症「leprosy」（L5）</span>
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pWlo4NVRfYWxSczFQQzZpZnYwb3NyZWFTbDZJd0JLUHg3UU51cFhwY0NPN3pnVWl5VFhIeXN0MHpEclA2VXJtWWpfZVg2elV2OUxLUkZ5Z1dVMW1kR3VjdnBfUVdJMHM?oc=5)
 
 ---
 
@@ -480,66 +540,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「関節リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
 
 出典: [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiX0FVX3lxTE44dHpSMmxEbHFTQUNqeXVOQ0NVRG0tVXg3RmJMMWRHMFpWU0pIWG0zTkJSaGZhNVE0QUhVMEZQTGNSaGhvbXBEVTNSSjZZNk92ekFzaFNCTlFUNXZIVEFz?oc=5) · [日刊ゲンダイDIGITAL](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VMkE2RlJza0dDbHdVUFE1dm56MUxUNnVCUmZDdFFTTFY4UUtjQ3BnYnNKN2UwWUVfa20wR0xPQzhhOGd4Ykp5N0UxVWdlMDdNcHpfTEtkc29FYmE3WWxHcVdvTDFTLVQ2?oc=5)
-
----
-
-### [関節リウマチ治療…従来の治療薬では不十分なケースで使われるクスリ｜高齢者の正しいクスリとの付き合い方](https://news.google.com/rss/articles/CBMia0FVX3lxTE9mLWM3NHRaeUdUTlhIbEFoUHFNWXZnNHJfUy1OSXAtcnJScGdTZ1RIUmFmdU5tZWxrcUZRU2F4NW9WbVpqTEI5RWFrY1FrRWF5RFZDNTR3N1RuY0hNcGgta25CSVVreDl2TUc0?oc=5)
-
-2026-12-11 <span class="news-indication-tag">関節リウマチ</span>
-
-<span class="news-basis">対応：「関節リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
-
-出典: [日刊ゲンダイDIGITAL](https://news.google.com/rss/articles/CBMia0FVX3lxTE9mLWM3NHRaeUdUTlhIbEFoUHFNWXZnNHJfUy1OSXAtcnJScGdTZ1RIUmFmdU5tZWxrcUZRU2F4NW9WbVpqTEI5RWFrY1FrRWF5RFZDNTR3N1RuY0hNcGgta25CSVVreDl2TUc0?oc=5)
-
----
-
-### [台湾のハンセン病療養所で、強制退去に抗う人々を記録「大風之島」](https://news.google.com/rss/articles/CBMiV0FVX3lxTE40WTRoZE9vYlFqMUlMaEdIS25CUXpwX0NmVWZzak5NVUNXTTFrUWJieTZRejBRNE1TTWpsRzRDTnE3cDh3OFNGUzRHWUdtRWhza1h0anNRaw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">ハンセン病</span>
-
-<span class="news-basis">対応：「ハンセン病」→ 予測適応症「leprosy」（L5）</span>
-
-出典: [キネマ旬報WEB](https://news.google.com/rss/articles/CBMiV0FVX3lxTE40WTRoZE9vYlFqMUlMaEdIS25CUXpwX0NmVWZzak5NVUNXTTFrUWJieTZRejBRNE1TTWpsRzRDTnE3cDh3OFNGUzRHWUdtRWhza1h0anNRaw?oc=5)
-
----
-
-### [【闘病】運動会で走れず「ズル休み」と言われた… 幼少期からの不調は『悪性関節リウマチ』](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRbGZ1WXVaeXB0UWYtSFc4ZWVMUEFaSy1meHAxZ2Y4aFc0clJhTHRKYk1ZMklIV2U1ejcyNkZXb0w0WTlxeEhHMjA2U1BOSmdoR3o2dmNzR0c1MndpaU1F?oc=5)
-
-2026-12-11 <span class="news-indication-tag">関節リウマチ</span>
-
-<span class="news-basis">対応：「関節リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRbGZ1WXVaeXB0UWYtSFc4ZWVMUEFaSy1meHAxZ2Y4aFc0clJhTHRKYk1ZMklIV2U1ejcyNkZXb0w0WTlxeEhHMjA2U1BOSmdoR3o2dmNzR0c1MndpaU1F?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5mZnhpcllfQ1U0VkZib1d0NS02eXZ1RVY5YXNqTTROS0R1c2tFVUNHRDRVeWx0UmpZMXA4clVTT2ROdDYzNzAwM29GWUpOT3ZIM3lacDlRcmJZUEVNN21CX3dhVnM3REZCU2xpdkhUdkpuMFo2eWEyS2VmNEw?oc=5)
-
----
-
-### [らい予防法廃止30年 ハンセン病療養所看護師の証言](https://news.google.com/rss/articles/CBMid0FVX3lxTFA2SXZRMVFiSHVGejFYcEMzV21qMERkRDdBLUVpZFptTm4tQVZqRHNtNlYyaHZXcUhlclFUVzVGUFAyMmpGZTZjelhCNlFVaDMwZFRpUm5seFBjbk1FN0d0Z0V1XzBqcEwtcDltMTRFT2tGY0RCNDFv?oc=5)
-
-2026-12-11 <span class="news-indication-tag">ハンセン病</span>
-
-<span class="news-basis">対応：「ハンセン病」→ 予測適応症「leprosy」（L5）</span>
-
-出典: [NHK](https://news.google.com/rss/articles/CBMid0FVX3lxTFA2SXZRMVFiSHVGejFYcEMzV21qMERkRDdBLUVpZFptTm4tQVZqRHNtNlYyaHZXcUhlclFUVzVGUFAyMmpGZTZjelhCNlFVaDMwZFRpUm5seFBjbk1FN0d0Z0V1XzBqcEwtcDltMTRFT2tGY0RCNDFv?oc=5)
-
----
-
-### [関節リウマチ治療薬「ケブザラ」 国内でリウマチ性多発筋痛症に対する適応追加申請 サノフィ](https://news.google.com/rss/articles/CBMi2gJBVV95cUxNREVPQmN0ZGQ1Um5QNGx3TGhXN2VPbWl1YjUtcmE3Q0xOTmdhTXcycHlnY21mYWEtc1FpcDlPUkU5aDQyYUltYlROTjBQVkFKdS1pUVJlMkVMdjRxMTRueDZIbU1sMFJGUHg1QV8yOUtaZzh4M0JiNjVNTkR2eW5ZN3NkcXpsX0FPcjBYc1l5SXZnU0Q1QXFEUnhkaDZLaFhELWRVNkpZbGFSenBoRHZ2SXRaVFlObGF0dEloT19JNUwtV1BVZENhbHpOVWUxYURtVE1uOFlYU1pDaDRqb0ZCOWFSb3lBOTlEY1FhQnZMQ2F3WDBiaEhWQlJUVUxGVEZKdzVkUndpNU4zUEZORDZjZnd0VE9ySk5EU2wzbjFON21EeUN0TGVYcnBJSXdkc0UyUzREX0Y2QkYyVmFac2JQVWl4aHQ1VzNDS1UyQU5qUHNTRmRIMDN1NlB3?oc=5)
-
-2026-12-11 <span class="news-indication-tag">関節リウマチ</span>
-
-<span class="news-basis">対応：「関節リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
-
-出典: [医薬通信社](https://news.google.com/rss/articles/CBMi2gJBVV95cUxNREVPQmN0ZGQ1Um5QNGx3TGhXN2VPbWl1YjUtcmE3Q0xOTmdhTXcycHlnY21mYWEtc1FpcDlPUkU5aDQyYUltYlROTjBQVkFKdS1pUVJlMkVMdjRxMTRueDZIbU1sMFJGUHg1QV8yOUtaZzh4M0JiNjVNTkR2eW5ZN3NkcXpsX0FPcjBYc1l5SXZnU0Q1QXFEUnhkaDZLaFhELWRVNkpZbGFSenBoRHZ2SXRaVFlObGF0dEloT19JNUwtV1BVZENhbHpOVWUxYURtVE1uOFlYU1pDaDRqb0ZCOWFSb3lBOTlEY1FhQnZMQ2F3WDBiaEhWQlJUVUxGVEZKdzVkUndpNU4zUEZORDZjZnd0VE9ySk5EU2wzbjFON21EeUN0TGVYcnBJSXdkc0UyUzREX0Y2QkYyVmFac2JQVWl4aHQ1VzNDS1UyQU5qUHNTRmRIMDN1NlB3?oc=5)
-
----
-
-### [志茂田景樹「いいとも」活躍から一変…要介護5＆リウマチで〝手指変形〟86歳の現在に「体だけ縮んだみたい」「オシャレは健在」の声 - 西スポWEB OTTO!](https://news.google.com/rss/articles/CBMiX0FVX3lxTE54ZHBGMF9mclJGdFZ5VjYyaF9qM1pwZ1pSZTdQQjJlOElvWnFlRzZ6OFowQnhBelpjMXpoWWlpMEkxQTVhNTBYVy1TSUhEQlBIRUVrMTdBYXU2YWJvWTBR?oc=5)
-
-2026-12-11 <span class="news-indication-tag">リウマチ</span>
-
-<span class="news-basis">対応：「リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
-
-出典: [西スポWEB OTTO!](https://news.google.com/rss/articles/CBMiX0FVX3lxTE54ZHBGMF9mclJGdFZ5VjYyaF9qM1pwZ1pSZTdQQjJlOElvWnFlRzZ6OFowQnhBelpjMXpoWWlpMEkxQTVhNTBYVy1TSUhEQlBIRUVrMTdBYXU2YWJvWTBR?oc=5)
 
 ---
 

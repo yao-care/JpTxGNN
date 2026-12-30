@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "心臓発作 (myocardial infarction) 関連ニュース"
+title: "心筋梗塞 (myocardial infarction) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "心臓発作 (myocardial infarction) に関する健康ニュース。ニュース 23 件、関連医薬品 3 件。"
+description: "心筋梗塞 (myocardial infarction) に関する健康ニュース。ニュース 24 件、関連医薬品 3 件。"
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
-# 心臓発作 (myocardial infarction) 関連ニュース
+# 心筋梗塞 (myocardial infarction) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="心臓発作 (myocardial infarction) に関するニュースは？">
-<strong>心臓発作 (myocardial infarction)</strong> には現在 <strong>23 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<p class="key-answer" data-question="心筋梗塞 (myocardial infarction) に関するニュースは？">
+<strong>心筋梗塞 (myocardial infarction)</strong> には現在 <strong>24 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「心臓発作」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「心筋梗塞」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-29
 </ul>
 </div>
 
-## 関連ニュース（23 件）
+## 関連ニュース（24 件）
+
+### [寒くなると、神経疾患や脳卒中の緊急事態に対応する絶好の機会が訪れます。この機会を逃さないようにしましょう。](https://news.google.com/rss/articles/CBMitAFBVV95cUxPemNwdG92cVF4MUF5Wm13U2VOV2FiQ1MxNHpvX3poQW9Ma05jOTFGQUhaOXJKU0NmWU9GWkJfRHVRQmNDczJtN2dnWmtlWWFYMWVScXJhaGJlUlNNRW8ycG5RSFVzZzdJMG0tY1FTc2ZzVFM0V2RyaUU2aGY4MGZoVHd2eE1mcDJGajZqMHdTdmNqVkJ2Nm5UT2xGeGlMaVJzUjRmdnh4OHhHSk52TFRkcDNGV2s?oc=5)
+
+2026-12-29
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxPemNwdG92cVF4MUF5Wm13U2VOV2FiQ1MxNHpvX3poQW9Ma05jOTFGQUhaOXJKU0NmWU9GWkJfRHVRQmNDczJtN2dnWmtlWWFYMWVScXJhaGJlUlNNRW8ycG5RSFVzZzdJMG0tY1FTc2ZzVFM0V2RyaUU2aGY4MGZoVHd2eE1mcDJGajZqMHdTdmNqVkJ2Nm5UT2xGeGlMaVJzUjRmdnh4OHhHSk52TFRkcDNGV2s?oc=5)
+
+---
 
 ### [バクマイ病院のヒーターの下で過ごす、心温まるひととき。](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdFBZd0VVazdQU2hKYmJnUGRhdGpYb3FtVGNUODNiN0dMRGVMS2FITV85VzRqS0VLOTZVMW5wVExDODg3RzVtbGFic2V5MGNBNEt3SFhSdnNqdXo0ZkpweVlkTno1RGFLM2QtdWcxclZCTFZfVkJubERLMTRWU01abA?oc=5)
 

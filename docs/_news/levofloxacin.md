@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "クラビット点眼液１．５％（選） に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/levofloxacin/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # クラビット点眼液１．５％（選） 関連ニュース
@@ -153,13 +153,13 @@ last_modified_at: 2026-12-29
 
 ---
 
-### [レボフロキサシン点眼液0.5%「VTRS」の基本情報（薬効分類・副作用・添付文書など）｜日経メディカル処方薬事典](https://news.google.com/rss/articles/CBMie0FVX3lxTE1LN0V5eDVNZTlnTzliRDh6QmFBYlV0bWJod2t3WFE4d0NLWVpES084S1BobTFBTjdVbDFsRDdvMlM0enZXa29BcVV6VTJJYU1GSE5zd1FmLWMySVJ1SW5rcXpFLXNmdnZNam9nY1dxbUJnc013bVFabXhSUQ?oc=5)
+### [レボフロキサシン点眼液1.5%「ファイザー」の基本情報（薬効分類・副作用・添付文書など）｜日経メディカル処方薬事典](https://news.google.com/rss/articles/CBMie0FVX3lxTFBNdW9kY1JCaHpWckF3Y0RsRW9nb2pKSzBoSVc3R2pLUEhVRm5wZDhDNkdqWlMtaGZqUXlybnhXbzNpUWxCWlUxcUVTT2hWaGJqQ1pmZFB1aTloREpBQ1JCVVNxdHdMeElmWmtYVXhDR2RVMkFlQ3ZvbnZzOA?oc=5)
 
 2026-12-23 <span class="news-drug-tag">レボフロキサシン点眼液０．５％「ニットー」</span>
 
 <span class="news-basis">対応：「レボフロキサシン点眼液」→ ニュースが本剤に言及</span>
 
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMie0FVX3lxTE1LN0V5eDVNZTlnTzliRDh6QmFBYlV0bWJod2t3WFE4d0NLWVpES084S1BobTFBTjdVbDFsRDdvMlM0enZXa29BcVV6VTJJYU1GSE5zd1FmLWMySVJ1SW5rcXpFLXNmdnZNam9nY1dxbUJnc013bVFabXhSUQ?oc=5)
+出典: [日経メディカル](https://news.google.com/rss/articles/CBMie0FVX3lxTFBNdW9kY1JCaHpWckF3Y0RsRW9nb2pKSzBoSVc3R2pLUEhVRm5wZDhDNkdqWlMtaGZqUXlybnhXbzNpUWxCWlUxcUVTT2hWaGJqQ1pmZFB1aTloREpBQ1JCVVNxdHdMeElmWmtYVXhDR2RVMkFlQ3ZvbnZzOA?oc=5) · [日経メディカル](https://news.google.com/rss/articles/CBMie0FVX3lxTE1LN0V5eDVNZTlnTzliRDh6QmFBYlV0bWJod2t3WFE4d0NLWVpES084S1BobTFBTjdVbDFsRDdvMlM0enZXa29BcVV6VTJJYU1GSE5zd1FmLWMySVJ1SW5rcXpFLXNmdnZNam9nY1dxbUJnc013bVFabXhSUQ?oc=5)
 
 ---
 

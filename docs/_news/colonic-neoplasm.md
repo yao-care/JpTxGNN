@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "大腸がん (colonic neoplasm) に関する健康ニュース。ニュース 50 件、関連医薬品 2 件。"
 permalink: /news/colonic-neoplasm/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # 大腸がん (colonic neoplasm) 関連ニュース
@@ -33,11 +33,27 @@ last_modified_at: 2026-12-29
 
 ## 関連ニュース（50 件）
 
+### [幼少期の感染と抗生物質が大腸がんのリスクに？【時流◆特定の腸内細菌が大腸がんを引き起こす】](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ieDZuZVdoNUs0R2c4cWpOYjZPV2M2UUg1TWI2d3lwMlEzSHc3bkY3ZnBVOGlkdVpYbkNKbGpvazZmTDJEd2V1eFhWNVdUX0RMTEE?oc=5)
+
+2026-12-29
+
+出典: [m3.com](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ieDZuZVdoNUs0R2c4cWpOYjZPV2M2UUg1TWI2d3lwMlEzSHc3bkY3ZnBVOGlkdVpYbkNKbGpvazZmTDJEd2V1eFhWNVdUX0RMTEE?oc=5)
+
+---
+
 ### [大腸がんは若い世代にも広がりを見せており、医師たちは見落としやすい兆候について警告を発している。](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMFI3bktlNDlEZ1ZtRXliVEg0eDcyZGI3eDRxdkVVRXNJei1XRnhyREwwUFplQjNoWWl4SVJDWnNtaEIxSm9TN1BNMkNKSnFfblhVVnhYb0hvZktaVTczcXZ4V2h1eUZjdG1CdXItWUdlMnc3NUcwWnhiU2xrbHZGdmhHOEcweGFjMWdrLVltYnc?oc=5)
 
 2026-12-29
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMFI3bktlNDlEZ1ZtRXliVEg0eDcyZGI3eDRxdkVVRXNJei1XRnhyREwwUFplQjNoWWl4SVJDWnNtaEIxSm9TN1BNMkNKSnFfblhVVnhYb0hvZktaVTczcXZ4V2h1eUZjdG1CdXItWUdlMnc3NUcwWnhiU2xrbHZGdmhHOEcweGFjMWdrLVltYnc?oc=5)
+
+---
+
+### [大腸カメラはもう卒業？ウンチだけで大腸がんの90%を見抜ける](https://news.google.com/rss/articles/CBMigwFBVV95cUxPa190RGZaVXYyenJkQnFqVE5kcE00dXplbnB1TElVQVBVNmYxbHNjR3JaU3VWS3NNdVoyVmh1UlRHUHpzR0hKNkswZ1ZpdkgyblRKbzlxTDBUTElGWEF5azV0NU1kQkNSS2VXaDFoZGo5QVFZcm1xZ2wxNjF3eTYyZHI2WdIBf0FVX3lxTE4xbFdhWHlVRWFyTVB1X1V3ZVlkQ1lIc3M3blhERGh4MWRWSGdPeldRNG5Wa3FrRVV3VGFGZHQyc2RLMEdva1BXZDhvZlJFYkdmVTdRbVNQVVVoWEtLSWg4MEE5bHhyVGh1dktobERpZF9rUVphVGpncjgwUlduMkk?oc=5)
+
+2026-12-28
+
+出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMigwFBVV95cUxPa190RGZaVXYyenJkQnFqVE5kcE00dXplbnB1TElVQVBVNmYxbHNjR3JaU3VWS3NNdVoyVmh1UlRHUHpzR0hKNkswZ1ZpdkgyblRKbzlxTDBUTElGWEF5azV0NU1kQkNSS2VXaDFoZGo5QVFZcm1xZ2wxNjF3eTYyZHI2WdIBf0FVX3lxTE4xbFdhWHlVRWFyTVB1X1V3ZVlkQ1lIc3M3blhERGh4MWRWSGdPeldRNG5Wa3FrRVV3VGFGZHQyc2RLMEdva1BXZDhvZlJFYkdmVTdRbVNQVVVoWEtLSWg4MEE5bHhyVGh1dktobERpZF9rUVphVGpncjgwUlduMkk?oc=5)
 
 ---
 
@@ -414,22 +430,6 @@ last_modified_at: 2026-12-29
 2026-12-16
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNZHlmbXVuRWd0dzl0RUhHTU1tb0lnUDRqZmVNTEFObjJoSnhBelVBUFNFVXlkVVdXZjBkaHItTFlJWGZpa2NhczhLaVhoY1NXbGlLZTl0aXBfYUtIcG5ReTNRVEp0VkFpNkd5RGJTVTk3d1V2TEltLVlmcWVYVTZwQUc4RzUzVnh0RDljMU5n?oc=5) · [デイリースポーツ](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LRnZrbS1DX1RlSFJwdkJYRjVaNEtKYnRjRlNmNERsU3o3M2NCSkJfcjFDdXFJNVItMVBPRjNSVndwVEJ2SnNJM1kySzNaWEtqemJ3Nmw5MGV5WVFYRFJYQ180SUpiX2c?oc=5)
-
----
-
-### [粉末状癒着防止材で直腸がん術後癒着が半減 国内ＲＣＴ・主成分はコンドロイチン硫酸架橋体](https://news.google.com/rss/articles/CBMijwFBVV95cUxNZy1OX3JIc2x4QnVqRXlTcGpxZS0zOFpqUmhFdXZ3Rnp4eXVrYktLSS1pcU1xQ1YzaE53c25rM3dFdDdYQ2UzTm12ZG9rRXFoUFVGQkEzZWIzSU1xcTMwX1pZWEtCRDFCZnJ2RVVjWm9wa1BoMHcybm1RV2lGUkhYejluREFDaVZGdVNiRTMxQQ?oc=5)
-
-2026-12-16
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxNZy1OX3JIc2x4QnVqRXlTcGpxZS0zOFpqUmhFdXZ3Rnp4eXVrYktLSS1pcU1xQ1YzaE53c25rM3dFdDdYQ2UzTm12ZG9rRXFoUFVGQkEzZWIzSU1xcTMwX1pZWEtCRDFCZnJ2RVVjWm9wa1BoMHcybm1RV2lGUkhYejluREFDaVZGdVNiRTMxQQ?oc=5)
-
----
-
-### [俳優・入川保則さん（１）沖縄巡業中、直腸がん見つかる](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTUt4RTJvRU1VeTNkelM1UnZneGVIVVhtRWpLQ0M1TFBCNm5KVkRXQW5qLW9IYnZhRXNoa2Vkblh5U0FMYllSd2hiQ0NnMnhtdlNka3ZmY1lIa0lmUGpINGlRRl9PVC1zal9CcElBdWs5MWFoUWtiTzZnUW1HalZtME5tLUQ3Wk8t?oc=5)
-
-2026-12-16
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTUt4RTJvRU1VeTNkelM1UnZneGVIVVhtRWpLQ0M1TFBCNm5KVkRXQW5qLW9IYnZhRXNoa2Vkblh5U0FMYllSd2hiQ0NnMnhtdlNka3ZmY1lIa0lmUGpINGlRRl9PVC1zal9CcElBdWs5MWFoUWtiTzZnUW1HalZtME5tLUQ3Wk8t?oc=5)
 
 ---
 

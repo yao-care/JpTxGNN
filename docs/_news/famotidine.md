@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ガスター錠１０ｍｇ（選） に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/famotidine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # ガスター錠１０ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="ガスター錠１０ｍｇ（選） に関するニュースは？">
-<strong>ガスター錠１０ｍｇ（選）</strong> には現在 <strong>38 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
+<strong>ガスター錠１０ｍｇ（選）</strong> には現在 <strong>39 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,37 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/famotidine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（38 件）
+## 関連ニュース（39 件）
+
+### [【石井美保さん冬のお悩み相談室】正しく“落とす”“与える”ことで冬ニキビを解決](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1tRWg5M0NfMGk4RzNmaUNzS1V4Y1pPeUV2cDM2WGM2Mm4xQXB0VGY2bzNpMGJfZ0FTUzdyZ0UtSFpOYWxUQ2c?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 予測適応症「ニキビ (acne) (acne (disease))」（L5）</span>
+
+出典: [VOCE](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1tRWg5M0NfMGk4RzNmaUNzS1V4Y1pPeUV2cDM2WGM2Mm4xQXB0VGY2bzNpMGJfZ0FTUzdyZ0UtSFpOYWxUQ2c?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMieEFVX3lxTFB2bk9iRFdsbEgwbjhuYVpBTDE2a3dfSmNZbnJCWDczaGlVdkoxSFFMS1lqa2xmQUNiQXN4Wk1ONDdUWjAyLU1fUXNxYlZ1RzRLbGUyMUxObzdqVzNnU09VR3lYSDBJTUo3ZEpVbjM0UGd6alBIWmN0MdIBdEFVX3lxTE9lc1NIVl9jTlZ5a1N0NjdlbVBxQ1FneHdUMnduc2U1V1ZScGtrTFU3anRpQTEtemFpTFlwVDgxYW0xaTlURUpNQlRFN0kxcFRvV1VoM0pQMmdMUjkwaXljS3hGWkhJS2RXX2dPc2ZaTXdJTFI3?oc=5)
+
+---
+
+### [【学術論文発表済】肌の乾燥・くすみ・フェイスラインのたるみと長年のニキビに悩む50歳前後の女性の症例報告｜群馬県太田市のサロンで月1回のバザルト®フェイシャルとシェービング、肌トラブルに変化](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HamllbFktRjlrMlVoM0tHbkh2UnlkVkk1N0hGdDVNVHdvd0N5WUl3Q3d0S2c2UDZabjNHemVIbE41OEdYVHBFNU9EeWxVWkxfMVU0?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 予測適応症「ニキビ (acne) (acne (disease))」（L5）</span>
+
+出典: [ドリームニュース](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HamllbFktRjlrMlVoM0tHbkh2UnlkVkk1N0hGdDVNVHdvd0N5WUl3Q3d0S2c2UDZabjNHemVIbE41OEdYVHBFNU9EeWxVWkxfMVU0?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1XRTJ5MXFia2drTHUyRmYyNTVaVnFTV2djaWloc0tGMm9XS2wwQkFBem50NXhIc1ZUZ2VSV3RYUDZmQ2hEdWpKQjZVUGI3c1FNU25hdXAxXzVmV2toU2M4RTdR?oc=5)
+
+---
+
+### [【画像】『思春期ニキビ』は何歳で治る？ 放置で痕が残る前に知りたい受診の目安を医師が解説 7/7](https://news.google.com/rss/articles/CBMifEFVX3lxTE5nUGZvZ29hdXNwaTJKVUdSVVI0bThEblpQRGptLXJLcjlrV2RXcWRBRlNqcFRfVGFiYVV1R2k2Mjh5MUtVQWhxdV9iSEszMWl1U0RMUklENnhCYWRqUldtaHE3c1puOGhvWm9COHFBZnR4S2s4UTZIRFY5LTA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 予測適応症「ニキビ (acne) (acne (disease))」（L5）</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5nUGZvZ29hdXNwaTJKVUdSVVI0bThEblpQRGptLXJLcjlrV2RXcWRBRlNqcFRfVGFiYVV1R2k2Mjh5MUtVQWhxdV9iSEszMWl1U0RMUklENnhCYWRqUldtaHE3c1puOGhvWm9COHFBZnR4S2s4UTZIRFY5LTA?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTFBsTlQ2aGdkSldGaThlSEIydkpibmMySzhLZERpOEhuYjdhUTl3S3VBdUo2SHk0dzlyNmZXUDBVVENaazlYeDJvOTVJZ05HcHpJVWwxb3NDOWJHZFpGb1AzdXYzM0VfQlhTUEEwWnRsdUlHOVFrUmpQdUp5RTE?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTFA3VWNXd1VpdGNtSk5OdWVDU2pySVlCTE9nM3NZVWlySHUxNnJEUDRfUXhLTXN6QnZjRHRad281VVJKUnE3YlYySUQ3alFlQnlVS1ZtLVRnMGR1UWd3U180enBhYVpfYlpaWkM2RmRZcWlrRXFsX3otbzZHNFk?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTFBxWS1wM2dBQV9uSGJ6SEg3dmtSX3lXYXJ1bS1aaVJUaVA3d1dVeThyVlFOWXRCclY0S0tFX3ctNDFwakUxLXpSN001eEtRSVJSVVpNd19IX3kySHBKZUs5elNDbHB5YXc3aUY5XzkydG04UkRpdEVXWUNYRHE?oc=5)
+
+---
 
 ### [アモーレパシフィック、ニキビ後の色素沈着改善に関する研究成果を発表 - Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5xRFhXWkVSUTFhQWhINkRQMXRjNGRPejc3Y0dUN2V6am1CSGU0T3Vxek9tZ0lEbmVFYXNOdWxzRW5kUU0wTmxN?oc=5)
 
@@ -58,13 +88,13 @@ last_modified_at: 2026-12-29
 
 ---
 
-### [アモーレパシフィックがニキビ跡の色素沈着に向けたマイクロバイオーム研究を発表](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsaXVJVWhqVUE3TmxjNzZCdmdPRFNXZDVSQzFjNXJwM0FTcG5YMmhzT1I4UXd4VTJSRDhuOUZlYWtvNzhzcDlXV2o0VUl0MXNsaEZrUW5qa01rQkwxM1Vn?oc=5)
+### [アモーレパシフィックがニキビ跡の色素沈着に向けたマイクロバイオーム研究を発表](https://news.google.com/rss/articles/CBMif0FVX3lxTE5BSU9RUFpQSmFHRGhibmYzTDdGNkJpN0tEbmZWODgzUmhVMHROcEZCajkydjNyWVNyOVVnY3VNQkVCTjBjQUxxTjVWTjdrX2RGcjJ5RTd3SHlXR2tua1lycFFqVzNqV3dSTms2U1k2SHFNMXk1VG5jcy1Jc29WZm8?oc=5)
 
 2026-12-28 <span class="news-indication-tag">ニキビ</span>
 
 <span class="news-basis">対応：「ニキビ」→ 予測適応症「ニキビ (acne) (acne (disease))」（L5）</span>
 
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsaXVJVWhqVUE3TmxjNzZCdmdPRFNXZDVSQzFjNXJwM0FTcG5YMmhzT1I4UXd4VTJSRDhuOUZlYWtvNzhzcDlXV2o0VUl0MXNsaEZrUW5qa01rQkwxM1Vn?oc=5) · [Fashionsnap.com](https://news.google.com/rss/articles/CBMif0FVX3lxTE5BSU9RUFpQSmFHRGhibmYzTDdGNkJpN0tEbmZWODgzUmhVMHROcEZCajkydjNyWVNyOVVnY3VNQkVCTjBjQUxxTjVWTjdrX2RGcjJ5RTd3SHlXR2tua1lycFFqVzNqV3dSTms2U1k2SHFNMXk1VG5jcy1Jc29WZm8?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPYXhvSXVtSnBKbWpEUnVicFp6Snp1OGpFRm5OZ3A2eFZwOFlSMGJxa3ozRFg5b05SLURMYXJwb00zQnU0dmVBS1hza09zQnBIVFFoLU01Wnc0d01CN1RMd2Zhdk1PaDZoT242NzZpajhXYjdvUS1Cbzl3QjUyMmJWeUVSaFZTX0U3MkRJakRR?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTFBpbjhoNFVZdmlYMFNWWEVsbWtYNkV1dF85MDNGSzg1aWZTM1Y4cW5zWFNoaG5NcmM4VHdaRXB4SnJMbVdidWFqOFJBa1NFSzVwbVRVdW5hc2xqWmw3dUU3TzdwY2J0MUJNZHlpNmlBSy1oNHdpWEZJcVlRY1U?oc=5)
+出典: [Fashionsnap.com](https://news.google.com/rss/articles/CBMif0FVX3lxTE5BSU9RUFpQSmFHRGhibmYzTDdGNkJpN0tEbmZWODgzUmhVMHROcEZCajkydjNyWVNyOVVnY3VNQkVCTjBjQUxxTjVWTjdrX2RGcjJ5RTd3SHlXR2tua1lycFFqVzNqV3dSTms2U1k2SHFNMXk1VG5jcy1Jc29WZm8?oc=5)
 
 ---
 
@@ -395,26 +425,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「十二指腸潰瘍」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE90dXY2eWk0elUyYlRBZXpOZVZHYm41NWtTVVFrWDRsdVpyVnJfY1VtVWFVemZGU2hZa1VmXzhKTFFtSmJjRVd0ekx2bjQtUmxNSEQ4RGhsZzJNMUdSekRn?oc=5)
-
----
-
-### [オンコニックの逆流性食道炎薬、中国で販売承認](https://news.google.com/rss/articles/CBMigAFBVV95cUxOZE5weE1iamhhd3hfWUh6emsxaUo3c0NWenhTT1pPYVp0aEZiUHhFZVd6a2FZNUtlcTZEbExEVEppT3BqZENaOF9xNXpmQk9xRDdTY2F0UlJtRnNPdGFoTTd3RmlyREdLc0lEMHRCVnBkQW14YUlBNlBDRWUwWDc1dNIBlAFBVV95cUxPclljUU1HTVhVWTFGTnpwQlNTb1JZcGkxcmdDMGJ5aUpfeEtQWDAwR3dFbFhLeG5BR0szQzN0SXRtWFQ5LXNKdkF1clZyYXFPdXJXZG51TG5va1RZbFFZNmQtVUNXLUlCVElBd0xmTVRDR1hUUlRROUZaUUhvTnU1WW5zVVVYdXk1YXdSaVhCWXNWUE5P?oc=5)
-
-2026-11-30 <span class="news-indication-tag">食道炎</span>
-
-<span class="news-basis">対応：「食道炎」→ 既存の適応症</span>
-
-出典: [Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxOZE5weE1iamhhd3hfWUh6emsxaUo3c0NWenhTT1pPYVp0aEZiUHhFZVd6a2FZNUtlcTZEbExEVEppT3BqZENaOF9xNXpmQk9xRDdTY2F0UlJtRnNPdGFoTTd3RmlyREdLc0lEMHRCVnBkQW14YUlBNlBDRWUwWDc1dNIBlAFBVV95cUxPclljUU1HTVhVWTFGTnpwQlNTb1JZcGkxcmdDMGJ5aUpfeEtQWDAwR3dFbFhLeG5BR0szQzN0SXRtWFQ5LXNKdkF1clZyYXFPdXJXZG51TG5va1RZbFFZNmQtVUNXLUlCVElBd0xmTVRDR1hUUlRROUZaUUhvTnU1WW5zVVVYdXk1YXdSaVhCWXNWUE5P?oc=5)
-
----
-
-### [成人の5人に1人が患う逆流性食道炎 放置すると“耐酸性”の「バレット食道」になりがん発症 胸やけ、胃もたれ…受診の目安を医師に聞いた（FNNプライムオンライン）](https://news.google.com/rss/articles/CBMif0FVX3lxTFAtd2pGclRJdGIyb1dwdEhtdC1salVQLWFhUjJNcTkwZDYwWkU5MmRIZEFUZ3Nkb2U1NkFXOFFRZkVuSVhnc2V0eUJYMXZtUW1Ba3FDVmxSNzdZS3Zzay1GcXFOTGNJUEFuU1lfS2FQMVdZWk0yVWJ5bm02Q3dsZGM?oc=5)
-
-2026-11-30 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">食道炎</span>
-
-<span class="news-basis">対応：「食道炎」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFAtd2pGclRJdGIyb1dwdEhtdC1salVQLWFhUjJNcTkwZDYwWkU5MmRIZEFUZ3Nkb2U1NkFXOFFRZkVuSVhnc2V0eUJYMXZtUW1Ba3FDVmxSNzdZS3Zzay1GcXFOTGNJUEFuU1lfS2FQMVdZWk0yVWJ5bm02Q3dsZGM?oc=5)
 
 ---
 

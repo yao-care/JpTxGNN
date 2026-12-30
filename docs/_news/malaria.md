@@ -3,9 +3,9 @@ layout: default
 title: "マラリア (malaria) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "マラリア (malaria) に関する健康ニュース。ニュース 29 件、関連医薬品 2 件。"
+description: "マラリア (malaria) に関する健康ニュース。ニュース 33 件、関連医薬品 2 件。"
 permalink: /news/malaria/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # マラリア (malaria) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="マラリア (malaria) に関するニュースは？">
-<strong>マラリア (malaria)</strong> には現在 <strong>29 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>マラリア (malaria)</strong> には現在 <strong>33 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,39 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## 関連ニュース（29 件）
+## 関連ニュース（33 件）
+
+### [感染地域からの往復におけるアフリカマラリアの予防のための重要な注意点](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaDc4cC1iQ0hCNXR1ZVNHQjVzc3B1NHRiRTVQQmRERWhCLTk1ZkZxM3RsYno4VmJ4cUJWUm5zSUM0SThyZldrdXQ1THlGT2FCb3RZcGdpZXl4UXdpc3VjRTBpaWhHZ0FWUy1ybVowVWhRYXNzZDd5eWRQc1dsNWM3aTI5WTZMeFVyWUZWdmxaR0ZaTFgzUWdqeVF3WE5ES2tXNDRYQ2djS2k5QUVURU9ULURLTHZQaGdVS2VV?oc=5)
+
+2026-12-30
+
+出典: [Laodong.vn](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaDc4cC1iQ0hCNXR1ZVNHQjVzc3B1NHRiRTVQQmRERWhCLTk1ZkZxM3RsYno4VmJ4cUJWUm5zSUM0SThyZldrdXQ1THlGT2FCb3RZcGdpZXl4UXdpc3VjRTBpaWhHZ0FWUy1ybVowVWhRYXNzZDd5eWRQc1dsNWM3aTI5WTZMeFVyWUZWdmxaR0ZaTFgzUWdqeVF3WE5ES2tXNDRYQ2djS2k5QUVURU9ULURLTHZQaGdVS2VV?oc=5)
+
+---
+
+### [アンゴラから帰国した若い男性が、1平方ミリメートルあたり約10万個ものマラリア原虫が検出され、重篤な状態にある。](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZVY5R0l6TEhOQUFCbFpuSUw4OC1qTy04TUZIdEdORm51QmNNU1RRRGVTZ1dUMGYtYVZQUTdhT1IxZnlTb1puTlVzaXZWMEJXZ1c2WDhsUVpyX3FpbFpOWkpvRy1QRUZSRU5sUUVqdWx2dTI5RTBMR0I0VE1VcnlKZEl1YXo5UEs1Y1pnbWJ3bU14YTRWOXVXM0JpRmx5cVlvSktUOElza00?oc=5)
+
+2026-12-29
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZVY5R0l6TEhOQUFCbFpuSUw4OC1qTy04TUZIdEdORm51QmNNU1RRRGVTZ1dUMGYtYVZQUTdhT1IxZnlTb1puTlVzaXZWMEJXZ1c2WDhsUVpyX3FpbFpOWkpvRy1QRUZSRU5sUUVqdWx2dTI5RTBMR0I0VE1VcnlKZEl1YXo5UEs1Y1pnbWJ3bU14YTRWOXVXM0JpRmx5cVlvSktUOElza00?oc=5)
+
+---
+
+### [4年ぶりにアンゴラから帰国したこの青年は、重度のマラリアに感染し、血液中の寄生虫数は10万個/mm³近くに達していた。](https://news.google.com/rss/articles/CBMivgFBVV95cUxPREN2dDY2N3pmeGNnZkNFTUpnNEktUHYxZFFTdXdwWFhzVndaM0xQREMxVm9fbUs0Y1N5ZFlVSUx6bUR3c18wbzJLUllvZGhNTEtoNEtwSzVRaGwzRlV5dUVOU2h3MUlxMmEyb2FjVTNzZEg4UGVoTUNRbmMzeUhvbEV6VWRJZmV4U3JfSDE3QXRkZGJ5OFQ0aEtfc3lKSEkyUk1tZFpJb0dhV09PZWh0TnZCRXhuWHdJM1B1U1Fn?oc=5)
+
+2026-12-29
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMivgFBVV95cUxPREN2dDY2N3pmeGNnZkNFTUpnNEktUHYxZFFTdXdwWFhzVndaM0xQREMxVm9fbUs0Y1N5ZFlVSUx6bUR3c18wbzJLUllvZGhNTEtoNEtwSzVRaGwzRlV5dUVOU2h3MUlxMmEyb2FjVTNzZEg4UGVoTUNRbmMzeUhvbEV6VWRJZmV4U3JfSDE3QXRkZGJ5OFQ0aEtfc3lKSEkyUk1tZFpJb0dhV09PZWh0TnZCRXhuWHdJM1B1U1Fn?oc=5)
+
+---
+
+### [ダクラク省がマラリア予防対策ネットワークを強化](https://news.google.com/rss/articles/CBMikgFBVV95cUxPdE53aUZZNElRME9GQ1p0V04tYlpqbEU3UF9DczF0VUwydTdDdGNJV2N0UXlUTnZyVU8zUUdfdmplZFRickk3WVJvWXVIUkFLTFAza3FIZFgyV01Od1VieS1zMlExZzRFUWFhQzZabnpFV3RHZVZ6ekwzbWUyOGI2VktUakNMMXVTbXZneGkxS0c4Zw?oc=5)
+
+2026-12-29
+
+出典: [Laodong.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxPdE53aUZZNElRME9GQ1p0V04tYlpqbEU3UF9DczF0VUwydTdDdGNJV2N0UXlUTnZyVU8zUUdfdmplZFRickk3WVJvWXVIUkFLTFAza3FIZFgyV01Od1VieS1zMlExZzRFUWFhQzZabnpFV3RHZVZ6ekwzbWUyOGI2VktUakNMMXVTbXZneGkxS0c4Zw?oc=5)
+
+---
 
 ### [ワクチン普及の一方で増えるマラリア 予防と治療はなぜ届かないのか](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOFIxYXdDa0haZ05FV1JmbWdmMmVxVElHSFBzRUZUSm5TcTVuYXN0cU80NWpZVFM1M09paTN1RFNuckFDdjdrYnRvMFBVU1NvS2hOMU5Ic3NTczFPa3NRcHdTMDNSU1BlS29TV1B6alIzcTNWSkwxdEszZWN6SUlyaEYya1NTRU92bWpV?oc=5)
 

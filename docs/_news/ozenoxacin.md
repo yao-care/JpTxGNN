@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Ozenoxacin に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/ozenoxacin/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Ozenoxacin 関連ニュース
@@ -35,6 +35,76 @@ last_modified_at: 2026-12-28
 
 ## 関連ニュース（50 件）
 
+### [感染地域からの往復におけるアフリカマラリアの予防のための重要な注意点](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaDc4cC1iQ0hCNXR1ZVNHQjVzc3B1NHRiRTVQQmRERWhCLTk1ZkZxM3RsYno4VmJ4cUJWUm5zSUM0SThyZldrdXQ1THlGT2FCb3RZcGdpZXl4UXdpc3VjRTBpaWhHZ0FWUy1ybVowVWhRYXNzZDd5eWRQc1dsNWM3aTI5WTZMeFVyWUZWdmxaR0ZaTFgzUWdqeVF3WE5ES2tXNDRYQ2djS2k5QUVURU9ULURLTHZQaGdVS2VV?oc=5)
+
+2026-12-30 <span class="news-indication-tag">マラリア</span>
+
+<span class="news-basis">対応：「マラリア」→ 予測適応症「マラリア (malaria)」（L5）</span>
+
+出典: [Laodong.vn](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaDc4cC1iQ0hCNXR1ZVNHQjVzc3B1NHRiRTVQQmRERWhCLTk1ZkZxM3RsYno4VmJ4cUJWUm5zSUM0SThyZldrdXQ1THlGT2FCb3RZcGdpZXl4UXdpc3VjRTBpaWhHZ0FWUy1ybVowVWhRYXNzZDd5eWRQc1dsNWM3aTI5WTZMeFVyWUZWdmxaR0ZaTFgzUWdqeVF3WE5ES2tXNDRYQ2djS2k5QUVURU9ULURLTHZQaGdVS2VV?oc=5)
+
+---
+
+### [アンゴラから帰国した若い男性が、1平方ミリメートルあたり約10万個ものマラリア原虫が検出され、重篤な状態にある。](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZVY5R0l6TEhOQUFCbFpuSUw4OC1qTy04TUZIdEdORm51QmNNU1RRRGVTZ1dUMGYtYVZQUTdhT1IxZnlTb1puTlVzaXZWMEJXZ1c2WDhsUVpyX3FpbFpOWkpvRy1QRUZSRU5sUUVqdWx2dTI5RTBMR0I0VE1VcnlKZEl1YXo5UEs1Y1pnbWJ3bU14YTRWOXVXM0JpRmx5cVlvSktUOElza00?oc=5)
+
+2026-12-29 <span class="news-indication-tag">マラリア</span>
+
+<span class="news-basis">対応：「マラリア」→ 予測適応症「マラリア (malaria)」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZVY5R0l6TEhOQUFCbFpuSUw4OC1qTy04TUZIdEdORm51QmNNU1RRRGVTZ1dUMGYtYVZQUTdhT1IxZnlTb1puTlVzaXZWMEJXZ1c2WDhsUVpyX3FpbFpOWkpvRy1QRUZSRU5sUUVqdWx2dTI5RTBMR0I0VE1VcnlKZEl1YXo5UEs1Y1pnbWJ3bU14YTRWOXVXM0JpRmx5cVlvSktUOElza00?oc=5)
+
+---
+
+### [4年ぶりにアンゴラから帰国したこの青年は、重度のマラリアに感染し、血液中の寄生虫数は10万個/mm³近くに達していた。](https://news.google.com/rss/articles/CBMivgFBVV95cUxPREN2dDY2N3pmeGNnZkNFTUpnNEktUHYxZFFTdXdwWFhzVndaM0xQREMxVm9fbUs0Y1N5ZFlVSUx6bUR3c18wbzJLUllvZGhNTEtoNEtwSzVRaGwzRlV5dUVOU2h3MUlxMmEyb2FjVTNzZEg4UGVoTUNRbmMzeUhvbEV6VWRJZmV4U3JfSDE3QXRkZGJ5OFQ0aEtfc3lKSEkyUk1tZFpJb0dhV09PZWh0TnZCRXhuWHdJM1B1U1Fn?oc=5)
+
+2026-12-29 <span class="news-indication-tag">マラリア</span>
+
+<span class="news-basis">対応：「マラリア」→ 予測適応症「マラリア (malaria)」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMivgFBVV95cUxPREN2dDY2N3pmeGNnZkNFTUpnNEktUHYxZFFTdXdwWFhzVndaM0xQREMxVm9fbUs0Y1N5ZFlVSUx6bUR3c18wbzJLUllvZGhNTEtoNEtwSzVRaGwzRlV5dUVOU2h3MUlxMmEyb2FjVTNzZEg4UGVoTUNRbmMzeUhvbEV6VWRJZmV4U3JfSDE3QXRkZGJ5OFQ0aEtfc3lKSEkyUk1tZFpJb0dhV09PZWh0TnZCRXhuWHdJM1B1U1Fn?oc=5)
+
+---
+
+### [【石井美保さん冬のお悩み相談室】正しく“落とす”“与える”ことで冬ニキビを解決](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1tRWg5M0NfMGk4RzNmaUNzS1V4Y1pPeUV2cDM2WGM2Mm4xQXB0VGY2bzNpMGJfZ0FTUzdyZ0UtSFpOYWxUQ2c?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
+
+出典: [VOCE](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1tRWg5M0NfMGk4RzNmaUNzS1V4Y1pPeUV2cDM2WGM2Mm4xQXB0VGY2bzNpMGJfZ0FTUzdyZ0UtSFpOYWxUQ2c?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMieEFVX3lxTFB2bk9iRFdsbEgwbjhuYVpBTDE2a3dfSmNZbnJCWDczaGlVdkoxSFFMS1lqa2xmQUNiQXN4Wk1ONDdUWjAyLU1fUXNxYlZ1RzRLbGUyMUxObzdqVzNnU09VR3lYSDBJTUo3ZEpVbjM0UGd6alBIWmN0MdIBdEFVX3lxTE9lc1NIVl9jTlZ5a1N0NjdlbVBxQ1FneHdUMnduc2U1V1ZScGtrTFU3anRpQTEtemFpTFlwVDgxYW0xaTlURUpNQlRFN0kxcFRvV1VoM0pQMmdMUjkwaXljS3hGWkhJS2RXX2dPc2ZaTXdJTFI3?oc=5)
+
+---
+
+### [ダクラク省がマラリア予防対策ネットワークを強化](https://news.google.com/rss/articles/CBMikgFBVV95cUxPdE53aUZZNElRME9GQ1p0V04tYlpqbEU3UF9DczF0VUwydTdDdGNJV2N0UXlUTnZyVU8zUUdfdmplZFRickk3WVJvWXVIUkFLTFAza3FIZFgyV01Od1VieS1zMlExZzRFUWFhQzZabnpFV3RHZVZ6ekwzbWUyOGI2VktUakNMMXVTbXZneGkxS0c4Zw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">マラリア</span>
+
+<span class="news-basis">対応：「マラリア」→ 予測適応症「マラリア (malaria)」（L5）</span>
+
+出典: [Laodong.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxPdE53aUZZNElRME9GQ1p0V04tYlpqbEU3UF9DczF0VUwydTdDdGNJV2N0UXlUTnZyVU8zUUdfdmplZFRickk3WVJvWXVIUkFLTFAza3FIZFgyV01Od1VieS1zMlExZzRFUWFhQzZabnpFV3RHZVZ6ekwzbWUyOGI2VktUakNMMXVTbXZneGkxS0c4Zw?oc=5)
+
+---
+
+### [【学術論文発表済】肌の乾燥・くすみ・フェイスラインのたるみと長年のニキビに悩む50歳前後の女性の症例報告｜群馬県太田市のサロンで月1回のバザルト®フェイシャルとシェービング、肌トラブルに変化](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HamllbFktRjlrMlVoM0tHbkh2UnlkVkk1N0hGdDVNVHdvd0N5WUl3Q3d0S2c2UDZabjNHemVIbE41OEdYVHBFNU9EeWxVWkxfMVU0?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
+
+出典: [ドリームニュース](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HamllbFktRjlrMlVoM0tHbkh2UnlkVkk1N0hGdDVNVHdvd0N5WUl3Q3d0S2c2UDZabjNHemVIbE41OEdYVHBFNU9EeWxVWkxfMVU0?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1XRTJ5MXFia2drTHUyRmYyNTVaVnFTV2djaWloc0tGMm9XS2wwQkFBem50NXhIc1ZUZ2VSV3RYUDZmQ2hEdWpKQjZVUGI3c1FNU25hdXAxXzVmV2toU2M4RTdR?oc=5)
+
+---
+
+### [【画像】『思春期ニキビ』は何歳で治る？ 放置で痕が残る前に知りたい受診の目安を医師が解説 7/7](https://news.google.com/rss/articles/CBMifEFVX3lxTE5nUGZvZ29hdXNwaTJKVUdSVVI0bThEblpQRGptLXJLcjlrV2RXcWRBRlNqcFRfVGFiYVV1R2k2Mjh5MUtVQWhxdV9iSEszMWl1U0RMUklENnhCYWRqUldtaHE3c1puOGhvWm9COHFBZnR4S2s4UTZIRFY5LTA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5nUGZvZ29hdXNwaTJKVUdSVVI0bThEblpQRGptLXJLcjlrV2RXcWRBRlNqcFRfVGFiYVV1R2k2Mjh5MUtVQWhxdV9iSEszMWl1U0RMUklENnhCYWRqUldtaHE3c1puOGhvWm9COHFBZnR4S2s4UTZIRFY5LTA?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTFBsTlQ2aGdkSldGaThlSEIydkpibmMySzhLZERpOEhuYjdhUTl3S3VBdUo2SHk0dzlyNmZXUDBVVENaazlYeDJvOTVJZ05HcHpJVWwxb3NDOWJHZFpGb1AzdXYzM0VfQlhTUEEwWnRsdUlHOVFrUmpQdUp5RTE?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTFA3VWNXd1VpdGNtSk5OdWVDU2pySVlCTE9nM3NZVWlySHUxNnJEUDRfUXhLTXN6QnZjRHRad281VVJKUnE3YlYySUQ3alFlQnlVS1ZtLVRnMGR1UWd3U180enBhYVpfYlpaWkM2RmRZcWlrRXFsX3otbzZHNFk?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTFBxWS1wM2dBQV9uSGJ6SEg3dmtSX3lXYXJ1bS1aaVJUaVA3d1dVeThyVlFOWXRCclY0S0tFX3ctNDFwakUxLXpSN001eEtRSVJSVVpNd19IX3kySHBKZUs5elNDbHB5YXc3aUY5XzkydG04UkRpdEVXWUNYRHE?oc=5)
+
+---
+
 ### [アモーレパシフィック、ニキビ後の色素沈着改善に関する研究成果を発表 - Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5xRFhXWkVSUTFhQWhINkRQMXRjNGRPejc3Y0dUN2V6am1CSGU0T3Vxek9tZ0lEbmVFYXNOdWxzRW5kUU0wTmxN?oc=5)
 
 2026-12-28 <span class="news-indication-tag">ニキビ</span>
@@ -55,13 +125,13 @@ last_modified_at: 2026-12-28
 
 ---
 
-### [アモーレパシフィックがニキビ跡の色素沈着に向けたマイクロバイオーム研究を発表](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsaXVJVWhqVUE3TmxjNzZCdmdPRFNXZDVSQzFjNXJwM0FTcG5YMmhzT1I4UXd4VTJSRDhuOUZlYWtvNzhzcDlXV2o0VUl0MXNsaEZrUW5qa01rQkwxM1Vn?oc=5)
+### [アモーレパシフィックがニキビ跡の色素沈着に向けたマイクロバイオーム研究を発表](https://news.google.com/rss/articles/CBMif0FVX3lxTE5BSU9RUFpQSmFHRGhibmYzTDdGNkJpN0tEbmZWODgzUmhVMHROcEZCajkydjNyWVNyOVVnY3VNQkVCTjBjQUxxTjVWTjdrX2RGcjJ5RTd3SHlXR2tua1lycFFqVzNqV3dSTms2U1k2SHFNMXk1VG5jcy1Jc29WZm8?oc=5)
 
 2026-12-28 <span class="news-indication-tag">ニキビ</span>
 
 <span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
 
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsaXVJVWhqVUE3TmxjNzZCdmdPRFNXZDVSQzFjNXJwM0FTcG5YMmhzT1I4UXd4VTJSRDhuOUZlYWtvNzhzcDlXV2o0VUl0MXNsaEZrUW5qa01rQkwxM1Vn?oc=5) · [Fashionsnap.com](https://news.google.com/rss/articles/CBMif0FVX3lxTE5BSU9RUFpQSmFHRGhibmYzTDdGNkJpN0tEbmZWODgzUmhVMHROcEZCajkydjNyWVNyOVVnY3VNQkVCTjBjQUxxTjVWTjdrX2RGcjJ5RTd3SHlXR2tua1lycFFqVzNqV3dSTms2U1k2SHFNMXk1VG5jcy1Jc29WZm8?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPYXhvSXVtSnBKbWpEUnVicFp6Snp1OGpFRm5OZ3A2eFZwOFlSMGJxa3ozRFg5b05SLURMYXJwb00zQnU0dmVBS1hza09zQnBIVFFoLU01Wnc0d01CN1RMd2Zhdk1PaDZoT242NzZpajhXYjdvUS1Cbzl3QjUyMmJWeUVSaFZTX0U3MkRJakRR?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTFBpbjhoNFVZdmlYMFNWWEVsbWtYNkV1dF85MDNGSzg1aWZTM1Y4cW5zWFNoaG5NcmM4VHdaRXB4SnJMbVdidWFqOFJBa1NFSzVwbVRVdW5hc2xqWmw3dUU3TzdwY2J0MUJNZHlpNmlBSy1oNHdpWEZJcVlRY1U?oc=5)
+出典: [Fashionsnap.com](https://news.google.com/rss/articles/CBMif0FVX3lxTE5BSU9RUFpQSmFHRGhibmYzTDdGNkJpN0tEbmZWODgzUmhVMHROcEZCajkydjNyWVNyOVVnY3VNQkVCTjBjQUxxTjVWTjdrX2RGcjJ5RTd3SHlXR2tua1lycFFqVzNqV3dSTms2U1k2SHFNMXk1VG5jcy1Jc29WZm8?oc=5)
 
 ---
 
@@ -462,76 +532,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
 
 出典: [マイベスト](https://news.google.com/rss/articles/CBMiPkFVX3lxTE4tZldLYUpMbDRMcVk0Q2dUdXliTnNLZ2tDT2I0dTNyLTNCMlQ0cW91UmRfZTFzUTB0cUxxVGRB?oc=5)
-
----
-
-### [【徹底比較】男子の思春期ニキビにおすすめのスキンケア・市販薬のおすすめ人気ランキング【2026年12月】](https://news.google.com/rss/articles/CBMiPkFVX3lxTE9BTzRLOUR1cWoxb0N1X3AtaVBnd3RfRm40REFqOHZILXRFRml3Mm1hMjBfTkVkQW5OYTZ6b09R?oc=5)
-
-2026-12-07 <span class="news-indication-tag">ニキビ</span>
-
-<span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
-
-出典: [マイベスト](https://news.google.com/rss/articles/CBMiPkFVX3lxTE9BTzRLOUR1cWoxb0N1X3AtaVBnd3RfRm40REFqOHZILXRFRml3Mm1hMjBfTkVkQW5OYTZ6b09R?oc=5)
-
----
-
-### [長崎大マラリア研究が最優秀プロジェクトに 国際機関評価 長時間の予防が期待できる新薬候補を研究（長崎新聞）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5HUVhCNWpMMHNEdEhKSm9TYU1ZY2Qya0xPVjdQOUU4c3A1MmNmRW5ZbmJiTjdoVlA0aWZaNmNzOTZfeWtXMkpzVmwxMkROR1FXZVdiM0d1bzh5Q0VCekJUVEpGenJLeGJOX0NhcDR0WWNIdmhSS2daQlBJOUc1S0U?oc=5)
-
-2026-12-06 <span class="news-indication-tag">マラリア</span>
-
-<span class="news-basis">対応：「マラリア」→ 予測適応症「マラリア (malaria)」（L5）</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5HUVhCNWpMMHNEdEhKSm9TYU1ZY2Qya0xPVjdQOUU4c3A1MmNmRW5ZbmJiTjdoVlA0aWZaNmNzOTZfeWtXMkpzVmwxMkROR1FXZVdiM0d1bzh5Q0VCekJUVEpGenJLeGJOX0NhcDR0WWNIdmhSS2daQlBJOUc1S0U?oc=5)
-
----
-
-### [アフリカから帰国した3人がマラリアに感染した。](https://news.google.com/rss/articles/CBMifkFVX3lxTE5YNGpUSHJaeVBPQlNSMTQ3RFVkUFNqMm9pcGFPVktBTVRWQXJianFtWW5nZ1k4bGhQSUhzTnBoNTRqWV9GNVRONkQ2QldKbTh5cWhLU2gwNy1sZlVjMUhIOVNYaDV0M2hRQ3pGVmM4bEx0TmxYaHNQbEs2Wk5oZw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">マラリア</span>
-
-<span class="news-basis">対応：「マラリア」→ 予測適応症「マラリア (malaria)」（L5）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE5YNGpUSHJaeVBPQlNSMTQ3RFVkUFNqMm9pcGFPVktBTVRWQXJianFtWW5nZ1k4bGhQSUhzTnBoNTRqWV9GNVRONkQ2QldKbTh5cWhLU2gwNy1sZlVjMUhIOVNYaDV0M2hRQ3pGVmM4bEx0TmxYaHNQbEs2Wk5oZw?oc=5)
-
----
-
-### [タンザニアから帰国した3人が高熱を発し、危険なマラリアに感染した。](https://news.google.com/rss/articles/CBMikAFBVV95cUxPdVpRX25GN3I1NEhEUS0xcHVtX2dwUkZWQ2RENzVWSzk4b0ZsM1A3WkRPSXlRWkhvcjd4U1Z1YjR0VTRxZVdxS0ZNR0RVQzdqTUJGQ2NLQTdybFVKNkU4M1VRUHFlNG9WQXVnU0ZBbE9jeDdhMVJvemdyVUJxbncybF9fRlNBVV90NlJEeDN3MUM?oc=5)
-
-2026-12-04 <span class="news-indication-tag">マラリア</span>
-
-<span class="news-basis">対応：「マラリア」→ 予測適応症「マラリア (malaria)」（L5）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPdVpRX25GN3I1NEhEUS0xcHVtX2dwUkZWQ2RENzVWSzk4b0ZsM1A3WkRPSXlRWkhvcjd4U1Z1YjR0VTRxZVdxS0ZNR0RVQzdqTUJGQ2NLQTdybFVKNkU4M1VRUHFlNG9WQXVnU0ZBbE9jeDdhMVJvemdyVUJxbncybF9fRlNBVV90NlJEeDN3MUM?oc=5)
-
----
-
-### [八木山動物公園、相次いで死亡したフンボルトペンギンの死因発表「『鳥マラリア』によるものと考えられます」](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fUGFjaUJ1dDF0WUJ1TGdmZWN1TVpRNFFJeFhrRmJGX1A0dEk2R2tBVnFVMUNxSmtzMHNrZElnV3Rha192TEFZN3FmUVFxVEM3LVR3MkNDMENNNk84QjZXSDZfOA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">マラリア</span>
-
-<span class="news-basis">対応：「マラリア」→ 予測適応症「マラリア (malaria)」（L5）</span>
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fUGFjaUJ1dDF0WUJ1TGdmZWN1TVpRNFFJeFhrRmJGX1A0dEk2R2tBVnFVMUNxSmtzMHNrZElnV3Rha192TEFZN3FmUVFxVEM3LVR3MkNDMENNNk84QjZXSDZfOA?oc=5)
-
----
-
-### [アフリカから帰国した3人がマラリアに感染し、うち1人は重症化した。](https://news.google.com/rss/articles/CBMilgFBVV95cUxOOTRxa1JoRmo4dE9kLTV1NXJIOUpsQVFMZDBJRDhRaVJEaVh1OVpjUENaUmhVUkY4RE45Z2ZvUmhNbkF1dXFCRWFvcktXemVERnQ4NDh0VXNZQm1XZFY4QnZvTlFpMVU4WjZULVpPdEtpenk5TG5Hbkw3bEpwR1BDMXp1aXg5dkhjaXZwcTJLbDNfLWs0Unc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">マラリア</span>
-
-<span class="news-basis">対応：「マラリア」→ 予測適応症「マラリア (malaria)」（L5）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxOOTRxa1JoRmo4dE9kLTV1NXJIOUpsQVFMZDBJRDhRaVJEaVh1OVpjUENaUmhVUkY4RE45Z2ZvUmhNbkF1dXFCRWFvcktXemVERnQ4NDh0VXNZQm1XZFY4QnZvTlFpMVU4WjZULVpPdEtpenk5TG5Hbkw3bEpwR1BDMXp1aXg5dkhjaXZwcTJLbDNfLWs0Unc?oc=5)
-
----
-
-### [アフリカから帰国した3人がマラリアに感染しました。マラリアは急速に死に至る可能性のある病気ですので、警戒してください。](https://news.google.com/rss/articles/CBMirgFBVV95cUxQMG9tN3FzMlZ2UzBTcnV5eHNEcHJaUWp3cUV5M1h3dkRxM0dGVmVzSnZDSzdsVEN3Q0JXRXQyejN0UzhEdzJld19mR1V2Rl9KWDVCVURCSkh3bnI3VXRvLWN0eHExSGJVdmdTZjJMTGxuYThfaHVFbUNISURpNFpnc01HQUdKUEljREFNRGs4SkxHMmpzYmVsT0tuMG9qVW1OelF5VFR0cHkxTmpScEE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">マラリア</span>
-
-<span class="news-basis">対応：「マラリア」→ 予測適応症「マラリア (malaria)」（L5）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxQMG9tN3FzMlZ2UzBTcnV5eHNEcHJaUWp3cUV5M1h3dkRxM0dGVmVzSnZDSzdsVEN3Q0JXRXQyejN0UzhEdzJld19mR1V2Rl9KWDVCVURCSkh3bnI3VXRvLWN0eHExSGJVdmdTZjJMTGxuYThfaHVFbUNISURpNFpnc01HQUdKUEljREFNRGs4SkxHMmpzYmVsT0tuMG9qVW1OelF5VFR0cHkxTmpScEE?oc=5)
 
 ---
 

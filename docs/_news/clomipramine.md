@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Clomipramine に関する健康ニュース。予測適応症 8 件。"
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Clomipramine 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Clomipramine に関するニュースは？">
-<strong>Clomipramine</strong> には現在 <strong>38 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
+<strong>Clomipramine</strong> には現在 <strong>41 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,47 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/clomipramine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（38 件）
+## 関連ニュース（41 件）
+
+### [美勇士、障がい者施設入所を告白「手を差し伸べて頂き…」 地元・大阪に戻り「ゆっくり療養出来たら」 うつ病とパニック障害を公表](https://news.google.com/rss/articles/CBMihgFBVV95cUxPeXdyR0RjQTRjT211N0kxUEV5Q1dhdjR5UFRNQVFPWlpxdEQ2eUxfZ0NpSkdobjhDY0FqdE9VbE9JbUxtSWUyY04xdW9FVHpqc2R0M3NMSWlLZXVRalRmVUxPR3hSU25RcDVKaTNiQU4tdW8yYkJmVHh1U1FCM3AzWDdlMGtfUQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">うつ病</span> <span class="news-indication-tag">パニック障害</span>
+
+<span class="news-basis">対応：「パニック障害」→ 予測適応症「不安障害 (anxiety disorder)」（L2）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMihgFBVV95cUxPeXdyR0RjQTRjT211N0kxUEV5Q1dhdjR5UFRNQVFPWlpxdEQ2eUxfZ0NpSkdobjhDY0FqdE9VbE9JbUxtSWUyY04xdW9FVHpqc2R0M3NMSWlLZXVRalRmVUxPR3hSU25RcDVKaTNiQU4tdW8yYkJmVHh1U1FCM3AzWDdlMGtfUQ?oc=5)
+
+---
+
+### [美勇士、うつ病とパニック障害を公表 ラジオ局のトイレに約6時間…追い詰められ下した決断に母アン・ルイス「泣いて喜んでました」](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OUGtZNHI0UU9RZnltdkJqSXJiMzM0a0YzV2M5M05vLWRHS0hJS2xIRFhtRGk5dWF0VWJrcHdXS0l1ZVM0MkVfYkJBaXFfQ2FZM29jd3ZyQVBYRjhTOEE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">うつ病</span> <span class="news-indication-tag">パニック障害</span>
+
+<span class="news-basis">対応：「パニック障害」→ 予測適応症「不安障害 (anxiety disorder)」（L2）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OUGtZNHI0UU9RZnltdkJqSXJiMzM0a0YzV2M5M05vLWRHS0hJS2xIRFhtRGk5dWF0VWJrcHdXS0l1ZVM0MkVfYkJBaXFfQ2FZM29jd3ZyQVBYRjhTOEE?oc=5)
+
+---
+
+### [＜画像85 / 95＞【漫画】『パニック障害ですが、何か？』](https://news.google.com/rss/articles/CBMibkFVX3lxTE1DQ0FMd0I3b0VDSTk3cS0ydTU1M3NvNmNjUmxxTjNETWpQaDg5bklaZ0ZHMWlZZlJkaFVSYVp1b3BFelBqWElnY09sbG5BSUd0Z1V6MnRycXRQS0pkZ0FXczF3dEY2TElpSlNzVXpR?oc=5)
+
+2026-12-29 <span class="news-indication-tag">パニック障害</span>
+
+<span class="news-basis">対応：「パニック障害」→ 予測適応症「不安障害 (anxiety disorder)」（L2）</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1DQ0FMd0I3b0VDSTk3cS0ydTU1M3NvNmNjUmxxTjNETWpQaDg5bklaZ0ZHMWlZZlJkaFVSYVp1b3BFelBqWElnY09sbG5BSUd0Z1V6MnRycXRQS0pkZ0FXczF3dEY2TElpSlNzVXpR?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9YQi1CWTZJNThEbm1zU1haRnVvVlI0XzcyRklRc0ptbUFMLW56NGhHSHgzOVhDM1MzYWpRb3lpdzQzM29Yckx0VGpIMzBPSThlVXRSaUUtM19oTzJrM3NCakNxajdwVDBkQnRGNlhB?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFB1dkRmRXpIb1pTTVNaOGlDZjFmUXFjRFIxcmlFbV9wRU9qNFRmd0hHQnFxWnIyOHZJLUVDejZDMm9wZ29yYmdxT25wTGlHbHBmc0ktV0RFU2RVUUtxSVdGb3RYQVYwYktCM250dWZn?oc=5)
+
+---
+
+### [＜画像86 / 95＞【漫画】『パニック障害ですが、何か？』](https://news.google.com/rss/articles/CBMibkFVX3lxTE1JV3NhT1RsbWlxWDBiSXJOUEhaRVpGbzlabTJjeXN5OTB6XzRPMWFqdHJoTFJndGpzRllUcWl1dFZHTFd4WXlYT2VxVDhnQXNTME5uSmJzb3ZOeThONGItSGJ3QV9WeU1TSTFEX3Jn?oc=5)
+
+2026-12-28 <span class="news-indication-tag">パニック障害</span>
+
+<span class="news-basis">対応：「パニック障害」→ 予測適応症「不安障害 (anxiety disorder)」（L2）</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1JV3NhT1RsbWlxWDBiSXJOUEhaRVpGbzlabTJjeXN5OTB6XzRPMWFqdHJoTFJndGpzRllUcWl1dFZHTFd4WXlYT2VxVDhnQXNTME5uSmJzb3ZOeThONGItSGJ3QV9WeU1TSTFEX3Jn?oc=5)
+
+---
 
 ### [『結婚地獄』オ・ウンヨン、夫を探し続ける妻に分離不安障害の可能性指摘【スター別TV】](https://news.google.com/rss/articles/CBMihAFBVV95cUxNUC1pWWJ6ZjNVMFU0ZmdrVnUwVjNfWDdXd3UxcDdMc1Y4NmJwczJidzE3MjJyMENFS1NEYnJ0d1NMRGpSb0ZaZDRJYmlFTml1WHhNcGpoWUpyT1lvUWlTWnBuUDhzREp1UzJjM0dpbWQxNWlUN2RmSUkxQVVTSDJzZTc0aTE?oc=5)
 
@@ -68,17 +108,7 @@ last_modified_at: 2026-12-29
 
 <span class="news-basis">対応：「パニック障害」→ 予測適応症「不安障害 (anxiety disorder)」（L2）</span>
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPeEtCNERiNTRoaUFFT05jZXR3NmkzT2tyQWpWTF9TdWhISmZPWTVXNE1JZUV2RUF6WWY0SjZJRDdrRV9ZNlZ1UU10SUczMWc2N2dpNE1WNllvMWtEazBGZXVsbmVIWFdScmViQUg5R1NFZ2xwQzZoRTMzZGVVRHZUWi1yd3ZsZEdrcW9OY2d3?oc=5) · [TRILL](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xWXctR2pSZFZoN0pfQUhYWjh5dlRqdGZQamh2R09FeURMdldFRno0TTVDSEpCanlGSXJDM082TnVQUS1mN1kyZWsybjhPa1U?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ETFJkaEw0YjU1eFpJbDFibEE2SGlDcFhDanJ2akxaTERiZWNDaFE4RkVWTlphR0VLclpkd0lWbTk5aFFLdHNHWExQaFc0Y2lEbjZkT3JPQ1YzRkRhamc?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTDR6Zm55MGpPREdjS1g4cWhORk5xLUtaeFo0SVFGSEdSQzk0OU5CX1hYdjNKZjh6Q3Z1QTNEM0xvbmRNOWVqSHprdmxEQzVJS2huWlkyNWh4bzlmQVNwbW9qaU5hVDRtQ1AwYnY2SmphMUNLMS1HZG56WUItdmFPS0Fhd1YtRlVn0gGEAUFVX3lxTE4ybDVLVmwtVnBwdG8yWTRzTllGUGdJb1REMDZSeWFrZHlOZzRYWEJvaEJBMVZZYkJ6T0Z0OEdPTEo4VndvOFc0YkRPYk55R1ZWYUpEUEdDVmhIV2FRcmhtdlRYcDdHZU5jeEFkQ1VBUS1ESmpTV1JzSjhVaEhydzY4dnAtNA?oc=5)
-
----
-
-### [＜画像85 / 95＞【漫画】『パニック障害ですが、何か？』](https://news.google.com/rss/articles/CBMibkFVX3lxTE1DQ0FMd0I3b0VDSTk3cS0ydTU1M3NvNmNjUmxxTjNETWpQaDg5bklaZ0ZHMWlZZlJkaFVSYVp1b3BFelBqWElnY09sbG5BSUd0Z1V6MnRycXRQS0pkZ0FXczF3dEY2TElpSlNzVXpR?oc=5)
-
-2026-12-28 <span class="news-indication-tag">パニック障害</span>
-
-<span class="news-basis">対応：「パニック障害」→ 予測適応症「不安障害 (anxiety disorder)」（L2）</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1DQ0FMd0I3b0VDSTk3cS0ydTU1M3NvNmNjUmxxTjNETWpQaDg5bklaZ0ZHMWlZZlJkaFVSYVp1b3BFelBqWElnY09sbG5BSUd0Z1V6MnRycXRQS0pkZ0FXczF3dEY2TElpSlNzVXpR?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9PRlNZWHV1SWhDcERfTXVORmcyTWN3WHRBcVVTcVJnU21EVWE1d1ZDNUZUTzRtNnpUWWJlMldwY0VWOS1Xb1NNY01NQjB0b2FWSUNGZkQ5amZqbmZyMDRVSHl3alB4b3NrTm1GcVFB?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFB1dkRmRXpIb1pTTVNaOGlDZjFmUXFjRFIxcmlFbV9wRU9qNFRmd0hHQnFxWnIyOHZJLUVDejZDMm9wZ29yYmdxT25wTGlHbHBmc0ktV0RFU2RVUUtxSVdGb3RYQVYwYktCM250dWZn?oc=5)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPeEtCNERiNTRoaUFFT05jZXR3NmkzT2tyQWpWTF9TdWhISmZPWTVXNE1JZUV2RUF6WWY0SjZJRDdrRV9ZNlZ1UU10SUczMWc2N2dpNE1WNllvMWtEazBGZXVsbmVIWFdScmViQUg5R1NFZ2xwQzZoRTMzZGVVRHZUWi1yd3ZsZEdrcW9OY2d3?oc=5) · [TRILL](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xWXctR2pSZFZoN0pfQUhYWjh5dlRqdGZQamh2R09FeURMdldFRno0TTVDSEpCanlGSXJDM082TnVQUS1mN1kyZWsybjhPa1U?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ETFJkaEw0YjU1eFpJbDFibEE2SGlDcFhDanJ2akxaTERiZWNDaFE4RkVWTlphR0VLclpkd0lWbTk5aFFLdHNHWExQaFc0Y2lEbjZkT3JPQ1YzRkRhamc?oc=5)
 
 ---
 

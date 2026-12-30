@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ユニコン錠１００　１００ｍｇ（選） に関する健康ニュース。予測適応症 6 件。"
 permalink: /news/theophylline/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # ユニコン錠１００　１００ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="ユニコン錠１００　１００ｍｇ（選） に関するニュースは？">
-<strong>ユニコン錠１００　１００ｍｇ（選）</strong> には現在 <strong>22 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
+<strong>ユニコン錠１００　１００ｍｇ（選）</strong> には現在 <strong>23 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（22 件）
+## 関連ニュース（23 件）
+
+### [ベルリンの名門クラブBerghain (ベルクハイン) でプレイされた曲を来場者の投稿から集めたトラックIDのアーカイブ「Klubnacht ID (クループナハト・アイディー) 」が公開](https://news.google.com/rss/articles/CBMiV0FVX3lxTE82bjAzQ0s0SHNObDI4RElGV0M5X1h5TXRZTFNkQlRZNmlPSTliTkhmRnA5X280eGhmQW9HTVBjcGlfOEk0SHozYlkzeXdKV3cyZ2szSnBDbw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">クループ</span>
+
+<span class="news-basis">対応：「クループ」→ 予測適応症「喉頭気管炎 (laryngotracheitis)」（L5）</span>
+
+出典: [iFLYER](https://news.google.com/rss/articles/CBMiV0FVX3lxTE82bjAzQ0s0SHNObDI4RElGV0M5X1h5TXRZTFNkQlRZNmlPSTliTkhmRnA5X280eGhmQW9HTVBjcGlfOEk0SHozYlkzeXdKV3cyZ2szSnBDbw?oc=5)
+
+---
 
 ### [Juice=Juice江端妃咲、咽頭炎による発熱できょう17日のコンサートも欠席 2日連続の欠席に](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OeEtBSDdXMnZ0RkxNc3Y2WlJZa3FxOUduTVN2bF9oLXA4b2k2YWVXb01vT2o3Z2hxUXB0OHpTbEFaV20yMTdtelAtUUN2Rmp6R214M2JSWXZuckJwQl9VYXNHQmRTZHRi?oc=5)
 

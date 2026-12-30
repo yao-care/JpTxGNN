@@ -3,9 +3,9 @@ layout: default
 title: "ニキビ (acne) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "ニキビ (acne) に関する健康ニュース。ニュース 25 件、関連医薬品 9 件。"
+description: "ニキビ (acne) に関する健康ニュース。ニュース 28 件、関連医薬品 9 件。"
 permalink: /news/acne/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # ニキビ (acne) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="ニキビ (acne) に関するニュースは？">
-<strong>ニキビ (acne)</strong> には現在 <strong>25 件</strong>の関連ニュースと 9 件の関連医薬品があります。
+<strong>ニキビ (acne)</strong> には現在 <strong>28 件</strong>の関連ニュースと 9 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,31 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## 関連ニュース（25 件）
+## 関連ニュース（28 件）
+
+### [【石井美保さん冬のお悩み相談室】正しく“落とす”“与える”ことで冬ニキビを解決](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1tRWg5M0NfMGk4RzNmaUNzS1V4Y1pPeUV2cDM2WGM2Mm4xQXB0VGY2bzNpMGJfZ0FTUzdyZ0UtSFpOYWxUQ2c?oc=5)
+
+2026-12-29
+
+出典: [VOCE](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1tRWg5M0NfMGk4RzNmaUNzS1V4Y1pPeUV2cDM2WGM2Mm4xQXB0VGY2bzNpMGJfZ0FTUzdyZ0UtSFpOYWxUQ2c?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMieEFVX3lxTFB2bk9iRFdsbEgwbjhuYVpBTDE2a3dfSmNZbnJCWDczaGlVdkoxSFFMS1lqa2xmQUNiQXN4Wk1ONDdUWjAyLU1fUXNxYlZ1RzRLbGUyMUxObzdqVzNnU09VR3lYSDBJTUo3ZEpVbjM0UGd6alBIWmN0MdIBdEFVX3lxTE9lc1NIVl9jTlZ5a1N0NjdlbVBxQ1FneHdUMnduc2U1V1ZScGtrTFU3anRpQTEtemFpTFlwVDgxYW0xaTlURUpNQlRFN0kxcFRvV1VoM0pQMmdMUjkwaXljS3hGWkhJS2RXX2dPc2ZaTXdJTFI3?oc=5)
+
+---
+
+### [【学術論文発表済】肌の乾燥・くすみ・フェイスラインのたるみと長年のニキビに悩む50歳前後の女性の症例報告｜群馬県太田市のサロンで月1回のバザルト®フェイシャルとシェービング、肌トラブルに変化](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HamllbFktRjlrMlVoM0tHbkh2UnlkVkk1N0hGdDVNVHdvd0N5WUl3Q3d0S2c2UDZabjNHemVIbE41OEdYVHBFNU9EeWxVWkxfMVU0?oc=5)
+
+2026-12-29
+
+出典: [ドリームニュース](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HamllbFktRjlrMlVoM0tHbkh2UnlkVkk1N0hGdDVNVHdvd0N5WUl3Q3d0S2c2UDZabjNHemVIbE41OEdYVHBFNU9EeWxVWkxfMVU0?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1XRTJ5MXFia2drTHUyRmYyNTVaVnFTV2djaWloc0tGMm9XS2wwQkFBem50NXhIc1ZUZ2VSV3RYUDZmQ2hEdWpKQjZVUGI3c1FNU25hdXAxXzVmV2toU2M4RTdR?oc=5)
+
+---
+
+### [【画像】『思春期ニキビ』は何歳で治る？ 放置で痕が残る前に知りたい受診の目安を医師が解説 7/7](https://news.google.com/rss/articles/CBMifEFVX3lxTE5nUGZvZ29hdXNwaTJKVUdSVVI0bThEblpQRGptLXJLcjlrV2RXcWRBRlNqcFRfVGFiYVV1R2k2Mjh5MUtVQWhxdV9iSEszMWl1U0RMUklENnhCYWRqUldtaHE3c1puOGhvWm9COHFBZnR4S2s4UTZIRFY5LTA?oc=5)
+
+2026-12-28
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5nUGZvZ29hdXNwaTJKVUdSVVI0bThEblpQRGptLXJLcjlrV2RXcWRBRlNqcFRfVGFiYVV1R2k2Mjh5MUtVQWhxdV9iSEszMWl1U0RMUklENnhCYWRqUldtaHE3c1puOGhvWm9COHFBZnR4S2s4UTZIRFY5LTA?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTFBsTlQ2aGdkSldGaThlSEIydkpibmMySzhLZERpOEhuYjdhUTl3S3VBdUo2SHk0dzlyNmZXUDBVVENaazlYeDJvOTVJZ05HcHpJVWwxb3NDOWJHZFpGb1AzdXYzM0VfQlhTUEEwWnRsdUlHOVFrUmpQdUp5RTE?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTFA3VWNXd1VpdGNtSk5OdWVDU2pySVlCTE9nM3NZVWlySHUxNnJEUDRfUXhLTXN6QnZjRHRad281VVJKUnE3YlYySUQ3alFlQnlVS1ZtLVRnMGR1UWd3U180enBhYVpfYlpaWkM2RmRZcWlrRXFsX3otbzZHNFk?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTFBxWS1wM2dBQV9uSGJ6SEg3dmtSX3lXYXJ1bS1aaVJUaVA3d1dVeThyVlFOWXRCclY0S0tFX3ctNDFwakUxLXpSN001eEtRSVJSVVpNd19IX3kySHBKZUs5elNDbHB5YXc3aUY5XzkydG04UkRpdEVXWUNYRHE?oc=5)
+
+---
 
 ### [アモーレパシフィック、ニキビ後の色素沈着改善に関する研究成果を発表 - Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5xRFhXWkVSUTFhQWhINkRQMXRjNGRPejc3Y0dUN2V6am1CSGU0T3Vxek9tZ0lEbmVFYXNOdWxzRW5kUU0wTmxN?oc=5)
 
@@ -62,11 +86,11 @@ last_modified_at: 2026-12-28
 
 ---
 
-### [アモーレパシフィックがニキビ跡の色素沈着に向けたマイクロバイオーム研究を発表](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsaXVJVWhqVUE3TmxjNzZCdmdPRFNXZDVSQzFjNXJwM0FTcG5YMmhzT1I4UXd4VTJSRDhuOUZlYWtvNzhzcDlXV2o0VUl0MXNsaEZrUW5qa01rQkwxM1Vn?oc=5)
+### [アモーレパシフィックがニキビ跡の色素沈着に向けたマイクロバイオーム研究を発表](https://news.google.com/rss/articles/CBMif0FVX3lxTE5BSU9RUFpQSmFHRGhibmYzTDdGNkJpN0tEbmZWODgzUmhVMHROcEZCajkydjNyWVNyOVVnY3VNQkVCTjBjQUxxTjVWTjdrX2RGcjJ5RTd3SHlXR2tua1lycFFqVzNqV3dSTms2U1k2SHFNMXk1VG5jcy1Jc29WZm8?oc=5)
 
 2026-12-28
 
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsaXVJVWhqVUE3TmxjNzZCdmdPRFNXZDVSQzFjNXJwM0FTcG5YMmhzT1I4UXd4VTJSRDhuOUZlYWtvNzhzcDlXV2o0VUl0MXNsaEZrUW5qa01rQkwxM1Vn?oc=5) · [Fashionsnap.com](https://news.google.com/rss/articles/CBMif0FVX3lxTE5BSU9RUFpQSmFHRGhibmYzTDdGNkJpN0tEbmZWODgzUmhVMHROcEZCajkydjNyWVNyOVVnY3VNQkVCTjBjQUxxTjVWTjdrX2RGcjJ5RTd3SHlXR2tua1lycFFqVzNqV3dSTms2U1k2SHFNMXk1VG5jcy1Jc29WZm8?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPYXhvSXVtSnBKbWpEUnVicFp6Snp1OGpFRm5OZ3A2eFZwOFlSMGJxa3ozRFg5b05SLURMYXJwb00zQnU0dmVBS1hza09zQnBIVFFoLU01Wnc0d01CN1RMd2Zhdk1PaDZoT242NzZpajhXYjdvUS1Cbzl3QjUyMmJWeUVSaFZTX0U3MkRJakRR?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTFBpbjhoNFVZdmlYMFNWWEVsbWtYNkV1dF85MDNGSzg1aWZTM1Y4cW5zWFNoaG5NcmM4VHdaRXB4SnJMbVdidWFqOFJBa1NFSzVwbVRVdW5hc2xqWmw3dUU3TzdwY2J0MUJNZHlpNmlBSy1oNHdpWEZJcVlRY1U?oc=5)
+出典: [Fashionsnap.com](https://news.google.com/rss/articles/CBMif0FVX3lxTE5BSU9RUFpQSmFHRGhibmYzTDdGNkJpN0tEbmZWODgzUmhVMHROcEZCajkydjNyWVNyOVVnY3VNQkVCTjBjQUxxTjVWTjdrX2RGcjJ5RTd3SHlXR2tua1lycFFqVzNqV3dSTms2U1k2SHFNMXk1VG5jcy1Jc29WZm8?oc=5)
 
 ---
 
