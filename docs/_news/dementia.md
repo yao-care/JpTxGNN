@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "認知症 (dementia) に関する健康ニュース。ニュース 50 件、関連医薬品 1 件。"
 permalink: /news/dementia/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # 認知症 (dementia) 関連ニュース
@@ -157,6 +157,14 @@ last_modified_at: 2026-12-29
 2026-12-25
 
 出典: [スポーツ報知](https://news.google.com/rss/articles/CBMiWkFVX3lxTE51dVVtZlZmSVVPY3dOdDYzZ2ZTWHBTeUVUMXBDMklnRTZuOW9jQnR3T053NEV1OGNETlB6NGVmdWpGYlZYcXVLYXlwRlVMc182VjBXQ3VBTHRrZw?oc=5)
+
+---
+
+### [わずか1分の音読から前頭側頭型認知症および筋萎縮性側索硬化症のサインをAIが検出](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Ld0YzaVQ3VUJfSms3bGQtd2JhMmdjZE9ScGJueDJwRWg1Skk1NmI3NEpiSnJqaVM0RF85bzRYTFU5NlEySVV0aVpoYndodUNKb2dPUE8tVF9jaHVvTUE?oc=5)
+
+2026-12-25
+
+出典: [沖縄タイムス社](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Ld0YzaVQ3VUJfSms3bGQtd2JhMmdjZE9ScGJueDJwRWg1Skk1NmI3NEpiSnJqaVM0RF85bzRYTFU5NlEySVV0aVpoYndodUNKb2dPUE8tVF9jaHVvTUE?oc=5)
 
 ---
 
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-29
 2026-12-13
 
 出典: [GIGAZINE](https://news.google.com/rss/articles/CBMiekFVX3lxTE9scVM1ajBzbnJJSlBsR05LdHlRd0RNZm5zSS1kRVNsRzhGdFBUV24xamlDTEJteVlUd0pvNEpkMTQ0ampzZEtMcEQ3RkI1VmxkNTNlQWljWUo0d0RTbTFiVDhMWmU5dkptYlJ0ekttZW5GWlRPSFZHWG93?oc=5)
-
----
-
-### [いつもの食事に一品足すだけ…内科医が｢30代からの認知症予防｣に常備を勧める｢コンビニで買える3つの食材｣(プレジデントオンライン)](https://news.yahoo.co.jp/articles/0ddebeedc472aa2d0e9ff8d88a742403132f45ed?source=rss)
-
-2026-12-12
-
-出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/0ddebeedc472aa2d0e9ff8d88a742403132f45ed?source=rss)
 
 ---
 

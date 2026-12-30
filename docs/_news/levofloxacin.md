@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="クラビット点眼液１．５％（選） に関するニュースは？">
-<strong>クラビット点眼液１．５％（選）</strong> には現在 <strong>38 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>クラビット点眼液１．５％（選）</strong> には現在 <strong>39 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/levofloxacin/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（38 件）
+## 関連ニュース（39 件）
 
 ### [重症外傷患者の人工呼吸器関連肺炎、抗菌薬で予防できるか？｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzQzgybC1HazdtRHI0NExsclV1eVUtSTNOREllVEtPSzJfRFVJdkd3OVZadlp0T2tYeG1MYmJ1MS1weVJBYVc2V0xwR1BrTXp3YW5VMFN3bDFxNURsRDFv?oc=5)
 
@@ -70,6 +70,16 @@ last_modified_at: 2026-12-30
 <span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxQOC1ISUdUbFVsMVNVYWY3TENUNnpWWDhQOGt1QUxmUHk4R2RkOHhFU1VqeDU0YlpERHBFV3E4UUlFX1FPRUVBNTNrR3Q3ZS02M0ZUMnVlVzZiMWpCdzkyUUxhcVBHUENWZ1RtOG52dXpzeVRZcDMzMnRmalNDMHczWGNwZk8yRGRtQ2c?oc=5)
+
+---
+
+### [【女医のお部屋】マイコプラズマ肺炎・前編　高齢の方が感染するイメージですが圧倒的に多い世代は…](https://news.google.com/rss/articles/CBMib0FVX3lxTE9OUU5iRTBrRUR4RlppQjZtaGRyS2RTZi1wZjlQeUYwajFlejRiemxEbnBhNWpaaXJDcUhHNXFqNXUxZnpxN0dNamJGRzFFazgxaFFXZXlkQmlYVDZpdXMzdXEtQ1VxYjQ0ekx6ZjBVa9IBdEFVX3lxTFBLZm5UMGltSWtIZ3JsOEE3UFFJVE5Vd2RBZkY5U21XTFN1ZVpVcVdSRUtnb0NXQktjd3Z2anltNFYzTElxNzVIeUtLUGxfRUR2dkFHcE5sRGYxZ3VWSk43NS1jWWlzTlVQNjB2OEZBRjRvQUpw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMib0FVX3lxTE9OUU5iRTBrRUR4RlppQjZtaGRyS2RTZi1wZjlQeUYwajFlejRiemxEbnBhNWpaaXJDcUhHNXFqNXUxZnpxN0dNamJGRzFFazgxaFFXZXlkQmlYVDZpdXMzdXEtQ1VxYjQ0ekx6ZjBVa9IBdEFVX3lxTFBLZm5UMGltSWtIZ3JsOEE3UFFJVE5Vd2RBZkY5U21XTFN1ZVpVcVdSRUtnb0NXQktjd3Z2anltNFYzTElxNzVIeUtLUGxfRUR2dkFHcE5sRGYxZ3VWSk43NS1jWWlzTlVQNjB2OEZBRjRvQUpw?oc=5)
 
 ---
 
@@ -140,6 +150,16 @@ last_modified_at: 2026-12-30
 <span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxNU0RWWE9JWElBNTdGTGNWQW83Yi1yWG0teVpheVcxejdNdnAyS214ajRqeEF1WmlqbHBFZzhGbl9obEJVLVJweVVQZUluSk1OY0FIdFVNa1ExZTJUcVFFaGpVYkRhUU1HX3ZsMHctREhVbXc1Q0ZOVFlWdUQ2RzNYV0ptdw?oc=5)
+
+---
+
+### [レボフロキサシン点眼液1.5%「アメル」の基本情報（薬効分類・副作用・添付文書など）｜日経メディカル処方薬事典](https://news.google.com/rss/articles/CBMie0FVX3lxTE9jRXQzbl81c1dzdTM4NHUzejBDWmI5eS1VQjB5dlhveWRtXzhDUGRramd4S25raHJnQ3B5NGs1MmkxLXBrSVhoeklMdnJLcE5OV0lqbTBNTndzcjg4RzJiRW5lbXJ6NFpnZnJReEw1Z0JCaC1wenpENmlFSQ?oc=5)
+
+2026-12-24 <span class="news-drug-tag">レボフロキサシン点眼液０．５％「ニットー」</span>
+
+<span class="news-basis">対応：「レボフロキサシン点眼液」→ ニュースが本剤に言及</span>
+
+出典: [日経メディカル](https://news.google.com/rss/articles/CBMie0FVX3lxTE9jRXQzbl81c1dzdTM4NHUzejBDWmI5eS1VQjB5dlhveWRtXzhDUGRramd4S25raHJnQ3B5NGs1MmkxLXBrSVhoeklMdnJLcE5OV0lqbTBNTndzcjg4RzJiRW5lbXJ6NFpnZnJReEw1Z0JCaC1wenpENmlFSQ?oc=5) · [日経メディカル](https://news.google.com/rss/articles/CBMie0FVX3lxTE13NVpCNVJtT0stcW55TkJsTXF5OVctZmJrQmd0cEk1MUV2VkxRSzFPb2ZmVGZFMmoyeDBJMEVrMmYzMW8yQjU2OWY3a01Yb0NkUHhaMEtscURkMHZEQURSX2JlVHVyMW11b1I0NW9jNkhzbDBOQ0g4VnRyMA?oc=5)
 
 ---
 
@@ -410,16 +430,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">対応：「気管支炎」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mR3E1eVhmRGplc2lyejlRWXF4REYyblpzLUpsUG11Qm4wR3pmUjA0dWZtRWdPVUE0WWN4dmIwM3YxcnAtVWczUDhVRnA0SlBtTExYZjRPX295VnZuOGc?oc=5)
-
----
-
-### [水痘は成人において肺炎や血液凝固障害を引き起こす可能性がある。](https://news.google.com/rss/articles/CBMikAFBVV95cUxQaTByckhBN2ZDYVAtSnRGYWZsbnZCNGJvWlg5OUhvN1ZWRV9UbzJIcEJVdEViblNVamhGZ1c3SW1YWUhHekVkaVdZRi1PN0IxRWhkeWJ3UDZBbnc4cDVsQ3pJLU5kWXRYU2Qxc3prS3RTWmVpLVZEaV9mVE0wWmI0VjNWMzR0bTdfcTdkVXZVMEI?oc=5)
-
-2026-11-30 <span class="news-indication-tag">肺炎</span>
-
-<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQaTByckhBN2ZDYVAtSnRGYWZsbnZCNGJvWlg5OUhvN1ZWRV9UbzJIcEJVdEViblNVamhGZ1c3SW1YWUhHekVkaVdZRi1PN0IxRWhkeWJ3UDZBbnc4cDVsQ3pJLU5kWXRYU2Qxc3prS3RTWmVpLVZEaV9mVE0wWmI0VjNWMzR0bTdfcTdkVXZVMEI?oc=5)
 
 ---
 

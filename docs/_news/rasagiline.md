@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Rasagiline に関する健康ニュース。予測適応症 6 件。"
 permalink: /news/rasagiline/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Rasagiline 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Rasagiline に関するニュースは？">
-<strong>Rasagiline</strong> には現在 <strong>13 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
+<strong>Rasagiline</strong> には現在 <strong>12 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/rasagiline/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（13 件）
+## 関連ニュース（12 件）
 
 ### [Beth Dobbin、1日22時間寝たきりで「人生を壊された」 東京五輪出場の元スプリンターが筋痛性脳脊髄炎を告白](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5PQmVjNVpHMHRab01KSmRTRGtON2NCanNhSzNESk1URzNnai1ZcWhlbVUtMUxDYkxmMmE1MjBHODQ4NzdTcE0wcWNzdXVSRGs?oc=5)
 
@@ -157,16 +157,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「脊髄炎」→ 予測適応症「脊髄炎 (myelitis)」（L5）</span>
 
 出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxQQzEtd2FXS1BlSGtzRlZ0VzlmWUlkNGVwZDItckxnMXBhNXdTREhZZ0hBczJMN2tmUl9XSE9uN2h0V3Q4d1hOTG1YMXYxNU9seldVZ2lqMUtNTHcydGp0S1A5Y3pVa3k5aUVGWTBlRll0TmsyLXUtU3JqWXI2MEtJb3h3ZzE5ZWdBTENWakpCdEFUbWhxT0E?oc=5)
-
----
-
-### [【闘病】歩けず幼い息子に手を引かれ…理学療法士を襲った『若年性パーキンソン病』 (メディカルドック)](https://news.google.com/rss/articles/CBMijgFBVV95cUxNdWY5dDRydS1kRGpPWFVHaHdWTldZWkVBdHpOY2dRMEVUVDNKblFBMTdUS1U2UU9aLUhsc3ozdUFfLWN6UmZWbXJEb01oOExNQ3J6aDFqZFJlbldVVmNWZUc4ZEJYQU1Db0VmdXd0RG1MeElBbXg4RjFvMEI3Q2tTMWVjeHNtMm5OdVlrcnB3?oc=5)
-
-2026-11-30 <span class="news-indication-tag">若年性パーキンソン病</span>
-
-<span class="news-basis">対応：「若年性パーキンソン病」→ 予測適応症「paralysis agitans, juvenile, of Hunt」（L5）</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNdWY5dDRydS1kRGpPWFVHaHdWTldZWkVBdHpOY2dRMEVUVDNKblFBMTdUS1U2UU9aLUhsc3ozdUFfLWN6UmZWbXJEb01oOExNQ3J6aDFqZFJlbldVVmNWZUc4ZEJYQU1Db0VmdXd0RG1MeElBbXg4RjFvMEI3Q2tTMWVjeHNtMm5OdVlrcnB3?oc=5) · [メディカルドック](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NakRYSk4yVHFTQmdZUXRtanV3SXI1YU02amZHU2lMOF9TQ1RjSHAxX0NHT3dBSVpCeWtKSEUxdnVGLUdyb0c3eGhrMDJRb3JPVFhLT0tzT1JtRnlzT2R4dkUwUQ?oc=5)
 
 ---
 

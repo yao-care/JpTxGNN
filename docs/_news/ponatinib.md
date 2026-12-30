@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Ponatinib に関する健康ニュース。予測適応症 2 件。"
 permalink: /news/ponatinib/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Ponatinib 関連ニュース
@@ -35,6 +35,16 @@ last_modified_at: 2026-12-29
 </div>
 
 ## 関連ニュース（50 件）
+
+### [USRの議員Emanuel Ungureanu氏は、白血病の子どもたちを対象とした免疫療法を補助対象医薬品リストに含めることを支持している](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRWZJV2lZbGdGSlo4TUJUVFY1TWIyOHQyNEtQVUw4MklzbVJSTnZ4bjNTb0JkUEQ2SDRwRVFONkpVTUN3RmxHVTVCVlRIZG1aeTNlUkU3d2pyRzFVMEYxYVdyNktPLUpZeml3UV9XYWM3bVBDM2dKOVlzTDdubE1FeGY0X3NQSlJnS0xUNHdoNVNtcGRYaDhITHcxSjd6VW14VG1Gbm1VSUZVWkZUd2syY3M3aU1KSmFpX0RYUDlHdkY5UQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [Informat.ro](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRWZJV2lZbGdGSlo4TUJUVFY1TWIyOHQyNEtQVUw4MklzbVJSTnZ4bjNTb0JkUEQ2SDRwRVFONkpVTUN3RmxHVTVCVlRIZG1aeTNlUkU3d2pyRzFVMEYxYVdyNktPLUpZeml3UV9XYWM3bVBDM2dKOVlzTDdubE1FeGY0X3NQSlJnS0xUNHdoNVNtcGRYaDhITHcxSjd6VW14VG1Gbm1VSUZVWkZUd2syY3M3aU1KSmFpX0RYUDlHdkY5UQ?oc=5)
+
+---
 
 ### [ブロードウェイのベテランたち、血液がん研究のためにブレット・ハンナ＝シャフォードを追悼するハーフマラソンに参加](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOTFaYmtoYUkwdmNHR2ZObTNtMVJZalozYS1CNk16ai0xczRNTFNpYzUzdm9GaGpTYlBDRXNEREpsUTA1V1g4eE81bmxZVmZGSmpramNoUGVubXJMdjdIMkJ3QlVhakxpQ2d2QVJaZWk3NEswdWhzOC11c29mZkN3eXZEMnlmZlY1em03NThVT0JBYjVxeFhETWNDYTlUenpMWFJneTN1MkF5LThZbnUyRVgyMnl0aER1MWx6YXhicjZzTkNkR3l6TnpES1FJUkk2dlQ2ZmNqaFFhblgySEJYUU1zXzE?oc=5)
 
@@ -523,16 +533,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「白血病」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jcDJQRVhfX1RQajBVNXhCODQ0ZG5kQ0MtNklGUEpobnhfNzVKQ014QWpNdGdSbkJfVnk4OEppQWFXcUozUFE1dWQ0VWhMbWlwcXpuNmFhZi1SemRtYjVN?oc=5)
-
----
-
-### [デルタフライ開発治療薬が白血病に効果を確認 国際特許を出願](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VeG9xdlo5VTRPcG1EeFRDbkJQbmk0RTl2WmdrTTFPaURlSkVzZDU3b3RESmNjc080TVNwWUxZVXFDcGpER1ZkbGZKZE5tcjJKNUxiOVl3?oc=5)
-
-2026-12-10 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
-
-出典: [徳島新聞デジタル](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VeG9xdlo5VTRPcG1EeFRDbkJQbmk0RTl2WmdrTTFPaURlSkVzZDU3b3RESmNjc080TVNwWUxZVXFDcGpER1ZkbGZKZE5tcjJKNUxiOVl3?oc=5)
 
 ---
 

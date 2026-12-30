@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Itopride に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/itopride/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Itopride 関連ニュース
@@ -37,6 +37,16 @@ last_modified_at: 2026-12-28
 </div>
 
 ## 関連ニュース（6 件）
+
+### [画像29 / 31＞「余命半年」を宣告された夫→誰もが認める「黄色さ」で病院へ行き余命宣告…初診の「胃炎」から末期のすい臓がん判明まで【作者に聞く】](https://news.google.com/rss/articles/CBMibkFVX3lxTE9HZ2VPeDRPcHh5Ni1pa01aTHh1OGNuY1VlaDI0SHBiZlJzOHh3U0h5MFN5UDBaTHJKSXVqM29GSFhhWlh0U05IdTA5UHJ3M1I4a2tHZmd6blEtMlk2VEpPTGYzSkFTU0p1U0UwQnR3?oc=5)
+
+2026-12-29 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">胃炎</span>
+
+<span class="news-basis">対応：「胃炎」→ 既存の適応症</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9HZ2VPeDRPcHh5Ni1pa01aTHh1OGNuY1VlaDI0SHBiZlJzOHh3U0h5MFN5UDBaTHJKSXVqM29GSFhhWlh0U05IdTA5UHJ3M1I4a2tHZmd6blEtMlk2VEpPTGYzSkFTU0p1U0UwQnR3?oc=5)
+
+---
 
 ### [小林尊とジャイアント白田が語った現役時代の胃炎と今の食欲 ホットドッグ店の準備には「コケてほしくない」](https://news.google.com/rss/articles/CBMid0FVX3lxTFBvSFhvb1o5WUpMQ3ZYeEhpZmZfSG1PVl9ubmZoVXZGOTVObkprQlE4Qk9FT2NtcUc3ZHZKYXBKcUxzN09EZ2xaVGVUUHZEcjk2eVVkWm9MSVJRcFhlRkh0ZGQ1U3ZpNThRSVhhcWoyTWd5cVRpMzF3?oc=5)
 
@@ -75,16 +85,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「胃炎」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxQN084VXZ0Ri1nTE0wTFhuRWRyYlFXZXcyWnV6bE5lblFrN3pWaEkzemxrZ2UwcVd6QTJYYTRPSkRwN29PS3UzMFdiUlEtODNTNlVySEdnWEdPdzUyMGhYTVRBbHd2ckY5VkhWUll0SGpRTUh3eTd0YndaWHEtOWFaUmRPLWR2Tm1lY1VHY1NR?oc=5)
-
----
-
-### [画像29 / 31＞「余命半年」を宣告された夫→誰もが認める「黄色さ」で病院へ行き余命宣告…初診の「胃炎」から末期のすい臓がん判明まで【作者に聞く】](https://news.google.com/rss/articles/CBMibkFVX3lxTE9HZ2VPeDRPcHh5Ni1pa01aTHh1OGNuY1VlaDI0SHBiZlJzOHh3U0h5MFN5UDBaTHJKSXVqM29GSFhhWlh0U05IdTA5UHJ3M1I4a2tHZmd6blEtMlk2VEpPTGYzSkFTU0p1U0UwQnR3?oc=5)
-
-2026-12-14 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">胃炎</span>
-
-<span class="news-basis">対応：「胃炎」→ 既存の適応症</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9HZ2VPeDRPcHh5Ni1pa01aTHh1OGNuY1VlaDI0SHBiZlJzOHh3U0h5MFN5UDBaTHJKSXVqM29GSFhhWlh0U05IdTA5UHJ3M1I4a2tHZmd6blEtMlk2VEpPTGYzSkFTU0p1U0UwQnR3?oc=5)
 
 ---
 

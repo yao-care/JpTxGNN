@@ -3,7 +3,7 @@ layout: default
 title: "肝臓がん (liver sarcoma) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "肝臓がん (liver sarcoma) に関する健康ニュース。ニュース 32 件、関連医薬品 1 件。"
+description: "肝臓がん (liver sarcoma) に関する健康ニュース。ニュース 37 件、関連医薬品 1 件。"
 permalink: /news/liver-sarcoma/
 last_modified_at: 2026-12-30
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="肝臓がん (liver sarcoma) に関するニュースは？">
-<strong>肝臓がん (liver sarcoma)</strong> には現在 <strong>32 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>肝臓がん (liver sarcoma)</strong> には現在 <strong>37 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,47 @@ last_modified_at: 2026-12-30
 </ul>
 </div>
 
-## 関連ニュース（32 件）
+## 関連ニュース（37 件）
+
+### [肝臓がんを克服したと思ったのに…シム・グォノ、健康診断で肝硬変の所見](https://news.google.com/rss/articles/CBMiVEFVX3lxTE82SXJuWDNLSXROTVY5Tm5HYk5DV3I3NkhOanhrTW0yRzBtLW4zT185dXg1YnJhZm42MkxDMUswRTdPdmRuY0xFTGdBY2luVHphbWI1OA?oc=5)
+
+2026-12-30
+
+出典: [매일경제](https://news.google.com/rss/articles/CBMiVEFVX3lxTE82SXJuWDNLSXROTVY5Tm5HYk5DV3I3NkhOanhrTW0yRzBtLW4zT185dXg1YnJhZm42MkxDMUswRTdPdmRuY0xFTGdBY2luVHphbWI1OA?oc=5)
+
+---
+
+### [【史上初】九州大学病院と連携し、ラオスの医療史上初となる小児肝臓がん手術を実施。 - SDGs fan](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wR2VCTXNIQ2YtX2ZJSk10X0ZES205Zm1HTEFDSVljV2taM0NhMjZ0MnNicWt0SGtoZ09xa2hoSGRtS2pQWFc0dTNMNldDanVNSXhnb2g3VF9sczVJaG9IUFp1SV9Wa0k?oc=5)
+
+2026-12-30
+
+出典: [SDGs fan](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wR2VCTXNIQ2YtX2ZJSk10X0ZES205Zm1HTEFDSVljV2taM0NhMjZ0MnNicWt0SGtoZ09xa2hoSGRtS2pQWFc0dTNMNldDanVNSXhnb2g3VF9sczVJaG9IUFp1SV9Wa0k?oc=5)
+
+---
+
+### [【岡山大学】切除できない肝臓がんの新たな治療戦略を検証～肝臓へ直接抗がん剤を届ける治療の併用で、進行を抑える期間が延長～](https://news.google.com/rss/articles/CBMib0FVX3lxTFBqS2R1OGI0ekk0V1NoRF9TaEhqNlp1VVdkd3BMSTRNbEJfU3JMRjl5Q2Rqc2RFY011aTNkTlZIODMxTExXM3VzTzdQMmx4VmxyWlRCLVlDVWlXRlYxRGNOM0kta2RkcUtxa1R6VHZhSQ?oc=5)
+
+2026-12-30
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTFBqS2R1OGI0ekk0V1NoRF9TaEhqNlp1VVdkd3BMSTRNbEJfU3JMRjl5Q2Rqc2RFY011aTNkTlZIODMxTExXM3VzTzdQMmx4VmxyWlRCLVlDVWlXRlYxRGNOM0kta2RkcUtxa1R6VHZhSQ?oc=5)
+
+---
+
+### [肝がん診断市場―2026年～2034年の世界市場規模、シェア、動向および成長に関するレポート](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5rWnZiZmJrOURVdDQ3RXM2WnNsclM5X2dlcVcwcmwtRXRTVmVsdFV2eVdYYXNEdVd5dDJSOWNWYTF0Q2NlTklBSnNiVGl1VjA?oc=5)
+
+2026-12-28
+
+出典: [Newscast.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5rWnZiZmJrOURVdDQ3RXM2WnNsclM5X2dlcVcwcmwtRXRTVmVsdFV2eVdYYXNEdVd5dDJSOWNWYTF0Q2NlTklBSnNiVGl1VjA?oc=5)
+
+---
+
+### [【闘病】ドナーは弟に決まったのに…『肝臓がん』の生体肝移植は手術3日前に肺転移で中止](https://news.google.com/rss/articles/CBMiekFVX3lxTE05eGJrbFltb3BMczRzU0NPN3luRXZTZmo1R0NzY2FOSUdXVEpxN0diaFJFWnRUcUE4V2M0MEdabnBLUng5bVFNaGdLZHdPRHIyem5sZi05MjFzNURfMXREZFhBcTFSc2FGY0JVenZHVjY0QjhieVp0T2N3?oc=5)
+
+2026-12-25
+
+出典: [メディカルドック](https://news.google.com/rss/articles/CBMiekFVX3lxTE05eGJrbFltb3BMczRzU0NPN3luRXZTZmo1R0NzY2FOSUdXVEpxN0diaFJFWnRUcUE4V2M0MEdabnBLUng5bVFNaGdLZHdPRHIyem5sZi05MjFzNURfMXREZFhBcTFSc2FGY0JVenZHVjY0QjhieVp0T2N3?oc=5)
+
+---
 
 ### [がん死亡者数で2番目に多い大腸がん…内視鏡検査の受診が増えれば、患者も死亡者も減らせる！米国で実証済み](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMHJjakV1VUhxdVhZT0FGQXR1aGhSN0hfdl9Bbk91ajlWUDU1MUZfcDdhNE9IQ2NqVm40cXJ5UGFVNkUzMFBUT2NGRHpKYjBEdjQtLW9mcGF3YV9KU0NpS053S0dtdWlJZS1QckxVa2ZJZjZOZ0tSSThxZjNsYW9JcVNobmM2bG4t?oc=5)
 

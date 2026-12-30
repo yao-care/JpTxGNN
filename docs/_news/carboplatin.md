@@ -63,6 +63,26 @@ last_modified_at: 2026-12-30
 
 ---
 
+### [BRAHMAN・TOSHI-LOW、S状結腸がんを公表 近日中に切除手術 一定期間療養](https://news.google.com/rss/articles/CBMiekFVX3lxTE9sa1lwOWxWWkNJazB4R0dMQ0NqbjgybjdNaXpIWmQyN3hfTTJlVzhUQVhlNjlnLTh0ZzlHZ21JSUtGYmF5Y1F4YkhLNHVPUmk0dzRRamtfZ3hmVU1HWUdDcEtJR0VkdG12bjl0R0tsRThPR0VzVHM2Q0xB?oc=5)
+
+2026-12-29 <span class="news-indication-tag">結腸がん</span>
+
+<span class="news-basis">対応：「結腸がん」→ 予測適応症「直腸粘液腺癌 (rectum mucinous adenocarcinoma)」（L5）、予測適応症「colon mucinous adenocarcinoma」（L5）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiekFVX3lxTE9sa1lwOWxWWkNJazB4R0dMQ0NqbjgybjdNaXpIWmQyN3hfTTJlVzhUQVhlNjlnLTh0ZzlHZ21JSUtGYmF5Y1F4YkhLNHVPUmk0dzRRamtfZ3hmVU1HWUdDcEtJR0VkdG12bjl0R0tsRThPR0VzVHM2Q0xB?oc=5)
+
+---
+
+### [山川豊、ステージ4の肺がん闘病と現在の状況明かす 薬の副作用も”歌い続けたい”思い](https://news.google.com/rss/articles/CBMia0FVX3lxTE5OaEdEN0F1dHlaRWFMRkcxeWxEeHdJcExhbjMzZDB3d25nSmZ3VGZXN1hhTnBTSEI1Uno1QmJfU2pwb05reUpsMzdZRm9vR3FuWGRuWkk3R2kxcGkzTHBTeWdtVlJ4R3ZRSHdF?oc=5)
+
+2026-12-29 <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMia0FVX3lxTE5OaEdEN0F1dHlaRWFMRkcxeWxEeHdJcExhbjMzZDB3d25nSmZ3VGZXN1hhTnBTSEI1Uno1QmJfU2pwb05reUpsMzdZRm9vR3FuWGRuWkk3R2kxcGkzTHBTeWdtVlJ4R3ZRSHdF?oc=5)
+
+---
+
 ### [XtalPi、AI設計のSIGX1094で卵巣がんの初期シグナルを報告](https://news.google.com/rss/articles/CBMilwFBVV95cUxPS0xlUHEtTUJQcVZacHVQQzF1QjB5ZXBqdmpoamR0NzBMUVBleUxISXVYRXdzZmlsd3NBZ2xlUnMzQ1ZGS1BVcWF1SFJ4MnZIS3VOVXU2TnJXMzFoVE9LWm9KanF2RFdFUkMzOUhZakJaaWh4N3FnMGJJOWNvV0JkMHY1UVZYaUxWRG51RG5iYmpQWWliTVlB?oc=5)
 
 2026-12-29 <span class="news-indication-tag">卵巣がん</span>
@@ -70,6 +90,36 @@ last_modified_at: 2026-12-30
 <span class="news-basis">対応：「卵巣がん」→ 既存の適応症</span>
 
 出典: [Unite.AI](https://news.google.com/rss/articles/CBMilwFBVV95cUxPS0xlUHEtTUJQcVZacHVQQzF1QjB5ZXBqdmpoamR0NzBMUVBleUxISXVYRXdzZmlsd3NBZ2xlUnMzQ1ZGS1BVcWF1SFJ4MnZIS3VOVXU2TnJXMzFoVE9LWm9KanF2RFdFUkMzOUhZakJaaWh4N3FnMGJJOWNvV0JkMHY1UVZYaUxWRG51RG5iYmpQWWliTVlB?oc=5)
+
+---
+
+### [3分47秒に1人ががん罹患＝24年統計 前年より1秒短縮 肺がんが最多／台湾 (2026年12月29日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwZUhHYUE0eERrNnNrTHZTbWNPTFlaTHRQVEx5YlFtaFR3ZmZrZDBqRVhrbGUxb2x3NjU3RlZNS2NDbG5saHJ5OG5Fb1pNdlpPam1rNWNHdWptb3ZGV3c?oc=5)
+
+2026-12-29 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwZUhHYUE0eERrNnNrTHZTbWNPTFlaTHRQVEx5YlFtaFR3ZmZrZDBqRVhrbGUxb2x3NjU3RlZNS2NDbG5saHJ5OG5Fb1pNdlpPam1rNWNHdWptb3ZGV3c?oc=5) · [フォーカス台湾](https://news.google.com/rss/articles/CBMiXkFVX3lxTE14M3gtcFlOMjlsZ1dmRDlHcnFSV3YxY0VySFR1NV9fM2NFdzJYZC1Za2pWV0VRc19ZNW1uVXZfcDNxR2xQQWJzNk4xbi1MUDBsVnVObkhEcnFBcXZzd1E?oc=5)
+
+---
+
+### [3分47秒に1人ががん罹患＝24年統計 前年より1秒短縮 肺がんが最多／台湾 (中央社フォーカス台湾)](https://news.google.com/rss/articles/CBMijgFBVV95cUxPdkoyRGZuZEVzUnJ3RUJfaTFjc2FZVmthTlhBODBiczFZZjA2b1IzbUFRT1lIYkE4NTc0MXE3M2dIVnU3Sko2MjU5NEE1NFZMYkU1MTgtenQ5WDZZSE5JcXVGcFFVVW8tUHg1eDdYUUVxdHkzYWFxbWR4VDg5NF8xeHBraGlBUnM2b0RoM0J3?oc=5)
+
+2026-12-29 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPdkoyRGZuZEVzUnJ3RUJfaTFjc2FZVmthTlhBODBiczFZZjA2b1IzbUFRT1lIYkE4NTc0MXE3M2dIVnU3Sko2MjU5NEE1NFZMYkU1MTgtenQ5WDZZSE5JcXVGcFFVVW8tUHg1eDdYUUVxdHkzYWFxbWR4VDg5NF8xeHBraGlBUnM2b0RoM0J3?oc=5)
+
+---
+
+### [イノベント・バイオロジクス、シンジリマブがEUのCHMPで肯定的意見 非扁平上皮肺がん一次治療の欧州上陸に道 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE5sRHd5SEJVZzRrM0E0X1d3dDFqanJubTZGNGg4bjctNjg3TlFadjhfdjF1ZklCWlliY3FPU1R6MjA0emVIUXJEemZDODRUcmQ1d0RxY1N3dWNEWWhidmxYNjBhbWRvT2dPQlF6dnV3YmIzXzAz?oc=5)
+
+2026-12-29 <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
+
+出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE5sRHd5SEJVZzRrM0E0X1d3dDFqanJubTZGNGg4bjctNjg3TlFadjhfdjF1ZklCWlliY3FPU1R6MjA0emVIUXJEemZDODRUcmQ1d0RxY1N3dWNEWWhidmxYNjBhbWRvT2dPQlF6dnV3YmIzXzAz?oc=5)
 
 ---
 
@@ -273,6 +323,16 @@ last_modified_at: 2026-12-30
 
 ---
 
+### [日本および世界の肺がん治療の進歩に貢献～坪井 正博氏の業績を振り返る～／日本肺癌学会｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE95UmdxSWFyeHJvX3lxSVVYVEVKUldudkd5bVdFaktkNHRoSmczSEEyajJQaGlDRFAyVkp6S3NrSmNjY1dCTkZpVmpTZi0zT2xUX044LUFQYk1FVWx2aXhr?oc=5)
+
+2026-12-27 <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE95UmdxSWFyeHJvX3lxSVVYVEVKUldudkd5bVdFaktkNHRoSmczSEEyajJQaGlDRFAyVkp6S3NrSmNjY1dCTkZpVmpTZi0zT2xUX044LUFQYk1FVWx2aXhr?oc=5)
+
+---
+
 ### [上島竜兵さんを失った直後に乳がんに 妻・広川ひかるの日々に迫る](https://news.google.com/rss/articles/CBMib0FVX3lxTFBzME1xNlZLbmxTblhzTGVWM0s4VzdwaWt5clFhX1gybU16dUtuU0dvbEhKc0JWc2lvMEw2R3FNdGRjaEc1ak44WS1PMUF3MzRNdzJjQ2xHclAxUHpWYkVybmJlQnEtM3l1TnRxOUxyVQ?oc=5)
 
 2026-12-27 <span class="news-indication-tag">乳がん</span>
@@ -453,6 +513,16 @@ last_modified_at: 2026-12-30
 
 ---
 
+### [ドライバー遺伝子変異陰性非小細胞肺がんに対する化学療法＋ニボルマブ＋イピリムマブの最終解析（JCOG2007／NIPPON）／日本肺癌学会｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tX3R3SjBFT0FBbHc3Zk5mYUhOUHNwaWFZTm9uSTdjTjdpdEFIdTJRcE9MNUk2SHJKU0pWdldwcDl6aHFkX29DZVpDblc1ZFZuQW1XYVZLSl9jMDNHVzNV?oc=5)
+
+2026-12-24 <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">非小細胞肺がん</span>
+
+<span class="news-basis">対応：「肺癌」→ 既存の適応症；「非小細胞肺がん」→ 既存の適応症</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tX3R3SjBFT0FBbHc3Zk5mYUhOUHNwaWFZTm9uSTdjTjdpdEFIdTJRcE9MNUk2SHJKU0pWdldwcDl6aHFkX29DZVpDblc1ZFZuQW1XYVZLSl9jMDNHVzNV?oc=5)
+
+---
+
 ### [白金製剤抵抗性の再発卵巣癌にFRα標的の抗体薬物複合体](https://news.google.com/rss/articles/CBMigwFBVV95cUxOZWR1Zkczejk0ZEVUOTZWMURLNVhYVzRUOFFsc1BRdm9JY0ZpNFktZVFSZmEtV0xSNlFpaU5lZ3hNc0ZUbTg2dkxUam5YUE53Vi1MaUowYk4tLXVMNzhNSlh3RjU2b3BTUGtkaWItMDBmY3o4a2R2T2RrVEVKWDBhc2lxTQ?oc=5)
 
 2026-12-24 <span class="news-indication-tag">卵巣癌</span>
@@ -470,76 +540,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
 
 出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMFBVd1VRR1JwWG5GZGxsREFiVGplMFlqX0hoX210QlVHVEhJczFZazRFWUY2T2tyLXRkallUdzMxWldicUZNU19tWDdNdW43cmw5VjJYalV0UFN4MkZLZ2FnSWRnNi1XOXlOOWNoTmpxWDVjNGVWUWtsX2tGU2tITmVfWk5vcXVi?oc=5)
-
----
-
-### [「乳がん、結構大きいみたい」オシャレと仕事が大好きな母の報告に、頭が真っ白に - Ameba News [アメーバニュース]](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YcWpfUWhfTEt5eXFMTEY4eVh6TzBWRzhkX25VNDBHUlZZTFFWb2xJT0VuVjRZZFRXWEotcjhxal9NNFhNeFNPM3F0cnNQMk5PMk90MHdGdlU?oc=5)
-
-2026-12-24 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [Ameba News [アメーバニュース]](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YcWpfUWhfTEt5eXFMTEY4eVh6TzBWRzhkX25VNDBHUlZZTFFWb2xJT0VuVjRZZFRXWEotcjhxal9NNFhNeFNPM3F0cnNQMk5PMk90MHdGdlU?oc=5)
-
----
-
-### [「乳がん、結構大きいみたい」オシャレと仕事が大好きな母の報告に、頭が真っ白に](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jdmd6ZkxiMGNKZW9EZVgzMENtaGpOcVAxcUtscnhvZWJuY3VIVUtSZUxoTVl6STFIU1RNUjJ6RkduSmZwYmlkYnVRcDNINnZubXEyYmtPbTdlM0NtQUg0?oc=5)
-
-2026-12-24 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jdmd6ZkxiMGNKZW9EZVgzMENtaGpOcVAxcUtscnhvZWJuY3VIVUtSZUxoTVl6STFIU1RNUjJ6RkduSmZwYmlkYnVRcDNINnZubXEyYmtPbTdlM0NtQUg0?oc=5)
-
----
-
-### [「頑張って一緒に…」乳がんや子宮がんで手術10回以上、治療続ける歌手が病院でコンサート 福井県済生会病院がクリスマスに合わせて企画](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5uNFNER1NwaTJrNV9zZ04tZkNQUTZlcUZGSktLczVncUk2T2tNVmNTLVpWZ0RFWklWVHdUaUY3a2R4eUk4ZjRScnRiUTEwT2tfQmszc3g0SkhwNVp6eFZiRUFCWW90SjR3?oc=5)
-
-2026-12-24 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [福井テレビ](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5uNFNER1NwaTJrNV9zZ04tZkNQUTZlcUZGSktLczVncUk2T2tNVmNTLVpWZ0RFWklWVHdUaUY3a2R4eUk4ZjRScnRiUTEwT2tfQmszc3g0SkhwNVp6eFZiRUFCWW90SjR3?oc=5)
-
----
-
-### [松本人志さん、大腸がん闘病で医師から控えるよう言われた食品明かす - Dosya Haber](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zNFFnckFGemNZOG9VazUzRzJUQVVhZkJ1emZtYW1YbHgyWnljUXFhQW0zSXB3R21LUG9oM1lYVVg5YkVlM1RhMThhSkg3X19Wczc2T2FmTTFsdWNXLXlsZWxaNG0?oc=5)
-
-2026-12-24 <span class="news-indication-tag">大腸がん</span>
-
-<span class="news-basis">対応：「大腸がん」→ 予測適応症「直腸粘液腺癌 (rectum mucinous adenocarcinoma)」（L5）、予測適応症「colon mucinous adenocarcinoma」（L5）</span>
-
-出典: [Dosya Haber](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zNFFnckFGemNZOG9VazUzRzJUQVVhZkJ1emZtYW1YbHgyWnljUXFhQW0zSXB3R21LUG9oM1lYVVg5YkVlM1RhMThhSkg3X19Wczc2T2FmTTFsdWNXLXlsZWxaNG0?oc=5)
-
----
-
-### [不妊治療は乳がんになりやすい？閉経が早まる？医師が疑問に回答](https://news.google.com/rss/articles/CBMidEFVX3lxTE1USkVRREUySmVMSW1RemE0MkxILUtFdFZMcnhPeDdidjVpWVQ1MkprMGpZR0d4Sm9mY0dabFJ2TjA4SERtMHJWamxvaTR1VWZiU1JmemRMZFNwVjAzMzY1X0R4NDk1ZmxtVnY5NDRKT1l3V1NG?oc=5)
-
-2026-12-24 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [ハナソネ](https://news.google.com/rss/articles/CBMidEFVX3lxTE1USkVRREUySmVMSW1RemE0MkxILUtFdFZMcnhPeDdidjVpWVQ1MkprMGpZR0d4Sm9mY0dabFJ2TjA4SERtMHJWamxvaTR1VWZiU1JmemRMZFNwVjAzMzY1X0R4NDk1ZmxtVnY5NDRKT1l3V1NG?oc=5)
-
----
-
-### [＜募集終了＞悪性リンパ腫（濾胞性リンパ腫：FL）患者さん・ご家族対象のインタビュー](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9QZXYwbTBNTzdfSkxINjNpQWJ2dll6VW9wLTFwalVYQ2kwbHpoa0p1T2NETlVlcE80WVdKVlloMVRGczZUSEpfWm53aWtoVDg?oc=5)
-
-2026-12-24 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">悪性リンパ腫</span> <span class="news-indication-tag">濾胞性リンパ腫</span>
-
-<span class="news-basis">対応：「悪性リンパ腫」→ 既存の適応症</span>
-
-出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9QZXYwbTBNTzdfSkxINjNpQWJ2dll6VW9wLTFwalVYQ2kwbHpoa0p1T2NETlVlcE80WVdKVlloMVRGczZUSEpfWm53aWtoVDg?oc=5)
-
----
-
-### [乳がん検診へ行こう！ : ブログ : しのうち幸代 つくば市議会議員 公式ホームページ](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQamNtM1RpYjBZaTJGbkIySGkwMmd4NnFzaWF6NFRRV0pucnBmQkNVOGFvQTVndi1LNzFqaU92OHZzWkVqTjhwWkRCM0pSdFBTQjhaMDBBR2tjSkk1TWs2NS1xQ09YUGctWGJ3Vi0zNk1RUWpPeFJVbHZ2aHJRUVhaVUo5MVpkOUVjeC1BNnlNeEd2dG4tdUdIZTNYVzFmRlVsM1RhQXd2cGJPbUplZ29qb1dqcGJuNXBZaWhVVF84eE4wUER2RGhEcU9Za1FTak5tZGtOSEZ0Um92bDlmQUs3bzdjYlpVb0xEQXNF?oc=5)
-
-2026-12-24 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [公明党](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQamNtM1RpYjBZaTJGbkIySGkwMmd4NnFzaWF6NFRRV0pucnBmQkNVOGFvQTVndi1LNzFqaU92OHZzWkVqTjhwWkRCM0pSdFBTQjhaMDBBR2tjSkk1TWs2NS1xQ09YUGctWGJ3Vi0zNk1RUWpPeFJVbHZ2aHJRUVhaVUo5MVpkOUVjeC1BNnlNeEd2dG4tdUdIZTNYVzFmRlVsM1RhQXd2cGJPbUplZ29qb1dqcGJuNXBZaWhVVF84eE4wUER2RGhEcU9Za1FTak5tZGtOSEZ0Um92bDlmQUs3bzdjYlpVb0xEQXNF?oc=5)
 
 ---
 

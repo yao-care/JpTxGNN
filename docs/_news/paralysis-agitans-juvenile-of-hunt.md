@@ -3,9 +3,9 @@ layout: default
 title: "若年性パーキンソン病 (paralysis agitans, juvenile, of hunt) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "若年性パーキンソン病 (paralysis agitans, juvenile, of hunt) に関する健康ニュース。ニュース 4 件、関連医薬品 3 件。"
+description: "若年性パーキンソン病 (paralysis agitans, juvenile, of hunt) に関する健康ニュース。ニュース 3 件、関連医薬品 3 件。"
 permalink: /news/paralysis-agitans-juvenile-of-hunt/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-30
 ---
 
 # 若年性パーキンソン病 (paralysis agitans, juvenile, of hunt) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="若年性パーキンソン病 (paralysis agitans, juvenile, of hunt) に関するニュースは？">
-<strong>若年性パーキンソン病 (paralysis agitans, juvenile, of hunt)</strong> には現在 <strong>4 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>若年性パーキンソン病 (paralysis agitans, juvenile, of hunt)</strong> には現在 <strong>3 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ last_modified_at: 2026-12-15
 </ul>
 </div>
 
-## 関連ニュース（4 件）
+## 関連ニュース（3 件）
 
 ### [【闘病】突然歩けなくなった原因は『若年性パーキンソン病』 目と鼻の先のコンビニに5分以上…(メディカルドック)](https://news.yahoo.co.jp/articles/53f9f9324d3909f09854c57a69a5d668dee443a1?source=rss)
 
@@ -55,14 +55,6 @@ last_modified_at: 2026-12-15
 2026-12-08
 
 出典: [TRILL](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBsZTQtOFM0V3ZpM1lqR0VsOWFpV2JySDhCZ09vblY0dE83SHViVFdlU211ZmJlYWN0dXY5djB2Sm1xbTR3ajBzdURFUFQ4YkE?oc=5)
-
----
-
-### [【闘病】歩けず幼い息子に手を引かれ…理学療法士を襲った『若年性パーキンソン病』 (メディカルドック)](https://news.google.com/rss/articles/CBMijgFBVV95cUxNdWY5dDRydS1kRGpPWFVHaHdWTldZWkVBdHpOY2dRMEVUVDNKblFBMTdUS1U2UU9aLUhsc3ozdUFfLWN6UmZWbXJEb01oOExNQ3J6aDFqZFJlbldVVmNWZUc4ZEJYQU1Db0VmdXd0RG1MeElBbXg4RjFvMEI3Q2tTMWVjeHNtMm5OdVlrcnB3?oc=5)
-
-2026-11-30
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNdWY5dDRydS1kRGpPWFVHaHdWTldZWkVBdHpOY2dRMEVUVDNKblFBMTdUS1U2UU9aLUhsc3ozdUFfLWN6UmZWbXJEb01oOExNQ3J6aDFqZFJlbldVVmNWZUc4ZEJYQU1Db0VmdXd0RG1MeElBbXg4RjFvMEI3Q2tTMWVjeHNtMm5OdVlrcnB3?oc=5) · [メディカルドック](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NakRYSk4yVHFTQmdZUXRtanV3SXI1YU02amZHU2lMOF9TQ1RjSHAxX0NHT3dBSVpCeWtKSEUxdnVGLUdyb0c3eGhrMDJRb3JPVFhLT0tzT1JtRnlzT2R4dkUwUQ?oc=5)
 
 ---
 

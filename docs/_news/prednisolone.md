@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "プレドネマ注腸２０ｍｇ に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/prednisolone/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # プレドネマ注腸２０ｍｇ 関連ニュース
@@ -42,6 +42,46 @@ last_modified_at: 2026-12-29
 </div>
 
 ## 関連ニュース（50 件）
+
+### [57歳♥さゆり、“最大9センチ”円形脱毛症の現状を告白 前向きな姿勢に小田切ヒロも涙「『私は私』っていうのがすごく伝わる」](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9qUU9sR19iVF9WQ2V3d1gyWkFyUDU5Rlltbl9DS3BQcHU0TEMwU0NCd2NuVkhCUWczc1YtNFUzSWI5eUY3cDhzX1FQcnlrZGNxRnlYR1YxTVpIRW9oVVE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">円形脱毛症</span>
+
+<span class="news-basis">対応：「円形脱毛症」→ 予測適応症「円形脱毛症 (alopecia areata)」（L5）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9qUU9sR19iVF9WQ2V3d1gyWkFyUDU5Rlltbl9DS3BQcHU0TEMwU0NCd2NuVkhCUWczc1YtNFUzSWI5eUY3cDhzX1FQcnlrZGNxRnlYR1YxTVpIRW9oVVE?oc=5)
+
+---
+
+### [『電波少年』ヒッチハイク芸人・ドロンズ石本「本当に大っ嫌いでしたね、猿岩石が」円形脱毛症になるほど思い悩んだ過去](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5laG1nY29IX0Q5MEJFMkF2VWdhZjJpS2JOblVMSlJpZjEzX1VmYnNZRTY1UkRzelVZSmxDNUFsOGF2NzhoT2J1d0hoQjczZTdSRHlOYk1iWHA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">円形脱毛症</span>
+
+<span class="news-basis">対応：「円形脱毛症」→ 予測適応症「円形脱毛症 (alopecia areata)」（L5）</span>
+
+出典: [WEBザテレビジョン](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5laG1nY29IX0Q5MEJFMkF2VWdhZjJpS2JOblVMSlJpZjEzX1VmYnNZRTY1UkRzelVZSmxDNUFsOGF2NzhoT2J1d0hoQjczZTdSRHlOYk1iWHA?oc=5)
+
+---
+
+### [ドロンズ石本、過酷な大陸縦断旅を達成も…“猿岩石の二番煎じ”に苦悩「本当に大っ嫌いでした」 円形脱毛症も告白](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tQlBabDNMb1o5c3Zsb0JsZnlEQUwySmZsTFp2M25IRzRBSy15WHhpQTlCNXdDMWRHQWFiRE0wc3NBcVR0ZnYzb0FhUDN5NWV0dUxIYk8zZ2xac0V3SEE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">円形脱毛症</span>
+
+<span class="news-basis">対応：「円形脱毛症」→ 予測適応症「円形脱毛症 (alopecia areata)」（L5）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tQlBabDNMb1o5c3Zsb0JsZnlEQUwySmZsTFp2M25IRzRBSy15WHhpQTlCNXdDMWRHQWFiRE0wc3NBcVR0ZnYzb0FhUDN5NWV0dUxIYk8zZ2xac0V3SEE?oc=5) · [山陽新聞](https://news.google.com/rss/articles/CBMiywFBVV95cUxNYzNJUkRFVUMxYlpqT2RBVUVLdzJ1VGRiSjRTekpXMjdfRzk1QWRsTlZZRUEwTTI0ZVI1SWZJRE9oTERnNmdtYVFyUG4ybllHcFdBLUVmM0E1UWJsVUZBQ2NoR2p1RWVPV25FYmQ0OExBUUxmeVVjQnVOS0J3SG04V3ItSkJPbDNnOVJsaXQzX2hZLXBVdTJNQjNRUmg0SEl4WkRmSVM1U05vMXhLNUZSR1gtWlMxeng2N0xadW81Rl9TSXc2V0RMVUdlUQ?oc=5)
+
+---
+
+### [乾癬患者へ、「もう少し良くしたい」を医師に伝えて](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ONUN0a0dOWWI3Y2ZiNVF0Z3Rndk8xcExLRGJsVkhINVFfaDZBelV2b2ZjcHYxUlBhMk5HSkpVdFNJYTBVeWhuZkpZSQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">対応：「乾癬」→ 既存の適応症</span>
+
+出典: [時事メディカル](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ONUN0a0dOWWI3Y2ZiNVF0Z3Rndk8xcExLRGJsVkhINVFfaDZBelV2b2ZjcHYxUlBhMk5HSkpVdFNJYTBVeWhuZkpZSQ?oc=5)
+
+---
 
 ### [57歳♥さゆり、“最大9センチ”円形脱毛症の現状を告白 前向きな姿勢に小田切ヒロも涙「『私は私』っていうのがすごく伝わる」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5MVZQeGZ2SzlwVkhmSmJXNm9JRGJQeUxVZ0RxRllxSnNiRzkxbVhTUFl1Y1dvUE0xV0Juek1ETm9oMkVVSEwwVTY3d1ZPNHZFQTBvUGxKb2Y4Vi1NLUMxTEJqTDd2cWc?oc=5)
 
@@ -89,7 +129,7 @@ last_modified_at: 2026-12-29
 
 <span class="news-basis">対応：「乾癬」→ 既存の適応症</span>
 
-出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9CdVRtbTM0WDdDT2thZ2did1kwb01hY3dFQTJ6LUpzaWczLVRDU0ZaSEZ3U0FLQ21BeVZ6ZjAxVmFDN3ZBWXdtSF91WllGZXFCVW5RalVwcURYTzdnZ1VUX245Wmc5MDZVZVRKNGtn?oc=5)
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9CdVRtbTM0WDdDT2thZ2did1kwb01hY3dFQTJ6LUpzaWczLVRDU0ZaSEZ3U0FLQ21BeVZ6ZjAxVmFDN3ZBWXdtSF91WllGZXFCVW5RalVwcURYTzdnZ1VUX245Wmc5MDZVZVRKNGtn?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfOFlNR2ZCdVFBUDdKQW8tc3IyRlRqUmpURVpORDdHZzVaU211cmRUUW9mYjBXYmpIb1FtZ3lySVdSeGtNdXFIVmNrZUtNRWtwTjZmTmRKUHF1eEhhSjg0?oc=5)
 
 ---
 
@@ -103,13 +143,13 @@ last_modified_at: 2026-12-29
 
 ---
 
-### [『電波少年』ヒッチハイク芸人・ドロンズ石本「本当に大っ嫌いでしたね、猿岩石が」円形脱毛症になるほど思い悩んだ過去](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5laG1nY29IX0Q5MEJFMkF2VWdhZjJpS2JOblVMSlJpZjEzX1VmYnNZRTY1UkRzelVZSmxDNUFsOGF2NzhoT2J1d0hoQjczZTdSRHlOYk1iWHA?oc=5)
+### [20年間、乾癬に悩まされてきた鈴木おさむさん「人にうつる病気ではない」　当事者として語る偏見と誤解のない未来　治療は大きく進化](https://news.google.com/rss/articles/CBMijgFBVV95cUxNV0V2TktOVlg1MFkyNGRWVjBFT2VCSmU4TDE2aU1NZVB6TzV1RWhJRWF3bHBleGNwLXE5aHNMc0UzS3NMb3lDTWt0TXVVVUdsa1Z5ak9UcjF2bGVQaGk2MmtESkxMNlVVSmtCWVplV2RGendmUjY2Ulh2RXBGQ1dzaExocmp4dFJEUkNNX3Nn0gGKAUFVX3lxTE9RUUlxR2lXLWRjUF84SkN4NlEwZl94eU1ESDNEdV9Ibk9ncEFmendkd3JEZXB6VWd1akR0dGVfNVRBUzNPeVJnRkFGUEhXd2pfR2c4Vk02bVFqMS1GMkhOWEJzZUY0RU1FYlZvdHAtb1daVE9LSzJjVWRINUdXU21wdkVzNklGRmgzZw?oc=5)
 
-2026-12-23 <span class="news-indication-tag">円形脱毛症</span>
+2026-12-23 <span class="news-indication-tag">乾癬</span>
 
-<span class="news-basis">対応：「円形脱毛症」→ 予測適応症「円形脱毛症 (alopecia areata)」（L5）</span>
+<span class="news-basis">対応：「乾癬」→ 既存の適応症</span>
 
-出典: [WEBザテレビジョン](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5laG1nY29IX0Q5MEJFMkF2VWdhZjJpS2JOblVMSlJpZjEzX1VmYnNZRTY1UkRzelVZSmxDNUFsOGF2NzhoT2J1d0hoQjczZTdSRHlOYk1iWHA?oc=5)
+出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNV0V2TktOVlg1MFkyNGRWVjBFT2VCSmU4TDE2aU1NZVB6TzV1RWhJRWF3bHBleGNwLXE5aHNMc0UzS3NMb3lDTWt0TXVVVUdsa1Z5ak9UcjF2bGVQaGk2MmtESkxMNlVVSmtCWVplV2RGendmUjY2Ulh2RXBGQ1dzaExocmp4dFJEUkNNX3Nn0gGKAUFVX3lxTE9RUUlxR2lXLWRjUF84SkN4NlEwZl94eU1ESDNEdV9Ibk9ncEFmendkd3JEZXB6VWd1akR0dGVfNVRBUzNPeVJnRkFGUEhXd2pfR2c4Vk02bVFqMS1GMkhOWEJzZUY0RU1FYlZvdHAtb1daVE9LSzJjVWRINUdXU21wdkVzNklGRmgzZw?oc=5)
 
 ---
 
@@ -500,46 +540,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
 
 出典: [西スポWEB OTTO!](https://news.google.com/rss/articles/CBMiX0FVX3lxTE54ZHBGMF9mclJGdFZ5VjYyaF9qM1pwZ1pSZTdQQjJlOElvWnFlRzZ6OFowQnhBelpjMXpoWWlpMEkxQTVhNTBYVy1TSUhEQlBIRUVrMTdBYXU2YWJvWTBR?oc=5)
-
----
-
-### [韓国のPenitrium Bio、リウマチ事業権を返還し抗がん剤に集中…CnPharmから30億ウォン（約3.6億円）で技術導入 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE11SnY2eWZoZmc3NDNEbHRaZ0RXLU1URTQ3LUVKdFk1eWxobnNXaHFmOGhpTjFYc2lPR05SNndwRklRc29uUkV1cUh2YXg2d2g5UjM3Z0RaR2RiaWxGb0pSeU14RzAtRGFWbUt4WkFqZ3ZjYk1y?oc=5)
-
-2026-12-11 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">リウマチ</span>
-
-<span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
-
-出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE11SnY2eWZoZmc3NDNEbHRaZ0RXLU1URTQ3LUVKdFk1eWxobnNXaHFmOGhpTjFYc2lPR05SNndwRklRc29uUkV1cUh2YXg2d2g5UjM3Z0RaR2RiaWxGb0pSeU14RzAtRGFWbUt4WkFqZ3ZjYk1y?oc=5)
-
----
-
-### [【静岡県静岡市】わずか6mLの採血でがん・認知（MCI：軽度認知障害）リスクを評価する「メタロ・バランス検査」、草薙整形外科リウマチクリニックにて2027年1月からの予約受付を開始 - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE5RdWJUTkdsLVZvaUdoXzZEZTVSTnczaEk5SC1pSzI1ZmRTUXVvdV9QNkxzYTZyck1uVkNjcUkxTnZXZHNnVTl6LUZMQW50MWduZXZFd29jREdPRTRYVDdUUHNOU1hLOUhnQ1E?oc=5)
-
-2026-12-11 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">リウマチ</span>
-
-<span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
-
-出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE5RdWJUTkdsLVZvaUdoXzZEZTVSTnczaEk5SC1pSzI1ZmRTUXVvdV9QNkxzYTZyck1uVkNjcUkxTnZXZHNnVTl6LUZMQW50MWduZXZFd29jREdPRTRYVDdUUHNOU1hLOUhnQ1E?oc=5)
-
----
-
-### [【画像】「関節リウマチ」で食べてはいけないものはあるの？薬の効き方に影響する食べ物も解説！ 4/6](https://news.google.com/rss/articles/CBMifEFVX3lxTE9WeWdLWkJ5VndBUW1uV3JrMmZhWWc2MWFSZFJ0aXY0V3p4bU44NXo5TGQ1LXc3UjBtRFJHSFRPNVFFQzYxQW4xSlFpdFo5NWl6SDBidk5KLU85TUx3Vk5IcGNSSVhhc3hqWk1GNk1QNERMdG1lWnhqNTJVS1E?oc=5)
-
-2026-12-10 <span class="news-indication-tag">関節リウマチ</span>
-
-<span class="news-basis">対応：「関節リウマチ」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE9WeWdLWkJ5VndBUW1uV3JrMmZhWWc2MWFSZFJ0aXY0V3p4bU44NXo5TGQ1LXc3UjBtRFJHSFRPNVFFQzYxQW4xSlFpdFo5NWl6SDBidk5KLU85TUx3Vk5IcGNSSVhhc3hqWk1GNk1QNERMdG1lWnhqNTJVS1E?oc=5)
-
----
-
-### [「関節リウマチ」で食べてはいけないものはあるの？薬の効き方に影響する食べ物も解説！ (2026年12月10日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuTDFIX0dFamRGb0I4dTZaZ2JmQ095LURoZkhhb3lJS3NpSHpBTEp5U3dPWEl2UUtHYml1WmZaR2RzNFo0SzZVTWJ0bDVJTXRhZFcwdlAyV0VvQjlqS0E?oc=5)
-
-2026-12-10 <span class="news-indication-tag">関節リウマチ</span>
-
-<span class="news-basis">対応：「関節リウマチ」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuTDFIX0dFamRGb0I4dTZaZ2JmQ095LURoZkhhb3lJS3NpSHpBTEp5U3dPWEl2UUtHYml1WmZaR2RzNFo0SzZVTWJ0bDVJTXRhZFcwdlAyV0VvQjlqS0E?oc=5)
 
 ---
 

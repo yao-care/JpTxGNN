@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="エックスフォージ配合ＯＤ錠（選） に関するニュースは？">
-<strong>エックスフォージ配合ＯＤ錠（選）</strong> には現在 <strong>36 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>エックスフォージ配合ＯＤ錠（選）</strong> には現在 <strong>38 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（36 件）
+## 関連ニュース（38 件）
 
 ### [世界の高血圧、約３分の２が未治療・管理不良 ７０カ国・６７万人超の血圧調査](https://news.google.com/rss/articles/CBMibkFVX3lxTFBMMDBWQ3JILXZTUm11UF9LT29QSHFzQXhWakIzdnUwOUNhRk1SVjlZb2toYmIzSlNzcUh0c25tUmViTGlMd2JMUGNNcDJPZUNnRVVoTXh5RkNmNnl6aWROb2U2MVhMc1l6NWxJcVh3?oc=5)
 
@@ -53,6 +53,36 @@ last_modified_at: 2026-12-30
 
 ---
 
+### [脳内出血で療養中の清原翔、仲間との“年内ラスト集結”ショットで笑顔 ファン歓喜「絆ほんと尊い」「パワーもらってます！」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhdW9TU2sxUW85QlZtQThjenFLOElvVTM1WV9ySEdJYlVqakJoWGRhQVVsaE9Mc001cHNYRDZBQ2RUWktfM2N3YXFtZmhyLUdEQTRTc2U4eU9OV3ZEMHVQQmR0djJxTzA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">脳内出血</span>
+
+<span class="news-basis">対応：「脳内出血」→ 予測適応症「脳内出血 (intracerebral hemorrhage)」（L2）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhdW9TU2sxUW85QlZtQThjenFLOElvVTM1WV9ySEdJYlVqakJoWGRhQVVsaE9Mc001cHNYRDZBQ2RUWktfM2N3YXFtZmhyLUdEQTRTc2U4eU9OV3ZEMHVQQmR0djJxTzA?oc=5)
+
+---
+
+### [脳内出血で療養中の清原翔『メンズノンノ』モデル卒業 13年間に感謝…“撮影ショット”添え「生涯の仕事」と「一生の友達」に出会えた場所](https://news.google.com/rss/articles/CBMiUkFVX3lxTE40Zi1yUTJGZzV5dTgyNXM3WjEwRDFxV2FDcFB1TFpUSzl5OHA3dHprWlRkcHJmeVY2N3ZMSVdDYzQxRnpFazV5aGxJU2x3X2VqY0E?oc=5)
+
+2026-12-29 <span class="news-indication-tag">脳内出血</span>
+
+<span class="news-basis">対応：「脳内出血」→ 予測適応症「脳内出血 (intracerebral hemorrhage)」（L2）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE40Zi1yUTJGZzV5dTgyNXM3WjEwRDFxV2FDcFB1TFpUSzl5OHA3dHprWlRkcHJmeVY2N3ZMSVdDYzQxRnpFazV5aGxJU2x3X2VqY0E?oc=5)
+
+---
+
+### [『ゴールデンカムイ』白石由竹役は声優変更 脳内出血手術で休養の伊藤健太郎→代役に野島裕史](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5POXk0VTdZS0xKaEtGYWJtWFU4TWNFOHhza1JWMG5yZ2x3eTRLcWx1a3BWSDB0dU9KeVFDWGxMNVdsQXg3Y1ctMGRNb2N6NkNCalE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">脳内出血</span>
+
+<span class="news-basis">対応：「脳内出血」→ 予測適応症「脳内出血 (intracerebral hemorrhage)」（L2）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5POXk0VTdZS0xKaEtGYWJtWFU4TWNFOHhza1JWMG5yZ2x3eTRLcWx1a3BWSDB0dU9KeVFDWGxMNVdsQXg3Y1ctMGRNb2N6NkNCalE?oc=5)
+
+---
+
 ### [寒くなると、神経疾患や脳卒中の緊急事態に対応する絶好の機会が訪れます。この機会を逃さないようにしましょう。](https://news.google.com/rss/articles/CBMitAFBVV95cUxPemNwdG92cVF4MUF5Wm13U2VOV2FiQ1MxNHpvX3poQW9Ma05jOTFGQUhaOXJKU0NmWU9GWkJfRHVRQmNDczJtN2dnWmtlWWFYMWVScXJhaGJlUlNNRW8ycG5RSFVzZzdJMG0tY1FTc2ZzVFM0V2RyaUU2aGY4MGZoVHd2eE1mcDJGajZqMHdTdmNqVkJ2Nm5UT2xGeGlMaVJzUjRmdnh4OHhHSk52TFRkcDNGV2s?oc=5)
 
 2026-12-29 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">心筋梗塞</span>
@@ -60,6 +90,16 @@ last_modified_at: 2026-12-30
 <span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxPemNwdG92cVF4MUF5Wm13U2VOV2FiQ1MxNHpvX3poQW9Ma05jOTFGQUhaOXJKU0NmWU9GWkJfRHVRQmNDczJtN2dnWmtlWWFYMWVScXJhaGJlUlNNRW8ycG5RSFVzZzdJMG0tY1FTc2ZzVFM0V2RyaUU2aGY4MGZoVHd2eE1mcDJGajZqMHdTdmNqVkJ2Nm5UT2xGeGlMaVJzUjRmdnh4OHhHSk52TFRkcDNGV2s?oc=5)
+
+---
+
+### [脳内出血で療養中の清原翔、新たな挑戦 “メンノン同期”との縁でコラボ ファンも応援「スゴすぎるー！」「楽しみ！」](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMUktKbHpBRmFMVDgxQWt5a1JRNnZtUDU0RWJ5VU02d2VvQWZQNnJlVXYxSVc5dEx3X3NpcjQ0REJIelpBWHBCYVlHQmZZaVNQZkd2Rmt1Wm1KMUpCVEE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">脳内出血</span>
+
+<span class="news-basis">対応：「脳内出血」→ 予測適応症「脳内出血 (intracerebral hemorrhage)」（L2）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMUktKbHpBRmFMVDgxQWt5a1JRNnZtUDU0RWJ5VU02d2VvQWZQNnJlVXYxSVc5dEx3X3NpcjQ0REJIelpBWHBCYVlHQmZZaVNQZkd2Rmt1Wm1KMUpCVEE?oc=5)
 
 ---
 
@@ -243,16 +283,6 @@ last_modified_at: 2026-12-30
 
 ---
 
-### [『ゴールデンカムイ』白石由竹役は声優変更 脳内出血手術で休養の伊藤健太郎→代役に野島裕史](https://news.google.com/rss/articles/CBMibEFVX3lxTE5JdnM1T0U4S3dXVlEya0VrNlRqNEZWOFJSczROVmowVVJ3Y3VRcjBScE83RXFJSUpEVTcxM3JRczdKVmJRaTlmckU1QmFYZTFGQVZXeGtoR0pCbXhfQ2hwWXotb0tQcFFjR1VTSQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">脳内出血</span>
-
-<span class="news-basis">対応：「脳内出血」→ 予測適応症「脳内出血 (intracerebral hemorrhage)」（L2）</span>
-
-出典: [福井新聞社](https://news.google.com/rss/articles/CBMibEFVX3lxTE5JdnM1T0U4S3dXVlEya0VrNlRqNEZWOFJSczROVmowVVJ3Y3VRcjBScE83RXFJSUpEVTcxM3JRczdKVmJRaTlmckU1QmFYZTFGQVZXeGtoR0pCbXhfQ2hwWXotb0tQcFFjR1VTSQ?oc=5) · [山陽新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5POXk0VTdZS0xKaEtGYWJtWFU4TWNFOHhza1JWMG5yZ2x3eTRLcWx1a3BWSDB0dU9KeVFDWGxMNVdsQXg3Y1ctMGRNb2N6NkNCalE?oc=5)
-
----
-
 ### [脳内出血で療養中の清原翔、近影ショット公開 海辺で見せた笑顔にファン歓喜「元気なお顔にうれしいです」](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MMHkxZUEzTnBlNFNrUFB2NFpQQm0zRXVKQkJXckI0bk9XVWNVNnJiamdfeEtsSmhBeWVfbm9mMFRRbmVHVlNSR3J2bEdjTkVlc3FRbjktZ3BQX053X3pvQXFxUVQ?oc=5)
 
 2026-12-14 <span class="news-indication-tag">脳内出血</span>
@@ -390,16 +420,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiggFBVV95cUxOX191X1NUdHFjVWZWSmxhQUFmeVlkclF3U2FUdVA1RjIzZXJJSWRBTEVOQW8zZjJJaW1KSmJhR3dkWGs2MnJnZkxnNC1wWjh0U2ZnSGZycHZKd2owUWlTYkZXeE83UlEzQVpYSy1JT21iYUMtbzBSdTh3dmRUR1hYTFZn?oc=5)
-
----
-
-### [腰痛と高血圧症が最多 症状と通院で基礎調査](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rWm1BU1RMbzhDTW9pc294SU9ub1prOWNlOU1sai03S25KY1pnQk9xd0N5emh4c29NeGR0Yy04UnliaFp2UGowVEY1bw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">高血圧症</span>
-
-<span class="news-basis">対応：「高血圧症」→ 既存の適応症</span>
-
-出典: [47NEWS](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rWm1BU1RMbzhDTW9pc294SU9ub1prOWNlOU1sai03S25KY1pnQk9xd0N5emh4c29NeGR0Yy04UnliaFp2UGowVEY1bw?oc=5)
 
 ---
 

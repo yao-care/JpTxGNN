@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ビクシリンＳ配合錠　（２５０ｍｇ） に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/ampicillin/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # ビクシリンＳ配合錠　（２５０ｍｇ） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="ビクシリンＳ配合錠　（２５０ｍｇ） に関するニュースは？">
-<strong>ビクシリンＳ配合錠　（２５０ｍｇ）</strong> には現在 <strong>21 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>ビクシリンＳ配合錠　（２５０ｍｇ）</strong> には現在 <strong>20 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/ampicillin/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（21 件）
+## 関連ニュース（20 件）
 
 ### [医師はそれを一般的な結膜炎と誤診し、角膜潰瘍のリスクについて警告した。](https://news.google.com/rss/articles/CBMimAFBVV95cUxNZUVxSkY3R3lyOFVSVkNPU2U1UEIyTTNnMW1kd2l3Ylg4cDZFMWNBOVU5SDZkSHl4RzRJZHk5VFM1S0tEVThrVmhQeFUyMTV6ckxtSzNrUkhMZ1pzTzJjZDFOa2hFVmdoMzlmV0NMN3JER2ZVWmZVaV9TSXNIdnVZME1OaUM1MHlOSnViZGg4aF9vRnd0a0FCUg?oc=5)
 
@@ -240,16 +240,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">対応：「気管支炎」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mR3E1eVhmRGplc2lyejlRWXF4REYyblpzLUpsUG11Qm4wR3pmUjA0dWZtRWdPVUE0WWN4dmIwM3YxcnAtVWczUDhVRnA0SlBtTExYZjRPX295VnZuOGc?oc=5)
-
----
-
-### [敗血症性ショックと重篤な呼吸不全に苦しむ男児を救うため、約2ヶ月にわたる時間との戦いが繰り広げられた。](https://news.google.com/rss/articles/CBMimwFBVV95cUxOdUZ2VTNRRDRJeDlpV0ZsaHFuSlMwUFNTZmtMZmJSQ0hucXlBZUp6bDBMbEE5UVJ5dUNBeW9UQWtoQmVaakYzRWthMEtYT01JZ2dZem1NbDNkTG1uckFfY09MVFZnYnBGMEdndjhNX2xzTlJiVzhjUFRxVlhYVmJwQXVaMkhvbF8xMnhLUUNCZnFJSVRES3dNV002VQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">敗血症</span> <span class="news-indication-tag">呼吸不全</span>
-
-<span class="news-basis">対応：「敗血症」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxOdUZ2VTNRRDRJeDlpV0ZsaHFuSlMwUFNTZmtMZmJSQ0hucXlBZUp6bDBMbEE5UVJ5dUNBeW9UQWtoQmVaakYzRWthMEtYT01JZ2dZem1NbDNkTG1uckFfY09MVFZnYnBGMEdndjhNX2xzTlJiVzhjUFRxVlhYVmJwQXVaMkhvbF8xMnhLUUNCZnFJSVRES3dNV002VQ?oc=5)
 
 ---
 

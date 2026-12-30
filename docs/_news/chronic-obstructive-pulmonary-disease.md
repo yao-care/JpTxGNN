@@ -3,9 +3,9 @@ layout: default
 title: "慢性閉塞性肺疾患 (chronic obstructive pulmonary disease) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "慢性閉塞性肺疾患 (chronic obstructive pulmonary disease) に関する健康ニュース。ニュース 3 件、関連医薬品 3 件。"
+description: "慢性閉塞性肺疾患 (chronic obstructive pulmonary disease) に関する健康ニュース。ニュース 4 件、関連医薬品 3 件。"
 permalink: /news/chronic-obstructive-pulmonary-disease/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-30
 ---
 
 # 慢性閉塞性肺疾患 (chronic obstructive pulmonary disease) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="慢性閉塞性肺疾患 (chronic obstructive pulmonary disease) に関するニュースは？">
-<strong>慢性閉塞性肺疾患 (chronic obstructive pulmonary disease)</strong> には現在 <strong>3 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>慢性閉塞性肺疾患 (chronic obstructive pulmonary disease)</strong> には現在 <strong>4 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-21
 </ul>
 </div>
 
-## 関連ニュース（3 件）
+## 関連ニュース（4 件）
+
+### [慢性閉塞性肺疾患（COPD）は、年間2兆6000億ベトナムドンの経済的負担を引き起こしている。](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRjlLM1dmMFQwRUtLTGluLUlBb3lBWHNxUGUtX2xENEQ3T1E1ZlRXUGx1ZEF0X3ZfV0FwNzZLMmdYS3Z5VFNRZ1Z6SEJwWXBrcFRCV1BMNnp1VG1QVmg2SE5BREtkUHVsVmFGNU8xR3FBSldyaFpHV21ySmxLenA3dEVJZVNaZ0ZHVmRJcFpKVkdtSkZ5cjBEamE2NzcxWTQ?oc=5)
+
+2026-12-30
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRjlLM1dmMFQwRUtLTGluLUlBb3lBWHNxUGUtX2xENEQ3T1E1ZlRXUGx1ZEF0X3ZfV0FwNzZLMmdYS3Z5VFNRZ1Z6SEJwWXBrcFRCV1BMNnp1VG1QVmg2SE5BREtkUHVsVmFGNU8xR3FBSldyaFpHV21ySmxLenA3dEVJZVNaZ0ZHVmRJcFpKVkdtSkZ5cjBEamE2NzcxWTQ?oc=5)
+
+---
 
 ### [慢性肺疾患患者の治療効果を高め、医療費を削減する。](https://news.google.com/rss/articles/CBMinwFBVV95cUxNRHlKRXRWN3hsMHpDWElVZkNNMkVNVnlSenczR2k3TFhXWl9IVWx6YTFUVXhPd1pZVXB2OEx6Ykx5LUhIeTdzZlBtbFhsZmJRb1ZHUkg0SVN1MjlQVWY4ckNNUklmMVY2WDZtRjZHekZUX0I3NlpfWEpVaGk2M3VqdEtOUUVUYlhsaGppM2FmenVLcGlmLUFPTnpEM3Z0LUU?oc=5)
 

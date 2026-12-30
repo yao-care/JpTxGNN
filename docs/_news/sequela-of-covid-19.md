@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ロングCOVID (sequela of covid-19) 関連ニュース"
+title: "罹患後症状 (sequela of covid-19) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "ロングCOVID (sequela of covid-19) に関する健康ニュース。ニュース 5 件、関連医薬品 1 件。"
+description: "罹患後症状 (sequela of covid-19) に関する健康ニュース。ニュース 6 件、関連医薬品 1 件。"
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
-# ロングCOVID (sequela of covid-19) 関連ニュース
+# 罹患後症状 (sequela of covid-19) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="ロングCOVID (sequela of covid-19) に関するニュースは？">
-<strong>ロングCOVID (sequela of covid-19)</strong> には現在 <strong>5 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<p class="key-answer" data-question="罹患後症状 (sequela of covid-19) に関するニュースは？">
+<strong>罹患後症状 (sequela of covid-19)</strong> には現在 <strong>6 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「ロングCOVID」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「罹患後症状」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-29
 </ul>
 </div>
 
-## 関連ニュース（5 件）
+## 関連ニュース（6 件）
+
+### [＜令和7年度追跡調査＞コロナ禍における住民の皆様の健康状態に関する調査結果 新型コロナウイルス感染症の罹患後症状（いわゆる後遺症）](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdk4xMWk5M0pFaTJ6bTAya1dwM1FlcFdYTGVoNVZjajExUWllV2dmbnQtTnJGMWQxU1hYT3NvLWxtc0NRc05ZNlM2a0k1enlvd2xSSC05RExYSkxtQXFlSWtfVXZrdHdTNjdJc0llYll1Ujd2MjBLNkJNSzlHaFVDQnlpc2p1MW1rOWRoazRYTFBLVmc?oc=5)
+
+2026-12-28
+
+出典: [www.city.yao.osaka.jp](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdk4xMWk5M0pFaTJ6bTAya1dwM1FlcFdYTGVoNVZjajExUWllV2dmbnQtTnJGMWQxU1hYT3NvLWxtc0NRc05ZNlM2a0k1enlvd2xSSC05RExYSkxtQXFlSWtfVXZrdHdTNjdJc0llYll1Ujd2MjBLNkJNSzlHaFVDQnlpc2p1MW1rOWRoazRYTFBLVmc?oc=5)
+
+---
 
 ### [NIH、子ども・若者のロングCOVIDで低用量ナルトレキソンの大規模試験を発表 効果は未確定](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zSTFjTHlBdlpXNFgtU3NHOUNHSG5TTlNpclQ4aUdQVkhIb1N2YjNISWpTNVFwaG9kS00wMXVRT090UjhpcFhoU0M3MTVmMFg1V0JhQXJaRkFuQWlkSzNV?oc=5)
 

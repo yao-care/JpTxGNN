@@ -41,6 +41,26 @@ last_modified_at: 2026-12-30
 
 ## 関連ニュース（50 件）
 
+### [中リスク肺塞栓症、低用量血栓溶解療法の追加は有益か／Lancet｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PNDVScVp0TkJQYW0yMW05dVN0WXhGQmZqa2c0czQ2NkpLOGUxdHFlRlI5OEVoX3FBREpFWk5KYlNzcmxCUWdrWXhJWVdsNXNCYzhuNVVSbUdnek5nWDFv?oc=5)
+
+2026-12-30 <span class="news-indication-tag">血栓</span>
+
+<span class="news-basis">対応：「血栓」→ 既存の適応症</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PNDVScVp0TkJQYW0yMW05dVN0WXhGQmZqa2c0czQ2NkpLOGUxdHFlRlI5OEVoX3FBREpFWk5KYlNzcmxCUWdrWXhJWVdsNXNCYzhuNVVSbUdnek5nWDFv?oc=5)
+
+---
+
+### [41歳での心筋梗塞：脂質異常症によるリスクはしばしば見過ごされがちである。](https://news.google.com/rss/articles/CBMilwFBVV95cUxOYzBkR3FabDZFUVptTmh1aWViR3VnelF0cEZHUHg0NU05Ulo3eE80Y1NQU0ltcWgxeWZ5bFlDVG9wVy13WF9xemlYdW9PUUF3YURvNVVLdVBKSHc5djNEZV9yY05VYVJsQW1FU2xhX2xsTmR0WXBNOW1iQUpMeEt1Wndoa0lGWHVZWjlFYzhyUWhFZVhFUVZn?oc=5)
+
+2026-12-30 <span class="news-indication-tag">心筋梗塞</span> <span class="news-indication-tag">脂質異常症</span>
+
+<span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOYzBkR3FabDZFUVptTmh1aWViR3VnelF0cEZHUHg0NU05Ulo3eE80Y1NQU0ltcWgxeWZ5bFlDVG9wVy13WF9xemlYdW9PUUF3YURvNVVLdVBKSHc5djNEZV9yY05VYVJsQW1FU2xhX2xsTmR0WXBNOW1iQUpMeEt1Wndoa0lGWHVZWjlFYzhyUWhFZVhFUVZn?oc=5)
+
+---
+
 ### [寒くなると、神経疾患や脳卒中の緊急事態に対応する絶好の機会が訪れます。この機会を逃さないようにしましょう。](https://news.google.com/rss/articles/CBMitAFBVV95cUxPemNwdG92cVF4MUF5Wm13U2VOV2FiQ1MxNHpvX3poQW9Ma05jOTFGQUhaOXJKU0NmWU9GWkJfRHVRQmNDczJtN2dnWmtlWWFYMWVScXJhaGJlUlNNRW8ycG5RSFVzZzdJMG0tY1FTc2ZzVFM0V2RyaUU2aGY4MGZoVHd2eE1mcDJGajZqMHdTdmNqVkJ2Nm5UT2xGeGlMaVJzUjRmdnh4OHhHSk52TFRkcDNGV2s?oc=5)
 
 2026-12-29 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">心筋梗塞</span>
@@ -518,26 +538,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ1RqUy1GbVVhQmNlUE1kd01jSUlubjRWWlRwdU9lb3NwT2dWbkxEb0JEc2R1ckphQi00Ml9QUmFJZGdaQk1SSzFSS2xFWk5CVkJCYkFCcFdiUGYzLXdpNnYxb0hQZHd0bmVYUXJEc0MxZWEtc1dDNTREcTFfc2FHUEpDbDk?oc=5)
-
----
-
-### [その女性は高血圧発作の後、心臓発作を起こした。](https://news.google.com/rss/articles/CBMiggFBVV95cUxOX191X1NUdHFjVWZWSmxhQUFmeVlkclF3U2FUdVA1RjIzZXJJSWRBTEVOQW8zZjJJaW1KSmJhR3dkWGs2MnJnZkxnNC1wWjh0U2ZnSGZycHZKd2owUWlTYkZXeE83UlEzQVpYSy1JT21iYUMtbzBSdTh3dmRUR1hYTFZn?oc=5)
-
-2026-12-07 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">心臓発作</span>
-
-<span class="news-basis">対応：「心臓発作」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiggFBVV95cUxOX191X1NUdHFjVWZWSmxhQUFmeVlkclF3U2FUdVA1RjIzZXJJSWRBTEVOQW8zZjJJaW1KSmJhR3dkWGs2MnJnZkxnNC1wWjh0U2ZnSGZycHZKd2owUWlTYkZXeE83UlEzQVpYSy1JT21iYUMtbzBSdTh3dmRUR1hYTFZn?oc=5)
-
----
-
-### [劇症型心筋炎を合併したデング熱。](https://news.google.com/rss/articles/CBMie0FVX3lxTE92am5iMVRjVDA1RGJXWDdhS1ZwUERRek9LajJEYUVscWQ1WkVkbU9MekFKcktiOTZsTTN4OTVaaWZiZVVtMGRNLUF3Z0I4cm04QkN3VFdwTzE2Z2RKQnhuTEtKSURSZl9mZXMzM2NVZXoyaXVUTkVvcnppMA?oc=5)
-
-2026-12-06 <span class="news-indication-tag">心臓発作</span> <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「心臓発作」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE92am5iMVRjVDA1RGJXWDdhS1ZwUERRek9LajJEYUVscWQ1WkVkbU9MekFKcktiOTZsTTN4OTVaaWZiZVVtMGRNLUF3Z0I4cm04QkN3VFdwTzE2Z2RKQnhuTEtKSURSZl9mZXMzM2NVZXoyaXVUTkVvcnppMA?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Rivaroxaban に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/rivaroxaban/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Rivaroxaban 関連ニュース
@@ -37,6 +37,16 @@ last_modified_at: 2026-12-29
 </div>
 
 ## 関連ニュース（50 件）
+
+### [中リスク肺塞栓症、低用量血栓溶解療法の追加は有益か／Lancet｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PNDVScVp0TkJQYW0yMW05dVN0WXhGQmZqa2c0czQ2NkpLOGUxdHFlRlI5OEVoX3FBREpFWk5KYlNzcmxCUWdrWXhJWVdsNXNCYzhuNVVSbUdnek5nWDFv?oc=5)
+
+2026-12-30 <span class="news-indication-tag">血栓</span>
+
+<span class="news-basis">対応：「血栓」→ 既存の適応症</span>
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PNDVScVp0TkJQYW0yMW05dVN0WXhGQmZqa2c0czQ2NkpLOGUxdHFlRlI5OEVoX3FBREpFWk5KYlNzcmxCUWdrWXhJWVdsNXNCYzhuNVVSbUdnek5nWDFv?oc=5)
+
+---
 
 ### [痛風が再発したと思っていた男性は、白血病だと知って衝撃を受けた。](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQm1yckhXeEdXT0NsaVRsMFNZcWxXSlJ2Y2hHck9vSzQtbTkwQkx3SzVsQ29FQTJINnNDVm5scUlsVnR4aDRJaHpNNkNTaEw0dk5ISkp5em4xSWltZ1RiS3JsS1NidF9rYnM0Smpqb3FlSjBlUVZaSmZkLXJqa1J1NHgxellIOWtxeDJLZ2NQN1lRRW1YdWlDUkFWb3BTOGc?oc=5)
 
@@ -525,16 +535,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
 
 出典: [西スポWEB OTTO!](https://news.google.com/rss/articles/CBMiX0FVX3lxTE54ZHBGMF9mclJGdFZ5VjYyaF9qM1pwZ1pSZTdQQjJlOElvWnFlRzZ6OFowQnhBelpjMXpoWWlpMEkxQTVhNTBYVy1TSUhEQlBIRUVrMTdBYXU2YWJvWTBR?oc=5)
-
----
-
-### [【危ない薬の飲み合わせ】降圧剤、糖尿病治療薬、脂質異常症、解熱鎮痛薬、痛風…主な併用注意の薬51　組み合わせ次第で副作用が増幅、自覚症状が出にくくなるリスクも](https://news.google.com/rss/articles/CBMiggFBVV95cUxQVFhaRVdqV0k5MTRBTUV1X0RWTi1iUm1Db0UyXzVhc3NxSHFLSzRNWlFkaGNpYm44bmRUVTQxRmdiUGFtQ2VjQ3U1aUFMSDFfV0RicThKRXBCbk03VUxzaVJsS1hJZnFQaEVYQndZalRIbDc5RUx4bzEwZHZINWdpNW9R0gGCAUFVX3lxTFBUWFpFV2pXSTkxNEFNRXVfRFZOLWJSbUNvRTJfNWFzc3FIcUtLNE1aUWRoY2libjhuZFRVNDFGZ2JQYW1DZWNDdTVpQUxIMV9XRGJxOEpFcEJuTTdVTHNpUmxLWElmcVBoRVhCd1lqVEhsNzlFTHhvMTBkdkg1Z2k1b1E?oc=5)
-
-2026-12-11 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">痛風</span> <span class="news-indication-tag">脂質異常症</span>
-
-<span class="news-basis">対応：「痛風」→ 予測適応症「痛風 (gout)」（L5）</span>
-
-出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiggFBVV95cUxQVFhaRVdqV0k5MTRBTUV1X0RWTi1iUm1Db0UyXzVhc3NxSHFLSzRNWlFkaGNpYm44bmRUVTQxRmdiUGFtQ2VjQ3U1aUFMSDFfV0RicThKRXBCbk03VUxzaVJsS1hJZnFQaEVYQndZalRIbDc5RUx4bzEwZHZINWdpNW9R0gGCAUFVX3lxTFBUWFpFV2pXSTkxNEFNRXVfRFZOLWJSbUNvRTJfNWFzc3FIcUtLNE1aUWRoY2libjhuZFRVNDFGZ2JQYW1DZWNDdTVpQUxIMV9XRGJxOEpFcEJuTTdVTHNpUmxLWElmcVBoRVhCd1lqVEhsNzlFTHhvMTBkdkg1Z2k1b1E?oc=5) · [マネーポストWEB](https://news.google.com/rss/articles/CBMiR0FVX3lxTE54eTdJS0pIOVhBNmN1T2lPUHNUUkh1QVZrMnE5YnItZ1p0RUQzRERyTW5JMnJ3SHVWMDY5dWdhcEJ4Y1RNRGVZ?oc=5)
 
 ---
 

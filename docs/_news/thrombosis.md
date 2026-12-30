@@ -3,9 +3,9 @@ layout: default
 title: "血栓 (thrombosis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "血栓 (thrombosis) に関する健康ニュース。ニュース 6 件、関連医薬品 3 件。"
+description: "血栓 (thrombosis) に関する健康ニュース。ニュース 7 件、関連医薬品 3 件。"
 permalink: /news/thrombosis/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # 血栓 (thrombosis) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="血栓 (thrombosis) に関するニュースは？">
-<strong>血栓 (thrombosis)</strong> には現在 <strong>6 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>血栓 (thrombosis)</strong> には現在 <strong>7 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## 関連ニュース（6 件）
+## 関連ニュース（7 件）
+
+### [中リスク肺塞栓症、低用量血栓溶解療法の追加は有益か／Lancet｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PNDVScVp0TkJQYW0yMW05dVN0WXhGQmZqa2c0czQ2NkpLOGUxdHFlRlI5OEVoX3FBREpFWk5KYlNzcmxCUWdrWXhJWVdsNXNCYzhuNVVSbUdnek5nWDFv?oc=5)
+
+2026-12-30
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PNDVScVp0TkJQYW0yMW05dVN0WXhGQmZqa2c0czQ2NkpLOGUxdHFlRlI5OEVoX3FBREpFWk5KYlNzcmxCUWdrWXhJWVdsNXNCYzhuNVVSbUdnek5nWDFv?oc=5)
+
+---
 
 ### [ヴィンロン総合病院が、初の脳血栓除去手術を成功裏に実施した。](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZE5FWmp3VnhXTEpCRWxSS0I4TTdVTkVicjU2ZDNuczlFbDdCemVUSzZPejRKX0dSMC1nVWMtUFo3ZkRpZ1ZTYzRCOC1WT29HLU10UFJKQmI5VTJLTWdEMlJnTjc5WWpjQVN5enQ2Q3FtLVFiNml5MWo2NHBlM3FJWTBrN1JoWl82R2x3OEkxLW4yOHhfTGZDWjNNS0VfUm9pcEUwclZrRlJPdw?oc=5)
 

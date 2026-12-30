@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Ustekinumab に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/ustekinumab/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Ustekinumab 関連ニュース
@@ -44,6 +44,16 @@ last_modified_at: 2026-12-29
 
 ## 関連ニュース（41 件）
 
+### [乾癬患者へ、「もう少し良くしたい」を医師に伝えて](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ONUN0a0dOWWI3Y2ZiNVF0Z3Rndk8xcExLRGJsVkhINVFfaDZBelV2b2ZjcHYxUlBhMk5HSkpVdFNJYTBVeWhuZkpZSQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">対応：「乾癬」→ 既存の適応症</span>
+
+出典: [時事メディカル](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ONUN0a0dOWWI3Y2ZiNVF0Z3Rndk8xcExLRGJsVkhINVFfaDZBelV2b2ZjcHYxUlBhMk5HSkpVdFNJYTBVeWhuZkpZSQ?oc=5)
+
+---
+
 ### [画像8 / 279＞父が倒れた原因は、薬？リウマチの薬と風邪薬しか飲んでいなかったけれど、詳しく調べることに／父が全裸で倒れてた。](https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZWhETnpzX2MzVFI2dDl2V2tlWHNQMGd4Y1FnTGItMmxrRmQxZzdxVkliVkZNTGtHakQxUGxQc2M5R0Z4VzJMTmRnOXNXeTlDZ3V4SWRqT2FxdHpYRnpmZFRmREVXNEZpT1oycVZR?oc=5)
 
 2026-12-26 <span class="news-indication-tag">風邪</span> <span class="news-indication-tag">リウマチ</span>
@@ -70,7 +80,7 @@ last_modified_at: 2026-12-29
 
 <span class="news-basis">対応：「乾癬」→ 既存の適応症</span>
 
-出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9CdVRtbTM0WDdDT2thZ2did1kwb01hY3dFQTJ6LUpzaWczLVRDU0ZaSEZ3U0FLQ21BeVZ6ZjAxVmFDN3ZBWXdtSF91WllGZXFCVW5RalVwcURYTzdnZ1VUX245Wmc5MDZVZVRKNGtn?oc=5)
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9CdVRtbTM0WDdDT2thZ2did1kwb01hY3dFQTJ6LUpzaWczLVRDU0ZaSEZ3U0FLQ21BeVZ6ZjAxVmFDN3ZBWXdtSF91WllGZXFCVW5RalVwcURYTzdnZ1VUX245Wmc5MDZVZVRKNGtn?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfOFlNR2ZCdVFBUDdKQW8tc3IyRlRqUmpURVpORDdHZzVaU211cmRUUW9mYjBXYmpIb1FtZ3lySVdSeGtNdXFIVmNrZUtNRWtwTjZmTmRKUHF1eEhhSjg0?oc=5)
 
 ---
 
@@ -81,6 +91,16 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
 
 出典: [TVer](https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yd2dYWkw5SmduUFdWY0ZpeTdqMWtVNWYxbUFnRHZNVnlDd0V4S3Ntd19pellDSl9TQXlUTGJBb0xORDJPdG81VXBUZw?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1dzQtVVR3RkdmSXMwWVhKeThWZW5WdHBNajJEMERwVzAzRExQU3JDUEZZTC1aX2w5WkVuazJ5cjFuLU85UXdxb3FOYm41bTExUFdvM1JiaFdISkxYSXc?oc=5)
+
+---
+
+### [20年間、乾癬に悩まされてきた鈴木おさむさん「人にうつる病気ではない」　当事者として語る偏見と誤解のない未来　治療は大きく進化](https://news.google.com/rss/articles/CBMijgFBVV95cUxNV0V2TktOVlg1MFkyNGRWVjBFT2VCSmU4TDE2aU1NZVB6TzV1RWhJRWF3bHBleGNwLXE5aHNMc0UzS3NMb3lDTWt0TXVVVUdsa1Z5ak9UcjF2bGVQaGk2MmtESkxMNlVVSmtCWVplV2RGendmUjY2Ulh2RXBGQ1dzaExocmp4dFJEUkNNX3Nn0gGKAUFVX3lxTE9RUUlxR2lXLWRjUF84SkN4NlEwZl94eU1ESDNEdV9Ibk9ncEFmendkd3JEZXB6VWd1akR0dGVfNVRBUzNPeVJnRkFGUEhXd2pfR2c4Vk02bVFqMS1GMkhOWEJzZUY0RU1FYlZvdHAtb1daVE9LSzJjVWRINUdXU21wdkVzNklGRmgzZw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">対応：「乾癬」→ 既存の適応症</span>
+
+出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNV0V2TktOVlg1MFkyNGRWVjBFT2VCSmU4TDE2aU1NZVB6TzV1RWhJRWF3bHBleGNwLXE5aHNMc0UzS3NMb3lDTWt0TXVVVUdsa1Z5ak9UcjF2bGVQaGk2MmtESkxMNlVVSmtCWVplV2RGendmUjY2Ulh2RXBGQ1dzaExocmp4dFJEUkNNX3Nn0gGKAUFVX3lxTE9RUUlxR2lXLWRjUF84SkN4NlEwZl94eU1ESDNEdV9Ibk9ncEFmendkd3JEZXB6VWd1akR0dGVfNVRBUzNPeVJnRkFGUEhXd2pfR2c4Vk02bVFqMS1GMkhOWEJzZUY0RU1FYlZvdHAtb1daVE9LSzJjVWRINUdXU21wdkVzNklGRmgzZw?oc=5)
 
 ---
 
@@ -431,26 +451,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UNlB4V1VCSXctWGMwcXBRQXczSGtOWll2X2NNSnB1elZhcTV1bGozcnQ2WXQtaEI1UmNzUGxJeGpoejZ1N0M5ak45dmx5QTlRRmFCeXFOSzNMYXgxdnVJ?oc=5)
-
----
-
-### [リウマチ患者向けの握力計開発、メディエリアサポート 指関節の変形や痛みある人も使いやすく](https://news.google.com/rss/articles/CBMibEFVX3lxTE1jZHhGdUdRYWN0ZGxUc19hX0llTWNDejk2dVJIRUstUERQcHd1bjVrTi1HaDJOenk5TklQMm1DOHNrTzE0a0ZqVV9iQUZaYnhVd2xDZTVyMUZ6bG1oUlZSQUF0MFdhdmV0bmRYaQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">リウマチ</span>
-
-<span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMibEFVX3lxTE1jZHhGdUdRYWN0ZGxUc19hX0llTWNDejk2dVJIRUstUERQcHd1bjVrTi1HaDJOenk5TklQMm1DOHNrTzE0a0ZqVV9iQUZaYnhVd2xDZTVyMUZ6bG1oUlZSQUF0MFdhdmV0bmRYaQ?oc=5)
-
----
-
-### [「もう治った」と感じても薬はやめてはいけない？ 『リウマチ』の寛解と減薬の条件を医師が解説（メディカルドック）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1BSWtiZHlaUW1UaDRJbE5LSkRCcTdlZEd3blkya2ZxblVqTDRfYnZPQVdUSlgtZGcyZWNKQVRqZ2VmaDBncl9uUDF0b0dHR1dRU1RwRzc3YnZaSHdpT3FicXp0S296RXlPanRLWWNzZHp0djZNR0d2ZjJndmVlVUU?oc=5)
-
-2026-11-30 <span class="news-indication-tag">リウマチ</span>
-
-<span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1BSWtiZHlaUW1UaDRJbE5LSkRCcTdlZEd3blkya2ZxblVqTDRfYnZPQVdUSlgtZGcyZWNKQVRqZ2VmaDBncl9uUDF0b0dHR1dRU1RwRzc3YnZaSHdpT3FicXp0S296RXlPanRLWWNzZHp0djZNR0d2ZjJndmVlVUU?oc=5)
 
 ---
 

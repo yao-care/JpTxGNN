@@ -154,6 +154,16 @@ last_modified_at: 2026-12-30
 
 ---
 
+### [【女医のお部屋】マイコプラズマ肺炎・前編　高齢の方が感染するイメージですが圧倒的に多い世代は…](https://news.google.com/rss/articles/CBMib0FVX3lxTE9OUU5iRTBrRUR4RlppQjZtaGRyS2RTZi1wZjlQeUYwajFlejRiemxEbnBhNWpaaXJDcUhHNXFqNXUxZnpxN0dNamJGRzFFazgxaFFXZXlkQmlYVDZpdXMzdXEtQ1VxYjQ0ekx6ZjBVa9IBdEFVX3lxTFBLZm5UMGltSWtIZ3JsOEE3UFFJVE5Vd2RBZkY5U21XTFN1ZVpVcVdSRUtnb0NXQktjd3Z2anltNFYzTElxNzVIeUtLUGxfRUR2dkFHcE5sRGYxZ3VWSk43NS1jWWlzTlVQNjB2OEZBRjRvQUpw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMib0FVX3lxTE9OUU5iRTBrRUR4RlppQjZtaGRyS2RTZi1wZjlQeUYwajFlejRiemxEbnBhNWpaaXJDcUhHNXFqNXUxZnpxN0dNamJGRzFFazgxaFFXZXlkQmlYVDZpdXMzdXEtQ1VxYjQ0ekx6ZjBVa9IBdEFVX3lxTFBLZm5UMGltSWtIZ3JsOEE3UFFJVE5Vd2RBZkY5U21XTFN1ZVpVcVdSRUtnb0NXQktjd3Z2anltNFYzTElxNzVIeUtLUGxfRUR2dkFHcE5sRGYxZ3VWSk43NS1jWWlzTlVQNjB2OEZBRjRvQUpw?oc=5)
+
+---
+
 ### [【女医のお部屋】マイコプラズマ肺炎・前編 高齢の方が感染するイメージですが圧倒的に多い世代は… - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE15MjRlQVktT0Y4UUswanFXWmpsMTNwS0RWVUl2TTd5SktuSERNeGVFc3hIeUI0TGVXV1dJUGhlUWlZVTFoRmZoZUY5T21zMi1EdGNtOHlNVDJGalFySGFPejc2eER6bTZSeG9KMERB?oc=5)
 
 2026-12-27 <span class="news-indication-tag">肺炎</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">対応：「気管支炎」→ 既存の適応症</span>
 
 出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBZQXFmVTRJQmJJUnBVWWZwYmxRc2hxUDFwS0dYcXZnTHJkc2gxOVd4ckFidVZsd2F4MThvd3NaMWViYnZKMnJoQmVvc29ZWUlKd184LXZ4UHBTU2FwVk9qd1pmVXYxOVBsbnFNeVV3?oc=5)
-
----
-
-### [7つの保健所で疾病予防・管理および肺炎球菌ワクチン接種のモニタリングを実施。](https://news.google.com/rss/articles/CBMipAFBVV95cUxNU2lJZ0Z2eUZPUGsxMU9pQ2ZzbG1QQ2sxLUdCc2ZuWHd1N2drYUkteVlqWVN6TTdKeWdPQW1RRWxtV2ltZTNBbGRaSGVUdlBlMmFXVlNBX2txcGVieGl2Y2xIcklhRkxkOEs2Y1NZWlRMX1JreWFXQkJkcGc1Z1c1QmxYcnBPV19JRklWN2poSXpSSTV6cS1kMXdYUHJNZk5JbkVpLQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">肺炎</span>
-
-<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNU2lJZ0Z2eUZPUGsxMU9pQ2ZzbG1QQ2sxLUdCc2ZuWHd1N2drYUkteVlqWVN6TTdKeWdPQW1RRWxtV2ltZTNBbGRaSGVUdlBlMmFXVlNBX2txcGVieGl2Y2xIcklhRkxkOEs2Y1NZWlRMX1JreWFXQkJkcGc1Z1c1QmxYcnBPV19JRklWN2poSXpSSTV6cS1kMXdYUHJNZk5JbkVpLQ?oc=5)
 
 ---
 

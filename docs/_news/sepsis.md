@@ -3,9 +3,9 @@ layout: default
 title: "敗血症 (sepsis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "敗血症 (sepsis) に関する健康ニュース。ニュース 8 件、関連医薬品 5 件。"
+description: "敗血症 (sepsis) に関する健康ニュース。ニュース 7 件、関連医薬品 5 件。"
 permalink: /news/sepsis/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-30
 ---
 
 # 敗血症 (sepsis) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="敗血症 (sepsis) に関するニュースは？">
-<strong>敗血症 (sepsis)</strong> には現在 <strong>8 件</strong>の関連ニュースと 5 件の関連医薬品があります。
+<strong>敗血症 (sepsis)</strong> には現在 <strong>7 件</strong>の関連ニュースと 5 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-24
 </ul>
 </div>
 
-## 関連ニュース（8 件）
+## 関連ニュース（7 件）
 
 ### [採血前に敗血症リスクを4段階判定、救急トリアージ9項目のスコア - The Medical AI Times](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBHbjc4a1loTWlDYUlEektMaEJ6SGEtTkZvcHdNNU45VG9od0VyMWVkVk8wY3JpMmliRWM5SkRCYV9rMWlQQmQ1dkc3bjIxZDda?oc=5)
 
@@ -89,14 +89,6 @@ last_modified_at: 2026-12-24
 2026-12-02
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTFBiMUs1Y05NZ2twUHYxNFVzQXNFOFRGUlJsbHdlY3VwLU8zdlJKUmNYME1icWpNMVJMSTQzb3RWelVjeGxUcUF0TmdNUTZ1cDItRzBCT3huTkVyMDJqX1dLRTZSbjE0NFdSb3M1bzlubTFKNTJlYjVjVTRMTUNWQQ?oc=5)
-
----
-
-### [敗血症性ショックと重篤な呼吸不全に苦しむ男児を救うため、約2ヶ月にわたる時間との戦いが繰り広げられた。](https://news.google.com/rss/articles/CBMimwFBVV95cUxOdUZ2VTNRRDRJeDlpV0ZsaHFuSlMwUFNTZmtMZmJSQ0hucXlBZUp6bDBMbEE5UVJ5dUNBeW9UQWtoQmVaakYzRWthMEtYT01JZ2dZem1NbDNkTG1uckFfY09MVFZnYnBGMEdndjhNX2xzTlJiVzhjUFRxVlhYVmJwQXVaMkhvbF8xMnhLUUNCZnFJSVRES3dNV002VQ?oc=5)
-
-2026-11-30
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxOdUZ2VTNRRDRJeDlpV0ZsaHFuSlMwUFNTZmtMZmJSQ0hucXlBZUp6bDBMbEE5UVJ5dUNBeW9UQWtoQmVaakYzRWthMEtYT01JZ2dZem1NbDNkTG1uckFfY09MVFZnYnBGMEdndjhNX2xzTlJiVzhjUFRxVlhYVmJwQXVaMkhvbF8xMnhLUUNCZnFJSVRES3dNV002VQ?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "脳内出血 (intracerebral hemorrhage) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "脳内出血 (intracerebral hemorrhage) に関する健康ニュース。ニュース 14 件、関連医薬品 2 件。"
+description: "脳内出血 (intracerebral hemorrhage) に関する健康ニュース。ニュース 17 件、関連医薬品 2 件。"
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # 脳内出血 (intracerebral hemorrhage) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="脳内出血 (intracerebral hemorrhage) に関するニュースは？">
-<strong>脳内出血 (intracerebral hemorrhage)</strong> には現在 <strong>14 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>脳内出血 (intracerebral hemorrhage)</strong> には現在 <strong>17 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,39 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## 関連ニュース（14 件）
+## 関連ニュース（17 件）
+
+### [脳内出血で療養中の清原翔、仲間との“年内ラスト集結”ショットで笑顔 ファン歓喜「絆ほんと尊い」「パワーもらってます！」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhdW9TU2sxUW85QlZtQThjenFLOElvVTM1WV9ySEdJYlVqakJoWGRhQVVsaE9Mc001cHNYRDZBQ2RUWktfM2N3YXFtZmhyLUdEQTRTc2U4eU9OV3ZEMHVQQmR0djJxTzA?oc=5)
+
+2026-12-29
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhdW9TU2sxUW85QlZtQThjenFLOElvVTM1WV9ySEdJYlVqakJoWGRhQVVsaE9Mc001cHNYRDZBQ2RUWktfM2N3YXFtZmhyLUdEQTRTc2U4eU9OV3ZEMHVQQmR0djJxTzA?oc=5)
+
+---
+
+### [脳内出血で療養中の清原翔『メンズノンノ』モデル卒業 13年間に感謝…“撮影ショット”添え「生涯の仕事」と「一生の友達」に出会えた場所](https://news.google.com/rss/articles/CBMiUkFVX3lxTE40Zi1yUTJGZzV5dTgyNXM3WjEwRDFxV2FDcFB1TFpUSzl5OHA3dHprWlRkcHJmeVY2N3ZMSVdDYzQxRnpFazV5aGxJU2x3X2VqY0E?oc=5)
+
+2026-12-29
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE40Zi1yUTJGZzV5dTgyNXM3WjEwRDFxV2FDcFB1TFpUSzl5OHA3dHprWlRkcHJmeVY2N3ZMSVdDYzQxRnpFazV5aGxJU2x3X2VqY0E?oc=5)
+
+---
+
+### [『ゴールデンカムイ』白石由竹役は声優変更 脳内出血手術で休養の伊藤健太郎→代役に野島裕史](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5POXk0VTdZS0xKaEtGYWJtWFU4TWNFOHhza1JWMG5yZ2x3eTRLcWx1a3BWSDB0dU9KeVFDWGxMNVdsQXg3Y1ctMGRNb2N6NkNCalE?oc=5)
+
+2026-12-29
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5POXk0VTdZS0xKaEtGYWJtWFU4TWNFOHhza1JWMG5yZ2x3eTRLcWx1a3BWSDB0dU9KeVFDWGxMNVdsQXg3Y1ctMGRNb2N6NkNCalE?oc=5)
+
+---
+
+### [脳内出血で療養中の清原翔、新たな挑戦 “メンノン同期”との縁でコラボ ファンも応援「スゴすぎるー！」「楽しみ！」](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMUktKbHpBRmFMVDgxQWt5a1JRNnZtUDU0RWJ5VU02d2VvQWZQNnJlVXYxSVc5dEx3X3NpcjQ0REJIelpBWHBCYVlHQmZZaVNQZkd2Rmt1Wm1KMUpCVEE?oc=5)
+
+2026-12-28
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMUktKbHpBRmFMVDgxQWt5a1JRNnZtUDU0RWJ5VU02d2VvQWZQNnJlVXYxSVc5dEx3X3NpcjQ0REJIelpBWHBCYVlHQmZZaVNQZkd2Rmt1Wm1KMUpCVEE?oc=5)
+
+---
 
 ### [脳内出血で療養中の清原翔、近影ショット公開 海辺で見せた笑顔にファン歓喜「元気なお顔にうれしいです」](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xaVdrMG1XamotbEtJVmFNMmI2dnp6MzRDYUxvXzRHNjFuWkFQenNkVmpYemZ2ZXZUUE5lVUwwcTJkbE5RNzBmQ2tTcU12SEQ0emZYZ3JsUzhwQ09OUUE?oc=5)
 
@@ -94,14 +126,6 @@ last_modified_at: 2026-12-28
 2026-12-19
 
 出典: [オリコンニュース](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwNWhSVnc4ZlNuekxyY1lVWWFGOUxkdUE0R1pfcjBYY1c3aUFOWnkzdEFERG13THpxRGZrRFZ1c3hfd00tMkw0TTk2cVlKM0ttRFFhbmlwWG9aQQ?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxORENmSFMzZVphSGVteGlpTV9POWNidUhPeE80OHRyNzlfREVOeFVVVVlKaUUyYVdiQTJsOFlCcGJoSnBQUEpyQzR6c1lPeDNudXY4T0FXT0NteVBrWUtCWndIVENtLVNxNFFmQTU1dnAwQ0dhNWRLM0tScFJGQVRpVUVONkZNWks1R3RxdVVR?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IWVk5MUw4WnBjNHZaY2h6SWl5RzlvaFBBZ2dTd2VIRUF4d2hTYjZweXJPTFFITUZnRzBPQnU1bmtZMDlxUnFiTzVmTmg2R09OaV83RVFJa2NsanRNRVpj?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTFBmMW45amU0YlJLMmJaNkh1WlFVTnNXVHJ4ZUUxaVF1MERyX3plem9XSEpWQnlaUEgwZ2VyQmd1QVFvUng1aFZPNFBVQ2tWNWNKWjlUakNERnZWWU1Cc3ZOMUd6M3BBUE93cEFFZGpGdnBsMlNELXJNY3JyenM?oc=5) · [オリコンニュース](https://news.google.com/rss/articles/CBMiakFVX3lxTE1obHNjTmFzWEVpMjJYdVFMNFIxYWJMRDRVMzVPWFNwOXJWbEdZTnBZQnhEQ3ctMFhBeC03UGtWTGZhc2pUOHJIbDE2c2VXMDZoT245cU56QVZpSGczRzFGcE9wYm1Jak9qUUE?oc=5) · [オリコンニュース](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJeWd4cUdCM3ZaQWtPRTg1Y0FDQ3lTR0Z4STNySEtMZ2NWVmkxZGw2UVVDX1IyZUhMQVlqNk1DU0VORFNSNUp6TGNYS2h2Mkh5cW9DLUt4N0R0Zw?oc=5)
-
----
-
-### [『ゴールデンカムイ』白石由竹役は声優変更 脳内出血手術で休養の伊藤健太郎→代役に野島裕史](https://news.google.com/rss/articles/CBMibEFVX3lxTE5JdnM1T0U4S3dXVlEya0VrNlRqNEZWOFJSczROVmowVVJ3Y3VRcjBScE83RXFJSUpEVTcxM3JRczdKVmJRaTlmckU1QmFYZTFGQVZXeGtoR0pCbXhfQ2hwWXotb0tQcFFjR1VTSQ?oc=5)
-
-2026-12-18
-
-出典: [福井新聞社](https://news.google.com/rss/articles/CBMibEFVX3lxTE5JdnM1T0U4S3dXVlEya0VrNlRqNEZWOFJSczROVmowVVJ3Y3VRcjBScE83RXFJSUpEVTcxM3JRczdKVmJRaTlmckU1QmFYZTFGQVZXeGtoR0pCbXhfQ2hwWXotb0tQcFFjR1VTSQ?oc=5) · [山陽新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5POXk0VTdZS0xKaEtGYWJtWFU4TWNFOHhza1JWMG5yZ2x3eTRLcWx1a3BWSDB0dU9KeVFDWGxMNVdsQXg3Y1ctMGRNb2N6NkNCalE?oc=5)
 
 ---
 

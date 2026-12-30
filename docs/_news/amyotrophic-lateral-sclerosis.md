@@ -3,9 +3,9 @@ layout: default
 title: "筋萎縮性側索硬化症 (amyotrophic lateral sclerosis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "筋萎縮性側索硬化症 (amyotrophic lateral sclerosis) に関する健康ニュース。ニュース 3 件、関連医薬品 1 件。"
+description: "筋萎縮性側索硬化症 (amyotrophic lateral sclerosis) に関する健康ニュース。ニュース 5 件、関連医薬品 1 件。"
 permalink: /news/amyotrophic-lateral-sclerosis/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-30
 ---
 
 # 筋萎縮性側索硬化症 (amyotrophic lateral sclerosis) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="筋萎縮性側索硬化症 (amyotrophic lateral sclerosis) に関するニュースは？">
-<strong>筋萎縮性側索硬化症 (amyotrophic lateral sclerosis)</strong> には現在 <strong>3 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>筋萎縮性側索硬化症 (amyotrophic lateral sclerosis)</strong> には現在 <strong>5 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ last_modified_at: 2026-12-21
 </ul>
 </div>
 
-## 関連ニュース（3 件）
+## 関連ニュース（5 件）
+
+### [NeuralinkのALS（筋萎縮性側索硬化症）に関する治験で初の移植完了、ブレイン・マシン・インターフェースが市販前検証段階へ - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE5Ca00xWkZfQVd0MlM2aDZFWEM5N29iSHhnMF9NdE9CeTNJb0x5S3VhbmVDQVctSWtjbTM3Y0tCTDRtODNXeURzc09EN05vTXdYTk5pcnRoaFdVeG5uTDQySkU5UWVKSzFsbzNFRHFBQVJnczg4?oc=5)
+
+2026-12-25
+
+出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE5Ca00xWkZfQVd0MlM2aDZFWEM5N29iSHhnMF9NdE9CeTNJb0x5S3VhbmVDQVctSWtjbTM3Y0tCTDRtODNXeURzc09EN05vTXdYTk5pcnRoaFdVeG5uTDQySkU5UWVKSzFsbzNFRHFBQVJnczg4?oc=5)
+
+---
+
+### [わずか1分の音読から前頭側頭型認知症および筋萎縮性側索硬化症のサインをAIが検出](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Ld0YzaVQ3VUJfSms3bGQtd2JhMmdjZE9ScGJueDJwRWg1Skk1NmI3NEpiSnJqaVM0RF85bzRYTFU5NlEySVV0aVpoYndodUNKb2dPUE8tVF9jaHVvTUE?oc=5)
+
+2026-12-25
+
+出典: [沖縄タイムス社](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Ld0YzaVQ3VUJfSms3bGQtd2JhMmdjZE9ScGJueDJwRWg1Skk1NmI3NEpiSnJqaVM0RF85bzRYTFU5NlEySVV0aVpoYndodUNKb2dPUE8tVF9jaHVvTUE?oc=5)
+
+---
 
 ### [パソコンを駆使して、未来の子供のために活動する筋萎縮性側索硬化症（ALS）の患者。前向きな姿に、ナースの価値観が変化](https://news.google.com/rss/articles/CBMie0FVX3lxTE5aaHY4elVLaVBLYV9naFo4MGJjelRmTDU4WlpSbFNXNU1kSXlyYlBGMXpXZTNoeV9NcGtkU004YlhORGNuZzlfekVrZjVETlB3LWxxd2tXR296Mk5HcVhTNllyR1BHUS1oUEphTTd0eDNjZG5OVmUtUHNFYw?oc=5)
 

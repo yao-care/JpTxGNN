@@ -3,9 +3,9 @@ layout: default
 title: "呼吸不全 (respiratory failure) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "呼吸不全 (respiratory failure) に関する健康ニュース。ニュース 19 件、関連医薬品 1 件。"
+description: "呼吸不全 (respiratory failure) に関する健康ニュース。ニュース 17 件、関連医薬品 1 件。"
 permalink: /news/respiratory-failure/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # 呼吸不全 (respiratory failure) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="呼吸不全 (respiratory failure) に関するニュースは？">
-<strong>呼吸不全 (respiratory failure)</strong> には現在 <strong>19 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>呼吸不全 (respiratory failure)</strong> には現在 <strong>17 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-29
 </ul>
 </div>
 
-## 関連ニュース（19 件）
+## 関連ニュース（17 件）
 
 ### [バクマイ病院のヒーターの下で過ごす、心温まるひととき。](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdFBZd0VVazdQU2hKYmJnUGRhdGpYb3FtVGNUODNiN0dMRGVMS2FITV85VzRqS0VLOTZVMW5wVExDODg3RzVtbGFic2V5MGNBNEt3SFhSdnNqdXo0ZkpweVlkTno1RGFLM2QtdWcxclZCTFZfVkJubERLMTRWU01abA?oc=5)
 
@@ -165,22 +165,6 @@ last_modified_at: 2026-12-29
 2026-12-02
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTFBiMUs1Y05NZ2twUHYxNFVzQXNFOFRGUlJsbHdlY3VwLU8zdlJKUmNYME1icWpNMVJMSTQzb3RWelVjeGxUcUF0TmdNUTZ1cDItRzBCT3huTkVyMDJqX1dLRTZSbjE0NFdSb3M1bzlubTFKNTJlYjVjVTRMTUNWQQ?oc=5)
-
----
-
-### [敗血症性ショックと重篤な呼吸不全に苦しむ男児を救うため、約2ヶ月にわたる時間との戦いが繰り広げられた。](https://news.google.com/rss/articles/CBMimwFBVV95cUxOdUZ2VTNRRDRJeDlpV0ZsaHFuSlMwUFNTZmtMZmJSQ0hucXlBZUp6bDBMbEE5UVJ5dUNBeW9UQWtoQmVaakYzRWthMEtYT01JZ2dZem1NbDNkTG1uckFfY09MVFZnYnBGMEdndjhNX2xzTlJiVzhjUFRxVlhYVmJwQXVaMkhvbF8xMnhLUUNCZnFJSVRES3dNV002VQ?oc=5)
-
-2026-11-30
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxOdUZ2VTNRRDRJeDlpV0ZsaHFuSlMwUFNTZmtMZmJSQ0hucXlBZUp6bDBMbEE5UVJ5dUNBeW9UQWtoQmVaakYzRWthMEtYT01JZ2dZem1NbDNkTG1uckFfY09MVFZnYnBGMEdndjhNX2xzTlJiVzhjUFRxVlhYVmJwQXVaMkhvbF8xMnhLUUNCZnFJSVRES3dNV002VQ?oc=5)
-
----
-
-### [水痘を放置した44歳の男性が、急性呼吸不全の合併症を発症した。](https://news.google.com/rss/articles/CBMimwFBVV95cUxOb19zSHlEaW5tVmRwVDJrZDdkMDdCc2huUmg0ZmlZMTlIcVAwMFNJVXJTSmdLV3l0bnFyZVJValBjU1huSmxFMU5fWGYyY1M2dFhqUnZJRWFHN0dJb0laNDB5dFR3MkhUN0pjSU84TEUta2FlOVg3VFZmQUFZUUgtZGgwT1ZOR0hESXZoX1dUZXJIaUREeGtlVEJSZw?oc=5)
-
-2026-11-30
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxOb19zSHlEaW5tVmRwVDJrZDdkMDdCc2huUmg0ZmlZMTlIcVAwMFNJVXJTSmdLV3l0bnFyZVJValBjU1huSmxFMU5fWGYyY1M2dFhqUnZJRWFHN0dJb0laNDB5dFR3MkhUN0pjSU84TEUta2FlOVg3VFZmQUFZUUgtZGgwT1ZOR0hESXZoX1dUZXJIaUREeGtlVEJSZw?oc=5)
 
 ---
 

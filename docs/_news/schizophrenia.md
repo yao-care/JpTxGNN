@@ -3,9 +3,9 @@ layout: default
 title: "統合失調症 (schizophrenia) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "統合失調症 (schizophrenia) に関する健康ニュース。ニュース 16 件、関連医薬品 14 件。"
+description: "統合失調症 (schizophrenia) に関する健康ニュース。ニュース 19 件、関連医薬品 14 件。"
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # 統合失調症 (schizophrenia) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="統合失調症 (schizophrenia) に関するニュースは？">
-<strong>統合失調症 (schizophrenia)</strong> には現在 <strong>16 件</strong>の関連ニュースと 14 件の関連医薬品があります。
+<strong>統合失調症 (schizophrenia)</strong> には現在 <strong>19 件</strong>の関連ニュースと 14 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -50,7 +50,47 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## 関連ニュース（16 件）
+## 関連ニュース（19 件）
+
+### [画像39 / 53＞「統合失調症患者に起きているかもしれない世界」とは？幻覚と妄想に苦しむ〝患者の部屋〟をイベントで再現](https://news.google.com/rss/articles/CBMibkFVX3lxTE1zSDI0dWVZM1dINkFqU0hRMngyczdTdC1ROXptRXprMXM3TEYxVGZrSDFmYUdxN2VEcXQySVcwbksxQWx0OURNNWx0LXNNTGEwcXhnbjFxbFF0N1ZzMHVkaWpHb1NRNUdvWGpQdkF3?oc=5)
+
+2026-12-30
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1zSDI0dWVZM1dINkFqU0hRMngyczdTdC1ROXptRXprMXM3TEYxVGZrSDFmYUdxN2VEcXQySVcwbksxQWx0OURNNWx0LXNNTGEwcXhnbjFxbFF0N1ZzMHVkaWpHb1NRNUdvWGpQdkF3?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9udm9GSFdMTG5RY3Z1QmxBTUJJMUptcTEwZk9QQXJvWlBsSF9LZ01JazZ1Z1BtV1BaM3p1c05HV1ROMF96YUxRVDNIalBjNEY5aUdTYUFlWnhlS1NCYzdjQUx6cE1Cc3MyZFlMdjZB?oc=5)
+
+---
+
+### [画像53 / 55＞統合失調症の〝患者の部屋〟をイベントで再現！無気力、無関心ですさんだ生活を没入体験](https://news.google.com/rss/articles/CBMibkFVX3lxTE5wSVo5LWhJX1NuV2RfZFFTeXRpc3lLVUx4RE5DNjZEbEctMVRGLVZIZ2h2NjFLUFpKSkVMT2J5dDhBeEhnODQxaGlLWEQwSjJUNWZKSnVaS2tROEhxbzdDdEtRR2ZTTXZTdzBoVlZn?oc=5)
+
+2026-12-30
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5wSVo5LWhJX1NuV2RfZFFTeXRpc3lLVUx4RE5DNjZEbEctMVRGLVZIZ2h2NjFLUFpKSkVMT2J5dDhBeEhnODQxaGlLWEQwSjJUNWZKSnVaS2tROEhxbzdDdEtRR2ZTTXZTdzBoVlZn?oc=5)
+
+---
+
+### [画像6 / 32＞「統合失調症患者に起きているかもしれない世界」を追体験できる完全没入型イベントが、2024年10/12～14に東京タワーで開催](https://news.google.com/rss/articles/CBMibkFVX3lxTE9DdC16T3JtMkk3elpfLUctM3dDcjBZS0hpOTc3cWRra0pHLVZ2UFltdF9hWUpkNWZMVnFyT21EblZuSXdvZEVLX2ZXSFVYd1hPMVg5dThBSTUtN202UFpHd0lKdVhHajVtbFFmbWF3?oc=5)
+
+2026-12-29
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9DdC16T3JtMkk3elpfLUctM3dDcjBZS0hpOTc3cWRra0pHLVZ2UFltdF9hWUpkNWZMVnFyT21EblZuSXdvZEVLX2ZXSFVYd1hPMVg5dThBSTUtN202UFpHd0lKdVhHajVtbFFmbWF3?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBpdlVTQWJnZkdWb0FIUDBFSENGazlWSWtzbXc2d20tRDNENlFOSEpLMUIySlpHMzladnkweU4yTU9RN1dXMmY2cjNYZjBjNjJTVkU2VVJuNWZNUGc3ajFCQTF3Ti1fTXByTjhMdzhn?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5GNzctRV9JSS1TWWVrV0gzOUFLZ09xSmJxUTlCY0NJNFAwWnB3RWo4QS1zV1ppWERjcTJfVHJyOVozNkVLRGx0MUM1dHk5T3BCVXRDakg3MkM3eWxtSG1WNUEzTUpHbjQwWXI1cm1n?oc=5)
+
+---
+
+### [精神科医の中にもあった「病気への偏見」…《統合失調症の母》と自身の《うつ･摂食障害》を受け入れ、57歳で見つけた使命](https://news.google.com/rss/articles/CBMif0FVX3lxTE5yNUNvTFZVZTVWWVJtakF4LXlYek5xMzFNNUNhVmU4dnBkbkxmNDV4RS1SSndXNUZUcEMwMThIT2VYRXpPWFZ0ZFNLNXdjU3MtY2dzUG9KN1Z5TzdOekVCNDlnYVRmQ0ktLVE2WkFaa2xDVjdtLTlGQ1c3dm1OQ0U?oc=5)
+
+2026-12-28
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5yNUNvTFZVZTVWWVJtakF4LXlYek5xMzFNNUNhVmU4dnBkbkxmNDV4RS1SSndXNUZUcEMwMThIT2VYRXpPWFZ0ZFNLNXdjU3MtY2dzUG9KN1Z5TzdOekVCNDlnYVRmQ0ktLVE2WkFaa2xDVjdtLTlGQ1c3dm1OQ0U?oc=5)
+
+---
+
+### [10年絶縁した《統合失調症の母》はペンを握って逝った…32歳で再会した娘が見つめた、病とともに誇り高く生きた母の道](https://news.google.com/rss/articles/CBMijgFBVV95cUxNd0RpakM5NXZRMkZPeEdvSWdFbXJNQ0hsUS01NlNYazROclVHS2wxRkh1VXByZEIwSVJFcUs5UkRaLWR2NGhXalNEXzRIVllDYk5BUHRQTUVVT2tTVnc0WTcxQkdQQU56UXlldm1keUFxNjFZUlFxLXl5ZmRpZ05MSVN4VXdHSTROY09tVG93?oc=5)
+
+2026-12-28
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNd0RpakM5NXZRMkZPeEdvSWdFbXJNQ0hsUS01NlNYazROclVHS2wxRkh1VXByZEIwSVJFcUs5UkRaLWR2NGhXalNEXzRIVllDYk5BUHRQTUVVT2tTVnc0WTcxQkdQQU56UXlldm1keUFxNjFZUlFxLXl5ZmRpZ05MSVN4VXdHSTROY09tVG93?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE8zMmZtMmVONDFNRTQtRUtWY0w5MXhwYXJhd19mZFFSb1hjdERad0YxRkNsYmxIaFdSX0U3cE5pWTRqWFl2M2puM09HVHlBdklvX2t4SGFBTFNGc0xEZjBtanZpX044X096bXlvOW50ZzktRUR1engyUWw4QjRIbnM?oc=5) · [東洋経済オンライン](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aekRkQ1VKM1c0WTRicWVHSExheHVlSm9Ja05CUjJqWHZlWXBhejVNZjBDZHBkYVVWTnNUajQ1b0tiZG1ieHNGblpHQm9xQmlKblNYd1pFMW04bVE?oc=5)
+
+---
 
 ### [画像9 / 53＞「統合失調症患者に起きているかもしれない世界」とは？幻覚と妄想に苦しむ〝患者の部屋〟をイベントで再現](https://news.google.com/rss/articles/CBMibkFVX3lxTE9CNmhUX1Fwdm9MQnRqTHd5dmhIX2xKc2Z3eFhlY3daNThfX2V4ZXFYZG0xTlVPOFUza3pZbEExUG1PUzZLLXp4OHJGZFl0ajRudlFCUndQcWFBQ0ZXLW5vV3lvOUgyUkF0WDNuNFpn?oc=5)
 
@@ -65,22 +105,6 @@ last_modified_at: 2026-12-27
 2026-12-21
 
 出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwSGVkd3FzeElSU0ptc0FRdmtYRFRGcXozRl93OV8ySDE5TEpEMHB3aTNFR3NaUG16YzR3Q2R2Ql92OFJVTjhUaUg4d0I5QzRRaHYyZUhkNXZFN0xrMm44?oc=5)
-
----
-
-### [画像6 / 32＞「統合失調症患者に起きているかもしれない世界」を追体験できる完全没入型イベントが、2024年10/12～14に東京タワーで開催](https://news.google.com/rss/articles/CBMibkFVX3lxTE9DdC16T3JtMkk3elpfLUctM3dDcjBZS0hpOTc3cWRra0pHLVZ2UFltdF9hWUpkNWZMVnFyT21EblZuSXdvZEVLX2ZXSFVYd1hPMVg5dThBSTUtN202UFpHd0lKdVhHajVtbFFmbWF3?oc=5)
-
-2026-12-20
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9DdC16T3JtMkk3elpfLUctM3dDcjBZS0hpOTc3cWRra0pHLVZ2UFltdF9hWUpkNWZMVnFyT21EblZuSXdvZEVLX2ZXSFVYd1hPMVg5dThBSTUtN202UFpHd0lKdVhHajVtbFFmbWF3?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFA2bWhhUzdOVzdIR05UOHFyN1JEWkpCV3hEanNFYU5VdW81V1gzZ0tvOFYxQ04xTUV3YVZXUG9SVWtKV2U5NXV4cHZpMVl2Vm9kTWVxY3N0eXduamhYSkdKVUtoRTlwdU1VdG03Mkxn?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBpdlVTQWJnZkdWb0FIUDBFSENGazlWSWtzbXc2d20tRDNENlFOSEpLMUIySlpHMzladnkweU4yTU9RN1dXMmY2cjNYZjBjNjJTVkU2VVJuNWZNUGc3ajFCQTF3Ti1fTXByTjhMdzhn?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE0wSFhIbHVQTm9uMzVpUUU2ZVpmQXhtN09rTDRfcTdvb2lLX1J6RzRVdk1iZjdudXhXUnNGbDNxX1JaX2NfUERCdFpGXzVfTkVDTzl6WmdKWXFsWWN1WVhPQ2NBUHA2dkkwcEFiUlJ3?oc=5)
-
----
-
-### [画像39 / 53＞「統合失調症患者に起きているかもしれない世界」とは？幻覚と妄想に苦しむ〝患者の部屋〟をイベントで再現](https://news.google.com/rss/articles/CBMibkFVX3lxTE1zSDI0dWVZM1dINkFqU0hRMngyczdTdC1ROXptRXprMXM3TEYxVGZrSDFmYUdxN2VEcXQySVcwbksxQWx0OURNNWx0LXNNTGEwcXhnbjFxbFF0N1ZzMHVkaWpHb1NRNUdvWGpQdkF3?oc=5)
-
-2026-12-20
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1zSDI0dWVZM1dINkFqU0hRMngyczdTdC1ROXptRXprMXM3TEYxVGZrSDFmYUdxN2VEcXQySVcwbksxQWx0OURNNWx0LXNNTGEwcXhnbjFxbFF0N1ZzMHVkaWpHb1NRNUdvWGpQdkF3?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE82N1dKLURPTVJxWlhUd3RjMmdvTHRmTFVGSHVTWlg0VGswUGlpTGdhWUtrejFuX1BSNkpQQnVPZFppa0tuQ3hpOXpycUNSY3VMekxRWVdnYUs1NUVTRngtRVhpamNCcjJaR0daRUVR?oc=5)
 
 ---
 

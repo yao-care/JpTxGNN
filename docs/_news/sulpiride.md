@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Sulpiride に関するニュースは？">
-<strong>Sulpiride</strong> には現在 <strong>36 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>Sulpiride</strong> には現在 <strong>39 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/sulpiride/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（36 件）
+## 関連ニュース（39 件）
+
+### [画像39 / 53＞「統合失調症患者に起きているかもしれない世界」とは？幻覚と妄想に苦しむ〝患者の部屋〟をイベントで再現](https://news.google.com/rss/articles/CBMibkFVX3lxTE1zSDI0dWVZM1dINkFqU0hRMngyczdTdC1ROXptRXprMXM3TEYxVGZrSDFmYUdxN2VEcXQySVcwbksxQWx0OURNNWx0LXNNTGEwcXhnbjFxbFF0N1ZzMHVkaWpHb1NRNUdvWGpQdkF3?oc=5)
+
+2026-12-30 <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1zSDI0dWVZM1dINkFqU0hRMngyczdTdC1ROXptRXprMXM3TEYxVGZrSDFmYUdxN2VEcXQySVcwbksxQWx0OURNNWx0LXNNTGEwcXhnbjFxbFF0N1ZzMHVkaWpHb1NRNUdvWGpQdkF3?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9udm9GSFdMTG5RY3Z1QmxBTUJJMUptcTEwZk9QQXJvWlBsSF9LZ01JazZ1Z1BtV1BaM3p1c05HV1ROMF96YUxRVDNIalBjNEY5aUdTYUFlWnhlS1NCYzdjQUx6cE1Cc3MyZFlMdjZB?oc=5)
+
+---
+
+### [画像53 / 55＞統合失調症の〝患者の部屋〟をイベントで再現！無気力、無関心ですさんだ生活を没入体験](https://news.google.com/rss/articles/CBMibkFVX3lxTE5wSVo5LWhJX1NuV2RfZFFTeXRpc3lLVUx4RE5DNjZEbEctMVRGLVZIZ2h2NjFLUFpKSkVMT2J5dDhBeEhnODQxaGlLWEQwSjJUNWZKSnVaS2tROEhxbzdDdEtRR2ZTTXZTdzBoVlZn?oc=5)
+
+2026-12-30 <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5wSVo5LWhJX1NuV2RfZFFTeXRpc3lLVUx4RE5DNjZEbEctMVRGLVZIZ2h2NjFLUFpKSkVMT2J5dDhBeEhnODQxaGlLWEQwSjJUNWZKSnVaS2tROEhxbzdDdEtRR2ZTTXZTdzBoVlZn?oc=5)
+
+---
 
 ### [美勇士、障がい者施設入所を告白「手を差し伸べて頂き…」 地元・大阪に戻り「ゆっくり療養出来たら」 うつ病とパニック障害を公表](https://news.google.com/rss/articles/CBMihgFBVV95cUxPeXdyR0RjQTRjT211N0kxUEV5Q1dhdjR5UFRNQVFPWlpxdEQ2eUxfZ0NpSkdobjhDY0FqdE9VbE9JbUxtSWUyY04xdW9FVHpqc2R0M3NMSWlLZXVRalRmVUxPR3hSU25RcDVKaTNiQU4tdW8yYkJmVHh1U1FCM3AzWDdlMGtfUQ?oc=5)
 
@@ -60,6 +80,36 @@ last_modified_at: 2026-12-30
 <span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
 
 出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OUGtZNHI0UU9RZnltdkJqSXJiMzM0a0YzV2M5M05vLWRHS0hJS2xIRFhtRGk5dWF0VWJrcHdXS0l1ZVM0MkVfYkJBaXFfQ2FZM29jd3ZyQVBYRjhTOEE?oc=5)
+
+---
+
+### [画像6 / 32＞「統合失調症患者に起きているかもしれない世界」を追体験できる完全没入型イベントが、2024年10/12～14に東京タワーで開催](https://news.google.com/rss/articles/CBMibkFVX3lxTE9DdC16T3JtMkk3elpfLUctM3dDcjBZS0hpOTc3cWRra0pHLVZ2UFltdF9hWUpkNWZMVnFyT21EblZuSXdvZEVLX2ZXSFVYd1hPMVg5dThBSTUtN202UFpHd0lKdVhHajVtbFFmbWF3?oc=5)
+
+2026-12-29 <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9DdC16T3JtMkk3elpfLUctM3dDcjBZS0hpOTc3cWRra0pHLVZ2UFltdF9hWUpkNWZMVnFyT21EblZuSXdvZEVLX2ZXSFVYd1hPMVg5dThBSTUtN202UFpHd0lKdVhHajVtbFFmbWF3?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBpdlVTQWJnZkdWb0FIUDBFSENGazlWSWtzbXc2d20tRDNENlFOSEpLMUIySlpHMzladnkweU4yTU9RN1dXMmY2cjNYZjBjNjJTVkU2VVJuNWZNUGc3ajFCQTF3Ti1fTXByTjhMdzhn?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5GNzctRV9JSS1TWWVrV0gzOUFLZ09xSmJxUTlCY0NJNFAwWnB3RWo4QS1zV1ppWERjcTJfVHJyOVozNkVLRGx0MUM1dHk5T3BCVXRDakg3MkM3eWxtSG1WNUEzTUpHbjQwWXI1cm1n?oc=5)
+
+---
+
+### [精神科医の中にもあった「病気への偏見」…《統合失調症の母》と自身の《うつ･摂食障害》を受け入れ、57歳で見つけた使命](https://news.google.com/rss/articles/CBMif0FVX3lxTE5yNUNvTFZVZTVWWVJtakF4LXlYek5xMzFNNUNhVmU4dnBkbkxmNDV4RS1SSndXNUZUcEMwMThIT2VYRXpPWFZ0ZFNLNXdjU3MtY2dzUG9KN1Z5TzdOekVCNDlnYVRmQ0ktLVE2WkFaa2xDVjdtLTlGQ1c3dm1OQ0U?oc=5)
+
+2026-12-28 <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5yNUNvTFZVZTVWWVJtakF4LXlYek5xMzFNNUNhVmU4dnBkbkxmNDV4RS1SSndXNUZUcEMwMThIT2VYRXpPWFZ0ZFNLNXdjU3MtY2dzUG9KN1Z5TzdOekVCNDlnYVRmQ0ktLVE2WkFaa2xDVjdtLTlGQ1c3dm1OQ0U?oc=5)
+
+---
+
+### [10年絶縁した《統合失調症の母》はペンを握って逝った…32歳で再会した娘が見つめた、病とともに誇り高く生きた母の道](https://news.google.com/rss/articles/CBMijgFBVV95cUxNd0RpakM5NXZRMkZPeEdvSWdFbXJNQ0hsUS01NlNYazROclVHS2wxRkh1VXByZEIwSVJFcUs5UkRaLWR2NGhXalNEXzRIVllDYk5BUHRQTUVVT2tTVnc0WTcxQkdQQU56UXlldm1keUFxNjFZUlFxLXl5ZmRpZ05MSVN4VXdHSTROY09tVG93?oc=5)
+
+2026-12-28 <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNd0RpakM5NXZRMkZPeEdvSWdFbXJNQ0hsUS01NlNYazROclVHS2wxRkh1VXByZEIwSVJFcUs5UkRaLWR2NGhXalNEXzRIVllDYk5BUHRQTUVVT2tTVnc0WTcxQkdQQU56UXlldm1keUFxNjFZUlFxLXl5ZmRpZ05MSVN4VXdHSTROY09tVG93?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE8zMmZtMmVONDFNRTQtRUtWY0w5MXhwYXJhd19mZFFSb1hjdERad0YxRkNsYmxIaFdSX0U3cE5pWTRqWFl2M2puM09HVHlBdklvX2t4SGFBTFNGc0xEZjBtanZpX044X096bXlvOW50ZzktRUR1engyUWw4QjRIbnM?oc=5) · [東洋経済オンライン](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aekRkQ1VKM1c0WTRicWVHSExheHVlSm9Ja05CUjJqWHZlWXBhejVNZjBDZHBkYVVWTnNUajQ1b0tiZG1ieHNGblpHQm9xQmlKblNYd1pFMW04bVE?oc=5)
 
 ---
 
@@ -123,16 +173,6 @@ last_modified_at: 2026-12-30
 
 ---
 
-### [画像6 / 32＞「統合失調症患者に起きているかもしれない世界」を追体験できる完全没入型イベントが、2024年10/12～14に東京タワーで開催](https://news.google.com/rss/articles/CBMibkFVX3lxTE9DdC16T3JtMkk3elpfLUctM3dDcjBZS0hpOTc3cWRra0pHLVZ2UFltdF9hWUpkNWZMVnFyT21EblZuSXdvZEVLX2ZXSFVYd1hPMVg5dThBSTUtN202UFpHd0lKdVhHajVtbFFmbWF3?oc=5)
-
-2026-12-20 <span class="news-indication-tag">統合失調症</span>
-
-<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9DdC16T3JtMkk3elpfLUctM3dDcjBZS0hpOTc3cWRra0pHLVZ2UFltdF9hWUpkNWZMVnFyT21EblZuSXdvZEVLX2ZXSFVYd1hPMVg5dThBSTUtN202UFpHd0lKdVhHajVtbFFmbWF3?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFA2bWhhUzdOVzdIR05UOHFyN1JEWkpCV3hEanNFYU5VdW81V1gzZ0tvOFYxQ04xTUV3YVZXUG9SVWtKV2U5NXV4cHZpMVl2Vm9kTWVxY3N0eXduamhYSkdKVUtoRTlwdU1VdG03Mkxn?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBpdlVTQWJnZkdWb0FIUDBFSENGazlWSWtzbXc2d20tRDNENlFOSEpLMUIySlpHMzladnkweU4yTU9RN1dXMmY2cjNYZjBjNjJTVkU2VVJuNWZNUGc3ajFCQTF3Ti1fTXByTjhMdzhn?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE0wSFhIbHVQTm9uMzVpUUU2ZVpmQXhtN09rTDRfcTdvb2lLX1J6RzRVdk1iZjdudXhXUnNGbDNxX1JaX2NfUERCdFpGXzVfTkVDTzl6WmdKWXFsWWN1WVhPQ2NBUHA2dkkwcEFiUlJ3?oc=5)
-
----
-
 ### [元メロン記念日・44歳の大谷雅恵の現在 借金500万円で自己破産、生活保護…うつ病、不安障害、パニック障害と波乱万丈な人生に迫る](https://news.google.com/rss/articles/CBMi-gtBVV95cUxNaWhXcTZUUWJpRGRjVTMyaDBqbnV5V3pxa1U4UjY3MktLa3I2dVFmNXJCTk9XX0VfbHBPcFNKQmVtd2s5azBjQlQxdHc0NkVtcDB1aHREQ1VxT1l5Z2Z1VGNMak5jUzYxbWo2VGpRQkJ4Mm11UmEwUXY1Ry1qN2trY2xnMzNTSnA1aUppMzFOSk1wZERUVVZfeFI3YmMyd3hKcjlKNmxESEZHbU55YXYzWVJUSUY0c1VmWUdnVHhLS2hETVV5Wk5IWGNWYXFZLWFseUZmM05HdzdLV05uSEVRT1BWcUp5c2RzbTRhOTI0ZWFkWWVKNGk3alJ0MU5PbWJsRlQ4LVhMeGM2aWxTWmYwclVMVlZQVndQZTFSeXI3aU1Kc1QwUHRJaWV6N1luZTNoQ0NBOTNmbkowc3VzMWpReDFBV3E2djFUenVnV2tNODlGNVV2dy1OUkI2SVZPYWtsQmlXc0hQaF9NeGNKQWJPRGdFSTlZZ25nVm5VdHN0Qmt0aU5XMlhicnF5ZWdDMVBqS0JtN3pXa2VhS1U4dk1tcDRSdkJrWUtBQWpKekNiRGxVT1VPOUZzTm41M2RCcEJiT0hSeDcxcTlRSndJamFoUFd3M1BXM1EzQTFZaTRvYlNXWVREN1VzV0tCNTE5X3IzQkpqMElrYWlTQWVGbVNaNUNHa0J4NXhiX0Rrejk5UHFoVGJSOGU2N19EUXItSnh0ekRNQ05IUzdRaExjTnZzY1pLTGNyalJEdTRSRzdMS0xMc1BFUFFuMktYTTRZWmV4ZUlab2gwN3hFdE01NHYxOHVMVnlhS1lPWnY0LVhGcGFUX2FlUTcxdW81aVp5VmlmTW1rQzlEV182SkRHMlkxWGFOZndLOGtKZEpHakRlcllZbmZwTGlZZ3dldlVCQ0xtVl9WUkl3Q1JsTWtDZFA4U0hudDFobnpqd2c5U3pBNk9lam9URl9Xam1LeE0zZHpLZEJHbW1aSF9jdjJCclVqU3ZEd1BLYWRmbGl5RU1UTk9TODdpRkNMT1BUOTVJd0s2aTUxb0JUQlpZRldwLVhJWC0wd1pBQVlrWUZzS0hNcVJlWG5NREZnVlluTEFhaEJtNEFXTGVvYXlISEZUSzZ6ZWJaa3gtNzhsM211anpXbkRDRzE0a19GbmhaVUZ1SlNzYWx4Mml4MmoxOVJ5bHVNaW5jOWROUjV5RVBySUxibnR0NkFPel9oQ0VVZ21qZXBKV3B5ZWVLTHF2UHMtQ2F3SnJWZllDTW42WGZITFZWWFB4azZwX2dHWVYtVzdpQzduWDFKQnA4ZDNiVlQweGkybkZHVTFKX2s1Z3pfX2hWOEctRU96bi1iandOSHNqSS1XMmlpNFlnQUdMb09ld2dYQzJoXzllNGZwdC1OS0lheGZkT1FITlAwQzBoS2N6VGVQV2daWlJRd1pJTVoxVmlfTEZmZ3VtVlpvLWdTb3kxS1MtS0RhZ0l0eHlhSngtR2c5cHhNSUhWSnNjYndGSGhwS0IzSXpDZm1rZTJ0eG1BWlJ4c1FqZkZCRkREcmpRZ3ZZS1c2SHY4VVBDVnlnUmNNalE3T05heVlrOWt6Z3QxTzBhMEtIdjBQOHF2WW4xRmxRbHRSR1BFeExNYndpT3p0V203QzNvUkphNkdGZUx4QmQzTzM4Uk1MOEZvQ2JwbFV4SEhRUm4tekg1cEpwUHVmbm9WZmQtWU4weGZ1ejZkTXNiUmRpMFozVWNJVkV0bXBCR3c1dUZQSTlvRlZKZlVnc0pNUzZGR2VaYTVCbU51NDZNLWQ2RGJPWS01T19wUjhWQXR6aWtCNDVzbFdyNGFWSTF0blA4R3NOS3E4S3h3V0UzRGsxSkcxSEhvbGljZldpZGJfdUVpeHJpTk40YXlkR1VlTDRUajA5TmQ4bFBld01oRVFiNWtqQzNXdkI1QllYOXozVm1ZUHRuWk1LS0ROYUNhcXJ1LVBHZ0pZSXprOFRCM2Y0U2xDVmV2a1BXSWd2cVdFdm5wakNWX3JuUUdCd1Qxc05YYUp1Z1E?oc=5)
 
 2026-12-20 <span class="news-indication-tag">うつ病</span> <span class="news-indication-tag">不安障害</span>
@@ -140,16 +180,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
 
 出典: [山陽新聞](https://news.google.com/rss/articles/CBMi-gtBVV95cUxNaWhXcTZUUWJpRGRjVTMyaDBqbnV5V3pxa1U4UjY3MktLa3I2dVFmNXJCTk9XX0VfbHBPcFNKQmVtd2s5azBjQlQxdHc0NkVtcDB1aHREQ1VxT1l5Z2Z1VGNMak5jUzYxbWo2VGpRQkJ4Mm11UmEwUXY1Ry1qN2trY2xnMzNTSnA1aUppMzFOSk1wZERUVVZfeFI3YmMyd3hKcjlKNmxESEZHbU55YXYzWVJUSUY0c1VmWUdnVHhLS2hETVV5Wk5IWGNWYXFZLWFseUZmM05HdzdLV05uSEVRT1BWcUp5c2RzbTRhOTI0ZWFkWWVKNGk3alJ0MU5PbWJsRlQ4LVhMeGM2aWxTWmYwclVMVlZQVndQZTFSeXI3aU1Kc1QwUHRJaWV6N1luZTNoQ0NBOTNmbkowc3VzMWpReDFBV3E2djFUenVnV2tNODlGNVV2dy1OUkI2SVZPYWtsQmlXc0hQaF9NeGNKQWJPRGdFSTlZZ25nVm5VdHN0Qmt0aU5XMlhicnF5ZWdDMVBqS0JtN3pXa2VhS1U4dk1tcDRSdkJrWUtBQWpKekNiRGxVT1VPOUZzTm41M2RCcEJiT0hSeDcxcTlRSndJamFoUFd3M1BXM1EzQTFZaTRvYlNXWVREN1VzV0tCNTE5X3IzQkpqMElrYWlTQWVGbVNaNUNHa0J4NXhiX0Rrejk5UHFoVGJSOGU2N19EUXItSnh0ekRNQ05IUzdRaExjTnZzY1pLTGNyalJEdTRSRzdMS0xMc1BFUFFuMktYTTRZWmV4ZUlab2gwN3hFdE01NHYxOHVMVnlhS1lPWnY0LVhGcGFUX2FlUTcxdW81aVp5VmlmTW1rQzlEV182SkRHMlkxWGFOZndLOGtKZEpHakRlcllZbmZwTGlZZ3dldlVCQ0xtVl9WUkl3Q1JsTWtDZFA4U0hudDFobnpqd2c5U3pBNk9lam9URl9Xam1LeE0zZHpLZEJHbW1aSF9jdjJCclVqU3ZEd1BLYWRmbGl5RU1UTk9TODdpRkNMT1BUOTVJd0s2aTUxb0JUQlpZRldwLVhJWC0wd1pBQVlrWUZzS0hNcVJlWG5NREZnVlluTEFhaEJtNEFXTGVvYXlISEZUSzZ6ZWJaa3gtNzhsM211anpXbkRDRzE0a19GbmhaVUZ1SlNzYWx4Mml4MmoxOVJ5bHVNaW5jOWROUjV5RVBySUxibnR0NkFPel9oQ0VVZ21qZXBKV3B5ZWVLTHF2UHMtQ2F3SnJWZllDTW42WGZITFZWWFB4azZwX2dHWVYtVzdpQzduWDFKQnA4ZDNiVlQweGkybkZHVTFKX2s1Z3pfX2hWOEctRU96bi1iandOSHNqSS1XMmlpNFlnQUdMb09ld2dYQzJoXzllNGZwdC1OS0lheGZkT1FITlAwQzBoS2N6VGVQV2daWlJRd1pJTVoxVmlfTEZmZ3VtVlpvLWdTb3kxS1MtS0RhZ0l0eHlhSngtR2c5cHhNSUhWSnNjYndGSGhwS0IzSXpDZm1rZTJ0eG1BWlJ4c1FqZkZCRkREcmpRZ3ZZS1c2SHY4VVBDVnlnUmNNalE3T05heVlrOWt6Z3QxTzBhMEtIdjBQOHF2WW4xRmxRbHRSR1BFeExNYndpT3p0V203QzNvUkphNkdGZUx4QmQzTzM4Uk1MOEZvQ2JwbFV4SEhRUm4tekg1cEpwUHVmbm9WZmQtWU4weGZ1ejZkTXNiUmRpMFozVWNJVkV0bXBCR3c1dUZQSTlvRlZKZlVnc0pNUzZGR2VaYTVCbU51NDZNLWQ2RGJPWS01T19wUjhWQXR6aWtCNDVzbFdyNGFWSTF0blA4R3NOS3E4S3h3V0UzRGsxSkcxSEhvbGljZldpZGJfdUVpeHJpTk40YXlkR1VlTDRUajA5TmQ4bFBld01oRVFiNWtqQzNXdkI1QllYOXozVm1ZUHRuWk1LS0ROYUNhcXJ1LVBHZ0pZSXprOFRCM2Y0U2xDVmV2a1BXSWd2cVdFdm5wakNWX3JuUUdCd1Qxc05YYUp1Z1E?oc=5)
-
----
-
-### [画像39 / 53＞「統合失調症患者に起きているかもしれない世界」とは？幻覚と妄想に苦しむ〝患者の部屋〟をイベントで再現](https://news.google.com/rss/articles/CBMibkFVX3lxTE1zSDI0dWVZM1dINkFqU0hRMngyczdTdC1ROXptRXprMXM3TEYxVGZrSDFmYUdxN2VEcXQySVcwbksxQWx0OURNNWx0LXNNTGEwcXhnbjFxbFF0N1ZzMHVkaWpHb1NRNUdvWGpQdkF3?oc=5)
-
-2026-12-20 <span class="news-indication-tag">統合失調症</span>
-
-<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1zSDI0dWVZM1dINkFqU0hRMngyczdTdC1ROXptRXprMXM3TEYxVGZrSDFmYUdxN2VEcXQySVcwbksxQWx0OURNNWx0LXNNTGEwcXhnbjFxbFF0N1ZzMHVkaWpHb1NRNUdvWGpQdkF3?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE82N1dKLURPTVJxWlhUd3RjMmdvTHRmTFVGSHVTWlg0VGswUGlpTGdhWUtrejFuX1BSNkpQQnVPZFppa0tuQ3hpOXpycUNSY3VMekxRWVdnYUs1NUVTRngtRVhpamNCcjJaR0daRUVR?oc=5)
 
 ---
 

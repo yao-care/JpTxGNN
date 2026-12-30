@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Bromperidol に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/bromperidol/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Bromperidol 関連ニュース
@@ -34,6 +34,56 @@ last_modified_at: 2026-12-28
 </div>
 
 ## 関連ニュース（50 件）
+
+### [画像39 / 53＞「統合失調症患者に起きているかもしれない世界」とは？幻覚と妄想に苦しむ〝患者の部屋〟をイベントで再現](https://news.google.com/rss/articles/CBMibkFVX3lxTE1zSDI0dWVZM1dINkFqU0hRMngyczdTdC1ROXptRXprMXM3TEYxVGZrSDFmYUdxN2VEcXQySVcwbksxQWx0OURNNWx0LXNNTGEwcXhnbjFxbFF0N1ZzMHVkaWpHb1NRNUdvWGpQdkF3?oc=5)
+
+2026-12-30 <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1zSDI0dWVZM1dINkFqU0hRMngyczdTdC1ROXptRXprMXM3TEYxVGZrSDFmYUdxN2VEcXQySVcwbksxQWx0OURNNWx0LXNNTGEwcXhnbjFxbFF0N1ZzMHVkaWpHb1NRNUdvWGpQdkF3?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9udm9GSFdMTG5RY3Z1QmxBTUJJMUptcTEwZk9QQXJvWlBsSF9LZ01JazZ1Z1BtV1BaM3p1c05HV1ROMF96YUxRVDNIalBjNEY5aUdTYUFlWnhlS1NCYzdjQUx6cE1Cc3MyZFlMdjZB?oc=5)
+
+---
+
+### [画像53 / 55＞統合失調症の〝患者の部屋〟をイベントで再現！無気力、無関心ですさんだ生活を没入体験](https://news.google.com/rss/articles/CBMibkFVX3lxTE5wSVo5LWhJX1NuV2RfZFFTeXRpc3lLVUx4RE5DNjZEbEctMVRGLVZIZ2h2NjFLUFpKSkVMT2J5dDhBeEhnODQxaGlLWEQwSjJUNWZKSnVaS2tROEhxbzdDdEtRR2ZTTXZTdzBoVlZn?oc=5)
+
+2026-12-30 <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5wSVo5LWhJX1NuV2RfZFFTeXRpc3lLVUx4RE5DNjZEbEctMVRGLVZIZ2h2NjFLUFpKSkVMT2J5dDhBeEhnODQxaGlLWEQwSjJUNWZKSnVaS2tROEhxbzdDdEtRR2ZTTXZTdzBoVlZn?oc=5)
+
+---
+
+### [画像6 / 32＞「統合失調症患者に起きているかもしれない世界」を追体験できる完全没入型イベントが、2024年10/12～14に東京タワーで開催](https://news.google.com/rss/articles/CBMibkFVX3lxTE9DdC16T3JtMkk3elpfLUctM3dDcjBZS0hpOTc3cWRra0pHLVZ2UFltdF9hWUpkNWZMVnFyT21EblZuSXdvZEVLX2ZXSFVYd1hPMVg5dThBSTUtN202UFpHd0lKdVhHajVtbFFmbWF3?oc=5)
+
+2026-12-29 <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9DdC16T3JtMkk3elpfLUctM3dDcjBZS0hpOTc3cWRra0pHLVZ2UFltdF9hWUpkNWZMVnFyT21EblZuSXdvZEVLX2ZXSFVYd1hPMVg5dThBSTUtN202UFpHd0lKdVhHajVtbFFmbWF3?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBpdlVTQWJnZkdWb0FIUDBFSENGazlWSWtzbXc2d20tRDNENlFOSEpLMUIySlpHMzladnkweU4yTU9RN1dXMmY2cjNYZjBjNjJTVkU2VVJuNWZNUGc3ajFCQTF3Ti1fTXByTjhMdzhn?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5GNzctRV9JSS1TWWVrV0gzOUFLZ09xSmJxUTlCY0NJNFAwWnB3RWo4QS1zV1ppWERjcTJfVHJyOVozNkVLRGx0MUM1dHk5T3BCVXRDakg3MkM3eWxtSG1WNUEzTUpHbjQwWXI1cm1n?oc=5)
+
+---
+
+### [精神科医の中にもあった「病気への偏見」…《統合失調症の母》と自身の《うつ･摂食障害》を受け入れ、57歳で見つけた使命](https://news.google.com/rss/articles/CBMif0FVX3lxTE5yNUNvTFZVZTVWWVJtakF4LXlYek5xMzFNNUNhVmU4dnBkbkxmNDV4RS1SSndXNUZUcEMwMThIT2VYRXpPWFZ0ZFNLNXdjU3MtY2dzUG9KN1Z5TzdOekVCNDlnYVRmQ0ktLVE2WkFaa2xDVjdtLTlGQ1c3dm1OQ0U?oc=5)
+
+2026-12-28 <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5yNUNvTFZVZTVWWVJtakF4LXlYek5xMzFNNUNhVmU4dnBkbkxmNDV4RS1SSndXNUZUcEMwMThIT2VYRXpPWFZ0ZFNLNXdjU3MtY2dzUG9KN1Z5TzdOekVCNDlnYVRmQ0ktLVE2WkFaa2xDVjdtLTlGQ1c3dm1OQ0U?oc=5)
+
+---
+
+### [10年絶縁した《統合失調症の母》はペンを握って逝った…32歳で再会した娘が見つめた、病とともに誇り高く生きた母の道](https://news.google.com/rss/articles/CBMijgFBVV95cUxNd0RpakM5NXZRMkZPeEdvSWdFbXJNQ0hsUS01NlNYazROclVHS2wxRkh1VXByZEIwSVJFcUs5UkRaLWR2NGhXalNEXzRIVllDYk5BUHRQTUVVT2tTVnc0WTcxQkdQQU56UXlldm1keUFxNjFZUlFxLXl5ZmRpZ05MSVN4VXdHSTROY09tVG93?oc=5)
+
+2026-12-28 <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNd0RpakM5NXZRMkZPeEdvSWdFbXJNQ0hsUS01NlNYazROclVHS2wxRkh1VXByZEIwSVJFcUs5UkRaLWR2NGhXalNEXzRIVllDYk5BUHRQTUVVT2tTVnc0WTcxQkdQQU56UXlldm1keUFxNjFZUlFxLXl5ZmRpZ05MSVN4VXdHSTROY09tVG93?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE8zMmZtMmVONDFNRTQtRUtWY0w5MXhwYXJhd19mZFFSb1hjdERad0YxRkNsYmxIaFdSX0U3cE5pWTRqWFl2M2puM09HVHlBdklvX2t4SGFBTFNGc0xEZjBtanZpX044X096bXlvOW50ZzktRUR1engyUWw4QjRIbnM?oc=5) · [東洋経済オンライン](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aekRkQ1VKM1c0WTRicWVHSExheHVlSm9Ja05CUjJqWHZlWXBhejVNZjBDZHBkYVVWTnNUajQ1b0tiZG1ieHNGblpHQm9xQmlKblNYd1pFMW04bVE?oc=5)
+
+---
 
 ### [ニトリのマットレスで長年の不眠症が解決 (2026年12月27日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE16cy1HVm5Dazg1YmZ0NTQyS1lUcDZzVjJFeXQzVmJZWXR6UnUtblRiVzd0MExscXRFTmJNeDd3YXlZQTB3OE10RU9tSElVNlZKb0hYcGNZTXBjM2pqNnc?oc=5)
 
@@ -142,26 +192,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L5）</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPOWdOazBZNjZ2LWZZTkd2M21oQm9GbDRhRkgwMFFFWGJiSk9rS1Z5ZFpWVW1NcGpWVkV3alJLT2ZzMlFXa0RmMlBmV0sxOHY1TlJicmhNbDdrcE1NNlJ1TXNjSGN1RlhBcU84ZEZVOFlRdWxLV2hXSFgxWElXWnpHZC1Ua0pzQy1SM09DY1ZR?oc=5)
-
----
-
-### [画像6 / 32＞「統合失調症患者に起きているかもしれない世界」を追体験できる完全没入型イベントが、2024年10/12～14に東京タワーで開催](https://news.google.com/rss/articles/CBMibkFVX3lxTE9DdC16T3JtMkk3elpfLUctM3dDcjBZS0hpOTc3cWRra0pHLVZ2UFltdF9hWUpkNWZMVnFyT21EblZuSXdvZEVLX2ZXSFVYd1hPMVg5dThBSTUtN202UFpHd0lKdVhHajVtbFFmbWF3?oc=5)
-
-2026-12-20 <span class="news-indication-tag">統合失調症</span>
-
-<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9DdC16T3JtMkk3elpfLUctM3dDcjBZS0hpOTc3cWRra0pHLVZ2UFltdF9hWUpkNWZMVnFyT21EblZuSXdvZEVLX2ZXSFVYd1hPMVg5dThBSTUtN202UFpHd0lKdVhHajVtbFFmbWF3?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFA2bWhhUzdOVzdIR05UOHFyN1JEWkpCV3hEanNFYU5VdW81V1gzZ0tvOFYxQ04xTUV3YVZXUG9SVWtKV2U5NXV4cHZpMVl2Vm9kTWVxY3N0eXduamhYSkdKVUtoRTlwdU1VdG03Mkxn?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBpdlVTQWJnZkdWb0FIUDBFSENGazlWSWtzbXc2d20tRDNENlFOSEpLMUIySlpHMzladnkweU4yTU9RN1dXMmY2cjNYZjBjNjJTVkU2VVJuNWZNUGc3ajFCQTF3Ti1fTXByTjhMdzhn?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE0wSFhIbHVQTm9uMzVpUUU2ZVpmQXhtN09rTDRfcTdvb2lLX1J6RzRVdk1iZjdudXhXUnNGbDNxX1JaX2NfUERCdFpGXzVfTkVDTzl6WmdKWXFsWWN1WVhPQ2NBUHA2dkkwcEFiUlJ3?oc=5)
-
----
-
-### [画像39 / 53＞「統合失調症患者に起きているかもしれない世界」とは？幻覚と妄想に苦しむ〝患者の部屋〟をイベントで再現](https://news.google.com/rss/articles/CBMibkFVX3lxTE1zSDI0dWVZM1dINkFqU0hRMngyczdTdC1ROXptRXprMXM3TEYxVGZrSDFmYUdxN2VEcXQySVcwbksxQWx0OURNNWx0LXNNTGEwcXhnbjFxbFF0N1ZzMHVkaWpHb1NRNUdvWGpQdkF3?oc=5)
-
-2026-12-20 <span class="news-indication-tag">統合失調症</span>
-
-<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1zSDI0dWVZM1dINkFqU0hRMngyczdTdC1ROXptRXprMXM3TEYxVGZrSDFmYUdxN2VEcXQySVcwbksxQWx0OURNNWx0LXNNTGEwcXhnbjFxbFF0N1ZzMHVkaWpHb1NRNUdvWGpQdkF3?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE82N1dKLURPTVJxWlhUd3RjMmdvTHRmTFVGSHVTWlg0VGswUGlpTGdhWUtrejFuX1BSNkpQQnVPZFppa0tuQ3hpOXpycUNSY3VMekxRWVdnYUs1NUVTRngtRVhpamNCcjJaR0daRUVR?oc=5)
 
 ---
 
@@ -502,36 +532,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L5）</span>
 
 出典: [NHKニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE42cC1Tbi00UWtvTmtOSU9qekF2NzNyMW1RSjQyWGdvOGVoZmxWMTYwYWZLcll6SGlsVzJNX0hZNE50TE1OVlIxcHhxeGxtY042U2o4SGZKbk9fM2l2Vm84?oc=5)
-
----
-
-### [不眠症にも負けず…大岩龍一は「６９」で２６位→１８位浮上「スコアが良くなった」…ゴルフ日本シリーズＪＴカップ (スポーツ報知)](https://news.google.com/rss/articles/CBMijgFBVV95cUxOTjJ3LUtUUldKWWhnZEZBVE56RUJXeEpnM3FqLUtsUEZLSFF3YXR6TldLdWNwUE5SQ2E5YXVvT2FlcEdvd1ZsMWpzdGtNQkcyNEFra1BCVEVkcDFwY1IyWHFpYmxDdktvOE1vTG12SHBhZFpZWFhOUWlQMHk0VTM4UmJxYkFJa0dzdDVYdzNR?oc=5)
-
-2026-12-04 <span class="news-indication-tag">不眠症</span>
-
-<span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L5）</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOTjJ3LUtUUldKWWhnZEZBVE56RUJXeEpnM3FqLUtsUEZLSFF3YXR6TldLdWNwUE5SQ2E5YXVvT2FlcEdvd1ZsMWpzdGtNQkcyNEFra1BCVEVkcDFwY1IyWHFpYmxDdktvOE1vTG12SHBhZFpZWFhOUWlQMHk0VTM4UmJxYkFJa0dzdDVYdzNR?oc=5) · [スポーツ報知](https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xbnVGYTNDX3RtdXlMSlpnQmh6Snh2eHQwUTJKT1IxY2tzR0xsbFlOemtHM21NVEtwcWQ3QVdlSlM0dTUwa29OVVlubU5VRW43QnkwY3V1NFpXMGJBVFVmd1ZR?oc=5)
-
----
-
-### [【ＪＴカップ】不眠症にも負けず…大岩龍一は「６９」で２６位→１８位浮上「スコアが良くなった」](https://news.google.com/rss/articles/CBMiigFBVV95cUxNTTR5R1VhLXNfc2E5TzFqRHFyT2lVUkd6Z1lBOUNGM2ZGVzJSaDBPcFdkZUxpYWItS2dBSzJDVjdwam56eWZXdG1fV29PSFRnc0pMbGQ0V1FsSGhPUjg4ZXdoNktIZHlaVkd4U2FnSlRpc1FPR2k4RTU5Y2RpYWZDMUVfX0JNOXRVcFHSAYoBQVVfeXFMTU00eUdVYS1zX3NhOU8xakRxck9pVVJHemdZQTlDRjNmRlcyUmgwT3BXZGVMaWFiLUtnQUsyQ1Y3cGpuenlmV3RtX1dvT0hUZ3NKTGxkNFdRbEhoT1I4OGV3aDZLSGR5WlZHeFNhZ0pUaXNRT0dpOEU1OWNkaWFmQzFFX19CTTl0VXBR?oc=5)
-
-2026-12-04 <span class="news-indication-tag">不眠症</span>
-
-<span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L5）</span>
-
-出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiigFBVV95cUxNTTR5R1VhLXNfc2E5TzFqRHFyT2lVUkd6Z1lBOUNGM2ZGVzJSaDBPcFdkZUxpYWItS2dBSzJDVjdwam56eWZXdG1fV29PSFRnc0pMbGQ0V1FsSGhPUjg4ZXdoNktIZHlaVkd4U2FnSlRpc1FPR2k4RTU5Y2RpYWZDMUVfX0JNOXRVcFHSAYoBQVVfeXFMTU00eUdVYS1zX3NhOU8xakRxck9pVVJHemdZQTlDRjNmRlcyUmgwT3BXZGVMaWFiLUtnQUsyQ1Y3cGpuenlmV3RtX1dvT0hUZ3NKTGxkNFdRbEhoT1I4OGV3aDZLSGR5WlZHeFNhZ0pUaXNRT0dpOEU1OWNkaWFmQzFFX19CTTl0VXBR?oc=5)
-
----
-
-### [「薬を使わずに「睡眠薬並み」の効果を確認…千葉大チームが開発した不眠症の「認知行動療法」の驚きのやり方」](https://news.google.com/rss/articles/CBMiVkFVX3lxTE52WW02d2JZOEtaNEZySDNQTUhNZHplem1HM1Z3TWNTdU1aRVRyaUN1SlIxWGpoZ3QwTVZvWThzUHJxaW1zSHhuU3M1NG5pdWVfQkRicVlR?oc=5)
-
-2026-12-04 <span class="news-indication-tag">不眠症</span>
-
-<span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L5）</span>
-
-出典: [現代ビジネス](https://news.google.com/rss/articles/CBMiVkFVX3lxTE52WW02d2JZOEtaNEZySDNQTUhNZHplem1HM1Z3TWNTdU1aRVRyaUN1SlIxWGpoZ3QwTVZvWThzUHJxaW1zSHhuU3M1NG5pdWVfQkRicVlR?oc=5)
 
 ---
 

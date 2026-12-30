@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Cabozantinib に関する健康ニュース。予測適応症 5 件。"
 permalink: /news/cabozantinib/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Cabozantinib 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Cabozantinib に関するニュースは？">
-<strong>Cabozantinib</strong> には現在 <strong>4 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
+<strong>Cabozantinib</strong> には現在 <strong>6 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/cabozantinib/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（4 件）
+## 関連ニュース（6 件）
+
+### [NeuralinkのALS（筋萎縮性側索硬化症）に関する治験で初の移植完了、ブレイン・マシン・インターフェースが市販前検証段階へ - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE5Ca00xWkZfQVd0MlM2aDZFWEM5N29iSHhnMF9NdE9CeTNJb0x5S3VhbmVDQVctSWtjbTM3Y0tCTDRtODNXeURzc09EN05vTXdYTk5pcnRoaFdVeG5uTDQySkU5UWVKSzFsbzNFRHFBQVJnczg4?oc=5)
+
+2026-12-25 <span class="news-indication-tag">筋萎縮性側索硬化症</span>
+
+<span class="news-basis">対応：「筋萎縮性側索硬化症」→ 予測適応症「筋萎縮性側索硬化症 (amyotrophic lateral sclerosis)」（L5）</span>
+
+出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE5Ca00xWkZfQVd0MlM2aDZFWEM5N29iSHhnMF9NdE9CeTNJb0x5S3VhbmVDQVctSWtjbTM3Y0tCTDRtODNXeURzc09EN05vTXdYTk5pcnRoaFdVeG5uTDQySkU5UWVKSzFsbzNFRHFBQVJnczg4?oc=5)
+
+---
+
+### [わずか1分の音読から前頭側頭型認知症および筋萎縮性側索硬化症のサインをAIが検出](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Ld0YzaVQ3VUJfSms3bGQtd2JhMmdjZE9ScGJueDJwRWg1Skk1NmI3NEpiSnJqaVM0RF85bzRYTFU5NlEySVV0aVpoYndodUNKb2dPUE8tVF9jaHVvTUE?oc=5)
+
+2026-12-25 <span class="news-indication-tag">認知症</span> <span class="news-indication-tag">筋萎縮性側索硬化症</span>
+
+<span class="news-basis">対応：「筋萎縮性側索硬化症」→ 予測適応症「筋萎縮性側索硬化症 (amyotrophic lateral sclerosis)」（L5）</span>
+
+出典: [沖縄タイムス社](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Ld0YzaVQ3VUJfSms3bGQtd2JhMmdjZE9ScGJueDJwRWg1Skk1NmI3NEpiSnJqaVM0RF85bzRYTFU5NlEySVV0aVpoYndodUNKb2dPUE8tVF9jaHVvTUE?oc=5)
+
+---
 
 ### [美時、初の505(b)(2)米国薬事承認を取得 Cabozantinibで年間販売20億ドル市場に挑む - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE5GV3R5UlN3Q1YwdC1SakhSOXdOLVZ2eERTTDdYTy1wOXl5OV9IQ2VYaTVQWGFpRnp2Z1Vibnc4dVpzUkFfVmZJdm83LU85XzNpY0lqZlNBSlZlN2pTV2hPMGIzMG5oMUtYYWNCTFF1WW5WWDhX?oc=5)
 

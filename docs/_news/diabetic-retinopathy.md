@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "糖尿病網膜症 (diabetic retinopathy) 関連ニュース"
+title: "糖尿病性網膜症 (diabetic retinopathy) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "糖尿病網膜症 (diabetic retinopathy) に関する健康ニュース。ニュース 2 件、関連医薬品 1 件。"
+description: "糖尿病性網膜症 (diabetic retinopathy) に関する健康ニュース。ニュース 3 件、関連医薬品 1 件。"
 permalink: /news/diabetic-retinopathy/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-30
 ---
 
-# 糖尿病網膜症 (diabetic retinopathy) 関連ニュース
+# 糖尿病性網膜症 (diabetic retinopathy) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="糖尿病網膜症 (diabetic retinopathy) に関するニュースは？">
-<strong>糖尿病網膜症 (diabetic retinopathy)</strong> には現在 <strong>2 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<p class="key-answer" data-question="糖尿病性網膜症 (diabetic retinopathy) に関するニュースは？">
+<strong>糖尿病性網膜症 (diabetic retinopathy)</strong> には現在 <strong>3 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「糖尿病網膜症」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「糖尿病性網膜症」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-21
 </ul>
 </div>
 
-## 関連ニュース（2 件）
+## 関連ニュース（3 件）
+
+### [増殖性糖尿病性網膜症市場―2026年～2034年の世界市場規模、シェア、動向および成長に関するレポート](https://news.google.com/rss/articles/CBMiswFBVV95cUxPVjcwUkFrODFZODFqNTRybzdOVzhybm1pNnpzYmdLakFlQVN1Q3NwbzdPbURQQlhtejR6TzQ0dUZjeTA3THhqbExGUlhqMUQyWERzaGhYdERqSlFjWWM0UHUwdE90cFJyQXA4SURmNGczbThTTUthT2M2TVlMOWkxUFRFYXlOWnRudWZpQlZoR01VUFNITXJjV3N5WV9vLTJDRzg5RUFCNzlTVmNzV0tLUU1YWQ?oc=5)
+
+2026-12-25
+
+出典: [アットプレス](https://news.google.com/rss/articles/CBMiswFBVV95cUxPVjcwUkFrODFZODFqNTRybzdOVzhybm1pNnpzYmdLakFlQVN1Q3NwbzdPbURQQlhtejR6TzQ0dUZjeTA3THhqbExGUlhqMUQyWERzaGhYdERqSlFjWWM0UHUwdE90cFJyQXA4SURmNGczbThTTUthT2M2TVlMOWkxUFRFYXlOWnRudWZpQlZoR01VUFNITXJjV3N5WV9vLTJDRzg5RUFCNzlTVmNzV0tLUU1YWQ?oc=5) · [Newscast.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4RzJxbFBTSTZ5T3ZUNlNwTENxVUJNdE9neEV5SHR1b1dJUGVoMkU1YUJzcXJnSVRJUDlqSDFsU3RjMHVRWnVybUpuZ0l3bkU?oc=5) · [Newscast.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XTk1ldVFLOFJCMHNEUTc3OGN0b09oRjNjYzFxdkkydVJ0UVlTWnQwQzU4b0JlX3BPVUg3R29tZW44aHdOWWpRTEVfOXp1Vkk?oc=5) · [アットプレス](https://news.google.com/rss/articles/CBMiT0FVX3lxTE92ZXlEZnJZdVp6OEl6aXFhSFdUTHZJbjYyZEVPMFlPcTR0SHhqMjhaV2NIZkQ4MWtMZzZKRGxLSmJGLW11NlJsZnlXOE5KRU0?oc=5)
+
+---
 
 ### [2026年12月 眼科受診 糖尿病網膜症と診断された方へ「焦るなよ」](https://news.google.com/rss/articles/CBMiO0FVX3lxTE5aQTdGNkpNSlZBSi0xMTlXaGZJWjBXMkUwREdHRDJrX3k2UExfYVNtREtNd3dUVkNvdGJV?oc=5)
 

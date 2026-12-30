@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ヘモレックス軟膏 に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/hydrocortisone/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # ヘモレックス軟膏 関連ニュース
@@ -29,7 +29,7 @@ last_modified_at: 2026-12-29
 <li><strong>予測適応症（9 件）</strong>:<ul>
 <li>円形脱毛症 (alopecia areata)</li>
 <li>脱毛性粘液症 (alopecia mucinosa)</li>
-<li class="indication-matched">telogen effluvium<span class="indication-tag">📰 休止期脱毛症</span></li>
+<li>telogen effluvium</li>
 <li>Quinquaud's folliculitis decalvans</li>
 <li>alopecia antibody deficiency</li>
 <li>hereditary hypotrichosis with recurrent skin vesicles</li>
@@ -42,6 +42,36 @@ last_modified_at: 2026-12-29
 </div>
 
 ## 関連ニュース（50 件）
+
+### [57歳♥さゆり、“最大9センチ”円形脱毛症の現状を告白 前向きな姿勢に小田切ヒロも涙「『私は私』っていうのがすごく伝わる」](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9qUU9sR19iVF9WQ2V3d1gyWkFyUDU5Rlltbl9DS3BQcHU0TEMwU0NCd2NuVkhCUWczc1YtNFUzSWI5eUY3cDhzX1FQcnlrZGNxRnlYR1YxTVpIRW9oVVE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">円形脱毛症</span>
+
+<span class="news-basis">対応：「円形脱毛症」→ 予測適応症「円形脱毛症 (alopecia areata)」（L3）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9qUU9sR19iVF9WQ2V3d1gyWkFyUDU5Rlltbl9DS3BQcHU0TEMwU0NCd2NuVkhCUWczc1YtNFUzSWI5eUY3cDhzX1FQcnlrZGNxRnlYR1YxTVpIRW9oVVE?oc=5)
+
+---
+
+### [『電波少年』ヒッチハイク芸人・ドロンズ石本「本当に大っ嫌いでしたね、猿岩石が」円形脱毛症になるほど思い悩んだ過去](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5laG1nY29IX0Q5MEJFMkF2VWdhZjJpS2JOblVMSlJpZjEzX1VmYnNZRTY1UkRzelVZSmxDNUFsOGF2NzhoT2J1d0hoQjczZTdSRHlOYk1iWHA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">円形脱毛症</span>
+
+<span class="news-basis">対応：「円形脱毛症」→ 予測適応症「円形脱毛症 (alopecia areata)」（L3）</span>
+
+出典: [WEBザテレビジョン](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5laG1nY29IX0Q5MEJFMkF2VWdhZjJpS2JOblVMSlJpZjEzX1VmYnNZRTY1UkRzelVZSmxDNUFsOGF2NzhoT2J1d0hoQjczZTdSRHlOYk1iWHA?oc=5)
+
+---
+
+### [ドロンズ石本、過酷な大陸縦断旅を達成も…“猿岩石の二番煎じ”に苦悩「本当に大っ嫌いでした」 円形脱毛症も告白](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tQlBabDNMb1o5c3Zsb0JsZnlEQUwySmZsTFp2M25IRzRBSy15WHhpQTlCNXdDMWRHQWFiRE0wc3NBcVR0ZnYzb0FhUDN5NWV0dUxIYk8zZ2xac0V3SEE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">円形脱毛症</span>
+
+<span class="news-basis">対応：「円形脱毛症」→ 予測適応症「円形脱毛症 (alopecia areata)」（L3）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tQlBabDNMb1o5c3Zsb0JsZnlEQUwySmZsTFp2M25IRzRBSy15WHhpQTlCNXdDMWRHQWFiRE0wc3NBcVR0ZnYzb0FhUDN5NWV0dUxIYk8zZ2xac0V3SEE?oc=5) · [山陽新聞](https://news.google.com/rss/articles/CBMiywFBVV95cUxNYzNJUkRFVUMxYlpqT2RBVUVLdzJ1VGRiSjRTekpXMjdfRzk1QWRsTlZZRUEwTTI0ZVI1SWZJRE9oTERnNmdtYVFyUG4ybllHcFdBLUVmM0E1UWJsVUZBQ2NoR2p1RWVPV25FYmQ0OExBUUxmeVVjQnVOS0J3SG04V3ItSkJPbDNnOVJsaXQzX2hZLXBVdTJNQjNRUmg0SEl4WkRmSVM1U05vMXhLNUZSR1gtWlMxeng2N0xadW81Rl9TSXc2V0RMVUdlUQ?oc=5)
+
+---
 
 ### [57歳♥さゆり、“最大9センチ”円形脱毛症の現状を告白 前向きな姿勢に小田切ヒロも涙「『私は私』っていうのがすごく伝わる」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5MVZQeGZ2SzlwVkhmSmJXNm9JRGJQeUxVZ0RxRllxSnNiRzkxbVhTUFl1Y1dvUE0xV0Juek1ETm9oMkVVSEwwVTY3d1ZPNHZFQTBvUGxKb2Y4Vi1NLUMxTEJqTDd2cWc?oc=5)
 
@@ -90,16 +120,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
 
 出典: [TVer](https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yd2dYWkw5SmduUFdWY0ZpeTdqMWtVNWYxbUFnRHZNVnlDd0V4S3Ntd19pellDSl9TQXlUTGJBb0xORDJPdG81VXBUZw?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1dzQtVVR3RkdmSXMwWVhKeThWZW5WdHBNajJEMERwVzAzRExQU3JDUEZZTC1aX2w5WkVuazJ5cjFuLU85UXdxb3FOYm41bTExUFdvM1JiaFdISkxYSXc?oc=5)
-
----
-
-### [『電波少年』ヒッチハイク芸人・ドロンズ石本「本当に大っ嫌いでしたね、猿岩石が」円形脱毛症になるほど思い悩んだ過去](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5laG1nY29IX0Q5MEJFMkF2VWdhZjJpS2JOblVMSlJpZjEzX1VmYnNZRTY1UkRzelVZSmxDNUFsOGF2NzhoT2J1d0hoQjczZTdSRHlOYk1iWHA?oc=5)
-
-2026-12-23 <span class="news-indication-tag">円形脱毛症</span>
-
-<span class="news-basis">対応：「円形脱毛症」→ 予測適応症「円形脱毛症 (alopecia areata)」（L3）</span>
-
-出典: [WEBザテレビジョン](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5laG1nY29IX0Q5MEJFMkF2VWdhZjJpS2JOblVMSlJpZjEzX1VmYnNZRTY1UkRzelVZSmxDNUFsOGF2NzhoT2J1d0hoQjczZTdSRHlOYk1iWHA?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「リウマチ」→ 既存の適応症</span>
 
 出典: [日刊ゲンダイDIGITAL](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zT0RfR0NaS0tDbFlOcUE3enY1aVpWZGlpYVZ2bko5MzRTS3drVHBsbWpOR2pCOEo4WmtZRzVTcEcxcXViSGsxcWpEMmRQZWxPVUh4SjgxdThyRWRuY3c1d2dUS3Rickhi?oc=5)
-
----
-
-### [過度なダイエットで髪が抜ける…“休止期脱毛症”の怖さはタイムラグにあり？ 元に戻るまで「半年～1年」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kYnZyT0hWWFNya2FpcTYxcUZ6NHRKOWpMM29oNVZxY3I0WXM5OGtQTEJJSTNPcFRTRHVhd05FeDRFaTB5Tm5LTmRHYlhVSzUxSGpIOXFyVy1KcjJGUlRKMkthUXNvVzg?oc=5)
-
-2026-12-03 <span class="news-indication-tag">休止期脱毛症</span>
-
-<span class="news-basis">対応：「休止期脱毛症」→ 予測適応症「telogen effluvium」（L5）</span>
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kYnZyT0hWWFNya2FpcTYxcUZ6NHRKOWpMM29oNVZxY3I0WXM5OGtQTEJJSTNPcFRTRHVhd05FeDRFaTB5Tm5LTmRHYlhVSzUxSGpIOXFyVy1KcjJGUlRKMkthUXNvVzg?oc=5) · [山陽新聞](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIVG9QR1NORUhOczJzX3NjMVRobTdjNWxUZnJpTWp0eFZ4NEhBOGoycm1UeWpYdmZma1NSNXhicThrbUMyN0dvLVppZDFRTk5iUzJYMEdIYk9BcFN5?oc=5) · [福井新聞社](https://news.google.com/rss/articles/CBMibEFVX3lxTFA2Vzdhbkg3Qjlwc0N0czZCN1lXU3hlX05vWWJzNk1xaHJtdzh4WU4zbEpzSjFFMF9hR3c3V0ZUeGhVTkxaWWU5bVpJdzZCS3pJRkNEd3lXN3luQm9tZ2MzNm9iWXVaaTdWUmI0NA?oc=5)
-
----
-
-### [「悪性関節リウマチ」を発症すると初期にどんな変化が現れる？【医師監修】](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EaXZ1Y2Y1X2dzeUpPREpXRWkzTGlCckpySXYxeHRfUl9QOVdaQ0RMaGVnUFNBQjYxRzctRHRHRUpoSXJKQlBTc3pQX3o0ZTNhS3RTN25VQkJVYlFTQ1Jz?oc=5)
-
-2026-12-03 <span class="news-indication-tag">関節リウマチ</span>
-
-<span class="news-basis">対応：「関節リウマチ」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EaXZ1Y2Y1X2dzeUpPREpXRWkzTGlCckpySXYxeHRfUl9QOVdaQ0RMaGVnUFNBQjYxRzctRHRHRUpoSXJKQlBTc3pQX3o0ZTNhS3RTN25VQkJVYlFTQ1Jz?oc=5)
 
 ---
 

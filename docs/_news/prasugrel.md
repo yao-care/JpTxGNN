@@ -43,6 +43,16 @@ last_modified_at: 2026-12-30
 
 ## 関連ニュース（50 件）
 
+### [41歳での心筋梗塞：脂質異常症によるリスクはしばしば見過ごされがちである。](https://news.google.com/rss/articles/CBMilwFBVV95cUxOYzBkR3FabDZFUVptTmh1aWViR3VnelF0cEZHUHg0NU05Ulo3eE80Y1NQU0ltcWgxeWZ5bFlDVG9wVy13WF9xemlYdW9PUUF3YURvNVVLdVBKSHc5djNEZV9yY05VYVJsQW1FU2xhX2xsTmR0WXBNOW1iQUpMeEt1Wndoa0lGWHVZWjlFYzhyUWhFZVhFUVZn?oc=5)
+
+2026-12-30 <span class="news-indication-tag">心筋梗塞</span> <span class="news-indication-tag">脂質異常症</span>
+
+<span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOYzBkR3FabDZFUVptTmh1aWViR3VnelF0cEZHUHg0NU05Ulo3eE80Y1NQU0ltcWgxeWZ5bFlDVG9wVy13WF9xemlYdW9PUUF3YURvNVVLdVBKSHc5djNEZV9yY05VYVJsQW1FU2xhX2xsTmR0WXBNOW1iQUpMeEt1Wndoa0lGWHVZWjlFYzhyUWhFZVhFUVZn?oc=5)
+
+---
+
 ### [「人として生きる権利を失った…」自分の体験を伝え続ける ハンセン病の元患者の現在の暮らし・思い そして入所者にとっては「第二のふるさと」でもある保養園のいまは…「私たちの命が伝わって、桜が生きてもらえれば…」【後編】 | TBS NEWS DIG フォトギャラリー - TBS NEWS DIG](https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwVmhpN0VzYXVodDRLVFFTaTJSZkxVTmNxblBkZ3FDSE9JeVRhOG8xZzJRekJJQ1FaLVc1YmpQRmZ3ZGhJWHdMdlZxMHVpZlRTbkNaRG1SbV90dndZLUl3?oc=5)
 
 2026-12-30 <span class="news-indication-tag">ハンセン病</span>
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">対応：「関節リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGSjd5ek10aThyM08taVA4SVI4TXpGZV84dWxQbm11YkFJdldYTEFwdWNUcS1GMDI5Z3J4WlBwRklmOGJ0NlVwNGdJTUExSEZNbzhwQ3VZVnBaaTBMalFJ?oc=5)
-
----
-
-### [関節リウマチ治療…従来の治療薬では不十分なケースで使われるクスリ【高齢者の正しいクスリとの付き合い方】](https://news.google.com/rss/articles/CBMiX0FVX3lxTE44dHpSMmxEbHFTQUNqeXVOQ0NVRG0tVXg3RmJMMWRHMFpWU0pIWG0zTkJSaGZhNVE0QUhVMEZQTGNSaGhvbXBEVTNSSjZZNk92ekFzaFNCTlFUNXZIVEFz?oc=5)
-
-2026-12-11 <span class="news-indication-tag">関節リウマチ</span>
-
-<span class="news-basis">対応：「関節リウマチ」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
-
-出典: [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiX0FVX3lxTE44dHpSMmxEbHFTQUNqeXVOQ0NVRG0tVXg3RmJMMWRHMFpWU0pIWG0zTkJSaGZhNVE0QUhVMEZQTGNSaGhvbXBEVTNSSjZZNk92ekFzaFNCTlFUNXZIVEFz?oc=5) · [日刊ゲンダイDIGITAL](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VMkE2RlJza0dDbHdVUFE1dm56MUxUNnVCUmZDdFFTTFY4UUtjQ3BnYnNKN2UwWUVfa20wR0xPQzhhOGd4Ykp5N0UxVWdlMDdNcHpfTEtkc29FYmE3WWxHcVdvTDFTLVQ2?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ゾビラックス軟膏５％（選） に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # ゾビラックス軟膏５％（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="ゾビラックス軟膏５％（選） に関するニュースは？">
-<strong>ゾビラックス軟膏５％（選）</strong> には現在 <strong>8 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>ゾビラックス軟膏５％（選）</strong> には現在 <strong>9 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（8 件）
+## 関連ニュース（9 件）
+
+### [＜令和7年度追跡調査＞コロナ禍における住民の皆様の健康状態に関する調査結果 新型コロナウイルス感染症の罹患後症状（いわゆる後遺症）](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdk4xMWk5M0pFaTJ6bTAya1dwM1FlcFdYTGVoNVZjajExUWllV2dmbnQtTnJGMWQxU1hYT3NvLWxtc0NRc05ZNlM2a0k1enlvd2xSSC05RExYSkxtQXFlSWtfVXZrdHdTNjdJc0llYll1Ujd2MjBLNkJNSzlHaFVDQnlpc2p1MW1rOWRoazRYTFBLVmc?oc=5)
+
+2026-12-28 <span class="news-indication-tag">罹患後症状</span>
+
+<span class="news-basis">対応：「罹患後症状」→ 予測適応症「sequela of COVID-19」（L5）</span>
+
+出典: [www.city.yao.osaka.jp](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdk4xMWk5M0pFaTJ6bTAya1dwM1FlcFdYTGVoNVZjajExUWllV2dmbnQtTnJGMWQxU1hYT3NvLWxtc0NRc05ZNlM2a0k1enlvd2xSSC05RExYSkxtQXFlSWtfVXZrdHdTNjdJc0llYll1Ujd2MjBLNkJNSzlHaFVDQnlpc2p1MW1rOWRoazRYTFBLVmc?oc=5)
+
+---
 
 ### [NIH、子ども・若者のロングCOVIDで低用量ナルトレキソンの大規模試験を発表 効果は未確定](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zSTFjTHlBdlpXNFgtU3NHOUNHSG5TTlNpclQ4aUdQVkhIb1N2YjNISWpTNVFwaG9kS00wMXVRT090UjhpcFhoU0M3MTVmMFg1V0JhQXJaRkFuQWlkSzNV?oc=5)
 

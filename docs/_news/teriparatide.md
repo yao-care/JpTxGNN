@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Teriparatide に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/teriparatide/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Teriparatide 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Teriparatide に関するニュースは？">
-<strong>Teriparatide</strong> には現在 <strong>13 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>Teriparatide</strong> には現在 <strong>14 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/teriparatide/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（13 件）
+## 関連ニュース（14 件）
+
+### [椎間板ヘルニアおよび重度の骨粗鬆症患者に対する、生物学的セメント注入とスクリュー固定術。](https://news.google.com/rss/articles/CBMipAFBVV95cUxNYUN1N1J0S1lXdE4xM0V6NzM5TzNxbTcxWVpGZ3ZtQzZfVHR3UXd6M1ZtVFpHWVJoa1FYdldnbmJucHNPb256b1FKbTNHeUVNbDBRa2trNTJNQk5PMkRaT3VNRWRoVWo4UWNOdjNQU1Q2MjRkVElnVE9XYU1kY3NBR2RYcEZiRVBzRFVNcjl5S0pudVlXVjBxdVZ5VldCNjA1V0ItUw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">骨粗鬆症</span>
+
+<span class="news-basis">対応：「骨粗鬆症」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNYUN1N1J0S1lXdE4xM0V6NzM5TzNxbTcxWVpGZ3ZtQzZfVHR3UXd6M1ZtVFpHWVJoa1FYdldnbmJucHNPb256b1FKbTNHeUVNbDBRa2trNTJNQk5PMkRaT3VNRWRoVWo4UWNOdjNQU1Q2MjRkVElnVE9XYU1kY3NBR2RYcEZiRVBzRFVNcjl5S0pudVlXVjBxdVZ5VldCNjA1V0ItUw?oc=5)
+
+---
 
 ### [女性アスリートの三主徴…エネルギー不足から無月経](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNnBfQjdYYV9YZHRyWm5JdnBSYmk1NUxIOURLRXZ2RzI5VTRaUEdZTlZmbFA0YVVwQmcxUXdxeFZBTnZ6VDJyS3RUWVRxbVB5ckJNWElBWExmaFMzM0paTjFvUmlueUFGOHhEN290X3RLeXJhTFVJYUdJTGcwZjZDdGZuVkI1YmRq?oc=5)
 

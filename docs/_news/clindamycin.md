@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Clindamycin に関する健康ニュース。予測適応症 6 件。"
 permalink: /news/clindamycin/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Clindamycin 関連ニュース
@@ -67,6 +67,16 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxQOC1ISUdUbFVsMVNVYWY3TENUNnpWWDhQOGt1QUxmUHk4R2RkOHhFU1VqeDU0YlpERHBFV3E4UUlFX1FPRUVBNTNrR3Q3ZS02M0ZUMnVlVzZiMWpCdzkyUUxhcVBHUENWZ1RtOG52dXpzeVRZcDMzMnRmalNDMHczWGNwZk8yRGRtQ2c?oc=5)
+
+---
+
+### [【女医のお部屋】マイコプラズマ肺炎・前編　高齢の方が感染するイメージですが圧倒的に多い世代は…](https://news.google.com/rss/articles/CBMib0FVX3lxTE9OUU5iRTBrRUR4RlppQjZtaGRyS2RTZi1wZjlQeUYwajFlejRiemxEbnBhNWpaaXJDcUhHNXFqNXUxZnpxN0dNamJGRzFFazgxaFFXZXlkQmlYVDZpdXMzdXEtQ1VxYjQ0ekx6ZjBVa9IBdEFVX3lxTFBLZm5UMGltSWtIZ3JsOEE3UFFJVE5Vd2RBZkY5U21XTFN1ZVpVcVdSRUtnb0NXQktjd3Z2anltNFYzTElxNzVIeUtLUGxfRUR2dkFHcE5sRGYxZ3VWSk43NS1jWWlzTlVQNjB2OEZBRjRvQUpw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
+
+出典: [Infoseek](https://news.google.com/rss/articles/CBMib0FVX3lxTE9OUU5iRTBrRUR4RlppQjZtaGRyS2RTZi1wZjlQeUYwajFlejRiemxEbnBhNWpaaXJDcUhHNXFqNXUxZnpxN0dNamJGRzFFazgxaFFXZXlkQmlYVDZpdXMzdXEtQ1VxYjQ0ekx6ZjBVa9IBdEFVX3lxTFBLZm5UMGltSWtIZ3JsOEE3UFFJVE5Vd2RBZkY5U21XTFN1ZVpVcVdSRUtnb0NXQktjd3Z2anltNFYzTElxNzVIeUtLUGxfRUR2dkFHcE5sRGYxZ3VWSk43NS1jWWlzTlVQNjB2OEZBRjRvQUpw?oc=5)
 
 ---
 
@@ -407,16 +417,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「気管支炎」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mR3E1eVhmRGplc2lyejlRWXF4REYyblpzLUpsUG11Qm4wR3pmUjA0dWZtRWdPVUE0WWN4dmIwM3YxcnAtVWczUDhVRnA0SlBtTExYZjRPX295VnZuOGc?oc=5)
-
----
-
-### [水痘は成人において肺炎や血液凝固障害を引き起こす可能性がある。](https://news.google.com/rss/articles/CBMikAFBVV95cUxQaTByckhBN2ZDYVAtSnRGYWZsbnZCNGJvWlg5OUhvN1ZWRV9UbzJIcEJVdEViblNVamhGZ1c3SW1YWUhHekVkaVdZRi1PN0IxRWhkeWJ3UDZBbnc4cDVsQ3pJLU5kWXRYU2Qxc3prS3RTWmVpLVZEaV9mVE0wWmI0VjNWMzR0bTdfcTdkVXZVMEI?oc=5)
-
-2026-11-30 <span class="news-indication-tag">肺炎</span>
-
-<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQaTByckhBN2ZDYVAtSnRGYWZsbnZCNGJvWlg5OUhvN1ZWRV9UbzJIcEJVdEViblNVamhGZ1c3SW1YWUhHekVkaVdZRi1PN0IxRWhkeWJ3UDZBbnc4cDVsQ3pJLU5kWXRYU2Qxc3prS3RTWmVpLVZEaV9mVE0wWmI0VjNWMzR0bTdfcTdkVXZVMEI?oc=5)
 
 ---
 

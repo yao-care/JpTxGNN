@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Granisetron に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/granisetron/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Granisetron 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Granisetron に関するニュースは？">
-<strong>Granisetron</strong> には現在 <strong>17 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Granisetron</strong> には現在 <strong>16 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/granisetron/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（17 件）
+## 関連ニュース（16 件）
 
 ### [医師はそれを一般的な結膜炎と誤診し、角膜潰瘍のリスクについて警告した。](https://news.google.com/rss/articles/CBMimAFBVV95cUxNZUVxSkY3R3lyOFVSVkNPU2U1UEIyTTNnMW1kd2l3Ylg4cDZFMWNBOVU5SDZkSHl4RzRJZHk5VFM1S0tEVThrVmhQeFUyMTV6ckxtSzNrUkhMZ1pzTzJjZDFOa2hFVmdoMzlmV0NMN3JER2ZVWmZVaV9TSXNIdnVZME1OaUM1MHlOSnViZGg4aF9vRnd0a0FCUg?oc=5)
 
@@ -201,16 +201,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">対応：「気管支炎」→ 予測適応症「気管支炎 (bronchitis)」（L5）</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mR3E1eVhmRGplc2lyejlRWXF4REYyblpzLUpsUG11Qm4wR3pmUjA0dWZtRWdPVUE0WWN4dmIwM3YxcnAtVWczUDhVRnA0SlBtTExYZjRPX295VnZuOGc?oc=5)
-
----
-
-### [「腫れ過ぎて心配」24歳誕生日にクインケ浮腫発症…〝瞼パンパン〟アイドル唐仁原伶に「さすがに可哀想すぎる」「少し休んでのサインかも」いたわる声 - 西スポWEB OTTO!](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1PR05Ka1FpR2gyaUtRUG5RUV9VdUd0NnU3UW1ZQWJRaExmTU92NExNWW9la3M4T1pUcnhjaEJ2alNLaktSWS1jQk4weFo1cXoxQlNMSzhuOUphbUtManBz?oc=5)
-
-2026-11-30 <span class="news-indication-tag">クインケ浮腫</span>
-
-<span class="news-basis">対応：「クインケ浮腫」→ 予測適応症「angioedema」（L5）</span>
-
-出典: [西スポWEB OTTO!](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1PR05Ka1FpR2gyaUtRUG5RUV9VdUd0NnU3UW1ZQWJRaExmTU92NExNWW9la3M4T1pUcnhjaEJ2alNLaktSWS1jQk4weFo1cXoxQlNMSzhuOUphbUtManBz?oc=5)
 
 ---
 

@@ -41,6 +41,14 @@ last_modified_at: 2026-12-30
 
 ---
 
+### [BRAHMAN・TOSHI-LOW、S状結腸がんを公表 近日中に切除手術 一定期間療養](https://news.google.com/rss/articles/CBMiekFVX3lxTE9sa1lwOWxWWkNJazB4R0dMQ0NqbjgybjdNaXpIWmQyN3hfTTJlVzhUQVhlNjlnLTh0ZzlHZ21JSUtGYmF5Y1F4YkhLNHVPUmk0dzRRamtfZ3hmVU1HWUdDcEtJR0VkdG12bjl0R0tsRThPR0VzVHM2Q0xB?oc=5)
+
+2026-12-29
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiekFVX3lxTE9sa1lwOWxWWkNJazB4R0dMQ0NqbjgybjdNaXpIWmQyN3hfTTJlVzhUQVhlNjlnLTh0ZzlHZ21JSUtGYmF5Y1F4YkhLNHVPUmk0dzRRamtfZ3hmVU1HWUdDcEtJR0VkdG12bjl0R0tsRThPR0VzVHM2Q0xB?oc=5)
+
+---
+
 ### [大腸がんは若い世代にも広がりを見せており、医師たちは見落としやすい兆候について警告を発している。](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMFI3bktlNDlEZ1ZtRXliVEg0eDcyZGI3eDRxdkVVRXNJei1XRnhyREwwUFplQjNoWWl4SVJDWnNtaEIxSm9TN1BNMkNKSnFfblhVVnhYb0hvZktaVTczcXZ4V2h1eUZjdG1CdXItWUdlMnc3NUcwWnhiU2xrbHZGdmhHOEcweGFjMWdrLVltYnc?oc=5)
 
 2026-12-29
@@ -422,14 +430,6 @@ last_modified_at: 2026-12-30
 2026-12-16
 
 出典: [山陽新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTFBLTmFUY2tyWVM3cm9vYVJKanBZbWh0WXRjVnZvN3JLTlVBVHcyUTFveWQwWWpmOTl0SlVnV1NpWWhBZWlJWkJxaXV1dmdXckNyQmRSRkRqQ3RBVllDM042MzRuV1V6ZDlmSXZ1VDdBQQ?oc=5)
-
----
-
-### [大腸がん手術公表のジャガー横田、プロレス復帰戦で自ら勝利「生き延びました」１０月内視鏡手術で除去ポリープが悪性腫瘍も早期発見で転移なし「運よかった」 (デイリースポーツ)](https://news.google.com/rss/articles/CBMijgFBVV95cUxNZHlmbXVuRWd0dzl0RUhHTU1tb0lnUDRqZmVNTEFObjJoSnhBelVBUFNFVXlkVVdXZjBkaHItTFlJWGZpa2NhczhLaVhoY1NXbGlLZTl0aXBfYUtIcG5ReTNRVEp0VkFpNkd5RGJTVTk3d1V2TEltLVlmcWVYVTZwQUc4RzUzVnh0RDljMU5n?oc=5)
-
-2026-12-16
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNZHlmbXVuRWd0dzl0RUhHTU1tb0lnUDRqZmVNTEFObjJoSnhBelVBUFNFVXlkVVdXZjBkaHItTFlJWGZpa2NhczhLaVhoY1NXbGlLZTl0aXBfYUtIcG5ReTNRVEp0VkFpNkd5RGJTVTk3d1V2TEltLVlmcWVYVTZwQUc4RzUzVnh0RDljMU5n?oc=5) · [デイリースポーツ](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LRnZrbS1DX1RlSFJwdkJYRjVaNEtKYnRjRlNmNERsU3o3M2NCSkJfcjFDdXFJNVItMVBPRjNSVndwVEJ2SnNJM1kySzNaWEtqemJ3Nmw5MGV5WVFYRFJYQ180SUpiX2c?oc=5)
 
 ---
 

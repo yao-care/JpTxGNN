@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="ユニコン錠１００　１００ｍｇ（選） に関するニュースは？">
-<strong>ユニコン錠１００　１００ｍｇ（選）</strong> には現在 <strong>23 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
+<strong>ユニコン錠１００　１００ｍｇ（選）</strong> には現在 <strong>24 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（23 件）
+## 関連ニュース（24 件）
+
+### [慢性閉塞性肺疾患（COPD）は、年間2兆6000億ベトナムドンの経済的負担を引き起こしている。](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRjlLM1dmMFQwRUtLTGluLUlBb3lBWHNxUGUtX2xENEQ3T1E1ZlRXUGx1ZEF0X3ZfV0FwNzZLMmdYS3Z5VFNRZ1Z6SEJwWXBrcFRCV1BMNnp1VG1QVmg2SE5BREtkUHVsVmFGNU8xR3FBSldyaFpHV21ySmxLenA3dEVJZVNaZ0ZHVmRJcFpKVkdtSkZ5cjBEamE2NzcxWTQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">慢性閉塞性肺疾患</span>
+
+<span class="news-basis">対応：「慢性閉塞性肺疾患」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRjlLM1dmMFQwRUtLTGluLUlBb3lBWHNxUGUtX2xENEQ3T1E1ZlRXUGx1ZEF0X3ZfV0FwNzZLMmdYS3Z5VFNRZ1Z6SEJwWXBrcFRCV1BMNnp1VG1QVmg2SE5BREtkUHVsVmFGNU8xR3FBSldyaFpHV21ySmxLenA3dEVJZVNaZ0ZHVmRJcFpKVkdtSkZ5cjBEamE2NzcxWTQ?oc=5)
+
+---
 
 ### [ベルリンの名門クラブBerghain (ベルクハイン) でプレイされた曲を来場者の投稿から集めたトラックIDのアーカイブ「Klubnacht ID (クループナハト・アイディー) 」が公開](https://news.google.com/rss/articles/CBMiV0FVX3lxTE82bjAzQ0s0SHNObDI4RElGV0M5X1h5TXRZTFNkQlRZNmlPSTliTkhmRnA5X280eGhmQW9HTVBjcGlfOEk0SHozYlkzeXdKV3cyZ2szSnBDbw?oc=5)
 

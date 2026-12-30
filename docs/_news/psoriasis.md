@@ -3,9 +3,9 @@ layout: default
 title: "乾癬 (psoriasis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "乾癬 (psoriasis) に関する健康ニュース。ニュース 4 件、関連医薬品 5 件。"
+description: "乾癬 (psoriasis) に関する健康ニュース。ニュース 6 件、関連医薬品 5 件。"
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # 乾癬 (psoriasis) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="乾癬 (psoriasis) に関するニュースは？">
-<strong>乾癬 (psoriasis)</strong> には現在 <strong>4 件</strong>の関連ニュースと 5 件の関連医薬品があります。
+<strong>乾癬 (psoriasis)</strong> には現在 <strong>6 件</strong>の関連ニュースと 5 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -34,13 +34,29 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## 関連ニュース（4 件）
+## 関連ニュース（6 件）
+
+### [乾癬患者へ、「もう少し良くしたい」を医師に伝えて](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ONUN0a0dOWWI3Y2ZiNVF0Z3Rndk8xcExLRGJsVkhINVFfaDZBelV2b2ZjcHYxUlBhMk5HSkpVdFNJYTBVeWhuZkpZSQ?oc=5)
+
+2026-12-27
+
+出典: [時事メディカル](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ONUN0a0dOWWI3Y2ZiNVF0Z3Rndk8xcExLRGJsVkhINVFfaDZBelV2b2ZjcHYxUlBhMk5HSkpVdFNJYTBVeWhuZkpZSQ?oc=5)
+
+---
 
 ### [鈴木おさむ、約20年妻に髪を切ってもらった理由を告白 - 頭皮の乾癬と向き合った経験語る - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9CdVRtbTM0WDdDT2thZ2did1kwb01hY3dFQTJ6LUpzaWczLVRDU0ZaSEZ3U0FLQ21BeVZ6ZjAxVmFDN3ZBWXdtSF91WllGZXFCVW5RalVwcURYTzdnZ1VUX245Wmc5MDZVZVRKNGtn?oc=5)
 
 2026-12-24
 
-出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9CdVRtbTM0WDdDT2thZ2did1kwb01hY3dFQTJ6LUpzaWczLVRDU0ZaSEZ3U0FLQ21BeVZ6ZjAxVmFDN3ZBWXdtSF91WllGZXFCVW5RalVwcURYTzdnZ1VUX245Wmc5MDZVZVRKNGtn?oc=5)
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9CdVRtbTM0WDdDT2thZ2did1kwb01hY3dFQTJ6LUpzaWczLVRDU0ZaSEZ3U0FLQ21BeVZ6ZjAxVmFDN3ZBWXdtSF91WllGZXFCVW5RalVwcURYTzdnZ1VUX245Wmc5MDZVZVRKNGtn?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfOFlNR2ZCdVFBUDdKQW8tc3IyRlRqUmpURVpORDdHZzVaU211cmRUUW9mYjBXYmpIb1FtZ3lySVdSeGtNdXFIVmNrZUtNRWtwTjZmTmRKUHF1eEhhSjg0?oc=5)
+
+---
+
+### [20年間、乾癬に悩まされてきた鈴木おさむさん「人にうつる病気ではない」　当事者として語る偏見と誤解のない未来　治療は大きく進化](https://news.google.com/rss/articles/CBMijgFBVV95cUxNV0V2TktOVlg1MFkyNGRWVjBFT2VCSmU4TDE2aU1NZVB6TzV1RWhJRWF3bHBleGNwLXE5aHNMc0UzS3NMb3lDTWt0TXVVVUdsa1Z5ak9UcjF2bGVQaGk2MmtESkxMNlVVSmtCWVplV2RGendmUjY2Ulh2RXBGQ1dzaExocmp4dFJEUkNNX3Nn0gGKAUFVX3lxTE9RUUlxR2lXLWRjUF84SkN4NlEwZl94eU1ESDNEdV9Ibk9ncEFmendkd3JEZXB6VWd1akR0dGVfNVRBUzNPeVJnRkFGUEhXd2pfR2c4Vk02bVFqMS1GMkhOWEJzZUY0RU1FYlZvdHAtb1daVE9LSzJjVWRINUdXU21wdkVzNklGRmgzZw?oc=5)
+
+2026-12-23
+
+出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNV0V2TktOVlg1MFkyNGRWVjBFT2VCSmU4TDE2aU1NZVB6TzV1RWhJRWF3bHBleGNwLXE5aHNMc0UzS3NMb3lDTWt0TXVVVUdsa1Z5ak9UcjF2bGVQaGk2MmtESkxMNlVVSmtCWVplV2RGendmUjY2Ulh2RXBGQ1dzaExocmp4dFJEUkNNX3Nn0gGKAUFVX3lxTE9RUUlxR2lXLWRjUF84SkN4NlEwZl94eU1ESDNEdV9Ibk9ncEFmendkd3JEZXB6VWd1akR0dGVfNVRBUzNPeVJnRkFGUEhXd2pfR2c4Vk02bVFqMS1GMkhOWEJzZUY0RU1FYlZvdHAtb1daVE9LSzJjVWRINUdXU21wdkVzNklGRmgzZw?oc=5)
 
 ---
 
