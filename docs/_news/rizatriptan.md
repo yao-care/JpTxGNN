@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Rizatriptan に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/rizatriptan/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Rizatriptan 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Rizatriptan に関するニュースは？">
-<strong>Rizatriptan</strong> には現在 <strong>16 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>Rizatriptan</strong> には現在 <strong>15 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/rizatriptan/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（16 件）
+## 関連ニュース（15 件）
 
 ### [「健康ジャーナル」Vol.13 片頭痛 福島赤十字病院脳神経内科部 主任部長 中村耕一郎先生](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mYVlJTlp5VGN1T2ZKenlCczgxVi16ZXVycUMzSDk0SEJpMFNlMzJHazR1RVZaYTdYTVJxS1g1MEZSTW11UXlKU3hDRzhfSDBaV1FoVk10dXFRcjdMYkRvcXU0OHFXdnVP?oc=5)
 
@@ -182,16 +182,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">対応：「片頭痛」→ 既存の適応症</span>
 
 出典: [JBpress](https://news.google.com/rss/articles/CBMiVkFVX3lxTE43QWdaWlBWaXl6NUQzcVVqREhHdUViQUJYeG1XU0ZzLWx1UDNXRFdxNXJqVjlzQzRXd1hKVEY0bks4OFpYZmdldkdTWGlHejNoZGt4aTJ3?oc=5)
-
----
-
-### [男性は、視界がぼやけたり頭痛がしたりする症状が現れた後、下垂体腫瘍を発見した。](https://news.google.com/rss/articles/CBMilwFBVV95cUxQT1R2c1MxTlJBUDZScDFDa1hzWDVLUEZJS3oxWW03cTFJS3J0czBKNl82WjlaRmlESVpxTTR0WDE4cWlhRUlDZzV1VmNFWDEyRk5ORDRCck83Nkw5SnU4VGZneDNManZqRzBkT0lDaHVUbklIWFBnYzBjZW84dHJtRjVqRXJlbjFTTU5SUzdiVEItX1hFN29j?oc=5)
-
-2026-12-01 <span class="news-indication-tag">腫瘍</span> <span class="news-indication-tag">頭痛</span>
-
-<span class="news-basis">対応：「頭痛」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQT1R2c1MxTlJBUDZScDFDa1hzWDVLUEZJS3oxWW03cTFJS3J0czBKNl82WjlaRmlESVpxTTR0WDE4cWlhRUlDZzV1VmNFWDEyRk5ORDRCck83Nkw5SnU4VGZneDNManZqRzBkT0lDaHVUbklIWFBnYzBjZW84dHJtRjVqRXJlbjFTTU5SUzdiVEItX1hFN29j?oc=5)
 
 ---
 

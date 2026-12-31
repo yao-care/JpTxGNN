@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Clonazepam に関する健康ニュース。予測適応症 3 件。"
 permalink: /news/clonazepam/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Clonazepam 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Clonazepam に関するニュースは？">
-<strong>Clonazepam</strong> には現在 <strong>40 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
+<strong>Clonazepam</strong> には現在 <strong>42 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/clonazepam/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（40 件）
+## 関連ニュース（42 件）
+
+### [「脚に虫が這っている」子どもにもある「むずむず脚症候群」 成長痛との違いを小児科医が説明 (NBC長崎放送)](https://news.google.com/rss/articles/CBMijgFBVV95cUxOanRWdDh3VmM5Ym1OdU9hOTRiUEtsUmMtMUh0cVVTUVZINzVrWFU2VEVZS1dkMENOdlJEZjJyTjJJTENHNER4M19tbnFfelBrZDlkeW5SNE1NR1pEemhnZENZNGhqU1BDbldqX1pFU3QxX3pFMUpUX09jX2xUY2kzVTVEWkxtZm9NcnNjSTJn?oc=5)
+
+2026-12-29 <span class="news-indication-tag">むずむず脚症候群</span>
+
+<span class="news-basis">対応：「むずむず脚症候群」→ 予測適応症「むずむず脚症候群 (restless legs syndrome)」（L3）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOanRWdDh3VmM5Ym1OdU9hOTRiUEtsUmMtMUh0cVVTUVZINzVrWFU2VEVZS1dkMENOdlJEZjJyTjJJTENHNER4M19tbnFfelBrZDlkeW5SNE1NR1pEemhnZENZNGhqU1BDbldqX1pFU3QxX3pFMUpUX09jX2xUY2kzVTVEWkxtZm9NcnNjSTJn?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9abjVyV1hyNnBmY3Bjdi1kNFFvMXdReklLajZGVDVzX0JIN3FYeFRyLXE2eUxlTTZPQzB6ak9mSXZPSl9ZeXQtMHQ2ek5TMlpYSEpkN2U2QjRJMnd2dkx5Vk5ZYnV1YUxKaUkzTjRrYzJxWEhCbkxkbC1qb0JsbzA?oc=5) · [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDbnRuRHpWa0wtMmZPYXEyaDUwTHZDRU9aRF9icVlfY3pHQXJkMFVRMWVuVW44QUcyLUMzcS1sVXhJeDJGaHNoU3hYTkJULWw2Tkk5dF9hbnROVXlCMWRzQkMtbw?oc=5) · [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiYEFVX3lxTE12TEJfbFdFRGVuZXZZcW9Sa1R0ekFEU1ZPYWVvNG1PclRnVk5OaUZLUzFFVXI5YjFJa05GM3A3NzN1eEUwclhjelc0U3V4T2VJdkE0SkQtY2FnQ05nc3BfRA?oc=5)
+
+---
 
 ### [ニトリのマットレスで長年の不眠症が解決 (2026年12月27日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE16cy1HVm5Dazg1YmZ0NTQyS1lUcDZzVjJFeXQzVmJZWXR6UnUtblRiVzd0MExscXRFTmJNeDd3YXlZQTB3OE10RU9tSElVNlZKb0hYcGNZTXBjM2pqNnc?oc=5)
 
@@ -74,6 +84,16 @@ last_modified_at: 2026-12-30
 <span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L5）</span>
 
 出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1iRHVlbG9ya2l4TWx1Yk5FbE9xY2V5TzBFSDQ2Ynd6c09JSUNFanRhei1XX2ZXUVpSc3hTdnRYQkpyc1hIc3lDQXgwRTlOeFhNc3FPQXFnTWJrZm9BLTlxcHExbTlrcDJkSXZObHF3?oc=5)
+
+---
+
+### [睡眠障害治療市場―2026年～2034年の世界市場規模、シェア、動向および成長に関するレポート](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XVFFtSGZuNUhJUjZiYkxwYVlGWUVoUXlDTWd4VlAyM0RSU3Z4bXVURFFONjZhTFNHcTdHLURicFlIX0wyaXJoUFQtcWstREk?oc=5)
+
+2026-12-25 <span class="news-indication-tag">睡眠障害</span>
+
+<span class="news-basis">対応：「睡眠障害」→ 予測適応症「不眠症 (insomnia (disease))」（L5）</span>
+
+出典: [Newscast.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XVFFtSGZuNUhJUjZiYkxwYVlGWUVoUXlDTWd4VlAyM0RSU3Z4bXVURFFONjZhTFNHcTdHLURicFlIX0wyaXJoUFQtcWstREk?oc=5)
 
 ---
 

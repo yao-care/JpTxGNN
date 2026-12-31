@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Fluorouracil に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/fluorouracil/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Fluorouracil 関連ニュース
@@ -44,6 +44,26 @@ last_modified_at: 2026-12-30
 
 ## 関連ニュース（50 件）
 
+### [【闘病】ドナーは弟に決まったのに…『肝臓がん』の生体肝移植は手術3日前に肺転移で中止(メディカルドック)](https://news.yahoo.co.jp/articles/f844ae58d373ec5f5462ef751d458567a89cf0cf?source=rss)
+
+2026-12-31 <span class="news-indication-tag">肝臓がん</span>
+
+<span class="news-basis">対応：「肝臓がん」→ 予測適応症「liver sarcoma」（L5）</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/f844ae58d373ec5f5462ef751d458567a89cf0cf?source=rss)
+
+---
+
+### [罹患率全国2位なのにワクチン接種率ワースト 子宮頸がん予防策に取り組む沖縄の医療現場（FNNプライムオンライン）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1VTGJ0d0VxVWJzNVI2YVVpMFZxVWtOdkR1QjNNNWw3bTBRRmdCX0xjYWdXdy1GOTM0RDRsajRhZDVoX0UwVWdzbENUU09TMDNpeWVMNFNSdHNQRG5uNlJCS1lZQ0pPd19LNi1qV3pvQktQRkFLSVA3dEdVUDJFLUE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">子宮頸がん</span>
+
+<span class="news-basis">対応：「子宮頸がん」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1VTGJ0d0VxVWJzNVI2YVVpMFZxVWtOdkR1QjNNNWw3bTBRRmdCX0xjYWdXdy1GOTM0RDRsajRhZDVoX0UwVWdzbENUU09TMDNpeWVMNFNSdHNQRG5uNlJCS1lZQ0pPd19LNi1qV3pvQktQRkFLSVA3dEdVUDJFLUE?oc=5)
+
+---
+
 ### [肝臓がんを克服したと思ったのに…シム・グォノ、健康診断で肝硬変の所見](https://news.google.com/rss/articles/CBMiVEFVX3lxTE82SXJuWDNLSXROTVY5Tm5HYk5DV3I3NkhOanhrTW0yRzBtLW4zT185dXg1YnJhZm42MkxDMUswRTdPdmRuY0xFTGdBY2luVHphbWI1OA?oc=5)
 
 2026-12-30 <span class="news-indication-tag">肝臓がん</span> <span class="news-indication-tag">肝硬変</span>
@@ -51,6 +71,16 @@ last_modified_at: 2026-12-30
 <span class="news-basis">対応：「肝臓がん」→ 予測適応症「liver sarcoma」（L5）</span>
 
 出典: [매일경제](https://news.google.com/rss/articles/CBMiVEFVX3lxTE82SXJuWDNLSXROTVY5Tm5HYk5DV3I3NkhOanhrTW0yRzBtLW4zT185dXg1YnJhZm42MkxDMUswRTdPdmRuY0xFTGdBY2luVHphbWI1OA?oc=5)
+
+---
+
+### [乳がんのCDK4/6阻害薬が効かなくなる仕組み｜ERK阻害薬をマウスで検証](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lZThtaHpoQjhON01tTTZYTHJxX3lQalZVTFZleVJxRk9nUE1IR1hQWTJZeXpCRVhzcVBhZURoTmZmckZWWFVNRVJJMUVnUWliTXRBZDVXbzk1QzFRb01R?oc=5)
+
+2026-12-30 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [innovaTopia](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lZThtaHpoQjhON01tTTZYTHJxX3lQalZVTFZleVJxRk9nUE1IR1hQWTJZeXpCRVhzcVBhZURoTmZmckZWWFVNRVJJMUVnUWliTXRBZDVXbzk1QzFRb01R?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [ハナソネ](https://news.google.com/rss/articles/CBMidEFVX3lxTE1USkVRREUySmVMSW1RemE0MkxILUtFdFZMcnhPeDdidjVpWVQ1MkprMGpZR0d4Sm9mY0dabFJ2TjA4SERtMHJWamxvaTR1VWZiU1JmemRMZFNwVjAzMzY1X0R4NDk1ZmxtVnY5NDRKT1l3V1NG?oc=5)
-
----
-
-### [乳がん検診へ行こう！ : ブログ : しのうち幸代 つくば市議会議員 公式ホームページ](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQamNtM1RpYjBZaTJGbkIySGkwMmd4NnFzaWF6NFRRV0pucnBmQkNVOGFvQTVndi1LNzFqaU92OHZzWkVqTjhwWkRCM0pSdFBTQjhaMDBBR2tjSkk1TWs2NS1xQ09YUGctWGJ3Vi0zNk1RUWpPeFJVbHZ2aHJRUVhaVUo5MVpkOUVjeC1BNnlNeEd2dG4tdUdIZTNYVzFmRlVsM1RhQXd2cGJPbUplZ29qb1dqcGJuNXBZaWhVVF84eE4wUER2RGhEcU9Za1FTak5tZGtOSEZ0Um92bDlmQUs3bzdjYlpVb0xEQXNF?oc=5)
-
-2026-12-24 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [公明党](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQamNtM1RpYjBZaTJGbkIySGkwMmd4NnFzaWF6NFRRV0pucnBmQkNVOGFvQTVndi1LNzFqaU92OHZzWkVqTjhwWkRCM0pSdFBTQjhaMDBBR2tjSkk1TWs2NS1xQ09YUGctWGJ3Vi0zNk1RUWpPeFJVbHZ2aHJRUVhaVUo5MVpkOUVjeC1BNnlNeEd2dG4tdUdIZTNYVzFmRlVsM1RhQXd2cGJPbUplZ29qb1dqcGJuNXBZaWhVVF84eE4wUER2RGhEcU9Za1FTak5tZGtOSEZ0Um92bDlmQUs3bzdjYlpVb0xEQXNF?oc=5)
-
----
-
-### [乳がん対策プログラムへの物資・機材の寄贈に対する感謝状 - Ministerio de Relaciones Exteriores de Cuba](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOXoxQXJpREc5MVQwRWFfcmZXOGdCS051T25lTng2ZERkeEE1ZVViNFgtOWtKdnZEclZuVmVHVGVpN3dSOUlwZ1VuM1pib3JuZ2NnVm5XSFZSaEFwOHNNdTJSa3Buai1XLXh0b1lBNHRUX2hjS3ZCMHc4OWk0dE9pVm1LbWxSdzZtQzljLThHZUFzNG1LVkYzd3U4M2VWT21mejY2a1lma2NGODBYUEdvQ1FORXAyakUt?oc=5)
-
-2026-12-24 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [Ministerio de Relaciones Exteriores de Cuba](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOXoxQXJpREc5MVQwRWFfcmZXOGdCS051T25lTng2ZERkeEE1ZVViNFgtOWtKdnZEclZuVmVHVGVpN3dSOUlwZ1VuM1pib3JuZ2NnVm5XSFZSaEFwOHNNdTJSa3Buai1XLXh0b1lBNHRUX2hjS3ZCMHc4OWk0dE9pVm1LbWxSdzZtQzljLThHZUFzNG1LVkYzd3U4M2VWT21mejY2a1lma2NGODBYUEdvQ1FORXAyakUt?oc=5)
-
----
-
-### [乳房切らない乳がん治療例を報告 “マイブレスト、マイチョイス”尊重 江戸川病院](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RRXMzYWlsWC1veGoxajZsQmw1b05PLUJyeWVjdVlpQlVlUEJzelg0Q3NuNWxzdnlVdmFkam5ndTlmU2gzYWxSVWxGbUcxWkhJSklFZ0dNU3pKT1k3NjRv?oc=5)
-
-2026-12-24 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RRXMzYWlsWC1veGoxajZsQmw1b05PLUJyeWVjdVlpQlVlUEJzelg0Q3NuNWxzdnlVdmFkam5ndTlmU2gzYWxSVWxGbUcxWkhJSklFZ0dNU3pKT1k3NjRv?oc=5)
 
 ---
 

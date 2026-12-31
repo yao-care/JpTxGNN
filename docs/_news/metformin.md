@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "メホビル配合錠ＨＤ「トーワ」 に関する健康ニュース。予測適応症 5 件。"
 permalink: /news/metformin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # メホビル配合錠ＨＤ「トーワ」 関連ニュース
@@ -111,9 +111,9 @@ last_modified_at: 2026-12-30
 
 ### [研究によると、これら3つの習慣を組み合わせることで、2型糖尿病のリスクを31%削減できることが示されている。](https://news.google.com/rss/articles/CBMinwFBVV95cUxPcFZodTU3Qm1raE9RSndpcWJmS1ZZRnFIZV9Gb1NzWlZQWkstNHFGMWVEZ2x6Zzl4bk5hTlRuTFI5YXhtQUpMZ2ktYzFmWFV2T0hjNWRjX1dqY05RQ1Z1Ym1XUEwxN3lNakpGNzl1YW5ZRmFmc21sUVlIZGxxb2hXRnpfdmpCSWswUUJMWUFqVTFEZktLc2R1bmtfTlZhY00?oc=5)
 
-2026-12-26 <span class="news-indication-tag">2型糖尿病</span>
+2026-12-26 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">2型糖尿病</span>
 
-<span class="news-basis">対応：「2型糖尿病」→ 既存の適応症</span>
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症；「2型糖尿病」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPcFZodTU3Qm1raE9RSndpcWJmS1ZZRnFIZV9Gb1NzWlZQWkstNHFGMWVEZ2x6Zzl4bk5hTlRuTFI5YXhtQUpMZ2ktYzFmWFV2T0hjNWRjX1dqY05RQ1Z1Ym1XUEwxN3lNakpGNzl1YW5ZRmFmc21sUVlIZGxxb2hXRnpfdmpCSWswUUJMWUFqVTFEZktLc2R1bmtfTlZhY00?oc=5)
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Miglitol に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/miglitol/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Miglitol 関連ニュース
@@ -90,6 +90,16 @@ last_modified_at: 2026-12-30
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [メディカルドック](https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xWGQxYTRleXFvZ0NIbFZxMW9mYnlHaWFJRU9NVWRhVElybFN4TWZIVFcyZjZMRm93TldDMk1BbHVodVZ2ZldOTFRaeWhoeHNXWkE1bjVFRjZ0OGpv?oc=5)
+
+---
+
+### [研究によると、これら3つの習慣を組み合わせることで、2型糖尿病のリスクを31%削減できることが示されている。](https://news.google.com/rss/articles/CBMinwFBVV95cUxPcFZodTU3Qm1raE9RSndpcWJmS1ZZRnFIZV9Gb1NzWlZQWkstNHFGMWVEZ2x6Zzl4bk5hTlRuTFI5YXhtQUpMZ2ktYzFmWFV2T0hjNWRjX1dqY05RQ1Z1Ym1XUEwxN3lNakpGNzl1YW5ZRmFmc21sUVlIZGxxb2hXRnpfdmpCSWswUUJMWUFqVTFEZktLc2R1bmtfTlZhY00?oc=5)
+
+2026-12-26 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">2型糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPcFZodTU3Qm1raE9RSndpcWJmS1ZZRnFIZV9Gb1NzWlZQWkstNHFGMWVEZ2x6Zzl4bk5hTlRuTFI5YXhtQUpMZ2ktYzFmWFV2T0hjNWRjX1dqY05RQ1Z1Ym1XUEwxN3lNakpGNzl1YW5ZRmFmc21sUVlIZGxxb2hXRnpfdmpCSWswUUJMWUFqVTFEZktLc2R1bmtfTlZhY00?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [糖尿病リソースガイド](https://news.google.com/rss/articles/CBMia0FVX3lxTE9KUGRSbDRkWW9acUdCd25Kd3NyLXZRRGVGOXliUW5UdVM1bF9lVzh5bUZOZEJCdEtuM0EzM0RsSjRnY0FmVVVCUWVHa3czdkNDam1qUlZLVjVJR2ZvX0JweTFNQXozQ0xsY09n?oc=5)
-
----
-
-### [「緩徐進行1型糖尿病」で注意すべき“3大合併症”！『症状』と予防のポイント【医師監修】](https://news.google.com/rss/articles/CBMiX0FVX3lxTE02b1dySXpSaXRBZzZ3dUx0MWFLQ3lnVmM5LTdLTUhZRHFOaVRlaWdtYjZNUnJJMjhGSDhCdmhkMU9CcmNaMjV3V1FFbWV6a2pPZ3ltQ3hEeWNEbkxpaV9N?oc=5)
-
-2026-12-07 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE02b1dySXpSaXRBZzZ3dUx0MWFLQ3lnVmM5LTdLTUhZRHFOaVRlaWdtYjZNUnJJMjhGSDhCdmhkMU9CcmNaMjV3V1FFbWV6a2pPZ3ltQ3hEeWNEbkxpaV9N?oc=5)
 
 ---
 

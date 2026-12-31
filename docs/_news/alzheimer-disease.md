@@ -3,9 +3,9 @@ layout: default
 title: "アルツハイマー病 (Alzheimer disease) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "アルツハイマー病 (Alzheimer disease) に関する健康ニュース。ニュース 17 件、関連医薬品 1 件。"
+description: "アルツハイマー病 (Alzheimer disease) に関する健康ニュース。ニュース 22 件、関連医薬品 1 件。"
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # アルツハイマー病 (Alzheimer disease) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="アルツハイマー病 (Alzheimer disease) に関するニュースは？">
-<strong>アルツハイマー病 (Alzheimer disease)</strong> には現在 <strong>17 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>アルツハイマー病 (Alzheimer disease)</strong> には現在 <strong>22 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,47 @@ last_modified_at: 2026-12-29
 </ul>
 </div>
 
-## 関連ニュース（17 件）
+## 関連ニュース（22 件）
+
+### [脳波の振動が0.1秒先を予測する 千葉工大が発見したアルツハイマー病解明の鍵 - Forbes JAPAN](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yWVFHdVdRRmpWQUpRUTg1VWhhVDVQbkh2a29UWTREMFlxVXA4NjZGQ2lDTk5sYkhhOEY5bXRmZW1uV3I4ZmZfcTNVdTk0Z0dOM0hxSVg3dk0wZw?oc=5)
+
+2026-12-31
+
+出典: [Forbes JAPAN](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yWVFHdVdRRmpWQUpRUTg1VWhhVDVQbkh2a29UWTREMFlxVXA4NjZGQ2lDTk5sYkhhOEY5bXRmZW1uV3I4ZmZfcTNVdTk0Z0dOM0hxSVg3dk0wZw?oc=5)
+
+---
+
+### [手の位置を把握する能力の低下、アルツハイマー病の早期兆候か](https://news.google.com/rss/articles/CBMiWkFVX3lxTE10LUdkLVpRNDlOLXg2ZHpIWTlsVXlEdHhUU05RR2VjRndxRUFxdjVJWGd4TnN0ZzU5VWZpMVlfUmt3b1ZhU29TZUlESGN2cWthMC14ZVgxZ2xFZw?oc=5)
+
+2026-12-30
+
+出典: [CareNet.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE10LUdkLVpRNDlOLXg2ZHpIWTlsVXlEdHhUU05RR2VjRndxRUFxdjVJWGd4TnN0ZzU5VWZpMVlfUmt3b1ZhU29TZUlESGN2cWthMC14ZVgxZ2xFZw?oc=5)
+
+---
+
+### [ティム・チョン氏：ヒトアルツハイマー病のタウシードがマウスのタンパク質構造を書き換えるが、マウスは健康なまま - BigGo ファイナンス](https://news.google.com/rss/articles/CBMiWkFVX3lxTE03cU0wWUtqOUtIWWZ4bXlRZ2d5cG9jLXJyUWRXLU5YRUhaS1hkLXpvSld6cUNkOVBpd1dYcHBodkRfeHRWdzhHUFBsZUFURWx6N0pOd3hLTU1zQQ?oc=5)
+
+2026-12-30
+
+出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMiWkFVX3lxTE03cU0wWUtqOUtIWWZ4bXlRZ2d5cG9jLXJyUWRXLU5YRUhaS1hkLXpvSld6cUNkOVBpd1dYcHBodkRfeHRWdzhHUFBsZUFURWx6N0pOd3hLTU1zQQ?oc=5)
+
+---
+
+### [バイオジェン（BIIB）の国内アルツハイマー病治療薬発売に対し、投資家はどのように反応しているか - Simply Wall St](https://news.google.com/rss/articles/CBMioAFBVV95cUxNcXNzTWo3U3JXOEY0NmxSV3VNM3dud05zUWZmaWxtQzI1QlFYQWdGZFpMUnIwNk5COWw2b3lReExlZ1B4NFBOOWRaQ2tKWEQ0RTZBcTZDM1E0cWVWSldlSVpQM182TWFkUVJDakFNckQ2cU9MdzJEQ1RCOXFyb3V1Nkk3QnV2ZXJvOVlSSmZJOERibEhCTmYwYm5nNzhxdjRl0gGmAUFVX3lxTE1jckM4dEt1RHE3UGo1S0R3Q1hyM1kyc1VESXVfMjFPMXZDM1l1akk0ZTZ5R3IyLTJyMFVtVk5KODhjcXhGUk1OR2hXRHVaTHlyd3I0cDFPYjhQb0thYmdoLS12ODBrT1ZGS1g2b0FZeEJVQlpmYkNYaFE1bVQya0M2MllVZjhvSENfRGdrMW9fNGFYVnlicTc2Y1RvbkluVl9aMGUtU1E?oc=5)
+
+2026-12-29
+
+出典: [Simply Wall St](https://news.google.com/rss/articles/CBMioAFBVV95cUxNcXNzTWo3U3JXOEY0NmxSV3VNM3dud05zUWZmaWxtQzI1QlFYQWdGZFpMUnIwNk5COWw2b3lReExlZ1B4NFBOOWRaQ2tKWEQ0RTZBcTZDM1E0cWVWSldlSVpQM182TWFkUVJDakFNckQ2cU9MdzJEQ1RCOXFyb3V1Nkk3QnV2ZXJvOVlSSmZJOERibEhCTmYwYm5nNzhxdjRl0gGmAUFVX3lxTE1jckM4dEt1RHE3UGo1S0R3Q1hyM1kyc1VESXVfMjFPMXZDM1l1akk0ZTZ5R3IyLTJyMFVtVk5KODhjcXhGUk1OR2hXRHVaTHlyd3I0cDFPYjhQb0thYmdoLS12ODBrT1ZGS1g2b0FZeEJVQlpmYkNYaFE1bVQya0M2MllVZjhvSENfRGdrMW9fNGFYVnlicTc2Y1RvbkluVl9aMGUtU1E?oc=5)
+
+---
+
+### [【きょうから】イ・ソンミン、アルツハイマー病を宣告された“敏腕弁護士”に イ・ジュノと世代を超えた絆も… 韓国ドラマ『記憶～愛する人へ～』放送スタート＜キャスト・あらすじ＞](https://news.google.com/rss/articles/CBMiywFBVV95cUxNUURhSmxRTEt3eFdFOVZaRlpOQlN5bFVDQW5QSHl0c2pmRURIWFIzd1pOeEtpaDZ1aWpFOEVlRUFwV2I5Qkx6Y2thQmVRU2Z1QU9INjZoTG1kZzVVVmo2TkZ5MTVFWld1RUxXcmVjenpKZ0RfVFBaRk1UdUFKaXgydUUzZWtiMFMtdmlkd0I5X2pCT3dLREd1WWVzYVJQcVhqTDRBcW1rZm1BdXQ5UW1rRHFyUlRPQlN1YUlET1NLOUw1dndJMHY3VndkVQ?oc=5)
+
+2026-12-29
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiywFBVV95cUxNUURhSmxRTEt3eFdFOVZaRlpOQlN5bFVDQW5QSHl0c2pmRURIWFIzd1pOeEtpaDZ1aWpFOEVlRUFwV2I5Qkx6Y2thQmVRU2Z1QU9INjZoTG1kZzVVVmo2TkZ5MTVFWld1RUxXcmVjenpKZ0RfVFBaRk1UdUFKaXgydUUzZWtiMFMtdmlkd0I5X2pCT3dLREd1WWVzYVJQcVhqTDRBcW1rZm1BdXQ5UW1rRHFyUlRPQlN1YUlET1NLOUw1dndJMHY3VndkVQ?oc=5)
+
+---
 
 ### [アルツハイマー病に伴う認知症市場―2026年～2034年の世界市場規模、シェア、動向および成長に関するレポート](https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1RjIwalcyX0JMWkRWNDhQVGZVQk5fLXBBbktqaVhmRGhZRUVKYVFBaTBZZy1JanA1dFBiTzNBYmNTV1Z3Z3Npa2toTTZsTWs?oc=5)
 

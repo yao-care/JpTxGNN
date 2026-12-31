@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ニューロタン錠５０ｍｇ（選） に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/losartan/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # ニューロタン錠５０ｍｇ（選） 関連ニュース
@@ -158,6 +158,16 @@ last_modified_at: 2026-12-30
 <span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQm1nOHN4MnZ1Q0stdEFQZ1NtT3RUZkZRYkNGUFRKX1FFNnhaS3R2bjFicnRjd3lMTnFXY3htRFIycF9HYS0wRGJ5UFdrRXQ0ZVZLQkRGVDFydFlUc0lNX0tDUGpxaG5RSzlUYU9OOUpvWWctcFlGd0ZmZVlDWm82MnBnd0w4cGdL?oc=5)
+
+---
+
+### [研究によると、これら3つの習慣を組み合わせることで、2型糖尿病のリスクを31%削減できることが示されている。](https://news.google.com/rss/articles/CBMinwFBVV95cUxPcFZodTU3Qm1raE9RSndpcWJmS1ZZRnFIZV9Gb1NzWlZQWkstNHFGMWVEZ2x6Zzl4bk5hTlRuTFI5YXhtQUpMZ2ktYzFmWFV2T0hjNWRjX1dqY05RQ1Z1Ym1XUEwxN3lNakpGNzl1YW5ZRmFmc21sUVlIZGxxb2hXRnpfdmpCSWswUUJMWUFqVTFEZktLc2R1bmtfTlZhY00?oc=5)
+
+2026-12-26 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">2型糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPcFZodTU3Qm1raE9RSndpcWJmS1ZZRnFIZV9Gb1NzWlZQWkstNHFGMWVEZ2x6Zzl4bk5hTlRuTFI5YXhtQUpMZ2ktYzFmWFV2T0hjNWRjX1dqY05RQ1Z1Ym1XUEwxN3lNakpGNzl1YW5ZRmFmc21sUVlIZGxxb2hXRnpfdmpCSWswUUJMWUFqVTFEZktLc2R1bmtfTlZhY00?oc=5)
 
 ---
 
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxPbFhLUFBaUzNMTjNJM21sbkNaVjhRYW96WWJQb3oxNlpISjhaSVhzNGpSMDhPX1dwcWdyTUlULUNuUmlaaml4dGNIUF8tUXdlcXF6ZG5nNlk1VndBUm9pNlE0Q05xb3Y3SkdrQ2t2UUZYVXlEYmFwZ29TLVozeV9LVE9KUVQ4WnhLYTNnSEJIdThNM2N3Yk90R192emxpajFrVDlXM2ViOHRGYzU3SGRfcA?oc=5)
-
----
-
-### [メタボ健診の網から漏れる肥満症 女性では約6割がメタボ“非該当”(メディカルドック)](https://news.yahoo.co.jp/articles/b564b8ba4cc8b7c91944e83a3e3f3ab01843ebf6?source=rss)
-
-2026-12-11 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「高血圧」→ 既存の適応症；「糖尿病」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/b564b8ba4cc8b7c91944e83a3e3f3ab01843ebf6?source=rss)
 
 ---
 

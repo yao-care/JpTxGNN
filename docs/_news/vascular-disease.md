@@ -3,9 +3,9 @@ layout: default
 title: "血管疾患 (vascular disease) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "血管疾患 (vascular disease) に関する健康ニュース。ニュース 20 件、関連医薬品 1 件。"
+description: "血管疾患 (vascular disease) に関する健康ニュース。ニュース 21 件、関連医薬品 1 件。"
 permalink: /news/vascular-disease/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # 血管疾患 (vascular disease) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="血管疾患 (vascular disease) に関するニュースは？">
-<strong>血管疾患 (vascular disease)</strong> には現在 <strong>20 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>血管疾患 (vascular disease)</strong> には現在 <strong>21 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ last_modified_at: 2026-12-29
 </ul>
 </div>
 
-## 関連ニュース（20 件）
+## 関連ニュース（21 件）
 
 ### [寒さが和らぎ、心血管疾患を抱える人々はついに心配事を抱えるようになるのだろうか？](https://news.google.com/rss/articles/CBMid0FVX3lxTE9BWDl0bGkwbndBNTlZOXk4bWJjNzUwdVJxa2hubFlyZ0ItckxWTllfc09GeFBHbGFqX0diTVBpV3FiZWJaWjZ0bUM4OTBQZkRETjNITThUQTBMS195VDdndllhVzAwOGcxWV9DT3VuR2VOUjVoWTVr?oc=5)
 
 2026-12-29
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE9BWDl0bGkwbndBNTlZOXk4bWJjNzUwdVJxa2hubFlyZ0ItckxWTllfc09GeFBHbGFqX0diTVBpV3FiZWJaWjZ0bUM4OTBQZkRETjNITThUQTBMS195VDdndllhVzAwOGcxWV9DT3VuR2VOUjVoWTVr?oc=5)
+
+---
+
+### [「帯状疱疹ワクチン」で心臓病を予防できるのか…不活化ワクチンの心血管疾患予防効果を検証](https://news.google.com/rss/articles/CBMihAFBVV95cUxQS2gxMTFDS2RPbTNvdU1jN0JxRTZVQzIzS2Fkd3hRZW93Q2xpbm9iY3BpSmNvZmE1blRqMGZqOVRaMGw5MWEwNlBqbTN2MVdudnZCX2tIYXdVUnhuMGRiXzBiS3ZhWDZiYUFWSVVnWkp2V0ZNZnpQZUx5aTVTRm9pZGczajjSAYoBQVVfeXFMTnVQMlFEcjZYcERLMWVpeklwSjBxb1k0RjUtVi11N3JQeXU2SFZ3QThOVWpEMl9HMjBFU291U2o1QV90YzlBWnZtejd2ZEM0WUpucldlVkpXTjgwaEhIcVY1TUZQcXdqak9NU1NrWkZjRVlfMVZIUWFWSjYxQkNTRkt3TVloRGFVOXRB?oc=5)
+
+2026-12-27
+
+出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMihAFBVV95cUxQS2gxMTFDS2RPbTNvdU1jN0JxRTZVQzIzS2Fkd3hRZW93Q2xpbm9iY3BpSmNvZmE1blRqMGZqOVRaMGw5MWEwNlBqbTN2MVdudnZCX2tIYXdVUnhuMGRiXzBiS3ZhWDZiYUFWSVVnWkp2V0ZNZnpQZUx5aTVTRm9pZGczajjSAYoBQVVfeXFMTnVQMlFEcjZYcERLMWVpeklwSjBxb1k0RjUtVi11N3JQeXU2SFZ3QThOVWpEMl9HMjBFU291U2o1QV90YzlBWnZtejd2ZEM0WUpucldlVkpXTjgwaEhIcVY1TUZQcXdqak9NU1NrWkZjRVlfMVZIUWFWSjYxQkNTRkt3TVloRGFVOXRB?oc=5)
 
 ---
 

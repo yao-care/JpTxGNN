@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Adapalene に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/adapalene/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Adapalene 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Adapalene に関するニュースは？">
-<strong>Adapalene</strong> には現在 <strong>28 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>Adapalene</strong> には現在 <strong>29 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/adapalene/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（28 件）
+## 関連ニュース（29 件）
+
+### [冬なのに繰り返す「ニキビ」に対するスキンケアの正解とは？〈美容家・石井美保さん冬のお悩み相談室〉（VOCE）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5qdm1USktXMFUxZldiaVJSN1U3cU1rc2NiT2RpaDQ5bVBTNldraVVmOHRLVTd5MlNKbFFpdVYxMFQyZ3Qzblp6TVZJa3VuRmVlOTVkcklqV05qTDltVVNQSWp2ZF95QV83NE5OaThJSGIxS1JpMG5mZXh6SmRjWVE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5qdm1USktXMFUxZldiaVJSN1U3cU1rc2NiT2RpaDQ5bVBTNldraVVmOHRLVTd5MlNKbFFpdVYxMFQyZ3Qzblp6TVZJa3VuRmVlOTVkcklqV05qTDltVVNQSWp2ZF95QV83NE5OaThJSGIxS1JpMG5mZXh6SmRjWVE?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNOWQzMlRwUklobkxKZjlnN3hNUnR0V2hSQU4wS3hrNHFrck1mNXp1UTNiYTJuV2ZxTGMxRmt2SEZES0Z3OXpxcXh4MmtsSnlCLU5kMGlJOXMxbEplNzJzUldhTDBFbi1GaDNPdzAwNmVFUHRDOXVGVDB1S0RUSGZsY3NiTGttQTRqMUpRaXJB?oc=5)
+
+---
 
 ### [【石井美保さん冬のお悩み相談室】正しく“落とす”“与える”ことで冬ニキビを解決](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1tRWg5M0NfMGk4RzNmaUNzS1V4Y1pPeUV2cDM2WGM2Mm4xQXB0VGY2bzNpMGJfZ0FTUzdyZ0UtSFpOYWxUQ2c?oc=5)
 
@@ -91,7 +101,7 @@ last_modified_at: 2026-12-30
 
 <span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
 
-出典: [Fashionsnap.com](https://news.google.com/rss/articles/CBMif0FVX3lxTE5BSU9RUFpQSmFHRGhibmYzTDdGNkJpN0tEbmZWODgzUmhVMHROcEZCajkydjNyWVNyOVVnY3VNQkVCTjBjQUxxTjVWTjdrX2RGcjJ5RTd3SHlXR2tua1lycFFqVzNqV3dSTms2U1k2SHFNMXk1VG5jcy1Jc29WZm8?oc=5)
+出典: [Fashionsnap.com](https://news.google.com/rss/articles/CBMif0FVX3lxTE5BSU9RUFpQSmFHRGhibmYzTDdGNkJpN0tEbmZWODgzUmhVMHROcEZCajkydjNyWVNyOVVnY3VNQkVCTjBjQUxxTjVWTjdrX2RGcjJ5RTd3SHlXR2tua1lycFFqVzNqV3dSTms2U1k2SHFNMXk1VG5jcy1Jc29WZm8?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPYXhvSXVtSnBKbWpEUnVicFp6Snp1OGpFRm5OZ3A2eFZwOFlSMGJxa3ozRFg5b05SLURMYXJwb00zQnU0dmVBS1hza09zQnBIVFFoLU01Wnc0d01CN1RMd2Zhdk1PaDZoT242NzZpajhXYjdvUS1Cbzl3QjUyMmJWeUVSaFZTX0U3MkRJakRR?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsaXVJVWhqVUE3TmxjNzZCdmdPRFNXZDVSQzFjNXJwM0FTcG5YMmhzT1I4UXd4VTJSRDhuOUZlYWtvNzhzcDlXV2o0VUl0MXNsaEZrUW5qa01rQkwxM1Vn?oc=5)
 
 ---
 

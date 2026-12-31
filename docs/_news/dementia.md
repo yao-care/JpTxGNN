@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "認知症 (dementia) に関する健康ニュース。ニュース 50 件、関連医薬品 1 件。"
 permalink: /news/dementia/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # 認知症 (dementia) 関連ニュース
@@ -32,6 +32,14 @@ last_modified_at: 2026-12-30
 
 ## 関連ニュース（50 件）
 
+### [「部屋にお金がある」これまで「ない」と言っていた母の思わぬ発言にびっくり＜母の認知症介護日記＞ - Ameba News [アメーバニュース]](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IVFVrUEVDTjBlTHdwS01pUnRoMy1lSWtiZURVX3RNaHI3R1JqT0gwZFRfTE44OTAwWU1YMjJmQjFZY204b3dmNjRiQVFBbWtJS2xGNTlVd2I?oc=5)
+
+2026-12-30
+
+出典: [Ameba News [アメーバニュース]](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IVFVrUEVDTjBlTHdwS01pUnRoMy1lSWtiZURVX3RNaHI3R1JqT0gwZFRfTE44OTAwWU1YMjJmQjFZY204b3dmNjRiQVFBbWtJS2xGNTlVd2I?oc=5)
+
+---
+
 ### [歯の喪失は認知症の重要なリスク因子か――日本の高齢者約4万7,000人を追跡｜CareNet.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zcUtERk0ydkJRRkdmVUlseWhaNVdMTUxrNTgwdUZZR3NtSmlaZVZvYWN5VGVrYUk0Q0ZWV0I5Q0Z1TEQybGZ4ZTZVQ3F1RE55LTc4V2dXd2RLNjg?oc=5)
 
 2026-12-29
@@ -53,6 +61,14 @@ last_modified_at: 2026-12-30
 2026-12-29
 
 出典: [山陽新聞](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4NFhvb2ppX3h6ZUlSNEtzU1JaX0xTQkt1ekdXNXRYNjRLdTU2YURUenZqLUtCRHJsdVhXbzNTSnZ5aG45VmVERW1MemlkZUJkUm5IdkYycnNrM0FIaVllMjRsbTU?oc=5)
+
+---
+
+### [「花瓶がないと花が飾れない」とつぶやく母…今、手に持っているものは＜母の認知症介護日記＞ - Ameba News [アメーバニュース]](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Bdy1DWEF1LTZpU1Z3UFVzdG9HWEpxWmtNRnNmc3FrZEYzRE1LcFNGREFxYi1CUFJtdWcyNVNnc3ZvcjRWVFRKMkJneEYxYUtHRmRwT1QyUHk?oc=5)
+
+2026-12-29
+
+出典: [Ameba News [アメーバニュース]](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Bdy1DWEF1LTZpU1Z3UFVzdG9HWEpxWmtNRnNmc3FrZEYzRE1LcFNGREFxYi1CUFJtdWcyNVNnc3ZvcjRWVFRKMkJneEYxYUtHRmRwT1QyUHk?oc=5)
 
 ---
 
@@ -104,6 +120,38 @@ last_modified_at: 2026-12-30
 
 ---
 
+### [空気が読めない母。認知症であってもなくてもキャラは変わらないようで＜母の認知症介護日記＞ - Ameba News [アメーバニュース]](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9LLVo5MWljR1pPMEVMeVBhdFNaREt3aTJQLUJua3FPVnduUHNlWU5zU3N6ZC1DaEh1M19NdG5ENVNXaTVoY2o2MDNBM0dSdUJtNkxfSzNSdUJsTFR3eFE?oc=5)
+
+2026-12-28
+
+出典: [Ameba News [アメーバニュース]](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9LLVo5MWljR1pPMEVMeVBhdFNaREt3aTJQLUJua3FPVnduUHNlWU5zU3N6ZC1DaEh1M19NdG5ENVNXaTVoY2o2MDNBM0dSdUJtNkxfSzNSdUJsTFR3eFE?oc=5)
+
+---
+
+### [エレベーターに乗れなくなる日も近い！？施設で暮らす母の行動に嫌な予感＜母の認知症介護日記 - Ameba News [アメーバニュース]](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Ed3pTNWNVTmd1WGhqMUxFT1YyWEpJV1AtQ3c4V0h5a0FPRGFLQ19QWXZodWVBNThLZHFTc2EyVE9KN1lZUlE1SFFLWmlvN0E3NHlrVjVwQ0s?oc=5)
+
+2026-12-28
+
+出典: [Ameba News [アメーバニュース]](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Ed3pTNWNVTmd1WGhqMUxFT1YyWEpJV1AtQ3c4V0h5a0FPRGFLQ19QWXZodWVBNThLZHFTc2EyVE9KN1lZUlE1SFFLWmlvN0E3NHlrVjVwQ0s?oc=5)
+
+---
+
+### [一番の薬は人とのコミュニケーション～若年性認知症と診断されて思うこと～](https://news.google.com/rss/articles/CBMie0FVX3lxTE5mMEl2U1UyT2doc3lndlU0eVYwcFhvWFF2R2Q5RUdLRTNqZjRnSmlHU0I3VU1vREpBQzg2OXBvWTNZMzdfUHMxcVV4ZHBQZjZhUjNiaXUyUFNGOEE4LWhqLTlSOHc5QXM1Y3FyY1BIaTR0X1RhT2UxTWZ0TQ?oc=5)
+
+2026-12-27
+
+出典: [NHK](https://news.google.com/rss/articles/CBMie0FVX3lxTE5mMEl2U1UyT2doc3lndlU0eVYwcFhvWFF2R2Q5RUdLRTNqZjRnSmlHU0I3VU1vREpBQzg2OXBvWTNZMzdfUHMxcVV4ZHBQZjZhUjNiaXUyUFNGOEE4LWhqLTlSOHc5QXM1Y3FyY1BIaTR0X1RhT2UxTWZ0TQ?oc=5)
+
+---
+
+### [いつも持ち歩いている老眼鏡と本。母の努力とプライドを表しているようで＜母の認知症介護日記＞ - Ameba News [アメーバニュース]](https://news.google.com/rss/articles/CBMiWEFVX3lxTE16ZC14a1hsenRxVU9TWE9Ud0FacHdnMDA3SGpiZGFfLS1UZ3lLc3Vsb0Y0Q2VGOFluMGpVY1ZXVXk1bHpjSGpIdnV0Q09zRTd2dDZWUG45Y1Q?oc=5)
+
+2026-12-27
+
+出典: [Ameba News [アメーバニュース]](https://news.google.com/rss/articles/CBMiWEFVX3lxTE16ZC14a1hsenRxVU9TWE9Ud0FacHdnMDA3SGpiZGFfLS1UZ3lLc3Vsb0Y0Q2VGOFluMGpVY1ZXVXk1bHpjSGpIdnV0Q09zRTd2dDZWUG45Y1Q?oc=5)
+
+---
+
 ### [「殺してやろうか」から互いに「笑顔」へ─ 認知症ケアを変える魔法の技法「ユマニチュード」がもたらした“驚きの変化”](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNM0xuVHhFZVNUZGNSLWxfaVRpZU9ZNl9FbnRSZy1zenpCUkpCY1J3WEJUNEZYWFUxclJnQlF5UllMQ2hQZ200ZGJEUy1fNEJKbk1ZUTl2aFE0b3pWRDZuMmJubXhURklwcTZHMmR3ZThrNnRHbER6NElFczlEdHJGRExVRC00UFBT?oc=5)
 
 2026-12-27
@@ -120,6 +168,22 @@ last_modified_at: 2026-12-30
 
 ---
 
+### [熱中症の既往歴ある高齢者はアルツハイマー型認知症の診断確率高く 京都大学などが研究成果](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zd2NHNjN2RzhwQkwxQmtRZEpGMjJpYXN0U1ZGUTdTQUtKN1lGS3EzWXdXMm5SbENkTlRTVk9QMUJfbDc0T3RlTGF6UGx6N0dtSWVtNWJSUUo?oc=5)
+
+2026-12-26
+
+出典: [京都新聞デジタル](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zd2NHNjN2RzhwQkwxQmtRZEpGMjJpYXN0U1ZGUTdTQUtKN1lGS3EzWXdXMm5SbENkTlRTVk9QMUJfbDc0T3RlTGF6UGx6N0dtSWVtNWJSUUo?oc=5)
+
+---
+
+### [「毒舌が聞けないの寂しい」認知症公表の蛭子能収、11年前の〝懐かし姿〟に「勇姿、見るか」「ボクはいまだ蛭子ロス…」の声 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE90RDl1MlY4UEZvUDlLTzhETzc4LUJPVzZMdmZOLWhNMk55WnJwSjVOY3ozNXZhamFneGJVN2Zzb1FSd0lSSFl2VmY3cU9mMjBwNW5zblY2bTBGLTI5QnZtRW9MT1AwaEg2VG1tNGhR?oc=5)
+
+2026-12-26
+
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE90RDl1MlY4UEZvUDlLTzhETzc4LUJPVzZMdmZOLWhNMk55WnJwSjVOY3ozNXZhamFneGJVN2Zzb1FSd0lSSFl2VmY3cU9mMjBwNW5zblY2bTBGLTI5QnZtRW9MT1AwaEg2VG1tNGhR?oc=5)
+
+---
+
 ### [「毒舌が聞けないの寂しい」認知症公表の蛭子能収、11年前の〝懐かし姿〟に「勇姿、見るか」「ボクはいまだ蛭子ロス…」の声](https://news.google.com/rss/articles/CBMihgFBVV95cUxQNGdUejBsUmlEbElOcEYyei1ndURKbmtRT2VqSzFFeVhqMUFncDlNUDlmcTVpMVlhSVdPUzhUcktPTWdNSms3X3gwYjZrZU9BMHZFTUdZeU1lMHkzN2NzU0JVcHJaaUNGTTJaQjlSVjRJbzhkLVRqdW1VSGowbGVLT2U0UFJ0Z9IBiwFBVV95cUxQNjNXUkJmNHk5QkY3b1RsVTA4TDEzT0ZSam12bm1aZUZRYVltdU5IVHZKN01sRzVJTUloNzJZc2Q2RnBTYmd0X2FXY2Z1UHUyTVd4YmpGWXF4NXZxSDdmWVU1UGQ3Wk1qcE40dnVybEFnQW1XenphaWJwRHd2anRwaXJNdkE3UkVCSTlz?oc=5)
 
 2026-12-26
@@ -133,6 +197,14 @@ last_modified_at: 2026-12-30
 2026-12-26
 
 出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNjNXUkJmNHk5QkY3b1RsVTA4TDEzT0ZSam12bm1aZUZRYVltdU5IVHZKN01sRzVJTUloNzJZc2Q2RnBTYmd0X2FXY2Z1UHUyTVd4YmpGWXF4NXZxSDdmWVU1UGQ3Wk1qcE40dnVybEFnQW1XenphaWJwRHd2anRwaXJNdkE3UkVCSTlz0gGLAUFVX3lxTFA2M1dSQmY0eTlCRjdvVGxVMDhMMTNPRlJqbXZubVplRlFhWW11TkhUdko3TWxHNUlNSWg3MllzZDZGcFNiZ3RfYVdjZnVQdTJNV3hiakZZcXg1dnFIN2ZZVTVQZDdaTWpwTjR2dXJsQWdBbVd6emFpYnBEd3ZqdHBpck12QTdSRUJJOXM?oc=5)
+
+---
+
+### [認知症の前段階「軽度認知障害」と診断された人、３年前の１・８倍に…治療薬の登場で早期受診進む](https://news.google.com/rss/articles/CBMif0FVX3lxTE1idmFkbVdiM0NlNE84Slg3MmY5YWN2RmN3a1Q2RkZQekl4RXJXSHEyRkxsNk9nVTQyWUZzNm1HLW9MR2NmaFJkREo4Y3p5aXlDdVRVOW85ZGZoWWdkcmNiVV9oSHdKd3NpVkR2cE8xTWFuNVBGbWRtZDhDSGZlS2c?oc=5)
+
+2026-12-26
+
+出典: [読売新聞](https://news.google.com/rss/articles/CBMif0FVX3lxTE1idmFkbVdiM0NlNE84Slg3MmY5YWN2RmN3a1Q2RkZQekl4RXJXSHEyRkxsNk9nVTQyWUZzNm1HLW9MR2NmaFJkREo4Y3p5aXlDdVRVOW85ZGZoWWdkcmNiVV9oSHdKd3NpVkR2cE8xTWFuNVBGbWRtZDhDSGZlS2c?oc=5)
 
 ---
 
@@ -165,6 +237,14 @@ last_modified_at: 2026-12-30
 2026-12-25
 
 出典: [沖縄タイムス社](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Ld0YzaVQ3VUJfSms3bGQtd2JhMmdjZE9ScGJueDJwRWg1Skk1NmI3NEpiSnJqaVM0RF85bzRYTFU5NlEySVV0aVpoYndodUNKb2dPUE8tVF9jaHVvTUE?oc=5)
+
+---
+
+### [筋トレ vs. 有酸素運動、認知症改善に効くのはどっち？ 最新研究で判明した意外な結果 （クーリエ・ジャポン）](https://news.google.com/rss/articles/CBMif0FVX3lxTE92cFh3d1lzT2dGSDBsc0Njdm0xV3hnakVLT01OU21UTWFUR0xrbDlzT3Zsek1uLUZTMlAxLVlKVjNWN3U5UmRCWEVaeEdhODNhbjJyYlZJb1IzdnRhVWVwN0NMdUY5UUNBOHpFSFRPbHFtTkR5R0UtaHRGRWZvNnM?oc=5)
+
+2026-12-24
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE92cFh3d1lzT2dGSDBsc0Njdm0xV3hnakVLT01OU21UTWFUR0xrbDlzT3Zsek1uLUZTMlAxLVlKVjNWN3U5UmRCWEVaeEdhODNhbjJyYlZJb1IzdnRhVWVwN0NMdUY5UUNBOHpFSFRPbHFtTkR5R0UtaHRGRWZvNnM?oc=5)
 
 ---
 
@@ -349,86 +429,6 @@ last_modified_at: 2026-12-30
 2026-12-17
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFAySHpnbGZsTzA1ZkV0T0wycXJYZzBaeUJzWU1aTXFzeThIRkRiX3ZKQUtFUFlVNElCTmJ4aGZuWXBqaFlLY1Fxd1dSRlBOSGhaZ1pvTVhEZGRRaXRCVlE?oc=5)
-
----
-
-### [［日本イーライリリー］アルツハイマー病は発症前から脳に変化あり。専門医が語る「脳の健康」 のヒント](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zdmY3Wk03cG1RWXY3cUV4N1E3MmRjQkNOQXJvdWhIR012Q1Q3RjEzR1NRbm1OVFRhbFBqamg5X0NuSHZUdEhsVnhrZi1iWlIxZVE?oc=5)
-
-2026-12-16
-
-出典: [家庭画報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zdmY3Wk03cG1RWXY3cUV4N1E3MmRjQkNOQXJvdWhIR012Q1Q3RjEzR1NRbm1OVFRhbFBqamg5X0NuSHZUdEhsVnhrZi1iWlIxZVE?oc=5)
-
----
-
-### [「見えにくさの放置」が認知症リスクにも―人工知能(AI)と遠隔診療が変える10年後の眼科医療(メディカルドック)](https://news.yahoo.co.jp/articles/e2d82d55b54b39887be0a58cf30df7ddad7cf45e?source=rss)
-
-2026-12-16
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/e2d82d55b54b39887be0a58cf30df7ddad7cf45e?source=rss)
-
----
-
-### [認知症一歩手前？ 見逃してはいけない“7つのサイン”と発症予防で取り入れたい『2つの習慣』(メディカルドック)](https://news.yahoo.co.jp/articles/3b260f017ae762eb92de0b42b21697d0148eefcb?source=rss)
-
-2026-12-16
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/3b260f017ae762eb92de0b42b21697d0148eefcb?source=rss)
-
----
-
-### [『慢性的な孤独』で認知症リスク増？一人暮らしでなくても要注意、親世代の脳を守る「心のつながり」(ヨガジャーナルオンライン)](https://news.yahoo.co.jp/articles/e280d6af048afc5a4b9d13fa742ea342d5a6939b?source=rss)
-
-2026-12-15
-
-出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/e280d6af048afc5a4b9d13fa742ea342d5a6939b?source=rss)
-
----
-
-### [KSIコラム：認知症の人が自分らしく暮らすために――政策に必要な3つの支援](https://news.google.com/rss/articles/CBMib0FVX3lxTE9hdXV5bW45SUJzTFdGTXZ4V3FVQVd1MXVUbVktN3JlTDUtdFJGeUJnM1p2WDNPUEwzYTdITUpjNVFBNElLSEV2elBFSHZhZ1puOTVmdHlob1ZpREtxSy1HUjJqTFp0Skstd1UwR054Yw?oc=5)
-
-2026-12-15
-
-出典: [紀尾井町戦略研究所株式会社](https://news.google.com/rss/articles/CBMib0FVX3lxTE9hdXV5bW45SUJzTFdGTXZ4V3FVQVd1MXVUbVktN3JlTDUtdFJGeUJnM1p2WDNPUEwzYTdITUpjNVFBNElLSEV2elBFSHZhZ1puOTVmdHlob1ZpREtxSy1HUjJqTFp0Skstd1UwR054Yw?oc=5)
-
----
-
-### [「認知症にならないために生きているわけではない。」老年科医の私が、いちばん伝えたかったこと](https://news.google.com/rss/articles/CBMicEFVX3lxTE92UEVrMGNybFNUR01UdXRueDg3aGhoRkhPLTJBZTMtRmR3WXhmeXdwbC1KZTRTMWJkVGlEUXlSMjF3OWFmcWpSNEhXZnFCNi1sWWtpbTRDN0dYbnN1ZnhXWWxkcWNrNGJobnJDcXIzQXk?oc=5)
-
-2026-12-14
-
-出典: [NewsPicks](https://news.google.com/rss/articles/CBMicEFVX3lxTE92UEVrMGNybFNUR01UdXRueDg3aGhoRkhPLTJBZTMtRmR3WXhmeXdwbC1KZTRTMWJkVGlEUXlSMjF3OWFmcWpSNEhXZnFCNi1sWWtpbTRDN0dYbnN1ZnhXWWxkcWNrNGJobnJDcXIzQXk?oc=5)
-
----
-
-### [1回15秒、1日2分弱 激しめの運動が認知症リスク低下と関連](https://news.google.com/rss/articles/CBMiaEFVX3lxTE41TDZNcmthdGxpSGhGZWljWGE4NU84eWRpcTFjT2wtRzJjVHo3b1VlVzU4RlZQWFg1YzJ0MXFhbWhRM2xFOVdRd2pyNEhKU05LanBHR19SdlB3RmJZRnlWZXRYMUhENWZu?oc=5)
-
-2026-12-14
-
-出典: [ナショナルジオグラフィック日本版](https://news.google.com/rss/articles/CBMiaEFVX3lxTE41TDZNcmthdGxpSGhGZWljWGE4NU84eWRpcTFjT2wtRzJjVHo3b1VlVzU4RlZQWFg1YzJ0MXFhbWhRM2xFOVdRd2pyNEhKU05LanBHR19SdlB3RmJZRnlWZXRYMUhENWZu?oc=5)
-
----
-
-### [運動で認知症リスクが低下 中国の研究チームが英国人中高年3万人のデータ分析 短い運動でも脳を守る効果](https://news.google.com/rss/articles/CBMif0FVX3lxTE1id2VNWDVfcDhrMUg4NkxLOE5EMTVVVHRWMTJjek9NdWdpSHZ5ZnA4aUROWGMtOWVYQl8xSS0xWTZNMkVyODZqeTZNVlZFX0x1OHgwbnpwS2ppQ0hyMUt6NTlXWXQwYnFWLTRZVW5idllNazZibFZ3bmR0Q2g5VUk?oc=5)
-
-2026-12-14
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1id2VNWDVfcDhrMUg4NkxLOE5EMTVVVHRWMTJjek9NdWdpSHZ5ZnA4aUROWGMtOWVYQl8xSS0xWTZNMkVyODZqeTZNVlZFX0x1OHgwbnpwS2ppQ0hyMUt6NTlXWXQwYnFWLTRZVW5idllNazZibFZ3bmR0Q2g5VUk?oc=5)
-
----
-
-### [運動で認知症リスクが低下 中国の研究チームが英国人中高年3万人のデータ分析 短い運動でも脳を守る効果](https://news.google.com/rss/articles/CBMifkFVX3lxTE9nTVp3ZTk3TTNGMHBxai0tNmk0cG9SZU91MGFSV0JSakcxVlpWOGNxYmRFRktSNWpneDB2ZERwNHdhZkpUeERBNXRKelFFMDM5M0RsVmdwbkNZT25PM0VuUjZRRFZ4a2hQamVzbGZnXy1XYnV4cG5pM3A1NjcxQQ?oc=5)
-
-2026-12-14
-
-出典: [デイリースポーツ](https://news.google.com/rss/articles/CBMifkFVX3lxTE9nTVp3ZTk3TTNGMHBxai0tNmk0cG9SZU91MGFSV0JSakcxVlpWOGNxYmRFRktSNWpneDB2ZERwNHdhZkpUeERBNXRKelFFMDM5M0RsVmdwbkNZT25PM0VuUjZRRFZ4a2hQamVzbGZnXy1XYnV4cG5pM3A1NjcxQQ?oc=5)
-
----
-
-### [「自転車に乗って移動する人は認知症になる可能性が低い」という研究結果](https://news.google.com/rss/articles/CBMiekFVX3lxTE9scVM1ajBzbnJJSlBsR05LdHlRd0RNZm5zSS1kRVNsRzhGdFBUV24xamlDTEJteVlUd0pvNEpkMTQ0ampzZEtMcEQ3RkI1VmxkNTNlQWljWUo0d0RTbTFiVDhMWmU5dkptYlJ0ekttZW5GWlRPSFZHWG93?oc=5)
-
-2026-12-13
-
-出典: [GIGAZINE](https://news.google.com/rss/articles/CBMiekFVX3lxTE9scVM1ajBzbnJJSlBsR05LdHlRd0RNZm5zSS1kRVNsRzhGdFBUV24xamlDTEJteVlUd0pvNEpkMTQ0ampzZEtMcEQ3RkI1VmxkNTNlQWljWUo0d0RTbTFiVDhMWmU5dkptYlJ0ekttZW5GWlRPSFZHWG93?oc=5)
 
 ---
 

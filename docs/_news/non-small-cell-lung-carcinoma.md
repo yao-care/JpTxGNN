@@ -3,9 +3,9 @@ layout: default
 title: "非小細胞肺がん (non-small cell lung carcinoma) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "非小細胞肺がん (non-small cell lung carcinoma) に関する健康ニュース。ニュース 15 件、関連医薬品 16 件。"
+description: "非小細胞肺がん (non-small cell lung carcinoma) に関する健康ニュース。ニュース 14 件、関連医薬品 16 件。"
 permalink: /news/non-small-cell-lung-carcinoma/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # 非小細胞肺がん (non-small cell lung carcinoma) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="非小細胞肺がん (non-small cell lung carcinoma) に関するニュースは？">
-<strong>非小細胞肺がん (non-small cell lung carcinoma)</strong> には現在 <strong>15 件</strong>の関連ニュースと 16 件の関連医薬品があります。
+<strong>非小細胞肺がん (non-small cell lung carcinoma)</strong> には現在 <strong>14 件</strong>の関連ニュースと 16 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -52,7 +52,7 @@ last_modified_at: 2026-12-30
 </ul>
 </div>
 
-## 関連ニュース（15 件）
+## 関連ニュース（14 件）
 
 ### [ドライバー遺伝子変異陰性非小細胞肺がんに対する化学療法＋ニボルマブ＋イピリムマブの最終解析（JCOG2007／NIPPON）／日本肺癌学会｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tX3R3SjBFT0FBbHc3Zk5mYUhOUHNwaWFZTm9uSTdjTjdpdEFIdTJRcE9MNUk2SHJKU0pWdldwcDl6aHFkX29DZVpDblc1ZFZuQW1XYVZLSl9jMDNHVzNV?oc=5)
 
@@ -163,14 +163,6 @@ last_modified_at: 2026-12-30
 2026-12-04
 
 出典: [アットプレス](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1PeUVHX0E0MzBXblRSNHNtZFFpNTZLTERCdHR3WDFsUFJMQXJOR1JFeTFwNkxPaWtCYjRBc2lPQ19hR1NJX2RYSlZEMDNEYkE?oc=5)
-
----
-
-### [転移性非小細胞肺がんの初回治療としてのオプジーボ＋ヤーボイ、最終解析でも全生存期間の改善が持続](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1KSHVVNG02S1czcm5HQ3g3bnhFbjRTMGR2ZGpYNGZRTmdpWE5RTWNaREdCY0tTemREZE9La2ZaS2NFWU9qdFllUQ?oc=5)
-
-2026-12-01
-
-出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1KSHVVNG02S1czcm5HQ3g3bnhFbjRTMGR2ZGpYNGZRTmdpWE5RTWNaREdCY0tTemREZE9La2ZaS2NFWU9qdFllUQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ジェイゾロフトＯＤ錠１００ｍｇ（選） に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/sertraline/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # ジェイゾロフトＯＤ錠１００ｍｇ（選） 関連ニュース
@@ -41,6 +41,26 @@ last_modified_at: 2026-12-30
 
 ## 関連ニュース（32 件）
 
+### [画像102 / 152＞「風呂で死にかける」パニック障害が招く恐怖…真夏でも入浴できない女性の苦悩「スーパーや飲食店の方が圧倒的にしんどかった」【作者に聞く】](https://news.google.com/rss/articles/CBMibkFVX3lxTFBMNkJMc0p2U0NIeVRNOVBhOFBRcFlReVJ2ZG1NcFlNVXc2QXhLS2dUU01pVnNnSDN0elNKTmNYd0xhd1FMVk9vOEJVWU9pbklWTG9ZZ3BvUmROdXZHM1J4V2R3WTA4cm94T2FLcEZn?oc=5)
+
+2026-12-30 <span class="news-indication-tag">パニック障害</span>
+
+<span class="news-basis">対応：「パニック障害」→ 既存の適応症</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBMNkJMc0p2U0NIeVRNOVBhOFBRcFlReVJ2ZG1NcFlNVXc2QXhLS2dUU01pVnNnSDN0elNKTmNYd0xhd1FMVk9vOEJVWU9pbklWTG9ZZ3BvUmROdXZHM1J4V2R3WTA4cm94T2FLcEZn?oc=5)
+
+---
+
+### [＜画像85 / 95＞【漫画】『パニック障害ですが、何か？』](https://news.google.com/rss/articles/CBMibkFVX3lxTE1DQ0FMd0I3b0VDSTk3cS0ydTU1M3NvNmNjUmxxTjNETWpQaDg5bklaZ0ZHMWlZZlJkaFVSYVp1b3BFelBqWElnY09sbG5BSUd0Z1V6MnRycXRQS0pkZ0FXczF3dEY2TElpSlNzVXpR?oc=5)
+
+2026-12-29 <span class="news-indication-tag">パニック障害</span>
+
+<span class="news-basis">対応：「パニック障害」→ 既存の適応症</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1DQ0FMd0I3b0VDSTk3cS0ydTU1M3NvNmNjUmxxTjNETWpQaDg5bklaZ0ZHMWlZZlJkaFVSYVp1b3BFelBqWElnY09sbG5BSUd0Z1V6MnRycXRQS0pkZ0FXczF3dEY2TElpSlNzVXpR?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9YQi1CWTZJNThEbm1zU1haRnVvVlI0XzcyRklRc0ptbUFMLW56NGhHSHgzOVhDM1MzYWpRb3lpdzQzM29Yckx0VGpIMzBPSThlVXRSaUUtM19oTzJrM3NCakNxajdwVDBkQnRGNlhB?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE5ueWtZUVp4OEJlVUMtdGxtcHBqUVIwbUM5dlhuNnVLNTBKcHl6TzhhQ1V4ZzZXT09rWTM1U09DSnRFZHFETmRYbzVQSlczbVY0UGNDbjd6Q2tXekhSN2QyT2xLdXVMM0tjZFl6S0pn?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFB1dkRmRXpIb1pTTVNaOGlDZjFmUXFjRFIxcmlFbV9wRU9qNFRmd0hHQnFxWnIyOHZJLUVDejZDMm9wZ29yYmdxT25wTGlHbHBmc0ktV0RFU2RVUUtxSVdGb3RYQVYwYktCM250dWZn?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9PRlNZWHV1SWhDcERfTXVORmcyTWN3WHRBcVVTcVJnU21EVWE1d1ZDNUZUTzRtNnpUWWJlMldwY0VWOS1Xb1NNY01NQjB0b2FWSUNGZkQ5amZqbmZyMDRVSHl3alB4b3NrTm1GcVFB?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBlWEswMXRnbUV3SDdFTEw2ZGNhWUxORXJfQjVFVUI1LUl2dWQyU2ZFMVJ1N3Y1R2pfNzBoeFJNa1hJSFlKOHU5azJHZFJiTmphUWNLMDVIaHY4V2ZacDAwYVlpbUtCS1A1eXFlTlhB?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1oaDE3NDg4MENmOE1aRzZPR1dHZ1NiUEVxMDR0Y19CWnZmcGJWX2NnS0FiVU1mSlUtd1RCSlEteERpamxaV20tR3BIX1FMdjNuY1Z3cV81Q0VQU1d2ZURKRTdIUElfS2pSVmp6UlVR?oc=5)
+
+---
+
 ### [美勇士、障がい者施設入所を告白「手を差し伸べて頂き…」 地元・大阪に戻り「ゆっくり療養出来たら」 うつ病とパニック障害を公表](https://news.google.com/rss/articles/CBMihgFBVV95cUxPeXdyR0RjQTRjT211N0kxUEV5Q1dhdjR5UFRNQVFPWlpxdEQ2eUxfZ0NpSkdobjhDY0FqdE9VbE9JbUxtSWUyY04xdW9FVHpqc2R0M3NMSWlLZXVRalRmVUxPR3hSU25RcDVKaTNiQU4tdW8yYkJmVHh1U1FCM3AzWDdlMGtfUQ?oc=5)
 
 2026-12-29 <span class="news-indication-tag">うつ病</span> <span class="news-indication-tag">パニック障害</span>
@@ -58,16 +78,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">対応：「うつ病」→ 既存の適応症；「パニック障害」→ 既存の適応症</span>
 
 出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OUGtZNHI0UU9RZnltdkJqSXJiMzM0a0YzV2M5M05vLWRHS0hJS2xIRFhtRGk5dWF0VWJrcHdXS0l1ZVM0MkVfYkJBaXFfQ2FZM29jd3ZyQVBYRjhTOEE?oc=5)
-
----
-
-### [＜画像85 / 95＞【漫画】『パニック障害ですが、何か？』](https://news.google.com/rss/articles/CBMibkFVX3lxTE1DQ0FMd0I3b0VDSTk3cS0ydTU1M3NvNmNjUmxxTjNETWpQaDg5bklaZ0ZHMWlZZlJkaFVSYVp1b3BFelBqWElnY09sbG5BSUd0Z1V6MnRycXRQS0pkZ0FXczF3dEY2TElpSlNzVXpR?oc=5)
-
-2026-12-29 <span class="news-indication-tag">パニック障害</span>
-
-<span class="news-basis">対応：「パニック障害」→ 既存の適応症</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1DQ0FMd0I3b0VDSTk3cS0ydTU1M3NvNmNjUmxxTjNETWpQaDg5bklaZ0ZHMWlZZlJkaFVSYVp1b3BFelBqWElnY09sbG5BSUd0Z1V6MnRycXRQS0pkZ0FXczF3dEY2TElpSlNzVXpR?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9YQi1CWTZJNThEbm1zU1haRnVvVlI0XzcyRklRc0ptbUFMLW56NGhHSHgzOVhDM1MzYWpRb3lpdzQzM29Yckx0VGpIMzBPSThlVXRSaUUtM19oTzJrM3NCakNxajdwVDBkQnRGNlhB?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFB1dkRmRXpIb1pTTVNaOGlDZjFmUXFjRFIxcmlFbV9wRU9qNFRmd0hHQnFxWnIyOHZJLUVDejZDMm9wZ29yYmdxT25wTGlHbHBmc0ktV0RFU2RVUUtxSVdGb3RYQVYwYktCM250dWZn?oc=5)
 
 ---
 
@@ -198,16 +208,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">対応：「パニック障害」→ 既存の適応症</span>
 
 出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE92MFc1MmJlRGhTSmNpdW9vakZaRF9XakdhTy1haUJlcXJyaWN5T2RRdVRhLVlfSFByOW1GLXk0aUI3WHZIZlAwLWdrWDg1QmVTUXl4OEliYk5kSGxJWVBpZjJZdC1TLXNBYUhPcl93?oc=5)
-
----
-
-### [画像102 / 152＞「風呂で死にかける」パニック障害が招く恐怖…真夏でも入浴できない女性の苦悩「スーパーや飲食店の方が圧倒的にしんどかった」【作者に聞く】](https://news.google.com/rss/articles/CBMibkFVX3lxTFBMNkJMc0p2U0NIeVRNOVBhOFBRcFlReVJ2ZG1NcFlNVXc2QXhLS2dUU01pVnNnSDN0elNKTmNYd0xhd1FMVk9vOEJVWU9pbklWTG9ZZ3BvUmROdXZHM1J4V2R3WTA4cm94T2FLcEZn?oc=5)
-
-2026-12-22 <span class="news-indication-tag">パニック障害</span>
-
-<span class="news-basis">対応：「パニック障害」→ 既存の適応症</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBMNkJMc0p2U0NIeVRNOVBhOFBRcFlReVJ2ZG1NcFlNVXc2QXhLS2dUU01pVnNnSDN0elNKTmNYd0xhd1FMVk9vOEJVWU9pbklWTG9ZZ3BvUmROdXZHM1J4V2R3WTA4cm94T2FLcEZn?oc=5)
 
 ---
 

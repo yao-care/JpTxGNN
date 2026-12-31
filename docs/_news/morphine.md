@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "モルヒネ硫酸塩水和物徐放細粒分包３０ｍｇ「フジモト」 に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/morphine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # モルヒネ硫酸塩水和物徐放細粒分包３０ｍｇ「フジモト」 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="モルヒネ硫酸塩水和物徐放細粒分包３０ｍｇ「フジモト」 に関するニュースは？">
-<strong>モルヒネ硫酸塩水和物徐放細粒分包３０ｍｇ「フジモト」</strong> には現在 <strong>5 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>モルヒネ硫酸塩水和物徐放細粒分包３０ｍｇ「フジモト」</strong> には現在 <strong>6 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/morphine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（5 件）
+## 関連ニュース（6 件）
+
+### [「脚に虫が這っている」子どもにもある「むずむず脚症候群」 成長痛との違いを小児科医が説明 (NBC長崎放送)](https://news.google.com/rss/articles/CBMijgFBVV95cUxOanRWdDh3VmM5Ym1OdU9hOTRiUEtsUmMtMUh0cVVTUVZINzVrWFU2VEVZS1dkMENOdlJEZjJyTjJJTENHNER4M19tbnFfelBrZDlkeW5SNE1NR1pEemhnZENZNGhqU1BDbldqX1pFU3QxX3pFMUpUX09jX2xUY2kzVTVEWkxtZm9NcnNjSTJn?oc=5)
+
+2026-12-29 <span class="news-indication-tag">むずむず脚症候群</span>
+
+<span class="news-basis">対応：「むずむず脚症候群」→ 予測適応症「むずむず脚症候群 (restless legs syndrome)」（L5）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOanRWdDh3VmM5Ym1OdU9hOTRiUEtsUmMtMUh0cVVTUVZINzVrWFU2VEVZS1dkMENOdlJEZjJyTjJJTENHNER4M19tbnFfelBrZDlkeW5SNE1NR1pEemhnZENZNGhqU1BDbldqX1pFU3QxX3pFMUpUX09jX2xUY2kzVTVEWkxtZm9NcnNjSTJn?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9abjVyV1hyNnBmY3Bjdi1kNFFvMXdReklLajZGVDVzX0JIN3FYeFRyLXE2eUxlTTZPQzB6ak9mSXZPSl9ZeXQtMHQ2ek5TMlpYSEpkN2U2QjRJMnd2dkx5Vk5ZYnV1YUxKaUkzTjRrYzJxWEhCbkxkbC1qb0JsbzA?oc=5) · [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDbnRuRHpWa0wtMmZPYXEyaDUwTHZDRU9aRF9icVlfY3pHQXJkMFVRMWVuVW44QUcyLUMzcS1sVXhJeDJGaHNoU3hYTkJULWw2Tkk5dF9hbnROVXlCMWRzQkMtbw?oc=5) · [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiYEFVX3lxTE12TEJfbFdFRGVuZXZZcW9Sa1R0ekFEU1ZPYWVvNG1PclRnVk5OaUZLUzFFVXI5YjFJa05GM3A3NzN1eEUwclhjelc0U3V4T2VJdkE0SkQtY2FnQ05nc3BfRA?oc=5)
+
+---
 
 ### [15歳の冬、“癖”に病名が付いて……「症状を隠さず、働いています」トゥレット症候群の経営者が考える“働きやすさ”](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5YaW5SbU1RWUtqV1dYbF94VC0zanhzQzhPY2FoQ3h4ckwyZl92akRWZ0NEWFVBVjJXbUowc0R4bDhpREZ2aExGTDBoUm81UjFNWVVFYg?oc=5)
 

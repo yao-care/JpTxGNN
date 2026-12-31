@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Gemcitabine に関する健康ニュース。予測適応症 8 件。"
 permalink: /news/gemcitabine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Gemcitabine 関連ニュース
@@ -41,6 +41,16 @@ last_modified_at: 2026-12-30
 </div>
 
 ## 関連ニュース（50 件）
+
+### [乳がんのCDK4/6阻害薬が効かなくなる仕組み｜ERK阻害薬をマウスで検証](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lZThtaHpoQjhON01tTTZYTHJxX3lQalZVTFZleVJxRk9nUE1IR1hQWTJZeXpCRVhzcVBhZURoTmZmckZWWFVNRVJJMUVnUWliTXRBZDVXbzk1QzFRb01R?oc=5)
+
+2026-12-30 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [innovaTopia](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lZThtaHpoQjhON01tTTZYTHJxX3lQalZVTFZleVJxRk9nUE1IR1hQWTJZeXpCRVhzcVBhZURoTmZmckZWWFVNRVJJMUVnUWliTXRBZDVXbzk1QzFRb01R?oc=5)
+
+---
 
 ### [幼少期の感染と抗生物質が大腸がんのリスクに？【時流◆特定の腸内細菌が大腸がんを引き起こす】](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ieDZuZVdoNUs0R2c4cWpOYjZPV2M2UUg1TWI2d3lwMlEzSHc3bkY3ZnBVOGlkdVpYbkNKbGpvazZmTDJEd2V1eFhWNVdUX0RMTEE?oc=5)
 
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [Ameba News [アメーバニュース]](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YcWpfUWhfTEt5eXFMTEY4eVh6TzBWRzhkX25VNDBHUlZZTFFWb2xJT0VuVjRZZFRXWEotcjhxal9NNFhNeFNPM3F0cnNQMk5PMk90MHdGdlU?oc=5)
-
----
-
-### [「乳がん、結構大きいみたい」オシャレと仕事が大好きな母の報告に、頭が真っ白に](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jdmd6ZkxiMGNKZW9EZVgzMENtaGpOcVAxcUtscnhvZWJuY3VIVUtSZUxoTVl6STFIU1RNUjJ6RkduSmZwYmlkYnVRcDNINnZubXEyYmtPbTdlM0NtQUg0?oc=5)
-
-2026-12-24 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jdmd6ZkxiMGNKZW9EZVgzMENtaGpOcVAxcUtscnhvZWJuY3VIVUtSZUxoTVl6STFIU1RNUjJ6RkduSmZwYmlkYnVRcDNINnZubXEyYmtPbTdlM0NtQUg0?oc=5)
 
 ---
 

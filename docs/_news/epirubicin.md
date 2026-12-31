@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Epirubicin に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/epirubicin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Epirubicin 関連ニュース
@@ -29,7 +29,7 @@ last_modified_at: 2026-12-30
 <li><strong>予測適応症（7 件）</strong>:<ul>
 <li>原発性肺リンパ腫 (primary pulmonary lymphoma)</li>
 <li>高分化型胎児型肺腺癌 (well-differentiated fetal adenocarcinoma of the lung)</li>
-<li class="indication-matched">small cell lung carcinoma<span class="indication-tag">📰 肺癌</span></li>
+<li class="indication-matched">small cell lung carcinoma<span class="indication-tag">📰 肺がん</span></li>
 <li>肺芽腫 (pulmonary blastoma)</li>
 <li>lung mixed small cell and squamous cell carcinoma</li>
 <li>骨髄性白血病 (myeloid leukemia)</li>
@@ -43,11 +43,21 @@ last_modified_at: 2026-12-30
 
 ### [USRの議員Emanuel Ungureanu氏は、白血病の子どもたちを対象とした免疫療法を補助対象医薬品リストに含めることを支持している](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRWZJV2lZbGdGSlo4TUJUVFY1TWIyOHQyNEtQVUw4MklzbVJSTnZ4bjNTb0JkUEQ2SDRwRVFONkpVTUN3RmxHVTVCVlRIZG1aeTNlUkU3d2pyRzFVMEYxYVdyNktPLUpZeml3UV9XYWM3bVBDM2dKOVlzTDdubE1FeGY0X3NQSlJnS0xUNHdoNVNtcGRYaDhITHcxSjd6VW14VG1Gbm1VSUZVWkZUd2syY3M3aU1KSmFpX0RYUDlHdkY5UQ?oc=5)
 
-2026-12-30 <span class="news-indication-tag">白血病</span>
+2026-12-30 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">白血病</span>
 
 <span class="news-basis">対応：「白血病」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L5）</span>
 
 出典: [Informat.ro](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRWZJV2lZbGdGSlo4TUJUVFY1TWIyOHQyNEtQVUw4MklzbVJSTnZ4bjNTb0JkUEQ2SDRwRVFONkpVTUN3RmxHVTVCVlRIZG1aeTNlUkU3d2pyRzFVMEYxYVdyNktPLUpZeml3UV9XYWM3bVBDM2dKOVlzTDdubE1FeGY0X3NQSlJnS0xUNHdoNVNtcGRYaDhITHcxSjd6VW14VG1Gbm1VSUZVWkZUd2syY3M3aU1KSmFpX0RYUDlHdkY5UQ?oc=5)
+
+---
+
+### [乳がんのCDK4/6阻害薬が効かなくなる仕組み｜ERK阻害薬をマウスで検証](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lZThtaHpoQjhON01tTTZYTHJxX3lQalZVTFZleVJxRk9nUE1IR1hQWTJZeXpCRVhzcVBhZURoTmZmckZWWFVNRVJJMUVnUWliTXRBZDVXbzk1QzFRb01R?oc=5)
+
+2026-12-30 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [innovaTopia](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lZThtaHpoQjhON01tTTZYTHJxX3lQalZVTFZleVJxRk9nUE1IR1hQWTJZeXpCRVhzcVBhZURoTmZmckZWWFVNRVJJMUVnUWliTXRBZDVXbzk1QzFRb01R?oc=5)
 
 ---
 
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [奈良新聞](https://news.google.com/rss/articles/CBMiX0FVX3lxTE43NzV3cDZWNE81R0dKdDMtSjRKV1d3aXhCNXc4czQ4bUJfbElnXzZSMURkalhYNEpWUlpkN2o1Snh0ajVIT2ZRNnFMTWdZeVlOQnA4bHJ2ZGVmZElLTnNB?oc=5)
-
----
-
-### [ドライバー遺伝子変異陰性非小細胞肺がんに対する化学療法＋ニボルマブ＋イピリムマブの最終解析（JCOG2007／NIPPON）／日本肺癌学会｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tX3R3SjBFT0FBbHc3Zk5mYUhOUHNwaWFZTm9uSTdjTjdpdEFIdTJRcE9MNUk2SHJKU0pWdldwcDl6aHFkX29DZVpDblc1ZFZuQW1XYVZLSl9jMDNHVzNV?oc=5)
-
-2026-12-24 <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">非小細胞肺がん</span>
-
-<span class="news-basis">対応：「肺癌」→ 予測適応症「small cell lung carcinoma」（L5）；「非小細胞肺がん」→ 予測適応症「small cell lung carcinoma」（L5）</span>
-
-出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tX3R3SjBFT0FBbHc3Zk5mYUhOUHNwaWFZTm9uSTdjTjdpdEFIdTJRcE9MNUk2SHJKU0pWdldwcDl6aHFkX29DZVpDblc1ZFZuQW1XYVZLSl9jMDNHVzNV?oc=5)
 
 ---
 

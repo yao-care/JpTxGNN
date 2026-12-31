@@ -3,9 +3,9 @@ layout: default
 title: "慢性腎臓病 (chronic kidney disease) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "慢性腎臓病 (chronic kidney disease) に関する健康ニュース。ニュース 13 件、関連医薬品 1 件。"
+description: "慢性腎臓病 (chronic kidney disease) に関する健康ニュース。ニュース 12 件、関連医薬品 1 件。"
 permalink: /news/chronic-kidney-disease/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # 慢性腎臓病 (chronic kidney disease) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="慢性腎臓病 (chronic kidney disease) に関するニュースは？">
-<strong>慢性腎臓病 (chronic kidney disease)</strong> には現在 <strong>13 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>慢性腎臓病 (chronic kidney disease)</strong> には現在 <strong>12 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-29
 </ul>
 </div>
 
-## 関連ニュース（13 件）
+## 関連ニュース（12 件）
 
 ### [新しい技術は、慢性腎臓病患者にとってより多くの機会をもたらす。](https://news.google.com/rss/articles/CBMikAFBVV95cUxOU1ZQZ3hrVjkzNklPTkx2X09lTnFieTFyVkRnUVBfVDhrU3d0Y3RUSmE0dllMb3FpeW45TjlEdk1RRFpXaTVqdU9RVU5xbmswRWFLeGdNZ0pudE83b0tfMzVEOUZBMEM1dTFCQ3ZZWFY0b1lob28yOWdfVnNIVzY0eEd1bnpyZ21NSWlrQ01rSGY?oc=5)
 
@@ -125,14 +125,6 @@ last_modified_at: 2026-12-29
 2026-12-03
 
 出典: [読売新聞](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OQll5SHkyZVpwa1plSG8tWHl1YUt6MDMtd3ZlOGNuejk1UDJ0UGZ1UlVJdk8yNWFTUXg1NVpZcWcxZHlzWHBiMmZXWTNsbzZpOHdxUUNKM3kwS0J2Rk5SYndycnF2Zw?oc=5)
-
----
-
-### [成人の5人に1人が腎臓病。健診結果を「まだ大丈夫」と放置していませんか？ 『透析予防専門クリニック院長が教える 腎臓を自力で守る最強の１分』2026年12月16日（水）発売 | 株式会社KADOKAWAのプレスリリース - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE5oNTR1X2VnZ2t0aGdoT09zZXdtMVVHQ3M2WlllTHNhS1ctN1hVSjFCN2tWOVh3N1BqWU5xdmJlaElzTVo3bHh4bUQ1V3BLeW1qM2Y3MmY0TkhSSm44X2VHdGc4RnJ1cXpnVUE?oc=5)
-
-2026-12-01
-
-出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE5oNTR1X2VnZ2t0aGdoT09zZXdtMVVHQ3M2WlllTHNhS1ctN1hVSjFCN2tWOVh3N1BqWU5xdmJlaElzTVo3bHh4bUQ1V3BLeW1qM2Y3MmY0TkhSSm44X2VHdGc4RnJ1cXpnVUE?oc=5)
 
 ---
 

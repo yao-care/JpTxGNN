@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Lenalidomide に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/lenalidomide/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Lenalidomide 関連ニュース
@@ -70,9 +70,9 @@ last_modified_at: 2026-12-30
 
 ### [USRの議員Emanuel Ungureanu氏は、白血病の子どもたちを対象とした免疫療法を補助対象医薬品リストに含めることを支持している](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRWZJV2lZbGdGSlo4TUJUVFY1TWIyOHQyNEtQVUw4MklzbVJSTnZ4bjNTb0JkUEQ2SDRwRVFONkpVTUN3RmxHVTVCVlRIZG1aeTNlUkU3d2pyRzFVMEYxYVdyNktPLUpZeml3UV9XYWM3bVBDM2dKOVlzTDdubE1FeGY0X3NQSlJnS0xUNHdoNVNtcGRYaDhITHcxSjd6VW14VG1Gbm1VSUZVWkZUd2syY3M3aU1KSmFpX0RYUDlHdkY5UQ?oc=5)
 
-2026-12-30 <span class="news-indication-tag">白血病</span>
+2026-12-30 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">白血病</span>
 
-<span class="news-basis">対応：「白血病」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）；「白血病」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
 
 出典: [Informat.ro](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRWZJV2lZbGdGSlo4TUJUVFY1TWIyOHQyNEtQVUw4MklzbVJSTnZ4bjNTb0JkUEQ2SDRwRVFONkpVTUN3RmxHVTVCVlRIZG1aeTNlUkU3d2pyRzFVMEYxYVdyNktPLUpZeml3UV9XYWM3bVBDM2dKOVlzTDdubE1FeGY0X3NQSlJnS0xUNHdoNVNtcGRYaDhITHcxSjd6VW14VG1Gbm1VSUZVWkZUd2syY3M3aU1KSmFpX0RYUDlHdkY5UQ?oc=5)
 
@@ -205,6 +205,16 @@ last_modified_at: 2026-12-30
 <span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zclVnSVdDS1ZZQTlpSFVHWS10dHMwMlJGN2VvcjVqZDMzMDBGTm1sbDc5NVpidG5DeVB6MFpiNlZMalVBMDdYUXJrNEY1ZVBGZjdDOXFubm96OVZ1NGk0?oc=5)
+
+---
+
+### [末端型メラノーマへの有効性は「追加データを検証する必要あり」【時流◆“がんワクチン”への評価と課題】](https://news.google.com/rss/articles/CBMiUkFVX3lxTE51dHNvamxhRkJWRTNneHhEYlNCTGhORkl6eGtZZktGd1dwd29HVnpuSXZyc1hKTElGMVpnTk9VbjY2STJNZGxvZUFBRUQ2OGJZZkE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">メラノーマ</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [m3.com](https://news.google.com/rss/articles/CBMiUkFVX3lxTE51dHNvamxhRkJWRTNneHhEYlNCTGhORkl6eGtZZktGd1dwd29HVnpuSXZyc1hKTElGMVpnTk9VbjY2STJNZGxvZUFBRUQ2OGJZZkE?oc=5)
 
 ---
 
@@ -525,16 +535,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
 
 出典: [Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxPaUhpVlZnX0hzUDdMWXpZbmM3b3hvY0NvQ1I0TXN1cUlhb2otZ3pHMWZ3OVNSdGJhSVpOU0x2R2JfbVJQTXdpTWVMTjMxZm5RMWgyZTFrQnZuZGhyU0gteTZobzZUYXdXSXgydnlnek8xV2wwMnFVaXNkMXNZNzBkd9IBlAFBVV95cUxNc3VyZEFSQWI3NWlPZEwya3h5TzVEdjkxYV9qREE1TGtDNVZCck5KZ0M5R3gtRkEtTkZ3b1J3dzZXZkdYTHMtM3JRY3FyLWduNk54ZVctRjNyUjZ2LV9WdFdjeE1zQmpDS1VnVFdxUjkwbGlralRGVTlqd3h1T0YweXkzMW95T3cxaTE0ZkRTNllzUjZL?oc=5)
-
----
-
-### [【闘病】半年以上続いた微熱と倦怠感の正体は『急性リンパ性白血病』…骨髄移植を経た現在(メディカルドック)](https://news.yahoo.co.jp/articles/9b5a523199143d72ec97bdcad16ca05b6217bb8c?source=rss)
-
-2026-12-27 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）；「白血病」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/9b5a523199143d72ec97bdcad16ca05b6217bb8c?source=rss)
 
 ---
 

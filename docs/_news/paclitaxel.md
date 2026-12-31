@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Paclitaxel に関する健康ニュース。予測適応症 2 件。"
 permalink: /news/paclitaxel/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Paclitaxel 関連ニュース
@@ -35,6 +35,16 @@ last_modified_at: 2026-12-30
 </div>
 
 ## 関連ニュース（50 件）
+
+### [乳がんのCDK4/6阻害薬が効かなくなる仕組み｜ERK阻害薬をマウスで検証](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lZThtaHpoQjhON01tTTZYTHJxX3lQalZVTFZleVJxRk9nUE1IR1hQWTJZeXpCRVhzcVBhZURoTmZmckZWWFVNRVJJMUVnUWliTXRBZDVXbzk1QzFRb01R?oc=5)
+
+2026-12-30 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [innovaTopia](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lZThtaHpoQjhON01tTTZYTHJxX3lQalZVTFZleVJxRk9nUE1IR1hQWTJZeXpCRVhzcVBhZURoTmZmckZWWFVNRVJJMUVnUWliTXRBZDVXbzk1QzFRb01R?oc=5)
+
+---
 
 ### [凍結療法は早期乳がんの新たな治療選択肢に？](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uR1MwY01CV1NqRzREX21WaGUzZmEtQ0l3LWJZaVZtR0x0SGs2RnA5d0Jvb25RTXBxWFRVTjdjWHRkczZmVlRQSXd2WXVpTm8tRktGM3o0S2dLZw?oc=5)
 
@@ -523,16 +533,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTE9DbUdTNmVhN3pkRmxDRXViemNlVVJhLUpoSkxRMkxTdldBRXh0Y1F0ZTcyN1RNNjVkYzhlVWYyS1BubFNaUE9CQk5xSWJGY3RydVhQejZtR1g4Y1lUWnV1M1JldXB1MjFMS1p6aHhVLUY?oc=5)
-
----
-
-### [イナボリシブ 手術不能または再発乳がんで国内承認申請 中外製薬](https://news.google.com/rss/articles/CBMi2gJBVV95cUxQTUdmLVR3cE53X1hpX1N6NVVESm96dVl2RHQ4OWl1YlF2S2M3ZExPWV9XMzA3djRkYWJkRGVYTWx0S0E5bHBNZ19lbmdXU3VuMk0taEJyUWNPbVc5ZFViWFE1cktPNmlOUXVwY0xFY0NVQUtJaTU5Q2JXdjYtd0xJcW9ORGIwcEtPNzdZZld3aWNWSm1FMV9aN0ItVGFoa255dkE3LVoxdWV2WDJKZlRrNFN3Y1Z6eDAxR05WLXgycldXR3pXTTJSYm5BTnBGc1ZIeGZNaHFKc0ZTbGtYaHRIaTJCZ0pvZUhQa015WDBhNS1HaVRuX2xFbTc0Y1BBd25XclNsM0c2bUNRcWdRMnpuN2RZQ0JheEk2Y3RVS1Jnd2FuaVVXaXd6Rm9NeXllSldsLThJZ0VsN01jemQ0ZGgwY1dxelQwWUg0WW90N2tiYVlJWEZTQ3JpRE9R?oc=5)
-
-2026-12-23 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [医薬通信社](https://news.google.com/rss/articles/CBMi2gJBVV95cUxQTUdmLVR3cE53X1hpX1N6NVVESm96dVl2RHQ4OWl1YlF2S2M3ZExPWV9XMzA3djRkYWJkRGVYTWx0S0E5bHBNZ19lbmdXU3VuMk0taEJyUWNPbVc5ZFViWFE1cktPNmlOUXVwY0xFY0NVQUtJaTU5Q2JXdjYtd0xJcW9ORGIwcEtPNzdZZld3aWNWSm1FMV9aN0ItVGFoa255dkE3LVoxdWV2WDJKZlRrNFN3Y1Z6eDAxR05WLXgycldXR3pXTTJSYm5BTnBGc1ZIeGZNaHFKc0ZTbGtYaHRIaTJCZ0pvZUhQa015WDBhNS1HaVRuX2xFbTc0Y1BBd25XclNsM0c2bUNRcWdRMnpuN2RZQ0JheEk2Y3RVS1Jnd2FuaVVXaXd6Rm9NeXllSldsLThJZ0VsN01jemQ0ZGgwY1dxelQwWUg0WW90N2tiYVlJWEZTQ3JpRE9R?oc=5)
 
 ---
 

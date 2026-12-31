@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Amantadine に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/amantadine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Amantadine 関連ニュース
@@ -37,6 +37,26 @@ last_modified_at: 2026-12-29
 </div>
 
 ## 関連ニュース（50 件）
+
+### [インフルエンザの流行、再び注意報レベルに](https://news.google.com/rss/articles/CBMiU0FVX3lxTFB1SkJxbmRza2pSTS1YeFoyQU90ZlVrWk1YOUhsa1N3TkEwRG5ET01HOWo1TlBsYUQweDBNMmhYVHNMeXE2NHVfZnJIb1dQOThWQ2xj?oc=5)
+
+2026-12-30 <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [老施協デジタル](https://news.google.com/rss/articles/CBMiU0FVX3lxTFB1SkJxbmRza2pSTS1YeFoyQU90ZlVrWk1YOUhsa1N3TkEwRG5ET01HOWo1TlBsYUQweDBNMmhYVHNMeXE2NHVfZnJIb1dQOThWQ2xj?oc=5)
+
+---
+
+### [感染症に負けないカラダとココロ＝日常ケア編　年末年始はマスク携帯を｜四国新聞WEB朝刊](https://news.google.com/rss/articles/CBMid0FVX3lxTFA5RXRfU3hSdm9qbHdqR0FCS1ZOOEhnUVJYenlZckVRWUIzcklsV1dxM3BRTlllZzZnYllVY0dGZmpSdDRNWXZzR19mVlBhSVJ0RUowOFVpVjQ3YzlTSllsR1lTVTZubVFVenRYUnpSQTNXVkgxa3I40gF8QVVfeXFMTVNlcEZ4dnZYbjNyY0owejhZNThoZkRtVEJjYU5MVUUyVGctTkxLQnltREZiZ3BDVFFUS3hXeEgxTnlEb082WURQNF9TVzd3LTBQMmppQS1oS0F1di1SYThiTEdYZmU2TkpvY0ZTclRQQkh1U1Btc0Rua1JJSg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [四国新聞](https://news.google.com/rss/articles/CBMid0FVX3lxTFA5RXRfU3hSdm9qbHdqR0FCS1ZOOEhnUVJYenlZckVRWUIzcklsV1dxM3BRTlllZzZnYllVY0dGZmpSdDRNWXZzR19mVlBhSVJ0RUowOFVpVjQ3YzlTSllsR1lTVTZubVFVenRYUnpSQTNXVkgxa3I40gF8QVVfeXFMTVNlcEZ4dnZYbjNyY0owejhZNThoZkRtVEJjYU5MVUUyVGctTkxLQnltREZiZ3BDVFFUS3hXeEgxTnlEb082WURQNF9TVzd3LTBQMmppQS1oS0F1di1SYThiTEdYZmU2TkpvY0ZTclRQQkh1U1Btc0Rua1JJSg?oc=5)
+
+---
 
 ### [タミフル、インフルエンザ重症患者の生存率改善効果は確認されず――投与群の死亡率は約20％](https://news.google.com/rss/articles/CBMiR0FVX3lxTE11VUw0cnk5Z3IzNUR2MDRhN2RCMzZiTk50TTRZLUtYczdhb29DUFVxM1ozc1ZKODNPNzVCNm9FNWNxWWhyM29V?oc=5)
 
@@ -515,26 +535,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
 
 出典: [アットプレス](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BQVVwd3JOcXB0alJ0Vy1ZaWFIQXZOX3kxUTNFU0tBU3hZY1ZTN3hVQUlDLTV5QnpFZHlHeWIzQ2FZQ3lXVDAwUm5zM2RWSlk?oc=5)
-
----
-
-### [冬の感染症対策を動画で解説！インフルエンザ・ノロウイルスの予防法](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9KSlFXaGx1ZE1LbllmeERVV0RfME4zTHh1a2hVWTV1TFBFSk56MzV1ZUtsQkxHTjgyMDZUNzhsTjVHVlg5dDdz?oc=5)
-
-2026-12-15 <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [Newscast.jp](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9KSlFXaGx1ZE1LbllmeERVV0RfME4zTHh1a2hVWTV1TFBFSk56MzV1ZUtsQkxHTjgyMDZUNzhsTjVHVlg5dDdz?oc=5)
-
----
-
-### [冬の感染症対策を動画で解説！インフルエンザ・ノロウイルスの予防法](https://news.google.com/rss/articles/CBMiTkFVX3lxTE95VW1iTFJLVGk0bW42dkV6ZGFNU1RVS092SEtDUzdUZjRKdUQwXzZvckxuLUNCNDQtSENUNGNOTEJfWHJwMGVMY3JiUWw0QQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [アットプレス](https://news.google.com/rss/articles/CBMiTkFVX3lxTE95VW1iTFJLVGk0bW42dkV6ZGFNU1RVS092SEtDUzdUZjRKdUQwXzZvckxuLUNCNDQtSENUNGNOTEJfWHJwMGVMY3JiUWw0QQ?oc=5)
 
 ---
 

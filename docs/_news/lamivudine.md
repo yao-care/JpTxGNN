@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "エプジコム配合錠（選） に関する健康ニュース。予測適応症 5 件。"
 permalink: /news/lamivudine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # エプジコム配合錠（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="エプジコム配合錠（選） に関するニュースは？">
-<strong>エプジコム配合錠（選）</strong> には現在 <strong>12 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
+<strong>エプジコム配合錠（選）</strong> には現在 <strong>11 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/lamivudine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（12 件）
+## 関連ニュース（11 件）
 
 ### [「HIV感染症」の初期症状は風邪に似ている？検査を受ける時期と結果が出るまでの流れ (2026年12月22日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OY255NWJhbm9XZXl4QWo0bW5LX0t0M0RJa3VjRk1NSlZqejRlYlVZMGlkNEpnaFF3S2Z4a3dDVmQ3WG0xZmU5dGpqVTAwM3VsY0YxN0JqNXNtb3VHVFE?oc=5)
 
@@ -146,16 +146,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">対応：「エイズ」→ 既存の適応症</span>
 
 出典: [NHKニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1ZzlDOHplX3BGdzZ3a2ZUbDltOG9FMUtWbm9aVVlrUG9mQV9LWVIzeXBzbjV0RlQzM0JnWktkWkJ3QUN3SzU4eEo2XzJOaExMWHhneUp3X2tadlBFcnh3?oc=5)
-
----
-
-### [コラム凡語：薬害エイズ 和解３０年](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zWldtRHVVbHBuUC1KM2hkcHB2T253Z1NpMkxVQm00VzkyRlVvR3JkZTFNdklabUdzMGFTX2JfUlNNNlFVaElzeTFZLWtmcmwtX3RKajJUaG4?oc=5)
-
-2026-12-01 <span class="news-indication-tag">エイズ</span>
-
-<span class="news-basis">対応：「エイズ」→ 既存の適応症</span>
-
-出典: [京都新聞デジタル](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zWldtRHVVbHBuUC1KM2hkcHB2T253Z1NpMkxVQm00VzkyRlVvR3JkZTFNdklabUdzMGFTX2JfUlNNNlFVaElzeTFZLWtmcmwtX3RKajJUaG4?oc=5)
 
 ---
 

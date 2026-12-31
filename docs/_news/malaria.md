@@ -3,9 +3,9 @@ layout: default
 title: "マラリア (malaria) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "マラリア (malaria) に関する健康ニュース。ニュース 33 件、関連医薬品 2 件。"
+description: "マラリア (malaria) に関する健康ニュース。ニュース 32 件、関連医薬品 2 件。"
 permalink: /news/malaria/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # マラリア (malaria) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="マラリア (malaria) に関するニュースは？">
-<strong>マラリア (malaria)</strong> には現在 <strong>33 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>マラリア (malaria)</strong> には現在 <strong>32 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ last_modified_at: 2026-12-30
 </ul>
 </div>
 
-## 関連ニュース（33 件）
+## 関連ニュース（32 件）
 
 ### [感染地域からの往復におけるアフリカマラリアの予防のための重要な注意点](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaDc4cC1iQ0hCNXR1ZVNHQjVzc3B1NHRiRTVQQmRERWhCLTk1ZkZxM3RsYno4VmJ4cUJWUm5zSUM0SThyZldrdXQ1THlGT2FCb3RZcGdpZXl4UXdpc3VjRTBpaWhHZ0FWUy1ybVowVWhRYXNzZDd5eWRQc1dsNWM3aTI5WTZMeFVyWUZWdmxaR0ZaTFgzUWdqeVF3WE5ES2tXNDRYQ2djS2k5QUVURU9ULURLTHZQaGdVS2VV?oc=5)
 
@@ -286,14 +286,6 @@ last_modified_at: 2026-12-30
 2026-12-02
 
 出典: [山陽新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE5EeURERW1YRm5iblQ4VTdfZlFrVzFwX05rZjJNX2dNcExqX2U2RlMwWEpqRTFFVGxqdmJ1NXNwWFduZExNa3VhaFFkWWYyUF9TMEMta3gyS3k1NVJMTGV3UXZib2N6Q1ItOUtFRy1YY0E?oc=5)
-
----
-
-### [アフリカに滞在する労働者や観光客の間でマラリアが発生していないか、警戒してください。](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcjBrV19MeWE0UFV5Skl2aWYzX2tPUm42VzdaRHJPWWR0eVQ1ZndiRDR4MlJidDFiU3NtR1NfTWpKVFhrSHBBal92X3pvZXRTSlIxNUxEX3FPaGJyMWZEbTNmS3YwbGRmQVlMR0tjTTRYN19vVTU1MF9LOHRzQ0lZeXA1ZjV5bTF3Q2JZall3el9pdw?oc=5)
-
-2026-12-01
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcjBrV19MeWE0UFV5Skl2aWYzX2tPUm42VzdaRHJPWWR0eVQ1ZndiRDR4MlJidDFiU3NtR1NfTWpKVFhrSHBBal92X3pvZXRTSlIxNUxEX3FPaGJyMWZEbTNmS3YwbGRmQVlMR0tjTTRYN19vVTU1MF9LOHRzQ0lZeXA1ZjV5bTF3Q2JZall3el9pdw?oc=5)
 
 ---
 

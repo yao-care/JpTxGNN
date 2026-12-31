@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Travoprost に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/travoprost/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Travoprost 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Travoprost に関するニュースは？">
-<strong>Travoprost</strong> には現在 <strong>41 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Travoprost</strong> には現在 <strong>42 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（41 件）
+## 関連ニュース（42 件）
 
 ### [中村江里子、57歳で「閉塞隅角緑内障」が判明し手術へ 医師から「すぐに手術の日程を決めてください！」](https://news.google.com/rss/articles/CBMiywFBVV95cUxNdk1TRm9EXzFFbjFEZERiMTZCZkxFUWZBVGZZS3pKQ2FTb2MxRkN1WVBvclgyRXh2YmVaT2xtb0Z6dkh6dGs4MU1XNmx2c1dVMGhuejk5RzhCTGtWa0UyUFVQbkNFdlduNWRxblVGVEYyMW94QVZsUENtdTVaaEJDMmJqNmJVU3BvbHZiY0pZZnl2eU91Qkx3bmRSNnRPRmdzaXRpWHhiYXBNa1hTeEd6MjZWMDdfV2JUamN2RUpmeUhKNl9VTGctd2pmMA?oc=5)
 
@@ -71,6 +71,16 @@ last_modified_at: 2026-12-30
 <span class="news-basis">対応：「緑内障」→ 既存の適応症</span>
 
 出典: [読売新聞](https://news.google.com/rss/articles/CBMibkFVX3lxTFBiV2hlY1VoV2dnNzhGS2ZuV05GVXJkSHViYU9yN1cxY1N0ZGdDNWFBZmZDR1JHUTlMc21zVW9SR2FGTUFFTGVLWVROR0l0cnVSa1RLbGo0V21fLVFhWnZINHI4Ry1uZG1xclhzQW53?oc=5)
+
+---
+
+### [「帯状疱疹ワクチン」で心臓病を予防できるのか…不活化ワクチンの心血管疾患予防効果を検証](https://news.google.com/rss/articles/CBMihAFBVV95cUxQS2gxMTFDS2RPbTNvdU1jN0JxRTZVQzIzS2Fkd3hRZW93Q2xpbm9iY3BpSmNvZmE1blRqMGZqOVRaMGw5MWEwNlBqbTN2MVdudnZCX2tIYXdVUnhuMGRiXzBiS3ZhWDZiYUFWSVVnWkp2V0ZNZnpQZUx5aTVTRm9pZGczajjSAYoBQVVfeXFMTnVQMlFEcjZYcERLMWVpeklwSjBxb1k0RjUtVi11N3JQeXU2SFZ3QThOVWpEMl9HMjBFU291U2o1QV90YzlBWnZtejd2ZEM0WUpucldlVkpXTjgwaEhIcVY1TUZQcXdqak9NU1NrWkZjRVlfMVZIUWFWSjYxQkNTRkt3TVloRGFVOXRB?oc=5)
+
+2026-12-27 <span class="news-indication-tag">血管疾患</span>
+
+<span class="news-basis">対応：「血管疾患」→ 予測適応症「血管疾患 (vascular disease)」（L5）</span>
+
+出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMihAFBVV95cUxQS2gxMTFDS2RPbTNvdU1jN0JxRTZVQzIzS2Fkd3hRZW93Q2xpbm9iY3BpSmNvZmE1blRqMGZqOVRaMGw5MWEwNlBqbTN2MVdudnZCX2tIYXdVUnhuMGRiXzBiS3ZhWDZiYUFWSVVnWkp2V0ZNZnpQZUx5aTVTRm9pZGczajjSAYoBQVVfeXFMTnVQMlFEcjZYcERLMWVpeklwSjBxb1k0RjUtVi11N3JQeXU2SFZ3QThOVWpEMl9HMjBFU291U2o1QV90YzlBWnZtejd2ZEM0WUpucldlVkpXTjgwaEhIcVY1TUZQcXdqak9NU1NrWkZjRVlfMVZIUWFWSjYxQkNTRkt3TVloRGFVOXRB?oc=5)
 
 ---
 

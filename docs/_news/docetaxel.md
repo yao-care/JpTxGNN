@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Docetaxel に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/docetaxel/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Docetaxel 関連ニュース
@@ -68,6 +68,26 @@ last_modified_at: 2026-12-30
 <span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
 
 出典: [조선일보](https://news.google.com/rss/articles/CBMigAFBVV95cUxNUDBJdkxlTXJWcUVTWll3OE8xTG1jX2pRT3JvVW1EQzNLdk9XTjRwZ1UtLVpVc0dCQk80SUlEWEJVZ0lVbnNOUHhYaUgyb0g0NFVfZER0X0E2V0t2VHo2MnE3RkxfTmpwQzMxdlNNbEk2RlBFeFBNRXAwdWxOcFpVdw?oc=5)
+
+---
+
+### [USRの議員Emanuel Ungureanu氏は、白血病の子どもたちを対象とした免疫療法を補助対象医薬品リストに含めることを支持している](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRWZJV2lZbGdGSlo4TUJUVFY1TWIyOHQyNEtQVUw4MklzbVJSTnZ4bjNTb0JkUEQ2SDRwRVFONkpVTUN3RmxHVTVCVlRIZG1aeTNlUkU3d2pyRzFVMEYxYVdyNktPLUpZeml3UV9XYWM3bVBDM2dKOVlzTDdubE1FeGY0X3NQSlJnS0xUNHdoNVNtcGRYaDhITHcxSjd6VW14VG1Gbm1VSUZVWkZUd2syY3M3aU1KSmFpX0RYUDlHdkY5UQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
+
+出典: [Informat.ro](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRWZJV2lZbGdGSlo4TUJUVFY1TWIyOHQyNEtQVUw4MklzbVJSTnZ4bjNTb0JkUEQ2SDRwRVFONkpVTUN3RmxHVTVCVlRIZG1aeTNlUkU3d2pyRzFVMEYxYVdyNktPLUpZeml3UV9XYWM3bVBDM2dKOVlzTDdubE1FeGY0X3NQSlJnS0xUNHdoNVNtcGRYaDhITHcxSjd6VW14VG1Gbm1VSUZVWkZUd2syY3M3aU1KSmFpX0RYUDlHdkY5UQ?oc=5)
+
+---
+
+### [乳がんのCDK4/6阻害薬が効かなくなる仕組み｜ERK阻害薬をマウスで検証](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lZThtaHpoQjhON01tTTZYTHJxX3lQalZVTFZleVJxRk9nUE1IR1hQWTJZeXpCRVhzcVBhZURoTmZmckZWWFVNRVJJMUVnUWliTXRBZDVXbzk1QzFRb01R?oc=5)
+
+2026-12-30 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [innovaTopia](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lZThtaHpoQjhON01tTTZYTHJxX3lQalZVTFZleVJxRk9nUE1IR1hQWTJZeXpCRVhzcVBhZURoTmZmckZWWFVNRVJJMUVnUWliTXRBZDVXbzk1QzFRb01R?oc=5)
 
 ---
 
@@ -238,6 +258,16 @@ last_modified_at: 2026-12-30
 <span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
 
 出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE5sRHd5SEJVZzRrM0E0X1d3dDFqanJubTZGNGg4bjctNjg3TlFadjhfdjF1ZklCWlliY3FPU1R6MjA0emVIUXJEemZDODRUcmQ1d0RxY1N3dWNEWWhidmxYNjBhbWRvT2dPQlF6dnV3YmIzXzAz?oc=5)
+
+---
+
+### [末端型メラノーマへの有効性は「追加データを検証する必要あり」【時流◆“がんワクチン”への評価と課題】](https://news.google.com/rss/articles/CBMiUkFVX3lxTE51dHNvamxhRkJWRTNneHhEYlNCTGhORkl6eGtZZktGd1dwd29HVnpuSXZyc1hKTElGMVpnTk9VbjY2STJNZGxvZUFBRUQ2OGJZZkE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">メラノーマ</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
+
+出典: [m3.com](https://news.google.com/rss/articles/CBMiUkFVX3lxTE51dHNvamxhRkJWRTNneHhEYlNCTGhORkl6eGtZZktGd1dwd29HVnpuSXZyc1hKTElGMVpnTk9VbjY2STJNZGxvZUFBRUQ2OGJZZkE?oc=5)
 
 ---
 
@@ -508,36 +538,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">対応：「癌」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
 
 出典: [亜州日報](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1RY1pNNTFVU1M1SGVCWGg4U09pMnJiOTlhQ21faUVtckpxbUE1YzZlNE55WGxUSW5HTlFBb1JpT2lOQnVEUzhpR0tNRnFlQ0JUR19FYTA5Y0JpSENf?oc=5)
-
----
-
-### [進行がん免疫療法、分子適合度が高い例で転帰良好 - Medical Tribune](https://news.google.com/rss/articles/CBMid0FVX3lxTE03Yi1aTE9TYjYxN1FkNzhNODlIRnZWT0tnMWxvX3EtOG02OHo4bXhJVHRpY0hRZEFHZDlISnVhQno3Z3RsTk96aWIybXRQSTgtWXg1QUdtSDFpZjZQMWNBWk5kZVJ5TjhWWmdJX0pFR0F0eXpiQjhN?oc=5)
-
-2026-12-28 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [Medical Tribune](https://news.google.com/rss/articles/CBMid0FVX3lxTE03Yi1aTE9TYjYxN1FkNzhNODlIRnZWT0tnMWxvX3EtOG02OHo4bXhJVHRpY0hRZEFHZDlISnVhQno3Z3RsTk96aWIybXRQSTgtWXg1QUdtSDFpZjZQMWNBWk5kZVJ5TjhWWmdJX0pFR0F0eXpiQjhN?oc=5)
-
----
-
-### [「広島県呉市で、乳房を圧迫しないMRI乳がん検診がスタート」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tSmt4NENNcmFlS3dvT05hZzh2cWxRTlZQd3BXTzdZY0U0ZXNBZEJOMk0yX2Ftc0NLdkNHa2VteVNQNzh6UmNfVHIxd3FfaDh2SzUyN0lZajRMS0RlQ1k2ZHVlYmZiYkE?oc=5)
-
-2026-12-28 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tSmt4NENNcmFlS3dvT05hZzh2cWxRTlZQd3BXTzdZY0U0ZXNBZEJOMk0yX2Ftc0NLdkNHa2VteVNQNzh6UmNfVHIxd3FfaDh2SzUyN0lZajRMS0RlQ1k2ZHVlYmZiYkE?oc=5)
-
----
-
-### [Lunit、エジプトの国家乳がん検診にAI供給](https://news.google.com/rss/articles/CBMigAFBVV95cUxNRXAwUThYdTBoamdYcVB3MTlHT0ViQXo0R1hWd1F0b2pGZEJ4S1pWQXFlUG9rZlN0bXdnM29sSGJZb3c0bFU5Zk9EZFZfdXJDSG4yMDVjZU54azFBZ0Zxc3BnS3dDSzI1aFdBZGNpVjhJRG02TXlZNlRIQVdTQlh5a9IBlAFBVV95cUxNUkNhcTFPQUVjVE50NGExS29jVl93emtycFdPbHJnaktMMDh6RnFVd29VbTF1MGZsMzJub0VwTFBTR0dwaEo1NDBxTWU0Y3hWME5QbHdhN1JWcDJfZTBMVGVpNmticzY3WG5SbmV4SWhwcTZ6bG1OQ0ZjLWVVdVBGal9iNnhHUG1Ud3Y0U1Y1dGtOQ2pu?oc=5)
-
-2026-12-28 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxNRXAwUThYdTBoamdYcVB3MTlHT0ViQXo0R1hWd1F0b2pGZEJ4S1pWQXFlUG9rZlN0bXdnM29sSGJZb3c0bFU5Zk9EZFZfdXJDSG4yMDVjZU54azFBZ0Zxc3BnS3dDSzI1aFdBZGNpVjhJRG02TXlZNlRIQVdTQlh5a9IBlAFBVV95cUxNUkNhcTFPQUVjVE50NGExS29jVl93emtycFdPbHJnaktMMDh6RnFVd29VbTF1MGZsMzJub0VwTFBTR0dwaEo1NDBxTWU0Y3hWME5QbHdhN1JWcDJfZTBMVGVpNmticzY3WG5SbmV4SWhwcTZ6bG1OQ0ZjLWVVdVBGal9iNnhHUG1Ud3Y0U1Y1dGtOQ2pu?oc=5)
 
 ---
 

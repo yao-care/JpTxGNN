@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "マイスリー錠１０ｍｇ（選） に関する健康ニュース。予測適応症 2 件。"
 permalink: /news/zolpidem/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # マイスリー錠１０ｍｇ（選） 関連ニュース
@@ -63,6 +63,16 @@ last_modified_at: 2026-12-30
 <span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
 
 出典: [山陽新聞](https://news.google.com/rss/articles/CBMihgFBVV95cUxPeXdyR0RjQTRjT211N0kxUEV5Q1dhdjR5UFRNQVFPWlpxdEQ2eUxfZ0NpSkdobjhDY0FqdE9VbE9JbUxtSWUyY04xdW9FVHpqc2R0M3NMSWlLZXVRalRmVUxPR3hSU25RcDVKaTNiQU4tdW8yYkJmVHh1U1FCM3AzWDdlMGtfUQ?oc=5)
+
+---
+
+### [画像 | 10年絶縁した《統合失調症の母》はペンを握って逝った…32歳で再会した娘が見つめた､病とともに誇り高く生きた母の道](https://news.google.com/rss/articles/CBMiXkFVX3lxTE96TVdWcDYxYXE3NmdXeFF0MFJGQnJYekJsQjRBUGRzU21pdUptN3RLU2tCekwwSklRYmFvSnk5YmwteDlubGt1NG8yYnRmYlZjY3g2bjRhN3ZrNTlCWkE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
+
+出典: [東洋経済オンライン](https://news.google.com/rss/articles/CBMiXkFVX3lxTE96TVdWcDYxYXE3NmdXeFF0MFJGQnJYekJsQjRBUGRzU21pdUptN3RLU2tCekwwSklRYmFvSnk5YmwteDlubGt1NG8yYnRmYlZjY3g2bjRhN3ZrNTlCWkE?oc=5)
 
 ---
 
@@ -163,6 +173,16 @@ last_modified_at: 2026-12-30
 <span class="news-basis">対応：「不眠症」→ 既存の適応症</span>
 
 出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1iRHVlbG9ya2l4TWx1Yk5FbE9xY2V5TzBFSDQ2Ynd6c09JSUNFanRhei1XX2ZXUVpSc3hTdnRYQkpyc1hIc3lDQXgwRTlOeFhNc3FPQXFnTWJrZm9BLTlxcHExbTlrcDJkSXZObHF3?oc=5)
+
+---
+
+### [睡眠障害治療市場―2026年～2034年の世界市場規模、シェア、動向および成長に関するレポート](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XVFFtSGZuNUhJUjZiYkxwYVlGWUVoUXlDTWd4VlAyM0RSU3Z4bXVURFFONjZhTFNHcTdHLURicFlIX0wyaXJoUFQtcWstREk?oc=5)
+
+2026-12-25 <span class="news-indication-tag">睡眠障害</span>
+
+<span class="news-basis">対応：「睡眠障害」→ 既存の適応症</span>
+
+出典: [Newscast.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XVFFtSGZuNUhJUjZiYkxwYVlGWUVoUXlDTWd4VlAyM0RSU3Z4bXVURFFONjZhTFNHcTdHLURicFlIX0wyaXJoUFQtcWstREk?oc=5)
 
 ---
 
@@ -513,26 +533,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">対応：「睡眠障害」→ 既存の適応症</span>
 
 出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iM0YtZzM2blpGVndBU3RWT1RZZmtPZV9PSFpDMHl2R3FNbTEtbVJ6eUNPc0xPaWN6YldlcVRZV3FoUmZibUxRWkdLOWhucDVQeVJmcTZZYTVadlRzZGVn?oc=5)
-
----
-
-### [ビタミンD欠乏症は、高齢者の睡眠障害と関連している。](https://news.google.com/rss/articles/CBMikgFBVV95cUxPdE9HclZKSFQ1dlVmeVRyeV9VRi1aa3p4ZXVVZVFFNUVKTkUxUFgyWFdJQjlqeUZ4ellpWDNSTmJzWDFaaHpsUWZlaXZEZHhVblhTWnFWWHZFdGNSRUJia0lOckFqSThqZ21VRkdXcDhSTVNiZjdHdDhFNkRfWlVyUkY0eXR0eEttTTFpRmxtRkNsdw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">睡眠障害</span>
-
-<span class="news-basis">対応：「睡眠障害」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxPdE9HclZKSFQ1dlVmeVRyeV9VRi1aa3p4ZXVVZVFFNUVKTkUxUFgyWFdJQjlqeUZ4ellpWDNSTmJzWDFaaHpsUWZlaXZEZHhVblhTWnFWWHZFdGNSRUJia0lOckFqSThqZ21VRkdXcDhSTVNiZjdHdDhFNkRfWlVyUkY0eXR0eEttTTFpRmxtRkNsdw?oc=5)
-
----
-
-### [睡眠不足で記憶力が低下する仕組み 脳の老廃物排出と睡眠障害の影響 - Dosya Haber](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CUWxOS29ROTM5MmdoclJGTGpQMnlJSS1KQjFVOFE1SEowbktmVjVacnhTMm9tUUZJbG9CcXhXTFlza2t3eWR2TjdrMTJURHpuMGluZmw0UVRRWV9SMWd5S0I5dzA?oc=5)
-
-2026-12-09 <span class="news-indication-tag">睡眠障害</span>
-
-<span class="news-basis">対応：「睡眠障害」→ 既存の適応症</span>
-
-出典: [Dosya Haber](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CUWxOS29ROTM5MmdoclJGTGpQMnlJSS1KQjFVOFE1SEowbktmVjVacnhTMm9tUUZJbG9CcXhXTFlza2t3eWR2TjdrMTJURHpuMGluZmw0UVRRWV9SMWd5S0I5dzA?oc=5)
 
 ---
 

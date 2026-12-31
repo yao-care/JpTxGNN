@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Salbutamol に関する健康ニュース。予測適応症 8 件。"
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Salbutamol 関連ニュース
@@ -41,6 +41,16 @@ last_modified_at: 2026-12-30
 </div>
 
 ## 関連ニュース（50 件）
+
+### [特別料理によるアナフィラキシーショックのリスクに関する警告。](https://news.google.com/rss/articles/CBMid0FVX3lxTE5WRjJiakJuc2ZraUFWcks4TlNHUE5wbEx6WHhoc3V3SC0tWXE1OExLRmNCTjdDaUdOZjVOVk5PQUJGc3VUX3N6WllWRG9MTWJLVnNEOEpwcnkxQWVlUTNHUHRMbF8zdm12NzhzUzJGZ0laYzZOOXAw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">アナフィラキシーショック</span>
+
+<span class="news-basis">対応：「アナフィラキシーショック」→ 予測適応症「anaphylaxis」（L5）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE5WRjJiakJuc2ZraUFWcks4TlNHUE5wbEx6WHhoc3V3SC0tWXE1OExLRmNCTjdDaUdOZjVOVk5PQUJGc3VUX3N6WllWRG9MTWJLVnNEOEpwcnkxQWVlUTNHUHRMbF8zdm12NzhzUzJGZ0laYzZOOXAw?oc=5)
+
+---
 
 ### [アレクサンドル・ロゴベテ氏は責任と連帯を呼びかけ、インフルエンザや風邪の症状がある人に対し、感染しやすい人々との濃厚接触を避けるよう勧めました](https://news.google.com/rss/articles/CBMivAFBVV95cUxQazV0b1F6dVdIeFNtQTV2dENVb2RHZkdXOUZQVW1lX01URm9qanNMQzR6Unc2ZlpiSnVVemg0Zy1CNTJybVg3aGZEdkZkbTB4SUxVNjdOM0hUbVdZNF9pRW4tc042UnV1SE9mZDZpb3g5U2ZRTGRTSXVmR2l3VjJtMjVXMXdWWDJ5bnhnZ25nVHItOF85RTVmdHpYWE1vSWd4cUVndnkycENLMzdCZC1BRkVIN2pJSUNlbEdUZA?oc=5)
 
@@ -118,7 +128,7 @@ last_modified_at: 2026-12-30
 
 <span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFA2Q2JzcjJiY3N4blNUQXFSQ1hKX3VhZnhTZ1NfNlNRa2VES3MyLVJRVUtHMHB1RTJ5STJicFlDUjlQSU9hMmM1MzF3cW52S0JReklGNmNSajVYRDA5NlQtbEpyNUpTQmFHeThJN2lacGZVakdaNVVSVWU5dWs4UFU?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/9f252d05fe45771c99b522aba6e68e6d5d86fa0c?source=rss)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFA2Q2JzcjJiY3N4blNUQXFSQ1hKX3VhZnhTZ1NfNlNRa2VES3MyLVJRVUtHMHB1RTJ5STJicFlDUjlQSU9hMmM1MzF3cW52S0JReklGNmNSajVYRDA5NlQtbEpyNUpTQmFHeThJN2lacGZVakdaNVVSVWU5dWs4UFU?oc=5)
 
 ---
 
@@ -189,6 +199,16 @@ last_modified_at: 2026-12-30
 <span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
 
 出典: [TRILL](https://news.google.com/rss/articles/CBMiT0FVX3lxTE82QlRCN2JTeGhfRDdtbW5nTDBRUzRSUXlIWWhOTDJfTzZnMUI5RTdUaVBhUDFXVE0zMUtrbHFXOGtWZDBzVmd4YWxoR1RZWW8?oc=5)
+
+---
+
+### [感染症に負けない冬へ！今日からできる健康習慣](https://news.google.com/rss/articles/CBMiXEFVX3lxTE92LVBUWWdBUWJkd2ZIRzNBYnhqSWRGV21zd2dhZzgxamFfTTByVktfM2d1X0dha2pmWFBGdzZmMTFJbUV4MWlKWnA2c2hGcmd0YVk1Q1pVa0o0UUVw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
+
+出典: [NCC長崎文化放送](https://news.google.com/rss/articles/CBMiXEFVX3lxTE92LVBUWWdBUWJkd2ZIRzNBYnhqSWRGV21zd2dhZzgxamFfTTByVktfM2d1X0dha2pmWFBGdzZmMTFJbUV4MWlKWnA2c2hGcmd0YVk1Q1pVa0o0UUVw?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1LT2pucGRqYjFqZy15SEo1SjRSak81b2d4V3JuZU9SZG1xVkRQSTVNQXk2cVRPTkhRYWRpSDBQSVVTbFItSWRQYm8zSTF6Z0hPdWNXbkRhTVhva1RjbzFjV21ja3F1aFV6a3JpSmlGYWJTRVd1MGhiSTFQZnU1YjA?oc=5)
-
----
-
-### [慢性上咽頭炎とは？ １０年以上悩んだ症状の原因はこれだった](https://news.google.com/rss/articles/CBMilgFBVV95cUxPR1VtSkoxT2JwcGNCU2prbXdfMjdDOGNtalJnOE1xZ2tFSzRoMFJMWmFJYld4RXdpU0FCbHZYOVA5Z2p5R2xZTHJPZnlJRmY3MkVlbHF4MTFTYmNsTGpnUlQ1MmtkRGdqU3BJS2g5aHhRTHpaWDFwdm0yeEtTeS1tX0RaWVdkR0d5WVIyeU9IbE8wUElPdlE?oc=5)
-
-2026-12-16 <span class="news-indication-tag">咽頭炎</span>
-
-<span class="news-basis">対応：「咽頭炎」→ 予測適応症「咽頭炎 (pharyngitis)」（L5）</span>
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxPR1VtSkoxT2JwcGNCU2prbXdfMjdDOGNtalJnOE1xZ2tFSzRoMFJMWmFJYld4RXdpU0FCbHZYOVA5Z2p5R2xZTHJPZnlJRmY3MkVlbHF4MTFTYmNsTGpnUlQ1MmtkRGdqU3BJS2g5aHhRTHpaWDFwdm0yeEtTeS1tX0RaWVdkR0d5WVIyeU9IbE8wUElPdlE?oc=5)
-
----
-
-### [透け透けハイレグ姿のモデル・黒瀬ひなに反響続々「待ってヤバい」「風邪引かないでね」 - 西スポWEB OTTO!](https://news.google.com/rss/articles/CBMigAFBVV95cUxQU2hicEd3SFJOSjgxTXRlOF9oSkhRVENOckdFU2wwV0lqOTFnVGlPXzlZUWY2ZTZubl9KbkRTSkRPenB5dGJId0NGcTRvOGVpanBvaExsM25RV1Q3aXhHd0NVYXE0NkdtSFRzb2FSMlFWTHkzSEFSUGxxSjJqNVhqNw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
-
-出典: [西スポWEB OTTO!](https://news.google.com/rss/articles/CBMigAFBVV95cUxQU2hicEd3SFJOSjgxTXRlOF9oSkhRVENOckdFU2wwV0lqOTFnVGlPXzlZUWY2ZTZubl9KbkRTSkRPenB5dGJId0NGcTRvOGVpanBvaExsM25RV1Q3aXhHd0NVYXE0NkdtSFRzb2FSMlFWTHkzSEFSUGxxSjJqNVhqNw?oc=5)
 
 ---
 

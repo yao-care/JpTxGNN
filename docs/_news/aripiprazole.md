@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "エビリファイ錠１ｍｇ（選） に関する健康ニュース。予測適応症 8 件。"
 permalink: /news/aripiprazole/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # エビリファイ錠１ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="エビリファイ錠１ｍｇ（選） に関するニュースは？">
-<strong>エビリファイ錠１ｍｇ（選）</strong> には現在 <strong>36 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
+<strong>エビリファイ錠１ｍｇ（選）</strong> には現在 <strong>37 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/aripiprazole/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（36 件）
+## 関連ニュース（37 件）
 
 ### [画像39 / 53＞「統合失調症患者に起きているかもしれない世界」とは？幻覚と妄想に苦しむ〝患者の部屋〟をイベントで再現](https://news.google.com/rss/articles/CBMibkFVX3lxTE1zSDI0dWVZM1dINkFqU0hRMngyczdTdC1ROXptRXprMXM3TEYxVGZrSDFmYUdxN2VEcXQySVcwbksxQWx0OURNNWx0LXNNTGEwcXhnbjFxbFF0N1ZzMHVkaWpHb1NRNUdvWGpQdkF3?oc=5)
 
@@ -69,6 +69,16 @@ last_modified_at: 2026-12-30
 <span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
 
 出典: [山陽新聞](https://news.google.com/rss/articles/CBMihgFBVV95cUxPeXdyR0RjQTRjT211N0kxUEV5Q1dhdjR5UFRNQVFPWlpxdEQ2eUxfZ0NpSkdobjhDY0FqdE9VbE9JbUxtSWUyY04xdW9FVHpqc2R0M3NMSWlLZXVRalRmVUxPR3hSU25RcDVKaTNiQU4tdW8yYkJmVHh1U1FCM3AzWDdlMGtfUQ?oc=5)
+
+---
+
+### [画像 | 10年絶縁した《統合失調症の母》はペンを握って逝った…32歳で再会した娘が見つめた､病とともに誇り高く生きた母の道](https://news.google.com/rss/articles/CBMiXkFVX3lxTE96TVdWcDYxYXE3NmdXeFF0MFJGQnJYekJsQjRBUGRzU21pdUptN3RLU2tCekwwSklRYmFvSnk5YmwteDlubGt1NG8yYnRmYlZjY3g2bjRhN3ZrNTlCWkE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
+
+出典: [東洋経済オンライン](https://news.google.com/rss/articles/CBMiXkFVX3lxTE96TVdWcDYxYXE3NmdXeFF0MFJGQnJYekJsQjRBUGRzU21pdUptN3RLU2tCekwwSklRYmFvSnk5YmwteDlubGt1NG8yYnRmYlZjY3g2bjRhN3ZrNTlCWkE?oc=5)
 
 ---
 

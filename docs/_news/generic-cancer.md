@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "がん に関する健康ニュース。ニュース 50 件、関連医薬品 11 件。"
 permalink: /news/generic-cancer/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # がん 関連ニュース
@@ -63,6 +63,14 @@ last_modified_at: 2026-12-30
 2026-12-30
 
 出典: [조선일보](https://news.google.com/rss/articles/CBMigAFBVV95cUxNUDBJdkxlTXJWcUVTWll3OE8xTG1jX2pRT3JvVW1EQzNLdk9XTjRwZ1UtLVpVc0dCQk80SUlEWEJVZ0lVbnNOUHhYaUgyb0g0NFVfZER0X0E2V0t2VHo2MnE3RkxfTmpwQzMxdlNNbEk2RlBFeFBNRXAwdWxOcFpVdw?oc=5)
+
+---
+
+### [USRの議員Emanuel Ungureanu氏は、白血病の子どもたちを対象とした免疫療法を補助対象医薬品リストに含めることを支持している](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRWZJV2lZbGdGSlo4TUJUVFY1TWIyOHQyNEtQVUw4MklzbVJSTnZ4bjNTb0JkUEQ2SDRwRVFONkpVTUN3RmxHVTVCVlRIZG1aeTNlUkU3d2pyRzFVMEYxYVdyNktPLUpZeml3UV9XYWM3bVBDM2dKOVlzTDdubE1FeGY0X3NQSlJnS0xUNHdoNVNtcGRYaDhITHcxSjd6VW14VG1Gbm1VSUZVWkZUd2syY3M3aU1KSmFpX0RYUDlHdkY5UQ?oc=5)
+
+2026-12-30
+
+出典: [Informat.ro](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRWZJV2lZbGdGSlo4TUJUVFY1TWIyOHQyNEtQVUw4MklzbVJSTnZ4bjNTb0JkUEQ2SDRwRVFONkpVTUN3RmxHVTVCVlRIZG1aeTNlUkU3d2pyRzFVMEYxYVdyNktPLUpZeml3UV9XYWM3bVBDM2dKOVlzTDdubE1FeGY0X3NQSlJnS0xUNHdoNVNtcGRYaDhITHcxSjd6VW14VG1Gbm1VSUZVWkZUd2syY3M3aU1KSmFpX0RYUDlHdkY5UQ?oc=5)
 
 ---
 
@@ -167,6 +175,14 @@ last_modified_at: 2026-12-30
 2026-12-29
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zclVnSVdDS1ZZQTlpSFVHWS10dHMwMlJGN2VvcjVqZDMzMDBGTm1sbDc5NVpidG5DeVB6MFpiNlZMalVBMDdYUXJrNEY1ZVBGZjdDOXFubm96OVZ1NGk0?oc=5)
+
+---
+
+### [末端型メラノーマへの有効性は「追加データを検証する必要あり」【時流◆“がんワクチン”への評価と課題】](https://news.google.com/rss/articles/CBMiUkFVX3lxTE51dHNvamxhRkJWRTNneHhEYlNCTGhORkl6eGtZZktGd1dwd29HVnpuSXZyc1hKTElGMVpnTk9VbjY2STJNZGxvZUFBRUQ2OGJZZkE?oc=5)
+
+2026-12-29
+
+出典: [m3.com](https://news.google.com/rss/articles/CBMiUkFVX3lxTE51dHNvamxhRkJWRTNneHhEYlNCTGhORkl6eGtZZktGd1dwd29HVnpuSXZyc1hKTElGMVpnTk9VbjY2STJNZGxvZUFBRUQ2OGJZZkE?oc=5)
 
 ---
 
@@ -423,22 +439,6 @@ last_modified_at: 2026-12-30
 2026-12-26
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxPMkVmTGEtcTFianNyRG5lVEVRbG5GYUs5X0wtZkMzcHYxbm83Wl9TdU9DVWpBMkhtWW9Fb1cwRWRfRDlRYlB3TFFORnlHbGlPOWVpM2VpTTZoalNCV01FbTZGbkk1b01EWEhFUVVBcGlYZmtDU1FmMnFlNGNMYzF4QUpYRjBjUUU?oc=5)
-
----
-
-### [松本人志、「やっぱ笑いはええなあ」“大腸の腫瘍“発見で気付き「自分にも…」](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9pb0FnVjhVTFBHeWdGZGNCWXB3eEo5enBkQjBtelF0UkNjVWFneU5iOEpGWFRrUk1OYlM1R0VGbm01aDk3alJsVFkydkJFZklZUjg3NFBXWWdGaVYyZVZnNWhhdw?oc=5)
-
-2026-12-26
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9pb0FnVjhVTFBHeWdGZGNCWXB3eEo5enBkQjBtelF0UkNjVWFneU5iOEpGWFRrUk1OYlM1R0VGbm01aDk3alJsVFkydkJFZklZUjg3NFBXWWdGaVYyZVZnNWhhdw?oc=5)
-
----
-
-### [がんによくある誤解と迷信：インフォデミック／上 重要情報、得にくく＝勝俣範之](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSSFBjOGZJd3ZkR1FYenRaekp4RFZWcXYwWGNxTEJwX1RSQ1pCSTdfS0tNeE5LVzRYcXpZdkJqVGx1OUFsRXFidXlQc1JlT1BsM29vdmp5RTVnZjZGNjVReXh6WkM2MXow?oc=5)
-
-2026-12-26
-
-出典: [毎日新聞](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSSFBjOGZJd3ZkR1FYenRaekp4RFZWcXYwWGNxTEJwX1RSQ1pCSTdfS0tNeE5LVzRYcXpZdkJqVGx1OUFsRXFidXlQc1JlT1BsM29vdmp5RTVnZjZGNjVReXh6WkM2MXow?oc=5)
 
 ---
 
