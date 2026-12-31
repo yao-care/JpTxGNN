@@ -3,9 +3,9 @@ layout: default
 title: "胃がん (gastric cancer) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "胃がん (gastric cancer) に関する健康ニュース。ニュース 8 件、関連医薬品 10 件。"
+description: "胃がん (gastric cancer) に関する健康ニュース。ニュース 9 件、関連医薬品 10 件。"
 permalink: /news/gastric-cancer/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # 胃がん (gastric cancer) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="胃がん (gastric cancer) に関するニュースは？">
-<strong>胃がん (gastric cancer)</strong> には現在 <strong>8 件</strong>の関連ニュースと 10 件の関連医薬品があります。
+<strong>胃がん (gastric cancer)</strong> には現在 <strong>9 件</strong>の関連ニュースと 10 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ last_modified_at: 2026-12-30
 </ul>
 </div>
 
-## 関連ニュース（8 件）
+## 関連ニュース（9 件）
+
+### [韓国人のがん事情に変化…20年前に最多だった胃がんは5位に、男性は前立腺がん、女性は乳がんが最多（KOREA WAVE）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1COG95QllDcExBMlRmM095eGIzbGZaM3pmTGVDb1FnWmgtZXhWeGw0N2tMY3BJdFdVNjQxVVJRSHV1S0NVS2JneGdUN2thdXhqeFUxb2E5UHJfM01NWVpTOWduLTRBbnpVQWQtOEZDdF9vNS1aeUpWUTF3bXVvUjA?oc=5)
+
+2026-12-31
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1COG95QllDcExBMlRmM095eGIzbGZaM3pmTGVDb1FnWmgtZXhWeGw0N2tMY3BJdFdVNjQxVVJRSHV1S0NVS2JneGdUN2thdXhqeFUxb2E5UHJfM01NWVpTOWduLTRBbnpVQWQtOEZDdF9vNS1aeUpWUTF3bXVvUjA?oc=5) · [Infoseek](https://news.google.com/rss/articles/CBMiZEFVX3lxTE42SnQtMnBFLXM2RU9HeUtSUXBtWk51RFl4Z01rTjJsQWdqOXJjdk9kVTVPRXh2X1lZVkVIeHEyd0ZtaGlVWHB1dXYyR2p2OXUxaHhsMW1OMWppa3FXek1WWWtXWWbSAWpBVV95cUxNTHdfQmF3RkMzejNDeEVpMGx5S2gtbjhnQkkzVjJ0bmR4a3NNRjh4eVZ5X1R2aEQ0dTZmZGFFdUxVWjE0WU5Kd1ZJelJYam9vaUowYVBJOTRQYVdIZGZkVUVPRnBqakxxZnZB?oc=5)
+
+---
 
 ### [＜終了：事前調査＞胃がん患者さんへ アンケート内容の事前確認にご協力ください](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDSGNvRng1Y2FBai1jZFNOUEJBT1JYTW1LbnRoSHJQMDJWZXZOTjczTUNWSmc3dWRtVHdoNjA3U3Y5cWptMThndjZNSTVCRlpaZFE?oc=5)
 

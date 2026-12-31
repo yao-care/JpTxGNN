@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ワルファリンＫ細粒０．２％「ＮＳ」 に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/warfarin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # ワルファリンＫ細粒０．２％「ＮＳ」 関連ニュース
@@ -40,6 +40,16 @@ last_modified_at: 2026-12-30
 </div>
 
 ## 関連ニュース（50 件）
+
+### [養老孟司=1990年撮影｜「バカの壁」がベストセラー、愛猫との別れ、心筋梗塞、肺がんで闘病.｜写真｜【西スポWEB OTTO!】 - 西スポWEB OTTO!](https://news.google.com/rss/articles/CBMihwFBVV95cUxPbTU3ZlhoT0k5RjN0X3NqWmFzLU8xUjhBVWZQNWNNVTJpTjh5X3hBeEQxWTlZb1BvS193ZHpJNkVJNlNGYk00RGRBWmQzWHVOOEg1LWhQVnZfaDI1TFVMbVBRd2xlcUFySVk5TUNHR0ktbjFDN3RDY3kzY3BRR0ZIWE92Tk10SjA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">肺がん</span> <span class="news-indication-tag">心筋梗塞</span>
+
+<span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
+
+出典: [西スポWEB OTTO!](https://news.google.com/rss/articles/CBMihwFBVV95cUxPbTU3ZlhoT0k5RjN0X3NqWmFzLU8xUjhBVWZQNWNNVTJpTjh5X3hBeEQxWTlZb1BvS193ZHpJNkVJNlNGYk00RGRBWmQzWHVOOEg1LWhQVnZfaDI1TFVMbVBRd2xlcUFySVk5TUNHR0ktbjFDN3RDY3kzY3BRR0ZIWE92Tk10SjA?oc=5)
+
+---
 
 ### [中リスク肺塞栓症、低用量血栓溶解療法の追加は有益か／Lancet｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PNDVScVp0TkJQYW0yMW05dVN0WXhGQmZqa2c0czQ2NkpLOGUxdHFlRlI5OEVoX3FBREpFWk5KYlNzcmxCUWdrWXhJWVdsNXNCYzhuNVVSbUdnek5nWDFv?oc=5)
 
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">対応：「関節炎」→ 予測適応症「関節リウマチ (rheumatoid arthritis)」（L5）</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOLUYxVkQwbXhQTnl1Nm9mUWxRaE1oeDBpNUFzbnRTODRjUHVYWnU0QVhsOTZjMEd5LWN2dHM5U3c1a3FSYUpuZ080WXl6SW13cENsWDc5OEhxU3pBNlhndUtCWG9yRkh2eVV4em40UWIyNjZqNjAzY1hRbHEzZTJlVG5WZUJENUNhVFNJZVM2SkRLRTRVMGRiQ3hB?oc=5)
-
----
-
-### [心血管疾患を予防するために、起床後に避けるべき5つのこと。](https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ1RqUy1GbVVhQmNlUE1kd01jSUlubjRWWlRwdU9lb3NwT2dWbkxEb0JEc2R1ckphQi00Ml9QUmFJZGdaQk1SSzFSS2xFWk5CVkJCYkFCcFdiUGYzLXdpNnYxb0hQZHd0bmVYUXJEc0MxZWEtc1dDNTREcTFfc2FHUEpDbDk?oc=5)
-
-2026-12-08 <span class="news-indication-tag">心筋梗塞</span> <span class="news-indication-tag">血管疾患</span>
-
-<span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ1RqUy1GbVVhQmNlUE1kd01jSUlubjRWWlRwdU9lb3NwT2dWbkxEb0JEc2R1ckphQi00Ml9QUmFJZGdaQk1SSzFSS2xFWk5CVkJCYkFCcFdiUGYzLXdpNnYxb0hQZHd0bmVYUXJEc0MxZWEtc1dDNTREcTFfc2FHUEpDbDk?oc=5)
 
 ---
 

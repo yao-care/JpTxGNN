@@ -46,6 +46,56 @@ last_modified_at: 2026-12-31
 
 ---
 
+### [性交渉での感染が都市圏で増加…ウイルス原因の血液がん「ATL」1年以内の再発が7割、新薬開発の現在地 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE1nOHJkcnZxRFNFR2FraXFOamluV2I0bnYtemtWV2F4dS1FOFZHUzc2QnoxZDBOYV96MThqeUlmMkhVMjQ2cFdfRTlZcm1oRGJlQmNVZmFSN1BfMUFEMkY4R0VyVGN4Q3VqR1RuRHp3?oc=5)
+
+2026-12-30 <span class="news-indication-tag">血液がん</span>
+
+<span class="news-basis">対応：「血液がん」→ 既存の適応症</span>
+
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE1nOHJkcnZxRFNFR2FraXFOamluV2I0bnYtemtWV2F4dS1FOFZHUzc2QnoxZDBOYV96MThqeUlmMkhVMjQ2cFdfRTlZcm1oRGJlQmNVZmFSN1BfMUFEMkY4R0VyVGN4Q3VqR1RuRHp3?oc=5) · [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBIZUxtUjYzNXp6TXVDdjQ3TmFwOEtEcmlwM2tyYWJnR3RudnVSWGtSeEYxREU5bjFWOEhmT3lRYjM2OHZ2RmxlbG5raDhIckRYZE5ZWkhaZw?oc=5)
+
+---
+
+### [白血病患う松尾さん（浅口）へエール 俳優阿部寛さんから「ファイト」の色紙](https://news.google.com/rss/articles/CBMicEFVX3lxTE5nWjlCYlMxUDd0X0Racl9YM01TQU4tTHFTWlBBYUpuU0Vfek91am9ZX1BCTFlPUW1pMjd1TjluamxuUnhER2pWcUVkOHh3Uk10XzNuUWJnZmh6X25VYTlSWDcxVS10WWhpRlFRcnpneUo?oc=5)
+
+2026-12-30 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE5nWjlCYlMxUDd0X0Racl9YM01TQU4tTHFTWlBBYUpuU0Vfek91am9ZX1BCTFlPUW1pMjd1TjluamxuUnhER2pWcUVkOHh3Uk10XzNuUWJnZmh6X25VYTlSWDcxVS10WWhpRlFRcnpneUo?oc=5)
+
+---
+
+### [血液がんに対するCAR-T療法の世界市場（2026年～2032年）、市場規模（標的：CD19、標的：BCMA、その他）・分析レポートを発表](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBudk1EOEQyVDJvcnB1dVNpYWQyRVphNFlhUmVObnJBb2FLTzZOZWlia3lJZ1MybkUwSF9objk5R0dBZVM1RUhB?oc=5)
+
+2026-12-30 <span class="news-indication-tag">血液がん</span>
+
+<span class="news-basis">対応：「血液がん」→ 既存の適応症</span>
+
+出典: [Newscast.jp](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBudk1EOEQyVDJvcnB1dVNpYWQyRVphNFlhUmVObnJBb2FLTzZOZWlia3lJZ1MybkUwSF9objk5R0dBZVM1RUhB?oc=5)
+
+---
+
+### [アン・ボヒョン、韓国白血病子ども財団に1億ウォンを寄付 10年前から始まった優しい影響力 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9FZlo5TS1rV0MyZUpSaUxtVUl3bmQ2Y1hCTWYyX0pvRnpuSm1wMDhwM0QwQ0VPS3Bjd2kwSk80SzJ6T2FJeGtsYzdpMVZKbnBxOEhWNVZFTHNGWEhtQ19MdTlpT2QzRnFLdGNzWnNR?oc=5)
+
+2026-12-29 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9FZlo5TS1rV0MyZUpSaUxtVUl3bmQ2Y1hCTWYyX0pvRnpuSm1wMDhwM0QwQ0VPS3Bjd2kwSk80SzJ6T2FJeGtsYzdpMVZKbnBxOEhWNVZFTHNGWEhtQ19MdTlpT2QzRnFLdGNzWnNR?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE93U0RORG8zYTY3MnpLY191RFllVWd0cDlKYmMzYVJuYXlJYllGTDV3Rll0azl3Qi0wZVJqMS0wX1JsSjhZTEVxeHB3aUUzYlhyLUFDLVFNNFdrQjRQSlZ5Tk9hWVJkdHljMjZYNUVwWVBXQjVmbV8yVTlwcU1MVE0?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNd2w2TUZMeXVXNjhkbkV0LTQwbDMwSFd1YVJnUXFTakRMUnJDLTNwM2pMd2h5NEQzOE5PY0pFLUpMamhlMXpOWTZrUGRHYUpsU1A4Wmt6RzhfMHc1aVlpSFZsbnpLRV9qd05WMzZ5NHVjQlU3enZNdzRjeHdFb1ZLekxqdmRmSFBPX3BnX3F3?oc=5)
+
+---
+
+### [アン・ボヒョン、韓国白血病子ども財団に1億ウォンを寄付 10年前から始まった優しい影響力 (2026年12月29日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DR0g2bkVZdEtIMzlkc1VLZk5iNXV3MWxkZEpVd2lHeHZhVzk0YlFOSHZoS2tHUklkMGpwYm9LZFRlbkxqYTAwTnZPb3RoRTBtSUNCR2U0aW56a3V6cHc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DR0g2bkVZdEtIMzlkc1VLZk5iNXV3MWxkZEpVd2lHeHZhVzk0YlFOSHZoS2tHUklkMGpwYm9LZFRlbkxqYTAwTnZPb3RoRTBtSUNCR2U0aW56a3V6cHc?oc=5)
+
+---
+
 ### [【闘病】残業の疲れだと思っていた咳とかゆみは『悪性リンパ腫』 寛解から7カ月後に再発](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JT3o5eWUxY1pTeE03NzhySHI5NU5NdEFybnRvLWEyQUNRanVOZlprel92RWpnR1ZJckUxaWJ2Q1JoNkFjaVpycWp1TktWSUp1WHJSY2c3a1JlLW44OUx3ZXN3dnppVmxraHZJLTBjVFRIN3dJc0pkSmJsYXdPa3M?oc=5)
 
 2026-12-29 <span class="news-indication-tag">悪性リンパ腫</span>
@@ -483,56 +533,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「リンパ腫」→ 既存の適応症</span>
 
 出典: [Answers（アンサーズ）](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9wSUFqeFhjOURabW5PeHZRa2xLYVJhTVVMSlVNeVJ5elRrcHJXbDUwYWZzWnJmWFJWSVF6SnYtRlM1cGF5dFJUT0RwdlpFX09aVzdoQVVwYw?oc=5)
-
----
-
-### [白血病は高齢者にも増えている…高齢化で変わる患者像と治療【「白血病」は不治の病から治療できる時代に】#4](https://news.google.com/rss/articles/CBMijgFBVV95cUxONTJRSjJpa1BxbmpmNjBEVE1KaFU0b21XT3dsNF8zUUExejNkLWZabmo2VkNvM3BBM1poanhkdkdIak9HRVJlMDJ3bEtHQWZBZmVlVXVfalZLVWo1ZFY2TjRZbm10djNGSmxoTlkwMDJOWWFFOWJxbVpKVTl3d21QdEl6SW9aTldtRWFLUmRB0gGKAUFVX3lxTFBtWWgtVXhKdW8tUHgtN044TkQ5YmFSTGY2SVpLXzB2azV0Ty1TWkw1UzlwMG5meV9VTHVsV3ByWkxIUEYzNUw4ZUh2RW56NHBjal9WV1QweUlPNUhtZzhtSG9jRHNlZFcwVW1TV0J4a3l3SnNBTWJUUHgyX2d4aVgydHlFY2hjNnlFUQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
-
-出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxONTJRSjJpa1BxbmpmNjBEVE1KaFU0b21XT3dsNF8zUUExejNkLWZabmo2VkNvM3BBM1poanhkdkdIak9HRVJlMDJ3bEtHQWZBZmVlVXVfalZLVWo1ZFY2TjRZbm10djNGSmxoTlkwMDJOWWFFOWJxbVpKVTl3d21QdEl6SW9aTldtRWFLUmRB0gGKAUFVX3lxTFBtWWgtVXhKdW8tUHgtN044TkQ5YmFSTGY2SVpLXzB2azV0Ty1TWkw1UzlwMG5meV9VTHVsV3ByWkxIUEYzNUw4ZUh2RW56NHBjal9WV1QweUlPNUhtZzhtSG9jRHNlZFcwVW1TV0J4a3l3SnNBTWJUUHgyX2d4aVgydHlFY2hjNnlFUQ?oc=5)
-
----
-
-### [米SELLASの白血病併用療法、TP53変異型AMLで奏効率89%も株価は下落 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE9LdUtXLUNqdTlaTzZBaGUtWkpNamcyMnlPRF9XRGx4LTRwcW9xeDFEcmNqN2MtQjJ4enFJS1RKbDhMa3JVU1lDd29pcHJUc0ZBWmxMQWFZMFpXYVItenQ1bi1POE5vQXRJWjFMQUoydGVyX3lC?oc=5)
-
-2026-12-14 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
-
-出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE9LdUtXLUNqdTlaTzZBaGUtWkpNamcyMnlPRF9XRGx4LTRwcW9xeDFEcmNqN2MtQjJ4enFJS1RKbDhMa3JVU1lDd29pcHJUc0ZBWmxMQWFZMFpXYVItenQ1bi1POE5vQXRJWjFMQUoydGVyX3lC?oc=5)
-
----
-
-### [ＢＤで注目のバン仲村が「悪性リンパ腫の疑い」約４ｃｍの腫瘍発見「視力も落ちて涙袋のあたりにシコリが」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtSFYtR0daM3NKQ3dkLVVuWDM1OVY2a3Jzdm5zSkpLcW5LRkoyd0FvNHRaaGI5YUtfaXZITE54S2NvUW5XbDkxVEgxVXpSWUZjNGFTazdCYUNlbVBQRUtKc0dPeDl5ZUU?oc=5)
-
-2026-12-14 <span class="news-indication-tag">腫瘍</span> <span class="news-indication-tag">悪性リンパ腫</span>
-
-<span class="news-basis">対応：「悪性リンパ腫」→ 既存の適応症</span>
-
-出典: [デイリースポーツ](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtSFYtR0daM3NKQ3dkLVVuWDM1OVY2a3Jzdm5zSkpLcW5LRkoyd0FvNHRaaGI5YUtfaXZITE54S2NvUW5XbDkxVEgxVXpSWUZjNGFTazdCYUNlbVBQRUtKc0dPeDl5ZUU?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBkYnNkc3piOU1jSWVxeVdBVW54VFZRcXlQc2t0Y0p5M3J6V0pxQV9kMTMzWFZ4MXFjWkx4X3BCaE5jME9WZTcwZmt4UjFVNnhUWnhZMlhqU0JMUkN1S2NMNzhPdUJXczI2bVBIVGU0d2FDbVc3cjE3a1JOd2p4YVk?oc=5)
-
----
-
-### [元BD戦士・バン仲村、4cmの腫瘍発見で「悪性リンパ腫の疑い」報告 主治医から診断「流石に落ち込んだ､､､」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wRTRCRFhFMVRUOEpWTWRBanhHUW5ZTS0yWVJaVWpkLVM2alRNckZBSlhMVWdTY2V0bFU1OXVvc2N4SGdraERRWXlxS1F1YVhCZkFZ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">腫瘍</span> <span class="news-indication-tag">悪性リンパ腫</span>
-
-<span class="news-basis">対応：「悪性リンパ腫」→ 既存の適応症</span>
-
-出典: [ENCOUNT](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wRTRCRFhFMVRUOEpWTWRBanhHUW5ZTS0yWVJaVWpkLVM2alRNckZBSlhMVWdTY2V0bFU1OXVvc2N4SGdraERRWXlxS1F1YVhCZkFZ?oc=5) · [千葉テレビ放送株式会社](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNQ0pCOFZWOWZzMnd3LU9mbFAtcF9vZEdOWGY4bHl2NGJpeUdSYXRhcExHVTJVYnZhV3VqUmlwaGZxbEx0OVdIY0VFNEdhSFNCd2l2MFRTazc2Z2dNM1Rv?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9oOXhndUVZREwwaDlZSm9XOHItYXNGT3pObkkwYy1hbFZIeWVnNVBPNTFqZUxobFYxbDlvV2twZW1OYlJ1cnFOVDA4eFc1RXhqVE1Yb1BGakcwaXYxU0ZjeUprT0trQi0wU1EwOEo2bmFFeUJXTmtmdXBDVjFkRVE?oc=5)
-
----
-
-### [バン仲村氏、悪性リンパ腫の疑いと診断「腫瘍は1番大きな場所で4cmほど」（写真・画像 1/1）](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQmRyeGVPd2JNSnlHNDNycmZwVmhXWnd1M0xjMmdnalg4NzB1dUxKek93eWtJTUMyUDk1VGlOVm9XUzF4WERhQVFDSGh3dG1aX0NYd3k4ZVZ5MW1pWkJZMURZZmZtbW5yZ1N1R19JUG9kUG85TGYxdWpvbXkxRk5TMExPTmJ0bUhBUkI4TE03Z1NLM3dZMXNteDdQQnNubVo0?oc=5)
-
-2026-12-14 <span class="news-indication-tag">腫瘍</span> <span class="news-indication-tag">悪性リンパ腫</span>
-
-<span class="news-basis">対応：「悪性リンパ腫」→ 既存の適応症</span>
-
-出典: [サンスポ](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQmRyeGVPd2JNSnlHNDNycmZwVmhXWnd1M0xjMmdnalg4NzB1dUxKek93eWtJTUMyUDk1VGlOVm9XUzF4WERhQVFDSGh3dG1aX0NYd3k4ZVZ5MW1pWkJZMURZZmZtbW5yZ1N1R19JUG9kUG85TGYxdWpvbXkxRk5TMExPTmJ0bUhBUkI4TE03Z1NLM3dZMXNteDdQQnNubVo0?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMipAFBVV95cUxONmVodnczdWZfV1J2Tk9hY2ktdTJDdGV2Y1dZQ2tWREJxQW9pcE9Lcmd1ZHNtUlZzc2s5R0tkUVRRSXVSUkNESFlqUC03eS1zY2tia3R0VEhiRWpfblVTRmFwTXAtQnF3OEhkY0xmUG9xSFJFZWNqYlJDd2lTVmFfSHMxUG1nMEtVZVo3MFY5aDJlbFFDNS1RM2RKSENBM2FGTy1TONIBqgFBVV95cUxNWWNkZldPQmowRFlQUThTSTJFWHBpSHpkOFlUcFJleTVxamQ0ODVWUHpoVUgxZUZBUzAtSHpIS0xROUpkNHdFV3N1Z1hUc2I5RGJTc1ZqajRXSHRYQzhaSm5wUlNmZFVreUprQ2wyVW91MjBjZ0p1YTRrU0IweEZOQ0VqaHEtM2VXbHJvcTZkcndqbHVOdDZqak9pZ1RXMnAyNUFoTEZ0T3Q0Zw?oc=5)
 
 ---
 

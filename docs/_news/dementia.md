@@ -80,6 +80,14 @@ last_modified_at: 2026-12-31
 
 ---
 
+### [人の名前が出てこない…どこまでが「年のせい」？ 89歳の医学者が教える、物忘れと認知症の違い](https://news.google.com/rss/articles/CBMiT0FVX3lxTE96Y2l0OFV3YnFrMDFpR1JzbzhEOGVDRlg3UDJoUXl1T2ZmR202Uk5mWTl5NzdoblhHQ1ZyX2hiTTBqOWVwNzlKNUZlVGktYlU?oc=5)
+
+2026-12-28
+
+出典: [幻冬舎plus](https://news.google.com/rss/articles/CBMiT0FVX3lxTE96Y2l0OFV3YnFrMDFpR1JzbzhEOGVDRlg3UDJoUXl1T2ZmR202Uk5mWTl5NzdoblhHQ1ZyX2hiTTBqOWVwNzlKNUZlVGktYlU?oc=5)
+
+---
+
 ### [愛犬を飼えなくなったら? 24時間 手厚くケア 認知症や介護が必要な犬たちが穏やかな余生を過ごす ＜老犬ホーム物語＞前編 2026年注目の記事（RKK熊本放送）](https://news.google.com/rss/articles/CBMif0FVX3lxTE94eGtKdmJaRDJFZ25PUDktR3lYVFZWdUZOMkN4ZUFOcWYzaXZMeS1mRkhzRnBUcUJYdC1JWWdsalNkMHZ2OXFuVy1CQzBMT05lcDZndlJhQmZPYkk0MnE1ZzkyODlySGRJQVgwM1ZRbXdNdEU3MHUtUjVrVlM2Zkk?oc=5)
 
 2026-12-28
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-31
 2026-12-17
 
 出典: [Book Bang －ブックバン](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9BNl9hbl9ocXFfOWF3M1hMMlZJekRmMEtySFI2a2tiM0hQcWlzMGdvVTBMWDRIVF9EQldJbi01TGlKX2FFLVJGWWJ4M1NOb0t5YjRhZ3I1T2E?oc=5)
-
----
-
-### [「若年性アルツハイマー」は“65歳未満”で発症する？初期症状と日常生活の変化 (2026年12月17日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFAySHpnbGZsTzA1ZkV0T0wycXJYZzBaeUJzWU1aTXFzeThIRkRiX3ZKQUtFUFlVNElCTmJ4aGZuWXBqaFlLY1Fxd1dSRlBOSGhaZ1pvTVhEZGRRaXRCVlE?oc=5)
-
-2026-12-17
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFAySHpnbGZsTzA1ZkV0T0wycXJYZzBaeUJzWU1aTXFzeThIRkRiX3ZKQUtFUFlVNElCTmJ4aGZuWXBqaFlLY1Fxd1dSRlBOSGhaZ1pvTVhEZGRRaXRCVlE?oc=5)
 
 ---
 

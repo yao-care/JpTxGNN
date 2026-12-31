@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Tolvaptan に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/tolvaptan/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Tolvaptan 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Tolvaptan に関するニュースは？">
-<strong>Tolvaptan</strong> には現在 <strong>5 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>Tolvaptan</strong> には現在 <strong>6 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/tolvaptan/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（5 件）
+## 関連ニュース（6 件）
+
+### [肝がん闘病中のシム・グォンホ、血尿・肝硬変所見…医師「酒は毒薬」](https://news.google.com/rss/articles/CBMijgFBVV95cUxNc2d3ZHRiOUp6RDZhb2pjZHFzdW5DNlJtV1UxbFQ2TzB6b3Y4bzdsM0ZWbnppSjFLSmlZZFRhSGZRTkJ0WUlzMUVOSkdOdEZ1YUdoTzZRTFpQbE9WWU9od0hLVFNmY3A5M1FWcEVHNGstbHZGZ0hnYjdNeFgtV2lzZU9vMUpWQ1d1WE9CYTdn?oc=5)
+
+2026-12-31 <span class="news-indication-tag">肝がん</span> <span class="news-indication-tag">肝硬変</span>
+
+<span class="news-basis">対応：「肝硬変」→ 既存の適応症</span>
+
+出典: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxNc2d3ZHRiOUp6RDZhb2pjZHFzdW5DNlJtV1UxbFQ2TzB6b3Y4bzdsM0ZWbnppSjFLSmlZZFRhSGZRTkJ0WUlzMUVOSkdOdEZ1YUdoTzZRTFpQbE9WWU9od0hLVFNmY3A5M1FWcEVHNGstbHZGZ0hnYjdNeFgtV2lzZU9vMUpWQ1d1WE9CYTdn?oc=5)
+
+---
 
 ### [肝臓がんを克服したと思ったのに…シム・グォノ、健康診断で肝硬変の所見](https://news.google.com/rss/articles/CBMiVEFVX3lxTE82SXJuWDNLSXROTVY5Tm5HYk5DV3I3NkhOanhrTW0yRzBtLW4zT185dXg1YnJhZm42MkxDMUswRTdPdmRuY0xFTGdBY2luVHphbWI1OA?oc=5)
 

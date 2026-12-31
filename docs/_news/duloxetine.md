@@ -46,7 +46,7 @@ last_modified_at: 2026-12-31
 
 ### [糖尿病検診の対象年齢を35歳に引き下げる。](https://news.google.com/rss/articles/CBMidEFVX3lxTFBQazRqVzBES3ZqNGZKTVlnTlNiVXFCUEcyTDQwNVVKY0xPQ3hPb1VaRWRIbnRyYVNwNGl5Qm16dVZOR1l2UC13Mkx1ejVTUUdrQXlrU1RkVVV4S1ByMU1USlE2MnMwbXRhVjQ1Y1VYUHlMdVdv?oc=5)
 
-2026-12-30 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">2型糖尿病</span>
+2026-12-30 <span class="news-indication-tag">糖尿病</span>
 
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
@@ -131,6 +131,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [メディカルドック](https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xWGQxYTRleXFvZ0NIbFZxMW9mYnlHaWFJRU9NVWRhVElybFN4TWZIVFcyZjZMRm93TldDMk1BbHVodVZ2ZldOTFRaeWhoeHNXWkE1bjVFRjZ0OGpv?oc=5)
+
+---
+
+### [糖尿病眼手帳をアプリ化、紙の利用率7.1％に対し利用希望43.7％－順天堂大ほか](https://news.google.com/rss/articles/CBMidEFVX3lxTFBVOW9zbmlnLWltUXZvVmFVWUN2NXRFOGdmYVgwWnYwSUo5WTRXVFNjNG9PTnpuMEFsd0ZQVTFIa3RxeEFMOWt2elNVeGtXeU9KVngwVGl1UkMwbVRQejM3T3V3SG9CQ09UQ3dCZHM2dVA3RURK?oc=5)
+
+2026-12-28 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [QLifePro](https://news.google.com/rss/articles/CBMidEFVX3lxTFBVOW9zbmlnLWltUXZvVmFVWUN2NXRFOGdmYVgwWnYwSUo5WTRXVFNjNG9PTnpuMEFsd0ZQVTFIa3RxeEFMOWt2elNVeGtXeU9KVngwVGl1UkMwbVRQejM3T3V3SG9CQ09UQ3dCZHM2dVA3RURK?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「変形性膝関節症」→ 既存の適応症</span>
 
 出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE01QlY4aE96SDM0S1E3Z252dzlVRXpOM0ItUWtCYlZoVWJHdEY2em5MU2E2UU16SVlnWWQ3Z2daQ3llZ2pScWFULUhGcGVPbElkdVlKazZfWVpMSjdraTBiS0JOcVp6eUtldHc?oc=5)
-
----
-
-### [変形性膝関節症の注射回数を比較した研究論文が掲載 - Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1HbWROY3pkSlM5ZnEyV205c2FqRGtpZS02TEthaW5FMy1IdTV1VEdBSVZVMEpjemVETU9fTWN0Ml9hODV0QXpJ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">変形性膝関節症</span>
-
-<span class="news-basis">対応：「変形性膝関節症」→ 既存の適応症</span>
-
-出典: [Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1HbWROY3pkSlM5ZnEyV205c2FqRGtpZS02TEthaW5FMy1IdTV1VEdBSVZVMEpjemVETU9fTWN0Ml9hODV0QXpJ?oc=5)
 
 ---
 

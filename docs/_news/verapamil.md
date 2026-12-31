@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ワソラン錠４０ｍｇ（選） に関する健康ニュース。予測適応症 6 件。"
 permalink: /news/verapamil/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # ワソラン錠４０ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="ワソラン錠４０ｍｇ（選） に関するニュースは？">
-<strong>ワソラン錠４０ｍｇ（選）</strong> には現在 <strong>39 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
+<strong>ワソラン錠４０ｍｇ（選）</strong> には現在 <strong>41 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/verapamil/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（39 件）
+## 関連ニュース（41 件）
+
+### [65歳で胸痛と息切れを訴えたことがきっかけで、先天性動脈管開存症が発見された。](https://news.google.com/rss/articles/CBMiowFBVV95cUxQb1RScWdZZTcwWWU5eDhhalZMVFlfODhpSTlUMGctZnU0WVlEY0V0dDRMdmpueDdXMmpVSEZ3WmFNYjExUk1vMEFIcWJkVVJMaDdUN2I1Vy1PUG5GeFB2aGtGZXhoQmpaYklRUWdzczFLeVMybWx3U2ZsWXYxaFNzLXZqMWN6U3RudWpZRW9xRHZRVTFWTFoyZWVJS0pPUUpnZ0s4?oc=5)
+
+2026-12-31 <span class="news-indication-tag">胸痛</span>
+
+<span class="news-basis">対応：「胸痛」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQb1RScWdZZTcwWWU5eDhhalZMVFlfODhpSTlUMGctZnU0WVlEY0V0dDRMdmpueDdXMmpVSEZ3WmFNYjExUk1vMEFIcWJkVVJMaDdUN2I1Vy1PUG5GeFB2aGtGZXhoQmpaYklRUWdzczFLeVMybWx3U2ZsWXYxaFNzLXZqMWN6U3RudWpZRW9xRHZRVTFWTFoyZWVJS0pPUUpnZ0s4?oc=5)
+
+---
+
+### [養老孟司=1990年撮影｜「バカの壁」がベストセラー、愛猫との別れ、心筋梗塞、肺がんで闘病.｜写真｜【西スポWEB OTTO!】 - 西スポWEB OTTO!](https://news.google.com/rss/articles/CBMihwFBVV95cUxPbTU3ZlhoT0k5RjN0X3NqWmFzLU8xUjhBVWZQNWNNVTJpTjh5X3hBeEQxWTlZb1BvS193ZHpJNkVJNlNGYk00RGRBWmQzWHVOOEg1LWhQVnZfaDI1TFVMbVBRd2xlcUFySVk5TUNHR0ktbjFDN3RDY3kzY3BRR0ZIWE92Tk10SjA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">肺がん</span> <span class="news-indication-tag">心筋梗塞</span>
+
+<span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
+
+出典: [西スポWEB OTTO!](https://news.google.com/rss/articles/CBMihwFBVV95cUxPbTU3ZlhoT0k5RjN0X3NqWmFzLU8xUjhBVWZQNWNNVTJpTjh5X3hBeEQxWTlZb1BvS193ZHpJNkVJNlNGYk00RGRBWmQzWHVOOEg1LWhQVnZfaDI1TFVMbVBRd2xlcUFySVk5TUNHR0ktbjFDN3RDY3kzY3BRR0ZIWE92Tk10SjA?oc=5)
+
+---
 
 ### [41歳での心筋梗塞：脂質異常症によるリスクはしばしば見過ごされがちである。](https://news.google.com/rss/articles/CBMilwFBVV95cUxOYzBkR3FabDZFUVptTmh1aWViR3VnelF0cEZHUHg0NU05Ulo3eE80Y1NQU0ltcWgxeWZ5bFlDVG9wVy13WF9xemlYdW9PUUF3YURvNVVLdVBKSHc5djNEZV9yY05VYVJsQW1FU2xhX2xsTmR0WXBNOW1iQUpMeEt1Wndoa0lGWHVZWjlFYzhyUWhFZVhFUVZn?oc=5)
 

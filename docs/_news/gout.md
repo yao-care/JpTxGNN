@@ -3,9 +3,9 @@ layout: default
 title: "痛風 (gout) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "痛風 (gout) に関する健康ニュース。ニュース 32 件、関連医薬品 8 件。"
+description: "痛風 (gout) に関する健康ニュース。ニュース 37 件、関連医薬品 8 件。"
 permalink: /news/gout/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # 痛風 (gout) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="痛風 (gout) に関するニュースは？">
-<strong>痛風 (gout)</strong> には現在 <strong>32 件</strong>の関連ニュースと 8 件の関連医薬品があります。
+<strong>痛風 (gout)</strong> には現在 <strong>37 件</strong>の関連ニュースと 8 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,47 @@ last_modified_at: 2026-12-29
 </ul>
 </div>
 
-## 関連ニュース（32 件）
+## 関連ニュース（37 件）
+
+### [「痛風発作」はいきなり激痛になる？足の親指だけではない、発作前の関節の変化とは](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaZFFFRU5ScUlVek1NWWphNmY5Wm43bzJRZS1iMS1LZG45RnkwR2NqVmFraUVsTndVWFFYNW80RTQ2MzVyS1Q0enRqd1Q0Z1hqN0lsSHJJNnVUaWdMQV9R?oc=5)
+
+2026-12-31
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaZFFFRU5ScUlVek1NWWphNmY5Wm43bzJRZS1iMS1LZG45RnkwR2NqVmFraUVsTndVWFFYNW80RTQ2MzVyS1Q0enRqd1Q0Z1hqN0lsSHJJNnVUaWdMQV9R?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Rek1CU3RSVlFPanhoQTdXWkRMdEh6dXhYRV9FbEFmTG9MSHFGYUJxQzFLQlhQVUpUTmNrbzdPNUM5WmNrTEVmS3RQS0lSVlhVZnNxczVFNVRYYklSTnc?oc=5)
+
+---
+
+### [Netflix「ハニートラップ」のニセ番組「レーガン芸人大運動会」がYouTubeで公開 “痛風”ジャンボたかおら事情知らぬ芸人たちの奮闘に「フルで見たい」の声続出](https://news.google.com/rss/articles/CBMieEFVX3lxTE53Z1hVSXZQT2UyZ3p5b1E1bXF4NTQ1MEt6a3ZNN1pXX0JuTlNPeE9sS0JCUWVXRkladm1BYW9WU1lkeXllYXd0WVpoWlMta19qUGZRR3VrWWt2WWktanpPY3Nmdm5jMUVuQVZyZGtjUkkwMU5xaVBYN9IBjAFBVV95cUxNTldzTUNSN0VYREp5OGtlVTVoa2NMT0ZPTlNQTG1jNUF2ZjFBWGlVSGV0MEM4VzdpMUl0UWM1NmRoY3ZZYzJFV2ZCdUtGem9Pem1xVDUybHV5N2tfWExGOUJZMzN4bmZXaWEtOXRBTkl6Z1hxcnlFYWJIcWpxVjhac1E5dFk2OUFTT0RnTw?oc=5)
+
+2026-12-30
+
+出典: [zakⅡ](https://news.google.com/rss/articles/CBMieEFVX3lxTE53Z1hVSXZQT2UyZ3p5b1E1bXF4NTQ1MEt6a3ZNN1pXX0JuTlNPeE9sS0JCUWVXRkladm1BYW9WU1lkeXllYXd0WVpoWlMta19qUGZRR3VrWWt2WWktanpPY3Nmdm5jMUVuQVZyZGtjUkkwMU5xaVBYN9IBjAFBVV95cUxNTldzTUNSN0VYREp5OGtlVTVoa2NMT0ZPTlNQTG1jNUF2ZjFBWGlVSGV0MEM4VzdpMUl0UWM1NmRoY3ZZYzJFV2ZCdUtGem9Pem1xVDUybHV5N2tfWExGOUJZMzN4bmZXaWEtOXRBTkl6Z1hxcnlFYWJIcWpxVjhac1E5dFk2OUFTT0RnTw?oc=5)
+
+---
+
+### [痛風のリスクを高める！ 暴飲暴食が危険な理由 - Excite エキサイト](https://news.google.com/rss/articles/CBMidEFVX3lxTE5zdmpFQk5Ic21weHJUX25BdXJqLTFFZlhFWUNJS00yZ1YxWVlicm9jOVg5UWhtZVFxUW5LRWpzR3d6QW9ZOGRaRDVTRHAyNXNlakxkN1BuUzZBbndWYUJEOGhsUWp3S2dwVVpLMFZJSW9TTDNC?oc=5)
+
+2026-12-30
+
+出典: [Excite エキサイト](https://news.google.com/rss/articles/CBMidEFVX3lxTE5zdmpFQk5Ic21weHJUX25BdXJqLTFFZlhFWUNJS00yZ1YxWVlicm9jOVg5UWhtZVFxUW5LRWpzR3d6QW9ZOGRaRDVTRHAyNXNlakxkN1BuUzZBbndWYUJEOGhsUWp3S2dwVVpLMFZJSW9TTDNC?oc=5)
+
+---
+
+### [静岡には「痛風鍋」も…2026年「今年の一皿」は『背徳グルメ』 “高糖質・高カロリー”で罪悪感楽しむスタイルが爆発的人気 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9iTGpwNUVJQWdRbEttVDFrb0xBUFBVeWFVYjJqRjFtV3k3cjdkaklKT29FRTVJZ2hYU3lvemlRQ3R6TXJuYlNPN0FhczJxT3J3M01hWkZmTkxzUUQtUlFlZXZZSzlnUXZRQmIzbGtn?oc=5)
+
+2026-12-29
+
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9iTGpwNUVJQWdRbEttVDFrb0xBUFBVeWFVYjJqRjFtV3k3cjdkaklKT29FRTVJZ2hYU3lvemlRQ3R6TXJuYlNPN0FhczJxT3J3M01hWkZmTkxzUUQtUlFlZXZZSzlnUXZRQmIzbGtn?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxONWhYSk1ac052cnJVX2dHN19vZGFEMm9yR0c0eGdBdTAweGsxYjRZOXBvX1BhZVQ0M0RORmpaczNReGZZQmJ5NlVUdGFyNGNtTU44SGVpclg0OFRaRkRpQ08tRmdmU2NtdjRUSTM1ajJhdklCb095d1RJLURIdEU3bGpESkxva1VCOTV0N193?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBRTnRZLVlYYjVHay1SOTc3NjdvWmhPWVRselJtdmVndWFwdEVPQ3Q0NDBKVzdMN240Mlgyb3RCX3JBbmJWaUxWOXp5VVAyWFNrVTFmM21sR09wQVJYSEM0eE5uWVk1SUNFQkxUMGFfLWtRRFBoN0lUNDVZU3Z0cUk?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMiekFVX3lxTFBfUm5ibkJVaUlBQUZNSDc0elZZek5UX2I0OGJlc0RXTExhQkVXZDFSV3dCS0QzVHFyb0ptLS1IcXBUeFJLcTdscUs1LUFDMU1FWjdhMDNHaUlOWjROdVF2S1laRFY1eEdBX19YS1JlNmlQcWxLWWY4SVVR0gF2QVVfeXFMUHROZUdrTnlQazVhcmVieERwT3NZeGhQRDNSX29sMnAwc0JxcTdYUDN2WkQ4SWhBbmlMc1ctVDZ3cnE4TktVSFR4akE0V3hFMHR1NXF2dC1zRU9wTHNSUFptMFFEYjBHZGdMaUlxcUVuQzVCVmhkZw?oc=5)
+
+---
+
+### [きょうの健康 痛風は中高年男性だけの病気じゃない！ 尿酸値を下げる生活](https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tWkdoajhQWXhkc3otbzVrb3Fzci1RVXBmSlhrckltMGVXTWlDeVhMbTZEcXBQZmt6NTZ4S1UtazdVMGd4T3pRMEt2dUdlQzduV2c?oc=5)
+
+2026-12-28
+
+出典: [WEBザテレビジョン](https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tWkdoajhQWXhkc3otbzVrb3Fzci1RVXBmSlhrckltMGVXTWlDeVhMbTZEcXBQZmt6NTZ4S1UtazdVMGd4T3pRMEt2dUdlQzduV2c?oc=5) · [WEBザテレビジョン](https://news.google.com/rss/articles/CBMiUkFVX3lxTE92SDE1ZlZZNVJRdGRsMXRBblhNRlJiQ3R3al9DSjhGSFprbzQycHVmanZBX1RKdUxzdHpnTl9wVGlOUzNja1U5WlFIRHVjeW1XNlE?oc=5)
+
+---
 
 ### [痛風が再発したと思っていた男性は、白血病だと知って衝撃を受けた。](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQm1yckhXeEdXT0NsaVRsMFNZcWxXSlJ2Y2hHck9vSzQtbTkwQkx3SzVsQ29FQTJINnNDVm5scUlsVnR4aDRJaHpNNkNTaEw0dk5ISkp5em4xSWltZ1RiS3JsS1NidF9rYnM0Smpqb3FlSjBlUVZaSmZkLXJqa1J1NHgxellIOWtxeDJLZ2NQN1lRRW1YdWlDUkFWb3BTOGc?oc=5)
 

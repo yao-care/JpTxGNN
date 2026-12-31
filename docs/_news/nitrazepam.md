@@ -75,16 +75,6 @@ last_modified_at: 2026-12-31
 
 ---
 
-### [睡眠障害治療市場―2026年～2034年の世界市場規模、シェア、動向および成長に関するレポート](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XVFFtSGZuNUhJUjZiYkxwYVlGWUVoUXlDTWd4VlAyM0RSU3Z4bXVURFFONjZhTFNHcTdHLURicFlIX0wyaXJoUFQtcWstREk?oc=5)
-
-2026-12-25 <span class="news-indication-tag">睡眠障害</span>
-
-<span class="news-basis">対応：「睡眠障害」→ 既存の適応症</span>
-
-出典: [Newscast.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XVFFtSGZuNUhJUjZiYkxwYVlGWUVoUXlDTWd4VlAyM0RSU3Z4bXVURFFONjZhTFNHcTdHLURicFlIX0wyaXJoUFQtcWstREk?oc=5)
-
----
-
 ### [睡眠障害治療市場―2026年～2034年の世界市場規模、シェア、動向および成長に関するレポート](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwSzFXMEI5UWlmbUlHUWRMdGZvY2lBd1lQZ1hJdEZsdTU0U1Z1NDVSbm1QRW1DWU9jWDBnUnFUVEt6eEQzemxGRDAxZEdPZw?oc=5)
 
 2026-12-25 <span class="news-indication-tag">睡眠障害</span>
@@ -92,6 +82,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「睡眠障害」→ 既存の適応症</span>
 
 出典: [アットプレス](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwSzFXMEI5UWlmbUlHUWRMdGZvY2lBd1lQZ1hJdEZsdTU0U1Z1NDVSbm1QRW1DWU9jWDBnUnFUVEt6eEQzemxGRDAxZEdPZw?oc=5)
+
+---
+
+### [睡眠障害治療市場―2026年～2034年の世界市場規模、シェア、動向および成長に関するレポート](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XVFFtSGZuNUhJUjZiYkxwYVlGWUVoUXlDTWd4VlAyM0RSU3Z4bXVURFFONjZhTFNHcTdHLURicFlIX0wyaXJoUFQtcWstREk?oc=5)
+
+2026-12-25 <span class="news-indication-tag">睡眠障害</span>
+
+<span class="news-basis">対応：「睡眠障害」→ 既存の適応症</span>
+
+出典: [Newscast.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XVFFtSGZuNUhJUjZiYkxwYVlGWUVoUXlDTWd4VlAyM0RSU3Z4bXVURFFONjZhTFNHcTdHLURicFlIX0wyaXJoUFQtcWstREk?oc=5) · [Newscast.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4RzJxbFBTSTZ5T3ZUNlNwTENxVUJNdE9neEV5SHR1b1dJUGVoMkU1YUJzcXJnSVRJUDlqSDFsU3RjMHVRWnVybUpuZ0l3bkU?oc=5) · [Newscast.jp](https://news.google.com/rss/articles/CBMiR0FVX3lxTE0xSFAxNERLWHk2MjZuUHpGS3ZLclRUYmF3cFlVWnd0MXRJZGx0alJJWmJYNGdEWU9iYU9nTVhqTlpWX1JuYjZj?oc=5) · [Newscast.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XTk1ldVFLOFJCMHNEUTc3OGN0b09oRjNjYzFxdkkydVJ0UVlTWnQwQzU4b0JlX3BPVUg3R29tZW44aHdOWWpRTEVfOXp1Vkk?oc=5)
 
 ---
 

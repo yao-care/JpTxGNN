@@ -3,9 +3,9 @@ layout: default
 title: "心筋梗塞 (myocardial infarction) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "心筋梗塞 (myocardial infarction) に関する健康ニュース。ニュース 25 件、関連医薬品 3 件。"
+description: "心筋梗塞 (myocardial infarction) に関する健康ニュース。ニュース 26 件、関連医薬品 3 件。"
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # 心筋梗塞 (myocardial infarction) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="心筋梗塞 (myocardial infarction) に関するニュースは？">
-<strong>心筋梗塞 (myocardial infarction)</strong> には現在 <strong>25 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>心筋梗塞 (myocardial infarction)</strong> には現在 <strong>26 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-30
 </ul>
 </div>
 
-## 関連ニュース（25 件）
+## 関連ニュース（26 件）
+
+### [養老孟司=1990年撮影｜「バカの壁」がベストセラー、愛猫との別れ、心筋梗塞、肺がんで闘病.｜写真｜【西スポWEB OTTO!】 - 西スポWEB OTTO!](https://news.google.com/rss/articles/CBMihwFBVV95cUxPbTU3ZlhoT0k5RjN0X3NqWmFzLU8xUjhBVWZQNWNNVTJpTjh5X3hBeEQxWTlZb1BvS193ZHpJNkVJNlNGYk00RGRBWmQzWHVOOEg1LWhQVnZfaDI1TFVMbVBRd2xlcUFySVk5TUNHR0ktbjFDN3RDY3kzY3BRR0ZIWE92Tk10SjA?oc=5)
+
+2026-12-31
+
+出典: [西スポWEB OTTO!](https://news.google.com/rss/articles/CBMihwFBVV95cUxPbTU3ZlhoT0k5RjN0X3NqWmFzLU8xUjhBVWZQNWNNVTJpTjh5X3hBeEQxWTlZb1BvS193ZHpJNkVJNlNGYk00RGRBWmQzWHVOOEg1LWhQVnZfaDI1TFVMbVBRd2xlcUFySVk5TUNHR0ktbjFDN3RDY3kzY3BRR0ZIWE92Tk10SjA?oc=5)
+
+---
 
 ### [41歳での心筋梗塞：脂質異常症によるリスクはしばしば見過ごされがちである。](https://news.google.com/rss/articles/CBMilwFBVV95cUxOYzBkR3FabDZFUVptTmh1aWViR3VnelF0cEZHUHg0NU05Ulo3eE80Y1NQU0ltcWgxeWZ5bFlDVG9wVy13WF9xemlYdW9PUUF3YURvNVVLdVBKSHc5djNEZV9yY05VYVJsQW1FU2xhX2xsTmR0WXBNOW1iQUpMeEt1Wndoa0lGWHVZWjlFYzhyUWhFZVhFUVZn?oc=5)
 

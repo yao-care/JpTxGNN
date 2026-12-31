@@ -113,6 +113,16 @@ last_modified_at: 2026-12-31
 
 ---
 
+### [レボフロキサシン点眼液1.5%「キッセイ」の基本情報（薬効分類・副作用・添付文書など）｜日経メディカル処方薬事典](https://news.google.com/rss/articles/CBMie0FVX3lxTE9PV01SU3Nfa0hwOTBLc0d0MUJuNWtDY2NucFgzUVpJdlg1VXhYOF91MGFuenpJNU9vbURGRzhTSnVjVWRDY2dKMFhSYXFRMkg3T0hydmFFejU2NG51b0c1N1dTYWJLS293NnhUOXE3cDFISDI5WkdMY3pZcw?oc=5)
+
+2026-12-25 <span class="news-drug-tag">レボフロキサシン点眼液０．５％「ニットー」</span>
+
+<span class="news-basis">対応：「レボフロキサシン点眼液」→ ニュースが本剤に言及</span>
+
+出典: [日経メディカル](https://news.google.com/rss/articles/CBMie0FVX3lxTE9PV01SU3Nfa0hwOTBLc0d0MUJuNWtDY2NucFgzUVpJdlg1VXhYOF91MGFuenpJNU9vbURGRzhTSnVjVWRDY2dKMFhSYXFRMkg3T0hydmFFejU2NG51b0c1N1dTYWJLS293NnhUOXE3cDFISDI5WkdMY3pZcw?oc=5)
+
+---
+
 ### [妊娠29週の女性が、インフルエンザA型による合併症（重度の肺炎を含む）のため、危篤状態に陥っている。](https://news.google.com/rss/articles/CBMinAFBVV95cUxQSFFaZXVhY3NvT01LVENiMl9QcEpkX045MWdDanRsVXJlTXE1SEFBbWM1bjNPOGlUcXVMWXhlbGp2bHVDZ3lub2w1MXFvLVlGVjhfZElBOUVpOUZ4RVdKeFBBVEVmZGNSTmg1dVN0dFhYOF9FdlBSSU5IYmpYaU40Z2psUE0zTTU1OXQ2NGlQNndRcW1IV0RNV0dmeG4?oc=5)
 
 2026-12-25 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">インフルエンザ</span>
@@ -420,16 +430,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
 
 出典: [読売新聞](https://news.google.com/rss/articles/CBMibkFVX3lxTFBjSVFNMUx3TFhNY2JJMlFFZXQ0eUoyNU1XZTV6bFgzY2dRMm1qMG43ZFN0X25UOU93SlRWWHdNenIxeWN3ZnB0WFk3N0J3SFNCWGpSOWd0RXdpMnJtVFoxdV9MdXpmQWlTNS1OQ1hn?oc=5)
-
----
-
-### [蒼井そらが海外で夜間救急に駆け込んだと告白「急性気管支炎になって」 (2026年12月1日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mR3E1eVhmRGplc2lyejlRWXF4REYyblpzLUpsUG11Qm4wR3pmUjA0dWZtRWdPVUE0WWN4dmIwM3YxcnAtVWczUDhVRnA0SlBtTExYZjRPX295VnZuOGc?oc=5)
-
-2026-12-01 <span class="news-indication-tag">気管支炎</span>
-
-<span class="news-basis">対応：「気管支炎」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mR3E1eVhmRGplc2lyejlRWXF4REYyblpzLUpsUG11Qm4wR3pmUjA0dWZtRWdPVUE0WWN4dmIwM3YxcnAtVWczUDhVRnA0SlBtTExYZjRPX295VnZuOGc?oc=5)
 
 ---
 

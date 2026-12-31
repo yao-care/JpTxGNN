@@ -46,6 +46,56 @@ last_modified_at: 2026-12-31
 
 ---
 
+### [性交渉での感染が都市圏で増加…ウイルス原因の血液がん「ATL」1年以内の再発が7割、新薬開発の現在地 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE1nOHJkcnZxRFNFR2FraXFOamluV2I0bnYtemtWV2F4dS1FOFZHUzc2QnoxZDBOYV96MThqeUlmMkhVMjQ2cFdfRTlZcm1oRGJlQmNVZmFSN1BfMUFEMkY4R0VyVGN4Q3VqR1RuRHp3?oc=5)
+
+2026-12-30 <span class="news-indication-tag">血液がん</span>
+
+<span class="news-basis">対応：「血液がん」→ 既存の適応症</span>
+
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE1nOHJkcnZxRFNFR2FraXFOamluV2I0bnYtemtWV2F4dS1FOFZHUzc2QnoxZDBOYV96MThqeUlmMkhVMjQ2cFdfRTlZcm1oRGJlQmNVZmFSN1BfMUFEMkY4R0VyVGN4Q3VqR1RuRHp3?oc=5) · [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBIZUxtUjYzNXp6TXVDdjQ3TmFwOEtEcmlwM2tyYWJnR3RudnVSWGtSeEYxREU5bjFWOEhmT3lRYjM2OHZ2RmxlbG5raDhIckRYZE5ZWkhaZw?oc=5)
+
+---
+
+### [白血病患う松尾さん（浅口）へエール 俳優阿部寛さんから「ファイト」の色紙](https://news.google.com/rss/articles/CBMicEFVX3lxTE5nWjlCYlMxUDd0X0Racl9YM01TQU4tTHFTWlBBYUpuU0Vfek91am9ZX1BCTFlPUW1pMjd1TjluamxuUnhER2pWcUVkOHh3Uk10XzNuUWJnZmh6X25VYTlSWDcxVS10WWhpRlFRcnpneUo?oc=5)
+
+2026-12-30 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE5nWjlCYlMxUDd0X0Racl9YM01TQU4tTHFTWlBBYUpuU0Vfek91am9ZX1BCTFlPUW1pMjd1TjluamxuUnhER2pWcUVkOHh3Uk10XzNuUWJnZmh6X25VYTlSWDcxVS10WWhpRlFRcnpneUo?oc=5)
+
+---
+
+### [血液がんに対するCAR-T療法の世界市場（2026年～2032年）、市場規模（標的：CD19、標的：BCMA、その他）・分析レポートを発表](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBudk1EOEQyVDJvcnB1dVNpYWQyRVphNFlhUmVObnJBb2FLTzZOZWlia3lJZ1MybkUwSF9objk5R0dBZVM1RUhB?oc=5)
+
+2026-12-30 <span class="news-indication-tag">血液がん</span>
+
+<span class="news-basis">対応：「血液がん」→ 既存の適応症</span>
+
+出典: [Newscast.jp](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBudk1EOEQyVDJvcnB1dVNpYWQyRVphNFlhUmVObnJBb2FLTzZOZWlia3lJZ1MybkUwSF9objk5R0dBZVM1RUhB?oc=5)
+
+---
+
+### [アン・ボヒョン、韓国白血病子ども財団に1億ウォンを寄付 10年前から始まった優しい影響力 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9FZlo5TS1rV0MyZUpSaUxtVUl3bmQ2Y1hCTWYyX0pvRnpuSm1wMDhwM0QwQ0VPS3Bjd2kwSk80SzJ6T2FJeGtsYzdpMVZKbnBxOEhWNVZFTHNGWEhtQ19MdTlpT2QzRnFLdGNzWnNR?oc=5)
+
+2026-12-29 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9FZlo5TS1rV0MyZUpSaUxtVUl3bmQ2Y1hCTWYyX0pvRnpuSm1wMDhwM0QwQ0VPS3Bjd2kwSk80SzJ6T2FJeGtsYzdpMVZKbnBxOEhWNVZFTHNGWEhtQ19MdTlpT2QzRnFLdGNzWnNR?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE93U0RORG8zYTY3MnpLY191RFllVWd0cDlKYmMzYVJuYXlJYllGTDV3Rll0azl3Qi0wZVJqMS0wX1JsSjhZTEVxeHB3aUUzYlhyLUFDLVFNNFdrQjRQSlZ5Tk9hWVJkdHljMjZYNUVwWVBXQjVmbV8yVTlwcU1MVE0?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxNd2w2TUZMeXVXNjhkbkV0LTQwbDMwSFd1YVJnUXFTakRMUnJDLTNwM2pMd2h5NEQzOE5PY0pFLUpMamhlMXpOWTZrUGRHYUpsU1A4Wmt6RzhfMHc1aVlpSFZsbnpLRV9qd05WMzZ5NHVjQlU3enZNdzRjeHdFb1ZLekxqdmRmSFBPX3BnX3F3?oc=5)
+
+---
+
+### [アン・ボヒョン、韓国白血病子ども財団に1億ウォンを寄付 10年前から始まった優しい影響力 (2026年12月29日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DR0g2bkVZdEtIMzlkc1VLZk5iNXV3MWxkZEpVd2lHeHZhVzk0YlFOSHZoS2tHUklkMGpwYm9LZFRlbkxqYTAwTnZPb3RoRTBtSUNCR2U0aW56a3V6cHc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DR0g2bkVZdEtIMzlkc1VLZk5iNXV3MWxkZEpVd2lHeHZhVzk0YlFOSHZoS2tHUklkMGpwYm9LZFRlbkxqYTAwTnZPb3RoRTBtSUNCR2U0aW56a3V6cHc?oc=5)
+
+---
+
 ### [ブロードウェイのベテランたち、血液がん研究のためにブレット・ハンナ＝シャフォードを追悼するハーフマラソンに参加](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOTFaYmtoYUkwdmNHR2ZObTNtMVJZalozYS1CNk16ai0xczRNTFNpYzUzdm9GaGpTYlBDRXNEREpsUTA1V1g4eE81bmxZVmZGSmpramNoUGVubXJMdjdIMkJ3QlVhakxpQ2d2QVJaZWk3NEswdWhzOC11c29mZkN3eXZEMnlmZlY1em03NThVT0JBYjVxeFhETWNDYTlUenpMWFJneTN1MkF5LThZbnUyRVgyMnl0aER1MWx6YXhicjZzTkNkR3l6TnpES1FJUkk2dlQ2ZmNqaFFhblgySEJYUU1zXzE?oc=5)
 
 2026-12-28 <span class="news-indication-tag">血液がん</span>
@@ -483,56 +533,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「白血病」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQWlh0cDhRcmJLSDR5WTdkX3ctUC1YZmg3OGk1Y2l4UlRVbzJYeE1RbVB2S2N2aUdQc0tWbUZfWFFrc2ZqQ1lpOWRMdDgtY1p3Y2FMdnBTN1NJaGlfUW5fdHoyTDdqNncxVUtSUThyaUVmV3FWaU5nb1lkOVVoTUd6U3hTMHJvYjhvdlRMZ24wVGlVQ2x0Ynl2bExaQkltSWtZOEww?oc=5)
-
----
-
-### [【闘病】人間ドックで白血球が低いと言われて2カ月 出血で判明した『急性前骨髄球性白血病』](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fTndkMmFiQ1lfU3FEZlg0ZGx4a0dsVUVwTGxCNFF5aXBhTzI4Wl9CcWxDd1pYLVlRX1h1aUhTeDlBZ2JSdHlXOTNwbG92TzVod0d3Rl8xSkJjSV9UQTVz?oc=5)
-
-2026-12-13 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fTndkMmFiQ1lfU3FEZlg0ZGx4a0dsVUVwTGxCNFF5aXBhTzI4Wl9CcWxDd1pYLVlRX1h1aUhTeDlBZ2JSdHlXOTNwbG92TzVod0d3Rl8xSkJjSV9UQTVz?oc=5) · [メディカルドック](https://news.google.com/rss/articles/CBMif0FVX3lxTFBQekhPM2JrTHY1UWFRSkRObDZtLVdkVThDYnhTQ0l0cmdndE5kcTV1ajBWTmhGTmczTHF5ZXVmV0lnQjljY0VSTDF2MS1uWFhDc016YmthcE11czV6TDNNZl9FUVE0Q2RCdWIxZ1NYSUx3eXR1X0JQX1QtWnBXN3M?oc=5)
-
----
-
-### [VironexisのTim Cripe氏、肝臓への1回投与遺伝子治療で白血病患者3人が1年間寛解維持と発表 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vN2Z6SFpXTGhOai1IdXlSUHczcFcxRXdISU9lVnVYUGh6ZjZBWDNqUklkdXhHQ1RaQjZqcFo3MXNEakd1OTVJRjRkVEFwLVo3NTZlRW9QVmNQZw?oc=5)
-
-2026-12-13 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
-
-出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vN2Z6SFpXTGhOai1IdXlSUHczcFcxRXdISU9lVnVYUGh6ZjZBWDNqUklkdXhHQ1RaQjZqcFo3MXNEakd1OTVJRjRkVEFwLVo3NTZlRW9QVmNQZw?oc=5)
-
----
-
-### [「白血病」闘病中のネイボール、今年２度インフルエンザ罹患し「落ちた免疫力を実感」告白 (2026年12月11日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE43QlphaWJWUk9vX3J2LXRfbnlDekR5cFF4clg5cllzUUpwRG1sbU9YV21YNW5SUWZFSldhREtGdmRQMkF5bWwyVkpPT21hdjhyUmQzeC13Wmg5M1BBdkE?oc=5)
-
-2026-12-11 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE43QlphaWJWUk9vX3J2LXRfbnlDekR5cFF4clg5cllzUUpwRG1sbU9YV21YNW5SUWZFSldhREtGdmRQMkF5bWwyVkpPT21hdjhyUmQzeC13Wmg5M1BBdkE?oc=5)
-
----
-
-### [「白血病」闘病中のネイボール、今年２度インフルエンザ罹患し「落ちた免疫力を実感」告白](https://news.google.com/rss/articles/CBMid0FVX3lxTE53VjRCSDRZeTdKRVJsQUNxY2Vsd2pVQUlrdUV5Z0E2ZEtSelplVDFpbVZsaW5rXzd6NUZCMUJkU0c0WEdwRHZZYmpCU1ExSTZlTUxPakhpdDhHRjYzc0RUbzd4R1UyRGxrenlnVExNclhqeDY4V3Vn0gF_QVVfeXFMTURVQ292QlNxS0NCUkRlV3lkeTIwRzRRQ25OOUh6MXlXVmNMWFN5eE9TOGUzN2VrOUYwX2ViSTVtdzVXUGY0bVZLaDQwVzFLeVl6V1plYkRyQnhwUVlvLURYMzJFckRURlpWc245bE5SbXZIZ2dhOUhtbEtmTjZNcw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">インフルエンザ</span>
-
-<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
-
-出典: [日刊スポーツ](https://news.google.com/rss/articles/CBMid0FVX3lxTE53VjRCSDRZeTdKRVJsQUNxY2Vsd2pVQUlrdUV5Z0E2ZEtSelplVDFpbVZsaW5rXzd6NUZCMUJkU0c0WEdwRHZZYmpCU1ExSTZlTUxPakhpdDhHRjYzc0RUbzd4R1UyRGxrenlnVExNclhqeDY4V3Vn0gF_QVVfeXFMTURVQ292QlNxS0NCUkRlV3lkeTIwRzRRQ25OOUh6MXlXVmNMWFN5eE9TOGUzN2VrOUYwX2ViSTVtdzVXUGY0bVZLaDQwVzFLeVl6V1plYkRyQnhwUVlvLURYMzJFckRURlpWc245bE5SbXZIZ2dhOUhtbEtmTjZNcw?oc=5)
-
----
-
-### [「白血病」は“あの症状”が初期サイン？発症に関わる2つの要因と食事の関係](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jcDJQRVhfX1RQajBVNXhCODQ0ZG5kQ0MtNklGUEpobnhfNzVKQ014QWpNdGdSbkJfVnk4OEppQWFXcUozUFE1dWQ0VWhMbWlwcXpuNmFhZi1SemRtYjVN?oc=5)
-
-2026-12-11 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jcDJQRVhfX1RQajBVNXhCODQ0ZG5kQ0MtNklGUEpobnhfNzVKQ014QWpNdGdSbkJfVnk4OEppQWFXcUozUFE1dWQ0VWhMbWlwcXpuNmFhZi1SemRtYjVN?oc=5)
 
 ---
 

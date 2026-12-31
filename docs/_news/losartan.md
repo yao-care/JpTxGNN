@@ -43,7 +43,7 @@ last_modified_at: 2026-12-31
 
 ### [糖尿病検診の対象年齢を35歳に引き下げる。](https://news.google.com/rss/articles/CBMidEFVX3lxTFBQazRqVzBES3ZqNGZKTVlnTlNiVXFCUEcyTDQwNVVKY0xPQ3hPb1VaRWRIbnRyYVNwNGl5Qm16dVZOR1l2UC13Mkx1ejVTUUdrQXlrU1RkVVV4S1ByMU1USlE2MnMwbXRhVjQ1Y1VYUHlMdVdv?oc=5)
 
-2026-12-30 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">2型糖尿病</span>
+2026-12-30 <span class="news-indication-tag">糖尿病</span>
 
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
@@ -108,6 +108,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「高血圧」→ 既存の適応症；「糖尿病」→ 既存の適応症</span>
 
 出典: [メディカルドック](https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xWGQxYTRleXFvZ0NIbFZxMW9mYnlHaWFJRU9NVWRhVElybFN4TWZIVFcyZjZMRm93TldDMk1BbHVodVZ2ZldOTFRaeWhoeHNXWkE1bjVFRjZ0OGpv?oc=5)
+
+---
+
+### [糖尿病眼手帳をアプリ化、紙の利用率7.1％に対し利用希望43.7％－順天堂大ほか](https://news.google.com/rss/articles/CBMidEFVX3lxTFBVOW9zbmlnLWltUXZvVmFVWUN2NXRFOGdmYVgwWnYwSUo5WTRXVFNjNG9PTnpuMEFsd0ZQVTFIa3RxeEFMOWt2elNVeGtXeU9KVngwVGl1UkMwbVRQejM3T3V3SG9CQ09UQ3dCZHM2dVA3RURK?oc=5)
+
+2026-12-28 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [QLifePro](https://news.google.com/rss/articles/CBMidEFVX3lxTFBVOW9zbmlnLWltUXZvVmFVWUN2NXRFOGdmYVgwWnYwSUo5WTRXVFNjNG9PTnpuMEFsd0ZQVTFIa3RxeEFMOWt2elNVeGtXeU9KVngwVGl1UkMwbVRQejM3T3V3SG9CQ09UQ3dCZHM2dVA3RURK?oc=5)
 
 ---
 
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [糖尿病リソースガイド](https://news.google.com/rss/articles/CBMia0FVX3lxTFBVd0k1cms2cWJHVUJEa3ZVaUlEWDk1bTBNbl9BSkxhUnUzZXhoTkVJSzc4SGFGUzlsSGgyckJFUGZaa3dhOE1vT09LZmdqVkpoNFRUOVVyUzRhQ1V5d1NXM1FYWXFuVmVBYWVj?oc=5)
-
----
-
-### [健康ニュース速報（12月11日）：寒い季節には高血圧による脳卒中のリスクが高まるので注意しましょう。](https://news.google.com/rss/articles/CBMisAFBVV95cUxPbFhLUFBaUzNMTjNJM21sbkNaVjhRYW96WWJQb3oxNlpISjhaSVhzNGpSMDhPX1dwcWdyTUlULUNuUmlaaml4dGNIUF8tUXdlcXF6ZG5nNlk1VndBUm9pNlE0Q05xb3Y3SkdrQ2t2UUZYVXlEYmFwZ29TLVozeV9LVE9KUVQ4WnhLYTNnSEJIdThNM2N3Yk90R192emxpajFrVDlXM2ViOHRGYzU3SGRfcA?oc=5)
-
-2026-12-11 <span class="news-indication-tag">高血圧</span>
-
-<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxPbFhLUFBaUzNMTjNJM21sbkNaVjhRYW96WWJQb3oxNlpISjhaSVhzNGpSMDhPX1dwcWdyTUlULUNuUmlaaml4dGNIUF8tUXdlcXF6ZG5nNlk1VndBUm9pNlE0Q05xb3Y3SkdrQ2t2UUZYVXlEYmFwZ29TLVozeV9LVE9KUVQ4WnhLYTNnSEJIdThNM2N3Yk90R192emxpajFrVDlXM2ViOHRGYzU3SGRfcA?oc=5)
 
 ---
 

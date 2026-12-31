@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="ガスター錠１０ｍｇ（選） に関するニュースは？">
-<strong>ガスター錠１０ｍｇ（選）</strong> には現在 <strong>40 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
+<strong>ガスター錠１０ｍｇ（選）</strong> には現在 <strong>39 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/famotidine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（40 件）
+## 関連ニュース（39 件）
 
 ### [冬なのに繰り返す「ニキビ」に対するスキンケアの正解とは？〈美容家・石井美保さん冬のお悩み相談室〉（VOCE）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5qdm1USktXMFUxZldiaVJSN1U3cU1rc2NiT2RpaDQ5bVBTNldraVVmOHRLVTd5MlNKbFFpdVYxMFQyZ3Qzblp6TVZJa3VuRmVlOTVkcklqV05qTDltVVNQSWp2ZF95QV83NE5OaThJSGIxS1JpMG5mZXh6SmRjWVE?oc=5)
 
@@ -425,16 +425,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「十二指腸潰瘍」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxT0M5azY2ZTU4eXFPbFE2SkhLZW5mazl3Q05sZW8ydk8wcnlRa3VPLUNNbnJMQVRsanFMYlp5RHE5Zzhmcm4xSGlzTVIzRmFOR0tjb3FEQklTS1NpSUE?oc=5)
-
----
-
-### [十二指腸潰瘍の初期症状とその特徴](https://news.google.com/rss/articles/CBMiX0FVX3lxTE90dXY2eWk0elUyYlRBZXpOZVZHYm41NWtTVVFrWDRsdVpyVnJfY1VtVWFVemZGU2hZa1VmXzhKTFFtSmJjRVd0ekx2bjQtUmxNSEQ4RGhsZzJNMUdSekRn?oc=5)
-
-2026-12-01 <span class="news-indication-tag">十二指腸潰瘍</span>
-
-<span class="news-basis">対応：「十二指腸潰瘍」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE90dXY2eWk0elUyYlRBZXpOZVZHYm41NWtTVVFrWDRsdVpyVnJfY1VtVWFVemZGU2hZa1VmXzhKTFFtSmJjRVd0ekx2bjQtUmxNSEQ4RGhsZzJNMUdSekRn?oc=5)
 
 ---
 

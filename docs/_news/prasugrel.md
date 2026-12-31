@@ -43,6 +43,26 @@ last_modified_at: 2026-12-31
 
 ## 関連ニュース（50 件）
 
+### [65歳で胸痛と息切れを訴えたことがきっかけで、先天性動脈管開存症が発見された。](https://news.google.com/rss/articles/CBMiowFBVV95cUxQb1RScWdZZTcwWWU5eDhhalZMVFlfODhpSTlUMGctZnU0WVlEY0V0dDRMdmpueDdXMmpVSEZ3WmFNYjExUk1vMEFIcWJkVVJMaDdUN2I1Vy1PUG5GeFB2aGtGZXhoQmpaYklRUWdzczFLeVMybWx3U2ZsWXYxaFNzLXZqMWN6U3RudWpZRW9xRHZRVTFWTFoyZWVJS0pPUUpnZ0s4?oc=5)
+
+2026-12-31 <span class="news-indication-tag">胸痛</span>
+
+<span class="news-basis">対応：「胸痛」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQb1RScWdZZTcwWWU5eDhhalZMVFlfODhpSTlUMGctZnU0WVlEY0V0dDRMdmpueDdXMmpVSEZ3WmFNYjExUk1vMEFIcWJkVVJMaDdUN2I1Vy1PUG5GeFB2aGtGZXhoQmpaYklRUWdzczFLeVMybWx3U2ZsWXYxaFNzLXZqMWN6U3RudWpZRW9xRHZRVTFWTFoyZWVJS0pPUUpnZ0s4?oc=5)
+
+---
+
+### [養老孟司=1990年撮影｜「バカの壁」がベストセラー、愛猫との別れ、心筋梗塞、肺がんで闘病.｜写真｜【西スポWEB OTTO!】 - 西スポWEB OTTO!](https://news.google.com/rss/articles/CBMihwFBVV95cUxPbTU3ZlhoT0k5RjN0X3NqWmFzLU8xUjhBVWZQNWNNVTJpTjh5X3hBeEQxWTlZb1BvS193ZHpJNkVJNlNGYk00RGRBWmQzWHVOOEg1LWhQVnZfaDI1TFVMbVBRd2xlcUFySVk5TUNHR0ktbjFDN3RDY3kzY3BRR0ZIWE92Tk10SjA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">肺がん</span> <span class="news-indication-tag">心筋梗塞</span>
+
+<span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
+
+出典: [西スポWEB OTTO!](https://news.google.com/rss/articles/CBMihwFBVV95cUxPbTU3ZlhoT0k5RjN0X3NqWmFzLU8xUjhBVWZQNWNNVTJpTjh5X3hBeEQxWTlZb1BvS193ZHpJNkVJNlNGYk00RGRBWmQzWHVOOEg1LWhQVnZfaDI1TFVMbVBRd2xlcUFySVk5TUNHR0ktbjFDN3RDY3kzY3BRR0ZIWE92Tk10SjA?oc=5)
+
+---
+
 ### [ハンセン病療養所でコンサート 沢知恵さん、大島青松園入所者と | 全国のニュース](https://news.google.com/rss/articles/CBMibEFVX3lxTE1DSXh2Ylg4d2ljQjBvSUJfVXMxZ0V6ZXBySzNkOER4X0tKYXR1dnRjQmtFTDM5cFZ2eUdEeGZ3VGNGOTRWS0c0eXpvV25vVnBMelpYY2dwbkRBd25IMkgwVkE0STZzYWVYSmZHQw?oc=5)
 
 2026-12-30 <span class="news-indication-tag">ハンセン病</span>
@@ -520,26 +540,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
 
 出典: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxOWnVjUzlaTUlOcnAwTXRpSFdZZEhDVXNGVHd1LTVBZXR2QjBmYVplZktiWjZqWTFvQnBuUW5QR2dwMkFFZHZqOUw4MGRSZGwtVW5VQkhlcGJPbHFTX2t5Zk55cFFIdnZOcUJoQzYyMjNUNW92eUhPRXowMnNfbVpQRGFTQUtzVUNIRDhtSUtn?oc=5)
-
----
-
-### [「バカの壁」がベストセラー、愛猫との別れ、心筋梗塞、肺がんで闘病...89歳・養老孟司さんの近影に「先生お元気そうで安心しました」「笑顔がチャーミング」 (西スポWEB OTTO!)](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVzhPWk05V3Z4OEJ5dDdFNmlUY0ZfaWp0YThpbE93UGNLUmRGWjZrRFROYVhJeHJhbGd5YXN3SHVFNWdPU2JCNDZNb3VuVDFIaGQ2T3BFRW1nZmZ5TUpSVjFIRVo2bTFzOVdid0ZjYllRbThVM0NoZUk3V3ItUjZVRGIzbVlWeEVBU25KNkhR?oc=5)
-
-2026-12-13 <span class="news-indication-tag">肺がん</span> <span class="news-indication-tag">心筋梗塞</span>
-
-<span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVzhPWk05V3Z4OEJ5dDdFNmlUY0ZfaWp0YThpbE93UGNLUmRGWjZrRFROYVhJeHJhbGd5YXN3SHVFNWdPU2JCNDZNb3VuVDFIaGQ2T3BFRW1nZmZ5TUpSVjFIRVo2bTFzOVdid0ZjYllRbThVM0NoZUk3V3ItUjZVRGIzbVlWeEVBU25KNkhR?oc=5)
-
----
-
-### [「バカの壁」がベストセラー、愛猫との別れ、心筋梗塞、肺がんで闘病...89歳・養老孟司さんの近影に「先生お元気そうで安心しました」「笑顔がチャーミング」 - 西スポWEB OTTO!](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wTHBWN3gzMnZiVkFERGlmenpVcDRGOUp2RkRIcjZWZWlaeVZkT2l2U2VmNXp4czhwU1p2ZUJWV0V0ZFZ5bUNXZWlrcGgxSHNhOUk4WUZCQm5CaDdsbGx3?oc=5)
-
-2026-12-12 <span class="news-indication-tag">肺がん</span> <span class="news-indication-tag">心筋梗塞</span>
-
-<span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
-
-出典: [西スポWEB OTTO!](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wTHBWN3gzMnZiVkFERGlmenpVcDRGOUp2RkRIcjZWZWlaeVZkT2l2U2VmNXp4czhwU1p2ZUJWV0V0ZFZ5bUNXZWlrcGgxSHNhOUk4WUZCQm5CaDdsbGx3?oc=5)
 
 ---
 

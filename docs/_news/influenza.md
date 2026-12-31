@@ -32,6 +32,14 @@ last_modified_at: 2026-12-31
 
 ## 関連ニュース（50 件）
 
+### [八王子市医師会 インフルエンザに警戒を 会長 永野 敦](https://news.google.com/rss/articles/CBMiZEFVX3lxTE15UkFtSU1rU2ZXaTFiUTVGMjEwSWpfMkRlMlEzdGxDcWFJZkpiTS1CZ3BDTHpWYWNvTTExdzduejRGYnVfNUxJbF9la3RHV19KT2dxc3A1QUNpMnJ3dDFmTFE4d2w?oc=5)
+
+2026-12-31
+
+出典: [タウンニュース](https://news.google.com/rss/articles/CBMiZEFVX3lxTE15UkFtSU1rU2ZXaTFiUTVGMjEwSWpfMkRlMlEzdGxDcWFJZkpiTS1CZ3BDTHpWYWNvTTExdzduejRGYnVfNUxJbF9la3RHV19KT2dxc3A1QUNpMnJ3dDFmTFE4d2w?oc=5)
+
+---
+
 ### [インフルエンザの流行、再び注意報レベルに](https://news.google.com/rss/articles/CBMiU0FVX3lxTFB1SkJxbmRza2pSTS1YeFoyQU90ZlVrWk1YOUhsa1N3TkEwRG5ET01HOWo1TlBsYUQweDBNMmhYVHNMeXE2NHVfZnJIb1dQOThWQ2xj?oc=5)
 
 2026-12-30
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-31
 2026-12-15
 
 出典: [国立健康危機管理研究機構](https://news.google.com/rss/articles/CBMijwFBVV95cUxNNE9FUWdsaG9LNkxFeExnWWhtdzZXQko3NnlGaWRXMUNYV1VpX1Z5MzgwTEZKNjJ0aF9WcU0tTkw4RjlvY2ZDckJncVI4ZXRYRjV5S1ozcjE5QWVjRF8wSzk1dEZKekN6YU9BX1A1SE03S1BBclpEYWx3ejV2SXZ4eWNrYWlxbW1pbVRVaXo3Zw?oc=5)
-
----
-
-### [鳥インフルエンザの“救世主”はダチョウ? 生存率98％の「抗体」が持つ可能性と国内実用化の壁【THE TIME,】【追っかけTIME】](https://news.google.com/rss/articles/CBMif0FVX3lxTE9YMHVrTWV3MW9GVzN3Z2lJcm1wMmdhNWpjdm5CWWFIUWZRNXdlSnFoN1JYN0VSeXZ1VC1XRzdSajRxcThDblJVR09DdjFCWkhtVzBCSERKRGYzRktBOUVqLTNaXzZGWUhycWRITWFuUEVKbTRmRlJLYUd4RUFsZDg?oc=5)
-
-2026-12-14
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9YMHVrTWV3MW9GVzN3Z2lJcm1wMmdhNWpjdm5CWWFIUWZRNXdlSnFoN1JYN0VSeXZ1VC1XRzdSajRxcThDblJVR09DdjFCWkhtVzBCSERKRGYzRktBOUVqLTNaXzZGWUhycWRITWFuUEVKbTRmRlJLYUd4RUFsZDg?oc=5)
 
 ---
 

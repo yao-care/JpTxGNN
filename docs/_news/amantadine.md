@@ -38,6 +38,16 @@ last_modified_at: 2026-12-31
 
 ## 関連ニュース（50 件）
 
+### [八王子市医師会 インフルエンザに警戒を 会長 永野 敦](https://news.google.com/rss/articles/CBMiZEFVX3lxTE15UkFtSU1rU2ZXaTFiUTVGMjEwSWpfMkRlMlEzdGxDcWFJZkpiTS1CZ3BDTHpWYWNvTTExdzduejRGYnVfNUxJbF9la3RHV19KT2dxc3A1QUNpMnJ3dDFmTFE4d2w?oc=5)
+
+2026-12-31 <span class="news-indication-tag">インフルエンザ</span>
+
+<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
+
+出典: [タウンニュース](https://news.google.com/rss/articles/CBMiZEFVX3lxTE15UkFtSU1rU2ZXaTFiUTVGMjEwSWpfMkRlMlEzdGxDcWFJZkpiTS1CZ3BDTHpWYWNvTTExdzduejRGYnVfNUxJbF9la3RHV19KT2dxc3A1QUNpMnJ3dDFmTFE4d2w?oc=5)
+
+---
+
 ### [インフルエンザの流行、再び注意報レベルに](https://news.google.com/rss/articles/CBMiU0FVX3lxTFB1SkJxbmRza2pSTS1YeFoyQU90ZlVrWk1YOUhsa1N3TkEwRG5ET01HOWo1TlBsYUQweDBNMmhYVHNMeXE2NHVfZnJIb1dQOThWQ2xj?oc=5)
 
 2026-12-30 <span class="news-indication-tag">インフルエンザ</span>
@@ -525,16 +535,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
 
 出典: [osaka style](https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xckFBeGtUVDkybllmVzBhMmRMM3BFVXh0anBvR1VWMzhrbkc4WER0Z3ZVd25ISDc4bXRQakliamZFdjJ1VXBQWHFyMlQyZXBPakRZcTBuZw?oc=5)
-
----
-
-### [冬の感染症対策を動画で解説！インフルエンザ・ノロウイルスの予防法](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BQVVwd3JOcXB0alJ0Vy1ZaWFIQXZOX3kxUTNFU0tBU3hZY1ZTN3hVQUlDLTV5QnpFZHlHeWIzQ2FZQ3lXVDAwUm5zM2RWSlk?oc=5)
-
-2026-12-15 <span class="news-indication-tag">インフルエンザ</span> <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「インフルエンザ」→ 既存の適応症</span>
-
-出典: [アットプレス](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BQVVwd3JOcXB0alJ0Vy1ZaWFIQXZOX3kxUTNFU0tBU3hZY1ZTN3hVQUlDLTV5QnpFZHlHeWIzQ2FZQ3lXVDAwUm5zM2RWSlk?oc=5)
 
 ---
 

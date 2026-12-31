@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Minocycline に関するニュースは？">
-<strong>Minocycline</strong> には現在 <strong>44 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
+<strong>Minocycline</strong> には現在 <strong>43 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/minocycline/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（44 件）
+## 関連ニュース（43 件）
 
 ### [冬なのに繰り返す「ニキビ」に対するスキンケアの正解とは？〈美容家・石井美保さん冬のお悩み相談室〉（VOCE）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5qdm1USktXMFUxZldiaVJSN1U3cU1rc2NiT2RpaDQ5bVBTNldraVVmOHRLVTd5MlNKbFFpdVYxMFQyZ3Qzblp6TVZJa3VuRmVlOTVkcklqV05qTDltVVNQSWp2ZF95QV83NE5OaThJSGIxS1JpMG5mZXh6SmRjWVE?oc=5)
 
@@ -463,16 +463,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「咽頭炎」→ 既存の適応症</span>
 
 出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxQQzEtd2FXS1BlSGtzRlZ0VzlmWUlkNGVwZDItckxnMXBhNXdTREhZZ0hBczJMN2tmUl9XSE9uN2h0V3Q4d1hOTG1YMXYxNU9seldVZ2lqMUtNTHcydGp0S1A5Y3pVa3k5aUVGWTBlRll0TmsyLXUtU3JqWXI2MEtJb3h3ZzE5ZWdBTENWakpCdEFUbWhxT0E?oc=5)
-
----
-
-### [蒼井そらが海外で夜間救急に駆け込んだと告白「急性気管支炎になって」 (2026年12月1日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mR3E1eVhmRGplc2lyejlRWXF4REYyblpzLUpsUG11Qm4wR3pmUjA0dWZtRWdPVUE0WWN4dmIwM3YxcnAtVWczUDhVRnA0SlBtTExYZjRPX295VnZuOGc?oc=5)
-
-2026-12-01 <span class="news-indication-tag">気管支炎</span>
-
-<span class="news-basis">対応：「気管支炎」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mR3E1eVhmRGplc2lyejlRWXF4REYyblpzLUpsUG11Qm4wR3pmUjA0dWZtRWdPVUE0WWN4dmIwM3YxcnAtVWczUDhVRnA0SlBtTExYZjRPX295VnZuOGc?oc=5)
 
 ---
 

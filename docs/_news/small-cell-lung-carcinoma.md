@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "肺がん (small cell lung carcinoma) に関する健康ニュース。ニュース 50 件、関連医薬品 16 件。"
 permalink: /news/small-cell-lung-carcinoma/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # 肺がん (small cell lung carcinoma) 関連ニュース
@@ -53,6 +53,54 @@ last_modified_at: 2026-12-30
 </div>
 
 ## 関連ニュース（50 件）
+
+### [北海道医療大学が11月29日にがん看護コース講演会・事例検討会を開催 ―「持続可能なirAEマネジメントの実現 」「irAEを疑われる進行肺がん患者・家族への支援」がテーマ](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZC1qektYbk1zdm01NC14SHNLd3VCYzIwYmpyYXNsYlZ2cThDczNYSmh0NFVMSjRDMmlNZlgzY2JidkduTHp5VURIYk5ueDctMS1vcUlQcUpOdjJxbUw5WkNwSGxvX29ma0psOVZYeTVLMkNqaGNiRnlUYm5qMmJtdEI0VE9HQUFi?oc=5)
+
+2026-12-31
+
+出典: [北海道新聞デジタル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZC1qektYbk1zdm01NC14SHNLd3VCYzIwYmpyYXNsYlZ2cThDczNYSmh0NFVMSjRDMmlNZlgzY2JidkduTHp5VURIYk5ueDctMS1vcUlQcUpOdjJxbUw5WkNwSGxvX29ma0psOVZYeTVLMkNqaGNiRnlUYm5qMmJtdEI0VE9HQUFi?oc=5)
+
+---
+
+### [画像 | ｢おまかせします｣とは言わない…78歳でステージ3Aの｢小細胞肺がん｣と診断された落合恵子さんの"自分で選ぶ"決意](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FUDNOcW9TOW9yWVRma09qYms3VFNZUkdLUkJTRlBtQ09MVS1nY19OTExqbVA0SWRrWXpod0VZQ0tQUDNLb2lmeEpHRllQcjlXVWZYY1RPWmF2Q2pxYmc?oc=5)
+
+2026-12-31
+
+出典: [東洋経済オンライン](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FUDNOcW9TOW9yWVRma09qYms3VFNZUkdLUkJTRlBtQ09MVS1nY19OTExqbVA0SWRrWXpod0VZQ0tQUDNLb2lmeEpHRllQcjlXVWZYY1RPWmF2Q2pxYmc?oc=5)
+
+---
+
+### [養老孟司=1990年撮影｜「バカの壁」がベストセラー、愛猫との別れ、心筋梗塞、肺がんで闘病.｜写真｜【西スポWEB OTTO!】 - 西スポWEB OTTO!](https://news.google.com/rss/articles/CBMihwFBVV95cUxPbTU3ZlhoT0k5RjN0X3NqWmFzLU8xUjhBVWZQNWNNVTJpTjh5X3hBeEQxWTlZb1BvS193ZHpJNkVJNlNGYk00RGRBWmQzWHVOOEg1LWhQVnZfaDI1TFVMbVBRd2xlcUFySVk5TUNHR0ktbjFDN3RDY3kzY3BRR0ZIWE92Tk10SjA?oc=5)
+
+2026-12-31
+
+出典: [西スポWEB OTTO!](https://news.google.com/rss/articles/CBMihwFBVV95cUxPbTU3ZlhoT0k5RjN0X3NqWmFzLU8xUjhBVWZQNWNNVTJpTjh5X3hBeEQxWTlZb1BvS193ZHpJNkVJNlNGYk00RGRBWmQzWHVOOEg1LWhQVnZfaDI1TFVMbVBRd2xlcUFySVk5TUNHR0ktbjFDN3RDY3kzY3BRR0ZIWE92Tk10SjA?oc=5)
+
+---
+
+### [『倉本聰さん、肺がんで逝く、本日92歳のお誕生日、理想？がん死墓名碑2026』](https://news.google.com/rss/articles/CBMiY0FVX3lxTFByUUs1cFM0Y1NvZGRac2trTnlQTDRCeGhPX0hpREVTMm9NbHlYUjRNaXkxaXpfWUtLd0FudFlRd25WbVRSaVpuRnpkQTRaMG9VMVZ1T2dfX2xvRnNOTUJZbjRpcw?oc=5)
+
+2026-12-31
+
+出典: [アメーバブログ](https://news.google.com/rss/articles/CBMiY0FVX3lxTFByUUs1cFM0Y1NvZGRac2trTnlQTDRCeGhPX0hpREVTMm9NbHlYUjRNaXkxaXpfWUtLd0FudFlRd25WbVRSaVpuRnpkQTRaMG9VMVZ1T2dfX2xvRnNOTUJZbjRpcw?oc=5)
+
+---
+
+### [がん手術中に脳梗塞を発症、ステージIVの肺がんから2年…闘病生活を語った著名人のインタビュー5選](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iX3JyVXhNMG5SUkhhRklYWHJoMFVMVFp4N2JxWFFUbGhmRDJvYlJQNU8wSmFkV05sQjNHQjdoWVAzVENCX1E1ZjNublY3aGc?oc=5)
+
+2026-12-30
+
+出典: [婦人公論.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iX3JyVXhNMG5SUkhhRklYWHJoMFVMVFp4N2JxWFFUbGhmRDJvYlJQNU8wSmFkV05sQjNHQjdoWVAzVENCX1E1ZjNublY3aGc?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5nMlU1QXRudzQ5aHl3aTdyYVN6bk9ueU8zVm0wVlFqQVVLZ0Z6b0g1OFlQZWV6ZWF6RGg3eHJpRkNCcV9tV3l4LTJIbURULVVSelJ1eHNIZUtPM3FySDZLb2poUVZ5VVk5UFNOdXVCbjd3d1dfcFY4em1yWXLSAYIBQVVfeXFMTUFfT3dNYTdIRzJuNHhsZjc5SzVGbkdZNmcwREEwTUtrX1N3c0dCbjVVeExMZ1k4S2E4S2NaQ3ZRYW90aVdKeV9HV2VJbWRxQVBPYlk5Ql95Rk03anpQb1RKakF3UXFsVUs0MEc4MkhoNENEVVBFRFc5R1AwcFRxOV9vUQ?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CcFR5LWdmZ1Y0R2ZhSjFpMlZUWmFIeXhQODl4WnNhSHhQdnNpaTg4dzc5Q3o0UzYwa3F1azNtb3dIdldrLUtod2psdmNMSjZtczMwZG1wR24tR0ktd29r?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE9PQW85UGxHRFJURWUzRUpBRUJ4alh3UU5jOGIxVkNxQ3V5bmZrSnJyTkw4V3NDODFxWWJoQ2pMT2ZuMzZVOG5sOEZqandFR1ZwNkp6aWRjandzLUluWUVGZTBCbVhJZmJELTdIQjRfbXJ6TlBzNm15NjJhR3U?oc=5)
+
+---
+
+### [【岡山大学】大規模データを用いて統合失調症患者さんの肺がん治療の受療率を明らかに～特に、抗がん剤治療を受ける人が少ないことを確認～](https://news.google.com/rss/articles/CBMiUkFVX3lxTE81X2lYOTJJbDYwaTl3VUVHZW5aWnM5RnJDdEdIWDc1RXQzWHRPbnlYdEZ4Ykp2bnZuQnpRc1g1LVBUUjNQMUJRbE92QWRlVC1VSlE?oc=5)
+
+2026-12-30
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE81X2lYOTJJbDYwaTl3VUVHZW5aWnM5RnJDdEdIWDc1RXQzWHRPbnlYdEZ4Ykp2bnZuQnpRc1g1LVBUUjNQMUJRbE92QWRlVC1VSlE?oc=5)
+
+---
 
 ### [山川豊、ステージ4の肺がん闘病と現在の状況明かす 薬の副作用も”歌い続けたい”思い](https://news.google.com/rss/articles/CBMia0FVX3lxTE5OaEdEN0F1dHlaRWFMRkcxeWxEeHdJcExhbjMzZDB3d25nSmZ3VGZXN1hhTnBTSEI1Uno1QmJfU2pwb05reUpsMzdZRm9vR3FuWGRuWkk3R2kxcGkzTHBTeWdtVlJ4R3ZRSHdF?oc=5)
 
@@ -403,54 +451,6 @@ last_modified_at: 2026-12-30
 2026-12-04
 
 出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMlkyUHo0Q0hybmJmb3FxM3dSVzJDSTAtQW8zTzVFZjhDelpWZTdqX3A3NnFRY3IxaHVRVjJtcWVDdlVCdWxMTzlBTDdvRUx4a2YxU29Vb2RMa3dkSmVqNjdIT3V3NmZBdzgxNlA0bW1VNWl2R1NFd1FGa3o0cEdGbjl4MF9hWmNk?oc=5)
-
----
-
-### [＜WEBアンケート＞肺がん患者さんの検査と治療についてお伺い](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1seHB1LTJvUjlVUVFqZ0Z6NDBEdGJnbmdLaFM3TG1ocWNYRlctM2hCMWtLemxhZGxka25PODdXUjl5U0FxLXFQR3ZualFWNzBBaldB?oc=5)
-
-2026-12-04
-
-出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1seHB1LTJvUjlVUVFqZ0Z6NDBEdGJnbmdLaFM3TG1ocWNYRlctM2hCMWtLemxhZGxka25PODdXUjl5U0FxLXFQR3ZualFWNzBBaldB?oc=5)
-
----
-
-### [肺がんステージ4、「治療をしなければ余命半年」から始まった治療と日本語教師の夢を叶えるまで](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMby05MDVONjVnMzlMY1UzczJQYlVZaFZHd3ZVemkzUHVnenpiSXVPTGp2bnBoeWswV0Y4Q0N5WjdTU3NlejQxMlBvZmotTEo0bVhj?oc=5)
-
-2026-12-04
-
-出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMby05MDVONjVnMzlMY1UzczJQYlVZaFZHd3ZVemkzUHVnenpiSXVPTGp2bnBoeWswV0Y4Q0N5WjdTU3NlejQxMlBvZmotTEo0bVhj?oc=5)
-
----
-
-### [韓国Voronoi、EGFR肺がん新薬「VRN11」の韓国国内第1b/2相試験を承認…脳転移で完全奏効20% - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE1rWG1SWEtRTEpUbnRCS3lsV3NMLThKbWtyU1REQ0xQTGdWekh3SU1HS1V3TmhCOGZtcGVISW9Cc2U4Ym9VdG9JR244NVhQdkRpeUEtTlphUXhPdXdHR1pMa2xka29ieXlwQUJ4aGNjT0VDazFl?oc=5)
-
-2026-12-04
-
-出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE1rWG1SWEtRTEpUbnRCS3lsV3NMLThKbWtyU1REQ0xQTGdWekh3SU1HS1V3TmhCOGZtcGVISW9Cc2U4Ym9VdG9JR244NVhQdkRpeUEtTlphUXhPdXdHR1pMa2xka29ieXlwQUJ4aGNjT0VDazFl?oc=5)
-
----
-
-### [中国生物製薬、肺がん一次治療の新療法が好成績 第3相試験で無増悪生存期間11.2カ月、リスク3割減 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTFBza20yQ25fdU90LTBBQUdPVU9ZaUV1cC1UeDFUTFRkcWNQRUNpQUhFSmliOWY1NHBCUGN2a0NGTUExdEdnSXpaRjk2NjlXbXh1Tjc2bmxMME02OHUyMXBJQWVVY01aaTM5a0lkN2N3N1R1Qmhh?oc=5)
-
-2026-12-04
-
-出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTFBza20yQ25fdU90LTBBQUdPVU9ZaUV1cC1UeDFUTFRkcWNQRUNpQUhFSmliOWY1NHBCUGN2a0NGTUExdEdnSXpaRjk2NjlXbXh1Tjc2bmxMME02OHUyMXBJQWVVY01aaTM5a0lkN2N3N1R1Qmhh?oc=5)
-
----
-
-### [特定の遺伝子変異をもつ肺がんの逐次治療法で初の第3相臨床試験 初回のオシメルチニブ単剤治療と比較して優越性は確認されず - Excite エキサイト](https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xUWtKWlA3dWczTENZRjExZnp0dmZuMkg3cU1rQlRCSkpiMzBLaVY2TWNpem12RWNlekNEQk1SXzRGdm1qSUJVNzJobm1YSURMQ1poSzU0ZjJFaWt4UTdWd1Nn?oc=5)
-
-2026-12-03
-
-出典: [Excite エキサイト](https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xUWtKWlA3dWczTENZRjExZnp0dmZuMkg3cU1rQlRCSkpiMzBLaVY2TWNpem12RWNlekNEQk1SXzRGdm1qSUJVNzJobm1YSURMQ1poSzU0ZjJFaWt4UTdWd1Nn?oc=5)
-
----
-
-### [特定の遺伝子変異をもつ肺がんの逐次治療法で初の第3相臨床試験 初回のオシメルチニブ単剤治療と比較して優越性は確認されず](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1wLWN2VC05ajBzX2JkTTctbXlVM3E4VnpIWURoczk1RF9SVWlvaG5naG0tRFkwaVBualQ3SGtncEFUaEh1c21QWUQwNWticW8?oc=5)
-
-2026-12-03
-
-出典: [アットプレス](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1wLWN2VC05ajBzX2JkTTctbXlVM3E4VnpIWURoczk1RF9SVWlvaG5naG0tRFkwaVBualQ3SGtncEFUaEh1c21QWUQwNWticW8?oc=5)
 
 ---
 

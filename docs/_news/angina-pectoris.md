@@ -3,9 +3,9 @@ layout: default
 title: "胸痛 (angina pectoris) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "胸痛 (angina pectoris) に関する健康ニュース。ニュース 2 件、関連医薬品 8 件。"
+description: "胸痛 (angina pectoris) に関する健康ニュース。ニュース 3 件、関連医薬品 8 件。"
 permalink: /news/angina-pectoris/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-31
 ---
 
 # 胸痛 (angina pectoris) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="胸痛 (angina pectoris) に関するニュースは？">
-<strong>胸痛 (angina pectoris)</strong> には現在 <strong>2 件</strong>の関連ニュースと 8 件の関連医薬品があります。
+<strong>胸痛 (angina pectoris)</strong> には現在 <strong>3 件</strong>の関連ニュースと 8 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,15 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 関連ニュース（2 件）
+## 関連ニュース（3 件）
+
+### [65歳で胸痛と息切れを訴えたことがきっかけで、先天性動脈管開存症が発見された。](https://news.google.com/rss/articles/CBMiowFBVV95cUxQb1RScWdZZTcwWWU5eDhhalZMVFlfODhpSTlUMGctZnU0WVlEY0V0dDRMdmpueDdXMmpVSEZ3WmFNYjExUk1vMEFIcWJkVVJMaDdUN2I1Vy1PUG5GeFB2aGtGZXhoQmpaYklRUWdzczFLeVMybWx3U2ZsWXYxaFNzLXZqMWN6U3RudWpZRW9xRHZRVTFWTFoyZWVJS0pPUUpnZ0s4?oc=5)
+
+2026-12-31
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQb1RScWdZZTcwWWU5eDhhalZMVFlfODhpSTlUMGctZnU0WVlEY0V0dDRMdmpueDdXMmpVSEZ3WmFNYjExUk1vMEFIcWJkVVJMaDdUN2I1Vy1PUG5GeFB2aGtGZXhoQmpaYklRUWdzczFLeVMybWx3U2ZsWXYxaFNzLXZqMWN6U3RudWpZRW9xRHZRVTFWTFoyZWVJS0pPUUpnZ0s4?oc=5)
+
+---
 
 ### [持続的な胸痛中に発見された稀な縦隔悪性腫瘍。](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSVFuQ1NURnJLdUNKbTJGbnpodjhkc2F6N01PNTZ0SDhub3ZhUGZ6Tjg1eXllcWdkUlgyd0hjYXFyTTc0VHlWZFVwd19LWUVveElyeWhMU2dYYVBOaWdDbUhjMkFMbFc5cUZsOEZMQ3JselVSbFp4d29CVzNOTUVYcnhKNEVmR0ZwSl9ud1FudjV4RkxmbHJxQlFXTQ?oc=5)
 

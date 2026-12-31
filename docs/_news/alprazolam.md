@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="ソラナックス０．４ｍｇ錠（選） に関するニュースは？">
-<strong>ソラナックス０．４ｍｇ錠（選）</strong> には現在 <strong>48 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
+<strong>ソラナックス０．４ｍｇ錠（選）</strong> には現在 <strong>47 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/alprazolam/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（48 件）
+## 関連ニュース（47 件）
 
 ### [ニトリのマットレスで長年の不眠症が解決 (2026年12月27日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE16cy1HVm5Dazg1YmZ0NTQyS1lUcDZzVjJFeXQzVmJZWXR6UnUtblRiVzd0MExscXRFTmJNeDd3YXlZQTB3OE10RU9tSElVNlZKb0hYcGNZTXBjM2pqNnc?oc=5)
 
@@ -86,16 +86,6 @@ last_modified_at: 2026-12-31
 
 ---
 
-### [睡眠障害治療市場―2026年～2034年の世界市場規模、シェア、動向および成長に関するレポート](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XVFFtSGZuNUhJUjZiYkxwYVlGWUVoUXlDTWd4VlAyM0RSU3Z4bXVURFFONjZhTFNHcTdHLURicFlIX0wyaXJoUFQtcWstREk?oc=5)
-
-2026-12-25 <span class="news-indication-tag">睡眠障害</span>
-
-<span class="news-basis">対応：「睡眠障害」→ 予測適応症「不眠症 (insomnia (disease))」（L3）</span>
-
-出典: [Newscast.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XVFFtSGZuNUhJUjZiYkxwYVlGWUVoUXlDTWd4VlAyM0RSU3Z4bXVURFFONjZhTFNHcTdHLURicFlIX0wyaXJoUFQtcWstREk?oc=5)
-
----
-
 ### [睡眠障害治療市場―2026年～2034年の世界市場規模、シェア、動向および成長に関するレポート](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwSzFXMEI5UWlmbUlHUWRMdGZvY2lBd1lQZ1hJdEZsdTU0U1Z1NDVSbm1QRW1DWU9jWDBnUnFUVEt6eEQzemxGRDAxZEdPZw?oc=5)
 
 2026-12-25 <span class="news-indication-tag">睡眠障害</span>
@@ -103,6 +93,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「睡眠障害」→ 予測適応症「不眠症 (insomnia (disease))」（L3）</span>
 
 出典: [アットプレス](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwSzFXMEI5UWlmbUlHUWRMdGZvY2lBd1lQZ1hJdEZsdTU0U1Z1NDVSbm1QRW1DWU9jWDBnUnFUVEt6eEQzemxGRDAxZEdPZw?oc=5)
+
+---
+
+### [睡眠障害治療市場―2026年～2034年の世界市場規模、シェア、動向および成長に関するレポート](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XVFFtSGZuNUhJUjZiYkxwYVlGWUVoUXlDTWd4VlAyM0RSU3Z4bXVURFFONjZhTFNHcTdHLURicFlIX0wyaXJoUFQtcWstREk?oc=5)
+
+2026-12-25 <span class="news-indication-tag">睡眠障害</span>
+
+<span class="news-basis">対応：「睡眠障害」→ 予測適応症「不眠症 (insomnia (disease))」（L3）</span>
+
+出典: [Newscast.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XVFFtSGZuNUhJUjZiYkxwYVlGWUVoUXlDTWd4VlAyM0RSU3Z4bXVURFFONjZhTFNHcTdHLURicFlIX0wyaXJoUFQtcWstREk?oc=5) · [Newscast.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4RzJxbFBTSTZ5T3ZUNlNwTENxVUJNdE9neEV5SHR1b1dJUGVoMkU1YUJzcXJnSVRJUDlqSDFsU3RjMHVRWnVybUpuZ0l3bkU?oc=5) · [Newscast.jp](https://news.google.com/rss/articles/CBMiR0FVX3lxTE0xSFAxNERLWHk2MjZuUHpGS3ZLclRUYmF3cFlVWnd0MXRJZGx0alJJWmJYNGdEWU9iYU9nTVhqTlpWX1JuYjZj?oc=5) · [Newscast.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XTk1ldVFLOFJCMHNEUTc3OGN0b09oRjNjYzFxdkkydVJ0UVlTWnQwQzU4b0JlX3BPVUg3R29tZW44aHdOWWpRTEVfOXp1Vkk?oc=5)
 
 ---
 
@@ -503,16 +503,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「睡眠障害」→ 予測適応症「不眠症 (insomnia (disease))」（L3）</span>
 
 出典: [www.famtimes.co.kr](https://news.google.com/rss/articles/CBMickFVX3lxTFBja05rUXlhSXcyQWtGXzZFS1VxYVdtYXA0UTh6Y1FidkY3YmFtQW5WNmgxaFJnTm9WbDEwVzFoSnJCOUNLWnVDcnk3SXZWSXJxeVpIX014cWdKTzRvalI1WXRXQ3U0TFV5R29KTk5mWXhDUQ?oc=5)
-
----
-
-### [十二指腸潰瘍の初期症状とその特徴](https://news.google.com/rss/articles/CBMiX0FVX3lxTE90dXY2eWk0elUyYlRBZXpOZVZHYm41NWtTVVFrWDRsdVpyVnJfY1VtVWFVemZGU2hZa1VmXzhKTFFtSmJjRVd0ekx2bjQtUmxNSEQ4RGhsZzJNMUdSekRn?oc=5)
-
-2026-12-01 <span class="news-indication-tag">十二指腸潰瘍</span>
-
-<span class="news-basis">対応：「十二指腸潰瘍」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE90dXY2eWk0elUyYlRBZXpOZVZHYm41NWtTVVFrWDRsdVpyVnJfY1VtVWFVemZGU2hZa1VmXzhKTFFtSmJjRVd0ekx2bjQtUmxNSEQ4RGhsZzJNMUdSekRn?oc=5)
 
 ---
 

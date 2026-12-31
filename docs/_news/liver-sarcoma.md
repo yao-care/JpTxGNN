@@ -3,7 +3,7 @@ layout: default
 title: "肝臓がん (liver sarcoma) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "肝臓がん (liver sarcoma) に関する健康ニュース。ニュース 37 件、関連医薬品 1 件。"
+description: "肝臓がん (liver sarcoma) に関する健康ニュース。ニュース 39 件、関連医薬品 1 件。"
 permalink: /news/liver-sarcoma/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="肝臓がん (liver sarcoma) に関するニュースは？">
-<strong>肝臓がん (liver sarcoma)</strong> には現在 <strong>37 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>肝臓がん (liver sarcoma)</strong> には現在 <strong>39 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,29 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## 関連ニュース（37 件）
+## 関連ニュース（39 件）
 
-### [【闘病】ドナーは弟に決まったのに…『肝臓がん』の生体肝移植は手術3日前に肺転移で中止(メディカルドック)](https://news.yahoo.co.jp/articles/f844ae58d373ec5f5462ef751d458567a89cf0cf?source=rss)
+### [35万人以上を対象とした研究：毎日コーヒーを飲むことは、肝臓がんのリスクを軽減するのに役立つ。](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNelpZWWx6OGo0SzhQdm1wR29JRFB2X0taQ2U3M0lSSzE5OUltSTFUN0NxamI2YThuTVhnbWNXZGRFVkQyanpoLV9aZTdzbXk0ZUF0VkxHdl9YOERCQXJ2V3VvbkRHTTEzSFpBNzdTbmR4a2VBelpTdUJfY1BTVGJ3NVRPa0FBRXJFNllDdzhZZkN0Z1pLVnREdVc0ZXlnR1ZTTV8wd1BoVnY?oc=5)
 
 2026-12-31
 
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/f844ae58d373ec5f5462ef751d458567a89cf0cf?source=rss)
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNelpZWWx6OGo0SzhQdm1wR29JRFB2X0taQ2U3M0lSSzE5OUltSTFUN0NxamI2YThuTVhnbWNXZGRFVkQyanpoLV9aZTdzbXk0ZUF0VkxHdl9YOERCQXJ2V3VvbkRHTTEzSFpBNzdTbmR4a2VBelpTdUJfY1BTVGJ3NVRPa0FBRXJFNllDdzhZZkN0Z1pLVnREdVc0ZXlnR1ZTTV8wd1BoVnY?oc=5)
+
+---
+
+### [肝がん闘病中のシム・グォンホ、血尿・肝硬変所見…医師「酒は毒薬」](https://news.google.com/rss/articles/CBMijgFBVV95cUxNc2d3ZHRiOUp6RDZhb2pjZHFzdW5DNlJtV1UxbFQ2TzB6b3Y4bzdsM0ZWbnppSjFLSmlZZFRhSGZRTkJ0WUlzMUVOSkdOdEZ1YUdoTzZRTFpQbE9WWU9od0hLVFNmY3A5M1FWcEVHNGstbHZGZ0hnYjdNeFgtV2lzZU9vMUpWQ1d1WE9CYTdn?oc=5)
+
+2026-12-31
+
+出典: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxNc2d3ZHRiOUp6RDZhb2pjZHFzdW5DNlJtV1UxbFQ2TzB6b3Y4bzdsM0ZWbnppSjFLSmlZZFRhSGZRTkJ0WUlzMUVOSkdOdEZ1YUdoTzZRTFpQbE9WWU9od0hLVFNmY3A5M1FWcEVHNGstbHZGZ0hnYjdNeFgtV2lzZU9vMUpWQ1d1WE9CYTdn?oc=5)
+
+---
+
+### [【闘病】ドナーは弟に決まったのに…『肝臓がん』の生体肝移植は手術3日前に肺転移で中止（メディカルドック）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRmw0c1F1MVE5OUR0bnV5LWk4aXFjdkhvclNhd2RwbXVZeFo5M0FfSFcyVFZyWVZEOW9mcHF0bHFrTGEwa3Q3VTVxUzJIVEpLOGNIcmRUSERCLW1vclU1U093TjRvV2l2NU1SN3dTM0RhX0ZEaXJldEFYYU9oZWNnTWZOS0VPNU9v?oc=5)
+
+2026-12-31
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRmw0c1F1MVE5OUR0bnV5LWk4aXFjdkhvclNhd2RwbXVZeFo5M0FfSFcyVFZyWVZEOW9mcHF0bHFrTGEwa3Q3VTVxUzJIVEpLOGNIcmRUSERCLW1vclU1U093TjRvV2l2NU1SN3dTM0RhX0ZEaXJldEFYYU9oZWNnTWZOS0VPNU9v?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/f844ae58d373ec5f5462ef751d458567a89cf0cf?source=rss) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9Gc2hHeVZvdHFCZFljMkhyZEU1WWpRMFBYUnU2eUFTY2daVUZxZFhLaElRT2FIaGNjTDMyTzNHOHU4SWNXQnZRQlNkaUVDckNBZks0REllbkN1Y1lFOGtDNTJiQmN6Qmd4MkR3dmdxQmdkWTlvbnhReEdqRENWOVk?oc=5)
 
 ---
 

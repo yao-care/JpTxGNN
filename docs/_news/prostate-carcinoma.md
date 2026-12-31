@@ -3,9 +3,9 @@ layout: default
 title: "前立腺がん (prostate carcinoma) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "前立腺がん (prostate carcinoma) に関する健康ニュース。ニュース 6 件、関連医薬品 3 件。"
+description: "前立腺がん (prostate carcinoma) に関する健康ニュース。ニュース 7 件、関連医薬品 3 件。"
 permalink: /news/prostate-carcinoma/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-31
 ---
 
 # 前立腺がん (prostate carcinoma) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="前立腺がん (prostate carcinoma) に関するニュースは？">
-<strong>前立腺がん (prostate carcinoma)</strong> には現在 <strong>6 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>前立腺がん (prostate carcinoma)</strong> には現在 <strong>7 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-24
 </ul>
 </div>
 
-## 関連ニュース（6 件）
+## 関連ニュース（7 件）
+
+### [韓国人のがん事情に変化…20年前に最多だった胃がんは5位に、男性は前立腺がん、女性は乳がんが最多（KOREA WAVE）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1COG95QllDcExBMlRmM095eGIzbGZaM3pmTGVDb1FnWmgtZXhWeGw0N2tMY3BJdFdVNjQxVVJRSHV1S0NVS2JneGdUN2thdXhqeFUxb2E5UHJfM01NWVpTOWduLTRBbnpVQWQtOEZDdF9vNS1aeUpWUTF3bXVvUjA?oc=5)
+
+2026-12-31
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1COG95QllDcExBMlRmM095eGIzbGZaM3pmTGVDb1FnWmgtZXhWeGw0N2tMY3BJdFdVNjQxVVJRSHV1S0NVS2JneGdUN2thdXhqeFUxb2E5UHJfM01NWVpTOWduLTRBbnpVQWQtOEZDdF9vNS1aeUpWUTF3bXVvUjA?oc=5) · [Infoseek](https://news.google.com/rss/articles/CBMiZEFVX3lxTE42SnQtMnBFLXM2RU9HeUtSUXBtWk51RFl4Z01rTjJsQWdqOXJjdk9kVTVPRXh2X1lZVkVIeHEyd0ZtaGlVWHB1dXYyR2p2OXUxaHhsMW1OMWppa3FXek1WWWtXWWbSAWpBVV95cUxNTHdfQmF3RkMzejNDeEVpMGx5S2gtbjhnQkkzVjJ0bmR4a3NNRjh4eVZ5X1R2aEQ0dTZmZGFFdUxVWjE0WU5Kd1ZJelJYam9vaUowYVBJOTRQYVdIZGZkVUVPRnBqakxxZnZB?oc=5)
+
+---
 
 ### [初期前立腺がんで監視療法中に、PSA値が上昇した70代男性　手術か放射線療法か　がん電話相談から(産経新聞)](https://news.yahoo.co.jp/articles/751cdfbe19173a9b0cfa8cfec60005846f962001?source=rss)
 

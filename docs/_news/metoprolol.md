@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ロプレソール錠４０ｍｇ（選） に関する健康ニュース。予測適応症 6 件。"
 permalink: /news/metoprolol/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # ロプレソール錠４０ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="ロプレソール錠４０ｍｇ（選） に関するニュースは？">
-<strong>ロプレソール錠４０ｍｇ（選）</strong> には現在 <strong>37 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
+<strong>ロプレソール錠４０ｍｇ（選）</strong> には現在 <strong>38 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/metoprolol/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（37 件）
+## 関連ニュース（38 件）
+
+### [65歳で胸痛と息切れを訴えたことがきっかけで、先天性動脈管開存症が発見された。](https://news.google.com/rss/articles/CBMiowFBVV95cUxQb1RScWdZZTcwWWU5eDhhalZMVFlfODhpSTlUMGctZnU0WVlEY0V0dDRMdmpueDdXMmpVSEZ3WmFNYjExUk1vMEFIcWJkVVJMaDdUN2I1Vy1PUG5GeFB2aGtGZXhoQmpaYklRUWdzczFLeVMybWx3U2ZsWXYxaFNzLXZqMWN6U3RudWpZRW9xRHZRVTFWTFoyZWVJS0pPUUpnZ0s4?oc=5)
+
+2026-12-31 <span class="news-indication-tag">胸痛</span>
+
+<span class="news-basis">対応：「胸痛」→ 既存の適応症</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQb1RScWdZZTcwWWU5eDhhalZMVFlfODhpSTlUMGctZnU0WVlEY0V0dDRMdmpueDdXMmpVSEZ3WmFNYjExUk1vMEFIcWJkVVJMaDdUN2I1Vy1PUG5GeFB2aGtGZXhoQmpaYklRUWdzczFLeVMybWx3U2ZsWXYxaFNzLXZqMWN6U3RudWpZRW9xRHZRVTFWTFoyZWVJS0pPUUpnZ0s4?oc=5)
+
+---
 
 ### [世界の高血圧、約３分の２が未治療・管理不良 ７０カ国・６７万人超の血圧調査](https://news.google.com/rss/articles/CBMibkFVX3lxTFBMMDBWQ3JILXZTUm11UF9LT29QSHFzQXhWakIzdnUwOUNhRk1SVjlZb2toYmIzSlNzcUh0c25tUmViTGlMd2JMUGNNcDJPZUNnRVVoTXh5RkNmNnl6aWROb2U2MVhMc1l6NWxJcVh3?oc=5)
 

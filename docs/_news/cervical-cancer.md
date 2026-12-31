@@ -3,7 +3,7 @@ layout: default
 title: "子宮頸がん (cervical cancer) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "子宮頸がん (cervical cancer) に関する健康ニュース。ニュース 9 件、関連医薬品 3 件。"
+description: "子宮頸がん (cervical cancer) に関する健康ニュース。ニュース 8 件、関連医薬品 3 件。"
 permalink: /news/cervical-cancer/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="子宮頸がん (cervical cancer) に関するニュースは？">
-<strong>子宮頸がん (cervical cancer)</strong> には現在 <strong>9 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>子宮頸がん (cervical cancer)</strong> には現在 <strong>8 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## 関連ニュース（9 件）
+## 関連ニュース（8 件）
 
 ### [罹患率全国2位なのにワクチン接種率ワースト 子宮頸がん予防策に取り組む沖縄の医療現場（FNNプライムオンライン）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1VTGJ0d0VxVWJzNVI2YVVpMFZxVWtOdkR1QjNNNWw3bTBRRmdCX0xjYWdXdy1GOTM0RDRsajRhZDVoX0UwVWdzbENUU09TMDNpeWVMNFNSdHNQRG5uNlJCS1lZQ0pPd19LNi1qV3pvQktQRkFLSVA3dEdVUDJFLUE?oc=5)
 
@@ -95,14 +95,6 @@ last_modified_at: 2026-12-31
 2026-12-09
 
 出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NMzZDY1Jwa3RjQmZoalpMTEVSdnhUbTlXVEhqLXFWeUxFTGtQVjBaOUFYak4wNVRCTXY5MllpeWVhMERZVWtueTBSNnJ2MzRGRmVXUmJjLUdVSHFLby13?oc=5)
-
----
-
-### [HPVワクチン積極的勧奨再開、子宮頸がん検索関心の増加と関連](https://news.google.com/rss/articles/CBMiggFBVV95cUxON2RwdWJ6dFdyXy1ZajRuUThDUWZOdTRQVTZsMnE2SnY4ZGhpLTk3eDNZWnRaa21HUEd6V3ZUYTdkQThKdWFTV2VBXzA3Y05QdEluc1JKbjdXUW43WUIxS2VjVURZcXd3dHhrVGwxcXBpV2ZxaF85VUltTlFlREZWZHpn?oc=5)
-
-2026-12-01
-
-出典: [CareNet.com](https://news.google.com/rss/articles/CBMiggFBVV95cUxON2RwdWJ6dFdyXy1ZajRuUThDUWZOdTRQVTZsMnE2SnY4ZGhpLTk3eDNZWnRaa21HUEd6V3ZUYTdkQThKdWFTV2VBXzA3Y05QdEluc1JKbjdXUW43WUIxS2VjVURZcXd3dHhrVGwxcXBpV2ZxaF85VUltTlFlREZWZHpn?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "大腸がん (colonic neoplasm) 関連ニュース"
+title: "直腸がん (colonic neoplasm) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "大腸がん (colonic neoplasm) に関する健康ニュース。ニュース 50 件、関連医薬品 2 件。"
+description: "直腸がん (colonic neoplasm) に関する健康ニュース。ニュース 50 件、関連医薬品 2 件。"
 permalink: /news/colonic-neoplasm/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
-# 大腸がん (colonic neoplasm) 関連ニュース
+# 直腸がん (colonic neoplasm) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="大腸がん (colonic neoplasm) に関するニュースは？">
-<strong>大腸がん (colonic neoplasm)</strong> には現在 <strong>50 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<p class="key-answer" data-question="直腸がん (colonic neoplasm) に関するニュースは？">
+<strong>直腸がん (colonic neoplasm)</strong> には現在 <strong>50 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「大腸がん」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「直腸がん」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -33,11 +33,51 @@ last_modified_at: 2026-12-30
 
 ## 関連ニュース（50 件）
 
+### [中村ゆりさん死因の直腸がん、芸能界にも罹患者 年間1万6000人が死去](https://news.google.com/rss/articles/CBMib0FVX3lxTE1sYlpqdXJuZ0lvZUNCZ2tJa2hqR3BGMG05TTRmWVZpVGt1aDVheEdfMGNxOGZ3MHRLa0ZhRjluQVllTm9LRHd2dHJfbEhDYkRPRXVfcnJTQ0dJbHRsMHg1aGZTdE04UWRkQy1rM1NzTQ?oc=5)
+
+2026-12-31
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTE1sYlpqdXJuZ0lvZUNCZ2tJa2hqR3BGMG05TTRmWVZpVGt1aDVheEdfMGNxOGZ3MHRLa0ZhRjluQVllTm9LRHd2dHJfbEhDYkRPRXVfcnJTQ0dJbHRsMHg1aGZTdE04UWRkQy1rM1NzTQ?oc=5)
+
+---
+
+### [【闘病】痔の手術後に再び大量血便 肺に17個の転移があった『直腸がん』ステージ4](https://news.google.com/rss/articles/CBMieEFVX3lxTE5IWXZUaE9JeXdrOGhpQ3BiM2ExeGZzdWI2WjlSWENxdXFpV1kzRm9KZTRfNWVHXy1vU281MDM3Y2lrZ18zS1NGNUs4M0NoZW05QkpzT25yWGhJNWFVcmtyVzdRQklBR0VPN1RFWm9SRmdOQVlaMUhUUg?oc=5)
+
+2026-12-31
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMieEFVX3lxTE5IWXZUaE9JeXdrOGhpQ3BiM2ExeGZzdWI2WjlSWENxdXFpV1kzRm9KZTRfNWVHXy1vU281MDM3Y2lrZ18zS1NGNUs4M0NoZW05QkpzT25yWGhJNWFVcmtyVzdRQklBR0VPN1RFWm9SRmdOQVlaMUhUUg?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5WeUVVVk15X05rUHk0SUcyTW9MREJYbHNwcDNHNFJuaXBvc2tpS0NRdURQakU4WUNRX0R3U0t0VjVWV1g5clFpVWxyV0djeVJMMl9EQmVyVHFRaDZVcGNleER0aTVYd01uMjUyYU12UklhaEt5RzNNV0V4Yzg?oc=5)
+
+---
+
+### [BRAHMAN・TOSHI-LOW、S状結腸がんを公表 近日中に切除手術 一定期間療養](https://news.google.com/rss/articles/CBMib0FVX3lxTFB1Q1dTVjktQ2VyMkVnbXNFRmo2R1VHVG1ZU2VSNkkzS2lheEpnYlo3bGRkUUdTbGJZcTBKbGFNQ1M0MDhtM19oanpJOFBNTXZYLWxVb0hZT0piTUxPa0dFWjJzUkpqU29hdUNLTmJXZw?oc=5)
+
+2026-12-30
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTFB1Q1dTVjktQ2VyMkVnbXNFRmo2R1VHVG1ZU2VSNkkzS2lheEpnYlo3bGRkUUdTbGJZcTBKbGFNQ1M0MDhtM19oanpJOFBNTXZYLWxVb0hZT0piTUxPa0dFWjJzUkpqU29hdUNLTmJXZw?oc=5)
+
+---
+
+### [犯罪ジャーナリスト・小川泰平氏、ステージ3の直腸がん公表「ジタバタしてもしょうがない」 来月手術へ](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTX2s1NWEydjNhbXlkTFdDcVBUWE1yZXFhRmN4YWFjRUE0Z2lpUEF5V2g2amxpaTBiQmktdDNkWDlQb3phSWdwSDduVWJtaWRmWjlfZUR4RFhiNTI0NWc?oc=5)
+
+2026-12-30
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTX2s1NWEydjNhbXlkTFdDcVBUWE1yZXFhRmN4YWFjRUE0Z2lpUEF5V2g2amxpaTBiQmktdDNkWDlQb3phSWdwSDduVWJtaWRmWjlfZUR4RFhiNTI0NWc?oc=5)
+
+---
+
 ### [幼少期の感染と抗生物質が大腸がんのリスクに？【時流◆特定の腸内細菌が大腸がんを引き起こす】](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ieDZuZVdoNUs0R2c4cWpOYjZPV2M2UUg1TWI2d3lwMlEzSHc3bkY3ZnBVOGlkdVpYbkNKbGpvazZmTDJEd2V1eFhWNVdUX0RMTEE?oc=5)
 
 2026-12-29
 
 出典: [m3.com](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ieDZuZVdoNUs0R2c4cWpOYjZPV2M2UUg1TWI2d3lwMlEzSHc3bkY3ZnBVOGlkdVpYbkNKbGpvazZmTDJEd2V1eFhWNVdUX0RMTEE?oc=5)
+
+---
+
+### [歩りえこ、直腸がん手術を乗り越えてグラビア がんサバイバーとして3児の育児もまい進中「多くの人に知ってもらいたい」](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wa2t1VWJJbjd6aTZrQjAzRnJBMTBieTYya3ZmYXZMRHpfZlNXa29xOGZ3NXRidGlKY0FUYy02SHBvaGNvSGI3Y0kzQ0o3cXFpWmxtTjNZbFYxYUJ0SHc?oc=5)
+
+2026-12-29
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wa2t1VWJJbjd6aTZrQjAzRnJBMTBieTYya3ZmYXZMRHpfZlNXa29xOGZ3NXRidGlKY0FUYy02SHBvaGNvSGI3Y0kzQ0o3cXFpWmxtTjNZbFYxYUJ0SHc?oc=5)
 
 ---
 
@@ -57,14 +97,6 @@ last_modified_at: 2026-12-30
 
 ---
 
-### [大腸カメラはもう卒業？ウンチだけで大腸がんの90%を見抜ける](https://news.google.com/rss/articles/CBMigwFBVV95cUxPa190RGZaVXYyenJkQnFqVE5kcE00dXplbnB1TElVQVBVNmYxbHNjR3JaU3VWS3NNdVoyVmh1UlRHUHpzR0hKNkswZ1ZpdkgyblRKbzlxTDBUTElGWEF5azV0NU1kQkNSS2VXaDFoZGo5QVFZcm1xZ2wxNjF3eTYyZHI2WdIBf0FVX3lxTE4xbFdhWHlVRWFyTVB1X1V3ZVlkQ1lIc3M3blhERGh4MWRWSGdPeldRNG5Wa3FrRVV3VGFGZHQyc2RLMEdva1BXZDhvZlJFYkdmVTdRbVNQVVVoWEtLSWg4MEE5bHhyVGh1dktobERpZF9rUVphVGpncjgwUlduMkk?oc=5)
-
-2026-12-28
-
-出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMigwFBVV95cUxPa190RGZaVXYyenJkQnFqVE5kcE00dXplbnB1TElVQVBVNmYxbHNjR3JaU3VWS3NNdVoyVmh1UlRHUHpzR0hKNkswZ1ZpdkgyblRKbzlxTDBUTElGWEF5azV0NU1kQkNSS2VXaDFoZGo5QVFZcm1xZ2wxNjF3eTYyZHI2WdIBf0FVX3lxTE4xbFdhWHlVRWFyTVB1X1V3ZVlkQ1lIc3M3blhERGh4MWRWSGdPeldRNG5Wa3FrRVV3VGFGZHQyc2RLMEdva1BXZDhvZlJFYkdmVTdRbVNQVVVoWEtLSWg4MEE5bHhyVGh1dktobERpZF9rUVphVGpncjgwUlduMkk?oc=5)
-
----
-
 ### [大腸カメラはもう卒業？ウンチだけで大腸がんの90%を見抜ける](https://news.google.com/rss/articles/CBMiekFVX3lxTE9LNU12MVRLNHFPYmVzVFZxNGNWV1dRMG5QTW9JUWljNjZueldIUkhzejFvdkxrWXI3eTMySXpzLUpaclpSclBTbzJjZzJTdERKT21XRlI2Y2FyeDc1Sjk1UXJvMzh6THhKNF9Zank0WWR3cFVObUZsYXFR0gF_QVVfeXFMTjFsV2FYeVVFYXJNUHVfVXdlWWRDWUhzczduWEREaHgxZFZIZ096V1E0blZrcWtFVXdUYUZkdDJzZEswR29rUFdkOG9mUkViR2ZVN1FtU1BVVWhYS0tJaDgwQTlseHJUaHV2S2hsRGlkX2tRWmFUamdyODBSV24ySQ?oc=5)
 
 2026-12-28
@@ -73,11 +105,35 @@ last_modified_at: 2026-12-30
 
 ---
 
+### [大腸カメラはもう卒業？ウンチだけで大腸がんの90%を見抜ける](https://news.google.com/rss/articles/CBMigwFBVV95cUxPa190RGZaVXYyenJkQnFqVE5kcE00dXplbnB1TElVQVBVNmYxbHNjR3JaU3VWS3NNdVoyVmh1UlRHUHpzR0hKNkswZ1ZpdkgyblRKbzlxTDBUTElGWEF5azV0NU1kQkNSS2VXaDFoZGo5QVFZcm1xZ2wxNjF3eTYyZHI2WdIBf0FVX3lxTE4xbFdhWHlVRWFyTVB1X1V3ZVlkQ1lIc3M3blhERGh4MWRWSGdPeldRNG5Wa3FrRVV3VGFGZHQyc2RLMEdva1BXZDhvZlJFYkdmVTdRbVNQVVVoWEtLSWg4MEE5bHhyVGh1dktobERpZF9rUVphVGpncjgwUlduMkk?oc=5)
+
+2026-12-28
+
+出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMigwFBVV95cUxPa190RGZaVXYyenJkQnFqVE5kcE00dXplbnB1TElVQVBVNmYxbHNjR3JaU3VWS3NNdVoyVmh1UlRHUHpzR0hKNkswZ1ZpdkgyblRKbzlxTDBUTElGWEF5azV0NU1kQkNSS2VXaDFoZGo5QVFZcm1xZ2wxNjF3eTYyZHI2WdIBf0FVX3lxTE4xbFdhWHlVRWFyTVB1X1V3ZVlkQ1lIc3M3blhERGh4MWRWSGdPeldRNG5Wa3FrRVV3VGFGZHQyc2RLMEdva1BXZDhvZlJFYkdmVTdRbVNQVVVoWEtLSWg4MEE5bHhyVGh1dktobERpZF9rUVphVGpncjgwUlduMkk?oc=5)
+
+---
+
 ### [進行した大腸がんで闘病したり、亡くなったりするのを避けるには、毎年の便潜血検査に内視鏡検査…利用できる医療体制はあるのだから](https://news.google.com/rss/articles/CBMibkFVX3lxTE12MXI3MkNhMHdMbE94dEV2cUFjZklVdkNEUGFuVnVXT0pOWDZQTmpCSDJ6cFRhaHpRT1dnRURUZmV1NWUzb3dOQTM2MngxVmlwaGw1NmRDaHJEN09oZW95V2FiMXBNN1dtXzFoT0hB?oc=5)
 
 2026-12-27
 
 出典: [読売新聞](https://news.google.com/rss/articles/CBMibkFVX3lxTE12MXI3MkNhMHdMbE94dEV2cUFjZklVdkNEUGFuVnVXT0pOWDZQTmpCSDJ6cFRhaHpRT1dnRURUZmV1NWUzb3dOQTM2MngxVmlwaGw1NmRDaHJEN09oZW95V2FiMXBNN1dtXzFoT0hB?oc=5)
+
+---
+
+### [お嬢様大卒、大腸がんと戦う3児のシンママグラドル 子供と一緒に救急搬送！高齢者のバイクに轢かれた - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE82VGhDNUp6SWp0RFZWWUwwckpsRXc3SlVjUG52cW1wNG55UUN6VDlMa09acEJ1VG9jQkNWcUNLWEJsUUJnQW02SVVZcTdZLWpWbnhVYnNCV2NqLXI4NkNVeVlOLW00Y1M4UFpMOEZ3?oc=5)
+
+2026-12-26
+
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE82VGhDNUp6SWp0RFZWWUwwckpsRXc3SlVjUG52cW1wNG55UUN6VDlMa09acEJ1VG9jQkNWcUNLWEJsUUJnQW02SVVZcTdZLWpWbnhVYnNCV2NqLXI4NkNVeVlOLW00Y1M4UFpMOEZ3?oc=5)
+
+---
+
+### [中村ゆりさん、直腸がんのため死去 44歳 所属事務所が発表 腸閉塞…今年8月に「余命わずかと告知」](https://news.google.com/rss/articles/CBMidEFVX3lxTE9rMmJMYk52NUpFOHBUcDNYWnBFMktzdUFWWUNYRDlJekpwdVREU014UWxKSGlwem1ybTZJeG9CbFdVblFocy01UC11OVRSLTJIdk9sNW90UFRaQ2RzdEJFRkU1anl2cHhKbF9OX3g0SXhyQ0NN?oc=5)
+
+2026-12-26
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMidEFVX3lxTE9rMmJMYk52NUpFOHBUcDNYWnBFMktzdUFWWUNYRDlJekpwdVREU014UWxKSGlwem1ybTZJeG9CbFdVblFocy01UC11OVRSLTJIdk9sNW90UFRaQ2RzdEJFRkU1anl2cHhKbF9OX3g0SXhyQ0NN?oc=5)
 
 ---
 
@@ -374,62 +430,6 @@ last_modified_at: 2026-12-30
 2026-12-18
 
 出典: [佐賀新聞](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqSnpmUmJPcTAzbUkzaGsxRHh6cURRcVoxSVBtdVhfcU9ybngwY290blFMamc2bVVvUjNVbzUzcVZEdy01ejVQLWxpQndDajI1MDNDc01FUFAtb0JUTU5rV2lZWHc?oc=5)
-
----
-
-### [レーザー光でがん兆候を発見する新技術、大腸がん研究で…照射から結果まで「5分」認知症や感染症などに応用も](https://news.google.com/rss/articles/CBMif0FVX3lxTFBfandzWWZOZlNTREYycE5zaFRUOGFSX3lYMDVBV1hBbVZLSjAxeUlLc3UwNDhuSlktMzRDZV9BS3ZmWFFBeTBBVjJBVDVsQWlOZ2hQV041Z2l2cHNsZHVtdTYybzlxZllQXzRkYTZTd0VIdy1reHduMVhhZUFrblE?oc=5)
-
-2026-12-18
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBfandzWWZOZlNTREYycE5zaFRUOGFSX3lYMDVBV1hBbVZLSjAxeUlLc3UwNDhuSlktMzRDZV9BS3ZmWFFBeTBBVjJBVDVsQWlOZ2hQV041Z2l2cHNsZHVtdTYybzlxZllQXzRkYTZTd0VIdy1reHduMVhhZUFrblE?oc=5)
-
----
-
-### [レーザー光でがん兆候を発見する新技術「ＬＡＣ―ＳＹＳ」とは 大腸がんで研究…認知症や感染症などへの応用も](https://news.google.com/rss/articles/CBMiggFBVV95cUxNem1RXzBPRGpDU2YxYUI0SDBRcXdDNTV2UzVvaXFlUVdjUHZHWFVuVHdVRzVad1VHSUdwUmVQNUo4OVBpMVFxQk03MDRCQ1JSMTZXSFVqWG9STzRvTnFFLXhQNnY3SjAzVmNHbi0yNEpLWkk2SXhwZ2RHa01PMnNOMGFn?oc=5)
-
-2026-12-17
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMiggFBVV95cUxNem1RXzBPRGpDU2YxYUI0SDBRcXdDNTV2UzVvaXFlUVdjUHZHWFVuVHdVRzVad1VHSUdwUmVQNUo4OVBpMVFxQk03MDRCQ1JSMTZXSFVqWG9STzRvTnFFLXhQNnY3SjAzVmNHbi0yNEpLWkk2SXhwZ2RHa01PMnNOMGFn?oc=5)
-
----
-
-### [歩りえこ、直腸がん手術を乗り越えてグラビア がんサバイバーとして3児の育児もまい進中「多くの人に知ってもらいたい」](https://news.google.com/rss/articles/CBMib0FVX3lxTE5CTHBMS1R5cUtyTERjc0tWN2UxM3VubjhOU3VBekpRcTdEa2h1SXdxc1lPUE84RkNWM0JTQzFxTl9nbFdpa3hTbGZFZ2NuZ0VwV1g2S0d5QXo0MUVpZTdNbkkyYXhUN3FrVzhaUzl3VQ?oc=5)
-
-2026-12-17
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTE5CTHBMS1R5cUtyTERjc0tWN2UxM3VubjhOU3VBekpRcTdEa2h1SXdxc1lPUE84RkNWM0JTQzFxTl9nbFdpa3hTbGZFZ2NuZ0VwV1g2S0d5QXo0MUVpZTdNbkkyYXhUN3FrVzhaUzl3VQ?oc=5)
-
----
-
-### [大腸がんの初期症状を見逃さないで！ 英国医師が警告する「5つの危険な兆候」。早期対応が運命を分ける（MEN’S CLUB）](https://news.google.com/rss/articles/CBMif0FVX3lxTFBwUTJGSThoOGJEMDQzSExPN3BZeWFKQ1l1STA5VjJIUGRNR2NsVmxrME5NdS0yUGJtZV9hejRBR3ZPaHJlcXJEV2EwNnZLeE1ZVDd6YjhSSVJ6YW9EU2xyckRoRG9UNGlRWkpueS13Sm1RbjRyUFRtWFQwZ1pBM28?oc=5)
-
-2026-12-17
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBwUTJGSThoOGJEMDQzSExPN3BZeWFKQ1l1STA5VjJIUGRNR2NsVmxrME5NdS0yUGJtZV9hejRBR3ZPaHJlcXJEV2EwNnZLeE1ZVDd6YjhSSVJ6YW9EU2xyckRoRG9UNGlRWkpueS13Sm1RbjRyUFRtWFQwZ1pBM28?oc=5)
-
----
-
-### [「変わり果てた立花理佐をみせたくなくて…」48歳で直腸がん判明…闘病を支えた女優と〝思い出2ショット〟に反響「壮絶すぎる」「励まされます」 - Excite エキサイト](https://news.google.com/rss/articles/CBMibkFVX3lxTE9SR281Sm1FakxfaFdtZy1yRndoVkJtYmlQWDFVYzFicnduc20tRzh4S1p3aW5nRW1RMEh0S3hOWmNBV0F4TC1vRlZrb3RIdmV5RzJ2OElnRWRZOWgwNVNMNXNWUDNhekFJWkE1RENn?oc=5)
-
-2026-12-17
-
-出典: [Excite エキサイト](https://news.google.com/rss/articles/CBMibkFVX3lxTE9SR281Sm1FakxfaFdtZy1yRndoVkJtYmlQWDFVYzFicnduc20tRzh4S1p3aW5nRW1RMEh0S3hOWmNBV0F4TC1vRlZrb3RIdmV5RzJ2OElnRWRZOWgwNVNMNXNWUDNhekFJWkE1RENn?oc=5) · [西スポWEB OTTO!](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JQmFlMjJ5T2RvNFRLRFF4cXBmaE5idkhoRnhjTUtIRm41SEZLdFNXZnJmajh1MGNXQWNCMlVia3BfZ0VHV2k2amhHeFZLS1VicThjT0ZnbkRFQ2xJWmxj?oc=5)
-
----
-
-### [S状結腸がん公表のBRAHMAN・TOSHI-LOW、切除手術が延期に 新たに3公演の出演見合わせを発表](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNdC1HalFNMFpkbDlTS1JnSnZTajRvNVB6VmxxSGpiNF9ZVzh2a2tMSFg1WW40THQ5b19rX1JzTFJYRU95WHhNQ3J5dWJERDJpR1dVWDNFelV2QjV4?oc=5)
-
-2026-12-16
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNdC1HalFNMFpkbDlTS1JnSnZTajRvNVB6VmxxSGpiNF9ZVzh2a2tMSFg1WW40THQ5b19rX1JzTFJYRU95WHhNQ3J5dWJERDJpR1dVWDNFelV2QjV4?oc=5)
-
----
-
-### [BRAHMAN・TOSHI-LOW、S状結腸がんを公表 近日中に切除手術 一定期間療養](https://news.google.com/rss/articles/CBMib0FVX3lxTFBLTmFUY2tyWVM3cm9vYVJKanBZbWh0WXRjVnZvN3JLTlVBVHcyUTFveWQwWWpmOTl0SlVnV1NpWWhBZWlJWkJxaXV1dmdXckNyQmRSRkRqQ3RBVllDM042MzRuV1V6ZDlmSXZ1VDdBQQ?oc=5)
-
-2026-12-16
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTFBLTmFUY2tyWVM3cm9vYVJKanBZbWh0WXRjVnZvN3JLTlVBVHcyUTFveWQwWWpmOTl0SlVnV1NpWWhBZWlJWkJxaXV1dmdXckNyQmRSRkRqQ3RBVllDM042MzRuV1V6ZDlmSXZ1VDdBQQ?oc=5)
 
 ---
 

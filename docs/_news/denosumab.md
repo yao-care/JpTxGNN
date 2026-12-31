@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Denosumab に関する健康ニュース。予測適応症 2 件。"
 permalink: /news/denosumab/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Denosumab 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Denosumab に関するニュースは？">
-<strong>Denosumab</strong> には現在 <strong>4 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
+<strong>Denosumab</strong> には現在 <strong>3 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/denosumab/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（4 件）
+## 関連ニュース（3 件）
 
 ### [椎間板ヘルニアおよび重度の骨粗鬆症患者に対する、生物学的セメント注入とスクリュー固定術。](https://news.google.com/rss/articles/CBMipAFBVV95cUxNYUN1N1J0S1lXdE4xM0V6NzM5TzNxbTcxWVpGZ3ZtQzZfVHR3UXd6M1ZtVFpHWVJoa1FYdldnbmJucHNPb256b1FKbTNHeUVNbDBRa2trNTJNQk5PMkRaT3VNRWRoVWo4UWNOdjNQU1Q2MjRkVElnVE9XYU1kY3NBR2RYcEZiRVBzRFVNcjl5S0pudVlXVjBxdVZ5VldCNjA1V0ItUw?oc=5)
 
@@ -43,16 +43,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">対応：「骨粗鬆症」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNYUN1N1J0S1lXdE4xM0V6NzM5TzNxbTcxWVpGZ3ZtQzZfVHR3UXd6M1ZtVFpHWVJoa1FYdldnbmJucHNPb256b1FKbTNHeUVNbDBRa2trNTJNQk5PMkRaT3VNRWRoVWo4UWNOdjNQU1Q2MjRkVElnVE9XYU1kY3NBR2RYcEZiRVBzRFVNcjl5S0pudVlXVjBxdVZ5VldCNjA1V0ItUw?oc=5)
-
----
-
-### [増殖性糖尿病性網膜症市場―2026年～2034年の世界市場規模、シェア、動向および成長に関するレポート](https://news.google.com/rss/articles/CBMiswFBVV95cUxPVjcwUkFrODFZODFqNTRybzdOVzhybm1pNnpzYmdLakFlQVN1Q3NwbzdPbURQQlhtejR6TzQ0dUZjeTA3THhqbExGUlhqMUQyWERzaGhYdERqSlFjWWM0UHUwdE90cFJyQXA4SURmNGczbThTTUthT2M2TVlMOWkxUFRFYXlOWnRudWZpQlZoR01VUFNITXJjV3N5WV9vLTJDRzg5RUFCNzlTVmNzV0tLUU1YWQ?oc=5)
-
-2026-12-25 <span class="news-indication-tag">糖尿病性網膜症</span>
-
-<span class="news-basis">対応：「糖尿病性網膜症」→ 予測適応症「糖尿病網膜症 (diabetic retinopathy)」（L5）</span>
-
-出典: [アットプレス](https://news.google.com/rss/articles/CBMiswFBVV95cUxPVjcwUkFrODFZODFqNTRybzdOVzhybm1pNnpzYmdLakFlQVN1Q3NwbzdPbURQQlhtejR6TzQ0dUZjeTA3THhqbExGUlhqMUQyWERzaGhYdERqSlFjWWM0UHUwdE90cFJyQXA4SURmNGczbThTTUthT2M2TVlMOWkxUFRFYXlOWnRudWZpQlZoR01VUFNITXJjV3N5WV9vLTJDRzg5RUFCNzlTVmNzV0tLUU1YWQ?oc=5) · [Newscast.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4RzJxbFBTSTZ5T3ZUNlNwTENxVUJNdE9neEV5SHR1b1dJUGVoMkU1YUJzcXJnSVRJUDlqSDFsU3RjMHVRWnVybUpuZ0l3bkU?oc=5) · [Newscast.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XTk1ldVFLOFJCMHNEUTc3OGN0b09oRjNjYzFxdkkydVJ0UVlTWnQwQzU4b0JlX3BPVUg3R29tZW44aHdOWWpRTEVfOXp1Vkk?oc=5) · [アットプレス](https://news.google.com/rss/articles/CBMiT0FVX3lxTE92ZXlEZnJZdVp6OEl6aXFhSFdUTHZJbjYyZEVPMFlPcTR0SHhqMjhaV2NIZkQ4MWtMZzZKRGxLSmJGLW11NlJsZnlXOE5KRU0?oc=5)
 
 ---
 

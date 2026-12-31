@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ザイロリック錠１００　１００ｍｇ（選） に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/allopurinol/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # ザイロリック錠１００　１００ｍｇ（選） 関連ニュース
@@ -44,6 +44,36 @@ last_modified_at: 2026-12-30
 
 ## 関連ニュース（50 件）
 
+### [「痛風発作」はいきなり激痛になる？足の親指だけではない、発作前の関節の変化とは](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaZFFFRU5ScUlVek1NWWphNmY5Wm43bzJRZS1iMS1LZG45RnkwR2NqVmFraUVsTndVWFFYNW80RTQ2MzVyS1Q0enRqd1Q0Z1hqN0lsSHJJNnVUaWdMQV9R?oc=5)
+
+2026-12-31 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">対応：「痛風」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaZFFFRU5ScUlVek1NWWphNmY5Wm43bzJRZS1iMS1LZG45RnkwR2NqVmFraUVsTndVWFFYNW80RTQ2MzVyS1Q0enRqd1Q0Z1hqN0lsSHJJNnVUaWdMQV9R?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Rek1CU3RSVlFPanhoQTdXWkRMdEh6dXhYRV9FbEFmTG9MSHFGYUJxQzFLQlhQVUpUTmNrbzdPNUM5WmNrTEVmS3RQS0lSVlhVZnNxczVFNVRYYklSTnc?oc=5)
+
+---
+
+### [Netflix「ハニートラップ」のニセ番組「レーガン芸人大運動会」がYouTubeで公開 “痛風”ジャンボたかおら事情知らぬ芸人たちの奮闘に「フルで見たい」の声続出](https://news.google.com/rss/articles/CBMieEFVX3lxTE53Z1hVSXZQT2UyZ3p5b1E1bXF4NTQ1MEt6a3ZNN1pXX0JuTlNPeE9sS0JCUWVXRkladm1BYW9WU1lkeXllYXd0WVpoWlMta19qUGZRR3VrWWt2WWktanpPY3Nmdm5jMUVuQVZyZGtjUkkwMU5xaVBYN9IBjAFBVV95cUxNTldzTUNSN0VYREp5OGtlVTVoa2NMT0ZPTlNQTG1jNUF2ZjFBWGlVSGV0MEM4VzdpMUl0UWM1NmRoY3ZZYzJFV2ZCdUtGem9Pem1xVDUybHV5N2tfWExGOUJZMzN4bmZXaWEtOXRBTkl6Z1hxcnlFYWJIcWpxVjhac1E5dFk2OUFTT0RnTw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">対応：「痛風」→ 既存の適応症</span>
+
+出典: [zakⅡ](https://news.google.com/rss/articles/CBMieEFVX3lxTE53Z1hVSXZQT2UyZ3p5b1E1bXF4NTQ1MEt6a3ZNN1pXX0JuTlNPeE9sS0JCUWVXRkladm1BYW9WU1lkeXllYXd0WVpoWlMta19qUGZRR3VrWWt2WWktanpPY3Nmdm5jMUVuQVZyZGtjUkkwMU5xaVBYN9IBjAFBVV95cUxNTldzTUNSN0VYREp5OGtlVTVoa2NMT0ZPTlNQTG1jNUF2ZjFBWGlVSGV0MEM4VzdpMUl0UWM1NmRoY3ZZYzJFV2ZCdUtGem9Pem1xVDUybHV5N2tfWExGOUJZMzN4bmZXaWEtOXRBTkl6Z1hxcnlFYWJIcWpxVjhac1E5dFk2OUFTT0RnTw?oc=5)
+
+---
+
+### [痛風のリスクを高める！ 暴飲暴食が危険な理由 - Excite エキサイト](https://news.google.com/rss/articles/CBMidEFVX3lxTE5zdmpFQk5Ic21weHJUX25BdXJqLTFFZlhFWUNJS00yZ1YxWVlicm9jOVg5UWhtZVFxUW5LRWpzR3d6QW9ZOGRaRDVTRHAyNXNlakxkN1BuUzZBbndWYUJEOGhsUWp3S2dwVVpLMFZJSW9TTDNC?oc=5)
+
+2026-12-30 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">対応：「痛風」→ 既存の適応症</span>
+
+出典: [Excite エキサイト](https://news.google.com/rss/articles/CBMidEFVX3lxTE5zdmpFQk5Ic21weHJUX25BdXJqLTFFZlhFWUNJS00yZ1YxWVlicm9jOVg5UWhtZVFxUW5LRWpzR3d6QW9ZOGRaRDVTRHAyNXNlakxkN1BuUzZBbndWYUJEOGhsUWp3S2dwVVpLMFZJSW9TTDNC?oc=5)
+
+---
+
 ### [世界の高血圧、約３分の２が未治療・管理不良 ７０カ国・６７万人超の血圧調査](https://news.google.com/rss/articles/CBMibkFVX3lxTFBMMDBWQ3JILXZTUm11UF9LT29QSHFzQXhWakIzdnUwOUNhRk1SVjlZb2toYmIzSlNzcUh0c25tUmViTGlMd2JMUGNNcDJPZUNnRVVoTXh5RkNmNnl6aWROb2U2MVhMc1l6NWxJcVh3?oc=5)
 
 2026-12-29 <span class="news-indication-tag">高血圧</span>
@@ -54,6 +84,16 @@ last_modified_at: 2026-12-30
 
 ---
 
+### [静岡には「痛風鍋」も…2026年「今年の一皿」は『背徳グルメ』 “高糖質・高カロリー”で罪悪感楽しむスタイルが爆発的人気 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9iTGpwNUVJQWdRbEttVDFrb0xBUFBVeWFVYjJqRjFtV3k3cjdkaklKT29FRTVJZ2hYU3lvemlRQ3R6TXJuYlNPN0FhczJxT3J3M01hWkZmTkxzUUQtUlFlZXZZSzlnUXZRQmIzbGtn?oc=5)
+
+2026-12-29 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">対応：「痛風」→ 既存の適応症</span>
+
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9iTGpwNUVJQWdRbEttVDFrb0xBUFBVeWFVYjJqRjFtV3k3cjdkaklKT29FRTVJZ2hYU3lvemlRQ3R6TXJuYlNPN0FhczJxT3J3M01hWkZmTkxzUUQtUlFlZXZZSzlnUXZRQmIzbGtn?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxONWhYSk1ac052cnJVX2dHN19vZGFEMm9yR0c0eGdBdTAweGsxYjRZOXBvX1BhZVQ0M0RORmpaczNReGZZQmJ5NlVUdGFyNGNtTU44SGVpclg0OFRaRkRpQ08tRmdmU2NtdjRUSTM1ajJhdklCb095d1RJLURIdEU3bGpESkxva1VCOTV0N193?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBRTnRZLVlYYjVHay1SOTc3NjdvWmhPWVRselJtdmVndWFwdEVPQ3Q0NDBKVzdMN240Mlgyb3RCX3JBbmJWaUxWOXp5VVAyWFNrVTFmM21sR09wQVJYSEM0eE5uWVk1SUNFQkxUMGFfLWtRRFBoN0lUNDVZU3Z0cUk?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMiekFVX3lxTFBfUm5ibkJVaUlBQUZNSDc0elZZek5UX2I0OGJlc0RXTExhQkVXZDFSV3dCS0QzVHFyb0ptLS1IcXBUeFJLcTdscUs1LUFDMU1FWjdhMDNHaUlOWjROdVF2S1laRFY1eEdBX19YS1JlNmlQcWxLWWY4SVVR0gF2QVVfeXFMUHROZUdrTnlQazVhcmVieERwT3NZeGhQRDNSX29sMnAwc0JxcTdYUDN2WkQ4SWhBbmlMc1ctVDZ3cnE4TktVSFR4akE0V3hFMHR1NXF2dC1zRU9wTHNSUFptMFFEYjBHZGdMaUlxcUVuQzVCVmhkZw?oc=5)
+
+---
+
 ### [寒くなると、神経疾患や脳卒中の緊急事態に対応する絶好の機会が訪れます。この機会を逃さないようにしましょう。](https://news.google.com/rss/articles/CBMitAFBVV95cUxPemNwdG92cVF4MUF5Wm13U2VOV2FiQ1MxNHpvX3poQW9Ma05jOTFGQUhaOXJKU0NmWU9GWkJfRHVRQmNDczJtN2dnWmtlWWFYMWVScXJhaGJlUlNNRW8ycG5RSFVzZzdJMG0tY1FTc2ZzVFM0V2RyaUU2aGY4MGZoVHd2eE1mcDJGajZqMHdTdmNqVkJ2Nm5UT2xGeGlMaVJzUjRmdnh4OHhHSk52TFRkcDNGV2s?oc=5)
 
 2026-12-29 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">心筋梗塞</span>
@@ -61,6 +101,16 @@ last_modified_at: 2026-12-30
 <span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxPemNwdG92cVF4MUF5Wm13U2VOV2FiQ1MxNHpvX3poQW9Ma05jOTFGQUhaOXJKU0NmWU9GWkJfRHVRQmNDczJtN2dnWmtlWWFYMWVScXJhaGJlUlNNRW8ycG5RSFVzZzdJMG0tY1FTc2ZzVFM0V2RyaUU2aGY4MGZoVHd2eE1mcDJGajZqMHdTdmNqVkJ2Nm5UT2xGeGlMaVJzUjRmdnh4OHhHSk52TFRkcDNGV2s?oc=5)
+
+---
+
+### [きょうの健康 痛風は中高年男性だけの病気じゃない！ 尿酸値を下げる生活](https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tWkdoajhQWXhkc3otbzVrb3Fzci1RVXBmSlhrckltMGVXTWlDeVhMbTZEcXBQZmt6NTZ4S1UtazdVMGd4T3pRMEt2dUdlQzduV2c?oc=5)
+
+2026-12-28 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">対応：「痛風」→ 既存の適応症</span>
+
+出典: [WEBザテレビジョン](https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tWkdoajhQWXhkc3otbzVrb3Fzci1RVXBmSlhrckltMGVXTWlDeVhMbTZEcXBQZmt6NTZ4S1UtazdVMGd4T3pRMEt2dUdlQzduV2c?oc=5) · [WEBザテレビジョン](https://news.google.com/rss/articles/CBMiUkFVX3lxTE92SDE1ZlZZNVJRdGRsMXRBblhNRlJiQ3R3al9DSjhGSFprbzQycHVmanZBX1RKdUxzdHpnTl9wVGlOUzNja1U5WlFIRHVjeW1XNlE?oc=5)
 
 ---
 
@@ -491,56 +541,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">対応：「痛風」→ 既存の適応症</span>
 
 出典: [Laodong.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxOV3dnbHdXaUxlT21zZGZJQk9DQk14emxpWTdGUUhZaXN3SGs2RnphRWVTcm54eEhHWGdhTWRxQmUwU1B1czFpOWxqb213aHpYYk1qS1Zzb01TWkVWaW1PR2E2LTQwMG1qTndrb3B6eDZaRk54TXBZRWgzQldwNm9FbmF5Zkx3LXd1X3FaUjBTdGpQd1d4VUdoeWRuRUdNSnh2?oc=5)
-
----
-
-### [15歳の少年が高血圧のため重篤な状態にある。](https://news.google.com/rss/articles/CBMieEFVX3lxTE1LQTIwckZQcXgxUWdraHBFT05Dcjh2YzNVejJjVGNYVnkwY0I2b3RtRG55a3hBNHVWdnZFazFzTzkwN0IydVdTbXlnazJrdWpSSVZGTDBYZnp4M1JNS3VVcTdJRURvRmlCZlgya3VuUnJGQkdiODRnTA?oc=5)
-
-2026-12-08 <span class="news-indication-tag">高血圧</span>
-
-<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTE1LQTIwckZQcXgxUWdraHBFT05Dcjh2YzNVejJjVGNYVnkwY0I2b3RtRG55a3hBNHVWdnZFazFzTzkwN0IydVdTbXlnazJrdWpSSVZGTDBYZnp4M1JNS3VVcTdJRURvRmlCZlgya3VuUnJGQkdiODRnTA?oc=5)
-
----
-
-### [ホンットマジで痛い…朝に発症した“痛風発作”で苦労した作者の体験談に「気をつけよう」と反響続出【漫画】 (WEBザテレビジョン)](https://news.google.com/rss/articles/CBMijgFBVV95cUxORW1BcFp3X0d1VXpOVFptOFhHcHBEM1N3YjR2eUxFMDUtLXVZczRIVVpMaUY1VGdxUExuaXBwRkNva19EMDdCWHVOVjRvVnljal9fWllZS05fRFoxM0pEeHpjcEVMWWFab0dCNFF6Y0I1aHAyWnZXUDA2LU9WclFTbkVxQWMwakliRVhzM0ZR?oc=5)
-
-2026-12-08 <span class="news-indication-tag">痛風</span>
-
-<span class="news-basis">対応：「痛風」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxORW1BcFp3X0d1VXpOVFptOFhHcHBEM1N3YjR2eUxFMDUtLXVZczRIVVpMaUY1VGdxUExuaXBwRkNva19EMDdCWHVOVjRvVnljal9fWllZS05fRFoxM0pEeHpjcEVMWWFab0dCNFF6Y0I1aHAyWnZXUDA2LU9WclFTbkVxQWMwakliRVhzM0ZR?oc=5)
-
----
-
-### [モンテ・ローザ、痛風治療薬MRT-8102の第2相試験に初の患者を登録 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTE8xYXJmRFBiM3VkbjllTVdINmM0NHRNNmZiemxTT1llRTlaelJna0pGUGM2SEZ0Nk1RY3NQUl9nN0s4blVmQ0htVzhGb01URUpWR3hoRlZCR2tVbExoRjNiRUJwa25wbDhPUW1GQ2xTcl8?oc=5)
-
-2026-12-07 <span class="news-indication-tag">痛風</span>
-
-<span class="news-basis">対応：「痛風」→ 既存の適応症</span>
-
-出典: [Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTE8xYXJmRFBiM3VkbjllTVdINmM0NHRNNmZiemxTT1llRTlaelJna0pGUGM2SEZ0Nk1RY3NQUl9nN0s4blVmQ0htVzhGb01URUpWR3hoRlZCR2tVbExoRjNiRUJwa25wbDhPUW1GQ2xTcl8?oc=5)
-
----
-
-### [その女性は高血圧発作の後、心臓発作を起こした。](https://news.google.com/rss/articles/CBMiggFBVV95cUxOX191X1NUdHFjVWZWSmxhQUFmeVlkclF3U2FUdVA1RjIzZXJJSWRBTEVOQW8zZjJJaW1KSmJhR3dkWGs2MnJnZkxnNC1wWjh0U2ZnSGZycHZKd2owUWlTYkZXeE83UlEzQVpYSy1JT21iYUMtbzBSdTh3dmRUR1hYTFZn?oc=5)
-
-2026-12-07 <span class="news-indication-tag">高血圧</span> <span class="news-indication-tag">心臓発作</span>
-
-<span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiggFBVV95cUxOX191X1NUdHFjVWZWSmxhQUFmeVlkclF3U2FUdVA1RjIzZXJJSWRBTEVOQW8zZjJJaW1KSmJhR3dkWGs2MnJnZkxnNC1wWjh0U2ZnSGZycHZKd2owUWlTYkZXeE83UlEzQVpYSy1JT21iYUMtbzBSdTh3dmRUR1hYTFZn?oc=5)
-
----
-
-### [中間管理職@社畜と尿管結石と時々痛風 (@y_dnna7) on X](https://news.google.com/rss/articles/CBMiO0FVX3lxTE52ZE05YVJoZk1WTjEwZ2dKTGdsTUlrNUoxRE9oRG9BR3RxRnFFMVNJMXJQY1pESWVNYnpR?oc=5)
-
-2026-12-06 <span class="news-indication-tag">痛風</span>
-
-<span class="news-basis">対応：「痛風」→ 既存の適応症</span>
-
-出典: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE52ZE05YVJoZk1WTjEwZ2dKTGdsTUlrNUoxRE9oRG9BR3RxRnFFMVNJMXJQY1pESWVNYnpR?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Salmeterol に関する健康ニュース。予測適応症 3 件。"
 permalink: /news/salmeterol/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Salmeterol 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Salmeterol に関するニュースは？">
-<strong>Salmeterol</strong> には現在 <strong>15 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
+<strong>Salmeterol</strong> には現在 <strong>14 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/salmeterol/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（15 件）
+## 関連ニュース（14 件）
 
 ### [慢性閉塞性肺疾患（COPD）は、年間2兆6000億ベトナムドンの経済的負担を引き起こしている。](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRjlLM1dmMFQwRUtLTGluLUlBb3lBWHNxUGUtX2xENEQ3T1E1ZlRXUGx1ZEF0X3ZfV0FwNzZLMmdYS3Z5VFNRZ1Z6SEJwWXBrcFRCV1BMNnp1VG1QVmg2SE5BREtkUHVsVmFGNU8xR3FBSldyaFpHV21ySmxLenA3dEVJZVNaZ0ZHVmRJcFpKVkdtSkZ5cjBEamE2NzcxWTQ?oc=5)
 
@@ -174,16 +174,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">対応：「喘息」→ 既存の適応症</span>
 
 出典: [mi-mollet（ミモレ）](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JRjNYdC1lRUFxUGFoYllkR0JxcURNSEx4cV9OczdXTEhMM1BTX2Y3d0JubGhZeUJsSzNhMTgxTlhTZ2pDQ0lET1RmeUhaQW8?oc=5)
-
----
-
-### [蒼井そらが海外で夜間救急に駆け込んだと告白「急性気管支炎になって」 (2026年12月1日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mR3E1eVhmRGplc2lyejlRWXF4REYyblpzLUpsUG11Qm4wR3pmUjA0dWZtRWdPVUE0WWN4dmIwM3YxcnAtVWczUDhVRnA0SlBtTExYZjRPX295VnZuOGc?oc=5)
-
-2026-12-01 <span class="news-indication-tag">気管支炎</span>
-
-<span class="news-basis">対応：「気管支炎」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mR3E1eVhmRGplc2lyejlRWXF4REYyblpzLUpsUG11Qm4wR3pmUjA0dWZtRWdPVUE0WWN4dmIwM3YxcnAtVWczUDhVRnA0SlBtTExYZjRPX295VnZuOGc?oc=5)
 
 ---
 

@@ -41,9 +41,9 @@ last_modified_at: 2026-12-31
 
 ### [糖尿病検診の対象年齢を35歳に引き下げる。](https://news.google.com/rss/articles/CBMidEFVX3lxTFBQazRqVzBES3ZqNGZKTVlnTlNiVXFCUEcyTDQwNVVKY0xPQ3hPb1VaRWRIbnRyYVNwNGl5Qm16dVZOR1l2UC13Mkx1ejVTUUdrQXlrU1RkVVV4S1ByMU1USlE2MnMwbXRhVjQ1Y1VYUHlMdVdv?oc=5)
 
-2026-12-30 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">2型糖尿病</span>
+2026-12-30 <span class="news-indication-tag">糖尿病</span>
 
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症；「2型糖尿病」→ 既存の適応症</span>
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMidEFVX3lxTFBQazRqVzBES3ZqNGZKTVlnTlNiVXFCUEcyTDQwNVVKY0xPQ3hPb1VaRWRIbnRyYVNwNGl5Qm16dVZOR1l2UC13Mkx1ejVTUUdrQXlrU1RkVVV4S1ByMU1USlE2MnMwbXRhVjQ1Y1VYUHlMdVdv?oc=5)
 
@@ -106,6 +106,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「2型糖尿病」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNXZJRzhaZFNrVHdKNGZIM3ZrZ21TcER1cDNWTWN1V3JITnFzS3pyTURDcXpGcV9ITE95X1F1Z1Zjd0lScDBlblBHXzhQaVFDNGFtMHV3SkNkc21NeXRyQmtBREV3LXF0RTBPenRscFVlOHpZZC1ZZndxUmYtcXVqSU5KbDNaek9fNTJsTThRd0lYeTBLSU5peTYtX29zTWNGNGg2RGxaaHFud0JORGxlTWowU2J6M2NOZ1hDY3JFdTZWaVd4OHlocFh6RWtJTW85WERnOGtYMjZ5SmNGdmJhNjJXRTNCdXRsN2FsMWNscGF2VVROSUxoUg?oc=5)
+
+---
+
+### [糖尿病眼手帳をアプリ化、紙の利用率7.1％に対し利用希望43.7％－順天堂大ほか](https://news.google.com/rss/articles/CBMidEFVX3lxTFBVOW9zbmlnLWltUXZvVmFVWUN2NXRFOGdmYVgwWnYwSUo5WTRXVFNjNG9PTnpuMEFsd0ZQVTFIa3RxeEFMOWt2elNVeGtXeU9KVngwVGl1UkMwbVRQejM3T3V3SG9CQ09UQ3dCZHM2dVA3RURK?oc=5)
+
+2026-12-28 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [QLifePro](https://news.google.com/rss/articles/CBMidEFVX3lxTFBVOW9zbmlnLWltUXZvVmFVWUN2NXRFOGdmYVgwWnYwSUo5WTRXVFNjNG9PTnpuMEFsd0ZQVTFIa3RxeEFMOWt2elNVeGtXeU9KVngwVGl1UkMwbVRQejM3T3V3SG9CQ09UQ3dCZHM2dVA3RURK?oc=5)
 
 ---
 
@@ -526,16 +536,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「2型糖尿病」→ 既存の適応症</span>
 
 出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aTTRYTk1TVEQwbDRKdzdvSjI5c0hXM0kzZjdHbFlvTWFEcUR2RlhxT3BVcHduTldKTmNySWU2X3JSMU1BWEVleTJ3MmZkdmdMd3g1dm1tRlMzLUo4a284?oc=5)
-
----
-
-### [忙しいライフスタイルの中でも、積極的に血糖値を管理しましょう。](https://news.google.com/rss/articles/CBMihAFBVV95cUxPVnkzWHhMNHRHS215QzZxRUQ5U2V4SUY0RS15Nl9LWEltenppbjlndnpWY0lEQ25TYzIyZmF0NDJZMXJRbkd6SGNnVTJLTE9JbzI2VG9lTThUU2lBWGFKQVJEN2lSSlhjenRYaXVIcEwxV24zbHlMLVZCRWFTMVdJYjBnalI?oc=5)
-
-2026-12-09 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">2型糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症；「2型糖尿病」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxPVnkzWHhMNHRHS215QzZxRUQ5U2V4SUY0RS15Nl9LWEltenppbjlndnpWY0lEQ25TYzIyZmF0NDJZMXJRbkd6SGNnVTJLTE9JbzI2VG9lTThUU2lBWGFKQVJEN2lSSlhjenRYaXVIcEwxV24zbHlMLVZCRWFTMVdJYjBnalI?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "サンテゾーン点眼液（０．１％）（選） に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/dexamethasone/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # サンテゾーン点眼液（０．１％）（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="サンテゾーン点眼液（０．１％）（選） に関するニュースは？">
-<strong>サンテゾーン点眼液（０．１％）（選）</strong> には現在 <strong>40 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>サンテゾーン点眼液（０．１％）（選）</strong> には現在 <strong>41 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/dexamethasone/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（40 件）
+## 関連ニュース（41 件）
 
 ### [デキサメタゾンプロピオン酸エステルクリーム0.1%「MYK」の基本情報](https://news.google.com/rss/articles/CBMie0FVX3lxTE5STUJHcHJEU0RNR1RSSnRlaXdrVXR4YThvOF9mSVpkUGlRd3E1Z0tXcTV3X2ZiWUI0UndOYWFnRzNtZ0llblI3MDBEdzNhQU9lSjc5WE9RYTRNeENPT3JvdEtfS2kyR0x4amM5MVNjUnY1Ym9Gc0E4TEpZTQ?oc=5)
 
@@ -50,6 +50,16 @@ last_modified_at: 2026-12-30
 <span class="news-basis">対応：「デキサメタゾン」→ ニュースが本剤に言及</span>
 
 出典: [日経メディカル](https://news.google.com/rss/articles/CBMie0FVX3lxTE5STUJHcHJEU0RNR1RSSnRlaXdrVXR4YThvOF9mSVpkUGlRd3E1Z0tXcTV3X2ZiWUI0UndOYWFnRzNtZ0llblI3MDBEdzNhQU9lSjc5WE9RYTRNeENPT3JvdEtfS2kyR0x4amM5MVNjUnY1Ym9Gc0E4TEpZTQ?oc=5)
+
+---
+
+### [サンテゾーン点眼液（0.1%）の基本情報（薬効分類・副作用・添付文書など）｜日経メディカル処方薬事典](https://news.google.com/rss/articles/CBMie0FVX3lxTE16dEFENDc2T3BmeWV6WkUyMXpLMXVWRml2WDJHSFNSanBZUzZyem9RMzk4aG1FZWM4bDlDNEJXb1VKajQwY3p6OWNXMF9Xenh4RVdlOXh2MlAxenZVLU9xcmFLMER1Uk5keXhSNUt0NXNianQydVgtU3JMMA?oc=5)
+
+2026-12-28 <span class="news-drug-tag">サンテゾーン点眼液（０．０２％）</span>
+
+<span class="news-basis">対応：「サンテゾーン点眼液」→ ニュースが本剤に言及</span>
+
+出典: [日経メディカル](https://news.google.com/rss/articles/CBMie0FVX3lxTE16dEFENDc2T3BmeWV6WkUyMXpLMXVWRml2WDJHSFNSanBZUzZyem9RMzk4aG1FZWM4bDlDNEJXb1VKajQwY3p6OWNXMF9Xenh4RVdlOXh2MlAxenZVLU9xcmFLMER1Uk5keXhSNUt0NXNianQydVgtU3JMMA?oc=5) · [日経メディカル](https://news.google.com/rss/articles/CBMie0FVX3lxTE8yNkIzZ3Q4X2ExVkJpbEFwc3ZEWXVjLXVGc3AyMVhCMmdKQW03c3BncDNQLUR6VUJtQVJoWU8xbDlrSjdTU3NHREpnb242UzUwY1JRSThFLVU2dTZQNGM5ZVFRakdIdGpQNWNyUERvVUJwQlNESVpnN2Z2SQ?oc=5) · [日経メディカル](https://news.google.com/rss/articles/CBMie0FVX3lxTE1rMGs1TTZmVEVTU3cxbEJrVk40clVqSy0zS1hBOFdqdE53YVpjMHJkaHk1Y3QtWTdRSjc5OG5SRDY1SXlzR0VoQmZXNVpfMHhYb0RsSEtoMjkza1B2MktHYWMtRjBzWWR6MnBiMnN1Zkp1SUVUa0Mwc2pqOA?oc=5)
 
 ---
 

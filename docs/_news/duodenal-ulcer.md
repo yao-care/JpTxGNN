@@ -3,9 +3,9 @@ layout: default
 title: "十二指腸潰瘍 (duodenal ulcer) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "十二指腸潰瘍 (duodenal ulcer) に関する健康ニュース。ニュース 7 件、関連医薬品 10 件。"
+description: "十二指腸潰瘍 (duodenal ulcer) に関する健康ニュース。ニュース 6 件、関連医薬品 10 件。"
 permalink: /news/duodenal-ulcer/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # 十二指腸潰瘍 (duodenal ulcer) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="十二指腸潰瘍 (duodenal ulcer) に関するニュースは？">
-<strong>十二指腸潰瘍 (duodenal ulcer)</strong> には現在 <strong>7 件</strong>の関連ニュースと 10 件の関連医薬品があります。
+<strong>十二指腸潰瘍 (duodenal ulcer)</strong> には現在 <strong>6 件</strong>の関連ニュースと 10 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -46,7 +46,7 @@ last_modified_at: 2026-12-29
 </ul>
 </div>
 
-## 関連ニュース（7 件）
+## 関連ニュース（6 件）
 
 ### [十二指腸潰瘍の症状は？…主な原因はピロリ菌 薬の副作用で発症することも](https://news.google.com/rss/articles/CBMijAFBVV95cUxPRElGQlRXMkF2OVV2YlFLMGRha2tCTXpVclRNSjMwR0F2QkI2cGttdTNJSjJoVHZaOG5ieG5sYjZmZUM4WllBZzRWU3hWV2pheEhxNG5HYUpoWlItMTR6LV85SUxyazJHQVhldWUtcFRPbkM5M2VKYUpndnV1Y2ZXbUdOdlNGOGRBOWx3cw?oc=5)
 
@@ -93,14 +93,6 @@ last_modified_at: 2026-12-29
 2026-12-02
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxT0M5azY2ZTU4eXFPbFE2SkhLZW5mazl3Q05sZW8ydk8wcnlRa3VPLUNNbnJMQVRsanFMYlp5RHE5Zzhmcm4xSGlzTVIzRmFOR0tjb3FEQklTS1NpSUE?oc=5)
-
----
-
-### [十二指腸潰瘍の初期症状とその特徴](https://news.google.com/rss/articles/CBMiX0FVX3lxTE90dXY2eWk0elUyYlRBZXpOZVZHYm41NWtTVVFrWDRsdVpyVnJfY1VtVWFVemZGU2hZa1VmXzhKTFFtSmJjRVd0ekx2bjQtUmxNSEQ4RGhsZzJNMUdSekRn?oc=5)
-
-2026-12-01
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE90dXY2eWk0elUyYlRBZXpOZVZHYm41NWtTVVFrWDRsdVpyVnJfY1VtVWFVemZGU2hZa1VmXzhKTFFtSmJjRVd0ekx2bjQtUmxNSEQ4RGhsZzJNMUdSekRn?oc=5)
 
 ---
 
