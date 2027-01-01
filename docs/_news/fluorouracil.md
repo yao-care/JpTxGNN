@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Fluorouracil に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/fluorouracil/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Fluorouracil 関連ニュース
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-31
 <li>embryonal extrahepatic bile duct rhabdomyosarcoma</li>
 <li>prostate embryonal rhabdomyosarcoma</li>
 <li>extrahepatic bile duct rhabdomyosarcoma</li>
-<li class="indication-matched">liver sarcoma<span class="indication-tag">📰 肝臓がん</span></li>
+<li class="indication-matched">liver sarcoma<span class="indication-tag">📰 肝がん</span></li>
 <li>sickle cell-hemoglobin d disease syndrome</li>
 <li>sickle cell-beta-thalassemia disease syndrome</li>
 <li>hereditary persistence of fetal hemoglobin-sickle cell disease syndrome</li>
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-31
 </div>
 
 ## 関連ニュース（50 件）
+
+### [【闘病】閉経10年後の不正出血の正体は『子宮体がん』と『卵巣がん』、2つのがんだった(メディカルドック)](https://news.yahoo.co.jp/articles/f6d8a79f15953270e0edf03416ccbed94328deb1?source=rss)
+
+2027-01-01 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">卵巣がん</span>
+
+<span class="news-basis">対応：「卵巣がん」→ 既存の適応症</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/f6d8a79f15953270e0edf03416ccbed94328deb1?source=rss)
+
+---
 
 ### [北海道医療大学が11月29日にがん看護コース講演会・事例検討会を開催 ―「持続可能なirAEマネジメントの実現 」「irAEを疑われる進行肺がん患者・家族への支援」がテーマ](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZC1qektYbk1zdm01NC14SHNLd3VCYzIwYmpyYXNsYlZ2cThDczNYSmh0NFVMSjRDMmlNZlgzY2JidkduTHp5VURIYk5ueDctMS1vcUlQcUpOdjJxbUw5WkNwSGxvX29ma0psOVZYeTVLMkNqaGNiRnlUYm5qMmJtdEI0VE9HQUFi?oc=5)
 
@@ -84,13 +94,13 @@ last_modified_at: 2026-12-31
 
 ---
 
-### [【闘病】ドナーは弟に決まったのに…『肝臓がん』の生体肝移植は手術3日前に肺転移で中止（メディカルドック）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRmw0c1F1MVE5OUR0bnV5LWk4aXFjdkhvclNhd2RwbXVZeFo5M0FfSFcyVFZyWVZEOW9mcHF0bHFrTGEwa3Q3VTVxUzJIVEpLOGNIcmRUSERCLW1vclU1U093TjRvV2l2NU1SN3dTM0RhX0ZEaXJldEFYYU9oZWNnTWZOS0VPNU9v?oc=5)
+### [【闘病】ドナーは弟に決まったのに…『肝臓がん』の生体肝移植は手術3日前に肺転移で中止(メディカルドック)](https://news.yahoo.co.jp/articles/f844ae58d373ec5f5462ef751d458567a89cf0cf?source=rss)
 
 2026-12-31 <span class="news-indication-tag">肝臓がん</span>
 
 <span class="news-basis">対応：「肝臓がん」→ 予測適応症「liver sarcoma」（L5）</span>
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRmw0c1F1MVE5OUR0bnV5LWk4aXFjdkhvclNhd2RwbXVZeFo5M0FfSFcyVFZyWVZEOW9mcHF0bHFrTGEwa3Q3VTVxUzJIVEpLOGNIcmRUSERCLW1vclU1U093TjRvV2l2NU1SN3dTM0RhX0ZEaXJldEFYYU9oZWNnTWZOS0VPNU9v?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/f844ae58d373ec5f5462ef751d458567a89cf0cf?source=rss) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9Gc2hHeVZvdHFCZFljMkhyZEU1WWpRMFBYUnU2eUFTY2daVUZxZFhLaElRT2FIaGNjTDMyTzNHOHU4SWNXQnZRQlNkaUVDckNBZks0REllbkN1Y1lFOGtDNTJiQmN6Qmd4MkR3dmdxQmdkWTlvbnhReEdqRENWOVk?oc=5)
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/f844ae58d373ec5f5462ef751d458567a89cf0cf?source=rss)
 
 ---
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [OTONA SALONE](https://news.google.com/rss/articles/CBMiSEFVX3lxTE8zamlOMVQwRklvTWd5ZVpVb3NPRjdsa2N0YjJMeFIxV0FTeUNqdG44UDdwcUZlRHBlT1UyeVU3YUxjZUdNRXRHeg?oc=5)
-
----
-
-### [【闘病】ドナーは弟に決まったのに…『肝臓がん』の生体肝移植は手術3日前に肺転移で中止](https://news.google.com/rss/articles/CBMiekFVX3lxTE05eGJrbFltb3BMczRzU0NPN3luRXZTZmo1R0NzY2FOSUdXVEpxN0diaFJFWnRUcUE4V2M0MEdabnBLUng5bVFNaGdLZHdPRHIyem5sZi05MjFzNURfMXREZFhBcTFSc2FGY0JVenZHVjY0QjhieVp0T2N3?oc=5)
-
-2026-12-25 <span class="news-indication-tag">肝臓がん</span>
-
-<span class="news-basis">対応：「肝臓がん」→ 予測適応症「liver sarcoma」（L5）</span>
-
-出典: [メディカルドック](https://news.google.com/rss/articles/CBMiekFVX3lxTE05eGJrbFltb3BMczRzU0NPN3luRXZTZmo1R0NzY2FOSUdXVEpxN0diaFJFWnRUcUE4V2M0MEdabnBLUng5bVFNaGdLZHdPRHIyem5sZi05MjFzNURfMXREZFhBcTFSc2FGY0JVenZHVjY0QjhieVp0T2N3?oc=5)
 
 ---
 

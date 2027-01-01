@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Adapalene に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/adapalene/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Adapalene 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Adapalene に関するニュースは？">
-<strong>Adapalene</strong> には現在 <strong>29 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>Adapalene</strong> には現在 <strong>32 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/adapalene/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（29 件）
+## 関連ニュース（32 件）
+
+### [食べすぎて肌荒れ！突然の赤ニキビに「ダーマセプトRX AZAセラム」が救世主すぎる](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vMEE3N3VxV0NzUVdJcUZPVWR5YTVDWlg0ZVpJelAtWEZpTmhQZTBLN2ZsSFVteUNrbHRDc2tfLU1pVGs0OE9kNUJodkNrSVhyeHFoUnQtTmxIMXpuQ1dJ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
+
+出典: [MAQUIA](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vMEE3N3VxV0NzUVdJcUZPVWR5YTVDWlg0ZVpJelAtWEZpTmhQZTBLN2ZsSFVteUNrbHRDc2tfLU1pVGs0OE9kNUJodkNrSVhyeHFoUnQtTmxIMXpuQ1dJ?oc=5)
+
+---
 
 ### [冬なのに繰り返す「ニキビ」に対するスキンケアの正解とは？〈美容家・石井美保さん冬のお悩み相談室〉（VOCE）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5qdm1USktXMFUxZldiaVJSN1U3cU1rc2NiT2RpaDQ5bVBTNldraVVmOHRLVTd5MlNKbFFpdVYxMFQyZ3Qzblp6TVZJa3VuRmVlOTVkcklqV05qTDltVVNQSWp2ZF95QV83NE5OaThJSGIxS1JpMG5mZXh6SmRjWVE?oc=5)
 
@@ -52,6 +62,26 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
 
 出典: [VOCE](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1tRWg5M0NfMGk4RzNmaUNzS1V4Y1pPeUV2cDM2WGM2Mm4xQXB0VGY2bzNpMGJfZ0FTUzdyZ0UtSFpOYWxUQ2c?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMieEFVX3lxTFB2bk9iRFdsbEgwbjhuYVpBTDE2a3dfSmNZbnJCWDczaGlVdkoxSFFMS1lqa2xmQUNiQXN4Wk1ONDdUWjAyLU1fUXNxYlZ1RzRLbGUyMUxObzdqVzNnU09VR3lYSDBJTUo3ZEpVbjM0UGd6alBIWmN0MdIBdEFVX3lxTE9lc1NIVl9jTlZ5a1N0NjdlbVBxQ1FneHdUMnduc2U1V1ZScGtrTFU3anRpQTEtemFpTFlwVDgxYW0xaTlURUpNQlRFN0kxcFRvV1VoM0pQMmdMUjkwaXljS3hGWkhJS2RXX2dPc2ZaTXdJTFI3?oc=5)
+
+---
+
+### [【学術論文発表済】肌の乾燥・くすみ・フェイスラインのたるみと長年のニキビに悩む50歳前後の女性の症例報告｜群馬県太田市](https://news.google.com/rss/articles/CBMic0FVX3lxTE12eHMyWDVYQUgzU2JFSWRrTlJkMUtGNVl3MVhaTTRaNGVvNW1MNmJBcENKZHlOd2ZnMU9OOGlfTmZHbFNiOG1ETzVGSEM2Z2pyRWJWdDM0RlVPTVl0Y21zVFJVbWtIeTlZNkxOQ3ZwczhNTlk?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
+
+出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMic0FVX3lxTE12eHMyWDVYQUgzU2JFSWRrTlJkMUtGNVl3MVhaTTRaNGVvNW1MNmJBcENKZHlOd2ZnMU9OOGlfTmZHbFNiOG1ETzVGSEM2Z2pyRWJWdDM0RlVPTVl0Y21zVFJVbWtIeTlZNkxOQ3ZwczhNTlk?oc=5)
+
+---
+
+### [【学術論文発表済】肌の乾燥・くすみ・フェイスラインのたるみと長年のニキビに悩む50歳前後の女性の症例報告｜群馬県太田市のサロンで月1回のバザルト®フェイシャルとシェービング、肌トラブルに変化](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ha2R4ZzFhLTFwWF9jTzktdHpzRXRQcFliWE9mdS1jLU5mOHg2WGVPcmoyeTFFSXhHR3VjN2d2UGRxUDRseU1TZTNGcl9FenRUMVdEQw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
+
+出典: [ドリームニュース](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ha2R4ZzFhLTFwWF9jTzktdHpzRXRQcFliWE9mdS1jLU5mOHg2WGVPcmoyeTFFSXhHR3VjN2d2UGRxUDRseU1TZTNGcl9FenRUMVdEQw?oc=5)
 
 ---
 

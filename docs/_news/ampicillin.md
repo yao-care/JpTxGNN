@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ビクシリンＳ配合錠　（２５０ｍｇ） に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/ampicillin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # ビクシリンＳ配合錠　（２５０ｍｇ） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="ビクシリンＳ配合錠　（２５０ｍｇ） に関するニュースは？">
-<strong>ビクシリンＳ配合錠　（２５０ｍｇ）</strong> には現在 <strong>19 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>ビクシリンＳ配合錠　（２５０ｍｇ）</strong> には現在 <strong>18 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/ampicillin/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（19 件）
+## 関連ニュース（18 件）
 
 ### [医師はそれを一般的な結膜炎と誤診し、角膜潰瘍のリスクについて警告した。](https://news.google.com/rss/articles/CBMimAFBVV95cUxNZUVxSkY3R3lyOFVSVkNPU2U1UEIyTTNnMW1kd2l3Ylg4cDZFMWNBOVU5SDZkSHl4RzRJZHk5VFM1S0tEVThrVmhQeFUyMTV6ckxtSzNrUkhMZ1pzTzJjZDFOa2hFVmdoMzlmV0NMN3JER2ZVWmZVaV9TSXNIdnVZME1OaUM1MHlOSnViZGg4aF9vRnd0a0FCUg?oc=5)
 
@@ -220,16 +220,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「結膜炎」→ 予測適応症「結膜炎 (conjunctivitis)」（L4）</span>
 
 出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxOU1JIUzU4dUhhOE1LaEJYRjRsZnBiWEc1U1lzRDM5UXFLLTdWWHpiRWl0OVlxS3NQQUNzMEN2elRiX1RKVXhoOVREVzZpQ0puY0xNRnhwbFJ5ajV4Tm5ReXpEWldrTHBSOURjWmEzM05YeUwyVzZLc1RIN3poU0xtSWEwcnEta0RxckdJNlhmZDdVRENaTmc?oc=5)
-
----
-
-### [敗血症性ショックによる重篤な呼吸不全に陥った小児の救命。](https://news.google.com/rss/articles/CBMifkFVX3lxTFBiMUs1Y05NZ2twUHYxNFVzQXNFOFRGUlJsbHdlY3VwLU8zdlJKUmNYME1icWpNMVJMSTQzb3RWelVjeGxUcUF0TmdNUTZ1cDItRzBCT3huTkVyMDJqX1dLRTZSbjE0NFdSb3M1bzlubTFKNTJlYjVjVTRMTUNWQQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">敗血症</span> <span class="news-indication-tag">呼吸不全</span>
-
-<span class="news-basis">対応：「敗血症」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTFBiMUs1Y05NZ2twUHYxNFVzQXNFOFRGUlJsbHdlY3VwLU8zdlJKUmNYME1icWpNMVJMSTQzb3RWelVjeGxUcUF0TmdNUTZ1cDItRzBCT3huTkVyMDJqX1dLRTZSbjE0NFdSb3M1bzlubTFKNTJlYjVjVTRMTUNWQQ?oc=5)
 
 ---
 

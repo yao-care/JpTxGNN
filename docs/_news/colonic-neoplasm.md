@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "直腸がん (colonic neoplasm) 関連ニュース"
+title: "大腸がん (colonic neoplasm) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "直腸がん (colonic neoplasm) に関する健康ニュース。ニュース 50 件、関連医薬品 2 件。"
+description: "大腸がん (colonic neoplasm) に関する健康ニュース。ニュース 50 件、関連医薬品 2 件。"
 permalink: /news/colonic-neoplasm/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
-# 直腸がん (colonic neoplasm) 関連ニュース
+# 大腸がん (colonic neoplasm) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="直腸がん (colonic neoplasm) に関するニュースは？">
-<strong>直腸がん (colonic neoplasm)</strong> には現在 <strong>50 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<p class="key-answer" data-question="大腸がん (colonic neoplasm) に関するニュースは？">
+<strong>大腸がん (colonic neoplasm)</strong> には現在 <strong>50 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「直腸がん」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「大腸がん」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -32,6 +32,14 @@ last_modified_at: 2026-12-31
 </div>
 
 ## 関連ニュース（50 件）
+
+### [【闘病】「まさか自分が…」痔と言われた血便の正体は『大腸がん』 39歳看護師の後悔(メディカルドック)](https://news.yahoo.co.jp/articles/a986d028b2d2d4510ee7edab5d78c3be498bcfc2?source=rss)
+
+2027-01-01
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/a986d028b2d2d4510ee7edab5d78c3be498bcfc2?source=rss)
+
+---
 
 ### [中村ゆりさん死因の直腸がん、芸能界にも罹患者 年間1万6000人が死去](https://news.google.com/rss/articles/CBMib0FVX3lxTE1sYlpqdXJuZ0lvZUNCZ2tJa2hqR3BGMG05TTRmWVZpVGt1aDVheEdfMGNxOGZ3MHRLa0ZhRjluQVllTm9LRHd2dHJfbEhDYkRPRXVfcnJTQ0dJbHRsMHg1aGZTdE04UWRkQy1rM1NzTQ?oc=5)
 
@@ -422,14 +430,6 @@ last_modified_at: 2026-12-31
 2026-12-18
 
 出典: [山陽新聞](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBFMVpZaG9nNlVEeTdVay1Vd09lbXMtN2V1SjJ2Tll5V1NVeUx0bzlKMklDaEN5RmJvT2dZalJJZDJfYkZUdmFQNzNTZXJzMTVpeWNHdk9xY3g2MUUwdEN4cWEzVQ?oc=5)
-
----
-
-### [【写真・画像】【独自】大腸がん検診、７割超１年未受診 早期発見が要も定着道半ば | | 全国のニュース](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqSnpmUmJPcTAzbUkzaGsxRHh6cURRcVoxSVBtdVhfcU9ybngwY290blFMamc2bVVvUjNVbzUzcVZEdy01ejVQLWxpQndDajI1MDNDc01FUFAtb0JUTU5rV2lZWHc?oc=5)
-
-2026-12-18
-
-出典: [佐賀新聞](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqSnpmUmJPcTAzbUkzaGsxRHh6cURRcVoxSVBtdVhfcU9ybngwY290blFMamc2bVVvUjNVbzUzcVZEdy01ejVQLWxpQndDajI1MDNDc01FUFAtb0JUTU5rV2lZWHc?oc=5)
 
 ---
 

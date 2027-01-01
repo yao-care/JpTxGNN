@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Alectinib に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/alectinib/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Alectinib 関連ニュース
@@ -42,6 +42,26 @@ last_modified_at: 2026-12-31
 </div>
 
 ## 関連ニュース（50 件）
+
+### [“認知症の母”の「施設代月15万円」払うため、母の口座からお金を下ろそうとしたら、銀行に「ご本人の意思が確認できないので」と止められた！ 口座には「800万円ある」のに、私が“立て替える”しかないんですか？(ファイナンシャルフィールド)](https://news.yahoo.co.jp/articles/e27ae04481c726bf8ee604479a69cee3a84a92ef?source=rss)
+
+2027-01-01 <span class="news-indication-tag">認知症</span>
+
+<span class="news-basis">対応：「認知症」→ 予測適応症「inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia」（L4）</span>
+
+出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/e27ae04481c726bf8ee604479a69cee3a84a92ef?source=rss)
+
+---
+
+### [【闘病】閉経10年後の不正出血の正体は『子宮体がん』と『卵巣がん』、2つのがんだった(メディカルドック)](https://news.yahoo.co.jp/articles/f6d8a79f15953270e0edf03416ccbed94328deb1?source=rss)
+
+2027-01-01 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">卵巣がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/f6d8a79f15953270e0edf03416ccbed94328deb1?source=rss)
+
+---
 
 ### [51歳の女性が、癌と闘うために6ヶ月間生ニンニクを食べ続けた結果、予想外の効果が得られた。](https://news.google.com/rss/articles/CBMirgFBVV95cUxQRnRxRU84dVRlSmlKcnJUT1lqd1N4WHV4UE90ZnZzVVIyclAxM0IwMWRyeTBZWkhzaS1JbGZYMFhsUnR0OFlRbDJUeVZiUGExZUJwYjFnNWxtV2VDT1F2cFNDQ1VtQW1Ubndkd0lJekNnQ2xrRjItNnAtRng3WkhPZ3VpRERoTGZ3c0dFWEZjZmtTUnRPMXFzZ2EtZ2t4U0pkbFpjU25EbFM4M3JaN2c?oc=5)
 
@@ -383,6 +403,16 @@ last_modified_at: 2026-12-31
 
 ---
 
+### [走れるのは1キロまで、修学旅行の大浴場には行けず、「左胸は小学生、右胸は成人女性のサイズで」…小児がんサバイバーを苦しめる“治療の後遺症”が残ったカラダとは――2026年読まれた記事](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OZXlvdVZXbUYzQU4zU2diT2U2TGFDeVZmUXQwUFRVM0JiY3FHYVBtMUR2dXZPVHBTRi1rRTQ0MWpiWHktaGFpNFRzS05ORkg5dEJyZEQwbGVrVVp0cHI5ajM4Q0xjcEE0?oc=5)
+
+2026-12-29 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
+
+出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OZXlvdVZXbUYzQU4zU2diT2U2TGFDeVZmUXQwUFRVM0JiY3FHYVBtMUR2dXZPVHBTRi1rRTQ0MWpiWHktaGFpNFRzS05ORkg5dEJyZEQwbGVrVVp0cHI5ajM4Q0xjcEE0?oc=5)
+
+---
+
 ### [走れるのは1キロまで、修学旅行の大浴場には行けず、「左胸は小学生、右胸は成人女性のサイズで」…小児がんサバイバーを苦しめる“治療の後遺症”が残ったカラダとは――2026年読まれた記事](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5nRUNoWV9KNV8wX2ttclpqdGZkcEMwd21Hbk5yTHZCakMtWTFqekhzTENyS216SWUxTF9vbEw1N3c0dUZ3ZnFaX1hzWXp5bXp5c29rNQ?oc=5)
 
 2026-12-29 <span class="news-indication-tag">がん</span>
@@ -510,36 +540,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「がん」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
 
 出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9yNWdxUkxxMTgyWE4zNnFsVjMyMzhDM0wtUHZxQk9ia0pEbHY4TFQxX3ozR2FuTUR3SWVLdHhUcldZTXRHSmNMVElRcXhPQ2NTTHB0NHIyS3k1bExWLUNIUkpOclVHbU45QWQweFV3?oc=5)
-
----
-
-### [「嘘をついてステージ4を名乗る人が」2年後生存率0％から生還の希少がんサバイバーが警鐘…SNS闘病の“標準治療隠し - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE0yV3BFeVpjQTVBNGs0SVhSbi1BZW80OVNPbkhzY3RLWlkzZC1nYUR5eFNTOWJrNEJqNGJHT1JXbnFxTjVXX2FuMkw3c2JQaEtYVnFUV0tBbTloRTUzWGQ0WE9XMkdBd2xrMHNLTlB3?oc=5)
-
-2026-12-28 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「lung germ cell tumor」（L4）、予測適応症「pulmonary sulcus neoplasm」（L4）</span>
-
-出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE0yV3BFeVpjQTVBNGs0SVhSbi1BZW80OVNPbkhzY3RLWlkzZC1nYUR5eFNTOWJrNEJqNGJHT1JXbnFxTjVXX2FuMkw3c2JQaEtYVnFUV0tBbTloRTUzWGQ0WE9XMkdBd2xrMHNLTlB3?oc=5)
-
----
-
-### [人の名前が出てこない…どこまでが「年のせい」？ 89歳の医学者が教える、物忘れと認知症の違い](https://news.google.com/rss/articles/CBMiT0FVX3lxTE96Y2l0OFV3YnFrMDFpR1JzbzhEOGVDRlg3UDJoUXl1T2ZmR202Uk5mWTl5NzdoblhHQ1ZyX2hiTTBqOWVwNzlKNUZlVGktYlU?oc=5)
-
-2026-12-28 <span class="news-indication-tag">認知症</span>
-
-<span class="news-basis">対応：「認知症」→ 予測適応症「inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia」（L4）</span>
-
-出典: [幻冬舎plus](https://news.google.com/rss/articles/CBMiT0FVX3lxTE96Y2l0OFV3YnFrMDFpR1JzbzhEOGVDRlg3UDJoUXl1T2ZmR202Uk5mWTl5NzdoblhHQ1ZyX2hiTTBqOWVwNzlKNUZlVGktYlU?oc=5)
-
----
-
-### [愛犬を飼えなくなったら? 24時間 手厚くケア 認知症や介護が必要な犬たちが穏やかな余生を過ごす ＜老犬ホーム物語＞前編 2026年注目の記事（RKK熊本放送）](https://news.google.com/rss/articles/CBMif0FVX3lxTE94eGtKdmJaRDJFZ25PUDktR3lYVFZWdUZOMkN4ZUFOcWYzaXZMeS1mRkhzRnBUcUJYdC1JWWdsalNkMHZ2OXFuVy1CQzBMT05lcDZndlJhQmZPYkk0MnE1ZzkyODlySGRJQVgwM1ZRbXdNdEU3MHUtUjVrVlM2Zkk?oc=5)
-
-2026-12-28 <span class="news-indication-tag">認知症</span>
-
-<span class="news-basis">対応：「認知症」→ 予測適応症「inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia」（L4）</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE94eGtKdmJaRDJFZ25PUDktR3lYVFZWdUZOMkN4ZUFOcWYzaXZMeS1mRkhzRnBUcUJYdC1JWWdsalNkMHZ2OXFuVy1CQzBMT05lcDZndlJhQmZPYkk0MnE1ZzkyODlySGRJQVgwM1ZRbXdNdEU3MHUtUjVrVlM2Zkk?oc=5) · [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3TVBhdUJ2QlZaZjNUSFRpTmtZSldYUkFDLXBvM29qMFZkQXVTdzNla3kweDFDamxFQmxLR3RocVFOZVRYSTVKbWpRNHQ4ZTU5SmU2THRsUGhDdw?oc=5)
 
 ---
 

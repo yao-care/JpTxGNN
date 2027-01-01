@@ -3,9 +3,9 @@ layout: default
 title: "変形性関節症 (osteoarthritis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "変形性関節症 (osteoarthritis) に関する健康ニュース。ニュース 19 件、関連医薬品 16 件。"
+description: "変形性関節症 (osteoarthritis) に関する健康ニュース。ニュース 18 件、関連医薬品 16 件。"
 permalink: /news/osteoarthritis/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # 変形性関節症 (osteoarthritis) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="変形性関節症 (osteoarthritis) に関するニュースは？">
-<strong>変形性関節症 (osteoarthritis)</strong> には現在 <strong>19 件</strong>の関連ニュースと 16 件の関連医薬品があります。
+<strong>変形性関節症 (osteoarthritis)</strong> には現在 <strong>18 件</strong>の関連ニュースと 16 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -51,7 +51,7 @@ last_modified_at: 2026-12-29
 </ul>
 </div>
 
-## 関連ニュース（19 件）
+## 関連ニュース（18 件）
 
 ### [【MBN】変形性関節症の警告…膝をどう守るか](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9memxlRXFNMW5TVHMxQ2Q2WHZMNERjSi1DMzMxb01HUHZMdXppZVY5TGR0SE1TcEg2QVNweS1WclB5ZnZ4dmF5RDRaQklNYTZ1Snc?oc=5)
 
@@ -194,14 +194,6 @@ last_modified_at: 2026-12-29
 2026-12-03
 
 出典: [読売新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxNOXA4TFU0VEgyUmpweGlXWG56UkVIOE9UZmotYzZDc1ZuaEtld3IwYjlkZFdkMWRJanhoZ3ljX0wzREJDak0zVU5CMDNfTDZQbnpsVXR1aS12Ni1Oc3NqeXhweDFaNkpjYzVmS09xQ2JTajAtU3lBVEEwTVVUOWtWRUF0Tkk4VjJmbGZjWkcxRQ?oc=5)
-
----
-
-### [ごく初期にコラーゲン減少 変形性関節症の軟骨で](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbkVhRzRHQ3BJSmt2cDRZQkJMbm9YNTNfc1FLam94RE5kemtzYmowaFM3dE85NTU2Yi1vbENtV2p4SVhXVmJpaWtzTTJfQ2hXZ1ViNi1VMmh3Z0RLWTVQb2ZuMGxkQk1GLTdyR2JkY1FEbWxadVpCcUJSM2JKTlY1bkhyVUlsdnFU?oc=5)
-
-2026-12-01
-
-出典: [北海道新聞デジタル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbkVhRzRHQ3BJSmt2cDRZQkJMbm9YNTNfc1FLam94RE5kemtzYmowaFM3dE85NTU2Yi1vbENtV2p4SVhXVmJpaWtzTTJfQ2hXZ1ViNi1VMmh3Z0RLWTVQb2ZuMGxkQk1GLTdyR2JkY1FEbWxadVpCcUJSM2JKTlY1bkhyVUlsdnFU?oc=5)
 
 ---
 

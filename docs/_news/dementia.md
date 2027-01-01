@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "認知症 (dementia) に関する健康ニュース。ニュース 50 件、関連医薬品 1 件。"
 permalink: /news/dementia/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # 認知症 (dementia) 関連ニュース
@@ -31,6 +31,14 @@ last_modified_at: 2026-12-31
 </div>
 
 ## 関連ニュース（50 件）
+
+### [“認知症の母”の「施設代月15万円」払うため、母の口座からお金を下ろそうとしたら、銀行に「ご本人の意思が確認できないので」と止められた！ 口座には「800万円ある」のに、私が“立て替える”しかないんですか？(ファイナンシャルフィールド)](https://news.yahoo.co.jp/articles/e27ae04481c726bf8ee604479a69cee3a84a92ef?source=rss)
+
+2027-01-01
+
+出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/e27ae04481c726bf8ee604479a69cee3a84a92ef?source=rss)
+
+---
 
 ### [「部屋にお金がある」これまで「ない」と言っていた母の思わぬ発言にびっくり＜母の認知症介護日記＞ - Ameba News [アメーバニュース]](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IVFVrUEVDTjBlTHdwS01pUnRoMy1lSWtiZURVX3RNaHI3R1JqT0gwZFRfTE44OTAwWU1YMjJmQjFZY204b3dmNjRiQVFBbWtJS2xGNTlVd2I?oc=5)
 
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-31
 2026-12-17
 
 出典: [Infoseek](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXZ3VZVWdNWDE1bW94SmZ6WXJ0TUM1b3V3MGlDRVg1cWpmdmtJYXUxcEprN1M3UzZOWC1jSnRxcXFJY1RIOEp4YUtmb2FDM1c2QlZCdmZMYTBsZHBaSEFUaHROcTk0NjA?oc=5)
-
----
-
-### [世界的医学雑誌が発表した「認知症のおよそ半分は防げる」…エビデンスに基づいた対策を専門家が解説する書 - Book Bang －ブックバン](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9BNl9hbl9ocXFfOWF3M1hMMlZJekRmMEtySFI2a2tiM0hQcWlzMGdvVTBMWDRIVF9EQldJbi01TGlKX2FFLVJGWWJ4M1NOb0t5YjRhZ3I1T2E?oc=5)
-
-2026-12-17
-
-出典: [Book Bang －ブックバン](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9BNl9hbl9ocXFfOWF3M1hMMlZJekRmMEtySFI2a2tiM0hQcWlzMGdvVTBMWDRIVF9EQldJbi01TGlKX2FFLVJGWWJ4M1NOb0t5YjRhZ3I1T2E?oc=5)
 
 ---
 

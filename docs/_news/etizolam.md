@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Etizolam に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/etizolam/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Etizolam 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Etizolam に関するニュースは？">
-<strong>Etizolam</strong> には現在 <strong>38 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>Etizolam</strong> には現在 <strong>37 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/etizolam/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（38 件）
+## 関連ニュース（37 件）
 
 ### [ニトリのマットレスで長年の不眠症が解決 (2026年12月27日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE16cy1HVm5Dazg1YmZ0NTQyS1lUcDZzVjJFeXQzVmJZWXR6UnUtblRiVzd0MExscXRFTmJNeDd3YXlZQTB3OE10RU9tSElVNlZKb0hYcGNZTXBjM2pqNnc?oc=5)
 
@@ -402,16 +402,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L4）</span>
 
 出典: [Laodong.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNalFzYUxYM242bmtTTENoNGR5VmRmTi14V1JWdHVIcWVyYkE5cXY5Ym1vLWlCeUNfVXM4Z1o3YnNaaXJzbTlYVU92OE9lWnMzRi1GVGstSzczaUZEcnBqb0xDN3BTamtLQmdxQnBrVFBlS19uQVF1VjA3a2VSNzF3VjVJQXpWVllmSm9xYWJoUWVyT2JqSDlGZFNKajYtRUJaS0M5Wg?oc=5)
-
----
-
-### [イ・ユンジン、離婚後の睡眠障害と不安症を告白](https://news.google.com/rss/articles/CBMickFVX3lxTFBja05rUXlhSXcyQWtGXzZFS1VxYVdtYXA0UTh6Y1FidkY3YmFtQW5WNmgxaFJnTm9WbDEwVzFoSnJCOUNLWnVDcnk3SXZWSXJxeVpIX014cWdKTzRvalI1WXRXQ3U0TFV5R29KTk5mWXhDUQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">睡眠障害</span> <span class="news-indication-tag">不安症</span>
-
-<span class="news-basis">対応：「睡眠障害」→ 予測適応症「不眠症 (insomnia (disease))」（L4）</span>
-
-出典: [www.famtimes.co.kr](https://news.google.com/rss/articles/CBMickFVX3lxTFBja05rUXlhSXcyQWtGXzZFS1VxYVdtYXA0UTh6Y1FidkY3YmFtQW5WNmgxaFJnTm9WbDEwVzFoSnJCOUNLWnVDcnk3SXZWSXJxeVpIX014cWdKTzRvalI1WXRXQ3U0TFV5R29KTk5mWXhDUQ?oc=5)
 
 ---
 

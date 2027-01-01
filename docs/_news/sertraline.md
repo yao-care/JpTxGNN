@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ジェイゾロフトＯＤ錠１００ｍｇ（選） に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/sertraline/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # ジェイゾロフトＯＤ錠１００ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="ジェイゾロフトＯＤ錠１００ｍｇ（選） に関するニュースは？">
-<strong>ジェイゾロフトＯＤ錠１００ｍｇ（選）</strong> には現在 <strong>32 件</strong>の関連ニュースがあり、予測適応症は 7 件です。
+<strong>ジェイゾロフトＯＤ錠１００ｍｇ（選）</strong> には現在 <strong>31 件</strong>の関連ニュースがあり、予測適応症は 7 件です。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/sertraline/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（32 件）
+## 関連ニュース（31 件）
 
 ### [画像102 / 152＞「風呂で死にかける」パニック障害が招く恐怖…真夏でも入浴できない女性の苦悩「スーパーや飲食店の方が圧倒的にしんどかった」【作者に聞く】](https://news.google.com/rss/articles/CBMibkFVX3lxTFBMNkJMc0p2U0NIeVRNOVBhOFBRcFlReVJ2ZG1NcFlNVXc2QXhLS2dUU01pVnNnSDN0elNKTmNYd0xhd1FMVk9vOEJVWU9pbklWTG9ZZ3BvUmROdXZHM1J4V2R3WTA4cm94T2FLcEZn?oc=5)
 
@@ -348,16 +348,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「不安障害」→ 既存の適応症</span>
 
 出典: [時事メディカル](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBfNWdMaUFHMXRxX1ZMWkV5RjRkM0hyN3JIT0phS01vZnJlZlFJSEtHdHJnbGFQcXI1UUFJUHR4UDhoWjZObXVJbnhNVQ?oc=5)
-
----
-
-### [イ・ユンジン、離婚後の睡眠障害と不安症を告白](https://news.google.com/rss/articles/CBMickFVX3lxTFBja05rUXlhSXcyQWtGXzZFS1VxYVdtYXA0UTh6Y1FidkY3YmFtQW5WNmgxaFJnTm9WbDEwVzFoSnJCOUNLWnVDcnk3SXZWSXJxeVpIX014cWdKTzRvalI1WXRXQ3U0TFV5R29KTk5mWXhDUQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">睡眠障害</span> <span class="news-indication-tag">不安症</span>
-
-<span class="news-basis">対応：「不安症」→ 既存の適応症</span>
-
-出典: [www.famtimes.co.kr](https://news.google.com/rss/articles/CBMickFVX3lxTFBja05rUXlhSXcyQWtGXzZFS1VxYVdtYXA0UTh6Y1FidkY3YmFtQW5WNmgxaFJnTm9WbDEwVzFoSnJCOUNLWnVDcnk3SXZWSXJxeVpIX014cWdKTzRvalI1WXRXQ3U0TFV5R29KTk5mWXhDUQ?oc=5)
 
 ---
 

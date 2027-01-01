@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Doxorubicin に関する健康ニュース。予測適応症 8 件。"
 permalink: /news/doxorubicin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Doxorubicin 関連ニュース
@@ -41,6 +41,16 @@ last_modified_at: 2026-12-31
 </div>
 
 ## 関連ニュース（50 件）
+
+### [【闘病】閉経10年後の不正出血の正体は『子宮体がん』と『卵巣がん』、2つのがんだった(メディカルドック)](https://news.yahoo.co.jp/articles/f6d8a79f15953270e0edf03416ccbed94328deb1?source=rss)
+
+2027-01-01 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">卵巣がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L1）、予測適応症「原発性肺リンパ腫 (primary pulmonary lymphoma)」（L4）、予測適応症「肺芽腫 (pulmonary blastoma)」（L3）</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/f6d8a79f15953270e0edf03416ccbed94328deb1?source=rss)
+
+---
 
 ### [51歳の女性が、癌と闘うために6ヶ月間生ニンニクを食べ続けた結果、予想外の効果が得られた。](https://news.google.com/rss/articles/CBMirgFBVV95cUxQRnRxRU84dVRlSmlKcnJUT1lqd1N4WHV4UE90ZnZzVVIyclAxM0IwMWRyeTBZWkhzaS1JbGZYMFhsUnR0OFlRbDJUeVZiUGExZUJwYjFnNWxtV2VDT1F2cFNDQ1VtQW1Ubndkd0lJekNnQ2xrRjItNnAtRng3WkhPZ3VpRERoTGZ3c0dFWEZjZmtTUnRPMXFzZ2EtZ2t4U0pkbFpjU25EbFM4M3JaN2c?oc=5)
 
@@ -352,6 +362,16 @@ last_modified_at: 2026-12-31
 
 ---
 
+### [走れるのは1キロまで、修学旅行の大浴場には行けず、「左胸は小学生、右胸は成人女性のサイズで」…小児がんサバイバーを苦しめる“治療の後遺症”が残ったカラダとは――2026年読まれた記事](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OZXlvdVZXbUYzQU4zU2diT2U2TGFDeVZmUXQwUFRVM0JiY3FHYVBtMUR2dXZPVHBTRi1rRTQ0MWpiWHktaGFpNFRzS05ORkg5dEJyZEQwbGVrVVp0cHI5ajM4Q0xjcEE0?oc=5)
+
+2026-12-29 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L1）、予測適応症「原発性肺リンパ腫 (primary pulmonary lymphoma)」（L4）、予測適応症「肺芽腫 (pulmonary blastoma)」（L3）</span>
+
+出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OZXlvdVZXbUYzQU4zU2diT2U2TGFDeVZmUXQwUFRVM0JiY3FHYVBtMUR2dXZPVHBTRi1rRTQ0MWpiWHktaGFpNFRzS05ORkg5dEJyZEQwbGVrVVp0cHI5ajM4Q0xjcEE0?oc=5)
+
+---
+
 ### [走れるのは1キロまで、修学旅行の大浴場には行けず、「左胸は小学生、右胸は成人女性のサイズで」…小児がんサバイバーを苦しめる“治療の後遺症”が残ったカラダとは――2026年読まれた記事](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5nRUNoWV9KNV8wX2ttclpqdGZkcEMwd21Hbk5yTHZCakMtWTFqekhzTENyS216SWUxTF9vbEw1N3c0dUZ3ZnFaX1hzWXp5bXp5c29rNQ?oc=5)
 
 2026-12-29 <span class="news-indication-tag">がん</span>
@@ -442,6 +462,16 @@ last_modified_at: 2026-12-31
 
 ---
 
+### [薬捷安康-B、朝方9%超上昇 TT-01488のマントル細胞リンパ腫第II相臨床試験で初回投与完了 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE54NFVMMTRsN1ZOeHhqa3E0UktfVmtEbjVuNjZVWUdxbXpJSF9aTlFVTWxDejIyWTJacVZYbmQycDdLdEVmaU9ZU2RPN3YxTGZuX3YzZXpCSURxU3ZmWTV6T3AzYWxac2VVcENnbmVvR2NtVjlW?oc=5)
+
+2026-12-29 <span class="news-indication-tag">リンパ腫</span>
+
+<span class="news-basis">対応：「リンパ腫」→ 既存の適応症</span>
+
+出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE54NFVMMTRsN1ZOeHhqa3E0UktfVmtEbjVuNjZVWUdxbXpJSF9aTlFVTWxDejIyWTJacVZYbmQycDdLdEVmaU9ZU2RPN3YxTGZuX3YzZXpCSURxU3ZmWTV6T3AzYWxac2VVcENnbmVvR2NtVjlW?oc=5)
+
+---
+
 ### [「聴神経腫瘍」大きくなると顔にしびれ、歩行困難も…大きさ、症状に応じ治療法選択（読売新聞（ヨミドクター））](https://news.google.com/rss/articles/CBMif0FVX3lxTE1XdGl5RGpGOHFfVjZ2WDAwUllRa1hhdWd0UUpELVhlWHRCOXMyeDVlQ2VfMGtPbWRnLWRIaG1yaWV1NnN0OW40dUJobGJHRnR1TlVMeERpMUd6Rm9TeVVzU18zRGJNWjFVckt1OV9DYkhpVmx2ZEhKb01xa0toMFU?oc=5)
 
 2026-12-29 <span class="news-indication-tag">腫瘍</span>
@@ -509,36 +539,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L1）、予測適応症「原発性肺リンパ腫 (primary pulmonary lymphoma)」（L4）、予測適応症「肺芽腫 (pulmonary blastoma)」（L3）</span>
 
 出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9yNWdxUkxxMTgyWE4zNnFsVjMyMzhDM0wtUHZxQk9ia0pEbHY4TFQxX3ozR2FuTUR3SWVLdHhUcldZTXRHSmNMVElRcXhPQ2NTTHB0NHIyS3k1bExWLUNIUkpOclVHbU45QWQweFV3?oc=5)
-
----
-
-### [乳がん検診の痛みと恥ずかしさを解消「痛くない」「見られない」無痛MRIが県内初導入 特徴と仕組みを佐々木アナが体験取材](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1fX3lSeVVTOEl4YTFuczF1eDZnQnRLa1FHVVlrVk9JVGxRalRlUlNKYV8wOEJkVEhFcWdValg5R2FweG1HOF9Zck1xWQ?oc=5)
-
-2026-12-28 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [TVer](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1fX3lSeVVTOEl4YTFuczF1eDZnQnRLa1FHVVlrVk9JVGxRalRlUlNKYV8wOEJkVEhFcWdValg5R2FweG1HOF9Zck1xWQ?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9OOTNWYU00WWNjNzdCY0ZzUVhDRDdTdUo1MTZGQ1VJN2paVlBQd1ZHQ3UxMU5WVW5FQ1c1a1lsOXZoNHN6M0VubEF5bE5XcHdfVF9NcnJYNmZpdUdtTG44Y0JOUUtPN3RRc2NsamMxNzh1MDlUTE5GQkxUdWxGUDQ?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPOVNIM2RnWF9qUXVxb29Ra2owQWFxUHpDamw1NmQ4eWc3d0FxNEx4aldoU09FOWNkNld2b1RWdjN1enBlMDNHVnNHU3Q5S2U0VmYzcGszNXhPWUlqVnR3ZTlBb3RLVEdwXzkxMGZmakEzRGtfcTJfMm5BXzVsMVN3ZFFybkFLd2hoQTVZTi1B?oc=5)
-
----
-
-### [「嘘をついてステージ4を名乗る人が」2年後生存率0％から生還の希少がんサバイバーが警鐘…SNS闘病の“標準治療隠し - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE0yV3BFeVpjQTVBNGs0SVhSbi1BZW80OVNPbkhzY3RLWlkzZC1nYUR5eFNTOWJrNEJqNGJHT1JXbnFxTjVXX2FuMkw3c2JQaEtYVnFUV0tBbTloRTUzWGQ0WE9XMkdBd2xrMHNLTlB3?oc=5)
-
-2026-12-28 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L1）、予測適応症「原発性肺リンパ腫 (primary pulmonary lymphoma)」（L4）、予測適応症「肺芽腫 (pulmonary blastoma)」（L3）</span>
-
-出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE0yV3BFeVpjQTVBNGs0SVhSbi1BZW80OVNPbkhzY3RLWlkzZC1nYUR5eFNTOWJrNEJqNGJHT1JXbnFxTjVXX2FuMkw3c2JQaEtYVnFUV0tBbTloRTUzWGQ0WE9XMkdBd2xrMHNLTlB3?oc=5)
-
----
-
-### [口腔がん患者、術前の骨格筋量低値が予後不良と関連](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zbmR2TUZuWFo5UllEamFVdGc4SUlhVnIzeTA2Zml1RndJLUNkMUZDclR4dUp3cnhHRVAzcm0xQnBmZVFiRGJJMklrOHhlZF90UEdscktKS3l3dFU?oc=5)
-
-2026-12-28 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L1）、予測適応症「原発性肺リンパ腫 (primary pulmonary lymphoma)」（L4）、予測適応症「肺芽腫 (pulmonary blastoma)」（L3）</span>
-
-出典: [CareNet.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zbmR2TUZuWFo5UllEamFVdGc4SUlhVnIzeTA2Zml1RndJLUNkMUZDclR4dUp3cnhHRVAzcm0xQnBmZVFiRGJJMklrOHhlZF90UEdscktKS3l3dFU?oc=5)
 
 ---
 

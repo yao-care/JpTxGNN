@@ -3,9 +3,9 @@ layout: default
 title: "罹患後症状 (sequela of covid-19) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "罹患後症状 (sequela of covid-19) に関する健康ニュース。ニュース 6 件、関連医薬品 1 件。"
+description: "罹患後症状 (sequela of covid-19) に関する健康ニュース。ニュース 5 件、関連医薬品 1 件。"
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # 罹患後症状 (sequela of covid-19) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="罹患後症状 (sequela of covid-19) に関するニュースは？">
-<strong>罹患後症状 (sequela of covid-19)</strong> には現在 <strong>6 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>罹患後症状 (sequela of covid-19)</strong> には現在 <strong>5 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-30
 </ul>
 </div>
 
-## 関連ニュース（6 件）
+## 関連ニュース（5 件）
 
 ### [＜令和7年度追跡調査＞コロナ禍における住民の皆様の健康状態に関する調査結果 新型コロナウイルス感染症の罹患後症状（いわゆる後遺症）](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdk4xMWk5M0pFaTJ6bTAya1dwM1FlcFdYTGVoNVZjajExUWllV2dmbnQtTnJGMWQxU1hYT3NvLWxtc0NRc05ZNlM2a0k1enlvd2xSSC05RExYSkxtQXFlSWtfVXZrdHdTNjdJc0llYll1Ujd2MjBLNkJNSzlHaFVDQnlpc2p1MW1rOWRoazRYTFBLVmc?oc=5)
 
@@ -69,14 +69,6 @@ last_modified_at: 2026-12-30
 2026-12-11
 
 出典: [Moomoo](https://news.google.com/rss/articles/CBMiggNBVV95cUxQc2J5NzY3TGtUMFV1bmF3Q2w2OGFDZjlTcER2eWpLZFpUaXpiTXFqVGxuS3BCenZKQkdYd1gwYVhMdm44U1B1V0YwYzF6V0xZVVBCMmNCWEtmekpILUxRdDdIUXBLODAwdHd2aHFDYUYxcG9ucHJMWnZieXlLMXJLaF9GQkM2WktNTmxwc1M5QVhNMEM1RFdzYlJPMjFXeks0cDRaWV9Xazl3S2czckVrTkFQc2JpejZVY2tTX0RHcm9ETGxBYWJ6MXRkNVprcFk2TGs0NTB0bFI0SXRWOEtwMUlULXF4dkVjTDBiWFhnQXotQ0s1ZTk2SjdNVFk4cnN3aTVkNWVTRVdBazJQZ3ZpYkFpbEdSaW9IcnRDT1pleUlaSkZ2TnlBVWFWc0FLekJ0M1FWdHBVZEtxZV9Md3UtaHZKYng2NHd0aEdManFCY2VvY0s4blNkNFZNaEpjalRnQzZMd3BKZW5jaGctSWM3bnFCNjNRbmF3TWZZTERoRDE1Zw?oc=5)
-
----
-
-### [東京慈恵会医科大学開発の新型コロナ後遺症モデルマウスが実用化](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSkdtMldmLUlSbVpHM0o5SFRyd3pPNjY3b29mTktRR2JtUHI4MVRxX0phampiV01idGFTNUdrOUdNMHB0UTQ4LTVOU3VNYjktU2JQWHVEMVo5V3FyUG1uUjhrb2lNdGROOV95bFY3NUFXbDVJWlE3QWp2YzlnWUJyWlg4b2Z3S0kx?oc=5)
-
-2026-12-01
-
-出典: [北海道新聞デジタル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSkdtMldmLUlSbVpHM0o5SFRyd3pPNjY3b29mTktRR2JtUHI4MVRxX0phampiV01idGFTNUdrOUdNMHB0UTQ4LTVOU3VNYjktU2JQWHVEMVo5V3FyUG1uUjhrb2lNdGROOV95bFY3NUFXbDVJWlE3QWp2YzlnWUJyWlg4b2Z3S0kx?oc=5)
 
 ---
 

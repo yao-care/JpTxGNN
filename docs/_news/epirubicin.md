@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Epirubicin に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/epirubicin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Epirubicin 関連ニュース
@@ -40,6 +40,16 @@ last_modified_at: 2026-12-31
 </div>
 
 ## 関連ニュース（50 件）
+
+### [【闘病】閉経10年後の不正出血の正体は『子宮体がん』と『卵巣がん』、2つのがんだった(メディカルドック)](https://news.yahoo.co.jp/articles/f6d8a79f15953270e0edf03416ccbed94328deb1?source=rss)
+
+2027-01-01 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">卵巣がん</span>
+
+<span class="news-basis">対応：「卵巣がん」→ 既存の適応症</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/f6d8a79f15953270e0edf03416ccbed94328deb1?source=rss)
+
+---
 
 ### [北海道医療大学が11月29日にがん看護コース講演会・事例検討会を開催 ―「持続可能なirAEマネジメントの実現 」「irAEを疑われる進行肺がん患者・家族への支援」がテーマ](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZC1qektYbk1zdm01NC14SHNLd3VCYzIwYmpyYXNsYlZ2cThDczNYSmh0NFVMSjRDMmlNZlgzY2JidkduTHp5VURIYk5ueDctMS1vcUlQcUpOdjJxbUw5WkNwSGxvX29ma0psOVZYeTVLMkNqaGNiRnlUYm5qMmJtdEI0VE9HQUFi?oc=5)
 
@@ -238,6 +248,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「肺がん」→ 予測適応症「small cell lung carcinoma」（L5）</span>
 
 出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE5sRHd5SEJVZzRrM0E0X1d3dDFqanJubTZGNGg4bjctNjg3TlFadjhfdjF1ZklCWlliY3FPU1R6MjA0emVIUXJEemZDODRUcmQ1d0RxY1N3dWNEWWhidmxYNjBhbWRvT2dPQlF6dnV3YmIzXzAz?oc=5)
+
+---
+
+### [薬捷安康-B、朝方9%超上昇 TT-01488のマントル細胞リンパ腫第II相臨床試験で初回投与完了 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE54NFVMMTRsN1ZOeHhqa3E0UktfVmtEbjVuNjZVWUdxbXpJSF9aTlFVTWxDejIyWTJacVZYbmQycDdLdEVmaU9ZU2RPN3YxTGZuX3YzZXpCSURxU3ZmWTV6T3AzYWxac2VVcENnbmVvR2NtVjlW?oc=5)
+
+2026-12-29 <span class="news-indication-tag">リンパ腫</span>
+
+<span class="news-basis">対応：「リンパ腫」→ 既存の適応症</span>
+
+出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE54NFVMMTRsN1ZOeHhqa3E0UktfVmtEbjVuNjZVWUdxbXpJSF9aTlFVTWxDejIyWTJacVZYbmQycDdLdEVmaU9ZU2RPN3YxTGZuX3YzZXpCSURxU3ZmWTV6T3AzYWxac2VVcENnbmVvR2NtVjlW?oc=5)
 
 ---
 
@@ -518,26 +538,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「血液がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L5）</span>
 
 出典: [Newscast.jp](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9BYlFncU5oSmFkd3dvbXhTV2ZKcTlVRWI5QVV2VGVUYUw1TTB2c1RERFR2MlFCbjhMSlNXOGVZX1A3QmZtUU1v?oc=5)
-
----
-
-### [上島竜兵さん妻・広川ひかる、乳がん手術から4年…定期健診の結果を報告「昨日は、乳腺外来へ行って来ました」](https://news.google.com/rss/articles/CBMib0FVX3lxTE9Uc0VxYnlqejllTGtKRTZEb3gtcWxqUFFpeTQwZzdfSGd5WmlhV3UyNGc1aWJwcTdJOGNvRFIxRG13Q2tTMVVBLTFBRmlSZ2V5MjRfZ0tFNUZkOWFVZHpZT1QteG96RjI4OWRkTlVfYw?oc=5)
-
-2026-12-26 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTE9Uc0VxYnlqejllTGtKRTZEb3gtcWxqUFFpeTQwZzdfSGd5WmlhV3UyNGc1aWJwcTdJOGNvRFIxRG13Q2tTMVVBLTFBRmlSZ2V5MjRfZ0tFNUZkOWFVZHpZT1QteG96RjI4OWRkTlVfYw?oc=5)
-
----
-
-### [不妊治療で乳がんになりやすい？閉経が早まる？医師が疑問に回答（Hanasone）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1MZzY0M2VlSjFCbm9SMjZtc2R2MnhNbnJ1ZnlXdE5mM2RsMXBBNWZIQjZ0OG51ZlJSajMwQlpGVFlxNDN2QzFocm1qejVuOFljMWtmTVdsMWRrdnVFbXZpZjJKemhqTFFCZTV6bFVIQkF4T21Cd1FyeTlRNU56UHM?oc=5)
-
-2026-12-26 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1MZzY0M2VlSjFCbm9SMjZtc2R2MnhNbnJ1ZnlXdE5mM2RsMXBBNWZIQjZ0OG51ZlJSajMwQlpGVFlxNDN2QzFocm1qejVuOFljMWtmTVdsMWRrdnVFbXZpZjJKemhqTFFCZTV6bFVIQkF4T21Cd1FyeTlRNU56UHM?oc=5)
 
 ---
 

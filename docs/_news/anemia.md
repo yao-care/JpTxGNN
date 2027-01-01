@@ -3,9 +3,9 @@ layout: default
 title: "貧血 (anemia) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "貧血 (anemia) に関する健康ニュース。ニュース 1 件、関連医薬品 2 件。"
+description: "貧血 (anemia) に関する健康ニュース。ニュース 2 件、関連医薬品 2 件。"
 permalink: /news/anemia/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-01
 ---
 
 # 貧血 (anemia) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="貧血 (anemia) に関するニュースは？">
-<strong>貧血 (anemia)</strong> には現在 <strong>1 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>貧血 (anemia)</strong> には現在 <strong>2 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## 関連ニュース（1 件）
+## 関連ニュース（2 件）
+
+### [【闘病】「まさか自分が…」痔と言われた血便の正体は『大腸がん』 39歳看護師の後悔(メディカルドック)](https://news.yahoo.co.jp/articles/a986d028b2d2d4510ee7edab5d78c3be498bcfc2?source=rss)
+
+2027-01-01
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/a986d028b2d2d4510ee7edab5d78c3be498bcfc2?source=rss)
+
+---
 
 ### [再発/難治性骨髄線維症に対するNuvisertib+オムジャラ併用療法、症状・脾臓・貧血のいずれにも有望な効果を示す](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5MT3NjQ0Vpc1hxWEZYYVQ2R3laTnRGQXZ2T2VMZHNVN3FyYTU5aVQzbWp2WUM4OExTVkRCdVdDR2Mxa2ZWNFVsUA?oc=5)
 

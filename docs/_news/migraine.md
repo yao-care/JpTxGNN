@@ -3,9 +3,9 @@ layout: default
 title: "片頭痛 (migraine) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "片頭痛 (migraine) に関する健康ニュース。ニュース 15 件、関連医薬品 3 件。"
+description: "片頭痛 (migraine) に関する健康ニュース。ニュース 14 件、関連医薬品 3 件。"
 permalink: /news/migraine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # 片頭痛 (migraine) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="片頭痛 (migraine) に関するニュースは？">
-<strong>片頭痛 (migraine)</strong> には現在 <strong>15 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>片頭痛 (migraine)</strong> には現在 <strong>14 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## 関連ニュース（15 件）
+## 関連ニュース（14 件）
 
 ### [「健康ジャーナル」Vol.13 片頭痛 福島赤十字病院脳神経内科部 主任部長 中村耕一郎先生](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mYVlJTlp5VGN1T2ZKenlCczgxVi16ZXVycUMzSDk0SEJpMFNlMzJHazR1RVZaYTdYTVJxS1g1MEZSTW11UXlKU3hDRzhfSDBaV1FoVk10dXFRcjdMYkRvcXU0OHFXdnVP?oc=5)
 
@@ -143,14 +143,6 @@ last_modified_at: 2026-12-31
 2026-12-02
 
 出典: [日経メディカル](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ0VSTFRfUVM0UlBNcFc5MEJGaURzTkx2R0VWNFNBeTgyczlERWExcjdJMFVjZXI1cjhVa2xfV0dVTVRtbEFra09FZXJmeXRTeFExY3B0a0JnT0NvbzFXa0ZoYXVLNUZ3eFlVNUlDSDItNjU3eWMwZE1DQjlQRnQ5YnRIdXNETDg1bFE?oc=5)
-
----
-
-### [「頭痛さえなければ…」と嘆く日々から抜け出せるか、新薬が相次ぎ登場、頭痛専門医が語る片頭痛治療の最新事情(1/5)](https://news.google.com/rss/articles/CBMiVkFVX3lxTE43QWdaWlBWaXl6NUQzcVVqREhHdUViQUJYeG1XU0ZzLWx1UDNXRFdxNXJqVjlzQzRXd1hKVEY0bks4OFpYZmdldkdTWGlHejNoZGt4aTJ3?oc=5)
-
-2026-12-02
-
-出典: [JBpress](https://news.google.com/rss/articles/CBMiVkFVX3lxTE43QWdaWlBWaXl6NUQzcVVqREhHdUViQUJYeG1XU0ZzLWx1UDNXRFdxNXJqVjlzQzRXd1hKVEY0bks4OFpYZmdldkdTWGlHejNoZGt4aTJ3?oc=5)
 
 ---
 

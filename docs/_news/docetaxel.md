@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Docetaxel に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/docetaxel/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Docetaxel 関連ニュース
@@ -40,6 +40,16 @@ last_modified_at: 2026-12-31
 </div>
 
 ## 関連ニュース（50 件）
+
+### [【闘病】閉経10年後の不正出血の正体は『子宮体がん』と『卵巣がん』、2つのがんだった(メディカルドック)](https://news.yahoo.co.jp/articles/f6d8a79f15953270e0edf03416ccbed94328deb1?source=rss)
+
+2027-01-01 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">卵巣がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）；「卵巣がん」→ 既存の適応症</span>
+
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/f6d8a79f15953270e0edf03416ccbed94328deb1?source=rss)
+
+---
 
 ### [51歳の女性が、癌と闘うために6ヶ月間生ニンニクを食べ続けた結果、予想外の効果が得られた。](https://news.google.com/rss/articles/CBMirgFBVV95cUxQRnRxRU84dVRlSmlKcnJUT1lqd1N4WHV4UE90ZnZzVVIyclAxM0IwMWRyeTBZWkhzaS1JbGZYMFhsUnR0OFlRbDJUeVZiUGExZUJwYjFnNWxtV2VDT1F2cFNDQ1VtQW1Ubndkd0lJekNnQ2xrRjItNnAtRng3WkhPZ3VpRERoTGZ3c0dFWEZjZmtTUnRPMXFzZ2EtZ2t4U0pkbFpjU25EbFM4M3JaN2c?oc=5)
 
@@ -331,6 +341,16 @@ last_modified_at: 2026-12-31
 
 ---
 
+### [走れるのは1キロまで、修学旅行の大浴場には行けず、「左胸は小学生、右胸は成人女性のサイズで」…小児がんサバイバーを苦しめる“治療の後遺症”が残ったカラダとは――2026年読まれた記事](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OZXlvdVZXbUYzQU4zU2diT2U2TGFDeVZmUXQwUFRVM0JiY3FHYVBtMUR2dXZPVHBTRi1rRTQ0MWpiWHktaGFpNFRzS05ORkg5dEJyZEQwbGVrVVp0cHI5ajM4Q0xjcEE0?oc=5)
+
+2026-12-29 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
+
+出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OZXlvdVZXbUYzQU4zU2diT2U2TGFDeVZmUXQwUFRVM0JiY3FHYVBtMUR2dXZPVHBTRi1rRTQ0MWpiWHktaGFpNFRzS05ORkg5dEJyZEQwbGVrVVp0cHI5ajM4Q0xjcEE0?oc=5)
+
+---
+
 ### [走れるのは1キロまで、修学旅行の大浴場には行けず、「左胸は小学生、右胸は成人女性のサイズで」…小児がんサバイバーを苦しめる“治療の後遺症”が残ったカラダとは――2026年読まれた記事](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5nRUNoWV9KNV8wX2ttclpqdGZkcEMwd21Hbk5yTHZCakMtWTFqekhzTENyS216SWUxTF9vbEw1N3c0dUZ3ZnFaX1hzWXp5bXp5c29rNQ?oc=5)
 
 2026-12-29 <span class="news-indication-tag">がん</span>
@@ -471,6 +491,16 @@ last_modified_at: 2026-12-31
 
 ---
 
+### [「嘘をついてステージ4を名乗る人が」2年後生存率0％から生還の希少がんサバイバーが警鐘…SNS闘病の“標準治療隠し](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jX0hFZnVHeTNXckJxM011VzE3UVhJQmpzMnFUMWEzbzMtMVdfM2c4VzFReHJDLXNnLW90Unhrb2hVbDBBYy1LWTNIalotVkZFSTFWYzg1MDIzMEdfSVNSck9EMzdNLWFw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
+
+出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jX0hFZnVHeTNXckJxM011VzE3UVhJQmpzMnFUMWEzbzMtMVdfM2c4VzFReHJDLXNnLW90Unhrb2hVbDBBYy1LWTNIalotVkZFSTFWYzg1MDIzMEdfSVNSck9EMzdNLWFw?oc=5)
+
+---
+
 ### [「嘘をついてステージ4を名乗る人が」2年後生存率0％から生還の希少がんサバイバーが警鐘…SNS闘病の“標準治療隠し - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE0yV3BFeVpjQTVBNGs0SVhSbi1BZW80OVNPbkhzY3RLWlkzZC1nYUR5eFNTOWJrNEJqNGJHT1JXbnFxTjVXX2FuMkw3c2JQaEtYVnFUV0tBbTloRTUzWGQ0WE9XMkdBd2xrMHNLTlB3?oc=5)
 
 2026-12-28 <span class="news-indication-tag">がん</span>
@@ -508,36 +538,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [メディカルドック](https://news.google.com/rss/articles/CBMiekFVX3lxTE1qVi1fQTFuLWZENlhuVm1CRE9qdm9UeTUwbkVPUkNDa0tnUHo2MjNtb1MyLWhKR3JNZkF3Y05wMUwycnRLMEZhSFRwRUd1RUVoc25hbk82N3ViNG1JZkNpM29DQ0hzTXlUbVBwa1RwRExHQmNWYXBKSGhn?oc=5)
-
----
-
-### [小さくても持続的な病変は、陰茎がんの警告サインとなる。](https://news.google.com/rss/articles/CBMihAFBVV95cUxPSlI5UU5TUThqLWNEd1JEbEVYdFRtSl9XQWlQdWJMSVVsYTl3VGFvVkthV1F6cURndGdndmtDdldYVGdlVzU1eXBlc0pPeG5vRGpCLVBmWjJ4NVFHUThocmQ4V2tBcTFPaWRWNC10OENKZzJHT3cwM3lGSVRMdTlWZ1kwZlE?oc=5)
-
-2026-12-28 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxPSlI5UU5TUThqLWNEd1JEbEVYdFRtSl9XQWlQdWJMSVVsYTl3VGFvVkthV1F6cURndGdndmtDdldYVGdlVzU1eXBlc0pPeG5vRGpCLVBmWjJ4NVFHUThocmQ4V2tBcTFPaWRWNC10OENKZzJHT3cwM3lGSVRMdTlWZ1kwZlE?oc=5)
-
----
-
-### [17歳の癌患者が、ベトナム人の食習慣について医師から警告を受けた。](https://news.google.com/rss/articles/CBMinAFBVV95cUxPa1V4RS1xNjZDdF9tODVVTE1vOEFKWDNRaWNaLWZ1Yy1zaTVMMWRpYm9ncllMekJYM2dOMTZxRk12NGFlQTRadXJuSU1EUzg3eGdzck5ZTl8xQ1F2dExUbS1hTXY5NW5OWkVWaFF4dkczZFBqdDFyV0ltaTktS1dKX3pBZnA4em5NWjNHZFZmakpsNTZ0ZlFCMHhWd3M?oc=5)
-
-2026-12-28 <span class="news-indication-tag">癌</span>
-
-<span class="news-basis">対応：「癌」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPa1V4RS1xNjZDdF9tODVVTE1vOEFKWDNRaWNaLWZ1Yy1zaTVMMWRpYm9ncllMekJYM2dOMTZxRk12NGFlQTRadXJuSU1EUzg3eGdzck5ZTl8xQ1F2dExUbS1hTXY5NW5OWkVWaFF4dkczZFBqdDFyV0ltaTktS1dKX3pBZnA4em5NWjNHZFZmakpsNTZ0ZlFCMHhWd3M?oc=5)
-
----
-
-### [乳がんから生まれたタオルを、もっと多くの人へ - CAMPFIRE (キャンプファイヤー)](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9QVnRHc3RXM2ZmQTB4aGZJRkZiM2xXR3pZTDlQSjdENTlvV05weXE4eko1UG1xLTRRTWdaZjV1MDdVWWFGNHBSdEZKcTRhd0FaMUZn?oc=5)
-
-2026-12-28 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [CAMPFIRE (キャンプファイヤー)](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9QVnRHc3RXM2ZmQTB4aGZJRkZiM2xXR3pZTDlQSjdENTlvV05weXE4eko1UG1xLTRRTWdaZjV1MDdVWWFGNHBSdEZKcTRhd0FaMUZn?oc=5)
 
 ---
 

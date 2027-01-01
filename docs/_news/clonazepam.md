@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Clonazepam に関する健康ニュース。予測適応症 3 件。"
 permalink: /news/clonazepam/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Clonazepam 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Clonazepam に関するニュースは？">
-<strong>Clonazepam</strong> には現在 <strong>42 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
+<strong>Clonazepam</strong> には現在 <strong>41 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/clonazepam/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（42 件）
+## 関連ニュース（41 件）
 
 ### [「脚に虫が這っている」子どもにもある「むずむず脚症候群」 成長痛との違いを小児科医が説明 (NBC長崎放送)](https://news.google.com/rss/articles/CBMijgFBVV95cUxOanRWdDh3VmM5Ym1OdU9hOTRiUEtsUmMtMUh0cVVTUVZINzVrWFU2VEVZS1dkMENOdlJEZjJyTjJJTENHNER4M19tbnFfelBrZDlkeW5SNE1NR1pEemhnZENZNGhqU1BDbldqX1pFU3QxX3pFMUpUX09jX2xUY2kzVTVEWkxtZm9NcnNjSTJn?oc=5)
 
@@ -444,16 +444,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「不眠症」→ 予測適応症「不眠症 (insomnia (disease))」（L5）</span>
 
 出典: [Laodong.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNalFzYUxYM242bmtTTENoNGR5VmRmTi14V1JWdHVIcWVyYkE5cXY5Ym1vLWlCeUNfVXM4Z1o3YnNaaXJzbTlYVU92OE9lWnMzRi1GVGstSzczaUZEcnBqb0xDN3BTamtLQmdxQnBrVFBlS19uQVF1VjA3a2VSNzF3VjVJQXpWVllmSm9xYWJoUWVyT2JqSDlGZFNKajYtRUJaS0M5Wg?oc=5)
-
----
-
-### [イ・ユンジン、離婚後の睡眠障害と不安症を告白](https://news.google.com/rss/articles/CBMickFVX3lxTFBja05rUXlhSXcyQWtGXzZFS1VxYVdtYXA0UTh6Y1FidkY3YmFtQW5WNmgxaFJnTm9WbDEwVzFoSnJCOUNLWnVDcnk3SXZWSXJxeVpIX014cWdKTzRvalI1WXRXQ3U0TFV5R29KTk5mWXhDUQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">睡眠障害</span> <span class="news-indication-tag">不安症</span>
-
-<span class="news-basis">対応：「睡眠障害」→ 予測適応症「不眠症 (insomnia (disease))」（L5）</span>
-
-出典: [www.famtimes.co.kr](https://news.google.com/rss/articles/CBMickFVX3lxTFBja05rUXlhSXcyQWtGXzZFS1VxYVdtYXA0UTh6Y1FidkY3YmFtQW5WNmgxaFJnTm9WbDEwVzFoSnJCOUNLWnVDcnk3SXZWSXJxeVpIX014cWdKTzRvalI1WXRXQ3U0TFV5R29KTk5mWXhDUQ?oc=5)
 
 ---
 

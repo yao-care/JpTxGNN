@@ -3,9 +3,9 @@ layout: default
 title: "動悸 (arrhythmia) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "動悸 (arrhythmia) に関する健康ニュース。ニュース 6 件、関連医薬品 7 件。"
+description: "動悸 (arrhythmia) に関する健康ニュース。ニュース 8 件、関連医薬品 7 件。"
 permalink: /news/arrhythmia/
-last_modified_at: 2026-12-22
+last_modified_at: 2027-01-01
 ---
 
 # 動悸 (arrhythmia) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="動悸 (arrhythmia) に関するニュースは？">
-<strong>動悸 (arrhythmia)</strong> には現在 <strong>6 件</strong>の関連ニュースと 7 件の関連医薬品があります。
+<strong>動悸 (arrhythmia)</strong> には現在 <strong>8 件</strong>の関連ニュースと 7 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,23 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 関連ニュース（6 件）
+## 関連ニュース（8 件）
+
+### [画像 | 肩こり､動悸､頻尿…精神科医が｢検査で異常なし｣なのに不調が半年以上続くなら｢疑って｣と話す"病気の名前" - PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5DM19QVllNOTVzaUt1MzN3QWFrT2ZXb0VpdDZMU0Y2alZiOEtEb3pYNGl0QWN5V2RFRFg4TUtMMEJVelN2ZFNWNkNtU3U3aHRmSDF6eA?oc=5)
+
+2026-12-30
+
+出典: [PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5DM19QVllNOTVzaUt1MzN3QWFrT2ZXb0VpdDZMU0Y2alZiOEtEb3pYNGl0QWN5V2RFRFg4TUtMMEJVelN2ZFNWNkNtU3U3aHRmSDF6eA?oc=5)
+
+---
+
+### [肩こり､動悸､頻尿…精神科医が｢検査で異常なし｣なのに不調が半年以上続くなら｢疑って｣と話す"病気の名前"](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX2xKS3E5VV9OODBRRl9aUk55VkNES0VJdTZZdFg1SXJieDhlbGd3R0hwUFM1Tkh1b3duQUlGQUdKMjJmbnI1anN4cEQ5UzBWV0MyaXJYUzUyeDVuQ1ZkZHZXcDd0b1NrbnVPWDJFRllMelBDaDhXZXRjdTloT0pkUDByMmFDSTV6?oc=5)
+
+2026-12-29
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX2xKS3E5VV9OODBRRl9aUk55VkNES0VJdTZZdFg1SXJieDhlbGd3R0hwUFM1Tkh1b3duQUlGQUdKMjJmbnI1anN4cEQ5UzBWV0MyaXJYUzUyeDVuQ1ZkZHZXcDd0b1NrbnVPWDJFRllMelBDaDhXZXRjdTloT0pkUDByMmFDSTV6?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LUXd6VExtcHFmTjZMV0FGdGxpQnlNTHFZazJHeXZ5Y3hlTThjazRSQUphbGFNeERJVkNwWnYtMXNoWVNHWWNxcG5lcUxiOWllNmFSckY2bk9ldEc0UnVZ?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE55RFVwVk5mdHhOUVNXM1pTbmctdUo3WXBDM05qOGI5UmVqYU44T3RIejlTSXNzaVpDSGJWUlFzOW42MkR4V1RGaThoTHNtNWs4bkJ2RUlUNnphX1NjZXJIZUU0WTM2WlpqZVFNdTNOZkg3TG03UFp2RGhORTE?oc=5)
+
+---
 
 ### [不安感、動悸――これは一体何だろう？](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjQVoySWFMcUpWRlZma0ZBRDZjVmRfSHZQSHQ5OU1XR0J1LUg1WWxSLVpsY2JYLXI2dFZoR3ZXNzlBSTl4eXljd1FRLXFGVjFJTFNkMmtQVEF1VV9VLXlVOUxGdjZjRVg4?oc=5)
 

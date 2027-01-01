@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Aprepitant に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/aprepitant/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Aprepitant 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Aprepitant に関するニュースは？">
-<strong>Aprepitant</strong> には現在 <strong>32 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Aprepitant</strong> には現在 <strong>37 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,67 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/aprepitant/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（32 件）
+## 関連ニュース（37 件）
+
+### [ハンセン病療養所・大島青松園を訪問 秋篠宮妃紀子さま 佳子さま](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1PUndlQzVmUTZoWnZtaWZwUjJSN1JYaEhNb3Y4SDJYLWV0RU9xZlJuZEFHZ1RlTTZDUVJKZXNzejVjYzVESERtelFtX2hUbkhxa1E?oc=5)
+
+2026-12-31 <span class="news-indication-tag">ハンセン病</span>
+
+<span class="news-basis">対応：「ハンセン病」→ 予測適応症「leprosy」（L5）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1PUndlQzVmUTZoWnZtaWZwUjJSN1JYaEhNb3Y4SDJYLWV0RU9xZlJuZEFHZ1RlTTZDUVJKZXNzejVjYzVESERtelFtX2hUbkhxa1E?oc=5)
+
+---
+
+### [ハンセン病回復者が堺市で講演 社会復帰「支えのおかげ」](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uT3JmRzJWMWJnNUpvZnhNTTNyc3Zfa1NuZmlJZWFXZ1hIMXN3TFlVLXJHOGtXdW9MMFFab0gwNGFIcURyQ1dVbnl5YkNBT1JEVnNHbDROMEVYdw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">ハンセン病</span>
+
+<span class="news-basis">対応：「ハンセン病」→ 予測適応症「leprosy」（L5）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uT3JmRzJWMWJnNUpvZnhNTTNyc3Zfa1NuZmlJZWFXZ1hIMXN3TFlVLXJHOGtXdW9MMFFab0gwNGFIcURyQ1dVbnl5YkNBT1JEVnNHbDROMEVYdw?oc=5)
+
+---
+
+### [帰郷できない無念さ思い除夜の鐘つく ハンセン病療養所星塚敬愛園 [鹿児島県]](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50V2E3bm0tYWo5LU5QNVBxVHp4MXhzOEdQQkdpWERTVkFKbEphN2VBdWdMR1daTFotUXJlTFgzU0ZTemM1NnRPYjZ2Y1pUejd1QVZpZmRNNzRTaGJ1VXctVWFOTnZFVk0?oc=5)
+
+2026-12-31 <span class="news-indication-tag">ハンセン病</span>
+
+<span class="news-basis">対応：「ハンセン病」→ 予測適応症「leprosy」（L5）</span>
+
+出典: [朝日新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50V2E3bm0tYWo5LU5QNVBxVHp4MXhzOEdQQkdpWERTVkFKbEphN2VBdWdMR1daTFotUXJlTFgzU0ZTemM1NnRPYjZ2Y1pUejd1QVZpZmRNNzRTaGJ1VXctVWFOTnZFVk0?oc=5) · [朝日新聞](https://news.google.com/rss/articles/CBMibkFVX3lxTE1nVkpzTFU5RlB3bXlHRkFaNTVJSkFVNFJoWVBZVlJMbHBUNXh6TWM0WTBRNG5NQ0dMb09ISlhUTzNudFU1UmZjTmhRcHd5N1ZNYnNGd0dLSzZnVkctQ19aSkFIWmlROF8xQ1BGTGxn?oc=5)
+
+---
+
+### [ハンセン病家族補償認めず 養子縁組で熊本・沖縄２組](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aU3FTOERuX0w5SmZnbzg1VzNOUldNZEF0Yi1jZWUwOUtKTElicl9qNDlCUTBCNXM5YVB1NGw3ajJ2VmstRUxYRDliYlB2ekU0NW5QUXlUYzluWVk0Wk9N?oc=5)
+
+2026-12-31 <span class="news-indication-tag">ハンセン病</span>
+
+<span class="news-basis">対応：「ハンセン病」→ 予測適応症「leprosy」（L5）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aU3FTOERuX0w5SmZnbzg1VzNOUldNZEF0Yi1jZWUwOUtKTElicl9qNDlCUTBCNXM5YVB1NGw3ajJ2VmstRUxYRDliYlB2ekU0NW5QUXlUYzluWVk0Wk9N?oc=5)
+
+---
+
+### [「人として生きる権利を失った…」自分の体験を伝え続ける ハンセン病の元患者の現在の暮らし・思い そして入所者にとっては「第二のふるさと」でもある保養園のいまは…「私たちの命が伝わって、桜が生きてもらえれば…」【後編】（ＡＴＶ青森テレビ）](https://news.google.com/rss/articles/CBMif0FVX3lxTE11VGpuaHRDNmpJZ0wxTmJiendIVGliVnJwb0tqSjF0TDd0U2NCbnBrYnBZUXFvZElYTXRqWE1lRXBlLWpiR08zbTRfbU55UHEwaUkyOElxbXlBMUJzNFZQeWtyb20zaVIzSExLZHRpYnRMUXFoNFJXZWJhem5JUnM?oc=5)
+
+2026-12-31 <span class="news-indication-tag">ハンセン病</span>
+
+<span class="news-basis">対応：「ハンセン病」→ 予測適応症「leprosy」（L5）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE11VGpuaHRDNmpJZ0wxTmJiendIVGliVnJwb0tqSjF0TDd0U2NCbnBrYnBZUXFvZElYTXRqWE1lRXBlLWpiR08zbTRfbU55UHEwaUkyOElxbXlBMUJzNFZQeWtyb20zaVIzSExLZHRpYnRMUXFoNFJXZWJhem5JUnM?oc=5)
+
+---
+
+### [公明、ハンセン病問題解決へ全国の療養所を訪問／「かわいそうな歴史」で終わらせない／谷合党対策本部長に聞く #公明新聞電子版 2026年10月02日付](https://news.google.com/rss/articles/CBMi6wJBVV95cUxQd1VTdUQzeVdqYXpLREFvQVUzeUxWWU9TWUU5eGk0MlRkTDhhbmhaek41YzNTeUdIdUNCRU0wcVdlME44a3pLcEloM2Q3Tk1HcjE1c1RZT1FIakZUTjVIMFVnV0RtTElvdUFmZTVlVjdqaVRxYW8wRkRIME1qREhDeGE5Q1hMMmlyYjJhTkZDMmtoREVhbmNVdzB4azF5WUxUMXMwNU9EWXdYbXJhU0s4T2FCN242RlpqcUlZbnJqbmhCbzBaR3ZYMHNZRXExVnBFYTBfNmhNd2ZMblhnYWlaaF9qaDlWT21tdC1malQxQUloek1HbGpfQVRXdm1nYUZ3R1BFRTJUbF9aTWNjQ2UwLV9jS1ZLR3paQnFmRkpUWGRHVzlHeXRIRWdVZ1gteWZQS21RR2M4M0otREtmTHctZ2x5bXRNMmM0OEtwT21fQmNRbGZMcGJZVG9HazZ5Nlp5WEJjdjd3NjRheTA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ハンセン病</span>
+
+<span class="news-basis">対応：「ハンセン病」→ 予測適応症「leprosy」（L5）</span>
+
+出典: [公明党](https://news.google.com/rss/articles/CBMi6wJBVV95cUxQd1VTdUQzeVdqYXpLREFvQVUzeUxWWU9TWUU5eGk0MlRkTDhhbmhaek41YzNTeUdIdUNCRU0wcVdlME44a3pLcEloM2Q3Tk1HcjE1c1RZT1FIakZUTjVIMFVnV0RtTElvdUFmZTVlVjdqaVRxYW8wRkRIME1qREhDeGE5Q1hMMmlyYjJhTkZDMmtoREVhbmNVdzB4azF5WUxUMXMwNU9EWXdYbXJhU0s4T2FCN242RlpqcUlZbnJqbmhCbzBaR3ZYMHNZRXExVnBFYTBfNmhNd2ZMblhnYWlaaF9qaDlWT21tdC1malQxQUloek1HbGpfQVRXdm1nYUZ3R1BFRTJUbF9aTWNjQ2UwLV9jS1ZLR3paQnFmRkpUWGRHVzlHeXRIRWdVZ1gteWZQS21RR2M4M0otREtmTHctZ2x5bXRNMmM0OEtwT21fQmNRbGZMcGJZVG9HazZ5Nlp5WEJjdjd3NjRheTA?oc=5)
+
+---
 
 ### [ハンセン病療養所でコンサート 沢知恵さん、大島青松園入所者と | 全国のニュース](https://news.google.com/rss/articles/CBMibEFVX3lxTE1DSXh2Ylg4d2ljQjBvSUJfVXMxZ0V6ZXBySzNkOER4X0tKYXR1dnRjQmtFTDM5cFZ2eUdEeGZ3VGNGOTRWS0c0eXpvV25vVnBMelpYY2dwbkRBd25IMkgwVkE0STZzYWVYSmZHQw?oc=5)
 
@@ -61,16 +121,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「ハンセン病」→ 予測適応症「leprosy」（L5）</span>
 
 出典: [山陽新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTE1Mbk1lNDY4T2JRU292dHFJMmxNYXhDVmdJdW5iRG4wa2trdy1JQWhfRzFxT2xlbEdGMjBaTmxkS2lhZVFPeTIzdU5hYXZBM3ZDQ3lTNkNKbm1WNl9jREhVTXpBWXE0VUJ1eVBrWkFxVQ?oc=5)
-
----
-
-### [「人として生きる権利を失った…」自分の体験を伝え続ける ハンセン病の元患者の現在の暮らし・思い そして入所者にとっては「第二のふるさと」でもある保養園のいまは…「私たちの命が伝わって、桜が生きてもらえれば…」【後編】（ＡＴＶ青森テレビ）](https://news.google.com/rss/articles/CBMif0FVX3lxTE11VGpuaHRDNmpJZ0wxTmJiendIVGliVnJwb0tqSjF0TDd0U2NCbnBrYnBZUXFvZElYTXRqWE1lRXBlLWpiR08zbTRfbU55UHEwaUkyOElxbXlBMUJzNFZQeWtyb20zaVIzSExLZHRpYnRMUXFoNFJXZWJhem5JUnM?oc=5)
-
-2026-12-30 <span class="news-indication-tag">ハンセン病</span>
-
-<span class="news-basis">対応：「ハンセン病」→ 予測適応症「leprosy」（L5）</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE11VGpuaHRDNmpJZ0wxTmJiendIVGliVnJwb0tqSjF0TDd0U2NCbnBrYnBZUXFvZElYTXRqWE1lRXBlLWpiR08zbTRfbU55UHEwaUkyOElxbXlBMUJzNFZQeWtyb20zaVIzSExLZHRpYnRMUXFoNFJXZWJhem5JUnM?oc=5) · [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwVmhpN0VzYXVodDRLVFFTaTJSZkxVTmNxblBkZ3FDSE9JeVRhOG8xZzJRekJJQ1FaLVc1YmpQRmZ3ZGhJWHdMdlZxMHVpZlRTbkNaRG1SbV90dndZLUl3?oc=5)
 
 ---
 

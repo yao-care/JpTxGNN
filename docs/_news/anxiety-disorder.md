@@ -3,9 +3,9 @@ layout: default
 title: "パニック障害 (anxiety disorder) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "パニック障害 (anxiety disorder) に関する健康ニュース。ニュース 27 件、関連医薬品 3 件。"
+description: "パニック障害 (anxiety disorder) に関する健康ニュース。ニュース 26 件、関連医薬品 3 件。"
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # パニック障害 (anxiety disorder) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="パニック障害 (anxiety disorder) に関するニュースは？">
-<strong>パニック障害 (anxiety disorder)</strong> には現在 <strong>27 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>パニック障害 (anxiety disorder)</strong> には現在 <strong>26 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## 関連ニュース（27 件）
+## 関連ニュース（26 件）
 
 ### [画像102 / 152＞「風呂で死にかける」パニック障害が招く恐怖…真夏でも入浴できない女性の苦悩「スーパーや飲食店の方が圧倒的にしんどかった」【作者に聞く】](https://news.google.com/rss/articles/CBMibkFVX3lxTFBMNkJMc0p2U0NIeVRNOVBhOFBRcFlReVJ2ZG1NcFlNVXc2QXhLS2dUU01pVnNnSDN0elNKTmNYd0xhd1FMVk9vOEJVWU9pbklWTG9ZZ3BvUmROdXZHM1J4V2R3WTA4cm94T2FLcEZn?oc=5)
 
@@ -246,14 +246,6 @@ last_modified_at: 2026-12-31
 2026-12-02
 
 出典: [時事メディカル](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBfNWdMaUFHMXRxX1ZMWkV5RjRkM0hyN3JIT0phS01vZnJlZlFJSEtHdHJnbGFQcXI1UUFJUHR4UDhoWjZObXVJbnhNVQ?oc=5)
-
----
-
-### [イ・ユンジン、離婚後の睡眠障害と不安症を告白](https://news.google.com/rss/articles/CBMickFVX3lxTFBja05rUXlhSXcyQWtGXzZFS1VxYVdtYXA0UTh6Y1FidkY3YmFtQW5WNmgxaFJnTm9WbDEwVzFoSnJCOUNLWnVDcnk3SXZWSXJxeVpIX014cWdKTzRvalI1WXRXQ3U0TFV5R29KTk5mWXhDUQ?oc=5)
-
-2026-12-02
-
-出典: [www.famtimes.co.kr](https://news.google.com/rss/articles/CBMickFVX3lxTFBja05rUXlhSXcyQWtGXzZFS1VxYVdtYXA0UTh6Y1FidkY3YmFtQW5WNmgxaFJnTm9WbDEwVzFoSnJCOUNLWnVDcnk3SXZWSXJxeVpIX014cWdKTzRvalI1WXRXQ3U0TFV5R29KTk5mWXhDUQ?oc=5)
 
 ---
 

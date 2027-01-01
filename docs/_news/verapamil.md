@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ワソラン錠４０ｍｇ（選） に関する健康ニュース。予測適応症 6 件。"
 permalink: /news/verapamil/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # ワソラン錠４０ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="ワソラン錠４０ｍｇ（選） に関するニュースは？">
-<strong>ワソラン錠４０ｍｇ（選）</strong> には現在 <strong>41 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
+<strong>ワソラン錠４０ｍｇ（選）</strong> には現在 <strong>43 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/verapamil/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（41 件）
+## 関連ニュース（43 件）
 
 ### [65歳で胸痛と息切れを訴えたことがきっかけで、先天性動脈管開存症が発見された。](https://news.google.com/rss/articles/CBMiowFBVV95cUxQb1RScWdZZTcwWWU5eDhhalZMVFlfODhpSTlUMGctZnU0WVlEY0V0dDRMdmpueDdXMmpVSEZ3WmFNYjExUk1vMEFIcWJkVVJMaDdUN2I1Vy1PUG5GeFB2aGtGZXhoQmpaYklRUWdzczFLeVMybWx3U2ZsWXYxaFNzLXZqMWN6U3RudWpZRW9xRHZRVTFWTFoyZWVJS0pPUUpnZ0s4?oc=5)
 
@@ -60,6 +60,16 @@ last_modified_at: 2026-12-31
 
 ---
 
+### [画像 | 肩こり､動悸､頻尿…精神科医が｢検査で異常なし｣なのに不調が半年以上続くなら｢疑って｣と話す"病気の名前" - PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5DM19QVllNOTVzaUt1MzN3QWFrT2ZXb0VpdDZMU0Y2alZiOEtEb3pYNGl0QWN5V2RFRFg4TUtMMEJVelN2ZFNWNkNtU3U3aHRmSDF6eA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">動悸</span>
+
+<span class="news-basis">対応：「動悸」→ 既存の適応症</span>
+
+出典: [PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5DM19QVllNOTVzaUt1MzN3QWFrT2ZXb0VpdDZMU0Y2alZiOEtEb3pYNGl0QWN5V2RFRFg4TUtMMEJVelN2ZFNWNkNtU3U3aHRmSDF6eA?oc=5)
+
+---
+
 ### [41歳での心筋梗塞：脂質異常症によるリスクはしばしば見過ごされがちである。](https://news.google.com/rss/articles/CBMilwFBVV95cUxOYzBkR3FabDZFUVptTmh1aWViR3VnelF0cEZHUHg0NU05Ulo3eE80Y1NQU0ltcWgxeWZ5bFlDVG9wVy13WF9xemlYdW9PUUF3YURvNVVLdVBKSHc5djNEZV9yY05VYVJsQW1FU2xhX2xsTmR0WXBNOW1iQUpMeEt1Wndoa0lGWHVZWjlFYzhyUWhFZVhFUVZn?oc=5)
 
 2026-12-30 <span class="news-indication-tag">心筋梗塞</span> <span class="news-indication-tag">脂質異常症</span>
@@ -77,6 +87,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxPemNwdG92cVF4MUF5Wm13U2VOV2FiQ1MxNHpvX3poQW9Ma05jOTFGQUhaOXJKU0NmWU9GWkJfRHVRQmNDczJtN2dnWmtlWWFYMWVScXJhaGJlUlNNRW8ycG5RSFVzZzdJMG0tY1FTc2ZzVFM0V2RyaUU2aGY4MGZoVHd2eE1mcDJGajZqMHdTdmNqVkJ2Nm5UT2xGeGlMaVJzUjRmdnh4OHhHSk52TFRkcDNGV2s?oc=5)
+
+---
+
+### [肩こり､動悸､頻尿…精神科医が｢検査で異常なし｣なのに不調が半年以上続くなら｢疑って｣と話す"病気の名前"](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX2xKS3E5VV9OODBRRl9aUk55VkNES0VJdTZZdFg1SXJieDhlbGd3R0hwUFM1Tkh1b3duQUlGQUdKMjJmbnI1anN4cEQ5UzBWV0MyaXJYUzUyeDVuQ1ZkZHZXcDd0b1NrbnVPWDJFRllMelBDaDhXZXRjdTloT0pkUDByMmFDSTV6?oc=5)
+
+2026-12-29 <span class="news-indication-tag">動悸</span>
+
+<span class="news-basis">対応：「動悸」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX2xKS3E5VV9OODBRRl9aUk55VkNES0VJdTZZdFg1SXJieDhlbGd3R0hwUFM1Tkh1b3duQUlGQUdKMjJmbnI1anN4cEQ5UzBWV0MyaXJYUzUyeDVuQ1ZkZHZXcDd0b1NrbnVPWDJFRllMelBDaDhXZXRjdTloT0pkUDByMmFDSTV6?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LUXd6VExtcHFmTjZMV0FGdGxpQnlNTHFZazJHeXZ5Y3hlTThjazRSQUphbGFNeERJVkNwWnYtMXNoWVNHWWNxcG5lcUxiOWllNmFSckY2bk9ldEc0UnVZ?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE55RFVwVk5mdHhOUVNXM1pTbmctdUo3WXBDM05qOGI5UmVqYU44T3RIejlTSXNzaVpDSGJWUlFzOW42MkR4V1RGaThoTHNtNWs4bkJ2RUlUNnphX1NjZXJIZUU0WTM2WlpqZVFNdTNOZkg3TG03UFp2RGhORTE?oc=5)
 
 ---
 

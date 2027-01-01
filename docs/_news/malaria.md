@@ -3,9 +3,9 @@ layout: default
 title: "マラリア (malaria) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "マラリア (malaria) に関する健康ニュース。ニュース 32 件、関連医薬品 2 件。"
+description: "マラリア (malaria) に関する健康ニュース。ニュース 33 件、関連医薬品 2 件。"
 permalink: /news/malaria/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # マラリア (malaria) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="マラリア (malaria) に関するニュースは？">
-<strong>マラリア (malaria)</strong> には現在 <strong>32 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>マラリア (malaria)</strong> には現在 <strong>33 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## 関連ニュース（32 件）
+## 関連ニュース（33 件）
 
 ### [感染地域からの往復におけるアフリカマラリアの予防のための重要な注意点](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaDc4cC1iQ0hCNXR1ZVNHQjVzc3B1NHRiRTVQQmRERWhCLTk1ZkZxM3RsYno4VmJ4cUJWUm5zSUM0SThyZldrdXQ1THlGT2FCb3RZcGdpZXl4UXdpc3VjRTBpaWhHZ0FWUy1ybVowVWhRYXNzZDd5eWRQc1dsNWM3aTI5WTZMeFVyWUZWdmxaR0ZaTFgzUWdqeVF3WE5ES2tXNDRYQ2djS2k5QUVURU9ULURLTHZQaGdVS2VV?oc=5)
 
@@ -54,6 +54,14 @@ last_modified_at: 2026-12-31
 2026-12-29
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMivgFBVV95cUxPREN2dDY2N3pmeGNnZkNFTUpnNEktUHYxZFFTdXdwWFhzVndaM0xQREMxVm9fbUs0Y1N5ZFlVSUx6bUR3c18wbzJLUllvZGhNTEtoNEtwSzVRaGwzRlV5dUVOU2h3MUlxMmEyb2FjVTNzZEg4UGVoTUNRbmMzeUhvbEV6VWRJZmV4U3JfSDE3QXRkZGJ5OFQ0aEtfc3lKSEkyUk1tZFpJb0dhV09PZWh0TnZCRXhuWHdJM1B1U1Fn?oc=5)
+
+---
+
+### [海外旅行後、マラリア原虫感染により重篤な状態に陥った若い男性。](https://news.google.com/rss/articles/CBMipgFBVV95cUxOUHUyOWRFa1lJTnRNNU9PX2lVSkFmOEE4dDkyMk1tTGl0ZW9Rd25uWkdMWVF6X05nTGlrNmhxaElfbGZHb183NV9BajRIRmtDZ1Jfd2NzVjAyeHh3UW1lMy1aT1FGTFdNTjgxcnpHUmFKSHVEMnRoNWllTU50ejRpSkt6VjJhbDItM2Q0aU1YcjU3cEN1b2p0ZTJETmd5VkJYdWJjQ3Jn?oc=5)
+
+2026-12-29
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxOUHUyOWRFa1lJTnRNNU9PX2lVSkFmOEE4dDkyMk1tTGl0ZW9Rd25uWkdMWVF6X05nTGlrNmhxaElfbGZHb183NV9BajRIRmtDZ1Jfd2NzVjAyeHh3UW1lMy1aT1FGTFdNTjgxcnpHUmFKSHVEMnRoNWllTU50ejRpSkt6VjJhbDItM2Q0aU1YcjU3cEN1b2p0ZTJETmd5VkJYdWJjQ3Jn?oc=5)
 
 ---
 

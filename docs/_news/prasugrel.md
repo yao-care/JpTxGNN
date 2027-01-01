@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "プラスグレル錠５ｍｇ「ＤＳＥＰ」 に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/prasugrel/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # プラスグレル錠５ｍｇ「ＤＳＥＰ」 関連ニュース
@@ -43,6 +43,36 @@ last_modified_at: 2026-12-31
 
 ## 関連ニュース（50 件）
 
+### [ハンセン病療養所・大島青松園を訪問 秋篠宮妃紀子さま 佳子さま](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1PUndlQzVmUTZoWnZtaWZwUjJSN1JYaEhNb3Y4SDJYLWV0RU9xZlJuZEFHZ1RlTTZDUVJKZXNzejVjYzVESERtelFtX2hUbkhxa1E?oc=5)
+
+2026-12-31 <span class="news-indication-tag">ハンセン病</span>
+
+<span class="news-basis">対応：「ハンセン病」→ 予測適応症「leprosy」（L5）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1PUndlQzVmUTZoWnZtaWZwUjJSN1JYaEhNb3Y4SDJYLWV0RU9xZlJuZEFHZ1RlTTZDUVJKZXNzejVjYzVESERtelFtX2hUbkhxa1E?oc=5)
+
+---
+
+### [ハンセン病回復者が堺市で講演 社会復帰「支えのおかげ」](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uT3JmRzJWMWJnNUpvZnhNTTNyc3Zfa1NuZmlJZWFXZ1hIMXN3TFlVLXJHOGtXdW9MMFFab0gwNGFIcURyQ1dVbnl5YkNBT1JEVnNHbDROMEVYdw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">ハンセン病</span>
+
+<span class="news-basis">対応：「ハンセン病」→ 予測適応症「leprosy」（L5）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uT3JmRzJWMWJnNUpvZnhNTTNyc3Zfa1NuZmlJZWFXZ1hIMXN3TFlVLXJHOGtXdW9MMFFab0gwNGFIcURyQ1dVbnl5YkNBT1JEVnNHbDROMEVYdw?oc=5)
+
+---
+
+### [帰郷できない無念さ思い除夜の鐘つく ハンセン病療養所星塚敬愛園 [鹿児島県]](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50V2E3bm0tYWo5LU5QNVBxVHp4MXhzOEdQQkdpWERTVkFKbEphN2VBdWdMR1daTFotUXJlTFgzU0ZTemM1NnRPYjZ2Y1pUejd1QVZpZmRNNzRTaGJ1VXctVWFOTnZFVk0?oc=5)
+
+2026-12-31 <span class="news-indication-tag">ハンセン病</span>
+
+<span class="news-basis">対応：「ハンセン病」→ 予測適応症「leprosy」（L5）</span>
+
+出典: [朝日新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50V2E3bm0tYWo5LU5QNVBxVHp4MXhzOEdQQkdpWERTVkFKbEphN2VBdWdMR1daTFotUXJlTFgzU0ZTemM1NnRPYjZ2Y1pUejd1QVZpZmRNNzRTaGJ1VXctVWFOTnZFVk0?oc=5) · [朝日新聞](https://news.google.com/rss/articles/CBMibkFVX3lxTE1nVkpzTFU5RlB3bXlHRkFaNTVJSkFVNFJoWVBZVlJMbHBUNXh6TWM0WTBRNG5NQ0dMb09ISlhUTzNudFU1UmZjTmhRcHd5N1ZNYnNGd0dLSzZnVkctQ19aSkFIWmlROF8xQ1BGTGxn?oc=5)
+
+---
+
 ### [65歳で胸痛と息切れを訴えたことがきっかけで、先天性動脈管開存症が発見された。](https://news.google.com/rss/articles/CBMiowFBVV95cUxQb1RScWdZZTcwWWU5eDhhalZMVFlfODhpSTlUMGctZnU0WVlEY0V0dDRMdmpueDdXMmpVSEZ3WmFNYjExUk1vMEFIcWJkVVJMaDdUN2I1Vy1PUG5GeFB2aGtGZXhoQmpaYklRUWdzczFLeVMybWx3U2ZsWXYxaFNzLXZqMWN6U3RudWpZRW9xRHZRVTFWTFoyZWVJS0pPUUpnZ0s4?oc=5)
 
 2026-12-31 <span class="news-indication-tag">胸痛</span>
@@ -53,6 +83,16 @@ last_modified_at: 2026-12-31
 
 ---
 
+### [ハンセン病家族補償認めず 養子縁組で熊本・沖縄２組](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aU3FTOERuX0w5SmZnbzg1VzNOUldNZEF0Yi1jZWUwOUtKTElicl9qNDlCUTBCNXM5YVB1NGw3ajJ2VmstRUxYRDliYlB2ekU0NW5QUXlUYzluWVk0Wk9N?oc=5)
+
+2026-12-31 <span class="news-indication-tag">ハンセン病</span>
+
+<span class="news-basis">対応：「ハンセン病」→ 予測適応症「leprosy」（L5）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aU3FTOERuX0w5SmZnbzg1VzNOUldNZEF0Yi1jZWUwOUtKTElicl9qNDlCUTBCNXM5YVB1NGw3ajJ2VmstRUxYRDliYlB2ekU0NW5QUXlUYzluWVk0Wk9N?oc=5)
+
+---
+
 ### [養老孟司=1990年撮影｜「バカの壁」がベストセラー、愛猫との別れ、心筋梗塞、肺がんで闘病.｜写真｜【西スポWEB OTTO!】 - 西スポWEB OTTO!](https://news.google.com/rss/articles/CBMihwFBVV95cUxPbTU3ZlhoT0k5RjN0X3NqWmFzLU8xUjhBVWZQNWNNVTJpTjh5X3hBeEQxWTlZb1BvS193ZHpJNkVJNlNGYk00RGRBWmQzWHVOOEg1LWhQVnZfaDI1TFVMbVBRd2xlcUFySVk5TUNHR0ktbjFDN3RDY3kzY3BRR0ZIWE92Tk10SjA?oc=5)
 
 2026-12-31 <span class="news-indication-tag">肺がん</span> <span class="news-indication-tag">心筋梗塞</span>
@@ -60,6 +100,26 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
 
 出典: [西スポWEB OTTO!](https://news.google.com/rss/articles/CBMihwFBVV95cUxPbTU3ZlhoT0k5RjN0X3NqWmFzLU8xUjhBVWZQNWNNVTJpTjh5X3hBeEQxWTlZb1BvS193ZHpJNkVJNlNGYk00RGRBWmQzWHVOOEg1LWhQVnZfaDI1TFVMbVBRd2xlcUFySVk5TUNHR0ktbjFDN3RDY3kzY3BRR0ZIWE92Tk10SjA?oc=5)
+
+---
+
+### [「人として生きる権利を失った…」自分の体験を伝え続ける ハンセン病の元患者の現在の暮らし・思い そして入所者にとっては「第二のふるさと」でもある保養園のいまは…「私たちの命が伝わって、桜が生きてもらえれば…」【後編】（ＡＴＶ青森テレビ）](https://news.google.com/rss/articles/CBMif0FVX3lxTE11VGpuaHRDNmpJZ0wxTmJiendIVGliVnJwb0tqSjF0TDd0U2NCbnBrYnBZUXFvZElYTXRqWE1lRXBlLWpiR08zbTRfbU55UHEwaUkyOElxbXlBMUJzNFZQeWtyb20zaVIzSExLZHRpYnRMUXFoNFJXZWJhem5JUnM?oc=5)
+
+2026-12-31 <span class="news-indication-tag">ハンセン病</span>
+
+<span class="news-basis">対応：「ハンセン病」→ 予測適応症「leprosy」（L5）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE11VGpuaHRDNmpJZ0wxTmJiendIVGliVnJwb0tqSjF0TDd0U2NCbnBrYnBZUXFvZElYTXRqWE1lRXBlLWpiR08zbTRfbU55UHEwaUkyOElxbXlBMUJzNFZQeWtyb20zaVIzSExLZHRpYnRMUXFoNFJXZWJhem5JUnM?oc=5)
+
+---
+
+### [公明、ハンセン病問題解決へ全国の療養所を訪問／「かわいそうな歴史」で終わらせない／谷合党対策本部長に聞く #公明新聞電子版 2026年10月02日付](https://news.google.com/rss/articles/CBMi6wJBVV95cUxQd1VTdUQzeVdqYXpLREFvQVUzeUxWWU9TWUU5eGk0MlRkTDhhbmhaek41YzNTeUdIdUNCRU0wcVdlME44a3pLcEloM2Q3Tk1HcjE1c1RZT1FIakZUTjVIMFVnV0RtTElvdUFmZTVlVjdqaVRxYW8wRkRIME1qREhDeGE5Q1hMMmlyYjJhTkZDMmtoREVhbmNVdzB4azF5WUxUMXMwNU9EWXdYbXJhU0s4T2FCN242RlpqcUlZbnJqbmhCbzBaR3ZYMHNZRXExVnBFYTBfNmhNd2ZMblhnYWlaaF9qaDlWT21tdC1malQxQUloek1HbGpfQVRXdm1nYUZ3R1BFRTJUbF9aTWNjQ2UwLV9jS1ZLR3paQnFmRkpUWGRHVzlHeXRIRWdVZ1gteWZQS21RR2M4M0otREtmTHctZ2x5bXRNMmM0OEtwT21fQmNRbGZMcGJZVG9HazZ5Nlp5WEJjdjd3NjRheTA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ハンセン病</span>
+
+<span class="news-basis">対応：「ハンセン病」→ 予測適応症「leprosy」（L5）</span>
+
+出典: [公明党](https://news.google.com/rss/articles/CBMi6wJBVV95cUxQd1VTdUQzeVdqYXpLREFvQVUzeUxWWU9TWUU5eGk0MlRkTDhhbmhaek41YzNTeUdIdUNCRU0wcVdlME44a3pLcEloM2Q3Tk1HcjE1c1RZT1FIakZUTjVIMFVnV0RtTElvdUFmZTVlVjdqaVRxYW8wRkRIME1qREhDeGE5Q1hMMmlyYjJhTkZDMmtoREVhbmNVdzB4azF5WUxUMXMwNU9EWXdYbXJhU0s4T2FCN242RlpqcUlZbnJqbmhCbzBaR3ZYMHNZRXExVnBFYTBfNmhNd2ZMblhnYWlaaF9qaDlWT21tdC1malQxQUloek1HbGpfQVRXdm1nYUZ3R1BFRTJUbF9aTWNjQ2UwLV9jS1ZLR3paQnFmRkpUWGRHVzlHeXRIRWdVZ1gteWZQS21RR2M4M0otREtmTHctZ2x5bXRNMmM0OEtwT21fQmNRbGZMcGJZVG9HazZ5Nlp5WEJjdjd3NjRheTA?oc=5)
 
 ---
 
@@ -90,16 +150,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「ハンセン病」→ 予測適応症「leprosy」（L5）</span>
 
 出典: [山陽新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTE1Mbk1lNDY4T2JRU292dHFJMmxNYXhDVmdJdW5iRG4wa2trdy1JQWhfRzFxT2xlbEdGMjBaTmxkS2lhZVFPeTIzdU5hYXZBM3ZDQ3lTNkNKbm1WNl9jREhVTXpBWXE0VUJ1eVBrWkFxVQ?oc=5)
-
----
-
-### [「人として生きる権利を失った…」自分の体験を伝え続ける ハンセン病の元患者の現在の暮らし・思い そして入所者にとっては「第二のふるさと」でもある保養園のいまは…「私たちの命が伝わって、桜が生きてもらえれば…」【後編】（ＡＴＶ青森テレビ）](https://news.google.com/rss/articles/CBMif0FVX3lxTE11VGpuaHRDNmpJZ0wxTmJiendIVGliVnJwb0tqSjF0TDd0U2NCbnBrYnBZUXFvZElYTXRqWE1lRXBlLWpiR08zbTRfbU55UHEwaUkyOElxbXlBMUJzNFZQeWtyb20zaVIzSExLZHRpYnRMUXFoNFJXZWJhem5JUnM?oc=5)
-
-2026-12-30 <span class="news-indication-tag">ハンセン病</span>
-
-<span class="news-basis">対応：「ハンセン病」→ 予測適応症「leprosy」（L5）</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE11VGpuaHRDNmpJZ0wxTmJiendIVGliVnJwb0tqSjF0TDd0U2NCbnBrYnBZUXFvZElYTXRqWE1lRXBlLWpiR08zbTRfbU55UHEwaUkyOElxbXlBMUJzNFZQeWtyb20zaVIzSExLZHRpYnRMUXFoNFJXZWJhem5JUnM?oc=5) · [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwVmhpN0VzYXVodDRLVFFTaTJSZkxVTmNxblBkZ3FDSE9JeVRhOG8xZzJRekJJQ1FaLVc1YmpQRmZ3ZGhJWHdMdlZxMHVpZlRTbkNaRG1SbV90dndZLUl3?oc=5)
 
 ---
 
@@ -490,56 +540,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
 
 出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/6e5829a710bf7d61fd57e9055e888c88737c29ed?source=rss)
-
----
-
-### [肺動脈性肺高血圧症…新薬 細胞の異常増殖防ぐ](https://news.google.com/rss/articles/CBMijwFBVV95cUxPWjkzM1pTWHc3blZCZHdqTU1OdHNDeEVvSnRtMHlJSlBBeGxjS0FHU2ZuMTY4aU9YT3A0TzVKZzJsdEo1SlB5bnpnYnVENW9EYWZKeWN2Vks2b1BEMGp5Tkt1bFJQRzd6Zy1ScDF3N1ZPdDE2Mlp6LVF4R0drV0k5YUhtZFY3M0ptT0ZyNl9jbw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">肺動脈性肺高血圧症</span>
-
-<span class="news-basis">対応：「肺動脈性肺高血圧症」→ 予測適応症「肺高血圧症 (pulmonary hypertension)」（L5）</span>
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxPWjkzM1pTWHc3blZCZHdqTU1OdHNDeEVvSnRtMHlJSlBBeGxjS0FHU2ZuMTY4aU9YT3A0TzVKZzJsdEo1SlB5bnpnYnVENW9EYWZKeWN2Vks2b1BEMGp5Tkt1bFJQRzd6Zy1ScDF3N1ZPdDE2Mlp6LVF4R0drV0k5YUhtZFY3M0ptT0ZyNl9jbw?oc=5)
-
----
-
-### [心臓発作や脳卒中が発生する数日前に予測：Before Health IntelligenceのAI技術を評価する「PREDICT-HS」](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MZjRnN3Q1WUNOampzN1Y3VU5vdFZHTHNiWVVPcGhpTEk5b0hsSE1FbUhMOFRTcU9Oa3B2VjliX1hHbGU2UlQ3SFBWQ1gxVVlreF8wUVNR?oc=5)
-
-2026-12-16 <span class="news-indication-tag">心臓発作</span>
-
-<span class="news-basis">対応：「心臓発作」→ 既存の適応症</span>
-
-出典: [千葉日報オンライン](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MZjRnN3Q1WUNOampzN1Y3VU5vdFZHTHNiWVVPcGhpTEk5b0hsSE1FbUhMOFRTcU9Oa3B2VjliX1hHbGU2UlQ3SFBWQ1gxVVlreF8wUVNR?oc=5)
-
----
-
-### [心臓発作や脳卒中が発生する数日前に予測：Before Health IntelligenceのAI技術を評価する「PREDICT-HS」 - ACROFAN Japan](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CZ3ppdkhRSmNRNkJYRGF3OUFvemxtTTk5c1dvZlFDQS1RbXdGNlpkYS1WNWlNWl9OMXFha18xd0xjWlRHUEotelpCYjVaaEJSOGhGSVZqNElUa0E?oc=5)
-
-2026-12-15 <span class="news-indication-tag">心臓発作</span>
-
-<span class="news-basis">対応：「心臓発作」→ 既存の適応症</span>
-
-出典: [ACROFAN Japan](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CZ3ppdkhRSmNRNkJYRGF3OUFvemxtTTk5c1dvZlFDQS1RbXdGNlpkYS1WNWlNWl9OMXFha18xd0xjWlRHUEotelpCYjVaaEJSOGhGSVZqNElUa0E?oc=5)
-
----
-
-### [内臓肥満がなくても、睡眠中の間欠的低酸素状態がメタボリックシンドローム罹患リスクと関連｜ニュース＆イベント](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVMFhlbzVLQ05TS0RqbHJ6NHBEU3NGeE1BMERuOWRGQWJKQ2pCRmVScEJLZ2dxS2g2Rk01emVlVGJqZnBCSVU2b3A5SVl1QnlObEpleQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">心筋梗塞</span>
-
-<span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
-
-出典: [順天堂大学](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVMFhlbzVLQ05TS0RqbHJ6NHBEU3NGeE1BMERuOWRGQWJKQ2pCRmVScEJLZ2dxS2g2Rk01emVlVGJqZnBCSVU2b3A5SVl1QnlObEpleQ?oc=5)
-
----
-
-### [脳卒中患者5人に1人「1年以内に死亡」…心筋梗塞は10年で23％増](https://news.google.com/rss/articles/CBMijgFBVV95cUxOWnVjUzlaTUlOcnAwTXRpSFdZZEhDVXNGVHd1LTVBZXR2QjBmYVplZktiWjZqWTFvQnBuUW5QR2dwMkFFZHZqOUw4MGRSZGwtVW5VQkhlcGJPbHFTX2t5Zk55cFFIdnZOcUJoQzYyMjNUNW92eUhPRXowMnNfbVpQRGFTQUtzVUNIRDhtSUtn?oc=5)
-
-2026-12-14 <span class="news-indication-tag">心筋梗塞</span>
-
-<span class="news-basis">対応：「心筋梗塞」→ 既存の適応症</span>
-
-出典: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxOWnVjUzlaTUlOcnAwTXRpSFdZZEhDVXNGVHd1LTVBZXR2QjBmYVplZktiWjZqWTFvQnBuUW5QR2dwMkFFZHZqOUw4MGRSZGwtVW5VQkhlcGJPbHFTX2t5Zk55cFFIdnZOcUJoQzYyMjNUNW92eUhPRXowMnNfbVpQRGFTQUtzVUNIRDhtSUtn?oc=5)
 
 ---
 

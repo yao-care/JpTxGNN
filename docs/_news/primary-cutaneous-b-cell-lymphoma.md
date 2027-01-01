@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "悪性リンパ腫 (primary cutaneous B-cell lymphoma) 関連ニュース"
+title: "リンパ腫 (primary cutaneous B-cell lymphoma) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "悪性リンパ腫 (primary cutaneous B-cell lymphoma) に関する健康ニュース。ニュース 13 件、関連医薬品 7 件。"
+description: "リンパ腫 (primary cutaneous B-cell lymphoma) に関する健康ニュース。ニュース 14 件、関連医薬品 7 件。"
 permalink: /news/primary-cutaneous-b-cell-lymphoma/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
-# 悪性リンパ腫 (primary cutaneous B-cell lymphoma) 関連ニュース
+# リンパ腫 (primary cutaneous B-cell lymphoma) 関連ニュース
 
 [← ニュース一覧に戻る]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="悪性リンパ腫 (primary cutaneous B-cell lymphoma) に関するニュースは？">
-<strong>悪性リンパ腫 (primary cutaneous B-cell lymphoma)</strong> には現在 <strong>13 件</strong>の関連ニュースと 7 件の関連医薬品があります。
+<p class="key-answer" data-question="リンパ腫 (primary cutaneous B-cell lymphoma) に関するニュースは？">
+<strong>リンパ腫 (primary cutaneous B-cell lymphoma)</strong> には現在 <strong>14 件</strong>の関連ニュースと 7 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
-このページは「悪性リンパ腫」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
+このページは「リンパ腫」に関する最新の健康ニュースをまとめ、JpTxGNN データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。
 </div>
 
 <div class="related-drugs-card">
@@ -36,7 +36,15 @@ last_modified_at: 2026-12-30
 </ul>
 </div>
 
-## 関連ニュース（13 件）
+## 関連ニュース（14 件）
+
+### [薬捷安康-B、朝方9%超上昇 TT-01488のマントル細胞リンパ腫第II相臨床試験で初回投与完了 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE54NFVMMTRsN1ZOeHhqa3E0UktfVmtEbjVuNjZVWUdxbXpJSF9aTlFVTWxDejIyWTJacVZYbmQycDdLdEVmaU9ZU2RPN3YxTGZuX3YzZXpCSURxU3ZmWTV6T3AzYWxac2VVcENnbmVvR2NtVjlW?oc=5)
+
+2026-12-29
+
+出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE54NFVMMTRsN1ZOeHhqa3E0UktfVmtEbjVuNjZVWUdxbXpJSF9aTlFVTWxDejIyWTJacVZYbmQycDdLdEVmaU9ZU2RPN3YxTGZuX3YzZXpCSURxU3ZmWTV6T3AzYWxac2VVcENnbmVvR2NtVjlW?oc=5)
+
+---
 
 ### [【闘病】残業の疲れだと思っていた咳とかゆみは『悪性リンパ腫』 寛解から7カ月後に再発](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JT3o5eWUxY1pTeE03NzhySHI5NU5NdEFybnRvLWEyQUNRanVOZlprel92RWpnR1ZJckUxaWJ2Q1JoNkFjaVpycWp1TktWSUp1WHJSY2c3a1JlLW44OUx3ZXN3dnppVmxraHZJLTBjVFRIN3dJc0pkSmJsYXdPa3M?oc=5)
 

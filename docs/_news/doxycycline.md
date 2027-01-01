@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Doxycycline に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/doxycycline/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Doxycycline 関連ニュース
@@ -44,6 +44,16 @@ last_modified_at: 2026-12-31
 
 ## 関連ニュース（50 件）
 
+### [食べすぎて肌荒れ！突然の赤ニキビに「ダーマセプトRX AZAセラム」が救世主すぎる](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vMEE3N3VxV0NzUVdJcUZPVWR5YTVDWlg0ZVpJelAtWEZpTmhQZTBLN2ZsSFVteUNrbHRDc2tfLU1pVGs0OE9kNUJodkNrSVhyeHFoUnQtTmxIMXpuQ1dJ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
+
+出典: [MAQUIA](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vMEE3N3VxV0NzUVdJcUZPVWR5YTVDWlg0ZVpJelAtWEZpTmhQZTBLN2ZsSFVteUNrbHRDc2tfLU1pVGs0OE9kNUJodkNrSVhyeHFoUnQtTmxIMXpuQ1dJ?oc=5)
+
+---
+
 ### [冬なのに繰り返す「ニキビ」に対するスキンケアの正解とは？〈美容家・石井美保さん冬のお悩み相談室〉（VOCE）](https://news.google.com/rss/articles/CBMif0FVX3lxTE5qdm1USktXMFUxZldiaVJSN1U3cU1rc2NiT2RpaDQ5bVBTNldraVVmOHRLVTd5MlNKbFFpdVYxMFQyZ3Qzblp6TVZJa3VuRmVlOTVkcklqV05qTDltVVNQSWp2ZF95QV83NE5OaThJSGIxS1JpMG5mZXh6SmRjWVE?oc=5)
 
 2026-12-30 <span class="news-indication-tag">ニキビ</span>
@@ -81,6 +91,26 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
 
 出典: [選挙ドットコム](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCWHJGZ0xUR2RuZ0hvelZsVEJPMXJMQ21MQ3FwV2hOLV9qTmRPUzJaRC1wZ29wODdDdlNtMkxYX21uWXgzSVQtMEEwT1lNdjJTVENvX1h4RzBfRFlKNDY4?oc=5)
+
+---
+
+### [【学術論文発表済】肌の乾燥・くすみ・フェイスラインのたるみと長年のニキビに悩む50歳前後の女性の症例報告｜群馬県太田市](https://news.google.com/rss/articles/CBMic0FVX3lxTE12eHMyWDVYQUgzU2JFSWRrTlJkMUtGNVl3MVhaTTRaNGVvNW1MNmJBcENKZHlOd2ZnMU9OOGlfTmZHbFNiOG1ETzVGSEM2Z2pyRWJWdDM0RlVPTVl0Y21zVFJVbWtIeTlZNkxOQ3ZwczhNTlk?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
+
+出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMic0FVX3lxTE12eHMyWDVYQUgzU2JFSWRrTlJkMUtGNVl3MVhaTTRaNGVvNW1MNmJBcENKZHlOd2ZnMU9OOGlfTmZHbFNiOG1ETzVGSEM2Z2pyRWJWdDM0RlVPTVl0Y21zVFJVbWtIeTlZNkxOQ3ZwczhNTlk?oc=5)
+
+---
+
+### [【学術論文発表済】肌の乾燥・くすみ・フェイスラインのたるみと長年のニキビに悩む50歳前後の女性の症例報告｜群馬県太田市のサロンで月1回のバザルト®フェイシャルとシェービング、肌トラブルに変化](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ha2R4ZzFhLTFwWF9jTzktdHpzRXRQcFliWE9mdS1jLU5mOHg2WGVPcmoyeTFFSXhHR3VjN2d2UGRxUDRseU1TZTNGcl9FenRUMVdEQw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ニキビ</span>
+
+<span class="news-basis">対応：「ニキビ」→ 既存の適応症</span>
+
+出典: [ドリームニュース](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ha2R4ZzFhLTFwWF9jTzktdHpzRXRQcFliWE9mdS1jLU5mOHg2WGVPcmoyeTFFSXhHR3VjN2d2UGRxUDRseU1TZTNGcl9FenRUMVdEQw?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「外耳炎」→ 予測適応症「otitis externa」（L5）</span>
 
 出典: [Excite エキサイト](https://news.google.com/rss/articles/CBMidEFVX3lxTE9COG5rc0ZFUUN3TFpjeUZuRW8tWjU1cHpGdlgtQjc0bGQ0TTFUR243OENpM0lVWkRKNDdZc2V6S2p0bkN5Z2FaQVRlMXM4X2prSEpmTEZLQ0U0Q2ZLM3dHUk9XNXNvM2pLSUUwN201RXlwYnRa?oc=5)
-
----
-
-### [気管支炎 - NHK ONE](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XSFBadmpxeVNEWGhQMHdPSi1NM3BZM3QwU1pnZ01PSEZvY1gzSzd3ejNSLWtmbkpQY1VjVmRTNFFfN1pLbWtRRlJfcTlDLV9FN0plRWFfdVJrQ3ktdFZJ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">気管支炎</span>
-
-<span class="news-basis">対応：「気管支炎」→ 既存の適応症</span>
-
-出典: [NHK ONE](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XSFBadmpxeVNEWGhQMHdPSi1NM3BZM3QwU1pnZ01PSEZvY1gzSzd3ejNSLWtmbkpQY1VjVmRTNFFfN1pLbWtRRlJfcTlDLV9FN0plRWFfdVJrQ3ktdFZJ?oc=5)
-
----
-
-### [愛犬・愛猫の傷病を調査、犬は「外耳炎」、猫は「嘔吐」が最多：「PS保険」のペットメディカルサポート株式会社調べ](https://news.google.com/rss/articles/CBMiZkFVX3lxTE96Unl5WGxkOXg3NVF2bUlLeXNQVE5TZ1BPZmJOekI1SFhnRHNaeU91ZHdDVDZ6Mm04WVJlSEFaTkdsUEFHb1Y1YlJVT2NSN25SbVhiTG4xUlNoV3RPOVQzOUJ3RWpMdw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">外耳炎</span>
-
-<span class="news-basis">対応：「外耳炎」→ 予測適応症「otitis externa」（L5）</span>
-
-出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMiZkFVX3lxTE96Unl5WGxkOXg3NVF2bUlLeXNQVE5TZ1BPZmJOekI1SFhnRHNaeU91ZHdDVDZ6Mm04WVJlSEFaTkdsUEFHb1Y1YlJVT2NSN25SbVhiTG4xUlNoV3RPOVQzOUJ3RWpMdw?oc=5)
-
----
-
-### [カントー市は無料の肺炎球菌ワクチン接種プログラムを実施している。](https://news.google.com/rss/articles/CBMif0FVX3lxTFBzVi1LcjEwUlJqZjJ4SkttNE5hRXZOX0luLXd3YTNzd0hpbng4X1N5eEROcXBqUDRCYmIxY2F3LWZlRExzYXZoMTRRVy04UVZjSVFVR1BsRnpoQUktVGFIcVJzclpqclIxbWliNDhuOHgxZ0VKUkRUWm1Td1lrMTg?oc=5)
-
-2026-12-17 <span class="news-indication-tag">肺炎</span>
-
-<span class="news-basis">対応：「肺炎」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTFBzVi1LcjEwUlJqZjJ4SkttNE5hRXZOX0luLXd3YTNzd0hpbng4X1N5eEROcXBqUDRCYmIxY2F3LWZlRExzYXZoMTRRVy04UVZjSVFVR1BsRnpoQUktVGFIcVJzclpqclIxbWliNDhuOHgxZ0VKUkRUWm1Td1lrMTg?oc=5)
 
 ---
 

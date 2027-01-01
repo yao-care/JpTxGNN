@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "肝臓がん (liver sarcoma) に関する健康ニュース。ニュース 39 件、関連医薬品 1 件。"
 permalink: /news/liver-sarcoma/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # 肝臓がん (liver sarcoma) 関連ニュース
@@ -48,11 +48,11 @@ last_modified_at: 2026-12-31
 
 ---
 
-### [【闘病】ドナーは弟に決まったのに…『肝臓がん』の生体肝移植は手術3日前に肺転移で中止（メディカルドック）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRmw0c1F1MVE5OUR0bnV5LWk4aXFjdkhvclNhd2RwbXVZeFo5M0FfSFcyVFZyWVZEOW9mcHF0bHFrTGEwa3Q3VTVxUzJIVEpLOGNIcmRUSERCLW1vclU1U093TjRvV2l2NU1SN3dTM0RhX0ZEaXJldEFYYU9oZWNnTWZOS0VPNU9v?oc=5)
+### [【闘病】ドナーは弟に決まったのに…『肝臓がん』の生体肝移植は手術3日前に肺転移で中止(メディカルドック)](https://news.yahoo.co.jp/articles/f844ae58d373ec5f5462ef751d458567a89cf0cf?source=rss)
 
 2026-12-31
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRmw0c1F1MVE5OUR0bnV5LWk4aXFjdkhvclNhd2RwbXVZeFo5M0FfSFcyVFZyWVZEOW9mcHF0bHFrTGEwa3Q3VTVxUzJIVEpLOGNIcmRUSERCLW1vclU1U093TjRvV2l2NU1SN3dTM0RhX0ZEaXJldEFYYU9oZWNnTWZOS0VPNU9v?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/f844ae58d373ec5f5462ef751d458567a89cf0cf?source=rss) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9Gc2hHeVZvdHFCZFljMkhyZEU1WWpRMFBYUnU2eUFTY2daVUZxZFhLaElRT2FIaGNjTDMyTzNHOHU4SWNXQnZRQlNkaUVDckNBZks0REllbkN1Y1lFOGtDNTJiQmN6Qmd4MkR3dmdxQmdkWTlvbnhReEdqRENWOVk?oc=5)
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/f844ae58d373ec5f5462ef751d458567a89cf0cf?source=rss)
 
 ---
 

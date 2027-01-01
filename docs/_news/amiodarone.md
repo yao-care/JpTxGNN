@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Amiodarone に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/amiodarone/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Amiodarone 関連ニュース
@@ -53,6 +53,16 @@ last_modified_at: 2026-12-31
 
 ---
 
+### [画像 | 肩こり､動悸､頻尿…精神科医が｢検査で異常なし｣なのに不調が半年以上続くなら｢疑って｣と話す"病気の名前" - PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5DM19QVllNOTVzaUt1MzN3QWFrT2ZXb0VpdDZMU0Y2alZiOEtEb3pYNGl0QWN5V2RFRFg4TUtMMEJVelN2ZFNWNkNtU3U3aHRmSDF6eA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">動悸</span>
+
+<span class="news-basis">対応：「動悸」→ 既存の適応症</span>
+
+出典: [PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5DM19QVllNOTVzaUt1MzN3QWFrT2ZXb0VpdDZMU0Y2alZiOEtEb3pYNGl0QWN5V2RFRFg4TUtMMEJVelN2ZFNWNkNtU3U3aHRmSDF6eA?oc=5)
+
+---
+
 ### [Netflix「ハニートラップ」のニセ番組「レーガン芸人大運動会」がYouTubeで公開 “痛風”ジャンボたかおら事情知らぬ芸人たちの奮闘に「フルで見たい」の声続出](https://news.google.com/rss/articles/CBMieEFVX3lxTE53Z1hVSXZQT2UyZ3p5b1E1bXF4NTQ1MEt6a3ZNN1pXX0JuTlNPeE9sS0JCUWVXRkladm1BYW9WU1lkeXllYXd0WVpoWlMta19qUGZRR3VrWWt2WWktanpPY3Nmdm5jMUVuQVZyZGtjUkkwMU5xaVBYN9IBjAFBVV95cUxNTldzTUNSN0VYREp5OGtlVTVoa2NMT0ZPTlNQTG1jNUF2ZjFBWGlVSGV0MEM4VzdpMUl0UWM1NmRoY3ZZYzJFV2ZCdUtGem9Pem1xVDUybHV5N2tfWExGOUJZMzN4bmZXaWEtOXRBTkl6Z1hxcnlFYWJIcWpxVjhac1E5dFk2OUFTT0RnTw?oc=5)
 
 2026-12-30 <span class="news-indication-tag">痛風</span>
@@ -80,6 +90,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「痛風」→ 予測適応症「痛風 (gout)」（L5）</span>
 
 出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9iTGpwNUVJQWdRbEttVDFrb0xBUFBVeWFVYjJqRjFtV3k3cjdkaklKT29FRTVJZ2hYU3lvemlRQ3R6TXJuYlNPN0FhczJxT3J3M01hWkZmTkxzUUQtUlFlZXZZSzlnUXZRQmIzbGtn?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxONWhYSk1ac052cnJVX2dHN19vZGFEMm9yR0c0eGdBdTAweGsxYjRZOXBvX1BhZVQ0M0RORmpaczNReGZZQmJ5NlVUdGFyNGNtTU44SGVpclg0OFRaRkRpQ08tRmdmU2NtdjRUSTM1ajJhdklCb095d1RJLURIdEU3bGpESkxva1VCOTV0N193?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBRTnRZLVlYYjVHay1SOTc3NjdvWmhPWVRselJtdmVndWFwdEVPQ3Q0NDBKVzdMN240Mlgyb3RCX3JBbmJWaUxWOXp5VVAyWFNrVTFmM21sR09wQVJYSEM0eE5uWVk1SUNFQkxUMGFfLWtRRFBoN0lUNDVZU3Z0cUk?oc=5) · [ｄメニューニュース](https://news.google.com/rss/articles/CBMiekFVX3lxTFBfUm5ibkJVaUlBQUZNSDc0elZZek5UX2I0OGJlc0RXTExhQkVXZDFSV3dCS0QzVHFyb0ptLS1IcXBUeFJLcTdscUs1LUFDMU1FWjdhMDNHaUlOWjROdVF2S1laRFY1eEdBX19YS1JlNmlQcWxLWWY4SVVR0gF2QVVfeXFMUHROZUdrTnlQazVhcmVieERwT3NZeGhQRDNSX29sMnAwc0JxcTdYUDN2WkQ4SWhBbmlMc1ctVDZ3cnE4TktVSFR4akE0V3hFMHR1NXF2dC1zRU9wTHNSUFptMFFEYjBHZGdMaUlxcUVuQzVCVmhkZw?oc=5)
+
+---
+
+### [肩こり､動悸､頻尿…精神科医が｢検査で異常なし｣なのに不調が半年以上続くなら｢疑って｣と話す"病気の名前"](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX2xKS3E5VV9OODBRRl9aUk55VkNES0VJdTZZdFg1SXJieDhlbGd3R0hwUFM1Tkh1b3duQUlGQUdKMjJmbnI1anN4cEQ5UzBWV0MyaXJYUzUyeDVuQ1ZkZHZXcDd0b1NrbnVPWDJFRllMelBDaDhXZXRjdTloT0pkUDByMmFDSTV6?oc=5)
+
+2026-12-29 <span class="news-indication-tag">動悸</span>
+
+<span class="news-basis">対応：「動悸」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX2xKS3E5VV9OODBRRl9aUk55VkNES0VJdTZZdFg1SXJieDhlbGd3R0hwUFM1Tkh1b3duQUlGQUdKMjJmbnI1anN4cEQ5UzBWV0MyaXJYUzUyeDVuQ1ZkZHZXcDd0b1NrbnVPWDJFRllMelBDaDhXZXRjdTloT0pkUDByMmFDSTV6?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LUXd6VExtcHFmTjZMV0FGdGxpQnlNTHFZazJHeXZ5Y3hlTThjazRSQUphbGFNeERJVkNwWnYtMXNoWVNHWWNxcG5lcUxiOWllNmFSckY2bk9ldEc0UnVZ?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE55RFVwVk5mdHhOUVNXM1pTbmctdUo3WXBDM05qOGI5UmVqYU44T3RIejlTSXNzaVpDSGJWUlFzOW42MkR4V1RGaThoTHNtNWs4bkJ2RUlUNnphX1NjZXJIZUU0WTM2WlpqZVFNdTNOZkg3TG03UFp2RGhORTE?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「動悸」→ 既存の適応症</span>
 
 出典: [Infoseek](https://news.google.com/rss/articles/CBMiaEFVX3lxTE94ZVBVVWtNV3EwSnI5Mm9zRUhWanNrbmFGY3RGcFNicjQ3ODhBSGl5TUpnOG1YWDhyd1JwUjI1UFlvblRNdUo2NFdKWnZGVXNuWk5lZ2FQQkhKOWNfU2dYS1QybG5MV0Yx?oc=5)
-
----
-
-### [画像15 / 104＞【実話】13年間も「抜毛症」に悩み続けた女性!?受験勉強のストレスが原因＆当時の心境を語る【著者インタビュー】](https://news.google.com/rss/articles/CBMibkFVX3lxTFBGMVR2eGFlaTFDV2hhNTJ5aWJjUXpPMEdEMldaX05LOGM1OFVTbUdSNGl6bVg2UkxEdEw2UW1CTkxQMzVrbzhNMEpwN0JGWWdRcW9SUXFsZ3B6YkRxTzhDaDY3bzBMam1zdUFYLXBB?oc=5)
-
-2026-12-12 <span class="news-indication-tag">抜毛症</span>
-
-<span class="news-basis">対応：「抜毛症」→ 予測適応症「抜毛症 (trichotillomania)」（L5）</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBGMVR2eGFlaTFDV2hhNTJ5aWJjUXpPMEdEMldaX05LOGM1OFVTbUdSNGl6bVg2UkxEdEw2UW1CTkxQMzVrbzhNMEpwN0JGWWdRcW9SUXFsZ3B6YkRxTzhDaDY3bzBMam1zdUFYLXBB?oc=5)
-
----
-
-### [尿酸測定キット市場2035年予測：痛風負担とバイオプロセス品質管理が成長を牽引 - ニュースと統計](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZjd5NHV0MkhpNmg4Nk5ERkRDVTVBeHc5Wm5PblZRWThHU1hTYTV1dXg1dFhMTUc4WFVOTGZwUkdMeVc2dGpITzVFWU9KTHN4T0p2eGlfY0J4b2Mxak1pNGtBeFFBbG5KSmtBckZOaERwc25zdUFtTDVxSnRESVBFOFN6TWw4d2xaVjVXNEx6Q0F5VXRVQkNNRUY2bFFXZ3VZZjJCMUMtWGVVdEpuRVc4U2R0Ym51ZzJEWHZvelVRY2JMM1lvdXRhVWZvTER2UmZsendRVQ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">痛風</span>
-
-<span class="news-basis">対応：「痛風」→ 予測適応症「痛風 (gout)」（L5）</span>
-
-出典: [IndexBox](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZjd5NHV0MkhpNmg4Nk5ERkRDVTVBeHc5Wm5PblZRWThHU1hTYTV1dXg1dFhMTUc4WFVOTGZwUkdMeVc2dGpITzVFWU9KTHN4T0p2eGlfY0J4b2Mxak1pNGtBeFFBbG5KSmtBckZOaERwc25zdUFtTDVxSnRESVBFOFN6TWw4d2xaVjVXNEx6Q0F5VXRVQkNNRUY2bFFXZ3VZZjJCMUMtWGVVdEpuRVc4U2R0Ym51ZzJEWHZvelVRY2JMM1lvdXRhVWZvTER2UmZsendRVQ?oc=5)
 
 ---
 
