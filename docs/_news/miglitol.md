@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Miglitol に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/miglitol/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Miglitol 関連ニュース
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-31
 </div>
 
 ## 関連ニュース（50 件）
+
+### [糖尿病による腎障害を抑える化合物を発見-糖に応答するタンパク質ChREBPの阻害でマウスの腎障害軽減の可能性-〔東北大学, 岡山大学〕](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BTm9mU2VjSWF1Snc5cGpyMTNRS0V1X05YWmc3eUFsenBjZnBWWmczMERyV3VMZXg2bUJVdGFRTXpVVXhHM25DanlwdjB3eXJkRTFwRU5qdG1fZWp0aDR6U1ZtcEg4VDg?oc=5)
+
+2026-12-31 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [福島民報デジタル](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BTm9mU2VjSWF1Snc5cGpyMTNRS0V1X05YWmc3eUFsenBjZnBWWmczMERyV3VMZXg2bUJVdGFRTXpVVXhHM25DanlwdjB3eXJkRTFwRU5qdG1fZWp0aDR6U1ZtcEg4VDg?oc=5)
+
+---
 
 ### [糖尿病検診の対象年齢を35歳に引き下げる。](https://news.google.com/rss/articles/CBMidEFVX3lxTFBQazRqVzBES3ZqNGZKTVlnTlNiVXFCUEcyTDQwNVVKY0xPQ3hPb1VaRWRIbnRyYVNwNGl5Qm16dVZOR1l2UC13Mkx1ejVTUUdrQXlrU1RkVVV4S1ByMU1USlE2MnMwbXRhVjQ1Y1VYUHlMdVdv?oc=5)
 
@@ -100,6 +110,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [QLifePro](https://news.google.com/rss/articles/CBMidEFVX3lxTFBVOW9zbmlnLWltUXZvVmFVWUN2NXRFOGdmYVgwWnYwSUo5WTRXVFNjNG9PTnpuMEFsd0ZQVTFIa3RxeEFMOWt2elNVeGtXeU9KVngwVGl1UkMwbVRQejM3T3V3SG9CQ09UQ3dCZHM2dVA3RURK?oc=5)
+
+---
+
+### [寝る子の海馬は大きかった━━世界的睡眠学者に聞いた「天才育ての基本極意」 - Forbes JAPAN](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lUXNjVE9CN3NrS21yZjkwajEwR3ZUQm4zOG9MWmVzRmxaQ1pkazg4RTVBbVNodzV5ejVsd2NyaFcyWnE2RnFrSXVUSGtRci1DaHc1dFB0TjdHdw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [Forbes JAPAN](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lUXNjVE9CN3NrS21yZjkwajEwR3ZUQm4zOG9MWmVzRmxaQ1pkazg4RTVBbVNodzV5ejVsd2NyaFcyWnE2RnFrSXVUSGtRci1DaHc1dFB0TjdHdw?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxOT0Y3U1VRc1NkUElENXBHYU5SeWhBV2hpRnU0aWJRRGpVWW9VaWlUMmhIa2JBei1kSnkwdWRBb2Z4ejI4Z1pDSjVRajltQXFHdW5JNlZYeW85anNabklVUEtlakhITjdxcWVhRkNpUjBXM0VPbjF1TWZidDVmbi1LVHRWY29ETFBJanJVLQ?oc=5)
-
----
-
-### [急性発症1型糖尿病で部分寛解が長期持続する患者の特徴とは？ 日本人1型糖尿病データベース研究で予測因子が示唆](https://news.google.com/rss/articles/CBMia0FVX3lxTFBUZWRjOW4tVnJ0aWE5OUFIOU16MnlOMndidXp0YkJLY1VDdDYzV1p2eDhXS3VsY01TQmpXeTJFRzlXYS1VZUNaQUsyMnpMcU5LQlRWbFpTaldFaFp6elJiMlZ5bkVCdno0WlhR?oc=5)
-
-2026-12-08 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [糖尿病リソースガイド](https://news.google.com/rss/articles/CBMia0FVX3lxTFBUZWRjOW4tVnJ0aWE5OUFIOU16MnlOMndidXp0YkJLY1VDdDYzV1p2eDhXS3VsY01TQmpXeTJFRzlXYS1VZUNaQUsyMnpMcU5LQlRWbFpTaldFaFp6elJiMlZ5bkVCdno0WlhR?oc=5)
-
----
-
-### [ヘルシーに見えて実は危険？ 冬に食べ過ぎると“糖尿病リスクを高める”意外な食べ物ワースト3【専門医が解説】（オトナンサー）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZUs1RHdCQjlyMEM4Um9sR0hGU040R3lvR2thZC1OZ0JpTFdmblhpOUI3elptMndEdDRVMmdRYXQ3ZjB0NThpdzQ0bzMtWUhxNkRJNGtRaXJnb3p6RW03ekRpV0FKb0w4TFR0QWwyOXp6RXJjZFFzdjI5ZkJybmdIVUdOc25hR3p3?oc=5)
-
-2026-12-08 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZUs1RHdCQjlyMEM4Um9sR0hGU040R3lvR2thZC1OZ0JpTFdmblhpOUI3elptMndEdDRVMmdRYXQ3ZjB0NThpdzQ0bzMtWUhxNkRJNGtRaXJnb3p6RW03ekRpV0FKb0w4TFR0QWwyOXp6RXJjZFFzdjI5ZkJybmdIVUdOc25hR3p3?oc=5)
 
 ---
 

@@ -43,6 +43,16 @@ last_modified_at: 2027-01-01
 
 ## 関連ニュース（50 件）
 
+### [「絶対にやめて」15歳から電子タバコ吸った22歳の女性「肺がんで余命18カ月…」血を吐き判明した実態（ウィメンズヘルス）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9QZ3JJdmdBLVFXQUNrWEFrcEIza1NCQzhnV2ZDWkVIbDNoN1hXSUg3Xy15bWkxd2JEam1YMEhrWV9iaEI1cFo2NmRfZE1YNDJkaWRqal9wR3RzRFVnVWFDUF9vbldtQ1MzR0ZrS2NwWENqWUJrWDRlZFJQTVZRT3M?oc=5)
+
+2027-01-01 <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9QZ3JJdmdBLVFXQUNrWEFrcEIza1NCQzhnV2ZDWkVIbDNoN1hXSUg3Xy15bWkxd2JEam1YMEhrWV9iaEI1cFo2NmRfZE1YNDJkaWRqal9wR3RzRFVnVWFDUF9vbldtQ1MzR0ZrS2NwWENqWUJrWDRlZFJQTVZRT3M?oc=5)
+
+---
+
 ### [北海道医療大学が11月29日にがん看護コース講演会・事例検討会を開催 ―「持続可能なirAEマネジメントの実現 」「irAEを疑われる進行肺がん患者・家族への支援」がテーマ](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZC1qektYbk1zdm01NC14SHNLd3VCYzIwYmpyYXNsYlZ2cThDczNYSmh0NFVMSjRDMmlNZlgzY2JidkduTHp5VURIYk5ueDctMS1vcUlQcUpOdjJxbUw5WkNwSGxvX29ma0psOVZYeTVLMkNqaGNiRnlUYm5qMmJtdEI0VE9HQUFi?oc=5)
 
 2026-12-31 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肺がん</span>
@@ -530,16 +540,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">対応：「非小細胞肺がん」→ 既存の適応症</span>
 
 出典: [Boehringer Ingelheim](https://news.google.com/rss/articles/CBMiY0FVX3lxTE85U0dsdVhxQll6M2pmMHh2RnRnVTA2VEdvNHZhVGVYT1hMb2hrZ0xMR0QwS1NkeHJnRGxPbXVjUGRwcWlWaTBZRWFFSjVhRFFxT245QzkweGZDaU40aVNNZ2hHWQ?oc=5)
-
----
-
-### [サミット・セラピューティクス（SMMT）の肺がん第III相臨床試験での成功に対し、投資家はどのように反応するか - Simply Wall St](https://news.google.com/rss/articles/CBMisgFBVV95cUxPYW9EN3ZNZi04dXh5bDVpTFMxS1dBX0VITVRjVmpETEExcTJIemlwT3RkSE5Mbm9wczA5TjhKNjhzX01BZ0p1eUM3MlpnZ3pMek1TUWZTbGxFcW5oamdoY1lIWGVKNWVCVGNDQjhINE4yNmxuZlpQcGcxeVJNaC03Y3ozaFN3SEFvQjd2QU5sOUd6b0M3Vl8yU1JldjhDVDY2dmRVbHIyTDV5XzY3MlZKYThB0gG3AUFVX3lxTFBSTnlqYXJVa0QxeUVWRFBJQWhmOWNpM3JTMEx2dTBKcEpmSWpOcnU0MjluS1hyVExsV2Q5ZGlGUjh5TlNvelJVcHpjSHoya09keVVmTUs2Z040X3JNOVZvdVdIRUZ0czBPMzhxM3lNSU9GVG5mdmVRZE5QSnA4bjlaLWRPMklERWhkM0YxRVV2SkFKdERjaEVOeHR4UFdhYkozYTR0UHpKNnpFendOZWpDS056VnBDaw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">肺がん</span>
-
-<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
-
-出典: [Simply Wall St](https://news.google.com/rss/articles/CBMisgFBVV95cUxPYW9EN3ZNZi04dXh5bDVpTFMxS1dBX0VITVRjVmpETEExcTJIemlwT3RkSE5Mbm9wczA5TjhKNjhzX01BZ0p1eUM3MlpnZ3pMek1TUWZTbGxFcW5oamdoY1lIWGVKNWVCVGNDQjhINE4yNmxuZlpQcGcxeVJNaC03Y3ozaFN3SEFvQjd2QU5sOUd6b0M3Vl8yU1JldjhDVDY2dmRVbHIyTDV5XzY3MlZKYThB0gG3AUFVX3lxTFBSTnlqYXJVa0QxeUVWRFBJQWhmOWNpM3JTMEx2dTBKcEpmSWpOcnU0MjluS1hyVExsV2Q5ZGlGUjh5TlNvelJVcHpjSHoya09keVVmTUs2Z040X3JNOVZvdVdIRUZ0czBPMzhxM3lNSU9GVG5mdmVRZE5QSnA4bjlaLWRPMklERWhkM0YxRVV2SkFKdERjaEVOeHR4UFdhYkozYTR0UHpKNnpFendOZWpDS056VnBDaw?oc=5)
 
 ---
 

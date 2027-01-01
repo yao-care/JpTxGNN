@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="ソラナックス０．４ｍｇ錠（選） に関するニュースは？">
-<strong>ソラナックス０．４ｍｇ錠（選）</strong> には現在 <strong>46 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
+<strong>ソラナックス０．４ｍｇ錠（選）</strong> には現在 <strong>45 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/alprazolam/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（46 件）
+## 関連ニュース（45 件）
 
 ### [ニトリのマットレスで長年の不眠症が解決 (2026年12月27日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE16cy1HVm5Dazg1YmZ0NTQyS1lUcDZzVjJFeXQzVmJZWXR6UnUtblRiVzd0MExscXRFTmJNeDd3YXlZQTB3OE10RU9tSElVNlZKb0hYcGNZTXBjM2pqNnc?oc=5)
 
@@ -483,16 +483,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">対応：「十二指腸潰瘍」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBSFNEWFJFeW1vMmhHUUVQanZXa2pPTmZ3TE9BM3lBTzNyRlVrZHpOTFRUOTZYSEQtejB3SGtwLTNLaEllOGJickU4SU5VX0RmN0dWQmltXzdobFZiV3c?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE9uWUQxWXZtUDhGVnNvZjFDSkdZY0Q1ODZ3ZTN3ZWZXNkM1bnNFNHdTZkptS09vMkpxRU0wZmpWWEFhVVlrdjExTzJPMWFyZU9pM1ZCWGpzWjNWU2hMbnRCYmpmYm9zQVB6TTJfRmtBNW1nSjR5bU5walJWaW8?oc=5)
-
----
-
-### [「十二指腸潰瘍」の放置で起こる“3つの合併症”！『初期症状』悪化のサインを解説 (2026年12月2日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxT0M5azY2ZTU4eXFPbFE2SkhLZW5mazl3Q05sZW8ydk8wcnlRa3VPLUNNbnJMQVRsanFMYlp5RHE5Zzhmcm4xSGlzTVIzRmFOR0tjb3FEQklTS1NpSUE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">十二指腸潰瘍</span>
-
-<span class="news-basis">対応：「十二指腸潰瘍」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxT0M5azY2ZTU4eXFPbFE2SkhLZW5mazl3Q05sZW8ydk8wcnlRa3VPLUNNbnJMQVRsanFMYlp5RHE5Zzhmcm4xSGlzTVIzRmFOR0tjb3FEQklTS1NpSUE?oc=5)
 
 ---
 

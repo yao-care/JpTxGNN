@@ -36,9 +36,19 @@ last_modified_at: 2027-01-01
 
 ## 関連ニュース（50 件）
 
+### [【画像】【闘病】市販薬でしのいだ「むくみとダルさ」は『急性白血病』 新人看護師を襲った異変 6/8](https://news.google.com/rss/articles/CBMifEFVX3lxTE9GRWRtQlBvVUotbC1MazZFejV6ZU90amlrMXVXQjlCMWJSN2VpYmhRcjZHVDJoemZKNmFLR0huLXFoWjJaeXlBbFd0TnVUc0Mzd0xsanNLTU9YbzJGRzItUFp4NTU2U1VvVDBJQ2dERm91YnI2VkxHcGZsMmk?oc=5)
+
+2027-01-01 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE9GRWRtQlBvVUotbC1MazZFejV6ZU90amlrMXVXQjlCMWJSN2VpYmhRcjZHVDJoemZKNmFLR0huLXFoWjJaeXlBbFd0TnVUc0Mzd0xsanNLTU9YbzJGRzItUFp4NTU2U1VvVDBJQ2dERm91YnI2VkxHcGZsMmk?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTFBhUWdwa0JRbWw5Tjh3SHdKcjBmbDQ2NGdndngxVU1kYjRGX2VUYmttLWVpTXViaElGcXB5SVhRZF94Q2toZjFuNkdjWWMyLWFXbFBWOXhBR2FIMFZ1Y0U5dTh5MkotM2Zqc0NFUTE4SnN3Und1b1l0MUl5aGs?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE1ZTW9VQlo0b3FjUkMwYUVNNjZtSkVybWJlcUktYmFkZkZBQUhpZGI0Y0V1MkNoRExYcDkzb2l4TWRzWkh6VG9XVS1GRFJhMzVrZ1BPMEU0Ry16aDRmSWpBcE5jNHJsZWNQT25MSGxZQU5SOFloa3o3enQ5UTY?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMieEFVX3lxTE9IRWhKeVppM1JzMGxpbkg2eGZ0U0t6TUg3UkpqVlVWR2tUVnZIVW9OTVkwbUZ1cGFzdXBzYjd5ckxrOEtZYUliQlRRWDRxMkQ0Z0xKS1ZKMzhWc1ZlaDhrVDg5VzNlcS1tVks4UGZOd0dyclNLOGYwUQ?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE1uWWk1WkZhNUlOaG9vMXBEVm03S2RHN2RteGhhYlZjcVFZejk5cTMyM2hYZ1hxbU9UNGE0dnBNNHZsckMwOHl5eVpibHFNQk1VenpYeUdkY1VGMnFnc0hDUllwU3VScXlRZ1dhR1cxU3pmRGNzQ2o2TWxEZmc?oc=5)
+
+---
+
 ### [USRの議員Emanuel Ungureanu氏は、白血病の子どもたちを対象とした免疫療法を補助対象医薬品リストに含めることを支持している](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRWZJV2lZbGdGSlo4TUJUVFY1TWIyOHQyNEtQVUw4MklzbVJSTnZ4bjNTb0JkUEQ2SDRwRVFONkpVTUN3RmxHVTVCVlRIZG1aeTNlUkU3d2pyRzFVMEYxYVdyNktPLUpZeml3UV9XYWM3bVBDM2dKOVlzTDdubE1FeGY0X3NQSlJnS0xUNHdoNVNtcGRYaDhITHcxSjd6VW14VG1Gbm1VSUZVWkZUd2syY3M3aU1KSmFpX0RYUDlHdkY5UQ?oc=5)
 
-2026-12-30 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">白血病</span>
+2026-12-30 <span class="news-indication-tag">白血病</span>
 
 <span class="news-basis">対応：「白血病」→ 既存の適応症</span>
 
@@ -523,16 +533,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">対応：「B細胞リンパ腫」→ 既存の適応症</span>
 
 出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZDNDUGN0ZWItLXJBY1llZkFGS2tlUEttRDhhbGVWRXBLODhacmJRT1NWSTVjaGFUeEdfbTkxRGtXYzVtNUdUYUhpMXF5bDc5S2V5RDdfck9VcUl6dnZfS0NyRzZ5c3BaZFhzZHJSN29NdlBWVmZRTTdBdjQ0REY1NFhjYXFieXVl?oc=5)
-
----
-
-### [KMT2A遺伝子再構成を有する再発・難治性急性白血病に対する低分子メニン阻害薬enzomenibの有用性を確認【ASH 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMVNRVWhoR0JWa1lhc3RKdUtvMHBoWVNFdjdlV0VlUEluSElmUkVaSEJqNklrYU9xVGZzWlQyVjN6b0ZLSENqYzlCQ0Q3M05FejcyckRrWG5fazRla1hCU3g1MU1MVm9yTjRNSlY2MFdka0lpbmhleDlzMDhZQm9vUXg4N1BJcGZU?oc=5)
-
-2026-12-15 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
-
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMVNRVWhoR0JWa1lhc3RKdUtvMHBoWVNFdjdlV0VlUEluSElmUkVaSEJqNklrYU9xVGZzWlQyVjN6b0ZLSENqYzlCQ0Q3M05FejcyckRrWG5fazRla1hCU3g1MU1MVm9yTjRNSlY2MFdka0lpbmhleDlzMDhZQm9vUXg4N1BJcGZU?oc=5)
 
 ---
 

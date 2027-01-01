@@ -48,11 +48,11 @@ last_modified_at: 2027-01-01
 
 ---
 
-### [【闘病】ドナーは弟に決まったのに…『肝臓がん』の生体肝移植は手術3日前に肺転移で中止(メディカルドック)](https://news.yahoo.co.jp/articles/f844ae58d373ec5f5462ef751d458567a89cf0cf?source=rss)
+### [【闘病】ドナーは弟に決まったのに…『肝臓がん』の生体肝移植は手術3日前に肺転移で中止（メディカルドック）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb3ZkOHRHcURBRU14aTdURnNkbFZ2RjU2RnZYVWd3UVFpRkZJLWpxYU9RLURzTTBuQXZvNm0wOWt2MnQzaVB2Ql91NWN5VEZRaFRtR1NNamttWlJKRlhfOVozYkJleHN3UmpiNHVjd0t2VG5jQ0EwSzBsY2N4MGVTRXpubWhjMWlr?oc=5)
 
 2026-12-31
 
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/f844ae58d373ec5f5462ef751d458567a89cf0cf?source=rss)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb3ZkOHRHcURBRU14aTdURnNkbFZ2RjU2RnZYVWd3UVFpRkZJLWpxYU9RLURzTTBuQXZvNm0wOWt2MnQzaVB2Ql91NWN5VEZRaFRtR1NNamttWlJKRlhfOVozYkJleHN3UmpiNHVjd0t2VG5jQ0EwSzBsY2N4MGVTRXpubWhjMWlr?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/f844ae58d373ec5f5462ef751d458567a89cf0cf?source=rss)
 
 ---
 

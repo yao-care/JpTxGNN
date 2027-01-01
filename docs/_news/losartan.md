@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ニューロタン錠５０ｍｇ（選） に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/losartan/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # ニューロタン錠５０ｍｇ（選） 関連ニュース
@@ -40,6 +40,16 @@ last_modified_at: 2026-12-31
 </div>
 
 ## 関連ニュース（50 件）
+
+### [糖尿病による腎障害を抑える化合物を発見-糖に応答するタンパク質ChREBPの阻害でマウスの腎障害軽減の可能性-〔東北大学, 岡山大学〕](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BTm9mU2VjSWF1Snc5cGpyMTNRS0V1X05YWmc3eUFsenBjZnBWWmczMERyV3VMZXg2bUJVdGFRTXpVVXhHM25DanlwdjB3eXJkRTFwRU5qdG1fZWp0aDR6U1ZtcEg4VDg?oc=5)
+
+2026-12-31 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [福島民報デジタル](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BTm9mU2VjSWF1Snc5cGpyMTNRS0V1X05YWmc3eUFsenBjZnBWWmczMERyV3VMZXg2bUJVdGFRTXpVVXhHM25DanlwdjB3eXJkRTFwRU5qdG1fZWp0aDR6U1ZtcEg4VDg?oc=5)
+
+---
 
 ### [糖尿病検診の対象年齢を35歳に引き下げる。](https://news.google.com/rss/articles/CBMidEFVX3lxTFBQazRqVzBES3ZqNGZKTVlnTlNiVXFCUEcyTDQwNVVKY0xPQ3hPb1VaRWRIbnRyYVNwNGl5Qm16dVZOR1l2UC13Mkx1ejVTUUdrQXlrU1RkVVV4S1ByMU1USlE2MnMwbXRhVjQ1Y1VYUHlMdVdv?oc=5)
 
@@ -168,6 +178,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「高血圧」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQm1nOHN4MnZ1Q0stdEFQZ1NtT3RUZkZRYkNGUFRKX1FFNnhaS3R2bjFicnRjd3lMTnFXY3htRFIycF9HYS0wRGJ5UFdrRXQ0ZVZLQkRGVDFydFlUc0lNX0tDUGpxaG5RSzlUYU9OOUpvWWctcFlGd0ZmZVlDWm82MnBnd0w4cGdL?oc=5)
+
+---
+
+### [寝る子の海馬は大きかった━━世界的睡眠学者に聞いた「天才育ての基本極意」 - Forbes JAPAN](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lUXNjVE9CN3NrS21yZjkwajEwR3ZUQm4zOG9MWmVzRmxaQ1pkazg4RTVBbVNodzV5ejVsd2NyaFcyWnE2RnFrSXVUSGtRci1DaHc1dFB0TjdHdw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [Forbes JAPAN](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lUXNjVE9CN3NrS21yZjkwajEwR3ZUQm4zOG9MWmVzRmxaQ1pkazg4RTVBbVNodzV5ejVsd2NyaFcyWnE2RnFrSXVUSGtRci1DaHc1dFB0TjdHdw?oc=5)
 
 ---
 
@@ -518,26 +538,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oYW5wUWNrTkFUcEU2eTdtcnNjSTNDVVpmYnFfMXVWZkNDNk1VQWJTbzBfZ3NjT0F4dXhYUFJSQnNOTXlQV3BncXRnRzhVaGlyYXIybWh5NFRWZ2M5cWc?oc=5)
-
----
-
-### [【危ない薬の飲み合わせ】降圧剤、糖尿病治療薬、脂質異常症、解熱鎮痛薬、痛風…主な併用注意の薬51　組み合わせ次第で副作用が増幅、自覚症状が出にくくなるリスクも](https://news.google.com/rss/articles/CBMiggFBVV95cUxQVFhaRVdqV0k5MTRBTUV1X0RWTi1iUm1Db0UyXzVhc3NxSHFLSzRNWlFkaGNpYm44bmRUVTQxRmdiUGFtQ2VjQ3U1aUFMSDFfV0RicThKRXBCbk03VUxzaVJsS1hJZnFQaEVYQndZalRIbDc5RUx4bzEwZHZINWdpNW9R0gGCAUFVX3lxTFBUWFpFV2pXSTkxNEFNRXVfRFZOLWJSbUNvRTJfNWFzc3FIcUtLNE1aUWRoY2libjhuZFRVNDFGZ2JQYW1DZWNDdTVpQUxIMV9XRGJxOEpFcEJuTTdVTHNpUmxLWElmcVBoRVhCd1lqVEhsNzlFTHhvMTBkdkg1Z2k1b1E?oc=5)
-
-2026-12-11 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">痛風</span> <span class="news-indication-tag">脂質異常症</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiggFBVV95cUxQVFhaRVdqV0k5MTRBTUV1X0RWTi1iUm1Db0UyXzVhc3NxSHFLSzRNWlFkaGNpYm44bmRUVTQxRmdiUGFtQ2VjQ3U1aUFMSDFfV0RicThKRXBCbk03VUxzaVJsS1hJZnFQaEVYQndZalRIbDc5RUx4bzEwZHZINWdpNW9R0gGCAUFVX3lxTFBUWFpFV2pXSTkxNEFNRXVfRFZOLWJSbUNvRTJfNWFzc3FIcUtLNE1aUWRoY2libjhuZFRVNDFGZ2JQYW1DZWNDdTVpQUxIMV9XRGJxOEpFcEJuTTdVTHNpUmxLWElmcVBoRVhCd1lqVEhsNzlFTHhvMTBkdkg1Z2k1b1E?oc=5) · [マネーポストWEB](https://news.google.com/rss/articles/CBMiR0FVX3lxTE54eTdJS0pIOVhBNmN1T2lPUHNUUkh1QVZrMnE5YnItZ1p0RUQzRERyTW5JMnJ3SHVWMDY5dWdhcEJ4Y1RNRGVZ?oc=5)
-
----
-
-### [1日4回・1分間の運動、強度を問わず2型糖尿病患者のHbA1c・血圧の目標達成割合が上昇 カナダRCT二次解析](https://news.google.com/rss/articles/CBMia0FVX3lxTFBVd0k1cms2cWJHVUJEa3ZVaUlEWDk1bTBNbl9BSkxhUnUzZXhoTkVJSzc4SGFGUzlsSGgyckJFUGZaa3dhOE1vT09LZmdqVkpoNFRUOVVyUzRhQ1V5d1NXM1FYWXFuVmVBYWVj?oc=5)
-
-2026-12-11 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">2型糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [糖尿病リソースガイド](https://news.google.com/rss/articles/CBMia0FVX3lxTFBVd0k1cms2cWJHVUJEa3ZVaUlEWDk1bTBNbl9BSkxhUnUzZXhoTkVJSzc4SGFGUzlsSGgyckJFUGZaa3dhOE1vT09LZmdqVkpoNFRUOVVyUzRhQ1V5d1NXM1FYWXFuVmVBYWVj?oc=5)
 
 ---
 

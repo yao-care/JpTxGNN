@@ -1,10 +1,202 @@
 {
   "source": "japan_news",
-  "fetched_at": "2027-01-01T07:01:18.577194+00:00",
-  "total_fetched": 100,
-  "unique_count": 100,
-  "health_related_count": 22,
+  "fetched_at": "2027-01-01T19:55:26.118698+00:00",
+  "total_fetched": 170,
+  "unique_count": 170,
+  "health_related_count": 76,
   "news": [
+    {
+      "id": "fb3aeaddd68c",
+      "title": "熊本市民病院専門医による健康相談Q&A／熊本市市政だよりスマホ版 - 熊本市公式サイト",
+      "published": "2027-01-01T15:47:11+00:00",
+      "summary": "熊本市民病院専門医による健康相談Q&amp;A／熊本市市政だよりスマホ版&nbsp;&nbsp;熊本市公式サイト",
+      "sources": [
+        {
+          "name": "熊本市公式サイト",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3THRjU0ZEVlIxdXFBYUg4RkpsM2V0RFBFVUlrLV9Fb2xYdG9qdVE0WFlKVklmSHdOWER6VnZFem9KbV9rUlZBelV5MEVkR1ZNYnQxUEdzdDNhMU16QThzbU9QVW5nSTNveGt1MzNmaE8xcndjZGpWa0dTUm9LUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "5f04347c9ca4",
+      "title": "「彼女の物語はそこで終わりませんでした」　病気を生き延び、路上で暮らしていた犬→保護施設に迎えられると……　「ついに自分の家族ができました」(LIMO)",
+      "published": "2027-01-01T13:09:00+00:00",
+      "summary": "海外のSNSには、保護された動物たちの様子や、その命を救おうとする人たちの活動を伝える「動物レスキュー」の投稿が数多く寄せられ、Instagramを中心に注目されています。◆【写真】路上で生き抜いた犬",
+      "sources": [
+        {
+          "name": "Yahoo! Japan Life",
+          "link": "https://news.yahoo.co.jp/articles/296634088334858223fd7d1c64f99b238a01da06?source=rss"
+        }
+      ]
+    },
+    {
+      "id": "ea10717ec2be",
+      "title": "「意識を失った」「今までで経験したなかで最悪の痛み」との声も。避妊成功率99％の“子宮内避妊用具”、挿入時の様子を公開した女性たちの動画をめぐりSNSで議論沸騰(ウィメンズヘルス)",
+      "published": "2027-01-01T13:00:02+00:00",
+      "summary": "子宮内に挿入する小さな器具で、避妊を目的として使用される「子宮内避妊用具（IUD）」。避妊成功確率が99%といわれており、若者の間で利用する人が増えているものの、挿入手術の際に伴う痛みについては知らな",
+      "sources": [
+        {
+          "name": "Yahoo! Japan Life",
+          "link": "https://news.yahoo.co.jp/articles/601752f6f4bf30d0e3b9c22ace26fc8c80418bb3?source=rss"
+        }
+      ]
+    },
+    {
+      "id": "e57e55c66c75",
+      "title": "お迎えした小さなモンステラ→1年半育てたら……　驚きの成長ぶりに「すごい！」「この子の遺伝子が欲しい」(ねとらぼ)",
+      "published": "2027-01-01T13:00:00+00:00",
+      "summary": "お迎えした小さなモンステラを1年半育ててみたら……？ あまりに立派に成長した斑入りのモンステラがThreadsで話題に。驚きの成長ぶりが注目され、投稿は記事執筆現在までに6300回以上表示されています",
+      "sources": [
+        {
+          "name": "Yahoo! Japan Life",
+          "link": "https://news.yahoo.co.jp/articles/13d3c5c3c508fe9cd7f7d2225a406cf882aeea9d?source=rss"
+        }
+      ]
+    },
+    {
+      "id": "a98eb89e6e92",
+      "title": "【能登半島地震3年】岐路に立つ輪島塗「工藝的復興」への挑戦 塗師・赤木明登さん(婦人画報)",
+      "published": "2027-01-01T12:30:26+00:00",
+      "summary": "2026年の暮れ、東京・銀座のギャラリー「茶馬亭（ちゃばてい）」に、塗師（ぬし）・赤木明登さんの漆のうつわが並びました。2024年元日の能登半島地震から3年。輪島では、漆器づくりを支えてきた職人が一人",
+      "sources": [
+        {
+          "name": "Yahoo! Japan Life",
+          "link": "https://news.yahoo.co.jp/articles/1def87faa283659eb223fb9573ae03c69105bd95?source=rss"
+        }
+      ]
+    },
+    {
+      "id": "9ce9fd391d45",
+      "title": "妻の負担が心配。38歳でバセドウ病になった夫からの「思わぬ本音」に、妻は…　パートナーとの闘病の日々を描く【著者インタビュー】(ダ・ヴィンチWeb)",
+      "published": "2027-01-01T12:30:00+00:00",
+      "summary": "※『夫がバセドウ病にかかったら』のエピソードをもとにインタビューを行っています。病気の進行や症状は個人差がありますので、詳細は医療機関などにご確認ください。【漫画】本編を読む甲状腺疾患のひとつであるバ",
+      "sources": [
+        {
+          "name": "Yahoo! Japan Life",
+          "link": "https://news.yahoo.co.jp/articles/e347eb10010c475357f284203c54f0755bb93a4b?source=rss"
+        }
+      ]
+    },
+    {
+      "id": "1d76164a5a1e",
+      "title": "「絶対にやめて」15歳から電子タバコ吸った22歳の女性「肺がんで余命18カ月…」血を吐き判明した実態（ウィメンズヘルス） - Yahoo!ニュース",
+      "published": "2027-01-01T12:00:01+00:00",
+      "summary": "「絶対にやめて」15歳から電子タバコ吸った22歳の女性「肺がんで余命18カ月…」血を吐き判明した実態（ウィメンズヘルス）&nbsp;&nbsp;Yahoo!ニュース",
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QZ3JJdmdBLVFXQUNrWEFrcEIza1NCQzhnV2ZDWkVIbDNoN1hXSUg3Xy15bWkxd2JEam1YMEhrWV9iaEI1cFo2NmRfZE1YNDJkaWRqal9wR3RzRFVnVWFDUF9vbldtQ1MzR0ZrS2NwWENqWUJrWDRlZFJQTVZRT3M?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "4b97ac87976b",
+      "title": "「自律神経失調症」のサインとは？検査で異常がない“原因不明の不調” - ライブドアニュース",
+      "published": "2027-01-01T11:37:29+00:00",
+      "summary": "「自律神経失調症」のサインとは？検査で異常がない“原因不明の不調”&nbsp;&nbsp;ライブドアニュースやる気が出ない、物忘れが増えた…実は脳疲労？ 隠れている病気と見分け方【精神科医が解説】（オトナンサー）&nbsp;&nbsp;Yahoo!ニュース肩こり､動悸､頻尿…精神科医が｢検査で異常なし｣なのに不調が半年以上続くなら｢疑って｣と話す\"病気の名前\"&nbsp;&nbsp;Yahoo!ニュース",
+      "sources": [
+        {
+          "name": "ライブドアニュース",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jMWhtdHgyTTY5Mjk0MzJNelE3SjhFRHJYZlJnSHBhTnZLTXR6WWVTeFBGRjFQZ1VkekdlQ1QxdWFxTzJGaWhqcHJpeUU2cnNMUjltVkkza1NsUmtlT3dZ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "14f9dc3be061",
+      "title": "エリザベス・リード・エイデン氏：離島のB型肝炎キャリア形成には1つではなく3つの行動が必要だった - BigGo ファイナンス",
+      "published": "2027-01-01T11:08:00+00:00",
+      "summary": "エリザベス・リード・エイデン氏：離島のB型肝炎キャリア形成には1つではなく3つの行動が必要だった&nbsp;&nbsp;BigGo ファイナンス",
+      "sources": [
+        {
+          "name": "BigGo ファイナンス",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GaElFSlBkaUNHamM0cVFvRWdkUGVoYnVCZHVqT2x4TTdGYlNIOURxRDJoNXB2WUxOWEZySTJkcGRGQ1NhbXh6VVE4MVFXLXpUSDNlb1NEVE5wQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "5a25af45054e",
+      "title": "若年者の脂肪肝：小さな変化から回復するチャンス。 - Vietnam.vn",
+      "published": "2027-01-01T10:59:14+00:00",
+      "summary": "若年者の脂肪肝：小さな変化から回復するチャンス。&nbsp;&nbsp;Vietnam.vn脂肪性肝疾患の分類別に肝転帰・発がんリスクはどう異なるか｜CareNet.com&nbsp;&nbsp;CareNet.com",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR2tpVkpkNGJtOGFsdDRkNVYwMFRRUExTajNud0NDUlY0VzJ3cVZKUU52OVR0cUh5WGlNb2FWMlY0VXdzbmd1a1pzUExyZTNPZ3gzUzhqUk5LenJEWWxJam9aVHBWektQWENtT21VNXQtWHhwYjAxQ2VCWWxXVGhxVEpQYTFjdmtOamZwV3RKWlV0dw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "70a673b97048",
+      "title": "今年は「一緒に行こう」と言おう 2027年のはじまりに コラム：両側乳がんになりました - au Webポータル",
+      "published": "2027-01-01T10:56:31+00:00",
+      "summary": "今年は「一緒に行こう」と言おう 2027年のはじまりに コラム：両側乳がんになりました&nbsp;&nbsp;au Webポータル",
+      "sources": [
+        {
+          "name": "au Webポータル",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5yY1dNMWN3ZGVIcDYxNUhiRUpjR2ppbGJXUVk5cVhYaDRoak1TTlJaeExkaEVBR3lWbmFPUHZBSWo5N1hGZHZIQXJVTWFYa2d2cVpMeW1GSFdOUi1iODZ0a3ZaVzZQOHNQY2NRTGpB?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "9a6476022d4b",
+      "title": "幼児におけるウイルス性脳炎に注意してください。 - Vietnam.vn",
+      "published": "2027-01-01T08:56:47+00:00",
+      "summary": "幼児におけるウイルス性脳炎に注意してください。&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oZ2ZvNTQzUEt6UFpDajk0UkNvb2tsTUlEUEtZWWl2bERsZmxha255VzJaNWM4OW54bEl4MU55NnpMTzJzNG1QNE1lOEdWekdhMGg4MTVHMTBXcXFPWjBvZnBBRVloZ09ZZ3l0VA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ee4bc2aa4240",
+      "title": "気胸は、若くて健康な人にも起こりうる。 - Vietnam.vn",
+      "published": "2027-01-01T08:19:01+00:00",
+      "summary": "気胸は、若くて健康な人にも起こりうる。&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOM283S0JsU3hWOEIyUzlzNlB3cmJBZHhScGpQdmhFbzRValA2LU5pRlo4cFhaRmV3bmtjY2E2LU1aMmJWZHoxSkR0a25WU3UxNkRHc1dVZDA1QXk5cHRRaVlTQ001MFhKVThkVjRSSzIzMjNlRGxWbWtuQ2hoN01LMzhGb2UwTUU?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "b048e647253c",
+      "title": "HSV感染による脳炎および髄膜炎は、どれほど危険なのでしょうか？ - Vietnam.vn",
+      "published": "2027-01-01T07:50:51+00:00",
+      "summary": "HSV感染による脳炎および髄膜炎は、どれほど危険なのでしょうか？&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OeXh4YjRNOWhxLVZWOE1rYl9MSjRSRTJVbnBPNS1hNXhIdUJKU2hNTXBwUXFLdTRVdmJQOHRkY1d2b3g4eDY2UlhsZFc3bUFGQUJJZEt2cUoyUEk2U2RmV3JaUkctT3BGck1CNk1vMFRiak11ZTRwWm9wTGh4WE0?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "32d0d1d444fd",
+      "title": "がん手術の術式選択を補助等する【サイトケラチン19（KRT19）mRNA検出】、子宮頸がん・子宮体がんも対象に追加—厚労省 - GemMed",
+      "published": "2027-01-01T06:59:27+00:00",
+      "summary": "がん手術の術式選択を補助等する【サイトケラチン19（KRT19）mRNA検出】、子宮頸がん・子宮体がんも対象に追加—厚労省&nbsp;&nbsp;GemMed",
+      "sources": [
+        {
+          "name": "GemMed",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE83QnUtM3Zrcmd5UkdrVUtmYUNaNE00cEFFSUdnY1ZYb3o1WWNETkQya2p4aHVmemN4eTlObmZTYWM1ejBDNGJVNQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "1167b3ccf98a",
+      "title": "風邪に抗生剤は効かない 8割が誤解する抗菌薬の真実と薬剤耐性のリスク - Forbes JAPAN",
+      "published": "2027-01-01T06:15:00+00:00",
+      "summary": "風邪に抗生剤は効かない 8割が誤解する抗菌薬の真実と薬剤耐性のリスク&nbsp;&nbsp;Forbes JAPAN「風邪に抗菌薬は効かない」、知っている人は3割未満／AMR意識調査｜CareNet.com&nbsp;&nbsp;CareNet.com",
+      "sources": [
+        {
+          "name": "Forbes JAPAN",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YQ3paY3ZDd2NrQXY0TTQ3Qk5DcjNhcms3b2FjQUdsRXZSLXdKbXBFaV9qQTRSdlpoSkE1Z1BwWG5PSUJILTBIa2hmNWI0VGN4Z2hoNURYblBGQQ?oc=5"
+        }
+      ]
+    },
     {
       "id": "d82db1651180",
       "title": "国産MPU性能10倍超、誤動作発生率1500年に1度…放射線に強い衛星の“頭脳”がすごい(ニュースイッチ)",
@@ -18,14 +210,14 @@
       ]
     },
     {
-      "id": "08196e8e2c09",
-      "title": "“認知症の母”の「施設代月15万円」払うため、母の口座からお金を下ろそうとしたら、銀行に「ご本人の意思が確認できないので」と止められた！ 口座には「800万円ある」のに、私が“立て替える”しかないんですか？(ファイナンシャルフィールド)",
-      "published": "2027-01-01T05:10:01+00:00",
-      "summary": "親が認知症になり施設に入所したら、親の預金から施設代を払えばよいと考える人もいるのではないでしょうか。今回のケースは、母親が認知症で施設に入り、毎月15万円かかる施設代を母親の口座から払おうとしたら、",
+      "id": "91b76362e0ce",
+      "title": "【闘病】閉経10年後の不正出血の正体は『子宮体がん』と『卵巣がん』、2つのがんだった（メディカルドック） - Yahoo!ニュース",
+      "published": "2027-01-01T05:00:03+00:00",
+      "summary": "【闘病】閉経10年後の不正出血の正体は『子宮体がん』と『卵巣がん』、2つのがんだった（メディカルドック）&nbsp;&nbsp;Yahoo!ニュース",
       "sources": [
         {
-          "name": "Yahoo! Japan Life",
-          "link": "https://news.yahoo.co.jp/articles/e27ae04481c726bf8ee604479a69cee3a84a92ef?source=rss"
+          "name": "Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeTJxYmMtaEFDeTcwRl9fVTJpNlhuTk5tNWdnVlhjVzNUMVo2TG5kZWI0Q2NtUEo5aFYxaW13WjNUVDhISEJKSTg3Q1VPUFRRUWVqYWtUaWlsNGpQc0hnSXBuOGtCS1RhQ0drTGZ3eUd0QjRfTXRvX1Q0TTF6ZW4zMk1WaFBYa3NP?oc=5"
         }
       ]
     },
@@ -42,14 +234,14 @@
       ]
     },
     {
-      "id": "93f18126e75d",
-      "title": "青年が恋に落ちた女性の正体は、かつて自分が助けたおばあさんだった…若返りの薬を使った魔女の恋に「心揺さぶられた」(ウォーカープラス)",
-      "published": "2027-01-01T05:00:00+00:00",
-      "summary": "永遠の若さを求めて魔法を使う物語は古くから数多く描かれてきた。今回紹介する猪原秀陽(@inoharahideharu)さんの創作漫画『若返る魔女』は、老婆である魔女が若返りの薬を使って実直な青年と恋に",
+      "id": "80a2fe7762ec",
+      "title": "その24歳の少女は、痛みや発熱の症状がないにもかかわらず、危険な大腸疾患を患っている。 - Vietnam.vn",
+      "published": "2027-01-01T04:55:30+00:00",
+      "summary": "その24歳の少女は、痛みや発熱の症状がないにもかかわらず、危険な大腸疾患を患っている。&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Yahoo! Japan Life",
-          "link": "https://news.yahoo.co.jp/articles/7a2a80f1f9f4b06d9b21305ab78867590adc62f8?source=rss"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdk4ybHV1Szl3N2pranVTOXpHVThIemN2TVFLLVZlTjYxcWh3YmtTc2ZmN05zLUhxbDZ3YTBpN01BMHNMMnItbV9zNWI5TVZRZURPcE9ReU9BNEx6Vm5jRUpfcTEyT1lZTW55dWtLSFVIWUUxM2tDRHJtZlNsRTNyeW5iWkhQMGs4MVU4VU51U293Z0Q2VE5N?oc=5"
         }
       ]
     },
@@ -66,6 +258,114 @@
       ]
     },
     {
+      "id": "95b7341fec2f",
+      "title": "医師らは、寒さの影響で幼児の脳卒中が急増する可能性があると警告している。 - Vietnam.vn",
+      "published": "2026-12-31T16:15:59+00:00",
+      "summary": "医師らは、寒さの影響で幼児の脳卒中が急増する可能性があると警告している。&nbsp;&nbsp;Vietnam.vn脳卒中が原因で、子供たちが繰り返し入院している。&nbsp;&nbsp;Vietnam.vn小児の脳卒中は突然発症し、危険な場合が多い。親はどのような点に注意すべきか？&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTllmM2JlWWdYTUgtVHBGZUVSd1FVYzhhUlJhNWZHOVcxYjFnR3pxdFY1eXdUTkdQRFp2WGdHNHpLV19ndHZHT2hJNmQyM29qVjZiVlVoWHZobFlDdTlkTDBDTm1ZRDhaTjc0OC1nMGIzZk4yLXI2ZkVtYTNEQkVVV1RPRmZoblRoNmVVZm8xVmNIZi1VcW4xeFVZWkttMm9ySy1UVDRR?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "1a9755eb9666",
+      "title": "51歳の女性が、癌と闘うために6ヶ月間生ニンニクを食べ続けた結果、予想外の効果が得られた。 - Vietnam.vn",
+      "published": "2026-12-31T15:08:27+00:00",
+      "summary": "51歳の女性が、癌と闘うために6ヶ月間生ニンニクを食べ続けた結果、予想外の効果が得られた。&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRnRxRU84dVRlSmlKcnJUT1lqd1N4WHV4UE90ZnZzVVIyclAxM0IwMWRyeTBZWkhzaS1JbGZYMFhsUnR0OFlRbDJUeVZiUGExZUJwYjFnNWxtV2VDT1F2cFNDQ1VtQW1Ubndkd0lJekNnQ2xrRjItNnAtRng3WkhPZ3VpRERoTGZ3c0dFWEZjZmtTUnRPMXFzZ2EtZ2t4U0pkbFpjU25EbFM4M3JaN2c?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "fde47cd56050",
+      "title": "八王子市医師会 インフルエンザに警戒を 会長 永野 敦 - タウンニュース",
+      "published": "2026-12-31T15:00:00+00:00",
+      "summary": "八王子市医師会 インフルエンザに警戒を 会長 永野 敦&nbsp;&nbsp;タウンニュース【油断禁物】正月明けのインフルエンザに要注意！昨冬は「2月にもう一度」増えていた！部屋を冷やしにくい換気の方法は&nbsp;&nbsp;Yahoo!ニュースインフルエンザ､年末年始も感染対策を 警報基準上回る岩手県内 年末年始､巫女や受験生ら徹底&nbsp;&nbsp;岩手日報正月明けのインフルエンザ、昨冬は2月に2度目の山。最新は1医療機関あたり19.81人、寒くない換気のコツも（厚生労働省）&nbsp;&nbsp;LIMO | くらしとお金の経済メディア一度ピークを過ぎたとしても油断禁物！ 医師の8割超が「多峰性インフルエンザ」の可能性を指摘 31年以上インフルエンザにかかっていない医師の“免疫の冬支度”とは&nbsp;&nbsp;J-CAST ニュース",
+      "sources": [
+        {
+          "name": "タウンニュース",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15UkFtSU1rU2ZXaTFiUTVGMjEwSWpfMkRlMlEzdGxDcWFJZkpiTS1CZ3BDTHpWYWNvTTExdzduejRGYnVfNUxJbF9la3RHV19KT2dxc3A1QUNpMnJ3dDFmTFE4d2w?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "9979f2be4bb7",
+      "title": "旧正月（テト）が近づくにつれて、ストレスやプレッシャーが増大するのはなぜでしょうか？ - Vietnam.vn",
+      "published": "2026-12-31T14:28:28+00:00",
+      "summary": "旧正月（テト）が近づくにつれて、ストレスやプレッシャーが増大するのはなぜでしょうか？&nbsp;&nbsp;Vietnam.vnトークショー「ストレス：健康を蝕む静かなる影響」&nbsp;&nbsp;Vietnam.vnピープルズ病院115の医師たちは、ストレスが静かに心臓を「破壊する」と警告している。&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1LT1RobUhXY1djeUE5YmkzSzNWaFBnZ3R2Y0xqLV8wVDhqOTAtcEM2VFRUampmV1RndE4wQVA4TDltcWMtdnR1X1ZzOHMwRkVlZENyMGJ5UmVlZTZySFd3S1JJLXkxa3VURlRORjdPMUZQZHJqT0Qw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "366335370dbc",
+      "title": "医療ファストパスどころじゃない!?健診、投薬から長寿まで！お金では埋まらない〝超格差〟の実態【現役医師が解説】 - Yahoo!ニュース",
+      "published": "2026-12-31T12:10:41+00:00",
+      "summary": "医療ファストパスどころじゃない!?健診、投薬から長寿まで！お金では埋まらない〝超格差〟の実態【現役医師が解説】&nbsp;&nbsp;Yahoo!ニュース",
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zNWx2LUJoaG5tNi16akQwWk5hWlNubXFUemwycHY1S2hJaGtNMDdKVjZtMUpxck0tbEZUMDd0bExIbW5kTDdxd3NLdmktcHR6bEcyM2JrRHQ3dWhfdEgxbC1SMjhRU3BBZ1JoVjNYYWRSSVNWZ1c0YkNUcHVrZjA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "8b6b190ead93",
+      "title": "医師たちが、健康な夫婦でも遺伝性疾患を持つ子供が生まれる理由を説明する。 - Vietnam.vn",
+      "published": "2026-12-31T11:30:26+00:00",
+      "summary": "医師たちが、健康な夫婦でも遺伝性疾患を持つ子供が生まれる理由を説明する。&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObEFZbFE1MW44VVBpb0t1dTBtX2ZHZlpnZjRRbkhKakNVNXdLSVpqR0dHMnJrLWFYM1hNeEFXMkF0TmdPMVNTR254eVRad2tCakxzY0JzZnl0YUR3R0lVMkR0andvVHBCMEdHdXJvOFgtMzFpcl9JWjVaMXBVS2tGS0s2V0NVMWpyTkd5VE9FU3AyVmpQSGxzd2M3QXk2WjEtMVFPRmdtNTB6LUE1?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "658b66f6a1d9",
+      "title": "76歳の男性から膀胱結石7個を取り除く手術が行われた。 - Vietnam.vn",
+      "published": "2026-12-31T10:52:34+00:00",
+      "summary": "76歳の男性から膀胱結石7個を取り除く手術が行われた。&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcmN3NjBvQVZfUWNNb1VCVnJkbGU5eHotNnMzRnJZNmRjOXNldmEzY2ViMUZKemN5X1hsOGZ4aFRzUzJQYmZ3T0RfZjZMcjZZMFVUMzQ5NV9zSkQtM2JHdktjdXBlamlscjlHN21DWDNqZE91T2dURm9qbXdHRnlaTkl6Tjh2QUs5?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ddbc7e4de250",
+      "title": "「大腸がん」を疑う便の変化は血便だけ？排便の変化と検査を受ける目安 (2026年12月31日掲載) - ライブドアニュース",
+      "published": "2026-12-31T10:37:33+00:00",
+      "summary": "「大腸がん」を疑う便の変化は血便だけ？排便の変化と検査を受ける目安 (2026年12月31日掲載)&nbsp;&nbsp;ライブドアニュース「大腸がん」を疑う便の変化は血便だけ？排便の変化と検査を受ける目安&nbsp;&nbsp;ライブドアニュース",
+      "sources": [
+        {
+          "name": "ライブドアニュース",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNZ2dEWVJvOHMwTzBwYXE4Q1l3Q2ktdXdqeXR6SFFnSU5DOE1vNFBJaEY0d3FNUUVPUzJCVklocmZvTFREcjdVb2l0QTNpb2hBMVhsTlMzYTRXb0hpZ0E?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "a557d3da85f3",
+      "title": "2026年のまとめ：健康指標の確認をお忘れなく - Vietnam.vn",
+      "published": "2026-12-31T10:18:50+00:00",
+      "summary": "2026年のまとめ：健康指標の確認をお忘れなく&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcVJ4clJ1ei1IRUVyZnpOWWZYMVEtUEk5ZnZISzcxOVpOZTFjSTZNQXB0bGhIc3B2WVh6bU9XT1BfemhSTDFMVkE5UF9IRnZhWnFTTk40cUQyeGU0QUMwemlDOU9KQ2tIYUlqdkxkLTdoZ1hlTlRQYjJxVHp5YXI5YWQ0UkNITzR6eUE?oc=5"
+        }
+      ]
+    },
+    {
       "id": "de5669a2da54",
       "title": "「宇宙×不動産」が拓く未来と、宇宙という“住まい”のリアル　元JAXA宇宙飛行士・古川聡氏インタビュー(sorae 宇宙へのポータルサイト)",
       "published": "2026-12-31T08:34:54+00:00",
@@ -78,6 +378,42 @@
       ]
     },
     {
+      "id": "3adc18502ab3",
+      "title": "アルツハイマー病の血液検査PrecivityAD2は専門医の診断とどこまで一致？日本の状況も - innovaTopia",
+      "published": "2026-12-31T08:05:00+00:00",
+      "summary": "アルツハイマー病の血液検査PrecivityAD2は専門医の診断とどこまで一致？日本の状況も&nbsp;&nbsp;innovaTopia",
+      "sources": [
+        {
+          "name": "innovaTopia",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1JZUhxM3ZhUkJfNXR3QXItdGlSMzlpeGg1U1BfTzFFOTVXaEJaRU9uREhJZVVGU2MtQTh3RXA1VUJBU0RYOFc3bF81cUdma2ZEWkk2UWtNTUluSkhYbU1YelBWY291QUJo?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "3c7dd8e81abc",
+      "title": "ゲアン省における小児急性下痢症の診断、治療、予防の有効性を向上させる。 - Vietnam.vn",
+      "published": "2026-12-31T08:00:00+00:00",
+      "summary": "ゲアン省における小児急性下痢症の診断、治療、予防の有効性を向上させる。&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVnducVdFOUQ0NmdXUDljb1h4U3hNeWd5T2dqWnNzU25mU0FCNzJ5cDVCSGsxMVV2OW8ybVBmSzNPWmxLUHVnQmRxV1lLRHJSTTRNTk5oZTVXSUkweDk4djMydjJHalZyZmJqSUlGSFJQVmNKa3IwZmZ3NHJHeUlwVVBJRm45V0RzWTlYV180VmgtUV9IMWVibUdmVlkyN1BkS0ZJekFiaThvaU1KYjd4Qw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c1da8fdb0dbd",
+      "title": "ありふれたウイルスが難病を引き起こす仕組みがついにみえてきた - ｄメニューニュース",
+      "published": "2026-12-31T07:30:00+00:00",
+      "summary": "ありふれたウイルスが難病を引き起こす仕組みがついにみえてきた&nbsp;&nbsp;ｄメニューニュース",
+      "sources": [
+        {
+          "name": "ｄメニューニュース",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAyMzNKV1NUcEFFSlZ2ck1jNFFaQTlGSC1ka29UZFE3dmhjNkxDNG9sMUhTNHEzSzF3Rk0wRnRUUU9aUmtXNjhQU09jRk42S2NEVW5VMlJYeTdpcGx3Q184cUtjc2NKdEh2OWtibGEtekUwZGhTWFFWd3lR0gF_QVVfeXFMUHJyZ2hfNmhnZ1U4TFJKUGVwMTFaTXpZSlpJNXFIQjF0OEZNVzNQdzBFOUdFeXkxYklTeUpNQmJ6WWU4ZWswMjJrQWI3S0lLTUJfdTcwalBWSEc3ZVZFSW1tVjJsclM4T0E5OXNLa0dmNlJINVJ1WmdSSzR6TDdPZw?oc=5"
+        }
+      ]
+    },
+    {
       "id": "b058bb363b13",
       "title": "中性原子方式の量子コンピューター、1000倍高速撮像…京大が新手法(ニュースイッチ)",
       "published": "2026-12-31T07:18:00+00:00",
@@ -86,6 +422,54 @@
         {
           "name": "Yahoo! Japan Science",
           "link": "https://news.yahoo.co.jp/articles/ef782a1a091ca232a649b324420841d29deaba09?source=rss"
+        }
+      ]
+    },
+    {
+      "id": "2cce85a5bf47",
+      "title": "【岡山大学】岡山県内の感染状況・医療提供体制の分析について（2026年12月28日現在） - 神戸経済新聞",
+      "published": "2026-12-31T05:06:48+00:00",
+      "summary": "【岡山大学】岡山県内の感染状況・医療提供体制の分析について（2026年12月28日現在）&nbsp;&nbsp;神戸経済新聞",
+      "sources": [
+        {
+          "name": "神戸経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5EcUw2WEdiWXdaek9WaDJFQU5oM25KaWJNSDVrZ2RiWTVhNnhmWTM2RmlGV0lmekdneVZ3elY3ZzVFVjY0V3QwOEt6NElWUjRR?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "4ccb39270475",
+      "title": "2.5kgの卵巣奇形腫の摘出手術が成功しました。 - Vietnam.vn",
+      "published": "2026-12-31T04:46:08+00:00",
+      "summary": "2.5kgの卵巣奇形腫の摘出手術が成功しました。&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZFFPeWYyLVZLWWNVUUVtQl81Z3pMM3RIWlB2am5pc2k0aVl0Q09VVUZ0V0ZzTm5qajNkaU1xc0JRUjZjZnlnaTdiam5zTDFxNkRoMW1zWjVQRnMwZ1lRMl9YQ3k5a0hZWXkzdlNzRTZaOEQ0X3NmaUhrenhsZjVBNHk3cFI?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "84ed0d2569f4",
+      "title": "糖尿病による腎障害を抑える化合物を発見-糖に応答するタンパク質ChREBPの阻害でマウスの腎障害軽減の可能性-〔東北大学, 岡山大学〕 - 福島民報デジタル",
+      "published": "2026-12-31T04:21:28+00:00",
+      "summary": "糖尿病による腎障害を抑える化合物を発見-糖に応答するタンパク質ChREBPの阻害でマウスの腎障害軽減の可能性-〔東北大学, 岡山大学〕&nbsp;&nbsp;福島民報デジタル",
+      "sources": [
+        {
+          "name": "福島民報デジタル",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BTm9mU2VjSWF1Snc5cGpyMTNRS0V1X05YWmc3eUFsenBjZnBWWmczMERyV3VMZXg2bUJVdGFRTXpVVXhHM25DanlwdjB3eXJkRTFwRU5qdG1fZWp0aDR6U1ZtcEg4VDg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "8791c41ced7c",
+      "title": "【闘病】ドナーは弟に決まったのに…『肝臓がん』の生体肝移植は手術3日前に肺転移で中止（メディカルドック） - Yahoo!ニュース",
+      "published": "2026-12-31T04:00:16+00:00",
+      "summary": "【闘病】ドナーは弟に決まったのに…『肝臓がん』の生体肝移植は手術3日前に肺転移で中止（メディカルドック）&nbsp;&nbsp;Yahoo!ニュース",
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb3ZkOHRHcURBRU14aTdURnNkbFZ2RjU2RnZYVWd3UVFpRkZJLWpxYU9RLURzTTBuQXZvNm0wOWt2MnQzaVB2Ql91NWN5VEZRaFRtR1NNamttWlJKRlhfOVozYkJleHN3UmpiNHVjd0t2VG5jQ0EwSzBsY2N4MGVTRXpubWhjMWlr?oc=5"
         }
       ]
     },
@@ -126,6 +510,30 @@
       ]
     },
     {
+      "id": "d5f490a9d945",
+      "title": "中リスク肺塞栓症、低用量血栓溶解療法の追加は有益か／Lancet｜CareNet.com - CareNet.com",
+      "published": "2026-12-30T19:00:00+00:00",
+      "summary": "中リスク肺塞栓症、低用量血栓溶解療法の追加は有益か／Lancet｜CareNet.com&nbsp;&nbsp;CareNet.com",
+      "sources": [
+        {
+          "name": "CareNet.com",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PNDVScVp0TkJQYW0yMW05dVN0WXhGQmZqa2c0czQ2NkpLOGUxdHFlRlI5OEVoX3FBREpFWk5KYlNzcmxCUWdrWXhJWVdsNXNCYzhuNVVSbUdnek5nWDFv?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "227769b65ae9",
+      "title": "禁煙を支援する無料ツールをもっとご紹介します。 - Vietnam.vn",
+      "published": "2026-12-30T12:12:29+00:00",
+      "summary": "禁煙を支援する無料ツールをもっとご紹介します。&nbsp;&nbsp;Vietnam.vnバクマイ病院の専門家によると、一連のがんはタバコの煙と関連している。&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBieWhrWWw4ME5mOUk1QVoyWmJFMUZ5Z0pUeDZJcXFKOWszMWNFbE1LR1Q4bHIzUVFhWnRDNDdVUUd1ZXRlcC1kdXFYMG9WTXV0eGZxNTR5WFI2Sm9pR0V3aFRrNURuUVpoNlNIWjc2TndwUDBUN05nR2s5RDE?oc=5"
+        }
+      ]
+    },
+    {
       "id": "3de936d892fb",
       "title": "沈黙の臓器「肝臓」からのSOSは『皮膚・口臭・お腹』に表れる？ 手遅れになる前に気付く“7つのサイン”(メディカルドック)",
       "published": "2026-12-30T09:00:23+00:00",
@@ -150,6 +558,18 @@
       ]
     },
     {
+      "id": "c1b5a796804c",
+      "title": "クエソンチュン村は、デング熱の予防のため、蚊の幼虫と蛹の駆除活動を強化している。 - Vietnam.vn",
+      "published": "2026-12-30T04:10:01+00:00",
+      "summary": "クエソンチュン村は、デング熱の予防のため、蚊の幼虫と蛹の駆除活動を強化している。&nbsp;&nbsp;Vietnam.vn高熱が続くこの少年は、家族に伝染する病気のため、重篤な状態にある。&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcWRTcnMwcE0zSkluWUVzOXFaRlNjWTN6OGFVNDlmajZnWk8ycThrMzRoNms2bkh0NzVHZW9meTE2RENWcVlNRjBiYlJDR1JrQWFWeEZMd2RyVnJFdUJFNFBCTl9RWG9NY0lGZFpvLTh1cWVqc1g3a0xKaElpRGRHaVMtUFFQN3JnbFJaU01BYTkzUjhueHdfUUVQR2JqeTZlemh2ZURn?oc=5"
+        }
+      ]
+    },
+    {
       "id": "4520e7a32411",
       "title": "【闘病】「自分のために誰かが亡くなるのを待つ」ドナー待ち8カ月…『円錐角膜』で角膜移植へ(メディカルドック)",
       "published": "2026-12-30T02:03:22+00:00",
@@ -170,6 +590,78 @@
         {
           "name": "Yahoo! Japan Science",
           "link": "https://news.yahoo.co.jp/articles/0afa9f0ba40d00ffc34cc6534958b0ee33feda14?source=rss"
+        }
+      ]
+    },
+    {
+      "id": "91316bc31958",
+      "title": "感染症に負けないカラダとココロ＝日常ケア編　年末年始はマスク携帯を｜四国新聞WEB朝刊 - 四国新聞",
+      "published": "2026-12-30T00:00:34+00:00",
+      "summary": "感染症に負けないカラダとココロ＝日常ケア編 年末年始はマスク携帯を｜四国新聞WEB朝刊&nbsp;&nbsp;四国新聞Google ニュースで見出しと意見をもっと見る",
+      "sources": [
+        {
+          "name": "四国新聞",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA5RXRfU3hSdm9qbHdqR0FCS1ZOOEhnUVJYenlZckVRWUIzcklsV1dxM3BRTlllZzZnYllVY0dGZmpSdDRNWXZzR19mVlBhSVJ0RUowOFVpVjQ3YzlTSllsR1lTVTZubVFVenRYUnpSQTNXVkgxa3I40gF8QVVfeXFMTVNlcEZ4dnZYbjNyY0owejhZNThoZkRtVEJjYU5MVUUyVGctTkxLQnltREZiZ3BDVFFUS3hXeEgxTnlEb082WURQNF9TVzd3LTBQMmppQS1oS0F1di1SYThiTEdYZmU2TkpvY0ZTclRQQkh1U1Btc0Rua1JJSg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "f3d0c833021a",
+      "title": "糖尿病だと歯の治療後に治りにくいのはなぜ？ 新潟大学がラットと細胞で研究 - にいがた経済新聞",
+      "published": "2026-12-29T23:00:12+00:00",
+      "summary": "糖尿病だと歯の治療後に治りにくいのはなぜ？ 新潟大学がラットと細胞で研究&nbsp;&nbsp;にいがた経済新聞",
+      "sources": [
+        {
+          "name": "にいがた経済新聞",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5VT1BmbXJUOGR5QjJnalJZTmltMWoxN0lNYmhYUlZ1UW5VVTFCSXJLMUJFcUtNczAwMWZzRV9Ja3VRS2hH?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "722f73f7f303",
+      "title": "幼少期の感染と抗生物質が大腸がんのリスクに？【時流◆特定の腸内細菌が大腸がんを引き起こす】 - m3.com",
+      "published": "2026-12-29T21:01:38+00:00",
+      "summary": "幼少期の感染と抗生物質が大腸がんのリスクに？【時流◆特定の腸内細菌が大腸がんを引き起こす】&nbsp;&nbsp;m3.com",
+      "sources": [
+        {
+          "name": "m3.com",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ieDZuZVdoNUs0R2c4cWpOYjZPV2M2UUg1TWI2d3lwMlEzSHc3bkY3ZnBVOGlkdVpYbkNKbGpvazZmTDJEd2V1eFhWNVdUX0RMTEE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "8b273052cabb",
+      "title": "世界の高血圧、約３分の２が未治療・管理不良 ７０カ国・６７万人超の血圧調査 - 読売新聞",
+      "published": "2026-12-29T20:00:00+00:00",
+      "summary": "世界の高血圧、約３分の２が未治療・管理不良 ７０カ国・６７万人超の血圧調査&nbsp;&nbsp;読売新聞",
+      "sources": [
+        {
+          "name": "読売新聞",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMMDBWQ3JILXZTUm11UF9LT29QSHFzQXhWakIzdnUwOUNhRk1SVjlZb2toYmIzSlNzcUh0c25tUmViTGlMd2JMUGNNcDJPZUNnRVVoTXh5RkNmNnl6aWROb2U2MVhMc1l6NWxJcVh3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "f2ef661a01fc",
+      "title": "歯の喪失は認知症の重要なリスク因子か――日本の高齢者約4万7,000人を追跡｜CareNet.com - CareNet.com",
+      "published": "2026-12-29T19:00:00+00:00",
+      "summary": "歯の喪失は認知症の重要なリスク因子か――日本の高齢者約4万7,000人を追跡｜CareNet.com&nbsp;&nbsp;CareNet.com",
+      "sources": [
+        {
+          "name": "CareNet.com",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zcUtERk0ydkJRRkdmVUlseWhaNVdMTUxrNTgwdUZZR3NtSmlaZVZvYWN5VGVrYUk0Q0ZWV0I5Q0Z1TEQybGZ4ZTZVQ3F1RE55LTc4V2dXd2RLNjg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "06d8ea78b14f",
+      "title": "重症外傷患者の人工呼吸器関連肺炎、抗菌薬で予防できるか？｜CareNet.com - CareNet.com",
+      "published": "2026-12-29T19:00:00+00:00",
+      "summary": "重症外傷患者の人工呼吸器関連肺炎、抗菌薬で予防できるか？｜CareNet.com&nbsp;&nbsp;CareNet.com",
+      "sources": [
+        {
+          "name": "CareNet.com",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzQzgybC1HazdtRHI0NExsclV1eVUtSTNOREllVEtPSzJfRFVJdkd3OVZadlp0T2tYeG1MYmJ1MS1weVJBYVc2V0xwR1BrTXp3YW5VMFN3bDFxNURsRDFv?oc=5"
         }
       ]
     },
@@ -210,6 +702,18 @@
       ]
     },
     {
+      "id": "50dd7c462e97",
+      "title": "末端型メラノーマへの有効性は「追加データを検証する必要あり」【時流◆“がんワクチン”への評価と課題】 - m3.com",
+      "published": "2026-12-29T03:04:41+00:00",
+      "summary": "末端型メラノーマへの有効性は「追加データを検証する必要あり」【時流◆“がんワクチン”への評価と課題】&nbsp;&nbsp;m3.com",
+      "sources": [
+        {
+          "name": "m3.com",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51dHNvamxhRkJWRTNneHhEYlNCTGhORkl6eGtZZktGd1dwd29HVnpuSXZyc1hKTElGMVpnTk9VbjY2STJNZGxvZUFBRUQ2OGJZZkE?oc=5"
+        }
+      ]
+    },
+    {
       "id": "ddfd46f76d65",
       "title": "【闘病】「ステージ0だから大丈夫だね」が寂しかった…右乳房を全摘した『非浸潤性乳管がん』(メディカルドック)",
       "published": "2026-12-29T02:03:27+00:00",
@@ -222,6 +726,42 @@
       ]
     },
     {
+      "id": "c1f1b6d4f54b",
+      "title": "トランスポーター研究の先に食品成分の記憶力向上作用を発見金沢大学薬学系 分子薬物治療学研究室 教授 加藤将夫氏 - 医薬通信社",
+      "published": "2026-12-29T00:17:16+00:00",
+      "summary": "トランスポーター研究の先に食品成分の記憶力向上作用を発見金沢大学薬学系 分子薬物治療学研究室 教授 加藤将夫氏&nbsp;&nbsp;医薬通信社",
+      "sources": [
+        {
+          "name": "医薬通信社",
+          "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPcXh5eXZTaFBFdlAzTkxFZzRMOUJFREQ3TldBcTZjM0U5QXk5OVdzRGZLd2owakx0QW8tak1hd1JZRmVScHdhdUktUm1MakFXUTVHcDNZYTNyMWZMaUVuWjZWUlROSFQ1MzZqYnp5NVhBUlR6VjFsU3h3MmRPMzg0SDFwYlRvR3BaWmNnWFk2djcxUVBJTzlBTjJoSEFSc3l3Y2NBdGd1bVlLZzY1VThraFJBa2h0UkNtd2J0N1NxcWJ2Zzl5WnpGWGFVaG1qcGtUOTF2U0VFd1JUbms3cjUxbnFYY09EdS1jcFltV2hsdVY2QkZpRGc5aGd3OFdEeU5fbV9qYlMyZjlfQjZXX19aUWhfWnA0WlAyTk9mWXhrMWt2VHdDandCQzZRSHVkejZwYlhxNVFwbmtDWUhXdjU3Qk14NV90dzJycjdOQjBteHppSXV6VmUtZFZR?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "b74c72d225df",
+      "title": "市場動向：GLP-1系肥満治療薬は老化を遅らせる可能性がある、研究が示唆 - Moomoo",
+      "published": "2026-12-29T00:00:11+00:00",
+      "summary": "市場動向：GLP-1系肥満治療薬は老化を遅らせる可能性がある、研究が示唆&nbsp;&nbsp;Moomoo更年期世代の体で、何が起きるのか。GLP-1製剤をめぐる最新研究【ヴォーグなお悩み外来】&nbsp;&nbsp;Vogue JapanGLP-1薬で脂肪を減らして筋肉は維持する「質の高い減量」の鉄則&nbsp;&nbsp;ナショナルジオグラフィック日本版マンジャロは“若返り薬”なのか？ 2026年の最新研究で分かったこと【ヴォーグなお悩み外来】&nbsp;&nbsp;Vogue Japan",
+      "sources": [
+        {
+          "name": "Moomoo",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbE1idVR2dnVoanBhNE01UzAteFBqMUpaekxIVXRkSnpjLWtvcHAyZUtEV1JXbTRDYkhsNXRUNDA1LVQ5S1U4RmkwZjFRaWNhZHQzSnUxT2IweTFyLU5kRFdTNEZRQ29LVy05QndPVFRoV2dVU29qamMwX0YzaVJJMURSUGxvRVFPaExrendZcWxWRF9PMjk1MDU5SDJHNlJUbHJ3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "26fa0303f1c4",
+      "title": "精神科医の中にもあった｢病気への偏見｣…《統合失調症の母》と自身の《うつ･摂食障害》を受け入れ､57歳で見つけた使命 - 東洋経済オンライン",
+      "published": "2026-12-28T23:00:00+00:00",
+      "summary": "精神科医の中にもあった｢病気への偏見｣…《統合失調症の母》と自身の《うつ･摂食障害》を受け入れ､57歳で見つけた使命&nbsp;&nbsp;東洋経済オンラインGoogle ニュースで見出しと意見をもっと見る",
+      "sources": [
+        {
+          "name": "東洋経済オンライン",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBadVB4SkRaMElPNkxxdG14Sk9nOWhhNEJmLXA4UGk1NFVPbmN1ejg1RC1JU0tDQTFQR2dhMHl0QU5Wc2dUZ3NVd2tETktjTkVUbDRDaEhFUFhCWkE?oc=5"
+        }
+      ]
+    },
+    {
       "id": "0e3eb344fceb",
       "title": "「死骸は粉状?バラバラ?食べられた跡は?」死んだ虫の状況から効果的な掃除法を…【大掃除】(RSK山陽放送)",
       "published": "2026-12-28T21:00:35+00:00",
@@ -230,6 +770,30 @@
         {
           "name": "Yahoo! Japan Science",
           "link": "https://news.yahoo.co.jp/articles/80a8d43a8fcdd9164e72d387bf2ca8b567a43710?source=rss"
+        }
+      ]
+    },
+    {
+      "id": "d39d58ea25ba",
+      "title": "口腔がん患者、術前の骨格筋量低値が予後不良と関連 - CareNet.com",
+      "published": "2026-12-28T19:00:00+00:00",
+      "summary": "口腔がん患者、術前の骨格筋量低値が予後不良と関連&nbsp;&nbsp;CareNet.com",
+      "sources": [
+        {
+          "name": "CareNet.com",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zbmR2TUZuWFo5UllEamFVdGc4SUlhVnIzeTA2Zml1RndJLUNkMUZDclR4dUp3cnhHRVAzcm0xQnBmZVFiRGJJMklrOHhlZF90UEdscktKS3l3dFU?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "b6f71b1f45ed",
+      "title": "わが国初の進行性骨化性線維異形成症に対する治療薬／IPSEN｜CareNet.com - CareNet.com",
+      "published": "2026-12-28T19:00:00+00:00",
+      "summary": "わが国初の進行性骨化性線維異形成症に対する治療薬／IPSEN｜CareNet.com&nbsp;&nbsp;CareNet.com",
+      "sources": [
+        {
+          "name": "CareNet.com",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jR0RYWEhuQkdOcTgwUU52WEtHUzM0cmkwamtFZFNRLXFpbzk5TG5OdTNyVElEal9uaHk4bWk2SUlrRGFQSjFpSVQ2Tks5dHQ1N093Ry1DQlc2bDNJY0sw?oc=5"
         }
       ]
     },
@@ -266,6 +830,90 @@
         {
           "name": "Yahoo! Japan Science",
           "link": "https://news.yahoo.co.jp/articles/07b6e09d093addfb5ad8349d700ae05faca26be1?source=rss"
+        }
+      ]
+    },
+    {
+      "id": "867d95beb05a",
+      "title": "寒い時期には、過去にRSウイルスに感染したことのある子供でも再感染する可能性があるため、保護者は油断してはいけません。 - Vietnam.vn",
+      "published": "2026-12-28T03:03:54+00:00",
+      "summary": "寒い時期には、過去にRSウイルスに感染したことのある子供でも再感染する可能性があるため、保護者は油断してはいけません。&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNczkxLWdldnAyNWJLMGZhRU9DaGtsUTJ4YTF5cmxxZnR6MnhXRTVPWS1yZVcxQ2Nxd1ZnNHVNN0tkekprX1hVMF9WYU1iNkxxSjEwZ0c1V0U0d24xSHJpZmJnZHc1aFBPUnptclQxelphbjh1R3BHeC1uMkhFU3k5VU0wc01tR0hMVGJVdTNBa0c3UjM3Z1p5aQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "f355fe006e89",
+      "title": "「健康診断で難病の疑い」「薬は1回2万〜3万円」35歳で人生急転…でも前向きな2児の母が語る“病気の完治”ではない今の目標 - Yahoo!ニュース",
+      "published": "2026-12-27T21:30:41+00:00",
+      "summary": "「健康診断で難病の疑い」「薬は1回2万〜3万円」35歳で人生急転…でも前向きな2児の母が語る“病気の完治”ではない今の目標&nbsp;&nbsp;Yahoo!ニュースGoogle ニュースで見出しと意見をもっと見る",
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcUdwLUZoTmJQcHczZ1hoYkstaEFLNUVYMkE4TVg4dWl6SGMxb3hQME1KOW9DVWh6aEJOZnJKNE1Od2haNFJGRTNkc0I2U2txSGZ5dFFMSV93dnVYOFRPSEdhdUxEdEtzbFJ4LWJwZUJ3UG5SUEZkeWNMMjRxbEJHaWQ3UE40cmZC?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "612818234dc8",
+      "title": "進行した大腸がんで闘病したり、亡くなったりするのを避けるには、毎年の便潜血検査に内視鏡検査…利用できる医療体制はあるのだから - 読売新聞",
+      "published": "2026-12-27T20:00:00+00:00",
+      "summary": "進行した大腸がんで闘病したり、亡くなったりするのを避けるには、毎年の便潜血検査に内視鏡検査…利用できる医療体制はあるのだから&nbsp;&nbsp;読売新聞Google ニュースで見出しと意見をもっと見る",
+      "sources": [
+        {
+          "name": "読売新聞",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12MXI3MkNhMHdMbE94dEV2cUFjZklVdkNEUGFuVnVXT0pOWDZQTmpCSDJ6cFRhaHpRT1dnRURUZmV1NWUzb3dOQTM2MngxVmlwaGw1NmRDaHJEN09oZW95V2FiMXBNN1dtXzFoT0hB?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "01672465a74a",
+      "title": "乳房再建時、抗菌薬3剤による局所洗浄でインプラント抜去が減少／Lancet｜CareNet.com - CareNet.com",
+      "published": "2026-12-27T19:00:00+00:00",
+      "summary": "乳房再建時、抗菌薬3剤による局所洗浄でインプラント抜去が減少／Lancet｜CareNet.com&nbsp;&nbsp;CareNet.com",
+      "sources": [
+        {
+          "name": "CareNet.com",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wOTZmdXBtajFHQWhtV1N6ek1PRFFwMC16b0pkWklkWEZfX0o2XzI5NGZsRnVUZmlaVDdlSExLSjhrSkM0X1U1dkVta2lOTVJHd2NkQ2dWd3VYUWlUUm53?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c2ce97db62e6",
+      "title": "【主張】おたふくかぜワクチン 定期接種の円滑開始に万全期せ - 公明党",
+      "published": "2026-12-26T08:00:00+00:00",
+      "summary": "【主張】おたふくかぜワクチン 定期接種の円滑開始に万全期せ&nbsp;&nbsp;公明党Google ニュースで見出しと意見をもっと見る",
+      "sources": [
+        {
+          "name": "公明党",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wUjBpUThJWVAzVVlFX2QyTlpDeUhPT3FYei1KakxfMnVUd0xZSGdRUlY5RGc1Y05OZzExVUloN2RXajRteHJfdXB5VXJ4RzcyaFFqeg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "41f2c9ec4ead",
+      "title": "寝る子の海馬は大きかった━━世界的睡眠学者に聞いた「天才育ての基本極意」 - Forbes JAPAN",
+      "published": "2026-12-26T06:15:00+00:00",
+      "summary": "寝る子の海馬は大きかった━━世界的睡眠学者に聞いた「天才育ての基本極意」&nbsp;&nbsp;Forbes JAPAN大谷翔平は10時間睡眠、成功者はよく眠る。ヒットシリーズ小説家が取材した「眠りの極意」&nbsp;&nbsp;Forbes JAPAN年末年始は“正しい眠り”を取り戻すチャンス！柳沢正史･筑波大学教授が教える 「本来必要な睡眠時間」を4日間で知る方法&nbsp;&nbsp;Yahoo!ニュース｢健康のために早起きする｣は大間違い…睡眠専門医が寝酒と同じくらい｢やめてほしい｣という睡眠を削る習慣&nbsp;&nbsp;PRESIDENT Online（プレジデントオンライン）年末年始こそ見直したい｢睡眠｣の怖さ たった1晩の寝不足で肥満･糖尿病リスク増…北欧流《寝るだけじゃない回復法》&nbsp;&nbsp;東洋経済オンライン",
+      "sources": [
+        {
+          "name": "Forbes JAPAN",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lUXNjVE9CN3NrS21yZjkwajEwR3ZUQm4zOG9MWmVzRmxaQ1pkazg4RTVBbVNodzV5ejVsd2NyaFcyWnE2RnFrSXVUSGtRci1DaHc1dFB0TjdHdw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "5d31e98d4243",
+      "title": "【闘病】おたふく風邪だと思った頬の腫れ 正体は咬筋に発生した希少がん『滑膜肉腫』（メディカルドック） - Yahoo!ニュース",
+      "published": "2026-12-26T02:00:12+00:00",
+      "summary": "【闘病】おたふく風邪だと思った頬の腫れ 正体は咬筋に発生した希少がん『滑膜肉腫』（メディカルドック）&nbsp;&nbsp;Yahoo!ニュース",
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2Q2JzcjJiY3N4blNUQXFSQ1hKX3VhZnhTZ1NfNlNRa2VES3MyLVJRVUtHMHB1RTJ5STJicFlDUjlQSU9hMmM1MzF3cW52S0JReklGNmNSajVYRDA5NlQtbEpyNUpTQmFHeThJN2lacGZVakdaNVVSVWU5dWs4UFU?oc=5"
         }
       ]
     }

@@ -41,13 +41,43 @@ last_modified_at: 2027-01-01
 
 ## 関連ニュース（50 件）
 
-### [【闘病】閉経10年後の不正出血の正体は『子宮体がん』と『卵巣がん』、2つのがんだった(メディカルドック)](https://news.yahoo.co.jp/articles/f6d8a79f15953270e0edf03416ccbed94328deb1?source=rss)
+### [「絶対にやめて」15歳から電子タバコ吸った22歳の女性「肺がんで余命18カ月…」血を吐き判明した実態（ウィメンズヘルス）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9QZ3JJdmdBLVFXQUNrWEFrcEIza1NCQzhnV2ZDWkVIbDNoN1hXSUg3Xy15bWkxd2JEam1YMEhrWV9iaEI1cFo2NmRfZE1YNDJkaWRqal9wR3RzRFVnVWFDUF9vbldtQ1MzR0ZrS2NwWENqWUJrWDRlZFJQTVZRT3M?oc=5)
+
+2027-01-01 <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「肺がん」→ 予測適応症「small cell lung carcinoma」（L5）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9QZ3JJdmdBLVFXQUNrWEFrcEIza1NCQzhnV2ZDWkVIbDNoN1hXSUg3Xy15bWkxd2JEam1YMEhrWV9iaEI1cFo2NmRfZE1YNDJkaWRqal9wR3RzRFVnVWFDUF9vbldtQ1MzR0ZrS2NwWENqWUJrWDRlZFJQTVZRT3M?oc=5)
+
+---
+
+### [今年は「一緒に行こう」と言おう 2027年のはじまりに コラム：両側乳がんになりました - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5yY1dNMWN3ZGVIcDYxNUhiRUpjR2ppbGJXUVk5cVhYaDRoak1TTlJaeExkaEVBR3lWbmFPUHZBSWo5N1hGZHZIQXJVTWFYa2d2cVpMeW1GSFdOUi1iODZ0a3ZaVzZQOHNQY2NRTGpB?oc=5)
+
+2027-01-01 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5yY1dNMWN3ZGVIcDYxNUhiRUpjR2ppbGJXUVk5cVhYaDRoak1TTlJaeExkaEVBR3lWbmFPUHZBSWo5N1hGZHZIQXJVTWFYa2d2cVpMeW1GSFdOUi1iODZ0a3ZaVzZQOHNQY2NRTGpB?oc=5)
+
+---
+
+### [【闘病】閉経10年後の不正出血の正体は『子宮体がん』と『卵巣がん』、2つのがんだった（メディカルドック）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeTJxYmMtaEFDeTcwRl9fVTJpNlhuTk5tNWdnVlhjVzNUMVo2TG5kZWI0Q2NtUEo5aFYxaW13WjNUVDhISEJKSTg3Q1VPUFRRUWVqYWtUaWlsNGpQc0hnSXBuOGtCS1RhQ0drTGZ3eUd0QjRfTXRvX1Q0TTF6ZW4zMk1WaFBYa3NP?oc=5)
 
 2027-01-01 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">卵巣がん</span>
 
 <span class="news-basis">対応：「卵巣がん」→ 既存の適応症</span>
 
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/f6d8a79f15953270e0edf03416ccbed94328deb1?source=rss)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeTJxYmMtaEFDeTcwRl9fVTJpNlhuTk5tNWdnVlhjVzNUMVo2TG5kZWI0Q2NtUEo5aFYxaW13WjNUVDhISEJKSTg3Q1VPUFRRUWVqYWtUaWlsNGpQc0hnSXBuOGtCS1RhQ0drTGZ3eUd0QjRfTXRvX1Q0TTF6ZW4zMk1WaFBYa3NP?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/f6d8a79f15953270e0edf03416ccbed94328deb1?source=rss)
+
+---
+
+### [【画像】【闘病】市販薬でしのいだ「むくみとダルさ」は『急性白血病』 新人看護師を襲った異変 6/8](https://news.google.com/rss/articles/CBMifEFVX3lxTE9GRWRtQlBvVUotbC1MazZFejV6ZU90amlrMXVXQjlCMWJSN2VpYmhRcjZHVDJoemZKNmFLR0huLXFoWjJaeXlBbFd0TnVUc0Mzd0xsanNLTU9YbzJGRzItUFp4NTU2U1VvVDBJQ2dERm91YnI2VkxHcGZsMmk?oc=5)
+
+2027-01-01 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L5）</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE9GRWRtQlBvVUotbC1MazZFejV6ZU90amlrMXVXQjlCMWJSN2VpYmhRcjZHVDJoemZKNmFLR0huLXFoWjJaeXlBbFd0TnVUc0Mzd0xsanNLTU9YbzJGRzItUFp4NTU2U1VvVDBJQ2dERm91YnI2VkxHcGZsMmk?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTFBhUWdwa0JRbWw5Tjh3SHdKcjBmbDQ2NGdndngxVU1kYjRGX2VUYmttLWVpTXViaElGcXB5SVhRZF94Q2toZjFuNkdjWWMyLWFXbFBWOXhBR2FIMFZ1Y0U5dTh5MkotM2Zqc0NFUTE4SnN3Und1b1l0MUl5aGs?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE1ZTW9VQlo0b3FjUkMwYUVNNjZtSkVybWJlcUktYmFkZkZBQUhpZGI0Y0V1MkNoRExYcDkzb2l4TWRzWkh6VG9XVS1GRFJhMzVrZ1BPMEU0Ry16aDRmSWpBcE5jNHJsZWNQT25MSGxZQU5SOFloa3o3enQ5UTY?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMieEFVX3lxTE9IRWhKeVppM1JzMGxpbkg2eGZ0U0t6TUg3UkpqVlVWR2tUVnZIVW9OTVkwbUZ1cGFzdXBzYjd5ckxrOEtZYUliQlRRWDRxMkQ0Z0xKS1ZKMzhWc1ZlaDhrVDg5VzNlcS1tVks4UGZOd0dyclNLOGYwUQ?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE1uWWk1WkZhNUlOaG9vMXBEVm03S2RHN2RteGhhYlZjcVFZejk5cTMyM2hYZ1hxbU9UNGE0dnBNNHZsckMwOHl5eVpibHFNQk1VenpYeUdkY1VGMnFnc0hDUllwU3VScXlRZ1dhR1cxU3pmRGNzQ2o2TWxEZmc?oc=5)
 
 ---
 
@@ -123,7 +153,7 @@ last_modified_at: 2027-01-01
 
 ### [USRの議員Emanuel Ungureanu氏は、白血病の子どもたちを対象とした免疫療法を補助対象医薬品リストに含めることを支持している](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRWZJV2lZbGdGSlo4TUJUVFY1TWIyOHQyNEtQVUw4MklzbVJSTnZ4bjNTb0JkUEQ2SDRwRVFONkpVTUN3RmxHVTVCVlRIZG1aeTNlUkU3d2pyRzFVMEYxYVdyNktPLUpZeml3UV9XYWM3bVBDM2dKOVlzTDdubE1FeGY0X3NQSlJnS0xUNHdoNVNtcGRYaDhITHcxSjd6VW14VG1Gbm1VSUZVWkZUd2syY3M3aU1KSmFpX0RYUDlHdkY5UQ?oc=5)
 
-2026-12-30 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">白血病</span>
+2026-12-30 <span class="news-indication-tag">白血病</span>
 
 <span class="news-basis">対応：「白血病」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L5）</span>
 
@@ -508,36 +538,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [WEBザテレビジョン](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PSm1KU1pGVkptZmhtbENSb1J4Q2s5YzBWU24zaDRIN3FncFZQbThkbXA5MnZXNktEci1KcElYdDVWV0ZWV0NWN19Tc3c1YkhPM3hQZVlJZVVJdw?oc=5)
-
----
-
-### [肺がんは、心臓を圧迫する危険な合併症を静かに引き起こすことがある。](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTUszY0ZKNVM5MFc0ZlZRSnFHZkJCYkNxOGtIdUVNZEN1Y2V4V3BmSjVjdUd5ZUtNM1c5MUZvcHZSS1RQSHpIMGl6T1ZEaUN1R0JHT2lyOExpTGZSS1FuTElZTGM3UC00VzFFS0FndENVMERMN0c1NTdXV093VTVIU2tvcjRiVGJXbWRn?oc=5)
-
-2026-12-27 <span class="news-indication-tag">肺がん</span>
-
-<span class="news-basis">対応：「肺がん」→ 予測適応症「small cell lung carcinoma」（L5）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTUszY0ZKNVM5MFc0ZlZRSnFHZkJCYkNxOGtIdUVNZEN1Y2V4V3BmSjVjdUd5ZUtNM1c5MUZvcHZSS1RQSHpIMGl6T1ZEaUN1R0JHT2lyOExpTGZSS1FuTElZTGM3UC00VzFFS0FndENVMERMN0c1NTdXV093VTVIU2tvcjRiVGJXbWRn?oc=5)
-
----
-
-### [【闘病】半年以上続いた微熱と倦怠感の正体は『急性リンパ性白血病』…骨髄移植を経た現在(メディカルドック)](https://news.yahoo.co.jp/articles/9b5a523199143d72ec97bdcad16ca05b6217bb8c?source=rss)
-
-2026-12-27 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L5）</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/9b5a523199143d72ec97bdcad16ca05b6217bb8c?source=rss)
-
----
-
-### [血液がん治療薬の世界市場（2026年～2032年）、市場規模（標的療法、化学療法、免疫療法、その他）・分析レポートを発表](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9BYlFncU5oSmFkd3dvbXhTV2ZKcTlVRWI5QVV2VGVUYUw1TTB2c1RERFR2MlFCbjhMSlNXOGVZX1A3QmZtUU1v?oc=5)
-
-2026-12-27 <span class="news-indication-tag">血液がん</span>
-
-<span class="news-basis">対応：「血液がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L5）</span>
-
-出典: [Newscast.jp](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9BYlFncU5oSmFkd3dvbXhTV2ZKcTlVRWI5QVV2VGVUYUw1TTB2c1RERFR2MlFCbjhMSlNXOGVZX1A3QmZtUU1v?oc=5)
 
 ---
 

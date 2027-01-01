@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "マイスリー錠１０ｍｇ（選） に関する健康ニュース。予測適応症 2 件。"
 permalink: /news/zolpidem/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # マイスリー錠１０ｍｇ（選） 関連ニュース
@@ -36,6 +36,46 @@ last_modified_at: 2026-12-31
 
 ## 関連ニュース（50 件）
 
+### [画像48 / 53＞「統合失調症患者に起きているかもしれない世界」とは？幻覚と妄想に苦しむ〝患者の部屋〟をイベントで再現](https://news.google.com/rss/articles/CBMibkFVX3lxTE1yMFhfamZYRjRGcnpZaUpNMGN1ckIxSlA1NDVPTy1EcURYS2hxZHJxWVUzbmhXOHdDc2tZOFlCNGNzYnNXckg3QVgyUWRPbktia2gzaVM0NVMwXzU3NXBpRHJ0RS12WWF6YUpmRjlR?oc=5)
+
+2027-01-01 <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1yMFhfamZYRjRGcnpZaUpNMGN1ckIxSlA1NDVPTy1EcURYS2hxZHJxWVUzbmhXOHdDc2tZOFlCNGNzYnNXckg3QVgyUWRPbktia2gzaVM0NVMwXzU3NXBpRHJ0RS12WWF6YUpmRjlR?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1zSDI0dWVZM1dINkFqU0hRMngyczdTdC1ROXptRXprMXM3TEYxVGZrSDFmYUdxN2VEcXQySVcwbksxQWx0OURNNWx0LXNNTGEwcXhnbjFxbFF0N1ZzMHVkaWpHb1NRNUdvWGpQdkF3?oc=5)
+
+---
+
+### [画像90 / 92＞統合失調症で60年以上入院している患者が初めて発した言葉に衝撃。「目も耳も体も家族も…私には何もない」／ナース漫画](https://news.google.com/rss/articles/CBMibkFVX3lxTE9lYVFBekVXeWNDelhFUkZhOVR6Vm9zZVJxc2RCZURxbW43V2I3RS1zeTFobU1QQ3FkOHlqdFZpYXlYTkFWbFJMT2VzZUZEZ0x6WTZCXzlrVVdDbENwUkNTd056N0RzOExTSWR4aFdR?oc=5)
+
+2026-12-31 <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9lYVFBekVXeWNDelhFUkZhOVR6Vm9zZVJxc2RCZURxbW43V2I3RS1zeTFobU1QQ3FkOHlqdFZpYXlYTkFWbFJMT2VzZUZEZ0x6WTZCXzlrVVdDbENwUkNTd056N0RzOExTSWR4aFdR?oc=5)
+
+---
+
+### [画像46 / 53＞「統合失調症患者に起きているかもしれない世界」とは？幻覚と妄想に苦しむ〝患者の部屋〟をイベントで再現](https://news.google.com/rss/articles/CBMibkFVX3lxTFBpdEZnQ2NSMkZ1QklwWXBWb05mY3h4a3VzeU5KT2wybTJaN1p6UWJFNjItcmFVWkJVY2gyY0NNVzNTUGpsWkNzblg2dmFKYjBDQ3c1a0daNl9yc05wMkVfZ1d4NTBiTEhWdDhQS2Rn?oc=5)
+
+2026-12-31 <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBpdEZnQ2NSMkZ1QklwWXBWb05mY3h4a3VzeU5KT2wybTJaN1p6UWJFNjItcmFVWkJVY2gyY0NNVzNTUGpsWkNzblg2dmFKYjBDQ3c1a0daNl9yc05wMkVfZ1d4NTBiTEhWdDhQS2Rn?oc=5)
+
+---
+
+### [画像14 / 32＞「統合失調症患者に起きているかもしれない世界」を追体験できる完全没入型イベントが、2024年10/12～14に東京タワーで開催](https://news.google.com/rss/articles/CBMibkFVX3lxTE14YTJZSEMtbFlWaTFUd1BPNkpRZzY5S1Jqb1pHWXc0cmpHSldWaW11ZmxjNzl5X042aTVUTjg3LUtJYUdfZXkyRVZ6b0g1RTlrRU9NTml4V3hjdzJXeXZVTTNTMmIyTDBlMFhzQ3hn?oc=5)
+
+2026-12-31 <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE14YTJZSEMtbFlWaTFUd1BPNkpRZzY5S1Jqb1pHWXc0cmpHSldWaW11ZmxjNzl5X042aTVUTjg3LUtJYUdfZXkyRVZ6b0g1RTlrRU9NTml4V3hjdzJXeXZVTTNTMmIyTDBlMFhzQ3hn?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1uV0plQkRtWll1NjFzZmlXQ0dFTE9peUo0NzByM3B5NHpUSXJ4LTZPelN2VC1aeDZPYmJCUHZMV2xqZ0Y0Mmd4SHFkaFBYeklyOXFpZ2VkUGJYaTJ3UndoTzhYb0V3d1pCYThOaF9B?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBpdlVTQWJnZkdWb0FIUDBFSENGazlWSWtzbXc2d20tRDNENlFOSEpLMUIySlpHMzladnkweU4yTU9RN1dXMmY2cjNYZjBjNjJTVkU2VVJuNWZNUGc3ajFCQTF3Ti1fTXByTjhMdzhn?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9DdC16T3JtMkk3elpfLUctM3dDcjBZS0hpOTc3cWRra0pHLVZ2UFltdF9hWUpkNWZMVnFyT21EblZuSXdvZEVLX2ZXSFVYd1hPMVg5dThBSTUtN202UFpHd0lKdVhHajVtbFFmbWF3?oc=5)
+
+---
+
 ### [統合失調症を60年以上患う女性。唯一繰り返す言葉に、薬や治療の及ばない絶望を知る…／ナース漫画](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NM2p2S3BJR01ZaEE1VENUNV9Yem9yRmszeVNEcTJWUE5VV1NFNVJUd1B5eFotWDlMYXhJRmR4VENGdDgtZ19zZTVIQ0l4dmJydktCdDNR0gFbQVVfeXFMTWdKNWZ1aGdqQXBaa1NmSUtTejNZS2RJemFEMFRqN1pTYzZ0Y28xXzZqZmdBWUNBS1ZLRzlDZ3FGS01Ob0tZTVBJNnRyZlVFcHBkd0ptdFhBdHVDcw?oc=5)
 
 2026-12-31 <span class="news-indication-tag">統合失調症</span>
@@ -46,6 +86,16 @@ last_modified_at: 2026-12-31
 
 ---
 
+### [画像4 / 10＞「あんたは本当の子じゃない」8歳娘が担った親の介護…統合失調症の母とヤングケアラーの壮絶な日々【作者に聞く】](https://news.google.com/rss/articles/CBMibkFVX3lxTE05a1ZqNzlyY2VnT2g4SlQyWkJ4a1Q0cjRKRmlwa0ZJMmJ6ZUlIeFBIVm5raENFMjhEZnlXUUxjUVM4eUhUS19VM3ZvYW96UHFwX1FMWWRKZnRsMTRYb09Nci1iYlZTbEhMbGlwSUtR?oc=5)
+
+2026-12-31 <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
+
+出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE05a1ZqNzlyY2VnT2g4SlQyWkJ4a1Q0cjRKRmlwa0ZJMmJ6ZUlIeFBIVm5raENFMjhEZnlXUUxjUVM4eUhUS19VM3ZvYW96UHFwX1FMWWRKZnRsMTRYb09Nci1iYlZTbEhMbGlwSUtR?oc=5)
+
+---
+
 ### [【岡山大学】大規模データを用いて統合失調症患者さんの肺がん治療の受療率を明らかに～特に、抗がん剤治療を受ける人が少ないことを確認～](https://news.google.com/rss/articles/CBMiUkFVX3lxTE81X2lYOTJJbDYwaTl3VUVHZW5aWnM5RnJDdEdIWDc1RXQzWHRPbnlYdEZ4Ykp2bnZuQnpRc1g1LVBUUjNQMUJRbE92QWRlVC1VSlE?oc=5)
 
 2026-12-30 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">肺がん</span> <span class="news-indication-tag">統合失調症</span>
@@ -53,26 +103,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
 
 出典: [山陽新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE81X2lYOTJJbDYwaTl3VUVHZW5aWnM5RnJDdEdIWDc1RXQzWHRPbnlYdEZ4Ykp2bnZuQnpRc1g1LVBUUjNQMUJRbE92QWRlVC1VSlE?oc=5)
-
----
-
-### [画像24 / 32＞「統合失調症患者に起きているかもしれない世界」を追体験できる完全没入型イベントが、2024年10/12～14に東京タワーで開催](https://news.google.com/rss/articles/CBMibkFVX3lxTFBpdlVTQWJnZkdWb0FIUDBFSENGazlWSWtzbXc2d20tRDNENlFOSEpLMUIySlpHMzladnkweU4yTU9RN1dXMmY2cjNYZjBjNjJTVkU2VVJuNWZNUGc3ajFCQTF3Ti1fTXByTjhMdzhn?oc=5)
-
-2026-12-30 <span class="news-indication-tag">統合失調症</span>
-
-<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFBpdlVTQWJnZkdWb0FIUDBFSENGazlWSWtzbXc2d20tRDNENlFOSEpLMUIySlpHMzladnkweU4yTU9RN1dXMmY2cjNYZjBjNjJTVkU2VVJuNWZNUGc3ajFCQTF3Ti1fTXByTjhMdzhn?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTFA2bWhhUzdOVzdIR05UOHFyN1JEWkpCV3hEanNFYU5VdW81V1gzZ0tvOFYxQ04xTUV3YVZXUG9SVWtKV2U5NXV4cHZpMVl2Vm9kTWVxY3N0eXduamhYSkdKVUtoRTlwdU1VdG03Mkxn?oc=5)
-
----
-
-### [画像39 / 53＞「統合失調症患者に起きているかもしれない世界」とは？幻覚と妄想に苦しむ〝患者の部屋〟をイベントで再現](https://news.google.com/rss/articles/CBMibkFVX3lxTE1zSDI0dWVZM1dINkFqU0hRMngyczdTdC1ROXptRXprMXM3TEYxVGZrSDFmYUdxN2VEcXQySVcwbksxQWx0OURNNWx0LXNNTGEwcXhnbjFxbFF0N1ZzMHVkaWpHb1NRNUdvWGpQdkF3?oc=5)
-
-2026-12-30 <span class="news-indication-tag">統合失調症</span>
-
-<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1zSDI0dWVZM1dINkFqU0hRMngyczdTdC1ROXptRXprMXM3TEYxVGZrSDFmYUdxN2VEcXQySVcwbksxQWx0OURNNWx0LXNNTGEwcXhnbjFxbFF0N1ZzMHVkaWpHb1NRNUdvWGpQdkF3?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE9udm9GSFdMTG5RY3Z1QmxBTUJJMUptcTEwZk9QQXJvWlBsSF9LZ01JazZ1Z1BtV1BaM3p1c05HV1ROMF96YUxRVDNIalBjNEY5aUdTYUFlWnhlS1NCYzdjQUx6cE1Cc3MyZFlMdjZB?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1yMFhfamZYRjRGcnpZaUpNMGN1ckIxSlA1NDVPTy1EcURYS2hxZHJxWVUzbmhXOHdDc2tZOFlCNGNzYnNXckg3QVgyUWRPbktia2gzaVM0NVMwXzU3NXBpRHJ0RS12WWF6YUpmRjlR?oc=5)
 
 ---
 
@@ -133,6 +163,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5yNUNvTFZVZTVWWVJtakF4LXlYek5xMzFNNUNhVmU4dnBkbkxmNDV4RS1SSndXNUZUcEMwMThIT2VYRXpPWFZ0ZFNLNXdjU3MtY2dzUG9KN1Z5TzdOekVCNDlnYVRmQ0ktLVE2WkFaa2xDVjdtLTlGQ1c3dm1OQ0U?oc=5)
+
+---
+
+### [精神科医の中にもあった｢病気への偏見｣…《統合失調症の母》と自身の《うつ･摂食障害》を受け入れ､57歳で見つけた使命](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBadVB4SkRaMElPNkxxdG14Sk9nOWhhNEJmLXA4UGk1NFVPbmN1ejg1RC1JU0tDQTFQR2dhMHl0QU5Wc2dUZ3NVd2tETktjTkVUbDRDaEhFUFhCWkE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">統合失調症</span>
+
+<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
+
+出典: [東洋経済オンライン](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBadVB4SkRaMElPNkxxdG14Sk9nOWhhNEJmLXA4UGk1NFVPbmN1ejg1RC1JU0tDQTFQR2dhMHl0QU5Wc2dUZ3NVd2tETktjTkVUbDRDaEhFUFhCWkE?oc=5)
 
 ---
 
@@ -493,46 +533,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qLUVwZUVhLTFUSXhGcWgtelRGb0NlR01ZZDBHUHJuUWZQMDFEejBNY0x5VXFOOFFOdnVfQXN3eE1LQW5Ud0ZwSTNDTFpOZkROaW1Wd0I4TFNrR19rTHZV?oc=5)
-
----
-
-### [魚や白身肉を食べることは、赤身肉を食べることに比べて、うつ病のリスクが低いことと関連している。](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYTk1Y1J0QTJYcm4tbjlrNHJ2eDJVaEhEZXotYUZBWXRSb09ISVQtUmVrOHhReVVUZ0hXRFQxaG9QdkJfbWtKcURHOHJnc1kxZTlIVFhiRjg2aktockh1cDZNUzJQU2g2RUE1UEhWS2lsVGZFYTBHX19RanV6NF9idGJiT1RGN2pNRVpF?oc=5)
-
-2026-12-11 <span class="news-indication-tag">うつ病</span>
-
-<span class="news-basis">対応：「うつ病」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYTk1Y1J0QTJYcm4tbjlrNHJ2eDJVaEhEZXotYUZBWXRSb09ISVQtUmVrOHhReVVUZ0hXRFQxaG9QdkJfbWtKcURHOHJnc1kxZTlIVFhiRjg2aktockh1cDZNUzJQU2g2RUE1UEhWS2lsVGZFYTBHX19RanV6NF9idGJiT1RGN2pNRVpF?oc=5)
-
----
-
-### [開発中の統合失調症治療薬「ウロタロント」 P3試験で主要評価項目・副次評価項目未達 大塚製薬](https://news.google.com/rss/articles/CBMi3AJBVV95cUxObVhjdW5LQ1YyTGtVTGN5dEQ4cTdybzRPVjhxdkg1Mzd6eUpqaVZ4bGJpQVB6aUdkZFZuZ2swMDA3cVFBSTF3ZU1nM0VxY19ZcUc4OWVLV2xfdWs3NlJXQzJYTWdhY1N2TldsRDlwbXJZT0RCRFpfLUI1NjhMeGwyRC05U0QyYzNSLVFEZnJ6WUROaE94aTFhRm83QU9TcTBvZlplRWw4ZUtYd0g3Z1Y1d2dfb2dqVV9UTXJyd2xaLU85Qm15TDZDTndpZHhPWFpodFhYSko2NkpHSVZsdDRFOEF0TWNycDYxR3ZJQi1uNVAwNlQ4WXJMUXRBczlwdVN5TUE3NEdsMnBGOUxDbWNGNERrc0JMWmlGbmwtTUdRbnUxS3FTTW1CQ0RDcHZKS0xwLThKR2w2cWpQbi1BcDNRV2RhbTlFX09OdWhEZGJ5elZLQlVtM2VESnhhcHg?oc=5)
-
-2026-12-11 <span class="news-indication-tag">統合失調症</span>
-
-<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
-
-出典: [医薬通信社](https://news.google.com/rss/articles/CBMi3AJBVV95cUxObVhjdW5LQ1YyTGtVTGN5dEQ4cTdybzRPVjhxdkg1Mzd6eUpqaVZ4bGJpQVB6aUdkZFZuZ2swMDA3cVFBSTF3ZU1nM0VxY19ZcUc4OWVLV2xfdWs3NlJXQzJYTWdhY1N2TldsRDlwbXJZT0RCRFpfLUI1NjhMeGwyRC05U0QyYzNSLVFEZnJ6WUROaE94aTFhRm83QU9TcTBvZlplRWw4ZUtYd0g3Z1Y1d2dfb2dqVV9UTXJyd2xaLU85Qm15TDZDTndpZHhPWFpodFhYSko2NkpHSVZsdDRFOEF0TWNycDYxR3ZJQi1uNVAwNlQ4WXJMUXRBczlwdVN5TUE3NEdsMnBGOUxDbWNGNERrc0JMWmlGbmwtTUdRbnUxS3FTTW1CQ0RDcHZKS0xwLThKR2w2cWpQbi1BcDNRV2RhbTlFX09OdWhEZGJ5elZLQlVtM2VESnhhcHg?oc=5)
-
----
-
-### [画像55 / 55＞帰宅すると壁から女子大生が…!!不眠症のサラリーマンと空腹女が足りないものを補いあう奇妙でやさしい物語【作者に聞いた】](https://news.google.com/rss/articles/CBMibkFVX3lxTE01R1hSTWlnWkl3ek1Lb0dLNkNpd2NjT2FqNEJtNkJyMWhFVzAzby1KVS1MNnJxb3ZkdGpIckVCRGgxbEhuLUx2NlNmQ0h5N05TYW13NDROUXJRZWFpcm5yVmJyRVhGZERyUFUzZ3RB?oc=5)
-
-2026-12-10 <span class="news-indication-tag">不眠症</span>
-
-<span class="news-basis">対応：「不眠症」→ 既存の適応症</span>
-
-出典: [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE01R1hSTWlnWkl3ek1Lb0dLNkNpd2NjT2FqNEJtNkJyMWhFVzAzby1KVS1MNnJxb3ZkdGpIckVCRGgxbEhuLUx2NlNmQ0h5N05TYW13NDROUXJRZWFpcm5yVmJyRVhGZERyUFUzZ3RB?oc=5) · [ウォーカープラス](https://news.google.com/rss/articles/CBMibkFVX3lxTE1EM0IxOVg3dWdVY1RLYllvLXM3QzA0d0h1RGVlaTNMOWN3V19GclFRVE9SZnExTmpwZml4RzNVeVpNaUtKS3Vfa2U0ZGs4a3pPeGwzTnNYQ09zOS1pTmhXOGNZcmtJYTRBR3hXTUNR?oc=5)
-
----
-
-### [現代人を守るネアンデルタール人の遺伝子変異、統合失調症に関する「驚くべき兆候」発見(CNN.co.jp)](https://news.yahoo.co.jp/articles/59792cf569b6f45feeb15d75023f724c97129b73?source=rss)
-
-2026-12-10 <span class="news-indication-tag">統合失調症</span>
-
-<span class="news-basis">対応：「統合失調症」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/59792cf569b6f45feeb15d75023f724c97129b73?source=rss)
 
 ---
 

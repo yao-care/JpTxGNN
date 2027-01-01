@@ -3,9 +3,9 @@ layout: default
 title: "アルツハイマー病 (Alzheimer disease) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "アルツハイマー病 (Alzheimer disease) に関する健康ニュース。ニュース 22 件、関連医薬品 1 件。"
+description: "アルツハイマー病 (Alzheimer disease) に関する健康ニュース。ニュース 23 件、関連医薬品 1 件。"
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # アルツハイマー病 (Alzheimer disease) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="アルツハイマー病 (Alzheimer disease) に関するニュースは？">
-<strong>アルツハイマー病 (Alzheimer disease)</strong> には現在 <strong>22 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>アルツハイマー病 (Alzheimer disease)</strong> には現在 <strong>23 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## 関連ニュース（22 件）
+## 関連ニュース（23 件）
+
+### [アルツハイマー病の血液検査PrecivityAD2は専門医の診断とどこまで一致？日本の状況も](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1JZUhxM3ZhUkJfNXR3QXItdGlSMzlpeGg1U1BfTzFFOTVXaEJaRU9uREhJZVVGU2MtQTh3RXA1VUJBU0RYOFc3bF81cUdma2ZEWkk2UWtNTUluSkhYbU1YelBWY291QUJo?oc=5)
+
+2026-12-31
+
+出典: [innovaTopia](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1JZUhxM3ZhUkJfNXR3QXItdGlSMzlpeGg1U1BfTzFFOTVXaEJaRU9uREhJZVVGU2MtQTh3RXA1VUJBU0RYOFc3bF81cUdma2ZEWkk2UWtNTUluSkhYbU1YelBWY291QUJo?oc=5)
+
+---
 
 ### [脳波の振動が0.1秒先を予測する 千葉工大が発見したアルツハイマー病解明の鍵 - Forbes JAPAN](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yWVFHdVdRRmpWQUpRUTg1VWhhVDVQbkh2a29UWTREMFlxVXA4NjZGQ2lDTk5sYkhhOEY5bXRmZW1uV3I4ZmZfcTNVdTk0Z0dOM0hxSVg3dk0wZw?oc=5)
 

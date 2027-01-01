@@ -3,9 +3,9 @@ layout: default
 title: "副鼻腔炎 (sinusitis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "副鼻腔炎 (sinusitis) に関する健康ニュース。ニュース 14 件、関連医薬品 1 件。"
+description: "副鼻腔炎 (sinusitis) に関する健康ニュース。ニュース 13 件、関連医薬品 1 件。"
 permalink: /news/sinusitis/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-01
 ---
 
 # 副鼻腔炎 (sinusitis) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="副鼻腔炎 (sinusitis) に関するニュースは？">
-<strong>副鼻腔炎 (sinusitis)</strong> には現在 <strong>14 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>副鼻腔炎 (sinusitis)</strong> には現在 <strong>13 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## 関連ニュース（14 件）
+## 関連ニュース（13 件）
 
 ### [急性ウイルス性鼻副鼻腔炎の治療市場―2026年～2034年の世界市場規模、シェア、動向および成長に関するレポート](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3LWxEbkdBTEFSWXQyR2paekwyLXFCMFU3LTFudFpqNDA5YWVpSXhiVG1pSkozT0N1WVBMUmhuaEFiRVZwQmdUaUlfRXVZalE?oc=5)
 
@@ -133,14 +133,6 @@ last_modified_at: 2026-12-28
 2026-12-03
 
 出典: [Laodong.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQVmJhVzZ1VUhIaWFneTFwWEg5UEdGRkhPeXF6S2hpSWczeEgyaXU1SWxPbk9wZGZjS1QyYmZKX21EVDFvSkI5dEZ3dmVqV3FFOUFXLVBPRmlUTjRzX2VsNnJTc1Z2WllrOThzbFJFclZiZEk2UWtCT19sOXZwZ2dRYWgyS2ZQakNVcjU3R04tZnNwY1VVZl9GQTlfdG0?oc=5)
-
----
-
-### [副鼻腔炎を患う際の一般的な習慣による、抗生物質耐性のリスク。](https://news.google.com/rss/articles/CBMilAFBVV95cUxOeUVUSUhDSVZQcE1uYk1GMEgzS2d0czdtTTlLX0ptMTd4T3ltaE5MUzJTNzVKYkVsS25KQmNqZzQ4dzdpeVpfQ29XclUxcGV0TjZRbFV4bXhPQ1JLSFlISXYwblhkZmhMWE4zMXhaM05VT0ZQaFFUMDh0SzlOSmVrMlkyLUVqbkJ0VHVIOG42cHdMX2tm?oc=5)
-
-2026-12-02
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOeUVUSUhDSVZQcE1uYk1GMEgzS2d0czdtTTlLX0ptMTd4T3ltaE5MUzJTNzVKYkVsS25KQmNqZzQ4dzdpeVpfQ29XclUxcGV0TjZRbFV4bXhPQ1JLSFlISXYwblhkZmhMWE4zMXhaM05VT0ZQaFFUMDh0SzlOSmVrMlkyLUVqbkJ0VHVIOG42cHdMX2tm?oc=5)
 
 ---
 

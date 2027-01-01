@@ -36,13 +36,43 @@ last_modified_at: 2027-01-01
 
 ## 関連ニュース（50 件）
 
-### [【闘病】閉経10年後の不正出血の正体は『子宮体がん』と『卵巣がん』、2つのがんだった(メディカルドック)](https://news.yahoo.co.jp/articles/f6d8a79f15953270e0edf03416ccbed94328deb1?source=rss)
+### [「絶対にやめて」15歳から電子タバコ吸った22歳の女性「肺がんで余命18カ月…」血を吐き判明した実態（ウィメンズヘルス）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9QZ3JJdmdBLVFXQUNrWEFrcEIza1NCQzhnV2ZDWkVIbDNoN1hXSUg3Xy15bWkxd2JEam1YMEhrWV9iaEI1cFo2NmRfZE1YNDJkaWRqal9wR3RzRFVnVWFDUF9vbldtQ1MzR0ZrS2NwWENqWUJrWDRlZFJQTVZRT3M?oc=5)
+
+2027-01-01 <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9QZ3JJdmdBLVFXQUNrWEFrcEIza1NCQzhnV2ZDWkVIbDNoN1hXSUg3Xy15bWkxd2JEam1YMEhrWV9iaEI1cFo2NmRfZE1YNDJkaWRqal9wR3RzRFVnVWFDUF9vbldtQ1MzR0ZrS2NwWENqWUJrWDRlZFJQTVZRT3M?oc=5)
+
+---
+
+### [今年は「一緒に行こう」と言おう 2027年のはじまりに コラム：両側乳がんになりました - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5yY1dNMWN3ZGVIcDYxNUhiRUpjR2ppbGJXUVk5cVhYaDRoak1TTlJaeExkaEVBR3lWbmFPUHZBSWo5N1hGZHZIQXJVTWFYa2d2cVpMeW1GSFdOUi1iODZ0a3ZaVzZQOHNQY2NRTGpB?oc=5)
+
+2027-01-01 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 予測適応症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5yY1dNMWN3ZGVIcDYxNUhiRUpjR2ppbGJXUVk5cVhYaDRoak1TTlJaeExkaEVBR3lWbmFPUHZBSWo5N1hGZHZIQXJVTWFYa2d2cVpMeW1GSFdOUi1iODZ0a3ZaVzZQOHNQY2NRTGpB?oc=5)
+
+---
+
+### [がん手術の術式選択を補助等する【サイトケラチン19（KRT19）mRNA検出】、子宮頸がん・子宮体がんも対象に追加—厚労省](https://news.google.com/rss/articles/CBMiSEFVX3lxTE83QnUtM3Zrcmd5UkdrVUtmYUNaNE00cEFFSUdnY1ZYb3o1WWNETkQya2p4aHVmemN4eTlObmZTYWM1ejBDNGJVNQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">子宮頸がん</span>
+
+<span class="news-basis">対応：「子宮頸がん」→ 既存の適応症</span>
+
+出典: [GemMed](https://news.google.com/rss/articles/CBMiSEFVX3lxTE83QnUtM3Zrcmd5UkdrVUtmYUNaNE00cEFFSUdnY1ZYb3o1WWNETkQya2p4aHVmemN4eTlObmZTYWM1ejBDNGJVNQ?oc=5)
+
+---
+
+### [【闘病】閉経10年後の不正出血の正体は『子宮体がん』と『卵巣がん』、2つのがんだった（メディカルドック）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeTJxYmMtaEFDeTcwRl9fVTJpNlhuTk5tNWdnVlhjVzNUMVo2TG5kZWI0Q2NtUEo5aFYxaW13WjNUVDhISEJKSTg3Q1VPUFRRUWVqYWtUaWlsNGpQc0hnSXBuOGtCS1RhQ0drTGZ3eUd0QjRfTXRvX1Q0TTF6ZW4zMk1WaFBYa3NP?oc=5)
 
 2027-01-01 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">卵巣がん</span>
 
 <span class="news-basis">対応：「卵巣がん」→ 既存の適応症</span>
 
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/f6d8a79f15953270e0edf03416ccbed94328deb1?source=rss)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeTJxYmMtaEFDeTcwRl9fVTJpNlhuTk5tNWdnVlhjVzNUMVo2TG5kZWI0Q2NtUEo5aFYxaW13WjNUVDhISEJKSTg3Q1VPUFRRUWVqYWtUaWlsNGpQc0hnSXBuOGtCS1RhQ0drTGZ3eUd0QjRfTXRvX1Q0TTF6ZW4zMk1WaFBYa3NP?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/f6d8a79f15953270e0edf03416ccbed94328deb1?source=rss)
 
 ---
 
@@ -503,36 +533,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">対応：「卵巣癌」→ 既存の適応症</span>
 
 出典: [日経メディカル](https://news.google.com/rss/articles/CBMigwFBVV95cUxOZWR1Zkczejk0ZEVUOTZWMURLNVhYVzRUOFFsc1BRdm9JY0ZpNFktZVFSZmEtV0xSNlFpaU5lZ3hNc0ZUbTg2dkxUam5YUE53Vi1MaUowYk4tLXVMNzhNSlh3RjU2b3BTUGtkaWItMDBmY3o4a2R2T2RrVEVKWDBhc2lxTQ?oc=5)
-
----
-
-### [PIK3CA遺伝子変異陽性でHR陽性HER2陰性の手術不能または再発乳癌に経口PI3Kα選択的阻害薬イナボリシブが承認申請](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMFBVd1VRR1JwWG5GZGxsREFiVGplMFlqX0hoX210QlVHVEhJczFZazRFWUY2T2tyLXRkallUdzMxWldicUZNU19tWDdNdW43cmw5VjJYalV0UFN4MkZLZ2FnSWRnNi1XOXlOOWNoTmpxWDVjNGVWUWtsX2tGU2tITmVfWk5vcXVi?oc=5)
-
-2026-12-24 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">対応：「乳癌」→ 予測適応症「女性乳癌 (female breast carcinoma)」（L5）</span>
-
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMFBVd1VRR1JwWG5GZGxsREFiVGplMFlqX0hoX210QlVHVEhJczFZazRFWUY2T2tyLXRkallUdzMxWldicUZNU19tWDdNdW43cmw5VjJYalV0UFN4MkZLZ2FnSWRnNi1XOXlOOWNoTmpxWDVjNGVWUWtsX2tGU2tITmVfWk5vcXVi?oc=5)
-
----
-
-### [「乳がん、結構大きいみたい」オシャレと仕事が大好きな母の報告に、頭が真っ白に - Ameba News [アメーバニュース]](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YcWpfUWhfTEt5eXFMTEY4eVh6TzBWRzhkX25VNDBHUlZZTFFWb2xJT0VuVjRZZFRXWEotcjhxal9NNFhNeFNPM3F0cnNQMk5PMk90MHdGdlU?oc=5)
-
-2026-12-24 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 予測適応症「女性乳癌 (female breast carcinoma)」（L5）</span>
-
-出典: [Ameba News [アメーバニュース]](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YcWpfUWhfTEt5eXFMTEY4eVh6TzBWRzhkX25VNDBHUlZZTFFWb2xJT0VuVjRZZFRXWEotcjhxal9NNFhNeFNPM3F0cnNQMk5PMk90MHdGdlU?oc=5)
-
----
-
-### [「乳がん、結構大きいみたい」オシャレと仕事が大好きな母の報告に、頭が真っ白に](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jdmd6ZkxiMGNKZW9EZVgzMENtaGpOcVAxcUtscnhvZWJuY3VIVUtSZUxoTVl6STFIU1RNUjJ6RkduSmZwYmlkYnVRcDNINnZubXEyYmtPbTdlM0NtQUg0?oc=5)
-
-2026-12-24 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 予測適応症「女性乳癌 (female breast carcinoma)」（L5）</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jdmd6ZkxiMGNKZW9EZVgzMENtaGpOcVAxcUtscnhvZWJuY3VIVUtSZUxoTVl6STFIU1RNUjJ6RkduSmZwYmlkYnVRcDNINnZubXEyYmtPbTdlM0NtQUg0?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Naratriptan に関するニュースは？">
-<strong>Naratriptan</strong> には現在 <strong>14 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
+<strong>Naratriptan</strong> には現在 <strong>13 件</strong>の関連ニュースがあり、予測適応症は 2 件です。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/naratriptan/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（14 件）
+## 関連ニュース（13 件）
 
 ### [「健康ジャーナル」Vol.13 片頭痛 福島赤十字病院脳神経内科部 主任部長 中村耕一郎先生](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mYVlJTlp5VGN1T2ZKenlCczgxVi16ZXVycUMzSDk0SEJpMFNlMzJHazR1RVZaYTdYTVJxS1g1MEZSTW11UXlKU3hDRzhfSDBaV1FoVk10dXFRcjdMYkRvcXU0OHFXdnVP?oc=5)
 
@@ -163,16 +163,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">対応：「頭痛」→ 既存の適応症</span>
 
 出典: [Laodong.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQVmJhVzZ1VUhIaWFneTFwWEg5UEdGRkhPeXF6S2hpSWczeEgyaXU1SWxPbk9wZGZjS1QyYmZKX21EVDFvSkI5dEZ3dmVqV3FFOUFXLVBPRmlUTjRzX2VsNnJTc1Z2WllrOThzbFJFclZiZEk2UWtCT19sOXZwZ2dRYWgyS2ZQakNVcjU3R04tZnNwY1VVZl9GQTlfdG0?oc=5)
-
----
-
-### [片頭痛治療、新規薬剤の処方割合に専門医と非専門医で3〜7倍の差](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ0VSTFRfUVM0UlBNcFc5MEJGaURzTkx2R0VWNFNBeTgyczlERWExcjdJMFVjZXI1cjhVa2xfV0dVTVRtbEFra09FZXJmeXRTeFExY3B0a0JnT0NvbzFXa0ZoYXVLNUZ3eFlVNUlDSDItNjU3eWMwZE1DQjlQRnQ5YnRIdXNETDg1bFE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">片頭痛</span>
-
-<span class="news-basis">対応：「片頭痛」→ 既存の適応症</span>
-
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ0VSTFRfUVM0UlBNcFc5MEJGaURzTkx2R0VWNFNBeTgyczlERWExcjdJMFVjZXI1cjhVa2xfV0dVTVRtbEFra09FZXJmeXRTeFExY3B0a0JnT0NvbzFXa0ZoYXVLNUZ3eFlVNUlDSDItNjU3eWMwZE1DQjlQRnQ5YnRIdXNETDg1bFE?oc=5)
 
 ---
 

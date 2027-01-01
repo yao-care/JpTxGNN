@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "デキストロメトルファン臭化水素酸塩細粒１０％「ツルハラ」 に関する健康ニュース。予測適応症 5 件。"
 permalink: /news/dextromethorphan/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # デキストロメトルファン臭化水素酸塩細粒１０％「ツルハラ」 関連ニュース
@@ -38,6 +38,16 @@ last_modified_at: 2026-12-31
 </div>
 
 ## 関連ニュース（50 件）
+
+### [風邪に抗生剤は効かない 8割が誤解する抗菌薬の真実と薬剤耐性のリスク - Forbes JAPAN](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YQ3paY3ZDd2NrQXY0TTQ3Qk5DcjNhcms3b2FjQUdsRXZSLXdKbXBFaV9qQTRSdlpoSkE1Z1BwWG5PSUJILTBIa2hmNWI0VGN4Z2hoNURYblBGQQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
+出典: [Forbes JAPAN](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YQ3paY3ZDd2NrQXY0TTQ3Qk5DcjNhcms3b2FjQUdsRXZSLXdKbXBFaV9qQTRSdlpoSkE1Z1BwWG5PSUJILTBIa2hmNWI0VGN4Z2hoNURYblBGQQ?oc=5)
+
+---
 
 ### [重症外傷患者の人工呼吸器関連肺炎、抗菌薬で予防できるか？｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzQzgybC1HazdtRHI0NExsclV1eVUtSTNOREllVEtPSzJfRFVJdkd3OVZadlp0T2tYeG1MYmJ1MS1weVJBYVc2V0xwR1BrTXp3YW5VMFN3bDFxNURsRDFv?oc=5)
 
@@ -526,16 +536,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「風邪」→ 既存の適応症</span>
 
 出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Odml3VF9GamJDQ2JCTjNhRmltcHkxRUVzMGhTZHdBR0t2ZjZNYmM2MmpqaF93NDE2S2hsbEhxVEdieVVlQm9wa0lKRmJMRWo4SG5UekdlWlE0eDZDSTM0OVhYMzV5ajJuNDJCVkRn?oc=5) · [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/975bd0d228ef130156d1ca0679403e9c95d00ff0?source=rss)
-
----
-
-### [ミセス大森元貴、気管支炎で苦しみながらも福井公演完走 SNSにJAM'Sから感謝と心配の声「プロ中のプロ」「まずは休んで」](https://news.google.com/rss/articles/CBMibEFVX3lxTE5qVFRlcnZ3MUZqWjhkZk1kdHVxQVhGT2lzck53OGtxejFmTktGVFBUakVUdjRldERodExGRnVsVVI1R0x6RjVGRkFOeVRpTHhGMjhFcDVaM3VRTTV1MnNrZUpKWUZMVjlLUlFhUg?oc=5)
-
-2026-12-19 <span class="news-indication-tag">気管支炎</span>
-
-<span class="news-basis">対応：「気管支炎」→ 既存の適応症</span>
-
-出典: [福井新聞社](https://news.google.com/rss/articles/CBMibEFVX3lxTE5qVFRlcnZ3MUZqWjhkZk1kdHVxQVhGT2lzck53OGtxejFmTktGVFBUakVUdjRldERodExGRnVsVVI1R0x6RjVGRkFOeVRpTHhGMjhFcDVaM3VRTTV1MnNrZUpKWUZMVjlLUlFhUg?oc=5)
 
 ---
 

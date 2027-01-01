@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Travoprost に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/travoprost/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Travoprost 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Travoprost に関するニュースは？">
-<strong>Travoprost</strong> には現在 <strong>42 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
+<strong>Travoprost</strong> には現在 <strong>41 件</strong>の関連ニュースがあり、予測適応症は 10 件です。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（42 件）
+## 関連ニュース（41 件）
 
 ### [中村江里子、57歳で「閉塞隅角緑内障」が判明し手術へ 医師から「すぐに手術の日程を決めてください！」](https://news.google.com/rss/articles/CBMiywFBVV95cUxNdk1TRm9EXzFFbjFEZERiMTZCZkxFUWZBVGZZS3pKQ2FTb2MxRkN1WVBvclgyRXh2YmVaT2xtb0Z6dkh6dGs4MU1XNmx2c1dVMGhuejk5RzhCTGtWa0UyUFVQbkNFdlduNWRxblVGVEYyMW94QVZsUENtdTVaaEJDMmJqNmJVU3BvbHZiY0pZZnl2eU91Qkx3bmRSNnRPRmdzaXRpWHhiYXBNa1hTeEd6MjZWMDdfV2JUamN2RUpmeUhKNl9VTGctd2pmMA?oc=5)
 
@@ -74,6 +74,16 @@ last_modified_at: 2026-12-31
 
 ---
 
+### [40歳以上の「20人に1人」が『緑内障』とご存じですか？ 初期症状と見え方のセルフチェックを医師が解説](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5RWklxMXBLQkVVTXZ2SUxhRlVHZVQ0T3I4NjlWLXlzQU43ZEFYa0x0bnVOUFZ1eklxbldSYWI2OHFYSFlGLTl3NGt5UFZZZXdYdFJmTnRSaUcwbU9B?oc=5)
+
+2026-12-27 <span class="news-indication-tag">緑内障</span>
+
+<span class="news-basis">対応：「緑内障」→ 既存の適応症</span>
+
+出典: [メディカルドック](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5RWklxMXBLQkVVTXZ2SUxhRlVHZVQ0T3I4NjlWLXlzQU43ZEFYa0x0bnVOUFZ1eklxbldSYWI2OHFYSFlGLTl3NGt5UFZZZXdYdFJmTnRSaUcwbU9B?oc=5)
+
+---
+
 ### [「帯状疱疹ワクチン」で心臓病を予防できるのか…不活化ワクチンの心血管疾患予防効果を検証](https://news.google.com/rss/articles/CBMihAFBVV95cUxQS2gxMTFDS2RPbTNvdU1jN0JxRTZVQzIzS2Fkd3hRZW93Q2xpbm9iY3BpSmNvZmE1blRqMGZqOVRaMGw5MWEwNlBqbTN2MVdudnZCX2tIYXdVUnhuMGRiXzBiS3ZhWDZiYUFWSVVnWkp2V0ZNZnpQZUx5aTVTRm9pZGczajjSAYoBQVVfeXFMTnVQMlFEcjZYcERLMWVpeklwSjBxb1k0RjUtVi11N3JQeXU2SFZ3QThOVWpEMl9HMjBFU291U2o1QV90YzlBWnZtejd2ZEM0WUpucldlVkpXTjgwaEhIcVY1TUZQcXdqak9NU1NrWkZjRVlfMVZIUWFWSjYxQkNTRkt3TVloRGFVOXRB?oc=5)
 
 2026-12-27 <span class="news-indication-tag">血管疾患</span>
@@ -101,16 +111,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「血管疾患」→ 予測適応症「血管疾患 (vascular disease)」（L5）</span>
 
 出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMilwFBVV95cUxQTFNNbjdPeHhOMHJfajY3WkktdzdDWVlpZkZheFgyeVZ0M3NkeEF1eDVBZGprTktSdnM5WW8wUV9KM2drdVhpOVdMWmpiZXlkcVRFQmptdTV4TjFDSU1ERHVLNFM4aVZSTHFzZ1RDdkNJX2ZtMWlZaFkwSGozdUotNl8xQ0NZSU8yaktFMGNRYnJhR1NadjlF0gGKAUFVX3lxTE51UDJRRHI2WHBESzFlaXpJcEowcW9ZNEY1LVYtdTdyUHl1NkhWd0E4TlVqRDJfRzIwRVNvdVNqNUFfdGM5QVp2bXo3dmRDNFlKbnJXZVZKV044MGhISHFWNU1GUHF3ampPTVNTa1pGY0VZXzFWSFFhVko2MUJDU0ZLd01ZaERhVTl0QQ?oc=5)
-
----
-
-### [40歳以上の「20人に1人」が『緑内障』とご存じですか？ 初期症状と見え方のセルフチェックを医師が解説](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5RWklxMXBLQkVVTXZ2SUxhRlVHZVQ0T3I4NjlWLXlzQU43ZEFYa0x0bnVOUFZ1eklxbldSYWI2OHFYSFlGLTl3NGt5UFZZZXdYdFJmTnRSaUcwbU9B?oc=5)
-
-2026-12-26 <span class="news-indication-tag">緑内障</span>
-
-<span class="news-basis">対応：「緑内障」→ 既存の適応症</span>
-
-出典: [メディカルドック](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5RWklxMXBLQkVVTXZ2SUxhRlVHZVQ0T3I4NjlWLXlzQU43ZEFYa0x0bnVOUFZ1eklxbldSYWI2OHFYSFlGLTl3NGt5UFZZZXdYdFJmTnRSaUcwbU9B?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5LcnBTVXVYWjZLcUFnY2YzbDE0QWNqdjJKakpTZDNHaEJMN1hYcVJZLUtHODlFWDd1N0ZuNHlWQ2p2eXFremNTVHRJb3lRVTVkQ2ZnV1pJLU9wMUd2S3NkVXBYVnhZMER6cUVTTkx3eVpkMWZSOFl3Um1pMkI?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE0yZ19mYjJNWlpYMjBrT3Vob1JCVENyN0FoUUZROTBvQ1ZNdHJrNm9HOWthUk5kV2lYMGpiMzE3MG1jeld5am41dm9jQ0hObnBNTTRUR1BfRnZWdUtHNUs2dkhkRFdzZzZOV3hZSFFXVzd4YjkzUVR3YzIzZzI?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5RMUpYMTVHWUpRY3otLVBIaVZTOE9uczdzdmZnWjdYOGdzNXFzOFBPakZZN0lyYkIwbGhsQzhJUkRTUFlOV3cwVnZlZmR1d0p2c1RRUzBocExmOXIwNU9GVUdrWHdvOHdFeDV5TlR3RXdhd1FBT3lxbkt0T0Q?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE9qNWJvN3dfaWw5MXlXMEhBVzNNaXBMdHFpM0YwVzlkdy0yeVk1bF8xOFhjSWxjNW9vZnZ0aUd6MUI2ZUNXYU41NkluRTA3OE10WGpGMzZmS3Z6YmFnQWpzT3NoRUpTekl3dFRHZHhOOWNQbFRDNUdWLVY3R3I?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5RTXJBX0xLbHF3SjVXNHFtLUJ0X2JlZm9QZ3l5UXo3NkNuQVZiaGl4TzU4MEpYRTZxV2liekh5UzJ2SWVZeTl6dnZTWHJvaE02TkN0ZV91UlY1dVp6bUJLbko5eTNDWlVzU3VaY0FnbXR2UGJpcHo1ODhaWjI?oc=5)
 
 ---
 
@@ -451,16 +451,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「緑内障」→ 既存の適応症</span>
 
 出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxPREJFSXpiSzJ1Um5iRkdrd0I1cWNjbUVrWjc4NkpLNWEwMXdMUV9Wc0E1MWY0VmdSS0h1VDc5OVdUSG4wYmZMQjlqSU0zSEY1VWVuRHFXVlpBQWNoTnFNc01WQXJpUWkzMlpkN1djNFE5d01TS1JVUW1ZQzJBWHpVTnZLVHlQZ0lTbzJhNGdpc3ZLbWZHQnc?oc=5)
-
----
-
-### [わずかな“光の糸”をつないでおくだけで…バイオリニストの白井崇陽さん緑内障の手術を振り返る](https://news.google.com/rss/articles/CBMijgFBVV95cUxOaVVXckl4NWQ2OFpBdzFnTVhqdjB1OUpyQmtoRkRnNGYwS2M2bWZaSllqRjRUQmJJMEFCTjBXVXA1dHZLdUtMd3BfNDRQZ2hHMmU4MjlHNy12emdtRGR0dnZZMDhudW1wV3FDYzZVSldQRHJ4Y0plUGRDejlKRWFOUENFYTJPdFdlR00zMjl30gGKAUFVX3lxTE01VFpCZ2t2eWZEbGlmVzlrZ1p5bEsyODM3SEw2eGRYZXVZeWs5dWlYbmt0eEVpMG0yRy1BMEdDaVRGblZsbElTNFpoU3lYcEJ2SERGeWU5cE1WNWZlcl91akd5am9sbDM3NUJGMVhpamg1SkxLREx2b0lobTM4QURQREdaWnNxRERvUQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">緑内障</span>
-
-<span class="news-basis">対応：「緑内障」→ 既存の適応症</span>
-
-出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOaVVXckl4NWQ2OFpBdzFnTVhqdjB1OUpyQmtoRkRnNGYwS2M2bWZaSllqRjRUQmJJMEFCTjBXVXA1dHZLdUtMd3BfNDRQZ2hHMmU4MjlHNy12emdtRGR0dnZZMDhudW1wV3FDYzZVSldQRHJ4Y0plUGRDejlKRWFOUENFYTJPdFdlR00zMjl30gGKAUFVX3lxTE01VFpCZ2t2eWZEbGlmVzlrZ1p5bEsyODM3SEw2eGRYZXVZeWs5dWlYbmt0eEVpMG0yRy1BMEdDaVRGblZsbElTNFpoU3lYcEJ2SERGeWU5cE1WNWZlcl91akd5am9sbDM3NUJGMVhpamg1SkxLREx2b0lobTM4QURQREdaWnNxRERvUQ?oc=5)
 
 ---
 

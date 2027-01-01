@@ -38,13 +38,43 @@ last_modified_at: 2027-01-01
 
 ## 関連ニュース（50 件）
 
-### [【闘病】閉経10年後の不正出血の正体は『子宮体がん』と『卵巣がん』、2つのがんだった(メディカルドック)](https://news.yahoo.co.jp/articles/f6d8a79f15953270e0edf03416ccbed94328deb1?source=rss)
+### [若年者の脂肪肝：小さな変化から回復するチャンス。](https://news.google.com/rss/articles/CBMikgFBVV95cUxOR2tpVkpkNGJtOGFsdDRkNVYwMFRRUExTajNud0NDUlY0VzJ3cVZKUU52OVR0cUh5WGlNb2FWMlY0VXdzbmd1a1pzUExyZTNPZ3gzUzhqUk5LenJEWWxJam9aVHBWektQWENtT21VNXQtWHhwYjAxQ2VCWWxXVGhxVEpQYTFjdmtOamZwV3RKWlV0dw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxOR2tpVkpkNGJtOGFsdDRkNVYwMFRRUExTajNud0NDUlY0VzJ3cVZKUU52OVR0cUh5WGlNb2FWMlY0VXdzbmd1a1pzUExyZTNPZ3gzUzhqUk5LenJEWWxJam9aVHBWektQWENtT21VNXQtWHhwYjAxQ2VCWWxXVGhxVEpQYTFjdmtOamZwV3RKWlV0dw?oc=5)
+
+---
+
+### [がん手術の術式選択を補助等する【サイトケラチン19（KRT19）mRNA検出】、子宮頸がん・子宮体がんも対象に追加—厚労省](https://news.google.com/rss/articles/CBMiSEFVX3lxTE83QnUtM3Zrcmd5UkdrVUtmYUNaNE00cEFFSUdnY1ZYb3o1WWNETkQya2p4aHVmemN4eTlObmZTYWM1ejBDNGJVNQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">子宮頸がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [GemMed](https://news.google.com/rss/articles/CBMiSEFVX3lxTE83QnUtM3Zrcmd5UkdrVUtmYUNaNE00cEFFSUdnY1ZYb3o1WWNETkQya2p4aHVmemN4eTlObmZTYWM1ejBDNGJVNQ?oc=5)
+
+---
+
+### [【闘病】閉経10年後の不正出血の正体は『子宮体がん』と『卵巣がん』、2つのがんだった（メディカルドック）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeTJxYmMtaEFDeTcwRl9fVTJpNlhuTk5tNWdnVlhjVzNUMVo2TG5kZWI0Q2NtUEo5aFYxaW13WjNUVDhISEJKSTg3Q1VPUFRRUWVqYWtUaWlsNGpQc0hnSXBuOGtCS1RhQ0drTGZ3eUd0QjRfTXRvX1Q0TTF6ZW4zMk1WaFBYa3NP?oc=5)
 
 2027-01-01 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">卵巣がん</span>
 
 <span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
 
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/f6d8a79f15953270e0edf03416ccbed94328deb1?source=rss)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeTJxYmMtaEFDeTcwRl9fVTJpNlhuTk5tNWdnVlhjVzNUMVo2TG5kZWI0Q2NtUEo5aFYxaW13WjNUVDhISEJKSTg3Q1VPUFRRUWVqYWtUaWlsNGpQc0hnSXBuOGtCS1RhQ0drTGZ3eUd0QjRfTXRvX1Q0TTF6ZW4zMk1WaFBYa3NP?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/f6d8a79f15953270e0edf03416ccbed94328deb1?source=rss)
+
+---
+
+### [【画像】【闘病】市販薬でしのいだ「むくみとダルさ」は『急性白血病』 新人看護師を襲った異変 6/8](https://news.google.com/rss/articles/CBMifEFVX3lxTE9GRWRtQlBvVUotbC1MazZFejV6ZU90amlrMXVXQjlCMWJSN2VpYmhRcjZHVDJoemZKNmFLR0huLXFoWjJaeXlBbFd0TnVUc0Mzd0xsanNLTU9YbzJGRzItUFp4NTU2U1VvVDBJQ2dERm91YnI2VkxHcGZsMmk?oc=5)
+
+2027-01-01 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE9GRWRtQlBvVUotbC1MazZFejV6ZU90amlrMXVXQjlCMWJSN2VpYmhRcjZHVDJoemZKNmFLR0huLXFoWjJaeXlBbFd0TnVUc0Mzd0xsanNLTU9YbzJGRzItUFp4NTU2U1VvVDBJQ2dERm91YnI2VkxHcGZsMmk?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTFBhUWdwa0JRbWw5Tjh3SHdKcjBmbDQ2NGdndngxVU1kYjRGX2VUYmttLWVpTXViaElGcXB5SVhRZF94Q2toZjFuNkdjWWMyLWFXbFBWOXhBR2FIMFZ1Y0U5dTh5MkotM2Zqc0NFUTE4SnN3Und1b1l0MUl5aGs?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE1ZTW9VQlo0b3FjUkMwYUVNNjZtSkVybWJlcUktYmFkZkZBQUhpZGI0Y0V1MkNoRExYcDkzb2l4TWRzWkh6VG9XVS1GRFJhMzVrZ1BPMEU0Ry16aDRmSWpBcE5jNHJsZWNQT25MSGxZQU5SOFloa3o3enQ5UTY?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMieEFVX3lxTE9IRWhKeVppM1JzMGxpbkg2eGZ0U0t6TUg3UkpqVlVWR2tUVnZIVW9OTVkwbUZ1cGFzdXBzYjd5ckxrOEtZYUliQlRRWDRxMkQ0Z0xKS1ZKMzhWc1ZlaDhrVDg5VzNlcS1tVks4UGZOd0dyclNLOGYwUQ?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE1uWWk1WkZhNUlOaG9vMXBEVm03S2RHN2RteGhhYlZjcVFZejk5cTMyM2hYZ1hxbU9UNGE0dnBNNHZsckMwOHl5eVpibHFNQk1VenpYeUdkY1VGMnFnc0hDUllwU3VScXlRZ1dhR1cxU3pmRGNzQ2o2TWxEZmc?oc=5)
 
 ---
 
@@ -150,11 +180,21 @@ last_modified_at: 2027-01-01
 
 ### [USRの議員Emanuel Ungureanu氏は、白血病の子どもたちを対象とした免疫療法を補助対象医薬品リストに含めることを支持している](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRWZJV2lZbGdGSlo4TUJUVFY1TWIyOHQyNEtQVUw4MklzbVJSTnZ4bjNTb0JkUEQ2SDRwRVFONkpVTUN3RmxHVTVCVlRIZG1aeTNlUkU3d2pyRzFVMEYxYVdyNktPLUpZeml3UV9XYWM3bVBDM2dKOVlzTDdubE1FeGY0X3NQSlJnS0xUNHdoNVNtcGRYaDhITHcxSjd6VW14VG1Gbm1VSUZVWkZUd2syY3M3aU1KSmFpX0RYUDlHdkY5UQ?oc=5)
 
-2026-12-30 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">白血病</span>
+2026-12-30 <span class="news-indication-tag">白血病</span>
 
-<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）；「白血病」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+<span class="news-basis">対応：「白血病」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
 
 出典: [Informat.ro](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRWZJV2lZbGdGSlo4TUJUVFY1TWIyOHQyNEtQVUw4MklzbVJSTnZ4bjNTb0JkUEQ2SDRwRVFONkpVTUN3RmxHVTVCVlRIZG1aeTNlUkU3d2pyRzFVMEYxYVdyNktPLUpZeml3UV9XYWM3bVBDM2dKOVlzTDdubE1FeGY0X3NQSlJnS0xUNHdoNVNtcGRYaDhITHcxSjd6VW14VG1Gbm1VSUZVWkZUd2syY3M3aU1KSmFpX0RYUDlHdkY5UQ?oc=5)
+
+---
+
+### [禁煙を支援する無料ツールをもっとご紹介します。](https://news.google.com/rss/articles/CBMifEFVX3lxTFBieWhrWWw4ME5mOUk1QVoyWmJFMUZ5Z0pUeDZJcXFKOWszMWNFbE1LR1Q4bHIzUVFhWnRDNDdVUUd1ZXRlcC1kdXFYMG9WTXV0eGZxNTR5WFI2Sm9pR0V3aFRrNURuUVpoNlNIWjc2TndwUDBUN05nR2s5RDE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTFBieWhrWWw4ME5mOUk1QVoyWmJFMUZ5Z0pUeDZJcXFKOWszMWNFbE1LR1Q4bHIzUVFhWnRDNDdVUUd1ZXRlcC1kdXFYMG9WTXV0eGZxNTR5WFI2Sm9pR0V3aFRrNURuUVpoNlNIWjc2TndwUDBUN05nR2s5RDE?oc=5)
 
 ---
 
@@ -368,6 +408,16 @@ last_modified_at: 2027-01-01
 
 ---
 
+### [駐車場でガリガリの野良猫を保護→初めての猫との暮らし。突然のがん宣告に飼い主が下した決断（女子SPA！）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY1NRNFBoLVJZZW1oVU94NE9LVWlVVTNoaGlWeEVjdUQzQ0xXVlNmZ1JRVWVGbXdaRzd0RUZmSzlPSlFxeFNxWU1pZmNyeWJFNGM1azA2cDVDcEo3OHlJbzJXVWVidUdiOENfN1YtUzJfQm9XeVZSRmN1ekpfQ1hLbXVibmZtWXpG?oc=5)
+
+2026-12-29 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY1NRNFBoLVJZZW1oVU94NE9LVWlVVTNoaGlWeEVjdUQzQ0xXVlNmZ1JRVWVGbXdaRzd0RUZmSzlPSlFxeFNxWU1pZmNyeWJFNGM1azA2cDVDcEo3OHlJbzJXVWVidUdiOENfN1YtUzJfQm9XeVZSRmN1ekpfQ1hLbXVibmZtWXpG?oc=5) · [女子SPA!](https://news.google.com/rss/articles/CBMiQkFVX3lxTE16UHN4WTZFb2E5OTVsbDdVaHhqb0phZ2NsVGduUjY2NkdBeFM2eDlFZEYzN2szV3Z5THc2b2dZWnozQQ?oc=5)
+
+---
+
 ### [末端型メラノーマへの有効性は「追加データを検証する必要あり」【時流◆“がんワクチン”への評価と課題】](https://news.google.com/rss/articles/CBMiUkFVX3lxTE51dHNvamxhRkJWRTNneHhEYlNCTGhORkl6eGtZZktGd1dwd29HVnpuSXZyc1hKTElGMVpnTk9VbjY2STJNZGxvZUFBRUQ2OGJZZkE?oc=5)
 
 2026-12-29 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">メラノーマ</span>
@@ -485,56 +535,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">対応：「癌」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPa1V4RS1xNjZDdF9tODVVTE1vOEFKWDNRaWNaLWZ1Yy1zaTVMMWRpYm9ncllMekJYM2dOMTZxRk12NGFlQTRadXJuSU1EUzg3eGdzck5ZTl8xQ1F2dExUbS1hTXY5NW5OWkVWaFF4dkczZFBqdDFyV0ltaTktS1dKX3pBZnA4em5NWjNHZFZmakpsNTZ0ZlFCMHhWd3M?oc=5)
-
----
-
-### [セルトリオン、「トルキシマ」の日本製造販売承認を取得…固形がんを超え血液がんまで製品ラインナップを拡充](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1yaHEwOGltTS1obmszOGtVSUI4Q0RWOTQ3dTVzaXZqM0M1Tzd4dEpQSGtXMFVHNXN3MlMxbXZyX3ctLWUxVnhxMUxHczN1dFUxU0UwZDh4Zk5WQjRG?oc=5)
-
-2026-12-28 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">血液がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）；「血液がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [亜州日報](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1yaHEwOGltTS1obmszOGtVSUI4Q0RWOTQ3dTVzaXZqM0M1Tzd4dEpQSGtXMFVHNXN3MlMxbXZyX3ctLWUxVnhxMUxHczN1dFUxU0UwZDh4Zk5WQjRG?oc=5)
-
----
-
-### [常陸宮さまがご退院　脳梗塞で12日からご入院　手足の力弱まるもリハビリでご改善(産経新聞)](https://news.yahoo.co.jp/articles/583310cac5ad01388ac494998c224cd89879629d?source=rss)
-
-2026-12-28 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [Yahoo! Japan Life](https://news.yahoo.co.jp/articles/583310cac5ad01388ac494998c224cd89879629d?source=rss)
-
----
-
-### [癌と診断された19歳の少年が、家族全員を涙させるような言葉を口にした。](https://news.google.com/rss/articles/CBMimgFBVV95cUxPUjBmV2pPZUttejNGRGtuem1Qdy1QeWZHd3JPOWRiVDhxYXBQMFRZWjRnTThmZUhyWndjWHk2QkI2UEI2U2c0ZU5uX29BdUN2Y2xlNllaZUFXY1hWcTB6ZG1MZVR5VC1haU4wN2RTY2RhMHo4Vm12WnBTOV9QNFZ5RlVBSWdPdGFuN0NmQTRyV2RQejBZd19XUmdn?oc=5)
-
-2026-12-28 <span class="news-indication-tag">癌</span>
-
-<span class="news-basis">対応：「癌」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPUjBmV2pPZUttejNGRGtuem1Qdy1QeWZHd3JPOWRiVDhxYXBQMFRZWjRnTThmZUhyWndjWHk2QkI2UEI2U2c0ZU5uX29BdUN2Y2xlNllaZUFXY1hWcTB6ZG1MZVR5VC1haU4wN2RTY2RhMHo4Vm12WnBTOV9QNFZ5RlVBSWdPdGFuN0NmQTRyV2RQejBZd19XUmdn?oc=5)
-
----
-
-### [2026年に国内で承認・適応追加・申請されたがんの薬まとめ](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBZNEJNVEhwdVdFbXdheGtNaTNpa1NYLTMtM2lxMDBscW5seXpXM1ozcnJVcEl6MEo2eWx6OGJxUjZjZkM5NUE?oc=5)
-
-2026-12-28 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBZNEJNVEhwdVdFbXdheGtNaTNpa1NYLTMtM2lxMDBscW5seXpXM1ozcnJVcEl6MEo2eWx6OGJxUjZjZkM5NUE?oc=5)
-
----
-
-### [星野書房『キャリア・結婚・子育て・お金 がんばりすぎてパニックになったバリキャリ女医が自分をゆるめて人生を変えた方法』｜100点を目指した医師の実体験と心を「凪」に戻す習慣](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DWFNZWkRqSnU3V1U1X3AtQnZPLVRMSi1yWUQtelVzQ2thc2tZQlhzSkRib0NScFEtS0ljOTBmeFVvbXczR055dEtZd3VxUF84ajltY1dMdHBIR2lneExJ?oc=5)
-
-2026-12-28 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「骨髄性白血病 (myeloid leukemia)」（L2）</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DWFNZWkRqSnU3V1U1X3AtQnZPLVRMSi1yWUQtelVzQ2thc2tZQlhzSkRib0NScFEtS0ljOTBmeFVvbXczR055dEtZd3VxUF84ajltY1dMdHBIR2lneExJ?oc=5)
 
 ---
 

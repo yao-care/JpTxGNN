@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Alimemazine に関する健康ニュース。予測適応症 3 件。"
 permalink: /news/alimemazine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Alimemazine 関連ニュース
@@ -36,6 +36,16 @@ last_modified_at: 2026-12-31
 </div>
 
 ## 関連ニュース（50 件）
+
+### [風邪に抗生剤は効かない 8割が誤解する抗菌薬の真実と薬剤耐性のリスク - Forbes JAPAN](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YQ3paY3ZDd2NrQXY0TTQ3Qk5DcjNhcms3b2FjQUdsRXZSLXdKbXBFaV9qQTRSdlpoSkE1Z1BwWG5PSUJILTBIa2hmNWI0VGN4Z2hoNURYblBGQQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 既存の適応症</span>
+
+出典: [Forbes JAPAN](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YQ3paY3ZDd2NrQXY0TTQ3Qk5DcjNhcms3b2FjQUdsRXZSLXdKbXBFaV9qQTRSdlpoSkE1Z1BwWG5PSUJILTBIa2hmNWI0VGN4Z2hoNURYblBGQQ?oc=5)
+
+---
 
 ### [アレクサンドル・ロゴベテ氏は責任と連帯を呼びかけ、インフルエンザや風邪の症状がある人に対し、感染しやすい人々との濃厚接触を避けるよう勧めました](https://news.google.com/rss/articles/CBMivAFBVV95cUxQazV0b1F6dVdIeFNtQTV2dENVb2RHZkdXOUZQVW1lX01URm9qanNMQzR6Unc2ZlpiSnVVemg0Zy1CNTJybVg3aGZEdkZkbTB4SUxVNjdOM0hUbVdZNF9pRW4tc042UnV1SE9mZDZpb3g5U2ZRTGRTSXVmR2l3VjJtMjVXMXdWWDJ5bnhnZ25nVHItOF85RTVmdHpYWE1vSWd4cUVndnkycENLMzdCZC1BRkVIN2pJSUNlbEdUZA?oc=5)
 
@@ -524,16 +534,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「風邪」→ 既存の適応症</span>
 
 出典: [四国新聞](https://news.google.com/rss/articles/CBMid0FVX3lxTE5YMmVSQXhSaTZSUnVFSzltRElwZjIyMlc5ZWF6WFEtQzd1VmhTeGtVYjFYa2V0MTFFUnA2QjJhejdxcWE2M3E0eWhseS1WeDFJS0pGSFQyRnJZU0RhRTlpUVJ0M1JmeDhYM1NTZnVXSnRVdk9hNlFV0gF8QVVfeXFMTmNaMnNQMWIwOE1CZ0dBTGhRQjVleWpBSUtTVEk1N0lfcndjM3YzekFXVVlnMVppeDhrX2FfQWYwOXNiTkVjT1c1VUVZT3JaM2JuSEVDZkNNanVmMzlrLXVZQ0hZTG5FWU5JNEhENDZMd0o0ZXhkYlNSdk1mMQ?oc=5)
-
----
-
-### [19日に「クリスマスコンサート」 玉城町原の「摘み草かふぇ陽光桜のかぜ」（伊勢新聞）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9Pdng2ZHZ0bTV1ZXEtR3M5YUNuWlFDX1ZGeGxTZW1iV3lENWdsakxBTENMZGlGb05XU05Md3drYkxwQ01ZbmwyQTVWQWFrdmUwVHJ3VHNuSnVnX09NQmtCUFlfUHlEVjR3amhaWnJJYUNFUVAtTFFYNEJjWGRydXM?oc=5)
-
-2026-12-15 <span class="news-indication-tag">かぜ</span>
-
-<span class="news-basis">対応：「かぜ」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9Pdng2ZHZ0bTV1ZXEtR3M5YUNuWlFDX1ZGeGxTZW1iV3lENWdsakxBTENMZGlGb05XU05Md3drYkxwQ01ZbmwyQTVWQWFrdmUwVHJ3VHNuSnVnX09NQmtCUFlfUHlEVjR3amhaWnJJYUNFUVAtTFFYNEJjWGRydXM?oc=5)
 
 ---
 

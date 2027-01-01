@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Danazol に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/danazol/
-last_modified_at: 2026-12-21
+last_modified_at: 2027-01-01
 ---
 
 # Danazol 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Danazol に関するニュースは？">
-<strong>Danazol</strong> には現在 <strong>6 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>Danazol</strong> には現在 <strong>5 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/danazol/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（6 件）
+## 関連ニュース（5 件）
 
 ### [女性アスリートの三主徴…エネルギー不足から無月経](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNnBfQjdYYV9YZHRyWm5JdnBSYmk1NUxIOURLRXZ2RzI5VTRaUEdZTlZmbFA0YVVwQmcxUXdxeFZBTnZ6VDJyS3RUWVRxbVB5ckJNWElBWExmaFMzM0paTjFvUmlueUFGOHhEN290X3RLeXJhTFVJYUdJTGcwZjZDdGZuVkI1YmRq?oc=5)
 
@@ -90,16 +90,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">対応：「無月経」→ 予測適応症「無月経 (amenorrhea (disease))」（L5）</span>
 
 出典: [日本経済新聞](https://news.google.com/rss/articles/CBMiekFVX3lxTE0wdnpUbV9FNFZjZGRyalZIUjJSOUU5YlJOYzRGeGJLNHNIblkxQkNqcGJtblNoaTUtWmdZTTFQLVZQeDJzV0tYOVdualVhY2lCOUZ6S2hHZElJYnZndXJvV0E3VHBpc1F5WEtBTVh6Y1dPQ2lpOUYwY2ln?oc=5)
-
----
-
-### [不妊症の治療に用いる「石門」。月経不順や無月経、頻尿や尿漏れ、便秘や下痢も改善 (家庭画報.com)](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSGJXX09XU3hXRGJLOHluU0JSRld2ME9LcVV3aFJ0cUlSb3lwQzhsWGh0azk2RTRGZkxYNVlVd3NvOXlnUjRrd1Y4X1pha2llaUhfR2p1Vzg3cXBXLUk5bmxENVRpOTN3SXR5NmEybkMzODkxZlpGdDVXaWQydG5wREl2eWt3Y2hMM1d4RE9R?oc=5)
-
-2026-12-02 <span class="news-indication-tag">無月経</span>
-
-<span class="news-basis">対応：「無月経」→ 予測適応症「無月経 (amenorrhea (disease))」（L5）</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSGJXX09XU3hXRGJLOHluU0JSRld2ME9LcVV3aFJ0cUlSb3lwQzhsWGh0azk2RTRGZkxYNVlVd3NvOXlnUjRrd1Y4X1pha2llaUhfR2p1Vzg3cXBXLUk5bmxENVRpOTN3SXR5NmEybkMzODkxZlpGdDVXaWQydG5wREl2eWt3Y2hMM1d4RE9R?oc=5)
 
 ---
 

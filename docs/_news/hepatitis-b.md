@@ -3,9 +3,9 @@ layout: default
 title: "B型肝炎 (hepatitis B) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "B型肝炎 (hepatitis B) に関する健康ニュース。ニュース 5 件、関連医薬品 2 件。"
+description: "B型肝炎 (hepatitis B) に関する健康ニュース。ニュース 6 件、関連医薬品 2 件。"
 permalink: /news/hepatitis-b/
-last_modified_at: 2026-12-22
+last_modified_at: 2027-01-01
 ---
 
 # B型肝炎 (hepatitis B) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="B型肝炎 (hepatitis B) に関するニュースは？">
-<strong>B型肝炎 (hepatitis B)</strong> には現在 <strong>5 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>B型肝炎 (hepatitis B)</strong> には現在 <strong>6 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 関連ニュース（5 件）
+## 関連ニュース（6 件）
+
+### [エリザベス・リード・エイデン氏：離島のB型肝炎キャリア形成には1つではなく3つの行動が必要だった - BigGo ファイナンス](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GaElFSlBkaUNHamM0cVFvRWdkUGVoYnVCZHVqT2x4TTdGYlNIOURxRDJoNXB2WUxOWEZySTJkcGRGQ1NhbXh6VVE4MVFXLXpUSDNlb1NEVE5wQQ?oc=5)
+
+2027-01-01
+
+出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GaElFSlBkaUNHamM0cVFvRWdkUGVoYnVCZHVqT2x4TTdGYlNIOURxRDJoNXB2WUxOWEZySTJkcGRGQ1NhbXh6VVE4MVFXLXpUSDNlb1NEVE5wQQ?oc=5)
+
+---
 
 ### [HIVまたはB型肝炎に感染した母親から生まれた子供を守る。](https://news.google.com/rss/articles/CBMie0FVX3lxTE1vWFVCQUN0bFl6Z1JFdTdHY28xNGRRLUZIc3hOR0xlbDB6QTJrY3BhLUpxZlNaekVocXFFenVqaFZLUWczVUZsYjZvV0FkdENKU0hOa000VmtPY1ZCNkFOaTFrVHhiQUlHUF96b1dEYUtKRlRlQ0x3emNXWQ?oc=5)
 

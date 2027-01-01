@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Dorzolamide に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Dorzolamide 関連ニュース
@@ -83,11 +83,11 @@ last_modified_at: 2026-12-30
 
 ### [40歳以上の「20人に1人」が『緑内障』とご存じですか？ 初期症状と見え方のセルフチェックを医師が解説](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5RWklxMXBLQkVVTXZ2SUxhRlVHZVQ0T3I4NjlWLXlzQU43ZEFYa0x0bnVOUFZ1eklxbldSYWI2OHFYSFlGLTl3NGt5UFZZZXdYdFJmTnRSaUcwbU9B?oc=5)
 
-2026-12-26 <span class="news-indication-tag">緑内障</span>
+2026-12-27 <span class="news-indication-tag">緑内障</span>
 
 <span class="news-basis">対応：「緑内障」→ 既存の適応症</span>
 
-出典: [メディカルドック](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5RWklxMXBLQkVVTXZ2SUxhRlVHZVQ0T3I4NjlWLXlzQU43ZEFYa0x0bnVOUFZ1eklxbldSYWI2OHFYSFlGLTl3NGt5UFZZZXdYdFJmTnRSaUcwbU9B?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5LcnBTVXVYWjZLcUFnY2YzbDE0QWNqdjJKakpTZDNHaEJMN1hYcVJZLUtHODlFWDd1N0ZuNHlWQ2p2eXFremNTVHRJb3lRVTVkQ2ZnV1pJLU9wMUd2S3NkVXBYVnhZMER6cUVTTkx3eVpkMWZSOFl3Um1pMkI?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE0yZ19mYjJNWlpYMjBrT3Vob1JCVENyN0FoUUZROTBvQ1ZNdHJrNm9HOWthUk5kV2lYMGpiMzE3MG1jeld5am41dm9jQ0hObnBNTTRUR1BfRnZWdUtHNUs2dkhkRFdzZzZOV3hZSFFXVzd4YjkzUVR3YzIzZzI?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5RMUpYMTVHWUpRY3otLVBIaVZTOE9uczdzdmZnWjdYOGdzNXFzOFBPakZZN0lyYkIwbGhsQzhJUkRTUFlOV3cwVnZlZmR1d0p2c1RRUzBocExmOXIwNU9GVUdrWHdvOHdFeDV5TlR3RXdhd1FBT3lxbkt0T0Q?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE9qNWJvN3dfaWw5MXlXMEhBVzNNaXBMdHFpM0YwVzlkdy0yeVk1bF8xOFhjSWxjNW9vZnZ0aUd6MUI2ZUNXYU41NkluRTA3OE10WGpGMzZmS3Z6YmFnQWpzT3NoRUpTekl3dFRHZHhOOWNQbFRDNUdWLVY3R3I?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5RTXJBX0xLbHF3SjVXNHFtLUJ0X2JlZm9QZ3l5UXo3NkNuQVZiaGl4TzU4MEpYRTZxV2liekh5UzJ2SWVZeTl6dnZTWHJvaE02TkN0ZV91UlY1dVp6bUJLbko5eTNDWlVzU3VaY0FnbXR2UGJpcHo1ODhaWjI?oc=5)
+出典: [メディカルドック](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5RWklxMXBLQkVVTXZ2SUxhRlVHZVQ0T3I4NjlWLXlzQU43ZEFYa0x0bnVOUFZ1eklxbldSYWI2OHFYSFlGLTl3NGt5UFZZZXdYdFJmTnRSaUcwbU9B?oc=5)
 
 ---
 

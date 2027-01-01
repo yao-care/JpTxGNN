@@ -44,13 +44,43 @@ last_modified_at: 2027-01-01
 
 ## 関連ニュース（50 件）
 
-### [【闘病】閉経10年後の不正出血の正体は『子宮体がん』と『卵巣がん』、2つのがんだった(メディカルドック)](https://news.yahoo.co.jp/articles/f6d8a79f15953270e0edf03416ccbed94328deb1?source=rss)
+### [「絶対にやめて」15歳から電子タバコ吸った22歳の女性「肺がんで余命18カ月…」血を吐き判明した実態（ウィメンズヘルス）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9QZ3JJdmdBLVFXQUNrWEFrcEIza1NCQzhnV2ZDWkVIbDNoN1hXSUg3Xy15bWkxd2JEam1YMEhrWV9iaEI1cFo2NmRfZE1YNDJkaWRqal9wR3RzRFVnVWFDUF9vbldtQ1MzR0ZrS2NwWENqWUJrWDRlZFJQTVZRT3M?oc=5)
+
+2027-01-01 <span class="news-indication-tag">肺がん</span>
+
+<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9QZ3JJdmdBLVFXQUNrWEFrcEIza1NCQzhnV2ZDWkVIbDNoN1hXSUg3Xy15bWkxd2JEam1YMEhrWV9iaEI1cFo2NmRfZE1YNDJkaWRqal9wR3RzRFVnVWFDUF9vbldtQ1MzR0ZrS2NwWENqWUJrWDRlZFJQTVZRT3M?oc=5)
+
+---
+
+### [今年は「一緒に行こう」と言おう 2027年のはじまりに コラム：両側乳がんになりました - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5yY1dNMWN3ZGVIcDYxNUhiRUpjR2ppbGJXUVk5cVhYaDRoak1TTlJaeExkaEVBR3lWbmFPUHZBSWo5N1hGZHZIQXJVTWFYa2d2cVpMeW1GSFdOUi1iODZ0a3ZaVzZQOHNQY2NRTGpB?oc=5)
+
+2027-01-01 <span class="news-indication-tag">乳がん</span>
+
+<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
+
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5yY1dNMWN3ZGVIcDYxNUhiRUpjR2ppbGJXUVk5cVhYaDRoak1TTlJaeExkaEVBR3lWbmFPUHZBSWo5N1hGZHZIQXJVTWFYa2d2cVpMeW1GSFdOUi1iODZ0a3ZaVzZQOHNQY2NRTGpB?oc=5)
+
+---
+
+### [がん手術の術式選択を補助等する【サイトケラチン19（KRT19）mRNA検出】、子宮頸がん・子宮体がんも対象に追加—厚労省](https://news.google.com/rss/articles/CBMiSEFVX3lxTE83QnUtM3Zrcmd5UkdrVUtmYUNaNE00cEFFSUdnY1ZYb3o1WWNETkQya2p4aHVmemN4eTlObmZTYWM1ejBDNGJVNQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">子宮頸がん</span>
+
+<span class="news-basis">対応：「子宮頸がん」→ 既存の適応症</span>
+
+出典: [GemMed](https://news.google.com/rss/articles/CBMiSEFVX3lxTE83QnUtM3Zrcmd5UkdrVUtmYUNaNE00cEFFSUdnY1ZYb3o1WWNETkQya2p4aHVmemN4eTlObmZTYWM1ejBDNGJVNQ?oc=5)
+
+---
+
+### [【闘病】閉経10年後の不正出血の正体は『子宮体がん』と『卵巣がん』、2つのがんだった（メディカルドック）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeTJxYmMtaEFDeTcwRl9fVTJpNlhuTk5tNWdnVlhjVzNUMVo2TG5kZWI0Q2NtUEo5aFYxaW13WjNUVDhISEJKSTg3Q1VPUFRRUWVqYWtUaWlsNGpQc0hnSXBuOGtCS1RhQ0drTGZ3eUd0QjRfTXRvX1Q0TTF6ZW4zMk1WaFBYa3NP?oc=5)
 
 2027-01-01 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">卵巣がん</span>
 
 <span class="news-basis">対応：「卵巣がん」→ 既存の適応症</span>
 
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/f6d8a79f15953270e0edf03416ccbed94328deb1?source=rss)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeTJxYmMtaEFDeTcwRl9fVTJpNlhuTk5tNWdnVlhjVzNUMVo2TG5kZWI0Q2NtUEo5aFYxaW13WjNUVDhISEJKSTg3Q1VPUFRRUWVqYWtUaWlsNGpQc0hnSXBuOGtCS1RhQ0drTGZ3eUd0QjRfTXRvX1Q0TTF6ZW4zMk1WaFBYa3NP?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/f6d8a79f15953270e0edf03416ccbed94328deb1?source=rss)
 
 ---
 
@@ -94,13 +124,13 @@ last_modified_at: 2027-01-01
 
 ---
 
-### [【闘病】ドナーは弟に決まったのに…『肝臓がん』の生体肝移植は手術3日前に肺転移で中止(メディカルドック)](https://news.yahoo.co.jp/articles/f844ae58d373ec5f5462ef751d458567a89cf0cf?source=rss)
+### [【闘病】ドナーは弟に決まったのに…『肝臓がん』の生体肝移植は手術3日前に肺転移で中止（メディカルドック）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb3ZkOHRHcURBRU14aTdURnNkbFZ2RjU2RnZYVWd3UVFpRkZJLWpxYU9RLURzTTBuQXZvNm0wOWt2MnQzaVB2Ql91NWN5VEZRaFRtR1NNamttWlJKRlhfOVozYkJleHN3UmpiNHVjd0t2VG5jQ0EwSzBsY2N4MGVTRXpubWhjMWlr?oc=5)
 
 2026-12-31 <span class="news-indication-tag">肝臓がん</span>
 
 <span class="news-basis">対応：「肝臓がん」→ 予測適応症「liver sarcoma」（L5）</span>
 
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/f844ae58d373ec5f5462ef751d458567a89cf0cf?source=rss)
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb3ZkOHRHcURBRU14aTdURnNkbFZ2RjU2RnZYVWd3UVFpRkZJLWpxYU9RLURzTTBuQXZvNm0wOWt2MnQzaVB2Ql91NWN5VEZRaFRtR1NNamttWlJKRlhfOVozYkJleHN3UmpiNHVjd0t2VG5jQ0EwSzBsY2N4MGVTRXpubWhjMWlr?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/f844ae58d373ec5f5462ef751d458567a89cf0cf?source=rss)
 
 ---
 
@@ -511,36 +541,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [山陽新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5md0JHN3hpSFFLenl2d0l4M2QtdnE2TjFocmxEOHlXX3RhelNUc0duVURHZ0tHc3BNVWxqa1NOYkRKcjNXTU9VMURMRWZYTFZjSXFwQno4NE1xM2dBaTI5Qmd1dW4tQ1k?oc=5)
-
----
-
-### [画像 | 30代乳がん女性が母に言えなかった本音とは…《調査で判明》患者と家族"最期の希望"が3分の1で食い違い【医師に取材】](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WMDFvWnVkVlI3MGQ2MWtHNEJ4NnRsdktqLTdZUWZNX2NSYkplbkdUSnhzQVNIc0ViQTdsTC1GdDlsWkQzODlWdnBvTGZ2NUJEc2M2V2Izbw?oc=5)
-
-2026-12-26 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [東洋経済オンライン](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WMDFvWnVkVlI3MGQ2MWtHNEJ4NnRsdktqLTdZUWZNX2NSYkplbkdUSnhzQVNIc0ViQTdsTC1GdDlsWkQzODlWdnBvTGZ2NUJEc2M2V2Izbw?oc=5)
-
----
-
-### [太田裕美さん死去、同い年で同じ乳がん経験者のアグネス・チャンが追悼 生前のやり取り明かす「『頑張ろうね！』と話し合って…」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FOTFER1NYSWJPVnM5VW43MW5LLUJ0cV9IbTJ0Y2YtWVVfS01DVzNNcXFpS1E0VnJrRHhpM1BtWXZWWUpLcW8yWXJ4bjVXM1NPYlhtbXpHYWtjS0NaTVhMeVEzVWsxYUE?oc=5)
-
-2026-12-26 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FOTFER1NYSWJPVnM5VW43MW5LLUJ0cV9IbTJ0Y2YtWVVfS01DVzNNcXFpS1E0VnJrRHhpM1BtWXZWWUpLcW8yWXJ4bjVXM1NPYlhtbXpHYWtjS0NaTVhMeVEzVWsxYUE?oc=5) · [山陽新聞](https://news.google.com/rss/articles/CBMidEFVX3lxTE1OQjVVVTZmeE41RHJqc0NrM3RZVGZwVUdKZVp2dUVMSTB1N3lCWjNiT2xuVXd5U2tzZWR0UXJTYm10MU9KZXN5b3NfaDBwUXNJb1ZaenNfZkhLeFRKZDJsWmxGUlptY3FnemZEN05HVVZQWEhE?oc=5)
-
----
-
-### [3年間「良性」と言われ続けたのに「乳がんステージ５」！？年間300件以上の手術を手掛ける医師が指摘する「早期発見できなかった理由」｜6ページ目 - OTONA SALONE](https://news.google.com/rss/articles/CBMiSEFVX3lxTE8zamlOMVQwRklvTWd5ZVpVb3NPRjdsa2N0YjJMeFIxV0FTeUNqdG44UDdwcUZlRHBlT1UyeVU3YUxjZUdNRXRHeg?oc=5)
-
-2026-12-26 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [OTONA SALONE](https://news.google.com/rss/articles/CBMiSEFVX3lxTE8zamlOMVQwRklvTWd5ZVpVb3NPRjdsa2N0YjJMeFIxV0FTeUNqdG44UDdwcUZlRHBlT1UyeVU3YUxjZUdNRXRHeg?oc=5)
 
 ---
 

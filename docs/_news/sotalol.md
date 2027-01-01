@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Sotalol に関するニュースは？">
-<strong>Sotalol</strong> には現在 <strong>14 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
+<strong>Sotalol</strong> には現在 <strong>15 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/sotalol/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（14 件）
+## 関連ニュース（15 件）
+
+### [「自律神経失調症」のサインとは？検査で異常がない“原因不明の不調”](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jMWhtdHgyTTY5Mjk0MzJNelE3SjhFRHJYZlJnSHBhTnZLTXR6WWVTeFBGRjFQZ1VkekdlQ1QxdWFxTzJGaWhqcHJpeUU2cnNMUjltVkkza1NsUmtlT3dZ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">動悸</span>
+
+<span class="news-basis">対応：「動悸」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jMWhtdHgyTTY5Mjk0MzJNelE3SjhFRHJYZlJnSHBhTnZLTXR6WWVTeFBGRjFQZ1VkekdlQ1QxdWFxTzJGaWhqcHJpeUU2cnNMUjltVkkza1NsUmtlT3dZ?oc=5)
+
+---
 
 ### [画像 | 肩こり､動悸､頻尿…精神科医が｢検査で異常なし｣なのに不調が半年以上続くなら｢疑って｣と話す"病気の名前" - PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5DM19QVllNOTVzaUt1MzN3QWFrT2ZXb0VpdDZMU0Y2alZiOEtEb3pYNGl0QWN5V2RFRFg4TUtMMEJVelN2ZFNWNkNtU3U3aHRmSDF6eA?oc=5)
 

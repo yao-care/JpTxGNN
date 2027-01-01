@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Salbutamol に関する健康ニュース。予測適応症 8 件。"
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Salbutamol 関連ニュース
@@ -41,6 +41,16 @@ last_modified_at: 2026-12-31
 </div>
 
 ## 関連ニュース（50 件）
+
+### [風邪に抗生剤は効かない 8割が誤解する抗菌薬の真実と薬剤耐性のリスク - Forbes JAPAN](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YQ3paY3ZDd2NrQXY0TTQ3Qk5DcjNhcms3b2FjQUdsRXZSLXdKbXBFaV9qQTRSdlpoSkE1Z1BwWG5PSUJILTBIa2hmNWI0VGN4Z2hoNURYblBGQQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">風邪</span>
+
+<span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
+
+出典: [Forbes JAPAN](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YQ3paY3ZDd2NrQXY0TTQ3Qk5DcjNhcms3b2FjQUdsRXZSLXdKbXBFaV9qQTRSdlpoSkE1Z1BwWG5PSUJILTBIa2hmNWI0VGN4Z2hoNURYblBGQQ?oc=5)
+
+---
 
 ### [特別料理によるアナフィラキシーショックのリスクに関する警告。](https://news.google.com/rss/articles/CBMid0FVX3lxTE5WRjJiakJuc2ZraUFWcks4TlNHUE5wbEx6WHhoc3V3SC0tWXE1OExLRmNCTjdDaUdOZjVOVk5PQUJGc3VUX3N6WllWRG9MTWJLVnNEOEpwcnkxQWVlUTNHUHRMbF8zdm12NzhzUzJGZ0laYzZOOXAw?oc=5)
 
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「かぜ」→ 予測適応症「風邪 (common cold)」（L5）</span>
 
 出典: [https://momono.info/](https://news.google.com/rss/articles/CBMiSkFVX3lxTFBINlg3LV9xdTIzTTRheGNSUkJwOTB1NnpXOExMLTdCWVVnS2RJX2ZuQW9yZ05Dd2pmWDFkWmJtLURZS2VVVV8xU3dR?oc=5)
-
----
-
-### [久保純子の「骨折で220万円」だけじゃない！渡辺直美は風邪で10万円、野沢直子は歯の治療が年またぎ…在米タレントを襲う“医療費地獄”（女性自身）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1LT2pucGRqYjFqZy15SEo1SjRSak81b2d4V3JuZU9SZG1xVkRQSTVNQXk2cVRPTkhRYWRpSDBQSVVTbFItSWRQYm8zSTF6Z0hPdWNXbkRhTVhva1RjbzFjV21ja3F1aFV6a3JpSmlGYWJTRVd1MGhiSTFQZnU1YjA?oc=5)
-
-2026-12-16 <span class="news-indication-tag">風邪</span>
-
-<span class="news-basis">対応：「風邪」→ 予測適応症「風邪 (common cold)」（L5）</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1LT2pucGRqYjFqZy15SEo1SjRSak81b2d4V3JuZU9SZG1xVkRQSTVNQXk2cVRPTkhRYWRpSDBQSVVTbFItSWRQYm8zSTF6Z0hPdWNXbkRhTVhva1RjbzFjV21ja3F1aFV6a3JpSmlGYWJTRVd1MGhiSTFQZnU1YjA?oc=5)
 
 ---
 

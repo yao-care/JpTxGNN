@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Cabozantinib に関する健康ニュース。予測適応症 5 件。"
 permalink: /news/cabozantinib/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Cabozantinib 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Cabozantinib に関するニュースは？">
-<strong>Cabozantinib</strong> には現在 <strong>6 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
+<strong>Cabozantinib</strong> には現在 <strong>7 件</strong>の関連ニュースがあり、予測適応症は 5 件です。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/cabozantinib/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（6 件）
+## 関連ニュース（7 件）
+
+### [ALS(筋萎縮性側索硬化症)患者様へ心の癒しを訪問提供する活動を継続的に行いたい - CAMPFIRE (キャンプファイヤー)](https://news.google.com/rss/articles/CBMiU0FVX3lxTE04QzAzZlZkcVdBV2c2dEcxOUtyYl90Z0w5cERlM01NMms1M0QtUnVtc0pYbEt0elUwZnR6TjNaaEl6RFhxaEVteElUME52cDJwdXY4?oc=5)
+
+2027-01-01 <span class="news-indication-tag">筋萎縮性側索硬化症</span>
+
+<span class="news-basis">対応：「筋萎縮性側索硬化症」→ 予測適応症「筋萎縮性側索硬化症 (amyotrophic lateral sclerosis)」（L5）</span>
+
+出典: [CAMPFIRE (キャンプファイヤー)](https://news.google.com/rss/articles/CBMiU0FVX3lxTE04QzAzZlZkcVdBV2c2dEcxOUtyYl90Z0w5cERlM01NMms1M0QtUnVtc0pYbEt0elUwZnR6TjNaaEl6RFhxaEVteElUME52cDJwdXY4?oc=5)
+
+---
 
 ### [NeuralinkのALS（筋萎縮性側索硬化症）に関する治験で初の移植完了、ブレイン・マシン・インターフェースが市販前検証段階へ - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE5Ca00xWkZfQVd0MlM2aDZFWEM5N29iSHhnMF9NdE9CeTNJb0x5S3VhbmVDQVctSWtjbTM3Y0tCTDRtODNXeURzc09EN05vTXdYTk5pcnRoaFdVeG5uTDQySkU5UWVKSzFsbzNFRHFBQVJnczg4?oc=5)
 

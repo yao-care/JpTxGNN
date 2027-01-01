@@ -43,13 +43,33 @@ last_modified_at: 2027-01-01
 
 ## 関連ニュース（50 件）
 
-### [「痛風発作」はいきなり激痛になる？足の親指だけではない、発作前の関節の変化とは](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaZFFFRU5ScUlVek1NWWphNmY5Wm43bzJRZS1iMS1LZG45RnkwR2NqVmFraUVsTndVWFFYNW80RTQ2MzVyS1Q0enRqd1Q0Z1hqN0lsSHJJNnVUaWdMQV9R?oc=5)
+### [「自律神経失調症」のサインとは？検査で異常がない“原因不明の不調”](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jMWhtdHgyTTY5Mjk0MzJNelE3SjhFRHJYZlJnSHBhTnZLTXR6WWVTeFBGRjFQZ1VkekdlQ1QxdWFxTzJGaWhqcHJpeUU2cnNMUjltVkkza1NsUmtlT3dZ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">動悸</span>
+
+<span class="news-basis">対応：「動悸」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jMWhtdHgyTTY5Mjk0MzJNelE3SjhFRHJYZlJnSHBhTnZLTXR6WWVTeFBGRjFQZ1VkekdlQ1QxdWFxTzJGaWhqcHJpeUU2cnNMUjltVkkza1NsUmtlT3dZ?oc=5)
+
+---
+
+### [【画像】「痛風発作」はいきなり激痛になる？足の親指だけではない、発作前の関節の変化とは](https://news.google.com/rss/articles/CBMifEFVX3lxTFBqdDRZZFFlWXdNaHpURG5KVjlFNEljakZXRl9sTlpxZ3lDV09mZU1GQ01xcGRQSEFJRVg3TzdMd1dEbUp5aDVJYm0xNV9La24wd1NEVXZDd09nS3BDMnQ1UE4xQVZ4cWo1ZU9aR2lSTWlUWWtEZ0R5bXpGSC0?oc=5)
+
+2027-01-01 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">対応：「痛風」→ 予測適応症「痛風 (gout)」（L5）</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTFBqdDRZZFFlWXdNaHpURG5KVjlFNEljakZXRl9sTlpxZ3lDV09mZU1GQ01xcGRQSEFJRVg3TzdMd1dEbUp5aDVJYm0xNV9La24wd1NEVXZDd09nS3BDMnQ1UE4xQVZ4cWo1ZU9aR2lSTWlUWWtEZ0R5bXpGSC0?oc=5)
+
+---
+
+### [「痛風発作」はいきなり激痛になる？足の親指だけではない、発作前の関節の変化とは (2026年12月31日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Rek1CU3RSVlFPanhoQTdXWkRMdEh6dXhYRV9FbEFmTG9MSHFGYUJxQzFLQlhQVUpUTmNrbzdPNUM5WmNrTEVmS3RQS0lSVlhVZnNxczVFNVRYYklSTnc?oc=5)
 
 2026-12-31 <span class="news-indication-tag">痛風</span>
 
 <span class="news-basis">対応：「痛風」→ 予測適応症「痛風 (gout)」（L5）</span>
 
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaZFFFRU5ScUlVek1NWWphNmY5Wm43bzJRZS1iMS1LZG45RnkwR2NqVmFraUVsTndVWFFYNW80RTQ2MzVyS1Q0enRqd1Q0Z1hqN0lsSHJJNnVUaWdMQV9R?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Rek1CU3RSVlFPanhoQTdXWkRMdEh6dXhYRV9FbEFmTG9MSHFGYUJxQzFLQlhQVUpUTmNrbzdPNUM5WmNrTEVmS3RQS0lSVlhVZnNxczVFNVRYYklSTnc?oc=5)
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Rek1CU3RSVlFPanhoQTdXWkRMdEh6dXhYRV9FbEFmTG9MSHFGYUJxQzFLQlhQVUpUTmNrbzdPNUM5WmNrTEVmS3RQS0lSVlhVZnNxczVFNVRYYklSTnc?oc=5)
 
 ---
 
@@ -73,6 +93,16 @@ last_modified_at: 2027-01-01
 
 ---
 
+### [Netflix「ハニートラップ」のニセ番組「レーガン芸人大運動会」がYouTubeで公開 “痛風”ジャンボたかおら事情知らぬ芸人たちの奮闘に「フルで見たい」の声続出](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcVZGZVAxeUZyV3VSU0x0SGZwV0diRVhRQmRhd3Y5TGQ1eHVROVYwU1N0UGE2UVpQUHpEVlNLclBXUWtVOXdxZnFva1lpNk5aUVVkZ053c3ZISGZOeGo3REotbmhXRUZ6SGI2WE5DTlZfX0VyU2R1b1pabXkwUVlGeFhRZE5xWUNydDBfNTkxSXJNb25BbnpLMDNfeHB3b1FlVWl4bThRM3Q4d9IBrwFBVV95cUxPTGFhNTl4ZHVId0VNR2dvdmtiSU94YWg0R3M4R0c5azhDR21mOXJ2djBJZHVMekk0LWZHc3NlbnJjN0IwSVJZaHptbFF5bkszYXlMWlBGVVpZdktMVnRERHA0cjVpNUxjdUVENFZTeW9yZ3gxRXlsdU1uMVZBZ0JQZ2pldk1uT0p5VWs1NnJVNGJQRVRHQ3BlMnA3WXAzLUYtU0NQalpTVzZFSWwxTExZ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">対応：「痛風」→ 予測適応症「痛風 (gout)」（L5）</span>
+
+出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcVZGZVAxeUZyV3VSU0x0SGZwV0diRVhRQmRhd3Y5TGQ1eHVROVYwU1N0UGE2UVpQUHpEVlNLclBXUWtVOXdxZnFva1lpNk5aUVVkZ053c3ZISGZOeGo3REotbmhXRUZ6SGI2WE5DTlZfX0VyU2R1b1pabXkwUVlGeFhRZE5xWUNydDBfNTkxSXJNb25BbnpLMDNfeHB3b1FlVWl4bThRM3Q4d9IBrwFBVV95cUxPTGFhNTl4ZHVId0VNR2dvdmtiSU94YWg0R3M4R0c5azhDR21mOXJ2djBJZHVMekk0LWZHc3NlbnJjN0IwSVJZaHptbFF5bkszYXlMWlBGVVpZdktMVnRERHA0cjVpNUxjdUVENFZTeW9yZ3gxRXlsdU1uMVZBZ0JQZ2pldk1uT0p5VWs1NnJVNGJQRVRHQ3BlMnA3WXAzLUYtU0NQalpTVzZFSWwxTExZ?oc=5)
+
+---
+
 ### [痛風のリスクを高める！ 暴飲暴食が危険な理由 - Excite エキサイト](https://news.google.com/rss/articles/CBMidEFVX3lxTE5zdmpFQk5Ic21weHJUX25BdXJqLTFFZlhFWUNJS00yZ1YxWVlicm9jOVg5UWhtZVFxUW5LRWpzR3d6QW9ZOGRaRDVTRHAyNXNlakxkN1BuUzZBbndWYUJEOGhsUWp3S2dwVVpLMFZJSW9TTDNC?oc=5)
 
 2026-12-30 <span class="news-indication-tag">痛風</span>
@@ -80,6 +110,16 @@ last_modified_at: 2027-01-01
 <span class="news-basis">対応：「痛風」→ 予測適応症「痛風 (gout)」（L5）</span>
 
 出典: [Excite エキサイト](https://news.google.com/rss/articles/CBMidEFVX3lxTE5zdmpFQk5Ic21weHJUX25BdXJqLTFFZlhFWUNJS00yZ1YxWVlicm9jOVg5UWhtZVFxUW5LRWpzR3d6QW9ZOGRaRDVTRHAyNXNlakxkN1BuUzZBbndWYUJEOGhsUWp3S2dwVVpLMFZJSW9TTDNC?oc=5)
+
+---
+
+### [きょうの健康 痛風は中高年男性だけの病気じゃない！ 尿酸値を下げる生活](https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tWkdoajhQWXhkc3otbzVrb3Fzci1RVXBmSlhrckltMGVXTWlDeVhMbTZEcXBQZmt6NTZ4S1UtazdVMGd4T3pRMEt2dUdlQzduV2c?oc=5)
+
+2026-12-29 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">対応：「痛風」→ 予測適応症「痛風 (gout)」（L5）</span>
+
+出典: [WEBザテレビジョン](https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tWkdoajhQWXhkc3otbzVrb3Fzci1RVXBmSlhrckltMGVXTWlDeVhMbTZEcXBQZmt6NTZ4S1UtazdVMGd4T3pRMEt2dUdlQzduV2c?oc=5)
 
 ---
 
@@ -100,16 +140,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">対応：「動悸」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX2xKS3E5VV9OODBRRl9aUk55VkNES0VJdTZZdFg1SXJieDhlbGd3R0hwUFM1Tkh1b3duQUlGQUdKMjJmbnI1anN4cEQ5UzBWV0MyaXJYUzUyeDVuQ1ZkZHZXcDd0b1NrbnVPWDJFRllMelBDaDhXZXRjdTloT0pkUDByMmFDSTV6?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LUXd6VExtcHFmTjZMV0FGdGxpQnlNTHFZazJHeXZ5Y3hlTThjazRSQUphbGFNeERJVkNwWnYtMXNoWVNHWWNxcG5lcUxiOWllNmFSckY2bk9ldEc0UnVZ?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE55RFVwVk5mdHhOUVNXM1pTbmctdUo3WXBDM05qOGI5UmVqYU44T3RIejlTSXNzaVpDSGJWUlFzOW42MkR4V1RGaThoTHNtNWs4bkJ2RUlUNnphX1NjZXJIZUU0WTM2WlpqZVFNdTNOZkg3TG03UFp2RGhORTE?oc=5)
-
----
-
-### [きょうの健康 痛風は中高年男性だけの病気じゃない！ 尿酸値を下げる生活](https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tWkdoajhQWXhkc3otbzVrb3Fzci1RVXBmSlhrckltMGVXTWlDeVhMbTZEcXBQZmt6NTZ4S1UtazdVMGd4T3pRMEt2dUdlQzduV2c?oc=5)
-
-2026-12-28 <span class="news-indication-tag">痛風</span>
-
-<span class="news-basis">対応：「痛風」→ 予測適応症「痛風 (gout)」（L5）</span>
-
-出典: [WEBザテレビジョン](https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tWkdoajhQWXhkc3otbzVrb3Fzci1RVXBmSlhrckltMGVXTWlDeVhMbTZEcXBQZmt6NTZ4S1UtazdVMGd4T3pRMEt2dUdlQzduV2c?oc=5) · [WEBザテレビジョン](https://news.google.com/rss/articles/CBMiUkFVX3lxTE92SDE1ZlZZNVJRdGRsMXRBblhNRlJiQ3R3al9DSjhGSFprbzQycHVmanZBX1RKdUxzdHpnTl9wVGlOUzNja1U5WlFIRHVjeW1XNlE?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">対応：「動悸」→ 既存の適応症</span>
 
 出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMidkFVX3lxTE9iZm51OVRtQXE0eFBiMTJxVVRITkhqbHRfWkx2UE5yVDJza1hOQjhvd1lIa0U1aWlaRl93RndLRnBVSS11VllybmI1bU95VlhpNE1HRGEzM2ZES2RLbGMwLWt0eHlyV1BMeE1pSXpyNzY0XzdxNkE?oc=5)
-
----
-
-### [「動悸がする」→慌てて買った“薬”を開けたら…… まさかの中身に「動悸が止まらない」「ガチャガチャから出てきた？」（ねとらぼ）](https://news.google.com/rss/articles/CBMif0FVX3lxTE51WmRpVjZBbGdpd0hla1pCLTFjckxuRHdRSENnVGg2ZnFlUGw4OWUyR3VYaGFWMXNhQUZ5NDNMUUt6dDBYS1gwbFVQblJqN3llaDBqNWRFSU5rQzgyVDFYYzI5dUIyalhyNWRIQzYzOTNCTTloRjEyX3JXdXhKN3M?oc=5)
-
-2026-12-12 <span class="news-indication-tag">動悸</span>
-
-<span class="news-basis">対応：「動悸」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE51WmRpVjZBbGdpd0hla1pCLTFjckxuRHdRSENnVGg2ZnFlUGw4OWUyR3VYaGFWMXNhQUZ5NDNMUUt6dDBYS1gwbFVQblJqN3llaDBqNWRFSU5rQzgyVDFYYzI5dUIyalhyNWRIQzYzOTNCTTloRjEyX3JXdXhKN3M?oc=5)
-
----
-
-### [「動悸がする」→慌てて買った“薬”を開けたら……　まさかの中身に「動悸が止まらない」「ガチャガチャから出てきた？」（1/3） | ライフスタイル ねとらぼ](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aYk9NZGtSSHhrSGVNRHZyODBidjg0VWlLaVBlTHd0a0xkeTB3cUpVTHBzd1R6RlgxczdoYkpKRE9ldXNXelZWX0tCV2RHa1JnWkxocUMxUXlHQ21MR2fSAWNBVV95cUxQdHZKek9lSlZXbXdxNzZuR2s2ZXl4T2RGV0paMFFSX2M2b0dCS1RkNmhzakZHd2RxeGgwS2ZvRGxpdGlhRnBHUVp3eVRQZGNCMnJWc2F3NEVGRGR6c29qaExpQWs?oc=5)
-
-2026-12-12 <span class="news-indication-tag">動悸</span>
-
-<span class="news-basis">対応：「動悸」→ 既存の適応症</span>
-
-出典: [ねとらぼ](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aYk9NZGtSSHhrSGVNRHZyODBidjg0VWlLaVBlTHd0a0xkeTB3cUpVTHBzd1R6RlgxczdoYkpKRE9ldXNXelZWX0tCV2RHa1JnWkxocUMxUXlHQ21MR2fSAWNBVV95cUxQdHZKek9lSlZXbXdxNzZuR2s2ZXl4T2RGV0paMFFSX2M2b0dCS1RkNmhzakZHd2RxeGgwS2ZvRGxpdGlhRnBHUVp3eVRQZGNCMnJWc2F3NEVGRGR6c29qaExpQWs?oc=5)
-
----
-
-### [「動悸がする」→慌てて買った“薬”を開けたら…… まさかの中身に「動悸が止まらない」「ガチャガチャから出てきた？」](https://news.google.com/rss/articles/CBMiaEFVX3lxTE94ZVBVVWtNV3EwSnI5Mm9zRUhWanNrbmFGY3RGcFNicjQ3ODhBSGl5TUpnOG1YWDhyd1JwUjI1UFlvblRNdUo2NFdKWnZGVXNuWk5lZ2FQQkhKOWNfU2dYS1QybG5MV0Yx?oc=5)
-
-2026-12-12 <span class="news-indication-tag">動悸</span>
-
-<span class="news-basis">対応：「動悸」→ 既存の適応症</span>
-
-出典: [Infoseek](https://news.google.com/rss/articles/CBMiaEFVX3lxTE94ZVBVVWtNV3EwSnI5Mm9zRUhWanNrbmFGY3RGcFNicjQ3ODhBSGl5TUpnOG1YWDhyd1JwUjI1UFlvblRNdUo2NFdKWnZGVXNuWk5lZ2FQQkhKOWNfU2dYS1QybG5MV0Yx?oc=5)
 
 ---
 

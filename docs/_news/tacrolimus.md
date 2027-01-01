@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "プログラフカプセル１ｍｇ（選） に関する健康ニュース。予測適応症 2 件。"
 permalink: /news/tacrolimus/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # プログラフカプセル１ｍｇ（選） 関連ニュース
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-31
 
 <span class="news-basis">対応：「タクロリムス軟膏」→ ニュースが本剤に言及</span>
 
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMie0FVX3lxTE5wdklNV3BWYmlLWWNXc1hoeTR0WlVNbXFwVFE3MVVlVlltZ2NlODRib25ZYTlzZ1FjS00yTnByS2RHTE5SZG1oOGE3ck1PZW5FUGNaM3NwelBZNV9faGktQ21rbXItb3d4ekpteGpKMF9KaTZGR19GWTg2NA?oc=5)
+出典: [日経メディカル](https://news.google.com/rss/articles/CBMie0FVX3lxTE5wdklNV3BWYmlLWWNXc1hoeTR0WlVNbXFwVFE3MVVlVlltZ2NlODRib25ZYTlzZ1FjS00yTnByS2RHTE5SZG1oOGE3ck1PZW5FUGNaM3NwelBZNV9faGktQ21rbXItb3d4ekpteGpKMF9KaTZGR19GWTg2NA?oc=5) · [日経メディカル](https://news.google.com/rss/articles/CBMie0FVX3lxTE1KZ0JlMzFSU3lFNjJidHZuT0xUY1dlN2Z2bnFBbU1qcGxibWdOLXVnSjhMYjZXbmZtbFNBR1o2eURXWTMtdmc2ejYzaUtYN01YbHFWSVB3VkhMdm1fdTBuUUhkN3k2WlhuXzdLdzh4NU4yRXpRcnB2OWRGSQ?oc=5)
 
 ---
 

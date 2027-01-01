@@ -3,9 +3,9 @@ layout: default
 title: "筋萎縮性側索硬化症 (amyotrophic lateral sclerosis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "筋萎縮性側索硬化症 (amyotrophic lateral sclerosis) に関する健康ニュース。ニュース 5 件、関連医薬品 1 件。"
+description: "筋萎縮性側索硬化症 (amyotrophic lateral sclerosis) に関する健康ニュース。ニュース 6 件、関連医薬品 1 件。"
 permalink: /news/amyotrophic-lateral-sclerosis/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # 筋萎縮性側索硬化症 (amyotrophic lateral sclerosis) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="筋萎縮性側索硬化症 (amyotrophic lateral sclerosis) に関するニュースは？">
-<strong>筋萎縮性側索硬化症 (amyotrophic lateral sclerosis)</strong> には現在 <strong>5 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>筋萎縮性側索硬化症 (amyotrophic lateral sclerosis)</strong> には現在 <strong>6 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-30
 </ul>
 </div>
 
-## 関連ニュース（5 件）
+## 関連ニュース（6 件）
+
+### [ALS(筋萎縮性側索硬化症)患者様へ心の癒しを訪問提供する活動を継続的に行いたい - CAMPFIRE (キャンプファイヤー)](https://news.google.com/rss/articles/CBMiU0FVX3lxTE04QzAzZlZkcVdBV2c2dEcxOUtyYl90Z0w5cERlM01NMms1M0QtUnVtc0pYbEt0elUwZnR6TjNaaEl6RFhxaEVteElUME52cDJwdXY4?oc=5)
+
+2027-01-01
+
+出典: [CAMPFIRE (キャンプファイヤー)](https://news.google.com/rss/articles/CBMiU0FVX3lxTE04QzAzZlZkcVdBV2c2dEcxOUtyYl90Z0w5cERlM01NMms1M0QtUnVtc0pYbEt0elUwZnR6TjNaaEl6RFhxaEVteElUME52cDJwdXY4?oc=5)
+
+---
 
 ### [NeuralinkのALS（筋萎縮性側索硬化症）に関する治験で初の移植完了、ブレイン・マシン・インターフェースが市販前検証段階へ - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE5Ca00xWkZfQVd0MlM2aDZFWEM5N29iSHhnMF9NdE9CeTNJb0x5S3VhbmVDQVctSWtjbTM3Y0tCTDRtODNXeURzc09EN05vTXdYTk5pcnRoaFdVeG5uTDQySkU5UWVKSzFsbzNFRHFBQVJnczg4?oc=5)
 

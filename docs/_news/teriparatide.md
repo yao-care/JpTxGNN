@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Teriparatide に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/teriparatide/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Teriparatide 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Teriparatide に関するニュースは？">
-<strong>Teriparatide</strong> には現在 <strong>13 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
+<strong>Teriparatide</strong> には現在 <strong>11 件</strong>の関連ニュースがあり、予測適応症は 9 件です。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/teriparatide/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（13 件）
+## 関連ニュース（11 件）
 
 ### [椎間板ヘルニアおよび重度の骨粗鬆症患者に対する、生物学的セメント注入とスクリュー固定術。](https://news.google.com/rss/articles/CBMipAFBVV95cUxNYUN1N1J0S1lXdE4xM0V6NzM5TzNxbTcxWVpGZ3ZtQzZfVHR3UXd6M1ZtVFpHWVJoa1FYdldnbmJucHNPb256b1FKbTNHeUVNbDBRa2trNTJNQk5PMkRaT3VNRWRoVWo4UWNOdjNQU1Q2MjRkVElnVE9XYU1kY3NBR2RYcEZiRVBzRFVNcjl5S0pudVlXVjBxdVZ5VldCNjA1V0ItUw?oc=5)
 
@@ -150,26 +150,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">対応：「十二指腸潰瘍」→ 予測適応症「十二指腸潰瘍 (duodenal ulcer) (duodenal ulcer (disease))」（L5）</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBSFNEWFJFeW1vMmhHUUVQanZXa2pPTmZ3TE9BM3lBTzNyRlVrZHpOTFRUOTZYSEQtejB3SGtwLTNLaEllOGJickU4SU5VX0RmN0dWQmltXzdobFZiV3c?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE9uWUQxWXZtUDhGVnNvZjFDSkdZY0Q1ODZ3ZTN3ZWZXNkM1bnNFNHdTZkptS09vMkpxRU0wZmpWWEFhVVlrdjExTzJPMWFyZU9pM1ZCWGpzWjNWU2hMbnRCYmpmYm9zQVB6TTJfRmtBNW1nSjR5bU5walJWaW8?oc=5)
-
----
-
-### [不妊症の治療に用いる「石門」。月経不順や無月経、頻尿や尿漏れ、便秘や下痢も改善 (家庭画報.com)](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSGJXX09XU3hXRGJLOHluU0JSRld2ME9LcVV3aFJ0cUlSb3lwQzhsWGh0azk2RTRGZkxYNVlVd3NvOXlnUjRrd1Y4X1pha2llaUhfR2p1Vzg3cXBXLUk5bmxENVRpOTN3SXR5NmEybkMzODkxZlpGdDVXaWQydG5wREl2eWt3Y2hMM1d4RE9R?oc=5)
-
-2026-12-02 <span class="news-indication-tag">無月経</span>
-
-<span class="news-basis">対応：「無月経」→ 予測適応症「無月経 (Amenorrhea) (amenorrhea (disease))」（L5）</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSGJXX09XU3hXRGJLOHluU0JSRld2ME9LcVV3aFJ0cUlSb3lwQzhsWGh0azk2RTRGZkxYNVlVd3NvOXlnUjRrd1Y4X1pha2llaUhfR2p1Vzg3cXBXLUk5bmxENVRpOTN3SXR5NmEybkMzODkxZlpGdDVXaWQydG5wREl2eWt3Y2hMM1d4RE9R?oc=5)
-
----
-
-### [「十二指腸潰瘍」の放置で起こる“3つの合併症”！『初期症状』悪化のサインを解説 (2026年12月2日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxT0M5azY2ZTU4eXFPbFE2SkhLZW5mazl3Q05sZW8ydk8wcnlRa3VPLUNNbnJMQVRsanFMYlp5RHE5Zzhmcm4xSGlzTVIzRmFOR0tjb3FEQklTS1NpSUE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">十二指腸潰瘍</span>
-
-<span class="news-basis">対応：「十二指腸潰瘍」→ 予測適応症「十二指腸潰瘍 (duodenal ulcer) (duodenal ulcer (disease))」（L5）</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxT0M5azY2ZTU4eXFPbFE2SkhLZW5mazl3Q05sZW8ydk8wcnlRa3VPLUNNbnJMQVRsanFMYlp5RHE5Zzhmcm4xSGlzTVIzRmFOR0tjb3FEQklTS1NpSUE?oc=5)
 
 ---
 

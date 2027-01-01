@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="ワソラン錠４０ｍｇ（選） に関するニュースは？">
-<strong>ワソラン錠４０ｍｇ（選）</strong> には現在 <strong>43 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
+<strong>ワソラン錠４０ｍｇ（選）</strong> には現在 <strong>44 件</strong>の関連ニュースがあり、予測適応症は 6 件です。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/verapamil/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（43 件）
+## 関連ニュース（44 件）
+
+### [「自律神経失調症」のサインとは？検査で異常がない“原因不明の不調”](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jMWhtdHgyTTY5Mjk0MzJNelE3SjhFRHJYZlJnSHBhTnZLTXR6WWVTeFBGRjFQZ1VkekdlQ1QxdWFxTzJGaWhqcHJpeUU2cnNMUjltVkkza1NsUmtlT3dZ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">動悸</span>
+
+<span class="news-basis">対応：「動悸」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jMWhtdHgyTTY5Mjk0MzJNelE3SjhFRHJYZlJnSHBhTnZLTXR6WWVTeFBGRjFQZ1VkekdlQ1QxdWFxTzJGaWhqcHJpeUU2cnNMUjltVkkza1NsUmtlT3dZ?oc=5)
+
+---
 
 ### [65歳で胸痛と息切れを訴えたことがきっかけで、先天性動脈管開存症が発見された。](https://news.google.com/rss/articles/CBMiowFBVV95cUxQb1RScWdZZTcwWWU5eDhhalZMVFlfODhpSTlUMGctZnU0WVlEY0V0dDRMdmpueDdXMmpVSEZ3WmFNYjExUk1vMEFIcWJkVVJMaDdUN2I1Vy1PUG5GeFB2aGtGZXhoQmpaYklRUWdzczFLeVMybWx3U2ZsWXYxaFNzLXZqMWN6U3RudWpZRW9xRHZRVTFWTFoyZWVJS0pPUUpnZ0s4?oc=5)
 

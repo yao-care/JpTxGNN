@@ -49,11 +49,27 @@ last_modified_at: 2027-01-01
 
 ---
 
-### [【闘病】痔の手術後に再び大量血便 肺に17個の転移があった『直腸がん』ステージ4](https://news.google.com/rss/articles/CBMieEFVX3lxTE5IWXZUaE9JeXdrOGhpQ3BiM2ExeGZzdWI2WjlSWENxdXFpV1kzRm9KZTRfNWVHXy1vU281MDM3Y2lrZ18zS1NGNUs4M0NoZW05QkpzT25yWGhJNWFVcmtyVzdRQklBR0VPN1RFWm9SRmdOQVlaMUhUUg?oc=5)
+### [「大腸がん」を疑う便の変化は血便だけ？排便の変化と検査を受ける目安 (2026年12月31日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNZ2dEWVJvOHMwTzBwYXE4Q1l3Q2ktdXdqeXR6SFFnSU5DOE1vNFBJaEY0d3FNUUVPUzJCVklocmZvTFREcjdVb2l0QTNpb2hBMVhsTlMzYTRXb0hpZ0E?oc=5)
 
 2026-12-31
 
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMieEFVX3lxTE5IWXZUaE9JeXdrOGhpQ3BiM2ExeGZzdWI2WjlSWENxdXFpV1kzRm9KZTRfNWVHXy1vU281MDM3Y2lrZ18zS1NGNUs4M0NoZW05QkpzT25yWGhJNWFVcmtyVzdRQklBR0VPN1RFWm9SRmdOQVlaMUhUUg?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5WeUVVVk15X05rUHk0SUcyTW9MREJYbHNwcDNHNFJuaXBvc2tpS0NRdURQakU4WUNRX0R3U0t0VjVWV1g5clFpVWxyV0djeVJMMl9EQmVyVHFRaDZVcGNleER0aTVYd01uMjUyYU12UklhaEt5RzNNV0V4Yzg?oc=5)
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNZ2dEWVJvOHMwTzBwYXE4Q1l3Q2ktdXdqeXR6SFFnSU5DOE1vNFBJaEY0d3FNUUVPUzJCVklocmZvTFREcjdVb2l0QTNpb2hBMVhsTlMzYTRXb0hpZ0E?oc=5)
+
+---
+
+### [S状結腸がん公表のBRAHMAN・TOSHI-LOW、切除手術が延期に 新たに3公演の出演見合わせを発表](https://news.google.com/rss/articles/CBMihgFBVV95cUxQcVhZZ1FzZFdiUkhGOVJqT0VDRnNxZ2h2Smx0YjZHUG5iNVU0bXZVVE1WTzgxVWhrRFAybExobFVnbGNjN0hCanBKOHZrR1h1aEVaOG9UeEhOVXZLZlRrWTBaTHZ1TEpPWDl4WklsN3lKR2FzOWVmSU1MQ2xyODZnNWdUQ2VFQQ?oc=5)
+
+2026-12-31
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMihgFBVV95cUxQcVhZZ1FzZFdiUkhGOVJqT0VDRnNxZ2h2Smx0YjZHUG5iNVU0bXZVVE1WTzgxVWhrRFAybExobFVnbGNjN0hCanBKOHZrR1h1aEVaOG9UeEhOVXZLZlRrWTBaTHZ1TEpPWDl4WklsN3lKR2FzOWVmSU1MQ2xyODZnNWdUQ2VFQQ?oc=5)
+
+---
+
+### [【闘病】痔の手術後に再び大量血便 肺に17個の転移があった『直腸がん』ステージ4](https://news.google.com/rss/articles/CBMiekFVX3lxTE9tbE94S3V6dG50UF8tUzlZSkVjTlg0SmpxQ0U4WWY1MXF1SURQaW9wd1FlWk1iejJJZmJHRzR0TUsxblRlcldJOVRfZmxMckg3WWl2elRWM3hwZEEzUTk1Rk53ZkkzQUhqLWc1RkowWUR1Y3JLVmtYZTB3?oc=5)
+
+2026-12-31
+
+出典: [メディカルドック](https://news.google.com/rss/articles/CBMiekFVX3lxTE9tbE94S3V6dG50UF8tUzlZSkVjTlg0SmpxQ0U4WWY1MXF1SURQaW9wd1FlWk1iejJJZmJHRzR0TUsxblRlcldJOVRfZmxMckg3WWl2elRWM3hwZEEzUTk1Rk53ZkkzQUhqLWc1RkowWUR1Y3JLVmtYZTB3?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE9jN1BYYlZUUVd1cDF6WnphNTcwUExsVFA2MFdQQWxTcnBQVURRZ1JIeUdCWlk0RGxnMWJ6R3FHekloY3hsWjdLamFVd3p6NFd5b201MnRfblh6WkdpdXoyNEpYN2IyTFBveXBtWkFqRDBwalNpM1NPYU5MLUM?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE1KUHZvc1FlWHF6NVJwbTZLenJzb0FxaHRfb0hRQWhieW14b2NMNXp0UEhOQ1htQ19rbFBYbVFCLWVIN3JJeWZRb0RvX1dWZ051ZHYxZ2hneWxsZXFEelJFUGZqbFJJemVsd2xueklNN0JQaXdKbkRxWDRMcFE?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE1oRTN4MmpqWUd4MC1GSFZrNXRRbkY5Rkh1bzhKdTBWMWdfbmEtMml1eF9HZWpxNjlVQlpndnN3QkhrRTRLNzByNFRaN3J3RVdLTnNQWVlSQjZ6SEFCRC1LZ3BEdTNaSG1weU5pR203RVVCNEpNYll5RGlfcDI?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE5WeUVVVk15X05rUHk0SUcyTW9MREJYbHNwcDNHNFJuaXBvc2tpS0NRdURQakU4WUNRX0R3U0t0VjVWV1g5clFpVWxyV0djeVJMMl9EQmVyVHFRaDZVcGNleER0aTVYd01uMjUyYU12UklhaEt5RzNNV0V4Yzg?oc=5)
 
 ---
 
@@ -414,22 +430,6 @@ last_modified_at: 2027-01-01
 2026-12-19
 
 出典: [山陽新聞](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9kQ1lzamRGdjVvcVNVR3VySmlDZWZqcVd2SUhaci1tTlJZbDk0bEU3MGdELXZUTjBnbmk5ZVF0NEZnUEVYRHVfQUIzUThxZDNIV3BQSkRNR0p3QzVPXzlmX1o4aw?oc=5)
-
----
-
-### [「初めて見たかも」財津和夫、大腸がん公表から9年〝78歳の激レア姿〟に「確か結構背は高いんだよね」「超超素敵!!」の声 - Excite エキサイト](https://news.google.com/rss/articles/CBMibkFVX3lxTE41NDJVa250amZXbmJRSFp4YnBDOUVmRTlDWnpEOG92Y0JxSnlUdnppVmRuWksyMzhBdjFiTDdBSEZhSUdhYmxfTmlMYVBpWmd6MmlsQjE5YlF4OGdPU3pmWW02WUZNd2d6WTlxTzJn?oc=5)
-
-2026-12-19
-
-出典: [Excite エキサイト](https://news.google.com/rss/articles/CBMibkFVX3lxTE41NDJVa250amZXbmJRSFp4YnBDOUVmRTlDWnpEOG92Y0JxSnlUdnppVmRuWksyMzhBdjFiTDdBSEZhSUdhYmxfTmlMYVBpWmd6MmlsQjE5YlF4OGdPU3pmWW02WUZNd2d6WTlxTzJn?oc=5)
-
----
-
-### [立川志らく、脳梗塞と大腸がん療養の立川談四楼にエール “政治思想”真逆も「互いに尊重し合っている」](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBFMVpZaG9nNlVEeTdVay1Vd09lbXMtN2V1SjJ2Tll5V1NVeUx0bzlKMklDaEN5RmJvT2dZalJJZDJfYkZUdmFQNzNTZXJzMTVpeWNHdk9xY3g2MUUwdEN4cWEzVQ?oc=5)
-
-2026-12-18
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBFMVpZaG9nNlVEeTdVay1Vd09lbXMtN2V1SjJ2Tll5V1NVeUx0bzlKMklDaEN5RmJvT2dZalJJZDJfYkZUdmFQNzNTZXJzMTVpeWNHdk9xY3g2MUUwdEN4cWEzVQ?oc=5)
 
 ---
 
