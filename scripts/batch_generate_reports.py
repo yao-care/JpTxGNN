@@ -141,6 +141,75 @@ def generate_report_for_drug(
     return result
 
 
+# 產報告前先驗 prompt（2027-01-01）：2026-12 建的 8 站 prompt 整份是捐出站 CZTxGNN 的捷克文，
+# UA 據此產了 320 份捷克文報告，產完才發現。判定在母 repo .claude/report_lang.py（同步到 tools/txgnn/.claude/）。
+def _preflight_prompt_language():
+    root = Path(__file__).resolve().parents[1]
+    for c in (root / "tools" / "txgnn" / ".claude", root.parent / "txgnn" / ".claude"):
+        if (c / "report_lang.py").exists():
+            sys.path.insert(0, str(c))
+            break
+    else:
+        print("✗ 找不到 report_lang.py，無法驗 prompt 語言；先跑 sync_site_tools.py")
+        sys.exit(2)
+    import report_lang as rl
+    cfg = root / "docs" / "_config.yml"
+    lang = ""
+    if cfg.exists():
+        for line in cfg.read_text(encoding="utf-8").splitlines():
+            if line.strip().startswith("lang:"):
+                lang = line.split(":", 1)[1].strip().strip("'\"")
+                break
+    if not lang:
+        print("✗ docs/_config.yml 沒有 lang，無法驗 prompt 語言")
+        sys.exit(2)
+    p = root / "prompts" / "pharmacist_v5_storytelling.md"
+    if not p.exists():
+        print(f"✗ 找不到 {p}")
+        sys.exit(2)
+    bad = rl.prompt_lang_problems(p.read_text(encoding="utf-8"), lang)
+    if bad:
+        print("✗ 報告 prompt 的輸出語言不對，先修 prompt 再產報告：")
+        for b in bad:
+            print("  - " + b)
+        sys.exit(2)
+
+
+# 產完當場驗語言（2027-01-01）：UA 的 320 份捷克文報告是產完很久才被發現的。
+# 這一關只看這次產出的報告；判定在母 repo .claude/report_lang.py（同步到 tools/txgnn/.claude/）。
+def _check_generated_language(drug_dirs):
+    root = Path(__file__).resolve().parents[1]
+    for c in (root / "tools" / "txgnn" / ".claude", root.parent / "txgnn" / ".claude"):
+        if (c / "report_lang.py").exists():
+            sys.path.insert(0, str(c)); break
+    else:
+        return
+    import report_lang as rl
+    lang = ""
+    cfg = root / "docs" / "_config.yml"
+    if cfg.exists():
+        for line in cfg.read_text(encoding="utf-8").splitlines():
+            if line.strip().startswith("lang:"):
+                lang = line.split(":", 1)[1].strip().strip("'\""); break
+    if not lang:
+        return
+    bad = []
+    for d in drug_dirs:
+        f = root / "data" / "notes" / Path(d).name / "drug_pharmacist_notes.md"
+        if not f.exists():
+            continue
+        t = f.read_text(encoding="utf-8", errors="replace")
+        why = rl.check_text(t, lang) or ("、".join(rl.script_problems(t, lang)) or None)
+        if why:
+            bad.append((Path(d).name, why))
+    if bad:
+        print("-" * 60)
+        print(f"✗ 這次產的報告有 {len(bad)} 份不是本站語言（{rl.base_lang(lang)}），先修 prompt 或重產，不要往下走：")
+        for n, w in bad[:10]:
+            print(f"  - {n}：{w}")
+        sys.exit(3)
+
+
 def main():
     parser = argparse.ArgumentParser(description="Batch generate reports for drug bundles")
     parser.add_argument("--drugs", type=str, help="Comma-separated list of drug names")
@@ -155,6 +224,8 @@ def main():
     parser.add_argument("--model", type=str, default="sonnet", help="Claude model (default: sonnet)")
 
     args = parser.parse_args()
+
+    _preflight_prompt_language()
 
     # Get drug list
     if args.drugs:
@@ -206,6 +277,7 @@ def main():
     # Summary
     print("-" * 60)
     print(f"完成: {success_count} 成功, {skip_count} 跳過, {error_count} 錯誤")
+    _check_generated_language(drug_dirs)
 
     # Save results
     if args.output:

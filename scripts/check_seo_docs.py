@@ -874,6 +874,13 @@ import build_local_facts_table as _blf  # noqa: E402
 import local_facts_table_lib as _lftl  # noqa: E402
 errors += _lftl.gate_errors(_blf.CFG)
 
+
+# 正文語言（2027-01-01）：藥師報告與藥物頁都要用本站 docs/_config.yml 的 lang 書寫。
+# 2026-09-17 發生過一次、偵測也寫好了卻沒有任何一站接進 gate，2027-01-01 建站時又發生（UA 產了 320 份捷克文報告），
+# 所以改由程式擋；判定規則在母 repo .claude/report_lang.py（同步到各站 tools/txgnn/.claude/）。
+from check_report_language import check_errors as _lang_errors  # noqa: E402
+errors += _lang_errors()
+
 if errors:
     print(f"docs SEO 守門：✗ {len(errors)} 項")
     for e in errors:
