@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Goserelin に関する健康ニュース。予測適応症 3 件。"
 permalink: /news/goserelin/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Goserelin 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Goserelin に関するニュースは？">
-<strong>Goserelin</strong> には現在 <strong>5 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
+<strong>Goserelin</strong> には現在 <strong>4 件</strong>の関連ニュースがあり、予測適応症は 3 件です。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/goserelin/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（5 件）
+## 関連ニュース（4 件）
 
 ### [女性アスリートの三主徴…エネルギー不足から無月経](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNnBfQjdYYV9YZHRyWm5JdnBSYmk1NUxIOURLRXZ2RzI5VTRaUEdZTlZmbFA0YVVwQmcxUXdxeFZBTnZ6VDJyS3RUWVRxbVB5ckJNWElBWExmaFMzM0paTjFvUmlueUFGOHhEN290X3RLeXJhTFVJYUdJTGcwZjZDdGZuVkI1YmRq?oc=5)
 
@@ -74,16 +74,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">対応：「無月経」→ 予測適応症「無月経 (Amenorrhea) (amenorrhea (disease))」（L3）</span>
 
 出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTzB5dWdQMjNhU1VPcFVZSHNULWl4X0dYNHBvVzhsZ1lYTjA0Q0tkTVV3VTNHdU5TNk1JYk9hUHdYam9kQ3dUQkZ4S1hNOEo1NHpRQzU5YUVERkpkYlc2SHl6Unh3cmJUNXJYNEVBWmFJQUlURkd4X2hLdWtoY3haLUUwb3BGd29IRGFtdC1MMEItdnlBanc?oc=5)
-
----
-
-### [無月経で悩んでいる人が無意識に続けている食生活は？](https://news.google.com/rss/articles/CBMiekFVX3lxTE0wdnpUbV9FNFZjZGRyalZIUjJSOUU5YlJOYzRGeGJLNHNIblkxQkNqcGJtblNoaTUtWmdZTTFQLVZQeDJzV0tYOVdualVhY2lCOUZ6S2hHZElJYnZndXJvV0E3VHBpc1F5WEtBTVh6Y1dPQ2lpOUYwY2ln?oc=5)
-
-2026-12-03 <span class="news-indication-tag">無月経</span>
-
-<span class="news-basis">対応：「無月経」→ 予測適応症「無月経 (Amenorrhea) (amenorrhea (disease))」（L3）</span>
-
-出典: [日本経済新聞](https://news.google.com/rss/articles/CBMiekFVX3lxTE0wdnpUbV9FNFZjZGRyalZIUjJSOUU5YlJOYzRGeGJLNHNIblkxQkNqcGJtblNoaTUtWmdZTTFQLVZQeDJzV0tYOVdualVhY2lCOUZ6S2hHZElJYnZndXJvV0E3VHBpc1F5WEtBTVh6Y1dPQ2lpOUYwY2ln?oc=5)
 
 ---
 

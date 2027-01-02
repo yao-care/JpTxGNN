@@ -3,9 +3,9 @@ layout: default
 title: "副鼻腔炎 (sinusitis) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "副鼻腔炎 (sinusitis) に関する健康ニュース。ニュース 13 件、関連医薬品 1 件。"
+description: "副鼻腔炎 (sinusitis) に関する健康ニュース。ニュース 12 件、関連医薬品 1 件。"
 permalink: /news/sinusitis/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # 副鼻腔炎 (sinusitis) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="副鼻腔炎 (sinusitis) に関するニュースは？">
-<strong>副鼻腔炎 (sinusitis)</strong> には現在 <strong>13 件</strong>の関連ニュースと 1 件の関連医薬品があります。
+<strong>副鼻腔炎 (sinusitis)</strong> には現在 <strong>12 件</strong>の関連ニュースと 1 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2027-01-01
 </ul>
 </div>
 
-## 関連ニュース（13 件）
+## 関連ニュース（12 件）
 
 ### [急性ウイルス性鼻副鼻腔炎の治療市場―2026年～2034年の世界市場規模、シェア、動向および成長に関するレポート](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3LWxEbkdBTEFSWXQyR2paekwyLXFCMFU3LTFudFpqNDA5YWVpSXhiVG1pSkozT0N1WVBMUmhuaEFiRVZwQmdUaUlfRXVZalE?oc=5)
 
@@ -125,14 +125,6 @@ last_modified_at: 2027-01-01
 2026-12-03
 
 出典: [mi-mollet（ミモレ）](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JRjNYdC1lRUFxUGFoYllkR0JxcURNSEx4cV9OczdXTEhMM1BTX2Y3d0JubGhZeUJsSzNhMTgxTlhTZ2pDQ0lET1RmeUhaQW8?oc=5)
-
----
-
-### [急性副鼻腔炎による鼻づまり、頭痛を軽減する方法](https://news.google.com/rss/articles/CBMinAFBVV95cUxQVmJhVzZ1VUhIaWFneTFwWEg5UEdGRkhPeXF6S2hpSWczeEgyaXU1SWxPbk9wZGZjS1QyYmZKX21EVDFvSkI5dEZ3dmVqV3FFOUFXLVBPRmlUTjRzX2VsNnJTc1Z2WllrOThzbFJFclZiZEk2UWtCT19sOXZwZ2dRYWgyS2ZQakNVcjU3R04tZnNwY1VVZl9GQTlfdG0?oc=5)
-
-2026-12-03
-
-出典: [Laodong.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQVmJhVzZ1VUhIaWFneTFwWEg5UEdGRkhPeXF6S2hpSWczeEgyaXU1SWxPbk9wZGZjS1QyYmZKX21EVDFvSkI5dEZ3dmVqV3FFOUFXLVBPRmlUTjRzX2VsNnJTc1Z2WllrOThzbFJFclZiZEk2UWtCT19sOXZwZ2dRYWgyS2ZQakNVcjU3R04tZnNwY1VVZl9GQTlfdG0?oc=5)
 
 ---
 

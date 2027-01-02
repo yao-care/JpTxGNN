@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Olopatadine に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/olopatadine/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # Olopatadine 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Olopatadine に関するニュースは？">
-<strong>Olopatadine</strong> には現在 <strong>17 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>Olopatadine</strong> には現在 <strong>15 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/olopatadine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（17 件）
+## 関連ニュース（15 件）
 
 ### [乾癬患者へ、「もう少し良くしたい」を医師に伝えて](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ONUN0a0dOWWI3Y2ZiNVF0Z3Rndk8xcExLRGJsVkhINVFfaDZBelV2b2ZjcHYxUlBhMk5HSkpVdFNJYTBVeWhuZkpZSQ?oc=5)
 
@@ -182,26 +182,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">対応：「皮膚炎」→ 既存の適応症</span>
 
 出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxNXzA1MFNwdzF6MkZsekh6U2c2NkwxSVloNHEteEFuYnlxSG83VkdGbzhuS3ZFanNObEdrZUdIN2pMN09KZTAzUEFjMV9xM2V0aUZrN2JtVFZ6cWo0REFza0cyV2wwVmxBLVpMd2cwQlZQTDlOS0Qxa3RLeDBwcGMtall3Z3RkRFZNWHM5VTlESzFpWUNqVkE?oc=5)
-
----
-
-### [乾癬性関節炎がテーマ｜患者・家族向け無料オンライン講演会「第2回インスパイアセミナー」を2027年2月27日（土）に開催 - PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE5SQ2lkVlFOdld3amxrNnZDd1B5VnJBMkYyYjRYMS13bThONTRsRU42VlJxenFtSGtZdVNMbjNRcEhzWFFkbEl4V1RvdlZUVEtUeWJvOTZ3SVRmeW5tSVcxdzRVUXpqS2dUbUE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">関節炎</span> <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">対応：「乾癬」→ 既存の適応症</span>
-
-出典: [PR TIMES](https://news.google.com/rss/articles/CBMiakFVX3lxTE5SQ2lkVlFOdld3amxrNnZDd1B5VnJBMkYyYjRYMS13bThONTRsRU42VlJxenFtSGtZdVNMbjNRcEhzWFFkbEl4V1RvdlZUVEtUeWJvOTZ3SVRmeW5tSVcxdzRVUXpqS2dUbUE?oc=5)
-
----
-
-### [乾癬性関節炎がテーマの第2回インスパイアセミナー、2027年2月開催 - Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9rT3pmcnRMUEhOOHM4ZXZkZzZIQmlIeEZVUUhhVnN6MnBTdHMwLWhyZkxhSkgyWS1FNlZwOHhhcERZT3lNNUVj?oc=5)
-
-2026-12-03 <span class="news-indication-tag">関節炎</span> <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">対応：「乾癬」→ 既存の適応症</span>
-
-出典: [Dellows News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9rT3pmcnRMUEhOOHM4ZXZkZzZIQmlIeEZVUUhhVnN6MnBTdHMwLWhyZkxhSkgyWS1FNlZwOHhhcERZT3lNNUVj?oc=5)
 
 ---
 

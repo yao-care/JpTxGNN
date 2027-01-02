@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Anastrozole に関する健康ニュース。予測適応症 5 件。"
 permalink: /news/anastrozole/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Anastrozole 関連ニュース
@@ -299,6 +299,16 @@ last_modified_at: 2027-01-01
 
 ---
 
+### [白血病の治療費はいくら？抗がん剤・骨髄移植の総額と使える公的制度｜医師監修](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Jei1KZ0lXWHVRWHVnT3RXTDhuZHV5OGVhWEM1NS1qSUttdXYxcERRU1JEdUZxR3piek95aU1GWDktaEVDVmtoUzRDX1ZiaEFoa3VBNnJtbldDTnYtcHRz?oc=5)
+
+2026-12-28 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 予測適応症「monocytic leukemia」（L5）</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Jei1KZ0lXWHVRWHVnT3RXTDhuZHV5OGVhWEM1NS1qSUttdXYxcERRU1JEdUZxR3piek95aU1GWDktaEVDVmtoUzRDX1ZiaEFoa3VBNnJtbldDTnYtcHRz?oc=5)
+
+---
+
 ### [Lunit、エジプトの国家乳がん検診にAI供給](https://news.google.com/rss/articles/CBMigAFBVV95cUxNRXAwUThYdTBoamdYcVB3MTlHT0ViQXo0R1hWd1F0b2pGZEJ4S1pWQXFlUG9rZlN0bXdnM29sSGJZb3c0bFU5Zk9EZFZfdXJDSG4yMDVjZU54azFBZ0Zxc3BnS3dDSzI1aFdBZGNpVjhJRG02TXlZNlRIQVdTQlh5a9IBlAFBVV95cUxNUkNhcTFPQUVjVE50NGExS29jVl93emtycFdPbHJnaktMMDh6RnFVd29VbTF1MGZsMzJub0VwTFBTR0dwaEo1NDBxTWU0Y3hWME5QbHdhN1JWcDJfZTBMVGVpNmticzY3WG5SbmV4SWhwcTZ6bG1OQ0ZjLWVVdVBGal9iNnhHUG1Ud3Y0U1Y1dGtOQ2pu?oc=5)
 
 2026-12-28 <span class="news-indication-tag">乳がん</span>
@@ -329,6 +339,16 @@ last_modified_at: 2027-01-01
 
 ---
 
+### [Brock Bowers、白血病と闘うNapa HighのAbramへ支援を呼びかけ「Napa、Abramのために団結しよう」](https://news.google.com/rss/articles/CBMiT0FVX3lxTE93dW5Db213ZEZxTHpxaDdzZWhwWGhvbWZtMHh4dXFESUNPR3p5enhkLUk4MWZuUTViT0ItRlB1bkd5dk14VVNzQmp6Qk0xdzA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 予測適応症「monocytic leukemia」（L5）</span>
+
+出典: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE93dW5Db213ZEZxTHpxaDdzZWhwWGhvbWZtMHh4dXFESUNPR3p5enhkLUk4MWZuUTViT0ItRlB1bkd5dk14VVNzQmp6Qk0xdzA?oc=5)
+
+---
+
 ### [上島竜兵さんを失った直後に乳がんに 妻・広川ひかるの日々に迫る](https://news.google.com/rss/articles/CBMib0FVX3lxTFBzME1xNlZLbmxTblhzTGVWM0s4VzdwaWt5clFhX1gybU16dUtuU0dvbEhKc0JWc2lvMEw2R3FNdGRjaEc1ak44WS1PMUF3MzRNdzJjQ2xHclAxUHpWYkVybmJlQnEtM3l1TnRxOUxyVQ?oc=5)
 
 2026-12-27 <span class="news-indication-tag">乳がん</span>
@@ -336,16 +356,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [山陽新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTFBzME1xNlZLbmxTblhzTGVWM0s4VzdwaWt5clFhX1gybU16dUtuU0dvbEhKc0JWc2lvMEw2R3FNdGRjaEc1ak44WS1PMUF3MzRNdzJjQ2xHclAxUHpWYkVybmJlQnEtM3l1TnRxOUxyVQ?oc=5)
-
----
-
-### [痛風が再発したと思っていた男性は、白血病だと知って衝撃を受けた。](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQm1yckhXeEdXT0NsaVRsMFNZcWxXSlJ2Y2hHck9vSzQtbTkwQkx3SzVsQ29FQTJINnNDVm5scUlsVnR4aDRJaHpNNkNTaEw0dk5ISkp5em4xSWltZ1RiS3JsS1NidF9rYnM0Smpqb3FlSjBlUVZaSmZkLXJqa1J1NHgxellIOWtxeDJLZ2NQN1lRRW1YdWlDUkFWb3BTOGc?oc=5)
-
-2026-12-27 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">痛風</span>
-
-<span class="news-basis">対応：「白血病」→ 予測適応症「monocytic leukemia」（L5）</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQm1yckhXeEdXT0NsaVRsMFNZcWxXSlJ2Y2hHck9vSzQtbTkwQkx3SzVsQ29FQTJINnNDVm5scUlsVnR4aDRJaHpNNkNTaEw0dk5ISkp5em4xSWltZ1RiS3JsS1NidF9rYnM0Smpqb3FlSjBlUVZaSmZkLXJqa1J1NHgxellIOWtxeDJLZ2NQN1lRRW1YdWlDUkFWb3BTOGc?oc=5)
 
 ---
 
@@ -366,6 +376,16 @@ last_modified_at: 2027-01-01
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPc3d4RDhkamhETVRqdEZYS205NzFPdWlreWlMZzVOTVNNellMN1lJYklOMTNfNmFjaGlQamFQMDFtMlRwRXVzM2VxV0ZoY2tPLVk4MjRYMnNEeWJCTDAtdXNrcjAxYUwtZmQ1S2E5RnFvX2h2Q2tBa3AxUk1MenZ3bTJBRkl5M3JELU5JMDNn?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFByOXZXVmVEOWRSenFzV1BNTWtBWk52V05BN0RwTlhiT20yZ2JlNG9CZ0dqMDM5bEcwMXd2WlQ2V1RsWHoxOUVlUFRhQ0FfQkNzSzEwWllZR0Jtbkw5MjNVdEEydkltb1RVUTM0WmZJS3ROOFpLdnFrVU1KZmpTM0E?oc=5)
+
+---
+
+### [発熱でも貧血でもない…白血病を告げられた61歳シングルマザーが｢いつものこと｣と見過ごしていた"体の異変"](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DbF9VTW9nalRyNDZxbFB3NDZSQy1zbl9fc2Ewak5sczNqdTNYX3BpTVZYVUowTm9NRE1jOEo4UF94c1A1RW1ueUtXVlRXM2RJUGIzNw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">貧血</span>
+
+<span class="news-basis">対応：「白血病」→ 予測適応症「monocytic leukemia」（L5）</span>
+
+出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DbF9VTW9nalRyNDZxbFB3NDZSQy1zbl9fc2Ewak5sczNqdTNYX3BpTVZYVUowTm9NRE1jOEo4UF94c1A1RW1ueUtXVlRXM2RJUGIzNw?oc=5)
 
 ---
 
@@ -516,26 +536,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
 
 出典: [Laodong.vn](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQenJ0a2hqX1pMU0tMV2dfYS1sTVZ6SzBBTlZxdDJ0a3ZoYVdlazk2azhOc3A2bHVGd2VoU2tTQmJ6V0NjNWdFU1BSaDUzR2ZSWm5adHRGYlZrOFpWNzg4TUdxYlhQRWVoeC00cFdmNm1MdTBEZ3ZVWTZPdkpDemxNMGNndzI5MDBpUklBY1d5MnVvQ2JaeUM5NHphMkhTQkxYd1ZheHZvLVFrRnVsZExqY0N0NXNVUTBVN2lzdGludko?oc=5)
-
----
-
-### [遺伝性乳がんで診断申請 - 着床前の受精卵、学会審査【医療と健康ニュース】](https://news.google.com/rss/articles/CBMiX0FVX3lxTE43NzV3cDZWNE81R0dKdDMtSjRKV1d3aXhCNXc4czQ4bUJfbElnXzZSMURkalhYNEpWUlpkN2o1Snh0ajVIT2ZRNnFMTWdZeVlOQnA4bHJ2ZGVmZElLTnNB?oc=5)
-
-2026-12-24 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [奈良新聞](https://news.google.com/rss/articles/CBMiX0FVX3lxTE43NzV3cDZWNE81R0dKdDMtSjRKV1d3aXhCNXc4czQ4bUJfbElnXzZSMURkalhYNEpWUlpkN2o1Snh0ajVIT2ZRNnFMTWdZeVlOQnA4bHJ2ZGVmZElLTnNB?oc=5)
-
----
-
-### [PIK3CA遺伝子変異陽性でHR陽性HER2陰性の手術不能または再発乳癌に経口PI3Kα選択的阻害薬イナボリシブが承認申請](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMFBVd1VRR1JwWG5GZGxsREFiVGplMFlqX0hoX210QlVHVEhJczFZazRFWUY2T2tyLXRkallUdzMxWldicUZNU19tWDdNdW43cmw5VjJYalV0UFN4MkZLZ2FnSWRnNi1XOXlOOWNoTmpxWDVjNGVWUWtsX2tGU2tITmVfWk5vcXVi?oc=5)
-
-2026-12-24 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">対応：「乳癌」→ 既存の適応症</span>
-
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMFBVd1VRR1JwWG5GZGxsREFiVGplMFlqX0hoX210QlVHVEhJczFZazRFWUY2T2tyLXRkallUdzMxWldicUZNU19tWDdNdW43cmw5VjJYalV0UFN4MkZLZ2FnSWRnNi1XOXlOOWNoTmpxWDVjNGVWUWtsX2tGU2tITmVfWk5vcXVi?oc=5)
 
 ---
 

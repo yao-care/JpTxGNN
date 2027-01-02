@@ -3,9 +3,9 @@ layout: default
 title: "無月経 (amenorrhea) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "無月経 (amenorrhea) に関する健康ニュース。ニュース 5 件、関連医薬品 3 件。"
+description: "無月経 (amenorrhea) に関する健康ニュース。ニュース 4 件、関連医薬品 3 件。"
 permalink: /news/amenorrhea/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # 無月経 (amenorrhea) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="無月経 (amenorrhea) に関するニュースは？">
-<strong>無月経 (amenorrhea)</strong> には現在 <strong>5 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>無月経 (amenorrhea)</strong> には現在 <strong>4 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ last_modified_at: 2027-01-01
 </ul>
 </div>
 
-## 関連ニュース（5 件）
+## 関連ニュース（4 件）
 
 ### [女性アスリートの三主徴…エネルギー不足から無月経](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNnBfQjdYYV9YZHRyWm5JdnBSYmk1NUxIOURLRXZ2RzI5VTRaUEdZTlZmbFA0YVVwQmcxUXdxeFZBTnZ6VDJyS3RUWVRxbVB5ckJNWElBWExmaFMzM0paTjFvUmlueUFGOHhEN290X3RLeXJhTFVJYUdJTGcwZjZDdGZuVkI1YmRq?oc=5)
 
@@ -63,14 +63,6 @@ last_modified_at: 2027-01-01
 2026-12-16
 
 出典: [読売新聞](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTzB5dWdQMjNhU1VPcFVZSHNULWl4X0dYNHBvVzhsZ1lYTjA0Q0tkTVV3VTNHdU5TNk1JYk9hUHdYam9kQ3dUQkZ4S1hNOEo1NHpRQzU5YUVERkpkYlc2SHl6Unh3cmJUNXJYNEVBWmFJQUlURkd4X2hLdWtoY3haLUUwb3BGd29IRGFtdC1MMEItdnlBanc?oc=5)
-
----
-
-### [無月経で悩んでいる人が無意識に続けている食生活は？](https://news.google.com/rss/articles/CBMiekFVX3lxTE0wdnpUbV9FNFZjZGRyalZIUjJSOUU5YlJOYzRGeGJLNHNIblkxQkNqcGJtblNoaTUtWmdZTTFQLVZQeDJzV0tYOVdualVhY2lCOUZ6S2hHZElJYnZndXJvV0E3VHBpc1F5WEtBTVh6Y1dPQ2lpOUYwY2ln?oc=5)
-
-2026-12-03
-
-出典: [日本経済新聞](https://news.google.com/rss/articles/CBMiekFVX3lxTE0wdnpUbV9FNFZjZGRyalZIUjJSOUU5YlJOYzRGeGJLNHNIblkxQkNqcGJtblNoaTUtWmdZTTFQLVZQeDJzV0tYOVdualVhY2lCOUZ6S2hHZElJYnZndXJvV0E3VHBpc1F5WEtBTVh6Y1dPQ2lpOUYwY2ln?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Etoposide に関する健康ニュース。予測適応症 10 件。"
 permalink: /news/etoposide/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Etoposide 関連ニュース
@@ -154,6 +154,16 @@ last_modified_at: 2027-01-01
 
 ---
 
+### [白血病の治療費はいくら？抗がん剤・骨髄移植の総額と使える公的制度｜医師監修](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Jei1KZ0lXWHVRWHVnT3RXTDhuZHV5OGVhWEM1NS1qSUttdXYxcERRU1JEdUZxR3piek95aU1GWDktaEVDVmtoUzRDX1ZiaEFoa3VBNnJtbldDTnYtcHRz?oc=5)
+
+2026-12-28 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Jei1KZ0lXWHVRWHVnT3RXTDhuZHV5OGVhWEM1NS1qSUttdXYxcERRU1JEdUZxR3piek95aU1GWDktaEVDVmtoUzRDX1ZiaEFoa3VBNnJtbldDTnYtcHRz?oc=5)
+
+---
+
 ### [Celltrion、日本の血液がん抗がん剤「Truxima」承認…固形がんに続きポートフォリオ完成 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTFBmQm0ySHlUYTluNVd1OEdrYWxETmd4UDRoMHhRXzhEUTJjWEVGaENLYnFkNVFMWWlwVloxemRSOHBFNGVPN1NtYTVuR3hBYVlWaGRnallpMEtWWTh0NldpZlh0dnB4anRRa1J0WkduTE8zNEVD?oc=5)
 
 2026-12-28 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">血液がん</span>
@@ -164,13 +174,23 @@ last_modified_at: 2027-01-01
 
 ---
 
-### [痛風が再発したと思っていた男性は、白血病だと知って衝撃を受けた。](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQm1yckhXeEdXT0NsaVRsMFNZcWxXSlJ2Y2hHck9vSzQtbTkwQkx3SzVsQ29FQTJINnNDVm5scUlsVnR4aDRJaHpNNkNTaEw0dk5ISkp5em4xSWltZ1RiS3JsS1NidF9rYnM0Smpqb3FlSjBlUVZaSmZkLXJqa1J1NHgxellIOWtxeDJLZ2NQN1lRRW1YdWlDUkFWb3BTOGc?oc=5)
+### [Brock Bowers、白血病と闘うNapa HighのAbramへ支援を呼びかけ「Napa、Abramのために団結しよう」](https://news.google.com/rss/articles/CBMiT0FVX3lxTE93dW5Db213ZEZxTHpxaDdzZWhwWGhvbWZtMHh4dXFESUNPR3p5enhkLUk4MWZuUTViT0ItRlB1bkd5dk14VVNzQmp6Qk0xdzA?oc=5)
 
-2026-12-27 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">痛風</span>
+2026-12-27 <span class="news-indication-tag">白血病</span>
 
 <span class="news-basis">対応：「白血病」→ 既存の適応症</span>
 
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQm1yckhXeEdXT0NsaVRsMFNZcWxXSlJ2Y2hHck9vSzQtbTkwQkx3SzVsQ29FQTJINnNDVm5scUlsVnR4aDRJaHpNNkNTaEw0dk5ISkp5em4xSWltZ1RiS3JsS1NidF9rYnM0Smpqb3FlSjBlUVZaSmZkLXJqa1J1NHgxellIOWtxeDJLZ2NQN1lRRW1YdWlDUkFWb3BTOGc?oc=5)
+出典: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE93dW5Db213ZEZxTHpxaDdzZWhwWGhvbWZtMHh4dXFESUNPR3p5enhkLUk4MWZuUTViT0ItRlB1bkd5dk14VVNzQmp6Qk0xdzA?oc=5)
+
+---
+
+### [発熱でも貧血でもない…白血病を告げられた61歳シングルマザーが｢いつものこと｣と見過ごしていた"体の異変"](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DbF9VTW9nalRyNDZxbFB3NDZSQy1zbl9fc2Ewak5sczNqdTNYX3BpTVZYVUowTm9NRE1jOEo4UF94c1A1RW1ueUtXVlRXM2RJUGIzNw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">貧血</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DbF9VTW9nalRyNDZxbFB3NDZSQy1zbl9fc2Ewak5sczNqdTNYX3BpTVZYVUowTm9NRE1jOEo4UF94c1A1RW1ueUtXVlRXM2RJUGIzNw?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">対応：「白血病」→ 既存の適応症</span>
 
 出典: [Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxPeWZVNXQtUVlNQmpNTkRteHVuZ1g0WkRFM0Y4MTdtd3Q4dXVZVWdKeDFBR3VyX1RHVDRaTVBHazRqTjViZlp4M1g4c0pnZ1pCeXlIcDFZVk9DekNfUmd1VndiNm9KamNxOHE0Ul9yLVZsc2x0cHdoVGF5VFp1Y3hmRNIBlAFBVV95cUxPUk44NU1rZjJXaDloeE9OME5LSHc2SllBSDdzMXdQSjk4XzF5U2hiaG1ObVdwd3dpemRfd1RuWjQyT0RvU2U4OUQwd2dtOUpkc0lDc1dpbll1ek4wZW5OZ1BSYk5ZcVVFcFpxZlFsb1JDcjhZWFltcmpNby1Ra2V3RGdMVF84elZsZUp0ZnBKc0lyRl9w?oc=5)
-
----
-
-### [小児の骨痛症状に基づいて、急性白血病の可能性に注意してください。](https://news.google.com/rss/articles/CBMijAFBVV95cUxPNGlzN1dIZV83MU82aHBaNi1uSXQwZzlHUGRfeEtGTlppTTZhY1UweGlvSnl3azdnTGtVMjlVWER5dVdSSldSX0JhMFNtU0VvSlhpTEZHTk9kdkRlYm1JZ0NrQjRvejJCTnVVRHhaSGxFUzJ3ZHhmYUY4X0lTdHZHbnlIYmx6cEJJRm9ySA?oc=5)
-
-2026-12-16 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxPNGlzN1dIZV83MU82aHBaNi1uSXQwZzlHUGRfeEtGTlppTTZhY1UweGlvSnl3azdnTGtVMjlVWER5dVdSSldSX0JhMFNtU0VvSlhpTEZHTk9kdkRlYm1JZ0NrQjRvejJCTnVVRHhaSGxFUzJ3ZHhmYUY4X0lTdHZHbnlIYmx6cEJJRm9ySA?oc=5)
-
----
-
-### [「自分自身に期待してきた」急性白血病の診断から10年。アルビレックス新潟・早川史哉が今、最高の自分を実感する理由【コラム】](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3ZGxwV3pnaWJUaEtwaDVyT3E1RVNIWl9kbnp0enNub1FzR2ZQemd4YXNqLUtkc0t1SW4tR1k4bE9QekFKdTNRZVFYRm5tNzZTaXluMkVrR0R0TWxDUmVMSVYxWEw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
-
-出典: [フットボールチャンネル](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3ZGxwV3pnaWJUaEtwaDVyT3E1RVNIWl9kbnp0enNub1FzR2ZQemd4YXNqLUtkc0t1SW4tR1k4bE9QekFKdTNRZVFYRm5tNzZTaXluMkVrR0R0TWxDUmVMSVYxWEw?oc=5)
 
 ---
 

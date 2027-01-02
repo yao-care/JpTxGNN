@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Ceritinib に関する健康ニュース。予測適応症 9 件。"
 permalink: /news/ceritinib/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Ceritinib 関連ニュース
@@ -42,6 +42,16 @@ last_modified_at: 2027-01-01
 </div>
 
 ## 関連ニュース（50 件）
+
+### [Laboratoires Pierre Fabre：非小細胞肺がんを対象にelticertinibがFDAのファストトラック指定を取得](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUFFkUTlndjFfemNhbTdvN1k0YjB4R1BaYVZjOGtsMC1mQTJDVUVjNUNfREN4QmpGSUZVeVhDWDlEZXFtbGlNcDJYekl5RlFnem1CdG4wN1laQzROc2thcHlacDZhMkZoMFk5TllndG1uZmVRZlFRdG90dUhxd1VwVnFjcklrbkp0?oc=5)
+
+2027-01-02 <span class="news-indication-tag">非小細胞肺がん</span>
+
+<span class="news-basis">対応：「非小細胞肺がん」→ 既存の適応症</span>
+
+出典: [北海道新聞デジタル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUFFkUTlndjFfemNhbTdvN1k0YjB4R1BaYVZjOGtsMC1mQTJDVUVjNUNfREN4QmpGSUZVeVhDWDlEZXFtbGlNcDJYekl5RlFnem1CdG4wN1laQzROc2thcHlacDZhMkZoMFk5TllndG1uZmVRZlFRdG90dUhxd1VwVnFjcklrbkp0?oc=5)
+
+---
 
 ### [「絶対にやめて」15歳から電子タバコ吸った22歳の女性「肺がんで余命18カ月…」血を吐き判明した実態（ウィメンズヘルス）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9QZ3JJdmdBLVFXQUNrWEFrcEIza1NCQzhnV2ZDWkVIbDNoN1hXSUg3Xy15bWkxd2JEam1YMEhrWV9iaEI1cFo2NmRfZE1YNDJkaWRqal9wR3RzRFVnVWFDUF9vbldtQ1MzR0ZrS2NwWENqWUJrWDRlZFJQTVZRT3M?oc=5)
 
@@ -150,6 +160,16 @@ last_modified_at: 2027-01-01
 <span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
 
 出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE5sRHd5SEJVZzRrM0E0X1d3dDFqanJubTZGNGg4bjctNjg3TlFadjhfdjF1ZklCWlliY3FPU1R6MjA0emVIUXJEemZDODRUcmQ1d0RxY1N3dWNEWWhidmxYNjBhbWRvT2dPQlF6dnV3YmIzXzAz?oc=5)
+
+---
+
+### [レナサイエンス[4889]：非小細胞肺がんに対するニボルマブとPAI-1阻害薬RS5614の併用療法の第二相医師主導治験の最終結果のお知らせ 2026年12月28日(適時開示) ：日経会社情報DIGITAL](https://news.google.com/rss/articles/CBMiakFVX3lxTFB2TFE2ejZjVnphUkVNNTVKd1BlQm1ud05fUndGWGpaNGZ0SWZ6aXBtcW1MY1I2YTRuTEJ6N0VLR041N2pkOVZkZnpjTkJkazMxQ1VzOFd5N1Y2aHZaRUtfeXBLajE5ZlRlV1E?oc=5)
+
+2026-12-28 <span class="news-indication-tag">非小細胞肺がん</span>
+
+<span class="news-basis">対応：「非小細胞肺がん」→ 既存の適応症</span>
+
+出典: [日本経済新聞](https://news.google.com/rss/articles/CBMiakFVX3lxTFB2TFE2ejZjVnphUkVNNTVKd1BlQm1ud05fUndGWGpaNGZ0SWZ6aXBtcW1MY1I2YTRuTEJ6N0VLR041N2pkOVZkZnpjTkJkazMxQ1VzOFd5N1Y2aHZaRUtfeXBLajE5ZlRlV1E?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">対応：「非小細胞肺がん」→ 既存の適応症</span>
 
 出典: [医薬通信社](https://news.google.com/rss/articles/CBMi2gJBVV95cUxNa1ZSUEM3aThYWEFXTFdYOWNzZEVWcnNVVGxnNk83cm5zanBwbzluNW1PdXlST3A2RVlqOWQtVjBvdjJ1dUdydlEtU1VfRklfT0FYV0JxaGxaWV9LYUplbWk5NnZRdXlEbEN4b1hvNkRjT1Jra0VtUUc1a3ltQVVDUnJCSzdVeUVjTEVleWduamJ6bmFydFNlTVBKN25mdXcxMkt0OU5vNjJGM0V4bnRMck1URlZySjB0LVZGdlZfLXczZl9kTC1salc4RTQ2NmlBcFAwaXVvV2lnSkhydVIySG1zN3JDQ2R0V25IRDJrUHF3S181Yy1FcHBhbkJhYVMyc2VkeTh1V1N5QzRWaFdPVW9JU09uSlJNdi16Vlc2SFBVMUR6MldzWktrWHc5TjgtVjFHcVpCdm9pQkd1WHEzQlhFVGZMeE5ReTRvUGQ0RHJITXdwSk00UGJR?oc=5)
-
----
-
-### [持続的な乾いた咳があり、その後の診察で2種類の肺がんが同時に診断された。](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbHdyWndHVzZEcWVkSnk5NUYzdEYwS29RUlZ6TnhISUEwckFFWmdzUDZmR1FFNkt0X2hCMjdxSEhIdlZyUUphM3Q1eGE2cF9vN0RkNEdkZ3NHdmlQX0xQSFliQmszT2NXNUx6VGRndkp0bXp4aTljd3kwN0t1NE84T0VtVlk5TXI0VHBDbmVjZ3FMN3FfUWpJ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">肺がん</span>
-
-<span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
-
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbHdyWndHVzZEcWVkSnk5NUYzdEYwS29RUlZ6TnhISUEwckFFWmdzUDZmR1FFNkt0X2hCMjdxSEhIdlZyUUphM3Q1eGE2cF9vN0RkNEdkZ3NHdmlQX0xQSFliQmszT2NXNUx6VGRndkp0bXp4aTljd3kwN0t1NE84T0VtVlk5TXI0VHBDbmVjZ3FMN3FfUWpJ?oc=5)
-
----
-
-### [未治療のEGFR L858R変異陽性進行非小細胞肺がん、タルセバ＋サイラムザからタグリッソへの逐次治療はタグリッソ先行治療を上回らず](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9JMXN5b2dqa0g5OEwyTzMtUmVEeTBUUTYweGVSdWFZRTh3MWF5SnlxbXpwUGdBaGNfUFlyVld1bUQwS3lqUUhYRw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">非小細胞肺がん</span>
-
-<span class="news-basis">対応：「非小細胞肺がん」→ 既存の適応症</span>
-
-出典: [がん情報サイト「オンコロ」](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9JMXN5b2dqa0g5OEwyTzMtUmVEeTBUUTYweGVSdWFZRTh3MWF5SnlxbXpwUGdBaGNfUFlyVld1bUQwS3lqUUhYRw?oc=5)
 
 ---
 

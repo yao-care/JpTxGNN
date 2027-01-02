@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "むずむず脚症候群 (restless legs syndrome) に関する健康ニュース。ニュース 1 件、関連医薬品 7 件。"
 permalink: /news/restless-legs-syndrome/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # むずむず脚症候群 (restless legs syndrome) 関連ニュース
@@ -45,11 +45,11 @@ last_modified_at: 2026-12-31
 
 ## 関連ニュース（1 件）
 
-### [「脚に虫が這っている」子どもにもある「むずむず脚症候群」 成長痛との違いを小児科医が説明 (NBC長崎放送)](https://news.google.com/rss/articles/CBMijgFBVV95cUxOanRWdDh3VmM5Ym1OdU9hOTRiUEtsUmMtMUh0cVVTUVZINzVrWFU2VEVZS1dkMENOdlJEZjJyTjJJTENHNER4M19tbnFfelBrZDlkeW5SNE1NR1pEemhnZENZNGhqU1BDbldqX1pFU3QxX3pFMUpUX09jX2xUY2kzVTVEWkxtZm9NcnNjSTJn?oc=5)
+### [「脚に虫が這っている」子どもにもある「むずむず脚症候群」 成長痛との違いを小児科医が説明 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9wMmt2TXhKTE5sUmo0SmdfalhXa1RoT3FIVk1oOTJpNXdaZDlmWHBacWZTTjFROXdoSHJ0RFB0Y3hxdHB3ckx1dmE2RVJHSTlwQmpZVHRvMU1EWVZCUy1EaWxadjQtY2FsNU9Ibk53?oc=5)
 
 2026-12-29
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOanRWdDh3VmM5Ym1OdU9hOTRiUEtsUmMtMUh0cVVTUVZINzVrWFU2VEVZS1dkMENOdlJEZjJyTjJJTENHNER4M19tbnFfelBrZDlkeW5SNE1NR1pEemhnZENZNGhqU1BDbldqX1pFU3QxX3pFMUpUX09jX2xUY2kzVTVEWkxtZm9NcnNjSTJn?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9abjVyV1hyNnBmY3Bjdi1kNFFvMXdReklLajZGVDVzX0JIN3FYeFRyLXE2eUxlTTZPQzB6ak9mSXZPSl9ZeXQtMHQ2ek5TMlpYSEpkN2U2QjRJMnd2dkx5Vk5ZYnV1YUxKaUkzTjRrYzJxWEhCbkxkbC1qb0JsbzA?oc=5) · [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDbnRuRHpWa0wtMmZPYXEyaDUwTHZDRU9aRF9icVlfY3pHQXJkMFVRMWVuVW44QUcyLUMzcS1sVXhJeDJGaHNoU3hYTkJULWw2Tkk5dF9hbnROVXlCMWRzQkMtbw?oc=5) · [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiYEFVX3lxTE12TEJfbFdFRGVuZXZZcW9Sa1R0ekFEU1ZPYWVvNG1PclRnVk5OaUZLUzFFVXI5YjFJa05GM3A3NzN1eEUwclhjelc0U3V4T2VJdkE0SkQtY2FnQ05nc3BfRA?oc=5)
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9wMmt2TXhKTE5sUmo0SmdfalhXa1RoT3FIVk1oOTJpNXdaZDlmWHBacWZTTjFROXdoSHJ0RFB0Y3hxdHB3ckx1dmE2RVJHSTlwQmpZVHRvMU1EWVZCUy1EaWxadjQtY2FsNU9Ibk53?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOanRWdDh3VmM5Ym1OdU9hOTRiUEtsUmMtMUh0cVVTUVZINzVrWFU2VEVZS1dkMENOdlJEZjJyTjJJTENHNER4M19tbnFfelBrZDlkeW5SNE1NR1pEemhnZENZNGhqU1BDbldqX1pFU3QxX3pFMUpUX09jX2xUY2kzVTVEWkxtZm9NcnNjSTJn?oc=5) · [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiV0FVX3lxTFAzNHY0aW9EWE83T3d2M3dQdDJ4TW1BaUVtek05WVVuZFE3NENZS1pGcy1lcms4THY0NmdWck93ejJtdkkwMDlzZjlUTXpaZWtFQlhsWURSMA?oc=5) · [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDbnRuRHpWa0wtMmZPYXEyaDUwTHZDRU9aRF9icVlfY3pHQXJkMFVRMWVuVW44QUcyLUMzcS1sVXhJeDJGaHNoU3hYTkJULWw2Tkk5dF9hbnROVXlCMWRzQkMtbw?oc=5) · [TBS NEWS DIG](https://news.google.com/rss/articles/CBMiYEFVX3lxTE12TEJfbFdFRGVuZXZZcW9Sa1R0ekFEU1ZPYWVvNG1PclRnVk5OaUZLUzFFVXI5YjFJa05GM3A3NzN1eEUwclhjelc0U3V4T2VJdkE0SkQtY2FnQ05nc3BfRA?oc=5)
 
 ---
 

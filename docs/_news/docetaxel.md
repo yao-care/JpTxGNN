@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Docetaxel に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/docetaxel/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Docetaxel 関連ニュース
@@ -41,6 +41,36 @@ last_modified_at: 2027-01-01
 
 ## 関連ニュース（50 件）
 
+### [Laboratoires Pierre Fabre：非小細胞肺がんを対象にelticertinibがFDAのファストトラック指定を取得](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUFFkUTlndjFfemNhbTdvN1k0YjB4R1BaYVZjOGtsMC1mQTJDVUVjNUNfREN4QmpGSUZVeVhDWDlEZXFtbGlNcDJYekl5RlFnem1CdG4wN1laQzROc2thcHlacDZhMkZoMFk5TllndG1uZmVRZlFRdG90dUhxd1VwVnFjcklrbkp0?oc=5)
+
+2027-01-02 <span class="news-indication-tag">非小細胞肺がん</span>
+
+<span class="news-basis">対応：「非小細胞肺がん」→ 既存の適応症</span>
+
+出典: [北海道新聞デジタル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUFFkUTlndjFfemNhbTdvN1k0YjB4R1BaYVZjOGtsMC1mQTJDVUVjNUNfREN4QmpGSUZVeVhDWDlEZXFtbGlNcDJYekl5RlFnem1CdG4wN1laQzROc2thcHlacDZhMkZoMFk5TllndG1uZmVRZlFRdG90dUhxd1VwVnFjcklrbkp0?oc=5)
+
+---
+
+### [【闘病】2児の母を襲った希少がん『平滑筋肉腫』ステージ4…摘出半年で肝臓・肺・骨に転移 (メディカルドック)](https://news.google.com/rss/articles/CBMijgFBVV95cUxPcmdrWkdkaFhuSjBpb19rdkFSOEp0Tm1vZmdiRlpGVlVtTE14d0tIZmJ0bk9fLXNuQ0MxdjJRRjJQR3dfNGZZbDF0aGdWMXExRERvaUNiYTl5VW5rcUI0SU1CdlhqWWNuSkV2bGpQYlpfdm9JclN1UGJib2xsT1VBR3BBSEJYRU1qblVWLTBn?oc=5)
+
+2027-01-02 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPcmdrWkdkaFhuSjBpb19rdkFSOEp0Tm1vZmdiRlpGVlVtTE14d0tIZmJ0bk9fLXNuQ0MxdjJRRjJQR3dfNGZZbDF0aGdWMXExRERvaUNiYTl5VW5rcUI0SU1CdlhqWWNuSkV2bGpQYlpfdm9JclN1UGJib2xsT1VBR3BBSEJYRU1qblVWLTBn?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/62748cff63855cabd820041dd2e3be0ff1e6aa0a?source=rss) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeEd5Z0RzYmV0UWQtbFRrU2Q4UVV6TGhONTNZRG9UTnlQbzg0YXhRWXhQTEhSdzBQZU5sMF9ILVVRSHBON21XUGswajh1Q01BNlRCR2VSRVViWkVMVnd6WXZKRnh2WHdzRXR3RXN3czZWWFRheWVwN19xN2NvV1JvUFpZOHp3VHh0?oc=5)
+
+---
+
+### [がん闘病中の桐谷さん、最新ショット投稿にネット注目 点滴後は「ちょっとフラフラに」](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5zUzR4ZS1IOEVfTUhFSGh1ZWh6cWJoLXBUWVZleGFhMnZyV0kzaE1Lajk4LVQ2cXU5ZFFnV1RWd0VkV05aLU5TdnhrcjZ2b0pTWXhrdXFRWGVxQ2R5UGh3ZUFraw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5zUzR4ZS1IOEVfTUhFSGh1ZWh6cWJoLXBUWVZleGFhMnZyV0kzaE1Lajk4LVQ2cXU5ZFFnV1RWd0VkV05aLU5TdnhrcjZ2b0pTWXhrdXFRWGVxQ2R5UGh3ZUFraw?oc=5)
+
+---
+
 ### [「絶対にやめて」15歳から電子タバコ吸った22歳の女性「肺がんで余命18カ月…」血を吐き判明した実態（ウィメンズヘルス）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9QZ3JJdmdBLVFXQUNrWEFrcEIza1NCQzhnV2ZDWkVIbDNoN1hXSUg3Xy15bWkxd2JEam1YMEhrWV9iaEI1cFo2NmRfZE1YNDJkaWRqal9wR3RzRFVnVWFDUF9vbldtQ1MzR0ZrS2NwWENqWUJrWDRlZFJQTVZRT3M?oc=5)
 
 2027-01-01 <span class="news-indication-tag">肺がん</span>
@@ -48,6 +78,16 @@ last_modified_at: 2027-01-01
 <span class="news-basis">対応：「肺がん」→ 既存の適応症</span>
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9QZ3JJdmdBLVFXQUNrWEFrcEIza1NCQzhnV2ZDWkVIbDNoN1hXSUg3Xy15bWkxd2JEam1YMEhrWV9iaEI1cFo2NmRfZE1YNDJkaWRqal9wR3RzRFVnVWFDUF9vbldtQ1MzR0ZrS2NwWENqWUJrWDRlZFJQTVZRT3M?oc=5)
+
+---
+
+### [がんと闘う親にかける言葉が見つからない…YouTube登録者76万人の僧侶が勧める､心に寄り添う｢3つの質問｣](https://news.google.com/rss/articles/CBMif0FVX3lxTE5WU0xXRkZkZTlwLVNkNEZSTU03VGM2QUU5YUNFSk43TVhQMS1FV3RZWk9rRm4zNGNVamdWN2FhMXluTG5PS05HYUwzR1A4Z1Q0ZTBFOWpFMzAtVGwtVUN0eEI3dEZFMTROdW15cExFQkc4TmIwWWZfb1c1aUFtZjQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5WU0xXRkZkZTlwLVNkNEZSTU03VGM2QUU5YUNFSk43TVhQMS1FV3RZWk9rRm4zNGNVamdWN2FhMXluTG5PS05HYUwzR1A4Z1Q0ZTBFOWpFMzAtVGwtVUN0eEI3dEZFMTROdW15cExFQkc4TmIwWWZfb1c1aUFtZjQ?oc=5)
 
 ---
 
@@ -81,13 +121,43 @@ last_modified_at: 2027-01-01
 
 ---
 
-### [【闘病】閉経10年後の不正出血の正体は『子宮体がん』と『卵巣がん』、2つのがんだった（メディカルドック）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeTJxYmMtaEFDeTcwRl9fVTJpNlhuTk5tNWdnVlhjVzNUMVo2TG5kZWI0Q2NtUEo5aFYxaW13WjNUVDhISEJKSTg3Q1VPUFRRUWVqYWtUaWlsNGpQc0hnSXBuOGtCS1RhQ0drTGZ3eUd0QjRfTXRvX1Q0TTF6ZW4zMk1WaFBYa3NP?oc=5)
+### [【闘病】閉経10年後の不正出血の正体は『子宮体がん』と『卵巣がん』、2つのがんだった(メディカルドック)](https://news.yahoo.co.jp/articles/f6d8a79f15953270e0edf03416ccbed94328deb1?source=rss)
 
 2027-01-01 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">卵巣がん</span>
 
 <span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）；「卵巣がん」→ 既存の適応症</span>
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeTJxYmMtaEFDeTcwRl9fVTJpNlhuTk5tNWdnVlhjVzNUMVo2TG5kZWI0Q2NtUEo5aFYxaW13WjNUVDhISEJKSTg3Q1VPUFRRUWVqYWtUaWlsNGpQc0hnSXBuOGtCS1RhQ0drTGZ3eUd0QjRfTXRvX1Q0TTF6ZW4zMk1WaFBYa3NP?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/f6d8a79f15953270e0edf03416ccbed94328deb1?source=rss)
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/f6d8a79f15953270e0edf03416ccbed94328deb1?source=rss)
+
+---
+
+### [43歳でがん、薬局社長の決断 「自分だけは大丈夫」思い込み打破、おせっかいの“ヒーロー活動”に全力の理由（ENCOUNT）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1NSG1nVmViNWNqSkd4b1RRbk1DN1owSENab2QxVktJeS05YkdnaXd3ckEzNUZsWEFjUVAybFdLLTJtdXcxWFhSTzYxNl94UGlLNy1mWmhrcVhLRUs4MWM3MUZSaGVrOS1lUlR6OU5BLUpWYVZ1Q0kwSTEyVHpSMUU?oc=5)
+
+2027-01-01 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1NSG1nVmViNWNqSkd4b1RRbk1DN1owSENab2QxVktJeS05YkdnaXd3ckEzNUZsWEFjUVAybFdLLTJtdXcxWFhSTzYxNl94UGlLNy1mWmhrcVhLRUs4MWM3MUZSaGVrOS1lUlR6OU5BLUpWYVZ1Q0kwSTEyVHpSMUU?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOX21BdldCb05WcEJab3Q3RVpnemlkbGpOR0h0Z3BDenJGNXJZZHRXTnlFUHdtZTBiaWxlSnpmRF9kdll1VFpRTFhxSmJCR1hqQnBtR3haT21qWElPc3o3SlFpY1J2NVdrNmduTkwzRnhpU084V2g5cnkwY2d1N2tiUGJGYmdGUVJPUVUyMG13?oc=5)
+
+---
+
+### [“桐谷さん”、喜寿を迎えても大忙し がん治療を続ける桐谷広人さんの年末に密着](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rX2UwbW1MaGNTQXRBSlYwZzJvZFdfNnpOZVFVRGJadFZNVHF1aEhIOU5Nbk03cnFreUsxZlZMNDlvVThndlpIcVBwNVBZczVNX0VlZHdn?oc=5)
+
+2026-12-31 <span class="news-indication-tag">がん</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
+
+出典: [オリコンニュース](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rX2UwbW1MaGNTQXRBSlYwZzJvZFdfNnpOZVFVRGJadFZNVHF1aEhIOU5Nbk03cnFreUsxZlZMNDlvVThndlpIcVBwNVBZczVNX0VlZHdn?oc=5)
+
+---
+
+### [糖尿病なら膵臓(すいぞう)がんに注意 - 病状変化や痩せを契機に早期発見の可能性を確認【医療新世紀】](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lcjBoaHptS3hBWGZWNVZ1ZC1zQlVtM2tzYlNGZEVJdWYyYmtqZmRoS05FSk5GV296R1R1alBKa1RQc25fQ2c3YU1HX2lZZnl2SjJrS3B3S3pEM3Y1T0JB?oc=5)
+
+2026-12-31 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
+
+出典: [奈良新聞](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lcjBoaHptS3hBWGZWNVZ1ZC1zQlVtM2tzYlNGZEVJdWYyYmtqZmRoS05FSk5GV296R1R1alBKa1RQc25fQ2c3YU1HX2lZZnl2SjJrS3B3S3pEM3Y1T0JB?oc=5)
 
 ---
 
@@ -468,76 +538,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
 
 出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE05OTg5YV9nb0R4YlI5Mi1qVmhkQ0N6bm12Vi0yMDJoNXA0S01VcXQwamQxcS1XMUx2dHIySmRoTFVQVzFNczc0MjhNX2pfd1g4bVpQUkJ5dmxRMWo4R1Vfc1pmZkItTHVyTU1FaDhGREJwYWEx?oc=5)
-
----
-
-### [「聴神経腫瘍」大きくなると顔にしびれ、歩行困難も…大きさ、症状に応じ治療法選択（読売新聞（ヨミドクター））](https://news.google.com/rss/articles/CBMif0FVX3lxTE1XdGl5RGpGOHFfVjZ2WDAwUllRa1hhdWd0UUpELVhlWHRCOXMyeDVlQ2VfMGtPbWRnLWRIaG1yaWV1NnN0OW40dUJobGJHRnR1TlVMeERpMUd6Rm9TeVVzU18zRGJNWjFVckt1OV9DYkhpVmx2ZEhKb01xa0toMFU?oc=5)
-
-2026-12-29 <span class="news-indication-tag">腫瘍</span>
-
-<span class="news-basis">対応：「腫瘍」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1XdGl5RGpGOHFfVjZ2WDAwUllRa1hhdWd0UUpELVhlWHRCOXMyeDVlQ2VfMGtPbWRnLWRIaG1yaWV1NnN0OW40dUJobGJHRnR1TlVMeERpMUd6Rm9TeVVzU18zRGJNWjFVckt1OV9DYkhpVmx2ZEhKb01xa0toMFU?oc=5)
-
----
-
-### [【闘病】「ステージ0だから大丈夫だね」が寂しかった…右乳房を全摘した『非浸潤性乳管がん』(メディカルドック)](https://news.yahoo.co.jp/articles/bc3d2e37eca9b8a77409be2717fb51ace221404b?source=rss)
-
-2026-12-29 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）；「乳がん」→ 既存の適応症</span>
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/bc3d2e37eca9b8a77409be2717fb51ace221404b?source=rss)
-
----
-
-### [ダンカン・67歳が47歳で乳がんの妻を亡くして13年 「死ぬより子どもを忘れるのが怖い」と戦った最期と、今も引きずる後悔](https://news.google.com/rss/articles/CBMif0FVX3lxTE9XYVMzZk9vRU54ekFIZTBtSFF1ZEkxNEJ4MUQ1MFNYeUZ4TDM1OHNrWlhxRVAyWjdTVnJCdVJXTVpmclVSazV1TTNpUUx6MUNRaVVsYUVGSlEwQkhpYmhkQ01zQUVPeTNaOFl2Vnh1UFBET2REaTFEdUZ2dUlqWUk?oc=5)
-
-2026-12-29 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9XYVMzZk9vRU54ekFIZTBtSFF1ZEkxNEJ4MUQ1MFNYeUZ4TDM1OHNrWlhxRVAyWjdTVnJCdVJXTVpmclVSazV1TTNpUUx6MUNRaVVsYUVGSlEwQkhpYmhkQ01zQUVPeTNaOFl2Vnh1UFBET2REaTFEdUZ2dUlqWUk?oc=5) · [週刊女性PRIME](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JVmdFaDlTVy1QR2JRNG1XZmNMN2VVclI3Ql9WYXE1azlEajB5dzVZMWVKQ1ZpWDV0WE9YZ25tMi1lY1Q4T2diZnZ3YkQ4eXM?oc=5) · [週刊女性PRIME](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vZnNac1ZGSHdlQlhKckh2RGlobzRhZjRrZzZkSXZlQ29zQXpTcHU5NGlQUlhWUjZxMlhsQ01XTTlOVjl2dVBsVHR5bjBzNVlZQVh6UXlYTGk?oc=5)
-
----
-
-### [ダンカン67歳 乳がんの妻を亡くして13年 今も消えぬ後悔 (2026年12月29日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uSG5KTlc2dWdRQ21jdWZ0M1g5VTk3Y25QeDRPWXJ1MElwTnAtcmMxSHB4czV4d196cWFPMzRZUEt6Nkh2NUNaOExod2ZKeUdpRTF5ak9qTnhFYUFXYVE?oc=5)
-
-2026-12-29 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uSG5KTlc2dWdRQ21jdWZ0M1g5VTk3Y25QeDRPWXJ1MElwTnAtcmMxSHB4czV4d196cWFPMzRZUEt6Nkh2NUNaOExod2ZKeUdpRTF5ak9qTnhFYUFXYVE?oc=5)
-
----
-
-### [上島竜兵さん妻・広川ひかる、乳がん手術から4年…定期健診の結果を報告「昨日は、乳腺外来へ行って来ました」](https://news.google.com/rss/articles/CBMidEFVX3lxTE1vTGhWRWY5eDhqdHh4OTZLVkR5elRWX2Ezd2ZZRFZhczlyQnV6SG4ycW9sOExUNXhKU3c5cC1uR2o4MzBMOUJlRUd3YmFmaTdZeUd4MDBlZVJNY005UUJhSzdBa3NTSm9nbHV5dGV5MkZIVzhG?oc=5)
-
-2026-12-28 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMidEFVX3lxTE1vTGhWRWY5eDhqdHh4OTZLVkR5elRWX2Ezd2ZZRFZhczlyQnV6SG4ycW9sOExUNXhKU3c5cC1uR2o4MzBMOUJlRUd3YmFmaTdZeUd4MDBlZVJNY005UUJhSzdBa3NTSm9nbHV5dGV5MkZIVzhG?oc=5)
-
----
-
-### [走れるのは1キロまで、修学旅行の大浴場には行けず、「左胸は小学生、右胸は成人女性のサイズで」…小児がんサバイバーを苦しめる“治療の後遺症”が残ったカラダとは――2026年読まれた記事 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9yNWdxUkxxMTgyWE4zNnFsVjMyMzhDM0wtUHZxQk9ia0pEbHY4TFQxX3ozR2FuTUR3SWVLdHhUcldZTXRHSmNMVElRcXhPQ2NTTHB0NHIyS3k1bExWLUNIUkpOclVHbU45QWQweFV3?oc=5)
-
-2026-12-28 <span class="news-indication-tag">がん</span>
-
-<span class="news-basis">対応：「がん」→ 予測適応症「ユーイング肉腫 (Ewing sarcoma)」（L2）</span>
-
-出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE9yNWdxUkxxMTgyWE4zNnFsVjMyMzhDM0wtUHZxQk9ia0pEbHY4TFQxX3ozR2FuTUR3SWVLdHhUcldZTXRHSmNMVElRcXhPQ2NTTHB0NHIyS3k1bExWLUNIUkpOclVHbU45QWQweFV3?oc=5)
-
----
-
-### [乳がん検診の痛みと恥ずかしさを解消「痛くない」「見られない」無痛MRIが県内初導入 特徴と仕組みを佐々木アナが体験取材](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1fX3lSeVVTOEl4YTFuczF1eDZnQnRLa1FHVVlrVk9JVGxRalRlUlNKYV8wOEJkVEhFcWdValg5R2FweG1HOF9Zck1xWQ?oc=5)
-
-2026-12-28 <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 既存の適応症</span>
-
-出典: [TVer](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1fX3lSeVVTOEl4YTFuczF1eDZnQnRLa1FHVVlrVk9JVGxRalRlUlNKYV8wOEJkVEhFcWdValg5R2FweG1HOF9Zck1xWQ?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9OOTNWYU00WWNjNzdCY0ZzUVhDRDdTdUo1MTZGQ1VJN2paVlBQd1ZHQ3UxMU5WVW5FQ1c1a1lsOXZoNHN6M0VubEF5bE5XcHdfVF9NcnJYNmZpdUdtTG44Y0JOUUtPN3RRc2NsamMxNzh1MDlUTE5GQkxUdWxGUDQ?oc=5) · [Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxPOVNIM2RnWF9qUXVxb29Ra2owQWFxUHpDamw1NmQ4eWc3d0FxNEx4aldoU09FOWNkNld2b1RWdjN1enBlMDNHVnNHU3Q5S2U0VmYzcGszNXhPWUlqVnR3ZTlBb3RLVEdwXzkxMGZmakEzRGtfcTJfMm5BXzVsMVN3ZFFybkFLd2hoQTVZTi1B?oc=5)
 
 ---
 

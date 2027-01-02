@@ -3,9 +3,9 @@ layout: default
 title: "非小細胞肺がん (non-small cell lung carcinoma) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "非小細胞肺がん (non-small cell lung carcinoma) に関する健康ニュース。ニュース 14 件、関連医薬品 16 件。"
+description: "非小細胞肺がん (non-small cell lung carcinoma) に関する健康ニュース。ニュース 16 件、関連医薬品 16 件。"
 permalink: /news/non-small-cell-lung-carcinoma/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # 非小細胞肺がん (non-small cell lung carcinoma) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="非小細胞肺がん (non-small cell lung carcinoma) に関するニュースは？">
-<strong>非小細胞肺がん (non-small cell lung carcinoma)</strong> には現在 <strong>14 件</strong>の関連ニュースと 16 件の関連医薬品があります。
+<strong>非小細胞肺がん (non-small cell lung carcinoma)</strong> には現在 <strong>16 件</strong>の関連ニュースと 16 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -52,7 +52,23 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## 関連ニュース（14 件）
+## 関連ニュース（16 件）
+
+### [Laboratoires Pierre Fabre：非小細胞肺がんを対象にelticertinibがFDAのファストトラック指定を取得](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUFFkUTlndjFfemNhbTdvN1k0YjB4R1BaYVZjOGtsMC1mQTJDVUVjNUNfREN4QmpGSUZVeVhDWDlEZXFtbGlNcDJYekl5RlFnem1CdG4wN1laQzROc2thcHlacDZhMkZoMFk5TllndG1uZmVRZlFRdG90dUhxd1VwVnFjcklrbkp0?oc=5)
+
+2027-01-02
+
+出典: [北海道新聞デジタル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUFFkUTlndjFfemNhbTdvN1k0YjB4R1BaYVZjOGtsMC1mQTJDVUVjNUNfREN4QmpGSUZVeVhDWDlEZXFtbGlNcDJYekl5RlFnem1CdG4wN1laQzROc2thcHlacDZhMkZoMFk5TllndG1uZmVRZlFRdG90dUhxd1VwVnFjcklrbkp0?oc=5)
+
+---
+
+### [レナサイエンス[4889]：非小細胞肺がんに対するニボルマブとPAI-1阻害薬RS5614の併用療法の第二相医師主導治験の最終結果のお知らせ 2026年12月28日(適時開示) ：日経会社情報DIGITAL](https://news.google.com/rss/articles/CBMiakFVX3lxTFB2TFE2ejZjVnphUkVNNTVKd1BlQm1ud05fUndGWGpaNGZ0SWZ6aXBtcW1MY1I2YTRuTEJ6N0VLR041N2pkOVZkZnpjTkJkazMxQ1VzOFd5N1Y2aHZaRUtfeXBLajE5ZlRlV1E?oc=5)
+
+2026-12-28
+
+出典: [日本経済新聞](https://news.google.com/rss/articles/CBMiakFVX3lxTFB2TFE2ejZjVnphUkVNNTVKd1BlQm1ud05fUndGWGpaNGZ0SWZ6aXBtcW1MY1I2YTRuTEJ6N0VLR041N2pkOVZkZnpjTkJkazMxQ1VzOFd5N1Y2aHZaRUtfeXBLajE5ZlRlV1E?oc=5)
+
+---
 
 ### [ドライバー遺伝子変異陰性非小細胞肺がんに対する化学療法＋ニボルマブ＋イピリムマブの最終解析（JCOG2007／NIPPON）／日本肺癌学会｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tX3R3SjBFT0FBbHc3Zk5mYUhOUHNwaWFZTm9uSTdjTjdpdEFIdTJRcE9MNUk2SHJKU0pWdldwcDl6aHFkX29DZVpDblc1ZFZuQW1XYVZLSl9jMDNHVzNV?oc=5)
 

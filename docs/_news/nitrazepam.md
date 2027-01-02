@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Nitrazepam に関する健康ニュース。予測適応症 1 件。"
 permalink: /news/nitrazepam/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Nitrazepam 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Nitrazepam に関するニュースは？">
-<strong>Nitrazepam</strong> には現在 <strong>40 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
+<strong>Nitrazepam</strong> には現在 <strong>39 件</strong>の関連ニュースがあり、予測適応症は 1 件です。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/nitrazepam/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（40 件）
+## 関連ニュース（39 件）
 
 ### [ニトリのマットレスで長年の不眠症が解決 (2026年12月27日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE16cy1HVm5Dazg1YmZ0NTQyS1lUcDZzVjJFeXQzVmJZWXR6UnUtblRiVzd0MExscXRFTmJNeDd3YXlZQTB3OE10RU9tSElVNlZKb0hYcGNZTXBjM2pqNnc?oc=5)
 
@@ -422,16 +422,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">対応：「不眠症」→ 既存の適応症</span>
 
 出典: [The Medical AI Times](https://news.google.com/rss/articles/CBMiUEFVX3lxTE84OEVydU5zdTdoZWtoVm1XdjV0bHdhdDdQS0diTnNURDBTdDNRTXFjN2xZNm14UDFUZ05ycmNvSzk0b3Iwd01SMEg5NkFjZEdv?oc=5)
-
----
-
-### [高齢者がぐっすり眠り、不眠症を軽減するのに役立つ習慣](https://news.google.com/rss/articles/CBMipAFBVV95cUxNalFzYUxYM242bmtTTENoNGR5VmRmTi14V1JWdHVIcWVyYkE5cXY5Ym1vLWlCeUNfVXM4Z1o3YnNaaXJzbTlYVU92OE9lWnMzRi1GVGstSzczaUZEcnBqb0xDN3BTamtLQmdxQnBrVFBlS19uQVF1VjA3a2VSNzF3VjVJQXpWVllmSm9xYWJoUWVyT2JqSDlGZFNKajYtRUJaS0M5Wg?oc=5)
-
-2026-12-03 <span class="news-indication-tag">不眠症</span>
-
-<span class="news-basis">対応：「不眠症」→ 既存の適応症</span>
-
-出典: [Laodong.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNalFzYUxYM242bmtTTENoNGR5VmRmTi14V1JWdHVIcWVyYkE5cXY5Ym1vLWlCeUNfVXM4Z1o3YnNaaXJzbTlYVU92OE9lWnMzRi1GVGstSzczaUZEcnBqb0xDN3BTamtLQmdxQnBrVFBlS19uQVF1VjA3a2VSNzF3VjVJQXpWVllmSm9xYWJoUWVyT2JqSDlGZFNKajYtRUJaS0M5Wg?oc=5)
 
 ---
 

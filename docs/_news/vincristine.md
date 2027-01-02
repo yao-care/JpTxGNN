@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Vincristine に関する健康ニュース。予測適応症 2 件。"
 permalink: /news/vincristine/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Vincristine 関連ニュース
@@ -146,6 +146,16 @@ last_modified_at: 2027-01-01
 
 ---
 
+### [白血病の治療費はいくら？抗がん剤・骨髄移植の総額と使える公的制度｜医師監修](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Jei1KZ0lXWHVRWHVnT3RXTDhuZHV5OGVhWEM1NS1qSUttdXYxcERRU1JEdUZxR3piek95aU1GWDktaEVDVmtoUzRDX1ZiaEFoa3VBNnJtbldDTnYtcHRz?oc=5)
+
+2026-12-28 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Jei1KZ0lXWHVRWHVnT3RXTDhuZHV5OGVhWEM1NS1qSUttdXYxcERRU1JEdUZxR3piek95aU1GWDktaEVDVmtoUzRDX1ZiaEFoa3VBNnJtbldDTnYtcHRz?oc=5)
+
+---
+
 ### [Celltrion、日本の血液がん抗がん剤「Truxima」承認…固形がんに続きポートフォリオ完成 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTFBmQm0ySHlUYTluNVd1OEdrYWxETmd4UDRoMHhRXzhEUTJjWEVGaENLYnFkNVFMWWlwVloxemRSOHBFNGVPN1NtYTVuR3hBYVlWaGRnallpMEtWWTh0NldpZlh0dnB4anRRa1J0WkduTE8zNEVD?oc=5)
 
 2026-12-28 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">血液がん</span>
@@ -156,13 +166,23 @@ last_modified_at: 2027-01-01
 
 ---
 
-### [痛風が再発したと思っていた男性は、白血病だと知って衝撃を受けた。](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQm1yckhXeEdXT0NsaVRsMFNZcWxXSlJ2Y2hHck9vSzQtbTkwQkx3SzVsQ29FQTJINnNDVm5scUlsVnR4aDRJaHpNNkNTaEw0dk5ISkp5em4xSWltZ1RiS3JsS1NidF9rYnM0Smpqb3FlSjBlUVZaSmZkLXJqa1J1NHgxellIOWtxeDJLZ2NQN1lRRW1YdWlDUkFWb3BTOGc?oc=5)
+### [Brock Bowers、白血病と闘うNapa HighのAbramへ支援を呼びかけ「Napa、Abramのために団結しよう」](https://news.google.com/rss/articles/CBMiT0FVX3lxTE93dW5Db213ZEZxTHpxaDdzZWhwWGhvbWZtMHh4dXFESUNPR3p5enhkLUk4MWZuUTViT0ItRlB1bkd5dk14VVNzQmp6Qk0xdzA?oc=5)
 
-2026-12-27 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">痛風</span>
+2026-12-27 <span class="news-indication-tag">白血病</span>
 
 <span class="news-basis">対応：「白血病」→ 既存の適応症</span>
 
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQm1yckhXeEdXT0NsaVRsMFNZcWxXSlJ2Y2hHck9vSzQtbTkwQkx3SzVsQ29FQTJINnNDVm5scUlsVnR4aDRJaHpNNkNTaEw0dk5ISkp5em4xSWltZ1RiS3JsS1NidF9rYnM0Smpqb3FlSjBlUVZaSmZkLXJqa1J1NHgxellIOWtxeDJLZ2NQN1lRRW1YdWlDUkFWb3BTOGc?oc=5)
+出典: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE93dW5Db213ZEZxTHpxaDdzZWhwWGhvbWZtMHh4dXFESUNPR3p5enhkLUk4MWZuUTViT0ItRlB1bkd5dk14VVNzQmp6Qk0xdzA?oc=5)
+
+---
+
+### [発熱でも貧血でもない…白血病を告げられた61歳シングルマザーが｢いつものこと｣と見過ごしていた"体の異変"](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DbF9VTW9nalRyNDZxbFB3NDZSQy1zbl9fc2Ewak5sczNqdTNYX3BpTVZYVUowTm9NRE1jOEo4UF94c1A1RW1ueUtXVlRXM2RJUGIzNw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">貧血</span>
+
+<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
+
+出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DbF9VTW9nalRyNDZxbFB3NDZSQy1zbl9fc2Ewak5sczNqdTNYX3BpTVZYVUowTm9NRE1jOEo4UF94c1A1RW1ueUtXVlRXM2RJUGIzNw?oc=5)
 
 ---
 
@@ -513,26 +533,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">対応：「白血病」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxPNGlzN1dIZV83MU82aHBaNi1uSXQwZzlHUGRfeEtGTlppTTZhY1UweGlvSnl3azdnTGtVMjlVWER5dVdSSldSX0JhMFNtU0VvSlhpTEZHTk9kdkRlYm1JZ0NrQjRvejJCTnVVRHhaSGxFUzJ3ZHhmYUY4X0lTdHZHbnlIYmx6cEJJRm9ySA?oc=5)
-
----
-
-### [「自分自身に期待してきた」急性白血病の診断から10年。アルビレックス新潟・早川史哉が今、最高の自分を実感する理由【コラム】](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3ZGxwV3pnaWJUaEtwaDVyT3E1RVNIWl9kbnp0enNub1FzR2ZQemd4YXNqLUtkc0t1SW4tR1k4bE9QekFKdTNRZVFYRm5tNzZTaXluMkVrR0R0TWxDUmVMSVYxWEw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">対応：「白血病」→ 既存の適応症</span>
-
-出典: [フットボールチャンネル](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3ZGxwV3pnaWJUaEtwaDVyT3E1RVNIWl9kbnp0enNub1FzR2ZQemd4YXNqLUtkc0t1SW4tR1k4bE9QekFKdTNRZVFYRm5tNzZTaXluMkVrR0R0TWxDUmVMSVYxWEw?oc=5)
-
----
-
-### [治療歴の多い再発・難治性大細胞型B細胞リンパ腫に対しglofitamab単剤の固定期間投与で持続的な奏効、5年の結果【ASH 2026】](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZDNDUGN0ZWItLXJBY1llZkFGS2tlUEttRDhhbGVWRXBLODhacmJRT1NWSTVjaGFUeEdfbTkxRGtXYzVtNUdUYUhpMXF5bDc5S2V5RDdfck9VcUl6dnZfS0NyRzZ5c3BaZFhzZHJSN29NdlBWVmZRTTdBdjQ0REY1NFhjYXFieXVl?oc=5)
-
-2026-12-16 <span class="news-indication-tag">B細胞リンパ腫</span>
-
-<span class="news-basis">対応：「B細胞リンパ腫」→ 既存の適応症</span>
-
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZDNDUGN0ZWItLXJBY1llZkFGS2tlUEttRDhhbGVWRXBLODhacmJRT1NWSTVjaGFUeEdfbTkxRGtXYzVtNUdUYUhpMXF5bDc5S2V5RDdfck9VcUl6dnZfS0NyRzZ5c3BaZFhzZHJSN29NdlBWVmZRTTdBdjQ0REY1NFhjYXFieXVl?oc=5)
 
 ---
 

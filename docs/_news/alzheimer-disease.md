@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "アルツハイマー病 (Alzheimer disease) に関する健康ニュース。ニュース 23 件、関連医薬品 1 件。"
 permalink: /news/alzheimer-disease/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # アルツハイマー病 (Alzheimer disease) 関連ニュース
@@ -31,6 +31,22 @@ last_modified_at: 2027-01-01
 </div>
 
 ## 関連ニュース（23 件）
+
+### [【きょうから】イ・ソンミン、アルツハイマー病を宣告された“敏腕弁護士”に イ・ジュノと世代を超えた絆も… 韓国ドラマ『記憶～愛する人へ～』放送スタート＜キャスト・あらすじ＞](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WUV8wdXh5MW9VWlJ2ZDhHTWxpSlNhUDczUEZWeHJBbTRqMlFwV3JzaXU2SWpXZ3VEeHJLeHFPaGY2bmZ1Q2JkMVlLdXZRTUJOYURZVTNMb3VFVnQtYXc?oc=5)
+
+2027-01-01
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WUV8wdXh5MW9VWlJ2ZDhHTWxpSlNhUDczUEZWeHJBbTRqMlFwV3JzaXU2SWpXZ3VEeHJLeHFPaGY2bmZ1Q2JkMVlLdXZRTUJOYURZVTNMb3VFVnQtYXc?oc=5)
+
+---
+
+### [アルツハイマー病の血液検査、医師の誤った判断の約4分の3で正しい判定](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1UZWs0S180X2xaN0JiaWswQTg1a2FFSFB0ZkpsVjgwbWRjWmlGdVc1bVRlaGhFYjRHZDFFMEdnRmJQX0d0bFRR?oc=5)
+
+2026-12-31
+
+出典: [フロントロウ](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1UZWs0S180X2xaN0JiaWswQTg1a2FFSFB0ZkpsVjgwbWRjWmlGdVc1bVRlaGhFYjRHZDFFMEdnRmJQX0d0bFRR?oc=5)
+
+---
 
 ### [アルツハイマー病の血液検査PrecivityAD2は専門医の診断とどこまで一致？日本の状況も](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1JZUhxM3ZhUkJfNXR3QXItdGlSMzlpeGg1U1BfTzFFOTVXaEJaRU9uREhJZVVGU2MtQTh3RXA1VUJBU0RYOFc3bF81cUdma2ZEWkk2UWtNTUluSkhYbU1YelBWY291QUJo?oc=5)
 
@@ -197,22 +213,6 @@ last_modified_at: 2027-01-01
 2026-12-03
 
 出典: [Infoseek](https://news.google.com/rss/articles/CBMib0FVX3lxTE56SzFIQ1RlZHVFRjJaajk1MEpNR1o1TERRdHdJV1BVZEdQQUFiMlNMdmIzLVJnU1RZSG8yY3FUeXByRnU0aFVNQ0g0TU94eDVibWZfXzVtYVJSUHdmZVA2VVdmRksxZFFvRFdGVkJ6c9IBdEFVX3lxTE1ha3NDSzNzY2hHekJYdm1PQnlDT2t0UV9tWUduX2kwcXhCeUd4Q0hNZkQwYlg3UlhzLWU1WHlRZjZ3dUlGSV9RMGdKNWdUSU52cTYwV0ZHWHA1d3I5SWk0Skc0WER1Y1ZnVjl5ZWUyOFZZLWpz?oc=5)
-
----
-
-### [高用量のインフルエンザワクチンでアルツハイマー病のリスク約55％低下](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaTFRvWHZLUXMwZWxoOV8yWmJBajZMcHJCbW5WZnFESGFZOW9QeHNzOGN6TGhHVnJLYVppamR1VjRRbjRDVzF1UWpTdGJLMW1qQVE?oc=5)
-
-2026-12-03
-
-出典: [m3.com](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaTFRvWHZLUXMwZWxoOV8yWmJBajZMcHJCbW5WZnFESGFZOW9QeHNzOGN6TGhHVnJLYVppamR1VjRRbjRDVzF1UWpTdGJLMW1qQVE?oc=5)
-
----
-
-### [熱中症歴がアルツハイマー病と関連　重症ほど顕著　京大らが発表(ABCニュース)](https://news.yahoo.co.jp/articles/570a9a536cd4df71085a9f4e7773e948cf2cb532?source=rss)
-
-2026-12-03
-
-出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/570a9a536cd4df71085a9f4e7773e948cf2cb532?source=rss)
 
 ---
 

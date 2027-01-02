@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Topotecan に関する健康ニュース。予測適応症 2 件。"
 permalink: /news/topotecan/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Topotecan 関連ニュース
@@ -35,6 +35,16 @@ last_modified_at: 2027-01-01
 </div>
 
 ## 関連ニュース（50 件）
+
+### [Laboratoires Pierre Fabre：非小細胞肺がんを対象にelticertinibがFDAのファストトラック指定を取得](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUFFkUTlndjFfemNhbTdvN1k0YjB4R1BaYVZjOGtsMC1mQTJDVUVjNUNfREN4QmpGSUZVeVhDWDlEZXFtbGlNcDJYekl5RlFnem1CdG4wN1laQzROc2thcHlacDZhMkZoMFk5TllndG1uZmVRZlFRdG90dUhxd1VwVnFjcklrbkp0?oc=5)
+
+2027-01-02 <span class="news-indication-tag">非小細胞肺がん</span>
+
+<span class="news-basis">対応：「非小細胞肺がん」→ 既存の適応症</span>
+
+出典: [北海道新聞デジタル](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUFFkUTlndjFfemNhbTdvN1k0YjB4R1BaYVZjOGtsMC1mQTJDVUVjNUNfREN4QmpGSUZVeVhDWDlEZXFtbGlNcDJYekl5RlFnem1CdG4wN1laQzROc2thcHlacDZhMkZoMFk5TllndG1uZmVRZlFRdG90dUhxd1VwVnFjcklrbkp0?oc=5)
+
+---
 
 ### [「絶対にやめて」15歳から電子タバコ吸った22歳の女性「肺がんで余命18カ月…」血を吐き判明した実態（ウィメンズヘルス）](https://news.google.com/rss/articles/CBMif0FVX3lxTE9QZ3JJdmdBLVFXQUNrWEFrcEIza1NCQzhnV2ZDWkVIbDNoN1hXSUg3Xy15bWkxd2JEam1YMEhrWV9iaEI1cFo2NmRfZE1YNDJkaWRqal9wR3RzRFVnVWFDUF9vbldtQ1MzR0ZrS2NwWENqWUJrWDRlZFJQTVZRT3M?oc=5)
 
@@ -66,13 +76,23 @@ last_modified_at: 2027-01-01
 
 ---
 
-### [【闘病】閉経10年後の不正出血の正体は『子宮体がん』と『卵巣がん』、2つのがんだった（メディカルドック）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeTJxYmMtaEFDeTcwRl9fVTJpNlhuTk5tNWdnVlhjVzNUMVo2TG5kZWI0Q2NtUEo5aFYxaW13WjNUVDhISEJKSTg3Q1VPUFRRUWVqYWtUaWlsNGpQc0hnSXBuOGtCS1RhQ0drTGZ3eUd0QjRfTXRvX1Q0TTF6ZW4zMk1WaFBYa3NP?oc=5)
+### [【闘病】閉経10年後の不正出血の正体は『子宮体がん』と『卵巣がん』、2つのがんだった(メディカルドック)](https://news.yahoo.co.jp/articles/f6d8a79f15953270e0edf03416ccbed94328deb1?source=rss)
 
 2027-01-01 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">卵巣がん</span>
 
 <span class="news-basis">対応：「卵巣がん」→ 既存の適応症</span>
 
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeTJxYmMtaEFDeTcwRl9fVTJpNlhuTk5tNWdnVlhjVzNUMVo2TG5kZWI0Q2NtUEo5aFYxaW13WjNUVDhISEJKSTg3Q1VPUFRRUWVqYWtUaWlsNGpQc0hnSXBuOGtCS1RhQ0drTGZ3eUd0QjRfTXRvX1Q0TTF6ZW4zMk1WaFBYa3NP?oc=5) · [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/f6d8a79f15953270e0edf03416ccbed94328deb1?source=rss)
+出典: [Yahoo! Japan Science](https://news.yahoo.co.jp/articles/f6d8a79f15953270e0edf03416ccbed94328deb1?source=rss)
+
+---
+
+### [「私、怖いんです。」40歳で急逝した“美人過ぎるアーティスト”坂井泉水が、闘病生活の最中に漏らしていた『本音』《子宮頸がんが肺に転移し…》（文春オンライン）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1sdnNRZ2ZHeWE1ckFkZzh2aWZaS2dxRjlibTQ5aE9LenlSSGZXYWlEV2JrT29aSkVxS3pncTF0N3hHRm9SRktSMHBLM3pmdFp3bUZuNHB0V2ZYdTlUdzlremg3NTc5VzdBcXhYREVMRWdzYTJScEk4MnhLR0wxSWc?oc=5)
+
+2027-01-01 <span class="news-indication-tag">子宮頸がん</span>
+
+<span class="news-basis">対応：「子宮頸がん」→ 既存の適応症</span>
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1sdnNRZ2ZHeWE1ckFkZzh2aWZaS2dxRjlibTQ5aE9LenlSSGZXYWlEV2JrT29aSkVxS3pncTF0N3hHRm9SRktSMHBLM3pmdFp3bUZuNHB0V2ZYdTlUdzlremg3NTc5VzdBcXhYREVMRWdzYTJScEk4MnhLR0wxSWc?oc=5)
 
 ---
 
@@ -316,6 +336,16 @@ last_modified_at: 2027-01-01
 
 ---
 
+### [レナサイエンス[4889]：非小細胞肺がんに対するニボルマブとPAI-1阻害薬RS5614の併用療法の第二相医師主導治験の最終結果のお知らせ 2026年12月28日(適時開示) ：日経会社情報DIGITAL](https://news.google.com/rss/articles/CBMiakFVX3lxTFB2TFE2ejZjVnphUkVNNTVKd1BlQm1ud05fUndGWGpaNGZ0SWZ6aXBtcW1MY1I2YTRuTEJ6N0VLR041N2pkOVZkZnpjTkJkazMxQ1VzOFd5N1Y2aHZaRUtfeXBLajE5ZlRlV1E?oc=5)
+
+2026-12-28 <span class="news-indication-tag">非小細胞肺がん</span>
+
+<span class="news-basis">対応：「非小細胞肺がん」→ 既存の適応症</span>
+
+出典: [日本経済新聞](https://news.google.com/rss/articles/CBMiakFVX3lxTFB2TFE2ejZjVnphUkVNNTVKd1BlQm1ud05fUndGWGpaNGZ0SWZ6aXBtcW1MY1I2YTRuTEJ6N0VLR041N2pkOVZkZnpjTkJkazMxQ1VzOFd5N1Y2aHZaRUtfeXBLajE5ZlRlV1E?oc=5)
+
+---
+
 ### [2月の日曜日の乳がん検診 予約開始](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IRDd4M2J1UXVQUl9WRkJKOVVDZTRGYVlFRWdLUEIyNVJXdUxBOG16aklMZXdoVTh5Z2N2RHc4blZ6X3hudWtpemJaTWtlTTVHdGgzWEdrQV9LdGhMUHNJWXJudDBGZw?oc=5)
 
 2026-12-28 <span class="news-indication-tag">乳がん</span>
@@ -503,36 +533,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">対応：「乳がん」→ 予測適応症「女性乳癌 (female breast carcinoma)」（L5）</span>
 
 出典: [Laodong.vn](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQenJ0a2hqX1pMU0tMV2dfYS1sTVZ6SzBBTlZxdDJ0a3ZoYVdlazk2azhOc3A2bHVGd2VoU2tTQmJ6V0NjNWdFU1BSaDUzR2ZSWm5adHRGYlZrOFpWNzg4TUdxYlhQRWVoeC00cFdmNm1MdTBEZ3ZVWTZPdkpDemxNMGNndzI5MDBpUklBY1d5MnVvQ2JaeUM5NHphMkhTQkxYd1ZheHZvLVFrRnVsZExqY0N0NXNVUTBVN2lzdGludko?oc=5)
-
----
-
-### [遺伝性乳がんで診断申請 - 着床前の受精卵、学会審査【医療と健康ニュース】](https://news.google.com/rss/articles/CBMiX0FVX3lxTE43NzV3cDZWNE81R0dKdDMtSjRKV1d3aXhCNXc4czQ4bUJfbElnXzZSMURkalhYNEpWUlpkN2o1Snh0ajVIT2ZRNnFMTWdZeVlOQnA4bHJ2ZGVmZElLTnNB?oc=5)
-
-2026-12-24 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">乳がん</span>
-
-<span class="news-basis">対応：「乳がん」→ 予測適応症「女性乳癌 (female breast carcinoma)」（L5）</span>
-
-出典: [奈良新聞](https://news.google.com/rss/articles/CBMiX0FVX3lxTE43NzV3cDZWNE81R0dKdDMtSjRKV1d3aXhCNXc4czQ4bUJfbElnXzZSMURkalhYNEpWUlpkN2o1Snh0ajVIT2ZRNnFMTWdZeVlOQnA4bHJ2ZGVmZElLTnNB?oc=5)
-
----
-
-### [ドライバー遺伝子変異陰性非小細胞肺がんに対する化学療法＋ニボルマブ＋イピリムマブの最終解析（JCOG2007／NIPPON）／日本肺癌学会｜CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tX3R3SjBFT0FBbHc3Zk5mYUhOUHNwaWFZTm9uSTdjTjdpdEFIdTJRcE9MNUk2SHJKU0pWdldwcDl6aHFkX29DZVpDblc1ZFZuQW1XYVZLSl9jMDNHVzNV?oc=5)
-
-2026-12-24 <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">非小細胞肺がん</span>
-
-<span class="news-basis">対応：「肺癌」→ 既存の適応症；「非小細胞肺がん」→ 既存の適応症</span>
-
-出典: [CareNet.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tX3R3SjBFT0FBbHc3Zk5mYUhOUHNwaWFZTm9uSTdjTjdpdEFIdTJRcE9MNUk2SHJKU0pWdldwcDl6aHFkX29DZVpDblc1ZFZuQW1XYVZLSl9jMDNHVzNV?oc=5)
-
----
-
-### [白金製剤抵抗性の再発卵巣癌にFRα標的の抗体薬物複合体](https://news.google.com/rss/articles/CBMigwFBVV95cUxOZWR1Zkczejk0ZEVUOTZWMURLNVhYVzRUOFFsc1BRdm9JY0ZpNFktZVFSZmEtV0xSNlFpaU5lZ3hNc0ZUbTg2dkxUam5YUE53Vi1MaUowYk4tLXVMNzhNSlh3RjU2b3BTUGtkaWItMDBmY3o4a2R2T2RrVEVKWDBhc2lxTQ?oc=5)
-
-2026-12-24 <span class="news-indication-tag">卵巣癌</span>
-
-<span class="news-basis">対応：「卵巣癌」→ 既存の適応症</span>
-
-出典: [日経メディカル](https://news.google.com/rss/articles/CBMigwFBVV95cUxOZWR1Zkczejk0ZEVUOTZWMURLNVhYVzRUOFFsc1BRdm9JY0ZpNFktZVFSZmEtV0xSNlFpaU5lZ3hNc0ZUbTg2dkxUam5YUE53Vi1MaUowYk4tLXVMNzhNSlh3RjU2b3BTUGtkaWItMDBmY3o4a2R2T2RrVEVKWDBhc2lxTQ?oc=5)
 
 ---
 

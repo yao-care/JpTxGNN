@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "白血病 (myeloid leukemia) に関する健康ニュース。ニュース 50 件、関連医薬品 11 件。"
 permalink: /news/myeloid-leukemia/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # 白血病 (myeloid leukemia) 関連ニュース
@@ -121,6 +121,14 @@ last_modified_at: 2027-01-01
 
 ---
 
+### [白血病の治療費はいくら？抗がん剤・骨髄移植の総額と使える公的制度｜医師監修](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Jei1KZ0lXWHVRWHVnT3RXTDhuZHV5OGVhWEM1NS1qSUttdXYxcERRU1JEdUZxR3piek95aU1GWDktaEVDVmtoUzRDX1ZiaEFoa3VBNnJtbldDTnYtcHRz?oc=5)
+
+2026-12-28
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Jei1KZ0lXWHVRWHVnT3RXTDhuZHV5OGVhWEM1NS1qSUttdXYxcERRU1JEdUZxR3piek95aU1GWDktaEVDVmtoUzRDX1ZiaEFoa3VBNnJtbldDTnYtcHRz?oc=5)
+
+---
+
 ### [Celltrion、日本の血液がん抗がん剤「Truxima」承認…固形がんに続きポートフォリオ完成 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTFBmQm0ySHlUYTluNVd1OEdrYWxETmd4UDRoMHhRXzhEUTJjWEVGaENLYnFkNVFMWWlwVloxemRSOHBFNGVPN1NtYTVuR3hBYVlWaGRnallpMEtWWTh0NldpZlh0dnB4anRRa1J0WkduTE8zNEVD?oc=5)
 
 2026-12-28
@@ -129,11 +137,19 @@ last_modified_at: 2027-01-01
 
 ---
 
-### [痛風が再発したと思っていた男性は、白血病だと知って衝撃を受けた。](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQm1yckhXeEdXT0NsaVRsMFNZcWxXSlJ2Y2hHck9vSzQtbTkwQkx3SzVsQ29FQTJINnNDVm5scUlsVnR4aDRJaHpNNkNTaEw0dk5ISkp5em4xSWltZ1RiS3JsS1NidF9rYnM0Smpqb3FlSjBlUVZaSmZkLXJqa1J1NHgxellIOWtxeDJLZ2NQN1lRRW1YdWlDUkFWb3BTOGc?oc=5)
+### [Brock Bowers、白血病と闘うNapa HighのAbramへ支援を呼びかけ「Napa、Abramのために団結しよう」](https://news.google.com/rss/articles/CBMiT0FVX3lxTE93dW5Db213ZEZxTHpxaDdzZWhwWGhvbWZtMHh4dXFESUNPR3p5enhkLUk4MWZuUTViT0ItRlB1bkd5dk14VVNzQmp6Qk0xdzA?oc=5)
 
 2026-12-27
 
-出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQm1yckhXeEdXT0NsaVRsMFNZcWxXSlJ2Y2hHck9vSzQtbTkwQkx3SzVsQ29FQTJINnNDVm5scUlsVnR4aDRJaHpNNkNTaEw0dk5ISkp5em4xSWltZ1RiS3JsS1NidF9rYnM0Smpqb3FlSjBlUVZaSmZkLXJqa1J1NHgxellIOWtxeDJLZ2NQN1lRRW1YdWlDUkFWb3BTOGc?oc=5)
+出典: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE93dW5Db213ZEZxTHpxaDdzZWhwWGhvbWZtMHh4dXFESUNPR3p5enhkLUk4MWZuUTViT0ItRlB1bkd5dk14VVNzQmp6Qk0xdzA?oc=5)
+
+---
+
+### [発熱でも貧血でもない…白血病を告げられた61歳シングルマザーが｢いつものこと｣と見過ごしていた"体の異変"](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DbF9VTW9nalRyNDZxbFB3NDZSQy1zbl9fc2Ewak5sczNqdTNYX3BpTVZYVUowTm9NRE1jOEo4UF94c1A1RW1ueUtXVlRXM2RJUGIzNw?oc=5)
+
+2026-12-27
+
+出典: [ニコニコニュース](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DbF9VTW9nalRyNDZxbFB3NDZSQy1zbl9fc2Ewak5sczNqdTNYX3BpTVZYVUowTm9NRE1jOEo4UF94c1A1RW1ueUtXVlRXM2RJUGIzNw?oc=5)
 
 ---
 
@@ -430,22 +446,6 @@ last_modified_at: 2027-01-01
 2026-12-13
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQWlh0cDhRcmJLSDR5WTdkX3ctUC1YZmg3OGk1Y2l4UlRVbzJYeE1RbVB2S2N2aUdQc0tWbUZfWFFrc2ZqQ1lpOWRMdDgtY1p3Y2FMdnBTN1NJaGlfUW5fdHoyTDdqNncxVUtSUThyaUVmV3FWaU5nb1lkOVVoTUd6U3hTMHJvYjhvdlRMZ24wVGlVQ2x0Ynl2bExaQkltSWtZOEww?oc=5)
-
----
-
-### [【闘病】人間ドックで白血球が低いと言われて2カ月 出血で判明した『急性前骨髄球性白血病』](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fTndkMmFiQ1lfU3FEZlg0ZGx4a0dsVUVwTGxCNFF5aXBhTzI4Wl9CcWxDd1pYLVlRX1h1aUhTeDlBZ2JSdHlXOTNwbG92TzVod0d3Rl8xSkJjSV9UQTVz?oc=5)
-
-2026-12-13
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fTndkMmFiQ1lfU3FEZlg0ZGx4a0dsVUVwTGxCNFF5aXBhTzI4Wl9CcWxDd1pYLVlRX1h1aUhTeDlBZ2JSdHlXOTNwbG92TzVod0d3Rl8xSkJjSV9UQTVz?oc=5) · [メディカルドック](https://news.google.com/rss/articles/CBMif0FVX3lxTFBQekhPM2JrTHY1UWFRSkRObDZtLVdkVThDYnhTQ0l0cmdndE5kcTV1ajBWTmhGTmczTHF5ZXVmV0lnQjljY0VSTDF2MS1uWFhDc016YmthcE11czV6TDNNZl9FUVE0Q2RCdWIxZ1NYSUx3eXR1X0JQX1QtWnBXN3M?oc=5)
-
----
-
-### [VironexisのTim Cripe氏、肝臓への1回投与遺伝子治療で白血病患者3人が1年間寛解維持と発表 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vN2Z6SFpXTGhOai1IdXlSUHczcFcxRXdISU9lVnVYUGh6ZjZBWDNqUklkdXhHQ1RaQjZqcFo3MXNEakd1OTVJRjRkVEFwLVo3NTZlRW9QVmNQZw?oc=5)
-
-2026-12-13
-
-出典: [BigGo ファイナンス](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vN2Z6SFpXTGhOai1IdXlSUHczcFcxRXdISU9lVnVYUGh6ZjZBWDNqUklkdXhHQ1RaQjZqcFo3MXNEakd1OTVJRjRkVEFwLVo3NTZlRW9QVmNQZw?oc=5)
 
 ---
 

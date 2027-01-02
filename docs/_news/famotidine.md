@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ガスター錠１０ｍｇ（選） に関する健康ニュース。予測適応症 4 件。"
 permalink: /news/famotidine/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # ガスター錠１０ｍｇ（選） 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="ガスター錠１０ｍｇ（選） に関するニュースは？">
-<strong>ガスター錠１０ｍｇ（選）</strong> には現在 <strong>41 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
+<strong>ガスター錠１０ｍｇ（選）</strong> には現在 <strong>42 件</strong>の関連ニュースがあり、予測適応症は 4 件です。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/famotidine/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（41 件）
+## 関連ニュース（42 件）
+
+### [【画像】「逆流性食道炎」は寝方で楽になる？胸焼けを和らげる“寝るときの姿勢”](https://news.google.com/rss/articles/CBMifEFVX3lxTE1adjRIOWRZY3BNa2dfQkg0WEpjZ2w2SUk5bVFublBCSTRNVWpNNFUzdkFWT2gwM1pYdHJIS3VaWjZRXzAwNXNZNmxNUkZ6dXJubnVkTkZVS053TkVNZm5uV2VBcllDQzBoMnppMWRZdGRYOXRJdHFmeXMwT1k?oc=5)
+
+2027-01-01 <span class="news-indication-tag">食道炎</span>
+
+<span class="news-basis">対応：「食道炎」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE1adjRIOWRZY3BNa2dfQkg0WEpjZ2w2SUk5bVFublBCSTRNVWpNNFUzdkFWT2gwM1pYdHJIS3VaWjZRXzAwNXNZNmxNUkZ6dXJubnVkTkZVS053TkVNZm5uV2VBcllDQzBoMnppMWRZdGRYOXRJdHFmeXMwT1k?oc=5)
+
+---
+
+### [「逆流性食道炎」は寝方で楽になる？胸焼けを和らげる“寝るときの姿勢” (2027年1月1日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UdU9FSEVGX0NuTGduMWEzTV9LODAtLVB3MEZ0d09Odkd3MXFGOVdaSHo1WkxpU0pIMmRhc2tBUlhCaDgwNTNtamF6eFQ1MHNJYy00ZUUxUlNDTUFIQ3c?oc=5)
+
+2027-01-01 <span class="news-indication-tag">食道炎</span>
+
+<span class="news-basis">対応：「食道炎」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UdU9FSEVGX0NuTGduMWEzTV9LODAtLVB3MEZ0d09Odkd3MXFGOVdaSHo1WkxpU0pIMmRhc2tBUlhCaDgwNTNtamF6eFQ1MHNJYy00ZUUxUlNDTUFIQ3c?oc=5)
+
+---
 
 ### [食べすぎて肌荒れ！突然の赤ニキビに「ダーマセプトRX AZAセラム」が救世主すぎる](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vMEE3N3VxV0NzUVdJcUZPVWR5YTVDWlg0ZVpJelAtWEZpTmhQZTBLN2ZsSFVteUNrbHRDc2tfLU1pVGs0OE9kNUJodkNrSVhyeHFoUnQtTmxIMXpuQ1dJ?oc=5)
 
@@ -435,16 +455,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">対応：「食道炎」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iaHBhUzFWMk9rSU8yRS1SbHRzWGhXZ3FDME5RbzdzTXYtSVRFaHlyRGFtalBqYmtDT2ViSzAwUnJjU0JCa1hpVmRiNVN0QW9yY083c3hOd0k5LTJCRmo0?oc=5)
-
----
-
-### [「十二指腸潰瘍」が食後“2〜3時間”で痛む理由！『胃潰瘍』とは逆になる原因とは？ (2026年12月3日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBSFNEWFJFeW1vMmhHUUVQanZXa2pPTmZ3TE9BM3lBTzNyRlVrZHpOTFRUOTZYSEQtejB3SGtwLTNLaEllOGJickU4SU5VX0RmN0dWQmltXzdobFZiV3c?oc=5)
-
-2026-12-03 <span class="news-indication-tag">十二指腸潰瘍</span>
-
-<span class="news-basis">対応：「十二指腸潰瘍」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBSFNEWFJFeW1vMmhHUUVQanZXa2pPTmZ3TE9BM3lBTzNyRlVrZHpOTFRUOTZYSEQtejB3SGtwLTNLaEllOGJickU4SU5VX0RmN0dWQmltXzdobFZiV3c?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE9uWUQxWXZtUDhGVnNvZjFDSkdZY0Q1ODZ3ZTN3ZWZXNkM1bnNFNHdTZkptS09vMkpxRU0wZmpWWEFhVVlrdjExTzJPMWFyZU9pM1ZCWGpzWjNWU2hMbnRCYmpmYm9zQVB6TTJfRmtBNW1nSjR5bU5walJWaW8?oc=5)
 
 ---
 

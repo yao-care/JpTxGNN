@@ -3,9 +3,9 @@ layout: default
 title: "マラリア (malaria) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "マラリア (malaria) に関する健康ニュース。ニュース 33 件、関連医薬品 2 件。"
+description: "マラリア (malaria) に関する健康ニュース。ニュース 32 件、関連医薬品 2 件。"
 permalink: /news/malaria/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # マラリア (malaria) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="マラリア (malaria) に関するニュースは？">
-<strong>マラリア (malaria)</strong> には現在 <strong>33 件</strong>の関連ニュースと 2 件の関連医薬品があります。
+<strong>マラリア (malaria)</strong> には現在 <strong>32 件</strong>の関連ニュースと 2 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ last_modified_at: 2027-01-01
 </ul>
 </div>
 
-## 関連ニュース（33 件）
+## 関連ニュース（32 件）
 
 ### [感染地域からの往復におけるアフリカマラリアの予防のための重要な注意点](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaDc4cC1iQ0hCNXR1ZVNHQjVzc3B1NHRiRTVQQmRERWhCLTk1ZkZxM3RsYno4VmJ4cUJWUm5zSUM0SThyZldrdXQ1THlGT2FCb3RZcGdpZXl4UXdpc3VjRTBpaWhHZ0FWUy1ybVowVWhRYXNzZDd5eWRQc1dsNWM3aTI5WTZMeFVyWUZWdmxaR0ZaTFgzUWdqeVF3WE5ES2tXNDRYQ2djS2k5QUVURU9ULURLTHZQaGdVS2VV?oc=5)
 
@@ -286,14 +286,6 @@ last_modified_at: 2027-01-01
 2026-12-03
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxPdHc4aE5CMkhQenBfVENlS0drSDlsQTdsbXR3eVBLRlZHT0l5LXE5UktBY0dvZnVBQ0NwX3BJMzdqRXkxUTFJdzg3MlNBMHMxRDRlQ3RqdG5qZ25DcDZhckQ5dllGSWVtel9LbWw0Q21VWmdsb3ZtREtwa1J2d21vOHlybXdXVTVOaHhEZHZDRHYxS3VOaHJXUlZXa3FRbUNSU2t3?oc=5)
-
----
-
-### [【独自】精神疾患の日本兵に感染人体実験 蚊用意、マラリア発症](https://news.google.com/rss/articles/CBMicEFVX3lxTE5EeURERW1YRm5iblQ4VTdfZlFrVzFwX05rZjJNX2dNcExqX2U2RlMwWEpqRTFFVGxqdmJ1NXNwWFduZExNa3VhaFFkWWYyUF9TMEMta3gyS3k1NVJMTGV3UXZib2N6Q1ItOUtFRy1YY0E?oc=5)
-
-2026-12-02
-
-出典: [山陽新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE5EeURERW1YRm5iblQ4VTdfZlFrVzFwX05rZjJNX2dNcExqX2U2RlMwWEpqRTFFVGxqdmJ1NXNwWFduZExNa3VhaFFkWWYyUF9TMEMta3gyS3k1NVJMTGV3UXZib2N6Q1ItOUtFRy1YY0E?oc=5)
 
 ---
 

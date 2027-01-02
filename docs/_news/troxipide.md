@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Troxipide に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/troxipide/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # Troxipide 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Troxipide に関するニュースは？">
-<strong>Troxipide</strong> には現在 <strong>10 件</strong>の関連ニュースがあり、予測適応症は 7 件です。
+<strong>Troxipide</strong> には現在 <strong>12 件</strong>の関連ニュースがあり、予測適応症は 7 件です。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/troxipide/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（10 件）
+## 関連ニュース（12 件）
+
+### [【画像】「逆流性食道炎」は寝方で楽になる？胸焼けを和らげる“寝るときの姿勢”](https://news.google.com/rss/articles/CBMifEFVX3lxTE1adjRIOWRZY3BNa2dfQkg0WEpjZ2w2SUk5bVFublBCSTRNVWpNNFUzdkFWT2gwM1pYdHJIS3VaWjZRXzAwNXNZNmxNUkZ6dXJubnVkTkZVS053TkVNZm5uV2VBcllDQzBoMnppMWRZdGRYOXRJdHFmeXMwT1k?oc=5)
+
+2027-01-01 <span class="news-indication-tag">食道炎</span>
+
+<span class="news-basis">対応：「食道炎」→ 予測適応症「食道炎 (Esophagitis) (esophagitis (disease))」（L5）</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE1adjRIOWRZY3BNa2dfQkg0WEpjZ2w2SUk5bVFublBCSTRNVWpNNFUzdkFWT2gwM1pYdHJIS3VaWjZRXzAwNXNZNmxNUkZ6dXJubnVkTkZVS053TkVNZm5uV2VBcllDQzBoMnppMWRZdGRYOXRJdHFmeXMwT1k?oc=5)
+
+---
+
+### [「逆流性食道炎」は寝方で楽になる？胸焼けを和らげる“寝るときの姿勢” (2027年1月1日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UdU9FSEVGX0NuTGduMWEzTV9LODAtLVB3MEZ0d09Odkd3MXFGOVdaSHo1WkxpU0pIMmRhc2tBUlhCaDgwNTNtamF6eFQ1MHNJYy00ZUUxUlNDTUFIQ3c?oc=5)
+
+2027-01-01 <span class="news-indication-tag">食道炎</span>
+
+<span class="news-basis">対応：「食道炎」→ 予測適応症「食道炎 (Esophagitis) (esophagitis (disease))」（L5）</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UdU9FSEVGX0NuTGduMWEzTV9LODAtLVB3MEZ0d09Odkd3MXFGOVdaSHo1WkxpU0pIMmRhc2tBUlhCaDgwNTNtamF6eFQ1MHNJYy00ZUUxUlNDTUFIQ3c?oc=5)
+
+---
 
 ### [画像29 / 31＞「余命半年」を宣告された夫→誰もが認める「黄色さ」で病院へ行き余命宣告…初診の「胃炎」から末期のすい臓がん判明まで【作者に聞く】](https://news.google.com/rss/articles/CBMibkFVX3lxTE9HZ2VPeDRPcHh5Ni1pa01aTHh1OGNuY1VlaDI0SHBiZlJzOHh3U0h5MFN5UDBaTHJKSXVqM29GSFhhWlh0U05IdTA5UHJ3M1I4a2tHZmd6blEtMlk2VEpPTGYzSkFTU0p1U0UwQnR3?oc=5)
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "インフルエンザ (influenza) に関する健康ニュース。ニュース 50 件、関連医薬品 1 件。"
 permalink: /news/influenza/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # インフルエンザ (influenza) 関連ニュース
@@ -45,14 +45,6 @@ last_modified_at: 2026-12-31
 2026-12-30
 
 出典: [老施協デジタル](https://news.google.com/rss/articles/CBMiU0FVX3lxTFB1SkJxbmRza2pSTS1YeFoyQU90ZlVrWk1YOUhsa1N3TkEwRG5ET01HOWo1TlBsYUQweDBNMmhYVHNMeXE2NHVfZnJIb1dQOThWQ2xj?oc=5)
-
----
-
-### [感染症に負けないカラダとココロ＝日常ケア編　年末年始はマスク携帯を｜四国新聞WEB朝刊](https://news.google.com/rss/articles/CBMid0FVX3lxTFA5RXRfU3hSdm9qbHdqR0FCS1ZOOEhnUVJYenlZckVRWUIzcklsV1dxM3BRTlllZzZnYllVY0dGZmpSdDRNWXZzR19mVlBhSVJ0RUowOFVpVjQ3YzlTSllsR1lTVTZubVFVenRYUnpSQTNXVkgxa3I40gF8QVVfeXFMTVNlcEZ4dnZYbjNyY0owejhZNThoZkRtVEJjYU5MVUUyVGctTkxLQnltREZiZ3BDVFFUS3hXeEgxTnlEb082WURQNF9TVzd3LTBQMmppQS1oS0F1di1SYThiTEdYZmU2TkpvY0ZTclRQQkh1U1Btc0Rua1JJSg?oc=5)
-
-2026-12-30
-
-出典: [四国新聞](https://news.google.com/rss/articles/CBMid0FVX3lxTFA5RXRfU3hSdm9qbHdqR0FCS1ZOOEhnUVJYenlZckVRWUIzcklsV1dxM3BRTlllZzZnYllVY0dGZmpSdDRNWXZzR19mVlBhSVJ0RUowOFVpVjQ3YzlTSllsR1lTVTZubVFVenRYUnpSQTNXVkgxa3I40gF8QVVfeXFMTVNlcEZ4dnZYbjNyY0owejhZNThoZkRtVEJjYU5MVUUyVGctTkxLQnltREZiZ3BDVFFUS3hXeEgxTnlEb082WURQNF9TVzd3LTBQMmppQS1oS0F1di1SYThiTEdYZmU2TkpvY0ZTclRQQkh1U1Btc0Rua1JJSg?oc=5)
 
 ---
 
@@ -429,6 +421,14 @@ last_modified_at: 2026-12-31
 2026-12-15
 
 出典: [国立健康危機管理研究機構](https://news.google.com/rss/articles/CBMijwFBVV95cUxNNE9FUWdsaG9LNkxFeExnWWhtdzZXQko3NnlGaWRXMUNYV1VpX1Z5MzgwTEZKNjJ0aF9WcU0tTkw4RjlvY2ZDckJncVI4ZXRYRjV5S1ozcjE5QWVjRF8wSzk1dEZKekN6YU9BX1A1SE03S1BBclpEYWx3ejV2SXZ4eWNrYWlxbW1pbVRVaXo3Zw?oc=5)
+
+---
+
+### [鳥インフルエンザの“救世主”はダチョウ? 生存率98％の「抗体」が持つ可能性と国内実用化の壁【THE TIME,】【追っかけTIME】](https://news.google.com/rss/articles/CBMif0FVX3lxTE9YMHVrTWV3MW9GVzN3Z2lJcm1wMmdhNWpjdm5CWWFIUWZRNXdlSnFoN1JYN0VSeXZ1VC1XRzdSajRxcThDblJVR09DdjFCWkhtVzBCSERKRGYzRktBOUVqLTNaXzZGWUhycWRITWFuUEVKbTRmRlJLYUd4RUFsZDg?oc=5)
+
+2026-12-14
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9YMHVrTWV3MW9GVzN3Z2lJcm1wMmdhNWpjdm5CWWFIUWZRNXdlSnFoN1JYN0VSeXZ1VC1XRzdSajRxcThDblJVR09DdjFCWkhtVzBCSERKRGYzRktBOUVqLTNaXzZGWUhycWRITWFuUEVKbTRmRlJLYUd4RUFsZDg?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "痛風 (gout) に関する健康ニュース。ニュース 39 件、関連医薬品 8 件。"
 permalink: /news/gout/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # 痛風 (gout) 関連ニュース
@@ -102,7 +102,7 @@ last_modified_at: 2027-01-01
 
 ---
 
-### [痛風が再発したと思っていた男性は、白血病だと知って衝撃を受けた。](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQm1yckhXeEdXT0NsaVRsMFNZcWxXSlJ2Y2hHck9vSzQtbTkwQkx3SzVsQ29FQTJINnNDVm5scUlsVnR4aDRJaHpNNkNTaEw0dk5ISkp5em4xSWltZ1RiS3JsS1NidF9rYnM0Smpqb3FlSjBlUVZaSmZkLXJqa1J1NHgxellIOWtxeDJLZ2NQN1lRRW1YdWlDUkFWb3BTOGc?oc=5)
+### [Tưởng bệnh gout tái phát, người đàn ông bất ngờ phát hiện mắc ung thư máu](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQm1yckhXeEdXT0NsaVRsMFNZcWxXSlJ2Y2hHck9vSzQtbTkwQkx3SzVsQ29FQTJINnNDVm5scUlsVnR4aDRJaHpNNkNTaEw0dk5ISkp5em4xSWltZ1RiS3JsS1NidF9rYnM0Smpqb3FlSjBlUVZaSmZkLXJqa1J1NHgxellIOWtxeDJLZ2NQN1lRRW1YdWlDUkFWb3BTOGc?oc=5)
 
 2026-12-27
 

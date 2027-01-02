@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "認知症 (dementia) に関する健康ニュース。ニュース 50 件、関連医薬品 1 件。"
 permalink: /news/dementia/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # 認知症 (dementia) 関連ニュース
@@ -40,6 +40,22 @@ last_modified_at: 2027-01-01
 
 ---
 
+### [「私はまたいい人を見つけて、再婚します」伝説的漫画家と“41歳年の差婚”→3年後に夫が認知症→10年以上介護…女性漫画家（44）が明かす、夫婦の“知られざる約束”――2026年読まれた記事 - au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Sa0dnZThvSGNhUGRwSnpHcUVVUl9mWHpjN2tuWFprYWljWXN3X2phVnRvQ1JlNHZPV2t4V0s1YWtrVC1ZbC1HRkc2bGtiQnNfVmxPekRFMUhWY1JmVnZxdlNEYWNpZ3IwX1RubE1R?oc=5)
+
+2026-12-31
+
+出典: [au Webポータル](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Sa0dnZThvSGNhUGRwSnpHcUVVUl9mWHpjN2tuWFprYWljWXN3X2phVnRvQ1JlNHZPV2t4V0s1YWtrVC1ZbC1HRkc2bGtiQnNfVmxPekRFMUhWY1JmVnZxdlNEYWNpZ3IwX1RubE1R?oc=5)
+
+---
+
+### [【語る 伝える】若年性認知症当事者の山中しのぶさん（４８） 「薬より環境が大切。社会とつながる安心を」](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYbmFjNGRTbURucmNTa0NOSVprRVh1UzluZFhleWljLXpkRUtHbVE3dHZLLXF4N3ZMSEF2cVhkcGkxdzhSVTNZR3BIdWh2dGVWMUE?oc=5)
+
+2026-12-31
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYbmFjNGRTbURucmNTa0NOSVprRVh1UzluZFhleWljLXpkRUtHbVE3dHZLLXF4N3ZMSEF2cVhkcGkxdzhSVTNZR3BIdWh2dGVWMUE?oc=5)
+
+---
+
 ### [「部屋にお金がある」これまで「ない」と言っていた母の思わぬ発言にびっくり＜母の認知症介護日記＞ - Ameba News [アメーバニュース]](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IVFVrUEVDTjBlTHdwS01pUnRoMy1lSWtiZURVX3RNaHI3R1JqT0gwZFRfTE44OTAwWU1YMjJmQjFZY204b3dmNjRiQVFBbWtJS2xGNTlVd2I?oc=5)
 
 2026-12-30
@@ -64,11 +80,27 @@ last_modified_at: 2027-01-01
 
 ---
 
+### [ススキノ「認知症スナック」にようこそ ホルスタイン・モリ夫さんの店でイベント](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03US1GSGlfZXdjTURIVHhCZkc2R1VEMnRpVHRON3dWaUc2dkIyWmFDaHFpMzJ0YnlYX1E4TW1aaVBWVHZzVW11T3BGYzN3Y0c1RS1mVHBGY3IwNnd6NHRUbXh6ZUVBeHM?oc=5)
+
+2026-12-29
+
+出典: [山陽新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03US1GSGlfZXdjTURIVHhCZkc2R1VEMnRpVHRON3dWaUc2dkIyWmFDaHFpMzJ0YnlYX1E4TW1aaVBWVHZzVW11T3BGYzN3Y0c1RS1mVHBGY3IwNnd6NHRUbXh6ZUVBeHM?oc=5)
+
+---
+
 ### [認知症注射、年２８２万円 レカネマブ、自宅投与可に](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4NFhvb2ppX3h6ZUlSNEtzU1JaX0xTQkt1ekdXNXRYNjRLdTU2YURUenZqLUtCRHJsdVhXbzNTSnZ5aG45VmVERW1MemlkZUJkUm5IdkYycnNrM0FIaVllMjRsbTU?oc=5)
 
 2026-12-29
 
 出典: [山陽新聞](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4NFhvb2ppX3h6ZUlSNEtzU1JaX0xTQkt1ekdXNXRYNjRLdTU2YURUenZqLUtCRHJsdVhXbzNTSnZ5aG45VmVERW1MemlkZUJkUm5IdkYycnNrM0FIaVllMjRsbTU?oc=5)
+
+---
+
+### [「花瓶がないと花が飾れない」とつぶやく母…今、手に持っているものは＜母の認知症介護日記＞ - Ameba News [アメーバニュース]](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBTa1hJaThTakJQQjV6U3FLRGN0VmZhd0NCZEVJZVpIZnVNUWFSVlZVUFVJaUR2aTRoeHBacURzek5neUhYVi1DX2lMN19uNmI3bFd4XzYwSQ?oc=5)
+
+2026-12-29
+
+出典: [Ameba News [アメーバニュース]](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBTa1hJaThTakJQQjV6U3FLRGN0VmZhd0NCZEVJZVpIZnVNUWFSVlZVUFVJaUR2aTRoeHBacURzek5neUhYVi1DX2lMN19uNmI3bFd4XzYwSQ?oc=5)
 
 ---
 
@@ -397,38 +429,6 @@ last_modified_at: 2027-01-01
 2026-12-18
 
 出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBfandzWWZOZlNTREYycE5zaFRUOGFSX3lYMDVBV1hBbVZLSjAxeUlLc3UwNDhuSlktMzRDZV9BS3ZmWFFBeTBBVjJBVDVsQWlOZ2hQV041Z2l2cHNsZHVtdTYybzlxZllQXzRkYTZTd0VIdy1reHduMVhhZUFrblE?oc=5)
-
----
-
-### [レーザー光でがん兆候を発見する新技術「ＬＡＣ―ＳＹＳ」とは 大腸がんで研究…認知症や感染症などへの応用も](https://news.google.com/rss/articles/CBMiggFBVV95cUxNem1RXzBPRGpDU2YxYUI0SDBRcXdDNTV2UzVvaXFlUVdjUHZHWFVuVHdVRzVad1VHSUdwUmVQNUo4OVBpMVFxQk03MDRCQ1JSMTZXSFVqWG9STzRvTnFFLXhQNnY3SjAzVmNHbi0yNEpLWkk2SXhwZ2RHa01PMnNOMGFn?oc=5)
-
-2026-12-17
-
-出典: [読売新聞](https://news.google.com/rss/articles/CBMiggFBVV95cUxNem1RXzBPRGpDU2YxYUI0SDBRcXdDNTV2UzVvaXFlUVdjUHZHWFVuVHdVRzVad1VHSUdwUmVQNUo4OVBpMVFxQk03MDRCQ1JSMTZXSFVqWG9STzRvTnFFLXhQNnY3SjAzVmNHbi0yNEpLWkk2SXhwZ2RHa01PMnNOMGFn?oc=5)
-
----
-
-### [【1日7gで認知症リスク28％減】日本を抜いて平均寿命1位になるスペイン人が「日本の30倍」摂っている“若返り食材”とは【医師が解説】（OTONA SALONE）](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS2ZiZXFzSEpzS3pPU0cyV0JoUjJTTzRfMHFjU1NHOWJXdE40S19ZTnFzMEg5cEZhc2VRcFJDeS1ESk8zVGR3RmRJYklvOWo3T1BPMWtkWlRhWUZWWUVLdS1kNkhVTG5GZUtQMXVvajVzaUVfb1hXa2llZ3pFMUU2WTV0ZThQUnRi?oc=5)
-
-2026-12-17
-
-出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS2ZiZXFzSEpzS3pPU0cyV0JoUjJTTzRfMHFjU1NHOWJXdE40S19ZTnFzMEg5cEZhc2VRcFJDeS1ESk8zVGR3RmRJYklvOWo3T1BPMWtkWlRhWUZWWUVLdS1kNkhVTG5GZUtQMXVvajVzaUVfb1hXa2llZ3pFMUU2WTV0ZThQUnRi?oc=5)
-
----
-
-### [【医師が解説】韓国で話題の美容法「オレショット」とは？便秘も脳の老化も防ぐ、オリーブオイルの“最強の摂り方”｜2ページ目 - OTONA SALONE](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBsYU43NW5reTRVd2tmTVhZMXZOYjYxck5VdjJ4YXhESG9UdHNYLUZ1YlZDTUR4OVc0UHM4c3JuYzV3UnBRTll6Vw?oc=5)
-
-2026-12-17
-
-出典: [OTONA SALONE](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBsYU43NW5reTRVd2tmTVhZMXZOYjYxck5VdjJ4YXhESG9UdHNYLUZ1YlZDTUR4OVc0UHM4c3JuYzV3UnBRTll6Vw?oc=5)
-
----
-
-### [【1日7gで認知症リスク28％減】日本を抜いて平均寿命1位になるスペイン人が「日本の30倍」摂っている“若返り食材”とは【医師が解説】](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXZ3VZVWdNWDE1bW94SmZ6WXJ0TUM1b3V3MGlDRVg1cWpmdmtJYXUxcEprN1M3UzZOWC1jSnRxcXFJY1RIOEp4YUtmb2FDM1c2QlZCdmZMYTBsZHBaSEFUaHROcTk0NjA?oc=5)
-
-2026-12-17
-
-出典: [Infoseek](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXZ3VZVWdNWDE1bW94SmZ6WXJ0TUM1b3V3MGlDRVg1cWpmdmtJYXUxcEprN1M3UzZOWC1jSnRxcXFJY1RIOEp4YUtmb2FDM1c2QlZCdmZMYTBsZHBaSEFUaHROcTk0NjA?oc=5)
 
 ---
 

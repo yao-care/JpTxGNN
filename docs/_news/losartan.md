@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "ニューロタン錠５０ｍｇ（選） に関する健康ニュース。予測適応症 7 件。"
 permalink: /news/losartan/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # ニューロタン錠５０ｍｇ（選） 関連ニュース
@@ -40,6 +40,26 @@ last_modified_at: 2027-01-01
 </div>
 
 ## 関連ニュース（50 件）
+
+### [糖尿病なら膵臓(すいぞう)がんに注意 - 病状変化や痩せを契機に早期発見の可能性を確認【医療新世紀】](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lcjBoaHptS3hBWGZWNVZ1ZC1zQlVtM2tzYlNGZEVJdWYyYmtqZmRoS05FSk5GV296R1R1alBKa1RQc25fQ2c3YU1HX2lZZnl2SjJrS3B3S3pEM3Y1T0JB?oc=5)
+
+2026-12-31 <span class="news-indication-tag">がん</span> <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [奈良新聞](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lcjBoaHptS3hBWGZWNVZ1ZC1zQlVtM2tzYlNGZEVJdWYyYmtqZmRoS05FSk5GV296R1R1alBKa1RQc25fQ2c3YU1HX2lZZnl2SjJrS3B3S3pEM3Y1T0JB?oc=5)
+
+---
+
+### [糖質が一番多いのは栗きんとんでも黒豆でもない…糖尿病専門医が｢正月に食べ過ぎないで｣という2つの食品【糖質リスク3選】 - PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FS3BnbnRtblQzcHJyRFhKZEZmRVdla0RqbUVCUW4xd3VEc3cyUkNoTlVadnJPc1p2cVpzMXhuN2czd19GbFVfWFFzTzdzZE9tZkEtYUVZY2VWdWc?oc=5)
+
+2026-12-31 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
+
+出典: [PRESIDENT Online（プレジデントオンライン）](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FS3BnbnRtblQzcHJyRFhKZEZmRVdla0RqbUVCUW4xd3VEc3cyUkNoTlVadnJPc1p2cVpzMXhuN2czd19GbFVfWFFzTzdzZE9tZkEtYUVZY2VWdWc?oc=5)
+
+---
 
 ### [糖尿病による腎障害を抑える化合物を発見-糖に応答するタンパク質ChREBPの阻害でマウスの腎障害軽減の可能性-〔東北大学, 岡山大学〕](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BTm9mU2VjSWF1Snc5cGpyMTNRS0V1X05YWmc3eUFsenBjZnBWWmczMERyV3VMZXg2bUJVdGFRTXpVVXhHM25DanlwdjB3eXJkRTFwRU5qdG1fZWp0aDR6U1ZtcEg4VDg?oc=5)
 
@@ -518,26 +538,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
 
 出典: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxNMnpUTWVfQUxIUkxqZjg4TERXOHhZcnpqeUFUeW5NU0NPNDdVbjFfSjY3VUI4MmJaUDFRbG9icnNZVHhSblk2Vkpud3JyQ1pVdUhBVjhMbXd4cWlfblpIT05seVZ4Y1ZvQjNZZ1gwc0h1YkZIV19QTjR4UnpZU2lpb0JuLW9xN1c2M1BHcFI2SQ?oc=5)
-
----
-
-### [なぜ血糖値は冬に悪化しがちなのか？ 知っておきたい糖尿病治療の現在地](https://news.google.com/rss/articles/CBMiggFBVV95cUxNcF9DbVg2WFBzbjVuRnctNFFvT0NWMDRWVk1iOUhxbTZZZVJTNnFQc3phRDh1b2ZNOW5MZ2Z4OU85X3c3NkxiOGRWZVpiQ3poWGMyanRiZFFGWnlrenBoX3phQ1RnLVhZU2VsOWpEdnhDd2VhejRlcTY1dTg3SHZjNGFB0gGHAUFVX3lxTE1RWlF3dHV3X2tpQmU3UXBsOE1aRUxLQjh0bEstOFJka0JYbkRLWjFkVFRZdW1ZbnNyY3BJdXRFcS11MmY2dTRoNjNxLTMtV2FsVkdWalVtZmdZZjZOSnk5ZG5hSHRuUU5tZVR3MFNsbnBjZGVaSjdaNi1WOFlYcWFnejZoR08xOA?oc=5)
-
-2026-12-12 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [ｄメニューニュース](https://news.google.com/rss/articles/CBMiggFBVV95cUxNcF9DbVg2WFBzbjVuRnctNFFvT0NWMDRWVk1iOUhxbTZZZVJTNnFQc3phRDh1b2ZNOW5MZ2Z4OU85X3c3NkxiOGRWZVpiQ3poWGMyanRiZFFGWnlrenBoX3phQ1RnLVhZU2VsOWpEdnhDd2VhejRlcTY1dTg3SHZjNGFB0gGHAUFVX3lxTE1RWlF3dHV3X2tpQmU3UXBsOE1aRUxLQjh0bEstOFJka0JYbkRLWjFkVFRZdW1ZbnNyY3BJdXRFcS11MmY2dTRoNjNxLTMtV2FsVkdWalVtZmdZZjZOSnk5ZG5hSHRuUU5tZVR3MFNsbnBjZGVaSjdaNi1WOFlYcWFnejZoR08xOA?oc=5)
-
----
-
-### [「チョコレート」は糖尿病でも食べていい？血糖値を上げにくい“選び方”とは (2026年12月11日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oYW5wUWNrTkFUcEU2eTdtcnNjSTNDVVpmYnFfMXVWZkNDNk1VQWJTbzBfZ3NjT0F4dXhYUFJSQnNOTXlQV3BncXRnRzhVaGlyYXIybWh5NFRWZ2M5cWc?oc=5)
-
-2026-12-11 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">対応：「糖尿病」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oYW5wUWNrTkFUcEU2eTdtcnNjSTNDVVpmYnFfMXVWZkNDNk1VQWJTbzBfZ3NjT0F4dXhYUFJSQnNOTXlQV3BncXRnRzhVaGlyYXIybWh5NFRWZ2M5cWc?oc=5)
 
 ---
 

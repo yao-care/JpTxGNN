@@ -3,9 +3,9 @@ layout: default
 title: "子宮頸がん (cervical cancer) 関連ニュース"
 parent: 健康ニュース
 nav_exclude: true
-description: "子宮頸がん (cervical cancer) に関する健康ニュース。ニュース 9 件、関連医薬品 3 件。"
+description: "子宮頸がん (cervical cancer) に関する健康ニュース。ニュース 10 件、関連医薬品 3 件。"
 permalink: /news/cervical-cancer/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # 子宮頸がん (cervical cancer) 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="子宮頸がん (cervical cancer) に関するニュースは？">
-<strong>子宮頸がん (cervical cancer)</strong> には現在 <strong>9 件</strong>の関連ニュースと 3 件の関連医薬品があります。
+<strong>子宮頸がん (cervical cancer)</strong> には現在 <strong>10 件</strong>の関連ニュースと 3 件の関連医薬品があります。
 </p>
 
 <div class="key-takeaway">
@@ -32,13 +32,21 @@ last_modified_at: 2027-01-01
 </ul>
 </div>
 
-## 関連ニュース（9 件）
+## 関連ニュース（10 件）
 
 ### [がん手術の術式選択を補助等する【サイトケラチン19（KRT19）mRNA検出】、子宮頸がん・子宮体がんも対象に追加—厚労省](https://news.google.com/rss/articles/CBMiSEFVX3lxTE83QnUtM3Zrcmd5UkdrVUtmYUNaNE00cEFFSUdnY1ZYb3o1WWNETkQya2p4aHVmemN4eTlObmZTYWM1ejBDNGJVNQ?oc=5)
 
 2027-01-01
 
 出典: [GemMed](https://news.google.com/rss/articles/CBMiSEFVX3lxTE83QnUtM3Zrcmd5UkdrVUtmYUNaNE00cEFFSUdnY1ZYb3o1WWNETkQya2p4aHVmemN4eTlObmZTYWM1ejBDNGJVNQ?oc=5)
+
+---
+
+### [「私、怖いんです。」40歳で急逝した“美人過ぎるアーティスト”坂井泉水が、闘病生活の最中に漏らしていた『本音』《子宮頸がんが肺に転移し…》（文春オンライン）](https://news.google.com/rss/articles/CBMif0FVX3lxTE1sdnNRZ2ZHeWE1ckFkZzh2aWZaS2dxRjlibTQ5aE9LenlSSGZXYWlEV2JrT29aSkVxS3pncTF0N3hHRm9SRktSMHBLM3pmdFp3bUZuNHB0V2ZYdTlUdzlremg3NTc5VzdBcXhYREVMRWdzYTJScEk4MnhLR0wxSWc?oc=5)
+
+2027-01-01
+
+出典: [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1sdnNRZ2ZHeWE1ckFkZzh2aWZaS2dxRjlibTQ5aE9LenlSSGZXYWlEV2JrT29aSkVxS3pncTF0N3hHRm9SRktSMHBLM3pmdFp3bUZuNHB0V2ZYdTlUdzlremg3NTc5VzdBcXhYREVMRWdzYTJScEk4MnhLR0wxSWc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康ニュース
 nav_exclude: true
 description: "Vonoprazan に関する健康ニュース。予測適応症 8 件。"
 permalink: /news/vonoprazan/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Vonoprazan 関連ニュース
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Vonoprazan に関するニュースは？">
-<strong>Vonoprazan</strong> には現在 <strong>9 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
+<strong>Vonoprazan</strong> には現在 <strong>10 件</strong>の関連ニュースがあり、予測適応症は 8 件です。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/vonoprazan/' | relative_url }}">医薬品レポート全文を見る →</a></p>
 </div>
 
-## 関連ニュース（9 件）
+## 関連ニュース（10 件）
+
+### [【画像】「逆流性食道炎」は寝方で楽になる？胸焼けを和らげる“寝るときの姿勢”](https://news.google.com/rss/articles/CBMifEFVX3lxTE1adjRIOWRZY3BNa2dfQkg0WEpjZ2w2SUk5bVFublBCSTRNVWpNNFUzdkFWT2gwM1pYdHJIS3VaWjZRXzAwNXNZNmxNUkZ6dXJubnVkTkZVS053TkVNZm5uV2VBcllDQzBoMnppMWRZdGRYOXRJdHFmeXMwT1k?oc=5)
+
+2027-01-01 <span class="news-indication-tag">食道炎</span>
+
+<span class="news-basis">対応：「食道炎」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE1adjRIOWRZY3BNa2dfQkg0WEpjZ2w2SUk5bVFublBCSTRNVWpNNFUzdkFWT2gwM1pYdHJIS3VaWjZRXzAwNXNZNmxNUkZ6dXJubnVkTkZVS053TkVNZm5uV2VBcllDQzBoMnppMWRZdGRYOXRJdHFmeXMwT1k?oc=5)
+
+---
+
+### [「逆流性食道炎」は寝方で楽になる？胸焼けを和らげる“寝るときの姿勢” (2027年1月1日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UdU9FSEVGX0NuTGduMWEzTV9LODAtLVB3MEZ0d09Odkd3MXFGOVdaSHo1WkxpU0pIMmRhc2tBUlhCaDgwNTNtamF6eFQ1MHNJYy00ZUUxUlNDTUFIQ3c?oc=5)
+
+2027-01-01 <span class="news-indication-tag">食道炎</span>
+
+<span class="news-basis">対応：「食道炎」→ 既存の適応症</span>
+
+出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UdU9FSEVGX0NuTGduMWEzTV9LODAtLVB3MEZ0d09Odkd3MXFGOVdaSHo1WkxpU0pIMmRhc2tBUlhCaDgwNTNtamF6eFQ1MHNJYy00ZUUxUlNDTUFIQ3c?oc=5)
+
+---
 
 ### [十二指腸潰瘍の症状は？…主な原因はピロリ菌 薬の副作用で発症することも](https://news.google.com/rss/articles/CBMijAFBVV95cUxPRElGQlRXMkF2OVV2YlFLMGRha2tCTXpVclRNSjMwR0F2QkI2cGttdTNJSjJoVHZaOG5ieG5sYjZmZUM4WllBZzRWU3hWV2pheEhxNG5HYUpoWlItMTR6LV85SUxyazJHQVhldWUtcFRPbkM5M2VKYUpndnV1Y2ZXbUdOdlNGOGRBOWx3cw?oc=5)
 
@@ -119,16 +139,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">対応：「食道炎」→ 既存の適応症</span>
 
 出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iaHBhUzFWMk9rSU8yRS1SbHRzWGhXZ3FDME5RbzdzTXYtSVRFaHlyRGFtalBqYmtDT2ViSzAwUnJjU0JCa1hpVmRiNVN0QW9yY083c3hOd0k5LTJCRmo0?oc=5)
-
----
-
-### [「十二指腸潰瘍」が食後“2〜3時間”で痛む理由！『胃潰瘍』とは逆になる原因とは？ (2026年12月3日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBSFNEWFJFeW1vMmhHUUVQanZXa2pPTmZ3TE9BM3lBTzNyRlVrZHpOTFRUOTZYSEQtejB3SGtwLTNLaEllOGJickU4SU5VX0RmN0dWQmltXzdobFZiV3c?oc=5)
-
-2026-12-03 <span class="news-indication-tag">十二指腸潰瘍</span>
-
-<span class="news-basis">対応：「十二指腸潰瘍」→ 既存の適応症</span>
-
-出典: [ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBSFNEWFJFeW1vMmhHUUVQanZXa2pPTmZ3TE9BM3lBTzNyRlVrZHpOTFRUOTZYSEQtejB3SGtwLTNLaEllOGJickU4SU5VX0RmN0dWQmltXzdobFZiV3c?oc=5) · [ライブドアニュース](https://news.google.com/rss/articles/CBMifEFVX3lxTE9uWUQxWXZtUDhGVnNvZjFDSkdZY0Q1ODZ3ZTN3ZWZXNkM1bnNFNHdTZkptS09vMkpxRU0wZmpWWEFhVVlrdjExTzJPMWFyZU9pM1ZCWGpzWjNWU2hMbnRCYmpmYm9zQVB6TTJfRmtBNW1nSjR5bU5walJWaW8?oc=5)
 
 ---
 
